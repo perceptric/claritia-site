@@ -1,0 +1,15 @@
+# Files the site never serves stay out of the image (Caddyfile refuses them too).
+.git
+.github
+.gitignore
+.htaccess
+.dockerignore
+.DS_Store
+.taste-skill
+tools
+blog/preview
+README.md
+BRAND.md
+AGENTS.md
+Dockerfile
+deploy

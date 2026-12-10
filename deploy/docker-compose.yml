@@ -1,0 +1,17 @@
+# tryclaritia.com on the OVH server, in /docker/claritia-site/. Started once by hand:
+#   docker compose -f /docker/claritia-site/docker-compose.yml up -d
+# After that every push to main publishes a new :latest image and the server's autodeploy container restarts this one
+# within 5 minutes. Caddy inside listens on 8080 without HTTPS; Traefik handles HTTPS (Let's Encrypt) from the labels.
+services:
+  site:
+    image: ghcr.io/perceptric/claritia-site:latest
+    container_name: claritia-site
+    restart: unless-stopped
+    mem_limit: 128m
+    labels:
+      - traefik.enable=true
+      - traefik.http.routers.claritia-site.rule=Host(`tryclaritia.com`) || Host(`www.tryclaritia.com`)
+      - traefik.http.routers.claritia-site.entrypoints=websecure
+      - traefik.http.routers.claritia-site.tls=true
+      - traefik.http.routers.claritia-site.tls.certresolver=letsencrypt
+      - traefik.http.services.claritia-site.loadbalancer.server.port=8080

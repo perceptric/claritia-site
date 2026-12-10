@@ -1,0 +1,58 @@
+# tryclaritia.com on the OVH server (Dec 2026), in place of Hostinger's .htaccess (kept for reference): the same rules,
+# served by Caddy behind Traefik (which handles HTTPS). Built by Dockerfile, published by .github/workflows/build-images.yml.
+{
+	auto_https off
+	admin off
+}
+
+:8080 {
+	root * /srv
+	encode zstd gzip
+
+	# One host: www goes to the bare domain.
+	@www host www.tryclaritia.com
+	redir @www https://tryclaritia.com{uri} 301
+
+	# Never served: dot files (but .well-known), the notes, the tools and the server files.
+	@hidden {
+		path_regexp hidden (^|/)\.|^/(README\.md|BRAND\.md|AGENTS\.md|tools/|deploy/|Caddyfile|Dockerfile)
+		not path /.well-known/*
+	}
+	respond @hidden 403
+
+	# Old app links on this domain go to the same path on the app, with the query string.
+	@app path_regexp ^/(visitors|accounts|people|contacts|leads|companies|objects|segments|journeys|pages|reports|sources|imports|warehouses|ask|settings|tests|blocks|map|runs|environments|schedules|approvals|insights|start)(/.*)?$
+	redir @app https://app.tryclaritia.com{uri} 301
+
+	# The email template pages are gone: their addresses go to the home page.
+	@emailtpl path_regexp ^/email-templates(/.*)?$
+	redir @emailtpl https://tryclaritia.com/ 301
+
+	# Booking pages live on the app (tryclaritia.com/booking/<name>, tryclaritia.com/book/<team>/<meeting>).
+	@booking path_regexp ^/(booking|book)(/.*)?$
+	redir @booking https://app.tryclaritia.com{uri} 302
+
+	# Text files are UTF-8.
+	@md path *.md
+	header @md Content-Type "text/markdown; charset=utf-8"
+	@txt path *.txt
+	header @txt Content-Type "text/plain; charset=utf-8"
+	@text path *.md *.txt
+	header @text X-Content-Type-Options "nosniff"
+
+	# Pictures a year; pages, styles and scripts revalidate every load so a change goes live at once.
+	@img path *.png *.jpg *.jpeg *.webp *.svg *.ico *.gif *.avif *.woff2
+	header @img Cache-Control "public, max-age=31536000"
+	@fresh not path *.png *.jpg *.jpeg *.webp *.svg *.ico *.gif *.avif *.woff2
+	header @fresh Cache-Control "no-cache, must-revalidate"
+	header /version.json Cache-Control "no-store"
+
+	file_server
+	handle_errors {
+		@missing expression {err.status_code} == 404
+		rewrite @missing /404.html
+		file_server {
+			status 404
+		}
+	}
+}
