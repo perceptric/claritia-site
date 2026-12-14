@@ -17,7 +17,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = json.loads((ROOT / "tools" / "templates.json").read_text())
 SITE = "https://tryclaritia.com"
 APP = "https://app.tryclaritia.com"
-CSS_V, JS_V = 18, 16
+CSS_V, JS_V = 17, 16
 
 T = DATA["templates"]
 KIND = DATA["kinds"]
@@ -477,7 +477,7 @@ CLOSE = lambda line1, line2, href, label: f"""<section class="close">
       {CLOSE_MARK}
       <h2 class="h2">{line1}<br><span class="two">{line2}</span></h2>
       <div class="close__ctas">
-        <a class="btn btn--green btn--lg" href="{href}">{label} {shell.TRI}</a>
+        <a class="btn btn--green btn--lg" href="{href}">{label} <span class="nudge" aria-hidden="true">&rarr;</span></a>
         <a class="btn btn--ghost btn--lg" href="mailto:hello@tryclaritia.com?subject=Claritia%20demo">Book a demo</a>
       </div>
       <p class="small">Free plan. No card needed.</p>
@@ -734,7 +734,7 @@ def kit_strip(industry: str) -> str:
     if not k:
         return ""
     names = and_list([BY_ID[x]["name"] for x in k["templates"]])
-    return f'<a class="tkit" href="/templates/kits/{k["id"]}"><span class="tkit__l">Starter kit</span><b>{esc(k["name"])}</b><span class="tkit__t">{esc(names)}</span><span class="tkit__go">See the kit {shell.TRI}</span></a>'
+    return f'<a class="tkit" href="/templates/kits/{k["id"]}"><span class="tkit__l">Starter kit</span><b>{esc(k["name"])}</b><span class="tkit__t">{esc(names)}</span><span class="tkit__go">See the kit <span class="nudge" aria-hidden="true">&rarr;</span></span></a>'
 
 
 def kit_page(k) -> None:
@@ -747,7 +747,7 @@ def kit_page(k) -> None:
       <nav class="tcrumb reveal" aria-label="Breadcrumb"><a href="/templates">Form templates</a><span aria-hidden="true">/</span><a href="{path_of("industry", ind)}">{esc(IND_LABEL[ind])}</a><span aria-hidden="true">/</span><span>Starter kit</span></nav>
       <h1 class="h2 reveal" data-delay="1">{esc(k["name"])}</h1>
       <p class="lead reveal" data-delay="2">The {len(items)} forms to start with: {esc(and_list([x["name"] for x in items]))}. Add them all in one click, in one style, each with its follow-up ready to turn on.</p>
-      <div class="hero__ctas reveal" data-delay="3"><a class="btn btn--primary btn--lg" href="{use}">Use all {len(items)} {shell.TRI}</a></div>
+      <div class="hero__ctas reveal" data-delay="3"><a class="btn btn--primary btn--lg" href="{use}">Use all {len(items)} <span class="nudge" aria-hidden="true">&rarr;</span></a></div>
     </div></div>
   </section>
   <section class="section">
@@ -958,7 +958,7 @@ def template_page(t):
           <p class="lead">{esc(describe(t))}</p>
           <div class="tpl__tags"><span class="tag tag--sig">Free</span>{tags}<span class="tag">{questions(t)} questions</span>{f'<span class="tag">{pages} pages</span>' if pages > 1 else ""}</div>
         </div>
-        <div class="tpl__ctas"><a class="btn btn--primary btn--lg" href="{use}?theme={t["theme"]}" data-use="{use}" data-theme="{t["theme"]}">Use form template {shell.TRI}</a><a class="btn btn--ghost btn--lg" href="#try">Explore demo</a></div>
+        <div class="tpl__ctas"><a class="btn btn--primary btn--lg" href="{use}?theme={t["theme"]}" data-use="{use}" data-theme="{t["theme"]}">Use form template <span class="nudge" aria-hidden="true">&rarr;</span></a><a class="btn btn--ghost btn--lg" href="#try">Explore demo</a></div>
       </div>
     </div>
   </section>
@@ -987,7 +987,7 @@ def template_page(t):
             {'<li><svg aria-hidden="true"><use href="#i-check"/></svg>People skip the pages that don&#39;t apply to them.</li>' if any(p.get("skip") or p.get("jumps") for p in s["pages"]) else ""}
           </ul>
         </div>
-        <a class="btn btn--primary tbox__cta" href="{use}?theme={t["theme"]}" data-use="{use}" data-theme="{t["theme"]}">Use form template {shell.TRI}</a>
+        <a class="btn btn--primary tbox__cta" href="{use}?theme={t["theme"]}" data-use="{use}" data-theme="{t["theme"]}">Use form template <span class="nudge" aria-hidden="true">&rarr;</span></a>
       </aside>
     </div>
   </section>
@@ -1014,7 +1014,7 @@ def template_page(t):
   {faq_block(qa, "Frequently asked questions")}
   <section class="section section--tint">
     <div class="wrap">
-      <div class="trel__head"><h2 class="h2">Related form templates</h2><span class="trel__more">{"".join(f'<a class="more" href="{path_of(k, v)}">{esc(label_of(k, v))} {shell.TRI}</a>' for k, v in [("category", c) for c in t["categories"] if c in PAGED["category"]][:2] + ([("industry", t["industry"])] if t["industry"] in PAGED["industry"] else []))}</span></div>
+      <div class="trel__head"><h2 class="h2">Related form templates</h2><span class="trel__more">{"".join(f'<a class="more" href="{path_of(k, v)}">{esc(label_of(k, v))} <span class="nudge" aria-hidden="true">&rarr;</span></a>' for k, v in [("category", c) for c in t["categories"] if c in PAGED["category"]][:2] + ([("industry", t["industry"])] if t["industry"] in PAGED["industry"] else []))}</span></div>
       <div class="tgrid tgrid--3">{"".join(card(x) for x in related)}</div>
     </div>
   </section>
@@ -1079,7 +1079,7 @@ def index_page():
     <div class="wrap">
       <div class="sec-head reveal"><h2 class="h2">Long forms, one page at a time.<br><span class="two">{N["layout"]["steps"]} multi-page form templates.</span></h2></div>
       <div class="tgrid tgrid--3 reveal" data-delay="1">{"".join(card(t) for t in LONG[:6])}</div>
-      <p class="tmore reveal" data-delay="2"><a class="btn btn--ghost" href="/templates/multi-page">See all multi-page form templates {shell.TRI}</a></p>
+      <p class="tmore reveal" data-delay="2"><a class="btn btn--ghost" href="/templates/multi-page">See all multi-page form templates <span class="nudge" aria-hidden="true">&rarr;</span></a></p>
     </div>
   </section>
   <section class="section" id="categories">
