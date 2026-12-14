@@ -8,19 +8,20 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import shell  # noqa: E402
 
 STYLE = """<style>
-.legal{width:calc(var(--frame) - 2 * var(--frame-pad));max-width:720px;margin-inline:auto;padding:72px 0 120px;color:var(--ink-2);line-height:1.65}
+.legal{width:calc(var(--frame) - 2 * var(--frame-pad));max-width:720px;margin-inline:auto;padding:72px 0 120px;color:var(--body);line-height:1.6}
 .legal h1{margin:20px 0 6px}
-.legal .upd{color:var(--meta);font-size:14px;margin:0 0 32px}
-.legal h2{color:var(--ink);font-size:20px;font-weight:500;letter-spacing:-.01em;margin:40px 0 10px}
+.legal .upd{color:var(--meta);font-family:var(--mono);font-size:12px;letter-spacing:.02em;text-transform:uppercase;margin:0 0 32px}
+.legal h2{color:var(--ink);font-size:24px;font-weight:400;line-height:1.25;letter-spacing:-.01em;margin:40px 0 10px}
 .legal p,.legal li{font-size:16px}
 .legal p+p{margin-top:12px}
 .legal ul{padding-left:20px;list-style:disc;display:flex;flex-direction:column;gap:6px;margin:8px 0}
 .legal a{color:var(--ink);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--line-strong)}
-.legal table{width:100%;border-collapse:collapse;font-size:14px;margin:8px 0}
-.legal th,.legal td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
-.legal th{color:var(--meta);font-weight:500}
-.legal .tbl{overflow-x:auto;border-radius:12px;background:var(--surface);box-shadow:var(--sh-rest);margin:12px 0}
-.legal .note{border-radius:12px;padding:14px 16px;background:var(--surface);box-shadow:var(--sh-rest);margin:12px 0}
+.legal table{width:100%;border-collapse:collapse;font-size:14px}
+.legal th,.legal td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--grey-2);vertical-align:top}
+.legal th{color:var(--meta);background:var(--grey-1);font-family:var(--mono);font-size:12px;font-weight:400;letter-spacing:.02em;text-transform:uppercase}
+.legal .tbl{overflow-x:auto;background:var(--white);border:1px solid var(--grey-2);margin:12px 0}
+.legal tbody tr:last-child td{border-bottom:0}
+.legal .note{padding:14px 16px;background:var(--grey-1);margin:12px 0}
 </style>
 """
 

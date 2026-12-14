@@ -10,12 +10,12 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import shell  # noqa: E402
 import templates as tpl  # noqa: E402
 
-PX_V = 4
+PX_V = 5
 esc = shell.esc
 APP = "https://app.tryclaritia.com"
 BY = {t["slug"]: t for t in tpl.T}
 I = lambda name, cls="i": f'<svg class="{cls}" aria-hidden="true"><use href="#{name}"/></svg>'
-PEOPLE = {"MO": ("#0c8c5e", "Maya Ortiz"), "LK": ("#3b6fd8", "Lena Koch"), "SB": ("#c2410c", "Sam Brooks"), "RJ": ("#7c3aed", "Rae Jin")}
+PEOPLE = {"MO": ("var(--green-ink)", "Maya Ortiz"), "LK": ("var(--blue-dark)", "Lena Koch"), "SB": ("var(--gold-black)", "Sam Brooks"), "RJ": ("var(--purple-dark)", "Rae Jin")}
 person = lambda k: f'<span class="person"><span class="av" style="background:{PEOPLE[k][0]}">{k}</span>{PEOPLE[k][1]}</span>'
 logo = lambda f, n: f'<img src="/assets/logos/{f}" alt="" width="18" height="18" loading="lazy">'
 band = lambda: '<div class="band"><div class="frame"></div></div>'
@@ -116,7 +116,7 @@ def hero(icon, name, title, sub, second, shot):
       <h1 id="pp-h">{esc(title)}</h1>
       <p class="sub">{esc(sub)}</p>
       <div class="pd-ctas">
-        <a class="btn btn--primary btn--lg" href="{APP}/signup">Start free {I("arrow", "i s14 arr")}</a>
+        <a class="btn btn--primary btn--lg" href="{APP}/signup">Start free {shell.TRI}</a>
         <a class="btn btn--ghost btn--lg" href="{second[1]}">{esc(second[0])}</a>
       </div>
       <p class="pd-note">Free plan. No card needed.</p>
@@ -176,12 +176,12 @@ def shelf(title_h, sub, slugs, more_label, more_href):
     return f"""    <section class="pd-sec" aria-labelledby="tpl-h">
       <div class="pd-head"><h2 class="h2" id="tpl-h">{title_h}</h2><p class="sub">{esc(sub)}</p></div>
       <div class="pd-shelf">{"".join(items)}</div>
-      <div class="pd-more"><a class="btn btn--ghost btn--lg" href="{more_href}">{esc(more_label)} {I("arrow", "i s14 arr")}</a></div>
+      <div class="pd-more"><a class="btn btn--ghost btn--lg" href="{more_href}">{esc(more_label)} {shell.TRI}</a></div>
     </section>"""
 
 
 def guides(title_h, items):
-    links = "".join(f'<a class="pd-guide" href="/blog/{slug}"><b>{esc(t)}</b>{I("arrow", "i s14 arr")}</a>' for slug, t in items)
+    links = "".join(f'<a class="pd-guide" href="/blog/{slug}"><b>{esc(t)}</b>{shell.TRI}</a>' for slug, t in items)
     return f"""    <section class="pd-sec" aria-labelledby="gd-h">
       <div class="pd-head"><h2 class="h2" id="gd-h">{esc(title_h)}</h2></div>
       <div class="pd-guides">{links}</div>
@@ -390,12 +390,12 @@ def index_page():
     items = [("01", "forms", "Forms", "Describe a form and Tia builds it in your brand, with pages, logic, prices and payments."),
              ("02", "meetings", "Meetings", "Booking pages, team meetings and a calendar inside your forms, with reminders built in."),
              ("03", "routing", "Routing", "Each answer picks the meeting and the person, and the team takes turns fairly.")]
-    trio = "".join(f'<a href="/products/{k}"><b>{n}</b><h2>{t}</h2><p>{esc(line)}</p><em>See {t} {I("arrow", "i s14 arr")}</em></a>' for n, k, t, line in items)
+    trio = "".join(f'<a href="/products/{k}"><b>{n}</b><h2>{t}</h2><p>{esc(line)}</p><em>See {t} {shell.TRI}</em></a>' for n, k, t, line in items)
     main = frame(f"""    <section class="pd-hero" aria-labelledby="pp-h" style="padding-bottom:40px">
       
       <h1 id="pp-h">From first click to booked call</h1>
       <p class="sub">Forms, meetings and routing that share one record for every lead.</p>
-      <div class="pd-ctas"><a class="btn btn--primary btn--lg" href="{APP}/signup">Start free {I("arrow", "i s14 arr")}</a><a class="btn btn--ghost btn--lg" href="/pricing">See pricing</a></div>
+      <div class="pd-ctas"><a class="btn btn--primary btn--lg" href="{APP}/signup">Start free {shell.TRI}</a><a class="btn btn--ghost btn--lg" href="/pricing">See pricing</a></div>
       <p class="pd-note">Free plan. No card needed.</p>
       <div class="pd-trio">{trio}</div>
     </section>""") + cta()

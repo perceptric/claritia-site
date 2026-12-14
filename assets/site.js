@@ -211,6 +211,11 @@
     var tail = "", seenWord = false;
     for (var k = nodes.length - 1; k >= 0; k--) {
       var t = nodes[k].nodeValue;
+      // Whitespace between elements is layout, not a word gap: a no-break space there becomes a stray grid or flex item.
+      if (!t.trim()) {
+        if (seenWord) return;
+        continue;
+      }
       for (var j = t.length - 1; j >= 0; j--) {
         var c = t.charAt(j);
         if (c === "\u00a0" && seenWord) return; // done already
