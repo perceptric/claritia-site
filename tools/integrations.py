@@ -12,7 +12,7 @@ import shell  # noqa: E402
 import templates as tpl  # noqa: E402
 import products as px  # noqa: E402
 
-IX_V = 3
+IX_V = 4
 LASTMOD = "2026-11-03"
 esc, I, APP, frame = px.esc, px.I, px.APP, px.frame
 
@@ -424,7 +424,7 @@ def tool_page(k):
         <h1 id="ix-h">{esc(t["h1"])}</h1>
         <p class="sub">{esc(t["sub"])}</p>
         <div class="pd-ctas">
-          <a class="btn btn--primary btn--lg" href="{APP}/signup">Connect {esc(t["name"])} {I("arrow", "i s14 arr")}</a>
+          <a class="btn btn--primary btn--lg" href="{APP}/signup">Connect {esc(t["name"])} {shell.TRI}</a>
           <a class="btn btn--ghost btn--lg" href="/integrations">All integrations</a>
         </div>
         <p class="ix-plan"><span class="tag tag--green">{esc(plan)}</span>{esc(plan_line)}. Free plan, no card needed.</p>
@@ -475,7 +475,7 @@ var l=document.querySelector('[data-ix-kind="'+sec.id+'"]');if(l)l.hidden=!n;});
         <h1 id="ix-h">Connect Claritia to the tools you use</h1>
         <p class="sub">Send each lead to your CRM, book it on your calendar and tell your team where they already work. {len(ORDER)} tools, most of them one click.</p>
         <div class="pd-ctas">
-          <a class="btn btn--primary btn--lg" href="{APP}/signup">Start free {I("arrow", "i s14 arr")}</a>
+          <a class="btn btn--primary btn--lg" href="{APP}/signup">Start free {shell.TRI}</a>
           <a class="btn btn--ghost btn--lg" href="/pricing">See pricing</a>
         </div>
       </div>

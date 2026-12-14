@@ -1,18 +1,20 @@
 # Claritia brand: the website
 
-**Version 3.0, 3 November 2026.** Replaces the black-and-white bracket look of version 2. The full guide, with every
-token, component and rule, is the Claritia design system: https://claude.ai/artifact/2ZKbX3ATfS3Fr7LnEVTUkA. This
-file is the short version for the site. The tokens live at the top of `assets/site.css`.
+**Version 4.0, 14 December 2026.** Replaces the calm Inter look of version 3 (pills, soft ring shadows, warm
+off-white page, rails). Version 4 takes its CSS from baseten.co: white paper, black ink, grays with a faint green cast,
+square corners, no shadows, a fine dot texture, Geist and Geist Mono, one loud green. The tokens live at the top of
+`assets/site.css`. The app uses the same system (`docs/brand.md` in the app repo).
 
 ## The look
 
-Calm. A warm off-white page between two thin rails, white surfaces lifted by soft ring shadows, Inter for every word
-and Claritia green as the one accent. Show the product itself, drawn in HTML, more than pictures of it.
+White paper and black ink. Flat gray-green fills do the work that shadows used to do. A fine dot texture fills the
+gutters beside the page and the bands between sections. Headings are light and tight. Labels are mono capitals.
+Show the product itself, drawn in HTML, more than pictures of it.
 
 ## Mark
 
-The Slot: a green tile (`#0C8C5E`) holding six time slots, with one booked in solid white. A form that ends in a
-meeting, said in one shape. The name is Inter 600 at -0.03em.
+The Slot: a green tile holding six time slots, with one booked in solid white. A form that ends in a meeting, said in
+one shape. The name is set in the lockup files; on the page it sits next to the mark at the header's size.
 
 | File (`assets/brand/`) | Use |
 |---|---|
@@ -26,48 +28,65 @@ meeting, said in one shape. The name is Inter 600 at -0.03em.
 
 - In the lockup the gap is a third of the mark's height. Keep a quarter of its height clear on every side.
 - When there's no room for the name (a folded sidebar, a tab, an avatar), show the mark alone.
-- Never recolor the tile, move the booked slot, outline, rotate or shadow the mark, or set the name in another font.
+- Never recolor the tile, move the booked slot, outline, rotate or shadow the mark.
 
 ## Color
 
 | Token | Value | Use |
 |---|---|---|
-| `--bg` | #fafaf5 | The page |
-| `--surface` | #ffffff | Cards, the header, inputs |
-| `--rail`, `--line` | #ebebe4, #ebebeb | The rails and bands; rows inside cards |
-| `--ink`, `--text` | #0f0f0f, #171717 | Headings; body text in the UI |
-| `--body`, `--meta` | #6c6c6d, #737373 | Paragraphs; labels and counts |
-| `--btn` | #333333 | The dark primary button |
-| `--green` | #0c8c5e | The mark, tiles, the running light, chart lines, focus |
-| `--green-strong` | #0a7a52 | Green fills that carry white text (#0c8c5e is 4.3:1 on white) |
-| `--green-100`, `--green-200` | #e3f4ec, #c9eadb | Selected chips, the picked switch |
-| `--dark` | #242421 | Dark bands and the footer |
+| `--white`, `--bg`, `--surface` | #ffffff | The page and surfaces |
+| `--black`, `--ink`, `--btn`, `--dark` | #000000 | Headings, the primary button, the footer and dark bands |
+| `--grey-1` | #f1f5f0 | Cards, chips, the secondary button, table heads, hover |
+| `--grey-2` (`--line`) | #e3eae1 | Hairlines, row lines, tab lines, secondary hover |
+| `--grey-3` (`--line-strong`) | #c7d4c4 | Strong lines, input hover |
+| `--dark-1` (`--body`) | #323432 | Paragraphs |
+| `--dark-2` (`--meta`) | #575d56 | Labels, counts, second lines |
+| `--dark-3` (`--faint`) | #a2ae9d | Inactive tabs, indexes, placeholders. Never for text people must read |
+| `--dot` | #959f93 | The dot texture |
+| `--green` | #19e76e | The accent fill: the running light, live dots, featured cards, chart lines. Text on it is black |
+| `--green-ink` | #00782c | Green text on white (5.6:1) |
+| `--green-100`, `--green-50` | #d7face, #ecf6ea | Selected chips, the success tag, faint washes |
+| `--blue-*`, `--gold-*`, `--pink-*`, `--purple-*` | Baseten's families | Tags and chart series: light fill with the family's near-black text |
 
-Green stays near 5% of a view. Status tags pair a soft fill with a deep text: green, orange, blue, purple, gray.
+Green is a fill, never text on white. Keep it near 5% of a view. Status tags pair a light fill with a near-black text
+of the same family: green, gold, blue, purple, gray.
 
 ## Type
 
-Inter only. Display 64/64 at weight 500 with -0.042em tracking (40px on phones). Section titles 44/44 at 500 with
--0.035em. Card titles 18px at 500. Lead text 18/24 in `--body`. Headings are one tone. Mono is only for code.
+- Geist for every word (an open stand-in for Baseten's licensed Beausite), Geist Mono for labels and code.
+- Display 80px/1.05 at weight 400 with -0.03em (44px on phones). Section titles 56px/1.1 at 400 with -0.02em (36px
+  on phones). Card titles 20 to 24px at 400 with -0.01em. Headings are one tone.
+- Body 16px/1.4 at weight 350 with +0.01em in `--body`. Small text 14px.
+- Labels: Geist Mono 12px, capitals, +0.02em.
 
 ## Shape and depth
 
-- Raised things carry a 1px ring plus soft layers (`--sh-rest`, `--sh-hover`) and no border.
-- Buttons, chips and the header are pills. Status tags 6px, kind tags 4px, inputs 8px, cards 10 to 12px, the prompt
-  frame 16px, product windows 20px, the tile field 24px.
-- The primary button is dark (`--btn`) with its own ring shadow. Green buttons are for the last step of a flow.
+- Every corner is square: cards, buttons, inputs, chips, tags, menus, product windows. Dots are small squares.
+- Nothing casts a shadow. A surface on white gets a 1px `--grey-2` line; a card on white is a `--grey-1` fill.
+- No gradients. The dot texture is the only pattern.
+
+## Parts
+
+- **Buttons:** 36px tall, square, 14px at weight 400, a small solid triangle at the right. Primary black, secondary
+  `--grey-1`, outline white with a 10% black line. Green is for the last step of a flow, with black text. On hover the
+  button lifts up and right by 5px and two shaded sides fill the gap, like a key rising.
+- **Section chips:** `--grey-1` (or black) fill, Geist Mono 12px capitals, a "::" marker of four small squares.
+- **Tabs and lists:** rows with a `--grey-2` line under each; inactive in `--dark-3`, the active one black with a
+  small black square.
+- **Header:** a flat white bar across the page with a line under it. Sign in is a secondary button.
+- **Footer:** black, with each column's title in a `--grey-1` mono chip.
 
 ## Layout
 
-The frame is `min(1360px, 100% - 80px)` between 1px rails. Sections pad 132px on top and 40px at the sides. Between
-sections sits a 79px band with full-width hairlines. Section heads are a small chip, a title and one line.
+The frame is `min(1368px, 100% - 72px)`, with 36px of room inside and a 12-column grid on a 12px gap. The gutters on
+either side show the dot texture. Bands of dot texture separate sections.
 
-## Pictures and motion
+## Motion
 
-- **Tile field:** green tiles blink at the hero's edges; a full field of soft greens sits behind the product.
+- **Rise in:** opacity and 6px of travel over 400ms on `cubic-bezier(.22,1,.36,1)`.
+- **Lift:** buttons move on `cubic-bezier(.75,0,.1,.99)` over 400ms. Color changes take 200ms.
 - **Running light:** a green comet circles the prompt's edge every 5 seconds.
-- **Rise in:** things arrive with opacity, a 2px blur and 6px of travel over 200 to 560ms on `cubic-bezier(.22,1,.36,1)`.
-  Hover and color changes take 150ms. Everything stops under reduced motion.
+- Everything stops under reduced motion.
 
 ## Words
 
