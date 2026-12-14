@@ -211,6 +211,8 @@
     var tail = "", seenWord = false;
     for (var k = nodes.length - 1; k >= 0; k--) {
       var t = nodes[k].nodeValue;
+      // A blank node between two elements is layout, not a word gap: gluing it would add a grid or flex item.
+      if (!t.trim()) { if (seenWord) return; continue; }
       for (var j = t.length - 1; j >= 0; j--) {
         var c = t.charAt(j);
         if (c === "\u00a0" && seenWord) return; // done already
