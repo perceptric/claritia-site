@@ -24,7 +24,7 @@ import products as px  # noqa: E402
 
 esc, I, frame = px.esc, px.I, px.frame
 SITE = shell.SITE
-BLOG_V = 6
+BLOG_V = 5
 POSTS = ROOT / "blog" / "posts"
 
 
@@ -78,7 +78,7 @@ def cta_banner(block: list):
             f'<span class="bl-cta__mark"><svg aria-hidden="true"><use href="#mark"/></svg></span>'
             f'<div class="bl-cta__text"><p class="bl-cta__h">{inline(head)}</p>'
             f'<p class="bl-cta__sub">Forms, booking and follow-ups in one app. Free plan, no card needed.</p></div></div>'
-            f'<a class="btn btn--primary btn--lg bl-cta__btn" href="{esc(href)}">{esc(label)} {shell.TRI}</a></aside>')
+            f'<a class="btn btn--primary btn--lg bl-cta__btn" href="{esc(href)}">{esc(label)} {I("arrow", "i s14 arr")}</a></aside>')
 
 
 def md(text: str):
@@ -228,7 +228,7 @@ def index(posts: list) -> str:
     else:
         grid = f"""    <div class="bl-empty">
       <p>The first posts are on the way.</p>
-      <div class="pd-ctas"><a class="btn btn--primary btn--lg" href="/templates">Browse form templates {shell.TRI}</a><a class="btn btn--ghost btn--lg" href="/integrations">See integrations</a></div>
+      <div class="pd-ctas"><a class="btn btn--primary btn--lg" href="/templates">Browse form templates {I("arrow", "i s14 arr")}</a><a class="btn btn--ghost btn--lg" href="/integrations">See integrations</a></div>
     </div>"""
     script = """<script>(function(){var b=document.querySelectorAll('[data-bl-cat]');b.forEach(function(x){x.addEventListener('click',function(){var c=x.getAttribute('data-bl-cat');b.forEach(function(y){y.setAttribute('aria-pressed',y===x?'true':'false')});document.querySelectorAll('.bl-grid .bl-card').forEach(function(k){k.hidden=!!c&&k.querySelector('.bl-meta b').textContent!==c})})})})();</script>"""
     main = frame(head) + frame(grid) + px.cta() + (script if posts else "")

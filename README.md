@@ -8,7 +8,7 @@ lives in `/docker/claritia-site/` (`deploy/docker-compose.yml`), behind Traefik.
 version of the rules, kept for reference.
 
 The home page shows the product: forms, meetings, workflows and routing, a sample of the app, the tools it connects,
-form templates, pricing and questions. The look is white paper, black ink and square corners, taken from baseten.co (`BRAND.md`).
+form templates, pricing and questions. The look is calm and light (`BRAND.md`).
 
 ## How it's laid out
 

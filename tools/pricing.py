@@ -171,31 +171,32 @@ FAQ = [
 
 STYLE = """<style>
 .pr-hero{padding:120px var(--frame-pad) 40px;text-align:center}
-.pr-hero .display{margin:24px auto 0;max-width:960px}
-.pr-hero .sub{margin:24px auto 0}
+.pr-hero .display{margin:24px auto 0;max-width:820px}
+.pr-hero .sub{margin:20px auto 0}
 .pr-tools{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px 20px;margin-top:32px}
-.hosts{display:inline-flex;align-items:center;gap:10px;padding:2px 2px 2px 14px;background:var(--grey-1);font-size:14px;color:var(--body)}
-.hosts button{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;font-size:18px;color:var(--ink);transition:background-color var(--fast) var(--ease)}
-.hosts button:hover{background:var(--grey-2)}
-.hosts button:disabled{color:var(--grey-3);background:none}
-.hosts output{min-width:28px;text-align:center;font-family:var(--mono);font-size:14px;color:var(--ink);font-variant-numeric:tabular-nums}
+.hosts{display:inline-flex;align-items:center;gap:10px;padding:4px 4px 4px 16px;border:1px solid var(--rail);border-radius:var(--r-pill);background:var(--surface);box-shadow:var(--sh-chip);font-size:14px;font-weight:500;color:var(--body)}
+.hosts button{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:var(--r-pill);font-size:18px;color:var(--ink);transition:background-color var(--fast) var(--ease)}
+.hosts button:hover{background:var(--hover)}
+.hosts button:disabled{color:var(--line-strong);background:none}
+.hosts output{min-width:28px;text-align:center;font-size:15px;color:var(--ink);font-variant-numeric:tabular-nums}
 #pricing .plans{margin-top:40px}
 .pr-sec{padding:96px var(--frame-pad) 40px}
 .pr-sec .shead{margin-bottom:40px}
-.ftable{background:var(--white);border:1px solid var(--grey-2)}
+.ftable{border-radius:var(--r-lg);background:var(--surface);box-shadow:var(--sh-rest)}
 .ftable table{width:100%;border-collapse:separate;border-spacing:0;font-size:14px}
-.ftable thead th{position:sticky;top:var(--header-h);z-index:2;background:var(--white);height:72px;padding:12px 16px;border-bottom:1px solid var(--grey-2);text-align:left;vertical-align:bottom;font-size:20px;font-weight:400;letter-spacing:-.01em;color:var(--ink)}
-.ftable thead th.pick{background:var(--green-100)}
-.ftable thead small{display:block;margin-top:2px;font-size:13px;letter-spacing:.01em;color:var(--meta)}
-.ftable th[scope=row],.ftable td{padding:11px 16px;border-bottom:1px solid var(--grey-2);text-align:left;vertical-align:top;line-height:20px}
-.ftable th[scope=row]{width:34%;font-weight:var(--w-body);color:var(--ink)}
-.ftable td{width:16.5%;color:var(--ink)}
-.ftable .grp th{padding:28px 16px 10px;border-bottom:1px solid var(--grey-2);font-family:var(--mono);font-size:12px;font-weight:400;letter-spacing:.02em;text-transform:uppercase;color:var(--meta);text-align:left}
+.ftable thead th{position:sticky;top:76px;z-index:2;background:var(--surface);height:64px;padding:12px 16px;border-bottom:1px solid var(--line);text-align:left;vertical-align:bottom;font-weight:500;color:var(--ink)}
+.ftable thead th:first-child{border-top-left-radius:var(--r-lg)}
+.ftable thead th:last-child{border-top-right-radius:var(--r-lg)}
+.ftable thead small{display:block;font-size:13px;font-weight:400;color:var(--meta)}
+.ftable th[scope=row],.ftable td{padding:11px 16px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;line-height:20px}
+.ftable th[scope=row]{width:34%;font-weight:400;color:var(--text)}
+.ftable td{width:16.5%;color:var(--text)}
+.ftable .grp th{padding:28px 16px 10px;border-bottom:1px solid var(--line);font-size:13px;font-weight:500;color:var(--meta);text-align:left}
 .ftable tbody tr:last-child>*{border-bottom:0}
-.ftable td svg{width:16px;height:16px;color:var(--green-strong);vertical-align:-3px}
-.ftable .no{color:var(--grey-3)}
-.ftable td.pick{background:var(--green-50)}
-.ftable .tag{height:18px;margin-left:6px;padding:0 5px;font-size:10px;line-height:18px;vertical-align:1px}
+.ftable td svg{width:16px;height:16px;color:var(--green);vertical-align:-3px}
+.ftable .no{color:var(--line-strong)}
+.ftable .pick{background:var(--surface);box-shadow:inset 0 0 0 999px rgba(12,140,94,.035)}
+.ftable .tag{height:20px;margin-left:6px;padding:0 6px;font-size:12px;line-height:20px;vertical-align:1px}
 #pricing .faq{grid-template-columns:minmax(0,1fr)}
 @media (min-width:900px){#pricing .faq{grid-template-columns:minmax(0,1fr) minmax(0,1.6fr)}}
 @media (max-width:1100px){#pricing .plans{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -204,10 +205,11 @@ STYLE = """<style>
 .ftable{overflow-x:auto}
 .ftable table{min-width:680px}
 .ftable thead th{position:static}
-.ftable th[scope=row]{position:sticky;left:0;z-index:1;width:auto;min-width:150px;background:var(--white);box-shadow:1px 0 0 var(--grey-2)}
-.ftable .grp th{position:sticky;left:0;background:var(--white)}
+.ftable th[scope=row]{position:sticky;left:0;z-index:1;width:auto;min-width:150px;background:var(--surface);box-shadow:1px 0 0 var(--line)}
+.ftable .grp th{position:sticky;left:0;background:var(--surface)}
 #pricing .plans{grid-template-columns:minmax(0,1fr)}
 }
+@media (max-width:560px){.pr-hero .display{font-size:40px;line-height:45px}}
 </style>
 """
 
@@ -269,17 +271,17 @@ def card(p):
     heading = f'<h3>Everything in {p["plus"]}, plus</h3>' if p.get("plus") else "<h3>All the basics</h3>"
     items = "".join(f"<li>{CHECK}{esc(t)}</li>" for t in p["top"])
     tag = '<span class="tag tag--green">Most picked</span>' if pick else ""
-    return f"""<div class="plan{' plan--pick' if pick else ''}" data-plan="{p['id']}" data-m="{p['m']}" data-y="{p['y']}" data-hm="{p['m'] or ''}" data-hy="{p['y'] or ''}"><div class="plan__in">
+    return f"""<div class="plan{' plan--pick' if pick else ''}" data-plan="{p['id']}" data-m="{p['m']}" data-y="{p['y']}" data-hm="{p['m'] or ''}" data-hy="{p['y'] or ''}">
           <div class="plan__top"><b>{p['name']}</b>{tag}</div>
           <p class="plan__price"><b>{price(p['m'], p['y'])}</b><small>{per}</small></p>
           <p class="plan__for">{esc(p['for'])}</p>
           {host}
           <p class="plan__total" aria-live="polite"></p>
-          <a class="btn btn--{kind}" href="{href}">{label} {shell.TRI}</a>
+          <a class="btn btn--{kind}" href="{href}">{label}</a>
           {heading}
           <ul>{items}</ul>
           <a class="plan__all" href="#features">See every feature</a>
-        </div></div>"""
+        </div>"""
 
 
 def table():
@@ -293,8 +295,8 @@ def table():
             label, vals = it[0], it[1]
             # The tag stays on the line with the label's last word (.nw keeps them together).
             if len(it) > 2:
-                first, _, last = label.rpartition(" ")
-                text = (esc(first) + " " if first else "") + f'<span class="nw">{esc(last)} <span class="tag">Soon</span></span>'
+                head, _, last = label.rpartition(" ")
+                text = (esc(head) + " " if head else "") + f'<span class="nw">{esc(last)} <span class="tag">Soon</span></span>'
             else:
                 text = esc(label)
             rows.append(f'<tr><th scope="row">{text}</th>' + "".join(cell(v, PLANS[i].get("pick")) for i, v in enumerate(vals)) + "</tr>")

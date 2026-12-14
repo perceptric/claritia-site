@@ -5,9 +5,9 @@ import html, pathlib, re
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = "https://tryclaritia.com"
-SITE_CSS_V = 17
-SITE_JS_V = 11
-FONT_CSS = "https://fonts.googleapis.com/css2?family=Geist:wght@300..600&amp;family=Geist+Mono:wght@400;500&amp;display=swap"
+SITE_CSS_V = 16
+SITE_JS_V = 10
+FONT_CSS = "https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&amp;display=swap"
 
 INDEX = (ROOT / "index.html").read_text()
 esc = lambda s: html.escape(str(s), quote=True)
@@ -24,21 +24,12 @@ def absolute(s: str) -> str:
     return re.sub(r'(<a\b[^>]*?\bhref=")#', r"\1/#", s)
 
 
-# The small solid right triangle that ends a button or a "more" link, in place of an arrow.
-TRI = '<svg class="tri" width="13" height="14" viewBox="0 0 13 14" aria-hidden="true"><path d="M10 7L5 2L5 12Z" fill="currentColor"/></svg>'
-
-
-def triangles(s: str) -> str:
-    """Arrows copied from the home page (<svg class="i s14 arr"><use href="#arrow"/></svg>) become the triangle."""
-    return re.sub(r'<svg class="i s14(?: arr)?" aria-hidden="true"><use href="#arrow"/></svg>', TRI, s)
-
-
 # The dark "last prompt" box that closes the pricing and product pages. It used to be copied out of the home page;
 # the home page no longer has it, so it lives in tools/last-prompt.html.
 LAST_PROMPT = absolute((ROOT / "tools" / "last-prompt.html").read_text().rstrip("\n"))
 
 SPRITE = block('<svg width="0" height="0"', "</svg>\n")
-HEADER = triangles(absolute(block('<header class="site-header">', "</header>")))
+HEADER = absolute(block('<header class="site-header">', "</header>"))
 SHEET = absolute(block('<div class="sheet">', "</div>\n</div>\n"))
 FOOTER = absolute(block('<footer class="site-footer">', "</footer>"))
 CLOSE_MARK = (
@@ -75,7 +66,7 @@ def head(title: str, desc: str, path: str, extra: str = "", og: bool = True, og_
 {social}<link rel="icon" href="/assets/brand/favicon.ico" sizes="48x48">
 <link rel="icon" href="/assets/brand/claritia-mark-small.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#fafaf5">
 <meta name="color-scheme" content="light">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
