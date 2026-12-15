@@ -179,3 +179,15 @@
 .n3 .n3x-in{animation:n3rise .35s cubic-bezier(.22,1,.36,1)}
 @keyframes n3rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){.n3 .n3x-in{animation:none}}
+/* Tool logos */
+.n3 .n3-logo{background:#fff!important;color:transparent!important;box-shadow:0 0 0 1px rgba(0,0,0,.08)!important;padding:3px;box-sizing:border-box;overflow:hidden}
+.n3 .n3-logo img{width:100%;height:100%;object-fit:contain;display:block}
+.n3 .n3-itl.n3-logo{padding:10px;box-shadow:none!important}
+.n3 .n3-li{width:14px;height:14px;object-fit:contain;flex:none;display:inline-block;vertical-align:-2px;margin-right:6px}
+.n3 .n3-li+.n3-li{margin-left:-2px}
+.n3 .n3-iv .n3-li,.n3 .n3-bd .n3-li{margin-right:0}
+.n3 .n3-lt{width:18px;height:18px;margin:0}
+.n3 .n3-bd.n3-bl:before{display:none}
+.n3 .n3-bd .n3-li{width:12px;height:12px}
+.n3 a.n3-it{text-decoration:none;transition:background .15s}
+.n3 a.n3-it:hover{background:rgba(255,255,255,.05)}
