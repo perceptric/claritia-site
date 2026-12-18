@@ -375,4 +375,4 @@ Invite your whole team to build forms for free, and add seats only for teammates
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first form with your team and book your first meeting today.
 
-Then see how [routing](/products/routing) sends each lead to the right person.
+Then see how routing sends each lead to the right person.

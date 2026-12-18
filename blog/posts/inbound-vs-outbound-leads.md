@@ -136,7 +136,7 @@ Most teams end up with both. The bigger gain often comes from handling inbound w
 
 It builds forms from a sentence or one of 840 templates, opens the right person's calendar the moment the form is sent, routes each lead by its answers, and drafts follow-up emails in your brand's voice for you to approve.
 
-It covers the inbound side. Routing by answers to the right meeting and person is on Pro. On Starter, leads go to HubSpot, Pipedrive, Attio and other CRMs, and a follow-up goes out the next day until the lead books. See [Claritia routing](/products/routing).
+It covers the inbound side. Routing by answers to the right meeting and person is on Pro. On Starter, leads go to HubSpot, Pipedrive, Attio and other CRMs, and a follow-up goes out the next day until the lead books. See Claritia routing.
 
 ![Claritia thank-you screen that opens the right rep's calendar right after the form is sent](/assets/blog/ui/ui-meetings-thank-you-screen.webp)
 
@@ -192,4 +192,4 @@ Whatever your mix, inbound leads are the ones you can't keep waiting. Route each
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form that routes inbound leads and books the meeting on the spot.
 
-You can also read about lead qualification or see how [Claritia meetings](/products/meetings) work.
+You can also read about lead qualification or see how Claritia meetings work.

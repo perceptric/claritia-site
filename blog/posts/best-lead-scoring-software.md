@@ -348,4 +348,4 @@ Pick the tool that matches where your leads already live, and check that scoring
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form that qualifies each lead and books the good fits with the right rep.
 
-You can also read [what lead scoring is](/blog/what-is-lead-scoring) or see how [Claritia routing](/products/routing) works.
+You can also read [what lead scoring is](/blog/what-is-lead-scoring) or see how Claritia routing works.

@@ -369,4 +369,4 @@ A branching form takes a few minutes to build on the free plan.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first branching form and book your first meeting today.
 
-You can also see how [Claritia forms](/products/forms) handle logic, or learn how [routing](/products/routing) sends each lead to the right person.
+You can also see how [Claritia forms](/products/forms) handle logic, or learn how routing sends each lead to the right person.

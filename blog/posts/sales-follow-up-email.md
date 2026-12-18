@@ -298,4 +298,4 @@ Pick the three moments where your leads go quiet most often, and set up a follow
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to send reminders before every meeting today, then follow up with form leads until they book on Starter.
 
-You can also see how [Claritia meetings](/products/meetings) work, or start from a free [demo request template](/templates/category/demo-request).
+You can also see how Claritia meetings work, or start from a free [demo request template](/templates/category/demo-request).

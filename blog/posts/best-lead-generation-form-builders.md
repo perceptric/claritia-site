@@ -372,4 +372,4 @@ Start with one short form on the free plan and see how many leads book a call.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first lead form and book your first meeting today.
 
-You can also browse [form templates](/templates) or see how [Claritia meetings](/products/meetings) work with your forms.
+You can also browse [form templates](/templates) or see how Claritia meetings work with your forms.

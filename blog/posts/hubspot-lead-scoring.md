@@ -188,7 +188,7 @@ On Starter, each fill creates or updates a HubSpot contact matched by email, and
 
 - **Free:** Form calculations add up points as a lead answers, so you can qualify inside the form.
 - **Starter, $15 a seat a month ($12 yearly):** The [HubSpot integration](/integrations/hubspot), with field mapping and owners.
-- **Pro, $39 a seat a month ($31 yearly):** [Routing](/products/routing) by any answer to a meeting and a person.
+- **Pro, $39 a seat a month ($31 yearly):** Routing by any answer to a meeting and a person.
 - **Business, $79 a seat a month ($63 yearly):** Known HubSpot contacts book with their owner first.
 
 ![Claritia's owner first rule: a lead whose HubSpot owner is Maya books with Maya, and the sales team takes turns if she is away](/assets/blog/ui/ui-routing-owner-first.webp)

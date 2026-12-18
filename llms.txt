@@ -20,8 +20,6 @@
 
 - [Home](https://tryclaritia.com/): what Claritia does
 - [Forms](https://tryclaritia.com/products/forms): forms built from a sentence, with steps, logic, prices, payments and booking inside
-- [Meetings](https://tryclaritia.com/products/meetings): booking pages, team meetings, polls and reminders on Google and Outlook
-- [Routing](https://tryclaritia.com/products/routing): each lead to the right meeting and person, with round robin and a log of every decision
 - [Integrations](https://tryclaritia.com/integrations): every tool Claritia connects to, one click each
 - [HubSpot](https://tryclaritia.com/integrations/hubspot): form fills as HubSpot contacts, matched by email, with owners and booking (Starter)
 - [Salesforce](https://tryclaritia.com/integrations/salesforce): form fills as Salesforce leads or contacts, with owners and booking (Business)

@@ -1,4 +1,4 @@
-"""Builds the product pages: /products, /products/forms, /products/meetings and /products/routing. Laid out like
+"""Builds the product pages: /products and /products/forms (Meetings and Routing were taken down with Scheduling, Dec 2026). Laid out like
 Arrowsterr's platform pages: a centered hero with the app drawn in HTML, the tools it works with, the old way next to
 the Claritia way, four features each beside a small part of the app, how it works, templates and the dark close. All
 static, nothing to operate. Styles in assets/products.css. Plan tags follow docs/pricing.md in the app repo.
@@ -25,7 +25,7 @@ frame = lambda inner: f'  <div class="frame">\n{inner}\n  </div>\n  {band()}\n'
 # The app, drawn -------------------------------------------------------------------------------------------------
 
 def app(url, on, head, inner, one=False):
-    nav = [("form", "Forms"), ("cal", "Meetings"), ("flow", "Workflows")]
+    nav = [("form", "Forms"), ("flow", "Workflows")]
     items = "".join(f'<span class="pd-nav{" is-on" if n == on else ""}">{I(ic)}{n}</span>' for ic, n in nav)
     return f"""<div class="pd-app" aria-hidden="true">
         <div class="pd-app__bar"><i></i><i></i><i></i><span>{esc(url)}</span></div>
@@ -387,26 +387,24 @@ def routing_page():
 # The index ------------------------------------------------------------------------------------------------------------
 
 def index_page():
-    items = [("01", "forms", "Forms", "Describe a form and Tia builds it in your brand, with pages, logic, prices and payments."),
-             ("02", "meetings", "Meetings", "Booking pages, team meetings and a calendar inside your forms, with reminders built in."),
-             ("03", "routing", "Routing", "Each answer picks the meeting and the person, and the team takes turns fairly.")]
+    items = [("01", "forms", "Forms", "Describe a form and Tia builds it in your brand, with pages, logic, prices and payments.")]
     trio = "".join(f'<a href="/products/{k}"><b>{n}</b><h2>{t}</h2><p>{esc(line)}</p><em>See {t} {I("arrow", "i s14 arr")}</em></a>' for n, k, t, line in items)
     main = frame(f"""    <section class="pd-hero" aria-labelledby="pp-h" style="padding-bottom:40px">
       
-      <h1 id="pp-h">From first click to booked call</h1>
-      <p class="sub">Forms, meetings and routing that share one record for every lead.</p>
+      <h1 id="pp-h">From first click to follow-up</h1>
+      <p class="sub">Forms that turn visitors into leads, then email and social posts that follow up, run by Tia.</p>
       <div class="pd-ctas"><a class="btn btn--primary btn--lg" href="{APP}/signup">Start free {I("arrow", "i s14 arr")}</a><a class="btn btn--ghost btn--lg" href="/pricing">See pricing</a></div>
       <p class="pd-note">Free plan. No card needed.</p>
       <div class="pd-trio">{trio}</div>
     </section>""") + cta()
-    return page("/products", "Product · Claritia", "Claritia's products: Forms, Meetings and Routing. Forms that turn visitors into leads, meetings that book them and routing that picks the right person.", main)
+    return page("/products", "Product · Claritia", "Claritia's products: forms that turn visitors into leads, then email and social posts that follow up, run by Tia.", main)
 
 
 if __name__ == "__main__":
     (ROOT / "products").mkdir(exist_ok=True)
     (ROOT / "products" / "index.html").write_text(index_page())
-    for k, fn in [("forms", forms_page), ("meetings", meetings_page), ("routing", routing_page)]:
+    for k, fn in [("forms", forms_page)]:
         d = ROOT / "products" / k
         d.mkdir(exist_ok=True)
         (d / "index.html").write_text(fn())
-    print("wrote products/, products/forms, products/meetings, products/routing")
+    print("wrote products/ and products/forms")

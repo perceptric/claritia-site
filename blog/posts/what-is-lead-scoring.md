@@ -134,7 +134,7 @@ It builds forms from a sentence or one of 840 templates, opens the right person'
 
 It keeps segments and lead scoring next to your contacts, and its AI qualify step only picks an outcome you set. In forms, calculations can add up points as a lead answers, on every plan.
 
-Routing by any answer to a meeting and a person starts on Pro, with a log of why each lead went where it did. See how [Claritia routing](/products/routing) works.
+Routing by any answer to a meeting and a person starts on Pro, with a log of why each lead went where it did. See how Claritia routing works.
 
 ![Claritia routing rules that book large teams into an enterprise demo and send small budgets a starter guide](/assets/blog/ui/ui-routing-routing.webp)
 
