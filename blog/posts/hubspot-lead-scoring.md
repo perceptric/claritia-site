@@ -163,7 +163,7 @@ A score only helps when it starts something. Some ideas HubSpot itself suggests:
 - A workflow that alerts the deal owner when a deal score goes above 75.
 - A report that compares scores by the channel each contact came from.
 
-To send high scorers to the right rep, pair the score with routing. Our guide to [HubSpot lead routing](/blog/hubspot-lead-routing) shows how to rotate owners and add round robin meeting pages.
+To send high scorers to the right rep, pair the score with routing. Our guide to HubSpot lead routing shows how to rotate owners and add round robin meeting pages.
 
 ## Common mistakes
 
@@ -241,4 +241,4 @@ Write down your fit, interest and bad-fit signals, check your HubSpot plan, then
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to send every form answer to HubSpot and book the best leads with the right rep on the spot.
 
-You can also see the [HubSpot integration](/integrations/hubspot) or read our guide to [HubSpot lead routing](/blog/hubspot-lead-routing).
+You can also see the [HubSpot integration](/integrations/hubspot) or read our guide to HubSpot lead routing.

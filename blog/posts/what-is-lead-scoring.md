@@ -26,7 +26,7 @@ Below, we explain how a scoring model works, give you a simple point model to co
 
 Lead scoring is a way to rank leads by giving each one points for how well they fit your ideal customer and how interested they seem. The total score tells your team which leads to contact first and which to nurture until they're ready.
 
-It's one part of [lead qualification](/blog/lead-qualification). Qualification asks "is this a good lead?" Scoring turns the answer into a number, so software can sort hundreds of leads the way a careful rep would sort ten.
+It's one part of lead qualification. Qualification asks "is this a good lead?" Scoring turns the answer into a number, so software can sort hundreds of leads the way a careful rep would sort ten.
 
 ## How lead scoring works
 
@@ -100,7 +100,7 @@ Tom signs up with a personal email, visits the pricing page and opens a few emai
 
 A score sitting in a CRM field does nothing. It pays off when each threshold starts a clear action:
 
-- **Hot leads go to a rep fast.** The lead gets an owner, the rep gets an alert, and in the best setups the lead books a meeting on the spot. Read more on [what lead routing is](/blog/what-is-lead-routing).
+- **Hot leads go to a rep fast.** The lead gets an owner, the rep gets an alert, and in the best setups the lead books a meeting on the spot. Read more on what lead routing is.
 - **The score picks the team.** High fit scores can go to senior reps, while smaller leads go to a shared round robin.
 - **Warm leads get nurture.** Useful emails until their interest score crosses the line.
 - **Crossing a threshold is an event.** When a score jumps past 60, a workflow can assign an owner, so a lead that warms up slowly isn't missed.
@@ -182,4 +182,4 @@ Write five fit rules, five interest rules and a few negative ones. Set three thr
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form that qualifies each lead and books the hot ones with the right rep before they leave.
 
-You can also read about [lead qualification](/blog/lead-qualification) or how [lead routing](/blog/what-is-lead-routing) sends each lead to the right person.
+You can also read about lead qualification or how lead routing sends each lead to the right person.

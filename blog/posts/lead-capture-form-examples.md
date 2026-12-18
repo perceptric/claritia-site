@@ -242,7 +242,7 @@ Start from a [waitlist template](/templates/category/waitlist).
 | Price calculator | Medium | Varies | A deposit or a call |
 | Waitlist | Low | 2 to 4 | Confirmation email |
 
-The rule of thumb: the more the lead wants from you, the more you can ask. For tips on which answers to sort and route by, see our guide to [lead qualification](/blog/lead-qualification).
+The rule of thumb: the more the lead wants from you, the more you can ask. For tips on which answers to sort and route by, see our guide to lead qualification.
 
 ## Common mistakes in lead capture forms
 

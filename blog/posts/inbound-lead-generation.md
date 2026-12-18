@@ -24,7 +24,7 @@ This guide covers the channels that bring inbound leads, the form that captures 
 
 ## What is inbound lead generation?
 
-Inbound lead generation is the work of attracting potential buyers to your business and getting them to reach out first. You publish useful content, show up where buyers look, and give them an easy way to contact you, like a short form or a booking page. The leads it brings are called [inbound leads](/blog/what-is-an-inbound-lead).
+Inbound lead generation is the work of attracting potential buyers to your business and getting them to reach out first. You publish useful content, show up where buyers look, and give them an easy way to contact you, like a short form or a booking page. The leads it brings are called inbound leads.
 
 It is the opposite of outbound, where your team picks people and contacts them first. See [inbound vs outbound leads](/blog/inbound-vs-outbound-leads) for how the two compare.
 
@@ -113,7 +113,7 @@ A few things to set up:
 - **Sensible limits.** Working hours, buffers, notice and daily caps per rep.
 - **A path for poor fits.** Send small or unfit leads to a guide or self-serve plan instead of a sales call.
 
-Our guide to [lead qualification](/blog/lead-qualification) covers which questions to route on.
+Our guide to lead qualification covers which questions to route on.
 
 ## Follow-up
 

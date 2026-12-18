@@ -136,7 +136,7 @@ Click the settings icon to open the form's settings. The ones most teams change:
 
 *Notify contact owner and Add users to notify sit on the Submission settings tab of the form's settings. Image: [HubSpot Knowledge Base](https://knowledge.hubspot.com/forms/set-up-your-form-submission-notifications).*
 
-If you want each lead to get an owner automatically, our guide to [HubSpot lead routing](/blog/hubspot-lead-routing) walks through the workflow.
+If you want each lead to get an owner automatically, our guide to HubSpot lead routing walks through the workflow.
 
 ## Step 7: Preview and publish
 

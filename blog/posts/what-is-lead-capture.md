@@ -95,7 +95,7 @@ Don't end on a plain thank-you message if you can avoid it. Show a calendar, sen
 
 ### Send each lead to the right place
 
-A lead that sits in a shared inbox waits. Send it to your CRM, alert the rep in Slack, or route it to the right person based on the answers. Our guide to [lead qualification](/blog/lead-qualification) covers which answers to route on.
+A lead that sits in a shared inbox waits. Send it to your CRM, alert the rep in Slack, or route it to the right person based on the answers. Our guide to lead qualification covers which answers to route on.
 
 ### Keep spam out
 

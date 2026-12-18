@@ -15,7 +15,7 @@
 
 	# Never served: dot files (but .well-known), the notes, the tools and the server files.
 	@hidden {
-		path_regexp hidden (^|/)\.|^/(README\.md|BRAND\.md|AGENTS\.md|tools/|deploy/|Caddyfile|Dockerfile)
+		path_regexp hidden (^|/)\.|^/(README\.md|BRAND\.md|AGENTS\.md|tools/|deploy/|blog/drafts/|Caddyfile|Dockerfile)
 		not path /.well-known/*
 	}
 	respond @hidden 403
@@ -27,6 +27,10 @@
 	# The email template pages are gone: their addresses go to the home page.
 	@emailtpl path_regexp ^/email-templates(/.*)?$
 	redir @emailtpl https://tryclaritia.com/ 301
+
+	# Blog posts about scheduling tools, taken down with Scheduling (Dec 2026): their addresses go to the blog.
+	@schedposts path /blog/acuity-scheduling-alternatives /blog/acuity-scheduling-alternatives/ /blog/acuity-scheduling-pricing /blog/acuity-scheduling-pricing/ /blog/appointment-reminder-templates /blog/appointment-reminder-templates/ /blog/appointment-scheduling-google-calendar /blog/appointment-scheduling-google-calendar/ /blog/best-appointment-scheduling-software /blog/best-appointment-scheduling-software/ /blog/best-automated-scheduling-software /blog/best-automated-scheduling-software/ /blog/best-cal-com-alternatives /blog/best-cal-com-alternatives/ /blog/best-calendly-alternatives /blog/best-calendly-alternatives/ /blog/best-chili-piper-alternatives /blog/best-chili-piper-alternatives/ /blog/best-free-meeting-scheduler /blog/best-free-meeting-scheduler/ /blog/best-free-scheduling-software /blog/best-free-scheduling-software/ /blog/best-lead-follow-up-software /blog/best-lead-follow-up-software/ /blog/best-lead-routing-software /blog/best-lead-routing-software/ /blog/best-meeting-scheduler-for-outlook /blog/best-meeting-scheduler-for-outlook/ /blog/best-round-robin-scheduling-software /blog/best-round-robin-scheduling-software/ /blog/best-scheduling-software-for-sales-teams /blog/best-scheduling-software-for-sales-teams/ /blog/best-scheduling-software-small-business /blog/best-scheduling-software-small-business/ /blog/booking-form /blog/booking-form/ /blog/cal-com-vs-calendly /blog/cal-com-vs-calendly/ /blog/calendly-hubspot-integration /blog/calendly-hubspot-integration/ /blog/calendly-pricing /blog/calendly-pricing/ /blog/calendly-salesforce-integration /blog/calendly-salesforce-integration/ /blog/calendly-vs-acuity /blog/calendly-vs-acuity/ /blog/chili-piper-vs-calendly /blog/chili-piper-vs-calendly/ /blog/demo-request-form /blog/demo-request-form/ /blog/free-calendly-alternatives /blog/free-calendly-alternatives/ /blog/group-meeting-scheduler /blog/group-meeting-scheduler/ /blog/hubspot-lead-routing /blog/hubspot-lead-routing/ /blog/lead-qualification /blog/lead-qualification/ /blog/meeting-reminder-email /blog/meeting-reminder-email/ /blog/microsoft-teams-meeting-scheduler /blog/microsoft-teams-meeting-scheduler/ /blog/salesforce-lead-routing /blog/salesforce-lead-routing/ /blog/savvycal-vs-calendly /blog/savvycal-vs-calendly/ /blog/schedule-meetings-across-time-zones /blog/schedule-meetings-across-time-zones/ /blog/weighted-round-robin /blog/weighted-round-robin/ /blog/what-is-an-inbound-lead /blog/what-is-an-inbound-lead/ /blog/what-is-lead-routing /blog/what-is-lead-routing/ /blog/what-is-round-robin-scheduling /blog/what-is-round-robin-scheduling/ /blog/zoom-meeting-scheduler /blog/zoom-meeting-scheduler/
+	redir @schedposts https://tryclaritia.com/blog/ 301
 
 	# Booking pages live on the app (tryclaritia.com/booking/<name>, tryclaritia.com/book/<team>/<meeting>).
 	@booking path_regexp ^/(booking|book)(/.*)?$

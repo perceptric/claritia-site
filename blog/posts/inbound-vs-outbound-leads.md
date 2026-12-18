@@ -28,7 +28,7 @@ An inbound lead is a person who contacts your business first, for example by fil
 
 An outbound lead is a person your team contacts first, through cold email, calls, social messages or events. Inbound starts with the buyer's interest. Outbound starts with your choice of who to reach.
 
-For a closer look at the first kind, read [what an inbound lead is](/blog/what-is-an-inbound-lead).
+For a closer look at the first kind, read what an inbound lead is.
 
 ## Inbound vs outbound leads at a glance
 
@@ -192,4 +192,4 @@ Whatever your mix, inbound leads are the ones you can't keep waiting. Route each
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form that routes inbound leads and books the meeting on the spot.
 
-You can also read about [lead qualification](/blog/lead-qualification) or see how [Claritia meetings](/products/meetings) work.
+You can also read about lead qualification or see how [Claritia meetings](/products/meetings) work.

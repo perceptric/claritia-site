@@ -26,7 +26,7 @@ Below are 9 sales follow-up email templates for inbound leads, each with when to
 
 A sales follow-up email is a message you send to a lead after they take a step with you, such as asking for a demo, joining a call or getting a quote. It reminds them where things stand and asks for the next step. For inbound leads, that step is usually a booked meeting or a quick reply.
 
-Inbound leads came to you first, so your follow-up can be warm and direct. You don't need to explain who you are. You need to make the next step take less than a minute. If you're not sure which leads count as inbound, see [what an inbound lead is](/blog/what-is-an-inbound-lead).
+Inbound leads came to you first, so your follow-up can be warm and direct. You don't need to explain who you are. You need to make the next step take less than a minute. If you're not sure which leads count as inbound, see what an inbound lead is.
 
 ## What a good sales follow-up email includes
 
@@ -264,7 +264,7 @@ AI tools point out accounts showing buying signals, draft follow-ups and suggest
 
 It also records and transcribes meetings, reports on rep activity, and includes an AI agent named Chloe that can qualify leads and book meetings. Automated workflows that send email and SMS start on its Growth plan.
 
-For prices and a side-by-side look, see our list of the [best lead follow-up software](/blog/best-lead-follow-up-software).
+For prices and a side-by-side look, see our list of the best lead follow-up software.
 
 ## Questions
 
