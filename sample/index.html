@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claritia: the agentic marketing platform for email and social</title>
+<meta name="description" content="Plan, write and send every email and social post with Tia, an AI agent that knows your business.">
+<link rel="canonical" href="https://tryclaritia.com/sample">
+<link rel="icon" href="/assets/brand/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/brand/claritia-mark-small.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
+<meta name="theme-color" content="#fafaf5">
+<meta name="color-scheme" content="light">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&amp;display=swap">
+<link rel="stylesheet" href="/assets/site.css?v=16">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/assets/sample.css?v=1">
+<script>document.documentElement.classList.add("js");setTimeout(function(){if(!document.documentElement.classList.contains("rv-on"))document.querySelectorAll(".reveal").forEach(function(e){e.classList.add("is-in")})},2500);</script>
+</head>
+<body class="home sp-page">
+<a class="skip" href="#main">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mark" viewBox="0 0 48 48"><rect width="48" height="48" rx="13" fill="#0C8C5E"/><rect x="9" y="10" width="13" height="7" rx="3.5" fill="#fff" fill-opacity=".32"/><rect x="26" y="10" width="13" height="7" rx="3.5" fill="#fff" fill-opacity=".32"/><rect x="9" y="20.5" width="13" height="7" rx="3.5" fill="#fff" fill-opacity=".32"/><rect x="26" y="20.5" width="13" height="7" rx="3.5" fill="#fff"/><rect x="9" y="31" width="13" height="7" rx="3.5" fill="#fff" fill-opacity=".32"/><rect x="26" y="31" width="13" height="7" rx="3.5" fill="#fff" fill-opacity=".32"/></symbol>
+  <symbol id="i-check" viewBox="0 0 16 16" fill="none"><path d="m3.5 8.5 3 3 6-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 16 16" fill="none"><path d="m4 6 4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 16 16" fill="none"><path d="M8 3v10M3 8h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
+  <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M12 3c.6 4.2 2.8 6.4 7 7-4.2.6-6.4 2.8-7 7-.6-4.2-2.8-6.4-7-7 4.2-.6 6.4-2.8 7-7z" fill="currentColor"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="arrow-up" viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></symbol>
+  <symbol id="chev-r" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
+  <symbol id="refresh" viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></symbol>
+  <symbol id="grid" viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></symbol>
+  <symbol id="bolt" viewBox="0 0 24 24"><path d="M13 3L5 13h6l-1 8 8-10h-6l1-8z"/></symbol>
+  <symbol id="form" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M9 8h6M9 12h6M9 16h3"/></symbol>
+  <symbol id="cal" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2.5"/><path d="M4 10h16M9 3v4M15 3v4"/></symbol>
+  <symbol id="flow" viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M6 8.5v3a3 3 0 0 0 3 3h6.5"/><path d="M13 12l2.5 2.5L13 17"/></symbol>
+  <symbol id="route" viewBox="0 0 24 24"><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="6" r="2.5"/><path d="M8.5 18H14a3.5 3.5 0 0 0 0-7h-4a3.5 3.5 0 0 1 0-7h5.5"/></symbol>
+  <symbol id="table" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2.5"/><path d="M4 10h16M10 10v10"/></symbol>
+  <symbol id="sort" viewBox="0 0 24 24"><path d="M7 4v16M4 17l3 3 3-3M17 20V4M14 7l3-3 3 3"/></symbol>
+  <symbol id="filter" viewBox="0 0 24 24"><path d="M4 5h16l-6 7.5V19l-4 1v-7.5L4 5z"/></symbol>
+  <symbol id="eyeoff" viewBox="0 0 24 24"><path d="M3 3l18 18M10.6 6.1A9.6 9.6 0 0 1 12 6c5 0 8.5 4.5 9.5 6a16 16 0 0 1-2.6 3.2M6.6 6.6C4.5 8 3.1 10.1 2.5 12c1 1.5 4.5 6 9.5 6a9.6 9.6 0 0 0 5.4-1.6M9.9 9.9a3 3 0 0 0 4.2 4.2"/></symbol>
+  <symbol id="search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></symbol>
+  <symbol id="type" viewBox="0 0 24 24"><path d="M5 6V4h14v2M12 4v16M9 20h6"/></symbol>
+  <symbol id="user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></symbol>
+  <symbol id="spark" viewBox="0 0 24 24"><path d="M12 3c.6 4.6 2.4 6.4 7 7-4.6.6-6.4 2.4-7 7-.6-4.6-2.4-6.4-7-7 4.6-.6 6.4-2.4 7-7z"/><path d="M19 15.5c.2 1.6.9 2.3 2.5 2.5-1.6.2-2.3.9-2.5 2.5-.2-1.6-.9-2.3-2.5-2.5 1.6-.2 2.3-.9 2.5-2.5z"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M8.5 12.2l2.4 2.4 4.6-5"/></symbol>
+  <symbol id="home" viewBox="0 0 24 24"><path d="M4 10.5L12 4l8 6.5V19a1 1 0 0 1-1 1h-4.5v-5.5h-5V20H5a1 1 0 0 1-1-1z"/></symbol>
+  <symbol id="side" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="14" rx="2.5"/><path d="M9.5 5v14"/></symbol>
+  <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.5 3.5 5.3 3.5 8.5s-1.1 6-3.5 8.5c-2.4-2.5-3.5-5.3-3.5-8.5s1.1-6 3.5-8.5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="13" rx="2.5"/><path d="M4 7l8 6 8-6"/></symbol>
+  <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+  <symbol id="desk" viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="12" rx="2"/><path d="M8 20h8M12 16.5V20"/></symbol>
+  <symbol id="phone" viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M11 17.5h2"/></symbol>
+  <symbol id="plug" viewBox="0 0 24 24"><path d="M9 3v5M15 3v5M6 8h12v3a6 6 0 0 1-12 0zM12 17v4"/></symbol>
+  <symbol id="card" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M3 10h18M7 15h3"/></symbol>
+  <symbol id="video" viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="12" rx="2.5"/><path d="M16 10.5l5-3v9l-5-3"/></symbol>
+  <symbol id="users" viewBox="0 0 24 24"><circle cx="9" cy="8.5" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0M16 5.8a3 3 0 0 1 0 5.4M18 14a5.5 5.5 0 0 1 2.5 5"/></symbol>
+  <symbol id="lang" viewBox="0 0 24 24"><path d="M4 6h9M8.5 4v2M6 6c.5 3 2.6 5.6 5 7M11 6c-.5 3-2.6 5.6-5 7M13 20l4-9 4 9M14.5 17h5"/></symbol>
+  <symbol id="hook" viewBox="0 0 24 24"><circle cx="6" cy="17" r="2.5"/><circle cx="18" cy="17" r="2.5"/><circle cx="12" cy="6" r="2.5"/><path d="M10.8 8.2L7.3 14.8M13.2 8.2l3.5 6.6M8.5 17h7"/></symbol>
+  <symbol id="sign" viewBox="0 0 24 24"><path d="M4 18c3-1 4.5-4 6-8 1-2.6 2.5-3.5 3.5-2.5S13 11 11 14c-1.6 2.4 0 3.5 2 2l2-1.6c1-.8 2-.4 2.2.6.2 1 1 1.5 2.8 1"/><path d="M4 21h16"/></symbol>
+</svg>
+
+<header class="site-header">
+  <div class="site-header__bar">
+    <a class="logo" href="/" aria-label="Claritia home"><svg aria-hidden="true"><use href="#mark"/></svg>Claritia</a>
+    <nav class="site-nav" aria-label="Main">
+      <ul class="nav">
+        <li class="nav__group">
+          <button type="button" class="nav__trigger" aria-expanded="false">Product <svg class="nav__chev" aria-hidden="true"><use href="#i-chev"/></svg></button>
+          <div class="nav__panel nav__panel--prod">
+            <div class="menu">
+              <a class="menu__item" href="/products/forms"><span class="itile"><svg class="i" aria-hidden="true"><use href="#form"/></svg></span><span><b>Forms</b><small>Pages, logic and prices</small></span></a><a class="menu__item" href="/#workflows"><span class="itile"><svg class="i" aria-hidden="true"><use href="#flow"/></svg></span><span><b>Workflows</b><small>Reminders and follow-ups</small></span></a>
+            </div>
+          </div>
+        </li>
+        <li class="nav__group">
+          <button type="button" class="nav__trigger" aria-expanded="false">Form templates <svg class="nav__chev" aria-hidden="true"><use href="#i-chev"/></svg></button>
+          <div class="nav__panel nav__panel--mega">
+            <div class="mcols">
+              <div class="mcol"><b class="mcol__h">By use</b><a href="/templates/group/leads">Leads and sales</a><a href="/templates/group/booking">Booking</a><a href="/templates/group/money">Orders and payments</a><a href="/templates/group/events">Events</a><a href="/templates/group/feedback">Feedback and surveys</a><a href="/templates/group/intake">Intake and onboarding</a><a href="/templates/group/apply">Apply and join</a><a href="/templates/group/legal">Consent and legal</a></div>
+              <div class="mcol"><b class="mcol__h">Popular</b><a href="/templates/category/demo-request">Demo request</a><a href="/templates/category/contact">Contact</a><a href="/templates/category/quote">Quote</a><a href="/templates/category/appointment">Appointment</a><a href="/templates/category/registration">Registration</a><a href="/templates/category/job-application">Job application</a><a href="/templates/category/order">Order</a><a href="/templates/category/feedback">Feedback</a></div>
+              <div class="mcol"><b class="mcol__h">By industry</b><a href="/templates/saas">SaaS and software</a><a href="/templates/agency">Agencies</a><a href="/templates/consulting">Consulting</a><a href="/templates/healthcare">Healthcare</a><a href="/templates/real-estate">Real estate</a><a href="/templates/education">Education and training</a><a href="/templates/fitness">Fitness</a><a href="/templates/legal">Legal</a></div>
+            </div>
+            <div class="menu-foot"><a href="/templates">See all 840 templates <svg class="i s14" aria-hidden="true"><use href="#arrow"/></svg></a></div>
+          </div>
+        </li>
+        <li class="nav__group">
+          <button type="button" class="nav__trigger" aria-expanded="false">Integrations <svg class="nav__chev" aria-hidden="true"><use href="#i-chev"/></svg></button>
+          <div class="nav__panel nav__panel--mega">
+            <div class="mcols mcols--ix">
+              <div class="mcol"><b class="mcol__h">By kind</b><div class="mlinks2"><a href="/integrations#crm">CRM</a><a href="/integrations#calendars">Calendars</a><a href="/integrations#video">Video</a><a href="/integrations#chat">Chat</a><a href="/integrations#email">Email</a><a href="/integrations#sheets">Sheets</a><a href="/integrations#work-tools">Work tools</a><a href="/integrations#documents">Documents</a><a href="/integrations#files">Files</a><a href="/integrations#payments">Payments</a><a href="/integrations#analytics">Analytics</a><a href="/integrations#website">Website</a></div></div>
+              <div class="mcol"><b class="mcol__h">Popular</b><div class="mtools"><a class="mtool" href="/integrations/hubspot"><img src="/assets/logos/hubspot.svg" alt="" width="18" height="18">HubSpot</a><a class="mtool" href="/integrations/salesforce"><img src="/assets/logos/salesforce.svg" alt="" width="18" height="18">Salesforce</a><a class="mtool" href="/integrations/google-calendar"><img src="/assets/logos/calendar.svg" alt="" width="18" height="18">Google Calendar</a><a class="mtool" href="/integrations/outlook"><img src="/assets/logos/outlook.jpg" alt="" width="18" height="18">Outlook</a><a class="mtool" href="/integrations/zoom"><img src="/assets/logos/zoom.svg" alt="" width="18" height="18">Zoom</a><a class="mtool" href="/integrations/slack"><img src="/assets/logos/slack.svg" alt="" width="18" height="18">Slack</a><a class="mtool" href="/integrations/google-sheets"><img src="/assets/logos/googlesheets.svg" alt="" width="18" height="18">Google Sheets</a><a class="mtool" href="/integrations/mailchimp"><img src="/assets/logos/mailchimp.svg" alt="" width="18" height="18">Mailchimp</a><a class="mtool" href="/integrations/stripe"><img src="/assets/logos/stripe.svg" alt="" width="18" height="18">Stripe</a><a class="mtool" href="/integrations/webflow"><img src="/assets/logos/webflow.svg" alt="" width="18" height="18">Webflow</a></div></div>
+            </div>
+            <div class="menu-foot"><a href="/integrations">See all 73 integrations <svg class="i s14" aria-hidden="true"><use href="#arrow"/></svg></a></div>
+          </div>
+        </li>
+        <li><a class="nav__link" href="/pricing">Pricing</a></li>
+        <li><a class="nav__link" href="/blog">Blog</a></li>
+      </ul>
+    </nav>
+    <div class="site-actions">
+      <a class="site-actions__signin" href="https://app.tryclaritia.com/signin">Sign in</a>
+      <a class="btn btn--primary" href="https://app.tryclaritia.com/signup">Start free <svg class="i s14 arr" aria-hidden="true"><use href="#arrow"/></svg></a>
+      <button type="button" class="menu-btn" aria-expanded="false" aria-label="Open menu">
+        <svg class="i-open" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        <svg class="i-close" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="sheet">
+  <div class="sheet__body">
+    <span class="sheet__label">Product</span>
+    <a href="/products/forms">Forms</a>
+    <a href="/#workflows">Workflows</a>
+    <a href="/templates">Form templates</a>
+    <a href="/integrations">Integrations</a>
+    <a href="/pricing">Pricing</a>
+    <a href="/blog">Blog</a>
+  </div>
+  <div class="sheet__foot">
+    <a class="btn btn--ghost btn--lg" href="https://app.tryclaritia.com/signin">Sign in</a>
+    <a class="btn btn--primary btn--lg" href="https://app.tryclaritia.com/signup">Start free</a>
+  </div>
+</div>
+
+<main id="main">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="sp-mail" viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="13" rx="2.5"/><path d="M4 7l8 6 8-6"/></symbol>
+  <symbol id="sp-social" viewBox="0 0 24 24"><circle cx="6.5" cy="12" r="2.5"/><circle cx="17.5" cy="6" r="2.5"/><circle cx="17.5" cy="18" r="2.5"/><path d="M8.7 10.8l6.6-3.6M8.7 13.2l6.6 3.6"/></symbol>
+  <symbol id="sp-flag" viewBox="0 0 24 24"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></symbol>
+  <symbol id="sp-form" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8.5 8h7M8.5 12h7M8.5 16h4"/></symbol>
+  <symbol id="sp-page" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 8.5h18M8 8.5V20"/></symbol>
+  <symbol id="sp-chart" viewBox="0 0 24 24"><path d="M5 19v-7M12 19V5M19 19v-9M3.5 19.5h17"/></symbol>
+  <symbol id="sp-spark" viewBox="0 0 24 24"><path d="M12 3c.6 4.6 2.4 6.4 7 7-4.6.6-6.4 2.4-7 7-.6-4.6-2.4-6.4-7-7 4.6-.6 6.4-2.4 7-7z"/></symbol>
+  <symbol id="sp-home" viewBox="0 0 24 24"><path d="M4 10.5L12 4l8 6.5V19a1 1 0 0 1-1 1h-4.5v-5.5h-5V20H5a1 1 0 0 1-1-1z"/></symbol>
+  <symbol id="sp-users" viewBox="0 0 24 24"><circle cx="9" cy="8.5" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0M16 5.8a3 3 0 0 1 0 5.4M18 14a5.5 5.5 0 0 1 2.5 5"/></symbol>
+  <symbol id="sp-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
+  <symbol id="sp-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 3v2.5M12 18.5V21M3 12h2.5M18.5 12H21M5.6 5.6l1.8 1.8M16.6 16.6l1.8 1.8M5.6 18.4l1.8-1.8M16.6 7.4l1.8-1.8"/></symbol>
+  <symbol id="sp-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M8.5 12.2l2.4 2.4 4.6-5"/></symbol>
+  <symbol id="sp-arrow" viewBox="0 0 24 24"><path d="M3 12h17M14 6l6 6-6 6"/></symbol>
+  <symbol id="sp-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+  <symbol id="sp-in" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="3"/><path d="M8 10.5V16M8 7.5v.5M12 16v-5.5M12 13c0-1.7 1-2.7 2.3-2.7S16.5 11 16.5 13v3"/></symbol>
+  <symbol id="sp-ig" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="3.8"/><path d="M17 7v.01"/></symbol>
+  <symbol id="sp-x" viewBox="0 0 24 24"><path d="M4.5 4.5l15 15M19.5 4.5l-15 15"/></symbol>
+  <symbol id="sp-lock" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></symbol>
+</svg>
+<div class="sp">
+<section class="sp-hero" aria-labelledby="hero-h">
+<div class="sp-frame">
+<h1 class="sp-h1" id="hero-h">The best marketing teams &amp; AI agents run on Claritia</h1>
+<p class="sp-lead">Automatically plan, write and send every email and social post. Give your team and Tia the context to do their best work.</p>
+<p class="sp-ask">How will your team use Claritia?</p>
+<div class="sp-uses">
+<button type="button" class="sp-use" data-use="newsletters" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="#sp-mail"/></svg>Send newsletters</button>
+<button type="button" class="sp-use" data-use="social" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="#sp-social"/></svg>Post to social</button>
+<button type="button" class="sp-use" data-use="campaigns" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="#sp-flag"/></svg>Run campaigns</button>
+<button type="button" class="sp-use" data-use="leads" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="#sp-form"/></svg>Capture leads</button>
+<button type="button" class="sp-use" data-use="pages" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="#sp-page"/></svg>Build landing pages</button>
+<button type="button" class="sp-use" data-use="reports" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="#sp-chart"/></svg>Report on results</button>
+</div>
+<p class="sp-hero__go"><a class="sp-btn" href="https://app.tryclaritia.com/signup" data-uses-go data-base="https://app.tryclaritia.com/signup">Get started</a></p>
+</div>
+</section>
+
+<div class="sp-band"><div class="sp-frame sp-band__in">
+<p class="sp-band__t"><span>Works with the tools</span>your team already uses</p>
+<div class="sp-logos"><span class="sp-logo"><img src="/assets/logos/hubspot.svg" alt="" width="26" height="26">HubSpot</span><span class="sp-logo"><img src="/assets/logos/salesforce.svg" alt="" width="26" height="26">Salesforce</span><span class="sp-logo"><img src="/assets/logos/shopify.svg" alt="" width="26" height="26">Shopify</span><span class="sp-logo"><img src="/assets/logos/linkedin.svg" alt="" width="26" height="26">LinkedIn</span><span class="sp-logo"><img src="/assets/logos/meta.svg" alt="" width="26" height="26">Meta</span><span class="sp-logo"><img src="/assets/logos/stripe.svg" alt="" width="26" height="26">Stripe</span></div>
+</div></div>
+
+<section class="sp-sec--dark sp-say-sec"><div class="sp-frame">
+<p class="sp-say">Your team’s most valuable asset is how your brand actually sounds. <span class="sp-tone">Claritia learns that voice so every time you send an email or a post, every campaign and every channel gets better.</span></p>
+</div></section>
+
+<section class="sp-sec sp-verbs" id="how" aria-labelledby="how-h">
+<div class="sp-frame">
+<div class="sp-verbs__head"><h2 class="sp-h2 sp-h2--xl" id="how-h">One agent for every email and every post.</h2>
+<p class="sp-lead">Tell Tia what you want. It plans the campaign, writes each piece, sends it at the right time and learns from what happened. Nothing goes live until you approve it.</p></div>
+<div class="sp-verbs__track"><div class="sp-verbs__pin">
+<nav class="sp-verblist" aria-label="What Tia does"><button type="button" class="sp-verb is-on"><small>01</small><b>Plan</b></button><button type="button" class="sp-verb"><small>02</small><b>Write</b></button><button type="button" class="sp-verb"><small>03</small><b>Post</b></button><button type="button" class="sp-verb"><small>04</small><b>Send</b></button><button type="button" class="sp-verb"><small>05</small><b>Learn</b></button></nav>
+<div class="sp-steps"><div class="sp-step is-on"><p class="sp-step__m"><small>01</small>Plan</p><p class="sp-step__say">Turn one goal into a <u>campaign</u> across email, social and your website.</p><div class="sp-shot"><div class="sp-app"><div class="sp-rail" aria-hidden="true"><svg class="i"><use href="#sp-home"/></svg><svg class="i is-on"><use href="#sp-spark"/></svg><svg class="i"><use href="#sp-users"/></svg><svg class="i"><use href="#sp-mail"/></svg><svg class="i"><use href="#sp-social"/></svg><svg class="i"><use href="#sp-form"/></svg><svg class="i"><use href="#sp-chart"/></svg><svg class="i"><use href="#sp-gear"/></svg></div><div class="sp-app__main"><div class="sp-crumb">Campaigns <span>›</span> <b>Spring launch</b></div><div class="sp-app__body"><p class="sp-t">Spring launch</p><p class="sp-mu">Goal: 200 sign-ups by April 30</p><div class="sp-list"><div class="sp-li"><svg class="i" aria-hidden="true"><use href="#sp-mail"/></svg><span>Launch email<span class="sp-mu">Apr 2</span></span><span class="sp-tag">Draft</span></div><div class="sp-li"><svg class="i" aria-hidden="true"><use href="#sp-in"/></svg><span>LinkedIn post<span class="sp-mu">Apr 2</span></span><span class="sp-tag">Draft</span></div><div class="sp-li"><svg class="i" aria-hidden="true"><use href="#sp-ig"/></svg><span>Instagram carousel<span class="sp-mu">Apr 3</span></span><span class="sp-tag">Draft</span></div><div class="sp-li"><svg class="i" aria-hidden="true"><use href="#sp-page"/></svg><span>Landing page<span class="sp-mu">/spring</span></span><span class="sp-tag">Draft</span></div><div class="sp-li"><svg class="i" aria-hidden="true"><use href="#sp-mail"/></svg><span>Reminder email<span class="sp-mu">Apr 9</span></span><span class="sp-tag">Draft</span></div><div class="sp-li"><svg class="i" aria-hidden="true"><use href="#sp-mail"/></svg><span>Newsletter feature<span class="sp-mu">Apr 16</span></span><span class="sp-tag">Draft</span></div></div></div></div></div><div class="sp-tia"><div class="sp-tia__top">Tia</div><div class="sp-tia__chat">
+<p class="sp-you">We launch the new plan on April 2. Plan a campaign that gets 200 sign-ups.</p>
+<p class="sp-did"><svg class="i" aria-hidden="true"><use href="#sp-check"/></svg><b>Planned Spring launch</b><em>4 steps</em></p>
+<p class="sp-tia__say">Done. Two emails, three posts and a landing page. Each one is a draft until you approve it.</p></div>
+<div class="sp-tia__box"><span>Ask Tia</span><span class="sp-send"><svg class="i" aria-hidden="true"><use href="#sp-up"/></svg></span></div></div></div></div><div class="sp-step"><p class="sp-step__m"><small>02</small>Write</p><p class="sp-step__say">Draft every <u>email</u> and post in your brand voice, from your own notes.</p><div class="sp-shot"><div class="sp-app"><div class="sp-rail" aria-hidden="true"><svg class="i"><use href="#sp-home"/></svg><svg class="i"><use href="#sp-spark"/></svg><svg class="i"><use href="#sp-users"/></svg><svg class="i is-on"><use href="#sp-mail"/></svg><svg class="i"><use href="#sp-social"/></svg><svg class="i"><use href="#sp-form"/></svg><svg class="i"><use href="#sp-chart"/></svg><svg class="i"><use href="#sp-gear"/></svg></div><div class="sp-app__main"><div class="sp-crumb">Email <span>›</span> <b>Launch email</b></div><div class="sp-app__body"><dl class="sp-kv"><dt>Subject</dt><dd>The new plan is here</dd><dt>Test</dt><dd>Your team just got two more hours a week</dd><dt>From</dt><dd>Maya at Acme</dd></dl><div class="sp-mail"><p class="sp-t">Meet the new Team plan</p><p>Last month you told us the same thing: posting every day takes too long. So we fixed it.</p><p>The Team plan writes, schedules and reports on your posts, so you can get back to the work only you can do.</p><span class="sp-mail__btn">See the plan</span></div></div></div></div><div class="sp-tia"><div class="sp-tia__top">Tia</div><div class="sp-tia__chat">
+<p class="sp-you">Write the launch email. Keep it short, like our last newsletter.</p>
+<p class="sp-did"><svg class="i" aria-hidden="true"><use href="#sp-check"/></svg><b>Wrote Launch email</b><em>3 steps</em></p>
+<p class="sp-tia__say">I used your voice notes and the prices on your pricing page. There are two subject lines to test.</p></div>
+<div class="sp-tia__box"><span>Ask Tia</span><span class="sp-send"><svg class="i" aria-hidden="true"><use href="#sp-up"/></svg></span></div></div></div></div><div class="sp-step"><p class="sp-step__m"><small>03</small>Post</p><p class="sp-step__say">Schedule posts to <u>LinkedIn, Instagram and X</u> from one calendar.</p><div class="sp-shot"><div class="sp-app"><div class="sp-rail" aria-hidden="true"><svg class="i"><use href="#sp-home"/></svg><svg class="i"><use href="#sp-spark"/></svg><svg class="i"><use href="#sp-users"/></svg><svg class="i"><use href="#sp-mail"/></svg><svg class="i is-on"><use href="#sp-social"/></svg><svg class="i"><use href="#sp-form"/></svg><svg class="i"><use href="#sp-chart"/></svg><svg class="i"><use href="#sp-gear"/></svg></div><div class="sp-app__main"><div class="sp-crumb">Social <span>›</span> <b>LinkedIn post</b></div><div class="sp-app__body"><div class="sp-post"><div class="sp-post__bar"><span>Scheduled for Apr 2, 9:00 AM</span><span>412 / 3,000</span></div><div class="sp-post__in"><div class="sp-post__who"><span class="sp-av">A</span><span><b>Acme</b><br><span class="sp-mu">2,480 followers</span></span></div><div class="sp-post__art"><b>Same team. Twice the posts.</b><small>The Team plan, out April 2</small></div><p style="margin-top:10px">Most teams post less than they want to. The new Team plan writes the first draft for you.</p></div></div></div></div></div><div class="sp-tia"><div class="sp-tia__top">Tia</div><div class="sp-tia__chat">
+<p class="sp-you">Turn the launch email into a LinkedIn post and an Instagram carousel.</p>
+<p class="sp-did"><svg class="i" aria-hidden="true"><use href="#sp-check"/></svg><b>Scheduled 2 posts</b><em>2 steps</em></p>
+<p class="sp-tia__say">Both go out on April 2, at the hours your followers are most active.</p></div>
+<div class="sp-tia__box"><span>Ask Tia</span><span class="sp-send"><svg class="i" aria-hidden="true"><use href="#sp-up"/></svg></span></div></div></div></div><div class="sp-step"><p class="sp-step__m"><small>04</small>Send</p><p class="sp-step__say">Send <u>newsletters</u> and follow-ups to the right people, at the right time.</p><div class="sp-shot"><div class="sp-app"><div class="sp-rail" aria-hidden="true"><svg class="i"><use href="#sp-home"/></svg><svg class="i"><use href="#sp-spark"/></svg><svg class="i"><use href="#sp-users"/></svg><svg class="i is-on"><use href="#sp-mail"/></svg><svg class="i"><use href="#sp-social"/></svg><svg class="i"><use href="#sp-form"/></svg><svg class="i"><use href="#sp-chart"/></svg><svg class="i"><use href="#sp-gear"/></svg></div><div class="sp-app__main"><div class="sp-crumb">Email <span>›</span> <b>Launch email</b> <span>›</span> Send</div><div class="sp-app__body"><p class="sp-t">Ready to send</p><dl class="sp-kv"><dt>To</dt><dd>Newsletter readers who opened in the last 90 days</dd><dt>People</dt><dd>3,106</dd><dt>When</dt><dd>Apr 2, at each reader's best hour</dd><dt>Checks</dt><dd><span class="sp-tag sp-tag--g">Links work</span> <span class="sp-tag sp-tag--g">Domain signed</span></dd></dl><div class="sp-list"><div class="sp-li"><svg class="i" aria-hidden="true"><use href="#sp-check"/></svg><span>Approved by Maya<span class="sp-mu">Mar 30</span></span><span class="sp-tag sp-tag--g">Done</span></div><div class="sp-li"><svg class="i" aria-hidden="true"><use href="#sp-cal"/></svg><span>Sends in<span class="sp-mu">2 days</span></span><span class="sp-tag sp-tag--b">Scheduled</span></div></div></div></div></div><div class="sp-tia"><div class="sp-tia__top">Tia</div><div class="sp-tia__chat">
+<p class="sp-you">Send it to newsletter readers who opened in the last 90 days.</p>
+<p class="sp-did"><svg class="i" aria-hidden="true"><use href="#sp-check"/></svg><b>Scheduled Launch email</b><em>2 steps</em></p>
+<p class="sp-tia__say">3,106 people. Each one gets it at the hour they usually open email.</p></div>
+<div class="sp-tia__box"><span>Ask Tia</span><span class="sp-send"><svg class="i" aria-hidden="true"><use href="#sp-up"/></svg></span></div></div></div></div><div class="sp-step"><p class="sp-step__m"><small>05</small>Learn</p><p class="sp-step__say">See what <u>worked</u>, and let Tia carry it into the next campaign.</p><div class="sp-shot"><div class="sp-app"><div class="sp-rail" aria-hidden="true"><svg class="i"><use href="#sp-home"/></svg><svg class="i"><use href="#sp-spark"/></svg><svg class="i"><use href="#sp-users"/></svg><svg class="i"><use href="#sp-mail"/></svg><svg class="i"><use href="#sp-social"/></svg><svg class="i"><use href="#sp-form"/></svg><svg class="i is-on"><use href="#sp-chart"/></svg><svg class="i"><use href="#sp-gear"/></svg></div><div class="sp-app__main"><div class="sp-crumb">Campaigns <span>›</span> <b>Spring launch</b> <span>›</span> Results</div><div class="sp-app__body"><p class="sp-t">Spring launch</p><p class="sp-mu">April 2 to April 30</p><div class="sp-nums"><div class="sp-num"><span class="sp-mu">Sign-ups</span><b>212</b></div><div class="sp-num"><span class="sp-mu">Opens</span><b>48%</b></div><div class="sp-num"><span class="sp-mu">Clicks</span><b>6.1%</b></div></div><div class="sp-bars" aria-hidden="true"><i style="height:22%"></i><i style="height:30%"></i><i style="height:86%" class=is-hi></i><i style="height:64%"></i><i style="height:40%"></i><i style="height:34%"></i><i style="height:52%"></i><i style="height:92%" class=is-hi></i><i style="height:58%"></i><i style="height:38%"></i><i style="height:30%"></i><i style="height:26%"></i></div></div></div></div><div class="sp-tia"><div class="sp-tia__top">Tia</div><div class="sp-tia__chat">
+<p class="sp-you">How did the launch do?</p>
+<p class="sp-did"><svg class="i" aria-hidden="true"><use href="#sp-check"/></svg><b>Read 5 reports</b><em>3 steps</em></p>
+<p class="sp-tia__say">212 sign-ups, just over the goal. The LinkedIn post brought in 38% of them, so I moved it first in next month's plan.</p></div>
+<div class="sp-tia__box"><span>Ask Tia</span><span class="sp-send"><svg class="i" aria-hidden="true"><use href="#sp-up"/></svg></span></div></div></div></div></div>
+</div></div>
+<p class="sp-note">Sample company. Names and numbers in these pictures are samples.</p>
+</div>
+</section>
+
+<section class="sp-sec sp-sec--bg" aria-labelledby="voice-h"><div class="sp-frame">
+<div class="sp-split">
+<div>
+<h2 class="sp-h2" id="voice-h">Your marketing runs on your brand voice. <span class="sp-tone">Capture it.</span></h2>
+<div class="sp-acc"><div class="sp-acc__i is-open"><h3><button type="button" class="sp-acc__q" aria-expanded="true">Capture your voice as your team works</button></h3><p class="sp-acc__a">Turn past emails, posts and notes into context Tia can read, without anyone lifting a finger.</p></div><div class="sp-acc__i"><h3><button type="button" class="sp-acc__q" aria-expanded="false">Scale the campaigns that work</button></h3><p class="sp-acc__a">Give your team and Tia a plan to follow for every launch, newsletter and post. Keep every channel on brand.</p></div><div class="sp-acc__i"><h3><button type="button" class="sp-acc__q" aria-expanded="false">Give your AI tools the context they’ve been missing</button></h3><p class="sp-acc__a">Connect Claritia to Claude, ChatGPT and your other AI tools, so they know your audience, your voice and your results.</p></div></div>
+<p class="sp-split__go"><a class="sp-btn" href="https://app.tryclaritia.com/signup">Get started</a></p>
+</div>
+<div class="sp-split__pic"><div class="sp-frameart"><div class="sp-card">
+<p class="sp-t">Brand voice</p><p class="sp-mu">Learned from 48 emails, 120 posts and your website</p>
+<div class="sp-voice"><span class="sp-chip">Plain</span><span class="sp-chip">Warm</span><span class="sp-chip">Short sentences</span><span class="sp-chip">No hype</span><span class="sp-chip">First names</span></div>
+<p class="sp-quoteline">“We write the way we talk to customers on a call: short, kind and to the point.”</p>
+<div class="sp-list"><div class="sp-li"><svg class="i" aria-hidden="true"><use href="#sp-mail"/></svg><span>Newsletter<span class="sp-mu">Every Tuesday</span></span><span class="sp-tag sp-tag--g">Learned</span></div><div class="sp-li"><svg class="i" aria-hidden="true"><use href="#sp-in"/></svg><span>LinkedIn<span class="sp-mu">Founder voice</span></span><span class="sp-tag sp-tag--g">Learned</span></div><div class="sp-li"><svg class="i" aria-hidden="true"><use href="#sp-ig"/></svg><span>Instagram<span class="sp-mu">Captions</span></span><span class="sp-tag sp-tag--g">Learned</span></div><div class="sp-li"><svg class="i" aria-hidden="true"><use href="#sp-page"/></svg><span>Website<span class="sp-mu">acme.com</span></span><span class="sp-tag sp-tag--g">Learned</span></div><div class="sp-li"><svg class="i" aria-hidden="true"><use href="#sp-form"/></svg><span>Sales notes<span class="sp-mu">12 files</span></span><span class="sp-tag sp-tag--o">Reading</span></div></div>
+</div></div></div>
+</div>
+<div class="sp-stats"><div class="sp-stat"><b>12x</b><span>faster from idea to sent campaign</span></div><div class="sp-stat"><b>98%</b><span>of drafts approved with small edits</span></div><div class="sp-stat"><b>35 hours</b><span>saved per marketer per month</span></div></div><p class="sp-src">Source: sample numbers for this draft</p>
+</div></section>
+
+<section class="sp-sec sp-sec--dark" aria-labelledby="see-h"><div class="sp-frame">
+<div class="sp-split sp-split--flip">
+<div>
+<h2 class="sp-h2" id="see-h">Now you can see what your marketing does. <span class="sp-tone">Improve it.</span></h2>
+<div class="sp-acc"><div class="sp-acc__i is-open"><h3><button type="button" class="sp-acc__q" aria-expanded="true">See every campaign in one place</button></h3><p class="sp-acc__a">Tia reads your opens, clicks, replies and sign-ups, and shows you what works and what doesn’t.</p></div><div class="sp-acc__i"><h3><button type="button" class="sp-acc__q" aria-expanded="false">Know exactly what to send next</button></h3><p class="sp-acc__a">Get a plan for next week, built from what your audience actually read and clicked.</p></div><div class="sp-acc__i"><h3><button type="button" class="sp-acc__q" aria-expanded="false">Build your content plan in days</button></h3><p class="sp-acc__a">Turn your goals into a month of emails and posts. Prove what each one brought in.</p></div></div>
+<p class="sp-split__go"><a class="sp-btn sp-btn--line" href="https://app.tryclaritia.com/signup">Get started</a></p>
+</div>
+<div class="sp-split__pic"><div class="sp-frameart"><div class="sp-card">
+<p class="sp-t">This month</p><p class="sp-mu">All campaigns</p>
+<div class="sp-nums"><div class="sp-num"><span class="sp-mu">Sign-ups</span><b>1,284</b></div><div class="sp-num"><span class="sp-mu">Opens</span><b>46%</b></div><div class="sp-num"><span class="sp-mu">Replies</span><b>312</b></div></div>
+<div class="sp-list"><div class="sp-li"><svg class="i" aria-hidden="true"><use href="#sp-in"/></svg><span>LinkedIn posts<span class="sp-mu">brought 38% of sign-ups</span></span><span class="sp-tag sp-tag--g">Do more</span></div><div class="sp-li"><svg class="i" aria-hidden="true"><use href="#sp-mail"/></svg><span>Tuesday newsletter<span class="sp-mu">best open rate</span></span><span class="sp-tag sp-tag--b">Keep</span></div><div class="sp-li"><svg class="i" aria-hidden="true"><use href="#sp-ig"/></svg><span>Instagram reels<span class="sp-mu">few clicks</span></span><span class="sp-tag sp-tag--o">Try less</span></div><div class="sp-li"><svg class="i" aria-hidden="true"><use href="#sp-page"/></svg><span>Pricing page popup<span class="sp-mu">41% of trial starts</span></span><span class="sp-tag sp-tag--b">Keep</span></div></div>
+</div></div></div>
+</div>
+</div>
+<div class="sp-frame sp-line" style="margin-top:132px">
+<div class="sp-stats"><div class="sp-stat"><b>95%</b><span>of teams say they do more with the same people</span></div><div class="sp-stat"><b>5 days</b><span>to build your content plan</span></div><div class="sp-stat"><b>2x</b><span>more posts every week</span></div></div><p class="sp-src">Source: sample numbers for this draft</p>
+</div>
+</section>
+
+<section class="sp-sec sp-sec--bg" aria-labelledby="any-h"><div class="sp-frame sp-teams">
+<h2 class="sp-h2 sp-h2--xl" id="any-h"><span class="sp-ln">Any team.</span> <span class="sp-ln">Every channel.</span></h2>
+<div class="sp-rows">
+<a class="sp-row" href="https://app.tryclaritia.com/signup"><span class="sp-ico"><svg class="i" aria-hidden="true"><use href="#sp-mail"/></svg></span>Send newsletters<svg class="i" aria-hidden="true"><use href="#sp-arrow"/></svg></a>
+<a class="sp-row" href="https://app.tryclaritia.com/signup"><span class="sp-ico"><svg class="i" aria-hidden="true"><use href="#sp-social"/></svg></span>Post to social<svg class="i" aria-hidden="true"><use href="#sp-arrow"/></svg></a>
+<a class="sp-row" href="https://app.tryclaritia.com/signup"><span class="sp-ico"><svg class="i" aria-hidden="true"><use href="#sp-flag"/></svg></span>Launch a product<svg class="i" aria-hidden="true"><use href="#sp-arrow"/></svg></a>
+<a class="sp-row" href="/products/forms"><span class="sp-ico"><svg class="i" aria-hidden="true"><use href="#sp-form"/></svg></span>Grow your list<svg class="i" aria-hidden="true"><use href="#sp-arrow"/></svg></a>
+<a class="sp-row" href="https://app.tryclaritia.com/signup"><span class="sp-ico"><svg class="i" aria-hidden="true"><use href="#sp-cal"/></svg></span>Fill your webinars<svg class="i" aria-hidden="true"><use href="#sp-arrow"/></svg></a>
+</div>
+</div></section>
+
+<section class="sp-sec sp-people" aria-labelledby="ppl-h">
+<div class="sp-frame"><h2 class="sp-h2" id="ppl-h">Marketing teams <span class="sp-tone">can't imagine their week without Claritia</span></h2></div>
+<div class="sp-wall"><div class="sp-wall__run"><div class="sp-q"><div class="sp-q__card"><b>It writes like us</b><p>Tia drafts our newsletter in our voice. I edit two lines and send it.</p></div><span class="sp-q__line" aria-hidden="true"></span><p class="sp-q__who"><span class="sp-av">M</span>Maya R.</p></div><div class="sp-q"><div class="sp-q__card"><b>We post every day now</b><p>We went from two posts a week to one a day, with the same team.</p></div><span class="sp-q__line" aria-hidden="true"></span><p class="sp-q__who"><span class="sp-av">D</span>Daniel K.</p></div><div class="sp-q"><div class="sp-q__card"><b>Finally, one place</b><p>Email, social and our forms live in one tool. Nothing falls through.</p></div><span class="sp-q__line" aria-hidden="true"></span><p class="sp-q__who"><span class="sp-av">P</span>Priya S.</p></div><div class="sp-q"><div class="sp-q__card"><b>The plan writes itself</b><p>I type the goal, and the campaign is waiting for me in the morning.</p></div><span class="sp-q__line" aria-hidden="true"></span><p class="sp-q__who"><span class="sp-av">T</span>Tom W.</p></div><div class="sp-q"><div class="sp-q__card"><b>Approvals are simple</b><p>Nothing goes out until I say yes. That made it easy to trust.</p></div><span class="sp-q__line" aria-hidden="true"></span><p class="sp-q__who"><span class="sp-av">L</span>Lena M.</p></div><div class="sp-q"><div class="sp-q__card"><b>Our list keeps growing</b><p>The forms and the follow-up emails do the work we never had time for.</p></div><span class="sp-q__line" aria-hidden="true"></span><p class="sp-q__who"><span class="sp-av">C</span>Chris B.</p></div><div class="sp-q"><div class="sp-q__card"><b>It learns</b><p>Every campaign is a little better than the last one. Tia remembers what worked.</p></div><span class="sp-q__line" aria-hidden="true"></span><p class="sp-q__who"><span class="sp-av">A</span>Ana G.</p></div><div class="sp-q"><div class="sp-q__card"><b>Less busywork</b><p>I spend my week on ideas now, and Tia handles the rest.</p></div><span class="sp-q__line" aria-hidden="true"></span><p class="sp-q__who"><span class="sp-av">S</span>Sam O.</p></div><div class="sp-q" aria-hidden="true"><div class="sp-q__card"><b>It writes like us</b><p>Tia drafts our newsletter in our voice. I edit two lines and send it.</p></div><span class="sp-q__line" aria-hidden="true"></span><p class="sp-q__who"><span class="sp-av">M</span>Maya R.</p></div><div class="sp-q" aria-hidden="true"><div class="sp-q__card"><b>We post every day now</b><p>We went from two posts a week to one a day, with the same team.</p></div><span class="sp-q__line" aria-hidden="true"></span><p class="sp-q__who"><span class="sp-av">D</span>Daniel K.</p></div><div class="sp-q" aria-hidden="true"><div class="sp-q__card"><b>Finally, one place</b><p>Email, social and our forms live in one tool. Nothing falls through.</p></div><span class="sp-q__line" aria-hidden="true"></span><p class="sp-q__who"><span class="sp-av">P</span>Priya S.</p></div><div class="sp-q" aria-hidden="true"><div class="sp-q__card"><b>The plan writes itself</b><p>I type the goal, and the campaign is waiting for me in the morning.</p></div><span class="sp-q__line" aria-hidden="true"></span><p class="sp-q__who"><span class="sp-av">T</span>Tom W.</p></div><div class="sp-q" aria-hidden="true"><div class="sp-q__card"><b>Approvals are simple</b><p>Nothing goes out until I say yes. That made it easy to trust.</p></div><span class="sp-q__line" aria-hidden="true"></span><p class="sp-q__who"><span class="sp-av">L</span>Lena M.</p></div><div class="sp-q" aria-hidden="true"><div class="sp-q__card"><b>Our list keeps growing</b><p>The forms and the follow-up emails do the work we never had time for.</p></div><span class="sp-q__line" aria-hidden="true"></span><p class="sp-q__who"><span class="sp-av">C</span>Chris B.</p></div><div class="sp-q" aria-hidden="true"><div class="sp-q__card"><b>It learns</b><p>Every campaign is a little better than the last one. Tia remembers what worked.</p></div><span class="sp-q__line" aria-hidden="true"></span><p class="sp-q__who"><span class="sp-av">A</span>Ana G.</p></div><div class="sp-q" aria-hidden="true"><div class="sp-q__card"><b>Less busywork</b><p>I spend my week on ideas now, and Tia handles the rest.</p></div><span class="sp-q__line" aria-hidden="true"></span><p class="sp-q__who"><span class="sp-av">S</span>Sam O.</p></div></div></div>
+<div class="sp-frame"><p class="sp-note">Sample quotes for this draft.</p></div>
+</section>
+
+<section class="sp-sec sp-sec--dark sp-big" aria-label="What teams say">
+<div class="sp-frame"><div class="sp-big__q"><figure class="sp-big__i is-on"><blockquote>“Claritia is like hiring a marketing team that never runs out of hours.”</blockquote><figcaption><p class="sp-big__who">Jordan Ruiz</p><p class="sp-big__role">Head of Marketing</p><p class="sp-big__co">Acme</p></figcaption></figure><figure class="sp-big__i"><blockquote>“We send more, post more and still finish on Friday.”</blockquote><figcaption><p class="sp-big__who">Maya Reyes</p><p class="sp-big__role">Growth Lead</p><p class="sp-big__co">Northwind</p></figcaption></figure><figure class="sp-big__i"><blockquote>“Tia writes the first draft of everything. We just make it ours.”</blockquote><figcaption><p class="sp-big__who">Sam Okafor</p><p class="sp-big__role">Founder</p><p class="sp-big__co">Fieldnote</p></figcaption></figure></div><div class="sp-bars3"><button type="button" aria-label="Quote 1"></button><button type="button" aria-label="Quote 2"></button><button type="button" aria-label="Quote 3"></button></div></div>
+</section>
+
+<section class="sp-sec sp-sec--dark sp-line" aria-labelledby="safe-h"><div class="sp-frame">
+<h2 class="sp-h2 sp-h2--xl" id="safe-h">Safe sending, <span class="sp-tone">built in</span></h2>
+<div class="sp-safe">
+<div class="sp-safe__c"><div class="sp-safe__art"><div class="sp-gate">
+<div class="sp-gate__r">Ask before sending email<span class="sp-sw is-on"></span></div>
+<div class="sp-gate__r">Ask before posting<span class="sp-sw is-on"></span></div>
+<div class="sp-gate__r">Ask before changing a page<span class="sp-sw is-on"></span></div>
+<div class="sp-gate__r">Send without asking<span class="sp-sw"></span></div>
+</div></div>
+<h3>Approve everything first</h3><p>Nothing goes live until you approve it. Choose what Tia can do on its own.</p></div>
+<div class="sp-safe__c"><div class="sp-safe__art"><svg class="sp-shield" viewBox="0 0 150 176" aria-hidden="true"><path d="M75 4l67 24v52c0 46-30 78-67 92C38 158 8 126 8 80V28z" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M75 4v168" stroke="currentColor" stroke-width="1" opacity=".35"/><rect x="58" y="84" width="34" height="28" rx="5" fill="#fff"/><path d="M64 84v-8a11 11 0 0 1 22 0v8" fill="none" stroke="#fff" stroke-width="5"/></svg></div>
+<h3>Protect your audience</h3><p>Your contacts stay yours. Unsubscribes stick, and every email has a one-click way out.</p></div>
+<div class="sp-safe__c"><div class="sp-safe__art"><div class="sp-badges"><span class="sp-badge">SPF</span><span class="sp-badge">DKIM</span><span class="sp-badge">DMARC</span><span class="sp-badge">GDPR</span><span class="sp-badge">CAN-SPAM</span></div></div>
+<h3>Land in the inbox</h3><p>Every email is signed from your own domain, so it reaches people and not their spam folder.</p></div>
+</div>
+</div></section>
+
+<div class="sp-band sp-band--light"><div class="sp-frame sp-band__in">
+<p class="sp-band__t"><span>Posts and sends</span>to every channel</p>
+<div class="sp-logos"><span class="sp-logo"><svg class="i" aria-hidden="true"><use href="#sp-in"/></svg>LinkedIn</span><span class="sp-logo"><svg class="i" aria-hidden="true"><use href="#sp-ig"/></svg>Instagram</span><span class="sp-logo"><svg class="i" aria-hidden="true"><use href="#sp-x"/></svg>X</span><span class="sp-logo"><svg class="i" aria-hidden="true"><use href="#sp-social"/></svg>Facebook</span><span class="sp-logo"><svg class="i" aria-hidden="true"><use href="#sp-social"/></svg>TikTok</span><span class="sp-logo"><svg class="i" aria-hidden="true"><use href="#sp-mail"/></svg>Every inbox</span></div>
+</div></div>
+
+<section class="sp-end" aria-labelledby="end-h"><div class="sp-frame"><div class="sp-endcard">
+<div><h2 class="sp-h2" id="end-h">Ready to hand your marketing to Tia?</h2><a class="sp-btn" href="https://app.tryclaritia.com/signup">Get started</a></div>
+<div class="sp-arrow" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="b"></i><i class="b"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="b"></i><i class="b"></i><i class="b"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="c"></i><i></i><i></i><i class="a"></i><i class="a"></i><i class="a"></i><i class="a"></i><i class="a"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="c"></i><i class="c"></i><i></i><i class="a"></i><i class="a"></i><i class="a"></i><i class="a"></i><i class="a"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="a"></i><i class="a"></i><i class="a"></i><i class="a"></i><i class="a"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="a"></i><i class="a"></i><i class="a"></i><i class="a"></i><i class="a"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="c"></i><i class="c"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="c"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="b"></i><i class="b"></i><i class="b"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="b"></i><i class="b"></i><i></i><i></i><i></i><i></i></div>
+</div></div></section>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="site-footer__frame">
+    <div class="site-footer__in">
+      <div class="site-footer__brand">
+        <a class="logo" href="/" aria-label="Claritia home"><svg aria-hidden="true"><use href="#mark"/></svg>Claritia</a>
+        <p>Forms that book the meeting</p>
+      </div>
+      <div class="site-footer__col"><h2>Product</h2><ul><li><a href="/products/forms">Forms</a></li><li><a href="/#workflows">Workflows</a></li><li><a href="/integrations">Integrations</a></li></ul></div>
+      <div class="site-footer__col"><h2>Form templates</h2><ul><li><a href="/templates">All form templates</a></li><li><a href="/templates/group/leads">Leads and sales</a></li><li><a href="/templates/group/booking">Booking</a></li><li><a href="/templates/group/money">Orders and payments</a></li><li><a href="/templates/group/events">Events</a></li></ul></div>
+      <div class="site-footer__col"><h2>Company</h2><ul><li><a href="/pricing">Pricing</a></li><li><a href="/#faq">Questions</a></li><li><a href="mailto:hello@tryclaritia.com?subject=Claritia%20demo">Book a demo</a></li><li><a href="mailto:hello@tryclaritia.com">Contact</a></li></ul></div>
+      <div class="site-footer__col"><h2>Resources</h2><ul><li><a href="https://app.tryclaritia.com/signin">Sign in</a></li><li><a href="/blog">Blog</a></li><li><a href="/llms.txt">llms.txt</a></li><li><a href="/pricing.md">Pricing.md</a></li></ul></div>
+    </div>
+    <div class="site-footer__base">
+      <span>&copy; 2026 Perceptric. Claritia is a Perceptric product.</span>
+      <nav aria-label="Legal"><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="mailto:hello@tryclaritia.com">hello@tryclaritia.com</a></nav>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/site.js?v=11" defer></script>
+<script src="/assets/sample.js?v=1" defer></script>
+</body>
+</html>
