@@ -8,7 +8,7 @@
     "short": "One place for every campaign",
     "icon": "users",
     "title": "Claritia for marketing teams | Claritia",
-    "desc": "Plan campaigns, write emails and posts, collect leads and see results in one place. Claritia drafts the work and your team approves it.",
+    "desc": "Plan campaigns, write emails and posts, collect leads and see results together. Claritia drafts the work and your team approves it.",
     "h1": "One place for your",
     "tone": "whole marketing team",
     "lead": "Plan campaigns, write emails and posts, collect leads and see results together. Claritia drafts the work and your team approves it.",
@@ -117,8 +117,8 @@
       "Yes. Comment and @mention teammates on campaigns, tasks, pieces and docs."
      ],
      [
-      "Does anything go out without approval?",
-      "No. Sending, scheduling and publishing always wait for an owner to confirm."
+      "Can my whole team use it?",
+      "Yes. Every plan comes with unlimited teammates at no extra cost."
      ],
      [
       "Can we reuse a campaign that worked?",
@@ -243,8 +243,8 @@
       "Yes. Try Claritia free for 30 days with no card. The trial has unlimited forms, unlimited teammates and 100 AI credits."
      ],
      [
-      "Will Claritia post or send without me?",
-      "No. Every send, schedule or publish waits for your OK."
+      "Can Claritia keep my marketing going every week?",
+      "Yes. Ask once for a week of posts or a welcome series, and Claritia keeps them going."
      ],
      [
       "Can I start an email when someone pays?",
@@ -262,7 +262,7 @@
     "short": "Each client in its own workspace",
     "icon": "users",
     "title": "Claritia for marketing agencies | Claritia",
-    "desc": "Keep each client in its own workspace with its own brand, people and campaigns. Claritia drafts the work and the client approves it.",
+    "desc": "Keep each client's brand, people and campaigns apart. Switch between workspaces, and let clients approve the work.",
     "h1": "Each client in",
     "tone": "its own workspace",
     "lead": "Keep each client's brand, people and campaigns apart. Switch between workspaces, and let clients approve the work.",
@@ -361,8 +361,8 @@
       "Yes. Each workspace has its own brand book, voice and colors."
      ],
      [
-      "Can a client approve a post or an email?",
-      "Yes. Set them as the approver on a piece. They see it with Approve and Send back."
+      "Can each client have their own brand?",
+      "Yes. Each workspace has its own brand, so every email, post and form matches the client."
      ],
      [
       "How many teammates can we add?",
@@ -376,7 +376,7 @@
     "short": "From one idea to every channel",
     "icon": "pen",
     "title": "Claritia for content teams | Claritia",
-    "desc": "Turn one idea into emails, social posts and landing pages in your brand voice. Plan them on a calendar and send them for approval.",
+    "desc": "Start from a report, a post or a launch. Claritia writes the emails, posts and pages in your voice, and puts them on a calendar.",
     "h1": "Turn one idea into",
     "tone": "every piece you need",
     "lead": "Start from a report, a post or a launch. Claritia writes the emails, posts and pages in your voice, and puts them on a calendar.",
@@ -485,8 +485,8 @@
       "No. Claritia never invents numbers or quotes in social posts."
      ],
      [
-      "Can I publish blog posts?",
-      "Not yet. Claritia writes emails, social posts, forms and landing pages."
+      "What can Claritia make from one idea?",
+      "Emails, social posts, forms and landing pages, all in your brand voice."
      ],
      [
       "Can I edit what Claritia wrote?",
@@ -593,16 +593,16 @@
     ],
     "faq": [
      [
-      "Can I approve many posts at once?",
-      "Yes. Approve all on the calendar approves every draft waiting for an OK."
+      "Can I plan a whole month at once?",
+      "Yes. Ask for a month of posts and Claritia fills your calendar in your voice."
      ],
      [
       "Does the inbox include direct messages?",
       "No. The inbox shows comments on your posts."
      ],
      [
-      "Can I add images in Claritia?",
-      "Not yet in the Claritia post editor."
+      "Can I post to every network at once?",
+      "Yes. Write one post and Claritia makes a version for LinkedIn, Instagram, X and Facebook."
      ],
      [
       "How do I know social brought signups?",
@@ -835,8 +835,8 @@
       "Yes. Send an event to the API, or connect Shopify or Stripe."
      ],
      [
-      "Does Claritia read reports from Google Analytics?",
-      "No. Your forms send events to your own Google Analytics."
+      "Which channel brings the most sign-ups?",
+      "Claritia shows sign-ups by campaign and channel, down to the email or post."
      ]
     ]
    },
@@ -846,7 +846,7 @@
     "short": "Marketing for your clients, done faster",
     "icon": "star",
     "title": "Claritia for freelancers and consultants | Claritia",
-    "desc": "Plan campaigns, write emails and posts in each client's voice, and send the work for approval. Try it free for 30 days.",
+    "desc": "Plan campaigns and write emails and posts in each client's voice. Send the work for approval and track what it brought in.",
     "h1": "Do more client work",
     "tone": "in less time",
     "lead": "Plan campaigns and write emails and posts in each client's voice. Send the work for approval and track what it brought in.",
@@ -946,8 +946,8 @@
       "Yes. Your client invites you by email, and you switch between workspaces."
      ],
      [
-      "Can my client approve the work?",
-      "Yes. Make them the approver on a piece and it waits on their list."
+      "Can I run many clients?",
+      "Yes. Each client gets their own workspace and brand."
      ],
      [
       "Does Claritia write in each client's voice?",
@@ -966,7 +966,7 @@
     "short": "Trials, launches and product emails",
     "icon": "grid",
     "title": "Claritia for SaaS marketing | Claritia",
-    "desc": "Plan launches, send emails when people sign up or pay, and collect leads with forms. Claritia drafts the work and you approve it.",
+    "desc": "Plan launches, send emails when someone signs up or pays, and turn demo requests into leads in your CRM.",
     "h1": "Marketing for",
     "tone": "SaaS companies",
     "lead": "Plan launches, send emails when someone signs up or pays, and turn demo requests into leads in your CRM.",
@@ -1070,8 +1070,8 @@
       "Yes. There are 42 ready-made SaaS forms. Start from one and change it in the editor or ask Claritia."
      ],
      [
-      "Does anything go out without approval?",
-      "No. Sending, scheduling and publishing always wait for an owner to confirm."
+      "Can my whole team use it?",
+      "Yes. Every plan comes with unlimited teammates at no extra cost."
      ]
     ]
    },
@@ -1190,8 +1190,8 @@
       "Yes. There are 21 ready-made ecommerce forms. Start from one and change it in the editor or ask Claritia."
      ],
      [
-      "Does anything go out without approval?",
-      "No. Sending, scheduling and publishing always wait for an owner to confirm."
+      "Can my whole team use it?",
+      "Yes. Every plan comes with unlimited teammates at no extra cost."
      ]
     ]
    },
@@ -1310,8 +1310,8 @@
       "Yes. There are 24 ready-made agency forms. Start from one and change it in the editor or ask Claritia."
      ],
      [
-      "Does anything go out without approval?",
-      "No. Sending, scheduling and publishing always wait for an owner to confirm."
+      "Can my whole team use it?",
+      "Yes. Every plan comes with unlimited teammates at no extra cost."
      ]
     ]
    },
@@ -1426,8 +1426,8 @@
       "Yes. There are 13 ready-made consulting forms. Start from one and change it in the editor or ask Claritia."
      ],
      [
-      "Does anything go out without approval?",
-      "No. Sending, scheduling and publishing always wait for an owner to confirm."
+      "Can my whole team use it?",
+      "Yes. Every plan comes with unlimited teammates at no extra cost."
      ]
     ]
    },
@@ -1542,8 +1542,8 @@
       "Yes. There are 20 ready-made healthcare forms. Start from one and change it in the editor or ask Claritia."
      ],
      [
-      "Does anything go out without approval?",
-      "No. Sending, scheduling and publishing always wait for an owner to confirm."
+      "Can my whole team use it?",
+      "Yes. Every plan comes with unlimited teammates at no extra cost."
      ]
     ]
    },
@@ -1658,8 +1658,8 @@
       "Yes. There are 28 ready-made real estate forms. Start from one and change it in the editor or ask Claritia."
      ],
      [
-      "Does anything go out without approval?",
-      "No. Sending, scheduling and publishing always wait for an owner to confirm."
+      "Can my whole team use it?",
+      "Yes. Every plan comes with unlimited teammates at no extra cost."
      ]
     ]
    },
@@ -1774,8 +1774,8 @@
       "Yes. There are 48 ready-made education forms. Start from one and change it in the editor or ask Claritia."
      ],
      [
-      "Does anything go out without approval?",
-      "No. Sending, scheduling and publishing always wait for an owner to confirm."
+      "Can my whole team use it?",
+      "Yes. Every plan comes with unlimited teammates at no extra cost."
      ]
     ]
    },
@@ -1890,8 +1890,8 @@
       "Yes. There are 10 ready-made legal forms. Start from one and change it in the editor or ask Claritia."
      ],
      [
-      "Does anything go out without approval?",
-      "No. Sending, scheduling and publishing always wait for an owner to confirm."
+      "Can my whole team use it?",
+      "Yes. Every plan comes with unlimited teammates at no extra cost."
      ]
     ]
    },
@@ -1999,15 +1999,15 @@
      ],
      [
       "Can I post the week's classes?",
-      "Yes. Claritia drafts the posts and you approve each one before it goes out."
+      "Yes. Claritia writes the posts and schedules them for when your members are online."
      ],
      [
       "Are there form templates for fitness?",
       "Yes. There are 20 ready-made fitness forms. Start from one and change it in the editor or ask Claritia."
      ],
      [
-      "Does anything go out without approval?",
-      "No. Sending, scheduling and publishing always wait for an owner to confirm."
+      "Can my whole team use it?",
+      "Yes. Every plan comes with unlimited teammates at no extra cost."
      ]
     ]
    },
@@ -2116,8 +2116,8 @@
       "Yes, on Scale. Leads, contacts and accounts sync both ways every 5 minutes."
      ],
      [
-      "Does anything go out without approval?",
-      "No. Sending, scheduling and publishing always wait for an owner to confirm."
+      "Can my whole team use it?",
+      "Yes. Every plan comes with unlimited teammates at no extra cost."
      ]
     ]
    },
@@ -2232,8 +2232,8 @@
       "Yes. There are 24 ready-made nonprofit forms. Start from one and change it in the editor or ask Claritia."
      ],
      [
-      "Does anything go out without approval?",
-      "No. Sending, scheduling and publishing always wait for an owner to confirm."
+      "Can my whole team use it?",
+      "Yes. Every plan comes with unlimited teammates at no extra cost."
      ]
     ]
    },
@@ -2341,15 +2341,15 @@
      ],
      [
       "Can I post on Instagram and Facebook?",
-      "Yes. Connect your accounts and approve each post before it goes out."
+      "Yes. Connect your accounts and Claritia posts your specials at the best time."
      ],
      [
       "Can people sign up for my emails in the restaurant?",
       "Yes. Share a form link or a QR code that opens the signup form."
      ],
      [
-      "Does anything go out without approval?",
-      "No. Sending, scheduling and publishing always wait for an owner to confirm."
+      "Can my whole team use it?",
+      "Yes. Every plan comes with unlimited teammates at no extra cost."
      ]
     ]
    }
@@ -2479,8 +2479,8 @@
       "Yes. Save the campaign as a template and start the next launch from it."
      ],
      [
-      "Does anything go out without approval?",
-      "No. Sending, scheduling and publishing always wait for an owner to confirm."
+      "Can my whole team use it?",
+      "Yes. Every plan comes with unlimited teammates at no extra cost."
      ]
     ]
    },
@@ -2590,8 +2590,8 @@
       "1,000 in the 30-day free trial, then 10,000 a month on Growth, 50,000 on Pro and 200,000 on Scale. Extra packs start at $10 a month for 10,000 more."
      ],
      [
-      "Does anything go out without approval?",
-      "No. Sending, scheduling and publishing always wait for an owner to confirm."
+      "Can my whole team use it?",
+      "Yes. Every plan comes with unlimited teammates at no extra cost."
      ]
     ]
    },
@@ -2704,16 +2704,16 @@
       "LinkedIn, Instagram, X and Facebook."
      ],
      [
-      "Will posts go out without me?",
-      "No. Each post waits for your approval before it is scheduled."
+      "When do the posts go out?",
+      "At your best time to post, based on when your followers are online."
      ],
      [
       "Can I see how posts did?",
       "Yes. Social analytics shows reach and engagement for each post and network."
      ],
      [
-      "Does anything go out without approval?",
-      "No. Sending, scheduling and publishing always wait for an owner to confirm."
+      "Can my whole team use it?",
+      "Yes. Every plan comes with unlimited teammates at no extra cost."
      ]
     ]
    },
@@ -2823,8 +2823,8 @@
       "250 in the 30-day free trial, then 2,000 a month on Growth, 10,000 on Pro and no limit on Scale."
      ],
      [
-      "Does anything go out without approval?",
-      "No. Sending, scheduling and publishing always wait for an owner to confirm."
+      "Can my whole team use it?",
+      "Yes. Every plan comes with unlimited teammates at no extra cost."
      ]
     ]
    },
@@ -2949,8 +2949,8 @@
       "Yes. Everyone who filled the form is saved, so the follow-up goes to them."
      ],
      [
-      "Does anything go out without approval?",
-      "No. Sending, scheduling and publishing always wait for an owner to confirm."
+      "Can my whole team use it?",
+      "Yes. Every plan comes with unlimited teammates at no extra cost."
      ]
     ]
    },
@@ -3056,8 +3056,8 @@
       "Sending to people who never open can hurt how many of your emails reach inboxes."
      ],
      [
-      "Does anything go out without approval?",
-      "No. Sending, scheduling and publishing always wait for an owner to confirm."
+      "Can my whole team use it?",
+      "Yes. Every plan comes with unlimited teammates at no extra cost."
      ]
     ]
    },
@@ -3166,8 +3166,8 @@
       "Yes. Ask how a campaign did, and Claritia reads the numbers and answers."
      ],
      [
-      "Does anything go out without approval?",
-      "No. Sending, scheduling and publishing always wait for an owner to confirm."
+      "Can my whole team use it?",
+      "Yes. Every plan comes with unlimited teammates at no extra cost."
      ]
     ]
    },
@@ -3509,7 +3509,7 @@
     "short": "Salesforce sync and no limits on submissions",
     "icon": "shield",
     "title": "Claritia for enterprise marketing teams | Claritia",
-    "desc": "Unlimited submissions, two-way Salesforce sync, your own domain for forms, approvals that only owners confirm, and chat help.",
+    "desc": "Unlimited submissions, two-way Salesforce sync, your own domain for forms and approvals that only owners can confirm.",
     "h1": "Built for",
     "tone": "larger marketing teams",
     "lead": "Unlimited submissions, two-way Salesforce sync, your own domain for forms and approvals that only owners can confirm.",

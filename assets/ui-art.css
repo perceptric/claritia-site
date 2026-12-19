@@ -397,3 +397,5 @@
 .ua-kpi--big small { flex: 1; }
 .ua-kpi--big b { font-size: 20px; }
 .ua-pf .ua-btn { background: #3a2216; background-image: none; }
+.pg-wk__s .ua-res, .pg-link .ua-res { grid-template-columns: minmax(0, 1fr); }
+.pg-wk__s .ua-res .ua-kpis, .pg-link .ua-res .ua-kpis { display: none; }

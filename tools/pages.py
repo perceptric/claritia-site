@@ -10,14 +10,15 @@ import re
 import nav
 import sample
 import shell
+import solutions_plus as plus
 import ui_art
 
 ROOT = shell.ROOT
 # (folder, data file, the first word of the breadcrumb)
 SECTIONS = [("platform", "pages.json", "Platform"), ("solutions", "solutions.json", "Solutions"), ("compare", "compare.json", "Compare")]
 DATA = {folder: json.loads((ROOT / "tools" / src).read_text()) for folder, src, _ in SECTIONS}
-CSS = ('<link rel="stylesheet" href="/assets/sample.css?v=5">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=5">\n'
-       '<link rel="stylesheet" href="/assets/pages.css?v=8">\n<link rel="stylesheet" href="/assets/ui-art.css?v=5">\n')
+CSS = ('<link rel="stylesheet" href="/assets/sample.css?v=10">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=5">\n'
+       '<link rel="stylesheet" href="/assets/pages.css?v=9">\n<link rel="stylesheet" href="/assets/ui-art.css?v=6">\n')
 JS = '<script src="/assets/sample.js?v=5" defer></script>\n'
 i, lg, tag = sample.i, sample.lg, sample.tag
 esc = lambda s: html.escape(s, quote=True)
@@ -216,9 +217,73 @@ def product(p: dict, folder: str, top: str) -> str:
     return head + shell.body(main, JS).replace("<body>", '<body class="home sp-page">', 1)
 
 
+def sol_cards(p: dict, x: dict) -> str:
+    """Six picture cards for a Solutions page, from the scenes in tools/ui_art.py."""
+    def card(key: str) -> str:
+        h, t = plus.CARDS[key]
+        return f'<div class="sp-box pg-box pr-also pr-also--art">{ui_art.ART[key]()}<h3>{esc(h)}</h3><p>{esc(t)}</p></div>'
+    return f"""<section class="sp-sec sp-sec--bg" aria-labelledby="get-h">
+<div class="sp-frame">
+<div class="sp-head"><h2 class="sp-h2" id="get-h">Everything you need, <span class="sp-tone">in one place</span></h2><p class="sp-lead">Built for {esc(p["name"].lower() if p["name"] not in ("SaaS",) else p["name"])}, from the first idea to the last sale.</p></div>
+<div class="pg-grid">{"".join(card(k) for k in x["cards"])}</div>
+</div>
+</section>"""
+
+
+def sol_week(x: dict) -> str:
+    steps = "".join(f'<div class="pg-wk__s"><p class="pg-wk__d"><span>{n + 1}</span>{esc(d)}</p>{ui_art.ART[art]()}<h3>{esc(h)}</h3><p>{esc(t)}</p></div>'
+                    for n, (d, h, t, art) in enumerate(x["week"]))
+    return f"""<section class="sp-sec" aria-labelledby="wk-h">
+<div class="sp-frame">
+<div class="sp-head"><h2 class="sp-h2" id="wk-h">A week <span class="sp-tone">with Claritia</span></h2></div>
+<div class="pg-wk">{steps}</div>
+</div>
+</section>"""
+
+
+def sol_facts(x: dict) -> str:
+    items = "".join(f'<div class="pg-fact"><b>{esc(plus.FACTS[k][0])}</b><span>{esc(plus.FACTS[k][1])}</span></div>' for k in x["facts"])
+    return f'<section class="sp-sec pg-facts-sec" aria-label="Claritia in numbers"><div class="sp-frame"><div class="pg-facts">{items}</div></div></section>'
+
+
+def sol_links(x: dict) -> str:
+    def card(slug: str) -> str:
+        name, h, art = plus.PRODUCTS[slug]
+        return f'<a class="pg-link" href="/platform/{slug}/">{ui_art.ART[art]()}<span><small>{esc(name)}</small><b>{esc(h)}</b><em>See {esc(name)}{i("arrow")}</em></span></a>'
+    return f"""<section class="sp-sec sp-sec--bg" aria-labelledby="lk-h">
+<div class="sp-frame">
+<div class="sp-head"><h2 class="sp-h2" id="lk-h">See how it <span class="sp-tone">works</span></h2></div>
+<div class="pg-links">{"".join(card(s) for s in x["links"])}</div>
+</div>
+</section>"""
+
+
+def solution(p: dict, group: dict, folder: str, top: str) -> str:
+    """A Solutions page: hero animation, what it works with, six picture cards, a week with Claritia, three facts,
+    the two product pages that matter most, the industries, questions and the dark end."""
+    x = plus.PAGES[p["slug"]]
+    p = dict(p, h1=x["h1"], tone=x["tone"], lead=x["lead"], desc=x["lead"], anim=x["anim"], anim_alt=plus.ANIM_ALT[x["anim"]])
+    main = f"""{sample.ICONS}
+<div class="sp">
+{hero(p, group["name"], top)}
+{works(p)}
+{sol_cards(p, x)}
+{sol_week(x)}
+{sol_facts(x)}
+{sol_links(x)}
+{industries()}
+{faq(p)}
+{sample.end()}
+</div>"""
+    head = shell.head(p["title"], p["desc"], f'/{folder}/{p["slug"]}', CSS + faq_ld(p))
+    return head + shell.body(main, JS).replace("<body>", '<body class="home sp-page">', 1)
+
+
 def page(p: dict, group: dict, folder: str, top: str) -> str:
     if p.get("kind") == "product":
         return product(p, folder, top)
+    if folder == "solutions" and p["slug"] in plus.PAGES:
+        return solution(p, group, folder, top)
     main = f"""{sample.ICONS}
 <div class="sp">
 {hero(p, group["name"], top)}

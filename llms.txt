@@ -41,18 +41,18 @@ Flat plans by email volume, with forms, social and unlimited teammates on every 
 
 ### Who it's for
 
-- [Marketing teams](https://tryclaritia.com/solutions/marketing-teams): Plan campaigns, write emails and posts, collect leads and see results in one place. Claritia drafts the work and your team approves it.
+- [Marketing teams](https://tryclaritia.com/solutions/marketing-teams): Plan campaigns, write emails and posts, collect leads and see results together. Claritia drafts the work and your team approves it.
 - [Founders](https://tryclaritia.com/solutions/founders): Tell Claritia what you want to launch. Claritia plans the campaign, writes the emails and posts, and waits for your OK. Free for 30 days.
-- [Agencies](https://tryclaritia.com/solutions/agencies): Keep each client in its own workspace with its own brand, people and campaigns. Claritia drafts the work and the client approves it.
-- [Content teams](https://tryclaritia.com/solutions/content-teams): Turn one idea into emails, social posts and landing pages in your brand voice. Plan them on a calendar and send them for approval.
+- [Agencies](https://tryclaritia.com/solutions/agencies): Keep each client's brand, people and campaigns apart. Switch between workspaces, and let clients approve the work.
+- [Content teams](https://tryclaritia.com/solutions/content-teams): Start from a report, a post or a launch. Claritia writes the emails, posts and pages in your voice, and puts them on a calendar.
 - [Social media teams](https://tryclaritia.com/solutions/social-teams): Write posts for each network, schedule them on a week calendar, answer comments in one inbox and see what works.
 - [Email marketers](https://tryclaritia.com/solutions/email-marketers): Build email workflows, test up to 4 versions, track every link and keep your list clean. Send from your own domain.
 - [Growth teams](https://tryclaritia.com/solutions/growth-teams): Forms and landing pages collect signups, workflows follow up, and every signup is tied to the campaign and source that brought it.
-- [Freelancers and consultants](https://tryclaritia.com/solutions/freelancers): Plan campaigns, write emails and posts in each client's voice, and send the work for approval. Try it free for 30 days.
+- [Freelancers and consultants](https://tryclaritia.com/solutions/freelancers): Plan campaigns and write emails and posts in each client's voice. Send the work for approval and track what it brought in.
 
 ### Industries
 
-- [SaaS](https://tryclaritia.com/solutions/saas): Plan launches, send emails when people sign up or pay, and collect leads with forms. Claritia drafts the work and you approve it.
+- [SaaS](https://tryclaritia.com/solutions/saas): Plan launches, send emails when someone signs up or pays, and turn demo requests into leads in your CRM.
 - [Ecommerce](https://tryclaritia.com/solutions/ecommerce): Send emails when someone orders in Shopify, plan product drops with emails and posts, and grow your list with forms.
 - [Agencies](https://tryclaritia.com/solutions/agency): Win new clients with audit and quote forms, follow up each inquiry by email, and keep client briefs in one place.
 - [Consulting](https://tryclaritia.com/solutions/consulting): Share reports and checklists behind a form, follow up each download by email, and post what you know on LinkedIn.
@@ -80,7 +80,7 @@ Flat plans by email volume, with forms, social and unlimited teammates on every 
 
 - [Solo and small business](https://tryclaritia.com/solutions/small-business): Try Claritia free for 30 days with unlimited forms. Claritia plans your emails and posts and waits for your OK. Growth is $49 a month.
 - [Growing teams](https://tryclaritia.com/solutions/growing-teams): Add teammates for free, give tasks owners, send leads to your CRM and follow up from your own domain. Pro is $149 a month.
-- [Enterprise](https://tryclaritia.com/solutions/enterprise): Unlimited submissions, two-way Salesforce sync, your own domain for forms, approvals that only owners confirm, and chat help.
+- [Enterprise](https://tryclaritia.com/solutions/enterprise): Unlimited submissions, two-way Salesforce sync, your own domain for forms and approvals that only owners can confirm.
 
 ## Compare
 
