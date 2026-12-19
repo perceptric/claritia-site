@@ -1,0 +1,1297 @@
+[
+ {
+  "name": "Who it's for",
+  "pages": [
+   {
+    "slug": "marketing-teams",
+    "name": "Marketing teams",
+    "short": "One place for every campaign",
+    "icon": "users",
+    "title": "Claritia for marketing teams | Claritia",
+    "desc": "Plan campaigns, write emails and posts, collect leads and see results in one place. Tia drafts the work and your team approves it.",
+    "h1": "One place for your",
+    "tone": "whole marketing team",
+    "lead": "Plan campaigns, write emails and posts, collect leads and see results together. Tia drafts the work and your team approves it.",
+    "crumb": "Spring launch",
+    "ask": "Plan the spring launch and give each task an owner.",
+    "tools": 6,
+    "say": "Here is the plan: 5 pieces and 6 tasks. Maya has the blog draft, Leo has the emails, and I took the social posts.",
+    "head": [
+     "Task",
+     "Owner",
+     "Due",
+     ""
+    ],
+    "rows": [
+     [
+      "icon:pen|Write the report page",
+      "Maya",
+      "Mar 1",
+      "tag:Doing"
+     ],
+     [
+      "icon:mail|Check the launch emails",
+      "Leo",
+      "Mar 2",
+      "tag:To do"
+     ],
+     [
+      "icon:social|Draft 4 social posts",
+      "icon:spark|Tia",
+      "Mar 2",
+      "tag:Waiting"
+     ],
+     [
+      "icon:check|Approve the plan",
+      "You",
+      "Mar 1",
+      "tag:Needs you"
+     ]
+    ],
+    "acts": [
+     "Approve the plan",
+     "Open the campaign"
+    ],
+    "how": [
+     "Work together",
+     "without the chasing"
+    ],
+    "blocks": [
+     [
+      "flag",
+      "Every campaign on one page",
+      "Tasks, pieces, a calendar, docs and results sit together. View them as a table, a board, a timeline or a calendar."
+     ],
+     [
+      "users",
+      "Tasks for people and for Tia",
+      "Give each task an owner, a date and a priority. Tasks you give Tia come back for review."
+     ],
+     [
+      "bell",
+      "Approvals and alerts",
+      "Each piece can have its own approver. Mentions, approvals and late tasks show on the bell and reach your inbox."
+     ]
+    ],
+    "works": [
+     [
+      "icon:mail",
+      "Email"
+     ],
+     [
+      "logo:linkedin",
+      "LinkedIn"
+     ],
+     [
+      "logo:instagram",
+      "Instagram"
+     ],
+     [
+      "logo:x",
+      "X"
+     ],
+     [
+      "logo:meta",
+      "Facebook"
+     ],
+     [
+      "logo:hubspot",
+      "HubSpot"
+     ],
+     [
+      "logo:salesforce",
+      "Salesforce"
+     ]
+    ],
+    "faq_h": [
+     "Questions from",
+     "marketing teams"
+    ],
+    "faq": [
+     [
+      "How is Claritia priced for a team?",
+      "Per seat, each month. Every teammate in your workspace is a seat. Starter is $15, Pro is $39 and Business is $79 per seat."
+     ],
+     [
+      "Can my team comment on the work?",
+      "Yes. Comment and @mention teammates on campaigns, tasks, pieces and docs."
+     ],
+     [
+      "Does anything go out without approval?",
+      "No. Sending, scheduling and publishing always wait for an owner to confirm."
+     ],
+     [
+      "Can we reuse a campaign that worked?",
+      "Yes. Save it as a template and start the next campaign from it."
+     ]
+    ]
+   },
+   {
+    "slug": "founders",
+    "name": "Founders",
+    "short": "Marketing without a full team",
+    "icon": "flag",
+    "title": "Claritia for founders who run their own marketing | Claritia",
+    "desc": "Tell Tia what you want to launch. Claritia plans the campaign, writes the emails and posts, and waits for your OK. Free for one person.",
+    "h1": "Run your marketing",
+    "tone": "without a full team",
+    "lead": "Tell Tia what you want to launch. Tia plans it, writes the emails and posts, and waits for your OK. Free for one person.",
+    "crumb": "Launch",
+    "ask": "We launch the new plan on Monday. What should we send?",
+    "tools": 5,
+    "say": "I planned an email to your list, 3 posts and a page with a signup form. All 5 are drafts for you to check.",
+    "head": [
+     "Piece",
+     "Kind",
+     "Day",
+     ""
+    ],
+    "rows": [
+     [
+      "icon:mail|Our new plan is live",
+      "Email",
+      "Mon",
+      "tag:Draft"
+     ],
+     [
+      "logo:linkedin|Why we built it",
+      "Social",
+      "Mon",
+      "tag:Draft"
+     ],
+     [
+      "logo:x|What changed today",
+      "Social",
+      "Mon",
+      "tag:Draft"
+     ],
+     [
+      "icon:page|New plan page",
+      "Landing page",
+      "Mon",
+      "tag:Draft"
+     ],
+     [
+      "logo:linkedin|3 questions people asked",
+      "Social",
+      "Wed",
+      "tag:Draft"
+     ]
+    ],
+    "acts": [
+     "Approve all 5",
+     "Change the email"
+    ],
+    "how": [
+     "Less busywork,",
+     "more launches"
+    ],
+    "blocks": [
+     [
+      "spark",
+      "Start from one line",
+      "Tell Tia the goal. Tia lists the pieces, gives each a date and writes the drafts in your voice."
+     ],
+     [
+      "globe",
+      "Learns your brand",
+      "Add your website. Claritia saves your tone, colors and the words you use, so drafts sound like you."
+     ],
+     [
+      "form",
+      "Leads to your inbox and CRM",
+      "Forms and landing pages collect signups. Each lead can get a welcome email right away."
+     ]
+    ],
+    "works": [
+     [
+      "icon:mail",
+      "Email"
+     ],
+     [
+      "logo:linkedin",
+      "LinkedIn"
+     ],
+     [
+      "logo:instagram",
+      "Instagram"
+     ],
+     [
+      "logo:x",
+      "X"
+     ],
+     [
+      "logo:meta",
+      "Facebook"
+     ],
+     [
+      "logo:stripe",
+      "Stripe"
+     ],
+     [
+      "logo:shopify",
+      "Shopify"
+     ]
+    ],
+    "faq_h": [
+     "Questions from",
+     "founders"
+    ],
+    "faq": [
+     [
+      "Is there a free plan?",
+      "Yes. Free is for one person and needs no card. It has unlimited forms and 100 AI credits a month."
+     ],
+     [
+      "Will Tia post or send without me?",
+      "No. Every send, schedule or publish waits for your OK."
+     ],
+     [
+      "Can I start an email when someone pays?",
+      "Yes. Workflows can start from a Stripe payment, a Shopify order or a signup in your app."
+     ],
+     [
+      "Can I use Claritia from ChatGPT or Claude?",
+      "Yes. Add Claritia as a connector to build forms, read answers, write emails and check email results."
+     ]
+    ]
+   },
+   {
+    "slug": "agencies",
+    "name": "Agencies",
+    "short": "Each client in its own workspace",
+    "icon": "users",
+    "title": "Claritia for marketing agencies | Claritia",
+    "desc": "Keep each client in its own workspace with its own brand, people and campaigns. Tia drafts the work and the client approves it.",
+    "h1": "Each client in",
+    "tone": "its own workspace",
+    "lead": "Keep each client's brand, people and campaigns apart. Switch between workspaces, and let clients approve the work.",
+    "crumb": "Northwind",
+    "ask": "Plan the March email and posts for Northwind.",
+    "tools": 5,
+    "say": "Done in Northwind's voice. I set Dana from Northwind as the approver, so it waits on Dana's list.",
+    "head": [
+     "Piece",
+     "Approver",
+     ""
+    ],
+    "rows": [
+     [
+      "icon:mail|What's new in March",
+      "Dana (Northwind)",
+      "tag:Needs you"
+     ],
+     [
+      "logo:linkedin|Spring is here",
+      "Dana (Northwind)",
+      "tag:Needs you"
+     ],
+     [
+      "logo:instagram|Behind the scenes",
+      "Dana (Northwind)",
+      "tag:Needs you"
+     ]
+    ],
+    "acts": [
+     "Send for approval",
+     "Switch workspace"
+    ],
+    "how": [
+     "Built for",
+     "client work"
+    ],
+    "blocks": [
+     [
+      "layers",
+      "One workspace per client",
+      "Each workspace has its own brand book, people, campaigns and sending domain. Switch between them from the sidebar."
+     ],
+     [
+      "check",
+      "Clients approve the work",
+      "Invite a client by email and make them the approver on a piece. It waits on their Needs you list."
+     ],
+     [
+      "globe",
+      "Each brand stays itself",
+      "Claritia reads each client's website and keeps a separate voice and color set for each one."
+     ]
+    ],
+    "works": [
+     [
+      "icon:mail",
+      "Email"
+     ],
+     [
+      "logo:linkedin",
+      "LinkedIn"
+     ],
+     [
+      "logo:instagram",
+      "Instagram"
+     ],
+     [
+      "logo:x",
+      "X"
+     ],
+     [
+      "logo:meta",
+      "Facebook"
+     ],
+     [
+      "logo:hubspot",
+      "HubSpot"
+     ],
+     [
+      "logo:wordpress",
+      "WordPress"
+     ]
+    ],
+    "faq_h": [
+     "Questions from",
+     "agencies"
+    ],
+    "faq": [
+     [
+      "How do I invite a client?",
+      "Invite them by email in Settings, under Team. They join by signing in with that email."
+     ],
+     [
+      "Can I keep each client's brand separate?",
+      "Yes. Each workspace has its own brand book, voice and colors."
+     ],
+     [
+      "Can a client approve a post or an email?",
+      "Yes. Set them as the approver on a piece. They see it with Approve and Send back."
+     ],
+     [
+      "How are seats counted?",
+      "Every teammate in a workspace is a seat in that workspace."
+     ]
+    ]
+   },
+   {
+    "slug": "content-teams",
+    "name": "Content teams",
+    "short": "From one idea to every channel",
+    "icon": "pen",
+    "title": "Claritia for content teams | Claritia",
+    "desc": "Turn one idea into emails, social posts and landing pages in your brand voice. Plan them on a calendar and send them for approval.",
+    "h1": "Turn one idea into",
+    "tone": "every piece you need",
+    "lead": "Start from a report, a post or a launch. Tia writes the emails, posts and pages in your voice, and puts them on a calendar.",
+    "crumb": "Spring report",
+    "ask": "Turn the spring report into an email, posts and a page.",
+    "tools": 4,
+    "say": "I wrote 1 email, 3 posts and a landing page. Each one keeps your brand rules.",
+    "head": [
+     "Piece",
+     "Channel",
+     "Date",
+     ""
+    ],
+    "rows": [
+     [
+      "icon:mail|The report is here",
+      "Email",
+      "Mar 3",
+      "tag:Ready"
+     ],
+     [
+      "logo:linkedin|3 things we learned",
+      "LinkedIn",
+      "Mar 4",
+      "tag:Ready"
+     ],
+     [
+      "logo:instagram|What top teams do",
+      "Instagram",
+      "Mar 5",
+      "tag:Draft"
+     ],
+     [
+      "icon:page|Get the report",
+      "Landing page",
+      "Mar 3",
+      "tag:Ready"
+     ]
+    ],
+    "acts": [
+     "Send for approval",
+     "Open the calendar"
+    ],
+    "how": [
+     "Write less,",
+     "publish more"
+    ],
+    "blocks": [
+     [
+      "pen",
+      "One brief, every channel",
+      "Tia writes each piece from your brand voice brief, and keeps to each network's limits."
+     ],
+     [
+      "cal",
+      "A calendar for every piece",
+      "See emails, posts and pages by date. Drag a piece to move it."
+     ],
+     [
+      "list",
+      "Docs inside each campaign",
+      "Write briefs and notes in the campaign's Docs tab, next to the pieces they describe."
+     ]
+    ],
+    "works": [
+     [
+      "icon:mail",
+      "Email"
+     ],
+     [
+      "logo:linkedin",
+      "LinkedIn"
+     ],
+     [
+      "logo:instagram",
+      "Instagram"
+     ],
+     [
+      "logo:x",
+      "X"
+     ],
+     [
+      "logo:meta",
+      "Facebook"
+     ],
+     [
+      "logo:wordpress",
+      "WordPress"
+     ],
+     [
+      "logo:webflow",
+      "Webflow"
+     ]
+    ],
+    "faq_h": [
+     "Questions from",
+     "content teams"
+    ],
+    "faq": [
+     [
+      "Does Tia write in our voice?",
+      "Yes. Tia writes from the voice brief in your brand book, which you can edit."
+     ],
+     [
+      "Does Tia make up facts?",
+      "No. Tia never invents numbers or quotes in social posts."
+     ],
+     [
+      "Can I publish blog posts?",
+      "Not yet. Claritia writes emails, social posts, forms and landing pages."
+     ],
+     [
+      "Can I edit what Tia wrote?",
+      "Yes. Edit any draft. Tia keeps your edits when it changes the piece later."
+     ]
+    ]
+   },
+   {
+    "slug": "social-teams",
+    "name": "Social media teams",
+    "short": "Write, schedule and answer in one place",
+    "icon": "social",
+    "title": "Claritia for social media teams | Claritia",
+    "desc": "Write posts for each network, schedule them on a week calendar, answer comments in one inbox and see what works.",
+    "h1": "Write, schedule and answer",
+    "tone": "in one place",
+    "lead": "Write a post for each network, fill the week, answer comments and see your best times to post.",
+    "crumb": "Calendar",
+    "ask": "Plan next week's posts around the spring report.",
+    "tools": 3,
+    "say": "I wrote 5 posts at your best times. They wait for your OK on the calendar.",
+    "head": [
+     "Day",
+     "Post",
+     ""
+    ],
+    "rows": [
+     [
+      "Mon",
+      "logo:linkedin|3 things we learned",
+      "tag:Waiting"
+     ],
+     [
+      "Tue",
+      "logo:instagram|What top teams do",
+      "tag:Waiting"
+     ],
+     [
+      "Wed",
+      "logo:x|Where budgets go",
+      "tag:Waiting"
+     ],
+     [
+      "Thu",
+      "logo:meta|The report in 60 seconds",
+      "tag:Waiting"
+     ],
+     [
+      "Fri",
+      "logo:linkedin|Ask us anything",
+      "tag:Waiting"
+     ]
+    ],
+    "acts": [
+     "Approve all 5",
+     "Next week"
+    ],
+    "how": [
+     "Your social week,",
+     "sorted"
+    ],
+    "blocks": [
+     [
+      "pen",
+      "A post for each network",
+      "Write once or change the text per account. A preview and a character count keep each post within its limit."
+     ],
+     [
+      "chat",
+      "One inbox for comments",
+      "Like, reply and mark comments done. Ask for a suggested reply in your voice."
+     ],
+     [
+      "chart",
+      "See what works",
+      "Reach, engagement, best times and top posts for 7, 30 or 90 days, plus signups from social."
+     ]
+    ],
+    "works": [
+     [
+      "logo:linkedin",
+      "LinkedIn"
+     ],
+     [
+      "logo:instagram",
+      "Instagram"
+     ],
+     [
+      "logo:x",
+      "X"
+     ],
+     [
+      "logo:meta",
+      "Facebook"
+     ],
+     [
+      "icon:form",
+      "Claritia forms"
+     ]
+    ],
+    "faq_h": [
+     "Questions from",
+     "social media teams"
+    ],
+    "faq": [
+     [
+      "Can I approve many posts at once?",
+      "Yes. Approve all on the calendar approves every draft waiting for an OK."
+     ],
+     [
+      "Does the inbox include direct messages?",
+      "No. The inbox shows comments on your posts."
+     ],
+     [
+      "Can I add images in Claritia?",
+      "Not yet in the Claritia post editor."
+     ],
+     [
+      "How do I know social brought signups?",
+      "Claritia counts form signups by network from the tags on your links."
+     ]
+    ]
+   },
+   {
+    "slug": "email-marketers",
+    "name": "Email marketers",
+    "short": "Workflows, tests and clean lists",
+    "icon": "mail",
+    "title": "Claritia for email marketers | Claritia",
+    "desc": "Build email workflows, test up to 4 versions, track every link and keep your list clean. Send from your own domain.",
+    "h1": "Better emails,",
+    "tone": "cleaner lists",
+    "lead": "Build workflows, test up to 4 versions, track every link and send from your own domain with a clean list.",
+    "crumb": "April news",
+    "ask": "Check the list and set up an A/B test for the April email.",
+    "tools": 4,
+    "say": "38 addresses are invalid and will be left out. A and B go to 20% of the list, and the winner by clicks goes out after 4 hours.",
+    "head": [
+     "Check",
+     "Result",
+     ""
+    ],
+    "rows": [
+     [
+      "icon:check|List check",
+      "38 invalid left out",
+      "tag:Ready"
+     ],
+     [
+      "icon:layers|A/B test",
+      "2 versions, 20% of the list",
+      "tag:Ready"
+     ],
+     [
+      "icon:link|Link tracking",
+      "UTM tags on",
+      "tag:Ready"
+     ],
+     [
+      "icon:shield|Sending domain",
+      "DKIM, SPF and DMARC pass",
+      "tag:Verified"
+     ]
+    ],
+    "acts": [
+     "Schedule the send",
+     "Open the email"
+    ],
+    "how": [
+     "The tools you",
+     "reach for every day"
+    ],
+    "blocks": [
+     [
+      "flow",
+      "Workflows with branches",
+      "Start from a form, a list, a click or an event. Add waits, branches, A/B splits and alerts."
+     ],
+     [
+      "check",
+      "Clean lists by default",
+      "Addresses are checked as valid, risky or invalid. Duplicates are found each night, and blocks stay in place."
+     ],
+     [
+      "shield",
+      "Good sending",
+      "Send from your own domain with a built-in warm-up, and watch bounces and complaints by inbox provider."
+     ]
+    ],
+    "works": [
+     [
+      "logo:gmail",
+      "Gmail"
+     ],
+     [
+      "logo:outlook",
+      "Outlook"
+     ],
+     [
+      "logo:mailchimp",
+      "Mailchimp"
+     ],
+     [
+      "logo:kit",
+      "Kit"
+     ],
+     [
+      "logo:shopify",
+      "Shopify"
+     ],
+     [
+      "logo:stripe",
+      "Stripe"
+     ]
+    ],
+    "faq_h": [
+     "Questions from",
+     "email marketers"
+    ],
+    "faq": [
+     [
+      "Can I move my list from Mailchimp?",
+      "Yes. Move from Mailchimp, Kit or beehiiv, or import a CSV up to 1,000,000 rows."
+     ],
+     [
+      "How many versions can an A/B test have?",
+      "Up to 4. The winner is picked by opens or clicks and sent to the rest."
+     ],
+     [
+      "Are bot opens and clicks counted?",
+      "No. Bot opens and bot clicks are left out of the numbers."
+     ],
+     [
+      "Do you warm up a new domain?",
+      "Yes. A new domain starts at 500 emails a day and the limit doubles each week."
+     ]
+    ]
+   },
+   {
+    "slug": "growth-teams",
+    "name": "Growth teams",
+    "short": "See what brings in signups",
+    "icon": "chart",
+    "title": "Claritia for growth teams | Claritia",
+    "desc": "Forms and landing pages collect signups, workflows follow up, and every signup is tied to the campaign and source that brought it.",
+    "h1": "See what brings in",
+    "tone": "each signup",
+    "lead": "Forms and pages collect signups. Workflows follow up. Each signup is tied to the campaign and source that brought it.",
+    "crumb": "Results",
+    "ask": "Which source brought the most signups this month?",
+    "tools": 3,
+    "say": "LinkedIn brought the most signups, then email. The report page turned 9% of visits into signups.",
+    "head": [
+     "Source",
+     "Signups",
+     ""
+    ],
+    "rows": [
+     [
+      "logo:linkedin|LinkedIn",
+      "71",
+      "tag:Top"
+     ],
+     [
+      "icon:mail|Email",
+      "58",
+      ""
+     ],
+     [
+      "icon:search|Search",
+      "35",
+      ""
+     ],
+     [
+      "logo:x|X",
+      "22",
+      ""
+     ]
+    ],
+    "acts": [
+     "Add 2 LinkedIn posts",
+     "See every piece"
+    ],
+    "how": [
+     "Test, learn",
+     "and follow up"
+    ],
+    "blocks": [
+     [
+      "page",
+      "Pages and forms that convert",
+      "Tia writes landing pages from one line. Forms have logic, payments and spam checks."
+     ],
+     [
+      "layers",
+      "Test what you send",
+      "A/B test emails with up to 4 versions, or split a workflow by percent."
+     ],
+     [
+      "chart",
+      "Signups by source",
+      "Each campaign counts signups by source and piece. Forms also send events to your own analytics."
+     ]
+    ],
+    "works": [
+     [
+      "logo:googleanalytics",
+      "Google Analytics"
+     ],
+     [
+      "logo:googleads",
+      "Google Ads"
+     ],
+     [
+      "logo:meta",
+      "Meta"
+     ],
+     [
+      "logo:segment",
+      "Segment"
+     ],
+     [
+      "logo:posthog",
+      "PostHog"
+     ],
+     [
+      "logo:amplitude",
+      "Amplitude"
+     ]
+    ],
+    "faq_h": [
+     "Questions from",
+     "growth teams"
+    ],
+    "faq": [
+     [
+      "How is a signup tied to a campaign?",
+      "Links carry the campaign's UTM tags. When someone fills a form, Claritia reads the tags."
+     ],
+     [
+      "Can I send form events to my analytics?",
+      "Yes. Forms send events to Google Analytics, Tag Manager, Meta, Google Ads, Segment, PostHog, Mixpanel and Amplitude."
+     ],
+     [
+      "Can a workflow start from my app?",
+      "Yes. Send an event to the API, or connect Shopify or Stripe."
+     ],
+     [
+      "Does Claritia read reports from Google Analytics?",
+      "No. Your forms send events to your own Google Analytics."
+     ]
+    ]
+   },
+   {
+    "slug": "freelancers",
+    "name": "Freelancers and consultants",
+    "short": "Marketing for your clients, done faster",
+    "icon": "star",
+    "title": "Claritia for freelancers and consultants | Claritia",
+    "desc": "Plan campaigns, write emails and posts in each client's voice, and send the work for approval. Start free.",
+    "h1": "Do more client work",
+    "tone": "in less time",
+    "lead": "Plan campaigns and write emails and posts in each client's voice. Send the work for approval and track what it brought in.",
+    "crumb": "Brightline",
+    "ask": "Write a welcome email workflow for Brightline's new signups.",
+    "tools": 4,
+    "say": "Here are 3 emails over 7 days, in Brightline's voice. It starts when someone fills their signup form.",
+    "head": [
+     "Step",
+     "When",
+     ""
+    ],
+    "rows": [
+     [
+      "icon:form|Fills the signup form",
+      "Start",
+      "tag:Trigger"
+     ],
+     [
+      "icon:mail|Welcome to Brightline",
+      "Right away",
+      "tag:Ready"
+     ],
+     [
+      "icon:mail|How to get started",
+      "Day 3",
+      "tag:Ready"
+     ],
+     [
+      "icon:mail|Any questions?",
+      "Day 7",
+      "tag:Draft"
+     ]
+    ],
+    "acts": [
+     "Send for approval",
+     "Open the workflow"
+    ],
+    "how": [
+     "Your work,",
+     "multiplied"
+    ],
+    "blocks": [
+     [
+      "globe",
+      "A brand book for each client",
+      "Claritia reads each client's website and keeps their voice and colors."
+     ],
+     [
+      "check",
+      "Approval built in",
+      "Invite your client and make them the approver. They see the work with Approve and Send back."
+     ],
+     [
+      "chart",
+      "Show the results",
+      "Each campaign shows signups by source, so you can show your client what worked."
+     ]
+    ],
+    "works": [
+     [
+      "icon:mail",
+      "Email"
+     ],
+     [
+      "logo:linkedin",
+      "LinkedIn"
+     ],
+     [
+      "logo:instagram",
+      "Instagram"
+     ],
+     [
+      "logo:x",
+      "X"
+     ],
+     [
+      "logo:meta",
+      "Facebook"
+     ],
+     [
+      "logo:wordpress",
+      "WordPress"
+     ]
+    ],
+    "faq_h": [
+     "Questions from",
+     "freelancers and consultants"
+    ],
+    "faq": [
+     [
+      "Can I start for free?",
+      "Yes. Free is for one person and needs no card."
+     ],
+     [
+      "Can I work in my client's account?",
+      "Yes. Your client invites you by email, and you switch between workspaces."
+     ],
+     [
+      "Can my client approve the work?",
+      "Yes. Make them the approver on a piece and it waits on their list."
+     ],
+     [
+      "Does Tia write in each client's voice?",
+      "Yes. Each workspace has its own brand book that Tia writes from."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Company size",
+  "pages": [
+   {
+    "slug": "small-business",
+    "name": "Solo and small business",
+    "short": "Free for one person",
+    "icon": "home",
+    "title": "Claritia for solo founders and small businesses | Claritia",
+    "desc": "Free for one person with unlimited forms. Tia plans your emails and posts and waits for your OK. Starter is $15 per seat.",
+    "h1": "Big marketing for",
+    "tone": "a small team",
+    "lead": "Start free with unlimited forms. Tia plans your emails and posts, and nothing goes out until you say yes.",
+    "crumb": "This week",
+    "ask": "What should we send this week?",
+    "tools": 4,
+    "say": "I suggest one email to your list and 2 posts. Your new form also needs a thank-you email.",
+    "head": [
+     "Piece",
+     "Kind",
+     ""
+    ],
+    "rows": [
+     [
+      "icon:mail|What's new this week",
+      "Email",
+      "tag:Draft"
+     ],
+     [
+      "logo:instagram|A look at our new menu",
+      "Social",
+      "tag:Draft"
+     ],
+     [
+      "logo:meta|We're open late on Friday",
+      "Social",
+      "tag:Draft"
+     ],
+     [
+      "icon:flow|Thanks for signing up",
+      "Workflow",
+      "tag:Draft"
+     ]
+    ],
+    "acts": [
+     "Approve all 4",
+     "Change one"
+    ],
+    "how": [
+     "Simple to start,",
+     "easy to grow"
+    ],
+    "blocks": [
+     [
+      "form",
+      "Unlimited forms, free",
+      "Free has unlimited forms, 250 submissions and 1,000 workflow emails a month. Start from 840 templates."
+     ],
+     [
+      "spark",
+      "Tia does the drafting",
+      "Tia writes emails and posts in your voice. You check them and say yes."
+     ],
+     [
+      "bolt",
+      "Shopify and Stripe built in",
+      "Start a welcome email when someone orders or pays, or bring in your customers as a list."
+     ]
+    ],
+    "works": [
+     [
+      "logo:shopify",
+      "Shopify"
+     ],
+     [
+      "logo:stripe",
+      "Stripe"
+     ],
+     [
+      "logo:wordpress",
+      "WordPress"
+     ],
+     [
+      "logo:squarespace",
+      "Squarespace"
+     ],
+     [
+      "logo:linkedin",
+      "LinkedIn"
+     ],
+     [
+      "logo:instagram",
+      "Instagram"
+     ]
+    ],
+    "faq_h": [
+     "Questions from",
+     "small businesses"
+    ],
+    "faq": [
+     [
+      "What does Free include?",
+      "One seat, unlimited forms, 250 submissions, 100 AI credits and 1,000 workflow emails a month. No card needed."
+     ],
+     [
+      "What happens after 250 submissions?",
+      "Forms keep working and every submission is saved. The extra ones show after an upgrade or on the 1st of the month."
+     ],
+     [
+      "How much is Starter?",
+      "$15 per seat each month, or $12 when you pay yearly."
+     ],
+     [
+      "Can I cancel any time?",
+      "Yes. Change or cancel your plan any time from Settings."
+     ]
+    ]
+   },
+   {
+    "slug": "growing-teams",
+    "name": "Growing teams",
+    "short": "Room to share the work",
+    "icon": "up",
+    "title": "Claritia for growing marketing teams | Claritia",
+    "desc": "Add teammates, give tasks owners, send leads to your CRM and follow up from your own domain. Pro is $39 per seat.",
+    "h1": "Room to grow",
+    "tone": "as your team does",
+    "lead": "Add teammates, give each task an owner, send leads to your CRM and follow up from your own domain.",
+    "crumb": "Team",
+    "ask": "Who has the most open tasks this week?",
+    "tools": 2,
+    "say": "Leo has 7 open tasks and Maya has 3. I suggest moving the 2 email reviews to Maya.",
+    "head": [
+     "Teammate",
+     "Open tasks",
+     ""
+    ],
+    "rows": [
+     [
+      "icon:users|Leo",
+      "7",
+      "tag:Busy"
+     ],
+     [
+      "icon:users|Maya",
+      "3",
+      ""
+     ],
+     [
+      "icon:spark|Tia",
+      "4",
+      ""
+     ]
+    ],
+    "acts": [
+     "Move 2 tasks to Maya",
+     "Open All tasks"
+    ],
+    "how": [
+     "Built for",
+     "more people"
+    ],
+    "blocks": [
+     [
+      "users",
+      "Share the work",
+      "Invite teammates by email. Give each task an owner, dates and a priority, and see every task in one list."
+     ],
+     [
+      "send",
+      "Leads to your CRM",
+      "Send each lead to HubSpot, Pipedrive or 10 other CRMs, with your own rules for matching."
+     ],
+     [
+      "shield",
+      "Your own domain",
+      "On Pro, follow-up emails come from your own domain and Claritia branding comes off."
+     ]
+    ],
+    "works": [
+     [
+      "logo:hubspot",
+      "HubSpot"
+     ],
+     [
+      "logo:pipedrive",
+      "Pipedrive"
+     ],
+     [
+      "logo:slack",
+      "Slack"
+     ],
+     [
+      "logo:teams",
+      "Microsoft Teams"
+     ],
+     [
+      "logo:googleanalytics",
+      "Google Analytics"
+     ]
+    ],
+    "faq_h": [
+     "Questions from",
+     "growing teams"
+    ],
+    "faq": [
+     [
+      "How much is Pro?",
+      "$39 per seat each month, or $31 when you pay yearly."
+     ],
+     [
+      "What does Pro add?",
+      "5,000 submissions and 2,000 AI credits a month, emails from your own domain and no Claritia branding."
+     ],
+     [
+      "How are seats counted?",
+      "Every teammate in your workspace is a seat."
+     ],
+     [
+      "Can I get alerts in Slack?",
+      "Yes. Workflows can send a Slack, Teams or Discord message."
+     ]
+    ]
+   },
+   {
+    "slug": "enterprise",
+    "name": "Enterprise",
+    "short": "Salesforce sync and no limits on submissions",
+    "icon": "shield",
+    "title": "Claritia for enterprise marketing teams | Claritia",
+    "desc": "Unlimited submissions, two-way Salesforce sync, your own domain for forms, approvals that only owners confirm, and chat help.",
+    "h1": "Built for",
+    "tone": "larger marketing teams",
+    "lead": "Unlimited submissions, two-way Salesforce sync, your own domain for forms and approvals that only owners can confirm.",
+    "crumb": "Salesforce",
+    "ask": "Is the Salesforce sync healthy?",
+    "tools": 2,
+    "say": "The sync ran 12 minutes ago. 1,240 people came in today and 86 leads went out. You are at 31% of the API limit.",
+    "head": [
+     "Check",
+     "Result",
+     ""
+    ],
+    "rows": [
+     [
+      "icon:in|People in",
+      "1,240 today",
+      "tag:Ready"
+     ],
+     [
+      "icon:out|Leads out",
+      "86 today",
+      "tag:Ready"
+     ],
+     [
+      "icon:chart|API use",
+      "31% of the limit",
+      "tag:Ready"
+     ],
+     [
+      "icon:lock|Do-not-sync records",
+      "Kept out",
+      "tag:Ready"
+     ]
+    ],
+    "acts": [
+     "Open the sync log",
+     "See field rules"
+    ],
+    "how": [
+     "Control at",
+     "a larger scale"
+    ],
+    "blocks": [
+     [
+      "repost",
+      "Two-way Salesforce sync",
+      "Leads, contacts and accounts come in every 5 minutes. The sync pauses near your API limit and respects a do-not-sync box."
+     ],
+     [
+      "lock",
+      "Owners confirm",
+      "Only workspace owners can confirm a send, a schedule or a publish. Each piece can name its own approver."
+     ],
+     [
+      "in",
+      "Big lists",
+      "Import files up to 1,000,000 rows. Lists are checked, duplicates are found each night and blocks stay in place."
+     ]
+    ],
+    "works": [
+     [
+      "logo:salesforce",
+      "Salesforce"
+     ],
+     [
+      "logo:hubspot",
+      "HubSpot"
+     ],
+     [
+      "logo:dynamics",
+      "Dynamics 365"
+     ],
+     [
+      "logo:segment",
+      "Segment"
+     ],
+     [
+      "logo:googleanalytics",
+      "Google Analytics"
+     ]
+    ],
+    "faq_h": [
+     "Questions from",
+     "larger teams"
+    ],
+    "faq": [
+     [
+      "How much is Business?",
+      "$79 per seat each month, or $63 when you pay yearly."
+     ],
+     [
+      "What does Business add?",
+      "Unlimited submissions, 5,000 AI credits a month, Salesforce, your own domain for forms, partial answers, drop-off by question and chat help."
+     ],
+     [
+      "Can we talk to someone first?",
+      "Yes. Book a demo and we will show you Claritia on your own brand."
+     ],
+     [
+      "Can we keep records out of the sync?",
+      "Yes. A do-not-sync checkbox in Salesforce keeps a record out."
+     ]
+    ]
+   }
+  ]
+ }
+]

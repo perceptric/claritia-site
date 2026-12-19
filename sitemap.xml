@@ -1,6 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://tryclaritia.com/</loc><lastmod>2026-10-26</lastmod></url>
+  <!-- solutions:start -->
+  <url><loc>https://tryclaritia.com/solutions/marketing-teams</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://tryclaritia.com/solutions/founders</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://tryclaritia.com/solutions/agencies</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://tryclaritia.com/solutions/content-teams</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://tryclaritia.com/solutions/social-teams</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://tryclaritia.com/solutions/email-marketers</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://tryclaritia.com/solutions/growth-teams</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://tryclaritia.com/solutions/freelancers</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://tryclaritia.com/solutions/small-business</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://tryclaritia.com/solutions/growing-teams</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://tryclaritia.com/solutions/enterprise</loc><lastmod>2026-12-19</lastmod></url>
+  <!-- solutions:end -->
   <!-- platform:start -->
   <url><loc>https://tryclaritia.com/platform/campaigns</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://tryclaritia.com/platform/calendar</loc><lastmod>2026-12-19</lastmod></url>

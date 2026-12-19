@@ -881,8 +881,8 @@
     "h1": "Send to addresses",
     "tone": "that work",
     "lead": "Claritia checks each address, finds duplicates and keeps bounces and unsubscribes out of your sends.",
-    "crumb": "Newsletter list",
-    "ask": "Check the newsletter list.",
+    "crumb": "Customers list",
+    "ask": "Check the customers list.",
     "tools": 2,
     "say": "I checked 4,210 addresses. 38 are invalid and 112 are risky. Leave out the invalid ones?",
     "head": [
@@ -1823,7 +1823,7 @@
       "8,940"
      ],
      [
-      "icon:list|Newsletter",
+      "icon:list|Customers",
       "List",
       "4,210"
      ],

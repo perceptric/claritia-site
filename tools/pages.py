@@ -1,7 +1,8 @@
-"""Builds the Platform pages at /platform/<slug>/ from tools/pages.json, with the parts of the home page: a hero with a
-picture of Tia at work, three feature blocks, what it works with, more pages in the same group, four questions and the
-dark end. Names and numbers in the pictures are samples (BRAND.md). Run after tools/nav.py and tools/sample.py:
-python3 tools/pages.py, then python3 tools/nav.py again so the menus link the new pages."""
+"""Builds the Platform pages at /platform/<slug>/ from tools/pages.json and the Solutions pages at /solutions/<slug>/ from
+tools/solutions.json, with the parts of the home page: a hero with a picture of Tia at work, three feature blocks, what
+it works with, the industries, four questions and the dark end. Names and numbers in the pictures are samples
+(BRAND.md). Run after tools/nav.py and tools/sample.py: python3 tools/pages.py, then python3 tools/nav.py again so the
+menus link the new pages."""
 import html
 import json
 import re
@@ -11,9 +12,11 @@ import sample
 import shell
 
 ROOT = shell.ROOT
-DATA = json.loads((ROOT / "tools" / "pages.json").read_text())
+# (folder, data file, the first word of the breadcrumb)
+SECTIONS = [("platform", "pages.json", "Platform"), ("solutions", "solutions.json", "Solutions")]
+DATA = {folder: json.loads((ROOT / "tools" / src).read_text()) for folder, src, _ in SECTIONS}
 CSS = ('<link rel="stylesheet" href="/assets/sample.css?v=5">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=5">\n'
-       '<link rel="stylesheet" href="/assets/pages.css?v=2">\n')
+       '<link rel="stylesheet" href="/assets/pages.css?v=3">\n')
 JS = '<script src="/assets/sample.js?v=5" defer></script>\n'
 i, lg, tag = sample.i, sample.lg, sample.tag
 esc = lambda s: html.escape(s, quote=True)
@@ -55,10 +58,10 @@ def shot(p: dict) -> str:
     return sample.win(esc(p["crumb"]), esc(p["ask"]), p["tools"], esc(p["say"]), body)
 
 
-def hero(p: dict, group: str) -> str:
+def hero(p: dict, group: str, top: str) -> str:
     return f"""<section class="sp-hero pg-hero" aria-labelledby="hero-h">
 <div class="sp-frame">
-<p class="pg-crumb"><a href="/">Platform</a><span aria-hidden="true">/</span>{esc(group)}</p>
+<p class="pg-crumb"><a href="/">{top}</a><span aria-hidden="true">/</span>{esc(group)}</p>
 <h1 class="sp-h1" id="hero-h">{esc(p["h1"])} <span class="sp-green">{esc(p["tone"])}</span></h1>
 <p class="sp-lead">{esc(p["lead"])}</p>
 <p class="sp-cta"><a class="btn btn--primary btn--lg" href="{sample.SIGNUP}">Start free{i("arrow")}</a><a class="btn btn--outline btn--lg" href="{sample.DEMO}">Book a demo</a></p>
@@ -106,7 +109,7 @@ def faq(p: dict) -> str:
     items = "".join(f"""<div class="sp-faq__i"><h3><button type="button" class="sp-faq__q" aria-expanded="false">{esc(q)}{i("down")}</button></h3><p class="sp-faq__a">{esc(a)}</p></div>""" for q, a in p["faq"])
     return f"""<section class="sp-sec" id="faq" aria-labelledby="faq-h">
 <div class="sp-frame sp-faq">
-<div><h2 class="sp-h2" id="faq-h">Questions about <span class="sp-tone">{esc(p["name"].lower() if p["name"] not in KEEP_CASE else p["name"])}</span></h2><p class="sp-lead">We are happy to show you Claritia on your own brand.</p><p class="sp-cta sp-cta--left"><a class="btn btn--outline" href="{sample.DEMO}">Book a demo</a></p></div>
+<div><h2 class="sp-h2" id="faq-h">{esc(p.get("faq_h", ["Questions about", ""])[0])} <span class="sp-tone">{esc(p.get("faq_h", ["", p["name"] if p["name"] in KEEP_CASE else p["name"].lower()])[1])}</span></h2><p class="sp-lead">We are happy to show you Claritia on your own brand.</p><p class="sp-cta sp-cta--left"><a class="btn btn--outline" href="{sample.DEMO}">Book a demo</a></p></div>
 <div class="sp-faq__list">{items}</div>
 </div>
 </section>"""
@@ -121,43 +124,42 @@ def faq_ld(p: dict) -> str:
     return f'<script type="application/ld+json">{json.dumps(data)}</script>\n'
 
 
-def page(p: dict, group: dict) -> str:
+def page(p: dict, group: dict, folder: str, top: str) -> str:
     main = f"""{sample.ICONS}
 <div class="sp">
-{hero(p, group["name"])}
+{hero(p, group["name"], top)}
 {blocks(p)}
 {works(p)}
 {industries()}
 {faq(p)}
 {sample.end()}
 </div>"""
-    head = shell.head(p["title"], p["desc"], f'/platform/{p["slug"]}', CSS + faq_ld(p))
+    head = shell.head(p["title"], p["desc"], f'/{folder}/{p["slug"]}', CSS + faq_ld(p))
     return head + shell.body(main, JS).replace("<body>", '<body class="home sp-page">', 1)
 
 
 LASTMOD = "2026-12-19"
 
 
-def sitemap() -> None:
-    """The Platform pages go in their own block of sitemap.xml, right after the home page."""
+def sitemap(folder: str) -> None:
+    """Each section's pages go in their own block of sitemap.xml, right after the home page."""
     sm = ROOT / "sitemap.xml"
-    text = re.sub(r"\s*<!-- platform:start -->.*?<!-- platform:end -->", "", sm.read_text(), flags=re.S)
-    lines = "\n".join(f"  <url><loc>{shell.SITE}/platform/{p['slug']}</loc><lastmod>{LASTMOD}</lastmod></url>" for g in DATA for p in g["pages"])
+    text = re.sub(rf"\s*<!-- {folder}:start -->.*?<!-- {folder}:end -->", "", sm.read_text(), flags=re.S)
+    lines = "\n".join(f"  <url><loc>{shell.SITE}/{folder}/{p['slug']}</loc><lastmod>{LASTMOD}</lastmod></url>" for g in DATA[folder] for p in g["pages"])
     anchor = f"<url><loc>{shell.SITE}/</loc>"
     at = text.index("\n", text.index(anchor))
-    sm.write_text(text[:at] + f"\n  <!-- platform:start -->\n{lines}\n  <!-- platform:end -->" + text[at:])
+    sm.write_text(text[:at] + f"\n  <!-- {folder}:start -->\n{lines}\n  <!-- {folder}:end -->" + text[at:])
 
 
 def main() -> None:
-    n = 0
-    for group in DATA:
-        for p in group["pages"]:
-            out = ROOT / "platform" / p["slug"] / "index.html"
+    for folder, _, top in SECTIONS:
+        pages = [(p, group) for group in DATA[folder] for p in group["pages"]]
+        for p, group in pages:
+            out = ROOT / folder / p["slug"] / "index.html"
             out.parent.mkdir(parents=True, exist_ok=True)
-            out.write_text(page(p, group))
-            n += 1
-    sitemap()
-    print(f"wrote platform/ with {n} pages and the sitemap block")
+            out.write_text(page(p, group, folder, top))
+        sitemap(folder)
+        print(f"wrote {folder}/ with {len(pages)} pages and its sitemap block")
 
 
 if __name__ == "__main__":
