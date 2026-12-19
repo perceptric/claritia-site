@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://tryclaritia.com/</loc><lastmod>2026-10-26</lastmod></url>
+  <!-- platform:start -->
+  <url><loc>https://tryclaritia.com/platform/campaigns</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://tryclaritia.com/platform/calendar</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://tryclaritia.com/platform/brand-voice</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://tryclaritia.com/platform/approvals</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://tryclaritia.com/platform/results</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://tryclaritia.com/platform/email-workflows</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://tryclaritia.com/platform/ab-tests</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://tryclaritia.com/platform/link-tracking</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://tryclaritia.com/platform/list-cleaning</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://tryclaritia.com/platform/sending-domain</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://tryclaritia.com/platform/post-writer</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://tryclaritia.com/platform/social-calendar</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://tryclaritia.com/platform/social-inbox</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://tryclaritia.com/platform/social-analytics</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://tryclaritia.com/platform/forms</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://tryclaritia.com/platform/landing-pages</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://tryclaritia.com/platform/crm-sync</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://tryclaritia.com/platform/audiences</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://tryclaritia.com/platform/tia</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://tryclaritia.com/platform/mcp</loc><lastmod>2026-12-19</lastmod></url>
+  <!-- platform:end -->
   <url><loc>https://tryclaritia.com/products</loc><lastmod>2026-11-03</lastmod></url>
   <url><loc>https://tryclaritia.com/products/forms</loc><lastmod>2026-11-03</lastmod></url>
   <url><loc>https://tryclaritia.com/pricing</loc><lastmod>2026-11-03</lastmod></url>

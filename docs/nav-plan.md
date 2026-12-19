@@ -110,6 +110,16 @@ The "Works with" links go to the integration pages that already exist. This adds
 - **Footer:** the tagline under the logo still says "Forms that book the meeting". The Product column lists only
   Forms and Workflows.
 
+## 6b. Changes made while building step 2
+
+- 20 Platform pages, not 22. "Form templates" links to /templates, and the Ads page was left out because Ads is
+  hidden in the app today.
+- "Lead routing to your CRM" became "Send leads to your CRM" (/platform/crm-sync). The routing screens were removed
+  from the app; the CRM sync stays.
+- The Results page says forms send events to your own Google Analytics. Claritia does not pull reports from GA.
+- The home page MCP box now lists the tools the MCP server has today (forms, emails, results). Campaigns and social
+  are in Tia only.
+
 ## 7. Order of work
 
 1. Header with all 5 menus, the footer, and the pricing copy fix.

@@ -1,0 +1,157 @@
+"""Builds the Platform pages at /platform/<slug>/ from tools/pages.json, with the parts of the home page: a hero with a
+picture of Tia at work, three feature blocks, what it works with, more pages in the same group, four questions and the
+dark end. Names and numbers in the pictures are samples (BRAND.md). Run after tools/nav.py and tools/sample.py:
+python3 tools/pages.py, then python3 tools/nav.py again so the menus link the new pages."""
+import html
+import json
+import re
+
+import sample
+import shell
+
+ROOT = shell.ROOT
+DATA = json.loads((ROOT / "tools" / "pages.json").read_text())
+CSS = ('<link rel="stylesheet" href="/assets/sample.css?v=5">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=5">\n'
+       '<link rel="stylesheet" href="/assets/pages.css?v=1">\n')
+JS = '<script src="/assets/sample.js?v=5" defer></script>\n'
+i, lg, tag = sample.i, sample.lg, sample.tag
+esc = lambda s: html.escape(s, quote=True)
+
+# Logos that are drawn in place, not loaded from /assets/logos.
+DRAWN = {"instagram": sample.IG, "x": sample.XL, "claude": sample.CLAUDE, "chatgpt": sample.GPT, "cursor": sample.CURSOR}
+TONES = {"Ready": "g", "Sent": "g", "Approved": "g", "Verified": "g", "Winner": "g", "Top": "g", "Scheduled": "g", "Posted": "g", "Done": "g",
+         "Draft": "o", "Waiting": "o", "Needs you": "o"}
+
+
+def ext(key: str) -> str:
+    """The logo file's extension: most are svg, a few are png or jpg."""
+    return next((e for e in ("svg", "png", "jpg") if (ROOT / "assets" / "logos" / f"{key}.{e}").exists()), "svg")
+
+
+def mark(name: str) -> str:
+    """A logo (logo:hubspot), an icon (icon:mail) or nothing."""
+    kind, _, key = name.partition(":")
+    if kind == "logo":
+        return DRAWN.get(key) or lg(key, ext(key))
+    return i(key) if kind == "icon" else ""
+
+
+def cell(v: str) -> str:
+    """A table cell: "tag:Ready" is a status tag, "mark|text" puts a logo or icon before the text."""
+    if v.startswith("tag:"):
+        word = v[4:]
+        return tag(esc(word), TONES.get(word, "gr"))
+    if "|" in v:
+        m, _, text = v.partition("|")
+        return mark(m) + esc(text)
+    return esc(v)
+
+
+def shot(p: dict) -> str:
+    rows = [[cell(c) for c in r] for r in p["rows"]]
+    acts = "".join(f'<span class="sp-act{" sp-act--on" if n == 0 else ""}">{esc(a)}</span>' for n, a in enumerate(p["acts"]))
+    body = sample.table([esc(h) for h in p["head"]], rows) + f'<p class="sp-acts">{acts}</p>'
+    return sample.win(esc(p["crumb"]), esc(p["ask"]), p["tools"], esc(p["say"]), body)
+
+
+def hero(p: dict, group: str) -> str:
+    return f"""<section class="sp-hero pg-hero" aria-labelledby="hero-h">
+<div class="sp-frame">
+<p class="pg-crumb"><a href="/">Platform</a><span aria-hidden="true">/</span>{esc(group)}</p>
+<h1 class="sp-h1" id="hero-h">{esc(p["h1"])} <span class="sp-green">{esc(p["tone"])}</span></h1>
+<p class="sp-lead">{esc(p["lead"])}</p>
+<p class="sp-cta"><a class="btn btn--primary btn--lg" href="{sample.SIGNUP}">Start free{i("arrow")}</a><a class="btn btn--outline btn--lg" href="{sample.DEMO}">Book a demo</a></p>
+<div class="pg-shot">{shot(p)}</div>
+<p class="sp-note">Sample company. Names and numbers here are samples.</p>
+</div>
+</section>"""
+
+
+def blocks(p: dict) -> str:
+    cards = "".join(f'<div class="sp-box pg-box"><span class="pg-ic">{i(ic)}</span><h3>{esc(h)}</h3><p>{esc(t)}</p></div>' for ic, h, t in p["blocks"])
+    return f"""<section class="sp-sec" aria-labelledby="how-h">
+<div class="sp-frame">
+<div class="sp-head"><h2 class="sp-h2" id="how-h">{esc(p["how"][0])} <span class="sp-tone">{esc(p["how"][1])}</span></h2></div>
+<div class="pg-grid">{cards}</div>
+</div>
+</section>"""
+
+
+def works(p: dict) -> str:
+    items = "".join(f'<span>{mark(m)}{esc(n)}</span>' for m, n in p["works"])
+    return f"""<section class="sp-strip" aria-label="Works with">
+<div class="sp-frame"><p>Works with</p><div class="sp-strip__row">{items}</div></div>
+</section>"""
+
+
+def more(p: dict, group: dict) -> str:
+    links = "".join(f'<a class="pg-more" href="/platform/{q["slug"]}">{i(q["icon"])}<span><b>{esc(q["name"])}</b>{esc(q["short"])}</span></a>'
+                    for q in group["pages"] if q["slug"] != p["slug"])
+    return f"""<section class="sp-sec sp-sec--bg" aria-labelledby="more-h">
+<div class="sp-frame">
+<div class="sp-head"><h2 class="sp-h2" id="more-h">More in <span class="sp-tone">{esc(group["name"])}</span></h2></div>
+<div class="pg-mores">{links}</div>
+</div>
+</section>"""
+
+
+def faq(p: dict) -> str:
+    items = "".join(f"""<div class="sp-faq__i"><h3><button type="button" class="sp-faq__q" aria-expanded="false">{esc(q)}{i("down")}</button></h3><p class="sp-faq__a">{esc(a)}</p></div>""" for q, a in p["faq"])
+    return f"""<section class="sp-sec" id="faq" aria-labelledby="faq-h">
+<div class="sp-frame sp-faq">
+<div><h2 class="sp-h2" id="faq-h">Questions about <span class="sp-tone">{esc(p["name"].lower() if p["name"] not in KEEP_CASE else p["name"])}</span></h2><p class="sp-lead">We are happy to show you Claritia on your own brand.</p><p class="sp-cta sp-cta--left"><a class="btn btn--outline" href="{sample.DEMO}">Book a demo</a></p></div>
+<div class="sp-faq__list">{items}</div>
+</div>
+</section>"""
+
+
+KEEP_CASE = {"Tia, the AI agent", "MCP server", "A/B tests"}
+
+
+def faq_ld(p: dict) -> str:
+    data = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in p["faq"]]}
+    return f'<script type="application/ld+json">{json.dumps(data)}</script>\n'
+
+
+def page(p: dict, group: dict) -> str:
+    main = f"""{sample.ICONS}
+<div class="sp">
+{hero(p, group["name"])}
+{blocks(p)}
+{works(p)}
+{more(p, group)}
+{faq(p)}
+{sample.end()}
+</div>"""
+    head = shell.head(p["title"], p["desc"], f'/platform/{p["slug"]}', CSS + faq_ld(p))
+    return head + shell.body(main, JS).replace("<body>", '<body class="home sp-page">', 1)
+
+
+LASTMOD = "2026-12-19"
+
+
+def sitemap() -> None:
+    """The Platform pages go in their own block of sitemap.xml, right after the home page."""
+    sm = ROOT / "sitemap.xml"
+    text = re.sub(r"\s*<!-- platform:start -->.*?<!-- platform:end -->", "", sm.read_text(), flags=re.S)
+    lines = "\n".join(f"  <url><loc>{shell.SITE}/platform/{p['slug']}</loc><lastmod>{LASTMOD}</lastmod></url>" for g in DATA for p in g["pages"])
+    anchor = f"<url><loc>{shell.SITE}/</loc>"
+    at = text.index("\n", text.index(anchor))
+    sm.write_text(text[:at] + f"\n  <!-- platform:start -->\n{lines}\n  <!-- platform:end -->" + text[at:])
+
+
+def main() -> None:
+    n = 0
+    for group in DATA:
+        for p in group["pages"]:
+            out = ROOT / "platform" / p["slug"] / "index.html"
+            out.parent.mkdir(parents=True, exist_ok=True)
+            out.write_text(page(p, group))
+            n += 1
+    sitemap()
+    print(f"wrote platform/ with {n} pages and the sitemap block")
+
+
+if __name__ == "__main__":
+    main()

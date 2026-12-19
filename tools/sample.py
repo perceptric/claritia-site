@@ -120,10 +120,11 @@ def diff() -> str:
 
 
 # ---------- Work from your AI ----------
+# The tools the MCP server has today (src/lib/mcpTools.ts in the app repo).
 SKILLS = [
-    ("/campaign-plan", "Campaign plan"), ("/email-flow", "Email workflow"), ("/social-week", "A week of posts"),
-    ("/repurpose", "One piece, every channel"), ("/lead-form", "Lead form"), ("/brand-voice", "Brand voice"),
-    ("/subject-lines", "Subject lines"), ("/results-review", "Results review"),
+    ("create_form", "Build a form"), ("edit_form", "Change a form"), ("get_answers", "Read the answers"),
+    ("publish_form", "Publish a form"), ("create_email", "Write an email"), ("send_test", "Send a test"),
+    ("schedule_campaign", "Schedule a send"), ("email_results", "Email results"),
 ]
 
 
@@ -135,14 +136,14 @@ def mcp() -> str:
 <div class="sp-split__t">
 <p class="sp-label">MCP</p>
 <h2 class="sp-h2" id="mcp-h">Use Claritia from <span class="sp-tone">Claude, ChatGPT or Cursor</span></h2>
-<p class="sp-lead">Connect Claritia once. Then ask your AI tool to plan a campaign, plan an email workflow or check your results, and it uses your data from Claritia. Skills are saved steps for common jobs, like writing a week of posts.</p>
+<p class="sp-lead">Connect Claritia once. Then ask your AI tool to build a form, read the answers, write an email or check how your emails did. It uses your data from Claritia.</p>
 <p class="sp-cta sp-cta--left"><a class="btn btn--primary btn--lg" href="{SIGNUP}">Connect Claritia{i("arrow")}</a></p>
 <p class="sp-apps">{apps}</p>
 </div>
 <div class="sp-chatwin">
 <div class="sp-chatwin__top"><span>{CLAUDE} Claude</span><span class="sp-ok">{i("check")}Claritia connected</span></div>
 <div class="sp-chatwin__body">
-<p class="sp-chatwin__l">Claritia skills <span>Use arrows to pick</span></p>
+<p class="sp-chatwin__l">Claritia tools <span>Use arrows to pick</span></p>
 <ul class="sp-skills">{rows}</ul>
 </div>
 <div class="sp-chatwin__in"><span>/</span><span class="sp-caret" aria-hidden="true"></span><span class="sp-send">{i("up")}</span></div>
@@ -403,12 +404,12 @@ def end() -> str:
 <p class="sp-term__top">claude in ~/acme</p>
 <pre><span class="sp-term__d">$</span> claude mcp add --transport http claritia https://app.tryclaritia.com/api/mcp
 <span class="sp-term__g">✓ Connected to Claritia · workspace Acme</span>
-<span class="sp-term__d">$</span> /results-review last week
-<span class="sp-term__m">reading 12 pieces across 5 channels…</span>
-  LinkedIn     71 leads   <span class="sp-term__g">▲ 18</span>
-  Email        58 leads   <span class="sp-term__g">▲ 9</span>
-  Blog         35 leads   <span class="sp-term__g">▲ 4</span>
-<span class="sp-term__g">✓ 2 posts drafted · approve to schedule</span>
+<span class="sp-term__d">&gt;</span> How did last week's emails do?
+<span class="sp-term__m">email_results · 3 emails…</span>
+  April news     42% opened   <span class="sp-term__g">6.1% clicked</span>
+  Report email   38% opened   <span class="sp-term__g">4.8% clicked</span>
+  Welcome        55% opened   <span class="sp-term__g">9.2% clicked</span>
+<span class="sp-term__g">✓ April news did best · draft a follow-up?</span>
 <span class="sp-term__d">$</span> <span class="sp-caret" aria-hidden="true"></span></pre>
 </div>
 </div>
@@ -436,12 +437,13 @@ DESC = "One platform for all Email, Social, Forms and Campaigns. Tia, the AI age
 CSS = '<link rel="stylesheet" href="/assets/sample.css?v=5">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=5">\n'
 JS = '<script src="/assets/sample.js?v=5" defer></script>\n'
 
-# The home page. index.html also holds the header, phone menu and footer that tools/shell.py copies into every other
-# page, so those parts are kept from the file as it is and only the head, the main and the page script change.
-INDEX = (ROOT / "index.html").read_text()
-top = INDEX[INDEX.index('<a class="skip"'):INDEX.index("<main")]
-foot = INDEX[INDEX.index("</main>") + len("</main>"):INDEX.index('<script src="/assets/site.js')]
-home = (shell.head(TITLE, DESC, "/", CSS) + f"""
+def main() -> None:
+    # The home page. index.html also holds the header, phone menu and footer that tools/shell.py copies into every other
+    # page, so those parts are kept from the file as it is and only the head, the main and the page script change.
+    INDEX = (ROOT / "index.html").read_text()
+    top = INDEX[INDEX.index('<a class="skip"'):INDEX.index("<main")]
+    foot = INDEX[INDEX.index("</main>") + len("</main>"):INDEX.index('<script src="/assets/site.js')]
+    home = (shell.head(TITLE, DESC, "/", CSS) + f"""
 <body class="home sp-page">
 {top}<main id="main">
 {MAIN}
@@ -449,13 +451,13 @@ home = (shell.head(TITLE, DESC, "/", CSS) + f"""
 {JS}</body>
 </html>
 """)
-(ROOT / "index.html").write_text(home)
-print("wrote index.html")
+    (ROOT / "index.html").write_text(home)
+    print("wrote index.html")
 
-# The old preview address sends people to the home page.
-out = ROOT / "sample" / "index.html"
-out.parent.mkdir(exist_ok=True)
-out.write_text("""<!doctype html>
+    # The old preview address sends people to the home page.
+    out = ROOT / "sample" / "index.html"
+    out.parent.mkdir(exist_ok=True)
+    out.write_text("""<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -467,4 +469,8 @@ out.write_text("""<!doctype html>
 <body><a href="/">Go to the Claritia home page</a></body>
 </html>
 """)
-print("wrote", out.relative_to(ROOT))
+    print("wrote", out.relative_to(ROOT))
+
+
+if __name__ == "__main__":
+    main()

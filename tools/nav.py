@@ -82,12 +82,11 @@ PLATFORM = [
         ("Social calendar", "n-cal", "/platform/social-calendar", "/#social"),
         ("Social inbox", "n-chat", "/platform/social-inbox", "/#social"),
         ("Social analytics", "n-chart", "/platform/social-analytics", "/#social"),
-        ("Ads accounts", "n-ads", "/platform/ads", "/#social"),
     ]),
     ("Forms and pages", [
         ("Forms", "n-form", "/platform/forms", "/products/forms"),
         ("Landing pages", "n-page", "/platform/landing-pages", "/#forms"),
-        ("Lead routing to your CRM", "n-route", "/platform/lead-routing", "/#forms"),
+        ("Send leads to your CRM", "n-route", "/platform/crm-sync", "/#forms"),
         ("Audiences", "n-users", "/platform/audiences", "/#forms"),
         ("Form templates", "n-grid", "/templates", "/templates"),
     ]),
