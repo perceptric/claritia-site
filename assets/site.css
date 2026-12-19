@@ -776,3 +776,54 @@ button.tabb { cursor: pointer; }
 .consent__link:hover { color: #fff; }
 .consent button:focus-visible, .consent__link:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; }
 @media (prefers-reduced-motion: reduce) { .consent { animation: none; } }
+
+/* ---------- Menus from tools/nav.py: Platform, Solutions, Resources ---------- */
+.site-header__bar { max-width: 1200px; }
+.site-actions__demo { height: 36px; padding: 0 14px; font-size: 14px; }
+.nav__panel--plat, .nav__panel--sol { width: min(1120px, calc(100vw - 48px)); padding: 18px 16px 16px; }
+.nav__panel--res { width: 600px; }
+.nav__panel--res .menu { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.pcols { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)) minmax(0, 1.2fr); gap: 4px 12px; }
+.pcol { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.pitem { display: flex; align-items: center; gap: 10px; padding: 6px 8px; border-radius: var(--r-sm); font-size: 14px; line-height: 20px; color: var(--text); transition: background-color var(--fast) var(--ease); }
+.pitem:hover { background: var(--surface-3); color: var(--ink); }
+.ptile { display: grid; place-items: center; flex: none; width: 28px; height: 28px; border-radius: var(--r-sm); background: var(--surface-3); color: var(--ink); }
+.ptile .i { width: 15px; height: 15px; }
+.tia-card { display: flex; flex-direction: column; gap: 6px; margin-top: 10px; padding: 16px; border-radius: var(--r-lg); background: var(--dark); color: #fff; }
+.tia-card b { font-size: 16px; font-weight: 600; }
+.tia-card > span:not(.tia-card__mark) { font-size: 13px; line-height: 19px; color: var(--dark-body); }
+.tia-card em { display: inline-flex; align-items: center; gap: 6px; margin-top: 4px; font-style: normal; font-size: 13px; font-weight: 500; }
+.tia-card em .i { width: 14px; height: 14px; }
+.tia-card__mark { display: grid; place-items: center; width: 32px; height: 32px; border-radius: var(--r-sm); background: var(--green); color: #fff; }
+.tia-card__mark .i { width: 18px; height: 18px; }
+.scols { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.7fr) minmax(0, 1.2fr) minmax(0, 1.2fr); gap: 4px 16px; }
+.mcol__h--gap { margin-top: 12px; }
+.mtool .i { flex: none; width: 18px; height: 18px; color: var(--meta); }
+@media (min-width: 1141px) {
+  .site-nav { position: static; transform: none; margin-left: 24px; }
+  .site-nav .nav__group { position: static; }
+  .site-header__bar > .site-nav ~ .site-actions { margin-left: auto; }
+  .nav__panel { left: 50%; }
+}
+@media (max-width: 1280px) { .site-actions__demo { display: none; } }
+@media (max-width: 1140px) {
+  .site-nav, .site-actions .btn--primary { display: none; }
+  .site-actions { margin-left: auto; gap: 8px; }
+  .menu-btn { display: grid; }
+}
+
+/* ---------- Footer: link columns, contact buttons and the big name ---------- */
+.site-footer__frame { overflow: hidden; }
+.site-footer__in { grid-template-columns: minmax(0, 1.4fr) repeat(4, minmax(0, 1fr)); }
+.site-footer ul { gap: 14px; }
+.site-footer li a { font-size: 15px; line-height: 18px; }
+.site-footer__more { display: inline-flex; align-items: center; gap: 6px; color: var(--dark-body) !important; }
+.site-footer__more .i { width: 14px; height: 14px; }
+.site-footer__contact { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.site-footer__contact > span { color: #fff; font-weight: 500; }
+.site-footer__pill { display: inline-flex; align-items: center; gap: 8px; height: 36px; padding: 0 14px; border-radius: var(--r-pill); background: rgba(255, 255, 255, .08); color: #fff; font-size: 14px; font-weight: 500; transition: background-color var(--fast) var(--ease); }
+.site-footer__pill:hover { background: rgba(255, 255, 255, .14); }
+.site-footer__pill .i { width: 16px; height: 16px; }
+.site-footer__word { margin: 0 0 -0.22em; padding: 0 24px; font-size: clamp(88px, 19vw, 280px); line-height: 1; font-weight: 700; letter-spacing: -0.05em; text-align: center; color: rgba(255, 255, 255, .05); white-space: nowrap; user-select: none; }
+@media (max-width: 1100px) { .site-footer__in { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (max-width: 900px) { .site-footer__in { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

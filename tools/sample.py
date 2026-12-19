@@ -273,7 +273,8 @@ def feats() -> str:
     for n, (label, ic, h1, h2, p, pts, btn, crumb, ask, tools, say, body) in enumerate(FEATS):
         items = "".join(f'<li>{i(a)}{t}</li>' for a, t in pts)
         bars = "".join(f'<i{" class=is-on" if k <= n else ""}></i>' for k in range(total))
-        anchor = ' id="workflows"' if label == "Email" else ""
+        ids = {"Your brand": "brand", "Campaigns": "campaigns", "Email": "workflows", "Social": "social", "Forms": "forms", "Results": "results"}
+        anchor = f' id="{ids[label]}"' if label in ids else ""
         cards.append(f"""<article class="sp-feat"{anchor} style="--n:{n}">
 <div class="sp-feat__t">
 <p class="sp-label">{label}</p>
