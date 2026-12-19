@@ -10,7 +10,7 @@ A small B2B team can't afford to waste the visitors it already gets, yet most si
 
 Inbound lead generation covers the full path from a buyer finding you to a meeting on your calendar. Each step can leak leads, and the steps after the form are often the easiest to fix.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to turn inbound visitors into leads with a form that starts a follow-up email and sends each lead to your CRM, with 250 submissions a month free.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to turn inbound visitors into leads with a form that starts a follow-up email and sends each lead to your CRM, free for 30 days.
 
 This guide covers the channels that bring inbound leads, the form that captures them, speed to lead, booking and follow-up.
 
@@ -102,7 +102,7 @@ The old way: the lead fills in a form, a rep emails a few times, the lead picks 
 
 The better way: the form ends on the right person's calendar. The lead's name and email are already filled in. They pick a time, get a confirmation with a calendar invite, and you see the booking with their answers.
 
-Claritia has no booking of its own. On Starter and up, a form can send people to your scheduling tool's booking page as soon as they finish, and the follow-up email can carry the same link.
+Claritia has no booking of its own. On Growth and up, a form can send people to your scheduling tool's booking page as soon as they finish, and the follow-up email can carry the same link.
 
 A few things to set up:
 
@@ -143,7 +143,7 @@ Keep follow-up short and in your own voice. Stop it as soon as the lead books or
 
 Tia, its AI agent, builds forms from a sentence or by reading your website, and drafts the follow-up emails in your brand's voice. You approve before anything goes out. You can also start from one of 840 templates.
 
-Its forms come with hidden fields and spam protection on every plan. On Starter, leads go to your CRM and Slack sends an alert with the answers. On Pro, each lead can go to the right person based on its answers, with a log of why. It has no built-in meeting booking, so you use a scheduling tool next to it.
+Its forms come with hidden fields and spam protection on every plan. On Growth, leads go to your CRM and Slack sends an alert with the answers. On Pro, each lead can go to the right person based on its answers, with a log of why. It has no built-in meeting booking, so you use a scheduling tool next to it.
 
 ### HubSpot
 
@@ -195,6 +195,6 @@ Inbound leads are usually warmer, while outbound lets you pick exactly who to re
 
 Start with a short form that sends each lead to one owner and starts a follow-up email on the spot, so every good lead hears from you fast.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first inbound lead form and send each lead to your CRM, with 250 submissions a month free.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first inbound lead form and send each lead to your CRM, free for 30 days.
 
 You can also browse [lead generation templates](/templates/category/lead-generation) to start from a ready-made form.

@@ -110,7 +110,7 @@
     "faq": [
      [
       "How is Claritia priced for a team?",
-      "Per seat, each month. Every teammate in your workspace is a seat. Starter is $15, Pro is $39 and Business is $79 per seat."
+      "By the emails you send each month. Growth is $49, Pro is $149 and Scale is $399 a month. Every plan has unlimited teammates at no extra cost."
      ],
      [
       "Can my team comment on the work?",
@@ -132,10 +132,10 @@
     "short": "Marketing without a full team",
     "icon": "flag",
     "title": "Claritia for founders who run their own marketing | Claritia",
-    "desc": "Tell Tia what you want to launch. Claritia plans the campaign, writes the emails and posts, and waits for your OK. Free for one person.",
+    "desc": "Tell Tia what you want to launch. Claritia plans the campaign, writes the emails and posts, and waits for your OK. Free for 30 days.",
     "h1": "Run your marketing",
     "tone": "without a full team",
-    "lead": "Tell Tia what you want to launch. Tia plans it, writes the emails and posts, and waits for your OK. Free for one person.",
+    "lead": "Tell Tia what you want to launch. Tia plans it, writes the emails and posts, and waits for your OK. Free for 30 days.",
     "crumb": "Launch",
     "ask": "We launch the new plan on Monday. What should we send?",
     "tools": 5,
@@ -239,8 +239,8 @@
     ],
     "faq": [
      [
-      "Is there a free plan?",
-      "Yes. Free is for one person and needs no card. It has unlimited forms and 100 AI credits a month."
+      "Is there a free trial?",
+      "Yes. Try Claritia free for 30 days with no card. The trial has unlimited forms, unlimited teammates and 100 AI credits."
      ],
      [
       "Will Tia post or send without me?",
@@ -365,8 +365,8 @@
       "Yes. Set them as the approver on a piece. They see it with Approve and Send back."
      ],
      [
-      "How are seats counted?",
-      "Every teammate in a workspace is a seat in that workspace."
+      "How many teammates can we add?",
+      "As many as you need. Teammates are free and unlimited on every plan."
      ]
     ]
    },
@@ -846,7 +846,7 @@
     "short": "Marketing for your clients, done faster",
     "icon": "star",
     "title": "Claritia for freelancers and consultants | Claritia",
-    "desc": "Plan campaigns, write emails and posts in each client's voice, and send the work for approval. Start free.",
+    "desc": "Plan campaigns, write emails and posts in each client's voice, and send the work for approval. Try it free for 30 days.",
     "h1": "Do more client work",
     "tone": "in less time",
     "lead": "Plan campaigns and write emails and posts in each client's voice. Send the work for approval and track what it brought in.",
@@ -939,7 +939,7 @@
     "faq": [
      [
       "Can I start for free?",
-      "Yes. Free is for one person and needs no card."
+      "Yes. Try Claritia free for 30 days, with no card needed."
      ],
      [
       "Can I work in my client's account?",
@@ -1414,8 +1414,8 @@
     ],
     "faq": [
      [
-      "Is there a free plan?",
-      "Yes. Free is for one person and needs no card. It has unlimited forms and 100 AI credits a month."
+      "Is there a free trial?",
+      "Yes. Try Claritia free for 30 days with no card. The trial has unlimited forms, unlimited teammates and 100 AI credits."
      ],
      [
       "Can Tia write in my voice?",
@@ -2113,7 +2113,7 @@
      ],
      [
       "Do you have Salesforce?",
-      "Yes, on Business. Leads, contacts and accounts sync both ways every 5 minutes."
+      "Yes, on Scale. Leads, contacts and accounts sync both ways every 5 minutes."
      ],
      [
       "Does anything go out without approval?",
@@ -2220,8 +2220,8 @@
     ],
     "faq": [
      [
-      "Is there a free plan?",
-      "Yes. Free is for one person and needs no card. It has unlimited forms and 100 AI credits a month."
+      "Is there a free trial?",
+      "Yes. Try Claritia free for 30 days with no card. The trial has unlimited forms, unlimited teammates and 100 AI credits."
      ],
      [
       "Can I thank each new member by email?",
@@ -2336,8 +2336,8 @@
     ],
     "faq": [
      [
-      "Is there a free plan?",
-      "Yes. Free is for one person and needs no card. It has unlimited forms and 100 AI credits a month."
+      "Is there a free trial?",
+      "Yes. Try Claritia free for 30 days with no card. The trial has unlimited forms, unlimited teammates and 100 AI credits."
      ],
      [
       "Can I post on Instagram and Facebook?",
@@ -2587,7 +2587,7 @@
      ],
      [
       "How many workflow emails can I send?",
-      "1,000 a month on Free, 10,000 on Starter, 50,000 on Pro and 200,000 on Business."
+      "1,000 in the 30-day free trial, then 10,000 a month on Growth, 50,000 on Pro and 200,000 on Scale. Extra packs start at $10 a month for 10,000 more."
      ],
      [
       "Does anything go out without approval?",
@@ -2820,7 +2820,7 @@
      ],
      [
       "How many submissions can I get?",
-      "250 a month on Free, 2,000 on Starter, 5,000 on Pro and no limit on Business."
+      "250 in the 30-day free trial, then 2,000 a month on Growth, 10,000 on Pro and no limit on Scale."
      ],
      [
       "Does anything go out without approval?",
@@ -3285,13 +3285,13 @@
    {
     "slug": "small-business",
     "name": "Solo and small business",
-    "short": "Free for one person",
+    "short": "Free for 30 days",
     "icon": "home",
     "title": "Claritia for solo founders and small businesses | Claritia",
-    "desc": "Free for one person with unlimited forms. Tia plans your emails and posts and waits for your OK. Starter is $15 per seat.",
+    "desc": "Try Claritia free for 30 days with unlimited forms. Tia plans your emails and posts and waits for your OK. Growth is $49 a month.",
     "h1": "Big marketing for",
     "tone": "a small team",
-    "lead": "Start free with unlimited forms. Tia plans your emails and posts, and nothing goes out until you say yes.",
+    "lead": "Try it free for 30 days with unlimited forms. Tia plans your emails and posts, and nothing goes out until you say yes.",
     "crumb": "This week",
     "ask": "What should we send this week?",
     "tools": 4,
@@ -3334,8 +3334,8 @@
     "blocks": [
      [
       "form",
-      "Unlimited forms, free",
-      "Free has unlimited forms, 250 submissions and 1,000 workflow emails a month. Start from 840 templates."
+      "Unlimited forms on every plan",
+      "The free trial has unlimited forms, 250 submissions and 1,000 emails. Start from 840 templates."
      ],
      [
       "spark",
@@ -3380,16 +3380,16 @@
     ],
     "faq": [
      [
-      "What does Free include?",
-      "One seat, unlimited forms, 250 submissions, 100 AI credits and 1,000 workflow emails a month. No card needed."
+      "What does the free trial include?",
+      "30 days with unlimited teammates and forms, 250 submissions, 100 AI credits, 1,000 emails and 3 social accounts. No card needed."
      ],
      [
-      "What happens after 250 submissions?",
-      "Forms keep working and every submission is saved. The extra ones show after an upgrade or on the 1st of the month."
+      "What happens when the trial ends?",
+      "Sending waits, Tia stops and new social posts stop until you pick a plan. Forms keep saving every answer, so no lead is lost."
      ],
      [
-      "How much is Starter?",
-      "$15 per seat each month, or $12 when you pay yearly."
+      "How much is Growth?",
+      "$49 a month, or $39 when you pay yearly. It has 10,000 emails a month and unlimited teammates."
      ],
      [
       "Can I cancel any time?",
@@ -3403,7 +3403,7 @@
     "short": "Room to share the work",
     "icon": "up",
     "title": "Claritia for growing marketing teams | Claritia",
-    "desc": "Add teammates, give tasks owners, send leads to your CRM and follow up from your own domain. Pro is $39 per seat.",
+    "desc": "Add teammates for free, give tasks owners, send leads to your CRM and follow up from your own domain. Pro is $149 a month.",
     "h1": "Room to grow",
     "tone": "as your team does",
     "lead": "Add teammates, give each task an owner, send leads to your CRM and follow up from your own domain.",
@@ -3455,7 +3455,7 @@
      [
       "shield",
       "Your own domain",
-      "On Pro, follow-up emails come from your own domain and Claritia branding comes off."
+      "On Pro, follow-up emails come from your own domain, with a custom tracking domain and inbox health."
      ]
     ],
     "works": [
@@ -3487,15 +3487,15 @@
     "faq": [
      [
       "How much is Pro?",
-      "$39 per seat each month, or $31 when you pay yearly."
+      "$149 a month, or $119 when you pay yearly, with unlimited teammates."
      ],
      [
       "What does Pro add?",
-      "5,000 submissions and 2,000 AI credits a month, emails from your own domain and no Claritia branding."
+      "50,000 emails, 5,000 AI credits and 10,000 form submissions a month, 15 social accounts, emails from your own domain, a custom tracking domain and inbox health."
      ],
      [
-      "How are seats counted?",
-      "Every teammate in your workspace is a seat."
+      "Do teammates cost extra?",
+      "No. Every plan has unlimited teammates."
      ],
      [
       "Can I get alerts in Slack?",
@@ -3597,12 +3597,12 @@
     ],
     "faq": [
      [
-      "How much is Business?",
-      "$79 per seat each month, or $63 when you pay yearly."
+      "How much does it cost?",
+      "Scale is $399 a month, or $319 when you pay yearly, with 200,000 emails. Enterprise has custom volume and a named account manager, priced with you."
      ],
      [
-      "What does Business add?",
-      "Unlimited submissions, 5,000 AI credits a month, Salesforce, your own domain for forms, partial answers, drop-off by question and chat help."
+      "What does Scale add?",
+      "200,000 emails and 15,000 AI credits a month, 50 social accounts, unlimited submissions, Salesforce two-way sync, your own domain for forms, partial answers, drop-off by question and chat help."
      ],
      [
       "Can we talk to someone first?",

@@ -57,7 +57,7 @@ Prices checked November 2026.
 
 | Tool | Best for | Free plan | Paid from | Editor style |
 |---|---|---|---|---|
-| [Claritia](/) | Forms that start follow-up | Unlimited forms, 250 submissions a month | $12 a seat a month, billed yearly | Describe it to Tia, then edit by hand or by asking |
+| [Claritia](/) | Forms that start follow-up | 30-day free trial, 250 submissions | $39 a month, billed yearly | Describe it to Tia, then edit by hand or by asking |
 | [Jotform](https://www.jotform.com/) | A template for every need | 5 forms, 100 submissions a month | $34 a month, billed yearly | Drag and drop with widgets |
 | [Fillout](https://www.fillout.com/) | A big free allowance | 1,000 responses a month | $15 a month, billed yearly | Drag and drop or AI |
 | [WPForms](https://wpforms.com/) | WordPress sites | WPForms Lite | $49.50 for the first year | Drag and drop inside WordPress |
@@ -82,7 +82,7 @@ It works differently from a classic drag and drop builder. Tia, the AI form buil
 
 - **Tia, the AI form builder:** Builds a form from a plain sentence, and adds or fixes questions when you ask.
 - **15 field types:** Including file uploads, on every plan.
-- **Pages and logic:** Multi-page forms, show-if logic, page skips and calculations on the free plan.
+- **Pages and logic:** Multi-page forms, show-if logic, page skips and calculations on every plan.
 - **840 templates and 18 styles:** Start from a real form in your field. See the [form templates](/templates).
 - **Follow-up after the form:** Each answer can start an email workflow, with waits and branches on the answers.
 
@@ -90,7 +90,7 @@ It works differently from a classic drag and drop builder. Tia, the AI form buil
 
 - **Fast first draft:** A full form from one sentence.
 - **Logic for free:** Conditional logic and calculations are on every plan.
-- **Seat pricing:** Every teammate in your workspace is a seat.
+- **Free teammates:** Every plan has unlimited teammates.
 
 ### Cons
 
@@ -100,12 +100,15 @@ It works differently from a classic drag and drop builder. Tia, the AI form buil
 
 ### Price and plans
 
-You can start on the free plan with no card. Paid plans are priced per seat, and every teammate in your workspace is a seat.
+You can try Claritia free for 30 days with no card. Plans are priced by how many emails you send, and every plan has forms, social posts and unlimited teammates.
 
-- **Free:** $0 for 1 seat and 250 submissions a month.
-- **Starter:** $15 a seat a month ($12 billed yearly). Adds e-signatures, Stripe payments and HubSpot.
-- **Pro:** $39 a seat a month ($31 billed yearly). Sends each lead to the right person by its answers and removes Claritia branding.
-- **Business:** $79 a seat a month ($63 billed yearly). Adds partial answers and Salesforce.
+- **Free trial:** $0 for 30 days, with 1,000 emails, 250 form submissions and 100 AI credits.
+- **Growth:** $49 a month ($39 billed yearly). 10,000 emails, 2,000 submissions and 1,000 AI credits a month, plus HubSpot and other CRMs, e-signatures and Stripe payments.
+- **Pro:** $149 a month ($119 billed yearly). 50,000 emails, 10,000 submissions and 5,000 AI credits a month, plus a custom tracking domain, inbox health and follow-up emails from your own domain.
+- **Scale:** $399 a month ($319 billed yearly). 200,000 emails, 15,000 AI credits and unlimited submissions a month, plus Salesforce, partial answers and your own domain for forms.
+- **Enterprise:** Custom volume and a named account manager.
+
+Need more emails? Extra packs start at $10 a month for 10,000 more, on any paid plan.
 
 ## 2. Jotform
 
@@ -350,15 +353,15 @@ For a simple form, Google Forms and Jotform are easy to learn. If you'd rather s
 
 ### Is there a free drag and drop form builder?
 
-Yes. Jotform, Fillout, Zoho Forms, Cognito Forms and Google Forms all have free plans, and WPForms has a free Lite version. Claritia is free for 1 seat and 250 submissions a month. Read more in our list of [free form builders](/blog/best-free-form-builder).
+Yes. Jotform, Fillout, Zoho Forms, Cognito Forms and Google Forms all have free plans, and WPForms has a free Lite version. Claritia has a 30-day free trial with 250 submissions. Read more in our list of [free form builders](/blog/best-free-form-builder).
 
 ### Can I add a drag and drop form to my website?
 
-Yes. Most tools give you a link and an embed code. Claritia forms go on any site with one script tag, on every plan, Free included.
+Yes. Most tools give you a link and an embed code. Claritia forms go on any site with one script tag, on every plan, the free trial included.
 
 ### Do drag and drop form builders support conditional logic?
 
-Most do. Claritia, Fillout and Jotform include it on their free plans, and WPForms has it on every paid plan. Google Forms has simple section-based branching.
+Most do. Claritia includes it on every plan, Fillout and Jotform include it on their free plans, and WPForms has it on every paid plan. Google Forms has simple section-based branching.
 
 ### What's the difference between a drag and drop and an AI form builder?
 
@@ -368,6 +371,6 @@ In a drag and drop builder, you place each field yourself. An AI form builder dr
 
 Pick two builders from this list and build the same real form in each. The one you finish faster, without looking for help, is your editor.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first form from one sentence, with 250 submissions a month free.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first form from one sentence, free for 30 days.
 
 You can also browse the [840 form templates](/templates) or see how [Claritia forms](/products/forms) work.

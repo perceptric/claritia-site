@@ -113,7 +113,7 @@ In most AI form builders, you can ask the AI for a change or add show-if rules i
 ## Step 7: Send the answers to Google Sheets
 
 - **Google Forms:** Open **Responses**, click **More** and choose **Select destination for responses**. Create a new spreadsheet or pick one you have.
-- **Claritia:** On Starter, each fill adds a row to the sheet you pick, and a new question gets its own column. See the [Google Sheets integration](/integrations/google-sheets).
+- **Claritia:** On Growth, each fill adds a row to the sheet you pick, and a new question gets its own column. See the [Google Sheets integration](/integrations/google-sheets).
 - **Other tools:** Fillout, Tally and Jotform each have a Google Sheets integration. Connect your Google account and pick the sheet.
 
 In Google Forms, the sheet link sits at the top of the **Responses** tab.
@@ -154,7 +154,7 @@ Forms can be shared by email, link, or embed. Responses show up as live charts, 
 
 You can also start from one of 840 templates. Tia drafts the follow-up emails in your brand's voice, and you approve them before anything goes out.
 
-Tia comes with 100 AI credits on the free plan, and a whole new form uses 10. Google Forms import is free, and the Google Sheets integration starts on Starter at $12 a seat a month, billed yearly.
+Tia comes with 100 AI credits in the 30-day free trial, and a whole new form uses 10. Google Forms import is free, and the Google Sheets integration starts on Growth at $39 a month, billed yearly.
 
 ### Fillout
 
@@ -196,16 +196,16 @@ If you're on an eligible plan, Gemini is built in. On a free account, try an add
 
 ### Can an AI form builder send answers to Google Sheets?
 
-Yes. Claritia sends each fill to Google Sheets from Starter. Fillout, Tally and Jotform also connect to Google Sheets.
+Yes. Claritia sends each fill to Google Sheets from Growth. Fillout, Tally and Jotform also connect to Google Sheets.
 
 ### Can I move my Google Form to another tool?
 
-Yes. Claritia imports a Google Form from its edit link on every plan, the free one included. The questions come over, and the answers stay in Google.
+Yes. Claritia imports a Google Form from its edit link on every plan, the free trial included. The questions come over, and the answers stay in Google.
 
 ## Get started
 
 Let AI write the first draft from a clear prompt. Add the logic and the sheet yourself. If the form is for leads, give it a next step too, like a meeting to book.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form with Tia and send answers to Google Sheets, with 250 submissions a month free.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form with Tia and send answers to Google Sheets, free for 30 days.
 
 You can also see the [Google Forms import](/integrations/google-forms) or browse 840 free [form templates](/templates).

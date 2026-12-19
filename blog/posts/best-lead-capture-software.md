@@ -10,7 +10,7 @@ Your website gets visitors who could buy, and most of them leave without a word.
 
 Lead capture software gives those visitors an easy way to raise a hand: a short form, a popup or a chat window. The good tools also get the lead to a person fast, ideally with a meeting booked.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to capture leads with a form or popup that starts a follow-up email and sends each lead to your CRM, with 250 submissions a month free.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to capture leads with a form or popup that starts a follow-up email and sends each lead to your CRM, free for 30 days.
 
 Below, we compare 7 lead capture tools for small B2B teams: how each one captures leads, what it costs and where it falls short.
 
@@ -44,7 +44,7 @@ Prices checked November 2026.
 
 | Tool | Best for | Free plan | Paid from | How it captures leads |
 |---|---|---|---|---|
-| [Claritia](/) | Forms that start follow-up and send leads to your CRM | Yes, 250 submissions a month | $12 a seat a month, billed yearly | Forms in the page, popups, slide-ins and side tabs |
+| [Claritia](/) | Forms that start follow-up and send leads to your CRM | 30-day free trial, 250 submissions | $39 a month, billed yearly | Forms in the page, popups, slide-ins and side tabs |
 | [HubSpot](https://www.hubspot.com/) | Teams that want forms and chat inside a CRM | Yes, for up to 2 users | $20 a seat a month (Starter) | Forms, live chat and chatbots |
 | [OptinMonster](https://optinmonster.com/) | Popups on content-heavy sites | Free trial with 500 impressions | $210 a year, billed yearly | Popups, floating bars and inline forms |
 | [Tidio](https://www.tidio.com/) | Capturing leads in live chat | Yes, 50 conversations a month | $24.17 a month, billed yearly | Live chat, chat Flows and an AI agent |
@@ -62,7 +62,7 @@ The same form can sit in the page or show as a popup, a slide-in, a corner butto
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and put a lead form with follow-up emails on your site on the free plan.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and put a lead form with follow-up emails on your site on every plan.
 
 ### Key features
 
@@ -70,7 +70,7 @@ The same form can sit in the page or show as a popup, a slide-in, a corner butto
 - **Popup embed:** Show any form as a popup on every plan, or add it with one script tag. See [Claritia forms](/products/forms).
 - **Tracking:** Hidden fields keep UTM tags, the page and the referrer, and you can add Google Analytics, Google Tag Manager, Meta Pixel and Google Ads tags.
 - **Spam control:** Cloudflare spam protection, a honeypot, a rate limit and disposable email blocking.
-- **CRM links:** On Starter, leads go to HubSpot, Pipedrive, Attio and other CRMs. See the [HubSpot integration](/integrations/hubspot).
+- **CRM links:** On Growth, leads go to HubSpot, Pipedrive, Attio and other CRMs. See the [HubSpot integration](/integrations/hubspot).
 - **Lead owners:** On Pro, each lead can go to the right person based on their answers, with a log of why.
 
 ![Claritia share panel with a form link, embed code and display options](/assets/blog/ui/ui-forms-share.webp)
@@ -80,8 +80,8 @@ The same form can sit in the page or show as a popup, a slide-in, a corner butto
 ### Pros
 
 - **Capture and follow-up in one step:** The first email can go out the moment the form is sent.
-- **A lot on the free plan:** Conditional logic, hidden fields, popups and spam checks.
-- **Seat pricing:** Every teammate in your workspace is a seat.
+- **A lot on every plan:** Conditional logic, hidden fields, popups and spam checks.
+- **Free teammates:** Every plan has unlimited teammates.
 
 ### Cons
 
@@ -92,12 +92,15 @@ The same form can sit in the page or show as a popup, a slide-in, a corner butto
 
 ### Price and plans
 
-You can start on the free plan with no card. Paid plans are priced per seat, and every teammate in your workspace is a seat.
+You can try Claritia free for 30 days with no card. Plans are priced by how many emails you send, and every plan has forms, social posts and unlimited teammates.
 
-- **Free:** $0 for 1 seat and 250 submissions a month.
-- **Starter:** $15 a seat a month ($12 billed yearly). Adds HubSpot and other CRMs, Slack alerts, Stripe payments and redirect on completion.
-- **Pro:** $39 a seat a month ($31 billed yearly). Adds follow-up emails from your own domain, lead owners by answer and no Claritia branding.
-- **Business:** $79 a seat a month ($63 billed yearly). Adds Salesforce, partial answers and drop-off by question.
+- **Free trial:** $0 for 30 days, with 1,000 emails, 250 form submissions and 100 AI credits.
+- **Growth:** $49 a month ($39 billed yearly). 10,000 emails, 2,000 submissions and 1,000 AI credits a month, plus HubSpot and other CRMs, e-signatures and Stripe payments.
+- **Pro:** $149 a month ($119 billed yearly). 50,000 emails, 10,000 submissions and 5,000 AI credits a month, plus a custom tracking domain, inbox health and follow-up emails from your own domain.
+- **Scale:** $399 a month ($319 billed yearly). 200,000 emails, 15,000 AI credits and unlimited submissions a month, plus Salesforce, partial answers and your own domain for forms.
+- **Enterprise:** Custom volume and a named account manager.
+
+Need more emails? Extra packs start at $10 a month for 10,000 more, on any paid plan.
 
 ## 2. HubSpot
 
@@ -323,7 +326,7 @@ It depends on how your visitors reach you. For a B2B team that sells through cal
 
 ### Is there free lead capture software?
 
-Yes. Claritia, HubSpot, Tidio, Typeform and Fillout all have free plans. Check the limits: Claritia allows 250 submissions a month, Fillout 1,000 responses and Tidio 50 billable conversations.
+Yes. HubSpot, Tidio, Typeform and Fillout all have free plans, and Claritia has a 30-day free trial. Check the limits: Claritia's trial allows 250 submissions, Fillout 1,000 responses a month and Tidio 50 billable conversations.
 
 ### Are popups or forms better for lead capture?
 
@@ -331,7 +334,7 @@ They do different jobs. An embedded form suits visitors ready to act, like on a 
 
 ### Can lead capture software send leads to my CRM?
 
-Most can. Claritia sends leads to HubSpot, Pipedrive, Attio and other CRMs on Starter, and to Salesforce on Business. HubSpot stores leads in its own CRM, and Typeform and Fillout connect to HubSpot.
+Most can. Claritia sends leads to HubSpot, Pipedrive, Attio and other CRMs on Growth, and to Salesforce on Scale. HubSpot stores leads in its own CRM, and Typeform and Fillout connect to HubSpot.
 
 ### What should I do with a lead right after I capture it?
 

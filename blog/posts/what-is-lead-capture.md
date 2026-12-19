@@ -10,7 +10,7 @@ Most people who visit your website leave without a trace. They read a page or tw
 
 Lead capture fixes that. It gives a visitor a clear reason to share their name and email, and it puts those details where your team will act on them. Done well, it also tells you who the person is, what they want and which campaign brought them in.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a lead capture form that saves every answer, starts a follow-up email and sends each lead to your CRM, with 250 submissions a month free.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a lead capture form that saves every answer, starts a follow-up email and sends each lead to your CRM, free for 30 days.
 
 Below: what lead capture is, how it works, what a good lead capture form looks like and which tools do it.
 
@@ -117,7 +117,7 @@ Say what you will do with their details, and don't add them to a newsletter they
 
 Tia, its AI agent, builds a form from one sentence or by reading your website, and drafts the follow-up emails in your brand's voice for you to approve. You can also start from one of 840 templates.
 
-You can show the form in the page, as a popup, a slide-in, a corner button or a side tab. Hidden fields, conditional logic and spam protection are on the free plan, and Starter sends leads to HubSpot, Pipedrive, Attio and other CRMs. See [Claritia forms](/products/forms).
+You can show the form in the page, as a popup, a slide-in, a corner button or a side tab. Hidden fields, conditional logic and spam protection are on every plan, and Growth sends leads to HubSpot, Pipedrive, Attio and other CRMs. See [Claritia forms](/products/forms).
 
 ### HubSpot
 

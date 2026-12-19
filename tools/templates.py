@@ -480,7 +480,7 @@ CLOSE = lambda line1, line2, href, label: f"""<section class="close">
         <a class="btn btn--green btn--lg" href="{href}">{label} <span class="nudge" aria-hidden="true">&rarr;</span></a>
         <a class="btn btn--ghost btn--lg" href="mailto:hello@tryclaritia.com?subject=Claritia%20demo">Book a demo</a>
       </div>
-      <p class="small">Free plan. No card needed.</p>
+      <p class="small">30-day free trial. No card needed.</p>
     </div>
   </section>"""
 
@@ -725,7 +725,7 @@ def combo_page(c: str, i: str, items) -> None:
     </div></div>
   </section>
   {gallery(("category", c), items)}
-  {CLOSE(esc(title) + ".", "Live on your site in a click.", APP + "/signup", "Start free")}"""
+  {CLOSE(esc(title) + ".", "Live on your site in a click.", APP + "/signup", "Start free trial")}"""
     page(path, f"{title} | Claritia", intro, body, [crumbs([("Form templates", "/templates"), (CAT_LABEL[c], path_of("category", c)), (IND_LABEL[i], path)])])
 
 
@@ -771,7 +771,7 @@ def list_page(kind: str, v: str, title: str, intro: str, trail: list) -> None:
   {f'<div class="wrap tkit__wrap">{kit_strip(v)}</div>' if kind == "industry" and v in KIT_OF else ""}
   {combo_links(v) if kind == "category" else ""}
   {gallery((kind, v), items)}
-  {CLOSE(esc(title) + ".", "Live on your site in a click.", APP + "/signup", "Start free")}"""
+  {CLOSE(esc(title) + ".", "Live on your site in a click.", APP + "/signup", "Start free trial")}"""
     page(path, f"{title} | Claritia", f"{len(items)} free form templates. {intro}", body, [crumbs([("Form templates", "/templates")] + trail + [(label_of(kind, v), path)])])
 
 
@@ -1114,7 +1114,7 @@ def index_page():
     </div>
   </section>
   {faq_block(INDEX_QA)}
-  {CLOSE("Make your first form in minutes.", "Free plan, live in a click.", APP + "/signup", "Start free")}"""
+  {CLOSE("Make your first form in minutes.", "Free for 30 days, live in a click.", APP + "/signup", "Start free trial")}"""
     page(
         "/templates",
         "Free form templates for every industry | Claritia",

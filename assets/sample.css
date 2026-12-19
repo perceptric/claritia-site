@@ -233,6 +233,10 @@
 .sp-plan ul { display: grid; gap: 10px; margin-top: 20px; padding-top: 18px; border-top: 1px solid var(--line-light); }
 .sp-plan li { display: flex; align-items: center; gap: 10px; font-size: 14px; color: var(--text); }
 .sp-plan li .i { width: 16px; height: 16px; flex: none; color: var(--green); }
+.sp-planx { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 14px; }
+.sp-planx p { padding: 18px 24px; border-radius: var(--r-2xl); background: var(--surface); box-shadow: 0 0 0 1px var(--line), var(--sh-rest); font-size: 14px; line-height: 22px; color: var(--body); }
+.sp-planx b { display: block; margin-bottom: 2px; font-size: 15px; font-weight: 600; color: var(--ink); }
+.sp-planx a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--line-strong); }
 .sp-more { margin-top: 28px; text-align: center; font-size: 14px; }
 .sp-more a { display: inline-flex; align-items: center; gap: 6px; font-weight: 500; color: var(--ink); }
 .sp-more a:hover { color: var(--green-strong); }
@@ -315,7 +319,7 @@ html:not(.js) .sp-faq__a { display: block; }
   .sp-brand { grid-template-columns: minmax(0, 1fr); }
   .sp-checks span { display: none; }
   .sp-mailcard { flex-wrap: wrap; }
-  .sp-bento, .sp-plans, .sp-posts { grid-template-columns: minmax(0, 1fr); }
+  .sp-bento, .sp-plans, .sp-posts, .sp-planx { grid-template-columns: minmax(0, 1fr); }
   .sp-box--wide { grid-column: auto; }
   .sp-chans { grid-template-columns: minmax(0, 1fr); }
   .sp-post:nth-child(odd) { box-shadow: none; }

@@ -10,7 +10,7 @@ Your form brings in twenty leads this week. One is a director at a company that 
 
 Lead scoring fixes the order. Each lead gets points for who they are and what they do, and the total tells your team who to call first, who to nurture and who to leave alone. A short list of rules on one page is enough to start.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form that asks the questions your score needs and sends every answer to your CRM, with 250 submissions a month free.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form that asks the questions your score needs and sends every answer to your CRM, free for 30 days.
 
 Below, we explain how a scoring model works, give you a simple point model to copy, and show how the score drives routing and follow-up.
 
@@ -132,7 +132,7 @@ Lead scoring is built into many CRMs, often on their higher plans. For prices an
 
 Its forms ask qualifying questions like company size, role and budget with set choices. Hidden fields catch UTM tags, the page and the referrer, so you know where each lead came from. Calculations can add up points as a lead answers, on every plan, and pass the total along as one more field.
 
-Each lead then goes to your CRM. HubSpot (two-way) and other CRMs connect on Starter and above, and Salesforce (two-way) is on Business. On Pro and above, a lead can also go to the right person by its answers, with a log of why.
+Each lead then goes to your CRM. HubSpot (two-way) and other CRMs connect on Growth and above, and Salesforce (two-way) is on Scale. On Pro and above, a lead can also go to the right person by its answers, with a log of why.
 
 Where it falls short: there's no built-in lead scoring, so your scores live in your CRM.
 

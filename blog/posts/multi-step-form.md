@@ -10,7 +10,7 @@ A long form on one page looks like work. A visitor sees twenty fields stacked up
 
 A multi-step form asks the same questions in small groups, one page at a time. People start with something easy, see how far they've come, and skip what doesn't apply to them. The form feels shorter, though the questions stay the same.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a multi-step form with a progress bar and page skips on the free plan, then start a follow-up email when it's sent.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a multi-step form with a progress bar and page skips on every plan, then start a follow-up email when it's sent.
 
 Below: when to use one, how to split your questions, and six example forms you can try.
 
@@ -59,7 +59,7 @@ For a newsletter signup or a three-field contact form, a single page is still be
 
 A progress bar shows people where they are and how much is left.
 
-Keep it honest. If logic skips pages, the bar should jump ahead too, not stall. For a very long form, a step count like "Step 2 of 5" can be clearer than a bar. In Claritia, multi-page forms come with a progress bar on every plan, Free included.
+Keep it honest. If logic skips pages, the bar should jump ahead too, not stall. For a very long form, a step count like "Step 2 of 5" can be clearer than a bar. In Claritia, multi-page forms come with a progress bar on every plan, the free trial included.
 
 ## Skipping steps that don't apply
 
@@ -71,7 +71,7 @@ Keep the rules simple and test each path. For more on rules, see our guide to [f
 
 Some people will leave halfway. Saving partial answers keeps what they typed, so you can see which step loses the most people and fix it. On a lead form, you also get an email to follow up with.
 
-If you keep unfinished answers, say so near the form, and follow up only when your privacy policy allows it. In Claritia, partial answers and drop-off by question are on the Business plan.
+If you keep unfinished answers, say so near the form, and follow up only when your privacy policy allows it. In Claritia, partial answers and drop-off by question are on the Scale plan.
 
 ## Multi-step form examples
 
@@ -125,9 +125,9 @@ Each example below is a real template you can fill in now. See all of them on th
 
 It builds forms from a sentence or one of 840 templates. Tia, its AI agent, drafts the follow-up emails, and you approve them before they go out.
 
-Multi-page forms, the progress bar, conditional logic and page skips are on every plan, Free included, with 250 submissions a month. The end can be a thank-you screen, and each submission can start a follow-up email.
+Multi-page forms, the progress bar, conditional logic and page skips are on every plan, the free trial included. The end can be a thank-you screen, and each submission can start a follow-up email.
 
-Partial answers and drop-off by question are on Business at $79 a seat a month ($63 billed yearly). It's newer than the tools below, and its Zapier and Make apps aren't listed yet. It has no built-in meeting booking, so use a scheduling tool next to it.
+Partial answers and drop-off by question are on Scale at $399 a month ($319 billed yearly). It's newer than the tools below, and its Zapier and Make apps aren't listed yet. It has no built-in meeting booking, so use a scheduling tool next to it.
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
@@ -189,11 +189,11 @@ As few as the questions need. Three to five questions per step is a good aim, so
 
 ### Can a multi-step form save answers if someone leaves?
 
-Yes, on many builders. Claritia keeps partial answers on Business. Tally keeps partial submissions on Pro, Fillout on Business and Gravity Forms with its Partial Entries add-on.
+Yes, on many builders. Claritia keeps partial answers on Scale. Tally keeps partial submissions on Pro, Fillout on Business and Gravity Forms with its Partial Entries add-on.
 
 ### Which multi-step form builder is free?
 
-Claritia, Fillout and Tally all have multi-page forms on their free plans. Claritia adds a progress bar and page skips at $0, with 250 submissions a month.
+Fillout and Tally have multi-page forms on their free plans. Claritia has them on every plan, with a progress bar and page skips, and you can try it free for 30 days.
 
 ## Get started
 

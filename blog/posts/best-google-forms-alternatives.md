@@ -17,7 +17,7 @@ Below, we compare 9 Google Forms alternatives by design, logic, price and what h
 ## Main points
 
 - Google Forms is free and quick for internal surveys and quizzes. Forms that face customers often need more: your brand, logic beyond sections, payments or meeting booking.
-- Every tool below has a free plan, and Claritia imports your Google Forms on its free plan.
+- Every other tool below has a free plan. Claritia has a 30-day free trial and imports your Google Forms on every plan.
 - Check three things first: whether the form can look like your business, how far the logic goes, and what happens after submit.
 - Top picks: [Claritia](/), [Tally](https://tally.so/), [Fillout](https://www.fillout.com/), [Microsoft Forms](https://www.microsoft.com/en-us/microsoft-365/online-surveys-polls-quizzes), [Typeform](https://www.typeform.com/), [Jotform](https://www.jotform.com/), [Paperform](https://paperform.co/), [Zoho Forms](https://www.zoho.com/forms/) and [SurveyMonkey](https://www.surveymonkey.com/).
 - Pick [Claritia](/) if your forms collect leads and each one should start a follow-up email and reach your CRM.
@@ -51,7 +51,7 @@ Every tool here has a free plan, so price alone won't decide it. These five chec
 
 | Tool | Best for | Free plan | Paid from | Why switch from Google Forms |
 |---|---|---|---|---|
-| [Claritia](/) | Lead forms with follow-up email | Unlimited forms, 250 submissions a month | $12 a seat a month, billed yearly | Imports Google Forms for free and adds follow-up |
+| [Claritia](/) | Lead forms with follow-up email | 30-day free trial, 250 submissions | $39 a month, billed yearly | Imports Google Forms for free and adds follow-up |
 | [Tally](https://tally.so/) | A free upgrade in feel | Unlimited forms and submissions (fair use) | $24 a month | Same $0 price, with payments and logic |
 | [Fillout](https://www.fillout.com/) | Teams that build together | 1,000 responses a month | $15 a month, billed yearly | Unlimited seats and Google Sheets link |
 | [Microsoft Forms](https://www.microsoft.com/en-us/microsoft-365/online-surveys-polls-quizzes) | Microsoft 365 users | Up to 200 responses per form | See their pricing page | Works with Excel and Teams |
@@ -67,7 +67,7 @@ Every tool here has a free plan, so price alone won't decide it. These five chec
 
 You can build forms from a sentence or start from one of 840 templates. Tia, its AI agent, drafts the follow-up emails in your brand's voice, and you approve them before anything goes out.
 
-It picks up where Google Forms stops. You can import your Google Forms on the free plan and give each one deeper logic and a follow-up email. For new forms, Tia drafts one from a plain sentence or reads your website to build one.
+It picks up where Google Forms stops. You can import your Google Forms on every plan and give each one deeper logic and a follow-up email. For new forms, Tia drafts one from a plain sentence or reads your website to build one.
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
@@ -75,9 +75,9 @@ It picks up where Google Forms stops. You can import your Google Forms on the fr
 
 ### Key features
 
-- **Google Forms import:** On the free plan, so you keep your questions.
+- **Google Forms import:** On every plan, so you keep your questions.
 - **Logic:** Conditional logic and step skips, with calculations and hidden fields for UTM tags.
-- **Styles and templates:** 18 form styles and 840 templates, with your own brand from Starter.
+- **Styles and templates:** 18 form styles and 840 templates, with your own brand from Growth.
 - **Follow-up after submit:** Each answer can start an email workflow, with waits and branches on answers.
 - **Tia, the AI form builder:** Draft a new form from one plain sentence.
 
@@ -89,7 +89,7 @@ It picks up where Google Forms stops. You can import your Google Forms on the fr
 
 - **Easy move:** Your Google Forms come across for free.
 - **Logic for free:** Conditional logic and calculations are on every plan.
-- **Seat pricing:** Every teammate in your workspace is a seat.
+- **Free teammates:** Every plan has unlimited teammates.
 
 ### Cons
 
@@ -100,12 +100,15 @@ It picks up where Google Forms stops. You can import your Google Forms on the fr
 
 ### Price and plans
 
-You can start on the free plan with no card. Paid plans are priced per seat, and every teammate in your workspace is a seat.
+You can try Claritia free for 30 days with no card. Plans are priced by how many emails you send, and every plan has forms, social posts and unlimited teammates.
 
-- **Free:** $0 for 1 seat and 250 submissions a month, with Google Forms import.
-- **Starter:** $15 a seat a month ($12 billed yearly), with 2,000 submissions a month. Adds your own brand, Google Sheets and CRMs like HubSpot and Pipedrive.
-- **Pro:** $39 a seat a month ($31 billed yearly), with 5,000 submissions a month. Adds follow-up emails from your own domain and no Claritia branding.
-- **Business:** $79 a seat a month ($63 billed yearly), with unlimited submissions. Adds partial answers and Salesforce.
+- **Free trial:** $0 for 30 days, with 1,000 emails, 250 form submissions and 100 AI credits.
+- **Growth:** $49 a month ($39 billed yearly). 10,000 emails, 2,000 submissions and 1,000 AI credits a month, plus HubSpot and other CRMs, e-signatures and Stripe payments.
+- **Pro:** $149 a month ($119 billed yearly). 50,000 emails, 10,000 submissions and 5,000 AI credits a month, plus a custom tracking domain, inbox health and follow-up emails from your own domain.
+- **Scale:** $399 a month ($319 billed yearly). 200,000 emails, 15,000 AI credits and unlimited submissions a month, plus Salesforce, partial answers and your own domain for forms.
+- **Enterprise:** Custom volume and a named account manager.
+
+Need more emails? Extra packs start at $10 a month for 10,000 more, on any paid plan.
 
 ## 2. Tally
 
@@ -368,7 +371,7 @@ It summarizes results with charts and AI-sorted themes for open answers, and it 
 
 ## Which Google Forms alternative should you pick?
 
-- If your forms collect leads and should start a follow-up email, pick [Claritia](/). You can import your Google Forms on the free plan.
+- If your forms collect leads and should start a follow-up email, pick [Claritia](/). You can import your Google Forms on every plan.
 - If you want to keep paying $0, pick [Tally](https://tally.so/).
 - If your team builds forms together, pick [Fillout](https://www.fillout.com/).
 - If your company runs on Microsoft 365, pick [Microsoft Forms](https://www.microsoft.com/en-us/microsoft-365/online-surveys-polls-quizzes).
@@ -378,7 +381,7 @@ It summarizes results with charts and AI-sorted themes for open answers, and it 
 
 ### Can you move your Google Forms to another tool?
 
-Yes. Claritia imports Google Forms on its free plan, so your questions come across without retyping. Then you can add logic and a follow-up email.
+Yes. Claritia imports Google Forms on every plan, so your questions come across without retyping. Then you can add logic and a follow-up email.
 
 ### What is the best free alternative to Google Forms?
 
@@ -386,7 +389,7 @@ Tally is the best free alternative for volume, with unlimited forms and submissi
 
 ### Which Google Forms alternatives work with Google Sheets?
 
-Tally and Fillout link to Google Sheets on their free plans. Claritia sends answers to Google Sheets from Starter, along with CRMs like HubSpot and Pipedrive.
+Tally and Fillout link to Google Sheets on their free plans. Claritia sends answers to Google Sheets from Growth, along with CRMs like HubSpot and Pipedrive.
 
 ### Is Microsoft Forms better than Google Forms?
 

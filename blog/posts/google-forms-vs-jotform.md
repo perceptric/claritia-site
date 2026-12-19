@@ -155,11 +155,11 @@ Both tools stop when a lead hits submit. A Claritia form can go one step further
 
 What it adds for each group:
 
-- **For Google Forms users:** You can [import a Google Form](/integrations/google-forms) on the free plan by pasting its link. Your Google Form isn't changed.
+- **For Google Forms users:** You can [import a Google Form](/integrations/google-forms) on every plan by pasting its link. Your Google Form isn't changed.
 - **For Jotform users:** Unlimited forms on every plan.
-- **For both:** Conditional logic, calculations and hidden fields for UTM tags on the free plan. Stripe payments and e-signatures start on Starter.
+- **For both:** Conditional logic, calculations and hidden fields for UTM tags on every plan. Stripe payments and e-signatures start on Growth.
 
-Claritia's free plan gives 1 seat and 250 submissions a month. Starter is $15 a seat a month ($12 billed yearly) and raises that to 2,000. See [pricing](/pricing) for every plan.
+Claritia's 30-day free trial gives 250 submissions and unlimited teammates. Growth is $49 a month ($39 billed yearly) and has 2,000 submissions a month. See [pricing](/pricing) for every plan.
 
 Claritia has gaps of its own. Its app marketplace and community are smaller, it has no Zapier or Make apps listed yet, and it has no quiz grading like Google Forms. It also has no built-in meeting booking, so use a scheduling tool next to it.
 
@@ -179,16 +179,16 @@ Jotform has a free Starter plan with 5 forms and 100 submissions a month, for on
 
 ### Can Google Forms take payments?
 
-No. Google Forms has no payment question type. Jotform has payment fields on every plan, and Claritia adds Stripe payments on Starter.
+No. Google Forms has no payment question type. Jotform has payment fields on every plan, and Claritia adds Stripe payments on Growth.
 
 ### Can I move my Google Forms to another tool?
 
-Yes. Claritia imports a Google Form on its free plan from the form's edit link. Labels, help text, options and required questions stay the same.
+Yes. Claritia imports a Google Form on every plan from the form's edit link. Labels, help text, options and required questions stay the same.
 
 ## Get started
 
 Start with the tool that matches where your form lives today. If each answer should start a follow-up email and reach your CRM, try Claritia.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to import your first Google Form, with 250 submissions a month free.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to import your first Google Form, free for 30 days.
 
 You can also compare more options in our [Google Forms alternatives](/blog/best-google-forms-alternatives) and [Jotform alternatives](/blog/best-jotform-alternatives) guides.

@@ -10,7 +10,7 @@ Every lead capture form has the same job: turn a visitor into someone you can fo
 
 The fix is to match each form to the offer. Ask only what you need for the next step, keep the campaign data, and give the lead something to do the moment they submit. The examples below show what that looks like for the forms most small teams use.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to start from a ready-made lead capture form that sends a follow-up email right after submit, with 250 submissions a month free.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to start from a ready-made lead capture form that sends a follow-up email right after submit, free for 30 days.
 
 Below are 10 lead capture form examples, with the fields each one should ask, why each field is there, and a free template to start from.
 
@@ -20,7 +20,7 @@ Below are 10 lead capture form examples, with the fields each one should ask, wh
 - High-intent forms, like demo requests, quotes and consultations, can ask more because the lead wants something specific.
 - Low-intent forms, like newsletters and content downloads, should ask two or three fields at most.
 - Every form should keep the campaign source in hidden fields and end with a clear next step, such as a booked call or the file.
-- Each example below links to free templates you can use in [Claritia](/), with logic, hidden fields and follow-up emails on the free plan.
+- Each example below links to free templates you can use in [Claritia](/), with logic, hidden fields and follow-up emails on every plan.
 
 ## What is a lead capture form?
 
@@ -259,7 +259,7 @@ The rule of thumb: the more the lead wants from you, the more you can ask. For t
 
 Tia, its AI agent, builds a form from one sentence or by reading your website, and adds or fixes questions. It also drafts the follow-up emails in your brand's voice, and you approve before anything goes out.
 
-Every example above starts as a free template. Logic, calculations, hidden fields, spam protection and follow-up email workflows are on the free plan. Stripe deposits, redirects to a booking page and integrations with CRMs, Slack and email tools start on Starter. On Pro, each lead can go to the right person by its answers. Claritia has no built-in meeting booking, so you use a scheduling tool next to it.
+Every example above starts as a free template. Logic, calculations, hidden fields, spam protection and follow-up email workflows are on every plan. Stripe deposits, redirects to a booking page and integrations with CRMs, Slack and email tools start on Growth. On Pro, each lead can go to the right person by its answers. Claritia has no built-in meeting booking, so you use a scheduling tool next to it.
 
 For more tools, compare the [best lead capture software](/blog/best-lead-capture-software) or the [best lead generation form builders](/blog/best-lead-generation-form-builders).
 

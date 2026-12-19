@@ -13,7 +13,7 @@
 
 ## Pricing
 
-Every teammate is a seat. Free: $0 for one person. Starter: $15 per seat a month ($12 yearly). Pro: $39 ($31 yearly). Business: $79 ($63 yearly). Details: [Pricing](https://tryclaritia.com/pricing) and [Markdown](https://tryclaritia.com/pricing.md).
+Flat plans by email volume, with forms, social and unlimited teammates on every plan. Free trial: 30 days, no card. Growth: $49 a month ($39 yearly), 10,000 emails. Pro: $149 ($119 yearly), 50,000 emails. Scale: $399 ($319 yearly), 200,000 emails. Enterprise: custom. Extra email packs from $10 a month for 10,000 emails. Details: [Pricing](https://tryclaritia.com/pricing) and [Markdown](https://tryclaritia.com/pricing.md).
 
 ## Pages
 
@@ -65,13 +65,13 @@ Every teammate is a seat. Free: $0 for one person. Starter: $15 per seat a month
 ### Who it's for
 
 - [Marketing teams](https://tryclaritia.com/solutions/marketing-teams): Plan campaigns, write emails and posts, collect leads and see results in one place. Tia drafts the work and your team approves it.
-- [Founders](https://tryclaritia.com/solutions/founders): Tell Tia what you want to launch. Claritia plans the campaign, writes the emails and posts, and waits for your OK. Free for one person.
+- [Founders](https://tryclaritia.com/solutions/founders): Tell Tia what you want to launch. Claritia plans the campaign, writes the emails and posts, and waits for your OK. Free for 30 days.
 - [Agencies](https://tryclaritia.com/solutions/agencies): Keep each client in its own workspace with its own brand, people and campaigns. Tia drafts the work and the client approves it.
 - [Content teams](https://tryclaritia.com/solutions/content-teams): Turn one idea into emails, social posts and landing pages in your brand voice. Plan them on a calendar and send them for approval.
 - [Social media teams](https://tryclaritia.com/solutions/social-teams): Write posts for each network, schedule them on a week calendar, answer comments in one inbox and see what works.
 - [Email marketers](https://tryclaritia.com/solutions/email-marketers): Build email workflows, test up to 4 versions, track every link and keep your list clean. Send from your own domain.
 - [Growth teams](https://tryclaritia.com/solutions/growth-teams): Forms and landing pages collect signups, workflows follow up, and every signup is tied to the campaign and source that brought it.
-- [Freelancers and consultants](https://tryclaritia.com/solutions/freelancers): Plan campaigns, write emails and posts in each client's voice, and send the work for approval. Start free.
+- [Freelancers and consultants](https://tryclaritia.com/solutions/freelancers): Plan campaigns, write emails and posts in each client's voice, and send the work for approval. Try it free for 30 days.
 
 ### Industries
 
@@ -101,15 +101,15 @@ Every teammate is a seat. Free: $0 for one person. Starter: $15 per seat a month
 
 ### Company size
 
-- [Solo and small business](https://tryclaritia.com/solutions/small-business): Free for one person with unlimited forms. Tia plans your emails and posts and waits for your OK. Starter is $15 per seat.
-- [Growing teams](https://tryclaritia.com/solutions/growing-teams): Add teammates, give tasks owners, send leads to your CRM and follow up from your own domain. Pro is $39 per seat.
+- [Solo and small business](https://tryclaritia.com/solutions/small-business): Try Claritia free for 30 days with unlimited forms. Tia plans your emails and posts and waits for your OK. Growth is $49 a month.
+- [Growing teams](https://tryclaritia.com/solutions/growing-teams): Add teammates for free, give tasks owners, send leads to your CRM and follow up from your own domain. Pro is $149 a month.
 - [Enterprise](https://tryclaritia.com/solutions/enterprise): Unlimited submissions, two-way Salesforce sync, your own domain for forms, approvals that only owners confirm, and chat help.
 
 ## Compare
 
 ### Compare
 
-- [Claritia vs Mailchimp](https://tryclaritia.com/compare/mailchimp): Mailchimp is an email marketing tool priced by contacts. Claritia plans whole campaigns with email, social posts and forms, priced per seat.
+- [Claritia vs Mailchimp](https://tryclaritia.com/compare/mailchimp): Mailchimp is an email marketing tool priced by contacts. Claritia plans whole campaigns with email, social posts and forms, priced by the emails you send.
 - [Claritia vs HubSpot](https://tryclaritia.com/compare/hubspot): HubSpot is a CRM with a marketing suite. Claritia plans campaigns with an AI agent and syncs with HubSpot both ways, so you can keep it as your CRM.
 - [Claritia vs Buffer](https://tryclaritia.com/compare/buffer): Buffer schedules social posts and is priced per channel. Claritia plans posts inside whole campaigns with email and forms, and Tia drafts them.
 - [Claritia vs Typeform](https://tryclaritia.com/compare/typeform): Typeform builds forms and is priced by responses. Claritia forms start email workflows, send leads to your CRM, and sit inside whole campaigns.

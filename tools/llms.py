@@ -31,7 +31,7 @@ INTRO = f"""# Claritia
 
 ## Pricing
 
-Every teammate is a seat. Free: $0 for one person. Starter: $15 per seat a month ($12 yearly). Pro: $39 ($31 yearly). Business: $79 ($63 yearly). Details: [Pricing]({SITE}/pricing) and [Markdown]({SITE}/pricing.md).
+Flat plans by email volume, with forms, social and unlimited teammates on every plan. Free trial: 30 days, no card. Growth: $49 a month ($39 yearly), 10,000 emails. Pro: $149 ($119 yearly), 50,000 emails. Scale: $399 ($319 yearly), 200,000 emails. Enterprise: custom. Extra email packs from $10 a month for 10,000 emails. Details: [Pricing]({SITE}/pricing) and [Markdown]({SITE}/pricing.md).
 
 ## Pages
 

@@ -55,7 +55,7 @@ Prices checked November 2026.
 
 | Tool | Best for | Free plan | Paid from | How it embeds |
 |---|---|---|---|---|
-| [Claritia](/) | Forms that start follow-up | Unlimited forms, 250 submissions a month | $12 a seat a month, billed yearly | One script tag, inline or popup |
+| [Claritia](/) | Forms that start follow-up | 30-day free trial, 250 submissions | $39 a month, billed yearly | One script tag, inline or popup |
 | [Tally](https://tally.so/) | Most free answers | Unlimited forms and submissions (fair use) | $24 a month | Standard, popup or full page |
 | [Fillout](https://www.fillout.com/) | A big free plan for teams | 1,000 responses a month | $15 a month, billed yearly | Embed on every plan |
 | [Jotform](https://www.jotform.com/) | Templates for any form | 5 forms, 100 submissions a month | $34 a month, billed yearly | Copy and paste embed code |
@@ -69,7 +69,7 @@ Prices checked November 2026.
 
 It builds forms from a sentence or one of 840 templates. Tia, its AI agent, drafts the follow-up emails in your brand's voice, and nothing goes out until you approve.
 
-Tia, the AI form builder, drafts the form, and you paste one script tag into your page to show it inline, as a popup or as a side tab. The end can be a thank-you screen, or a redirect to your own page on Starter and above.
+Tia, the AI form builder, drafts the form, and you paste one script tag into your page to show it inline, as a popup or as a side tab. The end can be a thank-you screen, or a redirect to your own page on Growth and above.
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
@@ -90,23 +90,26 @@ Tia, the AI form builder, drafts the form, and you paste one script tag into you
 ### Pros
 
 - **Light on your page:** The script loads after the page, so your site draws first.
-- **Keep your own form:** On Starter and above, answers from Typeform, Tally and Webflow forms can come into Claritia.
-- **Answers keep coming:** Past 250 on Free, forms keep working and every answer is saved.
+- **Keep your own form:** On Growth and above, answers from Typeform, Tally and Webflow forms can come into Claritia.
+- **Answers keep coming:** When the free trial ends, forms keep saving every answer until you pick a plan.
 
 ### Cons
 
-- **Branding on lower plans:** Removing Claritia branding needs Pro.
+- **Badge in the trial:** The Claritia badge shows on forms until you pick a paid plan.
 - **Newer tool:** Its app marketplace is smaller, and its Zapier and Make apps aren't listed yet.
 - **No meeting booking:** There is no built-in booking. Use a scheduling tool next to it.
 
 ### Price and plans
 
-You can start on the free plan with no card. Paid plans are priced per seat, and every teammate in your workspace is a seat.
+You can try Claritia free for 30 days with no card. Plans are priced by how many emails you send, and every plan has forms, social posts and unlimited teammates.
 
-- **Free:** $0 for 1 seat and 250 submissions a month.
-- **Starter:** $15 a seat a month ($12 billed yearly). Adds redirect on completion, custom brand and integrations like HubSpot and Google Sheets.
-- **Pro:** $39 a seat a month ($31 billed yearly). Removes Claritia branding and adds follow-up emails from your own domain.
-- **Business:** $79 a seat a month ($63 billed yearly). Adds your own domain and partial answers.
+- **Free trial:** $0 for 30 days, with 1,000 emails, 250 form submissions and 100 AI credits.
+- **Growth:** $49 a month ($39 billed yearly). 10,000 emails, 2,000 submissions and 1,000 AI credits a month, plus HubSpot and other CRMs, e-signatures and Stripe payments.
+- **Pro:** $149 a month ($119 billed yearly). 50,000 emails, 10,000 submissions and 5,000 AI credits a month, plus a custom tracking domain, inbox health and follow-up emails from your own domain.
+- **Scale:** $399 a month ($319 billed yearly). 200,000 emails, 15,000 AI credits and unlimited submissions a month, plus Salesforce, partial answers and your own domain for forms.
+- **Enterprise:** Custom volume and a named account manager.
+
+Need more emails? Extra packs start at $10 a month for 10,000 more, on any paid plan.
 
 ## 2. Tally
 
@@ -353,7 +356,7 @@ It depends on the tool. Claritia's script loads after the page, so your page dra
 
 ### Can I remove the branding on a free form?
 
-Usually not. Most tools, including Tally, Fillout, Jotform and Cognito Forms, show their branding on free forms. Claritia removes it on Pro.
+Usually not. Most tools, including Tally, Fillout, Jotform and Cognito Forms, show their branding on free forms. Claritia removes it on every paid plan.
 
 ## Get started
 

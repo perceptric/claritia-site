@@ -1749,7 +1749,7 @@
      [
       "repost",
       "Two-way Salesforce sync",
-      "On Business, Salesforce people come in every 5 minutes. Leads, form fills and emails go out, and the sync pauses near your API limit."
+      "On Scale, Salesforce people come in every 5 minutes. Leads, form fills and emails go out, and the sync pauses near your API limit."
      ]
     ],
     "works": [
@@ -1781,7 +1781,7 @@
     "faq": [
      [
       "Which plan do I need?",
-      "CRM sync is on Starter and above. Salesforce is on Business. Webhooks work on every plan."
+      "CRM sync is on Growth and above. Salesforce is on Scale. Webhooks work on every plan."
      ],
      [
       "Will Claritia overwrite my CRM data?",
@@ -1789,7 +1789,7 @@
      ],
      [
       "Can Salesforce people come back into Claritia?",
-      "Yes. On Business, Salesforce leads, contacts and accounts come in every 5 minutes."
+      "Yes. On Scale, Salesforce leads, contacts and accounts come in every 5 minutes."
      ],
      [
       "Can I keep some records out of the sync?",

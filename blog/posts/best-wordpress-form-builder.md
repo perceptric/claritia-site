@@ -49,7 +49,7 @@ Start with who will build the forms and where the answers go. Then run five chec
 
 | Tool | Best for | Free plan | Paid from | How it runs on WordPress |
 |---|---|---|---|---|
-| [Claritia](/) | Forms that start follow-up | Yes, 250 submissions a month | $12 a seat a month, billed yearly | Hosted, embedded with one script tag |
+| [Claritia](/) | Forms that start follow-up | 30-day free trial, 250 submissions | $39 a month, billed yearly | Hosted, embedded with one script tag |
 | [WPForms](https://wpforms.com/) | Beginners who want a guided builder | Yes, WPForms Lite | $49.50 a year (first year) | Native plugin |
 | [Gravity Forms](https://www.gravityforms.com/) | Developers and complex sites | No free version | $59 a year | Native plugin |
 | [Formidable Forms](https://formidableforms.com/) | Calculators and data apps | Yes, free version | $39.50 a year (first year) | Native plugin |
@@ -73,10 +73,10 @@ It is a hosted tool, so there is no plugin to install or update. You paste one s
 ### Key features
 
 - **WordPress embed:** One script tag in a Custom HTML block, or a popup. See the [WordPress embed](/integrations/wordpress).
-- **Follow-up email:** Each answer can start an email workflow, with 1,000 workflow emails a month on the free plan.
-- **Logic and math:** Conditional logic, step skips, calculations and hidden fields for UTM tags on the free plan.
+- **Follow-up email:** Each answer can start an email workflow, with 1,000 emails in the free trial and 10,000 a month on Growth.
+- **Logic and math:** Conditional logic, step skips, calculations and hidden fields for UTM tags on every plan.
 - **Tracking tags:** Google Analytics, Google Tag Manager, Meta Pixel and Google Ads tags work on the form.
-- **HubSpot:** Each form fill can go to HubSpot on Starter.
+- **HubSpot:** Each form fill can go to HubSpot on Growth.
 
 ![Claritia's share panel with a form link, the one-line embed code and display options](/assets/blog/ui/ui-forms-share.webp)
 
@@ -86,7 +86,7 @@ It is a hosted tool, so there is no plugin to install or update. You paste one s
 
 - **No plugin to maintain:** Nothing to install or update on your site.
 - **Light on your server:** The form loads from Claritia, with no database work on your site.
-- **Seat pricing:** Every teammate in your workspace is a seat.
+- **Free teammates:** Every plan has unlimited teammates.
 
 ### Cons
 
@@ -96,12 +96,15 @@ It is a hosted tool, so there is no plugin to install or update. You paste one s
 
 ### Price and plans
 
-You can start on the free plan with no card. Paid plans are priced per seat, and every teammate in your workspace is a seat.
+You can try Claritia free for 30 days with no card. Plans are priced by how many emails you send, and every plan has forms, social posts and unlimited teammates.
 
-- **Free:** $0 for 1 seat and 250 submissions a month.
-- **Starter:** $15 a seat a month ($12 billed yearly), with 2,000 submissions a month. Adds HubSpot, e-signatures and Stripe payments.
-- **Pro:** $39 a seat a month ($31 billed yearly), with 5,000 submissions a month. Sends each lead to the right person by its answers and removes Claritia branding.
-- **Business:** $79 a seat a month ($63 billed yearly), with unlimited submissions. Adds Salesforce, partial answers and your own domain for forms.
+- **Free trial:** $0 for 30 days, with 1,000 emails, 250 form submissions and 100 AI credits.
+- **Growth:** $49 a month ($39 billed yearly). 10,000 emails, 2,000 submissions and 1,000 AI credits a month, plus HubSpot and other CRMs, e-signatures and Stripe payments.
+- **Pro:** $149 a month ($119 billed yearly). 50,000 emails, 10,000 submissions and 5,000 AI credits a month, plus a custom tracking domain, inbox health and follow-up emails from your own domain.
+- **Scale:** $399 a month ($319 billed yearly). 200,000 emails, 15,000 AI credits and unlimited submissions a month, plus Salesforce, partial answers and your own domain for forms.
+- **Enterprise:** Custom volume and a named account manager.
+
+Need more emails? Extra packs start at $10 a month for 10,000 more, on any paid plan.
 
 ## 2. WPForms
 
@@ -366,16 +369,16 @@ A hosted form loads from the tool's own servers through a small script. It adds 
 
 ### Which WordPress form builder has the best free version?
 
-WPForms Lite, Forminator, Fluent Forms and Formidable Forms all have free versions on WordPress.org. Forminator's free version includes conditional logic. Claritia's free plan works on WordPress too, with 250 submissions a month.
+WPForms Lite, Forminator, Fluent Forms and Formidable Forms all have free versions on WordPress.org. Forminator's free version includes conditional logic. Claritia's 30-day free trial works on WordPress too, with 250 submissions.
 
 ### Can a WordPress form send leads to HubSpot?
 
-Yes. Claritia connects to HubSpot on Starter. Among plugins, Gravity Forms has a HubSpot add-on from Basic. WPForms and Formidable put HubSpot on their Elite plans.
+Yes. Claritia connects to HubSpot on Growth. Among plugins, Gravity Forms has a HubSpot add-on from Basic. WPForms and Formidable put HubSpot on their Elite plans.
 
 ## Get started
 
 Add a form that starts follow-up email to your WordPress site with one script tag.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first form and embed it on WordPress, with 250 submissions a month free.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first form and embed it on WordPress, free for 30 days.
 
 You can also read about the [WordPress embed](/integrations/wordpress) or browse [form templates](/templates).

@@ -20,7 +20,7 @@ Below, we walk through every plan on Fillout.com's pricing page, what the free p
 - Paid plans are Starter at $15 a month billed yearly ($19 monthly), Pro at $40 ($49) and Business at $75 ($89). Yearly billing saves 20%.
 - Responses go from 1,000 a month on Free to 2,000 on Starter, 5,000 on Pro and unlimited on Business.
 - Removing all branding starts on Pro. Partial submissions, drop-off rates and a custom domain start on Business. Salesforce needs the Team bundle at $250 a month billed yearly.
-- If you want forms that start follow-up emails on their own, [Claritia](/) has email workflows on its free plan.
+- If you want forms that start follow-up emails on their own, [Claritia](/) has email workflows on every plan, with a 30-day free trial.
 
 ## Is Fillout free?
 
@@ -139,12 +139,15 @@ If Fillout's plans don't fit, we compared other options in [the best Typeform al
 
 [Claritia](/) is one of them. It's one platform for email, social, forms and campaigns. Each form answer starts a follow-up email workflow and sends the lead to your CRM. Tia, its AI agent, builds forms from a sentence and drafts the emails, and you approve before anything goes out.
 
-- **Free:** $0 for 1 seat and 250 submissions a month, with unlimited forms, conditional logic, calculations, file uploads, hidden fields and a follow-up email workflow.
-- **Starter:** $15 a seat a month ($12 billed yearly). Adds 2,000 submissions, Stripe payments, e-signatures, redirects and HubSpot.
-- **Pro:** $39 a seat a month ($31 billed yearly). Adds 5,000 submissions, follow-up emails from your own domain, sending each lead to the right person by its answers, and removes Claritia branding.
-- **Business:** $79 a seat a month ($63 billed yearly). Adds unlimited submissions, partial answers, drop-off by question, your own domain and Salesforce.
+- **Free trial:** $0 for 30 days, with 1,000 emails, 250 form submissions and 100 AI credits. No card needed.
+- **Growth:** $49 a month ($39 billed yearly). 10,000 emails, 2,000 submissions and 1,000 AI credits a month, plus HubSpot and other CRMs, e-signatures and Stripe payments.
+- **Pro:** $149 a month ($119 billed yearly). 50,000 emails, 10,000 submissions and 5,000 AI credits a month, plus a custom tracking domain, inbox health and follow-up emails from your own domain.
+- **Scale:** $399 a month ($319 billed yearly). 200,000 emails, 15,000 AI credits and unlimited submissions a month, plus Salesforce, partial answers and your own domain for forms.
+- **Enterprise:** Custom volume and a named account manager.
 
-To be fair, Fillout gives more free responses than Claritia (1,000 a month against 250), and Fillout charges a flat fee while Claritia charges per seat. It's a newer tool with a smaller app marketplace, and its Zapier and Make apps aren't listed yet. It has no built-in meeting booking, so you'd use a scheduling tool next to it. See all [form features](/products/forms).
+Every plan has forms, social posts and unlimited teammates. Extra email packs start at $10 a month for 10,000 more.
+
+To be fair, Fillout has a free plan with 1,000 responses a month, while Claritia has a 30-day free trial with 250 submissions. It's a newer tool with a smaller app marketplace, and its Zapier and Make apps aren't listed yet. It has no built-in meeting booking, so you'd use a scheduling tool next to it. See all [form features](/products/forms).
 
 ## Questions
 
@@ -174,8 +177,8 @@ Yes, but only on the Team bundle and Enterprise. HubSpot, Airtable, Google Sheet
 
 ## Get started
 
-If you want forms that start a follow-up email and send each lead to your CRM, you can start on Claritia's free plan. Describe your form to Tia, the AI form builder, or pick one of 840 templates.
+If you want forms that start a follow-up email and send each lead to your CRM, you can start Claritia's 30-day free trial. Describe your form to Tia, the AI form builder, or pick one of 840 templates.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first form and send your first follow-up email, with 250 submissions a month free.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first form and send your first follow-up email, free for 30 days.
 
 You can also browse our [form templates](/templates) or compare plans on the [pricing page](/pricing).

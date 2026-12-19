@@ -10,7 +10,7 @@ A form with conditional logic changes as people answer it. A visitor who picks "
 
 Most form builders list conditional logic. How far it goes is another matter. A good one can skip whole steps, run math on answers, pass hidden values like UTM tags into the rules, and let you try all of it on the free plan before you pay.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form with conditional logic, step skips and calculations on the free plan, and let each answer start the right follow-up email.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form with conditional logic, step skips and calculations on every plan, and let each answer start the right follow-up email.
 
 Below, we compare 8 form builders with conditional logic: how deep each one's rules go, what it costs, and where it falls short.
 
@@ -49,7 +49,7 @@ Almost every tool says it has logic. Five checks show how much you really get:
 
 | Tool | Best for | Free plan | Paid from | Logic on the free plan |
 |---|---|---|---|---|
-| [Claritia](/) | Forms that branch into follow-up emails | Yes, 250 submissions a month | $12 a seat a month, billed yearly | Yes, with step skips and calculations |
+| [Claritia](/) | Forms that branch into follow-up emails | 30-day free trial, 250 submissions | $39 a month, billed yearly | Yes, with step skips and calculations |
 | [Typeform](https://www.typeform.com/) | One question at a time | Yes, with a low response cap | $28 a month, billed yearly | Included from the Basic plan |
 | [Fillout](https://www.fillout.com/) | Generous free limits | Yes, 1,000 responses a month | $15 a month, billed yearly | Yes |
 | [Jotform](https://www.jotform.com/) | Long forms with many rules | Yes, 5 forms and 100 submissions | $34 a month, billed yearly | Yes |
@@ -64,15 +64,15 @@ Almost every tool says it has logic. Five checks show how much you really get:
 
 Tia, its AI agent, builds a form from a sentence, or you can start from one of 840 templates. Tia also drafts the follow-up emails in your brand's voice, and you approve them before anything goes out.
 
-Its forms come with conditional logic and step skips on the free plan, plus calculations and formulas. After submit, the follow-up workflow can branch on the same answers, so each lead gets the email that fits.
+Its forms come with conditional logic and step skips on every plan, plus calculations and formulas. After submit, the follow-up workflow can branch on the same answers, so each lead gets the email that fits.
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and build your first branching form on the free plan.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and build your first branching form on every plan.
 
 ### Key features
 
-- **Logic on the free plan:** Conditional logic, step skips, calculations and formulas are all free.
+- **Logic on every plan:** Conditional logic, step skips, calculations and formulas are all free.
 - **Hidden fields:** Capture UTM tags and where the visitor came from, and pre-fill the form from the link.
 - **Lead owners:** On Pro, send each lead to the right person by its answers, with a log of why.
 - **Branching follow-ups:** The email workflow after submit can branch on answers or clicks.
@@ -82,7 +82,7 @@ Its forms come with conditional logic and step skips on the free plan, plus calc
 
 - **Test before you pay:** Step skips and calculations work without a paid plan.
 - **Logic that leads somewhere:** The answers can decide which follow-up email the lead gets.
-- **Seat pricing:** Every teammate in your workspace is a seat.
+- **Free teammates:** Every plan has unlimited teammates.
 
 ### Cons
 
@@ -92,12 +92,15 @@ Its forms come with conditional logic and step skips on the free plan, plus calc
 
 ### Price and plans
 
-You can start on the free plan with no card. Paid plans are priced per seat, and every teammate in your workspace is a seat.
+You can try Claritia free for 30 days with no card. Plans are priced by how many emails you send, and every plan has forms, social posts and unlimited teammates.
 
-- **Free:** $0 for 1 seat and 250 submissions a month.
-- **Starter:** $15 a seat a month ($12 billed yearly). Adds HubSpot, e-signatures and Stripe payments.
-- **Pro:** $39 a seat a month ($31 billed yearly). Adds follow-up emails from your own domain and sends each lead to the right person by its answers.
-- **Business:** $79 a seat a month ($63 billed yearly). Adds Salesforce, partial answers and drop-off by question.
+- **Free trial:** $0 for 30 days, with 1,000 emails, 250 form submissions and 100 AI credits.
+- **Growth:** $49 a month ($39 billed yearly). 10,000 emails, 2,000 submissions and 1,000 AI credits a month, plus HubSpot and other CRMs, e-signatures and Stripe payments.
+- **Pro:** $149 a month ($119 billed yearly). 50,000 emails, 10,000 submissions and 5,000 AI credits a month, plus a custom tracking domain, inbox health and follow-up emails from your own domain.
+- **Scale:** $399 a month ($319 billed yearly). 200,000 emails, 15,000 AI credits and unlimited submissions a month, plus Salesforce, partial answers and your own domain for forms.
+- **Enterprise:** Custom volume and a named account manager.
+
+Need more emails? Extra packs start at $10 a month for 10,000 more, on any paid plan.
 
 ## 2. Typeform
 
@@ -346,7 +349,7 @@ Conditional logic is a set of rules that change the form based on answers. A rul
 
 ### Which form builders have conditional logic on the free plan?
 
-Claritia, Fillout, Jotform, Tally and Paperform all include conditional logic on their free plans. Typeform includes it from its Basic plan. Check each plan's caps on submissions before you commit.
+Claritia includes conditional logic on every plan, and Fillout, Jotform, Tally and Paperform include it on their free plans. Typeform includes it from its Basic plan. Check each plan's caps on submissions before you commit.
 
 ### Does conditional logic make forms shorter?
 
@@ -354,7 +357,7 @@ Yes. Each person only sees the questions that fit their answers. A shorter path 
 
 ### Can conditional logic do math?
 
-Many builders pair logic with calculations. Claritia and Tally both include calculations on the free plan, so you can add up answers and use the total in your rules.
+Many builders pair logic with calculations. Claritia includes calculations on every plan and Tally on its free plan, so you can add up answers and use the total in your rules.
 
 ### Can a form route people based on their answers?
 
@@ -364,6 +367,6 @@ Yes. In Claritia, on Pro and above, a lead can go to the right teammate based on
 
 A branching form takes a few minutes to build on the free plan.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first branching form and start a follow-up email from it, with 250 submissions a month free.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first branching form and start a follow-up email from it, free for 30 days.
 
 You can also see how [Claritia forms](/products/forms) handle logic and start follow-up emails.

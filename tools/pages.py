@@ -64,7 +64,7 @@ def hero(p: dict, group: str, top: str) -> str:
 <p class="pg-crumb"><a href="/">{top}</a><span aria-hidden="true">/</span>{esc(group)}</p>
 <h1 class="sp-h1" id="hero-h">{esc(p["h1"])} <span class="sp-green">{esc(p["tone"])}</span></h1>
 <p class="sp-lead">{esc(p["lead"])}</p>
-<p class="sp-cta"><a class="btn btn--primary btn--lg" href="{sample.SIGNUP}">Start free{i("arrow")}</a><a class="btn btn--outline btn--lg" href="{sample.DEMO}">Book a demo</a></p>
+<p class="sp-cta"><a class="btn btn--primary btn--lg" href="{sample.SIGNUP}">Start free trial{i("arrow")}</a><a class="btn btn--outline btn--lg" href="{sample.DEMO}">Book a demo</a></p>
 <div class="pg-shot">{shot(p)}</div>
 </div>
 </section>"""

@@ -78,7 +78,7 @@ def hero() -> str:
 <a class="sp-pill" href="#mcp"><span class="sp-pill__tag">MCP</span>Use Claritia from Claude, ChatGPT and Cursor{i("arrow")}</a>
 <h1 class="sp-h1" id="hero-h">The Agentic Marketing Platform for <span class="sp-green sp-rot"><span class="sp-rot__w" data-words="{ADJ}">Modern</span> <span class="sp-rot__w" data-words="{WHO}">Brands</span></span></h1>
 <p class="sp-lead">One platform for all Email, Social, Forms and Campaigns.</p>
-<p class="sp-cta"><a class="btn btn--primary btn--lg" href="{SIGNUP}">Start free{i("arrow")}</a><a class="btn btn--outline btn--lg" href="#demo">Watch the demo</a></p>
+<p class="sp-cta"><a class="btn btn--primary btn--lg" href="{SIGNUP}">Start free trial{i("arrow")}</a><a class="btn btn--outline btn--lg" href="#demo">Watch the demo</a></p>
 {sample_scenes.hero()}
 </div>
 </section>"""
@@ -293,7 +293,7 @@ def bento() -> str:
 <div class="sp-head">
 <h2 class="sp-h2" id="all-h">What comes <span class="sp-tone">with Claritia</span></h2>
 <p class="sp-lead">Brand voice, campaigns, email, social posts, forms and results, in one account.</p>
-<p class="sp-cta"><a class="btn btn--outline btn--lg" href="{DEMO}">Book a demo</a><a class="btn btn--primary btn--lg" href="{SIGNUP}">Start free{i("arrow")}</a></p>
+<p class="sp-cta"><a class="btn btn--outline btn--lg" href="{DEMO}">Book a demo</a><a class="btn btn--primary btn--lg" href="{SIGNUP}">Start free trial{i("arrow")}</a></p>
 </div>
 <div class="sp-bento">
 <div class="sp-box sp-box--wide"><h3>One calendar <span class="sp-tone">for every channel</span></h3><p>See your emails, social posts and forms on one calendar.</p><div class="sp-chans">{chans}</div></div>
@@ -308,28 +308,32 @@ def bento() -> str:
 
 # ---------- Pricing (from /pricing) ----------
 PLANS = [
-    ("Free", "For one person who wants to try it", 0, 0, ["250 submissions/month", "100 AI credits/month", "1,000 emails/month"], False),
-    ("Starter", "For small teams", 15, 12, ["2,000 submissions/month", "500 AI credits/month", "10,000 emails/month"], False),
-    ("Pro", "For teams that share leads", 39, 31, ["5,000 submissions/month", "2,000 AI credits/month", "50,000 emails/month"], True),
-    ("Business", "For larger teams", 79, 63, ["Unlimited submissions", "5,000 AI credits/month", "200,000 emails/month"], False),
+    ("Free trial", "Try all of Claritia for 30 days", 0, 0, ["1,000 emails in the 30 days", "100 AI credits", "250 form submissions", "3 social accounts", "Unlimited teammates"], False),
+    ("Growth", "For small teams that send each week", 49, 39, ["10,000 emails/month", "1,000 AI credits/month", "2,000 form submissions/month", "5 social accounts", "Unlimited teammates"], False),
+    ("Pro", "For teams that send to bigger lists", 149, 119, ["50,000 emails/month", "5,000 AI credits/month", "10,000 form submissions/month", "15 social accounts", "Unlimited teammates"], True),
+    ("Scale", "For teams with large lists", 399, 319, ["200,000 emails/month", "15,000 AI credits/month", "Unlimited form submissions", "50 social accounts", "Unlimited teammates"], False),
 ]
 
 
 def pricing() -> str:
     cards = "".join(f"""<div class="sp-plan{" sp-plan--top" if top else ""}">
 {'<span class="sp-plan__top">Most picked</span>' if top else ""}<h3>{name}</h3><p class="sp-plan__for">{who}</p>
-<p class="sp-plan__price"><b data-m="${m}" data-y="${y}">${m}</b><span>/seat/month</span></p>
-<a class="btn {"btn--primary" if top else "btn--outline"} sp-plan__go" href="{SIGNUP}">Start free</a>
+<p class="sp-plan__price"><b data-m="${m}" data-y="${y}">${m}</b><span>{"/month" if m else "for 30 days"}</span></p>
+<a class="btn {"btn--primary" if top else "btn--outline"} sp-plan__go" href="{SIGNUP}">Start free trial</a>
 <ul>{"".join(f"<li>{i('check')}{x}</li>" for x in lines)}</ul>
 </div>""" for name, who, m, y, lines, top in PLANS)
     return f"""<section class="sp-sec sp-sec--bg" id="pricing" aria-labelledby="price-h">
 <div class="sp-frame">
 <div class="sp-head sp-head--c">
 <h2 class="sp-h2" id="price-h">Pricing</h2>
-<p class="sp-lead">Start on the Free plan with no card. Paid plans are priced per seat, each month.</p>
+<p class="sp-lead">Every plan has forms, social posts, email and Tia, with unlimited teammates. Pick a plan by how many emails you send.</p>
 <div class="sp-switch" role="group" aria-label="Billing"><button type="button" class="is-on" data-bill="m" aria-pressed="true">Monthly</button><button type="button" data-bill="y" aria-pressed="false">Yearly <em>Save 20%</em></button></div>
 </div>
 <div class="sp-plans">{cards}</div>
+<div class="sp-planx">
+<p><b>Enterprise</b> Custom email volume, custom social accounts and a named account manager. <a href="{DEMO}">Book a demo</a></p>
+<p><b>Extra email packs</b> On any paid plan: +10,000 emails for $10/month, +50,000 for $40/month or +100,000 for $70/month.</p>
+</div>
 <p class="sp-more"><a href="/pricing/">Compare every feature, plan by plan{i("arrow")}</a></p>
 </div>
 </section>"""
@@ -356,12 +360,12 @@ def blog() -> str:
 
 # ---------- Questions ----------
 FAQ = [
-    ("How is Claritia priced?", "Per seat, each month. The Free plan costs nothing and needs no card. Paid plans start at $15 per seat, or $12 when you pay yearly."),
+    ("How is Claritia priced?", "By how many emails you send each month. Growth is $49 a month, or $39 when you pay yearly. Forms, social and unlimited teammates come with every plan. Need more emails? Add a pack from $10 a month."),
     ("Which channels can it post to?", "Email, LinkedIn, Instagram, X and Facebook. Forms and landing pages go on your own site."),
     ("How does Claritia learn my brand?", "Add your website. Claritia reads it and writes down your voice, your colors and who reads you. You can change any of it."),
     ("Does anything go out without me?", "No. Tia drafts and schedules, and nothing is sent or posted until you approve it."),
     ("Can I use it from Claude or ChatGPT?", "Yes. Add Claritia as a connector in Claude, ChatGPT or Cursor and use it from the chat you already have open."),
-    ("Is there a free plan?", "Yes. Start free and upgrade when your team needs more."),
+    ("Is there a free trial?", "Yes. Try all of Claritia free for 30 days, with no card. When the trial ends, your forms keep saving every answer until you pick a plan."),
 ]
 
 
@@ -381,8 +385,8 @@ def end() -> str:
 <div class="sp-frame"><div class="sp-end">
 <div class="sp-end__t">
 <h2 class="sp-h2" id="end-h">Try Claritia <span class="sp-tone">for free</span></h2>
-<p class="sp-lead">Create an account, add your website and ask Tia for your first campaign. No card needed.</p>
-<p class="sp-cta sp-cta--left"><a class="btn btn--green btn--lg" href="{SIGNUP}">Start free{i("arrow")}</a><a class="btn sp-btn-dark btn--lg" href="{DEMO}">Book a demo</a></p>
+<p class="sp-lead">Create an account, add your website and ask Tia for your first campaign. The first 30 days are free, with no card.</p>
+<p class="sp-cta sp-cta--left"><a class="btn btn--green btn--lg" href="{SIGNUP}">Start free trial{i("arrow")}</a><a class="btn sp-btn-dark btn--lg" href="{DEMO}">Book a demo</a></p>
 <div class="sp-endstats"><p><span>Form templates</span><b>840</b></p><p><span>Integrations</span><b>65</b></p><p><span>Channels</span><b>5</b></p></div>
 </div>
 <div class="sp-term" aria-label="Connecting Claritia to Claude">
@@ -417,7 +421,7 @@ MAIN = f"""{ICONS}
 
 TITLE = "Claritia: The Agentic Marketing Platform"
 DESC = "One platform for all Email, Social, Forms and Campaigns. Tia, the AI agent in Claritia, plans each piece and waits for your approval."
-CSS = '<link rel="stylesheet" href="/assets/sample.css?v=6">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=6">\n'
+CSS = '<link rel="stylesheet" href="/assets/sample.css?v=7">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=6">\n'
 JS = '<script src="/assets/sample.js?v=6" defer></script>\n'
 
 def main() -> None:

@@ -10,7 +10,7 @@ Small B2B teams hear two kinds of advice. One camp says to write content and let
 
 The difference between inbound and outbound leads comes down to who makes the first move. That one fact changes how warm the lead is, how fast you need to act and what your team spends its time on.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build forms that start a follow-up email and send each inbound lead to your CRM, with 250 submissions a month free.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build forms that start a follow-up email and send each inbound lead to your CRM, free for 30 days.
 
 Below, we compare the two side by side, with examples, and cover how to handle each.
 
@@ -132,7 +132,7 @@ Most teams end up with both. The bigger gain often comes from handling inbound w
 
 Tia, its AI agent, builds a form from one sentence or by reading your website, and drafts the follow-up emails in your brand's voice. You approve before anything goes out. You can also start from one of 840 templates.
 
-It covers the inbound side. On Starter, leads go to HubSpot, Pipedrive, Attio and other CRMs. On Pro, each lead can go to the right person based on its answers, with a log of why. It has no built-in meeting booking, so you use a scheduling tool next to it.
+It covers the inbound side. On Growth, leads go to HubSpot, Pipedrive, Attio and other CRMs. On Pro, each lead can go to the right person based on its answers, with a log of why. It has no built-in meeting booking, so you use a scheduling tool next to it.
 
 ### lemlist
 

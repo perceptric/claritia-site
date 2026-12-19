@@ -77,7 +77,7 @@ def cta_banner(block: list):
     return (f'<aside class="bl-cta" aria-label="{esc(label)}"><div class="bl-cta__body">'
             f'<span class="bl-cta__mark"><svg aria-hidden="true"><use href="#mark"/></svg></span>'
             f'<div class="bl-cta__text"><p class="bl-cta__h">{inline(head)}</p>'
-            f'<p class="bl-cta__sub">Forms, booking and follow-ups in one app. Free plan, no card needed.</p></div></div>'
+            f'<p class="bl-cta__sub">Forms, booking and follow-ups in one app. 30-day free trial, no card needed.</p></div></div>'
             f'<a class="btn btn--primary btn--lg bl-cta__btn" href="{esc(href)}">{esc(label)} {I("arrow", "i s14 arr")}</a></aside>')
 
 

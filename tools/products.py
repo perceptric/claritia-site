@@ -116,10 +116,10 @@ def hero(icon, name, title, sub, second, shot):
       <h1 id="pp-h">{esc(title)}</h1>
       <p class="sub">{esc(sub)}</p>
       <div class="pd-ctas">
-        <a class="btn btn--primary btn--lg" href="{APP}/signup">Start free {I("arrow", "i s14 arr")}</a>
+        <a class="btn btn--primary btn--lg" href="{APP}/signup">Start free trial {I("arrow", "i s14 arr")}</a>
         <a class="btn btn--ghost btn--lg" href="{second[1]}">{esc(second[0])}</a>
       </div>
-      <p class="pd-note">Free plan. No card needed.</p>
+      <p class="pd-note">30-day free trial. No card needed.</p>
       {shot}
     </section>
     <div class="pd-logos">
@@ -220,17 +220,17 @@ def page(slug, title, desc, main, ld=""):
 
 FORMS_FAQ = [
     ("What is an online form builder?", "An online form builder is a tool for making forms in your browser and putting them on your website, with no code. With Claritia you describe the form in a sentence, Tia builds it, and every answer is saved and sent to the tools you use."),
-    ("Is Claritia's online form builder free?", "Yes. The Free plan has unlimited forms, the AI form builder, conditional logic and 250 submissions, with no card needed. Paid plans add more submissions, payments and integrations."),
+    ("Is Claritia's online form builder free?", "You can try it free for 30 days with no card. The trial has unlimited forms, the AI form builder, conditional logic and 250 submissions. Paid plans start at $49 a month and add more submissions, payments and integrations."),
     ("How do I add a form to my website?", "Paste one line of code into any page, or follow the guides for Webflow, WordPress and Framer. The form can sit in the page or open as a popup, a slide-in, a corner button or a side tab."),
     ("Can I use Claritia instead of Google Forms?", "Yes. Paste a Google Form's edit link and its questions come over as a draft in Claritia. Your Google Form stays as it is, and the import works on every plan."),
-    ("Can a form take payments or book a meeting?", "Yes. Forms take payments and deposits with Stripe on Starter, and on every plan a form can end on the calendar so the lead books a meeting right away."),
+    ("Can a form take payments?", "Yes. Forms take payments and deposits with Stripe on Growth and up, paid straight to your own Stripe account."),
 ]
 
 MEETINGS_FAQ = [
     ("What is a meeting scheduler?", "A meeting scheduler lets people book time with you from a link or a form. It checks your calendar so only free times show, then sends the invite. Claritia also sends reminders a day and an hour before."),
     ("What is online appointment scheduling software?", "It lets clients book, move or cancel an appointment online at any hour, without emails back and forth. Claritia gives each person and team a booking page, with reschedule and cancel links in every invite."),
     ("Does Claritia work with Google Calendar and Outlook?", "Yes, on every plan. It reads busy times from Google Calendar or Outlook and adds a Google Meet, Microsoft Teams or Zoom link to each meeting."),
-    ("Is there a free meeting scheduler plan?", "Yes. The Free plan includes one calendar and one meeting type, booking inside forms, the visitor's time zone, reschedule and cancel links, and email reminders."),
+    ("Is there a free meeting scheduler trial?", "Yes. The 30-day free trial includes one calendar and one meeting type, booking inside forms, the visitor's time zone, reschedule and cancel links, and email reminders."),
     ("Can meetings go to the right person on my team?", "Yes. Round robin with weights and priority is on Pro, and routing sends each lead to the right meeting and person from their form answers."),
 ]
 
@@ -272,7 +272,7 @@ def forms_page():
                          [("spark", "Tia builds the form", "In minutes"), ("cal", "The calendar is the last page", "Booked on the page"), ("table", "Every answer saved and synced", "On its own"), ("mail", "Follow-ups go out", "On time")]))
         + frame(features("Everything you need to turn a visit into a lead", [
             ("Describe it, and Tia builds it", "Say what the form is for. Tia asks what's missing, writes the questions and pages, links a meeting and drafts the follow-ups. Change anything by asking.", None, card("Tia", TIA)),
-            ("Logic, prices and payments", "Show a question only when an earlier answer calls for it. Price every option as people answer, and take a payment or a deposit with Stripe.", "Payments on Starter", card("Catering quote", price, "Example")),
+            ("Logic, prices and payments", "Show a question only when an earlier answer calls for it. Price every option as people answer, and take a payment or a deposit with Stripe.", "Payments on Growth", card("Catering quote", price, "Example")),
             ("It looks like your website", "Tia reads your site and copies its colors, fonts, buttons and fields. Or start from one of 18 styles.", None, card("Read from acme.com", brand)),
             ("Every answer, ready to use", "Each fill is saved with the page and campaign it came from, then sent to HubSpot, Salesforce, Google Sheets, Slack or your email list.", None, card("Submissions", hogan, "Example data")),
         ]))
@@ -369,7 +369,7 @@ def routing_page():
         + frame(features("Everything you need to route every lead", [
             ("Route by any answer", "Rules read the answers in order. The first that matches books a meeting, books a person or sends something. Everyone else goes to a team.", "Pro", card("On submission", RULES)),
             ("Take turns, fairly", "Round robin with weights and priority. People who are away or at their cap are skipped, and the most due person gets the next lead.", "Pro", card("Sales team", POOL, "This week")),
-            ("Known leads go to their owner", "Someone who's already in your CRM books with their owner, or with whoever they met before. If the owner is away, the team takes over.", "Business", card("Owner first", owner)),
+            ("Known leads go to their owner", "Someone who's already in your CRM books with their owner, or with whoever they met before. If the owner is away, the team takes over.", "Scale", card("Owner first", owner)),
             ("See why, every time", "Every meeting shows the rule that matched and why that person was picked. Fix a rule and the next lead follows it.", "Pro", card("Why Lena got this lead", WHY)),
         ]))
         + frame(how("Set the rules once, route every lead", [
@@ -393,8 +393,8 @@ def index_page():
       
       <h1 id="pp-h">From first click to follow-up</h1>
       <p class="sub">Forms that turn visitors into leads, then email and social posts that follow up, run by Tia.</p>
-      <div class="pd-ctas"><a class="btn btn--primary btn--lg" href="{APP}/signup">Start free {I("arrow", "i s14 arr")}</a><a class="btn btn--ghost btn--lg" href="/pricing">See pricing</a></div>
-      <p class="pd-note">Free plan. No card needed.</p>
+      <div class="pd-ctas"><a class="btn btn--primary btn--lg" href="{APP}/signup">Start free trial {I("arrow", "i s14 arr")}</a><a class="btn btn--ghost btn--lg" href="/pricing">See pricing</a></div>
+      <p class="pd-note">30-day free trial. No card needed.</p>
       <div class="pd-trio">{trio}</div>
     </section>""") + cta()
     return page("/products", "Product · Claritia", "Claritia's products: forms that turn visitors into leads, then email and social posts that follow up, run by Tia.", main)

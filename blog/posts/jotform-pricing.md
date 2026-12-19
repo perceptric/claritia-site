@@ -10,7 +10,7 @@ Jotform's plans are a ladder of limits. Every plan, free or paid, caps how many 
 
 That makes it easy to pick the wrong plan. You might buy Bronze for its submission count, then run out of forms. Or you might stay on the free plan and find your total saved submissions capped.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build unlimited forms with conditional logic on the free plan, and share them with teammates at no cost.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build unlimited forms with conditional logic on every plan, and share them with teammates at no cost.
 
 Below, we go through each Jotform plan with its real numbers, then what the free plan leaves out, the extra costs, and when another form builder fits better.
 
@@ -143,12 +143,14 @@ If Jotform's limits don't fit how you work, there are many options. We compared 
 
 *Once a Claritia form is ready, you share it by link, embed it with one script tag or print its QR code.*
 
-- **Free:** $0 for 1 seat and 250 submissions a month, with unlimited forms, conditional logic, file uploads and calculations.
-- **Starter:** $15 a seat a month ($12 billed yearly). Adds 2,000 submissions, e-signatures, Stripe payments and HubSpot.
-- **Pro:** $39 a seat a month ($31 billed yearly). Adds 5,000 submissions, sending each lead to the right person by its answers, and removes Claritia branding.
-- **Business:** $79 a seat a month ($63 billed yearly). Adds unlimited submissions, partial answers and Salesforce.
+- **Free trial:** $0 for 30 days, with 1,000 emails, 250 form submissions and 100 AI credits. No card needed.
+- **Growth:** $49 a month ($39 billed yearly). 10,000 emails, 2,000 submissions and 1,000 AI credits a month, plus HubSpot and other CRMs, e-signatures and Stripe payments.
+- **Pro:** $149 a month ($119 billed yearly). 50,000 emails, 10,000 submissions and 5,000 AI credits a month, plus a custom tracking domain, inbox health and follow-up emails from your own domain.
+- **Scale:** $399 a month ($319 billed yearly). 200,000 emails, 15,000 AI credits and unlimited submissions a month, plus Salesforce, partial answers and your own domain for forms.
+- **Enterprise:** Custom volume and a named account manager.
 
-A seat is one teammate in your workspace. Every teammate who signs in is a seat.
+Every plan has forms, social posts and unlimited teammates. Extra email packs start at $10 a month for 10,000 more.
+
 
 To be fair, Claritia is a newer tool with fewer widgets and a smaller app marketplace than Jotform, its Zapier and Make apps aren't listed yet, and it doesn't list HIPAA features. You can browse the [form templates](/templates) or see all [form features](/products/forms).
 
@@ -180,7 +182,7 @@ Jotform says it gives a full refund if you cancel within 30 days of a payment. Y
 
 ## Get started
 
-If you want unlimited forms and a team that can share the work, you can start on Claritia's free plan. Pick a template or describe your form to Tia, the AI form builder, in one sentence.
+If you want unlimited forms and a team that can share the work, you can start Claritia's 30-day free trial. Pick a template or describe your form to Tia, the AI form builder, in one sentence.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first form today, with no card needed.
 

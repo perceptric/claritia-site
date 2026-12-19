@@ -10,7 +10,7 @@ Typeform pricing is based on responses. Each plan gives you a set number of form
 
 The free plan adds to the confusion. It exists, but it's small, and many people only find its limit after they've shared a form.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to get 250 form submissions a month on the free plan, with conditional logic and calculations included.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to get 250 form submissions a month on every plan, with conditional logic and calculations included.
 
 Below is every Typeform plan, what the free plan leaves out, the extra costs and when another tool may fit better.
 
@@ -20,7 +20,7 @@ Below is every Typeform plan, what the free plan leaves out, the extra costs and
 - Paid plans are Basic at $28 a month billed yearly ($39 monthly), Plus at $56 ($79), Business at $91 ($129) and Growth Flow at $266 ($379).
 - Each plan has a monthly response limit: 100 on Basic, 1,000 on Plus and 10,000 on Business and Growth Flow.
 - Removing Typeform branding starts on Plus. Salesforce, drop-off analysis and conversion tracking start on Business.
-- If you want more free responses and forms that start follow-up emails, [Claritia](/) gives you 250 submissions a month for $0.
+- If you want forms that start follow-up emails, [Claritia](/) gives you 250 submissions in a 30-day free trial.
 
 ## Is Typeform free?
 
@@ -134,16 +134,19 @@ If Typeform's response limits don't fit your traffic, we compared other tools in
 
 [Claritia](/) is one of them. It's one platform for email, social, forms and campaigns. The lead fills in the form, a follow-up email workflow starts, and the lead goes to your CRM.
 
-- **Free:** $0 for 1 seat and 250 submissions a month, with unlimited forms, conditional logic, calculations, file uploads, hidden fields and 1,000 workflow emails.
-- **Starter:** $15 a seat a month ($12 billed yearly). Adds 2,000 submissions, Stripe payments, e-signatures, redirects and HubSpot.
-- **Pro:** $39 a seat a month ($31 billed yearly). Adds 5,000 submissions, sending each lead to the right person by its answers, and removes Claritia branding.
-- **Business:** $79 a seat a month ($63 billed yearly). Adds unlimited submissions, partial answers, drop-off by question and Salesforce.
+- **Free trial:** $0 for 30 days, with 1,000 emails, 250 form submissions and 100 AI credits. No card needed.
+- **Growth:** $49 a month ($39 billed yearly). 10,000 emails, 2,000 submissions and 1,000 AI credits a month, plus HubSpot and other CRMs, e-signatures and Stripe payments.
+- **Pro:** $149 a month ($119 billed yearly). 50,000 emails, 10,000 submissions and 5,000 AI credits a month, plus a custom tracking domain, inbox health and follow-up emails from your own domain.
+- **Scale:** $399 a month ($319 billed yearly). 200,000 emails, 15,000 AI credits and unlimited submissions a month, plus Salesforce, partial answers and your own domain for forms.
+- **Enterprise:** Custom volume and a named account manager.
+
+Every plan has forms, social posts and unlimited teammates. Extra email packs start at $10 a month for 10,000 more.
 
 ![A Claritia quote form that prices options as people answer and takes a deposit with Stripe](/assets/blog/ui/ui-forms-catering-quote.webp)
 
 *This Claritia form adds up the price as people answer, then takes a deposit with Stripe.*
 
-Claritia is newer, with a smaller app marketplace than Typeform, and its Zapier and Make apps aren't listed yet. On Starter, you can also bring [Typeform answers into Claritia](/integrations/typeform) while you move. See all [form features](/products/forms).
+Claritia is newer, with a smaller app marketplace than Typeform, and its Zapier and Make apps aren't listed yet. On Growth, you can also bring [Typeform answers into Claritia](/integrations/typeform) while you move. See all [form features](/products/forms).
 
 ## Questions
 
@@ -173,7 +176,7 @@ Growth Flow has a 14-day free trial that needs a credit card. On other plans, yo
 
 ## Get started
 
-If you want more free responses and forms that start a follow-up on their own, you can start on Claritia's free plan. Describe your form to Tia, the AI form builder, or pick a template.
+If you want forms that start a follow-up on their own, you can start Claritia's 30-day free trial. Describe your form to Tia, the AI form builder, or pick a template.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first form today and get 250 submissions a month at no cost.
 

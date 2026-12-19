@@ -20,7 +20,7 @@ Below: what the integration does, what you need on each side, how to connect it 
 - It creates or updates HubSpot contacts, companies and deals from each response. You map each question to a HubSpot property.
 - It works on all Typeform plans, including Free, and with HubSpot Free. Typeform Free only takes 10 responses a month, though.
 - It sends answers. It doesn't book a meeting or follow up, so anything after submit has to be built in HubSpot.
-- If you want follow-up email to start right after the form, [Claritia](/) can take Typeform answers or replace the form, then send the contact to HubSpot on its Starter plan.
+- If you want follow-up email to start right after the form, [Claritia](/) can take Typeform answers or replace the form, then send the contact to HubSpot on its Growth plan.
 
 ## What the integration does
 
@@ -154,7 +154,7 @@ You can use it two ways with Typeform and HubSpot.
 - **The right person.** On Pro and above, each lead can go to the right person by its answers, with a log of why. Or let HubSpot's own rules decide.
 - **Fills on the timeline.** Reps see what the lead asked for on the contact in HubSpot.
 
-Claritia's free plan takes 250 submissions a month, with conditional logic and multi-page forms included. HubSpot and Typeform answers start on Starter at $15 a seat a month ($12 yearly). Sending each lead to the right person by its answers is on Pro at $39 ($31 yearly). See [pricing](/pricing).
+Claritia's 30-day free trial takes 250 submissions, with conditional logic and multi-page forms included. HubSpot and Typeform answers start on Growth at $49 a month ($39 yearly). Sending each lead to the right person by its answers is on Pro at $149 ($119 yearly). See [pricing](/pricing).
 
 **Cons:** Claritia is a newer tool with a smaller marketplace than Typeform's, and its Zapier and Make apps aren't listed yet. Its HubSpot connection writes contacts, while Typeform's can also fill companies and deals. It has no built-in meeting booking, so use a scheduling tool next to it.
 
@@ -188,6 +188,6 @@ It depends on what you need after submit. Our list of [HubSpot Forms alternative
 
 Connect Typeform to HubSpot, map your email question first, and test with one response before you share the form. Watch your monthly response limit once it's live.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build forms that send each answer to HubSpot and start a follow-up email, with 250 submissions a month free.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build forms that send each answer to HubSpot and start a follow-up email, free for 30 days.
 
 See how Claritia works with [Typeform](/integrations/typeform), or compare [HubSpot Forms alternatives](/blog/best-hubspot-forms-alternatives).

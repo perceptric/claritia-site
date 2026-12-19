@@ -10,7 +10,7 @@ A form builder is where most small teams meet new people. A visitor fills in a c
 
 A good form builder is one you can set up in an afternoon and trust for years. It has a fair monthly answer limit and a clear price for your whole team. Something useful also happens after someone clicks submit, so the form brings in work.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build unlimited forms that start a follow-up email and send each lead to your CRM, with 250 submissions a month on the free plan.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build unlimited forms that start a follow-up email and send each lead to your CRM, with 250 submissions a month on every plan.
 
 Below, we compare 9 form builders for small teams, with what each one costs and where it falls short.
 
@@ -49,7 +49,7 @@ Template counts look impressive, but they rarely decide whether a form works for
 
 | Tool | Best for | Free plan | Paid from | Known for |
 |---|---|---|---|---|
-| [Claritia](/) | Forms that start follow-up | Unlimited forms, 250 submissions a month | $12 a seat a month, billed yearly | Follow-up email from each form |
+| [Claritia](/) | Forms that start follow-up | 30-day free trial, 250 submissions | $39 a month, billed yearly | Follow-up email from each form |
 | [Typeform](https://www.typeform.com/) | Polished, branded forms | Yes, with a low response cap | $28 a month, billed yearly | One question at a time |
 | [Jotform](https://www.jotform.com/) | Huge template choice | 5 forms, 100 submissions a month | $34 a month, billed yearly | Widgets and PDF tools |
 | [Fillout](https://www.fillout.com/) | Big free allowance | 1,000 responses a month | $15 a month, billed yearly | Unlimited seats on every plan |
@@ -73,7 +73,7 @@ Tia also writes the form draft from your sentence, or reads your website to buil
 
 ### Key features
 
-- **Unlimited forms for free:** Multi-page forms, conditional logic, calculations and file uploads on the free plan.
+- **Unlimited forms for free:** Multi-page forms, conditional logic, calculations and file uploads on every plan.
 - **Tia, the AI form builder:** Describe the form in one plain sentence and Tia drafts it.
 - **Templates and styles:** 840 form templates and 18 form styles to start from.
 - **CRM connections:** Send each lead to HubSpot, Pipedrive, Attio and 9 more CRMs.
@@ -86,8 +86,8 @@ Tia also writes the form draft from your sentence, or reads your website to buil
 ### Pros
 
 - **Forms that lead somewhere:** The follow-up email and the CRM record start from the form.
-- **Seat pricing:** Every teammate in your workspace is a seat.
-- **A lot on the free plan:** Logic, calculations and file uploads cost nothing.
+- **Free teammates:** Every plan has unlimited teammates.
+- **A lot on every plan:** Logic, calculations and file uploads cost nothing.
 
 ### Cons
 
@@ -97,12 +97,15 @@ Tia also writes the form draft from your sentence, or reads your website to buil
 
 ### Price and plans
 
-You can start on the free plan with no card. Paid plans are priced per seat, and every teammate in your workspace is a seat.
+You can try Claritia free for 30 days with no card. Plans are priced by how many emails you send, and every plan has forms, social posts and unlimited teammates.
 
-- **Free:** $0 for 1 seat and 250 submissions a month.
-- **Starter:** $15 a seat a month ($12 billed yearly). Adds HubSpot, e-signatures and Stripe payments.
-- **Pro:** $39 a seat a month ($31 billed yearly). Adds follow-up emails from your own domain and no Claritia branding.
-- **Business:** $79 a seat a month ($63 billed yearly). Adds Salesforce, partial answers, drop-off by question and your own domain for forms.
+- **Free trial:** $0 for 30 days, with 1,000 emails, 250 form submissions and 100 AI credits.
+- **Growth:** $49 a month ($39 billed yearly). 10,000 emails, 2,000 submissions and 1,000 AI credits a month, plus HubSpot and other CRMs, e-signatures and Stripe payments.
+- **Pro:** $149 a month ($119 billed yearly). 50,000 emails, 10,000 submissions and 5,000 AI credits a month, plus a custom tracking domain, inbox health and follow-up emails from your own domain.
+- **Scale:** $399 a month ($319 billed yearly). 200,000 emails, 15,000 AI credits and unlimited submissions a month, plus Salesforce, partial answers and your own domain for forms.
+- **Enterprise:** Custom volume and a named account manager.
+
+Need more emails? Extra packs start at $10 a month for 10,000 more, on any paid plan.
 
 ## 2. Typeform
 
@@ -382,7 +385,7 @@ For most small teams, Claritia is the best fit, because each form can start a fo
 
 ### Which form builder has the best free plan?
 
-Tally has unlimited forms and submissions under fair use. Fillout includes 1,000 responses a month. Claritia's free plan has 250 submissions a month and adds follow-up email workflows.
+Tally has unlimited forms and submissions under fair use. Fillout includes 1,000 responses a month. Claritia's 30-day free trial has 250 submissions and adds follow-up email workflows.
 
 ### Is Typeform worth the price?
 
@@ -394,7 +397,7 @@ Yes, in some tools. Fillout has scheduling forms, and Paperform forms can take b
 
 ### Do you pay for every teammate?
 
-It depends on the tool. Jotform plans below Enterprise are single-user, while Fillout has unlimited seats. In Claritia, every teammate in your workspace is a seat.
+It depends on the tool. Jotform plans below Enterprise are single-user, while Fillout has unlimited seats. Claritia has unlimited teammates on every plan.
 
 ## Get started
 

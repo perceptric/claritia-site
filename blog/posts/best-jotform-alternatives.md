@@ -12,14 +12,14 @@ Every plan below Enterprise is for a single user, and each plan caps how many fo
 
 A good Jotform alternative lets your whole team build forms and keep as many as they need, at a fair price.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build unlimited forms that start a follow-up email and send each lead to your CRM, with 250 submissions a month free.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build unlimited forms that start a follow-up email and send each lead to your CRM, free for 30 days.
 
 Below, we compare 8 Jotform alternatives by users, form limits and price.
 
 ## Main points
 
 - Jotform plans below Enterprise are for one user, and each plan caps your forms, from 5 on free to 25 on Bronze.
-- Claritia, Fillout, Tally, Paperform and Cognito Forms all include unlimited forms on their free plans.
+- Claritia includes unlimited forms on every plan, and Fillout, Tally, Paperform and Cognito Forms include them on their free plans.
 - Check three things first: how many users each plan includes, whether forms are capped, and what happens after submit.
 - Top picks: [Claritia](/), [Fillout](https://www.fillout.com/), [Typeform](https://www.typeform.com/), [Paperform](https://paperform.co/), [Tally](https://tally.so/), [Cognito Forms](https://www.cognitoforms.com/), [Zoho Forms](https://www.zoho.com/forms/) and [Formstack](https://www.formstack.com/).
 - Pick [Claritia](/) if you want unlimited forms and each form to start a follow-up email.
@@ -53,7 +53,7 @@ Price is only part of it. Five checks tell you more:
 
 | Tool | Best for | Free plan | Paid from | Users included |
 |---|---|---|---|---|
-| [Claritia](/) | Teams whose forms start follow-up | Unlimited forms, 250 submissions a month | $12 a seat a month, billed yearly | 1 on free; every teammate is a seat |
+| [Claritia](/) | Teams whose forms start follow-up | 30-day free trial, 250 submissions | $39 a month, billed yearly | Unlimited on every plan |
 | [Fillout](https://www.fillout.com/) | Large teams on a budget | 1,000 responses a month | $15 a month, billed yearly | Unlimited on every plan |
 | [Typeform](https://www.typeform.com/) | Polished one-question forms | Yes, with a low response cap | $28 a month, billed yearly | 1 on Basic, up to 5 on Business |
 | [Paperform](https://paperform.co/) | Page-style forms | 30 submissions a month | $49 a month, billed yearly | Unlimited on every plan |
@@ -68,17 +68,17 @@ Price is only part of it. Five checks tell you more:
 
 Tia, its AI agent, builds a form from a sentence, or you can start from one of 840 templates. Tia also drafts the follow-up emails in your brand's voice, and you approve them before anything goes out.
 
-A seat is one teammate in your workspace. Every teammate who signs in is a seat.
+Every plan has unlimited teammates, and the price depends on how many emails you send.
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and keep as many forms as you need, even on the free plan.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and keep as many forms as you need on every plan.
 
 ### Key features
 
-- **Unlimited forms:** On every plan, free included.
-- **Seat pricing:** Every teammate in your workspace is a seat.
-- **Core fields for free:** File uploads and conditional logic on the free plan, with Stripe payments and e-signatures from Starter.
+- **Unlimited forms:** On every plan, the free trial included.
+- **Free teammates:** Every plan has unlimited teammates.
+- **Core fields for free:** File uploads and conditional logic on every plan, with Stripe payments and e-signatures from Growth.
 - **Templates and styles:** 840 templates and 18 form styles to replace your Jotform layouts.
 - **Follow-up after submit:** Each form fill can start an email workflow, with waits and branches on answers.
 - **Right person for each lead:** On Pro, a lead can go to the right person by its answers, with a log of why.
@@ -89,8 +89,8 @@ A seat is one teammate in your workspace. Every teammate who signs in is a seat.
 
 ### Pros
 
-- **Clear seat pricing:** Every teammate is a seat, so the cost for your team is easy to work out.
-- **No form cap:** Keep as many forms as you need, even on free.
+- **Free teammates:** Every plan has unlimited teammates, so adding people does not change the price.
+- **No form cap:** Keep as many forms as you need on every plan.
 - **One step from form to follow-up:** The lead fills in the form and gets your first email.
 
 ### Cons
@@ -102,12 +102,15 @@ A seat is one teammate in your workspace. Every teammate who signs in is a seat.
 
 ### Price and plans
 
-You can start on the free plan with no card. Paid plans are priced per seat, and every teammate in your workspace is a seat.
+You can try Claritia free for 30 days with no card. Plans are priced by how many emails you send, and every plan has forms, social posts and unlimited teammates.
 
-- **Free:** $0 for 1 seat and 250 submissions a month.
-- **Starter:** $15 a seat a month ($12 billed yearly), with 2,000 submissions a month. Adds Stripe payments and e-signatures.
-- **Pro:** $39 a seat a month ($31 billed yearly), with 5,000 submissions a month. Adds follow-up emails from your own domain and no Claritia branding.
-- **Business:** $79 a seat a month ($63 billed yearly), with unlimited submissions. Adds Salesforce, partial answers, drop-off by question and your own domain for forms.
+- **Free trial:** $0 for 30 days, with 1,000 emails, 250 form submissions and 100 AI credits.
+- **Growth:** $49 a month ($39 billed yearly). 10,000 emails, 2,000 submissions and 1,000 AI credits a month, plus HubSpot and other CRMs, e-signatures and Stripe payments.
+- **Pro:** $149 a month ($119 billed yearly). 50,000 emails, 10,000 submissions and 5,000 AI credits a month, plus a custom tracking domain, inbox health and follow-up emails from your own domain.
+- **Scale:** $399 a month ($319 billed yearly). 200,000 emails, 15,000 AI credits and unlimited submissions a month, plus Salesforce, partial answers and your own domain for forms.
+- **Enterprise:** Custom volume and a named account manager.
+
+Need more emails? Extra packs start at $10 a month for 10,000 more, on any paid plan.
 
 ## 2. Fillout
 
@@ -356,7 +359,7 @@ Claritia, for small teams that want forms to lead to follow-up email and a CRM r
 
 ### Which Jotform alternative has unlimited forms?
 
-Claritia, Fillout, Tally, Paperform and Cognito Forms all include unlimited forms on their free plans.
+Claritia includes unlimited forms on every plan, and Fillout, Tally, Paperform and Cognito Forms include them on their free plans.
 
 ### Is Jotform free?
 
@@ -364,7 +367,7 @@ Jotform has a free Starter plan with 5 forms and 100 submissions a month. It's a
 
 ### Can you take payments without Jotform?
 
-Yes. Claritia takes Stripe, PayPal and Square payments from Starter. Tally and Fillout take payments on their free plans, and so does Cognito Forms.
+Yes. Claritia takes Stripe, PayPal and Square payments from Growth. Tally and Fillout take payments on their free plans, and so does Cognito Forms.
 
 ### How do you move from Jotform to Claritia?
 

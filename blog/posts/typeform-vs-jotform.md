@@ -10,7 +10,7 @@ Typeform and Jotform are well known form builders, made for forms that face cust
 
 The choice usually comes down to two things: how many answers you collect each month, and how the form should feel. Get the first wrong and you pay for responses you can't use. Get the second wrong and the form won't match your brand.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form that starts a follow-up email the moment it's sent, with 250 submissions a month on the free plan.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form that starts a follow-up email the moment it's sent, with 250 submissions a month on every plan.
 
 Below, we compare Typeform and Jotform on price, response limits, design, logic, payments, users and integrations, then give a clear pick for each kind of team.
 
@@ -161,12 +161,12 @@ If what you really want is for each form to start follow-up email and send the l
 
 Why Typeform and Jotform users look at it:
 
-- **Room on free:** Unlimited forms and 250 submissions a month, with conditional logic and calculations.
-- **Seat pricing:** Every teammate in your workspace is a seat.
-- **Keep Typeform running:** On Starter, Claritia takes in answers from [Typeform](/integrations/typeform), so old forms stay live while you move.
-- **Payments and signatures:** Stripe payments and e-signatures start on Starter.
+- **Room in the free trial:** Unlimited forms and 250 submissions in 30 days, with conditional logic and calculations.
+- **Free teammates:** Every plan has unlimited teammates.
+- **Keep Typeform running:** On Growth, Claritia takes in answers from [Typeform](/integrations/typeform), so old forms stay live while you move.
+- **Payments and signatures:** Stripe payments and e-signatures start on Growth.
 
-Starter is $15 a seat a month ($12 billed yearly) with 2,000 submissions a month. See [pricing](/pricing) for every plan.
+Growth is $49 a month ($39 billed yearly) with 2,000 submissions a month. See [pricing](/pricing) for every plan.
 
 To be fair, Claritia is a newer tool, so its app marketplace and community are smaller than either of these. It has no Zapier or Make apps listed yet, and it has far fewer templates than Jotform, with 840. It has no built-in meeting booking, so use a scheduling tool next to it.
 

@@ -213,7 +213,7 @@ Tia, its AI agent, builds forms from a sentence and drafts the follow-up emails 
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
-Conditional logic, multi-page forms with a progress bar, hidden fields for UTM tags, and popup embeds are on every plan, free included. The [HubSpot integration](/integrations/hubspot) starts on Starter at $15 a seat a month ($12 billed yearly):
+Conditional logic, multi-page forms with a progress bar, hidden fields for UTM tags, and popup embeds are on every plan, the free trial included. The [HubSpot integration](/integrations/hubspot) starts on Growth at $49 a month ($39 billed yearly):
 
 - **Contacts without duplicates:** Each fill creates a HubSpot contact or updates the one with that email.
 - **Field mapping:** Match each question to a HubSpot property, like company or job title.
@@ -221,7 +221,7 @@ Conditional logic, multi-page forms with a progress bar, hidden fields for UTM t
 - **Timeline:** Each fill shows on the contact's timeline in HubSpot.
 - **Two-way sync:** Changes flow both ways between Claritia and HubSpot.
 
-Each fill can also start a follow-up email workflow, with waits and branches on the answers. On Pro, at $39 a seat a month ($31 billed yearly), those emails go out from your own domain.
+Each fill can also start a follow-up email workflow, with waits and branches on the answers. On Pro, at $149 a month ($119 billed yearly), those emails go out from your own domain.
 
 Claritia is a newer tool with a smaller marketplace, and its Zapier and Make apps aren't listed yet. It has no built-in meeting booking, so you'd use HubSpot's meeting links or another scheduling tool next to it.
 
@@ -261,12 +261,12 @@ Yes, on Marketing Hub or Content Hub Professional or Enterprise. You can show or
 
 ### Can I use another form builder with HubSpot?
 
-Yes. Claritia sends each fill to HubSpot as a contact on Starter, with conditional logic on every plan. Fillout includes HubSpot on its free plan.
+Yes. Claritia sends each fill to HubSpot as a contact on Growth, with conditional logic on every plan. Fillout includes HubSpot on its free plan.
 
 ## Get started
 
 Build your first HubSpot form on the free plan, embed it, and check that a test entry reaches your CRM. If you need logic or a follow-up email right after the form, try a builder that keeps HubSpot as your CRM.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form, connect HubSpot on Starter and send your first follow-up email today.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form, connect HubSpot on Growth and send your first follow-up email today.
 
 You can also read about the [HubSpot integration](/integrations/hubspot) or browse free [form templates](/templates).

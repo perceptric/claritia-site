@@ -14,7 +14,7 @@ Conditional logic and multi-step forms sit on HubSpot's premium plans, design co
 
 A good HubSpot Forms alternative keeps your leads flowing into HubSpot and fills the gap that bothers you most.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form that sends each lead to HubSpot and starts a follow-up email, with 250 submissions a month free.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form that sends each lead to HubSpot and starts a follow-up email, free for 30 days.
 
 Below, we compare 8 form builders that work with HubSpot: how each one connects, what it costs and where it falls short.
 
@@ -55,7 +55,7 @@ Price matters, but it's rarely the reason a switch goes wrong. These five checks
 
 | Tool | Best for | Free plan | Paid from | How it connects to HubSpot |
 |---|---|---|---|---|
-| [Claritia](/) | Forms that send leads to HubSpot and start follow-up email | Yes, 250 submissions a month | $12 a seat a month, billed yearly | Native connection on Starter |
+| [Claritia](/) | Forms that send leads to HubSpot and start follow-up email | 30-day free trial, 250 submissions | $39 a month, billed yearly | Native connection on Growth |
 | [Fillout](https://www.fillout.com/) | A free plan with HubSpot included | Yes, 1,000 responses a month | $15 a month, billed yearly | Native, on every plan |
 | [Typeform](https://www.typeform.com/) | Brand-led forms | Yes, with a low response cap | $28 a month, billed yearly | Maps questions to HubSpot properties |
 | [Jotform](https://www.jotform.com/) | Creating more than contacts | Yes, 5 forms and 100 submissions | $34 a month, billed yearly | Creates contacts, deals, tickets and companies |
@@ -70,17 +70,17 @@ Price matters, but it's rarely the reason a switch goes wrong. These five checks
 
 Tia, its AI agent, builds a form from a sentence or reads your website to build one. You can also start from one of 840 templates. Tia drafts the follow-up emails in your brand's voice, and you approve them before anything goes out.
 
-Its forms send leads to HubSpot on the Starter plan, and the HubSpot connection works both ways. A workflow can send a follow-up email right after submit and another one a few days later.
+Its forms send leads to HubSpot on the Growth plan, and the HubSpot connection works both ways. A workflow can send a follow-up email right after submit and another one a few days later.
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and connect HubSpot in one click on Starter.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and connect HubSpot in one click on Growth.
 
 ### Key features
 
-- **HubSpot connection:** Each form fill becomes a HubSpot contact on Starter. See the [HubSpot integration](/integrations/hubspot).
+- **HubSpot connection:** Each form fill becomes a HubSpot contact on Growth. See the [HubSpot integration](/integrations/hubspot).
 - **Follow-up after submit:** Each form fill can start an email workflow with waits and branches on answers.
-- **Conditional logic:** Show-if logic and page skips on the free plan.
+- **Conditional logic:** Show-if logic and page skips on every plan.
 - **Right person for each lead:** On Pro and above, a lead can go to the right person by its answers, with a log of why.
 - **AI form builder:** Describe the form in a sentence, or start from one of 840 templates.
 - **Hidden fields:** Keep UTM tags, the page and the referrer with each lead.
@@ -93,7 +93,7 @@ Its forms send leads to HubSpot on the Starter plan, and the HubSpot connection 
 
 - **One step from form to follow-up:** The lead fills in the form, lands in HubSpot and gets your first email.
 - **Logic for free:** Conditional logic and calculations are on every plan.
-- **Seat pricing:** Every teammate in your workspace is a seat.
+- **Free teammates:** Every plan has unlimited teammates.
 
 ### Cons
 
@@ -103,12 +103,15 @@ Its forms send leads to HubSpot on the Starter plan, and the HubSpot connection 
 
 ### Price and plans
 
-You can start on the free plan with no card. Paid plans are priced per seat, and every teammate in your workspace is a seat.
+You can try Claritia free for 30 days with no card. Plans are priced by how many emails you send, and every plan has forms, social posts and unlimited teammates.
 
-- **Free:** $0 for 1 seat and 250 submissions a month.
-- **Starter:** $15 a seat a month ($12 billed yearly). Adds HubSpot, e-signatures and Stripe payments.
-- **Pro:** $39 a seat a month ($31 billed yearly). Adds follow-up emails from your own domain and sending each lead to the right person.
-- **Business:** $79 a seat a month ($63 billed yearly). Adds Salesforce, partial answers, drop-off by question and your own domain for forms.
+- **Free trial:** $0 for 30 days, with 1,000 emails, 250 form submissions and 100 AI credits.
+- **Growth:** $49 a month ($39 billed yearly). 10,000 emails, 2,000 submissions and 1,000 AI credits a month, plus HubSpot and other CRMs, e-signatures and Stripe payments.
+- **Pro:** $149 a month ($119 billed yearly). 50,000 emails, 10,000 submissions and 5,000 AI credits a month, plus a custom tracking domain, inbox health and follow-up emails from your own domain.
+- **Scale:** $399 a month ($319 billed yearly). 200,000 emails, 15,000 AI credits and unlimited submissions a month, plus Salesforce, partial answers and your own domain for forms.
+- **Enterprise:** Custom volume and a named account manager.
+
+Need more emails? Extra packs start at $10 a month for 10,000 more, on any paid plan.
 
 ## 2. Fillout
 
@@ -357,7 +360,7 @@ Yes. HubSpot's form builder is free to start, and it adds each person to your Hu
 
 ### Can I use another form builder with HubSpot?
 
-Yes. Claritia connects to HubSpot on Starter. Fillout, Jotform, Paperform and Typeform have their own HubSpot connections, and Gravity Forms has an add-on.
+Yes. Claritia connects to HubSpot on Growth. Fillout, Jotform, Paperform and Typeform have their own HubSpot connections, and Gravity Forms has an add-on.
 
 ### Will I lose HubSpot tracking if I switch?
 
@@ -365,11 +368,11 @@ Your leads still reach HubSpot when the form connects to it. Claritia also catch
 
 ### Which HubSpot Forms alternative has conditional logic for free?
 
-Claritia, Fillout, Jotform, Paperform and Tally all include conditional logic on their free plans.
+Claritia includes conditional logic on every plan, and Fillout, Jotform, Paperform and Tally include it on their free plans.
 
 ### Can a form send the lead to HubSpot and follow up by email?
 
-Yes. Claritia sends the lead to HubSpot on Starter, and each submission can start a follow-up email workflow. It has no built-in meeting booking, so use a scheduling tool next to it if you want leads to pick a time.
+Yes. Claritia sends the lead to HubSpot on Growth, and each submission can start a follow-up email workflow. It has no built-in meeting booking, so use a scheduling tool next to it if you want leads to pick a time.
 
 ## Get started
 

@@ -10,7 +10,7 @@ A lead asks for a demo, then never picks a time. Another has a good first call, 
 
 Plenty of inbound deals stall in these gaps. The fix is a short follow-up, sent at the right moment, that makes the next step easy. Writing each one from scratch is why teams skip them.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form that starts a follow-up email the next day and sends each lead to your CRM, with 250 submissions a month free.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form that starts a follow-up email the next day and sends each lead to your CRM, free for 30 days.
 
 Below are 9 sales follow-up email templates for inbound leads, each with when to send it. At the end, we show how to send them on a schedule without writing each by hand.
 
@@ -236,11 +236,11 @@ Several of the templates above can run as workflows, so they go out at the right
 - **A quiet lead (templates 5 and 9):** Branch on whether they clicked the link in your last email. If they didn't, wait a week and send the next one.
 - **The right person:** On Pro and above, each lead can go to the right person by its answers, with a log of why.
 - **Your team in the loop:** A workflow step can post the new lead to Slack, Microsoft Teams or Discord, or send it to a webhook.
-- **Your CRM:** On Starter and above, each lead goes to HubSpot (two-way), Pipedrive, Close, Attio and other CRMs. Salesforce is on Business.
+- **Your CRM:** On Growth and above, each lead goes to HubSpot (two-way), Pipedrive, Close, Attio and other CRMs. Salesforce is on Scale.
 
-Workflow emails run up to 1,000 a month on Free and 10,000 on Starter. On Pro, follow-up emails go out from your own domain.
+Emails run up to 1,000 in the 30-day free trial and 10,000 a month on Growth. On Pro, follow-up emails go out from your own domain.
 
-Tia drafts follow-up emails in your brand's voice, and nothing sends until you approve it. Starter is $15 a seat a month ($12 billed yearly) and Pro is $39 ($31 billed yearly).
+Tia drafts follow-up emails in your brand's voice, and nothing sends until you approve it. Growth is $49 a month ($39 billed yearly) and Pro is $149 ($119 billed yearly), with unlimited teammates on both.
 
 Claritia has real limits too. It's a newer tool with a smaller marketplace, and its Zapier and Make apps aren't listed yet. It has no built-in meeting booking, so you use a scheduling tool next to it, and follow-ups after a no-show or a canceled call (templates 3 and 8) come from that tool.
 
@@ -292,6 +292,6 @@ Yes. In Claritia, each form submission can start an email workflow with waits an
 
 Pick the three moments where your leads go quiet most often, and set up a follow-up for each. Once they run on their own, every lead gets a second chance to book.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form today and let each new lead start its own follow-up emails, with 250 submissions a month free.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form today and let each new lead start its own follow-up emails, free for 30 days.
 
 You can also see how Claritia workflows work, or start from a free [demo request template](/templates/category/demo-request).

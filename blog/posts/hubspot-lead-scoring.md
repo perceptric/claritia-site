@@ -20,7 +20,7 @@ Below: how HubSpot lead scoring works, which plans include it, how to set up a s
 - Contact scores need Marketing Hub, deal scores need Sales Hub, and company scores work on either.
 - You can build fit, engagement or combined scores, with negative points, group limits, score decay and High, Medium and Low labels.
 - Predictive lead scoring, the likelihood to close property, needs Marketing Hub or Sales Hub Enterprise. AI-built contact scores need Marketing Hub Enterprise.
-- Whatever your HubSpot plan, a form tool such as [Claritia](/) can collect qualifying answers and UTM tags and send them to HubSpot, from Starter at $15 a seat a month. Claritia doesn't score leads itself.
+- Whatever your HubSpot plan, a form tool such as [Claritia](/) can collect qualifying answers and UTM tags and send them to HubSpot, from Growth at $49 a month. Claritia doesn't score leads itself.
 
 ## How HubSpot lead scoring works
 
@@ -182,12 +182,12 @@ HubSpot's own scoring works well once you're on Professional. These tools help f
 
 [Claritia](/) is one platform for email, social, forms and campaigns. Each form answer starts a follow-up email workflow and sends the lead to your CRM. Tia, its AI agent, builds forms from a sentence or one of 840 templates.
 
-Claritia has no lead scoring of its own. It collects the answers your HubSpot score needs and sends them over. On Starter, the HubSpot connection is two-way, and you map each question to a contact property, so fit rules have real values to score. Hidden fields carry UTM tags, the page and the referrer, so you can score by source too.
+Claritia has no lead scoring of its own. It collects the answers your HubSpot score needs and sends them over. On Growth, the HubSpot connection is two-way, and you map each question to a contact property, so fit rules have real values to score. Hidden fields carry UTM tags, the page and the referrer, so you can score by source too.
 
-- **Free:** Form calculations add up points as a lead answers, and the total can travel with the other answers.
-- **Starter, $15 a seat a month ($12 yearly):** The [HubSpot integration](/integrations/hubspot), two-way.
-- **Pro, $39 a seat a month ($31 yearly):** A lead can go to the right person by its answers, with a log of why.
-- **Business, $79 a seat a month ($63 yearly):** Adds partial answers and drop-off by question.
+- **Every plan:** Form calculations add up points as a lead answers, and the total can travel with the other answers.
+- **Growth, $49 a month ($39 yearly):** The [HubSpot integration](/integrations/hubspot), two-way.
+- **Pro, $149 a month ($119 yearly):** A lead can go to the right person by its answers, with a log of why.
+- **Scale, $399 a month ($319 yearly):** Adds partial answers and drop-off by question.
 
 Where it falls short: there's no built-in lead scoring, so your scores live in HubSpot. Its marketplace is smaller than HubSpot's, and its Zapier and Make apps aren't listed yet.
 
@@ -233,6 +233,6 @@ Yes. Each score saves its value in a score property, and you can use it in workf
 
 Write down your fit, interest and bad-fit signals, check your HubSpot plan, then build one score and test it on records you know. Connect the score to a workflow so high scorers reach a rep fast.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to send every form answer to HubSpot, where your score can use it, with 250 submissions a month free.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to send every form answer to HubSpot, where your score can use it, free for 30 days.
 
 You can also see the [HubSpot integration](/integrations/hubspot) or read our guide to HubSpot lead routing.

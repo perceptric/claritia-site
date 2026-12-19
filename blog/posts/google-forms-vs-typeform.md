@@ -144,16 +144,16 @@ If your form's job is to start follow-up with each new lead, look at one more op
 
 How it compares with both:
 
-- **From Google Forms:** [Import a Google Form](/integrations/google-forms) on the free plan by pasting its edit link. Questions, options and required fields come across, and your Google Form isn't changed.
-- **From Typeform:** On Starter, Claritia takes in answers from [Typeform](/integrations/typeform), so your old forms keep working while you move.
-- **On the free plan:** Unlimited forms, 250 submissions a month, conditional logic, calculations and hidden fields for UTM tags.
-- **Your brand:** Custom brand on Starter, and Tia can dress a form in your site's look on Pro.
+- **From Google Forms:** [Import a Google Form](/integrations/google-forms) on every plan by pasting its edit link. Questions, options and required fields come across, and your Google Form isn't changed.
+- **From Typeform:** On Growth, Claritia takes in answers from [Typeform](/integrations/typeform), so your old forms keep working while you move.
+- **In the 30-day free trial:** Unlimited forms, 250 submissions, conditional logic, calculations and hidden fields for UTM tags.
+- **Your brand:** Custom brand on Growth, and Tia can dress a form in your site's look on Pro.
 
 ![Claritia reading a website's colors, font, buttons and fields to style a form](/assets/blog/ui/ui-forms-read-from-acme-com.webp)
 
 *Claritia reads a website's colors, font, buttons and fields, then styles the form to match.*
 
-Starter is $15 a seat a month ($12 billed yearly). See [pricing](/pricing) for every plan.
+Growth is $49 a month ($39 billed yearly). See [pricing](/pricing) for every plan.
 
 Claritia has limits too. It's a newer tool with a smaller app marketplace and community. It has no Zapier or Make apps listed yet, and it doesn't grade quizzes like Google Forms. It has no built-in meeting booking, so use a scheduling tool next to it.
 
@@ -177,12 +177,12 @@ Not as a layout setting. You can put each question in its own section, so people
 
 ### Can I move from Google Forms to a branded form builder?
 
-Yes. Claritia imports a Google Form on its free plan from the form's edit link. You can then add your brand and logic, and start a follow-up email with each answer.
+Yes. Claritia imports a Google Form on every plan from the form's edit link. You can then add your brand and logic, and start a follow-up email with each answer.
 
 ## Get started
 
 Use Google Forms when free and fast is enough, and Typeform when the form must look the part. If each answer should start a follow-up email, try Claritia.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to import your first Google Form, with 250 submissions a month free.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to import your first Google Form, free for 30 days.
 
 You can also compare more tools in our [Google Forms alternatives](/blog/best-google-forms-alternatives) and [Typeform alternatives](/blog/best-typeform-alternatives) guides.

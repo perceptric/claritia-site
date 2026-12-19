@@ -1,4 +1,4 @@
-"""Builds /pricing/index.html: the plans, a seat count that prices every plan, every feature side by side and questions. The plans follow docs/pricing.md in the app repo (dev-arrowsterr/claritia). Run: python3 tools/pricing.py"""
+"""Builds /pricing/index.html and pricing.md: flat plans sold by email volume, extra email packs, every feature side by side and questions. Teammates are free on every plan. Run: python3 tools/pricing.py"""
 import pathlib, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -7,134 +7,154 @@ import shell  # noqa: E402
 
 esc = shell.esc
 
-# The plans. Prices are dollars per seat per month; yearly is the monthly price with 20% off, billed once a year.
+# The plans. Prices are dollars per month for the whole workspace; yearly is the monthly price with 20% off, billed once
+# a year. Teammates are free and unlimited on every plan. Enterprise has no list price (m and y are None).
+SIGNUP = "https://app.tryclaritia.com/signup"
+DEMO = "mailto:hello@tryclaritia.com?subject=Claritia%20demo"
 PLANS = [
-    {"id": "free", "name": "Free", "for": "For one person who wants to try it", "m": 0, "y": 0,
-     "btn": ("Start free", "https://app.tryclaritia.com/signup", "ghost"),
-     "top": ["Unlimited forms", "250 submissions/month", "100 AI credits/month", "1,000 workflow emails/month", "AI form builder", "Multi-page forms + progress bar", "Conditional logic and page skips", "Calculations and formulas", "File uploads", "840 form templates", "Hidden fields (UTM tags, page, referrer)", "Webhooks and CSV export"]},
-    {"id": "starter", "name": "Starter", "for": "For small teams with a CRM", "m": 15, "y": 12,
-     "btn": ("Start free", "https://app.tryclaritia.com/signup", "ghost"), "plus": "Free",
-     "top": ["Unlimited forms", "2,000 submissions/month", "500 AI credits/month", "10,000 workflow emails/month", "e-Signatures", "Stripe payment", "Custom brand", "Redirect on completion", "HubSpot, Pipedrive and 10 more CRMs", "Slack, Microsoft Teams and Discord", "Your own wording and times for workflow emails"]},
-    {"id": "pro", "name": "Pro", "for": "For teams that share leads", "m": 39, "y": 31, "pick": True,
-     "btn": ("Start free", "https://app.tryclaritia.com/signup", "primary"), "plus": "Starter",
-     "top": ["5,000 submissions/month", "2,000 AI credits/month", "50,000 workflow emails/month", "Follow-up emails from your own domain", "Remove Claritia branding", "Route by any answer to a person", "Route by past answers", "Routing log"]},
-    {"id": "business", "name": "Business", "for": "For busy teams with lots of leads", "m": 79, "y": 63,
-     "btn": ("Start free", "https://app.tryclaritia.com/signup", "ghost"), "plus": "Pro",
-     "top": ["Unlimited submissions", "5,000 AI credits/month", "200,000 workflow emails/month", "Your own domain for forms", "Partial answers", "Drop-off by question", "Salesforce", "Chat help"]},
+    {"id": "trial", "name": "Free trial", "for": "Try all of Claritia for 30 days", "m": 0, "y": 0,
+     "btn": ("Start free trial", SIGNUP, "ghost"),
+     "top": ["1,000 emails in the 30 days", "100 AI credits in the 30 days", "250 form submissions in the 30 days", "3 social accounts", "Unlimited teammates", "Forms, social posts, email workflows and landing pages", "Tia, the AI agent", "API and MCP server"]},
+    {"id": "growth", "name": "Growth", "for": "For small teams that send each week", "m": 49, "y": 39,
+     "btn": ("Start free trial", SIGNUP, "ghost"), "plus": "the trial",
+     "top": ["10,000 emails/month", "1,000 AI credits/month", "2,000 form submissions/month", "5 social accounts", "No Claritia badge on forms", "HubSpot, Pipedrive and 10 more CRMs", "Slack, Microsoft Teams and Discord", "e-Signatures and Stripe payments", "Custom brand"]},
+    {"id": "pro", "name": "Pro", "for": "For teams that send to bigger lists", "m": 149, "y": 119, "pick": True,
+     "btn": ("Start free trial", SIGNUP, "primary"), "plus": "Growth",
+     "top": ["50,000 emails/month", "5,000 AI credits/month", "10,000 form submissions/month", "15 social accounts", "Custom tracking domain", "Inbox health", "Follow-up emails from your own domain", "Route leads by any answer"]},
+    {"id": "scale", "name": "Scale", "for": "For teams with large lists", "m": 399, "y": 319,
+     "btn": ("Start free trial", SIGNUP, "ghost"), "plus": "Pro",
+     "top": ["200,000 emails/month", "15,000 AI credits/month", "Unlimited form submissions", "50 social accounts", "Partial answers", "Drop-off by question", "Your own domain for forms", "Salesforce two-way sync", "Chat help"]},
+    {"id": "enterprise", "name": "Enterprise", "for": "For large teams that need more volume", "m": None, "y": None,
+     "btn": ("Book a demo", DEMO, "ghost"), "plus": "Scale",
+     "top": ["Custom email volume", "Custom AI credits", "Custom social accounts", "A named account manager"]},
 ]
+
+# Extra email packs, on any paid plan, as many as you need: (emails, dollars per month).
+PACKS = [("10,000", 10), ("50,000", 40), ("100,000", 70)]
 
 Y, N = True, False
 SOON = "soon"
 
-# Every feature, by group. A row is (label, [free, starter, pro, business]) with True, False or a short value;
-# add SOON as a third item for a feature that isn't built yet.
+# Every feature, by group. A row is (label, [trial, growth, pro, scale, enterprise]) with True, False or a short
+# value; add SOON as a third item for a feature that isn't built yet.
 GROUPS = [
     ("Plan", [
-        ("Price per seat/month", ["$0", ("$15", "$12"), ("$39", "$31"), ("$79", "$63")]),
-        ("Seats", ["1", "Unlimited", "Unlimited", "Unlimited"]),
-        ("AI form builder", ["Unlimited", "Unlimited", "Unlimited", "Unlimited"]),
-        ("Submissions", ["250", "2,000", "5,000", "Unlimited"]),
-        ("Additional form submissions", [N, "$5 per 1,000", "$5 per 1,000", N]),
-        ("AI credits", ["100", "500", "2,000", "5,000"]),
-        ("Workflow emails", ["1,000", "10,000", "50,000", "200,000"]),
+        ("Price", ["$0 for 30 days", ("$49/month", "$39/month"), ("$149/month", "$119/month"), ("$399/month", "$319/month"), "Custom"]),
+        ("Emails", ["1,000 in 30 days", "10,000/month", "50,000/month", "200,000/month", "Custom"]),
+        ("Extra email packs", [N, "From $10/month", "From $10/month", "From $10/month", "Custom"]),
+        ("AI credits", ["100 in 30 days", "1,000/month", "5,000/month", "15,000/month", "Custom"]),
+        ("Form submissions", ["250 in 30 days", "2,000/month", "10,000/month", "Unlimited", "Unlimited"]),
+        ("Social accounts", ["3", "5", "15", "50", "Custom"]),
+        ("Teammates", ["Unlimited", "Unlimited", "Unlimited", "Unlimited", "Unlimited"]),
+        ("Claritia badge on forms", ["Shown", "Removed", "Removed", "Removed", "Removed"]),
+    ]),
+    ("On every plan", [
+        ("Forms", [Y, Y, Y, Y, Y]),
+        ("Social calendar, posts, inbox and analytics", [Y, Y, Y, Y, Y]),
+        ("Email workflows and campaigns", [Y, Y, Y, Y, Y]),
+        ("Audiences", [Y, Y, Y, Y, Y]),
+        ("Landing pages", [Y, Y, Y, Y, Y]),
+        ("Tia, the AI agent", [Y, Y, Y, Y, Y]),
+        ("API and MCP server", [Y, Y, Y, Y, Y]),
     ]),
     ("Forms", [
-        ("Unlimited forms", [Y, Y, Y, Y]),
-        ("Multi-page forms + progress bar", [Y, Y, Y, Y]),
-        ("15 field types", [Y, Y, Y, Y]),
-        ("File uploads", [Y, Y, Y, Y]),
-        ("Conditional logic and page skips", [Y, Y, Y, Y]),
-        ("Calculations and formulas", [Y, Y, Y, Y]),
-        ("Hidden fields (UTM tags, page, referrer)", [Y, Y, Y, Y]),
-        ("Pre-fill from the link", [Y, Y, Y, Y]),
-        ("Checks on every field", [Y, Y, Y, Y]),
-        ("Thank-you screen", [Y, Y, Y, Y]),
-        ("18 form styles", [Y, Y, Y, Y]),
-        ("840 form templates", [Y, Y, Y, Y]),
-        ("Works on phones and by keyboard", [Y, Y, Y, Y]),
-        ("e-Signatures", [N, Y, Y, Y]),
-        ("Stripe payment", [N, Y, Y, Y]),
-        ("Redirect on completion", [N, Y, Y, Y]),
-        ("Custom brand", [N, Y, Y, Y]),
-        ("Follow-up emails from your own domain", [N, N, Y, Y]),
-        ("Form translation", [N, N, Y, Y], SOON),
-        ("Block duplicate answers", [N, N, Y, Y], SOON),
-        ("Partial answers", [N, N, N, Y]),
-        ("Drop-off by question", [N, N, N, Y]),
-        ("A/B testing", [N, N, N, Y], SOON),
-        ("Ad pixels", [N, N, N, Y], SOON),
-        ("Your own domain for forms", [N, N, N, Y]),
+        ("Unlimited forms", [Y, Y, Y, Y, Y]),
+        ("Multi-page forms + progress bar", [Y, Y, Y, Y, Y]),
+        ("15 field types", [Y, Y, Y, Y, Y]),
+        ("File uploads", [Y, Y, Y, Y, Y]),
+        ("Conditional logic and page skips", [Y, Y, Y, Y, Y]),
+        ("Calculations and formulas", [Y, Y, Y, Y, Y]),
+        ("Hidden fields (UTM tags, page, referrer)", [Y, Y, Y, Y, Y]),
+        ("Pre-fill from the link", [Y, Y, Y, Y, Y]),
+        ("Checks on every field", [Y, Y, Y, Y, Y]),
+        ("Thank-you screen", [Y, Y, Y, Y, Y]),
+        ("18 form styles", [Y, Y, Y, Y, Y]),
+        ("840 form templates", [Y, Y, Y, Y, Y]),
+        ("Works on phones and by keyboard", [Y, Y, Y, Y, Y]),
+        ("e-Signatures", [N, Y, Y, Y, Y]),
+        ("Stripe payment", [N, Y, Y, Y, Y]),
+        ("Redirect on completion", [N, Y, Y, Y, Y]),
+        ("Custom brand", [N, Y, Y, Y, Y]),
+        ("Route leads by any answer", [N, N, Y, Y, Y]),
+        ("Form translation", [N, N, Y, Y, Y], SOON),
+        ("Block duplicate answers", [N, N, Y, Y, Y], SOON),
+        ("Partial answers", [N, N, N, Y, Y]),
+        ("Drop-off by question", [N, N, N, Y, Y]),
+        ("A/B testing", [N, N, N, Y, Y], SOON),
+        ("Ad pixels", [N, N, N, Y, Y], SOON),
+        ("Your own domain for forms", [N, N, N, Y, Y]),
     ]),
     ("Sharing", [
-        ("Share form by link", [Y, Y, Y, Y]),
-        ("Embed form with one script tag", [Y, Y, Y, Y]),
-        ("Popup embed", [Y, Y, Y, Y]),
-        ("QR code", [Y, Y, Y, Y]),
-        ("Remove Claritia branding", [N, N, Y, Y]),
+        ("Share form by link", [Y, Y, Y, Y, Y]),
+        ("Embed form with one script tag", [Y, Y, Y, Y, Y]),
+        ("Popup embed", [Y, Y, Y, Y, Y]),
+        ("QR code", [Y, Y, Y, Y, Y]),
     ]),
-    ("Automation workflows", [
-        ("Follow-up emails after each submission", [Y, Y, Y, Y]),
-        ("Your own wording and times", [N, Y, Y, Y]),
+    ("Email", [
+        ("Follow-up emails after each submission", [Y, Y, Y, Y, Y]),
+        ("Your own wording and times", [N, Y, Y, Y, Y]),
+        ("Follow-up emails from your own domain", [N, N, Y, Y, Y]),
+        ("Custom tracking domain", [N, N, Y, Y, Y]),
+        ("Inbox health", [N, N, Y, Y, Y]),
     ]),
-    ("Routing", [
-        ("Route by any answer to a person", [N, N, Y, Y]),
-        ("Route by past answers", [N, N, Y, Y]),
-        ("Routing log", [N, N, Y, Y]),
-    ]),
-    ("Tia, the AI form builder", [
-        ("Build a form from plain language sentence", [Y, Y, Y, Y]),
-        ("Add and fix questions", [Y, Y, Y, Y]),
+    ("Tia, the AI agent", [
+        ("Build a form from one plain sentence", [Y, Y, Y, Y, Y]),
+        ("Add and fix questions", [Y, Y, Y, Y, Y]),
+        ("Draft emails and posts that wait for your approval", [Y, Y, Y, Y, Y]),
     ]),
     ("Integrations", [
-        ("Webhooks", [Y, Y, Y, Y]),
-        ("CSV export", [Y, Y, Y, Y]),
-        ("Embeds on WordPress, Webflow, Framer, Shopify and Squarespace", [Y, Y, Y, Y]),
-        ("Google Analytics, Google Tag Manager, Meta Pixel and Google Ads tags", [Y, Y, Y, Y]),
-        ("Google Forms import", [Y, Y, Y, Y]),
-        ("HubSpot", [N, Y, Y, Y]),
-        ("Omniscient", [N, Y, Y, Y]),
-        ("Pipedrive, Attio, Close, Zoho CRM, Dynamics 365, GoHighLevel, Freshsales, Copper, Keap and monday CRM", [N, Y, Y, Y]),
-        ("Slack, Microsoft Teams and Discord", [N, Y, Y, Y]),
-        ("Google Sheets, Airtable, Notion, Excel Online, PostgreSQL and MySQL", [N, Y, Y, Y]),
-        ("Mailchimp, Klaviyo, ActiveCampaign, Brevo, Kit and MailerLite", [N, Y, Y, Y]),
-        ("Emails from your own Gmail or Outlook", [N, Y, Y, Y]),
-        ("Linear, Trello, ClickUp, monday.com, SmartSuite, Zendesk, Freshdesk and Intercom", [N, Y, Y, Y]),
-        ("Google Docs, DocuSign and PandaDoc", [N, Y, Y, Y]),
-        ("Files to Google Drive, OneDrive, Dropbox, Box and Amazon S3", [N, Y, Y, Y]),
-        ("Segment, PostHog, Mixpanel and Amplitude", [N, Y, Y, Y]),
-        ("Meta Conversions API and Google Ads offline conversions", [N, Y, Y, Y]),
-        ("Text and WhatsApp messages on your own Twilio", [N, Y, Y, Y]),
-        ("PayPal and Square payments", [N, Y, Y, Y]),
-        ("Answers from Typeform, Tally and Webflow", [N, Y, Y, Y]),
-        ("Salesforce", [N, N, N, Y]),
+        ("Webhooks", [Y, Y, Y, Y, Y]),
+        ("CSV export", [Y, Y, Y, Y, Y]),
+        ("Embeds on WordPress, Webflow, Framer, Shopify and Squarespace", [Y, Y, Y, Y, Y]),
+        ("Google Analytics, Google Tag Manager, Meta Pixel and Google Ads tags", [Y, Y, Y, Y, Y]),
+        ("Google Forms import", [Y, Y, Y, Y, Y]),
+        ("HubSpot", [N, Y, Y, Y, Y]),
+        ("Omniscient", [N, Y, Y, Y, Y]),
+        ("Pipedrive, Attio, Close, Zoho CRM, Dynamics 365, GoHighLevel, Freshsales, Copper, Keap and monday CRM", [N, Y, Y, Y, Y]),
+        ("Slack, Microsoft Teams and Discord", [N, Y, Y, Y, Y]),
+        ("Google Sheets, Airtable, Notion, Excel Online, PostgreSQL and MySQL", [N, Y, Y, Y, Y]),
+        ("Mailchimp, Klaviyo, ActiveCampaign, Brevo, Kit and MailerLite", [N, Y, Y, Y, Y]),
+        ("Emails from your own Gmail or Outlook", [N, Y, Y, Y, Y]),
+        ("Linear, Trello, ClickUp, monday.com, SmartSuite, Zendesk, Freshdesk and Intercom", [N, Y, Y, Y, Y]),
+        ("Google Docs, DocuSign and PandaDoc", [N, Y, Y, Y, Y]),
+        ("Files to Google Drive, OneDrive, Dropbox, Box and Amazon S3", [N, Y, Y, Y, Y]),
+        ("Segment, PostHog, Mixpanel and Amplitude", [N, Y, Y, Y, Y]),
+        ("Meta Conversions API and Google Ads offline conversions", [N, Y, Y, Y, Y]),
+        ("Text and WhatsApp messages on your own Twilio", [N, Y, Y, Y, Y]),
+        ("PayPal and Square payments", [N, Y, Y, Y, Y]),
+        ("Answers from Typeform, Tally and Webflow", [N, Y, Y, Y, Y]),
+        ("Salesforce two-way sync", [N, N, N, Y, Y]),
     ]),
     ("Security & Compliance", [
-        ("Cloudflare spam protection", [Y, Y, Y, Y]),
-        ("Honeypot and rate limit", [Y, Y, Y, Y]),
-        ("Disposable email blocking", [Y, Y, Y, Y]),
-        ("GDPR wording", [Y, Y, Y, Y]),
+        ("Cloudflare spam protection", [Y, Y, Y, Y, Y]),
+        ("Honeypot and rate limit", [Y, Y, Y, Y, Y]),
+        ("Disposable email blocking", [Y, Y, Y, Y, Y]),
+        ("GDPR wording", [Y, Y, Y, Y, Y]),
     ]),
     ("Results", [
-        ("Every answer saved", [Y, Y, Y, Y]),
-        ("Repeat people merged by email", [Y, Y, Y, Y]),
-        ("Views, starts and answers for each form", [Y, Y, Y, Y]),
+        ("Every answer saved", [Y, Y, Y, Y, Y]),
+        ("Repeat people merged by email", [Y, Y, Y, Y, Y]),
+        ("Views, starts and answers for each form", [Y, Y, Y, Y, Y]),
     ]),
     ("Help", [
-        ("Help center", [Y, Y, Y, Y]),
-        ("Email help", [Y, "Within 1 business day", "Priority", "Priority"]),
-        ("Chat help", [N, N, N, Y]),
+        ("Help center", [Y, Y, Y, Y, Y]),
+        ("Email help", [Y, "Within 1 business day", "Priority", "Priority", "Priority"]),
+        ("Chat help", [N, N, N, Y, Y]),
+        ("A named account manager", [N, N, N, N, Y]),
     ]),
 ]
 
 FAQ = [
-    ("What is a seat?", "A seat is one teammate in your workspace. Every teammate who signs in is a seat. Free is for one person."),
-    ("What happens after 250 submissions on Free?", "Your forms keep working and every submission is saved. Submissions past 250 show once you upgrade, or on the 1st of the next month. No lead is lost."),
-    ("What is an AI credit?", "One thing Tia does for you, like writing a form or adding questions. A small change is 1 credit and a whole new form is 10. When credits run out, Tia waits for the next month. Your forms and workflows keep running."),
-    ("What if a paid plan passes its submissions?", "Every submission is saved and shows right away. Additional form submissions are $5 per 1,000 on Starter and Pro. Business has no limit."),
+    ("How does the free trial work?", "You get 30 days with all of Claritia and no card. The trial includes 1,000 emails, 100 AI credits, 250 form submissions and 3 social accounts."),
+    ("What happens when the trial ends?", "Sending waits, Tia stops and new social posts stop until your team picks a plan. Your forms keep saving every answer, so no lead is lost."),
+    ("Do teammates cost extra?", "No. Every plan has unlimited teammates at no extra cost. You pay for the plan, and the plan sets how many emails you can send."),
+    ("What if we need more emails?", "Add extra email packs to any paid plan, as many as you need. 10,000 more emails cost $10 a month, 50,000 cost $40 and 100,000 cost $70. You can also move up a plan."),
+    ("What is an AI credit?", "One thing Tia does for you, like writing a form or drafting an email. A small change is 1 credit and a whole new form is 10. When credits run out, Tia waits for the next month. Your forms and workflows keep running."),
+    ("What if a plan passes its form submissions?", "Every submission is saved, so no lead is lost. Move up a plan for more room. Scale and Enterprise have no limit."),
     ("How does yearly billing work?", "Pay for the year up front and save 20%. Monthly plans renew each month."),
     ("Can I change or cancel my plan?", "Yes, any time from Settings. An upgrade starts right away. A cancel takes effect at the end of the period you paid for."),
+    ("What does Enterprise add?", "Email volume, AI credits and social accounts set to what your team needs, and a named account manager. Book a demo and we will work out the price with you."),
     ("What does Soon mean?", "The feature is being built. It joins your plan when it ships, at no extra cost."),
-    ("Do I need a card for Free?", "No. Sign in with Google and start building."),
 ]
 
 STYLE = """<style>
@@ -142,12 +162,19 @@ STYLE = """<style>
 .pr-hero .display{margin:24px auto 0;max-width:820px}
 .pr-hero .sub{margin:20px auto 0}
 .pr-tools{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px 20px;margin-top:32px}
-.hosts{display:inline-flex;align-items:center;gap:10px;padding:4px 4px 4px 16px;border:1px solid var(--rail);border-radius:var(--r-pill);background:var(--surface);box-shadow:var(--sh-chip);font-size:14px;font-weight:500;color:var(--body)}
-.hosts button{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:var(--r-pill);font-size:18px;color:var(--ink);transition:background-color var(--fast) var(--ease)}
-.hosts button:hover{background:var(--hover)}
-.hosts button:disabled{color:var(--line-strong);background:none}
-.hosts output{min-width:28px;text-align:center;font-size:15px;color:var(--ink);font-variant-numeric:tabular-nums}
 #pricing .plans{margin-top:40px}
+.plan-ent{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr) auto;align-items:center;gap:16px 32px;margin-top:16px;padding:24px;border-radius:var(--r-lg);background:var(--surface);box-shadow:var(--sh-rest);text-align:left}
+.plan-ent b{font-size:16px;font-weight:500;color:var(--ink)}
+.plan-ent p{margin-top:4px;font-size:14px;color:var(--meta)}
+.plan-ent ul{display:flex;flex-wrap:wrap;gap:8px 20px}
+.plan-ent li{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--text)}
+.plan-ent li svg{width:16px;height:16px;flex:none;color:var(--green)}
+.packs{display:grid;grid-template-columns:minmax(0,1.2fr) repeat(3,minmax(0,1fr));align-items:center;gap:16px;margin-top:16px;padding:24px;border-radius:var(--r-lg);background:var(--surface);box-shadow:var(--sh-rest);text-align:left}
+.packs h2{font-size:16px;font-weight:500;color:var(--ink)}
+.packs p{margin-top:4px;font-size:14px;line-height:20px;color:var(--meta)}
+.pack{padding:16px;border-radius:var(--r-md,10px);box-shadow:0 0 0 1px var(--line)}
+.pack b{display:block;font-size:15px;font-weight:500;color:var(--ink)}
+.pack span{font-size:14px;color:var(--meta)}
 .pr-sec{padding:96px var(--frame-pad) 40px}
 .pr-sec .shead{margin-bottom:40px}
 .ftable{border-radius:var(--r-lg);background:var(--surface);box-shadow:var(--sh-rest)}
@@ -158,7 +185,7 @@ STYLE = """<style>
 .ftable thead small{display:block;font-size:13px;font-weight:400;color:var(--meta)}
 .ftable th[scope=row],.ftable td{padding:11px 16px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;line-height:20px}
 .ftable th[scope=row]{width:34%;font-weight:400;color:var(--text)}
-.ftable td{width:16.5%;color:var(--text)}
+.ftable td{width:13%;color:var(--text)}
 .ftable .grp th{padding:28px 16px 10px;border-bottom:1px solid var(--line);font-size:13px;font-weight:500;color:var(--meta);text-align:left}
 .ftable tbody tr:last-child>*{border-bottom:0}
 .ftable td svg{width:16px;height:16px;color:var(--green);vertical-align:-3px}
@@ -167,57 +194,36 @@ STYLE = """<style>
 .ftable .tag{height:20px;margin-left:6px;padding:0 6px;font-size:12px;line-height:20px;vertical-align:1px}
 #pricing .faq{grid-template-columns:minmax(0,1fr)}
 @media (min-width:900px){#pricing .faq{grid-template-columns:minmax(0,1fr) minmax(0,1.6fr)}}
-@media (max-width:1100px){#pricing .plans{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:1100px){#pricing .plans{grid-template-columns:repeat(2,minmax(0,1fr))}.plan-ent{grid-template-columns:minmax(0,1fr)}.packs{grid-template-columns:repeat(3,minmax(0,1fr))}.packs>div:first-child{grid-column:1/-1}}
 @media (max-width:900px){
 .pr-hero{padding-top:96px}
 .ftable{overflow-x:auto}
-.ftable table{min-width:680px}
+.ftable table{min-width:760px}
 .ftable thead th{position:static}
 .ftable th[scope=row]{position:sticky;left:0;z-index:1;width:auto;min-width:150px;background:var(--surface);box-shadow:1px 0 0 var(--line)}
 .ftable .grp th{position:sticky;left:0;background:var(--surface)}
 #pricing .plans{grid-template-columns:minmax(0,1fr)}
+.packs{grid-template-columns:minmax(0,1fr)}
 }
 @media (max-width:560px){.pr-hero .display{font-size:40px;line-height:45px}}
 </style>
-"""
-
-SCRIPT = """<script>
-(function () {
-  var root = document.getElementById("pricing");
-  var box = document.querySelector("[data-hosts]");
-  if (!root || !box) return;
-  var out = box.querySelector("output"), less = box.querySelector("[data-less]"), more = box.querySelector("[data-more]");
-  var n = 1, MAX = 200;
-  function money(v) { return "$" + v.toLocaleString("en-US"); }
-  function draw() {
-    out.textContent = n;
-    less.disabled = n <= 1;
-    more.disabled = n >= MAX;
-    var yearly = root.classList.contains("is-yearly");
-    root.querySelectorAll("[data-plan]").forEach(function (p) {
-      var t = p.querySelector(".plan__total");
-      var base = +p.getAttribute(yearly ? "data-y" : "data-m"), extra = p.getAttribute(yearly ? "data-hy" : "data-hm");
-      if (!t) return;
-      if (n === 1 || extra === "") { t.classList.toggle("on", n > 1 && extra === ""); t.textContent = n > 1 ? "1 seat only" : ""; return; }
-      t.classList.add("on");
-      t.textContent = money(n * base) + "/month for " + n + " seats";
-    });
-  }
-  less.addEventListener("click", function () { if (n > 1) { n--; draw(); } });
-  more.addEventListener("click", function () { if (n < MAX) { n++; draw(); } });
-  document.querySelectorAll("[data-bill-to]").forEach(function (b) { b.addEventListener("click", function () { setTimeout(draw, 0); }); });
-  draw();
-})();
-</script>
 """
 
 CHECK = '<svg aria-hidden="true"><use href="#i-check"/></svg>'
 
 
 def price(m, y):
+    if m is None:
+        return "Custom"
     if m == y:
         return f"${m}"
     return f'<span data-monthly>${m}</span><span data-yearly>${y}</span>'
+
+
+def per(p):
+    if p["m"] is None:
+        return ""
+    return "/month" if p["m"] else "for 30 days"
 
 
 def cell(v, pick):
@@ -234,17 +240,15 @@ def cell(v, pick):
 def card(p):
     pick = p.get("pick")
     label, href, kind = p["btn"]
-    per = "/seat/month" if p["m"] else "/month"
-    host = '<p class="plan__host">For each teammate</p>' if p["m"] else '<p class="plan__host">1 seat. No card needed.</p>'
-    heading = f'<h3>Everything in {p["plus"]}, plus</h3>' if p.get("plus") else "<h3>All the basics</h3>"
+    host = "No card needed." if p["m"] == 0 else "Unlimited teammates. Billed <span data-monthly>monthly</span><span data-yearly>yearly</span>."
+    heading = f'<h3>Everything in {p["plus"]}, plus</h3>' if p.get("plus") else "<h3>What you get</h3>"
     items = "".join(f"<li>{CHECK}{esc(t)}</li>" for t in p["top"])
     tag = '<span class="tag tag--green">Most picked</span>' if pick else ""
-    return f"""<div class="plan{' plan--pick' if pick else ''}" data-plan="{p['id']}" data-m="{p['m']}" data-y="{p['y']}" data-hm="{p['m'] or ''}" data-hy="{p['y'] or ''}">
+    return f"""<div class="plan{' plan--pick' if pick else ''}" data-plan="{p['id']}">
           <div class="plan__top"><b>{p['name']}</b>{tag}</div>
-          <p class="plan__price"><b>{price(p['m'], p['y'])}</b><small>{per}</small></p>
+          <p class="plan__price"><b>{price(p['m'], p['y'])}</b><small>{per(p)}</small></p>
           <p class="plan__for">{esc(p['for'])}</p>
-          {host}
-          <p class="plan__total" aria-live="polite"></p>
+          <p class="plan__host">{host}</p>
           <a class="btn btn--{kind}" href="{href}">{label}</a>
           {heading}
           <ul>{items}</ul>
@@ -252,19 +256,37 @@ def card(p):
         </div>"""
 
 
+def enterprise(p):
+    label, href, kind = p["btn"]
+    items = "".join(f"<li>{CHECK}{esc(t)}</li>" for t in p["top"])
+    return f"""<div class="plan-ent" data-plan="{p['id']}">
+        <div><b>{p['name']}</b><p>{esc(p['for'])}. Everything in {p['plus']}, plus:</p></div>
+        <ul>{items}</ul>
+        <a class="btn btn--{kind}" href="{href}">{label}</a>
+      </div>"""
+
+
+def packs():
+    items = "".join(f'<div class="pack"><b>+{n} emails</b><span>${d}/month</span></div>' for n, d in PACKS)
+    return f"""<div class="packs" aria-labelledby="packs-h">
+        <div><h2 id="packs-h">Extra email packs</h2><p>Add them to any paid plan, as many as you need.</p></div>
+        {items}
+      </div>"""
+
+
 def table():
     head = "".join(
-        f'<th scope="col"{" class=\"pick\"" if p.get("pick") else ""}>{p["name"]}<small>{price(p["m"], p["y"])}{"/seat/month" if p["m"] else "/month"}</small></th>'
+        f'<th scope="col"{" class=\"pick\"" if p.get("pick") else ""}>{p["name"]}<small>{price(p["m"], p["y"])}{(" " if p["m"] == 0 else "") + per(p)}</small></th>'
         for p in PLANS)
     rows = []
     for name, items in GROUPS:
-        rows.append(f'<tr class="grp"><th colspan="5" scope="colgroup">{esc(name)}</th></tr>')
+        rows.append(f'<tr class="grp"><th colspan="{len(PLANS) + 1}" scope="colgroup">{esc(name)}</th></tr>')
         for it in items:
             label, vals = it[0], it[1]
             # The tag stays on the line with the label's last word (.nw keeps them together).
             if len(it) > 2:
-                head, _, last = label.rpartition(" ")
-                text = (esc(head) + " " if head else "") + f'<span class="nw">{esc(last)} <span class="tag">Soon</span></span>'
+                first, _, last = label.rpartition(" ")
+                text = (esc(first) + " " if first else "") + f'<span class="nw">{esc(last)} <span class="tag">Soon</span></span>'
             else:
                 text = esc(label)
             rows.append(f'<tr><th scope="row">{text}</th>' + "".join(cell(v, PLANS[i].get("pick")) for i, v in enumerate(vals)) + "</tr>")
@@ -286,28 +308,24 @@ def cta():
 
 
 def page():
-    cards = "\n        ".join(card(p) for p in PLANS)
+    cards = "\n        ".join(card(p) for p in PLANS if p["m"] is not None)
+    ent = next(p for p in PLANS if p["m"] is None)
     main = f"""<div id="pricing">
   <div class="frame">
     <section class="pr-hero" aria-labelledby="price-h">
-      
-      <h1 class="display" id="price-h">Start free. Pay per seat as you grow.</h1>
-      <p class="sub">Pay for each teammate in your workspace. Free is for one person.</p>
+      <h1 class="display" id="price-h">One price for your whole team</h1>
+      <p class="sub">Every plan has forms, social posts, email and Tia. Pick a plan by how many emails you send. Teammates are free and unlimited.</p>
       <div class="pr-tools">
         <div class="bill js-only" data-bill role="group" aria-label="Billing period">
           <button type="button" data-bill-to="monthly" aria-pressed="true">Monthly</button>
           <button type="button" data-bill-to="yearly" aria-pressed="false">Yearly <em>Save 20%</em></button>
         </div>
-        <div class="hosts js-only" data-hosts role="group" aria-label="Number of seats">
-          Seats
-          <button type="button" data-less aria-label="One less seat">&minus;</button>
-          <output aria-live="polite">1</output>
-          <button type="button" data-more aria-label="One more seat">+</button>
-        </div>
       </div>
       <div class="plans">
         {cards}
       </div>
+      {enterprise(ent)}
+      {packs()}
     </section>
   </div>
   <div class="band"><div class="frame"></div></div>
@@ -315,9 +333,8 @@ def page():
   <div class="frame">
     <section class="pr-sec" id="features" aria-labelledby="feat-h">
       <div class="shead">
-        
         <h2 class="h2" id="feat-h">Compare every plan</h2>
-        <p class="sub">Every plan has unlimited forms and unlimited editors.</p>
+        <p class="sub">Forms, social and unlimited teammates come with every plan.</p>
       </div>
       {table()}
     </section>
@@ -339,20 +356,8 @@ def page():
 
 {cta()}"""
     title = "Pricing · Claritia"
-    desc = "Free for one person. Starter $15, Pro $39 and Business $79 per seat/month. Every teammate is a seat. Unlimited forms on every plan."
-    return shell.head(title, desc, "/pricing", STYLE) + "\n" + shell.body(main, SCRIPT)
-
-
-def home_cards():
-    """The home page's plan cards are the same cards, so the two never drift apart."""
-    home = ROOT / "index.html"
-    text = home.read_text()
-    if '<div class="plans">' not in text:
-        return  # the home page has no plan cards
-    i = text.index('<div class="plans">')
-    j = text.index('<p class="onlink">', i)
-    cards = "\n        ".join(card(p).replace('href="#features"', 'href="/pricing#features"') for p in PLANS)
-    home.write_text(text[:i] + f'<div class="plans">\n        {cards}\n      </div>\n      ' + text[j:])
+    desc = "Start with a 30-day free trial. Growth $49, Pro $149 and Scale $399 a month, with unlimited teammates, forms and social on every plan. Add email packs as you grow."
+    return shell.head(title, desc, "/pricing", STYLE) + "\n" + shell.body(main)
 
 
 def md_cell(v):
@@ -370,7 +375,7 @@ def markdown():
     lines = [
         "# Claritia pricing", "",
         "Claritia is one platform for email, social, forms and campaigns. Tia, the AI agent, plans each piece and waits for your approval.", "",
-        "Each plan is priced per seat. A seat is one teammate in your workspace. Every teammate who signs in is a seat.", "",
+        "Plans are priced by how many emails you send. Forms and social come with every plan, and teammates are free and unlimited on every plan.", "",
         "| | " + " | ".join(p["name"] for p in PLANS) + " |",
         "|---|" + "---|" * len(PLANS),
     ]
@@ -381,21 +386,22 @@ def markdown():
             lines.append(f"| {label} | " + " | ".join(md_cell(v) for v in it[1]) + " |")
     lines += [
         "",
+        "- Free trial: 30 days, no card needed. When it ends, sending waits, Tia stops and new social posts stop until the team picks a plan. Forms keep saving every answer, so no lead is lost.",
         "- Billed monthly. Pay yearly and save 20%. Change or cancel any time from Settings.",
-        "- Past 250 submissions on Free, forms keep working and every submission is saved. Submissions past 250 show after an upgrade or on the 1st.",
-        "- An AI credit is one thing Tia, the AI form builder, does: a small change is 1 credit, a whole new form is 10.",
+        "- Extra email packs, on any paid plan, as many as you need: " + ", ".join(f"+{n} emails for ${d}/month" for n, d in PACKS) + ".",
+        "- An AI credit is one thing Tia does: a small change is 1 credit, a whole new form is 10.",
+        "- Enterprise: custom volume, custom social accounts and a named account manager. Book a demo: hello@tryclaritia.com",
         '- "Soon" features join the plan when they ship, at no extra cost.',
         "- Suite bundle: run two or more of Arrowsterr, Claritia and Omniscient and save 20%.",
         "",
         "Full page: https://tryclaritia.com/pricing",
-        "Start free: https://app.tryclaritia.com/signup",
+        "Start free trial: https://app.tryclaritia.com/signup",
         "",
     ]
     (ROOT / "pricing.md").write_text("\n".join(lines))
 
 
 if __name__ == "__main__":
-    home_cards()
     markdown()
     out = ROOT / "pricing" / "index.html"
     out.parent.mkdir(exist_ok=True)

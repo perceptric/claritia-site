@@ -53,7 +53,7 @@ Prices checked November 2026.
 
 | Tool | Best for | Free plan | Google Sheets on | Paid from |
 |---|---|---|---|---|
-| [Claritia](/) | Lead forms with follow-up emails | Yes, 250 submissions a month | Starter | $12 a seat a month, billed yearly |
+| [Claritia](/) | Lead forms with follow-up emails | 30-day free trial, 250 submissions | Growth | $39 a month, billed yearly |
 | [Google Forms](https://www.google.com/forms/about/) | Quick internal forms | Free with a Google account | Every account | Comes with Google Workspace |
 | [Fillout](https://www.fillout.com/) | A big free plan | Yes, 1,000 responses a month | Free plan | $15 a month, billed yearly |
 | [Tally](https://tally.so/) | Free forms with no submission cap | Yes, unlimited within fair use | Free plan | $24 a month, billed monthly |
@@ -68,11 +68,11 @@ Prices checked November 2026.
 
 Tia, its AI agent, builds forms from a sentence and drafts the follow-up emails in your brand's voice. You approve before anything goes out. You can also start from one of 840 templates.
 
-Its [Google Sheets integration](/integrations/google-sheets) adds a row for each fill on Starter. The same fill can also start a follow-up email and go to your CRM.
+Its [Google Sheets integration](/integrations/google-sheets) adds a row for each fill on Growth. The same fill can also start a follow-up email and go to your CRM.
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and connect Google Sheets in a few minutes on Starter.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and connect Google Sheets in a few minutes on Growth.
 
 ### Key features
 
@@ -87,22 +87,25 @@ Its [Google Sheets integration](/integrations/google-sheets) adds a row for each
 
 - **More than a sheet:** The same fill can go to HubSpot, Slack and your sheet at once.
 - **Safe sync:** No lost answers and no double rows.
-- **Seat pricing:** Every teammate in your workspace is a seat.
+- **Free teammates:** Every plan has unlimited teammates.
 
 ### Cons
 
-- **Sheets needs Starter:** On the free plan, answers go out as a CSV.
+- **Sheets needs Growth:** In the free trial, answers go out as a CSV.
 - **Newer tool:** Its marketplace is smaller, and Zapier and Make apps aren't listed yet.
 - **No built-in meeting booking:** Use a scheduling tool next to it.
 
 ### Price and plans
 
-You can start on the free plan with no card. Paid plans are priced per seat, and every teammate in your workspace is a seat.
+You can try Claritia free for 30 days with no card. Plans are priced by how many emails you send, and every plan has forms, social posts and unlimited teammates.
 
-- **Free:** $0 for 1 seat and 250 submissions a month, with CSV export.
-- **Starter:** $15 a seat a month ($12 billed yearly). Adds Google Sheets, Airtable, Notion and CRMs.
-- **Pro:** $39 a seat a month ($31 billed yearly). Adds follow-up emails from your own domain and sends each lead to the right person by its answers.
-- **Business:** $79 a seat a month ($63 billed yearly). Adds unlimited submissions and Salesforce.
+- **Free trial:** $0 for 30 days, with 1,000 emails, 250 form submissions and 100 AI credits.
+- **Growth:** $49 a month ($39 billed yearly). 10,000 emails, 2,000 submissions and 1,000 AI credits a month, plus HubSpot and other CRMs, e-signatures and Stripe payments.
+- **Pro:** $149 a month ($119 billed yearly). 50,000 emails, 10,000 submissions and 5,000 AI credits a month, plus a custom tracking domain, inbox health and follow-up emails from your own domain.
+- **Scale:** $399 a month ($319 billed yearly). 200,000 emails, 15,000 AI credits and unlimited submissions a month, plus Salesforce, partial answers and your own domain for forms.
+- **Enterprise:** Custom volume and a named account manager.
+
+Need more emails? Extra packs start at $10 a month for 10,000 more, on any paid plan.
 
 ## 2. Google Forms
 
@@ -387,7 +390,7 @@ A few tips for any tool:
 
 ### What is the best form builder for Google Sheets?
 
-For free internal forms, Google Forms is built in. For lead forms that also start follow-up emails, Claritia sends each fill to Google Sheets from Starter. Fillout and Tally include the sync on their free plans.
+For free internal forms, Google Forms is built in. For lead forms that also start follow-up emails, Claritia sends each fill to Google Sheets from Growth. Fillout and Tally include the sync on their free plans.
 
 ### Can I connect a form to a Google Sheet I already have?
 
@@ -409,6 +412,6 @@ Yes. Google Forms is free, and Fillout, Tally, Jotform, Zoho Forms and Typeform 
 
 Pick a form builder that sends each answer to your sheet and doesn't lose any. If the form is for leads, let it start the follow-up email too.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first form and connect Google Sheets on Starter.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first form and connect Google Sheets on Growth.
 
 You can also read about the [Google Sheets integration](/integrations/google-sheets) or see all [integrations](/integrations).

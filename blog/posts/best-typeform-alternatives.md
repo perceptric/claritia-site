@@ -10,7 +10,7 @@ Typeform earned its fans. Its one-question-at-a-time layout makes forms feel cal
 
 A good Typeform alternative gives you more for the same money.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build polished forms that start a follow-up email and send each lead to your CRM, with 250 submissions a month free.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build polished forms that start a follow-up email and send each lead to your CRM, free for 30 days.
 
 Below, we compare 8 Typeform alternatives by price, response limits and features, with the pros and cons of each.
 
@@ -51,7 +51,7 @@ Price is only part of it. These five checks tell you more:
 
 | Tool | Best for | Free plan | Paid from | Responses on first paid plan |
 |---|---|---|---|---|
-| [Claritia](/) | Forms that start follow-up email | Unlimited forms, 250 submissions a month | $12 a seat a month, billed yearly | 2,000 a month |
+| [Claritia](/) | Forms that start follow-up email | 30-day free trial, 250 submissions | $39 a month, billed yearly | 2,000 a month |
 | [Fillout](https://www.fillout.com/) | Most free responses | 1,000 responses a month | $15 a month, billed yearly | 2,000 a month |
 | [Tally](https://tally.so/) | Low cost at volume | Unlimited forms and submissions (fair use) | $24 a month | Unlimited (fair use) |
 | [Paperform](https://paperform.co/) | Page-style forms | 30 submissions a month | $49 a month, billed yearly | Unlimited (fair use) |
@@ -76,10 +76,10 @@ The forms can show one question at a time like Typeform, and more happens after 
 
 - **Follow-up after submit:** Each form fill can start an email workflow, with waits and branches on answers.
 - **Tia, the AI form builder:** Tia drafts a form from one plain sentence, so rebuilding your Typeform forms goes fast.
-- **Typeform answers:** Starter takes in answers from Typeform, so your old forms can keep running while you move. See the [Typeform connection](/integrations/typeform).
-- **Styles and templates:** 18 form styles and 840 templates, with your own brand from Starter.
+- **Typeform answers:** Growth takes in answers from Typeform, so your old forms can keep running while you move. See the [Typeform connection](/integrations/typeform).
+- **Styles and templates:** 18 form styles and 840 templates, with your own brand from Growth.
 - **Right person for each lead:** On Pro, a lead can go to the right person by its answers, with a log of why.
-- **High limits:** 2,000 submissions a month on Starter, and unlimited on Business.
+- **High limits:** 2,000 submissions a month on Growth, and unlimited on Scale.
 
 ![Claritia reading a website's colors, font, buttons and fields to style a form](/assets/blog/ui/ui-forms-read-from-acme-com.webp)
 
@@ -89,7 +89,7 @@ The forms can show one question at a time like Typeform, and more happens after 
 
 - **One step from form to follow-up:** The visitor fills in the form and gets your first email.
 - **Logic for free:** Conditional logic and calculations are on every plan.
-- **Seat pricing:** Every teammate in your workspace is a seat.
+- **Free teammates:** Every plan has unlimited teammates.
 
 ### Cons
 
@@ -100,12 +100,15 @@ The forms can show one question at a time like Typeform, and more happens after 
 
 ### Price and plans
 
-You can start on the free plan with no card. Paid plans are priced per seat, and every teammate in your workspace is a seat.
+You can try Claritia free for 30 days with no card. Plans are priced by how many emails you send, and every plan has forms, social posts and unlimited teammates.
 
-- **Free:** $0 for 1 seat and 250 submissions a month.
-- **Starter:** $15 a seat a month ($12 billed yearly), with 2,000 submissions a month. Adds your own brand and answers from Typeform.
-- **Pro:** $39 a seat a month ($31 billed yearly), with 5,000 submissions a month. Adds follow-up emails from your own domain and no Claritia branding.
-- **Business:** $79 a seat a month ($63 billed yearly), with unlimited submissions. Adds partial answers and drop-off by question.
+- **Free trial:** $0 for 30 days, with 1,000 emails, 250 form submissions and 100 AI credits.
+- **Growth:** $49 a month ($39 billed yearly). 10,000 emails, 2,000 submissions and 1,000 AI credits a month, plus HubSpot and other CRMs, e-signatures and Stripe payments.
+- **Pro:** $149 a month ($119 billed yearly). 50,000 emails, 10,000 submissions and 5,000 AI credits a month, plus a custom tracking domain, inbox health and follow-up emails from your own domain.
+- **Scale:** $399 a month ($319 billed yearly). 200,000 emails, 15,000 AI credits and unlimited submissions a month, plus Salesforce, partial answers and your own domain for forms.
+- **Enterprise:** Custom volume and a named account manager.
+
+Need more emails? Extra packs start at $10 a month for 10,000 more, on any paid plan.
 
 ## 2. Fillout
 
@@ -354,7 +357,7 @@ For small teams that want forms to lead to follow-up, Claritia is the best alter
 
 ### Is there a free Typeform alternative?
 
-Yes. Tally has unlimited forms and submissions for free under fair use. Fillout gives you 1,000 responses a month. Claritia's free plan includes 250 submissions a month and follow-up email workflows.
+Yes. Tally has unlimited forms and submissions for free under fair use. Fillout gives you 1,000 responses a month. Claritia's 30-day free trial includes 250 submissions and follow-up email workflows.
 
 ### Why is Typeform so expensive?
 
@@ -362,11 +365,11 @@ Typeform prices each plan by response limits and users. Basic is $28 a month bil
 
 ### Can you keep Typeform while moving to Claritia?
 
-Yes. On Starter, Claritia takes in answers from Typeform. You can keep old forms live while their answers come into Claritia. Then rebuild each form in Claritia when you're ready.
+Yes. On Growth, Claritia takes in answers from Typeform. You can keep old forms live while their answers come into Claritia. Then rebuild each form in Claritia when you're ready.
 
 ### Which Typeform alternative is cheapest?
 
-Tally's free plan covers most needs at $0. For a paid plan, Claritia Starter is $12 a seat a month billed yearly, and Fillout Starter is $15 a month billed yearly.
+Tally's free plan covers most needs at $0. For a paid plan, Claritia Growth is $39 a month billed yearly, and Fillout Starter is $15 a month billed yearly.
 
 ## Get started
 

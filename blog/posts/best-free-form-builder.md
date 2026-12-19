@@ -10,7 +10,7 @@ A free form builder lets you test an idea and take your first leads before you s
 
 A good one gives you a plan you can run for real. Its limits are clear, the features you need are on the $0 plan, and the first paid plan is fairly priced for when you outgrow free.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to get unlimited forms, 250 submissions a month and a follow-up email workflow, all for $0.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to get unlimited forms, 250 submissions a month and a follow-up email workflow, free for 30 days.
 
 Below, we compare 9 free form builders: what each free plan includes, what it holds back and what the first upgrade costs.
 
@@ -20,7 +20,7 @@ Below, we compare 9 free form builders: what each free plan includes, what it ho
 - Most free plans show the vendor's branding on your forms.
 - Logic, payments and integrations sit on the free plan in some tools and behind an upgrade in others.
 - Top picks: [Claritia](/), [Tally](https://tally.so/), [Fillout](https://www.fillout.com/), [Google Forms](https://www.google.com/forms/about/), [Microsoft Forms](https://www.microsoft.com/en-us/microsoft-365/online-surveys-polls-quizzes), [Zoho Forms](https://www.zoho.com/forms/), [Jotform](https://www.jotform.com/), [Cognito Forms](https://www.cognitoforms.com/) and [Paperform](https://paperform.co/).
-- Pick [Claritia](/) if you want free forms that start follow-up emails on their own.
+- Pick [Claritia](/) if you want forms that start follow-up emails on their own, with a 30-day free trial.
 
 ## What is a free form builder?
 
@@ -49,7 +49,7 @@ Read the limits before you build. These five checks show what you really get for
 
 | Tool | Best for | Free plan | Paid from | Best free feature |
 |---|---|---|---|---|
-| [Claritia](/) | Free forms with follow-up emails | Unlimited forms, 250 submissions a month | $12 a seat a month, billed yearly | Follow-up email workflows |
+| [Claritia](/) | Forms with follow-up emails | 30-day free trial, 250 submissions | $39 a month, billed yearly | Follow-up email workflows |
 | [Tally](https://tally.so/) | High volume on $0 | Unlimited forms and submissions (fair use) | $24 a month | No submission cap |
 | [Fillout](https://www.fillout.com/) | Teams with many builders | 1,000 responses a month, unlimited seats | $15 a month, billed yearly | Payments and logic for free |
 | [Google Forms](https://www.google.com/forms/about/) | Internal surveys | Free with a Google account | See their pricing page | Google Sheets link |
@@ -65,7 +65,7 @@ Read the limits before you build. These five checks show what you really get for
 
 Tia, its AI agent, builds forms from a sentence and drafts the emails in your brand's voice. You approve before anything goes out. You can also start from one of 840 templates.
 
-Its free plan gives you unlimited forms and 250 submissions a month, and each submission can start a follow-up email workflow. Free includes 1,000 workflow emails and 100 AI credits a month, so you can start in minutes.
+Its 30-day free trial gives you unlimited forms and 250 submissions, and each submission can start a follow-up email workflow. The trial includes 1,000 emails and 100 AI credits, so you can start in minutes. After the trial, plans start at $49 a month.
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
@@ -73,7 +73,7 @@ Its free plan gives you unlimited forms and 250 submissions a month, and each su
 
 ### Key features
 
-- **Free form tools:** Multi-page forms, conditional logic, calculations and file uploads on the free plan.
+- **Form tools on every plan:** Multi-page forms, conditional logic, calculations and file uploads on every plan.
 - **Templates and styles:** 840 form templates and 18 form styles, all free.
 - **Follow-up emails:** Each submission can start an email workflow with waits and branches, with 1,000 workflow emails a month.
 - **Sharing and data:** Webhooks and CSV export, plus embeds on WordPress, Webflow, Framer, Shopify and Squarespace.
@@ -81,24 +81,27 @@ Its free plan gives you unlimited forms and 250 submissions a month, and each su
 
 ### Pros
 
-- **Free forms that follow up:** The free plan can send a follow-up email after each submission.
+- **Forms that follow up:** Every plan, the free trial too, can send a follow-up email after each submission.
 - **Unlimited forms:** No cap on how many forms you build.
-- **Seat pricing:** Every teammate in your workspace is a seat.
+- **Free teammates:** Every plan has unlimited teammates.
 
 ### Cons
 
-- **Some links cost more:** Payments and links to tools like HubSpot or Google Sheets start on Starter.
+- **No free plan after the trial:** Paid plans start at $49 a month, and payments and links to tools like HubSpot or Google Sheets start on Growth.
 - **Newer tool:** Its app marketplace and community are smaller than the big names.
 - **No built-in meeting booking:** Use a scheduling tool next to it.
 
 ### Price and plans
 
-You can start on the free plan with no card. Paid plans are priced per seat, and every teammate in your workspace is a seat.
+You can try Claritia free for 30 days with no card. Plans are priced by how many emails you send, and every plan has forms, social posts and unlimited teammates.
 
-- **Free:** $0 for 1 seat and 250 submissions a month.
-- **Starter:** $15 a seat a month ($12 billed yearly). Adds 2,000 submissions a month, HubSpot, e-signatures and Stripe payments.
-- **Pro:** $39 a seat a month ($31 billed yearly). Adds follow-up emails from your own domain and removes Claritia branding.
-- **Business:** $79 a seat a month ($63 billed yearly). Adds Salesforce, partial answers and unlimited submissions.
+- **Free trial:** $0 for 30 days, with 1,000 emails, 250 form submissions and 100 AI credits.
+- **Growth:** $49 a month ($39 billed yearly). 10,000 emails, 2,000 submissions and 1,000 AI credits a month, plus HubSpot and other CRMs, e-signatures and Stripe payments.
+- **Pro:** $149 a month ($119 billed yearly). 50,000 emails, 10,000 submissions and 5,000 AI credits a month, plus a custom tracking domain, inbox health and follow-up emails from your own domain.
+- **Scale:** $399 a month ($319 billed yearly). 200,000 emails, 15,000 AI credits and unlimited submissions a month, plus Salesforce, partial answers and your own domain for forms.
+- **Enterprise:** Custom volume and a named account manager.
+
+Need more emails? Extra packs start at $10 a month for 10,000 more, on any paid plan.
 
 ## 2. Tally
 
@@ -362,7 +365,7 @@ Its free plan lets you mix content and questions like a web page, with unlimited
 
 ## Which free form builder should you pick?
 
-- **If your free forms should follow up with each lead,** pick [Claritia](/). Its free plan starts a follow-up email workflow from each answer.
+- **If your free forms should follow up with each lead,** pick [Claritia](/). Each answer can start a follow-up email workflow, and you can try it free for 30 days.
 - **If you expect thousands of answers and pay $0,** pick [Tally](https://tally.so/).
 - **If several teammates build forms,** pick [Fillout](https://www.fillout.com/) for its unlimited seats.
 - **If you work in Google or Microsoft apps,** [Google Forms](https://www.google.com/forms/about/) or [Microsoft Forms](https://www.microsoft.com/en-us/microsoft-365/online-surveys-polls-quizzes) will cover internal needs.
@@ -376,11 +379,11 @@ Tally comes closest, with unlimited forms and submissions under fair use. Every 
 
 ### Which free form builder takes payments?
 
-Tally and Fillout take payments on their free plans, and so does Cognito Forms. Jotform and Zoho Forms allow up to 10 payment submissions on free. Claritia adds Stripe payments on Starter.
+Tally and Fillout take payments on their free plans, and so does Cognito Forms. Jotform and Zoho Forms allow up to 10 payment submissions on free. Claritia adds Stripe payments on Growth.
 
 ### Do free forms show the vendor's branding?
 
-Most do. Tally, Fillout, Jotform and Cognito Forms show branding on free forms. Claritia removes its branding on Pro.
+Most do. Tally, Fillout, Jotform and Cognito Forms show branding on free forms. Claritia removes its badge on every paid plan.
 
 ### Can you book meetings with a free form builder?
 
@@ -388,12 +391,12 @@ Some can. Fillout's free plan includes scheduling forms. Claritia has no built-i
 
 ### When should you move to a paid plan?
 
-Upgrade when you hit the monthly answer cap or want answers sent to your CRM. On Claritia, Starter adds 2,000 submissions a month and links to CRMs like HubSpot and Pipedrive.
+Upgrade when you hit the monthly answer cap or want answers sent to your CRM. On Claritia, Growth has 2,000 submissions a month and links to CRMs like HubSpot and Pipedrive.
 
 ## Get started
 
-Claritia's free plan gives you unlimited forms and 250 submissions a month, with follow-up emails built in.
+Claritia's 30-day free trial gives you unlimited forms and 250 submissions, with follow-up emails built in.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first form and send your first follow-up email for $0.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first form and send your first follow-up email, free for 30 days.
 
 You can also browse the [form templates](/templates). When you grow, compare [plans and prices](/pricing).

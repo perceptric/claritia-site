@@ -52,7 +52,7 @@ Prices checked November 2026.
 
 | Tool | Best for | Free plan | Paid from | Built-in workflow |
 |---|---|---|---|---|
-| [Claritia](/) | Forms that start follow-up emails | Yes, 250 submissions a month | $12 a seat a month, billed yearly | Email workflows, CRM sync and Slack alerts |
+| [Claritia](/) | Forms that start follow-up emails | 30-day free trial, 250 submissions | $39 a month, billed yearly | Email workflows, CRM sync and Slack alerts |
 | [Fillout](https://www.fillout.com/) | The most workflow on a free plan | Yes, 1,000 responses a month | $15 a month, billed yearly | Fillout Workflows, on every plan |
 | [Jotform](https://www.jotform.com/) | Approvals and tasks across many forms | Yes, 5 forms and 100 submissions | $34 a month, billed yearly | Free workflow builder with approvals |
 | [Paperform](https://paperform.co/) | Quotes, orders and payments | Yes, 30 submissions a month | $49 a month, billed yearly | Stepper workflows, on every plan |
@@ -67,7 +67,7 @@ Prices checked November 2026.
 
 Tia, its AI agent, builds a form from one sentence or reads your website to build one. You can also start from one of 840 templates. Tia drafts the follow-up emails in your brand's voice, and you approve them before anything goes out.
 
-Conditional logic, page skips, calculations and a follow-up email workflow are on the free plan. On paid plans, the same form can take a Stripe payment, send the lead to your CRM or sheet, and post a note in Slack.
+Conditional logic, page skips, calculations and a follow-up email workflow are on every plan. On paid plans, the same form can take a Stripe payment, send the lead to your CRM or sheet, and post a note in Slack.
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
@@ -77,11 +77,11 @@ Conditional logic, page skips, calculations and a follow-up email workflow are o
 
 - **Logic and math for free:** Show-if logic, page skips, calculations and formulas on every plan.
 - **Hidden fields:** Keep UTM tags, the page and the referrer with each answer.
-- **Payments:** Take a payment or a deposit with Stripe, from Starter.
+- **Payments:** Take a payment or a deposit with Stripe, from Growth.
 - **AI form builder:** Tia builds a form from one sentence, or reads your website to build one.
-- **Follow-ups:** Each submission can start an email workflow with waits and branches on answers, with 1,000 workflow emails a month on free.
+- **Follow-ups:** Each submission can start an email workflow with waits and branches on answers, with 1,000 emails in the free trial and 10,000 a month on Growth.
 - **Lead owners:** On Pro, send each lead to the right person based on its answers, with a log of why.
-- **Integrations:** Webhooks and CSV on free. HubSpot, Pipedrive, [Google Sheets](/integrations/google-sheets), Slack and more from Starter.
+- **Integrations:** Webhooks and CSV on every plan. HubSpot, Pipedrive, [Google Sheets](/integrations/google-sheets), Slack and more from Growth.
 
 ![A Claritia quote form that prices options and takes a deposit with Stripe](/assets/blog/ui/ui-forms-catering-quote.webp)
 
@@ -90,24 +90,27 @@ Conditional logic, page skips, calculations and a follow-up email workflow are o
 ### Pros
 
 - **One flow from form to follow-up:** No separate email tool or spreadsheet to keep in sync.
-- **Logic and calculations at $0:** Quote and price forms work on the free plan.
-- **Seat pricing:** Every teammate in your workspace is a seat.
+- **Logic and calculations on every plan:** Quote and price forms work in the free trial too.
+- **Free teammates:** Every plan has unlimited teammates.
 
 ### Cons
 
 - **Newer tool:** Its app marketplace and community are smaller than the big names.
 - **No Zapier or Make apps yet:** They aren't listed yet, so other apps need a webhook.
-- **Payments need Starter:** Stripe and e-signatures aren't on the free plan.
+- **Payments need Growth:** Stripe and e-signatures aren't in the free trial.
 - **No built-in meeting booking:** Use a scheduling tool next to it.
 
 ### Price and plans
 
-You can start on the free plan with no card. Paid plans are priced per seat, and every teammate in your workspace is a seat.
+You can try Claritia free for 30 days with no card. Plans are priced by how many emails you send, and every plan has forms, social posts and unlimited teammates.
 
-- **Free:** $0 for 1 seat and 250 submissions a month.
-- **Starter:** $15 a seat a month ($12 billed yearly). Adds Stripe payments, e-signatures and integrations.
-- **Pro:** $39 a seat a month ($31 billed yearly). Adds follow-up emails from your own domain and sends each lead to the right person by its answers.
-- **Business:** $79 a seat a month ($63 billed yearly). Adds partial answers, Salesforce and unlimited submissions.
+- **Free trial:** $0 for 30 days, with 1,000 emails, 250 form submissions and 100 AI credits.
+- **Growth:** $49 a month ($39 billed yearly). 10,000 emails, 2,000 submissions and 1,000 AI credits a month, plus HubSpot and other CRMs, e-signatures and Stripe payments.
+- **Pro:** $149 a month ($119 billed yearly). 50,000 emails, 10,000 submissions and 5,000 AI credits a month, plus a custom tracking domain, inbox health and follow-up emails from your own domain.
+- **Scale:** $399 a month ($319 billed yearly). 200,000 emails, 15,000 AI credits and unlimited submissions a month, plus Salesforce, partial answers and your own domain for forms.
+- **Enterprise:** Custom volume and a named account manager.
+
+Need more emails? Extra packs start at $10 a month for 10,000 more, on any paid plan.
 
 ## 2. Fillout
 
@@ -362,11 +365,11 @@ It depends on what should happen after submit. Claritia fits forms that start fo
 
 ### Can I take payments in a form without code?
 
-Yes. Fillout, Tally, Cognito Forms and Jotform let you collect payments on their free plans, with limits on Jotform. Claritia takes Stripe payments and deposits from Starter.
+Yes. Fillout, Tally, Cognito Forms and Jotform let you collect payments on their free plans, with limits on Jotform. Claritia takes Stripe payments and deposits from Growth.
 
 ### Which no-code form builders can do calculations?
 
-Claritia, Fillout, Tally and Cognito Forms all include calculations on their free plans. Paperform has a calculation field, but forms that use it need a paid plan to publish.
+Claritia includes calculations on every plan, and Fillout, Tally and Cognito Forms include them on their free plans. Paperform has a calculation field, but forms that use it need a paid plan to publish.
 
 ### Do I need Zapier with a no-code form builder?
 
@@ -380,6 +383,6 @@ It can show a thank-you page, redirect, send an email, start an approval, create
 
 List every step your form should run, then pick the tool that does them without code. If the last step is a follow-up email, let the form start it.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form with logic, prices and a follow-up email, with 250 submissions a month free.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form with logic, prices and a follow-up email, free for 30 days.
 
 You can also see how [Claritia forms](/products/forms) work or browse 840 free [form templates](/templates).

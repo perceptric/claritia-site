@@ -25,7 +25,7 @@ def head_block(eyebrow, icon, title, sub, h_id):
 def caps(items):
     out = []
     for ic, title, line, plan in items:
-        tag = f'<span class="tag tag--green">{esc(plan)}</span>' if plan else ""
+        tag = f'<span class="tag tag--green">{esc("Every plan" if plan == "Free" else plan)}</span>' if plan else ""
         out.append(f'<div class="ix-cap"><div class="ix-cap__top">{I(ic)}<h3>{esc(title)}</h3>{tag}</div><p>{esc(line)}</p></div>')
     return f'<div class="ix-caps">{"".join(out)}</div>'
 
@@ -95,16 +95,16 @@ def crm_panel(name, logo, extra_first=""):
 
 TOOLS = {
     "hubspot": {
-        "name": "HubSpot", "logo": "hubspot.svg", "group": "CRM", "plan": "Starter",
+        "name": "HubSpot", "logo": "hubspot.svg", "group": "CRM", "plan": "Growth",
         "h1": "HubSpot form integration",
-        "desc": "Connect Claritia forms to HubSpot: each fill becomes a HubSpot contact with fields mapped and no duplicates, and your follow-up emails start on their own. On Starter, from $15/seat/month.",
+        "desc": "Connect Claritia forms to HubSpot: each fill becomes a HubSpot contact with fields mapped and no duplicates, and your follow-up emails start on their own. On Growth and up, from $49/month.",
         "sub": "Send every form fill to HubSpot as a contact, with fields mapped and no duplicates. Your follow-up email workflow starts at the same time.",
         "caps": [
-            ("user", "Create or update a contact", "Each fill makes a HubSpot contact, or updates the one with that email.", "Starter"),
-            ("table", "Map every field", "Match each question to a HubSpot contact property, like email, phone, company or job title.", "Starter"),
-            ("check", "Email consent", "When the consent box is on, the answer sets the contact's email subscription status in HubSpot.", "Starter"),
+            ("user", "Create or update a contact", "Each fill makes a HubSpot contact, or updates the one with that email.", "Growth"),
+            ("table", "Map every field", "Match each question to a HubSpot contact property, like email, phone, company or job title.", "Growth"),
+            ("check", "Email consent", "When the consent box is on, the answer sets the contact's email subscription status in HubSpot.", "Growth"),
             ("form", "Keep your HubSpot forms", "Claritia hears your HubSpot form send and saves the answers, so your workflows run on them too.", None),
-            ("clock", "Fills on the timeline", "Each fill shows on the contact's timeline in HubSpot, so your team sees what the lead asked for.", "Starter"),
+            ("clock", "Fills on the timeline", "Each fill shows on the contact's timeline in HubSpot, so your team sees what the lead asked for.", "Growth"),
             ("flow", "Follow-up emails", "Each fill can start an email workflow in Claritia at the same time.", None),
         ],
         "steps": [
@@ -114,7 +114,7 @@ TOOLS = {
         ],
         "vis": lambda: crm_panel("HubSpot", "hubspot.svg"),
         "faq": [
-            ("Which plan has the HubSpot integration?", "Starter and up, from $15/seat/month. On Free, fills can go out by webhook or CSV."),
+            ("Which plan has the HubSpot integration?", "Growth and up, from $49/month. On the free trial, fills can go out by webhook or CSV."),
             ("Does it make duplicate contacts?", "No. Claritia matches each fill to HubSpot by email. You pick whether a match is updated or left as it is."),
             ("Can I keep my HubSpot forms?", "Yes. Add the Claritia script to the page and point it at your HubSpot form. When the form sends, Claritia saves the answers and starts your workflows."),
             ("Does the consent box go to HubSpot?", "Yes. When it's on, the consent answer sets the contact's email subscription status in HubSpot."),
@@ -123,17 +123,17 @@ TOOLS = {
         "tpls": ["saas-demo-request", "saas-contact-sales", "general-contact-us"],
     },
     "salesforce": {
-        "name": "Salesforce", "logo": "salesforce.svg", "group": "CRM", "plan": "Business",
+        "name": "Salesforce", "logo": "salesforce.svg", "group": "CRM", "plan": "Scale",
         "h1": "Salesforce form integration",
-        "desc": "Connect Claritia forms to Salesforce: each fill becomes a lead or contact, matched by email, with fields mapped and people kept in sync both ways. On Business.",
+        "desc": "Connect Claritia forms to Salesforce: each fill becomes a lead or contact, matched by email, with fields mapped and people kept in sync both ways. On Scale.",
         "sub": "Turn every form fill into a Salesforce lead or contact, matched by email, and keep your people in sync both ways.",
         "caps": [
-            ("user", "Leads or contacts", "Pick what new people become. An email Salesforce already has links to that record.", "Business"),
-            ("table", "Map fields, custom ones too", "Match each question to a Salesforce field, including custom fields that end in __c.", "Business"),
-            ("refresh", "Sync both ways", "Leads, contacts and accounts come into Claritia every 5 minutes, and owner and lead status stay as Salesforce has them.", "Business"),
-            ("check", "Fills and emails as tasks", "Each fill and email shows as a completed task on the lead or contact.", "Business"),
-            ("grid", "Salesforce campaigns", "A form can add each person to a Salesforce campaign.", "Business"),
-            ("form", "More than web-to-lead", "Pages, logic and spam checks, with the same lead landing in Salesforce.", "Business"),
+            ("user", "Leads or contacts", "Pick what new people become. An email Salesforce already has links to that record.", "Scale"),
+            ("table", "Map fields, custom ones too", "Match each question to a Salesforce field, including custom fields that end in __c.", "Scale"),
+            ("refresh", "Sync both ways", "Leads, contacts and accounts come into Claritia every 5 minutes, and owner and lead status stay as Salesforce has them.", "Scale"),
+            ("check", "Fills and emails as tasks", "Each fill and email shows as a completed task on the lead or contact.", "Scale"),
+            ("grid", "Salesforce campaigns", "A form can add each person to a Salesforce campaign.", "Scale"),
+            ("form", "More than web-to-lead", "Pages, logic and spam checks, with the same lead landing in Salesforce.", "Scale"),
         ],
         "steps": [
             ("Connect Salesforce", "Go to Apps and sign in with Salesforce. No API keys."),
@@ -142,7 +142,7 @@ TOOLS = {
         ],
         "vis": lambda: crm_panel("Salesforce", "salesforce.svg", row("Make them as", seg(["Leads", "Contacts"], "Leads"))),
         "faq": [
-            ("Which plan has the Salesforce integration?", "Business, at $79/seat/month, or $63/seat/month billed yearly."),
+            ("Which plan has the Salesforce integration?", "Scale and up, at $399/month, or $319/month billed yearly."),
             ("Can a Claritia form replace a Salesforce web-to-lead form?", "Yes. It sends the same lead to Salesforce, and adds pages, show-if logic and spam checks."),
             ("Does it make duplicate leads?", "No. When Salesforce already has the email, the fill links to that lead or contact. Only new emails make new records."),
             ("Does it use up my Salesforce API limit?", "Claritia shows how much of the daily limit it has used, and waits when the org gets close to it."),
@@ -151,14 +151,14 @@ TOOLS = {
         "tpls": ["saas-enterprise-demo", "saas-demo-request", "saas-contact-sales"],
     },
     "slack": {
-        "name": "Slack", "logo": "slack.svg", "group": "Chat", "plan": "Starter",
+        "name": "Slack", "logo": "slack.svg", "group": "Chat", "plan": "Growth",
         "h1": "Slack form integration",
-        "desc": "Connect Claritia to Slack: post each new form lead in a channel, and send Slack messages from any email workflow. On Starter, from $15/seat/month.",
+        "desc": "Connect Claritia to Slack: post each new form lead in a channel, and send Slack messages from any email workflow. On Growth and up, from $49/month.",
         "sub": "Post every new lead in a Slack channel, and message your team from any workflow.",
         "caps": [
-            ("bolt", "New lead alerts", "A team channel gets each fill as it comes in, with the answers.", "Starter"),
-            ("flow", "A Slack step in workflows", "Post to Slack from any workflow, like when someone fills a form or clicks a link.", "Starter"),
-            ("user", "The answers that matter", "Pick which answers show in the message, so the team reads the lead at a glance.", "Starter"),
+            ("bolt", "New lead alerts", "A team channel gets each fill as it comes in, with the answers.", "Growth"),
+            ("flow", "A Slack step in workflows", "Post to Slack from any workflow, like when someone fills a form or clicks a link.", "Growth"),
+            ("user", "The answers that matter", "Pick which answers show in the message, so the team reads the lead at a glance.", "Growth"),
         ],
         "steps": [
             ("Add to Slack", "Go to Apps and click Add to Slack."),
@@ -174,7 +174,7 @@ TOOLS = {
         </div></div>
       </div>""",
         "faq": [
-            ("Which plan has the Slack integration?", "Starter and up, from $15/seat/month."),
+            ("Which plan has the Slack integration?", "Growth and up, from $49/month."),
             ("How do I connect Slack?", "One click: Add to Slack in Apps. No webhook addresses to paste."),
             ("Can a workflow post to Slack?", "Yes. Add a Slack step anywhere in a workflow and pick the channel."),
         ],
@@ -190,7 +190,7 @@ TOOLS = {
             ("form", "Keep your Webflow form", "Claritia hears your Webflow form send and saves the answers in Claritia.", None),
             ("route", "Multi-page forms and logic", "Pages, show-if logic and prices, with no custom code.", None),
             ("type", "Your site's look", "Tia reads your Webflow site and matches its fonts, colors and buttons.", "Pro"),
-            ("hook", "Fills from Webflow forms", "Webflow form fills come into Claritia by webhook and start the same follow-ups.", "Starter"),
+            ("hook", "Fills from Webflow forms", "Webflow form fills come into Claritia by webhook and start the same follow-ups.", "Growth"),
             ("eyeoff", "Spam stays out", "Cloudflare Turnstile and a hidden trap keep bots off your forms.", None),
         ],
         "steps": [
@@ -209,16 +209,16 @@ TOOLS = {
         "tpls": ["saas-demo-request", "agency-project-inquiry", "general-contact-us"],
     },
     "stripe": {
-        "name": "Stripe", "logo": "stripe.svg", "group": "Payments", "plan": "Starter",
+        "name": "Stripe", "logo": "stripe.svg", "group": "Payments", "plan": "Growth",
         "h1": "Stripe form integration",
-        "desc": "Connect Stripe to Claritia: take payments and deposits in forms, paid straight to your own Stripe account, and bring your Stripe customers in. On Starter, from $15/seat/month.",
+        "desc": "Connect Stripe to Claritia: take payments and deposits in forms, paid straight to your own Stripe account, and bring your Stripe customers in. On Growth and up, from $49/month.",
         "sub": "Take payments and deposits in your forms, with the money paid straight to your own Stripe account.",
         "caps": [
-            ("card", "Payments in forms", "Take a full payment or a deposit at the end of a form.", "Starter"),
-            ("grid", "Prices that add up", "Quotes and order totals work out from the answers, and Stripe charges that amount.", "Starter"),
-            ("user", "Your own Stripe account", "People pay you directly. Stripe's fees are yours, and Claritia never holds the money.", "Starter"),
-            ("users", "Stripe customers", "Bring your Stripe customers into Claritia, so you can email them.", "Starter"),
-            ("flow", "Start workflows from Stripe", "A Stripe event can start an email workflow, like a thank-you after a payment.", "Starter"),
+            ("card", "Payments in forms", "Take a full payment or a deposit at the end of a form.", "Growth"),
+            ("grid", "Prices that add up", "Quotes and order totals work out from the answers, and Stripe charges that amount.", "Growth"),
+            ("user", "Your own Stripe account", "People pay you directly. Stripe's fees are yours, and Claritia never holds the money.", "Growth"),
+            ("users", "Stripe customers", "Bring your Stripe customers into Claritia, so you can email them.", "Growth"),
+            ("flow", "Start workflows from Stripe", "A Stripe event can start an email workflow, like a thank-you after a payment.", "Growth"),
         ],
         "steps": [
             ("Connect Stripe", "Go to Apps and sign in with Stripe."),
@@ -233,7 +233,7 @@ TOOLS = {
         <div class="ix-pay">Pay $400</div>
       </div>""",
         "faq": [
-            ("Which plan has Stripe payments?", "Starter and up, from $15/seat/month. Price calculations work on every plan, Free included."),
+            ("Which plan has Stripe payments?", "Growth and up, from $49/month. Price calculations work on every plan, free trial included."),
             ("Who holds the money?", "You do. People pay your own Stripe account directly, and Stripe's fees are yours."),
             ("Can I take a deposit?", "Yes. Charge the full amount or a part of it, like 20% now."),
         ],
@@ -309,7 +309,7 @@ def page(path, title, desc, main, extra_ld=""):
 def tool_page(k):
     t = TOOLS[k]
     plan = t["plan"]
-    plan_line = "On every plan, Free included" if plan == "Free" else f"On {plan} and up"
+    plan_line = "On every plan" if plan == "Free" else f"On {plan} and up"
     crumb = f"""<nav class="ix-crumb" aria-label="Breadcrumb"><a href="/integrations">Integrations</a>{CHEV}<a href="/integrations#{gid(t["group"])}">{esc(t["group"])}</a>{CHEV}<span aria-current="page">{esc(t["name"])}</span></nav>"""
     hero = f"""    <section class="pd-hero ix-hero" aria-labelledby="ix-h">
       <div class="ix-copy">
@@ -321,7 +321,7 @@ def tool_page(k):
           <a class="btn btn--primary btn--lg" href="{APP}/signup">Connect {esc(t["name"])} {I("arrow", "i s14 arr")}</a>
           <a class="btn btn--ghost btn--lg" href="/integrations">All integrations</a>
         </div>
-        <p class="ix-plan"><span class="tag tag--green">{esc(plan)}</span>{esc(plan_line)}. Free plan, no card needed.</p>
+        <p class="ix-plan"><span class="tag tag--green">{esc("Every plan" if plan == "Free" else plan)}</span>{esc(plan_line)}. 30-day free trial, no card needed.</p>
       </div>
     </section>"""
     workflows = f"""    <section class="pd-sec" aria-labelledby="wf-h">
@@ -369,7 +369,7 @@ var l=document.querySelector('[data-ix-kind="'+sec.id+'"]');if(l)l.hidden=!n;});
         <h1 id="ix-h">Connect Claritia to the tools you use</h1>
         <p class="sub">Send each lead to your CRM, follow up by email and tell your team where they already work. {len(ORDER)} tools, most of them one click.</p>
         <div class="pd-ctas">
-          <a class="btn btn--primary btn--lg" href="{APP}/signup">Start free {I("arrow", "i s14 arr")}</a>
+          <a class="btn btn--primary btn--lg" href="{APP}/signup">Start free trial {I("arrow", "i s14 arr")}</a>
           <a class="btn btn--ghost btn--lg" href="/pricing">See pricing</a>
         </div>
       </div>

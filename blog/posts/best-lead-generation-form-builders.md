@@ -10,7 +10,7 @@ A lead generation form has one job. It turns a visitor into a lead you can follo
 
 The best lead generation form builders keep the form short and move the lead to the next step while they still care. The lead lands in your CRM, or books a call right away, and you know which campaign brought them in.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a lead form that starts a follow-up email and sends each lead to your CRM, with 250 submissions a month free.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a lead form that starts a follow-up email and sends each lead to your CRM, free for 30 days.
 
 Below, we compare 8 lead generation form builders on what happens to each lead after the form, what each tool costs, and where it falls short.
 
@@ -49,7 +49,7 @@ Field types matter less than what happens after the form. Check these five thing
 
 | Tool | Best for | Free plan | Paid from | What happens after submit |
 |---|---|---|---|---|
-| [Claritia](/) | Forms that start follow-up on their own | Yes, 250 submissions a month | $12 a seat a month, billed yearly | A follow-up email workflow starts and the lead goes to your CRM |
+| [Claritia](/) | Forms that start follow-up on their own | 30-day free trial, 250 submissions | $39 a month, billed yearly | A follow-up email workflow starts and the lead goes to your CRM |
 | [HubSpot forms](https://www.hubspot.com/products/marketing/forms) | Teams living in HubSpot | Yes, free forms | See their pricing page | The lead becomes a HubSpot contact |
 | [Typeform](https://www.typeform.com/) | Brand-led lead forms | Yes, with a low response cap | $28 a month, billed yearly | AI can sort leads and send follow-ups |
 | [Fillout](https://www.fillout.com/) | High volume on a small budget | Yes, 1,000 responses a month | $15 a month, billed yearly | Sends to HubSpot and other tools on every plan |
@@ -68,22 +68,22 @@ Each submission can start an email workflow. It can send an email right away, wa
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and set up a lead form with follow-up emails on the free plan.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and set up a lead form with follow-up emails on every plan.
 
 ### Key features
 
-- **Follow-up emails:** Each submission can start an email workflow, with 1,000 workflow emails a month on the free plan.
+- **Follow-up emails:** Each submission can start an email workflow, with 1,000 emails in the free trial and 10,000 a month on Growth.
 - **Tracking:** Hidden fields catch UTM tags, and you can add Google Analytics, Google Tag Manager, Meta Pixel and Google Ads tags.
 - **Spam control:** Cloudflare spam protection, a honeypot, a rate limit and disposable email blocking keep fake leads out.
-- **CRM links:** On Starter, the form sends leads to HubSpot, Pipedrive, Attio and many more. See the [HubSpot integration](/integrations/hubspot).
-- **Alerts:** On Starter, a Slack, Teams or Discord message tells your team about each new lead.
+- **CRM links:** On Growth, the form sends leads to HubSpot, Pipedrive, Attio and many more. See the [HubSpot integration](/integrations/hubspot).
+- **Alerts:** On Growth, a Slack, Teams or Discord message tells your team about each new lead.
 - **Lead owners:** On Pro, each lead can go to the right person based on their answers, with a log of why.
 
 ### Pros
 
 - **Follow-up from the form:** The lead fills in the form and the first follow-up email can go out right away.
-- **Spam control for free:** Every spam check is on the free plan.
-- **Seat pricing:** Every teammate in your workspace is a seat.
+- **Spam control for free:** Every spam check is on every plan.
+- **Free teammates:** Every plan has unlimited teammates.
 
 ### Cons
 
@@ -93,12 +93,15 @@ Each submission can start an email workflow. It can send an email right away, wa
 
 ### Price and plans
 
-You can start on the free plan with no card. Paid plans are priced per seat, and every teammate in your workspace is a seat.
+You can try Claritia free for 30 days with no card. Plans are priced by how many emails you send, and every plan has forms, social posts and unlimited teammates.
 
-- **Free:** $0 for 1 seat and 250 submissions a month.
-- **Starter:** $15 a seat a month ($12 billed yearly). Adds HubSpot and other CRMs, Stripe payments, e-signatures and redirect on completion.
-- **Pro:** $39 a seat a month ($31 billed yearly). Adds follow-up emails from your own domain and sends each lead to the right person by its answers.
-- **Business:** $79 a seat a month ($63 billed yearly). Adds Salesforce, partial answers and drop-off by question.
+- **Free trial:** $0 for 30 days, with 1,000 emails, 250 form submissions and 100 AI credits.
+- **Growth:** $49 a month ($39 billed yearly). 10,000 emails, 2,000 submissions and 1,000 AI credits a month, plus HubSpot and other CRMs, e-signatures and Stripe payments.
+- **Pro:** $149 a month ($119 billed yearly). 50,000 emails, 10,000 submissions and 5,000 AI credits a month, plus a custom tracking domain, inbox health and follow-up emails from your own domain.
+- **Scale:** $399 a month ($319 billed yearly). 200,000 emails, 15,000 AI credits and unlimited submissions a month, plus Salesforce, partial answers and your own domain for forms.
+- **Enterprise:** Custom volume and a named account manager.
+
+Need more emails? Extra packs start at $10 a month for 10,000 more, on any paid plan.
 
 ## 2. HubSpot forms
 
@@ -353,15 +356,15 @@ Ask only for what you need to take the next step. An email and one or two qualif
 
 ### How do I stop spam leads?
 
-Use a form builder with spam protection built in. Claritia includes Cloudflare spam protection, a honeypot, a rate limit and disposable email blocking on the free plan.
+Use a form builder with spam protection built in. Claritia includes Cloudflare spam protection, a honeypot, a rate limit and disposable email blocking on every plan.
 
 ### Can a lead form book a meeting?
 
-Some can. Paperform has an appointment field and Fillout has scheduling forms. Claritia has no built-in booking. On Starter and up, its form can send people to your scheduling tool's booking page when they finish, and on Pro each lead can go to the right person based on their answers.
+Some can. Paperform has an appointment field and Fillout has scheduling forms. Claritia has no built-in booking. On Growth and up, its form can send people to your scheduling tool's booking page when they finish, and on Pro each lead can go to the right person based on their answers.
 
 ### Which lead form builders connect to HubSpot?
 
-Claritia connects to HubSpot on Starter. Fillout, Jotform, Paperform and Typeform also offer HubSpot connections. HubSpot's own forms add leads straight to its CRM.
+Claritia connects to HubSpot on Growth. Fillout, Jotform, Paperform and Typeform also offer HubSpot connections. HubSpot's own forms add leads straight to its CRM.
 
 ## Get started
 

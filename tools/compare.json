@@ -9,7 +9,7 @@
     "short": "Email plus campaigns, social and forms",
     "icon": "mail",
     "title": "Claritia vs Mailchimp: how they differ | Claritia",
-    "desc": "Mailchimp is an email marketing tool priced by contacts. Claritia plans whole campaigns with email, social posts and forms, priced per seat.",
+    "desc": "Mailchimp is an email marketing tool priced by contacts. Claritia plans whole campaigns with email, social posts and forms, priced by the emails you send.",
     "h1": "Claritia vs Mailchimp:",
     "tone": "how they differ",
     "lead": "Mailchimp is an email marketing tool. Claritia plans whole campaigns: email workflows, social posts, forms and landing pages, with Tia doing the first draft.",
@@ -51,7 +51,7 @@
      ],
      [
       "How it is priced",
-      "Per seat. Every teammate is a seat, and Free is $0 for one person",
+      "By emails sent each month, from $49. Teammates are free, and there is a 30-day free trial",
       "By the number of contacts, on paid plans"
      ],
      [
@@ -92,8 +92,8 @@
      ],
      [
       "users",
-      "Priced per seat",
-      "You pay for the people on your team, so a bigger list does not change your plan price."
+      "Priced by emails sent",
+      "Each plan has a set number of emails a month, and packs add more from $10. Teammates are free on every plan."
      ]
     ],
     "works": [
@@ -129,7 +129,7 @@
      ],
      [
       "Do I pay more for a bigger list?",
-      "No. Claritia is priced per seat. Each plan has a set number of workflow emails a month."
+      "Claritia prices plans by the emails you send each month. Growth has 10,000, Pro 50,000 and Scale 200,000, and extra packs start at $10 a month."
      ],
      [
       "Can I keep my old campaigns?",
@@ -191,7 +191,7 @@
      ],
      [
       "How it is priced",
-      "Per seat. Starter is $15, Pro is $39 and Business is $79 a month",
+      "By emails sent. Growth is $49, Pro is $149 and Scale is $399 a month, with unlimited teammates",
       "By seats, and on Marketing Hub also by marketing contacts"
      ],
      [
@@ -206,7 +206,7 @@
      ],
      [
       "Getting started",
-      "Sign up free, add your website, and Tia learns your brand voice",
+      "Start a free trial, add your website, and Tia learns your brand voice",
       "Check HubSpot's site for setup and onboarding"
      ]
     ],
@@ -227,8 +227,8 @@
      ],
      [
       "users",
-      "Priced per seat",
-      "Plans are priced per teammate, with a set number of workflow emails each month."
+      "Teammates are free",
+      "Plans are priced by emails sent each month, and every plan has unlimited teammates."
      ]
     ],
     "works": [
@@ -260,11 +260,11 @@
     "faq": [
      [
       "Can I keep HubSpot as my CRM?",
-      "Yes. Connect it on Starter or above. People come in and new leads go out, both ways."
+      "Yes. Connect it on Growth or above. People come in and new leads go out, both ways."
      ],
      [
       "Which plan includes HubSpot?",
-      "Starter and above. Salesforce is on Business."
+      "Growth and above. Salesforce is on Scale."
      ],
      [
       "Can I send HubSpot contacts emails from Claritia?",
@@ -336,7 +336,7 @@
      ],
      [
       "How it is priced",
-      "Per seat. Every teammate is a seat",
+      "By emails sent each month, from $49. Social accounts and teammates come with each plan",
       "By the number of social channels"
      ],
      [
@@ -417,7 +417,7 @@
      ],
      [
       "Do I pay per social account?",
-      "No. Claritia is priced per seat."
+      "Each plan includes a set number of social accounts: 3 on the free trial, 5 on Growth, 15 on Pro and 50 on Scale."
      ]
     ],
     "note": "About Buffer: taken from Buffer's public website in December 2026. Plans and features change, so check Buffer's site for current details. Buffer is a trademark of its owner."
@@ -476,7 +476,7 @@
      ],
      [
       "How it is priced",
-      "Per seat. Free has unlimited forms and 250 submissions a month",
+      "By emails sent each month, from $49. Forms are in every plan, and the 30-day free trial has 250 submissions",
       "By the number of responses each month"
      ],
      [
@@ -549,15 +549,15 @@
      ],
      [
       "How many forms can I make?",
-      "Unlimited on every plan, including Free."
+      "Unlimited on every plan, including the free trial."
      ],
      [
       "How many submissions do I get?",
-      "250 a month on Free, 2,000 on Starter, 5,000 on Pro and no limit on Business."
+      "250 in the 30-day free trial, then 2,000 a month on Growth, 10,000 on Pro and no limit on Scale."
      ],
      [
       "Can I see where people stop?",
-      "Yes, on Business. Partial answers and drop-off by question show where people leave."
+      "Yes, on Scale. Partial answers and drop-off by question show where people leave."
      ]
     ],
     "note": "About Typeform: taken from Typeform's public website in December 2026. Plans and features change, so check Typeform's site for current details. Typeform is a trademark of its owner."

@@ -10,7 +10,7 @@ Leads come in from your forms, chats and campaigns, and your reps can't call the
 
 Lead scoring software ranks those leads for you. It adds points for good fit and real interest, takes points away for bad signs, and puts the best leads at the top. The catch is that many tools keep scoring on a higher plan, so the price you see first is rarely the price you pay for scoring.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build forms that ask your qualifying questions and send each answer to the CRM where you score, with 250 submissions a month free.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build forms that ask your qualifying questions and send each answer to the CRM where you score, free for 30 days.
 
 Below, we compare 7 lead scoring tools for small B2B teams: the kind of score each one builds, the plan that includes it and what it costs.
 
@@ -54,7 +54,7 @@ Prices checked November 2026.
 
 | Tool | Best for | Type of score | Plan with scoring | Paid from |
 |---|---|---|---|---|
-| [Claritia](/) | Collecting the answers scoring needs and sending them to your CRM | None built in; form calculations can add up points from answers | No scoring; form calculations on every plan | $12 a seat a month, billed yearly |
+| [Claritia](/) | Collecting the answers scoring needs and sending them to your CRM | None built in; form calculations can add up points from answers | No scoring; form calculations on every plan | $39 a month, billed yearly |
 | [HubSpot](https://www.hubspot.com/) | Teams already running on HubSpot | Fit, engagement and combined, with AI on Enterprise | Marketing Hub or Sales Hub Professional | Sales Hub Professional from $90 a seat a month |
 | [Salesforce Sales Cloud](https://www.salesforce.com/sales/) | Larger teams with lots of lead history | Predictive | Advanced and Max, or a paid extra on Core | $395 a user a month for Advanced, billed yearly |
 | [Zoho CRM](https://www.zoho.com/crm/) | Low-cost rule scoring | Rules, with Zia AI scores from Professional | Standard | $14 a user a month, billed yearly |
@@ -78,13 +78,13 @@ Claritia doesn't score leads. It earns its place on this list as the tool that c
 - **Qualifying questions:** Ask for company size, role and budget with set choices, and skip pages with conditional logic.
 - **Hidden fields:** Catch UTM tags, the page and the referrer with each answer.
 - **The right person:** On Pro and above, a lead can go to the right person by its answers, with a log of why.
-- **CRM sync:** Send leads to HubSpot (two-way) on Starter, or to Pipedrive, Zoho CRM, Close and others. Salesforce (two-way) is on Business.
+- **CRM sync:** Send leads to HubSpot (two-way) on Growth, or to Pipedrive, Zoho CRM, Close and others. Salesforce (two-way) is on Scale.
 
 ### Pros
 
 - **Better data for your score:** Set choices and hidden fields give your CRM clean fields to score on.
 - **Logic for free:** Conditional logic and calculations are on every plan.
-- **Seat pricing:** Every teammate in your workspace is a seat.
+- **Free teammates:** Every plan has unlimited teammates.
 
 ### Cons
 
@@ -95,12 +95,15 @@ Claritia doesn't score leads. It earns its place on this list as the tool that c
 
 ### Price and plans
 
-You can start on the free plan with no card. Paid plans are priced per seat, and every teammate in your workspace is a seat.
+You can try Claritia free for 30 days with no card. Plans are priced by how many emails you send, and every plan has forms, social posts and unlimited teammates.
 
-- **Free:** $0 for 1 seat and 250 submissions a month.
-- **Starter:** $15 a seat a month ($12 billed yearly). Adds HubSpot and the other CRM connections.
-- **Pro:** $39 a seat a month ($31 billed yearly). Adds sending each lead to the right person by its answers, and follow-up emails from your own domain.
-- **Business:** $79 a seat a month ($63 billed yearly). Adds Salesforce, partial answers and drop-off by question.
+- **Free trial:** $0 for 30 days, with 1,000 emails, 250 form submissions and 100 AI credits.
+- **Growth:** $49 a month ($39 billed yearly). 10,000 emails, 2,000 submissions and 1,000 AI credits a month, plus HubSpot and other CRMs, e-signatures and Stripe payments.
+- **Pro:** $149 a month ($119 billed yearly). 50,000 emails, 10,000 submissions and 5,000 AI credits a month, plus a custom tracking domain, inbox health and follow-up emails from your own domain.
+- **Scale:** $399 a month ($319 billed yearly). 200,000 emails, 15,000 AI credits and unlimited submissions a month, plus Salesforce, partial answers and your own domain for forms.
+- **Enterprise:** Custom volume and a named account manager.
+
+Need more emails? Extra packs start at $10 a month for 10,000 more, on any paid plan.
 
 ## 2. HubSpot
 
@@ -319,7 +322,7 @@ It depends on where your leads live. Claritia fits teams whose leads start on we
 
 ### Is there free lead scoring software?
 
-Few tools include lead scoring for free. HubSpot, Zoho CRM, Salesforce, Freshsales and ActiveCampaign all keep it off their free or entry plans. Claritia has no lead scoring, but its form calculations that add up points from answers are on the free plan.
+Few tools include lead scoring for free. HubSpot, Zoho CRM, Salesforce, Freshsales and ActiveCampaign all keep it off their free or entry plans. Claritia has no lead scoring, but its form calculations that add up points from answers are on every plan.
 
 ### What is the difference between rule-based and predictive lead scoring?
 
