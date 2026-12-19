@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Claritia · Social hero</title>
+<style>
+/* Claritia animation base: tokens from tryclaritia.com + app shell */
+:root{
+  --bg:#fafaf5; --surface:#fff; --surface-2:#f5f5f5; --surface-3:#fafafa;
+  --line:#ebebeb; --line-light:#f2f2f2; --line-strong:#d4d4d4;
+  --ink:#0f0f0f; --text:#171717; --body:#6c6c6d; --meta:#737373; --faint:#a3a3a3;
+  --green:#0c8c5e; --green-strong:#0a7a52; --green-ink:#086444;
+  --green-50:#f2faf6; --green-100:#e3f4ec; --green-200:#c9eadb; --green-300:#94d4b7;
+  --tag-orange:#ffe9cc; --tag-orange-ink:#9a3412; --tag-blue:#e2effd; --tag-blue-ink:#1e4f9a;
+  --tag-purple:#e9e3fd; --tag-purple-ink:#5429d6;
+  --btn:#333;
+  --sh-rest:0 12px 12px -6px rgba(0,0,0,.02),0 6px 6px -3px rgba(0,0,0,.02),0 3px 3px -1.5px rgba(0,0,0,.02),0 1px 1px -.5px rgba(0,0,0,.04),0 0 0 1px rgba(0,0,0,.06);
+  --sh-chip:0 1px 2px rgba(0,0,0,.08),0 0 0 1px rgba(0,0,0,.06);
+  --sh-float:0 16px 24px -8px rgba(33,49,86,.05),0 8px 16px -4px rgba(32,49,86,.04),0 4px 8px -2px rgba(32,49,86,.04),0 2px 3px rgba(32,49,86,.04),0 0 0 1px rgba(55,55,82,.06);
+  --sh-lift:0 30px 60px -18px rgba(8,60,40,.22),0 12px 24px -10px rgba(8,60,40,.12),0 0 0 1px rgba(0,0,0,.06);
+  --sh-primary:0 0 0 1px rgba(0,0,0,.8),0 1px 3px rgba(0,0,0,.4),1px 4px 8px rgba(0,0,0,.12);
+  --font:"Inter","Helvetica Neue",Helvetica,Arial,sans-serif;
+  /* Demo brand: Northwind Coffee */
+  --nw-espresso:#3a2216; --nw-cream:#f6eddf; --nw-paper:#fffaf2; --nw-orange:#d9702b; --nw-sand:#e8d6bb;
+  --serif:"Georgia","Times New Roman",serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--bg);overflow:hidden}
+body{display:grid;place-items:center}
+.stage{width:1280px;height:800px;position:absolute;left:50%;top:50%;flex:none;font-family:var(--font);color:var(--text);
+  -webkit-font-smoothing:antialiased;font-size:13px;line-height:1.4;transform-origin:center;letter-spacing:-.005em}
+.ic{display:inline-grid;place-items:center;width:16px;height:16px;flex:none}
+.ic svg{width:100%;height:100%;display:block}
+
+/* Grid panel backdrop (matches the site's product panel) */
+.panel{position:absolute;inset:0;border-radius:28px;overflow:hidden;
+  background:
+    radial-gradient(120% 90% at 50% 0%,rgba(255,255,255,.0) 40%,rgba(255,255,255,.55) 100%),
+    linear-gradient(rgba(12,140,94,.075) 1px,transparent 1px) 0 0/24px 24px,
+    linear-gradient(90deg,rgba(12,140,94,.075) 1px,transparent 1px) 0 0/24px 24px,
+    #e8f5ee;
+  box-shadow:inset 0 0 0 1px rgba(12,140,94,.12)}
+
+/* App window */
+.win{position:absolute;left:36px;top:36px;right:36px;bottom:36px;background:#fff;border-radius:18px;
+  box-shadow:var(--sh-lift);display:flex;overflow:hidden}
+.rail{width:56px;flex:none;border-right:1px solid var(--line-light);display:flex;flex-direction:column;align-items:center;padding:14px 0;gap:6px;background:#fcfcfa}
+.rail .logo{width:26px;height:26px;margin-bottom:10px}
+.rail .logo svg{width:100%;height:100%}
+.rail .ri{width:32px;height:32px;border-radius:9px;display:grid;place-items:center;color:#8a8a8a}
+.rail .ri .ic{width:16px;height:16px}
+.rail .ri.on{background:#fff;color:var(--ink);box-shadow:var(--sh-chip)}
+.rail .me{margin-top:auto;width:26px;height:26px;border-radius:50%;background:#171717;color:#fff;font-size:9px;font-weight:600;display:grid;place-items:center}
+
+.main{flex:1;display:flex;flex-direction:column;min-width:0;position:relative}
+.top{height:52px;flex:none;border-bottom:1px solid var(--line-light);display:flex;align-items:center;padding:0 18px;gap:10px}
+.crumb{display:flex;align-items:center;gap:6px;color:var(--meta);font-size:13px}
+.crumb b{color:var(--text);font-weight:500}
+.crumb .ic{width:12px;height:12px;color:var(--faint)}
+.top .sp{flex:1}
+.search{display:flex;align-items:center;gap:6px;height:30px;padding:0 10px;border-radius:8px;box-shadow:var(--sh-chip);color:var(--meta);font-size:12px}
+.search .ic{width:13px;height:13px}
+.search kbd{font:500 10px var(--font);color:var(--faint);margin-left:14px}
+.btn{height:30px;padding:0 12px;border-radius:8px;background:var(--btn);color:#fff;display:inline-flex;align-items:center;gap:6px;font-weight:500;font-size:12.5px;box-shadow:var(--sh-primary)}
+.btn .ic{width:13px;height:13px}
+.btn.ghost{background:#fff;color:var(--text);box-shadow:var(--sh-chip)}
+.btn.green{background:var(--green);box-shadow:0 0 0 1px var(--green-ink),0 1px 3px rgba(8,100,68,.4)}
+
+/* Chat column */
+.chat{width:340px;flex:none;border-left:1px solid var(--line-light);display:flex;flex-direction:column;background:#fff}
+.chat.left{border-left:0;border-right:1px solid var(--line-light)}
+.chat .tabs{height:52px;flex:none;display:flex;align-items:flex-end;gap:16px;padding:0 18px;border-bottom:1px solid var(--line-light)}
+.chat .tabs span{padding-bottom:14px;color:var(--meta);font-weight:500;font-size:13px}
+.chat .tabs span.on{color:var(--text);box-shadow:inset 0 -2px 0 var(--text)}
+.msgs{flex:1;padding:18px;display:flex;flex-direction:column;gap:14px;overflow:hidden}
+.bubble{align-self:flex-end;max-width:86%;background:#f3f3f1;border-radius:14px;padding:10px 13px;font-size:13px;line-height:1.45;color:var(--text)}
+.ai{display:flex;gap:9px;align-items:flex-start;font-size:13px;line-height:1.5;color:#2b2b2b}
+.ai .av{width:20px;height:20px;flex:none;margin-top:1px}
+.ai .av svg{width:100%;height:100%}
+.created{display:flex;align-items:center;gap:6px;color:var(--meta);font-size:12.5px}
+.created b{color:var(--text);font-weight:500;display:inline-flex;align-items:center;gap:5px}
+.created .ic{width:13px;height:13px;color:var(--green)}
+.dots{display:inline-flex;gap:4px;padding:6px 0}
+.dots i{width:6px;height:6px;border-radius:50%;background:#c9c9c4}
+.input{margin:12px;border-radius:14px;box-shadow:0 0 0 1px rgba(0,0,0,.09),0 2px 6px rgba(0,0,0,.04);padding:12px 12px 10px;min-height:92px;display:flex;flex-direction:column;justify-content:space-between}
+.input .txt{font-size:13px;line-height:1.45;color:var(--text);min-height:19px}
+.input .ph{color:var(--faint)}
+.input .row{display:flex;align-items:center;gap:8px;color:var(--meta)}
+.input .row .ic{width:15px;height:15px}
+.input .row .sp{flex:1}
+.input .send{width:26px;height:26px;border-radius:50%;background:#171717;color:#fff;display:grid;place-items:center}
+.input .send .ic{width:13px;height:13px}
+.input .model{font-size:11.5px;color:var(--meta);display:inline-flex;align-items:center;gap:5px;padding:3px 8px;border-radius:999px;box-shadow:var(--sh-chip)}
+.caret::after{content:"";display:inline-block;width:1.5px;height:1.05em;background:var(--green);margin-left:1px;vertical-align:-2px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+
+/* Generic bits */
+.h{opacity:0}
+.chip{display:inline-flex;align-items:center;gap:5px;height:22px;padding:0 8px;border-radius:6px;font-size:11.5px;font-weight:500;background:var(--surface-2);color:var(--text)}
+.chip.green{background:var(--green-100);color:var(--green-ink)}
+.chip.orange{background:var(--tag-orange);color:var(--tag-orange-ink)}
+.chip.blue{background:var(--tag-blue);color:var(--tag-blue-ink)}
+.chip.purple{background:var(--tag-purple);color:var(--tag-purple-ink)}
+.chip .ic{width:12px;height:12px}
+.livedot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 0 3px rgba(12,140,94,.18)}
+.spin{width:12px;height:12px;border-radius:50%;border:1.6px solid var(--green-200);border-top-color:var(--green);animation:sp .8s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+.shimmer{background:linear-gradient(90deg,#f1f1ee 0%,#f8f8f6 50%,#f1f1ee 100%) 0 0/200% 100%;animation:sh 1.4s linear infinite;border-radius:4px}
+@keyframes sh{to{background-position:-200% 0}}
+.float{position:absolute;background:#fff;border-radius:14px;box-shadow:var(--sh-lift)}
+.cursor{position:absolute;width:22px;height:22px;z-index:50;pointer-events:none;left:0;top:0}
+.cursor svg{width:100%;height:100%;filter:drop-shadow(0 2px 3px rgba(0,0,0,.25))}
+.ripple{position:absolute;width:34px;height:34px;margin:-17px 0 0 -17px;border-radius:50%;border:2px solid var(--green);opacity:0;pointer-events:none;z-index:49}
+
+/* Northwind Coffee brand mark */
+.nw-logo{display:inline-flex;align-items:center;gap:6px;font-family:var(--serif);font-weight:700;letter-spacing:.01em}
+.nw-logo i{width:14px;height:14px;border-radius:50%;background:var(--nw-orange);position:relative;flex:none}
+.nw-logo i::after{content:"";position:absolute;left:6px;top:2px;width:2px;height:10px;border-radius:2px;background:var(--nw-espresso);transform:rotate(18deg)}
+
+</style>
+<style>
+  .nets{display:flex;gap:6px;margin-left:10px}
+  .nets .ic{width:18px;height:18px}
+  .seg{display:flex;padding:2px;border-radius:8px;background:var(--surface-2);font-size:12px;font-weight:500}
+  .seg span{padding:4px 10px;border-radius:6px;color:var(--meta)}
+  .seg span.on{background:#fff;color:var(--text);box-shadow:var(--sh-chip)}
+  .count{position:relative}
+  .count .chip{height:26px;background:#fff;box-shadow:var(--sh-chip);font-size:12px}
+  .count b{font-weight:600;font-variant-numeric:tabular-nums;min-width:8px;display:inline-block;text-align:right}
+
+  .cal{flex:1;position:relative;display:grid;grid-template-columns:54px repeat(5,1fr);grid-template-rows:40px repeat(4,1fr);padding:0 12px 12px 0}
+  .dh{display:flex;align-items:center;justify-content:center;gap:6px;font-size:12.5px;color:var(--meta);border-bottom:1px solid var(--line-light)}
+  .dh b{color:var(--text);font-weight:500}
+  .dh.today b{background:var(--green);color:#fff;border-radius:6px;padding:1px 6px}
+  .tm{font-size:11px;color:var(--faint);text-align:right;padding:8px 10px 0 0}
+  .cell{border-left:1px solid var(--line-light);border-bottom:1px solid var(--line-light);position:relative;padding:6px}
+  .cell .best{position:absolute;inset:3px;border-radius:10px;background:var(--green-50);box-shadow:inset 0 0 0 1px var(--green-200);opacity:0}
+  .cell .best span{position:absolute;right:7px;bottom:6px;font-size:10px;font-weight:500;color:var(--green-ink);display:flex;align-items:center;gap:4px}
+  .cell .best span .ic{width:11px;height:11px}
+
+  .post{position:absolute;left:6px;right:6px;top:6px;border-radius:9px;background:#fff;box-shadow:var(--sh-rest);padding:8px 9px;opacity:0;z-index:2}
+  .post .ph{display:flex;align-items:center;gap:6px;font-size:10.5px;color:var(--meta);margin-bottom:5px}
+  .post .ph .ic{width:14px;height:14px}
+  .post .ph .sp{flex:1}
+  .post .ph .sd{width:6px;height:6px;border-radius:50%;background:var(--green)}
+  .post .pt{display:flex;gap:7px;font-size:11.5px;line-height:1.35;color:var(--text);font-weight:500}
+  .post .pt .th{width:30px;height:30px;border-radius:6px;flex:none;background:linear-gradient(135deg,#c98b6b,#3b2f2a)}
+
+  .idea{position:absolute;left:50%;top:150px;width:380px;margin-left:-190px;padding:16px 18px;z-index:5;opacity:0}
+  .idea .chip{margin-bottom:10px}
+  .idea p{margin:0;font-size:16px;line-height:1.45;font-weight:500;letter-spacing:-.01em}
+
+  .pv{position:absolute;top:110px;width:180px;z-index:6;opacity:0;border-radius:12px;background:#fff;box-shadow:var(--sh-lift);padding:11px;transform-origin:0 0}
+  .pv .hd{display:flex;align-items:center;gap:7px;margin-bottom:8px}
+  .pv .hd .ic{width:18px;height:18px}
+  .pv .hd b{font-size:11.5px;font-weight:600;display:block;line-height:1.1}
+  .pv .hd small{font-size:10px;color:var(--meta)}
+  .pv p{margin:0;font-size:11.5px;line-height:1.45;color:#2a2a2a}
+  .pv .img{border-radius:8px;margin-bottom:8px;background:
+     radial-gradient(circle at 70% 35%,rgba(255,255,255,.35) 0 14%,transparent 15%),
+     radial-gradient(circle at 50% 120%,#3b2f2a 0 45%,transparent 46%),
+     linear-gradient(135deg,#f0b27c,#c98b6b 55%,#a34d17)}
+  .pv .img.sq{aspect-ratio:1}
+  .pv .img.wide{aspect-ratio:1.8}
+  .pv .tagline{margin-top:8px;display:flex;gap:10px;color:var(--faint);font-size:10px}
+
+  .inbox{position:absolute;right:24px;bottom:24px;width:330px;z-index:8;opacity:0;padding:6px 0 4px}
+  .inbox .ih{display:flex;align-items:center;gap:8px;padding:8px 14px 10px;font-weight:600;border-bottom:1px solid var(--line-light)}
+  .inbox .ih .ic{width:15px;height:15px;color:var(--meta)}
+  .inbox .ih .chip{margin-left:auto}
+  .cm{display:flex;gap:10px;padding:10px 14px;border-bottom:1px solid var(--line-light);opacity:0}
+  .cm:last-child{border-bottom:0}
+  .cm .a{width:28px;height:28px;border-radius:50%;flex:none;position:relative}
+  .cm .a .ic{position:absolute;right:-3px;bottom:-3px;width:13px;height:13px;border-radius:4px;box-shadow:0 0 0 2px #fff}
+  .cm .b{flex:1;min-width:0}
+  .cm .n{font-size:11.5px;font-weight:600;display:flex;justify-content:space-between}
+  .cm .n small{font-weight:400;color:var(--faint)}
+  .cm .q{font-size:12px;color:#333;margin-top:1px}
+  .cm .rp{margin-top:7px;padding:7px 9px;border-radius:8px;background:var(--green-50);font-size:11.5px;color:var(--green-ink);display:none}
+  .cm .rp .ic{width:11px;height:11px}
+  .cm .done{margin-top:5px;font-size:10.5px;color:var(--green-ink);font-weight:500;display:flex;align-items:center;gap:4px;opacity:0}
+  .cm .done .ic{width:11px;height:11px}
+  .pv .img,.post .pt .th{background:url(img/u1608571423902-eed4a5ad8108.jpg) center/cover}
+</style>
+<style>:root{--nw-espresso:#3b2f2a;--nw-cream:#f6ece6;--nw-paper:#fffaf7;--nw-orange:#c98b6b;--nw-sand:#eadbd2}</style>
+</head>
+<body data-poster="12800">
+<div class="stage">
+  <div class="panel"></div>
+  <div class="win">
+    <div class="rail">
+      <div class="logo" data-i="mark"></div>
+      <div class="ri"><i data-i="home"></i></div>
+      <div class="ri"><i data-i="flag"></i></div>
+      <div class="ri"><i data-i="mail"></i></div>
+      <div class="ri on"><i data-i="share"></i></div>
+      <div class="ri"><i data-i="form"></i></div>
+      <div class="ri"><i data-i="users"></i></div>
+      <div class="ri"><i data-i="chart"></i></div>
+      <div class="me">JL</div>
+    </div>
+    <div class="main" id="main">
+      <div class="top">
+        <div class="crumb">Social <i data-i="chev"></i> <b>Dec 7 – 11</b></div>
+        <div class="nets"><i data-i="linkedin"></i><i data-i="instagram"></i><i data-i="x"></i><i data-i="facebook"></i></div>
+        <div class="sp"></div>
+        <div class="count"><span class="chip"><i data-i="cal"></i><b id="cnt">0</b><span>posts scheduled</span></span></div>
+        <div class="seg"><span class="on">Week</span><span>Month</span></div>
+      </div>
+      <div class="cal" id="cal"></div>
+
+      <div class="float idea" id="idea"><span class="chip green"><i data-i="spark"></i>One idea</span><p>Lumen’s new Daily Serum launches Monday. Vitamin C, made in small batches, for every skin type.</p></div>
+      <div id="pvs"></div>
+      <div class="float inbox" id="inbox">
+        <div class="ih"><i data-i="inbox"></i>Inbox<span class="chip green" id="newc">3 new</span></div>
+        <div class="cm" id="cm1"><span class="a" style="background:linear-gradient(135deg,#f7b267,#c62f8e)"><i data-i="instagram"></i></span><div class="b"><div class="n">ana.glows <small>2m</small></div><div class="q">Is it safe for sensitive skin?</div>
+          <div class="rp" id="rp1"><span id="rpt"></span></div><div class="done" id="dn1"><i data-i="check"></i>Replied</div></div></div>
+        <div class="cm" id="cm2"><span class="a" style="background:linear-gradient(135deg,#7fb3e8,#0a66c2)"><i data-i="linkedin"></i></span><div class="b"><div class="n">Dana Ortiz <small>5m</small></div><div class="q">Ordered two for my sisters.</div></div></div>
+        <div class="cm" id="cm3"><span class="a" style="background:linear-gradient(135deg,#bbb,#333)"><i data-i="x"></i></span><div class="b"><div class="n">@skinbykofi <small>9m</small></div><div class="q">Does it ship to Canada?</div></div></div>
+      </div>
+    </div>
+    <div class="chat">
+      <div class="tabs"><span class="on">Chat</span><span>History</span></div>
+      <div class="msgs">
+        <div class="bubble h" id="b1">Plan next week's posts for our client Lumen’s spring serum launch.</div>
+        <div class="ai h" id="a1"><span class="av" data-i="mark"></span><span>Turning one idea into a post for LinkedIn, Instagram, X and Facebook.</span></div>
+        <div class="ai h" id="a2"><span class="av" data-i="mark"></span><span>10 posts are on your calendar, each at the time your followers are online.</span></div>
+        <div class="created h" id="c1"><i data-i="check"></i>Scheduled <b>10 posts</b> · 4 networks</div>
+      </div>
+      <div class="input">
+        <div class="txt"><span class="ph" id="ph">Plan a week of posts…</span><span id="typed"></span></div>
+        <div class="row"><i data-i="plus"></i><span class="model">Sonnet 5.5</span><span class="sp"></span><span class="send"><i data-i="up"></i></span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+/* Inline icons. Use <i data-i="mail"></i> in markup; icons.js swaps in the SVG. */
+(function () {
+  const s = (d, w = 1.6) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;
+  const I = {
+    mark: `<svg viewBox="0 0 48 48"><rect width="48" height="48" rx="13" fill="#0C8C5E"/><rect x="9" y="10" width="13" height="7" rx="3.5" fill="#fff" fill-opacity=".32"/><rect x="26" y="10" width="13" height="7" rx="3.5" fill="#fff" fill-opacity=".32"/><rect x="9" y="20.5" width="13" height="7" rx="3.5" fill="#fff" fill-opacity=".32"/><rect x="26" y="20.5" width="13" height="7" rx="3.5" fill="#fff"/><rect x="9" y="31" width="13" height="7" rx="3.5" fill="#fff" fill-opacity=".32"/><rect x="26" y="31" width="13" height="7" rx="3.5" fill="#fff" fill-opacity=".32"/></svg>`,
+    home: s('<path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-5v-6h-4v6H5a1 1 0 0 1-1-1z"/>'),
+    spark: s('<path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/>'),
+    flag: s('<path d="M5 21V4M5 4h11l-2 4 2 4H5"/>'),
+    users: s('<circle cx="9" cy="8" r="3.2"/><path d="M3 20c.6-3.3 3-5 6-5s5.4 1.7 6 5"/><path d="M16 4.5a3 3 0 0 1 0 6M18 15c1.6.6 2.7 2.2 3 5"/>'),
+    mail: s('<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/>'),
+    share: s('<circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="m8.2 10.8 7.6-3.6M8.2 13.2l7.6 3.6"/>'),
+    form: s('<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/>'),
+    chart: s('<path d="M4 20h16M7 16V11M12 16V6M17 16v-3"/>'),
+    gear: s('<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/>'),
+    search: s('<circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/>'),
+    plus: s('<path d="M12 5v14M5 12h14"/>', 2),
+    up: s('<path d="M12 19V5M6 11l6-6 6 6"/>', 2.2),
+    check: s('<path d="m5 12.5 4.5 4.5L19 7.5"/>', 2.4),
+    clock: s('<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>'),
+    cal: s('<rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/>'),
+    bolt: s('<path d="M13 3 5 13.5h6L10 21l8-10.5h-6z"/>'),
+    chev: s('<path d="m9 6 6 6-6 6"/>', 2),
+    globe: s('<circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.5 2.6 3.6 5.4 3.6 8.5s-1.1 5.9-3.6 8.5c-2.5-2.6-3.6-5.4-3.6-8.5s1.1-5.9 3.6-8.5"/>'),
+    inbox: s('<path d="M3.5 13.5 6 5h12l2.5 8.5V19a1 1 0 0 1-1 1h-15a1 1 0 0 1-1-1z"/><path d="M3.5 13.5h5l1 2.5h5l1-2.5h5"/>'),
+    cursor: `<svg viewBox="0 0 24 24"><path d="M5 3.2 19.2 12l-6.3 1.4-3.2 6.1z" fill="#111" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/></svg>`,
+    linkedin: `<svg viewBox="0 0 24 24"><rect width="24" height="24" rx="5" fill="#0A66C2"/><path fill="#fff" d="M7.1 9.6h2.3V17H7.1zM8.25 6a1.33 1.33 0 1 1 0 2.66 1.33 1.33 0 0 1 0-2.66M10.9 9.6h2.2v1h.03c.31-.58 1.06-1.2 2.18-1.2 2.33 0 2.76 1.53 2.76 3.53V17h-2.3v-3.6c0-.86-.02-1.97-1.2-1.97-1.2 0-1.38.94-1.38 1.9V17h-2.3z"/></svg>`,
+    instagram: `<svg viewBox="0 0 24 24"><defs><radialGradient id="igg" cx=".3" cy="1.05" r="1.2"><stop offset="0" stop-color="#FDCB52"/><stop offset=".35" stop-color="#F7543E"/><stop offset=".65" stop-color="#C62F8E"/><stop offset="1" stop-color="#5B4FE0"/></radialGradient></defs><rect width="24" height="24" rx="6" fill="url(#igg)"/><rect x="5.5" y="5.5" width="13" height="13" rx="4" fill="none" stroke="#fff" stroke-width="1.7"/><circle cx="12" cy="12" r="3.1" fill="none" stroke="#fff" stroke-width="1.7"/><circle cx="16.1" cy="7.9" r="1" fill="#fff"/></svg>`,
+    x: `<svg viewBox="0 0 24 24"><rect width="24" height="24" rx="5" fill="#111"/><path fill="#fff" d="M13.3 11.1 18.2 5.5h-1.2l-4.2 4.9-3.4-4.9H5.5l5.1 7.4-5.1 5.9h1.2l4.5-5.2 3.6 5.2h3.9zm-1.6 1.8-.5-.7-4.1-5.9h1.8l3.3 4.7.5.7 4.3 6.2h-1.8z"/></svg>`,
+    facebook: `<svg viewBox="0 0 24 24"><rect width="24" height="24" rx="12" fill="#1877F2"/><path fill="#fff" d="M13.4 24v-8.4h2.8l.4-3.3h-3.2v-2.1c0-.95.27-1.6 1.63-1.6h1.7V5.7c-.3-.04-1.3-.13-2.48-.13-2.46 0-4.14 1.5-4.14 4.25v2.45H7.3v3.3h2.8V24z"/></svg>`,
+    hubspot: `<svg viewBox="0 0 24 24"><rect width="24" height="24" rx="6" fill="#FF7A59"/><circle cx="14.6" cy="13.6" r="3.1" fill="none" stroke="#fff" stroke-width="1.8"/><path d="M14.6 10.5V7.4M6.8 7.6l5.4 4.2M12.2 15.6l-2.6 2.4" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/><circle cx="14.6" cy="6.4" r="1.3" fill="#fff"/><circle cx="6.3" cy="7.1" r="1.3" fill="#fff"/></svg>`,
+    slack: `<svg viewBox="0 0 24 24"><rect width="24" height="24" rx="6" fill="#fff"/><g stroke-linecap="round" stroke-width="2.6"><path stroke="#E01E5A" d="M6.5 13.8h4.4"/><path stroke="#36C5F0" d="M10.2 6.5v4.4"/><path stroke="#2EB67D" d="M17.5 10.2h-4.4"/><path stroke="#ECB22E" d="M13.8 17.5v-4.4"/></g><g><circle cx="6.5" cy="10.2" r="1.3" fill="#36C5F0"/><circle cx="13.8" cy="6.5" r="1.3" fill="#2EB67D"/><circle cx="17.5" cy="13.8" r="1.3" fill="#ECB22E"/><circle cx="10.2" cy="17.5" r="1.3" fill="#E01E5A"/></g></svg>`,
+    salesforce: `<svg viewBox="0 0 24 24"><rect width="24" height="24" rx="6" fill="#00A1E0"/><path fill="#fff" d="M10 7.4a3 3 0 0 1 2.2-.95c1.1 0 2.07.6 2.6 1.5a3.6 3.6 0 0 1 1.48-.32c2 0 3.6 1.63 3.6 3.64s-1.6 3.64-3.6 3.64c-.25 0-.49-.03-.72-.07a2.66 2.66 0 0 1-3.43 1.1 3.04 3.04 0 0 1-5.65-.14 2.8 2.8 0 0 1-.58.06A2.82 2.82 0 0 1 3.1 13a2.84 2.84 0 0 1 1.4-2.46 3.26 3.26 0 0 1 5.5-3.14"/></svg>`,
+    claude: `<svg viewBox="0 0 24 24"><g stroke="#D97757" stroke-width="2.4" stroke-linecap="round"><line x1="12" y1="12" x2="20.60" y2="14.66"/><line x1="12" y1="12" x2="17.80" y2="18.89"/><line x1="12" y1="12" x2="13.15" y2="20.93"/><line x1="12" y1="12" x2="8.14" y2="20.13"/><line x1="12" y1="12" x2="4.36" y2="16.76"/><line x1="12" y1="12" x2="3.00" y2="11.87"/><line x1="12" y1="12" x2="4.50" y2="7.03"/><line x1="12" y1="12" x2="8.38" y2="3.76"/><line x1="12" y1="12" x2="13.41" y2="3.11"/><line x1="12" y1="12" x2="17.99" y2="5.28"/><line x1="12" y1="12" x2="20.67" y2="9.59"/></g></svg>`,
+  };
+  window.ICONS = I;
+  document.querySelectorAll('[data-i]').forEach(el => { el.innerHTML = I[el.dataset.i] || ''; el.classList.add('ic'); });
+})();
+
+</script>
+<script>
+/* Claritia animation engine.
+   Every frame is a pure function of time t (ms), so loops are seamless,
+   any frame can be rendered on demand (posters, video export), and nothing drifts.
+   URL params: ?t=5200 freezes on that moment. ?speed=0.5 slows it down. */
+(function () {
+  const ease = {
+    linear: t => t,
+    out: t => 1 - Math.pow(1 - t, 3),
+    out4: t => 1 - Math.pow(1 - t, 4),
+    in: t => t * t * t,
+    inOut: t => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2),
+    back: t => { const c1 = 1.5, c3 = c1 + 1; return 1 + c3 * Math.pow(t - 1, 3) + c1 * Math.pow(t - 1, 2); },
+    spring: t => (t >= 1 ? 1 : 1 - Math.cos(t * Math.PI * 2.4) * Math.exp(-6 * t)),
+  };
+  const clamp = x => Math.max(0, Math.min(1, x));
+  const lerp = (a, b, p) => a + (b - a) * p;
+
+  const tracks = [];
+  const touched = new Map();
+
+  function mark(el, key) {
+    let s = touched.get(el);
+    if (!s) { s = new Set(); touched.set(el, s); el.__c0 = new Set(el.classList); el.__t0 = el.textContent; }
+    s.add(key);
+  }
+  const S = {
+    css(el, props) { for (const k in props) { mark(el, 's:' + k); el.style.setProperty(k, props[k]); } },
+    text(el, s) { mark(el, 't'); if (el.textContent !== s) el.textContent = s; },
+    cls(el, c, on = true) { mark(el, 'c:' + c); el.classList.toggle(c, on); },
+  };
+  function reset() {
+    for (const [el, set] of touched) {
+      for (const k of set) {
+        if (k.startsWith('s:')) el.style.removeProperty(k.slice(2));
+        else if (k === 't') { if (el.textContent !== el.__t0) el.textContent = el.__t0; }
+        else if (k.startsWith('c:')) { const c = k.slice(2); el.classList.toggle(c, el.__c0.has(c)); }
+      }
+    }
+  }
+
+  // at(start, dur, fn(p, raw), easing). Tracks run once t >= start, in start order.
+  function at(start, dur, fn, e = 'out') { sorted = false; tracks.push({ start, dur, fn, e: ease[e] || e }); }
+  let sorted = false;
+  function render(t) {
+    if (!sorted) { tracks.sort((a, b) => a.start - b.start); sorted = true; }
+    reset();
+    for (const k of tracks) {
+      if (t < k.start) continue;
+      const raw = k.dur <= 0 ? 1 : clamp((t - k.start) / k.dur);
+      k.fn(k.e(raw), raw, t);
+    }
+    // In export mode, CSS loops (spinners, carets, shimmer) follow the same clock.
+    if (window.__manual) for (const a of document.getAnimations()) { a.pause(); a.currentTime = t; }
+  }
+
+  const $ = (sel, root = document) => (typeof sel === 'string' ? root.querySelector(sel) : sel);
+  const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
+
+  // ---- Helpers that build tracks ----
+  function show(el, start, dur = 450, o = {}) {
+    el = $(el); const y = o.y ?? 10, x = o.x ?? 0, s = o.scale ?? 1, blur = o.blur ?? 0;
+    at(start, dur, p => S.css(el, {
+      opacity: p,
+      transform: `translate(${lerp(x, 0, p)}px, ${lerp(y, 0, p)}px) scale(${lerp(s, 1, p)})`,
+      filter: blur ? `blur(${lerp(blur, 0, p)}px)` : 'none',
+    }), o.ease || 'out');
+  }
+  function hide(el, start, dur = 400, o = {}) {
+    el = $(el); const y = o.y ?? 0, s = o.scale ?? 1;
+    at(start, dur, p => S.css(el, {
+      opacity: 1 - p,
+      transform: `translate(0, ${lerp(0, y, p)}px) scale(${lerp(1, s, p)})`,
+    }), o.ease || 'inOut');
+  }
+  function type(el, str, start, cps = 38, o = {}) {
+    el = $(el); const dur = (str.length / cps) * 1000;
+    at(start, dur, (p, raw) => {
+      const n = Math.round(raw * str.length);
+      S.text(el, (o.prefix || '') + str.slice(0, n));
+      if (o.caret !== false) S.cls(el, 'caret', raw < 1);
+    }, 'linear');
+    if (o.caret !== false && o.holdCaret) at(start + dur + o.holdCaret, 0, () => S.cls(el, 'caret', false));
+    return start + dur;
+  }
+  function count(el, to, start, dur, fmt = v => Math.round(v).toLocaleString('en-US'), from = 0) {
+    el = $(el); at(start, dur, p => S.text(el, fmt(lerp(from, to, p))), 'out4');
+  }
+  function set(el, start, props) { el = $(el); at(start, 0, () => S.css(el, props)); }
+  function cls(el, start, c, on = true) { el = $(el); at(start, 0, () => S.cls(el, c, on)); }
+  function text(el, start, s) { el = $(el); at(start, 0, () => S.text(el, s)); }
+
+  // ---- Stage fit + loop ----
+  function fit() {
+    const st = $('.stage'); if (!st) return;
+    const W = st.offsetWidth, H = st.offsetHeight;
+    const k = Math.min(window.innerWidth / W, window.innerHeight / H);
+    st.style.transform = `translate(-50%, -50%) scale(${k})`;
+  }
+
+  function run(loop) {
+    window.__LOOP = loop;
+    window.__render = render;
+    fit(); addEventListener('resize', fit);
+    const q = new URLSearchParams(location.search);
+    if (q.has('t')) { render(+q.get('t')); return; }
+    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduce) { render(+(document.body.dataset.poster || loop * 0.6)); return; }
+    const speed = +(q.get('speed') || 1);
+    let t0 = performance.now(), visible = true, pausedAt = 0;
+    new IntersectionObserver(es => {
+      const v = es[0].isIntersecting;
+      if (!v && visible) pausedAt = performance.now();
+      if (v && !visible) t0 += performance.now() - pausedAt;
+      visible = v;
+    }).observe(document.body);
+    (function frame(now) {
+      if (window.__manual) return;
+      if (visible) render(((now - t0) * speed) % loop);
+      requestAnimationFrame(frame);
+    })(t0);
+  }
+
+  window.A = { at, render, show, hide, type, count, set, cls, text, run, S, $, $$, ease, lerp, clamp };
+})();
+
+</script>
+<script>
+const I = ICONS;
+const cal = document.getElementById('cal');
+const DAYS = ['Mon 7', 'Tue 8', 'Wed 9', 'Thu 10', 'Fri 11'];
+const TIMES = ['9 AM', '12 PM', '3 PM', '6 PM'];
+cal.insertAdjacentHTML('beforeend', '<div></div>' + DAYS.map((d, i) => { const [a, b] = d.split(' '); return `<div class="dh${i === 0 ? ' today' : ''}">${a} <b>${b}</b></div>`; }).join(''));
+const cells = {};
+TIMES.forEach((t, r) => {
+  cal.insertAdjacentHTML('beforeend', `<div class="tm">${t}</div>`);
+  DAYS.forEach((d, c) => {
+    const el = document.createElement('div'); el.className = 'cell';
+    el.innerHTML = `<div class="best"><span><i class="ic">${I.spark}</i>Best time</span></div>`;
+    cal.appendChild(el); cells[c + ',' + r] = el;
+  });
+});
+const TIME_LABEL = ['9:00 AM', '12:30 PM', '3:15 PM', '6:00 PM'];
+function post(net, c, r, title, thumb) {
+  const el = document.createElement('div'); el.className = 'post';
+  el.innerHTML = `<div class="ph"><i class="ic">${I[net]}</i>${TIME_LABEL[r]}<span class="sp"></span><span class="sd"></span></div><div class="pt">${thumb ? '<span class="th"></span>' : ''}<span>${title}</span></div>`;
+  cells[c + ',' + r].appendChild(el); return el;
+}
+// Phase A: from the one idea
+const A_POSTS = [
+  {net: 'linkedin', c: 0, r: 0, t: 'The Daily Serum launches Monday'},
+  {net: 'instagram', c: 0, r: 1, t: 'Meet the Daily Serum', th: 1},
+  {net: 'x', c: 1, r: 0, t: 'Launch day is Monday'},
+  {net: 'facebook', c: 2, r: 1, t: 'Get yours before it’s gone', th: 1},
+].map(o => ({...o, el: post(o.net, o.c, o.r, o.t, o.th)}));
+const B_POSTS = [
+  {net: 'instagram', c: 1, r: 2, t: 'How we make each batch', th: 1},
+  {net: 'linkedin', c: 2, r: 0, t: 'Why vitamin C works'},
+  {net: 'x', c: 3, r: 0, t: 'Day 3: half are gone'},
+  {net: 'facebook', c: 4, r: 1, t: 'Last call for launch week', th: 1},
+  {net: 'linkedin', c: 0, r: 3, t: 'Meet our founder'},
+  {net: 'x', c: 1, r: 3, t: 'Daily Serum: 40% sold'},
+].map(o => ({...o, el: post(o.net, o.c, o.r, o.t, o.th)}));
+
+// Previews (one idea, four versions)
+const PV = [
+  {net: 'linkedin', h: 'Lumen Skincare', s: '8,420 followers', body: '<p>Lumen’s new Daily Serum is here. We spent a year on the formula, and every bottle is made in small batches. It launches Monday.</p>'},
+  {net: 'instagram', h: 'lumenskin', s: 'Sponsored · Reel', body: '<div class="img sq"></div><p>The Daily Serum is here. Link in bio.</p>'},
+  {net: 'x', h: 'Lumen Skincare', s: '@lumenskin', body: '<p>The Daily Serum launches Monday. Small batch, big glow.</p><div class="tagline"><span>12</span><span>48</span><span>310</span></div>'},
+  {net: 'facebook', h: 'Lumen Skincare', s: 'Page', body: '<div class="img wide"></div><p>It’s here. Meet the Daily Serum before it sells out.</p>'},
+];
+const pvs = document.getElementById('pvs');
+const main = document.getElementById('main');
+PV.forEach((p, i) => {
+  const el = document.createElement('div'); el.className = 'pv';
+  el.style.left = (28 + i * 192) + 'px';
+  el.innerHTML = `<div class="hd"><i class="ic">${I[p.net]}</i><span><b>${p.h}</b><small>${p.s}</small></span></div>${p.body}`;
+  pvs.appendChild(el); p.el = el;
+});
+
+// Positions (stage is unscaled at build time)
+const rel = (el, ref = main) => { const a = el.getBoundingClientRect(), b = ref.getBoundingClientRect(); return {x: a.left - b.left, y: a.top - b.top, w: a.width, h: a.height}; };
+
+const {show, hide, type, at, S, set, text, $, lerp} = A;
+const LOOP = 14600;
+
+// 1. Prompt
+at(300, 0, () => S.css($('#ph'), {display: 'none'}));
+const P = 'Plan next week\u2019s posts for our client Lumen’s spring serum launch.';
+let tE = type('#typed', P, 300, 40);
+at(tE + 150, 0, () => { S.text($('#typed'), ''); S.css($('#ph'), {display: 'inline'}); });
+show('#b1', tE + 150, 380, {y: 8});
+show('#a1', tE + 650, 400, {y: 6});
+
+// 2. One idea appears
+const I0 = tE + 900;   // ≈ 2.5s
+show('#idea', I0, 520, {y: 14, scale: .96, ease: 'back'});
+
+// 3. It splits into four versions
+const S0 = I0 + 1300;
+hide('#idea', S0, 350, {scale: .92});
+const ideaR = rel($('#idea'));
+PV.forEach((p, i) => {
+  const r = rel(p.el);
+  const fromX = ideaR.x + ideaR.w / 2 - (r.x + r.w / 2), fromY = ideaR.y + 40 - r.y;
+  at(S0 + i * 90, 650, q => S.css(p.el, {opacity: Math.min(1, q * 2.2), transform: `translate(${lerp(fromX, 0, q)}px, ${lerp(fromY, 0, q)}px) scale(${lerp(.5, 1, q)})`}), 'back');
+});
+
+// 4. Best times light up, then each version flies to its slot
+const B0 = S0 + 1200;
+[...A_POSTS, ...B_POSTS].forEach((o, i) => {
+  const best = cells[o.c + ',' + o.r].querySelector('.best');
+  at(B0 + i * 60, 380, p => S.css(best, {opacity: p}));
+});
+const F0 = B0 + 700;   // ≈ 5.7s
+let landed = 0;
+A_POSTS.forEach((o, i) => {
+  const p = PV[i];
+  const r = rel(p.el), tR = rel(o.el);
+  const k = tR.w / r.w;
+  const st = F0 + i * 140;
+  at(st, 620, q => S.css(p.el, {opacity: q < .7 ? 1 : 1 - (q - .7) / .3, transform: `translate(${lerp(0, tR.x - r.x, q)}px, ${lerp(0, tR.y - r.y, q)}px) scale(${lerp(1, k, q)})`}), 'inOut');
+  at(st + 450, 380, q => S.css(o.el, {opacity: q, transform: `scale(${lerp(.9, 1, q)})`}), 'back');
+  at(st + 450, 400, q => S.css(cells[o.c + ',' + o.r].querySelector('.best'), {opacity: 1 - q}));
+  text('#cnt', st + 450, String(++landed));
+});
+// Phase B: the rest of the week fills in
+const G0 = F0 + 1250;
+B_POSTS.forEach((o, i) => {
+  const st = G0 + i * 170;
+  at(st, 460, q => S.css(o.el, {opacity: Math.min(1, q * 1.6), transform: `translateY(${lerp(-16, 0, q)}px)`}), 'back');
+  at(st, 400, q => S.css(cells[o.c + ',' + o.r].querySelector('.best'), {opacity: 1 - q}));
+  text('#cnt', st + 100, String(++landed));
+});
+at(G0 + 6 * 170 + 100, 500, q => S.css($('.count .chip'), {'box-shadow': `0 0 0 ${lerp(0, 4, Math.sin(q * Math.PI))}px rgba(12,140,94,.18), var(--sh-chip)`}), 'linear');
+show('#a2', G0 + 500, 400, {y: 6});
+show('#c1', G0 + 800, 400, {y: 6});
+
+// 5. Comments come in, one gets answered
+const N0 = G0 + 1500;  // ≈ 8.5s
+show('#inbox', N0, 520, {y: 24, ease: 'back'});
+['#cm1', '#cm2', '#cm3'].forEach((s, i) => show(s, N0 + 250 + i * 160, 360, {x: 10, y: 0}));
+set('#rp1', N0 + 1200, {display: 'block'});
+show('#rp1', N0 + 1200, 280, {y: 4});
+const R = type('#rpt', 'Yes. It’s made for sensitive skin too.', N0 + 1350, 42);
+at(R + 200, 340, q => S.css($('#dn1'), {opacity: q}));
+text('#newc', R + 200, '2 new');
+
+// 6. Clear for the loop
+const OUT = LOOP - 900;
+['#b1', '#a1', '#a2', '#c1', '#inbox', ...A_POSTS.map(o => o.el), ...B_POSTS.map(o => o.el)].forEach(el =>
+  at(OUT, 600, q => S.css($(el), {opacity: 1 - q}), 'inOut'));
+at(OUT, 600, q => S.css($('#cnt'), {opacity: 1 - q}));
+at(OUT + 600, 0, () => { S.text($('#cnt'), '0'); S.css($('#cnt'), {opacity: 1}); });
+PV.forEach(p => at(OUT, 0, () => S.css(p.el, {opacity: 0})));
+
+A.run(LOOP);
+</script>
+</body>
+</html>

@@ -60,7 +60,7 @@ def shot(p: dict) -> str:
     return sample.win(esc(p["crumb"]), esc(p["ask"]), p["tools"], esc(p["say"]), body)
 
 
-ANIM_V = 2
+ANIM_V = 3
 
 
 def anim(p: dict) -> str:
@@ -263,6 +263,8 @@ def solution(p: dict, group: dict, folder: str, top: str) -> str:
     the two product pages that matter most, the industries, questions and the dark end."""
     x = plus.PAGES[p["slug"]]
     p = dict(p, h1=x["h1"], tone=x["tone"], lead=x["lead"], desc=x["lead"], anim=x["anim"], anim_alt=plus.ANIM_ALT[x["anim"]])
+    if (ROOT / "assets/heroes/v" / f'{p["slug"]}.html').exists():  # this industry's own version of the animation
+        p["anim"] = f'v/{p["slug"]}'
     main = f"""{sample.ICONS}
 <div class="sp">
 {hero(p, group["name"], top)}

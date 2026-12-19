@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Claritia · Email hero</title>
+<style>
+/* Claritia animation base: tokens from tryclaritia.com + app shell */
+:root{
+  --bg:#fafaf5; --surface:#fff; --surface-2:#f5f5f5; --surface-3:#fafafa;
+  --line:#ebebeb; --line-light:#f2f2f2; --line-strong:#d4d4d4;
+  --ink:#0f0f0f; --text:#171717; --body:#6c6c6d; --meta:#737373; --faint:#a3a3a3;
+  --green:#0c8c5e; --green-strong:#0a7a52; --green-ink:#086444;
+  --green-50:#f2faf6; --green-100:#e3f4ec; --green-200:#c9eadb; --green-300:#94d4b7;
+  --tag-orange:#ffe9cc; --tag-orange-ink:#9a3412; --tag-blue:#e2effd; --tag-blue-ink:#1e4f9a;
+  --tag-purple:#e9e3fd; --tag-purple-ink:#5429d6;
+  --btn:#333;
+  --sh-rest:0 12px 12px -6px rgba(0,0,0,.02),0 6px 6px -3px rgba(0,0,0,.02),0 3px 3px -1.5px rgba(0,0,0,.02),0 1px 1px -.5px rgba(0,0,0,.04),0 0 0 1px rgba(0,0,0,.06);
+  --sh-chip:0 1px 2px rgba(0,0,0,.08),0 0 0 1px rgba(0,0,0,.06);
+  --sh-float:0 16px 24px -8px rgba(33,49,86,.05),0 8px 16px -4px rgba(32,49,86,.04),0 4px 8px -2px rgba(32,49,86,.04),0 2px 3px rgba(32,49,86,.04),0 0 0 1px rgba(55,55,82,.06);
+  --sh-lift:0 30px 60px -18px rgba(8,60,40,.22),0 12px 24px -10px rgba(8,60,40,.12),0 0 0 1px rgba(0,0,0,.06);
+  --sh-primary:0 0 0 1px rgba(0,0,0,.8),0 1px 3px rgba(0,0,0,.4),1px 4px 8px rgba(0,0,0,.12);
+  --font:"Inter","Helvetica Neue",Helvetica,Arial,sans-serif;
+  /* Demo brand: Northwind Coffee */
+  --nw-espresso:#3a2216; --nw-cream:#f6eddf; --nw-paper:#fffaf2; --nw-orange:#d9702b; --nw-sand:#e8d6bb;
+  --serif:"Georgia","Times New Roman",serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--bg);overflow:hidden}
+body{display:grid;place-items:center}
+.stage{width:1280px;height:800px;position:absolute;left:50%;top:50%;flex:none;font-family:var(--font);color:var(--text);
+  -webkit-font-smoothing:antialiased;font-size:13px;line-height:1.4;transform-origin:center;letter-spacing:-.005em}
+.ic{display:inline-grid;place-items:center;width:16px;height:16px;flex:none}
+.ic svg{width:100%;height:100%;display:block}
+
+/* Grid panel backdrop (matches the site's product panel) */
+.panel{position:absolute;inset:0;border-radius:28px;overflow:hidden;
+  background:
+    radial-gradient(120% 90% at 50% 0%,rgba(255,255,255,.0) 40%,rgba(255,255,255,.55) 100%),
+    linear-gradient(rgba(12,140,94,.075) 1px,transparent 1px) 0 0/24px 24px,
+    linear-gradient(90deg,rgba(12,140,94,.075) 1px,transparent 1px) 0 0/24px 24px,
+    #e8f5ee;
+  box-shadow:inset 0 0 0 1px rgba(12,140,94,.12)}
+
+/* App window */
+.win{position:absolute;left:36px;top:36px;right:36px;bottom:36px;background:#fff;border-radius:18px;
+  box-shadow:var(--sh-lift);display:flex;overflow:hidden}
+.rail{width:56px;flex:none;border-right:1px solid var(--line-light);display:flex;flex-direction:column;align-items:center;padding:14px 0;gap:6px;background:#fcfcfa}
+.rail .logo{width:26px;height:26px;margin-bottom:10px}
+.rail .logo svg{width:100%;height:100%}
+.rail .ri{width:32px;height:32px;border-radius:9px;display:grid;place-items:center;color:#8a8a8a}
+.rail .ri .ic{width:16px;height:16px}
+.rail .ri.on{background:#fff;color:var(--ink);box-shadow:var(--sh-chip)}
+.rail .me{margin-top:auto;width:26px;height:26px;border-radius:50%;background:#171717;color:#fff;font-size:9px;font-weight:600;display:grid;place-items:center}
+
+.main{flex:1;display:flex;flex-direction:column;min-width:0;position:relative}
+.top{height:52px;flex:none;border-bottom:1px solid var(--line-light);display:flex;align-items:center;padding:0 18px;gap:10px}
+.crumb{display:flex;align-items:center;gap:6px;color:var(--meta);font-size:13px}
+.crumb b{color:var(--text);font-weight:500}
+.crumb .ic{width:12px;height:12px;color:var(--faint)}
+.top .sp{flex:1}
+.search{display:flex;align-items:center;gap:6px;height:30px;padding:0 10px;border-radius:8px;box-shadow:var(--sh-chip);color:var(--meta);font-size:12px}
+.search .ic{width:13px;height:13px}
+.search kbd{font:500 10px var(--font);color:var(--faint);margin-left:14px}
+.btn{height:30px;padding:0 12px;border-radius:8px;background:var(--btn);color:#fff;display:inline-flex;align-items:center;gap:6px;font-weight:500;font-size:12.5px;box-shadow:var(--sh-primary)}
+.btn .ic{width:13px;height:13px}
+.btn.ghost{background:#fff;color:var(--text);box-shadow:var(--sh-chip)}
+.btn.green{background:var(--green);box-shadow:0 0 0 1px var(--green-ink),0 1px 3px rgba(8,100,68,.4)}
+
+/* Chat column */
+.chat{width:340px;flex:none;border-left:1px solid var(--line-light);display:flex;flex-direction:column;background:#fff}
+.chat.left{border-left:0;border-right:1px solid var(--line-light)}
+.chat .tabs{height:52px;flex:none;display:flex;align-items:flex-end;gap:16px;padding:0 18px;border-bottom:1px solid var(--line-light)}
+.chat .tabs span{padding-bottom:14px;color:var(--meta);font-weight:500;font-size:13px}
+.chat .tabs span.on{color:var(--text);box-shadow:inset 0 -2px 0 var(--text)}
+.msgs{flex:1;padding:18px;display:flex;flex-direction:column;gap:14px;overflow:hidden}
+.bubble{align-self:flex-end;max-width:86%;background:#f3f3f1;border-radius:14px;padding:10px 13px;font-size:13px;line-height:1.45;color:var(--text)}
+.ai{display:flex;gap:9px;align-items:flex-start;font-size:13px;line-height:1.5;color:#2b2b2b}
+.ai .av{width:20px;height:20px;flex:none;margin-top:1px}
+.ai .av svg{width:100%;height:100%}
+.created{display:flex;align-items:center;gap:6px;color:var(--meta);font-size:12.5px}
+.created b{color:var(--text);font-weight:500;display:inline-flex;align-items:center;gap:5px}
+.created .ic{width:13px;height:13px;color:var(--green)}
+.dots{display:inline-flex;gap:4px;padding:6px 0}
+.dots i{width:6px;height:6px;border-radius:50%;background:#c9c9c4}
+.input{margin:12px;border-radius:14px;box-shadow:0 0 0 1px rgba(0,0,0,.09),0 2px 6px rgba(0,0,0,.04);padding:12px 12px 10px;min-height:92px;display:flex;flex-direction:column;justify-content:space-between}
+.input .txt{font-size:13px;line-height:1.45;color:var(--text);min-height:19px}
+.input .ph{color:var(--faint)}
+.input .row{display:flex;align-items:center;gap:8px;color:var(--meta)}
+.input .row .ic{width:15px;height:15px}
+.input .row .sp{flex:1}
+.input .send{width:26px;height:26px;border-radius:50%;background:#171717;color:#fff;display:grid;place-items:center}
+.input .send .ic{width:13px;height:13px}
+.input .model{font-size:11.5px;color:var(--meta);display:inline-flex;align-items:center;gap:5px;padding:3px 8px;border-radius:999px;box-shadow:var(--sh-chip)}
+.caret::after{content:"";display:inline-block;width:1.5px;height:1.05em;background:var(--green);margin-left:1px;vertical-align:-2px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+
+/* Generic bits */
+.h{opacity:0}
+.chip{display:inline-flex;align-items:center;gap:5px;height:22px;padding:0 8px;border-radius:6px;font-size:11.5px;font-weight:500;background:var(--surface-2);color:var(--text)}
+.chip.green{background:var(--green-100);color:var(--green-ink)}
+.chip.orange{background:var(--tag-orange);color:var(--tag-orange-ink)}
+.chip.blue{background:var(--tag-blue);color:var(--tag-blue-ink)}
+.chip.purple{background:var(--tag-purple);color:var(--tag-purple-ink)}
+.chip .ic{width:12px;height:12px}
+.livedot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 0 3px rgba(12,140,94,.18)}
+.spin{width:12px;height:12px;border-radius:50%;border:1.6px solid var(--green-200);border-top-color:var(--green);animation:sp .8s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+.shimmer{background:linear-gradient(90deg,#f1f1ee 0%,#f8f8f6 50%,#f1f1ee 100%) 0 0/200% 100%;animation:sh 1.4s linear infinite;border-radius:4px}
+@keyframes sh{to{background-position:-200% 0}}
+.float{position:absolute;background:#fff;border-radius:14px;box-shadow:var(--sh-lift)}
+.cursor{position:absolute;width:22px;height:22px;z-index:50;pointer-events:none;left:0;top:0}
+.cursor svg{width:100%;height:100%;filter:drop-shadow(0 2px 3px rgba(0,0,0,.25))}
+.ripple{position:absolute;width:34px;height:34px;margin:-17px 0 0 -17px;border-radius:50%;border:2px solid var(--green);opacity:0;pointer-events:none;z-index:49}
+
+/* Northwind Coffee brand mark */
+.nw-logo{display:inline-flex;align-items:center;gap:6px;font-family:var(--serif);font-weight:700;letter-spacing:.01em}
+.nw-logo i{width:14px;height:14px;border-radius:50%;background:var(--nw-orange);position:relative;flex:none}
+.nw-logo i::after{content:"";position:absolute;left:6px;top:2px;width:2px;height:10px;border-radius:2px;background:var(--nw-espresso);transform:rotate(18deg)}
+
+</style>
+<style>
+  .canvas{flex:1;position:relative;background:radial-gradient(circle,#e4e4df 1px,transparent 1.2px) 0 0/18px 18px,#fbfbf9}
+  .flowtag{position:absolute;left:42px;top:18px;display:flex;align-items:center;gap:8px}
+  .flowtag .chip{height:26px;padding:0 10px;font-size:12px;background:#fff;box-shadow:var(--sh-chip)}
+  .flowtag .chip .ic{color:var(--nw-orange);width:13px;height:13px}
+  .flowtag .live{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--green-ink);font-weight:500}
+  .empty{position:absolute;left:0;right:0;top:250px;text-align:center;color:var(--meta)}
+  .empty .ico{width:52px;height:52px;margin:0 auto 14px;border-radius:14px;background:var(--green-100);color:var(--green);display:grid;place-items:center}
+  .empty .ico .ic{width:22px;height:22px}
+  .empty b{display:block;color:var(--text);font-weight:500;font-size:17px;margin-bottom:4px}
+
+  .col{position:absolute;top:66px;width:228px}
+  .lab{display:flex;align-items:center;justify-content:space-between;height:24px;margin-bottom:8px;font-size:12px;color:var(--meta);font-weight:500}
+  .st{position:relative;height:22px;min-width:74px}
+  .st > span{position:absolute;right:0;top:0}
+  .st .chip .spin{width:10px;height:10px}
+  .mail{width:228px;height:452px;border-radius:12px;overflow:hidden;position:relative;background:#fbfaf8;
+    box-shadow:0 1px 2px rgba(0,0,0,.05),0 0 0 1px rgba(0,0,0,.07),0 22px 34px -18px rgba(30,30,30,.22)}
+  .mail .glow{position:absolute;inset:0;border-radius:12px;box-shadow:inset 0 0 0 2px var(--green),0 0 0 4px rgba(12,140,94,.14);opacity:0;pointer-events:none;z-index:3}
+
+  /* ===== Real-size email (600px), scaled into the card ===== */
+  .em{width:600px;transform:scale(.38);transform-origin:0 0;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;color:#1e1e1e;background:#fbfaf8;-webkit-font-smoothing:antialiased}
+  .sec{position:relative}
+  .sk{position:absolute;inset:0;z-index:1}
+  .sk.shimmer{border-radius:0;background-size:200% 100%}
+  .ct{position:relative;opacity:0}
+  .e-bar{height:38px;background:#1e1e1e;color:#f1efec;font-size:13px;letter-spacing:.06em;display:grid;place-items:center}
+  .e-head{height:92px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;border-bottom:1px solid #e2dfda}
+  .e-logo{font-family:Georgia,serif;font-size:27px;letter-spacing:.24em;font-weight:700;color:#1e1e1e;display:flex;align-items:center;gap:12px}
+  .e-logo i{width:20px;height:20px;border-radius:50%;background:#e4572e;position:relative}
+  .e-logo i::after{content:"";position:absolute;left:9px;top:3px;width:2.5px;height:14px;border-radius:2px;background:#1e1e1e;transform:rotate(18deg)}
+  .e-nav{display:flex;gap:26px;font-size:12px;letter-spacing:.14em;color:#6c6a67}
+  .e-img{display:block;width:600px;object-fit:cover}
+  .e-txt{padding:44px 52px 0;text-align:center}
+  .e-eb{font-size:13px;letter-spacing:.2em;color:#e4572e;font-weight:700;margin-bottom:16px}
+  .e-h{text-wrap:balance;font-family:Georgia,serif;font-size:46px;line-height:1.08;letter-spacing:-.015em;font-weight:400;color:#151515;margin:0 0 18px}
+  .e-p{text-wrap:balance;font-size:18px;line-height:1.6;color:#6c6a67;margin:0}
+  .e-ctaw{padding:30px 0 0;text-align:center}
+  .cta{position:relative;display:inline-flex;align-items:center;gap:10px;height:58px;padding:0 40px;border-radius:999px;background:#1e1e1e;color:#fbfaf8;font-size:18px;font-weight:600;letter-spacing:.02em}
+  .cta .or{position:absolute;inset:0;border-radius:999px;background:#e4572e;opacity:0}
+  .cta .ring{position:absolute;inset:-8px;border-radius:999px;border:5px solid #e4572e;opacity:0}
+  .cta span{position:relative}
+  .e-code{margin:30px auto 0;width:360px;border:2px dashed #e4572e;border-radius:14px;padding:16px 0 14px;text-align:center;background:#fff}
+  .e-code b{display:block;font-size:30px;letter-spacing:.28em;color:#151515;font-weight:700}
+  .e-code small{font-size:13px;color:#6c6a67;letter-spacing:.08em}
+  .e-props{display:flex;justify-content:space-between;padding:40px 52px 0}
+  .e-props div{width:150px;text-align:center;font-size:14px;line-height:1.45;color:#6c6a67}
+  .e-props svg{width:34px;height:34px;display:block;margin:0 auto 10px}
+  .e-props b{display:block;color:#151515;font-size:15px;margin-bottom:2px}
+  .e-foot{margin:40px 52px 0;padding:22px 0 30px;border-top:1px solid #e2dfda;display:flex;justify-content:space-between;font-size:12px;color:#6c6a67}
+  .e-item{margin:30px 48px 0;background:#fff;border-radius:18px;box-shadow:0 0 0 1px #e2dfda;padding:20px;display:flex;gap:24px;align-items:center;text-align:left}
+  .e-item .tile img{width:100%;height:100%;object-fit:cover;display:block}
+  .e-item .tile{width:170px;height:170px;border-radius:12px;flex:none;overflow:hidden}
+  .e-item h4{font-family:Georgia,serif;font-size:27px;font-weight:400;margin:0 0 6px;color:#151515}
+  .e-item .m{font-size:15px;color:#6c6a67;margin-bottom:14px}
+  .e-item .pr{display:flex;align-items:center;gap:14px}
+  .e-item .pr b{font-size:24px;color:#151515}
+  .e-item .qty{font-size:14px;color:#6c6a67;border:1px solid #e2dfda;border-radius:999px;padding:5px 14px}
+  .e-note{font-size:14px;color:#6c6a67;margin-top:14px}
+  .e-rev{margin:36px 52px 0;padding:28px 0 0;border-top:1px solid #e2dfda;text-align:center}
+  .e-rev .stars{color:#e4572e;font-size:22px;letter-spacing:4px}
+  .e-rev q{display:block;font-family:Georgia,serif;font-style:italic;font-size:24px;line-height:1.35;color:#151515;margin:10px 0 8px}
+  .e-rev small{font-size:14px;color:#6c6a67}
+  .e-strip{margin-top:34px;position:relative}
+  .e-strip span{position:absolute;left:24px;bottom:22px;background:#fbfaf8;border-radius:999px;padding:10px 18px;font-size:15px;color:#151515;font-weight:600}
+  .e-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px 20px;padding:30px 44px 0}
+  .e-grid .p{text-align:left}
+  .e-grid .tile{height:180px;border-radius:12px;overflow:hidden;background:#e2dfda}
+  .e-grid .tile img{width:100%;height:100%;object-fit:cover;display:block}
+  .e-grid h5{font-family:Georgia,serif;font-weight:400;font-size:21px;margin:12px 0 4px;color:#151515}
+  .e-grid .r{display:flex;justify-content:space-between;font-size:14px;color:#6c6a67}
+  .e-grid .r b{color:#151515;font-size:16px}
+  .e-grid .s{color:#e4572e;letter-spacing:2px}
+  .e-badge{position:absolute;left:12px;top:12px;background:#e4572e;color:#fff;font-size:12px;font-weight:700;letter-spacing:.1em;border-radius:999px;padding:5px 11px}
+  .e-grid .p .tw{position:relative}
+  .packbg{width:100%;height:100%;background:radial-gradient(120% 90% at 50% 20%,#faf3e8,#ecdcc6)}
+  .packbg svg{width:100%;height:100%;display:block}
+
+  .tl{position:absolute;left:156px;width:500px;top:580px;height:2px}
+  .tl svg{position:absolute;left:0;top:-1px;overflow:visible}
+  #tlline{clip-path:inset(0 100% 0 0)}
+  .tl .dot{position:absolute;top:-5px;width:12px;height:12px;border-radius:50%;background:var(--nw-orange);box-shadow:0 0 0 4px rgba(228,87,46,.18);opacity:0}
+  .day{position:absolute;top:566px;transform:translateX(-50%)}
+  .day .chip{background:#fff;box-shadow:var(--sh-chip);height:26px;font-size:11.5px}
+  .day .chip b{font-weight:600}
+
+  .prog{border-radius:12px;box-shadow:var(--sh-rest);padding:12px 12px 6px}
+  .prog .t{display:flex;justify-content:space-between;align-items:center;font-weight:500;margin-bottom:8px}
+  .prog .t small{color:var(--meta);font-weight:400;font-size:12px}
+  .bar{height:5px;border-radius:9px;background:var(--surface-2);overflow:hidden;margin-bottom:6px}
+  .bar i{display:block;height:100%;width:0;background:var(--green);border-radius:9px}
+  .prow{display:flex;align-items:center;gap:8px;height:32px;border-top:1px solid var(--line-light);font-size:12.5px}
+  .prow:first-of-type{border-top:0}
+  .prow > .ic{width:14px;height:14px;color:var(--meta)}
+  .prow .name{flex:1}
+  .prow .s{position:relative;width:66px;height:20px}
+  .prow .s > span{position:absolute;right:0;top:2px;display:inline-flex;align-items:center;gap:5px;font-size:11.5px;color:var(--meta)}
+  .prow .s .done{color:var(--green-ink);font-weight:500}
+  .prow .s .done .ic{width:12px;height:12px}
+  .brandchip{display:flex;width:fit-content;align-items:center;gap:6px;margin-top:8px;height:26px;padding:0 9px 0 6px;border-radius:999px;box-shadow:var(--sh-chip);font-size:12px;font-weight:500}
+  .brandchip .sw{display:flex}
+  .brandchip .sw i{width:12px;height:12px;border-radius:50%;margin-left:-3px;box-shadow:0 0 0 1.5px #fff}
+</style>
+<style>:root{--nw-espresso:#1e1e1e;--nw-cream:#f1efec;--nw-paper:#fbfaf8;--nw-orange:#e4572e;--nw-sand:#e2dfda}</style>
+</head>
+<body data-poster="12400">
+<div class="stage">
+  <div class="panel"></div>
+  <div class="win">
+    <div class="rail">
+      <div class="logo" data-i="mark"></div>
+      <div class="ri"><i data-i="home"></i></div>
+      <div class="ri"><i data-i="flag"></i></div>
+      <div class="ri on"><i data-i="mail"></i></div>
+      <div class="ri"><i data-i="share"></i></div>
+      <div class="ri"><i data-i="form"></i></div>
+      <div class="ri"><i data-i="users"></i></div>
+      <div class="ri"><i data-i="chart"></i></div>
+      <div class="me">JL</div>
+    </div>
+
+    <div class="chat left">
+      <div class="tabs"><span class="on">Chat</span><span>History</span></div>
+      <div class="msgs">
+        <div class="bubble h" id="b1">For my client Iron & Oak: build a free-week flow. A welcome, a check-in, then the membership offer.</div>
+        <div class="ai h" id="think"><span class="av" data-i="mark"></span><span class="dots"><i></i><i></i><i></i></span></div>
+        <div class="ai h" id="a1"><span class="av" data-i="mark"></span><div>On it. Writing all three in your brand, with your products.
+          <div class="brandchip"><span class="sw"><i style="background:#1e1e1e;margin-left:0"></i><i style="background:#e4572e"></i><i style="background:#f1efec"></i></span>Iron & Oak Gym</div></div></div>
+        <div class="prog h" id="prog">
+          <div class="t">Trial flow <small id="pc">0 of 3 done</small></div>
+          <div class="bar"><i id="pbar"></i></div>
+          <div class="prow"><i data-i="mail"></i><span class="name">Welcome</span><span class="s"><span class="w" id="pw1"><i class="spin"></i>Writing</span><span class="done h" id="pd1"><i data-i="check"></i>Ready</span></span></div>
+          <div class="prow"><i data-i="mail"></i><span class="name">Check-in</span><span class="s"><span class="w" id="pw2"><i class="spin"></i>Writing</span><span class="done h" id="pd2"><i data-i="check"></i>Ready</span></span></div>
+          <div class="prow"><i data-i="mail"></i><span class="name">Membership</span><span class="s"><span class="w" id="pw3"><i class="spin"></i>Writing</span><span class="done h" id="pd3"><i data-i="check"></i>Ready</span></span></div>
+        </div>
+        <div class="bubble h" id="b2">Make the buttons red.</div>
+        <div class="ai h" id="a2"><span class="av" data-i="mark"></span><span>Done. All three now use your red.</span></div>
+      </div>
+      <div class="input">
+        <div class="txt"><span class="ph" id="ph">Describe an email…</span><span id="typed"></span></div>
+        <div class="row"><i data-i="plus"></i><span class="model">Sonnet 5.5</span><span class="sp"></span><span class="send"><i data-i="up"></i></span></div>
+      </div>
+    </div>
+
+    <div class="main">
+      <div class="top">
+        <div class="crumb">Emails <i data-i="chev"></i> <b>Trial flow</b></div>
+        <div class="sp"></div>
+        <div class="search"><i data-i="search"></i>Search<kbd>Ctrl K</kbd></div>
+        <div class="btn"><i data-i="plus"></i>New email</div>
+      </div>
+      <div class="canvas" id="canvas">
+        <div class="empty" id="empty"><div class="ico"><i data-i="mail"></i></div><b>Describe an email</b>It shows up here, in your brand.</div>
+        <div class="flowtag h" id="flowtag"><span class="chip"><i data-i="bolt"></i>Starts when someone books a free week</span><span class="live h" id="live"><span class="livedot"></span>Live</span></div>
+        <div class="tl" id="tl"><svg width="500" height="4"><line id="tlline" x1="0" y1="2" x2="500" y2="2" stroke="#e2dfda" stroke-width="2" stroke-dasharray="5 6"/></svg><span class="dot" id="tldot"></span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+/* Inline icons. Use <i data-i="mail"></i> in markup; icons.js swaps in the SVG. */
+(function () {
+  const s = (d, w = 1.6) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;
+  const I = {
+    mark: `<svg viewBox="0 0 48 48"><rect width="48" height="48" rx="13" fill="#0C8C5E"/><rect x="9" y="10" width="13" height="7" rx="3.5" fill="#fff" fill-opacity=".32"/><rect x="26" y="10" width="13" height="7" rx="3.5" fill="#fff" fill-opacity=".32"/><rect x="9" y="20.5" width="13" height="7" rx="3.5" fill="#fff" fill-opacity=".32"/><rect x="26" y="20.5" width="13" height="7" rx="3.5" fill="#fff"/><rect x="9" y="31" width="13" height="7" rx="3.5" fill="#fff" fill-opacity=".32"/><rect x="26" y="31" width="13" height="7" rx="3.5" fill="#fff" fill-opacity=".32"/></svg>`,
+    home: s('<path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-5v-6h-4v6H5a1 1 0 0 1-1-1z"/>'),
+    spark: s('<path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/>'),
+    flag: s('<path d="M5 21V4M5 4h11l-2 4 2 4H5"/>'),
+    users: s('<circle cx="9" cy="8" r="3.2"/><path d="M3 20c.6-3.3 3-5 6-5s5.4 1.7 6 5"/><path d="M16 4.5a3 3 0 0 1 0 6M18 15c1.6.6 2.7 2.2 3 5"/>'),
+    mail: s('<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/>'),
+    share: s('<circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="m8.2 10.8 7.6-3.6M8.2 13.2l7.6 3.6"/>'),
+    form: s('<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/>'),
+    chart: s('<path d="M4 20h16M7 16V11M12 16V6M17 16v-3"/>'),
+    gear: s('<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/>'),
+    search: s('<circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/>'),
+    plus: s('<path d="M12 5v14M5 12h14"/>', 2),
+    up: s('<path d="M12 19V5M6 11l6-6 6 6"/>', 2.2),
+    check: s('<path d="m5 12.5 4.5 4.5L19 7.5"/>', 2.4),
+    clock: s('<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>'),
+    cal: s('<rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/>'),
+    bolt: s('<path d="M13 3 5 13.5h6L10 21l8-10.5h-6z"/>'),
+    chev: s('<path d="m9 6 6 6-6 6"/>', 2),
+    globe: s('<circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.5 2.6 3.6 5.4 3.6 8.5s-1.1 5.9-3.6 8.5c-2.5-2.6-3.6-5.4-3.6-8.5s1.1-5.9 3.6-8.5"/>'),
+    inbox: s('<path d="M3.5 13.5 6 5h12l2.5 8.5V19a1 1 0 0 1-1 1h-15a1 1 0 0 1-1-1z"/><path d="M3.5 13.5h5l1 2.5h5l1-2.5h5"/>'),
+    cursor: `<svg viewBox="0 0 24 24"><path d="M5 3.2 19.2 12l-6.3 1.4-3.2 6.1z" fill="#111" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/></svg>`,
+    linkedin: `<svg viewBox="0 0 24 24"><rect width="24" height="24" rx="5" fill="#0A66C2"/><path fill="#fff" d="M7.1 9.6h2.3V17H7.1zM8.25 6a1.33 1.33 0 1 1 0 2.66 1.33 1.33 0 0 1 0-2.66M10.9 9.6h2.2v1h.03c.31-.58 1.06-1.2 2.18-1.2 2.33 0 2.76 1.53 2.76 3.53V17h-2.3v-3.6c0-.86-.02-1.97-1.2-1.97-1.2 0-1.38.94-1.38 1.9V17h-2.3z"/></svg>`,
+    instagram: `<svg viewBox="0 0 24 24"><defs><radialGradient id="igg" cx=".3" cy="1.05" r="1.2"><stop offset="0" stop-color="#FDCB52"/><stop offset=".35" stop-color="#F7543E"/><stop offset=".65" stop-color="#C62F8E"/><stop offset="1" stop-color="#5B4FE0"/></radialGradient></defs><rect width="24" height="24" rx="6" fill="url(#igg)"/><rect x="5.5" y="5.5" width="13" height="13" rx="4" fill="none" stroke="#fff" stroke-width="1.7"/><circle cx="12" cy="12" r="3.1" fill="none" stroke="#fff" stroke-width="1.7"/><circle cx="16.1" cy="7.9" r="1" fill="#fff"/></svg>`,
+    x: `<svg viewBox="0 0 24 24"><rect width="24" height="24" rx="5" fill="#111"/><path fill="#fff" d="M13.3 11.1 18.2 5.5h-1.2l-4.2 4.9-3.4-4.9H5.5l5.1 7.4-5.1 5.9h1.2l4.5-5.2 3.6 5.2h3.9zm-1.6 1.8-.5-.7-4.1-5.9h1.8l3.3 4.7.5.7 4.3 6.2h-1.8z"/></svg>`,
+    facebook: `<svg viewBox="0 0 24 24"><rect width="24" height="24" rx="12" fill="#1877F2"/><path fill="#fff" d="M13.4 24v-8.4h2.8l.4-3.3h-3.2v-2.1c0-.95.27-1.6 1.63-1.6h1.7V5.7c-.3-.04-1.3-.13-2.48-.13-2.46 0-4.14 1.5-4.14 4.25v2.45H7.3v3.3h2.8V24z"/></svg>`,
+    hubspot: `<svg viewBox="0 0 24 24"><rect width="24" height="24" rx="6" fill="#FF7A59"/><circle cx="14.6" cy="13.6" r="3.1" fill="none" stroke="#fff" stroke-width="1.8"/><path d="M14.6 10.5V7.4M6.8 7.6l5.4 4.2M12.2 15.6l-2.6 2.4" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/><circle cx="14.6" cy="6.4" r="1.3" fill="#fff"/><circle cx="6.3" cy="7.1" r="1.3" fill="#fff"/></svg>`,
+    slack: `<svg viewBox="0 0 24 24"><rect width="24" height="24" rx="6" fill="#fff"/><g stroke-linecap="round" stroke-width="2.6"><path stroke="#E01E5A" d="M6.5 13.8h4.4"/><path stroke="#36C5F0" d="M10.2 6.5v4.4"/><path stroke="#2EB67D" d="M17.5 10.2h-4.4"/><path stroke="#ECB22E" d="M13.8 17.5v-4.4"/></g><g><circle cx="6.5" cy="10.2" r="1.3" fill="#36C5F0"/><circle cx="13.8" cy="6.5" r="1.3" fill="#2EB67D"/><circle cx="17.5" cy="13.8" r="1.3" fill="#ECB22E"/><circle cx="10.2" cy="17.5" r="1.3" fill="#E01E5A"/></g></svg>`,
+    salesforce: `<svg viewBox="0 0 24 24"><rect width="24" height="24" rx="6" fill="#00A1E0"/><path fill="#fff" d="M10 7.4a3 3 0 0 1 2.2-.95c1.1 0 2.07.6 2.6 1.5a3.6 3.6 0 0 1 1.48-.32c2 0 3.6 1.63 3.6 3.64s-1.6 3.64-3.6 3.64c-.25 0-.49-.03-.72-.07a2.66 2.66 0 0 1-3.43 1.1 3.04 3.04 0 0 1-5.65-.14 2.8 2.8 0 0 1-.58.06A2.82 2.82 0 0 1 3.1 13a2.84 2.84 0 0 1 1.4-2.46 3.26 3.26 0 0 1 5.5-3.14"/></svg>`,
+    claude: `<svg viewBox="0 0 24 24"><g stroke="#D97757" stroke-width="2.4" stroke-linecap="round"><line x1="12" y1="12" x2="20.60" y2="14.66"/><line x1="12" y1="12" x2="17.80" y2="18.89"/><line x1="12" y1="12" x2="13.15" y2="20.93"/><line x1="12" y1="12" x2="8.14" y2="20.13"/><line x1="12" y1="12" x2="4.36" y2="16.76"/><line x1="12" y1="12" x2="3.00" y2="11.87"/><line x1="12" y1="12" x2="4.50" y2="7.03"/><line x1="12" y1="12" x2="8.38" y2="3.76"/><line x1="12" y1="12" x2="13.41" y2="3.11"/><line x1="12" y1="12" x2="17.99" y2="5.28"/><line x1="12" y1="12" x2="20.67" y2="9.59"/></g></svg>`,
+  };
+  window.ICONS = I;
+  document.querySelectorAll('[data-i]').forEach(el => { el.innerHTML = I[el.dataset.i] || ''; el.classList.add('ic'); });
+})();
+
+</script>
+<script>
+/* Claritia animation engine.
+   Every frame is a pure function of time t (ms), so loops are seamless,
+   any frame can be rendered on demand (posters, video export), and nothing drifts.
+   URL params: ?t=5200 freezes on that moment. ?speed=0.5 slows it down. */
+(function () {
+  const ease = {
+    linear: t => t,
+    out: t => 1 - Math.pow(1 - t, 3),
+    out4: t => 1 - Math.pow(1 - t, 4),
+    in: t => t * t * t,
+    inOut: t => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2),
+    back: t => { const c1 = 1.5, c3 = c1 + 1; return 1 + c3 * Math.pow(t - 1, 3) + c1 * Math.pow(t - 1, 2); },
+    spring: t => (t >= 1 ? 1 : 1 - Math.cos(t * Math.PI * 2.4) * Math.exp(-6 * t)),
+  };
+  const clamp = x => Math.max(0, Math.min(1, x));
+  const lerp = (a, b, p) => a + (b - a) * p;
+
+  const tracks = [];
+  const touched = new Map();
+
+  function mark(el, key) {
+    let s = touched.get(el);
+    if (!s) { s = new Set(); touched.set(el, s); el.__c0 = new Set(el.classList); el.__t0 = el.textContent; }
+    s.add(key);
+  }
+  const S = {
+    css(el, props) { for (const k in props) { mark(el, 's:' + k); el.style.setProperty(k, props[k]); } },
+    text(el, s) { mark(el, 't'); if (el.textContent !== s) el.textContent = s; },
+    cls(el, c, on = true) { mark(el, 'c:' + c); el.classList.toggle(c, on); },
+  };
+  function reset() {
+    for (const [el, set] of touched) {
+      for (const k of set) {
+        if (k.startsWith('s:')) el.style.removeProperty(k.slice(2));
+        else if (k === 't') { if (el.textContent !== el.__t0) el.textContent = el.__t0; }
+        else if (k.startsWith('c:')) { const c = k.slice(2); el.classList.toggle(c, el.__c0.has(c)); }
+      }
+    }
+  }
+
+  // at(start, dur, fn(p, raw), easing). Tracks run once t >= start, in start order.
+  function at(start, dur, fn, e = 'out') { sorted = false; tracks.push({ start, dur, fn, e: ease[e] || e }); }
+  let sorted = false;
+  function render(t) {
+    if (!sorted) { tracks.sort((a, b) => a.start - b.start); sorted = true; }
+    reset();
+    for (const k of tracks) {
+      if (t < k.start) continue;
+      const raw = k.dur <= 0 ? 1 : clamp((t - k.start) / k.dur);
+      k.fn(k.e(raw), raw, t);
+    }
+    // In export mode, CSS loops (spinners, carets, shimmer) follow the same clock.
+    if (window.__manual) for (const a of document.getAnimations()) { a.pause(); a.currentTime = t; }
+  }
+
+  const $ = (sel, root = document) => (typeof sel === 'string' ? root.querySelector(sel) : sel);
+  const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
+
+  // ---- Helpers that build tracks ----
+  function show(el, start, dur = 450, o = {}) {
+    el = $(el); const y = o.y ?? 10, x = o.x ?? 0, s = o.scale ?? 1, blur = o.blur ?? 0;
+    at(start, dur, p => S.css(el, {
+      opacity: p,
+      transform: `translate(${lerp(x, 0, p)}px, ${lerp(y, 0, p)}px) scale(${lerp(s, 1, p)})`,
+      filter: blur ? `blur(${lerp(blur, 0, p)}px)` : 'none',
+    }), o.ease || 'out');
+  }
+  function hide(el, start, dur = 400, o = {}) {
+    el = $(el); const y = o.y ?? 0, s = o.scale ?? 1;
+    at(start, dur, p => S.css(el, {
+      opacity: 1 - p,
+      transform: `translate(0, ${lerp(0, y, p)}px) scale(${lerp(1, s, p)})`,
+    }), o.ease || 'inOut');
+  }
+  function type(el, str, start, cps = 38, o = {}) {
+    el = $(el); const dur = (str.length / cps) * 1000;
+    at(start, dur, (p, raw) => {
+      const n = Math.round(raw * str.length);
+      S.text(el, (o.prefix || '') + str.slice(0, n));
+      if (o.caret !== false) S.cls(el, 'caret', raw < 1);
+    }, 'linear');
+    if (o.caret !== false && o.holdCaret) at(start + dur + o.holdCaret, 0, () => S.cls(el, 'caret', false));
+    return start + dur;
+  }
+  function count(el, to, start, dur, fmt = v => Math.round(v).toLocaleString('en-US'), from = 0) {
+    el = $(el); at(start, dur, p => S.text(el, fmt(lerp(from, to, p))), 'out4');
+  }
+  function set(el, start, props) { el = $(el); at(start, 0, () => S.css(el, props)); }
+  function cls(el, start, c, on = true) { el = $(el); at(start, 0, () => S.cls(el, c, on)); }
+  function text(el, start, s) { el = $(el); at(start, 0, () => S.text(el, s)); }
+
+  // ---- Stage fit + loop ----
+  function fit() {
+    const st = $('.stage'); if (!st) return;
+    const W = st.offsetWidth, H = st.offsetHeight;
+    const k = Math.min(window.innerWidth / W, window.innerHeight / H);
+    st.style.transform = `translate(-50%, -50%) scale(${k})`;
+  }
+
+  function run(loop) {
+    window.__LOOP = loop;
+    window.__render = render;
+    fit(); addEventListener('resize', fit);
+    const q = new URLSearchParams(location.search);
+    if (q.has('t')) { render(+q.get('t')); return; }
+    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduce) { render(+(document.body.dataset.poster || loop * 0.6)); return; }
+    const speed = +(q.get('speed') || 1);
+    let t0 = performance.now(), visible = true, pausedAt = 0;
+    new IntersectionObserver(es => {
+      const v = es[0].isIntersecting;
+      if (!v && visible) pausedAt = performance.now();
+      if (v && !visible) t0 += performance.now() - pausedAt;
+      visible = v;
+    }).observe(document.body);
+    (function frame(now) {
+      if (window.__manual) return;
+      if (visible) render(((now - t0) * speed) % loop);
+      requestAnimationFrame(frame);
+    })(t0);
+  }
+
+  window.A = { at, render, show, hide, type, count, set, cls, text, run, S, $, $$, ease, lerp, clamp };
+})();
+
+</script>
+<script>
+// ---------- Northwind coffee bag, drawn as a studio packshot ----------
+function bag(body, label, roast, note, id) {
+  return `<svg viewBox="0 0 200 200" preserveAspectRatio="xMidYMid meet"><defs>
+    <linearGradient id="sh${id}" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".38"/><stop offset=".18" stop-color="#000" stop-opacity=".05"/><stop offset=".42" stop-color="#fff" stop-opacity=".14"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/><stop offset=".86" stop-color="#000" stop-opacity=".12"/><stop offset="1" stop-color="#000" stop-opacity=".42"/></linearGradient>
+    <linearGradient id="vt${id}" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity=".18"/><stop offset=".12" stop-color="#000" stop-opacity="0"/><stop offset=".9" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".22"/></linearGradient>
+    <radialGradient id="fl${id}" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#5a3a22" stop-opacity=".35"/><stop offset="1" stop-color="#5a3a22" stop-opacity="0"/></radialGradient></defs>
+    <ellipse cx="100" cy="181" rx="64" ry="9" fill="url(#fl${id})"/>
+    <path d="M58 34 H142 L148 176 Q100 182 52 176 Z" fill="${body}"/>
+    <path d="M58 34 H142 L148 176 Q100 182 52 176 Z" fill="url(#sh${id})"/>
+    <path d="M58 34 H142 L148 176 Q100 182 52 176 Z" fill="url(#vt${id})"/>
+    <rect x="57" y="22" width="86" height="16" rx="1.5" fill="${body}"/><rect x="57" y="22" width="86" height="16" fill="url(#sh${id})"/>
+    ${Array.from({length: 20}, (_, i) => `<rect x="${59 + i * 4.2}" y="23" width="1.4" height="14" fill="#000" opacity=".16"/>`).join('')}
+    <rect x="57" y="37" width="86" height="2" fill="#000" opacity=".22"/>
+    <circle cx="100" cy="56" r="5" fill="#000" opacity=".18"/><circle cx="100" cy="56" r="2.4" fill="#000" opacity=".2"/>
+    <rect x="70" y="78" width="60" height="74" rx="3" fill="${label}"/>
+    <rect x="70" y="78" width="60" height="74" rx="3" fill="url(#sh${id})" opacity=".5"/>
+    <circle cx="100" cy="91" r="5" fill="#e4572e"/><rect x="99.2" y="87" width="1.6" height="8" rx=".8" fill="#1e1e1e" transform="rotate(18 100 91)"/>
+    <text x="100" y="106" text-anchor="middle" font-family="Georgia,serif" font-size="6.2" letter-spacing="1.6" font-weight="700" fill="#1e1e1e">NORTHWIND</text>
+    <line x1="84" y1="111" x2="116" y2="111" stroke="#1e1e1e" stroke-width=".5" opacity=".4"/>
+    <text x="100" y="123" text-anchor="middle" font-family="Georgia,serif" font-size="9" fill="#151515">${roast}</text>
+    <text x="100" y="133" text-anchor="middle" font-family="Helvetica,Arial" font-size="4.2" letter-spacing=".9" fill="#6c6a67">${note}</text>
+    <text x="100" y="145" text-anchor="middle" font-family="Helvetica,Arial" font-size="3.8" letter-spacing="1" fill="#6c6a67">12 OZ · WHOLE BEAN</text>
+  </svg>`;
+}
+const BAG_HOLIDAY = id => `<div class="packbg">${bag('#1e1e1e', '#f1efec', 'Holiday Blend', 'CHERRY · COCOA · SPICE', id)}</div>`;
+const BAG_ESPRESSO = id => `<div class="packbg">${bag('#1f1d1b', '#e9d3b4', 'House Espresso', 'CARAMEL · DARK CHOCOLATE', id)}</div>`;
+const ICON = d => `<svg viewBox="0 0 24 24" fill="none" stroke="#e4572e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;
+
+const HEADER = `<div class="sec"><div class="sk shimmer"></div><div class="ct e-bar">NEW MEMBERS: FIRST WEEK FREE</div></div>
+  <div class="sec"><div class="sk shimmer" style="background-color:#e2dfda"></div><div class="ct e-head"><div class="e-logo">IRON & OAK</div><div class="e-nav"><span>CLASSES</span><span>COACHING</span><span>PRICING</span></div></div></div>`;
+const FOOT = `<div class="sec"><div class="ct e-foot"><span>Iron & Oak Gym · Denver, CO · A client of Fieldnote Studio</span><span>Unsubscribe</span></div></div>`;
+const S = (inner, sk = '') => `<div class="sec"><div class="sk shimmer" style="${sk}"></div><div class="ct">${inner}</div></div>`;
+const CTA = t => `<span class="cta"><span class="or"></span><span class="ring"></span><span>${t}</span></span>`;
+const EMAILS = [
+  {ln: 'Welcome', day: 'Day 0', html: HEADER +
+    S(`<img class="e-img" src="img/u1534438327276-14e5300c3a48.jpg" style="height:400px" alt="">`, 'background-color:#e2dfda') +
+    S(`<div class="e-txt"><div class="e-eb">YOUR FREE WEEK STARTS NOW</div><h1 class="e-h">Welcome to Iron & Oak.</h1><p class="e-p">Come to any class this week. A coach will show you around on your first visit.</p></div>`) +
+    S(`<div class="e-code"><b>FREEWEEK</b><small>SHOW AT THE DESK</small></div><div class="e-ctaw">${CTA('Pick a class →')}</div>`) +
+    S(`<div class="e-props"><div>${ICON('<path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/>')}<b>Real coaches</b>On every floor</div><div>${ICON('<path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="17.5" r="1.6"/><circle cx="17" cy="17.5" r="1.6"/>')}<b>Open 5 AM</b>Until 11 PM</div><div>${ICON('<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/>')}<b>No contracts</b>Cancel anytime</div></div>`) + FOOT},
+  {ln: 'Check-in', day: 'Day 3', html: HEADER +
+    S(`<div class="e-txt" style="padding-top:46px"><div class="e-eb">HOW’S YOUR WEEK GOING?</div><h1 class="e-h">Three days in. Keep it up.</h1><p class="e-p">Most members find their favorite class by day four. Try Strength 101 next.</p></div>`) +
+    S(`<div class="e-item"><div class="tile"><img src="img/u1517836357463-d25dfeac3438.jpg" alt=""></div><div><h4>Strength 101</h4><div class="m">45 min · Beginner · Tue and Thu</div><div class="pr"><b>Free</b><span class="qty">Qty 1</span></div></div></div>`) +
+    S(`<div class="e-ctaw">${CTA('Book Strength 101 →')}<div class="e-note">Still part of your free week.</div></div>`) +
+    S(`<div class="e-rev"><div class="stars">★★★★★</div><q>The coaches made me feel at home on day one. I’m stronger than ever.</q><small>Jess T. · Member</small></div>`) +
+    S(`<div class="e-strip"><img class="e-img" src="img/u1599058917212-d750089bc07e.jpg" style="height:250px" alt=""><span>Bring a friend for free</span></div>`, 'background-color:#2a2522') + FOOT},
+  {ln: 'Membership', day: 'Day 6', html: HEADER +
+    S(`<img class="e-img" src="img/u1599058917212-d750089bc07e.jpg" style="height:250px" alt="">`, 'background-color:#e2dfda') +
+    S(`<div class="e-txt" style="padding-top:34px"><div class="e-eb">BECOME A MEMBER</div><h1 class="e-h" style="font-size:40px;margin:0">Keep the momentum going.</h1></div>`) +
+    S(`<div class="e-grid"><div class="p"><div class="tw"><div class="tile"><img src="img/u1534438327276-14e5300c3a48.jpg" alt=""></div><span class=e-badge>BEST</span></div><h5>All access</h5><div class="r"><span><span class="s">★★★★★</span> 1.3k</span><b>$79</b></div></div><div class="p"><div class="tw"><div class="tile"><img src="img/u1517836357463-d25dfeac3438.jpg" alt=""></div></div><h5>Classes only</h5><div class="r"><span><span class="s">★★★★★</span> 870</span><b>$59</b></div></div><div class="p"><div class="tw"><div class="tile"><img src="img/u1599058917212-d750089bc07e.jpg" alt=""></div></div><h5>Coaching add-on</h5><div class="r"><span><span class="s">★★★★★</span> 410</span><b>$40</b></div></div><div class="p"><div class="tw"><div class="tile"><img src="img/u1571019613454-1cb2f99b2d8b.jpg" alt=""></div></div><h5>Off-peak</h5><div class="r"><span><span class="s">★★★★★</span> 320</span><b>$39</b></div></div></div>`) +
+    S(`<div class="e-ctaw">${CTA('Join Iron & Oak →')}</div>`) + FOOT},
+];
+
+const canvas = document.getElementById('canvas');
+const cols = EMAILS.map((m, i) => {
+  const c = document.createElement('div'); c.className = 'col h';
+  c.style.left = (42 + i * 250) + 'px';
+  c.innerHTML = `<div class="lab"><span>${m.ln}</span><span class="st"><span class="chip w"><i class="spin"></i>Writing</span><span class="chip green done h"><i class="ic">${ICONS.check}</i>Ready</span></span></div>
+    <div class="mail"><div class="em">${m.html}</div><div class="glow"></div></div>`;
+  canvas.insertBefore(c, document.getElementById('tl'));
+  const d = document.createElement('div'); d.className = 'day h'; d.style.left = (42 + i * 250 + 114) + 'px';
+  d.innerHTML = `<span class="chip"><i class="ic">${ICONS.clock}</i><b>${m.day}</b></span>`;
+  canvas.appendChild(d);
+  return {c, d};
+});
+
+const {show, hide, type, at, set, text, $, $$} = A;
+const SS = A.S;
+const LOOP = 15000;
+
+// 1. Prompt
+at(350, 0, () => SS.css($('#ph'), {display: 'none'}));
+const tEnd = type('#typed', 'For my client Iron & Oak: build a free-week flow. A welcome, a check-in, then the membership offer.', 350, 46);
+at(tEnd + 150, 0, () => { SS.text($('#typed'), ''); SS.css($('#ph'), {display: 'inline'}); });
+show('#b1', tEnd + 150, 380, {y: 8});
+show('#think', tEnd + 450, 250, {y: 4});
+hide('#think', tEnd + 1000, 150);
+at(tEnd + 1000, 0, () => SS.css($('#think'), {display: 'none'}));
+show('#a1', tEnd + 1050, 380, {y: 6});
+show('#prog', tEnd + 1400, 420, {y: 8});
+
+// 2. Emails appear as skeletons, then fill section by section
+const C0 = tEnd + 1300;
+hide('#empty', C0 - 300, 350, {y: -6});
+const STEP = 150;
+let allDone = 0;
+cols.forEach(({c}, i) => {
+  show(c, C0 + i * 140, 520, {y: 18, scale: .97});
+  const secs = [...c.querySelectorAll('.sec')];
+  const base = C0 + 650 + i * 1000;
+  secs.forEach((s, k) => {
+    const ct = s.querySelector('.ct'), sk = s.querySelector('.sk');
+    show(ct, base + k * STEP, 420, {y: 8});
+    if (sk) hide(sk, base + k * STEP + 120, 300);
+  });
+  const glow = c.querySelector('.glow');
+  at(base - 100, 300, p => SS.css(glow, {opacity: p}));
+  const done = base + secs.length * STEP + 150;
+  at(done, 500, p => SS.css(glow, {opacity: 1 - p}), 'inOut');
+  hide(c.querySelector('.st .w'), done, 160);
+  show(c.querySelector('.st .done'), done + 80, 320, {y: 0, scale: .8, ease: 'back'});
+  hide('#pw' + (i + 1), done, 160);
+  show('#pd' + (i + 1), done + 80, 320, {y: 0, scale: .8, ease: 'back'});
+  at(done, 450, p => SS.css($('#pbar'), {width: (A.lerp(i, i + 1, p) / 3 * 100) + '%'}));
+  text('#pc', done, `${i + 1} of 3 done`);
+  allDone = Math.max(allDone, done);
+});
+
+// 3. Edit in chat: buttons turn orange
+at(allDone + 450, 0, () => SS.css($('#ph'), {display: 'none'}));
+const t2 = type('#typed', 'Make the buttons red.', allDone + 450, 30);
+at(t2 + 180, 0, () => { SS.text($('#typed'), ''); SS.css($('#ph'), {display: 'inline'}); });
+show('#b2', t2 + 180, 380, {y: 8});
+const R0 = t2 + 600;
+cols.forEach(({c}, i) => {
+  const or = c.querySelector('.or'), ring = c.querySelector('.ring'), cta = c.querySelector('.cta');
+  at(R0 + i * 160, 380, p => SS.css(or, {opacity: p}));
+  at(R0 + i * 160, 750, p => SS.css(ring, {opacity: (1 - p) * .9, transform: `scale(${1 + p * .25})`}), 'out');
+  at(R0 + i * 160, 380, p => SS.css(cta, {transform: `scale(${1 + Math.sin(p * Math.PI) * .06})`}), 'linear');
+});
+show('#a2', R0 + 600, 380, {y: 6});
+
+// 4. It becomes a live flow
+const F0 = R0 + 1250;
+show('#flowtag', F0, 420, {y: -6});
+at(F0 + 200, 900, p => SS.css($('#tlline'), {'clip-path': `inset(0 ${100 - p * 100}% 0 0)`}), 'inOut');
+cols.forEach(({d}, i) => show(d, F0 + 250 + i * 300, 380, {y: 6, scale: .9, ease: 'back'}));
+at(F0 + 1250, 1500, p => SS.css($('#tldot'), {opacity: p < .06 ? p / .06 : p > .94 ? (1 - p) / .06 : 1, left: (p * 500 - 6) + 'px'}), 'inOut');
+show('#live', F0 + 1400, 360, {x: -6, y: 0});
+
+// 5. Clear for the loop
+const OUT = LOOP - 900;
+[...cols.map(o => o.c), ...cols.map(o => o.d), '#flowtag', '#tl', '#b1', '#a1', '#prog', '#b2', '#a2'].forEach(el => at(OUT, 600, p => SS.css($(el), {opacity: 1 - p}), 'inOut'));
+show('#empty', OUT + 350, 500, {y: 8});
+
+A.run(LOOP);
+</script>
+</body>
+</html>
