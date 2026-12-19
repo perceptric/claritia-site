@@ -3,6 +3,7 @@ tokens and green, and a pinned list of verbs that shows Tia doing each one. Not 
 Names and numbers on it are samples. Run: python3 tools/sample.py"""
 import pathlib
 
+import sample_scenes
 import shell
 
 ROOT = shell.ROOT
@@ -28,6 +29,21 @@ ICONS = """<svg width="0" height="0" style="position:absolute" aria-hidden="true
   <symbol id="sp-ig" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="3.8"/><path d="M17 7v.01"/></symbol>
   <symbol id="sp-x" viewBox="0 0 24 24"><path d="M4.5 4.5l15 15M19.5 4.5l-15 15"/></symbol>
   <symbol id="sp-lock" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></symbol>
+  <symbol id="sp-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/></symbol>
+  <symbol id="sp-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="sp-chev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
+  <symbol id="sp-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></symbol>
+  <symbol id="sp-flow" viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.5 6H14a3 3 0 0 1 3 3v6.5"/></symbol>
+  <symbol id="sp-star" viewBox="0 0 24 24"><path d="M12 4l2.4 5 5.4.6-4 3.7 1.1 5.3L12 16l-4.9 2.6 1.1-5.3-4-3.7 5.4-.6z"/></symbol>
+  <symbol id="sp-pen" viewBox="0 0 24 24"><path d="M4 20l4-1 11-11-3-3L5 16zM14 6l3 3"/></symbol>
+  <symbol id="sp-bell" viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15zM10 20h4"/></symbol>
+  <symbol id="sp-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.5 3.5 5.3 3.5 8.5s-1.1 6-3.5 8.5c-2.4-2.5-3.5-5.3-3.5-8.5s1.1-6 3.5-8.5z"/></symbol>
+  <symbol id="sp-like" viewBox="0 0 24 24"><path d="M7 11v9H4v-9zM7 11l4-7c1.5 0 2.5 1 2.2 2.6L12.6 10H19a1.5 1.5 0 0 1 1.5 1.8l-1.4 6.6A2 2 0 0 1 17.1 20H7"/></symbol>
+  <symbol id="sp-chat" viewBox="0 0 24 24"><path d="M4 6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-7l-5 4v-4H6a2 2 0 0 1-2-2z"/></symbol>
+  <symbol id="sp-repost" viewBox="0 0 24 24"><path d="M5 10V8a2 2 0 0 1 2-2h11M15 3l3 3-3 3M19 14v2a2 2 0 0 1-2 2H6M9 21l-3-3 3-3"/></symbol>
+  <symbol id="sp-send" viewBox="0 0 24 24"><path d="M21 3L10 14M21 3l-7 18-4-7-7-4z"/></symbol>
+  <symbol id="sp-heart" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.2 4.3 4.3 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10z"/></symbol>
+  <symbol id="sp-save" viewBox="0 0 24 24"><path d="M6 4h12v17l-6-4.5L6 21z"/></symbol>
 </svg>"""
 
 
@@ -35,102 +51,8 @@ def i(name: str, cls: str = "i") -> str:
     return f'<svg class="{cls}" aria-hidden="true"><use href="#sp-{name}"/></svg>'
 
 
-def rail(on: str) -> str:
-    items = ["home", "spark", "users", "mail", "social", "form", "chart", "gear"]
-    return '<div class="sp-rail" aria-hidden="true">' + "".join(
-        f'<svg class="i{" is-on" if n == on else ""}"><use href="#sp-{n}"/></svg>' for n in items) + "</div>"
-
-
-def window(on: str, crumb: str, body: str) -> str:
-    return f"""<div class="sp-app">{rail(on)}<div class="sp-app__main"><div class="sp-crumb">{crumb}</div><div class="sp-app__body">{body}</div></div></div>"""
-
-
-def tia(ask: str, did: str, steps: str, say: str) -> str:
-    return f"""<div class="sp-tia"><div class="sp-tia__top">Tia</div><div class="sp-tia__chat">
-<p class="sp-you">{ask}</p>
-<p class="sp-did">{i("check")}<b>{did}</b><em>{steps}</em></p>
-<p class="sp-tia__say">{say}</p></div>
-<div class="sp-tia__box"><span>Ask Tia</span><span class="sp-send">{i("up")}</span></div></div>"""
-
-
 def li(icon: str, name: str, meta: str, tag: str, tone: str = "") -> str:
     return f'<div class="sp-li">{i(icon)}<span>{name}<span class="sp-mu">{meta}</span></span><span class="sp-tag{tone}">{tag}</span></div>'
-
-
-# The five verbs. Each: number, verb, the sentence, the app window, Tia's side.
-STEPS = [
-    ("Plan",
-     "Turn one goal into a <u>campaign</u> across email, social and your website.",
-     window("spark", 'Campaigns <span>›</span> <b>Spring launch</b>',
-            '<p class="sp-t">Spring launch</p><p class="sp-mu">Goal: 200 sign-ups by April 30</p><div class="sp-list">'
-            + li("mail", "Launch email", "Apr 2", "Draft")
-            + li("in", "LinkedIn post", "Apr 2", "Draft")
-            + li("ig", "Instagram carousel", "Apr 3", "Draft")
-            + li("page", "Landing page", "/spring", "Draft")
-            + li("mail", "Reminder email", "Apr 9", "Draft")
-            + li("mail", "Newsletter feature", "Apr 16", "Draft")
-            + "</div>"),
-     tia("We launch the new plan on April 2. Plan a campaign that gets 200 sign-ups.",
-         "Planned Spring launch", "4 steps",
-         "Done. Two emails, three posts and a landing page. Each one is a draft until you approve it.")),
-    ("Write",
-     "Draft every <u>email</u> and post in your brand voice, from your own notes.",
-     window("mail", 'Email <span>›</span> <b>Launch email</b>',
-            '<dl class="sp-kv"><dt>Subject</dt><dd>The new plan is here</dd><dt>Test</dt><dd>Your team just got two more hours a week</dd><dt>From</dt><dd>Maya at Acme</dd></dl>'
-            '<div class="sp-mail"><p class="sp-t">Meet the new Team plan</p><p>Last month you told us the same thing: posting every day takes too long. So we fixed it.</p>'
-            '<p>The Team plan writes, schedules and reports on your posts, so you can get back to the work only you can do.</p><span class="sp-mail__btn">See the plan</span></div>'),
-     tia("Write the launch email. Keep it short, like our last newsletter.",
-         "Wrote Launch email", "3 steps",
-         "I used your voice notes and the prices on your pricing page. There are two subject lines to test.")),
-    ("Post",
-     "Schedule posts to <u>LinkedIn, Instagram and X</u> from one calendar.",
-     window("social", 'Social <span>›</span> <b>LinkedIn post</b>',
-            '<div class="sp-post"><div class="sp-post__bar"><span>Scheduled for Apr 2, 9:00 AM</span><span>412 / 3,000</span></div>'
-            '<div class="sp-post__in"><div class="sp-post__who"><span class="sp-av">A</span><span><b>Acme</b><br><span class="sp-mu">2,480 followers</span></span></div>'
-            '<div class="sp-post__art"><b>Same team. Twice the posts.</b><small>The Team plan, out April 2</small></div>'
-            '<p style="margin-top:10px">Most teams post less than they want to. The new Team plan writes the first draft for you.</p></div></div>'),
-     tia("Turn the launch email into a LinkedIn post and an Instagram carousel.",
-         "Scheduled 2 posts", "2 steps",
-         "Both go out on April 2, at the hours your followers are most active.")),
-    ("Send",
-     "Send <u>newsletters</u> and follow-ups to the right people, at the right time.",
-     window("mail", 'Email <span>›</span> <b>Launch email</b> <span>›</span> Send',
-            '<p class="sp-t">Ready to send</p><dl class="sp-kv"><dt>To</dt><dd>Newsletter readers who opened in the last 90 days</dd>'
-            '<dt>People</dt><dd>3,106</dd><dt>When</dt><dd>Apr 2, at each reader\'s best hour</dd><dt>Checks</dt><dd><span class="sp-tag sp-tag--g">Links work</span> <span class="sp-tag sp-tag--g">Domain signed</span></dd></dl>'
-            '<div class="sp-list">' + li("check", "Approved by Maya", "Mar 30", "Done", " sp-tag--g") + li("cal", "Sends in", "2 days", "Scheduled", " sp-tag--b") + "</div>"),
-     tia("Send it to newsletter readers who opened in the last 90 days.",
-         "Scheduled Launch email", "2 steps",
-         "3,106 people. Each one gets it at the hour they usually open email.")),
-    ("Learn",
-     "See what <u>worked</u>, and let Tia carry it into the next campaign.",
-     window("chart", 'Campaigns <span>›</span> <b>Spring launch</b> <span>›</span> Results',
-            '<p class="sp-t">Spring launch</p><p class="sp-mu">April 2 to April 30</p>'
-            '<div class="sp-nums"><div class="sp-num"><span class="sp-mu">Sign-ups</span><b>212</b></div><div class="sp-num"><span class="sp-mu">Opens</span><b>48%</b></div><div class="sp-num"><span class="sp-mu">Clicks</span><b>6.1%</b></div></div>'
-            '<div class="sp-bars" aria-hidden="true">' + "".join(f'<i style="height:{h}%"{" class=is-hi" if h > 80 else ""}></i>' for h in [22, 30, 86, 64, 40, 34, 52, 92, 58, 38, 30, 26]) + "</div>"),
-     tia("How did the launch do?",
-         "Read 5 reports", "3 steps",
-         "212 sign-ups, just over the goal. The LinkedIn post brought in 38% of them, so I moved it first in next month's plan.")),
-]
-
-
-def verbs() -> str:
-    names = "".join(
-        f'<button type="button" class="sp-verb{" is-on" if n == 0 else ""}"><small>0{n + 1}</small><b>{v}</b></button>'
-        for n, (v, *_rest) in enumerate(STEPS))
-    steps = "".join(
-        f"""<div class="sp-step{" is-on" if n == 0 else ""}"><p class="sp-step__m"><small>0{n + 1}</small>{v}</p><p class="sp-step__say">{say}</p><div class="sp-shot">{app}{side}</div></div>"""
-        for n, (v, say, app, side) in enumerate(STEPS))
-    return f"""<section class="sp-sec sp-verbs" id="how" aria-labelledby="how-h">
-<div class="sp-frame">
-<div class="sp-verbs__head"><h2 class="sp-h2 sp-h2--xl" id="how-h">One agent for every email and every post.</h2>
-<p class="sp-lead">Tell Tia what you want. It plans the campaign, writes each piece, sends it at the right time and learns from what happened. Nothing goes live until you approve it.</p></div>
-<div class="sp-verbs__track"><div class="sp-verbs__pin">
-<nav class="sp-verblist" aria-label="What Tia does">{names}</nav>
-<div class="sp-steps">{steps}</div>
-</div></div>
-<p class="sp-note">Sample company. Names and numbers in these pictures are samples.</p>
-</div>
-</section>"""
 
 
 def acc(items: list[tuple[str, str]]) -> str:
@@ -233,7 +155,7 @@ MAIN = f"""{ICONS}
 <p class="sp-say">Your team’s most valuable asset is how your brand actually sounds. <span class="sp-tone">Claritia learns that voice so every time you send an email or a post, every campaign and every channel gets better.</span></p>
 </div></section>
 
-{verbs()}
+{sample_scenes.section()}
 
 <section class="sp-sec sp-sec--bg" aria-labelledby="voice-h"><div class="sp-frame">
 <div class="sp-split">
@@ -326,9 +248,9 @@ page = shell.head(
     "Claritia: the agentic marketing platform for email and social",
     "Plan, write and send every email and social post with Tia, an AI agent that knows your business.",
     "/sample",
-    '<meta name="robots" content="noindex">\n<link rel="stylesheet" href="/assets/sample.css?v=1">\n',
+    '<meta name="robots" content="noindex">\n<link rel="stylesheet" href="/assets/sample.css?v=2">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=3">\n',
     og=False,
-) + "\n" + shell.body(MAIN, '<script src="/assets/sample.js?v=1" defer></script>\n').replace('<body>', '<body class="home sp-page">', 1)
+) + "\n" + shell.body(MAIN, '<script src="/assets/sample.js?v=2" defer></script>\n').replace('<body>', '<body class="home sp-page">', 1)
 
 out = ROOT / "sample" / "index.html"
 out.parent.mkdir(exist_ok=True)
