@@ -91,7 +91,7 @@ Conditional logic, page skips, calculations and booking inside the form are on t
 
 - **One flow from form to meeting:** No separate scheduler or spreadsheet to keep in sync.
 - **Logic and calculations at $0:** Quote and score forms work on the free plan.
-- **Free teammates:** People who only build forms, edit workflows or read results don't need a seat.
+- **Seat pricing:** Every teammate in your workspace is a seat.
 
 ### Cons
 
@@ -101,7 +101,7 @@ Conditional logic, page skips, calculations and booking inside the form are on t
 
 ### Price and plans
 
-You can start on the free plan with no card. Paid plans are priced per seat, and a seat is a teammate people can book a meeting with.
+You can start on the free plan with no card. Paid plans are priced per seat, and every teammate in your workspace is a seat.
 
 - **Free:** $0 for 1 seat and 250 submissions a month.
 - **Starter:** $15 a seat a month ($12 billed yearly). Adds Stripe payments, e-signatures and integrations.

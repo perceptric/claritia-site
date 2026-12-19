@@ -89,7 +89,7 @@ It picks up where Google Forms stops. You can import your Google Forms on the fr
 
 - **Easy move:** Your Google Forms come across for free.
 - **Logic for free:** Conditional logic and calculations are on every plan.
-- **Fair seat pricing:** Teammates who only build forms or read answers are free.
+- **Seat pricing:** Every teammate in your workspace is a seat.
 
 ### Cons
 
@@ -99,7 +99,7 @@ It picks up where Google Forms stops. You can import your Google Forms on the fr
 
 ### Price and plans
 
-You can start on the free plan with no card. Paid plans are priced per seat, and a seat is a teammate people can book a meeting with.
+You can start on the free plan with no card. Paid plans are priced per seat, and every teammate in your workspace is a seat.
 
 - **Free:** $0 for 1 seat and 250 submissions a month, with Google Forms import.
 - **Starter:** $15 a seat a month ($12 billed yearly), with 2,000 submissions a month. Adds your own brand, Google Sheets and CRMs like HubSpot and Pipedrive.

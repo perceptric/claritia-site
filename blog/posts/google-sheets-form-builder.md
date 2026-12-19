@@ -91,7 +91,7 @@ Its [Google Sheets integration](/integrations/google-sheets) adds a row for each
 
 - **More than a sheet:** The same fill can go to HubSpot, Slack and your sheet at once.
 - **Safe sync:** No lost answers and no double rows.
-- **Free teammates:** People who only build forms or read answers don't need a seat.
+- **Seat pricing:** Every teammate in your workspace is a seat.
 
 ### Cons
 
@@ -100,7 +100,7 @@ Its [Google Sheets integration](/integrations/google-sheets) adds a row for each
 
 ### Price and plans
 
-You can start on the free plan with no card. Paid plans are priced per seat, and a seat is a teammate people can book a meeting with.
+You can start on the free plan with no card. Paid plans are priced per seat, and every teammate in your workspace is a seat.
 
 - **Free:** $0 for 1 seat and 250 submissions a month, with CSV export.
 - **Starter:** $15 a seat a month ($12 billed yearly). Adds Google Sheets, Airtable, Notion and CRMs.

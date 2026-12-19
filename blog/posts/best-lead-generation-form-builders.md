@@ -87,7 +87,7 @@ A visitor books in the same flow and gets a confirmation email with a calendar i
 
 - **One step from form to meeting:** The lead fills in the form and books a time in the same flow.
 - **Spam control for free:** Every spam check is on the free plan.
-- **Fair seat pricing:** Teammates who only build forms or read answers are free.
+- **Seat pricing:** Every teammate in your workspace is a seat.
 
 ### Cons
 
@@ -96,7 +96,7 @@ A visitor books in the same flow and gets a confirmation email with a calendar i
 
 ### Price and plans
 
-You can start on the free plan with no card. Paid plans are priced per seat, and a seat is a teammate people can book a meeting with.
+You can start on the free plan with no card. Paid plans are priced per seat, and every teammate in your workspace is a seat.
 
 - **Free:** $0 for 1 seat and 250 submissions a month.
 - **Starter:** $15 a seat a month ($12 billed yearly). Adds HubSpot and other CRMs, Stripe payments and the next-day follow-up.

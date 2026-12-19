@@ -87,7 +87,7 @@ Its free plan gives you unlimited forms and 250 submissions a month, and each fo
 
 - **Free forms that book calls:** The free plan books a meeting inside the form.
 - **Unlimited forms:** No cap on how many forms you build.
-- **Free teammates:** Teammates who only build forms or read answers are free.
+- **Seat pricing:** Every teammate in your workspace is a seat.
 
 ### Cons
 
@@ -96,7 +96,7 @@ Its free plan gives you unlimited forms and 250 submissions a month, and each fo
 
 ### Price and plans
 
-You can start on the free plan with no card. Paid plans are priced per seat, and a seat is a teammate people can book a meeting with.
+You can start on the free plan with no card. Paid plans are priced per seat, and every teammate in your workspace is a seat.
 
 - **Free:** $0 for 1 seat and 250 submissions a month.
 - **Starter:** $15 a seat a month ($12 billed yearly). Adds 2,000 submissions a month, HubSpot, e-signatures and Stripe payments.

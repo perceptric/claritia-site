@@ -156,7 +156,7 @@ Both tools stop when a lead hits submit. A Claritia form can go one step further
 What it adds for each group:
 
 - **For Google Forms users:** You can [import a Google Form](/integrations/google-forms) on the free plan by pasting its link. Your Google Form isn't changed.
-- **For Jotform users:** Unlimited forms on every plan, and teammates who only build forms or read answers are free.
+- **For Jotform users:** Unlimited forms on every plan.
 - **For both:** Conditional logic, calculations and hidden fields for UTM tags on the free plan. Stripe payments and e-signatures start on Starter.
 
 ![A Claritia thank-you screen that opens the right rep's calendar after the form is sent](/assets/blog/ui/ui-meetings-thank-you-screen.webp)

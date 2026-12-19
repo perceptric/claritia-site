@@ -94,7 +94,7 @@ It works differently from a classic drag and drop builder. Tia, the AI form buil
 
 - **Fast first draft:** A full form from one sentence.
 - **Logic for free:** Conditional logic and calculations are on every plan.
-- **Fair seat pricing:** Teammates who only build forms or read answers are free.
+- **Seat pricing:** Every teammate in your workspace is a seat.
 
 ### Cons
 
@@ -103,7 +103,7 @@ It works differently from a classic drag and drop builder. Tia, the AI form buil
 
 ### Price and plans
 
-You can start on the free plan with no card. Paid plans are priced per seat, and a seat is a teammate people can book a meeting with.
+You can start on the free plan with no card. Paid plans are priced per seat, and every teammate in your workspace is a seat.
 
 - **Free:** $0 for 1 seat and 250 submissions a month.
 - **Starter:** $15 a seat a month ($12 billed yearly). Adds e-signatures, Stripe payments and HubSpot.

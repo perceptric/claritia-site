@@ -148,7 +148,7 @@ If Fillout's plans don't fit, we compared other options in [the best Typeform al
 - **Pro:** $39 a seat a month ($31 billed yearly). Adds 5,000 submissions, routing by answer, round robin and removes Claritia branding.
 - **Business:** $79 a seat a month ($63 billed yearly). Adds unlimited submissions, partial answers, drop-off by question, your own domain and Salesforce.
 
-To be fair, Fillout gives more free responses than Claritia (1,000 a month against 250), and Fillout charges a flat fee while Claritia charges per seat. Teammates who only build forms or read answers are free on Claritia. It's a newer tool with a smaller app marketplace, and its Zapier and Make apps aren't listed yet. See all [form features](/products/forms).
+To be fair, Fillout gives more free responses than Claritia (1,000 a month against 250), and Fillout charges a flat fee while Claritia charges per seat. It's a newer tool with a smaller app marketplace, and its Zapier and Make apps aren't listed yet. See all [form features](/products/forms).
 
 ## Questions
 

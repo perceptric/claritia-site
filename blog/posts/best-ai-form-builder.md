@@ -89,7 +89,7 @@ Tia, its AI form builder, works on every plan. The forms it makes can use condit
 
 - **AI on the free plan:** Tia and 100 AI credits come with the free plan.
 - **One step from form to meeting:** The lead fills in the form and books a time in the same flow.
-- **Fair seat pricing:** Teammates who only build forms or read answers are free.
+- **Seat pricing:** Every teammate in your workspace is a seat.
 
 ### Cons
 
@@ -98,7 +98,7 @@ Tia, its AI form builder, works on every plan. The forms it makes can use condit
 
 ### Price and plans
 
-You can start on the free plan with no card. Paid plans are priced per seat, and a seat is a teammate people can book a meeting with.
+You can start on the free plan with no card. Paid plans are priced per seat, and every teammate in your workspace is a seat.
 
 - **Free:** $0 for 1 seat, 250 submissions a month and 100 AI credits.
 - **Starter:** $15 a seat a month ($12 billed yearly). Adds 500 AI credits, HubSpot, e-signatures and Stripe payments.

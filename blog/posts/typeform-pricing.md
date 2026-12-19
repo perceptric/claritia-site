@@ -143,7 +143,7 @@ If Typeform's response limits don't fit your traffic, we compared other tools in
 
 *This Claritia form adds up the price as people answer, then takes a deposit with Stripe.*
 
-Teammates who only build forms or read answers don't need a seat. Claritia is newer, with a smaller app marketplace than Typeform, and its Zapier and Make apps aren't listed yet. On Starter, you can also bring [Typeform answers into Claritia](/integrations/typeform) while you move. See all [form features](/products/forms).
+Claritia is newer, with a smaller app marketplace than Typeform, and its Zapier and Make apps aren't listed yet. On Starter, you can also bring [Typeform answers into Claritia](/integrations/typeform) while you move. See all [form features](/products/forms).
 
 ## Questions
 

@@ -12,7 +12,7 @@ Every plan below Enterprise is for a single user, and each plan caps how many fo
 
 A good Jotform alternative lets your whole team build forms and keep as many as they need, at a fair price.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build unlimited forms with your whole team, since teammates who only build forms or read answers are free.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build unlimited forms with your whole team.
 
 Below, we compare 8 Jotform alternatives by users, form limits and price.
 
@@ -68,7 +68,7 @@ Price is only part of it. Five checks tell you more:
 
 It builds forms from a sentence or one of 840 templates, opens the right person's calendar the moment the form is sent, routes each lead by its answers, and drafts follow-up emails in your brand's voice for you to approve.
 
-Teammates who only build forms or read answers are free on every plan. A seat is only for a teammate people can book meetings with.
+A seat is one teammate in your workspace. Every teammate who signs in is a seat.
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
@@ -77,7 +77,7 @@ Teammates who only build forms or read answers are free on every plan. A seat is
 ### Key features
 
 - **Unlimited forms:** On every plan, free included.
-- **Free form builders:** Teammates who only build forms or read answers don't need a seat.
+- **Seat pricing:** Every teammate in your workspace is a seat.
 - **Core fields for free:** File uploads and conditional logic on the free plan, with Stripe payments and e-signatures from Starter.
 - **Templates and styles:** 840 templates and 18 form styles to replace your Jotform layouts.
 - **Booking inside the form:** The right person's calendar opens as soon as the form is sent.
@@ -101,7 +101,7 @@ Teammates who only build forms or read answers are free on every plan. A seat is
 
 ### Price and plans
 
-You can start on the free plan with no card. Paid plans are priced per seat, and a seat is a teammate people can book a meeting with.
+You can start on the free plan with no card. Paid plans are priced per seat, and every teammate in your workspace is a seat.
 
 - **Free:** $0 for 1 seat and 250 submissions a month.
 - **Starter:** $15 a seat a month ($12 billed yearly), with 2,000 submissions a month. Adds Stripe payments and e-signatures.

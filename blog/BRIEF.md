@@ -52,8 +52,8 @@ images, no footnotes, no nested lists).
 Claritia is forms, meetings and workflows for small teams: forms that turn visitors into leads, meetings that book them
 with the right person, and workflows that follow up. Tia is its AI form builder. Site: tryclaritia.com.
 
-Prices per seat a month (monthly / billed yearly). A seat is a teammate people can book meetings with; teammates who
-only build forms or read answers are free.
+Prices per seat a month (monthly / billed yearly). A seat is one teammate in the workspace; every teammate who
+signs in is a seat.
 - Free $0: unlimited forms, 250 submissions a month, 1 calendar, 1 meeting type, 100 AI credits.
 - Starter $15 / $12: 2,000 submissions a month, 6 calendars per seat, unlimited meeting types, 500 AI credits.
 - Pro $39 / $31: 5,000 submissions a month, 2,000 AI credits, round robin, team pools, routing.

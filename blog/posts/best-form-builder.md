@@ -86,7 +86,7 @@ Tia, its AI form builder, writes the draft from your sentence, or you can build 
 ### Pros
 
 - **Forms that lead somewhere:** The booking and the follow-up start from the form.
-- **Fair seat pricing:** Only teammates people book meetings with need a seat. Teammates who only build forms or read answers are free.
+- **Seat pricing:** Every teammate in your workspace is a seat.
 - **A lot on the free plan:** Logic, calculations and file uploads cost nothing.
 
 ### Cons
@@ -96,7 +96,7 @@ Tia, its AI form builder, writes the draft from your sentence, or you can build 
 
 ### Price and plans
 
-You can start on the free plan with no card. Paid plans are priced per seat, and a seat is a teammate people can book a meeting with.
+You can start on the free plan with no card. Paid plans are priced per seat, and every teammate in your workspace is a seat.
 
 - **Free:** $0 for 1 seat and 250 submissions a month.
 - **Starter:** $15 a seat a month ($12 billed yearly). Adds HubSpot, e-signatures and Stripe payments.
@@ -393,7 +393,7 @@ Yes. In Claritia, people pick a time inside the form, and the booking lands on G
 
 ### Do you pay for every teammate?
 
-It depends on the tool. Jotform plans below Enterprise are single-user, while Fillout has unlimited seats. In Claritia, only teammates people book meetings with need a seat.
+It depends on the tool. Jotform plans below Enterprise are single-user, while Fillout has unlimited seats. In Claritia, every teammate in your workspace is a seat.
 
 ## Get started
 

@@ -100,7 +100,7 @@ Tia, the AI form builder, drafts the form, and you paste one script tag into you
 
 ### Price and plans
 
-You can start on the free plan with no card. Paid plans are priced per seat, and a seat is a teammate people can book a meeting with.
+You can start on the free plan with no card. Paid plans are priced per seat, and every teammate in your workspace is a seat.
 
 - **Free:** $0 for 1 seat and 250 submissions a month.
 - **Starter:** $15 a seat a month ($12 billed yearly). Adds redirect on completion, custom brand and integrations like HubSpot and Google Sheets.

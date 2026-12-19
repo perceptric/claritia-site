@@ -86,7 +86,7 @@ Its forms come with conditional logic and step skips on the free plan, plus calc
 
 - **Test before you pay:** Step skips and calculations work without a paid plan.
 - **Logic that leads somewhere:** The answers can decide who the lead meets with.
-- **Fair seat pricing:** Teammates who only build forms or read answers are free.
+- **Seat pricing:** Every teammate in your workspace is a seat.
 
 ### Cons
 
@@ -95,7 +95,7 @@ Its forms come with conditional logic and step skips on the free plan, plus calc
 
 ### Price and plans
 
-You can start on the free plan with no card. Paid plans are priced per seat, and a seat is a teammate people can book a meeting with.
+You can start on the free plan with no card. Paid plans are priced per seat, and every teammate in your workspace is a seat.
 
 - **Free:** $0 for 1 seat and 250 submissions a month.
 - **Starter:** $15 a seat a month ($12 billed yearly). Adds HubSpot, e-signatures and Stripe payments.

@@ -166,7 +166,7 @@ If what you really want is for each form to turn a lead into a meeting, neither 
 Why Typeform and Jotform users look at it:
 
 - **Room on free:** Unlimited forms and 250 submissions a month, with conditional logic and calculations.
-- **Seat pricing that fits teams:** You pay for people others can book with. Teammates who only build forms or read answers are free.
+- **Seat pricing:** Every teammate in your workspace is a seat.
 - **Keep Typeform running:** On Starter, Claritia takes in answers from [Typeform](/integrations/typeform), so old forms stay live while you move.
 - **Payments and signatures:** Stripe payments and e-signatures start on Starter.
 

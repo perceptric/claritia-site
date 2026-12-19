@@ -11,16 +11,16 @@ esc = shell.esc
 PLANS = [
     {"id": "free", "name": "Free", "for": "For one person who wants to try it", "m": 0, "y": 0,
      "btn": ("Start free", "https://app.tryclaritia.com/signup", "ghost"),
-     "top": ["Unlimited forms", "250 submissions/month", "1 calendar per seat", "100 AI credits/month", "1,000 workflow emails/month", "AI form builder", "Multi-page forms + progress bar", "Conditional logic and page skips", "Calculations and formulas", "File uploads", "840 form templates", "Meeting booking inside forms", "Google Meet, Teams and Zoom links", "Email reminders a day and an hour before"]},
-    {"id": "starter", "name": "Starter", "for": "For small teams that book calls", "m": 15, "y": 12,
+     "top": ["Unlimited forms", "250 submissions/month", "100 AI credits/month", "1,000 workflow emails/month", "AI form builder", "Multi-page forms + progress bar", "Conditional logic and page skips", "Calculations and formulas", "File uploads", "840 form templates", "Hidden fields (UTM tags, page, referrer)", "Webhooks and CSV export"]},
+    {"id": "starter", "name": "Starter", "for": "For small teams with a CRM", "m": 15, "y": 12,
      "btn": ("Start free", "https://app.tryclaritia.com/signup", "ghost"), "plus": "Free",
-     "top": ["Unlimited forms", "2,000 submissions/month", "6 calendars per seat", "500 AI credits/month", "10,000 workflow emails/month", "Unlimited meeting types", "e-Signatures", "Stripe payment", "Custom brand", "Redirect on completion", "Booking pages for each person and the team", "Group meetings with a guest limit", "Meeting polls", "Paid meetings with Stripe"]},
+     "top": ["Unlimited forms", "2,000 submissions/month", "500 AI credits/month", "10,000 workflow emails/month", "e-Signatures", "Stripe payment", "Custom brand", "Redirect on completion", "HubSpot, Pipedrive and 10 more CRMs", "Slack, Microsoft Teams and Discord", "Your own wording and times for workflow emails"]},
     {"id": "pro", "name": "Pro", "for": "For teams that share leads", "m": 39, "y": 31, "pick": True,
      "btn": ("Start free", "https://app.tryclaritia.com/signup", "primary"), "plus": "Starter",
-     "top": ["5,000 submissions/month", "2,000 AI credits/month", "50,000 workflow emails/month", "Follow-up emails from your own domain", "Remove Claritia branding", "Round robin with weights and priority", "Meetings with everyone free", "Team pools", "Daily and weekly limits for each person", "No-show follow-up with the reschedule link"]},
+     "top": ["5,000 submissions/month", "2,000 AI credits/month", "50,000 workflow emails/month", "Follow-up emails from your own domain", "Remove Claritia branding", "Route by any answer to a person", "Route by past answers", "Routing log"]},
     {"id": "business", "name": "Business", "for": "For busy teams with lots of leads", "m": 79, "y": 63,
      "btn": ("Start free", "https://app.tryclaritia.com/signup", "ghost"), "plus": "Pro",
-     "top": ["Unlimited submissions", "5,000 AI credits/month", "200,000 workflow emails/month", "Your own domain for forms and booking pages", "Partial answers", "Drop-off by question", "Owner first (the person's owner in your CRM)", "Double round robin (one from each of two teams)", "Salesforce", "Chat help"]},
+     "top": ["Unlimited submissions", "5,000 AI credits/month", "200,000 workflow emails/month", "Your own domain for forms", "Partial answers", "Drop-off by question", "Salesforce", "Chat help"]},
 ]
 
 Y, N = True, False
@@ -63,32 +63,7 @@ GROUPS = [
         ("Drop-off by question", [N, N, N, Y]),
         ("A/B testing", [N, N, N, Y], SOON),
         ("Ad pixels", [N, N, N, Y], SOON),
-        ("Your own domain for forms and booking pages", [N, N, N, Y]),
-    ]),
-    ("Meetings", [
-        ("Calendars per seat", ["1", "6", "6", "6"]),
-        ("Meeting types", ["1", "Unlimited", "Unlimited", "Unlimited"]),
-        ("Google Calendar and Outlook", [Y, Y, Y, Y]),
-        ("Google Meet, Teams and Zoom links", [Y, Y, Y, Y]),
-        ("Meeting booking inside forms", [Y, Y, Y, Y]),
-        ("Working hours, buffers, notice and daily caps", [Y, Y, Y, Y]),
-        ("The visitor's time zone and language", [Y, Y, Y, Y]),
-        ("Reschedule and cancel links", [Y, Y, Y, Y]),
-        ("Booking pages for each person and the team", [N, Y, Y, Y]),
-        ("Group meetings with a guest limit", [N, Y, Y, Y]),
-        ("One-off meetings and single-use links", [N, Y, Y, Y]),
-        ("Secret meeting types", [N, Y, Y, Y]),
-        ("Meeting polls", [N, Y, Y, Y]),
-        ("Paid meetings with Stripe", [N, Y, Y, Y]),
-        ("Questions on the booking page", [N, Y, Y, Y]),
-        ("Copy open times into an email", [N, Y, Y, Y]),
-        ("Round robin with weights and priority", [N, N, Y, Y]),
-        ("Meetings with everyone free", [N, N, Y, Y]),
-        ("Team pools", [N, N, Y, Y]),
-        ("Daily and weekly limits for each person", [N, N, Y, Y]),
-        ("Away days", [N, N, Y, Y]),
-        ("Owner first (the person's owner in your CRM)", [N, N, N, Y]),
-        ("Double round robin (one from each of two teams)", [N, N, N, Y]),
+        ("Your own domain for forms", [N, N, N, Y]),
     ]),
     ("Sharing", [
         ("Share form by link", [Y, Y, Y, Y]),
@@ -98,24 +73,17 @@ GROUPS = [
         ("Remove Claritia branding", [N, N, Y, Y]),
     ]),
     ("Automation workflows", [
-        ("Confirmation email with a calendar invite", [Y, Y, Y, Y]),
-        ("Email reminders a day and an hour before", [Y, Y, Y, Y]),
-        ("Emails when a meeting moves or is canceled", [Y, Y, Y, Y]),
+        ("Follow-up emails after each submission", [Y, Y, Y, Y]),
         ("Your own wording and times", [N, Y, Y, Y]),
-        ("Follow-up the next day until they book", [N, Y, Y, Y]),
-        ("Thank-you after a held meeting", [N, N, Y, Y]),
-        ("No-show follow-up with the reschedule link", [N, N, Y, Y]),
-        ("SMS reminders", [N, N, "100/month", "300/month"], SOON),
     ]),
     ("Routing", [
-        ("Route by any answer to a meeting and a person", [N, N, Y, Y]),
+        ("Route by any answer to a person", [N, N, Y, Y]),
         ("Route by past answers", [N, N, Y, Y]),
         ("Routing log", [N, N, Y, Y]),
     ]),
     ("Tia, the AI form builder", [
         ("Build a form from plain language sentence", [Y, Y, Y, Y]),
         ("Add and fix questions", [Y, Y, Y, Y]),
-        ("Write a meeting's text", [Y, Y, Y, Y]),
     ]),
     ("Integrations", [
         ("Webhooks", [Y, Y, Y, Y]),
@@ -136,8 +104,8 @@ GROUPS = [
         ("Segment, PostHog, Mixpanel and Amplitude", [N, Y, Y, Y]),
         ("Meta Conversions API and Google Ads offline conversions", [N, Y, Y, Y]),
         ("Text and WhatsApp messages on your own Twilio", [N, Y, Y, Y]),
-        ("Webex and Whereby links, PayPal and Square payments", [N, Y, Y, Y]),
-        ("Answers and bookings from Typeform, Tally, Webflow, Calendly and Cal.com", [N, Y, Y, Y]),
+        ("PayPal and Square payments", [N, Y, Y, Y]),
+        ("Answers from Typeform, Tally and Webflow", [N, Y, Y, Y]),
         ("Salesforce", [N, N, N, Y]),
     ]),
     ("Security & Compliance", [
@@ -147,7 +115,7 @@ GROUPS = [
         ("GDPR wording", [Y, Y, Y, Y]),
     ]),
     ("Results", [
-        ("Every answer and booking saved", [Y, Y, Y, Y]),
+        ("Every answer saved", [Y, Y, Y, Y]),
         ("Repeat people merged by email", [Y, Y, Y, Y]),
         ("Views, starts and answers for each form", [Y, Y, Y, Y]),
     ]),
@@ -159,9 +127,9 @@ GROUPS = [
 ]
 
 FAQ = [
-    ("What is a seat?", "A seat is a teammate people can book a meeting with. Teammates who only build forms, edit workflows or read results are free, so you only pay for the people who take calls."),
+    ("What is a seat?", "A seat is one teammate in your workspace. Every teammate who signs in is a seat. Free is for one person."),
     ("What happens after 250 submissions on Free?", "Your forms keep working and every submission is saved. Submissions past 250 show once you upgrade, or on the 1st of the next month. No lead is lost."),
-    ("What is an AI credit?", "One thing Tia does for you, like writing a form or adding questions. A small change is 1 credit and a whole new form is 10. When credits run out, Tia waits for the next month. Your forms, meetings and reminders keep running."),
+    ("What is an AI credit?", "One thing Tia does for you, like writing a form or adding questions. A small change is 1 credit and a whole new form is 10. When credits run out, Tia waits for the next month. Your forms and workflows keep running."),
     ("What if a paid plan passes its submissions?", "Every submission is saved and shows right away. Additional form submissions are $5 per 1,000 on Starter and Pro. Business has no limit."),
     ("How does yearly billing work?", "Pay for the year up front and save 20%. Monthly plans renew each month."),
     ("Can I change or cancel my plan?", "Yes, any time from Settings. An upgrade starts right away. A cancel takes effect at the end of the period you paid for."),
@@ -267,7 +235,7 @@ def card(p):
     pick = p.get("pick")
     label, href, kind = p["btn"]
     per = "/seat/month" if p["m"] else "/month"
-    host = '<p class="plan__host">For each teammate who takes calls</p>' if p["m"] else '<p class="plan__host">1 seat. No card needed.</p>'
+    host = '<p class="plan__host">For each teammate</p>' if p["m"] else '<p class="plan__host">1 seat. No card needed.</p>'
     heading = f'<h3>Everything in {p["plus"]}, plus</h3>' if p.get("plus") else "<h3>All the basics</h3>"
     items = "".join(f"<li>{CHECK}{esc(t)}</li>" for t in p["top"])
     tag = '<span class="tag tag--green">Most picked</span>' if pick else ""
@@ -324,7 +292,7 @@ def page():
     <section class="pr-hero" aria-labelledby="price-h">
       
       <h1 class="display" id="price-h">Start free. Pay per seat as you grow.</h1>
-      <p class="sub">Pay for each teammate who takes calls. Teammates who only build forms or read answers are always free.</p>
+      <p class="sub">Pay for each teammate in your workspace. Free is for one person.</p>
       <div class="pr-tools">
         <div class="bill js-only" data-bill role="group" aria-label="Billing period">
           <button type="button" data-bill-to="monthly" aria-pressed="true">Monthly</button>
@@ -371,7 +339,7 @@ def page():
 
 {cta()}"""
     title = "Pricing · Claritia"
-    desc = "Free for one person. Starter $15, Pro $39 and Business $79 per seat/month. Teammates who only build forms are free. Unlimited forms on every plan."
+    desc = "Free for one person. Starter $15, Pro $39 and Business $79 per seat/month. Every teammate is a seat. Unlimited forms on every plan."
     return shell.head(title, desc, "/pricing", STYLE) + "\n" + shell.body(main, SCRIPT)
 
 
@@ -401,8 +369,8 @@ def markdown():
     """pricing.md, the plain-text copy of this page, from the same data."""
     lines = [
         "# Claritia pricing", "",
-        "Claritia is forms, meetings and workflows: forms that turn visitors into leads, meetings that book them with the right person, and workflows that send the reminders and follow-ups.", "",
-        "Each plan is priced per seat. A seat is a teammate people can book a meeting with. Teammates who only build forms, edit workflows or read results are free.", "",
+        "Claritia is one platform for email, social, forms and campaigns. Tia, the AI agent, plans each piece and waits for your approval.", "",
+        "Each plan is priced per seat. A seat is one teammate in your workspace. Every teammate who signs in is a seat.", "",
         "| | " + " | ".join(p["name"] for p in PLANS) + " |",
         "|---|" + "---|" * len(PLANS),
     ]

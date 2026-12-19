@@ -1,8 +1,8 @@
 # Claritia pricing
 
-Claritia is forms, meetings and workflows: forms that turn visitors into leads, meetings that book them with the right person, and workflows that send the reminders and follow-ups.
+Claritia is one platform for email, social, forms and campaigns. Tia, the AI agent, plans each piece and waits for your approval.
 
-Each plan is priced per seat. A seat is a teammate people can book a meeting with. Teammates who only build forms, edit workflows or read results are free.
+Each plan is priced per seat. A seat is one teammate in your workspace. Every teammate who signs in is a seat.
 
 | | Free | Starter | Pro | Business |
 |---|---|---|---|---|
@@ -39,31 +39,7 @@ Each plan is priced per seat. A seat is a teammate people can book a meeting wit
 | Drop-off by question | – | – | – | Yes |
 | A/B testing (soon) | – | – | – | Yes |
 | Ad pixels (soon) | – | – | – | Yes |
-| Your own domain for forms and booking pages | – | – | – | Yes |
-| **Meetings** | | | | |
-| Calendars per seat | 1 | 6 | 6 | 6 |
-| Meeting types | 1 | Unlimited | Unlimited | Unlimited |
-| Google Calendar and Outlook | Yes | Yes | Yes | Yes |
-| Google Meet, Teams and Zoom links | Yes | Yes | Yes | Yes |
-| Meeting booking inside forms | Yes | Yes | Yes | Yes |
-| Working hours, buffers, notice and daily caps | Yes | Yes | Yes | Yes |
-| The visitor's time zone and language | Yes | Yes | Yes | Yes |
-| Reschedule and cancel links | Yes | Yes | Yes | Yes |
-| Booking pages for each person and the team | – | Yes | Yes | Yes |
-| Group meetings with a guest limit | – | Yes | Yes | Yes |
-| One-off meetings and single-use links | – | Yes | Yes | Yes |
-| Secret meeting types | – | Yes | Yes | Yes |
-| Meeting polls | – | Yes | Yes | Yes |
-| Paid meetings with Stripe | – | Yes | Yes | Yes |
-| Questions on the booking page | – | Yes | Yes | Yes |
-| Copy open times into an email | – | Yes | Yes | Yes |
-| Round robin with weights and priority | – | – | Yes | Yes |
-| Meetings with everyone free | – | – | Yes | Yes |
-| Team pools | – | – | Yes | Yes |
-| Daily and weekly limits for each person | – | – | Yes | Yes |
-| Away days | – | – | Yes | Yes |
-| Owner first (the person's owner in your CRM) | – | – | – | Yes |
-| Double round robin (one from each of two teams) | – | – | – | Yes |
+| Your own domain for forms | – | – | – | Yes |
 | **Sharing** | | | | |
 | Share form by link | Yes | Yes | Yes | Yes |
 | Embed form with one script tag | Yes | Yes | Yes | Yes |
@@ -71,22 +47,15 @@ Each plan is priced per seat. A seat is a teammate people can book a meeting wit
 | QR code | Yes | Yes | Yes | Yes |
 | Remove Claritia branding | – | – | Yes | Yes |
 | **Automation workflows** | | | | |
-| Confirmation email with a calendar invite | Yes | Yes | Yes | Yes |
-| Email reminders a day and an hour before | Yes | Yes | Yes | Yes |
-| Emails when a meeting moves or is canceled | Yes | Yes | Yes | Yes |
+| Follow-up emails after each submission | Yes | Yes | Yes | Yes |
 | Your own wording and times | – | Yes | Yes | Yes |
-| Follow-up the next day until they book | – | Yes | Yes | Yes |
-| Thank-you after a held meeting | – | – | Yes | Yes |
-| No-show follow-up with the reschedule link | – | – | Yes | Yes |
-| SMS reminders (soon) | – | – | 100/month | 300/month |
 | **Routing** | | | | |
-| Route by any answer to a meeting and a person | – | – | Yes | Yes |
+| Route by any answer to a person | – | – | Yes | Yes |
 | Route by past answers | – | – | Yes | Yes |
 | Routing log | – | – | Yes | Yes |
 | **Tia, the AI form builder** | | | | |
 | Build a form from plain language sentence | Yes | Yes | Yes | Yes |
 | Add and fix questions | Yes | Yes | Yes | Yes |
-| Write a meeting's text | Yes | Yes | Yes | Yes |
 | **Integrations** | | | | |
 | Webhooks | Yes | Yes | Yes | Yes |
 | CSV export | Yes | Yes | Yes | Yes |
@@ -106,8 +75,8 @@ Each plan is priced per seat. A seat is a teammate people can book a meeting wit
 | Segment, PostHog, Mixpanel and Amplitude | – | Yes | Yes | Yes |
 | Meta Conversions API and Google Ads offline conversions | – | Yes | Yes | Yes |
 | Text and WhatsApp messages on your own Twilio | – | Yes | Yes | Yes |
-| Webex and Whereby links, PayPal and Square payments | – | Yes | Yes | Yes |
-| Answers and bookings from Typeform, Tally, Webflow, Calendly and Cal.com | – | Yes | Yes | Yes |
+| PayPal and Square payments | – | Yes | Yes | Yes |
+| Answers from Typeform, Tally and Webflow | – | Yes | Yes | Yes |
 | Salesforce | – | – | – | Yes |
 | **Security & Compliance** | | | | |
 | Cloudflare spam protection | Yes | Yes | Yes | Yes |
@@ -115,7 +84,7 @@ Each plan is priced per seat. A seat is a teammate people can book a meeting wit
 | Disposable email blocking | Yes | Yes | Yes | Yes |
 | GDPR wording | Yes | Yes | Yes | Yes |
 | **Results** | | | | |
-| Every answer and booking saved | Yes | Yes | Yes | Yes |
+| Every answer saved | Yes | Yes | Yes | Yes |
 | Repeat people merged by email | Yes | Yes | Yes | Yes |
 | Views, starts and answers for each form | Yes | Yes | Yes | Yes |
 | **Help** | | | | |

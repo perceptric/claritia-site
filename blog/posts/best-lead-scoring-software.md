@@ -90,7 +90,7 @@ For scoring, it keeps segments and lead scoring next to your contacts, and a for
 
 - **Score and book in one step:** A good fit picks a time with the right rep before leaving the page.
 - **Logic for free:** Conditional logic and calculations are on every plan.
-- **Fair seat pricing:** Teammates who only build forms or read results are free.
+- **Seat pricing:** Every teammate in your workspace is a seat.
 
 ### Cons
 
@@ -100,7 +100,7 @@ For scoring, it keeps segments and lead scoring next to your contacts, and a for
 
 ### Price and plans
 
-You can start on the free plan with no card. Paid plans are priced per seat, and a seat is a teammate people can book a meeting with.
+You can start on the free plan with no card. Paid plans are priced per seat, and every teammate in your workspace is a seat.
 
 - **Free:** $0 for 1 seat and 250 submissions a month.
 - **Starter:** $15 a seat a month ($12 billed yearly). Adds HubSpot and the other CRM connections.

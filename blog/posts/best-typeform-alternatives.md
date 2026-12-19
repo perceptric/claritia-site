@@ -89,7 +89,7 @@ The forms still look polished, and more happens after submit. A visitor picks a 
 
 - **One step from form to meeting:** The visitor fills in the form and books a time in the same flow.
 - **Logic for free:** Conditional logic and calculations are on every plan.
-- **Fair seat pricing:** Teammates who only build forms or read answers are free.
+- **Seat pricing:** Every teammate in your workspace is a seat.
 
 ### Cons
 
@@ -99,7 +99,7 @@ The forms still look polished, and more happens after submit. A visitor picks a 
 
 ### Price and plans
 
-You can start on the free plan with no card. Paid plans are priced per seat, and a seat is a teammate people can book a meeting with.
+You can start on the free plan with no card. Paid plans are priced per seat, and every teammate in your workspace is a seat.
 
 - **Free:** $0 for 1 seat and 250 submissions a month.
 - **Starter:** $15 a seat a month ($12 billed yearly), with 2,000 submissions a month. Adds your own brand and answers from Typeform.
