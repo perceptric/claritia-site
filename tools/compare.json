@@ -1,0 +1,567 @@
+[
+ {
+  "name": "Compare",
+  "pages": [
+   {
+    "slug": "mailchimp",
+    "other": "Mailchimp",
+    "name": "Claritia vs Mailchimp",
+    "short": "Email plus campaigns, social and forms",
+    "icon": "mail",
+    "title": "Claritia vs Mailchimp: how they differ | Claritia",
+    "desc": "Mailchimp is an email marketing tool priced by contacts. Claritia plans whole campaigns with email, social posts and forms, priced per seat.",
+    "h1": "Claritia vs Mailchimp:",
+    "tone": "how they differ",
+    "lead": "Mailchimp is an email marketing tool. Claritia plans whole campaigns: email workflows, social posts, forms and landing pages, with Tia doing the first draft.",
+    "crumb": "Move",
+    "ask": "Which lists came over from Mailchimp?",
+    "tools": 2,
+    "say": "3 audiences with 8,420 people. Tags and unsubscribes came too, and people who were already here were merged.",
+    "head": [
+     "Audience",
+     "People",
+     ""
+    ],
+    "rows": [
+     [
+      "logo:mailchimp|Customers",
+      "5,210",
+      "tag:Done"
+     ],
+     [
+      "logo:mailchimp|Webinar sign-ups",
+      "2,140",
+      "tag:Done"
+     ],
+     [
+      "logo:mailchimp|Old trial users",
+      "1,070",
+      "tag:Done"
+     ]
+    ],
+    "acts": [
+     "Open Audiences",
+     "Plan a campaign"
+    ],
+    "cmp": [
+     [
+      "Made for",
+      "Planning and running campaigns across email, social and forms",
+      "Email marketing to your audience"
+     ],
+     [
+      "How it is priced",
+      "Per seat. Every teammate is a seat, and Free is $0 for one person",
+      "By the number of contacts, on paid plans"
+     ],
+     [
+      "AI agent",
+      "Tia plans a campaign from one line and drafts each piece. You approve before anything goes out",
+      "AI help for writing and design inside the email tools"
+     ],
+     [
+      "Social posts",
+      "Write, schedule and approve posts for LinkedIn, Instagram, X and Facebook, with one inbox for comments",
+      "Check Mailchimp's site for its social features"
+     ],
+     [
+      "Forms",
+      "Forms and landing pages, 840 templates, and answers sent to 12 CRMs",
+      "Signup forms and landing pages"
+     ],
+     [
+      "Moving over",
+      "Connect Mailchimp and pick the audiences to move, with tags and unsubscribes",
+      "You can export your audience from Mailchimp as a file"
+     ]
+    ],
+    "how": [
+     "Why teams",
+     "move to Claritia"
+    ],
+    "blocks": [
+     [
+      "flag",
+      "One plan, every channel",
+      "A campaign holds its emails, posts, forms and tasks, with dates, owners and results."
+     ],
+     [
+      "in",
+      "An easy move",
+      "Pick your Mailchimp audiences. People, tags, signup dates and unsubscribes come across."
+     ],
+     [
+      "users",
+      "Priced per seat",
+      "You pay for the people on your team, so a bigger list does not change your plan price."
+     ]
+    ],
+    "works": [
+     [
+      "logo:mailchimp",
+      "Mailchimp"
+     ],
+     [
+      "icon:mail",
+      "Email"
+     ],
+     [
+      "logo:linkedin",
+      "LinkedIn"
+     ],
+     [
+      "logo:instagram",
+      "Instagram"
+     ],
+     [
+      "logo:hubspot",
+      "HubSpot"
+     ]
+    ],
+    "faq_h": [
+     "Questions about",
+     "moving from Mailchimp"
+    ],
+    "faq": [
+     [
+      "What comes across from Mailchimp?",
+      "People, their names, tags, signup dates and whether they unsubscribed."
+     ],
+     [
+      "Do I pay more for a bigger list?",
+      "No. Claritia is priced per seat. Each plan has a set number of workflow emails a month."
+     ],
+     [
+      "Can I keep my old campaigns?",
+      "Your Mailchimp campaigns stay in Mailchimp. Start new ones in Claritia, or save a campaign that worked as a template."
+     ],
+     [
+      "Does anything go out without approval?",
+      "No. Sending, scheduling and publishing always wait for an owner to confirm."
+     ]
+    ],
+    "note": "About Mailchimp: taken from Mailchimp's public website in December 2026. Plans and features change, so check Mailchimp's site for current details. Mailchimp is a trademark of its owner."
+   },
+   {
+    "slug": "hubspot",
+    "other": "HubSpot",
+    "name": "Claritia vs HubSpot",
+    "short": "Keep HubSpot as your CRM",
+    "icon": "repost",
+    "title": "Claritia vs HubSpot Marketing Hub: how they differ | Claritia",
+    "desc": "HubSpot is a CRM with a marketing suite. Claritia plans campaigns with an AI agent and syncs with HubSpot both ways, so you can keep it as your CRM.",
+    "h1": "Claritia vs HubSpot:",
+    "tone": "how they differ",
+    "lead": "HubSpot is a CRM with a marketing suite. Claritia plans and runs campaigns with Tia, and syncs with HubSpot both ways so it can stay your CRM.",
+    "crumb": "HubSpot",
+    "ask": "Is the HubSpot sync up to date?",
+    "tools": 2,
+    "say": "Yes. 320 people came in from HubSpot today and 48 new leads went out to it with their owners.",
+    "head": [
+     "Check",
+     "Result",
+     ""
+    ],
+    "rows": [
+     [
+      "icon:in|People in from HubSpot",
+      "320 today",
+      "tag:Ready"
+     ],
+     [
+      "icon:out|New leads out to HubSpot",
+      "48 today",
+      "tag:Ready"
+     ],
+     [
+      "icon:users|Owners set",
+      "48 of 48",
+      "tag:Ready"
+     ]
+    ],
+    "acts": [
+     "Open the sync",
+     "See field rules"
+    ],
+    "cmp": [
+     [
+      "Made for",
+      "Planning and running campaigns with an AI agent",
+      "A CRM with sales, service and marketing tools"
+     ],
+     [
+      "How it is priced",
+      "Per seat. Starter is $15, Pro is $39 and Business is $79 a month",
+      "By seats, and on Marketing Hub also by marketing contacts"
+     ],
+     [
+      "AI agent",
+      "Tia plans campaigns, writes emails, posts and forms, and waits for your approval",
+      "AI features across its hubs"
+     ],
+     [
+      "CRM",
+      "Use HubSpot, Salesforce or 10 other CRMs. Claritia syncs people and leads",
+      "HubSpot is the CRM"
+     ],
+     [
+      "Getting started",
+      "Sign up free, add your website, and Tia learns your brand voice",
+      "Check HubSpot's site for setup and onboarding"
+     ]
+    ],
+    "how": [
+     "Use both,",
+     "or start with Claritia"
+    ],
+    "blocks": [
+     [
+      "repost",
+      "Two-way sync",
+      "People come in from HubSpot as they change, and new leads go out to it with owners."
+     ],
+     [
+      "spark",
+      "Campaigns with Tia",
+      "Tia plans the emails, posts and pages for a campaign and drafts each one in your voice."
+     ],
+     [
+      "users",
+      "Priced per seat",
+      "Plans are priced per teammate, with a set number of workflow emails each month."
+     ]
+    ],
+    "works": [
+     [
+      "logo:hubspot",
+      "HubSpot"
+     ],
+     [
+      "logo:salesforce",
+      "Salesforce"
+     ],
+     [
+      "icon:mail",
+      "Email"
+     ],
+     [
+      "logo:linkedin",
+      "LinkedIn"
+     ],
+     [
+      "logo:slack",
+      "Slack"
+     ]
+    ],
+    "faq_h": [
+     "Questions about",
+     "Claritia and HubSpot"
+    ],
+    "faq": [
+     [
+      "Can I keep HubSpot as my CRM?",
+      "Yes. Connect it on Starter or above. People come in and new leads go out, both ways."
+     ],
+     [
+      "Which plan includes HubSpot?",
+      "Starter and above. Salesforce is on Business."
+     ],
+     [
+      "Can I send HubSpot contacts emails from Claritia?",
+      "Yes. People from HubSpot join your audiences, and unsubscribes are kept."
+     ],
+     [
+      "Does anything go out without approval?",
+      "No. Sending, scheduling and publishing always wait for an owner to confirm."
+     ]
+    ],
+    "note": "About HubSpot: taken from HubSpot's public website in December 2026. Plans and features change, so check HubSpot's site for current details. HubSpot is a trademark of its owner."
+   },
+   {
+    "slug": "buffer",
+    "other": "Buffer",
+    "name": "Claritia vs Buffer",
+    "short": "Social posts inside whole campaigns",
+    "icon": "social",
+    "title": "Claritia vs Buffer: how they differ | Claritia",
+    "desc": "Buffer schedules social posts and is priced per channel. Claritia plans posts inside whole campaigns with email and forms, and Tia drafts them.",
+    "h1": "Claritia vs Buffer:",
+    "tone": "how they differ",
+    "lead": "Buffer schedules social posts. Claritia plans posts as part of whole campaigns, next to the emails, forms and pages they point to.",
+    "crumb": "Next week",
+    "ask": "Write next week's posts for LinkedIn and Instagram.",
+    "tools": 4,
+    "say": "I wrote 4 posts and linked each one to the spring guide page. All 4 wait for your approval.",
+    "head": [
+     "Post",
+     "Network",
+     "Day",
+     ""
+    ],
+    "rows": [
+     [
+      "logo:linkedin|What we learned in Q1",
+      "LinkedIn",
+      "Mon",
+      "tag:Draft"
+     ],
+     [
+      "logo:instagram|Meet the team",
+      "Instagram",
+      "Tue",
+      "tag:Draft"
+     ],
+     [
+      "logo:linkedin|Get the spring guide",
+      "LinkedIn",
+      "Wed",
+      "tag:Draft"
+     ],
+     [
+      "logo:instagram|Behind the scenes",
+      "Instagram",
+      "Fri",
+      "tag:Draft"
+     ]
+    ],
+    "acts": [
+     "Approve all 4",
+     "Change a post"
+    ],
+    "cmp": [
+     [
+      "Made for",
+      "Campaigns across social, email and forms",
+      "Planning and publishing social posts"
+     ],
+     [
+      "How it is priced",
+      "Per seat. Every teammate is a seat",
+      "By the number of social channels"
+     ],
+     [
+      "Writing posts",
+      "Tia writes posts in your saved brand voice. You approve each one",
+      "AI help for writing posts"
+     ],
+     [
+      "Email",
+      "Email workflows, A/B tests and link tracking are built in",
+      "Not an email tool"
+     ],
+     [
+      "Leads",
+      "Posts link to forms and landing pages, and leads go to your CRM",
+      "Check Buffer's site for link pages and lead features"
+     ]
+    ],
+    "how": [
+     "Posts that",
+     "bring in leads"
+    ],
+    "blocks": [
+     [
+      "cal",
+      "Posts on one calendar",
+      "Every post sits on one calendar next to the campaign's emails, so the timing lines up."
+     ],
+     [
+      "form",
+      "Posts that lead somewhere",
+      "Point posts to a form or landing page, and each lead gets a follow-up email."
+     ],
+     [
+      "chat",
+      "One inbox for comments",
+      "Comments from each network land in one inbox, where you can reply."
+     ]
+    ],
+    "works": [
+     [
+      "logo:linkedin",
+      "LinkedIn"
+     ],
+     [
+      "logo:instagram",
+      "Instagram"
+     ],
+     [
+      "logo:x",
+      "X"
+     ],
+     [
+      "logo:meta",
+      "Facebook"
+     ],
+     [
+      "icon:mail",
+      "Email"
+     ]
+    ],
+    "faq_h": [
+     "Questions about",
+     "Claritia and Buffer"
+    ],
+    "faq": [
+     [
+      "Which networks can I post to?",
+      "LinkedIn, Instagram, X and Facebook."
+     ],
+     [
+      "Will posts go out without me?",
+      "No. Each post waits for your approval before it is scheduled."
+     ],
+     [
+      "Can I see how posts did?",
+      "Yes. Social analytics shows reach and engagement for each post and network."
+     ],
+     [
+      "Do I pay per social account?",
+      "No. Claritia is priced per seat."
+     ]
+    ],
+    "note": "About Buffer: taken from Buffer's public website in December 2026. Plans and features change, so check Buffer's site for current details. Buffer is a trademark of its owner."
+   },
+   {
+    "slug": "typeform",
+    "other": "Typeform",
+    "name": "Claritia vs Typeform",
+    "short": "Forms that start the follow-up",
+    "icon": "form",
+    "title": "Claritia vs Typeform: how they differ | Claritia",
+    "desc": "Typeform builds forms and is priced by responses. Claritia forms start email workflows, send leads to your CRM, and sit inside whole campaigns.",
+    "h1": "Claritia vs Typeform:",
+    "tone": "how they differ",
+    "lead": "Typeform builds forms and surveys. Claritia forms start the follow-up: an email workflow, a Slack message and a lead in your CRM.",
+    "crumb": "Demo request",
+    "ask": "Make a demo request form and a follow-up.",
+    "tools": 3,
+    "say": "Done. The form asks 4 questions, one at a time. The reply goes out right away and Slack tells sales.",
+    "head": [
+     "Step",
+     "When",
+     ""
+    ],
+    "rows": [
+     [
+      "icon:form|Demo request form",
+      "Start",
+      "tag:Draft"
+     ],
+     [
+      "icon:mail|Thanks, here is what happens next",
+      "Right away",
+      "tag:Draft"
+     ],
+     [
+      "icon:chat|Message #sales in Slack",
+      "Right away",
+      "tag:Draft"
+     ],
+     [
+      "icon:send|Send the lead to HubSpot",
+      "Right away",
+      "tag:Draft"
+     ]
+    ],
+    "acts": [
+     "Publish the form",
+     "Change the questions"
+    ],
+    "cmp": [
+     [
+      "Made for",
+      "Forms that start the follow-up, inside whole campaigns",
+      "Forms, surveys and quizzes"
+     ],
+     [
+      "How it is priced",
+      "Per seat. Free has unlimited forms and 250 submissions a month",
+      "By the number of responses each month"
+     ],
+     [
+      "Building a form",
+      "Describe the form in a sentence, or start from 840 templates",
+      "A form builder with templates"
+     ],
+     [
+      "After someone answers",
+      "Email workflows, Slack or Teams messages, and leads to 12 CRMs",
+      "Integrations send answers to other tools"
+     ],
+     [
+      "Already use Typeform?",
+      "Keep it. Answers can come into Claritia and add people to your audience",
+      "Typeform stays where you build and edit those forms"
+     ]
+    ],
+    "how": [
+     "Forms that",
+     "do the next step"
+    ],
+    "blocks": [
+     [
+      "form",
+      "One question at a time",
+      "Forms show one question at a time on any phone, with logic, file uploads and payments."
+     ],
+     [
+      "flow",
+      "The follow-up is built in",
+      "Each answer can start an email workflow, a Slack message and a lead in your CRM."
+     ],
+     [
+      "chart",
+      "Events in Google Analytics",
+      "Forms send view, start and lead events to Google Analytics 4."
+     ]
+    ],
+    "works": [
+     [
+      "logo:typeform",
+      "Typeform"
+     ],
+     [
+      "logo:hubspot",
+      "HubSpot"
+     ],
+     [
+      "logo:salesforce",
+      "Salesforce"
+     ],
+     [
+      "logo:slack",
+      "Slack"
+     ],
+     [
+      "logo:googleanalytics",
+      "Google Analytics"
+     ]
+    ],
+    "faq_h": [
+     "Questions about",
+     "Claritia and Typeform"
+    ],
+    "faq": [
+     [
+      "Can I keep my Typeform forms?",
+      "Yes. Connect Typeform, and its answers come into Claritia and add people to your audience."
+     ],
+     [
+      "How many forms can I make?",
+      "Unlimited on every plan, including Free."
+     ],
+     [
+      "How many submissions do I get?",
+      "250 a month on Free, 2,000 on Starter, 5,000 on Pro and no limit on Business."
+     ],
+     [
+      "Can I see where people stop?",
+      "Yes, on Business. Partial answers and drop-off by question show where people leave."
+     ]
+    ],
+    "note": "About Typeform: taken from Typeform's public website in December 2026. Plans and features change, so check Typeform's site for current details. Typeform is a trademark of its owner."
+   }
+  ]
+ }
+]

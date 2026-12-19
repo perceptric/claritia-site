@@ -22,3 +22,24 @@
   .pg-inds { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .pg-shot { margin-top: 40px; }
 }
+
+/* Compare pages: a plain table, one row per topic. */
+.pg-cmp-wrap { max-width: 1040px; margin: 0 auto; border-radius: var(--r-xl); background: var(--surface); box-shadow: 0 0 0 1px var(--line), var(--sh-rest); overflow-x: auto; }
+.pg-cmp { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 22px; text-align: left; }
+.pg-cmp th, .pg-cmp td { padding: 16px 20px; vertical-align: top; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
+.pg-cmp thead th { border-top: 0; font-size: 13px; font-weight: 600; color: var(--meta); }
+.pg-cmp thead th:nth-child(2) { color: var(--green-strong); }
+.pg-cmp tbody th { width: 22%; font-weight: 600; color: var(--ink); }
+.pg-cmp td { width: 39%; color: var(--text); }
+.pg-cmp-note { max-width: 1040px; margin: 16px auto 0; font-size: 13px; line-height: 20px; color: var(--meta); }
+@media (max-width: 700px) {
+  .pg-cmp, .pg-cmp tbody, .pg-cmp tr, .pg-cmp th, .pg-cmp td { display: block; width: auto; }
+  .pg-cmp thead { display: none; }
+  .pg-cmp tbody tr { padding: 16px 20px; border-top: 1px solid var(--line); }
+  .pg-cmp tbody tr:first-child { border-top: 0; }
+  .pg-cmp tbody th, .pg-cmp td { padding: 0; border: 0; }
+  .pg-cmp td { margin-top: 8px; }
+  .pg-cmp td::before { display: block; font-size: 12px; font-weight: 600; color: var(--meta); }
+  .pg-cmp td:nth-of-type(1)::before { content: "Claritia"; color: var(--green-strong); }
+  .pg-cmp td:nth-of-type(2)::before { content: attr(data-other); }
+}

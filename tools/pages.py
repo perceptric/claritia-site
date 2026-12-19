@@ -13,10 +13,10 @@ import shell
 
 ROOT = shell.ROOT
 # (folder, data file, the first word of the breadcrumb)
-SECTIONS = [("platform", "pages.json", "Platform"), ("solutions", "solutions.json", "Solutions")]
+SECTIONS = [("platform", "pages.json", "Platform"), ("solutions", "solutions.json", "Solutions"), ("compare", "compare.json", "Compare")]
 DATA = {folder: json.loads((ROOT / "tools" / src).read_text()) for folder, src, _ in SECTIONS}
 CSS = ('<link rel="stylesheet" href="/assets/sample.css?v=5">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=5">\n'
-       '<link rel="stylesheet" href="/assets/pages.css?v=3">\n')
+       '<link rel="stylesheet" href="/assets/pages.css?v=4">\n')
 JS = '<script src="/assets/sample.js?v=5" defer></script>\n'
 i, lg, tag = sample.i, sample.lg, sample.tag
 esc = lambda s: html.escape(s, quote=True)
@@ -105,6 +105,21 @@ def industries() -> str:
 </section>"""
 
 
+def compare(p: dict) -> str:
+    """Compare pages only: a row per topic, with how Claritia does it and how the other tool does it."""
+    if not p.get("cmp"):
+        return ""
+    other = esc(p["other"])
+    rows = "".join(f'<tr><th scope="row">{esc(t)}</th><td>{esc(a)}</td><td data-other="{other}">{esc(b)}</td></tr>' for t, a, b in p["cmp"])
+    return f"""<section class="sp-sec" aria-labelledby="cmp-h">
+<div class="sp-frame">
+<div class="sp-head"><h2 class="sp-h2" id="cmp-h">Claritia and {other} <span class="sp-tone">side by side</span></h2></div>
+<div class="pg-cmp-wrap"><table class="pg-cmp"><thead><tr><th scope="col"><span class="sr-only">Topic</span></th><th scope="col">Claritia</th><th scope="col">{other}</th></tr></thead><tbody>{rows}</tbody></table></div>
+<p class="pg-cmp-note">{esc(p["note"])}</p>
+</div>
+</section>"""
+
+
 def faq(p: dict) -> str:
     items = "".join(f"""<div class="sp-faq__i"><h3><button type="button" class="sp-faq__q" aria-expanded="false">{esc(q)}{i("down")}</button></h3><p class="sp-faq__a">{esc(a)}</p></div>""" for q, a in p["faq"])
     return f"""<section class="sp-sec" id="faq" aria-labelledby="faq-h">
@@ -128,6 +143,7 @@ def page(p: dict, group: dict, folder: str, top: str) -> str:
     main = f"""{sample.ICONS}
 <div class="sp">
 {hero(p, group["name"], top)}
+{compare(p)}
 {blocks(p)}
 {works(p)}
 {industries()}

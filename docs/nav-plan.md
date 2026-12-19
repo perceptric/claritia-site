@@ -120,6 +120,13 @@ The "Works with" links go to the integration pages that already exist. This adds
 - The home page MCP box now lists the tools the MCP server has today (forms, emails, results). Campaigns and social
   are in Tia only.
 
+## 6c. Changes made while building steps 3 to 5
+
+- Solutions has 31 pages: 8 Who it's for, 12 Industries, 8 Use cases and 3 Company size.
+- The 4 Compare pages add a side-by-side table. What they say about the other tools covers only what each tool is
+  for and how it is priced, taken from its own website in December 2026, with a note to check its site.
+- llms.txt is now built by tools/llms.py from the page data, so it lists every Platform, Solutions and Compare page.
+
 ## 7. Order of work
 
 1. Header with all 5 menus, the footer, and the pricing copy fix.
