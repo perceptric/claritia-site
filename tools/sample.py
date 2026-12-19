@@ -1,7 +1,6 @@
-"""Builds /sample: a sample landing page for Claritia, laid out like arrowsterr.com: the hero with the live demo under
-it, the difference, work from your AI, a strip of channels, feature cards that stack as you scroll, everything in a
-grid, pricing, the blog, questions and a dark end. Claritia's tokens and green. Not linked and not indexed.
-Names and numbers in the pictures are samples. Run: python3 tools/sample.py"""
+"""Builds the home page (index.html): the hero with the live demo under it, the difference, work from your AI with a
+tour that changes as you scroll, every integration on a moving strip, everything in a grid, pricing, the blog,
+questions and a dark end. Claritia's tokens and green. Run: python3 tools/sample.py"""
 import sample_scenes
 import shell
 
@@ -60,11 +59,11 @@ def lg(name: str, ext: str = "svg", cls: str = "sp-lg") -> str:
     return f'<img class="{cls}" src="/assets/logos/{name}.{ext}" alt="" width="18" height="18" loading="lazy">'
 
 
-CLAUDE = '<svg class="sp-lg" viewBox="0 0 24 24" aria-hidden="true"><path fill="#d97757" d="M12 2.5l1.6 6.2 5.6-3.3-3.3 5.6 6.2 1.6-6.2 1.6 3.3 5.6-5.6-3.3L12 22.5l-1.6-6.2-5.6 3.3 3.3-5.6L1.9 12.4l6.2-1.6-3.3-5.6 5.6 3.3z"/></svg>'
-GPT = '<svg class="sp-lg" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="#111" stroke-width="2"/><path d="M8 12h8M12 8v8" stroke="#111" stroke-width="2"/></svg>'
-CURSOR = '<svg class="sp-lg" viewBox="0 0 24 24" aria-hidden="true"><path fill="#111" d="M12 2l9 5v10l-9 5-9-5V7z"/><path fill="#fff" d="M12 5.5l6 3.4-6 3.4-6-3.4z"/></svg>'
-IG = '<svg class="sp-lg" viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="sp-igg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#feda75"/><stop offset=".4" stop-color="#d62976"/><stop offset="1" stop-color="#4f5bd5"/></linearGradient></defs><rect x="2" y="2" width="20" height="20" rx="6" fill="url(#sp-igg)"/><rect x="6.5" y="6.5" width="11" height="11" rx="5.5" fill="none" stroke="#fff" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.1" fill="#fff"/></svg>'
-XL = '<svg class="sp-lg" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="5" fill="#111"/><path d="M6.5 6h3.2l8 12h-3.2zM17.3 6L6.8 18" stroke="#fff" stroke-width="1.6" fill="none"/></svg>'
+CLAUDE = lg("claude")
+GPT = lg("openai")
+CURSOR = lg("cursor")
+IG = lg("instagram")
+XL = lg("x")
 
 
 # ---------- Hero ----------
@@ -119,45 +118,41 @@ def diff() -> str:
 </section>"""
 
 
-# ---------- Work from your AI ----------
-# The tools the MCP server has today (src/lib/mcpTools.ts in the app repo).
-SKILLS = [
-    ("create_form", "Build a form"), ("edit_form", "Change a form"), ("get_answers", "Read the answers"),
-    ("publish_form", "Publish a form"), ("create_email", "Write an email"), ("send_test", "Send a test"),
-    ("schedule_campaign", "Schedule a send"), ("email_results", "Email results"),
-]
+# ---------- Work from your AI, then the tour that changes as you scroll ----------
+AGENTS = [("claude", "Claude"), ("openai", "ChatGPT"), ("gemini", "Gemini"), ("cursor", "Cursor"), ("claudecode", "Claude Code"), ("mistral", "Mistral"), ("deepseek", "DeepSeek"), ("perplexity", "Perplexity")]
+
+
+def word(name: str, label: str) -> str:
+    return f'<span class="sp-word"><img src="/assets/logos/{name}.svg" alt="" width="40" height="40">{label}</span>'
 
 
 def mcp() -> str:
-    rows = "".join(f'<li{" class=is-on" if n == 3 else ""}><b>{c}</b><span>{d}</span></li>' for n, (c, d) in enumerate(SKILLS))
-    apps = "".join(f'<span>{l} {n}</span>' for l, n in [(CLAUDE, "Claude"), (GPT, "ChatGPT"), (CURSOR, "Cursor"), (CLAUDE, "Claude Code")])
-    return f"""<section class="sp-sec sp-sec--bg" id="mcp" aria-labelledby="mcp-h">
-<div class="sp-frame sp-split sp-split--mid">
-<div class="sp-split__t">
-<p class="sp-label">MCP</p>
-<h2 class="sp-h2" id="mcp-h">Use Claritia from <span class="sp-tone">Claude, ChatGPT or Cursor</span></h2>
-<p class="sp-lead">Connect Claritia once. Then ask your AI tool to build a form, read the answers, write an email or check how your emails did. It uses your data from Claritia.</p>
-<p class="sp-cta sp-cta--left"><a class="btn btn--primary btn--lg" href="{SIGNUP}">Connect Claritia{i("arrow")}</a></p>
-<p class="sp-apps">{apps}</p>
+    return f"""<section class="sp-sec sp-agents" id="mcp" aria-labelledby="mcp-h">
+<div class="sp-frame">
+<h2 class="sp-hx" id="mcp-h">Let Tia run it, or connect {word("claude", "Claude,")} {word("openai", "ChatGPT")} or any agent.</h2>
+<p class="sp-lead sp-lead--xl">Claritia has an API and an MCP server, so Claude, ChatGPT, Gemini, Cursor or any other agent can plan your campaigns, write your emails and read your results.</p>
+<p class="sp-cta sp-cta--left"><a class="btn btn--outline btn--lg" href="/platform/mcp/">Connect your agent{i("arrow")}</a></p>
 </div>
-<div class="sp-chatwin">
-<div class="sp-chatwin__top"><span>{CLAUDE} Claude</span><span class="sp-ok">{i("check")}Claritia connected</span></div>
-<div class="sp-chatwin__body">
-<p class="sp-chatwin__l">Claritia tools <span>Use arrows to pick</span></p>
-<ul class="sp-skills">{rows}</ul>
-</div>
-<div class="sp-chatwin__in"><span>/</span><span class="sp-caret" aria-hidden="true"></span><span class="sp-send">{i("up")}</span></div>
-</div>
-</div>
+{feats()}
 </section>"""
 
 
-# ---------- Logo strip ----------
+# ---------- Every integration, moving ----------
 def strip() -> str:
-    items = [(lg("gmail"), "Gmail"), (lg("outlook", "jpg"), "Outlook"), (lg("linkedin"), "LinkedIn"), (IG, "Instagram"),
-             (XL, "X"), (lg("meta"), "Facebook"), (lg("hubspot"), "HubSpot"), (lg("salesforce"), "Salesforce")]
-    return f"""<section class="sp-strip" aria-label="Where Claritia sends and posts">
-<div class="sp-frame"><p>Sends and posts to</p><div class="sp-strip__row">{"".join(f'<span>{l}{n}</span>' for l, n in items)}</div></div>
+    import integrations as ix
+    tools = [(ix.TOOLS[k]["logo"], ix.TOOLS[k]["name"], f"/integrations/{k}") for k in ix.ORDER]
+    extra = [("linkedin.svg", "LinkedIn", None), ("instagram.svg", "Instagram", None), ("x.svg", "X", None), ("facebook.svg", "Facebook", None)]
+    extra += [(f"{n}.svg", label, "/platform/mcp/") for n, label in AGENTS]
+    every = extra + tools
+    half = (len(every) + 1) // 2
+    def row(items, cls):
+        chips = "".join((f'<a class="sp-chip2" href="{h}">' if h else '<span class="sp-chip2">') + f'<img src="/assets/logos/{l}" alt="" width="22" height="22" loading="lazy">{n}' + ("</a>" if h else "</span>") for l, n, h in items)
+        return f'<div class="sp-marq {cls}"><div class="sp-marq__t">{chips}</div><div class="sp-marq__t" aria-hidden="true">{chips}</div></div>'
+    return f"""<section class="sp-stack" aria-labelledby="stack-h">
+<div class="sp-frame"><h2 class="sp-h2 sp-stack__h" id="stack-h">Work seamlessly <span class="sp-tone">with your tech stack</span></h2></div>
+{row(every[:half], "")}
+{row(every[half:], "sp-marq--rev")}
+<p class="sp-cta"><a class="btn btn--outline" href="/integrations/">See all integrations{i("arrow")}</a></p>
 </section>"""
 
 
@@ -223,7 +218,7 @@ SOCIAL_BODY = table(["Post", "When", "Best time"], [
     [f'{lg("linkedin")}3 findings that surprised us', "Tue 9:00", tag("Yes")],
     [f'{IG}What top teams do (carousel)', "Wed 12:30", tag("Yes")],
     [f'{XL}Where budgets are going', "Thu 8:15", tag("Yes")],
-    [f'{lg("meta")}The report, in 60 seconds', "Fri 11:00", tag("Close", "o")],
+    [f'{lg("facebook")}The report, in 60 seconds', "Fri 11:00", tag("Close", "o")],
 ]) + '<p class="sp-acts"><span class="sp-act sp-act--on">Schedule all 4</span><span class="sp-act">Move Friday to 9:00</span></p>'
 
 FORM_BODY = table(["Lead", "From", "Sent to"], [
@@ -241,7 +236,7 @@ RESULT_BODY = table(["Piece", "Clicks", "Leads", ""], [
 ]) + '<p class="sp-acts"><span class="sp-act sp-act--on">Add 2 more LinkedIn posts</span><span class="sp-act">See every piece</span></p>'
 
 FEATS = [
-    ("Your brand", "brand", "Claritia learns your brand", "from your website",
+    ("Your brand", "globe", "Claritia learns your brand", "from your website",
      "Enter your website address. Claritia reads the pages and saves your tone of voice, your colors and the people you write for. Tia uses these notes each time it writes.",
      [("globe", "Reads your website"), ("pen", "Saves your tone of voice and colors"), ("users", "Notes who reads you and what they ask")],
      "Start free", "brand.md", "Learn our brand from acme.com", 4, "I read 38 pages. Here is your voice, your colors and your readers.", BRAND_BODY),
@@ -269,34 +264,24 @@ FEATS = [
 
 
 def feats() -> str:
-    total = len(FEATS)
-    cards = []
+    ids = {"Your brand": "brand", "Campaigns": "campaigns", "Email": "workflows", "Social": "social", "Forms": "forms", "Results": "results"}
+    steps = []
     for n, (label, ic, h1, h2, p, pts, btn, crumb, ask, tools, say, body) in enumerate(FEATS):
-        items = "".join(f'<li>{i(a)}{t}</li>' for a, t in pts)
-        bars = "".join(f'<i{" class=is-on" if k <= n else ""}></i>' for k in range(total))
-        ids = {"Your brand": "brand", "Campaigns": "campaigns", "Email": "workflows", "Social": "social", "Forms": "forms", "Results": "results"}
-        anchor = f' id="{ids[label]}"' if label in ids else ""
-        cards.append(f"""<article class="sp-feat"{anchor} style="--n:{n}">
-<div class="sp-feat__t">
-<p class="sp-label">{label}</p>
-<h3 class="sp-h3">{h1} <span class="sp-tone">{h2}</span></h3>
-<p class="sp-lead">{p}</p>
-<ul class="sp-pts">{items}</ul>
-<p class="sp-cta sp-cta--left"><a class="btn btn--outline" href="{SIGNUP}">{btn}{i("arrow")}</a></p>
-<p class="sp-prog" aria-hidden="true"><span>{label}</span><span class="sp-prog__bars">{bars}</span></p>
-</div>
-{win(crumb, ask, tools, say, body)}
-</article>""")
-    return f"""<section class="sp-feats" aria-label="What Claritia does">
-<div class="sp-frame">{"".join(cards)}</div>
-</section>"""
+        steps.append(f"""<li class="sp-step{" is-on" if n == 0 else ""}" id="{ids[label]}" data-step="{n}">
+<button type="button" class="sp-step__h">{i(ic)}<span>{h1} {h2}</span></button>
+<div class="sp-step__more"><div><p>{p}</p><span class="sp-step__bar" aria-hidden="true"><i></i></span></div></div>
+<div class="sp-step__pane">{win(crumb, ask, tools, say, body)}</div>
+</li>""")
+    return f"""<div class="sp-frame sp-tour" style="--steps:{len(FEATS)}">
+<div class="sp-tour__stick"><ol class="sp-tour__list">{"".join(steps)}</ol></div>
+</div>"""
 
 
 # ---------- Everything you need ----------
 def bento() -> str:
     chans = "".join(f'<span class="sp-chan">{l}{n}{tag(t, "gr")}</span>' for l, n, t in [
         (lg("gmail"), "Email", "Weekly"), (lg("linkedin"), "LinkedIn", "Daily"), (IG, "Instagram", "Daily"),
-        (XL, "X", "Daily"), (lg("meta"), "Facebook", "Weekly"), (i("form", "sp-lg sp-lg--i"), "Forms", "Always on")])
+        (XL, "X", "Daily"), (lg("facebook"), "Facebook", "Weekly"), (i("form", "sp-lg sp-lg--i"), "Forms", "Always on")])
     sites = "".join(f'<span class="sp-chip">{lg(f)}{n}</span>' for f, n in [("wordpress", "WordPress"), ("webflow", "Webflow"), ("framer", "Framer"), ("shopify", "Shopify")])
     data = "".join(f'<span class="sp-chip">{lg(f)}{n}</span>' for f, n in [("hubspot", "HubSpot"), ("salesforce", "Salesforce"), ("googleanalytics", "Google Analytics"), ("slack", "Slack"), ("zapier", "Zapier")])
     brands = "".join(f'<p class="sp-brandrow">{ic}{n}{tag(t, tone)}</p>' for ic, n, t, tone in [
@@ -413,7 +398,6 @@ def end() -> str:
 <span class="sp-term__d">$</span> <span class="sp-caret" aria-hidden="true"></span></pre>
 </div>
 </div>
-<p class="sp-note">Sample company. Names and numbers here are samples.</p>
 </div>
 </section>"""
 
@@ -424,7 +408,6 @@ MAIN = f"""{ICONS}
 {diff()}
 {mcp()}
 {strip()}
-{feats()}
 {bento()}
 {pricing()}
 {blog()}
@@ -434,8 +417,8 @@ MAIN = f"""{ICONS}
 
 TITLE = "Claritia: The Agentic Marketing Platform"
 DESC = "One platform for all Email, Social, Forms and Campaigns. Tia, the AI agent in Claritia, plans each piece and waits for your approval."
-CSS = '<link rel="stylesheet" href="/assets/sample.css?v=5">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=5">\n'
-JS = '<script src="/assets/sample.js?v=5" defer></script>\n'
+CSS = '<link rel="stylesheet" href="/assets/sample.css?v=6">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=6">\n'
+JS = '<script src="/assets/sample.js?v=6" defer></script>\n'
 
 def main() -> None:
     # The home page. index.html also holds the header, phone menu and footer that tools/shell.py copies into every other

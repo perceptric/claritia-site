@@ -159,3 +159,35 @@
     });
   });
 })();
+
+/* The tour under "Let Tia run it": the step changes as the page scrolls; a click on a step scrolls to it. */
+(function () {
+  var tour = document.querySelector('.sp-tour');
+  if (!tour) return;
+  var stick = tour.querySelector('.sp-tour__stick');
+  var steps = [].slice.call(tour.querySelectorAll('.sp-step'));
+  var n = steps.length, cur = -1, mq = window.matchMedia('(min-width: 1101px)');
+  function span() {
+    var start = tour.getBoundingClientRect().top + window.scrollY - parseFloat(getComputedStyle(stick).top || 0);
+    return { start: start, len: Math.max(1, tour.offsetHeight - stick.offsetHeight) };
+  }
+  function show(k, part) {
+    if (k !== cur) { steps.forEach(function (s, j) { s.classList.toggle('is-on', j === k); }); cur = k; }
+    steps[k].style.setProperty('--p', Math.round(part * 100) + '%');
+  }
+  function update() {
+    if (!mq.matches) return;
+    var g = span(), p = Math.min(.9999, Math.max(0, (window.scrollY - g.start) / g.len)) * n;
+    show(Math.floor(p), p - Math.floor(p));
+  }
+  function go(k) {
+    var g = span();
+    window.scrollTo({ top: g.start + (k + .05) / n * g.len, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  }
+  steps.forEach(function (s, k) { s.querySelector('.sp-step__h').addEventListener('click', function () { if (mq.matches) go(k); }); });
+  window.addEventListener('scroll', update, { passive: true });
+  window.addEventListener('resize', update);
+  var hit = location.hash && steps.filter(function (s) { return '#' + s.id === location.hash; })[0];
+  if (hit && mq.matches) setTimeout(function () { go(steps.indexOf(hit)); }, 50);
+  update();
+})();

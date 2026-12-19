@@ -24,8 +24,8 @@ def logo(name: str, ext: str = "svg", cls: str = "k-lg") -> str:
     return f'<img class="{cls}" src="/assets/logos/{name}.{ext}" alt="" width="16" height="16" loading="lazy">'
 
 
-IG = '<svg class="k-ig" viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="igg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#feda75"/><stop offset=".35" stop-color="#fa7e1e"/><stop offset=".6" stop-color="#d62976"/><stop offset="1" stop-color="#4f5bd5"/></linearGradient></defs><rect x="2" y="2" width="20" height="20" rx="6" fill="url(#igg)"/><rect x="6.5" y="6.5" width="11" height="11" rx="5.5" fill="none" stroke="#fff" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.1" fill="#fff"/></svg>'
-XL = '<svg class="k-x" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="5" fill="#0f1419"/><path d="M6.5 6h3.2l2.6 3.6L15.5 6h1.8l-4.2 4.8L18 18h-3.2l-2.9-4-3.5 4H6.6l4.6-5.2z" fill="#fff"/></svg>'
+IG = '<img class="k-ig" src="/assets/logos/instagram.svg" alt="" width="16" height="16" loading="lazy">'
+XL = '<img class="k-x" src="/assets/logos/x.svg" alt="" width="16" height="16" loading="lazy">'
 
 RAIL = ["home", "spark", "flag", "users", "mail", "social", "form", "chart", "gear"]
 
@@ -265,7 +265,6 @@ def section() -> str:
 <nav class="sp-verblist" aria-label="What Tia does">{names}</nav>
 <div class="sp-steps">{steps}</div>
 </div></div>
-<p class="sp-note">Sample company. Names and numbers in these pictures are samples.</p>
 </div>
 </section>"""
 
@@ -285,5 +284,4 @@ def hero() -> str:
     return f"""<div class="sp-demo" id="demo">
 <div class="sp-dtabs" role="group" aria-label="What Tia does">{tabs}</div>
 <div class="sp-dstages">{stages}</div>
-<p class="sp-note">Sample company. Names and numbers in this demo are samples.</p>
 </div>"""

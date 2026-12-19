@@ -66,7 +66,6 @@ def hero(p: dict, group: str, top: str) -> str:
 <p class="sp-lead">{esc(p["lead"])}</p>
 <p class="sp-cta"><a class="btn btn--primary btn--lg" href="{sample.SIGNUP}">Start free{i("arrow")}</a><a class="btn btn--outline btn--lg" href="{sample.DEMO}">Book a demo</a></p>
 <div class="pg-shot">{shot(p)}</div>
-<p class="sp-note">Sample company. Names and numbers here are samples.</p>
 </div>
 </section>"""
 

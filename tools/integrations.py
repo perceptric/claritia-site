@@ -18,7 +18,8 @@ esc, I, APP, frame = px.esc, px.I, px.APP, px.frame
 
 
 def head_block(eyebrow, icon, title, sub, h_id):
-    return f'<div class="pd-head"><h2 class="h2" id="{h_id}">{title}</h2><p class="sub">{esc(sub)}</p></div>'
+    sub_p = f'<p class="sub">{esc(sub)}</p>' if sub else ""
+    return f'<div class="pd-head"><h2 class="h2" id="{h_id}">{title}</h2>{sub_p}</div>'
 
 
 def caps(items):
@@ -165,7 +166,7 @@ TOOLS = {
             ("Pick a channel", "Choose the channel each alert goes to."),
         ],
         "vis": lambda: f"""<div class="ix-panel">
-        <div class="ix-panel__head"><img src="/assets/logos/slack.svg" alt="" width="22" height="22"><b># inbound-leads</b><small>Example</small></div>
+        <div class="ix-panel__head"><img src="/assets/logos/slack.svg" alt="" width="22" height="22"><b># inbound-leads</b></div>
         <div class="ix-msg"><span class="av" style="background:var(--green-strong)">{I("mark")}</span><div>
           <b>Claritia<small>10:31 AM</small></b>
           <p>New fill on Demo request: Priya Raman, 2 to 10 people, Germany.</p>
@@ -225,7 +226,7 @@ TOOLS = {
             ("Get paid", "Payments go to your Stripe account and show on each fill."),
         ],
         "vis": lambda: f"""<div class="ix-panel">
-        <div class="ix-panel__head"><img src="/assets/logos/stripe.svg" alt="" width="22" height="22"><b>Catering quote</b><small>Example</small></div>
+        <div class="ix-panel__head"><img src="/assets/logos/stripe.svg" alt="" width="22" height="22"><b>Catering quote</b></div>
         <div class="ix-rows">{row("40 guests, buffet", val("$1,520"))}{row("Open bar", val("$480"))}</div>
         <div class="ix-total"><span>Total</span><b>$2,000</b></div>
         <div class="ix-total" style="padding-top:0;border-top:0"><span>Deposit now, 20%</span><b style="font-size:20px">$400</b></div>
@@ -324,7 +325,7 @@ def tool_page(k):
       </div>
     </section>"""
     workflows = f"""    <section class="pd-sec" aria-labelledby="wf-h">
-      {head_block("Workflows", "flow", f"What you can do with {esc(t['name'])}", "Tags show the plan a workflow starts on.", "wf-h")}
+      {head_block("Workflows", "flow", f"What you can do with {esc(t['name'])}", "", "wf-h")}
       {caps(t["caps"])}
     </section>"""
     steps = "".join(f"<li><b>{esc(a)}</b><span>{esc(b)}</span></li>" for a, b in t["steps"])

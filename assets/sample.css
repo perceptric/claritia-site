@@ -330,3 +330,67 @@ html:not(.js) .sp-faq__a { display: block; }
   .sp-dstage, .sp-faq__q .i, .sp-rot__w { transition: none; }
   .js .sp-caret, .js .sp-wires--6 path, .sp-dtab.is-run .sp-dtab__bar { animation: none; }
 }
+
+/* ---------- Work from your AI: the big line, then the tour that changes as you scroll ---------- */
+.sp-agents { padding-bottom: 40px; }
+.sp-hx { max-width: 1080px; font-size: 56px; line-height: 64px; font-weight: 500; letter-spacing: -.04em; color: var(--ink); text-wrap: balance; }
+.sp-word { display: inline-flex; align-items: center; gap: .18em; white-space: nowrap; }
+.sp-word img { width: .78em; height: .78em; object-fit: contain; }
+.sp-lead--xl { max-width: 780px; margin-top: 24px; font-size: 20px; line-height: 31px; }
+.sp-tour { margin-top: 64px; }
+.sp-tour__list { display: grid; gap: 48px; }
+.sp-step__h { display: flex; align-items: flex-start; gap: 12px; width: 100%; padding: 0; border: 0; background: none; text-align: left; font: inherit; font-size: 22px; line-height: 28px; font-weight: 500; letter-spacing: -.02em; color: var(--ink); }
+.sp-step__h .i { width: 20px; height: 20px; flex: none; margin-top: 4px; color: var(--green-strong); }
+.sp-step__more p { margin-top: 10px; font-size: 15px; line-height: 23px; color: var(--body); text-wrap: pretty; }
+.sp-step__bar { display: none; }
+.sp-step__pane { margin-top: 20px; }
+@media (min-width: 1101px) {
+  .js .sp-tour { height: calc(var(--steps) * 75vh + 100vh); }
+  .js .sp-tour__stick { position: sticky; top: calc(var(--sp-head) + 16px); height: calc(100vh - var(--sp-head) - 32px); min-height: 600px; max-height: 780px; }
+  .js .sp-tour__list { display: flex; flex-direction: column; justify-content: center; gap: 8px; width: 40%; height: 100%; }
+  .js .sp-step { border-radius: var(--r-xl); background: var(--surface-2); transition: background .3s ease, box-shadow .3s ease; }
+  .js .sp-step.is-on { background: var(--surface); box-shadow: 0 0 0 1px var(--line), 0 12px 32px -20px rgba(0,0,0,.18); }
+  .js .sp-step__h { padding: 16px 20px; font-size: 16px; line-height: 23px; letter-spacing: -.01em; color: var(--faint); cursor: pointer; transition: color .3s ease; }
+  .js .sp-step__h:hover, .js .sp-step.is-on .sp-step__h { color: var(--ink); }
+  .js .sp-step__h .i { width: 18px; height: 18px; margin-top: 2px; color: inherit; }
+  .js .sp-step.is-on .sp-step__h .i { color: var(--green-strong); }
+  .js .sp-step__more { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .35s ease; }
+  .js .sp-step.is-on .sp-step__more { grid-template-rows: 1fr; }
+  .js .sp-step__more > div { overflow: hidden; }
+  .js .sp-step__more p { margin: 0; padding: 0 20px 14px 50px; font-size: 14px; line-height: 21px; }
+  .js .sp-step__bar { display: block; height: 2px; margin: 0 20px 14px 50px; border-radius: 2px; background: var(--line-light); overflow: hidden; }
+  .js .sp-step__bar i { display: block; width: var(--p, 0%); height: 100%; background: var(--green); }
+  .js .sp-step__pane { position: absolute; top: 0; right: 0; bottom: 0; width: calc(60% - 32px); margin: 0; opacity: 0; visibility: hidden; transform: translateY(12px); transition: opacity .35s ease, transform .35s ease, visibility .35s; }
+  .js .sp-step.is-on .sp-step__pane { opacity: 1; visibility: visible; transform: none; }
+  .js .sp-step__pane .sp-shot { height: 100%; }
+  .js .sp-step__pane .sp-win { min-height: 0; }
+}
+
+/* ---------- Every integration, moving ---------- */
+.sp-stack { padding: 104px 0; background: var(--bg); border-top: 1px solid var(--line-light); border-bottom: 1px solid var(--line-light); }
+.sp-stack__h { text-align: center; }
+.sp-marq { display: flex; margin-top: 44px; overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+.sp-marq + .sp-marq { margin-top: 14px; }
+.sp-marq__t { display: flex; flex: none; gap: 14px; padding-right: 14px; animation: sp-marq 90s linear infinite; }
+.sp-marq--rev .sp-marq__t { animation-direction: reverse; }
+.sp-marq:hover .sp-marq__t { animation-play-state: paused; }
+@keyframes sp-marq { to { transform: translateX(-100%); } }
+.sp-chip2 { display: inline-flex; align-items: center; gap: 10px; height: 52px; padding: 0 18px; border-radius: var(--r-lg); background: var(--surface); box-shadow: 0 0 0 1px var(--line); font-size: 15px; font-weight: 500; color: var(--ink); white-space: nowrap; text-decoration: none; }
+.sp-chip2 img { width: 22px; height: 22px; object-fit: contain; }
+a.sp-chip2:hover { box-shadow: 0 0 0 1px var(--line-strong); }
+.sp-stack .sp-cta { margin-top: 40px; }
+@media (max-width: 760px) {
+  .sp-hx { font-size: 34px; line-height: 40px; }
+  .sp-lead--xl { font-size: 17px; line-height: 26px; }
+  .sp-step__h { font-size: 19px; line-height: 25px; }
+  .sp-stack { padding: 72px 0; }
+  .sp-chip2 { height: 44px; padding: 0 14px; font-size: 14px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sp-marq__t { animation: none; }
+  .js .sp-step, .js .sp-step__h, .js .sp-step__more, .js .sp-step__pane { transition: none; }
+}
+@media (min-width: 1101px) {
+  .js .sp-step__pane .sp-shot { align-items: stretch; }
+  .js .sp-step__pane .sp-win { height: 100%; }
+}
