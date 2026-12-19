@@ -61,36 +61,14 @@ def i(name: str) -> str:
 CHEV = '<svg class="nav__chev" aria-hidden="true"><use href="#i-chev"/></svg>'
 ARROW = '<svg class="i" aria-hidden="true"><use href="#arrow"/></svg>'
 
-# ---------- Platform: (column, [(name, icon, page, fallback)]) ----------
+# ---------- Platform: the product pages, (name, icon, page, one line) ----------
 PLATFORM = [
-    ("Campaigns", [
-        ("Campaign planner", "n-flag", "/platform/campaigns", "/#campaigns"),
-        ("Content calendar", "n-cal", "/platform/calendar", "/#campaigns"),
-        ("Brand voice", "n-pen", "/platform/brand-voice", "/#brand"),
-        ("Approvals", "n-check", "/platform/approvals", "/#campaigns"),
-        ("Results and Google Analytics", "n-chart", "/platform/results", "/#results"),
-    ]),
-    ("Email", [
-        ("Email workflows", "n-flow", "/platform/email-workflows", "/#workflows"),
-        ("A/B tests", "n-ab", "/platform/ab-tests", "/#workflows"),
-        ("Link tracking", "n-link", "/platform/link-tracking", "/#workflows"),
-        ("List cleaning", "n-clean", "/platform/list-cleaning", "/#workflows"),
-        ("Sending domain", "n-shield", "/platform/sending-domain", "/#workflows"),
-    ]),
-    ("Social", [
-        ("Post writer", "n-pen", "/platform/post-writer", "/#social"),
-        ("Social calendar", "n-cal", "/platform/social-calendar", "/#social"),
-        ("Social inbox", "n-chat", "/platform/social-inbox", "/#social"),
-        ("Social analytics", "n-chart", "/platform/social-analytics", "/#social"),
-    ]),
-    ("Forms and pages", [
-        ("Forms", "n-form", "/platform/forms", "/products/forms"),
-        ("Landing pages", "n-page", "/platform/landing-pages", "/#forms"),
-        ("Send leads to your CRM", "n-route", "/platform/crm-sync", "/#forms"),
-        ("Audiences", "n-users", "/platform/audiences", "/#forms"),
-        ("Form templates", "n-grid", "/templates", "/templates"),
-    ]),
+    ("Campaigns", "n-flag", "/platform/campaigns", "Plan every launch, end to end"),
+    ("Email", "n-mail", "/platform/email", "Workflows and sends in your brand"),
+    ("Social", "n-social", "/platform/social", "Draft, schedule and answer every post"),
+    ("Forms and pages", "n-form", "/platform/forms", "Turn visitors into leads"),
 ]
+TIA = ("Tia", "/platform/tia")
 
 # ---------- Solutions: (column, [(name, page, fallback)]) ----------
 WHO = [("Marketing teams", "marketing-teams"), ("Founders", "founders"), ("Agencies", "agencies"), ("Content teams", "content-teams"),
@@ -113,17 +91,15 @@ def tmpl_fallback(slug: str) -> str | None:
 
 
 def platform_panel() -> str:
-    cols = []
-    for head, items in PLATFORM:
-        rows = "".join(f'<a class="pitem" href="{go(p, f)}"><span class="ptile">{i(ic)}</span>{esc(n)}</a>' for n, ic, p, f in items if go(p, f))
-        cols.append(f'<div class="pcol"><b class="mcol__h">{head}</b>{rows}</div>')
-    tia = go("/platform/tia", "/#demo")
+    """Laid out like Quotient's: Tia's card on the left, the product pages with one line each on the right."""
+    rows = "".join(f'<a class="pitem pitem--big" href="{p}"><span class="ptile">{i(ic)}</span><span><b>{esc(n)}</b><small>{esc(s)}</small></span></a>'
+                   for n, ic, p, s in PLATFORM if exists(p))
+    tia = go(TIA[1], "/#demo")
     mcp = go("/platform/mcp", "/#mcp")
-    card = f"""<div class="pcol pcol--tia"><b class="mcol__h">Tia</b>
-<a class="pitem" href="{tia}"><span class="ptile">{i("n-spark")}</span>Tia, the AI agent</a>
-<a class="pitem" href="{mcp}"><span class="ptile">{i("n-plug")}</span>MCP server</a>
-<a class="tia-card" href="{tia}"><span class="tia-card__mark">{i("n-spark")}</span><b>Meet Tia</b><span>The AI agent in Claritia. It plans campaigns, email workflows and posts, and waits for your approval.</span><em>See what Tia does{ARROW}</em></a></div>"""
-    return f'<div class="nav__panel nav__panel--plat"><div class="pcols">{"".join(cols)}{card}</div></div>'
+    card = f"""<div class="pcol pcol--tia">
+<a class="tia-card" href="{tia}"><span class="tia-card__mark">{i("n-spark")}</span><b>Meet Tia</b><span>The AI agent in Claritia. It remembers your brand, plans your campaigns and waits for your OK.</span><em>See what Tia does{ARROW}</em></a>
+<a class="pitem" href="{mcp}"><span class="ptile">{i("n-plug")}</span>Use Claritia from Claude or ChatGPT</a></div>"""
+    return f'<div class="nav__panel nav__panel--plat"><div class="pcols">{card}<div class="pgrid">{rows}</div></div></div>'
 
 
 def solutions_panel() -> str:
@@ -192,7 +168,7 @@ def header(old: str) -> str:
 
 
 def sheet() -> str:
-    plat = [(n, go(p, f)) for _, items in PLATFORM for n, _, p, f in items[:1]] + [("Tia, the AI agent", go("/platform/tia", "/#demo"))]
+    plat = [(n, p) for n, _, p, _ in PLATFORM if exists(p)] + [("Tia, the AI agent", go(TIA[1], "/#demo"))]
     links = "".join(f'<a href="{h}">{esc(n)}</a>' for n, h in plat)
     return f"""<div class="sheet">
   <div class="sheet__body">
@@ -219,12 +195,7 @@ def footer() -> str:
         if more:
             items += f'<li><a class="site-footer__more" href="{more[1]}">{more[0]}{ARROW}</a></li>'
         return f'      <div class="site-footer__col"><h2>{head}</h2><ul>{items}</ul></div>'
-    plat = [(n, go(p, f)) for n, p, f in [
-        ("Campaign planner", "/platform/campaigns", "#campaigns"), ("Brand voice", "/platform/brand-voice", "#brand"),
-        ("Email workflows", "/platform/email-workflows", "#workflows"), ("A/B tests", "/platform/ab-tests", "#workflows"),
-        ("Post writer", "/platform/post-writer", "#social"), ("Social inbox", "/platform/social-inbox", "#social"),
-        ("Forms", "/platform/forms", "/products/forms"), ("Landing pages", "/platform/landing-pages", "#forms"),
-        ("Tia, the AI agent", "/platform/tia", "#demo")]]
+    plat = [(n, p) for n, _, p, _ in PLATFORM if exists(p)] + [("Tia, the AI agent", go(TIA[1], "#demo"))]
     ix = [("HubSpot", "/integrations/hubspot"), ("Salesforce", "/integrations/salesforce"), ("Shopify", "/integrations/shopify"),
           ("WordPress", "/integrations/wordpress"), ("Webflow", "/integrations/webflow"), ("Google Analytics", "/integrations/google-analytics")]
     res = [("Blog", "/blog"), ("Form templates", "/templates"), ("MCP server", go("/platform/mcp", "#mcp")),

@@ -16,7 +16,7 @@ ROOT = shell.ROOT
 SECTIONS = [("platform", "pages.json", "Platform"), ("solutions", "solutions.json", "Solutions"), ("compare", "compare.json", "Compare")]
 DATA = {folder: json.loads((ROOT / "tools" / src).read_text()) for folder, src, _ in SECTIONS}
 CSS = ('<link rel="stylesheet" href="/assets/sample.css?v=5">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=5">\n'
-       '<link rel="stylesheet" href="/assets/pages.css?v=4">\n')
+       '<link rel="stylesheet" href="/assets/pages.css?v=6">\n')
 JS = '<script src="/assets/sample.js?v=5" defer></script>\n'
 i, lg, tag = sample.i, sample.lg, sample.tag
 esc = lambda s: html.escape(s, quote=True)
@@ -129,7 +129,7 @@ def faq(p: dict) -> str:
 </section>"""
 
 
-KEEP_CASE = {"Tia, the AI agent", "MCP server", "A/B tests"}
+KEEP_CASE = {"Tia, the AI agent", "MCP server", "A/B tests", "Tia"}
 
 
 def faq_ld(p: dict) -> str:
@@ -138,7 +138,49 @@ def faq_ld(p: dict) -> str:
     return f'<script type="application/ld+json">{json.dumps(data)}</script>\n'
 
 
+def sec_row(n: int, s: dict) -> str:
+    """One big section of a product page: a label, a headline and a few lines beside a picture of that part of the app."""
+    more = f'<p class="sp-cta sp-cta--left"><a class="btn btn--outline" href="{esc(s["link"][1])}">{esc(s["link"][0])}{i("arrow")}</a></p>' if s.get("link") else ""
+    return f"""<div class="pr-row{' pr-row--flip' if n % 2 else ''}">
+<div class="pr-copy"><p class="pr-label">{esc(s["label"])}</p><h2 class="pr-h">{esc(s["h"])}</h2><p class="pr-text">{esc(s["text"])}</p>{more}</div>
+<div class="pr-pic">{shot(s)}</div>
+</div>"""
+
+
+def secs(p: dict) -> str:
+    return f"""<section class="sp-sec pr-secs" aria-label="{esc(p["name"])}">
+<div class="sp-frame">{"".join(sec_row(n, s) for n, s in enumerate(p["secs"]))}</div>
+</section>"""
+
+
+def also(p: dict) -> str:
+    cards = "".join(f'<div class="sp-box pg-box pr-also"><span class="pg-ic">{i(ic)}</span><h3>{esc(h)}</h3><p>{esc(t)}</p></div>' for ic, h, t in p["also"])
+    return f"""<section class="sp-sec sp-sec--bg" aria-labelledby="also-h">
+<div class="sp-frame">
+<div class="sp-head"><h2 class="sp-h2" id="also-h">Also in <span class="sp-tone">{esc(p["name"] if p["name"] == "Tia" else p["name"].lower())}</span></h2></div>
+<div class="pg-grid">{cards}</div>
+</div>
+</section>"""
+
+
+def product(p: dict, folder: str, top: str) -> str:
+    """A product page, laid out like Quotient's: hero, two or three big sections, Also in, questions and the dark end."""
+    main = f"""{sample.ICONS}
+<div class="sp">
+{hero(p, p["name"], top)}
+{works(p)}
+{secs(p)}
+{also(p)}
+{faq(p)}
+{sample.end()}
+</div>"""
+    head = shell.head(p["title"], p["desc"], f'/{folder}/{p["slug"]}', CSS + faq_ld(p))
+    return head + shell.body(main, JS).replace("<body>", '<body class="home sp-page">', 1)
+
+
 def page(p: dict, group: dict, folder: str, top: str) -> str:
+    if p.get("kind") == "product":
+        return product(p, folder, top)
     main = f"""{sample.ICONS}
 <div class="sp">
 {hero(p, group["name"], top)}

@@ -1,17 +1,18 @@
 [
  {
-  "name": "Campaigns",
+  "name": "Product",
   "pages": [
    {
     "slug": "campaigns",
-    "name": "Campaign planner",
-    "short": "Tia plans each campaign from one line",
+    "kind": "product",
+    "name": "Campaigns",
+    "short": "Plan every launch, end to end",
     "icon": "flag",
-    "title": "Campaign planner: Tia plans your marketing campaigns | Claritia",
-    "desc": "Tell Tia the goal in one line. Claritia lists every email, post and form, gives each a date and an owner, and waits for your approval.",
-    "h1": "Plan a whole campaign",
-    "tone": "from one line",
-    "lead": "Tell Tia the goal. Tia lists every email, post and form you need, gives each one a date and writes the first drafts.",
+    "title": "Campaigns: plan, approve and measure every launch | Claritia",
+    "desc": "Plan a launch with Tia, see every email and post on one calendar, approve each piece and see what each campaign brought in.",
+    "h1": "One place to plan",
+    "tone": "and measure every launch",
+    "lead": "Tell Tia the goal. Claritia plans each piece on one calendar, waits for your OK, and shows what each piece brought in.",
     "crumb": "Spring launch",
     "ask": "Plan the launch of our spring report.",
     "tools": 6,
@@ -58,25 +59,174 @@
      "Approve all 5",
      "Open the campaign"
     ],
-    "how": [
-     "One page for",
-     "each campaign"
+    "secs": [
+     {
+      "label": "Calendar",
+      "h": "Every piece on one calendar",
+      "text": "See each email and post by the day it goes out. Drag a piece to another day to move it. The email on the calendar is the email that sends.",
+      "crumb": "Calendar",
+      "ask": "What goes out next week?",
+      "tools": 2,
+      "say": "Next week has 6 pieces. Tuesday is busy, so I suggest moving the X post to Thursday.",
+      "head": [
+       "Day",
+       "Piece",
+       "Kind",
+       ""
+      ],
+      "rows": [
+       [
+        "Mon 3",
+        "icon:mail|The report is here",
+        "Email",
+        "tag:Ready"
+       ],
+       [
+        "Tue 4",
+        "logo:linkedin|3 things we learned",
+        "Social",
+        "tag:Ready"
+       ],
+       [
+        "Tue 4",
+        "logo:x|Where budgets go",
+        "Social",
+        "tag:Draft"
+       ],
+       [
+        "Wed 5",
+        "logo:instagram|What top teams do",
+        "Social",
+        "tag:Ready"
+       ],
+       [
+        "Fri 7",
+        "icon:mail|Your report is waiting",
+        "Email",
+        "tag:Draft"
+       ]
+      ],
+      "acts": [
+       "Move the X post to Thursday",
+       "Open the calendar"
+      ]
+     },
+     {
+      "label": "Approvals",
+      "h": "Nothing goes out until you say yes",
+      "text": "Tia drafts and plans. Each send, schedule or publish waits for an owner to confirm it, and each piece can have its own approver.",
+      "crumb": "Needs you",
+      "ask": "What needs me today?",
+      "tools": 2,
+      "say": "You have 3 pieces to approve and 1 task to review. One task is late.",
+      "head": [
+       "Item",
+       "Why",
+       ""
+      ],
+      "rows": [
+       [
+        "icon:mail|The report is here",
+        "Approve the piece",
+        "tag:Needs you"
+       ],
+       [
+        "logo:linkedin|3 things we learned",
+        "Approve the piece",
+        "tag:Needs you"
+       ],
+       [
+        "logo:x|Where budgets go",
+        "Approve the piece",
+        "tag:Needs you"
+       ],
+       [
+        "icon:list|Write the FAQ",
+        "Tia finished it, review it",
+        "tag:Waiting"
+       ],
+       [
+        "icon:list|Pick the cover photo",
+        "Due yesterday",
+        "tag:Waiting"
+       ]
+      ],
+      "acts": [
+       "Approve all 3",
+       "Send one back"
+      ]
+     },
+     {
+      "label": "Results",
+      "h": "See what each campaign brought in",
+      "text": "Claritia counts sign-ups by source for each campaign, down to the email or post that brought them. Your forms also send events to your own Google Analytics.",
+      "crumb": "Results",
+      "ask": "How did the spring launch do?",
+      "tools": 4,
+      "say": "The launch brought 186 sign-ups. LinkedIn brought the most. I suggest two more LinkedIn posts next week.",
+      "head": [
+       "Source",
+       "Sign-ups",
+       ""
+      ],
+      "rows": [
+       [
+        "logo:linkedin|LinkedIn",
+        "71",
+        "tag:Top"
+       ],
+       [
+        "icon:mail|Email",
+        "58",
+        ""
+       ],
+       [
+        "icon:search|Search",
+        "35",
+        ""
+       ],
+       [
+        "logo:x|X",
+        "22",
+        ""
+       ]
+      ],
+      "acts": [
+       "Add 2 LinkedIn posts",
+       "See every piece"
+      ]
+     }
     ],
-    "blocks": [
+    "also": [
      [
-      "flag",
-      "Pieces and tasks in one place",
-      "Each campaign has its own page with tabs for tasks, pieces, a calendar, docs, results and activity."
+      "pen",
+      "Your brand, learned from your site",
+      "Claritia reads your website and saves your tone, colors and fonts. Tia writes from it."
      ],
      [
       "users",
-      "Give work to people or to Tia",
-      "Each task has an owner, dates, a priority and a status. Give a task to Tia and it comes back to you for review."
+      "Tasks for people and for Tia",
+      "Give a task to a teammate or to Tia. Work Tia does comes back to you for review."
      ],
      [
       "grid",
       "See it your way",
-      "Look at your campaigns as a table, a board, a timeline or a calendar. Save a campaign as a template and start the next one from it."
+      "Look at campaigns as a table, a board, a timeline or a calendar."
+     ],
+     [
+      "layers",
+      "Reuse what worked",
+      "Save a campaign as a template and start the next one from it."
+     ],
+     [
+      "chat",
+      "Comments and mentions",
+      "Talk about a piece where it lives. Mentions and late work raise an alert."
+     ],
+     [
+      "chart",
+      "Google Analytics",
+      "Forms send view, start and lead events to your own GA4."
      ]
     ],
     "works": [
@@ -112,11 +262,15 @@
      ],
      [
       "Can Tia send things on its own?",
-      "No. Tia writes drafts and does tasks. Sending, scheduling and publishing always wait for an owner to confirm."
+      "No. Tia writes drafts and does tasks. Every send, schedule or publish waits for an owner to confirm it."
      ],
      [
-      "What happens when a task runs late?",
-      "A daily check flags late tasks. The owner gets an alert, and Tia leaves a note on the campaign."
+      "How does Claritia know where a sign-up came from?",
+      "Links carry the campaign's UTM tags. When someone fills a form, Claritia reads the tags and counts the sign-up for that campaign and source."
+     ],
+     [
+      "Does Campaigns pull reports from Google Analytics?",
+      "No. Your forms send events to your own GA4, so you see them in your Google Analytics reports."
      ],
      [
       "Can I reuse a campaign?",
@@ -125,465 +279,16 @@
     ]
    },
    {
-    "slug": "calendar",
-    "name": "Content calendar",
-    "short": "Every piece on one calendar",
-    "icon": "cal",
-    "title": "Content calendar for emails, posts and forms | Claritia",
-    "desc": "See every email, social post and form of a campaign by date. Drag a piece to a new day. Open any piece from the calendar.",
-    "h1": "Every piece of a campaign",
-    "tone": "on one calendar",
-    "lead": "See each email, post and form by the day it goes out. Drag a piece to move it. Click it to open it.",
-    "crumb": "Calendar",
-    "ask": "What goes out next week?",
-    "tools": 2,
-    "say": "Next week has 6 pieces. Tuesday is busy, so I suggest moving the X post to Thursday.",
-    "head": [
-     "Day",
-     "Piece",
-     "Kind",
-     ""
-    ],
-    "rows": [
-     [
-      "Mon 3",
-      "icon:mail|The report is here",
-      "Email",
-      "tag:Ready"
-     ],
-     [
-      "Tue 4",
-      "logo:linkedin|3 things we learned",
-      "Social",
-      "tag:Ready"
-     ],
-     [
-      "Tue 4",
-      "logo:x|Where budgets go",
-      "Social",
-      "tag:Draft"
-     ],
-     [
-      "Wed 5",
-      "logo:instagram|What top teams do",
-      "Social",
-      "tag:Ready"
-     ],
-     [
-      "Fri 7",
-      "icon:mail|Your report is waiting",
-      "Email",
-      "tag:Draft"
-     ]
-    ],
-    "acts": [
-     "Move the X post to Thursday",
-     "Open the calendar"
-    ],
-    "how": [
-     "Plan by date,",
-     "move by drag"
-    ],
-    "blocks": [
-     [
-      "cal",
-      "A calendar in each campaign",
-      "Each campaign has a Calendar tab that shows up to three months. Pieces without a date wait in a list below it."
-     ],
-     [
-      "grid",
-      "All campaigns, one month",
-      "The Campaigns home has a month view for every campaign. Drag a piece to another day and it keeps its length."
-     ],
-     [
-      "social",
-      "A week view for social",
-      "Social has its own week calendar, with a button that fills the next free time slot."
-     ]
-    ],
-    "works": [
-     [
-      "icon:mail",
-      "Email"
-     ],
-     [
-      "logo:linkedin",
-      "LinkedIn"
-     ],
-     [
-      "logo:instagram",
-      "Instagram"
-     ],
-     [
-      "logo:x",
-      "X"
-     ],
-     [
-      "logo:meta",
-      "Facebook"
-     ]
-    ],
-    "faq": [
-     [
-      "What shows on the calendar?",
-      "Each piece of a campaign that has a send date: emails, social posts, forms, landing pages and workflows."
-     ],
-     [
-      "Can I move a piece?",
-      "Yes. Drag it to another day on the month view."
-     ],
-     [
-      "Is there a calendar just for social posts?",
-      "Yes. Social has a week calendar with every post, its status and the campaign it belongs to."
-     ],
-     [
-      "Can I see more than one month?",
-      "A campaign's Calendar tab shows up to three months at once."
-     ]
-    ]
-   },
-   {
-    "slug": "brand-voice",
-    "name": "Brand voice",
-    "short": "Claritia learns your brand from your site",
-    "icon": "pen",
-    "title": "Brand voice: Claritia learns your brand from your website | Claritia",
-    "desc": "Add your website. Claritia saves your logo, colors, fonts, tone and the words you use and avoid. Tia writes from this brief.",
-    "h1": "Claritia learns your brand",
-    "tone": "from your website",
-    "lead": "Add your website. Claritia saves your logo, colors, fonts and tone. Tia writes every email and post from this brief.",
-    "crumb": "Brand",
-    "ask": "Learn our brand from acme.com.",
-    "tools": 3,
-    "say": "Here is your brand book. Your tone is short and plain. I added 4 brand rules. Change anything you like.",
-    "head": [
-     "Part",
-     "What Claritia saved",
-     ""
-    ],
-    "rows": [
-     [
-      "icon:pen|Tone",
-      "Short sentences, real numbers",
-      "tag:Ready"
-     ],
-     [
-      "icon:list|Words you use",
-      "simple, fast, team",
-      "tag:Ready"
-     ],
-     [
-      "icon:shield|Words you avoid",
-      "revolutionary, synergy",
-      "tag:Ready"
-     ],
-     [
-      "icon:star|Colors",
-      "Acme Green, Night, Sand",
-      "tag:Ready"
-     ],
-     [
-      "icon:check|Rules",
-      "4 brand rules",
-      "tag:Ready"
-     ]
-    ],
-    "acts": [
-     "Save the brand book",
-     "Edit the voice"
-    ],
-    "how": [
-     "One brief that",
-     "Tia writes from"
-    ],
-    "blocks": [
-     [
-      "globe",
-      "Reads your website",
-      "A quick read takes a few seconds. A full scan of your site takes about a minute."
-     ],
-     [
-      "pen",
-      "A voice you can edit",
-      "The voice box says who you write for, your tone, and the words to use and avoid. Edit it any time."
-     ],
-     [
-      "mail",
-      "On-brand emails",
-      "Emails use your brand colors and fonts. Tia keeps to your voice and your rules."
-     ]
-    ],
-    "works": [
-     [
-      "icon:globe",
-      "Your website"
-     ],
-     [
-      "icon:mail",
-      "Emails"
-     ],
-     [
-      "icon:social",
-      "Social posts"
-     ],
-     [
-      "icon:form",
-      "Forms"
-     ]
-    ],
-    "faq": [
-     [
-      "What does the brand book hold?",
-      "Your logo, colors, fonts, buttons, corners, images, tone, words you use and avoid, calls to action and 3 to 6 brand rules."
-     ],
-     [
-      "How long does it take?",
-      "A quick read takes a few seconds. A full scan takes about a minute."
-     ],
-     [
-      "Can I change what Claritia saved?",
-      "Yes. Every part is in Settings, under Brand, and you can edit it."
-     ],
-     [
-      "Where is the brand used?",
-      "Tia writes from the voice brief, and emails use your brand colors."
-     ]
-    ]
-   },
-   {
-    "slug": "approvals",
-    "name": "Approvals",
-    "short": "Nothing goes out until you say yes",
-    "icon": "check",
-    "title": "Approvals: nothing goes out until you say yes | Claritia",
-    "desc": "Tia drafts and plans. Sending, scheduling and publishing wait for an owner to confirm. Pieces go to the right approver with an alert.",
-    "h1": "Nothing goes out",
-    "tone": "until you say yes",
-    "lead": "Tia drafts and plans. Each send, schedule or publish waits for an owner to confirm it.",
-    "crumb": "Needs you",
-    "ask": "What needs me today?",
-    "tools": 2,
-    "say": "You have 3 pieces to approve and 1 task to review. One task is late.",
-    "head": [
-     "Item",
-     "Why",
-     ""
-    ],
-    "rows": [
-     [
-      "icon:mail|The report is here",
-      "Approve the piece",
-      "tag:Needs you"
-     ],
-     [
-      "logo:linkedin|3 things we learned",
-      "Approve the piece",
-      "tag:Needs you"
-     ],
-     [
-      "logo:x|Where budgets go",
-      "Approve the piece",
-      "tag:Needs you"
-     ],
-     [
-      "icon:list|Write the FAQ",
-      "Tia finished it, review it",
-      "tag:Waiting"
-     ],
-     [
-      "icon:list|Pick the cover photo",
-      "Due yesterday",
-      "tag:Waiting"
-     ]
-    ],
-    "acts": [
-     "Approve all 3",
-     "Send one back"
-    ],
-    "how": [
-     "You stay",
-     "in control"
-    ],
-    "blocks": [
-     [
-      "check",
-      "Confirm before it goes out",
-      "Sending, scheduling and publishing always show a Confirm card. Only an owner of the workspace can confirm."
-     ],
-     [
-      "users",
-      "The right approver",
-      "Each piece can have its own approver. It shows on their Needs you list with Approve and Send back."
-     ],
-     [
-      "bell",
-      "Alerts that reach you",
-      "The bell shows mentions, new tasks, approvals and late work. An alert left unread for 15 minutes is sent by email."
-     ]
-    ],
-    "works": [
-     [
-      "icon:mail",
-      "Email"
-     ],
-     [
-      "icon:social",
-      "Social posts"
-     ],
-     [
-      "icon:form",
-      "Forms"
-     ],
-     [
-      "icon:bell",
-      "Alerts by email"
-     ]
-    ],
-    "faq": [
-     [
-      "Can Tia send an email by itself?",
-      "No. Tia can draft and plan, and an owner has to confirm each send, schedule or publish."
-     ],
-     [
-      "Who can approve?",
-      "Each piece can name an approver. Confirming a send or a publish needs an owner of the workspace."
-     ],
-     [
-      "Can my team leave comments?",
-      "Yes. Comment and @mention people on campaigns, tasks, pieces and docs."
-     ],
-     [
-      "How do I approve many posts at once?",
-      "Use Approve all on the social calendar or the campaign list."
-     ]
-    ]
-   },
-   {
-    "slug": "results",
-    "name": "Results and Google Analytics",
-    "short": "See what each campaign brought in",
-    "icon": "chart",
-    "title": "Campaign results and Google Analytics events | Claritia",
-    "desc": "See sign-ups by source for each campaign, email opens and clicks, and social reach. Forms send events to your own Google Analytics.",
-    "h1": "See what each campaign",
-    "tone": "brought in",
-    "lead": "Claritia counts sign-ups by source for each campaign. Your forms also send events to your own Google Analytics.",
-    "crumb": "Results",
-    "ask": "How did the spring launch do?",
-    "tools": 4,
-    "say": "The launch brought 186 sign-ups. LinkedIn brought the most. I suggest two more LinkedIn posts next week.",
-    "head": [
-     "Source",
-     "Sign-ups",
-     ""
-    ],
-    "rows": [
-     [
-      "logo:linkedin|LinkedIn",
-      "71",
-      "tag:Top"
-     ],
-     [
-      "icon:mail|Email",
-      "58",
-      ""
-     ],
-     [
-      "icon:search|Search",
-      "35",
-      ""
-     ],
-     [
-      "logo:x|X",
-      "22",
-      ""
-     ]
-    ],
-    "acts": [
-     "Add 2 LinkedIn posts",
-     "See every piece"
-    ],
-    "how": [
-     "Numbers you",
-     "can act on"
-    ],
-    "blocks": [
-     [
-      "flag",
-      "Results for each campaign",
-      "A campaign's Results tab counts sign-ups by source and by piece, with a bar toward your goal."
-     ],
-     [
-      "mail",
-      "Email and social numbers",
-      "Email shows sends, opens and clicks, with bot opens left out. Social shows reach, engagement and your best times to post."
-     ],
-     [
-      "chart",
-      "Events in Google Analytics",
-      "Forms send view, start and lead events to your own GA4. They can also go to Google Tag Manager, Meta, Google Ads, Segment, PostHog, Mixpanel and Amplitude."
-     ]
-    ],
-    "works": [
-     [
-      "logo:googleanalytics",
-      "Google Analytics"
-     ],
-     [
-      "logo:googleads",
-      "Google Ads"
-     ],
-     [
-      "logo:meta",
-      "Meta"
-     ],
-     [
-      "logo:segment",
-      "Segment"
-     ],
-     [
-      "logo:posthog",
-      "PostHog"
-     ],
-     [
-      "logo:mixpanel",
-      "Mixpanel"
-     ]
-    ],
-    "faq": [
-     [
-      "How does Claritia know which campaign a sign-up came from?",
-      "Links carry the campaign's UTM tags. When someone fills a form, Claritia reads the tags and counts the sign-up for that campaign and source."
-     ],
-     [
-      "Does Claritia pull reports from Google Analytics?",
-      "No. Your forms send events to your own GA4, so you see them in your Google Analytics reports."
-     ],
-     [
-      "Which form events go to GA4?",
-      "A view, a start and a lead when someone sends the form. Consent Mode is respected."
-     ],
-     [
-      "Can Tia explain the numbers?",
-      "Yes. Ask Tia how a campaign did and it reads the email, social and campaign results for you."
-     ]
-    ]
-   }
-  ]
- },
- {
-  "name": "Email",
-  "pages": [
-   {
-    "slug": "email-workflows",
-    "name": "Email workflows",
-    "short": "Emails that go out on their own",
-    "icon": "flow",
-    "title": "Email workflows that start from a form, a list or an event | Claritia",
-    "desc": "Build email workflows that start when someone fills a form, joins a list, clicks a link or buys. Waits, branches, A/B splits and alerts.",
-    "h1": "Email workflows that",
-    "tone": "run on their own",
-    "lead": "Start a workflow when someone fills a form, joins a list, clicks a link or buys. Tia plans the steps and writes each email.",
+    "slug": "email",
+    "kind": "product",
+    "name": "Email",
+    "short": "Workflows and sends in your brand",
+    "icon": "mail",
+    "title": "Email: workflows and one-time sends in your brand | Claritia",
+    "desc": "Email workflows that follow up on their own, one-time sends with A/B tests, lists and segments, and your own sending domain.",
+    "h1": "Email that follows up",
+    "tone": "while you work",
+    "lead": "Tia plans each workflow and writes every email in your voice. Send one-time emails to a list and see which links people click.",
     "crumb": "Report follow-up",
     "ask": "Plan a follow-up for people who download the report.",
     "tools": 4,
@@ -624,25 +329,146 @@
      "Approve and start",
      "Open the workflow"
     ],
-    "how": [
-     "Every step",
-     "you need"
+    "secs": [
+     {
+      "label": "One-time sends",
+      "h": "Test a few versions, then send the winner",
+      "text": "Write an email with Tia and pick who gets it with a filter. Test up to 4 versions on part of your list, and Claritia sends the winner to the rest.",
+      "crumb": "April news",
+      "ask": "Test two subject lines for the April email.",
+      "tools": 3,
+      "say": "I set up A and B on 20% of the list. The winner by clicks goes to everyone else after 4 hours.",
+      "head": [
+       "Version",
+       "Subject",
+       "Clicks",
+       ""
+      ],
+      "rows": [
+       [
+        "A",
+        "Your April update",
+        "3.1%",
+        ""
+       ],
+       [
+        "B",
+        "3 things that changed in April",
+        "4.6%",
+        "tag:Winner"
+       ]
+      ],
+      "acts": [
+       "Send B to the rest",
+       "See every link"
+      ]
+     },
+     {
+      "label": "Audiences",
+      "h": "Everyone you reach in one table",
+      "text": "Lists, live segments and ready-made views sit in one place. Import a file of up to a million rows, or move over from Mailchimp, Kit or beehiiv.",
+      "crumb": "Audiences",
+      "ask": "Make a segment of people who filled a form but never opened an email.",
+      "tools": 2,
+      "say": "Here is the segment. It has 312 people and updates on its own.",
+      "head": [
+       "Audience",
+       "Kind",
+       "People"
+      ],
+      "rows": [
+       [
+        "icon:users|Everyone",
+        "All",
+        "8,940"
+       ],
+       [
+        "icon:list|Customers",
+        "List",
+        "4,210"
+       ],
+       [
+        "icon:bolt|Filled a form, never opened",
+        "Segment",
+        "312"
+       ],
+       [
+        "icon:star|Opened in 30 days",
+        "Ready-made",
+        "2,775"
+       ]
+      ],
+      "acts": [
+       "Save the segment",
+       "Export CSV"
+      ]
+     },
+     {
+      "label": "Delivery",
+      "h": "Emails that reach the inbox",
+      "text": "Send from your own domain. Claritia checks your DNS records, warms up new domains and checks each address before you send.",
+      "crumb": "Sending",
+      "ask": "Is acme.com ready to send?",
+      "tools": 1,
+      "say": "DKIM and SPF are verified. DMARC is waiting. I will check again every 10 seconds.",
+      "head": [
+       "Record",
+       "Type",
+       ""
+      ],
+      "rows": [
+       [
+        "icon:shield|DKIM",
+        "CNAME",
+        "tag:Verified"
+       ],
+       [
+        "icon:shield|SPF",
+        "TXT",
+        "tag:Verified"
+       ],
+       [
+        "icon:shield|DMARC",
+        "TXT",
+        "tag:Waiting"
+       ]
+      ],
+      "acts": [
+       "Check again",
+       "Copy the records"
+      ]
+     }
     ],
-    "blocks": [
+    "also": [
+     [
+      "link",
+      "Clicks for each link",
+      "Claritia adds UTM tags to your links and counts clicks for each one, with bot clicks left out."
+     ],
+     [
+      "check",
+      "Address checks",
+      "Bad addresses, bounces and unsubscribes stay out of your sends."
+     ],
      [
       "bolt",
       "Many ways to start",
-      "A form fill, a new list member, a link click, a Shopify order, a Stripe payment, a signup in your app or an event from the API."
-     ],
-     [
-      "flow",
-      "Waits and branches",
-      "Wait days or hours, wait for a click or a form fill, split by conditions or by percent for an A/B test."
+      "A form fill, a link click, a new list member, a Shopify order or a Stripe payment."
      ],
      [
       "bell",
       "More than email",
-      "Steps can also send a Slack, Teams or Discord message, a text or WhatsApp message, a webhook or an analytics event."
+      "Workflow steps can also post to Slack, send a text or call a webhook."
+     ],
+     [
+      "pen",
+      "In your brand",
+      "Emails use your colors and fonts, and Tia keeps to your voice."
+     ],
+     [
+      "chart",
+      "Inbox health",
+      "See 30 days of bounces and complaints for each inbox provider."
      ]
     ],
     "works": [
@@ -659,377 +485,8 @@
       "Slack"
      ],
      [
-      "logo:teams",
-      "Microsoft Teams"
-     ],
-     [
-      "logo:discord",
-      "Discord"
-     ],
-     [
-      "logo:twilio",
-      "Twilio"
-     ]
-    ],
-    "faq": [
-     [
-      "What can start a workflow?",
-      "A form fill, joining a list, a link click, an event from Shopify or Stripe, a signup or website form in your app, or an event sent to the API."
-     ],
-     [
-      "Can a person go through a workflow twice?",
-      "You choose. A person can enter once, or again after a gap of some days."
-     ],
-     [
-      "How do I edit the emails?",
-      "Each email opens on the email canvas. The footer with the unsubscribe link is added for you."
-     ],
-     [
-      "Can I test a workflow?",
-      "Yes. The editor has a Test tab."
-     ]
-    ]
-   },
-   {
-    "slug": "ab-tests",
-    "name": "A/B tests",
-    "short": "Test up to 4 versions of an email",
-    "icon": "layers",
-    "title": "Email A/B tests with up to 4 versions | Claritia",
-    "desc": "Test up to 4 subject lines or emails on part of your list. Claritia picks the winner by opens or clicks and sends it to everyone else.",
-    "h1": "Test up to 4 versions",
-    "tone": "and send the winner",
-    "lead": "Send up to 4 versions to part of your list. Claritia picks the winner by opens or clicks and sends it to the rest.",
-    "crumb": "April news",
-    "ask": "Test two subject lines for the April email.",
-    "tools": 3,
-    "say": "I set up A and B on 20% of the list. The winner by clicks goes to everyone else after 4 hours.",
-    "head": [
-     "Version",
-     "Subject",
-     "Clicks",
-     ""
-    ],
-    "rows": [
-     [
-      "A",
-      "Your April update",
-      "3.1%",
-      ""
-     ],
-     [
-      "B",
-      "3 things that changed in April",
-      "4.6%",
-      "tag:Winner"
-     ]
-    ],
-    "acts": [
-     "Send B to the rest",
-     "See every link"
-    ],
-    "how": [
-     "A fair test",
-     "with clear rules"
-    ],
-    "blocks": [
-     [
-      "layers",
-      "Up to 4 versions",
-      "Each version has its own subject and preview text. A version can also use a different email."
-     ],
-     [
-      "users",
-      "You set the share",
-      "Test on 10% to 50% of your list. Each version needs at least 25 people."
-     ],
-     [
-      "star",
-      "The winner goes out on its own",
-      "Pick by clicks or opens after 1 to 48 hours. If there is a tie or no clear signal, version A goes out."
-     ]
-    ],
-    "works": [
-     [
-      "icon:mail",
-      "One-time emails"
-     ],
-     [
-      "icon:flow",
-      "A/B split step in workflows"
-     ]
-    ],
-    "faq": [
-     [
-      "How many versions can I test?",
-      "Up to 4, named A to D."
-     ],
-     [
-      "How is the winner picked?",
-      "By clicks or by opens, after the wait you choose: 1, 2, 4, 8, 12, 24 or 48 hours."
-     ],
-     [
-      "What if nobody clicks?",
-      "When there is a tie or no signal, version A is sent to the rest of the list."
-     ],
-     [
-      "Can I test inside a workflow?",
-      "Yes. Add an A/B split step and choose the percent for each path."
-     ]
-    ]
-   },
-   {
-    "slug": "link-tracking",
-    "name": "Link tracking",
-    "short": "UTM tags and clicks for each link",
-    "icon": "link",
-    "title": "Email link tracking with UTM tags | Claritia",
-    "desc": "Claritia adds UTM tags to every link and counts clicks and people for each link. Bot clicks are left out.",
-    "h1": "Know which link",
-    "tone": "people clicked",
-    "lead": "Claritia adds UTM tags to your links and counts clicks for each one. Bot clicks are left out.",
-    "crumb": "April news",
-    "ask": "Which links worked best in the April email?",
-    "tools": 2,
-    "say": "The pricing link got the most clicks. The blog link got the fewest. Bot clicks are left out.",
-    "head": [
-     "Link",
-     "Clicks",
-     "People"
-    ],
-    "rows": [
-     [
-      "icon:link|/pricing",
-      "412",
-      "380"
-     ],
-     [
-      "icon:link|/report",
-      "298",
-      "271"
-     ],
-     [
-      "icon:link|/blog/april",
-      "96",
-      "90"
-     ]
-    ],
-    "acts": [
-     "Open the email results"
-    ],
-    "how": [
-     "Tags on every link,",
-     "counts for each one"
-    ],
-    "blocks": [
-     [
-      "link",
-      "UTM tags added for you",
-      "Source, medium, campaign and the A/B version are added when someone clicks. Tags you already set are kept."
-     ],
-     [
-      "gear",
-      "Your settings",
-      "Turn tracking on or off, set your own source and medium, and track all links or only your own sites. Each email can change these."
-     ],
-     [
-      "chart",
-      "Clicks for each link",
-      "A table shows clicks and people for each link in the email."
-     ]
-    ],
-    "works": [
-     [
-      "logo:googleanalytics",
-      "Google Analytics"
-     ],
-     [
-      "icon:form",
-      "Claritia forms"
-     ],
-     [
-      "icon:mail",
-      "Emails and workflows"
-     ]
-    ],
-    "faq": [
-     [
-      "Which UTM tags does Claritia add?",
-      "utm_source, utm_medium, utm_campaign with the email's name, and utm_content with the A/B version."
-     ],
-     [
-      "Will it change tags I already added?",
-      "No. Tags already on a link are kept."
-     ],
-     [
-      "Are bot clicks counted?",
-      "No. Bot clicks are left out of the numbers."
-     ],
-     [
-      "Can I use my own domain for links?",
-      "Yes, on the Pro plan you can set a tracking domain for links and the open pixel."
-     ]
-    ]
-   },
-   {
-    "slug": "list-cleaning",
-    "name": "List cleaning",
-    "short": "Check every address before you send",
-    "icon": "check",
-    "title": "Email list cleaning and duplicate checks | Claritia",
-    "desc": "Claritia checks each address as valid, risky or invalid, finds duplicates, and keeps bounces and unsubscribes out of your sends.",
-    "h1": "Send to addresses",
-    "tone": "that work",
-    "lead": "Claritia checks each address, finds duplicates and keeps bounces and unsubscribes out of your sends.",
-    "crumb": "Customers list",
-    "ask": "Check the customers list.",
-    "tools": 2,
-    "say": "I checked 4,210 addresses. 38 are invalid and 112 are risky. Leave out the invalid ones?",
-    "head": [
-     "Result",
-     "People",
-     ""
-    ],
-    "rows": [
-     [
-      "icon:check|Valid",
-      "4,060",
-      "tag:Ready"
-     ],
-     [
-      "icon:shield|Risky",
-      "112",
-      "tag:Waiting"
-     ],
-     [
-      "icon:out|Invalid",
-      "38",
-      "tag:Needs you"
-     ]
-    ],
-    "acts": [
-     "Leave out invalid",
-     "See the risky ones"
-    ],
-    "how": [
-     "A clean list,",
-     "every day"
-    ],
-    "blocks": [
-     [
-      "check",
-      "Checks each address",
-      "Spelling, throwaway domains, shared inboxes, common typos and the domain's mail records. A slow check never marks an address invalid."
-     ],
-     [
-      "users",
-      "Finds duplicates",
-      "Each night Claritia looks for people with the same phone, or the same name and company. Merge them or mark them as different."
-     ],
-     [
-      "shield",
-      "Keeps blocks in place",
-      "Hard bounces, spam complaints and repeated soft bounces are blocked. Only the person can undo an unsubscribe."
-     ]
-    ],
-    "works": [
-     [
-      "icon:users",
-      "Audiences"
-     ],
-     [
-      "icon:mail",
-      "Emails and workflows"
-     ],
-     [
-      "icon:in",
-      "CSV imports"
-     ]
-    ],
-    "faq": [
-     [
-      "How does Claritia check an address?",
-      "It checks the spelling, throwaway and shared domains, common typos and the domain's mail records."
-     ],
-     [
-      "Are invalid addresses sent to?",
-      "No. Marketing sends skip addresses marked invalid."
-     ],
-     [
-      "What about people who never open?",
-      "A ready-made view lists people not engaged in 12 months."
-     ],
-     [
-      "Can I unblock someone who unsubscribed?",
-      "No. Only the person can undo their own unsubscribe."
-     ]
-    ]
-   },
-   {
-    "slug": "sending-domain",
-    "name": "Sending domain",
-    "short": "Send from your own domain",
-    "icon": "shield",
-    "title": "Send email from your own domain | Claritia",
-    "desc": "Add your domain, copy the DNS records and send from your own address. Claritia checks DKIM, SPF and DMARC and warms up new domains.",
-    "h1": "Send from",
-    "tone": "your own domain",
-    "lead": "Add your domain and copy the DNS records. Claritia checks them for you and warms up new domains step by step.",
-    "crumb": "Sending",
-    "ask": "Is acme.com ready to send?",
-    "tools": 1,
-    "say": "DKIM and SPF are verified. DMARC is waiting. I will check again every 10 seconds.",
-    "head": [
-     "Record",
-     "Type",
-     ""
-    ],
-    "rows": [
-     [
-      "icon:shield|DKIM",
-      "CNAME",
-      "tag:Verified"
-     ],
-     [
-      "icon:shield|SPF",
-      "TXT",
-      "tag:Verified"
-     ],
-     [
-      "icon:shield|DMARC",
-      "TXT",
-      "tag:Waiting"
-     ]
-    ],
-    "acts": [
-     "Check again",
-     "Copy the records"
-    ],
-    "how": [
-     "Good sending",
-     "from day one"
-    ],
-    "blocks": [
-     [
-      "shield",
-      "Records checked for you",
-      "Each record shows Verified, Waiting or Wrong. Sending opens once DKIM, SPF and DMARC all pass."
-     ],
-     [
-      "up",
-      "Warm-up built in",
-      "A new domain sends up to 500 emails a day in week one. The limit doubles each week and lifts after week eight."
-     ],
-     [
-      "chart",
-      "Inbox health",
-      "See 30 days of sends, bounces and complaints for each inbox provider, with a warning above 0.1%."
-     ]
-    ],
-    "works": [
-     [
-      "icon:globe",
-      "Any DNS provider"
+      "logo:mailchimp",
+      "Mailchimp"
      ],
      [
       "logo:gmail",
@@ -1042,38 +499,38 @@
     ],
     "faq": [
      [
-      "Which records do I need?",
-      "DKIM, SPF and DMARC. Claritia shows each one for you to copy."
+      "What can start a workflow?",
+      "A form fill, joining a list, a link click, an event from Shopify or Stripe, a signup in your app, or an event sent to the API."
      ],
      [
-      "Is DMARC p=none enough?",
-      "Yes. A DMARC record with p=none passes."
+      "How do I edit an email?",
+      "Ask Tia to change it in plain words, or open it on the email canvas and edit it yourself. The footer with the unsubscribe link is added for you."
      ],
      [
-      "Why does Claritia warm up a new domain?",
-      "Inbox providers trust new domains slowly. Sending a little more each week keeps your emails out of spam."
+      "How is an A/B winner picked?",
+      "By clicks or by opens, after the wait you choose. If there is a tie, version A goes to the rest of the list."
      ],
      [
-      "How do I know my emails land well?",
-      "Inbox health shows bounces and complaints by inbox provider for the last 30 days."
+      "Do I need my own domain?",
+      "Yes, to send. Add your domain and copy the DNS records. Claritia checks them for you and warms up new domains step by step."
+     ],
+     [
+      "Can I move from Mailchimp?",
+      "Yes. Move your people from Mailchimp, Kit or beehiiv in Apps, with their tags and unsubscribes."
      ]
     ]
-   }
-  ]
- },
- {
-  "name": "Social",
-  "pages": [
+   },
    {
-    "slug": "post-writer",
-    "name": "Post writer",
-    "short": "Tia writes a post for each network",
-    "icon": "pen",
-    "title": "Social post writer for LinkedIn, Instagram, X and Facebook | Claritia",
-    "desc": "Write one post or let Tia write it. Edit it for each account, see a preview and a character count, then schedule it or add it to the queue.",
+    "slug": "social",
+    "kind": "product",
+    "name": "Social",
+    "short": "Draft, schedule and answer every post",
+    "icon": "social",
+    "title": "Social: write, schedule and answer posts | Claritia",
+    "desc": "Tia writes a post for each network and puts it on your calendar. Comments come into one inbox, and analytics show what works.",
     "h1": "Write once,",
     "tone": "post everywhere",
-    "lead": "Write one post or ask Tia to write it. Change it for each account, check the preview, then schedule it.",
+    "lead": "Tia turns one idea into a post for each network and puts it on your calendar. Comments from every account come into one inbox.",
     "crumb": "New post",
     "ask": "Turn the report into a LinkedIn post and an X thread.",
     "tools": 2,
@@ -1102,133 +559,148 @@
      "Schedule both",
      "Add to the queue"
     ],
-    "how": [
-     "Posts that fit",
-     "each network"
+    "secs": [
+     {
+      "label": "Calendar",
+      "h": "A week of posts at a glance",
+      "text": "See every post by day, with its status. Approve Tia's drafts in one click and drop new posts into the next free slot.",
+      "crumb": "Calendar",
+      "ask": "Fill the gaps in next week.",
+      "tools": 3,
+      "say": "I wrote 3 posts for the empty days. They wait for your OK.",
+      "head": [
+       "Day",
+       "Post",
+       ""
+      ],
+      "rows": [
+       [
+        "Mon",
+        "logo:linkedin|3 things we learned",
+        "tag:Scheduled"
+       ],
+       [
+        "Tue",
+        "logo:instagram|What top teams do",
+        "tag:Waiting"
+       ],
+       [
+        "Wed",
+        "logo:x|Where budgets go",
+        "tag:Waiting"
+       ],
+       [
+        "Thu",
+        "logo:meta|The report in 60 seconds",
+        "tag:Waiting"
+       ],
+       [
+        "Fri",
+        "logo:linkedin|Ask us anything",
+        "tag:Posted"
+       ]
+      ],
+      "acts": [
+       "Approve all 3",
+       "Next week"
+      ]
+     },
+     {
+      "label": "Inbox",
+      "h": "Answer every comment in one place",
+      "text": "Comments on your posts come into one inbox. Like a comment, reply, or ask for a suggested reply in your voice.",
+      "crumb": "Inbox",
+      "ask": "Suggest a reply to Jamie's question.",
+      "tools": 1,
+      "say": "Here is a reply: \"Thanks Jamie. The full report is free at the link in the post.\"",
+      "head": [
+       "From",
+       "Comment",
+       ""
+      ],
+      "rows": [
+       [
+        "logo:linkedin|Jamie Lee",
+        "Where can I get the full report?",
+        "tag:Needs you"
+       ],
+       [
+        "logo:instagram|@samortiz",
+        "Great numbers, thanks!",
+        "tag:Done"
+       ],
+       [
+        "logo:x|@avachen",
+        "Does this cover small teams?",
+        "tag:Needs you"
+       ]
+      ],
+      "acts": [
+       "Send the reply",
+       "Mark done"
+      ]
+     },
+     {
+      "label": "Analytics",
+      "h": "See what works on social",
+      "text": "Reach, engagement, your best times to post and the sign-ups each network brought in, compared with the period before.",
+      "crumb": "Analytics",
+      "ask": "How did social do this month?",
+      "tools": 2,
+      "say": "Reach is up 18% on last month. Tuesday at 9:00 is your best time. Social brought 64 sign-ups.",
+      "head": [
+       "Network",
+       "Reach",
+       "Sign-ups"
+      ],
+      "rows": [
+       [
+        "logo:linkedin|LinkedIn",
+        "18,400",
+        "41"
+       ],
+       [
+        "logo:instagram|Instagram",
+        "12,100",
+        "14"
+       ],
+       [
+        "logo:x|X",
+        "6,900",
+        "9"
+       ]
+      ],
+      "acts": [
+       "Plan next week",
+       "See top posts"
+      ]
+     }
     ],
-    "blocks": [
+    "also": [
      [
       "pen",
-      "One text or one per account",
-      "Write once for every account, or change the text for each one. Add a thread where the network has threads."
-     ],
-     [
-      "spark",
-      "Tia writes with you",
-      "Ask Tia to write or change the post. Tia keeps to each limit, uses two hashtags at most and adds UTM tags."
+      "A version for each network",
+      "Write once for every account, or change the text for each one."
      ],
      [
       "cal",
-      "Draft, schedule or queue",
-      "Save a draft, pick a time, or drop the post into the next free slot. Link it to a campaign."
-     ]
-    ],
-    "works": [
-     [
-      "logo:linkedin",
-      "LinkedIn"
+      "A queue of time slots",
+      "Add a post to the queue and it takes the next free slot."
      ],
      [
-      "logo:instagram",
-      "Instagram"
-     ],
-     [
-      "logo:x",
-      "X"
-     ],
-     [
-      "logo:meta",
-      "Facebook"
-     ]
-    ],
-    "faq": [
-     [
-      "Does Tia make up numbers or quotes?",
-      "No. Tia never invents numbers or quotes."
-     ],
-     [
-      "Can I see how the post looks?",
-      "Yes. The editor shows a preview and a character count against each network's limit."
-     ],
-     [
-      "Can I add images?",
-      "Not yet in the Claritia editor."
-     ],
-     [
-      "Do posts go out by themselves?",
-      "Posts Tia writes wait for your OK. Then they go out at the time you set."
-     ]
-    ]
-   },
-   {
-    "slug": "social-calendar",
-    "name": "Social calendar",
-    "short": "A week of posts at a glance",
-    "icon": "cal",
-    "title": "Social media calendar | Claritia",
-    "desc": "See a week of posts by day. Approve Tia's drafts in one click, fill the next free slot, and retry a post that failed.",
-    "h1": "A week of posts",
-    "tone": "at a glance",
-    "lead": "See every post by day, with its status. Approve Tia's drafts in one click and fill the next free slot.",
-    "crumb": "Calendar",
-    "ask": "Fill the gaps in next week.",
-    "tools": 3,
-    "say": "I wrote 3 posts for the empty days. They wait for your OK.",
-    "head": [
-     "Day",
-     "Post",
-     ""
-    ],
-    "rows": [
-     [
-      "Mon",
-      "logo:linkedin|3 things we learned",
-      "tag:Scheduled"
-     ],
-     [
-      "Tue",
-      "logo:instagram|What top teams do",
-      "tag:Waiting"
-     ],
-     [
-      "Wed",
-      "logo:x|Where budgets go",
-      "tag:Waiting"
-     ],
-     [
-      "Thu",
-      "logo:meta|The report in 60 seconds",
-      "tag:Waiting"
-     ],
-     [
-      "Fri",
-      "logo:linkedin|Ask us anything",
-      "tag:Posted"
-     ]
-    ],
-    "acts": [
-     "Approve all 3",
-     "Next week"
-    ],
-    "how": [
-     "Your week,",
-     "in order"
-    ],
-    "blocks": [
-     [
-      "cal",
-      "A week by day",
-      "Move between weeks with the arrows. Each post shows its time, who made it and its campaign."
-     ],
-     [
-      "check",
-      "Approve all in one click",
-      "Tia's drafts wait for an OK. Approve them all at once from the calendar."
+      "form",
+      "Sign-ups from social",
+      "Claritia counts form sign-ups by network from the link tags."
      ],
      [
       "bolt",
       "Fix what failed",
-      "Each post shows Draft, Waiting for OK, Scheduled, Going out or Posted. A post that failed has a Retry button."
+      "A post that failed shows a Retry button."
+     ],
+     [
+      "flag",
+      "Part of your campaigns",
+      "Link a post to a campaign and it shows on the campaign calendar."
      ]
     ],
     "works": [
@@ -1251,238 +723,38 @@
     ],
     "faq": [
      [
-      "What is the queue?",
-      "A set of time slots. Add a post to the queue and it takes the next free slot."
+      "Which networks can I post to?",
+      "LinkedIn, Instagram, X and Facebook. Connect them in Social, under Accounts."
      ],
      [
-      "Can I approve many posts at once?",
-      "Yes. Approve all on the calendar approves every draft waiting for an OK."
+      "How many accounts can I connect?",
+      "3 on the free trial, 5 on Growth, 15 on Pro and 50 on Scale."
      ],
      [
-      "What happens when a post fails?",
-      "It shows as failed with a Retry button."
+      "Do posts go out by themselves?",
+      "Posts Tia writes wait for your OK. Then they go out at the time you set."
      ],
-     [
-      "Does the calendar show campaign emails too?",
-      "The social calendar shows posts. The campaign calendar shows every piece, emails included."
-     ]
-    ]
-   },
-   {
-    "slug": "social-inbox",
-    "name": "Social inbox",
-    "short": "Answer comments in one place",
-    "icon": "chat",
-    "title": "Social inbox for comments | Claritia",
-    "desc": "Comments from your accounts come into one inbox. Like, reply, ask AI for a suggested reply and mark each one done.",
-    "h1": "Answer every comment",
-    "tone": "in one place",
-    "lead": "Comments on your posts come into one inbox. Like a comment, reply, or ask for a suggested reply.",
-    "crumb": "Inbox",
-    "ask": "Suggest a reply to Jamie's question.",
-    "tools": 1,
-    "say": "Here is a reply: \"Thanks Jamie. The full report is free at the link in the post.\"",
-    "head": [
-     "From",
-     "Comment",
-     ""
-    ],
-    "rows": [
-     [
-      "logo:linkedin|Jamie Lee",
-      "Where can I get the full report?",
-      "tag:Needs you"
-     ],
-     [
-      "logo:instagram|@samortiz",
-      "Great numbers, thanks!",
-      "tag:Done"
-     ],
-     [
-      "logo:x|@avachen",
-      "Does this cover small teams?",
-      "tag:Needs you"
-     ]
-    ],
-    "acts": [
-     "Send the reply",
-     "Mark done"
-    ],
-    "how": [
-     "Replies",
-     "without the tab switching"
-    ],
-    "blocks": [
-     [
-      "chat",
-      "One thread per post",
-      "Each post and account has its own conversation, so replies stay in order."
-     ],
-     [
-      "spark",
-      "Suggested replies",
-      "Ask AI for a reply in your voice, then change it before you send."
-     ],
-     [
-      "check",
-      "Mark it done",
-      "Like, reply and mark each comment done so your team knows what is left."
-     ]
-    ],
-    "works": [
-     [
-      "logo:linkedin",
-      "LinkedIn"
-     ],
-     [
-      "logo:instagram",
-      "Instagram"
-     ],
-     [
-      "logo:x",
-      "X"
-     ],
-     [
-      "logo:meta",
-      "Facebook"
-     ]
-    ],
-    "faq": [
      [
       "Does the inbox include direct messages?",
       "No. The inbox shows comments on your posts."
      ],
      [
-      "Can I reply from Claritia?",
-      "Yes. Reply, like, or mark a comment done right from the inbox."
-     ],
-     [
-      "Does AI send replies for me?",
-      "No. It suggests a reply and you send it."
-     ],
-     [
-      "Is the inbox on for every account?",
-      "It turns on once your social accounts are connected. If it is not ready yet, the page says so."
+      "Can I add images?",
+      "Not yet in the Claritia editor."
      ]
     ]
    },
    {
-    "slug": "social-analytics",
-    "name": "Social analytics",
-    "short": "Reach, engagement and best times",
-    "icon": "chart",
-    "title": "Social media analytics | Claritia",
-    "desc": "See reach, engagement, best times to post and top posts for 7, 30 or 90 days, plus sign-ups that came from social.",
-    "h1": "See what works",
-    "tone": "on social",
-    "lead": "Reach, engagement, best times to post and your top posts, compared with the period before.",
-    "crumb": "Analytics",
-    "ask": "How did social do this month?",
-    "tools": 2,
-    "say": "Reach is up 18% on last month. Tuesday at 9:00 is your best time. Social brought 64 sign-ups.",
-    "head": [
-     "Network",
-     "Reach",
-     "Sign-ups"
-    ],
-    "rows": [
-     [
-      "logo:linkedin|LinkedIn",
-      "18,400",
-      "41"
-     ],
-     [
-      "logo:instagram|Instagram",
-      "12,100",
-      "14"
-     ],
-     [
-      "logo:x|X",
-      "6,900",
-      "9"
-     ]
-    ],
-    "acts": [
-     "Plan next week",
-     "See top posts"
-    ],
-    "how": [
-     "Numbers that",
-     "lead to sign-ups"
-    ],
-    "blocks": [
-     [
-      "chart",
-      "Reach and engagement",
-      "See 7, 30 or 90 days, compared with the period before."
-     ],
-     [
-      "star",
-      "Best times and top posts",
-      "Find the hours your followers are most active and the posts that did best."
-     ],
-     [
-      "form",
-      "Sign-ups from social",
-      "Claritia counts form sign-ups by day and by network from the link tags."
-     ]
-    ],
-    "works": [
-     [
-      "logo:linkedin",
-      "LinkedIn"
-     ],
-     [
-      "logo:instagram",
-      "Instagram"
-     ],
-     [
-      "logo:x",
-      "X"
-     ],
-     [
-      "logo:meta",
-      "Facebook"
-     ],
-     [
-      "icon:form",
-      "Claritia forms"
-     ]
-    ],
-    "faq": [
-     [
-      "Which time ranges can I see?",
-      "7, 30 or 90 days, each compared with the period before."
-     ],
-     [
-      "How are sign-ups from social counted?",
-      "From form fills whose link carries a social network as its source."
-     ],
-     [
-      "Can I see numbers for each post?",
-      "You see your top posts. Views and clicks for each post are not shown yet."
-     ],
-     [
-      "Can Tia use these numbers?",
-      "Yes. Ask Tia how social did and it reads the results for you."
-     ]
-    ]
-   }
-  ]
- },
- {
-  "name": "Forms and pages",
-  "pages": [
-   {
     "slug": "forms",
-    "name": "Forms",
-    "short": "Forms that send leads where they belong",
+    "kind": "product",
+    "name": "Forms and pages",
+    "short": "Turn visitors into leads",
     "icon": "form",
-    "title": "AI form builder with 840 templates | Claritia",
-    "desc": "Describe a form and Tia builds it. 840 templates, logic, payments, spam checks and tracking. Leads go to your CRM.",
-    "h1": "Forms that turn visitors",
+    "title": "Forms and landing pages that send leads to your CRM | Claritia",
+    "desc": "Build a form or a landing page from one line, put it on your site and send every lead to your CRM. 840 templates to start from.",
+    "h1": "Turn visitors",
     "tone": "into leads",
-    "lead": "Describe the form in one line and Tia builds it. Add it to your site and send every lead to your CRM.",
+    "lead": "Describe a form or a page in one line and Tia builds it. Put it on your site and send every lead to your CRM.",
     "crumb": "Report download",
     "ask": "Build a form to download the spring report.",
     "tools": 2,
@@ -1518,25 +790,157 @@
      "Publish the form",
      "Open the form"
     ],
-    "how": [
-     "Everything a",
-     "lead form needs"
+    "secs": [
+     {
+      "label": "Landing pages",
+      "h": "Pages with a form, on your own site",
+      "text": "Tia writes the first version from one line and changes it from plain words. Publish it on your own domain, as a path on your site, or as a real WordPress or Shopify page.",
+      "crumb": "Spring report",
+      "ask": "Make a page for the spring report with the download form.",
+      "tools": 2,
+      "say": "Here is a page with a hero, three points, a quote and the form. Change anything in plain words.",
+      "head": [
+       "Block",
+       "Content",
+       ""
+      ],
+      "rows": [
+       [
+        "icon:star|Hero",
+        "The State of Email, spring edition",
+        "tag:Ready"
+       ],
+       [
+        "icon:list|Three points",
+        "What 500 teams told us",
+        "tag:Ready"
+       ],
+       [
+        "icon:chat|Quote",
+        "Add a quote from your team",
+        "tag:Draft"
+       ],
+       [
+        "icon:form|Form",
+        "Get the report",
+        "tag:Ready"
+       ]
+      ],
+      "acts": [
+       "Publish the page",
+       "Open the page"
+      ]
+     },
+     {
+      "label": "CRM",
+      "h": "Every lead lands in your CRM",
+      "text": "Each form sends its leads to HubSpot, Salesforce or one of 10 other CRMs. You choose how people match and what gets updated.",
+      "crumb": "Sync",
+      "ask": "Send leads from the report form to HubSpot.",
+      "tools": 2,
+      "say": "Done. New leads go to HubSpot and match by email. Existing values stay as they are.",
+      "head": [
+       "Lead",
+       "Sent to",
+       ""
+      ],
+      "rows": [
+       [
+        "Jamie Lee, Northwind",
+        "logo:hubspot|HubSpot",
+        "tag:Sent"
+       ],
+       [
+        "Sam Ortiz, Brightline",
+        "logo:hubspot|HubSpot",
+        "tag:Sent"
+       ],
+       [
+        "Ava Chen, Fieldnote",
+        "logo:hubspot|HubSpot",
+        "tag:Sent"
+       ]
+      ],
+      "acts": [
+       "Open the sync",
+       "Add Slack alerts"
+      ]
+     },
+     {
+      "label": "Templates",
+      "h": "840 forms to start from",
+      "text": "Pick from 840 templates across 38 industries in 18 styles. Change any of them in the editor, or ask Tia.",
+      "crumb": "Templates",
+      "ask": "Show me forms for a consulting firm.",
+      "tools": 1,
+      "say": "Here are 4 to start from. Each one opens in the editor with your brand.",
+      "head": [
+       "Template",
+       "Industry",
+       ""
+      ],
+      "rows": [
+       [
+        "icon:form|Proposal request",
+        "Consulting",
+        "tag:Ready"
+       ],
+       [
+        "icon:form|Contact us",
+        "Any business",
+        "tag:Ready"
+       ],
+       [
+        "icon:form|Free masterclass registration",
+        "Coaching",
+        "tag:Ready"
+       ],
+       [
+        "icon:form|Security system quote",
+        "Security",
+        "tag:Ready"
+       ]
+      ],
+      "acts": [
+       "Use this template",
+       "See all 840"
+      ],
+      "link": [
+       "See all templates",
+       "/templates"
+      ]
+     }
     ],
-    "blocks": [
-     [
-      "grid",
-      "840 templates",
-      "Start from 840 templates across 38 industries in 18 styles, or from one line to Tia."
-     ],
+    "also": [
      [
       "bolt",
-      "Logic and payments",
-      "Skip pages and show questions based on answers. Take payments with Stripe, PayPal or Square."
+      "Logic",
+      "Skip pages and show questions based on earlier answers."
+     ],
+     [
+      "heart",
+      "Payments",
+      "Take payments in a form with Stripe, PayPal or Square."
+     ],
+     [
+      "shield",
+      "Spam checks",
+      "Hold or refuse throwaway emails before they reach your list."
      ],
      [
       "chart",
-      "Tracking and spam checks",
-      "Send events to Google Analytics, Tag Manager, Meta and Google Ads. Hold or refuse throwaway emails."
+      "Tracking",
+      "Send form events to Google Analytics, Tag Manager, Meta and Google Ads."
+     ],
+     [
+      "in",
+      "Answers from other tools",
+      "Bring in answers from Typeform, Tally, Webflow and Google Forms."
+     ],
+     [
+      "mail",
+      "A follow-up right away",
+      "A new lead can start an email workflow the moment the form is sent."
      ]
     ],
     "works": [
@@ -1571,12 +975,16 @@
       "Share the link, or paste one line of code into your site. Forms work on WordPress, Webflow, Framer, Shopify and more."
      ],
      [
-      "Can a form take payments?",
-      "Yes, with Stripe, PayPal or Square."
+      "Where can I publish a landing page?",
+      "On a Claritia address, on your own domain, as a path on your site, or as a real WordPress or Shopify page."
      ],
      [
-      "Can I bring answers from other form tools?",
-      "Yes. Claritia can take in answers from Typeform, Tally, Webflow and Google Forms."
+      "Which plan do I need for CRM sync?",
+      "CRM sync is on Growth and above. Salesforce is on Scale. Webhooks work on every plan."
+     ],
+     [
+      "Will Claritia overwrite my CRM data?",
+      "Only if you turn that on. By default, values already in your CRM stay."
      ],
      [
       "Can I build a form from ChatGPT or Claude?",
@@ -1585,339 +993,15 @@
     ]
    },
    {
-    "slug": "landing-pages",
-    "name": "Landing pages",
-    "short": "Pages with a form, on your own site",
-    "icon": "page",
-    "title": "Landing pages with a form, on your own domain | Claritia",
-    "desc": "Tia writes a landing page from one line. Publish it on Claritia, your own domain, a path on your site, WordPress or Shopify.",
-    "h1": "Landing pages",
-    "tone": "on your own site",
-    "lead": "Tia writes the first version from one line. Publish it on your own domain or as a page on your site.",
-    "crumb": "Spring report",
-    "ask": "Make a page for the spring report with the download form.",
-    "tools": 2,
-    "say": "Here is a page with a hero, three points, a quote and the form. Change anything in plain words.",
-    "head": [
-     "Block",
-     "Content",
-     ""
-    ],
-    "rows": [
-     [
-      "icon:star|Hero",
-      "The State of Email, spring edition",
-      "tag:Ready"
-     ],
-     [
-      "icon:list|Three points",
-      "What 500 teams told us",
-      "tag:Ready"
-     ],
-     [
-      "icon:chat|Quote",
-      "Add a quote from your team",
-      "tag:Draft"
-     ],
-     [
-      "icon:form|Form",
-      "Get the report",
-      "tag:Ready"
-     ]
-    ],
-    "acts": [
-     "Publish the page",
-     "Open the page"
-    ],
-    "how": [
-     "From one line",
-     "to a live page"
-    ],
-    "blocks": [
-     [
-      "spark",
-      "Written by Tia",
-      "Tia writes the first version and changes it from plain words. Blocks include hero, text, picture, three points, quote, form and button."
-     ],
-     [
-      "globe",
-      "Published where you want",
-      "On a Claritia address, on your own domain with one DNS record, or as a path on your site."
-     ],
-     [
-      "chart",
-      "Visits and sign-ups",
-      "Each page counts its visits and sign-ups."
-     ]
-    ],
-    "works": [
-     [
-      "logo:wordpress",
-      "WordPress"
-     ],
-     [
-      "logo:shopify",
-      "Shopify"
-     ],
-     [
-      "logo:webflow",
-      "Webflow"
-     ],
-     [
-      "logo:framer",
-      "Framer"
-     ],
-     [
-      "logo:squarespace",
-      "Squarespace"
-     ]
-    ],
-    "faq": [
-     [
-      "Where can I publish a page?",
-      "On a Claritia address, on your own domain, as a path on your site, or as a real WordPress or Shopify page."
-     ],
-     [
-      "Can I use it with Webflow or Framer?",
-      "Yes. Paste the embed code into Webflow, Framer, Wix or Squarespace."
-     ],
-     [
-      "How do I change the page?",
-      "Tell Tia what to change in plain words, or edit the blocks yourself."
-     ],
-     [
-      "Does the page track sign-ups?",
-      "Yes. Each page counts visits and sign-ups."
-     ]
-    ]
-   },
-   {
-    "slug": "crm-sync",
-    "name": "Send leads to your CRM",
-    "short": "Every lead lands in your CRM",
-    "icon": "send",
-    "title": "Send leads to HubSpot, Salesforce and your CRM | Claritia",
-    "desc": "Each form sends leads to HubSpot, Salesforce, Pipedrive and 9 more CRMs, with rules for matching, owners and consent.",
-    "h1": "Every lead lands",
-    "tone": "in your CRM",
-    "lead": "Each form sends its leads to your CRM. You choose how people match, who owns them and what gets updated.",
-    "crumb": "Sync",
-    "ask": "Send leads from the report form to HubSpot.",
-    "tools": 2,
-    "say": "Done. New leads go to HubSpot and match by email. Existing values stay as they are.",
-    "head": [
-     "Lead",
-     "Sent to",
-     ""
-    ],
-    "rows": [
-     [
-      "Jamie Lee, Northwind",
-      "logo:hubspot|HubSpot",
-      "tag:Sent"
-     ],
-     [
-      "Sam Ortiz, Brightline",
-      "logo:hubspot|HubSpot",
-      "tag:Sent"
-     ],
-     [
-      "Ava Chen, Fieldnote",
-      "logo:hubspot|HubSpot",
-      "tag:Sent"
-     ]
-    ],
-    "acts": [
-     "Open the sync",
-     "Add Slack alerts"
-    ],
-    "how": [
-     "Your CRM,",
-     "your rules"
-    ],
-    "blocks": [
-     [
-      "send",
-      "12 CRMs",
-      "HubSpot, Salesforce, Pipedrive, Attio, Close, Zoho, Dynamics 365, GoHighLevel, Freshsales, Copper, Keap and Omniscient. Webhooks work on every plan."
-     ],
-     [
-      "gear",
-      "Rules for each CRM",
-      "Match by email, or by name and company too. Choose whether to overwrite values, who owns new records and whether consent is sent."
-     ],
-     [
-      "repost",
-      "Two-way Salesforce sync",
-      "On Scale, Salesforce people come in every 5 minutes. Leads, form fills and emails go out, and the sync pauses near your API limit."
-     ]
-    ],
-    "works": [
-     [
-      "logo:hubspot",
-      "HubSpot"
-     ],
-     [
-      "logo:salesforce",
-      "Salesforce"
-     ],
-     [
-      "logo:pipedrive",
-      "Pipedrive"
-     ],
-     [
-      "logo:attio",
-      "Attio"
-     ],
-     [
-      "logo:zoho",
-      "Zoho CRM"
-     ],
-     [
-      "logo:omniscient",
-      "Omniscient"
-     ]
-    ],
-    "faq": [
-     [
-      "Which plan do I need?",
-      "CRM sync is on Growth and above. Salesforce is on Scale. Webhooks work on every plan."
-     ],
-     [
-      "Will Claritia overwrite my CRM data?",
-      "Only if you turn that on. By default, values already in your CRM stay."
-     ],
-     [
-      "Can Salesforce people come back into Claritia?",
-      "Yes. On Scale, Salesforce leads, contacts and accounts come in every 5 minutes."
-     ],
-     [
-      "Can I keep some records out of the sync?",
-      "Yes. A do-not-sync checkbox in Salesforce keeps a record out."
-     ]
-    ]
-   },
-   {
-    "slug": "audiences",
-    "name": "Audiences",
-    "short": "Lists and segments for every send",
-    "icon": "users",
-    "title": "Audiences: lists, segments and CSV import | Claritia",
-    "desc": "Keep everyone in one table with lists, live segments and ready-made views. Import CSV files up to 1 million rows.",
-    "h1": "Everyone you reach",
-    "tone": "in one table",
-    "lead": "Lists, live segments and ready-made views in one place. Import a file up to a million rows.",
-    "crumb": "Audiences",
-    "ask": "Make a segment of people who filled a form but never opened an email.",
-    "tools": 2,
-    "say": "Here is the segment. It has 312 people and updates on its own.",
-    "head": [
-     "Audience",
-     "Kind",
-     "People"
-    ],
-    "rows": [
-     [
-      "icon:users|Everyone",
-      "All",
-      "8,940"
-     ],
-     [
-      "icon:list|Customers",
-      "List",
-      "4,210"
-     ],
-     [
-      "icon:bolt|Filled a form, never opened",
-      "Segment",
-      "312"
-     ],
-     [
-      "icon:star|Opened in 30 days",
-      "Ready-made",
-      "2,775"
-     ]
-    ],
-    "acts": [
-     "Save the segment",
-     "Export CSV"
-    ],
-    "how": [
-     "Your people,",
-     "sorted for you"
-    ],
-    "blocks": [
-     [
-      "users",
-      "Lists and live segments",
-      "Lists hold the people you add. Segments update on their own from rules, and Tia can change them from plain words."
-     ],
-     [
-      "in",
-      "Big imports",
-      "Upload a CSV up to 250 MB and 1,000,000 rows. The upload resumes where it stopped."
-     ],
-     [
-      "repost",
-      "Move from other tools",
-      "Bring people over from Mailchimp, Kit or beehiiv, or connect Shopify and Stripe."
-     ]
-    ],
-    "works": [
-     [
-      "logo:mailchimp",
-      "Mailchimp"
-     ],
-     [
-      "logo:kit",
-      "Kit"
-     ],
-     [
-      "logo:shopify",
-      "Shopify"
-     ],
-     [
-      "logo:stripe",
-      "Stripe"
-     ],
-     [
-      "icon:form",
-      "Claritia forms"
-     ]
-    ],
-    "faq": [
-     [
-      "What is the difference between a list and a segment?",
-      "A list holds the people you add. A segment updates on its own from rules."
-     ],
-     [
-      "How big can an import be?",
-      "Up to 250 MB and 1,000,000 rows per file."
-     ],
-     [
-      "Which ready-made views are there?",
-      "Opened in 30 days, Never opened, Filled a form, Possible duplicates and Not engaged in 12 months."
-     ],
-     [
-      "Can I move from Mailchimp?",
-      "Yes. Move your people from Mailchimp, Kit or beehiiv in Apps."
-     ]
-    ]
-   }
-  ]
- },
- {
-  "name": "Tia",
-  "pages": [
-   {
     "slug": "tia",
-    "name": "Tia, the AI agent",
-    "short": "Plans, writes and waits for your OK",
+    "kind": "product",
+    "name": "Tia",
+    "short": "The agent that knows your brand",
     "icon": "spark",
-    "title": "Tia, the AI marketing agent in Claritia | Claritia",
-    "desc": "Tia plans campaigns, writes emails and posts, builds forms and reports results. It remembers your goals and waits for your approval.",
+    "title": "Tia, the AI agent in Claritia | Claritia",
+    "desc": "Tia plans campaigns, writes emails and posts, builds forms and reads your results. It remembers your brand and waits for your OK.",
     "h1": "Meet Tia,",
-    "tone": "the AI agent in Claritia",
+    "tone": "your marketing agent",
     "lead": "Tia plans campaigns, writes emails and posts, builds forms and reads your results. It waits for your OK before anything goes out.",
     "crumb": "Chat",
     "ask": "What should we do for the spring launch?",
@@ -1953,28 +1037,159 @@
      "Approve the plan",
      "Open Notes"
     ],
-    "how": [
-     "An agent that",
-     "knows your work"
+    "secs": [
+     {
+      "label": "Memory",
+      "h": "Tia remembers your brand and your goals",
+      "text": "Tia saves your goals, your audience and what it learns as notes. You can read and change every note on the Notes page.",
+      "crumb": "Notes",
+      "ask": "What do you know about our spring launch?",
+      "tools": 1,
+      "say": "Here is what I saved. I use these notes each time I plan or write.",
+      "head": [
+       "Note",
+       "Kind",
+       ""
+      ],
+      "rows": [
+       [
+        "icon:flag|200 sign-ups from the spring report",
+        "Goal",
+        "tag:Ready"
+       ],
+       [
+        "icon:users|Marketing leads at SaaS teams",
+        "Audience",
+        "tag:Ready"
+       ],
+       [
+        "icon:star|LinkedIn posts on Tuesday get the most clicks",
+        "Lesson",
+        "tag:Ready"
+       ],
+       [
+        "icon:pen|Short sentences and real numbers",
+        "Voice",
+        "tag:Ready"
+       ]
+      ],
+      "acts": [
+       "Open Notes",
+       "Edit a note"
+      ]
+     },
+     {
+      "label": "Tasks",
+      "h": "Give Tia work like a teammate",
+      "text": "Give a campaign task to Tia. It does the work and hands the task back to you for review. A daily check flags late tasks.",
+      "crumb": "Needs you",
+      "ask": "What needs me today?",
+      "tools": 2,
+      "say": "You have 3 pieces to approve and 1 task to review. One task is late.",
+      "head": [
+       "Item",
+       "Why",
+       ""
+      ],
+      "rows": [
+       [
+        "icon:mail|The report is here",
+        "Approve the piece",
+        "tag:Needs you"
+       ],
+       [
+        "logo:linkedin|3 things we learned",
+        "Approve the piece",
+        "tag:Needs you"
+       ],
+       [
+        "logo:x|Where budgets go",
+        "Approve the piece",
+        "tag:Needs you"
+       ],
+       [
+        "icon:list|Write the FAQ",
+        "Tia finished it, review it",
+        "tag:Waiting"
+       ],
+       [
+        "icon:list|Pick the cover photo",
+        "Due yesterday",
+        "tag:Waiting"
+       ]
+      ],
+      "acts": [
+       "Approve all 3",
+       "Send one back"
+      ]
+     },
+     {
+      "label": "Your AI chat",
+      "h": "Use Claritia from Claude or ChatGPT",
+      "text": "Add Claritia as a connector in Claude, ChatGPT or Cursor. Build forms, read answers, write emails and check email results from the chat you already use.",
+      "crumb": "Connect",
+      "ask": "Connect Claritia to Claude Code.",
+      "tools": 1,
+      "say": "Run the command below with your API key. Then ask for your forms or your email results.",
+      "head": [
+       "Tool group",
+       "What it does"
+      ],
+      "rows": [
+       [
+        "icon:form|Forms",
+        "List, build, edit and publish forms, read answers"
+       ],
+       [
+        "icon:mail|Emails",
+        "List emails and audiences, write an email, send a test, schedule"
+       ]
+      ],
+      "acts": [
+       "Copy the command",
+       "Open API keys"
+      ],
+      "link": [
+       "Connect your agent",
+       "/platform/mcp"
+      ]
+     }
     ],
-    "blocks": [
-     [
-      "spark",
-      "Skills for marketing",
-      "Tia plans campaigns, finds people, writes emails and posts, builds pieces and reports results. It keeps the edits you make."
-     ],
-     [
-      "save",
-      "Memory you can see",
-      "Tia saves goals, audiences, lessons and facts as notes. You can read and change them on the Notes page."
-     ],
+    "also": [
      [
       "check",
       "Confirm before it acts",
-      "Sending, scheduling and publishing always show a Confirm card that only an owner can approve."
+      "Sending, scheduling and publishing show a Confirm card that only an owner can approve."
+     ],
+     [
+      "spark",
+      "Pick the model",
+      "Use Opus 5.5, Sonnet 5.5 or Haiku 5.5. Sonnet 5.5 is the default."
+     ],
+     [
+      "flag",
+      "Works across Claritia",
+      "Tia plans campaigns, writes emails and posts, builds forms and makes segments."
+     ],
+     [
+      "chart",
+      "Reads your numbers",
+      "Ask how a campaign did and Tia reads the email, social and campaign results."
      ]
     ],
     "works": [
+     [
+      "logo:claude",
+      "Claude"
+     ],
+     [
+      "logo:chatgpt",
+      "ChatGPT"
+     ],
+     [
+      "logo:cursor",
+      "Cursor"
+     ],
      [
       "icon:mail",
       "Email"
@@ -1986,14 +1201,6 @@
      [
       "icon:form",
       "Forms"
-     ],
-     [
-      "icon:flag",
-      "Campaigns"
-     ],
-     [
-      "icon:users",
-      "Audiences"
      ]
     ],
     "faq": [
@@ -2006,15 +1213,24 @@
       "Yes. Tia saves notes about your goals, audience, lessons and facts. You can see and edit them."
      ],
      [
-      "Can Tia do tasks for my team?",
-      "Yes. Give a task to Tia. It does the work, then hands the task back for review."
-     ],
-     [
       "Will Tia send anything on its own?",
       "No. Every send, schedule or publish waits for an owner to confirm."
+     ],
+     [
+      "Can I use Claritia from Claude or ChatGPT?",
+      "Yes. Add Claritia as a connector to build forms, read answers, write emails and check email results. Campaigns and social posts stay in Tia inside Claritia for now."
+     ],
+     [
+      "Does Tia cost extra?",
+      "No. Each plan comes with AI credits: 100 in the free trial, then 1,000, 5,000 or 15,000 a month."
      ]
     ]
-   },
+   }
+  ]
+ },
+ {
+  "name": "Tia",
+  "pages": [
    {
     "slug": "mcp",
     "name": "MCP server",
@@ -2041,14 +1257,6 @@
      [
       "icon:mail|Emails",
       "List emails and audiences, write an email, send a test, schedule"
-     ],
-     [
-      "icon:send|Routing",
-      "Explain and test who a lead goes to"
-     ],
-     [
-      "icon:check|Testing",
-      "Save tests and check changes"
      ]
     ],
     "acts": [

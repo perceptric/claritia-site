@@ -28,6 +28,16 @@
 	@emailtpl path_regexp ^/email-templates(/.*)?$
 	redir @emailtpl https://tryclaritia.com/ 301
 
+	# The 19 small Platform pages became 5 (Dec 2026): each old address goes to the page that holds it now.
+	@plat_campaigns path /platform/calendar /platform/calendar/ /platform/approvals /platform/approvals/ /platform/brand-voice /platform/brand-voice/ /platform/results /platform/results/
+	redir @plat_campaigns https://tryclaritia.com/platform/campaigns/ 301
+	@plat_email path /platform/email-workflows /platform/email-workflows/ /platform/ab-tests /platform/ab-tests/ /platform/link-tracking /platform/link-tracking/ /platform/list-cleaning /platform/list-cleaning/ /platform/sending-domain /platform/sending-domain/ /platform/audiences /platform/audiences/
+	redir @plat_email https://tryclaritia.com/platform/email/ 301
+	@plat_social path /platform/post-writer /platform/post-writer/ /platform/social-calendar /platform/social-calendar/ /platform/social-inbox /platform/social-inbox/ /platform/social-analytics /platform/social-analytics/
+	redir @plat_social https://tryclaritia.com/platform/social/ 301
+	@plat_forms path /platform/landing-pages /platform/landing-pages/ /platform/crm-sync /platform/crm-sync/
+	redir @plat_forms https://tryclaritia.com/platform/forms/ 301
+
 	# The Meetings and Routing product pages went with Scheduling (Dec 2026): their addresses go to the products page.
 	@oldproducts path /products/meetings /products/meetings/ /products/routing /products/routing/
 	redir @oldproducts https://tryclaritia.com/products/ 301

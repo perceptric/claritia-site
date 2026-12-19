@@ -780,16 +780,23 @@ button.tabb { cursor: pointer; }
 /* ---------- Menus from tools/nav.py: Platform, Solutions, Resources ---------- */
 .site-header__bar { max-width: 1200px; }
 .site-actions__demo { height: 36px; padding: 0 14px; font-size: 14px; }
-.nav__panel--plat, .nav__panel--sol { width: min(1120px, calc(100vw - 48px)); padding: 18px 16px 16px; }
+.nav__panel--sol { width: min(1120px, calc(100vw - 48px)); padding: 18px 16px 16px; }
+.nav__panel--plat { width: min(860px, calc(100vw - 48px)); padding: 16px; }
 .nav__panel--res { width: 600px; }
 .nav__panel--res .menu { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.pcols { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)) minmax(0, 1.2fr); gap: 4px 12px; }
+.pcols { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 16px; }
+.pgrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-content: start; gap: 4px 8px; }
+.pitem--big { align-items: flex-start; gap: 12px; padding: 12px; border-radius: var(--r-md); }
+.pitem--big .ptile { width: 36px; height: 36px; border-radius: var(--r-md); }
+.pitem--big .ptile .i { width: 18px; height: 18px; }
+.pitem--big b { display: block; font-size: 15px; line-height: 20px; font-weight: 600; color: var(--ink); }
+.pitem--big small { display: block; margin-top: 2px; font-size: 13px; line-height: 18px; color: var(--meta); }
 .pcol { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
 .pitem { display: flex; align-items: center; gap: 10px; padding: 6px 8px; border-radius: var(--r-sm); font-size: 14px; line-height: 20px; color: var(--text); transition: background-color var(--fast) var(--ease); }
 .pitem:hover { background: var(--surface-3); color: var(--ink); }
 .ptile { display: grid; place-items: center; flex: none; width: 28px; height: 28px; border-radius: var(--r-sm); background: var(--surface-3); color: var(--ink); }
 .ptile .i { width: 15px; height: 15px; }
-.tia-card { display: flex; flex-direction: column; gap: 6px; margin-top: 10px; padding: 16px; border-radius: var(--r-lg); background: var(--dark); color: #fff; }
+.tia-card { display: flex; flex-direction: column; gap: 6px; margin-bottom: 8px; padding: 18px; border-radius: var(--r-lg); background: var(--dark); color: #fff; }
 .tia-card b { font-size: 16px; font-weight: 600; }
 .tia-card > span:not(.tia-card__mark) { font-size: 13px; line-height: 19px; color: var(--dark-body); }
 .tia-card em { display: inline-flex; align-items: center; gap: 6px; margin-top: 4px; font-style: normal; font-size: 13px; font-weight: 500; }
