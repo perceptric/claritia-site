@@ -273,7 +273,8 @@ def feats() -> str:
     for n, (label, ic, h1, h2, p, pts, btn, crumb, ask, tools, say, body) in enumerate(FEATS):
         items = "".join(f'<li>{i(a)}{t}</li>' for a, t in pts)
         bars = "".join(f'<i{" class=is-on" if k <= n else ""}></i>' for k in range(total))
-        cards.append(f"""<article class="sp-feat" style="--n:{n}">
+        anchor = ' id="workflows"' if label == "Email" else ""
+        cards.append(f"""<article class="sp-feat"{anchor} style="--n:{n}">
 <div class="sp-feat__t">
 <p class="sp-label">{label}</p>
 <h3 class="sp-h3">{h1} <span class="sp-tone">{h2}</span></h3>
@@ -379,7 +380,7 @@ FAQ = [
 
 def faq() -> str:
     items = "".join(f"""<div class="sp-faq__i"><h3><button type="button" class="sp-faq__q" aria-expanded="false">{q}{i("down")}</button></h3><p class="sp-faq__a">{a}</p></div>""" for q, a in FAQ)
-    return f"""<section class="sp-sec sp-sec--bg" aria-labelledby="faq-h">
+    return f"""<section class="sp-sec sp-sec--bg" id="faq" aria-labelledby="faq-h">
 <div class="sp-frame sp-faq">
 <div><h2 class="sp-h2" id="faq-h">Still have questions?</h2><p class="sp-lead">We are happy to walk you through it. Book a call and we will show you Claritia on your own brand.</p><p class="sp-cta sp-cta--left"><a class="btn btn--outline" href="{DEMO}">Book a call</a></p></div>
 <div class="sp-faq__list">{items}</div>
@@ -429,15 +430,40 @@ MAIN = f"""{ICONS}
 {end()}
 </div>"""
 
-page = shell.head(
-    "Claritia: The Agentic Marketing Platform",
-    "Plan, write and send every email and social post with Tia, an AI agent that knows your business.",
-    "/sample",
-    '<meta name="robots" content="noindex">\n<link rel="stylesheet" href="/assets/sample.css?v=5">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=5">\n',
-    og=False,
-) + "\n" + shell.body(MAIN, '<script src="/assets/sample.js?v=5" defer></script>\n').replace('<body>', '<body class="home sp-page">', 1)
+TITLE = "Claritia: The Agentic Marketing Platform"
+DESC = "One platform for all Email, Social, Forms and Campaigns. Tia, the AI agent in Claritia, plans each piece and waits for your approval."
+CSS = '<link rel="stylesheet" href="/assets/sample.css?v=5">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=5">\n'
+JS = '<script src="/assets/sample.js?v=5" defer></script>\n'
 
+# The home page. index.html also holds the header, phone menu and footer that tools/shell.py copies into every other
+# page, so those parts are kept from the file as it is and only the head, the main and the page script change.
+INDEX = (ROOT / "index.html").read_text()
+top = INDEX[INDEX.index('<a class="skip"'):INDEX.index("<main")]
+foot = INDEX[INDEX.index("</main>") + len("</main>"):INDEX.index('<script src="/assets/site.js')]
+home = (shell.head(TITLE, DESC, "/", CSS) + f"""
+<body class="home sp-page">
+{top}<main id="main">
+{MAIN}
+</main>{foot}<script src="/assets/site.js?v={shell.SITE_JS_V}" defer></script>
+{JS}</body>
+</html>
+""")
+(ROOT / "index.html").write_text(home)
+print("wrote index.html")
+
+# The old preview address sends people to the home page.
 out = ROOT / "sample" / "index.html"
 out.parent.mkdir(exist_ok=True)
-out.write_text(page)
+out.write_text("""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Claritia</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://tryclaritia.com/">
+<meta http-equiv="refresh" content="0; url=/">
+</head>
+<body><a href="/">Go to the Claritia home page</a></body>
+</html>
+""")
 print("wrote", out.relative_to(ROOT))
