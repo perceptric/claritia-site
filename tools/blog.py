@@ -24,7 +24,7 @@ import products as px  # noqa: E402
 
 esc, I, frame = px.esc, px.I, px.frame
 SITE = shell.SITE
-BLOG_V = 5
+BLOG_V = 6
 POSTS = ROOT / "blog" / "posts"
 
 
@@ -196,7 +196,7 @@ def cover(p: dict) -> str:
 # Pages -----------------------------------------------------------------------------------------------------------
 
 def page(path, title, desc, main, og_image=None, og_type="website", extra_ld=""):
-    extra = f'<link rel="stylesheet" href="/assets/products.css?v={px.PX_V}">\n<link rel="stylesheet" href="/assets/blog.css?v={BLOG_V}">\n' + extra_ld
+    extra = f'<link rel="stylesheet" href="/assets/products.css?v={px.PX_V}">\n<link rel="stylesheet" href="/assets/blog.css?v={BLOG_V}">\n<script src="/assets/blog.js?v={BLOG_V}" defer></script>\n' + extra_ld
     return shell.head(title, desc, path, extra, og_image=og_image, og_type=og_type) + "\n" + shell.body(main)
 
 
@@ -246,7 +246,7 @@ def post_page(p: dict, others: list) -> str:
       <div class="bl-by">{by}<time datetime="{p["day"].isoformat()}">{esc(when(p["day"]))}</time><span>{p["minutes"]} min read</span></div>
       <img class="bl-cover" src="{p["cover"]}" alt="" width="1200" height="630">
       <div class="bl-body-wrap">
-        {f'<aside class="bl-toc" aria-label="On this page"><b>On this page</b>{toc}</aside>' if len(p["heads"]) > 1 else ""}
+        {f'<aside class="bl-toc" aria-label="On this page"><b>On this page</b><nav class="bl-toc__list">{toc}</nav></aside>' if len(p["heads"]) > 1 else ""}
         <div class="bl-body">{p["body"]}</div>
       </div>
     </article>""") + (frame(f"""    <section class="bl-more" aria-labelledby="more-h"><h2 id="more-h">More from the blog</h2><div class="bl-grid">{related}</div></section>""") if related else "") + px.cta()

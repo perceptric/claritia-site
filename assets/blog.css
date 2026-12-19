@@ -35,13 +35,17 @@
 .bl-cover { display: block; width: 100%; height: auto; margin-top: 36px; border-radius: var(--r-lg); box-shadow: var(--sh-rest); }
 .bl-body-wrap { display: grid; grid-template-columns: 200px minmax(0, 680px); gap: 56px; margin-top: 56px; }
 .bl-body-wrap:not(:has(.bl-toc)) { grid-template-columns: minmax(0, 680px); justify-content: center; }
-.bl-toc { position: sticky; top: 104px; align-self: start; display: flex; flex-direction: column; gap: 2px; font-size: 14px; }
-.bl-toc b { margin-bottom: 8px; font-size: 13px; font-weight: 500; color: var(--meta); }
-.bl-toc a { padding: 4px 0; color: var(--body); line-height: 1.4; }
-.bl-toc a:hover { color: var(--ink); }
+.bl-toc { position: sticky; top: 104px; align-self: start; display: flex; flex-direction: column; max-height: calc(100vh - 136px); font-size: 14px; }
+.bl-toc b { flex: none; margin-bottom: 10px; font-size: 13px; font-weight: 500; color: var(--meta); }
+.bl-toc__list { position: relative; display: flex; flex-direction: column; min-height: 0; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: none; box-shadow: inset 1px 0 0 var(--line); }
+.bl-toc__list::-webkit-scrollbar { display: none; }
+.bl-toc a { position: relative; padding: 5px 0 5px 14px; color: var(--meta); line-height: 1.4; text-wrap: pretty; transition: color var(--fast, 150ms) var(--ease, ease), transform 240ms cubic-bezier(.22, 1, .36, 1); }
+.bl-toc a:hover { color: var(--ink); transform: translateX(2px); }
+.bl-toc a[aria-current] { color: var(--ink); }
+.bl-toc__mark { position: absolute; left: 0; top: 0; width: 2px; height: 0; border-radius: 2px; background: var(--green, #0c8c5e); opacity: 0; pointer-events: none; transition: transform 360ms cubic-bezier(.22, 1, .36, 1), height 360ms cubic-bezier(.22, 1, .36, 1), opacity var(--fast, 150ms) ease; }
 .bl-body { min-width: 0; font-size: 18px; line-height: 1.7; color: var(--text); overflow-wrap: break-word; }
 .bl-body > * + * { margin-top: 20px; }
-.bl-body h2 { margin-top: 48px; font-size: 28px; line-height: 1.2; font-weight: 500; letter-spacing: -0.025em; color: var(--ink); scroll-margin-top: 100px; }
+.bl-body h2 { margin-top: 56px; font-size: 28px; line-height: 1.2; font-weight: 500; letter-spacing: -0.025em; color: var(--ink); scroll-margin-top: 28px; }
 .bl-body h3 { margin-top: 32px; font-size: 21px; line-height: 1.3; font-weight: 500; letter-spacing: -0.015em; color: var(--ink); }
 .bl-body a { color: var(--ink); text-decoration: underline; text-decoration-thickness: 2px; text-decoration-color: var(--green-300, #94d4b7); text-underline-offset: 4px; transition: text-decoration-color var(--fast, 150ms) ease, color var(--fast, 150ms) ease; }
 .bl-body a:hover { color: var(--green-ink, #086444); text-decoration-color: var(--green, #0c8c5e); }
@@ -93,3 +97,47 @@
   .bl-cta__btn { width: 100%; }
 }
 @media (prefers-reduced-motion: reduce) { .bl-body a { transition: none; } }
+
+/* Reading: list items, table cells and banner titles wrap like body text. The site balances li, td and th by default,
+   which suits short labels but leaves ragged, early breaks in a long bullet ("Show-" then "if logic"). */
+.bl-body li, .bl-body td, .bl-body th, .bl-body .bl-cta__h, .bl-body .bl-cta__sub { text-wrap: pretty; hyphens: manual; }
+.bl-body h2:focus, .bl-body h3:focus { outline: none; }
+
+/* Reading progress (assets/blog.js): a thin green line across the top that fills as you read. */
+.bl-progress { position: fixed; inset: 0 0 auto 0; z-index: 1000; height: 3px; pointer-events: none; opacity: 0; transition: opacity 240ms ease; }
+.bl-progress.is-on { opacity: 1; }
+.bl-progress i { display: block; height: 100%; background: var(--green, #0c8c5e); transform: scaleX(0); transform-origin: 0 50%; will-change: transform; }
+
+/* Motion. Everything here stops under reduced motion (below). */
+@media (prefers-reduced-motion: no-preference) {
+  html:has(.bl-body) { scroll-behavior: smooth; }
+  /* The top of the post rises in on load, one piece after another. */
+  .bl-post > .bl-crumb, .bl-post > h1, .bl-lead, .bl-by, .bl-cover, .bl-toc { animation: bl-rise 560ms cubic-bezier(.22, 1, .36, 1) both; }
+  .bl-post > h1 { animation-delay: 60ms; }
+  .bl-lead { animation-delay: 120ms; }
+  .bl-by { animation-delay: 170ms; }
+  .bl-cover { animation-delay: 220ms; }
+  .bl-toc { animation-delay: 320ms; }
+  /* Blocks below the first screen fade up as they arrive (blog.js adds .rv, then .is-in). */
+  .bl-body > .rv { opacity: 0; transform: translateY(10px); filter: blur(2px); transition: opacity 560ms cubic-bezier(.22, 1, .36, 1), transform 560ms cubic-bezier(.22, 1, .36, 1), filter 420ms ease; }
+  .bl-body > .rv.is-in { opacity: 1; transform: none; filter: none; }
+  /* A section you jump to gets a short green underline. */
+  .bl-body h2.is-target, .bl-body h3.is-target { background: linear-gradient(var(--green, #0c8c5e), var(--green, #0c8c5e)) 0 100% / 0 2px no-repeat; animation: bl-mark 1400ms cubic-bezier(.22, 1, .36, 1) both; }
+  /* Small hover touches. */
+  .bl-body img { transition: transform 360ms cubic-bezier(.22, 1, .36, 1), box-shadow var(--fast, 150ms) ease; }
+  .bl-body a:hover > img { transform: translateY(-2px); box-shadow: var(--sh-hover); }
+  .bl-table tr { transition: background-color var(--fast, 150ms) ease; }
+  .bl-table tbody tr:hover { background: var(--green-50, #f2faf6); }
+  .bl-cta { transition: box-shadow 240ms ease, transform 360ms cubic-bezier(.22, 1, .36, 1); }
+  .bl-cta:hover { transform: translateY(-2px); box-shadow: 0 0 0 1px var(--green-300, #94d4b7), var(--sh-hover); }
+  .bl-cta__btn svg { transition: transform 240ms cubic-bezier(.22, 1, .36, 1); }
+  .bl-cta__btn:hover svg { transform: translateX(3px); }
+  .bl-body li::marker { transition: color var(--fast, 150ms) ease; }
+  .bl-body li:hover::marker { color: var(--green, #0c8c5e); }
+}
+@keyframes bl-rise { from { opacity: 0; transform: translateY(6px); filter: blur(2px); } to { opacity: 1; transform: none; filter: none; } }
+@keyframes bl-mark { 0% { background-size: 0 2px; background-position: 0 100%; } 30%, 70% { background-size: 100% 2px; background-position: 0 100%; } 71% { background-position: 100% 100%; } 100% { background-size: 0 2px; background-position: 100% 100%; } }
+@media (prefers-reduced-motion: reduce) {
+  .bl-toc a, .bl-toc__mark, .bl-progress { transition: none; }
+  .bl-toc a:hover { transform: none; }
+}
