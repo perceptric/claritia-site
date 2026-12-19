@@ -440,3 +440,11 @@ a.sp-chip2:hover { box-shadow: 0 0 0 1px var(--line-strong); }
 .sp-plan ul.sp-plan__more { gap: 9px; margin-top: 12px; padding-top: 0; border-top: 0; }
 .sp-plan__more li { align-items: flex-start; font-size: 13.5px; line-height: 19px; color: var(--body); }
 .sp-plan__more li .i { width: 15px; height: 15px; margin-top: 2px; color: var(--green); }
+
+/* End banner: what the free trial gives you */
+.sp-endlist { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; }
+.sp-endlist li { display: flex; gap: 16px; align-items: flex-start; padding: 18px 20px; border-radius: var(--r-xl); background: rgba(255,255,255,.05); box-shadow: inset 0 0 0 1px var(--dark-line); }
+.sp-endlist__ic { flex: none; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 12px; background: rgba(12,140,94,.22); color: #5fd3a4; }
+.sp-endlist__ic .i { width: 20px; height: 20px; }
+.sp-endlist b { display: block; font-size: 16px; line-height: 22px; font-weight: 500; color: #fff; }
+.sp-endlist li > span { font-size: 14px; line-height: 20px; color: var(--dark-body); }

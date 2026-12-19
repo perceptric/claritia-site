@@ -40,6 +40,26 @@ ICONS = {
     "n-mail": '<rect x="3.5" y="5.5" width="17" height="13" rx="2.5"/><path d="M4 7l8 6 8-6"/>',
     "n-help": '<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="3.5"/><path d="M6 6l3.5 3.5M18 6l-3.5 3.5M6 18l3.5-3.5M18 18l-3.5-3.5"/>',
     "n-vs": '<path d="M7 7h10M7 7l3-3M7 7l3 3M17 17H7M17 17l-3-3M17 17l-3 3"/>',
+    "n-rocket": '<path d="M12 15l-3-3c1-4 4-8 10-9-1 6-5 9-9 10z"/><path d="M9 12l-4-1 3-3h4M12 15l1 4 3-3v-4"/><path d="M6 17c-1 1-1.5 3-1.5 3s2-.5 3-1.5"/>',
+    "n-user": '<circle cx="12" cy="8" r="3.5"/><path d="M5 20c.7-3.8 3.4-6 7-6s6.3 2.2 7 6"/>',
+    "n-at": '<circle cx="12" cy="12" r="3.5"/><path d="M15.5 12v1.5a2.5 2.5 0 0 0 5 0V12a8.5 8.5 0 1 0-3.4 6.8"/>',
+    "n-trend": '<path d="M4 17l5-5 4 4 7-7"/><path d="M15 9h5v5"/>',
+    "n-brief": '<rect x="3.5" y="7" width="17" height="12" rx="2.5"/><path d="M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7M3.5 12h17"/>',
+    "n-code": '<rect x="3.5" y="4.5" width="17" height="15" rx="2.5"/><path d="M9.5 10l-2 2 2 2M14.5 10l2 2-2 2"/>',
+    "n-cart": '<path d="M3.5 4.5h2.2l2 10.5h10.3l2-7.5H7"/><circle cx="9" cy="19" r="1.5"/><circle cx="17" cy="19" r="1.5"/>',
+    "n-heart": '<path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7a4.3 4.3 0 0 1 7.5 2.8C19.5 15.4 12 20 12 20z"/><path d="M8 12h2l1-2 2 4 1-2h2"/>',
+    "n-home": '<path d="M4 11l8-6.5 8 6.5"/><path d="M6 9.5V20h12V9.5M10 20v-5h4v5"/>',
+    "n-cap": '<path d="M2.5 9.5L12 5l9.5 4.5L12 14z"/><path d="M6.5 11.5V16c1.5 1.5 3.5 2 5.5 2s4-.5 5.5-2v-4.5M21.5 9.5v5"/>',
+    "n-scale": '<path d="M12 4v16M7 20h10M5 7h14"/><path d="M5 7l-2.5 6a2.5 2.5 0 0 0 5 0zM19 7l-2.5 6a2.5 2.5 0 0 0 5 0z"/>',
+    "n-dumb": '<path d="M6.5 8v8M17.5 8v8M3.5 10v4M20.5 10v4M6.5 12h11"/>',
+    "n-build": '<rect x="5" y="3.5" width="14" height="17" rx="1.5"/><path d="M9 7.5h2M13 7.5h2M9 11h2M13 11h2M9 14.5h2M13 14.5h2M10.5 20.5v-3h3v3"/>',
+    "n-hand": '<path d="M12 20s-6-3.6-6-8.2A3.3 3.3 0 0 1 12 10a3.3 3.3 0 0 1 6 1.8C18 16.4 12 20 12 20z"/><path d="M12 6.5V3M8.5 7L7 4.5M15.5 7L17 4.5"/>',
+    "n-fork": '<path d="M7 3v7a2 2 0 0 0 4 0V3M9 10v11M16.5 21V3c-2 1-3 3.5-3 7h3"/>',
+    "n-video": '<rect x="3.5" y="6" width="12" height="12" rx="2.5"/><path d="M15.5 10.5l5-3v9l-5-3z"/>',
+    "n-back": '<path d="M9 7L4.5 11.5 9 16"/><path d="M4.5 11.5H14a5.5 5.5 0 0 1 0 11h-2" transform="translate(0 -3)"/>',
+    "n-swap": '<path d="M7 7h12M15 3l4 4-4 4M17 17H5M9 13l-4 4 4 4"/>',
+    "n-store": '<path d="M4 9l1.5-4.5h13L20 9"/><path d="M4 9a2.7 2.7 0 0 0 5.3 0 2.7 2.7 0 0 0 5.4 0A2.7 2.7 0 0 0 20 9M5.5 11.5V20h13v-8.5M10 20v-4.5h4V20"/>',
+    "n-layers": '<path d="M12 4l8.5 4.5L12 13 3.5 8.5z"/><path d="M3.5 12.5L12 17l8.5-4.5M3.5 16.5L12 21l8.5-4.5"/>',
 }
 SPRITE_ADD = "".join(f'<symbol id="{k}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">{v}</symbol>' for k, v in ICONS.items())
 
@@ -99,19 +119,31 @@ def platform_panel() -> str:
     return f'<div class="nav__panel nav__panel--plat2"><div class="menu menu--one">{items}</div></div>'
 
 
+SOL_ICON = {"marketing-teams": "n-flag", "founders": "n-rocket", "agencies": "n-users", "content-teams": "n-pen", "social-teams": "n-social",
+            "email-marketers": "n-mail", "growth-teams": "n-trend", "freelancers": "n-user", "saas": "n-code", "ecommerce": "n-cart",
+            "agency": "n-brief", "consulting": "n-chat", "healthcare": "n-heart", "real-estate": "n-home", "education": "n-cap",
+            "legal": "n-scale", "fitness": "n-dumb", "b2b-services": "n-build", "nonprofits": "n-hand", "restaurants": "n-fork",
+            "launch": "n-rocket", "lead-follow-up": "n-route", "social-week": "n-cal", "grow-your-list": "n-at", "webinar": "n-video",
+            "win-back": "n-flow", "marketing-results": "n-chart", "switch": "n-swap", "small-business": "n-store",
+            "growing-teams": "n-layers", "enterprise": "n-build"}
+
+
 def solutions_panel() -> str:
-    def col(head: str, links: list[tuple[str, str]]) -> str:
-        return f'<div class="mcol"><b class="mcol__h">{head}</b>' + "".join(f'<a href="{h}">{esc(n)}</a>' for n, h in links) + "</div>"
-    who = [(n, go(f"/solutions/{s}", "/#demo")) for n, s in WHO]
-    ind = [(n, go(f"/solutions/{s}", tmpl_fallback(t))) for n, s, t in INDUSTRY]
-    use = [(n, go(f"/solutions/{s}", "/#demo")) for n, s in USES]
-    size = [(n, go(f"/solutions/{s}", "/pricing")) for n, s in SIZE]
+    def a(n: str, h: str, s: str) -> str:
+        return f'<a href="{h}">{i(SOL_ICON.get(s, "n-spark"))}{esc(n)}</a>'
+
+    def col(head: str, links: list[tuple[str, str, str]]) -> str:
+        return f'<div class="mcol"><b class="mcol__h">{head}</b>' + "".join(a(*l) for l in links) + "</div>"
+    who = [(n, go(f"/solutions/{s}", "/#demo"), s) for n, s in WHO]
+    ind = [(n, go(f"/solutions/{s}", tmpl_fallback(t)), s) for n, s, t in INDUSTRY]
+    use = [(n, go(f"/solutions/{s}", "/#demo"), s) for n, s in USES]
+    size = [(n, go(f"/solutions/{s}", "/pricing"), s) for n, s in SIZE]
     works = "".join(f'<a class="mtool" href="/integrations/{s}"><img src="/assets/logos/{s.replace("google-analytics", "googleanalytics")}.{e}" alt="" width="18" height="18">{n}</a>' for n, s, e in WORKS)
     works += f'<a class="mtool" href="{go("/platform/mcp", "/#mcp")}">{i("n-spark")}Claude, ChatGPT and Cursor</a>'
     size_works = (col("Company size", size)[:-6] + f'<b class="mcol__h mcol__h--gap">Works with</b>{works}</div>')
     return f"""<div class="nav__panel nav__panel--sol"><div class="scols">
 {col("Who it's for", who)}
-<div class="mcol mcol--wide"><b class="mcol__h">Industries</b><div class="mlinks2">{"".join(f'<a href="{h}">{esc(n)}</a>' for n, h in ind if h)}</div></div>
+<div class="mcol mcol--wide"><b class="mcol__h">Industries</b><div class="mlinks2">{"".join(a(n, h, s) for n, h, s in ind if h)}</div></div>
 {col("Use cases", use)}
 {size_works}
 </div></div>"""

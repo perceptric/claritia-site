@@ -411,18 +411,12 @@ def end() -> str:
 <p class="sp-cta sp-cta--left"><a class="btn btn--green btn--lg" href="{SIGNUP}">Start free trial{i("arrow")}</a><a class="btn sp-btn-dark btn--lg" href="{DEMO}">Book a demo</a></p>
 <div class="sp-endstats"><p><span>Form templates</span><b>840</b></p><p><span>Integrations</span><b>65</b></p><p><span>Channels</span><b>5</b></p></div>
 </div>
-<div class="sp-term" aria-label="Connecting Claritia to Claude">
-<p class="sp-term__top">claude in ~/acme</p>
-<pre><span class="sp-term__d">$</span> claude mcp add --transport http claritia https://app.tryclaritia.com/api/mcp
-<span class="sp-term__g">✓ Connected to Claritia · workspace Acme</span>
-<span class="sp-term__d">&gt;</span> How did last week's emails do?
-<span class="sp-term__m">email_results · 3 emails…</span>
-  April news     42% opened   <span class="sp-term__g">6.1% clicked</span>
-  Report email   38% opened   <span class="sp-term__g">4.8% clicked</span>
-  Welcome        55% opened   <span class="sp-term__g">9.2% clicked</span>
-<span class="sp-term__g">✓ April news did best · draft a follow-up?</span>
-<span class="sp-term__d">$</span> <span class="sp-caret" aria-hidden="true"></span></pre>
-</div>
+<ul class="sp-endlist">
+<li><em class="sp-endlist__ic"><svg class="i" aria-hidden="true"><use href="#n-users"/></svg></em><span><b>Your whole team</b>Unlimited teammates on every plan</span></li>
+<li><em class="sp-endlist__ic"><svg class="i" aria-hidden="true"><use href="#n-spark"/></svg></em><span><b>Your brand, ready</b>Add your site and Claritia learns your look and voice</span></li>
+<li><em class="sp-endlist__ic"><svg class="i" aria-hidden="true"><use href="#n-layers"/></svg></em><span><b>Every channel</b>Email, social, forms and pages in one place</span></li>
+<li><em class="sp-endlist__ic"><svg class="i" aria-hidden="true"><use href="#n-check"/></svg></em><span><b>No card needed</b>30 days free, then pick a plan or walk away</span></li>
+</ul>
 </div>
 </div>
 </section>"""
@@ -443,7 +437,7 @@ MAIN = f"""{ICONS}
 
 TITLE = "Claritia: The Agentic Marketing Platform"
 DESC = "One platform for all Email, Social, Forms and Campaigns. Plan, write, post and send every piece from one workspace."
-CSS = '<link rel="stylesheet" href="/assets/sample.css?v=10">\n<link rel="stylesheet" href="/assets/ui-art.css?v=6">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=6">\n'
+CSS = '<link rel="stylesheet" href="/assets/sample.css?v=11">\n<link rel="stylesheet" href="/assets/ui-art.css?v=6">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=6">\n'
 JS = '<script src="/assets/sample.js?v=6" defer></script>\n'
 
 def main() -> None:

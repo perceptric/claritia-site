@@ -17,8 +17,8 @@ ROOT = shell.ROOT
 # (folder, data file, the first word of the breadcrumb)
 SECTIONS = [("platform", "pages.json", "Platform"), ("solutions", "solutions.json", "Solutions"), ("compare", "compare.json", "Compare")]
 DATA = {folder: json.loads((ROOT / "tools" / src).read_text()) for folder, src, _ in SECTIONS}
-CSS = ('<link rel="stylesheet" href="/assets/sample.css?v=10">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=5">\n'
-       '<link rel="stylesheet" href="/assets/pages.css?v=9">\n<link rel="stylesheet" href="/assets/ui-art.css?v=6">\n')
+CSS = ('<link rel="stylesheet" href="/assets/sample.css?v=11">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=5">\n'
+       '<link rel="stylesheet" href="/assets/pages.css?v=10">\n<link rel="stylesheet" href="/assets/ui-art.css?v=6">\n')
 JS = '<script src="/assets/sample.js?v=5" defer></script>\n'
 i, lg, tag = sample.i, sample.lg, sample.tag
 esc = lambda s: html.escape(s, quote=True)
@@ -107,14 +107,43 @@ IND_ICON = {"saas": "grid", "ecommerce": "heart", "agency": "users", "consulting
             "education": "pen", "legal": "lock", "fitness": "bolt", "b2b-services": "flag", "nonprofits": "like", "restaurants": "star"}
 
 
+# One line per industry for the moving cards.
+IND_LINE = {"saas": "Trials that turn into customers", "ecommerce": "Emails that sell your products", "agency": "Every client, one workspace",
+            "consulting": "Discovery calls on your calendar", "healthcare": "New patients, booked online", "real-estate": "Showings booked while you sleep",
+            "education": "Classes that fill themselves", "legal": "Case reviews that come to you", "fitness": "Members who keep showing up",
+            "b2b-services": "Reports that bring in leads", "nonprofits": "Donors who give again", "restaurants": "Full tables every week"}
+
+
 def industries() -> str:
-    """The industries from the Solutions menu, each linked to its page, or its templates until the page exists."""
-    tiles = "".join(f'<a class="pg-ind" href="{h}">{i(IND_ICON.get(s, "star"))}{esc(n)}</a>'
-                    for n, s, t in nav.INDUSTRY if (h := nav.go(f"/solutions/{s}", nav.tmpl_fallback(t))))
-    return f"""<section class="sp-sec sp-sec--bg" aria-labelledby="ind-h">
+    """Every industry as a card with a still of its own animation, moving in two rows. Each links to its page."""
+    def card(n: str, s: str, h: str) -> str:
+        pic = f"/assets/heroes/v/{s}.webp" if (ROOT / f"assets/heroes/v/{s}.webp").exists() else "/assets/heroes/email.webp"
+        return (f'<a class="pg-indc" href="{h}"><span class="pg-indc__pic"><img src="{pic}?v={ANIM_V}" alt="" width="1600" height="1000" loading="lazy"></span>'
+                f'<span class="pg-indc__t">{i(IND_ICON.get(s, "star"))}<span><b>{esc(n)}</b><small>{esc(IND_LINE.get(s, ""))}</small></span>{i("arrow")}</span></a>')
+    cards = [card(n, s, h) for n, s, t in nav.INDUSTRY if (h := nav.go(f"/solutions/{s}", nav.tmpl_fallback(t)))]
+    half = (len(cards) + 1) // 2
+
+    def row(items: list[str], cls: str) -> str:
+        return f'<div class="pg-indrow {cls}"><div class="pg-indtrack">{"".join(items)}</div><div class="pg-indtrack" aria-hidden="true">{"".join(items)}</div></div>'
+    return f"""<section class="sp-sec sp-sec--bg pg-indsec" aria-labelledby="ind-h">
 <div class="sp-frame">
-<div class="sp-head"><h2 class="sp-h2" id="ind-h">Powering Marketing teams <span class="sp-tone">across all industries</span></h2></div>
-<div class="pg-inds">{tiles}</div>
+<div class="sp-head"><h2 class="sp-h2" id="ind-h">Made for your industry. <span class="sp-tone">See it in yours.</span></h2>
+<p class="sp-lead">Clinics, gyms, law firms and online shops all grow with Claritia. Pick yours and see the emails, posts and forms it makes for you.</p></div>
+</div>
+{row(cards[:half], "")}
+{row(cards[half:], "pg-indrow--rev")}
+</section>"""
+
+
+def mcp_sec() -> str:
+    """Use Claritia from Claude, ChatGPT or any agent: the heading from the home page and a row of agent logos."""
+    logos = "".join(f'<a class="pg-agent" href="/platform/mcp/"><img src="/assets/logos/{n}.svg" alt="" width="28" height="28">{esc(label)}</a>' for n, label in sample.AGENTS)
+    return f"""<section class="sp-sec sp-agents pg-mcp" id="mcp" aria-labelledby="mcp-h">
+<div class="sp-frame">
+<h2 class="sp-hx" id="mcp-h">Run it in Claritia, or connect {sample.word("claude", "Claude,")} {sample.word("openai", "ChatGPT")} or any agent.</h2>
+<p class="sp-lead sp-lead--xl">Ask your AI chat to plan a campaign, write an email or check your results. Claritia does the work in your brand.</p>
+<div class="pg-agents">{logos}</div>
+<p class="sp-cta sp-cta--left"><a class="btn btn--outline btn--lg" href="/platform/mcp/">Connect your agent{i("arrow")}</a></p>
 </div>
 </section>"""
 
@@ -271,8 +300,8 @@ def solution(p: dict, group: dict, folder: str, top: str) -> str:
 {works(p)}
 {sol_cards(p, x)}
 {sol_week(x)}
-{sol_facts(x)}
 {sol_links(x)}
+{mcp_sec()}
 {industries()}
 {faq(p)}
 {sample.end()}
