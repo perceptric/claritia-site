@@ -316,6 +316,21 @@ def siteform() -> str:
 <span class="ua-float ua-float--bl">{lg("wordpress")}{lg("webflow")}{lg("framer")}{lg("shopify")}<b>Any site</b></span>""")
 
 
+def prompt_form() -> str:
+    return frame(f"""<p class="ua-ask ua-ask--top">{av("nina")}<span>A sign-up form for our coffee tasting.</span></p>
+<div class="ua-c ua-pad ua-pf"><p class="ua-pf__h"><span class="ua-wsl" style="background:#3a2216">NW</span><b>Book a coffee tasting</b></p>
+<p class="ua-field"><small>Date</small><span>{i("cal")}Sat, Dec 14</span></p>
+<span class="ua-btn ua-btn--full ua-btn--brand">Save my seat</span></div>
+<span class="ua-float ua-float--br">{i("spark")}Live in 20 seconds</span>""")
+
+
+def form_stats() -> str:
+    steps = [("Visits", "4,120", 100), ("Started", "1,486", 36), ("Leads", "612", 15)]
+    bars = "".join(f'<p class="ua-fun"><small>{a}</small><span class="ua-meter"><i style="width:{w}%"></i></span><b>{b}</b></p>' for a, b, w in steps)
+    return frame(f"""<div class="ua-c ua-pad"><p class="ua-bar ua-bar--flat">{i("form")}<b>Book a demo</b><small>Last 30 days</small></p>{bars}
+<p class="ua-kpi ua-kpi--big"><small>Visitors who became leads</small><b>14.9%</b><em>{i("up")}3.2</em></p></div>""")
+
+
 def leads() -> str:
     tools = [("hubspot", "Added to HubSpot"), ("salesforce", "New lead in Salesforce"), ("slack", "Posted in #leads")]
     out = "".join(f'<p class="ua-dest">{lg(k)}<span>{t}</span>{i("check")}</p>' for k, t in tools)
@@ -337,13 +352,13 @@ def payments() -> str:
 <p class="ua-field"><small>Card</small><span>{i("lock")}4242 4242 4242 4242<em>12/28</em></span></p>
 <span class="ua-btn ua-btn--full">Pay $49.00</span>
 <p class="ua-pay__l">{lg("stripe")}{lg("paypal")}{lg("square")}</p></div>
-<span class="ua-float ua-float--tr">{i("check")}Paid · Jamie Lee</span>""")
+<span class="ua-float ua-float--br">{i("check")}Paid · Jamie Lee</span>""")
 
 
 def spam() -> str:
     return frame(f"""<div class="ua-c ua-pad">
 <p class="ua-field is-bad"><small>Email</small><span>free4you@mailinator.com</span></p>
-<p class="ua-warn">{i("shield")}Throwaway email. Held for review.</p>
+<p class="ua-warn">{i("shield")}Fake email. Kept off your list.</p>
 <p class="ua-field is-good"><small>Email</small><span>sara@brightline.com{i("check")}</span></p></div>
 <span class="ua-float ua-float--br">{i("shield")}<b>212</b> spam sign-ups stopped</span>""")
 
@@ -383,7 +398,7 @@ def results() -> str:
 ART = {
     "cal": cal, "team": team, "tasks": tasks, "views": views, "template": template, "comments": comments, "ga": ga, "brand": brand,
     "flow": flow, "clicks": clicks, "checks": checks, "triggers": triggers, "more": more, "mail_brand": mail_brand, "health": health,
-    "versions": versions, "queue": queue, "signups": signups, "retry": retry, "camp_link": camp_link, "inbox": inbox, "social_cal": social_cal, "crosspost": crosspost, "besttime": besttime, "social_stats": social_stats, "ai_week": ai_week, "workspace": workspace, "prompt_email": prompt_email, "gallery": gallery, "inbox_land": inbox_land, "engaged": engaged,
+    "versions": versions, "queue": queue, "signups": signups, "retry": retry, "camp_link": camp_link, "inbox": inbox, "social_cal": social_cal, "crosspost": crosspost, "besttime": besttime, "social_stats": social_stats, "ai_week": ai_week, "workspace": workspace, "prompt_email": prompt_email, "gallery": gallery, "inbox_land": inbox_land, "engaged": engaged, "prompt_form": prompt_form, "form_stats": form_stats,
     "siteform": siteform, "leads": leads, "logic": logic, "payments": payments, "spam": spam, "tracking": tracking, "imports": imports,
     "followup": followup, "results": results,
 }

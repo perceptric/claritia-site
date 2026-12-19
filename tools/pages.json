@@ -961,11 +961,11 @@
     "name": "Forms and pages",
     "short": "Turn visitors into leads",
     "icon": "form",
-    "title": "Forms and landing pages that send leads to your CRM | Claritia",
-    "desc": "Build a form or a landing page from one line, put it on your site and send every lead to your CRM. 840 templates to start from.",
-    "h1": "Turn visitors",
-    "tone": "into leads",
-    "lead": "Describe a form or a page in one line and Claritia builds it. Put it on your site and send every lead to your CRM.",
+    "title": "Forms: forms that do it all, live in minutes | Claritia",
+    "desc": "Describe the form you need and Claritia builds it in your brand. Put it on your site and every lead lands in your CRM.",
+    "h1": "Forms that do it all,",
+    "tone": "live in minutes",
+    "lead": "Describe the form you need and Claritia builds it in your brand. Put it on your site and every lead lands in your CRM.",
     "crumb": "Report download",
     "ask": "Build a form to download the spring report.",
     "tools": 2,
@@ -1004,8 +1004,8 @@
     "secs": [
      {
       "label": "Landing pages",
-      "h": "Pages with a form, on your own site",
-      "text": "Claritia writes the first version from one line and changes it from plain words. Publish it on your own domain, as a path on your site, or as a real WordPress or Shopify page.",
+      "h": "A page that converts, from one line",
+      "text": "Describe the page and Claritia writes it with your form built in. Publish it on your own site in one click.",
       "crumb": "Spring report",
       "ask": "Make a page for the spring report with the download form.",
       "tools": 2,
@@ -1028,8 +1028,8 @@
        ],
        [
         "icon:chat|Quote",
-        "Add a quote from your team",
-        "tag:Draft"
+        "What our customers say",
+        "tag:Ready"
        ],
        [
         "icon:form|Form",
@@ -1043,13 +1043,13 @@
       ]
      },
      {
-      "label": "CRM",
-      "h": "Every lead lands in your CRM",
-      "text": "Each form sends its leads to HubSpot, Salesforce or one of 10 other CRMs. You choose how people match and what gets updated.",
+      "label": "Leads",
+      "h": "Every lead goes straight to sales",
+      "text": "New leads land in HubSpot, Salesforce or your CRM the moment they hit send. Your team can call while the lead is still warm.",
       "crumb": "Sync",
       "ask": "Send leads from the report form to HubSpot.",
       "tools": 2,
-      "say": "Done. New leads go to HubSpot and match by email. Existing values stay as they are.",
+      "say": "Done. Every new lead from the report form now goes to HubSpot.",
       "head": [
        "Lead",
        "Sent to",
@@ -1079,8 +1079,8 @@
      },
      {
       "label": "Templates",
-      "h": "840 forms to start from",
-      "text": "Pick from 840 templates across 38 industries in 18 styles. Change any of them in the editor, or ask Claritia.",
+      "h": "840 forms ready to go",
+      "text": "Start from a form made for your industry. It opens in your brand, ready to share.",
       "crumb": "Templates",
       "ask": "Show me forms for a consulting firm.",
       "tools": 1,
@@ -1124,40 +1124,58 @@
     ],
     "also": [
      [
+      "spark",
+      "Build with AI",
+      "Describe the form and get it in your brand, ready to share.",
+      "prompt_form"
+     ],
+     [
+      "globe",
+      "Looks great on any site",
+      "Add your form to WordPress, Webflow, Framer or Shopify in one step.",
+      "siteform"
+     ],
+     [
+      "pen",
+      "Your brand on every form",
+      "Your colors, fonts and voice, learned from your website.",
+      "brand"
+     ],
+     [
       "bolt",
-      "Logic",
-      "Skip pages and show questions based on earlier answers.",
+      "Forms that feel short",
+      "Show the next question based on the last answer, so people finish.",
       "logic"
      ],
      [
       "heart",
-      "Payments",
-      "Take payments in a form with Stripe, PayPal or Square.",
+      "Get paid in the form",
+      "Take payments with Stripe, PayPal or Square right inside the form.",
       "payments"
      ],
      [
+      "users",
+      "Leads go where your team works",
+      "Send every lead to your CRM and let your team know in Slack.",
+      "leads"
+     ],
+     [
+      "mail",
+      "Follow up in seconds",
+      "Every new lead gets a thank-you email right away.",
+      "followup"
+     ],
+     [
       "shield",
-      "Spam checks",
-      "Hold or refuse throwaway emails before they reach your list.",
+      "Only real leads",
+      "Fake sign-ups stay out, so your team only talks to real people.",
       "spam"
      ],
      [
       "chart",
-      "Tracking",
-      "Send form events to Google Analytics, Google Ads and Meta.",
-      "tracking"
-     ],
-     [
-      "in",
-      "Answers from other tools",
-      "Bring in answers from Typeform, Tally, Webflow and Google Forms.",
-      "imports"
-     ],
-     [
-      "mail",
-      "A follow-up right away",
-      "A new lead can start an email workflow the moment the form is sent.",
-      "followup"
+      "See what converts",
+      "See how many visitors become leads on every form.",
+      "form_stats"
      ]
     ],
     "works": [
@@ -1188,28 +1206,72 @@
     ],
     "faq": [
      [
-      "How do I add a form to my site?",
-      "Share the link, or paste one line of code into your site. Forms work on WordPress, Webflow, Framer, Shopify and more."
+      "Do I need a developer?",
+      "No. Describe the form and Claritia builds it. Share a link or paste one line into your site."
      ],
      [
-      "Where can I publish a landing page?",
-      "On a Claritia address, on your own domain, as a path on your site, or as a real WordPress or Shopify page."
+      "Will it work on my website?",
+      "Yes. Forms work on WordPress, Webflow, Framer, Shopify and more."
      ],
      [
-      "Which plan do I need for CRM sync?",
-      "CRM sync is on Growth and above. Salesforce is on Scale. Webhooks work on every plan."
+      "Where do my leads go?",
+      "To your CRM, your inbox or Slack, the moment someone hits send."
      ],
      [
-      "Will Claritia overwrite my CRM data?",
-      "Only if you turn that on. By default, values already in your CRM stay."
+      "Can I take payments?",
+      "Yes. Take payments with Stripe, PayPal or Square inside any form."
      ],
      [
-      "Can I build a form from ChatGPT or Claude?",
-      "Yes. ChatGPT or Claude can make a live form before you sign up. Claim it within 14 days to keep it."
+      "Can I start from a template?",
+      "Yes. Pick from 840 forms across 38 industries. Each one opens in your brand."
      ]
     ],
     "anim": "forms",
-    "anim_alt": "A webinar sign-up form is built from one line, published, filled in, and the lead is sent to HubSpot and Slack."
+    "anim_alt": "A webinar sign-up form is built from one line, published, filled in, and the lead is sent to HubSpot and Slack.",
+    "also_h": [
+     "It all starts",
+     "with a form"
+    ],
+    "also_sub": "Build it with AI, make it yours and get more leads from every visit.",
+    "who_h": [
+     "Built for",
+     "every team that wants more leads"
+    ],
+    "who": [
+     [
+      "Marketers",
+      "Lead forms and landing pages without waiting on a developer.",
+      [
+       "maya",
+       "leo"
+      ]
+     ],
+     [
+      "Agencies",
+      "Branded forms for every client, all in one place.",
+      [
+       "nina",
+       "omar",
+       "ivy"
+      ]
+     ],
+     [
+      "Service businesses",
+      "Quote requests and bookings that come in ready to answer.",
+      [
+       "dev",
+       "ruth"
+      ]
+     ],
+     [
+      "Event teams",
+      "Sign-ups and follow-ups for every event from one form.",
+      [
+       "sara",
+       "maya"
+      ]
+     ]
+    ]
    },
    {
     "slug": "ai",

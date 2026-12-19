@@ -385,3 +385,15 @@
 .ua-mrow.is-new b, .ua-mrow.is-new span { font-weight: 600; color: var(--ink); }
 .pr-also .ua-res { grid-template-columns: minmax(0, 1fr); }
 .pr-also .ua-res .ua-kpis { display: none; }
+
+/* Forms showcase */
+.ua-pf { display: grid; gap: 8px; }
+.ua-pf__h { display: flex; align-items: center; gap: 8px; font-size: 13px; }
+.ua-pf .ua-wsl { width: 24px; height: 24px; font-size: 9px; }
+.ua-btn--brand { background: #3a2216; }
+.ua-fun { display: grid; grid-template-columns: 56px minmax(0, 1fr) 44px; gap: 10px; align-items: center; height: 30px; font-size: 11.5px; }
+.ua-fun b { text-align: right; font-weight: 600; }
+.ua-kpi--big { margin-top: 10px; display: flex; align-items: baseline; gap: 8px; }
+.ua-kpi--big small { flex: 1; }
+.ua-kpi--big b { font-size: 20px; }
+.ua-pf .ua-btn { background: #3a2216; background-image: none; }
