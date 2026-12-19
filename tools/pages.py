@@ -16,7 +16,7 @@ ROOT = shell.ROOT
 SECTIONS = [("platform", "pages.json", "Platform"), ("solutions", "solutions.json", "Solutions"), ("compare", "compare.json", "Compare")]
 DATA = {folder: json.loads((ROOT / "tools" / src).read_text()) for folder, src, _ in SECTIONS}
 CSS = ('<link rel="stylesheet" href="/assets/sample.css?v=5">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=5">\n'
-       '<link rel="stylesheet" href="/assets/pages.css?v=6">\n')
+       '<link rel="stylesheet" href="/assets/pages.css?v=7">\n')
 JS = '<script src="/assets/sample.js?v=5" defer></script>\n'
 i, lg, tag = sample.i, sample.lg, sample.tag
 esc = lambda s: html.escape(s, quote=True)
@@ -58,6 +58,19 @@ def shot(p: dict) -> str:
     return sample.win(esc(p["crumb"]), esc(p["ask"]), p["tools"], esc(p["say"]), body)
 
 
+ANIM_V = 2
+
+
+def anim(p: dict) -> str:
+    """The hero animation: a still poster, with the live animation laid over it once the page's script runs. The
+    animation is a page of its own in /assets/heroes (built in the claritia-animations project) and shows its poster
+    frame when the visitor asks for less motion."""
+    a = p["anim"]
+    return (f'<div class="pg-anim"><img src="/assets/heroes/{a}.webp?v={ANIM_V}" width="1600" height="1000" alt="{esc(p["anim_alt"])}" fetchpriority="high">'
+            f'<iframe data-src="/assets/heroes/{a}.html?v={ANIM_V}" title="{esc(p["anim_alt"])}" tabindex="-1" aria-hidden="true" loading="lazy"></iframe></div>'
+            '<script>document.querySelectorAll(".pg-anim iframe[data-src]").forEach(f=>{f.onload=()=>f.classList.add("on");f.src=f.dataset.src;f.removeAttribute("data-src")})</script>')
+
+
 def hero(p: dict, group: str, top: str) -> str:
     return f"""<section class="sp-hero pg-hero" aria-labelledby="hero-h">
 <div class="sp-frame">
@@ -65,7 +78,7 @@ def hero(p: dict, group: str, top: str) -> str:
 <h1 class="sp-h1" id="hero-h">{esc(p["h1"])} <span class="sp-green">{esc(p["tone"])}</span></h1>
 <p class="sp-lead">{esc(p["lead"])}</p>
 <p class="sp-cta"><a class="btn btn--primary btn--lg" href="{sample.SIGNUP}">Start free trial{i("arrow")}</a><a class="btn btn--outline btn--lg" href="{sample.DEMO}">Book a demo</a></p>
-<div class="pg-shot">{shot(p)}</div>
+{anim(p) if p.get("anim") else f'<div class="pg-shot">{shot(p)}</div>'}
 </div>
 </section>"""
 

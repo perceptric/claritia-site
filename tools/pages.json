@@ -276,7 +276,9 @@
       "Can I reuse a campaign?",
       "Yes. Save any campaign as a template and start a new one from it."
      ]
-    ]
+    ],
+    "anim": "campaigns",
+    "anim_alt": "A product launch is planned across emails, posts and a pre-order form, then the results show what worked best."
    },
    {
     "slug": "email",
@@ -518,7 +520,9 @@
       "Can I move from Mailchimp?",
       "Yes. Move your people from Mailchimp, Kit or beehiiv in Apps, with their tags and unsubscribes."
      ]
-    ]
+    ],
+    "anim": "email",
+    "anim_alt": "A one-line request becomes a three-email welcome flow for a coffee brand, then goes live."
    },
    {
     "slug": "social",
@@ -742,7 +746,9 @@
       "Can I add images?",
       "Not yet in the Claritia editor."
      ]
-    ]
+    ],
+    "anim": "social",
+    "anim_alt": "One idea becomes posts for LinkedIn, Instagram, X and Facebook, scheduled at the best times across the week."
    },
    {
     "slug": "forms",
@@ -990,7 +996,9 @@
       "Can I build a form from ChatGPT or Claude?",
       "Yes. ChatGPT or Claude can make a live form before you sign up. Claim it within 14 days to keep it."
      ]
-    ]
+    ],
+    "anim": "forms",
+    "anim_alt": "A webinar sign-up form is built from one line, published, filled in, and the lead is sent to HubSpot and Slack."
    },
    {
     "slug": "tia",
