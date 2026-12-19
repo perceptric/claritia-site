@@ -10,7 +10,7 @@ Google Forms and Typeform sit at two ends of the form builder world. Google Form
 
 It depends on who fills in the form. A form for your own team rarely needs to look special. A form on your website that asks a stranger for their details often does.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to import a Google Form, give it your brand on Pro and end it with a booked meeting.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to import a Google Form, give it your brand on Pro and start a follow-up email with each answer.
 
 Below, we compare the two on price, response limits, design, logic, uploads and teamwork, then give a pick for each kind of form.
 
@@ -20,7 +20,7 @@ Below, we compare the two on price, response limits, design, logic, uploads and 
 - Pick [Typeform](https://www.typeform.com/) for customer-facing forms where design and a calm, one-question flow help people finish.
 - Typeform's free plan allows 10 responses a month, and Basic costs $28 a month billed yearly for 100 responses and 1 user.
 - Google Forms branches by section. Typeform has branching, scores and calculations, even on free.
-- Pick [Claritia](/) if your form collects leads and each one should end in a booked meeting.
+- Pick [Claritia](/) if your form collects leads and each one should get a follow-up email and reach your CRM.
 
 ## Google Forms vs Typeform at a glance
 
@@ -134,11 +134,11 @@ Cons:
 - **Pick Google Forms** if you need quizzes with grading, or you collect lots of answers on no budget.
 - **Pick Typeform** if you want branching, scores and calculations in a form that looks like your brand.
 
-If your form's job is to turn a visitor into a sales call, look at one more option.
+If your form's job is to start follow-up with each new lead, look at one more option.
 
 ## A third option: Claritia
 
-[Claritia](/) is a forms and meetings tool for small teams. A Claritia form can end with a booking step, so the lead picks a time with the right person on the same page. Workflows then send reminders and a follow-up. See [Claritia Forms](/products/forms).
+[Claritia](/) is one platform for email, social, forms and campaigns. Each answer to a Claritia form can start a follow-up email workflow and go to your CRM. Tia, its AI agent, drafts the emails, and you approve them before they go out. See [Claritia Forms](/products/forms).
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
@@ -155,7 +155,7 @@ How it compares with both:
 
 Starter is $15 a seat a month ($12 billed yearly). See [pricing](/pricing) for every plan.
 
-Claritia has limits too. It's a newer tool with a smaller app marketplace and community. It has no Zapier or Make apps listed yet, and it doesn't grade quizzes like Google Forms.
+Claritia has limits too. It's a newer tool with a smaller app marketplace and community. It has no Zapier or Make apps listed yet, and it doesn't grade quizzes like Google Forms. It has no built-in meeting booking, so use a scheduling tool next to it.
 
 ## Questions
 
@@ -177,12 +177,12 @@ Not as a layout setting. You can put each question in its own section, so people
 
 ### Can I move from Google Forms to a branded form builder?
 
-Yes. Claritia imports a Google Form on its free plan from the form's edit link. You can then add your brand, logic and a booking step.
+Yes. Claritia imports a Google Form on its free plan from the form's edit link. You can then add your brand and logic, and start a follow-up email with each answer.
 
 ## Get started
 
-Use Google Forms when free and fast is enough, and Typeform when the form must look the part. If your form should book meetings, try Claritia.
+Use Google Forms when free and fast is enough, and Typeform when the form must look the part. If each answer should start a follow-up email, try Claritia.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to import your first Google Form and add a booking step at the end.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to import your first Google Form, with 250 submissions a month free.
 
 You can also compare more tools in our [Google Forms alternatives](/blog/best-google-forms-alternatives) and [Typeform alternatives](/blog/best-typeform-alternatives) guides.

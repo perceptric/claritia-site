@@ -1,7 +1,7 @@
 ---
 title: What Is Lead Scoring? Models, Examples and How It Works (2026)
 description: What is lead scoring? Learn how fit and interest scores work, copy a simple point model, and see how each score decides routing and follow-up.
-category: Routing
+category: Forms
 kind: logic
 date: 2026-11-19
 ---
@@ -10,7 +10,7 @@ Your form brings in twenty leads this week. One is a director at a company that 
 
 Lead scoring fixes the order. Each lead gets points for who they are and what they do, and the total tells your team who to call first, who to nurture and who to leave alone. A short list of rules on one page is enough to start.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to qualify each lead inside the form and book the good fits with the right rep on the same page.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form that asks the questions your score needs and sends every answer to your CRM, with 250 submissions a month free.
 
 Below, we explain how a scoring model works, give you a simple point model to copy, and show how the score drives routing and follow-up.
 
@@ -20,7 +20,7 @@ Below, we explain how a scoring model works, give you a simple point model to co
 - A good model also takes points away: for bad fits like students or competitors, and for interest that has gone cold, called score decay.
 - Predictive or AI scoring learns from your past won and lost leads, but it needs enough history to work.
 - A score only helps when it triggers something: a rep, a meeting, a nurture email or nothing at all.
-- Tools to look at: [Claritia](/) for scoring and routing form leads, [HubSpot](https://www.hubspot.com/) and [Salesforce Sales Cloud](https://www.salesforce.com/sales/).
+- Tools to look at: [Claritia](/) for collecting the answers scoring needs, [HubSpot](https://www.hubspot.com/) and [Salesforce Sales Cloud](https://www.salesforce.com/sales/).
 
 ## What is lead scoring?
 
@@ -128,17 +128,13 @@ Lead scoring is built into many CRMs, often on their higher plans. For prices an
 
 ### Claritia
 
-[Claritia](/) is a forms, scheduling and follow-up app built for small B2B teams that want every lead from their website to reach the right rep and book a meeting before they leave the page.
+[Claritia](/) is one platform for email, social, forms and campaigns. It has no built-in lead scoring. Its job here is to collect the answers a score needs and send them to the CRM where the scoring happens.
 
-It builds forms from a sentence or one of 840 templates, opens the right person's calendar the moment the form is sent, routes each lead by its answers, and drafts follow-up emails in your brand's voice for you to approve.
+Its forms ask qualifying questions like company size, role and budget with set choices. Hidden fields catch UTM tags, the page and the referrer, so you know where each lead came from. Calculations can add up points as a lead answers, on every plan, and pass the total along as one more field.
 
-It keeps segments and lead scoring next to your contacts, and its AI qualify step only picks an outcome you set. In forms, calculations can add up points as a lead answers, on every plan.
+Each lead then goes to your CRM. HubSpot (two-way) and other CRMs connect on Starter and above, and Salesforce (two-way) is on Business. On Pro and above, a lead can also go to the right person by its answers, with a log of why.
 
-Routing by any answer to a meeting and a person starts on Pro, with a log of why each lead went where it did. See how Claritia routing works.
-
-![Claritia routing rules that book large teams into an enterprise demo and send small budgets a starter guide](/assets/blog/ui/ui-routing-routing.webp)
-
-*Claritia's routing rules act on form answers, such as team size, country and budget, to pick the next step.*
+Where it falls short: there's no built-in lead scoring, so your scores live in your CRM.
 
 ### HubSpot
 
@@ -180,6 +176,6 @@ If a rep can read every lead each day, a few clear questions on your form may be
 
 Write five fit rules, five interest rules and a few negative ones. Set three thresholds, decide what happens at each, and check the results after a month.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form that qualifies each lead and books the hot ones with the right rep before they leave.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form that asks your qualifying questions and sends each answer to the CRM where you score.
 
 You can also read about lead qualification or how lead routing sends each lead to the right person.

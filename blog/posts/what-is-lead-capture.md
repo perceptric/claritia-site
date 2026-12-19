@@ -10,7 +10,7 @@ Most people who visit your website leave without a trace. They read a page or tw
 
 Lead capture fixes that. It gives a visitor a clear reason to share their name and email, and it puts those details where your team will act on them. Done well, it also tells you who the person is, what they want and which campaign brought them in.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a lead capture form that saves every answer and books the meeting before the visitor leaves the page.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a lead capture form that saves every answer, starts a follow-up email and sends each lead to your CRM, with 250 submissions a month free.
 
 Below: what lead capture is, how it works, what a good lead capture form looks like and which tools do it.
 
@@ -87,11 +87,7 @@ Add hidden fields for UTM tags, the page and the referrer. Without them, you can
 
 ### Give a next step on the spot
 
-Don't end on a plain thank-you message if you can avoid it. Show a calendar, send the guide, or tell the lead exactly when they will hear back. A form that books the meeting right after submit saves a round of emails.
-
-![Claritia submissions list showing each lead, who they booked with and the next step](/assets/blog/ui/ui-forms-submissions.webp)
-
-*Claritia's submissions list shows each lead, who they booked with and their next step, such as Booked or Guide sent.*
+Don't end on a plain thank-you message if you can avoid it. Show a calendar, send the guide, or tell the lead exactly when they will hear back. An automatic email with the next step, sent right after submit, saves a round of emails.
 
 ### Send each lead to the right place
 
@@ -117,9 +113,9 @@ Say what you will do with their details, and don't add them to a newsletter they
 
 ### Claritia
 
-[Claritia](/) is a forms, scheduling and follow-up app built for small B2B teams that want every lead from their website to reach the right rep and book a meeting before they leave the page.
+[Claritia](/) is one platform for email, social, forms and campaigns. Each form answer starts a follow-up email workflow and sends the lead to your CRM.
 
-It builds forms from a sentence or one of 840 templates, opens the right person's calendar the moment the form is sent, routes each lead by its answers, and drafts follow-up emails in your brand's voice for you to approve.
+Tia, its AI agent, builds a form from one sentence or by reading your website, and drafts the follow-up emails in your brand's voice for you to approve. You can also start from one of 840 templates.
 
 You can show the form in the page, as a popup, a slide-in, a corner button or a side tab. Hidden fields, conditional logic and spam protection are on the free plan, and Starter sends leads to HubSpot, Pipedrive, Attio and other CRMs. See [Claritia forms](/products/forms).
 
@@ -175,12 +171,12 @@ A lead capture page is a landing page built around one offer and one form. It ha
 
 ### How fast should I follow up with a captured lead?
 
-As fast as you can. A lead that just filled in your form is thinking about the problem right now. Booking the meeting inside the form is the quickest follow-up there is. Read more in our guide to [inbound lead generation](/blog/inbound-lead-generation).
+As fast as you can. A lead that just filled in your form is thinking about the problem right now. An automatic email that goes out the moment the form comes in is the quickest follow-up there is. Read more in our guide to [inbound lead generation](/blog/inbound-lead-generation).
 
 ## Get started
 
-Keep the form short and give the next step right away. Build a form that saves every answer with its source and opens the calendar the moment a lead submits.
+Keep the form short and give the next step right away. Build a form that saves every answer with its source and starts a follow-up email the moment a lead submits.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first lead capture form and book your first meeting today.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first lead capture form and send your first lead to your CRM today.
 
 You can also browse [lead generation templates](/templates/category/lead-generation) or see how [Claritia forms](/products/forms) work.

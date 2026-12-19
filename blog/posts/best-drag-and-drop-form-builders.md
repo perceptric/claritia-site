@@ -22,7 +22,7 @@ Below, we compare 8 form builders by how they feel to build in, with what each c
 - The editors differ in what you can drag, how you set logic, and how long a big form stays easy to manage.
 - Most free plans let you try the editor fully. The limits are on forms and monthly answers.
 - Top picks: [Claritia](/), [Jotform](https://www.jotform.com/), [Fillout](https://www.fillout.com/), [WPForms](https://wpforms.com/), [Zoho Forms](https://www.zoho.com/forms/), [Formstack](https://www.formstack.com/), [Cognito Forms](https://www.cognitoforms.com/) and [Google Forms](https://www.google.com/forms/about/).
-- Pick [Claritia](/) if you'd rather describe the form than drag every field, and want it to end in a booked meeting.
+- Pick [Claritia](/) if you'd rather describe the form than drag every field, and want each answer to start a follow-up email.
 
 ## What is a drag and drop form builder?
 
@@ -57,7 +57,7 @@ Prices checked November 2026.
 
 | Tool | Best for | Free plan | Paid from | Editor style |
 |---|---|---|---|---|
-| [Claritia](/) | Forms that book a meeting | Unlimited forms, 250 submissions a month | $12 a seat a month, billed yearly | Describe it to Tia, then edit by hand or by asking |
+| [Claritia](/) | Forms that start follow-up | Unlimited forms, 250 submissions a month | $12 a seat a month, billed yearly | Describe it to Tia, then edit by hand or by asking |
 | [Jotform](https://www.jotform.com/) | A template for every need | 5 forms, 100 submissions a month | $34 a month, billed yearly | Drag and drop with widgets |
 | [Fillout](https://www.fillout.com/) | A big free allowance | 1,000 responses a month | $15 a month, billed yearly | Drag and drop or AI |
 | [WPForms](https://wpforms.com/) | WordPress sites | WPForms Lite | $49.50 for the first year | Drag and drop inside WordPress |
@@ -68,11 +68,11 @@ Prices checked November 2026.
 
 ## 1. Claritia
 
-[Claritia](/) is a forms, scheduling and follow-up app built for small B2B teams that want every lead from their website to reach the right rep and book a meeting before they leave the page.
+[Claritia](/) is one platform for email, social, forms and campaigns. Its forms collect leads and start follow-up email workflows, and each lead can go to your CRM.
 
-It builds forms from a sentence or one of 840 templates, opens the right person's calendar the moment the form is sent, routes each lead by its answers, and drafts follow-up emails in your brand's voice for you to approve.
+It builds forms from a sentence or one of 840 templates. Tia, its AI agent, also drafts the follow-up emails, and you approve them before anything goes out.
 
-It works differently from a classic drag and drop builder. Tia, the AI form builder, writes the questions and pages from your sentence and links a meeting. Then you change anything by hand or by asking Tia.
+It works differently from a classic drag and drop builder. Tia, the AI form builder, writes the questions and pages from your sentence. Then you change anything by hand or by asking Tia.
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
@@ -84,11 +84,7 @@ It works differently from a classic drag and drop builder. Tia, the AI form buil
 - **15 field types:** Including file uploads, on every plan.
 - **Pages and logic:** Multi-page forms, show-if logic, page skips and calculations on the free plan.
 - **840 templates and 18 styles:** Start from a real form in your field. See the [form templates](/templates).
-- **Booking inside the form:** The last page can be the right person's calendar.
-
-![Claritia's form builder with Tia's chat on the left and the live form on the right](/assets/blog/ui/ui-forms-app.webp)
-
-*You talk to Tia on the left and see the form change on the right.*
+- **Follow-up after the form:** Each answer can start an email workflow, with waits and branches on the answers.
 
 ### Pros
 
@@ -100,6 +96,7 @@ It works differently from a classic drag and drop builder. Tia, the AI form buil
 
 - **A different way to build:** The quickest path is describing the form. If you'd rather place every field yourself, compare it with a classic builder like Jotform.
 - **Newer tool:** Its app marketplace is smaller, and its Zapier and Make apps aren't listed yet.
+- **No meeting booking:** There is no built-in booking. Use a scheduling tool next to it.
 
 ### Price and plans
 
@@ -107,7 +104,7 @@ You can start on the free plan with no card. Paid plans are priced per seat, and
 
 - **Free:** $0 for 1 seat and 250 submissions a month.
 - **Starter:** $15 a seat a month ($12 billed yearly). Adds e-signatures, Stripe payments and HubSpot.
-- **Pro:** $39 a seat a month ($31 billed yearly). Adds routing and removes Claritia branding.
+- **Pro:** $39 a seat a month ($31 billed yearly). Sends each lead to the right person by its answers and removes Claritia branding.
 - **Business:** $79 a seat a month ($63 billed yearly). Adds partial answers and Salesforce.
 
 ## 2. Jotform
@@ -338,7 +335,7 @@ Forms can be shared by email, link, or embed. Responses appear as live charts an
 
 ## Which drag and drop form builder should you pick?
 
-- If you want a form drafted for you that ends in a booked meeting, pick [Claritia](/).
+- If you want a form drafted for you that starts a follow-up email, pick [Claritia](/).
 - If you want a template for almost anything, pick [Jotform](https://www.jotform.com/).
 - If you want a big free plan for the whole team, pick [Fillout](https://www.fillout.com/).
 - If your site runs on WordPress, pick [WPForms](https://wpforms.com/).
@@ -371,6 +368,6 @@ In a drag and drop builder, you place each field yourself. An AI form builder dr
 
 Pick two builders from this list and build the same real form in each. The one you finish faster, without looking for help, is your editor.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first form from one sentence and book your first meeting today.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first form from one sentence, with 250 submissions a month free.
 
 You can also browse the [840 form templates](/templates) or see how [Claritia forms](/products/forms) work.

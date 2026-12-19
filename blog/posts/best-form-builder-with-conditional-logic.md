@@ -10,7 +10,7 @@ A form with conditional logic changes as people answer it. A visitor who picks "
 
 Most form builders list conditional logic. How far it goes is another matter. A good one can skip whole steps, run math on answers, pass hidden values like UTM tags into the rules, and let you try all of it on the free plan before you pay.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form with conditional logic, step skips and calculations on the free plan, and let it end in a booked meeting.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form with conditional logic, step skips and calculations on the free plan, and let each answer start the right follow-up email.
 
 Below, we compare 8 form builders with conditional logic: how deep each one's rules go, what it costs, and where it falls short.
 
@@ -20,7 +20,7 @@ Below, we compare 8 form builders with conditional logic: how deep each one's ru
 - Deeper logic means page skips, calculations and hidden values, beyond showing or hiding a question.
 - Check what happens after the logic runs: where the answer goes and whether the lead can book a call.
 - Top picks: [Claritia](/), [Typeform](https://www.typeform.com/), [Fillout](https://www.fillout.com/), [Jotform](https://www.jotform.com/), [Tally](https://tally.so/), [Paperform](https://paperform.co/), [Zoho Forms](https://www.zoho.com/forms/) and [Gravity Forms](https://www.gravityforms.com/).
-- Pick [Claritia](/) if you want the logic to end in a booked meeting with the right person.
+- Pick [Claritia](/) if you want the logic to carry on into follow-up emails and your CRM.
 
 ## What is a form builder with conditional logic?
 
@@ -49,7 +49,7 @@ Almost every tool says it has logic. Five checks show how much you really get:
 
 | Tool | Best for | Free plan | Paid from | Logic on the free plan |
 |---|---|---|---|---|
-| [Claritia](/) | Forms that branch into a booked meeting | Yes, 250 submissions a month | $12 a seat a month, billed yearly | Yes, with step skips and calculations |
+| [Claritia](/) | Forms that branch into follow-up emails | Yes, 250 submissions a month | $12 a seat a month, billed yearly | Yes, with step skips and calculations |
 | [Typeform](https://www.typeform.com/) | One question at a time | Yes, with a low response cap | $28 a month, billed yearly | Included from the Basic plan |
 | [Fillout](https://www.fillout.com/) | Generous free limits | Yes, 1,000 responses a month | $15 a month, billed yearly | Yes |
 | [Jotform](https://www.jotform.com/) | Long forms with many rules | Yes, 5 forms and 100 submissions | $34 a month, billed yearly | Yes |
@@ -60,11 +60,11 @@ Almost every tool says it has logic. Five checks show how much you really get:
 
 ## 1. Claritia
 
-[Claritia](/) is a forms, scheduling and follow-up app built for small B2B teams that want every lead from their website to reach the right rep and book a meeting before they leave the page.
+[Claritia](/) is one platform for email, social, forms and campaigns. Each form answer starts a follow-up email workflow and sends the lead to your CRM.
 
-It builds forms from a sentence or one of 840 templates, opens the right person's calendar the moment the form is sent, routes each lead by its answers, and drafts follow-up emails in your brand's voice for you to approve.
+Tia, its AI agent, builds a form from a sentence, or you can start from one of 840 templates. Tia also drafts the follow-up emails in your brand's voice, and you approve them before anything goes out.
 
-Its forms come with conditional logic and step skips on the free plan, plus calculations and formulas. When the logic decides a visitor is a fit, the same form books them with the right person.
+Its forms come with conditional logic and step skips on the free plan, plus calculations and formulas. After submit, the follow-up workflow can branch on the same answers, so each lead gets the email that fits.
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
@@ -74,24 +74,21 @@ Its forms come with conditional logic and step skips on the free plan, plus calc
 
 - **Logic on the free plan:** Conditional logic, step skips, calculations and formulas are all free.
 - **Hidden fields:** Capture UTM tags and where the visitor came from, and pre-fill the form from the link.
-- **Routing:** On Pro, route by any answer to a meeting and a person, with a routing log.
-- **Booking inside the form:** A qualified visitor books a meeting in the same flow.
+- **Lead owners:** On Pro, send each lead to the right person by its answers, with a log of why.
+- **Branching follow-ups:** The email workflow after submit can branch on answers or clicks.
 - **Tia, the AI form builder:** Builds a form from a plain sentence, so you start with questions in place.
-
-![Claritia's On submission panel with routing rules based on form answers](/assets/blog/ui/ui-routing-on-submission.webp)
-
-*Claritia's On submission rules use the answers to pick what happens next.*
 
 ### Pros
 
 - **Test before you pay:** Step skips and calculations work without a paid plan.
-- **Logic that leads somewhere:** The answers can decide who the lead meets with.
+- **Logic that leads somewhere:** The answers can decide which follow-up email the lead gets.
 - **Seat pricing:** Every teammate in your workspace is a seat.
 
 ### Cons
 
 - **Newer tool:** Its app marketplace and community are smaller than the big names.
 - **No Zapier or Make apps yet:** They're on the way and are yet to be listed.
+- **No built-in meeting booking:** Use a scheduling tool next to it.
 
 ### Price and plans
 
@@ -99,8 +96,8 @@ You can start on the free plan with no card. Paid plans are priced per seat, and
 
 - **Free:** $0 for 1 seat and 250 submissions a month.
 - **Starter:** $15 a seat a month ($12 billed yearly). Adds HubSpot, e-signatures and Stripe payments.
-- **Pro:** $39 a seat a month ($31 billed yearly). Adds round robin and routing by answer.
-- **Business:** $79 a seat a month ($63 billed yearly). Adds Salesforce, partial answers and owner first.
+- **Pro:** $39 a seat a month ($31 billed yearly). Adds follow-up emails from your own domain and sends each lead to the right person by its answers.
+- **Business:** $79 a seat a month ($63 billed yearly). Adds Salesforce, partial answers and drop-off by question.
 
 ## 2. Typeform
 
@@ -335,7 +332,7 @@ Conditional logic is a core feature on every license and works on fields and on 
 
 ## Which form builder with conditional logic should you pick?
 
-- If you want the logic to end in a booked meeting with the right person, pick [Claritia](/).
+- If you want the logic to carry on into follow-up emails and your CRM, pick [Claritia](/).
 - If you want the most free responses while you test your rules, pick [Fillout](https://www.fillout.com/) or [Tally](https://tally.so/).
 - If your form is a long application with dozens of branches, pick [Jotform](https://www.jotform.com/).
 - If the look of each question matters most, pick [Typeform](https://www.typeform.com/).
@@ -357,16 +354,16 @@ Yes. Each person only sees the questions that fit their answers. A shorter path 
 
 ### Can conditional logic do math?
 
-Many builders pair logic with calculations. Claritia and Tally both include calculations on the free plan, so you can score answers and use the result in your rules.
+Many builders pair logic with calculations. Claritia and Tally both include calculations on the free plan, so you can add up answers and use the total in your rules.
 
 ### Can a form route people based on their answers?
 
-Yes. In Claritia, Pro plans route by any answer to a meeting and a person. A qualified lead can book with the right teammate before leaving the page.
+Yes. In Claritia, on Pro and above, a lead can go to the right teammate based on its answers, with a log of why. The follow-up email workflow can also branch on those answers.
 
 ## Get started
 
 A branching form takes a few minutes to build on the free plan.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first branching form and book your first meeting today.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first branching form and start a follow-up email from it, with 250 submissions a month free.
 
-You can also see how [Claritia forms](/products/forms) handle logic, or learn how routing sends each lead to the right person.
+You can also see how [Claritia forms](/products/forms) handle logic and start follow-up emails.

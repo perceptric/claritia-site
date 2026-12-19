@@ -137,15 +137,15 @@ For a single person, Silver billed yearly is often the best deal, at $5 a month 
 
 If Jotform's limits don't fit how you work, there are many options. We compared 8 of them, by users, form limits and price, in [the best Jotform alternatives](/blog/best-jotform-alternatives).
 
-[Claritia](/) is one of them. It's a forms and meetings tool for small teams, and its forms can book a meeting with the right person after the lead hits submit.
+[Claritia](/) is one of them. It's one platform for email, social, forms and campaigns, and its forms can start a follow-up email and send the lead to your CRM after they hit submit.
 
-![A Claritia form's thank-you screen that opens the right rep's calendar after submit](/assets/blog/ui/ui-meetings-thank-you-screen.webp)
+![Claritia's Share screen, with the form link, the embed code and a QR code](/assets/blog/ui/ui-forms-share.webp)
 
-*After a lead submits a Claritia form, the thank-you screen opens the right rep's calendar.*
+*Once a Claritia form is ready, you share it by link, embed it with one script tag or print its QR code.*
 
 - **Free:** $0 for 1 seat and 250 submissions a month, with unlimited forms, conditional logic, file uploads and calculations.
 - **Starter:** $15 a seat a month ($12 billed yearly). Adds 2,000 submissions, e-signatures, Stripe payments and HubSpot.
-- **Pro:** $39 a seat a month ($31 billed yearly). Adds 5,000 submissions, round robin, routing and removes Claritia branding.
+- **Pro:** $39 a seat a month ($31 billed yearly). Adds 5,000 submissions, sending each lead to the right person by its answers, and removes Claritia branding.
 - **Business:** $79 a seat a month ($63 billed yearly). Adds unlimited submissions, partial answers and Salesforce.
 
 A seat is one teammate in your workspace. Every teammate who signs in is a seat.

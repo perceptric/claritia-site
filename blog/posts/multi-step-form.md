@@ -10,7 +10,7 @@ A long form on one page looks like work. A visitor sees twenty fields stacked up
 
 A multi-step form asks the same questions in small groups, one page at a time. People start with something easy, see how far they've come, and skip what doesn't apply to them. The form feels shorter, though the questions stay the same.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a multi-step form with a progress bar and page skips on the free plan, and end it on a booked meeting.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a multi-step form with a progress bar and page skips on the free plan, then start a follow-up email when it's sent.
 
 Below: when to use one, how to split your questions, and six example forms you can try.
 
@@ -79,7 +79,7 @@ Each example below is a real template you can fill in now. See all of them on th
 
 ### Demo request
 
-[Demo request](/templates/saas-demo-request) has 8 questions over 2 pages. The first page asks for name, work email, company and job title. The second, "A bit about your team", asks about team size, current tools, goals and timing. It qualifies the lead and books a meeting with a rep at the end.
+[Demo request](/templates/saas-demo-request) has 8 questions over 2 pages. The first page asks for name, work email, company and job title. The second, "A bit about your team", asks about team size, current tools, goals and timing. It qualifies the lead before a rep follows up.
 
 [![The first page of Claritia's demo request template: name, work email, company and job title, with step 1 of 2 on the progress bar](/assets/blog/ui/tpl-saas-demo-request.webp)](/templates/saas-demo-request)
 
@@ -121,13 +121,13 @@ Each example below is a real template you can fill in now. See all of them on th
 
 ### Claritia
 
-[Claritia](/) is a forms, scheduling and follow-up app for small B2B teams. It gets each website lead to the right rep and booked into a meeting before they leave the page.
+[Claritia](/) is one platform for email, social, forms and campaigns. Its forms collect leads and start follow-up email workflows, and each lead can go to your CRM.
 
-It builds forms from a sentence or one of 840 templates, opens the right person's calendar the moment the form is sent, routes each lead by its answers, and drafts follow-up emails in your brand's voice for you to approve.
+It builds forms from a sentence or one of 840 templates. Tia, its AI agent, drafts the follow-up emails, and you approve them before they go out.
 
-Multi-page forms, the progress bar, conditional logic and page skips are on every plan, Free included, with 250 submissions a month. The last page can be a calendar, so a lead books with the right person.
+Multi-page forms, the progress bar, conditional logic and page skips are on every plan, Free included, with 250 submissions a month. The end can be a thank-you screen, and each submission can start a follow-up email.
 
-Partial answers and drop-off by question are on Business at $79 a seat a month ($63 billed yearly). It's newer than the tools below, and its Zapier and Make apps aren't listed yet.
+Partial answers and drop-off by question are on Business at $79 a seat a month ($63 billed yearly). It's newer than the tools below, and its Zapier and Make apps aren't listed yet. It has no built-in meeting booking, so use a scheduling tool next to it.
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
@@ -193,12 +193,12 @@ Yes, on many builders. Claritia keeps partial answers on Business. Tally keeps p
 
 ### Which multi-step form builder is free?
 
-Claritia, Fillout and Tally all have multi-page forms on their free plans. Claritia adds a progress bar, page skips and booking inside the form at $0, with 250 submissions a month.
+Claritia, Fillout and Tally all have multi-page forms on their free plans. Claritia adds a progress bar and page skips at $0, with 250 submissions a month.
 
 ## Get started
 
 Take your longest form and split it into short steps, with the easy questions first and skips for pages that don't apply. Then compare how many people reach the end.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a multi-step form from a sentence or a template and let it end in a booked meeting.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a multi-step form from a sentence or a template and start a follow-up email with each answer.
 
 Browse the [multi-page form templates](/templates/multi-page) or see what [Claritia forms](/products/forms) can do.

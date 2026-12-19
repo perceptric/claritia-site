@@ -10,7 +10,7 @@ A lead generation form has one job. It turns a visitor into a lead you can follo
 
 The best lead generation form builders keep the form short and move the lead to the next step while they still care. The lead lands in your CRM, or books a call right away, and you know which campaign brought them in.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a lead form that books the meeting before the visitor leaves the page.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a lead form that starts a follow-up email and sends each lead to your CRM, with 250 submissions a month free.
 
 Below, we compare 8 lead generation form builders on what happens to each lead after the form, what each tool costs, and where it falls short.
 
@@ -20,7 +20,7 @@ Below, we compare 8 lead generation form builders on what happens to each lead a
 - Hidden fields for UTM tags and ad pixels show you which campaigns bring in leads.
 - Spam control and free plan limits decide how many real leads you can collect before you pay.
 - Top picks: [Claritia](/), [HubSpot forms](https://www.hubspot.com/products/marketing/forms), [Typeform](https://www.typeform.com/), [Fillout](https://www.fillout.com/), [Jotform](https://www.jotform.com/), [Paperform](https://paperform.co/), [Unbounce](https://unbounce.com/) and [Zoho Forms](https://www.zoho.com/forms/).
-- Pick [Claritia](/) if you want each good lead to book a meeting before they leave the page.
+- Pick [Claritia](/) if you want each lead to start a follow-up email and land in your CRM the moment they submit.
 
 ## What is a lead generation form builder?
 
@@ -49,7 +49,7 @@ Field types matter less than what happens after the form. Check these five thing
 
 | Tool | Best for | Free plan | Paid from | What happens after submit |
 |---|---|---|---|---|
-| [Claritia](/) | Turning leads into booked meetings | Yes, 250 submissions a month | $12 a seat a month, billed yearly | The lead books a meeting inside the form |
+| [Claritia](/) | Forms that start follow-up on their own | Yes, 250 submissions a month | $12 a seat a month, billed yearly | A follow-up email workflow starts and the lead goes to your CRM |
 | [HubSpot forms](https://www.hubspot.com/products/marketing/forms) | Teams living in HubSpot | Yes, free forms | See their pricing page | The lead becomes a HubSpot contact |
 | [Typeform](https://www.typeform.com/) | Brand-led lead forms | Yes, with a low response cap | $28 a month, billed yearly | AI can sort leads and send follow-ups |
 | [Fillout](https://www.fillout.com/) | High volume on a small budget | Yes, 1,000 responses a month | $15 a month, billed yearly | Sends to HubSpot and other tools on every plan |
@@ -60,32 +60,28 @@ Field types matter less than what happens after the form. Check these five thing
 
 ## 1. Claritia
 
-[Claritia](/) is a forms, scheduling and follow-up app built for small B2B teams that want every lead from their website to reach the right rep and book a meeting before they leave the page.
+[Claritia](/) is one platform for email, social, forms and campaigns. Each form answer starts a follow-up email workflow and sends the lead to your CRM.
 
-It builds forms from a sentence or one of 840 templates, opens the right person's calendar the moment the form is sent, routes each lead by its answers, and drafts follow-up emails in your brand's voice for you to approve.
+Tia, its AI agent, builds a form from one sentence or by reading your website, and drafts the follow-up emails in your brand's voice. You approve before anything goes out. You can also start from one of 840 templates.
 
-A visitor books in the same flow and gets a confirmation email with a calendar invite, then workflows send reminders a day and an hour before, so the lead hears from you before the call.
+Each submission can start an email workflow. It can send an email right away, wait a day, then branch on the lead's answers or clicks, so the lead hears from you while they still care.
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and set up a lead form that books meetings on the free plan.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and set up a lead form with follow-up emails on the free plan.
 
 ### Key features
 
-- **Booking inside the form:** On the free plan, with Google Calendar and Outlook.
+- **Follow-up emails:** Each submission can start an email workflow, with 1,000 workflow emails a month on the free plan.
 - **Tracking:** Hidden fields catch UTM tags, and you can add Google Analytics, Google Tag Manager, Meta Pixel and Google Ads tags.
 - **Spam control:** Cloudflare spam protection, a honeypot, a rate limit and disposable email blocking keep fake leads out.
 - **CRM links:** On Starter, the form sends leads to HubSpot, Pipedrive, Attio and many more. See the [HubSpot integration](/integrations/hubspot).
-- **Follow-up:** On Starter, a follow-up goes out the next day until the lead books.
-- **Routing:** On Pro, route each lead to the right person based on their answers.
-
-![Claritia submissions list showing each lead, who they booked with and the next step](/assets/blog/ui/ui-forms-submissions.webp)
-
-*Claritia's submissions list shows each lead, who they booked with and their next step.*
+- **Alerts:** On Starter, a Slack, Teams or Discord message tells your team about each new lead.
+- **Lead owners:** On Pro, each lead can go to the right person based on their answers, with a log of why.
 
 ### Pros
 
-- **One step from form to meeting:** The lead fills in the form and books a time in the same flow.
+- **Follow-up from the form:** The lead fills in the form and the first follow-up email can go out right away.
 - **Spam control for free:** Every spam check is on the free plan.
 - **Seat pricing:** Every teammate in your workspace is a seat.
 
@@ -93,15 +89,16 @@ A visitor books in the same flow and gets a confirmation email with a calendar i
 
 - **Newer tool:** Its app marketplace and community are smaller than the big names.
 - **Built for small teams:** It's made for small teams, not large enterprises.
+- **No built-in meeting booking:** Use a scheduling tool next to it.
 
 ### Price and plans
 
 You can start on the free plan with no card. Paid plans are priced per seat, and every teammate in your workspace is a seat.
 
 - **Free:** $0 for 1 seat and 250 submissions a month.
-- **Starter:** $15 a seat a month ($12 billed yearly). Adds HubSpot and other CRMs, Stripe payments and the next-day follow-up.
-- **Pro:** $39 a seat a month ($31 billed yearly). Adds round robin and routing by answer.
-- **Business:** $79 a seat a month ($63 billed yearly). Adds Salesforce, partial answers and owner first.
+- **Starter:** $15 a seat a month ($12 billed yearly). Adds HubSpot and other CRMs, Stripe payments, e-signatures and redirect on completion.
+- **Pro:** $39 a seat a month ($31 billed yearly). Adds follow-up emails from your own domain and sends each lead to the right person by its answers.
+- **Business:** $79 a seat a month ($63 billed yearly). Adds Salesforce, partial answers and drop-off by question.
 
 ## 2. HubSpot forms
 
@@ -338,7 +335,7 @@ A Zoho CRM field and the integration come on every plan, and paid plans have hig
 
 ## Which lead generation form builder should you pick?
 
-- If you want good leads to book a meeting before they leave the page, pick [Claritia](/).
+- If you want each lead to start a follow-up email and reach your CRM right away, pick [Claritia](/).
 - If your team already runs on HubSpot and the free forms cover you, start with [HubSpot forms](https://www.hubspot.com/products/marketing/forms).
 - If you collect a lot of leads on a tight budget, pick [Fillout](https://www.fillout.com/).
 - If you run paid ads to one offer and want to test pages, pick [Unbounce](https://unbounce.com/).
@@ -360,7 +357,7 @@ Use a form builder with spam protection built in. Claritia includes Cloudflare s
 
 ### Can a lead form book a meeting?
 
-Yes. Claritia puts meeting booking inside the form on every plan. On Pro, it can route each lead to the right person based on their answers.
+Some can. Paperform has an appointment field and Fillout has scheduling forms. Claritia has no built-in booking. On Starter and up, its form can send people to your scheduling tool's booking page when they finish, and on Pro each lead can go to the right person based on their answers.
 
 ### Which lead form builders connect to HubSpot?
 
@@ -368,8 +365,8 @@ Claritia connects to HubSpot on Starter. Fillout, Jotform, Paperform and Typefor
 
 ## Get started
 
-Start with one short form on the free plan and see how many leads book a call.
+Start with one short form on the free plan and see how many leads reply to your first follow-up.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first lead form and book your first meeting today.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first lead form and start your first follow-up email today.
 
-You can also browse [form templates](/templates) or see how Claritia meetings work with your forms.
+You can also browse [form templates](/templates) or see how Claritia sends leads to [HubSpot](/integrations/hubspot).

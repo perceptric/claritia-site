@@ -10,7 +10,7 @@ WordPress gives you two ways to add forms. You can install a plugin that runs in
 
 A plugin keeps everything in WordPress admin. A hosted tool keeps forms working the same way across every site you run, and it adds less load to your server.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to add a form that books meetings to your WordPress site with one script tag.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to add a form that starts follow-up email to your WordPress site with one script tag.
 
 Below, we compare 8 WordPress form builders, plugins and hosted tools both, with real prices.
 
@@ -20,7 +20,7 @@ Below, we compare 8 WordPress form builders, plugins and hosted tools both, with
 - Many plugins discount the first year, so check what you pay at renewal.
 - Check three things first: how the tool runs on WordPress, whether logic is in the version you'd buy, and what happens after submit.
 - Top picks: [Claritia](/), [WPForms](https://wpforms.com/), [Gravity Forms](https://www.gravityforms.com/), [Formidable Forms](https://formidableforms.com/), [Fluent Forms](https://fluentforms.com/), [Ninja Forms](https://ninjaforms.com/), [Forminator](https://wpmudev.com/project/forminator-pro/) and [Jotform](https://www.jotform.com/).
-- Pick [Claritia](/) if you want WordPress visitors to book a meeting with the right person.
+- Pick [Claritia](/) if you want each WordPress lead to get a follow-up email and land in your CRM.
 
 ## What is a WordPress form builder?
 
@@ -49,7 +49,7 @@ Start with who will build the forms and where the answers go. Then run five chec
 
 | Tool | Best for | Free plan | Paid from | How it runs on WordPress |
 |---|---|---|---|---|
-| [Claritia](/) | Forms that book meetings | Yes, 250 submissions a month | $12 a seat a month, billed yearly | Hosted, embedded with one script tag |
+| [Claritia](/) | Forms that start follow-up | Yes, 250 submissions a month | $12 a seat a month, billed yearly | Hosted, embedded with one script tag |
 | [WPForms](https://wpforms.com/) | Beginners who want a guided builder | Yes, WPForms Lite | $49.50 a year (first year) | Native plugin |
 | [Gravity Forms](https://www.gravityforms.com/) | Developers and complex sites | No free version | $59 a year | Native plugin |
 | [Formidable Forms](https://formidableforms.com/) | Calculators and data apps | Yes, free version | $39.50 a year (first year) | Native plugin |
@@ -60,11 +60,11 @@ Start with who will build the forms and where the answers go. Then run five chec
 
 ## 1. Claritia
 
-[Claritia](/) is a forms, scheduling and follow-up app built for small B2B teams that want every lead from their website to reach the right rep and book a meeting before they leave the page.
+[Claritia](/) is one platform for email, social, forms and campaigns. Its forms collect leads from your website and start follow-up email workflows, and each lead can go to your CRM.
 
-It builds forms from a sentence or one of 840 templates, opens the right person's calendar the moment the form is sent, routes each lead by its answers, and drafts follow-up emails in your brand's voice for you to approve.
+It builds forms from a sentence or one of 840 templates. Tia, its AI agent, drafts the follow-up emails in your brand's voice for you to approve.
 
-It is a hosted tool, so there is no plugin to install or update. You paste one script tag into a Custom HTML block, the form shows on your WordPress page, and visitors book a meeting in the same flow.
+It is a hosted tool, so there is no plugin to install or update. You paste one script tag into a Custom HTML block, the form shows on your WordPress page, and each answer can start a follow-up email.
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
@@ -73,7 +73,7 @@ It is a hosted tool, so there is no plugin to install or update. You paste one s
 ### Key features
 
 - **WordPress embed:** One script tag in a Custom HTML block, or a popup. See the [WordPress embed](/integrations/wordpress).
-- **Booking inside the form:** On the free plan, with Google Calendar and Outlook.
+- **Follow-up email:** Each answer can start an email workflow, with 1,000 workflow emails a month on the free plan.
 - **Logic and math:** Conditional logic, step skips, calculations and hidden fields for UTM tags on the free plan.
 - **Tracking tags:** Google Analytics, Google Tag Manager, Meta Pixel and Google Ads tags work on the form.
 - **HubSpot:** Each form fill can go to HubSpot on Starter.
@@ -92,6 +92,7 @@ It is a hosted tool, so there is no plugin to install or update. You paste one s
 
 - **Entries live outside WordPress:** Answers live in Claritia's app instead of your WordPress database. If you want entries inside WordPress admin, a native plugin fits better.
 - **Newer tool:** Its app marketplace and community are smaller than the big plugins.
+- **No meeting booking:** There is no built-in booking. Use a scheduling tool next to it.
 
 ### Price and plans
 
@@ -99,7 +100,7 @@ You can start on the free plan with no card. Paid plans are priced per seat, and
 
 - **Free:** $0 for 1 seat and 250 submissions a month.
 - **Starter:** $15 a seat a month ($12 billed yearly), with 2,000 submissions a month. Adds HubSpot, e-signatures and Stripe payments.
-- **Pro:** $39 a seat a month ($31 billed yearly), with 5,000 submissions a month. Adds routing by answer and removes Claritia branding.
+- **Pro:** $39 a seat a month ($31 billed yearly), with 5,000 submissions a month. Sends each lead to the right person by its answers and removes Claritia branding.
 - **Business:** $79 a seat a month ($63 billed yearly), with unlimited submissions. Adds Salesforce, partial answers and your own domain for forms.
 
 ## 2. WPForms
@@ -343,7 +344,7 @@ Entries live in Jotform, so the same forms work on any site. Teams that run seve
 
 ## Which WordPress form builder should you pick?
 
-- If you want WordPress visitors to book meetings with the right person, pick [Claritia](/).
+- If you want each WordPress lead to get a follow-up email and land in your CRM, pick [Claritia](/).
 - If you want a guided builder and your entries in WordPress admin, pick [WPForms](https://wpforms.com/).
 - If you build complex forms for clients, pick [Gravity Forms](https://www.gravityforms.com/).
 - If your forms do math, pick [Formidable Forms](https://formidableforms.com/).
@@ -373,8 +374,8 @@ Yes. Claritia connects to HubSpot on Starter. Among plugins, Gravity Forms has a
 
 ## Get started
 
-Add a form that books meetings to your WordPress site with one script tag.
+Add a form that starts follow-up email to your WordPress site with one script tag.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first form, embed it on WordPress and book your first meeting today.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first form and embed it on WordPress, with 250 submissions a month free.
 
 You can also read about the [WordPress embed](/integrations/wordpress) or browse [form templates](/templates).

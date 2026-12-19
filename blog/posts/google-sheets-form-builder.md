@@ -10,7 +10,7 @@ Many small teams run on a Google Sheet. Orders, sign-ups, leads and client lists
 
 A form builder for Google Sheets does that for you. Each time someone sends the form, their answers land as a new row in the sheet you pick. The right tool also keeps up when you add a question, never adds the same row twice and doesn't lose an answer when Google is slow.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form that adds each answer to Google Sheets and books the meeting before the visitor leaves.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form that adds each answer to Google Sheets and starts a follow-up email.
 
 Below are 8 form builders that send answers to Google Sheets, and how to set one up in a few minutes.
 
@@ -20,7 +20,7 @@ Below are 8 form builders that send answers to Google Sheets, and how to set one
 - [Google Forms](https://www.google.com/forms/about/), [Fillout](https://www.fillout.com/), [Tally](https://tally.so/), [Jotform](https://www.jotform.com/) and [Zoho Forms](https://www.zoho.com/forms/) include Google Sheets on their free plans.
 - Check three things: what happens when you add a question, whether old answers can be sent too, and whether the tool retries when a send fails.
 - Top picks: [Claritia](/), [Google Forms](https://www.google.com/forms/about/), [Fillout](https://www.fillout.com/), [Tally](https://tally.so/), [Jotform](https://www.jotform.com/), [Paperform](https://paperform.co/), [Typeform](https://www.typeform.com/) and [Zoho Forms](https://www.zoho.com/forms/).
-- Pick [Claritia](/) if the form should also book a meeting and send the lead to your CRM.
+- Pick [Claritia](/) if the form should also start a follow-up email and send the lead to your CRM.
 
 ## What is a form builder for Google Sheets?
 
@@ -53,7 +53,7 @@ Prices checked November 2026.
 
 | Tool | Best for | Free plan | Google Sheets on | Paid from |
 |---|---|---|---|---|
-| [Claritia](/) | Lead forms that book meetings | Yes, 250 submissions a month | Starter | $12 a seat a month, billed yearly |
+| [Claritia](/) | Lead forms with follow-up emails | Yes, 250 submissions a month | Starter | $12 a seat a month, billed yearly |
 | [Google Forms](https://www.google.com/forms/about/) | Quick internal forms | Free with a Google account | Every account | Comes with Google Workspace |
 | [Fillout](https://www.fillout.com/) | A big free plan | Yes, 1,000 responses a month | Free plan | $15 a month, billed yearly |
 | [Tally](https://tally.so/) | Free forms with no submission cap | Yes, unlimited within fair use | Free plan | $24 a month, billed monthly |
@@ -64,11 +64,11 @@ Prices checked November 2026.
 
 ## 1. Claritia
 
-[Claritia](/) is a forms, scheduling and follow-up app for small B2B teams. It gets each website lead to the right rep and booked into a meeting before they leave the page.
+[Claritia](/) is one platform for email, social, forms and campaigns. Each form answer starts a follow-up email workflow and sends the lead to your CRM or your sheet.
 
-It builds forms from a sentence or one of 840 templates, opens the right person's calendar the moment the form is sent, routes each lead by its answers, and drafts follow-up emails in your brand's voice for you to approve.
+Tia, its AI agent, builds forms from a sentence and drafts the follow-up emails in your brand's voice. You approve before anything goes out. You can also start from one of 840 templates.
 
-Its [Google Sheets integration](/integrations/google-sheets) adds a row for each fill on Starter. Forms that end in a meeting still add the fill, with the booking after it.
+Its [Google Sheets integration](/integrations/google-sheets) adds a row for each fill on Starter. The same fill can also start a follow-up email and go to your CRM.
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
@@ -81,11 +81,7 @@ Its [Google Sheets integration](/integrations/google-sheets) adds a row for each
 - **Never twice:** A send that runs again finds its row first, so nothing is added twice.
 - **Never lost:** Every fill is saved in Claritia first, and the send tries again if Google Sheets is busy.
 - **Clear rows:** Each row starts with when it was sent, the fill's ID and the form.
-- **Booking inside the form:** The right person's calendar opens as soon as the form is sent.
-
-![Claritia submissions list showing each lead, who they booked with and the next step](/assets/blog/ui/ui-forms-submissions.webp)
-
-*Every fill is saved in Claritia first, with who the lead booked and what happens next.*
+- **Follow-ups:** Each fill can start an email workflow, with waits and branches on the answers.
 
 ### Pros
 
@@ -97,6 +93,7 @@ Its [Google Sheets integration](/integrations/google-sheets) adds a row for each
 
 - **Sheets needs Starter:** On the free plan, answers go out as a CSV.
 - **Newer tool:** Its marketplace is smaller, and Zapier and Make apps aren't listed yet.
+- **No built-in meeting booking:** Use a scheduling tool next to it.
 
 ### Price and plans
 
@@ -104,7 +101,7 @@ You can start on the free plan with no card. Paid plans are priced per seat, and
 
 - **Free:** $0 for 1 seat and 250 submissions a month, with CSV export.
 - **Starter:** $15 a seat a month ($12 billed yearly). Adds Google Sheets, Airtable, Notion and CRMs.
-- **Pro:** $39 a seat a month ($31 billed yearly). Adds routing by answer and round robin.
+- **Pro:** $39 a seat a month ($31 billed yearly). Adds follow-up emails from your own domain and sends each lead to the right person by its answers.
 - **Business:** $79 a seat a month ($63 billed yearly). Adds unlimited submissions and Salesforce.
 
 ## 2. Google Forms
@@ -365,7 +362,7 @@ It pushes entries to a new or existing Google Sheet and can save file uploads an
 
 ## Which form builder for Google Sheets should you pick?
 
-- If your form should book a meeting and fill a sheet, pick [Claritia](/).
+- If your form should follow up with each lead and fill a sheet, pick [Claritia](/).
 - If you need a quick internal form at no cost, pick [Google Forms](https://www.google.com/forms/about/).
 - If you want a free plan with room to grow, pick [Fillout](https://www.fillout.com/) or [Tally](https://tally.so/).
 - If your form should update rows that already exist, pick [Jotform](https://www.jotform.com/) or [Paperform](https://paperform.co/).
@@ -390,7 +387,7 @@ A few tips for any tool:
 
 ### What is the best form builder for Google Sheets?
 
-For free internal forms, Google Forms is built in. For lead forms that also book meetings, Claritia sends each fill to Google Sheets from Starter. Fillout and Tally include the sync on their free plans.
+For free internal forms, Google Forms is built in. For lead forms that also start follow-up emails, Claritia sends each fill to Google Sheets from Starter. Fillout and Tally include the sync on their free plans.
 
 ### Can I connect a form to a Google Sheet I already have?
 
@@ -410,7 +407,7 @@ Yes. Google Forms is free, and Fillout, Tally, Jotform, Zoho Forms and Typeform 
 
 ## Get started
 
-Pick a form builder that sends each answer to your sheet and doesn't lose any. If the form is for leads, let it book the meeting too.
+Pick a form builder that sends each answer to your sheet and doesn't lose any. If the form is for leads, let it start the follow-up email too.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first form and connect Google Sheets on Starter.
 

@@ -12,7 +12,7 @@ Jotform has a free plan too, plus a huge template library and fields for payment
 
 They don't fit the same people, though. Pick the wrong one and you hit a wall later: a 5 form cap, a missing payment field, or a form that doesn't look like your business. The question is which wall you'd hit first.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to import a Google Form in one step and end it with a booked meeting.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to import a Google Form in one step and start a follow-up email with each answer.
 
 Below, we compare the two on price, limits, logic, payments, design and teamwork, then give a pick for each kind of team.
 
@@ -22,7 +22,7 @@ Below, we compare the two on price, limits, logic, payments, design and teamwork
 - Pick [Jotform](https://www.jotform.com/) if your forms face customers and need payments, e-signatures, special fields or a template for almost any use.
 - Jotform's free plan stops at 5 forms and 100 submissions a month. Its paid plans start at $34 a month billed yearly, for one user.
 - Google Forms branches by section only, and it has no payment field. Jotform includes conditional logic on its free plan.
-- Pick [Claritia](/) if your forms collect leads and each one should end in a booked meeting.
+- Pick [Claritia](/) if your forms collect leads and each one should get a follow-up email and reach your CRM.
 
 ## Google Forms vs Jotform at a glance
 
@@ -145,11 +145,11 @@ If neither fits because your form should start a sales conversation, read on.
 
 ## A third option: Claritia
 
-[Claritia](/) is a forms, scheduling and follow-up app built for small B2B teams that want every lead from their website to reach the right rep and book a meeting before they leave the page.
+[Claritia](/) is one platform for email, social, forms and campaigns. Its forms collect leads and start follow-up email workflows, and each lead can go to your CRM.
 
-It builds forms from a sentence or one of 840 templates, opens the right person's calendar the moment the form is sent, routes each lead by its answers, and drafts follow-up emails in your brand's voice for you to approve.
+It builds forms from a sentence or one of 840 templates. Tia, its AI agent, drafts the follow-up emails in your brand's voice for you to approve.
 
-Both tools stop when a lead hits submit. A Claritia form can go one step further and end with a booking step on the same page. See [Claritia Forms](/products/forms) for the full list.
+Both tools stop when a lead hits submit. A Claritia form can go one step further and start a follow-up email the moment it's sent. See [Claritia Forms](/products/forms) for the full list.
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
@@ -159,13 +159,9 @@ What it adds for each group:
 - **For Jotform users:** Unlimited forms on every plan.
 - **For both:** Conditional logic, calculations and hidden fields for UTM tags on the free plan. Stripe payments and e-signatures start on Starter.
 
-![A Claritia thank-you screen that opens the right rep's calendar after the form is sent](/assets/blog/ui/ui-meetings-thank-you-screen.webp)
-
-*After a lead sends a Claritia form, the thank-you screen opens the right rep's calendar.*
-
 Claritia's free plan gives 1 seat and 250 submissions a month. Starter is $15 a seat a month ($12 billed yearly) and raises that to 2,000. See [pricing](/pricing) for every plan.
 
-Claritia has gaps of its own. Its app marketplace and community are smaller, it has no Zapier or Make apps listed yet, and it has no quiz grading like Google Forms.
+Claritia has gaps of its own. Its app marketplace and community are smaller, it has no Zapier or Make apps listed yet, and it has no quiz grading like Google Forms. It also has no built-in meeting booking, so use a scheduling tool next to it.
 
 ## Questions
 
@@ -191,8 +187,8 @@ Yes. Claritia imports a Google Form on its free plan from the form's edit link. 
 
 ## Get started
 
-Start with the tool that matches where your form lives today. If your form should turn a visitor into a booked meeting, try Claritia.
+Start with the tool that matches where your form lives today. If each answer should start a follow-up email and reach your CRM, try Claritia.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to import your first Google Form and add a booking step at the end.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to import your first Google Form, with 250 submissions a month free.
 
 You can also compare more options in our [Google Forms alternatives](/blog/best-google-forms-alternatives) and [Jotform alternatives](/blog/best-jotform-alternatives) guides.

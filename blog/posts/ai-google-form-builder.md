@@ -20,7 +20,7 @@ Below, we go through each one, from the prompt to a tested form that puts its an
 - Gemini drafts new forms and quizzes, but Google says it can't edit an existing form or build forms with several sections.
 - Add-ons such as [Form Builder GPT](https://workspace.google.com/marketplace/app/form_builder_gpt_myquizgpt/290631259928) add AI question writing to Google Forms itself.
 - AI form builders like [Claritia](/), [Fillout](https://www.fillout.com/), [Tally](https://tally.so/) and [Jotform](https://www.jotform.com/) build the form from a prompt and send answers to Google Sheets.
-- Pick [Claritia](/) if the form should also book a meeting. It can import a Google Form you already have, for free.
+- Pick [Claritia](/) if each answer should also start a follow-up email. It can import a Google Form you already have, for free.
 
 ## What you need
 
@@ -97,12 +97,8 @@ In [Claritia](/), it works like this:
 1. Sign up for free and go to **Forms**.
 2. Describe the form to Tia, Claritia's AI form builder, in one sentence.
 3. Ask Tia to add or fix questions, or edit them yourself.
-4. Add logic, a thank-you screen or a meeting to book at the end.
+4. Add logic and a thank-you screen at the end.
 5. On Starter, open the form's **Sync** tab, add Google Sheets and pick a sheet.
-
-![Tia building a demo request form from one sentence](/assets/blog/ui/ui-forms-tia.webp)
-
-*Tia, Claritia's AI form builder, turns one sentence into a demo request form.*
 
 Already built a Google Form with Gemini? You can [import it into Claritia](/integrations/google-forms) by pasting its edit link. The questions come over, and your Google Form isn't changed.
 
@@ -154,9 +150,9 @@ Forms can be shared by email, link, or embed. Responses show up as live charts, 
 
 ### Claritia
 
-[Claritia](/) is a forms, scheduling and follow-up app built for small B2B teams that want every lead from their website to reach the right rep and book a meeting before they leave the page.
+[Claritia](/) is one platform for email, social, forms and campaigns. Tia, its AI agent, builds forms from a sentence, and each answer can start a follow-up email workflow.
 
-It builds forms from a sentence or one of 840 templates, opens the right person's calendar the moment the form is sent, routes each lead by its answers, and drafts follow-up emails in your brand's voice for you to approve.
+You can also start from one of 840 templates. Tia drafts the follow-up emails in your brand's voice, and you approve them before anything goes out.
 
 Tia comes with 100 AI credits on the free plan, and a whole new form uses 10. Google Forms import is free, and the Google Sheets integration starts on Starter at $12 a seat a month, billed yearly.
 
@@ -196,7 +192,7 @@ No. Google says "Help me create a form" can't edit an existing form, and using i
 
 ### What is the best AI form builder for Google Forms?
 
-If you're on an eligible plan, Gemini is built in. On a free account, try an add-on. For customer-facing forms that also book meetings, build in Claritia and send answers to Google Sheets.
+If you're on an eligible plan, Gemini is built in. On a free account, try an add-on. For customer-facing forms that also start follow-up email, build in Claritia and send answers to Google Sheets.
 
 ### Can an AI form builder send answers to Google Sheets?
 
@@ -210,6 +206,6 @@ Yes. Claritia imports a Google Form from its edit link on every plan, the free o
 
 Let AI write the first draft from a clear prompt. Add the logic and the sheet yourself. If the form is for leads, give it a next step too, like a meeting to book.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form with Tia, send answers to Google Sheets and book your first meeting today.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form with Tia and send answers to Google Sheets, with 250 submissions a month free.
 
 You can also see the [Google Forms import](/integrations/google-forms) or browse 840 free [form templates](/templates).

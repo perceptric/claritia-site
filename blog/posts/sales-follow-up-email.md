@@ -10,7 +10,7 @@ A lead asks for a demo, then never picks a time. Another has a good first call, 
 
 Plenty of inbound deals stall in these gaps. The fix is a short follow-up, sent at the right moment, that makes the next step easy. Writing each one from scratch is why teams skip them.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to follow up with every form lead the next day until they book a meeting, on Starter.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form that starts a follow-up email the next day and sends each lead to your CRM, with 250 submissions a month free.
 
 Below are 9 sales follow-up email templates for inbound leads, each with when to send it. At the end, we show how to send them on a schedule without writing each by hand.
 
@@ -226,31 +226,27 @@ A few rules that apply to all of them:
 
 ## How Claritia sends follow-ups on its own
 
-[Claritia](/) is a forms, scheduling and follow-up app built for small B2B teams that want every lead from their website to reach the right rep and book a meeting before they leave the page.
+[Claritia](/) is one platform for email, social, forms and campaigns. Each form answer starts a follow-up email workflow and sends the lead to your CRM.
 
-It builds forms from a sentence or one of 840 templates, opens the right person's calendar the moment the form is sent, routes each lead by its answers, and drafts follow-up emails in your brand's voice for you to approve.
+Tia, its AI agent, builds forms from a sentence or one of 840 templates and drafts follow-up emails in your brand's voice. You approve each one before it goes out.
 
 Several of the templates above can run as workflows, so they go out at the right time without anyone remembering to send them:
 
-- **Demo request with no booking (template 1):** On Starter, a lead who fills your form but doesn't book gets a follow-up the next day, until they book.
-- **No-show (template 3):** On Pro, a no-show follow-up goes out with the reschedule link.
-- **After a held meeting:** On Pro, a thank-you email goes out once the meeting is done.
-- **Moved or canceled (template 8):** On every plan, emails go out when a meeting moves or is canceled.
-- **Reminders:** On every plan, a confirmation with the calendar invite, then reminders a day and an hour before.
+- **Demo request with no booking (template 1):** Each form submission can start a workflow. Add a one-day wait, then send template 1 with their own answer in it.
+- **A quiet lead (templates 5 and 9):** Branch on whether they clicked the link in your last email. If they didn't, wait a week and send the next one.
+- **The right person:** On Pro and above, each lead can go to the right person by its answers, with a log of why.
+- **Your team in the loop:** A workflow step can post the new lead to Slack, Microsoft Teams or Discord, or send it to a webhook.
+- **Your CRM:** On Starter and above, each lead goes to HubSpot (two-way), Pipedrive, Close, Attio and other CRMs. Salesforce is on Business.
 
-![What Claritia sends after a booking: a confirmation with the invite, then reminders a day and an hour before](/assets/blog/ui/ui-meetings-after-booking.webp)
+Workflow emails run up to 1,000 a month on Free and 10,000 on Starter. On Pro, follow-up emails go out from your own domain.
 
-*After each booking, Claritia sends the confirmation with the invite, then reminders a day and an hour before.*
+Tia drafts follow-up emails in your brand's voice, and nothing sends until you approve it. Starter is $15 a seat a month ($12 billed yearly) and Pro is $39 ($31 billed yearly).
 
-On Starter, you set your own wording and times, and emails can go out from your own [Gmail](/integrations/gmail) or [Outlook](/integrations/outlook). On Pro, follow-up emails go out from your own domain.
-
-The AI drafts follow-up emails in your brand's voice, and nothing sends until you approve it. Starter is $15 a seat a month ($12 billed yearly) and Pro is $39 ($31 billed yearly).
-
-Claritia has real limits too. It's a newer tool with a smaller marketplace, its Zapier and Make apps aren't listed yet, and built-in SMS reminders on Pro and Business are still coming soon. For now, texts go through your own Twilio number on Starter and up.
+Claritia has real limits too. It's a newer tool with a smaller marketplace, and its Zapier and Make apps aren't listed yet. It has no built-in meeting booking, so you use a scheduling tool next to it, and follow-ups after a no-show or a canceled call (templates 3 and 8) come from that tool.
 
 ## Other tools for sales follow-up emails
 
-Claritia follows up from the form and the meeting. If your follow-up lives in a CRM pipeline, these tools fit better.
+Claritia follows up from the form. If your follow-up lives in a CRM pipeline, these tools fit better.
 
 ### HubSpot Sales Hub
 
@@ -290,12 +286,12 @@ One that names what they did or what you're sending, such as "Your demo request 
 
 ### Can you automate sales follow-up emails?
 
-Yes. Claritia sends a follow-up the next day until a form lead books on Starter, and a no-show follow-up with the reschedule link on Pro. CRMs like HubSpot and Close run sequences and workflows too.
+Yes. In Claritia, each form submission can start an email workflow with waits and branches on answers or clicks, on every plan. CRMs like HubSpot and Close run sequences and workflows too.
 
 ## Get started
 
 Pick the three moments where your leads go quiet most often, and set up a follow-up for each. Once they run on their own, every lead gets a second chance to book.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to send reminders before every meeting today, then follow up with form leads until they book on Starter.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form today and let each new lead start its own follow-up emails, with 250 submissions a month free.
 
-You can also see how Claritia meetings work, or start from a free [demo request template](/templates/category/demo-request).
+You can also see how Claritia workflows work, or start from a free [demo request template](/templates/category/demo-request).

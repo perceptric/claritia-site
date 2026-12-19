@@ -12,7 +12,7 @@ Every plan below Enterprise is for a single user, and each plan caps how many fo
 
 A good Jotform alternative lets your whole team build forms and keep as many as they need, at a fair price.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build unlimited forms with your whole team.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build unlimited forms that start a follow-up email and send each lead to your CRM, with 250 submissions a month free.
 
 Below, we compare 8 Jotform alternatives by users, form limits and price.
 
@@ -22,7 +22,7 @@ Below, we compare 8 Jotform alternatives by users, form limits and price.
 - Claritia, Fillout, Tally, Paperform and Cognito Forms all include unlimited forms on their free plans.
 - Check three things first: how many users each plan includes, whether forms are capped, and what happens after submit.
 - Top picks: [Claritia](/), [Fillout](https://www.fillout.com/), [Typeform](https://www.typeform.com/), [Paperform](https://paperform.co/), [Tally](https://tally.so/), [Cognito Forms](https://www.cognitoforms.com/), [Zoho Forms](https://www.zoho.com/forms/) and [Formstack](https://www.formstack.com/).
-- Pick [Claritia](/) if your team shares form work and wants each form to end in a booked meeting.
+- Pick [Claritia](/) if you want unlimited forms and each form to start a follow-up email.
 
 ## What is a Jotform alternative?
 
@@ -53,7 +53,7 @@ Price is only part of it. Five checks tell you more:
 
 | Tool | Best for | Free plan | Paid from | Users included |
 |---|---|---|---|---|
-| [Claritia](/) | Teams whose forms book meetings | Unlimited forms, 250 submissions a month | $12 a seat a month, billed yearly | Form builders free; seats for people who take meetings |
+| [Claritia](/) | Teams whose forms start follow-up | Unlimited forms, 250 submissions a month | $12 a seat a month, billed yearly | 1 on free; every teammate is a seat |
 | [Fillout](https://www.fillout.com/) | Large teams on a budget | 1,000 responses a month | $15 a month, billed yearly | Unlimited on every plan |
 | [Typeform](https://www.typeform.com/) | Polished one-question forms | Yes, with a low response cap | $28 a month, billed yearly | 1 on Basic, up to 5 on Business |
 | [Paperform](https://paperform.co/) | Page-style forms | 30 submissions a month | $49 a month, billed yearly | Unlimited on every plan |
@@ -64,15 +64,15 @@ Price is only part of it. Five checks tell you more:
 
 ## 1. Claritia
 
-[Claritia](/) is a forms, scheduling and follow-up app built for small B2B teams that want every lead from their website to reach the right rep and book a meeting before they leave the page.
+[Claritia](/) is one platform for email, social, forms and campaigns. Each form answer starts a follow-up email workflow and sends the lead to your CRM.
 
-It builds forms from a sentence or one of 840 templates, opens the right person's calendar the moment the form is sent, routes each lead by its answers, and drafts follow-up emails in your brand's voice for you to approve.
+Tia, its AI agent, builds a form from a sentence, or you can start from one of 840 templates. Tia also drafts the follow-up emails in your brand's voice, and you approve them before anything goes out.
 
 A seat is one teammate in your workspace. Every teammate who signs in is a seat.
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and invite your whole team to build forms at no extra cost.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and keep as many forms as you need, even on the free plan.
 
 ### Key features
 
@@ -80,24 +80,25 @@ A seat is one teammate in your workspace. Every teammate who signs in is a seat.
 - **Seat pricing:** Every teammate in your workspace is a seat.
 - **Core fields for free:** File uploads and conditional logic on the free plan, with Stripe payments and e-signatures from Starter.
 - **Templates and styles:** 840 templates and 18 form styles to replace your Jotform layouts.
-- **Booking inside the form:** The right person's calendar opens as soon as the form is sent.
-- **Routing:** Round robin and routing by answer on Pro.
+- **Follow-up after submit:** Each form fill can start an email workflow, with waits and branches on answers.
+- **Right person for each lead:** On Pro, a lead can go to the right person by its answers, with a log of why.
 
-![A Claritia form that asks for team size and ends on a time picker](/assets/blog/ui/ui-forms-preview.webp)
+![A Claritia catering quote form that adds up the cost for 40 guests and takes a 20% deposit with Stripe](/assets/blog/ui/ui-forms-catering-quote.webp)
 
-*A Claritia form can end on a time picker, so the lead books in the same flow.*
+*A Claritia quote form works out the total from the answers and takes a deposit with Stripe.*
 
 ### Pros
 
-- **Room for the team:** Adding builders doesn't add cost.
+- **Clear seat pricing:** Every teammate is a seat, so the cost for your team is easy to work out.
 - **No form cap:** Keep as many forms as you need, even on free.
-- **One step from form to meeting:** The lead fills in the form and books a time in the same flow.
+- **One step from form to follow-up:** The lead fills in the form and gets your first email.
 
 ### Cons
 
 - **Newer tool:** Its app marketplace and community are smaller than Jotform's.
 - **No mobile app:** There's no native mobile app.
 - **No Zapier or Make apps yet:** They're on the way.
+- **No built-in meeting booking:** Use a scheduling tool next to it.
 
 ### Price and plans
 
@@ -105,8 +106,8 @@ You can start on the free plan with no card. Paid plans are priced per seat, and
 
 - **Free:** $0 for 1 seat and 250 submissions a month.
 - **Starter:** $15 a seat a month ($12 billed yearly), with 2,000 submissions a month. Adds Stripe payments and e-signatures.
-- **Pro:** $39 a seat a month ($31 billed yearly), with 5,000 submissions a month. Adds round robin and routing by answer.
-- **Business:** $79 a seat a month ($63 billed yearly), with unlimited submissions. Adds partial answers and owner first.
+- **Pro:** $39 a seat a month ($31 billed yearly), with 5,000 submissions a month. Adds follow-up emails from your own domain and no Claritia branding.
+- **Business:** $79 a seat a month ($63 billed yearly), with unlimited submissions. Adds Salesforce, partial answers, drop-off by question and your own domain for forms.
 
 ## 2. Fillout
 
@@ -341,7 +342,7 @@ There's no free plan, only the 14-day trial.
 
 ## Which Jotform alternative should you pick?
 
-- If your team shares form work and books calls, pick [Claritia](/). Builders are free, and forms book meetings.
+- If you want unlimited forms that start a follow-up email, pick [Claritia](/).
 - If you want unlimited seats on a budget, pick [Fillout](https://www.fillout.com/).
 - If you want a sleek one-question style, pick [Typeform](https://www.typeform.com/).
 - If you build order forms or quotes, pick [Cognito Forms](https://www.cognitoforms.com/).
@@ -351,7 +352,7 @@ There's no free plan, only the 14-day trial.
 
 ### What is the best Jotform alternative for a team?
 
-Claritia, for small teams that want forms to lead to meetings, since form builders are free. If you only need forms, Fillout has unlimited seats on every plan.
+Claritia, for small teams that want forms to lead to follow-up email and a CRM record. If you only need forms and many builders, Fillout has unlimited seats on every plan.
 
 ### Which Jotform alternative has unlimited forms?
 
@@ -363,7 +364,7 @@ Jotform has a free Starter plan with 5 forms and 100 submissions a month. It's a
 
 ### Can you take payments without Jotform?
 
-Yes. Claritia takes Stripe payments from Starter, with PayPal and Square for paid meetings. Tally and Fillout take payments on their free plans, and so does Cognito Forms.
+Yes. Claritia takes Stripe, PayPal and Square payments from Starter. Tally and Fillout take payments on their free plans, and so does Cognito Forms.
 
 ### How do you move from Jotform to Claritia?
 
@@ -371,8 +372,8 @@ Pick a matching template or describe the form to Tia in one sentence, then adjus
 
 ## Get started
 
-Invite your whole team to build forms for free, and add seats only for teammates who take meetings. Pick from the [templates](/templates) to start fast.
+Start on the free plan, and add a seat for each teammate when your team joins. Pick from the [templates](/templates) to start fast.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first form with your team and book your first meeting today.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first form and send your first follow-up email today.
 
-Then see how routing sends each lead to the right person.
+Then see how each lead can go to the right person on Pro.

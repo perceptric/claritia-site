@@ -10,7 +10,7 @@ Your website gets visitors who could buy, and most of them leave without a word.
 
 Lead capture software gives those visitors an easy way to raise a hand: a short form, a popup or a chat window. The good tools also get the lead to a person fast, ideally with a meeting booked.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to capture leads with a form or popup that books the meeting before the visitor leaves.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to capture leads with a form or popup that starts a follow-up email and sends each lead to your CRM, with 250 submissions a month free.
 
 Below, we compare 7 lead capture tools for small B2B teams: how each one captures leads, what it costs and where it falls short.
 
@@ -20,7 +20,7 @@ Below, we compare 7 lead capture tools for small B2B teams: how each one capture
 - What happens after the lead is captured matters more than the widget. Check where the lead goes and how fast someone can act.
 - Watch the limits on free and entry plans: responses, conversations, impressions or visitors.
 - Top picks: [Claritia](/), [HubSpot](https://www.hubspot.com/), [OptinMonster](https://optinmonster.com/), [Tidio](https://www.tidio.com/), [Typeform](https://www.typeform.com/), [Fillout](https://www.fillout.com/) and [Unbounce](https://unbounce.com/).
-- Pick [Claritia](/) if you want each captured lead to book a meeting with the right person on the spot.
+- Pick [Claritia](/) if you want each captured lead to get a follow-up email and reach your CRM on the spot.
 
 ## What is lead capture software?
 
@@ -44,7 +44,7 @@ Prices checked November 2026.
 
 | Tool | Best for | Free plan | Paid from | How it captures leads |
 |---|---|---|---|---|
-| [Claritia](/) | Leads who book a meeting in the same step | Yes, 250 submissions a month | $12 a seat a month, billed yearly | Forms in the page, popups, slide-ins and side tabs |
+| [Claritia](/) | Forms that start follow-up and send leads to your CRM | Yes, 250 submissions a month | $12 a seat a month, billed yearly | Forms in the page, popups, slide-ins and side tabs |
 | [HubSpot](https://www.hubspot.com/) | Teams that want forms and chat inside a CRM | Yes, for up to 2 users | $20 a seat a month (Starter) | Forms, live chat and chatbots |
 | [OptinMonster](https://optinmonster.com/) | Popups on content-heavy sites | Free trial with 500 impressions | $210 a year, billed yearly | Popups, floating bars and inline forms |
 | [Tidio](https://www.tidio.com/) | Capturing leads in live chat | Yes, 50 conversations a month | $24.17 a month, billed yearly | Live chat, chat Flows and an AI agent |
@@ -54,24 +54,24 @@ Prices checked November 2026.
 
 ## 1. Claritia
 
-[Claritia](/) is a forms, scheduling and follow-up app built for small B2B teams that want every lead from their website to reach the right rep and book a meeting before they leave the page.
+[Claritia](/) is one platform for email, social, forms and campaigns. Each form answer starts a follow-up email workflow and sends the lead to your CRM.
 
-It builds forms from a sentence or one of 840 templates, opens the right person's calendar the moment the form is sent, routes each lead by its answers, and drafts follow-up emails in your brand's voice for you to approve.
+Tia, its AI agent, builds a form from one sentence or by reading your website, and drafts the follow-up emails in your brand's voice for you to approve. You can also start from one of 840 templates.
 
 The same form can sit in the page or show as a popup, a slide-in, a corner button or a side tab.
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and put a lead form with booking on your site on the free plan.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and put a lead form with follow-up emails on your site on the free plan.
 
 ### Key features
 
-- **Booking inside the form:** On every plan, with Google Calendar and Outlook.
+- **Follow-up emails:** Each submission can start an email workflow on every plan, with waits and branches on answers or clicks.
 - **Popup embed:** Show any form as a popup on every plan, or add it with one script tag. See [Claritia forms](/products/forms).
 - **Tracking:** Hidden fields keep UTM tags, the page and the referrer, and you can add Google Analytics, Google Tag Manager, Meta Pixel and Google Ads tags.
 - **Spam control:** Cloudflare spam protection, a honeypot, a rate limit and disposable email blocking.
 - **CRM links:** On Starter, leads go to HubSpot, Pipedrive, Attio and other CRMs. See the [HubSpot integration](/integrations/hubspot).
-- **Routing:** On Pro, route each lead to a meeting and a person based on their answers.
+- **Lead owners:** On Pro, each lead can go to the right person based on their answers, with a log of why.
 
 ![Claritia share panel with a form link, embed code and display options](/assets/blog/ui/ui-forms-share.webp)
 
@@ -79,7 +79,7 @@ The same form can sit in the page or show as a popup, a slide-in, a corner butto
 
 ### Pros
 
-- **Capture and booking in one step:** No separate scheduling link to send.
+- **Capture and follow-up in one step:** The first email can go out the moment the form is sent.
 - **A lot on the free plan:** Conditional logic, hidden fields, popups and spam checks.
 - **Seat pricing:** Every teammate in your workspace is a seat.
 
@@ -88,15 +88,16 @@ The same form can sit in the page or show as a popup, a slide-in, a corner butto
 - **Newer tool:** Its app marketplace and community are smaller than the big names.
 - **No Zapier or Make apps yet:** They're on the way.
 - **No live chat:** Claritia captures leads with forms, so add a chat tool if you want one.
+- **No built-in meeting booking:** Use a scheduling tool next to it.
 
 ### Price and plans
 
 You can start on the free plan with no card. Paid plans are priced per seat, and every teammate in your workspace is a seat.
 
 - **Free:** $0 for 1 seat and 250 submissions a month.
-- **Starter:** $15 a seat a month ($12 billed yearly). Adds HubSpot and other CRMs, Slack alerts and a follow-up the next day until the lead books.
-- **Pro:** $39 a seat a month ($31 billed yearly). Adds round robin, routing by answer and no Claritia branding.
-- **Business:** $79 a seat a month ($63 billed yearly). Adds Salesforce, partial answers and owner first.
+- **Starter:** $15 a seat a month ($12 billed yearly). Adds HubSpot and other CRMs, Slack alerts, Stripe payments and redirect on completion.
+- **Pro:** $39 a seat a month ($31 billed yearly). Adds follow-up emails from your own domain, lead owners by answer and no Claritia branding.
+- **Business:** $79 a seat a month ($63 billed yearly). Adds Salesforce, partial answers and drop-off by question.
 
 ## 2. HubSpot
 
@@ -306,7 +307,7 @@ You build a page around one offer, send ad traffic to it and see which version b
 
 ## Which lead capture software should you pick?
 
-- If you want each lead to book a meeting with the right person right away, pick [Claritia](/).
+- If you want each lead to get a follow-up email and reach your CRM right away, pick [Claritia](/).
 - If your team already lives in HubSpot and wants forms and chat in one place, start with [HubSpot](https://www.hubspot.com/).
 - If your site is full of blog posts and you want more signups from readers, pick [OptinMonster](https://optinmonster.com/).
 - If your visitors ask questions before they buy, add live chat with [Tidio](https://www.tidio.com/).
@@ -318,7 +319,7 @@ Many small teams combine two: a form tool for demo and quote requests, plus chat
 
 ### What is the best lead capture software for a small business?
 
-It depends on how your visitors reach you. For a B2B team that sells through calls, a form that books the meeting, like Claritia, gets leads on the calendar fastest. A content site may get more signups from a popup tool like OptinMonster.
+It depends on how your visitors reach you. For a B2B team that sells through calls, a form that starts a follow-up email and sends the lead to your CRM, like Claritia, gets leads to a person fast. A content site may get more signups from a popup tool like OptinMonster.
 
 ### Is there free lead capture software?
 
@@ -338,8 +339,8 @@ Let them book a meeting right after they submit, while they still remember you. 
 
 ## Get started
 
-Build a form that shows in the page or as a popup and books the meeting on the spot, so each lead reaches a person while they still remember you.
+Build a form that shows in the page or as a popup and starts a follow-up email on the spot, so each lead hears from you while they still remember you.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first lead capture form and book your first meeting today.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first lead capture form and send your first lead to your CRM today.
 
 You can also browse [lead generation templates](/templates/category/lead-generation) to start from a ready-made form.

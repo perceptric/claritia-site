@@ -10,7 +10,7 @@ A form builder is where most small teams meet new people. A visitor fills in a c
 
 A good form builder is one you can set up in an afternoon and trust for years. It has a fair monthly answer limit and a clear price for your whole team. Something useful also happens after someone clicks submit, so the form brings in work.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build unlimited forms that book a meeting with the right person, with 250 submissions a month on the free plan.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build unlimited forms that start a follow-up email and send each lead to your CRM, with 250 submissions a month on the free plan.
 
 Below, we compare 9 form builders for small teams, with what each one costs and where it falls short.
 
@@ -20,7 +20,7 @@ Below, we compare 9 form builders for small teams, with what each one costs and 
 - Free plans range from 30 submissions a month to unlimited within fair use.
 - Some tools charge for every builder, and others give you unlimited seats or free teammates.
 - Top picks: [Claritia](/), [Typeform](https://www.typeform.com/), [Jotform](https://www.jotform.com/), [Fillout](https://www.fillout.com/), [Tally](https://tally.so/), [Paperform](https://paperform.co/), [Zoho Forms](https://www.zoho.com/forms/), [Cognito Forms](https://www.cognitoforms.com/) and [Google Forms](https://www.google.com/forms/about/).
-- Pick [Claritia](/) if you want each form to end in a booked meeting and a follow-up.
+- Pick [Claritia](/) if you want each form to start a follow-up email and send the lead to your CRM.
 
 ## What is a form builder?
 
@@ -49,7 +49,7 @@ Template counts look impressive, but they rarely decide whether a form works for
 
 | Tool | Best for | Free plan | Paid from | Known for |
 |---|---|---|---|---|
-| [Claritia](/) | Forms that book meetings | Unlimited forms, 250 submissions a month | $12 a seat a month, billed yearly | Booking a meeting inside the form |
+| [Claritia](/) | Forms that start follow-up | Unlimited forms, 250 submissions a month | $12 a seat a month, billed yearly | Follow-up email from each form |
 | [Typeform](https://www.typeform.com/) | Polished, branded forms | Yes, with a low response cap | $28 a month, billed yearly | One question at a time |
 | [Jotform](https://www.jotform.com/) | Huge template choice | 5 forms, 100 submissions a month | $34 a month, billed yearly | Widgets and PDF tools |
 | [Fillout](https://www.fillout.com/) | Big free allowance | 1,000 responses a month | $15 a month, billed yearly | Unlimited seats on every plan |
@@ -61,11 +61,11 @@ Template counts look impressive, but they rarely decide whether a form works for
 
 ## 1. Claritia
 
-[Claritia](/) is a forms, scheduling and follow-up app built for small B2B teams that want every lead from their website to reach the right rep and book a meeting before they leave the page.
+[Claritia](/) is one platform for email, social, forms and campaigns. Each form answer starts a follow-up email workflow and sends the lead to your CRM.
 
-It builds forms from a sentence or one of 840 templates, opens the right person's calendar the moment the form is sent, routes each lead by its answers, and drafts follow-up emails in your brand's voice for you to approve.
+You can start from a sentence or one of 840 templates. Tia, its AI agent, drafts the follow-up emails in your brand's voice, and you approve them before anything goes out.
 
-Tia, its AI form builder, writes the draft from your sentence, or you can build a form by hand. It fits teams whose forms should turn visitors into leads and booked meetings.
+Tia also writes the form draft from your sentence, or reads your website to build one, and you can always build a form by hand. It fits teams whose forms should turn visitors into leads and start the follow-up.
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
@@ -76,16 +76,16 @@ Tia, its AI form builder, writes the draft from your sentence, or you can build 
 - **Unlimited forms for free:** Multi-page forms, conditional logic, calculations and file uploads on the free plan.
 - **Tia, the AI form builder:** Describe the form in one plain sentence and Tia drafts it.
 - **Templates and styles:** 840 form templates and 18 form styles to start from.
-- **Booking inside the form:** People book a meeting in the same flow, linked to Google Calendar or Outlook.
-- **Follow-up workflows:** Confirmation emails and reminders go out after each booking.
+- **CRM connections:** Send each lead to HubSpot, Pipedrive, Attio and 9 more CRMs.
+- **Follow-up workflows:** Each submission can start an email workflow with waits and branches on answers.
 
-![Claritia's form builder, with the Tia chat on the left and a live form preview on the right](/assets/blog/ui/ui-forms-app.webp)
+![Claritia reading acme.com to pick up its colors, font, button style and field style for a form](/assets/blog/ui/ui-forms-read-from-acme-com.webp)
 
-*In Claritia's form builder, you chat with Tia on the left and watch the form take shape on the right.*
+*Tia reads your website and picks up its colors, font, buttons and fields for your form.*
 
 ### Pros
 
-- **Forms that lead somewhere:** The booking and the follow-up start from the form.
+- **Forms that lead somewhere:** The follow-up email and the CRM record start from the form.
 - **Seat pricing:** Every teammate in your workspace is a seat.
 - **A lot on the free plan:** Logic, calculations and file uploads cost nothing.
 
@@ -93,6 +93,7 @@ Tia, its AI form builder, writes the draft from your sentence, or you can build 
 
 - **Newer tool:** Its app marketplace and community are smaller than the big names.
 - **Gaps still filling in:** There's no native mobile app yet, and the Zapier and Make apps are still on the way.
+- **No built-in meeting booking:** Use a scheduling tool next to it.
 
 ### Price and plans
 
@@ -100,8 +101,8 @@ You can start on the free plan with no card. Paid plans are priced per seat, and
 
 - **Free:** $0 for 1 seat and 250 submissions a month.
 - **Starter:** $15 a seat a month ($12 billed yearly). Adds HubSpot, e-signatures and Stripe payments.
-- **Pro:** $39 a seat a month ($31 billed yearly). Adds round robin and routing by answer.
-- **Business:** $79 a seat a month ($63 billed yearly). Adds Salesforce, partial answers and owner first.
+- **Pro:** $39 a seat a month ($31 billed yearly). Adds follow-up emails from your own domain and no Claritia branding.
+- **Business:** $79 a seat a month ($63 billed yearly). Adds Salesforce, partial answers, drop-off by question and your own domain for forms.
 
 ## 2. Typeform
 
@@ -367,7 +368,7 @@ Forms can be shared by email, link, or embed. Responses appear as live charts an
 
 ## Which form builder should you pick?
 
-- **If your forms should end in a booked call,** pick [Claritia](/). The booking and the follow-up start from the form.
+- **If your forms should start a follow-up,** pick [Claritia](/). The follow-up email and the CRM record start from the form.
 - **If design matters most and the budget is there,** pick [Typeform](https://www.typeform.com/).
 - **If you need many free responses or many builders,** pick [Fillout](https://www.fillout.com/) or [Tally](https://tally.so/).
 - **If you run on Zoho or need heavy math,** pick [Zoho Forms](https://www.zoho.com/forms/) or [Cognito Forms](https://www.cognitoforms.com/).
@@ -377,11 +378,11 @@ Forms can be shared by email, link, or embed. Responses appear as live charts an
 
 ### What is the best form builder for small teams?
 
-For most small teams, Claritia is the best fit, because each form can book a meeting and start a follow-up. Fillout and Tally are good picks if you only need forms and want a large free allowance.
+For most small teams, Claritia is the best fit, because each form can start a follow-up email and send the lead to your CRM. Fillout and Tally are good picks if you only need forms and want a large free allowance.
 
 ### Which form builder has the best free plan?
 
-Tally has unlimited forms and submissions under fair use. Fillout includes 1,000 responses a month. Claritia's free plan has 250 submissions a month and adds meeting booking inside the form.
+Tally has unlimited forms and submissions under fair use. Fillout includes 1,000 responses a month. Claritia's free plan has 250 submissions a month and adds follow-up email workflows.
 
 ### Is Typeform worth the price?
 
@@ -389,7 +390,7 @@ It can be, if a polished one-question layout matters to your brand. Basic costs 
 
 ### Can a form book a meeting?
 
-Yes. In Claritia, people pick a time inside the form, and the booking lands on Google Calendar or Outlook with a video link. Fillout also has scheduling forms.
+Yes, in some tools. Fillout has scheduling forms, and Paperform forms can take bookings. Claritia has no built-in meeting booking, so use a scheduling tool next to it.
 
 ### Do you pay for every teammate?
 
@@ -399,6 +400,6 @@ It depends on the tool. Jotform plans below Enterprise are single-user, while Fi
 
 Build your first form from one sentence with Tia, or pick one of the [840 templates](/templates).
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first form and book your first meeting today.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first form and send your first follow-up email today.
 
-You can also see how [Claritia forms](/products/forms) turn answers into booked meetings.
+You can also see how [Claritia forms](/products/forms) turn answers into follow-up.

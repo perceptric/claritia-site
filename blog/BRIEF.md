@@ -11,8 +11,8 @@ an honest, useful look at the real alternatives, so the reader trusts it even if
 ---
 title: <the post's title, 60 to 70 characters, with the main search words near the front, plus "(2026)" at the end>
 description: <one or two sentences, 140 to 160 characters, for search results>
-category: <Scheduling | Forms | Routing | Workflows | Integrations>
-kind: <cover scene: meeting | form | responses | workflow | integration>
+category: <Forms | Workflows | Integrations>
+kind: <cover scene: form | responses | workflow | integration>
 date: <the date given in your task>
 ---
 ```
@@ -49,47 +49,37 @@ images, no footnotes, no nested lists).
 
 ## Facts: Claritia (use only these; never add features)
 
-Claritia is forms, meetings and workflows for small teams: forms that turn visitors into leads, meetings that book them
-with the right person, and workflows that follow up. Tia is its AI form builder. Site: tryclaritia.com.
-
-Prices per seat a month (monthly / billed yearly). A seat is one teammate in the workspace; every teammate who
-signs in is a seat.
-- Free $0: unlimited forms, 250 submissions a month, 1 calendar, 1 meeting type, 100 AI credits.
-- Starter $15 / $12: 2,000 submissions a month, 6 calendars per seat, unlimited meeting types, 500 AI credits.
-- Pro $39 / $31: 5,000 submissions a month, 2,000 AI credits, round robin, team pools, routing.
-- Business $79 / $63: unlimited submissions, 5,000 AI credits, Salesforce, owner-first and double round robin,
-  partial answers and drop-off by question, your own domain.
-
-Features by plan (the pricing page's own words):
-- Free: unlimited forms; multi-page forms and a progress bar; 15 field types; file uploads; conditional logic and step
-  skips; calculations and formulas; hidden fields (UTM tags, page, referrer); pre-fill from the link; thank-you
-  screen; 18 form styles; 435 form templates; Google Calendar and Outlook; Google Meet, Teams and Zoom links; meeting
-  booking inside forms; working hours, buffers, notice and daily caps; the visitor's time zone and language;
-  reschedule and cancel links; share by link, embed with one script tag, popup embed, QR code; confirmation email with
-  a calendar invite; reminders a day and an hour before; Tia builds a form from a plain sentence; webhooks; CSV export;
-  embeds on WordPress, Webflow, Framer, Shopify and Squarespace; Google Analytics, Google Tag Manager, Meta Pixel and
-  Google Ads tags; Google Forms import; Cloudflare spam protection, honeypot and rate limit, disposable email blocking.
-- Starter adds: e-signatures; Stripe payments; redirect on completion; custom brand; booking pages for each person and
-  the team; group meetings; one-off meetings and single-use links; meeting polls; paid meetings with Stripe (PayPal and
-  Square too); your own wording and times for emails; follow-up the next day until they book; connections to HubSpot,
-  Pipedrive, Attio, Close, Zoho CRM, Dynamics 365, GoHighLevel, Freshsales, Copper, Keap, monday CRM, Slack, Microsoft
-  Teams, Discord, Google Sheets, Airtable, Notion, Excel Online, PostgreSQL, MySQL, Mailchimp, Klaviyo, ActiveCampaign,
-  Brevo, Kit, MailerLite, Linear, Trello, ClickUp, Zendesk, Freshdesk, Intercom, Google Docs, DocuSign, PandaDoc, Google
-  Drive, OneDrive, Dropbox, Box, Amazon S3, Segment, PostHog, Mixpanel, Amplitude, Twilio (text and WhatsApp), Webex,
-  Whereby; emails from your own Gmail or Outlook; answers and bookings from Typeform, Tally, Webflow, Calendly and
-  Cal.com.
-- Pro adds: round robin with weights and priority; meetings with everyone free; team pools; daily and weekly limits for
-  each person; away days; remove Claritia branding; thank-you after a held meeting; no-show follow-up with the
-  reschedule link; route by any answer to a meeting and a person; route by past answers; routing log.
-- Business adds: partial answers; drop-off by question; your own domain for forms and booking pages; owner first (the
-  person's owner in the CRM); double round robin; Salesforce.
-
-Honest limits you may name: Claritia is a newer tool, so its app marketplace and community are smaller than the big
-names; no native mobile app; Zapier and Make apps are on the way (not yet listed); SMS reminders on Pro and Business
-are coming soon; it's built for small teams more than large enterprises.
-
-Useful links: /products/forms, /products/meetings, /products/routing, /templates, /integrations,
-/integrations/<tool> (e.g. /integrations/hubspot, /integrations/google-calendar), /pricing.
+- One platform for email, social, forms and campaigns. Tia, the AI agent, plans campaigns and drafts emails, social
+  posts, forms and landing pages in your brand voice. Sending, scheduling and publishing wait for an owner to approve.
+- Forms: unlimited forms on every plan, one question at a time or multi-page, 15 field types, file uploads,
+  conditional logic and page skips, calculations and formulas, hidden fields (UTM tags, page, referrer), pre-fill from
+  the link, thank-you screen, 18 styles, 840 form templates, share by link, embed with one script tag, popup, QR code.
+  Starter adds e-signatures, Stripe payments, PayPal and Square, redirect on completion, custom brand. Pro adds
+  follow-up emails from your own domain and no Claritia branding. Business adds partial answers, drop-off by
+  question, your own domain for forms.
+- Tia builds a form from one plain sentence, or reads your website to build one, and adds or fixes questions.
+- Follow-up: each submission can start an email workflow. Workflows start from a form, a link click, a new person on a
+  list, an app event, a Stripe payment or a Shopify order. Steps: emails, waits, branches on answers or clicks, A/B
+  splits, Slack, Microsoft Teams or Discord messages, webhooks. Workflow emails a month: Free 1,000, Starter 10,000,
+  Pro 50,000, Business 200,000.
+- Sending each lead to a person: on Pro and above, a lead can go to the right person by its answers or past answers,
+  with a log of why. (Say this in words only. No routing screenshots.)
+- CRMs: HubSpot (two-way), Pipedrive, Attio, Close, Zoho CRM, Dynamics 365, GoHighLevel, Freshsales, Copper, Keap,
+  monday CRM on Starter and above; Salesforce (two-way) on Business. 12 CRMs in all.
+- Other connections (Starter+): Slack, Teams, Discord, Google Sheets, Airtable, Notion, Excel Online, PostgreSQL,
+  MySQL, Mailchimp, Klaviyo, ActiveCampaign, Brevo, Kit, MailerLite, Google Docs, DocuSign, PandaDoc, file storage,
+  Segment, PostHog, Mixpanel, Amplitude. Answers from Typeform, Tally and Webflow forms can come in.
+- Every plan: webhooks, CSV export, embeds on WordPress, Webflow, Framer, Shopify and Squarespace, Google Analytics,
+  Google Tag Manager, Meta Pixel and Google Ads tags, Google Forms import, Cloudflare spam protection, honeypot, rate
+  limit, disposable email blocking. Forms send view, start and lead events to Google Analytics 4.
+- Email and lists: move lists from Mailchimp, Kit or beehiiv; import files up to 1,000,000 rows; list cleaning;
+  link tracking with UTM tags; A/B tests on email.
+- Social: posts for LinkedIn, Instagram, X and Facebook, a calendar, one inbox for comments, analytics.
+- Prices per seat a month (monthly / yearly): Free $0 (1 seat, 250 submissions, 100 AI credits); Starter $15 / $12
+  (2,000 submissions, 500 credits); Pro $39 / $31 (5,000 submissions, 2,000 credits); Business $79 / $63 (unlimited
+  submissions, 5,000 credits, chat help). Every teammate is a seat.
+- Claritia has NO: meeting booking, calendars, lead scoring, enrichment, visitor company naming, its own CRM,
+  routing screens.
 
 ## Facts: other tools
 

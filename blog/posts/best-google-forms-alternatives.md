@@ -10,7 +10,7 @@ Google Forms does a lot for free. Anyone with a Google account can build a form 
 
 Things change when a form faces your customers. You may want your own brand on it, logic that goes beyond sections, payments, or a way for a lead to book a call right after they answer. A good Google Forms alternative adds that next step.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to import your Google Forms for free and add a meeting booking step to each one.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to import your Google Forms for free and start a follow-up email from each one.
 
 Below, we compare 9 Google Forms alternatives by design, logic, price and what happens after submit.
 
@@ -20,7 +20,7 @@ Below, we compare 9 Google Forms alternatives by design, logic, price and what h
 - Every tool below has a free plan, and Claritia imports your Google Forms on its free plan.
 - Check three things first: whether the form can look like your business, how far the logic goes, and what happens after submit.
 - Top picks: [Claritia](/), [Tally](https://tally.so/), [Fillout](https://www.fillout.com/), [Microsoft Forms](https://www.microsoft.com/en-us/microsoft-365/online-surveys-polls-quizzes), [Typeform](https://www.typeform.com/), [Jotform](https://www.jotform.com/), [Paperform](https://paperform.co/), [Zoho Forms](https://www.zoho.com/forms/) and [SurveyMonkey](https://www.surveymonkey.com/).
-- Pick [Claritia](/) if your forms collect leads and each one should end in a booked meeting.
+- Pick [Claritia](/) if your forms collect leads and each one should start a follow-up email and reach your CRM.
 
 ## What is a Google Forms alternative?
 
@@ -51,7 +51,7 @@ Every tool here has a free plan, so price alone won't decide it. These five chec
 
 | Tool | Best for | Free plan | Paid from | Why switch from Google Forms |
 |---|---|---|---|---|
-| [Claritia](/) | Lead forms that book meetings | Unlimited forms, 250 submissions a month | $12 a seat a month, billed yearly | Imports Google Forms for free and adds booking |
+| [Claritia](/) | Lead forms with follow-up email | Unlimited forms, 250 submissions a month | $12 a seat a month, billed yearly | Imports Google Forms for free and adds follow-up |
 | [Tally](https://tally.so/) | A free upgrade in feel | Unlimited forms and submissions (fair use) | $24 a month | Same $0 price, with payments and logic |
 | [Fillout](https://www.fillout.com/) | Teams that build together | 1,000 responses a month | $15 a month, billed yearly | Unlimited seats and Google Sheets link |
 | [Microsoft Forms](https://www.microsoft.com/en-us/microsoft-365/online-surveys-polls-quizzes) | Microsoft 365 users | Up to 200 responses per form | See their pricing page | Works with Excel and Teams |
@@ -63,11 +63,11 @@ Every tool here has a free plan, so price alone won't decide it. These five chec
 
 ## 1. Claritia
 
-[Claritia](/) is a forms, scheduling and follow-up app built for small B2B teams that want every lead from their website to reach the right rep and book a meeting before they leave the page.
+[Claritia](/) is one platform for email, social, forms and campaigns. Each form answer starts a follow-up email workflow and sends the lead to your CRM.
 
-It builds forms from a sentence or one of 840 templates, opens the right person's calendar the moment the form is sent, routes each lead by its answers, and drafts follow-up emails in your brand's voice for you to approve.
+You can build forms from a sentence or start from one of 840 templates. Tia, its AI agent, drafts the follow-up emails in your brand's voice, and you approve them before anything goes out.
 
-It picks up where Google Forms stops. You can import your Google Forms on the free plan and give each one deeper logic and a meeting booking step. For new forms, Tia, the AI form builder, drafts one from a plain sentence.
+It picks up where Google Forms stops. You can import your Google Forms on the free plan and give each one deeper logic and a follow-up email. For new forms, Tia drafts one from a plain sentence or reads your website to build one.
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
@@ -78,12 +78,12 @@ It picks up where Google Forms stops. You can import your Google Forms on the fr
 - **Google Forms import:** On the free plan, so you keep your questions.
 - **Logic:** Conditional logic and step skips, with calculations and hidden fields for UTM tags.
 - **Styles and templates:** 18 form styles and 840 templates, with your own brand from Starter.
-- **Booking inside the form:** Leads pick a time as soon as they answer, with reminders a day and an hour before.
+- **Follow-up after submit:** Each answer can start an email workflow, with waits and branches on answers.
 - **Tia, the AI form builder:** Draft a new form from one plain sentence.
 
-![A Claritia form that asks for team size and ends on a time picker](/assets/blog/ui/ui-forms-preview.webp)
+![Claritia's Share screen with the form link, the embed code and the ways the form can show on a page](/assets/blog/ui/ui-forms-share.webp)
 
-*A Claritia form that ends with the lead picking a meeting time.*
+*Share a Claritia form by link like a Google Form, or embed it on your site with one script tag.*
 
 ### Pros
 
@@ -95,6 +95,7 @@ It picks up where Google Forms stops. You can import your Google Forms on the fr
 
 - **Newer tool:** Its app marketplace and community are smaller than Google's.
 - **No mobile app:** There's no native mobile app.
+- **No built-in meeting booking:** Use a scheduling tool next to it.
 - **No Zapier or Make apps yet:** They're on the way.
 
 ### Price and plans
@@ -103,7 +104,7 @@ You can start on the free plan with no card. Paid plans are priced per seat, and
 
 - **Free:** $0 for 1 seat and 250 submissions a month, with Google Forms import.
 - **Starter:** $15 a seat a month ($12 billed yearly), with 2,000 submissions a month. Adds your own brand, Google Sheets and CRMs like HubSpot and Pipedrive.
-- **Pro:** $39 a seat a month ($31 billed yearly), with 5,000 submissions a month. Adds round robin and routing by answer.
+- **Pro:** $39 a seat a month ($31 billed yearly), with 5,000 submissions a month. Adds follow-up emails from your own domain and no Claritia branding.
 - **Business:** $79 a seat a month ($63 billed yearly), with unlimited submissions. Adds partial answers and Salesforce.
 
 ## 2. Tally
@@ -367,7 +368,7 @@ It summarizes results with charts and AI-sorted themes for open answers, and it 
 
 ## Which Google Forms alternative should you pick?
 
-- If your forms collect leads and should book calls, pick [Claritia](/). You can import your Google Forms on the free plan.
+- If your forms collect leads and should start a follow-up email, pick [Claritia](/). You can import your Google Forms on the free plan.
 - If you want to keep paying $0, pick [Tally](https://tally.so/).
 - If your team builds forms together, pick [Fillout](https://www.fillout.com/).
 - If your company runs on Microsoft 365, pick [Microsoft Forms](https://www.microsoft.com/en-us/microsoft-365/online-surveys-polls-quizzes).
@@ -377,11 +378,11 @@ It summarizes results with charts and AI-sorted themes for open answers, and it 
 
 ### Can you move your Google Forms to another tool?
 
-Yes. Claritia imports Google Forms on its free plan, so your questions come across without retyping. Then you can add logic and a meeting booking step.
+Yes. Claritia imports Google Forms on its free plan, so your questions come across without retyping. Then you can add logic and a follow-up email.
 
 ### What is the best free alternative to Google Forms?
 
-Tally is the best free alternative for volume, with unlimited forms and submissions under fair use. Claritia is the best free pick if you want forms that book meetings.
+Tally is the best free alternative for volume, with unlimited forms and submissions under fair use. Claritia is the best free pick if you want lead forms that start a follow-up email.
 
 ### Which Google Forms alternatives work with Google Sheets?
 
@@ -393,12 +394,12 @@ They're very alike. Microsoft Forms fits teams on Microsoft 365 and Excel, while
 
 ### Can Google Forms book meetings?
 
-Google Forms has no built-in meeting booking. Claritia books meetings inside the form, linked to Google Calendar or Outlook with a video link.
+Google Forms has no built-in meeting booking, and neither does Claritia. If you want leads to pick a time, use a scheduling tool next to your form. Fillout and Paperform have booking fields of their own.
 
 ## Get started
 
-Import your Google Forms into Claritia for free, then add a booking step so leads pick a time as soon as they answer.
+Import your Google Forms into Claritia for free, then add a follow-up email so each lead hears from you as soon as they answer.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to bring your first form across and book your first meeting today.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to bring your first form across and send your first follow-up email today.
 
-You can also see how it works with [Google Calendar](/integrations/google-calendar).
+You can also see how the [Google Forms import](/integrations/google-forms) works.

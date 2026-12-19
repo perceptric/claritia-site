@@ -10,11 +10,11 @@ name: HubSpot
 
 HubSpot forms are a fine place to start. The builder is free, and every person who fills in a form lands in your HubSpot CRM. The trouble starts when you want more.
 
-Conditional logic and multi-step forms sit on HubSpot's premium plans, design control is limited, and a lead who fills in your form still has to go find a time to talk.
+Conditional logic and multi-step forms sit on HubSpot's premium plans, design control is limited, and a lead who fills in your form often waits too long to hear back.
 
 A good HubSpot Forms alternative keeps your leads flowing into HubSpot and fills the gap that bothers you most.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form that sends each lead to HubSpot and books the meeting before they leave the page.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form that sends each lead to HubSpot and starts a follow-up email, with 250 submissions a month free.
 
 Below, we compare 8 form builders that work with HubSpot: how each one connects, what it costs and where it falls short.
 
@@ -24,7 +24,7 @@ Below, we compare 8 form builders that work with HubSpot: how each one connects,
 - Every tool below sends answers to HubSpot, either through a native connection, an add-on, or Zapier.
 - Check three things first: how the tool connects to HubSpot, whether logic is on the plan you'd buy, and what happens after someone hits submit.
 - Top picks: [Claritia](/), [Fillout](https://www.fillout.com/), [Typeform](https://www.typeform.com/), [Jotform](https://www.jotform.com/), [Paperform](https://paperform.co/), [Gravity Forms](https://www.gravityforms.com/), [Formstack](https://www.formstack.com/) and [Tally](https://tally.so/).
-- Pick [Claritia](/) if you want each form to book a meeting and send the lead to HubSpot in one step.
+- Pick [Claritia](/) if you want each form to send the lead to HubSpot and start a follow-up email in one step.
 
 ## What is a HubSpot Forms alternative?
 
@@ -55,7 +55,7 @@ Price matters, but it's rarely the reason a switch goes wrong. These five checks
 
 | Tool | Best for | Free plan | Paid from | How it connects to HubSpot |
 |---|---|---|---|---|
-| [Claritia](/) | Forms that book meetings and send leads to HubSpot | Yes, 250 submissions a month | $12 a seat a month, billed yearly | Native connection on Starter |
+| [Claritia](/) | Forms that send leads to HubSpot and start follow-up email | Yes, 250 submissions a month | $12 a seat a month, billed yearly | Native connection on Starter |
 | [Fillout](https://www.fillout.com/) | A free plan with HubSpot included | Yes, 1,000 responses a month | $15 a month, billed yearly | Native, on every plan |
 | [Typeform](https://www.typeform.com/) | Brand-led forms | Yes, with a low response cap | $28 a month, billed yearly | Maps questions to HubSpot properties |
 | [Jotform](https://www.jotform.com/) | Creating more than contacts | Yes, 5 forms and 100 submissions | $34 a month, billed yearly | Creates contacts, deals, tickets and companies |
@@ -66,11 +66,11 @@ Price matters, but it's rarely the reason a switch goes wrong. These five checks
 
 ## 1. Claritia
 
-[Claritia](/) is a forms, scheduling and follow-up app built for small B2B teams that want every lead from their website to reach the right rep and book a meeting before they leave the page.
+[Claritia](/) is one platform for email, social, forms and campaigns. Each form answer starts a follow-up email workflow and sends the lead to HubSpot.
 
-It builds forms from a sentence or one of 840 templates, opens the right person's calendar the moment the form is sent, routes each lead by its answers, and drafts follow-up emails in your brand's voice for you to approve.
+Tia, its AI agent, builds a form from a sentence or reads your website to build one. You can also start from one of 840 templates. Tia drafts the follow-up emails in your brand's voice, and you approve them before anything goes out.
 
-Its forms send leads to HubSpot on the Starter plan, and workflows send reminders and a follow-up the next day until the lead books.
+Its forms send leads to HubSpot on the Starter plan, and the HubSpot connection works both ways. A workflow can send a follow-up email right after submit and another one a few days later.
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
@@ -79,25 +79,26 @@ Its forms send leads to HubSpot on the Starter plan, and workflows send reminder
 ### Key features
 
 - **HubSpot connection:** Each form fill becomes a HubSpot contact on Starter. See the [HubSpot integration](/integrations/hubspot).
-- **Booking inside the form:** The right person's calendar opens as soon as the form is sent, with Google Calendar and Outlook on every plan.
+- **Follow-up after submit:** Each form fill can start an email workflow with waits and branches on answers.
 - **Conditional logic:** Show-if logic and page skips on the free plan.
-- **Routing:** On Pro, route by any answer to a meeting and a person. On Business, owner first books the lead with their HubSpot owner.
+- **Right person for each lead:** On Pro and above, a lead can go to the right person by its answers, with a log of why.
 - **AI form builder:** Describe the form in a sentence, or start from one of 840 templates.
 - **Hidden fields:** Keep UTM tags, the page and the referrer with each lead.
 
-![Claritia's owner first setting: a lead owned by Maya in HubSpot is booked with Maya, and the team takes turns if she is away](/assets/blog/ui/ui-routing-owner-first.webp)
+![Claritia's Share screen with the form link, the embed code and the ways the form can show on a page](/assets/blog/ui/ui-forms-share.webp)
 
-*With owner first, a lead whose HubSpot owner is Maya books with Maya, and the sales team takes turns when she is away.*
+*Share a Claritia form by link, or embed it on your site with one script tag.*
 
 ### Pros
 
-- **One step from form to meeting:** The lead fills in the form and books a time in the same flow.
+- **One step from form to follow-up:** The lead fills in the form, lands in HubSpot and gets your first email.
 - **Logic for free:** Conditional logic and calculations are on every plan.
 - **Seat pricing:** Every teammate in your workspace is a seat.
 
 ### Cons
 
 - **Newer tool:** Its app marketplace and community are smaller than the big names.
+- **No built-in meeting booking:** Use a scheduling tool next to it.
 - **No Zapier or Make apps yet:** They're on the way and are yet to be listed.
 
 ### Price and plans
@@ -106,8 +107,8 @@ You can start on the free plan with no card. Paid plans are priced per seat, and
 
 - **Free:** $0 for 1 seat and 250 submissions a month.
 - **Starter:** $15 a seat a month ($12 billed yearly). Adds HubSpot, e-signatures and Stripe payments.
-- **Pro:** $39 a seat a month ($31 billed yearly). Adds round robin and routing by answer.
-- **Business:** $79 a seat a month ($63 billed yearly). Adds Salesforce, partial answers and owner first.
+- **Pro:** $39 a seat a month ($31 billed yearly). Adds follow-up emails from your own domain and sending each lead to the right person.
+- **Business:** $79 a seat a month ($63 billed yearly). Adds Salesforce, partial answers, drop-off by question and your own domain for forms.
 
 ## 2. Fillout
 
@@ -342,7 +343,7 @@ Yearly billing gives two months off.
 
 ## Which HubSpot Forms alternative should you pick?
 
-- If you want forms that book meetings and send leads to HubSpot, pick [Claritia](/).
+- If you want forms that send leads to HubSpot and start a follow-up email, pick [Claritia](/).
 - If you want HubSpot on a free plan, pick [Fillout](https://www.fillout.com/).
 - If your form should open a deal or a ticket in HubSpot, pick [Jotform](https://www.jotform.com/).
 - If your site runs on WordPress, pick [Gravity Forms](https://www.gravityforms.com/).
@@ -366,14 +367,14 @@ Your leads still reach HubSpot when the form connects to it. Claritia also catch
 
 Claritia, Fillout, Jotform, Paperform and Tally all include conditional logic on their free plans.
 
-### Can a form book a meeting and send the lead to HubSpot?
+### Can a form send the lead to HubSpot and follow up by email?
 
-Yes. Claritia books the meeting inside the form and sends the lead to HubSpot on Starter. On Business, owner first books the lead with their owner in the CRM.
+Yes. Claritia sends the lead to HubSpot on Starter, and each submission can start a follow-up email workflow. It has no built-in meeting booking, so use a scheduling tool next to it if you want leads to pick a time.
 
 ## Get started
 
-Keep HubSpot as your CRM and give your forms booking and routing.
+Keep HubSpot as your CRM and give your forms logic and follow-up email.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first form, connect HubSpot and book your first meeting today.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first form, connect HubSpot and send your first follow-up email today.
 
 You can also read about the [HubSpot integration](/integrations/hubspot) or see all [integrations](/integrations).

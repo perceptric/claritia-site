@@ -10,7 +10,7 @@ Most form builders let you drag fields onto a page without code. The hard part s
 
 If your tool can't do those steps, you end up writing scripts, gluing apps together with Zapier or copying answers by hand. A good no-code form builder runs the whole job, from the first question to the follow-up, with settings you click through.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form with logic, prices and a booked meeting at the end, without writing a line of code.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form with logic and prices that starts a follow-up email and sends each lead to your CRM, without writing a line of code.
 
 Below, we compare 8 no-code form builders on the work they do around the form: logic, calculations, payments, integrations and the steps that run after submit.
 
@@ -20,7 +20,7 @@ Below, we compare 8 no-code form builders on the work they do around the form: l
 - Check what's on the free plan. Logic is common at $0, while payments, calculations and integrations often sit on paid plans.
 - For built-in workflows, look at [Fillout](https://www.fillout.com/), [Jotform](https://www.jotform.com/), [Paperform](https://paperform.co/) and [Cognito Forms](https://www.cognitoforms.com/).
 - Top picks: [Claritia](/), [Fillout](https://www.fillout.com/), [Jotform](https://www.jotform.com/), [Paperform](https://paperform.co/), [Tally](https://tally.so/), [Cognito Forms](https://www.cognitoforms.com/), [Zoho Forms](https://www.zoho.com/forms/) and [Formstack](https://www.formstack.com/).
-- Pick [Claritia](/) if the end of your workflow is a meeting booked with the right person.
+- Pick [Claritia](/) if your workflow should end with a follow-up email and the lead in your CRM.
 
 ## What is a no-code form builder?
 
@@ -52,7 +52,7 @@ Prices checked November 2026.
 
 | Tool | Best for | Free plan | Paid from | Built-in workflow |
 |---|---|---|---|---|
-| [Claritia](/) | Forms that end in a booked meeting | Yes, 250 submissions a month | $12 a seat a month, billed yearly | Booking, reminders, follow-ups and routing |
+| [Claritia](/) | Forms that start follow-up emails | Yes, 250 submissions a month | $12 a seat a month, billed yearly | Email workflows, CRM sync and Slack alerts |
 | [Fillout](https://www.fillout.com/) | The most workflow on a free plan | Yes, 1,000 responses a month | $15 a month, billed yearly | Fillout Workflows, on every plan |
 | [Jotform](https://www.jotform.com/) | Approvals and tasks across many forms | Yes, 5 forms and 100 submissions | $34 a month, billed yearly | Free workflow builder with approvals |
 | [Paperform](https://paperform.co/) | Quotes, orders and payments | Yes, 30 submissions a month | $49 a month, billed yearly | Stepper workflows, on every plan |
@@ -63,11 +63,11 @@ Prices checked November 2026.
 
 ## 1. Claritia
 
-[Claritia](/) is a forms, scheduling and follow-up app built for small B2B teams that want every lead from their website to reach the right rep and book a meeting before they leave the page.
+[Claritia](/) is one platform for email, social, forms and campaigns. Each form answer starts a follow-up email workflow and sends the lead to your CRM.
 
-It builds forms from a sentence or one of 840 templates, opens the right person's calendar the moment the form is sent, routes each lead by its answers, and drafts follow-up emails in your brand's voice for you to approve.
+Tia, its AI agent, builds a form from one sentence or reads your website to build one. You can also start from one of 840 templates. Tia drafts the follow-up emails in your brand's voice, and you approve them before anything goes out.
 
-Conditional logic, page skips, calculations and booking inside the form are on the free plan. On paid plans, the same form can take a Stripe payment, send the lead to your CRM or sheet, and follow up until the lead books.
+Conditional logic, page skips, calculations and a follow-up email workflow are on the free plan. On paid plans, the same form can take a Stripe payment, send the lead to your CRM or sheet, and post a note in Slack.
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
@@ -78,9 +78,9 @@ Conditional logic, page skips, calculations and booking inside the form are on t
 - **Logic and math for free:** Show-if logic, page skips, calculations and formulas on every plan.
 - **Hidden fields:** Keep UTM tags, the page and the referrer with each answer.
 - **Payments:** Take a payment or a deposit with Stripe, from Starter.
-- **Booking at the end:** The right person's calendar opens as soon as the form is sent.
-- **Follow-ups:** A confirmation and reminders on free. Your own wording and a next-day follow-up until they book, from Starter.
-- **Routing:** On Pro, send each lead to a meeting and a person based on any answer.
+- **AI form builder:** Tia builds a form from one sentence, or reads your website to build one.
+- **Follow-ups:** Each submission can start an email workflow with waits and branches on answers, with 1,000 workflow emails a month on free.
+- **Lead owners:** On Pro, send each lead to the right person based on its answers, with a log of why.
 - **Integrations:** Webhooks and CSV on free. HubSpot, Pipedrive, [Google Sheets](/integrations/google-sheets), Slack and more from Starter.
 
 ![A Claritia quote form that prices options and takes a deposit with Stripe](/assets/blog/ui/ui-forms-catering-quote.webp)
@@ -89,8 +89,8 @@ Conditional logic, page skips, calculations and booking inside the form are on t
 
 ### Pros
 
-- **One flow from form to meeting:** No separate scheduler or spreadsheet to keep in sync.
-- **Logic and calculations at $0:** Quote and score forms work on the free plan.
+- **One flow from form to follow-up:** No separate email tool or spreadsheet to keep in sync.
+- **Logic and calculations at $0:** Quote and price forms work on the free plan.
 - **Seat pricing:** Every teammate in your workspace is a seat.
 
 ### Cons
@@ -98,6 +98,7 @@ Conditional logic, page skips, calculations and booking inside the form are on t
 - **Newer tool:** Its app marketplace and community are smaller than the big names.
 - **No Zapier or Make apps yet:** They aren't listed yet, so other apps need a webhook.
 - **Payments need Starter:** Stripe and e-signatures aren't on the free plan.
+- **No built-in meeting booking:** Use a scheduling tool next to it.
 
 ### Price and plans
 
@@ -105,7 +106,7 @@ You can start on the free plan with no card. Paid plans are priced per seat, and
 
 - **Free:** $0 for 1 seat and 250 submissions a month.
 - **Starter:** $15 a seat a month ($12 billed yearly). Adds Stripe payments, e-signatures and integrations.
-- **Pro:** $39 a seat a month ($31 billed yearly). Adds routing by answer and round robin.
+- **Pro:** $39 a seat a month ($31 billed yearly). Adds follow-up emails from your own domain and sends each lead to the right person by its answers.
 - **Business:** $79 a seat a month ($63 billed yearly). Adds partial answers, Salesforce and unlimited submissions.
 
 ## 2. Fillout
@@ -347,7 +348,7 @@ It suits larger teams whose forms should end in a contract or a filled document.
 
 ## Which no-code form builder should you pick?
 
-- If your workflow should end in a booked meeting with the right person, pick [Claritia](/).
+- If your workflow should end with a follow-up email and the lead in your CRM, pick [Claritia](/).
 - If you want the most workflow on a free plan, pick [Fillout](https://www.fillout.com/).
 - If your forms need approvals and task steps, pick [Jotform](https://www.jotform.com/) or [Cognito Forms](https://www.cognitoforms.com/).
 - If you sell products or quotes through a form, pick [Paperform](https://paperform.co/).
@@ -357,7 +358,7 @@ It suits larger teams whose forms should end in a contract or a filled document.
 
 ### What is the best no-code form builder?
 
-It depends on what should happen after submit. Claritia fits forms that book meetings, Fillout gives the most on a free plan, and Jotform and Cognito Forms suit approval steps.
+It depends on what should happen after submit. Claritia fits forms that start follow-up emails, Fillout gives the most on a free plan, and Jotform and Cognito Forms suit approval steps.
 
 ### Can I take payments in a form without code?
 
@@ -373,12 +374,12 @@ Not always. Most tools here send answers straight to common apps like Google She
 
 ### What can a form do after someone submits it?
 
-It can show a thank-you page, redirect, send an email, start an approval, create a document, add a row to a sheet or book a meeting. Claritia opens the calendar right after submit.
+It can show a thank-you page, redirect, send an email, start an approval, create a document, add a row to a sheet or book a meeting. Claritia can start a follow-up email workflow and send the lead to your CRM right after submit.
 
 ## Get started
 
-List every step your form should run, then pick the tool that does them without code. If the last step is a meeting, let the form book it.
+List every step your form should run, then pick the tool that does them without code. If the last step is a follow-up email, let the form start it.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form with logic, prices and booking, and take your first lead today.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form with logic, prices and a follow-up email, with 250 submissions a month free.
 
 You can also see how [Claritia forms](/products/forms) work or browse 840 free [form templates](/templates).

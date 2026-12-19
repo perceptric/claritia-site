@@ -10,7 +10,7 @@ You have a website and you need a form on it: a contact form, a quote request or
 
 A free HTML form builder does that work for you. You build the form in a visual editor, copy a short piece of code and paste it into your page. The answers land in your account, and you never touch a server.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form, paste one script tag into any site and let each lead book a meeting on the spot.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form, paste one script tag into any site and start a follow-up email with each answer.
 
 Below, we compare 7 free tools that give you a form for any HTML site, with what each free plan allows and how to embed a form step by step.
 
@@ -20,7 +20,7 @@ Below, we compare 7 free tools that give you a form for any HTML site, with what
 - Free plans differ most in monthly answer limits, branding and what happens after someone hits submit.
 - If you'd rather write the HTML yourself, a form backend such as [Formspree](https://formspree.io/) stores the answers for you.
 - Top picks: [Claritia](/), [Tally](https://tally.so/), [Fillout](https://www.fillout.com/), [Jotform](https://www.jotform.com/), [Cognito Forms](https://www.cognitoforms.com/), [Google Forms](https://www.google.com/forms/about/) and [Formspree](https://formspree.io/).
-- Pick [Claritia](/) if the form should turn into a booked meeting, and [Tally](https://tally.so/) if you need the most free answers.
+- Pick [Claritia](/) if each answer should start follow-up email and reach your CRM, and [Tally](https://tally.so/) if you need the most free answers.
 
 ## What is a free HTML form builder?
 
@@ -55,7 +55,7 @@ Prices checked November 2026.
 
 | Tool | Best for | Free plan | Paid from | How it embeds |
 |---|---|---|---|---|
-| [Claritia](/) | Forms that book a meeting | Unlimited forms, 250 submissions a month | $12 a seat a month, billed yearly | One script tag, inline or popup |
+| [Claritia](/) | Forms that start follow-up | Unlimited forms, 250 submissions a month | $12 a seat a month, billed yearly | One script tag, inline or popup |
 | [Tally](https://tally.so/) | Most free answers | Unlimited forms and submissions (fair use) | $24 a month | Standard, popup or full page |
 | [Fillout](https://www.fillout.com/) | A big free plan for teams | 1,000 responses a month | $15 a month, billed yearly | Embed on every plan |
 | [Jotform](https://www.jotform.com/) | Templates for any form | 5 forms, 100 submissions a month | $34 a month, billed yearly | Copy and paste embed code |
@@ -65,11 +65,11 @@ Prices checked November 2026.
 
 ## 1. Claritia
 
-[Claritia](/) is a forms, scheduling and follow-up app built for small B2B teams that want every lead from their website to reach the right rep and book a meeting before they leave the page.
+[Claritia](/) is one platform for email, social, forms and campaigns. Its forms put leads from your website into follow-up email workflows and send each one to your CRM.
 
-It builds forms from a sentence or one of 840 templates, opens the right person's calendar the moment the form is sent, routes each lead by its answers, and drafts follow-up emails in your brand's voice for you to approve.
+It builds forms from a sentence or one of 840 templates. Tia, its AI agent, drafts the follow-up emails in your brand's voice, and nothing goes out until you approve.
 
-Tia, the AI form builder, drafts the form, and you paste one script tag into your page to show it inline, as a popup or as a side tab. The last page can be a calendar, so the lead books a time right there.
+Tia, the AI form builder, drafts the form, and you paste one script tag into your page to show it inline, as a popup or as a side tab. The end can be a thank-you screen, or a redirect to your own page on Starter and above.
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
@@ -81,7 +81,7 @@ Tia, the AI form builder, drafts the form, and you paste one script tag into you
 - **Ways to show it:** In the page, as a popup, slide in, corner button or side tab.
 - **Spam protection:** Cloudflare Turnstile, a hidden trap and disposable email blocking.
 - **Logic for free:** Multi-page forms, show-if logic and calculations on every plan.
-- **Booking inside the form:** People pick a time with the right person on the last page.
+- **Follow-up after submit:** Each answer can start an email workflow, with waits and branches on the answers.
 
 ![Claritia's share panel with a form link, the one-line embed code and display options](/assets/blog/ui/ui-forms-share.webp)
 
@@ -90,13 +90,14 @@ Tia, the AI form builder, drafts the form, and you paste one script tag into you
 ### Pros
 
 - **Light on your page:** The script loads after the page, so your site draws first.
-- **Keep your own form:** Claritia can also listen for your existing form's send and open the calendar.
+- **Keep your own form:** On Starter and above, answers from Typeform, Tally and Webflow forms can come into Claritia.
 - **Answers keep coming:** Past 250 on Free, forms keep working and every answer is saved.
 
 ### Cons
 
 - **Branding on lower plans:** Removing Claritia branding needs Pro.
 - **Newer tool:** Its app marketplace is smaller, and its Zapier and Make apps aren't listed yet.
+- **No meeting booking:** There is no built-in booking. Use a scheduling tool next to it.
 
 ### Price and plans
 
@@ -104,7 +105,7 @@ You can start on the free plan with no card. Paid plans are priced per seat, and
 
 - **Free:** $0 for 1 seat and 250 submissions a month.
 - **Starter:** $15 a seat a month ($12 billed yearly). Adds redirect on completion, custom brand and integrations like HubSpot and Google Sheets.
-- **Pro:** $39 a seat a month ($31 billed yearly). Removes Claritia branding and adds routing.
+- **Pro:** $39 a seat a month ($31 billed yearly). Removes Claritia branding and adds follow-up emails from your own domain.
 - **Business:** $79 a seat a month ($63 billed yearly). Adds your own domain and partial answers.
 
 ## 2. Tally
@@ -321,7 +322,7 @@ Replace FORM_ID with your form's ID from the Share tab. If you write your own fo
 
 ## Which free HTML form builder should you pick?
 
-- If each form should end in a booked meeting, pick [Claritia](/).
+- If each answer should start a follow-up email and reach your CRM, pick [Claritia](/).
 - If you need the most free answers, pick [Tally](https://tally.so/).
 - If your team needs a big free plan with many builders, pick [Fillout](https://www.fillout.com/).
 - If your form adds up prices, pick [Cognito Forms](https://www.cognitoforms.com/).

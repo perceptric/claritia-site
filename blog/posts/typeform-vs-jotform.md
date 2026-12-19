@@ -10,7 +10,7 @@ Typeform and Jotform are well known form builders, made for forms that face cust
 
 The choice usually comes down to two things: how many answers you collect each month, and how the form should feel. Get the first wrong and you pay for responses you can't use. Get the second wrong and the form won't match your brand.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form that books the meeting on the same page, with 250 submissions a month on the free plan.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form that starts a follow-up email the moment it's sent, with 250 submissions a month on the free plan.
 
 Below, we compare Typeform and Jotform on price, response limits, design, logic, payments, users and integrations, then give a clear pick for each kind of team.
 
@@ -20,7 +20,7 @@ Below, we compare Typeform and Jotform on price, response limits, design, logic,
 - Pick [Jotform](https://www.jotform.com/) if you need more submissions for the money, payment and signature fields, or a template for almost any form.
 - For about the same monthly price, Jotform Bronze allows 1,000 submissions a month, while Typeform Basic allows 100.
 - Typeform's free plan takes 10 responses a month. Jotform's free plan takes 100 submissions across 5 forms.
-- Pick [Claritia](/) if your form collects leads and each one should end in a booked meeting.
+- Pick [Claritia](/) if your form collects leads and each one should get a follow-up email and reach your CRM.
 
 ## Typeform vs Jotform at a glance
 
@@ -151,17 +151,13 @@ Cons:
 - **Pick Jotform** if your forms take payments or signatures, or you need HIPAA features.
 - **Pick Typeform** if three to five people share one account.
 
-If what you really want is for each form to turn a lead into a meeting, neither tool does that on its own.
+If what you really want is for each form to start follow-up email and send the lead to your CRM, there is a third option.
 
 ## A third option: Claritia
 
-[Claritia](/) is a forms and meetings tool for small teams. A Claritia form can end with a booking step, so the lead picks a time with the right person on the same page. On Pro, routing rules read the answers and pick the meeting and the person. See [Claritia Forms](/products/forms).
+[Claritia](/) is one platform for email, social, forms and campaigns. Each answer to a Claritia form can start a follow-up email workflow and go to your CRM. On Pro, each lead can go to the right person by its answers, with a log of why. See [Claritia Forms](/products/forms).
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
-
-![A Claritia form that asks team size and ends on a time picker](/assets/blog/ui/ui-forms-preview.webp)
-
-*A Claritia form can end on a time picker, so the lead books on the same page.*
 
 Why Typeform and Jotform users look at it:
 
@@ -172,7 +168,7 @@ Why Typeform and Jotform users look at it:
 
 Starter is $15 a seat a month ($12 billed yearly) with 2,000 submissions a month. See [pricing](/pricing) for every plan.
 
-To be fair, Claritia is a newer tool, so its app marketplace and community are smaller than either of these. It has no Zapier or Make apps listed yet, and it has far fewer templates than Jotform, with 840.
+To be fair, Claritia is a newer tool, so its app marketplace and community are smaller than either of these. It has no Zapier or Make apps listed yet, and it has far fewer templates than Jotform, with 840. It has no built-in meeting booking, so use a scheduling tool next to it.
 
 ## Questions
 
@@ -198,8 +194,8 @@ Jotform's Starter, Bronze, Silver and Gold plans are for one user. Multiple user
 
 ## Get started
 
-Choose Typeform for feel and Jotform for volume. If your forms should end in a booked meeting, try Claritia.
+Choose Typeform for feel and Jotform for volume. If each answer should start a follow-up email, try Claritia.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to rebuild your first form from one sentence and add a booking step at the end.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to rebuild your first form from one sentence and start a follow-up email with each answer.
 
 You can also compare more tools in our [Typeform alternatives](/blog/best-typeform-alternatives) and [Jotform alternatives](/blog/best-jotform-alternatives) guides.

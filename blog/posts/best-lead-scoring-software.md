@@ -1,7 +1,7 @@
 ---
 title: 7 Best Lead Scoring Software Tools for Small B2B Teams (2026)
 description: Compare 7 lead scoring software tools for small B2B teams, with the plan that includes scoring, the type of score each one builds and real prices.
-category: Routing
+category: Forms
 kind: logic
 date: 2026-11-19
 ---
@@ -10,7 +10,7 @@ Leads come in from your forms, chats and campaigns, and your reps can't call the
 
 Lead scoring software ranks those leads for you. It adds points for good fit and real interest, takes points away for bad signs, and puts the best leads at the top. The catch is that many tools keep scoring on a higher plan, so the price you see first is rarely the price you pay for scoring.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to qualify each lead inside the form, route it by its answers and book the meeting before the lead leaves.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build forms that ask your qualifying questions and send each answer to the CRM where you score, with 250 submissions a month free.
 
 Below, we compare 7 lead scoring tools for small B2B teams: the kind of score each one builds, the plan that includes it and what it costs.
 
@@ -20,7 +20,7 @@ Below, we compare 7 lead scoring tools for small B2B teams: the kind of score ea
 - Rule-based scoring lets you set the points yourself. Predictive or AI scoring learns from past deals and needs enough history.
 - [HubSpot](https://www.hubspot.com/) scores on Professional and up, [Salesforce Sales Cloud](https://www.salesforce.com/sales/) includes its predictive scoring on Advanced and Max, and [Zoho CRM](https://www.zoho.com/crm/) has scoring rules from Standard at $14 a user a month.
 - Top picks: [Claritia](/), [HubSpot](https://www.hubspot.com/), [Salesforce Sales Cloud](https://www.salesforce.com/sales/), [Zoho CRM](https://www.zoho.com/crm/), [Freshsales](https://www.freshworks.com/crm/sales/), [ActiveCampaign](https://www.activecampaign.com/) and [Pipedrive](https://www.pipedrive.com/).
-- Pick [Claritia](/) if most of your leads come from website forms and you want the good ones routed and booked in the same step.
+- Pick [Claritia](/) if most of your leads come from website forms and you need the answers your CRM scores on. It has no scoring of its own.
 
 ## What is lead scoring software?
 
@@ -54,7 +54,7 @@ Prices checked November 2026.
 
 | Tool | Best for | Type of score | Plan with scoring | Paid from |
 |---|---|---|---|---|
-| [Claritia](/) | Scoring and routing form leads in one step | Segments and lead scoring, plus points from form answers | Form calculations on every plan | $12 a seat a month, billed yearly |
+| [Claritia](/) | Collecting the answers scoring needs and sending them to your CRM | None built in; form calculations can add up points from answers | No scoring; form calculations on every plan | $12 a seat a month, billed yearly |
 | [HubSpot](https://www.hubspot.com/) | Teams already running on HubSpot | Fit, engagement and combined, with AI on Enterprise | Marketing Hub or Sales Hub Professional | Sales Hub Professional from $90 a seat a month |
 | [Salesforce Sales Cloud](https://www.salesforce.com/sales/) | Larger teams with lots of lead history | Predictive | Advanced and Max, or a paid extra on Core | $395 a user a month for Advanced, billed yearly |
 | [Zoho CRM](https://www.zoho.com/crm/) | Low-cost rule scoring | Rules, with Zia AI scores from Professional | Standard | $14 a user a month, billed yearly |
@@ -64,31 +64,25 @@ Prices checked November 2026.
 
 ## 1. Claritia
 
-[Claritia](/) is a forms, scheduling and follow-up app built for small B2B teams that want every lead from their website to reach the right rep and book a meeting before they leave the page.
+[Claritia](/) is one platform for email, social, forms and campaigns. Each form answer starts a follow-up email workflow and sends the lead to your CRM. Tia, its AI agent, builds forms from a sentence or one of 840 templates.
 
-It builds forms from a sentence or one of 840 templates, opens the right person's calendar the moment the form is sent, routes each lead by its answers, and drafts follow-up emails in your brand's voice for you to approve.
-
-For scoring, it keeps segments and lead scoring next to your contacts, and a form can add up points while the lead answers. The answers then decide which meeting and which rep each lead gets.
+Claritia doesn't score leads. It earns its place on this list as the tool that collects what scoring needs: qualifying answers, where each lead came from and a points total from the form. It then sends all of it to the CRM where the scoring happens.
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and build a form that qualifies leads and books the good fits today.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and build a form that asks your qualifying questions today.
 
 ### Key features
 
-- **Points inside the form:** Calculations and formulas add up a score as the lead answers, on every plan.
-- **Segments and lead scoring:** Group and rank contacts next to their answers and meetings.
-- **AI qualify:** It only picks an outcome you set, so leads never land in a bucket you didn't define.
-- **Routing:** Route by any answer to a meeting and a person on Pro, with a log of every decision.
-- **CRM sync:** Send leads to HubSpot on Starter, or to Pipedrive, Zoho CRM, Close and others. Salesforce is on Business.
-
-![Claritia routing rules that book large teams into an enterprise demo, send small budgets a starter guide and give everyone else to the sales round robin](/assets/blog/ui/ui-routing-routing.webp)
-
-*Claritia's routing rules turn form answers into an outcome: an enterprise demo, a rep by country, a starter guide or the sales round robin.*
+- **Points inside the form:** Calculations and formulas add up a total as the lead answers, on every plan.
+- **Qualifying questions:** Ask for company size, role and budget with set choices, and skip pages with conditional logic.
+- **Hidden fields:** Catch UTM tags, the page and the referrer with each answer.
+- **The right person:** On Pro and above, a lead can go to the right person by its answers, with a log of why.
+- **CRM sync:** Send leads to HubSpot (two-way) on Starter, or to Pipedrive, Zoho CRM, Close and others. Salesforce (two-way) is on Business.
 
 ### Pros
 
-- **Score and book in one step:** A good fit picks a time with the right rep before leaving the page.
+- **Better data for your score:** Set choices and hidden fields give your CRM clean fields to score on.
 - **Logic for free:** Conditional logic and calculations are on every plan.
 - **Seat pricing:** Every teammate in your workspace is a seat.
 
@@ -96,6 +90,7 @@ For scoring, it keeps segments and lead scoring next to your contacts, and a for
 
 - **Newer tool:** Its app marketplace and community are smaller than the big CRMs.
 - **No Zapier or Make apps yet:** They're on the way and are yet to be listed.
+- **No built-in lead scoring:** Scores live in your CRM, so you still need one that scores.
 - **Built around forms:** It suits leads that start on your website more than scoring a large email list.
 
 ### Price and plans
@@ -104,8 +99,8 @@ You can start on the free plan with no card. Paid plans are priced per seat, and
 
 - **Free:** $0 for 1 seat and 250 submissions a month.
 - **Starter:** $15 a seat a month ($12 billed yearly). Adds HubSpot and the other CRM connections.
-- **Pro:** $39 a seat a month ($31 billed yearly). Adds round robin and routing by answer.
-- **Business:** $79 a seat a month ($63 billed yearly). Adds Salesforce, partial answers and owner first.
+- **Pro:** $39 a seat a month ($31 billed yearly). Adds sending each lead to the right person by its answers, and follow-up emails from your own domain.
+- **Business:** $79 a seat a month ($63 billed yearly). Adds Salesforce, partial answers and drop-off by question.
 
 ## 2. HubSpot
 
@@ -309,7 +304,7 @@ Pipedrive's plans are Lite, Growth, Premium and Ultimate, with a 14-day free tri
 
 ## Which lead scoring software should you pick?
 
-- If most leads come from your website forms and you want them routed and booked, pick [Claritia](/).
+- If most leads come from your website forms and you need clean answers for your CRM to score, pick [Claritia](/) next to it.
 - If your team already runs on HubSpot Professional, use [HubSpot](https://www.hubspot.com/) lead scoring. Our [HubSpot lead scoring guide](/blog/hubspot-lead-scoring) shows the setup.
 - If you have years of lead history in Salesforce, pick [Salesforce Sales Cloud](https://www.salesforce.com/sales/) Advanced.
 - If you want rule scoring on a small budget, pick [Zoho CRM](https://www.zoho.com/crm/).
@@ -320,11 +315,11 @@ Pipedrive's plans are Lite, Growth, Premium and Ultimate, with a 14-day free tri
 
 ### What is the best lead scoring software for small businesses?
 
-It depends on where your leads live. Claritia fits teams whose leads start on website forms. Zoho CRM is the lowest-cost CRM with scoring rules, and HubSpot fits teams already on its Professional plans.
+It depends on where your leads live. Claritia fits teams whose leads start on website forms, as the place that collects answers for a CRM that scores. Zoho CRM is the lowest-cost CRM with scoring rules, and HubSpot fits teams already on its Professional plans.
 
 ### Is there free lead scoring software?
 
-Few tools include lead scoring for free. HubSpot, Zoho CRM, Salesforce, Freshsales and ActiveCampaign all keep it off their free or entry plans. In Claritia, form calculations that add up a score are on the free plan.
+Few tools include lead scoring for free. HubSpot, Zoho CRM, Salesforce, Freshsales and ActiveCampaign all keep it off their free or entry plans. Claritia has no lead scoring, but its form calculations that add up points from answers are on the free plan.
 
 ### What is the difference between rule-based and predictive lead scoring?
 
@@ -346,6 +341,6 @@ A clear action at each level: hot leads go to a rep with a meeting offered, warm
 
 Pick the tool that matches where your leads already live, and check that scoring is on the plan you'd buy. Then write a short model and connect each score to an action.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form that qualifies each lead and books the good fits with the right rep.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form that collects the answers your score needs and sends them to your CRM.
 
-You can also read [what lead scoring is](/blog/what-is-lead-scoring) or see how Claritia routing works.
+You can also read [what lead scoring is](/blog/what-is-lead-scoring) or see how Claritia forms work.

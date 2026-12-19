@@ -10,7 +10,7 @@ A small B2B team can't afford to waste the visitors it already gets, yet most si
 
 Inbound lead generation covers the full path from a buyer finding you to a meeting on your calendar. Each step can leak leads, and the steps after the form are often the easiest to fix.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to turn inbound visitors into booked meetings with a form that opens the right rep's calendar.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to turn inbound visitors into leads with a form that starts a follow-up email and sends each lead to your CRM, with 250 submissions a month free.
 
 This guide covers the channels that bring inbound leads, the form that captures them, speed to lead, booking and follow-up.
 
@@ -19,7 +19,7 @@ This guide covers the channels that bring inbound leads, the form that captures 
 - Inbound lead generation brings buyers to you, then turns their interest into a conversation.
 - Pick two or three channels you can keep up, such as search, useful content and referrals, instead of trying them all.
 - Keep the form short, keep the campaign data, and route each lead to one owner.
-- Speed to lead matters most. Letting the lead book inside the form removes the wait.
+- Speed to lead matters most. A reply that goes out the moment the form is sent removes the wait.
 - Tools that help: [Claritia](/), [HubSpot](https://www.hubspot.com/), [OptinMonster](https://optinmonster.com/) and [Unbounce](https://unbounce.com/).
 
 ## What is inbound lead generation?
@@ -90,7 +90,7 @@ Speed to lead is the time between a lead reaching out and your team responding. 
 
 Ways to shorten it:
 
-- **Let the lead book inside the form.** The calendar opens the moment they submit, so there is nothing to wait for.
+- **Reply the moment they submit.** An automatic email with the next step, such as a link to book a call, means there is nothing to wait for.
 - **Route automatically.** Rules give each lead an owner the second it arrives.
 - **Alert the owner.** A message in Slack or Teams with the lead's answers.
 - **Nudge slow reps.** If a lead sits untouched, someone should hear about it.
@@ -102,9 +102,7 @@ The old way: the lead fills in a form, a rep emails a few times, the lead picks 
 
 The better way: the form ends on the right person's calendar. The lead's name and email are already filled in. They pick a time, get a confirmation with a calendar invite, and you see the booking with their answers.
 
-![A form's thank-you screen that opens the right rep's calendar](/assets/blog/ui/ui-meetings-thank-you-screen.webp)
-
-*In Claritia, the thank-you screen opens the right rep's calendar as soon as the form is sent.*
+Claritia has no booking of its own. On Starter and up, a form can send people to your scheduling tool's booking page as soon as they finish, and the follow-up email can carry the same link.
 
 A few things to set up:
 
@@ -124,9 +122,7 @@ Not every lead books, and not every booked lead shows up. Follow-up catches both
 - **A no-show follow-up.** A short note with the reschedule link.
 - **A thank-you after the meeting.** With the next step you agreed on.
 
-![What runs after a booking: a confirmation, then reminders a day and an hour before](/assets/blog/ui/ui-meetings-after-booking.webp)
-
-*Claritia sends a confirmation with the invite, then reminders a day and an hour before the meeting.*
+In Claritia, each form submission can start an email workflow. It can send an email right away, wait a day, then branch on whether the lead clicked your booking link.
 
 Keep follow-up short and in your own voice. Stop it as soon as the lead books or replies.
 
@@ -143,11 +139,11 @@ Keep follow-up short and in your own voice. Stop it as soon as the lead books or
 
 ### Claritia
 
-[Claritia](/) is a forms, scheduling and follow-up app built for small B2B teams that want every lead from their website to reach the right rep and book a meeting before they leave the page.
+[Claritia](/) is one platform for email, social, forms and campaigns. For inbound, each form answer starts a follow-up email workflow and sends the lead to your CRM.
 
-It builds forms from a sentence or one of 840 templates, opens the right person's calendar the moment the form is sent, routes each lead by its answers, and drafts follow-up emails in your brand's voice for you to approve.
+Tia, its AI agent, builds forms from a sentence or by reading your website, and drafts the follow-up emails in your brand's voice. You approve before anything goes out. You can also start from one of 840 templates.
 
-Its forms come with hidden fields and spam protection on every plan. On Starter, leads go to your CRM, Slack sends an alert, and a follow-up goes out the next day until the lead books. On Pro, routing by answer and round robin decide who takes each lead.
+Its forms come with hidden fields and spam protection on every plan. On Starter, leads go to your CRM and Slack sends an alert with the answers. On Pro, each lead can go to the right person based on its answers, with a log of why. It has no built-in meeting booking, so you use a scheduling tool next to it.
 
 ### HubSpot
 
@@ -185,7 +181,7 @@ Paid ads and referrals can bring leads within days. Search and content take long
 
 ### What is speed to lead?
 
-Speed to lead is how fast your team responds after a lead reaches out. The faster the response, the more likely the lead still cares. Letting leads book inside the form is the fastest response there is.
+Speed to lead is how fast your team responds after a lead reaches out. The faster the response, the more likely the lead still cares. An automatic email that goes out the moment the form is sent is the fastest response there is.
 
 ### What is the best inbound lead generation strategy for a small B2B team?
 
@@ -197,8 +193,8 @@ Inbound leads are usually warmer, while outbound lets you pick exactly who to re
 
 ## Get started
 
-Start with a short form that routes each lead and opens the right calendar on the spot, so every good lead reaches a person fast.
+Start with a short form that sends each lead to one owner and starts a follow-up email on the spot, so every good lead hears from you fast.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first inbound lead form and book your first meeting today.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first inbound lead form and send each lead to your CRM, with 250 submissions a month free.
 
 You can also browse [lead generation templates](/templates/category/lead-generation) to start from a ready-made form.

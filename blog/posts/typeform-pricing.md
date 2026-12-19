@@ -10,7 +10,7 @@ Typeform pricing is based on responses. Each plan gives you a set number of form
 
 The free plan adds to the confusion. It exists, but it's small, and many people only find its limit after they've shared a form.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to get 250 form submissions a month on the free plan, with conditional logic and meeting booking included.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to get 250 form submissions a month on the free plan, with conditional logic and calculations included.
 
 Below is every Typeform plan, what the free plan leaves out, the extra costs and when another tool may fit better.
 
@@ -20,7 +20,7 @@ Below is every Typeform plan, what the free plan leaves out, the extra costs and
 - Paid plans are Basic at $28 a month billed yearly ($39 monthly), Plus at $56 ($79), Business at $91 ($129) and Growth Flow at $266 ($379).
 - Each plan has a monthly response limit: 100 on Basic, 1,000 on Plus and 10,000 on Business and Growth Flow.
 - Removing Typeform branding starts on Plus. Salesforce, drop-off analysis and conversion tracking start on Business.
-- If you want more free responses and forms that book meetings, [Claritia](/) gives you 250 submissions a month for $0.
+- If you want more free responses and forms that start follow-up emails, [Claritia](/) gives you 250 submissions a month for $0.
 
 ## Is Typeform free?
 
@@ -132,11 +132,11 @@ Typeform also stops at the form. If your goal is to book a meeting with each lea
 
 If Typeform's response limits don't fit your traffic, we compared other tools in [the best Typeform alternatives](/blog/best-typeform-alternatives).
 
-[Claritia](/) is one of them. It's a forms and meetings tool for small teams. The lead fills in the form, and the right person's calendar opens before they leave the page.
+[Claritia](/) is one of them. It's one platform for email, social, forms and campaigns. The lead fills in the form, a follow-up email workflow starts, and the lead goes to your CRM.
 
-- **Free:** $0 for 1 seat and 250 submissions a month, with unlimited forms, conditional logic, calculations, file uploads, hidden fields and booking inside forms.
+- **Free:** $0 for 1 seat and 250 submissions a month, with unlimited forms, conditional logic, calculations, file uploads, hidden fields and 1,000 workflow emails.
 - **Starter:** $15 a seat a month ($12 billed yearly). Adds 2,000 submissions, Stripe payments, e-signatures, redirects and HubSpot.
-- **Pro:** $39 a seat a month ($31 billed yearly). Adds 5,000 submissions, routing by answer and removes Claritia branding.
+- **Pro:** $39 a seat a month ($31 billed yearly). Adds 5,000 submissions, sending each lead to the right person by its answers, and removes Claritia branding.
 - **Business:** $79 a seat a month ($63 billed yearly). Adds unlimited submissions, partial answers, drop-off by question and Salesforce.
 
 ![A Claritia quote form that prices options as people answer and takes a deposit with Stripe](/assets/blog/ui/ui-forms-catering-quote.webp)
@@ -173,8 +173,8 @@ Growth Flow has a 14-day free trial that needs a credit card. On other plans, yo
 
 ## Get started
 
-If you want more free responses and forms that end in a booked meeting, you can start on Claritia's free plan. Describe your form to Tia, the AI form builder, or pick a template.
+If you want more free responses and forms that start a follow-up on their own, you can start on Claritia's free plan. Describe your form to Tia, the AI form builder, or pick a template.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first form and book your first meeting today.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first form today and get 250 submissions a month at no cost.
 
 You can also browse our [form templates](/templates) or compare plans on the [pricing page](/pricing).

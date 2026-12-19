@@ -10,7 +10,7 @@ You built a Typeform that people finish. The answers pile up in Typeform's resul
 
 It doesn't have to work like that. Typeform has its own HubSpot app that sends each response straight into your CRM as a contact, and can also fill in a company and a deal. It works on every Typeform plan, including Free, and with HubSpot's free CRM.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to send each form answer to HubSpot and book the meeting with the right rep before the lead leaves the page.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to send each form answer to HubSpot and start a follow-up email the moment the lead hits send.
 
 Below: what the integration does, what you need on each side, how to connect it step by step, and how to fix the usual problems.
 
@@ -20,7 +20,7 @@ Below: what the integration does, what you need on each side, how to connect it 
 - It creates or updates HubSpot contacts, companies and deals from each response. You map each question to a HubSpot property.
 - It works on all Typeform plans, including Free, and with HubSpot Free. Typeform Free only takes 10 responses a month, though.
 - It sends answers. It doesn't book a meeting or follow up, so anything after submit has to be built in HubSpot.
-- If you want the lead to book right after the form, [Claritia](/) can take Typeform answers or replace the form, then send the contact to HubSpot on its Starter plan.
+- If you want follow-up email to start right after the form, [Claritia](/) can take Typeform answers or replace the form, then send the contact to HubSpot on its Starter plan.
 
 ## What the integration does
 
@@ -137,30 +137,26 @@ Submit again with the same email and check that the contact was updated, not cop
 
 ## Another way: Claritia
 
-[Claritia](/) is a forms, scheduling and follow-up app built for small B2B teams that want every lead from their website to reach the right rep and book a meeting before they leave the page.
+[Claritia](/) is one platform for email, social, forms and campaigns. Its forms collect leads and start follow-up email workflows, and each lead can go to HubSpot or another CRM.
 
-It builds forms from a sentence or one of 840 templates, opens the right person's calendar the moment the form is sent, routes each lead by its answers, and drafts follow-up emails in your brand's voice for you to approve.
+It builds forms from a sentence or one of 840 templates. Tia, its AI agent, drafts the follow-up emails in your brand's voice, and you approve them before anything goes out.
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
 You can use it two ways with Typeform and HubSpot.
 
-**Keep your Typeform.** Each Typeform answer comes into Claritia by webhook the moment it's sent, checked with your Typeform secret. It becomes a contact in Claritia, then goes on to HubSpot, your sheets, Slack and email lists, with workflows sending reminders and follow-ups. See the [Typeform integration](/integrations/typeform).
+**Keep your Typeform.** Each Typeform answer comes into Claritia by webhook the moment it's sent, checked with your Typeform secret. From Claritia it goes on to HubSpot, your sheets, Slack and email lists, with workflows sending the follow-up emails. See the [Typeform integration](/integrations/typeform).
 
-**Or rebuild the form in Claritia.** Then the lead books the meeting on the same page, right after the last question. With HubSpot connected, Claritia does the following:
+**Or rebuild the form in Claritia.** Then each answer can start a follow-up email the moment it's sent. With HubSpot connected, Claritia does the following:
 
 - **Contacts without duplicates.** Each fill creates a contact or updates the one with that email, and you pick whether a match is updated. See the [HubSpot integration](/integrations/hubspot).
 - **Every field mapped.** Match each question to a HubSpot contact property.
-- **The owner set for you.** Use the person Claritia's routing picks, or let HubSpot's own rules decide.
+- **The right person.** On Pro and above, each lead can go to the right person by its answers, with a log of why. Or let HubSpot's own rules decide.
 - **Fills on the timeline.** Reps see what the lead asked for on the contact in HubSpot.
 
-![A form's thank-you screen that opens the right rep's calendar](/assets/blog/ui/ui-meetings-thank-you-screen.webp)
+Claritia's free plan takes 250 submissions a month, with conditional logic and multi-page forms included. HubSpot and Typeform answers start on Starter at $15 a seat a month ($12 yearly). Sending each lead to the right person by its answers is on Pro at $39 ($31 yearly). See [pricing](/pricing).
 
-*When a Claritia form is sent, the thank-you screen opens the right rep's calendar.*
-
-Claritia's free plan takes 250 submissions a month, with conditional logic and multi-page forms included. HubSpot, Typeform answers and follow-up the next day until they book start on Starter at $15 a seat a month ($12 yearly). Routing by any answer is on Pro at $39 ($31 yearly). See [pricing](/pricing).
-
-**Cons:** Claritia is a newer tool with a smaller marketplace than Typeform's, and its Zapier and Make apps aren't listed yet. Its HubSpot connection writes contacts, while Typeform's can also fill companies and deals.
+**Cons:** Claritia is a newer tool with a smaller marketplace than Typeform's, and its Zapier and Make apps aren't listed yet. Its HubSpot connection writes contacts, while Typeform's can also fill companies and deals. It has no built-in meeting booking, so use a scheduling tool next to it.
 
 ## Questions
 
@@ -192,6 +188,6 @@ It depends on what you need after submit. Our list of [HubSpot Forms alternative
 
 Connect Typeform to HubSpot, map your email question first, and test with one response before you share the form. Watch your monthly response limit once it's live.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to send each form answer to HubSpot and book the meeting with the right rep before the lead leaves the page.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build forms that send each answer to HubSpot and start a follow-up email, with 250 submissions a month free.
 
 See how Claritia works with [Typeform](/integrations/typeform), or compare [HubSpot Forms alternatives](/blog/best-hubspot-forms-alternatives).

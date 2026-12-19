@@ -10,7 +10,7 @@ Typeform earned its fans. Its one-question-at-a-time layout makes forms feel cal
 
 A good Typeform alternative gives you more for the same money.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build polished forms that end in a booked meeting with the right teammate.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build polished forms that start a follow-up email and send each lead to your CRM, with 250 submissions a month free.
 
 Below, we compare 8 Typeform alternatives by price, response limits and features, with the pros and cons of each.
 
@@ -20,7 +20,7 @@ Below, we compare 8 Typeform alternatives by price, response limits and features
 - Every tool below includes more responses on its first paid plan, and several have large free plans.
 - Check three things first: how many responses you get for the money, how many teammates can work on forms, and what happens after submit.
 - Top picks: [Claritia](/), [Fillout](https://www.fillout.com/), [Tally](https://tally.so/), [Paperform](https://paperform.co/), [Jotform](https://www.jotform.com/), [Zoho Forms](https://www.zoho.com/forms/), [Cognito Forms](https://www.cognitoforms.com/) and [SurveyMonkey](https://www.surveymonkey.com/).
-- Pick [Claritia](/) if you want each form to end in a booked meeting, and keep your Typeform answers flowing while you move.
+- Pick [Claritia](/) if you want each form to start a follow-up email, and keep your Typeform answers flowing while you move.
 
 ## What is a Typeform alternative?
 
@@ -51,7 +51,7 @@ Price is only part of it. These five checks tell you more:
 
 | Tool | Best for | Free plan | Paid from | Responses on first paid plan |
 |---|---|---|---|---|
-| [Claritia](/) | Forms that book meetings | Unlimited forms, 250 submissions a month | $12 a seat a month, billed yearly | 2,000 a month |
+| [Claritia](/) | Forms that start follow-up email | Unlimited forms, 250 submissions a month | $12 a seat a month, billed yearly | 2,000 a month |
 | [Fillout](https://www.fillout.com/) | Most free responses | 1,000 responses a month | $15 a month, billed yearly | 2,000 a month |
 | [Tally](https://tally.so/) | Low cost at volume | Unlimited forms and submissions (fair use) | $24 a month | Unlimited (fair use) |
 | [Paperform](https://paperform.co/) | Page-style forms | 30 submissions a month | $49 a month, billed yearly | Unlimited (fair use) |
@@ -62,11 +62,11 @@ Price is only part of it. These five checks tell you more:
 
 ## 1. Claritia
 
-[Claritia](/) is a forms, scheduling and follow-up app built for small B2B teams that want every lead from their website to reach the right rep and book a meeting before they leave the page.
+[Claritia](/) is one platform for email, social, forms and campaigns. Each form answer starts a follow-up email workflow and sends the lead to your CRM.
 
-It builds forms from a sentence or one of 840 templates, opens the right person's calendar the moment the form is sent, routes each lead by its answers, and drafts follow-up emails in your brand's voice for you to approve.
+You can build a form from a sentence or one of 840 templates. Tia, its AI agent, drafts the follow-up emails in your brand's voice, and you approve them before anything goes out.
 
-The forms still look polished, and more happens after submit. A visitor picks a time with the right teammate and gets a confirmation email with a calendar invite.
+The forms can show one question at a time like Typeform, and more happens after submit. A visitor's answers can start a follow-up email and land in your CRM.
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
@@ -74,11 +74,11 @@ The forms still look polished, and more happens after submit. A visitor picks a 
 
 ### Key features
 
-- **Booking inside the form:** The right teammate's calendar opens as soon as the form is sent, with Google Calendar and Outlook on every plan.
+- **Follow-up after submit:** Each form fill can start an email workflow, with waits and branches on answers.
 - **Tia, the AI form builder:** Tia drafts a form from one plain sentence, so rebuilding your Typeform forms goes fast.
 - **Typeform answers:** Starter takes in answers from Typeform, so your old forms can keep running while you move. See the [Typeform connection](/integrations/typeform).
 - **Styles and templates:** 18 form styles and 840 templates, with your own brand from Starter.
-- **Routing:** On Pro, route by any answer to a meeting and a person.
+- **Right person for each lead:** On Pro, a lead can go to the right person by its answers, with a log of why.
 - **High limits:** 2,000 submissions a month on Starter, and unlimited on Business.
 
 ![Claritia reading a website's colors, font, buttons and fields to style a form](/assets/blog/ui/ui-forms-read-from-acme-com.webp)
@@ -87,7 +87,7 @@ The forms still look polished, and more happens after submit. A visitor picks a 
 
 ### Pros
 
-- **One step from form to meeting:** The visitor fills in the form and books a time in the same flow.
+- **One step from form to follow-up:** The visitor fills in the form and gets your first email.
 - **Logic for free:** Conditional logic and calculations are on every plan.
 - **Seat pricing:** Every teammate in your workspace is a seat.
 
@@ -96,6 +96,7 @@ The forms still look polished, and more happens after submit. A visitor picks a 
 - **Newer tool:** Its app marketplace and community are smaller than Typeform's.
 - **No Zapier or Make apps yet:** They're on the way and are yet to be listed.
 - **No mobile app:** You build forms and read answers in the browser.
+- **No built-in meeting booking:** Use a scheduling tool next to it.
 
 ### Price and plans
 
@@ -103,7 +104,7 @@ You can start on the free plan with no card. Paid plans are priced per seat, and
 
 - **Free:** $0 for 1 seat and 250 submissions a month.
 - **Starter:** $15 a seat a month ($12 billed yearly), with 2,000 submissions a month. Adds your own brand and answers from Typeform.
-- **Pro:** $39 a seat a month ($31 billed yearly), with 5,000 submissions a month. Adds round robin and routing by answer.
+- **Pro:** $39 a seat a month ($31 billed yearly), with 5,000 submissions a month. Adds follow-up emails from your own domain and no Claritia branding.
 - **Business:** $79 a seat a month ($63 billed yearly), with unlimited submissions. Adds partial answers and drop-off by question.
 
 ## 2. Fillout
@@ -339,7 +340,7 @@ It summarizes results with charts and AI-sorted themes for open answers, and it 
 
 ## Which Typeform alternative should you pick?
 
-- If you want your forms to book meetings, pick [Claritia](/). It also takes in Typeform answers while you switch.
+- If you want your forms to start a follow-up email, pick [Claritia](/). It also takes in Typeform answers while you switch.
 - If you want the most free responses and seats, pick [Fillout](https://www.fillout.com/).
 - If price is the main reason you're leaving, pick [Tally](https://tally.so/).
 - If you need unlimited users, pick [Paperform](https://paperform.co/) or [Fillout](https://www.fillout.com/).
@@ -349,11 +350,11 @@ It summarizes results with charts and AI-sorted themes for open answers, and it 
 
 ### What is the best Typeform alternative?
 
-For small teams that want forms to lead to meetings, Claritia is the best alternative. For form building alone on a budget, Fillout and Tally are good picks.
+For small teams that want forms to lead to follow-up, Claritia is the best alternative. For form building alone on a budget, Fillout and Tally are good picks.
 
 ### Is there a free Typeform alternative?
 
-Yes. Tally has unlimited forms and submissions for free under fair use. Fillout gives you 1,000 responses a month. Claritia's free plan includes 250 submissions a month and meeting booking.
+Yes. Tally has unlimited forms and submissions for free under fair use. Fillout gives you 1,000 responses a month. Claritia's free plan includes 250 submissions a month and follow-up email workflows.
 
 ### Why is Typeform so expensive?
 
@@ -361,7 +362,7 @@ Typeform prices each plan by response limits and users. Basic is $28 a month bil
 
 ### Can you keep Typeform while moving to Claritia?
 
-Yes. On Starter, Claritia takes in answers from Typeform. You can keep old forms live and book meetings from their answers. Then rebuild each form in Claritia when you're ready.
+Yes. On Starter, Claritia takes in answers from Typeform. You can keep old forms live while their answers come into Claritia. Then rebuild each form in Claritia when you're ready.
 
 ### Which Typeform alternative is cheapest?
 
@@ -371,6 +372,6 @@ Tally's free plan covers most needs at $0. For a paid plan, Claritia Starter is 
 
 You can rebuild a Typeform form in minutes with Tia, or start from a [form template](/templates).
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first form and book your first meeting today.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first form and send your first follow-up email today.
 
 You can also see how the [Typeform connection](/integrations/typeform) keeps answers flowing while you move.

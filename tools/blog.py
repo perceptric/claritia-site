@@ -5,8 +5,8 @@ A post is a Markdown file in blog/posts/<slug>.md that starts with a few lines b
     ---
     title: How to route demo requests to the right rep
     description: One or two sentences for search results and link previews.
-    category: Routing
-    kind: meeting            # the cover's scene: form, meeting, workflow, integration, route, robin or logic
+    category: Forms
+    kind: form               # the cover's scene: form, meeting, workflow, integration, route, robin or logic
     date: 2026-11-06
     author: Vincent Nguyen
     logo: /assets/logos/hubspot.svg   # integration covers only
@@ -215,7 +215,7 @@ def index(posts: list) -> str:
     head = f"""    <section class="pd-hero bl-hero" aria-labelledby="bl-h">
       
       <h1 id="bl-h">Notes on forms, booking and follow-up</h1>
-      <p class="sub">How small teams turn visitors into booked meetings, from the people who build Claritia.</p>
+      <p class="sub">Guides on forms, email follow-up and campaigns, from the people who build Claritia.</p>
     </section>"""
     if posts:
         cats = sorted({p["category"] for p in posts})

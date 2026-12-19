@@ -20,7 +20,7 @@ Below, we compare 8 AI form builders by what their AI does, what they cost and w
 - Some also rebuild a form from a PDF or a screenshot, and a few use AI to help you read the answers.
 - Check three things first: whether the AI can edit the form after the draft, how many AI uses your plan includes, and what the form can do once the draft is done.
 - Top picks: [Claritia](/), [Typeform](https://www.typeform.com/), [Jotform](https://www.jotform.com/), [Fillout](https://www.fillout.com/), [Tally](https://tally.so/), [Paperform](https://paperform.co/), [Zoho Forms](https://www.zoho.com/forms/) and [Google Forms](https://www.google.com/forms/about/).
-- Pick [Claritia](/) if you want an AI-built form that books a meeting with the right person.
+- Pick [Claritia](/) if you want an AI-built form that starts a follow-up email and sends each lead to your CRM.
 
 ## What is an AI form builder?
 
@@ -51,7 +51,7 @@ Most AI builders make a decent first draft. These five checks tell them apart:
 
 | Tool | Best for | Free plan | Paid from | What the AI does |
 |---|---|---|---|---|
-| [Claritia](/) | AI forms that book meetings | Yes, with 100 AI credits | $12 a seat a month, billed yearly | Tia builds a form from a plain sentence |
+| [Claritia](/) | AI forms that start follow-up | Yes, with 100 AI credits | $12 a seat a month, billed yearly | Tia builds a form from a plain sentence |
 | [Typeform](https://www.typeform.com/) | AI across building and analysis | Yes, with a low response cap | $28 a month, billed yearly | Builds from a prompt and analyzes answers |
 | [Jotform](https://www.jotform.com/) | A free AI generator | Yes, 5 forms and 100 submissions | $34 a month, billed yearly | Builds from a prompt and edits through chat |
 | [Fillout](https://www.fillout.com/) | AI that reads your PDFs | Yes, 1,000 responses a month | $15 a month, billed yearly | Builds from a prompt or a PDF and edits in plain words |
@@ -62,11 +62,11 @@ Most AI builders make a decent first draft. These five checks tell them apart:
 
 ## 1. Claritia
 
-[Claritia](/) is a forms, scheduling and follow-up app built for small B2B teams that want every lead from their website to reach the right rep and book a meeting before they leave the page.
+[Claritia](/) is one platform for email, social, forms and campaigns. Its forms collect leads and start follow-up email workflows, and each lead can go to your CRM.
 
-It builds forms from a sentence or one of 840 templates, opens the right person's calendar the moment the form is sent, routes each lead by its answers, and drafts follow-up emails in your brand's voice for you to approve.
+It builds forms from a sentence or one of 840 templates. Each submission can start an email workflow, and Tia drafts the follow-up emails in your brand's voice for you to approve.
 
-Tia, its AI form builder, works on every plan. The forms it makes can use conditional logic and book a meeting inside the form, so the lead goes from answers to a booked time in one step.
+Tia, its AI form builder, works on every plan. The forms it makes can use conditional logic and page skips. On Starter and above, each answer can go straight to your CRM.
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
@@ -75,26 +75,23 @@ Tia, its AI form builder, works on every plan. The forms it makes can use condit
 ### Key features
 
 - **Tia, the AI form builder:** Builds a form from a plain sentence on every plan, the free one included.
-- **Edits after the draft:** Tia adds and fixes questions, and it can write a meeting's text.
+- **Edits after the draft:** Tia adds and fixes questions, and it can read your website to build a form.
 - **AI credits on every plan:** 100 on Free, 500 on Starter, 2,000 on Pro and 5,000 on Business. A small change is 1 credit, and a whole new form is 10.
-- **Booking inside the form:** The form Tia builds can book a meeting with the right person in the same flow.
+- **Follow-up after the form:** Each submission can start an email workflow, with waits and branches on the answers.
 - **Conditional logic:** Add logic and step skips to the form Tia builds, on any plan.
 - **Templates and styles:** 840 form templates and 18 form styles if you would rather start from a design.
-
-![Tia building a demo request form from one sentence](/assets/blog/ui/ui-forms-tia.webp)
-
-*Tia turns one sentence into a demo request form.*
 
 ### Pros
 
 - **AI on the free plan:** Tia and 100 AI credits come with the free plan.
-- **One step from form to meeting:** The lead fills in the form and books a time in the same flow.
+- **One step from form to follow-up:** A submission can start a follow-up email and reach your CRM right away.
 - **Seat pricing:** Every teammate in your workspace is a seat.
 
 ### Cons
 
 - **Newer tool:** Its app marketplace and community are smaller than the big names.
 - **No native mobile app:** There is no app for phones yet.
+- **No meeting booking:** There is no built-in booking. Use a scheduling tool next to it.
 
 ### Price and plans
 
@@ -102,8 +99,8 @@ You can start on the free plan with no card. Paid plans are priced per seat, and
 
 - **Free:** $0 for 1 seat, 250 submissions a month and 100 AI credits.
 - **Starter:** $15 a seat a month ($12 billed yearly). Adds 500 AI credits, HubSpot, e-signatures and Stripe payments.
-- **Pro:** $39 a seat a month ($31 billed yearly). Adds 2,000 AI credits, round robin and routing by answer.
-- **Business:** $79 a seat a month ($63 billed yearly). Adds 5,000 AI credits, Salesforce, partial answers and owner first.
+- **Pro:** $39 a seat a month ($31 billed yearly). Adds 2,000 AI credits, follow-up emails from your own domain and sending each lead to the right person by its answers.
+- **Business:** $79 a seat a month ($63 billed yearly). Adds 5,000 AI credits, Salesforce and partial answers.
 
 ## 2. Typeform
 
@@ -345,7 +342,7 @@ Its "Help me create a form" tool, powered by Gemini, drafts a form or quiz from 
 
 ## Which AI form builder should you pick?
 
-- If you want an AI-built form that books meetings with the right person, pick [Claritia](/).
+- If you want an AI-built form that starts follow-up email and sends each lead to your CRM, pick [Claritia](/).
 - If you want AI to help read your answers as well as build the form, pick [Typeform](https://www.typeform.com/).
 - If you have old PDF forms to bring online, pick [Fillout](https://www.fillout.com/) or [Zoho Forms](https://www.zoho.com/forms/).
 - If you want AI edits on a free plan with no submission cap, pick [Tally](https://tally.so/).
@@ -377,6 +374,6 @@ Look past the first draft. Check how many AI uses your plan includes and what ha
 
 Describe your form in one sentence and let Tia build it.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first form with Tia and book your first meeting today.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first form with Tia, with 250 submissions a month free.
 
 You can also see [Claritia forms](/products/forms) or compare plans on the [pricing page](/pricing).

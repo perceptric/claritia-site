@@ -1,8 +1,8 @@
 ---
 title: Inbound vs Outbound Leads: Key Differences, With Examples (2026)
 description: Inbound vs outbound leads explained: who reaches out first, how warm each lead is, what each costs in time, and how a small B2B team can handle both well.
-category: Routing
-kind: route
+category: Forms
+kind: form
 date: 2026-11-18
 ---
 
@@ -10,7 +10,7 @@ Small B2B teams hear two kinds of advice. One camp says to write content and let
 
 The difference between inbound and outbound leads comes down to who makes the first move. That one fact changes how warm the lead is, how fast you need to act and what your team spends its time on.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to make sure every inbound lead reaches the right rep and books a meeting on the spot.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build forms that start a follow-up email and send each inbound lead to your CRM, with 250 submissions a month free.
 
 Below, we compare the two side by side, with examples, and cover how to handle each.
 
@@ -52,10 +52,6 @@ For a closer look at the first kind, read what an inbound lead is.
 5. **They book a meeting.** Ideally right after the form, before they leave your site.
 
 The work happens before and after the lead arrives. Before, you make your business easy to find. After, you make sure no lead waits. Our guide to [inbound lead generation](/blog/inbound-lead-generation) covers both.
-
-![A Claritia form that asks for team size and ends on a time picker](/assets/blog/ui/ui-forms-preview.webp)
-
-*A Claritia form asks for team size, then lets the lead pick a time without leaving the page.*
 
 ## How outbound leads work
 
@@ -132,15 +128,11 @@ Most teams end up with both. The bigger gain often comes from handling inbound w
 
 ### Claritia
 
-[Claritia](/) is a forms, scheduling and follow-up app for small B2B teams. It gets each website lead to the right rep and booked into a meeting before they leave the page.
+[Claritia](/) is one platform for email, social, forms and campaigns. Its forms collect inbound leads, start follow-up email workflows and send each lead to your CRM.
 
-It builds forms from a sentence or one of 840 templates, opens the right person's calendar the moment the form is sent, routes each lead by its answers, and drafts follow-up emails in your brand's voice for you to approve.
+Tia, its AI agent, builds a form from one sentence or by reading your website, and drafts the follow-up emails in your brand's voice. You approve before anything goes out. You can also start from one of 840 templates.
 
-It covers the inbound side. Routing by answers to the right meeting and person is on Pro. On Starter, leads go to HubSpot, Pipedrive, Attio and other CRMs, and a follow-up goes out the next day until the lead books. See Claritia routing.
-
-![Claritia thank-you screen that opens the right rep's calendar right after the form is sent](/assets/blog/ui/ui-meetings-thank-you-screen.webp)
-
-*After the form is sent, Claritia opens the right rep's calendar on the thank-you screen.*
+It covers the inbound side. On Starter, leads go to HubSpot, Pipedrive, Attio and other CRMs. On Pro, each lead can go to the right person based on its answers, with a log of why. It has no built-in meeting booking, so you use a scheduling tool next to it.
 
 ### lemlist
 
@@ -188,8 +180,8 @@ Yes. Many small teams use outbound to start conversations and inbound to keep a 
 
 ## Get started
 
-Whatever your mix, inbound leads are the ones you can't keep waiting. Route each one to the right rep and let them book the meeting while they're still on your site.
+Whatever your mix, inbound leads are the ones you can't keep waiting. Give each one an owner and send a follow-up while they still care.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form that routes inbound leads and books the meeting on the spot.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form that starts a follow-up email and sends each inbound lead to your CRM.
 
-You can also read about lead qualification or see how Claritia meetings work.
+You can also read about lead qualification or see how [Claritia forms](/products/forms) work.

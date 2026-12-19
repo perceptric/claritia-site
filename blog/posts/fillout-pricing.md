@@ -10,7 +10,7 @@ Fillout prices its plans by responses. Every plan, even the free one, lets you a
 
 That makes Fillout cheaper than most form builders for a team. It also means your response count and a few key features decide your plan.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form with conditional logic that books the meeting before the person leaves the page.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form with conditional logic that starts a follow-up email and sends each lead to your CRM.
 
 Below, we walk through every plan on Fillout.com's pricing page, what the free plan leaves out, the costs to watch and when another tool may fit better.
 
@@ -20,7 +20,7 @@ Below, we walk through every plan on Fillout.com's pricing page, what the free p
 - Paid plans are Starter at $15 a month billed yearly ($19 monthly), Pro at $40 ($49) and Business at $75 ($89). Yearly billing saves 20%.
 - Responses go from 1,000 a month on Free to 2,000 on Starter, 5,000 on Pro and unlimited on Business.
 - Removing all branding starts on Pro. Partial submissions, drop-off rates and a custom domain start on Business. Salesforce needs the Team bundle at $250 a month billed yearly.
-- If you want forms that book a meeting with the right person and follow up, [Claritia](/) has booking inside forms on its free plan.
+- If you want forms that start follow-up emails on their own, [Claritia](/) has email workflows on its free plan.
 
 ## Is Fillout free?
 
@@ -131,24 +131,20 @@ Starter is a good step for $15 a month billed yearly if you want spam protection
 
 Business at $75 a month billed yearly is worth it when you run lead forms and need partial submissions, drop-off data and your own domain. Add the Conversion Kit only if you'll use enrichment and abandonment recovery, since it doubles the price.
 
-Fillout is a weaker fit if you need Salesforce on a budget, or if every form should end with a meeting booked with the right rep. It has scheduling forms, but sending each lead to a person by their answers and following up until they book takes more setup.
+Fillout is a weaker fit if you need Salesforce on a budget, since it starts on the Team bundle at $250 a month billed yearly.
 
 ## Fillout alternatives
 
 If Fillout's plans don't fit, we compared other options in [the best Typeform alternatives](/blog/best-typeform-alternatives), and if you want to pay nothing, see [the best free form builders](/blog/best-free-form-builder).
 
-[Claritia](/) is one of them. It's a forms and meetings tool for small B2B teams. The lead fills in the form, and the right person's calendar opens before they leave the page.
+[Claritia](/) is one of them. It's one platform for email, social, forms and campaigns. Each form answer starts a follow-up email workflow and sends the lead to your CRM. Tia, its AI agent, builds forms from a sentence and drafts the emails, and you approve before anything goes out.
 
-![A Claritia form that asks team size and ends on a time picker](/assets/blog/ui/ui-forms-preview.webp)
-
-*A Claritia form asks its questions, then ends on open times with the right person.*
-
-- **Free:** $0 for 1 seat and 250 submissions a month, with unlimited forms, conditional logic, calculations, file uploads, hidden fields and booking inside forms.
+- **Free:** $0 for 1 seat and 250 submissions a month, with unlimited forms, conditional logic, calculations, file uploads, hidden fields and a follow-up email workflow.
 - **Starter:** $15 a seat a month ($12 billed yearly). Adds 2,000 submissions, Stripe payments, e-signatures, redirects and HubSpot.
-- **Pro:** $39 a seat a month ($31 billed yearly). Adds 5,000 submissions, routing by answer, round robin and removes Claritia branding.
+- **Pro:** $39 a seat a month ($31 billed yearly). Adds 5,000 submissions, follow-up emails from your own domain, sending each lead to the right person by its answers, and removes Claritia branding.
 - **Business:** $79 a seat a month ($63 billed yearly). Adds unlimited submissions, partial answers, drop-off by question, your own domain and Salesforce.
 
-To be fair, Fillout gives more free responses than Claritia (1,000 a month against 250), and Fillout charges a flat fee while Claritia charges per seat. It's a newer tool with a smaller app marketplace, and its Zapier and Make apps aren't listed yet. See all [form features](/products/forms).
+To be fair, Fillout gives more free responses than Claritia (1,000 a month against 250), and Fillout charges a flat fee while Claritia charges per seat. It's a newer tool with a smaller app marketplace, and its Zapier and Make apps aren't listed yet. It has no built-in meeting booking, so you'd use a scheduling tool next to it. See all [form features](/products/forms).
 
 ## Questions
 
@@ -178,8 +174,8 @@ Yes, but only on the Team bundle and Enterprise. HubSpot, Airtable, Google Sheet
 
 ## Get started
 
-If you want forms that end in a booked meeting with the right person, you can start on Claritia's free plan. Describe your form to Tia, the AI form builder, or pick one of 840 templates.
+If you want forms that start a follow-up email and send each lead to your CRM, you can start on Claritia's free plan. Describe your form to Tia, the AI form builder, or pick one of 840 templates.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first form and book your first meeting today.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first form and send your first follow-up email, with 250 submissions a month free.
 
 You can also browse our [form templates](/templates) or compare plans on the [pricing page](/pricing).
