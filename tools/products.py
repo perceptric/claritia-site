@@ -49,7 +49,7 @@ def card(title, body, note=""):
 
 TIA = f"""<div class="chat" style="margin-top:0">
       <div class="bubble">Build a demo request form that books a call with sales</div>
-      <div class="tia"><span class="tia-av">{I("spark", "i s12")}</span>Tia built your form</div>
+      <div class="tia"><span class="tia-av">{I("spark", "i s12")}</span>Claritia built your form</div>
       <div class="steps">
         <div>{I("check", "i s14")}Added 8 questions over 2 pages</div>
         <div>{I("check", "i s14")}Linked the Sales demo meeting</div>
@@ -219,7 +219,7 @@ def page(slug, title, desc, main, ld=""):
 
 
 FORMS_FAQ = [
-    ("What is an online form builder?", "An online form builder is a tool for making forms in your browser and putting them on your website, with no code. With Claritia you describe the form in a sentence, Tia builds it, and every answer is saved and sent to the tools you use."),
+    ("What is an online form builder?", "An online form builder is a tool for making forms in your browser and putting them on your website, with no code. With Claritia you describe the form in a sentence, it builds it, and every answer is saved and sent to the tools you use."),
     ("Is Claritia's online form builder free?", "You can try it free for 30 days with no card. The trial has unlimited forms, the AI form builder, conditional logic and 250 submissions. Paid plans start at $49 a month and add more submissions, payments and integrations."),
     ("How do I add a form to my website?", "Paste one line of code into any page, or follow the guides for Webflow, WordPress and Framer. The form can sit in the page or open as a popup, a slide-in, a corner button or a side tab."),
     ("Can I use Claritia instead of Google Forms?", "Yes. Paste a Google Form's edit link and its questions come over as a draft in Claritia. Your Google Form stays as it is, and the import works on every plan."),
@@ -244,7 +244,7 @@ MEETINGS_GUIDES = [("appointment-scheduling-google-calendar", "Appointment sched
 def forms_page():
     shot = app("app.tryclaritia.com/forms", "Forms",
                f'<b>Demo request</b>{tabs(["Build", "Submissions", "Share", "Settings"], "Build")}<span class="pd-main__end"><span class="tag tag--green">Live</span><span class="pd-pill">Publish</span></span>',
-               card("Tia", TIA) + card("Preview", FORM, "Midnight style"))
+               card("Claritia", TIA) + card("Preview", FORM, "Midnight style"))
     hogan = rows([
         f'<span class="grow"><b>Priya Raman</b><small>2 to 10, Germany</small></span>{person("LK")}<span class="tag tag--green">Booked</span>',
         f'<span class="grow"><b>Jonas Weber</b><small>51 or more, United States</small></span>{person("MO")}<span class="tag tag--green">Booked</span>',
@@ -266,18 +266,18 @@ def forms_page():
              '<span class="pd-label">Embed</span><div class="pd-code">&lt;script src="https://app.tryclaritia.com/forms/v1.js" async&gt;&lt;/script&gt;\n&lt;claritia-form form-id="demo-request"&gt;&lt;/claritia-form&gt;</div>'
              '<span class="pd-label">Shows as</span><div class="pd-tabs"><span class="is-on">In the page</span><span>Popup</span><span>Slide in</span><span>Corner button</span><span>Side tab</span></div>')
     main = (
-        frame(hero("form", "Forms", "The online form builder that turns visitors into leads", "Describe the form you need and Tia builds it in your brand, with pages, logic, prices and payments, and the meeting booked at the end. Put it on any website with one line of code.", ("See all templates", "/templates"), shot))
+        frame(hero("form", "Forms", "The online form builder that turns visitors into leads", "Describe the form you need and Claritia builds it in your brand, with pages, logic, prices and payments, and the meeting booked at the end. Put it on any website with one line of code.", ("See all templates", "/templates"), shot))
         + frame(then_now("Instead of a form tool, a scheduler and a spreadsheet, one place for every lead", "Each answer, booking and follow-up stays on the same record.",
                          [("form", "Build the form in one tool", "Copy and paste"), ("cal", "Send a booking link by email", "Half never book"), ("table", "Paste answers into a sheet", "By hand"), ("mail", "Write each follow-up", "Often late")],
-                         [("spark", "Tia builds the form", "In minutes"), ("cal", "The calendar is the last page", "Booked on the page"), ("table", "Every answer saved and synced", "On its own"), ("mail", "Follow-ups go out", "On time")]))
+                         [("spark", "Claritia builds the form", "In minutes"), ("cal", "The calendar is the last page", "Booked on the page"), ("table", "Every answer saved and synced", "On its own"), ("mail", "Follow-ups go out", "On time")]))
         + frame(features("Everything you need to turn a visit into a lead", [
-            ("Describe it, and Tia builds it", "Say what the form is for. Tia asks what's missing, writes the questions and pages, links a meeting and drafts the follow-ups. Change anything by asking.", None, card("Tia", TIA)),
+            ("Describe it, and Claritia builds it", "Say what the form is for. Claritia asks what's missing, writes the questions and pages, links a meeting and drafts the follow-ups. Change anything by asking.", None, card("Claritia", TIA)),
             ("Logic, prices and payments", "Show a question only when an earlier answer calls for it. Price every option as people answer, and take a payment or a deposit with Stripe.", "Payments on Growth", card("Catering quote", price, "Example")),
-            ("It looks like your website", "Tia reads your site and copies its colors, fonts, buttons and fields. Or start from one of 18 styles.", None, card("Read from acme.com", brand)),
+            ("It looks like your website", "Claritia reads your site and copies its colors, fonts, buttons and fields. Or start from one of 18 styles.", None, card("Read from acme.com", brand)),
             ("Every answer, ready to use", "Each fill is saved with the page and campaign it came from, then sent to HubSpot, Salesforce, Google Sheets, Slack or your email list.", None, card("Submissions", hogan, "Example data")),
         ]))
         + frame(how("From one sentence to live in minutes", [
-            ("Describe the form", "Tell Tia who it's for and what it needs to ask. Or pick one of 840 templates."),
+            ("Describe the form", "Tell Claritia who it's for and what it needs to ask. Or pick one of 840 templates."),
             ("Make it yours", "Your style, your logic, your thank-you screen and the meeting it books."),
             ("Share it or put it on your site", "A link, a QR code, or one line of code for any website."),
             ("Watch the leads come in", "Answers land in Submissions and in the tools you connect."),
@@ -287,7 +287,7 @@ def forms_page():
         + frame(faq(FORMS_FAQ))
         + cta()
     )
-    return page("/products/forms", "Online Form Builder for Your Website, Free to Start · Claritia", f"Claritia is an online form builder for your website. Describe a form and Tia builds it in your brand, with logic, payments and booking. {len(tpl.T)} free templates.", main, faq_ld(FORMS_FAQ))
+    return page("/products/forms", "Online Form Builder for Your Website, Free to Start · Claritia", f"Claritia is an online form builder for your website. Describe a form and Claritia builds it in your brand, with logic, payments and booking. {len(tpl.T)} free templates.", main, faq_ld(FORMS_FAQ))
 
 
 # Meetings ----------------------------------------------------------------------------------------------------------
@@ -387,17 +387,17 @@ def routing_page():
 # The index ------------------------------------------------------------------------------------------------------------
 
 def index_page():
-    items = [("01", "forms", "Forms", "Describe a form and Tia builds it in your brand, with pages, logic, prices and payments.")]
+    items = [("01", "forms", "Forms", "Describe a form and Claritia builds it in your brand, with pages, logic, prices and payments.")]
     trio = "".join(f'<a href="/products/{k}"><b>{n}</b><h2>{t}</h2><p>{esc(line)}</p><em>See {t} {I("arrow", "i s14 arr")}</em></a>' for n, k, t, line in items)
     main = frame(f"""    <section class="pd-hero" aria-labelledby="pp-h" style="padding-bottom:40px">
       
       <h1 id="pp-h">From first click to follow-up</h1>
-      <p class="sub">Forms that turn visitors into leads, then email and social posts that follow up, run by Tia.</p>
+      <p class="sub">Forms that turn visitors into leads, then email and social posts that follow up, run by Claritia.</p>
       <div class="pd-ctas"><a class="btn btn--primary btn--lg" href="{APP}/signup">Start free trial {I("arrow", "i s14 arr")}</a><a class="btn btn--ghost btn--lg" href="/pricing">See pricing</a></div>
       <p class="pd-note">30-day free trial. No card needed.</p>
       <div class="pd-trio">{trio}</div>
     </section>""") + cta()
-    return page("/products", "Product · Claritia", "Claritia's products: forms that turn visitors into leads, then email and social posts that follow up, run by Tia.", main)
+    return page("/products", "Product · Claritia", "Claritia's products: forms that turn visitors into leads, then email and social posts that follow up, run by Claritia.", main)
 
 
 if __name__ == "__main__":

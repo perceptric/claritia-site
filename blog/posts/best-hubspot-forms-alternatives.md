@@ -68,7 +68,7 @@ Price matters, but it's rarely the reason a switch goes wrong. These five checks
 
 [Claritia](/) is one platform for email, social, forms and campaigns. Each form answer starts a follow-up email workflow and sends the lead to HubSpot.
 
-Tia, its AI agent, builds a form from a sentence or reads your website to build one. You can also start from one of 840 templates. Tia drafts the follow-up emails in your brand's voice, and you approve them before anything goes out.
+Claritia builds a form from a sentence or reads your website to build one. You can also start from one of 840 templates. Claritia drafts the follow-up emails in your brand's voice, and you approve them before anything goes out.
 
 Its forms send leads to HubSpot on the Growth plan, and the HubSpot connection works both ways. A workflow can send a follow-up email right after submit and another one a few days later.
 

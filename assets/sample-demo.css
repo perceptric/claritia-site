@@ -1,4 +1,4 @@
-/* The animated demo on /sample: five stages, each the Claritia app with Tia's chat, then the real screen where the
+/* The animated demo on /sample: five stages, each the Claritia app with its chat, then the real screen where the
    work lands. Timing comes from data-at / data-off (assets/sample.js). The other apps' own colors live here as
    variables, so their screens look like the real thing. */
 
@@ -66,7 +66,7 @@
 .k-spark { display: grid; place-items: center; width: 52px; height: 52px; margin-bottom: 10px; border-radius: 14px; background: var(--green-100); color: var(--green-strong); }
 .k-spark .i { width: 24px; height: 24px; }
 
-/* Tia's chat */
+/* The chat */
 .k-tia { display: flex; flex-direction: column; min-width: 0; border-radius: var(--r-lg); background: var(--surface); box-shadow: 0 30px 60px -28px rgba(8,100,68,.35), 0 0 0 1px rgba(0,0,0,.06); overflow: hidden; }
 .k-tia__top { display: flex; gap: 16px; min-height: 44px; padding: 0 16px; border-bottom: 1px solid var(--line-light); }
 .k-tia__tab { display: flex; align-items: center; color: var(--meta); box-shadow: inset 0 -2px 0 transparent; }

@@ -49,7 +49,7 @@ images, no footnotes, no nested lists).
 
 ## Facts: Claritia (use only these; never add features)
 
-- One platform for email, social, forms and campaigns. Tia, the AI agent, plans campaigns and drafts emails, social
+- One platform for email, social, forms and campaigns. Claritia plans campaigns and drafts emails, social
   posts, forms and landing pages in your brand voice. Sending, scheduling and publishing wait for an owner to approve.
 - Forms: unlimited forms on every plan, one question at a time or multi-page, 15 field types, file uploads,
   conditional logic and page skips, calculations and formulas, hidden fields (UTM tags, page, referrer), pre-fill from
@@ -57,7 +57,7 @@ images, no footnotes, no nested lists).
   Starter adds e-signatures, Stripe payments, PayPal and Square, redirect on completion, custom brand. Pro adds
   follow-up emails from your own domain and no Claritia branding. Business adds partial answers, drop-off by
   question, your own domain for forms.
-- Tia builds a form from one plain sentence, or reads your website to build one, and adds or fixes questions.
+- Claritia builds a form from one plain sentence, or reads your website to build one, and adds or fixes questions.
 - Follow-up: each submission can start an email workflow. Workflows start from a form, a link click, a new person on a
   list, an app event, a Stripe payment or a Shopify order. Steps: emails, waits, branches on answers or clicks, A/B
   splits, Slack, Microsoft Teams or Discord messages, webhooks. Workflow emails a month: Free 1,000, Starter 10,000,

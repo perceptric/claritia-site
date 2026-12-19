@@ -138,7 +138,7 @@ If your form's job is to start follow-up with each new lead, look at one more op
 
 ## A third option: Claritia
 
-[Claritia](/) is one platform for email, social, forms and campaigns. Each answer to a Claritia form can start a follow-up email workflow and go to your CRM. Tia, its AI agent, drafts the emails, and you approve them before they go out. See [Claritia Forms](/products/forms).
+[Claritia](/) is one platform for email, social, forms and campaigns. Each answer to a Claritia form can start a follow-up email workflow and go to your CRM. Claritia drafts the emails, and you approve them before they go out. See [Claritia Forms](/products/forms).
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
@@ -147,7 +147,7 @@ How it compares with both:
 - **From Google Forms:** [Import a Google Form](/integrations/google-forms) on every plan by pasting its edit link. Questions, options and required fields come across, and your Google Form isn't changed.
 - **From Typeform:** On Growth, Claritia takes in answers from [Typeform](/integrations/typeform), so your old forms keep working while you move.
 - **In the 30-day free trial:** Unlimited forms, 250 submissions, conditional logic, calculations and hidden fields for UTM tags.
-- **Your brand:** Custom brand on Growth, and Tia can dress a form in your site's look on Pro.
+- **Your brand:** Custom brand on Growth, and Claritia can dress a form in your site's look on Pro.
 
 ![Claritia reading a website's colors, font, buttons and fields to style a form](/assets/blog/ui/ui-forms-read-from-acme-com.webp)
 

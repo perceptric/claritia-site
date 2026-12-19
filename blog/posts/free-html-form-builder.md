@@ -67,9 +67,9 @@ Prices checked November 2026.
 
 [Claritia](/) is one platform for email, social, forms and campaigns. Its forms put leads from your website into follow-up email workflows and send each one to your CRM.
 
-It builds forms from a sentence or one of 840 templates. Tia, its AI agent, drafts the follow-up emails in your brand's voice, and nothing goes out until you approve.
+It builds forms from a sentence or one of 840 templates. Claritia drafts the follow-up emails in your brand's voice, and nothing goes out until you approve.
 
-Tia, the AI form builder, drafts the form, and you paste one script tag into your page to show it inline, as a popup or as a side tab. The end can be a thank-you screen, or a redirect to your own page on Growth and above.
+Claritia's AI form builder drafts the form, and you paste one script tag into your page to show it inline, as a popup or as a side tab. The end can be a thank-you screen, or a redirect to your own page on Growth and above.
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 

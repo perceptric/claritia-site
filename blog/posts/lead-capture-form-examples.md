@@ -257,7 +257,7 @@ The rule of thumb: the more the lead wants from you, the more you can ask. For t
 
 [Claritia](/) is one platform for email, social, forms and campaigns. Each form answer starts a follow-up email workflow and sends the lead to your CRM.
 
-Tia, its AI agent, builds a form from one sentence or by reading your website, and adds or fixes questions. It also drafts the follow-up emails in your brand's voice, and you approve before anything goes out.
+Claritia builds a form from one sentence or by reading your website, and adds or fixes questions. It also drafts the follow-up emails in your brand's voice, and you approve before anything goes out.
 
 Every example above starts as a free template. Logic, calculations, hidden fields, spam protection and follow-up email workflows are on every plan. Stripe deposits, redirects to a booking page and integrations with CRMs, Slack and email tools start on Growth. On Pro, each lead can go to the right person by its answers. Claritia has no built-in meeting booking, so you use a scheduling tool next to it.
 

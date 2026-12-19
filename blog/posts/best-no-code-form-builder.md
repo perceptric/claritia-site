@@ -65,7 +65,7 @@ Prices checked November 2026.
 
 [Claritia](/) is one platform for email, social, forms and campaigns. Each form answer starts a follow-up email workflow and sends the lead to your CRM.
 
-Tia, its AI agent, builds a form from one sentence or reads your website to build one. You can also start from one of 840 templates. Tia drafts the follow-up emails in your brand's voice, and you approve them before anything goes out.
+Claritia builds a form from one sentence or reads your website to build one. You can also start from one of 840 templates. Claritia drafts the follow-up emails in your brand's voice, and you approve them before anything goes out.
 
 Conditional logic, page skips, calculations and a follow-up email workflow are on every plan. On paid plans, the same form can take a Stripe payment, send the lead to your CRM or sheet, and post a note in Slack.
 
@@ -78,7 +78,7 @@ Conditional logic, page skips, calculations and a follow-up email workflow are o
 - **Logic and math for free:** Show-if logic, page skips, calculations and formulas on every plan.
 - **Hidden fields:** Keep UTM tags, the page and the referrer with each answer.
 - **Payments:** Take a payment or a deposit with Stripe, from Growth.
-- **AI form builder:** Tia builds a form from one sentence, or reads your website to build one.
+- **AI form builder:** Claritia builds a form from one sentence, or reads your website to build one.
 - **Follow-ups:** Each submission can start an email workflow with waits and branches on answers, with 1,000 emails in the free trial and 10,000 a month on Growth.
 - **Lead owners:** On Pro, send each lead to the right person based on its answers, with a log of why.
 - **Integrations:** Webhooks and CSV on every plan. HubSpot, Pipedrive, [Google Sheets](/integrations/google-sheets), Slack and more from Growth.

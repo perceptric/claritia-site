@@ -10,7 +10,7 @@ Typing every question into Google Forms by hand is slow. You think up the questi
 
 AI can write the first draft in seconds. You have three ways to get it: Google's own Gemini inside Google Forms, an add-on from the Google Workspace Marketplace, or an AI form builder that sends every answer to Google Sheets the same way Google Forms does.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to describe your form in one sentence, let Tia build it, and send each answer to Google Sheets.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to describe your form in one sentence, let Claritia build it, and send each answer to Google Sheets.
 
 Below, we go through each one, from the prompt to a tested form that puts its answers in a sheet.
 
@@ -95,8 +95,8 @@ An AI form builder drafts the whole form from your prompt, in its own editor. Yo
 In [Claritia](/), it works like this:
 
 1. Sign up for free and go to **Forms**.
-2. Describe the form to Tia, Claritia's AI form builder, in one sentence.
-3. Ask Tia to add or fix questions, or edit them yourself.
+2. Describe the form to Claritia's AI form builder in one sentence.
+3. Ask Claritia to add or fix questions, or edit them yourself.
 4. Add logic and a thank-you screen at the end.
 5. On Starter, open the form's **Sync** tab, add Google Sheets and pick a sheet.
 
@@ -150,11 +150,11 @@ Forms can be shared by email, link, or embed. Responses show up as live charts, 
 
 ### Claritia
 
-[Claritia](/) is one platform for email, social, forms and campaigns. Tia, its AI agent, builds forms from a sentence, and each answer can start a follow-up email workflow.
+[Claritia](/) is one platform for email, social, forms and campaigns. Claritia builds forms from a sentence, and each answer can start a follow-up email workflow.
 
-You can also start from one of 840 templates. Tia drafts the follow-up emails in your brand's voice, and you approve them before anything goes out.
+You can also start from one of 840 templates. Claritia drafts the follow-up emails in your brand's voice, and you approve them before anything goes out.
 
-Tia comes with 100 AI credits in the 30-day free trial, and a whole new form uses 10. Google Forms import is free, and the Google Sheets integration starts on Growth at $39 a month, billed yearly.
+Claritia comes with 100 AI credits in the 30-day free trial, and a whole new form uses 10. Google Forms import is free, and the Google Sheets integration starts on Growth at $39 a month, billed yearly.
 
 ### Fillout
 
@@ -206,6 +206,6 @@ Yes. Claritia imports a Google Form from its edit link on every plan, the free t
 
 Let AI write the first draft from a clear prompt. Add the logic and the sheet yourself. If the form is for leads, give it a next step too, like a meeting to book.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form with Tia and send answers to Google Sheets, free for 30 days.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form with Claritia and send answers to Google Sheets, free for 30 days.
 
 You can also see the [Google Forms import](/integrations/google-forms) or browse 840 free [form templates](/templates).

@@ -57,7 +57,7 @@ Prices checked November 2026.
 
 | Tool | Best for | Free plan | Paid from | Editor style |
 |---|---|---|---|---|
-| [Claritia](/) | Forms that start follow-up | 30-day free trial, 250 submissions | $39 a month, billed yearly | Describe it to Tia, then edit by hand or by asking |
+| [Claritia](/) | Forms that start follow-up | 30-day free trial, 250 submissions | $39 a month, billed yearly | Describe it to Claritia, then edit by hand or by asking |
 | [Jotform](https://www.jotform.com/) | A template for every need | 5 forms, 100 submissions a month | $34 a month, billed yearly | Drag and drop with widgets |
 | [Fillout](https://www.fillout.com/) | A big free allowance | 1,000 responses a month | $15 a month, billed yearly | Drag and drop or AI |
 | [WPForms](https://wpforms.com/) | WordPress sites | WPForms Lite | $49.50 for the first year | Drag and drop inside WordPress |
@@ -70,9 +70,9 @@ Prices checked November 2026.
 
 [Claritia](/) is one platform for email, social, forms and campaigns. Its forms collect leads and start follow-up email workflows, and each lead can go to your CRM.
 
-It builds forms from a sentence or one of 840 templates. Tia, its AI agent, also drafts the follow-up emails, and you approve them before anything goes out.
+It builds forms from a sentence or one of 840 templates. Claritia also drafts the follow-up emails, and you approve them before anything goes out.
 
-It works differently from a classic drag and drop builder. Tia, the AI form builder, writes the questions and pages from your sentence. Then you change anything by hand or by asking Tia.
+It works differently from a classic drag and drop builder. Claritia's AI form builder writes the questions and pages from your sentence. Then you change anything by hand or by asking Claritia.
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
@@ -80,7 +80,7 @@ It works differently from a classic drag and drop builder. Tia, the AI form buil
 
 ### Key features
 
-- **Tia, the AI form builder:** Builds a form from a plain sentence, and adds or fixes questions when you ask.
+- **Claritia's AI form builder:** Builds a form from a plain sentence, and adds or fixes questions when you ask.
 - **15 field types:** Including file uploads, on every plan.
 - **Pages and logic:** Multi-page forms, show-if logic, page skips and calculations on every plan.
 - **840 templates and 18 styles:** Start from a real form in your field. See the [form templates](/templates).

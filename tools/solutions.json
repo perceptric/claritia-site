@@ -8,10 +8,10 @@
     "short": "One place for every campaign",
     "icon": "users",
     "title": "Claritia for marketing teams | Claritia",
-    "desc": "Plan campaigns, write emails and posts, collect leads and see results in one place. Tia drafts the work and your team approves it.",
+    "desc": "Plan campaigns, write emails and posts, collect leads and see results in one place. Claritia drafts the work and your team approves it.",
     "h1": "One place for your",
     "tone": "whole marketing team",
-    "lead": "Plan campaigns, write emails and posts, collect leads and see results together. Tia drafts the work and your team approves it.",
+    "lead": "Plan campaigns, write emails and posts, collect leads and see results together. Claritia drafts the work and your team approves it.",
     "crumb": "Spring launch",
     "ask": "Plan the spring launch and give each task an owner.",
     "tools": 6,
@@ -37,7 +37,7 @@
      ],
      [
       "icon:social|Draft 4 social posts",
-      "icon:spark|Tia",
+      "icon:spark|Claritia",
       "Mar 2",
       "tag:Waiting"
      ],
@@ -64,8 +64,8 @@
      ],
      [
       "users",
-      "Tasks for people and for Tia",
-      "Give each task an owner, a date and a priority. Tasks you give Tia come back for review."
+      "Tasks for people and for Claritia",
+      "Give each task an owner, a date and a priority. Tasks you give Claritia come back for review."
      ],
      [
       "bell",
@@ -132,10 +132,10 @@
     "short": "Marketing without a full team",
     "icon": "flag",
     "title": "Claritia for founders who run their own marketing | Claritia",
-    "desc": "Tell Tia what you want to launch. Claritia plans the campaign, writes the emails and posts, and waits for your OK. Free for 30 days.",
+    "desc": "Tell Claritia what you want to launch. Claritia plans the campaign, writes the emails and posts, and waits for your OK. Free for 30 days.",
     "h1": "Run your marketing",
     "tone": "without a full team",
-    "lead": "Tell Tia what you want to launch. Tia plans it, writes the emails and posts, and waits for your OK. Free for 30 days.",
+    "lead": "Tell Claritia what you want to launch. Claritia plans it, writes the emails and posts, and waits for your OK. Free for 30 days.",
     "crumb": "Launch",
     "ask": "We launch the new plan on Monday. What should we send?",
     "tools": 5,
@@ -190,7 +190,7 @@
      [
       "spark",
       "Start from one line",
-      "Tell Tia the goal. Tia lists the pieces, gives each a date and writes the drafts in your voice."
+      "Tell Claritia the goal. Claritia lists the pieces, gives each a date and writes the drafts in your voice."
      ],
      [
       "globe",
@@ -243,7 +243,7 @@
       "Yes. Try Claritia free for 30 days with no card. The trial has unlimited forms, unlimited teammates and 100 AI credits."
      ],
      [
-      "Will Tia post or send without me?",
+      "Will Claritia post or send without me?",
       "No. Every send, schedule or publish waits for your OK."
      ],
      [
@@ -262,7 +262,7 @@
     "short": "Each client in its own workspace",
     "icon": "users",
     "title": "Claritia for marketing agencies | Claritia",
-    "desc": "Keep each client in its own workspace with its own brand, people and campaigns. Tia drafts the work and the client approves it.",
+    "desc": "Keep each client in its own workspace with its own brand, people and campaigns. Claritia drafts the work and the client approves it.",
     "h1": "Each client in",
     "tone": "its own workspace",
     "lead": "Keep each client's brand, people and campaigns apart. Switch between workspaces, and let clients approve the work.",
@@ -379,7 +379,7 @@
     "desc": "Turn one idea into emails, social posts and landing pages in your brand voice. Plan them on a calendar and send them for approval.",
     "h1": "Turn one idea into",
     "tone": "every piece you need",
-    "lead": "Start from a report, a post or a launch. Tia writes the emails, posts and pages in your voice, and puts them on a calendar.",
+    "lead": "Start from a report, a post or a launch. Claritia writes the emails, posts and pages in your voice, and puts them on a calendar.",
     "crumb": "Spring report",
     "ask": "Turn the spring report into an email, posts and a page.",
     "tools": 4,
@@ -428,7 +428,7 @@
      [
       "pen",
       "One brief, every channel",
-      "Tia writes each piece from your brand voice brief, and keeps to each network's limits."
+      "Claritia writes each piece from your brand voice brief, and keeps to each network's limits."
      ],
      [
       "cal",
@@ -477,20 +477,20 @@
     ],
     "faq": [
      [
-      "Does Tia write in our voice?",
-      "Yes. Tia writes from the voice brief in your brand book, which you can edit."
+      "Does Claritia write in our voice?",
+      "Yes. Claritia writes from the voice brief in your brand book, which you can edit."
      ],
      [
-      "Does Tia make up facts?",
-      "No. Tia never invents numbers or quotes in social posts."
+      "Does Claritia make up facts?",
+      "No. Claritia never invents numbers or quotes in social posts."
      ],
      [
       "Can I publish blog posts?",
       "Not yet. Claritia writes emails, social posts, forms and landing pages."
      ],
      [
-      "Can I edit what Tia wrote?",
-      "Yes. Edit any draft. Tia keeps your edits when it changes the piece later."
+      "Can I edit what Claritia wrote?",
+      "Yes. Edit any draft. Claritia keeps your edits when it changes the piece later."
      ]
     ]
    },
@@ -778,7 +778,7 @@
      [
       "page",
       "Pages and forms that convert",
-      "Tia writes landing pages from one line. Forms have logic, payments and spam checks."
+      "Claritia writes landing pages from one line. Forms have logic, payments and spam checks."
      ],
      [
       "layers",
@@ -950,8 +950,8 @@
       "Yes. Make them the approver on a piece and it waits on their list."
      ],
      [
-      "Does Tia write in each client's voice?",
-      "Yes. Each workspace has its own brand book that Tia writes from."
+      "Does Claritia write in each client's voice?",
+      "Yes. Each workspace has its own brand book that Claritia writes from."
      ]
     ]
    }
@@ -966,7 +966,7 @@
     "short": "Trials, launches and product emails",
     "icon": "grid",
     "title": "Claritia for SaaS marketing | Claritia",
-    "desc": "Plan launches, send emails when people sign up or pay, and collect leads with forms. Tia drafts the work and you approve it.",
+    "desc": "Plan launches, send emails when people sign up or pay, and collect leads with forms. Claritia drafts the work and you approve it.",
     "h1": "Marketing for",
     "tone": "SaaS companies",
     "lead": "Plan launches, send emails when someone signs up or pays, and turn demo requests into leads in your CRM.",
@@ -1018,7 +1018,7 @@
      [
       "flag",
       "Launches in one plan",
-      "Tell Tia what is new. Tia plans the email, the posts and a landing page, each with a date."
+      "Tell Claritia what is new. Claritia plans the email, the posts and a landing page, each with a date."
      ],
      [
       "send",
@@ -1067,7 +1067,7 @@
      ],
      [
       "Are there form templates for SaaS?",
-      "Yes. There are 42 ready-made SaaS forms. Start from one and change it in the editor or ask Tia."
+      "Yes. There are 42 ready-made SaaS forms. Start from one and change it in the editor or ask Claritia."
      ],
      [
       "Does anything go out without approval?",
@@ -1187,7 +1187,7 @@
      ],
      [
       "Are there form templates for ecommerce?",
-      "Yes. There are 21 ready-made ecommerce forms. Start from one and change it in the editor or ask Tia."
+      "Yes. There are 21 ready-made ecommerce forms. Start from one and change it in the editor or ask Claritia."
      ],
      [
       "Does anything go out without approval?",
@@ -1307,7 +1307,7 @@
      ],
      [
       "Are there form templates for agency?",
-      "Yes. There are 24 ready-made agency forms. Start from one and change it in the editor or ask Tia."
+      "Yes. There are 24 ready-made agency forms. Start from one and change it in the editor or ask Claritia."
      ],
      [
       "Does anything go out without approval?",
@@ -1383,7 +1383,7 @@
      [
       "pen",
       "Posts in your voice",
-      "Tia writes LinkedIn posts from your report in the words you use, and you approve each one."
+      "Claritia writes LinkedIn posts from your report in the words you use, and you approve each one."
      ]
     ],
     "works": [
@@ -1418,12 +1418,12 @@
       "Yes. Try Claritia free for 30 days with no card. The trial has unlimited forms, unlimited teammates and 100 AI credits."
      ],
      [
-      "Can Tia write in my voice?",
+      "Can Claritia write in my voice?",
       "Yes. Add your website and Claritia saves your tone and the words you use. Every draft uses them."
      ],
      [
       "Are there form templates for consulting?",
-      "Yes. There are 13 ready-made consulting forms. Start from one and change it in the editor or ask Tia."
+      "Yes. There are 13 ready-made consulting forms. Start from one and change it in the editor or ask Claritia."
      ],
      [
       "Does anything go out without approval?",
@@ -1539,7 +1539,7 @@
      ],
      [
       "Are there form templates for healthcare?",
-      "Yes. There are 20 ready-made healthcare forms. Start from one and change it in the editor or ask Tia."
+      "Yes. There are 20 ready-made healthcare forms. Start from one and change it in the editor or ask Claritia."
      ],
      [
       "Does anything go out without approval?",
@@ -1615,7 +1615,7 @@
      [
       "social",
       "Listings on social",
-      "Tia writes posts for each listing and puts them on the calendar for your approval."
+      "Claritia writes posts for each listing and puts them on the calendar for your approval."
      ]
     ],
     "works": [
@@ -1655,7 +1655,7 @@
      ],
      [
       "Are there form templates for real estate?",
-      "Yes. There are 28 ready-made real estate forms. Start from one and change it in the editor or ask Tia."
+      "Yes. There are 28 ready-made real estate forms. Start from one and change it in the editor or ask Claritia."
      ],
      [
       "Does anything go out without approval?",
@@ -1771,7 +1771,7 @@
      ],
      [
       "Are there form templates for education?",
-      "Yes. There are 48 ready-made education forms. Start from one and change it in the editor or ask Tia."
+      "Yes. There are 48 ready-made education forms. Start from one and change it in the editor or ask Claritia."
      ],
      [
       "Does anything go out without approval?",
@@ -1887,7 +1887,7 @@
      ],
      [
       "Are there form templates for legal?",
-      "Yes. There are 10 ready-made legal forms. Start from one and change it in the editor or ask Tia."
+      "Yes. There are 10 ready-made legal forms. Start from one and change it in the editor or ask Claritia."
      ],
      [
       "Does anything go out without approval?",
@@ -1963,7 +1963,7 @@
      [
       "social",
       "This week's classes",
-      "Tia writes posts for the week's classes and puts them on the calendar."
+      "Claritia writes posts for the week's classes and puts them on the calendar."
      ]
     ],
     "works": [
@@ -1999,11 +1999,11 @@
      ],
      [
       "Can I post the week's classes?",
-      "Yes. Tia drafts the posts and you approve each one before it goes out."
+      "Yes. Claritia drafts the posts and you approve each one before it goes out."
      ],
      [
       "Are there form templates for fitness?",
-      "Yes. There are 20 ready-made fitness forms. Start from one and change it in the editor or ask Tia."
+      "Yes. There are 20 ready-made fitness forms. Start from one and change it in the editor or ask Claritia."
      ],
      [
       "Does anything go out without approval?",
@@ -2229,7 +2229,7 @@
      ],
      [
       "Are there form templates for nonprofit?",
-      "Yes. There are 24 ready-made nonprofit forms. Start from one and change it in the editor or ask Tia."
+      "Yes. There are 24 ready-made nonprofit forms. Start from one and change it in the editor or ask Claritia."
      ],
      [
       "Does anything go out without approval?",
@@ -2295,7 +2295,7 @@
      [
       "social",
       "The week's posts",
-      "Tell Tia what is on this week. Tia writes the posts and puts them on the calendar."
+      "Tell Claritia what is on this week. Claritia writes the posts and puts them on the calendar."
      ],
      [
       "mail",
@@ -2364,10 +2364,10 @@
     "short": "Plan every piece of a launch",
     "icon": "flag",
     "title": "Plan a product or report launch | Claritia",
-    "desc": "Tell Tia what you are launching. Tia plans the emails, posts and landing page, gives each a date, and waits for your OK.",
+    "desc": "Tell Claritia what you are launching. Claritia plans the emails, posts and landing page, gives each a date, and waits for your OK.",
     "h1": "Launch with",
     "tone": "every piece planned",
-    "lead": "Tell Tia what you are launching. Tia plans the emails, posts and landing page, gives each a date and waits for your OK.",
+    "lead": "Tell Claritia what you are launching. Claritia plans the emails, posts and landing page, gives each a date and waits for your OK.",
     "crumb": "Report launch",
     "ask": "We publish our 2027 report on March 3. Plan the launch.",
     "tools": 6,
@@ -2422,7 +2422,7 @@
      [
       "spark",
       "A plan from one line",
-      "Tia lists the pieces, sets the dates and writes each draft in your brand voice."
+      "Claritia lists the pieces, sets the dates and writes each draft in your brand voice."
      ],
      [
       "check",
@@ -2472,7 +2472,7 @@
      ],
      [
       "Can I change the plan?",
-      "Yes. Ask Tia to change a piece, move a date or add a post, or edit it yourself."
+      "Yes. Ask Claritia to change a piece, move a date or add a post, or edit it yourself."
      ],
      [
       "Can I reuse the plan next time?",
@@ -2578,8 +2578,8 @@
     ],
     "faq": [
      [
-      "Can Tia write the workflow for me?",
-      "Yes. Say what should happen in a sentence, and Tia drafts the trigger, steps and emails."
+      "Can Claritia write the workflow for me?",
+      "Yes. Say what should happen in a sentence, and Claritia drafts the trigger, steps and emails."
      ],
      [
       "Can a step depend on what someone did?",
@@ -2601,10 +2601,10 @@
     "short": "A week of posts in one ask",
     "icon": "social",
     "title": "Plan a week of social posts | Claritia",
-    "desc": "Ask Tia for a week of posts. Tia writes them in your brand voice, puts them on the calendar and waits for your approval.",
+    "desc": "Ask Claritia for a week of posts. Claritia writes them in your brand voice, puts them on the calendar and waits for your approval.",
     "h1": "A week of posts",
     "tone": "in one ask",
-    "lead": "Ask Tia for a week of posts. Tia writes them in your brand voice, puts them on the calendar and waits for your approval.",
+    "lead": "Ask Claritia for a week of posts. Claritia writes them in your brand voice, puts them on the calendar and waits for your approval.",
     "crumb": "Next week",
     "ask": "Write next week's posts for LinkedIn and Instagram.",
     "tools": 4,
@@ -2659,7 +2659,7 @@
      [
       "pen",
       "Written in your voice",
-      "Tia uses your saved brand voice and the words you use. Change any post or ask for another try."
+      "Claritia uses your saved brand voice and the words you use. Change any post or ask for another try."
      ],
      [
       "cal",
@@ -2834,7 +2834,7 @@
     "short": "Sign-ups, reminders and follow-up",
     "icon": "cal",
     "title": "Plan webinar sign-ups, reminders and follow-up | Claritia",
-    "desc": "A landing page for sign-ups, reminder emails before the day, posts to fill seats and a follow-up after. Tia plans it all.",
+    "desc": "A landing page for sign-ups, reminder emails before the day, posts to fill seats and a follow-up after. Claritia plans it all.",
     "h1": "Fill your",
     "tone": "next webinar",
     "lead": "A landing page for sign-ups, reminder emails before the day, posts to fill seats and a follow-up after.",
@@ -2892,7 +2892,7 @@
      [
       "page",
       "A sign-up page",
-      "Tia builds a landing page with a sign-up form. Add your webinar link to the confirmation email."
+      "Claritia builds a landing page with a sign-up form. Add your webinar link to the confirmation email."
      ],
      [
       "bell",
@@ -3012,7 +3012,7 @@
      [
       "mail",
       "Win-back emails",
-      "Tia drafts the emails in your brand voice, and you can test two subjects."
+      "Claritia drafts the emails in your brand voice, and you can test two subjects."
      ],
      [
       "shield",
@@ -3162,8 +3162,8 @@
       "Yes. Link tracking shows clicks for each link in each email."
      ],
      [
-      "Can Tia answer questions about results?",
-      "Yes. Ask Tia how a campaign did, and Tia reads the numbers and answers."
+      "Can Claritia answer questions about results?",
+      "Yes. Ask how a campaign did, and Claritia reads the numbers and answers."
      ],
      [
       "Does anything go out without approval?",
@@ -3288,10 +3288,10 @@
     "short": "Free for 30 days",
     "icon": "home",
     "title": "Claritia for solo founders and small businesses | Claritia",
-    "desc": "Try Claritia free for 30 days with unlimited forms. Tia plans your emails and posts and waits for your OK. Growth is $49 a month.",
+    "desc": "Try Claritia free for 30 days with unlimited forms. Claritia plans your emails and posts and waits for your OK. Growth is $49 a month.",
     "h1": "Big marketing for",
     "tone": "a small team",
-    "lead": "Try it free for 30 days with unlimited forms. Tia plans your emails and posts, and nothing goes out until you say yes.",
+    "lead": "Try it free for 30 days with unlimited forms. Claritia plans your emails and posts, and nothing goes out until you say yes.",
     "crumb": "This week",
     "ask": "What should we send this week?",
     "tools": 4,
@@ -3339,8 +3339,8 @@
      ],
      [
       "spark",
-      "Tia does the drafting",
-      "Tia writes emails and posts in your voice. You check them and say yes."
+      "Claritia does the drafting",
+      "Claritia writes emails and posts in your voice. You check them and say yes."
      ],
      [
       "bolt",
@@ -3385,7 +3385,7 @@
      ],
      [
       "What happens when the trial ends?",
-      "Sending waits, Tia stops and new social posts stop until you pick a plan. Forms keep saving every answer, so no lead is lost."
+      "Sending waits, Claritia stops and new social posts stop until you pick a plan. Forms keep saving every answer, so no lead is lost."
      ],
      [
       "How much is Growth?",
@@ -3428,7 +3428,7 @@
       ""
      ],
      [
-      "icon:spark|Tia",
+      "icon:spark|Claritia",
       "4",
       ""
      ]

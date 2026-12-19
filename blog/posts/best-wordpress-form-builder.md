@@ -62,7 +62,7 @@ Start with who will build the forms and where the answers go. Then run five chec
 
 [Claritia](/) is one platform for email, social, forms and campaigns. Its forms collect leads from your website and start follow-up email workflows, and each lead can go to your CRM.
 
-It builds forms from a sentence or one of 840 templates. Tia, its AI agent, drafts the follow-up emails in your brand's voice for you to approve.
+It builds forms from a sentence or one of 840 templates. Claritia drafts the follow-up emails in your brand's voice for you to approve.
 
 It is a hosted tool, so there is no plugin to install or update. You paste one script tag into a Custom HTML block, the form shows on your WordPress page, and each answer can start a follow-up email.
 

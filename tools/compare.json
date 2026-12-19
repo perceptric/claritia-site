@@ -12,7 +12,7 @@
     "desc": "Mailchimp is an email marketing tool priced by contacts. Claritia plans whole campaigns with email, social posts and forms, priced by the emails you send.",
     "h1": "Claritia vs Mailchimp:",
     "tone": "how they differ",
-    "lead": "Mailchimp is an email marketing tool. Claritia plans whole campaigns: email workflows, social posts, forms and landing pages, with Tia doing the first draft.",
+    "lead": "Mailchimp is an email marketing tool. Claritia plans whole campaigns: email workflows, social posts, forms and landing pages, with Claritia doing the first draft.",
     "crumb": "Move",
     "ask": "Which lists came over from Mailchimp?",
     "tools": 2,
@@ -56,7 +56,7 @@
      ],
      [
       "AI agent",
-      "Tia plans a campaign from one line and drafts each piece. You approve before anything goes out",
+      "Claritia plans a campaign from one line and drafts each piece. You approve before anything goes out",
       "AI help for writing and design inside the email tools"
      ],
      [
@@ -152,7 +152,7 @@
     "desc": "HubSpot is a CRM with a marketing suite. Claritia plans campaigns with an AI agent and syncs with HubSpot both ways, so you can keep it as your CRM.",
     "h1": "Claritia vs HubSpot:",
     "tone": "how they differ",
-    "lead": "HubSpot is a CRM with a marketing suite. Claritia plans and runs campaigns with Tia, and syncs with HubSpot both ways so it can stay your CRM.",
+    "lead": "HubSpot is a CRM with a marketing suite. Claritia plans and runs campaigns, and syncs with HubSpot both ways so it can stay your CRM.",
     "crumb": "HubSpot",
     "ask": "Is the HubSpot sync up to date?",
     "tools": 2,
@@ -196,7 +196,7 @@
      ],
      [
       "AI agent",
-      "Tia plans campaigns, writes emails, posts and forms, and waits for your approval",
+      "Claritia plans campaigns, writes emails, posts and forms, and waits for your approval",
       "AI features across its hubs"
      ],
      [
@@ -206,7 +206,7 @@
      ],
      [
       "Getting started",
-      "Start a free trial, add your website, and Tia learns your brand voice",
+      "Start a free trial, add your website, and Claritia learns your brand voice",
       "Check HubSpot's site for setup and onboarding"
      ]
     ],
@@ -222,8 +222,8 @@
      ],
      [
       "spark",
-      "Campaigns with Tia",
-      "Tia plans the emails, posts and pages for a campaign and drafts each one in your voice."
+      "Campaigns with Claritia",
+      "Claritia plans the emails, posts and pages for a campaign and drafts each one in your voice."
      ],
      [
       "users",
@@ -284,7 +284,7 @@
     "short": "Social posts inside whole campaigns",
     "icon": "social",
     "title": "Claritia vs Buffer: how they differ | Claritia",
-    "desc": "Buffer schedules social posts and is priced per channel. Claritia plans posts inside whole campaigns with email and forms, and Tia drafts them.",
+    "desc": "Buffer schedules social posts and is priced per channel. Claritia plans posts inside whole campaigns with email and forms, and drafts them for you.",
     "h1": "Claritia vs Buffer:",
     "tone": "how they differ",
     "lead": "Buffer schedules social posts. Claritia plans posts as part of whole campaigns, next to the emails, forms and pages they point to.",
@@ -341,7 +341,7 @@
      ],
      [
       "Writing posts",
-      "Tia writes posts in your saved brand voice. You approve each one",
+      "Claritia writes posts in your saved brand voice. You approve each one",
       "AI help for writing posts"
      ],
      [

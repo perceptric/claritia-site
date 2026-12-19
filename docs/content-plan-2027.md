@@ -1,6 +1,6 @@
 # Claritia content plan, January to June 2027
 
-Claritia is now an agentic marketing platform with Email and Social at the core. Tia plans a campaign from one prompt, writes the emails and social posts, and nothing goes live until you approve it. Forms and landing pages feed the list.
+Claritia is now an agentic marketing platform with Email and Social at the core. Claritia plans a campaign from one prompt, writes the emails and social posts, and nothing goes live until you approve it. Forms and landing pages feed the list.
 
 The blog has to say the same thing. Today it has 34 live posts, and they are all about forms, lead capture and lead routing. This plan adds 72 pieces over 26 weeks, about 3 a week. Each piece is aimed at a keyword with real search volume and a gap Claritia fills.
 
@@ -39,7 +39,7 @@ Free tools earn links and searches that posts can't. Build these 5 small tools o
 | A4 | 8 Best AI Marketing Platforms, Compared (2027) | ai marketing platform | 1,600 | 47 | Best of |
 | A5 | AI Marketing Automation: How It Works, With Real Campaigns (2027) | ai marketing automation | 480 | 30 | Guide |
 | A6 | Marketing Automation for Small Business: A Plain Guide (2027) | marketing automation for small business | 320 | 22 | Guide |
-| A7 | Marketing Plan Template: A One-Page Plan Tia Can Run (2027) | marketing plan template | 2,400 | 20 | Template |
+| A7 | Marketing Plan Template: A One-Page Plan Claritia Can Run (2027) | marketing plan template | 2,400 | 20 | Template |
 | A8 | 12 Marketing Campaign Examples From Small Teams (2027) | marketing campaign examples | 1,300 | 8 | Examples |
 | A9 | Omnichannel Marketing for Small Teams: Email and Social Together (2027) | omnichannel marketing | 2,400 | 49 | Guide |
 | A10 | How to Approve AI Marketing Before It Goes Live (2027) | ai marketing assistant | 110 | 10 | Thought piece |
@@ -141,14 +141,14 @@ Easy wins come first, the hubs go up early so new posts have somewhere to link, 
 
 Use Claritia to promote its own posts, and show that it works:
 
-- Tia makes a campaign for each post: one email to the list and 5 social posts (LinkedIn, X, Instagram, Threads, Facebook), and they go out once approved.
+- Claritia makes a campaign for each post: one email to the list and 5 social posts (LinkedIn, X, Instagram, Threads, Facebook), and they go out once approved.
 - Each post links the free tool that fits it and ends in a signup banner, like today's posts.
 - Every link carries UTM tags, so Campaigns shows signups by post.
 - Arrowsterr tracks 30 AI search questions, such as "best AI marketing agent for a small business" and "Mailchimp alternative with AI". Check each month whether ChatGPT, Perplexity and Gemini name Claritia.
 
 ## Fix on the site before the first post
 
-- The home page title and description still say "Forms, landing pages, scheduling, email and ads". Change them to Email and Social with Tia.
+- The home page title and description still say "Forms, landing pages, scheduling, email and ads". Change them to Email and Social with Claritia.
 - `/products/meetings` and `/products/routing` sell removed parts. Take them down and send their addresses to `/products`.
 - The blog's description says "Notes on forms, booking and follow-up". Change it to "Notes on email, social and AI marketing for small teams."
 - The blog categories in `blog/BRIEF.md` still list Scheduling and Routing. Change them to Agentic, Email, Social, Forms and Integrations.

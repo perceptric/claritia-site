@@ -12,7 +12,7 @@ Every page says what Claritia does today, in plain words. No made-up customers, 
 - Blog moves into Resources.
 - Book a demo joins the header, as on Arrowsterr.
 
-## 2. Platform menu (4 columns and a Tia card)
+## 2. Platform menu (4 columns and a Claritia card)
 
 | Campaigns | Email | Social | Forms and pages |
 |---|---|---|---|
@@ -22,10 +22,10 @@ Every page says what Claritia does today, in plain words. No made-up customers, 
 | Approvals | List cleaning | Social analytics | Audiences |
 | Results and Google Analytics | Sending domain | Ads accounts | Form templates |
 
-**Tia card** (dark box, like "Meet Zippie"):
-- Title: "Meet Tia". Text: "The AI agent in Claritia. Plans campaigns, email workflows and posts, and waits for your approval."
-- Link: "See every skill" goes to /platform/tia.
-- Under the card, two links: Tia and MCP server.
+**Claritia card** (dark box, like "Meet Zippie"):
+- Title: "Meet Claritia". Text: "The AI agent in Claritia. Plans campaigns, email workflows and posts, and waits for your approval."
+- Link: "See every skill" goes to /platform/ai.
+- Under the card, two links: Claritia and MCP server.
 
 This adds 22 pages, at /platform/<name>.
 
@@ -118,7 +118,7 @@ The "Works with" links go to the integration pages that already exist. This adds
   from the app; the CRM sync stays.
 - The Results page says forms send events to your own Google Analytics. Claritia does not pull reports from GA.
 - The home page MCP box now lists the tools the MCP server has today (forms, emails, results). Campaigns and social
-  are in Tia only.
+  are in Claritia only.
 
 ## 6c. Changes made while building steps 3 to 5
 

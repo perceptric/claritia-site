@@ -1,5 +1,5 @@
 """The animated demo on /sample: five tabs (Campaign, Email, Social, Forms, Results). Each tab is a stage with the
-Claritia app, Tia's chat and, at the end, the real screen where the work lands (Gmail, LinkedIn, Instagram, a website
+Claritia app, its chat and, at the end, the real screen where the work lands (Gmail, LinkedIn, Instagram, a website
 form, HubSpot, Slack, Google Analytics). Timing lives in data attributes, read by assets/sample.js:
   data-at="ms"    shown at this time        data-off="ms"   hidden at this time
   data-type="..." typed out (data-dur ms)   data-clear="ms" emptied at this time
@@ -10,10 +10,10 @@ import html
 esc = lambda s: html.escape(s, quote=True)
 
 SEND = 1600      # the prompt leaves the input
-BUSY = 1900      # Tia starts working
+BUSY = 1900      # Claritia starts working
 VIEW = 2300      # the app switches from empty to the result
-DONE = 4000      # Tia says what it did
-SAY = 4200       # Tia's reply starts typing
+DONE = 4000      # Claritia says what it did
+SAY = 4200       # Claritia's reply starts typing
 
 
 def i(name: str, cls: str = "i") -> str:

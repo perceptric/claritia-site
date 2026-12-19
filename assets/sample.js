@@ -160,7 +160,7 @@
   });
 })();
 
-/* The tour under "Let Tia run it": the step changes as the page scrolls; a click on a step scrolls to it. */
+/* The tour under "Run it in Claritia": the step changes as the page scrolls; a click on a step scrolls to it. */
 (function () {
   var tour = document.querySelector('.sp-tour');
   if (!tour) return;

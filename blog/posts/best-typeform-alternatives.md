@@ -64,18 +64,18 @@ Price is only part of it. These five checks tell you more:
 
 [Claritia](/) is one platform for email, social, forms and campaigns. Each form answer starts a follow-up email workflow and sends the lead to your CRM.
 
-You can build a form from a sentence or one of 840 templates. Tia, its AI agent, drafts the follow-up emails in your brand's voice, and you approve them before anything goes out.
+You can build a form from a sentence or one of 840 templates. Claritia drafts the follow-up emails in your brand's voice, and you approve them before anything goes out.
 
 The forms can show one question at a time like Typeform, and more happens after submit. A visitor's answers can start a follow-up email and land in your CRM.
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and rebuild your first Typeform form from one plain sentence with Tia.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and rebuild your first Typeform form from one plain sentence with Claritia.
 
 ### Key features
 
 - **Follow-up after submit:** Each form fill can start an email workflow, with waits and branches on answers.
-- **Tia, the AI form builder:** Tia drafts a form from one plain sentence, so rebuilding your Typeform forms goes fast.
+- **Claritia's AI form builder:** It drafts a form from one plain sentence, so rebuilding your Typeform forms goes fast.
 - **Typeform answers:** Growth takes in answers from Typeform, so your old forms can keep running while you move. See the [Typeform connection](/integrations/typeform).
 - **Styles and templates:** 18 form styles and 840 templates, with your own brand from Growth.
 - **Right person for each lead:** On Pro, a lead can go to the right person by its answers, with a log of why.
@@ -373,7 +373,7 @@ Tally's free plan covers most needs at $0. For a paid plan, Claritia Growth is $
 
 ## Get started
 
-You can rebuild a Typeform form in minutes with Tia, or start from a [form template](/templates).
+You can rebuild a Typeform form in minutes with Claritia, or start from a [form template](/templates).
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first form and send your first follow-up email today.
 

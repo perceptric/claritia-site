@@ -182,7 +182,7 @@ Jotform says it gives a full refund if you cancel within 30 days of a payment. Y
 
 ## Get started
 
-If you want unlimited forms and a team that can share the work, you can start Claritia's 30-day free trial. Pick a template or describe your form to Tia, the AI form builder, in one sentence.
+If you want unlimited forms and a team that can share the work, you can start Claritia's 30-day free trial. Pick a template or describe your form to Claritia's AI form builder in one sentence.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first form today, with no card needed.
 

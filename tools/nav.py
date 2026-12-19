@@ -68,7 +68,7 @@ PLATFORM = [
     ("Social", "n-social", "/platform/social", "Draft, schedule and answer every post"),
     ("Forms and pages", "n-form", "/platform/forms", "Turn visitors into leads"),
 ]
-TIA = ("Tia", "/platform/tia")
+TIA = ("Claritia AI", "/platform/ai")
 
 # ---------- Solutions: (column, [(name, page, fallback)]) ----------
 WHO = [("Marketing teams", "marketing-teams"), ("Founders", "founders"), ("Agencies", "agencies"), ("Content teams", "content-teams"),
@@ -91,7 +91,7 @@ def tmpl_fallback(slug: str) -> str | None:
 
 
 def platform_panel() -> str:
-    """Laid out like Quotient's: Tia's card on the left, the product pages with one line each on the right."""
+    """Laid out like Quotient's: the Claritia AI card on the left, the product pages with one line each on the right."""
     rows = "".join(f'<a class="pitem pitem--big" href="{p}"><span class="ptile">{i(ic)}</span><span><b>{esc(n)}</b><small>{esc(s)}</small></span></a>'
                    for n, ic, p, s in PLATFORM if exists(p))
     tia = go(TIA[1], "/#demo")

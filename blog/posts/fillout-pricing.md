@@ -137,7 +137,7 @@ Fillout is a weaker fit if you need Salesforce on a budget, since it starts on t
 
 If Fillout's plans don't fit, we compared other options in [the best Typeform alternatives](/blog/best-typeform-alternatives), and if you want to pay nothing, see [the best free form builders](/blog/best-free-form-builder).
 
-[Claritia](/) is one of them. It's one platform for email, social, forms and campaigns. Each form answer starts a follow-up email workflow and sends the lead to your CRM. Tia, its AI agent, builds forms from a sentence and drafts the emails, and you approve before anything goes out.
+[Claritia](/) is one of them. It's one platform for email, social, forms and campaigns. Each form answer starts a follow-up email workflow and sends the lead to your CRM. Claritia builds forms from a sentence and drafts the emails, and you approve before anything goes out.
 
 - **Free trial:** $0 for 30 days, with 1,000 emails, 250 form submissions and 100 AI credits. No card needed.
 - **Growth:** $49 a month ($39 billed yearly). 10,000 emails, 2,000 submissions and 1,000 AI credits a month, plus HubSpot and other CRMs, e-signatures and Stripe payments.
@@ -177,7 +177,7 @@ Yes, but only on the Team bundle and Enterprise. HubSpot, Airtable, Google Sheet
 
 ## Get started
 
-If you want forms that start a follow-up email and send each lead to your CRM, you can start Claritia's 30-day free trial. Describe your form to Tia, the AI form builder, or pick one of 840 templates.
+If you want forms that start a follow-up email and send each lead to your CRM, you can start Claritia's 30-day free trial. Describe your form to Claritia's AI form builder or pick one of 840 templates.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first form and send your first follow-up email, free for 30 days.
 

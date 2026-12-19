@@ -66,7 +66,7 @@ Price is only part of it. Five checks tell you more:
 
 [Claritia](/) is one platform for email, social, forms and campaigns. Each form answer starts a follow-up email workflow and sends the lead to your CRM.
 
-Tia, its AI agent, builds a form from a sentence, or you can start from one of 840 templates. Tia also drafts the follow-up emails in your brand's voice, and you approve them before anything goes out.
+Claritia builds a form from a sentence, or you can start from one of 840 templates. Claritia also drafts the follow-up emails in your brand's voice, and you approve them before anything goes out.
 
 Every plan has unlimited teammates, and the price depends on how many emails you send.
 
@@ -371,7 +371,7 @@ Yes. Claritia takes Stripe, PayPal and Square payments from Growth. Tally and Fi
 
 ### How do you move from Jotform to Claritia?
 
-Pick a matching template or describe the form to Tia in one sentence, then adjust the questions. Embed it with one script tag where your Jotform form used to be.
+Pick a matching template or describe the form to Claritia in one sentence, then adjust the questions. Embed it with one script tag where your Jotform form used to be.
 
 ## Get started
 

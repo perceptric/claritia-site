@@ -35,6 +35,9 @@
 	redir @plat_email https://tryclaritia.com/platform/email/ 301
 	@plat_social path /platform/post-writer /platform/post-writer/ /platform/social-calendar /platform/social-calendar/ /platform/social-inbox /platform/social-inbox/ /platform/social-analytics /platform/social-analytics/
 	redir @plat_social https://tryclaritia.com/platform/social/ 301
+	# The Tia page became the Claritia AI page (Dec 2026).
+	@plat_ai path /platform/tia /platform/tia/
+	redir @plat_ai https://tryclaritia.com/platform/ai/ 301
 	@plat_forms path /platform/landing-pages /platform/landing-pages/ /platform/crm-sync /platform/crm-sync/
 	redir @plat_forms https://tryclaritia.com/platform/forms/ 301
 

@@ -123,7 +123,7 @@ Each example below is a real template you can fill in now. See all of them on th
 
 [Claritia](/) is one platform for email, social, forms and campaigns. Its forms collect leads and start follow-up email workflows, and each lead can go to your CRM.
 
-It builds forms from a sentence or one of 840 templates. Tia, its AI agent, drafts the follow-up emails, and you approve them before they go out.
+It builds forms from a sentence or one of 840 templates. Claritia drafts the follow-up emails, and you approve them before they go out.
 
 Multi-page forms, the progress bar, conditional logic and page skips are on every plan, the free trial included. The end can be a thank-you screen, and each submission can start a follow-up email.
 

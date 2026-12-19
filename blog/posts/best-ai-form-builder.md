@@ -10,7 +10,7 @@ An AI form builder turns a short description into a working form. You type "a qu
 
 Every tool on this list can draft a form from a prompt, so the first draft won't decide much. Look at what comes after. Can you keep editing with the AI? Can it read a PDF you already have, or help you read the answers? And does your plan give you enough AI uses?
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to describe your form in one sentence and let Tia build it, with 100 AI credits in the 30-day free trial.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to describe your form in one sentence and let Claritia build it, with 100 AI credits in the 30-day free trial.
 
 Below, we compare 8 AI form builders by what their AI does, what they cost and where they fall short.
 
@@ -51,7 +51,7 @@ Most AI builders make a decent first draft. These five checks tell them apart:
 
 | Tool | Best for | Free plan | Paid from | What the AI does |
 |---|---|---|---|---|
-| [Claritia](/) | AI forms that start follow-up | 30-day free trial, 100 AI credits | $39 a month, billed yearly | Tia builds a form from a plain sentence |
+| [Claritia](/) | AI forms that start follow-up | 30-day free trial, 100 AI credits | $39 a month, billed yearly | Claritia builds a form from a plain sentence |
 | [Typeform](https://www.typeform.com/) | AI across building and analysis | Yes, with a low response cap | $28 a month, billed yearly | Builds from a prompt and analyzes answers |
 | [Jotform](https://www.jotform.com/) | A free AI generator | Yes, 5 forms and 100 submissions | $34 a month, billed yearly | Builds from a prompt and edits through chat |
 | [Fillout](https://www.fillout.com/) | AI that reads your PDFs | Yes, 1,000 responses a month | $15 a month, billed yearly | Builds from a prompt or a PDF and edits in plain words |
@@ -64,9 +64,9 @@ Most AI builders make a decent first draft. These five checks tell them apart:
 
 [Claritia](/) is one platform for email, social, forms and campaigns. Its forms collect leads and start follow-up email workflows, and each lead can go to your CRM.
 
-It builds forms from a sentence or one of 840 templates. Each submission can start an email workflow, and Tia drafts the follow-up emails in your brand's voice for you to approve.
+It builds forms from a sentence or one of 840 templates. Each submission can start an email workflow, and Claritia drafts the follow-up emails in your brand's voice for you to approve.
 
-Tia, its AI form builder, works on every plan. The forms it makes can use conditional logic and page skips. On Growth and above, each answer can go straight to your CRM.
+Claritia's AI form builder works on every plan. The forms it makes can use conditional logic and page skips. On Growth and above, each answer can go straight to your CRM.
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
@@ -74,16 +74,16 @@ Tia, its AI form builder, works on every plan. The forms it makes can use condit
 
 ### Key features
 
-- **Tia, the AI form builder:** Builds a form from a plain sentence on every plan, the free trial included.
-- **Edits after the draft:** Tia adds and fixes questions, and it can read your website to build a form.
+- **Claritia's AI form builder:** Builds a form from a plain sentence on every plan, the free trial included.
+- **Edits after the draft:** Claritia adds and fixes questions, and it can read your website to build a form.
 - **AI credits on every plan:** 100 in the free trial, 1,000 on Growth, 5,000 on Pro and 15,000 on Scale. A small change is 1 credit, and a whole new form is 10.
 - **Follow-up after the form:** Each submission can start an email workflow, with waits and branches on the answers.
-- **Conditional logic:** Add logic and step skips to the form Tia builds, on any plan.
+- **Conditional logic:** Add logic and step skips to the form Claritia builds, on any plan.
 - **Templates and styles:** 840 form templates and 18 form styles if you would rather start from a design.
 
 ### Pros
 
-- **AI on every plan:** Tia comes with every plan, and the free trial has 100 AI credits.
+- **AI on every plan:** Claritia comes with every plan, and the free trial has 100 AI credits.
 - **One step from form to follow-up:** A submission can start a follow-up email and reach your CRM right away.
 - **Free teammates:** Every plan has unlimited teammates.
 
@@ -367,7 +367,7 @@ Some can. Fillout and Tally both list PDF uploads on their own pages, and Zoho F
 
 ### Will the AI build conditional logic for me?
 
-It depends on the tool. Most AI builders draft the questions first. In Claritia, you can add conditional logic and step skips to the form Tia builds on any plan.
+It depends on the tool. Most AI builders draft the questions first. In Claritia, you can add conditional logic and step skips to the form it builds on any plan.
 
 ### What should I check before picking an AI form builder?
 
@@ -375,8 +375,8 @@ Look past the first draft. Check how many AI uses your plan includes and what ha
 
 ## Get started
 
-Describe your form in one sentence and let Tia build it.
+Describe your form in one sentence and let Claritia build it.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first form with Tia, free for 30 days.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first form with Claritia, free for 30 days.
 
 You can also see [Claritia forms](/products/forms) or compare plans on the [pricing page](/pricing).

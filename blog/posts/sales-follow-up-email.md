@@ -228,7 +228,7 @@ A few rules that apply to all of them:
 
 [Claritia](/) is one platform for email, social, forms and campaigns. Each form answer starts a follow-up email workflow and sends the lead to your CRM.
 
-Tia, its AI agent, builds forms from a sentence or one of 840 templates and drafts follow-up emails in your brand's voice. You approve each one before it goes out.
+Claritia builds forms from a sentence or one of 840 templates and drafts follow-up emails in your brand's voice. You approve each one before it goes out.
 
 Several of the templates above can run as workflows, so they go out at the right time without anyone remembering to send them:
 
@@ -240,7 +240,7 @@ Several of the templates above can run as workflows, so they go out at the right
 
 Emails run up to 1,000 in the 30-day free trial and 10,000 a month on Growth. On Pro, follow-up emails go out from your own domain.
 
-Tia drafts follow-up emails in your brand's voice, and nothing sends until you approve it. Growth is $49 a month ($39 billed yearly) and Pro is $149 ($119 billed yearly), with unlimited teammates on both.
+Claritia drafts follow-up emails in your brand's voice, and nothing sends until you approve it. Growth is $49 a month ($39 billed yearly) and Pro is $149 ($119 billed yearly), with unlimited teammates on both.
 
 Claritia has real limits too. It's a newer tool with a smaller marketplace, and its Zapier and Make apps aren't listed yet. It has no built-in meeting booking, so you use a scheduling tool next to it, and follow-ups after a no-show or a canceled call (templates 3 and 8) come from that tool.
 

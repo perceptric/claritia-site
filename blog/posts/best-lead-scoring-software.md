@@ -64,7 +64,7 @@ Prices checked November 2026.
 
 ## 1. Claritia
 
-[Claritia](/) is one platform for email, social, forms and campaigns. Each form answer starts a follow-up email workflow and sends the lead to your CRM. Tia, its AI agent, builds forms from a sentence or one of 840 templates.
+[Claritia](/) is one platform for email, social, forms and campaigns. Each form answer starts a follow-up email workflow and sends the lead to your CRM. Claritia builds forms from a sentence or one of 840 templates.
 
 Claritia doesn't score leads. It earns its place on this list as the tool that collects what scoring needs: qualifying answers, where each lead came from and a points total from the form. It then sends all of it to the CRM where the scoring happens.
 

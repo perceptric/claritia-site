@@ -63,9 +63,9 @@ Template counts look impressive, but they rarely decide whether a form works for
 
 [Claritia](/) is one platform for email, social, forms and campaigns. Each form answer starts a follow-up email workflow and sends the lead to your CRM.
 
-You can start from a sentence or one of 840 templates. Tia, its AI agent, drafts the follow-up emails in your brand's voice, and you approve them before anything goes out.
+You can start from a sentence or one of 840 templates. Claritia drafts the follow-up emails in your brand's voice, and you approve them before anything goes out.
 
-Tia also writes the form draft from your sentence, or reads your website to build one, and you can always build a form by hand. It fits teams whose forms should turn visitors into leads and start the follow-up.
+Claritia also writes the form draft from your sentence, or reads your website to build one, and you can always build a form by hand. It fits teams whose forms should turn visitors into leads and start the follow-up.
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
@@ -74,14 +74,14 @@ Tia also writes the form draft from your sentence, or reads your website to buil
 ### Key features
 
 - **Unlimited forms for free:** Multi-page forms, conditional logic, calculations and file uploads on every plan.
-- **Tia, the AI form builder:** Describe the form in one plain sentence and Tia drafts it.
+- **Claritia's AI form builder:** Describe the form in one plain sentence and it drafts it.
 - **Templates and styles:** 840 form templates and 18 form styles to start from.
 - **CRM connections:** Send each lead to HubSpot, Pipedrive, Attio and 9 more CRMs.
 - **Follow-up workflows:** Each submission can start an email workflow with waits and branches on answers.
 
 ![Claritia reading acme.com to pick up its colors, font, button style and field style for a form](/assets/blog/ui/ui-forms-read-from-acme-com.webp)
 
-*Tia reads your website and picks up its colors, font, buttons and fields for your form.*
+*Claritia reads your website and picks up its colors, font, buttons and fields for your form.*
 
 ### Pros
 
@@ -401,7 +401,7 @@ It depends on the tool. Jotform plans below Enterprise are single-user, while Fi
 
 ## Get started
 
-Build your first form from one sentence with Tia, or pick one of the [840 templates](/templates).
+Build your first form from one sentence with Claritia, or pick one of the [840 templates](/templates).
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first form and send your first follow-up email today.
 

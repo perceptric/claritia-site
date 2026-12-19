@@ -69,7 +69,7 @@ There are two ways to do this, and both end with the lead in Claritia.
 
 ## Step 2: Build the form in Claritia
 
-Describe the form to Tia, Claritia's AI form builder, in a sentence. For example: "a demo request form for a design agency that asks about budget and timeline." Tia writes the questions and pages. You can also start from one of 840 [form templates](/templates).
+Describe the form to Claritia's AI form builder in a sentence. For example: "a demo request form for a design agency that asks about budget and timeline." Claritia writes the questions and pages. You can also start from one of 840 [form templates](/templates).
 
 Then shape it:
 
@@ -137,7 +137,7 @@ If HubSpot is your CRM, you have four ways to get Webflow form answers into it. 
 
 [Claritia](/) is one platform for email, social, forms and campaigns. Each form answer starts a follow-up email workflow and sends the lead to your CRM.
 
-Tia, its AI agent, builds forms from a sentence and drafts the follow-up emails in your brand's voice. You approve before anything goes out. You can also start from one of 840 templates.
+Claritia builds forms from a sentence and drafts the follow-up emails in your brand's voice. You approve before anything goes out. You can also start from one of 840 templates.
 
 On Webflow, it works with one Embed element, or alongside the form you already have. Pages, logic, the progress bar and a follow-up email workflow are on every plan. HubSpot and Webflow form fills by webhook start on Growth at $49 a month ($39 billed yearly).
 

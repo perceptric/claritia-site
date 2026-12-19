@@ -9,10 +9,10 @@
     "short": "Plan every launch, end to end",
     "icon": "flag",
     "title": "Campaigns: plan, approve and measure every launch | Claritia",
-    "desc": "Plan a launch with Tia, see every email and post on one calendar, approve each piece and see what each campaign brought in.",
+    "desc": "Plan a launch with Claritia, see every email and post on one calendar, approve each piece and see what each campaign brought in.",
     "h1": "One place to plan",
     "tone": "and measure every launch",
-    "lead": "Tell Tia the goal. Claritia plans each piece on one calendar, waits for your OK, and shows what each piece brought in.",
+    "lead": "Tell Claritia the goal. Claritia plans each piece on one calendar, waits for your OK, and shows what each piece brought in.",
     "crumb": "Spring launch",
     "ask": "Plan the launch of our spring report.",
     "tools": 6,
@@ -114,7 +114,7 @@
      {
       "label": "Approvals",
       "h": "Nothing goes out until you say yes",
-      "text": "Tia drafts and plans. Each send, schedule or publish waits for an owner to confirm it, and each piece can have its own approver.",
+      "text": "Claritia drafts and plans. Each send, schedule or publish waits for an owner to confirm it, and each piece can have its own approver.",
       "crumb": "Needs you",
       "ask": "What needs me today?",
       "tools": 2,
@@ -142,7 +142,7 @@
        ],
        [
         "icon:list|Write the FAQ",
-        "Tia finished it, review it",
+        "Claritia finished it, review it",
         "tag:Waiting"
        ],
        [
@@ -263,12 +263,12 @@
     ],
     "faq": [
      [
-      "What does Tia put in a campaign?",
-      "Emails, social posts, forms, landing pages and email workflows, each with a date. Tia also adds the tasks your team needs to do."
+      "What does Claritia put in a campaign?",
+      "Emails, social posts, forms, landing pages and email workflows, each with a date. Claritia also adds the tasks your team needs to do."
      ],
      [
-      "Can Tia send things on its own?",
-      "No. Tia writes drafts and does tasks. Every send, schedule or publish waits for an owner to confirm it."
+      "Can Claritia send things on its own?",
+      "No. Claritia writes drafts and does tasks. Every send, schedule or publish waits for an owner to confirm it."
      ],
      [
       "How does Claritia know where a sign-up came from?",
@@ -296,7 +296,7 @@
     "desc": "Email workflows that follow up on their own, one-time sends with A/B tests, lists and segments, and your own sending domain.",
     "h1": "Email that follows up",
     "tone": "while you work",
-    "lead": "Tia plans each workflow and writes every email in your voice. Send one-time emails to a list and see which links people click.",
+    "lead": "Claritia plans each workflow and writes every email in your voice. Send one-time emails to a list and see which links people click.",
     "crumb": "Report follow-up",
     "ask": "Plan a follow-up for people who download the report.",
     "tools": 4,
@@ -341,7 +341,7 @@
      {
       "label": "One-time sends",
       "h": "Test a few versions, then send the winner",
-      "text": "Write an email with Tia and pick who gets it with a filter. Test up to 4 versions on part of your list, and Claritia sends the winner to the rest.",
+      "text": "Write an email with Claritia and pick who gets it with a filter. Test up to 4 versions on part of your list, and Claritia sends the winner to the rest.",
       "crumb": "April news",
       "ask": "Test two subject lines for the April email.",
       "tools": 3,
@@ -518,7 +518,7 @@
      ],
      [
       "How do I edit an email?",
-      "Ask Tia to change it in plain words, or open it on the email canvas and edit it yourself. The footer with the unsubscribe link is added for you."
+      "Ask Claritia to change it in plain words, or open it on the email canvas and edit it yourself. The footer with the unsubscribe link is added for you."
      ],
      [
       "How is an A/B winner picked?",
@@ -543,10 +543,10 @@
     "short": "Draft, schedule and answer every post",
     "icon": "social",
     "title": "Social: write, schedule and answer posts | Claritia",
-    "desc": "Tia writes a post for each network and puts it on your calendar. Comments come into one inbox, and analytics show what works.",
+    "desc": "Claritia writes a post for each network and puts it on your calendar. Comments come into one inbox, and analytics show what works.",
     "h1": "Write once,",
     "tone": "post everywhere",
-    "lead": "Tia turns one idea into a post for each network and puts it on your calendar. Comments from every account come into one inbox.",
+    "lead": "Claritia turns one idea into a post for each network and puts it on your calendar. Comments from every account come into one inbox.",
     "crumb": "New post",
     "ask": "Turn the report into a LinkedIn post and an X thread.",
     "tools": 2,
@@ -579,7 +579,7 @@
      {
       "label": "Calendar",
       "h": "A week of posts at a glance",
-      "text": "See every post by day, with its status. Approve Tia's drafts in one click and drop new posts into the next free slot.",
+      "text": "See every post by day, with its status. Approve Claritia's drafts in one click and drop new posts into the next free slot.",
       "crumb": "Calendar",
       "ask": "Fill the gaps in next week.",
       "tools": 3,
@@ -759,7 +759,7 @@
      ],
      [
       "Do posts go out by themselves?",
-      "Posts Tia writes wait for your OK. Then they go out at the time you set."
+      "Posts Claritia writes wait for your OK. Then they go out at the time you set."
      ],
      [
       "Does the inbox include direct messages?",
@@ -783,7 +783,7 @@
     "desc": "Build a form or a landing page from one line, put it on your site and send every lead to your CRM. 840 templates to start from.",
     "h1": "Turn visitors",
     "tone": "into leads",
-    "lead": "Describe a form or a page in one line and Tia builds it. Put it on your site and send every lead to your CRM.",
+    "lead": "Describe a form or a page in one line and Claritia builds it. Put it on your site and send every lead to your CRM.",
     "crumb": "Report download",
     "ask": "Build a form to download the spring report.",
     "tools": 2,
@@ -823,7 +823,7 @@
      {
       "label": "Landing pages",
       "h": "Pages with a form, on your own site",
-      "text": "Tia writes the first version from one line and changes it from plain words. Publish it on your own domain, as a path on your site, or as a real WordPress or Shopify page.",
+      "text": "Claritia writes the first version from one line and changes it from plain words. Publish it on your own domain, as a path on your site, or as a real WordPress or Shopify page.",
       "crumb": "Spring report",
       "ask": "Make a page for the spring report with the download form.",
       "tools": 2,
@@ -898,7 +898,7 @@
      {
       "label": "Templates",
       "h": "840 forms to start from",
-      "text": "Pick from 840 templates across 38 industries in 18 styles. Change any of them in the editor, or ask Tia.",
+      "text": "Pick from 840 templates across 38 industries in 18 styles. Change any of them in the editor, or ask Claritia.",
       "crumb": "Templates",
       "ask": "Show me forms for a consulting firm.",
       "tools": 1,
@@ -1030,23 +1030,23 @@
     "anim_alt": "A webinar sign-up form is built from one line, published, filled in, and the lead is sent to HubSpot and Slack."
    },
    {
-    "slug": "tia",
+    "slug": "ai",
     "kind": "product",
-    "name": "Tia",
+    "name": "Claritia AI",
     "short": "The agent that knows your brand",
     "icon": "spark",
-    "title": "Tia, the AI agent in Claritia | Claritia",
-    "desc": "Tia plans campaigns, writes emails and posts, builds forms and reads your results. It remembers your brand and waits for your OK.",
-    "h1": "Meet Tia,",
+    "title": "Claritia AI: the agent that knows your brand | Claritia",
+    "desc": "Claritia AI plans campaigns, writes emails and posts, builds forms and reads your results, in your brand.",
+    "h1": "Meet Claritia AI,",
     "tone": "your marketing agent",
-    "lead": "Tia plans campaigns, writes emails and posts, builds forms and reads your results. It waits for your OK before anything goes out.",
+    "lead": "It plans campaigns, writes emails and posts, builds forms and reads your results, all in your brand.",
     "crumb": "Chat",
     "ask": "What should we do for the spring launch?",
     "tools": 5,
     "say": "I planned 5 pieces and 4 tasks. I remembered your goal of 200 sign-ups. Approve the plan to start.",
     "head": [
      "Skill",
-     "What Tia does"
+     "What it does"
     ],
     "rows": [
      [
@@ -1077,8 +1077,8 @@
     "secs": [
      {
       "label": "Memory",
-      "h": "Tia remembers your brand and your goals",
-      "text": "Tia saves your goals, your audience and what it learns as notes. You can read and change every note on the Notes page.",
+      "h": "It remembers your brand and your goals",
+      "text": "Claritia AI saves your goals, your audience and what it learns as notes. You can read and change every note on the Notes page.",
       "crumb": "Notes",
       "ask": "What do you know about our spring launch?",
       "tools": 1,
@@ -1117,8 +1117,8 @@
      },
      {
       "label": "Tasks",
-      "h": "Give Tia work like a teammate",
-      "text": "Give a campaign task to Tia. It does the work and hands the task back to you for review. A daily check flags late tasks.",
+      "h": "Give it work like a teammate",
+      "text": "Give a campaign task to Claritia AI. It does the work and hands the task back to you for review. A daily check flags late tasks.",
       "crumb": "Needs you",
       "ask": "What needs me today?",
       "tools": 2,
@@ -1146,7 +1146,7 @@
        ],
        [
         "icon:list|Write the FAQ",
-        "Tia finished it, review it",
+        "Done, review it",
         "tag:Waiting"
        ],
        [
@@ -1206,12 +1206,12 @@
      [
       "flag",
       "Works across Claritia",
-      "Tia plans campaigns, writes emails and posts, builds forms and makes segments."
+      "Claritia plans campaigns, writes emails and posts, builds forms and makes segments."
      ],
      [
       "chart",
       "Reads your numbers",
-      "Ask how a campaign did and Tia reads the email, social and campaign results."
+      "Ask how a campaign did and Claritia reads the email, social and campaign results."
      ]
     ],
     "works": [
@@ -1242,23 +1242,23 @@
     ],
     "faq": [
      [
-      "Which AI models does Tia use?",
+      "Which AI models does Claritia AI use?",
       "You can pick Opus 5.5, Sonnet 5.5 or Haiku 5.5. Sonnet 5.5 is the default."
      ],
      [
-      "Does Tia remember things?",
-      "Yes. Tia saves notes about your goals, audience, lessons and facts. You can see and edit them."
+      "Does it remember things?",
+      "Yes. Claritia AI saves notes about your goals, audience, lessons and facts. You can see and edit them."
      ],
      [
-      "Will Tia send anything on its own?",
+      "Will it send anything on its own?",
       "No. Every send, schedule or publish waits for an owner to confirm."
      ],
      [
       "Can I use Claritia from Claude or ChatGPT?",
-      "Yes. Add Claritia as a connector to build forms, read answers, write emails and check email results. Campaigns and social posts stay in Tia inside Claritia for now."
+      "Yes. Add Claritia as a connector to build forms, read answers, write emails and check email results. Campaigns and social posts stay inside Claritia for now."
      ],
      [
-      "Does Tia cost extra?",
+      "Does the AI cost extra?",
       "No. Each plan comes with AI credits: 100 in the free trial, then 1,000, 5,000 or 15,000 a month."
      ]
     ]
@@ -1266,7 +1266,7 @@
   ]
  },
  {
-  "name": "Tia",
+  "name": "Claritia",
   "pages": [
    {
     "slug": "mcp",
@@ -1350,7 +1350,7 @@
      ],
      [
       "Are campaigns and social posts on the MCP server?",
-      "Not yet. Those are in Tia inside Claritia."
+      "Not yet. Those are inside Claritia."
      ]
     ]
    }

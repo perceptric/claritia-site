@@ -1,6 +1,6 @@
 # Claritia
 
-> Claritia is an agentic marketing platform: one place for email, social, forms and campaigns. Tia, the AI agent in Claritia, plans campaigns, writes email workflows, social posts, forms and landing pages in your brand voice, and waits for your approval before anything is sent, scheduled or published.
+> Claritia is an agentic marketing platform: one place for email, social, forms and campaigns. Claritia plans campaigns, writes email workflows, social posts, forms and landing pages in your brand voice, and waits for your approval before anything is sent, scheduled or published.
 
 ## What it does
 
@@ -27,13 +27,13 @@ Flat plans by email volume, with forms, social and unlimited teammates on every 
 
 ### Product
 
-- [Campaigns](https://tryclaritia.com/platform/campaigns): Plan a launch with Tia, see every email and post on one calendar, approve each piece and see what each campaign brought in.
+- [Campaigns](https://tryclaritia.com/platform/campaigns): Plan a launch with Claritia, see every email and post on one calendar, approve each piece and see what each campaign brought in.
 - [Email](https://tryclaritia.com/platform/email): Email workflows that follow up on their own, one-time sends with A/B tests, lists and segments, and your own sending domain.
-- [Social](https://tryclaritia.com/platform/social): Tia writes a post for each network and puts it on your calendar. Comments come into one inbox, and analytics show what works.
+- [Social](https://tryclaritia.com/platform/social): Claritia writes a post for each network and puts it on your calendar. Comments come into one inbox, and analytics show what works.
 - [Forms and pages](https://tryclaritia.com/platform/forms): Build a form or a landing page from one line, put it on your site and send every lead to your CRM. 840 templates to start from.
-- [Tia](https://tryclaritia.com/platform/tia): Tia plans campaigns, writes emails and posts, builds forms and reads your results. It remembers your brand and waits for your OK.
+- [Claritia AI](https://tryclaritia.com/platform/ai): Claritia AI plans campaigns, writes emails and posts, builds forms and reads your results, in your brand.
 
-### Tia
+### Claritia
 
 - [MCP server](https://tryclaritia.com/platform/mcp): Connect Claritia to Claude, ChatGPT or Cursor. Build forms, read answers, write emails and check results from your AI chat.
 
@@ -41,9 +41,9 @@ Flat plans by email volume, with forms, social and unlimited teammates on every 
 
 ### Who it's for
 
-- [Marketing teams](https://tryclaritia.com/solutions/marketing-teams): Plan campaigns, write emails and posts, collect leads and see results in one place. Tia drafts the work and your team approves it.
-- [Founders](https://tryclaritia.com/solutions/founders): Tell Tia what you want to launch. Claritia plans the campaign, writes the emails and posts, and waits for your OK. Free for 30 days.
-- [Agencies](https://tryclaritia.com/solutions/agencies): Keep each client in its own workspace with its own brand, people and campaigns. Tia drafts the work and the client approves it.
+- [Marketing teams](https://tryclaritia.com/solutions/marketing-teams): Plan campaigns, write emails and posts, collect leads and see results in one place. Claritia drafts the work and your team approves it.
+- [Founders](https://tryclaritia.com/solutions/founders): Tell Claritia what you want to launch. Claritia plans the campaign, writes the emails and posts, and waits for your OK. Free for 30 days.
+- [Agencies](https://tryclaritia.com/solutions/agencies): Keep each client in its own workspace with its own brand, people and campaigns. Claritia drafts the work and the client approves it.
 - [Content teams](https://tryclaritia.com/solutions/content-teams): Turn one idea into emails, social posts and landing pages in your brand voice. Plan them on a calendar and send them for approval.
 - [Social media teams](https://tryclaritia.com/solutions/social-teams): Write posts for each network, schedule them on a week calendar, answer comments in one inbox and see what works.
 - [Email marketers](https://tryclaritia.com/solutions/email-marketers): Build email workflows, test up to 4 versions, track every link and keep your list clean. Send from your own domain.
@@ -52,7 +52,7 @@ Flat plans by email volume, with forms, social and unlimited teammates on every 
 
 ### Industries
 
-- [SaaS](https://tryclaritia.com/solutions/saas): Plan launches, send emails when people sign up or pay, and collect leads with forms. Tia drafts the work and you approve it.
+- [SaaS](https://tryclaritia.com/solutions/saas): Plan launches, send emails when people sign up or pay, and collect leads with forms. Claritia drafts the work and you approve it.
 - [Ecommerce](https://tryclaritia.com/solutions/ecommerce): Send emails when someone orders in Shopify, plan product drops with emails and posts, and grow your list with forms.
 - [Agencies](https://tryclaritia.com/solutions/agency): Win new clients with audit and quote forms, follow up each inquiry by email, and keep client briefs in one place.
 - [Consulting](https://tryclaritia.com/solutions/consulting): Share reports and checklists behind a form, follow up each download by email, and post what you know on LinkedIn.
@@ -67,18 +67,18 @@ Flat plans by email volume, with forms, social and unlimited teammates on every 
 
 ### Use cases
 
-- [Launch a report or a product](https://tryclaritia.com/solutions/launch): Tell Tia what you are launching. Tia plans the emails, posts and landing page, gives each a date, and waits for your OK.
+- [Launch a report or a product](https://tryclaritia.com/solutions/launch): Tell Claritia what you are launching. Claritia plans the emails, posts and landing page, gives each a date, and waits for your OK.
 - [Follow up every new lead](https://tryclaritia.com/solutions/lead-follow-up): Each form answer starts an email workflow. Send a reply in minutes, tell your team in Slack and send the lead to your CRM.
-- [Plan a week of social posts](https://tryclaritia.com/solutions/social-week): Ask Tia for a week of posts. Tia writes them in your brand voice, puts them on the calendar and waits for your approval.
+- [Plan a week of social posts](https://tryclaritia.com/solutions/social-week): Ask Claritia for a week of posts. Claritia writes them in your brand voice, puts them on the calendar and waits for your approval.
 - [Grow your email list](https://tryclaritia.com/solutions/grow-your-list): Add signup forms and landing pages to your site, welcome each new person by email, and keep your list clean.
-- [Run a webinar](https://tryclaritia.com/solutions/webinar): A landing page for sign-ups, reminder emails before the day, posts to fill seats and a follow-up after. Tia plans it all.
+- [Run a webinar](https://tryclaritia.com/solutions/webinar): A landing page for sign-ups, reminder emails before the day, posts to fill seats and a follow-up after. Claritia plans it all.
 - [Win back old leads](https://tryclaritia.com/solutions/win-back): Find people who have not opened in a while, send them a win-back email, and clean out the ones who stay quiet.
 - [Show what marketing brings in](https://tryclaritia.com/solutions/marketing-results): See opens, clicks, posts and leads for each campaign, with UTM tags on every link and form events in Google Analytics.
 - [Move from Mailchimp or HubSpot](https://tryclaritia.com/solutions/switch): Move your lists from Mailchimp, Kit or beehiiv with tags and unsubscribes, and sync HubSpot both ways.
 
 ### Company size
 
-- [Solo and small business](https://tryclaritia.com/solutions/small-business): Try Claritia free for 30 days with unlimited forms. Tia plans your emails and posts and waits for your OK. Growth is $49 a month.
+- [Solo and small business](https://tryclaritia.com/solutions/small-business): Try Claritia free for 30 days with unlimited forms. Claritia plans your emails and posts and waits for your OK. Growth is $49 a month.
 - [Growing teams](https://tryclaritia.com/solutions/growing-teams): Add teammates for free, give tasks owners, send leads to your CRM and follow up from your own domain. Pro is $149 a month.
 - [Enterprise](https://tryclaritia.com/solutions/enterprise): Unlimited submissions, two-way Salesforce sync, your own domain for forms, approvals that only owners confirm, and chat help.
 
@@ -88,7 +88,7 @@ Flat plans by email volume, with forms, social and unlimited teammates on every 
 
 - [Claritia vs Mailchimp](https://tryclaritia.com/compare/mailchimp): Mailchimp is an email marketing tool priced by contacts. Claritia plans whole campaigns with email, social posts and forms, priced by the emails you send.
 - [Claritia vs HubSpot](https://tryclaritia.com/compare/hubspot): HubSpot is a CRM with a marketing suite. Claritia plans campaigns with an AI agent and syncs with HubSpot both ways, so you can keep it as your CRM.
-- [Claritia vs Buffer](https://tryclaritia.com/compare/buffer): Buffer schedules social posts and is priced per channel. Claritia plans posts inside whole campaigns with email and forms, and Tia drafts them.
+- [Claritia vs Buffer](https://tryclaritia.com/compare/buffer): Buffer schedules social posts and is priced per channel. Claritia plans posts inside whole campaigns with email and forms, and drafts them for you.
 - [Claritia vs Typeform](https://tryclaritia.com/compare/typeform): Typeform builds forms and is priced by responses. Claritia forms start email workflows, send leads to your CRM, and sit inside whole campaigns.
 
 ## Contact

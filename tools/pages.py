@@ -1,5 +1,5 @@
 """Builds the Platform pages at /platform/<slug>/ from tools/pages.json and the Solutions pages at /solutions/<slug>/ from
-tools/solutions.json, with the parts of the home page: a hero with a picture of Tia at work, three feature blocks, what
+tools/solutions.json, with the parts of the home page: a hero with a picture of Claritia at work, three feature blocks, what
 it works with, the industries, four questions and the dark end. Names and numbers in the pictures are samples
 (BRAND.md). Run after tools/nav.py and tools/sample.py: python3 tools/pages.py, then python3 tools/nav.py again so the
 menus link the new pages."""
@@ -143,7 +143,7 @@ def faq(p: dict) -> str:
 </section>"""
 
 
-KEEP_CASE = {"Tia, the AI agent", "MCP server", "A/B tests", "Tia"}
+KEEP_CASE = {"Claritia AI", "MCP server", "A/B tests"}
 
 
 def faq_ld(p: dict) -> str:
@@ -175,7 +175,7 @@ def also(p: dict) -> str:
     cards = "".join(card(*a) for a in p["also"])
     return f"""<section class="sp-sec sp-sec--bg" aria-labelledby="also-h">
 <div class="sp-frame">
-<div class="sp-head"><h2 class="sp-h2" id="also-h">Also in <span class="sp-tone">{esc(p["name"] if p["name"] == "Tia" else p["name"].lower())}</span></h2></div>
+<div class="sp-head"><h2 class="sp-h2" id="also-h">Also in <span class="sp-tone">{esc(p["name"] if p["name"] == "Claritia AI" else p["name"].lower())}</span></h2></div>
 <div class="pg-grid">{cards}</div>
 </div>
 </section>"""

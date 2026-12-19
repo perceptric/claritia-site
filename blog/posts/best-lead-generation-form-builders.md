@@ -62,7 +62,7 @@ Field types matter less than what happens after the form. Check these five thing
 
 [Claritia](/) is one platform for email, social, forms and campaigns. Each form answer starts a follow-up email workflow and sends the lead to your CRM.
 
-Tia, its AI agent, builds a form from one sentence or by reading your website, and drafts the follow-up emails in your brand's voice. You approve before anything goes out. You can also start from one of 840 templates.
+Claritia builds a form from one sentence or by reading your website, and drafts the follow-up emails in your brand's voice. You approve before anything goes out. You can also start from one of 840 templates.
 
 Each submission can start an email workflow. It can send an email right away, wait a day, then branch on the lead's answers or clicks, so the lead hears from you while they still care.
 

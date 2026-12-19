@@ -1,4 +1,4 @@
-// The home page's moving parts: the Email and lead capture tabs (with the email Tia drafts), the Tia jobs, the agent
+// The home page's moving parts: the Email and lead capture tabs (with the email Claritia drafts), the AI jobs, the agent
 // picker and the Plan, Build, Launch and Improve story that follows the scroll. The HTML is the finished state, so every
 // section reads the same with JavaScript or motion off, or with ?still=1. Each tab's other states are <template>s.
 (function () {
@@ -102,7 +102,7 @@
       typed(subj, EMAIL.subj, 2, 5);
       typed(title, EMAIL.title, 6, 10);
       nums.forEach(function (n) { if (n.el) n.el.textContent = n.fmt(n.to * ease(k01(n.a, n.b))); });
-      if (stat) stat.innerHTML = e >= 13 ? statDone : SPIN + 'Tia is drafting the invite';
+      if (stat) stat.innerHTML = e >= 13 ? statDone : SPIN + 'Drafting the invite';
       if (time) time.innerHTML = e >= 12 ? timeDone : SPIN + '<span class="n3-mu">' + (e >= 8 ? 'Checking past opens' : 'Waiting for the draft') + '</span>';
       if (tgs[0]) tgs[0].classList.toggle('n3-on', e >= 15);
       if (tgs[1]) tgs[1].classList.toggle('n3-on', e >= 16);
@@ -131,7 +131,7 @@
     if (nb) { setBar(nb, 1); nb.focus({ preventScroll: true }); }
   });
 
-  // ---------------------------------------------------------------- Tia jobs
+  // ---------------------------------------------------------------- AI jobs
   var J = { i: 0, manual: false, vis: false, timer: 0, msgs: [], shown: 0, hold: 0 };
   function tiaShow(i, play) {
     var sec = swap('tia', tplEl('tia', i));

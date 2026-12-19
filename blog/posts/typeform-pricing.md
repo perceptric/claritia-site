@@ -176,7 +176,7 @@ Growth Flow has a 14-day free trial that needs a credit card. On other plans, yo
 
 ## Get started
 
-If you want forms that start a follow-up on their own, you can start Claritia's 30-day free trial. Describe your form to Tia, the AI form builder, or pick a template.
+If you want forms that start a follow-up on their own, you can start Claritia's 30-day free trial. Describe your form to Claritia's AI form builder or pick a template.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first form today and get 250 submissions a month at no cost.
 
