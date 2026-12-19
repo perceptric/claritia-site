@@ -69,7 +69,7 @@ CARDS = [
     ("li", None, "LinkedIn post", "3 findings that surprised us", "Jan 12",
      '<small>Finding 1</small><b class="k-art__num">72%</b><span class="k-art__cap">open email on a phone</span>'),
     ("x", None, "X post", "Where budgets are going", "Jan 12",
-     '<small>Finding 2</small><span class="k-art__cap">more spent on newsletters</span><b class="k-art__num k-art__num--r">2x</b>'),
+     '<small>Finding 2</small><span class="k-art__cap">more spent on email</span><b class="k-art__num k-art__num--r">2x</b>'),
     ("ig", None, "Instagram carousel", "What top teams do", "Jan 13",
      '<span class="k-art__list"><span><small>01</small>Send every week</span><span><small>02</small>Own your list</span><span><small>03</small>Measure revenue</span></span>'),
     ("web", "cal", "Webinar", "The report, walked through", "Jan 13",
@@ -97,26 +97,23 @@ def campaign() -> str:
 
 # ---------- 2. Email ----------
 def email() -> str:
-    view = f"""<div class="k-mailed">
-<div class="k-fields">
-<p><span>From</span><b>Maya at Acme</b></p>
-<p><span>To</span><b><span class="k-pill k-nowrap">{i("users")}Newsletter readers</span> <span class="k-mu">3,106 people</span></b></p>
-<p><span>Subject</span><b class="k-subj" data-at="{VIEW + 200}" data-type="The State of Email is here" data-dur="900">The State of Email is here</b></p>
-</div>
-<div class="k-canvas">
-<div class="k-letter">
-<p class="k-letter__brand" data-at="{VIEW + 900}"><span class="k-av k-av--ink">A</span>Acme</p>
-<div class="k-letter__hero" data-at="{VIEW + 1200}"><small>2027 report</small><b>The State of Email</b></div>
-<p class="k-letter__h" data-at="{VIEW + 1500}">1,200 marketers told us what changed</p>
-<p class="k-letter__p" data-at="{VIEW + 1700}">We asked what worked this year. Three answers surprised us, and one changed how we plan every send.</p>
-<span class="k-letter__btn" data-at="{VIEW + 1900}">Read the report</span>
-</div>
-<div class="k-checks">
-<p data-at="{VIEW + 2200}">{i("check")}Links work</p>
-<p data-at="{VIEW + 2400}">{i("check")}Looks right on phones</p>
-<p data-at="{VIEW + 2600}">{i("check")}Signed from mail.acme.com</p>
-<p data-at="{VIEW + 2800}">{i("check")}Spam score 0.4</p>
-</div></div></div>"""
+    def step(at: int, ic: str, title: str, when: str, cls: str = "") -> str:
+        return f'<p class="k-step{cls}" data-at="{at}"><span class="k-step__i">{i(ic)}</span><b>{title}</b><em>{when}</em></p>'
+    view = f"""<div class="k-wf">
+<div class="k-camp__h"><b>Report follow-up</b><span class="k-tag k-tag--o">Waiting for you</span></div>
+<p class="k-wf__sub">{i("flow")}Starts when someone fills the report form</p>
+<div class="k-wf__steps">
+{step(VIEW + 200, "form", "Fills the report form", "Start", " k-step--start")}
+{step(VIEW + 500, "mail", "Here is your report", "Right away")}
+{step(VIEW + 800, "cal", "Wait 2 days", "", " k-step--wait")}
+<div class="k-wf__split" data-at="{VIEW + 1100}"><p class="k-wf__if">Opened the first email?</p>
+<div class="k-wf__two">
+<p class="k-step"><span class="k-step__i">{i("mail")}</span><b>3 findings you may have missed</b><em>Yes</em></p>
+<p class="k-step"><span class="k-step__i">{i("mail")}</span><b>Your report is waiting</b><em>No</em></p>
+</div></div>
+{step(VIEW + 1500, "cal", "Wait 3 days", "", " k-step--wait")}
+{step(VIEW + 1800, "mail", "Want a 15-minute walkthrough?", "Day 5")}
+</div></div>"""
     rows = [("Team calendar", "Your week ahead", "4 meetings and 2 deadlines", "8:41 AM"),
             ("Receipts", "Your December invoice", "Thanks for your payment", "Yesterday"),
             ("Product updates", "New in December", "Five small things that save you time", "Dec 16")]
@@ -126,12 +123,12 @@ def email() -> str:
 <div class="k-gbody">
 <div class="k-gside"><span class="k-compose">{i("pen")}Compose</span><span class="is-on">Inbox<b>4</b></span><span>Starred</span><span>Sent</span><span>Drafts</span></div>
 <div class="k-glist"><p class="k-gtabs"><span class="is-on">Primary</span><span>Promotions</span><span>Updates</span></p>
-<p class="k-grow k-grow--new" data-at="6300"><i class="k-box"></i>{i("star")}<b>Acme</b><span><b>The State of Email is here</b> <em>– 1,200 marketers told us what changed</em></span><time>9:00 AM</time></p>
+<p class="k-grow k-grow--new" data-at="6300"><i class="k-box"></i>{i("star")}<b>Acme</b><span><b>Here is your report</b> <em>– The State of Email 2027, as promised</em></span><time>Now</time></p>
 {old}</div></div></div>"""
-    return stage(1, "mail", "mail", 'Email <span class="k-sep">›</span> <b>The report is here</b>', view,
-                 tia("Write the launch email to newsletter readers. Short, like our last one.", "Writing email",
-                     "Wrote <b>The report is here</b>",
-                     "I sent you a test. It goes to 3,106 readers on Tuesday at 9:00 AM, once you approve it."),
+    return stage(1, "mail", "mail", 'Email <span class="k-sep">›</span> <b>Report follow-up</b>', view,
+                 tia("Plan a follow-up for people who download the report.", "Planning workflow",
+                     "Built <b>Report follow-up</b>",
+                     "4 emails over 5 days. The first goes out the moment someone fills the form. Approve it to start."),
                  over)
 
 
@@ -246,7 +243,7 @@ def results() -> str:
 
 TABS = [
     ("Campaign", "You give Tia a campaign goal. Tia writes the blog post, the emails, the social posts and the webinar invite.", campaign),
-    ("Email", f'Tia writes the newsletter, checks it and sends it to inboxes in <u>Gmail</u> {logo("gmail", cls="k-inl")} and <u>Outlook</u> {logo("outlook", "jpg", "k-inl")}.', email),
+    ("Email", f'Tia plans an email workflow: which email goes out, when, and what to send next. Emails land in <u>Gmail</u> {logo("gmail", cls="k-inl")} and <u>Outlook</u> {logo("outlook", "jpg", "k-inl")}.', email),
     ("Social", f'Tia writes posts for <u>LinkedIn</u> {logo("linkedin", cls="k-inl")}, <u>Instagram</u> {IG.replace("k-ig", "k-inl")} and <u>X</u> {XL.replace("k-x", "k-inl")} and schedules each one.', social),
     ("Forms", f'A form on your site sends each new lead to <u>HubSpot</u> {logo("hubspot", cls="k-inl")} and <u>Slack</u> {logo("slack", cls="k-inl")}.', forms),
     ("Results", f'Claritia reads <u>Google Analytics</u> {logo("googleanalytics", cls="k-inl")} and shows the visits and leads from each piece.', results),

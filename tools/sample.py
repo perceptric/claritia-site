@@ -78,7 +78,7 @@ def hero() -> str:
 <div class="sp-frame">
 <a class="sp-pill" href="#mcp"><span class="sp-pill__tag">MCP</span>Use Claritia from Claude, ChatGPT and Cursor{i("arrow")}</a>
 <h1 class="sp-h1" id="hero-h">Claritia: The Agentic Marketing Platform for <span class="sp-green sp-rot"><span class="sp-rot__w" data-words="{ADJ}">Modern</span> <span class="sp-rot__w" data-words="{WHO}">Brands</span></span></h1>
-<p class="sp-lead">Tia, the AI agent in Claritia, plans each campaign and writes the emails and posts in your brand voice. You approve each piece before it goes out. Then Claritia shows the clicks and leads each piece brought in.</p>
+<p class="sp-lead">Tia, the AI agent in Claritia, plans each campaign, its email workflows and its social posts, in your brand voice. You approve each piece before it goes out. Then Claritia shows the clicks and leads each piece brought in.</p>
 <p class="sp-cta"><a class="btn btn--primary btn--lg" href="{SIGNUP}">Start free{i("arrow")}</a><a class="btn btn--outline btn--lg" href="#demo">Watch the demo</a></p>
 {sample_scenes.hero()}
 </div>
@@ -121,7 +121,7 @@ def diff() -> str:
 
 # ---------- Work from your AI ----------
 SKILLS = [
-    ("/campaign-plan", "Campaign plan"), ("/newsletter", "Newsletter"), ("/social-week", "A week of posts"),
+    ("/campaign-plan", "Campaign plan"), ("/email-flow", "Email workflow"), ("/social-week", "A week of posts"),
     ("/repurpose", "One piece, every channel"), ("/lead-form", "Lead form"), ("/brand-voice", "Brand voice"),
     ("/subject-lines", "Subject lines"), ("/results-review", "Results review"),
 ]
@@ -135,7 +135,7 @@ def mcp() -> str:
 <div class="sp-split__t">
 <p class="sp-label">MCP</p>
 <h2 class="sp-h2" id="mcp-h">Use Claritia from <span class="sp-tone">Claude, ChatGPT or Cursor</span></h2>
-<p class="sp-lead">Connect Claritia once. Then ask your AI tool to plan a campaign, write a newsletter or check your results, and it uses your data from Claritia. Skills are saved steps for common jobs, like writing a week of posts.</p>
+<p class="sp-lead">Connect Claritia once. Then ask your AI tool to plan a campaign, plan an email workflow or check your results, and it uses your data from Claritia. Skills are saved steps for common jobs, like writing a week of posts.</p>
 <p class="sp-cta sp-cta--left"><a class="btn btn--primary btn--lg" href="{SIGNUP}">Connect Claritia{i("arrow")}</a></p>
 <p class="sp-apps">{apps}</p>
 </div>
@@ -197,7 +197,7 @@ BRAND_BODY = f"""<div class="sp-brand">
 <p class="sp-sw"><i style="background:var(--tag-orange)"></i>Sand<span>#FFE9CC</span></p>
 <p class="sp-voice"><b>We say</b> short sentences and real numbers.<br><b>We avoid</b> hype and long words.</p></div>
 <div class="sp-card"><p class="sp-card__l">Who reads you</p>
-<p class="sp-who">{i("users")}Marketing leads at SaaS teams</p><p class="sp-who">{i("users")}Founders who write the newsletter</p>
+<p class="sp-who">{i("users")}Marketing leads at SaaS teams</p><p class="sp-who">{i("users")}Founders who run their own marketing</p>
 <p class="sp-card__l sp-card__l--2">What they ask</p>
 <p class="sp-q">{i("search")}How often should we send?</p><p class="sp-q">{i("search")}What should we post on LinkedIn?</p></div>
 </div>"""
@@ -210,14 +210,13 @@ CAMP_BODY = table(["Piece", "Channel", "Goes out", ""], [
     [f'{IG}What top teams do', "Instagram", "Jan 13", tag("Ready")],
 ]) + f'<p class="sp-acts"><span class="sp-act sp-act--on">Approve all 5</span><span class="sp-act">Open the campaign</span></p>'
 
-MAIL_BODY = f"""<div class="sp-checks">
-<p>{i("check")}Subject line<span>The State of Email is here</span></p>
-<p>{i("check")}Links work<span>6 of 6</span></p>
-<p>{i("check")}Looks right on phones<span>Gmail, Outlook, Apple Mail</span></p>
-<p>{i("check")}Spam check<span>Passed</span></p>
-<p>{i("check")}Send time<span>Tuesday 9:00 AM, each reader's time zone</span></p>
-</div>
-<div class="sp-mailcard">{lg("gmail")}<span><b>Acme</b> The State of Email is here</span><em>3,106 readers</em></div>"""
+MAIL_BODY = table(["Step", "When", "Status"], [
+    [f'{i("form")}Fills the report form', "Start", tag("Trigger", "gr")],
+    [f'{i("mail")}Here is your report', "Right away", tag("Ready")],
+    [f'{i("mail")}3 findings you may have missed', "Day 2, if opened", tag("Ready")],
+    [f'{i("mail")}Your report is waiting', "Day 2, if not opened", tag("Ready")],
+    [f'{i("mail")}Want a 15-minute walkthrough?', "Day 5", tag("Draft", "o")],
+]) + '<p class="sp-acts"><span class="sp-act sp-act--on">Approve and start</span><span class="sp-act">Open the workflow</span></p>'
 
 SOCIAL_BODY = table(["Post", "When", "Best time"], [
     [f'{lg("linkedin")}3 findings that surprised us', "Tue 9:00", tag("Yes")],
@@ -228,14 +227,14 @@ SOCIAL_BODY = table(["Post", "When", "Best time"], [
 
 FORM_BODY = table(["Lead", "From", "Sent to"], [
     ["Jamie Lee, Northwind", "LinkedIn post", f'{lg("hubspot")}{lg("slack")}'],
-    ["Sam Ortiz, Brightline", "Newsletter", f'{lg("hubspot")}{lg("slack")}'],
+    ["Sam Ortiz, Brightline", "Email", f'{lg("hubspot")}{lg("slack")}'],
     ["Ava Chen, Fieldnote", "Google search", f'{lg("hubspot")}{lg("slack")}'],
     ["Noah Park, Tidewell", "X post", f'{lg("hubspot")}{lg("slack")}'],
 ]) + '<p class="sp-acts"><span class="sp-act sp-act--on">Send the report to all 4</span></p>'
 
 RESULT_BODY = table(["Piece", "Clicks", "Leads", ""], [
     [f'{lg("linkedin")}LinkedIn post', "1,420", "71", bar(92)],
-    [f'{i("mail")}Newsletter', "1,180", "58", bar(76)],
+    [f'{i("mail")}Report follow-up email', "1,180", "58", bar(76)],
     [f'{i("search")}Blog post', "890", "35", bar(48)],
     [f'{XL}X post', "410", "22", bar(28)],
 ]) + '<p class="sp-acts"><span class="sp-act sp-act--on">Add 2 more LinkedIn posts</span><span class="sp-act">See every piece</span></p>'
@@ -249,10 +248,10 @@ FEATS = [
      "Give Tia a goal, like launching a report. Tia lists the pieces you need, gives each one a date and writes a draft of each. Nothing goes out until you approve it.",
      [("flag", "Lists each piece with a date"), ("pen", "Writes each draft in your voice"), ("check", "Waits for your approval")],
      "See campaigns", "State of Email 2027", "Plan the launch of our State of Email report.", 6, "Here is the plan: 5 pieces over 3 days. 3 are ready, 2 need a look.", CAMP_BODY),
-    ("Email", "mail", "Tia writes your newsletter", "and checks it before it sends",
-     "Tia writes the newsletter from your notes or a draft. It tests every link, checks the layout on phones and runs a spam check. Then it sends at the hour each reader usually opens email.",
-     [("check", "Tests every link"), ("mail", "Checks the layout in Gmail, Outlook and on phones"), ("cal", "Sends at each reader's usual open time")],
-     "See email", "Newsletter", "Write this week's newsletter from the report.", 5, "It is ready and passed every check. It goes to 3,106 readers on Tuesday.", MAIL_BODY),
+    ("Email", "mail", "Tia plans your email workflows", "and writes each email",
+     "Tell Tia who the emails are for and what should start them, like a form or a signup. Tia plans each step: which email goes out, how long to wait and what to send if someone does not open. The workflow starts after you approve it.",
+     [("flow", "Plans each step and wait time"), ("mail", "Writes each email in your voice"), ("check", "Starts only after you approve it")],
+     "See email", "Report follow-up", "Plan a follow-up for people who download the report.", 4, "Here is a workflow with 4 emails over 5 days. It starts when someone fills the report form.", MAIL_BODY),
     ("Social", "social", "Tia writes your social posts", "and puts them on a calendar",
      "Tia turns one idea into a post for each network: LinkedIn, Instagram, X and Facebook. It schedules each post for the hour your followers are most active. Comments from every network come into one inbox.",
      [("social", "Writes a version for each network"), ("cal", "Schedules each post"), ("chat", "Collects comments in one inbox")],
@@ -298,7 +297,9 @@ def bento() -> str:
     sites = "".join(f'<span class="sp-chip">{lg(f)}{n}</span>' for f, n in [("wordpress", "WordPress"), ("webflow", "Webflow"), ("framer", "Framer"), ("shopify", "Shopify")])
     data = "".join(f'<span class="sp-chip">{lg(f)}{n}</span>' for f, n in [("hubspot", "HubSpot"), ("salesforce", "Salesforce"), ("googleanalytics", "Google Analytics"), ("slack", "Slack"), ("zapier", "Zapier")])
     brands = "".join(f'<p class="sp-brandrow">{ic}{n}{tag(t, tone)}</p>' for ic, n, t, tone in [
-        (i("mail"), "Newsletter", "Waiting for you", "o"), (lg("linkedin"), "LinkedIn post", "Approved", "g"), (XL, "X post", "Approved", "g")])
+        (i("mail"), "Report follow-up", "Waiting for you", "o"), (lg("linkedin"), "LinkedIn post", "Approved", "g"), (XL, "X post", "Approved", "g")])
+    flow = "".join(f'<p class="sp-brandrow">{i(ic)}{n}<em>{t}</em></p>' for ic, n, t in [
+        ("form", "Fills a form", "Start"), ("mail", "Welcome email", "Right away"), ("cal", "Wait 2 days", ""), ("mail", "Follow-up email", "Day 2")])
     return f"""<section class="sp-sec" aria-labelledby="all-h">
 <div class="sp-frame">
 <div class="sp-head">
@@ -308,7 +309,7 @@ def bento() -> str:
 </div>
 <div class="sp-bento">
 <div class="sp-box sp-box--wide"><h3>One calendar <span class="sp-tone">for every channel</span></h3><p>See your emails, social posts and forms on one calendar.</p><div class="sp-chans">{chans}</div></div>
-<div class="sp-box sp-box--try"><h3>Try a <span class="sp-tone">sample workspace</span></h3><p>Open a sample campaign, its calendar and its results. No card needed.</p><a class="btn btn--primary" href="{SIGNUP}">Start free{i("arrow")}</a></div>
+<div class="sp-box"><h3>Email workflows <span class="sp-tone">for each lead</span></h3><p>Welcome emails and follow-ups go out on their own after a form or a signup.</p>{flow}</div>
 <div class="sp-box"><h3>Add forms <span class="sp-tone">to your site</span></h3><p>Put forms and landing pages on WordPress, Webflow, Framer or Shopify.</p><div class="sp-chips">{sites}</div></div>
 <div class="sp-box"><h3>Send leads <span class="sp-tone">to your tools</span></h3><p>Leads and results go to your CRM, analytics and team chat.</p><div class="sp-chips">{data}</div></div>
 <div class="sp-box"><h3>You approve <span class="sp-tone">each piece</span></h3><p>Nothing is sent or posted until you approve it.</p>{brands}</div>
@@ -403,7 +404,7 @@ def end() -> str:
 <span class="sp-term__d">$</span> /results-review last week
 <span class="sp-term__m">reading 12 pieces across 5 channels…</span>
   LinkedIn     71 leads   <span class="sp-term__g">▲ 18</span>
-  Newsletter   58 leads   <span class="sp-term__g">▲ 9</span>
+  Email        58 leads   <span class="sp-term__g">▲ 9</span>
   Blog         35 leads   <span class="sp-term__g">▲ 4</span>
 <span class="sp-term__g">✓ 2 posts drafted · approve to schedule</span>
 <span class="sp-term__d">$</span> <span class="sp-caret" aria-hidden="true"></span></pre>
@@ -432,9 +433,9 @@ page = shell.head(
     "Claritia: The Agentic Marketing Platform",
     "Plan, write and send every email and social post with Tia, an AI agent that knows your business.",
     "/sample",
-    '<meta name="robots" content="noindex">\n<link rel="stylesheet" href="/assets/sample.css?v=4">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=4">\n',
+    '<meta name="robots" content="noindex">\n<link rel="stylesheet" href="/assets/sample.css?v=5">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=5">\n',
     og=False,
-) + "\n" + shell.body(MAIN, '<script src="/assets/sample.js?v=4" defer></script>\n').replace('<body>', '<body class="home sp-page">', 1)
+) + "\n" + shell.body(MAIN, '<script src="/assets/sample.js?v=5" defer></script>\n').replace('<body>', '<body class="home sp-page">', 1)
 
 out = ROOT / "sample" / "index.html"
 out.parent.mkdir(exist_ok=True)

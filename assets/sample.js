@@ -5,6 +5,8 @@
   var COUNT_MS = 1200;
   var TYPE_MS = 1000;
   var HOLD_MS = 2600; // how long a finished scene stays before the next tab starts
+  var POP_MS = 2400; // how long a window from another app (Gmail, LinkedIn, Analytics) stays on top
+  var POPS = ".k-win, .k-slack, .k-toast";
   var SEEN = 0.35; // the demo plays while at least this much of it is on screen
   var CALM = window.matchMedia("(prefers-reduced-motion: reduce)");
   var all = function (root, sel) { return Array.prototype.slice.call(root.querySelectorAll(sel)); };
@@ -47,9 +49,12 @@
       if (el.dataset.type !== undefined) el.textContent = el.hasAttribute("data-clear") ? "" : el.dataset.type;
       if (el.dataset.count !== undefined) el.textContent = fmt(el, Number(el.dataset.count));
     });
+    all(stage, POPS).forEach(function (el) { el.classList.add("k-pop", "k-pop--gone"); });
   };
   var lengthOf = function (stage) {
-    return parts(stage).reduce(function (most, el) { return Math.max(most, Number(el.dataset.at) || 0); }, 0) + HOLD_MS;
+    var last = parts(stage).reduce(function (most, el) { return Math.max(most, Number(el.dataset.at) || 0); }, 0);
+    var popsEnd = all(stage, POPS).reduce(function (most, el) { return Math.max(most, (Number(el.dataset.at) || 0) + POP_MS); }, 0);
+    return Math.max(last, popsEnd) + HOLD_MS;
   };
   var play = function (stage) {
     stopStage(stage);
@@ -68,6 +73,11 @@
       }
       if (el.hasAttribute("data-off")) later(stage, function () { el.classList.add("off"); }, Number(el.dataset.off));
       if (el.hasAttribute("data-clear")) later(stage, function () { el.textContent = ""; }, Number(el.dataset.clear));
+    });
+    all(stage, POPS).forEach(function (el) {
+      el.classList.add("k-pop");
+      el.classList.remove("k-pop--gone");
+      later(stage, function () { el.classList.add("k-pop--gone"); }, (Number(el.dataset.at) || 0) + POP_MS);
     });
   };
 
