@@ -17,6 +17,8 @@
 /* Type */
 .sp-h1 { max-width: 900px; margin: 22px auto 0; font-size: 64px; line-height: 68px; font-weight: 500; letter-spacing: -.042em; color: var(--ink); text-wrap: balance; }
 .sp-h1 .sp-green { display: block; color: var(--green-strong); }
+.sp-rot__w { display: inline-block; transition: opacity .25s ease, transform .25s ease; }
+.sp-rot__w.is-out { opacity: 0; transform: translateY(8px); }
 .sp-h2 { font-size: 44px; line-height: 48px; font-weight: 500; letter-spacing: -.036em; color: var(--ink); text-wrap: balance; }
 .sp-h3 { font-size: 36px; line-height: 40px; font-weight: 500; letter-spacing: -.034em; color: var(--ink); text-wrap: balance; }
 .sp-tone { color: var(--sp-tone); }
@@ -294,6 +296,7 @@ html:not(.js) .sp-faq__a { display: block; }
   :root { --sp-frame: calc(100% - 32px); }
   .sp-sec { padding: 80px 0; }
   .sp-h1 { font-size: 40px; line-height: 44px; }
+  .sp-rot { min-height: 88px; } /* room for the longest pair of words on two lines */
   .sp-h2 { font-size: 32px; line-height: 36px; }
   .sp-h3 { font-size: 28px; line-height: 32px; }
   .sp-dtab { flex-direction: column; gap: 2px; height: 54px; font-size: 12px; }
@@ -324,6 +327,6 @@ html:not(.js) .sp-faq__a { display: block; }
   .sp-endstats p { padding: 10px 14px; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .sp-dstage, .sp-faq__q .i { transition: none; }
+  .sp-dstage, .sp-faq__q .i, .sp-rot__w { transition: none; }
   .js .sp-caret, .js .sp-wires--6 path, .sp-dtab.is-run .sp-dtab__bar { animation: none; }
 }

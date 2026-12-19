@@ -68,11 +68,16 @@ XL = '<svg class="sp-lg" viewBox="0 0 24 24" aria-hidden="true"><rect width="24"
 
 
 # ---------- Hero ----------
+# Hero words that take turns after "for": an adjective and an audience
+ADJ = "|".join(["Modern", "AI-native", "Future-proof", "Fast-moving", "Ambitious", "Visionary", "Emerging", "Market-leading", "Disruptive"])
+WHO = "|".join(["Brands", "Founders", "Marketers", "Social Teams", "Email Marketers", "Content Teams", "Builders"])
+
+
 def hero() -> str:
     return f"""<section class="sp-hero" aria-labelledby="hero-h">
 <div class="sp-frame">
 <a class="sp-pill" href="#mcp"><span class="sp-pill__tag">MCP</span>Use Claritia from Claude, ChatGPT and Cursor{i("arrow")}</a>
-<h1 class="sp-h1" id="hero-h">Claritia writes and sends <span class="sp-green">your emails and social posts</span></h1>
+<h1 class="sp-h1" id="hero-h">Claritia: The Agentic Marketing Platform for <span class="sp-green sp-rot"><span class="sp-rot__w" data-words="{ADJ}">Modern</span> <span class="sp-rot__w" data-words="{WHO}">Brands</span></span></h1>
 <p class="sp-lead">Tia, the AI agent in Claritia, plans each campaign and writes the emails and posts in your brand voice. You approve each piece before it goes out. Then Claritia shows the clicks and leads each piece brought in.</p>
 <p class="sp-cta"><a class="btn btn--primary btn--lg" href="{SIGNUP}">Start free{i("arrow")}</a><a class="btn btn--outline btn--lg" href="#demo">Watch the demo</a></p>
 {sample_scenes.hero()}
@@ -424,12 +429,12 @@ MAIN = f"""{ICONS}
 </div>"""
 
 page = shell.head(
-    "Claritia: the agentic marketing platform for email and social",
+    "Claritia: The Agentic Marketing Platform",
     "Plan, write and send every email and social post with Tia, an AI agent that knows your business.",
     "/sample",
-    '<meta name="robots" content="noindex">\n<link rel="stylesheet" href="/assets/sample.css?v=3">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=4">\n',
+    '<meta name="robots" content="noindex">\n<link rel="stylesheet" href="/assets/sample.css?v=4">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=4">\n',
     og=False,
-) + "\n" + shell.body(MAIN, '<script src="/assets/sample.js?v=3" defer></script>\n').replace('<body>', '<body class="home sp-page">', 1)
+) + "\n" + shell.body(MAIN, '<script src="/assets/sample.js?v=4" defer></script>\n').replace('<body>', '<body class="home sp-page">', 1)
 
 out = ROOT / "sample" / "index.html"
 out.parent.mkdir(exist_ok=True)

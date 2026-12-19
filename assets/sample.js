@@ -110,6 +110,22 @@
     }, { threshold: SEEN }).observe(demo);
   }
 
+  // ---------- Hero: the words after "for" take turns ----------
+  var WORD_MS = 2200; // how long each pair of words stays
+  var SWAP_MS = 250; // matches the fade in sample.css
+  var slots = all(document, ".sp-rot__w");
+  if (slots.length && !CALM.matches) {
+    var turn = 0;
+    window.setInterval(function () {
+      turn += 1;
+      slots.forEach(function (w) {
+        var words = w.dataset.words.split("|");
+        w.classList.add("is-out");
+        window.setTimeout(function () { w.textContent = words[turn % words.length]; w.classList.remove("is-out"); }, SWAP_MS);
+      });
+    }, WORD_MS);
+  }
+
   // ---------- Prices: monthly or yearly ----------
   var bills = all(document, ".sp-switch button");
   bills.forEach(function (b) {
