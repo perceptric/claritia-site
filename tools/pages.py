@@ -18,7 +18,7 @@ ROOT = shell.ROOT
 SECTIONS = [("platform", "pages.json", "Platform"), ("solutions", "solutions.json", "Solutions"), ("compare", "compare.json", "Compare")]
 DATA = {folder: json.loads((ROOT / "tools" / src).read_text()) for folder, src, _ in SECTIONS}
 CSS = ('<link rel="stylesheet" href="/assets/sample.css?v=11">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=5">\n'
-       '<link rel="stylesheet" href="/assets/pages.css?v=10">\n<link rel="stylesheet" href="/assets/ui-art.css?v=6">\n')
+       '<link rel="stylesheet" href="/assets/pages.css?v=11">\n<link rel="stylesheet" href="/assets/ui-art.css?v=6">\n')
 JS = '<script src="/assets/sample.js?v=5" defer></script>\n'
 i, lg, tag = sample.i, sample.lg, sample.tag
 esc = lambda s: html.escape(s, quote=True)
@@ -107,43 +107,98 @@ IND_ICON = {"saas": "grid", "ecommerce": "heart", "agency": "users", "consulting
             "education": "pen", "legal": "lock", "fitness": "bolt", "b2b-services": "flag", "nonprofits": "like", "restaurants": "star"}
 
 
-# One line per industry for the moving cards.
-IND_LINE = {"saas": "Trials that turn into customers", "ecommerce": "Emails that sell your products", "agency": "Every client, one workspace",
-            "consulting": "Discovery calls on your calendar", "healthcare": "New patients, booked online", "real-estate": "Showings booked while you sleep",
-            "education": "Classes that fill themselves", "legal": "Case reviews that come to you", "fitness": "Members who keep showing up",
-            "b2b-services": "Reports that bring in leads", "nonprofits": "Donors who give again", "restaurants": "Full tables every week"}
+# The industry tabs: what Claritia does there, three wins, and the page it links to.
+IND_TAB = {
+    "saas": ("Turn free trials into paying customers. Claritia writes your onboarding emails, posts every launch and books demos from your site.",
+             ["Onboarding emails that get people set up", "A post for every feature you ship", "Demo forms that fill your calendar"]),
+    "ecommerce": ("Sell more of what you already make. Claritia writes emails with your products and photos, and brings back shoppers who left their cart.",
+                  ["Welcome emails with a first-order code", "Cart reminders that win back sales", "Launch emails for every new product"]),
+    "agency": ("Run every client from one place. Each client gets their own brand, and your team plans a month of posts in an afternoon.",
+               ["A workspace for every client", "A month of posts in every client’s voice", "Reports clients can open on their own"]),
+    "consulting": ("Keep your calendar full of good calls. Claritia shares your ideas each week and turns readers into booked calls.",
+                   ["A booking form on your site in minutes", "Posts that show what you know", "Follow-up emails after every call"]),
+    "healthcare": ("Fill your schedule with new patients. People book online, get a reminder and come back for their next visit.",
+                   ["New patient booking forms", "Reminders so fewer people miss visits", "Check-up emails that bring patients back"]),
+    "real-estate": ("Book more showings with less effort. Every listing gets its own page, posts and a tour form that sends buyers your way.",
+                    ["A tour form for every listing", "Posts for open houses and new listings", "Emails that keep buyers in touch"]),
+    "education": ("Fill every class and course. Students sign up online and hear from you before day one.",
+                  ["Sign-up forms for every class", "Welcome emails for new students", "Posts that bring in the next group"]),
+    "legal": ("Get more of the right cases. People ask for a review online, and a lawyer gets every request right away.",
+              ["Private case review forms", "Every request sent to the right lawyer", "Emails that answer common questions"]),
+    "fitness": ("Bring in new members and keep them coming. Claritia runs your challenges, class posts and free-week emails.",
+                ["Free-week emails that turn into memberships", "Posts for every class and challenge", "Sign-up forms for new members"]),
+    "b2b-services": ("Turn what you know into new clients. Claritia launches your reports and guides, and follows up with every reader.",
+                     ["Download pages for reports and guides", "A launch plan for every piece", "Follow-ups for every new lead"]),
+    "nonprofits": ("Raise more and keep donors close. Thank every donor, show them the good they did and invite them back.",
+                   ["Thank-you emails for every gift", "Stories that show your impact", "Volunteer and event sign-ups"]),
+    "restaurants": ("Fill more tables every week. Share your specials, run tasting nights and bring regulars back.",
+                    ["Posts for this week’s specials", "Booking forms for events", "Emails that bring regulars back"]),
+}
 
 
-def industries() -> str:
-    """Every industry as a card with a still of its own animation, moving in two rows. Each links to its page."""
-    def card(n: str, s: str, h: str) -> str:
-        pic = f"/assets/heroes/v/{s}.webp" if (ROOT / f"assets/heroes/v/{s}.webp").exists() else "/assets/heroes/email.webp"
-        return (f'<a class="pg-indc" href="{h}"><span class="pg-indc__pic"><img src="{pic}?v={ANIM_V}" alt="" width="1600" height="1000" loading="lazy"></span>'
-                f'<span class="pg-indc__t">{i(IND_ICON.get(s, "star"))}<span><b>{esc(n)}</b><small>{esc(IND_LINE.get(s, ""))}</small></span>{i("arrow")}</span></a>')
-    cards = [card(n, s, h) for n, s, t in nav.INDUSTRY if (h := nav.go(f"/solutions/{s}", nav.tmpl_fallback(t)))]
-    half = (len(cards) + 1) // 2
-
-    def row(items: list[str], cls: str) -> str:
-        return f'<div class="pg-indrow {cls}"><div class="pg-indtrack">{"".join(items)}</div><div class="pg-indtrack" aria-hidden="true">{"".join(items)}</div></div>'
+def industries(current: str = "") -> str:
+    """Industry tabs: pick one and see what Claritia does there, with that industry's own animation playing beside it."""
+    items = [(n, s, h) for n, s, t in nav.INDUSTRY if (h := nav.go(f"/solutions/{s}", nav.tmpl_fallback(t))) and s in IND_TAB]
+    on = next((k for k, (_, s, _) in enumerate(items) if s == current), 0)
+    tabs, panes = [], []
+    for k, (n, s, h) in enumerate(items):
+        a = f"v/{s}" if (ROOT / f"assets/heroes/v/{s}.html").exists() else "email"
+        para, wins = IND_TAB[s]
+        sel = "true" if k == on else "false"
+        tabs.append(f'<button type="button" class="pg-itab" role="tab" aria-selected="{sel}" data-i="{k}"><span>{i(IND_ICON.get(s, "star"))}</span>{esc(n)}</button>')
+        lis = "".join(f'<li>{i("check")}{esc(w)}</li>' for w in wins)
+        panes.append(f"""<div class="pg-ipane{' is-on' if k == on else ''}" role="tabpanel" data-i="{k}">
+<div class="pg-ipane__t"><p class="pg-ipane__eb"><i></i>Use cases</p><h3>{esc(n)}</h3><p>{esc(para)}</p><ul>{lis}</ul>
+<a class="btn pg-ibtn" href="{h}">See {esc(n)}{i("arrow")}</a></div>
+<div class="pg-ipane__demo"><div class="pg-ishot"><img src="/assets/heroes/{a}.webp?v={ANIM_V}" alt="Claritia for {esc(n)}" width="1600" height="1000" loading="lazy"><iframe data-src="/assets/heroes/{a}.html?v={ANIM_V}" title="Claritia for {esc(n)}" tabindex="-1" aria-hidden="true"></iframe></div></div>
+</div>""")
     return f"""<section class="sp-sec sp-sec--bg pg-indsec" aria-labelledby="ind-h">
 <div class="sp-frame">
-<div class="sp-head"><h2 class="sp-h2" id="ind-h">Made for your industry. <span class="sp-tone">See it in yours.</span></h2>
-<p class="sp-lead">Clinics, gyms, law firms and online shops all grow with Claritia. Pick yours and see the emails, posts and forms it makes for you.</p></div>
+<div class="sp-head pg-indhead"><h2 class="sp-h2" id="ind-h">Made for your industry. <span class="sp-tone">See it in yours.</span></h2>
+<p class="sp-lead">Clinics, gyms, law firms and online shops all grow with Claritia. Pick yours and watch it work.</p></div>
+<div class="pg-itabs-w"><div class="pg-itabs" role="tablist" aria-label="Industries">{"".join(tabs)}</div><a class="pg-itabs__go" href="{shell_signup()}">Start free{i("arrow")}</a></div>
+<div class="pg-ipanes">{"".join(panes)}</div>
 </div>
-{row(cards[:half], "")}
-{row(cards[half:], "pg-indrow--rev")}
+<script>(()=>{{const r=document.currentScript.closest('section'),t=[...r.querySelectorAll('.pg-itab')],p=[...r.querySelectorAll('.pg-ipane')];
+const load=k=>{{const f=p[k].querySelector('iframe');if(f&&f.dataset.src){{f.onload=()=>f.classList.add('on');f.src=f.dataset.src;f.removeAttribute('data-src')}}}};
+const go=k=>{{t.forEach((b,j)=>b.setAttribute('aria-selected',j===k));p.forEach((x,j)=>x.classList.toggle('is-on',j===k));load(k)}};
+t.forEach((b,k)=>b.addEventListener('click',()=>{{go(k);b.scrollIntoView({{block:'nearest',inline:'nearest'}})}}));
+const bar=r.querySelector('.pg-itabs'),cur=t.find(b=>b.getAttribute('aria-selected')==='true');if(cur)bar.scrollLeft=cur.offsetLeft-bar.offsetWidth/2+cur.offsetWidth/2;
+new IntersectionObserver((e,o)=>{{if(e[0].isIntersecting){{load(t.findIndex(b=>b.getAttribute('aria-selected')==='true'));o.disconnect()}}}},{{rootMargin:'300px'}}).observe(r)}})()</script>
 </section>"""
 
 
+def shell_signup() -> str:
+    return getattr(sample, "SIGNUP", "/signup")
+
+
 def mcp_sec() -> str:
-    """Use Claritia from Claude, ChatGPT or any agent: the heading from the home page and a row of agent logos."""
+    """Use Claritia from Claude, ChatGPT or any agent: the words on the left, a chat in Claude doing the work on the right."""
     logos = "".join(f'<a class="pg-agent" href="/platform/mcp/"><img src="/assets/logos/{n}.svg" alt="" width="28" height="28">{esc(label)}</a>' for n, label in sample.AGENTS)
+    posts = [("linkedin", "Spring sale starts Monday", "Mon 9:00"), ("instagram", "Our new colors, up close", "Tue 12:30"),
+             ("x", "48 hours left on the sale", "Thu 3:15"), ("facebook", "Last call for 20% off", "Fri 6:00")]
+    rows = "".join(f'<li><img src="/assets/logos/{n}.svg" alt="" width="18" height="18"><b>{esc(t)}</b><small>{esc(w)}</small></li>' for n, t, w in posts)
+    demo = f"""<div class="pg-chat" aria-label="Claude planning a week of posts in Claritia">
+<div class="pg-chat__top"><img src="/assets/logos/claude.svg" alt="" width="20" height="20"><b>Claude</b><span class="pg-chat__on"><i></i>Claritia connected</span></div>
+<div class="pg-chat__body">
+<div class="pg-cm pg-cm--me"><p>Plan next week’s posts for our spring sale and put them on my Claritia calendar.</p><img src="/assets/demo/women-44.jpg" alt="" width="28" height="28"></div>
+<div class="pg-cm pg-cm--tool"><img src="/assets/brand/claritia-mark.svg" alt="" width="18" height="18"><span>Claritia is planning your week</span><em class="pg-cm__spin"></em><em class="pg-cm__ok">{i("check")}Done</em></div>
+<div class="pg-cm pg-cm--ai"><img src="/assets/logos/claude.svg" alt="" width="22" height="22"><div><p>Done. Four posts are on your calendar, each at the time your followers are online.</p>
+<ul class="pg-cm__posts">{rows}</ul></div></div>
+</div>
+<div class="pg-chat__in"><span>Reply to Claude…</span><i>{i("arrow")}</i></div>
+</div>
+<script>(()=>{{const c=document.currentScript.previousElementSibling;let on=0;const run=()=>{{c.classList.remove('go');void c.offsetWidth;c.classList.add('go')}};
+new IntersectionObserver(e=>{{if(e[0].isIntersecting&&!on){{on=1;run();setInterval(run,11000)}}}}).observe(c)}})()</script>"""
     return f"""<section class="sp-sec sp-agents pg-mcp" id="mcp" aria-labelledby="mcp-h">
-<div class="sp-frame">
-<h2 class="sp-hx" id="mcp-h">Run it in Claritia, or connect {sample.word("claude", "Claude,")} {sample.word("openai", "ChatGPT")} or any agent.</h2>
-<p class="sp-lead sp-lead--xl">Ask your AI chat to plan a campaign, write an email or check your results. Claritia does the work in your brand.</p>
+<div class="sp-frame pg-mcp__grid">
+<div>
+<h2 class="sp-h2" id="mcp-h">Run it in Claritia, or from {sample.word("claude", "Claude")} and {sample.word("openai", "ChatGPT")}</h2>
+<p class="sp-lead">Ask your AI chat to plan a campaign, write an email or check your results. Claritia does the work in your brand.</p>
 <div class="pg-agents">{logos}</div>
 <p class="sp-cta sp-cta--left"><a class="btn btn--outline btn--lg" href="/platform/mcp/">Connect your agent{i("arrow")}</a></p>
+</div>
+{demo}
 </div>
 </section>"""
 
@@ -302,7 +357,7 @@ def solution(p: dict, group: dict, folder: str, top: str) -> str:
 {sol_week(x)}
 {sol_links(x)}
 {mcp_sec()}
-{industries()}
+{industries(p["slug"])}
 {faq(p)}
 {sample.end()}
 </div>"""
