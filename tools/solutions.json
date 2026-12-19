@@ -958,6 +958,2328 @@
   ]
  },
  {
+  "name": "Industries",
+  "pages": [
+   {
+    "slug": "saas",
+    "name": "SaaS",
+    "short": "Trials, launches and product emails",
+    "icon": "grid",
+    "title": "Claritia for SaaS marketing | Claritia",
+    "desc": "Plan launches, send emails when people sign up or pay, and collect leads with forms. Tia drafts the work and you approve it.",
+    "h1": "Marketing for",
+    "tone": "SaaS companies",
+    "lead": "Plan launches, send emails when someone signs up or pays, and turn demo requests into leads in your CRM.",
+    "crumb": "New trials",
+    "ask": "Write a welcome series for new trials.",
+    "tools": 4,
+    "say": "I drafted 3 emails. The workflow starts when someone signs up in your app and skips the last email if they pay.",
+    "head": [
+     "Step",
+     "When",
+     ""
+    ],
+    "rows": [
+     [
+      "icon:bolt|Signed up in your app",
+      "Start",
+      "tag:Ready"
+     ],
+     [
+      "icon:mail|Welcome and first steps",
+      "Day 0",
+      "tag:Draft"
+     ],
+     [
+      "icon:mail|3 things to try this week",
+      "Day 2",
+      "tag:Draft"
+     ],
+     [
+      "icon:mail|Your trial ends soon",
+      "Day 12",
+      "tag:Draft"
+     ]
+    ],
+    "acts": [
+     "Approve the workflow",
+     "Change the timing"
+    ],
+    "how": [
+     "From signup",
+     "to paying customer"
+    ],
+    "blocks": [
+     [
+      "bolt",
+      "Emails from what people do",
+      "Start a workflow when someone signs up in your app, pays in Stripe or fills a form. Wait, branch and test two versions."
+     ],
+     [
+      "flag",
+      "Launches in one plan",
+      "Tell Tia what is new. Tia plans the email, the posts and a landing page, each with a date."
+     ],
+     [
+      "send",
+      "Demo requests to your CRM",
+      "Forms send each lead to HubSpot, Salesforce or Pipedrive, and Slack tells your team."
+     ]
+    ],
+    "works": [
+     [
+      "icon:mail",
+      "Email"
+     ],
+     [
+      "logo:stripe",
+      "Stripe"
+     ],
+     [
+      "logo:segment",
+      "Segment"
+     ],
+     [
+      "logo:hubspot",
+      "HubSpot"
+     ],
+     [
+      "logo:slack",
+      "Slack"
+     ],
+     [
+      "logo:linkedin",
+      "LinkedIn"
+     ]
+    ],
+    "faq_h": [
+     "Questions from",
+     "SaaS teams"
+    ],
+    "faq": [
+     [
+      "Can an email start from my app?",
+      "Yes. Send an event from your app or through Segment, and a workflow can start from it."
+     ],
+     [
+      "Can I stop emails when someone pays?",
+      "Yes. Add a branch that checks a Stripe payment and skips the rest."
+     ],
+     [
+      "Are there form templates for SaaS?",
+      "Yes. There are 42 ready-made SaaS forms. Start from one and change it in the editor or ask Tia."
+     ],
+     [
+      "Does anything go out without approval?",
+      "No. Sending, scheduling and publishing always wait for an owner to confirm."
+     ]
+    ]
+   },
+   {
+    "slug": "ecommerce",
+    "name": "Ecommerce",
+    "short": "Orders, launches and your list",
+    "icon": "heart",
+    "title": "Claritia for ecommerce marketing | Claritia",
+    "desc": "Send emails when someone orders in Shopify, plan product drops with emails and posts, and grow your list with forms.",
+    "h1": "Marketing for",
+    "tone": "online stores",
+    "lead": "Send emails when someone orders, plan product drops with emails and posts, and grow your list with forms.",
+    "crumb": "Spring drop",
+    "ask": "Plan the spring drop for next Thursday.",
+    "tools": 5,
+    "say": "I planned a teaser post, a launch email, 2 posts on the day and a back-in-stock form. All are drafts for you to check.",
+    "head": [
+     "Piece",
+     "Kind",
+     "Day",
+     ""
+    ],
+    "rows": [
+     [
+      "logo:instagram|Something new is coming",
+      "Social",
+      "Tue",
+      "tag:Draft"
+     ],
+     [
+      "icon:mail|The spring drop is here",
+      "Email",
+      "Thu",
+      "tag:Draft"
+     ],
+     [
+      "logo:instagram|See it in color",
+      "Social",
+      "Thu",
+      "tag:Draft"
+     ],
+     [
+      "icon:form|Tell me when it is back",
+      "Form",
+      "Thu",
+      "tag:Draft"
+     ]
+    ],
+    "acts": [
+     "Approve all 4",
+     "Change the email"
+    ],
+    "how": [
+     "More orders from",
+     "the people who know you"
+    ],
+    "blocks": [
+     [
+      "heart",
+      "Emails after an order",
+      "Start a workflow from a Shopify order. Say thanks, ask for a review a week later, and suggest what to try next."
+     ],
+     [
+      "cal",
+      "Drops on one calendar",
+      "Emails and posts for each drop sit on one calendar with dates, so nothing goes out early."
+     ],
+     [
+      "form",
+      "Forms that grow your list",
+      "Signup, back-in-stock and custom order forms add people to your list with their consent."
+     ]
+    ],
+    "works": [
+     [
+      "icon:mail",
+      "Email"
+     ],
+     [
+      "logo:shopify",
+      "Shopify"
+     ],
+     [
+      "logo:stripe",
+      "Stripe"
+     ],
+     [
+      "logo:instagram",
+      "Instagram"
+     ],
+     [
+      "logo:meta",
+      "Facebook"
+     ],
+     [
+      "logo:googleanalytics",
+      "Google Analytics"
+     ]
+    ],
+    "faq_h": [
+     "Questions from",
+     "online stores"
+    ],
+    "faq": [
+     [
+      "Does Claritia work with Shopify?",
+      "Yes. Connect your store, and a workflow can start when someone places an order."
+     ],
+     [
+      "Can I move my list from Mailchimp?",
+      "Yes. Pick a Mailchimp audience and Claritia moves the people, their tags and who unsubscribed."
+     ],
+     [
+      "Are there form templates for ecommerce?",
+      "Yes. There are 21 ready-made ecommerce forms. Start from one and change it in the editor or ask Tia."
+     ],
+     [
+      "Does anything go out without approval?",
+      "No. Sending, scheduling and publishing always wait for an owner to confirm."
+     ]
+    ]
+   },
+   {
+    "slug": "agency",
+    "name": "Agencies",
+    "short": "Win and keep clients",
+    "icon": "users",
+    "title": "Claritia for agency marketing and client intake | Claritia",
+    "desc": "Win new clients with audit and quote forms, follow up each inquiry by email, and keep client briefs in one place.",
+    "h1": "Win more clients",
+    "tone": "for your agency",
+    "lead": "Collect inquiries with audit and quote forms, follow up each one by email, and keep briefs and approvals in one place.",
+    "crumb": "Inquiries",
+    "ask": "Who asked for a quote this week?",
+    "tools": 2,
+    "say": "5 people filled the website quote form. 2 asked for over $10k. Each got your follow-up email, and Leo has the two big ones.",
+    "head": [
+     "Inquiry",
+     "Budget",
+     "Owner",
+     ""
+    ],
+    "rows": [
+     [
+      "icon:form|Acme Bakery",
+      "$12k",
+      "Leo",
+      "tag:Needs you"
+     ],
+     [
+      "icon:form|Riverside Dental",
+      "$15k",
+      "Leo",
+      "tag:Needs you"
+     ],
+     [
+      "icon:form|Blue Kite Studio",
+      "$4k",
+      "Maya",
+      "tag:Sent"
+     ],
+     [
+      "icon:form|Lumen Yoga",
+      "$3k",
+      "Maya",
+      "tag:Sent"
+     ]
+    ],
+    "acts": [
+     "Open the inquiries",
+     "Send to HubSpot"
+    ],
+    "how": [
+     "From inquiry",
+     "to signed client"
+    ],
+    "blocks": [
+     [
+      "form",
+      "Quote and audit forms",
+      "Website quote, SEO audit and project brief forms. Answers set the budget and the owner."
+     ],
+     [
+      "mail",
+      "A follow-up for each inquiry",
+      "A workflow emails each person right away and pings your team in Slack."
+     ],
+     [
+      "check",
+      "Briefs and sign-off",
+      "Creative briefs, content approval and scope sign-off forms keep client answers in one place."
+     ]
+    ],
+    "works": [
+     [
+      "icon:mail",
+      "Email"
+     ],
+     [
+      "logo:hubspot",
+      "HubSpot"
+     ],
+     [
+      "logo:pipedrive",
+      "Pipedrive"
+     ],
+     [
+      "logo:slack",
+      "Slack"
+     ],
+     [
+      "logo:wordpress",
+      "WordPress"
+     ],
+     [
+      "logo:webflow",
+      "Webflow"
+     ]
+    ],
+    "faq_h": [
+     "Questions from",
+     "agencies"
+    ],
+    "faq": [
+     [
+      "Can I run each client in its own workspace?",
+      "Yes. Each workspace has its own brand, people and campaigns. Switch between them from the sidebar."
+     ],
+     [
+      "Can a form set who follows up?",
+      "Yes. Use the answers to set the owner and send the lead to your CRM."
+     ],
+     [
+      "Are there form templates for agency?",
+      "Yes. There are 24 ready-made agency forms. Start from one and change it in the editor or ask Tia."
+     ],
+     [
+      "Does anything go out without approval?",
+      "No. Sending, scheduling and publishing always wait for an owner to confirm."
+     ]
+    ]
+   },
+   {
+    "slug": "consulting",
+    "name": "Consulting",
+    "short": "Turn expertise into leads",
+    "icon": "chat",
+    "title": "Claritia for consultants and consulting firms | Claritia",
+    "desc": "Share reports and checklists behind a form, follow up each download by email, and post what you know on LinkedIn.",
+    "h1": "Turn what you know",
+    "tone": "into new clients",
+    "lead": "Share reports and checklists behind a form, follow up each download by email, and post what you know on LinkedIn.",
+    "crumb": "AI readiness",
+    "ask": "Plan a campaign for our AI readiness checklist.",
+    "tools": 5,
+    "say": "I planned a landing page with the checklist form, a 3-email follow-up and 3 LinkedIn posts over two weeks.",
+    "head": [
+     "Piece",
+     "Kind",
+     "Day",
+     ""
+    ],
+    "rows": [
+     [
+      "icon:page|Is your team ready for AI?",
+      "Landing page",
+      "Mon",
+      "tag:Draft"
+     ],
+     [
+      "icon:mail|Your checklist and 3 next steps",
+      "Email",
+      "On download",
+      "tag:Draft"
+     ],
+     [
+      "logo:linkedin|What we see in most teams",
+      "Social",
+      "Tue",
+      "tag:Draft"
+     ],
+     [
+      "logo:linkedin|One question to ask first",
+      "Social",
+      "Thu",
+      "tag:Draft"
+     ]
+    ],
+    "acts": [
+     "Approve all 4",
+     "Change the posts"
+    ],
+    "how": [
+     "Expertise that",
+     "brings in work"
+    ],
+    "blocks": [
+     [
+      "page",
+      "Reports behind a form",
+      "Build a landing page with a form in minutes. Each download adds the person to your list."
+     ],
+     [
+      "flow",
+      "Follow-ups that keep going",
+      "A workflow sends the report, then a few useful emails. Stop it when someone replies or books a call in your CRM."
+     ],
+     [
+      "pen",
+      "Posts in your voice",
+      "Tia writes LinkedIn posts from your report in the words you use, and you approve each one."
+     ]
+    ],
+    "works": [
+     [
+      "icon:mail",
+      "Email"
+     ],
+     [
+      "logo:linkedin",
+      "LinkedIn"
+     ],
+     [
+      "logo:hubspot",
+      "HubSpot"
+     ],
+     [
+      "logo:salesforce",
+      "Salesforce"
+     ],
+     [
+      "logo:googledocs",
+      "Google Docs"
+     ]
+    ],
+    "faq_h": [
+     "Questions from",
+     "consultants"
+    ],
+    "faq": [
+     [
+      "Is there a free plan?",
+      "Yes. Free is for one person and needs no card. It has unlimited forms and 100 AI credits a month."
+     ],
+     [
+      "Can Tia write in my voice?",
+      "Yes. Add your website and Claritia saves your tone and the words you use. Every draft uses them."
+     ],
+     [
+      "Are there form templates for consulting?",
+      "Yes. There are 13 ready-made consulting forms. Start from one and change it in the editor or ask Tia."
+     ],
+     [
+      "Does anything go out without approval?",
+      "No. Sending, scheduling and publishing always wait for an owner to confirm."
+     ]
+    ]
+   },
+   {
+    "slug": "healthcare",
+    "name": "Healthcare",
+    "short": "Clear forms and reminders",
+    "icon": "shield",
+    "title": "Claritia for healthcare marketing | Claritia",
+    "desc": "Collect new patient inquiries with clear forms, send helpful emails, and plan health talks and posts in one place.",
+    "h1": "Marketing for",
+    "tone": "clinics and care teams",
+    "lead": "Collect new patient inquiries with clear forms, send helpful emails and plan health talks and posts in one place.",
+    "crumb": "Health talk",
+    "ask": "Plan the sign-ups for our March health talk.",
+    "tools": 4,
+    "say": "I made a sign-up form, a confirmation email and a reminder 2 days before. 2 posts point people to the form.",
+    "head": [
+     "Piece",
+     "Kind",
+     "When",
+     ""
+    ],
+    "rows": [
+     [
+      "icon:form|Save your seat",
+      "Form",
+      "Now",
+      "tag:Draft"
+     ],
+     [
+      "icon:mail|You are signed up",
+      "Email",
+      "On sign-up",
+      "tag:Draft"
+     ],
+     [
+      "icon:mail|See you on Thursday",
+      "Email",
+      "2 days before",
+      "tag:Draft"
+     ],
+     [
+      "logo:meta|Free talk: sleep and stress",
+      "Social",
+      "Mon",
+      "tag:Draft"
+     ]
+    ],
+    "acts": [
+     "Approve all 4",
+     "Change the form"
+    ],
+    "how": [
+     "Clear and kind",
+     "at every step"
+    ],
+    "blocks": [
+     [
+      "form",
+      "Forms people can finish",
+      "One question at a time, on any phone. Home care, inquiry and event forms are ready to start from."
+     ],
+     [
+      "mail",
+      "Emails at the right time",
+      "Confirm a sign-up right away and send a reminder before the day with a wait step."
+     ],
+     [
+      "lock",
+      "Only owners send",
+      "Only workspace owners can confirm a send, a schedule or a publish."
+     ]
+    ],
+    "works": [
+     [
+      "icon:mail",
+      "Email"
+     ],
+     [
+      "logo:meta",
+      "Facebook"
+     ],
+     [
+      "logo:instagram",
+      "Instagram"
+     ],
+     [
+      "logo:googlesheets",
+      "Google Sheets"
+     ],
+     [
+      "logo:slack",
+      "Slack"
+     ]
+    ],
+    "faq_h": [
+     "Questions from",
+     "care teams"
+    ],
+    "faq": [
+     [
+      "Should I collect medical details in a form?",
+      "Keep forms to contact details and the reason someone is reaching out. Ask for medical details in your own care systems."
+     ],
+     [
+      "Can I send a reminder before an event?",
+      "Yes. A workflow can wait until a set day and time, then send the reminder."
+     ],
+     [
+      "Are there form templates for healthcare?",
+      "Yes. There are 20 ready-made healthcare forms. Start from one and change it in the editor or ask Tia."
+     ],
+     [
+      "Does anything go out without approval?",
+      "No. Sending, scheduling and publishing always wait for an owner to confirm."
+     ]
+    ]
+   },
+   {
+    "slug": "real-estate",
+    "name": "Real estate",
+    "short": "Buyer and seller leads",
+    "icon": "home",
+    "title": "Claritia for real estate marketing | Claritia",
+    "desc": "Collect buyer and seller leads with forms, follow up each one by email, and post new listings on social.",
+    "h1": "Marketing for",
+    "tone": "real estate teams",
+    "lead": "Collect buyer and seller leads with forms, follow up each one by email and post new listings on social.",
+    "crumb": "New listing",
+    "ask": "Post the new listing on Oak Street this week.",
+    "tools": 4,
+    "say": "I wrote 3 posts and an email to buyers who asked about this area. The buyer form is linked in each one.",
+    "head": [
+     "Piece",
+     "Kind",
+     "Day",
+     ""
+    ],
+    "rows": [
+     [
+      "logo:instagram|Just listed on Oak Street",
+      "Social",
+      "Mon",
+      "tag:Draft"
+     ],
+     [
+      "logo:meta|3 bedrooms, big garden",
+      "Social",
+      "Mon",
+      "tag:Draft"
+     ],
+     [
+      "icon:mail|A new home in your area",
+      "Email",
+      "Tue",
+      "tag:Draft"
+     ],
+     [
+      "logo:instagram|Open house this Saturday",
+      "Social",
+      "Thu",
+      "tag:Draft"
+     ]
+    ],
+    "acts": [
+     "Approve all 4",
+     "Change the email"
+    ],
+    "how": [
+     "More leads from",
+     "every listing"
+    ],
+    "blocks": [
+     [
+      "form",
+      "Buyer and seller forms",
+      "Buyer inquiry, home value and lease forms. Answers set the owner and the area."
+     ],
+     [
+      "mail",
+      "Follow up right away",
+      "Each new lead gets an email in minutes, and your team gets a Slack message."
+     ],
+     [
+      "social",
+      "Listings on social",
+      "Tia writes posts for each listing and puts them on the calendar for your approval."
+     ]
+    ],
+    "works": [
+     [
+      "icon:mail",
+      "Email"
+     ],
+     [
+      "logo:instagram",
+      "Instagram"
+     ],
+     [
+      "logo:meta",
+      "Facebook"
+     ],
+     [
+      "logo:hubspot",
+      "HubSpot"
+     ],
+     [
+      "logo:gohighlevel",
+      "HighLevel"
+     ]
+    ],
+    "faq_h": [
+     "Questions from",
+     "real estate teams"
+    ],
+    "faq": [
+     [
+      "Can I email buyers who asked about an area?",
+      "Yes. Save an audience from the form answers, like everyone who asked about one area."
+     ],
+     [
+      "Can leads go to my CRM?",
+      "Yes. Send them to HubSpot, Salesforce, HighLevel or 9 other CRMs."
+     ],
+     [
+      "Are there form templates for real estate?",
+      "Yes. There are 28 ready-made real estate forms. Start from one and change it in the editor or ask Tia."
+     ],
+     [
+      "Does anything go out without approval?",
+      "No. Sending, scheduling and publishing always wait for an owner to confirm."
+     ]
+    ]
+   },
+   {
+    "slug": "education",
+    "name": "Education",
+    "short": "Applications, events and families",
+    "icon": "pen",
+    "title": "Claritia for schools and education marketing | Claritia",
+    "desc": "Take applications and event sign-ups with forms, keep families and students up to date by email, and plan posts.",
+    "h1": "Marketing for",
+    "tone": "schools and courses",
+    "lead": "Take applications and event sign-ups with forms, keep families and students up to date by email and plan posts.",
+    "crumb": "Open day",
+    "ask": "Plan the open day for May 10.",
+    "tools": 5,
+    "say": "I planned a sign-up form, a confirmation email, a reminder the day before and 3 posts. All are drafts for you to check.",
+    "head": [
+     "Piece",
+     "Kind",
+     "When",
+     ""
+    ],
+    "rows": [
+     [
+      "icon:form|Come to our open day",
+      "Form",
+      "Now",
+      "tag:Draft"
+     ],
+     [
+      "icon:mail|You are booked in",
+      "Email",
+      "On sign-up",
+      "tag:Draft"
+     ],
+     [
+      "icon:mail|See you tomorrow",
+      "Email",
+      "May 9",
+      "tag:Draft"
+     ],
+     [
+      "logo:instagram|A day in our classrooms",
+      "Social",
+      "May 2",
+      "tag:Draft"
+     ]
+    ],
+    "acts": [
+     "Approve all 4",
+     "Change the posts"
+    ],
+    "how": [
+     "From first visit",
+     "to first day"
+    ],
+    "blocks": [
+     [
+      "form",
+      "Applications and sign-ups",
+      "Application, enrollment and event forms that families can finish on a phone."
+     ],
+     [
+      "mail",
+      "Updates by email",
+      "Send term updates to a list, and start a workflow when someone applies."
+     ],
+     [
+      "cal",
+      "Posts on one calendar",
+      "Plan posts for open days and term dates on one calendar, and approve each one."
+     ]
+    ],
+    "works": [
+     [
+      "icon:mail",
+      "Email"
+     ],
+     [
+      "logo:instagram",
+      "Instagram"
+     ],
+     [
+      "logo:meta",
+      "Facebook"
+     ],
+     [
+      "logo:googlesheets",
+      "Google Sheets"
+     ],
+     [
+      "logo:googledrive",
+      "Google Drive"
+     ]
+    ],
+    "faq_h": [
+     "Questions from",
+     "schools"
+    ],
+    "faq": [
+     [
+      "Can families upload files in a form?",
+      "Yes. Forms can take file uploads, like a transcript or a photo."
+     ],
+     [
+      "Can I send a reminder before the open day?",
+      "Yes. A workflow can wait until a set day and time, then send the reminder."
+     ],
+     [
+      "Are there form templates for education?",
+      "Yes. There are 48 ready-made education forms. Start from one and change it in the editor or ask Tia."
+     ],
+     [
+      "Does anything go out without approval?",
+      "No. Sending, scheduling and publishing always wait for an owner to confirm."
+     ]
+    ]
+   },
+   {
+    "slug": "legal",
+    "name": "Legal",
+    "short": "Case inquiries and follow-up",
+    "icon": "lock",
+    "title": "Claritia for law firm marketing | Claritia",
+    "desc": "Take case inquiries with clear forms, route each one to the right person, and send helpful emails and posts.",
+    "h1": "Marketing for",
+    "tone": "law firms",
+    "lead": "Take case inquiries with clear forms, send each one to the right person and share helpful emails and posts.",
+    "crumb": "Inquiries",
+    "ask": "Which case inquiries came in this week?",
+    "tools": 2,
+    "say": "7 inquiries came in. 4 are family law and 3 are business. Each got your reply email, and the right partner has them.",
+    "head": [
+     "Inquiry",
+     "Area",
+     "Owner",
+     ""
+    ],
+    "rows": [
+     [
+      "icon:form|J. Moreno",
+      "Family",
+      "Dana",
+      "tag:Needs you"
+     ],
+     [
+      "icon:form|K. Patel",
+      "Business",
+      "Sam",
+      "tag:Needs you"
+     ],
+     [
+      "icon:form|L. Chen",
+      "Family",
+      "Dana",
+      "tag:Sent"
+     ],
+     [
+      "icon:form|R. Okafor",
+      "Business",
+      "Sam",
+      "tag:Sent"
+     ]
+    ],
+    "acts": [
+     "Open the inquiries",
+     "Send to the CRM"
+    ],
+    "how": [
+     "Every inquiry",
+     "answered fast"
+    ],
+    "blocks": [
+     [
+      "form",
+      "Case inquiry forms",
+      "Case review, conflict check and consultation request forms. Answers set the practice area."
+     ],
+     [
+      "users",
+      "To the right person",
+      "Each inquiry goes to the right partner, with a Slack or Teams message."
+     ],
+     [
+      "mail",
+      "Helpful emails",
+      "Send guides to people who asked, and plan posts that explain your practice areas."
+     ]
+    ],
+    "works": [
+     [
+      "icon:mail",
+      "Email"
+     ],
+     [
+      "logo:linkedin",
+      "LinkedIn"
+     ],
+     [
+      "logo:salesforce",
+      "Salesforce"
+     ],
+     [
+      "logo:teams",
+      "Microsoft Teams"
+     ],
+     [
+      "logo:docusign",
+      "DocuSign"
+     ]
+    ],
+    "faq_h": [
+     "Questions from",
+     "law firms"
+    ],
+    "faq": [
+     [
+      "Can each inquiry go to the right person?",
+      "Yes. Use the practice area answer to set the owner and send the lead to your CRM."
+     ],
+     [
+      "Can I send a reply email right away?",
+      "Yes. A workflow emails each person as soon as the form is filled."
+     ],
+     [
+      "Are there form templates for legal?",
+      "Yes. There are 10 ready-made legal forms. Start from one and change it in the editor or ask Tia."
+     ],
+     [
+      "Does anything go out without approval?",
+      "No. Sending, scheduling and publishing always wait for an owner to confirm."
+     ]
+    ]
+   },
+   {
+    "slug": "fitness",
+    "name": "Fitness",
+    "short": "Classes, trials and members",
+    "icon": "bolt",
+    "title": "Claritia for gyms and fitness studios | Claritia",
+    "desc": "Fill classes with sign-up forms, welcome new members by email, and post the week's classes on social.",
+    "h1": "Marketing for",
+    "tone": "gyms and studios",
+    "lead": "Fill classes with sign-up forms, welcome new members by email and post the week's classes on social.",
+    "crumb": "Free trial week",
+    "ask": "Plan a free trial week for January.",
+    "tools": 5,
+    "say": "I planned a trial form, a 3-email welcome and 4 posts. People who come twice get an offer on day 6.",
+    "head": [
+     "Piece",
+     "Kind",
+     "When",
+     ""
+    ],
+    "rows": [
+     [
+      "icon:form|Try a week for free",
+      "Form",
+      "Now",
+      "tag:Draft"
+     ],
+     [
+      "icon:mail|Your first class",
+      "Email",
+      "Day 0",
+      "tag:Draft"
+     ],
+     [
+      "icon:mail|How did it feel?",
+      "Email",
+      "Day 3",
+      "tag:Draft"
+     ],
+     [
+      "logo:instagram|New year, new routine",
+      "Social",
+      "Jan 2",
+      "tag:Draft"
+     ]
+    ],
+    "acts": [
+     "Approve all 4",
+     "Change the offer"
+    ],
+    "how": [
+     "From first class",
+     "to member"
+    ],
+    "blocks": [
+     [
+      "form",
+      "Trial and waitlist forms",
+      "Class pack, waitlist and trial forms. People join your list as they sign up."
+     ],
+     [
+      "flow",
+      "A welcome that keeps going",
+      "A workflow welcomes each person, checks in on day 3 and sends an offer later."
+     ],
+     [
+      "social",
+      "This week's classes",
+      "Tia writes posts for the week's classes and puts them on the calendar."
+     ]
+    ],
+    "works": [
+     [
+      "icon:mail",
+      "Email"
+     ],
+     [
+      "logo:instagram",
+      "Instagram"
+     ],
+     [
+      "logo:meta",
+      "Facebook"
+     ],
+     [
+      "logo:stripe",
+      "Stripe"
+     ],
+     [
+      "logo:square",
+      "Square"
+     ]
+    ],
+    "faq_h": [
+     "Questions from",
+     "gyms and studios"
+    ],
+    "faq": [
+     [
+      "Can I email people who left?",
+      "Yes. The cancel reason form saves why, and you can send a win-back email to that audience."
+     ],
+     [
+      "Can I post the week's classes?",
+      "Yes. Tia drafts the posts and you approve each one before it goes out."
+     ],
+     [
+      "Are there form templates for fitness?",
+      "Yes. There are 20 ready-made fitness forms. Start from one and change it in the editor or ask Tia."
+     ],
+     [
+      "Does anything go out without approval?",
+      "No. Sending, scheduling and publishing always wait for an owner to confirm."
+     ]
+    ]
+   },
+   {
+    "slug": "b2b-services",
+    "name": "B2B services",
+    "short": "Leads that turn into deals",
+    "icon": "flag",
+    "title": "Claritia for B2B services marketing | Claritia",
+    "desc": "Collect leads with forms and landing pages, follow up each one by email, and send them to your CRM with the right owner.",
+    "h1": "Marketing for",
+    "tone": "B2B service firms",
+    "lead": "Collect leads with forms and landing pages, follow up each one by email and send them to your CRM with the right owner.",
+    "crumb": "Q2 leads",
+    "ask": "How many leads did the Q2 campaign bring in?",
+    "tools": 3,
+    "say": "The Q2 campaign brought in 64 leads. 41 came from the guide page and 23 from LinkedIn posts. 18 are in HubSpot as deals.",
+    "head": [
+     "Source",
+     "Leads",
+     "Deals",
+     ""
+    ],
+    "rows": [
+     [
+      "icon:page|Guide landing page",
+      "41",
+      "12",
+      "tag:Top"
+     ],
+     [
+      "logo:linkedin|LinkedIn posts",
+      "23",
+      "6",
+      ""
+     ],
+     [
+      "icon:mail|Follow-up emails",
+      "-",
+      "18",
+      ""
+     ]
+    ],
+    "acts": [
+     "Open the campaign",
+     "See the leads"
+    ],
+    "how": [
+     "Leads your sales team",
+     "can work with"
+    ],
+    "blocks": [
+     [
+      "page",
+      "Pages and forms",
+      "Build a landing page with a form for each offer. Each answer is saved to the person."
+     ],
+     [
+      "send",
+      "To your CRM",
+      "Send each lead to HubSpot, Salesforce or 10 other CRMs, with the right owner."
+     ],
+     [
+      "chart",
+      "Where leads come from",
+      "Links carry UTM tags, so each lead shows the campaign, page or post it came from."
+     ]
+    ],
+    "works": [
+     [
+      "icon:mail",
+      "Email"
+     ],
+     [
+      "logo:hubspot",
+      "HubSpot"
+     ],
+     [
+      "logo:salesforce",
+      "Salesforce"
+     ],
+     [
+      "logo:linkedin",
+      "LinkedIn"
+     ],
+     [
+      "logo:googleanalytics",
+      "Google Analytics"
+     ]
+    ],
+    "faq_h": [
+     "Questions from",
+     "B2B firms"
+    ],
+    "faq": [
+     [
+      "Does Claritia sync both ways with HubSpot?",
+      "Yes. People come in from HubSpot and new leads go out to it."
+     ],
+     [
+      "Can I see which campaign a lead came from?",
+      "Yes. Links carry UTM tags, and each lead keeps the page or post it came from."
+     ],
+     [
+      "Do you have Salesforce?",
+      "Yes, on Business. Leads, contacts and accounts sync both ways every 5 minutes."
+     ],
+     [
+      "Does anything go out without approval?",
+      "No. Sending, scheduling and publishing always wait for an owner to confirm."
+     ]
+    ]
+   },
+   {
+    "slug": "nonprofits",
+    "name": "Nonprofits",
+    "short": "Donors, volunteers and events",
+    "icon": "like",
+    "title": "Claritia for nonprofit marketing | Claritia",
+    "desc": "Sign up volunteers and members with forms, keep supporters up to date by email, and plan events and posts.",
+    "h1": "Marketing for",
+    "tone": "nonprofits",
+    "lead": "Sign up volunteers and members with forms, keep supporters up to date by email and plan events and posts.",
+    "crumb": "Charity run",
+    "ask": "Plan the charity run in June.",
+    "tools": 5,
+    "say": "I planned a runner sign-up form, a volunteer form, 2 emails to supporters and 4 posts. All are drafts for you to check.",
+    "head": [
+     "Piece",
+     "Kind",
+     "When",
+     ""
+    ],
+    "rows": [
+     [
+      "icon:form|Run with us on June 14",
+      "Form",
+      "Now",
+      "tag:Draft"
+     ],
+     [
+      "icon:form|Help on the day",
+      "Form",
+      "Now",
+      "tag:Draft"
+     ],
+     [
+      "icon:mail|Join our charity run",
+      "Email",
+      "May 1",
+      "tag:Draft"
+     ],
+     [
+      "logo:meta|Why we run",
+      "Social",
+      "May 3",
+      "tag:Draft"
+     ]
+    ],
+    "acts": [
+     "Approve all 4",
+     "Change the emails"
+    ],
+    "how": [
+     "Bring your",
+     "supporters closer"
+    ],
+    "blocks": [
+     [
+      "form",
+      "Volunteer and member forms",
+      "Membership, volunteer and event forms that people can finish on a phone."
+     ],
+     [
+      "mail",
+      "Updates for supporters",
+      "Send updates to a list, and thank each new member with a workflow."
+     ],
+     [
+      "cal",
+      "Events on one calendar",
+      "Plan the emails and posts for each event on one calendar, and approve each one."
+     ]
+    ],
+    "works": [
+     [
+      "icon:mail",
+      "Email"
+     ],
+     [
+      "logo:meta",
+      "Facebook"
+     ],
+     [
+      "logo:instagram",
+      "Instagram"
+     ],
+     [
+      "logo:paypal",
+      "PayPal"
+     ],
+     [
+      "logo:googlesheets",
+      "Google Sheets"
+     ]
+    ],
+    "faq_h": [
+     "Questions from",
+     "nonprofits"
+    ],
+    "faq": [
+     [
+      "Is there a free plan?",
+      "Yes. Free is for one person and needs no card. It has unlimited forms and 100 AI credits a month."
+     ],
+     [
+      "Can I thank each new member by email?",
+      "Yes. A workflow can send a thank-you email as soon as the form is filled."
+     ],
+     [
+      "Are there form templates for nonprofit?",
+      "Yes. There are 24 ready-made nonprofit forms. Start from one and change it in the editor or ask Tia."
+     ],
+     [
+      "Does anything go out without approval?",
+      "No. Sending, scheduling and publishing always wait for an owner to confirm."
+     ]
+    ]
+   },
+   {
+    "slug": "restaurants",
+    "name": "Restaurants",
+    "short": "Specials, events and regulars",
+    "icon": "star",
+    "title": "Claritia for restaurant marketing | Claritia",
+    "desc": "Post the week's specials, email your regulars about events, and take catering and private event inquiries with forms.",
+    "h1": "Marketing for",
+    "tone": "restaurants and cafes",
+    "lead": "Post the week's specials, email your regulars about events and take catering and private event inquiries with forms.",
+    "crumb": "This week",
+    "ask": "Plan this week's posts and the wine night email.",
+    "tools": 4,
+    "say": "I wrote 4 posts for the week's specials and an email to your regulars about Friday's wine night.",
+    "head": [
+     "Piece",
+     "Kind",
+     "Day",
+     ""
+    ],
+    "rows": [
+     [
+      "logo:instagram|Soup of the week",
+      "Social",
+      "Mon",
+      "tag:Draft"
+     ],
+     [
+      "logo:meta|Lunch special: 2 for 1",
+      "Social",
+      "Wed",
+      "tag:Draft"
+     ],
+     [
+      "icon:mail|Wine night this Friday",
+      "Email",
+      "Wed",
+      "tag:Draft"
+     ],
+     [
+      "logo:instagram|See you tonight",
+      "Social",
+      "Fri",
+      "tag:Draft"
+     ]
+    ],
+    "acts": [
+     "Approve all 4",
+     "Change the email"
+    ],
+    "how": [
+     "Keep your regulars",
+     "coming back"
+    ],
+    "blocks": [
+     [
+      "social",
+      "The week's posts",
+      "Tell Tia what is on this week. Tia writes the posts and puts them on the calendar."
+     ],
+     [
+      "mail",
+      "Emails to your regulars",
+      "Build your list with a signup form and send event news to it."
+     ],
+     [
+      "form",
+      "Catering inquiries",
+      "Take catering and private event inquiries with a form, and reply to each one by email."
+     ]
+    ],
+    "works": [
+     [
+      "icon:mail",
+      "Email"
+     ],
+     [
+      "logo:instagram",
+      "Instagram"
+     ],
+     [
+      "logo:meta",
+      "Facebook"
+     ],
+     [
+      "logo:square",
+      "Square"
+     ],
+     [
+      "logo:googlesheets",
+      "Google Sheets"
+     ]
+    ],
+    "faq_h": [
+     "Questions from",
+     "restaurants"
+    ],
+    "faq": [
+     [
+      "Is there a free plan?",
+      "Yes. Free is for one person and needs no card. It has unlimited forms and 100 AI credits a month."
+     ],
+     [
+      "Can I post on Instagram and Facebook?",
+      "Yes. Connect your accounts and approve each post before it goes out."
+     ],
+     [
+      "Can people sign up for my emails in the restaurant?",
+      "Yes. Share a form link or a QR code that opens the signup form."
+     ],
+     [
+      "Does anything go out without approval?",
+      "No. Sending, scheduling and publishing always wait for an owner to confirm."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Use cases",
+  "pages": [
+   {
+    "slug": "launch",
+    "name": "Launch a report or a product",
+    "short": "Plan every piece of a launch",
+    "icon": "flag",
+    "title": "Plan a product or report launch | Claritia",
+    "desc": "Tell Tia what you are launching. Tia plans the emails, posts and landing page, gives each a date, and waits for your OK.",
+    "h1": "Launch with",
+    "tone": "every piece planned",
+    "lead": "Tell Tia what you are launching. Tia plans the emails, posts and landing page, gives each a date and waits for your OK.",
+    "crumb": "Report launch",
+    "ask": "We publish our 2027 report on March 3. Plan the launch.",
+    "tools": 6,
+    "say": "I planned 7 pieces over two weeks: a landing page with a download form, 2 emails and 4 posts. All are drafts.",
+    "head": [
+     "Piece",
+     "Kind",
+     "Day",
+     ""
+    ],
+    "rows": [
+     [
+      "icon:page|Get the 2027 report",
+      "Landing page",
+      "Mar 3",
+      "tag:Draft"
+     ],
+     [
+      "icon:mail|Our 2027 report is out",
+      "Email",
+      "Mar 3",
+      "tag:Draft"
+     ],
+     [
+      "logo:linkedin|5 things we found",
+      "Social",
+      "Mar 3",
+      "tag:Draft"
+     ],
+     [
+      "logo:x|The number that surprised us",
+      "Social",
+      "Mar 5",
+      "tag:Draft"
+     ],
+     [
+      "icon:mail|Did you see page 12?",
+      "Email",
+      "Mar 10",
+      "tag:Draft"
+     ]
+    ],
+    "acts": [
+     "Approve all 7",
+     "Open the campaign"
+    ],
+    "how": [
+     "One plan for",
+     "the whole launch"
+    ],
+    "blocks": [
+     [
+      "spark",
+      "A plan from one line",
+      "Tia lists the pieces, sets the dates and writes each draft in your brand voice."
+     ],
+     [
+      "check",
+      "You approve each piece",
+      "Each piece waits for an approver. Nothing is sent or posted until an owner confirms."
+     ],
+     [
+      "chart",
+      "Results in the campaign",
+      "Opens, clicks, posts and new leads show on the campaign page next to the goal."
+     ]
+    ],
+    "works": [
+     [
+      "icon:mail",
+      "Email"
+     ],
+     [
+      "logo:linkedin",
+      "LinkedIn"
+     ],
+     [
+      "logo:instagram",
+      "Instagram"
+     ],
+     [
+      "logo:x",
+      "X"
+     ],
+     [
+      "logo:meta",
+      "Facebook"
+     ],
+     [
+      "logo:googleanalytics",
+      "Google Analytics"
+     ]
+    ],
+    "faq_h": [
+     "Questions about",
+     "launches"
+    ],
+    "faq": [
+     [
+      "Can I set a goal for the launch?",
+      "Yes. Give the campaign a goal, like 500 downloads, and see how close you are."
+     ],
+     [
+      "Can I change the plan?",
+      "Yes. Ask Tia to change a piece, move a date or add a post, or edit it yourself."
+     ],
+     [
+      "Can I reuse the plan next time?",
+      "Yes. Save the campaign as a template and start the next launch from it."
+     ],
+     [
+      "Does anything go out without approval?",
+      "No. Sending, scheduling and publishing always wait for an owner to confirm."
+     ]
+    ]
+   },
+   {
+    "slug": "lead-follow-up",
+    "name": "Follow up every new lead",
+    "short": "An email for every form",
+    "icon": "send",
+    "title": "Follow up every new lead by email | Claritia",
+    "desc": "Each form answer starts an email workflow. Send a reply in minutes, tell your team in Slack and send the lead to your CRM.",
+    "h1": "Follow up",
+    "tone": "every new lead",
+    "lead": "Each form answer starts a workflow. Reply in minutes, tell your team in Slack and send the lead to your CRM.",
+    "crumb": "Demo request",
+    "ask": "Make a follow-up for the demo request form.",
+    "tools": 3,
+    "say": "Done. The reply goes out right away, Slack tells sales, and if they don't click in 3 days a second email goes out.",
+    "head": [
+     "Step",
+     "When",
+     ""
+    ],
+    "rows": [
+     [
+      "icon:form|Demo request filled",
+      "Start",
+      "tag:Ready"
+     ],
+     [
+      "icon:mail|Thanks, here is what happens next",
+      "Right away",
+      "tag:Draft"
+     ],
+     [
+      "icon:chat|Message #sales in Slack",
+      "Right away",
+      "tag:Draft"
+     ],
+     [
+      "icon:mail|A short case study",
+      "Day 3, if no click",
+      "tag:Draft"
+     ]
+    ],
+    "acts": [
+     "Approve the workflow",
+     "Change the steps"
+    ],
+    "how": [
+     "No lead",
+     "left waiting"
+    ],
+    "blocks": [
+     [
+      "flow",
+      "Workflows from forms",
+      "Start from a form, a link click or a new person on a list. Add waits, branches and A/B tests."
+     ],
+     [
+      "send",
+      "Leads to your CRM",
+      "Send each lead to HubSpot, Salesforce or 10 other CRMs, with your matching rules."
+     ],
+     [
+      "bell",
+      "Your team knows",
+      "Send a Slack or Teams message, or call a webhook, as part of the workflow."
+     ]
+    ],
+    "works": [
+     [
+      "icon:mail",
+      "Email"
+     ],
+     [
+      "logo:hubspot",
+      "HubSpot"
+     ],
+     [
+      "logo:salesforce",
+      "Salesforce"
+     ],
+     [
+      "logo:slack",
+      "Slack"
+     ],
+     [
+      "logo:teams",
+      "Microsoft Teams"
+     ]
+    ],
+    "faq_h": [
+     "Questions about",
+     "lead follow-up"
+    ],
+    "faq": [
+     [
+      "Can Tia write the workflow for me?",
+      "Yes. Say what should happen in a sentence, and Tia drafts the trigger, steps and emails."
+     ],
+     [
+      "Can a step depend on what someone did?",
+      "Yes. A branch can check a click, a form answer or a field before the next step."
+     ],
+     [
+      "How many workflow emails can I send?",
+      "1,000 a month on Free, 10,000 on Starter, 50,000 on Pro and 200,000 on Business."
+     ],
+     [
+      "Does anything go out without approval?",
+      "No. Sending, scheduling and publishing always wait for an owner to confirm."
+     ]
+    ]
+   },
+   {
+    "slug": "social-week",
+    "name": "Plan a week of social posts",
+    "short": "A week of posts in one ask",
+    "icon": "social",
+    "title": "Plan a week of social posts | Claritia",
+    "desc": "Ask Tia for a week of posts. Tia writes them in your brand voice, puts them on the calendar and waits for your approval.",
+    "h1": "A week of posts",
+    "tone": "in one ask",
+    "lead": "Ask Tia for a week of posts. Tia writes them in your brand voice, puts them on the calendar and waits for your approval.",
+    "crumb": "Next week",
+    "ask": "Write next week's posts for LinkedIn and Instagram.",
+    "tools": 4,
+    "say": "I wrote 5 posts and spread them over the week at times your posts did best. All 5 wait for your approval.",
+    "head": [
+     "Post",
+     "Network",
+     "Day",
+     ""
+    ],
+    "rows": [
+     [
+      "logo:linkedin|What we learned in Q1",
+      "LinkedIn",
+      "Mon",
+      "tag:Draft"
+     ],
+     [
+      "logo:instagram|Meet the team",
+      "Instagram",
+      "Tue",
+      "tag:Draft"
+     ],
+     [
+      "logo:linkedin|One tip for spring",
+      "LinkedIn",
+      "Wed",
+      "tag:Draft"
+     ],
+     [
+      "logo:instagram|Behind the scenes",
+      "Instagram",
+      "Thu",
+      "tag:Draft"
+     ],
+     [
+      "logo:linkedin|Your questions, answered",
+      "LinkedIn",
+      "Fri",
+      "tag:Draft"
+     ]
+    ],
+    "acts": [
+     "Approve all 5",
+     "Change a post"
+    ],
+    "how": [
+     "Posts on time,",
+     "in your voice"
+    ],
+    "blocks": [
+     [
+      "pen",
+      "Written in your voice",
+      "Tia uses your saved brand voice and the words you use. Change any post or ask for another try."
+     ],
+     [
+      "cal",
+      "On one calendar",
+      "See every post by day or week, move it by dragging, and approve it when it is ready."
+     ],
+     [
+      "chat",
+      "Comments in one inbox",
+      "Comments from every network land in one inbox, where you can reply."
+     ]
+    ],
+    "works": [
+     [
+      "logo:linkedin",
+      "LinkedIn"
+     ],
+     [
+      "logo:instagram",
+      "Instagram"
+     ],
+     [
+      "logo:x",
+      "X"
+     ],
+     [
+      "logo:meta",
+      "Facebook"
+     ],
+     [
+      "logo:googleanalytics",
+      "Google Analytics"
+     ]
+    ],
+    "faq_h": [
+     "Questions about",
+     "social posts"
+    ],
+    "faq": [
+     [
+      "Which networks can I post to?",
+      "LinkedIn, Instagram, X and Facebook."
+     ],
+     [
+      "Will posts go out without me?",
+      "No. Each post waits for your approval before it is scheduled."
+     ],
+     [
+      "Can I see how posts did?",
+      "Yes. Social analytics shows reach and engagement for each post and network."
+     ],
+     [
+      "Does anything go out without approval?",
+      "No. Sending, scheduling and publishing always wait for an owner to confirm."
+     ]
+    ]
+   },
+   {
+    "slug": "grow-your-list",
+    "name": "Grow your email list",
+    "short": "Forms, pages and a welcome",
+    "icon": "users",
+    "title": "Grow your email list | Claritia",
+    "desc": "Add signup forms and landing pages to your site, welcome each new person by email, and keep your list clean.",
+    "h1": "Grow your",
+    "tone": "email list",
+    "lead": "Add signup forms and landing pages to your site, welcome each new person by email and keep your list clean.",
+    "crumb": "Signups",
+    "ask": "How did the list grow this month?",
+    "tools": 2,
+    "say": "You added 312 people this month, up from 204. The guide page brought in the most. I removed 9 bad addresses.",
+    "head": [
+     "Source",
+     "New people",
+     ""
+    ],
+    "rows": [
+     [
+      "icon:page|Free guide page",
+      "148",
+      "tag:Top"
+     ],
+     [
+      "icon:form|Footer signup form",
+      "96",
+      ""
+     ],
+     [
+      "icon:form|Webinar sign-up",
+      "68",
+      ""
+     ],
+     [
+      "icon:shield|Bad addresses removed",
+      "9",
+      "tag:Done"
+     ]
+    ],
+    "acts": [
+     "Open the list",
+     "See the guide page"
+    ],
+    "how": [
+     "More people,",
+     "better list"
+    ],
+    "blocks": [
+     [
+      "form",
+      "Signup forms and pages",
+      "Embed a form on your site or share a landing page. People join with their consent."
+     ],
+     [
+      "mail",
+      "A welcome for each person",
+      "A workflow welcomes each new person and sends a few useful emails after."
+     ],
+     [
+      "shield",
+      "A clean list",
+      "Claritia checks each address, finds duplicates each night and keeps unsubscribes in place."
+     ]
+    ],
+    "works": [
+     [
+      "icon:mail",
+      "Email"
+     ],
+     [
+      "logo:wordpress",
+      "WordPress"
+     ],
+     [
+      "logo:webflow",
+      "Webflow"
+     ],
+     [
+      "logo:shopify",
+      "Shopify"
+     ],
+     [
+      "logo:framer",
+      "Framer"
+     ]
+    ],
+    "faq_h": [
+     "Questions about",
+     "growing your list"
+    ],
+    "faq": [
+     [
+      "Can I add a form to my website?",
+      "Yes. Embed it on WordPress, Webflow, Shopify, Framer or any site, or share a link."
+     ],
+     [
+      "Can I bring my current list?",
+      "Yes. Import a file of up to 1,000,000 rows, or move a list from Mailchimp, Kit or beehiiv."
+     ],
+     [
+      "How many submissions can I get?",
+      "250 a month on Free, 2,000 on Starter, 5,000 on Pro and no limit on Business."
+     ],
+     [
+      "Does anything go out without approval?",
+      "No. Sending, scheduling and publishing always wait for an owner to confirm."
+     ]
+    ]
+   },
+   {
+    "slug": "webinar",
+    "name": "Run a webinar",
+    "short": "Sign-ups, reminders and follow-up",
+    "icon": "cal",
+    "title": "Plan webinar sign-ups, reminders and follow-up | Claritia",
+    "desc": "A landing page for sign-ups, reminder emails before the day, posts to fill seats and a follow-up after. Tia plans it all.",
+    "h1": "Fill your",
+    "tone": "next webinar",
+    "lead": "A landing page for sign-ups, reminder emails before the day, posts to fill seats and a follow-up after.",
+    "crumb": "May webinar",
+    "ask": "Plan the May 20 webinar. We want 300 sign-ups.",
+    "tools": 6,
+    "say": "I planned a sign-up page, 3 posts, a confirmation, a reminder the day before and a follow-up with the recording.",
+    "head": [
+     "Piece",
+     "Kind",
+     "When",
+     ""
+    ],
+    "rows": [
+     [
+      "icon:page|Save your seat",
+      "Landing page",
+      "Now",
+      "tag:Draft"
+     ],
+     [
+      "logo:linkedin|Join us on May 20",
+      "Social",
+      "May 6",
+      "tag:Draft"
+     ],
+     [
+      "icon:mail|You are in",
+      "Email",
+      "On sign-up",
+      "tag:Draft"
+     ],
+     [
+      "icon:mail|See you tomorrow",
+      "Email",
+      "May 19",
+      "tag:Draft"
+     ],
+     [
+      "icon:mail|The recording and slides",
+      "Email",
+      "May 21",
+      "tag:Draft"
+     ]
+    ],
+    "acts": [
+     "Approve all 7",
+     "Set the goal"
+    ],
+    "how": [
+     "From sign-up",
+     "to follow-up"
+    ],
+    "blocks": [
+     [
+      "page",
+      "A sign-up page",
+      "Tia builds a landing page with a sign-up form. Add your webinar link to the confirmation email."
+     ],
+     [
+      "bell",
+      "Reminders on time",
+      "A workflow waits until the day before, then sends the reminder."
+     ],
+     [
+      "chart",
+      "Track the goal",
+      "Set a goal like 300 sign-ups and see how close you are on the campaign page."
+     ]
+    ],
+    "works": [
+     [
+      "icon:mail",
+      "Email"
+     ],
+     [
+      "logo:linkedin",
+      "LinkedIn"
+     ],
+     [
+      "logo:instagram",
+      "Instagram"
+     ],
+     [
+      "logo:x",
+      "X"
+     ],
+     [
+      "logo:meta",
+      "Facebook"
+     ],
+     [
+      "logo:hubspot",
+      "HubSpot"
+     ]
+    ],
+    "faq_h": [
+     "Questions about",
+     "webinars"
+    ],
+    "faq": [
+     [
+      "Does Claritia host the webinar?",
+      "No. Run it in the tool you use now and put its link in the confirmation email."
+     ],
+     [
+      "Can I send a reminder before the day?",
+      "Yes. A workflow can wait until a set day and time, then send the reminder."
+     ],
+     [
+      "Can I follow up only with people who signed up?",
+      "Yes. Everyone who filled the form is saved, so the follow-up goes to them."
+     ],
+     [
+      "Does anything go out without approval?",
+      "No. Sending, scheduling and publishing always wait for an owner to confirm."
+     ]
+    ]
+   },
+   {
+    "slug": "win-back",
+    "name": "Win back old leads",
+    "short": "Wake up people who went quiet",
+    "icon": "repost",
+    "title": "Win back old leads by email | Claritia",
+    "desc": "Find people who have not opened in a while, send them a win-back email, and clean out the ones who stay quiet.",
+    "h1": "Win back",
+    "tone": "leads who went quiet",
+    "lead": "Find people who have not opened in a while, send them a win-back email and clean out the ones who stay quiet.",
+    "crumb": "Win-back",
+    "ask": "Who has gone quiet, and what should we send them?",
+    "tools": 3,
+    "say": "1,830 people have never opened an email from you. I drafted 2 win-back emails and an A/B test on the subject.",
+    "head": [
+     "Group",
+     "People",
+     ""
+    ],
+    "rows": [
+     [
+      "icon:users|Never opened",
+      "1,830",
+      ""
+     ],
+     [
+      "icon:users|Filled a form, no email since",
+      "412",
+      ""
+     ],
+     [
+      "icon:mail|Win-back email A or B",
+      "2,242",
+      "tag:Draft"
+     ],
+     [
+      "icon:shield|Remove if still quiet after 30 days",
+      "-",
+      "tag:Draft"
+     ]
+    ],
+    "acts": [
+     "Approve the emails",
+     "Change the audience"
+    ],
+    "how": [
+     "Bring people back,",
+     "keep the list healthy"
+    ],
+    "blocks": [
+     [
+      "users",
+      "Ready-made audiences",
+      "Opened in 30 days, Never opened, Filled a form and Stale are ready to use."
+     ],
+     [
+      "mail",
+      "Win-back emails",
+      "Tia drafts the emails in your brand voice, and you can test two subjects."
+     ],
+     [
+      "shield",
+      "A cleaner list",
+      "People who stay quiet can be removed, so your emails keep reaching inboxes."
+     ]
+    ],
+    "works": [
+     [
+      "icon:mail",
+      "Email"
+     ],
+     [
+      "logo:hubspot",
+      "HubSpot"
+     ],
+     [
+      "logo:salesforce",
+      "Salesforce"
+     ],
+     [
+      "logo:mailchimp",
+      "Mailchimp"
+     ]
+    ],
+    "faq_h": [
+     "Questions about",
+     "win-back emails"
+    ],
+    "faq": [
+     [
+      "How do I find people who went quiet?",
+      "Use the Never opened or Stale audience, or build your own from opens and clicks."
+     ],
+     [
+      "Can I test two versions?",
+      "Yes. Send an A/B test on the subject or the email, and pick the winner."
+     ],
+     [
+      "Why remove people who stay quiet?",
+      "Sending to people who never open can hurt how many of your emails reach inboxes."
+     ],
+     [
+      "Does anything go out without approval?",
+      "No. Sending, scheduling and publishing always wait for an owner to confirm."
+     ]
+    ]
+   },
+   {
+    "slug": "marketing-results",
+    "name": "Show what marketing brings in",
+    "short": "Leads and results per campaign",
+    "icon": "chart",
+    "title": "Show what your marketing brings in | Claritia",
+    "desc": "See opens, clicks, posts and leads for each campaign, with UTM tags on every link and form events in Google Analytics.",
+    "h1": "Show what",
+    "tone": "marketing brings in",
+    "lead": "See opens, clicks, posts and leads for each campaign, with UTM tags on every link and form events in Google Analytics.",
+    "crumb": "This quarter",
+    "ask": "Which campaign brought in the most leads this quarter?",
+    "tools": 3,
+    "say": "The spring launch brought in 214 leads, most of them from the report page. The webinar came second with 168.",
+    "head": [
+     "Campaign",
+     "Leads",
+     "Clicks",
+     ""
+    ],
+    "rows": [
+     [
+      "icon:flag|Spring launch",
+      "214",
+      "3,120",
+      "tag:Top"
+     ],
+     [
+      "icon:flag|May webinar",
+      "168",
+      "1,940",
+      ""
+     ],
+     [
+      "icon:flag|Customer stories",
+      "72",
+      "880",
+      ""
+     ]
+    ],
+    "acts": [
+     "Open the report",
+     "Share with the team"
+    ],
+    "how": [
+     "Numbers your",
+     "team can trust"
+    ],
+    "blocks": [
+     [
+      "chart",
+      "Results per campaign",
+      "Each campaign shows its goal, opens, clicks, posts and new leads in one place."
+     ],
+     [
+      "link",
+      "UTM tags on every link",
+      "Claritia adds UTM tags to the links in emails and posts, so you see each click by campaign."
+     ],
+     [
+      "globe",
+      "Events in Google Analytics",
+      "Forms send view, start and lead events to Google Analytics 4."
+     ]
+    ],
+    "works": [
+     [
+      "icon:mail",
+      "Email"
+     ],
+     [
+      "logo:googleanalytics",
+      "Google Analytics"
+     ],
+     [
+      "logo:hubspot",
+      "HubSpot"
+     ],
+     [
+      "logo:salesforce",
+      "Salesforce"
+     ],
+     [
+      "logo:linkedin",
+      "LinkedIn"
+     ]
+    ],
+    "faq_h": [
+     "Questions about",
+     "marketing results"
+    ],
+    "faq": [
+     [
+      "Does Claritia send events to Google Analytics?",
+      "Yes. Forms send view, start and lead events to Google Analytics 4."
+     ],
+     [
+      "Can I see clicks for each link?",
+      "Yes. Link tracking shows clicks for each link in each email."
+     ],
+     [
+      "Can Tia answer questions about results?",
+      "Yes. Ask Tia how a campaign did, and Tia reads the numbers and answers."
+     ],
+     [
+      "Does anything go out without approval?",
+      "No. Sending, scheduling and publishing always wait for an owner to confirm."
+     ]
+    ]
+   },
+   {
+    "slug": "switch",
+    "name": "Move from Mailchimp or HubSpot",
+    "short": "Bring your lists and keep your CRM",
+    "icon": "in",
+    "title": "Move from Mailchimp, Kit or beehiiv, and keep HubSpot | Claritia",
+    "desc": "Move your lists from Mailchimp, Kit or beehiiv with tags and unsubscribes, and sync HubSpot both ways.",
+    "h1": "Move to Claritia",
+    "tone": "without losing anyone",
+    "lead": "Move your lists from Mailchimp, Kit or beehiiv with tags and unsubscribes, and sync HubSpot both ways.",
+    "crumb": "Move",
+    "ask": "Which lists came over from Mailchimp?",
+    "tools": 2,
+    "say": "3 audiences with 8,420 people. Tags and unsubscribes came too, and people who were already here were merged.",
+    "head": [
+     "Audience",
+     "People",
+     ""
+    ],
+    "rows": [
+     [
+      "logo:mailchimp|Customers",
+      "5,210",
+      "tag:Done"
+     ],
+     [
+      "logo:mailchimp|Webinar sign-ups",
+      "2,140",
+      "tag:Done"
+     ],
+     [
+      "logo:mailchimp|Old trial users",
+      "1,070",
+      "tag:Waiting"
+     ]
+    ],
+    "acts": [
+     "Open Audiences",
+     "Move another list"
+    ],
+    "how": [
+     "A move",
+     "you can trust"
+    ],
+    "blocks": [
+     [
+      "in",
+      "Lists with their history",
+      "Move Mailchimp audiences, a Kit account or beehiiv publications. Tags and unsubscribes come too."
+     ],
+     [
+      "repost",
+      "HubSpot stays in sync",
+      "Keep HubSpot. People come in from it and new leads go out to it."
+     ],
+     [
+      "shield",
+      "Unsubscribes stay",
+      "People who unsubscribed stay that way, and each address is checked."
+     ]
+    ],
+    "works": [
+     [
+      "logo:mailchimp",
+      "Mailchimp"
+     ],
+     [
+      "logo:kit",
+      "Kit"
+     ],
+     [
+      "logo:hubspot",
+      "HubSpot"
+     ],
+     [
+      "logo:salesforce",
+      "Salesforce"
+     ],
+     [
+      "icon:mail",
+      "Email"
+     ]
+    ],
+    "faq_h": [
+     "Questions about",
+     "moving"
+    ],
+    "faq": [
+     [
+      "What comes across from Mailchimp?",
+      "People, their names, tags, signup dates and whether they unsubscribed."
+     ],
+     [
+      "Can I keep using HubSpot?",
+      "Yes. HubSpot syncs both ways, so it stays your CRM."
+     ],
+     [
+      "Can I import a file instead?",
+      "Yes. Import a file of up to 1,000,000 rows and match its columns to fields."
+     ],
+     [
+      "What if the move stops halfway?",
+      "It picks up where it stopped. Each page of people is saved before the next one is read."
+     ]
+    ]
+   }
+  ]
+ },
+ {
   "name": "Company size",
   "pages": [
    {
