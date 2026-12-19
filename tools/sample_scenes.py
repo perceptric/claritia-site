@@ -37,7 +37,7 @@ def app(on: str, crumb_end: str, view: str) -> str:
 <div class="k-main">
 <div class="k-top"><span class="k-crumb" data-off="{VIEW}">Home</span><span class="k-crumb" data-at="{VIEW}">{crumb_end}</span><span class="k-fill"></span><span class="k-search">{i("search")}Search<kbd>Ctrl K</kbd></span><span class="k-newchat">{i("plus")}New chat</span></div>
 <div class="k-body">
-<div class="k-view k-empty" data-off="{VIEW}"><span class="k-spark">{i("spark")}</span><b>Ask Tia anything</b><span>It knows your audience, your brand and your results.</span></div>
+<div class="k-view k-empty" data-off="{VIEW}"><span class="k-spark">{i("spark")}</span><b>Ask Claritia anything</b><span>It knows your audience, your brand and your results.</span></div>
 <div class="k-view" data-at="{VIEW}">{view}</div>
 </div></div></div>"""
 
@@ -51,8 +51,8 @@ def tia(ask: str, busy: str, did: str, say: str) -> str:
 <p class="k-did" data-at="{DONE}">{i("check")}<span>{did}</span><em>{i("chev")}</em></p>
 <p class="k-say" data-at="{SAY}" data-type="{esc(say)}" data-dur="1500">{esc(say)}</p>
 </div>
-<div class="k-in"><p class="k-in__line"><span class="k-in__t" data-type="{esc(ask)}" data-at="0" data-dur="1300" data-clear="{SEND}"></span><span class="k-in__ph">Ask Tia, or type / for a skill</span></p>
-<div class="k-in__bar">{i("plus")}<span class="k-model">{i("spark")}Tia</span><span class="k-fill"></span><span class="k-go">{i("up")}</span></div></div>
+<div class="k-in"><p class="k-in__line"><span class="k-in__t" data-type="{esc(ask)}" data-at="0" data-dur="1300" data-clear="{SEND}"></span><span class="k-in__ph">Ask Claritia, or type / for a skill</span></p>
+<div class="k-in__bar">{i("plus")}<span class="k-model">{i("spark")}Claritia</span><span class="k-fill"></span><span class="k-go">{i("up")}</span></div></div>
 </div>"""
 
 
@@ -242,9 +242,9 @@ def results() -> str:
 
 
 TABS = [
-    ("Campaign", "You give Tia a campaign goal. Tia writes the blog post, the emails, the social posts and the webinar invite.", campaign),
-    ("Email", f'Tia plans an email workflow: which email goes out, when, and what to send next. Emails land in <u>Gmail</u> {logo("gmail", cls="k-inl")} and <u>Outlook</u> {logo("outlook", "jpg", "k-inl")}.', email),
-    ("Social", f'Tia writes posts for <u>LinkedIn</u> {logo("linkedin", cls="k-inl")}, <u>Instagram</u> {IG.replace("k-ig", "k-inl")} and <u>X</u> {XL.replace("k-x", "k-inl")} and schedules each one.', social),
+    ("Campaign", "Give Claritia a campaign goal. It writes the blog post, the emails, the social posts and the webinar invite.", campaign),
+    ("Email", f'Plan an email workflow: which email goes out, when, and what to send next. Emails land in <u>Gmail</u> {logo("gmail", cls="k-inl")} and <u>Outlook</u> {logo("outlook", "jpg", "k-inl")}.', email),
+    ("Social", f'Write posts for <u>LinkedIn</u> {logo("linkedin", cls="k-inl")}, <u>Instagram</u> {IG.replace("k-ig", "k-inl")} and <u>X</u> {XL.replace("k-x", "k-inl")} and schedules each one.', social),
     ("Forms", f'A form on your site sends each new lead to <u>HubSpot</u> {logo("hubspot", cls="k-inl")} and <u>Slack</u> {logo("slack", cls="k-inl")}.', forms),
     ("Results", f'Claritia reads <u>Google Analytics</u> {logo("googleanalytics", cls="k-inl")} and shows the visits and leads from each piece.', results),
 ]
@@ -260,9 +260,9 @@ def section() -> str:
     return f"""<section class="sp-sec sp-verbs" id="how" aria-labelledby="how-h">
 <div class="sp-frame">
 <div class="sp-verbs__head"><h2 class="sp-h2 sp-h2--xl" id="how-h">One agent for every email, post and form.</h2>
-<p class="sp-lead">Tell Tia what you want. It plans the campaign, writes each piece, posts and sends it at the right time, and learns from what happened. Nothing goes live until you approve it.</p></div>
+<p class="sp-lead">Say what you want. It plans the campaign, writes each piece, posts and sends it at the right time, and learns from what happened.</p></div>
 <div class="sp-verbs__track"><div class="sp-verbs__pin">
-<nav class="sp-verblist" aria-label="What Tia does">{names}</nav>
+<nav class="sp-verblist" aria-label="What Claritia does">{names}</nav>
 <div class="sp-steps">{steps}</div>
 </div></div>
 </div>
@@ -270,18 +270,29 @@ def section() -> str:
 
 
 TAB_ICON = {"Campaign": "flag", "Email": "mail", "Social": "social", "Forms": "form", "Results": "chart"}
+# (one line under the name, the page it links to, the link's words)
+TAB_PAGE = {
+    "Campaign": ("Plan every launch, end to end", "/platform/campaigns/", "Campaigns"),
+    "Email": ("Workflows and sends in your brand", "/platform/email/", "Email"),
+    "Social": ("Write once, post everywhere", "/platform/social/", "Social"),
+    "Forms": ("Turn visitors into leads", "/platform/forms/", "Forms"),
+    "Results": ("See what each piece brought in", "/platform/campaigns/", "Results"),
+}
 
 
 def hero() -> str:
-    """The demo under the hero: five tabs above one stage at a time. Each tab plays its scene, then the next one starts."""
+    """The demo under the hero: the five tabs in a column beside one stage at a time. Each tab plays its scene, then the
+    next one starts. Each tab also links to its page."""
     tabs = "".join(
-        f'<button type="button" class="sp-dtab{" is-on" if n == 0 else ""}" data-tab="{n}" aria-pressed="{"true" if n == 0 else "false"}">'
-        f'{i(TAB_ICON[name])}<span>{name}</span><span class="sp-dtab__bar" aria-hidden="true"></span></button>'
+        f'<div class="sp-dtabw{" is-on" if n == 0 else ""}"><button type="button" class="sp-dtab{" is-on" if n == 0 else ""}" data-tab="{n}" aria-pressed="{"true" if n == 0 else "false"}">'
+        f'<span class="sp-dtab__ic">{i(TAB_ICON[name])}</span><span class="sp-dtab__t"><b>{name}</b><small>{TAB_PAGE[name][0]}</small></span>'
+        f'<span class="sp-dtab__bar" aria-hidden="true"></span></button>'
+        f'<a class="sp-dtab__go" href="{TAB_PAGE[name][1]}">See {TAB_PAGE[name][2]}{i("arrow")}</a></div>'
         for n, (name, _say, _fn) in enumerate(TABS))
     stages = "".join(
         f'<div class="sp-dstage{" is-on" if n == 0 else ""}"><p class="sp-dsay">{say}</p>{fn()}</div>'
         for n, (name, say, fn) in enumerate(TABS))
     return f"""<div class="sp-demo" id="demo">
-<div class="sp-dtabs" role="group" aria-label="What Tia does">{tabs}</div>
+<div class="sp-dtabs" role="group" aria-label="What Claritia does">{tabs}</div>
 <div class="sp-dstages">{stages}</div>
 </div>"""

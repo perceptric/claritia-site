@@ -4,6 +4,7 @@ import pathlib, sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import shell  # noqa: E402
+import sample  # noqa: E402
 
 esc = shell.esc
 
@@ -14,7 +15,7 @@ DEMO = "mailto:hello@tryclaritia.com?subject=Claritia%20demo"
 PLANS = [
     {"id": "trial", "name": "Free trial", "for": "Try all of Claritia for 30 days", "m": 0, "y": 0,
      "btn": ("Start free trial", SIGNUP, "ghost"),
-     "top": ["1,000 emails in the 30 days", "100 AI credits in the 30 days", "250 form submissions in the 30 days", "3 social accounts", "Unlimited teammates", "Forms, social posts, email workflows and landing pages", "Tia, the AI agent", "API and MCP server"]},
+     "top": ["1,000 emails in the 30 days", "100 AI credits in the 30 days", "250 form submissions in the 30 days", "3 social accounts", "Unlimited teammates", "Forms, social posts, email workflows and landing pages", "Claritia AI", "API and MCP server"]},
     {"id": "growth", "name": "Growth", "for": "For small teams that send each week", "m": 49, "y": 39,
      "btn": ("Start free trial", SIGNUP, "ghost"), "plus": "the trial",
      "top": ["10,000 emails/month", "1,000 AI credits/month", "2,000 form submissions/month", "5 social accounts", "No Claritia badge on forms", "HubSpot, Pipedrive and 10 more CRMs", "Slack, Microsoft Teams and Discord", "e-Signatures and Stripe payments", "Custom brand"]},
@@ -54,7 +55,7 @@ GROUPS = [
         ("Email workflows and campaigns", [Y, Y, Y, Y, Y]),
         ("Audiences", [Y, Y, Y, Y, Y]),
         ("Landing pages", [Y, Y, Y, Y, Y]),
-        ("Tia, the AI agent", [Y, Y, Y, Y, Y]),
+        ("Claritia AI", [Y, Y, Y, Y, Y]),
         ("API and MCP server", [Y, Y, Y, Y, Y]),
     ]),
     ("Forms", [
@@ -97,7 +98,7 @@ GROUPS = [
         ("Custom tracking domain", [N, N, Y, Y, Y]),
         ("Inbox health", [N, N, Y, Y, Y]),
     ]),
-    ("Tia, the AI agent", [
+    ("Claritia AI", [
         ("Build a form from one plain sentence", [Y, Y, Y, Y, Y]),
         ("Add and fix questions", [Y, Y, Y, Y, Y]),
         ("Draft emails and posts that wait for your approval", [Y, Y, Y, Y, Y]),
@@ -146,10 +147,10 @@ GROUPS = [
 
 FAQ = [
     ("How does the free trial work?", "You get 30 days with all of Claritia and no card. The trial includes 1,000 emails, 100 AI credits, 250 form submissions and 3 social accounts."),
-    ("What happens when the trial ends?", "Sending waits, Tia stops and new social posts stop until your team picks a plan. Your forms keep saving every answer, so no lead is lost."),
+    ("What happens when the trial ends?", "Sending waits, AI writing stops and new social posts stop until your team picks a plan. Your forms keep saving every answer, so no lead is lost."),
     ("Do teammates cost extra?", "No. Every plan has unlimited teammates at no extra cost. You pay for the plan, and the plan sets how many emails you can send."),
     ("What if we need more emails?", "Add extra email packs to any paid plan, as many as you need. 10,000 more emails cost $10 a month, 50,000 cost $40 and 100,000 cost $70. You can also move up a plan."),
-    ("What is an AI credit?", "One thing Tia does for you, like writing a form or drafting an email. A small change is 1 credit and a whole new form is 10. When credits run out, Tia waits for the next month. Your forms and workflows keep running."),
+    ("What is an AI credit?", "One thing Claritia AI does for you, like writing a form or drafting an email. A small change is 1 credit and a whole new form is 10. When credits run out, AI writing waits for the next month. Your forms and workflows keep running."),
     ("What if a plan passes its form submissions?", "Every submission is saved, so no lead is lost. Move up a plan for more room. Scale and Enterprise have no limit."),
     ("How does yearly billing work?", "Pay for the year up front and save 20%. Monthly plans renew each month."),
     ("Can I change or cancel my plan?", "Yes, any time from Settings. An upgrade starts right away. A cancel takes effect at the end of the period you paid for."),
@@ -169,6 +170,15 @@ STYLE = """<style>
 .plan-ent ul{display:flex;flex-wrap:wrap;gap:8px 20px}
 .plan-ent li{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--text)}
 .plan-ent li svg{width:16px;height:16px;flex:none;color:var(--green)}
+.plan li,.plan-ent li{display:flex;align-items:center;gap:10px}
+.plan ul{display:grid;gap:10px}
+.sp-plan__ic{display:grid;place-items:center;flex:none;width:28px;height:28px;border-radius:8px;background:var(--green-50);box-shadow:inset 0 0 0 1px var(--green-200)}
+.plan li .sp-plan__ic svg,.plan-ent li .sp-plan__ic svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;color:var(--green-strong)}
+.sp-plan__ic--mail{background:#fff3e8;box-shadow:inset 0 0 0 1px #fcd9b8}.plan li .sp-plan__ic--mail svg,.plan-ent li .sp-plan__ic--mail svg{color:#c2410c}
+.sp-plan__ic--form{background:#f3effe;box-shadow:inset 0 0 0 1px #ddd3fc}.plan li .sp-plan__ic--form svg{color:#6d3ae0}
+.sp-plan__ic--social{background:#eaf3fe;box-shadow:inset 0 0 0 1px #c9dffb}.plan li .sp-plan__ic--social svg,.plan-ent li .sp-plan__ic--social svg{color:#1d5fb8}
+.sp-plan__ic--users,.sp-plan__ic--link,.sp-plan__ic--globe,.sp-plan__ic--repost{background:#f4f4f2;box-shadow:inset 0 0 0 1px #e4e4e0}
+.plan li .sp-plan__ic--users svg,.plan li .sp-plan__ic--link svg,.plan li .sp-plan__ic--globe svg,.plan li .sp-plan__ic--repost svg,.plan-ent li .sp-plan__ic--users svg{color:#44443f}
 .packs{display:grid;grid-template-columns:minmax(0,1.2fr) repeat(3,minmax(0,1fr));align-items:center;gap:16px;margin-top:16px;padding:24px;border-radius:var(--r-lg);background:var(--surface);box-shadow:var(--sh-rest);text-align:left}
 .packs h2{font-size:16px;font-weight:500;color:var(--ink)}
 .packs p{margin-top:4px;font-size:14px;line-height:20px;color:var(--meta)}
@@ -237,12 +247,18 @@ def cell(v, pick):
     return f"<td{cls}>{esc(v)}</td>"
 
 
+def ic(line):
+    """A colored tile with the icon for what the line is about (sample.plan_icon)."""
+    name = sample.plan_icon(line)
+    return f'<span class="sp-plan__ic sp-plan__ic--{name}">{sample.i(name)}</span>'
+
+
 def card(p):
     pick = p.get("pick")
     label, href, kind = p["btn"]
     host = "No card needed." if p["m"] == 0 else "Unlimited teammates. Billed <span data-monthly>monthly</span><span data-yearly>yearly</span>."
     heading = f'<h3>Everything in {p["plus"]}, plus</h3>' if p.get("plus") else "<h3>What you get</h3>"
-    items = "".join(f"<li>{CHECK}{esc(t)}</li>" for t in p["top"])
+    items = "".join(f'<li>{ic(t)}{esc(t)}</li>' for t in p["top"])
     tag = '<span class="tag tag--green">Most picked</span>' if pick else ""
     return f"""<div class="plan{' plan--pick' if pick else ''}" data-plan="{p['id']}">
           <div class="plan__top"><b>{p['name']}</b>{tag}</div>
@@ -258,7 +274,7 @@ def card(p):
 
 def enterprise(p):
     label, href, kind = p["btn"]
-    items = "".join(f"<li>{CHECK}{esc(t)}</li>" for t in p["top"])
+    items = "".join(f'<li>{ic(t)}{esc(t)}</li>' for t in p["top"])
     return f"""<div class="plan-ent" data-plan="{p['id']}">
         <div><b>{p['name']}</b><p>{esc(p['for'])}. Everything in {p['plus']}, plus:</p></div>
         <ul>{items}</ul>
@@ -314,7 +330,7 @@ def page():
   <div class="frame">
     <section class="pr-hero" aria-labelledby="price-h">
       <h1 class="display" id="price-h">One price for your whole team</h1>
-      <p class="sub">Every plan has forms, social posts, email and Tia. Pick a plan by how many emails you send. Teammates are free and unlimited.</p>
+      <p class="sub">Every plan has forms, social posts, email and AI. Pick a plan by how many emails you send. Teammates are free and unlimited.</p>
       <div class="pr-tools">
         <div class="bill js-only" data-bill role="group" aria-label="Billing period">
           <button type="button" data-bill-to="monthly" aria-pressed="true">Monthly</button>
@@ -357,7 +373,7 @@ def page():
 {cta()}"""
     title = "Pricing · Claritia"
     desc = "Start with a 30-day free trial. Growth $49, Pro $149 and Scale $399 a month, with unlimited teammates, forms and social on every plan. Add email packs as you grow."
-    return shell.head(title, desc, "/pricing", STYLE) + "\n" + shell.body(main)
+    return shell.head(title, desc, "/pricing", STYLE) + "\n" + shell.body(sample.ICONS + main)
 
 
 def md_cell(v):
@@ -374,7 +390,7 @@ def markdown():
     """pricing.md, the plain-text copy of this page, from the same data."""
     lines = [
         "# Claritia pricing", "",
-        "Claritia is one platform for email, social, forms and campaigns. Tia, the AI agent, plans each piece and waits for your approval.", "",
+        "Claritia is one platform for email, social, forms and campaigns. It plans, writes, posts and sends every piece from one workspace.", "",
         "Plans are priced by how many emails you send. Forms and social come with every plan, and teammates are free and unlimited on every plan.", "",
         "| | " + " | ".join(p["name"] for p in PLANS) + " |",
         "|---|" + "---|" * len(PLANS),
@@ -386,10 +402,10 @@ def markdown():
             lines.append(f"| {label} | " + " | ".join(md_cell(v) for v in it[1]) + " |")
     lines += [
         "",
-        "- Free trial: 30 days, no card needed. When it ends, sending waits, Tia stops and new social posts stop until the team picks a plan. Forms keep saving every answer, so no lead is lost.",
+        "- Free trial: 30 days, no card needed. When it ends, sending waits, AI writing stops and new social posts stop until the team picks a plan. Forms keep saving every answer, so no lead is lost.",
         "- Billed monthly. Pay yearly and save 20%. Change or cancel any time from Settings.",
         "- Extra email packs, on any paid plan, as many as you need: " + ", ".join(f"+{n} emails for ${d}/month" for n, d in PACKS) + ".",
-        "- An AI credit is one thing Tia does: a small change is 1 credit, a whole new form is 10.",
+        "- An AI credit is one thing Claritia AI does: a small change is 1 credit, a whole new form is 10.",
         "- Enterprise: custom volume, custom social accounts and a named account manager. Book a demo: hello@tryclaritia.com",
         '- "Soon" features join the plan when they ship, at no extra cost.',
         "- Suite bundle: run two or more of Arrowsterr, Claritia and Omniscient and save 20%.",

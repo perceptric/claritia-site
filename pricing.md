@@ -1,6 +1,6 @@
 # Claritia pricing
 
-Claritia is one platform for email, social, forms and campaigns. Tia, the AI agent, plans each piece and waits for your approval.
+Claritia is one platform for email, social, forms and campaigns. It plans, writes, posts and sends every piece from one workspace.
 
 Plans are priced by how many emails you send. Forms and social come with every plan, and teammates are free and unlimited on every plan.
 
@@ -21,7 +21,7 @@ Plans are priced by how many emails you send. Forms and social come with every p
 | Email workflows and campaigns | Yes | Yes | Yes | Yes | Yes |
 | Audiences | Yes | Yes | Yes | Yes | Yes |
 | Landing pages | Yes | Yes | Yes | Yes | Yes |
-| Tia, the AI agent | Yes | Yes | Yes | Yes | Yes |
+| Claritia AI | Yes | Yes | Yes | Yes | Yes |
 | API and MCP server | Yes | Yes | Yes | Yes | Yes |
 | **Forms** | | | | | |
 | Unlimited forms | Yes | Yes | Yes | Yes | Yes |
@@ -60,7 +60,7 @@ Plans are priced by how many emails you send. Forms and social come with every p
 | Follow-up emails from your own domain | – | – | Yes | Yes | Yes |
 | Custom tracking domain | – | – | Yes | Yes | Yes |
 | Inbox health | – | – | Yes | Yes | Yes |
-| **Tia, the AI agent** | | | | | |
+| **Claritia AI** | | | | | |
 | Build a form from one plain sentence | Yes | Yes | Yes | Yes | Yes |
 | Add and fix questions | Yes | Yes | Yes | Yes | Yes |
 | Draft emails and posts that wait for your approval | Yes | Yes | Yes | Yes | Yes |
@@ -101,10 +101,10 @@ Plans are priced by how many emails you send. Forms and social come with every p
 | Chat help | – | – | – | Yes | Yes |
 | A named account manager | – | – | – | – | Yes |
 
-- Free trial: 30 days, no card needed. When it ends, sending waits, Tia stops and new social posts stop until the team picks a plan. Forms keep saving every answer, so no lead is lost.
+- Free trial: 30 days, no card needed. When it ends, sending waits, AI writing stops and new social posts stop until the team picks a plan. Forms keep saving every answer, so no lead is lost.
 - Billed monthly. Pay yearly and save 20%. Change or cancel any time from Settings.
 - Extra email packs, on any paid plan, as many as you need: +10,000 emails for $10/month, +50,000 emails for $40/month, +100,000 emails for $70/month.
-- An AI credit is one thing Tia does: a small change is 1 credit, a whole new form is 10.
+- An AI credit is one thing Claritia AI does: a small change is 1 credit, a whole new form is 10.
 - Enterprise: custom volume, custom social accounts and a named account manager. Book a demo: hello@tryclaritia.com
 - "Soon" features join the plan when they ship, at no extra cost.
 - Suite bundle: run two or more of Arrowsterr, Claritia and Omniscient and save 20%.

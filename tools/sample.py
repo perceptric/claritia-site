@@ -1,8 +1,11 @@
 """Builds the home page (index.html): the hero with the live demo under it, the difference, work from your AI with a
 tour that changes as you scroll, every integration on a moving strip, everything in a grid, pricing, the blog,
 questions and a dark end. Claritia's tokens and green. Run: python3 tools/sample.py"""
+import re
+
 import sample_scenes
 import shell
+import ui_art
 
 ROOT = shell.ROOT
 SIGNUP = "https://app.tryclaritia.com/signup"
@@ -129,7 +132,7 @@ def word(name: str, label: str) -> str:
 def mcp() -> str:
     return f"""<section class="sp-sec sp-agents" id="mcp" aria-labelledby="mcp-h">
 <div class="sp-frame">
-<h2 class="sp-hx" id="mcp-h">Let Tia run it, or connect {word("claude", "Claude,")} {word("openai", "ChatGPT")} or any agent.</h2>
+<h2 class="sp-hx" id="mcp-h">Run it in Claritia, or connect {word("claude", "Claude,")} {word("openai", "ChatGPT")} or any agent.</h2>
 <p class="sp-lead sp-lead--xl">Claritia has an API and an MCP server, so Claude, ChatGPT, Gemini, Cursor or any other agent can plan your campaigns, write your emails and read your results.</p>
 <p class="sp-cta sp-cta--left"><a class="btn btn--outline btn--lg" href="/platform/mcp/">Connect your agent{i("arrow")}</a></p>
 </div>
@@ -161,7 +164,7 @@ def win(crumb: str, ask: str, tools: int, say: str, body: str) -> str:
     return f"""<div class="sp-shot"><div class="sp-win">
 <div class="sp-win__rail"><span class="sp-win__mark"><svg aria-hidden="true"><use href="#mark"/></svg></span>{i("spark")}{i("flag")}{i("mail")}{i("social")}</div>
 <div class="sp-win__main">
-<p class="sp-win__crumb"><span class="sp-av">A</span><b>Acme</b><span>/</span>Tia<span>/</span><b>{crumb}</b></p>
+<p class="sp-win__crumb"><span class="sp-av">A</span><b>Acme</b><span>/</span><b>{crumb}</b></p>
 <div class="sp-win__body">
 <p class="sp-ask">{ask}</p>
 <p class="sp-used">{i("bolt")}Used {tools} tools</p>
@@ -237,19 +240,19 @@ RESULT_BODY = table(["Piece", "Clicks", "Leads", ""], [
 
 FEATS = [
     ("Your brand", "globe", "Claritia learns your brand", "from your website",
-     "Enter your website address. Claritia reads the pages and saves your tone of voice, your colors and the people you write for. Tia uses these notes each time it writes.",
+     "Enter your website address. Claritia reads the pages and saves your tone of voice, your colors and the people you write for. Every email and post is written from these notes.",
      [("globe", "Reads your website"), ("pen", "Saves your tone of voice and colors"), ("users", "Notes who reads you and what they ask")],
      "Start free", "brand.md", "Learn our brand from acme.com", 4, "I read 38 pages. Here is your voice, your colors and your readers.", BRAND_BODY),
-    ("Campaigns", "flag", "Tia plans each campaign", "and writes every piece",
-     "Give Tia a goal, like launching a report. Tia lists the pieces you need, gives each one a date and writes a draft of each. Nothing goes out until you approve it.",
-     [("flag", "Lists each piece with a date"), ("pen", "Writes each draft in your voice"), ("check", "Waits for your approval")],
+    ("Campaigns", "flag", "Plan each campaign", "and write every piece",
+     "Type a goal, like launching a report. Claritia lists the pieces you need, gives each one a date and writes every one in your voice.",
+     [("flag", "Lists each piece with a date"), ("pen", "Writes each draft in your voice"), ("cal", "Puts every piece on one calendar")],
      "See campaigns", "State of Email 2027", "Plan the launch of our State of Email report.", 6, "Here is the plan: 5 pieces over 3 days. 3 are ready, 2 need a look.", CAMP_BODY),
-    ("Email", "mail", "Tia plans your email workflows", "and writes each email",
-     "Tell Tia who the emails are for and what should start them, like a form or a signup. Tia plans each step: which email goes out, how long to wait and what to send if someone does not open. The workflow starts after you approve it.",
-     [("flow", "Plans each step and wait time"), ("mail", "Writes each email in your voice"), ("check", "Starts only after you approve it")],
+    ("Email", "mail", "Plan your email workflows", "and write each email",
+     "Say who the emails are for and what should start them, like a form or a signup. Claritia plans each step: which email goes out, how long to wait and what to send if someone does not open.",
+     [("flow", "Plans each step and wait time"), ("mail", "Writes each email in your voice"), ("bolt", "Runs on its own after a form or signup")],
      "See email", "Report follow-up", "Plan a follow-up for people who download the report.", 4, "Here is a workflow with 4 emails over 5 days. It starts when someone fills the report form.", MAIL_BODY),
-    ("Social", "social", "Tia writes your social posts", "and puts them on a calendar",
-     "Tia turns one idea into a post for each network: LinkedIn, Instagram, X and Facebook. It schedules each post for the hour your followers are most active. Comments from every network come into one inbox.",
+    ("Social", "social", "Write your social posts", "and put them on a calendar",
+     "Claritia turns one idea into a post for each network: LinkedIn, Instagram, X and Facebook. It schedules each post for the hour your followers are most active. Comments from every network come into one inbox.",
      [("social", "Writes a version for each network"), ("cal", "Schedules each post"), ("chat", "Collects comments in one inbox")],
      "See social", "Calendar", "Turn the report into posts for this week.", 3, "I wrote 4 posts and set them at your best hours. Friday is close, not best.", SOCIAL_BODY),
     ("Forms", "form", "Forms on your site", "send leads to your CRM",
@@ -257,7 +260,7 @@ FEATS = [
      [("form", "Builds a form from a sentence"), ("link", "Sends leads to HubSpot, Salesforce and Slack"), ("mail", "Sends a follow-up email right away")],
      "See forms", "Report download", "Who downloaded the report today?", 2, "4 new leads today. All 4 are in HubSpot and the team saw them in Slack.", FORM_BODY),
     ("Results", "chart", "Claritia shows what each piece", "brought in",
-     "Claritia links each click, lead and sale to the email or post that led to it. Tia reads the numbers and suggests changes for next week's plan.",
+     "Claritia links each click, lead and sale to the email or post that led to it. It reads the numbers and suggests changes for next week's plan.",
      [("chart", "Counts clicks, leads and sales for each piece"), ("star", "Compares channels side by side"), ("bolt", "Suggests changes for next week")],
      "See results", "Results", "How did the launch do?", 5, "LinkedIn brought the most leads. I suggest 2 more posts there next week.", RESULT_BODY),
 ]
@@ -277,31 +280,29 @@ def feats() -> str:
 </div>"""
 
 
-# ---------- Everything you need ----------
+# ---------- One workspace: a drawing of the app in each card (tools/ui_art.py) ----------
+WORKSPACE = [
+    ("cal", "wide", "Every channel", "on one calendar", "See each email, post and form by the day it goes out. Drag a piece to a new day to move it."),
+    ("team", "", "Your whole team", "in one place", "Comment on any piece, hand out tasks and see who is on what. Every plan has unlimited teammates."),
+    ("flow", "", "Emails that", "follow up for you", "Welcome and follow-up emails go out on their own after a signup, a form or an order."),
+    ("siteform", "", "Forms on", "any site", "Add forms and landing pages to WordPress, Webflow, Framer or Shopify with one line."),
+    ("leads", "", "Leads go straight", "to your tools", "Each new lead lands in HubSpot, Salesforce and Slack a few seconds after the form is sent."),
+    ("brand", "", "Everything", "in your brand", "Claritia reads your website and writes every piece in your voice, colors and fonts."),
+    ("results", "wide", "See what brought in", "each sale", "Visits, leads and sales for every email and post, side by side, so you know what to do more of."),
+]
+
+
 def bento() -> str:
-    chans = "".join(f'<span class="sp-chan">{l}{n}{tag(t, "gr")}</span>' for l, n, t in [
-        (lg("gmail"), "Email", "Weekly"), (lg("linkedin"), "LinkedIn", "Daily"), (IG, "Instagram", "Daily"),
-        (XL, "X", "Daily"), (lg("facebook"), "Facebook", "Weekly"), (i("form", "sp-lg sp-lg--i"), "Forms", "Always on")])
-    sites = "".join(f'<span class="sp-chip">{lg(f)}{n}</span>' for f, n in [("wordpress", "WordPress"), ("webflow", "Webflow"), ("framer", "Framer"), ("shopify", "Shopify")])
-    data = "".join(f'<span class="sp-chip">{lg(f)}{n}</span>' for f, n in [("hubspot", "HubSpot"), ("salesforce", "Salesforce"), ("googleanalytics", "Google Analytics"), ("slack", "Slack"), ("zapier", "Zapier")])
-    brands = "".join(f'<p class="sp-brandrow">{ic}{n}{tag(t, tone)}</p>' for ic, n, t, tone in [
-        (i("mail"), "Report follow-up", "Waiting for you", "o"), (lg("linkedin"), "LinkedIn post", "Approved", "g"), (XL, "X post", "Approved", "g")])
-    flow = "".join(f'<p class="sp-brandrow">{i(ic)}{n}<em>{t}</em></p>' for ic, n, t in [
-        ("form", "Fills a form", "Start"), ("mail", "Welcome email", "Right away"), ("cal", "Wait 2 days", ""), ("mail", "Follow-up email", "Day 2")])
+    cards = "".join(f'<div class="sp-box sp-ws{" sp-box--wide" if w else ""}">{ui_art.ART[k]()}<h3>{a} <span class="sp-tone">{b}</span></h3><p>{t}</p></div>'
+                    for k, w, a, b, t in WORKSPACE)
     return f"""<section class="sp-sec" aria-labelledby="all-h">
 <div class="sp-frame">
 <div class="sp-head">
-<h2 class="sp-h2" id="all-h">What comes <span class="sp-tone">with Claritia</span></h2>
-<p class="sp-lead">Brand voice, campaigns, email, social posts, forms and results, in one account.</p>
+<h2 class="sp-h2" id="all-h">One workspace <span class="sp-tone">to rule it all</span></h2>
+<p class="sp-lead">Campaigns, email, social posts, forms and results, in one place your whole team can use.</p>
 <p class="sp-cta"><a class="btn btn--outline btn--lg" href="{DEMO}">Book a demo</a><a class="btn btn--primary btn--lg" href="{SIGNUP}">Start free trial{i("arrow")}</a></p>
 </div>
-<div class="sp-bento">
-<div class="sp-box sp-box--wide"><h3>One calendar <span class="sp-tone">for every channel</span></h3><p>See your emails, social posts and forms on one calendar.</p><div class="sp-chans">{chans}</div></div>
-<div class="sp-box"><h3>Email workflows <span class="sp-tone">for each lead</span></h3><p>Welcome emails and follow-ups go out on their own after a form or a signup.</p>{flow}</div>
-<div class="sp-box"><h3>Add forms <span class="sp-tone">to your site</span></h3><p>Put forms and landing pages on WordPress, Webflow, Framer or Shopify.</p><div class="sp-chips">{sites}</div></div>
-<div class="sp-box"><h3>Send leads <span class="sp-tone">to your tools</span></h3><p>Leads and results go to your CRM, analytics and team chat.</p><div class="sp-chips">{data}</div></div>
-<div class="sp-box"><h3>You approve <span class="sp-tone">each piece</span></h3><p>Nothing is sent or posted until you approve it.</p>{brands}</div>
-</div>
+<div class="sp-bento">{cards}</div>
 </div>
 </section>"""
 
@@ -315,18 +316,29 @@ PLANS = [
 ]
 
 
+PLAN_ICONS = [("Forms, social", "layers"), ("email", "mail"), ("AI", "spark"), ("form submission", "form"), ("social account", "social"), ("teammate", "users"),
+              ("account manager", "users"), ("API", "link"), ("badge", "shield"), ("CRM", "link"), ("Slack", "chat"), ("Chat help", "chat"),
+              ("Signature", "pen"), ("brand", "pen"), ("domain", "globe"), ("Inbox health", "chart"), ("Drop-off", "chart"), ("Route", "flow"),
+              ("Partial", "list"), ("Salesforce", "repost")]
+
+
+def plan_icon(line: str) -> str:
+    """The icon beside a plan line, by what the line is about (also used by tools/pricing.py)."""
+    return next((icon for word, icon in PLAN_ICONS if re.search(rf"\b{re.escape(word)}", line, 0 if word == "AI" else re.I)), "check")
+
+
 def pricing() -> str:
     cards = "".join(f"""<div class="sp-plan{" sp-plan--top" if top else ""}">
 {'<span class="sp-plan__top">Most picked</span>' if top else ""}<h3>{name}</h3><p class="sp-plan__for">{who}</p>
 <p class="sp-plan__price"><b data-m="${m}" data-y="${y}">${m}</b><span>{"/month" if m else "for 30 days"}</span></p>
 <a class="btn {"btn--primary" if top else "btn--outline"} sp-plan__go" href="{SIGNUP}">Start free trial</a>
-<ul>{"".join(f"<li>{i('check')}{x}</li>" for x in lines)}</ul>
+<ul>{"".join(f'<li><span class="sp-plan__ic sp-plan__ic--{plan_icon(x)}">{i(plan_icon(x))}</span>{x}</li>' for x in lines)}</ul>
 </div>""" for name, who, m, y, lines, top in PLANS)
     return f"""<section class="sp-sec sp-sec--bg" id="pricing" aria-labelledby="price-h">
 <div class="sp-frame">
 <div class="sp-head sp-head--c">
 <h2 class="sp-h2" id="price-h">Pricing</h2>
-<p class="sp-lead">Every plan has forms, social posts, email and Tia, with unlimited teammates. Pick a plan by how many emails you send.</p>
+<p class="sp-lead">Every plan has forms, social posts, email and AI, with unlimited teammates. Pick a plan by how many emails you send.</p>
 <div class="sp-switch" role="group" aria-label="Billing"><button type="button" class="is-on" data-bill="m" aria-pressed="true">Monthly</button><button type="button" data-bill="y" aria-pressed="false">Yearly <em>Save 20%</em></button></div>
 </div>
 <div class="sp-plans">{cards}</div>
@@ -363,7 +375,7 @@ FAQ = [
     ("How is Claritia priced?", "By how many emails you send each month. Growth is $49 a month, or $39 when you pay yearly. Forms, social and unlimited teammates come with every plan. Need more emails? Add a pack from $10 a month."),
     ("Which channels can it post to?", "Email, LinkedIn, Instagram, X and Facebook. Forms and landing pages go on your own site."),
     ("How does Claritia learn my brand?", "Add your website. Claritia reads it and writes down your voice, your colors and who reads you. You can change any of it."),
-    ("Does anything go out without me?", "No. Tia drafts and schedules, and nothing is sent or posted until you approve it."),
+    ("Can my whole team use it?", "Yes. Every plan has unlimited teammates, so marketing, sales and your agency can work in one place."),
     ("Can I use it from Claude or ChatGPT?", "Yes. Add Claritia as a connector in Claude, ChatGPT or Cursor and use it from the chat you already have open."),
     ("Is there a free trial?", "Yes. Try all of Claritia free for 30 days, with no card. When the trial ends, your forms keep saving every answer until you pick a plan."),
 ]
@@ -385,7 +397,7 @@ def end() -> str:
 <div class="sp-frame"><div class="sp-end">
 <div class="sp-end__t">
 <h2 class="sp-h2" id="end-h">Try Claritia <span class="sp-tone">for free</span></h2>
-<p class="sp-lead">Create an account, add your website and ask Tia for your first campaign. The first 30 days are free, with no card.</p>
+<p class="sp-lead">Create an account, add your website and ask for your first campaign. The first 30 days are free, with no card.</p>
 <p class="sp-cta sp-cta--left"><a class="btn btn--green btn--lg" href="{SIGNUP}">Start free trial{i("arrow")}</a><a class="btn sp-btn-dark btn--lg" href="{DEMO}">Book a demo</a></p>
 <div class="sp-endstats"><p><span>Form templates</span><b>840</b></p><p><span>Integrations</span><b>65</b></p><p><span>Channels</span><b>5</b></p></div>
 </div>
@@ -420,8 +432,8 @@ MAIN = f"""{ICONS}
 </div>"""
 
 TITLE = "Claritia: The Agentic Marketing Platform"
-DESC = "One platform for all Email, Social, Forms and Campaigns. Tia, the AI agent in Claritia, plans each piece and waits for your approval."
-CSS = '<link rel="stylesheet" href="/assets/sample.css?v=7">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=6">\n'
+DESC = "One platform for all Email, Social, Forms and Campaigns. Plan, write, post and send every piece from one workspace."
+CSS = '<link rel="stylesheet" href="/assets/sample.css?v=9">\n<link rel="stylesheet" href="/assets/ui-art.css?v=1">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=6">\n'
 JS = '<script src="/assets/sample.js?v=6" defer></script>\n'
 
 def main() -> None:

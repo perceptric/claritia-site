@@ -97,7 +97,7 @@ def platform_panel() -> str:
     tia = go(TIA[1], "/#demo")
     mcp = go("/platform/mcp", "/#mcp")
     card = f"""<div class="pcol pcol--tia">
-<a class="tia-card" href="{tia}"><span class="tia-card__mark">{i("n-spark")}</span><b>Meet Tia</b><span>The AI agent in Claritia. It remembers your brand, plans your campaigns and waits for your OK.</span><em>See what Tia does{ARROW}</em></a>
+<a class="tia-card" href="{tia}"><span class="tia-card__mark">{i("n-spark")}</span><b>Claritia AI</b><span>It knows your brand, plans your campaigns and writes every email, post and form.</span><em>See what it does{ARROW}</em></a>
 <a class="pitem" href="{mcp}"><span class="ptile">{i("n-plug")}</span>Use Claritia from Claude or ChatGPT</a></div>"""
     return f'<div class="nav__panel nav__panel--plat"><div class="pcols">{card}<div class="pgrid">{rows}</div></div></div>'
 
@@ -168,7 +168,7 @@ def header(old: str) -> str:
 
 
 def sheet() -> str:
-    plat = [(n, p) for n, _, p, _ in PLATFORM if exists(p)] + [("Tia, the AI agent", go(TIA[1], "/#demo"))]
+    plat = [(n, p) for n, _, p, _ in PLATFORM if exists(p)] + [("Claritia AI", go(TIA[1], "/#demo"))]
     links = "".join(f'<a href="{h}">{esc(n)}</a>' for n, h in plat)
     return f"""<div class="sheet">
   <div class="sheet__body">
@@ -195,7 +195,7 @@ def footer() -> str:
         if more:
             items += f'<li><a class="site-footer__more" href="{more[1]}">{more[0]}{ARROW}</a></li>'
         return f'      <div class="site-footer__col"><h2>{head}</h2><ul>{items}</ul></div>'
-    plat = [(n, p) for n, _, p, _ in PLATFORM if exists(p)] + [("Tia, the AI agent", go(TIA[1], "#demo"))]
+    plat = [(n, p) for n, _, p, _ in PLATFORM if exists(p)] + [("Claritia AI", go(TIA[1], "#demo"))]
     ix = [("HubSpot", "/integrations/hubspot"), ("Salesforce", "/integrations/salesforce"), ("Shopify", "/integrations/shopify"),
           ("WordPress", "/integrations/wordpress"), ("Webflow", "/integrations/webflow"), ("Google Analytics", "/integrations/google-analytics")]
     res = [("Blog", "/blog"), ("Form templates", "/templates"), ("MCP server", go("/platform/mcp", "#mcp")),
@@ -208,7 +208,7 @@ def footer() -> str:
     <div class="site-footer__in">
       <div class="site-footer__brand">
         <a class="logo" href="/" aria-label="Claritia home"><svg aria-hidden="true"><use href="#mark"/></svg>Claritia</a>
-        <p>Email, social, forms and campaigns, planned by Tia</p>
+        <p>Email, social, forms and campaigns, in one workspace</p>
       </div>
 {col("Platform", plat)}
 {col("Integrations", ix, ("See all 65", "/integrations"))}

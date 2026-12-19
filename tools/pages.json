@@ -201,32 +201,38 @@
      [
       "pen",
       "Your brand, learned from your site",
-      "Claritia reads your website and saves your tone, colors and fonts. Tia writes from it."
+      "Claritia reads your website and saves your tone, colors and fonts. Every piece is written from it.",
+      "brand"
      ],
      [
       "users",
-      "Tasks for people and for Tia",
-      "Give a task to a teammate or to Tia. Work Tia does comes back to you for review."
+      "Tasks for the whole team",
+      "Give a task to a teammate and see who is on what. Work done outside Claritia goes on the same list.",
+      "tasks"
      ],
      [
       "grid",
       "See it your way",
-      "Look at campaigns as a table, a board, a timeline or a calendar."
+      "Look at campaigns as a table, a board, a timeline or a calendar.",
+      "views"
      ],
      [
       "layers",
       "Reuse what worked",
-      "Save a campaign as a template and start the next one from it."
+      "Save a campaign as a template and start the next one from it.",
+      "template"
      ],
      [
       "chat",
       "Comments and mentions",
-      "Talk about a piece where it lives. Mentions and late work raise an alert."
+      "Talk about a piece where it lives. Mentions and late work raise an alert.",
+      "comments"
      ],
      [
       "chart",
       "Google Analytics",
-      "Forms send view, start and lead events to your own GA4."
+      "Forms send view, start and lead events to your own GA4.",
+      "ga"
      ]
     ],
     "works": [
@@ -445,32 +451,38 @@
      [
       "link",
       "Clicks for each link",
-      "Claritia adds UTM tags to your links and counts clicks for each one, with bot clicks left out."
+      "Claritia adds UTM tags to your links and counts clicks for each one, with bot clicks left out.",
+      "clicks"
      ],
      [
       "check",
       "Address checks",
-      "Bad addresses, bounces and unsubscribes stay out of your sends."
+      "Bad addresses, bounces and unsubscribes stay out of your sends.",
+      "checks"
      ],
      [
       "bolt",
       "Many ways to start",
-      "A form fill, a link click, a new list member, a Shopify order or a Stripe payment."
+      "A form fill, a link click, a new list member, a Shopify order or a Stripe payment.",
+      "triggers"
      ],
      [
       "bell",
       "More than email",
-      "Workflow steps can also post to Slack, send a text or call a webhook."
+      "Workflow steps can also post to Slack, send a text or call a webhook.",
+      "more"
      ],
      [
       "pen",
       "In your brand",
-      "Emails use your colors and fonts, and Tia keeps to your voice."
+      "Every email uses your colors, your fonts and your voice.",
+      "mail_brand"
      ],
      [
       "chart",
       "Inbox health",
-      "See 30 days of bounces and complaints for each inbox provider."
+      "See 30 days of bounces and complaints for each inbox provider.",
+      "health"
      ]
     ],
     "works": [
@@ -684,27 +696,38 @@
      [
       "pen",
       "A version for each network",
-      "Write once for every account, or change the text for each one."
+      "Write once for every account, or change the text for each one.",
+      "versions"
      ],
      [
       "cal",
       "A queue of time slots",
-      "Add a post to the queue and it takes the next free slot."
+      "Add a post to the queue and it takes the next free slot.",
+      "queue"
+     ],
+     [
+      "chat",
+      "One inbox for every comment",
+      "Comments from every account come into one list, so you can answer them all in one place.",
+      "inbox"
      ],
      [
       "form",
       "Sign-ups from social",
-      "Claritia counts form sign-ups by network from the link tags."
+      "Claritia counts form sign-ups by network from the link tags.",
+      "signups"
      ],
      [
       "bolt",
       "Fix what failed",
-      "A post that failed shows a Retry button."
+      "A post that failed shows a Retry button.",
+      "retry"
      ],
      [
       "flag",
       "Part of your campaigns",
-      "Link a post to a campaign and it shows on the campaign calendar."
+      "Link a post to a campaign and it shows on the campaign calendar.",
+      "camp_link"
      ]
     ],
     "works": [
@@ -921,32 +944,38 @@
      [
       "bolt",
       "Logic",
-      "Skip pages and show questions based on earlier answers."
+      "Skip pages and show questions based on earlier answers.",
+      "logic"
      ],
      [
       "heart",
       "Payments",
-      "Take payments in a form with Stripe, PayPal or Square."
+      "Take payments in a form with Stripe, PayPal or Square.",
+      "payments"
      ],
      [
       "shield",
       "Spam checks",
-      "Hold or refuse throwaway emails before they reach your list."
+      "Hold or refuse throwaway emails before they reach your list.",
+      "spam"
      ],
      [
       "chart",
       "Tracking",
-      "Send form events to Google Analytics, Tag Manager, Meta and Google Ads."
+      "Send form events to Google Analytics, Google Ads and Meta.",
+      "tracking"
      ],
      [
       "in",
       "Answers from other tools",
-      "Bring in answers from Typeform, Tally, Webflow and Google Forms."
+      "Bring in answers from Typeform, Tally, Webflow and Google Forms.",
+      "imports"
      ],
      [
       "mail",
       "A follow-up right away",
-      "A new lead can start an email workflow the moment the form is sent."
+      "A new lead can start an email workflow the moment the form is sent.",
+      "followup"
      ]
     ],
     "works": [

@@ -71,3 +71,8 @@
 .pg-anim iframe { opacity: 0; transition: opacity .4s ease; pointer-events: none; }
 .pg-anim iframe.on { opacity: 1; }
 @media (max-width: 720px) { .pg-anim { margin-top: 40px; border-radius: 14px; } }
+
+/* Also in cards with a drawing of the app (tools/ui_art.py) */
+.pr-also--art { padding: 12px 12px 22px; gap: 6px; }
+.pr-also--art h3, .pr-also--art > p { padding: 0 10px; }
+.pr-also--art .ua { margin: 0 0 10px; height: 236px; }

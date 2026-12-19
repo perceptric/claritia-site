@@ -10,13 +10,14 @@ import re
 import nav
 import sample
 import shell
+import ui_art
 
 ROOT = shell.ROOT
 # (folder, data file, the first word of the breadcrumb)
 SECTIONS = [("platform", "pages.json", "Platform"), ("solutions", "solutions.json", "Solutions"), ("compare", "compare.json", "Compare")]
 DATA = {folder: json.loads((ROOT / "tools" / src).read_text()) for folder, src, _ in SECTIONS}
 CSS = ('<link rel="stylesheet" href="/assets/sample.css?v=5">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=5">\n'
-       '<link rel="stylesheet" href="/assets/pages.css?v=7">\n')
+       '<link rel="stylesheet" href="/assets/pages.css?v=8">\n<link rel="stylesheet" href="/assets/ui-art.css?v=1">\n')
 JS = '<script src="/assets/sample.js?v=5" defer></script>\n'
 i, lg, tag = sample.i, sample.lg, sample.tag
 esc = lambda s: html.escape(s, quote=True)
@@ -167,7 +168,11 @@ def secs(p: dict) -> str:
 
 
 def also(p: dict) -> str:
-    cards = "".join(f'<div class="sp-box pg-box pr-also"><span class="pg-ic">{i(ic)}</span><h3>{esc(h)}</h3><p>{esc(t)}</p></div>' for ic, h, t in p["also"])
+    def card(ic: str, h: str, t: str, art: str = "") -> str:
+        """With a drawing from tools/ui_art.py when the card names one, or its icon."""
+        top = ui_art.ART[art]() if art else f'<span class="pg-ic">{i(ic)}</span>'
+        return f'<div class="sp-box pg-box pr-also{" pr-also--art" if art else ""}">{top}<h3>{esc(h)}</h3><p>{esc(t)}</p></div>'
+    cards = "".join(card(*a) for a in p["also"])
     return f"""<section class="sp-sec sp-sec--bg" aria-labelledby="also-h">
 <div class="sp-frame">
 <div class="sp-head"><h2 class="sp-h2" id="also-h">Also in <span class="sp-tone">{esc(p["name"] if p["name"] == "Tia" else p["name"].lower())}</span></h2></div>
