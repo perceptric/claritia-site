@@ -77,8 +77,8 @@ def hero() -> str:
     return f"""<section class="sp-hero" aria-labelledby="hero-h">
 <div class="sp-frame">
 <a class="sp-pill" href="#mcp"><span class="sp-pill__tag">MCP</span>Use Claritia from Claude, ChatGPT and Cursor{i("arrow")}</a>
-<h1 class="sp-h1" id="hero-h">Claritia: The Agentic Marketing Platform for <span class="sp-green sp-rot"><span class="sp-rot__w" data-words="{ADJ}">Modern</span> <span class="sp-rot__w" data-words="{WHO}">Brands</span></span></h1>
-<p class="sp-lead">Tia, the AI agent in Claritia, plans each campaign, its email workflows and its social posts, in your brand voice. You approve each piece before it goes out. Then Claritia shows the clicks and leads each piece brought in.</p>
+<h1 class="sp-h1" id="hero-h">The Agentic Marketing Platform for <span class="sp-green sp-rot"><span class="sp-rot__w" data-words="{ADJ}">Modern</span> <span class="sp-rot__w" data-words="{WHO}">Brands</span></span></h1>
+<p class="sp-lead">One platform for all Email, Social, Forms and Campaigns.</p>
 <p class="sp-cta"><a class="btn btn--primary btn--lg" href="{SIGNUP}">Start free{i("arrow")}</a><a class="btn btn--outline btn--lg" href="#demo">Watch the demo</a></p>
 {sample_scenes.hero()}
 </div>
