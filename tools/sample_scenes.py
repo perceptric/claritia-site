@@ -165,7 +165,7 @@ def social() -> str:
 <div class="k-win k-phone" data-at="6600">
 <div class="k-igtop"><b>Instagram</b><span>{i("heart")}{i("send")}</span></div>
 <p class="k-igwho"><span class="k-ring"><span class="k-av k-av--ink">A</span></span><b>acme</b><em>acme.com</em></p>
-<div class="k-igart"><span class="k-art__list"><span><small>01</small>Send every week</span><span><small>02</small>Own your list</span><span><small>03</small>Measure revenue</span></span><span class="k-igdots"><i class="is-on"></i><i></i><i></i></span></div>
+<div class="k-igart"><span class="k-art__list"><span><small>01</small>Send every week</span><span><small>02</small>Own your list</span><span><small>03</small>Measure revenue</span></span></div>
 <p class="k-igact">{i("heart")}{i("chat")}{i("send")}<span class="k-fill"></span>{i("save")}</p>
 <p class="k-igliked"><b>Liked by <span data-at="7000" data-count="214">214</span> others</b></p>
 <p class="k-igcap"><b>acme</b> What top teams do differently, from our 2027 report.</p>
@@ -192,7 +192,7 @@ def forms() -> str:
 <p class="k-step" data-at="{VIEW + 2100}">{i("mail")}<span><b>Send the report</b><small>By email, right away</small></span><span class="k-sw is-on"></span></p>
 </div></div>"""
     over = f"""<div class="k-win k-site" data-at="5400">
-<div class="k-browser"><span class="k-dots"><i></i><i></i><i></i></span><span class="k-url">{i("lock")}acme.com/report</span></div>
+<div class="k-browser"><span class="k-url">{i("lock")}acme.com/report</span></div>
 <div class="k-sitebody">
 <div class="k-sitecopy"><p class="k-sitenav"><b>Acme</b><span>Product</span><span>Pricing</span></p><small>Free report</small><b>The 2027 State of Email</b><span>What 1,200 marketers changed this year, and what worked.</span></div>
 <div class="k-siteform">
@@ -271,3 +271,22 @@ def section() -> str:
 <p class="sp-note">Sample company. Names and numbers in these pictures are samples.</p>
 </div>
 </section>"""
+
+
+TAB_ICON = {"Campaign": "flag", "Email": "mail", "Social": "social", "Forms": "form", "Results": "chart"}
+
+
+def hero() -> str:
+    """The demo under the hero: five tabs above one stage at a time. Each tab plays its scene, then the next one starts."""
+    tabs = "".join(
+        f'<button type="button" class="sp-dtab{" is-on" if n == 0 else ""}" data-tab="{n}" aria-pressed="{"true" if n == 0 else "false"}">'
+        f'{i(TAB_ICON[name])}<span>{name}</span><span class="sp-dtab__bar" aria-hidden="true"></span></button>'
+        for n, (name, _say, _fn) in enumerate(TABS))
+    stages = "".join(
+        f'<div class="sp-dstage{" is-on" if n == 0 else ""}"><p class="sp-dsay">{say}</p>{fn()}</div>'
+        for n, (name, say, fn) in enumerate(TABS))
+    return f"""<div class="sp-demo" id="demo">
+<div class="sp-dtabs" role="group" aria-label="What Tia does">{tabs}</div>
+<div class="sp-dstages">{stages}</div>
+<p class="sp-note">Sample company. Names and numbers in this demo are samples.</p>
+</div>"""

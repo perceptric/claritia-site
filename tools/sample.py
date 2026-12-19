@@ -1,8 +1,7 @@
-"""Builds /sample: a sample landing page for Claritia. Wide, quiet sections and short two-tone headings, Claritia's
-tokens and green, and a pinned list of verbs that shows Tia doing each one. Not linked from the site and not indexed.
-Names and numbers on it are samples. Run: python3 tools/sample.py"""
-import pathlib
-
+"""Builds /sample: a sample landing page for Claritia, laid out like arrowsterr.com: the hero with the live demo under
+it, the difference, work from your AI, a strip of channels, feature cards that stack as you scroll, everything in a
+grid, pricing, the blog, questions and a dark end. Claritia's tokens and green. Not linked and not indexed.
+Names and numbers in the pictures are samples. Run: python3 tools/sample.py"""
 import sample_scenes
 import shell
 
@@ -44,213 +43,394 @@ ICONS = """<svg width="0" height="0" style="position:absolute" aria-hidden="true
   <symbol id="sp-send" viewBox="0 0 24 24"><path d="M21 3L10 14M21 3l-7 18-4-7-7-4z"/></symbol>
   <symbol id="sp-heart" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.2 4.3 4.3 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10z"/></symbol>
   <symbol id="sp-save" viewBox="0 0 24 24"><path d="M6 4h12v17l-6-4.5L6 21z"/></symbol>
+  <symbol id="sp-bolt" viewBox="0 0 24 24"><path d="M13 3L5 14h6l-1 7 8-11h-6z"/></symbol>
+  <symbol id="sp-list" viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/></symbol>
+  <symbol id="sp-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></symbol>
+  <symbol id="sp-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+  <symbol id="sp-layers" viewBox="0 0 24 24"><path d="M12 4l8.5 4.5L12 13 3.5 8.5zM3.5 12.5L12 17l8.5-4.5M3.5 16.5L12 21l8.5-4.5"/></symbol>
+  <symbol id="sp-down" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+  <symbol id="sp-out" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></symbol>
 </svg>"""
-
 
 def i(name: str, cls: str = "i") -> str:
     return f'<svg class="{cls}" aria-hidden="true"><use href="#sp-{name}"/></svg>'
 
 
-def li(icon: str, name: str, meta: str, tag: str, tone: str = "") -> str:
-    return f'<div class="sp-li">{i(icon)}<span>{name}<span class="sp-mu">{meta}</span></span><span class="sp-tag{tone}">{tag}</span></div>'
+def lg(name: str, ext: str = "svg", cls: str = "sp-lg") -> str:
+    return f'<img class="{cls}" src="/assets/logos/{name}.{ext}" alt="" width="18" height="18" loading="lazy">'
 
 
-def acc(items: list[tuple[str, str]]) -> str:
-    out = []
-    for n, (q, a) in enumerate(items):
-        open_ = n == 0
-        out.append(f"""<div class="sp-acc__i{" is-open" if open_ else ""}"><h3><button type="button" class="sp-acc__q" aria-expanded="{"true" if open_ else "false"}">{q}</button></h3><p class="sp-acc__a">{a}</p></div>""")
-    return '<div class="sp-acc">' + "".join(out) + "</div>"
+CLAUDE = '<svg class="sp-lg" viewBox="0 0 24 24" aria-hidden="true"><path fill="#d97757" d="M12 2.5l1.6 6.2 5.6-3.3-3.3 5.6 6.2 1.6-6.2 1.6 3.3 5.6-5.6-3.3L12 22.5l-1.6-6.2-5.6 3.3 3.3-5.6L1.9 12.4l6.2-1.6-3.3-5.6 5.6 3.3z"/></svg>'
+GPT = '<svg class="sp-lg" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="#111" stroke-width="2"/><path d="M8 12h8M12 8v8" stroke="#111" stroke-width="2"/></svg>'
+CURSOR = '<svg class="sp-lg" viewBox="0 0 24 24" aria-hidden="true"><path fill="#111" d="M12 2l9 5v10l-9 5-9-5V7z"/><path fill="#fff" d="M12 5.5l6 3.4-6 3.4-6-3.4z"/></svg>'
+IG = '<svg class="sp-lg" viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="sp-igg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#feda75"/><stop offset=".4" stop-color="#d62976"/><stop offset="1" stop-color="#4f5bd5"/></linearGradient></defs><rect x="2" y="2" width="20" height="20" rx="6" fill="url(#sp-igg)"/><rect x="6.5" y="6.5" width="11" height="11" rx="5.5" fill="none" stroke="#fff" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.1" fill="#fff"/></svg>'
+XL = '<svg class="sp-lg" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="5" fill="#111"/><path d="M6.5 6h3.2l8 12h-3.2zM17.3 6L6.8 18" stroke="#fff" stroke-width="1.6" fill="none"/></svg>'
 
 
-def stats(rows: list[tuple[str, str]], src: str) -> str:
-    cells = "".join(f'<div class="sp-stat"><b>{n}</b><span>{t}</span></div>' for n, t in rows)
-    return f'<div class="sp-stats">{cells}</div><p class="sp-src">{src}</p>'
-
-
-TOOLS = [("hubspot", "HubSpot"), ("salesforce", "Salesforce"), ("shopify", "Shopify"), ("linkedin", "LinkedIn"), ("meta", "Meta"), ("stripe", "Stripe")]
-CHANNELS = [("in", "LinkedIn"), ("ig", "Instagram"), ("x", "X"), ("social", "Facebook"), ("social", "TikTok"), ("mail", "Every inbox")]
-
-QUOTES = [
-    ("It writes like us", "Tia drafts our newsletter in our voice. I edit two lines and send it.", "Maya R."),
-    ("We post every day now", "We went from two posts a week to one a day, with the same team.", "Daniel K."),
-    ("Finally, one place", "Email, social and our forms live in one tool. Nothing falls through.", "Priya S."),
-    ("The plan writes itself", "I type the goal, and the campaign is waiting for me in the morning.", "Tom W."),
-    ("Approvals are simple", "Nothing goes out until I say yes. That made it easy to trust.", "Lena M."),
-    ("Our list keeps growing", "The forms and the follow-up emails do the work we never had time for.", "Chris B."),
-    ("It learns", "Every campaign is a little better than the last one. Tia remembers what worked.", "Ana G."),
-    ("Less busywork", "I spend my week on ideas now, and Tia handles the rest.", "Sam O."),
-]
-
-BIG = [
-    ("“Claritia is like hiring a marketing team that never runs out of hours.”", "Jordan Ruiz", "Head of Marketing", "Acme"),
-    ("“We send more, post more and still finish on Friday.”", "Maya Reyes", "Growth Lead", "Northwind"),
-    ("“Tia writes the first draft of everything. We just make it ours.”", "Sam Okafor", "Founder", "Fieldnote"),
-]
-
-
-def people() -> str:
-    cards = "".join(
-        f'<div class="sp-q"><div class="sp-q__card"><b>{t}</b><p>{q}</p></div><span class="sp-q__line" aria-hidden="true"></span><p class="sp-q__who"><span class="sp-av">{w[0]}</span>{w}</p></div>'
-        for t, q, w in QUOTES)
-    copy = cards.replace('class="sp-q"', 'class="sp-q" aria-hidden="true"')
-    return f"""<section class="sp-sec sp-people" aria-labelledby="ppl-h">
-<div class="sp-frame"><h2 class="sp-h2" id="ppl-h">Marketing teams <span class="sp-tone">can't imagine their week without Claritia</span></h2></div>
-<div class="sp-wall"><div class="sp-wall__run">{cards}{copy}</div></div>
-<div class="sp-frame"><p class="sp-note">Sample quotes for this draft.</p></div>
+# ---------- Hero ----------
+def hero() -> str:
+    return f"""<section class="sp-hero" aria-labelledby="hero-h">
+<div class="sp-frame">
+<a class="sp-pill" href="#mcp"><span class="sp-pill__tag">MCP</span>Use Claritia from Claude, ChatGPT and Cursor{i("arrow")}</a>
+<h1 class="sp-h1" id="hero-h">The Agentic Marketing Platform <span class="sp-green">for Email &amp; Social</span></h1>
+<p class="sp-lead">Plan the campaign, write every email and post, send it at the right time and see what it brought in. One agent, Tia, does the work. You approve it.</p>
+<p class="sp-cta"><a class="btn btn--primary btn--lg" href="{SIGNUP}">Start free{i("arrow")}</a><a class="btn btn--outline btn--lg" href="#demo">Watch the demo</a></p>
+{sample_scenes.hero()}
+</div>
 </section>"""
 
 
-def big() -> str:
-    items = "".join(
-        f'<figure class="sp-big__i{" is-on" if n == 0 else ""}"><blockquote>{q}</blockquote><figcaption><p class="sp-big__who">{w}</p><p class="sp-big__role">{r}</p><p class="sp-big__co">{co}</p></figcaption></figure>'
-        for n, (q, w, r, co) in enumerate(BIG))
-    bars = "".join(f'<button type="button" aria-label="Quote {n + 1}"></button>' for n in range(len(BIG)))
-    return f"""<section class="sp-sec sp-sec--dark sp-big" aria-label="What teams say">
-<div class="sp-frame"><div class="sp-big__q">{items}</div><div class="sp-bars3">{bars}</div></div>
+# ---------- The Claritia difference ----------
+def diff() -> str:
+    old = "".join(f'<span class="sp-to">{lg_} {n}</span>' for lg_, n in [(CLAUDE, "Claude"), (GPT, "ChatGPT"), (CURSOR, "Cursor")])
+    new = "".join(f'<span class="sp-to">{lg_} {n}</span>' for lg_, n in [
+        (CLAUDE, "Claude"), (GPT, "ChatGPT"), (CURSOR, "Cursor"), (lg("slack"), "Slack"), (lg("hubspot"), "HubSpot"), (i("link", "sp-lg sp-lg--i"), "API")])
+    return f"""<section class="sp-sec" aria-labelledby="diff-h">
+<div class="sp-frame sp-split">
+<div class="sp-split__t">
+<h2 class="sp-h2" id="diff-h">The Claritia <span class="sp-tone">Difference</span></h2>
+<p class="sp-lead">Most teams run email in one tool, social in another and forms in a third, and none of them talk to your AI. Claritia keeps your audience, your voice and your results in one place, and hands them to the AI tools you already use.</p>
+</div>
+<div class="sp-diff">
+<div class="sp-diffbox sp-diffbox--old">
+<p class="sp-diffbox__l">The usual stack</p>
+<div class="sp-diffrow">
+<div class="sp-diffsrc">{i("lock")}<b>Five tools</b><span>Each one keeps its own data</span></div>
+<svg class="sp-wires sp-wires--3" viewBox="0 0 120 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60 C60 60 60 16 120 16"/><path d="M0 60 H120"/><path d="M0 60 C60 60 60 104 120 104"/></svg>
+<span class="sp-block" aria-hidden="true">{i("x")}</span>
+<div class="sp-tos">{old}</div>
+</div>
+</div>
+<div class="sp-diffbox">
+<p class="sp-diffbox__l"><svg class="sp-lg" aria-hidden="true"><use href="#mark"/></svg>Claritia</p>
+<div class="sp-diffrow">
+<div class="sp-diffsrc sp-diffsrc--on">{i("layers")}<b>One place</b><span>Email, social, forms and results, ready for your AI</span></div>
+<svg class="sp-wires sp-wires--6" viewBox="0 0 120 200" preserveAspectRatio="none" aria-hidden="true"><path d="M0 100 C60 100 60 14 120 14"/><path d="M0 100 C60 100 60 51 120 51"/><path d="M0 100 C60 100 60 88 120 88"/><path d="M0 100 C60 100 60 124 120 124"/><path d="M0 100 C60 100 60 160 120 160"/><path d="M0 100 C60 100 60 196 120 196"/></svg>
+<div class="sp-tos">{new}</div>
+</div>
+</div>
+</div>
+</div>
 </section>"""
 
 
-def arrow() -> str:
-    # 14 x 10 tiles: a bar from the left, then a point on the right.
-    rows = []
-    for y in range(10):
-        for x in range(14):
-            d = abs(y - 4.5)
-            if x >= 8 and d <= (13 - x) + 0.5:
-                cls = "c" if x >= 11 else "b"
-            elif x < 8 and 3 <= y <= 6:
-                cls = "a" if x < 5 else "b"
-            else:
-                cls = ""
-            rows.append(f'<i class="{cls}"></i>' if cls else "<i></i>")
-    return '<div class="sp-arrow" aria-hidden="true">' + "".join(rows) + "</div>"
+# ---------- Work from your AI ----------
+SKILLS = [
+    ("/campaign-plan", "Campaign plan"), ("/newsletter", "Newsletter"), ("/social-week", "A week of posts"),
+    ("/repurpose", "One piece, every channel"), ("/lead-form", "Lead form"), ("/brand-voice", "Brand voice"),
+    ("/subject-lines", "Subject lines"), ("/results-review", "Results review"),
+]
+
+
+def mcp() -> str:
+    rows = "".join(f'<li{" class=is-on" if n == 3 else ""}><b>{c}</b><span>{d}</span></li>' for n, (c, d) in enumerate(SKILLS))
+    apps = "".join(f'<span>{l} {n}</span>' for l, n in [(CLAUDE, "Claude"), (GPT, "ChatGPT"), (CURSOR, "Cursor"), (CLAUDE, "Claude Code")])
+    return f"""<section class="sp-sec sp-sec--bg" id="mcp" aria-labelledby="mcp-h">
+<div class="sp-frame sp-split sp-split--mid">
+<div class="sp-split__t">
+<p class="sp-label">MCP</p>
+<h2 class="sp-h2" id="mcp-h">Work straight from <span class="sp-tone">your favorite AI</span></h2>
+<p class="sp-lead">Plan, write and send from Claude, ChatGPT or Cursor. Claritia brings your audience, your brand voice and your results, plus ready-made marketing skills.</p>
+<p class="sp-cta sp-cta--left"><a class="btn btn--primary btn--lg" href="{SIGNUP}">Connect your MCP{i("arrow")}</a></p>
+<p class="sp-apps">{apps}</p>
+</div>
+<div class="sp-chatwin">
+<div class="sp-chatwin__top"><span>{CLAUDE} Claude</span><span class="sp-ok">{i("check")}Claritia connected</span></div>
+<div class="sp-chatwin__body">
+<p class="sp-chatwin__l">Claritia skills <span>Use arrows to pick</span></p>
+<ul class="sp-skills">{rows}</ul>
+</div>
+<div class="sp-chatwin__in"><span>/</span><span class="sp-caret" aria-hidden="true"></span><span class="sp-send">{i("up")}</span></div>
+</div>
+</div>
+</section>"""
+
+
+# ---------- Logo strip ----------
+def strip() -> str:
+    items = [(lg("gmail"), "Gmail"), (lg("outlook", "jpg"), "Outlook"), (lg("linkedin"), "LinkedIn"), (IG, "Instagram"),
+             (XL, "X"), (lg("meta"), "Facebook"), (lg("hubspot"), "HubSpot"), (lg("salesforce"), "Salesforce")]
+    return f"""<section class="sp-strip" aria-label="Where Claritia sends and posts">
+<div class="sp-frame"><p>Sends and posts to</p><div class="sp-strip__row">{"".join(f'<span>{l}{n}</span>' for l, n in items)}</div></div>
+</section>"""
+
+
+# ---------- The feature cards that stack as you scroll ----------
+def win(crumb: str, ask: str, tools: int, say: str, body: str) -> str:
+    return f"""<div class="sp-shot"><div class="sp-win">
+<div class="sp-win__rail"><span class="sp-win__mark"><svg aria-hidden="true"><use href="#mark"/></svg></span>{i("spark")}{i("flag")}{i("mail")}{i("social")}</div>
+<div class="sp-win__main">
+<p class="sp-win__crumb"><span class="sp-av">A</span><b>Acme</b><span>/</span>Tia<span>/</span><b>{crumb}</b></p>
+<div class="sp-win__body">
+<p class="sp-ask">{ask}</p>
+<p class="sp-used">{i("bolt")}Used {tools} tools</p>
+<p class="sp-says">{say}</p>
+{body}
+</div>
+</div>
+</div></div>"""
+
+
+def table(head: list[str], rows: list[list[str]], cls: str = "") -> str:
+    h = "".join(f"<th>{x}</th>" for x in head)
+    r = "".join("<tr>" + "".join(f"<td>{x}</td>" for x in row) + "</tr>" for row in rows)
+    return f'<table class="sp-tbl {cls}"><thead><tr>{h}</tr></thead><tbody>{r}</tbody></table>'
+
+
+def tag(text: str, tone: str = "g") -> str:
+    return f'<span class="sp-tag sp-tag--{tone}">{text}</span>'
+
+
+def bar(pct: int) -> str:
+    return f'<span class="sp-meter"><i style="width:{pct}%"></i></span>'
+
+
+BRAND_BODY = f"""<div class="sp-brand">
+<div class="sp-card"><p class="sp-card__l">Voice and colors</p>
+<p class="sp-sw"><i style="background:var(--green-strong)"></i>Acme Green<span>#0A7A52</span></p>
+<p class="sp-sw"><i style="background:var(--ink)"></i>Night<span>#0F0F0F</span></p>
+<p class="sp-sw"><i style="background:var(--tag-orange)"></i>Sand<span>#FFE9CC</span></p>
+<p class="sp-voice"><b>We say</b> short sentences and real numbers.<br><b>We avoid</b> hype and long words.</p></div>
+<div class="sp-card"><p class="sp-card__l">Who reads you</p>
+<p class="sp-who">{i("users")}Marketing leads at SaaS teams</p><p class="sp-who">{i("users")}Founders who write the newsletter</p>
+<p class="sp-card__l sp-card__l--2">What they ask</p>
+<p class="sp-q">{i("search")}How often should we send?</p><p class="sp-q">{i("search")}What should we post on LinkedIn?</p></div>
+</div>"""
+
+CAMP_BODY = table(["Piece", "Channel", "Goes out", ""], [
+    [f'{i("page")}The State of Email 2027', "Blog", "Jan 11", tag("Draft", "o")],
+    [f'{i("mail")}The report is here', "Email", "Jan 11", tag("Draft", "o")],
+    [f'{lg("linkedin")}3 findings that surprised us', "LinkedIn", "Jan 12", tag("Ready")],
+    [f'{XL}Where budgets are going', "X", "Jan 12", tag("Ready")],
+    [f'{IG}What top teams do', "Instagram", "Jan 13", tag("Ready")],
+]) + f'<p class="sp-acts"><span class="sp-act sp-act--on">Approve all 5</span><span class="sp-act">Open the campaign</span></p>'
+
+MAIL_BODY = f"""<div class="sp-checks">
+<p>{i("check")}Subject line<span>The State of Email is here</span></p>
+<p>{i("check")}Links work<span>6 of 6</span></p>
+<p>{i("check")}Looks right on phones<span>Gmail, Outlook, Apple Mail</span></p>
+<p>{i("check")}Spam check<span>Passed</span></p>
+<p>{i("check")}Send time<span>Tuesday 9:00 AM, each reader's time zone</span></p>
+</div>
+<div class="sp-mailcard">{lg("gmail")}<span><b>Acme</b> The State of Email is here</span><em>3,106 readers</em></div>"""
+
+SOCIAL_BODY = table(["Post", "When", "Best time"], [
+    [f'{lg("linkedin")}3 findings that surprised us', "Tue 9:00", tag("Yes")],
+    [f'{IG}What top teams do (carousel)', "Wed 12:30", tag("Yes")],
+    [f'{XL}Where budgets are going', "Thu 8:15", tag("Yes")],
+    [f'{lg("meta")}The report, in 60 seconds', "Fri 11:00", tag("Close", "o")],
+]) + '<p class="sp-acts"><span class="sp-act sp-act--on">Schedule all 4</span><span class="sp-act">Move Friday to 9:00</span></p>'
+
+FORM_BODY = table(["Lead", "From", "Sent to"], [
+    ["Jamie Lee, Northwind", "LinkedIn post", f'{lg("hubspot")}{lg("slack")}'],
+    ["Sam Ortiz, Brightline", "Newsletter", f'{lg("hubspot")}{lg("slack")}'],
+    ["Ava Chen, Fieldnote", "Google search", f'{lg("hubspot")}{lg("slack")}'],
+    ["Noah Park, Tidewell", "X post", f'{lg("hubspot")}{lg("slack")}'],
+]) + '<p class="sp-acts"><span class="sp-act sp-act--on">Send the report to all 4</span></p>'
+
+RESULT_BODY = table(["Piece", "Clicks", "Leads", ""], [
+    [f'{lg("linkedin")}LinkedIn post', "1,420", "71", bar(92)],
+    [f'{i("mail")}Newsletter', "1,180", "58", bar(76)],
+    [f'{i("search")}Blog post', "890", "35", bar(48)],
+    [f'{XL}X post', "410", "22", bar(28)],
+]) + '<p class="sp-acts"><span class="sp-act sp-act--on">Add 2 more LinkedIn posts</span><span class="sp-act">See every piece</span></p>'
+
+FEATS = [
+    ("Your brand", "brand", "Claritia starts", "with your brand",
+     "Add your website and Claritia reads it. It learns your voice, your colors, who reads you and what they ask, so every email and post sounds like you.",
+     [("globe", "Reads your site in minutes"), ("users", "Learns who reads you and what they ask"), ("pen", "Writes your brand voice and rules")],
+     "Start free", "brand.md", "Learn our brand from acme.com", 4, "I read 38 pages. Here is your voice, your colors and your readers.", BRAND_BODY),
+    ("Campaigns", "flag", "Plan the campaign.", "Watch Tia build it.",
+     "Tell Tia the goal. It plans the campaign, then writes the blog post, the email and the social posts, each on its own date. You approve them.",
+     [("flag", "Turns one goal into a full plan"), ("pen", "Writes every piece in your voice"), ("check", "Nothing goes out until you approve it")],
+     "See campaigns", "State of Email 2027", "Plan the launch of our State of Email report.", 6, "Here is the plan: 5 pieces over 3 days. 3 are ready, 2 need a look.", CAMP_BODY),
+    ("Email", "mail", "Write the newsletter.", "Send it Tuesday.",
+     "Tia writes the newsletter, checks every link and how it looks on phones, and sends it when each reader is most likely to open it.",
+     [("mail", "Lands in the inbox, out of spam"), ("check", "Checks links and phones before it sends"), ("cal", "Sends at each reader's best time")],
+     "See email", "Newsletter", "Write this week's newsletter from the report.", 5, "It is ready and passed every check. It goes to 3,106 readers on Tuesday.", MAIL_BODY),
+    ("Social", "social", "Post every day.", "Keep your voice.",
+     "Tia turns one idea into posts for LinkedIn, Instagram, X and Facebook, and puts each one on the calendar at the hour your followers are on.",
+     [("social", "Writes for each network"), ("cal", "Picks the best hour for each post"), ("chat", "Answers comments in one inbox")],
+     "See social", "Calendar", "Turn the report into posts for this week.", 3, "I wrote 4 posts and set them at your best hours. Friday is close, not best.", SOCIAL_BODY),
+    ("Forms", "form", "Turn visitors", "into leads.",
+     "Build a form in a minute, put it on your site and send every lead to your CRM and your team. Claritia sends the follow-up for you.",
+     [("form", "Builds the form from one sentence"), ("link", "Sends leads to HubSpot, Salesforce and Slack"), ("mail", "Sends the follow-up right away")],
+     "See forms", "Report download", "Who downloaded the report today?", 2, "4 new leads today. All 4 are in HubSpot and the team saw them in Slack.", FORM_BODY),
+    ("Results", "chart", "See what worked.", "Do more of it.",
+     "Claritia ties every click, lead and sale back to the email or post that brought it in, then tells you what to do next.",
+     [("chart", "Tracks every piece, from click to sale"), ("star", "Shows which channel wins"), ("bolt", "Turns it into next week's plan")],
+     "See results", "Results", "How did the launch do?", 5, "LinkedIn brought the most leads. I suggest 2 more posts there next week.", RESULT_BODY),
+]
+
+
+def feats() -> str:
+    total = len(FEATS)
+    cards = []
+    for n, (label, ic, h1, h2, p, pts, btn, crumb, ask, tools, say, body) in enumerate(FEATS):
+        items = "".join(f'<li>{i(a)}{t}</li>' for a, t in pts)
+        bars = "".join(f'<i{" class=is-on" if k <= n else ""}></i>' for k in range(total))
+        cards.append(f"""<article class="sp-feat" style="--n:{n}">
+<div class="sp-feat__t">
+<p class="sp-label">{label}</p>
+<h3 class="sp-h3">{h1} <span class="sp-tone">{h2}</span></h3>
+<p class="sp-lead">{p}</p>
+<ul class="sp-pts">{items}</ul>
+<p class="sp-cta sp-cta--left"><a class="btn btn--outline" href="{SIGNUP}">{btn}{i("arrow")}</a></p>
+<p class="sp-prog" aria-hidden="true"><span>{label}</span><span class="sp-prog__bars">{bars}</span></p>
+</div>
+{win(crumb, ask, tools, say, body)}
+</article>""")
+    return f"""<section class="sp-feats" aria-label="What Claritia does">
+<div class="sp-frame">{"".join(cards)}</div>
+</section>"""
+
+
+# ---------- Everything you need ----------
+def bento() -> str:
+    chans = "".join(f'<span class="sp-chan">{l}{n}{tag(t, "gr")}</span>' for l, n, t in [
+        (lg("gmail"), "Email", "Weekly"), (lg("linkedin"), "LinkedIn", "Daily"), (IG, "Instagram", "Daily"),
+        (XL, "X", "Daily"), (lg("meta"), "Facebook", "Weekly"), (i("form", "sp-lg sp-lg--i"), "Forms", "Always on")])
+    sites = "".join(f'<span class="sp-chip">{lg(f)}{n}</span>' for f, n in [("wordpress", "WordPress"), ("webflow", "Webflow"), ("framer", "Framer"), ("shopify", "Shopify")])
+    data = "".join(f'<span class="sp-chip">{lg(f)}{n}</span>' for f, n in [("hubspot", "HubSpot"), ("salesforce", "Salesforce"), ("googleanalytics", "Google Analytics"), ("slack", "Slack"), ("zapier", "Zapier")])
+    brands = "".join(f'<p class="sp-brandrow"><span class="sp-av" style="background:{c}">{n[0]}</span>{n}<em>{w}</em></p>' for n, c, w in [
+        ("Acme", "var(--green-strong)", "3 campaigns"), ("Northwind", "var(--ink)", "1 campaign"), ("Brightline", "var(--tag-purple-ink)", "2 campaigns")])
+    return f"""<section class="sp-sec" aria-labelledby="all-h">
+<div class="sp-frame">
+<div class="sp-head">
+<h2 class="sp-h2" id="all-h">Everything you need <span class="sp-tone">to grow on email and social</span></h2>
+<p class="sp-lead">Go past one-off posts. Learn your brand, plan the campaign, write it, send it and see what it brought in, in one place.</p>
+<p class="sp-cta"><a class="btn btn--outline btn--lg" href="{DEMO}">Book a demo</a><a class="btn btn--primary btn--lg" href="{SIGNUP}">Start free{i("arrow")}</a></p>
+</div>
+<div class="sp-bento">
+<div class="sp-box sp-box--wide"><h3>Every channel, <span class="sp-tone">one calendar</span></h3><p>Email, LinkedIn, Instagram, X, Facebook and your forms, side by side.</p><div class="sp-chans">{chans}</div></div>
+<div class="sp-box sp-box--try"><h3>Try a real <span class="sp-tone">Claritia workspace</span></h3><p>Click through a sample campaign, the calendar and the results. No card needed.</p><a class="btn btn--primary" href="{SIGNUP}">Start free{i("arrow")}</a></div>
+<div class="sp-box"><h3>Publish <span class="sp-tone">to your site</span></h3><p>Put forms and landing pages on the site you already have.</p><div class="sp-chips">{sites}</div></div>
+<div class="sp-box"><h3>Connect <span class="sp-tone">your data</span></h3><p>Leads and results go where your team works.</p><div class="sp-chips">{data}</div></div>
+<div class="sp-box"><h3>Run <span class="sp-tone">many brands</span></h3><p>Each brand keeps its own voice, list and calendar.</p>{brands}</div>
+</div>
+</div>
+</section>"""
+
+
+# ---------- Pricing (from /pricing) ----------
+PLANS = [
+    ("Free", "For one person who wants to try it", 0, 0, ["250 submissions/month", "100 AI credits/month", "1,000 emails/month"], False),
+    ("Starter", "For small teams", 15, 12, ["2,000 submissions/month", "500 AI credits/month", "10,000 emails/month"], False),
+    ("Pro", "For teams that share leads", 39, 31, ["5,000 submissions/month", "2,000 AI credits/month", "50,000 emails/month"], True),
+    ("Business", "For larger teams", 79, 63, ["Unlimited submissions", "5,000 AI credits/month", "200,000 emails/month"], False),
+]
+
+
+def pricing() -> str:
+    cards = "".join(f"""<div class="sp-plan{" sp-plan--top" if top else ""}">
+{'<span class="sp-plan__top">Most picked</span>' if top else ""}<h3>{name}</h3><p class="sp-plan__for">{who}</p>
+<p class="sp-plan__price"><b data-m="${m}" data-y="${y}">${m}</b><span>/seat/month</span></p>
+<a class="btn {"btn--primary" if top else "btn--outline"} sp-plan__go" href="{SIGNUP}">Start free</a>
+<ul>{"".join(f"<li>{i('check')}{x}</li>" for x in lines)}</ul>
+</div>""" for name, who, m, y, lines, top in PLANS)
+    return f"""<section class="sp-sec sp-sec--bg" id="pricing" aria-labelledby="price-h">
+<div class="sp-frame">
+<div class="sp-head sp-head--c">
+<h2 class="sp-h2" id="price-h">Plans that grow with you</h2>
+<p class="sp-lead">Start free, no card needed. Pay per seat as your team grows.</p>
+<div class="sp-switch" role="group" aria-label="Billing"><button type="button" class="is-on" data-bill="m" aria-pressed="true">Monthly</button><button type="button" data-bill="y" aria-pressed="false">Yearly <em>Save 20%</em></button></div>
+</div>
+<div class="sp-plans">{cards}</div>
+<p class="sp-more"><a href="/pricing/">Compare every feature, plan by plan{i("arrow")}</a></p>
+</div>
+</section>"""
+
+
+# ---------- Blog ----------
+POSTS = [
+    ("sales-follow-up-email", "9 Sales Follow-Up Email Templates for Inbound Leads", "Copy 9 follow-up emails for inbound leads, from a demo request with no booking to the email after a sales call, with timing for each."),
+    ("lead-capture-form-examples", "10 Lead Capture Form Examples, With the Fields Each One Needs", "See 10 lead capture forms, from demo requests to quotes and webinars, with the fields each form should ask and the best next step."),
+    ("what-is-lead-scoring", "What Is Lead Scoring? Models, Examples and How It Works", "Learn how fit and interest scores work, copy a simple point model, and see how each score decides routing and follow-up."),
+    ("multi-step-form", "What Is a Multi-Step Form? When to Use One, With 6 Examples", "Learn when a multi-step form beats a single page, how to split questions into steps, and how to use progress bars and skips."),
+]
+
+
+def blog() -> str:
+    cards = "".join(f'<a class="sp-post" href="/blog/{s}/"><h3>{t}</h3><p>{d}</p><p class="sp-post__by"><span class="sp-av">C</span>Claritia team<span>November 19, 2026</span></p></a>' for s, t, d in POSTS)
+    return f"""<section class="sp-sec" aria-labelledby="blog-h">
+<div class="sp-frame">
+<div class="sp-head sp-head--row"><h2 class="sp-h2" id="blog-h">From the blog</h2><a class="btn btn--outline" href="/blog/">All articles{i("arrow")}</a></div>
+<div class="sp-posts">{cards}</div>
+</div>
+</section>"""
+
+
+# ---------- Questions ----------
+FAQ = [
+    ("How is Claritia priced?", "Per seat, each month. The Free plan costs nothing and needs no card. Paid plans start at $15 per seat, or $12 when you pay yearly."),
+    ("Which channels can it post to?", "Email, LinkedIn, Instagram, X and Facebook. Forms and landing pages go on your own site."),
+    ("How does Claritia learn my brand?", "Add your website. Claritia reads it and writes down your voice, your colors and who reads you. You can change any of it."),
+    ("Does anything go out without me?", "No. Tia drafts and schedules, and nothing is sent or posted until you approve it."),
+    ("Can I use it from Claude or ChatGPT?", "Yes. Add Claritia as a connector in Claude, ChatGPT or Cursor and use it from the chat you already have open."),
+    ("Is there a free plan?", "Yes. Start free and upgrade when your team needs more."),
+]
+
+
+def faq() -> str:
+    items = "".join(f"""<div class="sp-faq__i"><h3><button type="button" class="sp-faq__q" aria-expanded="false">{q}{i("down")}</button></h3><p class="sp-faq__a">{a}</p></div>""" for q, a in FAQ)
+    return f"""<section class="sp-sec sp-sec--bg" aria-labelledby="faq-h">
+<div class="sp-frame sp-faq">
+<div><h2 class="sp-h2" id="faq-h">Still have questions?</h2><p class="sp-lead">We are happy to walk you through it. Book a call and we will show you Claritia on your own brand.</p><p class="sp-cta sp-cta--left"><a class="btn btn--outline" href="{DEMO}">Book a call</a></p></div>
+<div class="sp-faq__list">{items}</div>
+</div>
+</section>"""
+
+
+# ---------- The end ----------
+def end() -> str:
+    return f"""<section class="sp-sec sp-endsec" aria-labelledby="end-h">
+<div class="sp-frame"><div class="sp-end">
+<div class="sp-end__t">
+<p class="sp-end__l">Claritia / agentic marketing</p>
+<h2 class="sp-h2" id="end-h">Run your marketing <span class="sp-tone">from one chat.</span></h2>
+<p class="sp-lead">Start free. No card needed.</p>
+<p class="sp-cta sp-cta--left"><a class="btn btn--green btn--lg" href="{SIGNUP}">Start free{i("arrow")}</a><a class="btn sp-btn-dark btn--lg" href="{DEMO}">Book a demo</a></p>
+<div class="sp-endstats"><p><span>Form templates</span><b>840</b></p><p><span>Integrations</span><b>73</b></p><p><span>Channels</span><b>5</b></p></div>
+</div>
+<div class="sp-term" aria-label="Connecting Claritia to Claude">
+<p class="sp-term__top">~/acme — claude</p>
+<pre><span class="sp-term__d">$</span> claude mcp add --transport http claritia https://app.tryclaritia.com/api/mcp
+<span class="sp-term__g">✓ Connected to Claritia · workspace Acme</span>
+<span class="sp-term__d">$</span> /results-review last week
+<span class="sp-term__m">reading 12 pieces across 5 channels…</span>
+  LinkedIn     71 leads   <span class="sp-term__g">▲ 18</span>
+  Newsletter   58 leads   <span class="sp-term__g">▲ 9</span>
+  Blog         35 leads   <span class="sp-term__g">▲ 4</span>
+<span class="sp-term__g">✓ 2 posts drafted · approve to schedule</span>
+<span class="sp-term__d">$</span> <span class="sp-caret" aria-hidden="true"></span></pre>
+</div>
+</div>
+<p class="sp-note">Sample company. Names and numbers here are samples.</p>
+</div>
+</section>"""
 
 
 MAIN = f"""{ICONS}
 <div class="sp">
-<section class="sp-hero" aria-labelledby="hero-h">
-<div class="sp-frame">
-<h1 class="sp-h1" id="hero-h">The best marketing teams &amp; AI agents run on Claritia</h1>
-<p class="sp-lead">Automatically plan, write and send every email and social post. Give your team and Tia the context to do their best work.</p>
-<p class="sp-ask">How will your team use Claritia?</p>
-<div class="sp-uses">
-<button type="button" class="sp-use" data-use="newsletters" aria-pressed="false">{i("mail")}Send newsletters</button>
-<button type="button" class="sp-use" data-use="social" aria-pressed="false">{i("social")}Post to social</button>
-<button type="button" class="sp-use" data-use="campaigns" aria-pressed="false">{i("flag")}Run campaigns</button>
-<button type="button" class="sp-use" data-use="leads" aria-pressed="false">{i("form")}Capture leads</button>
-<button type="button" class="sp-use" data-use="pages" aria-pressed="false">{i("page")}Build landing pages</button>
-<button type="button" class="sp-use" data-use="reports" aria-pressed="false">{i("chart")}Report on results</button>
-</div>
-<p class="sp-hero__go"><a class="sp-btn" href="{SIGNUP}" data-uses-go data-base="{SIGNUP}">Get started</a></p>
-</div>
-</section>
-
-<div class="sp-band"><div class="sp-frame sp-band__in">
-<p class="sp-band__t"><span>Works with the tools</span>your team already uses</p>
-<div class="sp-logos">{"".join(f'<span class="sp-logo"><img src="/assets/logos/{f}.svg" alt="" width="26" height="26">{n}</span>' for f, n in TOOLS)}</div>
-</div></div>
-
-<section class="sp-sec--dark sp-say-sec"><div class="sp-frame">
-<p class="sp-say">Your team’s most valuable asset is how your brand actually sounds. <span class="sp-tone">Claritia learns that voice so every time you send an email or a post, every campaign and every channel gets better.</span></p>
-</div></section>
-
-{sample_scenes.section()}
-
-<section class="sp-sec sp-sec--bg" aria-labelledby="voice-h"><div class="sp-frame">
-<div class="sp-split">
-<div>
-<h2 class="sp-h2" id="voice-h">Your marketing runs on your brand voice. <span class="sp-tone">Capture it.</span></h2>
-{acc([
-    ("Capture your voice as your team works", "Turn past emails, posts and notes into context Tia can read, without anyone lifting a finger."),
-    ("Scale the campaigns that work", "Give your team and Tia a plan to follow for every launch, newsletter and post. Keep every channel on brand."),
-    ("Give your AI tools the context they’ve been missing", "Connect Claritia to Claude, ChatGPT and your other AI tools, so they know your audience, your voice and your results."),
-])}
-<p class="sp-split__go"><a class="sp-btn" href="{SIGNUP}">Get started</a></p>
-</div>
-<div class="sp-split__pic"><div class="sp-frameart"><div class="sp-card">
-<p class="sp-t">Brand voice</p><p class="sp-mu">Learned from 48 emails, 120 posts and your website</p>
-<div class="sp-voice"><span class="sp-chip">Plain</span><span class="sp-chip">Warm</span><span class="sp-chip">Short sentences</span><span class="sp-chip">No hype</span><span class="sp-chip">First names</span></div>
-<p class="sp-quoteline">“We write the way we talk to customers on a call: short, kind and to the point.”</p>
-<div class="sp-list">{li("mail", "Newsletter", "Every Tuesday", "Learned", " sp-tag--g")}{li("in", "LinkedIn", "Founder voice", "Learned", " sp-tag--g")}{li("ig", "Instagram", "Captions", "Learned", " sp-tag--g")}{li("page", "Website", "acme.com", "Learned", " sp-tag--g")}{li("form", "Sales notes", "12 files", "Reading", " sp-tag--o")}</div>
-</div></div></div>
-</div>
-{stats([("12x", "faster from idea to sent campaign"), ("98%", "of drafts approved with small edits"), ("35 hours", "saved per marketer per month")], "Source: sample numbers for this draft")}
-</div></section>
-
-<section class="sp-sec sp-sec--dark" aria-labelledby="see-h"><div class="sp-frame">
-<div class="sp-split sp-split--flip">
-<div>
-<h2 class="sp-h2" id="see-h">Now you can see what your marketing does. <span class="sp-tone">Improve it.</span></h2>
-{acc([
-    ("See every campaign in one place", "Tia reads your opens, clicks, replies and sign-ups, and shows you what works and what doesn’t."),
-    ("Know exactly what to send next", "Get a plan for next week, built from what your audience actually read and clicked."),
-    ("Build your content plan in days", "Turn your goals into a month of emails and posts. Prove what each one brought in."),
-])}
-<p class="sp-split__go"><a class="sp-btn sp-btn--line" href="{SIGNUP}">Get started</a></p>
-</div>
-<div class="sp-split__pic"><div class="sp-frameart"><div class="sp-card">
-<p class="sp-t">This month</p><p class="sp-mu">All campaigns</p>
-<div class="sp-nums"><div class="sp-num"><span class="sp-mu">Sign-ups</span><b>1,284</b></div><div class="sp-num"><span class="sp-mu">Opens</span><b>46%</b></div><div class="sp-num"><span class="sp-mu">Replies</span><b>312</b></div></div>
-<div class="sp-list">{li("in", "LinkedIn posts", "brought 38% of sign-ups", "Do more", " sp-tag--g")}{li("mail", "Tuesday newsletter", "best open rate", "Keep", " sp-tag--b")}{li("ig", "Instagram reels", "few clicks", "Try less", " sp-tag--o")}{li("page", "Pricing page popup", "41% of trial starts", "Keep", " sp-tag--b")}</div>
-</div></div></div>
-</div>
-</div>
-<div class="sp-frame sp-line" style="margin-top:132px">
-{stats([("95%", "of teams say they do more with the same people"), ("5 days", "to build your content plan"), ("2x", "more posts every week")], "Source: sample numbers for this draft")}
-</div>
-</section>
-
-<section class="sp-sec sp-sec--bg" aria-labelledby="any-h"><div class="sp-frame sp-teams">
-<h2 class="sp-h2 sp-h2--xl" id="any-h"><span class="sp-ln">Any team.</span> <span class="sp-ln">Every channel.</span></h2>
-<div class="sp-rows">
-<a class="sp-row" href="{SIGNUP}"><span class="sp-ico">{i("mail")}</span>Send newsletters{i("arrow")}</a>
-<a class="sp-row" href="{SIGNUP}"><span class="sp-ico">{i("social")}</span>Post to social{i("arrow")}</a>
-<a class="sp-row" href="{SIGNUP}"><span class="sp-ico">{i("flag")}</span>Launch a product{i("arrow")}</a>
-<a class="sp-row" href="/products/forms"><span class="sp-ico">{i("form")}</span>Grow your list{i("arrow")}</a>
-<a class="sp-row" href="{SIGNUP}"><span class="sp-ico">{i("cal")}</span>Fill your webinars{i("arrow")}</a>
-</div>
-</div></section>
-
-{people()}
-
-{big()}
-
-<section class="sp-sec sp-sec--dark sp-line" aria-labelledby="safe-h"><div class="sp-frame">
-<h2 class="sp-h2 sp-h2--xl" id="safe-h">Safe sending, <span class="sp-tone">built in</span></h2>
-<div class="sp-safe">
-<div class="sp-safe__c"><div class="sp-safe__art"><div class="sp-gate">
-<div class="sp-gate__r">Ask before sending email<span class="sp-sw is-on"></span></div>
-<div class="sp-gate__r">Ask before posting<span class="sp-sw is-on"></span></div>
-<div class="sp-gate__r">Ask before changing a page<span class="sp-sw is-on"></span></div>
-<div class="sp-gate__r">Send without asking<span class="sp-sw"></span></div>
-</div></div>
-<h3>Approve everything first</h3><p>Nothing goes live until you approve it. Choose what Tia can do on its own.</p></div>
-<div class="sp-safe__c"><div class="sp-safe__art"><svg class="sp-shield" viewBox="0 0 150 176" aria-hidden="true"><path d="M75 4l67 24v52c0 46-30 78-67 92C38 158 8 126 8 80V28z" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M75 4v168" stroke="currentColor" stroke-width="1" opacity=".35"/><rect x="58" y="84" width="34" height="28" rx="5" fill="#fff"/><path d="M64 84v-8a11 11 0 0 1 22 0v8" fill="none" stroke="#fff" stroke-width="5"/></svg></div>
-<h3>Protect your audience</h3><p>Your contacts stay yours. Unsubscribes stick, and every email has a one-click way out.</p></div>
-<div class="sp-safe__c"><div class="sp-safe__art"><div class="sp-badges"><span class="sp-badge">SPF</span><span class="sp-badge">DKIM</span><span class="sp-badge">DMARC</span><span class="sp-badge">GDPR</span><span class="sp-badge">CAN-SPAM</span></div></div>
-<h3>Land in the inbox</h3><p>Every email is signed from your own domain, so it reaches people and not their spam folder.</p></div>
-</div>
-</div></section>
-
-<div class="sp-band sp-band--light"><div class="sp-frame sp-band__in">
-<p class="sp-band__t"><span>Posts and sends</span>to every channel</p>
-<div class="sp-logos">{"".join(f'<span class="sp-logo">{i(f)}{n}</span>' for f, n in CHANNELS)}</div>
-</div></div>
-
-<section class="sp-end" aria-labelledby="end-h"><div class="sp-frame"><div class="sp-endcard">
-<div><h2 class="sp-h2" id="end-h">Ready to hand your marketing to Tia?</h2><a class="sp-btn" href="{SIGNUP}">Get started</a></div>
-{arrow()}
-</div></div></section>
+{hero()}
+{diff()}
+{mcp()}
+{strip()}
+{feats()}
+{bento()}
+{pricing()}
+{blog()}
+{faq()}
+{end()}
 </div>"""
 
 page = shell.head(
     "Claritia: the agentic marketing platform for email and social",
     "Plan, write and send every email and social post with Tia, an AI agent that knows your business.",
     "/sample",
-    '<meta name="robots" content="noindex">\n<link rel="stylesheet" href="/assets/sample.css?v=2">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=3">\n',
+    '<meta name="robots" content="noindex">\n<link rel="stylesheet" href="/assets/sample.css?v=3">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=4">\n',
     og=False,
-) + "\n" + shell.body(MAIN, '<script src="/assets/sample.js?v=2" defer></script>\n').replace('<body>', '<body class="home sp-page">', 1)
+) + "\n" + shell.body(MAIN, '<script src="/assets/sample.js?v=3" defer></script>\n').replace('<body>', '<body class="home sp-page">', 1)
 
 out = ROOT / "sample" / "index.html"
 out.parent.mkdir(exist_ok=True)
