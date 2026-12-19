@@ -811,7 +811,7 @@ def team_page(x: str):
 
 
 LOGOS = [("hubspot.svg", "HubSpot"), ("salesforce.svg", "Salesforce"), ("omniscient.svg", "Omniscient"), ("pipedrive.png", "Pipedrive"), ("attio.png", "Attio"),
-         ("slack.svg", "Slack"), ("gmail.svg", "Gmail"), ("outlook.jpg", "Outlook"), ("calendly.svg", "Calendly"), ("zoom.svg", "Zoom"), ("meet.svg", "Google Meet"),
+         ("slack.svg", "Slack"), ("gmail.svg", "Gmail"), ("mailchimp.svg", "Mailchimp"), ("typeform.svg", "Typeform"), ("googlesheets.svg", "Google Sheets"), ("notion.svg", "Notion"),
          ("stripe.svg", "Stripe"), ("zapier.svg", "Zapier"), ("webflow.svg", "Webflow"), ("wordpress.svg", "WordPress"), ("framer.svg", "Framer")]
 KINDS_SHOWN = ["short_text", "long_text", "email", "phone", "url", "number", "money", "single", "multi", "dropdown", "yes_no", "agree", "rating", "nps",
                "scale", "ranking", "matrix", "date", "time", "date_range", "name", "address", "file", "signature", "statement", "hidden"]

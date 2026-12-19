@@ -240,7 +240,7 @@ def footer() -> str:
         <p>Email, social, forms and campaigns, planned by Tia</p>
       </div>
 {col("Platform", plat)}
-{col("Integrations", ix, ("See all 73", "/integrations"))}
+{col("Integrations", ix, ("See all 65", "/integrations"))}
 {col("Resources", res)}
 {col("Company", company)}
     </div>

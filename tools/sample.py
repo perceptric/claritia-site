@@ -398,7 +398,7 @@ def end() -> str:
 <h2 class="sp-h2" id="end-h">Try Claritia <span class="sp-tone">for free</span></h2>
 <p class="sp-lead">Create an account, add your website and ask Tia for your first campaign. No card needed.</p>
 <p class="sp-cta sp-cta--left"><a class="btn btn--green btn--lg" href="{SIGNUP}">Start free{i("arrow")}</a><a class="btn sp-btn-dark btn--lg" href="{DEMO}">Book a demo</a></p>
-<div class="sp-endstats"><p><span>Form templates</span><b>840</b></p><p><span>Integrations</span><b>73</b></p><p><span>Channels</span><b>5</b></p></div>
+<div class="sp-endstats"><p><span>Form templates</span><b>840</b></p><p><span>Integrations</span><b>65</b></p><p><span>Channels</span><b>5</b></p></div>
 </div>
 <div class="sp-term" aria-label="Connecting Claritia to Claude">
 <p class="sp-term__top">claude in ~/acme</p>
