@@ -259,14 +259,19 @@ def replace(s: str, start: str, end: str, new: str) -> str:
     return s[:a] + new + s[b:]
 
 
-index = ROOT / "index.html"
-s = index.read_text()
-old_header = s[s.index('<header class="site-header">'):s.index("</header>") + len("</header>")]
-s = replace(s, '<header class="site-header">', "</header>", header(old_header))
-s = replace(s, '<div class="sheet">', "</div>\n</div>\n", sheet())
-s = replace(s, '<footer class="site-footer">', "</footer>", footer())
-# The menu icons join the site sprite once.
-s = re.sub(r'<symbol id="n-[a-z]+".*?</symbol>', "", s)
-s = s.replace('<symbol id="mark"', SPRITE_ADD + '<symbol id="mark"', 1)
-index.write_text(s)
-print("wrote header, phone menu and footer into index.html")
+def main() -> None:
+    index = ROOT / "index.html"
+    s = index.read_text()
+    old_header = s[s.index('<header class="site-header">'):s.index("</header>") + len("</header>")]
+    s = replace(s, '<header class="site-header">', "</header>", header(old_header))
+    s = replace(s, '<div class="sheet">', "</div>\n</div>\n", sheet())
+    s = replace(s, '<footer class="site-footer">', "</footer>", footer())
+    # The menu icons join the site sprite once.
+    s = re.sub(r'<symbol id="n-[a-z]+".*?</symbol>', "", s)
+    s = s.replace('<symbol id="mark"', SPRITE_ADD + '<symbol id="mark"', 1)
+    index.write_text(s)
+    print("wrote header, phone menu and footer into index.html")
+
+
+if __name__ == "__main__":
+    main()

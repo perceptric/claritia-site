@@ -6,13 +6,14 @@ import html
 import json
 import re
 
+import nav
 import sample
 import shell
 
 ROOT = shell.ROOT
 DATA = json.loads((ROOT / "tools" / "pages.json").read_text())
 CSS = ('<link rel="stylesheet" href="/assets/sample.css?v=5">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=5">\n'
-       '<link rel="stylesheet" href="/assets/pages.css?v=1">\n')
+       '<link rel="stylesheet" href="/assets/pages.css?v=2">\n')
 JS = '<script src="/assets/sample.js?v=5" defer></script>\n'
 i, lg, tag = sample.i, sample.lg, sample.tag
 esc = lambda s: html.escape(s, quote=True)
@@ -84,13 +85,19 @@ def works(p: dict) -> str:
 </section>"""
 
 
-def more(p: dict, group: dict) -> str:
-    links = "".join(f'<a class="pg-more" href="/platform/{q["slug"]}">{i(q["icon"])}<span><b>{esc(q["name"])}</b>{esc(q["short"])}</span></a>'
-                    for q in group["pages"] if q["slug"] != p["slug"])
-    return f"""<section class="sp-sec sp-sec--bg" aria-labelledby="more-h">
+# An icon for each industry, from the page sprite.
+IND_ICON = {"saas": "grid", "ecommerce": "heart", "agency": "users", "consulting": "chat", "healthcare": "shield", "real-estate": "home",
+            "education": "pen", "legal": "lock", "fitness": "bolt", "b2b-services": "flag", "nonprofits": "like", "restaurants": "star"}
+
+
+def industries() -> str:
+    """The industries from the Solutions menu, each linked to its page, or its templates until the page exists."""
+    tiles = "".join(f'<a class="pg-ind" href="{h}">{i(IND_ICON.get(s, "star"))}{esc(n)}</a>'
+                    for n, s, t in nav.INDUSTRY if (h := nav.go(f"/solutions/{s}", nav.tmpl_fallback(t))))
+    return f"""<section class="sp-sec sp-sec--bg" aria-labelledby="ind-h">
 <div class="sp-frame">
-<div class="sp-head"><h2 class="sp-h2" id="more-h">More in <span class="sp-tone">{esc(group["name"])}</span></h2></div>
-<div class="pg-mores">{links}</div>
+<div class="sp-head"><h2 class="sp-h2" id="ind-h">Powering Marketing teams <span class="sp-tone">across all industries</span></h2></div>
+<div class="pg-inds">{tiles}</div>
 </div>
 </section>"""
 
@@ -120,7 +127,7 @@ def page(p: dict, group: dict) -> str:
 {hero(p, group["name"])}
 {blocks(p)}
 {works(p)}
-{more(p, group)}
+{industries()}
 {faq(p)}
 {sample.end()}
 </div>"""
