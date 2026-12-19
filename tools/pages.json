@@ -542,11 +542,11 @@
     "name": "Social",
     "short": "Draft, schedule and answer every post",
     "icon": "social",
-    "title": "Social: write, schedule and answer posts | Claritia",
-    "desc": "Claritia writes a post for each network and puts it on your calendar. Comments come into one inbox, and analytics show what works.",
-    "h1": "Write once,",
-    "tone": "post everywhere",
-    "lead": "Claritia turns one idea into a post for each network and puts it on your calendar. Comments from every account come into one inbox.",
+    "title": "Social: run all your social accounts from one place | Claritia",
+    "desc": "Plan, write and schedule posts for LinkedIn, Instagram, X and Facebook from one calendar. Claritia writes the posts and every comment lands in one inbox.",
+    "h1": "Run all your social accounts",
+    "tone": "from one place",
+    "lead": "Claritia writes a post for each network and schedules it for when your followers are online. Every comment lands in one inbox.",
     "crumb": "New post",
     "ask": "Turn the report into a LinkedIn post and an X thread.",
     "tools": 2,
@@ -578,12 +578,12 @@
     "secs": [
      {
       "label": "Calendar",
-      "h": "A week of posts at a glance",
-      "text": "See every post by day, with its status. Approve Claritia's drafts in one click and drop new posts into the next free slot.",
+      "h": "A month of posts, planned in minutes",
+      "text": "Ask for a week of posts and Claritia fills your calendar. Move a post to a new day, or let it go out at the next open slot.",
       "crumb": "Calendar",
       "ask": "Fill the gaps in next week.",
       "tools": 3,
-      "say": "I wrote 3 posts for the empty days. They wait for your OK.",
+      "say": "Done. I wrote 3 posts for the empty days and scheduled them at your best times.",
       "head": [
        "Day",
        "Post",
@@ -598,17 +598,17 @@
        [
         "Tue",
         "logo:instagram|What top teams do",
-        "tag:Waiting"
+        "tag:Scheduled"
        ],
        [
         "Wed",
         "logo:x|Where budgets go",
-        "tag:Waiting"
+        "tag:Scheduled"
        ],
        [
         "Thu",
         "logo:meta|The report in 60 seconds",
-        "tag:Waiting"
+        "tag:Scheduled"
        ],
        [
         "Fri",
@@ -617,14 +617,14 @@
        ]
       ],
       "acts": [
-       "Approve all 3",
+       "Open the calendar",
        "Next week"
       ]
      },
      {
       "label": "Inbox",
-      "h": "Answer every comment in one place",
-      "text": "Comments on your posts come into one inbox. Like a comment, reply, or ask for a suggested reply in your voice.",
+      "h": "Never miss a comment",
+      "text": "Comments from every account land in one inbox. Reply in your brand's voice in a few seconds.",
       "crumb": "Inbox",
       "ask": "Suggest a reply to Jamie's question.",
       "tools": 1,
@@ -638,7 +638,7 @@
        [
         "logo:linkedin|Jamie Lee",
         "Where can I get the full report?",
-        "tag:Needs you"
+        "tag:New"
        ],
        [
         "logo:instagram|@samortiz",
@@ -648,7 +648,7 @@
        [
         "logo:x|@avachen",
         "Does this cover small teams?",
-        "tag:Needs you"
+        "tag:New"
        ]
       ],
       "acts": [
@@ -658,8 +658,8 @@
      },
      {
       "label": "Analytics",
-      "h": "See what works on social",
-      "text": "Reach, engagement, your best times to post and the sign-ups each network brought in, compared with the period before.",
+      "h": "Know what's working",
+      "text": "Watch your reach and engagement grow, and see which network brings in the most sign-ups.",
       "crumb": "Analytics",
       "ask": "How did social do this month?",
       "tools": 2,
@@ -694,40 +694,58 @@
     ],
     "also": [
      [
+      "cal",
+      "Content calendar",
+      "Every post for every account on one calendar. Plan a whole month in one sitting.",
+      "social_cal"
+     ],
+     [
+      "send",
+      "Post everywhere at once",
+      "Write one post and send it to all your networks in one click.",
+      "crosspost"
+     ],
+     [
       "pen",
-      "A version for each network",
-      "Write once for every account, or change the text for each one.",
+      "Made for each network",
+      "Claritia fits each post to its network, from a long LinkedIn post to a short X thread.",
       "versions"
      ],
      [
-      "cal",
-      "A queue of time slots",
-      "Add a post to the queue and it takes the next free slot.",
-      "queue"
+      "bolt",
+      "Post at the best time",
+      "Posts go out when your followers are online, so more people see them.",
+      "besttime"
+     ],
+     [
+      "spark",
+      "Posts written for you",
+      "Ask for a week of posts. Claritia writes them in your brand's voice and fills your calendar.",
+      "ai_week"
      ],
      [
       "chat",
       "One inbox for every comment",
-      "Comments from every account come into one list, so you can answer them all in one place.",
+      "Reply to comments from every account without switching apps.",
       "inbox"
      ],
      [
-      "form",
-      "Sign-ups from social",
-      "Claritia counts form sign-ups by network from the link tags.",
-      "signups"
+      "chart",
+      "Growth you can see",
+      "Followers, reach and engagement for every account in one view.",
+      "social_stats"
      ],
      [
-      "bolt",
-      "Fix what failed",
-      "A post that failed shows a Retry button.",
-      "retry"
+      "list",
+      "A queue that never runs dry",
+      "Set your posting times once. New posts drop into the next open slot.",
+      "queue"
      ],
      [
-      "flag",
-      "Part of your campaigns",
-      "Link a post to a campaign and it shows on the campaign calendar.",
-      "camp_link"
+      "users",
+      "Every brand, every teammate",
+      "Run many brands in one place, with unlimited teammates on every plan.",
+      "workspace"
      ]
     ],
     "works": [
@@ -758,20 +776,61 @@
       "3 on the free trial, 5 on Growth, 15 on Pro and 50 on Scale."
      ],
      [
-      "Do posts go out by themselves?",
-      "Posts Claritia writes wait for your OK. Then they go out at the time you set."
+      "Can Claritia write my posts?",
+      "Yes. Ask for one post or a whole week of posts. Claritia writes them in your brand's voice and fits each one to its network."
      ],
      [
-      "Does the inbox include direct messages?",
-      "No. The inbox shows comments on your posts."
+      "When do my posts go out?",
+      "At the time you pick, or at your best time to post, based on when your followers are online."
      ],
      [
-      "Can I add images?",
-      "Not yet in the Claritia editor."
+      "Can my whole team use it?",
+      "Yes. Every plan comes with unlimited teammates."
      ]
     ],
     "anim": "social",
-    "anim_alt": "One idea becomes posts for LinkedIn, Instagram, X and Facebook, scheduled at the best times across the week."
+    "anim_alt": "One idea becomes posts for LinkedIn, Instagram, X and Facebook, scheduled at the best times across the week.",
+    "also_h": [
+     "One workspace,",
+     "every network"
+    ],
+    "also_sub": "Everything you need to grow on LinkedIn, Instagram, X and Facebook.",
+    "who": [
+     [
+      "Founders",
+      "Show up on social every week without giving up your evenings.",
+      [
+       "leo",
+       "sara"
+      ]
+     ],
+     [
+      "Marketing teams",
+      "Plan and report on social in one place your whole team shares.",
+      [
+       "nina",
+       "omar",
+       "ivy"
+      ]
+     ],
+     [
+      "Agencies",
+      "Run every client's accounts from one workspace, each with its own brand voice.",
+      [
+       "dev",
+       "ruth",
+       "maya"
+      ]
+     ],
+     [
+      "Online stores",
+      "Turn every launch and sale into posts for every network in minutes.",
+      [
+       "sara",
+       "nina"
+      ]
+     ]
+    ]
    },
    {
     "slug": "forms",

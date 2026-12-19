@@ -227,6 +227,57 @@ def inbox() -> str:
 <p class="ua-reply">{av("leo")}<span>Yes, it ships Monday too.<i class="ua-caret"></i></span><span class="ua-btn ua-btn--sm">{i("send")}</span></p></div>""")
 
 
+def social_cal() -> str:
+    days = [("Mon", "7", [("linkedin", "Spring blend is back", "9:00", "leo")]),
+            ("Tue", "8", [("instagram", "The pour, up close", "12:30", "sara"), ("x", "Three days to go", "4:00", "dev")]),
+            ("Wed", "9", [("facebook", "Meet the roaster", "11:00", "nina")]),
+            ("Thu", "10", [("linkedin", "Why we roast to order", "9:00", "leo"), ("instagram", "Launch day", "12:00", "sara")]),
+            ("Fri", "11", [("x", "Thank you, 300 of you", "10:00", "dev")])]
+    def chip(k, t, tm, who):
+        return f'<span class="ua-ev ua-ev--{k}">{lg(k)}<span><b>{t}</b><small>{tm}</small></span>{av(who, "ua-av--xs")}</span>'
+    cols = "".join(f'<div class="ua-day{" is-today" if d == "Tue" else ""}"><p><small>{d}</small><b>{n}</b></p>{"".join(chip(*c) for c in evs)}</div>' for d, n, evs in days)
+    return frame(f"""<div class="ua-c ua-cal"><p class="ua-bar"><b>March 7 to 11</b><span class="ua-seg"><span>Month</span><span class="is-on">Week</span></span>{avs("leo", "sara", "dev")}</p>
+<div class="ua-week">{cols}</div></div>""")
+
+
+def crosspost() -> str:
+    nets = "".join(f'<span class="ua-net2 is-on">{lg(k)}<b>{n}</b><i class="ua-sw2"></i></span>' for k, n in [("linkedin", "LinkedIn"), ("instagram", "Instagram"), ("x", "X"), ("facebook", "Facebook")])
+    return frame(f"""<div class="ua-c ua-pad"><p class="ua-post__who">{av("sara")}<span><b>One post</b><small>Northwind Coffee</small></span></p>
+<p class="ua-post__t">Spring blend is back. Roasted the week you order it.</p>
+<div class="ua-nets2">{nets}</div>
+<p class="ua-tpl__f"><small>4 networks · Tue 9:00 AM</small><span class="ua-btn">Schedule all 4</span></p></div>""")
+
+
+def besttime() -> str:
+    heat = [[1, 2, 4, 2, 1], [2, 4, 3, 2, 1], [1, 3, 2, 4, 2], [2, 4, 3, 2, 1], [1, 2, 2, 3, 1]]
+    rows = "".join(f'<div class="ua-hm__r"><small>{d}</small>' + "".join(f'<i class="ua-h{v}">{lg("linkedin") if (r, c) in ((1, 1), (3, 1)) else ""}</i>' for c, v in enumerate(heat[r])) + "</div>"
+                   for r, d in enumerate(["Mon", "Tue", "Wed", "Thu", "Fri"]))
+    return frame(f"""<div class="ua-c ua-pad"><p class="ua-bar ua-bar--flat"><b>When your followers are online</b></p>
+<div class="ua-hm"><div class="ua-hm__r ua-hm__h"><small></small><small>8 AM</small><small>9 AM</small><small>12 PM</small><small>3 PM</small><small>6 PM</small></div>{rows}</div></div>
+<span class="ua-float ua-float--br">{i("spark")}Posts go out at the best hour</span>""")
+
+
+def social_stats() -> str:
+    kpis = "".join(f'<p class="ua-kpi"><small>{a}</small><b>{b}</b><em>{i("up")}{c}</em></p>' for a, b, c in [("Followers", "+312", "14%"), ("Reach", "24.8k", "22%"), ("Engagement", "4.6%", "0.8")])
+    line = '<svg class="ua-line2" viewBox="0 0 300 70" preserveAspectRatio="none"><path class="a" d="M0 60 L30 56 L60 52 L90 44 L120 47 L150 36 L180 30 L210 33 L240 20 L270 16 L300 8 L300 70 L0 70Z"/><path d="M0 60 L30 56 L60 52 L90 44 L120 47 L150 36 L180 30 L210 33 L240 20 L270 16 L300 8"/></svg>'
+    return frame(f"""<div class="ua-c ua-pad"><p class="ua-bar ua-bar--flat">{av("leo")}<b>@northwind</b><span class="ua-nets3">{lg("linkedin")}{lg("instagram")}{lg("x")}{lg("facebook")}</span></p>
+<div class="ua-kpis ua-kpis--row">{kpis}</div>{line}</div>""")
+
+
+def ai_week() -> str:
+    posts = "".join(f'<p class="ua-prow">{lg(k)}<b>{t}</b><small>{d}</small></p>' for k, t, d in [("linkedin", "Why we roast to order", "Mon 9:00"), ("instagram", "The pour, up close", "Tue 12:30"), ("x", "Three days to go", "Wed 4:00"), ("facebook", "Meet the roaster", "Thu 11:00")])
+    return frame(f"""<div class="ua-c"><p class="ua-ask">{av("maya")}<span>Plan next week's posts for the spring launch.</span></p>
+<p class="ua-said"><span class="ua-mk">{i("spark")}</span>Done. 4 posts, one for each network, at your best hours.</p>{posts}</div>""")
+
+
+def workspace() -> str:
+    brands = [("Northwind Coffee", "#3a2216", "NW", ("leo", "sara", "dev"), "12 posts this week"),
+              ("Brightline Studio", "#1d5fb8", "BS", ("nina", "omar"), "8 posts this week"),
+              ("Fieldnote", "#0a7a52", "FN", ("ivy", "ruth", "maya"), "5 posts this week")]
+    rows = "".join(f'<p class="ua-ws{" is-on" if n == 0 else ""}"><span class="ua-wsl" style="background:{c}">{ab}</span><span><b>{name}</b><small>{sub}</small></span>{avs(*who)}</p>' for n, (name, c, ab, who, sub) in enumerate(brands))
+    return frame(f"""<div class="ua-c"><p class="ua-bar"><b>Workspaces</b><small>Unlimited teammates</small></p>{rows}</div>""")
+
+
 # ---------- Forms ----------
 def siteform() -> str:
     return frame(f"""<div class="ua-c ua-site"><p class="ua-browser"><i></i><i></i><i></i><span>{i("lock")}northwindcoffee.com/tasting</span></p>
@@ -302,7 +353,7 @@ def results() -> str:
 ART = {
     "cal": cal, "team": team, "tasks": tasks, "views": views, "template": template, "comments": comments, "ga": ga, "brand": brand,
     "flow": flow, "clicks": clicks, "checks": checks, "triggers": triggers, "more": more, "mail_brand": mail_brand, "health": health,
-    "versions": versions, "queue": queue, "signups": signups, "retry": retry, "camp_link": camp_link, "inbox": inbox,
+    "versions": versions, "queue": queue, "signups": signups, "retry": retry, "camp_link": camp_link, "inbox": inbox, "social_cal": social_cal, "crosspost": crosspost, "besttime": besttime, "social_stats": social_stats, "ai_week": ai_week, "workspace": workspace,
     "siteform": siteform, "leads": leads, "logic": logic, "payments": payments, "spam": spam, "tracking": tracking, "imports": imports,
     "followup": followup, "results": results,
 }

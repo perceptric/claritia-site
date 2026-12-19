@@ -17,7 +17,7 @@ ROOT = shell.ROOT
 SECTIONS = [("platform", "pages.json", "Platform"), ("solutions", "solutions.json", "Solutions"), ("compare", "compare.json", "Compare")]
 DATA = {folder: json.loads((ROOT / "tools" / src).read_text()) for folder, src, _ in SECTIONS}
 CSS = ('<link rel="stylesheet" href="/assets/sample.css?v=5">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=5">\n'
-       '<link rel="stylesheet" href="/assets/pages.css?v=8">\n<link rel="stylesheet" href="/assets/ui-art.css?v=1">\n')
+       '<link rel="stylesheet" href="/assets/pages.css?v=8">\n<link rel="stylesheet" href="/assets/ui-art.css?v=2">\n')
 JS = '<script src="/assets/sample.js?v=5" defer></script>\n'
 i, lg, tag = sample.i, sample.lg, sample.tag
 esc = lambda s: html.escape(s, quote=True)
@@ -173,10 +173,28 @@ def also(p: dict) -> str:
         top = ui_art.ART[art]() if art else f'<span class="pg-ic">{i(ic)}</span>'
         return f'<div class="sp-box pg-box pr-also{" pr-also--art" if art else ""}">{top}<h3>{esc(h)}</h3><p>{esc(t)}</p></div>'
     cards = "".join(card(*a) for a in p["also"])
+    if p.get("also_h"):
+        also_h = f'{esc(p["also_h"][0])} <span class="sp-tone">{esc(p["also_h"][1])}</span>'
+    else:
+        also_h = f'Also in <span class="sp-tone">{esc(p["name"] if p["name"] == "Claritia AI" else p["name"].lower())}</span>'
+    sub = f'<p class="sp-lead">{esc(p["also_sub"])}</p>' if p.get("also_sub") else ""
     return f"""<section class="sp-sec sp-sec--bg" aria-labelledby="also-h">
 <div class="sp-frame">
-<div class="sp-head"><h2 class="sp-h2" id="also-h">Also in <span class="sp-tone">{esc(p["name"] if p["name"] == "Claritia AI" else p["name"].lower())}</span></h2></div>
+<div class="sp-head"><h2 class="sp-h2" id="also-h">{also_h}</h2>{sub}</div>
 <div class="pg-grid">{cards}</div>
+</div>
+</section>"""
+
+
+def who(p: dict) -> str:
+    """Who the product is for: a card per kind of customer, when the page lists them."""
+    if not p.get("who"):
+        return ""
+    cards = "".join(f'<div class="pg-who__c">{ui_art.avs(*a)}<h3>{esc(h)}</h3><p>{esc(t)}</p></div>' for h, t, a in p["who"])
+    return f"""<section class="sp-sec" aria-labelledby="who-h">
+<div class="sp-frame">
+<div class="sp-head"><h2 class="sp-h2" id="who-h">Built for <span class="sp-tone">anyone who posts</span></h2></div>
+<div class="pg-who">{cards}</div>
 </div>
 </section>"""
 
@@ -189,6 +207,7 @@ def product(p: dict, folder: str, top: str) -> str:
 {works(p)}
 {secs(p)}
 {also(p)}
+{who(p)}
 {faq(p)}
 {sample.end()}
 </div>"""

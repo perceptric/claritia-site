@@ -29,7 +29,7 @@ Flat plans by email volume, with forms, social and unlimited teammates on every 
 
 - [Campaigns](https://tryclaritia.com/platform/campaigns): Plan a launch with Claritia, see every email and post on one calendar, approve each piece and see what each campaign brought in.
 - [Email](https://tryclaritia.com/platform/email): Email workflows that follow up on their own, one-time sends with A/B tests, lists and segments, and your own sending domain.
-- [Social](https://tryclaritia.com/platform/social): Claritia writes a post for each network and puts it on your calendar. Comments come into one inbox, and analytics show what works.
+- [Social](https://tryclaritia.com/platform/social): Plan, write and schedule posts for LinkedIn, Instagram, X and Facebook from one calendar. Claritia writes the posts and every comment lands in one inbox.
 - [Forms and pages](https://tryclaritia.com/platform/forms): Build a form or a landing page from one line, put it on your site and send every lead to your CRM. 840 templates to start from.
 - [Claritia AI](https://tryclaritia.com/platform/ai): Claritia AI plans campaigns, writes emails and posts, builds forms and reads your results, in your brand.
 
