@@ -17,7 +17,7 @@ ROOT = shell.ROOT
 SECTIONS = [("platform", "pages.json", "Platform"), ("solutions", "solutions.json", "Solutions"), ("compare", "compare.json", "Compare")]
 DATA = {folder: json.loads((ROOT / "tools" / src).read_text()) for folder, src, _ in SECTIONS}
 CSS = ('<link rel="stylesheet" href="/assets/sample.css?v=5">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=5">\n'
-       '<link rel="stylesheet" href="/assets/pages.css?v=8">\n<link rel="stylesheet" href="/assets/ui-art.css?v=2">\n')
+       '<link rel="stylesheet" href="/assets/pages.css?v=8">\n<link rel="stylesheet" href="/assets/ui-art.css?v=3">\n')
 JS = '<script src="/assets/sample.js?v=5" defer></script>\n'
 i, lg, tag = sample.i, sample.lg, sample.tag
 esc = lambda s: html.escape(s, quote=True)
@@ -190,10 +190,11 @@ def who(p: dict) -> str:
     """Who the product is for: a card per kind of customer, when the page lists them."""
     if not p.get("who"):
         return ""
+    wh = p.get("who_h", ["Built for", "anyone who posts"])
     cards = "".join(f'<div class="pg-who__c">{ui_art.avs(*a)}<h3>{esc(h)}</h3><p>{esc(t)}</p></div>' for h, t, a in p["who"])
     return f"""<section class="sp-sec" aria-labelledby="who-h">
 <div class="sp-frame">
-<div class="sp-head"><h2 class="sp-h2" id="who-h">Built for <span class="sp-tone">anyone who posts</span></h2></div>
+<div class="sp-head"><h2 class="sp-h2" id="who-h">{esc(wh[0])} <span class="sp-tone">{esc(wh[1])}</span></h2></div>
 <div class="pg-who">{cards}</div>
 </div>
 </section>"""

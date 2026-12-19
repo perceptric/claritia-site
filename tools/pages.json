@@ -8,11 +8,11 @@
     "name": "Campaigns",
     "short": "Plan every launch, end to end",
     "icon": "flag",
-    "title": "Campaigns: plan, approve and measure every launch | Claritia",
-    "desc": "Plan a launch with Claritia, see every email and post on one calendar, approve each piece and see what each campaign brought in.",
-    "h1": "One place to plan",
-    "tone": "and measure every launch",
-    "lead": "Tell Claritia the goal. Claritia plans each piece on one calendar, waits for your OK, and shows what each piece brought in.",
+    "title": "Campaigns: plan, launch and measure every campaign | Claritia",
+    "desc": "Tell Claritia the goal and it plans the whole launch on one calendar, from emails to posts and forms. See what each piece brought in.",
+    "h1": "Your whole launch,",
+    "tone": "planned in minutes",
+    "lead": "Tell Claritia the goal. It plans every piece on one calendar, from emails to posts, and shows what each one brought in.",
     "crumb": "Spring launch",
     "ask": "Plan the launch of our spring report.",
     "tools": 6,
@@ -62,12 +62,12 @@
     "secs": [
      {
       "label": "Calendar",
-      "h": "Every piece on one calendar",
-      "text": "See each email and post by the day it goes out. Drag a piece to another day to move it. The email on the calendar is the email that sends.",
+      "h": "Every launch on one calendar",
+      "text": "Emails, posts and forms for the whole launch sit on one calendar. Move a piece to a new day and everything stays in sync.",
       "crumb": "Calendar",
       "ask": "What goes out next week?",
       "tools": 2,
-      "say": "Next week has 6 pieces. Tuesday is busy, so I suggest moving the X post to Thursday.",
+      "say": "Next week has 6 pieces. Tuesday was busy, so I moved the X post to Thursday.",
       "head": [
        "Day",
        "Piece",
@@ -107,59 +107,59 @@
        ]
       ],
       "acts": [
-       "Move the X post to Thursday",
-       "Open the calendar"
+       "Open the calendar",
+       "Next week"
       ]
      },
      {
-      "label": "Approvals",
-      "h": "Nothing goes out until you say yes",
-      "text": "Claritia drafts and plans. Each send, schedule or publish waits for an owner to confirm it, and each piece can have its own approver.",
-      "crumb": "Needs you",
-      "ask": "What needs me today?",
+      "label": "Team",
+      "h": "Your team and Claritia on one plan",
+      "text": "Claritia drafts the work and your team picks up the rest. Everyone sees who is on what and what ships next.",
+      "crumb": "Launch plan",
+      "ask": "What's left for the launch?",
       "tools": 2,
-      "say": "You have 3 pieces to approve and 1 task to review. One task is late.",
+      "say": "4 pieces are ready. 2 tasks are with Maya and Leo. Everything is on track for Tuesday.",
       "head": [
        "Item",
-       "Why",
+       "Owner",
        ""
       ],
       "rows": [
        [
         "icon:mail|The report is here",
-        "Approve the piece",
-        "tag:Needs you"
+        "Claritia",
+        "tag:Ready"
        ],
        [
         "logo:linkedin|3 things we learned",
-        "Approve the piece",
-        "tag:Needs you"
+        "Claritia",
+        "tag:Ready"
        ],
        [
-        "logo:x|Where budgets go",
-        "Approve the piece",
-        "tag:Needs you"
+        "icon:form|Report sign-up page",
+        "Claritia",
+        "tag:Ready"
        ],
        [
-        "icon:list|Write the FAQ",
-        "Claritia finished it, review it",
-        "tag:Waiting"
+        "icon:pen|Record the 60-second video",
+        "Maya",
+        "tag:In progress"
        ],
        [
-        "icon:list|Pick the cover photo",
-        "Due yesterday",
-        "tag:Waiting"
+        "icon:users|Invite 20 partners",
+        "Leo",
+        "tag:In progress"
        ]
       ],
       "acts": [
-       "Approve all 3",
-       "Send one back"
+       "Open the plan",
+       "Remind the team"
       ]
      },
      {
       "label": "Results",
-      "h": "See what each campaign brought in",
-      "text": "Claritia counts sign-ups by source for each campaign, down to the email or post that brought them. Your forms also send events to your own Google Analytics.",
+      "h": "See what every campaign earned",
+      "text": "See the sign-ups each campaign brought in, down to the email or post that won them. Then do more of what works.",
       "crumb": "Results",
       "ask": "How did the spring launch do?",
       "tools": 4,
@@ -199,40 +199,58 @@
     ],
     "also": [
      [
+      "flag",
+      "One idea, every channel",
+      "One campaign sends the emails, posts and forms together.",
+      "camp_link"
+     ],
+     [
       "pen",
       "Your brand, learned from your site",
       "Claritia reads your website and saves your tone, colors and fonts. Every piece is written from it.",
       "brand"
      ],
      [
-      "users",
-      "Tasks for the whole team",
-      "Give a task to a teammate and see who is on what. Work done outside Claritia goes on the same list.",
-      "tasks"
+      "chart",
+      "Know what brought in sales",
+      "See which email or post brought in each sign-up and sale.",
+      "results"
      ],
      [
-      "grid",
-      "See it your way",
-      "Look at campaigns as a table, a board, a timeline or a calendar.",
-      "views"
+      "users",
+      "Tasks for the whole team",
+      "Give a task to a teammate and see who is on what.",
+      "tasks"
      ],
      [
       "layers",
       "Reuse what worked",
-      "Save a campaign as a template and start the next one from it.",
+      "Save a winning campaign as a template and start the next one from it.",
       "template"
      ],
      [
+      "grid",
+      "See it your way",
+      "Look at your campaigns as a table, a board, a timeline or a calendar.",
+      "views"
+     ],
+     [
       "chat",
-      "Comments and mentions",
-      "Talk about a piece where it lives. Mentions and late work raise an alert.",
+      "Work together in one place",
+      "Talk about a piece right where it lives and tag a teammate.",
       "comments"
      ],
      [
-      "chart",
-      "Google Analytics",
-      "Forms send view, start and lead events to your own GA4.",
-      "ga"
+      "bolt",
+      "Follow up in seconds",
+      "When someone fills a form, the right email goes out right away.",
+      "followup"
+     ],
+     [
+      "like",
+      "Bring the whole team",
+      "Every plan comes with unlimited teammates.",
+      "team"
      ]
     ],
     "works": [
@@ -263,28 +281,71 @@
     ],
     "faq": [
      [
-      "What does Claritia put in a campaign?",
-      "Emails, social posts, forms, landing pages and email workflows, each with a date. Claritia also adds the tasks your team needs to do."
+      "What goes into a campaign?",
+      "Emails, social posts, forms and landing pages, each with a date, plus the tasks your team needs to do."
      ],
      [
-      "Can Claritia send things on its own?",
-      "No. Claritia writes drafts and does tasks. Every send, schedule or publish waits for an owner to confirm it."
+      "How much does Claritia do?",
+      "As much as you want. Claritia can plan and write the whole launch, or help with one piece at a time."
      ],
      [
-      "How does Claritia know where a sign-up came from?",
-      "Links carry the campaign's UTM tags. When someone fills a form, Claritia reads the tags and counts the sign-up for that campaign and source."
-     ],
-     [
-      "Does Campaigns pull reports from Google Analytics?",
-      "No. Your forms send events to your own GA4, so you see them in your Google Analytics reports."
+      "How do I know what worked?",
+      "Each campaign shows the sign-ups it brought in, down to the email or post."
      ],
      [
       "Can I reuse a campaign?",
-      "Yes. Save any campaign as a template and start a new one from it."
+      "Yes. Save any campaign as a template and start the next one from it."
+     ],
+     [
+      "Can my whole team use it?",
+      "Yes. Every plan comes with unlimited teammates."
      ]
     ],
     "anim": "campaigns",
-    "anim_alt": "A product launch is planned across emails, posts and a pre-order form, then the results show what worked best."
+    "anim_alt": "A product launch is planned across emails, posts and a pre-order form, then the results show what worked best.",
+    "also_h": [
+     "Everything a launch needs,",
+     "in one place"
+    ],
+    "also_sub": "From the first idea to the last sign-up.",
+    "who_h": [
+     "Launch anything",
+     "from one place"
+    ],
+    "who": [
+     [
+      "Product launches",
+      "Get a launch out on every channel on the same day.",
+      [
+       "maya",
+       "leo"
+      ]
+     ],
+     [
+      "Webinars and events",
+      "Fill the room, remind everyone who signed up and follow up after.",
+      [
+       "sara",
+       "dev"
+      ]
+     ],
+     [
+      "Sales and promos",
+      "Turn a sale into emails, posts and a landing page in one go.",
+      [
+       "nina",
+       "ruth"
+      ]
+     ],
+     [
+      "Newsletters",
+      "Keep your audience warm every week without starting from scratch.",
+      [
+       "omar",
+       "ivy"
+      ]
+     ]
+    ]
    },
    {
     "slug": "email",
@@ -292,11 +353,11 @@
     "name": "Email",
     "short": "Workflows and sends in your brand",
     "icon": "mail",
-    "title": "Email: workflows and one-time sends in your brand | Claritia",
-    "desc": "Email workflows that follow up on their own, one-time sends with A/B tests, lists and segments, and your own sending domain.",
-    "h1": "Email that follows up",
-    "tone": "while you work",
-    "lead": "Claritia plans each workflow and writes every email in your voice. Send one-time emails to a list and see which links people click.",
+    "title": "Email: on-brand emails from one prompt | Claritia",
+    "desc": "Describe the email you want and Claritia makes it in your brand. Send campaigns, run automations that sell for you and see what makes money.",
+    "h1": "On-brand emails",
+    "tone": "from one prompt",
+    "lead": "Describe the email you want. Claritia makes it in your brand, sends it from your domain and follows up with every customer on its own.",
     "crumb": "Report follow-up",
     "ask": "Plan a follow-up for people who download the report.",
     "tools": 4,
@@ -339,9 +400,9 @@
     ],
     "secs": [
      {
-      "label": "One-time sends",
-      "h": "Test a few versions, then send the winner",
-      "text": "Write an email with Claritia and pick who gets it with a filter. Test up to 4 versions on part of your list, and Claritia sends the winner to the rest.",
+      "label": "Campaigns",
+      "h": "Every send gets better results",
+      "text": "Claritia writes a few versions, tests them on part of your list and sends the winner to everyone else.",
       "crumb": "April news",
       "ask": "Test two subject lines for the April email.",
       "tools": 3,
@@ -372,9 +433,9 @@
       ]
      },
      {
-      "label": "Audiences",
-      "h": "Everyone you reach in one table",
-      "text": "Lists, live segments and ready-made views sit in one place. Import a file of up to a million rows, or move over from Mailchimp, Kit or beehiiv.",
+      "label": "Audience",
+      "h": "The right email for the right people",
+      "text": "Pick who gets each email in plain words, like customers who bought twice. Bring your list over from Mailchimp, Kit or beehiiv in minutes.",
       "crumb": "Audiences",
       "ask": "Make a segment of people who filled a form but never opened an email.",
       "tools": 2,
@@ -412,77 +473,95 @@
       ]
      },
      {
-      "label": "Delivery",
-      "h": "Emails that reach the inbox",
-      "text": "Send from your own domain. Claritia checks your DNS records, warms up new domains and checks each address before you send.",
-      "crumb": "Sending",
-      "ask": "Is acme.com ready to send?",
-      "tools": 1,
-      "say": "DKIM and SPF are verified. DMARC is waiting. I will check again every 10 seconds.",
+      "label": "Automations",
+      "h": "Emails that sell while you sleep",
+      "text": "Welcome new subscribers and win back quiet customers on autopilot. Set it up once with one prompt.",
+      "crumb": "Welcome series",
+      "ask": "Set up a welcome series for new subscribers.",
+      "tools": 2,
+      "say": "Done. 3 emails over 7 days, written in your voice. It starts with the next sign-up.",
       "head": [
-       "Record",
-       "Type",
+       "Email",
+       "Sends",
        ""
       ],
       "rows": [
        [
-        "icon:shield|DKIM",
-        "CNAME",
-        "tag:Verified"
+        "icon:mail|Welcome to Northwind",
+        "Right away",
+        "tag:Live"
        ],
        [
-        "icon:shield|SPF",
-        "TXT",
-        "tag:Verified"
+        "icon:mail|How we roast your coffee",
+        "Day 2",
+        "tag:Live"
        ],
        [
-        "icon:shield|DMARC",
-        "TXT",
-        "tag:Waiting"
+        "icon:mail|15% off your first bag",
+        "Day 7",
+        "tag:Live"
        ]
       ],
       "acts": [
-       "Check again",
-       "Copy the records"
+       "Open the workflow",
+       "Add a step"
       ]
      }
     ],
     "also": [
      [
-      "link",
-      "Clicks for each link",
-      "Claritia adds UTM tags to your links and counts clicks for each one, with bot clicks left out.",
-      "clicks"
-     ],
-     [
-      "check",
-      "Address checks",
-      "Bad addresses, bounces and unsubscribes stay out of your sends.",
-      "checks"
-     ],
-     [
-      "bolt",
-      "Many ways to start",
-      "A form fill, a link click, a new list member, a Shopify order or a Stripe payment.",
-      "triggers"
-     ],
-     [
-      "bell",
-      "More than email",
-      "Workflow steps can also post to Slack, send a text or call a webhook.",
-      "more"
+      "spark",
+      "Emails from one prompt",
+      "Describe the email. Get a finished design in seconds.",
+      "prompt_email"
      ],
      [
       "pen",
-      "In your brand",
-      "Every email uses your colors, your fonts and your voice.",
+      "Always on brand",
+      "Claritia learns your colors, fonts and voice from your website. Every email looks like you made it.",
       "mail_brand"
      ],
      [
-      "chart",
-      "Inbox health",
-      "See 30 days of bounces and complaints for each inbox provider.",
-      "health"
+      "grid",
+      "Start from a design that works",
+      "Pick a ready-made email for a launch, a sale or a newsletter and make it yours.",
+      "gallery"
+     ],
+     [
+      "flow",
+      "Automations that sell for you",
+      "Welcome, cart and win-back emails that run on their own.",
+      "flow"
+     ],
+     [
+      "bolt",
+      "Starts when your customer acts",
+      "A sign-up, an order or a payment sends the right email at the right time.",
+      "triggers"
+     ],
+     [
+      "link",
+      "Know what makes money",
+      "See which links people click in every email.",
+      "clicks"
+     ],
+     [
+      "mail",
+      "Lands in the inbox",
+      "Every email goes out from your own domain, so it reaches your customers.",
+      "inbox_land"
+     ],
+     [
+      "users",
+      "Every brand in one workspace",
+      "Run all your brands or clients in one place, each with its own look and voice.",
+      "workspace"
+     ],
+     [
+      "chat",
+      "See who loves your emails",
+      "See who opened, who clicked and who bought, all in one view.",
+      "engaged"
      ]
     ],
     "works": [
@@ -513,28 +592,72 @@
     ],
     "faq": [
      [
-      "What can start a workflow?",
-      "A form fill, joining a list, a link click, an event from Shopify or Stripe, a signup in your app, or an event sent to the API."
+      "Do I need to know design?",
+      "No. Describe the email and Claritia makes it in your brand. Change anything by asking in plain words, or edit it yourself."
      ],
      [
-      "How do I edit an email?",
-      "Ask Claritia to change it in plain words, or open it on the email canvas and edit it yourself. The footer with the unsubscribe link is added for you."
+      "What emails can run on their own?",
+      "Welcome series, cart reminders, thank-you emails after an order and win-backs. They start when a customer signs up, buys or clicks."
      ],
      [
-      "How is an A/B winner picked?",
-      "By clicks or by opens, after the wait you choose. If there is a tie, version A goes to the rest of the list."
+      "Will my emails reach the inbox?",
+      "Yes. Emails go out from your own domain, and Claritia walks you through the setup step by step."
      ],
      [
-      "Do I need my own domain?",
-      "Yes, to send. Add your domain and copy the DNS records. Claritia checks them for you and warms up new domains step by step."
+      "Does it work with my store?",
+      "Yes. Orders from Shopify and payments from Stripe can start an email."
      ],
      [
       "Can I move from Mailchimp?",
-      "Yes. Move your people from Mailchimp, Kit or beehiiv in Apps, with their tags and unsubscribes."
+      "Yes. Bring your people over from Mailchimp, Kit or beehiiv, with their tags and unsubscribes."
      ]
     ],
     "anim": "email",
-    "anim_alt": "A one-line request becomes a three-email welcome flow for a coffee brand, then goes live."
+    "anim_alt": "A one-line request becomes a three-email welcome flow for a coffee brand, then goes live.",
+    "also_h": [
+     "Everything you need",
+     "to grow with email"
+    ],
+    "also_sub": "From the first idea to the sale, in one place.",
+    "who_h": [
+     "Built for",
+     "teams that sell with email"
+    ],
+    "who": [
+     [
+      "Marketers",
+      "On-brand campaigns from one prompt, ready to send the same day.",
+      [
+       "maya",
+       "leo"
+      ]
+     ],
+     [
+      "Startups",
+      "Product emails that welcome new users and keep them coming back.",
+      [
+       "dev",
+       "sara"
+      ]
+     ],
+     [
+      "Agencies",
+      "Every client's brand in one workspace, with emails that match each one.",
+      [
+       "nina",
+       "omar",
+       "ivy"
+      ]
+     ],
+     [
+      "Online stores",
+      "Campaigns and flows that turn your Shopify customers into repeat buyers.",
+      [
+       "ruth",
+       "sara"
+      ]
+     ]
+    ]
    },
    {
     "slug": "social",

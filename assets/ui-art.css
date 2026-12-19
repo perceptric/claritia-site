@@ -365,3 +365,23 @@
 .pg-who__c p { font-size: 14px; line-height: 21px; color: var(--body); }
 @media (max-width: 960px) { .pg-who { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 600px) { .pg-who { grid-template-columns: minmax(0, 1fr); } }
+
+/* Email showcase */
+.ua-ask--top { position: relative; z-index: 2; padding: 0 0 8px; }
+.ua-ask--top span { background: #fff; box-shadow: 0 0 0 1px var(--line), var(--sh-chip); }
+.ua-mail--low { transform: scale(.92); transform-origin: top center; }
+.ua-ths { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 10px; }
+.ua-th { display: grid; gap: 5px; padding: 6px 6px 9px; border-radius: 8px; background: #fff; box-shadow: 0 0 0 1px var(--line), var(--sh-chip); }
+.ua-th i { height: 6px; border-radius: 3px; }
+.ua-th img { width: 100%; height: 58px; object-fit: cover; border-radius: 5px; }
+.ua-th b { font-size: 10.5px; line-height: 13px; }
+.ua-th em { height: 4px; border-radius: 2px; background: var(--surface-3); }
+.ua-th em.s { width: 60%; }
+.ua-th u { justify-self: start; width: 46px; height: 12px; border-radius: 4px; margin-top: 2px; }
+.ua-mrow { display: grid; grid-template-columns: 84px minmax(0, 1fr) auto; gap: 8px; align-items: center; height: 44px; padding: 0 14px; border-bottom: 1px solid var(--line-light); font-size: 11.5px; color: var(--meta); }
+.ua-mrow b { font-weight: 500; color: var(--body); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ua-mrow span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ua-mrow.is-new { background: var(--green-50); box-shadow: inset 3px 0 0 var(--green); }
+.ua-mrow.is-new b, .ua-mrow.is-new span { font-weight: 600; color: var(--ink); }
+.pr-also .ua-res { grid-template-columns: minmax(0, 1fr); }
+.pr-also .ua-res .ua-kpis { display: none; }

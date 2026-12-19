@@ -71,7 +71,7 @@ def team() -> str:
 
 def tasks() -> str:
     rows = [("Write the launch email", "maya", "Done", "g", True), ("Book the roaster interview", "leo", "Today", "o", False),
-            ("Shoot bag photos", "sara", "Dec 8", "gr", False), ("Approve the pre-order page", "dev", "Dec 9", "gr", False)]
+            ("Shoot bag photos", "sara", "Dec 8", "gr", False), ("Write the pre-order page", "dev", "Dec 9", "gr", False)]
     body = "".join(f'<p class="ua-task{" is-done" if done else ""}"><span class="ua-box">{i("check") if done else ""}</span><b>{t}</b>{tag(d, tone)}{av(w)}</p>' for t, w, d, tone, done in rows)
     return frame(f'<div class="ua-c"><p class="ua-bar"><b>Tasks</b><small>1 of 4 done</small></p>{body}</div>')
 
@@ -137,8 +137,8 @@ def clicks() -> str:
     rows = [("Shop coffee", 412, 100), ("Brew guide", 188, 46), ("Gift cards", 96, 24)]
     body = "".join(f'<p class="ua-link">{i("link")}<b>{t}</b><span class="ua-meter"><i style="width:{w}%"></i></span><em>{c}</em></p>' for t, c, w in rows)
     return frame(f"""<div class="ua-c"><p class="ua-bar"><b>Clicks by link</b></p>{body}
-<p class="ua-note"><code>?utm_source=claritia&amp;utm_campaign=holiday</code></p></div>
-<span class="ua-float ua-float--tr">{i("shield")}31 bot clicks left out</span>""")
+</div>
+<span class="ua-float ua-float--br">{i("up")}<b>$4,820</b> in sales from this email</span>""")
 
 
 def checks() -> str:
@@ -278,6 +278,36 @@ def workspace() -> str:
     return frame(f"""<div class="ua-c"><p class="ua-bar"><b>Workspaces</b><small>Unlimited teammates</small></p>{rows}</div>""")
 
 
+def prompt_email() -> str:
+    return frame(f"""<p class="ua-ask ua-ask--top">{av("maya")}<span>A spring sale email, 20% off all bags.</span></p>
+<div class="ua-mail ua-mail--low">
+<p class="ua-mail__top">SPRING SALE · THIS WEEK ONLY</p><p class="ua-mail__logo">NORTHWIND</p>
+<img src="/assets/art/cups.jpg" alt="" loading="lazy" width="320" height="120">
+<p class="ua-mail__h">20% off every bag, all week.</p><span class="ua-mail__btn">Shop the sale</span></div>
+<span class="ua-float ua-float--br">{i("spark")}Ready in 12 seconds</span>""")
+
+
+def gallery() -> str:
+    cards = [("pour", "New arrivals", "#3a2216"), ("cups", "Welcome", "#0a7a52"), ("pour", "Last chance", "#d9702b")]
+    th = "".join(f'<span class="ua-th"><i style="background:{c}"></i><img src="/assets/art/{img}.jpg" alt="" loading="lazy" width="120" height="60"><b>{t}</b><em></em><em class="s"></em><u style="background:{c}"></u></span>' for img, t, c in cards)
+    return frame(f"""<div class="ua-c ua-pad"><p class="ua-bar ua-bar--flat"><b>Start from a design</b><span class="ua-seg"><span class="is-on">Sales</span><span>Launches</span><span>News</span></span></p>
+<div class="ua-ths">{th}</div></div>""")
+
+
+def engaged() -> str:
+    rows = [("maya", "Maya Chen", "Replied", "g"), ("leo", "Leo Park", "Bought", "o"), ("sara", "Sara Ortiz", "Clicked", "b"), ("dev", "Dev Patel", "Opened", "gr")]
+    body = "".join(f'<p class="ua-person">{av(w)}<span>{n}</span>{tag(t, c)}</p>' for w, n, t, c in rows)
+    return frame(f"""<div class="ua-c"><p class="ua-bar"><b>Spring sale</b><small>Sent to 4,812</small></p>{body}</div>
+<span class="ua-float ua-float--br">{i("heart")}<b>38 replies</b> today</span>""")
+
+
+def inbox_land() -> str:
+    rows = [("NORTHWIND", "20% off every bag, all week", "9:00 AM", True), ("Dana Wu", "Lunch on Friday?", "8:42 AM", False), ("Kelso Shoes", "Your order shipped", "Yesterday", False)]
+    body = "".join(f'<p class="ua-mrow{" is-new" if n else ""}"><b>{f}</b><span>{t}</span><small>{w}</small></p>' for f, t, w, n in rows)
+    return frame(f"""<div class="ua-c"><p class="ua-bar">{lg("gmail")}<b>Inbox</b><span class="ua-seg"><span class="is-on">Primary</span><span>Promotions</span></span></p>{body}</div>
+<span class="ua-float ua-float--br">{i("check")}Sent from northwindcoffee.com</span>""")
+
+
 # ---------- Forms ----------
 def siteform() -> str:
     return frame(f"""<div class="ua-c ua-site"><p class="ua-browser"><i></i><i></i><i></i><span>{i("lock")}northwindcoffee.com/tasting</span></p>
@@ -353,7 +383,7 @@ def results() -> str:
 ART = {
     "cal": cal, "team": team, "tasks": tasks, "views": views, "template": template, "comments": comments, "ga": ga, "brand": brand,
     "flow": flow, "clicks": clicks, "checks": checks, "triggers": triggers, "more": more, "mail_brand": mail_brand, "health": health,
-    "versions": versions, "queue": queue, "signups": signups, "retry": retry, "camp_link": camp_link, "inbox": inbox, "social_cal": social_cal, "crosspost": crosspost, "besttime": besttime, "social_stats": social_stats, "ai_week": ai_week, "workspace": workspace,
+    "versions": versions, "queue": queue, "signups": signups, "retry": retry, "camp_link": camp_link, "inbox": inbox, "social_cal": social_cal, "crosspost": crosspost, "besttime": besttime, "social_stats": social_stats, "ai_week": ai_week, "workspace": workspace, "prompt_email": prompt_email, "gallery": gallery, "inbox_land": inbox_land, "engaged": engaged,
     "siteform": siteform, "leads": leads, "logic": logic, "payments": payments, "spam": spam, "tracking": tracking, "imports": imports,
     "followup": followup, "results": results,
 }
