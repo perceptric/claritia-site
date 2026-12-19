@@ -72,8 +72,8 @@ def hero() -> str:
     return f"""<section class="sp-hero" aria-labelledby="hero-h">
 <div class="sp-frame">
 <a class="sp-pill" href="#mcp"><span class="sp-pill__tag">MCP</span>Use Claritia from Claude, ChatGPT and Cursor{i("arrow")}</a>
-<h1 class="sp-h1" id="hero-h">The Agentic Marketing Platform <span class="sp-green">for Email &amp; Social</span></h1>
-<p class="sp-lead">Plan the campaign, write every email and post, send it at the right time and see what it brought in. One agent, Tia, does the work. You approve it.</p>
+<h1 class="sp-h1" id="hero-h">Claritia writes and sends <span class="sp-green">your emails and social posts</span></h1>
+<p class="sp-lead">Tia, the AI agent in Claritia, plans each campaign and writes the emails and posts in your brand voice. You approve each piece before it goes out. Then Claritia shows the clicks and leads each piece brought in.</p>
 <p class="sp-cta"><a class="btn btn--primary btn--lg" href="{SIGNUP}">Start free{i("arrow")}</a><a class="btn btn--outline btn--lg" href="#demo">Watch the demo</a></p>
 {sample_scenes.hero()}
 </div>
@@ -88,12 +88,12 @@ def diff() -> str:
     return f"""<section class="sp-sec" aria-labelledby="diff-h">
 <div class="sp-frame sp-split">
 <div class="sp-split__t">
-<h2 class="sp-h2" id="diff-h">The Claritia <span class="sp-tone">Difference</span></h2>
-<p class="sp-lead">Most teams run email in one tool, social in another and forms in a third, and none of them talk to your AI. Claritia keeps your audience, your voice and your results in one place, and hands them to the AI tools you already use.</p>
+<h2 class="sp-h2" id="diff-h">How Claritia <span class="sp-tone">is different</span></h2>
+<p class="sp-lead">Most teams use one tool for email, another for social posts and a third for forms. Each tool keeps its own data, and your AI tools can't read it. Claritia keeps your contacts, brand voice and results in one account, and your AI tools can read them.</p>
 </div>
 <div class="sp-diff">
 <div class="sp-diffbox sp-diffbox--old">
-<p class="sp-diffbox__l">The usual stack</p>
+<p class="sp-diffbox__l">Separate tools</p>
 <div class="sp-diffrow">
 <div class="sp-diffsrc">{i("lock")}<b>Five tools</b><span>Each one keeps its own data</span></div>
 <svg class="sp-wires sp-wires--3" viewBox="0 0 120 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60 C60 60 60 16 120 16"/><path d="M0 60 H120"/><path d="M0 60 C60 60 60 104 120 104"/></svg>
@@ -104,7 +104,7 @@ def diff() -> str:
 <div class="sp-diffbox">
 <p class="sp-diffbox__l"><svg class="sp-lg" aria-hidden="true"><use href="#mark"/></svg>Claritia</p>
 <div class="sp-diffrow">
-<div class="sp-diffsrc sp-diffsrc--on">{i("layers")}<b>One place</b><span>Email, social, forms and results, ready for your AI</span></div>
+<div class="sp-diffsrc sp-diffsrc--on">{i("layers")}<b>One place</b><span>Email, social, forms and results in one account</span></div>
 <svg class="sp-wires sp-wires--6" viewBox="0 0 120 200" preserveAspectRatio="none" aria-hidden="true"><path d="M0 100 C60 100 60 14 120 14"/><path d="M0 100 C60 100 60 51 120 51"/><path d="M0 100 C60 100 60 88 120 88"/><path d="M0 100 C60 100 60 124 120 124"/><path d="M0 100 C60 100 60 160 120 160"/><path d="M0 100 C60 100 60 196 120 196"/></svg>
 <div class="sp-tos">{new}</div>
 </div>
@@ -129,9 +129,9 @@ def mcp() -> str:
 <div class="sp-frame sp-split sp-split--mid">
 <div class="sp-split__t">
 <p class="sp-label">MCP</p>
-<h2 class="sp-h2" id="mcp-h">Work straight from <span class="sp-tone">your favorite AI</span></h2>
-<p class="sp-lead">Plan, write and send from Claude, ChatGPT or Cursor. Claritia brings your audience, your brand voice and your results, plus ready-made marketing skills.</p>
-<p class="sp-cta sp-cta--left"><a class="btn btn--primary btn--lg" href="{SIGNUP}">Connect your MCP{i("arrow")}</a></p>
+<h2 class="sp-h2" id="mcp-h">Use Claritia from <span class="sp-tone">Claude, ChatGPT or Cursor</span></h2>
+<p class="sp-lead">Connect Claritia once. Then ask your AI tool to plan a campaign, write a newsletter or check your results, and it uses your data from Claritia. Skills are saved steps for common jobs, like writing a week of posts.</p>
+<p class="sp-cta sp-cta--left"><a class="btn btn--primary btn--lg" href="{SIGNUP}">Connect Claritia{i("arrow")}</a></p>
 <p class="sp-apps">{apps}</p>
 </div>
 <div class="sp-chatwin">
@@ -236,29 +236,29 @@ RESULT_BODY = table(["Piece", "Clicks", "Leads", ""], [
 ]) + '<p class="sp-acts"><span class="sp-act sp-act--on">Add 2 more LinkedIn posts</span><span class="sp-act">See every piece</span></p>'
 
 FEATS = [
-    ("Your brand", "brand", "Claritia starts", "with your brand",
-     "Add your website and Claritia reads it. It learns your voice, your colors, who reads you and what they ask, so every email and post sounds like you.",
-     [("globe", "Reads your site in minutes"), ("users", "Learns who reads you and what they ask"), ("pen", "Writes your brand voice and rules")],
+    ("Your brand", "brand", "Claritia learns your brand", "from your website",
+     "Enter your website address. Claritia reads the pages and saves your tone of voice, your colors and the people you write for. Tia uses these notes each time it writes.",
+     [("globe", "Reads your website"), ("pen", "Saves your tone of voice and colors"), ("users", "Notes who reads you and what they ask")],
      "Start free", "brand.md", "Learn our brand from acme.com", 4, "I read 38 pages. Here is your voice, your colors and your readers.", BRAND_BODY),
-    ("Campaigns", "flag", "Plan the campaign.", "Watch Tia build it.",
-     "Tell Tia the goal. It plans the campaign, then writes the blog post, the email and the social posts, each on its own date. You approve them.",
-     [("flag", "Turns one goal into a full plan"), ("pen", "Writes every piece in your voice"), ("check", "Nothing goes out until you approve it")],
+    ("Campaigns", "flag", "Tia plans each campaign", "and writes every piece",
+     "Give Tia a goal, like launching a report. Tia lists the pieces you need, gives each one a date and writes a draft of each. Nothing goes out until you approve it.",
+     [("flag", "Lists each piece with a date"), ("pen", "Writes each draft in your voice"), ("check", "Waits for your approval")],
      "See campaigns", "State of Email 2027", "Plan the launch of our State of Email report.", 6, "Here is the plan: 5 pieces over 3 days. 3 are ready, 2 need a look.", CAMP_BODY),
-    ("Email", "mail", "Write the newsletter.", "Send it Tuesday.",
-     "Tia writes the newsletter, checks every link and how it looks on phones, and sends it when each reader is most likely to open it.",
-     [("mail", "Lands in the inbox, out of spam"), ("check", "Checks links and phones before it sends"), ("cal", "Sends at each reader's best time")],
+    ("Email", "mail", "Tia writes your newsletter", "and checks it before it sends",
+     "Tia writes the newsletter from your notes or a draft. It tests every link, checks the layout on phones and runs a spam check. Then it sends at the hour each reader usually opens email.",
+     [("check", "Tests every link"), ("mail", "Checks the layout in Gmail, Outlook and on phones"), ("cal", "Sends at each reader's usual open time")],
      "See email", "Newsletter", "Write this week's newsletter from the report.", 5, "It is ready and passed every check. It goes to 3,106 readers on Tuesday.", MAIL_BODY),
-    ("Social", "social", "Post every day.", "Keep your voice.",
-     "Tia turns one idea into posts for LinkedIn, Instagram, X and Facebook, and puts each one on the calendar at the hour your followers are on.",
-     [("social", "Writes for each network"), ("cal", "Picks the best hour for each post"), ("chat", "Answers comments in one inbox")],
+    ("Social", "social", "Tia writes your social posts", "and puts them on a calendar",
+     "Tia turns one idea into a post for each network: LinkedIn, Instagram, X and Facebook. It schedules each post for the hour your followers are most active. Comments from every network come into one inbox.",
+     [("social", "Writes a version for each network"), ("cal", "Schedules each post"), ("chat", "Collects comments in one inbox")],
      "See social", "Calendar", "Turn the report into posts for this week.", 3, "I wrote 4 posts and set them at your best hours. Friday is close, not best.", SOCIAL_BODY),
-    ("Forms", "form", "Turn visitors", "into leads.",
-     "Build a form in a minute, put it on your site and send every lead to your CRM and your team. Claritia sends the follow-up for you.",
-     [("form", "Builds the form from one sentence"), ("link", "Sends leads to HubSpot, Salesforce and Slack"), ("mail", "Sends the follow-up right away")],
+    ("Forms", "form", "Forms on your site", "send leads to your CRM",
+     "Describe the form in one sentence and Claritia builds it. Add it to your site with one line of code. Each new lead goes to HubSpot, Salesforce or Slack and gets a follow-up email right away.",
+     [("form", "Builds a form from a sentence"), ("link", "Sends leads to HubSpot, Salesforce and Slack"), ("mail", "Sends a follow-up email right away")],
      "See forms", "Report download", "Who downloaded the report today?", 2, "4 new leads today. All 4 are in HubSpot and the team saw them in Slack.", FORM_BODY),
-    ("Results", "chart", "See what worked.", "Do more of it.",
-     "Claritia ties every click, lead and sale back to the email or post that brought it in, then tells you what to do next.",
-     [("chart", "Tracks every piece, from click to sale"), ("star", "Shows which channel wins"), ("bolt", "Turns it into next week's plan")],
+    ("Results", "chart", "Claritia shows what each piece", "brought in",
+     "Claritia links each click, lead and sale to the email or post that led to it. Tia reads the numbers and suggests changes for next week's plan.",
+     [("chart", "Counts clicks, leads and sales for each piece"), ("star", "Compares channels side by side"), ("bolt", "Suggests changes for next week")],
      "See results", "Results", "How did the launch do?", 5, "LinkedIn brought the most leads. I suggest 2 more posts there next week.", RESULT_BODY),
 ]
 
@@ -292,21 +292,21 @@ def bento() -> str:
         (XL, "X", "Daily"), (lg("meta"), "Facebook", "Weekly"), (i("form", "sp-lg sp-lg--i"), "Forms", "Always on")])
     sites = "".join(f'<span class="sp-chip">{lg(f)}{n}</span>' for f, n in [("wordpress", "WordPress"), ("webflow", "Webflow"), ("framer", "Framer"), ("shopify", "Shopify")])
     data = "".join(f'<span class="sp-chip">{lg(f)}{n}</span>' for f, n in [("hubspot", "HubSpot"), ("salesforce", "Salesforce"), ("googleanalytics", "Google Analytics"), ("slack", "Slack"), ("zapier", "Zapier")])
-    brands = "".join(f'<p class="sp-brandrow"><span class="sp-av" style="background:{c}">{n[0]}</span>{n}<em>{w}</em></p>' for n, c, w in [
-        ("Acme", "var(--green-strong)", "3 campaigns"), ("Northwind", "var(--ink)", "1 campaign"), ("Brightline", "var(--tag-purple-ink)", "2 campaigns")])
+    brands = "".join(f'<p class="sp-brandrow">{ic}{n}{tag(t, tone)}</p>' for ic, n, t, tone in [
+        (i("mail"), "Newsletter", "Waiting for you", "o"), (lg("linkedin"), "LinkedIn post", "Approved", "g"), (XL, "X post", "Approved", "g")])
     return f"""<section class="sp-sec" aria-labelledby="all-h">
 <div class="sp-frame">
 <div class="sp-head">
-<h2 class="sp-h2" id="all-h">Everything you need <span class="sp-tone">to grow on email and social</span></h2>
-<p class="sp-lead">Go past one-off posts. Learn your brand, plan the campaign, write it, send it and see what it brought in, in one place.</p>
+<h2 class="sp-h2" id="all-h">What comes <span class="sp-tone">with Claritia</span></h2>
+<p class="sp-lead">Brand voice, campaigns, email, social posts, forms and results, in one account.</p>
 <p class="sp-cta"><a class="btn btn--outline btn--lg" href="{DEMO}">Book a demo</a><a class="btn btn--primary btn--lg" href="{SIGNUP}">Start free{i("arrow")}</a></p>
 </div>
 <div class="sp-bento">
-<div class="sp-box sp-box--wide"><h3>Every channel, <span class="sp-tone">one calendar</span></h3><p>Email, LinkedIn, Instagram, X, Facebook and your forms, side by side.</p><div class="sp-chans">{chans}</div></div>
-<div class="sp-box sp-box--try"><h3>Try a real <span class="sp-tone">Claritia workspace</span></h3><p>Click through a sample campaign, the calendar and the results. No card needed.</p><a class="btn btn--primary" href="{SIGNUP}">Start free{i("arrow")}</a></div>
-<div class="sp-box"><h3>Publish <span class="sp-tone">to your site</span></h3><p>Put forms and landing pages on the site you already have.</p><div class="sp-chips">{sites}</div></div>
-<div class="sp-box"><h3>Connect <span class="sp-tone">your data</span></h3><p>Leads and results go where your team works.</p><div class="sp-chips">{data}</div></div>
-<div class="sp-box"><h3>Run <span class="sp-tone">many brands</span></h3><p>Each brand keeps its own voice, list and calendar.</p>{brands}</div>
+<div class="sp-box sp-box--wide"><h3>One calendar <span class="sp-tone">for every channel</span></h3><p>See your emails, social posts and forms on one calendar.</p><div class="sp-chans">{chans}</div></div>
+<div class="sp-box sp-box--try"><h3>Try a <span class="sp-tone">sample workspace</span></h3><p>Open a sample campaign, its calendar and its results. No card needed.</p><a class="btn btn--primary" href="{SIGNUP}">Start free{i("arrow")}</a></div>
+<div class="sp-box"><h3>Add forms <span class="sp-tone">to your site</span></h3><p>Put forms and landing pages on WordPress, Webflow, Framer or Shopify.</p><div class="sp-chips">{sites}</div></div>
+<div class="sp-box"><h3>Send leads <span class="sp-tone">to your tools</span></h3><p>Leads and results go to your CRM, analytics and team chat.</p><div class="sp-chips">{data}</div></div>
+<div class="sp-box"><h3>You approve <span class="sp-tone">each piece</span></h3><p>Nothing is sent or posted until you approve it.</p>{brands}</div>
 </div>
 </div>
 </section>"""
@@ -331,8 +331,8 @@ def pricing() -> str:
     return f"""<section class="sp-sec sp-sec--bg" id="pricing" aria-labelledby="price-h">
 <div class="sp-frame">
 <div class="sp-head sp-head--c">
-<h2 class="sp-h2" id="price-h">Plans that grow with you</h2>
-<p class="sp-lead">Start free, no card needed. Pay per seat as your team grows.</p>
+<h2 class="sp-h2" id="price-h">Pricing</h2>
+<p class="sp-lead">Start on the Free plan with no card. Paid plans are priced per seat, each month.</p>
 <div class="sp-switch" role="group" aria-label="Billing"><button type="button" class="is-on" data-bill="m" aria-pressed="true">Monthly</button><button type="button" data-bill="y" aria-pressed="false">Yearly <em>Save 20%</em></button></div>
 </div>
 <div class="sp-plans">{cards}</div>
@@ -386,14 +386,13 @@ def end() -> str:
     return f"""<section class="sp-sec sp-endsec" aria-labelledby="end-h">
 <div class="sp-frame"><div class="sp-end">
 <div class="sp-end__t">
-<p class="sp-end__l">Claritia / agentic marketing</p>
-<h2 class="sp-h2" id="end-h">Run your marketing <span class="sp-tone">from one chat.</span></h2>
-<p class="sp-lead">Start free. No card needed.</p>
+<h2 class="sp-h2" id="end-h">Try Claritia <span class="sp-tone">for free</span></h2>
+<p class="sp-lead">Create an account, add your website and ask Tia for your first campaign. No card needed.</p>
 <p class="sp-cta sp-cta--left"><a class="btn btn--green btn--lg" href="{SIGNUP}">Start free{i("arrow")}</a><a class="btn sp-btn-dark btn--lg" href="{DEMO}">Book a demo</a></p>
 <div class="sp-endstats"><p><span>Form templates</span><b>840</b></p><p><span>Integrations</span><b>73</b></p><p><span>Channels</span><b>5</b></p></div>
 </div>
 <div class="sp-term" aria-label="Connecting Claritia to Claude">
-<p class="sp-term__top">~/acme — claude</p>
+<p class="sp-term__top">claude in ~/acme</p>
 <pre><span class="sp-term__d">$</span> claude mcp add --transport http claritia https://app.tryclaritia.com/api/mcp
 <span class="sp-term__g">✓ Connected to Claritia · workspace Acme</span>
 <span class="sp-term__d">$</span> /results-review last week

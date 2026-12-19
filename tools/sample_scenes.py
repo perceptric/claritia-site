@@ -245,11 +245,11 @@ def results() -> str:
 
 
 TABS = [
-    ("Campaign", "Turn one goal into a full <u>campaign</u>: a blog post, emails, social posts and a webinar.", campaign),
-    ("Email", f'Write newsletters that land in <u>Gmail</u> {logo("gmail", cls="k-inl")} and <u>Outlook</u> {logo("outlook", "jpg", "k-inl")}, and stay out of spam.', email),
-    ("Social", f'Post to <u>LinkedIn</u> {logo("linkedin", cls="k-inl")}, <u>Instagram</u> {IG.replace("k-ig", "k-inl")} and <u>X</u> {XL.replace("k-x", "k-inl")} at the hours your followers are on.', social),
-    ("Forms", f'Capture leads on your site and send them to <u>HubSpot</u> {logo("hubspot", cls="k-inl")} and <u>Slack</u> {logo("slack", cls="k-inl")}.', forms),
-    ("Results", f'See what each piece brought in, from <u>Google Analytics</u> {logo("googleanalytics", cls="k-inl")} to your CRM.', results),
+    ("Campaign", "You give Tia a campaign goal. Tia writes the blog post, the emails, the social posts and the webinar invite.", campaign),
+    ("Email", f'Tia writes the newsletter, checks it and sends it to inboxes in <u>Gmail</u> {logo("gmail", cls="k-inl")} and <u>Outlook</u> {logo("outlook", "jpg", "k-inl")}.', email),
+    ("Social", f'Tia writes posts for <u>LinkedIn</u> {logo("linkedin", cls="k-inl")}, <u>Instagram</u> {IG.replace("k-ig", "k-inl")} and <u>X</u> {XL.replace("k-x", "k-inl")} and schedules each one.', social),
+    ("Forms", f'A form on your site sends each new lead to <u>HubSpot</u> {logo("hubspot", cls="k-inl")} and <u>Slack</u> {logo("slack", cls="k-inl")}.', forms),
+    ("Results", f'Claritia reads <u>Google Analytics</u> {logo("googleanalytics", cls="k-inl")} and shows the visits and leads from each piece.', results),
 ]
 
 
