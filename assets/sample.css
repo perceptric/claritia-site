@@ -435,3 +435,8 @@ a.sp-chip2:hover { box-shadow: 0 0 0 1px var(--line-strong); }
   .js .sp-step__pane .sp-win { height: 100%; }
 }
 .sp-ws .ua { height: 264px; }
+
+.sp-plan__plus { margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--line-light); font-size: 13px; font-weight: 600; color: var(--ink); }
+.sp-plan ul.sp-plan__more { gap: 9px; margin-top: 12px; padding-top: 0; border-top: 0; }
+.sp-plan__more li { align-items: flex-start; font-size: 13.5px; line-height: 19px; color: var(--body); }
+.sp-plan__more li .i { width: 15px; height: 15px; margin-top: 2px; color: var(--green); }

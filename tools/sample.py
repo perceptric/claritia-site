@@ -315,8 +315,16 @@ PLANS = [
     ("Scale", "For teams with large lists", 399, 319, ["200,000 emails/month", "15,000 AI credits/month", "Unlimited form submissions", "50 social accounts", "Unlimited teammates"], False),
 ]
 
+# What each plan adds on top of the one before it (tools/pricing.py has every feature).
+PLAN_PLUS = [
+    ("What you get", ["Forms, social posts, email and landing pages", "Claritia AI writes in your brand", "840 form templates", "Use it from Claude or ChatGPT"]),
+    ("Everything in the trial, plus", ["Your brand on every form", "No Claritia badge on forms", "Send leads to HubSpot and 10 more CRMs", "Alerts in Slack, Teams or Discord", "Take payments and e-signatures"]),
+    ("Everything in Growth, plus", ["Emails from your own domain", "Your own link tracking domain", "Inbox health report", "Send each lead to the right person"]),
+    ("Everything in Pro, plus", ["Your own domain for forms", "Salesforce two-way sync", "See where people drop off", "Save half-finished answers", "Chat help"]),
+]
 
-PLAN_ICONS = [("Forms, social", "layers"), ("email", "mail"), ("AI", "spark"), ("form submission", "form"), ("social account", "social"), ("teammate", "users"),
+
+PLAN_ICONS = [("Forms, social", "layers"), ("Claude", "link"), ("payment", "heart"), ("Alerts", "bell"), ("right person", "flow"), ("drop off", "chart"), ("half-finished", "list"), ("templates", "grid"), ("email", "mail"), ("AI", "spark"), ("form submission", "form"), ("social account", "social"), ("teammate", "users"),
               ("account manager", "users"), ("API", "link"), ("badge", "shield"), ("CRM", "link"), ("Slack", "chat"), ("Chat help", "chat"),
               ("Signature", "pen"), ("brand", "pen"), ("domain", "globe"), ("Inbox health", "chart"), ("Drop-off", "chart"), ("Route", "flow"),
               ("Partial", "list"), ("Salesforce", "repost")]
@@ -333,7 +341,9 @@ def pricing() -> str:
 <p class="sp-plan__price"><b data-m="${m}" data-y="${y}">${m}</b><span>{"/month" if m else "for 30 days"}</span></p>
 <a class="btn {"btn--primary" if top else "btn--outline"} sp-plan__go" href="{SIGNUP}">Start free trial</a>
 <ul>{"".join(f'<li><span class="sp-plan__ic sp-plan__ic--{plan_icon(x)}">{i(plan_icon(x))}</span>{x}</li>' for x in lines)}</ul>
-</div>""" for name, who, m, y, lines, top in PLANS)
+<p class="sp-plan__plus">{plus[0]}</p>
+<ul class="sp-plan__more">{"".join(f'<li>{i("check")}{x}</li>' for x in plus[1])}</ul>
+</div>""" for (name, who, m, y, lines, top), plus in zip(PLANS, PLAN_PLUS))
     return f"""<section class="sp-sec sp-sec--bg" id="pricing" aria-labelledby="price-h">
 <div class="sp-frame">
 <div class="sp-head sp-head--c">
@@ -433,7 +443,7 @@ MAIN = f"""{ICONS}
 
 TITLE = "Claritia: The Agentic Marketing Platform"
 DESC = "One platform for all Email, Social, Forms and Campaigns. Plan, write, post and send every piece from one workspace."
-CSS = '<link rel="stylesheet" href="/assets/sample.css?v=9">\n<link rel="stylesheet" href="/assets/ui-art.css?v=5">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=6">\n'
+CSS = '<link rel="stylesheet" href="/assets/sample.css?v=10">\n<link rel="stylesheet" href="/assets/ui-art.css?v=5">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=6">\n'
 JS = '<script src="/assets/sample.js?v=6" defer></script>\n'
 
 def main() -> None:

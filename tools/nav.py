@@ -63,10 +63,10 @@ ARROW = '<svg class="i" aria-hidden="true"><use href="#arrow"/></svg>'
 
 # ---------- Platform: the product pages, (name, icon, page, one line) ----------
 PLATFORM = [
-    ("Campaigns", "n-flag", "/platform/campaigns", "Plan every launch, end to end"),
-    ("Email", "n-mail", "/platform/email", "Workflows and sends in your brand"),
-    ("Social", "n-social", "/platform/social", "Draft, schedule and answer every post"),
-    ("Forms and pages", "n-form", "/platform/forms", "Turn visitors into leads"),
+    ("Campaigns", "n-flag", "/platform/campaigns", "Your whole launch, planned in minutes"),
+    ("Email", "n-mail", "/platform/email", "On-brand emails from one prompt"),
+    ("Social", "n-social", "/platform/social", "Run every social account in one place"),
+    ("Forms and pages", "n-form", "/platform/forms", "Forms that turn visitors into leads"),
 ]
 TIA = ("Claritia AI", "/platform/ai")
 
@@ -91,15 +91,12 @@ def tmpl_fallback(slug: str) -> str | None:
 
 
 def platform_panel() -> str:
-    """Laid out like Quotient's: the Claritia AI card on the left, the product pages with one line each on the right."""
-    rows = "".join(f'<a class="pitem pitem--big" href="{p}"><span class="ptile">{i(ic)}</span><span><b>{esc(n)}</b><small>{esc(s)}</small></span></a>'
-                   for n, ic, p, s in PLATFORM if exists(p))
-    tia = go(TIA[1], "/#demo")
-    mcp = go("/platform/mcp", "/#mcp")
-    card = f"""<div class="pcol pcol--tia">
-<a class="tia-card" href="{tia}"><span class="tia-card__mark">{i("n-spark")}</span><b>Claritia AI</b><span>It knows your brand, plans your campaigns and writes every email, post and form.</span><em>See what it does{ARROW}</em></a>
-<a class="pitem" href="{mcp}"><span class="ptile">{i("n-plug")}</span>Use Claritia from Claude or ChatGPT</a></div>"""
-    return f'<div class="nav__panel nav__panel--plat"><div class="pcols">{card}<div class="pgrid">{rows}</div></div></div>'
+    """A plain dropdown: Claritia AI, each product page and the MCP server, one line each."""
+    rows = [("Claritia AI", "n-spark", go(TIA[1], "/#demo"), "Your AI marketing teammate")]
+    rows += [(n, ic, p, s) for n, ic, p, s in PLATFORM if exists(p)]
+    rows.append(("Claude and ChatGPT", "n-plug", go("/platform/mcp", "/#mcp"), "Use Claritia from your AI chat"))
+    items = "".join(f'<a class="menu__item" href="{h}"><span class="itile">{i(ic)}</span><span><b>{esc(n)}</b><small>{esc(s)}</small></span></a>' for n, ic, h, s in rows)
+    return f'<div class="nav__panel nav__panel--plat2"><div class="menu menu--one">{items}</div></div>'
 
 
 def solutions_panel() -> str:
