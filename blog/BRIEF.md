@@ -39,7 +39,20 @@ images, no footnotes, no nested lists).
 
 ## Writing rules (strict)
 
-- Plain words, 9th grade reading level. Short sentences. Active voice.
+- Plain words, 9th grade reading level. Active voice.
+- Warm, friendly and helpful, like an expert helping a smart beginner. The reader should feel welcome and respected,
+  and never lectured or rushed.
+- Use contractions (you're, it's, don't). Mix short and longer sentences, so the writing flows and explains why.
+- Give every tip a reason in the same or next sentence: "Put easy questions first, so people build momentum before
+  the harder ones." Never write two or more bare commands in a row ("Start easy. Keep it short.").
+- Offer advice gently with "try", "it helps to", "a good rule is" or "you'll usually want". Keep firm wording for
+  steps that truly must happen.
+- Keep linking words such as "so", "that way", "for example" and "here's why". Cut stiff ones such as "Furthermore"
+  and "Moreover".
+- Keep honest hedges ("usually", "often", "in most cases") when they're true.
+- Say kindly when a step is tricky or slow, and describe mistakes with care ("It's easy to…", "A common slip is…").
+- Open with what the reader will gain. End with one helpful next step and a friendly closing line.
+- Before you finish, reread the post as a new reader. Rewrite any line that sounds cold, bossy or scolding.
 - Never write "not X, but Y", "not X, Y" or "X, not Y" constructions. Never use lists or phrases of exactly three
   items in a row for rhythm ("fast, simple and cheap"); two or four items are fine when they're real.
 - Never use the word "quietly". No hype words: "game-changer", "seamless", "robust", "revolutionize", "unlock",
