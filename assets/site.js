@@ -244,8 +244,9 @@
   var to = function (el) {
     var snap = !glide.classList.contains("is-on");
     if (snap) glide.style.transition = "none";
-    glide.style.width = el.offsetWidth + "px";
-    glide.style.transform = "translate(" + el.offsetLeft + "px, " + el.offsetTop + "px)";
+    var base = (glide.offsetParent || document.body).getBoundingClientRect(), r = el.getBoundingClientRect();
+    glide.style.width = r.width + "px";
+    glide.style.transform = "translate(" + (r.left - base.left) + "px, " + (r.top - base.top) + "px)";
     if (snap) { void glide.offsetWidth; glide.style.transition = ""; }
     glide.classList.add("is-on");
   };
