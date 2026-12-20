@@ -17,7 +17,7 @@ ROOT = shell.ROOT
 # (folder, data file, the first word of the breadcrumb)
 SECTIONS = [("platform", "pages.json", "Platform"), ("solutions", "solutions.json", "Solutions"), ("compare", "compare.json", "Compare")]
 DATA = {folder: json.loads((ROOT / "tools" / src).read_text()) for folder, src, _ in SECTIONS}
-CSS = ('<link rel="stylesheet" href="/assets/sample.css?v=12">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=5">\n'
+CSS = ('<link rel="stylesheet" href="/assets/sample.css?v=14">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=5">\n'
        '<link rel="stylesheet" href="/assets/pages.css?v=11">\n<link rel="stylesheet" href="/assets/ui-art.css?v=6">\n')
 JS = '<script src="/assets/sample.js?v=5" defer></script>\n'
 i, lg, tag = sample.i, sample.lg, sample.tag

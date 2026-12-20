@@ -147,14 +147,17 @@ def strip() -> str:
     extra = [("linkedin.svg", "LinkedIn", None), ("instagram.svg", "Instagram", None), ("x.svg", "X", None), ("facebook.svg", "Facebook", None)]
     extra += [(f"{n}.svg", label, "/platform/mcp/") for n, label in AGENTS]
     every = extra + tools
-    half = (len(every) + 1) // 2
+    rows = 4
+    size = -(-len(every) // rows)
     def row(items, cls):
-        chips = "".join((f'<a class="sp-chip2" href="{h}">' if h else '<span class="sp-chip2">') + f'<img src="/assets/logos/{l}" alt="" width="22" height="22" loading="lazy">{n}' + ("</a>" if h else "</span>") for l, n, h in items)
+        chips = "".join((f'<a class="sp-chip2" href="{h}" title="{n}">' if h else f'<span class="sp-chip2" title="{n}">') + f'<img src="/assets/logos/{l}" alt="{n}" width="30" height="30" loading="lazy">' + ("</a>" if h else "</span>") for l, n, h in items)
         return f'<div class="sp-marq {cls}"><div class="sp-marq__t">{chips}</div><div class="sp-marq__t" aria-hidden="true">{chips}</div></div>'
     return f"""<section class="sp-stack" aria-labelledby="stack-h">
 <div class="sp-frame"><h2 class="sp-h2 sp-stack__h" id="stack-h">Works with <span class="sp-tone">the tools you already use</span></h2></div>
-{row(every[:half], "")}
-{row(every[half:], "sp-marq--rev")}
+{row(every[:size], "")}
+{row(every[size:size * 2], "sp-marq--rev")}
+{row(every[size * 2:size * 3], "")}
+{row(every[size * 3:], "sp-marq--rev")}
 <p class="sp-cta"><a class="btn btn--outline" href="/integrations/">See all integrations{i("arrow")}</a></p>
 </section>"""
 
@@ -433,7 +436,7 @@ MAIN = f"""{ICONS}
 
 TITLE = "Claritia: The Agentic Marketing Platform"
 DESC = "One platform for all Email, Social, Forms and Campaigns. Plan, write, post and send every piece from one workspace."
-CSS = '<link rel="stylesheet" href="/assets/sample.css?v=12">\n<link rel="stylesheet" href="/assets/ui-art.css?v=6">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=6">\n'
+CSS = '<link rel="stylesheet" href="/assets/sample.css?v=14">\n<link rel="stylesheet" href="/assets/ui-art.css?v=6">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=6">\n'
 JS = '<script src="/assets/sample.js?v=6" defer></script>\n'
 
 def main() -> None:
