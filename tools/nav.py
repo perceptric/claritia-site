@@ -230,6 +230,7 @@ def footer() -> str:
     res = [("Blog", "/blog"), ("Form templates", "/templates"), ("MCP server", go("/platform/mcp", "#mcp")),
            ("llms.txt", "/llms.txt"), ("Pricing.md", "/pricing.md"), ("Sign in", SIGNIN)]
     company = [("Pricing", "/pricing"), ("Questions", "#faq"), ("Book a demo", DEMO), ("Privacy", "/privacy"), ("Terms", "/terms")]
+    word = "".join(f'<span style="--i:{n}">{ch}</span>' for n, ch in enumerate("Claritia"))
     sales = "mailto:hello@tryclaritia.com?subject=Sales"
     support = "mailto:hello@tryclaritia.com?subject=Support"
     return f"""<footer class="site-footer">
@@ -238,6 +239,8 @@ def footer() -> str:
       <div class="site-footer__brand">
         <a class="logo" href="/" aria-label="Claritia home"><svg aria-hidden="true"><use href="#mark"/></svg>Claritia</a>
         <p>Email, social, forms and campaigns, in one workspace</p>
+        <div class="site-footer__figure" aria-hidden="true"></div>
+        <p class="site-footer__slot" aria-hidden="true"></p>
       </div>
 {col("Platform", plat)}
 {col("Integrations", ix, ("See all 65", "/integrations"))}
@@ -248,7 +251,7 @@ def footer() -> str:
       <span>&copy; 2026 Perceptric. Claritia is a Perceptric product.</span>
       <div class="site-footer__contact"><span>Contact us:</span><a class="site-footer__pill" href="{sales}">{i("n-mail")}Sales</a><a class="site-footer__pill" href="{support}">{i("n-help")}Support</a></div>
     </div>
-    <p class="site-footer__word" aria-hidden="true">Claritia</p>
+    <p class="site-footer__word" aria-hidden="true">{word}</p>
   </div>
 </footer>"""
 

@@ -2,8 +2,13 @@
 
 - After making changes, always commit and push to `main`. OVH auto-deploys from `main`.
   (Standing instruction from the owner.)
-- The site is static HTML, CSS and a little plain JavaScript. No build step, no library. Every section
-  must stay readable and usable when JavaScript or motion is off.
+- The site is static HTML, CSS and plain JavaScript, with no build step. Motion is welcome: use it to show
+  how things work, and keep it smooth (transform and opacity, eased, short staggers). Every section must still
+  stay readable and usable when JavaScript or motion is off, so put hidden starting states under `.js` or a
+  class the script adds, and wrap movement in `prefers-reduced-motion: no-preference`.
+- One library is allowed: the Hairline engine (`assets/hairline/kernel.js`, MIT, from lucasmarkes/hairline),
+  copied in as one file and never edited. It draws the Slot figure in the footer (`assets/hairline/slot.js`),
+  and `site.js` loads both only when the footer comes near on screens over 900px. Ask before adding another.
 - The look follows `BRAND.md` and the Claritia design system (https://claude.ai/artifact/2ZKbX3ATfS3Fr7LnEVTUkA).
 - The header, phone menu and footer are written into `index.html` by `tools/nav.py` (edit the menus there).
   `tools/sample.py` builds the home page around them. `tools/shell.py` copies them into every generated page, so after changing

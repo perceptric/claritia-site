@@ -840,3 +840,52 @@ button.tabb { cursor: pointer; }
 /* Solutions menu: an icon on every link */
 .nav__panel--sol .mcol > a, .nav__panel--sol .mlinks2 a { display: flex; align-items: center; gap: 10px; }
 .nav__panel--sol .mcol > a .i, .nav__panel--sol .mlinks2 a .i { flex: none; width: 18px; height: 18px; color: var(--green-strong, #0c8c5e); }
+
+/* ---------- Motion: nav glide, menu open, footer reveal, wordmark rise, Slot figure ----------
+   Every hidden starting state sits under .js and a class the script adds, so the page reads
+   with scripts off. Reduced motion keeps the end states and drops the movement. */
+
+/* Nav: one soft pill glides between items, in place of each item lighting up on its own */
+.nav { position: relative; isolation: isolate; }
+.nav__glide { position: absolute; left: 0; top: 0; z-index: -1; height: 36px; border-radius: var(--r-pill); background: var(--hover); opacity: 0; pointer-events: none; transition: transform 340ms var(--ease-out), width 340ms var(--ease-out), opacity 160ms var(--ease); }
+.nav__glide.is-on { opacity: 1; }
+.nav.has-glide .nav__link:hover, .nav.has-glide .nav__trigger:hover, .nav.has-glide .nav__group.is-open .nav__trigger { background: transparent; }
+
+/* Menus: panels grow from their trigger, rows ease in one after another */
+.nav__panel { transform-origin: 50% 0; }
+@media (prefers-reduced-motion: no-preference) {
+  .nav__panel { transform: translate(-50%, -6px) scale(.97); transition: opacity 200ms var(--ease-out), transform 260ms var(--ease-out), visibility 200ms; }
+  .nav__group.is-open .nav__panel, .nav__group:focus-within .nav__panel { transform: translate(-50%, 0) scale(1); }
+  .js .nav__panel a { opacity: 0; transform: translateY(4px); transition: opacity 240ms var(--ease-out), transform 300ms var(--ease-out), background-color var(--fast) var(--ease); }
+  .js .nav__group.is-open .nav__panel a, .js .nav__group:focus-within .nav__panel a { opacity: 1; transform: none; transition-delay: calc(var(--i, 0) * 28ms + 40ms), calc(var(--i, 0) * 28ms + 40ms), 0ms; }
+  .nav__panel .itile { transition: transform 260ms var(--ease-out); }
+  .nav__panel a:hover .itile { transform: translateY(-1px) scale(1.06); }
+}
+
+/* Footer: links draw an underline on hover */
+.site-footer li a { background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; padding-bottom: 2px; transition: color var(--fast) var(--ease), background-size 320ms var(--ease-out); }
+.site-footer li a:hover { background-size: 100% 1px; }
+
+/* Footer: columns ease in one after another the first time the footer shows */
+@media (prefers-reduced-motion: no-preference) {
+  .site-footer.fx .site-footer__brand, .site-footer.fx .site-footer__col { opacity: 0; transform: translateY(12px); transition: opacity 600ms var(--ease-out), transform 700ms var(--ease-out); }
+  .site-footer.fx .site-footer__col:nth-child(2) { transition-delay: 70ms; }
+  .site-footer.fx .site-footer__col:nth-child(3) { transition-delay: 140ms; }
+  .site-footer.fx .site-footer__col:nth-child(4) { transition-delay: 210ms; }
+  .site-footer.fx .site-footer__col:nth-child(5) { transition-delay: 280ms; }
+  .site-footer.fx.is-in .site-footer__brand, .site-footer.fx.is-in .site-footer__col { opacity: 1; transform: none; }
+
+  /* The big wordmark rises out of the floor, letter by letter, and each letter lifts under the pointer */
+  .site-footer__word span { display: inline-block; transition: transform 900ms var(--ease-out), color 400ms var(--ease); transition-delay: calc(var(--i) * 55ms); }
+  .site-footer.fx .site-footer__word span { transform: translateY(70%); }
+  .site-footer.fx.is-word .site-footer__word span { transform: none; }
+  .site-footer.fx.is-word.is-settled .site-footer__word span { transition-delay: 0ms; transition-duration: 420ms; }
+  .site-footer.fx.is-word.is-settled .site-footer__word span:hover { transform: translateY(-6%); color: rgba(255, 255, 255, .09); }
+}
+
+/* Footer: the Slot figure, drawn with Hairline (assets/hairline), on screens wide enough for a pointer */
+.site-footer__figure, .site-footer__slot { display: none; }
+@media (min-width: 901px) {
+  .js .site-footer__figure { display: block; width: 260px; margin: 18px 0 0 -22px; cursor: pointer; --hairline-plate: var(--dark); --hairline-hi: var(--green-300); --hairline-edge: #8c8c84; --hairline-mid: #5c5c55; --hairline-lo: #3d3d38; --hairline-stroke: 1; }
+  .js .site-footer__slot { display: block; min-height: 20px; margin-top: 2px; font-size: 13px; line-height: 20px; color: var(--dark-body); font-variant-numeric: tabular-nums; }
+}

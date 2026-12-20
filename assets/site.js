@@ -1,4 +1,5 @@
-// Header menus, the phone menu, scroll reveals and the pricing switch. No library.
+// Header menus, the phone menu, scroll reveals, the pricing switch and the nav and footer motion. No library
+// beyond the Hairline engine in assets/hairline, which loads only when the footer comes near.
 (function () {
   // Scroll reveals. These run first and mark the page with rv-on; without it, a timer in the head shows everything.
   var reveals = document.querySelectorAll(".reveal");
@@ -227,5 +228,95 @@
         tail = c + tail;
       }
     }
+  });
+})();
+
+// Nav glide: one soft pill follows the pointer between items, and rests on an open menu's trigger.
+(function () {
+  var list = document.querySelector(".site-header .nav");
+  if (!list || !window.matchMedia("(hover: hover)").matches) return;
+  var glide = document.createElement("span");
+  glide.className = "nav__glide";
+  glide.setAttribute("aria-hidden", "true");
+  list.appendChild(glide);
+  list.classList.add("has-glide");
+  var items = Array.prototype.slice.call(list.querySelectorAll(".nav__link, .nav__trigger"));
+  var to = function (el) {
+    var snap = !glide.classList.contains("is-on");
+    if (snap) glide.style.transition = "none";
+    glide.style.width = el.offsetWidth + "px";
+    glide.style.transform = "translate(" + el.offsetLeft + "px, " + el.offsetTop + "px)";
+    if (snap) { void glide.offsetWidth; glide.style.transition = ""; }
+    glide.classList.add("is-on");
+  };
+  var rest = function () {
+    var open = list.querySelector(".nav__group.is-open .nav__trigger");
+    if (open) to(open); else glide.classList.remove("is-on");
+  };
+  items.forEach(function (el) {
+    el.addEventListener("mouseenter", function () { to(el); });
+    el.addEventListener("focus", function () { if (el.matches(":focus-visible")) to(el); });
+  });
+  list.addEventListener("mouseleave", function () { setTimeout(rest, 0); });
+  list.addEventListener("focusout", function () { setTimeout(function () { if (!list.contains(document.activeElement)) rest(); }, 0); });
+  document.addEventListener("click", function () { setTimeout(rest, 0); });
+  // Menu rows ease in one after another: each row learns its place.
+  list.querySelectorAll(".nav__panel").forEach(function (panel) {
+    panel.querySelectorAll("a").forEach(function (a, n) { a.style.setProperty("--i", Math.min(n, 10)); });
+  });
+})();
+
+// Footer: columns and the wordmark rise in once, and the Slot figure loads when the footer comes near.
+(function () {
+  var foot = document.querySelector(".site-footer");
+  if (!foot || !("IntersectionObserver" in window)) return;
+  foot.classList.add("fx");
+  var word = foot.querySelector(".site-footer__word");
+  var once = function (el, margin, fn) {
+    var io = new IntersectionObserver(function (es) {
+      if (!es.some(function (e) { return e.isIntersecting; })) return;
+      io.disconnect();
+      fn();
+    }, { rootMargin: margin });
+    io.observe(el);
+  };
+  once(foot, "0px 0px -10% 0px", function () { foot.classList.add("is-in"); });
+  if (word) once(word, "0px 0px -5% 0px", function () {
+    foot.classList.add("is-word");
+    setTimeout(function () { foot.classList.add("is-settled"); }, 1400);
+  });
+
+  var host = foot.querySelector(".site-footer__figure");
+  if (!host || !window.matchMedia("(min-width: 901px)").matches) return;
+  var cap = foot.querySelector(".site-footer__slot");
+  var say = function (v) {
+    if (!cap) return;
+    var p = String(v).split(" ");
+    var day = function (d) { return d.charAt(0).toUpperCase() + d.slice(1); };
+    cap.textContent = v === "rest" ? "Booked for Tue at 11:00" : "Book " + day(p[0]) + " at " + p[1];
+  };
+  once(host, "400px 0px", function () {
+    window.hairline = function (figure) {
+      var HL = window.HL;
+      HL.inject(document);
+      host.setAttribute("data-hairline", figure.name);
+      var svg = HL.mk("svg", { viewBox: "0 0 400 320", "aria-hidden": "true" }, host);
+      var text = "";
+      var read = { get textContent() { return text; }, set textContent(v) { text = String(v); say(text); } };
+      figure.mount({ stage: host, svg: svg, read: read }, figure.range[1]);
+      // One lap the first time it shows, so the figure says what it does; a real pointer takes over at once.
+      if (figure.tour) {
+        var lap = HL.tour(host, figure.tour, function (n) { if (n === figure.tour.length - 1 && lap) lap.stop(); });
+      }
+    };
+    var k = document.createElement("script");
+    k.src = "/assets/hairline/kernel.js?v=1";
+    k.onload = function () {
+      var f = document.createElement("script");
+      f.type = "module";
+      f.src = "/assets/hairline/slot.js?v=1";
+      document.head.appendChild(f);
+    };
+    document.head.appendChild(k);
   });
 })();
