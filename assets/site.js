@@ -267,49 +267,98 @@
   });
 })();
 
-// Footer: columns and the wordmark rise in once, and the Slot figure loads when the footer comes near.
+// Footer and the Try-for-free band: things rise in once when they first show, and the Slot figure
+// loads when either comes near. Everything here waits for IntersectionObserver; without it, nothing hides.
 (function () {
-  var foot = document.querySelector(".site-footer");
-  if (!foot || !("IntersectionObserver" in window)) return;
-  foot.classList.add("fx");
-  var word = foot.querySelector(".site-footer__word");
+  if (!("IntersectionObserver" in window)) return;
+  var still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var once = function (el, margin, fn) {
-    var io = new IntersectionObserver(function (es) {
-      if (!es.some(function (e) { return e.isIntersecting; })) return;
+    var done = false, ticking = false;
+    var go = function () {
+      if (done) return;
+      done = true;
       io.disconnect();
+      window.removeEventListener("scroll", onScroll);
       fn();
+    };
+    var io = new IntersectionObserver(function (es) {
+      if (es.some(function (e) { return e.isIntersecting; })) go();
     }, { rootMargin: margin });
+    // A jump past it (a link to the footer, the End key) never crosses into view, so the page checks on scroll too.
+    var onScroll = function () {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(function () { ticking = false; if (el.getBoundingClientRect().top < window.innerHeight) go(); });
+    };
     io.observe(el);
+    window.addEventListener("scroll", onScroll, { passive: true });
   };
-  once(foot, "0px 0px -10% 0px", function () { foot.classList.add("is-in"); });
-  if (word) once(word, "0px 0px -5% 0px", function () {
-    foot.classList.add("is-word");
-    setTimeout(function () { foot.classList.add("is-settled"); }, 1400);
-  });
 
-  var host = foot.querySelector(".site-footer__figure");
-  if (!host || !window.matchMedia("(min-width: 901px)").matches) return;
-  var cap = foot.querySelector(".site-footer__slot");
-  var say = function (v) {
+  // The footer: columns, then the big wordmark letter by letter.
+  var foot = document.querySelector(".site-footer");
+  if (foot) {
+    foot.classList.add("fx");
+    once(foot, "0px 0px -10% 0px", function () { foot.classList.add("is-in"); });
+    var word = foot.querySelector(".site-footer__word");
+    if (word) once(word, "0px 0px -5% 0px", function () {
+      foot.classList.add("is-word");
+      setTimeout(function () { foot.classList.add("is-settled"); }, 1400);
+    });
+  }
+
+  // The band: text and cards ease in, and the numbers count up to what they say.
+  var band = document.querySelector(".sp-end");
+  if (band) {
+    band.classList.add("fx");
+    once(band, "0px 0px -12% 0px", function () {
+      band.classList.add("is-in");
+      setTimeout(function () { band.classList.add("is-settled"); }, 1200);
+      if (still) return;
+      band.querySelectorAll("[data-countup]").forEach(function (el) {
+        var to = parseInt(el.textContent, 10), t0 = null;
+        if (!(to > 0)) return;
+        var step = function (now) {
+          if (t0 === null) t0 = now;
+          var k = Math.min(1, (now - t0) / 1100), e = 1 - Math.pow(1 - k, 3);
+          el.textContent = String(Math.round(to * e));
+          if (k < 1) requestAnimationFrame(step);
+        };
+        el.textContent = "0";
+        setTimeout(function () { requestAnimationFrame(step); }, 300);
+      });
+    });
+  }
+
+  // The Slot figure, drawn with Hairline into every [data-slot-figure] that is showing.
+  var hosts = Array.prototype.slice.call(document.querySelectorAll("[data-slot-figure]")).filter(function (h) {
+    return h.getClientRects().length > 0; // laid out, so neither it nor a parent is hidden
+  });
+  if (!hosts.length) return;
+  var figure = null, waiting = [], loading = false;
+  var say = function (cap, v) {
     if (!cap) return;
     var p = String(v).split(" ");
     var day = function (d) { return d.charAt(0).toUpperCase() + d.slice(1); };
     cap.textContent = v === "rest" ? "Booked for Tue at 11:00" : "Book " + day(p[0]) + " at " + p[1];
   };
-  once(host, "400px 0px", function () {
-    window.hairline = function (figure) {
-      var HL = window.HL;
-      HL.inject(document);
-      host.setAttribute("data-hairline", figure.name);
-      var svg = HL.mk("svg", { viewBox: "0 0 400 320", "aria-hidden": "true" }, host);
-      var text = "";
-      var read = { get textContent() { return text; }, set textContent(v) { text = String(v); say(text); } };
-      figure.mount({ stage: host, svg: svg, read: read }, figure.range[1]);
-      // One lap the first time it shows, so the figure says what it does; a real pointer takes over at once.
-      if (figure.tour) {
-        var lap = HL.tour(host, figure.tour, function (n) { if (n === figure.tour.length - 1 && lap) lap.stop(); });
-      }
-    };
+  var draw = function (host) {
+    var HL = window.HL;
+    HL.inject(document);
+    host.setAttribute("data-hairline", figure.name);
+    var svg = HL.mk("svg", { viewBox: "0 0 400 320", "aria-hidden": "true" }, host);
+    var cap = host.parentNode.querySelector("[data-slot-caption]"), text = "";
+    var read = { get textContent() { return text; }, set textContent(v) { text = String(v); say(cap, text); } };
+    figure.mount({ stage: host, svg: svg, read: read }, figure.range[1]);
+    // One lap the first time it shows, so the figure says what it does; a real pointer takes over at once.
+    if (figure.tour) {
+      var lap = HL.tour(host, figure.tour, function (n) { if (n === figure.tour.length - 1 && lap) lap.stop(); });
+    }
+  };
+  // The figure's module runs once, however many hosts there are, so it hands its figure here and every host draws it.
+  window.hairline = function (f) { figure = f; waiting.forEach(draw); waiting = []; };
+  var load = function () {
+    if (loading) return;
+    loading = true;
     var k = document.createElement("script");
     k.src = "/assets/hairline/kernel.js?v=1";
     k.onload = function () {
@@ -319,5 +368,10 @@
       document.head.appendChild(f);
     };
     document.head.appendChild(k);
+  };
+  hosts.forEach(function (host) {
+    once(host, "400px 0px", function () {
+      if (figure) draw(host); else { waiting.push(host); load(); }
+    });
   });
 })();

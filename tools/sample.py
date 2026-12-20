@@ -409,7 +409,8 @@ def end() -> str:
 <h2 class="sp-h2" id="end-h">Try Claritia <span class="sp-tone">for free</span></h2>
 <p class="sp-lead">Create an account, add your website and ask for your first campaign. The first 30 days are free, with no card.</p>
 <p class="sp-cta sp-cta--left"><a class="btn btn--green btn--lg" href="{SIGNUP}">Start free trial{i("arrow")}</a><a class="btn sp-btn-dark btn--lg" href="{DEMO}">Book a demo</a></p>
-<div class="sp-endstats"><p><span>Form templates</span><b>840</b></p><p><span>Integrations</span><b>65</b></p><p><span>Channels</span><b>5</b></p></div>
+<div class="sp-endstats"><p><span>Form templates</span><b data-countup>840</b></p><p><span>Integrations</span><b data-countup>65</b></p><p><span>Channels</span><b data-countup>5</b></p></div>
+<div class="sp-end__fig" aria-hidden="true"><div class="sp-end__figure" data-slot-figure></div><p class="sp-end__slot" data-slot-caption></p></div>
 </div>
 <ul class="sp-endlist">
 <li><em class="sp-endlist__ic"><svg class="i" aria-hidden="true"><use href="#n-users"/></svg></em><span><b>Your whole team</b>Unlimited teammates on every plan</span></li>

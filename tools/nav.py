@@ -239,8 +239,8 @@ def footer() -> str:
       <div class="site-footer__brand">
         <a class="logo" href="/" aria-label="Claritia home"><svg aria-hidden="true"><use href="#mark"/></svg>Claritia</a>
         <p>Email, social, forms and campaigns, in one workspace</p>
-        <div class="site-footer__figure" aria-hidden="true"></div>
-        <p class="site-footer__slot" aria-hidden="true"></p>
+        <div class="site-footer__figure" data-slot-figure aria-hidden="true"></div>
+        <p class="site-footer__slot" data-slot-caption aria-hidden="true"></p>
       </div>
 {col("Platform", plat)}
 {col("Integrations", ix, ("See all 65", "/integrations"))}
