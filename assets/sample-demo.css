@@ -50,14 +50,14 @@
 .k-mark svg { width: 22px; height: 22px; margin-bottom: 10px; }
 .k-ri { display: grid; place-items: center; width: 30px; height: 30px; border-radius: var(--r-sm); color: var(--faint); }
 .k-ri.is-on { background: var(--surface); color: var(--ink); box-shadow: var(--sh-chip); }
-.k-me { display: grid; place-items: center; width: 26px; height: 26px; margin-top: auto; border-radius: 50%; background: var(--ink); color: #fff; font-size: 10px; font-weight: 600; }
+.k-me { display: grid; place-items: center; width: 26px; height: 26px; margin-top: auto; border-radius: 50%; background: var(--ink); color: #fff; font-size: 11px; font-weight: 600; }
 .k-main { display: flex; flex-direction: column; min-width: 0; margin: 8px 8px 8px 0; border-radius: var(--r-md); background: var(--surface); box-shadow: 0 0 0 1px rgba(0,0,0,.05); overflow: hidden; }
 .k-top { position: relative; display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 12px 0 16px; border-bottom: 1px solid var(--line-light); }
 .k-crumb { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: var(--meta); }
 .k-crumb b { color: var(--ink); font-weight: 500; }
 .js .k-top .k-crumb[data-at] { position: absolute; left: 16px; max-width: 55%; }
 .k-search { display: inline-flex; align-items: center; gap: 6px; height: 28px; padding: 0 8px; border-radius: var(--r-sm); box-shadow: inset 0 0 0 1px var(--line); color: var(--meta); white-space: nowrap; }
-.k-search kbd { margin-left: 18px; font: inherit; font-size: 11px; color: var(--faint); }
+.k-search kbd { margin-left: 18px; font: inherit; font-size: 11px; color: var(--meta); }
 .k-newchat { display: inline-flex; align-items: center; gap: 5px; height: 28px; padding: 0 10px; border-radius: var(--r-sm); background: var(--btn); color: #fff; font-weight: 500; white-space: nowrap; }
 .k-body { position: relative; flex: 1 1 auto; min-height: 0; display: grid; }
 .k-view { grid-area: 1 / 1; min-width: 0; min-height: 0; overflow: hidden; }
@@ -84,7 +84,7 @@
 .k-say { color: var(--text); line-height: 20px; }
 .k-in { margin: 0 10px 10px; padding: 10px 10px 8px 12px; border-radius: 14px; box-shadow: 0 0 0 1px rgba(0,0,0,.1), 0 6px 16px -6px rgba(0,0,0,.1); }
 .k-in__line { min-height: 36px; color: var(--ink); }
-.k-in__ph { color: var(--faint); }
+.k-in__ph { color: var(--meta); }
 .k-in__t:not(:empty) + .k-in__ph { display: none; }
 .k-in__t.on:not(:empty)::after { content: ""; display: inline-block; width: 1.5px; height: 14px; margin-left: 1px; vertical-align: -2px; background: var(--ink); animation: k-blink .9s steps(1) infinite; }
 @keyframes k-blink { 50% { opacity: 0; } }
@@ -235,7 +235,7 @@
 .k-day > p { font-size: 11px; color: var(--meta); }
 .k-day.is-today > p { color: var(--green-strong); font-weight: 600; }
 .k-post { display: flex; flex-direction: column; gap: 3px; padding: 6px; border-radius: 6px; background: #fff; box-shadow: var(--sh-chip); font-size: 11px; line-height: 14px; color: var(--ink); min-width: 0; }
-.k-post em { font-style: normal; color: var(--meta); font-size: 10px; }
+.k-post em { font-style: normal; color: var(--meta); font-size: 11px; }
 .k-post .k-lg, .k-post svg { width: 14px; height: 14px; }
 .k-post--old { opacity: .55; }
 .k-post--li { box-shadow: 0 0 0 1.5px var(--k-li), 0 6px 14px -6px rgba(10,102,194,.5); }
@@ -273,7 +273,7 @@
 .k-igtop b { font-size: 17px; font-weight: 600; letter-spacing: -.02em; font-style: italic; }
 .k-igtop span { display: flex; gap: 10px; }
 .k-igwho { display: flex; align-items: center; gap: 8px; padding: 4px 10px; font-size: 12px; }
-.k-igwho em { margin-left: auto; font-style: normal; color: var(--meta); font-size: 10px; }
+.k-igwho em { margin-left: auto; font-style: normal; color: var(--meta); font-size: 11px; }
 .k-ring { padding: 2px; border-radius: 50%; background: linear-gradient(45deg, #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5); }
 .k-ring .k-av { width: 24px; height: 24px; box-shadow: 0 0 0 2px #fff; font-size: 9px; }
 .k-igart { position: relative; height: 190px; padding: 16px 14px; background: var(--k-plum); color: #fff; }

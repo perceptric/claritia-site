@@ -175,7 +175,8 @@ h1 > br, h2 > br, h3 > br { display: none; }
 .btn--plain:hover { background: var(--hover); }
 .btn--green { background: var(--green-strong); color: #fff; box-shadow: var(--sh-green); }
 .btn--green:hover { background: var(--green-ink); }
-.btn--lg { height: 40px; padding: 0 18px; font-size: 15px; }
+.btn--lg { height: 44px; padding: 0 20px; font-size: 15px; }
+@media (pointer: coarse) { .btn { min-height: 44px; } }
 .btn svg { flex: none; }
 .nudge { display: inline-block; transition: transform var(--fast) var(--ease); }
 .btn:hover .nudge, .more:hover .nudge, .btn:hover .arr { transform: translateX(2px); }

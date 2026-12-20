@@ -78,7 +78,7 @@ WHO = "|".join(["Brands", "Founders", "Marketers", "Social Teams", "Email Market
 def hero() -> str:
     return f"""<section class="sp-hero" aria-labelledby="hero-h">
 <div class="sp-frame">
-<a class="sp-pill" href="#mcp"><span class="sp-pill__tag">MCP</span>Use Claritia from Claude, ChatGPT and Cursor{i("arrow")}</a>
+<a class="sp-pill" href="#mcp"><span class="sp-pill__tag">MCP</span><span class="sp-pill__long">Use Claritia from Claude, ChatGPT and Cursor</span><span class="sp-pill__short">Works in Claude and ChatGPT</span>{i("arrow")}</a>
 <h1 class="sp-h1" id="hero-h">The Agentic Marketing Platform for <span class="sp-green sp-rot"><span class="sp-rot__w" data-words="{ADJ}">Modern</span> <span class="sp-rot__w" data-words="{WHO}">Brands</span></span></h1>
 <p class="sp-lead">One platform for all Email, Social, Forms and Campaigns.</p>
 <p class="sp-cta"><a class="btn btn--primary btn--lg" href="{SIGNUP}">Start free trial{i("arrow")}</a><a class="btn btn--outline btn--lg" href="#demo">Watch the demo</a></p>
@@ -152,7 +152,7 @@ def strip() -> str:
         chips = "".join((f'<a class="sp-chip2" href="{h}">' if h else '<span class="sp-chip2">') + f'<img src="/assets/logos/{l}" alt="" width="22" height="22" loading="lazy">{n}' + ("</a>" if h else "</span>") for l, n, h in items)
         return f'<div class="sp-marq {cls}"><div class="sp-marq__t">{chips}</div><div class="sp-marq__t" aria-hidden="true">{chips}</div></div>'
     return f"""<section class="sp-stack" aria-labelledby="stack-h">
-<div class="sp-frame"><h2 class="sp-h2 sp-stack__h" id="stack-h">Work seamlessly <span class="sp-tone">with your tech stack</span></h2></div>
+<div class="sp-frame"><h2 class="sp-h2 sp-stack__h" id="stack-h">Works with <span class="sp-tone">the tools you already use</span></h2></div>
 {row(every[:half], "")}
 {row(every[half:], "sp-marq--rev")}
 <p class="sp-cta"><a class="btn btn--outline" href="/integrations/">See all integrations{i("arrow")}</a></p>
