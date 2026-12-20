@@ -391,9 +391,8 @@ html:not(.js) .sp-faq__a { display: block; }
   .js .sp-tour { height: calc(var(--steps) * 75vh + 100vh); }
   .js .sp-tour__stick { position: sticky; top: calc(var(--sp-head) + 16px); height: calc(100vh - var(--sp-head) - 32px); min-height: 600px; max-height: 780px; }
   .js .sp-tour__list { display: flex; flex-direction: column; justify-content: center; gap: 8px; width: 40%; height: 100%; }
-  .js .sp-step { position: relative; border-left: 1px solid var(--line-light); }
-  .js .sp-step::before { content: ""; position: absolute; left: -1px; top: 0; bottom: 0; width: 2px; background: var(--ink); opacity: 0; transition: opacity .3s ease; }
-  .js .sp-step.is-on::before { opacity: 1; }
+  .js .sp-step { border-left: 2px solid var(--line-light); transition: border-color .3s ease; }
+  .js .sp-step.is-on { border-left-color: var(--ink); }
     .js .sp-step__h { padding: 12px 0 12px 28px; font-size: 22px; line-height: 30px; letter-spacing: -.02em; color: var(--faint); cursor: pointer; transition: color .3s ease; }
   .js .sp-step__h:hover, .js .sp-step.is-on .sp-step__h { color: var(--ink); }
   .js .sp-step__h .i { display: none; }
