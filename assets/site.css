@@ -889,3 +889,8 @@ button.tabb { cursor: pointer; }
   .js .site-footer__figure { display: block; width: 260px; margin: 18px 0 0 -22px; cursor: pointer; --hairline-plate: var(--dark); --hairline-hi: var(--green-300); --hairline-edge: #8c8c84; --hairline-mid: #5c5c55; --hairline-lo: #3d3d38; --hairline-stroke: 1; }
   .js .site-footer__slot { display: block; min-height: 20px; margin-top: 2px; font-size: 13px; line-height: 20px; color: var(--dark-body); font-variant-numeric: tabular-nums; }
 }
+
+/* The Platform menu is narrow, so it opens centered under its own button; the wide menus stay centered under the bar */
+@media (min-width: 901px) {
+  .site-nav .nav__group:has(> .nav__panel--plat2) { position: relative; }
+}
