@@ -403,23 +403,18 @@ def faq() -> str:
 
 # ---------- The end ----------
 def end() -> str:
+    """The closing band: the offer on the left, the Slot figure turning in its orbit on the right."""
+    rings = "".join(f'<i class="sp-orbit sp-orbit--{n}"><i></i></i>' for n in (1, 2, 3))
     return f"""<section class="sp-sec sp-endsec" aria-labelledby="end-h">
 <div class="sp-frame"><div class="sp-end">
 <div class="sp-end__t">
-<h2 class="sp-h2" id="end-h">Try Claritia <span class="sp-tone">for free</span></h2>
-<p class="sp-lead">Create an account, add your website and ask for your first campaign. The first 30 days are free, with no card.</p>
+<h2 class="sp-h2" id="end-h">Try Claritia <span class="sp-tone">for free.</span></h2>
+<p class="sp-lead">Add your website and ask for your first campaign. The first 30 days are free, with no card.</p>
 <p class="sp-cta sp-cta--left"><a class="btn btn--green btn--lg" href="{SIGNUP}">Start free trial{i("arrow")}</a><a class="btn sp-btn-dark btn--lg" href="{DEMO}">Book a demo</a></p>
-<div class="sp-endstats"><p><span>Form templates</span><b data-countup>840</b></p><p><span>Integrations</span><b data-countup>65</b></p><p><span>Channels</span><b data-countup>5</b></p></div>
-<div class="sp-end__fig" aria-hidden="true"><div class="sp-end__figure" data-slot-figure></div><p class="sp-end__slot" data-slot-caption></p></div>
+<div class="sp-endstats"><p><span>Form templates</span><b data-countup>840</b></p><p><span>Integrations</span><b data-countup>65</b></p><p><span>Free trial</span><b data-countup>30 days</b></p></div>
 </div>
-<ul class="sp-endlist">
-<li><em class="sp-endlist__ic"><svg class="i" aria-hidden="true"><use href="#n-users"/></svg></em><span><b>Your whole team</b>Unlimited teammates on every plan</span></li>
-<li><em class="sp-endlist__ic"><svg class="i" aria-hidden="true"><use href="#n-spark"/></svg></em><span><b>Your brand, ready</b>Add your site and Claritia learns your look and voice</span></li>
-<li><em class="sp-endlist__ic"><svg class="i" aria-hidden="true"><use href="#n-layers"/></svg></em><span><b>Every channel</b>Email, social, forms and pages in one place</span></li>
-<li><em class="sp-endlist__ic"><svg class="i" aria-hidden="true"><use href="#n-check"/></svg></em><span><b>No card needed</b>30 days free, then pick a plan or walk away</span></li>
-</ul>
-</div>
-</div>
+<div class="sp-end__stage" aria-hidden="true"><div class="sp-end__orbits">{rings}</div><i class="sp-end__glow"></i><div class="sp-end__figure" data-slot-figure></div></div>
+</div></div>
 </section>"""
 
 
@@ -438,7 +433,7 @@ MAIN = f"""{ICONS}
 
 TITLE = "Claritia: The Agentic Marketing Platform"
 DESC = "One platform for all Email, Social, Forms and Campaigns. Plan, write, post and send every piece from one workspace."
-CSS = '<link rel="stylesheet" href="/assets/sample.css?v=11">\n<link rel="stylesheet" href="/assets/ui-art.css?v=6">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=6">\n'
+CSS = '<link rel="stylesheet" href="/assets/sample.css?v=12">\n<link rel="stylesheet" href="/assets/ui-art.css?v=6">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=6">\n'
 JS = '<script src="/assets/sample.js?v=6" defer></script>\n'
 
 def main() -> None:

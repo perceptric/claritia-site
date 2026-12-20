@@ -895,35 +895,3 @@ button.tabb { cursor: pointer; }
 @media (min-width: 901px) {
   .site-nav .nav__group:has(> .nav__panel--plat2) { position: relative; }
 }
-
-/* Try-for-free band: the Slot figure sits beside the buttons and numbers on screens wide enough for it */
-.sp-end__t { position: relative; }
-.sp-end__fig { display: none; }
-@media (min-width: 1260px) {
-  .js .sp-end__fig { display: block; position: absolute; right: -14px; bottom: -30px; width: 210px; }
-  .js .sp-end__figure { cursor: pointer; --hairline-plate: var(--dark); --hairline-hi: var(--green-300); --hairline-edge: #8c8c84; --hairline-mid: #5c5c55; --hairline-lo: #3d3d38; --hairline-stroke: 1; }
-  .sp-end__slot { margin-top: -18px; font-size: 13px; line-height: 20px; text-align: center; color: var(--dark-body); font-variant-numeric: tabular-nums; }
-}
-.sp-endstats b { font-variant-numeric: tabular-nums; }
-
-/* Try-for-free band: text rises in, cards slide in one after another, and cards lift under the pointer */
-.sp-endlist li { transition: transform 300ms var(--ease-out), background-color 200ms var(--ease), box-shadow 200ms var(--ease); }
-.sp-endlist li:hover { transform: translateY(-2px); background: rgba(255, 255, 255, .075); box-shadow: inset 0 0 0 1px rgba(148, 212, 183, .28); }
-.sp-endlist__ic { transition: transform 300ms var(--ease-out); }
-.sp-endlist li:hover .sp-endlist__ic { transform: scale(1.06) rotate(-4deg); }
-@media (prefers-reduced-motion: no-preference) {
-  .sp-end.fx .sp-end__t > *, .sp-end.fx .sp-endlist li { opacity: 0; transition: opacity 600ms var(--ease-out), transform 700ms var(--ease-out), background-color 200ms var(--ease), box-shadow 200ms var(--ease); }
-  .sp-end.fx .sp-end__t > * { transform: translateY(12px); }
-  .sp-end.fx .sp-endlist li { transform: translateX(18px); }
-  .sp-end.fx .sp-end__t > :nth-child(2) { transition-delay: 80ms; }
-  .sp-end.fx .sp-end__t > :nth-child(3) { transition-delay: 160ms; }
-  .sp-end.fx .sp-end__t > :nth-child(4) { transition-delay: 240ms; }
-  .sp-end.fx .sp-end__t > :nth-child(5) { transition-delay: 320ms; }
-  .sp-end.fx .sp-endlist li:nth-child(1) { transition-delay: 120ms; }
-  .sp-end.fx .sp-endlist li:nth-child(2) { transition-delay: 200ms; }
-  .sp-end.fx .sp-endlist li:nth-child(3) { transition-delay: 280ms; }
-  .sp-end.fx .sp-endlist li:nth-child(4) { transition-delay: 360ms; }
-  .sp-end.fx.is-in .sp-end__t > *, .sp-end.fx.is-in .sp-endlist li { opacity: 1; transform: none; }
-  .sp-end.fx.is-in.is-settled .sp-endlist li { transition-delay: 0ms; }
-  .sp-end.fx.is-in.is-settled .sp-endlist li:hover { transform: translateY(-2px); }
-}

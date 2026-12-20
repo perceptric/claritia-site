@@ -315,18 +315,42 @@
       setTimeout(function () { band.classList.add("is-settled"); }, 1200);
       if (still) return;
       band.querySelectorAll("[data-countup]").forEach(function (el) {
-        var to = parseInt(el.textContent, 10), t0 = null;
-        if (!(to > 0)) return;
+        var m = /^(\d+)(.*)$/.exec(el.textContent), t0 = null;
+        if (!m) return;
+        var to = Number(m[1]), rest = m[2];
         var step = function (now) {
           if (t0 === null) t0 = now;
           var k = Math.min(1, (now - t0) / 1100), e = 1 - Math.pow(1 - k, 3);
-          el.textContent = String(Math.round(to * e));
+          el.textContent = Math.round(to * e) + rest;
           if (k < 1) requestAnimationFrame(step);
         };
-        el.textContent = "0";
+        el.textContent = "0" + rest;
         setTimeout(function () { requestAnimationFrame(step); }, 300);
       });
     });
+  }
+
+  // The band's stage leans toward the pointer on a soft spring: the orbits tilt, the figure drifts a few pixels.
+  var stage = band && band.querySelector(".sp-end__stage");
+  if (stage && !still && window.matchMedia("(hover: hover)").matches) {
+    var orbits = stage.querySelector(".sp-end__orbits"), fig = stage.querySelector(".sp-end__figure");
+    var tx = 0, ty = 0, x = 0, y = 0, raf = 0;
+    var step = function () {
+      x += (tx - x) * 0.08; y += (ty - y) * 0.08;
+      orbits.style.setProperty("--ry", (x * 7).toFixed(2) + "deg");
+      orbits.style.setProperty("--tilt", (64 - y * 6).toFixed(2) + "deg");
+      fig.style.setProperty("--fx", (x * 8).toFixed(1) + "px");
+      fig.style.setProperty("--fy", (y * 6).toFixed(1) + "px");
+      raf = Math.abs(tx - x) + Math.abs(ty - y) > 0.001 ? requestAnimationFrame(step) : 0;
+    };
+    var kick = function () { if (!raf) raf = requestAnimationFrame(step); };
+    band.addEventListener("pointermove", function (e) {
+      var r = stage.getBoundingClientRect();
+      tx = Math.max(-1, Math.min(1, (e.clientX - r.left) / r.width * 2 - 1));
+      ty = Math.max(-1, Math.min(1, (e.clientY - r.top) / r.height * 2 - 1));
+      kick();
+    });
+    band.addEventListener("pointerleave", function () { tx = 0; ty = 0; kick(); });
   }
 
   // The Slot figure, drawn with Hairline into every [data-slot-figure] that is showing.

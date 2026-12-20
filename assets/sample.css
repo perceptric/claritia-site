@@ -451,3 +451,60 @@ a.sp-chip2:hover { box-shadow: 0 0 0 1px var(--line-strong); }
 .sp-endlist__ic .i { width: 20px; height: 20px; }
 .sp-endlist b { display: block; font-size: 16px; line-height: 22px; font-weight: 500; color: #fff; }
 .sp-endlist li > span { font-size: 14px; line-height: 20px; color: var(--dark-body); }
+
+/* ---------- The closing band: the offer, and the Slot figure turning in its orbit ---------- */
+.sp-end { grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: clamp(24px, 4vw, 56px); padding: clamp(44px, 5vw, 72px) clamp(28px, 5vw, 72px); overflow: hidden; isolation: isolate; position: relative;
+  background-image: radial-gradient(55% 70% at 78% 45%, rgba(12, 140, 94, .28), transparent 70%), radial-gradient(40% 50% at 0% 100%, rgba(255, 255, 255, .04), transparent 70%); }
+/* a faint grid behind everything, fading out toward the edges */
+.sp-end::before { content: ""; position: absolute; inset: 0; z-index: -1; background-image: linear-gradient(rgba(255, 255, 255, .045) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, .045) 1px, transparent 1px); background-size: 48px 48px; -webkit-mask-image: radial-gradient(70% 80% at 70% 50%, #000, transparent 80%); mask-image: radial-gradient(70% 80% at 70% 50%, #000, transparent 80%); }
+.sp-end .sp-h2 { margin-top: 0; font-size: clamp(36px, 4.4vw, 58px); line-height: 1.02; letter-spacing: -.045em; }
+.sp-end .sp-h2 .sp-tone { display: block; }
+.sp-end .sp-lead { max-width: 40ch; margin-top: 20px; }
+.sp-endstats { margin-top: 36px; }
+.sp-endstats b { font-variant-numeric: tabular-nums; }
+
+/* the stage: orbits behind, a soft glow, the figure on top */
+.sp-end__stage { position: relative; display: grid; place-items: center; min-height: 380px; }
+.sp-end__figure { position: relative; z-index: 2; width: min(100%, 520px); cursor: pointer; transform: translate(var(--fx, 0), var(--fy, 0));
+  --hairline-plate: var(--dark); --hairline-hi: var(--green-300); --hairline-edge: #9a9a92; --hairline-mid: #5e5e57; --hairline-lo: #3d3d38; --hairline-stroke: 1.1; }
+.sp-end__glow { position: absolute; left: 50%; top: 58%; z-index: 1; width: 62%; aspect-ratio: 2 / 1; border-radius: 50%; transform: translate(-50%, -50%); background: radial-gradient(closest-side, rgba(94, 211, 164, .22), transparent); filter: blur(8px); }
+.sp-end__orbits { position: absolute; inset: 0; z-index: 0; perspective: 900px; }
+.sp-end__orbits > i { position: absolute; left: 50%; top: 56%; aspect-ratio: 1; transform: translate(-50%, -50%) rotateX(var(--tilt, 64deg)) rotateZ(var(--rz, 0deg)) rotateY(var(--ry, 0deg)); border-radius: 50%; border: 1px dashed rgba(255, 255, 255, .13); }
+.sp-orbit--1 { width: 64%; }
+.sp-orbit--2 { width: 92%; border-style: solid !important; border-color: rgba(255, 255, 255, .07) !important; }
+.sp-orbit--3 { width: 124%; }
+/* a small lit slot rides each orbit */
+.sp-orbit > i { position: absolute; left: 50%; top: -5px; width: 18px; height: 9px; margin-left: -9px; border-radius: 4px; border: 1px solid rgba(255, 255, 255, .5); background: var(--dark); }
+.sp-orbit--2 > i { border-color: var(--green-300); box-shadow: 0 0 12px rgba(148, 212, 183, .55); }
+.sp-orbit--3 > i { top: auto; bottom: -5px; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .sp-orbit--1 { animation: sp-spin 26s linear infinite; }
+  .sp-orbit--2 { animation: sp-spin 40s linear infinite reverse; }
+  .sp-orbit--3 { animation: sp-spin 60s linear infinite; }
+  .sp-end__glow { animation: sp-breathe 6s ease-in-out infinite; }
+  .sp-end__figure, .sp-end__orbits { transition: transform 600ms var(--ease-out); }
+  /* the offer rises in, the stage fades up after it */
+  .sp-end.fx .sp-end__t > *, .sp-end.fx .sp-end__stage { opacity: 0; transition: opacity 700ms var(--ease-out), transform 800ms var(--ease-out); }
+  .sp-end.fx .sp-end__t > * { transform: translateY(14px); }
+  .sp-end.fx .sp-end__stage { transform: scale(.96); transition-delay: 200ms; }
+  .sp-end.fx .sp-end__t > :nth-child(2) { transition-delay: 80ms; }
+  .sp-end.fx .sp-end__t > :nth-child(3) { transition-delay: 160ms; }
+  .sp-end.fx .sp-end__t > :nth-child(4) { transition-delay: 240ms; }
+  .sp-end.fx.is-in .sp-end__t > *, .sp-end.fx.is-in .sp-end__stage { opacity: 1; transform: none; }
+}
+@keyframes sp-spin { to { --rz: 360deg; } }
+@property --rz { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
+@keyframes sp-breathe { 0%, 100% { opacity: .75; } 50% { opacity: 1; } }
+
+@media (max-width: 1040px) {
+  .sp-end { grid-template-columns: minmax(0, 1fr); }
+  .sp-end__stage { min-height: 300px; }
+  .sp-end__figure { width: min(100%, 400px); }
+}
+@media (max-width: 760px) {
+  .sp-end__stage { min-height: 0; margin: -40px -12px 0; }
+  .sp-end__figure { width: min(100%, 360px); }
+  .sp-endstats { display: grid; width: 100%; }
+  .sp-endstats span { white-space: nowrap; }
+}
