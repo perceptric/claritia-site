@@ -212,71 +212,82 @@ CAMP_BODY = table(["Piece", "Channel", "Goes out", ""], [
     [f'{IG}What top teams do', "Instagram", "Jan 13", tag("Ready")],
 ]) + f'<p class="sp-acts"><span class="sp-act sp-act--on">Approve all 5</span><span class="sp-act">Open the campaign</span></p>'
 
-MAIL_BODY = table(["Step", "When", "Status"], [
-    [f'{i("form")}Fills the report form', "Start", tag("Trigger", "gr")],
-    [f'{i("mail")}Here is your report', "Right away", tag("Ready")],
-    [f'{i("mail")}3 findings you may have missed', "Day 2, if opened", tag("Ready")],
-    [f'{i("mail")}Your report is waiting', "Day 2, if not opened", tag("Ready")],
-    [f'{i("mail")}Want a 15-minute walkthrough?', "Day 5", tag("Draft", "o")],
-]) + '<p class="sp-acts"><span class="sp-act sp-act--on">Approve and start</span><span class="sp-act">Open the workflow</span></p>'
+def node(ic: str, kind: str, title: str, sub: str, cls: str = "") -> str:
+    return f'<div class="sp-fn {cls}"><span class="sp-fn__i">{i(ic)}</span><span class="sp-fn__t"><b>{kind}</b><em>{title}</em><small>{sub}</small></span></div>'
 
-SOCIAL_BODY = table(["Post", "When", "Best time"], [
-    [f'{lg("linkedin")}3 findings that surprised us', "Tue 9:00", tag("Yes")],
-    [f'{IG}What top teams do (carousel)', "Wed 12:30", tag("Yes")],
-    [f'{XL}Where budgets are going', "Thu 8:15", tag("Yes")],
-    [f'{lg("facebook")}The report, in 60 seconds', "Fri 11:00", tag("Close", "o")],
-]) + '<p class="sp-acts"><span class="sp-act sp-act--on">Schedule all 4</span><span class="sp-act">Move Friday to 9:00</span></p>'
 
-FORM_BODY = table(["Lead", "From", "Sent to"], [
-    ["Jamie Lee, Northwind", "LinkedIn post", f'{lg("hubspot")}{lg("slack")}'],
-    ["Sam Ortiz, Brightline", "Email", f'{lg("hubspot")}{lg("slack")}'],
-    ["Ava Chen, Fieldnote", "Google search", f'{lg("hubspot")}{lg("slack")}'],
-    ["Noah Park, Tidewell", "X post", f'{lg("hubspot")}{lg("slack")}'],
-]) + '<p class="sp-acts"><span class="sp-act sp-act--on">Send the report to all 4</span></p>'
+FL = '<i class="sp-fl"></i>'
 
-RESULT_BODY = table(["Piece", "Clicks", "Leads", ""], [
+MAIL_BODY = f"""<div class="sp-flow">
+{node("form", "Trigger", "Report form is sent", "Starts for each new lead", "sp-fn--g")}{FL}
+{node("mail", "Send email", "Here is your report", "Right away")}{FL}
+{node("cal", "Wait", "2 days", "Then check the first email", "sp-fn--w")}{FL}
+{node("flow", "If", "Opened the report email?", "Splits the leads in two", "sp-fn--c")}{FL}
+<div class="sp-fb">
+<div><em class="sp-fb__l">Yes</em>{FL}{node("mail", "Send email", "3 findings you may have missed", "Day 2")}</div>
+<div><em class="sp-fb__l">No</em>{FL}{node("mail", "Send email", "Your report is waiting", "Day 2")}</div>
+</div>
+</div>
+<p class="sp-acts"><span class="sp-act sp-act--on">Approve and start</span><span class="sp-act">Edit a step</span></p>"""
+
+
+def post(net: str, label: str, title: str, when: str, tone: str) -> str:
+    return f'<div class="sp-pc"><span class="sp-pc__img sp-pc__img--{tone}"></span><p class="sp-pc__t">{net}<b>{label}</b></p><p class="sp-pc__x">{title}</p><p class="sp-pc__w">{when}</p></div>'
+
+
+SOCIAL_BODY = f"""<div class="sp-cal">
+<div><p class="sp-cal__d">Mon</p>{post(XL, "X", "The report is live", "8:15", "a")}</div>
+<div><p class="sp-cal__d">Tue</p>{post(lg("linkedin"), "LinkedIn", "3 findings that surprised us", "9:00", "b")}</div>
+<div><p class="sp-cal__d">Wed</p>{post(IG, "Instagram", "What top teams do", "12:30", "c")}</div>
+<div><p class="sp-cal__d">Thu</p>{post(XL, "X", "Where budgets are going", "8:15", "d")}</div>
+<div><p class="sp-cal__d">Fri</p>{post(lg("facebook"), "Facebook", "The report in 60 seconds", "11:00", "e")}</div>
+</div>
+<p class="sp-acts"><span class="sp-act sp-act--on">Schedule all 5</span><span class="sp-act">Move Friday to 9:00</span></p>"""
+
+FORM_BODY = f"""<div class="sp-collect">
+<div class="sp-card sp-formx"><p class="sp-card__l">Your form</p>
+<p class="sp-formx__h">Get the State of Email report</p>
+<span class="sp-formx__f">Name</span><span class="sp-formx__f">Work email</span>
+<span class="sp-formx__b">Send me the report</span>
+<p class="sp-formx__code">&lt;script src="claritia.js"&gt;</p></div>
+<div class="sp-card"><p class="sp-card__l">New leads</p>
+<p class="sp-lead2"><span class="sp-av">J</span><span><b>Jamie Lee</b><small>Northwind, from LinkedIn</small></span>{lg("hubspot")}{lg("slack")}</p>
+<p class="sp-lead2"><span class="sp-av">S</span><span><b>Sam Ortiz</b><small>Brightline, from email</small></span>{lg("hubspot")}{lg("slack")}</p>
+<p class="sp-lead2"><span class="sp-av">A</span><span><b>Ava Chen</b><small>Fieldnote, from Google</small></span>{lg("hubspot")}{lg("slack")}</p>
+<p class="sp-lead2"><span class="sp-av">N</span><span><b>Noah Park</b><small>Tidewell, from X</small></span>{lg("hubspot")}{lg("slack")}</p></div>
+</div>
+<p class="sp-acts"><span class="sp-act sp-act--on">Send the report to all 4</span></p>"""
+
+RESULT_BODY = f"""<div class="sp-kpis"><p><span>Clicks</span><b>3,900</b></p><p><span>Leads</span><b>186</b></p><p><span>Sales</span><b>$12,400</b></p></div>""" + table(["Piece", "Clicks", "Leads", ""], [
     [f'{lg("linkedin")}LinkedIn post', "1,420", "71", bar(92)],
     [f'{i("mail")}Report follow-up email', "1,180", "58", bar(76)],
     [f'{i("search")}Blog post', "890", "35", bar(48)],
     [f'{XL}X post', "410", "22", bar(28)],
 ]) + '<p class="sp-acts"><span class="sp-act sp-act--on">Add 2 more LinkedIn posts</span><span class="sp-act">See every piece</span></p>'
 
+# word, id, line above the window, crumb, ask, tools, say, body
 FEATS = [
-    ("Your brand", "globe", "Claritia learns your brand", "from your website",
-     "Enter your website address. Claritia reads the pages and saves your tone of voice, your colors and the people you write for. Every email and post is written from these notes.",
-     [("globe", "Reads your website"), ("pen", "Saves your tone of voice and colors"), ("users", "Notes who reads you and what they ask")],
-     "Start free", "brand.md", "Learn our brand from acme.com", 4, "I read 38 pages. Here is your voice, your colors and your readers.", BRAND_BODY),
-    ("Campaigns", "flag", "Plan each campaign", "and write every piece",
-     "Type a goal, like launching a report. Claritia lists the pieces you need, gives each one a date and writes every one in your voice.",
-     [("flag", "Lists each piece with a date"), ("pen", "Writes each draft in your voice"), ("cal", "Puts every piece on one calendar")],
-     "See campaigns", "State of Email 2027", "Plan the launch of our State of Email report.", 6, "Here is the plan: 5 pieces over 3 days. 3 are ready, 2 need a look.", CAMP_BODY),
-    ("Email", "mail", "Plan your email workflows", "and write each email",
-     "Say who the emails are for and what should start them, like a form or a signup. Claritia plans each step: which email goes out, how long to wait and what to send if someone does not open.",
-     [("flow", "Plans each step and wait time"), ("mail", "Writes each email in your voice"), ("bolt", "Runs on its own after a form or signup")],
-     "See email", "Report follow-up", "Plan a follow-up for people who download the report.", 4, "Here is a workflow with 4 emails over 5 days. It starts when someone fills the report form.", MAIL_BODY),
-    ("Social", "social", "Write your social posts", "and put them on a calendar",
-     "Claritia turns one idea into a post for each network: LinkedIn, Instagram, X and Facebook. It schedules each post for the hour your followers are most active. Comments from every network come into one inbox.",
-     [("social", "Writes a version for each network"), ("cal", "Schedules each post"), ("chat", "Collects comments in one inbox")],
-     "See social", "Calendar", "Turn the report into posts for this week.", 3, "I wrote 4 posts and set them at your best hours. Friday is close, not best.", SOCIAL_BODY),
-    ("Forms", "form", "Forms on your site", "send leads to your CRM",
-     "Describe the form in one sentence and Claritia builds it. Add it to your site with one line of code. Each new lead goes to HubSpot, Salesforce or Slack and gets a follow-up email right away.",
-     [("form", "Builds a form from a sentence"), ("link", "Sends leads to HubSpot, Salesforce and Slack"), ("mail", "Sends a follow-up email right away")],
-     "See forms", "Report download", "Who downloaded the report today?", 2, "4 new leads today. All 4 are in HubSpot and the team saw them in Slack.", FORM_BODY),
-    ("Results", "chart", "Claritia shows what each piece", "brought in",
-     "Claritia links each click, lead and sale to the email or post that led to it. It reads the numbers and suggests changes for next week's plan.",
-     [("chart", "Counts clicks, leads and sales for each piece"), ("star", "Compares channels side by side"), ("bolt", "Suggests changes for next week")],
-     "See results", "Results", "How did the launch do?", 5, "LinkedIn brought the most leads. I suggest 2 more posts there next week.", RESULT_BODY),
+    ("Learn", "brand", "Claritia reads your website and saves your voice, your colors and your readers.",
+     "brand.md", "Learn our brand from acme.com", 4, "I read 38 pages. Here is your voice, your colors and your readers.", BRAND_BODY),
+    ("Plan", "campaigns", "Type a goal. Claritia lists every piece, gives it a date and writes it in your voice.",
+     "State of Email 2027", "Plan the launch of our State of Email report.", 6, "Here is the plan: 5 pieces over 3 days. 3 are ready, 2 need a look.", CAMP_BODY),
+    ("Attract", "social", "One idea becomes a post for each network, set for the hour your followers are most active.",
+     "Calendar", "Turn the report into posts for this week.", 3, "I wrote 5 posts and set them at your best hours. Friday is close, not best.", SOCIAL_BODY),
+    ("Collect", "forms", "Describe a form in one sentence. Each new lead goes to your CRM and your team.",
+     "Report download", "Who downloaded the report today?", 2, "4 new leads today. All 4 are in HubSpot and the team saw them in Slack.", FORM_BODY),
+    ("Nurture", "workflows", "Each lead gets the right follow-up email, on its own, based on what they open.",
+     "Report follow-up", "Plan a follow-up for people who download the report.", 4, "Here is a workflow: 3 emails over 2 days. It splits on who opened the first one.", MAIL_BODY),
+    ("Learn", "results", "See which piece brought in each lead and sale, then plan next week from it.",
+     "Results", "How did the launch do?", 5, "LinkedIn brought the most leads. I suggest 2 more posts there next week.", RESULT_BODY),
 ]
 
 
 def feats() -> str:
-    ids = {"Your brand": "brand", "Campaigns": "campaigns", "Email": "workflows", "Social": "social", "Forms": "forms", "Results": "results"}
     steps = []
-    for n, (label, ic, h1, h2, p, pts, btn, crumb, ask, tools, say, body) in enumerate(FEATS):
-        steps.append(f"""<li class="sp-step{" is-on" if n == 0 else ""}" id="{ids[label]}" data-step="{n}">
-<button type="button" class="sp-step__h">{i(ic)}<span>{h1} {h2}</span></button>
-<div class="sp-step__more"><div><p>{p}</p><span class="sp-step__bar" aria-hidden="true"><i></i></span></div></div>
-<div class="sp-step__pane">{win(crumb, ask, tools, say, body)}</div>
+    for n, (word_, sid, line, crumb, ask, tools, say, body) in enumerate(FEATS):
+        steps.append(f"""<li class="sp-step{" is-on" if n == 0 else ""}" id="{sid}" data-step="{n}">
+<button type="button" class="sp-step__h"><em>0{n + 1}</em><span>{word_}</span></button>
+<div class="sp-step__pane"><p class="sp-step__line">{line}</p>{win(crumb, ask, tools, say, body)}</div>
 </li>""")
     return f"""<div class="sp-frame sp-tour" style="--steps:{len(FEATS)}">
 <div class="sp-tour__stick"><ol class="sp-tour__list">{"".join(steps)}</ol></div>
@@ -436,7 +447,7 @@ MAIN = f"""{ICONS}
 
 TITLE = "Claritia: The Agentic Marketing Platform"
 DESC = "One platform for all Email, Social, Forms and Campaigns. Plan, write, post and send every piece from one workspace."
-CSS = '<link rel="stylesheet" href="/assets/sample.css?v=15">\n<link rel="stylesheet" href="/assets/ui-art.css?v=6">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=6">\n'
+CSS = '<link rel="stylesheet" href="/assets/sample.css?v=17">\n<link rel="stylesheet" href="/assets/ui-art.css?v=6">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=6">\n'
 JS = '<script src="/assets/sample.js?v=6" defer></script>\n'
 
 def main() -> None:
