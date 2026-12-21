@@ -7,6 +7,8 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = "https://tryclaritia.com"
 SITE_CSS_V = 24
 SITE_JS_V = 15
+# Claritia Visitors: counts page views and names the companies behind them (key for tryclaritia.com).
+VISITORS_TAG = '<script defer src="https://app.tryclaritia.com/f/embed.js" data-site="c008a6400aee4d20af3f1b08a62b1aac"></script>'
 FONT_CSS = "https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&amp;display=swap"
 
 INDEX = (ROOT / "index.html").read_text()
@@ -72,7 +74,8 @@ def head(title: str, desc: str, path: str, extra: str = "", og: bool = True, og_
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="{FONT_CSS}">
 <link rel="stylesheet" href="/assets/site.css?v={SITE_CSS_V}">
-{extra}<script>document.documentElement.classList.add("js");setTimeout(function(){{if(!document.documentElement.classList.contains("rv-on"))document.querySelectorAll(".reveal").forEach(function(e){{e.classList.add("is-in")}})}},2500);</script>
+{extra}{VISITORS_TAG}
+<script>document.documentElement.classList.add("js");setTimeout(function(){{if(!document.documentElement.classList.contains("rv-on"))document.querySelectorAll(".reveal").forEach(function(e){{e.classList.add("is-in")}})}},2500);</script>
 </head>"""
 
 
