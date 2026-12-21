@@ -677,3 +677,29 @@ a.sp-chip2:hover { opacity: 1; transform: scale(1.12); }
 @keyframes sp-stop { 0% { stroke-dashoffset: 100; opacity: 0; } 10% { opacity: 1; } 45% { stroke-dashoffset: 57; opacity: 1; } 60%, 100% { stroke-dashoffset: 57; opacity: 0; } }
 @keyframes sp-arrive { 0%, 78%, 100% { transform: none; } 86% { transform: translateX(4px); color: var(--green-strong); } }
 @keyframes sp-beat { 0%, 100% { box-shadow: inset 0 0 0 1px var(--green-200), 0 0 0 0 rgba(12, 140, 94, .18); } 50% { box-shadow: inset 0 0 0 1px var(--green-300), 0 0 0 8px rgba(12, 140, 94, 0); } }
+
+/* The icon tile beside each tour word: white with a ring at rest, Claritia green when its step is open */
+.sp-step__h { display: flex; align-items: center; gap: 14px; }
+.sp-step__ic { display: grid; place-items: center; flex: none; width: 40px; height: 40px; border-radius: 12px; background: var(--green-strong); color: #fff; }
+.sp-step__ic .i { width: 20px; height: 20px; stroke-width: 1.8; }
+.sp-step__more, .sp-step__h + .sp-step__line { padding-left: 54px; }
+@media (min-width: 1101px) {
+  .js .sp-step__h { gap: 18px; }
+  .js .sp-step__ic { width: 48px; height: 48px; border-radius: 14px; background: var(--surface); color: var(--nav); box-shadow: var(--sh-chip); }
+  .js .sp-step__ic .i { width: 22px; height: 22px; }
+  .js .sp-step__h:hover .sp-step__ic { color: var(--ink); box-shadow: var(--sh-outline); }
+  .js .sp-step.is-on .sp-step__ic { background: var(--green-strong); color: #fff; box-shadow: 0 0 0 1px rgba(10, 122, 82, .9), 0 6px 14px -6px rgba(10, 122, 82, .55); }
+  .js .sp-step__more { padding-left: 66px; }
+}
+@media (min-width: 1101px) and (prefers-reduced-motion: no-preference) {
+  .js .sp-step__ic { transition: background-color .35s var(--ease-out), color .35s var(--ease-out), box-shadow .35s var(--ease-out); }
+  .js .sp-step.is-on .sp-step__ic { animation: sp-tile .6s var(--ease-out); }
+  .js .sp-step.is-on .sp-step__ic .i { animation: sp-tilt .7s var(--ease-out) .08s both; }
+}
+@keyframes sp-tile { 0% { transform: scale(.86); } 55% { transform: scale(1.06); } 100% { transform: none; } }
+@keyframes sp-tilt { 0% { transform: rotate(-18deg) scale(.7); } 60% { transform: rotate(6deg) scale(1.05); } 100% { transform: none; } }
+@media (max-width: 760px) {
+  .sp-step__ic { width: 36px; height: 36px; border-radius: 10px; }
+  .sp-step__ic .i { width: 18px; height: 18px; }
+  .sp-step__more { padding-left: 50px; }
+}

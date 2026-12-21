@@ -282,11 +282,16 @@ FEATS = [
 ]
 
 
+# The icon beside each word in the tour, by step id
+STEP_ICONS = {"brand": "globe", "campaigns": "flag", "social": "social", "forms": "form", "workflows": "flow", "results": "chart"}
+
+
 def feats() -> str:
     steps = []
     for n, (word_, sid, line, crumb, ask, tools, say, body) in enumerate(FEATS):
+        icon = STEP_ICONS[sid]
         steps.append(f"""<li class="sp-step{" is-on" if n == 0 else ""}" id="{sid}" data-step="{n}">
-<button type="button" class="sp-step__h"><span class="sp-step__w">{word_}</span></button>
+<button type="button" class="sp-step__h"><span class="sp-step__ic">{i(icon)}</span><span class="sp-step__w">{word_}</span></button>
 <div class="sp-step__more"><div><p class="sp-step__line">{line}</p></div></div>
 <div class="sp-step__pane">{win(crumb, ask, tools, say, body)}</div>
 </li>""")
@@ -448,8 +453,8 @@ MAIN = f"""{ICONS}
 
 TITLE = "Claritia: The Agentic Marketing Platform"
 DESC = "One platform for all Email, Social, Forms and Campaigns. Plan, write, post and send every piece from one workspace."
-CSS = '<link rel="stylesheet" href="/assets/sample.css?v=18">\n<link rel="stylesheet" href="/assets/ui-art.css?v=6">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=6">\n'
-JS = '<script src="/assets/sample.js?v=7" defer></script>\n'
+CSS = '<link rel="stylesheet" href="/assets/sample.css?v=19">\n<link rel="stylesheet" href="/assets/ui-art.css?v=6">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=6">\n'
+JS = '<script src="/assets/sample.js?v=8" defer></script>\n'
 
 def main() -> None:
     # The home page. index.html also holds the header, phone menu and footer that tools/shell.py copies into every other
