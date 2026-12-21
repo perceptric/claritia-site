@@ -380,33 +380,7 @@ html:not(.js) .sp-faq__a { display: block; }
 .sp-word { display: inline-flex; align-items: center; gap: .18em; white-space: nowrap; }
 .sp-word img { width: .78em; height: .78em; object-fit: contain; }
 .sp-lead--xl { max-width: 780px; margin-top: 24px; font-size: 20px; line-height: 31px; }
-.sp-tour { margin-top: 64px; }
-.sp-tour__list { display: grid; gap: 48px; }
-.sp-step__h { display: flex; align-items: flex-start; gap: 12px; width: 100%; padding: 0; border: 0; background: none; text-align: left; font: inherit; font-size: 22px; line-height: 28px; font-weight: 500; letter-spacing: -.02em; color: var(--ink); }
-.sp-step__h .i { width: 20px; height: 20px; flex: none; margin-top: 4px; color: var(--green-strong); }
-.sp-step__more p { margin-top: 10px; font-size: 15px; line-height: 23px; color: var(--body); text-wrap: pretty; }
-.sp-step__bar { display: none; }
-.sp-step__pane { margin-top: 20px; }
-@media (min-width: 1101px) {
-  .js .sp-tour { height: calc(var(--steps) * 75vh + 100vh); }
-  .js .sp-tour__stick { position: sticky; top: calc(var(--sp-head) + 16px); height: calc(100vh - var(--sp-head) - 32px); min-height: 600px; max-height: 780px; }
-  .js .sp-tour__list { display: flex; flex-direction: column; justify-content: center; gap: 8px; width: 40%; height: 100%; }
-  .js .sp-step { border-left: 2px solid var(--line-light); transition: border-color .3s ease; }
-  .js .sp-step.is-on { border-left-color: var(--ink); }
-    .js .sp-step__h { padding: 12px 0 12px 28px; font-size: 22px; line-height: 30px; letter-spacing: -.02em; color: var(--faint); cursor: pointer; transition: color .3s ease; }
-  .js .sp-step__h:hover, .js .sp-step.is-on .sp-step__h { color: var(--ink); }
-  .js .sp-step__h .i { display: none; }
-  .js .sp-step.is-on .sp-step__h .i { color: var(--green-strong); }
-  .js .sp-step__more { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .35s ease; }
-  .js .sp-step.is-on .sp-step__more { grid-template-rows: 1fr; }
-  .js .sp-step__more > div { overflow: hidden; }
-  .js .sp-step__more p { margin: 0; padding: 0 0 14px 28px; font-size: 14px; line-height: 21px; }
-  .js .sp-step__bar { display: block; height: 2px; margin: 0 0 14px 28px; border-radius: 2px; background: var(--line-light); overflow: hidden; }
-  .js .sp-step__bar i { display: block; width: var(--p, 0%); height: 100%; background: var(--green); }
-  .js .sp-step__pane { position: absolute; top: 0; right: 0; bottom: 0; width: calc(60% - 32px); margin: 0; opacity: 0; visibility: hidden; transform: translateY(12px); transition: opacity .35s ease, transform .35s ease, visibility .35s; }
-  .js .sp-step.is-on .sp-step__pane { opacity: 1; visibility: visible; transform: none; }
-  .js .sp-step__pane .sp-win { min-height: 0; }
-}
+/* the tour itself is styled at the end of this file */
 
 /* ---------- Every integration, moving ---------- */
 .sp-stack { padding: 104px 0; background: var(--bg); border-top: 1px solid var(--line-light); border-bottom: 1px solid var(--line-light); }
@@ -425,17 +399,11 @@ a.sp-chip2:hover { opacity: 1; transform: scale(1.12); }
 @media (max-width: 760px) {
   .sp-hx { font-size: 34px; line-height: 40px; }
   .sp-lead--xl { font-size: 17px; line-height: 26px; }
-  .sp-step__h { font-size: 19px; line-height: 25px; }
   .sp-stack { padding: 72px 0; }
   .sp-chip2 { display: inline-flex; align-items: center; justify-content: center; height: 40px; background: none; box-shadow: none; text-decoration: none; }
 }
 @media (prefers-reduced-motion: reduce) {
   .sp-marq__t { animation: none; }
-  .js .sp-step, .js .sp-step__h, .js .sp-step__more, .js .sp-step__pane { transition: none; }
-}
-@media (min-width: 1101px) {
-  .js .sp-step__pane .sp-shot { align-items: stretch; }
-  .js .sp-step__pane .sp-win { height: 100%; }
 }
 .sp-ws .ua { height: 264px; }
 
@@ -510,8 +478,6 @@ a.sp-chip2:hover { opacity: 1; transform: scale(1.12); }
 }
 
 /* ---------- Tour: one word per step, real workflow visuals ---------- */
-.sp-step__h em { flex: none; width: 22px; margin-top: .55em; font: 500 12px/1 ui-monospace, SFMono-Regular, Menlo, monospace; font-style: normal; letter-spacing: 0; color: var(--meta); }
-.sp-step__line { margin: 0 0 16px; max-width: 640px; font-size: 18px; line-height: 27px; color: var(--ink); text-wrap: pretty; }
 .sp-flow { display: flex; flex-direction: column; align-items: center; margin-top: 12px; }
 .sp-fn { display: flex; align-items: center; gap: 10px; width: 292px; padding: 6px 12px; border-radius: var(--r-md); background: var(--surface); box-shadow: 0 0 0 1px var(--line), 0 6px 14px -10px rgba(0,0,0,.25); text-align: left; }
 .sp-fn__i { display: grid; place-items: center; flex: none; width: 28px; height: 28px; border-radius: 8px; background: var(--tag-orange); color: var(--tag-orange-ink); }
@@ -561,16 +527,153 @@ a.sp-chip2:hover { opacity: 1; transform: scale(1.12); }
 .sp-kpis p { margin: 0; padding: 10px 12px; border-radius: var(--r-md); background: var(--surface); box-shadow: 0 0 0 1px var(--line); }
 .sp-kpis span { display: block; font-size: 11px; color: var(--meta); }
 .sp-kpis b { display: block; margin-top: 2px; font-size: 22px; font-weight: 500; letter-spacing: -.02em; color: var(--ink); }
-@media (min-width: 1101px) {
-  .js .sp-step__h { align-items: baseline; gap: 14px; padding: 8px 0 8px 28px; font-size: 48px; line-height: 56px; letter-spacing: -.035em; }
-  .js .sp-step__h em { margin-top: 0; }
-  .js .sp-step__pane { display: flex; flex-direction: column; }
-  .js .sp-step__pane .sp-shot { flex: 1; height: auto; min-height: 0; }
-  .js .sp-tour__list { gap: 4px; }
-}
 @media (max-width: 760px) {
   .sp-cal { grid-template-columns: minmax(0, 1fr); }
   .sp-collect { grid-template-columns: minmax(0, 1fr); }
   .sp-fb { grid-template-columns: minmax(0, 1fr); }
   .sp-fb::before { display: none; }
 }
+
+/* ---------- The tour: one word per step on the left, the app on the right ----------
+   Phones and no-JS: each step is a word, its line and its window, one after another.
+   Wide screens with JS: the words stay in a centered column with a rail; the active step opens its line under the
+   word, and its window takes the right side. sample.js moves the rail and plays each window as it arrives. */
+.sp-tour { margin-top: 64px; }
+.sp-tour__list { display: grid; gap: 56px; margin: 0; padding: 0; list-style: none; }
+.sp-tour__rail { display: none; }
+.sp-step__h { display: block; width: 100%; padding: 0; border: 0; background: none; text-align: left; font: inherit; font-size: 32px; line-height: 38px; font-weight: 500; letter-spacing: -.035em; color: var(--ink); }
+.sp-step__w { display: inline-block; }
+.sp-step__w .ch { display: inline-block; }
+.sp-step__line { max-width: 560px; margin: 10px 0 0; font-size: 17px; line-height: 26px; color: var(--body); text-wrap: pretty; }
+.sp-step__pane { margin-top: 20px; }
+
+@media (min-width: 1101px) {
+  .js .sp-tour { height: calc(var(--steps) * 75vh + 100vh); }
+  .js .sp-tour__stick { position: sticky; top: calc(var(--sp-head) + 16px); height: calc(100vh - var(--sp-head) - 32px); min-height: 600px; max-height: 760px; }
+  .js .sp-tour__list { display: flex; flex-direction: column; justify-content: center; gap: 0; width: 38%; height: 100%; padding-left: 36px; }
+  .js .sp-tour__rail { display: block; position: absolute; left: 0; top: var(--rt, 0); width: 2px; height: var(--rh, 100%); border-radius: 2px; background: var(--line); }
+  .js .sp-tour__rail i { position: absolute; left: 0; top: 0; width: 100%; height: var(--ih, 0); border-radius: 2px; background: var(--ink); transform: translateY(var(--iy, 0)); overflow: hidden; }
+  .js .sp-tour__rail i::after { content: ""; position: absolute; inset: 0; background: var(--green); transform-origin: top; transform: scaleY(var(--p, 0)); }
+  .js .sp-step__h { padding: 6px 0; font-size: 46px; line-height: 54px; letter-spacing: -.04em; color: var(--line-strong); cursor: pointer; }
+  .js .sp-step__h:hover { color: var(--meta); }
+  .js .sp-step.is-on .sp-step__h { color: var(--ink); }
+  .js .sp-step__more { display: grid; grid-template-rows: 0fr; }
+  .js .sp-step.is-on .sp-step__more { grid-template-rows: 1fr; }
+  .js .sp-step__more > div { overflow: hidden; }
+  .js .sp-step__line { max-width: 380px; margin: 0; padding: 6px 0 18px; font-size: 16px; line-height: 24px; opacity: 0; }
+  .js .sp-step.is-on .sp-step__line { opacity: 1; }
+  .js .sp-step__pane { position: absolute; top: 0; right: 0; bottom: 0; display: flex; width: calc(62% - 40px); margin: 0; opacity: 0; visibility: hidden; }
+  .js .sp-step.is-on .sp-step__pane { opacity: 1; visibility: visible; }
+  .js .sp-step__pane .sp-shot { flex: 1; align-items: stretch; min-height: 0; }
+  .js .sp-step__pane .sp-win { height: 100%; min-height: 0; }
+}
+
+@media (min-width: 1101px) and (prefers-reduced-motion: no-preference) {
+  .js .sp-step__h { transition: color .35s var(--ease-out); }
+  .js .sp-step__w .ch { transition: color .45s var(--ease-out), transform .6s var(--ease-out); transition-delay: calc(var(--c) * 24ms); }
+  .js .sp-step.is-on .sp-step__w .ch { animation: sp-wave .7s var(--ease-out) both; animation-delay: calc(var(--c) * 32ms); }
+  .js .sp-step__more { transition: grid-template-rows .55s var(--ease-out); }
+  .js .sp-step__line { transform: translateY(-6px); filter: blur(3px); transition: opacity .3s ease, transform .5s var(--ease-out), filter .3s ease; }
+  .js .sp-step.is-on .sp-step__line { transform: none; filter: none; transition-delay: .18s; }
+  .js .sp-tour__rail i { transition: transform .6s var(--ease-out), height .6s var(--ease-out); }
+  .js .sp-tour__rail i::after { transition: transform .12s linear; }
+  /* windows come in from the side you scroll toward and leave the other way */
+  .js .sp-step__pane { transform: translate3d(0, calc(var(--dir, 1) * 48px), 0) scale(.96); filter: blur(10px); transform-origin: 50% 60%;
+    transition: opacity .35s ease, transform .6s var(--ease-out), filter .35s ease, visibility 0s linear .6s; }
+  .js .sp-step.was-on .sp-step__pane { transform: translate3d(0, calc(var(--dir, 1) * -48px), 0) scale(.96); }
+  .js .sp-step.is-on .sp-step__pane { transform: none; filter: none; transition: opacity .5s ease .08s, transform .8s var(--ease-out) .04s, filter .5s ease .08s, visibility 0s; }
+  .js .sp-step__pane .sp-win { transform: translate3d(calc(var(--mx, 0) * 8px), calc(var(--my, 0) * 6px), 0); transition: transform .9s var(--ease-out); }
+  .js .sp-step__pane .sp-shot { background-position: calc(var(--mx, 0) * -14px) calc(var(--my, 0) * -14px); transition: background-position .9s var(--ease-out); }
+}
+@keyframes sp-wave { 0% { transform: translateY(.18em); } 45% { transform: translateY(-.06em); } 100% { transform: none; } }
+
+/* Inside a window: the ask, the answer, then each part, one after another (sample.js numbers them with --i) */
+@media (prefers-reduced-motion: no-preference) {
+  .sp-fxon .sp-step .sp-k { opacity: 0; translate: 0 12px; filter: blur(4px); transition: opacity .15s ease, translate .15s ease, filter .15s ease; }
+  .sp-fxon .sp-step.is-on .sp-k { opacity: 1; translate: none; filter: none; transition: opacity .5s ease, translate .7s var(--ease-out), filter .5s ease; transition-delay: calc(var(--i, 0) * 65ms + 260ms); }
+  .sp-fxon .sp-step .sp-ask.sp-k { translate: 28px 0; scale: .94; transform-origin: right center; }
+  .sp-fxon .sp-step.is-on .sp-ask.sp-k { translate: none; scale: 1; transition-property: opacity, translate, filter, scale; transition-duration: .5s, .7s, .5s, .7s; }
+  .sp-fxon .sp-step .sp-says.sp-k { translate: none; clip-path: inset(0 100% 0 0); filter: none; }
+  .sp-fxon .sp-step.is-on .sp-says.sp-k { translate: none; clip-path: inset(0 0 0 0); transition: opacity .2s ease, clip-path 1s cubic-bezier(.65, 0, .35, 1); transition-delay: calc(var(--i, 0) * 65ms + 260ms); }
+  .sp-fxon .sp-step.is-on .sp-used .i { animation: sp-zap 1s ease calc(var(--i, 0) * 65ms + 300ms) both; }
+  .sp-fxon .sp-step .sp-fl { transform: scaleY(0); transform-origin: top; transition: transform .2s ease; }
+  .sp-fxon .sp-step.is-on .sp-fl { transform: none; transition: transform .45s var(--ease-out) calc(var(--i, 0) * 65ms + 300ms); }
+  .sp-fxon .sp-step .sp-fb::before { transform: scaleX(0); transition: transform .2s ease; }
+  .sp-fxon .sp-step.is-on .sp-fb::before { transform: none; transition: transform .6s var(--ease-out) 1.1s; }
+  .sp-fxon .sp-step .sp-meter i { transform: scaleX(0); transform-origin: left; transition: transform .2s ease; }
+  .sp-fxon .sp-step.is-on .sp-meter i { transform: none; transition: transform 1.1s var(--ease-out) calc(var(--i, 0) * 65ms + 500ms); }
+  .sp-fxon .sp-step.is-on .sp-tag { animation: sp-pop .5s var(--ease-out) calc(var(--i, 0) * 65ms + 520ms) both; }
+  .sp-fxon .sp-step .sp-pc.sp-k { translate: 0 22px; rotate: -2deg; }
+  .sp-fxon .sp-step.is-on .sp-pc.sp-k { translate: none; rotate: none; transition-property: opacity, translate, filter, rotate; transition-duration: .5s, .8s, .5s, .8s; }
+  .sp-fxon .sp-step.is-on .sp-pc__img { animation: sp-sheen 1.4s ease calc(var(--i, 0) * 65ms + 600ms) both; background-size: 200% 200%; }
+  .sp-fxon .sp-step.is-on .sp-fn--g { animation: sp-ring 2.4s ease-out 1.2s infinite; }
+  .sp-fxon .sp-step .sp-act--on { position: relative; overflow: hidden; }
+  .sp-fxon .sp-step .sp-act--on::after { content: ""; position: absolute; inset: 0; background: linear-gradient(100deg, transparent 30%, rgba(255, 255, 255, .35) 50%, transparent 70%); transform: translateX(-120%); }
+  .sp-fxon .sp-step.is-on .sp-act--on::after { animation: sp-shine 1.1s ease calc(var(--i, 0) * 65ms + 900ms) both; }
+  .sp-fxon .sp-step.is-on .sp-act--on { animation: sp-press 3.2s ease calc(var(--i, 0) * 65ms + 2200ms) infinite; }
+}
+@keyframes sp-zap { 0%, 100% { transform: none; color: var(--meta); } 30% { transform: rotate(-14deg) scale(1.25); color: var(--green); } 60% { transform: rotate(8deg); color: var(--green); } }
+@keyframes sp-pop { 0% { transform: scale(.6); opacity: 0; } 60% { transform: scale(1.08); opacity: 1; } 100% { transform: none; } }
+@keyframes sp-sheen { 0% { background-position: 100% 0; filter: saturate(.4); } 100% { background-position: 0 100%; filter: none; } }
+@keyframes sp-ring { 0% { box-shadow: 0 0 0 1.5px var(--green), 0 0 0 0 rgba(12, 140, 94, .35); } 70%, 100% { box-shadow: 0 0 0 1.5px var(--green), 0 0 0 10px rgba(12, 140, 94, 0); } }
+@keyframes sp-shine { to { transform: translateX(120%); } }
+@keyframes sp-press { 0%, 86%, 100% { transform: none; } 90% { transform: scale(.95); } 94% { transform: scale(1.02); } }
+
+/* ---------- Motion across the home page (sample.js adds .sp-fxon when motion is allowed) ---------- */
+@media (prefers-reduced-motion: no-preference) {
+  /* Headings: each word rises out of its own line */
+  .sp-wd { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: .1em; margin-bottom: -.1em; }
+  .sp-wd > span { display: inline-block; }
+  .sp-fxon .sp-words .sp-wd > span { transform: translateY(110%) rotate(5deg); transform-origin: 0 100%; transition: transform .9s var(--ease-out); transition-delay: calc(var(--w, 0) * 55ms); }
+  .sp-fxon .sp-words.is-in .sp-wd > span { transform: none; }
+
+  /* Text and buttons: rise and sharpen */
+  .sp-fxon .sp-rv { opacity: 0; translate: 0 18px; filter: blur(6px); transition: opacity .7s ease, translate .9s var(--ease-out), filter .7s ease; transition-delay: calc(var(--d, 0) * 90ms + 120ms); }
+  .sp-fxon .sp-rv.is-in { opacity: 1; translate: none; filter: none; }
+  /* Cards: rise, tip forward from below and settle */
+  .sp-fxon .sp-rv--card { translate: 0 40px; scale: .97; transform-origin: 50% 100%; transition-property: opacity, translate, filter, scale, transform, box-shadow; transition-duration: .7s, 1s, .7s, 1s, .6s, .3s;
+    transition-timing-function: ease, var(--ease-out), ease, var(--ease-out), var(--ease-out), ease; transition-delay: calc(var(--d, 0) * 85ms), calc(var(--d, 0) * 85ms), calc(var(--d, 0) * 85ms), calc(var(--d, 0) * 85ms), 0s, 0s; }
+  .sp-fxon .sp-rv--card.is-in { scale: 1; }
+
+  /* The difference: the wires draw in, the cross lands, signals stop at it; on the Claritia side they flow out */
+  .sp-fxon .sp-diff .sp-wires { clip-path: inset(0 100% 0 0); transition: clip-path 1.1s cubic-bezier(.65, 0, .35, 1) .3s; }
+  .sp-fxon .sp-diff .sp-diffbox:last-child .sp-wires { transition-delay: .7s; }
+  .sp-fxon .sp-diff.is-in .sp-wires { clip-path: inset(0 -10% 0 0); }
+  .sp-fxon .sp-diff .sp-block { scale: 0; rotate: -90deg; transition: scale .6s cubic-bezier(.34, 1.56, .64, 1) 1.1s, rotate .6s var(--ease-out) 1.1s; }
+  .sp-fxon .sp-diff.is-in .sp-block { scale: 1; rotate: none; animation: sp-shake .5s ease 1.7s; }
+  .sp-fxon .sp-diff .sp-to { opacity: 0; translate: -10px 0; transition: opacity .5s ease, translate .6s var(--ease-out); transition-delay: calc(var(--d, 0) * 70ms + 1.1s); }
+  .sp-fxon .sp-diff.is-in .sp-to { opacity: 1; translate: none; }
+  .sp-pulse { fill: none; stroke-width: 2.4 !important; stroke-linecap: round; vector-effect: non-scaling-stroke; stroke-dasharray: 7 93 !important; stroke-dashoffset: 100; opacity: 0; }
+  .sp-diff.is-in .sp-wires--6 .sp-pulse { stroke: var(--green) !important; animation: sp-travel 2.4s cubic-bezier(.45, 0, .55, 1) infinite; animation-delay: calc(var(--d, 0) * 320ms + 2s); }
+  .sp-diff.is-in .sp-wires--3 .sp-pulse { stroke: var(--meta) !important; animation: sp-stop 2.4s ease-in infinite; animation-delay: calc(var(--d, 0) * 500ms + 2s); }
+  .sp-diff.is-in .sp-diffbox:last-child .sp-to { animation: sp-arrive 2.4s ease infinite; animation-delay: calc(var(--d, 0) * 320ms + 2s); }
+  .sp-diff.is-in .sp-diffsrc--on { animation: sp-beat 2.4s ease-in-out 2s infinite; }
+
+  /* Hover: a soft light follows the pointer; the workspace cards tip toward it */
+  .sp-fxon .sp-box, .sp-fxon .sp-plan, .sp-fxon .sp-post { isolation: isolate; }
+  .sp-fxon .sp-box::before, .sp-fxon .sp-plan::after, .sp-fxon .sp-post::before { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; pointer-events: none; opacity: 0; transition: opacity .4s ease;
+    background: radial-gradient(420px circle at var(--hx, 50%) var(--hy, 50%), rgba(12, 140, 94, .08), transparent 60%); }
+  .sp-fxon .sp-box:hover::before, .sp-fxon .sp-plan:hover::after, .sp-fxon .sp-post:hover::before { opacity: 1; }
+  .sp-fxon .sp-box { position: relative; transform: perspective(1200px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); }
+  .sp-fxon .sp-box:hover { box-shadow: 0 0 0 1px var(--line), var(--sh-hover); }
+  .sp-fxon .sp-post { position: relative; }
+  .sp-fxon .sp-post:hover { transform: translateY(-4px); }
+
+  /* Pricing: a green light runs around the most picked plan; prices roll when you switch */
+  .sp-fxon .sp-plan--top::before { content: ""; position: absolute; inset: -1.5px; z-index: 1; padding: 1.5px; border-radius: inherit; pointer-events: none;
+    background: conic-gradient(from var(--run, 0deg), transparent 0 72%, rgba(12, 140, 94, .2) 80%, var(--green-300) 94%, #fff 97%, transparent 100%);
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+    animation: sp-run 5s linear infinite; }
+  .sp-plan__price b.is-roll { animation: sp-roll .55s var(--ease-out); }
+
+  /* The integration rows lean into your scrolling (sample.js speeds them up) */
+  .sp-marq__t { will-change: transform; }
+}
+@property --run { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
+@keyframes sp-run { to { --run: 360deg; } }
+@keyframes sp-roll { 0% { transform: translateY(-40%); opacity: 0; filter: blur(4px); } 100% { transform: none; opacity: 1; filter: none; } }
+@keyframes sp-shake { 0%, 100% { transform: none; } 20% { transform: translateX(-3px); } 40% { transform: translateX(3px); } 60% { transform: translateX(-2px); } 80% { transform: translateX(1px); } }
+@keyframes sp-travel { 0% { stroke-dashoffset: 100; opacity: 0; } 8% { opacity: 1; } 85% { opacity: 1; } 100% { stroke-dashoffset: 7; opacity: 0; } }
+@keyframes sp-stop { 0% { stroke-dashoffset: 100; opacity: 0; } 10% { opacity: 1; } 45% { stroke-dashoffset: 57; opacity: 1; } 60%, 100% { stroke-dashoffset: 57; opacity: 0; } }
+@keyframes sp-arrive { 0%, 78%, 100% { transform: none; } 86% { transform: translateX(4px); color: var(--green-strong); } }
+@keyframes sp-beat { 0%, 100% { box-shadow: inset 0 0 0 1px var(--green-200), 0 0 0 0 rgba(12, 140, 94, .18); } 50% { box-shadow: inset 0 0 0 1px var(--green-300), 0 0 0 8px rgba(12, 140, 94, 0); } }

@@ -277,7 +277,7 @@ FEATS = [
      "Report download", "Who downloaded the report today?", 2, "4 new leads today. All 4 are in HubSpot and the team saw them in Slack.", FORM_BODY),
     ("Nurture", "workflows", "Each lead gets the right follow-up email, on its own, based on what they open.",
      "Report follow-up", "Plan a follow-up for people who download the report.", 4, "Here is a workflow: 3 emails over 2 days. It splits on who opened the first one.", MAIL_BODY),
-    ("Learn", "results", "See which piece brought in each lead and sale, then plan next week from it.",
+    ("Measure", "results", "See which piece brought in each lead and sale, then plan next week from it.",
      "Results", "How did the launch do?", 5, "LinkedIn brought the most leads. I suggest 2 more posts there next week.", RESULT_BODY),
 ]
 
@@ -286,11 +286,12 @@ def feats() -> str:
     steps = []
     for n, (word_, sid, line, crumb, ask, tools, say, body) in enumerate(FEATS):
         steps.append(f"""<li class="sp-step{" is-on" if n == 0 else ""}" id="{sid}" data-step="{n}">
-<button type="button" class="sp-step__h"><em>0{n + 1}</em><span>{word_}</span></button>
-<div class="sp-step__pane"><p class="sp-step__line">{line}</p>{win(crumb, ask, tools, say, body)}</div>
+<button type="button" class="sp-step__h"><span class="sp-step__w">{word_}</span></button>
+<div class="sp-step__more"><div><p class="sp-step__line">{line}</p></div></div>
+<div class="sp-step__pane">{win(crumb, ask, tools, say, body)}</div>
 </li>""")
     return f"""<div class="sp-frame sp-tour" style="--steps:{len(FEATS)}">
-<div class="sp-tour__stick"><ol class="sp-tour__list">{"".join(steps)}</ol></div>
+<div class="sp-tour__stick"><span class="sp-tour__rail" aria-hidden="true"><i></i></span><ol class="sp-tour__list">{"".join(steps)}</ol></div>
 </div>"""
 
 
@@ -447,8 +448,8 @@ MAIN = f"""{ICONS}
 
 TITLE = "Claritia: The Agentic Marketing Platform"
 DESC = "One platform for all Email, Social, Forms and Campaigns. Plan, write, post and send every piece from one workspace."
-CSS = '<link rel="stylesheet" href="/assets/sample.css?v=17">\n<link rel="stylesheet" href="/assets/ui-art.css?v=6">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=6">\n'
-JS = '<script src="/assets/sample.js?v=6" defer></script>\n'
+CSS = '<link rel="stylesheet" href="/assets/sample.css?v=18">\n<link rel="stylesheet" href="/assets/ui-art.css?v=6">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=6">\n'
+JS = '<script src="/assets/sample.js?v=7" defer></script>\n'
 
 def main() -> None:
     # The home page. index.html also holds the header, phone menu and footer that tools/shell.py copies into every other
