@@ -435,3 +435,6 @@ html:not(.js) .k-cursor { display: none; }
   .k-wf__two { grid-template-columns: minmax(0, 1fr); }
   .k-toast--camp { left: 50%; bottom: 236px; }
 }
+
+/* Photo avatars in the demo: the signed-in user, the Gmail reader and the new HubSpot contact */
+img.k-av, img.k-me { object-fit: cover; background: var(--surface-2); box-shadow: 0 0 0 1px rgba(0, 0, 0, .06); }

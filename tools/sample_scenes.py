@@ -33,7 +33,7 @@ RAIL = ["home", "spark", "flag", "users", "mail", "social", "form", "chart", "ge
 def app(on: str, crumb_end: str, view: str) -> str:
     rail = "".join(f'<span class="k-ri{" is-on" if n == on else ""}">{i(n)}</span>' for n in RAIL)
     return f"""<div class="k-app">
-<div class="k-rail" aria-hidden="true"><span class="k-mark"><svg><use href="#mark"/></svg></span>{rail}<span class="k-me">JR</span></div>
+<div class="k-rail" aria-hidden="true"><span class="k-mark"><svg><use href="#mark"/></svg></span>{rail}<img class="k-me" src="/assets/demo/men-32.jpg" alt="" width="26" height="26" loading="lazy"></div>
 <div class="k-main">
 <div class="k-top"><span class="k-crumb" data-off="{VIEW}">Home</span><span class="k-crumb" data-at="{VIEW}">{crumb_end}</span><span class="k-fill"></span><span class="k-search">{i("search")}Search<kbd>Ctrl K</kbd></span><span class="k-newchat">{i("plus")}New chat</span></div>
 <div class="k-body">
@@ -119,7 +119,7 @@ def email() -> str:
             ("Product updates", "New in December", "Five small things that save you time", "Dec 16")]
     old = "".join(f'<p class="k-grow"><i class="k-box"></i>{i("star")}<b>{a}</b><span>{b} <em>– {c}</em></span><time>{t}</time></p>' for a, b, c, t in rows)
     over = f"""<div class="k-win k-gmail" data-at="5800">
-<div class="k-gbar"><img src="/assets/logos/gmail.svg" alt="" width="22" height="22" loading="lazy"><b>Gmail</b><span class="k-gsearch">{i("search")}Search mail</span><span class="k-av k-av--g">M</span></div>
+<div class="k-gbar"><img src="/assets/logos/gmail.svg" alt="" width="22" height="22" loading="lazy"><b>Gmail</b><span class="k-gsearch">{i("search")}Search mail</span><img class="k-av k-av--g" src="/assets/demo/women-65.jpg" alt="" width="26" height="26" loading="lazy"></div>
 <div class="k-gbody">
 <div class="k-gside"><span class="k-compose">{i("pen")}Compose</span><span class="is-on">Inbox<b>4</b></span><span>Starred</span><span>Sent</span><span>Drafts</span></div>
 <div class="k-glist"><p class="k-gtabs"><span class="is-on">Primary</span><span>Promotions</span><span>Updates</span></p>
@@ -202,7 +202,7 @@ def forms() -> str:
 </div>
 <div class="k-win k-hub" data-at="8600">
 <div class="k-hubbar"><img src="/assets/logos/hubspot.svg" alt="" width="20" height="20" loading="lazy"><b>Contacts</b><span class="k-hubnew">New</span></div>
-<p class="k-hubwho"><span class="k-av k-av--hub">JL</span><span><b>Jamie Lee</b><small>jamie@northwind.io</small></span></p>
+<p class="k-hubwho"><img class="k-av k-av--hub" src="/assets/demo/women-26.jpg" alt="" width="40" height="40" loading="lazy" title="Jamie Lee"><span><b>Jamie Lee</b><small>jamie@northwind.io</small></span></p>
 <dl class="k-hubprops"><dt>Lifecycle stage</dt><dd>Lead</dd><dt>Original source</dt><dd>Claritia, Report form</dd><dt>Company</dt><dd>Northwind</dd></dl>
 </div>
 <div class="k-slack" data-at="9100"><img src="/assets/logos/slack.svg" alt="" width="20" height="20" loading="lazy"><span><b>Claritia</b> <small>#marketing · now</small><span>New lead from the report form: Jamie Lee, Northwind</span></span></div>"""

@@ -251,10 +251,10 @@ FORM_BODY = f"""<div class="sp-collect">
 <span class="sp-formx__b">Send me the report</span>
 <p class="sp-formx__code">&lt;script src="claritia.js"&gt;</p></div>
 <div class="sp-card"><p class="sp-card__l">New leads</p>
-<p class="sp-lead2"><span class="sp-av">J</span><span><b>Jamie Lee</b><small>Northwind, from LinkedIn</small></span>{lg("hubspot")}{lg("slack")}</p>
-<p class="sp-lead2"><span class="sp-av">S</span><span><b>Sam Ortiz</b><small>Brightline, from email</small></span>{lg("hubspot")}{lg("slack")}</p>
-<p class="sp-lead2"><span class="sp-av">A</span><span><b>Ava Chen</b><small>Fieldnote, from Google</small></span>{lg("hubspot")}{lg("slack")}</p>
-<p class="sp-lead2"><span class="sp-av">N</span><span><b>Noah Park</b><small>Tidewell, from X</small></span>{lg("hubspot")}{lg("slack")}</p></div>
+<p class="sp-lead2"><img class="sp-av" src="/assets/demo/women-26.jpg" alt="" width="22" height="22" loading="lazy"><span><b>Jamie Lee</b><small>Northwind, from LinkedIn</small></span>{lg("hubspot")}{lg("slack")}</p>
+<p class="sp-lead2"><img class="sp-av" src="/assets/demo/men-46.jpg" alt="" width="22" height="22" loading="lazy"><span><b>Sam Ortiz</b><small>Brightline, from email</small></span>{lg("hubspot")}{lg("slack")}</p>
+<p class="sp-lead2"><img class="sp-av" src="/assets/demo/women-44.jpg" alt="" width="22" height="22" loading="lazy"><span><b>Ava Chen</b><small>Fieldnote, from Google</small></span>{lg("hubspot")}{lg("slack")}</p>
+<p class="sp-lead2"><img class="sp-av" src="/assets/demo/men-75.jpg" alt="" width="22" height="22" loading="lazy"><span><b>Noah Park</b><small>Tidewell, from X</small></span>{lg("hubspot")}{lg("slack")}</p></div>
 </div>
 <p class="sp-acts"><span class="sp-act sp-act--on">Send the report to all 4</span></p>"""
 
@@ -453,7 +453,7 @@ MAIN = f"""{ICONS}
 
 TITLE = "Claritia: The Agentic Marketing Platform"
 DESC = "One platform for all Email, Social, Forms and Campaigns. Plan, write, post and send every piece from one workspace."
-CSS = '<link rel="stylesheet" href="/assets/sample.css?v=19">\n<link rel="stylesheet" href="/assets/ui-art.css?v=6">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=6">\n'
+CSS = '<link rel="stylesheet" href="/assets/sample.css?v=20">\n<link rel="stylesheet" href="/assets/ui-art.css?v=6">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=7">\n'
 JS = '<script src="/assets/sample.js?v=8" defer></script>\n'
 
 def main() -> None:

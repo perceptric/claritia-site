@@ -703,3 +703,7 @@ a.sp-chip2:hover { opacity: 1; transform: scale(1.12); }
   .sp-step__ic .i { width: 18px; height: 18px; }
   .sp-step__more { padding-left: 50px; }
 }
+
+/* Photo avatars: people get a face, companies keep their letter badge */
+img.sp-av { object-fit: cover; background: var(--surface-2); box-shadow: 0 0 0 1px rgba(0, 0, 0, .06); }
+.sp-lead2 img.sp-av { width: 28px; height: 28px; }
