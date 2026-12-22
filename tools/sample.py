@@ -337,7 +337,7 @@ PLANS = [
 
 # What each plan adds on top of the one before it (tools/pricing.py has every feature).
 PLAN_PLUS = [
-    ("What you get", ["Forms, social posts, email and landing pages", "Claritia AI writes in your brand", "840 form templates", "Use it from Claude or ChatGPT"]),
+    ("What you get", ["Forms, social posts, email and landing pages", "Claritia AI writes in your brand", "1,000 form templates", "Use it from Claude or ChatGPT"]),
     ("Everything in the trial, plus", ["Your brand on every form", "No Claritia badge on forms", "Send leads to HubSpot and 10 more CRMs", "Alerts in Slack, Teams or Discord", "Take payments and e-signatures"]),
     ("Everything in Growth, plus", ["Emails from your own domain", "Your own link tracking domain", "Inbox health report", "Send each lead to the right person"]),
     ("Everything in Pro, plus", ["Your own domain for forms", "Salesforce two-way sync", "See where people drop off", "Save half-finished answers", "Chat help"]),
@@ -431,7 +431,7 @@ def end() -> str:
 <h2 class="sp-h2" id="end-h">Try Claritia <span class="sp-tone">for free.</span></h2>
 <p class="sp-lead">Add your website and ask for your first campaign. The first 30 days are free, with no card.</p>
 <p class="sp-cta sp-cta--left"><a class="btn btn--green btn--lg" href="{SIGNUP}">Start free trial{i("arrow")}</a><a class="btn sp-btn-dark btn--lg" href="{DEMO}">Book a demo</a></p>
-<div class="sp-endstats"><p><span>Form templates</span><b data-countup>840</b></p><p><span>Integrations</span><b data-countup>65</b></p><p><span>Free trial</span><b data-countup>30 days</b></p></div>
+<div class="sp-endstats"><p><span>Form templates</span><b data-countup>1,000</b></p><p><span>Integrations</span><b data-countup>65</b></p><p><span>Free trial</span><b data-countup>30 days</b></p></div>
 </div>
 <div class="sp-end__stage" aria-hidden="true"><div class="sp-end__orbits">{rings}</div><i class="sp-end__glow"></i><div class="sp-end__figure" data-slot-figure></div></div>
 </div></div>

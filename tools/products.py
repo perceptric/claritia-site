@@ -277,17 +277,17 @@ def forms_page():
             ("Every answer, ready to use", "Each fill is saved with the page and campaign it came from, then sent to HubSpot, Salesforce, Google Sheets, Slack or your email list.", None, card("Submissions", hogan, "Example data")),
         ]))
         + frame(how("From one sentence to live in minutes", [
-            ("Describe the form", "Tell Claritia who it's for and what it needs to ask. Or pick one of 840 templates."),
+            ("Describe the form", "Tell Claritia who it's for and what it needs to ask. Or pick one of 1,000 templates."),
             ("Make it yours", "Your style, your logic, your thank-you screen and the meeting it books."),
             ("Share it or put it on your site", "A link, a QR code, or one line of code for any website."),
             ("Watch the leads come in", "Answers land in Submissions and in the tools you connect."),
         ], card("Share", share)))
-        + frame(shelf("Start from a template", "Real forms in 85 categories, each free on every plan.", ["food-catering-calculator", "agency-project-inquiry", "healthcare-patient-intake", "construction-roof-inspection", "creative-photo-session", "events-registration"], f"See all {len(tpl.T)} templates", "/templates"))
+        + frame(shelf("Start from a template", "Real forms in 85 categories, each free on every plan.", ["food-catering-calculator", "agency-project-inquiry", "healthcare-patient-intake", "construction-roof-inspection", "creative-photo-session", "events-registration"], f"See all {len(tpl.T):,} templates", "/templates"))
         + frame(guides("Guides to online form builders", FORMS_GUIDES))
         + frame(faq(FORMS_FAQ))
         + cta()
     )
-    return page("/products/forms", "Online Form Builder for Your Website, Free to Start · Claritia", f"Claritia is an online form builder for your website. Describe a form and Claritia builds it in your brand, with logic, payments and booking. {len(tpl.T)} free templates.", main, faq_ld(FORMS_FAQ))
+    return page("/products/forms", "Online Form Builder for Your Website, Free to Start · Claritia", f"Claritia is an online form builder for your website. Describe a form and Claritia builds it in your brand, with logic, payments and booking. {len(tpl.T):,} free templates.", main, faq_ld(FORMS_FAQ))
 
 
 # Meetings ----------------------------------------------------------------------------------------------------------

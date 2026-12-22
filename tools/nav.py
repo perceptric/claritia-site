@@ -151,7 +151,7 @@ def solutions_panel() -> str:
 
 def resources_panel() -> str:
     rows = [("Blog", "n-book", "/blog", "Guides and news"), ("MCP server", "n-plug", go("/platform/mcp", "/#mcp"), "Use Claritia from Claude, ChatGPT or Cursor"),
-            ("Form templates", "n-grid", "/templates", "840 forms to start from"), ("llms.txt", "n-file", "/llms.txt", "Claritia in plain text for AI tools")]
+            ("Form templates", "n-grid", "/templates", "1,000 forms to start from"), ("llms.txt", "n-file", "/llms.txt", "Claritia in plain text for AI tools")]
     for name, slug in [("Claritia vs Mailchimp", "mailchimp"), ("Claritia vs HubSpot", "hubspot"), ("Claritia vs Buffer", "buffer"), ("Claritia vs Typeform", "typeform")]:
         if exists(f"/compare/{slug}"):
             rows.append((name, "n-vs", f"/compare/{slug}", "How they differ"))

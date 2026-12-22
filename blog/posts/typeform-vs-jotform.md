@@ -168,7 +168,7 @@ Why Typeform and Jotform users look at it:
 
 Growth is $49 a month ($39 billed yearly) with 2,000 submissions a month. See [pricing](/pricing) for every plan.
 
-To be fair, Claritia is a newer tool, so its app marketplace and community are smaller than either of these. It has no Zapier or Make apps listed yet, and it has far fewer templates than Jotform, with 840. It has no built-in meeting booking, so use a scheduling tool next to it.
+To be fair, Claritia is a newer tool, so its app marketplace and community are smaller than either of these. It has no Zapier or Make apps listed yet, and it has far fewer templates than Jotform, with 1,000. It has no built-in meeting booking, so use a scheduling tool next to it.
 
 ## Questions
 

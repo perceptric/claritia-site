@@ -70,7 +70,7 @@ GROUPS = [
         ("Checks on every field", [Y, Y, Y, Y, Y]),
         ("Thank-you screen", [Y, Y, Y, Y, Y]),
         ("18 form styles", [Y, Y, Y, Y, Y]),
-        ("840 form templates", [Y, Y, Y, Y, Y]),
+        ("1,000 form templates", [Y, Y, Y, Y, Y]),
         ("Works on phones and by keyboard", [Y, Y, Y, Y, Y]),
         ("e-Signatures", [N, Y, Y, Y, Y]),
         ("Stripe payment", [N, Y, Y, Y, Y]),

@@ -62,7 +62,7 @@ Almost every tool says it has logic. Five checks show how much you really get:
 
 [Claritia](/) is one platform for email, social, forms and campaigns. Each form answer starts a follow-up email workflow and sends the lead to your CRM.
 
-Claritia builds a form from a sentence, or you can start from one of 840 templates. Claritia also drafts the follow-up emails in your brand's voice, and you approve them before anything goes out.
+Claritia builds a form from a sentence, or you can start from one of 1,000 templates. Claritia also drafts the follow-up emails in your brand's voice, and you approve them before anything goes out.
 
 Its forms come with conditional logic and step skips on every plan, plus calculations and formulas. After submit, the follow-up workflow can branch on the same answers, so each lead gets the email that fits.
 

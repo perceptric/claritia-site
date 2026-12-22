@@ -147,7 +147,7 @@ If neither fits because your form should start a sales conversation, read on.
 
 [Claritia](/) is one platform for email, social, forms and campaigns. Its forms collect leads and start follow-up email workflows, and each lead can go to your CRM.
 
-It builds forms from a sentence or one of 840 templates. Claritia drafts the follow-up emails in your brand's voice for you to approve.
+It builds forms from a sentence or one of 1,000 templates. Claritia drafts the follow-up emails in your brand's voice for you to approve.
 
 Both tools stop when a lead hits submit. A Claritia form can go one step further and start a follow-up email the moment it's sent. See [Claritia Forms](/products/forms) for the full list.
 

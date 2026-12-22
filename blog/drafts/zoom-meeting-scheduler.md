@@ -95,7 +95,7 @@ From then on, each booking makes a new Zoom meeting on the host's account. The j
 
 When your Zoom calls come from your website, a plain link loses you the chance to ask questions first. A form that ends in booking fixes that.
 
-1. In Claritia, build a form from a sentence or start from one of 840 [templates](/templates), such as a demo request or a discovery call.
+1. In Claritia, build a form from a sentence or start from one of 1,000 [templates](/templates), such as a demo request or a discovery call.
 2. Add booking to the last page and pick the meeting type you set up with Zoom.
 3. Embed the form on your site with one script tag, or share it by link.
 
@@ -133,7 +133,7 @@ Before you share the link widely, book a meeting with yourself from a private br
 
 [Claritia](/) is a forms, scheduling and follow-up app built for small B2B teams that want every lead from their website to reach the right rep and book a meeting before they leave the page.
 
-It builds forms from a sentence or one of 840 templates, opens the right person's calendar the moment the form is sent, routes each lead by its answers, and drafts follow-up emails in your brand's voice for you to approve.
+It builds forms from a sentence or one of 1,000 templates, opens the right person's calendar the moment the form is sent, routes each lead by its answers, and drafts follow-up emails in your brand's voice for you to approve.
 
 Zoom links are on every plan, Free included. Each booking makes a new Zoom meeting on the host's own account, with Google Calendar or Outlook. The free plan has one meeting type on one calendar, and Claritia is a newer tool, with a smaller marketplace and no Zapier or Make apps listed yet.
 

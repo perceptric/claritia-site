@@ -418,6 +418,7 @@
   <url><loc>https://tryclaritia.com/templates/category/appointment/healthcare</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/appointment/wellness</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/appointment/beauty</loc></url>
+  <url><loc>https://tryclaritia.com/templates/category/appointment/events</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/appointment/pets</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/booking/construction</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/booking/wellness</loc></url>
@@ -431,11 +432,17 @@
   <url><loc>https://tryclaritia.com/templates/category/class/education</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/callback/any-business</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/callback/insurance</loc></url>
+  <url><loc>https://tryclaritia.com/templates/category/order/construction</loc></url>
+  <url><loc>https://tryclaritia.com/templates/category/order/education</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/order/ecommerce</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/order/manufacturing</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/order/events</loc></url>
+  <url><loc>https://tryclaritia.com/templates/category/order/nonprofit</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/order/food</loc></url>
+  <url><loc>https://tryclaritia.com/templates/category/order/creative</loc></url>
+  <url><loc>https://tryclaritia.com/templates/category/order/sports</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/order/retail</loc></url>
+  <url><loc>https://tryclaritia.com/templates/category/order/agriculture</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/payment/construction</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/payment/education</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/payment/nonprofit</loc></url>
@@ -513,29 +520,39 @@
   <url><loc>https://tryclaritia.com/templates/category/survey/any-business</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/survey/saas</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/survey/education</loc></url>
+  <url><loc>https://tryclaritia.com/templates/category/survey/nonprofit</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/survey/hr</loc></url>
+  <url><loc>https://tryclaritia.com/templates/category/survey/government</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/evaluation/education</loc></url>
+  <url><loc>https://tryclaritia.com/templates/category/evaluation/events</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/evaluation/hr</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/questionnaire/any-business</loc></url>
+  <url><loc>https://tryclaritia.com/templates/category/questionnaire/consulting</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/nps/any-business</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/csat/any-business</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/csat/construction</loc></url>
+  <url><loc>https://tryclaritia.com/templates/category/csat/hospitality</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/product-feedback/any-business</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/product-feedback/saas</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/feature-request/saas</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/bug-report/saas</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/bug-report/it</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/exit/any-business</loc></url>
+  <url><loc>https://tryclaritia.com/templates/category/exit/saas</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/exit/hr</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/engagement/any-business</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/engagement/hr</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/market-research/any-business</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/market-research/saas</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/market-research/ecommerce</loc></url>
+  <url><loc>https://tryclaritia.com/templates/category/poll/personal</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/testimonial/any-business</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/quiz/finance</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/quiz/education</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/quiz/ecommerce</loc></url>
+  <url><loc>https://tryclaritia.com/templates/category/quiz/retail</loc></url>
+  <url><loc>https://tryclaritia.com/templates/category/personality/coaching</loc></url>
+  <url><loc>https://tryclaritia.com/templates/category/personality/personal</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/knowledge/education</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/product-finder/ecommerce</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/product-finder/retail</loc></url>
@@ -551,15 +568,20 @@
   <url><loc>https://tryclaritia.com/templates/category/client-onboarding/legal</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/client-onboarding/accounting</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/employee-onboarding/hr</loc></url>
+  <url><loc>https://tryclaritia.com/templates/category/employee-onboarding/it</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/patient-intake/healthcare</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/patient-intake/wellness</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/brief/agency</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/brief/creative</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/brief/media</loc></url>
+  <url><loc>https://tryclaritia.com/templates/category/brief/architecture</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/offboarding/hr</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/checklist/logistics</loc></url>
+  <url><loc>https://tryclaritia.com/templates/category/checklist/retail</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/inspection/construction</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/report/construction</loc></url>
+  <url><loc>https://tryclaritia.com/templates/category/report/manufacturing</loc></url>
+  <url><loc>https://tryclaritia.com/templates/category/report/agriculture</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/request/any-business</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/request/saas</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/request/agency</loc></url>
@@ -567,11 +589,17 @@
   <url><loc>https://tryclaritia.com/templates/category/request/manufacturing</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/request/hr</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/request/it</loc></url>
+  <url><loc>https://tryclaritia.com/templates/category/tracking/wellness</loc></url>
+  <url><loc>https://tryclaritia.com/templates/category/tracking/agriculture</loc></url>
+  <url><loc>https://tryclaritia.com/templates/category/tracking/personal</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/incident/manufacturing</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/time-off/hr</loc></url>
+  <url><loc>https://tryclaritia.com/templates/category/purchase-request/any-business</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/expense/any-business</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/return/ecommerce</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/return/retail</loc></url>
+  <url><loc>https://tryclaritia.com/templates/category/consent/healthcare</loc></url>
+  <url><loc>https://tryclaritia.com/templates/category/consent/beauty</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/consent/education</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/waiver/fitness</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/waiver/sports</loc></url>
@@ -580,7 +608,9 @@
   <url><loc>https://tryclaritia.com/templates/category/data-request/saas</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/terms/any-business</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/terms/saas</loc></url>
+  <url><loc>https://tryclaritia.com/templates/category/terms/agency</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/terms/creative</loc></url>
+  <url><loc>https://tryclaritia.com/templates/category/terms/personal</loc></url>
   <url><loc>https://tryclaritia.com/templates/general-contact-us</loc></url>
   <url><loc>https://tryclaritia.com/templates/general-newsletter</loc></url>
   <url><loc>https://tryclaritia.com/templates/general-book-a-call</loc></url>
@@ -1421,5 +1451,165 @@
   <url><loc>https://tryclaritia.com/templates/insurance-life-insurance-calculator</loc></url>
   <url><loc>https://tryclaritia.com/templates/retail-custom-framing-calculator</loc></url>
   <url><loc>https://tryclaritia.com/templates/ecommerce-wholesale-order-calculator</loc></url>
+  <url><loc>https://tryclaritia.com/templates/personal-game-night-planner</loc></url>
+  <url><loc>https://tryclaritia.com/templates/personal-family-visit-planner</loc></url>
+  <url><loc>https://tryclaritia.com/templates/personal-carpool-sign-up</loc></url>
+  <url><loc>https://tryclaritia.com/templates/personal-chore-chart</loc></url>
+  <url><loc>https://tryclaritia.com/templates/personal-shared-trip-costs</loc></url>
+  <url><loc>https://tryclaritia.com/templates/personal-camping-packing-list</loc></url>
+  <url><loc>https://tryclaritia.com/templates/personal-shared-house-agreement</loc></url>
+  <url><loc>https://tryclaritia.com/templates/personal-lending-agreement</loc></url>
+  <url><loc>https://tryclaritia.com/templates/personal-pet-sitting-agreement</loc></url>
+  <url><loc>https://tryclaritia.com/templates/personal-movie-night-ratings</loc></url>
+  <url><loc>https://tryclaritia.com/templates/personal-cook-off-score-sheet</loc></url>
+  <url><loc>https://tryclaritia.com/templates/personal-guess-the-number</loc></url>
+  <url><loc>https://tryclaritia.com/templates/personal-how-adventurous-are-you</loc></url>
+  <url><loc>https://tryclaritia.com/templates/personal-party-theme-picker</loc></url>
+  <url><loc>https://tryclaritia.com/templates/personal-whats-for-dinner</loc></url>
+  <url><loc>https://tryclaritia.com/templates/personal-group-takeout-order</loc></url>
+  <url><loc>https://tryclaritia.com/templates/personal-bake-sale-order</loc></url>
+  <url><loc>https://tryclaritia.com/templates/personal-guest-book-note</loc></url>
+  <url><loc>https://tryclaritia.com/templates/personal-find-me-a-gift</loc></url>
+  <url><loc>https://tryclaritia.com/templates/faith-church-lunch-order</loc></url>
+  <url><loc>https://tryclaritia.com/templates/faith-building-use-agreement</loc></url>
+  <url><loc>https://tryclaritia.com/templates/faith-nursery-helper-schedule</loc></url>
+  <url><loc>https://tryclaritia.com/templates/faith-ways-to-serve</loc></url>
+  <url><loc>https://tryclaritia.com/templates/faith-sunday-service-feedback</loc></url>
+  <url><loc>https://tryclaritia.com/templates/faith-mission-trip-budget</loc></url>
+  <url><loc>https://tryclaritia.com/templates/sports-team-uniform-order</loc></url>
+  <url><loc>https://tryclaritia.com/templates/sports-snack-bar-order</loc></url>
+  <url><loc>https://tryclaritia.com/templates/sports-practice-time-poll</loc></url>
+  <url><loc>https://tryclaritia.com/templates/sports-field-safety-check</loc></url>
+  <url><loc>https://tryclaritia.com/templates/sports-coach-feedback</loc></url>
+  <url><loc>https://tryclaritia.com/templates/education-yearbook-order</loc></url>
+  <url><loc>https://tryclaritia.com/templates/education-book-fair-order</loc></url>
+  <url><loc>https://tryclaritia.com/templates/education-school-lunch-order</loc></url>
+  <url><loc>https://tryclaritia.com/templates/education-pickup-permission</loc></url>
+  <url><loc>https://tryclaritia.com/templates/education-school-laptop-loan</loc></url>
+  <url><loc>https://tryclaritia.com/templates/education-study-group-times</loc></url>
+  <url><loc>https://tryclaritia.com/templates/education-true-or-false</loc></url>
+  <url><loc>https://tryclaritia.com/templates/education-fill-in-the-blanks</loc></url>
+  <url><loc>https://tryclaritia.com/templates/education-class-trip-money</loc></url>
+  <url><loc>https://tryclaritia.com/templates/education-science-fair-judging</loc></url>
+  <url><loc>https://tryclaritia.com/templates/events-hackathon-judge-sheet</loc></url>
+  <url><loc>https://tryclaritia.com/templates/events-costume-contest-vote</loc></url>
+  <url><loc>https://tryclaritia.com/templates/events-lost-and-found</loc></url>
+  <url><loc>https://tryclaritia.com/templates/nonprofit-raffle-ticket-order</loc></url>
+  <url><loc>https://tryclaritia.com/templates/nonprofit-grant-budget-by-line</loc></url>
+  <url><loc>https://tryclaritia.com/templates/nonprofit-grant-size-request</loc></url>
+  <url><loc>https://tryclaritia.com/templates/nonprofit-food-pantry-pickup</loc></url>
+  <url><loc>https://tryclaritia.com/templates/hospitality-breakfast-to-your-room</loc></url>
+  <url><loc>https://tryclaritia.com/templates/hospitality-slide-your-stay</loc></url>
+  <url><loc>https://tryclaritia.com/templates/food-weekly-supply-order</loc></url>
+  <url><loc>https://tryclaritia.com/templates/agriculture-plant-sale-order</loc></url>
+  <url><loc>https://tryclaritia.com/templates/agriculture-hay-and-feed-order</loc></url>
+  <url><loc>https://tryclaritia.com/templates/agriculture-farm-stand-order</loc></url>
+  <url><loc>https://tryclaritia.com/templates/agriculture-harvest-log</loc></url>
+  <url><loc>https://tryclaritia.com/templates/agriculture-livestock-health-log</loc></url>
+  <url><loc>https://tryclaritia.com/templates/agriculture-pasture-lease</loc></url>
+  <url><loc>https://tryclaritia.com/templates/agriculture-farm-visit-waiver</loc></url>
+  <url><loc>https://tryclaritia.com/templates/agriculture-farm-tour-times</loc></url>
+  <url><loc>https://tryclaritia.com/templates/agriculture-organic-readiness-check</loc></url>
+  <url><loc>https://tryclaritia.com/templates/agriculture-farm-box-feedback</loc></url>
+  <url><loc>https://tryclaritia.com/templates/architecture-printed-drawings-order</loc></url>
+  <url><loc>https://tryclaritia.com/templates/architecture-material-samples-order</loc></url>
+  <url><loc>https://tryclaritia.com/templates/architecture-design-services-agreement</loc></url>
+  <url><loc>https://tryclaritia.com/templates/architecture-drawing-approval</loc></url>
+  <url><loc>https://tryclaritia.com/templates/architecture-site-visit-times</loc></url>
+  <url><loc>https://tryclaritia.com/templates/architecture-room-by-room-wish-list</loc></url>
+  <url><loc>https://tryclaritia.com/templates/architecture-permit-set-checklist</loc></url>
+  <url><loc>https://tryclaritia.com/templates/architecture-house-style-sliders</loc></url>
+  <url><loc>https://tryclaritia.com/templates/architecture-life-in-your-new-building</loc></url>
+  <url><loc>https://tryclaritia.com/templates/solar-panel-cleaning-order</loc></url>
+  <url><loc>https://tryclaritia.com/templates/solar-roof-visit-times</loc></url>
+  <url><loc>https://tryclaritia.com/templates/solar-solar-handover-checklist</loc></url>
+  <url><loc>https://tryclaritia.com/templates/solar-solar-install-review</loc></url>
+  <url><loc>https://tryclaritia.com/templates/solar-power-use-sliders</loc></url>
+  <url><loc>https://tryclaritia.com/templates/security-keys-and-access-cards-order</loc></url>
+  <url><loc>https://tryclaritia.com/templates/security-site-visitor-sign-in</loc></url>
+  <url><loc>https://tryclaritia.com/templates/security-key-holder-agreement</loc></url>
+  <url><loc>https://tryclaritia.com/templates/security-opening-and-closing-check</loc></url>
+  <url><loc>https://tryclaritia.com/templates/security-guard-service-feedback</loc></url>
+  <url><loc>https://tryclaritia.com/templates/security-alarm-test-visit</loc></url>
+  <url><loc>https://tryclaritia.com/templates/security-loss-prevention-quiz</loc></url>
+  <url><loc>https://tryclaritia.com/templates/manufacturing-spare-parts-order</loc></url>
+  <url><loc>https://tryclaritia.com/templates/manufacturing-shift-production-count</loc></url>
+  <url><loc>https://tryclaritia.com/templates/manufacturing-supplier-scorecard</loc></url>
+  <url><loc>https://tryclaritia.com/templates/manufacturing-shop-floor-safety-quiz</loc></url>
+  <url><loc>https://tryclaritia.com/templates/manufacturing-line-change-request</loc></url>
+  <url><loc>https://tryclaritia.com/templates/logistics-moving-boxes-and-supplies</loc></url>
+  <url><loc>https://tryclaritia.com/templates/logistics-dock-time-request</loc></url>
+  <url><loc>https://tryclaritia.com/templates/logistics-packing-list</loc></url>
+  <url><loc>https://tryclaritia.com/templates/logistics-accident-scene-checklist</loc></url>
+  <url><loc>https://tryclaritia.com/templates/logistics-leave-it-at-the-door</loc></url>
+  <url><loc>https://tryclaritia.com/templates/logistics-rate-your-delivery</loc></url>
+  <url><loc>https://tryclaritia.com/templates/automotive-fuel-cost-check</loc></url>
+  <url><loc>https://tryclaritia.com/templates/ecommerce-return-in-a-sentence</loc></url>
+  <url><loc>https://tryclaritia.com/templates/retail-return-several-items</loc></url>
+  <url><loc>https://tryclaritia.com/templates/retail-return-at-the-counter</loc></url>
+  <url><loc>https://tryclaritia.com/templates/beauty-salon-product-refill</loc></url>
+  <url><loc>https://tryclaritia.com/templates/beauty-bridal-trial-times</loc></url>
+  <url><loc>https://tryclaritia.com/templates/beauty-patch-test-consent</loc></url>
+  <url><loc>https://tryclaritia.com/templates/beauty-allergy-check-before-your-visit</loc></url>
+  <url><loc>https://tryclaritia.com/templates/beauty-find-your-scent</loc></url>
+  <url><loc>https://tryclaritia.com/templates/fitness-find-your-bike-size</loc></url>
+  <url><loc>https://tryclaritia.com/templates/fitness-habit-week</loc></url>
+  <url><loc>https://tryclaritia.com/templates/pets-kennel-extras-order</loc></url>
+  <url><loc>https://tryclaritia.com/templates/general-score-in-a-sentence</loc></url>
+  <url><loc>https://tryclaritia.com/templates/general-use-my-review</loc></url>
+  <url><loc>https://tryclaritia.com/templates/general-privacy-choices</loc></url>
+  <url><loc>https://tryclaritia.com/templates/general-ask-what-you-know-about-me</loc></url>
+  <url><loc>https://tryclaritia.com/templates/general-ask-to-buy-something</loc></url>
+  <url><loc>https://tryclaritia.com/templates/saas-idea-in-a-sentence</loc></url>
+  <url><loc>https://tryclaritia.com/templates/saas-before-you-report-a-bug</loc></url>
+  <url><loc>https://tryclaritia.com/templates/saas-bug-bash-log</loc></url>
+  <url><loc>https://tryclaritia.com/templates/saas-leaving-in-three-taps</loc></url>
+  <url><loc>https://tryclaritia.com/templates/it-whats-acting-up</loc></url>
+  <url><loc>https://tryclaritia.com/templates/it-ask-it-in-a-sentence</loc></url>
+  <url><loc>https://tryclaritia.com/templates/it-new-laptop-setup</loc></url>
+  <url><loc>https://tryclaritia.com/templates/hr-skills-self-check</loc></url>
+  <url><loc>https://tryclaritia.com/templates/hr-equipment-return-sign-off</loc></url>
+  <url><loc>https://tryclaritia.com/templates/hr-interview-times</loc></url>
+  <url><loc>https://tryclaritia.com/templates/accounting-expense-in-a-sentence</loc></url>
+  <url><loc>https://tryclaritia.com/templates/accounting-tax-appointment</loc></url>
+  <url><loc>https://tryclaritia.com/templates/accounting-engagement-letter</loc></url>
+  <url><loc>https://tryclaritia.com/templates/accounting-e-file-permission</loc></url>
+  <url><loc>https://tryclaritia.com/templates/accounting-tax-season-feedback</loc></url>
+  <url><loc>https://tryclaritia.com/templates/accounting-how-tidy-are-your-books</loc></url>
+  <url><loc>https://tryclaritia.com/templates/legal-mediation-times</loc></url>
+  <url><loc>https://tryclaritia.com/templates/legal-asset-and-debt-list</loc></url>
+  <url><loc>https://tryclaritia.com/templates/legal-law-firm-client-feedback</loc></url>
+  <url><loc>https://tryclaritia.com/templates/legal-startup-legal-checkup</loc></url>
+  <url><loc>https://tryclaritia.com/templates/legal-speak-for-me</loc></url>
+  <url><loc>https://tryclaritia.com/templates/insurance-home-inventory</loc></url>
+  <url><loc>https://tryclaritia.com/templates/insurance-adjuster-visit-times</loc></url>
+  <url><loc>https://tryclaritia.com/templates/insurance-cancel-my-policy</loc></url>
+  <url><loc>https://tryclaritia.com/templates/insurance-renewal-checkup</loc></url>
+  <url><loc>https://tryclaritia.com/templates/insurance-claim-feedback</loc></url>
+  <url><loc>https://tryclaritia.com/templates/insurance-what-cover-do-i-need</loc></url>
+  <url><loc>https://tryclaritia.com/templates/government-records-copies-order</loc></url>
+  <url><loc>https://tryclaritia.com/templates/government-building-inspection-times</loc></url>
+  <url><loc>https://tryclaritia.com/templates/government-park-shelter-permit</loc></url>
+  <url><loc>https://tryclaritia.com/templates/government-library-hours-poll</loc></url>
+  <url><loc>https://tryclaritia.com/templates/government-city-services-survey</loc></url>
+  <url><loc>https://tryclaritia.com/templates/government-neighborhood-needs-check</loc></url>
+  <url><loc>https://tryclaritia.com/templates/government-pothole-in-a-sentence</loc></url>
+  <url><loc>https://tryclaritia.com/templates/coaching-group-call-times</loc></url>
+  <url><loc>https://tryclaritia.com/templates/coaching-coaching-agreement</loc></url>
+  <url><loc>https://tryclaritia.com/templates/coaching-session-feedback</loc></url>
+  <url><loc>https://tryclaritia.com/templates/coaching-how-you-like-to-work</loc></url>
+  <url><loc>https://tryclaritia.com/templates/coaching-mood-and-energy-log</loc></url>
+  <url><loc>https://tryclaritia.com/templates/consulting-mutual-nda</loc></url>
+  <url><loc>https://tryclaritia.com/templates/consulting-process-health-check</loc></url>
+  <url><loc>https://tryclaritia.com/templates/consulting-workshop-pulse</loc></url>
+  <url><loc>https://tryclaritia.com/templates/consulting-how-i-buy</loc></url>
+  <url><loc>https://tryclaritia.com/templates/media-fan-merch-order</loc></url>
+  <url><loc>https://tryclaritia.com/templates/media-recording-slots</loc></url>
+  <url><loc>https://tryclaritia.com/templates/media-brand-deal-agreement</loc></url>
+  <url><loc>https://tryclaritia.com/templates/media-episode-launch-checklist</loc></url>
+  <url><loc>https://tryclaritia.com/templates/media-ready-to-start-a-podcast</loc></url>
+  <url><loc>https://tryclaritia.com/templates/creative-photo-print-order</loc></url>
+  <url><loc>https://tryclaritia.com/templates/healthcare-medical-records-release</loc></url>
+  <url><loc>https://tryclaritia.com/templates/wellness-pain-and-sleep-check-in</loc></url>
   <!-- templates:end -->
 </urlset>

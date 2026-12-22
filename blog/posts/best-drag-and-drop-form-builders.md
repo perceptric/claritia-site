@@ -70,7 +70,7 @@ Prices checked November 2026.
 
 [Claritia](/) is one platform for email, social, forms and campaigns. Its forms collect leads and start follow-up email workflows, and each lead can go to your CRM.
 
-It builds forms from a sentence or one of 840 templates. Claritia also drafts the follow-up emails, and you approve them before anything goes out.
+It builds forms from a sentence or one of 1,000 templates. Claritia also drafts the follow-up emails, and you approve them before anything goes out.
 
 It works differently from a classic drag and drop builder. Claritia's AI form builder writes the questions and pages from your sentence. Then you change anything by hand or by asking Claritia.
 
@@ -83,7 +83,7 @@ It works differently from a classic drag and drop builder. Claritia's AI form bu
 - **Claritia's AI form builder:** Builds a form from a plain sentence, and adds or fixes questions when you ask.
 - **15 field types:** Including file uploads, on every plan.
 - **Pages and logic:** Multi-page forms, show-if logic, page skips and calculations on every plan.
-- **840 templates and 18 styles:** Start from a real form in your field. See the [form templates](/templates).
+- **1,000 templates and 18 styles:** Start from a real form in your field. See the [form templates](/templates).
 - **Follow-up after the form:** Each answer can start an email workflow, with waits and branches on the answers.
 
 ### Pros
@@ -373,4 +373,4 @@ Pick two builders from this list and build the same real form in each. The one y
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first form from one sentence, free for 30 days.
 
-You can also browse the [840 form templates](/templates) or see how [Claritia forms](/products/forms) work.
+You can also browse the [1,000 form templates](/templates) or see how [Claritia forms](/products/forms) work.

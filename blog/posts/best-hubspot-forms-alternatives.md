@@ -68,7 +68,7 @@ Price matters, but it's rarely the reason a switch goes wrong. These five checks
 
 [Claritia](/) is one platform for email, social, forms and campaigns. Each form answer starts a follow-up email workflow and sends the lead to HubSpot.
 
-Claritia builds a form from a sentence or reads your website to build one. You can also start from one of 840 templates. Claritia drafts the follow-up emails in your brand's voice, and you approve them before anything goes out.
+Claritia builds a form from a sentence or reads your website to build one. You can also start from one of 1,000 templates. Claritia drafts the follow-up emails in your brand's voice, and you approve them before anything goes out.
 
 Its forms send leads to HubSpot on the Growth plan, and the HubSpot connection works both ways. A workflow can send a follow-up email right after submit and another one a few days later.
 
@@ -82,7 +82,7 @@ Its forms send leads to HubSpot on the Growth plan, and the HubSpot connection w
 - **Follow-up after submit:** Each form fill can start an email workflow with waits and branches on answers.
 - **Conditional logic:** Show-if logic and page skips on every plan.
 - **Right person for each lead:** On Pro and above, a lead can go to the right person by its answers, with a log of why.
-- **AI form builder:** Describe the form in a sentence, or start from one of 840 templates.
+- **AI form builder:** Describe the form in a sentence, or start from one of 1,000 templates.
 - **Hidden fields:** Keep UTM tags, the page and the referrer with each lead.
 
 ![Claritia's Share screen with the form link, the embed code and the ways the form can show on a page](/assets/blog/ui/ui-forms-share.webp)

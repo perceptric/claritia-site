@@ -535,7 +535,7 @@ def rail(current) -> str:
     all_on = kind == "all"
     return (
         '<nav class="trail" aria-label="Form template menus">'
-        f'<a class="trail__i{" is-on" if all_on else ""}" href="/templates"{" aria-current=\"page\"" if all_on else ""}><span>All form templates</span><small>{len(T)}</small></a>'
+        f'<a class="trail__i{" is-on" if all_on else ""}" href="/templates"{" aria-current=\"page\"" if all_on else ""}><span>All form templates</span><small>{len(T):,}</small></a>'
         + rail_row("pages", "multi", kind == "pages")
         + menu("Category", cat_rows, True)
         + menu("Industry", ind_rows, True)
@@ -610,7 +610,7 @@ def gallery(current, items, way: str = "one") -> str:
       {rail(current)}
       <div class="tgal__main">
         <div class="tfilter">
-          <label class="tsearch"><span class="sr-only">Search form templates</span><svg aria-hidden="true"><use href="#i-search"/></svg><input type="search" placeholder="Search {len(items)} form templates" data-search></label>
+          <label class="tsearch"><span class="sr-only">Search form templates</span><svg aria-hidden="true"><use href="#i-search"/></svg><input type="search" placeholder="Search {len(items):,} form templates" data-search></label>
           <div class="tdds" role="group" aria-label="Filters">{chips_for(items)}</div>
         </div>
         {jump(current)}
@@ -1088,7 +1088,7 @@ def index_page():
     <div class="wrap"><div class="thero__in">
       
       <h1 class="display reveal" data-delay="1">Form templates<br><span class="two">for every industry.</span></h1>
-      <p class="lead reveal" data-delay="2">{len(T)} ready forms for {len(HAS_PAGE["industry"])} industries in {len(THEMES)} styles: demo requests, quotes, intake, applications, surveys and quizzes. Try any of them here. Use one and it goes live on your site in a click, with every answer saved as a contact.</p>
+      <p class="lead reveal" data-delay="2">{len(T):,} ready forms for {len(HAS_PAGE["industry"])} industries in {len(THEMES)} styles: demo requests, quotes, intake, applications, surveys and quizzes. Try any of them here. Use one and it goes live on your site in a click, with every answer saved as a contact.</p>
       <div class="hero__ctas reveal" data-delay="3"><a class="btn btn--primary btn--lg" href="#all">Browse form templates</a><a class="btn btn--ghost btn--lg" href="{APP}/signup">Start free</a></div>
     </div></div>
   </section>
@@ -1137,7 +1137,7 @@ def index_page():
     page(
         "/templates",
         "Free form templates for every industry | Claritia",
-        f"{len(T)} free form templates for {len(HAS_PAGE['industry'])} industries in {len(THEMES)} styles: demo requests, quotes, intake, applications, surveys and quizzes. Try each one, then use it in a click.",
+        f"{len(T):,} free form templates for {len(HAS_PAGE['industry'])} industries in {len(THEMES)} styles: demo requests, quotes, intake, applications, surveys and quizzes. Try each one, then use it in a click.",
         body,
         [crumbs([("Form templates", "/templates")]), {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in INDEX_QA]}],
     )
@@ -1179,4 +1179,4 @@ if __name__ == "__main__":
         template_page(t)
     sitemap()
     n = sum(len(v) for v in HAS_PAGE.values()) + len(KITS) + len(combos())
-    print(f"wrote /templates, {n} list pages ({', '.join(f'{len(v)} {k}' for k, v in HAS_PAGE.items())}) and {len(T)} template pages")
+    print(f"wrote /templates, {n} list pages ({', '.join(f'{len(v)} {k}' for k, v in HAS_PAGE.items())}) and {len(T):,} template pages")
