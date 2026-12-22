@@ -369,7 +369,8 @@
 /* Email showcase */
 .ua-ask--top { position: relative; z-index: 2; padding: 0 0 8px; }
 .ua-ask--top span { background: #fff; box-shadow: 0 0 0 1px var(--line), var(--sh-chip); }
-.ua-mail--low { transform: scale(.92); transform-origin: top center; }
+.ua-mail--low { top: 54px; } /* room for the line above it */
+.ua-mail--low img { height: 58px; }
 .ua-ths { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 10px; }
 .ua-th { display: grid; gap: 5px; padding: 6px 6px 9px; border-radius: 8px; background: #fff; box-shadow: 0 0 0 1px var(--line), var(--sh-chip); }
 .ua-th i { height: 6px; border-radius: 3px; }
@@ -399,3 +400,28 @@
 .ua-pf .ua-btn { background: #3a2216; background-image: none; }
 .pg-wk__s .ua-res, .pg-link .ua-res { grid-template-columns: minmax(0, 1fr); }
 .pg-wk__s .ua-res .ua-kpis, .pg-link .ua-res .ua-kpis { display: none; }
+
+/* In the small cards nothing may cover or cut words: three days that fit their titles, and room for every chip */
+.pr-also .ua-week:not(.ua-week--3) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.pr-also .ua-week:not(.ua-week--3) .ua-day:nth-child(n + 4), .pr-also .ua-ev .ua-av, .pr-also .ua-cal .ua-seg, .pr-also .ua-cal ~ .ua-float { display: none; }
+.pr-also .ua-ev { align-items: flex-start; }
+.pr-also .ua-ev b { white-space: normal; line-height: 14px; }
+.pr-also .ua-ev small { white-space: normal; }
+.pr-also .ua-net > span:not(.ua-meter) { width: 116px; }
+@media (min-width: 901px) and (max-width: 1110px) { .pg-grid:has(.pr-also--art) { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.pr-also .ua-bar b { white-space: nowrap; }
+.pr-also .ua-route { inset: 22px 14px auto; grid-template-columns: minmax(0, 1fr) 22px minmax(0, 1.35fr); }
+.pr-also .ua-dest { min-width: 0; padding-left: 9px; padding-right: 9px; gap: 7px; font-size: 11.5px; }
+.pr-also .ua-kpis--row .ua-kpi { grid-template-columns: minmax(0, 1fr); padding: 8px 10px; }
+.pr-also .ua-kpis--row .ua-kpi small { grid-column: auto; }
+.pr-also .ua-kpis--row .ua-kpi em { line-height: 14px; }
+.pr-also .ua-line2 { max-height: 50px; }
+.pr-also .ua { container-type: inline-size; }
+.pr-also .ua-said ~ .ua-prow ~ .ua-prow ~ .ua-prow { display: none; }
+@container (max-width: 345px) {
+  .pr-also .ua-ev ~ .ua-ev small { display: none; }
+  .pr-also .ua-react, .pr-also .ua-kc .ua-av, .pr-also .ua-task .ua-av, .pr-also .ua-tabs small, .pr-also .ua-tabs em, .pr-also .ua-mrow small, .pr-also .ua-seg span:nth-child(4), .pr-also .ua-dest > .i { display: none; }
+  .pr-also .ua-person { grid-template-columns: auto minmax(0, 1fr) auto; }
+  .pr-also .ua-person > .ua-tag { justify-self: end; width: auto; }
+  .pr-also .ua-person > span, .pr-also .ua-task { font-size: 11.5px; }
+}

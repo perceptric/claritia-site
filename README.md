@@ -25,11 +25,12 @@ form templates, pricing and questions. The look is calm and light (`BRAND.md`).
 | `assets/site.css` | Tokens, type, buttons, chips, tags, the header, phone menu, footer, and every home section. |
 | `assets/site.js` | Menus, the phone menu, scroll reveals, the pricing switch and the cookie consent banner (see below). |
 | `assets/home.js` | The old home page's script (tiles, prompt, How it works, Compare). No page loads it now. |
-| `tools/last-prompt.html` | The dark "last prompt" box that closes the pricing and product pages (`shell.LAST_PROMPT`). |
+| `tools/kit.py`, `tools/windows.py`, `tools/people.py` | The parts every page shares: heroes with people, app windows, the green band and the closing envelope. |
 | `assets/logos/` | Logos of the tools Claritia works with. |
 | `assets/brand/` | Mark, favicon, Apple touch icon and the share image (`og-image.png`). |
 | `tools/shell.py` | Copies the sprite, header, phone menu and footer out of `index.html` and writes the shared `<head>`. |
 | `assets/email-photos/` | The 46 photos Tia can put in an email, and the 55 the email templates use (saved once per shape, `<name>-<shape>.jpg`). `docs/email-photos.json` says where each came from. |
+| `assets/photos/` | Photos for site pages. `docs/photos.json` lists each one with its photographer, source and license; `python3 tools/photos.py` builds the browse page at `sample/photos/`. |
 | `templates/` | The form template gallery: `/templates`, list pages and one page per template, each with the form to try. Written by `tools/templates.py`. |
 | `tools/templates.py`, `tools/templates.json` | Writes `templates/` and its lines in `sitemap.xml` from the template data, which comes from the app (`node scripts/export-templates.ts` in `dev-arrowsterr/claritia`). |
 | `assets/forms.css`, `assets/forms.js` | The gallery's search and filters, the style menu and Shuffle, and the live forms: pages, show-if logic, checks and the end screen. A template page loads only its own style's fonts; the rest load when the style menu, the style previews or the related forms come near. Errors are announced to screen readers, phones skip the cover screen, and the news opt-in box starts unchecked. |

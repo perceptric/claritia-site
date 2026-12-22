@@ -25,7 +25,7 @@ INTRO = f"""# Claritia
 - Campaigns: plan a campaign from one line. Tasks, pieces, a calendar, docs and results sit on one page, with owners, approvals and comments.
 - Email: email workflows that start from a form, a link click, a list, an app event, a Stripe payment or a Shopify order, with waits, branches and A/B tests. Link tracking with UTM tags, list cleaning and your own sending domain.
 - Social: posts for LinkedIn, Instagram, X and Facebook, a social calendar, one inbox for comments, and social analytics.
-- Forms and pages: forms that show one question at a time, landing pages, 840 form templates, and answers sent to HubSpot, Salesforce and 10 other CRMs. Forms send view, start and lead events to Google Analytics 4.
+- Forms and pages: forms that show one question at a time, landing pages, 1,000 form templates, and answers sent to HubSpot, Salesforce and 10 other CRMs. Forms send view, start and lead events to Google Analytics 4.
 - Moving in: move lists from Mailchimp, Kit or beehiiv with tags and unsubscribes, or import a file of up to 1,000,000 rows.
 - MCP server: use Claritia from Claude, ChatGPT or Cursor to build forms, read answers, write emails and check email results. URL: https://app.tryclaritia.com/api/mcp
 
@@ -36,7 +36,7 @@ Flat plans by email volume, with forms, social and unlimited teammates on every 
 ## Pages
 
 - [Home]({SITE}/): what Claritia does
-- [Form templates]({SITE}/templates): 840 free forms for 38 industries
+- [Form templates]({SITE}/templates): 1,000 free forms for 38 industries
 - [Integrations]({SITE}/integrations): every tool Claritia connects to
 - [Blog]({SITE}/blog): guides and news
 - [App](https://app.tryclaritia.com): sign in and start

@@ -8,11 +8,13 @@ import json, pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import kit  # noqa: E402
 import shell  # noqa: E402
+import windows  # noqa: E402
 import templates as tpl  # noqa: E402
 import products as px  # noqa: E402
 
-IX_V = 3
+IX_V = 4
 LASTMOD = "2026-11-03"
 esc, I, APP, frame = px.esc, px.I, px.APP, px.frame
 
@@ -299,11 +301,20 @@ def faq_ld(items):
         {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in items]}
 
 
+def sample_icons() -> str:
+    import sample  # it reads this file, so it waits until a page is built
+    return sample.ICONS
+
+
 def page(path, title, desc, main, extra_ld=""):
     extra = (f'<link rel="stylesheet" href="{tpl.FONTS_URL}">\n<link rel="stylesheet" href="/assets/forms.css?v={tpl.CSS_V}">\n'
              f'<link rel="stylesheet" href="/assets/themes.css?v={tpl.CSS_V}">\n<link rel="stylesheet" href="/assets/products.css?v={px.PX_V}">\n'
-             f'<link rel="stylesheet" href="/assets/integrations.css?v={IX_V}">\n' + extra_ld)
-    return shell.head(title, desc, path, extra) + "\n" + shell.body(main)
+             f'<link rel="stylesheet" href="/assets/integrations.css?v={IX_V}">\n<link rel="stylesheet" href="/assets/pages.css?v=13">\n<link rel="stylesheet" href="/assets/recook/workspace.css?v={shell.RC_V}">\n' + extra_ld)
+    return shell.head(title, desc, path, extra) + "\n" + shell.body(sample_icons() + main)
+
+
+TWO_WAY = {"hubspot", "salesforce", "omniscient"}
+BANDS = ["three-laptops-sofa", "two-men-cafe", "team-lunch", "man-plants-desk", "yellow-chairs", "coffee-and-plant"]
 
 
 def tool_page(k):
@@ -311,33 +322,33 @@ def tool_page(k):
     plan = t["plan"]
     plan_line = "On every plan" if plan == "Free" else f"On {plan} and up"
     crumb = f"""<nav class="ix-crumb" aria-label="Breadcrumb"><a href="/integrations">Integrations</a>{CHEV}<a href="/integrations#{gid(t["group"])}">{esc(t["group"])}</a>{CHEV}<span aria-current="page">{esc(t["name"])}</span></nav>"""
-    hero = f"""    <section class="pd-hero ix-hero" aria-labelledby="ix-h">
-      <div class="ix-copy">
-        {crumb}
-        <div class="ix-pair" aria-hidden="true"><span class="itl"><img src="/assets/brand/claritia-mark.svg" alt="" width="34" height="34"></span><span class="ix-pair__link"></span><span class="itl"><img src="/assets/logos/{t["logo"]}" alt="" width="34" height="34"></span></div>
-        <h1 id="ix-h">{esc(t["h1"])}</h1>
-        <p class="sub">{esc(t["sub"])}</p>
-        <div class="pd-ctas">
-          <a class="btn btn--primary btn--lg" href="{APP}/signup">Connect {esc(t["name"])} {I("arrow", "i s14 arr")}</a>
-          <a class="btn btn--ghost btn--lg" href="/integrations">All integrations</a>
-        </div>
-        <p class="ix-plan"><span class="tag tag--green">{esc("Every plan" if plan == "Free" else plan)}</span>{esc(plan_line)}. 30-day free trial, no card needed.</p>
-      </div>
-    </section>"""
+    pair = f"""<div class="ix-pair" aria-hidden="true"><span class="itl"><img src="/assets/brand/claritia-mark.svg" alt="" width="34" height="34"></span>{kit.fig("plug", "ix-plug")}<span class="itl"><img src="/assets/logos/{t["logo"]}" alt="" width="34" height="34"></span></div>"""
+    note = f'<p class="ix-plan"><span class="tag tag--green">{esc("Every plan" if plan == "Free" else plan)}</span>{esc(plan_line)}. 30-day free trial, no card needed.</p>'
+    a, b = tpl.PAIRS[ORDER.index(k) % len(tpl.PAIRS)]
+    who = ((a, f"logo:{t['logo']}", t["name"], "Connected"), (b, "check", "All set", "In a few minutes"))
+    h, cut, box = t["h1"].partition(t["name"])  # "HubSpot form integration" puts the second half in the green box
+    h, box = (t["name"], box.strip()) if cut and not h.strip() and box.strip() else (t["h1"], "")
+    if h.endswith(" to Claritia") and not box:
+        h, box = h[:-12], "to Claritia"
+    hero = kit.hero(h, box, t["sub"], who, crumb + pair, kit.buttons((f"Connect {t['name']}", f"{APP}/signup"), ("All integrations", "/integrations")) + note, id="ix-h")
     workflows = f"""    <section class="pd-sec" aria-labelledby="wf-h">
       {head_block("Workflows", "flow", f"What you can do with {esc(t['name'])}", "", "wf-h")}
       {caps(t["caps"])}
     </section>"""
     steps = "".join(f"<li><b>{esc(a)}</b><span>{esc(b)}</span></li>" for a, b in t["steps"])
     connect = px.how(f"Connect {esc(t['name'])} in a few minutes", t["steps"], f'<div class="ix-vis" aria-hidden="true">{t["vis"]()}</div>')
-    tpls = px.shelf("Forms to start with", f"Each one is a real form you can fill in now, ready to send to {t['name']}.", t["tpls"], f"See all {len(tpl.T)} templates", "/templates")
+    tpls = px.shelf("Forms to start with", f"Each one is a real form you can fill in now, ready to send to {t['name']}.", t["tpls"], f"See all {len(tpl.T):,} templates", "/templates")
     near = [o for o in ORDER if o != k and TOOLS[o]["group"] == t["group"]] + [o for o in FIRST if o != k and TOOLS[o]["group"] != t["group"]]
     others = "".join(tool_link(o) for o in near[:12])
     more = f"""    <section class="pd-sec" aria-labelledby="more-h">
       {head_block("Integrations", "plug", "Works with the rest of your tools", "Every lead goes to Claritia first, then to each tool you connect.", "more-h")}
       <div class="ix-tools">{others}</div>
     </section>"""
-    main = frame(hero) + frame(workflows) + frame(connect) + frame(tpls) + frame(more) + faq(t["faq"]) + px.cta()
+    # The CRMs that sync both ways show that; everything else shows what a new answer sets off
+    show = "sync" if k in TWO_WAY else "flow"
+    after = windows.rows([show], f"Claritia with {esc(t['name'])}")
+    green = kit.band(f"{t['name']} does its part. Claritia does the rest.", "Forms, follow-up emails and posts in one place, connected to what you already use.", ["Follow up with every new lead", "A form for quote requests", "Tell customers what's new this month"], BANDS[ORDER.index(k) % len(BANDS)])
+    main = hero + frame(workflows) + frame(connect) + f'<div class="sp">{after}</div>' + green + frame(tpls) + frame(more) + faq(t["faq"]) + kit.end(f"{t['name']} and Claritia", "work well together", go=(f"Connect {t['name']}", f"{APP}/signup"), who=(a, b))
     title = f"{t['h1']} · Claritia"
     lds = ld(crumbs_ld([("Integrations", "/integrations"), (t["name"], f"/integrations/{k}")])) + ld(faq_ld(t["faq"]))
     return page(f"/integrations/{k}", title, t["desc"], main, lds)
@@ -363,20 +374,13 @@ def hub_page():
 q.addEventListener('input',function(){var v=q.value.trim().toLowerCase(),any=false;pop.hidden=!!v;
 document.querySelectorAll('.ix-kind:not(#popular)').forEach(function(sec){var n=0;sec.querySelectorAll('.ix-card').forEach(function(c){var ok=!v||c.getAttribute('data-ix-name').indexOf(v)>-1;c.hidden=!ok;if(ok)n++;});sec.hidden=!n;if(n)any=true;
 var l=document.querySelector('[data-ix-kind="'+sec.id+'"]');if(l)l.hidden=!n;});none.hidden=any;});})();</script>"""
-    main = frame(f"""    <section class="pd-hero ix-hero ix-hero--hub" aria-labelledby="ix-h">
-      <div class="ix-copy">
-        
-        <h1 id="ix-h">Connect Claritia to the tools you use</h1>
-        <p class="sub">Send each lead to your CRM, follow up by email and tell your team where they already work. {len(ORDER)} tools, most of them one click.</p>
-        <div class="pd-ctas">
-          <a class="btn btn--primary btn--lg" href="{APP}/signup">Start free trial {I("arrow", "i s14 arr")}</a>
-          <a class="btn btn--ghost btn--lg" href="/pricing">See pricing</a>
-        </div>
-      </div>
-    </section>""") + frame(f"""    <div class="ix-dir">
+    who = (("heroR", "logo:slack.svg", "Posted in #leads", "A few seconds ago"), ("man-explaining", "logo:hubspot.svg+salesforce.svg", "Contact updated", "In both places"))
+    pair = f'<div class="ix-hubfig" aria-hidden="true">{kit.fig("plug")}</div>'
+    main = kit.hero("Connect Claritia", "to the tools you use", f"Send each lead to your CRM, follow up by email and tell your team where they already work. {len(ORDER)} tools, most of them one click.",
+                    who, pair, kit.buttons(("Start free trial", f"{APP}/signup"), ("See pricing", "/pricing")), id="ix-h") + frame(f"""    <div class="ix-dir">
       <aside class="ix-side" aria-label="Kinds of integrations">{search}<nav class="ix-kinds">{side}</nav></aside>
       <div class="ix-main">{popular}{kinds}<p class="ix-none" data-ix-none hidden>No integration by that name. <a href="mailto:hello@tryclaritia.com">Tell us what you use</a>.</p></div>
-    </div>""") + px.cta() + script
+    </div>""") + f'<div class="sp">{windows.rows(["tools", "sync"], "Claritia with your tools")}</div>' + kit.end("Keep your tools.", "Add Claritia") + script
     desc = f"Claritia integrations: {len(ORDER)} tools, from HubSpot, Salesforce and Slack to Google Sheets, Mailchimp, Teams, Twilio and webhooks."
     lds = ld(crumbs_ld([("Integrations", "/integrations")]))
     return page("/integrations", "Integrations · Claritia", desc, main, lds)

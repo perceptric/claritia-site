@@ -142,14 +142,14 @@ def clicks() -> str:
 
 
 def checks() -> str:
-    rows = [("maya", "maya@northwind.co", "Valid", "g"), ("leo", "leo@gmial.com", "Typo fixed", "b"), ("dev", "old@acme.io", "Bounced", "r"), ("nina", "nina@brightline.com", "Unsubscribed", "gr")]
+    rows = [("maya", "maya@acme.co", "Valid", "g"), ("leo", "leo@gmial.com", "Typo fixed", "b"), ("dev", "old@acme.io", "Bounced", "r"), ("nina", "nina@fieldnote.co", "Unsubscribed", "gr")]
     body = "".join(f'<p class="ua-person">{av(w)}<span>{e}</span>{tag(s, t)}</p>' for w, e, s, t in rows)
     return frame(f'<div class="ua-c"><p class="ua-bar"><b>List check</b><small>4,812 contacts</small></p>{body}</div>')
 
 
 def triggers() -> str:
     items = [(i("form"), "A form is filled"), (i("link"), "A link is clicked"), (i("users"), "Joins a list"),
-             (lg("shopify"), "A Shopify order"), (lg("stripe"), "A Stripe payment"), (lg("calendly"), "A call is booked")]
+             (lg("shopify"), "A Shopify order"), (lg("stripe"), "A Stripe sale"), (lg("calendly"), "A call is booked")]
     body = "".join(f'<span class="ua-trig{" is-on" if n == 3 else ""}">{m}{t}</span>' for n, (m, t) in enumerate(items))
     return frame(f'<div class="ua-c ua-pad"><p class="ua-bar ua-bar--flat"><b>Start this workflow when…</b></p><div class="ua-trigs">{body}</div></div>')
 
@@ -162,7 +162,7 @@ def more() -> str:
 
 
 def mail_brand() -> str:
-    return frame(f"""<div class="ua-mail">
+    return frame(f"""<div class="ua-mail ua-mail--low">
 <p class="ua-mail__top">FREE SHIPPING OVER $40</p><p class="ua-mail__logo">NORTHWIND</p>
 <img src="/assets/art/pour.jpg" alt="" loading="lazy" width="320" height="120">
 <p class="ua-mail__h">Here's 15% off your first bag.</p><span class="ua-mail__btn">Shop coffee</span></div>
@@ -197,8 +197,7 @@ def queue() -> str:
 def signups() -> str:
     rows = [("linkedin", 128, 100), ("instagram", 86, 67), ("x", 41, 32), ("facebook", 22, 17)]
     body = "".join(f'<p class="ua-net">{lg(k)}<span class="ua-meter ua-meter--lg"><i style="width:{w}%"></i></span><b>{c}</b></p>' for k, c, w in rows)
-    return frame(f"""<div class="ua-c"><p class="ua-bar"><b>Sign-ups by network</b></p>{body}</div>
-<span class="ua-float ua-float--tr">{i("up")}277 new subscribers</span>""")
+    return frame(f"""<div class="ua-c"><p class="ua-bar"><b>Sign-ups by network</b><small>277 new</small></p>{body}</div>""")
 
 
 def retry() -> str:
@@ -221,7 +220,7 @@ def camp_link() -> str:
 
 
 def inbox() -> str:
-    rows = [("omar", "instagram", "Does the decaf ship Monday too?", True), ("ruth", "linkedin", "Loved the roast video. Where do I order?", False), ("nina", "facebook", "Gift cards for the team?", False)]
+    rows = [("omar", "instagram", "Does the decaf ship Monday too?", True), ("ruth", "linkedin", "Where do I order the roast?", False), ("nina", "facebook", "Gift cards for the team?", False)]
     body = "".join(f'<p class="ua-cm{" is-on" if on else ""}">{av(w)}<span><b>{PEOPLE[w][0]}</b><small>{t}</small></span>{lg(k)}</p>' for w, k, t, on in rows)
     return frame(f"""<div class="ua-c"><p class="ua-bar"><b>Inbox</b>{tag("3 new", "g")}</p>{body}
 <p class="ua-reply">{av("leo")}<span>Yes, it ships Monday too.<i class="ua-caret"></i></span><span class="ua-btn ua-btn--sm">{i("send")}</span></p></div>""")
@@ -283,8 +282,7 @@ def prompt_email() -> str:
 <div class="ua-mail ua-mail--low">
 <p class="ua-mail__top">SPRING SALE · THIS WEEK ONLY</p><p class="ua-mail__logo">NORTHWIND</p>
 <img src="/assets/art/cups.jpg" alt="" loading="lazy" width="320" height="120">
-<p class="ua-mail__h">20% off every bag, all week.</p><span class="ua-mail__btn">Shop the sale</span></div>
-<span class="ua-float ua-float--br">{i("spark")}Ready in 12 seconds</span>""")
+<p class="ua-mail__h">20% off every bag, all week.</p><span class="ua-mail__btn">Shop the sale</span></div>""")
 
 
 def gallery() -> str:
@@ -295,7 +293,7 @@ def gallery() -> str:
 
 
 def engaged() -> str:
-    rows = [("maya", "Maya Chen", "Replied", "g"), ("leo", "Leo Park", "Bought", "o"), ("sara", "Sara Ortiz", "Clicked", "b"), ("dev", "Dev Patel", "Opened", "gr")]
+    rows = [("maya", "Maya Chen", "Replied", "g"), ("leo", "Leo Park", "Bought", "o"), ("sara", "Sara Ortiz", "Clicked", "b")]
     body = "".join(f'<p class="ua-person">{av(w)}<span>{n}</span>{tag(t, c)}</p>' for w, n, t, c in rows)
     return frame(f"""<div class="ua-c"><p class="ua-bar"><b>Spring sale</b><small>Sent to 4,812</small></p>{body}</div>
 <span class="ua-float ua-float--br">{i("heart")}<b>38 replies</b> today</span>""")
@@ -332,7 +330,7 @@ def form_stats() -> str:
 
 
 def leads() -> str:
-    tools = [("hubspot", "Added to HubSpot"), ("salesforce", "New lead in Salesforce"), ("slack", "Posted in #leads")]
+    tools = [("hubspot", "In HubSpot"), ("salesforce", "In Salesforce"), ("slack", "In #leads")]
     out = "".join(f'<p class="ua-dest">{lg(k)}<span>{t}</span>{i("check")}</p>' for k, t in tools)
     return frame(f"""<div class="ua-route">
 <div class="ua-c ua-lead">{av("ivy", "ua-av--lg")}<b>Ivy Lee</b><small>Head of Growth, Fieldnote</small>{tag("Requested a demo", "b")}</div>

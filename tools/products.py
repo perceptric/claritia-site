@@ -7,10 +7,12 @@ import json, pathlib, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import kit  # noqa: E402
 import shell  # noqa: E402
 import templates as tpl  # noqa: E402
+from home_workspace import SECTION as WORKSPACE  # noqa: E402
 
-PX_V = 5
+PX_V = 7
 esc = shell.esc
 APP = "https://app.tryclaritia.com"
 BY = {t["slug"]: t for t in tpl.T}
@@ -48,11 +50,11 @@ def card(title, body, note=""):
 
 
 TIA = f"""<div class="chat" style="margin-top:0">
-      <div class="bubble">Build a demo request form that books a call with sales</div>
+      <div class="bubble">Build a demo request form for our sales team</div>
       <div class="tia"><span class="tia-av">{I("spark", "i s12")}</span>Claritia built your form</div>
       <div class="steps">
         <div>{I("check", "i s14")}Added 8 questions over 2 pages</div>
-        <div>{I("check", "i s14")}Linked the Sales demo meeting</div>
+        <div>{I("check", "i s14")}Sends each answer to HubSpot</div>
         <div>{I("check", "i s14")}Drafted a follow-up email</div>
         <div>{I("check", "i s14")}Matched your site's fonts and colors</div>
       </div>
@@ -62,8 +64,8 @@ FORM = """<div class="fcard">
       <h4>Book a demo</h4>
       <div class="q">How big is your team?</div>
       <div class="opts"><span class="opt"><i></i>Just me</span><span class="opt on"><i></i>2 to 10</span><span class="opt"><i></i>11 to 50</span><span class="opt"><i></i>51 or more</span></div>
-      <div class="q">Pick a time</div>
-      <div class="slots2"><span class="btn btn--ghost">9:00</span><span class="btn btn--ghost">10:30</span><span class="btn btn--ghost">13:00</span><span class="btn btn--ghost">15:30</span></div>
+      <div class="q">Work email</div>
+      <div class="pd-field"><span>priya@acme.com</span></div>
     </div>"""
 
 CAL = """<div class="pd-cal">
@@ -110,18 +112,9 @@ def rows(items):
 
 # Page parts -------------------------------------------------------------------------------------------------------
 
-def hero(icon, name, title, sub, second, shot):
-    return f"""    <section class="pd-hero" aria-labelledby="pp-h">
-      
-      <h1 id="pp-h">{esc(title)}</h1>
-      <p class="sub">{esc(sub)}</p>
-      <div class="pd-ctas">
-        <a class="btn btn--primary btn--lg" href="{APP}/signup">Start free trial {I("arrow", "i s14 arr")}</a>
-        <a class="btn btn--ghost btn--lg" href="{second[1]}">{esc(second[0])}</a>
-      </div>
-      <p class="pd-note">30-day free trial. No card needed.</p>
-      {shot}
-    </section>
+def hero(icon, name, title, box, sub, second, shot, who):
+    cta = kit.buttons(("Start free trial", f"{APP}/signup"), (second[0], second[1])) + '<p class="pd-note">30-day free trial. No card needed.</p>'
+    return f"""{kit.hero(title, box, sub, who, cta=cta, after=shot)}
     <div class="pd-logos">
       <p>Works with</p>
       <ul>{"".join(f'<li>{logo(f, n)}{esc(n)}</li>' for f, n in WORKS[name])}</ul>
@@ -209,7 +202,7 @@ def faq_ld(items):
 
 
 def cta():
-    return shell.LAST_PROMPT
+    return kit.end()
 
 
 def page(slug, title, desc, main, ld=""):
@@ -246,8 +239,8 @@ def forms_page():
                f'<b>Demo request</b>{tabs(["Build", "Submissions", "Share", "Settings"], "Build")}<span class="pd-main__end"><span class="tag tag--green">Live</span><span class="pd-pill">Publish</span></span>',
                card("Claritia", TIA) + card("Preview", FORM, "Midnight style"))
     hogan = rows([
-        f'<span class="grow"><b>Priya Raman</b><small>2 to 10, Germany</small></span>{person("LK")}<span class="tag tag--green">Booked</span>',
-        f'<span class="grow"><b>Jonas Weber</b><small>51 or more, United States</small></span>{person("MO")}<span class="tag tag--green">Booked</span>',
+        f'<span class="grow"><b>Priya Raman</b><small>2 to 10, Germany</small></span>{person("LK")}<span class="tag tag--green">Replied</span>',
+        f'<span class="grow"><b>Jonas Weber</b><small>51 or more, United States</small></span>{person("MO")}<span class="tag tag--green">In sales</span>',
         f'<span class="grow"><b>Ana Souza</b><small>Catering quote, $2,480</small></span>{logo("stripe.svg", "")}<span class="tag tag--orange">Deposit paid</span>',
         f'<span class="grow"><b>Tom Hall</b><small>Under $1,000</small></span>{logo("hubspot.svg", "")}<span class="tag tag--gray">Guide sent</span>',
     ])
@@ -266,28 +259,30 @@ def forms_page():
              '<span class="pd-label">Embed</span><div class="pd-code">&lt;script src="https://app.tryclaritia.com/forms/v1.js" async&gt;&lt;/script&gt;\n&lt;claritia-form form-id="demo-request"&gt;&lt;/claritia-form&gt;</div>'
              '<span class="pd-label">Shows as</span><div class="pd-tabs"><span class="is-on">In the page</span><span>Popup</span><span>Slide in</span><span>Corner button</span><span>Side tab</span></div>')
     main = (
-        frame(hero("form", "Forms", "The online form builder that turns visitors into leads", "Describe the form you need and Claritia builds it in your brand, with pages, logic, prices and payments, and the meeting booked at the end. Put it on any website with one line of code.", ("See all templates", "/templates"), shot))
-        + frame(then_now("Instead of a form tool, a scheduler and a spreadsheet, one place for every lead", "Each answer, booking and follow-up stays on the same record.",
-                         [("form", "Build the form in one tool", "Copy and paste"), ("cal", "Send a booking link by email", "Half never book"), ("table", "Paste answers into a sheet", "By hand"), ("mail", "Write each follow-up", "Often late")],
-                         [("spark", "Claritia builds the form", "In minutes"), ("cal", "The calendar is the last page", "Booked on the page"), ("table", "Every answer saved and synced", "On its own"), ("mail", "Follow-ups go out", "On time")]))
+        hero("form", "Forms", "The online form builder", "that gets you leads", "Describe the form you need and Claritia builds it in your brand, with pages, logic, prices and payments. Put it on any website with one line of code.", ("See all templates", "/templates"), shot,
+                   (("shop", "form", "New quote request", "Catering for 40"), ("woman-glasses-laptop", "logo:hubspot.svg", "Added to HubSpot", "A few seconds later")))
+        + frame(then_now("Instead of a form tool, a spreadsheet and your inbox, one place for every lead", "Each answer and follow-up stays on the same record.",
+                         [("form", "Build the form in one tool", "Copy and paste"), ("globe", "Match it to your website", "With code"), ("table", "Paste answers into a sheet", "By hand"), ("mail", "Write each follow-up", "Often late")],
+                         [("spark", "Claritia builds the form", "In minutes"), ("globe", "It looks like your website", "From the start"), ("table", "Every answer saved and synced", "On its own"), ("mail", "Follow-ups go out", "On time")]))
         + frame(features("Everything you need to turn a visit into a lead", [
-            ("Describe it, and Claritia builds it", "Say what the form is for. Claritia asks what's missing, writes the questions and pages, links a meeting and drafts the follow-ups. Change anything by asking.", None, card("Claritia", TIA)),
+            ("Describe it, and Claritia builds it", "Say what the form is for. Claritia asks what's missing, writes the questions and pages and drafts the follow-ups. Change anything by asking.", None, card("Claritia", TIA)),
             ("Logic, prices and payments", "Show a question only when an earlier answer calls for it. Price every option as people answer, and take a payment or a deposit with Stripe.", "Payments on Growth", card("Catering quote", price, "Example")),
             ("It looks like your website", "Claritia reads your site and copies its colors, fonts, buttons and fields. Or start from one of 18 styles.", None, card("Read from acme.com", brand)),
             ("Every answer, ready to use", "Each fill is saved with the page and campaign it came from, then sent to HubSpot, Salesforce, Google Sheets, Slack or your email list.", None, card("Submissions", hogan, "Example data")),
         ]))
         + frame(how("From one sentence to live in minutes", [
-            ("Describe the form", "Tell Claritia who it's for and what it needs to ask. Or pick one of 840 templates."),
-            ("Make it yours", "Your style, your logic, your thank-you screen and the meeting it books."),
+            ("Describe the form", "Tell Claritia who it's for and what it needs to ask. Or pick one of 1,000 templates."),
+            ("Make it yours", "Your style, your logic, your thank-you screen and your follow-up emails."),
             ("Share it or put it on your site", "A link, a QR code, or one line of code for any website."),
             ("Watch the leads come in", "Answers land in Submissions and in the tools you connect."),
         ], card("Share", share)))
-        + frame(shelf("Start from a template", "Real forms in 85 categories, each free on every plan.", ["food-catering-calculator", "agency-project-inquiry", "healthcare-patient-intake", "construction-roof-inspection", "creative-photo-session", "events-registration"], f"See all {len(tpl.T)} templates", "/templates"))
+        + frame(shelf("Start from a template", "Real forms in 85 categories, each free on every plan.", ["food-catering-calculator", "agency-project-inquiry", "healthcare-patient-intake", "construction-roof-inspection", "creative-photo-session", "events-registration"], f"See all {len(tpl.T):,} templates", "/templates"))
         + frame(guides("Guides to online form builders", FORMS_GUIDES))
+        + kit.band("What do you need to ask?", "Describe the form in a sentence. Claritia builds it in your brand, and you change anything you like.", ["A catering quote with a deposit", "Sign-ups for our Saturday class", "A survey for last week's guests"], "tiny-shopfront")
         + frame(faq(FORMS_FAQ))
         + cta()
     )
-    return page("/products/forms", "Online Form Builder for Your Website, Free to Start · Claritia", f"Claritia is an online form builder for your website. Describe a form and Claritia builds it in your brand, with logic, payments and booking. {len(tpl.T)} free templates.", main, faq_ld(FORMS_FAQ))
+    return page("/products/forms", "Online Form Builder for Your Website, Free to Start · Claritia", f"Claritia is an online form builder for your website. Describe a form and Claritia builds it in your brand, with logic, payments and follow-up emails. {len(tpl.T):,} free templates.", main, faq_ld(FORMS_FAQ))
 
 
 # Meetings ----------------------------------------------------------------------------------------------------------
@@ -387,17 +382,21 @@ def routing_page():
 # The index ------------------------------------------------------------------------------------------------------------
 
 def index_page():
-    items = [("01", "forms", "Forms", "Describe a form and Claritia builds it in your brand, with pages, logic, prices and payments.")]
-    trio = "".join(f'<a href="/products/{k}"><b>{n}</b><h2>{t}</h2><p>{esc(line)}</p><em>See {t} {I("arrow", "i s14 arr")}</em></a>' for n, k, t, line in items)
-    main = frame(f"""    <section class="pd-hero" aria-labelledby="pp-h" style="padding-bottom:40px">
-      
-      <h1 id="pp-h">From first click to follow-up</h1>
-      <p class="sub">Forms that turn visitors into leads, then email and social posts that follow up, run by Claritia.</p>
-      <div class="pd-ctas"><a class="btn btn--primary btn--lg" href="{APP}/signup">Start free trial {I("arrow", "i s14 arr")}</a><a class="btn btn--ghost btn--lg" href="/pricing">See pricing</a></div>
-      <p class="pd-note">30-day free trial. No card needed.</p>
-      <div class="pd-trio">{trio}</div>
-    </section>""") + cta()
-    return page("/products", "Product · Claritia", "Claritia's products: forms that turn visitors into leads, then email and social posts that follow up, run by Claritia.", main)
+    import sample  # it reads the integrations page, which reads this file
+    """Everything in one place: the four products with their windows (tools/home_workspace.py), then what happens in order."""
+    head = kit.hero("From first click", "to follow-up", "Forms that turn visitors into leads, then email and social posts that follow up, run by Claritia.",
+                    (("shop", "form", "New order request", "Cake for 20 people"), ("woman-laughing-laptop", "mail", "Follow-up sent", "A few seconds later")),
+                    cta=kit.buttons(("Start free trial", f"{APP}/signup"), ("See pricing", "/pricing")) + '<p class="pd-note">30-day free trial. No card needed.</p>')
+    main = f"""{sample.ICONS}
+<div class="sp">
+{head}
+{WORKSPACE}
+{kit.scenes("One thing", "leads to the next", [("plan", "Plan it", "Say what you're launching and get a calendar with every piece on it."), ("collect", "Collect the leads", "A form in your brand, on your site or behind a link."), ("nurture", "Follow up", "Every answer gets an email, and big ones go straight to sales.")])}
+{kit.band("What are you working on?", "Tell Claritia in one sentence. You'll have something to react to in a minute or two.", ["Fill 20 seats for Saturday's class", "A quote form for kitchen remodels", "Tell customers we moved"], "two-men-cafe")}
+</div>
+{kit.end()}"""
+    extra = f'<link rel="stylesheet" href="/assets/recook/workspace.css?v={shell.RC_V}">\n<link rel="stylesheet" href="/assets/products.css?v={PX_V}">\n'
+    return shell.head("Product · Claritia", "Claritia's products: forms that turn visitors into leads, then email and social posts that follow up, run by Claritia.", "/products", extra) + "\n" + shell.body(main)
 
 
 if __name__ == "__main__":

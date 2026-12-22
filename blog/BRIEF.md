@@ -66,7 +66,7 @@ images, no footnotes, no nested lists).
   posts, forms and landing pages in your brand voice. Sending, scheduling and publishing wait for an owner to approve.
 - Forms: unlimited forms on every plan, one question at a time or multi-page, 15 field types, file uploads,
   conditional logic and page skips, calculations and formulas, hidden fields (UTM tags, page, referrer), pre-fill from
-  the link, thank-you screen, 18 styles, 840 form templates, share by link, embed with one script tag, popup, QR code.
+  the link, thank-you screen, 18 styles, 1,000 form templates, share by link, embed with one script tag, popup, QR code.
   Starter adds e-signatures, Stripe payments, PayPal and Square, redirect on completion, custom brand. Pro adds
   follow-up emails from your own domain and no Claritia branding. Business adds partial answers, drop-off by
   question, your own domain for forms.

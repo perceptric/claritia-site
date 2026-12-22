@@ -11,13 +11,14 @@ checks, the end screen, search and filters on top.
 import html, json, pathlib, re, sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import kit  # noqa: E402
 import shell  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = json.loads((ROOT / "tools" / "templates.json").read_text())
 SITE = "https://tryclaritia.com"
 APP = "https://app.tryclaritia.com"
-CSS_V, JS_V = 21, 19
+CSS_V, JS_V = 23, 20
 
 T = DATA["templates"]
 KIND = DATA["kinds"]
@@ -184,7 +185,6 @@ SPRITE = shell.SPRITE.replace(
     "</svg>\n",
     1,
 )
-CLOSE_MARK = shell.CLOSE_MARK
 
 
 def page(path: str, title: str, desc: str, body: str, ld: list, fonts: str | None = None) -> None:
@@ -474,7 +474,7 @@ def live_form(t, s=None, pre: str = "", mode: str = "", hidden: bool = False) ->
         pages += [side, page_] if side and rest[0]["key"] in who else [page_, side]
     prices = f'<div class="cf-side cf-price">{"".join(field(f, pre) for p in s["pages"] for f in p["fields"] if f["key"] in price)}</div>' if price else ""
     # Marketing email needs a yes: an unchecked box for news, and a plain notice about the reply.
-    notice = "" if t["internal"] else ('<div class="cf__legal"><label class="cf-check"><input type="checkbox" name="_news" value="yes">'
+    notice = "" if not t["news"] else ('<div class="cf__legal"><label class="cf-check"><input type="checkbox" name="_news" value="yes">'
                                         '<span>Email me product news and tips. I can unsubscribe at any time.</span></label>'
                                         '<p class="cf-text cf-help">We\'ll use your details to reply to you.</p></div>')
     end = s["end"]
@@ -495,17 +495,27 @@ def live_form(t, s=None, pre: str = "", mode: str = "", hidden: bool = False) ->
 
 # Pages -------------------------------------------------------------------------------------------------------
 
-CLOSE = lambda line1, line2, href, label: f"""<section class="close">
-    <div class="wrap close__in reveal">
-      {CLOSE_MARK}
-      <h2 class="h2">{line1}<br><span class="two">{line2}</span></h2>
-      <div class="close__ctas">
-        <a class="btn btn--green btn--lg" href="{href}">{label} <span class="nudge" aria-hidden="true">&rarr;</span></a>
-        <a class="btn btn--ghost btn--lg" href="mailto:hello@tryclaritia.com?subject=Claritia%20demo">Book a demo</a>
-      </div>
-      <p class="small">30-day free trial. No card needed.</p>
-    </div>
-  </section>"""
+def CLOSE(line1: str, line2: str, href: str, label: str) -> str:
+    """The envelope that ends each page, with this page's own first line."""
+    return kit.end(html.unescape(line1).rstrip("."), line2.rstrip(".").replace("Live on", "live on").replace("Start with", "start with").replace("Free for", "free for"),
+                   "Every form comes with its follow-up emails. The first 30 days are free, with no card.", (label, href), ("shop", "woman-scarf-phone"))
+
+
+# Who smiles beside each gallery headline: the pair is picked by the page's address, so it stays the same on every build
+PAIRS = [("shop", "woman-scarf-phone"), ("woman-laughing-laptop", "man-smiling-office"), ("founders", "man-big-laugh"), ("heroR", "man-denim-shirt"), ("woman-glasses-laptop", "endR"),
+         ("heroL", "man-explaining"), ("consult", "man-in-suit"), ("two-women-red-laptop", "man-plants-desk")]
+
+
+def gallery_hero(path: str, title: str, lead: str, items, crumb: str = "", cta: str = "") -> str:
+    a, b = PAIRS[sum(map(ord, path)) % len(PAIRS)]
+    h, cut, box = title.partition(" for ")
+    box = "for " + box if cut else next((w for w in ("form templates", "starter kit") if h.endswith(" " + w)), "")
+    if not cut and box:
+        h = h[: -len(box) - 1]
+    first = items[0]
+    name = first["name"] if len(first["name"]) < 25 else "New answer"
+    who = ((a, "form", name, f"{questions(first)} questions"), (b, "mail", "Follow-up sent", "A few seconds later"))
+    return kit.hero(h, box, lead, who, crumb, cta)
 
 
 def rail_row(kind: str, v: str, on: bool, sub: bool = False) -> str:
@@ -535,7 +545,7 @@ def rail(current) -> str:
     all_on = kind == "all"
     return (
         '<nav class="trail" aria-label="Form template menus">'
-        f'<a class="trail__i{" is-on" if all_on else ""}" href="/templates"{" aria-current=\"page\"" if all_on else ""}><span>All form templates</span><small>{len(T)}</small></a>'
+        f'<a class="trail__i{" is-on" if all_on else ""}" href="/templates"{" aria-current=\"page\"" if all_on else ""}><span>All form templates</span><small>{len(T):,}</small></a>'
         + rail_row("pages", "multi", kind == "pages")
         + menu("Category", cat_rows, True)
         + menu("Industry", ind_rows, True)
@@ -610,11 +620,11 @@ def gallery(current, items, way: str = "one") -> str:
       {rail(current)}
       <div class="tgal__main">
         <div class="tfilter">
-          <label class="tsearch"><span class="sr-only">Search form templates</span><svg aria-hidden="true"><use href="#i-search"/></svg><input type="search" placeholder="Search {len(items)} form templates" data-search></label>
+          <label class="tsearch"><span class="sr-only">Search form templates</span><svg aria-hidden="true"><use href="#i-search"/></svg><input type="search" placeholder="Search {len(items):,} form templates" data-search></label>
           <div class="tdds" role="group" aria-label="Filters">{chips_for(items)}</div>
         </div>
         {jump(current)}
-        <div class="tbar"><p class="tcount"><span data-count>{len(items)}</span> form templates</p><div class="tbar__r">{style_bar("paper", own=True)}{pages_switch(way, kept=way == "one")}</div></div>
+        <div class="tbar"><p class="tcount"><span data-count>{len(items):,}</span> form templates</p><div class="tbar__r">{style_bar("paper", own=True)}{pages_switch(way, kept=way == "one")}</div></div>
         <div class="tgrid" data-grid data-pages="{way}">{"".join(card(t) for t in items)}</div>
         <div class="tnone" hidden data-none><p>No matches.</p><button type="button" class="more" data-clear>Clear the search</button></div>
         {describe_box()}
@@ -747,13 +757,8 @@ def combo_page(c: str, i: str, items) -> None:
     who = "any business" if i == "general" else low(IND_LABEL[i])
     title = f"{cat_title(c)} for {who}"
     intro = f"{len(items)} free {low(CAT_LABEL[c])} form templates for {who}, like {and_list([t['name'] for t in items[:3]])}."
-    body = f"""<section class="thero thero--sm">
-    <div class="wrap"><div class="thero__in">
-      <nav class="tcrumb reveal" aria-label="Breadcrumb"><a href="/templates">Form templates</a><span aria-hidden="true">/</span><a href="{path_of("category", c)}">{esc(CAT_LABEL[c])}</a><span aria-hidden="true">/</span><span>{esc(IND_LABEL[i])}</span></nav>
-      <h1 class="h2 reveal" data-delay="1">{esc(title)}</h1>
-      <p class="lead reveal" data-delay="2">{esc(intro)} Try each one, then use it in a click.</p>
-    </div></div>
-  </section>
+    crumb = f'<nav class="tcrumb" aria-label="Breadcrumb"><a href="/templates">Form templates</a><span aria-hidden="true">/</span><a href="{path_of("category", c)}">{esc(CAT_LABEL[c])}</a><span aria-hidden="true">/</span><span>{esc(IND_LABEL[i])}</span></nav>'
+    body = f"""{gallery_hero(path, title, intro + " Try each one, then use it in a click.", items, crumb)}
   {gallery(("category", c), items)}
   {CLOSE(esc(title) + ".", "Live on your site in a click.", APP + "/signup", "Start free trial")}"""
     page(path, f"{title} | Claritia", intro, body, [crumbs([("Form templates", "/templates"), (CAT_LABEL[c], path_of("category", c)), (IND_LABEL[i], path)])])
@@ -772,14 +777,9 @@ def kit_page(k) -> None:
     path = f"/templates/kits/{k['id']}"
     ind = k["industry"]
     use = f"{APP}/forms/templates?kit={k['id']}"
-    body = f"""<section class="thero thero--sm">
-    <div class="wrap"><div class="thero__in">
-      <nav class="tcrumb reveal" aria-label="Breadcrumb"><a href="/templates">Form templates</a><span aria-hidden="true">/</span><a href="{path_of("industry", ind)}">{esc(IND_LABEL[ind])}</a><span aria-hidden="true">/</span><span>Starter kit</span></nav>
-      <h1 class="h2 reveal" data-delay="1">{esc(k["name"])}</h1>
-      <p class="lead reveal" data-delay="2">The {len(items)} forms to start with: {esc(and_list([x["name"] for x in items]))}. Add them all in one click, in one style, each with its follow-up ready to turn on.</p>
-      <div class="hero__ctas reveal" data-delay="3"><a class="btn btn--primary btn--lg" href="{use}">Use all {len(items)} <span class="nudge" aria-hidden="true">&rarr;</span></a></div>
-    </div></div>
-  </section>
+    crumb = f'<nav class="tcrumb" aria-label="Breadcrumb"><a href="/templates">Form templates</a><span aria-hidden="true">/</span><a href="{path_of("industry", ind)}">{esc(IND_LABEL[ind])}</a><span aria-hidden="true">/</span><span>Starter kit</span></nav>'
+    lead = f"The {len(items)} forms to start with: {and_list([x['name'] for x in items])}. Add them all in one click, in one style, each with its follow-up ready to turn on."
+    body = f"""{gallery_hero(path, k["name"], lead, items, crumb, kit.buttons((f"Use all {len(items)}", use)))}
   <section class="section">
     <div class="wrap"><div class="tgrid tgrid--3">{"".join(card(x) for x in items)}</div></div>
   </section>
@@ -791,13 +791,8 @@ def list_page(kind: str, v: str, title: str, intro: str, trail: list) -> None:
     items = items_of(kind, v)
     path = path_of(kind, v)
     crumb = "".join(f'<a href="{p}">{esc(n)}</a><span aria-hidden="true">/</span>' for n, p in trail)
-    body = f"""<section class="thero thero--sm">
-    <div class="wrap"><div class="thero__in">
-      <nav class="tcrumb reveal" aria-label="Breadcrumb"><a href="/templates">Form templates</a><span aria-hidden="true">/</span>{crumb}<span>{esc(label_of(kind, v))}</span></nav>
-      <h1 class="h2 reveal" data-delay="1">{esc(title)}</h1>
-      <p class="lead reveal" data-delay="2">{esc(intro)} Try each one, then use it in a click.</p>
-    </div></div>
-  </section>
+    crumbs_ = f'<nav class="tcrumb" aria-label="Breadcrumb"><a href="/templates">Form templates</a><span aria-hidden="true">/</span>{crumb}<span>{esc(label_of(kind, v))}</span></nav>'
+    body = f"""{gallery_hero(path, title, intro + " Try each one, then use it in a click.", items, crumbs_)}
   {f'<div class="wrap tkit__wrap">{kit_strip(v)}</div>' if kind == "industry" and v in KIT_OF else ""}
   {combo_links(v) if kind == "category" else ""}
   {gallery((kind, v), items, "multi" if kind == "pages" else "one")}
@@ -924,7 +919,7 @@ def faqs(t):
     ]
     if t["phi"]:
         qa.append(("Can it collect health information?", "This form asks for health details, so it stays a draft until your workspace confirms a signed business associate agreement (BAA) with us."))
-    else:
+    elif t["news"]:
         qa.append(("Does it ask for consent?", "Yes. Visitors in the EU, the UK and other strict regions see an opt-in box; everyone else sees a short notice. Claritia saves the exact words each person saw."))
     return qa
 
@@ -996,7 +991,7 @@ def template_page(t):
           <h2 class="tbox__h">What happens to answers</h2>
           <ul class="checks tchecks">
             <li><svg aria-hidden="true"><use href="#i-check"/></svg>Each answer is saved with the person who sent it.</li>
-            <li><svg aria-hidden="true"><use href="#i-check"/></svg>The page, the campaign and the consent the visitor gave are saved with it.</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>{"The page, the campaign and the consent the visitor gave" if t["news"] else "The page and the campaign"} are saved with it.</li>
             <li><svg aria-hidden="true"><use href="#i-check"/></svg>It can sync to HubSpot, Salesforce or Omniscient.</li>
             {'<li><svg aria-hidden="true"><use href="#i-check"/></svg>The thank-you screen opens your booking link, with the name and email filled in.</li>' if s["end"].get("booking") else ""}
             {'<li><svg aria-hidden="true"><use href="#i-check"/></svg>Each person sees their score and what it means.</li>' if s["end"].get("score") else ""}
@@ -1084,14 +1079,9 @@ def multipage_page():
 
 
 def index_page():
-    body = f"""<section class="thero">
-    <div class="wrap"><div class="thero__in">
-      
-      <h1 class="display reveal" data-delay="1">Form templates<br><span class="two">for every industry.</span></h1>
-      <p class="lead reveal" data-delay="2">{len(T)} ready forms for {len(HAS_PAGE["industry"])} industries in {len(THEMES)} styles: demo requests, quotes, intake, applications, surveys and quizzes. Try any of them here. Use one and it goes live on your site in a click, with every answer saved as a contact.</p>
-      <div class="hero__ctas reveal" data-delay="3"><a class="btn btn--primary btn--lg" href="#all">Browse form templates</a><a class="btn btn--ghost btn--lg" href="{APP}/signup">Start free</a></div>
-    </div></div>
-  </section>
+    lead = f"{len(T):,} ready forms for {len(HAS_PAGE["industry"])} industries in {len(THEMES)} styles: demo requests, quotes, intake, applications, surveys and quizzes. Try any of them here. Use one and it goes live on your site in a click, with every answer saved as a contact."
+    who = (("shop", "form", "New quote request", "Sent from your website"), ("woman-scarf-phone", "mail", "Follow-up sent", "A few seconds later"))
+    body = f"""{kit.hero("Form templates", "for every industry", lead, who, cta=kit.buttons(("Browse form templates", "#all"), ("Start free", APP + "/signup")))}
   <div id="all"></div>
   {gallery(("all", ""), ORDERED)}
   <section class="section section--tint" id="multi-page">
@@ -1137,7 +1127,7 @@ def index_page():
     page(
         "/templates",
         "Free form templates for every industry | Claritia",
-        f"{len(T)} free form templates for {len(HAS_PAGE['industry'])} industries in {len(THEMES)} styles: demo requests, quotes, intake, applications, surveys and quizzes. Try each one, then use it in a click.",
+        f"{len(T):,} free form templates for {len(HAS_PAGE['industry'])} industries in {len(THEMES)} styles: demo requests, quotes, intake, applications, surveys and quizzes. Try each one, then use it in a click.",
         body,
         [crumbs([("Form templates", "/templates")]), {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in INDEX_QA]}],
     )
@@ -1179,4 +1169,4 @@ if __name__ == "__main__":
         template_page(t)
     sitemap()
     n = sum(len(v) for v in HAS_PAGE.values()) + len(KITS) + len(combos())
-    print(f"wrote /templates, {n} list pages ({', '.join(f'{len(v)} {k}' for k, v in HAS_PAGE.items())}) and {len(T)} template pages")
+    print(f"wrote /templates, {n} list pages ({', '.join(f'{len(v)} {k}' for k, v in HAS_PAGE.items())}) and {len(T):,} template pages")

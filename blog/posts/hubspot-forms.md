@@ -209,7 +209,7 @@ HubSpot's own forms are a good fit when you're already paying for Marketing Hub 
 
 [Claritia](/) is one platform for email, social, forms and campaigns. Each form answer starts a follow-up email workflow and sends the lead to your CRM, HubSpot included.
 
-Claritia builds forms from a sentence and drafts the follow-up emails in your brand's voice. You approve before anything goes out. You can also start from one of 840 templates.
+Claritia builds forms from a sentence and drafts the follow-up emails in your brand's voice. You approve before anything goes out. You can also start from one of 1,000 templates.
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 

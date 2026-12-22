@@ -19,6 +19,7 @@ import datetime, hashlib, html, json, pathlib, re, subprocess, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import kit  # noqa: E402
 import shell  # noqa: E402
 import products as px  # noqa: E402
 
@@ -212,11 +213,8 @@ def card(p: dict, big=False) -> str:
 
 
 def index(posts: list) -> str:
-    head = f"""    <section class="pd-hero bl-hero" aria-labelledby="bl-h">
-      
-      <h1 id="bl-h">Notes on forms, booking and follow-up</h1>
-      <p class="sub">Guides on forms, email follow-up and campaigns, from the people who build Claritia.</p>
-    </section>"""
+    head = kit.hero("Notes on forms,", "email and follow-up", "Guides on forms, email follow-up and campaigns, from the people who build Claritia.",
+                    (("woman-scarf-phone", "clock", "8 min read", "Best with coffee"), ("two-men-cafe", "mail", "New guide", "Good reply rates, step by step")))
     if posts:
         cats = sorted({p["category"] for p in posts})
         chips = "".join(f'<button type="button" data-bl-cat="{esc(c)}">{esc(c)}</button>' for c in cats)
@@ -231,7 +229,7 @@ def index(posts: list) -> str:
       <div class="pd-ctas"><a class="btn btn--primary btn--lg" href="/templates">Browse form templates {I("arrow", "i s14 arr")}</a><a class="btn btn--ghost btn--lg" href="/integrations">See integrations</a></div>
     </div>"""
     script = """<script>(function(){var b=document.querySelectorAll('[data-bl-cat]');b.forEach(function(x){x.addEventListener('click',function(){var c=x.getAttribute('data-bl-cat');b.forEach(function(y){y.setAttribute('aria-pressed',y===x?'true':'false')});document.querySelectorAll('.bl-grid .bl-card').forEach(function(k){k.hidden=!!c&&k.querySelector('.bl-meta b').textContent!==c})})})})();</script>"""
-    main = frame(head) + frame(grid) + px.cta() + (script if posts else "")
+    main = head + frame(grid) + kit.end("Enough reading?", "Go try it") + (script if posts else "")
     return page("/blog", "Blog · Claritia", "Notes on forms, booking and follow-up for small teams, from the people who build Claritia.", main)
 
 

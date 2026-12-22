@@ -66,7 +66,7 @@ Price is only part of it. Five checks tell you more:
 
 [Claritia](/) is one platform for email, social, forms and campaigns. Each form answer starts a follow-up email workflow and sends the lead to your CRM.
 
-Claritia builds a form from a sentence, or you can start from one of 840 templates. Claritia also drafts the follow-up emails in your brand's voice, and you approve them before anything goes out.
+Claritia builds a form from a sentence, or you can start from one of 1,000 templates. Claritia also drafts the follow-up emails in your brand's voice, and you approve them before anything goes out.
 
 Every plan has unlimited teammates, and the price depends on how many emails you send.
 
@@ -79,7 +79,7 @@ Every plan has unlimited teammates, and the price depends on how many emails you
 - **Unlimited forms:** On every plan, the free trial included.
 - **Free teammates:** Every plan has unlimited teammates.
 - **Core fields for free:** File uploads and conditional logic on every plan, with Stripe payments and e-signatures from Growth.
-- **Templates and styles:** 840 templates and 18 form styles to replace your Jotform layouts.
+- **Templates and styles:** 1,000 templates and 18 form styles to replace your Jotform layouts.
 - **Follow-up after submit:** Each form fill can start an email workflow, with waits and branches on answers.
 - **Right person for each lead:** On Pro, a lead can go to the right person by its answers, with a log of why.
 

@@ -67,7 +67,7 @@ Prices checked November 2026.
 
 [Claritia](/) is a forms, scheduling and follow-up app built for small B2B teams that want every lead from their website to reach the right rep and book a meeting before they leave the page.
 
-It builds forms from a sentence or one of 840 templates, opens the right person's calendar the moment the form is sent, routes each lead by its answers, and drafts follow-up emails in your brand's voice for you to approve.
+It builds forms from a sentence or one of 1,000 templates, opens the right person's calendar the moment the form is sent, routes each lead by its answers, and drafts follow-up emails in your brand's voice for you to approve.
 
 Its free plan puts the booking inside a form, so a visitor answers your questions and picks a time on the same page. Workflows then send reminders and follow-ups.
 
@@ -80,7 +80,7 @@ Its free plan puts the booking inside a form, so a visitor answers your question
 - **Booking inside forms:** On the free plan, with name and email filled in from the form.
 - **Reminders on free:** A confirmation with a calendar invite, then reminders a day and an hour before.
 - **Calendars and video:** Google Calendar or Outlook, with a Google Meet, Teams or Zoom link on each meeting.
-- **Unlimited forms:** With conditional logic, 840 [templates](/templates) and 250 submissions a month.
+- **Unlimited forms:** With conditional logic, 1,000 [templates](/templates) and 250 submissions a month.
 
 ![What Claritia sends after a booking: a confirmation, then reminders a day and an hour before](/assets/blog/ui/ui-meetings-after-booking.webp)
 

@@ -1,38 +1,10 @@
 /* Sample landing page (/sample), laid out like arrowsterr.com with Claritia's tokens, Inter and green.
    Sections: hero with the demo, the difference, work from your AI, a channel strip, feature cards that stack as you
-   scroll, a grid of boxes, pricing, the blog, questions and a dark end. Reads without JavaScript; still under reduced motion. */
+   scroll, a grid of boxes, pricing, the blog, questions and a dark end. Reads without JavaScript; still under reduced motion.
+   The type, the hero and the end are in recook/shared.css. */
 
-:root {
-  --sp-frame: min(1200px, calc(100% - 48px));
-  --sp-tone: #8f8f8c;
-  --sp-head: 92px;
-  --sp-card-h: 600px;
-}
+:root { --sp-card-h: 600px; }
 
-.sp { background: var(--surface); }
-.sp-frame { width: var(--sp-frame); margin: 0 auto; }
-.sp-sec { padding: 120px 0; }
-.sp-sec--bg { background: var(--bg); }
-
-/* Type */
-.sp-h1 { max-width: 900px; margin: 22px auto 0; font-size: 64px; line-height: 68px; font-weight: 500; letter-spacing: -.042em; color: var(--ink); text-wrap: balance; }
-.sp-h1 .sp-green { display: block; color: var(--green-strong); }
-.sp-rot__w { display: inline-block; transition: opacity .25s ease, transform .25s ease; }
-.sp-rot__w.is-out { opacity: 0; transform: translateY(8px); }
-.sp-h2 { font-size: 44px; line-height: 48px; font-weight: 500; letter-spacing: -.036em; color: var(--ink); text-wrap: balance; }
-.sp-h3 { font-size: 36px; line-height: 40px; font-weight: 500; letter-spacing: -.034em; color: var(--ink); text-wrap: balance; }
-.sp-tone { color: var(--sp-tone); }
-.sp-lead { margin-top: 18px; font-size: 16px; line-height: 25px; color: var(--body); text-wrap: pretty; }
-.sp-label { font-size: 13px; line-height: 16px; font-weight: 500; color: var(--green-strong); }
-.sp-label + .sp-h2, .sp-label + .sp-h3 { margin-top: 12px; }
-.sp-note { margin-top: 16px; font-size: 12px; line-height: 16px; color: var(--faint); text-align: center; }
-.sp-cta { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 28px; }
-.sp-cta--left { justify-content: flex-start; }
-.sp .btn .i, .sp-more .i, .sp-pill .i { width: 14px; height: 14px; }
-.sp .btn:focus-visible, .sp-dtab:focus-visible, .sp-faq__q:focus-visible, .sp-switch button:focus-visible, .sp-post:focus-visible, .sp-pill:focus-visible { outline: none; box-shadow: var(--sh-focus); }
-.sp .i { fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
-.sp-lg { width: 18px; height: 18px; flex: none; border-radius: 4px; object-fit: contain; }
-.sp-lg--i { color: var(--ink); }
 .sp-av { display: inline-grid; place-items: center; width: 22px; height: 22px; flex: none; border-radius: 50%; background: var(--green-strong); color: #fff; font-size: 10px; font-weight: 700; }
 .sp-tag { display: inline-flex; align-items: center; height: 20px; padding: 0 7px; border-radius: var(--r-status); font-size: 11px; font-weight: 500; white-space: nowrap; }
 .sp-tag--g { background: var(--tag-green); color: var(--tag-green-ink); }
@@ -40,14 +12,12 @@
 .sp-tag--gr { background: var(--tag-gray); color: var(--tag-gray-ink); }
 
 /* ---------- Hero ---------- */
-.sp-hero { padding: calc(var(--sp-head) + 64px) 0 96px; text-align: center; background: linear-gradient(180deg, var(--green-50), var(--surface) 520px); }
 .sp-pill { display: inline-flex; align-items: center; gap: 8px; height: 30px; padding: 0 12px 0 4px; border-radius: var(--r-pill); background: var(--surface); box-shadow: var(--sh-pill); font-size: 13px; color: var(--text); transition: box-shadow var(--fast) var(--ease); }
 .sp-pill:hover { box-shadow: var(--sh-outline); }
 .sp-pill { max-width: 100%; white-space: nowrap; }
 .sp-pill__short { display: none; }
 @media (max-width: 480px) { .sp-pill__long { display: none; } .sp-pill__short { display: inline; } }
 .sp-pill__tag { display: inline-flex; align-items: center; height: 22px; padding: 0 8px; border-radius: var(--r-pill); background: var(--ink); color: #fff; font-size: 11px; font-weight: 600; }
-.sp-hero .sp-lead { max-width: 560px; margin: 22px auto 0; font-size: 17px; line-height: 26px; }
 
 /* The demo under the hero */
 .sp-demo { --sp-demo-w: min(1400px, calc(100vw - 48px)); width: var(--sp-demo-w); margin: 64px 0 0 calc(50% - var(--sp-demo-w) / 2); text-align: left;
@@ -302,20 +272,6 @@
 .sp-faq__i.is-open .i { transform: rotate(180deg); }
 html:not(.js) .sp-faq__a { display: block; }
 
-/* ---------- The end ---------- */
-.sp-endsec { padding-top: 40px; }
-.sp-end { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; align-items: center; padding: 56px; border-radius: var(--r-3xl); background-color: var(--dark); background-image: radial-gradient(600px 300px at 85% 110%, rgba(12,140,94,.35), transparent 70%); color: #fff; }
-.sp-end__l { font-family: var(--mono); font-size: 12px; color: var(--green-300); }
-.sp-end .sp-h2 { margin-top: 14px; color: #fff; }
-.sp-end .sp-tone { color: rgba(255,255,255,.5); }
-.sp-end .sp-lead { color: var(--dark-body); }
-.sp-btn-dark { background: var(--dark-btn); color: #fff; box-shadow: var(--sh-dark); }
-.sp-btn-dark:hover { background: var(--dark-chip); }
-.sp-endstats { display: inline-grid; grid-template-columns: repeat(3, auto); margin-top: 32px; border-radius: var(--r-lg); box-shadow: inset 0 0 0 1px var(--dark-line); }
-.sp-endstats p { padding: 12px 20px; }
-.sp-endstats p + p { box-shadow: -1px 0 0 var(--dark-line); }
-.sp-endstats span { display: block; font-size: 11px; color: var(--dark-body); }
-.sp-endstats b { display: block; margin-top: 2px; font-size: 22px; font-weight: 500; letter-spacing: -.02em; }
 .sp-term { min-width: 0; border-radius: var(--r-xl); background: #161614; box-shadow: 0 0 0 1px var(--dark-line), 0 30px 60px -20px rgba(0,0,0,.6); overflow: hidden; }
 .sp-term__top { display: flex; align-items: center; height: 36px; padding: 0 16px; border-bottom: 1px solid var(--dark-line); font-family: var(--mono); font-size: 12px; color: var(--dark-body); }
 .sp-term pre { margin: 0; padding: 18px 16px 20px; font-family: var(--mono); font-size: 12.5px; line-height: 22px; color: rgba(255,255,255,.85); white-space: pre-wrap; overflow-wrap: anywhere; }
@@ -330,16 +286,10 @@ html:not(.js) .sp-faq__a { display: block; }
   .sp-feat__t { padding: 8px; }
   .sp-prog { display: none; }
   .sp-plans { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 24px; }
-  .sp-end { grid-template-columns: minmax(0, 1fr); padding: 40px; }
   .sp-faq { grid-template-columns: minmax(0, 1fr); gap: 32px; }
 }
 @media (max-width: 760px) {
-  :root { --sp-frame: calc(100% - 32px); }
-  .sp-sec { padding: 80px 0; }
-  .sp-h1 { font-size: 40px; line-height: 44px; }
   .sp-rot { min-height: 88px; } /* room for the longest pair of words on two lines */
-  .sp-h2 { font-size: 32px; line-height: 36px; }
-  .sp-h3 { font-size: 28px; line-height: 32px; }
   .sp-dtab__ic { width: 30px; height: 30px; }
   .sp-dtab__t b { font-size: 12px; }
   .sp-dtab__go { font-size: 0; gap: 0; } .sp-dtab__go .i { width: 16px; height: 16px; }
@@ -366,8 +316,6 @@ html:not(.js) .sp-faq__a { display: block; }
   .sp-post:last-child { border-bottom: 0; }
   .sp-head--row { flex-direction: column; align-items: flex-start; gap: 16px; }
   .sp-skills b { width: 112px; }
-  .sp-end { padding: 28px 20px; }
-  .sp-endstats p { padding: 10px 14px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .sp-dstage, .sp-faq__q .i, .sp-rot__w { transition: none; }
@@ -421,62 +369,6 @@ a.sp-chip2:hover { opacity: 1; transform: scale(1.12); }
 .sp-endlist li > span { font-size: 14px; line-height: 20px; color: var(--dark-body); }
 
 /* ---------- The closing band: the offer, and the Slot figure turning in its orbit ---------- */
-.sp-end { grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: clamp(24px, 4vw, 56px); padding: clamp(44px, 5vw, 72px) clamp(28px, 5vw, 72px); overflow: hidden; isolation: isolate; position: relative;
-  background-image: radial-gradient(55% 70% at 78% 45%, rgba(12, 140, 94, .28), transparent 70%), radial-gradient(40% 50% at 0% 100%, rgba(255, 255, 255, .04), transparent 70%); }
-/* a faint grid behind everything, fading out toward the edges */
-.sp-end::before { content: ""; position: absolute; inset: 0; z-index: -1; background-image: linear-gradient(rgba(255, 255, 255, .045) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, .045) 1px, transparent 1px); background-size: 48px 48px; -webkit-mask-image: radial-gradient(70% 80% at 70% 50%, #000, transparent 80%); mask-image: radial-gradient(70% 80% at 70% 50%, #000, transparent 80%); }
-.sp-end .sp-h2 { margin-top: 0; font-size: clamp(36px, 4.4vw, 58px); line-height: 1.02; letter-spacing: -.045em; }
-.sp-end .sp-h2 .sp-tone { display: block; }
-.sp-end .sp-lead { max-width: 40ch; margin-top: 20px; }
-.sp-endstats { margin-top: 36px; }
-.sp-endstats b { font-variant-numeric: tabular-nums; }
-
-/* the stage: orbits behind, a soft glow, the figure on top */
-.sp-end__stage { position: relative; display: grid; place-items: center; min-height: 380px; }
-.sp-end__figure { position: relative; z-index: 2; width: min(100%, 520px); cursor: pointer; transform: translate(var(--fx, 0), var(--fy, 0));
-  --hairline-plate: var(--dark); --hairline-hi: var(--green-300); --hairline-edge: #9a9a92; --hairline-mid: #5e5e57; --hairline-lo: #3d3d38; --hairline-stroke: 1.1; }
-.sp-end__glow { position: absolute; left: 50%; top: 58%; z-index: 1; width: 62%; aspect-ratio: 2 / 1; border-radius: 50%; transform: translate(-50%, -50%); background: radial-gradient(closest-side, rgba(94, 211, 164, .22), transparent); filter: blur(8px); }
-.sp-end__orbits { position: absolute; inset: 0; z-index: 0; perspective: 900px; }
-.sp-end__orbits > i { position: absolute; left: 50%; top: 56%; aspect-ratio: 1; transform: translate(-50%, -50%) rotateX(var(--tilt, 64deg)) rotateZ(var(--rz, 0deg)) rotateY(var(--ry, 0deg)); border-radius: 50%; border: 1px dashed rgba(255, 255, 255, .13); }
-.sp-orbit--1 { width: 64%; }
-.sp-orbit--2 { width: 92%; border-style: solid !important; border-color: rgba(255, 255, 255, .07) !important; }
-.sp-orbit--3 { width: 124%; }
-/* a small lit slot rides each orbit */
-.sp-orbit > i { position: absolute; left: 50%; top: -5px; width: 18px; height: 9px; margin-left: -9px; border-radius: 4px; border: 1px solid rgba(255, 255, 255, .5); background: var(--dark); }
-.sp-orbit--2 > i { border-color: var(--green-300); box-shadow: 0 0 12px rgba(148, 212, 183, .55); }
-.sp-orbit--3 > i { top: auto; bottom: -5px; }
-
-@media (prefers-reduced-motion: no-preference) {
-  .sp-orbit--1 { animation: sp-spin 26s linear infinite; }
-  .sp-orbit--2 { animation: sp-spin 40s linear infinite reverse; }
-  .sp-orbit--3 { animation: sp-spin 60s linear infinite; }
-  .sp-end__glow { animation: sp-breathe 6s ease-in-out infinite; }
-  .sp-end__figure, .sp-end__orbits { transition: transform 600ms var(--ease-out); }
-  /* the offer rises in, the stage fades up after it */
-  .sp-end.fx .sp-end__t > *, .sp-end.fx .sp-end__stage { opacity: 0; transition: opacity 700ms var(--ease-out), transform 800ms var(--ease-out); }
-  .sp-end.fx .sp-end__t > * { transform: translateY(14px); }
-  .sp-end.fx .sp-end__stage { transform: scale(.96); transition-delay: 200ms; }
-  .sp-end.fx .sp-end__t > :nth-child(2) { transition-delay: 80ms; }
-  .sp-end.fx .sp-end__t > :nth-child(3) { transition-delay: 160ms; }
-  .sp-end.fx .sp-end__t > :nth-child(4) { transition-delay: 240ms; }
-  .sp-end.fx.is-in .sp-end__t > *, .sp-end.fx.is-in .sp-end__stage { opacity: 1; transform: none; }
-}
-@keyframes sp-spin { to { --rz: 360deg; } }
-@property --rz { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
-@keyframes sp-breathe { 0%, 100% { opacity: .75; } 50% { opacity: 1; } }
-
-@media (max-width: 1040px) {
-  .sp-end { grid-template-columns: minmax(0, 1fr); }
-  .sp-end__stage { min-height: 300px; }
-  .sp-end__figure { width: min(100%, 400px); }
-}
-@media (max-width: 760px) {
-  .sp-end__stage { min-height: 0; margin: -40px -12px 0; }
-  .sp-end__figure { width: min(100%, 360px); }
-  .sp-endstats { display: grid; width: 100%; }
-  .sp-endstats span { white-space: nowrap; }
-}
-
 /* ---------- Tour: one word per step, real workflow visuals ---------- */
 .sp-flow { display: flex; flex-direction: column; align-items: center; margin-top: 12px; }
 .sp-fn { display: flex; align-items: center; gap: 10px; width: 292px; padding: 6px 12px; border-radius: var(--r-md); background: var(--surface); box-shadow: 0 0 0 1px var(--line), 0 6px 14px -10px rgba(0,0,0,.25); text-align: left; }

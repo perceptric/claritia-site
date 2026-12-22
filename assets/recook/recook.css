@@ -1,0 +1,70 @@
+/* The home page: Claritia's tokens and type, with people, moving drawings and more green.
+   Loaded after shared.css, sample.css and sample-demo.css; every new class starts with rc-. */
+/* The demo: one white panel with its tabs sitting on the edge */
+.sp-demo { --sp-demo-w: min(1280px, calc(100vw - 48px)); display: block; margin-top: 118px; padding: 62px 22px 22px; border-radius: 32px; background: #fff; box-shadow: 0 0 0 1px rgba(8, 100, 68, .1), 0 50px 90px -50px rgba(8, 100, 68, .4); position: relative; }
+.sp-dtabs { position: absolute; left: 50%; top: 0; z-index: 3; display: flex; flex-direction: row; align-items: center; gap: 2px; max-width: calc(100% - 24px); margin: 0; padding: 6px; border-radius: 40px; transform: translate(-50%, -50%); overflow-x: auto; scrollbar-width: none; box-shadow: var(--sh-hover); }
+.sp-dtabw { flex: none; border-radius: 30px; }
+.sp-dtabw:has(.sp-dtab.is-on) { background: var(--green-100); box-shadow: none; }
+.sp-dtab { width: auto; gap: 9px; min-height: 46px; padding: 0 20px 0 9px; border-radius: 30px; flex-direction: row; }
+.sp-dtab__ic { width: 30px; height: 30px; border-radius: 50%; }
+.sp-dtab .i { width: 16px; height: 16px; }
+.sp-dtab__t small, .sp-dtab__go { display: none; }
+.sp-dtab__t b { white-space: nowrap; }
+.sp-dtab__bar { top: auto; left: 48px; right: 20px; bottom: 5px; width: auto; height: 3px; transform: scaleX(0); transform-origin: left; }
+.sp-dtab.is-run .sp-dtab__bar { animation-name: sp-fill; }
+.sp-dsay { max-width: 760px; margin: 0 auto; text-align: center; text-wrap: balance; }
+.sp-dsay img { display: inline; vertical-align: -2px; }
+.sp-dtabs .rc-pause { margin-left: 4px; }
+
+/* ---------- Connect your agent, and the six steps ---------- */
+.rc-agents { position: relative; }
+.rc-agents > .rc-fig { position: absolute; right: -10px; top: 50%; width: 430px; transform: translateY(-50%); }
+.rc-agents > .sp-hx, .rc-agents > .sp-lead { max-width: 740px; }
+@media (min-width: 1101px) { .js .sp-tour { height: calc(var(--steps) * 62vh + 100vh); } }
+/* An animated scene stands in for each step's icon: small and still in the list, bigger and playing when its step is open */
+.rc-ico { flex: none; display: block; width: 88px; }
+.rc-ico .rc-fig { --hairline-stroke: 1.2; }
+.rc-ico svg { overflow: visible; }
+.rc-ico .nf.road { stroke: #d3efe2; stroke-width: 5; }
+.rc-ico .nf.ink, .rc-ico .nf.tick, .rc-ico .nf.tick2, .rc-ico .nf.run { stroke-width: 1.6; }
+.rc-ico .nf.shine { stroke-width: 1.5; }
+@media (min-width: 1101px) {
+  .js .sp-tour__list { width: 42%; padding-left: 24px; }
+  .js .sp-step__pane { width: calc(58% - 32px); }
+  .js .sp-step__h { gap: 16px; min-height: 72px; padding: 0; font-size: 42px; line-height: 50px; }
+  .rc-ico { width: 84px; margin: 0 26px 0 22px; }
+  .rc-ico .rc-fig { opacity: .62; }
+  .js .sp-step__h:hover .rc-fig { opacity: 1; }
+  .js .sp-step.is-on .rc-ico { width: 164px; margin: 0 -8px 0 -12px; }
+  .js .sp-step.is-on .rc-ico .rc-fig { --hairline-stroke: 1.5; opacity: 1; }
+  .js .sp-step__more { padding-left: 160px; }
+  .js .sp-step.is-on .sp-step__more { margin-top: -34px; }
+  .js .sp-step__line { padding: 0 0 14px; }
+}
+@media (min-width: 1101px) and (prefers-reduced-motion: no-preference) {
+  .rc-ico { transition: width .55s var(--ease-out), margin .55s var(--ease-out); }
+  .js .sp-step__more { transition: grid-template-rows .55s var(--ease-out), margin-top .55s var(--ease-out); }
+  .rc-ico .rc-fig { transition: opacity .35s ease; }
+}
+
+@media (max-width: 1100px) { .sp-step__h { gap: 14px; } .sp-step__more { padding-left: 0; } .sp-step__line { max-width: 640px; } }
+
+/* ---------- Two workspace cards a row, two rows of logos, two posts ---------- */
+.sp-stack .sp-marq:nth-of-type(n + 4) { display: none; }
+.sp-posts > .sp-post:nth-child(n + 3) { display: none; }
+
+/* ---------- Blog covers, questions, the end ---------- */
+.rc-cover { width: 100%; height: auto; margin-bottom: 8px; border-radius: 16px; }
+
+/* ---------- Smaller screens ---------- */
+@media (max-width: 1240px) {
+  .rc-agents > .rc-fig { position: relative; right: auto; top: auto; width: 300px; margin: 0 0 8px -30px; transform: none; }
+}
+@media (max-width: 1100px) {
+  .sp-demo { width: auto; margin-left: 0; padding: 48px 12px 12px; }
+}
+@media (max-width: 960px) { .sp-faq { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 760px) {
+  .sp-demo { margin-top: 74px; border-radius: 24px; }
+  .sp-dtabs { justify-content: flex-start; }
+}

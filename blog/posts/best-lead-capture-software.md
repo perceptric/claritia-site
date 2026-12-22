@@ -56,7 +56,7 @@ Prices checked November 2026.
 
 [Claritia](/) is one platform for email, social, forms and campaigns. Each form answer starts a follow-up email workflow and sends the lead to your CRM.
 
-Claritia builds a form from one sentence or by reading your website, and drafts the follow-up emails in your brand's voice for you to approve. You can also start from one of 840 templates.
+Claritia builds a form from one sentence or by reading your website, and drafts the follow-up emails in your brand's voice for you to approve. You can also start from one of 1,000 templates.
 
 The same form can sit in the page or show as a popup, a slide-in, a corner button or a side tab.
 

@@ -130,7 +130,7 @@ Most teams end up with both. The bigger gain often comes from handling inbound w
 
 [Claritia](/) is one platform for email, social, forms and campaigns. Its forms collect inbound leads, start follow-up email workflows and send each lead to your CRM.
 
-Claritia builds a form from one sentence or by reading your website, and drafts the follow-up emails in your brand's voice. You approve before anything goes out. You can also start from one of 840 templates.
+Claritia builds a form from one sentence or by reading your website, and drafts the follow-up emails in your brand's voice. You approve before anything goes out. You can also start from one of 1,000 templates.
 
 It covers the inbound side. On Growth, leads go to HubSpot, Pipedrive, Attio and other CRMs. On Pro, each lead can go to the right person based on its answers, with a log of why. It has no built-in meeting booking, so you use a scheduling tool next to it.
 

@@ -151,7 +151,7 @@ def solutions_panel() -> str:
 
 def resources_panel() -> str:
     rows = [("Blog", "n-book", "/blog", "Guides and news"), ("MCP server", "n-plug", go("/platform/mcp", "/#mcp"), "Use Claritia from Claude, ChatGPT or Cursor"),
-            ("Form templates", "n-grid", "/templates", "840 forms to start from"), ("llms.txt", "n-file", "/llms.txt", "Claritia in plain text for AI tools")]
+            ("Form templates", "n-grid", "/templates", "1,000 forms to start from"), ("llms.txt", "n-file", "/llms.txt", "Claritia in plain text for AI tools")]
     for name, slug in [("Claritia vs Mailchimp", "mailchimp"), ("Claritia vs HubSpot", "hubspot"), ("Claritia vs Buffer", "buffer"), ("Claritia vs Typeform", "typeform")]:
         if exists(f"/compare/{slug}"):
             rows.append((name, "n-vs", f"/compare/{slug}", "How they differ"))
@@ -239,8 +239,7 @@ def footer() -> str:
       <div class="site-footer__brand">
         <a class="logo" href="/" aria-label="Claritia home"><svg aria-hidden="true"><use href="#mark"/></svg>Claritia</a>
         <p>Email, social, forms and campaigns, in one workspace</p>
-        <div class="site-footer__figure" data-slot-figure aria-hidden="true"></div>
-        <p class="site-footer__slot" data-slot-caption aria-hidden="true"></p>
+        <div class="site-footer__figure" aria-hidden="true"><div class="rc-fig rc-env rc-env--once" data-fig="envelope"></div></div>
       </div>
 {col("Platform", plat)}
 {col("Integrations", ix, ("See all 65", "/integrations"))}

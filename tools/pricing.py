@@ -3,6 +3,7 @@ import pathlib, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import kit  # noqa: E402
 import shell  # noqa: E402
 import sample  # noqa: E402
 
@@ -70,7 +71,7 @@ GROUPS = [
         ("Checks on every field", [Y, Y, Y, Y, Y]),
         ("Thank-you screen", [Y, Y, Y, Y, Y]),
         ("18 form styles", [Y, Y, Y, Y, Y]),
-        ("840 form templates", [Y, Y, Y, Y, Y]),
+        ("1,000 form templates", [Y, Y, Y, Y, Y]),
         ("Works on phones and by keyboard", [Y, Y, Y, Y, Y]),
         ("e-Signatures", [N, Y, Y, Y, Y]),
         ("Stripe payment", [N, Y, Y, Y, Y]),
@@ -159,9 +160,7 @@ FAQ = [
 ]
 
 STYLE = """<style>
-.pr-hero{padding:120px var(--frame-pad) 40px;text-align:center}
-.pr-hero .display{margin:24px auto 0;max-width:820px}
-.pr-hero .sub{margin:20px auto 0}
+.pr-all{margin-top:48px;text-align:left}
 .pr-tools{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px 20px;margin-top:32px}
 #pricing .plans{margin-top:40px}
 .plan-ent{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr) auto;align-items:center;gap:16px 32px;margin-top:16px;padding:24px;border-radius:var(--r-lg);background:var(--surface);box-shadow:var(--sh-rest);text-align:left}
@@ -206,7 +205,6 @@ STYLE = """<style>
 @media (min-width:900px){#pricing .faq{grid-template-columns:minmax(0,1fr) minmax(0,1.6fr)}}
 @media (max-width:1100px){#pricing .plans{grid-template-columns:repeat(2,minmax(0,1fr))}.plan-ent{grid-template-columns:minmax(0,1fr)}.packs{grid-template-columns:repeat(3,minmax(0,1fr))}.packs>div:first-child{grid-column:1/-1}}
 @media (max-width:900px){
-.pr-hero{padding-top:96px}
 .ftable{overflow-x:auto}
 .ftable table{min-width:760px}
 .ftable thead th{position:static}
@@ -215,7 +213,7 @@ STYLE = """<style>
 #pricing .plans{grid-template-columns:minmax(0,1fr)}
 .packs{grid-template-columns:minmax(0,1fr)}
 }
-@media (max-width:560px){.pr-hero .display{font-size:40px;line-height:45px}}
+
 </style>
 """
 
@@ -320,32 +318,27 @@ def faq():
 
 
 def cta():
-    return shell.LAST_PROMPT
+    return kit.end()
 
 
 def page():
     cards = "\n        ".join(card(p) for p in PLANS if p["m"] is not None)
     ent = next(p for p in PLANS if p["m"] is None)
-    main = f"""<div id="pricing">
-  <div class="frame">
-    <section class="pr-hero" aria-labelledby="price-h">
-      <h1 class="display" id="price-h">One price for your whole team</h1>
-      <p class="sub">Every plan has forms, social posts, email and AI. Pick a plan by how many emails you send. Teammates are free and unlimited.</p>
-      <div class="pr-tools">
+    bill = """<div class="pr-tools">
         <div class="bill js-only" data-bill role="group" aria-label="Billing period">
           <button type="button" data-bill-to="monthly" aria-pressed="true">Monthly</button>
           <button type="button" data-bill-to="yearly" aria-pressed="false">Yearly <em>Save 20%</em></button>
         </div>
-      </div>
-      <div class="plans">
+      </div>"""
+    plans = f"""<div class="pr-all"><div class="plans">
         {cards}
       </div>
       {enterprise(ent)}
-      {packs()}
-    </section>
-  </div>
-  <div class="band"><div class="frame"></div></div>
-
+      {packs()}</div>"""
+    who = (("teams", "users", "Everyone's in", "No extra seats to buy"), ("man-smiling-office", "card", "Free for 30 days", "No card needed"))
+    main = f"""<div id="pricing">
+{kit.hero("One price", "for your whole team", "Every plan has forms, social posts, email and AI. Pick a plan by how many emails you send. Teammates are free and unlimited.", who, cta=bill, after=plans, id="price-h")}
+{kit.scenes("On every plan,", "even the trial", [("attract", "Get noticed", "Post to LinkedIn, Instagram, X and Facebook from one calendar."), ("collect", "Collect leads", "As many forms as you like, with 1,000 templates to start from."), ("nurture", "Follow up", "Emails that go out on their own when someone fills in a form."), ("measure", "See what worked", "Clicks, sign-ups and answers, all in one place.")])}
   <div class="frame">
     <section class="pr-sec" id="features" aria-labelledby="feat-h">
       <div class="shead">
@@ -355,8 +348,7 @@ def page():
       {table()}
     </section>
   </div>
-  <div class="band"><div class="frame"></div></div>
-
+{kit.band("Not sure which plan fits?", "Start with the trial and send something real. By the time it ends, you'll know how many emails you need.", ["Send our first newsletter", "A week of posts for the shop", "A form for new customers"], "two-ice-creams")}
   <div class="frame">
     <section class="pr-sec" id="faq" aria-labelledby="faq-h">
       <div class="faq">

@@ -21,11 +21,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&amp;display=swap">
-<link rel="stylesheet" href="/assets/site.css?v=24">
+<link rel="stylesheet" href="/assets/site.css?v=26">
+<link rel="stylesheet" href="/assets/recook/shared.css?v=12">
 <style>
-.pr-hero{padding:120px var(--frame-pad) 40px;text-align:center}
-.pr-hero .display{margin:24px auto 0;max-width:820px}
-.pr-hero .sub{margin:20px auto 0}
+.pr-all{margin-top:48px;text-align:left}
 .pr-tools{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px 20px;margin-top:32px}
 #pricing .plans{margin-top:40px}
 .plan-ent{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr) auto;align-items:center;gap:16px 32px;margin-top:16px;padding:24px;border-radius:var(--r-lg);background:var(--surface);box-shadow:var(--sh-rest);text-align:left}
@@ -70,7 +69,6 @@
 @media (min-width:900px){#pricing .faq{grid-template-columns:minmax(0,1fr) minmax(0,1.6fr)}}
 @media (max-width:1100px){#pricing .plans{grid-template-columns:repeat(2,minmax(0,1fr))}.plan-ent{grid-template-columns:minmax(0,1fr)}.packs{grid-template-columns:repeat(3,minmax(0,1fr))}.packs>div:first-child{grid-column:1/-1}}
 @media (max-width:900px){
-.pr-hero{padding-top:96px}
 .ftable{overflow-x:auto}
 .ftable table{min-width:760px}
 .ftable thead th{position:static}
@@ -79,12 +77,12 @@
 #pricing .plans{grid-template-columns:minmax(0,1fr)}
 .packs{grid-template-columns:minmax(0,1fr)}
 }
-@media (max-width:560px){.pr-hero .display{font-size:40px;line-height:45px}}
+
 </style>
 <script defer src="https://app.tryclaritia.com/f/embed.js" data-site="c008a6400aee4d20af3f1b08a62b1aac"></script>
 <script>document.documentElement.classList.add("js");setTimeout(function(){if(!document.documentElement.classList.contains("rv-on"))document.querySelectorAll(".reveal").forEach(function(e){e.classList.add("is-in")})},2500);</script>
 </head>
-<body>
+<body class="sp-page rc-page">
 <a class="skip" href="#main">Skip to content</a>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -154,7 +152,7 @@
               <div class="mcol"><b class="mcol__h">Popular</b><a href="/templates/category/demo-request">Demo request</a><a href="/templates/category/contact">Contact</a><a href="/templates/category/quote">Quote</a><a href="/templates/category/appointment">Appointment</a><a href="/templates/category/registration">Registration</a><a href="/templates/category/job-application">Job application</a><a href="/templates/category/order">Order</a><a href="/templates/category/feedback">Feedback</a></div>
               <div class="mcol"><b class="mcol__h">By industry</b><a href="/templates/saas">SaaS and software</a><a href="/templates/agency">Agencies</a><a href="/templates/consulting">Consulting</a><a href="/templates/healthcare">Healthcare</a><a href="/templates/real-estate">Real estate</a><a href="/templates/education">Education and training</a><a href="/templates/fitness">Fitness</a><a href="/templates/legal">Legal</a></div>
             </div>
-            <div class="menu-foot"><a href="/templates">See all 840 templates <svg class="i s14" aria-hidden="true"><use href="#arrow"/></svg></a></div>
+            <div class="menu-foot"><a href="/templates">See all 1,000 templates <svg class="i s14" aria-hidden="true"><use href="#arrow"/></svg></a></div>
           </div>
         </li>
         <li class="nav__group">
@@ -169,7 +167,7 @@
         </li>
         <li class="nav__group">
           <button type="button" class="nav__trigger" aria-expanded="false">Resources <svg class="nav__chev" aria-hidden="true"><use href="#i-chev"/></svg></button>
-          <div class="nav__panel nav__panel--res"><div class="menu"><a class="menu__item" href="/blog"><span class="itile"><svg class="i" aria-hidden="true"><use href="#n-book"/></svg></span><span><b>Blog</b><small>Guides and news</small></span></a><a class="menu__item" href="/platform/mcp"><span class="itile"><svg class="i" aria-hidden="true"><use href="#n-plug"/></svg></span><span><b>MCP server</b><small>Use Claritia from Claude, ChatGPT or Cursor</small></span></a><a class="menu__item" href="/templates"><span class="itile"><svg class="i" aria-hidden="true"><use href="#n-grid"/></svg></span><span><b>Form templates</b><small>840 forms to start from</small></span></a><a class="menu__item" href="/llms.txt"><span class="itile"><svg class="i" aria-hidden="true"><use href="#n-file"/></svg></span><span><b>llms.txt</b><small>Claritia in plain text for AI tools</small></span></a><a class="menu__item" href="/compare/mailchimp"><span class="itile"><svg class="i" aria-hidden="true"><use href="#n-vs"/></svg></span><span><b>Claritia vs Mailchimp</b><small>How they differ</small></span></a><a class="menu__item" href="/compare/hubspot"><span class="itile"><svg class="i" aria-hidden="true"><use href="#n-vs"/></svg></span><span><b>Claritia vs HubSpot</b><small>How they differ</small></span></a><a class="menu__item" href="/compare/buffer"><span class="itile"><svg class="i" aria-hidden="true"><use href="#n-vs"/></svg></span><span><b>Claritia vs Buffer</b><small>How they differ</small></span></a><a class="menu__item" href="/compare/typeform"><span class="itile"><svg class="i" aria-hidden="true"><use href="#n-vs"/></svg></span><span><b>Claritia vs Typeform</b><small>How they differ</small></span></a></div></div>
+          <div class="nav__panel nav__panel--res"><div class="menu"><a class="menu__item" href="/blog"><span class="itile"><svg class="i" aria-hidden="true"><use href="#n-book"/></svg></span><span><b>Blog</b><small>Guides and news</small></span></a><a class="menu__item" href="/platform/mcp"><span class="itile"><svg class="i" aria-hidden="true"><use href="#n-plug"/></svg></span><span><b>MCP server</b><small>Use Claritia from Claude, ChatGPT or Cursor</small></span></a><a class="menu__item" href="/templates"><span class="itile"><svg class="i" aria-hidden="true"><use href="#n-grid"/></svg></span><span><b>Form templates</b><small>1,000 forms to start from</small></span></a><a class="menu__item" href="/llms.txt"><span class="itile"><svg class="i" aria-hidden="true"><use href="#n-file"/></svg></span><span><b>llms.txt</b><small>Claritia in plain text for AI tools</small></span></a><a class="menu__item" href="/compare/mailchimp"><span class="itile"><svg class="i" aria-hidden="true"><use href="#n-vs"/></svg></span><span><b>Claritia vs Mailchimp</b><small>How they differ</small></span></a><a class="menu__item" href="/compare/hubspot"><span class="itile"><svg class="i" aria-hidden="true"><use href="#n-vs"/></svg></span><span><b>Claritia vs HubSpot</b><small>How they differ</small></span></a><a class="menu__item" href="/compare/buffer"><span class="itile"><svg class="i" aria-hidden="true"><use href="#n-vs"/></svg></span><span><b>Claritia vs Buffer</b><small>How they differ</small></span></a><a class="menu__item" href="/compare/typeform"><span class="itile"><svg class="i" aria-hidden="true"><use href="#n-vs"/></svg></span><span><b>Claritia vs Typeform</b><small>How they differ</small></span></a></div></div>
         </li>
         <li><a class="nav__link" href="/pricing">Pricing</a></li>
       </ul>
@@ -245,17 +243,21 @@
   <symbol id="sp-down" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
   <symbol id="sp-out" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></symbol>
 </svg><div id="pricing">
-  <div class="frame">
-    <section class="pr-hero" aria-labelledby="price-h">
-      <h1 class="display" id="price-h">One price for your whole team</h1>
-      <p class="sub">Every plan has forms, social posts, email and AI. Pick a plan by how many emails you send. Teammates are free and unlimited.</p>
-      <div class="pr-tools">
+<section class="sp-hero rc-hero" aria-labelledby="price-h">
+<div class="rc-floor" aria-hidden="true"><div><div class="rc-floor__t"><i style="--x:3;--y:1"></i><i style="--x:13;--y:2"></i><i style="--x:5;--y:6"></i><i style="--x:11;--y:8"></i><i style="--x:2;--y:10"></i><i style="--x:3;--y:13"></i><i style="--x:13;--y:14"></i><i style="--x:5;--y:18"></i><i style="--x:11;--y:20"></i><i style="--x:2;--y:22"></i></div></div></div>
+<button type="button" class="rc-pause" aria-pressed="false" aria-label="Pause motion" title="Pause motion"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="rc-pause__a" d="M9 6v12M15 6v12"/><path class="rc-pause__b" d="M8 5.5v13l10-6.5z"/></svg></button>
+<div class="sp-frame">
+<div class="rc-people"><div class="rc-side rc-side--l"><div class="rc-ph"><img src="/assets/photos/sm/teams.webp" alt="Four people talking around a low table" loading="eager"><span class="rc-note"><span class="rc-note__i"><svg class="i" aria-hidden="true"><use href="#users"/></svg></span><span><b>Everyone&#x27;s in</b><small>No extra seats to buy</small></span></span></div></div><div class="rc-side rc-side--r"><div class="rc-ph"><img src="/assets/photos/sm/man-smiling-office.webp" alt="A man in a gray sweater smiling in an office" loading="eager"><span class="rc-note"><span class="rc-note__i"><svg class="i" aria-hidden="true"><use href="#card"/></svg></span><span><b>Free for 30 days</b><small>No card needed</small></span></span></div></div></div>
+
+<h1 class="sp-h1" id="price-h">One price <span class="sp-green rc-tone" style="--n:19">for your whole team</span></h1>
+<p class="sp-lead">Every plan has forms, social posts, email and AI. Pick a plan by how many emails you send. Teammates are free and unlimited.</p>
+<div class="pr-tools">
         <div class="bill js-only" data-bill role="group" aria-label="Billing period">
           <button type="button" data-bill-to="monthly" aria-pressed="true">Monthly</button>
           <button type="button" data-bill-to="yearly" aria-pressed="false">Yearly <em>Save 20%</em></button>
         </div>
       </div>
-      <div class="plans">
+<div class="pr-all"><div class="plans">
         <div class="plan" data-plan="trial">
           <div class="plan__top"><b>Free trial</b></div>
           <p class="plan__price"><b>$0</b><small>for 30 days</small></p>
@@ -305,11 +307,12 @@
       <div class="packs" aria-labelledby="packs-h">
         <div><h2 id="packs-h">Extra email packs</h2><p>Add them to any paid plan, as many as you need.</p></div>
         <div class="pack"><b>+10,000 emails</b><span>$10/month</span></div><div class="pack"><b>+50,000 emails</b><span>$40/month</span></div><div class="pack"><b>+100,000 emails</b><span>$70/month</span></div>
-      </div>
-    </section>
-  </div>
-  <div class="band"><div class="frame"></div></div>
-
+      </div></div>
+</div>
+</section>
+<section class="sp-sec rc-scenes" aria-labelledby="sc-h"><div class="sp-frame">
+<div class="sp-head rc-head"><h2 class="sp-h2" id="sc-h">On every plan, <span class="sp-tone">even the trial</span></h2></div>
+<ol class="rc-scenes__l rc-scenes__l--4"><li><div class="rc-fig" data-fig="attract" aria-hidden="true"></div><h3>Get noticed</h3><p>Post to LinkedIn, Instagram, X and Facebook from one calendar.</p></li><li><div class="rc-fig" data-fig="collect" aria-hidden="true"></div><h3>Collect leads</h3><p>As many forms as you like, with 1,000 templates to start from.</p></li><li><div class="rc-fig" data-fig="nurture" aria-hidden="true"></div><h3>Follow up</h3><p>Emails that go out on their own when someone fills in a form.</p></li><li><div class="rc-fig" data-fig="measure" aria-hidden="true"></div><h3>See what worked</h3><p>Clicks, sign-ups and answers, all in one place.</p></li></ol></div></section>
   <div class="frame">
     <section class="pr-sec" id="features" aria-labelledby="feat-h">
       <div class="shead">
@@ -349,7 +352,7 @@
 <tr><th scope="row">Checks on every field</th><td><svg aria-hidden="true"><use href="#i-check"/></svg><span class="sr-only">Included</span></td><td><svg aria-hidden="true"><use href="#i-check"/></svg><span class="sr-only">Included</span></td><td class="pick"><svg aria-hidden="true"><use href="#i-check"/></svg><span class="sr-only">Included</span></td><td><svg aria-hidden="true"><use href="#i-check"/></svg><span class="sr-only">Included</span></td><td><svg aria-hidden="true"><use href="#i-check"/></svg><span class="sr-only">Included</span></td></tr>
 <tr><th scope="row">Thank-you screen</th><td><svg aria-hidden="true"><use href="#i-check"/></svg><span class="sr-only">Included</span></td><td><svg aria-hidden="true"><use href="#i-check"/></svg><span class="sr-only">Included</span></td><td class="pick"><svg aria-hidden="true"><use href="#i-check"/></svg><span class="sr-only">Included</span></td><td><svg aria-hidden="true"><use href="#i-check"/></svg><span class="sr-only">Included</span></td><td><svg aria-hidden="true"><use href="#i-check"/></svg><span class="sr-only">Included</span></td></tr>
 <tr><th scope="row">18 form styles</th><td><svg aria-hidden="true"><use href="#i-check"/></svg><span class="sr-only">Included</span></td><td><svg aria-hidden="true"><use href="#i-check"/></svg><span class="sr-only">Included</span></td><td class="pick"><svg aria-hidden="true"><use href="#i-check"/></svg><span class="sr-only">Included</span></td><td><svg aria-hidden="true"><use href="#i-check"/></svg><span class="sr-only">Included</span></td><td><svg aria-hidden="true"><use href="#i-check"/></svg><span class="sr-only">Included</span></td></tr>
-<tr><th scope="row">840 form templates</th><td><svg aria-hidden="true"><use href="#i-check"/></svg><span class="sr-only">Included</span></td><td><svg aria-hidden="true"><use href="#i-check"/></svg><span class="sr-only">Included</span></td><td class="pick"><svg aria-hidden="true"><use href="#i-check"/></svg><span class="sr-only">Included</span></td><td><svg aria-hidden="true"><use href="#i-check"/></svg><span class="sr-only">Included</span></td><td><svg aria-hidden="true"><use href="#i-check"/></svg><span class="sr-only">Included</span></td></tr>
+<tr><th scope="row">1,000 form templates</th><td><svg aria-hidden="true"><use href="#i-check"/></svg><span class="sr-only">Included</span></td><td><svg aria-hidden="true"><use href="#i-check"/></svg><span class="sr-only">Included</span></td><td class="pick"><svg aria-hidden="true"><use href="#i-check"/></svg><span class="sr-only">Included</span></td><td><svg aria-hidden="true"><use href="#i-check"/></svg><span class="sr-only">Included</span></td><td><svg aria-hidden="true"><use href="#i-check"/></svg><span class="sr-only">Included</span></td></tr>
 <tr><th scope="row">Works on phones and by keyboard</th><td><svg aria-hidden="true"><use href="#i-check"/></svg><span class="sr-only">Included</span></td><td><svg aria-hidden="true"><use href="#i-check"/></svg><span class="sr-only">Included</span></td><td class="pick"><svg aria-hidden="true"><use href="#i-check"/></svg><span class="sr-only">Included</span></td><td><svg aria-hidden="true"><use href="#i-check"/></svg><span class="sr-only">Included</span></td><td><svg aria-hidden="true"><use href="#i-check"/></svg><span class="sr-only">Included</span></td></tr>
 <tr><th scope="row">e-Signatures</th><td><span class="no" aria-hidden="true">–</span><span class="sr-only">Not included</span></td><td><svg aria-hidden="true"><use href="#i-check"/></svg><span class="sr-only">Included</span></td><td class="pick"><svg aria-hidden="true"><use href="#i-check"/></svg><span class="sr-only">Included</span></td><td><svg aria-hidden="true"><use href="#i-check"/></svg><span class="sr-only">Included</span></td><td><svg aria-hidden="true"><use href="#i-check"/></svg><span class="sr-only">Included</span></td></tr>
 <tr><th scope="row">Stripe payment</th><td><span class="no" aria-hidden="true">–</span><span class="sr-only">Not included</span></td><td><svg aria-hidden="true"><use href="#i-check"/></svg><span class="sr-only">Included</span></td><td class="pick"><svg aria-hidden="true"><use href="#i-check"/></svg><span class="sr-only">Included</span></td><td><svg aria-hidden="true"><use href="#i-check"/></svg><span class="sr-only">Included</span></td><td><svg aria-hidden="true"><use href="#i-check"/></svg><span class="sr-only">Included</span></td></tr>
@@ -417,8 +420,12 @@
 </tbody></table></div>
     </section>
   </div>
-  <div class="band"><div class="frame"></div></div>
-
+<section class="rc-bandwrap" aria-labelledby="band-h"><div class="rc-band">
+<div class="rc-band__t"><h2 id="band-h">Not sure which plan fits?</h2>
+<p>Start with the trial and send something real. By the time it ends, you&#x27;ll know how many emails you need.</p>
+<a class="rc-ask" href="https://app.tryclaritia.com/signup"><span class="rc-ask__t" data-asks="Send our first newsletter|A week of posts for the shop|A form for new customers">Send our first newsletter</span><span class="rc-ask__b">Start free<svg class="i" aria-hidden="true"><use href="#arrow"/></svg></span></a></div>
+<div class="rc-band__p"><img src="/assets/photos/two-ice-creams.webp" alt="Two people holding ice cream cones at a counter" loading="lazy"></div>
+</div></section>
   <div class="frame">
     <section class="pr-sec" id="faq" aria-labelledby="faq-h">
       <div class="faq">
@@ -432,26 +439,19 @@
   </div>
 </div>
 
-<!-- The last prompt, on dark -->
-  <div class="dark">
-    <div class="band"><div class="frame"></div></div>
-    <div class="frame">
-      <section class="cta" aria-labelledby="cta-h">
-        <div class="ghostapp" aria-hidden="true"><div class="gbar"><span class="sq"><svg class="i s14"><use href="#home"/></svg></span>Lead intake<div class="end"><span>Share</span><span>Publish</span></div></div></div>
-        <h2 id="cta-h">What form do you need?</h2>
-        <form class="dprompt" action="https://app.tryclaritia.com/forms/new" method="get"><div class="in">
-          <label class="sr-only" for="ask2">Describe the form you need</label>
-          <textarea id="ask2" name="ask" maxlength="300" placeholder="Build a catering quote with a price calculator and a deposit"></textarea>
-          <div class="pbar">
-            <span class="logos"><img src="/assets/logos/calendar.svg" alt="" width="22" height="22"><img src="/assets/logos/outlook.jpg" alt="" width="22" height="22"><img src="/assets/logos/hubspot.svg" alt="" width="22" height="22"></span>
-            <span class="small">30-day free trial. No card needed.</span>
-            <span class="grow"></span>
-            <button class="btn btn--green" type="submit">Get started <svg class="i s14 arr" aria-hidden="true"><use href="#arrow"/></svg></button>
-          </div>
-        </div></form>
-      </section>
-    </div>
-  </div>
+<section class="sp-sec sp-endsec" aria-labelledby="end-h">
+<div class="sp-frame"><div class="sp-end">
+<div class="rc-end rc-end--l"><img src="/assets/photos/sm/endL.webp" alt="A woman in glasses laughing" loading="lazy" style="object-position:50% 20%"></div><div class="rc-end rc-end--r"><img src="/assets/photos/sm/endR.webp" alt="A man in glasses with a wide smile" loading="lazy"></div>
+<div class="sp-end__t">
+<h2 class="sp-h2" id="end-h">Your next launch <span class="sp-tone">could start today</span></h2>
+<p class="sp-lead">Add your website and ask for your first campaign. The first 30 days are free, with no card.</p>
+<p class="sp-cta"><a class="btn btn--green btn--lg" href="https://app.tryclaritia.com/signup">Start free trial<svg class="i s14 arr" aria-hidden="true"><use href="#arrow"/></svg></a><a class="btn sp-btn-dark btn--lg" href="mailto:hello@tryclaritia.com?subject=Claritia%20demo">Book a demo</a></p>
+<div class="sp-endstats"><p><span>Form templates</span><b data-countup>1,000</b></p><p><span>Integrations</span><b data-countup>65</b></p><p><span>Free trial</span><b data-countup>30 days</b></p></div>
+</div>
+<div class="sp-end__stage" aria-hidden="true"><i class="sp-end__glow"></i><div class="sp-end__figure"><div class="rc-fig rc-env" data-fig="envelope" aria-hidden="true"></div></div></div>
+</div>
+<p class="rc-credit">Photos from Burst, Nappy, StockSnap and the WordPress Photo Directory. The people in them aren’t Claritia customers.</p></div>
+</section>
 </main>
 
 <footer class="site-footer">
@@ -460,8 +460,7 @@
       <div class="site-footer__brand">
         <a class="logo" href="/" aria-label="Claritia home"><svg aria-hidden="true"><use href="#mark"/></svg>Claritia</a>
         <p>Email, social, forms and campaigns, in one workspace</p>
-        <div class="site-footer__figure" data-slot-figure aria-hidden="true"></div>
-        <p class="site-footer__slot" data-slot-caption aria-hidden="true"></p>
+        <div class="site-footer__figure" aria-hidden="true"><div class="rc-fig rc-env rc-env--once" data-fig="envelope"></div></div>
       </div>
       <div class="site-footer__col"><h2>Platform</h2><ul><li><a href="/platform/campaigns">Campaigns</a></li><li><a href="/platform/email">Email</a></li><li><a href="/platform/social">Social</a></li><li><a href="/platform/forms">Forms and pages</a></li><li><a href="/platform/ai">Claritia AI</a></li></ul></div>
       <div class="site-footer__col"><h2>Integrations</h2><ul><li><a href="/integrations/hubspot">HubSpot</a></li><li><a href="/integrations/salesforce">Salesforce</a></li><li><a href="/integrations/shopify">Shopify</a></li><li><a href="/integrations/wordpress">WordPress</a></li><li><a href="/integrations/webflow">Webflow</a></li><li><a href="/integrations/google-analytics">Google Analytics</a></li><li><a class="site-footer__more" href="/integrations">See all 65<svg class="i" aria-hidden="true"><use href="#arrow"/></svg></a></li></ul></div>
@@ -476,6 +475,7 @@
   </div>
 </footer>
 
-<script src="/assets/site.js?v=15" defer></script>
+<script src="/assets/site.js?v=17" defer></script>
+<script src="/assets/recook/recook.js?v=12" defer></script>
 </body>
 </html>

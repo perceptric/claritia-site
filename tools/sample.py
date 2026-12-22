@@ -4,6 +4,8 @@ questions and a dark end. Claritia's tokens and green. Run: python3 tools/sample
 import re
 
 import sample_scenes
+import home as home_page
+import kit
 import shell
 import ui_art
 
@@ -337,7 +339,7 @@ PLANS = [
 
 # What each plan adds on top of the one before it (tools/pricing.py has every feature).
 PLAN_PLUS = [
-    ("What you get", ["Forms, social posts, email and landing pages", "Claritia AI writes in your brand", "840 form templates", "Use it from Claude or ChatGPT"]),
+    ("What you get", ["Forms, social posts, email and landing pages", "Claritia AI writes in your brand", "1,000 form templates", "Use it from Claude or ChatGPT"]),
     ("Everything in the trial, plus", ["Your brand on every form", "No Claritia badge on forms", "Send leads to HubSpot and 10 more CRMs", "Alerts in Slack, Teams or Discord", "Take payments and e-signatures"]),
     ("Everything in Growth, plus", ["Emails from your own domain", "Your own link tracking domain", "Inbox health report", "Send each lead to the right person"]),
     ("Everything in Pro, plus", ["Your own domain for forms", "Salesforce two-way sync", "See where people drop off", "Save half-finished answers", "Chat help"]),
@@ -421,23 +423,6 @@ def faq() -> str:
 </section>"""
 
 
-# ---------- The end ----------
-def end() -> str:
-    """The closing band: the offer on the left, the Slot figure turning in its orbit on the right."""
-    rings = "".join(f'<i class="sp-orbit sp-orbit--{n}"><i></i></i>' for n in (1, 2, 3))
-    return f"""<section class="sp-sec sp-endsec" aria-labelledby="end-h">
-<div class="sp-frame"><div class="sp-end">
-<div class="sp-end__t">
-<h2 class="sp-h2" id="end-h">Try Claritia <span class="sp-tone">for free.</span></h2>
-<p class="sp-lead">Add your website and ask for your first campaign. The first 30 days are free, with no card.</p>
-<p class="sp-cta sp-cta--left"><a class="btn btn--green btn--lg" href="{SIGNUP}">Start free trial{i("arrow")}</a><a class="btn sp-btn-dark btn--lg" href="{DEMO}">Book a demo</a></p>
-<div class="sp-endstats"><p><span>Form templates</span><b data-countup>840</b></p><p><span>Integrations</span><b data-countup>65</b></p><p><span>Free trial</span><b data-countup>30 days</b></p></div>
-</div>
-<div class="sp-end__stage" aria-hidden="true"><div class="sp-end__orbits">{rings}</div><i class="sp-end__glow"></i><div class="sp-end__figure" data-slot-figure></div></div>
-</div></div>
-</section>"""
-
-
 MAIN = f"""{ICONS}
 <div class="sp">
 {hero()}
@@ -448,12 +433,12 @@ MAIN = f"""{ICONS}
 {pricing()}
 {blog()}
 {faq()}
-{end()}
+{kit.end()}
 </div>"""
 
 TITLE = "Claritia: The Agentic Marketing Platform"
 DESC = "One platform for all Email, Social, Forms and Campaigns. Plan, write, post and send every piece from one workspace."
-CSS = '<link rel="stylesheet" href="/assets/sample.css?v=20">\n<link rel="stylesheet" href="/assets/ui-art.css?v=6">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=7">\n'
+CSS = '<link rel="stylesheet" href="/assets/sample.css?v=21">\n<link rel="stylesheet" href="/assets/ui-art.css?v=8">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=7">\n'
 JS = '<script src="/assets/sample.js?v=8" defer></script>\n'
 
 def main() -> None:
@@ -470,7 +455,7 @@ def main() -> None:
 {JS}</body>
 </html>
 """)
-    (ROOT / "index.html").write_text(home)
+    (ROOT / "index.html").write_text(home_page.build(home))
     print("wrote index.html")
 
     # The old preview address sends people to the home page.

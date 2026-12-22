@@ -65,7 +65,7 @@ Prices checked November 2026.
 
 [Claritia](/) is one platform for email, social posts, forms, and campaigns. Each form answer can start a follow-up email workflow and send the lead to your CRM.
 
-To get going, describe your form in one sentence, or let Claritia read your website and build one for you. You can also start from one of 840 templates. Claritia then drafts the follow-up emails in your brand's voice, and you approve them before anything goes out, so nothing is sent without your OK.
+To get going, describe your form in one sentence, or let Claritia read your website and build one for you. You can also start from one of 1,000 templates. Claritia then drafts the follow-up emails in your brand's voice, and you approve them before anything goes out, so nothing is sent without your OK.
 
 Conditional logic, page skips, calculations, and a follow-up email workflow come with every plan. On paid plans, the same form can also take a Stripe payment, send the lead to your CRM or sheet, and post a note in Slack.
 
@@ -385,4 +385,4 @@ Try listing every step your form should run, and then pick the tool that handles
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form with logic, prices, and a follow-up email, free for 30 days.
 
-You can also see how [Claritia forms](/products/forms) work or browse 840 free [form templates](/templates). Whichever tool you choose, we hope it saves you a few hours of copying answers by hand.
+You can also see how [Claritia forms](/products/forms) work or browse 1,000 free [form templates](/templates). Whichever tool you choose, we hope it saves you a few hours of copying answers by hand.
