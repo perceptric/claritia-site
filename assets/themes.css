@@ -210,6 +210,7 @@
 :where([data-s="terminal"]) .fc-field.fc-tall{padding-inline:0}
 :where([data-s="seventies"]) .fc-h.fc-h1{color:var(--brand-primary);letter-spacing:0;line-height:1.02}
 :where([data-s="seventies"]) .fc-label{font-weight:700;font-size:14px;margin-inline-start:8px}
+:where([data-s="seventies"]) .fc-label:has(~:is(.fc-stars,.fc-nums)){margin-inline-start:0}
 :where([data-s="seventies"]) .fc-in .fc-qs{gap:24px 16px}
 :where([data-s="seventies"]) .fc-in .fc-field{width:calc(100% - 26px);margin:11px 13px}
 :where([data-s="seventies"]) .fc-field{min-height:44px;padding:0 18px;border:0;box-shadow:0 0 0 3px var(--brand-primary),0 0 0 5px #fff,0 0 0 8px var(--brand-2),0 0 0 10px #fff,0 0 0 13px var(--brand-3)}
@@ -397,6 +398,7 @@
 :where([data-s="gilded"]) .fc-stars i.on{color:#8a6f22}
 :where([data-s="gilded"]) .fc-in .fc-bar{height:3px}
 :where([data-s="mint"]) .fc-label{font-weight:500;margin-inline-start:18px}
+:where([data-s="mint"]) .fc-label:has(~:is(.fc-stars,.fc-nums)){margin-inline-start:0}
 :where([data-s="mint"]) .fc-field{min-height:50px;padding:0 20px}
 :where([data-s="mint"]) .fc-field.fc-tall{border-radius:26px;padding:14px 20px}
 :where([data-s="mint"]) .fc-choice{min-height:48px;padding:8px 9px 8px 20px;justify-content:space-between}
@@ -961,6 +963,7 @@ output.cf-field{display:flex;align-items:center;font-weight:600}
 :where([data-s="terminal"]) textarea.cf-field{padding-inline:0}
 :where([data-s="seventies"]) .cf-heading.cf-h1{color:var(--brand-primary);letter-spacing:0;line-height:1.02}
 :where([data-s="seventies"]) .cf-label{font-weight:700;font-size:14px;margin-inline-start:8px}
+:where([data-s="seventies"]) .cf-label:has(~:is(.cf-gw,.cf-xs,.cf-xr,.cf-xf,.cf-rt)),:where([data-s="seventies"]) .cf-slide-top .cf-label{margin-inline-start:0}
 :where([data-s="seventies"]) .cf-page .cf-fields{gap:24px 16px}
 :where([data-s="seventies"]) .cf-page .cf-help{margin-inline-start:8px}
 :where([data-s="seventies"]) .cf-page .cf-field{width:calc(100% - 26px);margin:11px 13px}
@@ -1188,6 +1191,7 @@ output.cf-field{display:flex;align-items:center;font-weight:600}
 :where([data-s="gilded"]) .cf-rs .cf-on span{color:#8a6f22}
 :where([data-s="gilded"]) .cf-page .cf-bar{height:3px}
 :where([data-s="mint"]) .cf-label{font-weight:500;margin-inline-start:18px}
+:where([data-s="mint"]) .cf-label:has(~:is(.cf-gw,.cf-xs,.cf-xr,.cf-xf,.cf-rt)),:where([data-s="mint"]) .cf-slide-top .cf-label{margin-inline-start:0}
 :where([data-s="mint"]) .cf-page .cf-help{margin-inline-start:18px}
 :where([data-s="mint"]) .cf-field{min-height:50px;padding:0 20px}
 :where([data-s="mint"]) textarea.cf-field{border-radius:26px;padding:14px 20px}

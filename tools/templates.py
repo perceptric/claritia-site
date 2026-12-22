@@ -17,7 +17,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = json.loads((ROOT / "tools" / "templates.json").read_text())
 SITE = "https://tryclaritia.com"
 APP = "https://app.tryclaritia.com"
-CSS_V, JS_V = 21, 19
+CSS_V, JS_V = 22, 20
 
 T = DATA["templates"]
 KIND = DATA["kinds"]
@@ -474,7 +474,7 @@ def live_form(t, s=None, pre: str = "", mode: str = "", hidden: bool = False) ->
         pages += [side, page_] if side and rest[0]["key"] in who else [page_, side]
     prices = f'<div class="cf-side cf-price">{"".join(field(f, pre) for p in s["pages"] for f in p["fields"] if f["key"] in price)}</div>' if price else ""
     # Marketing email needs a yes: an unchecked box for news, and a plain notice about the reply.
-    notice = "" if t["internal"] else ('<div class="cf__legal"><label class="cf-check"><input type="checkbox" name="_news" value="yes">'
+    notice = "" if not t["news"] else ('<div class="cf__legal"><label class="cf-check"><input type="checkbox" name="_news" value="yes">'
                                         '<span>Email me product news and tips. I can unsubscribe at any time.</span></label>'
                                         '<p class="cf-text cf-help">We\'ll use your details to reply to you.</p></div>')
     end = s["end"]
@@ -614,7 +614,7 @@ def gallery(current, items, way: str = "one") -> str:
           <div class="tdds" role="group" aria-label="Filters">{chips_for(items)}</div>
         </div>
         {jump(current)}
-        <div class="tbar"><p class="tcount"><span data-count>{len(items)}</span> form templates</p><div class="tbar__r">{style_bar("paper", own=True)}{pages_switch(way, kept=way == "one")}</div></div>
+        <div class="tbar"><p class="tcount"><span data-count>{len(items):,}</span> form templates</p><div class="tbar__r">{style_bar("paper", own=True)}{pages_switch(way, kept=way == "one")}</div></div>
         <div class="tgrid" data-grid data-pages="{way}">{"".join(card(t) for t in items)}</div>
         <div class="tnone" hidden data-none><p>No matches.</p><button type="button" class="more" data-clear>Clear the search</button></div>
         {describe_box()}
@@ -924,7 +924,7 @@ def faqs(t):
     ]
     if t["phi"]:
         qa.append(("Can it collect health information?", "This form asks for health details, so it stays a draft until your workspace confirms a signed business associate agreement (BAA) with us."))
-    else:
+    elif t["news"]:
         qa.append(("Does it ask for consent?", "Yes. Visitors in the EU, the UK and other strict regions see an opt-in box; everyone else sees a short notice. Claritia saves the exact words each person saw."))
     return qa
 
@@ -996,7 +996,7 @@ def template_page(t):
           <h2 class="tbox__h">What happens to answers</h2>
           <ul class="checks tchecks">
             <li><svg aria-hidden="true"><use href="#i-check"/></svg>Each answer is saved with the person who sent it.</li>
-            <li><svg aria-hidden="true"><use href="#i-check"/></svg>The page, the campaign and the consent the visitor gave are saved with it.</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>{"The page, the campaign and the consent the visitor gave" if t["news"] else "The page and the campaign"} are saved with it.</li>
             <li><svg aria-hidden="true"><use href="#i-check"/></svg>It can sync to HubSpot, Salesforce or Omniscient.</li>
             {'<li><svg aria-hidden="true"><use href="#i-check"/></svg>The thank-you screen opens your booking link, with the name and email filled in.</li>' if s["end"].get("booking") else ""}
             {'<li><svg aria-hidden="true"><use href="#i-check"/></svg>Each person sees their score and what it means.</li>' if s["end"].get("score") else ""}

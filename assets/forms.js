@@ -57,7 +57,7 @@
       c.hidden = !ok;
       if (ok) n++;
     });
-    if (count) count.textContent = n;
+    if (count) count.textContent = n.toLocaleString("en-US");
     if (none) none.hidden = n > 0;
     // Each filter's button says how many of its values are picked.
     document.querySelectorAll(".tdd[data-multi]").forEach(function (dd) {
