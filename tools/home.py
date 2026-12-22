@@ -83,7 +83,7 @@ def steps() -> None:
     to = lambda items: '<div class="sp-tos">' + "".join(f'<span class="sp-to"><img class="sp-lg" src="/assets/logos/{f}" alt="" width="18" height="18" loading="lazy"> {n}</span>' for f, n in items) + "</div>"
     AIS = [("claude.svg", "Claude"), ("openai.svg", "ChatGPT"), ("slack.svg", "Slack"), ("hubspot.svg", "HubSpot")]
     swap(section("diff-h"), f'''<section class="sp-sec rc-ba" aria-labelledby="diff-h"><div class="sp-frame">
-<div class="sp-head"><h2 class="sp-h2" id="diff-h">Five tools <span class="sp-tone">become one</span></h2></div>
+<div class="sp-head"><h2 class="sp-h2" id="diff-h">The truly Agentic Marketing <span class="sp-tone">platform for your team</span></h2></div>
 <div class="sp-diff">
 <div class="sp-diffbox sp-diffbox--old"><p class="rc-ba__l">Before</p><h3>Your data sits in five places</h3>
 <div class="sp-diffrow"><div class="rc-five">{"".join(f"<span>{icon(i)}{n}</span>" for i, n in [("sp-mail", "Email"), ("sp-social", "Social"), ("sp-form", "Forms"), ("sp-flag", "Campaigns"), ("sp-chart", "Results")])}</div>{wires(4).replace("wires--6", "wires--3")}<span class="sp-block" aria-hidden="true">{icon("sp-x")}</span>{to(AIS)}</div></div>
