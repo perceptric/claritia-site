@@ -17,10 +17,13 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = json.loads((ROOT / "tools" / "templates.json").read_text())
 SITE = "https://tryclaritia.com"
 APP = "https://app.tryclaritia.com"
-CSS_V, JS_V = 20, 18
+CSS_V, JS_V = 21, 19
 
 T = DATA["templates"]
 KIND = DATA["kinds"]
+FORM_KINDS = DATA["formKinds"]
+FORM_KIND = {k["id"]: k["label"] for k in FORM_KINDS}
+ICONS = DATA["icons"]
 USE = {u["value"]: u["label"] for u in DATA["useCases"]}
 IND = [i for i in DATA["industries"]]
 esc = lambda s: html.escape(str(s), quote=True)
@@ -50,7 +53,8 @@ def theme_fonts_url(tid: str) -> str:
 
 
 IND_LABEL = {i["value"]: i["label"] for i in IND}
-ORDERED = [t for t in T if t["featured"]] + [t for t in T if not t["featured"]]
+# As the app's gallery shows them: featured ones first, and neighbors that differ.
+ORDERED = sorted(T, key=lambda t: DATA["order"].index(t["id"]))
 
 # The menus (the app's src/lib/forms/gallery/taxonomy.ts). A list page exists for a value with MIN or more templates;
 # the first 24 industries keep their pages whatever their count, so no old link breaks.
@@ -125,8 +129,13 @@ def fields_of(t):
     return [f for p in t["schema"]["pages"] for f in p["fields"]]
 
 
+def is_shown(f) -> bool:
+    """Whether people see it: a hidden value and a sum that only feeds another one stay out of sight."""
+    return f["kind"] != "hidden" and not (f["kind"] == "calc" and f.get("visible") is False)
+
+
 def questions(t):
-    return sum(1 for f in fields_of(t) if f["kind"] not in ("statement", "hidden"))
+    return sum(1 for f in fields_of(t) if is_shown(f) and f["kind"] not in ("statement", "terms"))
 
 
 # Styles: written once, in the app (its src/lib/studio/looks.ts). `data-s` on a box names the style it's in ----------
@@ -213,10 +222,10 @@ def thumb(t, tid: str | None = None) -> str:
 
 def card(t) -> str:
     tag = '<span class="tag tag--warn">Health</span>' if t["phi"] else ('<span class="tag">Popular</span>' if t["featured"] else "")
-    words = " ".join([t["name"], t["blurb"], t["industryLabel"], " ".join(CAT_LABEL[x] for x in t["categories"]), " ".join(FAM_LABEL[x] for x in t["families"]), " ".join(TEAM_LABEL[x] for x in t["teams"]), " ".join(SUB_LABEL[x] for x in t["subs"]), " ".join(f["label"] for f in fields_of(t))]).lower()
+    words = " ".join([t["name"], t["blurb"], t["industryLabel"], " ".join(CAT_LABEL[x] for x in t["categories"]), " ".join(FAM_LABEL[x] for x in t["families"]), " ".join(TEAM_LABEL[x] for x in t["teams"]), " ".join(SUB_LABEL[x] for x in t["subs"]), FORM_KIND[t["kind"]], " ".join(f["label"] for f in fields_of(t))]).lower()
     pages = '<span class="tcard__pg"><span class="fc-o">1 page</span><span class="fc-m">' + f'{t["count"]} pages</span></span>'
     return (
-        f'<a class="tcard" href="/templates/{t["slug"]}" data-does="{" ".join(t["does"])}" data-feature="{" ".join(t["features"])}" data-way="{t["pages"]}" data-length="{t["length"]}" data-words="{esc(words)}">'
+        f'<a class="tcard" href="/templates/{t["slug"]}" data-kind="{t["kind"]}" data-does="{" ".join(t["does"])}" data-feature="{" ".join(t["features"])}" data-way="{t["pages"]}" data-length="{t["length"]}" data-words="{esc(words)}">'
         f"{thumb(t)}"
         f'<span class="tcard__body"><span class="tcard__top"><b class="tcard__name">{esc(t["name"])}</b>{pages}</span>'
         f'<span class="tcard__blurb">{glue(t["blurb"])}</span>'
@@ -226,9 +235,21 @@ def card(t) -> str:
 
 # The live form on a template page ------------------------------------------------------------------------------
 
-def field(f, pre: str = "") -> str:
-    """One question, in the same parts as in the app (its src/lib/studio/fromForm.ts and src/lib/forms/element.ts), whose
-    classes here start with cf-. What forms.js holds on to starts with cf__."""
+def money(n) -> str:
+    return f"${n:,.2f}"
+
+
+def middle(f):
+    """Where a slider starts: the middle, on one of its steps."""
+    lo, hi, step = f.get("min", 0), f.get("max", 100), f.get("step", 1)
+    n = lo + int((hi - lo) / 2 / step + 0.5) * step
+    return int(n) if n == int(n) else n
+
+
+def field(f, pre: str = "", fk: str = "", ask: int = 0) -> str:
+    """One question, in the same parts as in the app (its src/lib/studio/fromForm.ts, src/lib/forms/element.ts and
+    src/lib/forms/extras.ts), whose classes here start with cf-. What forms.js holds on to starts with cf__. `fk` is the
+    kind of form it's in, and `ask` its number in a quiz."""
     k, key = f["kind"], f["key"]
     fid = f"{pre}f-{key}"
     req = f.get("required")
@@ -241,13 +262,18 @@ def field(f, pre: str = "") -> str:
     err = f'<p class="cf-error cf__err" id="{fid}-e" hidden></p>'
     ph = f' placeholder="{esc(f["placeholder"])}"' if f.get("placeholder") else ""
     label = f'<label class="cf-label cf__label" for="{fid}">{esc(f["label"])}{star}</label>'
-    group = f'<p class="cf-label cf__label" id="{fid}-l">{esc(f["label"])}{star}</p>'
+    group = f'<p class="cf-label cf__label" id="{fid}-l"{f' data-cl-n="{ask}"' if ask else ""}>{esc(f["label"])}{star}</p>'
+    lab_by = f'aria-labelledby="{fid}-l"'
+    # A short rating sits beside its question, a row each.
+    row = " cf-row" if fk == "ratings" and (k in ("smileys", "thumbs") or (k in ("rating", "scale") and f.get("max", 5) <= 5)) else ""
 
     def wrap(lab, inner, cls=""):
         return f'<div class="cf__f cf-q{half}{cls}" {attrs}>{lab}{help_}{inner}{err}</div>'
 
     if k == "statement" and f.get("title"):
         return f'<h3 class="cf__f cf-heading cf-h2" {attrs}>{esc(f["label"])}</h3>'
+    if k == "terms":
+        return f'<div class="cf__f cf-doc" {attrs}><h3 class="cf-heading cf-h2">{esc(f["label"])}</h3><ol class="cf-terms">{"".join(f"<li>{esc(x)}</li>" for x in f["lines"])}</ol></div>'
     if k == "statement":
         return f'<div class="cf__f cf-text" {attrs}><p>{esc(f["label"])}</p>{"<p>" + esc(f["help"]) + "</p>" if f.get("help") else ""}</div>'
     if k == "hidden":
@@ -281,7 +307,7 @@ def field(f, pre: str = "") -> str:
         if f.get("other") and k == "single":
             items += f'<label class="cf-choice"><input type="radio" name="{key}" value="__other"> Other</label>'
             other = f'<input class="cf-field cf__other" name="{key}.other" placeholder="Type your answer" aria-label="Other" hidden>'
-        return wrap(group, f'<div class="cf-choices cf__opts" role="{"radiogroup" if typ == "radio" else "group"}" aria-labelledby="{fid}-l">{items}</div>{other}')
+        return wrap(group, f'<div class="cf-choices cf__opts" role="{"radiogroup" if typ == "radio" else "group"}" aria-labelledby="{fid}-l">{items}</div>{other}', " cf-ask" if ask else "")
     if k == "agree":
         return f'<div class="cf__f cf-q" {attrs}><label class="cf-check cf__label"><input type="checkbox" name="{key}" value="yes"><span>{esc(f["label"])}{star}</span></label>{help_}{err}</div>'
     if k == "dropdown":
@@ -290,19 +316,59 @@ def field(f, pre: str = "") -> str:
     if k == "rating":
         n = f.get("max", 5)
         items = "".join(f'<label class="cf__star"><input type="radio" name="{key}" value="{i}" aria-label="{i} of {n}"><span aria-hidden="true">★</span></label>' for i in range(1, n + 1))
-        return wrap(group, f'<div class="cf-rt cf-rs cf__stars" role="radiogroup" aria-labelledby="{fid}-l">{items}</div>')
+        return wrap(group, f'<div class="cf-rt cf-rs cf__stars" role="radiogroup" aria-labelledby="{fid}-l">{items}</div>', row)
     if k in ("nps", "scale"):
         lo, hi = (0, 10) if k == "nps" else (f.get("min", 1), f.get("max", 5))
         a = f.get("minLabel") or ("Not likely" if k == "nps" else "")
         b = f.get("maxLabel") or ("Very likely" if k == "nps" else "")
         items = "".join(f'<label><input type="radio" name="{key}" value="{i}"><span>{i}</span></label>' for i in range(lo, hi + 1))
         ends = f'<p class="cf-text cf-help cf__ends"><span>{esc(a)}</span><span>{esc(b)}</span></p>' if a or b else ""
-        return wrap(group, f'<div class="cf-rt cf-rn cf__steps" role="radiogroup" aria-labelledby="{fid}-l" style="--n:{hi - lo + 1}">{items}</div>{ends}')
+        return wrap(group, f'<div class="cf__scale"><div class="cf-rt cf-rn cf__steps" role="radiogroup" aria-labelledby="{fid}-l" style="--n:{hi - lo + 1}">{items}</div>{ends}</div>', row)
+    if k in ("smileys", "thumbs"):
+        faces = [(ICONS["thumb"].replace("<svg ", '<svg style="transform:rotate(180deg)" ', 1), "Thumbs down"), (ICONS["thumb"], "Thumbs up")] if k == "thumbs" else list(zip(ICONS["faces"], ICONS["names"]))
+        items = "".join(f'<button type="button" role="radio" aria-checked="false" aria-label="{n}" data-v="{i + 1}" tabindex="{-1 if i else 0}">{svg}</button>' for i, (svg, n) in enumerate(faces))
+        return wrap(group, f'<div class="cf-xf cf__faces" role="radiogroup" {lab_by}>{items}</div>', row)
+    if k == "products":
+        items = "".join(f'<span><span>{esc(o)}</span><br><span class="cf-xm">{money(p)}</span></span><div class="cf-xb"><button type="button" class="cf-pl" data-step="-1" aria-label="One less {esc(o)}">−</button><input class="cf-field cf-in" type="number" min="0" max="999" step="1" inputmode="numeric" name="{key}::{esc(o)}" value="0" aria-label="How many {esc(o)}"><button type="button" class="cf-pl" data-step="1" aria-label="One more {esc(o)}">+</button></div><span></span>' for o, p in zip(f["options"], f["prices"]))
+        return wrap(group, f'<div class="cf-xr"><div class="cf-xq cf__items" role="group" {lab_by}>{items}</div><p class="cf-xm" aria-live="polite" data-total>Total $0.00</p></div>')
+    if k == "points":
+        n = f.get("total", 100)
+        items = "".join(f'<span>{esc(o)}</span><input class="cf-field cf-in" type="number" min="0" max="{n}" step="1" inputmode="numeric" name="{key}::{esc(o)}" aria-label="{esc(o)}"><span></span>' for o in f["options"])
+        return wrap(group, f'<div class="cf-xr"><div class="cf-xq cf__items" role="group" {lab_by}>{items}</div><p class="cf-xm" aria-live="polite" data-points="{n}">{n} of {n} points left</p></div>')
+    if k == "amount":
+        items = "".join(f'<button type="button" class="cf-pl" role="radio" aria-checked="false" data-v="{p}">${p:,}</button>' for p in f["prices"])
+        return wrap(group, f'<div class="cf-xr"><div class="cf-xb cf__amounts" role="radiogroup" {lab_by}>{items}</div><input class="cf-field cf-in" type="number" min="0" step="0.01" inputmode="decimal" name="{key}" placeholder="Other amount" aria-label="Other amount"></div>')
+    if k in ("table", "times"):
+        cols = f["options"]
+        cell = lambda r, c: (f'<td><input type="checkbox" name="{key}::{esc(r)}" value="{esc(c)}" aria-label="{esc(r)}, {esc(c)}"></td>' if k == "times" else
+                             f'<td data-l="{esc(c)}"><input class="cf-field cf-in" type="text" name="{key}::{esc(r)}: {esc(c)}" aria-label="{esc(r)}, {esc(c)}"></td>')
+        rows = "".join(f'<tr><th scope="row">{esc(r)}</th>{"".join(cell(r, c) for c in cols)}</tr>' for r in f["rows"])
+        head = "".join(f'<th class="cf-lb" scope="col">{esc(c)}</th>' for c in cols)
+        return wrap(group, f'<div class="cf-xs" role="group" {lab_by}><table class="cf-xt"><tbody><tr><th></th>{head}</tr>{rows}</tbody></table></div>')
+    if k == "rows":
+        typ = {"email": "email", "phone": "tel", "date": "date"}
+        cells = "".join(f'<div class="cf-gf" data-l="{esc(c["label"])}"><input class="cf-field cf-in" type="{typ.get(c.get("type"), "text")}" name="{key}::{i}" aria-label="{esc(c["label"])}" placeholder="{esc(c["label"])}"{" inputmode=decimal" if c.get("type") == "number" else ""}></div>' for i, c in enumerate(f["cols"]))
+        return wrap(group, f'<div class="cf-gr">{cells}</div><button type="button" class="cf-bt" data-add="{f.get("max", 10)}">{esc(f.get("add") or "Add another")}</button>', " cf__rows")
+    if k == "slider":
+        lo, hi, mid, d = f.get("min", 0), f.get("max", 100), middle(f), "$" if f.get("format") == "money" else ""
+        unit = ("" if f.get("unit") == "%" else " ") + esc(f["unit"]) if f.get("unit") else ""
+        return (f'<div class="cf__f cf-q cf-slide" {attrs}><div class="cf-slide-top"><label class="cf-label cf__label" for="{fid}">{esc(f["label"])}</label><output class="cf-val" data-pre="{d}" data-unit="{unit}">{d}{mid:,}{unit}</output></div>{help_}'
+                f'<input class="cf-range" id="{fid}" name="{key}" type="range" min="{lo}" max="{hi}" step="{f.get("step", 1)}" value="{mid}" style="--p:{(mid - lo) / (hi - lo) * 100:.2f}%"><div class="cf-slide-ends" aria-hidden="true"><span>{d}{lo:,}</span><span>{d}{hi:,}</span></div>{err}</div>')
+    if k == "range":
+        lo, hi, step = f.get("min", 0), f.get("max", 100), f.get("step", 1)
+        one = lambda cls, typ, n, v, lab: f'<input{cls} type="{typ}" min="{lo}" max="{hi}" step="{step}" value="{v}" data-end="{n}" aria-label="{lab}">'
+        both = lambda cls, typ: (one(cls, typ, "from", lo, "Lowest"), one(cls, typ, "to", hi, "Highest"))
+        a, b = both("", "range")
+        c, d = both(' class="cf-field cf-in"', "number")
+        return wrap(group, f'<div class="cf-xr cf__range" role="group" {lab_by}><div class="cf-xg" style="--a:0%;--b:100%">{a}{b}</div><div class="cf-xw">{c}<span>to</span>{d}</div></div>')
     if k == "ranking":
         items = "".join(f'<li data-value="{esc(o)}"><span class="cf__rank-n">{i + 1}</span><span class="cf__rank-t">{esc(o)}</span><button type="button" class="cf__rank-b" data-move="-1" aria-label="Move {esc(o)} up"><svg><use href="#i-up"/></svg></button><button type="button" class="cf__rank-b cf__rank-b--down" data-move="1" aria-label="Move {esc(o)} down"><svg><use href="#i-up"/></svg></button></li>' for i, o in enumerate(f.get("options", [])))
         return wrap(group, f'<ol class="cf__rank" aria-labelledby="{fid}-l">{items}</ol>')
     if k == "matrix":
         cols = f.get("options", [])
+        if fk == "checklist":
+            rows = "".join(f'<tr><th scope="row">{esc(r)}</th>' + "".join(f'<td><input type="radio" name="{key}::{esc(r)}" value="{esc(c)}" data-l="{esc(c)}" aria-label="{esc(r)}: {esc(c)}"></td>' for c in cols) + "</tr>" for r in f.get("rows", []))
+            return wrap(group, f'<div class="cf-gw"><table class="cf-gd" style="--n:{len(cols)}"><tbody>{rows}</tbody></table></div>')
         head = "".join(f"<th scope=\"col\">{esc(c)}</th>" for c in cols)
         rows = "".join(f'<tr><th scope="row">{esc(r)}</th>' + "".join(f'<td><label class="cf__cell"><input type="radio" name="{key}::{esc(r)}" value="{esc(c)}" aria-label="{esc(r)}: {esc(c)}"></label></td>' for c in cols) + "</tr>" for r in f.get("rows", []))
         return wrap(group, f'<div class="cf-gw"><table class="cf-gd"><thead><tr><td></td>{head}</tr></thead><tbody>{rows}</tbody></table></div>')
@@ -315,7 +381,12 @@ def field(f, pre: str = "") -> str:
 
 
 def as_asked(s):
-    """A full name is asked as first and last name, side by side, as the app's form asks it."""
+    """A full name is asked as first and last name, side by side, as the app's form asks it. A sentence that names it
+    names both."""
+    full = [f["key"] for p in s["pages"] for f in p["fields"] if f["kind"] == "name"]
+    if s.get("say") and full:
+        s = {**s, "say": [re.sub(r"\{(\w+)\}", lambda m: f"{{{m[1]}_first}} {{{m[1]}_last}}" if m[1] in full else m[0], x) for x in s["say"]]}
+
     def one(f):
         if f["kind"] != "name":
             return [f]
@@ -333,15 +404,75 @@ def cover_html(s) -> str:
     return f'<header class="cf__cover" data-cover><h2 class="cf-heading cf-h1">{esc(c["title"])}</h2>{line}<button type="button" class="cf-btn" data-start>{esc(c.get("button") or "Start")}</button></header>'
 
 
+WHO = {"email", "name", "phone", "company", "title", "website", "country"}
+
+
+def layout(s, kind: str):
+    """What sits beside the questions on a wide page, as in the app (its src/lib/studio/fromForm.ts): the price of an
+    order or a calculator, there from the first page on; or who's asking, on a one-page form with enough to ask."""
+    priced = lambda f: f["kind"] == "payment" or (f["kind"] == "calc" and f.get("visible") is not False)
+    asks = lambda f: f["kind"] not in ("payment", "calc", "statement", "terms", "hidden")
+    price, who = [], []
+    if kind in ("order", "calculator"):
+        price = [f["key"] for p in s["pages"] if any(asks(f) for f in p["fields"]) for f in p["fields"] if priced(f)]
+    if kind == "classic" and len(s["pages"]) == 1 and not s.get("say"):
+        fs = s["pages"][0]["fields"]
+        at = [i for i, f in enumerate(fs) if f.get("map") in WHO or f.get("auto")]
+        if len(at) >= 3 and at[-1] - at[0] == len(at) - 1 and (at[0] == 0 or at[-1] == len(fs) - 1) and sum(map(asks, fs)) - len(at) >= 4:
+            who = [fs[i]["key"] for i in at]
+    return price, who
+
+
+def word(f, pre: str) -> str:
+    """A question typed inside its sentence, as wide as the words that say what goes there."""
+    ph = f.get("placeholder") or f["label"].lower()
+    w = 8.6 if f["kind"] == "date" else max(5, len(ph) * 0.55 + 2.4) if f["kind"] == "dropdown" else min(14, max(3.2, round(len(ph) * 0.55 + 1, 1)))
+    out = field({**{k: v for k, v in f.items() if k != "half"}, "placeholder": ph}, pre)
+    return out.replace('class="cf__f cf-q', f'style="--w:{w:g}em" class="cf__f cf-q', 1)
+
+
+def sentence(s, p, pre: str):
+    """The sentences that name this page's questions, each question where its word goes, and the keys they hold."""
+    by = {f["key"]: f for f in p["fields"]}
+    lines = [x for x in s.get("say") or [] if any(k in by for k in re.findall(r"\{(\w+)\}", x))]
+    if not lines:
+        return "", set()
+
+    def gap(b):
+        """A question, with the comma or the full stop after it kept on its line."""
+        key, after = b[1:].split("}")
+        q = word(by[key], pre) if key in by else ""
+        return f'<div class="cf-tight">{q}{esc(after)}</div>' if q and after else q + esc(after)
+
+    fill = lambda x: "".join(gap(b) if b[:1] == "{" else esc(b) for b in re.split(r"(\{\w+\}[,.!?;:)]*)", x))
+    return f'<div class="cf-say">{"".join(f"""<div class="cf-line">{fill(x)}</div>""" for x in lines)}</div>', {k for x in lines for k in re.findall(r"\{(\w+)\}", x)}
+
+
 def live_form(t, s=None, pre: str = "", mode: str = "", hidden: bool = False) -> str:
-    """The template's form, live. `s` is the form the other way (one page or multi-page), with `pre` on its ids."""
+    """The template's form, live, laid out as its kind. `s` is the form the other way (one page or multi-page), with
+    `pre` on its ids."""
     s = as_asked(s or t["schema"])
+    kind = t["kind"]
     multi = len(s["pages"]) > 1
+    price, who = layout(s, kind)
+    asked = 0
     pages = []
+
+    def draw(f):
+        nonlocal asked
+        scored = kind == "quiz" and f.get("points") and f["kind"] in ("single", "multi", "yes_no")
+        asked += 1 if scored else 0
+        return field(f, pre, kind, asked if scored else 0)
     for i, p in enumerate(s["pages"]):
         name = p.get("title") or (f"Step {i + 1}" if multi else "")
         title = f'<h3 class="cf-heading cf-h2 cf__ptitle"><span>{esc(name)}</span>{"<span class=cf__pn></span>" if multi else ""}</h3>' if name else ""
-        pages.append(f'<fieldset class="cf__page" data-cl-step data-page="{i}"><legend class="sr-only">Page {i + 1}</legend>{title}<div class="cf-fields">{"".join(field(f, pre) for f in p["fields"])}</div></fieldset>')
+        say, said = sentence(s, p, pre)
+        rest = [f for f in p["fields"] if f["key"] not in said and f["key"] not in price]
+        main = "".join(draw(f) for f in rest if f["key"] not in who)
+        page_ = f'<fieldset class="cf__page" data-cl-step data-page="{i}"><legend class="sr-only">Page {i + 1}</legend>{title}{say}{f"""<div class="cf-fields">{main}</div>""" if main else ""}</fieldset>'
+        side = f'<div class="cf-side cf-who cf-fields">{"".join(draw(f) for f in rest if f["key"] in who)}</div>' if who else ""
+        pages += [side, page_] if side and rest[0]["key"] in who else [page_, side]
+    prices = f'<div class="cf-side cf-price">{"".join(field(f, pre) for p in s["pages"] for f in p["fields"] if f["key"] in price)}</div>' if price else ""
     # Marketing email needs a yes: an unchecked box for news, and a plain notice about the reply.
     notice = "" if t["internal"] else ('<div class="cf__legal"><label class="cf-check"><input type="checkbox" name="_news" value="yes">'
                                         '<span>Email me product news and tips. I can unsubscribe at any time.</span></label>'
@@ -349,16 +480,17 @@ def live_form(t, s=None, pre: str = "", mode: str = "", hidden: bool = False) ->
     end = s["end"]
     data = json.dumps({"schema": s, "use": f"{APP}/forms/templates/{t['slug']}"}, ensure_ascii=False).replace("</", "<\\/")
     flags = (f' data-pages="{mode}"' if mode else "") + (" hidden" if hidden else "")
-    return f"""<form class="cf" novalidate data-cf{flags}>
+    look = "cf-form-card" + (f" cf-k-{kind}" if kind != "classic" else "") + (" cf-beside" if price or who else "")
+    return f"""<div class="{look}"><form class="cf" novalidate data-cf{flags}>
   <header class="cf-header cf__head">{'<div class="cf-bar cf__bar" hidden aria-hidden="true"><i></i></div>' if multi else ""}<h2 class="cf-heading cf-h1">{esc(s["title"])}</h2>{f'<p class="cf-text">{esc(s["intro"])}</p>' if s.get("intro") else ""}</header>
   {cover_html(s)}
-  {"".join(pages)}
+  {prices}{"".join(pages)}
   {notice}
   <div class="cf-nav cf__acts"><button type="button" class="cf-btn-secondary" data-back hidden>Back</button>{'<button type="button" class="cf-text cf-help cf__later" data-later>Save and finish later</button>' if s.get("resume") else ""}<button type="button" class="cf-btn" data-next data-submit-label="{esc(s["submit"])}">{esc(s["submit"] if not multi else "Next")}</button></div>
   {'<p class="cf-text cf-help cf__later-note" hidden>On the live form, this emails a link that opens the form where they stopped.</p>' if s.get("resume") else ""}
   <div class="cf-thanks cf__end" data-cl-thanks hidden role="status"><span class="cf-thanks-mark" aria-hidden="true"></span><h3 class="cf-heading cf-h2">{esc(end["title"])}</h3><div class="cf__score" hidden></div>{f'<p class="cf-text">{esc(end["text"])}</p>' if end.get("text") else ""}{'<div class="cf__book" data-book><div class="cf__days" role="group" aria-label="Day"></div><div class="cf__times" role="group" aria-label="Time"><button type="button">9:00 am</button><button type="button">10:30 am</button><button type="button">1:00 pm</button><button type="button">3:30 pm</button></div><p class="cf-text cf-help cf__book-note" hidden>Sample times. In the live form this books the meeting on your calendar.</p></div>' if end.get("booking") else ""}<p class="cf-text cf__demo">This is a preview, so nothing was sent. <a href="{APP}/forms/templates/{t['slug']}">Use this form template</a> to take real answers.</p><button type="button" class="cf-text cf-help cf__restart">Start over</button></div>
   <script type="application/json" class="cf__data">{data}</script>
-</form>"""
+</form></div>"""
 
 
 # Pages -------------------------------------------------------------------------------------------------------
@@ -413,11 +545,11 @@ def rail(current) -> str:
 
 
 # The filters worked out from each form, as chips: within a menu they widen, across menus they narrow.
-CHIP_MENUS = [("does", DATA["does"]), ("feature", DATA["features"]), ("length", DATA["lengths"])]
+CHIP_MENUS = [("kind", FORM_KINDS), ("does", DATA["does"]), ("feature", DATA["features"]), ("length", DATA["lengths"])]
 CHIP_SKIP = {("does", "follow-up"), ("feature", "booking"), ("feature", "score"), ("feature", "hidden")}
 
 
-CHIP_TITLE = {"does": "What it does", "feature": "Features", "length": "Length"}
+CHIP_TITLE = {"kind": "Kind", "does": "What it does", "feature": "Features", "length": "Length"}
 
 
 def dropdown(title: str, opts: list[str], multi: bool, attrs: str = "") -> str:
@@ -431,7 +563,7 @@ def chips_for(items) -> str:
     """The filters: one dropdown per menu, with the values that narrow these templates."""
     out = []
     for m, values in CHIP_MENUS:
-        key = {"does": "does", "feature": "features", "length": "length"}[m]
+        key = {"kind": "kind", "does": "does", "feature": "features", "length": "length"}[m]
         opts = []
         for v in values:
             if (m, v["id"]) in CHIP_SKIP:
@@ -711,8 +843,7 @@ def team_page(x: str):
 LOGOS = [("hubspot.svg", "HubSpot"), ("salesforce.svg", "Salesforce"), ("omniscient.svg", "Omniscient"), ("pipedrive.png", "Pipedrive"), ("attio.png", "Attio"),
          ("slack.svg", "Slack"), ("gmail.svg", "Gmail"), ("mailchimp.svg", "Mailchimp"), ("typeform.svg", "Typeform"), ("googlesheets.svg", "Google Sheets"), ("notion.svg", "Notion"),
          ("stripe.svg", "Stripe"), ("zapier.svg", "Zapier"), ("webflow.svg", "Webflow"), ("wordpress.svg", "WordPress"), ("framer.svg", "Framer")]
-KINDS_SHOWN = ["short_text", "long_text", "email", "phone", "url", "number", "money", "single", "multi", "dropdown", "yes_no", "agree", "rating", "nps",
-               "scale", "ranking", "matrix", "date", "time", "date_range", "name", "address", "file", "signature", "statement", "hidden"]
+KINDS_SHOWN = list(KIND)
 FEATS = [
     ("Show-if logic", "Ask the next question only when an earlier answer calls for it."),
     ("Pages and progress", "Split long forms into pages with a progress bar."),
@@ -731,9 +862,9 @@ def stage(t, tid: str) -> str:
     other = "multi" if t["pages"] == "one" else "one"
     forms = live_form(t, mode=t["pages"]) + live_form(t, alt, "alt-", other, True)
     return f"""<div class="fth" data-s="{tid}" data-stage>
-          <div class="cf-page"><div class="cf-form-card">
+          <div class="cf-page">
           {forms}
-          </div></div>
+          </div>
         </div>"""
 
 
@@ -812,13 +943,13 @@ def template_page(t):
     ind_path = f"/templates/{ind_slug(t['industry'])}"
     use = f"{APP}/forms/templates/{t['slug']}"
     s = t["schema"]
-    fl = [f for f in fields_of(t) if f["kind"] != "hidden"]
+    fl = [f for f in fields_of(t) if is_shown(f) and f["kind"] not in ("statement", "terms")]
     asks = "".join(f'<li><span class="tasks__n">{n + 1}</span><span class="tasks__t">{esc(f["label"])}</span><span class="tasks__k">{esc(KIND[f["kind"]])}</span></li>' for n, f in enumerate(fl))
     if len(s["pages"]) > 1:
         # Multi-page: the questions under each page's title, numbered straight through.
         rows, n = [], 0
         for i, pg in enumerate(s["pages"]):
-            qs = [f for f in pg["fields"] if f["kind"] not in ("statement", "hidden")]
+            qs = [f for f in pg["fields"] if is_shown(f) and f["kind"] not in ("statement", "terms")]
             if not qs:
                 continue
             rows.append(f'<li class="tasks__page"><span class="tasks__n">{i + 1}</span><span class="tasks__t">{esc(pg.get("title") or f"Page {i + 1}")}</span><span class="tasks__k">{len(qs)}</span></li>')

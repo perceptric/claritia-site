@@ -262,6 +262,29 @@ canvas.cf-sg { display: block; width: 100%; height: 130px; border-radius: min(va
 /* The box for news and the notice, over the button on the last page */
 .cf__legal { display: flex; flex-direction: column; gap: 8px; }
 
+/* Kinds of form (their layout comes from the app, in assets/themes.css): what this page's own parts add to it */
+.cf-form-card:has(> form[hidden]) { display: none; }
+.cf-page .cf-form-card .cf-price { top: calc(var(--header-h) + 12px); margin-block-end: 0; }
+.cf-page .cf-form-card .cf-who { margin-block-start: 0; }
+.cf-price .cf-help { flex-basis: 100%; font-size: 13px; }
+@container (min-width: 760px) {
+  .cf-page .cf-beside .cf { row-gap: 0; }
+  .cf-page .cf-beside .cf > * + * { margin-top: 26px; }
+  .cf-page .cf-beside .cf > :is(.cf-header, .cf__cover, .cf__end) { grid-column: 1 / -1; }
+  .cf-page .cf-beside .cf > .cf-side { grid-row: 2 / span 60; }
+}
+.cf-say .cf-rq, .cf-k-quiz .cf-ask .cf-rq { display: none; }
+.cf-say .cf__dd-btn { gap: 6px; }
+.cf :is(.cf-xt, .cf-gd) th { overflow-wrap: break-word; }
+.cf__scale { display: grid; gap: 6px; min-width: 0; }
+.cf-row .cf__steps { min-width: 236px; }
+.cf-gr { display: flex; flex-wrap: wrap; }
+.cf-gr > .cf-gf { display: flex; flex: 1 1 140px; flex-direction: column; gap: 4px; min-width: 0; }
+.cf-bt { margin-top: 6px; }
+.cf :is(.cf-pl, .cf-mv, .cf-bt, .cf__faces button) { cursor: pointer; }
+.cf :is(.cf-pl, .cf-bt):focus-visible { outline: 2px solid var(--brand-focus); outline-offset: 2px; }
+.is-bad :is(.cf-xs, .cf-xq > .cf-xb) { border-color: #b23a26; }
+
 /* A cover screen: the form waits behind it until Start */
 .cf__cover { display: none; }
 .cf.has-cover .cf__cover { display: flex; flex-direction: column; align-items: center; gap: 14px; padding-block: 24px; text-align: center; }
@@ -270,10 +293,7 @@ canvas.cf-sg { display: block; width: 100%; height: 130px; border-radius: min(va
 
 /* The end screen: a score, a sample booking step, and what a preview does */
 .cf__end { outline: none; }
-.cf__score { display: flex; flex-direction: column; gap: 4px; align-self: stretch; padding: 16px; border-radius: min(var(--brand-radius), 12px); background: var(--brand-soft); }
-.cf__score small { font-size: 13px; font-weight: 600; color: var(--brand-muted); }
-.cf__score b { font-size: 18px; font-weight: 600; }
-.cf__score span { font-size: 14.5px; line-height: 1.55; color: var(--brand-muted); }
+.cf__score { display: flex; flex-direction: column; align-items: center; gap: 14px; }
 .cf__book { display: flex; flex-direction: column; align-items: center; gap: 10px; width: 100%; }
 .cf__days, .cf__times { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; }
 .cf :is(.cf__days, .cf__times) button { min-height: 44px; padding: 0 14px; border: 1px solid var(--brand-line); border-radius: min(var(--brand-btn-radius), 22px); background: #fff; color: var(--brand-text); font: inherit; font-size: 14px; }
@@ -307,7 +327,7 @@ canvas.cf-sg { display: block; width: 100%; height: 130px; border-radius: min(va
 .tdd__n { display: inline-flex; align-items: center; justify-content: center; min-width: 20px; height: 20px; padding: 0 6px; border-radius: 999px; background: var(--green-ink); color: #fff; font-size: 12px; font-variant-numeric: tabular-nums; }
 .tdd__n[hidden] { display: none; }
 .tdd__btn[aria-expanded="true"] .tsty__chev { transform: rotate(180deg); }
-.tdd__list { position: absolute; z-index: 60; top: calc(100% + 6px); left: 0; display: none; width: max-content; min-width: 220px; max-width: calc(100vw - 24px); max-height: 420px; overflow-y: auto; padding: 6px; border-radius: var(--r-lg); background: var(--panel); box-shadow: var(--shadow-pop); }
+.tdd__list { position: absolute; z-index: 60; top: calc(100% + 6px); left: 0; display: none; width: max-content; min-width: 220px; max-width: calc(100vw - 24px); max-height: min(504px, 70vh); overflow-y: auto; padding: 6px; border-radius: var(--r-lg); background: var(--panel); box-shadow: var(--shadow-pop); }
 .tdd.is-open .tdd__list { display: flex; flex-direction: column; }
 .tdd__opt { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 40px; padding: 6px 10px; border-radius: var(--r-sm); font-size: 14px; font-weight: 500; text-align: left; color: var(--ink); }
 .tdd__opt:hover, .tdd__opt:focus-visible { background: var(--hover); }

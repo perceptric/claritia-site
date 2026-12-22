@@ -188,7 +188,7 @@
   var SYM = { USD: "$", EUR: "€", GBP: "£", CAD: "$", AUD: "$", NZD: "$" };
   function shown(n, format, cur) {
     if (n == null) return format === "money" ? (SYM[cur] || "") + "0" : "0";
-    if (format === "money") return (SYM[cur] || cur + " ") + Math.round(n).toLocaleString("en-US");
+    if (format === "money") return (SYM[cur] || cur + " ") + n.toLocaleString("en-US", n % 1 ? { minimumFractionDigits: 2, maximumFractionDigits: 2 } : {});
     if (format === "percent") return (Math.round(n * 10) / 10).toLocaleString("en-US") + "%";
     return (Math.round(n * 100) / 100).toLocaleString("en-US");
   }
@@ -205,6 +205,7 @@
     var end = form.querySelector(".cf__end");
     var at = 0;
     var sigs = {};
+    var each = function (sel, fn, from) { Array.prototype.forEach.call((from || form).querySelectorAll(sel), fn); };
     var wrapOf = function (key) { return form.querySelector('.cf__f[data-key="' + key + '"]'); };
 
     // Values, read from the inputs the way the app stores them.
@@ -241,7 +242,21 @@
         case "ranking": return Array.prototype.map.call(el.querySelectorAll("li"), function (li) { return li.getAttribute("data-value"); });
         case "file": { var fi = q("input"); return fi.files && fi.files.length ? Array.prototype.slice.call(fi.files) : undefined; }
         case "signature": return sigs[k] ? true : undefined;
-        case "statement": return undefined;
+        case "statement": case "terms": return undefined;
+        case "smileys": case "thumbs": { var b = q('[aria-checked="true"]'); return b ? Number(b.getAttribute("data-v")) : undefined; }
+        case "slider": return Number(q("input").value);
+        case "amount": { var am = q('[aria-checked="true"]'), typed = named(k); return am ? Number(am.getAttribute("data-v")) : typed ? Number(typed) : undefined; }
+        case "range": { var ends = el.querySelectorAll('[type="range"]'); return { from: ends[0].value, to: ends[1].value }; }
+        case "products": case "points": case "table": case "times": case "rows": {
+          var got = {}, any2 = false;
+          each("input", function (x) {
+            var n = x.name.split("::")[1], t = x.type === "checkbox" ? (x.checked ? x.value : "") : x.value.trim();
+            if (!t || ((f.kind === "products" || f.kind === "points") && !(Number(t) > 0))) return;
+            got[n] = got[n] ? got[n] + ", " + t : t;
+            any2 = true;
+          }, el);
+          return any2 ? got : undefined;
+        }
         default: { var t = named(k); return t || undefined; }
       }
     }
@@ -305,7 +320,7 @@
     function check(f, v) {
       if (!has(v) || (f.kind === "agree" && v !== true)) {
         if (!f.required) return "";
-        return { single: "Pick one.", dropdown: "Pick one.", multi: "Pick at least one.", yes_no: "Pick yes or no.", agree: "Tick the box to go on.", rating: "Pick a rating.", nps: "Pick a score.", scale: "Pick a value.", file: "Add a file.", signature: "Sign here.", matrix: "Answer each row." }[f.kind] || "Fill this in.";
+        return { single: "Pick one.", dropdown: "Pick one.", multi: "Pick at least one.", yes_no: "Pick yes or no.", agree: "Tick the box to go on.", rating: "Pick a rating.", nps: "Pick a score.", scale: "Pick a value.", file: "Add a file.", signature: "Sign here.", matrix: "Answer each row.", smileys: "Pick one.", thumbs: "Pick one.", amount: "Pick an amount.", products: "Pick at least one.", times: "Pick at least one time.", points: "Give out your points." }[f.kind] || "Fill this in.";
       }
       if (f.required && f.kind === "address" && !(v.line1 && v.city)) return "Fill this in.";
       if (f.required && f.kind === "matrix" && (f.rows || []).some(function (r) { return !v[r]; })) return "Answer each row.";
@@ -317,6 +332,10 @@
         if (!isFinite(n)) return "Enter a number.";
         if (f.min != null && n < f.min) return "Enter " + f.min + " or more.";
         if (f.max != null && n > f.max) return "Enter " + f.max + " or less.";
+      }
+      if (f.kind === "points") {
+        var give = f.total || 100, sum = Object.keys(v).reduce(function (a, x) { return a + Number(v[x]); }, 0);
+        if (sum !== give) return "The points add up to " + give + " (now " + sum + ").";
       }
       if (f.kind === "date_range" && v.from && v.to && v.from > v.to) return "The end comes before the start.";
       if (f.kind === "file" && v.some(function (x) { return x.size > 10 * 1024 * 1024; })) return "Files can be up to 10 MB.";
@@ -340,9 +359,11 @@
     function numOf(f, a, calcs) {
       if (f.kind === "calc") return calcs[f.key] == null ? null : calcs[f.key];
       if (a == null) return null;
+      if (f.kind === "products") return f.options.reduce(function (t, o, i) { return t + (Number(a[o]) || 0) * f.prices[i]; }, 0);
       var pts = function (p) { var i = (f.options || []).findIndex(function (o) { return o.toLowerCase() === String(p).toLowerCase(); }); return i > -1 && f.points ? f.points[i] || 0 : isFinite(Number(p)) ? Number(p) : null; };
       if (Array.isArray(a)) return a.reduce(function (t, p) { var n = pts(p); return t + (n || 0); }, 0);
       if (typeof a === "boolean") return f.points ? f.points[a ? 0 : 1] || 0 : a ? 1 : 0;
+      if (typeof a === "object") return null;
       if (typeof a === "number") return a;
       if (f.kind === "single" || f.kind === "dropdown") return pts(a);
       var n = Number(String(a).replace(/[,\s$€£]/g, ""));
@@ -368,7 +389,8 @@
     function render() {
       var v = view();
       calcs(v);
-      all.forEach(function (x) { var el = wrapOf(x.f.key); if (el) el.hidden = !v.shown[x.f.key]; });
+      sums();
+      all.forEach(function (x) { var el = wrapOf(x.f.key); if (el) el.hidden = !v.shown[x.f.key] || el.hasAttribute("data-off"); });
       var lp = livePages(v);
       if (lp.indexOf(at) < 0) at = lp.filter(function (p) { return p < at; }).pop() || lp[0];
       pages.forEach(function (p, i) { p.hidden = i !== at; });
@@ -415,16 +437,17 @@
     }
     function top() { form.scrollIntoView({ block: "start", behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); }
 
+    // The most a form can score counts every question, as in the app.
     function score(v) {
       var total = 0, max = 0, any = false;
       all.forEach(function (x) {
-        var f = x.f;
-        if (!f.points || !f.options || !v.shown[f.key]) return;
+        var f = x.f, options = f.options || (f.kind === "yes_no" ? ["Yes", "No"] : null);
+        if (!f.points || !options) return;
         any = true;
         max += f.kind === "multi" ? f.points.filter(function (p) { return p > 0; }).reduce(function (a, b) { return a + b; }, 0) : Math.max.apply(null, [0].concat(f.points));
         var a = v.vals[f.key];
-        var picked = Array.isArray(a) ? a : typeof a === "boolean" ? [a ? f.options[0] : f.options[1]] : a != null ? [a] : [];
-        picked.forEach(function (p) { var i = f.options.findIndex(function (o) { return o.toLowerCase() === String(p).toLowerCase(); }); if (i > -1) total += f.points[i] || 0; });
+        var picked = Array.isArray(a) ? a : typeof a === "boolean" ? [a ? options[0] : options[1]] : a != null ? [a] : [];
+        picked.forEach(function (p) { var i = options.findIndex(function (o) { return o.toLowerCase() === String(p).toLowerCase(); }); if (i > -1) total += f.points[i] || 0; });
       });
       return any ? { total: total, max: max } : null;
     }
@@ -465,10 +488,15 @@
       if (sc && s.end.score && s.end.score.length) {
         var band = s.end.score.slice().sort(function (a, b) { return b.min - a.min; }).filter(function (b) { return sc.total >= b.min; })[0];
         box.innerHTML = "";
-        var sm = document.createElement("small"); sm.textContent = "Score " + sc.total + " of " + sc.max; box.appendChild(sm);
+        // The same parts as the app's thank-you: the score, then the words for it.
+        var put = function (into, tag, cls, words) { var x = document.createElement(tag); x.className = cls; x.textContent = words; into.appendChild(x); return x; };
+        var num = put(box, "div", "cf-score", "");
+        put(num, "b", "", sc.total + " / " + sc.max);
+        put(num, "span", "cf-text", "Your score");
         if (band) {
-          var b = document.createElement("b"); b.textContent = band.title; box.appendChild(b);
-          var sp = document.createElement("span"); sp.textContent = band.text; box.appendChild(sp);
+          var words = put(box, "div", "cf-band", "");
+          put(words, "h3", "cf-heading cf-h2", band.title);
+          put(words, "p", "cf-text", band.text);
         }
         box.hidden = false;
       }
@@ -510,6 +538,10 @@
       Object.keys(sigs).forEach(function (k) { sigs[k] = false; var c = form.querySelector('canvas[data-sig="' + k + '"]'); c.getContext("2d").clearRect(0, 0, c.width, c.height); });
       form.querySelectorAll(".cf__dd").forEach(resetDd);
       form.querySelectorAll(".cf__stars").forEach(paintStars);
+      each('.cf-gr:not(:first-child)', function (x) { if (x.previousElementSibling.classList.contains("cf-gr")) x.remove(); });
+      each(".cf__rows", rowsUi);
+      each('[role="radio"]', function (x) { x.setAttribute("aria-checked", "false"); });
+      each(".cf__range", function (x) { rangeUi(x); });
       form.querySelectorAll(".is-bad").forEach(function (x) { x.classList.remove("is-bad"); });
       form.querySelectorAll(".cf__err").forEach(function (x) { x.hidden = true; });
       form.classList.remove("is-done");
@@ -519,7 +551,85 @@
       render();
       top();
     });
+    // Sliders say their number, items and points add up, and a range keeps its two ends in order.
+    function rangeUi(box, moved) {
+      var a = box.querySelectorAll('[data-end="from"]'), b = box.querySelectorAll('[data-end="to"]');
+      var from = Number((moved && moved.getAttribute("data-end") === "from" ? moved : a[0]).value), to = Number((moved && moved.getAttribute("data-end") === "to" ? moved : b[0]).value);
+      if (from > to) { if (moved && moved.getAttribute("data-end") === "to") from = to; else to = from; }
+      var lo = Number(a[0].min), hi = Number(a[0].max), at = function (n) { return ((Math.min(hi, Math.max(lo, n)) - lo) / (hi - lo)) * 100 + "%"; };
+      a[0].value = from; b[0].value = to;
+      if (moved !== a[1]) a[1].value = from;
+      if (moved !== b[1]) b[1].value = to;
+      box.querySelector(".cf-xg").style.cssText = "--a:" + at(from) + ";--b:" + at(to);
+    }
+    function sums() {
+      each(".cf-slide", function (x) {
+        var i = x.querySelector("input"), o = x.querySelector("output");
+        i.style.setProperty("--p", ((i.value - i.min) / (i.max - i.min)) * 100 + "%");
+        o.textContent = o.getAttribute("data-pre") + Number(i.value).toLocaleString("en-US") + o.getAttribute("data-unit");
+      });
+      all.forEach(function (x) {
+        if (x.f.kind !== "products" && x.f.kind !== "points") return;
+        var el = wrapOf(x.f.key), v = value(x.f) || {};
+        if (x.f.kind === "products") el.querySelector("[data-total]").textContent = "Total $" + (numOf(x.f, v, {}) || 0).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+        else {
+          var total = x.f.total || 100, used = Object.keys(v).reduce(function (a, k) { return a + Number(v[k]); }, 0);
+          el.querySelector("[data-points]").textContent = used === total ? "All " + total + " points given" : total - used + " of " + total + " points left";
+        }
+      });
+    }
+    // Items: a minus and a plus beside how many.
+    form.addEventListener("click", function (e) {
+      var b = e.target.closest && e.target.closest("[data-step]");
+      if (!b) return;
+      var i = b.parentNode.querySelector("input");
+      i.value = Math.max(0, Math.min(999, (Math.round(Number(i.value)) || 0) + Number(b.getAttribute("data-step"))));
+      i.dispatchEvent(new Event("input", { bubbles: true }));
+    });
+    // Smileys, thumbs and amounts: one picked, with the arrows too.
+    function pickOne(b) {
+      var g = b.parentNode;
+      Array.prototype.forEach.call(g.children, function (x) { x.setAttribute("aria-checked", x === b ? "true" : "false"); if (g.classList.contains("cf__faces")) x.tabIndex = x === b ? 0 : -1; });
+      if (g.classList.contains("cf__amounts")) g.nextElementSibling.value = "";
+      showErr(b.closest(".cf__f").getAttribute("data-key"), "");
+      render();
+    }
+    form.addEventListener("click", function (e) { var b = e.target.closest && e.target.closest('[role="radio"]'); if (b) pickOne(b); });
+    form.addEventListener("keydown", function (e) {
+      var b = e.target.closest && e.target.closest('.cf__faces [role="radio"]'), d = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key];
+      if (!b || !d) return;
+      e.preventDefault();
+      var to = d > 0 ? b.nextElementSibling : b.previousElementSibling;
+      if (to) { to.focus(); pickOne(to); }
+    });
+    // Rows people add: another like the first, up to the most there can be, each with a way to take it out.
+    function rowsUi(box) {
+      var list = box.querySelectorAll(".cf-gr"), add = box.querySelector("[data-add]");
+      list.forEach(function (r, i) {
+        var x = r.querySelector(".cf-mv");
+        if (list.length > 1 && !x) { x = document.createElement("button"); x.type = "button"; x.className = "cf-mv"; x.textContent = "×"; r.appendChild(x); }
+        if (list.length < 2 && x) x.remove();
+        else if (x) x.setAttribute("aria-label", "Remove row " + (i + 1));
+      });
+      add.hidden = list.length >= Number(add.getAttribute("data-add"));
+    }
+    form.addEventListener("click", function (e) {
+      var t = e.target.closest && e.target.closest("[data-add], .cf-mv");
+      if (!t) return;
+      var box = t.closest(".cf__rows");
+      if (t.hasAttribute("data-add")) {
+        var row = box.querySelector(".cf-gr").cloneNode(true);
+        each("input", function (x) { x.value = ""; }, row);
+        box.insertBefore(row, t);
+        row.querySelector("input").focus();
+      } else t.closest(".cf-gr").remove();
+      rowsUi(box);
+      render();
+    });
     form.addEventListener("input", function (e) {
+      var range = e.target.closest(".cf__range");
+      if (range) rangeUi(range, e.target);
+      if (e.target.closest(".cf-xr") && e.target.closest(".cf-xr").querySelector(".cf__amounts")) each('.cf__amounts [aria-checked="true"]', function (x) { x.setAttribute("aria-checked", "false"); }, e.target.closest(".cf-xr"));
       var w = e.target.closest(".cf__f");
       if (w && w.classList.contains("is-bad")) showErr(w.getAttribute("data-key"), "");
       render();
