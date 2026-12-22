@@ -4,7 +4,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-V = 2
+V = 3
 h = (ROOT / "index.html").read_text()
 icon = lambda n: f'<svg class="i" aria-hidden="true"><use href="#{n}"/></svg>'
 photo = lambda n, alt, eager=False: f'<img src="/assets/recook/photos/{n}.webp" alt="{alt}" loading="{"eager" if eager else "lazy"}">'
@@ -65,17 +65,24 @@ swap(price, who + price)
 
 # ---------- Connect your agent: the plug beside the heading; each step is one animated scene ----------
 swap('<section class="sp-sec sp-agents" id="mcp" aria-labelledby="mcp-h">\n<div class="sp-frame">', f'<section class="sp-sec sp-agents" id="mcp" aria-labelledby="mcp-h">\n<div class="sp-frame rc-agents">{fig("plug")}')
-SCENES = [("learn", "38 pages read, colors saved"), ("plan", "5 pieces planned over 3 days"), ("attract", "Posted at your best hours"), ("collect", "4 new leads, all in your CRM"), ("nurture", "Follow-ups match what they open"), ("measure", "Your best piece, found for you")]
-scenes = iter(SCENES)
+# The animated scenes stand where the small icons were; the product windows beside them stay as they are.
+scenes = iter(["learn", "plan", "attract", "collect", "nurture", "measure"])
+h, count = re.subn(r'<span class="sp-step__ic">.*?</span>', lambda _: f'<span class="rc-ico">{fig(next(scenes))}</span>', h, flags=re.S)
+assert count == 6, count
 
-
-def scene(_):
-    n, say = next(scenes)
-    return f'<div class="sp-step__pane"><div class="sp-shot rc-scene">{fig(n)}<p class="rc-say">{icon("sp-check")}{say}</p></div></div>\n</li>'
-
-
-h, count = re.subn(r'<div class="sp-step__pane">.*?</li>', scene, h, flags=re.S)
-assert count == len(SCENES), count
+# ---------- Before and after, side by side ----------
+wires = lambda n: f'<svg class="sp-wires sp-wires--{6 if n == 4 else 3}" viewBox="0 0 120 {n * 44}" preserveAspectRatio="none" aria-hidden="true">' + "".join(f'<path d="M0 {n * 22} C60 {n * 22} 60 {22 + 44 * k} 120 {22 + 44 * k}"/>' for k in range(n)) + "</svg>"
+to = lambda items: '<div class="sp-tos">' + "".join(f'<span class="sp-to"><img class="sp-lg" src="/assets/logos/{f}" alt="" width="18" height="18" loading="lazy"> {n}</span>' for f, n in items) + "</div>"
+AIS = [("claude.svg", "Claude"), ("openai.svg", "ChatGPT"), ("slack.svg", "Slack"), ("hubspot.svg", "HubSpot")]
+swap(section("diff-h"), f'''<section class="sp-sec rc-ba" aria-labelledby="diff-h"><div class="sp-frame">
+<div class="sp-head"><h2 class="sp-h2" id="diff-h">Five tools <span class="sp-tone">become one</span></h2></div>
+<div class="sp-diff">
+<div class="sp-diffbox sp-diffbox--old"><p class="rc-ba__l">Before</p><h3>Your data sits in five places</h3>
+<div class="sp-diffrow"><div class="rc-five">{"".join(f"<span>{icon(i)}{n}</span>" for i, n in [("sp-mail", "Email"), ("sp-social", "Social"), ("sp-form", "Forms"), ("sp-flag", "Campaigns"), ("sp-chart", "Results")])}</div>{wires(4).replace("wires--6", "wires--3")}<span class="sp-block" aria-hidden="true">{icon("sp-x")}</span>{to(AIS)}</div></div>
+<div class="sp-diffbox"><p class="rc-ba__l rc-ba__l--on">After</p><h3>One place your AI can read</h3>
+<div class="sp-diffrow"><div class="rc-one"><svg aria-hidden="true"><use href="#mark"/></svg><b>Claritia</b></div>{wires(4)}{to(AIS)}</div></div>
+</div></div></section>
+''')
 
 # ---------- The green band ----------
 band = f'''<section class="rc-bandwrap" aria-labelledby="band-h"><div class="rc-band">

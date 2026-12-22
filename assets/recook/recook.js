@@ -20,7 +20,7 @@
       if (go === going && !fresh) return;
       going = go;
       window.clearTimeout(halt);
-      if (!go) { if (calm.matches) made.still(); else made.stop(); return; }
+      if (!go) { if (calm.matches || step) made.still(); else made.stop(); return; }
       made.play(true);
       if (once) halt = window.setTimeout(function () { made.stop(); }, 4600);
     };
@@ -34,7 +34,7 @@
     if (!F) return;
     HL.inject(document);
     el.setAttribute("data-hairline", el.dataset.fig);
-    var made = F.mount({ stage: el, svg: HL.mk("svg", { viewBox: "0 0 400 320", focusable: "false" }, el) });
+    var made = F.mount({ stage: el, svg: HL.mk("svg", { viewBox: F.view && el.closest(".rc-ico") ? F.view : "0 0 400 320", focusable: "false" }, el) });
     var me = { el: el, tour: null, seen: false };
     if (F.story) { tell(el, made, me); return; }
     me.sync = function () {
@@ -49,7 +49,7 @@
   var load = function () {
     if (ready) return ready;
     var add = function (src) { return new Promise(function (ok, no) { var s = document.createElement("script"); s.src = src; s.onload = ok; s.onerror = no; document.head.appendChild(s); }); };
-    ready = add("/assets/hairline/kernel.js").then(function () { return add("/assets/recook/figures.js?v=2"); });
+    ready = add("/assets/hairline/kernel.js").then(function () { return add("/assets/recook/figures.js?v=3"); });
     return ready;
   };
   var near = new IntersectionObserver(function (es) {

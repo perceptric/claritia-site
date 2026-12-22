@@ -98,20 +98,59 @@
 .rc-card__p img[src*=founders] { object-position: 50% 16%; }
 
 /* ---------- The difference sits on soft green ---------- */
-.sp-hero + .sp-sec { background: var(--green-50); }
-.sp-hero + .sp-sec .sp-diffbox--old { background: #fff; }
+.rc-ba { padding-top: 88px; padding-bottom: 88px; background: var(--green-50); }
+.rc-ba .sp-head { margin-bottom: 36px; }
+.rc-ba .sp-diff { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.rc-ba .sp-diffbox { padding: 26px 28px 28px; border-radius: 28px; background: #fff; }
+.rc-ba .sp-diffbox--old { background: #f4f5f4; }
+.rc-ba__l { display: inline-flex; align-items: center; height: 28px; padding: 0 12px; border-radius: 14px; background: #e4e6e5; font-size: 13px; font-weight: 500; color: #555c58; }
+.rc-ba__l--on { background: var(--green-strong); color: #fff; }
+.rc-ba h3 { margin-top: 14px; font-size: 24px; line-height: 30px; font-weight: 500; letter-spacing: -.03em; color: var(--ink); }
+.rc-ba .sp-diffbox--old h3 { color: #5c625f; }
+.rc-ba .sp-diffrow { grid-template-columns: 148px minmax(0, 1fr) 112px; margin-top: 22px; }
+.rc-ba .sp-wires { height: 176px; }
+.rc-ba .sp-tos { gap: 0; }
+.rc-ba .sp-to { height: 44px; font-size: 15px; }
+.rc-ba .sp-to .sp-lg { width: 20px; height: 20px; }
+.rc-five { display: grid; gap: 6px; }
+.rc-five span { display: flex; align-items: center; gap: 9px; height: 30px; padding: 0 12px; border-radius: 10px; background: #fff; box-shadow: 0 0 0 1px var(--line); font-size: 13.5px; color: #5c625f; }
+.rc-five .i { width: 15px; height: 15px; color: var(--meta); }
+.rc-one { display: grid; justify-items: center; align-content: center; gap: 12px; height: 176px; border-radius: 22px; background: var(--green-50); box-shadow: inset 0 0 0 1.5px var(--green-300); }
+.rc-one svg { width: 56px; height: 56px; }
+.rc-one b { font-size: 17px; font-weight: 600; letter-spacing: -.02em; color: var(--ink); }
 
 /* ---------- Connect your agent, and the six steps ---------- */
 .rc-agents { position: relative; }
 .rc-agents > .rc-fig { position: absolute; right: -10px; top: 50%; width: 430px; transform: translateY(-50%); }
 .rc-agents > .sp-hx, .rc-agents > .sp-lead { max-width: 740px; }
 @media (min-width: 1101px) { .js .sp-tour { height: calc(var(--steps) * 62vh + 100vh); } }
-/* Each step is one scene on plain green, with one line under it */
-.rc-scene { flex-direction: column; align-items: center; justify-content: center; gap: 4px; padding: 20px 20px 26px; background: radial-gradient(70% 60% at 50% 46%, #f3fbf7, transparent), #dcf2e8; }
-.js .sp-step__pane .rc-scene { align-items: center; background-position: 0 0; }
-.rc-scene .rc-fig { --hairline-stroke: 2; width: min(100%, 760px, calc((100vh - 270px) * 1.25)); }
-.rc-say { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 8px 18px 8px 12px; border-radius: 20px; background: #fff; box-shadow: var(--sh-chip); font-size: 15px; line-height: 22px; font-weight: 500; color: var(--ink); }
-.rc-say .i { flex: none; width: 18px; height: 18px; color: var(--green-strong); stroke-width: 2; }
+/* An animated scene stands in for each step's icon: small and still in the list, bigger and playing when its step is open */
+.rc-ico { flex: none; display: block; width: 88px; }
+.rc-ico .rc-fig { --hairline-stroke: 1.2; }
+.rc-ico svg { overflow: visible; }
+.rc-ico .nf.road { stroke: #d3efe2; stroke-width: 5; }
+.rc-ico .nf.ink, .rc-ico .nf.tick, .rc-ico .nf.tick2, .rc-ico .nf.run { stroke-width: 1.6; }
+.rc-ico .nf.shine { stroke-width: 1.5; }
+@media (min-width: 1101px) {
+  .js .sp-tour__list { width: 42%; padding-left: 24px; }
+  .js .sp-step__pane { width: calc(58% - 32px); }
+  .js .sp-step__h { gap: 16px; min-height: 72px; padding: 0; font-size: 42px; line-height: 50px; }
+  .rc-ico { width: 84px; margin: 0 26px 0 22px; }
+  .rc-ico .rc-fig { opacity: .62; }
+  .js .sp-step__h:hover .rc-fig { opacity: 1; }
+  .js .sp-step.is-on .rc-ico { width: 164px; margin: 0 -8px 0 -12px; }
+  .js .sp-step.is-on .rc-ico .rc-fig { --hairline-stroke: 1.5; opacity: 1; }
+  .js .sp-step__more { padding-left: 160px; }
+  .js .sp-step.is-on .sp-step__more { margin-top: -34px; }
+  .js .sp-step__line { padding: 0 0 14px; }
+}
+@media (min-width: 1101px) and (prefers-reduced-motion: no-preference) {
+  .rc-ico { transition: width .55s var(--ease-out), margin .55s var(--ease-out); }
+  .js .sp-step__more { transition: grid-template-rows .55s var(--ease-out), margin-top .55s var(--ease-out); }
+  .rc-ico .rc-fig { transition: opacity .35s ease; }
+}
+
+@media (max-width: 1100px) { .sp-step__h { gap: 14px; } .sp-step__more { padding-left: 0; } .sp-step__line { max-width: 640px; } }
 
 /* ---------- Two workspace cards a row, two rows of logos, two posts ---------- */
 .sp-stack .sp-marq:nth-of-type(n + 4) { display: none; }
@@ -192,9 +231,10 @@
   .sp-end__t { order: 2; width: 100%; }
 }
 @media (max-width: 760px) {
-  .rc-scene { padding: 8px 8px 18px; }
-  .rc-scene .rc-fig { --hairline-stroke: 1.4; }
-  .rc-say { font-size: 14px; }
+  .rc-ba { padding-top: 64px; padding-bottom: 64px; }
+  .rc-ba .sp-diff { grid-template-columns: minmax(0, 1fr); }
+  .rc-ba .sp-diffbox { padding: 22px 20px 24px; }
+  .rc-ba .sp-diffrow { grid-template-columns: 124px minmax(0, 1fr) 104px; }
   .sp-hero { padding-top: calc(var(--sp-head) + 20px); }
   .sp-hero .sp-h1 { font-size: 38px; line-height: 44px; }
   .sp-h1 .sp-green.sp-rot { max-width: 100%; padding: 1px 12px 4px; border-radius: 13px; font-size: clamp(22px, 7vw, 30px); line-height: 40px; min-height: 0; height: 45px; }

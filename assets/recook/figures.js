@@ -78,7 +78,7 @@
   };
 
   /* Learn: a scanner passes over your web page. Each part it reads stands up, and your colors come out beside it. */
-  FIGS.learn = { story: true, mount({ stage, svg }) {
+  FIGS.learn = { story: true, view: "30 26 340 272", mount({ stage, svg }) {
     const W = 104, D = 138, C = Cam(45, 0.5, 1.62);
     fit(C, [[-14, 0, -6], [170, 118, -6], [170, 20, 0], [-4, D + 4, -6], [-14, 0, 50]], 200, 160);
     const P = proj(C), f = facing(C), g = mk("g", {}, svg);
@@ -110,7 +110,7 @@
   } };
 
   /* Plan: the pieces of one launch are dealt from the pile onto the days, then approved one after another. */
-  FIGS.plan = { story: true, mount({ stage, svg }) {
+  FIGS.plan = { story: true, view: "46 24 320 256", mount({ stage, svg }) {
     const CW = 46, CD = 34, W = 3 * CW + 12, D = 3 * CD + 12, C = Cam(45, 0.5, 1.6);
     fit(C, [[-58, -34, 0], [W, D, -7], [W, 0, 0], [0, D, 0], [-40, -40, 62]], 200, 162);
     const P = proj(C), f = facing(C), g = mk("g", {}, svg);
@@ -142,7 +142,7 @@
   } };
 
   /* Attract: a magnet pulls people in. */
-  FIGS.attract = { story: true, mount({ stage, svg }) {
+  FIGS.attract = { story: true, view: "36 40 320 256", mount({ stage, svg }) {
     const C = Cam(45, 0.5, 1.75), X = 0, R = 44, r = 20, L = 46, H = 18;
     fit(C, [[-44, -44, 20], [44, -44, 0], [-84, 100, 0], [90, 92, 0], [34, 130, 0]], 200, 160);
     const P = proj(C), f = facing(C), g = mk("g", {}, svg);
@@ -182,7 +182,7 @@
   } };
 
   /* Collect: someone fills in the form, presses the button, and a new lead lands on the pile. Four times. */
-  FIGS.collect = { story: true, mount({ stage, svg }) {
+  FIGS.collect = { story: true, view: "20 30 360 288", mount({ stage, svg }) {
     const C = Cam(45, 0.5, 1.9), N = 4, EACH = 1.3;
     fit(C, [[0, 0, -6], [84, 124, -6], [172, 92, -6], [172, 24, 0], [0, 124, 0], [0, 0, 30]], 200, 160);
     const P = proj(C), f = facing(C), g = mk("g", {}, svg);
@@ -217,7 +217,7 @@
   } };
 
   /* Nurture: an email leaves, waits, reaches the split and takes the side that fits. The next one takes the other. */
-  FIGS.nurture = { story: true, mount({ stage, svg }) {
+  FIGS.nurture = { story: true, view: "30 22 340 272", mount({ stage, svg }) {
     const C = Cam(45, 0.5, 2.1), A = [0, 0], B = [36, 36], F = [72, 72], ENDS = [[140, 62], [62, 140]], PASS = 3.1;
     fit(C, [[-18, -18, -4], [162, 62, -4], [62, 162, -4], [80, 80, 0], [0, 0, 34], [150, 150, -4]], 200, 160);
     const P = proj(C), f = facing(C), g = mk("g", {}, svg);
@@ -260,7 +260,7 @@
   } };
 
   /* Measure: the pieces grow by what they brought in, a glass goes over them and stops at the best one. */
-  FIGS.measure = { story: true, mount({ stage, svg }) {
+  FIGS.measure = { story: true, view: "48 24 316 253", mount({ stage, svg }) {
     const H = [22, 40, 30, 56, 82], PT = 34, L = H.length * PT + 6, D = 52, C = Cam(45, 0.5, 1.78), RG = 25;
     fit(C, [[-2, -4, -7], [L + 2, D + 4, -7], [L + 2, -4, 0], [-2, D + 4, 0], [L - 20, 10, 118], [0, 10, 60]], 200, 160);
     const P = proj(C), f = facing(C), g = mk("g", {}, svg);
