@@ -2360,16 +2360,6 @@
     "end": {
      "title": "Thanks, we got it",
      "text": "We'll get back to you within one business day."
-    },
-    "cover": {
-     "title": "Contact us",
-     "text": "Send us a note and the right person will reply.",
-     "button": "Start",
-     "photo": {
-      "name": "general-contact-us-welcome",
-      "alt": "A person working at a laptop on a bright desk",
-      "layout": "right"
-     }
     }
    },
    "pages": "one",
@@ -2440,16 +2430,6 @@
     "end": {
      "title": "Thanks, we got it",
      "text": "We'll get back to you within one business day."
-    },
-    "cover": {
-     "title": "Contact us",
-     "text": "Send us a note and the right person will reply.",
-     "button": "Start",
-     "photo": {
-      "name": "general-contact-us-welcome",
-      "alt": "A person working at a laptop on a bright desk",
-      "layout": "right"
-     }
     }
    }
   },
@@ -2529,16 +2509,6 @@
     "end": {
      "title": "You're on the list",
      "text": "Look out for our next email."
-    },
-    "cover": {
-     "title": "Newsletter sign-up",
-     "text": "One useful email a week. No spam.",
-     "button": "Start",
-     "photo": {
-      "name": "general-newsletter-welcome",
-      "alt": "A person reading an open book",
-      "layout": "left"
-     }
     }
    },
    "pages": "one"
@@ -2645,16 +2615,6 @@
      "title": "Pick a time",
      "text": "Choose a slot that suits you. You'll get an invite right away.",
      "booking": true
-    },
-    "cover": {
-     "title": "Book a call",
-     "text": "Tell us a little about you and pick a time that works.",
-     "button": "Start",
-     "photo": {
-      "name": "general-book-a-call-welcome",
-      "alt": "A woman at her desk with her phone",
-      "layout": "right"
-     }
     }
    },
    "pages": "one",
@@ -2721,16 +2681,6 @@
      "title": "Pick a time",
      "text": "Choose a slot that suits you. You'll get an invite right away.",
      "booking": true
-    },
-    "cover": {
-     "title": "Book a call",
-     "text": "Tell us a little about you and pick a time that works.",
-     "button": "Start",
-     "photo": {
-      "name": "general-book-a-call-welcome",
-      "alt": "A woman at her desk with her phone",
-      "layout": "right"
-     }
     }
    }
   },
@@ -2819,16 +2769,6 @@
     "end": {
      "title": "Thank you",
      "text": "Your feedback helps us get better."
-    },
-    "cover": {
-     "title": "Customer feedback",
-     "text": "Learn what customers love and what to fix.",
-     "button": "Start",
-     "photo": {
-      "name": "general-customer-feedback-welcome",
-      "alt": "A latte on a cafe table",
-      "layout": "top"
-     }
     }
    },
    "pages": "one",
@@ -2883,16 +2823,6 @@
     "end": {
      "title": "Thank you",
      "text": "Your feedback helps us get better."
-    },
-    "cover": {
-     "title": "Customer feedback",
-     "text": "Learn what customers love and what to fix.",
-     "button": "Start",
-     "photo": {
-      "name": "general-customer-feedback-welcome",
-      "alt": "A latte on a cafe table",
-      "layout": "top"
-     }
     }
    }
   },
@@ -2978,16 +2908,6 @@
     "end": {
      "title": "Thanks for your score",
      "text": "We read every answer."
-    },
-    "cover": {
-     "title": "NPS survey",
-     "text": "The one-question loyalty score, with the reason behind it.",
-     "button": "Start",
-     "photo": {
-      "name": "general-nps-welcome",
-      "alt": "A woman with a big smile",
-      "layout": "top"
-     }
     }
    },
    "pages": "one",
@@ -3039,16 +2959,6 @@
     "end": {
      "title": "Thanks for your score",
      "text": "We read every answer."
-    },
-    "cover": {
-     "title": "NPS survey",
-     "text": "The one-question loyalty score, with the reason behind it.",
-     "button": "Start",
-     "photo": {
-      "name": "general-nps-welcome",
-      "alt": "A woman with a big smile",
-      "layout": "top"
-     }
     }
    }
   },
@@ -3146,16 +3056,6 @@
     "end": {
      "title": "You're on the list",
      "text": "We'll email you as soon as your spot opens."
-    },
-    "cover": {
-     "title": "Waitlist",
-     "text": "Be first in line when we open the doors.",
-     "button": "Start",
-     "photo": {
-      "name": "general-waitlist-welcome",
-      "alt": "A person checking their phone by a sunny window",
-      "layout": "right"
-     }
     }
    },
    "pages": "one",
@@ -3217,16 +3117,6 @@
     "end": {
      "title": "You're on the list",
      "text": "We'll email you as soon as your spot opens."
-    },
-    "cover": {
-     "title": "Waitlist",
-     "text": "Be first in line when we open the doors.",
-     "button": "Start",
-     "photo": {
-      "name": "general-waitlist-welcome",
-      "alt": "A person checking their phone by a sunny window",
-      "layout": "right"
-     }
     }
    }
   },
@@ -3322,16 +3212,6 @@
     "end": {
      "title": "Thanks for the referral",
      "text": "We'll reach out to your friend and keep you posted."
-    },
-    "cover": {
-     "title": "Referral",
-     "text": "Let happy customers send friends your way.",
-     "button": "Start",
-     "photo": {
-      "name": "general-referral-welcome",
-      "alt": "Two friends smiling together outdoors",
-      "layout": "left"
-     }
     }
    },
    "pages": "multi",
@@ -3389,16 +3269,6 @@
     "end": {
      "title": "Thanks for the referral",
      "text": "We'll reach out to your friend and keep you posted."
-    },
-    "cover": {
-     "title": "Referral",
-     "text": "Let happy customers send friends your way.",
-     "button": "Start",
-     "photo": {
-      "name": "general-referral-welcome",
-      "alt": "Two friends smiling together outdoors",
-      "layout": "left"
-     }
     }
    }
   },
@@ -3523,16 +3393,6 @@
      "title": "Application received",
      "text": "Our partner team reviews applications every week. Pick a time if you'd like to talk sooner.",
      "booking": true
-    },
-    "cover": {
-     "title": "Partner application",
-     "text": "Screen agencies, resellers and tech partners.",
-     "button": "Start",
-     "photo": {
-      "name": "general-partner-application-welcome",
-      "alt": "Two people shaking hands over a desk",
-      "layout": "right"
-     }
     }
    },
    "pages": "one",
@@ -3619,16 +3479,6 @@
      "title": "Application received",
      "text": "Our partner team reviews applications every week. Pick a time if you'd like to talk sooner.",
      "booking": true
-    },
-    "cover": {
-     "title": "Partner application",
-     "text": "Screen agencies, resellers and tech partners.",
-     "button": "Start",
-     "photo": {
-      "name": "general-partner-application-welcome",
-      "alt": "Two people shaking hands over a desk",
-      "layout": "right"
-     }
     }
    }
   },
@@ -3757,16 +3607,6 @@
     "end": {
      "title": "Thanks, we got it",
      "text": "We'll get back to you with a quote within two business days."
-    },
-    "cover": {
-     "title": "Quote request",
-     "text": "Get the details you need to price a job.",
-     "button": "Start",
-     "photo": {
-      "name": "general-quote-request-welcome",
-      "alt": "Building plans and tools on a table",
-      "layout": "right"
-     }
     }
    },
    "pages": "one",
@@ -3859,16 +3699,6 @@
     "end": {
      "title": "Thanks, we got it",
      "text": "We'll get back to you with a quote within two business days."
-    },
-    "cover": {
-     "title": "Quote request",
-     "text": "Get the details you need to price a job.",
-     "button": "Start",
-     "photo": {
-      "name": "general-quote-request-welcome",
-      "alt": "Building plans and tools on a table",
-      "layout": "right"
-     }
     }
    }
   },
@@ -3960,16 +3790,6 @@
     "end": {
      "title": "We'll call you",
      "text": "Expect a call at the time you picked."
-    },
-    "cover": {
-     "title": "Callback request",
-     "text": "Let people ask for a call at a good time.",
-     "button": "Start",
-     "photo": {
-      "name": "general-callback-request-welcome",
-      "alt": "A hand holding a pair of headphones",
-      "layout": "left"
-     }
     }
    },
    "pages": "one",
@@ -4027,16 +3847,6 @@
     "end": {
      "title": "We'll call you",
      "text": "Expect a call at the time you picked."
-    },
-    "cover": {
-     "title": "Callback request",
-     "text": "Let people ask for a call at a good time.",
-     "button": "Start",
-     "photo": {
-      "name": "general-callback-request-welcome",
-      "alt": "A hand holding a pair of headphones",
-      "layout": "left"
-     }
     }
    }
   },
@@ -4120,16 +3930,6 @@
     "end": {
      "title": "Preferences saved",
      "text": "You'll only get what you picked."
-    },
-    "cover": {
-     "title": "Email preferences",
-     "text": "Let subscribers choose what they get and how often.",
-     "button": "Start",
-     "photo": {
-      "name": "general-email-preferences-welcome",
-      "alt": "A woman with a laptop and a cup of coffee",
-      "layout": "right"
-     }
     }
    },
    "pages": "one"
@@ -4230,16 +4030,6 @@
     "end": {
      "title": "Thank you",
      "text": "We'll send you the final version before it goes live."
-    },
-    "cover": {
-     "title": "Testimonial request",
-     "text": "Collect quotes you can use on your site.",
-     "button": "Start",
-     "photo": {
-      "name": "general-testimonial-request-welcome",
-      "alt": "A bright cafe interior",
-      "layout": "top"
-     }
     }
    },
    "pages": "one",
@@ -4306,16 +4096,6 @@
     "end": {
      "title": "Thank you",
      "text": "We'll send you the final version before it goes live."
-    },
-    "cover": {
-     "title": "Testimonial request",
-     "text": "Collect quotes you can use on your site.",
-     "button": "Start",
-     "photo": {
-      "name": "general-testimonial-request-welcome",
-      "alt": "A bright cafe interior",
-      "layout": "top"
-     }
     }
    }
   },
@@ -4570,16 +4350,6 @@
     "end": {
      "title": "Thanks for the idea",
      "text": "Our product team reads every one."
-    },
-    "cover": {
-     "title": "Product feedback",
-     "text": "Gather ideas and pain points by product area.",
-     "button": "Start",
-     "photo": {
-      "name": "general-product-feedback-welcome",
-      "alt": "Small products laid out on a pink table",
-      "layout": "top"
-     }
     }
    },
    "pages": "one",
@@ -4643,16 +4413,6 @@
     "end": {
      "title": "Thanks for the idea",
      "text": "Our product team reads every one."
-    },
-    "cover": {
-     "title": "Product feedback",
-     "text": "Gather ideas and pain points by product area.",
-     "button": "Start",
-     "photo": {
-      "name": "general-product-feedback-welcome",
-      "alt": "Small products laid out on a pink table",
-      "layout": "top"
-     }
     }
    }
   },
@@ -4735,16 +4495,6 @@
     "end": {
      "title": "It's on its way",
      "text": "Check your inbox in the next few minutes."
-    },
-    "cover": {
-     "title": "Content download",
-     "text": "Get the guide in your inbox.",
-     "button": "Start",
-     "photo": {
-      "name": "general-content-download-welcome",
-      "alt": "A man reading on a tablet in an office",
-      "layout": "right"
-     }
     }
    },
    "pages": "one",
@@ -4795,16 +4545,6 @@
     "end": {
      "title": "It's on its way",
      "text": "Check your inbox in the next few minutes."
-    },
-    "cover": {
-     "title": "Content download",
-     "text": "Get the guide in your inbox.",
-     "button": "Start",
-     "photo": {
-      "name": "general-content-download-welcome",
-      "alt": "A man reading on a tablet in an office",
-      "layout": "right"
-     }
     }
    }
   },
@@ -5089,16 +4829,6 @@
      "title": "Pick a time",
      "text": "Choose a slot and we'll tailor the demo to your team.",
      "booking": true
-    },
-    "cover": {
-     "title": "Demo request",
-     "text": "See it with your own data. Takes 30 minutes.",
-     "button": "Start",
-     "photo": {
-      "name": "saas-demo-request-welcome",
-      "alt": "People working on laptops at a shared table",
-      "layout": "left"
-     }
     }
    },
    "pages": "multi",
@@ -5199,16 +4929,6 @@
      "title": "Pick a time",
      "text": "Choose a slot and we'll tailor the demo to your team.",
      "booking": true
-    },
-    "cover": {
-     "title": "Demo request",
-     "text": "See it with your own data. Takes 30 minutes.",
-     "button": "Start",
-     "photo": {
-      "name": "saas-demo-request-welcome",
-      "alt": "People working on laptops at a shared table",
-      "layout": "left"
-     }
     }
    }
   },
@@ -5310,16 +5030,6 @@
     "end": {
      "title": "Your trial is ready",
      "text": "Check your inbox for your sign-in link."
-    },
-    "cover": {
-     "title": "Free trial sign-up",
-     "text": "Start trials with the context sales needs later.",
-     "button": "Start",
-     "photo": {
-      "name": "saas-free-trial-welcome",
-      "alt": "A laptop and coffee on a wooden desk",
-      "layout": "right"
-     }
     }
    },
    "pages": "one",
@@ -5389,16 +5099,6 @@
     "end": {
      "title": "Your trial is ready",
      "text": "Check your inbox for your sign-in link."
-    },
-    "cover": {
-     "title": "Free trial sign-up",
-     "text": "Start trials with the context sales needs later.",
-     "button": "Start",
-     "photo": {
-      "name": "saas-free-trial-welcome",
-      "alt": "A laptop and coffee on a wooden desk",
-      "layout": "right"
-     }
     }
    }
   },
@@ -5524,16 +5224,6 @@
      "title": "Thanks, a specialist will reach out",
      "text": "Want to talk now? Pick a time below.",
      "booking": true
-    },
-    "cover": {
-     "title": "Contact sales",
-     "text": "For buyers ready to talk pricing and seats.",
-     "button": "Start",
-     "photo": {
-      "name": "saas-contact-sales-welcome",
-      "alt": "A team meeting around a table with laptops",
-      "layout": "right"
-     }
     }
    },
    "pages": "one",
@@ -5622,16 +5312,6 @@
      "title": "Thanks, a specialist will reach out",
      "text": "Want to talk now? Pick a time below.",
      "booking": true
-    },
-    "cover": {
-     "title": "Contact sales",
-     "text": "For buyers ready to talk pricing and seats.",
-     "button": "Start",
-     "photo": {
-      "name": "saas-contact-sales-welcome",
-      "alt": "A team meeting around a table with laptops",
-      "layout": "right"
-     }
     }
    }
   },
@@ -5944,16 +5624,6 @@
     "end": {
      "title": "You're all set",
      "text": "We'll tailor your workspace to your goal. If you asked for a call, we'll email you a time."
-    },
-    "cover": {
-     "title": "Onboarding survey",
-     "text": "Learn each new user's goal to personalize setup.",
-     "button": "Start",
-     "photo": {
-      "name": "saas-onboarding-survey-welcome",
-      "alt": "A laptop and a plant on a table",
-      "layout": "left"
-     }
     }
    },
    "pages": "multi",
@@ -6257,16 +5927,6 @@
     "end": {
      "title": "You're all set",
      "text": "We'll tailor your workspace to your goal. If you asked for a call, we'll email you a time."
-    },
-    "cover": {
-     "title": "Onboarding survey",
-     "text": "Learn each new user's goal to personalize setup.",
-     "button": "Start",
-     "photo": {
-      "name": "saas-onboarding-survey-welcome",
-      "alt": "A laptop and a plant on a table",
-      "layout": "left"
-     }
     }
    }
   },
@@ -6374,16 +6034,6 @@
     "end": {
      "title": "Your quote is on its way",
      "text": "We've emailed a full price for your setup."
-    },
-    "cover": {
-     "title": "Pricing calculator lead",
-     "text": "Turn pricing curiosity into a qualified lead.",
-     "button": "Start",
-     "photo": {
-      "name": "saas-pricing-lead-welcome",
-      "alt": "A team planning with notes on a table",
-      "layout": "right"
-     }
     }
    },
    "pages": "one",
@@ -6457,16 +6107,6 @@
     "end": {
      "title": "Your quote is on its way",
      "text": "We've emailed a full price for your setup."
-    },
-    "cover": {
-     "title": "Pricing calculator lead",
-     "text": "Turn pricing curiosity into a qualified lead.",
-     "button": "Start",
-     "photo": {
-      "name": "saas-pricing-lead-welcome",
-      "alt": "A team planning with notes on a table",
-      "layout": "right"
-     }
     }
    }
   },
@@ -6909,16 +6549,6 @@
     "end": {
      "title": "Application received",
      "text": "We'll pick testers within two weeks."
-    },
-    "cover": {
-     "title": "Beta program application",
-     "text": "Pick the right testers for early features.",
-     "button": "Start",
-     "photo": {
-      "name": "saas-beta-program-welcome",
-      "alt": "App icons on a phone screen",
-      "layout": "left"
-     }
     }
    },
    "pages": "one",
@@ -6990,16 +6620,6 @@
     "end": {
      "title": "Application received",
      "text": "We'll pick testers within two weeks."
-    },
-    "cover": {
-     "title": "Beta program application",
-     "text": "Pick the right testers for early features.",
-     "button": "Start",
-     "photo": {
-      "name": "saas-beta-program-welcome",
-      "alt": "App icons on a phone screen",
-      "layout": "left"
-     }
     }
    }
   },
@@ -7429,16 +7049,6 @@
      "title": "Thanks for applying",
      "text": "We'll be in touch before the next session. Book a quick intro if you like.",
      "booking": true
-    },
-    "cover": {
-     "title": "Customer advisory board",
-     "text": "Invite power users to shape the roadmap.",
-     "button": "Start",
-     "photo": {
-      "name": "saas-advisory-board-welcome",
-      "alt": "A man at a boardroom table",
-      "layout": "right"
-     }
     }
    },
    "pages": "one",
@@ -7512,16 +7122,6 @@
      "title": "Thanks for applying",
      "text": "We'll be in touch before the next session. Book a quick intro if you like.",
      "booking": true
-    },
-    "cover": {
-     "title": "Customer advisory board",
-     "text": "Invite power users to shape the roadmap.",
-     "button": "Start",
-     "photo": {
-      "name": "saas-advisory-board-welcome",
-      "alt": "A man at a boardroom table",
-      "layout": "right"
-     }
     }
    }
   },
@@ -7968,16 +7568,6 @@
      "title": "Thanks, let's talk",
      "text": "Pick a time for a 20-minute intro call.",
      "booking": true
-    },
-    "cover": {
-     "title": "Project inquiry",
-     "text": "Qualify new projects before the first call.",
-     "button": "Start",
-     "photo": {
-      "name": "agency-project-inquiry-welcome",
-      "alt": "A designer smiling at her desk in a studio",
-      "layout": "left"
-     }
     }
    },
    "pages": "one",
@@ -8085,16 +7675,6 @@
      "title": "Thanks, let's talk",
      "text": "Pick a time for a 20-minute intro call.",
      "booking": true
-    },
-    "cover": {
-     "title": "Project inquiry",
-     "text": "Qualify new projects before the first call.",
-     "button": "Start",
-     "photo": {
-      "name": "agency-project-inquiry-welcome",
-      "alt": "A designer smiling at her desk in a studio",
-      "layout": "left"
-     }
     }
    }
   },
@@ -8406,12 +7986,7 @@
     "cover": {
      "title": "Welcome aboard",
      "text": "About 10 minutes. Have your logo and brand files nearby.",
-     "button": "Start",
-     "photo": {
-      "name": "agency-client-intake-welcome",
-      "alt": "Paints and brushes on a table",
-      "layout": "right"
-     }
+     "button": "Start"
     },
     "copy": true
    },
@@ -8682,12 +8257,7 @@
     "cover": {
      "title": "Welcome aboard",
      "text": "About 10 minutes. Have your logo and brand files nearby.",
-     "button": "Start",
-     "photo": {
-      "name": "agency-client-intake-welcome",
-      "alt": "Paints and brushes on a table",
-      "layout": "right"
-     }
+     "button": "Start"
     },
     "copy": true
    }
@@ -8799,16 +8369,6 @@
     "end": {
      "title": "Brief received",
      "text": "We'll confirm scope and timing within one business day."
-    },
-    "cover": {
-     "title": "Creative brief",
-     "text": "A brief your creative team can work from.",
-     "button": "Start",
-     "photo": {
-      "name": "agency-creative-brief-welcome",
-      "alt": "A tablet and a sheet of paper on a desk",
-      "layout": "left"
-     }
     }
    },
    "pages": "one",
@@ -8886,16 +8446,6 @@
     "end": {
      "title": "Brief received",
      "text": "We'll confirm scope and timing within one business day."
-    },
-    "cover": {
-     "title": "Creative brief",
-     "text": "A brief your creative team can work from.",
-     "button": "Start",
-     "photo": {
-      "name": "agency-creative-brief-welcome",
-      "alt": "A tablet and a sheet of paper on a desk",
-      "layout": "left"
-     }
     }
    }
   },
@@ -8983,16 +8533,6 @@
     "end": {
      "title": "Your audit is being prepared",
      "text": "We'll email it within three business days."
-    },
-    "cover": {
-     "title": "SEO audit request",
-     "text": "Offer a free audit to start the conversation.",
-     "button": "Start",
-     "photo": {
-      "name": "agency-seo-audit-welcome",
-      "alt": "A computer showing charts on a white desk",
-      "layout": "right"
-     }
     }
    },
    "pages": "one",
@@ -9045,16 +8585,6 @@
     "end": {
      "title": "Your audit is being prepared",
      "text": "We'll email it within three business days."
-    },
-    "cover": {
-     "title": "SEO audit request",
-     "text": "Offer a free audit to start the conversation.",
-     "button": "Start",
-     "photo": {
-      "name": "agency-seo-audit-welcome",
-      "alt": "A computer showing charts on a white desk",
-      "layout": "right"
-     }
     }
    }
   },
@@ -9184,16 +8714,6 @@
      "title": "Thanks for the brief",
      "text": "Let's walk through it together.",
      "booking": true
-    },
-    "cover": {
-     "title": "Website project brief",
-     "text": "Scope a new site or redesign.",
-     "button": "Start",
-     "photo": {
-      "name": "agency-website-brief-welcome",
-      "alt": "Hands sketching a website layout on paper",
-      "layout": "right"
-     }
     }
    },
    "pages": "one",
@@ -9285,16 +8805,6 @@
      "title": "Thanks for the brief",
      "text": "Let's walk through it together.",
      "booking": true
-    },
-    "cover": {
-     "title": "Website project brief",
-     "text": "Scope a new site or redesign.",
-     "button": "Start",
-     "photo": {
-      "name": "agency-website-brief-welcome",
-      "alt": "Hands sketching a website layout on paper",
-      "layout": "right"
-     }
     }
    }
   },
@@ -9675,16 +9185,6 @@
     "end": {
      "title": "Thanks for applying",
      "text": "We'll reach out when a project fits."
-    },
-    "cover": {
-     "title": "Freelancer application",
-     "text": "Build a bench of reliable freelancers.",
-     "button": "Start",
-     "photo": {
-      "name": "agency-freelancer-application-welcome",
-      "alt": "Hands typing on a laptop",
-      "layout": "left"
-     }
     }
    },
    "pages": "one",
@@ -9758,16 +9258,6 @@
     "end": {
      "title": "Thanks for applying",
      "text": "We'll reach out when a project fits."
-    },
-    "cover": {
-     "title": "Freelancer application",
-     "text": "Build a bench of reliable freelancers.",
-     "button": "Start",
-     "photo": {
-      "name": "agency-freelancer-application-welcome",
-      "alt": "Hands typing on a laptop",
-      "layout": "left"
-     }
     }
    }
   },
@@ -9886,16 +9376,6 @@
      "title": "Thanks, your audit is next",
      "text": "Book a time to go through it together.",
      "booking": true
-    },
-    "cover": {
-     "title": "Free marketing audit",
-     "text": "Qualify leads with spend and channel data.",
-     "button": "Start",
-     "photo": {
-      "name": "agency-marketing-audit-welcome",
-      "alt": "A team talking around a table",
-      "layout": "left"
-     }
     }
    },
    "pages": "one",
@@ -9978,16 +9458,6 @@
      "title": "Thanks, your audit is next",
      "text": "Book a time to go through it together.",
      "booking": true
-    },
-    "cover": {
-     "title": "Free marketing audit",
-     "text": "Qualify leads with spend and channel data.",
-     "button": "Start",
-     "photo": {
-      "name": "agency-marketing-audit-welcome",
-      "alt": "A team talking around a table",
-      "layout": "left"
-     }
     }
    }
   },
@@ -10091,16 +9561,6 @@
      "title": "Pick a time",
      "text": "Choose a slot for your consultation.",
      "booking": true
-    },
-    "cover": {
-     "title": "Consultation request",
-     "text": "Book first calls with a little context.",
-     "button": "Start",
-     "photo": {
-      "name": "consulting-consultation-welcome",
-      "alt": "Two people talking across a desk",
-      "layout": "right"
-     }
     }
    },
    "pages": "one",
@@ -10167,16 +9627,6 @@
      "title": "Pick a time",
      "text": "Choose a slot for your consultation.",
      "booking": true
-    },
-    "cover": {
-     "title": "Consultation request",
-     "text": "Book first calls with a little context.",
-     "button": "Start",
-     "photo": {
-      "name": "consulting-consultation-welcome",
-      "alt": "Two people talking across a desk",
-      "layout": "right"
-     }
     }
    }
   },
@@ -10316,16 +9766,6 @@
      "title": "Thanks for the detail",
      "text": "Book your discovery call below.",
      "booking": true
-    },
-    "cover": {
-     "title": "Discovery questionnaire",
-     "text": "Go into the first meeting already informed.",
-     "button": "Start",
-     "photo": {
-      "name": "consulting-discovery-welcome",
-      "alt": "A flowchart drawn on a whiteboard",
-      "layout": "right"
-     }
     }
    },
    "pages": "multi",
@@ -10422,16 +9862,6 @@
      "title": "Thanks for the detail",
      "text": "Book your discovery call below.",
      "booking": true
-    },
-    "cover": {
-     "title": "Discovery questionnaire",
-     "text": "Go into the first meeting already informed.",
-     "button": "Start",
-     "photo": {
-      "name": "consulting-discovery-welcome",
-      "alt": "A flowchart drawn on a whiteboard",
-      "layout": "right"
-     }
     }
    }
   },
@@ -10538,16 +9968,6 @@
     "end": {
      "title": "Thanks, we got it",
      "text": "We'll get back to you with a proposal or questions within three business days."
-    },
-    "cover": {
-     "title": "Proposal request",
-     "text": "Collect scope, budget and timing for a proposal.",
-     "button": "Start",
-     "photo": {
-      "name": "consulting-proposal-request-welcome",
-      "alt": "A signed document and a pen on a table",
-      "layout": "right"
-     }
     }
    },
    "pages": "one",
@@ -10619,16 +10039,6 @@
     "end": {
      "title": "Thanks, we got it",
      "text": "We'll get back to you with a proposal or questions within three business days."
-    },
-    "cover": {
-     "title": "Proposal request",
-     "text": "Collect scope, budget and timing for a proposal.",
-     "button": "Start",
-     "photo": {
-      "name": "consulting-proposal-request-welcome",
-      "alt": "A signed document and a pen on a table",
-      "layout": "right"
-     }
     }
    }
   },
@@ -10896,16 +10306,6 @@
     "end": {
      "title": "You're registered",
      "text": "We'll send the details a week before."
-    },
-    "cover": {
-     "title": "Workshop registration",
-     "text": "Sign people up for a workshop or training day.",
-     "button": "Start",
-     "photo": {
-      "name": "consulting-workshop-registration-welcome",
-      "alt": "A person at a pottery wheel in a workshop",
-      "layout": "right"
-     }
     }
    },
    "pages": "one",
@@ -10970,16 +10370,6 @@
     "end": {
      "title": "You're registered",
      "text": "We'll send the details a week before."
-    },
-    "cover": {
-     "title": "Workshop registration",
-     "text": "Sign people up for a workshop or training day.",
-     "button": "Start",
-     "photo": {
-      "name": "consulting-workshop-registration-welcome",
-      "alt": "A person at a pottery wheel in a workshop",
-      "layout": "right"
-     }
     }
    }
   },
@@ -11085,16 +10475,6 @@
     "end": {
      "title": "Thanks, we got it",
      "text": "We'll get back to you about availability within two business days."
-    },
-    "cover": {
-     "title": "Speaker request",
-     "text": "Take requests for talks and keynotes.",
-     "button": "Start",
-     "photo": {
-      "name": "consulting-speaker-request-welcome",
-      "alt": "An audience facing stage lights",
-      "layout": "behind"
-     }
     }
    },
    "pages": "one",
@@ -11168,16 +10548,6 @@
     "end": {
      "title": "Thanks, we got it",
      "text": "We'll get back to you about availability within two business days."
-    },
-    "cover": {
-     "title": "Speaker request",
-     "text": "Take requests for talks and keynotes.",
-     "button": "Start",
-     "photo": {
-      "name": "consulting-speaker-request-welcome",
-      "alt": "An audience facing stage lights",
-      "layout": "behind"
-     }
     }
    }
   },
@@ -11522,16 +10892,6 @@
      "title": "We've received your case",
      "text": "An attorney will review it and contact you within one business day.",
      "booking": true
-    },
-    "cover": {
-     "title": "Case evaluation",
-     "text": "A free case review that captures the key facts.",
-     "button": "Start",
-     "photo": {
-      "name": "legal-case-evaluation-welcome",
-      "alt": "Shelves full of books",
-      "layout": "left"
-     }
     }
    },
    "pages": "multi",
@@ -12175,16 +11535,6 @@
      "title": "We've received your case",
      "text": "An attorney will review it and contact you within one business day.",
      "booking": true
-    },
-    "cover": {
-     "title": "Case evaluation",
-     "text": "A free case review that captures the key facts.",
-     "button": "Start",
-     "photo": {
-      "name": "legal-case-evaluation-welcome",
-      "alt": "Shelves full of books",
-      "layout": "left"
-     }
     }
    }
   },
@@ -12307,16 +11657,6 @@
     "end": {
      "title": "Intake received",
      "text": "We'll be in touch to schedule your first meeting."
-    },
-    "cover": {
-     "title": "New client intake",
-     "text": "Collect contact details and matter facts.",
-     "button": "Start",
-     "photo": {
-      "name": "legal-new-client-intake-welcome",
-      "alt": "An open book on a table",
-      "layout": "left"
-     }
     }
    },
    "pages": "multi",
@@ -12400,16 +11740,6 @@
     "end": {
      "title": "Intake received",
      "text": "We'll be in touch to schedule your first meeting."
-    },
-    "cover": {
-     "title": "New client intake",
-     "text": "Collect contact details and matter facts.",
-     "button": "Start",
-     "photo": {
-      "name": "legal-new-client-intake-welcome",
-      "alt": "An open book on a table",
-      "layout": "left"
-     }
     }
    }
   },
@@ -12642,16 +11972,6 @@
      "title": "Pick a time",
      "text": "Choose a time for your consultation.",
      "booking": true
-    },
-    "cover": {
-     "title": "Consultation booking",
-     "text": "Book paid or free consultations.",
-     "button": "Start",
-     "photo": {
-      "name": "legal-consultation-booking-welcome",
-      "alt": "An empty office with tall windows",
-      "layout": "right"
-     }
     }
    },
    "pages": "one",
@@ -12717,16 +12037,6 @@
      "title": "Pick a time",
      "text": "Choose a time for your consultation.",
      "booking": true
-    },
-    "cover": {
-     "title": "Consultation booking",
-     "text": "Book paid or free consultations.",
-     "button": "Start",
-     "photo": {
-      "name": "legal-consultation-booking-welcome",
-      "alt": "An empty office with tall windows",
-      "layout": "right"
-     }
     }
    }
   },
@@ -13235,12 +12545,7 @@
     "cover": {
      "title": "Tax prep intake",
      "text": "About 10 minutes. Have your tax forms and last year's return nearby.",
-     "button": "Start",
-     "photo": {
-      "name": "accounting-tax-intake-welcome",
-      "alt": "Red binders on a shelf",
-      "layout": "right"
-     }
+     "button": "Start"
     },
     "resume": true,
     "copy": true
@@ -13614,12 +12919,7 @@
     "cover": {
      "title": "Tax prep intake",
      "text": "About 10 minutes. Have your tax forms and last year's return nearby.",
-     "button": "Start",
-     "photo": {
-      "name": "accounting-tax-intake-welcome",
-      "alt": "Red binders on a shelf",
-      "layout": "right"
-     }
+     "button": "Start"
     },
     "resume": true,
     "copy": true
@@ -13746,16 +13046,6 @@
      "title": "Thanks, here's what's next",
      "text": "Book a 15-minute call and we'll send your quote.",
      "booking": true
-    },
-    "cover": {
-     "title": "Bookkeeping quote",
-     "text": "Price monthly bookkeeping from a few answers.",
-     "button": "Start",
-     "photo": {
-      "name": "accounting-bookkeeping-quote-welcome",
-      "alt": "Hands working through numbers with a calculator",
-      "layout": "right"
-     }
     }
    },
    "pages": "one",
@@ -13843,16 +13133,6 @@
      "title": "Thanks, here's what's next",
      "text": "Book a 15-minute call and we'll send your quote.",
      "booking": true
-    },
-    "cover": {
-     "title": "Bookkeeping quote",
-     "text": "Price monthly bookkeeping from a few answers.",
-     "button": "Start",
-     "photo": {
-      "name": "accounting-bookkeeping-quote-welcome",
-      "alt": "Hands working through numbers with a calculator",
-      "layout": "right"
-     }
     }
    }
   },
@@ -13955,16 +13235,6 @@
      "title": "Thanks",
      "text": "Let's talk through the setup.",
      "booking": true
-    },
-    "cover": {
-     "title": "New business setup",
-     "text": "Help founders pick and form the right entity.",
-     "button": "Start",
-     "photo": {
-      "name": "accounting-new-business-welcome",
-      "alt": "An Open sign in a shop window",
-      "layout": "left"
-     }
     }
    },
    "pages": "one",
@@ -14029,16 +13299,6 @@
      "title": "Thanks",
      "text": "Let's talk through the setup.",
      "booking": true
-    },
-    "cover": {
-     "title": "New business setup",
-     "text": "Help founders pick and form the right entity.",
-     "button": "Start",
-     "photo": {
-      "name": "accounting-new-business-welcome",
-      "alt": "An Open sign in a shop window",
-      "layout": "left"
-     }
     }
    }
   },
@@ -14303,16 +13563,6 @@
      "title": "Thanks, let's meet",
      "text": "Pick a time for your free review.",
      "booking": true
-    },
-    "cover": {
-     "title": "Financial review request",
-     "text": "Book a first review with a qualified prospect.",
-     "button": "Start",
-     "photo": {
-      "name": "finance-review-request-welcome",
-      "alt": "A notebook, a pen and a calculator",
-      "layout": "right"
-     }
     }
    },
    "pages": "one",
@@ -14395,16 +13645,6 @@
      "title": "Thanks, let's meet",
      "text": "Pick a time for your free review.",
      "booking": true
-    },
-    "cover": {
-     "title": "Financial review request",
-     "text": "Book a first review with a qualified prospect.",
-     "button": "Start",
-     "photo": {
-      "name": "finance-review-request-welcome",
-      "alt": "A notebook, a pen and a calculator",
-      "layout": "right"
-     }
     }
    }
   },
@@ -14594,16 +13834,6 @@
      ],
      "booking": true
     },
-    "cover": {
-     "title": "Risk tolerance quiz",
-     "text": "A short quiz that scores how much risk fits.",
-     "button": "Start",
-     "photo": {
-      "name": "finance-risk-quiz-welcome",
-      "alt": "A stock chart on a laptop screen",
-      "layout": "behind"
-     }
-    },
     "one": true
    },
    "pages": "multi",
@@ -14749,16 +13979,6 @@
       }
      ],
      "booking": true
-    },
-    "cover": {
-     "title": "Risk tolerance quiz",
-     "text": "A short quiz that scores how much risk fits.",
-     "button": "Start",
-     "photo": {
-      "name": "finance-risk-quiz-welcome",
-      "alt": "A stock chart on a laptop screen",
-      "layout": "behind"
-     }
     }
    }
   },
@@ -14882,16 +14102,6 @@
     "end": {
      "title": "Thanks, we're reviewing",
      "text": "A loan officer will call within one business day."
-    },
-    "cover": {
-     "title": "Loan pre-qualification",
-     "text": "Pre-qualify borrowers before a full application.",
-     "button": "Start",
-     "photo": {
-      "name": "finance-loan-prequal-welcome",
-      "alt": "A pile of old keys",
-      "layout": "right"
-     }
     }
    },
    "pages": "one",
@@ -14982,16 +14192,6 @@
     "end": {
      "title": "Thanks, we're reviewing",
      "text": "A loan officer will call within one business day."
-    },
-    "cover": {
-     "title": "Loan pre-qualification",
-     "text": "Pre-qualify borrowers before a full application.",
-     "button": "Start",
-     "photo": {
-      "name": "finance-loan-prequal-welcome",
-      "alt": "A pile of old keys",
-      "layout": "right"
-     }
     }
    }
   },
@@ -15341,12 +14541,7 @@
     "cover": {
      "title": "Business funding application",
      "text": "About 10 minutes. Have your bank statements and tax returns ready.",
-     "button": "Start",
-     "photo": {
-      "name": "finance-business-funding-welcome",
-      "alt": "A laptop showing charts",
-      "layout": "left"
-     }
+     "button": "Start"
     },
     "resume": true,
     "copy": true
@@ -15654,12 +14849,7 @@
     "cover": {
      "title": "Business funding application",
      "text": "About 10 minutes. Have your bank statements and tax returns ready.",
-     "button": "Start",
-     "photo": {
-      "name": "finance-business-funding-welcome",
-      "alt": "A laptop showing charts",
-      "layout": "left"
-     }
+     "button": "Start"
     },
     "resume": true,
     "copy": true
@@ -15768,16 +14958,6 @@
      "title": "Thanks",
      "text": "Let's map out your plan together.",
      "booking": true
-    },
-    "cover": {
-     "title": "Retirement planning",
-     "text": "Start a retirement plan from a few numbers.",
-     "button": "Start",
-     "photo": {
-      "name": "finance-retirement-welcome",
-      "alt": "An older couple walking along the shore",
-      "layout": "right"
-     }
     }
    },
    "pages": "one",
@@ -15847,16 +15027,6 @@
      "title": "Thanks",
      "text": "Let's map out your plan together.",
      "booking": true
-    },
-    "cover": {
-     "title": "Retirement planning",
-     "text": "Start a retirement plan from a few numbers.",
-     "button": "Start",
-     "photo": {
-      "name": "finance-retirement-welcome",
-      "alt": "An older couple walking along the shore",
-      "layout": "right"
-     }
     }
    }
   },
@@ -15974,16 +15144,6 @@
     "end": {
      "title": "Thanks, we got it",
      "text": "We'll get back to you with your quote within one business day."
-    },
-    "cover": {
-     "title": "Insurance quote request",
-     "text": "Quote requests with renewal dates and current carrier.",
-     "button": "Start",
-     "photo": {
-      "name": "insurance-quote-welcome",
-      "alt": "A family playing together at home",
-      "layout": "left"
-     }
     }
    },
    "pages": "one",
@@ -16068,16 +15228,6 @@
     "end": {
      "title": "Thanks, we got it",
      "text": "We'll get back to you with your quote within one business day."
-    },
-    "cover": {
-     "title": "Insurance quote request",
-     "text": "Quote requests with renewal dates and current carrier.",
-     "button": "Start",
-     "photo": {
-      "name": "insurance-quote-welcome",
-      "alt": "A family playing together at home",
-      "layout": "left"
-     }
     }
    }
   },
@@ -16367,16 +15517,6 @@
      "title": "Thanks",
      "text": "Book a call to go over coverage.",
      "booking": true
-    },
-    "cover": {
-     "title": "Business insurance intake",
-     "text": "Scope commercial coverage in one pass.",
-     "button": "Start",
-     "photo": {
-      "name": "insurance-business-intake-welcome",
-      "alt": "A small flower shop's storefront",
-      "layout": "right"
-     }
     }
    },
    "pages": "one",
@@ -16466,16 +15606,6 @@
      "title": "Thanks",
      "text": "Book a call to go over coverage.",
      "booking": true
-    },
-    "cover": {
-     "title": "Business insurance intake",
-     "text": "Scope commercial coverage in one pass.",
-     "button": "Start",
-     "photo": {
-      "name": "insurance-business-intake-welcome",
-      "alt": "A small flower shop's storefront",
-      "layout": "right"
-     }
     }
    }
   },
@@ -16575,16 +15705,6 @@
      "title": "Thanks",
      "text": "Pick a time for your review.",
      "booking": true
-    },
-    "cover": {
-     "title": "Policy review",
-     "text": "Offer a free review of existing policies.",
-     "button": "Start",
-     "photo": {
-      "name": "insurance-policy-review-welcome",
-      "alt": "A document and a pen on a table",
-      "layout": "right"
-     }
     }
    },
    "pages": "one",
@@ -16647,16 +15767,6 @@
      "title": "Thanks",
      "text": "Pick a time for your review.",
      "booking": true
-    },
-    "cover": {
-     "title": "Policy review",
-     "text": "Offer a free review of existing policies.",
-     "button": "Start",
-     "photo": {
-      "name": "insurance-policy-review-welcome",
-      "alt": "A document and a pen on a table",
-      "layout": "right"
-     }
     }
    }
   },
@@ -16795,16 +15905,6 @@
     "end": {
      "title": "Your valuation is on its way",
      "text": "A local agent will send it within one business day."
-    },
-    "cover": {
-     "title": "Home valuation",
-     "text": "A free valuation that captures sellers early.",
-     "button": "Start",
-     "photo": {
-      "name": "real-estate-home-valuation-welcome",
-      "alt": "A house with a front yard",
-      "layout": "left"
-     }
     }
    },
    "pages": "one",
@@ -16905,16 +16005,6 @@
     "end": {
      "title": "Your valuation is on its way",
      "text": "A local agent will send it within one business day."
-    },
-    "cover": {
-     "title": "Home valuation",
-     "text": "A free valuation that captures sellers early.",
-     "button": "Start",
-     "photo": {
-      "name": "real-estate-home-valuation-welcome",
-      "alt": "A house with a front yard",
-      "layout": "left"
-     }
     }
    }
   },
@@ -17041,16 +16131,6 @@
      "title": "Thanks, let's find your home",
      "text": "Book a time with an agent.",
      "booking": true
-    },
-    "cover": {
-     "title": "Buyer inquiry",
-     "text": "Qualify buyers by budget, area and timing.",
-     "button": "Start",
-     "photo": {
-      "name": "real-estate-buyer-inquiry-welcome",
-      "alt": "A couple relaxing at home",
-      "layout": "right"
-     }
     }
    },
    "pages": "one",
@@ -17139,16 +16219,6 @@
      "title": "Thanks, let's find your home",
      "text": "Book a time with an agent.",
      "booking": true
-    },
-    "cover": {
-     "title": "Buyer inquiry",
-     "text": "Qualify buyers by budget, area and timing.",
-     "button": "Start",
-     "photo": {
-      "name": "real-estate-buyer-inquiry-welcome",
-      "alt": "A couple relaxing at home",
-      "layout": "right"
-     }
     }
    }
   },
@@ -17246,16 +16316,6 @@
     "end": {
      "title": "Request sent",
      "text": "We'll confirm the time by text or email."
-    },
-    "cover": {
-     "title": "Showing request",
-     "text": "Let buyers request a viewing.",
-     "button": "Start",
-     "photo": {
-      "name": "real-estate-showing-request-welcome",
-      "alt": "A brick house with wooden doors",
-      "layout": "left"
-     }
     }
    },
    "pages": "one",
@@ -17320,16 +16380,6 @@
     "end": {
      "title": "Request sent",
      "text": "We'll confirm the time by text or email."
-    },
-    "cover": {
-     "title": "Showing request",
-     "text": "Let buyers request a viewing.",
-     "button": "Start",
-     "photo": {
-      "name": "real-estate-showing-request-welcome",
-      "alt": "A brick house with wooden doors",
-      "layout": "left"
-     }
     }
    }
   },
@@ -17424,16 +16474,6 @@
     "end": {
      "title": "Welcome",
      "text": "Enjoy the tour. We'll follow up with similar homes."
-    },
-    "cover": {
-     "title": "Open house sign-in",
-     "text": "A tablet-friendly sign-in for open houses.",
-     "button": "Start",
-     "photo": {
-      "name": "real-estate-open-house-welcome",
-      "alt": "A bright living room with a sofa",
-      "layout": "behind"
-     }
     }
    },
    "pages": "one",
@@ -17491,16 +16531,6 @@
     "end": {
      "title": "Welcome",
      "text": "Enjoy the tour. We'll follow up with similar homes."
-    },
-    "cover": {
-     "title": "Open house sign-in",
-     "text": "A tablet-friendly sign-in for open houses.",
-     "button": "Start",
-     "photo": {
-      "name": "real-estate-open-house-welcome",
-      "alt": "A bright living room with a sofa",
-      "layout": "behind"
-     }
     }
    }
   },
@@ -17865,12 +16895,7 @@
     "cover": {
      "title": "Rental application",
      "text": "About 10 minutes. Have your pay stubs and photo ID ready.",
-     "button": "Start",
-     "photo": {
-      "name": "real-estate-rental-application-welcome",
-      "alt": "A bright, furnished bedroom",
-      "layout": "right"
-     }
+     "button": "Start"
     },
     "resume": true,
     "copy": true
@@ -18193,12 +17218,7 @@
     "cover": {
      "title": "Rental application",
      "text": "About 10 minutes. Have your pay stubs and photo ID ready.",
-     "button": "Start",
-     "photo": {
-      "name": "real-estate-rental-application-welcome",
-      "alt": "A bright, furnished bedroom",
-      "layout": "right"
-     }
+     "button": "Start"
     },
     "resume": true,
     "copy": true
@@ -18480,14 +17500,7 @@
          "Flex",
          "Restaurant"
         ],
-        "required": true,
-        "images": [
-         "real-estate-commercial-space-space-type-0",
-         "real-estate-commercial-space-space-type-1",
-         "real-estate-commercial-space-space-type-2",
-         "real-estate-commercial-space-space-type-3",
-         "real-estate-commercial-space-space-type-4"
-        ]
+        "required": true
        },
        {
         "key": "square_feet_needed",
@@ -18519,16 +17532,6 @@
      "title": "Thanks",
      "text": "Book a time to talk through options.",
      "booking": true
-    },
-    "cover": {
-     "title": "Commercial space inquiry",
-     "text": "Qualify tenants for office, retail and industrial space.",
-     "button": "Start",
-     "photo": {
-      "name": "real-estate-commercial-space-welcome",
-      "alt": "A bright, empty room with white walls",
-      "layout": "right"
-     }
     }
    },
    "pages": "one",
@@ -18569,14 +17572,7 @@
          "Flex",
          "Restaurant"
         ],
-        "required": true,
-        "images": [
-         "real-estate-commercial-space-space-type-0",
-         "real-estate-commercial-space-space-type-1",
-         "real-estate-commercial-space-space-type-2",
-         "real-estate-commercial-space-space-type-3",
-         "real-estate-commercial-space-space-type-4"
-        ]
+        "required": true
        }
       ]
      },
@@ -18612,16 +17608,6 @@
      "title": "Thanks",
      "text": "Book a time to talk through options.",
      "booking": true
-    },
-    "cover": {
-     "title": "Commercial space inquiry",
-     "text": "Qualify tenants for office, retail and industrial space.",
-     "button": "Start",
-     "photo": {
-      "name": "real-estate-commercial-space-welcome",
-      "alt": "A bright, empty room with white walls",
-      "layout": "right"
-     }
     }
    }
   },
@@ -18732,16 +17718,6 @@
      "title": "Thanks",
      "text": "Book your listing walkthrough.",
      "booking": true
-    },
-    "cover": {
-     "title": "Seller listing intake",
-     "text": "Everything you need to list a home.",
-     "button": "Start",
-     "photo": {
-      "name": "real-estate-seller-intake-welcome",
-      "alt": "A porch looking out over the hills",
-      "layout": "left"
-     }
     }
    },
    "pages": "one",
@@ -18813,16 +17789,6 @@
      "title": "Thanks",
      "text": "Book your listing walkthrough.",
      "booking": true
-    },
-    "cover": {
-     "title": "Seller listing intake",
-     "text": "Everything you need to list a home.",
-     "button": "Start",
-     "photo": {
-      "name": "real-estate-seller-intake-welcome",
-      "alt": "A porch looking out over the hills",
-      "layout": "left"
-     }
     }
    }
   },
@@ -18966,16 +17932,6 @@
      "title": "Thanks, we'll be in touch",
      "text": "Want to lock in a site visit? Pick a time.",
      "booking": true
-    },
-    "cover": {
-     "title": "Free estimate",
-     "text": "Estimate requests with photos and an address.",
-     "button": "Start",
-     "photo": {
-      "name": "construction-free-estimate-welcome",
-      "alt": "A builder looking at a new house",
-      "layout": "left"
-     }
     }
    },
    "pages": "one",
@@ -19079,16 +18035,6 @@
      "title": "Thanks, we'll be in touch",
      "text": "Want to lock in a site visit? Pick a time.",
      "booking": true
-    },
-    "cover": {
-     "title": "Free estimate",
-     "text": "Estimate requests with photos and an address.",
-     "button": "Start",
-     "photo": {
-      "name": "construction-free-estimate-welcome",
-      "alt": "A builder looking at a new house",
-      "layout": "left"
-     }
     }
    }
   },
@@ -19206,16 +18152,6 @@
     "end": {
      "title": "Request received",
      "text": "We'll call you shortly to confirm a time."
-    },
-    "cover": {
-     "title": "Service request",
-     "text": "Fast service calls with urgency up front.",
-     "button": "Start",
-     "photo": {
-      "name": "construction-service-request-welcome",
-      "alt": "A hard hat, gloves and tools",
-      "layout": "left"
-     }
     }
    },
    "pages": "one",
@@ -19299,16 +18235,6 @@
     "end": {
      "title": "Request received",
      "text": "We'll call you shortly to confirm a time."
-    },
-    "cover": {
-     "title": "Service request",
-     "text": "Fast service calls with urgency up front.",
-     "button": "Start",
-     "photo": {
-      "name": "construction-service-request-welcome",
-      "alt": "A hard hat, gloves and tools",
-      "layout": "left"
-     }
     }
    }
   },
@@ -19466,16 +18392,6 @@
      "title": "Thanks for the details",
      "text": "Book a design consultation.",
      "booking": true
-    },
-    "cover": {
-     "title": "Remodel planner",
-     "text": "Scope a remodel by room, style and budget.",
-     "button": "Start",
-     "photo": {
-      "name": "construction-remodel-planner-welcome",
-      "alt": "A bright living room with a white sofa",
-      "layout": "right"
-     }
     }
    },
    "pages": "multi",
@@ -19587,16 +18503,6 @@
      "title": "Thanks for the details",
      "text": "Book a design consultation.",
      "booking": true
-    },
-    "cover": {
-     "title": "Remodel planner",
-     "text": "Scope a remodel by room, style and budget.",
-     "button": "Start",
-     "photo": {
-      "name": "construction-remodel-planner-welcome",
-      "alt": "A bright living room with a white sofa",
-      "layout": "right"
-     }
     }
    }
   },
@@ -20198,16 +19104,6 @@
     "end": {
      "title": "Thank you",
      "text": "We appreciate your business."
-    },
-    "cover": {
-     "title": "Customer satisfaction",
-     "text": "Ask for a rating after each job.",
-     "button": "Start",
-     "photo": {
-      "name": "construction-satisfaction-welcome",
-      "alt": "A living room with yellow chairs",
-      "layout": "top"
-     }
     }
    },
    "pages": "one",
@@ -20262,16 +19158,6 @@
     "end": {
      "title": "Thank you",
      "text": "We appreciate your business."
-    },
-    "cover": {
-     "title": "Customer satisfaction",
-     "text": "Ask for a rating after each job.",
-     "button": "Start",
-     "photo": {
-      "name": "construction-satisfaction-welcome",
-      "alt": "A living room with yellow chairs",
-      "layout": "top"
-     }
     }
    }
   },
@@ -20409,16 +19295,6 @@
      "title": "Your estimate is next",
      "text": "Book a short call to get your savings report.",
      "booking": true
-    },
-    "cover": {
-     "title": "Solar savings check",
-     "text": "Qualify homeowners by bill, roof and ownership.",
-     "button": "Start",
-     "photo": {
-      "name": "solar-savings-check-welcome",
-      "alt": "Solar panels under a blue sky",
-      "layout": "right"
-     }
     }
    },
    "pages": "one",
@@ -20516,16 +19392,6 @@
      "title": "Your estimate is next",
      "text": "Book a short call to get your savings report.",
      "booking": true
-    },
-    "cover": {
-     "title": "Solar savings check",
-     "text": "Qualify homeowners by bill, roof and ownership.",
-     "button": "Start",
-     "photo": {
-      "name": "solar-savings-check-welcome",
-      "alt": "Solar panels under a blue sky",
-      "layout": "right"
-     }
     }
    }
   },
@@ -21009,16 +19875,6 @@
     "end": {
      "title": "Request received",
      "text": "Our front desk will confirm your time."
-    },
-    "cover": {
-     "title": "Appointment request",
-     "text": "Let patients ask for an appointment.",
-     "button": "Start",
-     "photo": {
-      "name": "healthcare-appointment-welcome",
-      "alt": "A clean treatment room",
-      "layout": "right"
-     }
     }
    },
    "pages": "one",
@@ -21098,16 +19954,6 @@
     "end": {
      "title": "Request received",
      "text": "Our front desk will confirm your time."
-    },
-    "cover": {
-     "title": "Appointment request",
-     "text": "Let patients ask for an appointment.",
-     "button": "Start",
-     "photo": {
-      "name": "healthcare-appointment-welcome",
-      "alt": "A clean treatment room",
-      "layout": "right"
-     }
     }
    }
   },
@@ -21467,12 +20313,7 @@
     "cover": {
      "title": "New patient intake",
      "text": "About 10 minutes. Have your insurance card and medicine list ready.",
-     "button": "Start",
-     "photo": {
-      "name": "healthcare-patient-intake-welcome",
-      "alt": "A treatment room with equipment",
-      "layout": "right"
-     }
+     "button": "Start"
     },
     "resume": true,
     "copy": true
@@ -21847,12 +20688,7 @@
     "cover": {
      "title": "New patient intake",
      "text": "About 10 minutes. Have your insurance card and medicine list ready.",
-     "button": "Start",
-     "photo": {
-      "name": "healthcare-patient-intake-welcome",
-      "alt": "A treatment room with equipment",
-      "layout": "right"
-     }
+     "button": "Start"
     },
     "resume": true,
     "copy": true
@@ -21946,16 +20782,6 @@
     "end": {
      "title": "Thank you",
      "text": "Your feedback helps us care for you better."
-    },
-    "cover": {
-     "title": "Patient feedback",
-     "text": "Hear how each visit went.",
-     "button": "Start",
-     "photo": {
-      "name": "healthcare-patient-feedback-welcome",
-      "alt": "A bright hospital corridor",
-      "layout": "top"
-     }
     }
    },
    "pages": "one",
@@ -22013,16 +20839,6 @@
     "end": {
      "title": "Thank you",
      "text": "Your feedback helps us care for you better."
-    },
-    "cover": {
-     "title": "Patient feedback",
-     "text": "Hear how each visit went.",
-     "button": "Start",
-     "photo": {
-      "name": "healthcare-patient-feedback-welcome",
-      "alt": "A bright hospital corridor",
-      "layout": "top"
-     }
     }
    }
   },
@@ -22287,16 +21103,6 @@
      "title": "Thanks",
      "text": "Pick a time for your online visit.",
      "booking": true
-    },
-    "cover": {
-     "title": "Telehealth check-in",
-     "text": "A short check-in before an online visit.",
-     "button": "Start",
-     "photo": {
-      "name": "healthcare-telehealth-welcome",
-      "alt": "Hands holding a tablet",
-      "layout": "left"
-     }
     }
    },
    "pages": "one",
@@ -22353,16 +21159,6 @@
      "title": "Thanks",
      "text": "Pick a time for your online visit.",
      "booking": true
-    },
-    "cover": {
-     "title": "Telehealth check-in",
-     "text": "A short check-in before an online visit.",
-     "button": "Start",
-     "photo": {
-      "name": "healthcare-telehealth-welcome",
-      "alt": "Hands holding a tablet",
-      "layout": "left"
-     }
     }
    }
   },
@@ -22472,16 +21268,6 @@
      "title": "Thanks",
      "text": "Pick a time for your first visit.",
      "booking": true
-    },
-    "cover": {
-     "title": "New patient booking",
-     "text": "Book new dental or wellness patients.",
-     "button": "Start",
-     "photo": {
-      "name": "wellness-new-patient-welcome",
-      "alt": "A bright, quiet room with a table",
-      "layout": "left"
-     }
     }
    },
    "pages": "one",
@@ -22552,16 +21338,6 @@
      "title": "Thanks",
      "text": "Pick a time for your first visit.",
      "booking": true
-    },
-    "cover": {
-     "title": "New patient booking",
-     "text": "Book new dental or wellness patients.",
-     "button": "Start",
-     "photo": {
-      "name": "wellness-new-patient-welcome",
-      "alt": "A bright, quiet room with a table",
-      "layout": "left"
-     }
     }
    }
   },
@@ -22894,16 +21670,6 @@
      ],
      "booking": true
     },
-    "cover": {
-     "title": "Wellness assessment",
-     "text": "A quick score that starts a conversation.",
-     "button": "Start",
-     "photo": {
-      "name": "wellness-assessment-welcome",
-      "alt": "Someone meditating at sunset",
-      "layout": "behind"
-     }
-    },
     "one": true
    },
    "pages": "multi",
@@ -23009,16 +21775,6 @@
       }
      ],
      "booking": true
-    },
-    "cover": {
-     "title": "Wellness assessment",
-     "text": "A quick score that starts a conversation.",
-     "button": "Start",
-     "photo": {
-      "name": "wellness-assessment-welcome",
-      "alt": "Someone meditating at sunset",
-      "layout": "behind"
-     }
     }
    }
   },
@@ -23279,16 +22035,6 @@
     "end": {
      "title": "You're booked in",
      "text": "We'll confirm your class by email."
-    },
-    "cover": {
-     "title": "Free trial class",
-     "text": "Turn curious visitors into first-time members.",
-     "button": "Start",
-     "photo": {
-      "name": "fitness-trial-class-welcome",
-      "alt": "A small yoga class",
-      "layout": "behind"
-     }
     }
    },
    "pages": "one",
@@ -23364,16 +22110,6 @@
     "end": {
      "title": "You're booked in",
      "text": "We'll confirm your class by email."
-    },
-    "cover": {
-     "title": "Free trial class",
-     "text": "Turn curious visitors into first-time members.",
-     "button": "Start",
-     "photo": {
-      "name": "fitness-trial-class-welcome",
-      "alt": "A small yoga class",
-      "layout": "behind"
-     }
     }
    }
   },
@@ -23508,16 +22244,6 @@
      "title": "Thanks",
      "text": "Book your first session.",
      "booking": true
-    },
-    "cover": {
-     "title": "Personal training intake",
-     "text": "Goals, injuries and schedule for new clients.",
-     "button": "Start",
-     "photo": {
-      "name": "fitness-pt-intake-welcome",
-      "alt": "Sneakers and small dumbbells",
-      "layout": "right"
-     }
     }
    },
    "pages": "one",
@@ -23611,16 +22337,6 @@
      "title": "Thanks",
      "text": "Book your first session.",
      "booking": true
-    },
-    "cover": {
-     "title": "Personal training intake",
-     "text": "Goals, injuries and schedule for new clients.",
-     "button": "Start",
-     "photo": {
-      "name": "fitness-pt-intake-welcome",
-      "alt": "Sneakers and small dumbbells",
-      "layout": "right"
-     }
     }
    }
   },
@@ -23884,17 +22600,7 @@
      "title": "Welcome",
      "text": "Your membership starts on the date you picked."
     },
-    "copy": true,
-    "cover": {
-     "title": "Membership sign-up",
-     "text": "Sign up members with a plan and signature.",
-     "button": "Start",
-     "photo": {
-      "name": "fitness-membership-welcome",
-      "alt": "A barbell on a wooden floor",
-      "layout": "right"
-     }
-    }
+    "copy": true
    },
    "pages": "multi",
    "alt": {
@@ -24137,17 +22843,7 @@
      "title": "Welcome",
      "text": "Your membership starts on the date you picked."
     },
-    "copy": true,
-    "cover": {
-     "title": "Membership sign-up",
-     "text": "Sign up members with a plan and signature.",
-     "button": "Start",
-     "photo": {
-      "name": "fitness-membership-welcome",
-      "alt": "A barbell on a wooden floor",
-      "layout": "right"
-     }
-    }
+    "copy": true
    }
   },
   {
@@ -24256,16 +22952,6 @@
     "end": {
      "title": "Request received",
      "text": "We'll confirm your time by text."
-    },
-    "cover": {
-     "title": "Salon booking",
-     "text": "Book services with a stylist.",
-     "button": "Start",
-     "photo": {
-      "name": "fitness-salon-booking-welcome",
-      "alt": "A pair of salon scissors",
-      "layout": "behind"
-     }
     }
    },
    "pages": "one",
@@ -24343,16 +23029,6 @@
     "end": {
      "title": "Request received",
      "text": "We'll confirm your time by text."
-    },
-    "cover": {
-     "title": "Salon booking",
-     "text": "Book services with a stylist.",
-     "button": "Start",
-     "photo": {
-      "name": "fitness-salon-booking-welcome",
-      "alt": "A pair of salon scissors",
-      "layout": "behind"
-     }
     }
    }
   },
@@ -24624,16 +23300,6 @@
      "title": "Thanks for your interest",
      "text": "Book a call with an advisor.",
      "booking": true
-    },
-    "cover": {
-     "title": "Course inquiry",
-     "text": "Capture prospective students by program and term.",
-     "button": "Start",
-     "photo": {
-      "name": "education-course-inquiry-welcome",
-      "alt": "Library shelves full of books",
-      "layout": "right"
-     }
     }
    },
    "pages": "one",
@@ -24718,16 +23384,6 @@
      "title": "Thanks for your interest",
      "text": "Book a call with an advisor.",
      "booking": true
-    },
-    "cover": {
-     "title": "Course inquiry",
-     "text": "Capture prospective students by program and term.",
-     "button": "Start",
-     "photo": {
-      "name": "education-course-inquiry-welcome",
-      "alt": "Library shelves full of books",
-      "layout": "right"
-     }
     }
    }
   },
@@ -25054,12 +23710,7 @@
     "cover": {
      "title": "Application",
      "text": "About 20 minutes. Have your transcripts and two references ready.",
-     "button": "Start",
-     "photo": {
-      "name": "education-application-welcome",
-      "alt": "A college building across a green lawn",
-      "layout": "left"
-     }
+     "button": "Start"
     },
     "resume": true,
     "copy": true
@@ -25393,12 +24044,7 @@
     "cover": {
      "title": "Application",
      "text": "About 20 minutes. Have your transcripts and two references ready.",
-     "button": "Start",
-     "photo": {
-      "name": "education-application-welcome",
-      "alt": "A college building across a green lawn",
-      "layout": "left"
-     }
+     "button": "Start"
     },
     "resume": true,
     "copy": true
@@ -25496,16 +24142,6 @@
     "end": {
      "title": "Thank you",
      "text": "Your feedback improves the next course."
-    },
-    "cover": {
-     "title": "Course feedback",
-     "text": "End-of-course feedback on content and teaching.",
-     "button": "Start",
-     "photo": {
-      "name": "education-course-feedback-welcome",
-      "alt": "Pages of open books",
-      "layout": "top"
-     }
     }
    },
    "pages": "one",
@@ -25568,16 +24204,6 @@
     "end": {
      "title": "Thank you",
      "text": "Your feedback improves the next course."
-    },
-    "cover": {
-     "title": "Course feedback",
-     "text": "End-of-course feedback on content and teaching.",
-     "button": "Start",
-     "photo": {
-      "name": "education-course-feedback-welcome",
-      "alt": "Pages of open books",
-      "layout": "top"
-     }
     }
    }
   },
@@ -25704,16 +24330,6 @@
      "title": "Thanks",
      "text": "Pick a time for a free first session.",
      "booking": true
-    },
-    "cover": {
-     "title": "Tutoring request",
-     "text": "Match students with the right tutor.",
-     "button": "Start",
-     "photo": {
-      "name": "education-tutoring-welcome",
-      "alt": "A child doing homework at a table",
-      "layout": "right"
-     }
     }
    },
    "pages": "one",
@@ -25801,16 +24417,6 @@
      "title": "Thanks",
      "text": "Pick a time for a free first session.",
      "booking": true
-    },
-    "cover": {
-     "title": "Tutoring request",
-     "text": "Match students with the right tutor.",
-     "button": "Start",
-     "photo": {
-      "name": "education-tutoring-welcome",
-      "alt": "A child doing homework at a table",
-      "layout": "right"
-     }
     }
    }
   },
@@ -26245,12 +24851,7 @@
     "cover": {
      "title": "Scholarship application",
      "text": "About 15 minutes. Have your transcript and a reference ready.",
-     "button": "Start",
-     "photo": {
-      "name": "education-scholarship-welcome",
-      "alt": "Graduates in caps and gowns",
-      "layout": "right"
-     }
+     "button": "Start"
     },
     "resume": true,
     "copy": true
@@ -26464,12 +25065,7 @@
     "cover": {
      "title": "Scholarship application",
      "text": "About 15 minutes. Have your transcript and a reference ready.",
-     "button": "Start",
-     "photo": {
-      "name": "education-scholarship-welcome",
-      "alt": "Graduates in caps and gowns",
-      "layout": "right"
-     }
+     "button": "Start"
     },
     "resume": true,
     "copy": true
@@ -26605,16 +25201,6 @@
       }
      ]
     },
-    "cover": {
-     "title": "Quiz / knowledge check",
-     "text": "A scored quiz with instant results.",
-     "button": "Start",
-     "photo": {
-      "name": "education-knowledge-check-welcome",
-      "alt": "The pages of an open book",
-      "layout": "behind"
-     }
-    },
     "one": true
    },
    "pages": "multi",
@@ -26709,16 +25295,6 @@
        "text": "Review the lesson and try again."
       }
      ]
-    },
-    "cover": {
-     "title": "Quiz / knowledge check",
-     "text": "A scored quiz with instant results.",
-     "button": "Start",
-     "photo": {
-      "name": "education-knowledge-check-welcome",
-      "alt": "The pages of an open book",
-      "layout": "behind"
-     }
     }
    }
   },
@@ -26841,16 +25417,6 @@
     "end": {
      "title": "Thanks for applying",
      "text": "We'll send our wholesale catalog once approved."
-    },
-    "cover": {
-     "title": "Wholesale inquiry",
-     "text": "Vet wholesale buyers before sharing prices.",
-     "button": "Start",
-     "photo": {
-      "name": "ecommerce-wholesale-welcome",
-      "alt": "Wrapped parcels on a table",
-      "layout": "left"
-     }
     }
    },
    "pages": "one",
@@ -26937,16 +25503,6 @@
     "end": {
      "title": "Thanks for applying",
      "text": "We'll send our wholesale catalog once approved."
-    },
-    "cover": {
-     "title": "Wholesale inquiry",
-     "text": "Vet wholesale buyers before sharing prices.",
-     "button": "Start",
-     "photo": {
-      "name": "ecommerce-wholesale-welcome",
-      "alt": "Wrapped parcels on a table",
-      "layout": "left"
-     }
     }
    }
   },
@@ -27053,16 +25609,6 @@
      "title": "Your picks are on the way",
      "text": "Check your inbox for products chosen for you."
     },
-    "cover": {
-     "title": "Product quiz",
-     "text": "Recommend products and grow your list.",
-     "button": "Start",
-     "photo": {
-      "name": "ecommerce-product-quiz-welcome",
-      "alt": "Makeup products laid out on a table",
-      "layout": "behind"
-     }
-    },
     "one": true
    },
    "pages": "multi",
@@ -27133,16 +25679,6 @@
     "end": {
      "title": "Your picks are on the way",
      "text": "Check your inbox for products chosen for you."
-    },
-    "cover": {
-     "title": "Product quiz",
-     "text": "Recommend products and grow your list.",
-     "button": "Start",
-     "photo": {
-      "name": "ecommerce-product-quiz-welcome",
-      "alt": "Makeup products laid out on a table",
-      "layout": "behind"
-     }
     }
    }
   },
@@ -27919,16 +26455,6 @@
     "end": {
      "title": "Thanks for the review",
      "text": "It will appear once approved."
-    },
-    "cover": {
-     "title": "Product review",
-     "text": "Collect reviews with photos.",
-     "button": "Start",
-     "photo": {
-      "name": "ecommerce-review-welcome",
-      "alt": "A small wrapped package",
-      "layout": "top"
-     }
     }
    },
    "pages": "one",
@@ -27993,16 +26519,6 @@
     "end": {
      "title": "Thanks for the review",
      "text": "It will appear once approved."
-    },
-    "cover": {
-     "title": "Product review",
-     "text": "Collect reviews with photos.",
-     "button": "Start",
-     "photo": {
-      "name": "ecommerce-review-welcome",
-      "alt": "A small wrapped package",
-      "layout": "top"
-     }
     }
    }
   },
@@ -28110,16 +26626,6 @@
     "end": {
      "title": "Thanks for applying",
      "text": "We'll reach out if it's a fit."
-    },
-    "cover": {
-     "title": "Influencer application",
-     "text": "Find creators for collabs.",
-     "button": "Start",
-     "photo": {
-      "name": "ecommerce-influencer-welcome",
-      "alt": "A creator filming with a camera",
-      "layout": "right"
-     }
     }
    },
    "pages": "one",
@@ -28196,16 +26702,6 @@
     "end": {
      "title": "Thanks for applying",
      "text": "We'll reach out if it's a fit."
-    },
-    "cover": {
-     "title": "Influencer application",
-     "text": "Find creators for collabs.",
-     "button": "Start",
-     "photo": {
-      "name": "ecommerce-influencer-welcome",
-      "alt": "A creator filming with a camera",
-      "layout": "right"
-     }
     }
    }
   },
@@ -28311,16 +26807,6 @@
     "end": {
      "title": "Request received",
      "text": "We'll send a quote within two business days."
-    },
-    "cover": {
-     "title": "Custom order request",
-     "text": "Take custom orders with specs and a date.",
-     "button": "Start",
-     "photo": {
-      "name": "ecommerce-custom-order-welcome",
-      "alt": "Colorful woven baskets",
-      "layout": "top"
-     }
     }
    },
    "pages": "one",
@@ -28391,16 +26877,6 @@
     "end": {
      "title": "Request received",
      "text": "We'll send a quote within two business days."
-    },
-    "cover": {
-     "title": "Custom order request",
-     "text": "Take custom orders with specs and a date.",
-     "button": "Start",
-     "photo": {
-      "name": "ecommerce-custom-order-welcome",
-      "alt": "Colorful woven baskets",
-      "layout": "top"
-     }
     }
    }
   },
@@ -28533,16 +27009,6 @@
     "end": {
      "title": "RFQ received",
      "text": "Our estimators will reply within two business days."
-    },
-    "cover": {
-     "title": "RFQ (request for quote)",
-     "text": "Quotes with drawings, materials and volumes.",
-     "button": "Start",
-     "photo": {
-      "name": "manufacturing-rfq-welcome",
-      "alt": "Close-up of metal machine parts",
-      "layout": "left"
-     }
     }
    },
    "pages": "multi",
@@ -28634,16 +27100,6 @@
     "end": {
      "title": "RFQ received",
      "text": "Our estimators will reply within two business days."
-    },
-    "cover": {
-     "title": "RFQ (request for quote)",
-     "text": "Quotes with drawings, materials and volumes.",
-     "button": "Start",
-     "photo": {
-      "name": "manufacturing-rfq-welcome",
-      "alt": "Close-up of metal machine parts",
-      "layout": "left"
-     }
     }
    }
   },
@@ -28911,16 +27367,6 @@
     "end": {
      "title": "Request received",
      "text": "We'll confirm shipping by email."
-    },
-    "cover": {
-     "title": "Sample request",
-     "text": "Ship samples to qualified buyers.",
-     "button": "Start",
-     "photo": {
-      "name": "manufacturing-sample-welcome",
-      "alt": "A fan of color swatches",
-      "layout": "top"
-     }
     }
    },
    "pages": "one",
@@ -28986,16 +27432,6 @@
     "end": {
      "title": "Request received",
      "text": "We'll confirm shipping by email."
-    },
-    "cover": {
-     "title": "Sample request",
-     "text": "Ship samples to qualified buyers.",
-     "button": "Start",
-     "photo": {
-      "name": "manufacturing-sample-welcome",
-      "alt": "A fan of color swatches",
-      "layout": "top"
-     }
     }
    }
   },
@@ -29959,16 +28395,6 @@
     "end": {
      "title": "Quote request received",
      "text": "We'll send rates within a few hours."
-    },
-    "cover": {
-     "title": "Freight quote",
-     "text": "Lane, weight and date for a fast quote.",
-     "button": "Start",
-     "photo": {
-      "name": "logistics-freight-quote-welcome",
-      "alt": "A truck on the highway",
-      "layout": "right"
-     }
     }
    },
    "pages": "one",
@@ -30057,16 +28483,6 @@
     "end": {
      "title": "Quote request received",
      "text": "We'll send rates within a few hours."
-    },
-    "cover": {
-     "title": "Freight quote",
-     "text": "Lane, weight and date for a fast quote.",
-     "button": "Start",
-     "photo": {
-      "name": "logistics-freight-quote-welcome",
-      "alt": "A truck on the highway",
-      "layout": "right"
-     }
     }
    }
   },
@@ -30542,16 +28958,6 @@
     "end": {
      "title": "Application received",
      "text": "Our recruiter will call you."
-    },
-    "cover": {
-     "title": "Driver application",
-     "text": "Hire drivers with license and experience.",
-     "button": "Start",
-     "photo": {
-      "name": "logistics-driver-application-welcome",
-      "alt": "Hands on a steering wheel in the rain",
-      "layout": "left"
-     }
     }
    },
    "pages": "one",
@@ -30629,16 +29035,6 @@
     "end": {
      "title": "Application received",
      "text": "Our recruiter will call you."
-    },
-    "cover": {
-     "title": "Driver application",
-     "text": "Hire drivers with license and experience.",
-     "button": "Start",
-     "photo": {
-      "name": "logistics-driver-application-welcome",
-      "alt": "Hands on a steering wheel in the rain",
-      "layout": "left"
-     }
     }
    }
   },
@@ -30739,16 +29135,6 @@
     "end": {
      "title": "You're booked",
      "text": "We'll have the car ready."
-    },
-    "cover": {
-     "title": "Test drive booking",
-     "text": "Book test drives by model and time.",
-     "button": "Start",
-     "photo": {
-      "name": "automotive-test-drive-welcome",
-      "alt": "Inside a convertible car",
-      "layout": "left"
-     }
     }
    },
    "pages": "one",
@@ -30818,16 +29204,6 @@
     "end": {
      "title": "You're booked",
      "text": "We'll have the car ready."
-    },
-    "cover": {
-     "title": "Test drive booking",
-     "text": "Book test drives by model and time.",
-     "button": "Start",
-     "photo": {
-      "name": "automotive-test-drive-welcome",
-      "alt": "Inside a convertible car",
-      "layout": "left"
-     }
     }
    }
   },
@@ -31135,16 +29511,6 @@
     "end": {
      "title": "Request received",
      "text": "We'll confirm your appointment."
-    },
-    "cover": {
-     "title": "Service appointment",
-     "text": "Book service by vehicle and job.",
-     "button": "Start",
-     "photo": {
-      "name": "automotive-service-welcome",
-      "alt": "Close-up of a car engine",
-      "layout": "right"
-     }
     }
    },
    "pages": "one",
@@ -31212,16 +29578,6 @@
     "end": {
      "title": "Request received",
      "text": "We'll confirm your appointment."
-    },
-    "cover": {
-     "title": "Service appointment",
-     "text": "Book service by vehicle and job.",
-     "button": "Start",
-     "photo": {
-      "name": "automotive-service-welcome",
-      "alt": "Close-up of a car engine",
-      "layout": "right"
-     }
     }
    }
   },
@@ -31524,16 +29880,6 @@
      "title": "Thanks",
      "text": "Book a call with our events team.",
      "booking": true
-    },
-    "cover": {
-     "title": "Group booking / event inquiry",
-     "text": "Private events and group bookings.",
-     "button": "Start",
-     "photo": {
-      "name": "hospitality-group-booking-welcome",
-      "alt": "Glasses of sparkling wine raised for a toast",
-      "layout": "behind"
-     }
     }
    },
    "pages": "one",
@@ -31618,16 +29964,6 @@
      "title": "Thanks",
      "text": "Book a call with our events team.",
      "booking": true
-    },
-    "cover": {
-     "title": "Group booking / event inquiry",
-     "text": "Private events and group bookings.",
-     "button": "Start",
-     "photo": {
-      "name": "hospitality-group-booking-welcome",
-      "alt": "Glasses of sparkling wine raised for a toast",
-      "layout": "behind"
-     }
     }
    }
   },
@@ -31747,16 +30083,6 @@
     "end": {
      "title": "Request received",
      "text": "We'll send menu options and a quote."
-    },
-    "cover": {
-     "title": "Catering request",
-     "text": "Menus, guest counts and dietary needs.",
-     "button": "Start",
-     "photo": {
-      "name": "hospitality-catering-welcome",
-      "alt": "Small pastries on a platter",
-      "layout": "top"
-     }
     }
    },
    "pages": "one",
@@ -31841,16 +30167,6 @@
     "end": {
      "title": "Request received",
      "text": "We'll send menu options and a quote."
-    },
-    "cover": {
-     "title": "Catering request",
-     "text": "Menus, guest counts and dietary needs.",
-     "button": "Start",
-     "photo": {
-      "name": "hospitality-catering-welcome",
-      "alt": "Small pastries on a platter",
-      "layout": "top"
-     }
     }
    }
   },
@@ -31949,16 +30265,6 @@
     "end": {
      "title": "Thank you",
      "text": "We hope to welcome you back soon."
-    },
-    "cover": {
-     "title": "Guest feedback",
-     "text": "Ratings and comments after each stay.",
-     "button": "Start",
-     "photo": {
-      "name": "hospitality-guest-feedback-welcome",
-      "alt": "A quiet lobby with a bench",
-      "layout": "top"
-     }
     }
    },
    "pages": "one",
@@ -32021,16 +30327,6 @@
     "end": {
      "title": "Thank you",
      "text": "We hope to welcome you back soon."
-    },
-    "cover": {
-     "title": "Guest feedback",
-     "text": "Ratings and comments after each stay.",
-     "button": "Start",
-     "photo": {
-      "name": "hospitality-guest-feedback-welcome",
-      "alt": "A quiet lobby with a bench",
-      "layout": "top"
-     }
     }
    }
   },
@@ -32313,16 +30609,6 @@
     "end": {
      "title": "Request received",
      "text": "We'll confirm your table by text."
-    },
-    "cover": {
-     "title": "Reservation request",
-     "text": "Table requests for busy nights.",
-     "button": "Start",
-     "photo": {
-      "name": "hospitality-reservation-welcome",
-      "alt": "A set table in a warm restaurant",
-      "layout": "behind"
-     }
     }
    },
    "pages": "one",
@@ -32389,16 +30675,6 @@
     "end": {
      "title": "Request received",
      "text": "We'll confirm your table by text."
-    },
-    "cover": {
-     "title": "Reservation request",
-     "text": "Table requests for busy nights.",
-     "button": "Start",
-     "photo": {
-      "name": "hospitality-reservation-welcome",
-      "alt": "A set table in a warm restaurant",
-      "layout": "behind"
-     }
     }
    }
   },
@@ -32514,16 +30790,6 @@
     "end": {
      "title": "You're registered",
      "text": "Your ticket is on its way by email."
-    },
-    "cover": {
-     "title": "Event registration",
-     "text": "Tickets, roles and dietary needs in one form.",
-     "button": "Start",
-     "photo": {
-      "name": "events-registration-welcome",
-      "alt": "A crowd under stage lights",
-      "layout": "behind"
-     }
     }
    },
    "pages": "one",
@@ -32605,16 +30871,6 @@
     "end": {
      "title": "You're registered",
      "text": "Your ticket is on its way by email."
-    },
-    "cover": {
-     "title": "Event registration",
-     "text": "Tickets, roles and dietary needs in one form.",
-     "button": "Start",
-     "photo": {
-      "name": "events-registration-welcome",
-      "alt": "A crowd under stage lights",
-      "layout": "behind"
-     }
     }
    }
   },
@@ -32741,16 +30997,6 @@
     "end": {
      "title": "Thanks for submitting",
      "text": "We'll announce speakers by email."
-    },
-    "cover": {
-     "title": "Speaker application",
-     "text": "A call for papers with abstracts and video.",
-     "button": "Start",
-     "photo": {
-      "name": "events-speaker-application-welcome",
-      "alt": "A microphone on an empty stage",
-      "layout": "behind"
-     }
     }
    },
    "pages": "multi",
@@ -32839,16 +31085,6 @@
     "end": {
      "title": "Thanks for submitting",
      "text": "We'll announce speakers by email."
-    },
-    "cover": {
-     "title": "Speaker application",
-     "text": "A call for papers with abstracts and video.",
-     "button": "Start",
-     "photo": {
-      "name": "events-speaker-application-welcome",
-      "alt": "A microphone on an empty stage",
-      "layout": "behind"
-     }
     }
    }
   },
@@ -32963,16 +31199,6 @@
      "title": "Thanks",
      "text": "Book a call with our partnerships team.",
      "booking": true
-    },
-    "cover": {
-     "title": "Sponsor inquiry",
-     "text": "Qualify sponsors by level and goals.",
-     "button": "Start",
-     "photo": {
-      "name": "events-sponsor-inquiry-welcome",
-      "alt": "A conference hall with stage lights",
-      "layout": "right"
-     }
     }
    },
    "pages": "one",
@@ -33050,16 +31276,6 @@
      "title": "Thanks",
      "text": "Book a call with our partnerships team.",
      "booking": true
-    },
-    "cover": {
-     "title": "Sponsor inquiry",
-     "text": "Qualify sponsors by level and goals.",
-     "button": "Start",
-     "photo": {
-      "name": "events-sponsor-inquiry-welcome",
-      "alt": "A conference hall with stage lights",
-      "layout": "right"
-     }
     }
    }
   },
@@ -33162,16 +31378,6 @@
     "end": {
      "title": "You're signed up",
      "text": "We'll send your exhibitor kit."
-    },
-    "cover": {
-     "title": "Exhibitor sign-up",
-     "text": "Booth size, power and contacts.",
-     "button": "Start",
-     "photo": {
-      "name": "events-exhibitor-welcome",
-      "alt": "A large hall with rows of seats",
-      "layout": "behind"
-     }
     }
    },
    "pages": "one",
@@ -33242,16 +31448,6 @@
     "end": {
      "title": "You're signed up",
      "text": "We'll send your exhibitor kit."
-    },
-    "cover": {
-     "title": "Exhibitor sign-up",
-     "text": "Booth size, power and contacts.",
-     "button": "Start",
-     "photo": {
-      "name": "events-exhibitor-welcome",
-      "alt": "A large hall with rows of seats",
-      "layout": "behind"
-     }
     }
    }
   },
@@ -33347,16 +31543,6 @@
     "end": {
      "title": "Thank you",
      "text": "See you next time."
-    },
-    "cover": {
-     "title": "Post-event survey",
-     "text": "What worked and what to change next time.",
-     "button": "Start",
-     "photo": {
-      "name": "events-post-event-welcome",
-      "alt": "Stage lights at a concert",
-      "layout": "top"
-     }
     }
    },
    "pages": "one",
@@ -33418,16 +31604,6 @@
     "end": {
      "title": "Thank you",
      "text": "See you next time."
-    },
-    "cover": {
-     "title": "Post-event survey",
-     "text": "What worked and what to change next time.",
-     "button": "Start",
-     "photo": {
-      "name": "events-post-event-welcome",
-      "alt": "Stage lights at a concert",
-      "layout": "top"
-     }
     }
    }
   },
@@ -33537,16 +31713,6 @@
     "end": {
      "title": "Thanks for volunteering",
      "text": "We'll send your schedule a week before."
-    },
-    "cover": {
-     "title": "Volunteer sign-up",
-     "text": "Shifts, skills and shirt sizes.",
-     "button": "Start",
-     "photo": {
-      "name": "events-volunteer-welcome",
-      "alt": "A volunteer in an orange vest",
-      "layout": "right"
-     }
     }
    },
    "pages": "one",
@@ -33625,16 +31791,6 @@
     "end": {
      "title": "Thanks for volunteering",
      "text": "We'll send your schedule a week before."
-    },
-    "cover": {
-     "title": "Volunteer sign-up",
-     "text": "Shifts, skills and shirt sizes.",
-     "button": "Start",
-     "photo": {
-      "name": "events-volunteer-welcome",
-      "alt": "A volunteer in an orange vest",
-      "layout": "right"
-     }
     }
    }
   },
@@ -33737,16 +31893,6 @@
      "title": "Thanks",
      "text": "Pick a slot at the event.",
      "booking": true
-    },
-    "cover": {
-     "title": "Meeting request at event",
-     "text": "Book meetings at a conference.",
-     "button": "Start",
-     "photo": {
-      "name": "events-meeting-request-welcome",
-      "alt": "An empty meeting room with a long table",
-      "layout": "left"
-     }
     }
    },
    "pages": "one",
@@ -33810,16 +31956,6 @@
      "title": "Thanks",
      "text": "Pick a slot at the event.",
      "booking": true
-    },
-    "cover": {
-     "title": "Meeting request at event",
-     "text": "Book meetings at a conference.",
-     "button": "Start",
-     "photo": {
-      "name": "events-meeting-request-welcome",
-      "alt": "An empty meeting room with a long table",
-      "layout": "left"
-     }
     }
    }
   },
@@ -34046,16 +32182,6 @@
     "end": {
      "title": "Thank you",
      "text": "Our volunteer team will be in touch."
-    },
-    "cover": {
-     "title": "Volunteer application",
-     "text": "Recruit and screen volunteers.",
-     "button": "Start",
-     "photo": {
-      "name": "nonprofit-volunteer-welcome",
-      "alt": "A woman reading to a child",
-      "layout": "left"
-     }
     }
    },
    "pages": "multi",
@@ -34271,16 +32397,6 @@
     "end": {
      "title": "Thank you",
      "text": "Our volunteer team will be in touch."
-    },
-    "cover": {
-     "title": "Volunteer application",
-     "text": "Recruit and screen volunteers.",
-     "button": "Start",
-     "photo": {
-      "name": "nonprofit-volunteer-welcome",
-      "alt": "A woman reading to a child",
-      "layout": "left"
-     }
     }
    }
   },
@@ -34382,16 +32498,6 @@
     "end": {
      "title": "Thank you for your pledge",
      "text": "We'll send a receipt and how to complete your gift."
-    },
-    "cover": {
-     "title": "Donation pledge",
-     "text": "Pledges with amount and dedication.",
-     "button": "Start",
-     "photo": {
-      "name": "nonprofit-donation-pledge-welcome",
-      "alt": "A yellow donations bucket",
-      "layout": "top"
-     }
     }
    },
    "pages": "one",
@@ -34460,16 +32566,6 @@
     "end": {
      "title": "Thank you for your pledge",
      "text": "We'll send a receipt and how to complete your gift."
-    },
-    "cover": {
-     "title": "Donation pledge",
-     "text": "Pledges with amount and dedication.",
-     "button": "Start",
-     "photo": {
-      "name": "nonprofit-donation-pledge-welcome",
-      "alt": "A yellow donations bucket",
-      "layout": "top"
-     }
     }
    }
   },
@@ -34797,12 +32893,7 @@
     "cover": {
      "title": "Grant application",
      "text": "About 20 minutes. Have your budget and latest financial statement ready.",
-     "button": "Start",
-     "photo": {
-      "name": "nonprofit-grant-application-welcome",
-      "alt": "A field of sunflowers",
-      "layout": "right"
-     }
+     "button": "Start"
     },
     "resume": true,
     "copy": true
@@ -35125,12 +33216,7 @@
     "cover": {
      "title": "Grant application",
      "text": "About 20 minutes. Have your budget and latest financial statement ready.",
-     "button": "Start",
-     "photo": {
-      "name": "nonprofit-grant-application-welcome",
-      "alt": "A field of sunflowers",
-      "layout": "right"
-     }
+     "button": "Start"
     },
     "resume": true,
     "copy": true
@@ -35226,16 +33312,6 @@
     "end": {
      "title": "Received",
      "text": "A caseworker will contact you."
-    },
-    "cover": {
-     "title": "Program intake",
-     "text": "Enroll people in services.",
-     "button": "Start",
-     "photo": {
-      "name": "nonprofit-program-intake-welcome",
-      "alt": "A city street lined with parked cars",
-      "layout": "left"
-     }
     }
    },
    "pages": "one",
@@ -35295,16 +33371,6 @@
     "end": {
      "title": "Received",
      "text": "A caseworker will contact you."
-    },
-    "cover": {
-     "title": "Program intake",
-     "text": "Enroll people in services.",
-     "button": "Start",
-     "photo": {
-      "name": "nonprofit-program-intake-welcome",
-      "alt": "A city street lined with parked cars",
-      "layout": "left"
-     }
     }
    }
   },
@@ -35415,16 +33481,6 @@
     "end": {
      "title": "Thanks for letting us know",
      "text": "We'll send details before the event."
-    },
-    "cover": {
-     "title": "Event RSVP",
-     "text": "Simple RSVPs with guests and dietary needs.",
-     "button": "Start",
-     "photo": {
-      "name": "nonprofit-event-rsvp-welcome",
-      "alt": "People gathered at an outdoor event",
-      "layout": "behind"
-     }
     }
    },
    "pages": "one",
@@ -35500,16 +33556,6 @@
     "end": {
      "title": "Thanks for letting us know",
      "text": "We'll send details before the event."
-    },
-    "cover": {
-     "title": "Event RSVP",
-     "text": "Simple RSVPs with guests and dietary needs.",
-     "button": "Start",
-     "photo": {
-      "name": "nonprofit-event-rsvp-welcome",
-      "alt": "People gathered at an outdoor event",
-      "layout": "behind"
-     }
     }
    }
   },
@@ -35799,12 +33845,7 @@
     "cover": {
      "title": "Job application",
      "text": "About 10 minutes. Have your resume ready.",
-     "button": "Start",
-     "photo": {
-      "name": "hr-job-application-welcome",
-      "alt": "Hands at a laptop with notes",
-      "layout": "right"
-     }
+     "button": "Start"
     },
     "resume": true,
     "copy": true
@@ -36092,12 +34133,7 @@
     "cover": {
      "title": "Job application",
      "text": "About 10 minutes. Have your resume ready.",
-     "button": "Start",
-     "photo": {
-      "name": "hr-job-application-welcome",
-      "alt": "Hands at a laptop with notes",
-      "layout": "right"
-     }
+     "button": "Start"
     },
     "resume": true,
     "copy": true
@@ -37998,16 +36034,6 @@
      "title": "Thanks",
      "text": "Book your free assessment.",
      "booking": true
-    },
-    "cover": {
-     "title": "IT assessment request",
-     "text": "Qualify businesses for managed IT.",
-     "button": "Start",
-     "photo": {
-      "name": "it-assessment-welcome",
-      "alt": "Close-up of a computer circuit board",
-      "layout": "right"
-     }
     }
    },
    "pages": "one",
@@ -38088,16 +36114,6 @@
      "title": "Thanks",
      "text": "Book your free assessment.",
      "booking": true
-    },
-    "cover": {
-     "title": "IT assessment request",
-     "text": "Qualify businesses for managed IT.",
-     "button": "Start",
-     "photo": {
-      "name": "it-assessment-welcome",
-      "alt": "Close-up of a computer circuit board",
-      "layout": "right"
-     }
     }
    }
   },
@@ -38448,16 +36464,6 @@
      ],
      "booking": true
     },
-    "cover": {
-     "title": "Security readiness quiz",
-     "text": "A scored quiz that opens security conversations.",
-     "button": "Start",
-     "photo": {
-      "name": "it-security-quiz-welcome",
-      "alt": "An old padlock on a green door",
-      "layout": "behind"
-     }
-    },
     "one": true
    },
    "pages": "multi",
@@ -38575,16 +36581,6 @@
       }
      ],
      "booking": true
-    },
-    "cover": {
-     "title": "Security readiness quiz",
-     "text": "A scored quiz that opens security conversations.",
-     "button": "Start",
-     "photo": {
-      "name": "it-security-quiz-welcome",
-      "alt": "An old padlock on a green door",
-      "layout": "behind"
-     }
     }
    }
   },
@@ -38691,16 +36687,6 @@
      "title": "Thanks",
      "text": "Book a planning call.",
      "booking": true
-    },
-    "cover": {
-     "title": "Cloud migration intake",
-     "text": "Scope a move to the cloud.",
-     "button": "Start",
-     "photo": {
-      "name": "it-cloud-migration-welcome",
-      "alt": "A network cable plugged in",
-      "layout": "left"
-     }
     }
    },
    "pages": "one",
@@ -38770,16 +36756,6 @@
      "title": "Thanks",
      "text": "Book a planning call.",
      "booking": true
-    },
-    "cover": {
-     "title": "Cloud migration intake",
-     "text": "Scope a move to the cloud.",
-     "button": "Start",
-     "photo": {
-      "name": "it-cloud-migration-welcome",
-      "alt": "A network cable plugged in",
-      "layout": "left"
-     }
     }
    }
   },
@@ -38928,16 +36904,6 @@
      "title": "Thanks, we have your photos",
      "text": "Pick a time for your consultation.",
      "booking": true
-    },
-    "cover": {
-     "title": "Hair color consultation",
-     "text": "Show us where your hair is now and where you want it to go.",
-     "button": "Start",
-     "photo": {
-      "name": "beauty-color-consultation-welcome",
-      "alt": "Chairs and mirrors in a hair salon",
-      "layout": "left"
-     }
     }
    },
    "pages": "one",
@@ -39044,16 +37010,6 @@
      "title": "Thanks, we have your photos",
      "text": "Pick a time for your consultation.",
      "booking": true
-    },
-    "cover": {
-     "title": "Hair color consultation",
-     "text": "Show us where your hair is now and where you want it to go.",
-     "button": "Start",
-     "photo": {
-      "name": "beauty-color-consultation-welcome",
-      "alt": "Chairs and mirrors in a hair salon",
-      "layout": "left"
-     }
     }
    }
   },
@@ -39251,16 +37207,6 @@
     "end": {
      "title": "Your date is on hold",
      "text": "We'll email your booking details within one business day."
-    },
-    "cover": {
-     "title": "Bridal hair and makeup",
-     "text": "Tell us about your day. You'll see a price before you pay the deposit.",
-     "button": "Start",
-     "photo": {
-      "name": "beauty-bridal-hair-makeup-welcome",
-      "alt": "A bride in her wedding dress",
-      "layout": "behind"
-     }
     }
    },
    "pages": "multi",
@@ -39408,16 +37354,6 @@
     "end": {
      "title": "Your date is on hold",
      "text": "We'll email your booking details within one business day."
-    },
-    "cover": {
-     "title": "Bridal hair and makeup",
-     "text": "Tell us about your day. You'll see a price before you pay the deposit.",
-     "button": "Start",
-     "photo": {
-      "name": "beauty-bridal-hair-makeup-welcome",
-      "alt": "A bride in her wedding dress",
-      "layout": "behind"
-     }
     }
    }
   },
@@ -39570,16 +37506,6 @@
      "title": "Choose your arrival time",
      "text": "Pick a time and we'll hold your treatment rooms.",
      "booking": true
-    },
-    "cover": {
-     "title": "Spa day booking",
-     "text": "Book spa packages for one guest or a group, with a live price.",
-     "button": "Start",
-     "photo": {
-      "name": "beauty-spa-day-welcome",
-      "alt": "Rolled towels, stones and candles at a spa",
-      "layout": "behind"
-     }
     }
    },
    "pages": "one",
@@ -39691,16 +37617,6 @@
      "title": "Choose your arrival time",
      "text": "Pick a time and we'll hold your treatment rooms.",
      "booking": true
-    },
-    "cover": {
-     "title": "Spa day booking",
-     "text": "Book spa packages for one guest or a group, with a live price.",
-     "button": "Start",
-     "photo": {
-      "name": "beauty-spa-day-welcome",
-      "alt": "Rolled towels, stones and candles at a spa",
-      "layout": "behind"
-     }
     }
    }
   },
@@ -39857,16 +37773,6 @@
      "title": "Pick a time",
      "text": "Choose a time for your massage.",
      "booking": true
-    },
-    "cover": {
-     "title": "Massage appointment",
-     "text": "Book massages with the type, pressure and health notes therapists need.",
-     "button": "Start",
-     "photo": {
-      "name": "beauty-massage-appointment-welcome",
-      "alt": "A woman relaxing during a massage",
-      "layout": "behind"
-     }
     }
    },
    "pages": "multi",
@@ -39980,16 +37886,6 @@
      "title": "Pick a time",
      "text": "Choose a time for your massage.",
      "booking": true
-    },
-    "cover": {
-     "title": "Massage appointment",
-     "text": "Book massages with the type, pressure and health notes therapists need.",
-     "button": "Start",
-     "photo": {
-      "name": "beauty-massage-appointment-welcome",
-      "alt": "A woman relaxing during a massage",
-      "layout": "behind"
-     }
     }
    }
   },
@@ -40147,16 +38043,6 @@
      "title": "Thanks, we'll review your idea",
      "text": "Book a consultation to talk through the design with an artist.",
      "booking": true
-    },
-    "cover": {
-     "title": "Tattoo consultation",
-     "text": "Collect the idea, placement and references before a tattoo consult.",
-     "button": "Start",
-     "photo": {
-      "name": "beauty-tattoo-consultation-welcome",
-      "alt": "A colorful tattoo on an arm",
-      "layout": "right"
-     }
     }
    },
    "pages": "multi",
@@ -40268,16 +38154,6 @@
      "title": "Thanks, we'll review your idea",
      "text": "Book a consultation to talk through the design with an artist.",
      "booking": true
-    },
-    "cover": {
-     "title": "Tattoo consultation",
-     "text": "Collect the idea, placement and references before a tattoo consult.",
-     "button": "Start",
-     "photo": {
-      "name": "beauty-tattoo-consultation-welcome",
-      "alt": "A colorful tattoo on an arm",
-      "layout": "right"
-     }
     }
    }
   },
@@ -40443,16 +38319,6 @@
     "end": {
      "title": "Request received",
      "text": "We'll text you to confirm your time. Please bring a photo ID."
-    },
-    "cover": {
-     "title": "Piercing appointment",
-     "text": "Book piercings with jewelry choice and an age check.",
-     "button": "Start",
-     "photo": {
-      "name": "beauty-piercing-appointment-welcome",
-      "alt": "An earring on an ear",
-      "layout": "behind"
-     }
     }
    },
    "pages": "multi",
@@ -40578,16 +38444,6 @@
     "end": {
      "title": "Request received",
      "text": "We'll text you to confirm your time. Please bring a photo ID."
-    },
-    "cover": {
-     "title": "Piercing appointment",
-     "text": "Book piercings with jewelry choice and an age check.",
-     "button": "Start",
-     "photo": {
-      "name": "beauty-piercing-appointment-welcome",
-      "alt": "An earring on an ear",
-      "layout": "behind"
-     }
     }
    }
   },
@@ -40765,16 +38621,6 @@
     "end": {
      "title": "Request received",
      "text": "We'll call to confirm a time. If your pet needs urgent care, please call us now."
-    },
-    "cover": {
-     "title": "Vet appointment request",
-     "text": "Let pet owners ask for a visit with the reason and records up front.",
-     "button": "Start",
-     "photo": {
-      "name": "pets-vet-appointment-welcome",
-      "alt": "A pug resting on a soft bed",
-      "layout": "right"
-     }
     }
    },
    "pages": "multi",
@@ -40913,16 +38759,6 @@
     "end": {
      "title": "Request received",
      "text": "We'll call to confirm a time. If your pet needs urgent care, please call us now."
-    },
-    "cover": {
-     "title": "Vet appointment request",
-     "text": "Let pet owners ask for a visit with the reason and records up front.",
-     "button": "Start",
-     "photo": {
-      "name": "pets-vet-appointment-welcome",
-      "alt": "A pug resting on a soft bed",
-      "layout": "right"
-     }
     }
    }
   },
@@ -41103,16 +38939,6 @@
      "title": "Pick a drop-off time",
      "text": "Choose a time. The final price depends on coat condition.",
      "booking": true
-    },
-    "cover": {
-     "title": "Grooming appointment",
-     "text": "Book grooms by size and service, with a price estimate.",
-     "button": "Start",
-     "photo": {
-      "name": "pets-grooming-welcome",
-      "alt": "A small dog being brushed",
-      "layout": "left"
-     }
     }
    },
    "pages": "multi",
@@ -41250,16 +39076,6 @@
      "title": "Pick a drop-off time",
      "text": "Choose a time. The final price depends on coat condition.",
      "booking": true
-    },
-    "cover": {
-     "title": "Grooming appointment",
-     "text": "Book grooms by size and service, with a price estimate.",
-     "button": "Start",
-     "photo": {
-      "name": "pets-grooming-welcome",
-      "alt": "A small dog being brushed",
-      "layout": "left"
-     }
     }
    }
   },
@@ -41428,16 +39244,6 @@
     "end": {
      "title": "Your stay is requested",
      "text": "We'll confirm your dates within one business day. The deposit goes toward your bill."
-    },
-    "cover": {
-     "title": "Pet boarding reservation",
-     "text": "Reserve boarding stays with vaccine records and a deposit.",
-     "button": "Start",
-     "photo": {
-      "name": "pets-boarding-welcome",
-      "alt": "A dog playing with a frisbee",
-      "layout": "right"
-     }
     }
    },
    "pages": "multi",
@@ -41562,16 +39368,6 @@
     "end": {
      "title": "Your stay is requested",
      "text": "We'll confirm your dates within one business day. The deposit goes toward your bill."
-    },
-    "cover": {
-     "title": "Pet boarding reservation",
-     "text": "Reserve boarding stays with vaccine records and a deposit.",
-     "button": "Start",
-     "photo": {
-      "name": "pets-boarding-welcome",
-      "alt": "A dog playing with a frisbee",
-      "layout": "right"
-     }
     }
    }
   },
@@ -46617,16 +44413,6 @@
     "end": {
      "title": "Thank you for your reply",
      "text": "We'll send the final details closer to the day."
-    },
-    "cover": {
-     "title": "Wedding RSVP",
-     "text": "Please reply by the date on your invitation.",
-     "button": "Start",
-     "photo": {
-      "name": "events-wedding-rsvp-welcome",
-      "alt": "A couple sitting by a lake at sunset",
-      "layout": "behind"
-     }
     }
    },
    "pages": "multi",
@@ -46765,16 +44551,6 @@
     "end": {
      "title": "Thank you for your reply",
      "text": "We'll send the final details closer to the day."
-    },
-    "cover": {
-     "title": "Wedding RSVP",
-     "text": "Please reply by the date on your invitation.",
-     "button": "Start",
-     "photo": {
-      "name": "events-wedding-rsvp-welcome",
-      "alt": "A couple sitting by a lake at sunset",
-      "layout": "behind"
-     }
     }
    }
   },
@@ -47121,12 +44897,7 @@
     "cover": {
      "title": "Tell us about your wedding",
      "text": "About 5 minutes. At the end, pick a time to talk with a planner.",
-     "button": "Start",
-     "photo": {
-      "name": "events-wedding-planner-inquiry-welcome",
-      "alt": "A wedding table with flowers",
-      "layout": "left"
-     }
+     "button": "Start"
     }
    },
    "pages": "multi",
@@ -47427,12 +45198,7 @@
     "cover": {
      "title": "Tell us about your wedding",
      "text": "About 5 minutes. At the end, pick a time to talk with a planner.",
-     "button": "Start",
-     "photo": {
-      "name": "events-wedding-planner-inquiry-welcome",
-      "alt": "A wedding table with flowers",
-      "layout": "left"
-     }
+     "button": "Start"
     }
    }
   },
@@ -47596,16 +45362,6 @@
     "end": {
      "title": "Application received",
      "text": "We review applications each week and send an invoice to approved vendors."
-    },
-    "cover": {
-     "title": "Wedding show exhibitor application",
-     "text": "Vendor applications for a bridal show, with booth and vendor type.",
-     "button": "Start",
-     "photo": {
-      "name": "events-wedding-show-exhibitor-welcome",
-      "alt": "A wedding bouquet on the grass",
-      "layout": "behind"
-     }
     }
    },
    "pages": "multi",
@@ -47726,16 +45482,6 @@
     "end": {
      "title": "Application received",
      "text": "We review applications each week and send an invoice to approved vendors."
-    },
-    "cover": {
-     "title": "Wedding show exhibitor application",
-     "text": "Vendor applications for a bridal show, with booth and vendor type.",
-     "button": "Start",
-     "photo": {
-      "name": "events-wedding-show-exhibitor-welcome",
-      "alt": "A wedding bouquet on the grass",
-      "layout": "behind"
-     }
     }
    }
   },
@@ -47869,13 +45615,6 @@
          "Terrace",
          "Private dining room",
          "The whole venue"
-        ],
-        "images": [
-         "events-venue-inquiry-spaces-you-d-like-to-see-0",
-         "events-venue-inquiry-spaces-you-d-like-to-see-1",
-         "events-venue-inquiry-spaces-you-d-like-to-see-2",
-         "events-venue-inquiry-spaces-you-d-like-to-see-3",
-         "events-venue-inquiry-spaces-you-d-like-to-see-4"
         ]
        },
        {
@@ -47913,16 +45652,6 @@
      "title": "Thanks for your inquiry",
      "text": "Book a tour or a call and we'll walk you through open dates.",
      "booking": true
-    },
-    "cover": {
-     "title": "Venue availability inquiry",
-     "text": "Dates, guest counts and spaces for weddings and private events.",
-     "button": "Start",
-     "photo": {
-      "name": "events-venue-inquiry-welcome",
-      "alt": "Warm string lights at dusk",
-      "layout": "right"
-     }
     }
    },
    "pages": "multi",
@@ -48009,13 +45738,6 @@
          "Terrace",
          "Private dining room",
          "The whole venue"
-        ],
-        "images": [
-         "events-venue-inquiry-spaces-you-d-like-to-see-0",
-         "events-venue-inquiry-spaces-you-d-like-to-see-1",
-         "events-venue-inquiry-spaces-you-d-like-to-see-2",
-         "events-venue-inquiry-spaces-you-d-like-to-see-3",
-         "events-venue-inquiry-spaces-you-d-like-to-see-4"
         ]
        },
        {
@@ -48053,16 +45775,6 @@
      "title": "Thanks for your inquiry",
      "text": "Book a tour or a call and we'll walk you through open dates.",
      "booking": true
-    },
-    "cover": {
-     "title": "Venue availability inquiry",
-     "text": "Dates, guest counts and spaces for weddings and private events.",
-     "button": "Start",
-     "photo": {
-      "name": "events-venue-inquiry-welcome",
-      "alt": "Warm string lights at dusk",
-      "layout": "right"
-     }
     }
    }
   },
@@ -48431,16 +46143,6 @@
     "end": {
      "title": "You're registered",
      "text": "Your receipt and tickets are on the way by email."
-    },
-    "cover": {
-     "title": "Conference registration with tickets",
-     "text": "Passes, add-ons and payment for a paid conference.",
-     "button": "Start",
-     "photo": {
-      "name": "events-conference-registration-welcome",
-      "alt": "People looking out over a city from a high window",
-      "layout": "behind"
-     }
     }
    },
    "pages": "multi",
@@ -48809,16 +46511,6 @@
     "end": {
      "title": "You're registered",
      "text": "Your receipt and tickets are on the way by email."
-    },
-    "cover": {
-     "title": "Conference registration with tickets",
-     "text": "Passes, add-ons and payment for a paid conference.",
-     "button": "Start",
-     "photo": {
-      "name": "events-conference-registration-welcome",
-      "alt": "People looking out over a city from a high window",
-      "layout": "behind"
-     }
     }
    }
   },
@@ -49100,17 +46792,7 @@
      "title": "Proposal received",
      "text": "Our program team will email decisions after the review closes."
     },
-    "copy": true,
-    "cover": {
-     "title": "Call for proposals",
-     "text": "Session proposals with track, format, takeaways and past talks.",
-     "button": "Start",
-     "photo": {
-      "name": "events-call-for-proposals-welcome",
-      "alt": "A performer on a lit stage",
-      "layout": "behind"
-     }
-    }
+    "copy": true
    },
    "pages": "multi",
    "alt": {
@@ -49378,17 +47060,7 @@
      "title": "Proposal received",
      "text": "Our program team will email decisions after the review closes."
     },
-    "copy": true,
-    "cover": {
-     "title": "Call for proposals",
-     "text": "Session proposals with track, format, takeaways and past talks.",
-     "button": "Start",
-     "photo": {
-      "name": "events-call-for-proposals-welcome",
-      "alt": "A performer on a lit stage",
-      "layout": "behind"
-     }
-    }
+    "copy": true
    }
   },
   {
@@ -49542,16 +47214,6 @@
     "end": {
      "title": "Thanks, you're all set",
      "text": "We'll send your speaker guide two weeks before the event."
-    },
-    "cover": {
-     "title": "Speaker details",
-     "text": "Bios, headshots, stage needs and travel from booked speakers.",
-     "button": "Start",
-     "photo": {
-      "name": "events-speaker-details-welcome",
-      "alt": "A lecture hall with a stage",
-      "layout": "behind"
-     }
     }
    },
    "pages": "multi",
@@ -49663,16 +47325,6 @@
     "end": {
      "title": "Thanks, you're all set",
      "text": "We'll send your speaker guide two weeks before the event."
-    },
-    "cover": {
-     "title": "Speaker details",
-     "text": "Bios, headshots, stage needs and travel from booked speakers.",
-     "button": "Start",
-     "photo": {
-      "name": "events-speaker-details-welcome",
-      "alt": "A lecture hall with a stage",
-      "layout": "behind"
-     }
     }
    }
   },
@@ -50115,16 +47767,6 @@
     "end": {
      "title": "You're in",
      "text": "We'll email your access link and a reminder the day before."
-    },
-    "cover": {
-     "title": "Virtual summit registration",
-     "text": "Sign people up for an online event and the sessions they want.",
-     "button": "Start",
-     "photo": {
-      "name": "events-virtual-summit-welcome",
-      "alt": "A dog on a video call screen",
-      "layout": "behind"
-     }
     }
    },
    "pages": "one",
@@ -50232,16 +47874,6 @@
     "end": {
      "title": "You're in",
      "text": "We'll email your access link and a reminder the day before."
-    },
-    "cover": {
-     "title": "Virtual summit registration",
-     "text": "Sign people up for an online event and the sessions they want.",
-     "button": "Start",
-     "photo": {
-      "name": "events-virtual-summit-welcome",
-      "alt": "A dog on a video call screen",
-      "layout": "behind"
-     }
     }
    }
   },
@@ -50359,16 +47991,6 @@
     "end": {
      "title": "Thanks for letting us know",
      "text": "We'll email any updates before the party."
-    },
-    "cover": {
-     "title": "Birthday party RSVP",
-     "text": "Replies, head counts and food needs for a birthday party.",
-     "button": "Start",
-     "photo": {
-      "name": "personal-birthday-rsvp-welcome",
-      "alt": "A birthday cake with candles",
-      "layout": "behind"
-     }
     }
    },
    "pages": "multi",
@@ -50448,16 +48070,6 @@
     "end": {
      "title": "Thanks for letting us know",
      "text": "We'll email any updates before the party."
-    },
-    "cover": {
-     "title": "Birthday party RSVP",
-     "text": "Replies, head counts and food needs for a birthday party.",
-     "button": "Start",
-     "photo": {
-      "name": "personal-birthday-rsvp-welcome",
-      "alt": "A birthday cake with candles",
-      "layout": "behind"
-     }
     }
    }
   },
@@ -50583,16 +48195,6 @@
     "end": {
      "title": "Thank you",
      "text": "We'll email the address and gift registry soon."
-    },
-    "cover": {
-     "title": "Baby shower RSVP",
-     "text": "Replies, guest counts and a few fun guesses for the parents-to-be.",
-     "button": "Start",
-     "photo": {
-      "name": "personal-baby-shower-welcome",
-      "alt": "Flowers and a gift box",
-      "layout": "behind"
-     }
     }
    },
    "pages": "one",
@@ -50684,16 +48286,6 @@
     "end": {
      "title": "Thank you",
      "text": "We'll email the address and gift registry soon."
-    },
-    "cover": {
-     "title": "Baby shower RSVP",
-     "text": "Replies, guest counts and a few fun guesses for the parents-to-be.",
-     "button": "Start",
-     "photo": {
-      "name": "personal-baby-shower-welcome",
-      "alt": "Flowers and a gift box",
-      "layout": "behind"
-     }
     }
    }
   },
@@ -50856,16 +48448,6 @@
     "end": {
      "title": "Thanks for registering",
      "text": "We'll email the schedule and a list of who's coming."
-    },
-    "cover": {
-     "title": "Reunion registration",
-     "text": "Class or family reunion sign-ups with events and dinner tickets.",
-     "button": "Start",
-     "photo": {
-      "name": "personal-reunion-welcome",
-      "alt": "A picnic basket on the grass",
-      "layout": "behind"
-     }
     }
    },
    "pages": "multi",
@@ -50981,16 +48563,6 @@
     "end": {
      "title": "Thanks for registering",
      "text": "We'll email the schedule and a list of who's coming."
-    },
-    "cover": {
-     "title": "Reunion registration",
-     "text": "Class or family reunion sign-ups with events and dinner tickets.",
-     "button": "Start",
-     "photo": {
-      "name": "personal-reunion-welcome",
-      "alt": "A picnic basket on the grass",
-      "layout": "behind"
-     }
     }
    }
   },
@@ -55867,16 +53439,6 @@
     "end": {
      "title": "Thank you",
      "text": "Your answers help us make the next order better."
-    },
-    "cover": {
-     "title": "Post-purchase survey",
-     "text": "Rate the order and delivery, and learn how buyers found you.",
-     "button": "Start",
-     "photo": {
-      "name": "ecommerce-post-purchase-welcome",
-      "alt": "A woman carrying shopping bags",
-      "layout": "top"
-     }
     }
    },
    "pages": "one",
@@ -55976,16 +53538,6 @@
     "end": {
      "title": "Thank you",
      "text": "Your answers help us make the next order better."
-    },
-    "cover": {
-     "title": "Post-purchase survey",
-     "text": "Rate the order and delivery, and learn how buyers found you.",
-     "button": "Start",
-     "photo": {
-      "name": "ecommerce-post-purchase-welcome",
-      "alt": "A woman carrying shopping bags",
-      "layout": "top"
-     }
     }
    }
   },
@@ -56760,16 +54312,6 @@
     "end": {
      "title": "Thanks for the review",
      "text": "We'll let you know if we share it."
-    },
-    "cover": {
-     "title": "Tour review",
-     "text": "Collect reviews and photos from guests after each tour.",
-     "button": "Start",
-     "photo": {
-      "name": "hospitality-tour-review-welcome",
-      "alt": "A road through a tall forest",
-      "layout": "top"
-     }
     }
    },
    "pages": "multi",
@@ -56855,16 +54397,6 @@
     "end": {
      "title": "Thanks for the review",
      "text": "We'll let you know if we share it."
-    },
-    "cover": {
-     "title": "Tour review",
-     "text": "Collect reviews and photos from guests after each tour.",
-     "button": "Start",
-     "photo": {
-      "name": "hospitality-tour-review-welcome",
-      "alt": "A road through a tall forest",
-      "layout": "top"
-     }
     }
    }
   },
@@ -57387,16 +54919,6 @@
     "end": {
      "title": "Thank you",
      "text": "We share what we learn and what we'll change at the next family meeting."
-    },
-    "cover": {
-     "title": "Parent satisfaction survey",
-     "text": "Hear from families on teaching, safety and school updates.",
-     "button": "Start",
-     "photo": {
-      "name": "education-parent-survey-welcome",
-      "alt": "A school sports field",
-      "layout": "top"
-     }
     }
    },
    "pages": "one",
@@ -57481,16 +55003,6 @@
     "end": {
      "title": "Thank you",
      "text": "We share what we learn and what we'll change at the next family meeting."
-    },
-    "cover": {
-     "title": "Parent satisfaction survey",
-     "text": "Hear from families on teaching, safety and school updates.",
-     "button": "Start",
-     "photo": {
-      "name": "education-parent-survey-welcome",
-      "alt": "A school sports field",
-      "layout": "top"
-     }
     }
    }
   },
@@ -58662,16 +56174,6 @@
     "end": {
      "title": "Thank you",
      "text": "Your answers shape what we cover next."
-    },
-    "cover": {
-     "title": "Reader survey",
-     "text": "Learn who reads you, what they want more of and what they pay for.",
-     "button": "Start",
-     "photo": {
-      "name": "media-reader-survey-welcome",
-      "alt": "An open book beside a coffee",
-      "layout": "top"
-     }
     }
    },
    "pages": "multi",
@@ -58800,16 +56302,6 @@
     "end": {
      "title": "Thank you",
      "text": "Your answers shape what we cover next."
-    },
-    "cover": {
-     "title": "Reader survey",
-     "text": "Learn who reads you, what they want more of and what they pay for.",
-     "button": "Start",
-     "photo": {
-      "name": "media-reader-survey-welcome",
-      "alt": "An open book beside a coffee",
-      "layout": "top"
-     }
     }
    }
   },
@@ -58948,16 +56440,6 @@
     "end": {
      "title": "Thank you",
      "text": "See you next time."
-    },
-    "cover": {
-     "title": "In-store shopper survey",
-     "text": "Ask shoppers why they came in and how the visit went.",
-     "button": "Start",
-     "photo": {
-      "name": "retail-shopper-survey-welcome",
-      "alt": "A shopper browsing a bookstore",
-      "layout": "top"
-     }
     }
    },
    "pages": "one",
@@ -59061,16 +56543,6 @@
     "end": {
      "title": "Thank you",
      "text": "See you next time."
-    },
-    "cover": {
-     "title": "In-store shopper survey",
-     "text": "Ask shoppers why they came in and how the visit went.",
-     "button": "Start",
-     "photo": {
-      "name": "retail-shopper-survey-welcome",
-      "alt": "A shopper browsing a bookstore",
-      "layout": "top"
-     }
     }
    }
   },
@@ -59188,16 +56660,6 @@
     "end": {
      "title": "Thanks for voting",
      "text": "The winning dishes join the menu next season."
-    },
-    "cover": {
-     "title": "New menu vote",
-     "text": "Let guests vote on dishes before they join the menu.",
-     "button": "Start",
-     "photo": {
-      "name": "food-menu-vote-welcome",
-      "alt": "A cafe menu on a chalkboard",
-      "layout": "top"
-     }
     }
    },
    "pages": "one",
@@ -59277,16 +56739,6 @@
     "end": {
      "title": "Thanks for voting",
      "text": "The winning dishes join the menu next season."
-    },
-    "cover": {
-     "title": "New menu vote",
-     "text": "Let guests vote on dishes before they join the menu.",
-     "button": "Start",
-     "photo": {
-      "name": "food-menu-vote-welcome",
-      "alt": "A cafe menu on a chalkboard",
-      "layout": "top"
-     }
     }
    }
   },
@@ -61959,16 +59411,6 @@
     "end": {
      "title": "Welcome to your plan",
      "text": "We'll email your schedule and the date of your first visit."
-    },
-    "cover": {
-     "title": "Recurring cleaning plan",
-     "text": "Sign clients up for weekly, biweekly or monthly cleanings.",
-     "button": "Start",
-     "photo": {
-      "name": "construction-cleaning-plan-welcome",
-      "alt": "A tidy sofa with cushions",
-      "layout": "top"
-     }
     }
    },
    "pages": "multi",
@@ -62083,16 +59525,6 @@
     "end": {
      "title": "Welcome to your plan",
      "text": "We'll email your schedule and the date of your first visit."
-    },
-    "cover": {
-     "title": "Recurring cleaning plan",
-     "text": "Sign clients up for weekly, biweekly or monthly cleanings.",
-     "button": "Start",
-     "photo": {
-      "name": "construction-cleaning-plan-welcome",
-      "alt": "A tidy sofa with cushions",
-      "layout": "top"
-     }
     }
    }
   },
@@ -63044,16 +60476,6 @@
     "end": {
      "title": "Welcome to the plan",
      "text": "We'll call to book your first visit."
-    },
-    "cover": {
-     "title": "HVAC maintenance plan",
-     "text": "Sell yearly comfort plans with the price and payment in one form.",
-     "button": "Start",
-     "photo": {
-      "name": "construction-hvac-maintenance-plan-welcome",
-      "alt": "Ventilation grilles on a wall",
-      "layout": "top"
-     }
     }
    },
    "pages": "multi",
@@ -63161,16 +60583,6 @@
     "end": {
      "title": "Welcome to the plan",
      "text": "We'll call to book your first visit."
-    },
-    "cover": {
-     "title": "HVAC maintenance plan",
-     "text": "Sell yearly comfort plans with the price and payment in one form.",
-     "button": "Start",
-     "photo": {
-      "name": "construction-hvac-maintenance-plan-welcome",
-      "alt": "Ventilation grilles on a wall",
-      "layout": "top"
-     }
     }
    }
   },
@@ -64147,16 +61559,6 @@
      "title": "Thanks",
      "text": "Pick a time for your inspection.",
      "booking": true
-    },
-    "cover": {
-     "title": "Sewer camera inspection",
-     "text": "Book sewer line camera inspections for owners and buyers.",
-     "button": "Start",
-     "photo": {
-      "name": "construction-sewer-camera-inspection-welcome",
-      "alt": "Pipes running along a wall",
-      "layout": "left"
-     }
     }
    },
    "pages": "multi",
@@ -64265,16 +61667,6 @@
      "title": "Thanks",
      "text": "Pick a time for your inspection.",
      "booking": true
-    },
-    "cover": {
-     "title": "Sewer camera inspection",
-     "text": "Book sewer line camera inspections for owners and buyers.",
-     "button": "Start",
-     "photo": {
-      "name": "construction-sewer-camera-inspection-welcome",
-      "alt": "Pipes running along a wall",
-      "layout": "left"
-     }
     }
    }
   },
@@ -64640,16 +62032,6 @@
      "title": "Request received",
      "text": "Pick a time for your free roof inspection.",
      "booking": true
-    },
-    "cover": {
-     "title": "Roof inspection request",
-     "text": "Book roof inspections after storms, leaks or a home sale.",
-     "button": "Start",
-     "photo": {
-      "name": "construction-roof-inspection-welcome",
-      "alt": "A house with a dark pitched roof",
-      "layout": "left"
-     }
     }
    },
    "pages": "multi",
@@ -64769,16 +62151,6 @@
      "title": "Request received",
      "text": "Pick a time for your free roof inspection.",
      "booking": true
-    },
-    "cover": {
-     "title": "Roof inspection request",
-     "text": "Book roof inspections after storms, leaks or a home sale.",
-     "button": "Start",
-     "photo": {
-      "name": "construction-roof-inspection-welcome",
-      "alt": "A house with a dark pitched roof",
-      "layout": "left"
-     }
     }
    }
   },
@@ -65715,16 +63087,6 @@
     "end": {
      "title": "You're on the schedule",
      "text": "We'll confirm your first visit by email."
-    },
-    "cover": {
-     "title": "Lawn care plan",
-     "text": "Price and start a mowing plan by lawn size and visits.",
-     "button": "Start",
-     "photo": {
-      "name": "construction-lawn-care-plan-welcome",
-      "alt": "Sneakers on a green lawn",
-      "layout": "top"
-     }
     }
    },
    "pages": "multi",
@@ -65847,16 +63209,6 @@
     "end": {
      "title": "You're on the schedule",
      "text": "We'll confirm your first visit by email."
-    },
-    "cover": {
-     "title": "Lawn care plan",
-     "text": "Price and start a mowing plan by lawn size and visits.",
-     "button": "Start",
-     "photo": {
-      "name": "construction-lawn-care-plan-welcome",
-      "alt": "Sneakers on a green lawn",
-      "layout": "top"
-     }
     }
    }
   },
@@ -67901,16 +65253,6 @@
      "title": "Thanks",
      "text": "Pick a time for your free inspection.",
      "booking": true
-    },
-    "cover": {
-     "title": "Free pest inspection",
-     "text": "Book pest inspections with the pest, place and timing.",
-     "button": "Start",
-     "photo": {
-      "name": "construction-pest-inspection-welcome",
-      "alt": "A window box on a blue house",
-      "layout": "right"
-     }
     }
    },
    "pages": "multi",
@@ -68020,16 +65362,6 @@
      "title": "Thanks",
      "text": "Pick a time for your free inspection.",
      "booking": true
-    },
-    "cover": {
-     "title": "Free pest inspection",
-     "text": "Book pest inspections with the pest, place and timing.",
-     "button": "Start",
-     "photo": {
-      "name": "construction-pest-inspection-welcome",
-      "alt": "A window box on a blue house",
-      "layout": "right"
-     }
     }
    }
   },
@@ -68192,16 +65524,6 @@
     "end": {
      "title": "Your plan is set",
      "text": "We'll call to book your first treatment."
-    },
-    "cover": {
-     "title": "Pest control plan",
-     "text": "Price a year of pest control by home size and visits.",
-     "button": "Start",
-     "photo": {
-      "name": "construction-pest-control-plan-welcome",
-      "alt": "Watering a garden with a hose",
-      "layout": "top"
-     }
     }
    },
    "pages": "multi",
@@ -68321,16 +65643,6 @@
     "end": {
      "title": "Your plan is set",
      "text": "We'll call to book your first treatment."
-    },
-    "cover": {
-     "title": "Pest control plan",
-     "text": "Price a year of pest control by home size and visits.",
-     "button": "Start",
-     "photo": {
-      "name": "construction-pest-control-plan-welcome",
-      "alt": "Watering a garden with a hose",
-      "layout": "top"
-     }
     }
    }
   },
@@ -78740,16 +76052,6 @@
     "end": {
      "title": "Thanks, we're ready to start",
      "text": "We'll send the first invoice and a kickoff time."
-    },
-    "cover": {
-     "title": "Client contract sign-off",
-     "text": "Check that the details match our proposal, then sign to start the project.",
-     "button": "Start",
-     "photo": {
-      "name": "creative-contract-signoff-welcome",
-      "alt": "Someone signing a document",
-      "layout": "right"
-     }
     }
    },
    "pages": "one",
@@ -78857,16 +76159,6 @@
     "end": {
      "title": "Thanks, we're ready to start",
      "text": "We'll send the first invoice and a kickoff time."
-    },
-    "cover": {
-     "title": "Client contract sign-off",
-     "text": "Check that the details match our proposal, then sign to start the project.",
-     "button": "Start",
-     "photo": {
-      "name": "creative-contract-signoff-welcome",
-      "alt": "Someone signing a document",
-      "layout": "right"
-     }
     }
    }
   },
@@ -79541,16 +76833,6 @@
     "end": {
      "title": "Thanks, you're signed in",
      "text": "Bring your ID on the day. A copy of the waiver is in your email."
-    },
-    "cover": {
-     "title": "Event participation waiver",
-     "text": "Everyone taking part signs before the event. A parent signs for anyone under 18.",
-     "button": "Start",
-     "photo": {
-      "name": "events-event-waiver-welcome",
-      "alt": "A crowd at an outdoor festival",
-      "layout": "behind"
-     }
     }
    },
    "pages": "one",
@@ -79655,16 +76937,6 @@
     "end": {
      "title": "Thanks, you're signed in",
      "text": "Bring your ID on the day. A copy of the waiver is in your email."
-    },
-    "cover": {
-     "title": "Event participation waiver",
-     "text": "Everyone taking part signs before the event. A parent signs for anyone under 18.",
-     "button": "Start",
-     "photo": {
-      "name": "events-event-waiver-welcome",
-      "alt": "A crowd at an outdoor festival",
-      "layout": "behind"
-     }
     }
    }
   },
@@ -81245,16 +78517,6 @@
     "end": {
      "title": "Request received",
      "text": "We'll email you to confirm before the account closes."
-    },
-    "cover": {
-     "title": "Account closure request",
-     "text": "Only an account owner can close an account. We'll confirm by email before anything is deleted.",
-     "button": "Start",
-     "photo": {
-      "name": "saas-account-closure-welcome",
-      "alt": "A hand on a keyboard",
-      "layout": "left"
-     }
     }
    },
    "pages": "multi",
@@ -81363,16 +78625,6 @@
     "end": {
      "title": "Request received",
      "text": "We'll email you to confirm before the account closes."
-    },
-    "cover": {
-     "title": "Account closure request",
-     "text": "Only an account owner can close an account. We'll confirm by email before anything is deleted.",
-     "button": "Start",
-     "photo": {
-      "name": "saas-account-closure-welcome",
-      "alt": "A hand on a keyboard",
-      "layout": "left"
-     }
     }
    }
   },
@@ -89851,16 +87103,6 @@
      ],
      "booking": true
     },
-    "cover": {
-     "title": "Leadership style quiz",
-     "text": "Five quick questions about how you lead. There are no wrong answers.",
-     "button": "Start",
-     "photo": {
-      "name": "coaching-leadership-style-quiz-welcome",
-      "alt": "A leader talking with a team",
-      "layout": "behind"
-     }
-    },
     "one": true
    },
    "pages": "multi",
@@ -90015,16 +87257,6 @@
       }
      ],
      "booking": true
-    },
-    "cover": {
-     "title": "Leadership style quiz",
-     "text": "Five quick questions about how you lead. There are no wrong answers.",
-     "button": "Start",
-     "photo": {
-      "name": "coaching-leadership-style-quiz-welcome",
-      "alt": "A leader talking with a team",
-      "layout": "behind"
-     }
     }
    }
   },
@@ -90219,16 +87451,6 @@
       }
      ],
      "booking": true
-    },
-    "cover": {
-     "title": "Workout style quiz",
-     "text": "Answer five questions and we'll match you with the classes that suit you.",
-     "button": "Start",
-     "photo": {
-      "name": "fitness-workout-style-quiz-welcome",
-      "alt": "A bright gym with equipment",
-      "layout": "behind"
-     }
     }
    },
    "pages": "multi",
@@ -90375,16 +87597,6 @@
       }
      ],
      "booking": true
-    },
-    "cover": {
-     "title": "Workout style quiz",
-     "text": "Answer five questions and we'll match you with the classes that suit you.",
-     "button": "Start",
-     "photo": {
-      "name": "fitness-workout-style-quiz-welcome",
-      "alt": "A bright gym with equipment",
-      "layout": "behind"
-     }
     }
    }
   },
@@ -90576,16 +87788,6 @@
       }
      ]
     },
-    "cover": {
-     "title": "Culture fit quiz",
-     "text": "Six questions about how you like to work. There are no wrong answers.",
-     "button": "Start",
-     "photo": {
-      "name": "hr-culture-fit-quiz-welcome",
-      "alt": "A team working around a table",
-      "layout": "behind"
-     }
-    },
     "one": true
    },
    "pages": "multi",
@@ -90736,16 +87938,6 @@
        "text": "Your style differs from how our team works today. Read about each team before you apply."
       }
      ]
-    },
-    "cover": {
-     "title": "Culture fit quiz",
-     "text": "Six questions about how you like to work. There are no wrong answers.",
-     "button": "Start",
-     "photo": {
-      "name": "hr-culture-fit-quiz-welcome",
-      "alt": "A team working around a table",
-      "layout": "behind"
-     }
     }
    }
   },
@@ -90906,16 +88098,6 @@
       }
      ]
     },
-    "cover": {
-     "title": "Travel style quiz",
-     "text": "Five questions. Compare your result with the people you travel with.",
-     "button": "Start",
-     "photo": {
-      "name": "personal-travel-style-quiz-welcome",
-      "alt": "A stack of old suitcases",
-      "layout": "behind"
-     }
-    },
     "one": true
    },
    "pages": "multi",
@@ -91036,16 +88218,6 @@
        "text": "You travel to rest. A good view and a quiet day are all you need."
       }
      ]
-    },
-    "cover": {
-     "title": "Travel style quiz",
-     "text": "Five questions. Compare your result with the people you travel with.",
-     "button": "Start",
-     "photo": {
-      "name": "personal-travel-style-quiz-welcome",
-      "alt": "A stack of old suitcases",
-      "layout": "behind"
-     }
     }
    }
   },
@@ -91307,16 +88479,6 @@
      ],
      "booking": true
     },
-    "cover": {
-     "title": "Math placement quiz",
-     "text": "Eight questions. Work them out on paper, then pick the answer.",
-     "button": "Start",
-     "photo": {
-      "name": "education-math-placement-quiz-welcome",
-      "alt": "A blank chalkboard",
-      "layout": "behind"
-     }
-    },
     "one": true
    },
    "pages": "multi",
@@ -91531,16 +88693,6 @@
       }
      ],
      "booking": true
-    },
-    "cover": {
-     "title": "Math placement quiz",
-     "text": "Eight questions. Work them out on paper, then pick the answer.",
-     "button": "Start",
-     "photo": {
-      "name": "education-math-placement-quiz-welcome",
-      "alt": "A blank chalkboard",
-      "layout": "behind"
-     }
     }
    }
   },
@@ -91767,16 +88919,6 @@
       }
      ]
     },
-    "cover": {
-     "title": "English grammar quiz",
-     "text": "Eight questions. Pick the answer that is correct in standard English.",
-     "button": "Start",
-     "photo": {
-      "name": "education-grammar-quiz-welcome",
-      "alt": "A dictionary page up close",
-      "layout": "behind"
-     }
-    },
     "one": true
    },
    "pages": "multi",
@@ -91962,16 +89104,6 @@
        "text": "A beginner class will give you a strong start."
       }
      ]
-    },
-    "cover": {
-     "title": "English grammar quiz",
-     "text": "Eight questions. Pick the answer that is correct in standard English.",
-     "button": "Start",
-     "photo": {
-      "name": "education-grammar-quiz-welcome",
-      "alt": "A dictionary page up close",
-      "layout": "behind"
-     }
     }
    }
   },
@@ -92178,16 +89310,6 @@
      ],
      "booking": true
     },
-    "cover": {
-     "title": "Money basics quiz",
-     "text": "Six questions on saving, credit and investing.",
-     "button": "Start",
-     "photo": {
-      "name": "finance-money-basics-quiz-welcome",
-      "alt": "A pile of coins",
-      "layout": "behind"
-     }
-    },
     "one": true
    },
    "pages": "multi",
@@ -92350,16 +89472,6 @@
       }
      ],
      "booking": true
-    },
-    "cover": {
-     "title": "Money basics quiz",
-     "text": "Six questions on saving, credit and investing.",
-     "button": "Start",
-     "photo": {
-      "name": "finance-money-basics-quiz-welcome",
-      "alt": "A pile of coins",
-      "layout": "behind"
-     }
     }
    }
   },
@@ -92605,16 +89717,6 @@
      ],
      "booking": true
     },
-    "cover": {
-     "title": "Phishing awareness quiz",
-     "text": "Seven questions. See how well you spot the tricks attackers use.",
-     "button": "Start",
-     "photo": {
-      "name": "it-phishing-quiz-welcome",
-      "alt": "A laptop glowing in a dark room",
-      "layout": "behind"
-     }
-    },
     "one": true
    },
    "pages": "multi",
@@ -92815,16 +89917,6 @@
       }
      ],
      "booking": true
-    },
-    "cover": {
-     "title": "Phishing awareness quiz",
-     "text": "Seven questions. See how well you spot the tricks attackers use.",
-     "button": "Start",
-     "photo": {
-      "name": "it-phishing-quiz-welcome",
-      "alt": "A laptop glowing in a dark room",
-      "layout": "behind"
-     }
     }
    }
   },
@@ -93055,16 +90147,6 @@
       }
      ],
      "booking": true
-    },
-    "cover": {
-     "title": "Data maturity scorecard",
-     "text": "Six questions. Get a score and the next step for your team.",
-     "button": "Start",
-     "photo": {
-      "name": "saas-data-maturity-scorecard-welcome",
-      "alt": "Charts and a tablet on a desk",
-      "layout": "left"
-     }
     }
    },
    "pages": "multi",
@@ -93249,16 +90331,6 @@
       }
      ],
      "booking": true
-    },
-    "cover": {
-     "title": "Data maturity scorecard",
-     "text": "Six questions. Get a score and the next step for your team.",
-     "button": "Start",
-     "photo": {
-      "name": "saas-data-maturity-scorecard-welcome",
-      "alt": "Charts and a tablet on a desk",
-      "layout": "left"
-     }
     }
    }
   },
@@ -98411,16 +95483,6 @@
     "end": {
      "title": "Thanks, you're all set",
      "text": "Your coach will read this before your first session."
-    },
-    "cover": {
-     "title": "New client intake",
-     "text": "A few questions so our first session can start with you.",
-     "button": "Start",
-     "photo": {
-      "name": "coaching-new-client-intake-welcome",
-      "alt": "Someone writing in a journal",
-      "layout": "right"
-     }
     }
    },
    "pages": "multi",
@@ -98541,16 +95603,6 @@
     "end": {
      "title": "Thanks, you're all set",
      "text": "Your coach will read this before your first session."
-    },
-    "cover": {
-     "title": "New client intake",
-     "text": "A few questions so our first session can start with you.",
-     "button": "Start",
-     "photo": {
-      "name": "coaching-new-client-intake-welcome",
-      "alt": "Someone writing in a journal",
-      "layout": "right"
-     }
     }
    }
   },
@@ -98695,16 +95747,6 @@
      "title": "Thanks for applying",
      "text": "Pick a time for a short call to see if the program fits.",
      "booking": true
-    },
-    "cover": {
-     "title": "Coaching program application",
-     "text": "Tell us where you are and where you want to go. It takes about five minutes.",
-     "button": "Start",
-     "photo": {
-      "name": "coaching-program-application-welcome",
-      "alt": "Two people talking over coffee",
-      "layout": "right"
-     }
     }
    },
    "pages": "one",
@@ -98810,16 +95852,6 @@
      "title": "Thanks for applying",
      "text": "Pick a time for a short call to see if the program fits.",
      "booking": true
-    },
-    "cover": {
-     "title": "Coaching program application",
-     "text": "Tell us where you are and where you want to go. It takes about five minutes.",
-     "button": "Start",
-     "photo": {
-      "name": "coaching-program-application-welcome",
-      "alt": "Two people talking over coffee",
-      "layout": "right"
-     }
     }
    }
   },
@@ -98988,16 +96020,6 @@
     "end": {
      "title": "Thanks for the brief",
      "text": "We'll send a quote and a rough plan within two business days."
-    },
-    "cover": {
-     "title": "Video project brief",
-     "text": "Scope a video project: purpose, length, extras and deadline.",
-     "button": "Start",
-     "photo": {
-      "name": "creative-video-brief-welcome",
-      "alt": "Someone editing a video at a desk",
-      "layout": "right"
-     }
     }
    },
    "pages": "multi",
@@ -99122,16 +96144,6 @@
     "end": {
      "title": "Thanks for the brief",
      "text": "We'll send a quote and a rough plan within two business days."
-    },
-    "cover": {
-     "title": "Video project brief",
-     "text": "Scope a video project: purpose, length, extras and deadline.",
-     "button": "Start",
-     "photo": {
-      "name": "creative-video-brief-welcome",
-      "alt": "Someone editing a video at a desk",
-      "layout": "right"
-     }
     }
    }
   },
@@ -99289,16 +96301,6 @@
     "end": {
      "title": "Brief received",
      "text": "Your architect will review it before your first design meeting."
-    },
-    "cover": {
-     "title": "Home design brief",
-     "text": "Rooms, style and priorities for a new home or remodel.",
-     "button": "Start",
-     "photo": {
-      "name": "architecture-design-brief-welcome",
-      "alt": "A detailed floor plan drawing",
-      "layout": "left"
-     }
     }
    },
    "pages": "multi",
@@ -99415,16 +96417,6 @@
     "end": {
      "title": "Brief received",
      "text": "Your architect will review it before your first design meeting."
-    },
-    "cover": {
-     "title": "Home design brief",
-     "text": "Rooms, style and priorities for a new home or remodel.",
-     "button": "Start",
-     "photo": {
-      "name": "architecture-design-brief-welcome",
-      "alt": "A detailed floor plan drawing",
-      "layout": "left"
-     }
     }
    }
   },
@@ -99592,16 +96584,6 @@
      "title": "Thanks",
      "text": "Pick a time for a first call with our team.",
      "booking": true
-    },
-    "cover": {
-     "title": "Architecture project intake",
-     "text": "Qualify new projects by site, scope, budget and timing.",
-     "button": "Start",
-     "photo": {
-      "name": "architecture-project-intake-welcome",
-      "alt": "Notes on a clipboard",
-      "layout": "right"
-     }
     }
    },
    "pages": "multi",
@@ -99725,16 +96707,6 @@
      "title": "Thanks",
      "text": "Pick a time for a first call with our team.",
      "booking": true
-    },
-    "cover": {
-     "title": "Architecture project intake",
-     "text": "Qualify new projects by site, scope, budget and timing.",
-     "button": "Start",
-     "photo": {
-      "name": "architecture-project-intake-welcome",
-      "alt": "Notes on a clipboard",
-      "layout": "right"
-     }
     }
    }
   },
@@ -99874,16 +96846,6 @@
     "end": {
      "title": "Application received",
      "text": "Our editors review new contributors every two weeks."
-    },
-    "cover": {
-     "title": "Contributor application",
-     "text": "Find freelance writers by beat, samples and a first pitch.",
-     "button": "Start",
-     "photo": {
-      "name": "media-contributor-application-welcome",
-      "alt": "Someone writing in a notebook on the grass",
-      "layout": "right"
-     }
     }
    },
    "pages": "one",
@@ -99989,16 +96951,6 @@
     "end": {
      "title": "Application received",
      "text": "Our editors review new contributors every two weeks."
-    },
-    "cover": {
-     "title": "Contributor application",
-     "text": "Find freelance writers by beat, samples and a first pitch.",
-     "button": "Start",
-     "photo": {
-      "name": "media-contributor-application-welcome",
-      "alt": "Someone writing in a notebook on the grass",
-      "layout": "right"
-     }
     }
    }
   },
@@ -100152,16 +97104,6 @@
      "title": "Thanks for the brief",
      "text": "Book a call to plan the campaign with our ad team.",
      "booking": true
-    },
-    "cover": {
-     "title": "Advertiser brief",
-     "text": "Take sponsor briefs with goals, audience, run dates and budget.",
-     "button": "Start",
-     "photo": {
-      "name": "media-advertiser-brief-welcome",
-      "alt": "Bright billboards in a city at night",
-      "layout": "top"
-     }
     }
    },
    "pages": "multi",
@@ -100272,16 +97214,6 @@
      "title": "Thanks for the brief",
      "text": "Book a call to plan the campaign with our ad team.",
      "booking": true
-    },
-    "cover": {
-     "title": "Advertiser brief",
-     "text": "Take sponsor briefs with goals, audience, run dates and budget.",
-     "button": "Start",
-     "photo": {
-      "name": "media-advertiser-brief-welcome",
-      "alt": "Bright billboards in a city at night",
-      "layout": "top"
-     }
     }
    }
   },
@@ -100662,12 +97594,7 @@
     "cover": {
      "title": "Enroll your child",
      "text": "About 10 minutes. Have your child's doctor and immunization details ready.",
-     "button": "Start",
-     "photo": {
-      "name": "education-childcare-enrollment-welcome",
-      "alt": "Colorful wooden blocks",
-      "layout": "left"
-     }
+     "button": "Start"
     },
     "resume": true,
     "copy": true
@@ -101028,12 +97955,7 @@
     "cover": {
      "title": "Enroll your child",
      "text": "About 10 minutes. Have your child's doctor and immunization details ready.",
-     "button": "Start",
-     "photo": {
-      "name": "education-childcare-enrollment-welcome",
-      "alt": "Colorful wooden blocks",
-      "layout": "left"
-     }
+     "button": "Start"
     },
     "resume": true,
     "copy": true
@@ -101664,16 +98586,6 @@
     "end": {
      "title": "Intake complete",
      "text": "Thank you. We'll see you and your child at the visit."
-    },
-    "cover": {
-     "title": "Pediatric patient intake",
-     "text": "Health history for a new child patient, filled in by a parent.",
-     "button": "Start",
-     "photo": {
-      "name": "healthcare-pediatric-intake-welcome",
-      "alt": "Colored pencils in a row",
-      "layout": "left"
-     }
     }
    },
    "pages": "multi",
@@ -101780,16 +98692,6 @@
     "end": {
      "title": "Intake complete",
      "text": "Thank you. We'll see you and your child at the visit."
-    },
-    "cover": {
-     "title": "Pediatric patient intake",
-     "text": "Health history for a new child patient, filled in by a parent.",
-     "button": "Start",
-     "photo": {
-      "name": "healthcare-pediatric-intake-welcome",
-      "alt": "Colored pencils in a row",
-      "layout": "left"
-     }
     }
    }
   },
@@ -101955,16 +98857,6 @@
     "end": {
      "title": "Intake complete",
      "text": "Your therapist will review this before your first visit."
-    },
-    "cover": {
-     "title": "Physical therapy intake",
-     "text": "Pain, injury details and goals before the first therapy visit.",
-     "button": "Start",
-     "photo": {
-      "name": "healthcare-physical-therapy-intake-welcome",
-      "alt": "Someone stretching outdoors",
-      "layout": "right"
-     }
     }
    },
    "pages": "multi",
@@ -102091,16 +98983,6 @@
     "end": {
      "title": "Intake complete",
      "text": "Your therapist will review this before your first visit."
-    },
-    "cover": {
-     "title": "Physical therapy intake",
-     "text": "Pain, injury details and goals before the first therapy visit.",
-     "button": "Start",
-     "photo": {
-      "name": "healthcare-physical-therapy-intake-welcome",
-      "alt": "Someone stretching outdoors",
-      "layout": "right"
-     }
     }
    }
   },
@@ -108785,16 +105667,6 @@
     "end": {
      "title": "Thanks, your order is in",
      "text": "We'll confirm the details within one business day."
-    },
-    "cover": {
-     "title": "Custom cake order",
-     "text": "Tell us about your cake. We confirm every order within one business day.",
-     "button": "Start",
-     "photo": {
-      "name": "food-custom-cake-order-welcome",
-      "alt": "A slice of rainbow layer cake",
-      "layout": "top"
-     }
     }
    },
    "pages": "multi",
@@ -108967,16 +105839,6 @@
     "end": {
      "title": "Thanks, your order is in",
      "text": "We'll confirm the details within one business day."
-    },
-    "cover": {
-     "title": "Custom cake order",
-     "text": "Tell us about your cake. We confirm every order within one business day.",
-     "button": "Start",
-     "photo": {
-      "name": "food-custom-cake-order-welcome",
-      "alt": "A slice of rainbow layer cake",
-      "layout": "top"
-     }
     }
    }
   },
@@ -109173,16 +106035,6 @@
     "end": {
      "title": "Your date is on hold",
      "text": "We'll send your menu and final quote within one business day."
-    },
-    "cover": {
-     "title": "Catering price calculator",
-     "text": "Build your menu and see an estimate right away.",
-     "button": "Start",
-     "photo": {
-      "name": "food-catering-calculator-welcome",
-      "alt": "A breakfast spread with fruit and juice",
-      "layout": "top"
-     }
     }
    },
    "pages": "multi",
@@ -109332,16 +106184,6 @@
     "end": {
      "title": "Your date is on hold",
      "text": "We'll send your menu and final quote within one business day."
-    },
-    "cover": {
-     "title": "Catering price calculator",
-     "text": "Build your menu and see an estimate right away.",
-     "button": "Start",
-     "photo": {
-      "name": "food-catering-calculator-welcome",
-      "alt": "A breakfast spread with fruit and juice",
-      "layout": "top"
-     }
     }
    }
   },
@@ -109517,16 +106359,6 @@
     "end": {
      "title": "Thanks for your order",
      "text": "The gift card goes out within one business day. Your receipt is in your inbox."
-    },
-    "cover": {
-     "title": "Gift card order",
-     "text": "Sell restaurant gift cards by email or mail.",
-     "button": "Start",
-     "photo": {
-      "name": "food-gift-card-order-welcome",
-      "alt": "A greeting card and a pen",
-      "layout": "top"
-     }
     }
    },
    "pages": "multi",
@@ -109656,16 +106488,6 @@
     "end": {
      "title": "Thanks for your order",
      "text": "The gift card goes out within one business day. Your receipt is in your inbox."
-    },
-    "cover": {
-     "title": "Gift card order",
-     "text": "Sell restaurant gift cards by email or mail.",
-     "button": "Start",
-     "photo": {
-      "name": "food-gift-card-order-welcome",
-      "alt": "A greeting card and a pen",
-      "layout": "top"
-     }
     }
    }
   },
@@ -109814,16 +106636,6 @@
     "end": {
      "title": "Your item is on hold",
      "text": "We'll email your payment schedule and remind you before each payment."
-    },
-    "cover": {
-     "title": "Layaway plan",
-     "text": "Hold an item with a down payment and pay the rest over time.",
-     "button": "Start",
-     "photo": {
-      "name": "retail-layaway-plan-welcome",
-      "alt": "Someone carrying shopping bags",
-      "layout": "top"
-     }
     }
    },
    "pages": "multi",
@@ -109928,16 +106740,6 @@
     "end": {
      "title": "Your item is on hold",
      "text": "We'll email your payment schedule and remind you before each payment."
-    },
-    "cover": {
-     "title": "Layaway plan",
-     "text": "Hold an item with a down payment and pay the rest over time.",
-     "button": "Start",
-     "photo": {
-      "name": "retail-layaway-plan-welcome",
-      "alt": "Someone carrying shopping bags",
-      "layout": "top"
-     }
     }
    }
   },
@@ -110130,16 +106932,6 @@
     "end": {
      "title": "You're subscribed",
      "text": "We'll confirm your first delivery by email."
-    },
-    "cover": {
-     "title": "Flower subscription",
-     "text": "Fresh flowers on your schedule. Change or pause anytime.",
-     "button": "Start",
-     "photo": {
-      "name": "retail-flower-subscription-welcome",
-      "alt": "A bunch of colorful tulips",
-      "layout": "top"
-     }
     }
    },
    "pages": "multi",
@@ -110286,16 +107078,6 @@
     "end": {
      "title": "You're subscribed",
      "text": "We'll confirm your first delivery by email."
-    },
-    "cover": {
-     "title": "Flower subscription",
-     "text": "Fresh flowers on your schedule. Change or pause anytime.",
-     "button": "Start",
-     "photo": {
-      "name": "retail-flower-subscription-welcome",
-      "alt": "A bunch of colorful tulips",
-      "layout": "top"
-     }
     }
    }
   },
@@ -110450,16 +107232,6 @@
     "end": {
      "title": "Your subscription has started",
      "text": "Your first box ships within three business days."
-    },
-    "cover": {
-     "title": "Subscribe and save",
-     "text": "Pick your box and how often. Prepay for more boxes and save.",
-     "button": "Start",
-     "photo": {
-      "name": "ecommerce-subscribe-and-save-welcome",
-      "alt": "A cup of coffee with beans",
-      "layout": "top"
-     }
     }
    },
    "pages": "one",
@@ -110574,16 +107346,6 @@
     "end": {
      "title": "Your subscription has started",
      "text": "Your first box ships within three business days."
-    },
-    "cover": {
-     "title": "Subscribe and save",
-     "text": "Pick your box and how often. Prepay for more boxes and save.",
-     "button": "Start",
-     "photo": {
-      "name": "ecommerce-subscribe-and-save-welcome",
-      "alt": "A cup of coffee with beans",
-      "layout": "top"
-     }
     }
    }
   },
@@ -110770,16 +107532,6 @@
     "end": {
      "title": "Order request received",
      "text": "We'll send a proof and final price within one business day."
-    },
-    "cover": {
-     "title": "Custom merch order",
-     "text": "See your price as you go. Bigger orders cost less per item.",
-     "button": "Start",
-     "photo": {
-      "name": "ecommerce-custom-merch-order-welcome",
-      "alt": "Folded shirts and sunglasses",
-      "layout": "top"
-     }
     }
    },
    "pages": "multi",
@@ -110922,16 +107674,6 @@
     "end": {
      "title": "Order request received",
      "text": "We'll send a proof and final price within one business day."
-    },
-    "cover": {
-     "title": "Custom merch order",
-     "text": "See your price as you go. Bigger orders cost less per item.",
-     "button": "Start",
-     "photo": {
-      "name": "ecommerce-custom-merch-order-welcome",
-      "alt": "Folded shirts and sunglasses",
-      "layout": "top"
-     }
     }
    }
   },
