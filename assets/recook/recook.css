@@ -1,4 +1,4 @@
-/* The recook of the home page: Claritia's tokens and type, with people, moving drawings and more green.
+/* The home page: Claritia's tokens and type, with people, moving drawings and more green.
    Loaded after site.css, sample.css and sample-demo.css; every new class starts with rc-. */
 .rc-fig { width: 100%; aspect-ratio: 5 / 4; pointer-events: auto; --hairline-stroke: 1.7; --hairline-plate: #fff; --hairline-hi: #0b3d2b; --hairline-edge: #1f3d32; --hairline-mid: #55786a; --hairline-lo: #a3bfb3; }
 .rc-fig .sil.hi { fill: var(--green); }
@@ -252,3 +252,5 @@
   .rc-ask { padding-left: 15px; }
   .rc-ask__b { padding: 0 14px; }
 }
+.rc .site-footer__slot { display: none; }
+.rc-credit { margin: 16px 0 0; text-align: center; font-size: 13px; line-height: 20px; color: var(--meta); }

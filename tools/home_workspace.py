@@ -1,5 +1,5 @@
 """The "One workspace" section of the home page demo: four products, three cards each, and one drawn app window per card.
-Every window shows what the app does today (perceptric/claritia, main). tools/recook.py puts it on the page."""
+Every window shows what the app does today (perceptric/claritia, main). tools/home.py puts it on the page."""
 
 icon = lambda n: f'<svg class="i" aria-hidden="true"><use href="#{n}"/></svg>'
 lg = lambda n: f'<img class="rw-lg" src="/assets/logos/{n}" alt="" width="18" height="18" loading="lazy">'
@@ -71,7 +71,7 @@ form_ai = f'''<div class="rw-c rw-app">{bar("Tasting sign-up", tag("Draft", "x")
 <div class="rw-drop"><div class="rw-f rw-drag"><small>{icon("sp-grid")}Phone</small><span>555 0100</span></div></div>
 {at(1.55, "Save my seat", "rw-go")}</div></div></div>'''
 
-TOOLS = [("hubspot.svg", "HubSpot"), ("salesforce.svg", "Salesforce"), ("slack.svg", "Slack"), ("googlesheets.svg", "Google Sheets"), ("stripe.svg", "Stripe"), ("notion.svg", "Notion"), ("mailchimp.svg", "Mailchimp"), ("shopify.svg", "Shopify"), ("airtable.svg", "Airtable"), ("googleanalytics.svg", "Analytics"), ("wordpress.svg", "WordPress"), ("webflow.svg", "Webflow")]
+TOOLS = [("hubspot.svg", "HubSpot"), ("salesforce.svg", "Salesforce"), ("slack.svg", "Slack"), ("googlesheets.svg", "Sheets"), ("stripe.svg", "Stripe"), ("notion.svg", "Notion"), ("mailchimp.svg", "Mailchimp"), ("shopify.svg", "Shopify"), ("airtable.svg", "Airtable")]
 ON = {0: .8, 2: 1.1, 3: 1.4}
 form_tools = f'''<div class="rw-c rw-app">{bar("Integrations", "")}<div class="rw-find">{icon("sp-search")}Search 65 tools</div>
 <div class="rw-tools">{"".join(f'<div class="rw-toolc">{lg(f)}<b>{n}</b>' + (at(ON[k], icon("sp-check") + "On", "rw-on", "span") if k in ON else '<span class="rw-add">Connect</span>') + "</div>" for k, (f, n) in enumerate(TOOLS))}</div></div>
@@ -123,10 +123,10 @@ views = lambda on: '<p class="rw-tabs rw-tabs--v">' + "".join(f"<b>{t}</b>" if t
 visit_live = f'''<div class="rw-c rw-app">{bar("Visitors", '<span class="rw-livedot"></span>Live')}{views("Visitors")}
 <p class="rw-visit rw-visit--h"><span>Visitor</span><span class="rw-pg">Pages</span><span class="rw-src">Source</span><span>When</span></p>
 {visit(face("🚀"), "Elon Musk " + tag("Form"), "Tesla", "Pricing, Pricing, Pricing", lg("x.svg") + "X", "Now", 1, "is-new")}
-{visit(brand("openai.svg"), "OpenAI", "San Francisco, US", "Home, Pricing", lg("claude.svg") + "Claude", "1m", .2)}
+{visit(brand("openai.svg"), "OpenAI", "San Francisco", "Home, Pricing", lg("claude.svg") + "Claude", "1m", .2)}
 {visit(face("🥔"), "Turbo Potato", "Germany", "Blog", icon("sp-link") + "Direct", "4m", .3)}
-{visit(brand("claude.svg"), "Claude", "San Francisco, US", "Docs, Pricing", lg("openai.svg") + "ChatGPT", "6m", .4)}
-{visit(brand("amazon.svg"), "Amazon", "Seattle, US", "Integrations, Pricing", icon("sp-search") + "Search", "9m", .5)}
+{visit(brand("claude.svg"), "Claude", "San Francisco", "Docs, Pricing", lg("openai.svg") + "ChatGPT", "6m", .4)}
+{visit(brand("amazon.svg"), "Amazon", "Seattle", "Integrations, Pricing", icon("sp-search") + "Search", "9m", .5)}
 {visit(face("🦦"), "Sleepy Otter", "Canada", "Home", icon("sp-link") + "Direct", "12m", .6)}</div>'''
 
 step = lambda t, s, d, c="": at(d, f"<i></i><span><b>{t}</b><small>{s}</small></span>", f"rw-tl {c}")

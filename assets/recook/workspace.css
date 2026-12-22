@@ -1,5 +1,5 @@
-/* "One workspace" on the recook demo: product tabs, three cards on the left and a drawn app window on the right.
-   Built by tools/recook_workspace.py. Without JavaScript every card and window simply stacks. */
+/* "One workspace" on the home page: product tabs, three cards on the left and a drawn app window on the right.
+   Built by tools/home_workspace.py. Without JavaScript every card and window simply stacks. */
 .rc-ws { padding-bottom: 96px; }
 .rc-ws .sp-head { margin-bottom: 34px; }
 .rc-wbox { width: min(1320px, calc(100% - 48px)); margin: 0 auto; }
@@ -140,7 +140,9 @@
 .rw-add, .rw-on { grid-column: 1 / -1; display: flex; align-items: center; justify-content: center; gap: 5px; height: 28px; border-radius: 14px; font-size: 12.5px; font-weight: 500; background: var(--surface-2); color: #4d5a54; }
 .rw-on { background: var(--green-strong); color: #fff; }
 .rw-on .i { stroke-width: 2.6; }
-.rw-toast { right: 26px; bottom: 26px; }
+.rw--tools { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 18px; }
+.rw--tools .rw-app { width: 100%; height: auto; }
+.rw--tools .rw-toast { position: static; flex: none; }
 
 /* Workflow */
 .rw-flow { position: relative; display: grid; justify-items: center; align-content: center; height: 100%; }
@@ -229,15 +231,18 @@
 .rw-tl.is-on > i { background: var(--green); box-shadow: 0 0 0 4px var(--green-100); }
 .rw-form--v { position: absolute; right: 40px; top: 112px; width: 38%; border-radius: 18px; }
 .rw--name .rw-pill { left: 0; right: 0; bottom: 46px; width: max-content; margin: 0 auto; }
-.rw-app--s { height: auto; width: 60%; }
+.rw--act { top: -12px; }
+.rw-app--s { height: auto; }
+.rw-app--s .rw-bar { display: none; }
 .rw-acct { grid-template-columns: 34px minmax(0, 1fr) auto; min-height: 60px; }
 .rw-acct.is-on { background: var(--green-50); }
-.rw-menu { position: absolute; left: 32%; top: 306px; width: 232px; padding: 8px; }
+.rw-menu { position: absolute; left: 40px; top: 344px; width: 232px; padding: 8px; }
 .rw-menu p { display: flex; align-items: center; gap: 9px; padding: 10px; border-radius: 11px; font-weight: 500; color: var(--ink); }
 .rw .rw-menu__h { padding: 6px 10px; font-size: 12.5px; color: var(--meta); }
 .rw-menu .is-on { background: var(--green-strong); color: #fff; }
-.rw-flow--s { position: absolute; right: 34px; top: 335px; height: auto; }
-.rw-w--x { position: absolute; left: calc(32% + 232px); top: 363px; width: calc(68% - 490px); height: 2px; }
+.rw-flow--s { position: absolute; right: 40px; top: 370px; height: auto; }
+.rw-flow--s .rw-w { height: 15px; }
+.rw-w--x { position: absolute; left: 272px; top: 399px; width: calc(100% - 536px); height: 2px; }
 
 /* ---------- With JavaScript: one tab, one open card, one window ---------- */
 .js .rc-wp:not(.is-on) { display: none; }
@@ -301,10 +306,7 @@
 @container (max-width: 859px) {
   .rw .rw-wide { display: none; }
   .rw-art--a { left: 294px; right: 28px; width: auto; }
-  .rw--name .rw-pill, .rw-w--x { display: none; }
-  .rw-app--s { width: 78%; }
-  .rw-menu { left: 58px; top: 346px; }
-  .rw-flow--s { top: auto; bottom: 26px; }
+  .rw--name .rw-pill { display: none; }
 }
 @container (max-width: 620px) {
   .rw { padding: 18px; }
@@ -329,12 +331,12 @@
   .rw-split { grid-template-columns: minmax(0, 1fr); }
   .rw-side.rw-chat__b { display: none; }
   .rw-form { gap: 13px; padding: 18px; }
-  .rw--tools .rw-toolc:nth-child(n + 9) { display: none; }
+  .rw--tools .rw-toolc:nth-child(n + 7) { display: none; }
+  .rw--tools { gap: 12px; }
   .rw-add, .rw-on { height: 26px; }
   .rw-tools { grid-template-columns: 1fr 1fr; gap: 9px; padding: 12px; }
   .rw-toolc { padding: 9px 10px; }
   .rw-find { margin: 12px 12px 0; }
-  .rw-toast { left: 14px; right: 14px; bottom: 14px; }
   .rw-n { width: 150px; padding: 9px; gap: 8px; }
   .rw-n--s { width: 164px; }
   .rw-n > i { width: 28px; height: 28px; }
@@ -367,13 +369,13 @@
   .rw-visitc .rw-tl:nth-child(4) { display: none; }
   .rw-tl { padding-bottom: 12px; }
   .rw-form--v { left: 16px; right: 16px; top: auto; bottom: 16px; width: auto; }
-  .rw-app--s { width: 100%; }
-  .rw-app--s .rw-bar { display: none; }
-  .rw-app--s .rw-acct:nth-child(n + 6) { display: none; }
+  .rw--act { top: 0; }
+  .rw-w--x { display: none; }
   .rw-acct { min-height: 56px; }
-  .rw-menu { left: auto; right: 24px; top: 212px; width: 200px; }
+  .rw-menu { left: 18px; top: 298px; width: 190px; }
   .rw-menu p:last-child { display: none; }
-  .rw-flow--s { right: auto; left: 28px; bottom: 20px; }
+  .rw-flow--s { right: 18px; top: 400px; }
+  .rw-flow--s > :nth-child(n + 4) { display: none; }
 }
 @media (max-width: 1000px) {
   .js .rc-wi { border-radius: 24px; box-shadow: 0 0 0 1px var(--line); overflow: hidden; }
@@ -385,7 +387,8 @@
   .js .rc-wt { justify-content: flex-start; gap: 0; margin-bottom: 18px; }
   .rc-wt button { padding: 0 13px; font-size: 15px; gap: 0; }
   .rc-wt .i { display: none; }
-  .rc-st { height: 560px; margin: 0 8px 8px; }
+  .rc-st { margin: 0 8px 8px; }
   .rc-wi__h { padding: 0 16px; font-size: 18px; }
   .rc-wi__m p { padding-left: 16px; padding-right: 16px; }
 }
+@media (max-width: 660px) { .rc-st { height: 560px; } }

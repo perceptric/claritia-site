@@ -1,4 +1,4 @@
-/* The recook demo: draws the figures when they come near, types the prompts in the green band, sizes the green box to
+/* The home page: draws the figures when they come near, types the prompts in the green band, sizes the green box to
    the words in the headline, and lets one button stop everything that moves. */
 (function () {
   "use strict";
@@ -7,6 +7,10 @@
   var all = function (sel) { return Array.prototype.slice.call(document.querySelectorAll(sel)); };
   var paused = calm.matches;
   window.rcPaused = paused;
+
+  // The footer is shared with every page; here its figure is the envelope (site.js leaves it alone on body.rc)
+  var foot = document.querySelector(".site-footer__figure");
+  if (foot) { foot.innerHTML = '<div class="rc-fig rc-env rc-env--once" data-fig="envelope"></div>'; }
 
   // ---------- Drawings ----------
   var live = [];
@@ -49,7 +53,7 @@
   var load = function () {
     if (ready) return ready;
     var add = function (src) { return new Promise(function (ok, no) { var s = document.createElement("script"); s.src = src; s.onload = ok; s.onerror = no; document.head.appendChild(s); }); };
-    ready = add("/assets/hairline/kernel.js").then(function () { return add("/assets/recook/figures.js?v=4"); });
+    ready = add("/assets/hairline/kernel.js").then(function () { return add("/assets/recook/figures.js?v=6"); });
     return ready;
   };
   var near = new IntersectionObserver(function (es) {
