@@ -73,3 +73,10 @@ sections sits a 79px band with full-width hairlines. Section heads are a small c
 
 Short, plain and calm, at a 9th-grade level. Sentence case. Buttons say what happens. No hype, no emoji, and no
 made-up customers, quotes or numbers.
+
+## The home page (December 2026)
+
+- **People:** smiling people in photos with 28px corners. A line on the page says they aren't customers.
+- **Drawings:** Hairline scenes (`assets/recook/figures.js`) stand in for icons, and an envelope closes the page.
+- **App windows:** the "One workspace" windows show only what the app does today, with sample data. Nothing may cover words.
+- **Motion:** one button in the hero pauses everything that moves.

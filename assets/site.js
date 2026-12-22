@@ -355,7 +355,7 @@
 
   // The Slot figure, drawn with Hairline into every [data-slot-figure] that is showing.
   var hosts = Array.prototype.slice.call(document.querySelectorAll("[data-slot-figure]")).filter(function (h) {
-    return h.getClientRects().length > 0; // laid out, so neither it nor a parent is hidden
+    return h.getClientRects().length > 0 && !document.body.classList.contains("rc"); // laid out, and not the home page, which draws an envelope
   });
   if (!hosts.length) return;
   var figure = null, waiting = [], loading = false;

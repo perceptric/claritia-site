@@ -4,6 +4,7 @@ questions and a dark end. Claritia's tokens and green. Run: python3 tools/sample
 import re
 
 import sample_scenes
+import home as home_page
 import shell
 import ui_art
 
@@ -470,7 +471,7 @@ def main() -> None:
 {JS}</body>
 </html>
 """)
-    (ROOT / "index.html").write_text(home)
+    (ROOT / "index.html").write_text(home_page.build(home))
     print("wrote index.html")
 
     # The old preview address sends people to the home page.
