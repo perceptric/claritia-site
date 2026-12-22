@@ -100,7 +100,7 @@
     });
     panes.forEach(function (p, i) { p.classList.toggle("is-on", i === n); });
     stages.forEach(function (s, i) { if (i !== n) finish(s); });
-    if (CALM.matches || !inView) { finish(stages[n]); return; }
+    if (CALM.matches || window.rcPaused || !inView) { finish(stages[n]); return; }
     var ms = lengthOf(stages[n]);
     void tabs[n].offsetWidth; // restart the bar
     tabs[n].style.setProperty("--sp-run", ms + "ms");
@@ -127,6 +127,7 @@
   if (slots.length && !CALM.matches) {
     var turn = 0;
     window.setInterval(function () {
+      if (window.rcPaused) return;
       turn += 1;
       slots.forEach(function (w) {
         var words = w.dataset.words.split("|");
