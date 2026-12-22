@@ -37,6 +37,17 @@ USE_TITLE = {
 WHO_LINE = {"general": "for any business", "ecommerce": "for online stores", "agency": "for agencies", "legal": "for law firms", "construction": "for construction", "food": "for restaurants",
             "nonprofit": "for nonprofits", "saas": "for SaaS", "education": "for schools and courses", "consulting": "for consultants", "healthcare": "for clinics", "real_estate": "for real estate", "fitness": "for gyms and studios"}
 
+# What each industry's page says under its headline.
+IND_LINE = {
+    "general": "Emails nearly any business sends, from a newsletter to a thank-you note.", "saas": "Trial, feature and renewal emails that help people get going and stay.",
+    "ecommerce": "Cart, first order and reorder emails for online shops.", "agency": "Kickoffs, results and proposals, so clients always know where things stand.",
+    "consulting": "Emails for first calls, proposals and wrapping up a project well.", "healthcare": "Welcome notes, visit details and checkup reminders for patients.",
+    "real_estate": "New listings, open houses and market news for buyers and sellers.", "education": "Enrollment, course starts and school news for students and parents.",
+    "legal": "Clear, careful emails from the first inquiry to a closed matter.", "fitness": "First classes, new schedules and renewals for members.",
+    "nonprofit": "Thank people for their gifts, show what those gifts did and ask for help kindly.", "food": "New menus, tasting nights and holiday hours for your guests.",
+    "construction": "Estimates, booked jobs and seasonal tune-ups for homeowners.",
+}
+
 
 def use_path(u: str) -> str:
     return f"{HOME}/{u}"
@@ -265,7 +276,7 @@ def email_page(t) -> None:
   </section>
   {close("This email", "in your own words", ("Use this template", use))}"""
     who = "" if t["industry"] == "general" else " " + WHO_LINE[t["industry"]]
-    page(path, f"{h}{who} (free) | Claritia", f"{t['blurb']} A free email template with three subject lines and when to send it. Use it in your brand, or copy the HTML.", body,
+    page(path, f"{h}{who} (free) | Claritia", f"{t['blurb']} Free, with three subject lines and when to send it. Use it in your brand or copy the HTML.", body,
          [crumbs([("Email templates", HOME), (u["label"], use_path(u["id"])), (t["name"], path)]), faq_ld(qa)], f'<script src="/assets/emails.js?v={JS_V}" defer></script>\n')
 
 
@@ -289,8 +300,7 @@ def main() -> None:
         list_page(use_path(u["id"]), u["label"], h, box, u["blurb"], in_use(u["id"]), f"{h} {box}")
     for i in INDS:
         v = i["value"]
-        names = [t["name"].lower().rstrip("?") for t in in_ind(v)]
-        list_page(ind_path(v), i["label"], "Email templates", WHO_LINE[v], f"{len(names)} emails for the moments that matter, like {tpl.and_list(names[:3])}.", in_ind(v), f"Email templates {WHO_LINE[v]}")
+        list_page(ind_path(v), i["label"], "Email templates", WHO_LINE[v], IND_LINE[v], in_ind(v), f"Email templates {WHO_LINE[v]}")
     for t in T:
         email_page(t)
     sitemap()

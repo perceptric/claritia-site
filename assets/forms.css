@@ -80,7 +80,7 @@
 .tjump__h { grid-column: 1 / -1; padding: 12px 6px 2px; font-size: 13px; font-weight: 500; color: var(--meta); }
 .tag--link:hover { background: var(--green-100); color: var(--green-ink); }
 .trel__more { display: flex; flex-wrap: wrap; gap: 16px; }
-.tcats { display: grid; gap: 28px 24px; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+.tcats { margin-top: 40px; display: grid; gap: 28px 24px; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
 .tcats__g h3 { margin-bottom: 10px; }
 .tcats__g h3 a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .tcats__g ul { display: flex; flex-direction: column; gap: 2px; }
