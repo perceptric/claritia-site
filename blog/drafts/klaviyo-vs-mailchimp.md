@@ -30,7 +30,7 @@ We'll compare them where a small store feels the difference: price, store emails
 | First paid plan | Email, from $20 | Essentials, from $13 |
 | Emails included | 10 per person | 10 to 15 per person, by plan |
 | Texts | Built in, billed by use | An extra on paid plans |
-| Automations | On every paid plan | Up to 4 steps on Essentials, 200 on Standard |
+| Automations | On every paid plan | Up to 4 steps each on Essentials, up to 200 automations on Standard |
 
 Prices come from [Klaviyo](https://www.klaviyo.com/pricing) and [Mailchimp](https://mailchimp.com/pricing/marketing/), read on December 22, 2026.
 
@@ -115,7 +115,7 @@ That's where [Claritia](/) can help. You type one line, like "Launch our holiday
 
 It's also priced differently. Claritia charges for the emails you send, so 5,000 people who hear from you four times a month cost $59, and 25,000 cost $119.
 
-It won't replace Klaviyo for everyone. There are no abandoned-cart emails, and texts need your own Twilio account. It connects to [Shopify](/integrations/shopify), so an order can start a thank-you or a follow-up. If you'd like to compare it with Mailchimp in detail, we have a [page for that](/compare/mailchimp).
+It won't replace Klaviyo for everyone. It connects to [Shopify](/integrations/shopify), so an order can start a thank-you, and a checkout left for an hour can start a reminder. It can't follow up on products someone only viewed, though, and texts need your own Twilio account. If you'd like to compare it with Mailchimp in detail, we have a [page for that](/compare/mailchimp).
 
 ## Questions
 

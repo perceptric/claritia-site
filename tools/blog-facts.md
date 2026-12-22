@@ -1,7 +1,7 @@
 # Prices and limits for blog articles
 
 Read from each company's own pricing page on **December 22, 2026**, in US dollars, before tax. Articles quote these
-numbers and link the source. Check a page again before you publish an article that leans on it, then change the date here.
+numbers and link the source. Each other tool has its own page in `tools/facts/`. Check a page again before you publish an article that leans on it, then change the date here.
 Monthly price unless a line says "billed yearly".
 
 ## Claritia (https://www.tryclaritia.com/pricing)
@@ -15,10 +15,11 @@ What a list costs when you email everyone about 4 times a month (Growth plus the
 2,500 people = 10,000 emails = $49 · 5,000 = 20,000 = $59 · 10,000 = 40,000 = $79 (three +10,000 packs) · 25,000 = 100,000 =
 $119 (one +100,000 pack) · 50,000 = 200,000 = $189 (two +100,000 packs). Pro's extras (routing, inbox health, tracking
 domain, 15 social accounts) start at $149. Every plan sends campaigns from your own domain.
+Shopify stores: workflows can start on a new customer, an order, or a checkout left unfinished for an hour.
 
 ## Mailchimp (https://mailchimp.com/pricing/marketing/, https://mailchimp.com/help/about-mailchimp-pricing-plans/)
 Free: 250 contacts, 500 sends a month, 250 a day, 1 seat, 1 audience. Essentials: sends 10x contacts, 3 seats, flows up to
-4 steps, up to 50,000 contacts. Standard: 12x, 5 seats, up to 200 flow steps, generative AI. Premium: 15x, unlimited seats.
+4 steps, up to 50,000 contacts. Standard: 12x, 5 seats, up to 200 flows, generative AI. Premium: 15x, unlimited seats.
 14-day trial. Subscribed, unsubscribed and non-subscribed contacts all count; archived and cleaned ones don't. Past the
 limit it keeps sending and adds a charge for each extra block of contacts. The bill follows the month's highest contact count.
 A sale takes 15% off for 12 months at 10,000+ contacts; full prices are below.
@@ -80,9 +81,9 @@ Enterprise: 15x, 5 users, SSO, HIPAA support, custom objects, Salesforce. 14-day
 
 ## MailerLite (https://www.mailerlite.com/pricing), billed yearly (10% off)
 Free: 250 subscribers, 2,500 emails a month, 2 seats. Comfort: 50 automations, 10 forms, 10 sites, 3 seats, sends about 10x.
-Power: unlimited emails, automations, forms, sites and seats. 14-day trial. Unsubscribed people: not checked.
+Power: unlimited emails, automations, forms, sites and seats. 14-day trial. Unsubscribed people don't count.
 Comfort / Power: 500 = 10.80 / 22.50 (monthly 12 / 25) · 1,000 = 17.10 / 35.10 · 2,500 = 29.70 / 44.10 · 5,000 = 44.10 /
-62.10 · 8,000 = 62.10 / 89.10 · 10,000 = 80.10 / 116.10. Larger lists: read the page.
+62.10 · 8,000 = 62.10 / 89.10 · 10,000 = 80.10 / 116.10. More sizes and monthly prices: `tools/facts/mailerlite.md`.
 
 ## Brevo (https://www.brevo.com/pricing/)
 Priced by emails sent. Free plan. Starter $9 ($8.08 yearly) from 5,000 emails, 1 user, forms, basic reports, MCP. Standard

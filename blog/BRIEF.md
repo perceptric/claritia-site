@@ -25,9 +25,13 @@ Resend, Postmark or Amazon SES when you only need an API; MailerLite, Brevo or K
 - Rivals' prices are in `tools/blog-facts.md`, with the day they were read and the page they came from. Say that day in the
   article, link the page, and read the page again before publishing if the date is more than 30 days old.
 - **Never claim:** TikTok, YouTube, Pinterest or Threads posting; meeting booking; a CRM of our own; lead scoring; HIPAA;
-  abandoned-cart emails; blog writing; visitor tracking; a free plan; anything marked "soon" in pricing.md. Texts and WhatsApp
+  blog writing; visitor tracking; a free plan; anything marked "soon" in pricing.md. Texts and WhatsApp
   only work through the reader's own Twilio. From Claude or ChatGPT you can build forms, read answers, write emails and
   check email results; campaigns and posts stay in Claritia.
+- A plan is one flat price for one workspace, and each client brand needs its own workspace. Price agencies at one plan for each
+  client, and never put several client brands on one plan.
+- Cart reminders work for Shopify stores only: a workflow can start when someone begins a checkout and doesn't finish within
+  an hour. There's no trigger for people who only viewed a product, and none for other store builders.
 - No made-up customers, quotes, studies, test results or numbers. A Review needs a real trial account and our own
   screenshots, so leave it until someone has one. If a fact can't be checked, leave it out.
 

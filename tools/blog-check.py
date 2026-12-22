@@ -1,7 +1,8 @@
-"""Checks blog drafts before they're published: python3 tools/blog-check.py [slug …]  (no slug: every draft dated 2027 or later)
+"""Checks blog drafts before they're published: python3 tools/blog-check.py [--planned] [slug …]  (no slug: every draft dated 2027 or later;
+--planned: links to articles in tools/blog-plan.json count as fine before they're written)
 Links and pictures exist, lengths fit, the words in blog/BRIEF.md's "avoid" list are absent, and no sentence is shared with
 another post. Prints one line per problem; exits 1 when there is any."""
-import datetime
+import json
 import pathlib
 import re
 import sys
@@ -19,6 +20,9 @@ def meta_of(path):
 
 ALL = {p.stem: (p, *meta_of(p)) for d in DIRS for p in d.glob("*.md")}
 LIVE = {p.stem for p in DIRS[0].glob("*.md")}
+# Articles in the plan that aren't written yet: another article may link to one when its date is earlier.
+PLAN = json.loads((ROOT / "tools" / "blog-plan.json").read_text()) if (ROOT / "tools" / "blog-plan.json").exists() else {}
+PLANNED = "--planned" in sys.argv
 sentences = lambda body: {re.sub(r"\W+", " ", s).strip().lower() for s in re.split(r"(?<=[.?!:])\s+", re.sub(r"\]\([^)]*\)|[*`#>|]", " ", re.sub(r":::chart.*?:::", " ", body, flags=re.S))) if len(s.split()) >= 9}
 
 
@@ -45,9 +49,13 @@ def check(slug):
         at = href.split("#")[0].split("?")[0].rstrip("/")
         if at.startswith("/assets/"): continue
         if at.startswith("/blog/") and at[6:] not in LIVE:
-            if at[6:] not in ALL: say("no such post:", href)
+            if at[6:] not in ALL and not (PLANNED and at[6:] in PLAN): say("no such post:", href)
+            elif at[6:] not in ALL: day < PLAN[at[6:]] and say("links to a later post:", href, PLAN[at[6:]])
             elif ALL[at[6:]][1].get("date", "") > day: say("links to a later post:", href, ALL[at[6:]][1]["date"])
         elif at and not (ROOT / at.lstrip("/") / "index.html").exists(): say("no such page:", href)
+    if meta.get("kind") in ("price", "versus", "switch") and not meta.get("logos"): say("this cover needs logos:")
+    for l in filter(None, (x.strip() for x in meta.get("logos", "").split(","))):
+        if not l.startswith("letter:") and not (ROOT / l.lstrip("/")).exists(): say("no logo at", l)
     mine = sentences(body)
     for other, (_, _, b2) in ALL.items():
         if other == slug: continue
@@ -57,7 +65,7 @@ def check(slug):
 
 
 if __name__ == "__main__":
-    slugs = sys.argv[1:] or sorted(s for s, (p, m, _) in ALL.items() if p.parent == DIRS[1] and m.get("date", "") >= "2027")
+    slugs = [a for a in sys.argv[1:] if a[0] != "-"] or sorted(s for s, (p, m, _) in ALL.items() if p.parent == DIRS[1] and m.get("date", "") >= "2027")
     bad = 0
     for s in slugs:
         problems, words = check(s)

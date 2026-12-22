@@ -144,7 +144,7 @@ We make Claritia, so we've put it first and listed its gaps like everyone else's
 
 - The editor is friendly, and templates cover most occasions.
 - It connects to a very wide range of other apps.
-- Standard includes AI writing and automations with up to 200 steps.
+- Standard includes AI writing and up to 200 automations.
 
 **Where it falls short**
 

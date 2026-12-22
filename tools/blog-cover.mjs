@@ -15,7 +15,7 @@ if (!json || !out) {
 const data = JSON.parse(json);
 // A logo path from the site (/assets/logos/x.svg) is read from the folder.
 if (data.logo?.startsWith("/")) data.logo = pathToFileURL(path.resolve(import.meta.dirname, "..", "." + data.logo)).href;
-if (data.logos) data.logos = data.logos.split(",").map((l) => pathToFileURL(path.resolve(import.meta.dirname, "..", "." + l.trim())).href);
+if (data.logos) data.logos = data.logos.split(",").map((l) => l.trim()).map((l) => l.startsWith("letter:") ? l : pathToFileURL(path.resolve(import.meta.dirname, "..", "." + l)).href);
 const page = pathToFileURL(path.join(import.meta.dirname, "blog-cover.html")).href + "#" + encodeURIComponent(JSON.stringify(data));
 
 const browser = await chromium.launch();

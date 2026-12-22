@@ -296,9 +296,9 @@
       + pieces + cursor(1240, 150);
   };
 
-  // The three below show real logos (D.logos), each on its own white tile.
+  // The three below show real logos (D.logos), each on its own white tile. "letter:Jotform" draws a J when there's no logo.
   const L = D.logos || [];
-  const tile = (src, x, y, s, rot = 0, z = 20, extra = "") => card(x, y, s, s, rot, z, `<div style="display:grid;place-items:center;height:100%"><img src="${src}" style="max-width:58%;max-height:58%;object-fit:contain;border-radius:12px"></div>`, "border-radius:" + Math.round(s * .2) + "px;" + extra);
+  const tile = (src, x, y, s, rot = 0, z = 20, extra = "") => card(x, y, s, s, rot, z, `<div style="display:grid;place-items:center;height:100%">${src.startsWith("letter:") ? `<span style="font:700 ${Math.round(s * .46)}px/1 Inter,sans-serif;letter-spacing:-.04em;color:#101412">${src.slice(7, 8)}</span>` : `<img src="${src}" style="max-width:58%;max-height:58%;object-fit:contain;border-radius:12px">`}</div>`, "border-radius:" + Math.round(s * .2) + "px;" + extra);
   const HOME = '<svg viewBox="0 0 48 48" width="58%" height="58%"><rect width="48" height="48" rx="13" fill="#0C8C5E"/><rect x="9" y="10" width="13" height="7" rx="3.5" fill="#fff" fill-opacity=".32"/><rect x="26" y="10" width="13" height="7" rx="3.5" fill="#fff" fill-opacity=".32"/><rect x="9" y="20.5" width="13" height="7" rx="3.5" fill="#fff" fill-opacity=".32"/><rect x="26" y="20.5" width="13" height="7" rx="3.5" fill="#fff"/><rect x="9" y="31" width="13" height="7" rx="3.5" fill="#fff" fill-opacity=".32"/><rect x="26" y="31" width="13" height="7" rx="3.5" fill="#fff" fill-opacity=".32"/></svg>';
 
   // Price: bars that climb with the size of the list.

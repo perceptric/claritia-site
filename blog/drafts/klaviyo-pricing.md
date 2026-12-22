@@ -136,7 +136,7 @@ Growth also includes social posts for five accounts, forms, landing pages and [c
 
 *Claritia drafts two versions of an email from one request. The brand is sample data.*
 
-**Where Klaviyo is the better choice:** text messages built in, abandoned-cart emails and deep store data. Claritia can start an email after a [Shopify](/integrations/shopify) order, and texts only work through your own Twilio account. If carts and texts drive your sales, stay with Klaviyo.
+**Where Klaviyo is the better choice:** text messages built in and deep store data. Claritia can write to someone after a [Shopify](/integrations/shopify) order, or when a checkout sits unfinished for an hour. It can't react to products people only looked at, and texts need your own Twilio account. If those two drive your sales, stay with Klaviyo.
 
 ## Questions
 

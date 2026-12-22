@@ -242,5 +242,313 @@
     "name": "Brew",
     "home": "https://brew.new/",
     "pricing": "https://brew.new/pricing"
+  },
+  "emailoctopus": {
+    "name": "EmailOctopus",
+    "home": "https://emailoctopus.com/",
+    "pricing": "https://emailoctopus.com/pricing"
+  },
+  "mailjet": {
+    "name": "Mailjet",
+    "home": "https://www.mailjet.com/",
+    "pricing": "https://www.mailjet.com/pricing/"
+  },
+  "mailersend": {
+    "name": "MailerSend",
+    "home": "https://www.mailersend.com/",
+    "pricing": "https://www.mailersend.com/pricing"
+  },
+  "mailtrap": {
+    "name": "Mailtrap",
+    "home": "https://mailtrap.io/",
+    "pricing": "https://mailtrap.io/pricing/"
+  },
+  "vista-social": {
+    "name": "Vista Social",
+    "home": "https://vistasocial.com/",
+    "pricing": "https://vistasocial.com/pricing/"
+  },
+  "socialpilot": {
+    "name": "SocialPilot",
+    "home": "https://www.socialpilot.co/",
+    "pricing": "https://www.socialpilot.co/pricing"
+  },
+  "heyorca": {
+    "name": "HeyOrca",
+    "home": "https://www.heyorca.com/",
+    "pricing": "https://www.heyorca.com/pricing"
+  },
+  "coschedule": {
+    "name": "CoSchedule",
+    "home": "https://coschedule.com/",
+    "pricing": "https://coschedule.com/pricing"
+  },
+  "zoho-social": {
+    "name": "Zoho Social",
+    "home": "https://www.zoho.com/social/",
+    "pricing": "https://www.zoho.com/social/pricing.html"
+  },
+  "wufoo": {
+    "name": "Wufoo",
+    "home": "https://www.wufoo.com/",
+    "pricing": "https://www.wufoo.com/pricing/"
+  },
+  "squarespace": {
+    "name": "Squarespace",
+    "home": "https://www.squarespace.com/email-marketing",
+    "pricing": "https://www.squarespace.com/pricing"
+  },
+  "marblism": {
+    "name": "Marblism",
+    "home": "https://www.marblism.com/",
+    "pricing": "https://www.marblism.com/pricing"
+  },
+  "claude": {
+    "name": "Claude",
+    "home": "https://claude.com/",
+    "pricing": "https://claude.com/pricing",
+    "shot": false
+  },
+  "substack": {
+    "name": "Substack",
+    "home": "https://substack.com/about",
+    "pricing": "https://substack.com/going-paid"
+  },
+  "ghost": {
+    "name": "Ghost",
+    "home": "https://ghost.org/",
+    "pricing": "https://ghost.org/pricing/"
+  },
+  "planoly": {
+    "name": "Planoly",
+    "home": "https://www.planoly.com/",
+    "pricing": "https://www.planoly.com/pricing"
+  },
+  "typefully": {
+    "name": "Typefully",
+    "home": "https://typefully.com/",
+    "pricing": "https://typefully.com/pricing"
+  },
+  "instapage": {
+    "name": "Instapage",
+    "home": "https://instapage.com/",
+    "pricing": "https://instapage.com/pricing"
+  },
+  "notion": {
+    "name": "Notion",
+    "home": "https://www.notion.com/",
+    "pricing": "https://www.notion.com/pricing"
+  },
+  "asana": {
+    "name": "Asana",
+    "home": "https://asana.com/",
+    "pricing": "https://asana.com/pricing"
+  },
+  "monday": {
+    "name": "monday.com",
+    "home": "https://monday.com/",
+    "pricing": "https://monday.com/pricing"
+  },
+  "trello": {
+    "name": "Trello",
+    "home": "https://trello.com/",
+    "pricing": "https://trello.com/pricing"
+  },
+  "airtable": {
+    "name": "Airtable",
+    "home": "https://www.airtable.com/",
+    "pricing": "https://airtable.com/pricing"
+  },
+  "clickup": {
+    "name": "ClickUp",
+    "home": "https://clickup.com/",
+    "pricing": "https://clickup.com/pricing"
+  },
+  "capsule": {
+    "name": "Capsule",
+    "home": "https://capsulecrm.com/",
+    "pricing": "https://capsulecrm.com/pricing/"
+  },
+  "follow-up-boss": {
+    "name": "Follow Up Boss",
+    "home": "https://www.followupboss.com/",
+    "pricing": "https://www.followupboss.com/pricing"
+  },
+  "predis": {
+    "name": "Predis.ai",
+    "home": "https://predis.ai/",
+    "pricing": "https://predis.ai/pricing/"
+  },
+  "grammarly": {
+    "name": "Grammarly",
+    "home": "https://www.grammarly.com/",
+    "pricing": "https://www.grammarly.com/plans"
+  },
+  "ziflow": {
+    "name": "Ziflow",
+    "home": "https://www.ziflow.com/",
+    "pricing": "https://www.ziflow.com/pricing"
+  },
+  "pallyy": {
+    "name": "Pallyy",
+    "home": "https://pallyy.com/",
+    "pricing": "https://pallyy.com/pricing"
+  },
+  "tailwind": {
+    "name": "Tailwind",
+    "home": "https://www.tailwindapp.com/",
+    "pricing": "https://www.tailwindapp.com/pricing"
+  },
+  "statusbrew": {
+    "name": "Statusbrew",
+    "home": "https://statusbrew.com/",
+    "pricing": "https://statusbrew.com/pricing"
+  },
+  "social-champ": {
+    "name": "Social Champ",
+    "home": "https://www.socialchamp.com/",
+    "pricing": "https://www.socialchamp.com/pricing/"
+  },
+  "contentstudio": {
+    "name": "ContentStudio",
+    "home": "https://contentstudio.io/",
+    "pricing": "https://contentstudio.io/pricing"
+  },
+  "postiz": {
+    "name": "Postiz",
+    "home": "https://postiz.com/",
+    "pricing": "https://postiz.com/pricing"
+  },
+  "lindy": {
+    "name": "Lindy",
+    "home": "https://www.lindy.ai/",
+    "pricing": "https://www.lindy.ai/pricing"
+  },
+  "averi": {
+    "name": "Averi",
+    "home": "https://www.averi.ai/",
+    "pricing": "https://www.averi.ai/pricing"
+  },
+  "okara": {
+    "name": "Okara",
+    "home": "https://okara.ai/",
+    "pricing": "https://okara.ai/pricing"
+  },
+  "writesonic": {
+    "name": "Writesonic",
+    "home": "https://writesonic.com/",
+    "pricing": "https://writesonic.com/pricing",
+    "shot": false
+  },
+  "ocoya": {
+    "name": "Ocoya",
+    "home": "https://www.ocoya.com/",
+    "pricing": "https://www.ocoya.com/pricing"
+  },
+  "simplified": {
+    "name": "Simplified",
+    "home": "https://simplified.com/",
+    "pricing": "https://simplified.com/pricing"
+  },
+  "mailmodo": {
+    "name": "Mailmodo",
+    "home": "https://www.mailmodo.com/",
+    "pricing": "https://www.mailmodo.com/pricing/"
+  },
+  "userlist": {
+    "name": "Userlist",
+    "home": "https://userlist.com/",
+    "pricing": "https://userlist.com/pricing/"
+  },
+  "sender": {
+    "name": "Sender",
+    "home": "https://www.sender.net/",
+    "pricing": "https://www.sender.net/pricing/"
+  },
+  "benchmark-email": {
+    "name": "Benchmark Email",
+    "home": "https://www.benchmarkemail.com/",
+    "pricing": "https://www.benchmarkemail.com/pricing/"
+  },
+  "kontentino": {
+    "name": "Kontentino",
+    "home": "https://www.kontentino.com/",
+    "pricing": "https://www.kontentino.com/pricing/"
+  },
+  "blotato": {
+    "name": "Blotato",
+    "home": "https://www.blotato.com/",
+    "pricing": "https://www.blotato.com/pricing"
+  },
+  "systeme-io": {
+    "name": "Systeme.io",
+    "home": "https://systeme.io/",
+    "pricing": "https://systeme.io/pricing"
+  },
+  "clickfunnels": {
+    "name": "ClickFunnels",
+    "home": "https://www.clickfunnels.com/",
+    "pricing": "https://www.clickfunnels.com/pricing"
+  },
+  "privy": {
+    "name": "Privy",
+    "home": "https://www.privy.com/",
+    "pricing": "https://www.privy.com/pricing",
+    "shot": false
+  },
+  "123formbuilder": {
+    "name": "123FormBuilder",
+    "home": "https://www.123formbuilder.com/",
+    "pricing": "https://www.123formbuilder.com/pricing/"
+  },
+  "framer": {
+    "name": "Framer",
+    "home": "https://www.framer.com/",
+    "pricing": "https://www.framer.com/pricing"
+  },
+  "shopify-email": {
+    "name": "Shopify Messaging",
+    "home": "https://www.shopify.com/email-marketing",
+    "pricing": "https://www.shopify.com/email-marketing"
+  },
+  "gumloop": {
+    "name": "Gumloop",
+    "home": "https://www.gumloop.com/",
+    "pricing": "https://www.gumloop.com/pricing"
+  },
+  "relevance-ai": {
+    "name": "Relevance AI",
+    "home": "https://relevanceai.com/",
+    "pricing": "https://relevanceai.com/pricing"
+  },
+  "zapier": {
+    "name": "Zapier",
+    "home": "https://zapier.com/",
+    "pricing": "https://zapier.com/pricing"
+  },
+  "surfer": {
+    "name": "Surfer",
+    "home": "https://surferseo.com/",
+    "pricing": "https://surferseo.com/pricing/"
+  },
+  "anyword": {
+    "name": "Anyword",
+    "home": "https://anyword.com/",
+    "pricing": "https://anyword.com/pricing/"
+  },
+  "rasa-io": {
+    "name": "rasa.io",
+    "home": "https://rasa.io/",
+    "pricing": "https://rasa.io/pricing/"
+  },
+  "zoho-crm": {
+    "name": "Zoho CRM",
+    "home": "https://www.zoho.com/crm/",
+    "pricing": "https://www.zoho.com/crm/zohocrm-pricing.html"
+  },
+  "meta-business-suite": {
+    "name": "Meta Business Suite",
+    "home": "https://www.facebook.com/business/tools/meta-business-suite",
+    "pricing": "https://www.facebook.com/business/tools/meta-business-suite"
   }
 }
