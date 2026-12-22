@@ -35,7 +35,7 @@ Plans are priced by how many emails you send. Forms and social come with every p
 | Checks on every field | Yes | Yes | Yes | Yes | Yes |
 | Thank-you screen | Yes | Yes | Yes | Yes | Yes |
 | 18 form styles | Yes | Yes | Yes | Yes | Yes |
-| 840 form templates | Yes | Yes | Yes | Yes | Yes |
+| 1,000 form templates | Yes | Yes | Yes | Yes | Yes |
 | Works on phones and by keyboard | Yes | Yes | Yes | Yes | Yes |
 | e-Signatures | – | Yes | Yes | Yes | Yes |
 | Stripe payment | – | Yes | Yes | Yes | Yes |

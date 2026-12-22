@@ -63,7 +63,7 @@ Every free plan looks generous on its pricing page. These five checks show what 
 
 [Claritia](/) is a forms, scheduling and follow-up app built for small B2B teams that want every lead from their website to reach the right rep and book a meeting before they leave the page.
 
-It builds forms from a sentence or one of 840 templates, opens the right person's calendar the moment the form is sent, routes each lead by its answers, and drafts follow-up emails in your brand's voice for you to approve.
+It builds forms from a sentence or one of 1,000 templates, opens the right person's calendar the moment the form is sent, routes each lead by its answers, and drafts follow-up emails in your brand's voice for you to approve.
 
 Its free plan puts booking inside a form, with reminders and reschedule links included.
 
@@ -77,7 +77,7 @@ Its free plan puts booking inside a form, with reminders and reschedule links in
 - **Booking inside forms:** With Google Calendar or Outlook and a video link for each meeting.
 - **Reminders and links:** Reminders a day and an hour before, plus reschedule and cancel links.
 - **AI form builder:** Tia builds a form from a plain sentence, with 100 AI credits a month on free.
-- **Templates and spam checks:** 840 form templates and Cloudflare spam protection on free. Browse the [templates](/templates) to start from one.
+- **Templates and spam checks:** 1,000 form templates and Cloudflare spam protection on free. Browse the [templates](/templates) to start from one.
 
 ![A Claritia form that asks team size and ends on a time picker](/assets/blog/ui/ui-forms-preview.webp)
 

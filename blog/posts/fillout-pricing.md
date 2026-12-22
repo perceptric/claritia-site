@@ -177,7 +177,7 @@ Yes, but only on the Team bundle and Enterprise. HubSpot, Airtable, Google Sheet
 
 ## Get started
 
-If you want forms that start a follow-up email and send each lead to your CRM, you can start Claritia's 30-day free trial. Describe your form to Claritia's AI form builder or pick one of 840 templates.
+If you want forms that start a follow-up email and send each lead to your CRM, you can start Claritia's 30-day free trial. Describe your form to Claritia's AI form builder or pick one of 1,000 templates.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first form and send your first follow-up email, free for 30 days.
 

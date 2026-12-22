@@ -337,7 +337,7 @@ def tool_page(k):
     </section>"""
     steps = "".join(f"<li><b>{esc(a)}</b><span>{esc(b)}</span></li>" for a, b in t["steps"])
     connect = px.how(f"Connect {esc(t['name'])} in a few minutes", t["steps"], f'<div class="ix-vis" aria-hidden="true">{t["vis"]()}</div>')
-    tpls = px.shelf("Forms to start with", f"Each one is a real form you can fill in now, ready to send to {t['name']}.", t["tpls"], f"See all {len(tpl.T)} templates", "/templates")
+    tpls = px.shelf("Forms to start with", f"Each one is a real form you can fill in now, ready to send to {t['name']}.", t["tpls"], f"See all {len(tpl.T):,} templates", "/templates")
     near = [o for o in ORDER if o != k and TOOLS[o]["group"] == t["group"]] + [o for o in FIRST if o != k and TOOLS[o]["group"] != t["group"]]
     others = "".join(tool_link(o) for o in near[:12])
     more = f"""    <section class="pd-sec" aria-labelledby="more-h">

@@ -65,7 +65,7 @@ Every tool here has a free plan, so price alone won't decide it. These five chec
 
 [Claritia](/) is one platform for email, social, forms and campaigns. Each form answer starts a follow-up email workflow and sends the lead to your CRM.
 
-You can build forms from a sentence or start from one of 840 templates. Claritia drafts the follow-up emails in your brand's voice, and you approve them before anything goes out.
+You can build forms from a sentence or start from one of 1,000 templates. Claritia drafts the follow-up emails in your brand's voice, and you approve them before anything goes out.
 
 It picks up where Google Forms stops. You can import your Google Forms on every plan and give each one deeper logic and a follow-up email. For new forms, Claritia drafts one from a plain sentence or reads your website to build one.
 
@@ -77,7 +77,7 @@ It picks up where Google Forms stops. You can import your Google Forms on every 
 
 - **Google Forms import:** On every plan, so you keep your questions.
 - **Logic:** Conditional logic and step skips, with calculations and hidden fields for UTM tags.
-- **Styles and templates:** 18 form styles and 840 templates, with your own brand from Growth.
+- **Styles and templates:** 36 form styles and 1,000 templates, with your own brand from Growth.
 - **Follow-up after submit:** Each answer can start an email workflow, with waits and branches on answers.
 - **Claritia's AI form builder:** Draft a new form from one plain sentence.
 

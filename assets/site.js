@@ -315,13 +315,13 @@
       setTimeout(function () { band.classList.add("is-settled"); }, 1200);
       if (still) return;
       band.querySelectorAll("[data-countup]").forEach(function (el) {
-        var m = /^(\d+)(.*)$/.exec(el.textContent), t0 = null;
+        var m = /^([\d,]+)(.*)$/.exec(el.textContent), t0 = null;
         if (!m) return;
-        var to = Number(m[1]), rest = m[2];
+        var to = Number(m[1].replace(/,/g, "")), rest = m[2];
         var step = function (now) {
           if (t0 === null) t0 = now;
           var k = Math.min(1, (now - t0) / 1100), e = 1 - Math.pow(1 - k, 3);
-          el.textContent = Math.round(to * e) + rest;
+          el.textContent = Math.round(to * e).toLocaleString("en-US") + rest;
           if (k < 1) requestAnimationFrame(step);
         };
         el.textContent = "0" + rest;

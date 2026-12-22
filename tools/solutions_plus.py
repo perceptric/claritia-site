@@ -44,7 +44,7 @@ CARDS = {
 # Facts about Claritia, shown as three big numbers: (number, line).
 FACTS = {
     "nets": ("4 networks", "LinkedIn, Instagram, X and Facebook from one place"),
-    "tmpl": ("840 forms", "Ready-made forms across 38 industries"),
+    "tmpl": ("1,000 forms", "Ready-made forms across 38 industries"),
     "team": ("Unlimited", "Teammates on every plan, at no extra cost"),
     "prompt": ("1 prompt", "Is all it takes to make a full email"),
     "secs": ("Seconds", "From a new lead to your first follow-up"),

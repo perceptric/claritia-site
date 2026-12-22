@@ -67,7 +67,7 @@ Prices checked November 2026.
 
 [Claritia](/) is one platform for email, social, forms and campaigns. Its forms put leads from your website into follow-up email workflows and send each one to your CRM.
 
-It builds forms from a sentence or one of 840 templates. Claritia drafts the follow-up emails in your brand's voice, and nothing goes out until you approve.
+It builds forms from a sentence or one of 1,000 templates. Claritia drafts the follow-up emails in your brand's voice, and nothing goes out until you approve.
 
 Claritia's AI form builder drafts the form, and you paste one script tag into your page to show it inline, as a popup or as a side tab. The end can be a thank-you screen, or a redirect to your own page on Growth and above.
 
@@ -364,4 +364,4 @@ Pick a tool, build the form and paste the code into your page. It takes a few mi
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first form and put it on your site with one script tag.
 
-You can also browse [840 free form templates](/templates) or see how [Claritia forms](/products/forms) work.
+You can also browse [1,000 free form templates](/templates) or see how [Claritia forms](/products/forms) work.

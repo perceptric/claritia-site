@@ -71,7 +71,7 @@ GROUPS = [
         ("Checks on every field", [Y, Y, Y, Y, Y]),
         ("Thank-you screen", [Y, Y, Y, Y, Y]),
         ("18 form styles", [Y, Y, Y, Y, Y]),
-        ("840 form templates", [Y, Y, Y, Y, Y]),
+        ("1,000 form templates", [Y, Y, Y, Y, Y]),
         ("Works on phones and by keyboard", [Y, Y, Y, Y, Y]),
         ("e-Signatures", [N, Y, Y, Y, Y]),
         ("Stripe payment", [N, Y, Y, Y, Y]),
@@ -338,7 +338,7 @@ def page():
     who = (("teams", "users", "Everyone's in", "No extra seats to buy"), ("man-smiling-office", "card", "Free for 30 days", "No card needed"))
     main = f"""<div id="pricing">
 {kit.hero("One price", "for your whole team", "Every plan has forms, social posts, email and AI. Pick a plan by how many emails you send. Teammates are free and unlimited.", who, cta=bill, after=plans, id="price-h")}
-{kit.scenes("On every plan,", "even the trial", [("attract", "Get noticed", "Post to LinkedIn, Instagram, X and Facebook from one calendar."), ("collect", "Collect leads", "As many forms as you like, with 840 templates to start from."), ("nurture", "Follow up", "Emails that go out on their own when someone fills in a form."), ("measure", "See what worked", "Clicks, sign-ups and answers, all in one place.")])}
+{kit.scenes("On every plan,", "even the trial", [("attract", "Get noticed", "Post to LinkedIn, Instagram, X and Facebook from one calendar."), ("collect", "Collect leads", "As many forms as you like, with 1,000 templates to start from."), ("nurture", "Follow up", "Emails that go out on their own when someone fills in a form."), ("measure", "See what worked", "Clicks, sign-ups and answers, all in one place.")])}
   <div class="frame">
     <section class="pr-sec" id="features" aria-labelledby="feat-h">
       <div class="shead">

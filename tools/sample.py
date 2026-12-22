@@ -339,7 +339,7 @@ PLANS = [
 
 # What each plan adds on top of the one before it (tools/pricing.py has every feature).
 PLAN_PLUS = [
-    ("What you get", ["Forms, social posts, email and landing pages", "Claritia AI writes in your brand", "840 form templates", "Use it from Claude or ChatGPT"]),
+    ("What you get", ["Forms, social posts, email and landing pages", "Claritia AI writes in your brand", "1,000 form templates", "Use it from Claude or ChatGPT"]),
     ("Everything in the trial, plus", ["Your brand on every form", "No Claritia badge on forms", "Send leads to HubSpot and 10 more CRMs", "Alerts in Slack, Teams or Discord", "Take payments and e-signatures"]),
     ("Everything in Growth, plus", ["Emails from your own domain", "Your own link tracking domain", "Inbox health report", "Send each lead to the right person"]),
     ("Everything in Pro, plus", ["Your own domain for forms", "Salesforce two-way sync", "See where people drop off", "Save half-finished answers", "Chat help"]),
