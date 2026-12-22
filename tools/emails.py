@@ -95,15 +95,20 @@ def card(t) -> str:
             f'<span class="tcard__meta"><span>{esc(t["industryLabel"])}</span></span></span></a>')
 
 
-def row(label: str, href: str, n: int, on: bool) -> str:
-    return f'<a class="trail__i{" is-on" if on else ""}" href="{href}"{" aria-current=\"page\"" if on else ""}><span>{esc(label)}</span><small>{n}</small></a>'
+# Each use case's icon in the list beside the cards, as FAM_ICON is for forms
+USE_ICON = {"newsletters": "n-mail", "welcome": "n-hand", "follow-up": "n-back", "launches": "n-rocket", "offers": "n-spark", "orders": "card",
+            "bookings": "clock", "events": "n-cal", "thanks": "n-heart", "win-back": "n-swap"}
+
+
+def row(label: str, href: str, n: int, on: bool, ic: str = "") -> str:
+    return f'<a class="trail__i{" is-on" if on else ""}" href="{href}"{" aria-current=\"page\"" if on else ""}>{kit.icon(ic) if ic else ""}<span>{esc(label)}</span><small>{n}</small></a>'
 
 
 def rail(cur: str) -> str:
     """The menus as links; `cur` is the address of the page they're on."""
     menu = lambda title, rows: f'<details class="trail__m" open><summary class="trail__h">{title}<svg aria-hidden="true"><use href="#i-chev"/></svg></summary>{"".join(rows)}</details>'
-    return ('<nav class="trail" aria-label="Email template menus">' + row("All email templates", HOME, len(T), cur == HOME)
-            + menu("Use case", [row(u["label"], use_path(u["id"]), len(in_use(u["id"])), cur == use_path(u["id"])) for u in USES])
+    return ('<nav class="trail" aria-label="Email template menus">' + row("All email templates", HOME, len(T), cur == HOME, "n-grid")
+            + menu("Use case", [row(u["label"], use_path(u["id"]), len(in_use(u["id"])), cur == use_path(u["id"]), USE_ICON.get(u["id"], "")) for u in USES])
             + menu("Industry", [row(i["label"], ind_path(i["value"]), len(in_ind(i["value"])), cur == ind_path(i["value"])) for i in INDS]) + "</nav>")
 
 

@@ -19,7 +19,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = json.loads((ROOT / "tools" / "templates.json").read_text())
 SITE = "https://tryclaritia.com"
 APP = "https://app.tryclaritia.com"
-CSS_V, JS_V = 24, 21
+CSS_V, JS_V = 25, 21
 
 T = DATA["templates"]
 KIND = DATA["kinds"]
@@ -519,9 +519,15 @@ def gallery_hero(path: str, title: str, lead: str, items, crumb: str = "", cta: 
     return kit.hero(h, box, lead, who, crumb, cta)
 
 
+# Each category's icon in the list beside the cards; the same kind of thing keeps the same icon under Emails
+FAM_ICON = {"leads": "n-trend", "booking": "clock", "money": "card", "apply": "n-user", "events": "n-cal", "feedback": "n-heart",
+            "quizzes": "n-help", "intake": "n-users", "operations": "n-check", "legal": "n-file"}
+
+
 def rail_row(kind: str, v: str, on: bool, sub: bool = False) -> str:
     cls = "trail__i" + (" trail__i--sub" if sub else "") + (" is-on" if on else "")
-    return f'<a class="{cls}" href="{path_of(kind, v)}"{" aria-current=\"page\"" if on else ""}><span>{esc(label_of(kind, v))}</span><small>{N[kind].get(v, 0)}</small></a>'
+    ic = {"family": FAM_ICON.get(v), "pages": "n-layers"}.get(kind)
+    return f'<a class="{cls}" href="{path_of(kind, v)}"{" aria-current=\"page\"" if on else ""}>{kit.icon(ic) if ic else ""}<span>{esc(label_of(kind, v))}</span><small>{N[kind].get(v, 0)}</small></a>'
 
 
 def rail(current) -> str:
@@ -546,7 +552,7 @@ def rail(current) -> str:
     all_on = kind == "all"
     return (
         '<nav class="trail" aria-label="Form template menus">'
-        f'<a class="trail__i{" is-on" if all_on else ""}" href="/templates"{" aria-current=\"page\"" if all_on else ""}><span>All form templates</span><small>{len(T):,}</small></a>'
+        f'<a class="trail__i{" is-on" if all_on else ""}" href="/templates"{" aria-current=\"page\"" if all_on else ""}>{kit.icon("n-grid")}<span>All form templates</span><small>{len(T):,}</small></a>'
         + rail_row("pages", "multi", kind == "pages")
         + menu("Category", cat_rows, True)
         + menu("Industry", ind_rows, True)
