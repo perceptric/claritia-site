@@ -199,7 +199,13 @@
 /* Visitors */
 .rw-livedot { width: 9px; height: 9px; border-radius: 50%; background: var(--green); }
 .rw-co { display: grid; place-items: center; flex: none; width: 34px; height: 34px; border-radius: 10px; background: var(--c); color: #fff; font-style: normal; font-weight: 600; }
-.rw-visit { display: grid; grid-template-columns: 1.35fr 1.1fr .8fr 38px; align-items: center; gap: 12px; min-height: 69px; padding: 8px 18px; }
+.rw-co--l { background: #fff; box-shadow: inset 0 0 0 1px var(--line); }
+.rw-co--l .rw-lg { width: 20px; height: 20px; }
+.rw-face { display: grid; place-items: center; flex: none; width: 34px; height: 34px; border-radius: 50%; background: var(--surface-2); font-style: normal; font-size: 20px; line-height: 1; }
+.rw-swap .rw-face { width: 38px; height: 38px; font-size: 23px; }
+.rw .rw-tabs--v { padding: 12px 18px; border-bottom: 1px solid var(--line-light); }
+.rc-wp__note { margin: 12px 0 0; padding: 0 12px; font-size: 14px; line-height: 21px; color: var(--meta); }
+.rw-visit { display: grid; grid-template-columns: 1.35fr 1.1fr .8fr 38px; align-items: center; gap: 12px; min-height: 64px; padding: 6px 18px; }
 .rw-visit + .rw-visit { border-top: 1px solid var(--line-light); }
 .rw .rw-visit--h { min-height: 38px; font-size: 12.5px; color: var(--meta); }
 .rw-visit.is-new { background: var(--green-50); }
@@ -222,16 +228,16 @@
 .rw-tl.is-on::before { display: none; }
 .rw-tl.is-on > i { background: var(--green); box-shadow: 0 0 0 4px var(--green-100); }
 .rw-form--v { position: absolute; right: 40px; top: 112px; width: 38%; border-radius: 18px; }
-.rw--name .rw-pill { left: 50%; bottom: 46px; width: max-content; margin-left: -190px; }
+.rw--name .rw-pill { left: 0; right: 0; bottom: 46px; width: max-content; margin: 0 auto; }
 .rw-app--s { height: auto; width: 60%; }
-.rw-acct { grid-template-columns: 34px minmax(0, 1fr) auto; min-height: 66px; }
+.rw-acct { grid-template-columns: 34px minmax(0, 1fr) auto; min-height: 60px; }
 .rw-acct.is-on { background: var(--green-50); }
-.rw-menu { position: absolute; left: 32%; top: 292px; width: 232px; padding: 8px; }
+.rw-menu { position: absolute; left: 32%; top: 306px; width: 232px; padding: 8px; }
 .rw-menu p { display: flex; align-items: center; gap: 9px; padding: 10px; border-radius: 11px; font-weight: 500; color: var(--ink); }
 .rw .rw-menu__h { padding: 6px 10px; font-size: 12.5px; color: var(--meta); }
 .rw-menu .is-on { background: var(--green-strong); color: #fff; }
-.rw-flow--s { position: absolute; right: 34px; top: 321px; height: auto; }
-.rw-w--x { position: absolute; left: calc(32% + 232px); top: 349px; width: calc(68% - 490px); height: 2px; }
+.rw-flow--s { position: absolute; right: 34px; top: 335px; height: auto; }
+.rw-w--x { position: absolute; left: calc(32% + 232px); top: 363px; width: calc(68% - 490px); height: 2px; }
 
 /* ---------- With JavaScript: one tab, one open card, one window ---------- */
 .js .rc-wp:not(.is-on) { display: none; }
@@ -354,7 +360,7 @@
   .rw-chart, .rw-top { margin-top: 10px; padding-top: 12px; }
   .rw-top .rw-row:last-child { display: none; }
   .rw-top .rw-row { grid-template-columns: 18px 1fr 24px; } .rw-top .rw-m { display: none; }
-  .rw-visit { grid-template-columns: minmax(0, 1fr) auto 34px; gap: 8px; padding: 8px 14px; min-height: 64px; }
+  .rw-visit { grid-template-columns: minmax(0, 1fr) auto 34px; gap: 8px; padding: 6px 14px; min-height: 62px; }
   .rw-pg { display: none; }
   .rw-v small { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .rw-visitc { left: 16px; top: 16px; width: calc(100% - 32px); padding: 15px; }
@@ -362,9 +368,10 @@
   .rw-tl { padding-bottom: 12px; }
   .rw-form--v { left: 16px; right: 16px; top: auto; bottom: 16px; width: auto; }
   .rw-app--s { width: 100%; }
-  .rw-app--s .rw-acct:nth-child(n + 5) { display: none; }
+  .rw-app--s .rw-bar { display: none; }
+  .rw-app--s .rw-acct:nth-child(n + 6) { display: none; }
   .rw-acct { min-height: 56px; }
-  .rw-menu { left: auto; right: 24px; top: 232px; width: 200px; }
+  .rw-menu { left: auto; right: 24px; top: 212px; width: 200px; }
   .rw-menu p:last-child { display: none; }
   .rw-flow--s { right: auto; left: 28px; bottom: 20px; }
 }

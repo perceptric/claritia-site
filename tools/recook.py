@@ -6,7 +6,7 @@ from pathlib import Path
 from recook_workspace import SECTION as WORKSPACE
 
 ROOT = Path(__file__).resolve().parent.parent
-V = 4
+V = 5
 h = (ROOT / "index.html").read_text()
 icon = lambda n: f'<svg class="i" aria-hidden="true"><use href="#{n}"/></svg>'
 photo = lambda n, alt, eager=False: f'<img src="/assets/recook/photos/{n}.webp" alt="{alt}" loading="{"eager" if eager else "lazy"}">'

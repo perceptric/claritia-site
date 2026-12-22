@@ -116,27 +116,31 @@ social_stats = f'''<div class="rw-kpis">{kpi("Reach", "48.2K", "+18%", .1)}{kpi(
 # ---------- Visitors ----------
 co = lambda c, letter: f'<i class="rw-co" style="--c:{c}">{letter}</i>'
 visit = lambda who, name, sub, page, src, when, d, cls="": at(d, f'<span class="rw-v">{who}<span><b>{name}</b><small>{sub}</small></span></span><span class="rw-pg">{page}</span><span class="rw-src">{src}</span><small>{when}</small>', f"rw-visit {cls}")
-visit_live = f'''<div class="rw-c rw-app">{bar("Visitors", '<span class="rw-livedot"></span>Live')}
+# Unknown visitors get the app's own silly names and faces (src/lib/visitors/names.ts there)
+face = lambda e: f'<i class="rw-face">{e}</i>'
+brand = lambda f: f'<i class="rw-co rw-co--l">{lg(f)}</i>'
+views = lambda on: '<p class="rw-tabs rw-tabs--v">' + "".join(f"<b>{t}</b>" if t == on else f"<span>{t}</span>" for t in ("Visitors", "Companies")) + "</p>"
+visit_live = f'''<div class="rw-c rw-app">{bar("Visitors", '<span class="rw-livedot"></span>Live')}{views("Visitors")}
 <p class="rw-visit rw-visit--h"><span>Visitor</span><span class="rw-pg">Pages</span><span class="rw-src">Source</span><span>When</span></p>
-{visit(co("#5429d6", "F"), "Fieldnote", "Austin, United States", "Pricing, Case studies", lg("openai.svg") + "ChatGPT", "Now", 1, "is-new")}
-{visit(co("#0a7a52", "B"), "Brightline", "Toronto, Canada", "Home, Pricing", icon("sp-search") + "Search", "1m", .2)}
-{visit(av("men-32"), "Leo Park " + tag("Form"), "Harbor Studio", "Pricing, Book a demo", lg("linkedin.svg") + "LinkedIn", "4m", .3)}
-{visit(co("#a3a3a3", icon("sp-globe")), "Unknown", "Germany", "Blog", icon("sp-link") + "Direct", "6m", .4)}
-{visit(co("#c2410c", "O"), "Oakline", "Leeds, United Kingdom", "Integrations, Pricing", icon("sp-mail") + "Email", "9m", .5)}
-{visit(co("#1e4f9a", "M"), "Marlow Foods", "Chicago, United States", "Case studies", icon("sp-search") + "Search", "12m", .6)}</div>'''
+{visit(face("🚀"), "Elon Musk " + tag("Form"), "Tesla", "Pricing, Pricing, Pricing", lg("x.svg") + "X", "Now", 1, "is-new")}
+{visit(brand("openai.svg"), "OpenAI", "San Francisco, US", "Home, Pricing", lg("claude.svg") + "Claude", "1m", .2)}
+{visit(face("🥔"), "Turbo Potato", "Germany", "Blog", icon("sp-link") + "Direct", "4m", .3)}
+{visit(brand("claude.svg"), "Claude", "San Francisco, US", "Docs, Pricing", lg("openai.svg") + "ChatGPT", "6m", .4)}
+{visit(brand("amazon.svg"), "Amazon", "Seattle, US", "Integrations, Pricing", icon("sp-search") + "Search", "9m", .5)}
+{visit(face("🦦"), "Sleepy Otter", "Canada", "Home", icon("sp-link") + "Direct", "12m", .6)}</div>'''
 
 step = lambda t, s, d, c="": at(d, f"<i></i><span><b>{t}</b><small>{s}</small></span>", f"rw-tl {c}")
-visit_name = f'''<div class="rw-c rw-visitc"><div class="rw-swap"><div class="rw-swap__a">{co("#5429d6", "F")}<span><b>Someone at Fieldnote</b><small>First visit, 2:04 PM</small></span></div>
-<div class="rw-swap__b">{av("women-68", "rw-av--l")}<span><b>Ivy Lee {tag("Form")}</b><small>Head of Growth, Fieldnote</small></span></div></div>
-{step("Came from ChatGPT", "2:04 PM", .2)}{step("Read Pricing", "3m 10s", .5)}{step("Read Case studies", "1m 45s", .8)}{step("Filled in Book a demo", "2:11 PM", 2.5, "is-on")}</div>
-<div class="rw-c rw-form rw-form--v"><h4>Book a demo</h4><div class="rw-f"><small>Name</small><span><span class="ty" style="--n:7;--d:1">Ivy Lee</span></span></div><div class="rw-f"><small>Work email</small><span><span class="ty" style="--n:21;--d:1.5">ivy@fieldnote.example</span></span></div><span class="rw-go">Book my demo</span></div>
-{at(3.1, icon("sp-shield") + "No form filled in? Then no name, just the company.", "rw-c rw-pill rw-wide")}'''
+visit_name = f'''<div class="rw-c rw-visitc"><div class="rw-swap"><div class="rw-swap__a">{face("🧦")}<span><b>Spicy Sock</b><small>Texas, 2:04 PM</small></span></div>
+<div class="rw-swap__b">{face("🚀")}<span><b>Elon Musk {tag("Form")}</b><small>Tesla</small></span></div></div>
+{step("Came from X", "2:04 PM", .2)}{step("Read Pricing", "3m 10s", .5)}{step("Read Pricing again", "1m 45s", .8)}{step("Filled in Book a demo", "2:11 PM", 2.5, "is-on")}</div>
+<div class="rw-c rw-form rw-form--v"><h4>Book a demo</h4><div class="rw-f"><small>Name</small><span><span class="ty" style="--n:9;--d:1">Elon Musk</span></span></div><div class="rw-f"><small>Work email</small><span><span class="ty" style="--n:18;--d:1.5">elon@tesla.example</span></span></div><span class="rw-go">Book my demo</span></div>
+{at(3.1, icon("sp-shield") + "No form filled in? Spicy Sock it is.", "rw-c rw-pill rw-wide")}'''
 
-acct = lambda c, l, n, s, t, tc, d, on="": at(d, f'{co(c, l)}<span><b>{n}</b><small>{s}</small></span>{tag(t, tc)}', f"rw-row rw-acct {on}")
-visit_act = f'''<div class="rw-c rw-app rw-app--s">{bar("Accounts", "")}
-{acct("#5429d6", "F", "Fieldnote", "3 people, 11 visits", "Ready to buy", "g", .2, "is-on")}{acct("#0a7a52", "B", "Brightline", "1 person, 5 visits", "Engaged", "b", .3)}{acct("#c2410c", "O", "Oakline", "4 visits", "Engaged", "b", .4)}{acct("#1e4f9a", "M", "Marlow Foods", "1 visit", "Aware", "x", .5)}</div>
-{at(1, f'<p class="rw-menu__h">Ivy Lee at Fieldnote</p><p class="is-on">{icon("sp-flow")}Add to workflow</p><p>{icon("sp-users")}Open in Audiences</p>', "rw-c rw-menu")}
-<svg class="rw-w rw-w--x" viewBox="0 0 100 2" preserveAspectRatio="none" aria-hidden="true"><path d="M0 1H100"/><path class="go" d="M0 1H100"/></svg><div class="rw-flow rw-flow--s">{at(1.8, node(icon("sp-users"), "Ivy Lee added", "From Visitors", "rw-n--s"))}<svg class="rw-w" viewBox="0 0 2 30" aria-hidden="true"><path d="M1 0V30"/><path class="go" d="M1 0V30"/></svg>{at(2.2, node(icon("sp-mail"), "Send email", "Questions about pricing?"))}<svg class="rw-w" viewBox="0 0 2 30" aria-hidden="true"><path d="M1 0V30"/><path class="go" d="M1 0V30"/></svg>{at(2.6, node(lg("slack.svg"), "Slack message", "Tell Maya in #sales"))}</div>'''
+acct = lambda f, n, s, t, tc, d, on="": at(d, f'{brand(f)}<span><b>{n}</b><small>{s}</small></span>{tag(t, tc)}', f"rw-row rw-acct {on}")
+visit_act = f'''<div class="rw-c rw-app rw-app--s">{bar("Visitors", "")}{views("Companies")}
+{acct("tesla.svg", "Tesla", "3 people, 11 visits", "Ready to buy", "g", .2, "is-on")}{acct("openai.svg", "OpenAI", "2 people, 5 visits", "Engaged", "b", .3)}{acct("claude.svg", "Claude", "4 visits", "Engaged", "b", .4)}{acct("amazon.svg", "Amazon", "1 visit", "Aware", "x", .5)}</div>
+{at(1, f'<p class="rw-menu__h">Elon Musk at Tesla</p><p class="is-on">{icon("sp-flow")}Add to workflow</p><p>{icon("sp-users")}Open in Audiences</p>', "rw-c rw-menu")}
+<svg class="rw-w rw-w--x" viewBox="0 0 100 2" preserveAspectRatio="none" aria-hidden="true"><path d="M0 1H100"/><path class="go" d="M0 1H100"/></svg><div class="rw-flow rw-flow--s">{at(1.8, node(icon("sp-users"), "Elon Musk added", "From Visitors", "rw-n--s"))}<svg class="rw-w" viewBox="0 0 2 30" aria-hidden="true"><path d="M1 0V30"/><path class="go" d="M1 0V30"/></svg>{at(2.2, node(icon("sp-mail"), "Send email", "Questions about pricing?"))}<svg class="rw-w" viewBox="0 0 2 30" aria-hidden="true"><path d="M1 0V30"/><path class="go" d="M1 0V30"/></svg>{at(2.6, node(lg("slack.svg"), "Slack message", "Tell Maya in #sales"))}</div>'''
 
 # ---------- The section ----------
 PRODUCTS = [
@@ -156,8 +160,8 @@ PRODUCTS = [
         ("sp-chart", "Analytics", "See your reach, your best posts and how many people signed up because of them.", social_stats, "stats"),
     ]),
     ("visitors", "Visitors", "sp-users", "", "", [
-        ("sp-globe", "Live visits", "See which companies are on your site right now, what they're reading and where they came from.", visit_live, "live"),
-        ("sp-pen", "Names from your forms", "When a visitor fills in your form, the visit gets their name, along with every page they read that day.", visit_name, "name"),
+        ("sp-globe", "Live visits", "See who's on your site right now and what they're reading. If we can't tell who it is, they get a funny name.", visit_live, "live"),
+        ("sp-pen", "Names from your forms", "Spicy Sock fills in your form, and now you know who it is, along with every page they read that day.", visit_name, "name"),
         ("sp-send", "Follow up while it's warm", "See who's ready to buy, then add them to a workflow in one click.", visit_act, "act"),
     ]),
 ]
@@ -174,7 +178,7 @@ def item(p, k, card):
 tabs = "".join(f'<button type="button" role="tab" id="wt-{p}" aria-controls="wp-{p}" aria-selected="{"true" if n == 0 else "false"}"{"" if n == 0 else " tabindex=\"-1\""}>{icon(ic)}{name}</button>' for n, (p, name, ic, *_) in enumerate(PRODUCTS))
 panels = "".join(
     f'<div class="rc-wp{" is-on" if n == 0 else ""}" id="wp-{p}" role="tabpanel" aria-labelledby="wt-{p}"><ol>' + "".join(item(p, k, c) for k, c in enumerate(cards)) + "</ol>"
-    + (f'<a class="rc-wp__go" href="{href}">{more}{icon("sp-arrow")}</a>' if href else "") + "</div>"
+    + (f'<a class="rc-wp__go" href="{href}">{more}{icon("sp-arrow")}</a>' if href else '<p class="rc-wp__note">Sample data. These people and companies aren’t Claritia customers.</p>') + "</div>"
     for n, (p, name, ic, href, more, cards) in enumerate(PRODUCTS))
 
 SECTION = f'''<section class="sp-sec rc-ws" id="workspace" aria-labelledby="all-h"><div class="sp-frame">
