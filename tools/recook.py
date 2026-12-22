@@ -3,8 +3,10 @@ questions, header and footer stay the real ones. Run: python3 tools/recook.py. N
 import re
 from pathlib import Path
 
+from recook_workspace import SECTION as WORKSPACE
+
 ROOT = Path(__file__).resolve().parent.parent
-V = 3
+V = 4
 h = (ROOT / "index.html").read_text()
 icon = lambda n: f'<svg class="i" aria-hidden="true"><use href="#{n}"/></svg>'
 photo = lambda n, alt, eager=False: f'<img src="/assets/recook/photos/{n}.webp" alt="{alt}" loading="{"eager" if eager else "lazy"}">'
@@ -29,7 +31,7 @@ def section(label):
 swap("<title>Claritia: The Agentic Marketing Platform</title>", "<title>Claritia homepage recook</title>\n<meta name=\"claude:search\" content=\"A working demo of a new Claritia home page: a marketing platform's landing page with smiling people, moving line drawings, a tabbed product demo, photo cards, pricing and questions. White and green, with a slanted moving calendar behind the headline.\">")
 h = re.sub(r'<link rel="canonical".*?>\n', '<meta name="robots" content="noindex">\n', h)
 h = re.sub(r'<script defer src="https://app\.tryclaritia\.com/f/embed\.js".*?</script>\n', "", h)
-swap("</head>", f'<link rel="stylesheet" href="/assets/recook/recook.css?v={V}">\n</head>')
+swap("</head>", f'<link rel="stylesheet" href="/assets/recook/recook.css?v={V}">\n<link rel="stylesheet" href="/assets/recook/workspace.css?v={V}">\n</head>')
 swap("</body>", f'<script src="/assets/recook/recook.js?v={V}" defer></script>\n</body>')
 
 # ---------- Hero ----------
@@ -84,6 +86,12 @@ swap(section("diff-h"), f'''<section class="sp-sec rc-ba" aria-labelledby="diff-
 </div></div></section>
 ''')
 
+# ---------- One workspace comes first, then "Connect" ----------
+swap(section("all-h"), "")
+swap("Run it in Claritia, or connect", "Connect")
+mcp = section("mcp-h")
+swap(mcp, WORKSPACE + mcp)
+
 # ---------- The green band ----------
 band = f'''<section class="rc-bandwrap" aria-labelledby="band-h"><div class="rc-band">
 <div class="rc-band__t"><h2 id="band-h">No marketing team yet? Start with one sentence.</h2>
@@ -93,24 +101,10 @@ band = f'''<section class="rc-bandwrap" aria-labelledby="band-h"><div class="rc-
 </div></section>
 '''
 stack = section("stack-h")
-bento = section("all-h")
 swap(stack, "")
-swap(bento, band + bento + stack)
+mcp = section("mcp-h")
+swap(mcp, mcp + band + stack)
 
-
-def drop(label, start, names):
-    """Takes whole blocks out of one section: every block opens with `start`, and goes if it holds one of `names`."""
-    old = section(label)
-    head, *blocks = re.split(f"(?={re.escape(start)})", old)
-    last, tail = re.match(r"(.*?</p>\s*</div>|.*?</a>)(.*)", blocks[-1], re.S).groups()
-    blocks[-1] = last
-    kept = [b for b in blocks if not any(n in b for n in names)]
-    assert len(blocks) - len(kept) == len(names), (label, len(blocks), len(kept))
-    swap(old, head + "".join(kept) + tail)
-
-
-# Fewer cards: the six steps already show forms and brand
-drop("all-h", '<div class="sp-box', ["Your whole team <", "Forms on <", "Everything <"])
 
 # ---------- Blog covers, the last screen and the footer: an envelope ----------
 h = re.sub(r'<a class="sp-post" href="(/blog/[^"]+/)">', r'<a class="sp-post" href="\1"><img class="rc-cover" src="\1cover.png" alt="" loading="lazy" width="1200" height="630">', h)

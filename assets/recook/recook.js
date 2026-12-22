@@ -49,7 +49,7 @@
   var load = function () {
     if (ready) return ready;
     var add = function (src) { return new Promise(function (ok, no) { var s = document.createElement("script"); s.src = src; s.onload = ok; s.onerror = no; document.head.appendChild(s); }); };
-    ready = add("/assets/hairline/kernel.js").then(function () { return add("/assets/recook/figures.js?v=3"); });
+    ready = add("/assets/hairline/kernel.js").then(function () { return add("/assets/recook/figures.js?v=4"); });
     return ready;
   };
   var near = new IntersectionObserver(function (es) {
@@ -91,6 +91,54 @@
       window.setTimeout(type, wait);
     };
     window.setTimeout(type, 2200);
+  }
+
+  // ---------- One workspace: tabs, three cards each, and the line that moves on to the next one ----------
+  var ws = document.querySelector(".rc-ws");
+  if (ws) {
+    var tabs = all(".rc-wt [role=tab]"), panels = all(".rc-wp");
+    var wide = window.matchMedia("(min-width: 1001px)");
+    var openCard = function (panel, k) {
+      Array.prototype.forEach.call(panel.querySelectorAll(".rc-wi"), function (li, i) {
+        li.classList.toggle("is-on", i === k);
+        li.querySelector(".rc-wi__h").setAttribute("aria-expanded", String(i === k));
+      });
+    };
+    var openTab = function (n, focus) {
+      tabs.forEach(function (t, i) {
+        t.setAttribute("aria-selected", String(i === n));
+        t.tabIndex = i === n ? 0 : -1;
+        panels[i].classList.toggle("is-on", i === n);
+      });
+      openCard(panels[n], 0);
+      if (focus) tabs[n].focus();
+    };
+    // Picking something yourself stops it from moving on
+    var hold = function () { ws.classList.add("is-held"); };
+    tabs.forEach(function (t, n) {
+      t.addEventListener("click", function () { hold(); openTab(n); });
+      t.addEventListener("keydown", function (e) {
+        var to = { ArrowRight: n + 1, ArrowLeft: n - 1, Home: 0, End: tabs.length - 1 }[e.key];
+        if (to === undefined) return;
+        e.preventDefault();
+        hold();
+        openTab((to + tabs.length) % tabs.length, true);
+      });
+    });
+    panels.forEach(function (panel, n) {
+      Array.prototype.forEach.call(panel.querySelectorAll(".rc-wi"), function (li, k, list) {
+        li.querySelector(".rc-wi__h").addEventListener("click", function () {
+          hold();
+          var before = this.getBoundingClientRect().top;
+          openCard(panel, k);
+          if (!wide.matches) window.scrollBy({ top: this.getBoundingClientRect().top - before, behavior: "instant" });
+        });
+        li.querySelector(".rc-wi__bar").addEventListener("animationend", function () {
+          if (k + 1 < list.length) openCard(panel, k + 1); else openTab((n + 1) % panels.length);
+        });
+      });
+    });
+    new IntersectionObserver(function (es) { ws.classList.toggle("is-seen", es[es.length - 1].isIntersecting); }, { rootMargin: "-25% 0px -25% 0px" }).observe(ws.querySelector(".rc-wbox"));
   }
 
   // ---------- One pause button ----------
