@@ -14,7 +14,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&amp;display=swap">
-<link rel="stylesheet" href="/assets/site.css?v=24">
+<link rel="stylesheet" href="/assets/site.css?v=25">
+<link rel="stylesheet" href="/assets/recook/shared.css?v=11">
 <style>
 .legal{width:calc(var(--frame) - 2 * var(--frame-pad));max-width:720px;margin-inline:auto;padding:72px 0 120px;color:var(--ink-2);line-height:1.65}
 .legal h1{margin:20px 0 6px}
@@ -33,7 +34,7 @@
 <script defer src="https://app.tryclaritia.com/f/embed.js" data-site="c008a6400aee4d20af3f1b08a62b1aac"></script>
 <script>document.documentElement.classList.add("js");setTimeout(function(){if(!document.documentElement.classList.contains("rv-on"))document.querySelectorAll(".reveal").forEach(function(e){e.classList.add("is-in")})},2500);</script>
 </head>
-<body>
+<body class="sp-page rc-page">
 <a class="skip" href="#main">Skip to content</a>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -190,8 +191,7 @@
       <div class="site-footer__brand">
         <a class="logo" href="/" aria-label="Claritia home"><svg aria-hidden="true"><use href="#mark"/></svg>Claritia</a>
         <p>Email, social, forms and campaigns, in one workspace</p>
-        <div class="site-footer__figure" data-slot-figure aria-hidden="true"></div>
-        <p class="site-footer__slot" data-slot-caption aria-hidden="true"></p>
+        <div class="site-footer__figure" aria-hidden="true"><div class="rc-fig rc-env rc-env--once" data-fig="envelope"></div></div>
       </div>
       <div class="site-footer__col"><h2>Platform</h2><ul><li><a href="/platform/campaigns">Campaigns</a></li><li><a href="/platform/email">Email</a></li><li><a href="/platform/social">Social</a></li><li><a href="/platform/forms">Forms and pages</a></li><li><a href="/platform/ai">Claritia AI</a></li></ul></div>
       <div class="site-footer__col"><h2>Integrations</h2><ul><li><a href="/integrations/hubspot">HubSpot</a></li><li><a href="/integrations/salesforce">Salesforce</a></li><li><a href="/integrations/shopify">Shopify</a></li><li><a href="/integrations/wordpress">WordPress</a></li><li><a href="/integrations/webflow">Webflow</a></li><li><a href="/integrations/google-analytics">Google Analytics</a></li><li><a class="site-footer__more" href="/integrations">See all 65<svg class="i" aria-hidden="true"><use href="#arrow"/></svg></a></li></ul></div>
@@ -206,6 +206,7 @@
   </div>
 </footer>
 
-<script src="/assets/site.js?v=15" defer></script>
+<script src="/assets/site.js?v=16" defer></script>
+<script src="/assets/recook/recook.js?v=11" defer></script>
 </body>
 </html>

@@ -289,21 +289,7 @@ html:not(.js) .nav__group:hover .nav__panel { opacity: 1; visibility: visible; t
 .qa a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
 
 /* The closing band on generated pages: dark, like the home page's last prompt */
-.close { position: relative; padding: 112px 0 120px; background: var(--dark); color: #fff; }
-.close::before { content: ""; position: absolute; inset: 0; width: var(--frame); margin: 0 auto; border-left: 1px solid rgba(255,255,255,.06); border-right: 1px solid rgba(255,255,255,.06); pointer-events: none; }
-.close__in { position: relative; display: flex; flex-direction: column; align-items: center; gap: 24px; text-align: center; }
-.close .h2 { max-width: 760px; color: #fff; }
-.close .small { color: var(--dark-body); }
-.close__mark { width: 72px; height: 72px; overflow: visible; }
-.close__mark .b { fill: none; stroke: rgba(255,255,255,.55); stroke-width: 1.5; stroke-linecap: round; }
-.close__mark .c { fill: none; stroke: var(--green-300); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
-.js .close__mark .b, .js .close__mark .c { stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset 800ms var(--ease-out); }
-.js .close__mark .c { transition-delay: 700ms; }
-.js .is-in .close__mark .b, .js .is-in .close__mark .c { stroke-dashoffset: 0; }
 .close__ctas { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 4px; }
-.close .btn--ghost { background: rgba(255,255,255,.08); color: #fff; box-shadow: var(--sh-dark); }
-.close .btn--ghost:hover { background: rgba(255,255,255,.14); }
-.js .reading .close__mark .b, .js .reading .close__mark .c { stroke-dashoffset: 0; }
 .reading .close__mark .b { stroke: var(--ink); }
 .reading .close__mark .c { stroke: var(--green); }
 
@@ -728,7 +714,6 @@ button.tabb { cursor: pointer; }
   .tiles span { opacity: 1; }
   .col3.on .line i { width: 100%; }
   .js .reveal { opacity: 1; filter: none; transform: none; }
-  .js .close__mark .b, .js .close__mark .c { stroke-dashoffset: 0; }
 }
 
 /* Mega menus: Form templates and Integrations, in columns */
@@ -884,12 +869,10 @@ button.tabb { cursor: pointer; }
   .site-footer.fx.is-word.is-settled .site-footer__word span:hover { transform: translateY(-6%); color: rgba(255, 255, 255, .09); }
 }
 
-/* Footer: the Slot figure, drawn with Hairline (assets/hairline), on screens wide enough for a pointer */
-.site-footer__figure, .site-footer__slot { display: none; }
-@media (min-width: 901px) {
-  .js .site-footer__figure { display: block; width: 260px; margin: 18px 0 0 -22px; cursor: pointer; --hairline-plate: var(--dark); --hairline-hi: var(--green-300); --hairline-edge: #8c8c84; --hairline-mid: #5c5c55; --hairline-lo: #3d3d38; --hairline-stroke: 1; }
-  .js .site-footer__slot { display: block; min-height: 20px; margin-top: 2px; font-size: 13px; line-height: 20px; color: var(--dark-body); font-variant-numeric: tabular-nums; }
-}
+/* Footer: the envelope, drawn with Hairline (assets/hairline) by assets/recook/recook.js */
+.site-footer__figure { display: none; }
+.js .site-footer__figure { display: block; width: 240px; margin: 14px 0 0 -26px; cursor: pointer; }
+@media (max-width: 900px) { .js .site-footer__figure { width: 190px; margin: 8px 0 -10px -20px; } }
 
 /* The Platform menu is narrow, so it opens centered under its own button; the wide menus stay centered under the bar */
 @media (min-width: 901px) {

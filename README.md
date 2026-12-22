@@ -25,7 +25,7 @@ form templates, pricing and questions. The look is calm and light (`BRAND.md`).
 | `assets/site.css` | Tokens, type, buttons, chips, tags, the header, phone menu, footer, and every home section. |
 | `assets/site.js` | Menus, the phone menu, scroll reveals, the pricing switch and the cookie consent banner (see below). |
 | `assets/home.js` | The old home page's script (tiles, prompt, How it works, Compare). No page loads it now. |
-| `tools/last-prompt.html` | The dark "last prompt" box that closes the pricing and product pages (`shell.LAST_PROMPT`). |
+| `tools/kit.py`, `tools/windows.py`, `tools/people.py` | The parts every page shares: heroes with people, app windows, the green band and the closing envelope. |
 | `assets/logos/` | Logos of the tools Claritia works with. |
 | `assets/brand/` | Mark, favicon, Apple touch icon and the share image (`og-image.png`). |
 | `tools/shell.py` | Copies the sprite, header, phone menu and footer out of `index.html` and writes the shared `<head>`. |

@@ -4,8 +4,8 @@ scripts are in assets/recook/. Used by tools/sample.py; there is nothing to run 
 import re
 
 from home_workspace import SECTION as WORKSPACE
+from shell import RC_V as V
 
-V = 6
 h = ""
 icon = lambda n: f'<svg class="i" aria-hidden="true"><use href="#{n}"/></svg>'
 photo = lambda n, alt, eager=False: f'<img src="/assets/recook/photos/{n}.webp" alt="{alt}" loading="{"eager" if eager else "lazy"}">'
@@ -112,12 +112,6 @@ def steps() -> None:
     swap(mcp, mcp + band + stack)
 
 
-    # ---------- Blog covers, the last screen and the footer: an envelope ----------
+    # ---------- Blog covers ----------
     h = re.sub(r'<a class="sp-post" href="(/blog/[^"]+/)">', r'<a class="sp-post" href="\1"><img class="rc-cover" src="\1cover.png" alt="" loading="lazy" width="1200" height="630">', h)
-    swap('<div class="sp-frame"><div class="sp-end">', f'<div class="sp-frame"><div class="sp-end"><div class="rc-end rc-end--l">{photo("endL", "A woman in glasses laughing")}</div><div class="rc-end rc-end--r">{photo("endR", "A man in glasses with a wide smile")}</div>')
-    end = re.search(r'<div class="sp-end__orbits">.*?</div><i class="sp-end__glow"></i><div class="sp-end__figure" data-slot-figure></div>', h).group(0)
-    swap(end, f'<div class="sp-end__orbits"></div><i class="sp-end__glow"></i><div class="sp-end__figure">{fig("envelope", "rc-env")}</div>')
-    swap('Try Claritia <span class="sp-tone">for free.</span>', 'Your next launch <span class="sp-tone">could start today</span>')
-    close = section("end-h")
-    swap(close, close.replace("</div></div>\n</section>", '</div><p class="rc-credit">Photos from Burst, Nappy and StockSnap. The people in them aren’t Claritia customers.</p></div>\n</section>'))
     swap('<body class="home sp-page">', '<body class="home sp-page rc">')

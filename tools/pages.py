@@ -1,30 +1,37 @@
 """Builds the Platform pages at /platform/<slug>/ from tools/pages.json and the Solutions pages at /solutions/<slug>/ from
-tools/solutions.json, with the parts of the home page: a hero with a picture of Claritia at work, three feature blocks, what
-it works with, the industries, four questions and the dark end. Names and numbers in the pictures are samples
+tools/solutions.json, with the parts of the home page (tools/kit.py): a green hero with people and Claritia at work, app
+windows beside their words (tools/windows.py), the green band, the industries, questions and the envelope. Who is on which
+page and which windows it shows is in tools/people.py. Names and numbers in the pictures are samples
 (BRAND.md). Run after tools/nav.py and tools/sample.py: python3 tools/pages.py, then python3 tools/nav.py again so the
 menus link the new pages."""
 import html
 import json
 import re
 
+import kit
 import nav
+import people
 import sample
 import shell
 import solutions_plus as plus
 import ui_art
+import windows
 
 ROOT = shell.ROOT
 # (folder, data file, the first word of the breadcrumb)
 SECTIONS = [("platform", "pages.json", "Platform"), ("solutions", "solutions.json", "Solutions"), ("compare", "compare.json", "Compare")]
 DATA = {folder: json.loads((ROOT / "tools" / src).read_text()) for folder, src, _ in SECTIONS}
-CSS = ('<link rel="stylesheet" href="/assets/sample.css?v=17">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=5">\n'
-       '<link rel="stylesheet" href="/assets/pages.css?v=11">\n<link rel="stylesheet" href="/assets/ui-art.css?v=6">\n')
+CSS = ('<link rel="stylesheet" href="/assets/sample.css?v=21">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=7">\n'
+       '<link rel="stylesheet" href="/assets/pages.css?v=13">\n<link rel="stylesheet" href="/assets/ui-art.css?v=8">\n'
+       f'<link rel="stylesheet" href="/assets/recook/workspace.css?v={shell.RC_V}">\n')
 JS = '<script src="/assets/sample.js?v=5" defer></script>\n'
 i, lg, tag = sample.i, sample.lg, sample.tag
 esc = lambda s: html.escape(s, quote=True)
 
 # Logos that are drawn in place, not loaded from /assets/logos.
-DRAWN = {"instagram": sample.IG, "x": sample.XL, "claude": sample.CLAUDE, "chatgpt": sample.GPT, "cursor": sample.CURSOR}
+DRAWN = {"instagram": sample.IG, "x": sample.XL, "claude": sample.CLAUDE, "chatgpt": sample.GPT, "cursor": sample.CURSOR,
+         # the Typeform logo file is a word, which nobody can read this small
+         "typeform": '<svg viewBox="0 0 24 24" width="24" height="24" fill="#262627"><rect x="2" y="5" width="5" height="14" rx="2.5"/><rect x="9" y="5" width="13" height="14" rx="4.5"/></svg>'}
 TONES = {"Ready": "g", "Sent": "g", "Approved": "g", "Verified": "g", "Winner": "g", "Top": "g", "Scheduled": "g", "Posted": "g", "Done": "g",
          "Draft": "o", "Waiting": "o", "Needs you": "o"}
 
@@ -66,23 +73,35 @@ ANIM_V = 3
 def anim(p: dict) -> str:
     """The hero animation: a still poster, with the live animation laid over it once the page's script runs. The
     animation is a page of its own in /assets/heroes (built in the claritia-animations project) and shows its poster
-    frame when the visitor asks for less motion."""
+    frame when the visitor asks for less motion. The loop opens on an empty app, so the finished picture stays up for a
+    moment first."""
     a = p["anim"]
     return (f'<div class="pg-anim"><img src="/assets/heroes/{a}.webp?v={ANIM_V}" width="1600" height="1000" alt="{esc(p["anim_alt"])}" fetchpriority="high">'
             f'<iframe data-src="/assets/heroes/{a}.html?v={ANIM_V}" title="{esc(p["anim_alt"])}" tabindex="-1" aria-hidden="true" loading="lazy"></iframe></div>'
-            '<script>document.querySelectorAll(".pg-anim iframe[data-src]").forEach(f=>{f.onload=()=>f.classList.add("on");f.src=f.dataset.src;f.removeAttribute("data-src")})</script>')
+            '<script>document.querySelectorAll(".pg-anim iframe[data-src]").forEach(f=>setTimeout(()=>{f.onload=()=>f.classList.add("on");f.src=f.dataset.src;f.removeAttribute("data-src")},2400))</script>')
 
 
-def hero(p: dict, group: str, top: str) -> str:
-    return f"""<section class="sp-hero pg-hero" aria-labelledby="hero-h">
-<div class="sp-frame">
-<p class="pg-crumb"><a href="/">{top}</a><span aria-hidden="true">/</span>{esc(group)}</p>
-<h1 class="sp-h1" id="hero-h">{esc(p["h1"])} <span class="sp-green">{esc(p["tone"])}</span></h1>
-<p class="sp-lead">{esc(p["lead"])}</p>
-<p class="sp-cta"><a class="btn btn--primary btn--lg" href="{sample.SIGNUP}">Start free trial{i("arrow")}</a><a class="btn btn--outline btn--lg" href="{sample.DEMO}">Book a demo</a></p>
-{anim(p) if p.get("anim") else f'<div class="pg-shot">{shot(p)}</div>'}
-</div>
-</section>"""
+def hero(p: dict, group: str, top: str, me: dict, folder: str) -> str:
+    crumb = f'<p class="pg-crumb"><a href="/">{top}</a><span aria-hidden="true">/</span>{esc(p["name"] if folder == "compare" else group)}</p>'
+    show = "" if folder == "compare" else anim(p) if p.get("anim") else f'<div class="pg-shot">{shot(p)}</div>'
+    return kit.hero(p["h1"], p["tone"], p["lead"], me["who"], crumb, kit.buttons(("Start free trial", sample.SIGNUP), ("Book a demo", sample.DEMO)), show)
+
+
+def before_after(p: dict, me: dict) -> str:
+    """Compare pages: what you juggle today beside one place for all of it."""
+    b, other = me["before"], esc(p["other"])
+    def tool(f, text):
+        name = {"buffer.svg": "Buffer", "mailchimp.svg": "Mailchimp", "typeform.svg": "Typeform", "hubspot.svg": "HubSpot"}[f]
+        m = mark("logo:" + f[:-4])
+        return f'<li>{m}<span><b>{name}</b><small>{esc(text)}</small></span></li>'
+    old = "".join(tool(b[n], b[n + 1]) for n in range(0, 6, 2))
+    new = "".join(f"<li>{i(ic)}<span><b>{t}</b><small>{d}</small></span></li>" for ic, t, d in [("mail", "Email", "Campaigns and automations"), ("social", "Social", "Four networks and one inbox"), ("form", "Forms", "With the follow-up built in")])
+    return f"""<section class="sp-sec rc-ba" aria-labelledby="ba-h"><div class="sp-frame">
+<div class="sp-head"><h2 class="sp-h2" id="ba-h">Three tools <span class="sp-tone">or just one</span></h2></div>
+<div class="sp-diff">
+<div class="sp-diffbox sp-diffbox--old"><p class="rc-ba__l">Before</p><h3>{other}, plus a tool for everything else</h3><ul class="pg-ba">{old}</ul></div>
+<div class="sp-diffbox"><p class="rc-ba__l rc-ba__l--on">After</p><h3>All of it in Claritia</h3><ul class="pg-ba pg-ba--new">{new}</ul></div>
+</div></div></section>"""
 
 
 def blocks(p: dict) -> str:
@@ -156,7 +175,7 @@ def industries(current: str = "") -> str:
 <div class="sp-frame">
 <div class="sp-head pg-indhead"><h2 class="sp-h2" id="ind-h">Made for your industry. <span class="sp-tone">See it in yours.</span></h2>
 <p class="sp-lead">Clinics, gyms, law firms and online shops all grow with Claritia. Pick yours and watch it work.</p></div>
-<div class="pg-itabs-w"><div class="pg-itabs" role="tablist" aria-label="Industries">{"".join(tabs)}</div><a class="pg-itabs__go" href="{shell_signup()}">Start free{i("arrow")}</a></div>
+<div class="pg-itabs-w"><div class="pg-itabs" role="tablist" style="--cols:{-(-len(items) // 2)}" aria-label="Industries">{"".join(tabs)}</div></div>
 <div class="pg-ipanes">{"".join(panes)}</div>
 </div>
 <script>(()=>{{const r=document.currentScript.closest('section'),t=[...r.querySelectorAll('.pg-itab')],p=[...r.querySelectorAll('.pg-ipane')];
@@ -166,10 +185,6 @@ t.forEach((b,k)=>b.addEventListener('click',()=>{{go(k);b.scrollIntoView({{block
 const bar=r.querySelector('.pg-itabs'),cur=t.find(b=>b.getAttribute('aria-selected')==='true');if(cur)bar.scrollLeft=cur.offsetLeft-bar.offsetWidth/2+cur.offsetWidth/2;
 new IntersectionObserver((e,o)=>{{if(e[0].isIntersecting){{load(t.findIndex(b=>b.getAttribute('aria-selected')==='true'));o.disconnect()}}}},{{rootMargin:'300px'}}).observe(r)}})()</script>
 </section>"""
-
-
-def shell_signup() -> str:
-    return getattr(sample, "SIGNUP", "/signup")
 
 
 def mcp_sec() -> str:
@@ -237,21 +252,6 @@ def faq_ld(p: dict) -> str:
     return f'<script type="application/ld+json">{json.dumps(data)}</script>\n'
 
 
-def sec_row(n: int, s: dict) -> str:
-    """One big section of a product page: a label, a headline and a few lines beside a picture of that part of the app."""
-    more = f'<p class="sp-cta sp-cta--left"><a class="btn btn--outline" href="{esc(s["link"][1])}">{esc(s["link"][0])}{i("arrow")}</a></p>' if s.get("link") else ""
-    return f"""<div class="pr-row{' pr-row--flip' if n % 2 else ''}">
-<div class="pr-copy"><p class="pr-label">{esc(s["label"])}</p><h2 class="pr-h">{esc(s["h"])}</h2><p class="pr-text">{esc(s["text"])}</p>{more}</div>
-<div class="pr-pic">{shot(s)}</div>
-</div>"""
-
-
-def secs(p: dict) -> str:
-    return f"""<section class="sp-sec pr-secs" aria-label="{esc(p["name"])}">
-<div class="sp-frame">{"".join(sec_row(n, s) for n, s in enumerate(p["secs"]))}</div>
-</section>"""
-
-
 def also(p: dict) -> str:
     def card(ic: str, h: str, t: str, art: str = "") -> str:
         """With a drawing from tools/ui_art.py when the card names one, or its icon."""
@@ -271,34 +271,43 @@ def also(p: dict) -> str:
 </section>"""
 
 
+# A photo and, when there is one, a page for each kind of customer on the product pages
+WHO = {"Marketers": ("woman-laptop-smile", "email-marketers"), "Startups": ("founders", "founders"), "Agencies": ("agency", "agencies"), "Online stores": ("shop", "ecommerce"),
+       "Founders": ("man-plants-desk", "founders"), "Marketing teams": ("teams", "marketing-teams"), "Service businesses": ("wall-painter", "small-business"), "Event teams": ("event-crew", "webinar"),
+       "Product launches": ("gold-balloons", "launch"), "Webinars and events": ("talk-audience", "webinar"), "Sales and promos": ("flower-buckets", "ecommerce"), "Newsletters": ("mailbox-row", "email-marketers")}
+
+
 def who(p: dict) -> str:
-    """Who the product is for: a card per kind of customer, when the page lists them."""
+    """Who the product is for: a photo card per kind of customer, when the page lists them."""
     if not p.get("who"):
         return ""
     wh = p.get("who_h", ["Built for", "anyone who posts"])
-    cards = "".join(f'<div class="pg-who__c">{ui_art.avs(*a)}<h3>{esc(h)}</h3><p>{esc(t)}</p></div>' for h, t, a in p["who"])
+    cards = "".join(f'<a class="rc-card" href="/solutions/{WHO[h][1]}/"><span class="rc-card__p">{kit.photo(WHO[h][0])}</span><h3>{esc(h)}</h3><p>{esc(t)}</p>'
+                    f'<span class="rc-card__go">See how{i("arrow")}</span></a>' for h, t, a in p["who"])
     return f"""<section class="sp-sec" aria-labelledby="who-h">
 <div class="sp-frame">
 <div class="sp-head"><h2 class="sp-h2" id="who-h">{esc(wh[0])} <span class="sp-tone">{esc(wh[1])}</span></h2></div>
-<div class="pg-who">{cards}</div>
+<div class="rc-cards rc-cards--4">{cards}</div>
 </div>
 </section>"""
 
 
 def product(p: dict, folder: str, top: str) -> str:
-    """A product page, laid out like Quotient's: hero, two or three big sections, Also in, questions and the dark end."""
+    """A product page: hero, a row for each app window, the green band, what else it does, who it's for, questions, the envelope."""
+    me = people.PLATFORM[p["slug"]]
     main = f"""{sample.ICONS}
 <div class="sp">
-{hero(p, p["name"], top)}
+{hero(p, p["name"], top, me, folder)}
 {works(p)}
-{secs(p)}
-{also(p)}
+{windows.rows(me["rows"], esc(p["name"]))}
+{kit.band(*me["band"])}
+{also(p) if p.get("also") else blocks(p)}
 {who(p)}
 {faq(p)}
-{sample.end()}
+{kit.end(*me["end"], who=me["faces"])}
 </div>"""
     head = shell.head(p["title"], p["desc"], f'/{folder}/{p["slug"]}', CSS + faq_ld(p))
-    return head + shell.body(main, JS).replace("<body>", '<body class="home sp-page">', 1)
+    return head + shell.body(main, JS, cls="home sp-page")
 
 
 def sol_cards(p: dict, x: dict) -> str:
@@ -314,74 +323,88 @@ def sol_cards(p: dict, x: dict) -> str:
 </section>"""
 
 
+# The moving drawing that fits each step of the week, by the picture tools/solutions_plus.py names for it
+SCENE = {"cal": "plan", "camp_link": "plan", "ai_week": "plan", "workspace": "plan", "social_cal": "plan", "tasks": "plan", "brand": "learn", "versions": "learn", "prompt_email": "learn", "mail_brand": "learn", "template": "learn", "prompt_form": "collect",
+         "crosspost": "attract", "besttime": "attract", "inbox": "attract", "queue": "attract", "siteform": "collect", "leads": "collect", "payments": "collect", "logic": "collect", "imports": "collect",
+         "followup": "nurture", "flow": "nurture", "triggers": "nurture", "inbox_land": "nurture", "results": "measure", "form_stats": "measure", "social_stats": "measure", "clicks": "measure", "engaged": "measure"}
+
+
 def sol_week(x: dict) -> str:
-    steps = "".join(f'<div class="pg-wk__s"><p class="pg-wk__d"><span>{n + 1}</span>{esc(d)}</p>{ui_art.ART[art]()}<h3>{esc(h)}</h3><p>{esc(t)}</p></div>'
-                    for n, (d, h, t, art) in enumerate(x["week"]))
-    return f"""<section class="sp-sec" aria-labelledby="wk-h">
+    used, steps = [], []
+    for d, h, t, art in x["week"]:
+        f = SCENE.get(art, "plan")
+        if f in used:  # three different drawings
+            f = next(k for k in ("plan", "attract", "nurture", "measure", "learn") if k not in used)
+        used.append(f)
+        steps.append((f, h, t, d))
+    li = "".join(f'<li>{kit.fig(f)}<p class="rc-scenes__d">{esc(d)}</p><h3>{esc(h)}</h3><p>{esc(t)}</p></li>' for f, h, t, d in steps)
+    return f"""<section class="sp-sec rc-scenes" aria-labelledby="wk-h">
 <div class="sp-frame">
-<div class="sp-head"><h2 class="sp-h2" id="wk-h">A week <span class="sp-tone">with Claritia</span></h2></div>
-<div class="pg-wk">{steps}</div>
+<div class="sp-head rc-head"><h2 class="sp-h2" id="wk-h">A week <span class="sp-tone">with Claritia</span></h2></div>
+<ol class="rc-scenes__l">{li}</ol>
 </div>
 </section>"""
 
 
-def sol_facts(x: dict) -> str:
-    items = "".join(f'<div class="pg-fact"><b>{esc(plus.FACTS[k][0])}</b><span>{esc(plus.FACTS[k][1])}</span></div>' for k in x["facts"])
-    return f'<section class="sp-sec pg-facts-sec" aria-label="Claritia in numbers"><div class="sp-frame"><div class="pg-facts">{items}</div></div></section>'
+NAMES = {"ai": "Claritia AI", "mcp": "the MCP server"}
 
 
-def sol_links(x: dict) -> str:
-    def card(slug: str) -> str:
-        name, h, art = plus.PRODUCTS[slug]
-        return f'<a class="pg-link" href="/platform/{slug}/">{ui_art.ART[art]()}<span><small>{esc(name)}</small><b>{esc(h)}</b><em>See {esc(name)}{i("arrow")}</em></span></a>'
-    return f"""<section class="sp-sec sp-sec--bg" aria-labelledby="lk-h">
-<div class="sp-frame">
-<div class="sp-head"><h2 class="sp-h2" id="lk-h">See how it <span class="sp-tone">works</span></h2></div>
-<div class="pg-links">{"".join(card(s) for s in x["links"])}</div>
-</div>
-</section>"""
+def more(keys) -> dict:
+    """Under each window, a link to the product page that shows more of it. Each page is linked once."""
+    links = {}
+    for k in keys:
+        to = windows.HOME[k]
+        if to not in links.values():
+            links[k] = to
+    return {k: (f"See {NAMES.get(t) or plus.PRODUCTS[t][0]}", f"/platform/{t}/") for k, t in links.items()}
 
 
 def solution(p: dict, group: dict, folder: str, top: str) -> str:
-    """A Solutions page: hero animation, what it works with, six picture cards, a week with Claritia, three facts,
-    the two product pages that matter most, the industries, questions and the dark end."""
+    """A Solutions page: hero, what it works with, three app windows, the green band, six picture cards, a week with
+    Claritia in moving drawings, your AI chat, the industries, questions and the envelope."""
+    me = people.SOLUTIONS[p["slug"]]
     x = plus.PAGES[p["slug"]]
     p = dict(p, h1=x["h1"], tone=x["tone"], lead=x["lead"], desc=x["lead"], anim=x["anim"], anim_alt=plus.ANIM_ALT[x["anim"]])
     if (ROOT / "assets/heroes/v" / f'{p["slug"]}.html').exists():  # this industry's own version of the animation
         p["anim"] = f'v/{p["slug"]}'
     main = f"""{sample.ICONS}
 <div class="sp">
-{hero(p, group["name"], top)}
+{hero(p, group["name"], top, me, folder)}
 {works(p)}
+{windows.rows(me["rows"], "Claritia at work", more(me["rows"]))}
+{kit.band(*me["band"])}
 {sol_cards(p, x)}
 {sol_week(x)}
-{sol_links(x)}
 {mcp_sec()}
 {industries(p["slug"])}
 {faq(p)}
-{sample.end()}
+{kit.end(who=(me["who"][0][0], me["who"][1][0]))}
 </div>"""
     head = shell.head(p["title"], p["desc"], f'/{folder}/{p["slug"]}', CSS + faq_ld(p))
-    return head + shell.body(main, JS).replace("<body>", '<body class="home sp-page">', 1)
+    return head + shell.body(main, JS, cls="home sp-page")
 
 
 def page(p: dict, group: dict, folder: str, top: str) -> str:
-    if p.get("kind") == "product":
+    if folder == "platform":
         return product(p, folder, top)
     if folder == "solutions" and p["slug"] in plus.PAGES:
         return solution(p, group, folder, top)
+    me = people.COMPARE[p["slug"]]
     main = f"""{sample.ICONS}
 <div class="sp">
-{hero(p, group["name"], top)}
+{hero(p, group["name"], top, me, folder)}
+{before_after(p, me)}
 {compare(p)}
+{windows.rows(me["rows"], "Claritia at work", more(me["rows"]))}
+{kit.band(*me["band"])}
 {blocks(p)}
 {works(p)}
 {industries()}
 {faq(p)}
-{sample.end()}
+{kit.end("Try both", "and keep the one you like", who=(me["who"][0][0], me["who"][1][0]))}
 </div>"""
     head = shell.head(p["title"], p["desc"], f'/{folder}/{p["slug"]}', CSS + faq_ld(p))
-    return head + shell.body(main, JS).replace("<body>", '<body class="home sp-page">', 1)
+    return head + shell.body(main, JS, cls="home sp-page")
 
 
 LASTMOD = "2026-12-19"

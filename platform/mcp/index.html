@@ -21,11 +21,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&amp;display=swap">
-<link rel="stylesheet" href="/assets/site.css?v=24">
-<link rel="stylesheet" href="/assets/sample.css?v=17">
-<link rel="stylesheet" href="/assets/sample-demo.css?v=5">
-<link rel="stylesheet" href="/assets/pages.css?v=11">
-<link rel="stylesheet" href="/assets/ui-art.css?v=6">
+<link rel="stylesheet" href="/assets/site.css?v=25">
+<link rel="stylesheet" href="/assets/recook/shared.css?v=11">
+<link rel="stylesheet" href="/assets/sample.css?v=21">
+<link rel="stylesheet" href="/assets/sample-demo.css?v=7">
+<link rel="stylesheet" href="/assets/pages.css?v=13">
+<link rel="stylesheet" href="/assets/ui-art.css?v=8">
+<link rel="stylesheet" href="/assets/recook/workspace.css?v=11">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the server address?", "acceptedAnswer": {"@type": "Answer", "text": "https://app.tryclaritia.com/api/mcp"}}, {"@type": "Question", "name": "How do I sign in from ChatGPT or Claude?", "acceptedAnswer": {"@type": "Answer", "text": "Add the address as a connector. You approve it on a Claritia page, so no key is pasted."}}, {"@type": "Question", "name": "What can I do from my AI chat?", "acceptedAnswer": {"@type": "Answer", "text": "Build, edit and publish forms, read answers, write emails, send a test, schedule a send and read email results."}}, {"@type": "Question", "name": "Are campaigns and social posts on the MCP server?", "acceptedAnswer": {"@type": "Answer", "text": "Not yet. Those are inside Claritia."}}]}</script>
 <script defer src="https://app.tryclaritia.com/f/embed.js" data-site="c008a6400aee4d20af3f1b08a62b1aac"></script>
 <script>document.documentElement.classList.add("js");setTimeout(function(){if(!document.documentElement.classList.contains("rv-on"))document.querySelectorAll(".reveal").forEach(function(e){e.classList.add("is-in")})},2500);</script>
@@ -191,12 +193,15 @@
   <symbol id="sp-out" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></symbol>
 </svg>
 <div class="sp">
-<section class="sp-hero pg-hero" aria-labelledby="hero-h">
+<section class="sp-hero rc-hero" aria-labelledby="hero-h">
+<div class="rc-floor" aria-hidden="true"><div><div class="rc-floor__t"><i style="--x:3;--y:1"></i><i style="--x:13;--y:2"></i><i style="--x:5;--y:6"></i><i style="--x:11;--y:8"></i><i style="--x:2;--y:10"></i><i style="--x:3;--y:13"></i><i style="--x:13;--y:14"></i><i style="--x:5;--y:18"></i><i style="--x:11;--y:20"></i><i style="--x:2;--y:22"></i></div></div></div>
+<button type="button" class="rc-pause" aria-pressed="false" aria-label="Pause motion" title="Pause motion"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="rc-pause__a" d="M9 6v12M15 6v12"/><path class="rc-pause__b" d="M8 5.5v13l10-6.5z"/></svg></button>
 <div class="sp-frame">
-<p class="pg-crumb"><a href="/">Platform</a><span aria-hidden="true">/</span>Claritia</p>
-<h1 class="sp-h1" id="hero-h">Use Claritia from <span class="sp-green">Claude, ChatGPT or Cursor</span></h1>
+<div class="rc-people"><div class="rc-side rc-side--l"><div class="rc-ph"><img src="/assets/photos/sm/man-keyboard.webp" alt="A man in a cap typing at a wooden desk" loading="eager"><span class="rc-note"><span class="rc-note__l"><img src="/assets/logos/claude.svg" alt="" width="18" height="18"></span><span><b>Claude</b><small>4 posts planned</small></span></span></div></div><div class="rc-side rc-side--r"><div class="rc-ph"><img src="/assets/photos/sm/woman-glasses-laptop.webp" alt="A woman smiling at a laptop with stickers" loading="eager" style="object-position:50% 24%"><span class="rc-note"><span class="rc-note__l"><img src="/assets/logos/openai.svg" alt="" width="18" height="18"></span><span><b>ChatGPT</b><small>Your form is live</small></span></span></div></div></div>
+<p class="pg-crumb"><a href="/">Platform</a><span aria-hidden="true">/</span>MCP server</p>
+<h1 class="sp-h1" id="hero-h">Use Claritia from <span class="sp-green rc-tone" style="--n:25">Claude, ChatGPT or Cursor</span></h1>
 <p class="sp-lead">Add Claritia as a connector. Build forms, read answers, write emails and check results from the chat you already use.</p>
-<p class="sp-cta"><a class="btn btn--primary btn--lg" href="https://app.tryclaritia.com/signup">Start free trial<svg class="i" aria-hidden="true"><use href="#sp-arrow"/></svg></a><a class="btn btn--outline btn--lg" href="mailto:hello@tryclaritia.com?subject=Claritia%20demo">Book a demo</a></p>
+<p class="sp-cta"><a class="btn btn--primary btn--lg" href="https://app.tryclaritia.com/signup">Start free trial<svg class="i s14 arr" aria-hidden="true"><use href="#arrow"/></svg></a><a class="btn btn--outline btn--lg" href="mailto:hello@tryclaritia.com?subject=Claritia%20demo">Book a demo</a></p>
 <div class="pg-shot"><div class="sp-shot"><div class="sp-win">
 <div class="sp-win__rail"><span class="sp-win__mark"><svg aria-hidden="true"><use href="#mark"/></svg></span><svg class="i" aria-hidden="true"><use href="#sp-spark"/></svg><svg class="i" aria-hidden="true"><use href="#sp-flag"/></svg><svg class="i" aria-hidden="true"><use href="#sp-mail"/></svg><svg class="i" aria-hidden="true"><use href="#sp-social"/></svg></div>
 <div class="sp-win__main">
@@ -211,78 +216,23 @@
 </div></div></div>
 </div>
 </section>
-
+<section class="sp-strip" aria-label="Works with">
+<div class="sp-frame"><p>Works with</p><div class="sp-strip__row"><span><img class="sp-lg" src="/assets/logos/claude.svg" alt="" width="18" height="18" loading="lazy">Claude</span><span><img class="sp-lg" src="/assets/logos/openai.svg" alt="" width="18" height="18" loading="lazy">ChatGPT</span><span><img class="sp-lg" src="/assets/logos/cursor.svg" alt="" width="18" height="18" loading="lazy">Cursor</span></div></div>
+</section>
+<section class="sp-sec pr-secs" aria-label="MCP server"><div class="sp-frame"><div class="pr-row"><div class="pr-copy"><p class="pr-label">Claude</p><h2 class="pr-h">Plan your week from Claude</h2><p class="pr-text">Add Claritia as a connector and ask in the chat you already have open. The posts show up on your Claritia calendar.</p></div><div class="pr-pic"><div class="rc-live"><div class="rc-st" aria-hidden="true"><div class="rw rw--new"><div class="rw-stack"><div class="rw-c rw-card "><div class="rw-bar"><img class="rw-lg" src="/assets/logos/claude.svg" alt="" width="18" height="18" loading="lazy"><b>Claude</b><span><svg class="i" aria-hidden="true"><use href="#sp-link"/></svg>Claritia connected</span></div><div class="rw-talkto"><div class="in rw-me" style="--d:0.2">Plan next week’s posts for our spring menu.</div><div class="in rw-tick" style="--d:1"><svg class="i" aria-hidden="true"><use href="#sp-check"/></svg>Used Claritia to plan 4 posts</div><div class="in rw-ai" style="--d:1.4">Four posts are on your calendar. Each one waits for your yes.</div><div class="in rw-ans" style="--d:1.8"><p><span><img class="rw-lg" src="/assets/logos/linkedin.svg" alt="" width="18" height="18" loading="lazy"></span><span><b>The story behind the menu</b></span><span>Mon 9:00</span></p><p><span><img class="rw-lg" src="/assets/logos/instagram.svg" alt="" width="18" height="18" loading="lazy"></span><span><b>A first look at the plates</b></span><span>Tue 12:30</span></p><p><span><img class="rw-lg" src="/assets/logos/x.svg" alt="" width="18" height="18" loading="lazy"></span><span><b>It’s live today</b></span><span>Thu 9:15</span></p><p><span><img class="rw-lg" src="/assets/logos/facebook.svg" alt="" width="18" height="18" loading="lazy"></span><span><b>Last seats for the tasting</b></span><span>Fri 6:00</span></p></div></div></div></div></div></div></div></div></div><div class="pr-row pr-row--flip"><div class="pr-copy"><p class="pr-label">ChatGPT</p><h2 class="pr-h">Build a live form in ChatGPT</h2><p class="pr-text">Describe the form and you get a link you can share. You can even try it before you sign up.</p></div><div class="pr-pic"><div class="rc-live"><div class="rc-st" aria-hidden="true"><div class="rw rw--new"><div class="rw-stack"><div class="rw-c rw-card "><div class="rw-bar"><img class="rw-lg" src="/assets/logos/openai.svg" alt="" width="18" height="18" loading="lazy"><b>ChatGPT</b><span><svg class="i" aria-hidden="true"><use href="#sp-link"/></svg>Claritia connected</span></div><div class="rw-talkto"><div class="in rw-me" style="--d:0.2">Make a sign-up form for our tasting night.</div><div class="in rw-tick" style="--d:1"><svg class="i" aria-hidden="true"><use href="#sp-check"/></svg>Used Claritia to build a form</div><div class="in rw-ai" style="--d:1.4">Your form is live. Want me to change anything?</div><div class="in rw-ans" style="--d:1.8"><div class="rw-mini"><b>Save your seat</b><div class="rw-f"><small>Name</small><span>Jamie Lee</span></div><div class="rw-f"><small>Email</small><span>jamie@example.com</span></div><span class="rw-go">Save my seat</span></div></div></div></div></div></div></div></div></div></div><div class="pr-row"><div class="pr-copy"><p class="pr-label">Cursor and Claude Code</p><h2 class="pr-h">Ask for your results where you code</h2><p class="pr-text">Create a key in Settings, add it to the command and ask how your emails are doing. No tab to switch to.</p></div><div class="pr-pic"><div class="rc-live"><div class="rc-st" aria-hidden="true"><div class="rw rw--new"><div class="rw-stack"><div class="rw-c rw-card "><div class="rw-bar"><img class="rw-lg" src="/assets/logos/cursor.svg" alt="" width="18" height="18" loading="lazy"><b>Cursor</b><span><svg class="i" aria-hidden="true"><use href="#sp-link"/></svg>Claritia connected</span></div><div class="rw-talkto"><div class="in rw-me" style="--d:0.2">How did Tuesday’s email do?</div><div class="in rw-tick" style="--d:1"><svg class="i" aria-hidden="true"><use href="#sp-check"/></svg>Used Claritia to read results</div><div class="in rw-ai" style="--d:1.4">It beat your last three. Most clicks went to the tasting link.</div><div class="in rw-ans" style="--d:1.8"><p><span><b>Delivered</b></span><span>2,391</span></p><p><span><b>Clicked</b></span><span>4.6%</span></p><p><span><b>Signed up</b></span><span>96</span></p><p><span><b>Top link</b></span><span>Save my seat</span></p></div></div></div></div></div></div></div></div></div></div></section>
+<section class="rc-bandwrap" aria-labelledby="band-h"><div class="rc-band">
+<div class="rc-band__t"><h2 id="band-h">Stay in the chat you already have open.</h2>
+<p>Connect Claritia once. After that, you just ask.</p>
+<a class="rc-ask" href="https://app.tryclaritia.com/signup"><span class="rc-ask__t" data-asks="Plan next week&#x27;s posts in Claritia|Make a sign-up form for my workshop|How did Tuesday&#x27;s email do?">Plan next week&#x27;s posts in Claritia</span><span class="rc-ask__b">Start free<svg class="i" aria-hidden="true"><use href="#arrow"/></svg></span></a></div>
+<div class="rc-band__p"><img src="/assets/photos/man-plants-desk.webp" alt="A man typing at a desk surrounded by plants" loading="lazy" style="object-position:42% 40%"></div>
+</div></section>
 <section class="sp-sec" aria-labelledby="how-h">
 <div class="sp-frame">
 <div class="sp-head"><h2 class="sp-h2" id="how-h">Connect in <span class="sp-tone">a few minutes</span></h2></div>
 <div class="pg-grid"><div class="sp-box pg-box"><span class="pg-ic"><svg class="i" aria-hidden="true"><use href="#sp-link"/></svg></span><h3>Claude and ChatGPT apps</h3><p>Add the server address as a connector and sign in to Claritia to approve it.</p></div><div class="sp-box pg-box"><span class="pg-ic"><svg class="i" aria-hidden="true"><use href="#sp-lock"/></svg></span><h3>Claude Code and Cursor</h3><p>Create a key in Settings, under API keys, and add it to the command.</p></div><div class="sp-box pg-box"><span class="pg-ic"><svg class="i" aria-hidden="true"><use href="#sp-form"/></svg></span><h3>Try it before you sign up</h3><p>Without a key, ChatGPT or Claude can build a live form from a template. Claim it within 14 days.</p></div></div>
 </div>
 </section>
-<section class="sp-strip" aria-label="Works with">
-<div class="sp-frame"><p>Works with</p><div class="sp-strip__row"><span><img class="sp-lg" src="/assets/logos/claude.svg" alt="" width="18" height="18" loading="lazy">Claude</span><span><img class="sp-lg" src="/assets/logos/openai.svg" alt="" width="18" height="18" loading="lazy">ChatGPT</span><span><img class="sp-lg" src="/assets/logos/cursor.svg" alt="" width="18" height="18" loading="lazy">Cursor</span></div></div>
-</section>
-<section class="sp-sec sp-sec--bg pg-indsec" aria-labelledby="ind-h">
-<div class="sp-frame">
-<div class="sp-head pg-indhead"><h2 class="sp-h2" id="ind-h">Made for your industry. <span class="sp-tone">See it in yours.</span></h2>
-<p class="sp-lead">Clinics, gyms, law firms and online shops all grow with Claritia. Pick yours and watch it work.</p></div>
-<div class="pg-itabs-w"><div class="pg-itabs" role="tablist" aria-label="Industries"><button type="button" class="pg-itab" role="tab" aria-selected="true" data-i="0"><span><svg class="i" aria-hidden="true"><use href="#sp-grid"/></svg></span>SaaS</button><button type="button" class="pg-itab" role="tab" aria-selected="false" data-i="1"><span><svg class="i" aria-hidden="true"><use href="#sp-heart"/></svg></span>Ecommerce</button><button type="button" class="pg-itab" role="tab" aria-selected="false" data-i="2"><span><svg class="i" aria-hidden="true"><use href="#sp-users"/></svg></span>Agencies</button><button type="button" class="pg-itab" role="tab" aria-selected="false" data-i="3"><span><svg class="i" aria-hidden="true"><use href="#sp-chat"/></svg></span>Consulting</button><button type="button" class="pg-itab" role="tab" aria-selected="false" data-i="4"><span><svg class="i" aria-hidden="true"><use href="#sp-shield"/></svg></span>Healthcare</button><button type="button" class="pg-itab" role="tab" aria-selected="false" data-i="5"><span><svg class="i" aria-hidden="true"><use href="#sp-home"/></svg></span>Real estate</button><button type="button" class="pg-itab" role="tab" aria-selected="false" data-i="6"><span><svg class="i" aria-hidden="true"><use href="#sp-pen"/></svg></span>Education</button><button type="button" class="pg-itab" role="tab" aria-selected="false" data-i="7"><span><svg class="i" aria-hidden="true"><use href="#sp-lock"/></svg></span>Legal</button><button type="button" class="pg-itab" role="tab" aria-selected="false" data-i="8"><span><svg class="i" aria-hidden="true"><use href="#sp-bolt"/></svg></span>Fitness</button><button type="button" class="pg-itab" role="tab" aria-selected="false" data-i="9"><span><svg class="i" aria-hidden="true"><use href="#sp-flag"/></svg></span>B2B services</button><button type="button" class="pg-itab" role="tab" aria-selected="false" data-i="10"><span><svg class="i" aria-hidden="true"><use href="#sp-like"/></svg></span>Nonprofits</button><button type="button" class="pg-itab" role="tab" aria-selected="false" data-i="11"><span><svg class="i" aria-hidden="true"><use href="#sp-star"/></svg></span>Restaurants</button></div><a class="pg-itabs__go" href="https://app.tryclaritia.com/signup">Start free<svg class="i" aria-hidden="true"><use href="#sp-arrow"/></svg></a></div>
-<div class="pg-ipanes"><div class="pg-ipane is-on" role="tabpanel" data-i="0">
-<div class="pg-ipane__t"><p class="pg-ipane__eb"><i></i>Use cases</p><h3>SaaS</h3><p>Turn free trials into paying customers. Claritia writes your onboarding emails, posts every launch and books demos from your site.</p><ul><li><svg class="i" aria-hidden="true"><use href="#sp-check"/></svg>Onboarding emails that get people set up</li><li><svg class="i" aria-hidden="true"><use href="#sp-check"/></svg>A post for every feature you ship</li><li><svg class="i" aria-hidden="true"><use href="#sp-check"/></svg>Demo forms that fill your calendar</li></ul>
-<a class="btn pg-ibtn" href="/solutions/saas">See SaaS<svg class="i" aria-hidden="true"><use href="#sp-arrow"/></svg></a></div>
-<div class="pg-ipane__demo"><div class="pg-ishot"><img src="/assets/heroes/v/saas.webp?v=3" alt="Claritia for SaaS" width="1600" height="1000" loading="lazy"><iframe data-src="/assets/heroes/v/saas.html?v=3" title="Claritia for SaaS" tabindex="-1" aria-hidden="true"></iframe></div></div>
-</div><div class="pg-ipane" role="tabpanel" data-i="1">
-<div class="pg-ipane__t"><p class="pg-ipane__eb"><i></i>Use cases</p><h3>Ecommerce</h3><p>Sell more of what you already make. Claritia writes emails with your products and photos, and brings back shoppers who left their cart.</p><ul><li><svg class="i" aria-hidden="true"><use href="#sp-check"/></svg>Welcome emails with a first-order code</li><li><svg class="i" aria-hidden="true"><use href="#sp-check"/></svg>Cart reminders that win back sales</li><li><svg class="i" aria-hidden="true"><use href="#sp-check"/></svg>Launch emails for every new product</li></ul>
-<a class="btn pg-ibtn" href="/solutions/ecommerce">See Ecommerce<svg class="i" aria-hidden="true"><use href="#sp-arrow"/></svg></a></div>
-<div class="pg-ipane__demo"><div class="pg-ishot"><img src="/assets/heroes/email.webp?v=3" alt="Claritia for Ecommerce" width="1600" height="1000" loading="lazy"><iframe data-src="/assets/heroes/email.html?v=3" title="Claritia for Ecommerce" tabindex="-1" aria-hidden="true"></iframe></div></div>
-</div><div class="pg-ipane" role="tabpanel" data-i="2">
-<div class="pg-ipane__t"><p class="pg-ipane__eb"><i></i>Use cases</p><h3>Agencies</h3><p>Run every client from one place. Each client gets their own brand, and your team plans a month of posts in an afternoon.</p><ul><li><svg class="i" aria-hidden="true"><use href="#sp-check"/></svg>A workspace for every client</li><li><svg class="i" aria-hidden="true"><use href="#sp-check"/></svg>A month of posts in every client’s voice</li><li><svg class="i" aria-hidden="true"><use href="#sp-check"/></svg>Reports clients can open on their own</li></ul>
-<a class="btn pg-ibtn" href="/solutions/agency">See Agencies<svg class="i" aria-hidden="true"><use href="#sp-arrow"/></svg></a></div>
-<div class="pg-ipane__demo"><div class="pg-ishot"><img src="/assets/heroes/v/agency.webp?v=3" alt="Claritia for Agencies" width="1600" height="1000" loading="lazy"><iframe data-src="/assets/heroes/v/agency.html?v=3" title="Claritia for Agencies" tabindex="-1" aria-hidden="true"></iframe></div></div>
-</div><div class="pg-ipane" role="tabpanel" data-i="3">
-<div class="pg-ipane__t"><p class="pg-ipane__eb"><i></i>Use cases</p><h3>Consulting</h3><p>Keep your calendar full of good calls. Claritia shares your ideas each week and turns readers into booked calls.</p><ul><li><svg class="i" aria-hidden="true"><use href="#sp-check"/></svg>A booking form on your site in minutes</li><li><svg class="i" aria-hidden="true"><use href="#sp-check"/></svg>Posts that show what you know</li><li><svg class="i" aria-hidden="true"><use href="#sp-check"/></svg>Follow-up emails after every call</li></ul>
-<a class="btn pg-ibtn" href="/solutions/consulting">See Consulting<svg class="i" aria-hidden="true"><use href="#sp-arrow"/></svg></a></div>
-<div class="pg-ipane__demo"><div class="pg-ishot"><img src="/assets/heroes/v/consulting.webp?v=3" alt="Claritia for Consulting" width="1600" height="1000" loading="lazy"><iframe data-src="/assets/heroes/v/consulting.html?v=3" title="Claritia for Consulting" tabindex="-1" aria-hidden="true"></iframe></div></div>
-</div><div class="pg-ipane" role="tabpanel" data-i="4">
-<div class="pg-ipane__t"><p class="pg-ipane__eb"><i></i>Use cases</p><h3>Healthcare</h3><p>Fill your schedule with new patients. People book online, get a reminder and come back for their next visit.</p><ul><li><svg class="i" aria-hidden="true"><use href="#sp-check"/></svg>New patient booking forms</li><li><svg class="i" aria-hidden="true"><use href="#sp-check"/></svg>Reminders so fewer people miss visits</li><li><svg class="i" aria-hidden="true"><use href="#sp-check"/></svg>Check-up emails that bring patients back</li></ul>
-<a class="btn pg-ibtn" href="/solutions/healthcare">See Healthcare<svg class="i" aria-hidden="true"><use href="#sp-arrow"/></svg></a></div>
-<div class="pg-ipane__demo"><div class="pg-ishot"><img src="/assets/heroes/v/healthcare.webp?v=3" alt="Claritia for Healthcare" width="1600" height="1000" loading="lazy"><iframe data-src="/assets/heroes/v/healthcare.html?v=3" title="Claritia for Healthcare" tabindex="-1" aria-hidden="true"></iframe></div></div>
-</div><div class="pg-ipane" role="tabpanel" data-i="5">
-<div class="pg-ipane__t"><p class="pg-ipane__eb"><i></i>Use cases</p><h3>Real estate</h3><p>Book more showings with less effort. Every listing gets its own page, posts and a tour form that sends buyers your way.</p><ul><li><svg class="i" aria-hidden="true"><use href="#sp-check"/></svg>A tour form for every listing</li><li><svg class="i" aria-hidden="true"><use href="#sp-check"/></svg>Posts for open houses and new listings</li><li><svg class="i" aria-hidden="true"><use href="#sp-check"/></svg>Emails that keep buyers in touch</li></ul>
-<a class="btn pg-ibtn" href="/solutions/real-estate">See Real estate<svg class="i" aria-hidden="true"><use href="#sp-arrow"/></svg></a></div>
-<div class="pg-ipane__demo"><div class="pg-ishot"><img src="/assets/heroes/v/real-estate.webp?v=3" alt="Claritia for Real estate" width="1600" height="1000" loading="lazy"><iframe data-src="/assets/heroes/v/real-estate.html?v=3" title="Claritia for Real estate" tabindex="-1" aria-hidden="true"></iframe></div></div>
-</div><div class="pg-ipane" role="tabpanel" data-i="6">
-<div class="pg-ipane__t"><p class="pg-ipane__eb"><i></i>Use cases</p><h3>Education</h3><p>Fill every class and course. Students sign up online and hear from you before day one.</p><ul><li><svg class="i" aria-hidden="true"><use href="#sp-check"/></svg>Sign-up forms for every class</li><li><svg class="i" aria-hidden="true"><use href="#sp-check"/></svg>Welcome emails for new students</li><li><svg class="i" aria-hidden="true"><use href="#sp-check"/></svg>Posts that bring in the next group</li></ul>
-<a class="btn pg-ibtn" href="/solutions/education">See Education<svg class="i" aria-hidden="true"><use href="#sp-arrow"/></svg></a></div>
-<div class="pg-ipane__demo"><div class="pg-ishot"><img src="/assets/heroes/v/education.webp?v=3" alt="Claritia for Education" width="1600" height="1000" loading="lazy"><iframe data-src="/assets/heroes/v/education.html?v=3" title="Claritia for Education" tabindex="-1" aria-hidden="true"></iframe></div></div>
-</div><div class="pg-ipane" role="tabpanel" data-i="7">
-<div class="pg-ipane__t"><p class="pg-ipane__eb"><i></i>Use cases</p><h3>Legal</h3><p>Get more of the right cases. People ask for a review online, and a lawyer gets every request right away.</p><ul><li><svg class="i" aria-hidden="true"><use href="#sp-check"/></svg>Private case review forms</li><li><svg class="i" aria-hidden="true"><use href="#sp-check"/></svg>Every request sent to the right lawyer</li><li><svg class="i" aria-hidden="true"><use href="#sp-check"/></svg>Emails that answer common questions</li></ul>
-<a class="btn pg-ibtn" href="/solutions/legal">See Legal<svg class="i" aria-hidden="true"><use href="#sp-arrow"/></svg></a></div>
-<div class="pg-ipane__demo"><div class="pg-ishot"><img src="/assets/heroes/v/legal.webp?v=3" alt="Claritia for Legal" width="1600" height="1000" loading="lazy"><iframe data-src="/assets/heroes/v/legal.html?v=3" title="Claritia for Legal" tabindex="-1" aria-hidden="true"></iframe></div></div>
-</div><div class="pg-ipane" role="tabpanel" data-i="8">
-<div class="pg-ipane__t"><p class="pg-ipane__eb"><i></i>Use cases</p><h3>Fitness</h3><p>Bring in new members and keep them coming. Claritia runs your challenges, class posts and free-week emails.</p><ul><li><svg class="i" aria-hidden="true"><use href="#sp-check"/></svg>Free-week emails that turn into memberships</li><li><svg class="i" aria-hidden="true"><use href="#sp-check"/></svg>Posts for every class and challenge</li><li><svg class="i" aria-hidden="true"><use href="#sp-check"/></svg>Sign-up forms for new members</li></ul>
-<a class="btn pg-ibtn" href="/solutions/fitness">See Fitness<svg class="i" aria-hidden="true"><use href="#sp-arrow"/></svg></a></div>
-<div class="pg-ipane__demo"><div class="pg-ishot"><img src="/assets/heroes/v/fitness.webp?v=3" alt="Claritia for Fitness" width="1600" height="1000" loading="lazy"><iframe data-src="/assets/heroes/v/fitness.html?v=3" title="Claritia for Fitness" tabindex="-1" aria-hidden="true"></iframe></div></div>
-</div><div class="pg-ipane" role="tabpanel" data-i="9">
-<div class="pg-ipane__t"><p class="pg-ipane__eb"><i></i>Use cases</p><h3>B2B services</h3><p>Turn what you know into new clients. Claritia launches your reports and guides, and follows up with every reader.</p><ul><li><svg class="i" aria-hidden="true"><use href="#sp-check"/></svg>Download pages for reports and guides</li><li><svg class="i" aria-hidden="true"><use href="#sp-check"/></svg>A launch plan for every piece</li><li><svg class="i" aria-hidden="true"><use href="#sp-check"/></svg>Follow-ups for every new lead</li></ul>
-<a class="btn pg-ibtn" href="/solutions/b2b-services">See B2B services<svg class="i" aria-hidden="true"><use href="#sp-arrow"/></svg></a></div>
-<div class="pg-ipane__demo"><div class="pg-ishot"><img src="/assets/heroes/v/b2b-services.webp?v=3" alt="Claritia for B2B services" width="1600" height="1000" loading="lazy"><iframe data-src="/assets/heroes/v/b2b-services.html?v=3" title="Claritia for B2B services" tabindex="-1" aria-hidden="true"></iframe></div></div>
-</div><div class="pg-ipane" role="tabpanel" data-i="10">
-<div class="pg-ipane__t"><p class="pg-ipane__eb"><i></i>Use cases</p><h3>Nonprofits</h3><p>Raise more and keep donors close. Thank every donor, show them the good they did and invite them back.</p><ul><li><svg class="i" aria-hidden="true"><use href="#sp-check"/></svg>Thank-you emails for every gift</li><li><svg class="i" aria-hidden="true"><use href="#sp-check"/></svg>Stories that show your impact</li><li><svg class="i" aria-hidden="true"><use href="#sp-check"/></svg>Volunteer and event sign-ups</li></ul>
-<a class="btn pg-ibtn" href="/solutions/nonprofits">See Nonprofits<svg class="i" aria-hidden="true"><use href="#sp-arrow"/></svg></a></div>
-<div class="pg-ipane__demo"><div class="pg-ishot"><img src="/assets/heroes/v/nonprofits.webp?v=3" alt="Claritia for Nonprofits" width="1600" height="1000" loading="lazy"><iframe data-src="/assets/heroes/v/nonprofits.html?v=3" title="Claritia for Nonprofits" tabindex="-1" aria-hidden="true"></iframe></div></div>
-</div><div class="pg-ipane" role="tabpanel" data-i="11">
-<div class="pg-ipane__t"><p class="pg-ipane__eb"><i></i>Use cases</p><h3>Restaurants</h3><p>Fill more tables every week. Share your specials, run tasting nights and bring regulars back.</p><ul><li><svg class="i" aria-hidden="true"><use href="#sp-check"/></svg>Posts for this week’s specials</li><li><svg class="i" aria-hidden="true"><use href="#sp-check"/></svg>Booking forms for events</li><li><svg class="i" aria-hidden="true"><use href="#sp-check"/></svg>Emails that bring regulars back</li></ul>
-<a class="btn pg-ibtn" href="/solutions/restaurants">See Restaurants<svg class="i" aria-hidden="true"><use href="#sp-arrow"/></svg></a></div>
-<div class="pg-ipane__demo"><div class="pg-ishot"><img src="/assets/heroes/v/restaurants.webp?v=3" alt="Claritia for Restaurants" width="1600" height="1000" loading="lazy"><iframe data-src="/assets/heroes/v/restaurants.html?v=3" title="Claritia for Restaurants" tabindex="-1" aria-hidden="true"></iframe></div></div>
-</div></div>
-</div>
-<script>(()=>{const r=document.currentScript.closest('section'),t=[...r.querySelectorAll('.pg-itab')],p=[...r.querySelectorAll('.pg-ipane')];
-const load=k=>{const f=p[k].querySelector('iframe');if(f&&f.dataset.src){f.onload=()=>f.classList.add('on');f.src=f.dataset.src;f.removeAttribute('data-src')}};
-const go=k=>{t.forEach((b,j)=>b.setAttribute('aria-selected',j===k));p.forEach((x,j)=>x.classList.toggle('is-on',j===k));load(k)};
-t.forEach((b,k)=>b.addEventListener('click',()=>{go(k);b.scrollIntoView({block:'nearest',inline:'nearest'})}));
-const bar=r.querySelector('.pg-itabs'),cur=t.find(b=>b.getAttribute('aria-selected')==='true');if(cur)bar.scrollLeft=cur.offsetLeft-bar.offsetWidth/2+cur.offsetWidth/2;
-new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){load(t.findIndex(b=>b.getAttribute('aria-selected')==='true'));o.disconnect()}},{rootMargin:'300px'}).observe(r)})()</script>
-</section>
+
 <section class="sp-sec" id="faq" aria-labelledby="faq-h">
 <div class="sp-frame sp-faq">
 <div><h2 class="sp-h2" id="faq-h">Questions about <span class="sp-tone">MCP server</span></h2><p class="sp-lead">We are happy to show you Claritia on your own brand.</p><p class="sp-cta sp-cta--left"><a class="btn btn--outline" href="mailto:hello@tryclaritia.com?subject=Claritia%20demo">Book a demo</a></p></div>
@@ -291,14 +241,16 @@ new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){load(t.findIndex(b=>b.g
 </section>
 <section class="sp-sec sp-endsec" aria-labelledby="end-h">
 <div class="sp-frame"><div class="sp-end">
+<div class="rc-end rc-end--l"><img src="/assets/photos/sm/woman-glasses-laptop.webp" alt="A woman smiling at a laptop with stickers" loading="lazy" style="object-position:50% 24%"></div><div class="rc-end rc-end--r"><img src="/assets/photos/sm/endR.webp" alt="A man in glasses with a wide smile" loading="lazy"></div>
 <div class="sp-end__t">
-<h2 class="sp-h2" id="end-h">Try Claritia <span class="sp-tone">for free.</span></h2>
+<h2 class="sp-h2" id="end-h">Your AI chat <span class="sp-tone">just learned marketing</span></h2>
 <p class="sp-lead">Add your website and ask for your first campaign. The first 30 days are free, with no card.</p>
-<p class="sp-cta sp-cta--left"><a class="btn btn--green btn--lg" href="https://app.tryclaritia.com/signup">Start free trial<svg class="i" aria-hidden="true"><use href="#sp-arrow"/></svg></a><a class="btn sp-btn-dark btn--lg" href="mailto:hello@tryclaritia.com?subject=Claritia%20demo">Book a demo</a></p>
+<p class="sp-cta"><a class="btn btn--green btn--lg" href="https://app.tryclaritia.com/signup">Start free trial<svg class="i s14 arr" aria-hidden="true"><use href="#arrow"/></svg></a><a class="btn sp-btn-dark btn--lg" href="mailto:hello@tryclaritia.com?subject=Claritia%20demo">Book a demo</a></p>
 <div class="sp-endstats"><p><span>Form templates</span><b data-countup>840</b></p><p><span>Integrations</span><b data-countup>65</b></p><p><span>Free trial</span><b data-countup>30 days</b></p></div>
 </div>
-<div class="sp-end__stage" aria-hidden="true"><div class="sp-end__orbits"><i class="sp-orbit sp-orbit--1"><i></i></i><i class="sp-orbit sp-orbit--2"><i></i></i><i class="sp-orbit sp-orbit--3"><i></i></i></div><i class="sp-end__glow"></i><div class="sp-end__figure" data-slot-figure></div></div>
-</div></div>
+<div class="sp-end__stage" aria-hidden="true"><i class="sp-end__glow"></i><div class="sp-end__figure"><div class="rc-fig rc-env" data-fig="envelope" aria-hidden="true"></div></div></div>
+</div>
+<p class="rc-credit">Photos from Burst, Nappy, StockSnap and the WordPress Photo Directory. The people in them aren’t Claritia customers.</p></div>
 </section>
 </div>
 </main>
@@ -309,8 +261,7 @@ new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){load(t.findIndex(b=>b.g
       <div class="site-footer__brand">
         <a class="logo" href="/" aria-label="Claritia home"><svg aria-hidden="true"><use href="#mark"/></svg>Claritia</a>
         <p>Email, social, forms and campaigns, in one workspace</p>
-        <div class="site-footer__figure" data-slot-figure aria-hidden="true"></div>
-        <p class="site-footer__slot" data-slot-caption aria-hidden="true"></p>
+        <div class="site-footer__figure" aria-hidden="true"><div class="rc-fig rc-env rc-env--once" data-fig="envelope"></div></div>
       </div>
       <div class="site-footer__col"><h2>Platform</h2><ul><li><a href="/platform/campaigns">Campaigns</a></li><li><a href="/platform/email">Email</a></li><li><a href="/platform/social">Social</a></li><li><a href="/platform/forms">Forms and pages</a></li><li><a href="/platform/ai">Claritia AI</a></li></ul></div>
       <div class="site-footer__col"><h2>Integrations</h2><ul><li><a href="/integrations/hubspot">HubSpot</a></li><li><a href="/integrations/salesforce">Salesforce</a></li><li><a href="/integrations/shopify">Shopify</a></li><li><a href="/integrations/wordpress">WordPress</a></li><li><a href="/integrations/webflow">Webflow</a></li><li><a href="/integrations/google-analytics">Google Analytics</a></li><li><a class="site-footer__more" href="/integrations">See all 65<svg class="i" aria-hidden="true"><use href="#arrow"/></svg></a></li></ul></div>
@@ -325,7 +276,8 @@ new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){load(t.findIndex(b=>b.g
   </div>
 </footer>
 
-<script src="/assets/site.js?v=15" defer></script>
+<script src="/assets/site.js?v=16" defer></script>
+<script src="/assets/recook/recook.js?v=11" defer></script>
 <script src="/assets/sample.js?v=5" defer></script>
 </body>
 </html>

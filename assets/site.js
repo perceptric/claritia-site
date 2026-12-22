@@ -330,15 +330,13 @@
     });
   }
 
-  // The band's stage leans toward the pointer on a soft spring: the orbits tilt, the figure drifts a few pixels.
+  // The envelope leans toward the pointer on a soft spring, a few pixels at most.
   var stage = band && band.querySelector(".sp-end__stage");
   if (stage && !still && window.matchMedia("(hover: hover)").matches) {
-    var orbits = stage.querySelector(".sp-end__orbits"), fig = stage.querySelector(".sp-end__figure");
+    var fig = stage.querySelector(".sp-end__figure");
     var tx = 0, ty = 0, x = 0, y = 0, raf = 0;
     var step = function () {
       x += (tx - x) * 0.08; y += (ty - y) * 0.08;
-      orbits.style.setProperty("--ry", (x * 7).toFixed(2) + "deg");
-      orbits.style.setProperty("--tilt", (64 - y * 6).toFixed(2) + "deg");
       fig.style.setProperty("--fx", (x * 8).toFixed(1) + "px");
       fig.style.setProperty("--fy", (y * 6).toFixed(1) + "px");
       raf = Math.abs(tx - x) + Math.abs(ty - y) > 0.001 ? requestAnimationFrame(step) : 0;
@@ -352,50 +350,4 @@
     });
     band.addEventListener("pointerleave", function () { tx = 0; ty = 0; kick(); });
   }
-
-  // The Slot figure, drawn with Hairline into every [data-slot-figure] that is showing.
-  var hosts = Array.prototype.slice.call(document.querySelectorAll("[data-slot-figure]")).filter(function (h) {
-    return h.getClientRects().length > 0 && !document.body.classList.contains("rc"); // laid out, and not the home page, which draws an envelope
-  });
-  if (!hosts.length) return;
-  var figure = null, waiting = [], loading = false;
-  var say = function (cap, v) {
-    if (!cap) return;
-    var p = String(v).split(" ");
-    var day = function (d) { return d.charAt(0).toUpperCase() + d.slice(1); };
-    cap.textContent = v === "rest" ? "Booked for Tue at 11:00" : "Book " + day(p[0]) + " at " + p[1];
-  };
-  var draw = function (host) {
-    var HL = window.HL;
-    HL.inject(document);
-    host.setAttribute("data-hairline", figure.name);
-    var svg = HL.mk("svg", { viewBox: "0 0 400 320", "aria-hidden": "true" }, host);
-    var cap = host.parentNode.querySelector("[data-slot-caption]"), text = "";
-    var read = { get textContent() { return text; }, set textContent(v) { text = String(v); say(cap, text); } };
-    figure.mount({ stage: host, svg: svg, read: read }, figure.range[1]);
-    // One lap the first time it shows, so the figure says what it does; a real pointer takes over at once.
-    if (figure.tour) {
-      var lap = HL.tour(host, figure.tour, function (n) { if (n === figure.tour.length - 1 && lap) lap.stop(); });
-    }
-  };
-  // The figure's module runs once, however many hosts there are, so it hands its figure here and every host draws it.
-  window.hairline = function (f) { figure = f; waiting.forEach(draw); waiting = []; };
-  var load = function () {
-    if (loading) return;
-    loading = true;
-    var k = document.createElement("script");
-    k.src = "/assets/hairline/kernel.js?v=1";
-    k.onload = function () {
-      var f = document.createElement("script");
-      f.type = "module";
-      f.src = "/assets/hairline/slot.js?v=1";
-      document.head.appendChild(f);
-    };
-    document.head.appendChild(k);
-  };
-  hosts.forEach(function (host) {
-    once(host, "400px 0px", function () {
-      if (figure) draw(host); else { waiting.push(host); load(); }
-    });
-  });
 })();

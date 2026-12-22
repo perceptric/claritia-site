@@ -5,8 +5,9 @@ import html, pathlib, re
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = "https://tryclaritia.com"
-SITE_CSS_V = 24
-SITE_JS_V = 15
+SITE_CSS_V = 25
+SITE_JS_V = 16
+RC_V = 11
 # Claritia Visitors: counts page views and names the companies behind them (key for tryclaritia.com).
 VISITORS_TAG = '<script defer src="https://app.tryclaritia.com/f/embed.js" data-site="c008a6400aee4d20af3f1b08a62b1aac"></script>'
 FONT_CSS = "https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&amp;display=swap"
@@ -26,20 +27,10 @@ def absolute(s: str) -> str:
     return re.sub(r'(<a\b[^>]*?\bhref=")#', r"\1/#", s)
 
 
-# The dark "last prompt" box that closes the pricing and product pages. It used to be copied out of the home page;
-# the home page no longer has it, so it lives in tools/last-prompt.html.
-LAST_PROMPT = absolute((ROOT / "tools" / "last-prompt.html").read_text().rstrip("\n"))
-
 SPRITE = block('<svg width="0" height="0"', "</svg>\n")
 HEADER = absolute(block('<header class="site-header">', "</header>"))
 SHEET = absolute(block('<div class="sheet">', "</div>\n</div>\n"))
 FOOTER = absolute(block('<footer class="site-footer">', "</footer>"))
-CLOSE_MARK = (
-    '<svg class="close__mark" viewBox="0 0 88 88" aria-hidden="true">'
-    '<path class="b" pathLength="1" d="M4 28V4h24"/><path class="b" pathLength="1" d="M60 4h24v24"/>'
-    '<path class="b" pathLength="1" d="M84 60v24H60"/><path class="b" pathLength="1" d="M28 84H4V60"/>'
-    '<path class="c" pathLength="1" d="M29 45l10 10 21-24"/></svg>'
-)
 
 
 def head(title: str, desc: str, path: str, extra: str = "", og: bool = True, og_image: str | None = None, og_type: str = "website") -> str:
@@ -74,14 +65,15 @@ def head(title: str, desc: str, path: str, extra: str = "", og: bool = True, og_
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="{FONT_CSS}">
 <link rel="stylesheet" href="/assets/site.css?v={SITE_CSS_V}">
+<link rel="stylesheet" href="/assets/recook/shared.css?v={RC_V}">
 {extra}{VISITORS_TAG}
 <script>document.documentElement.classList.add("js");setTimeout(function(){{if(!document.documentElement.classList.contains("rv-on"))document.querySelectorAll(".reveal").forEach(function(e){{e.classList.add("is-in")}})}},2500);</script>
 </head>"""
 
 
-def body(main: str, scripts: str = "", main_attrs: str = 'id="main"') -> str:
+def body(main: str, scripts: str = "", main_attrs: str = 'id="main"', cls: str = "sp-page rc-page") -> str:
     """The page body: skip link, sprite, header, phone menu, the page's main, the footer and the scripts."""
-    return f"""<body>
+    return f"""<body class="{cls}">
 <a class="skip" href="#main">Skip to content</a>
 
 {SPRITE}
@@ -94,6 +86,7 @@ def body(main: str, scripts: str = "", main_attrs: str = 'id="main"') -> str:
 {FOOTER}
 
 <script src="/assets/site.js?v={SITE_JS_V}" defer></script>
+<script src="/assets/recook/recook.js?v={RC_V}" defer></script>
 {scripts}</body>
 </html>
 """

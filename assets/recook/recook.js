@@ -1,5 +1,6 @@
-/* The home page: draws the figures when they come near, types the prompts in the green band, sizes the green box to
-   the words in the headline, and lets one button stop everything that moves. */
+/* Every page: draws the figures when they come near (the envelope in the footer too), plays the app windows when they come
+   on screen, types the prompts in the green band, and lets one button stop everything that moves. The home page also has
+   the changing green box in its headline and the "One workspace" tabs. */
 (function () {
   "use strict";
   var root = document.documentElement;
@@ -7,10 +8,6 @@
   var all = function (sel) { return Array.prototype.slice.call(document.querySelectorAll(sel)); };
   var paused = calm.matches;
   window.rcPaused = paused;
-
-  // The footer is shared with every page; here its figure is the envelope (site.js leaves it alone on body.rc)
-  var foot = document.querySelector(".site-footer__figure");
-  if (foot) { foot.innerHTML = '<div class="rc-fig rc-env rc-env--once" data-fig="envelope"></div>'; }
 
   // ---------- Drawings ----------
   var live = [];
@@ -145,22 +142,31 @@
     new IntersectionObserver(function (es) { ws.classList.toggle("is-seen", es[es.length - 1].isIntersecting); }, { rootMargin: "-25% 0px -25% 0px" }).observe(ws.querySelector(".rc-wbox"));
   }
 
-  // ---------- One pause button ----------
-  var btn = document.querySelector(".rc-pause");
+  // ---------- App windows on their own: each plays when it comes on screen ----------
+  var plays = new IntersectionObserver(function (es) {
+    es.forEach(function (e) { e.target.classList.toggle("is-seen", e.isIntersecting); });
+  }, { rootMargin: "0px 0px -20% 0px" });
+  all(".rc-live").forEach(function (el) { plays.observe(el); });
+
+  // ---------- The pause buttons: one press stops everything ----------
+  var btns = all(".rc-pause");
   var set = function (on) {
     paused = on;
     window.rcPaused = on;
     root.classList.toggle("rc-paused", on);
     live.forEach(function (m) { m.sync(); });
-    if (!btn) return;
-    btn.setAttribute("aria-pressed", String(on));
-    btn.setAttribute("aria-label", on ? "Play motion" : "Pause motion");
-    btn.title = on ? "Play motion" : "Pause motion";
+    btns.forEach(function (btn) {
+      btn.setAttribute("aria-pressed", String(on));
+      btn.setAttribute("aria-label", on ? "Play motion" : "Pause motion");
+      btn.title = on ? "Play motion" : "Pause motion";
+    });
   };
   set(paused);
-  if (btn) btn.addEventListener("click", function () {
-    set(!paused);
-    var tab = document.querySelector(".sp-dtab.is-on");
-    if (tab) tab.click(); // the open tab finishes its scene, or plays it again
+  btns.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      set(!paused);
+      var tab = document.querySelector(".sp-dtab.is-on");
+      if (tab) tab.click(); // the open tab finishes its scene, or plays it again
+    });
   });
 })();

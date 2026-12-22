@@ -10,8 +10,11 @@
 .ix-pair { display: flex; align-items: center; justify-content: center; gap: 0; }
 .ix-pair .itl { width: 72px; height: 72px; }
 .ix-pair .itl img { width: 34px; height: 34px; }
-.ix-pair__link { position: relative; width: 56px; height: 2px; background: repeating-linear-gradient(90deg, var(--line-strong) 0 6px, transparent 6px 11px); }
-.ix-pair__link::after { content: ""; position: absolute; top: 50%; left: 50%; width: 8px; height: 8px; margin: -4px 0 0 -4px; border-radius: 50%; background: var(--green); box-shadow: 0 0 0 4px var(--green-100); }
+.ix-pair { margin-top: 20px; }
+.ix-pair .ix-plug { width: 190px; margin: -22px -14px; }
+.ix-hubfig { width: 230px; margin: -30px auto -34px; }
+.rc-hero .ix-crumb { justify-content: center; }
+.rc-hero .ix-plan { margin-top: 18px; }
 
 .ix-copy { display: flex; flex-direction: column; align-items: center; gap: 20px; }
 .ix-copy h1, .ix-copy .sub { margin-top: 0; }
@@ -98,7 +101,7 @@ a.ix-tool:hover b { text-decoration: underline; text-underline-offset: 3px; text
 }
 @media (max-width: 560px) {
   .ix-pair .itl { width: 60px; height: 60px; }
-  .ix-pair__link { width: 36px; }
+  .ix-pair .ix-plug { width: 150px; }
   .ix-row { padding-inline: 16px; }
 }
 

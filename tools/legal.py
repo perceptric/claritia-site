@@ -5,6 +5,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 UPDATED = {"privacy": "November 14, 2026", "terms": "October 30, 2026"}
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import kit  # noqa: E402
 import shell  # noqa: E402
 
 STYLE = """<style>
@@ -241,12 +242,7 @@ for slug, title, desc, text in [("privacy", "Privacy Policy", "How Claritia coll
     print("wrote", slug)
 
 # Page not found
-NOT_FOUND = f"""<div class="reading">
-  {shell.CLOSE_MARK}
-  
-  <h1 class="h2">This page isn't here.</h1>
-  <p class="lead">The link may be old. Start from the home page or browse the form templates.</p>
-  <div class="close__ctas" style="justify-content:flex-start"><a class="btn btn--primary btn--lg" href="/">Go home</a><a class="btn btn--ghost btn--lg" href="/templates">Browse form templates</a></div>
-</div>"""
+NOT_FOUND = kit.hero("This page got", "lost in the mail", "The link may be old. Start from the home page or browse the form templates.",
+                     before=f'<div class="rc-lost">{kit.fig("envelope", "rc-env")}</div>', cta=kit.buttons(("Go home", "/"), ("Browse form templates", "/templates"))) + kit.end()
 (ROOT / "404.html").write_text(shell.head("Page not found · Claritia", "This page isn't here.", "/404", '<meta name="robots" content="noindex">\n', og=False) + "\n" + shell.body(NOT_FOUND))
 print("wrote 404")

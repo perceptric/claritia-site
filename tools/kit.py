@@ -1,0 +1,138 @@
+"""The parts that give every page the home page's look: the green hero with a person on each side of the headline, the
+moving drawings, the green band with a prompt, and the envelope that closes the page. Styles are in
+assets/recook/shared.css and the drawings start in assets/recook/recook.js; tools/shell.py puts both on every page.
+
+Who smiles on which page, and what the band says there, is in tools/people.py. Photos come from assets/photos and
+assets/recook/photos (docs/photos.json says where each one is from); a 600px copy is kept in assets/photos/sm."""
+import html
+import json
+import pathlib
+import subprocess
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+APP = "https://app.tryclaritia.com"
+DEMO = "mailto:hello@tryclaritia.com?subject=Claritia%20demo"
+esc = lambda s: html.escape(str(s), quote=True)
+icon = lambda n, c="i": f'<svg class="{c}" aria-hidden="true"><use href="#{n}"/></svg>'
+fig = lambda n, cls="": f'<div class="{("rc-fig " + cls).strip()}" data-fig="{n}" aria-hidden="true"></div>'
+
+# The photos on the home page, which docs/photos.json doesn't describe
+ALT = {
+    "heroL": "A woman with a big smile", "heroR": "A woman smiling over her shoulder at her desk", "endL": "A woman in glasses laughing",
+    "endR": "A man in glasses with a wide smile", "band": "Four friends laughing together outside", "founders": "A smiling woman in a dark jacket",
+    "teams": "Four people talking around a low table", "agency": "A woman presenting while her team claps", "shop": "A smiling shop owner in a blue apron",
+    "social": "Three women laughing as they walk down a street", "consult": "A woman explaining a plan at a whiteboard",
+}
+_listed = json.loads((ROOT / "docs" / "photos.json").read_text())
+for _p in _listed if isinstance(_listed, list) else _listed["photos"]:
+    ALT.setdefault(pathlib.Path(_p["file"]).stem, _p.get("alt", ""))
+# Where the face is, for photos that don't crop well from the middle
+AT = {"founders": "50% 12%", "man-denim-shirt": "50% 14%", "man-big-laugh": "50% 30%", "woman-laughing-laptop": "50% 22%", "woman-glasses-laptop": "50% 24%", "endL": "50% 20%",
+      "man-explaining": "62% 50%", "interview-notes": "82% 50%", "two-women-red-laptop": "50% 40%", "woman-scarf-phone": "50% 20%", "consult": "72% 40%", "agency": "40% 40%", "man-plants-desk": "42% 40%",
+      "team-lunch": "46% 30%", "woman-big-screen": "88% 40%", "pug-in-tie": "50% 38%", "shop": "50% 30%", "two-men-cafe": "20% 40%", "woman-laptop-smile": "60% 40%", "event-crew": "75% 50%", "wall-painter": "50% 60%"}
+
+
+def source(name: str) -> pathlib.Path:
+    for d in ("assets/recook/photos", "assets/photos"):
+        if (ROOT / d / f"{name}.webp").exists():
+            return ROOT / d / f"{name}.webp"
+    raise FileNotFoundError(name)
+
+
+def photo(name: str, eager: bool = False, big: bool = False) -> str:
+    src = source(name)
+    if not big:
+        sm = ROOT / "assets" / "photos" / "sm" / f"{name}.webp"
+        if not sm.exists():
+            sm.parent.mkdir(exist_ok=True)
+            subprocess.run(["convert", str(src), "-resize", "600x>", "-quality", "80", str(sm)], check=True)
+        src = sm
+    at = f' style="object-position:{AT[name]}"' if name in AT else ""
+    return f'<img src="/{src.relative_to(ROOT)}" alt="{esc(ALT[name])}" loading="{"eager" if eager else "lazy"}"{at}>'
+
+
+FLOOR = ('<div class="rc-floor" aria-hidden="true"><div><div class="rc-floor__t">' + "".join(
+    f'<i style="--x:{x};--y:{y + 12 * k}"></i>' for k in (0, 1) for x, y in [(3, 1), (13, 2), (5, 6), (11, 8), (2, 10)]) + "</div></div></div>")
+PAUSE = ('<button type="button" class="rc-pause" aria-pressed="false" aria-label="Pause motion" title="Pause motion"><svg viewBox="0 0 24 24" aria-hidden="true">'
+         '<path class="rc-pause__a" d="M9 6v12M15 6v12"/><path class="rc-pause__b" d="M8 5.5v13l10-6.5z"/></svg></button>')
+
+
+def _note(mark: str, bold: str, small: str) -> str:
+    """The little card on a photo. `mark` is an icon (mail) or logos (logo:slack.svg+x.svg)."""
+    if mark.startswith("logo:"):
+        m = '<span class="rc-note__l">' + "".join(f'<img src="/assets/logos/{n}" alt="" width="18" height="18">' for n in mark[5:].split("+")) + "</span>"
+    else:
+        m = f'<span class="rc-note__i">{icon(mark)}</span>'
+    return f'<span class="rc-note">{m}<span><b>{esc(bold)}</b><small>{esc(small)}</small></span></span>'
+
+
+def people(left, right) -> str:
+    """The two people beside a headline. Each is (photo, mark, bold line, small line)."""
+    side = lambda s, p: f'<div class="rc-side rc-side--{s}"><div class="rc-ph">{photo(p[0], eager=True)}{_note(*p[1:])}</div></div>'
+    return f'<div class="rc-people">{side("l", left)}{side("r", right)}</div>'
+
+
+def tone(words: str) -> str:
+    """The second half of a headline, in the green box."""
+    return f'<span class="sp-green rc-tone" style="--n:{len(words)}">{esc(words)}</span>'
+
+
+def hero(h1: str, box: str, lead: str, who=None, before: str = "", cta: str = "", after: str = "", id: str = "hero-h") -> str:
+    """The opening of a page: headline with its green box, a line or two, the buttons, and whatever comes under them."""
+    return f"""<section class="sp-hero rc-hero" aria-labelledby="{id}">
+{FLOOR}
+{PAUSE}
+<div class="sp-frame">
+{people(*who) if who else ""}
+{before}
+<h1 class="sp-h1" id="{id}">{esc(h1)} {tone(box) if box else ""}</h1>
+<p class="sp-lead">{esc(lead)}</p>
+{cta}
+{after}
+</div>
+</section>"""
+
+
+def buttons(*items) -> str:
+    """(label, link) for each button; the first one is the dark one."""
+    return '<p class="sp-cta">' + "".join(f'<a class="btn {"btn--primary" if n == 0 else "btn--outline"} btn--lg" href="{esc(u)}">{esc(t)}{icon("arrow", "i s14 arr") if n == 0 else ""}</a>' for n, (t, u) in enumerate(items)) + "</p>"
+
+
+def band(h: str, p: str, asks, pic: str) -> str:
+    """The green band: a few words, a prompt that types itself, and a photo."""
+    return f'''<section class="rc-bandwrap" aria-labelledby="band-h"><div class="rc-band">
+<div class="rc-band__t"><h2 id="band-h">{esc(h)}</h2>
+<p>{esc(p)}</p>
+<a class="rc-ask" href="{APP}/signup"><span class="rc-ask__t" data-asks="{esc("|".join(asks))}">{esc(asks[0])}</span><span class="rc-ask__b">Start free{icon("arrow")}</span></a></div>
+<div class="rc-band__p">{photo(pic, big=True)}</div>
+</div></section>'''
+
+
+def scenes(h: str, box: str, items, lead: str = "") -> str:
+    """Three or four moving drawings, each with a heading and a line: (figure, heading, line)."""
+    li = "".join(f'<li>{fig(f)}<h3>{esc(a)}</h3><p>{esc(b)}</p></li>' for f, a, b in items)
+    sub = f'<p class="sp-lead">{esc(lead)}</p>' if lead else ""
+    return f"""<section class="sp-sec rc-scenes" aria-labelledby="sc-h"><div class="sp-frame">
+<div class="sp-head rc-head"><h2 class="sp-h2" id="sc-h">{esc(h)} <span class="sp-tone">{esc(box)}</span></h2>{sub}</div>
+<ol class="rc-scenes__l rc-scenes__l--{len(items)}">{li}</ol></div></section>"""
+
+
+CREDIT = '<p class="rc-credit">Photos from Burst, Nappy, StockSnap and the WordPress Photo Directory. The people in them aren’t Claritia customers.</p>'
+
+
+def end(h: str = "Your next launch", box: str = "could start today", lead: str = "Add your website and ask for your first campaign. The first 30 days are free, with no card.",
+        go=("Start free trial", f"{APP}/signup"), who=("endL", "endR")) -> str:
+    """The end of every page: the envelope opens, a letter comes out, and it's sent."""
+    return f"""<section class="sp-sec sp-endsec" aria-labelledby="end-h">
+<div class="sp-frame"><div class="sp-end">
+<div class="rc-end rc-end--l">{photo(who[0])}</div><div class="rc-end rc-end--r">{photo(who[1])}</div>
+<div class="sp-end__t">
+<h2 class="sp-h2" id="end-h">{esc(h)} <span class="sp-tone">{esc(box)}</span></h2>
+<p class="sp-lead">{esc(lead)}</p>
+<p class="sp-cta"><a class="btn btn--green btn--lg" href="{esc(go[1])}">{esc(go[0])}{icon("arrow", "i s14 arr")}</a><a class="btn sp-btn-dark btn--lg" href="{DEMO}">Book a demo</a></p>
+<div class="sp-endstats"><p><span>Form templates</span><b data-countup>840</b></p><p><span>Integrations</span><b data-countup>65</b></p><p><span>Free trial</span><b data-countup>30 days</b></p></div>
+</div>
+<div class="sp-end__stage" aria-hidden="true"><i class="sp-end__glow"></i><div class="sp-end__figure">{fig("envelope", "rc-env")}</div></div>
+</div>
+{CREDIT}</div>
+</section>"""
