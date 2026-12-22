@@ -1,0 +1,67 @@
+"""Checks blog drafts before they're published: python3 tools/blog-check.py [slug …]  (no slug: every draft dated 2027 or later)
+Links and pictures exist, lengths fit, the words in blog/BRIEF.md's "avoid" list are absent, and no sentence is shared with
+another post. Prints one line per problem; exits 1 when there is any."""
+import datetime
+import pathlib
+import re
+import sys
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+DIRS = [ROOT / "blog" / "posts", ROOT / "blog" / "drafts"]
+AVOID = r"\b(delve|unlock\w*|leverag\w+|seamless\w*|robust|game.?changer|supercharg\w+|quietly|simply|obviously|elevate|streamline\w*|cutting.edge|furthermore|moreover|in today's|revolutioni\w+|effortless\w*|utilize\w*|empower\w*|landscape|let's dive|great question|hope this helps|at the end of the day)\b"
+GONE = r"\b(TikTok|YouTube|Pinterest) post\w* (?:in|from|with) Claritia|Claritia(?:'s)? (?:free plan|Starter|Business)\b"
+
+
+def meta_of(path):
+    m = re.match(r"^---\n(.*?)\n---\n(.*)$", path.read_text(), re.S)
+    return dict((k.strip(), v.strip()) for k, v in (l.split(":", 1) for l in m.group(1).splitlines() if ":" in l)), m.group(2)
+
+
+ALL = {p.stem: (p, *meta_of(p)) for d in DIRS for p in d.glob("*.md")}
+LIVE = {p.stem for p in DIRS[0].glob("*.md")}
+sentences = lambda body: {re.sub(r"\W+", " ", s).strip().lower() for s in re.split(r"(?<=[.?!:])\s+", re.sub(r"\]\([^)]*\)|[*`#>|]", " ", re.sub(r":::chart.*?:::", " ", body, flags=re.S))) if len(s.split()) >= 9}
+
+
+def check(slug):
+    path, meta, body = ALL[slug]
+    out, day = [], meta.get("date", "")
+    say = lambda *a: out.append(" ".join(map(str, a)))
+    if not 30 <= len(meta.get("title", "")) <= 72: say("title is", len(meta.get("title", "")), "characters")
+    if not 115 <= len(meta.get("description", "")) <= 162: say("description is", len(meta.get("description", "")), "characters")
+    for need in ("## Main points", "## Questions", "## Get started", "](https://app.tryclaritia.com/signup)**"):
+        if need not in body: say("missing", need)
+    text = re.sub(r"\]\([^)]*\)", "]", body)
+    for m in re.finditer(AVOID, text, re.I): say("avoid:", m.group(0), "·", text[max(0, m.start() - 30):m.end() + 20].replace("\n", " "))
+    for m in re.finditer(GONE, text): say("claim:", m.group(0))
+    for m in re.finditer(r"[^.\n|]{0,40}(?:, not (?!all|every|only|sure|including|counting|just)\w+|\bnot [^.,\n]{2,50}, but\b|isn't [^.,\n]{2,40}, it's|\bnot just\b)[^.\n|]{0,30}", text): say("contrast:", m.group(0).strip())
+    if "—" in text or " – " in text: say("a dash:", len(re.findall("—| – ", text)))
+    if "!" in re.sub(r"!\[", "", text): say("an exclamation mark")
+    for para in re.split(r"\n\s*\n", re.sub(r":::.*?\n:::", "", text, flags=re.S)):
+        if not para.lstrip().startswith(("|", "-", "#", "1.", ">", "!", "[!")) and len(para.split()) > 70: say("long paragraph:", len(para.split()), "words ·", para[:50])
+    for alt, src in re.findall(r"!\[([^\]]*)\]\(([^)]+)\)", body):
+        if not (ROOT / src.lstrip("/")).exists(): say("no picture at", src)
+        if len(alt) < 12: say("short alt text for", src)
+    for href in re.findall(r"(?<!!)\]\((/[^)\s]*)\)", body):
+        at = href.split("#")[0].split("?")[0].rstrip("/")
+        if at.startswith("/assets/"): continue
+        if at.startswith("/blog/") and at[6:] not in LIVE:
+            if at[6:] not in ALL: say("no such post:", href)
+            elif ALL[at[6:]][1].get("date", "") > day: say("links to a later post:", href, ALL[at[6:]][1]["date"])
+        elif at and not (ROOT / at.lstrip("/") / "index.html").exists(): say("no such page:", href)
+    mine = sentences(body)
+    for other, (_, _, b2) in ALL.items():
+        if other == slug: continue
+        both = mine & sentences(b2)
+        if both: say("shares", len(both), "sentences with", other, "·", sorted(both, key=len)[-1][:90])
+    return out, len(re.sub(r":::.*?\n:::", "", text, flags=re.S).split())
+
+
+if __name__ == "__main__":
+    slugs = sys.argv[1:] or sorted(s for s, (p, m, _) in ALL.items() if p.parent == DIRS[1] and m.get("date", "") >= "2027")
+    bad = 0
+    for s in slugs:
+        problems, words = check(s)
+        bad += len(problems)
+        print(f"{'✗' if problems else '✓'} {s} ({words} words)")
+        for p in problems: print("   ", p)
+    sys.exit(1 if bad else 0)
