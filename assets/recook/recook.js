@@ -10,13 +10,33 @@
 
   // ---------- Drawings ----------
   var live = [];
+  // A story plays while it is on screen. It starts over each time it comes into view or its step opens; the footer's envelope
+  // plays up to the open letter, and again when you point at it.
+  var tell = function (el, made, me) {
+    var step = el.closest(".sp-step"), once = el.classList.contains("rc-env--once"), going = false, halt = 0;
+    me.story = made;
+    me.sync = function (fresh) {
+      var go = me.seen && !paused && (!step || step.classList.contains("is-on"));
+      if (go === going && !fresh) return;
+      going = go;
+      window.clearTimeout(halt);
+      if (!go) { if (calm.matches) made.still(); else made.stop(); return; }
+      made.play(true);
+      if (once) halt = window.setTimeout(function () { made.stop(); }, 4600);
+    };
+    live.push(me);
+    if (step) new MutationObserver(function () { me.sync(); }).observe(step, { attributes: true, attributeFilter: ["class"] });
+    if (once) el.addEventListener("pointerenter", function () { if (going) me.sync(true); });
+    new IntersectionObserver(function (es) { me.seen = es[es.length - 1].isIntersecting; me.sync(); }, { threshold: 0.15 }).observe(el);
+  };
   var draw = function (el) {
     var F = window.RCFIGS[el.dataset.fig], HL = window.HL;
     if (!F) return;
     HL.inject(document);
     el.setAttribute("data-hairline", el.dataset.fig);
-    F.mount({ stage: el, svg: HL.mk("svg", { viewBox: "0 0 400 320", focusable: "false" }, el) });
+    var made = F.mount({ stage: el, svg: HL.mk("svg", { viewBox: "0 0 400 320", focusable: "false" }, el) });
     var me = { el: el, tour: null, seen: false };
+    if (F.story) { tell(el, made, me); return; }
     me.sync = function () {
       var go = me.seen && !paused;
       if (go && !me.tour) me.tour = HL.tour(el, F.tour);
@@ -29,7 +49,7 @@
   var load = function () {
     if (ready) return ready;
     var add = function (src) { return new Promise(function (ok, no) { var s = document.createElement("script"); s.src = src; s.onload = ok; s.onerror = no; document.head.appendChild(s); }); };
-    ready = add("/assets/hairline/kernel.js").then(function () { return add("/assets/recook/figures.js"); });
+    ready = add("/assets/hairline/kernel.js").then(function () { return add("/assets/recook/figures.js?v=2"); });
     return ready;
   };
   var near = new IntersectionObserver(function (es) {

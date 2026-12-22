@@ -1,13 +1,13 @@
-/* Claritia's own line drawings on the Hairline engine (assets/hairline/kernel.js, MIT). Each one shows a job Claritia
-   does, plays by itself (tour) and answers to the pointer. recook.js loads this file when a drawing comes near. */
+/* Claritia's own line drawings on the Hairline engine (assets/hairline/kernel.js, MIT). recook.js loads this file when a
+   drawing comes near. A drawing with a `tour` answers to the pointer; a drawing with `story` plays a short loop, and
+   everything in it is worked out from one number, the time, so it can stop, restart and stand still anywhere. */
 (function () {
   "use strict";
-  const { Cam, clamp, lerp, rad, facing, fit, prism, proj, rings, rrect, circ, unproj, r2, spring, stepS, mk, place, pointer, put, register, disposer, solid, hull, poly, open, seg, ringAt } = window.HL;
+  const { Cam, clamp, lerp, rad, facing, fit, fillet, prism, proj, rings, circ, spring, stepS, mk, pointer, put, register, disposer, solid, hull, poly, open, seg, ringAt } = window.HL;
   const FIGS = (window.RCFIGS = {});
   const box = (P, f, x0, y0, x1, y1, z0, z1, r = 2, b = 1) => { const [o, i] = rings(x0, y0, x1, y1, r, b); return prism(P, f, o, i, z0, z1); };
   const at = (ring, x, y) => ring.map((q) => ({ u: q.u + x, v: q.v + y, nu: q.nu, nv: q.nv }));
   const disc = (P, f, x, y, R, z0, z1, b = 1) => prism(P, f, at(circ(R, 40), x, y), at(circ(R - b, 40), x, y), z0, z1);
-  const slab = (front, back) => ({ sil: poly(hull(front.concat(back))), crease: poly(front) });
   /* Every figure is one number that springs between rest and busy, or a set of them. draw() runs only while they move. */
   const live = (stage, svg, tick, move, leave) => {
     const bag = disposer(), B = register(stage, tick);
@@ -18,140 +18,6 @@
     return { destroy: bag.dispose };
   };
   const near = (p, x, y, R) => clamp(1.25 - Math.hypot(p[0] - x, p[1] - y) / R, 0, 1);
-
-  /* Mailbox: the flag goes up and a letter slides out. */
-  FIGS.mailbox = { tour: [[90, 80], [190, 130], [330, 270], null], mount({ stage, svg }) {
-    const C = Cam(45, 0.5, 1.62);
-    fit(C, [[-22, -8, -5], [58, 78, -5], [60, 0, 0], [-22, 84, 0], [0, 0, 108], [34, 0, 112]], 200, 162);
-    const P = proj(C), f = facing(C), g = mk("g", {}, svg), W = 38, D = 60, Z = 44, S = 18, R = W / 2;
-    put(solid(g), box(P, f, -14, 2, 52, 60, -5, 0, 14, 2));
-    put(solid(g), box(P, f, 13, 24, 25, 36, 0, Z, 3, 1));
-    const arch = [[0, Z], [0, Z + S]].concat(Array.from({ length: 17 }, (_, k) => { const a = Math.PI - (k / 16) * Math.PI; return [R + R * Math.cos(a), Z + S + R * Math.sin(a)]; }), [[W, Z]]);
-    put(solid(g), slab(arch.map(([x, z]) => P(x, D, z)), arch.map(([x, z]) => P(x, 0, z))));
-    mk("path", { class: "nf lo", d: poly(arch.map(([x, z]) => P(R + (x - R) * 0.84, D, Z + 3 + (z - Z) * 0.86))) }, g);
-    mk("path", { class: "nf lo", d: open(arch.slice(9).map(([x, z]) => P(x, 12, z))) }, g);
-    const door = Array.from({ length: 17 }, (_, k) => { const a = (k / 16) * Math.PI; return [R + R * 0.92 * Math.cos(a), D + 14 + 15 * Math.sin(a)]; });
-    door.unshift([W - 2, D]); door.push([2, D]);
-    put(solid(g), slab(door.map(([x, y]) => P(x, y, Z + 2)), door.map(([x, y]) => P(x, y, Z))));
-    const letter = solid(g), flap = mk("path", { class: "nf cr2" }, letter.g), flag = solid(g), pin = mk("circle", { r: 2.4, class: "dot" }, g);
-    place(pin, P(W, 30, Z + 16));
-    const s = spring(0.3, { eps: 0.002, k: 70, c: 12 }); let was = NaN;
-    letter.sil.classList.add("hi"); flag.sil.classList.add("hi");
-    return live(stage, svg, (dt) => {
-      const m = stepS(s, dt);
-      if (s.x === was) return m;
-      was = s.x;
-      const y1 = D + lerp(4, 34, s.x), y0 = D, z = Z + 11;
-      put(letter, box(P, f, 6, y0, W - 6, y1, z, z + 3, 1.6, 0.8));
-      const k = Math.min(1, (y1 - y0) / 30);
-      flap.setAttribute("d", open([P(7, y0, z + 3), P(R, y0 + 15 * k, z + 3), P(W - 7, y0, z + 3)]));
-      const a = rad(lerp(6, 90, clamp(s.x, 0, 1.08))), c = Math.cos(a), n = Math.sin(a);
-      const pt = (u, v, x) => P(x, 30 - u * c + v * n, Z + 16 + u * n + v * c), shape = [[0, -1.6], [30, -1.6], [30, 12], [17, 12], [17, 1.6], [0, 1.6]];
-      flag.sil.setAttribute("d", poly(shape.map(([u, v]) => pt(u, v, W + 2.5))));
-      flag.cr.setAttribute("d", "");
-      return m;
-    }, (p) => { s.t = near(p, 190, 130, 150); }, () => { s.t = 0.3; });
-  } };
-
-  /* Planner: a month of slots. Each planned piece stands up, and the one you point at rises. */
-  FIGS.planner = { tour: [[120, 160], [200, 130], [285, 165], [210, 210], null], mount({ stage, svg }) {
-    const NX = 5, NY = 4, PX = 27, PY = 24, L = NX * PX + 7, D = NY * PY + 7, C = Cam(45, 0.5, 1.72);
-    fit(C, [[-4, -4, -7], [L + 4, D + 4, -7], [L + 4, -4, 0], [-4, D + 4, 0], [0, 0, 34]], 200, 162);
-    const P = proj(C), f = facing(C), g = mk("g", {}, svg), REST = [2, 1];
-    put(solid(g), box(P, f, -3, -3, L + 3, D + 3, -7, 0, 11, 2.2));
-    const planned = { "0,0": 7, "3,0": 10, "1,1": 8, "4,1": 6, "2,2": 9, "0,3": 6, "3,3": 8 }, cells = [];
-    for (let i = 0; i < NX; i++) for (let j = 0; j < NY; j++) cells.push({ i, j, x: 6 + i * PX, y: 6 + j * PY, h: planned[i + "," + j] || 2, sp: spring(2, { eps: 0.03 }), was: NaN });
-    cells.sort((a, b) => a.x + a.y - b.x - b.y).forEach((c) => { c.el = solid(g); });
-    let on = REST;
-    const aim = () => cells.forEach((c) => { const d = Math.hypot(c.i - on[0], c.j - on[1]); c.sp.t = d === 0 ? 24 : c.h + (d < 1.5 ? 4 : 0); c.el.sil.classList.toggle("hi", d === 0); });
-    aim();
-    return live(stage, svg, (dt) => {
-      let m = false;
-      cells.forEach((c) => { if (stepS(c.sp, dt)) m = true; if (c.sp.x === c.was) return; c.was = c.sp.x; put(c.el, box(P, f, c.x, c.y, c.x + PX - 5, c.y + PY - 5, 0, Math.max(1, c.sp.x), 5, 1.4)); });
-      return m;
-    }, (p) => { const [x, y] = unproj(C, p[0], p[1], 4); on = [clamp(Math.floor((x - 3) / PX), 0, NX - 1), clamp(Math.floor((y - 3) / PY), 0, NY - 1)]; aim(); }, () => { on = REST; aim(); });
-  } };
-
-  /* Launch: one idea in the middle, and the pieces it becomes moving out along their lines. */
-  FIGS.launch = { tour: [[60, 60], [200, 150], [340, 260], null], mount({ stage, svg }) {
-    const C = Cam(45, 0.5, 1.72), N = 6;
-    fit(C, [[-84, 84, 0], [84, -84, 0], [66, 66, -5], [-66, -66, 6], [0, 0, 54]], 200, 162);
-    const P = proj(C), f = facing(C), g = mk("g", {}, svg);
-    put(solid(g), disc(P, f, 0, 0, 82, -5, 0, 2.2));
-    const ways = mk("path", { class: "nf dash" }, g);
-    const bits = Array.from({ length: N }, (_, k) => { const a = rad(15 + k * 60); return { c: Math.cos(a), s: Math.sin(a), k, sp: spring(0.6, { eps: 0.002, k: 70 + k * 9, c: 13 }) }; });
-    const back = bits.filter((b) => b.c + b.s < 0).sort((a, b) => a.c + a.s - b.c - b.s), fore = bits.filter((b) => b.c + b.s >= 0).sort((a, b) => a.c + a.s - b.c - b.s);
-    back.forEach((b) => { b.el = solid(g); });
-    const core = [0, 1, 2].map(() => solid(g));
-    core[2].sil.classList.add("hi");
-    const lines = mk("path", { class: "nf cr2" }, core[2].g);
-    fore.forEach((b) => { b.el = solid(g); });
-    let was = NaN;
-    return live(stage, svg, (dt) => {
-      let m = false, d = "";
-      bits.forEach((b) => {
-        if (stepS(b.sp, dt)) m = true;
-        const r = lerp(34, 64, b.sp.x), x = b.c * r, y = b.s * r, z = 3 + 13 * Math.sin(clamp(b.sp.x, 0, 1) * Math.PI);
-        put(b.el, box(P, f, x - 10.5, y - 10.5, x + 10.5, y + 10.5, z, z + 5, 4, 1.4));
-        d += seg(P(b.c * 27, b.s * 27, 0), P(b.c * 74, b.s * 74, 0));
-      });
-      ways.setAttribute("d", d);
-      const u = bits[0].sp.x;
-      if (u !== was) {
-        was = u;
-        core.forEach((e, k) => { const z = k * lerp(6, 11, u); put(e, box(P, f, -17, -21, 17, 21, z, z + 5, 4, 1.4)); });
-        const z = 2 * lerp(6, 11, u) + 5;
-        lines.setAttribute("d", [[-13, 8], [-6, 11], [1, 4]].map(([y, x]) => seg(P(-11, y, z), P(x, y, z))).join(""));
-      }
-      return m;
-    }, (p) => { const t = near(p, 200, 150, 150); bits.forEach((b) => { b.sp.t = t; }); }, () => { bits.forEach((b) => { b.sp.t = 0.6; }); });
-  } };
-
-  /* Clipboard: a form. The question you point at rises, and the button goes down when you reach it. */
-  FIGS.clipboard = { tour: [[250, 110], [215, 140], [175, 170], [135, 205], null], mount({ stage, svg }) {
-    const W = 98, D = 134, C = Cam(45, 0.5, 1.66);
-    fit(C, [[0, 0, -6], [W, D, -6], [W, 0, 0], [0, D, 0], [0, 0, 22]], 200, 162);
-    const P = proj(C), f = facing(C), g = mk("g", {}, svg);
-    put(solid(g), box(P, f, 0, 0, W, D, -6, 0, 10, 2));
-    put(solid(g), box(P, f, 7, 12, W - 7, D - 7, 0, 2, 4, 1.2));
-    put(solid(g), box(P, f, W / 2 - 22, 2, W / 2 + 22, 18, 2, 9, 5, 1.4));
-    put(solid(g), box(P, f, W / 2 - 9, 5, W / 2 + 9, 14, 9, 15, 4, 1.2));
-    mk("path", { class: "nf lo", d: seg(P(16, 28, 2), P(62, 28, 2)) }, g);
-    const rows = [38, 60, 82].map((y) => ({ y, x1: W - 16, h: 4, up: 17, el: solid(g), tick: mk("path", { class: "nf cr2" }, g), sp: spring(4, { eps: 0.03 }) }));
-    const go = { y: 105, x1: 58, h: 11, up: 3, el: solid(g), sp: spring(11, { eps: 0.03 }) }, all = rows.concat(go);
-    let on = 1;
-    const aim = () => all.forEach((r, i) => { r.sp.t = i === on ? r.up : r.h; r.el.sil.classList.toggle("hi", i === on || r === go); });
-    aim();
-    return live(stage, svg, (dt) => {
-      let m = false;
-      all.forEach((r) => {
-        if (stepS(r.sp, dt)) m = true;
-        const z = 2 + Math.max(1, r.sp.x);
-        put(r.el, box(P, f, 16, r.y, r.x1, r.y + 15, 2, z, 6, 1.3));
-        if (r.tick) r.tick.setAttribute("d", seg(P(24, r.y + 7.5, z), P(24 + 34, r.y + 7.5, z)));
-      });
-      return m;
-    }, (p) => { const y = unproj(C, p[0], p[1], 5)[1]; on = all.reduce((a, r, i) => (Math.abs(r.y + 7 - y) < Math.abs(all[a].y + 7 - y) ? i : a), 0); aim(); }, () => { on = 1; aim(); });
-  } };
-
-  /* Bars: results by piece. The bar you point at grows, and the line above follows it. */
-  FIGS.bars = { tour: [[110, 160], [165, 170], [230, 180], [300, 200], null], mount({ stage, svg }) {
-    const H = [12, 22, 18, 34, 46, 62], PT = 25, L = H.length * PT + 6, D = 40, C = Cam(45, 0.5, 1.68);
-    fit(C, [[-2, -4, -6], [L + 2, D + 4, -6], [L + 2, -4, 0], [-2, D + 4, 0], [L - 20, 10, 84]], 200, 162);
-    const P = proj(C), f = facing(C), g = mk("g", {}, svg);
-    put(solid(g), box(P, f, -2, -4, L + 2, D + 4, -6, 0, 10, 2.2));
-    const bars = H.map((h, i) => ({ h, x: 7 + i * PT, el: solid(g), sp: spring(h * 0.4, { eps: 0.03, k: 90, c: 12 }) }));
-    const line = mk("path", { class: "nf dash" }, g), dots = H.map(() => mk("circle", { r: 2.6, class: "dot" }, g));
-    let on = 5;
-    const aim = () => bars.forEach((b, i) => { b.sp.t = b.h + (i === on ? 14 : 0); b.el.sil.classList.toggle("hi", i === on); });
-    aim();
-    return live(stage, svg, (dt) => {
-      let m = false; const tops = [];
-      bars.forEach((b, i) => { if (stepS(b.sp, dt)) m = true; put(b.el, box(P, f, b.x, 9, b.x + 17, 31, 0, b.sp.x, 4, 1.4)); const q = P(b.x + 8.5, 20, b.sp.x + 13); tops.push(q); place(dots[i], q); });
-      line.setAttribute("d", open(tops));
-      return m;
-    }, (p) => { const xs = bars.map((b) => P(b.x + 8, 20, b.h / 2)[0]); on = xs.reduce((a, x, i) => (Math.abs(x - p[0]) < Math.abs(xs[a] - p[0]) ? i : a), 0); aim(); }, () => { on = 5; aim(); });
-  } };
 
   /* Plug: your agent and Claritia. It slides in and the light comes on. */
   FIGS.plug = { tour: [[330, 90], [210, 160], [180, 150], [370, 300], null], mount({ stage, svg }) {
@@ -181,51 +47,287 @@
     }, (p) => { s.t = lerp(34, 0, near(p, 200, 150, 120)); }, () => { s.t = 26; });
   } };
 
-  /* Fan: a book of color swatches. It opens toward the pointer, and one swatch steps up. */
-  FIGS.fan = { tour: [[90, 120], [160, 90], [240, 90], [320, 130], null], mount({ stage, svg }) {
-    const N = 5, C = Cam(45, 0.5, 1.72);
-    const turn = (ring, a) => { const c = Math.cos(a), s = Math.sin(a), T = (u, v) => [u * c - v * s, u * s + v * c]; return ring.map((q) => { const [u, v] = T(q.u, q.v), [nu, nv] = T(q.nu, q.nv); return { u, v, nu, nv }; }); };
-    fit(C, [[18, 18, 0], [-104, 8, 0], [8, -104, 0], [-78, -78, 0], [-60, -60, 34]], 200, 165);
-    const P = proj(C), f = facing(C), g = mk("g", {}, svg), o = rrect(-15, -17, 104, 17, 7, 5), i = rrect(-13.4, -15.4, 102.4, 15.4, 5.6, 5);
-    const chips = Array.from({ length: N }, (_, k) => ({ el: solid(g), cut: null, a: spring(rad(225), { eps: 0.0006, k: 80, c: 13 }), z: spring(k * 5, { eps: 0.02 }) }));
-    chips.forEach((c) => { c.cut = mk("path", { class: "nf cr2" }, c.el.g); });
-    const cap = solid(g); let on = 3, open_ = 17;
-    const aim = () => chips.forEach((c, k) => { c.a.t = rad(225 + (k - 2) * open_ + (k > on ? 4 : k < on ? -4 : 0)); c.z.t = k * 5 + (k >= on ? 6 : 0); c.el.sil.classList.toggle("hi", k === on); });
-    aim();
-    return live(stage, svg, (dt) => {
-      let m = false;
-      chips.forEach((c) => {
-        const a = stepS(c.a, dt), b = stepS(c.z, dt); if (a || b) m = true;
-        put(c.el, prism(P, f, turn(o, c.a.x), turn(i, c.a.x), c.z.x, c.z.x + 4));
-        const l = turn([{ u: 66, v: -15, nu: 0, nv: 0 }, { u: 66, v: 15, nu: 0, nv: 0 }], c.a.x).map((q) => P(q.u, q.v, c.z.x + 4));
-        c.cut.setAttribute("d", seg(l[0], l[1]));
+  // ---------- Stories ----------
+  /* draw(t) paints the whole scene at t seconds. `rest` is the moment shown when nothing may move. */
+  const story = (stage, len, rest, draw) => {
+    let t = rest, on = false;
+    const B = register(stage, (dt) => { if (!on) return false; t = (t + dt) % len; draw(t); return true; });
+    draw(rest);
+    return {
+      play(fresh) { if (fresh) t = 0; on = true; B.wake(); },
+      stop() { on = false; },
+      still() { on = false; t = rest; draw(rest); },
+      seek(s) { on = false; t = s; draw(s); },
+    };
+  };
+  const part = (t, a, b) => clamp((t - a) / (b - a), 0, 1);
+  const ease = (x) => 1 - Math.pow(1 - x, 3);
+  const soft = (x) => x * x * (3 - 2 * x);
+  const back = (x) => (x <= 0 ? 0 : x >= 1 ? 1 : 1 + 2.7 * Math.pow(x - 1, 3) + 1.7 * Math.pow(x - 1, 2));
+  /** Up between a and b, down again between c and d. */
+  const wave = (t, a, b, c, d, up = back) => (t < c ? up(part(t, a, b)) : 1 - soft(part(t, c, d)));
+  const see = (g, o) => { g.style.opacity = o >= 1 ? "" : String(Math.max(0, o)); };
+  const NONE = { sil: "", crease: "" };
+  /** Paint order by nearness; the nodes move only when that order changes. */
+  const sorter = (parent) => { let was = ""; return (items) => { const s = items.slice().sort((a, b) => a.d - b.d), key = s.map((i) => i.id).join(); if (key !== was) { was = key; s.forEach((i) => parent.appendChild(i.g)); } }; };
+  /** A letter lying flat: the box and the fold of its flap. */
+  const letter = (parent, cls = "hi") => { const e = solid(parent); e.sil.classList.add(cls); e.fold = mk("path", { class: "nf cr2" }, e.g); return e; };
+  const putLetter = (P, f, e, x, y, z, w = 34, d = 24, h = 4) => {
+    put(e, box(P, f, x - w / 2, y - d / 2, x + w / 2, y + d / 2, z, z + h, 3, 1));
+    e.fold.setAttribute("d", open([P(x - w / 2 + 2, y - d / 2 + 2, z + h), P(x, y + d * 0.12, z + h), P(x + w / 2 - 2, y - d / 2 + 2, z + h)]));
+  };
+
+  /* Learn: a scanner passes over your web page. Each part it reads stands up, and your colors come out beside it. */
+  FIGS.learn = { story: true, mount({ stage, svg }) {
+    const W = 104, D = 138, C = Cam(45, 0.5, 1.62);
+    fit(C, [[-14, 0, -6], [170, 118, -6], [170, 20, 0], [-4, D + 4, -6], [-14, 0, 50]], 200, 160);
+    const P = proj(C), f = facing(C), g = mk("g", {}, svg);
+    put(solid(g), box(P, f, -4, -4, W + 4, D + 4, -6, 0, 10, 2));
+    const row = mk("g", {}, g);
+    const bits = [[8, 8, 40, 17, 7], [74, 8, 96, 17, 7], [8, 26, 96, 62, 13], [8, 71, 82, 79, 5], [8, 86, 96, 94, 5], [8, 101, 60, 109, 5], [8, 117, 46, 130, 10]]
+      .map(([x0, y0, x1, y1, h], i) => ({ x0, y0, x1, y1, h, i, el: solid(row) }));
+    const gate = mk("g", {}, row), beam = mk("path", { class: "nf ray" }, gate), far = solid(gate), bar = solid(gate), near_ = solid(gate);
+    bar.sil.classList.add("hi");
+    put(solid(g), box(P, f, 124, 14, 170, 118, -6, 0, 10, 2));
+    const inks = ["hi", "g2", "g3"].map((c, i) => { const el = solid(g); el.sil.classList.add(c); return { el, y: 34 + i * 32, at: 1.1 + i * 0.85 }; });
+    let gap = -1;
+    return story(stage, 7.6, 4.6, (t) => {
+      const s = t < 4.9 ? lerp(-2, D + 1, soft(part(t, 0.2, 3.6))) : lerp(D + 1, -2, soft(part(t, 5.4, 7.2)));
+      bits.forEach((b) => {
+        const up = back(clamp((s - b.y0) / 24, 0, 1)), z = 1 + b.h * up;
+        put(b.el, box(P, f, b.x0, b.y0, b.x1, b.y1, 0, z, 3, 1));
+        b.el.sil.classList.toggle("g3", b.i === 2 && up > 0.4);
+        b.el.sil.classList.toggle("hi", b.i === 6 && up > 0.4);
       });
-      const z = chips[N - 1].z.x + 4; put(cap, disc(P, f, 0, 0, 6.5, z, z + 4, 1.4));
-      return m;
-    }, (p) => { const [x, y] = unproj(C, p[0], p[1], 14); const d = ((Math.atan2(y, x) * 180) / Math.PI + 360) % 360; on = clamp(Math.round((d - 225) / 19) + 2, 0, N - 1); open_ = 20; aim(); }, () => { on = 3; open_ = 17; aim(); });
+      const n = bits.findIndex((b) => b.y0 > s), k = n < 0 ? bits.length : n;
+      if (k !== gap) { gap = k; row.insertBefore(gate, k < bits.length ? bits[k].el.g : null); }
+      put(far, box(P, f, -12, s - 4, -5, s + 4, 0, 40, 2.4, 0.8));
+      put(near_, box(P, f, W + 5, s - 4, W + 12, s + 4, 0, 40, 2.4, 0.8));
+      put(bar, box(P, f, -13, s - 5, W + 13, s + 5, 38, 46, 4, 1.2));
+      beam.setAttribute("d", poly([P(-4, s, 38), P(W + 4, s, 38), P(W + 4, s, 0), P(-4, s, 0)]));
+      inks.forEach((c) => { const u = wave(t, c.at, c.at + 0.6, 5.6 + c.at / 4, 6.2 + c.at / 4); put(c.el, u < 0.03 ? NONE : disc(P, f, 147, c.y, 12.5 * Math.min(1, 0.55 + u * 0.45), 0, 15 * u, 1.6)); });
+    });
   } };
 
-  /* Megaphone: the nearer the pointer, the further its sound travels. */
-  FIGS.megaphone = { tour: [[80, 250], [240, 140], [330, 90], null], mount({ stage, svg }) {
-    const C = Cam(45, 0.5, 1.6), e = rad(20), th = rad(-22);
-    const ax = [Math.cos(th) * Math.cos(e), Math.sin(th) * Math.cos(e), Math.sin(e)], e1 = [-Math.sin(th), Math.cos(th), 0];
-    const e2 = [ax[1] * e1[2] - ax[2] * e1[1], ax[2] * e1[0] - ax[0] * e1[2], ax[0] * e1[1] - ax[1] * e1[0]];
-    const O = [0, 0, 44], on = (t, r, a) => [0, 1, 2].map((k) => O[k] + ax[k] * t + r * (Math.cos(a) * e1[k] + Math.sin(a) * e2[k]));
-    fit(C, [on(-34, 14, 0), on(-34, 14, 3), on(112, 50, 1.57), on(112, 50, -1.57), on(100, 50, 3.1), on(100, 50, 0), [0, 0, 0]], 200, 160);
+  /* Plan: the pieces of one launch are dealt from the pile onto the days, then approved one after another. */
+  FIGS.plan = { story: true, mount({ stage, svg }) {
+    const CW = 46, CD = 34, W = 3 * CW + 12, D = 3 * CD + 12, C = Cam(45, 0.5, 1.6);
+    fit(C, [[-58, -34, 0], [W, D, -7], [W, 0, 0], [0, D, 0], [-40, -40, 62]], 200, 162);
     const P = proj(C), f = facing(C), g = mk("g", {}, svg);
-    const ring = (t, r) => Array.from({ length: 44 }, (_, k) => P(...on(t, r, (k / 44) * 2 * Math.PI)));
-    const tube = (t0, r0, t1, r1, cls) => { const s = solid(g); put(s, { sil: poly(hull(ring(t0, r0).concat(ring(t1, r1)))), crease: "" }); if (cls) s.sil.classList.add(cls); return s; };
-    put(solid(g), box(P, f, -13, -4, -4, 6, 4, 40, 3, 1));
-    tube(-32, 12, -26, 12); tube(-26, 10, 4, 11); const horn = tube(2, 11, 68, 37, "hi");
-    mk("path", { class: "nf cr2", d: seg(P(...on(12, 14.6, -0.5)), P(...on(60, 33.6, -0.5))) }, horn.g);
-    mk("path", { class: "sil", d: poly(ring(68, 39)) }, g); mk("path", { class: "nf", d: poly(ring(67, 32)) }, g); mk("path", { class: "nf lo", d: poly(ring(60, 17)) }, g);
-    const waves = [0, 1, 2].map((k) => mk("path", { class: k === 2 ? "nf lo" : "nf" }, g)), s = spring(0.5, { eps: 0.002, k: 60, c: 9 }); let was = NaN;
-    return live(stage, svg, (dt) => {
-      const m = stepS(s, dt);
-      if (s.x === was) return m;
-      was = s.x;
-      waves.forEach((w, k) => { const t = 72 + (k + 1) * lerp(6, 15, s.x), r = 36 + k * lerp(2, 7, s.x), half = lerp(0.4, 0.95, s.x); w.setAttribute("d", open(Array.from({ length: 21 }, (_, i) => P(...on(t, r, Math.PI + lerp(-half, half, i / 20)))))); });
-      return m;
-    }, (p) => { s.t = near(p, 250, 130, 160); }, () => { s.t = 0.5; });
+    const pile = [0, 1, 2, 3, 4].map(() => solid(g));
+    put(solid(g), box(P, f, 0, 0, W, D, -7, 0, 11, 2.2));
+    for (let i = 0; i < 3; i++) for (let j = 0; j < 3; j++) mk("path", { class: "nf lo", d: poly(ringAt(P, rings(8 + i * CW, 8 + j * CD, 6 + (i + 1) * CW, 6 + (j + 1) * CD, 6, 1)[0], 0)) }, g);
+    // [day, row, kind] from the far corner to the near one, so a flying piece only passes over what is behind it
+    const cards = [[0, 0, "page"], [1, 0, "post"], [0, 1, "mail"], [1, 1, "post"], [2, 1, "mail"]].map(([i, j, kind], n) => {
+      const el = solid(g), ink = mk("path", { class: "nf cr2" }, el.g), tick = mk("path", { class: "nf tick" }, el.g);
+      return { x: 7 + (i + 0.5) * CW, y: 7 + (j + 0.5) * CD, kind, n, el, ink, tick, at: 0.5 + n * 0.55 };
+    });
+    const HW = 17, HD = 11.5, H = 5;
+    return story(stage, 7.6, 5.4, (t) => {
+      const left = cards.filter((c) => t < c.at).length, again = back(part(t, 6.9, 7.5));
+      pile.forEach((e, k) => { const up = k < left ? 1 : again; put(e, up < 0.03 || (k >= left && t < 6.9) ? NONE : box(P, f, -46, -34, -12, -11, k * 6 * up, k * 6 * up + 5, 3, 1)); });
+      cards.forEach((c) => {
+        const u = part(t, c.at, c.at + 0.75), m = soft(u), out = soft(part(t, 6.2 + c.n * 0.06, 6.8 + c.n * 0.06));
+        see(c.el.g, 1 - out);
+        if (u <= 0) { put(c.el, NONE); c.ink.setAttribute("d", ""); c.tick.setAttribute("d", ""); return; }
+        const yes = part(t, 3.9 + c.n * 0.16, 4.35 + c.n * 0.16), hop = Math.sin(yes * Math.PI) * 13;
+        const x = lerp(-29, c.x, m), y = lerp(-22.5, c.y, m), z = lerp((4 - c.n) * 6, 0, m) + Math.sin(u * Math.PI) * 34 + hop - out * 8, T = z + H;
+        put(c.el, box(P, f, x - HW, y - HD, x + HW, y + HD, z, T, 3, 1));
+        const done = yes > 0.45;
+        c.el.sil.classList.toggle("hi", done);
+        c.ink.setAttribute("d", done ? "" : c.kind === "mail" ? open([P(x - HW + 2, y - HD + 2, T), P(x, y + 2, T), P(x + HW - 2, y - HD + 2, T)]) : [-5, 0, 5].slice(c.kind === "post" ? 1 : 0).map((d, i) => seg(P(x - HW + 5, y + d, T), P(x + (i === 1 ? 2 : HW - 5), y + d, T))).join(""));
+        c.tick.setAttribute("d", done ? open([P(x - 7, y + 2, T), P(x + 1, y + 5, T), P(x + 6, y - 7, T)]) : "");
+      });
+    });
+  } };
+
+  /* Attract: a magnet pulls people in. */
+  FIGS.attract = { story: true, mount({ stage, svg }) {
+    const C = Cam(45, 0.5, 1.75), X = 0, R = 44, r = 20, L = 46, H = 18;
+    fit(C, [[-44, -44, 20], [44, -44, 0], [-84, 100, 0], [90, 92, 0], [34, 130, 0]], 200, 160);
+    const P = proj(C), f = facing(C), g = mk("g", {}, svg);
+    const pull = [0, 1, 2, 3].map(() => mk("path", { class: "nf dash" }, g));
+    const arc = (rad_, a0, a1, n = 26) => Array.from({ length: n + 1 }, (_, k) => { const a = rad(lerp(a0, a1, k / n)); return [X + rad_ * Math.cos(a), rad_ * Math.sin(a)]; });
+    // The horseshoe is not convex, so it is painted as a floor, its walls and a top.
+    const U = arc(R, 180, 360).concat([[R, L]], [[r, L]], arc(r, 360, 180), [[-r, L]], [[-R, L]]);
+    const mag = mk("g", {}, g), low = mk("path", { class: "sil" }, mag), walls = mk("path", { class: "wall" }, mag), edge = mk("path", { class: "sil line" }, mag), top = mk("path", { class: "sil" }, mag);
+    const tips = [[-R, -r], [r, R]].map(([a, b]) => ({ a, b, el: solid(g) }));
+    tips.forEach((p) => p.el.sil.classList.add("hi"));
+    const crowd = mk("g", {}, g), sort = sorter(crowd);
+    const folk = [[-36, 86, -70, 132], [-8, 96, -28, 158], [34, 88, 44, 160], [8, 70, 66, 142], [-64, 66, -112, 88], [60, 70, 116, 92]].map(([x, y, x0, y0], i) => {
+      const e = mk("g", {}, crowd);
+      return { x, y, x0, y0, i, g: e, id: i, d: 0, body: mk("path", { class: "sil" }, e), head: mk("circle", { class: "sil face", r: 5.4 * C.S }, e), at: 0.5 + [0, 0.5, 0.25, 0.95, 0.75, 1.25][i] };
+    });
+    [1, 2].forEach((i) => { folk[i].body.classList.add("hi"); }); folk[3].body.classList.add("g3"); folk[4].body.classList.add("g3");
+    return story(stage, 7, 4, (t) => {
+      const buzz = t > 0.3 && t < 3.6 ? Math.sin(t * 9) * 0.8 * (1 - part(t, 2.8, 3.6)) : 0, z = 3 + buzz;
+      low.setAttribute("d", poly(U.map(([x, y]) => P(x, y, z))));
+      walls.setAttribute("d", U.map((p, i) => { const q = U[(i + 1) % U.length]; return poly([P(p[0], p[1], z), P(q[0], q[1], z), P(q[0], q[1], z + H), P(p[0], p[1], z + H)]); }).join(""));
+      top.setAttribute("d", poly(U.map(([x, y]) => P(x, y, z + H))));
+      const q0 = arc(R, 315, 315, 1)[0]; edge.setAttribute("d", seg(P(...q0, z), P(...q0, z + H)));
+      tips.forEach((p) => put(p.el, box(P, f, p.a, L - 1, p.b, L + 17, z, z + H, 1.4, 1)));
+      pull.forEach((w, k) => { const u = (t * 0.45 + k / 4) % 1, R1 = lerp(120, 30, u); w.setAttribute("d", open(arc(R1, 18, 162).map(([x, y]) => P(x, y + 48, 0)))); see(w, Math.sin(u * Math.PI) * (t < 5.6 ? 1 : 1 - part(t, 5.6, 6.2))); });
+      folk.forEach((p) => {
+        const u = part(t, p.at, p.at + 1.5), m = u * u * (1.6 - 0.6 * u), away = soft(part(t, 5.7 + p.i * 0.07, 6.5 + p.i * 0.07));
+        const cheer = Math.max(0, Math.sin(part(t, 3.7 + p.i * 0.12, 4.15 + p.i * 0.12) * Math.PI)) * 12;
+        const x = lerp(p.x0, p.x, m), y = lerp(p.y0, p.y, m), h = Math.abs(Math.sin(u * Math.PI * 3)) * 5 * (1 - u) + cheer;
+        see(p.g, Math.min(part(t, p.at, p.at + 0.4), 1 - away));
+        p.d = x + y;
+        const base = at(circ(8.4, 30), x, y), neck = at(circ(3.4, 20), x, y);
+        p.body.setAttribute("d", poly(hull(ringAt(P, base, h).concat(ringAt(P, base, h + 3), ringAt(P, neck, h + 18)))));
+        const q = P(x, y, h + 23); p.head.setAttribute("cx", q[0]); p.head.setAttribute("cy", q[1]);
+      });
+      sort(folk);
+    });
+  } };
+
+  /* Collect: someone fills in the form, presses the button, and a new lead lands on the pile. Four times. */
+  FIGS.collect = { story: true, mount({ stage, svg }) {
+    const C = Cam(45, 0.5, 1.9), N = 4, EACH = 1.3;
+    fit(C, [[0, 0, -6], [84, 124, -6], [172, 92, -6], [172, 24, 0], [0, 124, 0], [0, 0, 30]], 200, 160);
+    const P = proj(C), f = facing(C), g = mk("g", {}, svg);
+    put(solid(g), box(P, f, 0, 0, 84, 124, -6, 0, 10, 2));
+    mk("path", { class: "nf", d: seg(P(11, 16, 0), P(58, 16, 0)) }, g); mk("path", { class: "nf lo", d: seg(P(11, 25, 0), P(42, 25, 0)) }, g);
+    const rows = [38, 60, 82].map((y, i) => ({ y, i, el: solid(g), ink: mk("path", { class: "nf ink" }, g) }));
+    const go = solid(g); go.sil.classList.add("hi");
+    put(solid(g), box(P, f, 104, 24, 172, 92, -6, 0, 12, 2));
+    mk("path", { class: "nf dash", d: seg(P(86, 58, 0), P(102, 58, 0)) }, g);
+    const leads = Array.from({ length: N }, (_, n) => { const el = solid(g); return { n, el, face: mk("path", { class: "sil g3" }, el.g), ink: mk("path", { class: "nf ink" }, el.g) }; });
+    return story(stage, N * EACH + 2.4, N * EACH + 0.8, (t) => {
+      const n = Math.min(N, Math.floor(t / EACH)), k = n < N ? t - n * EACH : 9, busy = n < N;
+      rows.forEach((r) => {
+        const u = busy ? soft(part(k, r.i * 0.2, r.i * 0.2 + 0.26)) * (1 - part(k, 1.05, 1.25)) : 0, z = 5 + 5 * Math.sin(u * Math.PI);
+        put(r.el, box(P, f, 11, r.y, 73, r.y + 15, 0, z, 5, 1.2));
+        r.ink.setAttribute("d", u > 0.02 ? seg(P(19, r.y + 7.5, z), P(lerp(19, [52, 62, 44][r.i], u), r.y + 7.5, z)) : "");
+      });
+      const down = busy ? Math.sin(part(k, 0.68, 0.92) * Math.PI) : 0;
+      put(go, box(P, f, 11, 103, 50, 116, 0, 10 - 7 * down, 5, 1.2));
+      const off = soft(part(t, N * EACH + 1.5, N * EACH + 2.2));
+      leads.forEach((l) => {
+        const u = part(t, l.n * EACH + 0.8, l.n * EACH + 1.42);
+        if (u <= 0) { put(l.el, NONE); l.face.setAttribute("d", ""); l.ink.setAttribute("d", ""); return; }
+        const m = soft(u), x = lerp(42, 138, m) + off * 46, y = lerp(72, 58, m), z = lerp(6, l.n * 9, m) + Math.sin(u * Math.PI) * 40, T = z + 6;
+        see(l.el.g, Math.min(1, u * 5) * (1 - off));
+        put(l.el, box(P, f, x - 25, y - 17, x + 25, y + 17, z, T, 5, 1.2));
+        l.el.sil.classList.toggle("hi", l.n === N - 1 && t > N * EACH + 0.2);
+        l.face.setAttribute("d", poly(ringAt(P, at(circ(7, 26), x - 12, y), T)));
+        l.ink.setAttribute("d", seg(P(x, y - 4, T), P(x + 17, y - 4, T)) + seg(P(x, y + 4, T), P(x + 11, y + 4, T)));
+      });
+    });
+  } };
+
+  /* Nurture: an email leaves, waits, reaches the split and takes the side that fits. The next one takes the other. */
+  FIGS.nurture = { story: true, mount({ stage, svg }) {
+    const C = Cam(45, 0.5, 2.1), A = [0, 0], B = [36, 36], F = [72, 72], ENDS = [[140, 62], [62, 140]], PASS = 3.1;
+    fit(C, [[-18, -18, -4], [162, 62, -4], [62, 162, -4], [80, 80, 0], [0, 0, 34], [150, 150, -4]], 200, 160);
+    const P = proj(C), f = facing(C), g = mk("g", {}, svg);
+    const road = (a, b) => { mk("path", { class: "nf road", d: seg(P(...a, 0), P(...b, 0)) }, g); };
+    road(A, F); ENDS.forEach((e) => road(F, e));
+    const live_ = mk("path", { class: "nf run" }, g);
+    const pads = {}; const pad = (id, p, R) => { pads[id] = { p, R, el: solid(g) }; };
+    pad("a", A, 15); pad("b", B, 15);
+    const hands = mk("path", { class: "nf tick2" }, g), split = solid(g), ask = mk("path", { class: "nf tick2" }, g);
+    pad("r", ENDS[0], 23); pad("l", ENDS[1], 23);
+    put(pads.a.el, disc(P, f, ...A, 15, -4, 5, 1.6)); put(pads.b.el, disc(P, f, ...B, 15, -4, 5, 1.6));
+    put(split, box(P, f, F[0] - 14, F[1] - 14, F[0] + 14, F[1] + 14, -4, 5, 4, 1.4));
+    ask.setAttribute("d", seg(P(F[0] - 7, F[1] - 7, 5), P(F[0], F[1], 5)) + open([P(F[0] + 8, F[1], 5), P(...F, 5), P(F[0], F[1] + 8, 5)]));
+    const mails = [0, 1].map((k) => letter(g, k ? "g3" : "hi"));
+    const go = (u, a, b) => [lerp(a[0], b[0], u), lerp(a[1], b[1], u)];
+    return story(stage, PASS * 2 + 2.2, PASS * 2 + 0.7, (t) => {
+      const out = soft(part(t, PASS * 2 + 1.4, PASS * 2 + 2));
+      const w = part(t % PASS, 0.95, 1.7), spin = t < PASS * 2 ? soft(w) * 360 : 0;
+      const hand = (deg, len) => { const a = rad(deg - 135); return seg(P(...B, 5), P(B[0] + len * Math.cos(a), B[1] + len * Math.sin(a), 5)); };
+      hands.setAttribute("d", hand(spin, 10) + hand(90 + spin / 12, 6.5));
+      let trail = "";
+      [["r", 0], ["l", 1]].forEach(([id, k]) => {
+        const s = t - k * PASS, E = ENDS[k], hit = part(s, 2.75, 3.15), up = back(hit) * (1 - out), z0 = 5 + 9 * up;
+        put(pads[id].el, disc(P, f, ...E, 23, -4, z0, 2));
+        pads[id].el.sil.classList.toggle("g3", k === 0 && up > 0.3); pads[id].el.sil.classList.toggle("g2", k === 1 && up > 0.3);
+        const e = mails[k];
+        if (s <= 0) { put(e, NONE); e.fold.setAttribute("d", ""); return; }
+        let q = A, z = 5;
+        if (s < 0.45) z = 5 + 13 * back(part(s, 0, 0.45));
+        else if (s < 0.95) { q = go(soft(part(s, 0.45, 0.95)), A, B); z = 18; }
+        else if (s < 1.7) { q = B; z = 18 + Math.sin(w * Math.PI) * 9; }
+        else if (s < 2.1) { q = go(soft(part(s, 1.7, 2.1)), B, F); z = 18; }
+        else { q = go(soft(part(s, 2.1, 2.75)), F, E); z = lerp(18, z0, soft(part(s, 2.5, 2.8))); if (s > 2.75) z = z0; }
+        see(e.g, Math.min(1, s * 6) * (1 - out));
+        putLetter(P, f, e, q[0], q[1], z);
+        if (s < PASS) { const past = s > 2.1; trail = seg(P(...A, 0), P(...(past ? F : q), 0)) + (past ? seg(P(...F, 0), P(...q, 0)) : ""); }
+      });
+      live_.setAttribute("d", trail);
+    });
+  } };
+
+  /* Measure: the pieces grow by what they brought in, a glass goes over them and stops at the best one. */
+  FIGS.measure = { story: true, mount({ stage, svg }) {
+    const H = [22, 40, 30, 56, 82], PT = 34, L = H.length * PT + 6, D = 52, C = Cam(45, 0.5, 1.78), RG = 25;
+    fit(C, [[-2, -4, -7], [L + 2, D + 4, -7], [L + 2, -4, 0], [-2, D + 4, 0], [L - 20, 10, 118], [0, 10, 60]], 200, 160);
+    const P = proj(C), f = facing(C), g = mk("g", {}, svg);
+    put(solid(g), box(P, f, -2, -4, L + 2, D + 4, -7, 0, 12, 2.2));
+    const bars = H.map((h, i) => ({ h, i, x: 8 + i * PT, el: solid(g) }));
+    const flag = solid(g), cloth = mk("path", { class: "sil g2" }, flag.g);
+    const lens = mk("g", {}, g), grip = mk("path", { class: "sil hi" }, lens), rim2 = mk("path", { class: "sil hi" }, lens), rim = mk("path", { class: "sil hi" }, lens), glass = mk("path", { class: "glass" }, lens), shine = mk("path", { class: "nf shine" }, lens);
+    const loop = (x, y, z, R) => Array.from({ length: 48 }, (_, k) => { const a = (k / 48) * 2 * Math.PI; return P(x + R * Math.cos(a), y, z + R * Math.sin(a)); });
+    const step = (t) => { let u = 0; for (let i = 1; i < 5; i++) u += soft(part(t, 1.6 + i * 0.5, 1.95 + i * 0.5)); return u; };
+    return story(stage, 7.8, 5.6, (t) => {
+      const fall = (i) => 1 - soft(part(t, 6.9 + i * 0.05, 7.5 + i * 0.05)), u = step(t), inn = soft(part(t, 1.2, 1.8)), out = soft(part(t, 5, 5.5));
+      const tall = (i) => bars[i].h * back(part(t, 0.15 + i * 0.16, 0.85 + i * 0.16)) * fall(i), won = back(part(t, 4.2, 4.8)) * fall(4);
+      bars.forEach((b) => {
+        const near2 = Math.max(0, 1 - Math.abs(u - b.i)) * inn * (1 - out);
+        put(b.el, box(P, f, b.x, 12, b.x + 24, 40, 0, Math.max(0.6, tall(b.i) + 7 * near2 + (b.i === 4 ? 8 * won : 0)), 5, 1.6));
+        b.el.sil.classList.toggle("hi", b.i === 4 && won > 0.3);
+        b.el.sil.classList.toggle("g3", near2 > 0.5 && !(b.i === 4 && won > 0.3));
+      });
+      const zt = tall(4) + 8 * won, fu = back(part(t, 5.2, 5.8)) * fall(4), fx = bars[4].x + 12;
+      if (fu > 0.03) { put(flag, disc(P, f, fx, 26, 1.6, zt, zt + 30 * fu, 0.5)); const a = zt + 30 * fu; cloth.setAttribute("d", poly([P(fx, 26, a), P(fx + 20 * fu, 26, a - 6 * fu), P(fx, 26, a - 13 * fu)])); } else { put(flag, NONE); cloth.setAttribute("d", ""); }
+      const i0 = Math.min(3, Math.floor(u)), zc = lerp(H[i0], H[i0 + 1], u - i0) + 4, x = lerp(bars[0].x, bars[4].x, u / 4) + 12 - (1 - inn) * 40, y = 56, z = zc - 4 + (1 - inn) * 26 + out * 30;
+      see(lens, Math.min(inn, 1 - out));
+      const ring = loop(x, y, z, RG), hole = loop(x, y, z, RG - 4.5);
+      rim2.setAttribute("d", poly(loop(x, y - 4, z, RG))); rim.setAttribute("d", poly(ring) + poly(hole)); rim.setAttribute("fill-rule", "evenodd"); rim2.setAttribute("fill-rule", "evenodd"); rim2.setAttribute("d", poly(loop(x, y - 4, z, RG)) + poly(loop(x, y - 4, z, RG - 4.5)));
+      glass.setAttribute("d", poly(hole));
+      shine.setAttribute("d", open(loop(x, y, z, RG - 9).slice(14, 21)));
+      const h0 = [x + RG * 0.72, z - RG * 0.72], h1 = [x + RG * 1.55, z - RG * 1.55], n = 3.4;
+      grip.setAttribute("d", poly(hull([h0, h1].flatMap(([a, c]) => Array.from({ length: 14 }, (_, k) => { const w = (k / 14) * 2 * Math.PI; return P(a + n * Math.cos(w), y - 2, c + n * Math.sin(w)); })))));
+    });
+  } };
+
+  /* Envelope: it opens, the letter comes up and writes itself, goes back in, gets its seal and is sent. */
+  FIGS.envelope = { story: true, mount({ stage, svg }) {
+    const W = 132, H = 86, D = 12, FL = 58, C = Cam(24, 0.36, 1.55);
+    fit(C, [[0, 0, 0], [W, D, 0], [0, D, H], [W, 0, H + 74], [W, 40, -8]], 200, 158);
+    const P = proj(C), f = facing(C), g = mk("g", {}, svg);
+    const floor = [0, 1].map(() => mk("path", { class: "nf dash" }, g)), all = mk("g", {}, g);
+    const gust = mk("path", { class: "nf gust" }, all);
+    const flapB = mk("path", { class: "sil env-in" }, all), rear = solid(all), paper = solid(all), ink = mk("g", {}, all), front = solid(all), folds = mk("path", { class: "nf env-l" }, all), flapF = mk("path", { class: "sil env-f" }, all), seal = mk("path", { class: "sil seal" }, all), tick = mk("path", { class: "nf seal-t" }, all);
+    rear.sil.classList.add("env-in"); front.sil.classList.add("env"); paper.sil.classList.add("paper");
+    const pic = mk("path", { class: "sil paper-g" }, ink), lines = mk("path", { class: "nf paper-l" }, ink), cta = mk("path", { class: "sil paper-b" }, ink);
+    const face = (x0, z0, x1, z1, y, r) => fillet([P(x0, y, z0), P(x1, y, z0), P(x1, y, z1), P(x0, y, z1)], [r, r, r, r], 4);
+    put(rear, box(P, f, 0, 0, W, 3, 0, H, 1.5, 0.6)); put(front, box(P, f, 0, 8, W, D, 0, H, 1.8, 0.8));
+    folds.setAttribute("d", open([P(2, D, 2), P(W * 0.42, D, H * 0.46)]) + open([P(W - 2, D, 2), P(W * 0.58, D, H * 0.46)]) + open([P(2, D, H - 2), P(W * 0.42, D, H * 0.46), P(W * 0.5, D, H * 0.4), P(W * 0.58, D, H * 0.46), P(W - 2, D, H - 2)]));
+    const sealZ = H - FL + 7;
+    return story(stage, 8.4, 4.6, (t) => {
+      const enter = ease(part(t, 0, 0.7)), leave = Math.pow(part(t, 7.4, 8.3), 2.2), dip = Math.sin(part(t, 6.95, 7.4) * Math.PI);
+      const bob = Math.sin((t / 8.4) * Math.PI * 6) * 2.4;
+      all.setAttribute("transform", `translate(${(leave * 190 - dip * 7).toFixed(2)} ${((1 - enter) * 46 - leave * 150 + dip * 8 + bob).toFixed(2)}) rotate(${(-leave * 9 + dip * 2.5).toFixed(2)} 200 170)`);
+      see(all, Math.min(enter, 1 - part(t, 7.95, 8.3)));
+      const flat = enter * (1 - part(t, 7.4, 7.9));
+      floor.forEach((r, k) => { r.setAttribute("d", poly(ringAt(P, at(circ(1, 60).map((q) => ({ u: q.u * (72 + k * 26), v: q.v * (38 + k * 24), nu: 0, nv: 0 })), W / 2, 8), -20))); see(r, flat * (k ? 0.45 : 0.9)); });
+      const th = rad(lerp(0, 172, soft(part(t, 0.9, 1.6)) - soft(part(t, 5.9, 6.5)))), tip = [W / 2, D / 2 + FL * Math.sin(th), H - FL * Math.cos(th)];
+      const yh = lerp(D + 0.4, 1.5, part(th, 1.7, 2.2)), flap = poly(fillet([P(1, yh, H), P(W - 1, yh, H), P(tip[0], th < 0.02 ? D + 0.6 : tip[1], tip[2])], [3, 3, 16], 5));
+      flapF.setAttribute("d", th < 1.9 ? flap : ""); flapB.setAttribute("d", th < 1.9 ? "" : flap);
+      const up = ease(part(t, 1.45, 2.5)) * (t < 5.2 ? 1 : 1 - soft(part(t, 5.2, 5.95))), z = 4 + 70 * up, x0 = 10, x1 = W - 10, Z = z + 78;
+      put(paper, up < 0.01 ? NONE : box(P, f, x0, 4.4, x1, 6.4, z, Z, 1, 0.4));
+      if (up < 0.05) { [pic, lines, cta].forEach((e) => e.setAttribute("d", "")); } else {
+        const y = 6.5, w = (k) => soft(part(t, 2 + k * 0.28, 2.5 + k * 0.28)), row = (k, a, b, dz) => (w(k) > 0.02 ? seg(P(a, y, Z - dz), P(lerp(a, b, w(k)), y, Z - dz)) : "");
+        const pw = w(0); pic.setAttribute("d", pw > 0.05 ? poly(face(x0 + 9, Z - 28, lerp(x0 + 12, x0 + 39, pw), Z - 8, y, 4)) : "");
+        lines.setAttribute("d", row(1, x0 + 48, x1 - 12, 11) + row(2, x0 + 48, x1 - 22, 18.5) + row(3, x0 + 48, x1 - 34, 26) + row(4, x0 + 9, x1 - 12, 37) + row(5, x0 + 9, x1 - 28, 44.5));
+        const cw = w(6); cta.setAttribute("d", cw > 0.05 ? poly(face(x0 + 9, Z - 62, lerp(x0 + 12, x0 + 44, cw), Z - 51.5, y, 6)) : "");
+      }
+      const s = back(part(t, 6.5, 6.9)), sr = 10.5 * s, sp = (a, r) => P(W / 2 + r * Math.cos(a), D + 1.2, sealZ + r * Math.sin(a));
+      seal.setAttribute("d", s > 0.03 ? poly(Array.from({ length: 40 }, (_, k) => sp((k / 40) * 2 * Math.PI, sr))) : "");
+      tick.setAttribute("d", s > 0.6 ? open([P(W / 2 - 4.6, D + 1.3, sealZ), P(W / 2 - 1.2, D + 1.3, sealZ - 3.8), P(W / 2 + 5, D + 1.3, sealZ + 4)]) : "");
+      gust.setAttribute("d", leave > 0.02 ? [[-14, 58, 1], [-18, 36, 1.5], [-12, 14, 0.9]].map(([x, z2, k]) => seg(P(x, 6, z2), P(x - 52 * k * Math.min(1, leave * 3), 6, z2))).join("") : "");
+    });
   } };
 })();
