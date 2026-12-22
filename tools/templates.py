@@ -1,4 +1,5 @@
-"""Builds the form template gallery: /templates, one page per industry and one page per template.
+"""Builds the form template gallery: /templates, one page per industry and one page per template. The email gallery
+(tools/emails.py) is its other half and uses the same parts: `switch`, `frame`, `bar` and the card grid.
 
 The templates come from the app (dev-arrowsterr/claritia, src/lib/forms/templates). Refresh the data there with
   node scripts/export-templates.ts > ../claritia-site/tools/templates.json
@@ -18,7 +19,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = json.loads((ROOT / "tools" / "templates.json").read_text())
 SITE = "https://tryclaritia.com"
 APP = "https://app.tryclaritia.com"
-CSS_V, JS_V = 23, 20
+CSS_V, JS_V = 24, 21
 
 T = DATA["templates"]
 KIND = DATA["kinds"]
@@ -221,15 +222,15 @@ def thumb(t, tid: str | None = None) -> str:
 
 
 def card(t) -> str:
-    tag = '<span class="tag tag--warn">Health</span>' if t["phi"] else ('<span class="tag">Popular</span>' if t["featured"] else "")
     words = " ".join([t["name"], t["blurb"], t["industryLabel"], " ".join(CAT_LABEL[x] for x in t["categories"]), " ".join(FAM_LABEL[x] for x in t["families"]), " ".join(TEAM_LABEL[x] for x in t["teams"]), " ".join(SUB_LABEL[x] for x in t["subs"]), FORM_KIND[t["kind"]], " ".join(f["label"] for f in fields_of(t))]).lower()
-    pages = '<span class="tcard__pg"><span class="fc-o">1 page</span><span class="fc-m">' + f'{t["count"]} pages</span></span>'
+    # On the right: how many questions, or how many pages when the cards show their multi-page version.
+    size = f'<span class="tcard__pg"><span class="fc-o">{questions(t)} questions</span><span class="fc-m">{t["count"]} pages</span></span>'
     return (
         f'<a class="tcard" href="/templates/{t["slug"]}" data-kind="{t["kind"]}" data-does="{" ".join(t["does"])}" data-feature="{" ".join(t["features"])}" data-way="{t["pages"]}" data-length="{t["length"]}" data-words="{esc(words)}">'
         f"{thumb(t)}"
-        f'<span class="tcard__body"><span class="tcard__top"><b class="tcard__name">{esc(t["name"])}</b>{pages}</span>'
+        f'<span class="tcard__body"><b class="tcard__name">{esc(t["name"])}</b>'
         f'<span class="tcard__blurb">{glue(t["blurb"])}</span>'
-        f'<span class="tcard__meta"><span>{esc(t["industryLabel"])} <span aria-hidden="true">/</span> {questions(t)} questions</span>{tag}</span></span></a>'
+        f'<span class="tcard__meta"><span>{esc(t["industryLabel"])}</span>{size}</span></span></a>'
     )
 
 
@@ -478,7 +479,7 @@ def live_form(t, s=None, pre: str = "", mode: str = "", hidden: bool = False) ->
                                         '<span>Email me product news and tips. I can unsubscribe at any time.</span></label>'
                                         '<p class="cf-text cf-help">We\'ll use your details to reply to you.</p></div>')
     end = s["end"]
-    data = json.dumps({"schema": s, "use": f"{APP}/forms/templates/{t['slug']}"}, ensure_ascii=False).replace("</", "<\\/")
+    data = json.dumps({"schema": s, "use": f"{APP}/templates/forms/{t['slug']}"}, ensure_ascii=False).replace("</", "<\\/")
     flags = (f' data-pages="{mode}"' if mode else "") + (" hidden" if hidden else "")
     look = "cf-form-card" + (f" cf-k-{kind}" if kind != "classic" else "") + (" cf-beside" if price or who else "")
     return f"""<div class="{look}"><form class="cf" novalidate data-cf{flags}>
@@ -488,7 +489,7 @@ def live_form(t, s=None, pre: str = "", mode: str = "", hidden: bool = False) ->
   {notice}
   <div class="cf-nav cf__acts"><button type="button" class="cf-btn-secondary" data-back hidden>Back</button>{'<button type="button" class="cf-text cf-help cf__later" data-later>Save and finish later</button>' if s.get("resume") else ""}<button type="button" class="cf-btn" data-next data-submit-label="{esc(s["submit"])}">{esc(s["submit"] if not multi else "Next")}</button></div>
   {'<p class="cf-text cf-help cf__later-note" hidden>On the live form, this emails a link that opens the form where they stopped.</p>' if s.get("resume") else ""}
-  <div class="cf-thanks cf__end" data-cl-thanks hidden role="status"><span class="cf-thanks-mark" aria-hidden="true"></span><h3 class="cf-heading cf-h2">{esc(end["title"])}</h3><div class="cf__score" hidden></div>{f'<p class="cf-text">{esc(end["text"])}</p>' if end.get("text") else ""}{'<div class="cf__book" data-book><div class="cf__days" role="group" aria-label="Day"></div><div class="cf__times" role="group" aria-label="Time"><button type="button">9:00 am</button><button type="button">10:30 am</button><button type="button">1:00 pm</button><button type="button">3:30 pm</button></div><p class="cf-text cf-help cf__book-note" hidden>Sample times. In the live form this books the meeting on your calendar.</p></div>' if end.get("booking") else ""}<p class="cf-text cf__demo">This is a preview, so nothing was sent. <a href="{APP}/forms/templates/{t['slug']}">Use this form template</a> to take real answers.</p><button type="button" class="cf-text cf-help cf__restart">Start over</button></div>
+  <div class="cf-thanks cf__end" data-cl-thanks hidden role="status"><span class="cf-thanks-mark" aria-hidden="true"></span><h3 class="cf-heading cf-h2">{esc(end["title"])}</h3><div class="cf__score" hidden></div>{f'<p class="cf-text">{esc(end["text"])}</p>' if end.get("text") else ""}{'<div class="cf__book" data-book><div class="cf__days" role="group" aria-label="Day"></div><div class="cf__times" role="group" aria-label="Time"><button type="button">9:00 am</button><button type="button">10:30 am</button><button type="button">1:00 pm</button><button type="button">3:30 pm</button></div><p class="cf-text cf-help cf__book-note" hidden>Sample times. In the live form this books the meeting on your calendar.</p></div>' if end.get("booking") else ""}<p class="cf-text cf__demo">This is a preview, so nothing was sent. <a href="{APP}/templates/forms/{t['slug']}">Use this form template</a> to take real answers.</p><button type="button" class="cf-text cf-help cf__restart">Start over</button></div>
   <script type="application/json" class="cf__data">{data}</script>
 </form></div>"""
 
@@ -614,23 +615,44 @@ def pages_switch(way: str, kept: bool = False) -> str:
     return f'<div class="tpgs" role="radiogroup" aria-label="Pages" data-pgs="{way}"{" data-kept" if kept else ""}>{opts}</div>'
 
 
-def gallery(current, items, way: str = "one") -> str:
-    return f"""<section class="tgal">
+EMAIL_COUNT = len(json.loads((ROOT / "tools" / "emails.json").read_text())["templates"])
+# Cards shown before Show more (forms.js and forms.css know the same number).
+BATCH = 24
+
+
+def switch(on: str) -> str:
+    """Forms or Emails: the two halves of the gallery, over its menus."""
+    halves = [("forms", "n-form", "/templates", "Forms"), ("emails", "n-mail", "/email-templates", "Emails")]
+    return ('<nav class="tswitch" aria-label="Templates">' + "".join(
+        f'<a href="{h}"{" aria-current=\"true\"" if k == on else ""}>{kit.icon(ic)}{n}</a>' for k, ic, h, n in halves) + "</nav>")
+
+
+def frame(on: str, rail_: str, jump_: str, search: str, tools: str, grid: str, noun: str, n: int, after: str = "", top: str = "") -> str:
+    """A gallery page: the switch and the menus on the left; a search, the tools and the cards on the right. Under
+    1,024px the menus fold into one list, and the tools behind Filters."""
+    filters = f'<button type="button" class="tfbtn" data-tools aria-expanded="false" aria-controls="ttools">{kit.icon("filter")}Filters</button>' if tools else ""
+    return f"""<section class="tgal" id="all">
     <div class="wrap tgal__in">
-      {rail(current)}
+      <div class="tgal__rail">{switch(on)}{rail_}</div>
       <div class="tgal__main">
-        <div class="tfilter">
-          <label class="tsearch"><span class="sr-only">Search form templates</span><svg aria-hidden="true"><use href="#i-search"/></svg><input type="search" placeholder="Search {len(items):,} form templates" data-search></label>
-          <div class="tdds" role="group" aria-label="Filters">{chips_for(items)}</div>
-        </div>
-        {jump(current)}
-        <div class="tbar"><p class="tcount"><span data-count>{len(items):,}</span> form templates</p><div class="tbar__r">{style_bar("paper", own=True)}{pages_switch(way, kept=way == "one")}</div></div>
-        <div class="tgrid" data-grid data-pages="{way}">{"".join(card(t) for t in items)}</div>
+        <label class="tsearch"><span class="sr-only">{search}</span><svg aria-hidden="true"><use href="#i-search"/></svg><input type="search" placeholder="{search}" data-search></label>
+        <div class="tgal__pick">{jump_}{filters}</div>
+        {f'<div class="tgal__tools" id="ttools">{tools}</div>' if tools else ""}
+        {top}
+        <p class="tcount" role="status" hidden data-count-line><span data-count>{n:,}</span> {noun}s <button type="button" class="more" data-clear>Clear</button></p>
+        {grid}
+        <p class="tmore" hidden data-more><button type="button" class="btn btn--outline">Show more</button></p>
         <div class="tnone" hidden data-none><p>No matches.</p><button type="button" class="more" data-clear>Clear the search</button></div>
-        {describe_box()}
+        {after}
       </div>
     </div>
   </section>"""
+
+
+def gallery(current, items, way: str = "one", top: str = "") -> str:
+    tools = f'<div class="tdds" role="group" aria-label="Filters">{combo_menu(current[1]) if current[0] == "category" else ""}{chips_for(items)}</div><div class="tbar__r">{style_bar("paper", own=True)}{pages_switch(way, kept=way == "one")}</div>'
+    grid = f'<div class="tgrid" data-grid data-noun="form template" data-pages="{way}">{"".join(card(t) for t in items)}</div>'
+    return frame("forms", rail(current), jump(current), "Search form templates", tools, grid, "form template", len(items), describe_box(), top)
 
 
 INTROS = {
@@ -741,11 +763,10 @@ def combos():
     return out
 
 
-def combo_links(c: str) -> str:
+def combo_menu(c: str) -> str:
+    """A category's pages for one industry each, as the first of its menus."""
     links = [(i, items) for cc, i, items in combos() if cc == c]
-    if not links:
-        return ""
-    return '<div class="wrap tcombo"><span class="tcombo__l">By industry</span>' + "".join(f'<a class="chip" href="{combo_path(c, i)}">{esc(IND_LABEL[i])}</a>' for i, _ in links) + "</div>"
+    return dropdown("Industry", [f'<a class="tdd__opt" href="{combo_path(c, i)}"><span>{esc(IND_LABEL[i])}</span><small>{len(items)}</small></a>' for i, items in links], False) if links else ""
 
 
 def combo_path(c: str, i: str) -> str:
@@ -776,7 +797,7 @@ def kit_page(k) -> None:
     items = [BY_ID[x] for x in k["templates"]]
     path = f"/templates/kits/{k['id']}"
     ind = k["industry"]
-    use = f"{APP}/forms/templates?kit={k['id']}"
+    use = f"{APP}/templates/forms?kit={k['id']}"
     crumb = f'<nav class="tcrumb" aria-label="Breadcrumb"><a href="/templates">Form templates</a><span aria-hidden="true">/</span><a href="{path_of("industry", ind)}">{esc(IND_LABEL[ind])}</a><span aria-hidden="true">/</span><span>Starter kit</span></nav>'
     lead = f"The {len(items)} forms to start with: {and_list([x['name'] for x in items])}. Add them all in one click, in one style, each with its follow-up ready to turn on."
     body = f"""{gallery_hero(path, k["name"], lead, items, crumb, kit.buttons((f"Use all {len(items)}", use)))}
@@ -793,9 +814,7 @@ def list_page(kind: str, v: str, title: str, intro: str, trail: list) -> None:
     crumb = "".join(f'<a href="{p}">{esc(n)}</a><span aria-hidden="true">/</span>' for n, p in trail)
     crumbs_ = f'<nav class="tcrumb" aria-label="Breadcrumb"><a href="/templates">Form templates</a><span aria-hidden="true">/</span>{crumb}<span>{esc(label_of(kind, v))}</span></nav>'
     body = f"""{gallery_hero(path, title, intro + " Try each one, then use it in a click.", items, crumbs_)}
-  {f'<div class="wrap tkit__wrap">{kit_strip(v)}</div>' if kind == "industry" and v in KIT_OF else ""}
-  {combo_links(v) if kind == "category" else ""}
-  {gallery((kind, v), items, "multi" if kind == "pages" else "one")}
+  {gallery((kind, v), items, "multi" if kind == "pages" else "one", kit_strip(v) if kind == "industry" else "")}
   {CLOSE(esc(title) + ".", "Live on your site in a click.", APP + "/signup", "Start free trial")}"""
     page(path, f"{title} | Claritia", f"{len(items)} free form templates. {intro}", body, [crumbs([("Form templates", "/templates")] + trail + [(label_of(kind, v), path)])])
 
@@ -936,7 +955,7 @@ def faq_block(qa, head="Questions") -> str:
 def template_page(t):
     path = f"/templates/{t['slug']}"
     ind_path = f"/templates/{ind_slug(t['industry'])}"
-    use = f"{APP}/forms/templates/{t['slug']}"
+    use = f"{APP}/templates/forms/{t['slug']}"
     s = t["schema"]
     fl = [f for f in fields_of(t) if is_shown(f) and f["kind"] not in ("statement", "terms")]
     asks = "".join(f'<li><span class="tasks__n">{n + 1}</span><span class="tasks__t">{esc(f["label"])}</span><span class="tasks__k">{esc(KIND[f["kind"]])}</span></li>' for n, f in enumerate(fl))
@@ -1050,14 +1069,6 @@ INDEX_QA = [
 ]
 
 
-def styles_strip() -> str:
-    sample = next(x for x in T if x["id"] == "general.book-a-call")
-    return '<div class="tlooks tlooks--all">' + "".join(
-        f'<button type="button" class="tlook" data-global="{x["id"]}" aria-label="Show every form template in {esc(x["name"])}">{thumb(sample, x["id"])}<span class="tlook__n">{swatch(x["id"])}<b>{esc(x["name"])}</b><small>{esc(x["mood"])}</small></span></button>'
-        for x in THEMES
-    ) + "</div>"
-
-
 def browse() -> str:
     cols = []
     for f in HAS_PAGE["family"]:
@@ -1070,56 +1081,37 @@ def browse() -> str:
     return f'<div class="tcats reveal" data-delay="1">{"".join(cols)}</div>'
 
 
-# The Multi-page shelf: the longest form templates, 4 pages or more, newest first.
-LONG = sorted((t for t in T if len(t["schema"]["pages"]) >= 4), key=lambda t: (t.get("added") or "", len(t["schema"]["pages"])), reverse=True)
-
-
 def multipage_page():
     list_page("pages", "multi", "Multi-page form templates", f"{N['pages']['multi']} form templates that take people through one page at a time, with a progress bar, skips past pages that don't apply and save and finish later on the long ones.", [])
 
 
+def kit_list() -> str:
+    """Every starter kit by name, in columns."""
+    return '<ul class="tkl">' + "".join(f'<li><a href="/templates/kits/{k["id"]}"><span>{esc(k["name"].removesuffix(" starter kit"))}</span><small>{len(k["templates"])} forms</small></a></li>' for k in KITS) + "</ul>"
+
+
 def index_page():
-    lead = f"{len(T):,} ready forms for {len(HAS_PAGE["industry"])} industries in {len(THEMES)} styles: demo requests, quotes, intake, applications, surveys and quizzes. Try any of them here. Use one and it goes live on your site in a click, with every answer saved as a contact."
+    lead = f"{len(T):,} ready forms for {len(HAS_PAGE["industry"])} industries. Try any of them here, then use one and it goes live on your site in a click."
     who = (("shop", "form", "New quote request", "Sent from your website"), ("woman-scarf-phone", "mail", "Follow-up sent", "A few seconds later"))
     body = f"""{kit.hero("Form templates", "for every industry", lead, who, cta=kit.buttons(("Browse form templates", "#all"), ("Start free", APP + "/signup")))}
-  <div id="all"></div>
   {gallery(("all", ""), ORDERED)}
-  <section class="section section--tint" id="multi-page">
-    <div class="wrap">
-      <div class="sec-head reveal"><h2 class="h2">Long forms, one page at a time.<br><span class="two">Every form template has a multi-page version.</span></h2></div>
-      <div class="tgrid tgrid--3 reveal" data-delay="1" data-pages="multi" data-keep>{"".join(card(t) for t in LONG[:6])}</div>
-      <p class="tmore reveal" data-delay="2"><a class="btn btn--ghost" href="/templates/multi-page">See all multi-page form templates <span class="nudge" aria-hidden="true">&rarr;</span></a></p>
-    </div>
-  </section>
   <section class="section" id="categories">
     <div class="wrap">
-      <div class="sec-head reveal"><h2 class="h2">Every kind of form.<br><span class="two">{len(HAS_PAGE["category"])} categories in {len(HAS_PAGE["family"])} groups.</span></h2></div>
+      <div class="sec-head reveal"><h2 class="h2">All {len(HAS_PAGE["category"])} categories</h2></div>
       {browse()}
     </div>
   </section>
-  <section class="section section--tint" id="kits">
+  <section class="section" id="kits">
     <div class="wrap">
-      <div class="sec-head reveal"><h2 class="h2">The forms to start with.<br><span class="two">{len(KITS)} kits, added in one click.</span></h2></div>
-      <div class="tkits reveal" data-delay="1">{"".join(kit_strip(k["industry"]) for k in KITS)}</div>
-    </div>
-  </section>
-  <section class="section section--tint" id="styles">
-    <div class="wrap">
-      <div class="sec-head reveal"><h2 class="h2">{len(THEMES)} styles for every form.<br><span class="two">Tap one to see the whole gallery in it.</span></h2></div>
-      <div class="reveal" data-delay="1">{styles_strip()}</div>
+      <div class="sec-head reveal"><h2 class="h2">Starter kits</h2><p class="lead">The forms a business usually needs first, added together in one style.</p></div>
+      {kit_list()}
     </div>
   </section>
   <section class="section">
     <div class="wrap">
-      <div class="sec-head reveal"><h2 class="h2">Everything a form needs.<br><span class="two">On every form template.</span></h2></div>
+      <div class="sec-head reveal"><h2 class="h2">What every form comes with</h2></div>
       {feat_grid()}
-    </div>
-  </section>
-  <section class="section section--tint">
-    <div class="wrap">
-      <div class="sec-head reveal"><h2 class="h2">Pick it, connect it, share it.<br><span class="two">Live in a minute.</span></h2></div>
-      {steps(APP)}
-      <div class="reveal" data-delay="2">{logos()}</div>
+      <div class="reveal" data-delay="1">{logos()}</div>
     </div>
   </section>
   {faq_block(INDEX_QA)}

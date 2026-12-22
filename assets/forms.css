@@ -13,16 +13,17 @@
 .tcrumb span[aria-hidden] { color: var(--light); }
 
 /* ═══ Gallery ═══ */
-.tgal { padding: 8px 0 96px; }
-.tgal__in { display: grid; gap: 32px; }
+.tgal { padding: 24px 0 96px; scroll-margin-top: var(--header-h); }
+.tgal__in { display: grid; gap: 16px; }
 @media (min-width: 1024px) { .tgal__in { grid-template-columns: 220px minmax(0, 1fr); gap: 40px; } }
+.tgal__rail { display: flex; min-width: 0; flex-direction: column; gap: 14px; }
 .trail { display: none; }
 @media (min-width: 1024px) {
-  .trail { display: flex; flex-direction: column; gap: 1px; position: sticky; top: calc(var(--header-h) + 16px); align-self: start; max-height: calc(100vh - var(--header-h) - 32px); overflow-y: auto; scrollbar-width: thin; }
+  .tgal__rail { position: sticky; top: calc(var(--header-h) + 16px); align-self: start; max-height: calc(100vh - var(--header-h) - 32px); }
+  .trail { display: flex; flex: 1; min-height: 0; flex-direction: column; gap: 1px; margin: 0 -3px; padding: 1px 3px 3px; overflow-y: auto; scrollbar-width: thin; }
 }
 .trail__h { padding: 0 10px 8px; font-size: 13px; font-weight: 500; color: var(--meta); }
-.trail__i { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 32px; padding: 0 10px; border-radius: var(--r-sm); font-size: 14px; color: var(--muted); transition: background-color var(--fast) var(--ease-out), color var(--fast) var(--ease-out); }
-.trail__i span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.trail__i { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; padding: 6px 10px; line-height: 20px; border-radius: var(--r-sm); font-size: 14px; color: var(--muted); transition: background-color var(--fast) var(--ease-out), color var(--fast) var(--ease-out); }
 .trail__i small { font-size: 12px; color: var(--faint); }
 .trail__i:hover { background: var(--hover); color: var(--ink); }
 .trail__i.is-on { background: var(--surface); box-shadow: var(--sh-chip); color: var(--ink); font-weight: 500; }
@@ -34,10 +35,31 @@
 .trail__m:not([open]) > summary svg { transform: rotate(-90deg); }
 .trail__m > summary:hover { color: var(--ink); }
 
-.tgal__main { display: flex; min-width: 0; flex-direction: column; gap: 16px; }
-.tfilter { display: none; flex-direction: column; gap: 12px; }
-.js .tfilter { display: flex; }
-.tsearch { position: relative; display: block; }
+/* Forms or Emails: the two halves of the gallery */
+.tswitch { display: grid; flex: none; grid-template-columns: 1fr 1fr; gap: 3px; padding: 3px; border-radius: 999px; background: var(--surface-3); box-shadow: inset 0 0 0 1px var(--line); }
+.tswitch a { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 38px; padding: 0 12px; border-radius: 999px; font-size: 14.5px; font-weight: 500; color: var(--muted); transition: color var(--fast) var(--ease-out); }
+.tswitch a:hover { color: var(--ink); }
+.tswitch a[aria-current] { background: var(--surface); box-shadow: var(--sh-chip); color: var(--ink); }
+.tswitch .i { flex: none; width: 17px; height: 17px; }
+.tswitch a[aria-current] .i { color: var(--green-strong); }
+
+.tgal__main { display: flex; min-width: 0; flex-direction: column; gap: 14px; }
+.tsearch { position: relative; display: none; }
+.js .tsearch { display: block; }
+/* The menus as one list, and the tools behind Filters, until there's room for both */
+.tgal__pick { display: flex; align-items: flex-start; gap: 8px; }
+.tgal__pick .tjump { flex: 1; min-width: 0; }
+.tfbtn { display: none; flex: none; align-items: center; gap: 8px; height: 44px; padding: 0 16px; border-radius: var(--r-lg); background: var(--panel); box-shadow: var(--sh-rest); font-size: 14.5px; font-weight: 500; color: var(--ink); }
+.js .tfbtn { display: inline-flex; }
+.tfbtn .i { width: 16px; height: 16px; color: var(--meta); }
+.tfbtn[aria-expanded="true"] { background: var(--surface-3); }
+.tfbtn.is-on { background: var(--green-100); color: var(--green-ink); }
+.tgal__tools { display: none; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+.js .tgal__tools.is-open { display: flex; }
+@media (min-width: 1024px) {
+  .tgal__pick, .js .tfbtn { display: none; }
+  .js .tgal__tools { display: flex; }
+}
 .tsearch svg { position: absolute; left: 14px; top: 50%; width: 16px; height: 16px; transform: translateY(-50%); color: var(--faint); pointer-events: none; }
 .tsearch input { width: 100%; height: 44px; padding: 0 16px 0 40px; box-shadow: var(--sh-input); border-radius: 999px; background: var(--panel); font-size: 15px; outline: none; transition: box-shadow var(--fast) var(--ease-out); }
 .tsearch input::placeholder { color: var(--faint); }
@@ -66,8 +88,12 @@
 .tcats__g li a { padding: 4px 0; font-size: 14.5px; color: var(--muted); }
 .tcats__g li a:hover { color: var(--ink); }
 .tcats__g small { font-size: 12px; color: var(--faint); }
-.tcount { font-size: 14px; color: var(--meta); }
+.tcount { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; font-size: 14px; color: var(--meta); }
+.tcount[hidden] { display: none; }
+.tcount .more { margin-left: 8px; }
 .tnone { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 64px 16px; border: 1px dashed var(--line-strong); border-radius: var(--r-lg); text-align: center; color: var(--muted); }
+
+.tnone[hidden] { display: none; }
 
 .tgrid { display: grid; gap: 16px; }
 @media (min-width: 640px) { .tgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
@@ -80,11 +106,13 @@
 .tcard:hover { box-shadow: var(--sh-hover); }
 @media (prefers-reduced-motion: no-preference) { .tcard:hover { transform: translateY(-2px); } }
 .tcard[hidden] { display: none; }
+/* 24 cards to start with, before forms.js takes over */
+.js .tgrid[data-grid]:not(.is-ready) .tcard:nth-child(n + 25) { display: none; }
 .tcard__body { display: flex; flex: 1; flex-direction: column; gap: 6px; padding: 16px 18px 18px; }
 .tcard__top { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
 .tcard__name { font-size: 15.5px; font-weight: 600; letter-spacing: -0.015em; line-height: 1.35; }
 .tcard__blurb { display: -webkit-box; overflow: hidden; -webkit-line-clamp: 2; -webkit-box-orient: vertical; font-size: 14px; line-height: 1.5; color: var(--muted); text-wrap: balance; }
-.tcard__meta { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: auto; padding-top: 6px; font-size: 13px; color: var(--meta); }
+.tcard__meta { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin-top: auto; padding-top: 6px; font-size: 12.5px; color: var(--meta); }
 .tag--warn { background: var(--tag-orange); color: var(--tag-orange-ink); }
 
 /* ═══ A template's page ═══ */
@@ -150,7 +178,7 @@
 
 /* Cards: the form as it opens, in its style (its rules come from the app, at the end of assets/themes.css) */
 .tcard .fc { border-bottom: 1px solid var(--line); }
-.tcard__pg { flex: none; font-size: 13px; line-height: 1.6; color: var(--meta); white-space: nowrap; }
+.tcard__pg { flex: none; white-space: nowrap; }
 
 /* One page or Multi-page */
 .tpgs { display: none; gap: 2px; padding: 2px; border-radius: 999px; background: var(--surface); box-shadow: var(--sh-outline); }
@@ -341,16 +369,18 @@ canvas.cf-sg { display: block; width: 100%; height: 130px; border-radius: min(va
 .tkit b { font-size: 15px; font-weight: 500; color: var(--ink); }
 .tkit__t { grid-column: 2; font-size: 13.5px; color: var(--muted); text-wrap: balance; }
 .tkit__go { grid-row: 1 / 3; grid-column: 3; font-size: 14px; font-weight: 500; color: var(--ink); white-space: nowrap; }
-.tkit__wrap { margin-top: -8px; margin-bottom: 8px; }
 .tkits { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 520px), 1fr)); }
 @media (max-width: 640px) { .tkit { grid-template-columns: 1fr; } .tkit__l, .tkit__go, .tkit__t { grid-row: auto; grid-column: auto; } }
 
-.tcombo { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: -8px; margin-bottom: 8px; }
-.tcombo__l { margin-right: 4px; font-size: 13px; font-weight: 500; color: var(--meta); }
-.tcombo .chip { display: inline-flex; align-items: center; }
+/* Show more, under the cards */
+.tmore { display: flex; justify-content: center; margin-top: 14px; }
+.tmore[hidden] { display: none; }
 
-/* The Multi-page shelf on the gallery */
-.tmore { display: flex; justify-content: center; margin-top: 28px; }
+/* Every starter kit by name, in columns */
+.tkl { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 2px 32px; margin-top: 40px; }
+.tkl a { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding: 9px 0; border-bottom: 1px solid var(--line-light); font-size: 14.5px; color: var(--muted); }
+.tkl a:hover { color: var(--ink); }
+.tkl small { flex: none; font-size: 12.5px; color: var(--faint); }
 
 /* Phones: fields at 16px so iPhones do not zoom in, and every option big enough for a thumb (44px) */
 @media (max-width: 767px) {
@@ -359,3 +389,8 @@ canvas.cf-sg { display: block; width: 100%; height: 130px; border-radius: min(va
   .cf__cell { min-width: 44px; min-height: 44px; }
   .cf-rn.cf__steps { grid-template-columns: repeat(min(var(--n), 6), minmax(0, 1fr)); }
 }
+
+/* In the gallery the style menu says what it is by itself, so its label and Shuffle's word go */
+.tgal__tools .tsty__l, .tgal__tools .tsty__shuffle span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.tgal__tools .tsty { position: relative; }
+.tgal__tools .tsty__shuffle { width: 36px; padding: 0; justify-content: center; }

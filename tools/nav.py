@@ -5,7 +5,7 @@ then every page generator (see AGENTS.md).
 Each menu link names the page it is meant for. Until that page exists, the link goes to the closest page that does
 (a part of the home page, a template group, an integration), so no link leads to a missing page. As pages from
 docs/nav-plan.md are built, the links move to them on the next run."""
-import html, pathlib, re
+import html, json, pathlib, re
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 esc = lambda s: html.escape(s, quote=True)
@@ -106,6 +106,31 @@ WORKS = [("WordPress", "wordpress", "svg"), ("Webflow", "webflow", "svg"), ("Sho
          ("Salesforce", "salesforce", "svg"), ("Google Analytics", "google-analytics", "svg")]
 
 
+# ---------- Templates: forms on the left, emails on the right, each by use case and by industry ----------
+FORM_USES = [("Leads and sales", "group/leads"), ("Booking", "group/booking"), ("Orders and payments", "group/money"), ("Events", "group/events"),
+             ("Feedback and surveys", "group/feedback"), ("Intake and onboarding", "group/intake"), ("Apply and join", "group/apply"), ("Consent and legal", "group/legal")]
+FORM_INDUSTRIES = [("SaaS and software", "saas"), ("Agencies", "agency"), ("Consulting", "consulting"), ("Healthcare", "healthcare"),
+                   ("Real estate", "real-estate"), ("Education and training", "education"), ("Fitness", "fitness"), ("Legal", "legal")]
+EMAIL_USES = [("Newsletters", "newsletters"), ("Welcome and onboarding", "welcome"), ("Follow-up", "follow-up"), ("Launches and news", "launches"),
+              ("Offers", "offers"), ("Orders and payments", "orders"), ("Events", "events"), ("Win-back and seasons", "win-back")]
+EMAIL_INDUSTRIES = [("SaaS and software", "saas"), ("Ecommerce", "ecommerce"), ("Agencies", "agency"), ("Healthcare", "healthcare"),
+                    ("Real estate", "real-estate"), ("Education and training", "education"), ("Restaurants and food", "food"), ("Nonprofits", "nonprofit")]
+EMAILS = len(json.loads((ROOT / "tools" / "emails.json").read_text())["templates"])
+
+
+def templates_panel() -> str:
+    def col(head: str, links: list[tuple[str, str]]) -> str:
+        return f'<div class="mcol"><b class="mcol__h">{head}</b>' + "".join(f'<a href="{h}">{esc(n)}</a>' for n, h in links) + "</div>"
+
+    def half(name: str, icon: str, home: str, line: str, uses, industries) -> str:
+        return (f'<div class="tmenu__half"><a class="menu__item" href="{home}"><span class="itile">{i(icon)}</span><span><b>{name}</b><small>{line}</small></span></a>'
+                f'<div class="tmenu__cols">{col("By use case", uses)}{col("By industry", industries)}</div></div>')
+    forms = half("Forms", "n-form", "/templates", "See all 1,000 form templates", [(n, f"/templates/{h}") for n, h in FORM_USES], [(n, f"/templates/{h}") for n, h in FORM_INDUSTRIES])
+    emails = half("Emails", "n-mail", "/email-templates", f"See all {EMAILS} email templates", [(n, f"/email-templates/{h}") for n, h in EMAIL_USES],
+                  [(n, f"/email-templates/industry/{h}") for n, h in EMAIL_INDUSTRIES])
+    return f'<div class="nav__panel nav__panel--tmpl"><div class="tmenu">{forms}{emails}</div></div>'
+
+
 def tmpl_fallback(slug: str) -> str | None:
     return f"/templates/{slug}" if exists(f"/templates/{slug}") else None
 
@@ -151,7 +176,7 @@ def solutions_panel() -> str:
 
 def resources_panel() -> str:
     rows = [("Blog", "n-book", "/blog", "Guides and news"), ("MCP server", "n-plug", go("/platform/mcp", "/#mcp"), "Use Claritia from Claude, ChatGPT or Cursor"),
-            ("Form templates", "n-grid", "/templates", "1,000 forms to start from"), ("llms.txt", "n-file", "/llms.txt", "Claritia in plain text for AI tools")]
+            ("Templates", "n-grid", "/templates", "Forms and emails to start from"), ("llms.txt", "n-file", "/llms.txt", "Claritia in plain text for AI tools")]
     for name, slug in [("Claritia vs Mailchimp", "mailchimp"), ("Claritia vs HubSpot", "hubspot"), ("Claritia vs Buffer", "buffer"), ("Claritia vs Typeform", "typeform")]:
         if exists(f"/compare/{slug}"):
             rows.append((name, "n-vs", f"/compare/{slug}", "How they differ"))
@@ -167,9 +192,8 @@ def group(label: str, panel: str) -> str:
 
 
 def header(old: str) -> str:
-    # The Templates and Integrations panels stay as they are today.
-    panels = re.findall(r'<div class="nav__panel nav__panel--mega">.*?</div>\n          </div>', old, re.S)
-    templates, integrations = panels[0], panels[1]
+    # The Integrations panel stays as it is today: the last of the wide ones.
+    integrations = re.findall(r'<div class="nav__panel nav__panel--mega">.*?</div>\n          </div>', old, re.S)[-1]
     return f"""<header class="site-header">
   <div class="site-header__bar">
     <a class="logo" href="/" aria-label="Claritia home"><svg aria-hidden="true"><use href="#mark"/></svg>Claritia</a>
@@ -177,7 +201,7 @@ def header(old: str) -> str:
       <ul class="nav">
 {group("Platform", platform_panel())}
 {group("Solutions", solutions_panel())}
-{group("Templates", templates)}
+{group("Templates", templates_panel())}
 {group("Integrations", integrations)}
 {group("Resources", resources_panel())}
         <li><a class="nav__link" href="/pricing">Pricing</a></li>
@@ -203,8 +227,10 @@ def sheet() -> str:
   <div class="sheet__body">
     <span class="sheet__label">Platform</span>
     {links}
+    <span class="sheet__label">Templates</span>
+    <a href="/templates">Form templates</a>
+    <a href="/email-templates">Email templates</a>
     <span class="sheet__label">More</span>
-    <a href="/templates">Templates</a>
     <a href="/integrations">Integrations</a>
     <a href="/pricing">Pricing</a>
     <a href="/blog">Blog</a>
@@ -227,7 +253,7 @@ def footer() -> str:
     plat = [(n, p) for n, _, p, _ in PLATFORM if exists(p)] + [("Claritia AI", go(TIA[1], "#demo"))]
     ix = [("HubSpot", "/integrations/hubspot"), ("Salesforce", "/integrations/salesforce"), ("Shopify", "/integrations/shopify"),
           ("WordPress", "/integrations/wordpress"), ("Webflow", "/integrations/webflow"), ("Google Analytics", "/integrations/google-analytics")]
-    res = [("Blog", "/blog"), ("Form templates", "/templates"), ("MCP server", go("/platform/mcp", "#mcp")),
+    res = [("Blog", "/blog"), ("Form templates", "/templates"), ("Email templates", "/email-templates"), ("MCP server", go("/platform/mcp", "#mcp")),
            ("llms.txt", "/llms.txt"), ("Pricing.md", "/pricing.md"), ("Sign in", SIGNIN)]
     company = [("Pricing", "/pricing"), ("Questions", "#faq"), ("Book a demo", DEMO), ("Privacy", "/privacy"), ("Terms", "/terms")]
     word = "".join(f'<span style="--i:{n}">{ch}</span>' for n, ch in enumerate("Claritia"))

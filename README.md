@@ -34,6 +34,8 @@ form templates, pricing and questions. The look is calm and light (`BRAND.md`).
 | `templates/` | The form template gallery: `/templates`, list pages and one page per template, each with the form to try. Written by `tools/templates.py`. |
 | `tools/templates.py`, `tools/templates.json` | Writes `templates/` and its lines in `sitemap.xml` from the template data, which comes from the app (`node scripts/export-templates.ts` in `dev-arrowsterr/claritia`). |
 | `assets/forms.css`, `assets/forms.js` | The gallery's search and filters, the style menu and Shuffle, and the live forms: pages, show-if logic, checks and the end screen. A template page loads only its own style's fonts; the rest load when the style menu, the style previews or the related forms come near. Errors are announced to screen readers, phones skip the cover screen, and the news opt-in box starts unchecked. |
+| `email-templates/` | The email template gallery: `/email-templates`, a page per use case, industry and email. Written by `tools/emails.py`. |
+| `tools/emails.py`, `tools/emails.json`, `assets/email-templates/` | Writes `email-templates/` and its lines in `sitemap.xml`. The words and HTML come from the app (`node scripts/export-emails.ts ../claritia-site`), the card pictures from `tools/email-pictures.js`. |
 | `assets/themes.css`, `assets/form-art/` | The 18 form styles and their drawings. Written by `tools/templates.py` from the app's `src/lib/forms/themes.ts`. |
 | `llms.txt`, `pricing.md` | Short guides for AI tools. |
 | `.htaccess` | https and www redirects, the 404 page, app links, cache times. |
@@ -41,7 +43,7 @@ form templates, pricing and questions. The look is calm and light (`BRAND.md`).
 ## Editing
 
 - **Words on the home page:** edit `index.html`.
-- **The header, phone menu or footer:** edit them in `index.html`, then run `python3 tools/templates.py && python3 tools/legal.py && python3 tools/pricing.py && python3 tools/products.py`
+- **The header, phone menu or footer:** edit them in `index.html`, then run `python3 tools/templates.py && python3 tools/emails.py && python3 tools/legal.py && python3 tools/pricing.py && python3 tools/products.py`
   so every page gets them.
 - **CSS or JS:** edit the file, then raise `?v=` on its link in `index.html` and `SITE_CSS_V` or `SITE_JS_V` in
   `tools/shell.py`, and run the two tools above.

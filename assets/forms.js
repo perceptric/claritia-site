@@ -27,18 +27,25 @@
   document.addEventListener("mousedown", function (e) { dds.forEach(function (dd) { if (!dd.contains(e.target)) close(dd); }); });
 })();
 
-// Gallery: search words and filters, in place. Two picks in one menu widen the results; two menus narrow them. ---
+// Gallery, forms and emails: search words and filters, in place, 24 cards at a time. Two picks in one menu widen the
+// results; two menus narrow them. ---
 (function () {
   var grid = document.querySelector("[data-grid]");
   var search = document.querySelector("[data-search]");
   if (!grid || !search) return;
+  var BATCH = 24;
   var cards = Array.prototype.slice.call(grid.querySelectorAll(".tcard"));
   var chips = Array.prototype.slice.call(document.querySelectorAll(".tdd__opt[data-m]"));
+  var line = document.querySelector("[data-count-line]");
   var count = document.querySelector("[data-count]");
   var none = document.querySelector("[data-none]");
+  var more = document.querySelector("[data-more]");
+  var noun = grid.getAttribute("data-noun");
   var on = {};
   var q = new URLSearchParams(location.search);
   if (q.get("q")) search.value = q.get("q");
+  // Coming back from a template keeps the cards that were open.
+  var most = (history.state && history.state.cards) || BATCH;
 
   function fits(c) {
     for (var m in on) {
@@ -54,21 +61,31 @@
     cards.forEach(function (c) {
       var hay = c.getAttribute("data-words");
       var ok = fits(c) && words.every(function (w) { return hay.indexOf(w) > -1; });
-      c.hidden = !ok;
       if (ok) n++;
+      c.hidden = !ok || n > most;
     });
-    if (count) { count.textContent = n.toLocaleString("en-US"); count.nextSibling.textContent = n === 1 ? " form template" : " form templates"; }
-    if (none) none.hidden = n > 0;
+    grid.classList.add("is-ready");
+    var narrowed = words.length > 0 || Object.keys(on).some(function (m) { return on[m].length; });
+    count.textContent = n.toLocaleString("en-US");
+    count.nextSibling.textContent = " " + noun + (n === 1 ? " " : "s ");
+    line.hidden = !narrowed || !n;
+    none.hidden = n > 0;
+    more.hidden = n <= most;
     // Each filter's button says how many of its values are picked.
+    var all = 0;
     document.querySelectorAll(".tdd[data-multi]").forEach(function (dd) {
       var k = dd.querySelectorAll('.tdd__opt[aria-pressed="true"]').length;
       var el = dd.querySelector(".tdd__n");
       el.textContent = k;
       el.hidden = !k;
       dd.classList.toggle("is-on", k > 0);
+      all += k;
     });
+    var tools = document.querySelector("[data-tools]");
+    if (tools) tools.classList.toggle("is-on", all > 0);
   }
-  search.addEventListener("input", apply);
+  function fresh() { most = BATCH; apply(); }
+  search.addEventListener("input", fresh);
   chips.forEach(function (ch) {
     ch.addEventListener("click", function () {
       var m = ch.getAttribute("data-m");
@@ -80,17 +97,34 @@
       var pressed = i < 0;
       ch.classList.toggle("is-on", pressed);
       ch.setAttribute("aria-pressed", pressed ? "true" : "false");
-      apply();
+      fresh();
     });
   });
-  var clear = document.querySelector("[data-clear]");
-  if (clear)
+  document.querySelectorAll("[data-clear]").forEach(function (clear) {
     clear.addEventListener("click", function () {
       search.value = "";
       on = {};
       chips.forEach(function (x) { x.classList.remove("is-on"); x.setAttribute("aria-pressed", "false"); });
-      apply();
+      fresh();
       search.focus();
+    });
+  });
+  more.querySelector("button").addEventListener("click", function () {
+    var first = cards.filter(function (c) { return !c.hidden; }).length;
+    most += BATCH;
+    apply();
+    try { history.replaceState({ cards: most }, ""); } catch (e) { /* the list still opens */ }
+    // The keyboard goes on from the first new card.
+    var next = cards.filter(function (c) { return !c.hidden; })[first];
+    if (next) next.focus({ preventScroll: true });
+  });
+  // Under 1,024px the tools wait behind Filters.
+  var tools = document.querySelector("[data-tools]");
+  if (tools)
+    tools.addEventListener("click", function () {
+      var open = tools.getAttribute("aria-expanded") !== "true";
+      tools.setAttribute("aria-expanded", open ? "true" : "false");
+      document.getElementById("ttools").classList.toggle("is-open", open);
     });
   apply();
 })();

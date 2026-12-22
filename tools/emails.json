@@ -1,0 +1,2574 @@
+{
+ "useCases": [
+  {
+   "id": "newsletters",
+   "label": "Newsletters",
+   "blurb": "Keep in touch with people who asked to hear from you."
+  },
+  {
+   "id": "welcome",
+   "label": "Welcome and onboarding",
+   "blurb": "Help someone new take their first step."
+  },
+  {
+   "id": "follow-up",
+   "label": "Follow-up",
+   "blurb": "Pick the conversation back up in a friendly way."
+  },
+  {
+   "id": "launches",
+   "label": "Launches and news",
+   "blurb": "Tell people what's new and what it means for them."
+  },
+  {
+   "id": "offers",
+   "label": "Offers",
+   "blurb": "Share a sale or a code and make it easy to use."
+  },
+  {
+   "id": "orders",
+   "label": "Orders and payments",
+   "blurb": "Clear emails about carts, orders and bills."
+  },
+  {
+   "id": "bookings",
+   "label": "Bookings",
+   "blurb": "Confirm a visit and help people arrive ready."
+  },
+  {
+   "id": "events",
+   "label": "Events",
+   "blurb": "Invite people, remind them and thank them after."
+  },
+  {
+   "id": "thanks",
+   "label": "Thanks and feedback",
+   "blurb": "Say thank you and ask how it went."
+  },
+  {
+   "id": "win-back",
+   "label": "Win-back and seasons",
+   "blurb": "Reach out after a gap, or at the right time of year."
+  }
+ ],
+ "industries": [
+  {
+   "value": "general",
+   "label": "Any business"
+  },
+  {
+   "value": "saas",
+   "label": "SaaS and software"
+  },
+  {
+   "value": "agency",
+   "label": "Agencies"
+  },
+  {
+   "value": "consulting",
+   "label": "Consulting"
+  },
+  {
+   "value": "legal",
+   "label": "Legal"
+  },
+  {
+   "value": "real_estate",
+   "label": "Real estate"
+  },
+  {
+   "value": "construction",
+   "label": "Construction and home services"
+  },
+  {
+   "value": "healthcare",
+   "label": "Healthcare"
+  },
+  {
+   "value": "fitness",
+   "label": "Fitness"
+  },
+  {
+   "value": "education",
+   "label": "Education and training"
+  },
+  {
+   "value": "ecommerce",
+   "label": "Ecommerce and retail"
+  },
+  {
+   "value": "nonprofit",
+   "label": "Nonprofits"
+  },
+  {
+   "value": "food",
+   "label": "Restaurants and food"
+  }
+ ],
+ "templates": [
+  {
+   "slug": "monthly-newsletter",
+   "name": "Monthly newsletter",
+   "useCase": "newsletters",
+   "industry": "general",
+   "industryLabel": "Any business",
+   "subject": "The blue glaze finally worked",
+   "alts": [
+    "What we made in January",
+    "Eleven test tiles later, we have our blue"
+   ],
+   "preheader": "Plus a Saturday class with eight seats.",
+   "blurb": "One good story from the month, then a little news.",
+   "when": "Once a month, on the same day, so people start to expect it.",
+   "tip": "Lead with one real story. People remember what went wrong and how you fixed it far longer than a list of updates.",
+   "sends": "you",
+   "brand": {
+    "name": "Marsh Lane Pottery",
+    "address": "12 Marsh Lane, Portland, ME 04101",
+    "color": "#1f5a96"
+   }
+  },
+  {
+   "slug": "company-news",
+   "name": "Company news",
+   "useCase": "newsletters",
+   "industry": "general",
+   "industryLabel": "Any business",
+   "subject": "We're moving, and two people have joined us",
+   "alts": [
+    "Our spring news in two minutes",
+    "A new address and some new faces"
+   ],
+   "preheader": "The new place opens Monday, March 8.",
+   "blurb": "Share what's changed at your company this season.",
+   "when": "Every quarter, or when a few pieces of news have gathered.",
+   "tip": "Say what each change means for the reader. A new address matters more to them once they know it has parking.",
+   "sends": "you",
+   "brand": {
+    "name": "Juniper Garden Supply",
+    "address": "77 Mill Street, Eugene, OR 97401",
+    "color": "#3d6b1f"
+   }
+  },
+  {
+   "slug": "weekly-tips",
+   "name": "Weekly tips",
+   "useCase": "newsletters",
+   "industry": "general",
+   "industryLabel": "Any business",
+   "subject": "A 10-minute fix for a messy inbox",
+   "alts": [
+    "This week's tip: one folder is enough",
+    "Try this before Monday morning"
+   ],
+   "preheader": "One folder, one rule and a calmer Monday.",
+   "blurb": "One useful tip a week that takes a few minutes to try.",
+   "when": "The same morning each week. Tuesday and Wednesday tend to be calm.",
+   "tip": "Stick to one tip per email. A single idea gets tried, while a list of ten usually gets saved and forgotten.",
+   "sends": "you",
+   "brand": {
+    "name": "Stockpot",
+    "address": "1100 Market Street, San Francisco, CA 94102",
+    "color": "#4b3fc4"
+   }
+  },
+  {
+   "slug": "link-roundup",
+   "name": "Link roundup",
+   "useCase": "newsletters",
+   "industry": "general",
+   "industryLabel": "Any business",
+   "subject": "Five good reads for the weekend",
+   "alts": [
+    "What we saved for you this week",
+    "A slow Saturday reading list"
+   ],
+   "preheader": "A long one about bread, and a short one about sleep.",
+   "blurb": "Share a few links you enjoyed and why.",
+   "when": "Friday morning, so people have it for the weekend.",
+   "tip": "Write one honest line on why you liked each link. Your taste is the reason people subscribed.",
+   "sends": "you",
+   "brand": {
+    "name": "The Slow Friday",
+    "address": "PO Box 214, Duluth, MN 55802",
+    "color": "#0f6b4f"
+   }
+  },
+  {
+   "slug": "product-launch",
+   "name": "Product launch",
+   "useCase": "launches",
+   "industry": "general",
+   "industryLabel": "Any business",
+   "subject": "Meet the bike that folds in 9 seconds",
+   "alts": [
+    "It's here: our first folding bike",
+    "Small enough for the train, ready for the hill"
+   ],
+   "preheader": "Ride to the station, fold it and find a seat.",
+   "blurb": "Introduce something new and show why it matters.",
+   "when": "The morning it goes on sale, once the page is live.",
+   "tip": "Pick the one thing people will repeat to a friend and put it in the title. Everything else can sit lower down.",
+   "sends": "you",
+   "brand": {
+    "name": "Northgate Cycles",
+    "address": "9 Station Road, Boise, ID 83702",
+    "color": "#6d5600"
+   }
+  },
+  {
+   "slug": "product-update",
+   "name": "Product update",
+   "useCase": "launches",
+   "industry": "general",
+   "industryLabel": "Any business",
+   "subject": "Faster search, and a fix many of you asked for",
+   "alts": [
+    "What's new this month",
+    "Four things that just got better"
+   ],
+   "preheader": "Search now takes less than a second.",
+   "blurb": "Round up recent improvements in a few plain lines.",
+   "when": "Once a month, or after a release people will notice.",
+   "tip": "Name the problem before the fix. Readers know the annoyance well, and it helps them see why the change is good news.",
+   "sends": "you",
+   "brand": {
+    "name": "Stockpot",
+    "address": "1100 Market Street, San Francisco, CA 94102",
+    "color": "#4b3fc4"
+   }
+  },
+  {
+   "slug": "announcement",
+   "name": "Announcement",
+   "useCase": "launches",
+   "industry": "general",
+   "industryLabel": "Any business",
+   "subject": "We're opening a second shop",
+   "alts": [
+    "Some news we've been waiting to share",
+    "You'll find us in Hillcrest from May 15"
+   ],
+   "preheader": "Hillcrest, Saturday, May 15, from 9 am.",
+   "blurb": "Share one piece of big news, clearly.",
+   "when": "As soon as the news is certain, and before it's posted anywhere else.",
+   "tip": "Tell your list first and say so. People enjoy being the first to know, and they're more likely to pass it on.",
+   "sends": "you",
+   "brand": {
+    "name": "Longhand Coffee",
+    "address": "300 Canal Street, Richmond, VA 23219",
+    "color": "#8c1d40"
+   }
+  },
+  {
+   "slug": "price-change",
+   "name": "Price change",
+   "useCase": "launches",
+   "industry": "general",
+   "industryLabel": "Any business",
+   "subject": "Our prices are changing on April 1",
+   "alts": [
+    "A note about our prices",
+    "What you'll pay from April, and why"
+   ],
+   "preheader": "Your plan goes from $24 to $27 a month.",
+   "blurb": "Explain a price change honestly, with time to plan.",
+   "when": "At least 30 days before the change, so nobody is surprised by a bill.",
+   "tip": "Give the old price, the new price and the date near the top. People trust you more when they don't have to hunt for it.",
+   "sends": "you",
+   "brand": {
+    "name": "Stockpot",
+    "address": "1100 Market Street, San Francisco, CA 94102",
+    "color": "#4b3fc4"
+   }
+  },
+  {
+   "slug": "welcome",
+   "name": "Welcome",
+   "useCase": "welcome",
+   "industry": "general",
+   "industryLabel": "Any business",
+   "subject": "Hello, and here's 10% off",
+   "alts": [
+    "We're so glad you found us",
+    "Welcome, {{first_name|friend}}"
+   ],
+   "preheader": "A quick hello from the two of us.",
+   "blurb": "Greet someone new and give them an easy first step.",
+   "when": "Right after someone signs up, while they still remember doing it.",
+   "tip": "Tell people what you'll send and how often. It sets the right expectation, so fewer of them leave later.",
+   "sends": "auto",
+   "brand": {
+    "name": "Fern and Fold",
+    "address": "48 Orchard Row, Asheville, NC 28801",
+    "color": "#7a3aa8"
+   }
+  },
+  {
+   "slug": "new-customer-welcome",
+   "name": "New customer welcome",
+   "useCase": "welcome",
+   "industry": "general",
+   "industryLabel": "Any business",
+   "subject": "Thank you for choosing us",
+   "alts": [
+    "What happens next",
+    "Your first week with us"
+   ],
+   "preheader": "What to expect, and who to call.",
+   "blurb": "Thank a new customer and show them what comes next.",
+   "when": "Within an hour of their first purchase or signed agreement.",
+   "tip": "Give them one name and one number. New customers worry about who to ask, and this answers it before they need to.",
+   "sends": "auto",
+   "brand": {
+    "name": "Juniper Garden Supply",
+    "address": "77 Mill Street, Eugene, OR 97401",
+    "color": "#3d6b1f"
+   }
+  },
+  {
+   "slug": "getting-started",
+   "name": "Getting started",
+   "useCase": "welcome",
+   "industry": "general",
+   "industryLabel": "Any business",
+   "subject": "Three small steps to get going",
+   "alts": [
+    "Start here, it takes five minutes",
+    "Your quick start guide"
+   ],
+   "preheader": "It takes about five minutes from start to finish.",
+   "blurb": "Walk someone through their first few minutes.",
+   "when": "A day after they sign up, or right away if they need to do something first.",
+   "tip": "Put the easiest step first. A quick win early on makes people far more likely to finish the rest.",
+   "sends": "auto",
+   "brand": {
+    "name": "Stockpot",
+    "address": "1100 Market Street, San Francisco, CA 94102",
+    "color": "#4b3fc4"
+   }
+  },
+  {
+   "slug": "finish-your-setup",
+   "name": "Finish your setup",
+   "useCase": "welcome",
+   "industry": "general",
+   "industryLabel": "Any business",
+   "subject": "You're one step away",
+   "alts": [
+    "You're nearly set up",
+    "Want a hand with the last bit?"
+   ],
+   "preheader": "Most people finish in two minutes.",
+   "blurb": "Nudge someone who started but didn't finish.",
+   "when": "Two or three days after they stopped.",
+   "tip": "List what they've already done. Seeing the progress makes the last step feel small.",
+   "sends": "auto",
+   "brand": {
+    "name": "Fern and Fold",
+    "address": "48 Orchard Row, Asheville, NC 28801",
+    "color": "#7a3aa8"
+   }
+  },
+  {
+   "slug": "thanks-for-reaching-out",
+   "name": "Thanks for reaching out",
+   "useCase": "follow-up",
+   "industry": "general",
+   "industryLabel": "Any business",
+   "subject": "We got your message",
+   "alts": [
+    "Thanks for writing to us",
+    "You'll hear from us by tomorrow"
+   ],
+   "preheader": "A real person will reply within one working day.",
+   "blurb": "Let someone know their message arrived and what's next.",
+   "when": "Straight after they send your contact form.",
+   "tip": "Promise a time you can always keep. Replying sooner than you said is a nice surprise, and later is a disappointment.",
+   "sends": "auto",
+   "brand": {
+    "name": "Juniper Garden Supply",
+    "address": "77 Mill Street, Eugene, OR 97401",
+    "color": "#3d6b1f"
+   }
+  },
+  {
+   "slug": "sales-follow-up",
+   "name": "Sales follow-up",
+   "useCase": "follow-up",
+   "industry": "general",
+   "industryLabel": "Any business",
+   "subject": "The two things you asked about",
+   "alts": [
+    "Good to talk today",
+    "Following up on our chat"
+   ],
+   "preheader": "Short answers, and an easy next step.",
+   "blurb": "Follow up after a first conversation, with answers.",
+   "when": "The same day you spoke, or the next morning at the latest.",
+   "tip": "Answer something they really asked. It proves you listened, and it gives them a reason to write back.",
+   "sends": "auto",
+   "brand": {
+    "name": "Juniper Garden Supply",
+    "address": "77 Mill Street, Eugene, OR 97401",
+    "color": "#3d6b1f"
+   }
+  },
+  {
+   "slug": "quote-follow-up",
+   "name": "Quote follow-up",
+   "useCase": "follow-up",
+   "industry": "general",
+   "industryLabel": "Any business",
+   "subject": "Any questions about your quote?",
+   "alts": [
+    "Your quote is good until June 30",
+    "Checking in on your quote"
+   ],
+   "preheader": "It's good until June 30, and it's easy to change.",
+   "blurb": "Check in on a quote without any pressure.",
+   "when": "Three to five days after you send the quote.",
+   "tip": "Offer a smaller version. Price is often the thing people don't like to mention, so make it easy to talk about.",
+   "sends": "auto",
+   "brand": {
+    "name": "Juniper Garden Supply",
+    "address": "77 Mill Street, Eugene, OR 97401",
+    "color": "#3d6b1f"
+   }
+  },
+  {
+   "slug": "introduction",
+   "name": "Introduction",
+   "useCase": "follow-up",
+   "industry": "general",
+   "industryLabel": "Any business",
+   "subject": "A quick hello from down the road",
+   "alts": [
+    "Can we help with the spring rush?",
+    "An idea for your front garden"
+   ],
+   "preheader": "Who we are, in under a minute.",
+   "blurb": "Introduce yourself to someone who may need your help.",
+   "when": "When you have a clear reason to write to this one person.",
+   "tip": "Mention something specific to them in the first line. It shows you wrote this for them, and it's the best reason to keep reading.",
+   "sends": "you",
+   "brand": {
+    "name": "Juniper Garden Supply",
+    "address": "77 Mill Street, Eugene, OR 97401",
+    "color": "#3d6b1f"
+   }
+  },
+  {
+   "slug": "sale",
+   "name": "Sale",
+   "useCase": "offers",
+   "industry": "general",
+   "industryLabel": "Any business",
+   "subject": "20% off your next two bags",
+   "alts": [
+    "A warm-up for January",
+    "Our winter sale starts today"
+   ],
+   "preheader": "Use the code WARMUP until Sunday, January 10.",
+   "blurb": "Announce a sale with the discount front and center.",
+   "when": "The morning the sale starts. A Thursday gives people the weekend to use it.",
+   "tip": "Show the new price beside the old one. People don't have to do the math, so it's easier to say yes.",
+   "sends": "you",
+   "brand": {
+    "name": "Longhand Coffee",
+    "address": "300 Canal Street, Richmond, VA 23219",
+    "color": "#8c1d40"
+   }
+  },
+  {
+   "slug": "last-chance",
+   "name": "Last chance",
+   "useCase": "offers",
+   "industry": "general",
+   "industryLabel": "Any business",
+   "subject": "The sale ends tonight",
+   "alts": [
+    "Midnight, then it's back to full price",
+    "Last call for 20% off"
+   ],
+   "preheader": "You have until midnight.",
+   "blurb": "A short, honest reminder on the final day.",
+   "when": "The morning of the last day. One reminder is plenty.",
+   "tip": "Keep it short, and only say it's ending if it really is. People remember a sale that comes back the next morning.",
+   "sends": "you",
+   "brand": {
+    "name": "Longhand Coffee",
+    "address": "300 Canal Street, Richmond, VA 23219",
+    "color": "#8c1d40"
+   }
+  },
+  {
+   "slug": "a-code-for-you",
+   "name": "A code for you",
+   "useCase": "offers",
+   "industry": "general",
+   "industryLabel": "Any business",
+   "subject": "Here's the code you asked for",
+   "alts": [
+    "Your $10 is inside",
+    "A small thank you for joining"
+   ],
+   "preheader": "$10 off, ready when you are.",
+   "blurb": "Send a promised code and make it easy to use.",
+   "when": "Right after they sign up for it, since they're often on your site waiting.",
+   "tip": "Put the code on its own line in large type. Many people copy it on a phone, and small print makes that fiddly.",
+   "sends": "auto",
+   "brand": {
+    "name": "Longhand Coffee",
+    "address": "300 Canal Street, Richmond, VA 23219",
+    "color": "#8c1d40"
+   }
+  },
+  {
+   "slug": "holiday-sale",
+   "name": "Holiday sale",
+   "useCase": "offers",
+   "industry": "general",
+   "industryLabel": "Any business",
+   "subject": "Gifts that arrive on time",
+   "alts": [
+    "Our holiday sale is on",
+    "Order by December 16 for the 24th"
+   ],
+   "preheader": "Up to 25% off, with clear dates for delivery.",
+   "blurb": "A seasonal sale that's clear about delivery dates.",
+   "when": "Late November, with a second send a few days before your last delivery date.",
+   "tip": "Show the last safe order date near the top. In December that worry comes first, even ahead of price.",
+   "sends": "you",
+   "brand": {
+    "name": "Longhand Coffee",
+    "address": "300 Canal Street, Richmond, VA 23219",
+    "color": "#8c1d40"
+   }
+  },
+  {
+   "slug": "abandoned-cart",
+   "name": "Abandoned cart",
+   "useCase": "orders",
+   "industry": "general",
+   "industryLabel": "Any business",
+   "subject": "You left something behind",
+   "alts": [
+    "Still thinking it over?",
+    "We saved your cart"
+   ],
+   "preheader": "Your cart is saved for the next 7 days.",
+   "blurb": "Remind someone about the things they nearly bought.",
+   "when": "Between one and four hours after they leave, while it's still on their mind.",
+   "tip": "Answer the likely worry, such as shipping or returns, before you offer a discount. Often that's all they were unsure about.",
+   "sends": "auto",
+   "brand": {
+    "name": "Marsh Lane Pottery",
+    "address": "12 Marsh Lane, Portland, ME 04101",
+    "color": "#1f5a96"
+   }
+  },
+  {
+   "slug": "thanks-for-your-order",
+   "name": "Thanks for your order",
+   "useCase": "orders",
+   "industry": "general",
+   "industryLabel": "Any business",
+   "subject": "Thank you. We're on it",
+   "alts": [
+    "Your order made our day",
+    "What happens to your order now"
+   ],
+   "preheader": "Packed by hand and on its way by Thursday.",
+   "blurb": "A warm thank-you with next steps, beside your receipt.",
+   "when": "Within a few minutes of the order, alongside your store's receipt.",
+   "tip": "Tell people when the next message will come. It means they don't have to write in and ask where things are.",
+   "sends": "auto",
+   "brand": {
+    "name": "Marsh Lane Pottery",
+    "address": "12 Marsh Lane, Portland, ME 04101",
+    "color": "#1f5a96"
+   }
+  },
+  {
+   "slug": "back-in-stock",
+   "name": "Back in stock",
+   "useCase": "orders",
+   "industry": "general",
+   "industryLabel": "Any business",
+   "subject": "It's back, and there are 40",
+   "alts": [
+    "The one you wanted is here again",
+    "Back on the shelf this morning"
+   ],
+   "preheader": "You asked us to tell you first.",
+   "blurb": "Let people know the thing they wanted has returned.",
+   "when": "As soon as it's on the shelf, starting with the people who asked.",
+   "tip": "Share the real number you have. It's useful to know, and it saves you from having to push.",
+   "sends": "you",
+   "brand": {
+    "name": "Marsh Lane Pottery",
+    "address": "12 Marsh Lane, Portland, ME 04101",
+    "color": "#1f5a96"
+   }
+  },
+  {
+   "slug": "payment-reminder",
+   "name": "Payment reminder",
+   "useCase": "orders",
+   "industry": "general",
+   "industryLabel": "Any business",
+   "subject": "A reminder about invoice 1187",
+   "alts": [
+    "Invoice 1187 is due on Friday",
+    "A quick nudge on your invoice"
+   ],
+   "preheader": "$420, due Friday, May 14.",
+   "blurb": "A polite nudge about a bill, with everything in one place.",
+   "when": "Three days before it's due, then again a week after if you need to.",
+   "tip": "Assume it slipped their mind, because it usually did. A kind reminder gets paid faster than a stiff one.",
+   "sends": "you",
+   "brand": {
+    "name": "Marsh Lane Pottery",
+    "address": "12 Marsh Lane, Portland, ME 04101",
+    "color": "#1f5a96"
+   }
+  },
+  {
+   "slug": "request-received",
+   "name": "Request received",
+   "useCase": "bookings",
+   "industry": "general",
+   "industryLabel": "Any business",
+   "subject": "We've got your booking request",
+   "alts": [
+    "Thanks, we're checking the calendar",
+    "Your request is in"
+   ],
+   "preheader": "We'll confirm a time by the end of tomorrow.",
+   "blurb": "Tell someone their request arrived, before it's confirmed.",
+   "when": "Right after they send a booking request.",
+   "tip": "Be clear that it isn't confirmed yet. It's easy to miss, and nobody wants to turn up to a closed door.",
+   "sends": "auto",
+   "brand": {
+    "name": "Fern and Fold",
+    "address": "48 Orchard Row, Asheville, NC 28801",
+    "color": "#7a3aa8"
+   }
+  },
+  {
+   "slug": "booking-confirmed",
+   "name": "Booking confirmed",
+   "useCase": "bookings",
+   "industry": "general",
+   "industryLabel": "Any business",
+   "subject": "You're booked for Thursday at 2 pm",
+   "alts": [
+    "It's on the calendar",
+    "See you on Thursday"
+   ],
+   "preheader": "Thursday, April 15, 2 pm, 48 Orchard Row.",
+   "blurb": "Confirm the time, the place and how to change it.",
+   "when": "As soon as you've agreed on the time.",
+   "tip": "Put the day, time and place where someone can find them with one hand. They'll open this again on the way.",
+   "sends": "you",
+   "brand": {
+    "name": "Fern and Fold",
+    "address": "48 Orchard Row, Asheville, NC 28801",
+    "color": "#7a3aa8"
+   }
+  },
+  {
+   "slug": "before-your-visit",
+   "name": "Before your visit",
+   "useCase": "bookings",
+   "industry": "general",
+   "industryLabel": "Any business",
+   "subject": "What to know before you visit",
+   "alts": [
+    "Getting here, and what to bring",
+    "Two minutes of reading before you come"
+   ],
+   "preheader": "Parking, what to bring and where to go.",
+   "blurb": "Help people arrive relaxed and ready.",
+   "when": "A day or two before, so there's time to plan the trip.",
+   "tip": "Describe the last 100 feet. Maps get people to the street, and most of the stress is in finding the right door.",
+   "sends": "you",
+   "brand": {
+    "name": "Fern and Fold",
+    "address": "48 Orchard Row, Asheville, NC 28801",
+    "color": "#7a3aa8"
+   }
+  },
+  {
+   "slug": "time-to-book-again",
+   "name": "Time to book again",
+   "useCase": "bookings",
+   "industry": "general",
+   "industryLabel": "Any business",
+   "subject": "Time for another visit?",
+   "alts": [
+    "It's been about three months",
+    "Your next visit, whenever suits"
+   ],
+   "preheader": "A few times are open next week.",
+   "blurb": "Invite a past visitor back at about the right time.",
+   "when": "When most people tend to come back. Check your own bookings for the usual gap.",
+   "tip": "Offer two or three real openings. Choosing between them is easier than facing an empty calendar.",
+   "sends": "auto",
+   "brand": {
+    "name": "Fern and Fold",
+    "address": "48 Orchard Row, Asheville, NC 28801",
+    "color": "#7a3aa8"
+   }
+  },
+  {
+   "slug": "event-invite",
+   "name": "Event invite",
+   "useCase": "events",
+   "industry": "general",
+   "industryLabel": "Any business",
+   "subject": "You're invited to our summer supper",
+   "alts": [
+    "Save Saturday, June 19 for us",
+    "One long table, one warm evening"
+   ],
+   "preheader": "Saturday, June 19, in the garden.",
+   "blurb": "Invite people to something and make them want to come.",
+   "when": "Three to four weeks ahead, so people can plan around it.",
+   "tip": "Describe what it'll feel like to be there. The details matter, and the picture in someone's head is what gets a yes.",
+   "sends": "you",
+   "brand": {
+    "name": "Juniper Garden Supply",
+    "address": "77 Mill Street, Eugene, OR 97401",
+    "color": "#3d6b1f"
+   }
+  },
+  {
+   "slug": "webinar-invite",
+   "name": "Webinar invite",
+   "useCase": "events",
+   "industry": "general",
+   "industryLabel": "Any business",
+   "subject": "Join us live: plan a month in an hour",
+   "alts": [
+    "A free session on Wednesday, May 12",
+    "Bring your messy to-do list"
+   ],
+   "preheader": "Free, live and recorded if you can't make it.",
+   "blurb": "Invite people to an online session and show what they'll learn.",
+   "when": "Ten days before, with a short reminder on the day.",
+   "tip": "Say it's recorded. Some people will only sign up if they know they can watch later, and many of them turn up anyway.",
+   "sends": "you",
+   "brand": {
+    "name": "Stockpot",
+    "address": "1100 Market Street, San Francisco, CA 94102",
+    "color": "#4b3fc4"
+   }
+  },
+  {
+   "slug": "event-reminder",
+   "name": "Event reminder",
+   "useCase": "events",
+   "industry": "general",
+   "industryLabel": "Any business",
+   "subject": "See you tomorrow at 6",
+   "alts": [
+    "Tomorrow's the day",
+    "A few details for tomorrow"
+   ],
+   "preheader": "Where to park, what to bring and who to call.",
+   "blurb": "Everything someone needs the day before.",
+   "when": "The day before, around midday.",
+   "tip": "Ask people to tell you if they can't come. Make it one tap, and you'll be able to offer the seat to someone else.",
+   "sends": "you",
+   "brand": {
+    "name": "Juniper Garden Supply",
+    "address": "77 Mill Street, Eugene, OR 97401",
+    "color": "#3d6b1f"
+   }
+  },
+  {
+   "slug": "thanks-for-coming",
+   "name": "Thanks for coming",
+   "useCase": "events",
+   "industry": "general",
+   "industryLabel": "Any business",
+   "subject": "Thank you for last night",
+   "alts": [
+    "What a lovely evening",
+    "Photos from the supper"
+   ],
+   "preheader": "Photos, a recipe and the date of the next one.",
+   "blurb": "Thank guests and keep the good feeling going.",
+   "when": "The next morning, while people are still talking about it.",
+   "tip": "Give them something from the event, like a photo or a recipe. They'll share it, and that's how the next guests hear about you.",
+   "sends": "you",
+   "brand": {
+    "name": "Juniper Garden Supply",
+    "address": "77 Mill Street, Eugene, OR 97401",
+    "color": "#3d6b1f"
+   }
+  },
+  {
+   "slug": "thank-you",
+   "name": "Thank you",
+   "useCase": "thanks",
+   "industry": "general",
+   "industryLabel": "Any business",
+   "subject": "Thank you, truly",
+   "alts": [
+    "A note from all of us",
+    "We wanted to say thanks"
+   ],
+   "preheader": "There's nothing to buy in this one.",
+   "blurb": "A thank-you that asks for nothing back.",
+   "when": "After a big month, a birthday or a hard season you got through together.",
+   "tip": "Leave out the sales pitch. A thank-you with a button on it reads like an ad, and people can tell.",
+   "sends": "you",
+   "brand": {
+    "name": "Longhand Coffee",
+    "address": "300 Canal Street, Richmond, VA 23219",
+    "color": "#8c1d40"
+   }
+  },
+  {
+   "slug": "quick-survey",
+   "name": "Quick survey",
+   "useCase": "thanks",
+   "industry": "general",
+   "industryLabel": "Any business",
+   "subject": "One question, one tap",
+   "alts": [
+    "How are we doing?",
+    "Can we ask you something?"
+   ],
+   "preheader": "It takes about three seconds.",
+   "blurb": "Ask one easy question and get more answers.",
+   "when": "A week or so after they've used what they bought.",
+   "tip": "Put the question in the email itself. Each extra page loses people, and one tap is hard to say no to.",
+   "sends": "you",
+   "brand": {
+    "name": "Longhand Coffee",
+    "address": "300 Canal Street, Richmond, VA 23219",
+    "color": "#8c1d40"
+   }
+  },
+  {
+   "slug": "leave-a-review",
+   "name": "Leave a review",
+   "useCase": "thanks",
+   "industry": "general",
+   "industryLabel": "Any business",
+   "subject": "Would you tell others about us?",
+   "alts": [
+    "A small favor, if you have a minute",
+    "Your words help more than you'd think"
+   ],
+   "preheader": "Two sentences is plenty.",
+   "blurb": "Ask a happy customer for a review, and make it easy.",
+   "when": "Two weeks after delivery, once they've had time to enjoy it.",
+   "tip": "Give people a starting question. A blank box is hard, and \"what did you use it for?\" gets better reviews.",
+   "sends": "auto",
+   "brand": {
+    "name": "Longhand Coffee",
+    "address": "300 Canal Street, Richmond, VA 23219",
+    "color": "#8c1d40"
+   }
+  },
+  {
+   "slug": "refer-a-friend",
+   "name": "Refer a friend",
+   "useCase": "thanks",
+   "industry": "general",
+   "industryLabel": "Any business",
+   "subject": "Give $10, get $10",
+   "alts": [
+    "Know someone who'd like this?",
+    "A gift for a friend, and one for you"
+   ],
+   "preheader": "Your friend gets $10 off, and so do you.",
+   "blurb": "Invite happy customers to share you with a friend.",
+   "when": "After a good review or a second order. That's when people are happiest to share.",
+   "tip": "Make the friend's reward as good as theirs. People like giving a gift, and they feel awkward sending an ad.",
+   "sends": "you",
+   "brand": {
+    "name": "Longhand Coffee",
+    "address": "300 Canal Street, Richmond, VA 23219",
+    "color": "#8c1d40"
+   }
+  },
+  {
+   "slug": "we-miss-you",
+   "name": "We miss you",
+   "useCase": "win-back",
+   "industry": "general",
+   "industryLabel": "Any business",
+   "subject": "It's been a while",
+   "alts": [
+    "A few things have changed here",
+    "How have you been?"
+   ],
+   "preheader": "Here's what's new since we last saw you.",
+   "blurb": "Reach out to someone who's gone silent, without guilt.",
+   "when": "After about twice the usual gap between their visits.",
+   "tip": "Show what's new since they left. It gives them a reason to look again, and it feels better than being told off.",
+   "sends": "auto",
+   "brand": {
+    "name": "Northgate Cycles",
+    "address": "9 Station Road, Boise, ID 83702",
+    "color": "#6d5600"
+   }
+  },
+  {
+   "slug": "still-want-our-emails",
+   "name": "Still want our emails?",
+   "useCase": "win-back",
+   "industry": "general",
+   "industryLabel": "Any business",
+   "subject": "Should we keep writing to you?",
+   "alts": [
+    "Stay or go, it's up to you",
+    "Shall we say goodbye?"
+   ],
+   "preheader": "One tap either way, and no hard feelings.",
+   "blurb": "Ask people who don't open your emails if they'd like to stay.",
+   "when": "When someone hasn't opened anything for about six months.",
+   "tip": "Let people go kindly. A smaller list of readers who want to hear from you lands in more inboxes.",
+   "sends": "auto",
+   "brand": {
+    "name": "Northgate Cycles",
+    "address": "9 Station Road, Boise, ID 83702",
+    "color": "#6d5600"
+   }
+  },
+  {
+   "slug": "happy-holidays",
+   "name": "Happy holidays",
+   "useCase": "win-back",
+   "industry": "general",
+   "industryLabel": "Any business",
+   "subject": "Happy holidays from our table to yours",
+   "alts": [
+    "Our holiday hours, and a thank you",
+    "Wishing you a slow December"
+   ],
+   "preheader": "We're closed from December 24 and back on January 3.",
+   "blurb": "Warm wishes, plus the hours people need to know.",
+   "when": "About ten days before you close.",
+   "tip": "Include your hours. It turns a nice card into a useful one, and people will search for it later.",
+   "sends": "you",
+   "brand": {
+    "name": "Fern and Fold",
+    "address": "48 Orchard Row, Asheville, NC 28801",
+    "color": "#7a3aa8"
+   }
+  },
+  {
+   "slug": "new-year",
+   "name": "New year",
+   "useCase": "win-back",
+   "industry": "general",
+   "industryLabel": "Any business",
+   "subject": "What you helped us do this year",
+   "alts": [
+    "Our year in four numbers",
+    "Hello, new year"
+   ],
+   "preheader": "Four numbers, and one plan for the year ahead.",
+   "blurb": "Look back on the year and share what's next.",
+   "when": "The first full week of January, once people are back at their desks.",
+   "tip": "Choose numbers that belong to your customers, like letters written or trees planted. They'll enjoy seeing their part in it.",
+   "sends": "you",
+   "brand": {
+    "name": "Fern and Fold",
+    "address": "48 Orchard Row, Asheville, NC 28801",
+    "color": "#7a3aa8"
+   }
+  },
+  {
+   "slug": "trial-started",
+   "name": "Your trial has started",
+   "useCase": "welcome",
+   "industry": "saas",
+   "industryLabel": "SaaS and software",
+   "subject": "Your 14 days start now",
+   "alts": [
+    "Build your first schedule in 10 minutes",
+    "Welcome to your trial"
+   ],
+   "preheader": "Add your team, drag in a week and see how it feels.",
+   "blurb": "Get a new trial user to their first real result.",
+   "when": "The minute the trial begins.",
+   "tip": "Send people to one result they can see today. A trial goes quiet when the first step feels like homework.",
+   "sends": "auto",
+   "brand": {
+    "name": "Rotaboard",
+    "address": "500 Pine Street, Suite 4, Austin, TX 78701",
+    "color": "#00707a"
+   }
+  },
+  {
+   "slug": "trial-ending",
+   "name": "Trial ending",
+   "useCase": "follow-up",
+   "industry": "saas",
+   "industryLabel": "SaaS and software",
+   "subject": "Your trial ends on Friday",
+   "alts": [
+    "Three days left, and what you've built",
+    "Keep your schedules after Friday?"
+   ],
+   "preheader": "Here's what you've built so far, and what happens next.",
+   "blurb": "Show someone what they'd keep, before the trial ends.",
+   "when": "Three days before the trial ends.",
+   "tip": "Use their own numbers. Seeing what they've already made is more convincing than another list of features.",
+   "sends": "auto",
+   "brand": {
+    "name": "Rotaboard",
+    "address": "500 Pine Street, Suite 4, Austin, TX 78701",
+    "color": "#00707a"
+   }
+  },
+  {
+   "slug": "new-feature",
+   "name": "New feature",
+   "useCase": "launches",
+   "industry": "saas",
+   "industryLabel": "SaaS and software",
+   "subject": "New: your team can swap shifts",
+   "alts": [
+    "Swaps are here, and they need one tap",
+    "No more shift-swap texts at 11 pm"
+   ],
+   "preheader": "They trade shifts, and you approve with one tap.",
+   "blurb": "Launch a feature with a picture of it at work.",
+   "when": "The day everyone has it. Early emails send people looking for something they can't find.",
+   "tip": "Show the feature in use, with real-looking names and times. People understand a picture long before a description.",
+   "sends": "you",
+   "brand": {
+    "name": "Rotaboard",
+    "address": "500 Pine Street, Suite 4, Austin, TX 78701",
+    "color": "#00707a"
+   }
+  },
+  {
+   "slug": "not-tried-yet",
+   "name": "You haven't tried this yet",
+   "useCase": "welcome",
+   "industry": "saas",
+   "industryLabel": "SaaS and software",
+   "subject": "You've got a button you've never pressed",
+   "alts": [
+    "The two-second way to copy a week",
+    "A shortcut most managers find late"
+   ],
+   "preheader": "It copies a whole week, and it takes two seconds.",
+   "blurb": "Point someone to a useful feature they've missed.",
+   "when": "A few weeks in, for people who use you often but haven't opened this one feature.",
+   "tip": "Share one feature per email, and say what it saves. A tour of ten tends to teach people nothing.",
+   "sends": "you",
+   "brand": {
+    "name": "Rotaboard",
+    "address": "500 Pine Street, Suite 4, Austin, TX 78701",
+    "color": "#00707a"
+   }
+  },
+  {
+   "slug": "renewal-coming-up",
+   "name": "Renewal coming up",
+   "useCase": "orders",
+   "industry": "saas",
+   "industryLabel": "SaaS and software",
+   "subject": "Your plan renews on September 1",
+   "alts": [
+    "Your yearly renewal, with the details",
+    "A heads-up before we charge your card"
+   ],
+   "preheader": "$468 for the year. Here's how to change it.",
+   "blurb": "Tell a customer about a renewal before it happens.",
+   "when": "Thirty days before a yearly renewal, and a week before if it's a large bill.",
+   "tip": "Make cancelling as easy to find as renewing. It earns trust, and it saves you from refund requests later.",
+   "sends": "you",
+   "brand": {
+    "name": "Rotaboard",
+    "address": "500 Pine Street, Suite 4, Austin, TX 78701",
+    "color": "#00707a"
+   }
+  },
+  {
+   "slug": "sorry-to-see-you-go",
+   "name": "Sorry to see you go",
+   "useCase": "win-back",
+   "industry": "saas",
+   "industryLabel": "SaaS and software",
+   "subject": "Your account is closed",
+   "alts": [
+    "All done, and thank you for trying us",
+    "Sorry to see you go"
+   ],
+   "preheader": "Your data, your last bill and one short question.",
+   "blurb": "Confirm a cancellation kindly and learn from it.",
+   "when": "Straight after someone cancels.",
+   "tip": "Confirm it's done in the first line. Someone who's leaving wants to know it worked before anything else.",
+   "sends": "auto",
+   "brand": {
+    "name": "Rotaboard",
+    "address": "500 Pine Street, Suite 4, Austin, TX 78701",
+    "color": "#00707a"
+   }
+  },
+  {
+   "slug": "new-arrivals",
+   "name": "New arrivals",
+   "useCase": "launches",
+   "industry": "ecommerce",
+   "industryLabel": "Ecommerce and retail",
+   "subject": "Just in: the fall table",
+   "alts": [
+    "New on the shelves this week",
+    "Plates, linen and one very good bowl"
+   ],
+   "preheader": "Deep blues, rough linen and a bowl for soup.",
+   "blurb": "Show off new products like a shop window.",
+   "when": "The morning they go live, before the popular sizes sell out.",
+   "tip": "Lead with one photo you love and keep the words short. Shoppers look first and read second.",
+   "sends": "you",
+   "brand": {
+    "name": "Oak and Linen",
+    "address": "21 Harbor Street, Savannah, GA 31401",
+    "color": "#59651f"
+   }
+  },
+  {
+   "slug": "first-order-discount",
+   "name": "First-order discount",
+   "useCase": "offers",
+   "industry": "ecommerce",
+   "industryLabel": "Ecommerce and retail",
+   "subject": "15% off your first order",
+   "alts": [
+    "Your welcome code is inside",
+    "Something for your first shop with us"
+   ],
+   "preheader": "Plus our three most-loved pieces, if you'd like a start.",
+   "blurb": "Turn a new subscriber into a first-time buyer.",
+   "when": "Right after someone joins your list, then once more on day five if they haven't used it.",
+   "tip": "Recommend a few favorites along with the code. A discount on hundreds of products can leave people unsure where to begin.",
+   "sends": "auto",
+   "brand": {
+    "name": "Oak and Linen",
+    "address": "21 Harbor Street, Savannah, GA 31401",
+    "color": "#59651f"
+   }
+  },
+  {
+   "slug": "you-left-this-behind",
+   "name": "You left this behind",
+   "useCase": "orders",
+   "industry": "ecommerce",
+   "industryLabel": "Ecommerce and retail",
+   "subject": "Your chair is still in the cart",
+   "alts": [
+    "Did something go wrong at checkout?",
+    "Still picturing it in the corner?"
+   ],
+   "preheader": "It's saved, and shipping on this one is free.",
+   "blurb": "A cart reminder that answers the last few doubts.",
+   "when": "Two hours after they leave the cart, and once more the next day.",
+   "tip": "Add a real customer's words about that product. It helps with the question people can't ask a website: is it as nice as it looks?",
+   "sends": "auto",
+   "brand": {
+    "name": "Oak and Linen",
+    "address": "21 Harbor Street, Savannah, GA 31401",
+    "color": "#59651f"
+   }
+  },
+  {
+   "slug": "how-to-look-after-it",
+   "name": "How to look after it",
+   "useCase": "welcome",
+   "industry": "ecommerce",
+   "industryLabel": "Ecommerce and retail",
+   "subject": "Make your linen last 20 years",
+   "alts": [
+    "How to wash it (it's easy)",
+    "Three habits for softer linen"
+   ],
+   "preheader": "Wash it cool, dry it flat and skip the softener.",
+   "blurb": "Help a customer enjoy what they bought for longer.",
+   "when": "The day after it's delivered, when they're about to use it for the first time.",
+   "tip": "Teach something with no selling in it. People who know how to care for a thing keep it, and they come back to the shop that taught them.",
+   "sends": "auto",
+   "brand": {
+    "name": "Oak and Linen",
+    "address": "21 Harbor Street, Savannah, GA 31401",
+    "color": "#59651f"
+   }
+  },
+  {
+   "slug": "time-to-reorder",
+   "name": "Time to reorder",
+   "useCase": "win-back",
+   "industry": "ecommerce",
+   "industryLabel": "Ecommerce and retail",
+   "subject": "Running low on hand soap?",
+   "alts": [
+    "It's about time for a refill",
+    "Your refill, in two taps"
+   ],
+   "preheader": "It's been 10 weeks since your last bottle.",
+   "blurb": "Remind someone to restock before they run out.",
+   "when": "Just before it usually runs out. Work it out from how often people really reorder.",
+   "tip": "Link to their exact last order. The easier it is to repeat, the less they'll wander off to compare.",
+   "sends": "auto",
+   "brand": {
+    "name": "Oak and Linen",
+    "address": "21 Harbor Street, Savannah, GA 31401",
+    "color": "#59651f"
+   }
+  },
+  {
+   "slug": "gift-guide",
+   "name": "Gift guide",
+   "useCase": "offers",
+   "industry": "ecommerce",
+   "industryLabel": "Ecommerce and retail",
+   "subject": "Gifts for people who have everything",
+   "alts": [
+    "The gift guide, sorted by person",
+    "Seven good gifts under $50"
+   ],
+   "preheader": "Sorted by person, with plenty under $50.",
+   "blurb": "Help shoppers choose a gift by who it's for.",
+   "when": "Mid-November, and again two weeks before your last delivery date.",
+   "tip": "Sort gifts by person instead of by product. Shoppers know who they're buying for long before they know what.",
+   "sends": "you",
+   "brand": {
+    "name": "Oak and Linen",
+    "address": "21 Harbor Street, Savannah, GA 31401",
+    "color": "#59651f"
+   }
+  },
+  {
+   "slug": "client-kickoff",
+   "name": "Client kickoff",
+   "useCase": "welcome",
+   "industry": "agency",
+   "industryLabel": "Agencies",
+   "subject": "We start Monday. Here's the plan",
+   "alts": [
+    "Everything you need before kickoff",
+    "Welcome aboard, and what comes first"
+   ],
+   "preheader": "Who's on your team, and the three things we need.",
+   "blurb": "Start a new client project with everyone clear on the plan.",
+   "when": "The Thursday before the project begins, so there's time to gather things.",
+   "tip": "Ask for access and files now. Waiting for logins is the most common reason a first week slips.",
+   "sends": "you",
+   "brand": {
+    "name": "Brightside Studio",
+    "address": "640 Union Street, Seattle, WA 98101",
+    "color": "#c2255c"
+   }
+  },
+  {
+   "slug": "monthly-results",
+   "name": "Monthly results",
+   "useCase": "newsletters",
+   "industry": "agency",
+   "industryLabel": "Agencies",
+   "subject": "April results: more leads, for less",
+   "alts": [
+    "Your April numbers in one page",
+    "What worked in April, and what didn't"
+   ],
+   "preheader": "Leads are up 31%, and one campaign needs a rethink.",
+   "blurb": "Share a month's results in a way clients enjoy reading.",
+   "when": "By the fifth of each month, before the client has to ask.",
+   "tip": "Include one thing that didn't work and what you'll do about it. It makes every good number easier to believe.",
+   "sends": "you",
+   "brand": {
+    "name": "Brightside Studio",
+    "address": "640 Union Street, Seattle, WA 98101",
+    "color": "#c2255c"
+   }
+  },
+  {
+   "slug": "case-study",
+   "name": "Case study",
+   "useCase": "newsletters",
+   "industry": "agency",
+   "industryLabel": "Agencies",
+   "subject": "How a bike repair shop filled its spring",
+   "alts": [
+    "From 9 bookings a week to 41",
+    "One small change that filled a calendar"
+   ],
+   "preheader": "They changed one page, and it took 11 days.",
+   "blurb": "Tell a client's story so the next client sees themselves in it.",
+   "when": "When you have a result you can prove and a client who's happy to be named.",
+   "tip": "Tell it as their story, with you in a small role. Readers want to picture themselves as the hero.",
+   "sends": "you",
+   "brand": {
+    "name": "Brightside Studio",
+    "address": "640 Union Street, Seattle, WA 98101",
+    "color": "#c2255c"
+   }
+  },
+  {
+   "slug": "audit-ready",
+   "name": "Your audit is ready",
+   "useCase": "follow-up",
+   "industry": "agency",
+   "industryLabel": "Agencies",
+   "subject": "Your website audit: 3 quick wins",
+   "alts": [
+    "We've finished your audit",
+    "Your audit is here, and it's good news"
+   ],
+   "preheader": "Two of them take less than an hour to fix.",
+   "blurb": "Deliver a free audit and start a real conversation.",
+   "when": "Within two working days of their request, while it's fresh.",
+   "tip": "Give away the fixes. People who could do it themselves will thank you, and the rest will see you know your subject.",
+   "sends": "you",
+   "brand": {
+    "name": "Brightside Studio",
+    "address": "640 Union Street, Seattle, WA 98101",
+    "color": "#c2255c"
+   }
+  },
+  {
+   "slug": "proposal-sent",
+   "name": "Proposal sent",
+   "useCase": "follow-up",
+   "industry": "agency",
+   "industryLabel": "Agencies",
+   "subject": "Your proposal, on one page",
+   "alts": [
+    "The plan and the price",
+    "Here's how we'd do it"
+   ],
+   "preheader": "The plan, the price and the date we could begin.",
+   "blurb": "Send a proposal with the main points in the email itself.",
+   "when": "Within two days of the call, while they still remember the details.",
+   "tip": "Put the price in the email. People look for it first, and hiding it in a file only adds worry.",
+   "sends": "you",
+   "brand": {
+    "name": "Brightside Studio",
+    "address": "640 Union Street, Seattle, WA 98101",
+    "color": "#c2255c"
+   }
+  },
+  {
+   "slug": "a-spot-opened",
+   "name": "A spot just opened",
+   "useCase": "offers",
+   "industry": "agency",
+   "industryLabel": "Agencies",
+   "subject": "We have room for one more in June",
+   "alts": [
+    "A June start just opened up",
+    "First come, first served: one spot"
+   ],
+   "preheader": "One project slot, starting June 7.",
+   "blurb": "Offer an open project slot to people who've shown interest.",
+   "when": "As soon as a slot frees up, to the people you've turned away before.",
+   "tip": "Say why it opened. An honest reason makes it feel like good timing and keeps it from sounding like pressure.",
+   "sends": "you",
+   "brand": {
+    "name": "Brightside Studio",
+    "address": "640 Union Street, Seattle, WA 98101",
+    "color": "#c2255c"
+   }
+  },
+  {
+   "slug": "after-our-first-call",
+   "name": "After our first call",
+   "useCase": "follow-up",
+   "industry": "consulting",
+   "industryLabel": "Consulting",
+   "subject": "What I heard on our call",
+   "alts": [
+    "My notes from today",
+    "Did I get this right?"
+   ],
+   "preheader": "Three things I heard, and one question back.",
+   "blurb": "Play back what you heard, so a prospect feels understood.",
+   "when": "The same afternoon. Waiting a week makes it feel like a form letter.",
+   "tip": "Repeat their own words where you can. Being understood is often what people are really hoping to buy.",
+   "sends": "you",
+   "brand": {
+    "name": "Halden Partners",
+    "address": "88 Wacker Drive, Chicago, IL 60601",
+    "color": "#28499a"
+   }
+  },
+  {
+   "slug": "workshop-invite",
+   "name": "Workshop invite",
+   "useCase": "events",
+   "industry": "consulting",
+   "industryLabel": "Consulting",
+   "subject": "A working morning on pricing",
+   "alts": [
+    "12 seats, one morning, your own numbers",
+    "Bring your price list on March 18"
+   ],
+   "preheader": "Thursday, March 18. Bring your own numbers.",
+   "blurb": "Fill a small, hands-on workshop with the right people.",
+   "when": "Four weeks before, to a short list. Follow up by hand with anyone you'd really like there.",
+   "tip": "Say who it isn't for. The right people feel sure it's meant for them, and the room is better for it.",
+   "sends": "you",
+   "brand": {
+    "name": "Halden Partners",
+    "address": "88 Wacker Drive, Chicago, IL 60601",
+    "color": "#28499a"
+   }
+  },
+  {
+   "slug": "new-research",
+   "name": "New research",
+   "useCase": "newsletters",
+   "industry": "consulting",
+   "industryLabel": "Consulting",
+   "subject": "We asked 312 owners how they decide",
+   "alts": [
+    "Most decisions wait on one person",
+    "New research: why good plans stall"
+   ],
+   "preheader": "Most slow decisions are waiting on one person.",
+   "blurb": "Share research with the finding up front.",
+   "when": "The day it's published. Send it on a weekday morning, when people have time to read.",
+   "tip": "Give away the main finding in the email. If it's interesting, people will click to see how you got there.",
+   "sends": "you",
+   "brand": {
+    "name": "Halden Partners",
+    "address": "88 Wacker Drive, Chicago, IL 60601",
+    "color": "#28499a"
+   }
+  },
+  {
+   "slug": "proposal-and-next-steps",
+   "name": "Proposal and next steps",
+   "useCase": "follow-up",
+   "industry": "consulting",
+   "industryLabel": "Consulting",
+   "subject": "How we'd spend the first 90 days",
+   "alts": [
+    "A plan for your first 90 days",
+    "The proposal, and an easy way to start small"
+   ],
+   "preheader": "Three stages, and you can stop after any of them.",
+   "blurb": "Lay out a plan in stages, so saying yes feels safe.",
+   "when": "Two to three days after you've agreed on the problem.",
+   "tip": "Let people stop between stages. A smaller first promise is easier to make, and good work earns the next one.",
+   "sends": "you",
+   "brand": {
+    "name": "Halden Partners",
+    "address": "88 Wacker Drive, Chicago, IL 60601",
+    "color": "#28499a"
+   }
+  },
+  {
+   "slug": "project-wrap-up",
+   "name": "Project wrap-up",
+   "useCase": "thanks",
+   "industry": "consulting",
+   "industryLabel": "Consulting",
+   "subject": "It's yours now",
+   "alts": [
+    "That's a wrap, and thank you",
+    "What changed, and what to watch"
+   ],
+   "preheader": "What changed, what to watch and how to reach us.",
+   "blurb": "Close a project well, with results and a clean handover.",
+   "when": "On the last day, once the final files are shared.",
+   "tip": "Name the people on their side who did the work. They'll remember it, and they're often the ones who call you next time.",
+   "sends": "you",
+   "brand": {
+    "name": "Halden Partners",
+    "address": "88 Wacker Drive, Chicago, IL 60601",
+    "color": "#28499a"
+   }
+  },
+  {
+   "slug": "client-check-in",
+   "name": "Client check-in",
+   "useCase": "thanks",
+   "industry": "consulting",
+   "industryLabel": "Consulting",
+   "subject": "How's it holding up?",
+   "alts": [
+    "Three months on, how are things?",
+    "A short check-in, with no agenda"
+   ],
+   "preheader": "Three months on, we'd love to know.",
+   "blurb": "Check on a past client and hear how things really are.",
+   "when": "About three months after a project ends, when the new habits are being tested.",
+   "tip": "Ask about the hard part directly. \"Is it still working?\" gets a truer answer than \"How are things?\"",
+   "sends": "you",
+   "brand": {
+    "name": "Halden Partners",
+    "address": "88 Wacker Drive, Chicago, IL 60601",
+    "color": "#28499a"
+   }
+  },
+  {
+   "slug": "welcome-new-patient",
+   "name": "Welcome, new patient",
+   "useCase": "welcome",
+   "industry": "healthcare",
+   "industryLabel": "Healthcare",
+   "subject": "Welcome to the clinic",
+   "alts": [
+    "We're glad you're here",
+    "How things work at our clinic"
+   ],
+   "preheader": "How to reach us, and what to do first.",
+   "blurb": "Show a new patient how your clinic works.",
+   "when": "The day they register, before their first visit.",
+   "tip": "Tell people the best way to reach you for each kind of question. It saves them worry and saves your front desk calls.",
+   "sends": "auto",
+   "brand": {
+    "name": "Riverbend Family Clinic",
+    "address": "410 River Road, Madison, WI 53703",
+    "color": "#0b6585"
+   }
+  },
+  {
+   "slug": "what-to-bring",
+   "name": "What to bring",
+   "useCase": "bookings",
+   "industry": "healthcare",
+   "industryLabel": "Healthcare",
+   "subject": "What to bring to your visit",
+   "alts": [
+    "A short list for your visit",
+    "Before you come in"
+   ],
+   "preheader": "Four things, and where to park.",
+   "blurb": "A short list that makes the visit go smoothly.",
+   "when": "Two days before the visit.",
+   "tip": "Leave the reason for the visit out of the email. Other people may see the screen, and the list is just as useful without it.",
+   "sends": "you",
+   "brand": {
+    "name": "Riverbend Family Clinic",
+    "address": "410 River Road, Madison, WI 53703",
+    "color": "#0b6585"
+   }
+  },
+  {
+   "slug": "yearly-visit-due",
+   "name": "Your yearly visit is due",
+   "useCase": "bookings",
+   "industry": "healthcare",
+   "industryLabel": "Healthcare",
+   "subject": "It's time for your yearly visit",
+   "alts": [
+    "A year goes fast",
+    "Let's find a time for your checkup"
+   ],
+   "preheader": "Early mornings and a few Saturdays are open.",
+   "blurb": "Remind patients about a yearly visit without any scare.",
+   "when": "About eleven months after the last one, since good times fill up.",
+   "tip": "Keep the tone light. People often put this off because they're nervous, and a worried email makes that harder.",
+   "sends": "auto",
+   "brand": {
+    "name": "Riverbend Family Clinic",
+    "address": "410 River Road, Madison, WI 53703",
+    "color": "#0b6585"
+   }
+  },
+  {
+   "slug": "meet-our-new-provider",
+   "name": "Meet our new provider",
+   "useCase": "launches",
+   "industry": "healthcare",
+   "industryLabel": "Healthcare",
+   "subject": "Meet Dr. Adaeze Obi",
+   "alts": [
+    "A new face at the clinic",
+    "Our newest doctor starts June 1"
+   ],
+   "preheader": "She's seeing new patients from June 1.",
+   "blurb": "Introduce a new doctor, nurse or specialist as a person.",
+   "when": "Two weeks before their first day, once their calendar is open.",
+   "tip": "Share something human along with the training. People choose someone they think they can talk to.",
+   "sends": "you",
+   "brand": {
+    "name": "Riverbend Family Clinic",
+    "address": "410 River Road, Madison, WI 53703",
+    "color": "#0b6585"
+   }
+  },
+  {
+   "slug": "flu-shots-are-here",
+   "name": "Flu shots are here",
+   "useCase": "win-back",
+   "industry": "healthcare",
+   "industryLabel": "Healthcare",
+   "subject": "Flu shots are here",
+   "alts": [
+    "Walk in for a flu shot this month",
+    "Your flu shot, in about ten minutes"
+   ],
+   "preheader": "Walk in on weekdays, or book a Saturday.",
+   "blurb": "Let patients know that seasonal shots are ready.",
+   "when": "In September or early October, as soon as your supply arrives.",
+   "tip": "Make the practical part easy to find: when, how long and what it costs. That's usually what decides it.",
+   "sends": "you",
+   "brand": {
+    "name": "Riverbend Family Clinic",
+    "address": "410 River Road, Madison, WI 53703",
+    "color": "#0b6585"
+   }
+  },
+  {
+   "slug": "how-was-your-visit",
+   "name": "How was your visit?",
+   "useCase": "thanks",
+   "industry": "healthcare",
+   "industryLabel": "Healthcare",
+   "subject": "How did we do?",
+   "alts": [
+    "Two questions about your visit",
+    "Tell us how it went"
+   ],
+   "preheader": "One tap, and your doctor won't see your name.",
+   "blurb": "Ask how a visit went, with privacy in mind.",
+   "when": "The day after the visit.",
+   "tip": "Say who reads the answers. People are more open when they know it won't land on their own doctor's desk.",
+   "sends": "auto",
+   "brand": {
+    "name": "Riverbend Family Clinic",
+    "address": "410 River Road, Madison, WI 53703",
+    "color": "#0b6585"
+   }
+  },
+  {
+   "slug": "new-listing",
+   "name": "New listing",
+   "useCase": "launches",
+   "industry": "real_estate",
+   "industryLabel": "Real estate",
+   "subject": "Just listed: 48 Linden Court",
+   "alts": [
+    "Four bedrooms in Eastmoreland",
+    "New today, open Saturday"
+   ],
+   "preheader": "Four bedrooms in Eastmoreland, open Saturday.",
+   "blurb": "Show off a new home the way a good listing should.",
+   "when": "The morning it goes live, before the weekend.",
+   "tip": "Lead with your best photo and the price. Buyers decide in seconds whether to keep reading.",
+   "sends": "you",
+   "brand": {
+    "name": "Alder Row Homes",
+    "address": "210 SE Alder Street, Portland, OR 97214",
+    "color": "#24614a"
+   }
+  },
+  {
+   "slug": "open-house",
+   "name": "Open house",
+   "useCase": "events",
+   "industry": "real_estate",
+   "industryLabel": "Real estate",
+   "subject": "Open house this Sunday, 1 to 4 pm",
+   "alts": [
+    "Come and look around on Sunday",
+    "The porch on Fern Street is open"
+   ],
+   "preheader": "1906 Fern Street. Shoes off, cookies on.",
+   "blurb": "Bring people through the door on one particular day.",
+   "when": "On Thursday, with a short reminder on the morning itself.",
+   "tip": "Mention parking and how long it takes. Small doubts like these keep people at home on a Sunday.",
+   "sends": "you",
+   "brand": {
+    "name": "Alder Row Homes",
+    "address": "210 SE Alder Street, Portland, OR 97214",
+    "color": "#24614a"
+   }
+  },
+  {
+   "slug": "price-drop",
+   "name": "Price drop",
+   "useCase": "offers",
+   "industry": "real_estate",
+   "industryLabel": "Real estate",
+   "subject": "New price: 77 Quarry Lane",
+   "alts": [
+    "$35,000 less than last week",
+    "The Quarry Lane house has a new price"
+   ],
+   "preheader": "Now $640,000, down from $675,000.",
+   "blurb": "Tell interested buyers about a lower price.",
+   "when": "The day it changes, starting with people who viewed the home.",
+   "tip": "Give the reason if the seller agrees. Without one, buyers may guess there's something wrong with the house.",
+   "sends": "you",
+   "brand": {
+    "name": "Alder Row Homes",
+    "address": "210 SE Alder Street, Portland, OR 97214",
+    "color": "#24614a"
+   }
+  },
+  {
+   "slug": "just-sold",
+   "name": "Just sold",
+   "useCase": "launches",
+   "industry": "real_estate",
+   "industryLabel": "Real estate",
+   "subject": "Sold: the timber house on Ridge Road",
+   "alts": [
+    "Another one sold near you",
+    "What the Ridge Road house sold for"
+   ],
+   "preheader": "Nine days, four offers and one very happy seller.",
+   "blurb": "Share a sale so neighbors think of you when it's their turn.",
+   "when": "After closing, once both sides are happy for you to share it.",
+   "tip": "Neighbors read these to work out what their own home is worth. Give them the numbers, and an easy way to ask.",
+   "sends": "you",
+   "brand": {
+    "name": "Alder Row Homes",
+    "address": "210 SE Alder Street, Portland, OR 97214",
+    "color": "#24614a"
+   }
+  },
+  {
+   "slug": "local-market-update",
+   "name": "Local market update",
+   "useCase": "newsletters",
+   "industry": "real_estate",
+   "industryLabel": "Real estate",
+   "subject": "What homes sold for in March",
+   "alts": [
+    "Your street, in four numbers",
+    "Portland homes: the March update"
+   ],
+   "preheader": "Prices are up a little, and homes are selling faster.",
+   "blurb": "A monthly look at local prices, in plain words.",
+   "when": "In the first week of the month, when last month's sales are in.",
+   "tip": "Explain what the numbers mean for someone buying and someone selling. That part's hard to find anywhere else.",
+   "sends": "you",
+   "brand": {
+    "name": "Alder Row Homes",
+    "address": "210 SE Alder Street, Portland, OR 97214",
+    "color": "#24614a"
+   }
+  },
+  {
+   "slug": "whats-your-home-worth",
+   "name": "What's your home worth?",
+   "useCase": "follow-up",
+   "industry": "real_estate",
+   "industryLabel": "Real estate",
+   "subject": "Your home's likely price",
+   "alts": [
+    "The estimate you asked for",
+    "What your home could sell for"
+   ],
+   "preheader": "$585,000 to $620,000, and how I got there.",
+   "blurb": "Follow up on a home value request with a real answer.",
+   "when": "Within a day of the request. They've probably asked more than one agent.",
+   "tip": "Show how you worked it out. A range with three nearby sales behind it is easier to trust than a single big number.",
+   "sends": "auto",
+   "brand": {
+    "name": "Alder Row Homes",
+    "address": "210 SE Alder Street, Portland, OR 97214",
+    "color": "#24614a"
+   }
+  },
+  {
+   "slug": "enrollment-is-open",
+   "name": "Enrollment is open",
+   "useCase": "launches",
+   "industry": "education",
+   "industryLabel": "Education and training",
+   "subject": "Enrollment opens today",
+   "alts": [
+    "Fall classes are open",
+    "Your spot for fall"
+   ],
+   "preheader": "Evening and weekend classes start September 13.",
+   "blurb": "Open enrollment and help people choose the right class.",
+   "when": "The day it opens. Follow up a week before it closes.",
+   "tip": "Help people pick. A line on who each course suits does more than a long list of modules.",
+   "sends": "you",
+   "brand": {
+    "name": "Larkfield College",
+    "address": "1 Larkfield Avenue, Burlington, VT 05401",
+    "color": "#7b2d8e"
+   }
+  },
+  {
+   "slug": "application-received",
+   "name": "Application received",
+   "useCase": "follow-up",
+   "industry": "education",
+   "industryLabel": "Education and training",
+   "subject": "We have your application",
+   "alts": [
+    "Your application arrived safely",
+    "What happens to your application now"
+   ],
+   "preheader": "You'll hear from us by April 30.",
+   "blurb": "Confirm an application and explain the wait.",
+   "when": "Right after they apply. It's a nervous moment, so speed is kind.",
+   "tip": "Give the date they'll hear back, and keep to it. Waiting is easier when it has an end.",
+   "sends": "auto",
+   "brand": {
+    "name": "Larkfield College",
+    "address": "1 Larkfield Avenue, Burlington, VT 05401",
+    "color": "#7b2d8e"
+   }
+  },
+  {
+   "slug": "course-starts-soon",
+   "name": "Your course starts soon",
+   "useCase": "welcome",
+   "industry": "education",
+   "industryLabel": "Education and training",
+   "subject": "Your course starts Monday",
+   "alts": [
+    "Ready for your first class?",
+    "Room 204, Monday at 6:30"
+   ],
+   "preheader": "Room 204, 6:30 pm, and there'll be tea.",
+   "blurb": "Get students to the right room, feeling ready.",
+   "when": "Three or four days before the first class.",
+   "tip": "Tell people what the first hour will be like. Many adults haven't sat in a classroom for years.",
+   "sends": "you",
+   "brand": {
+    "name": "Larkfield College",
+    "address": "1 Larkfield Avenue, Burlington, VT 05401",
+    "color": "#7b2d8e"
+   }
+  },
+  {
+   "slug": "open-day-invite",
+   "name": "Open day invite",
+   "useCase": "events",
+   "industry": "education",
+   "industryLabel": "Education and training",
+   "subject": "Come and look around on March 20",
+   "alts": [
+    "Open day: bring your questions",
+    "See the college on a normal day"
+   ],
+   "preheader": "Tours, taster classes and honest answers.",
+   "blurb": "Invite future students to visit and try a class.",
+   "when": "Four weeks before, then again in the week itself.",
+   "tip": "Offer something to do as well as something to see. A 30-minute taster class tells people more than a tour.",
+   "sends": "you",
+   "brand": {
+    "name": "Larkfield College",
+    "address": "1 Larkfield Avenue, Burlington, VT 05401",
+    "color": "#7b2d8e"
+   }
+  },
+  {
+   "slug": "parent-newsletter",
+   "name": "Parent newsletter",
+   "useCase": "newsletters",
+   "industry": "education",
+   "industryLabel": "Education and training",
+   "subject": "This week at school",
+   "alts": [
+    "Dates, lost sweaters and a big thank you",
+    "The Friday letter"
+   ],
+   "preheader": "Three dates for the fridge, and a thank you.",
+   "blurb": "Keep parents up to date without a wall of text.",
+   "when": "The same time each week. Friday afternoon works, since plans get made at the weekend.",
+   "tip": "Put anything parents need to do at the top. Many will read it in a parking lot with one minute to spare.",
+   "sends": "you",
+   "brand": {
+    "name": "Maple Street School",
+    "address": "18 Maple Street, Burlington, VT 05401",
+    "color": "#1a63a8"
+   }
+  },
+  {
+   "slug": "course-feedback",
+   "name": "Course feedback",
+   "useCase": "thanks",
+   "industry": "education",
+   "industryLabel": "Education and training",
+   "subject": "What should we change?",
+   "alts": [
+    "You've finished. How was it?",
+    "Help the next class"
+   ],
+   "preheader": "Three short questions for the next class's sake.",
+   "blurb": "Ask students what worked while it's still fresh.",
+   "when": "The day after the last class.",
+   "tip": "Ask what you should change. \"Did you enjoy it?\" gets polite answers, and polite answers are hard to use.",
+   "sends": "auto",
+   "brand": {
+    "name": "Larkfield College",
+    "address": "1 Larkfield Avenue, Burlington, VT 05401",
+    "color": "#7b2d8e"
+   }
+  },
+  {
+   "slug": "thanks-for-your-inquiry",
+   "name": "Thanks for your inquiry",
+   "useCase": "follow-up",
+   "industry": "legal",
+   "industryLabel": "Legal",
+   "subject": "We've received your message",
+   "alts": [
+    "Thank you for writing to us",
+    "What happens after you contact us"
+   ],
+   "preheader": "A lawyer will call you by the end of tomorrow.",
+   "blurb": "Reassure someone who's just asked for legal help.",
+   "when": "Right after they get in touch. Most people have been putting it off and feel uneasy.",
+   "tip": "Say clearly that they aren't a client yet. It protects both of you, and it can still be said kindly.",
+   "sends": "auto",
+   "brand": {
+    "name": "Moreno Hale Law",
+    "address": "15 Court Square, Charleston, SC 29401",
+    "color": "#7c4a2d"
+   }
+  },
+  {
+   "slug": "before-your-consultation",
+   "name": "Before your consultation",
+   "useCase": "bookings",
+   "industry": "legal",
+   "industryLabel": "Legal",
+   "subject": "Before we meet on Tuesday",
+   "alts": [
+    "How to prepare for our meeting",
+    "What to have ready for Tuesday"
+   ],
+   "preheader": "Three things to gather, and what it costs.",
+   "blurb": "Help someone get the most from a first meeting.",
+   "when": "Three or four days ahead, which leaves time to find paperwork.",
+   "tip": "Mention the fee before they arrive. Nobody listens well while they're wondering what it'll cost.",
+   "sends": "you",
+   "brand": {
+    "name": "Moreno Hale Law",
+    "address": "15 Court Square, Charleston, SC 29401",
+    "color": "#7c4a2d"
+   }
+  },
+  {
+   "slug": "welcome-new-client",
+   "name": "Welcome, new client",
+   "useCase": "welcome",
+   "industry": "legal",
+   "industryLabel": "Legal",
+   "subject": "Welcome to the firm",
+   "alts": [
+    "Who's who, and how we'll work",
+    "You're a client now. Here's how it works"
+   ],
+   "preheader": "Your team, how we bill and how often you'll hear from us.",
+   "blurb": "Tell a new client who to call and what to expect.",
+   "when": "The day the agreement is signed.",
+   "tip": "Promise a regular update, even when there's no news. Silence is one of the most common complaints about law firms.",
+   "sends": "you",
+   "brand": {
+    "name": "Moreno Hale Law",
+    "address": "15 Court Square, Charleston, SC 29401",
+    "color": "#7c4a2d"
+   }
+  },
+  {
+   "slug": "a-law-change-explained",
+   "name": "A law change, explained",
+   "useCase": "newsletters",
+   "industry": "legal",
+   "industryLabel": "Legal",
+   "subject": "New deposit rules start July 1",
+   "alts": [
+    "Landlords: what changes on July 1",
+    "The new deposit rule in plain English"
+   ],
+   "preheader": "What's changing, who it affects and what to do.",
+   "blurb": "Explain a new rule so people know if it affects them.",
+   "when": "About a month before it takes effect, so there's time to act.",
+   "tip": "Start with who it affects. Everyone else can stop reading there, and they'll thank you for it.",
+   "sends": "you",
+   "brand": {
+    "name": "Moreno Hale Law",
+    "address": "15 Court Square, Charleston, SC 29401",
+    "color": "#7c4a2d"
+   }
+  },
+  {
+   "slug": "documents-we-still-need",
+   "name": "Documents we still need",
+   "useCase": "follow-up",
+   "industry": "legal",
+   "industryLabel": "Legal",
+   "subject": "Two documents left to send",
+   "alts": [
+    "You're nearly there with the paperwork",
+    "We're waiting on two things"
+   ],
+   "preheader": "Please send them by Friday, March 5.",
+   "blurb": "Chase missing paperwork without sounding cross.",
+   "when": "A week before you need them, and again two days before.",
+   "tip": "List what's already arrived as well. It shows progress, and it stops people sending the same file twice.",
+   "sends": "you",
+   "brand": {
+    "name": "Moreno Hale Law",
+    "address": "15 Court Square, Charleston, SC 29401",
+    "color": "#7c4a2d"
+   }
+  },
+  {
+   "slug": "your-matter-is-closed",
+   "name": "Your matter is closed",
+   "useCase": "thanks",
+   "industry": "legal",
+   "industryLabel": "Legal",
+   "subject": "Your matter is now closed",
+   "alts": [
+    "It's finished. Here's your record",
+    "Closing your file"
+   ],
+   "preheader": "What to keep, and for how long.",
+   "blurb": "Close a client's file clearly and part on good terms.",
+   "when": "Once the last document is signed and the final bill is settled.",
+   "tip": "Tell them which papers to keep. It's the question they'll have in three years, and they'll remember you answered it.",
+   "sends": "you",
+   "brand": {
+    "name": "Moreno Hale Law",
+    "address": "15 Court Square, Charleston, SC 29401",
+    "color": "#7c4a2d"
+   }
+  },
+  {
+   "slug": "your-free-class",
+   "name": "Your free class",
+   "useCase": "offers",
+   "industry": "fitness",
+   "industryLabel": "Fitness",
+   "subject": "Your first class is on us",
+   "alts": [
+    "Pick a day. We'll be at the door",
+    "One free class, no strings"
+   ],
+   "preheader": "Pick any class this month, and come as you are.",
+   "blurb": "Get someone who's curious through the door.",
+   "when": "Right after they ask about the gym, while they feel brave.",
+   "tip": "Answer the unspoken worry, which is feeling out of place. Tell them exactly what happens when they walk in.",
+   "sends": "auto",
+   "brand": {
+    "name": "Foundry Gym",
+    "address": "33 Foundry Lane, Denver, CO 80205",
+    "color": "#b83a0b"
+   }
+  },
+  {
+   "slug": "after-your-first-class",
+   "name": "After your first class",
+   "useCase": "follow-up",
+   "industry": "fitness",
+   "industryLabel": "Fitness",
+   "subject": "You did it. How are the legs?",
+   "alts": [
+    "The day after your first class",
+    "Sore? That's normal"
+   ],
+   "preheader": "Why you're sore, and when to come back.",
+   "blurb": "Turn a first visit into a second one.",
+   "when": "The next morning, when they're feeling proud and a little stiff.",
+   "tip": "Suggest one particular class for next time. \"Come back soon\" is easy to agree with and easy to forget.",
+   "sends": "auto",
+   "brand": {
+    "name": "Foundry Gym",
+    "address": "33 Foundry Lane, Denver, CO 80205",
+    "color": "#b83a0b"
+   }
+  },
+  {
+   "slug": "new-class-schedule",
+   "name": "New class schedule",
+   "useCase": "launches",
+   "industry": "fitness",
+   "industryLabel": "Fitness",
+   "subject": "The new schedule starts Monday",
+   "alts": [
+    "You asked for earlier classes",
+    "Your new week at the gym"
+   ],
+   "preheader": "Earlier mornings, and strength on Saturdays.",
+   "blurb": "Share a new schedule people can read at a glance.",
+   "when": "The Thursday before it starts, so people can plan their week.",
+   "tip": "Point out what's changed. Regulars know the old schedule by heart and won't spot the difference themselves.",
+   "sends": "you",
+   "brand": {
+    "name": "Foundry Gym",
+    "address": "33 Foundry Lane, Denver, CO 80205",
+    "color": "#b83a0b"
+   }
+  },
+  {
+   "slug": "challenge-sign-up",
+   "name": "Challenge sign-up",
+   "useCase": "events",
+   "industry": "fitness",
+   "industryLabel": "Fitness",
+   "subject": "12 classes in 30 days. Are you in?",
+   "alts": [
+    "The April challenge is open",
+    "Three a week, for one month"
+   ],
+   "preheader": "Starts April 1. Sign up on your own or with a friend.",
+   "blurb": "Fill a challenge with a clear goal and a friendly push.",
+   "when": "Ten days before it begins, while there's time to find a partner.",
+   "tip": "Reward turning up. When the prize goes to the fittest person, everyone else stops trying in week one.",
+   "sends": "you",
+   "brand": {
+    "name": "Foundry Gym",
+    "address": "33 Foundry Lane, Denver, CO 80205",
+    "color": "#b83a0b"
+   }
+  },
+  {
+   "slug": "membership-renewal",
+   "name": "Membership renewal",
+   "useCase": "orders",
+   "industry": "fitness",
+   "industryLabel": "Fitness",
+   "subject": "Your membership renews on June 1",
+   "alts": [
+    "A year of turning up",
+    "Your yearly membership, and your numbers"
+   ],
+   "preheader": "Here's your year, and what happens on June 1.",
+   "blurb": "Remind members about renewing by showing them their year.",
+   "when": "Three weeks before the renewal date.",
+   "tip": "Start with what they've done. Seeing 71 visits in writing is the best reason to stay that you could give.",
+   "sends": "you",
+   "brand": {
+    "name": "Foundry Gym",
+    "address": "33 Foundry Lane, Denver, CO 80205",
+    "color": "#b83a0b"
+   }
+  },
+  {
+   "slug": "come-back-to-class",
+   "name": "Come back to class",
+   "useCase": "win-back",
+   "industry": "fitness",
+   "industryLabel": "Fitness",
+   "subject": "Your spot's still here",
+   "alts": [
+    "No guilt. Come and stretch",
+    "It's been six weeks. How are you?"
+   ],
+   "preheader": "Start with something easy, and bring a friend.",
+   "blurb": "Welcome back a member who's stopped coming.",
+   "when": "After four to six weeks away, before the habit is fully gone.",
+   "tip": "Suggest an easy way back in. People stay away because they think they've lost it all, so give them a soft landing.",
+   "sends": "auto",
+   "brand": {
+    "name": "Foundry Gym",
+    "address": "33 Foundry Lane, Denver, CO 80205",
+    "color": "#b83a0b"
+   }
+  },
+  {
+   "slug": "thank-you-for-your-gift",
+   "name": "Thank you for your gift",
+   "useCase": "thanks",
+   "industry": "nonprofit",
+   "industryLabel": "Nonprofits",
+   "subject": "Your gift is already at work",
+   "alts": [
+    "Thank you for giving",
+    "What your gift is doing this week"
+   ],
+   "preheader": "It left the warehouse on Tuesday's truck.",
+   "blurb": "Thank a donor and show where the money went.",
+   "when": "Within a day of the gift. Your receipt can go separately.",
+   "tip": "Say one real thing the gift did. \"Forty bags of rice\" stays with people, and \"making a difference\" doesn't.",
+   "sends": "auto",
+   "brand": {
+    "name": "Harbor Food Share",
+    "address": "5 Pier Avenue, Baltimore, MD 21230",
+    "color": "#1d56a8"
+   }
+  },
+  {
+   "slug": "year-end-appeal",
+   "name": "Year-end appeal",
+   "useCase": "win-back",
+   "industry": "nonprofit",
+   "industryLabel": "Nonprofits",
+   "subject": "412 families are on January's list",
+   "alts": [
+    "Before the year ends",
+    "One more truck before New Year"
+   ],
+   "preheader": "$45 fills a table for a week.",
+   "blurb": "Ask for a year-end gift with one clear goal.",
+   "when": "In early December, and again between the 28th and the 31st.",
+   "tip": "Tie each amount to something real. It's easier to give $45 when you can picture the table it fills.",
+   "sends": "you",
+   "brand": {
+    "name": "Harbor Food Share",
+    "address": "5 Pier Avenue, Baltimore, MD 21230",
+    "color": "#1d56a8"
+   }
+  },
+  {
+   "slug": "what-your-gift-did",
+   "name": "What your gift did",
+   "useCase": "newsletters",
+   "industry": "nonprofit",
+   "industryLabel": "Nonprofits",
+   "subject": "What you did this spring",
+   "alts": [
+    "Your spring, in 18,200 meals",
+    "News from the kitchen"
+   ],
+   "preheader": "18,200 meals, a new fridge and a retired teacher.",
+   "blurb": "Report back to donors with a story and the numbers.",
+   "when": "Every three months. People who hear back tend to give again.",
+   "tip": "Tell one person's story, with their permission. One name is easier to care about than ten thousand.",
+   "sends": "you",
+   "brand": {
+    "name": "Harbor Food Share",
+    "address": "5 Pier Avenue, Baltimore, MD 21230",
+    "color": "#1d56a8"
+   }
+  },
+  {
+   "slug": "volunteers-needed",
+   "name": "Volunteers needed",
+   "useCase": "launches",
+   "industry": "nonprofit",
+   "industryLabel": "Nonprofits",
+   "subject": "Can you give us a Saturday?",
+   "alts": [
+    "We need 20 pairs of hands",
+    "Two hours, good company, free coffee"
+   ],
+   "preheader": "Two hours, and no experience needed.",
+   "blurb": "Ask for help with a clear job, day and time.",
+   "when": "Three weeks ahead, when weekends are still open.",
+   "tip": "Break the day into short shifts. Many people can give two hours, and very few can give a whole Saturday.",
+   "sends": "you",
+   "brand": {
+    "name": "Harbor Food Share",
+    "address": "5 Pier Avenue, Baltimore, MD 21230",
+    "color": "#1d56a8"
+   }
+  },
+  {
+   "slug": "fundraiser-invite",
+   "name": "Fundraiser invite",
+   "useCase": "events",
+   "industry": "nonprofit",
+   "industryLabel": "Nonprofits",
+   "subject": "Dinner for 100, cooked by neighbors",
+   "alts": [
+    "Save your seat for November 6",
+    "One night, one long table"
+   ],
+   "preheader": "Saturday, November 6, at the old boathouse.",
+   "blurb": "Invite supporters to an evening they'll enjoy.",
+   "when": "Six weeks before, with a personal note to the people who came last year.",
+   "tip": "Tell guests what the ticket pays for. It turns the price of dinner into part of the reason to come.",
+   "sends": "you",
+   "brand": {
+    "name": "Harbor Food Share",
+    "address": "5 Pier Avenue, Baltimore, MD 21230",
+    "color": "#1d56a8"
+   }
+  },
+  {
+   "slug": "weve-missed-your-support",
+   "name": "We've missed your support",
+   "useCase": "win-back",
+   "industry": "nonprofit",
+   "industryLabel": "Nonprofits",
+   "subject": "What's happened since your last gift",
+   "alts": [
+    "You helped start this",
+    "A year on, here's what grew"
+   ],
+   "preheader": "The garden you helped plant fed 60 homes.",
+   "blurb": "Reconnect with a past donor by showing what they began.",
+   "when": "Twelve to fifteen months after their last gift.",
+   "tip": "Show the result of the last gift before you mention another. Most people stop giving because they never heard what happened.",
+   "sends": "auto",
+   "brand": {
+    "name": "Harbor Food Share",
+    "address": "5 Pier Avenue, Baltimore, MD 21230",
+    "color": "#1d56a8"
+   }
+  },
+  {
+   "slug": "new-menu",
+   "name": "New menu",
+   "useCase": "launches",
+   "industry": "food",
+   "industryLabel": "Restaurants and food",
+   "subject": "The winter menu is here",
+   "alts": [
+    "Six-hour ragù is back",
+    "What we're cooking this winter"
+   ],
+   "preheader": "Six-hour ragù is back on January 5.",
+   "blurb": "Announce a new menu so it reads like the menu itself.",
+   "when": "Two or three days before it starts, late in the afternoon when people get hungry.",
+   "tip": "Pick three or four dishes. A short list makes people hungry, and the whole menu makes them scroll.",
+   "sends": "you",
+   "brand": {
+    "name": "Bar Lucca",
+    "address": "77 Orchard Street, Providence, RI 02903",
+    "color": "#a82218"
+   }
+  },
+  {
+   "slug": "tasting-night",
+   "name": "Tasting night",
+   "useCase": "events",
+   "industry": "food",
+   "industryLabel": "Restaurants and food",
+   "subject": "Five courses, five wines, one night",
+   "alts": [
+    "A Piedmont dinner on February 18",
+    "24 seats for a slow Thursday"
+   ],
+   "preheader": "Thursday, February 18. There are 24 seats.",
+   "blurb": "Sell a special evening before the menu's even printed.",
+   "when": "Three weeks before. Regulars like to hear a day early.",
+   "tip": "Print the full price, with wine and tip made clear. People book sooner when there's nothing left to ask.",
+   "sends": "you",
+   "brand": {
+    "name": "Bar Lucca",
+    "address": "77 Orchard Street, Providence, RI 02903",
+    "color": "#a82218"
+   }
+  },
+  {
+   "slug": "private-dining",
+   "name": "Private dining",
+   "useCase": "follow-up",
+   "industry": "food",
+   "industryLabel": "Restaurants and food",
+   "subject": "Your party of 18",
+   "alts": [
+    "The back room is free on your date",
+    "Three ways to feed 18 people"
+   ],
+   "preheader": "Saturday, May 22 is free. Here are three menus.",
+   "blurb": "Answer a party request with real options and prices.",
+   "when": "The same day they ask. They're usually asking three places at once.",
+   "tip": "Send two or three set choices with a price per person. It's far easier to answer than \"what did you have in mind?\"",
+   "sends": "you",
+   "brand": {
+    "name": "Bar Lucca",
+    "address": "77 Orchard Street, Providence, RI 02903",
+    "color": "#a82218"
+   }
+  },
+  {
+   "slug": "gift-cards",
+   "name": "Gift cards",
+   "useCase": "offers",
+   "industry": "food",
+   "industryLabel": "Restaurants and food",
+   "subject": "Give someone a night off cooking",
+   "alts": [
+    "Buy $100, and dessert is on us",
+    "The gift that comes with garlic bread"
+   ],
+   "preheader": "Spend $100 on a card and we'll add $20.",
+   "blurb": "Sell gift cards with a small extra for the giver.",
+   "when": "Early December, and the week before Mother's Day.",
+   "tip": "Add a little something for the buyer. They're the one reading, and they'd like a treat too.",
+   "sends": "you",
+   "brand": {
+    "name": "Bar Lucca",
+    "address": "77 Orchard Street, Providence, RI 02903",
+    "color": "#a82218"
+   }
+  },
+  {
+   "slug": "your-table-is-waiting",
+   "name": "Your table is waiting",
+   "useCase": "win-back",
+   "industry": "food",
+   "industryLabel": "Restaurants and food",
+   "subject": "Your table misses you",
+   "alts": [
+    "It's been a while since the carbonara",
+    "Come by for a plate of something"
+   ],
+   "preheader": "Come on a Tuesday and the first plate is on us.",
+   "blurb": "Bring back a regular who hasn't been in for a while.",
+   "when": "About two months after their last visit.",
+   "tip": "Invite them on your calmest night. You'll fill an empty table, and they'll get more of your time.",
+   "sends": "auto",
+   "brand": {
+    "name": "Bar Lucca",
+    "address": "77 Orchard Street, Providence, RI 02903",
+    "color": "#a82218"
+   }
+  },
+  {
+   "slug": "holiday-hours",
+   "name": "Holiday hours",
+   "useCase": "launches",
+   "industry": "food",
+   "industryLabel": "Restaurants and food",
+   "subject": "When we're open over the holidays",
+   "alts": [
+    "Our holiday hours",
+    "Christmas Eve, New Year and the days between"
+   ],
+   "preheader": "Open Christmas Eve until 9, closed on the 25th.",
+   "blurb": "Tell guests when you're open, at a glance.",
+   "when": "In the second week of December, when plans are being made.",
+   "tip": "List the closed days too. Someone will drive over on the 25th if you leave it out.",
+   "sends": "you",
+   "brand": {
+    "name": "Bar Lucca",
+    "address": "77 Orchard Street, Providence, RI 02903",
+    "color": "#a82218"
+   }
+  },
+  {
+   "slug": "estimate-follow-up",
+   "name": "Estimate follow-up",
+   "useCase": "follow-up",
+   "industry": "construction",
+   "industryLabel": "Construction and home services",
+   "subject": "Your kitchen estimate",
+   "alts": [
+    "Any questions about the estimate?",
+    "$18,400, and what's in it"
+   ],
+   "preheader": "$18,400, with every part listed.",
+   "blurb": "Follow up on an estimate by making it easy to understand.",
+   "when": "Three days after you send it. Many people are comparing, and few builders follow up.",
+   "tip": "Explain what could change the price. Surprises are what people fear most about building work.",
+   "sends": "you",
+   "brand": {
+    "name": "Tilden and Sons",
+    "address": "1200 Mason Road, Columbus, OH 43215",
+    "color": "#b04a00"
+   }
+  },
+  {
+   "slug": "your-job-is-booked",
+   "name": "Your job is booked",
+   "useCase": "bookings",
+   "industry": "construction",
+   "industryLabel": "Construction and home services",
+   "subject": "We start on April 19",
+   "alts": [
+    "You're on the calendar",
+    "Who's coming, and what to move first"
+   ],
+   "preheader": "Who's coming, when, and what to clear away.",
+   "blurb": "Confirm a job and help people get their home ready.",
+   "when": "As soon as the date is set, with a reminder two days before.",
+   "tip": "Warn people about the noisy and messy days. They can plan around almost anything they know about.",
+   "sends": "you",
+   "brand": {
+    "name": "Tilden and Sons",
+    "address": "1200 Mason Road, Columbus, OH 43215",
+    "color": "#b04a00"
+   }
+  },
+  {
+   "slug": "seasonal-tune-up",
+   "name": "Seasonal tune-up",
+   "useCase": "bookings",
+   "industry": "construction",
+   "industryLabel": "Construction and home services",
+   "subject": "Before the first cold night",
+   "alts": [
+    "An hour now can save your January",
+    "It's time to check the heating"
+   ],
+   "preheader": "A one-hour check of your heating, for $95.",
+   "blurb": "Bring back past customers for a yearly check.",
+   "when": "Early autumn for heating, and early spring for cooling and roofs.",
+   "tip": "Send it before the rush. In October you can offer any day they like, and by December you can't.",
+   "sends": "you",
+   "brand": {
+    "name": "Tilden and Sons",
+    "address": "1200 Mason Road, Columbus, OH 43215",
+    "color": "#b04a00"
+   }
+  },
+  {
+   "slug": "before-and-after",
+   "name": "Before and after",
+   "useCase": "newsletters",
+   "industry": "construction",
+   "industryLabel": "Construction and home services",
+   "subject": "The same kitchen, 11 days apart",
+   "alts": [
+    "Before and after: a kitchen in Clintonville",
+    "They moved one door and changed the rest"
+   ],
+   "preheader": "What it cost, and what we'd do again.",
+   "blurb": "Show off a finished job with the details people want.",
+   "when": "Once a month, with the best job you've finished lately.",
+   "tip": "Share the cost and how long it took. Other builders leave it out, and it's the first thing readers wonder.",
+   "sends": "you",
+   "brand": {
+    "name": "Tilden and Sons",
+    "address": "1200 Mason Road, Columbus, OH 43215",
+    "color": "#b04a00"
+   }
+  },
+  {
+   "slug": "job-finished",
+   "name": "Job finished, how did we do?",
+   "useCase": "thanks",
+   "industry": "construction",
+   "industryLabel": "Construction and home services",
+   "subject": "All done. How did we do?",
+   "alts": [
+    "Your kitchen's finished",
+    "Before we close the job"
+   ],
+   "preheader": "One question, and the papers to keep.",
+   "blurb": "Close a job, collect feedback and leave people cared for.",
+   "when": "Two or three days after you finish, once they've lived with it a little.",
+   "tip": "Ask about problems first. Fixing a sticky drawer this week is what earns you the good review next week.",
+   "sends": "auto",
+   "brand": {
+    "name": "Tilden and Sons",
+    "address": "1200 Mason Road, Columbus, OH 43215",
+    "color": "#b04a00"
+   }
+  },
+  {
+   "slug": "offer-for-your-neighborhood",
+   "name": "Offer for your neighborhood",
+   "useCase": "offers",
+   "industry": "construction",
+   "industryLabel": "Construction and home services",
+   "subject": "We're painting on your street in May",
+   "alts": [
+    "Your neighbors are getting $150 off",
+    "While our ladders are nearby"
+   ],
+   "preheader": "$150 off if we can do yours the same week.",
+   "blurb": "Fill a week by offering nearby homes a fair discount.",
+   "when": "Two to three weeks before you're working in the area.",
+   "tip": "Give the honest reason for the price. Less driving saves you money, and people like a deal that makes sense.",
+   "sends": "you",
+   "brand": {
+    "name": "Tilden and Sons",
+    "address": "1200 Mason Road, Columbus, OH 43215",
+    "color": "#b04a00"
+   }
+  }
+ ]
+}

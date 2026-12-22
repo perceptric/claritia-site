@@ -525,7 +525,11 @@
       "grid",
       "Start from a design that works",
       "Pick a ready-made email for a launch, a sale or a newsletter and make it yours.",
-      "gallery"
+      "gallery",
+      [
+       "See all email templates",
+       "/email-templates"
+      ]
      ],
      [
       "flow",

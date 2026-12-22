@@ -24,9 +24,62 @@
 	@app path_regexp ^/(visitors|accounts|people|contacts|leads|companies|objects|segments|journeys|pages|reports|sources|imports|warehouses|ask|settings|tests|blocks|map|runs|environments|schedules|approvals|insights|start)(/.*)?$
 	redir @app https://app.tryclaritia.com{uri} 301
 
-	# The email template pages are gone: their addresses go to the home page.
-	@emailtpl path_regexp ^/email-templates(/.*)?$
-	redir @emailtpl https://tryclaritia.com/ 301
+	# The email templates came back with new addresses (Dec 2026, tools/emails.py): each old one goes to its closest new
+	# page, and any other address under the gallery that has no page goes to the gallery.
+	map {path} {email_to} {
+		~^/email-templates/(application-received)/?$ /email-templates/follow-up/application-received/
+		~^/email-templates/(booking-prep)/?$ /email-templates/bookings/before-your-visit/
+		~^/email-templates/(case-study-letter|customer-story)/?$ /email-templates/newsletters/case-study/
+		~^/email-templates/(class-schedule|summer-schedule)/?$ /email-templates/launches/new-class-schedule/
+		~^/email-templates/(course-starts)/?$ /email-templates/welcome/course-starts-soon/
+		~^/email-templates/(event-followup)/?$ /email-templates/events/thanks-for-coming/
+		~^/email-templates/(event-reminder|event-tomorrow)/?$ /email-templates/events/event-reminder/
+		~^/email-templates/(event-survey|survey-invite)/?$ /email-templates/thanks/quick-survey/
+		~^/email-templates/(feature-launch)/?$ /email-templates/launches/new-feature/
+		~^/email-templates/(form-received-quote|form-thanks)/?$ /email-templates/follow-up/thanks-for-reaching-out/
+		~^/email-templates/(getting-started|first-week-check)/?$ /email-templates/welcome/getting-started/
+		~^/email-templates/(gift-cards)/?$ /email-templates/offers/gift-cards/
+		~^/email-templates/(holiday-hours|new-hours)/?$ /email-templates/launches/holiday-hours/
+		~^/email-templates/(intro-email)/?$ /email-templates/follow-up/introduction/
+		~^/email-templates/(meeting-confirmed)/?$ /email-templates/bookings/booking-confirmed/
+		~^/email-templates/(miss-you|winback)/?$ /email-templates/win-back/we-miss-you/
+		~^/email-templates/(new-year)/?$ /email-templates/win-back/new-year/
+		~^/email-templates/(newsletter|founder-letter|quarterly-letter)/?$ /email-templates/newsletters/monthly-newsletter/
+		~^/email-templates/(community-news|studio-news|moving-notice|new-location)/?$ /email-templates/newsletters/company-news/
+		~^/email-templates/(onboarding-step|profile-complete)/?$ /email-templates/welcome/finish-your-setup/
+		~^/email-templates/(open-house)/?$ /email-templates/events/open-house/
+		~^/email-templates/(order-confirmed)/?$ /email-templates/orders/thanks-for-your-order/
+		~^/email-templates/(pricing-change)/?$ /email-templates/launches/price-change/
+		~^/email-templates/(product-recap|release-notes|small-improvements)/?$ /email-templates/launches/product-update/
+		~^/email-templates/(proposal)/?$ /email-templates/follow-up/proposal-sent/
+		~^/email-templates/(quote-followup|quote-sent)/?$ /email-templates/follow-up/quote-follow-up/
+		~^/email-templates/(after-demo|plain-followup|still-thinking)/?$ /email-templates/follow-up/sales-follow-up/
+		~^/email-templates/(referral-ask)/?$ /email-templates/thanks/refer-a-friend/
+		~^/email-templates/(renewal-reminder)/?$ /email-templates/orders/renewal-coming-up/
+		~^/email-templates/(review-request)/?$ /email-templates/thanks/leave-a-review/
+		~^/email-templates/(roundup|digest)/?$ /email-templates/newsletters/link-roundup/
+		~^/email-templates/(seasonal-greeting)/?$ /email-templates/win-back/happy-holidays/
+		~^/email-templates/(trial-ending)/?$ /email-templates/follow-up/trial-ending/
+		~^/email-templates/(webinar-invite)/?$ /email-templates/events/webinar-invite/
+		~^/email-templates/(workshop-invite)/?$ /email-templates/events/workshop-invite/
+		~^/email-templates/(weekly-tips)/?$ /email-templates/newsletters/weekly-tips/
+		~^/email-templates/(welcome-client)/?$ /email-templates/welcome/welcome-new-client/
+		~^/email-templates/(welcome-patient)/?$ /email-templates/welcome/welcome-new-patient/
+		~^/email-templates/(welcome-subscriber|welcome-member)/?$ /email-templates/welcome/welcome/
+		default ""
+	}
+	@emailmoved expression `{email_to} != ""`
+	redir @emailmoved https://tryclaritia.com{email_to} 301
+	@emailgone {
+		path /email-templates/*
+		not path /email-templates/
+		not file {path} {path}/index.html
+	}
+	redir @emailgone https://tryclaritia.com/email-templates/ 302
+
+	# The emails' own HTML is for the previews and Copy HTML, so search engines skip it.
+	@emailhtml path /assets/email-templates/*.html
+	header @emailhtml X-Robots-Tag "noindex"
 
 	# The 19 small Platform pages became 5 (Dec 2026): each old address goes to the page that holds it now.
 	@plat_campaigns path /platform/calendar /platform/calendar/ /platform/approvals /platform/approvals/ /platform/brand-voice /platform/brand-voice/ /platform/results /platform/results/

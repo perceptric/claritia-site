@@ -253,10 +253,11 @@ def faq_ld(p: dict) -> str:
 
 
 def also(p: dict) -> str:
-    def card(ic: str, h: str, t: str, art: str = "") -> str:
-        """With a drawing from tools/ui_art.py when the card names one, or its icon."""
+    def card(ic: str, h: str, t: str, art: str = "", link=None) -> str:
+        """With a drawing from tools/ui_art.py when the card names one, or its icon. `link` is (words, address)."""
         top = ui_art.ART[art]() if art else f'<span class="pg-ic">{i(ic)}</span>'
-        return f'<div class="sp-box pg-box pr-also{" pr-also--art" if art else ""}">{top}<h3>{esc(h)}</h3><p>{esc(t)}</p></div>'
+        more = f'</p><p><a class="more" href="{link[1]}">{esc(link[0])}{i("arrow")}</a>' if link else ""
+        return f'<div class="sp-box pg-box pr-also{" pr-also--art" if art else ""}">{top}<h3>{esc(h)}</h3><p>{esc(t)}{more}</p></div>'
     cards = "".join(card(*a) for a in p["also"])
     if p.get("also_h"):
         also_h = f'{esc(p["also_h"][0])} <span class="sp-tone">{esc(p["also_h"][1])}</span>'

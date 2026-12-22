@@ -37,6 +37,7 @@ Flat plans by email volume, with forms, social and unlimited teammates on every 
 
 - [Home]({SITE}/): what Claritia does
 - [Form templates]({SITE}/templates): 1,000 free forms for 38 industries
+- [Email templates]({SITE}/email-templates): 112 free emails for 13 industries, to use in Claritia or copy as HTML
 - [Integrations]({SITE}/integrations): every tool Claritia connects to
 - [Blog]({SITE}/blog): guides and news
 - [App](https://app.tryclaritia.com): sign in and start

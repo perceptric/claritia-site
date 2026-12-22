@@ -5,7 +5,7 @@ import html, pathlib, re
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = "https://tryclaritia.com"
-SITE_CSS_V = 26
+SITE_CSS_V = 27
 SITE_JS_V = 17
 RC_V = 12
 # Claritia Visitors: counts page views and names the companies behind them (key for tryclaritia.com).

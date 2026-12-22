@@ -734,6 +734,14 @@ button.tabb { cursor: pointer; }
 .mlinks2 a { padding: 7px 8px; border-radius: var(--r-sm); font-size: 14px; line-height: 20px; color: var(--text); transition: background-color var(--fast) var(--ease); }
 .mlinks2 a:hover { background: var(--surface-3); color: var(--ink); }
 
+/* Templates menu: forms on the left, emails on the right */
+.nav__panel--tmpl { width: min(940px, calc(100vw - 48px)); padding: 12px; }
+.tmenu { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.tmenu__half { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.tmenu__half + .tmenu__half { margin-left: 12px; padding-left: 12px; border-left: 1px solid var(--line); }
+.tmenu .menu__item { align-items: center; padding: 8px; }
+.tmenu__cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px; }
+
 /* Wider than a phone menu: the menu links sit in the middle of the bar, and every menu opens centered under it. */
 @media (min-width: 901px) {
   .site-nav { position: absolute; left: 50%; transform: translateX(-50%); width: max-content; margin: 0; }
