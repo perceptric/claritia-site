@@ -1,113 +1,101 @@
-# Brief: "Best …" articles for the Claritia blog
+# Brief for Claritia blog articles
 
-Bottom-of-funnel comparison posts. A reader is choosing a tool this week. Each post ranks Claritia first and then gives
-an honest, useful look at the real alternatives, so the reader trusts it even if they pick something else.
+Each article helps someone who is choosing a tool this week. It gives them a clear answer, real numbers and a fair look at
+the other options, so they trust it even when they pick something else. The plan is 500 articles; most are bottom of funnel.
 
-## Where the file goes
+## What Claritia is (the position, December 2026)
 
-`blog/drafts/<slug>.md`, starting with these lines exactly (no other keys):
+**Claritia runs the whole campaign.** You type one line. It plans the campaign, writes the emails, the posts and the form,
+puts them on one calendar and waits for your yes. Price line: from $49 a month for the whole team, and you pay for the
+emails you send.
+
+Four messages, each with its proof:
+1. One line becomes a full campaign. (Pieces, tasks and dates on one calendar, results per piece.)
+2. Email, social and forms work together. (A form answer, a Shopify order or a Stripe payment starts an email workflow.)
+3. Nothing goes out without your yes. (Sending, scheduling and publishing wait for an owner.)
+4. You pay for what you send. (No contact limit, unlimited teammates, extra packs from $10.)
+
+Say plainly when someone else fits better: Klaviyo or Omnisend for texts and store flows; HubSpot when you need its CRM;
+Buffer or Metricool for TikTok, YouTube and Pinterest; Sprout Social or Hootsuite for listening; beehiiv for paid newsletters;
+Resend, Postmark or Amazon SES when you only need an API; MailerLite, Brevo or Kit when you need a lasting free plan.
+
+## Facts
+
+- Claritia's facts are in `pricing.md`, `tools/blog-facts.md` and the live pages under `/platform/`. Never add a feature.
+- Rivals' prices are in `tools/blog-facts.md`, with the day they were read and the page they came from. Say that day in the
+  article, link the page, and read the page again before publishing if the date is more than 30 days old.
+- **Never claim:** TikTok, YouTube, Pinterest or Threads posting; meeting booking; a CRM of our own; lead scoring; HIPAA;
+  abandoned-cart emails; blog writing; visitor tracking; a free plan; anything marked "soon" in pricing.md. Texts and WhatsApp
+  only work through the reader's own Twilio. From Claude or ChatGPT you can build forms, read answers, write emails and
+  check email results; campaigns and posts stay in Claritia.
+- No made-up customers, quotes, studies, test results or numbers. A Review needs a real trial account and our own
+  screenshots, so leave it until someone has one. If a fact can't be checked, leave it out.
+
+## The file
+
+`blog/drafts/<slug>.md` until it's published, then `blog/posts/<slug>.md`. Front matter:
 
 ```
----
-title: <the post's title, 60 to 70 characters, with the main search words near the front, plus "(2026)" at the end>
-description: <one or two sentences, 140 to 160 characters, for search results>
-category: <Forms | Workflows | Integrations>
-kind: <cover scene: form | responses | workflow | integration>
-date: <the date given in your task>
----
+title:        60 to 70 characters, main search words near the front
+description:  120 to 160 characters
+category:     Campaigns | AI | Email | Email API | Social | Forms | Workflows | Integrations
+kind:         the cover: email, social, campaign, price, versus, switch, form, workflow, integration, logic
+logos:        for price, versus and switch covers: /assets/logos/a.svg, /assets/logos/b.svg
+date:         the plan's date
 ```
 
-For an integration-kind post also add `logo: /assets/logos/<file>` and `name: <tool>` (only when told to).
+Besides text, posts can use: `##` to `####`, lists, tables, `> quotes`, images with an italic caption line under them, the
+banner (`> **[Try Claritia free](https://app.tryclaritia.com/signup)** to …`), charts and drawings:
 
-Markdown the blog supports: `##` and `###` headings, paragraphs, `-` and `1.` lists, `**bold**`, `*italic*`,
-`[links](/path)`, `> quotes`, and pipe tables (`| a | b |`, then `|---|---|`, then rows). Nothing else (no HTML, no
-images, no footnotes, no nested lists).
+```
+:::chart
+title: What Klaviyo's Email plan costs each month
+series: Klaviyo Email | Claritia        (leave out for one set of bars)
+pick: Claritia                          (one set of bars: the row to show in green)
+5,000 people: 100 | 59
+note: Klaviyo's price read on December 22, 2026.
+:::
 
-## Shape of each post (1,600 to 2,300 words)
+:::figure plan
+One line of caption.
+:::
+```
 
-1. A short opening (2 short paragraphs): who the post is for and what to look for. No "In today's fast-paced world".
-2. `## How we picked`: 4 to 6 plain criteria as a list.
-3. `## The quick comparison`: one pipe table, one row per tool: Tool, Best for, Free plan, Paid from (or "See their
-   pricing page"), and one stand-out column that fits the topic.
-4. `## 1. Claritia` then `## 2. <Tool>` … for 7 to 10 tools in all. Each tool section has: a 2 to 3 sentence summary,
-   `**Best for:**` one line, `**What stands out:**` a short list, `**Where it falls short:**` a short list (Claritia
-   gets one too, honest), `**Pricing:**` one line.
-5. `## How to choose` with 3 to 5 short scenarios ("If you … pick …").
-6. `## Questions` with 4 to 6 `###` questions and short answers (good for search snippets).
-7. A last short paragraph with a link to start: `[Start free](https://app.tryclaritia.com/signup)` and one or two
-   relevant site links.
+Drawings: plug (connect an AI agent), learn (reads your site), plan (a campaign plan), attract, collect, nurture, measure, envelope.
+Pictures: `assets/blog/ui/ui-*.webp` are Claritia's own panels (say "sample data" in the caption);
+`assets/blog/tools/*.webp` are tools' home pages. Take new ones with `node tools/blog-shots.mjs`. Don't use `ui-meetings-*`,
+`ui-routing-*`, `ui-forms-app`, `ui-forms-preview`, `ui-forms-tia` or `ui-forms-submissions` (they show removed features).
 
-## Writing rules (strict)
+## Shape
 
-- Plain words, 9th grade reading level. Active voice.
-- Warm, friendly and helpful, like an expert helping a smart beginner. The reader should feel welcome and respected,
-  and never lectured or rushed.
-- Use contractions (you're, it's, don't). Mix short and longer sentences, so the writing flows and explains why.
-- Give every tip a reason in the same or next sentence: "Put easy questions first, so people build momentum before
-  the harder ones." Never write two or more bare commands in a row ("Start easy. Keep it short.").
-- Offer advice gently with "try", "it helps to", "a good rule is" or "you'll usually want". Keep firm wording for
-  steps that truly must happen.
-- Keep linking words such as "so", "that way", "for example" and "here's why". Cut stiff ones such as "Furthermore"
-  and "Moreover".
-- Keep honest hedges ("usually", "often", "in most cases") when they're true.
-- Say kindly when a step is tricky or slow, and describe mistakes with care ("It's easy to…", "A common slip is…").
-- Open with what the reader will gain. End with one helpful next step and a friendly closing line.
-- Before you finish, reread the post as a new reader. Rewrite any line that sounds cold, bossy or scolding.
-- Never write "not X, but Y", "not X, Y" or "X, not Y" constructions. Never use lists or phrases of exactly three
-  items in a row for rhythm ("fast, simple and cheap"); two or four items are fine when they're real.
-- Never use the word "quietly". No hype words: "game-changer", "seamless", "robust", "revolutionize", "unlock",
-  "supercharge", "leverage", "elevate", "in today's". No emoji. No exclamation marks.
-- Professional and fair about rivals. No negative words about people. Say what each tool does well.
-- Second person ("you"). No first-person stories, no made-up customers, numbers, quotes, studies or survey results.
+Every article: a short opening that answers the question, the banner, `## Main points`, then the body, `## Questions` with
+4 to 6 real questions, and `## Get started`. Write as long as the subject needs, usually 1,400 to 2,600 words. Add the thing
+nobody else has: a price worked out at real list sizes, a chart, a copy-and-paste email, a checklist from our own product.
 
-## Facts: Claritia (use only these; never add features)
+- **Pricing:** the answer in one line, a table of plans, a chart by list size, what the bill counts, costs people miss, how
+  to pay less (including staying), when it's worth it, then Claritia at the same sizes.
+- **Comparison (A vs B):** a winner for each kind of reader near the top, one table, then price, email, automation and so on
+  with a clear call in each. Claritia comes last as a third option, in one section.
+- **Alternatives and best of:** how we picked, one table, then each tool with a picture, what it does well, where it falls
+  short and its price. Claritia is first and gets an honest "where it falls short" too.
+- **Switching:** what moves and what doesn't, the steps in order, a test before the first big send, when to stay.
+- **Hub and industry guides:** teach the job first. Claritia appears where it does a step.
 
-- One platform for email, social, forms and campaigns. Claritia plans campaigns and drafts emails, social
-  posts, forms and landing pages in your brand voice. Sending, scheduling and publishing wait for an owner to approve.
-- Forms: unlimited forms on every plan, one question at a time or multi-page, 15 field types, file uploads,
-  conditional logic and page skips, calculations and formulas, hidden fields (UTM tags, page, referrer), pre-fill from
-  the link, thank-you screen, 18 styles, 1,000 form templates, share by link, embed with one script tag, popup, QR code.
-  Starter adds e-signatures, Stripe payments, PayPal and Square, redirect on completion, custom brand. Pro adds
-  follow-up emails from your own domain and no Claritia branding. Business adds partial answers, drop-off by
-  question, your own domain for forms.
-- Claritia builds a form from one plain sentence, or reads your website to build one, and adds or fixes questions.
-- Follow-up: each submission can start an email workflow. Workflows start from a form, a link click, a new person on a
-  list, an app event, a Stripe payment or a Shopify order. Steps: emails, waits, branches on answers or clicks, A/B
-  splits, Slack, Microsoft Teams or Discord messages, webhooks. Workflow emails a month: Free 1,000, Starter 10,000,
-  Pro 50,000, Business 200,000.
-- Sending each lead to a person: on Pro and above, a lead can go to the right person by its answers or past answers,
-  with a log of why. (Say this in words only. No routing screenshots.)
-- CRMs: HubSpot (two-way), Pipedrive, Attio, Close, Zoho CRM, Dynamics 365, GoHighLevel, Freshsales, Copper, Keap,
-  monday CRM on Starter and above; Salesforce (two-way) on Business. 12 CRMs in all.
-- Other connections (Starter+): Slack, Teams, Discord, Google Sheets, Airtable, Notion, Excel Online, PostgreSQL,
-  MySQL, Mailchimp, Klaviyo, ActiveCampaign, Brevo, Kit, MailerLite, Google Docs, DocuSign, PandaDoc, file storage,
-  Segment, PostHog, Mixpanel, Amplitude. Answers from Typeform, Tally and Webflow forms can come in.
-- Every plan: webhooks, CSV export, embeds on WordPress, Webflow, Framer, Shopify and Squarespace, Google Analytics,
-  Google Tag Manager, Meta Pixel and Google Ads tags, Google Forms import, Cloudflare spam protection, honeypot, rate
-  limit, disposable email blocking. Forms send view, start and lead events to Google Analytics 4.
-- Email and lists: move lists from Mailchimp, Kit or beehiiv; import files up to 1,000,000 rows; list cleaning;
-  link tracking with UTM tags; A/B tests on email.
-- Social: posts for LinkedIn, Instagram, X and Facebook, a calendar, one inbox for comments, analytics.
-- Prices per seat a month (monthly / yearly): Free $0 (1 seat, 250 submissions, 100 AI credits); Starter $15 / $12
-  (2,000 submissions, 500 credits); Pro $39 / $31 (5,000 submissions, 2,000 credits); Business $79 / $63 (unlimited
-  submissions, 5,000 credits, chat help). Every teammate is a seat.
-- Claritia has NO: meeting booking, calendars, lead scoring, enrichment, visitor company naming, its own CRM,
-  routing screens.
+Each article must stand on its own. Never copy a paragraph from another article; the checker looks for repeats.
 
-## Facts: other tools
+## Voice
 
-Check every rival's price and plan facts on the vendor's own pricing page (use web search and fetch) before you write
-them. If you can't confirm a price there, write "See their pricing page" instead of a number. Never guess. Known
-notes to verify, from November 2026 research:
-- Typeform: Basic $28, Plus $56, Business $91 a month billed yearly; response caps by plan; low free cap.
-- Fillout: free plan with 1,000 responses; Starter $15, Pro $40, Business $75 a month.
-- Jotform: free 5 forms and 100 submissions; Bronze $34, Silver $39, Gold $99 a month billed yearly; one user.
-- Calendly: free has 1 event type; Standard $10 to $12; Teams $16 a seat yearly, $20 monthly.
-- Cal.com: free for 1 user with unlimited event types; Teams $12 a user yearly.
-- Chili Piper: Growth from $15,000 a year with 15 seats.
-- Default: Growth from $12,000 a year.
-- RevenueHero: Essentials $79 plus $25 a seat yearly.
-- OnceHub, HubSpot, Google Forms, Microsoft Forms, Tally, Paperform, Zoho Forms, WPForms, Gravity Forms, Acuity,
-  SavvyCal, Zcal, TidyCal, Microsoft Bookings, YouCanBookMe, LeanData, Distribution Engine: verify everything.
+- Plain words, 9th grade level, "you", contractions, active voice. Explain a term the first time it shows up.
+- Warm and helpful. Give each tip its reason. Offer advice with "try", "it helps to" or "a good rule is".
+- Mix short and long sentences. Never two or more bare commands in a row.
+- Keep honest hedges ("usually", "in most cases"). Say kindly when a step is slow or tricky.
+- Fair to every tool. Say what each does well.
+- Avoid "not X, but Y", "not X, Y" and "X, not Y". Avoid groups of three for rhythm. No "quietly", "simply", "obviously", no
+  hype (unlock, leverage, seamless, robust, supercharge, game-changer, delve), no emoji, no exclamation marks, no em dashes.
+- End with a helpful next step and a friendly last line.
 
-When done, report each file's slug, word count, and any rival facts you couldn't confirm.
+## Order of work
+
+1. Read this file, the facts and one finished article of the same type.
+2. Write the draft. 3. Cut AI habits (no-ai-slop). 4. Warm it up last (warm-tone).
+5. `python3 tools/blog-check.py <slug>` until it's clean, then `python3 tools/blog.py --drafts` and look at the page.

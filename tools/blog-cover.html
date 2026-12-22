@@ -1,10 +1,11 @@
 <!doctype html>
 <!-- The blog's cover template (1200 x 630, the size link previews use). Pure visuals, no words: an app window with
      floating pieces around it (notifications, charts, people, a cursor) on a color set by the post's category.
-     tools/blog-cover.mjs fills it from JSON in the address's hash: {title, category, kind, logo, name}.
+     tools/blog-cover.mjs fills it from JSON in the address's hash: {title, category, kind, logo, name, logos}.
      Colors: Forms green (mint when the title says "Alternatives"), Scheduling blue, Routing black, Workflows orange,
-     Integrations mint.
-     Kinds (the scene): form, meeting, workflow, integration, route, robin, logic (responses draws route).
+     Integrations mint, Email blue, Social rose, AI and Email API black, Campaigns green.
+     Kinds (the scene): form, meeting, workflow, integration, route, robin, logic (responses draws route),
+     email, social, campaign, and three that show the tools' logos: price, versus, switch.
      Small details (which slot is booked, chart heights, event spots) come from the title, so each cover differs and a
      post's cover never changes when it's drawn again. -->
 <html lang="en">
@@ -59,11 +60,12 @@
     mint:       { bg: "#e3f4ec", glow: "#f3fbf7", deep: "#c9eadb", accent: "#0c8c5e", soft: "rgba(12,140,94,.12)",   line: "rgba(12,140,94,.45)" },
     scheduling: { bg: "#e2effd", glow: "#f4f9ff", deep: "#c7dcf7", accent: "#1e4f9a", soft: "rgba(30,79,154,.11)",   line: "rgba(30,79,154,.45)" },
     routing:    { bg: "#101412", glow: "#1c2a23", deep: "#0a0d0b", accent: "#3ee08f", soft: "rgba(255,255,255,.07)", line: "rgba(255,255,255,.35)" },
+    rose:       { bg: "#fde4ee", glow: "#fff5f9", deep: "#f8c8da", accent: "#c02a63", soft: "rgba(192,42,99,.10)", line: "rgba(192,42,99,.42)" },
     followup:   { bg: "#ffe9cc", glow: "#fff6ea", deep: "#fbd3a6", accent: "#c2410c", soft: "rgba(194,65,12,.11)",   line: "rgba(194,65,12,.45)" },
   };
   const cat = (D.category || "").toLowerCase();
   const themeName = cat === "scheduling" ? "scheduling" : cat === "routing" ? "routing" : cat === "workflows" ? "followup"
-    : cat === "integrations" ? "mint" : /alternative/i.test(D.title || "") ? "mint" : "forms";
+    : cat === "email" ? "scheduling" : cat === "social" ? "rose" : cat === "ai" || cat === "email api" ? "routing" : cat === "integrations" ? "mint" : /alternative/i.test(D.title || "") ? "mint" : "forms";
   const T = THEMES[themeName];
   for (const [k, v] of Object.entries(T)) document.getElementById("cover").style.setProperty("--" + k, v);
 
@@ -253,6 +255,78 @@
       + card(400, 230, 370, 0, -1.5, 15, `<div style="padding:28px">${bar("60%", "#d4d4d4", 18)}<div style="margin-top:10px">${bar("40%", "#efefef", 12)}</div><div style="display:flex;flex-direction:column;gap:14px;margin-top:22px">${opts}</div></div>`)
       + ys.map((y, i) => node(960, y, 380, ...outs[i], i === sel)).join("")
       + ok(1418, ys[sel] + 32, 56) + chips(110, 600, -3) + cursor(700, 340 + sel * 72);
+  };
+
+  // Email: a letter being written, the people it goes to and the result.
+  scenes.email = () => {
+    const win = pick(2);
+    const v = (i) => `<div style="flex:1;padding:16px;border-radius:18px;${i === win ? "box-shadow:inset 0 0 0 3px #0c8c5e;background:#f7fcf9" : "box-shadow:inset 0 0 0 2px #f0f0f0"}">${bar("70%", "#dcdcdc", 14)}
+      <div style="height:16px;border-radius:99px;background:#f0f0f0;margin-top:16px"><div style="width:${i === win ? 78 : 46}%;height:100%;border-radius:99px;background:${i === win ? C.green : "#cfcfcf"}"></div></div></div>`;
+    return card(150, 150, 400, 0, -3, 12, `<div style="padding:28px"><div class="row" style="justify-content:space-between">${people(4, 60)}${bar(70, C.bsoft, 32)}</div>
+        ${[0, 1, 2].map((i) => `<div class="row" style="margin-top:22px">${av(...PEOPLE[(i + 2) % 5], 54)}<div style="flex:1;display:flex;flex-direction:column;gap:10px">${bar(["72%", "60%", "80%"][i], "#dcdcdc", 14)}${bar("40%", "#efefef", 10)}</div></div>`).join("")}</div>`)
+      + card(500, 90, 640, 660, 1.2, 14, `${chrome}<div style="padding:32px 44px"><div class="row" style="justify-content:center">${bar(150, "#dcdcdc", 18)}</div>
+        <div style="height:220px;border-radius:20px;margin-top:26px;background:linear-gradient(140deg,var(--glow),var(--deep));display:grid;place-items:center;box-shadow:inset 0 0 0 2px rgba(0,0,0,.05)">${ic("mail", "#fff", "var(--accent)", 110)}</div>
+        <div class="row" style="justify-content:center;margin-top:30px">${bar("62%", "#cfcfcf", 22)}</div><div class="row" style="justify-content:center;margin-top:16px">${bar("78%", "#ededed", 14)}</div><div class="row" style="justify-content:center;margin-top:12px">${bar("56%", "#ededed", 14)}</div>
+        <div class="row" style="justify-content:center;margin-top:30px"><div class="btn" style="width:230px;height:66px"></div></div></div>`)
+      + card(1080, 430, 400, 0, 3, 18, `<div style="padding:26px"><div class="row" style="justify-content:space-between">${bar(120, "#d9d9d9", 16)}${bar(60, C.gsoft, 28)}</div><div class="row" style="margin-top:20px">${v(0)}${v(1)}</div></div>`)
+      + spark(1130, 110, 4) + toast(170, 640, -2, "mail", C.green, C.gsoft) + cursor(860, 690);
+  };
+
+  // Social: one idea as four posts, each with its own picture, and a calendar that fills up.
+  scenes.social = () => {
+    const tint = [[C.blue, C.bsoft], [C.pink, C.ksoft], ["#111", "#efefef"], [C.green, C.gsoft]], on = pick(4);
+    const post = (i, x, y, r) => card(x, y, 330, 0, r, 12 + i, `<div style="padding:22px"><div class="row">${av(...PEOPLE[i], 52)}<div style="flex:1;display:flex;flex-direction:column;gap:9px">${bar("62%", "#d9d9d9", 14)}${bar("38%", "#efefef", 10)}</div>${bar(30, tint[i][0], 30)}</div>
+        <div style="height:150px;border-radius:16px;margin-top:18px;background:${tint[i][1]};display:grid;place-items:center">${ic(["spark", "video", "chat", "bell"][i], tint[i][0], "#fff", 72)}</div>
+        <div style="margin-top:18px">${bar("90%", "#ececec", 12)}</div><div style="margin-top:10px">${bar("64%", "#ececec", 12)}</div></div>`) + (i === on ? ok(x + 288, y - 20, 58) : "");
+    const days = Array.from({ length: 21 }, (_, i) => { const f = (i * 7 + pick(5)) % 5 < 2; return `<span style="height:56px;border-radius:12px;background:${f ? tint[i % 4][1] : "#f6f6f6"};display:grid;place-items:center">${f ? `<b style="width:20px;height:20px;border-radius:7px;background:${tint[i % 4][0]}"></b>` : ""}</span>`; }).join("");
+    return card(540, 220, 560, 0, 0, 20, `${chrome}<div style="padding:28px"><div class="row" style="justify-content:space-between">${bar(150, "#d4d4d4", 20)}${bar(90, C.gsoft, 34)}</div><div style="display:grid;grid-template-columns:repeat(7,1fr);gap:10px;margin-top:24px">${days}</div></div>`)
+      + post(0, 130, 80, -4) + post(1, 1130, 60, 4) + post(2, 170, 450, 3) + post(3, 1160, 440, -3) + toast(620, 660, 1.5, "chat", C.purple, C.psoft) + cursor(1010, 560);
+  };
+
+  // Campaign: one line at the top, and the pieces it turned into on a calendar.
+  scenes.campaign = () => {
+    const kinds = [["mail", C.green, C.gsoft], ["chat", C.blue, C.bsoft], ["form", C.orange, C.osoft], ["spark", C.pink, C.ksoft], ["mail", C.green, C.gsoft], ["video", C.purple, C.psoft]];
+    const at = [[0, 0], [1, 1], [2, 0], [3, 1], [4, 0], [4, 1]], live = pick(6);
+    const cell = 212;
+    const pieces = kinds.map(([k, c, bg], i) => { const [d, r] = at[i], x = 270 + d * cell, y = 380 + r * 165;
+      return card(x, y, cell - 20, 142, i % 2 ? 1.2 : -1.2, 16, `<div style="padding:18px">${ic(k, c, bg, 52)}<div style="margin-top:16px">${bar("86%", "#dcdcdc", 13)}</div></div>`, i === live ? "box-shadow:0 0 0 5px #0c8c5e,0 24px 60px -10px rgba(0,0,0,.35)" : "border-radius:22px") + (i === live ? ok(x + cell - 52, y - 20, 50) : ""); }).join("");
+    return card(330, 92, 940, 116, 0, 20, `<div class="row" style="height:100%;padding:0 24px 0 30px">${ic("spark", C.green, C.gsoft, 64)}${bar("56%", "#cfcfcf", 20)}<div class="btn" style="margin-left:auto;width:150px;height:66px"></div></div>`, "border-radius:34px")
+      + `<svg class="wires" width="1600" height="840">${[0, 1, 2, 3, 4].map((d) => `<path d="M800 208 C 800 280, ${366 + d * cell} 240, ${366 + d * cell} 320" stroke="var(--line)" stroke-width="5" fill="none" stroke-linecap="round" stroke-dasharray="2 14"/>`).join("")}</svg>`
+      + card(230, 300, 1140, 450, 0, 10, `<div style="display:grid;grid-template-columns:repeat(5,1fr);height:100%;padding:0 30px">${[0, 1, 2, 3, 4].map((d) => `<div style="padding:24px 14px;${d ? "border-left:2px solid #f3f3f3" : ""}">${bar(54, "#e2e2e2", 14)}</div>`).join("")}</div>`)
+      + pieces + cursor(1240, 150);
+  };
+
+  // The three below show real logos (D.logos), each on its own white tile.
+  const L = D.logos || [];
+  const tile = (src, x, y, s, rot = 0, z = 20, extra = "") => card(x, y, s, s, rot, z, `<div style="display:grid;place-items:center;height:100%"><img src="${src}" style="max-width:58%;max-height:58%;object-fit:contain;border-radius:12px"></div>`, "border-radius:" + Math.round(s * .2) + "px;" + extra);
+  const HOME = '<svg viewBox="0 0 48 48" width="58%" height="58%"><rect width="48" height="48" rx="13" fill="#0C8C5E"/><rect x="9" y="10" width="13" height="7" rx="3.5" fill="#fff" fill-opacity=".32"/><rect x="26" y="10" width="13" height="7" rx="3.5" fill="#fff" fill-opacity=".32"/><rect x="9" y="20.5" width="13" height="7" rx="3.5" fill="#fff" fill-opacity=".32"/><rect x="26" y="20.5" width="13" height="7" rx="3.5" fill="#fff"/><rect x="9" y="31" width="13" height="7" rx="3.5" fill="#fff" fill-opacity=".32"/><rect x="26" y="31" width="13" height="7" rx="3.5" fill="#fff" fill-opacity=".32"/></svg>';
+
+  // Price: bars that climb with the size of the list.
+  scenes.price = () => {
+    const n = 7; let h = 70;
+    const bars = Array.from({ length: n }, (_, i) => { h += 26 + rnd() * 48; const last = i === n - 1;
+      return `<div style="flex:1;height:${Math.min(400, h)}px;border-radius:14px 14px 0 0;background:${last ? "var(--accent)" : "#e4ebe7"}"></div>`; }).join("");
+    const plan = (x, y, r, z, on) => card(x, y, 300, 0, r, z, `<div style="padding:26px">${bar("46%", "#d4d4d4", 18)}<div style="margin-top:20px">${bar("70%", on ? "var(--accent)" : "#c9c9c9", 38)}</div>${[0, 1, 2].map((i) => `<div class="row" style="gap:12px;margin-top:18px"><span class="ic" style="width:26px;height:26px;border-radius:50%;background:${C.green}"><svg viewBox="0 0 20 20" style="width:15px;height:15px"><path d="M4 10.5l4 4 8-9" stroke="#fff" stroke-width="3"/></svg></span>${bar(["70%", "55%", "62%"][i], "#ececec", 12)}</div>`).join("")}<div class="btn" style="height:58px;margin-top:26px;background:${on ? "var(--accent)" : "#f0f0f0"}"></div></div>`);
+    return card(420, 130, 760, 590, 0, 10, `${chrome}<div style="padding:30px 44px 0"><div class="row" style="justify-content:space-between">${bar(200, "#d4d4d4", 20)}${bar(110, "#f1f1f1", 36)}</div></div><div style="position:absolute;left:44px;right:44px;bottom:0;display:flex;align-items:flex-end;gap:18px;height:420px">${bars}</div>`)
+      + plan(150, 330, -4, 16, false) + plan(1150, 260, 4, 16, true) + (L[0] ? tile(L[0], 270, 90, 210, -5, 24) : "") + cursor(1300, 640);
+  };
+
+  // Versus: two tools face to face, each with its strong side.
+  scenes.versus = () => {
+    const col = (x, i, rot) => card(x, 170, 520, 540, rot, 12, `<div style="padding:200px 48px 0">${[0, 1, 2, 3].map((k) => { const w = 34 + Math.round(rnd() * 58); return `<div class="row" style="margin-top:28px">${bar(110, "#e6e6e6", 14)}<div style="flex:1;height:16px;border-radius:99px;background:#f2f2f2"><div style="width:${w}%;height:100%;border-radius:99px;background:${i ? C.green : C.blue}"></div></div></div>`; }).join("")}</div>`)
+      + (L[i] ? tile(L[i], x + 150, 80, 220, rot, 20) : "");
+    return col(200, 0, -2.5) + col(880, 1, 2.5)
+      + `<div style="position:absolute;left:730px;top:360px;width:140px;height:140px;border-radius:50%;background:var(--accent);z-index:30;box-shadow:0 0 0 14px rgba(255,255,255,.55),0 20px 50px rgba(0,0,0,.25);display:grid;place-items:center">${ic("branch", themeName === "routing" ? "#101412" : "#fff", "transparent", 96)}</div>`
+      + cursor(1330, 640);
+  };
+
+  // Switch: people cross from the old tool to Claritia.
+  scenes.switch = () => {
+    const ys = [250, 420, 590];
+    const wires = ys.map((y, i) => `<path d="M420 420 C 600 ${y}, 1000 ${y}, 1180 420" stroke="${i === 1 ? "var(--accent)" : "var(--line)"}" stroke-width="${i === 1 ? 8 : 5}" fill="none" stroke-linecap="round" ${i === 1 ? "" : 'stroke-dasharray="2 16"'}/>`).join("");
+    const who = [[620, 270, 0], [860, 250, 3], [560, 440, 1], [800, 400, 2], [1000, 430, 4], [690, 560, 3], [920, 570, 0]].map(([x, y, p], i) => card(x - 100, y - 42, 210, 84, (i % 2 ? 2 : -2), 14 + i, `<div class="row" style="height:100%;padding:0 16px;gap:12px">${av(...PEOPLE[p], 52)}${bar("50%", "#dcdcdc", 14)}</div>`, "border-radius:99px")).join("");
+    return `<svg class="wires" width="1600" height="840">${wires}</svg>` + (L[0] ? tile(L[0], 170, 280, 280, -4, 20) : "")
+      + card(1150, 270, 300, 300, 3, 20, `<div style="display:grid;place-items:center;height:100%">${HOME}</div>`, "border-radius:60px;box-shadow:0 0 0 18px rgba(255,255,255,.35),0 30px 80px -10px rgba(0,0,0,.3)") + ok(1408, 250, 72) + who + cursor(1330, 520);
   };
 
   const kind = D.kind || "form";

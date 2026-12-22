@@ -141,3 +141,32 @@
   .bl-toc a, .bl-toc__mark, .bl-progress { transition: none; }
   .bl-toc a:hover { transform: none; }
 }
+
+/* Drawings (:::figure in a post): the site's own Hairline figures, on their green card. */
+.bl-fig { margin: 36px 0; padding: 20px 24px 22px; border-radius: var(--r-lg); background: var(--green-50, #f2faf6); box-shadow: 0 0 0 1px var(--green-200, #c9eadb); }
+.bl-fig .rc-fig { max-width: 420px; margin: 0 auto; }
+.bl-fig figcaption, .bl-chart figcaption { margin-top: 14px; font-size: 14px; line-height: 1.5; color: var(--meta); text-wrap: pretty; }
+.bl-fig figcaption { text-align: center; }
+
+/* Charts (:::chart in a post): bars in HTML, so the words keep their size on a phone. */
+.bl-chart { margin: 36px 0; padding: 24px 26px; border-radius: var(--r-lg); background: var(--surface); box-shadow: var(--sh-rest); }
+.bl-body .bl-chart__t { margin: 0 0 16px; font-size: 17px; line-height: 1.35; font-weight: 500; letter-spacing: -0.01em; color: var(--ink); }
+.bl-chart__key { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: -4px 0 14px; font-size: 14px; color: var(--body); }
+.bl-chart__key span { display: inline-flex; align-items: center; gap: 8px; }
+.bl-chart__key i { width: 10px; height: 10px; border-radius: 3px; }
+.bl-chart__row { display: grid; grid-template-columns: minmax(96px, 25%) minmax(0, 1fr); gap: 16px; align-items: center; padding: 7px 0; font-size: 15px; line-height: 1.35; }
+.bl-chart__row + .bl-chart__row { border-top: 1px solid var(--line); }
+.bl-chart__l { color: var(--text); }
+.bl-chart__b { display: grid; gap: 2px; }
+.bl-bar { display: flex; align-items: center; gap: 10px; min-height: 20px; padding-right: 64px; }
+.bl-bar i { flex: none; height: 16px; border-radius: 0 4px 4px 0; }
+.bl-bar b { font-weight: 500; font-size: 14px; color: var(--ink); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.bl-bar--none b { font-weight: 400; color: var(--meta); }
+.bl-bar--s1 i, .bl-chart__key .s1 { background: #0c8c5e; }
+.bl-bar--s2 i, .bl-chart__key .s2 { background: #2f6fdf; }
+.bl-bar--s3 i, .bl-chart__key .s3 { background: #c2410c; }
+.bl-bar--s0 i { background: #c3ccc7; }
+@media (max-width: 560px) {
+  .bl-chart { padding: 20px 18px; }
+  .bl-chart__row { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+}

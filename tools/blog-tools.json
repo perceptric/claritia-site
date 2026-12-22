@@ -1,0 +1,246 @@
+{
+  "mailchimp": {
+    "name": "Mailchimp",
+    "home": "https://mailchimp.com/",
+    "pricing": "https://mailchimp.com/pricing/marketing/",
+    "wait": 9000
+  },
+  "klaviyo": {
+    "name": "Klaviyo",
+    "home": "https://www.klaviyo.com/",
+    "pricing": "https://www.klaviyo.com/pricing"
+  },
+  "hubspot": {
+    "name": "HubSpot",
+    "home": "https://www.hubspot.com/products/marketing",
+    "pricing": "https://www.hubspot.com/pricing/marketing"
+  },
+  "activecampaign": {
+    "name": "ActiveCampaign",
+    "home": "https://www.activecampaign.com/",
+    "pricing": "https://www.activecampaign.com/pricing"
+  },
+  "constant-contact": {
+    "name": "Constant Contact",
+    "home": "https://www.constantcontact.com/",
+    "pricing": "https://www.constantcontact.com/pricing",
+    "shot": false
+  },
+  "kit": {
+    "name": "Kit",
+    "home": "https://kit.com/",
+    "pricing": "https://kit.com/pricing",
+    "shot": false
+  },
+  "brevo": {
+    "name": "Brevo",
+    "home": "https://www.brevo.com/",
+    "pricing": "https://www.brevo.com/pricing/"
+  },
+  "mailerlite": {
+    "name": "MailerLite",
+    "home": "https://www.mailerlite.com/",
+    "pricing": "https://www.mailerlite.com/pricing"
+  },
+  "beehiiv": {
+    "name": "beehiiv",
+    "home": "https://www.beehiiv.com/",
+    "pricing": "https://www.beehiiv.com/pricing"
+  },
+  "flodesk": {
+    "name": "Flodesk",
+    "home": "https://flodesk.com/",
+    "pricing": "https://flodesk.com/pricing"
+  },
+  "resend": {
+    "name": "Resend",
+    "home": "https://resend.com/",
+    "pricing": "https://resend.com/pricing"
+  },
+  "sendgrid": {
+    "name": "SendGrid",
+    "home": "https://sendgrid.com/en-us",
+    "pricing": "https://sendgrid.com/en-us/pricing"
+  },
+  "postmark": {
+    "name": "Postmark",
+    "home": "https://postmarkapp.com/",
+    "pricing": "https://postmarkapp.com/pricing"
+  },
+  "mailgun": {
+    "name": "Mailgun",
+    "home": "https://www.mailgun.com/",
+    "pricing": "https://www.mailgun.com/pricing/"
+  },
+  "amazon-ses": {
+    "name": "Amazon SES",
+    "home": "https://aws.amazon.com/ses/",
+    "pricing": "https://aws.amazon.com/ses/pricing/"
+  },
+  "loops": {
+    "name": "Loops",
+    "home": "https://loops.so/",
+    "pricing": "https://loops.so/pricing"
+  },
+  "customer-io": {
+    "name": "Customer.io",
+    "home": "https://customer.io/",
+    "pricing": "https://customer.io/pricing"
+  },
+  "omnisend": {
+    "name": "Omnisend",
+    "home": "https://www.omnisend.com/",
+    "pricing": "https://www.omnisend.com/pricing/",
+    "shot": false
+  },
+  "getresponse": {
+    "name": "GetResponse",
+    "home": "https://www.getresponse.com/",
+    "pricing": "https://www.getresponse.com/pricing"
+  },
+  "aweber": {
+    "name": "AWeber",
+    "home": "https://www.aweber.com/",
+    "pricing": "https://www.aweber.com/pricing.htm"
+  },
+  "moosend": {
+    "name": "Moosend",
+    "home": "https://moosend.com/",
+    "pricing": "https://moosend.com/pricing/"
+  },
+  "campaign-monitor": {
+    "name": "Campaign Monitor",
+    "home": "https://www.campaignmonitor.com/",
+    "pricing": "https://www.campaignmonitor.com/pricing/"
+  },
+  "drip": {
+    "name": "Drip",
+    "home": "https://www.drip.com/",
+    "pricing": "https://www.drip.com/pricing",
+    "shot": false
+  },
+  "gohighlevel": {
+    "name": "GoHighLevel",
+    "home": "https://www.gohighlevel.com/",
+    "pricing": "https://www.gohighlevel.com/pricing",
+    "shot": false
+  },
+  "buffer": {
+    "name": "Buffer",
+    "home": "https://buffer.com/",
+    "pricing": "https://buffer.com/pricing"
+  },
+  "hootsuite": {
+    "name": "Hootsuite",
+    "home": "https://www.hootsuite.com/",
+    "pricing": "https://www.hootsuite.com/plans",
+    "wait": 9000
+  },
+  "later": {
+    "name": "Later",
+    "home": "https://later.com/",
+    "pricing": "https://later.com/pricing/"
+  },
+  "sprout-social": {
+    "name": "Sprout Social",
+    "home": "https://sproutsocial.com/",
+    "pricing": "https://sproutsocial.com/pricing/"
+  },
+  "metricool": {
+    "name": "Metricool",
+    "home": "https://metricool.com/",
+    "pricing": "https://metricool.com/pricing/"
+  },
+  "socialbee": {
+    "name": "SocialBee",
+    "home": "https://socialbee.com/",
+    "pricing": "https://socialbee.com/pricing/"
+  },
+  "publer": {
+    "name": "Publer",
+    "home": "https://publer.com/",
+    "pricing": "https://publer.com/plans"
+  },
+  "planable": {
+    "name": "Planable",
+    "home": "https://planable.io/",
+    "pricing": "https://planable.io/pricing/"
+  },
+  "agorapulse": {
+    "name": "Agorapulse",
+    "home": "https://www.agorapulse.com/",
+    "pricing": "https://www.agorapulse.com/pricing/"
+  },
+  "sendible": {
+    "name": "Sendible",
+    "home": "https://www.sendible.com/",
+    "pricing": "https://www.sendible.com/pricing"
+  },
+  "loomly": {
+    "name": "Loomly",
+    "home": "https://www.loomly.com/",
+    "pricing": "https://www.loomly.com/pricing"
+  },
+  "typeform": {
+    "name": "Typeform",
+    "home": "https://www.typeform.com/",
+    "pricing": "https://www.typeform.com/pricing/"
+  },
+  "jotform": {
+    "name": "Jotform",
+    "home": "https://www.jotform.com/",
+    "pricing": "https://www.jotform.com/pricing/"
+  },
+  "tally": {
+    "name": "Tally",
+    "home": "https://tally.so/",
+    "pricing": "https://tally.so/pricing"
+  },
+  "jasper": {
+    "name": "Jasper",
+    "home": "https://www.jasper.ai/",
+    "pricing": "https://www.jasper.ai/pricing"
+  },
+  "sintra": {
+    "name": "Sintra",
+    "home": "https://sintra.ai/",
+    "pricing": "https://sintra.ai/pricing"
+  },
+  "blaze": {
+    "name": "Blaze",
+    "home": "https://www.blaze.ai/",
+    "pricing": "https://www.blaze.ai/pricing"
+  },
+  "copy-ai": {
+    "name": "Copy.ai",
+    "home": "https://www.copy.ai/",
+    "pricing": "https://www.copy.ai/prices"
+  },
+  "leadpages": {
+    "name": "Leadpages",
+    "home": "https://www.leadpages.com/",
+    "pricing": "https://www.leadpages.com/pricing"
+  },
+  "unbounce": {
+    "name": "Unbounce",
+    "home": "https://unbounce.com/",
+    "pricing": "https://unbounce.com/pricing/",
+    "shot": false
+  },
+  "zoho-campaigns": {
+    "name": "Zoho Campaigns",
+    "home": "https://www.zoho.com/campaigns/",
+    "pricing": "https://www.zoho.com/campaigns/pricing.html"
+  },
+  "canva": {
+    "name": "Canva",
+    "home": "https://www.canva.com/",
+    "pricing": "https://www.canva.com/pricing/",
+    "shot": false
+  },
+  "brew": {
+    "name": "Brew",
+    "home": "https://brew.new/",
+    "pricing": "https://brew.new/pricing"
+  }
+}

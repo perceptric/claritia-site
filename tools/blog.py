@@ -6,11 +6,13 @@ A post is a Markdown file in blog/posts/<slug>.md that starts with a few lines b
     title: How to route demo requests to the right rep
     description: One or two sentences for search results and link previews.
     category: Forms
-    kind: form               # the cover's scene: form, meeting, workflow, integration, route, robin or logic
+    kind: form               # the cover's scene: form, meeting, workflow, integration, route, robin, logic,
+                             # email, social, campaign, price, versus or switch
     date: 2026-11-06
     author: Vincent Nguyen
     logo: /assets/logos/hubspot.svg   # integration covers only
     name: HubSpot                     # integration covers only
+    logos: /assets/logos/klaviyo.png, /assets/logos/mailchimp.svg   # versus, price and switch covers
     ---
 
 Then the post in plain Markdown: ## headings, paragraphs, - and 1. lists, **bold**, *italic*, [links](...), `code`,
@@ -25,7 +27,7 @@ import products as px  # noqa: E402
 
 esc, I, frame = px.esc, px.I, px.frame
 SITE = shell.SITE
-BLOG_V = 6
+BLOG_V = 7
 POSTS = ROOT / "blog" / "posts"
 
 
@@ -57,10 +59,12 @@ def inline(t: str) -> str:
 
 
 # A quote that is just "**[Try Claritia free](signup link)** to ..." becomes a banner people can click.
+FORMS_SUB = "Forms and follow-up emails in one app. 30-day free trial, no card needed."
+WHOLE_SUB = "Email, social, forms and campaigns in one place. 30-day free trial, no card needed."
 CTA_RE = re.compile(r"^>\s*\*\*\[([^\]]+)\]\((https://app\.tryclaritia\.com/[^)\s]*)\)\*\*\s*(.*)$")
 
 
-def cta_banner(block: list):
+def cta_banner(block: list, sub: str = FORMS_SUB):
     if len(block) != 1:
         return None
     m = CTA_RE.match(block[0].strip())
@@ -78,11 +82,60 @@ def cta_banner(block: list):
     return (f'<aside class="bl-cta" aria-label="{esc(label)}"><div class="bl-cta__body">'
             f'<span class="bl-cta__mark"><svg aria-hidden="true"><use href="#mark"/></svg></span>'
             f'<div class="bl-cta__text"><p class="bl-cta__h">{inline(head)}</p>'
-            f'<p class="bl-cta__sub">Forms and follow-up emails in one app. 30-day free trial, no card needed.</p></div></div>'
+            f'<p class="bl-cta__sub">{sub}</p></div></div>'
             f'<a class="btn btn--primary btn--lg bl-cta__btn" href="{esc(href)}">{esc(label)} {I("arrow", "i s14 arr")}</a></aside>')
 
 
-def md(text: str):
+# Charts and drawings ---------------------------------------------------------------------------------------------
+
+DRAWINGS = ("plug", "learn", "plan", "attract", "collect", "nurture", "measure", "envelope")  # assets/recook/figures.js
+
+
+def figure(name: str, caption: str) -> str:
+    """One of the site's own line drawings (Hairline, assets/recook/figures.js). recook.js draws it when it comes near."""
+    if name not in DRAWINGS:
+        raise SystemExit(f":::figure {name}: pick one of {', '.join(DRAWINGS)}")
+    return (f'<figure class="bl-fig"><div class="rc-fig" data-fig="{name}" aria-hidden="true"></div>'
+            + (f"<figcaption>{inline(caption)}</figcaption>" if caption else "") + "</figure>")
+
+
+def chart(block: list) -> str:
+    """Bars drawn in HTML, so the words stay readable on a phone. Lines: title, unit ($ goes before the number, anything
+    else after it), note, series (names split by |, for two or three bars a row), pick (the row to show in green), then
+    one "label: number" or "label: number | number" per row."""
+    meta, rows = {}, []
+    for line in block:
+        key, _, val = line.partition(":") if not re.search(r":\s*-?[\d.,|\s]+$", line) else ("", "", "")
+        if key.strip() in ("title", "unit", "note", "series", "pick"):
+            meta[key.strip()] = val.strip(); continue
+        label, _, nums = line.rpartition(":")
+        rows.append((label.strip(), [float(n.replace(",", "")) if n.strip() else None for n in nums.split("|")]))
+    names = [s.strip() for s in meta.get("series", "").split("|") if s.strip()]
+    if not rows or not meta.get("title"):
+        raise SystemExit(":::chart needs a title and rows")
+    if names and any(len(v) != len(names) for _, v in rows):
+        raise SystemExit(f":::chart {meta['title']}: every row needs {len(names)} numbers (leave a blank between | | when there is none)")
+    # Green is Claritia's in every chart, so a reader never has to relearn the colors. The others go blue, then orange.
+    rest = iter(("s2", "s3", "s4"))
+    tones = ["s1" if n.startswith("Claritia") else next(rest) for n in names]
+    top = max(n for _, v in rows for n in v if n is not None) or 1
+    unit = meta.get("unit", "$")
+    show = lambda n: (lambda s: f"{unit}{s}" if unit == "$" else f"{s}{unit}")(f"{n:,.0f}" if n == int(n) else f"{n:,.2f}")
+    out = []
+    for label, vals in rows:
+        bars = ""
+        for i, n in enumerate(vals):
+            tone = tones[i] if names else ("s2" if not meta.get("pick") else "s1" if label == meta["pick"] else "s0")
+            who = f'<span class="sr-only">{esc(names[i])}: </span>' if names else ""
+            bars += (f'<span class="bl-bar bl-bar--{tone}"><i style="width:{max(n / top * 100, .6):.1f}%"></i><b>{who}{show(n)}</b></span>'
+                     if n is not None else f'<span class="bl-bar bl-bar--none">{who}<b>No plan at this size</b></span>')
+        out.append(f'<div class="bl-chart__row" role="listitem"><span class="bl-chart__l">{inline(label)}</span><span class="bl-chart__b">{bars}</span></div>')
+    key = ('<div class="bl-chart__key">' + "".join(f'<span><i class="{tones[i]}"></i>{esc(n)}</span>' for i, n in enumerate(names)) + "</div>") if names else ""
+    note = f"<figcaption>{inline(meta['note'])}</figcaption>" if meta.get("note") else ""
+    return f'<figure class="bl-chart"><p class="bl-chart__t">{inline(meta["title"])}</p>{key}<div role="list">{"".join(out)}</div>{note}</figure>'
+
+
+def md(text: str, sub: str = FORMS_SUB):
     """The post's HTML and its headings (for the contents list)."""
     out, heads, para, lst = [], [], [], None
 
@@ -103,6 +156,17 @@ def md(text: str):
         k += 1
         if not line.strip():
             flush(); continue
+        # A chart or a drawing: ":::chart" or ":::figure plan", its lines, then ":::".
+        m = re.match(r"^:::(chart|figure)\s*(.*)$", line)
+        if m:
+            flush(); block = []
+            while k < len(lines) and lines[k].strip() != ":::":
+                if lines[k].strip():
+                    block.append(lines[k].strip())
+                k += 1
+            k += 1
+            out.append(chart(block) if m.group(1) == "chart" else figure(m.group(2).strip(), " ".join(block)))
+            continue
         # A table: a | row, a |---| row, then more | rows.
         if line.lstrip().startswith("|") and k < len(lines) and re.match(r"^\s*\|?\s*:?-{2,}", lines[k]):
             flush()
@@ -137,7 +201,7 @@ def md(text: str):
             flush(); block = [line]
             while k < len(lines) and lines[k].startswith(">"):
                 block.append(lines[k]); k += 1
-            cta = cta_banner(block)
+            cta = cta_banner(block, sub)
             if cta:
                 out.append(cta); continue
             paras, cur = [], []
@@ -167,7 +231,7 @@ def read(path: pathlib.Path) -> dict:
     for need in ("title", "description", "date"):
         if not meta.get(need):
             raise SystemExit(f"{path.name}: needs a {need}")
-    body, heads = md(m.group(2))
+    body, heads = md(m.group(2), FORMS_SUB if meta.get("category", "Forms") in ("Forms", "Workflows", "Integrations") else WHOLE_SUB)
     # Keep paragraphs short: about 5 lines on desktop at most. Split long ones at a sentence break.
     for para in re.findall(r"<p>(.*?)</p>", body):
         n = len(re.sub(r"<[^>]+>", " ", para).split())
@@ -183,7 +247,7 @@ def read(path: pathlib.Path) -> dict:
 
 def cover(p: dict) -> str:
     """Draws the post's cover when its lines changed; answers its address."""
-    data = {k: p[k] for k in ("title", "category", "kind", "logo", "name") if p.get(k)}
+    data = {k: p[k] for k in ("title", "category", "kind", "logo", "name", "logos") if p.get(k)}
     key = hashlib.sha1((json.dumps(data, sort_keys=True) + (ROOT / "tools" / "blog-cover.html").read_text()).encode()).hexdigest()[:10]
     folder = ROOT / "blog" / p["slug"]
     folder.mkdir(parents=True, exist_ok=True)
@@ -271,7 +335,9 @@ if __name__ == "__main__":
     if "--drafts" in sys.argv:
         # Preview drafts locally: blog/drafts/<slug>.md to blog/preview/<slug>/ (not published; preview/ is ignored).
         DRAFTS = ROOT / "blog" / "drafts"
-        drafts = sorted((read(f) for f in DRAFTS.glob("*.md")), key=lambda p: p["day"], reverse=True)
+        # Names after --drafts build only those: python3 tools/blog.py --drafts klaviyo-pricing resend-pricing
+        only = [a for a in sys.argv[1:] if not a.startswith("-")]
+        drafts = sorted((read(f) for f in DRAFTS.glob("*.md") if not only or f.stem in only), key=lambda p: p["day"], reverse=True)
         for p in drafts:
             p["cover"] = cover(p)
         for p in drafts:

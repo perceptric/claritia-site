@@ -1,5 +1,5 @@
 // Draws a blog cover: node tools/blog-cover.mjs '<json>' out.png
-// The JSON is {title, category, kind, logo, name} (tools/blog-cover.html). Uses the Playwright that's installed.
+// The JSON is {title, category, kind, logo, name, logos} (tools/blog-cover.html). Uses the Playwright that's installed.
 import { createRequire } from "node:module";
 import { pathToFileURL } from "node:url";
 import path from "node:path";
@@ -15,6 +15,7 @@ if (!json || !out) {
 const data = JSON.parse(json);
 // A logo path from the site (/assets/logos/x.svg) is read from the folder.
 if (data.logo?.startsWith("/")) data.logo = pathToFileURL(path.resolve(import.meta.dirname, "..", "." + data.logo)).href;
+if (data.logos) data.logos = data.logos.split(",").map((l) => pathToFileURL(path.resolve(import.meta.dirname, "..", "." + l.trim())).href);
 const page = pathToFileURL(path.join(import.meta.dirname, "blog-cover.html")).href + "#" + encodeURIComponent(JSON.stringify(data));
 
 const browser = await chromium.launch();
