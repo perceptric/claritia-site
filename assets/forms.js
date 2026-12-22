@@ -199,7 +199,7 @@
     var all = [];
     s.pages.forEach(function (p, i) { p.fields.forEach(function (f) { all.push({ f: f, page: i }); }); });
     var pages = Array.prototype.slice.call(form.querySelectorAll(".cf__page"));
-    var prog = form.querySelector(".cf__prog");
+    var bar = form.querySelector(".cf__bar");
     var back = form.querySelector("[data-back]");
     var next = form.querySelector("[data-next]");
     var end = form.querySelector(".cf__end");
@@ -227,7 +227,6 @@
         case "yes_no": { var y = q("input:checked"); return y ? y.value === "yes" : undefined; }
         case "agree": return q("input").checked ? true : undefined;
         case "rating": case "nps": case "scale": { var r = q("input:checked"); return r ? Number(r.value) : undefined; }
-        case "name": { var a = named(k + ".first"), b = named(k + ".last"); return a || b ? { first: a, last: b } : undefined; }
         case "address": {
           var o = {}, any = false;
           ["line1", "line2", "city", "region", "postal", "country"].forEach(function (p) { var v = named(k + "." + p); if (v) { o[p] = v; any = true; } });
@@ -308,7 +307,6 @@
         if (!f.required) return "";
         return { single: "Pick one.", dropdown: "Pick one.", multi: "Pick at least one.", yes_no: "Pick yes or no.", agree: "Tick the box to go on.", rating: "Pick a rating.", nps: "Pick a score.", scale: "Pick a value.", file: "Add a file.", signature: "Sign here.", matrix: "Answer each row." }[f.kind] || "Fill this in.";
       }
-      if (f.required && f.kind === "name" && !v.first) return "Fill this in.";
       if (f.required && f.kind === "address" && !(v.line1 && v.city)) return "Fill this in.";
       if (f.required && f.kind === "matrix" && (f.rows || []).some(function (r) { return !v[r]; })) return "Answer each row.";
       if (f.kind === "email" && !EMAIL.test(v)) return "Enter a valid email.";
@@ -378,18 +376,15 @@
       var last = i >= lp.length - 1;
       back.hidden = i <= 0;
       next.textContent = last ? next.getAttribute("data-submit-label") : "Next";
-      if (prog) {
-        prog.hidden = lp.length < 2;
-        prog.querySelector(".cf__prog-l").textContent = s.pages[at].title || "Step " + (i + 1);
-        prog.querySelector(".cf__prog-n").textContent = i + 1 + " / " + lp.length;
-        var bar = form.querySelector(".cf__bar");
-        bar.hidden = prog.hidden;
-        bar.style.setProperty("--n", lp.length);
-        bar.firstChild.style.width = ((i + 1) / lp.length) * 100 + "%";
+      if (bar) {
+        bar.hidden = lp.length < 2;
+        bar.style.setProperty("--cl-pages", lp.length);
+        bar.style.setProperty("--cl-progress", (i + 1) / lp.length);
+        pages[at].querySelector(".cf__pn").textContent = lp.length < 2 ? "" : i + 1 + " / " + lp.length;
       }
-      form.querySelector(".cf__notice") && (form.querySelector(".cf__notice").hidden = !last);
-      // The news opt-in belongs with the final answers: only on the last page, right above Submit.
-      form.querySelector(".cf__optin") && (form.querySelector(".cf__optin").hidden = !last);
+      // The news opt-in and the notice belong with the final answers: only on the last page, right above Submit.
+      var legal = form.querySelector(".cf__legal");
+      if (legal) legal.hidden = !last;
       return { v: v, lp: lp, i: i, last: last };
     }
 
@@ -513,7 +508,6 @@
     form.querySelector(".cf__restart").addEventListener("click", function () {
       form.reset();
       Object.keys(sigs).forEach(function (k) { sigs[k] = false; var c = form.querySelector('canvas[data-sig="' + k + '"]'); c.getContext("2d").clearRect(0, 0, c.width, c.height); });
-      form.querySelectorAll(".cf__files").forEach(function (u) { u.innerHTML = ""; });
       form.querySelectorAll(".cf__dd").forEach(resetDd);
       form.querySelectorAll(".cf__stars").forEach(paintStars);
       form.querySelectorAll(".is-bad").forEach(function (x) { x.classList.remove("is-bad"); });
@@ -534,11 +528,6 @@
       var t = e.target;
       if (t.type === "radio" && t.value === "__other") { var o = t.closest(".cf__f").querySelector(".cf__other"); o.hidden = false; o.focus(); }
       else if (t.type === "radio" && t.closest(".cf__opts")) { var oth = t.closest(".cf__f").querySelector(".cf__other"); if (oth) oth.hidden = true; }
-      if (t.type === "file") {
-        var ul = t.closest(".cf__f").querySelector(".cf__files");
-        ul.innerHTML = "";
-        Array.prototype.forEach.call(t.files, function (x) { var li = document.createElement("li"); li.textContent = x.name; ul.appendChild(li); });
-      }
       if (t.closest(".cf__stars")) paintStars(t.closest(".cf__stars"));
       var w = t.closest(".cf__f");
       if (w && w.classList.contains("is-bad")) showErr(w.getAttribute("data-key"), "");
@@ -550,7 +539,7 @@
       var v = 0;
       var c = box.querySelector("input:checked");
       if (c) v = Number(c.value);
-      box.querySelectorAll(".cf__star").forEach(function (l, i) { l.classList.toggle("is-on", i < v); });
+      box.querySelectorAll(".cf__star").forEach(function (l, i) { l.classList.toggle("cf-on", i < v); });
     }
 
     // Ranking: move up and down.
@@ -590,7 +579,14 @@
       function open(on) {
         dd.classList.toggle("is-open", on);
         btn.setAttribute("aria-expanded", on ? "true" : "false");
-        if (on) keepInView(dd.querySelector(".cf__dd-list"));
+        if (on) {
+          // Right under its button, as wide as it.
+          var list = dd.querySelector(".cf__dd-list");
+          list.style.top = btn.offsetTop + btn.offsetHeight + 4 + "px";
+          list.style.left = btn.offsetLeft + "px";
+          list.style.width = btn.offsetWidth + "px";
+          keepInView(list);
+        }
         if (on) { active = Math.max(0, items.findIndex(function (li) { return li.getAttribute("aria-selected") === "true"; })); mark(); }
       }
       function mark() {
@@ -648,7 +644,7 @@
       var stop = function () { if (!down) return; down = false; sigs[key] = true; showErr(key, ""); render(); };
       c.addEventListener("pointerup", stop);
       c.addEventListener("pointerleave", stop);
-      c.parentNode.querySelector(".cf__sig-clear").addEventListener("click", function () { ctx.clearRect(0, 0, c.width, c.height); sigs[key] = false; render(); });
+      c.parentNode.querySelector(".cf__clear").addEventListener("click", function () { ctx.clearRect(0, 0, c.width, c.height); sigs[key] = false; render(); });
     });
 
     render();
@@ -728,19 +724,7 @@ function relink() {
 (function () {
   var bars = Array.prototype.slice.call(document.querySelectorAll("[data-styles]"));
   if (!bars.length) return;
-  var meta = JSON.parse(bars[0].querySelector(".tsty__data").textContent);
-  var ids = Object.keys(meta);
-
-  function paint(el, id) {
-    var m = meta[id];
-    if (!m) return;
-    el.className = el.className.replace(/\bth-[a-z]+\b/, "th-" + id);
-    el.setAttribute("data-layout", m.layout);
-    el.setAttribute("data-input", m.input);
-    el.setAttribute("data-shadow", m.shadow);
-    el.setAttribute("data-pattern", m.pattern);
-    if (m.dark) el.setAttribute("data-dark", ""); else el.removeAttribute("data-dark");
-  }
+  var ids = JSON.parse(bars[0].querySelector(".tsty__data").textContent);
 
   function setup(bar) {
     var own = bar.hasAttribute("data-own");
@@ -767,7 +751,7 @@ function relink() {
         document.querySelectorAll(".tcard .fc").forEach(function (c) { c.setAttribute("data-s", id || c.getAttribute("data-own")); });
       } else {
         var stage = document.querySelector("[data-stage]");
-        if (stage) paint(stage, id);
+        if (stage && ids.indexOf(id) > -1) stage.setAttribute("data-s", id);
         document.querySelectorAll("[data-use]").forEach(function (a) { a.setAttribute("data-theme", id); });
         relink();
         document.querySelectorAll(".tlook[data-pick]").forEach(function (x) { x.classList.toggle("is-on", x.getAttribute("data-pick") === id); });
@@ -819,7 +803,7 @@ function relink() {
     });
 
     var want = new URLSearchParams(location.search).get("style");
-    if (want && meta[want]) apply(want, true);
+    if (want && ids.indexOf(want) > -1) apply(want, true);
   }
   bars.forEach(setup);
 })();

@@ -27,7 +27,7 @@ fs.writeFileSync(tmp, 'test');
     let done = false;
     for (let step = 0; step < 12 && !done; step++) {
       const page = form.locator('.cf__page:not([hidden])').first();
-      const title = ((await page.locator('.cf__ptitle').textContent().catch(() => '')) || `p${step}`).trim();
+      const title = ((await page.locator('.cf__ptitle > span').first().textContent().catch(() => '')) || `p${step}`).trim();
       seen.push(title);
       // Several passes: answering one question can show another below it.
       const filled = new Set();

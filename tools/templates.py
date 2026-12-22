@@ -17,7 +17,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = json.loads((ROOT / "tools" / "templates.json").read_text())
 SITE = "https://tryclaritia.com"
 APP = "https://app.tryclaritia.com"
-CSS_V, JS_V = 19, 17
+CSS_V, JS_V = 20, 18
 
 T = DATA["templates"]
 KIND = DATA["kinds"]
@@ -45,41 +45,10 @@ FONTS_URL = DATA["fonts"].replace("&", "&amp;")
 
 
 def theme_fonts_url(tid: str) -> str:
-    """Only the font families one style uses, taken from the full Google Fonts link, so a template page loads less."""
-    names = []
-    for k in ("--f-font", "--f-head"):
-        m = re.match(r'\s*"([^"]+)"', TH[tid]["vars"].get(k, ""))
-        if m and m.group(1) not in names:
-            names.append(m.group(1))
-    base, _, query = DATA["fonts"].partition("?")
-    keep = [q for q in query.split("&") if q.startswith("family=") and q[7:].split(":")[0].replace("+", " ") in names]
-    rest = [q for q in query.split("&") if not q.startswith("family=")]
-    return (base + "?" + "&".join(keep + rest)).replace("&", "&amp;") if keep else FONTS_URL
+    """Only the fonts one style uses, so a template page loads less."""
+    return TH[tid]["fonts"].replace("&", "&amp;")
 
 
-def contrast(a: str, b: str) -> float:
-    def lum(h):
-        h = h.lstrip("#")
-        if len(h) == 3:
-            h = "".join(c * 2 for c in h)
-        c = [int(h[i:i + 2], 16) / 255 for i in (0, 2, 4)]
-        c = [x / 12.92 if x <= 0.03928 else ((x + 0.055) / 1.055) ** 2.4 for x in c]
-        return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]
-    la, lb = sorted((lum(a), lum(b)), reverse=True)
-    return (la + 0.05) / (lb + 0.05)
-
-
-def button_shade(accent: str, ink: str):
-    """A style's own button color when its text reads clearly (4.5:1); else the nearest deeper or lighter shade that does."""
-    if not (re.fullmatch(r"#[0-9a-fA-F]{6}", accent or "") and re.fullmatch(r"#[0-9a-fA-F]{6}", ink or "")) or contrast(accent, ink) >= 4.5:
-        return None
-    toward = 0 if contrast("#ffffff", ink) < contrast("#000000", ink) else 255  # darken under light text, lighten under dark text
-    rgb = [int(accent[i:i + 2], 16) for i in (1, 3, 5)]
-    for step in range(1, 41):
-        c = "#" + "".join(f"{round(v + (toward - v) * step / 40):02x}" for v in rgb)
-        if contrast(c, ink) >= 4.5:
-            return c
-    return None
 IND_LABEL = {i["value"]: i["label"] for i in IND}
 ORDERED = [t for t in T if t["featured"]] + [t for t in T if not t["featured"]]
 
@@ -160,31 +129,14 @@ def questions(t):
     return sum(1 for f in fields_of(t) if f["kind"] not in ("statement", "hidden"))
 
 
-# Styles: one class per style with its CSS variables, and a drawing file for the styles that have one ----------------
+# Styles: written once, in the app (its src/lib/studio/looks.ts). `data-s` on a box names the style it's in ----------
 
 
 def write_styles() -> None:
-    art = ROOT / "assets" / "form-art"
-    art.mkdir(parents=True, exist_ok=True)
-    rules = ["/* Form styles. Written by tools/templates.py from the app's src/lib/forms/themes.ts. */"]
-    for th in THEMES:
-        body = ";".join(f"{k}:{v}" for k, v in th["vars"].items())
-        shade = button_shade(th["vars"].get("--f-accent", ""), th["vars"].get("--f-accent-ink", ""))
-        if shade:
-            body += f";--f-btn:{shade}"
-        rules.append(f".th-{th['id']}{{{body}}}")
-        if th["art"]:
-            (art / f"{th['id']}.svg").write_text(th["art"])
-            rules.append(f".th-{th['id']} .fart{{background-image:url(/assets/form-art/{th['id']}.svg?v={CSS_V})}}")
-    # The gallery cards' own rules, from the app, so a card and the form it opens look the same.
-    rules.append(DATA["cardCss"])
-    (ROOT / "assets" / "themes.css").write_text("\n".join(rules) + "\n")
-
-
-def th_attrs(tid: str) -> str:
-    """The class and flags that put a box in a style."""
-    th = TH[tid]
-    return f'class="fth th-{tid}" data-layout="{th["layout"]}" data-input="{th["input"]}" data-shadow="{th["shadow"]}" data-pattern="{th["pattern"]}"' + (" data-dark" if th["dark"] else "")
+    """The app's rules for the gallery cards and for live forms, so a card, the form here and the form it becomes all
+    look the same."""
+    out = "/* Form styles. Written by tools/templates.py from the app (scripts/export-templates.ts there). */\n" + DATA["cardCss"] + "\n" + DATA["formCss"] + "\n"
+    (ROOT / "assets" / "themes.css").write_text(out)
 
 
 def swatch(tid: str) -> str:
@@ -193,7 +145,7 @@ def swatch(tid: str) -> str:
 
 def style_bar(current: str, own: bool = False) -> str:
     """The style menu: Default (the style each form comes in) or any of the others, and Shuffle."""
-    data = json.dumps({x["id"]: {k: x[k] for k in ("name", "layout", "input", "shadow", "pattern", "dark")} for x in THEMES}).replace("</", "<\\/")
+    data = json.dumps([x["id"] for x in THEMES])
     opts = []
     if own:
         opts.append(f'<li role="option" data-theme="" aria-selected="true"><span class="sw sw--own" aria-hidden="true"><i></i><i></i><i></i></span><span><b>Default</b><small>Each form in the style it comes in</small></span></li>')
@@ -274,95 +226,102 @@ def card(t) -> str:
 
 # The live form on a template page ------------------------------------------------------------------------------
 
-CUR = {"USD": "$", "EUR": "€", "GBP": "£"}
-
-
 def field(f, pre: str = "") -> str:
+    """One question, in the same parts as in the app (its src/lib/studio/fromForm.ts and src/lib/forms/element.ts), whose
+    classes here start with cf-. What forms.js holds on to starts with cf__."""
     k, key = f["kind"], f["key"]
     fid = f"{pre}f-{key}"
     req = f.get("required")
-    star = '<span class="cf__req" aria-hidden="true"> *</span>' if req else ""
+    star = '<span class="cf-rq" aria-hidden="true">*</span>' if req else ""
     attrs = f'data-key="{key}" data-kind="{k}"' + (" data-req" if req else "")
     if f.get("show"):
         attrs += f' data-show="{esc(json.dumps(f["show"]))}"'
-    half = " cf__f--half" if f.get("half") and k in ("short_text", "email", "phone", "url", "number", "money", "date", "time", "dropdown") else ""
-    help_ = f'<p class="cf__help" id="{fid}-h">{esc(f["help"])}</p>' if f.get("help") else ""
-    err = f'<p class="cf__err" id="{fid}-e" hidden></p>'
+    half = " cf-half" if f.get("half") and k in ("short_text", "email", "phone", "url", "number", "money", "date", "time", "dropdown") else ""
+    help_ = f'<p class="cf-text cf-help" id="{fid}-h">{esc(f["help"])}</p>' if f.get("help") else ""
+    err = f'<p class="cf-error cf__err" id="{fid}-e" hidden></p>'
     ph = f' placeholder="{esc(f["placeholder"])}"' if f.get("placeholder") else ""
-    label = f'<label class="cf__label" for="{fid}">{esc(f["label"])}{star}</label>'
-    group = f'<p class="cf__label" id="{fid}-l">{esc(f["label"])}{star}</p>'
+    label = f'<label class="cf-label cf__label" for="{fid}">{esc(f["label"])}{star}</label>'
+    group = f'<p class="cf-label cf__label" id="{fid}-l">{esc(f["label"])}{star}</p>'
 
     def wrap(lab, inner, cls=""):
-        return f'<div class="cf__f{half}{cls}" {attrs}>{lab}{help_}{inner}{err}</div>'
+        return f'<div class="cf__f cf-q{half}{cls}" {attrs}>{lab}{help_}{inner}{err}</div>'
 
     if k == "statement" and f.get("title"):
-        return f'<div class="cf__f" {attrs}><h3 class="cf__sec">{esc(f["label"])}</h3></div>'
+        return f'<h3 class="cf__f cf-heading cf-h2" {attrs}>{esc(f["label"])}</h3>'
     if k == "statement":
-        return f'<div class="cf__f cf__f--note" {attrs}><p class="cf__note-h">{esc(f["label"])}</p>{"<p>" + esc(f["help"]) + "</p>" if f.get("help") else ""}</div>'
+        return f'<div class="cf__f cf-text" {attrs}><p>{esc(f["label"])}</p>{"<p>" + esc(f["help"]) + "</p>" if f.get("help") else ""}</div>'
     if k == "hidden":
         return ""
     if k == "calc":
-        return f'<div class="cf__f cf__calc" {attrs}{" hidden data-off" if f.get("visible") is False else ""}><p class="cf__label">{esc(f["label"])}</p><output class="cf__total" data-calc="{key}" data-format="{f.get("format", "number")}" data-cur="{f.get("currency", "USD")}">0</output></div>'
+        return f'<div class="cf__f cf-q" {attrs}{" hidden data-off" if f.get("visible") is False else ""}><p class="cf-label cf__label">{esc(f["label"])}</p><output class="cf-field" data-calc="{key}" data-format="{f.get("format", "number")}" data-cur="{f.get("currency", "USD")}">0</output></div>'
     if k == "payment":
         amt = f' data-amount="{f["amount"]}"' if f.get("amount") else ""
-        return f'<div class="cf__f cf__pay" {attrs}><p class="cf__label">{esc(f["label"])}</p><p class="cf__pay-row"><output class="cf__total" data-pay="{esc(f.get("from", ""))}"{amt} data-format="money" data-cur="{f.get("currency", "USD")}">0</output><span class="cf__pay-card">Card</span></p><p class="cf__help">Card payment opens after the form is sent.</p></div>'
+        return f'<div class="cf__f cf-q" {attrs}><div class="cf-py cf__pay"><span class="cf__label">{esc(f["label"])}</span><b><output data-pay="{esc(f.get("from", ""))}"{amt} data-format="money" data-cur="{f.get("currency", "USD")}">0</output></b></div><p class="cf-text cf-help">Card payment opens after the form is sent.</p></div>'
     if k in ("short_text", "email", "phone", "url"):
         typ = {"email": "email", "phone": "tel", "url": "url"}.get(k, "text")
-        ac = {"email": "email", "phone": "tel", "url": "url"}.get(k, "organization" if f.get("map") == "company" else "off")
-        return wrap(label, f'<input class="cf__in" id="{fid}" name="{key}" type="{typ}" autocomplete="{ac}"{ph}>')
+        ac = {"email": "email", "phone": "tel", "url": "url"}.get(k, f.get("auto") or ("organization" if f.get("map") == "company" else "off"))
+        return wrap(label, f'<input class="cf-field" id="{fid}" name="{key}" type="{typ}" autocomplete="{ac}"{ph}>')
     if k == "long_text":
-        return wrap(label, f'<textarea class="cf__in cf__in--area" id="{fid}" name="{key}" rows="4"{ph}></textarea>')
+        return wrap(label, f'<textarea class="cf-field" id="{fid}" name="{key}" rows="4"{ph}></textarea>')
     if k in ("number", "money"):
-        pre = f'<span class="cf__pre">{CUR.get(f.get("currency", "USD"), "$")}</span>' if k == "money" else ""
-        return wrap(label, f'<span class="cf__money">{pre}<input class="cf__in{" cf__in--pre" if pre else ""}" id="{fid}" name="{key}" type="text" inputmode="decimal"{ph}></span>')
+        return wrap(label, f'<input class="cf-field" id="{fid}" name="{key}" type="text" inputmode="decimal"{ph}>')
     if k in ("date", "time"):
-        return wrap(label, f'<input class="cf__in cf__in--short" id="{fid}" name="{key}" type="{k}">')
+        return wrap(label, f'<input class="cf-field" id="{fid}" name="{key}" type="{k}">')
     if k == "date_range":
-        return wrap(label, f'<span class="cf__row"><input class="cf__in cf__in--short" id="{fid}" name="{key}.from" type="date" aria-label="From"><span class="cf__to">to</span><input class="cf__in cf__in--short" name="{key}.to" type="date" aria-label="To"></span>')
-    if k == "name":
-        return wrap(label, f'<span class="cf__grid2"><input class="cf__in" id="{fid}" name="{key}.first" autocomplete="given-name" placeholder="First name" aria-label="First name"><input class="cf__in" name="{key}.last" autocomplete="family-name" placeholder="Last name" aria-label="Last name"></span>')
+        return wrap(label, f'<div class="cf-mn"><div class="cf-r2"><input class="cf-field" id="{fid}" name="{key}.from" type="date" aria-label="From"><input class="cf-field" name="{key}.to" type="date" aria-label="To"></div></div>')
     if k == "address":
-        p = lambda n, phx, ac, c="": f'<input class="cf__in {c}" name="{key}.{n}" autocomplete="{ac}" placeholder="{phx}" aria-label="{phx}"' + (f' id="{fid}"' if n == "line1" else "") + ">"
-        return wrap(label, f'<span class="cf__addr">{p("line1", "Street address", "address-line1", "cf__a6")}{p("line2", "Apartment, suite (optional)", "address-line2", "cf__a6")}{p("city", "City", "address-level2", "cf__a3")}{p("region", "State or region", "address-level1", "cf__a3")}{p("postal", "Postal code", "postal-code", "cf__a2")}{p("country", "Country", "country-name", "cf__a4")}</span>')
+        p = lambda n, phx, ac: f'<input class="cf-field" name="{key}.{n}" autocomplete="{ac}" placeholder="{phx}" aria-label="{phx}"' + (f' id="{fid}"' if n == "line1" else "") + ">"
+        return wrap(label, f'<div class="cf-mn">{p("line1", "Street address", "address-line1")}{p("line2", "Apartment, suite (optional)", "address-line2")}<div class="cf-r2">{p("city", "City", "address-level2")}{p("region", "State or region", "address-level1")}</div><div class="cf-r2">{p("postal", "Postal code", "postal-code")}{p("country", "Country", "country-name")}</div></div>')
     if k in ("single", "multi", "yes_no"):
         typ = "checkbox" if k == "multi" else "radio"
         opts = f.get("options") or ["Yes", "No"]
         vals = ["yes", "no"] if k == "yes_no" else opts
-        two = " cf__opts--2" if (k == "yes_no" or (len(opts) > 4 and all(len(o) < 28 for o in opts))) else ""
-        items = "".join(f'<label class="cf__opt"><input type="{typ}" name="{key}" value="{esc(v)}"><span class="cf__mark cf__mark--{typ}"></span><span>{esc(o)}</span></label>' for o, v in zip(opts, vals))
+        items = "".join(f'<label class="cf-choice"><input type="{typ}" name="{key}" value="{esc(v)}"> {esc(o)}</label>' for o, v in zip(opts, vals))
+        other = ""
         if f.get("other") and k == "single":
-            items += f'<label class="cf__opt"><input type="radio" name="{key}" value="__other"><span class="cf__mark cf__mark--radio"></span><span>Other</span></label><input class="cf__in cf__other" name="{key}.other" placeholder="Type your answer" aria-label="Other" hidden>'
-        return wrap(group, f'<div class="cf__opts{two}{" cf__opts--yn" if k == "yes_no" else ""}" role="{"radiogroup" if typ == "radio" else "group"}" aria-labelledby="{fid}-l">{items}</div>')
+            items += f'<label class="cf-choice"><input type="radio" name="{key}" value="__other"> Other</label>'
+            other = f'<input class="cf-field cf__other" name="{key}.other" placeholder="Type your answer" aria-label="Other" hidden>'
+        return wrap(group, f'<div class="cf-choices cf__opts" role="{"radiogroup" if typ == "radio" else "group"}" aria-labelledby="{fid}-l">{items}</div>{other}')
     if k == "agree":
-        return f'<div class="cf__f" {attrs}><label class="cf__agree"><input type="checkbox" name="{key}" value="yes"><span class="cf__mark cf__mark--checkbox"></span><span>{esc(f["label"])}{star}</span></label>{help_}{err}</div>'
+        return f'<div class="cf__f cf-q" {attrs}><label class="cf-check cf__label"><input type="checkbox" name="{key}" value="yes"><span>{esc(f["label"])}{star}</span></label>{help_}{err}</div>'
     if k == "dropdown":
         items = "".join(f'<li role="option" aria-selected="false" data-value="{esc(o)}"><label><input type="radio" name="{key}" value="{esc(o)}">{esc(o)}</label></li>' for o in f.get("options", []))
-        return wrap(label, f'<div class="cf__dd"><button class="cf__in cf__dd-btn" id="{fid}" type="button" aria-haspopup="listbox" aria-expanded="false"><span class="cf__dd-val">{esc(f.get("placeholder") or "Choose…")}</span><svg aria-hidden="true"><use href="#i-chev"/></svg></button><ul class="cf__dd-list" role="listbox" aria-labelledby="{fid}">{items}</ul></div>')
+        return wrap(label, f'<button class="cf-field cf-cl-pick cf__dd-btn" id="{fid}" type="button" aria-haspopup="listbox" aria-expanded="false"><span class="cf__dd-val">{esc(f.get("placeholder") or "Choose one")}</span><svg aria-hidden="true"><use href="#i-chev"/></svg></button><ul class="cf__dd-list" role="listbox" aria-labelledby="{fid}">{items}</ul>', " cf__dd")
     if k == "rating":
         n = f.get("max", 5)
-        items = "".join(f'<label class="cf__star"><input type="radio" name="{key}" value="{i}" aria-label="{i} of {n}"><svg aria-hidden="true"><use href="#i-star"/></svg></label>' for i in range(1, n + 1))
-        return wrap(group, f'<div class="cf__stars" role="radiogroup" aria-labelledby="{fid}-l">{items}</div>')
+        items = "".join(f'<label class="cf__star"><input type="radio" name="{key}" value="{i}" aria-label="{i} of {n}"><span aria-hidden="true">★</span></label>' for i in range(1, n + 1))
+        return wrap(group, f'<div class="cf-rt cf-rs cf__stars" role="radiogroup" aria-labelledby="{fid}-l">{items}</div>')
     if k in ("nps", "scale"):
         lo, hi = (0, 10) if k == "nps" else (f.get("min", 1), f.get("max", 5))
         a = f.get("minLabel") or ("Not likely" if k == "nps" else "")
         b = f.get("maxLabel") or ("Very likely" if k == "nps" else "")
-        items = "".join(f'<label class="cf__step"><input type="radio" name="{key}" value="{i}"><span>{i}</span></label>' for i in range(lo, hi + 1))
-        ends = f'<span class="cf__ends"><span>{esc(a)}</span><span>{esc(b)}</span></span>' if a or b else ""
-        return wrap(group, f'<div class="cf__steps" role="radiogroup" aria-labelledby="{fid}-l" style="--n:{hi - lo + 1}">{items}</div>{ends}')
+        items = "".join(f'<label><input type="radio" name="{key}" value="{i}"><span>{i}</span></label>' for i in range(lo, hi + 1))
+        ends = f'<p class="cf-text cf-help cf__ends"><span>{esc(a)}</span><span>{esc(b)}</span></p>' if a or b else ""
+        return wrap(group, f'<div class="cf-rt cf-rn cf__steps" role="radiogroup" aria-labelledby="{fid}-l" style="--n:{hi - lo + 1}">{items}</div>{ends}')
     if k == "ranking":
         items = "".join(f'<li data-value="{esc(o)}"><span class="cf__rank-n">{i + 1}</span><span class="cf__rank-t">{esc(o)}</span><button type="button" class="cf__rank-b" data-move="-1" aria-label="Move {esc(o)} up"><svg><use href="#i-up"/></svg></button><button type="button" class="cf__rank-b cf__rank-b--down" data-move="1" aria-label="Move {esc(o)} down"><svg><use href="#i-up"/></svg></button></li>' for i, o in enumerate(f.get("options", [])))
         return wrap(group, f'<ol class="cf__rank" aria-labelledby="{fid}-l">{items}</ol>')
     if k == "matrix":
         cols = f.get("options", [])
         head = "".join(f"<th scope=\"col\">{esc(c)}</th>" for c in cols)
-        rows = "".join(f'<tr><th scope="row">{esc(r)}</th>' + "".join(f'<td><label class="cf__cell"><input type="radio" name="{key}::{esc(r)}" value="{esc(c)}" aria-label="{esc(r)}: {esc(c)}"><span class="cf__mark cf__mark--radio"></span></label></td>' for c in cols) + "</tr>" for r in f.get("rows", []))
-        return wrap(group, f'<div class="cf__matrix"><table><thead><tr><td></td>{head}</tr></thead><tbody>{rows}</tbody></table></div>')
+        rows = "".join(f'<tr><th scope="row">{esc(r)}</th>' + "".join(f'<td><label class="cf__cell"><input type="radio" name="{key}::{esc(r)}" value="{esc(c)}" aria-label="{esc(r)}: {esc(c)}"></label></td>' for c in cols) + "</tr>" for r in f.get("rows", []))
+        return wrap(group, f'<div class="cf-gw"><table class="cf-gd"><thead><tr><td></td>{head}</tr></thead><tbody>{rows}</tbody></table></div>')
     if k == "file":
         many = f.get("maxFiles", 1) > 1
-        return wrap(label, f'<label class="cf__drop"><input id="{fid}" type="file" name="{key}"{" multiple" if many else ""}><span>Drop {"files" if many else "a file"} here or <u>browse</u></span><small>Up to 10 MB</small></label><ul class="cf__files"></ul>')
+        return wrap(label, f'<input class="cf-field" id="{fid}" type="file" name="{key}"{" multiple" if many else ""}><p class="cf-text cf-help">Up to 10 MB</p>')
     if k == "signature":
-        return wrap(group, f'<div class="cf__sig"><canvas aria-label="Signature pad" data-sig="{key}"></canvas><button type="button" class="cf__sig-clear">Clear</button></div>')
+        return wrap(group, f'<div class="cf-mn"><canvas class="cf-sg" aria-label="Signature pad" data-sig="{key}"></canvas><button type="button" class="cf-text cf-help cf__clear">Clear</button></div>')
     return ""
+
+
+def as_asked(s):
+    """A full name is asked as first and last name, side by side, as the app's form asks it."""
+    def one(f):
+        if f["kind"] != "name":
+            return [f]
+        part = lambda n, lab, auto, req: {**{k: v for k, v in f.items() if k not in ("help", "placeholder", "map", "required")}, "kind": "short_text", "key": f"{f['key']}_{n}", "label": lab, "half": True, "auto": auto, **({"required": True} if req else {})}
+        return [part("first", "First name", "given-name", f.get("required")), part("last", "Last name", "family-name", False)]
+    return {**s, "pages": [{**p, "fields": [x for f in p["fields"] for x in one(f)]} for p in s["pages"]]}
 
 
 def cover_html(s) -> str:
@@ -370,37 +329,34 @@ def cover_html(s) -> str:
     c = s.get("cover")
     if not c:
         return ""
-    line = f'<p class="cf__cover-p">{esc(c["text"])}</p>' if c.get("text") else ""
-    pages = f'<p class="cf__cover-n">{len(s["pages"])} pages</p>' if len(s["pages"]) > 1 else ""
-    words = f'<h3 class="cf__cover-t">{esc(c["title"])}</h3>{line}{pages}<button type="button" class="cf__btn" data-start>{esc(c.get("button") or "Start")}</button>'
-    return f'<div class="cf__cover" data-cover>{words}</div>'
+    line = f'<p class="cf-text">{esc(c["text"])}</p>' if c.get("text") else ""
+    return f'<header class="cf__cover" data-cover><h2 class="cf-heading cf-h1">{esc(c["title"])}</h2>{line}<button type="button" class="cf-btn" data-start>{esc(c.get("button") or "Start")}</button></header>'
 
 
 def live_form(t, s=None, pre: str = "", mode: str = "", hidden: bool = False) -> str:
     """The template's form, live. `s` is the form the other way (one page or multi-page), with `pre` on its ids."""
-    s = s or t["schema"]
+    s = as_asked(s or t["schema"])
+    multi = len(s["pages"]) > 1
     pages = []
     for i, p in enumerate(s["pages"]):
-        title = f'<p class="cf__ptitle">{esc(p["title"])}</p>' if p.get("title") else ""
-        pages.append(f'<fieldset class="cf__page" data-page="{i}"><legend class="sr-only">Page {i + 1}</legend>{title}<div class="cf__fields">{"".join(field(f, pre) for f in p["fields"])}</div></fieldset>')
-    multi = len(s["pages"]) > 1
+        name = p.get("title") or (f"Step {i + 1}" if multi else "")
+        title = f'<h3 class="cf-heading cf-h2 cf__ptitle"><span>{esc(name)}</span>{"<span class=cf__pn></span>" if multi else ""}</h3>' if name else ""
+        pages.append(f'<fieldset class="cf__page" data-cl-step data-page="{i}"><legend class="sr-only">Page {i + 1}</legend>{title}<div class="cf-fields">{"".join(field(f, pre) for f in p["fields"])}</div></fieldset>')
     # Marketing email needs a yes: an unchecked box for news, and a plain notice about the reply.
-    notice = "" if t["internal"] else ('<label class="cf__agree cf__optin"><input type="checkbox" name="_news" value="yes"><span class="cf__mark cf__mark--checkbox"></span>'
+    notice = "" if t["internal"] else ('<div class="cf__legal"><label class="cf-check"><input type="checkbox" name="_news" value="yes">'
                                         '<span>Email me product news and tips. I can unsubscribe at any time.</span></label>'
-                                        '<p class="cf__notice">We\'ll use your details to reply to you.</p>')
+                                        '<p class="cf-text cf-help">We\'ll use your details to reply to you.</p></div>')
     end = s["end"]
     data = json.dumps({"schema": s, "use": f"{APP}/forms/templates/{t['slug']}"}, ensure_ascii=False).replace("</", "<\\/")
     flags = (f' data-pages="{mode}"' if mode else "") + (" hidden" if hidden else "")
     return f"""<form class="cf" novalidate data-cf{flags}>
-  {'<span class="cf__bar" hidden aria-hidden="true"><i></i></span>' if multi else ""}
-  <div class="cf__head"><h2 class="cf__title">{esc(s["title"])}</h2>{f'<p class="cf__intro">{esc(s["intro"])}</p>' if s.get("intro") else ""}</div>
-  {'<div class="cf__prog" hidden><span class="cf__prog-l"></span><span class="cf__prog-n"></span></div>' if multi else ""}
+  <header class="cf-header cf__head">{'<div class="cf-bar cf__bar" hidden aria-hidden="true"><i></i></div>' if multi else ""}<h2 class="cf-heading cf-h1">{esc(s["title"])}</h2>{f'<p class="cf-text">{esc(s["intro"])}</p>' if s.get("intro") else ""}</header>
   {cover_html(s)}
   {"".join(pages)}
   {notice}
-  <div class="cf__acts"><button type="button" class="cf__btn cf__btn--ghost" data-back hidden>Back</button>{'<button type="button" class="cf__later" data-later>Save and finish later</button>' if s.get("resume") else ""}<button type="button" class="cf__btn" data-next data-submit-label="{esc(s["submit"])}">{esc(s["submit"] if not multi else "Next")}</button></div>
-  {'<p class="cf__later-note" hidden>On the live form, this emails a link that opens the form where they stopped.</p>' if s.get("resume") else ""}
-  <div class="cf__end" hidden role="status"><span class="cf__end-ic"><svg aria-hidden="true"><use href="#i-check"/></svg></span><h3 class="cf__end-t">{esc(end["title"])}</h3><div class="cf__score" hidden></div>{f'<p class="cf__end-p">{esc(end["text"])}</p>' if end.get("text") else ""}{'<div class="cf__book" data-book><div class="cf__days" role="group" aria-label="Day"></div><div class="cf__times" role="group" aria-label="Time"><button type="button">9:00 am</button><button type="button">10:30 am</button><button type="button">1:00 pm</button><button type="button">3:30 pm</button></div><p class="cf__book-note" hidden>Sample times. In the live form this books the meeting on your calendar.</p></div>' if end.get("booking") else ""}<p class="cf__demo">This is a preview, so nothing was sent. <a href="{APP}/forms/templates/{t['slug']}">Use this form template</a> to take real answers.</p><button type="button" class="cf__restart">Start over</button></div>
+  <div class="cf-nav cf__acts"><button type="button" class="cf-btn-secondary" data-back hidden>Back</button>{'<button type="button" class="cf-text cf-help cf__later" data-later>Save and finish later</button>' if s.get("resume") else ""}<button type="button" class="cf-btn" data-next data-submit-label="{esc(s["submit"])}">{esc(s["submit"] if not multi else "Next")}</button></div>
+  {'<p class="cf-text cf-help cf__later-note" hidden>On the live form, this emails a link that opens the form where they stopped.</p>' if s.get("resume") else ""}
+  <div class="cf-thanks cf__end" data-cl-thanks hidden role="status"><span class="cf-thanks-mark" aria-hidden="true"></span><h3 class="cf-heading cf-h2">{esc(end["title"])}</h3><div class="cf__score" hidden></div>{f'<p class="cf-text">{esc(end["text"])}</p>' if end.get("text") else ""}{'<div class="cf__book" data-book><div class="cf__days" role="group" aria-label="Day"></div><div class="cf__times" role="group" aria-label="Time"><button type="button">9:00 am</button><button type="button">10:30 am</button><button type="button">1:00 pm</button><button type="button">3:30 pm</button></div><p class="cf-text cf-help cf__book-note" hidden>Sample times. In the live form this books the meeting on your calendar.</p></div>' if end.get("booking") else ""}<p class="cf-text cf__demo">This is a preview, so nothing was sent. <a href="{APP}/forms/templates/{t['slug']}">Use this form template</a> to take real answers.</p><button type="button" class="cf-text cf-help cf__restart">Start over</button></div>
   <script type="application/json" class="cf__data">{data}</script>
 </form>"""
 
@@ -774,8 +730,8 @@ def stage(t, tid: str) -> str:
     alt = t["alt"]
     other = "multi" if t["pages"] == "one" else "one"
     forms = live_form(t, mode=t["pages"]) + live_form(t, alt, "alt-", other, True)
-    return f"""<div {th_attrs(tid)} data-stage>
-          <div class="fth__card"><div class="fart" aria-hidden="true"></div><div class="fth__body">
+    return f"""<div class="fth" data-s="{tid}" data-stage>
+          <div class="cf-page"><div class="cf-form-card">
           {forms}
           </div></div>
         </div>"""
