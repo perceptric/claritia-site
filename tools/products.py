@@ -10,7 +10,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import shell  # noqa: E402
 import templates as tpl  # noqa: E402
 
-PX_V = 4
+PX_V = 5
 esc = shell.esc
 APP = "https://app.tryclaritia.com"
 BY = {t["slug"]: t for t in tpl.T}
@@ -170,9 +170,9 @@ def shelf(title_h, sub, slugs, more_label, more_href):
     items = []
     for s in slugs:
         t = BY[s]
-        pages = len(t["schema"]["pages"])
-        meta = f"{tpl.questions(t)} questions" + (f", {pages} pages" if pages > 1 else "")
-        items.append(f'<a class="pd-tpl" href="/templates/{s}">{tpl.thumb(t)}<b>{esc(t["name"])}</b><span class="pd-meta">{esc(meta)}</span></a>')
+        # A card here shows the way its page opens.
+        meta = f"{tpl.questions(t)} questions" + (f", {t['count']} pages" if t["pages"] == "multi" else "")
+        items.append(f'<a class="pd-tpl" href="/templates/{s}" data-pages="{t["pages"]}">{tpl.thumb(t)}<b>{esc(t["name"])}</b><span class="pd-meta">{esc(meta)}</span></a>')
     return f"""    <section class="pd-sec" aria-labelledby="tpl-h">
       <div class="pd-head"><h2 class="h2" id="tpl-h">{title_h}</h2><p class="sub">{esc(sub)}</p></div>
       <div class="pd-shelf">{"".join(items)}</div>

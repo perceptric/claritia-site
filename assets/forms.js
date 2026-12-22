@@ -1,7 +1,7 @@
 // The form template gallery and the live forms on each template page (tools/templates.py). No library.
 // Without this file every form still shows in full and every card still links to its page.
 
-// Dropdowns (.tdd): the filters and Pages. A click opens or closes the list; a click outside, Escape or Tab closes it.
+// Dropdowns (.tdd): the filters. A click opens or closes the list; a click outside, Escape or Tab closes it.
 (function () {
   var dds = Array.prototype.slice.call(document.querySelectorAll(".tdd"));
   function close(dd) {
@@ -23,8 +23,6 @@
       if (e.key === "Escape" && dd.classList.contains("is-open")) { close(dd); btn.focus(); }
     });
     dd.addEventListener("focusout", function (e) { if (!dd.contains(e.relatedTarget)) close(dd); });
-    // One pick: picking closes the list.
-    if (!dd.hasAttribute("data-multi")) list.addEventListener("click", function (e) { if (e.target.closest(".tdd__opt")) { close(dd); btn.focus(); } });
   });
   document.addEventListener("mousedown", function (e) { dds.forEach(function (dd) { if (!dd.contains(e.target)) close(dd); }); });
 })();
@@ -384,7 +382,10 @@
         prog.hidden = lp.length < 2;
         prog.querySelector(".cf__prog-l").textContent = s.pages[at].title || "Step " + (i + 1);
         prog.querySelector(".cf__prog-n").textContent = i + 1 + " / " + lp.length;
-        prog.querySelector(".cf__bar i").style.width = ((i + 1) / lp.length) * 100 + "%";
+        var bar = form.querySelector(".cf__bar");
+        bar.hidden = prog.hidden;
+        bar.style.setProperty("--n", lp.length);
+        bar.firstChild.style.width = ((i + 1) / lp.length) * 100 + "%";
       }
       form.querySelector(".cf__notice") && (form.querySelector(".cf__notice").hidden = !last);
       // The news opt-in belongs with the final answers: only on the last page, right above Submit.
@@ -676,31 +677,51 @@ function relink() {
   });
 }
 
-// Pages: the form on one page or in pages, for a form that goes both ways --------------------------------------
+// Pages: One page or Multi-page, over a gallery (every card is redrawn) or a template's form ----------------------
+// The pick is kept on this computer and in the address. A card opens the way it shows.
 (function () {
-  var dd = document.querySelector(".tdd[data-pgs]");
+  var sw = document.querySelector("[data-pgs]");
+  if (!sw) return;
+  var KEY = "claritia.templatePages";
+  var own = sw.getAttribute("data-pgs");
+  var opts = Array.prototype.slice.call(sw.querySelectorAll("[data-way]"));
   var stage = document.querySelector("[data-stage]");
-  if (!dd || !stage) return;
-  var def = dd.getAttribute("data-default");
-  var opts = Array.prototype.slice.call(dd.querySelectorAll(".tdd__opt[data-pages]"));
-  function apply(mode, quiet) {
-    opts.forEach(function (o) { o.setAttribute("aria-pressed", o.getAttribute("data-pages") === mode ? "true" : "false"); });
-    var on = opts.filter(function (o) { return o.getAttribute("data-pages") === mode; })[0];
-    if (on) dd.querySelector(".tdd__t").textContent = on.textContent;
-    stage.querySelectorAll("form[data-cf][data-pages]").forEach(function (f) { f.hidden = f.getAttribute("data-pages") !== mode; });
-    document.querySelectorAll("[data-use]").forEach(function (a) {
-      if (mode === def) a.removeAttribute("data-pages"); else a.setAttribute("data-pages", mode);
+  function known(m) { return m === "one" || m === "multi" ? m : ""; }
+  function kept() { try { return known(localStorage.getItem(KEY)); } catch (e) { return ""; } }
+  function apply(way, picked) {
+    opts.forEach(function (o) {
+      var on = o.getAttribute("data-way") === way;
+      o.setAttribute("aria-checked", on ? "true" : "false");
+      o.tabIndex = on ? 0 : -1;
     });
-    relink();
-    if (!quiet) {
-      var u = new URL(location.href);
-      if (mode === def) u.searchParams.delete("pages"); else u.searchParams.set("pages", mode);
-      history.replaceState(null, "", u.pathname + u.search + u.hash);
+    document.querySelectorAll(".tgrid:not([data-keep])").forEach(function (g) {
+      g.setAttribute("data-pages", way);
+      g.querySelectorAll(".tcard[data-way]").forEach(function (a) { a.search = a.getAttribute("data-way") === way ? "" : "?pages=" + way; });
+    });
+    if (stage) {
+      stage.querySelectorAll("form[data-cf]").forEach(function (f) { f.hidden = f.getAttribute("data-pages") !== way; });
+      document.querySelectorAll("[data-use]").forEach(function (a) {
+        if (way === own) a.removeAttribute("data-pages"); else a.setAttribute("data-pages", way);
+      });
+      relink();
     }
+    if (!picked) return;
+    try { localStorage.setItem(KEY, way); } catch (e) {}
+    var u = new URL(location.href);
+    if (way === own) u.searchParams.delete("pages"); else u.searchParams.set("pages", way);
+    history.replaceState(null, "", u.pathname + u.search + u.hash);
   }
-  opts.forEach(function (o) { o.addEventListener("click", function () { apply(o.getAttribute("data-pages")); }); });
-  var want = new URLSearchParams(location.search).get("pages");
-  if (want === "one" || want === "multi") apply(want, true);
+  opts.forEach(function (o, i) {
+    o.addEventListener("click", function () { apply(o.getAttribute("data-way"), true); });
+    o.addEventListener("keydown", function (e) {
+      if (["ArrowRight", "ArrowLeft", "ArrowUp", "ArrowDown"].indexOf(e.key) < 0) return;
+      e.preventDefault();
+      var to = opts[(i + 1) % opts.length];
+      to.focus();
+      apply(to.getAttribute("data-way"), true);
+    });
+  });
+  apply(known(new URLSearchParams(location.search).get("pages")) || (sw.hasAttribute("data-kept") && kept()) || own);
 })();
 
 // Styles: the style menu, Shuffle and the style tiles ------------------------------------------------------------
@@ -743,7 +764,7 @@ function relink() {
         btn.insertAdjacentHTML("beforeend", '<svg class="tsty__chev" aria-hidden="true"><use href="#i-chev"/></svg>');
       }
       if (own) {
-        document.querySelectorAll(".tcard .tp").forEach(function (tp) { paint(tp, id || tp.getAttribute("data-own")); });
+        document.querySelectorAll(".tcard .fc").forEach(function (c) { c.setAttribute("data-s", id || c.getAttribute("data-own")); });
       } else {
         var stage = document.querySelector("[data-stage]");
         if (stage) paint(stage, id);

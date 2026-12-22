@@ -17,7 +17,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = json.loads((ROOT / "tools" / "templates.json").read_text())
 SITE = "https://tryclaritia.com"
 APP = "https://app.tryclaritia.com"
-CSS_V, JS_V = 18, 16
+CSS_V, JS_V = 19, 17
 
 T = DATA["templates"]
 KIND = DATA["kinds"]
@@ -109,7 +109,8 @@ def tally(key):
 
 
 N = {"family": tally("families"), "category": tally("categories"), "team": tally("teams"), "sub": tally("subs"), "industry": tally("industries")}
-N["layout"] = {"steps": sum(1 for t in T if t["layout"] == "steps")}
+# Written in pages. Every template has a one-page and a multi-page version; these come in pages.
+N["pages"] = {"multi": sum(1 for t in T if t["pages"] == "multi")}
 COUNT = N["industry"]
 HAS_PAGE = {
     "family": [x["id"] for x in FAM if N["family"].get(x["id"], 0) >= MIN],
@@ -122,7 +123,7 @@ PAGED = {k: set(v) for k, v in HAS_PAGE.items()}
 
 
 def path_of(kind: str, v: str) -> str:
-    if kind == "layout":
+    if kind == "pages":
         return "/templates/multi-page"
     if kind == "family":
         return f"/templates/group/{v}"
@@ -136,12 +137,12 @@ def path_of(kind: str, v: str) -> str:
 
 
 def label_of(kind: str, v: str) -> str:
-    return {"family": FAM_LABEL, "category": CAT_LABEL, "team": TEAM_LABEL, "sub": SUB_LABEL, "industry": IND_LABEL, "layout": {"steps": "Multi-page"}}[kind][v]
+    return {"family": FAM_LABEL, "category": CAT_LABEL, "team": TEAM_LABEL, "sub": SUB_LABEL, "industry": IND_LABEL, "pages": {"multi": "Multi-page"}}[kind][v]
 
 
 def items_of(kind: str, v: str):
-    if kind == "layout":
-        return [t for t in ORDERED if t["layout"] == v]
+    if kind == "pages":
+        return [t for t in ORDERED if t["pages"] == v]
     key = {"family": "families", "category": "categories", "team": "teams", "sub": "subs", "industry": "industries"}[kind]
     return [t for t in ORDERED if v in t[key]]
 
@@ -175,6 +176,8 @@ def write_styles() -> None:
         if th["art"]:
             (art / f"{th['id']}.svg").write_text(th["art"])
             rules.append(f".th-{th['id']} .fart{{background-image:url(/assets/form-art/{th['id']}.svg?v={CSS_V})}}")
+    # The gallery cards' own rules, from the app, so a card and the form it opens look the same.
+    rules.append(DATA["cardCss"])
     (ROOT / "assets" / "themes.css").write_text("\n".join(rules) + "\n")
 
 
@@ -247,75 +250,25 @@ def crumbs(items):
     }
 
 
-# Gallery card previews: a light drawing of the form's first questions ------------------------------------------
+# Gallery cards ----------------------------------------------------------------------------------------------
 
 
 def thumb(t, tid: str | None = None) -> str:
-    tid = tid or t["theme"]
-    s = t["schema"]
-    parts = [f'<b class="tp__title">{esc(s["title"])}</b>']
-    if s.get("intro"):
-        parts.append(f'<span class="tp__intro">{esc(s["intro"])}</span>')
-    shown = [f for f in s["pages"][0]["fields"] if f["kind"] != "hidden"][:5]
-    for f in shown:
-        k = f["kind"]
-        lab = f'<span class="tp__l">{esc(f["label"])}{" *" if f.get("required") else ""}</span>'
-        if k in ("short_text", "email", "phone", "url", "number", "money", "date", "time"):
-            body = '<span class="tp__box"></span>'
-        elif k == "long_text":
-            body = '<span class="tp__box tp__box--tall"></span>'
-        elif k in ("name", "date_range"):
-            body = '<span class="tp__row"><span class="tp__box"></span><span class="tp__box"></span></span>'
-        elif k == "address":
-            body = '<span class="tp__box"></span><span class="tp__row"><span class="tp__box"></span><span class="tp__box"></span></span>'
-        elif k in ("single", "multi"):
-            mark = "tp__dot" if k == "single" else "tp__sq"
-            opts = f.get("options", [])[:3]
-            body = "".join(f'<span class="tp__opt"><i class="{mark}"></i>{esc(o)}</span>' for o in opts)
-        elif k == "yes_no":
-            o = f.get("options") or ["Yes", "No"]
-            body = f'<span class="tp__row"><span class="tp__opt"><i class="tp__dot"></i>{esc(o[0])}</span><span class="tp__opt"><i class="tp__dot"></i>{esc(o[1])}</span></span>'
-        elif k == "dropdown":
-            body = '<span class="tp__box tp__box--dd"></span>'
-        elif k == "rating":
-            body = '<span class="tp__stars">' + "".join('<svg><use href="#i-star"/></svg>' for _ in range(f.get("max", 5))) + "</span>"
-        elif k in ("nps", "scale"):
-            n = 11 if k == "nps" else f.get("max", 5) - f.get("min", 1) + 1
-            body = '<span class="tp__steps">' + "<i></i>" * n + "</span>"
-        elif k == "matrix":
-            body = '<span class="tp__box tp__box--tall"></span>'
-        elif k in ("file", "signature"):
-            body = '<span class="tp__box tp__box--tall tp__box--dash"></span>'
-        elif k == "agree":
-            lab = ""
-            body = f'<span class="tp__opt tp__opt--plain"><i class="tp__sq"></i>{esc(f["label"])}</span>'
-        elif k == "ranking":
-            body = "".join(f'<span class="tp__opt">{esc(o)}</span>' for o in f.get("options", [])[:3])
-        elif k in ("calc", "payment"):
-            if f.get("visible") is False:
-                continue
-            body = '<span class="tp__box tp__box--total"></span>'
-        else:  # statement
-            lab = f'<span class="tp__l">{esc(f["label"])}</span>'
-            body = ""
-        parts.append(f'<span class="tp__f">{lab}{body}</span>')
-    btn = s["submit"] if len(s["pages"]) == 1 else "Next"
-    parts.append(f'<span class="tp__btn">{esc(btn)}</span>')
-    attrs = th_attrs(tid).replace('class="fth ', 'class="tp fth ')
-    return f'<span {attrs} data-own="{t["theme"]}" aria-hidden="true"><span class="fth__card"><span class="fart"></span><span class="tp__in">{"".join(parts)}</span></span></span>'
+    """The form as it opens, drawn by the app (its src/lib/forms/gallery/card.ts), in its own style or another. Both
+    versions are in it: the multi-page one shows inside [data-pages="multi"]."""
+    return t["card"].replace(f'data-s="{t["theme"]}"', f'data-s="{tid or t["theme"]}" data-own="{t["theme"]}"', 1)
 
 
 def card(t) -> str:
     tag = '<span class="tag tag--warn">Health</span>' if t["phi"] else ('<span class="tag">Popular</span>' if t["featured"] else "")
     words = " ".join([t["name"], t["blurb"], t["industryLabel"], " ".join(CAT_LABEL[x] for x in t["categories"]), " ".join(FAM_LABEL[x] for x in t["families"]), " ".join(TEAM_LABEL[x] for x in t["teams"]), " ".join(SUB_LABEL[x] for x in t["subs"]), " ".join(f["label"] for f in fields_of(t))]).lower()
-    pages = len(t["schema"]["pages"])
-    meta = f'{questions(t)} questions' + (f", {pages} pages" if pages > 1 else "")
+    pages = '<span class="tcard__pg"><span class="fc-o">1 page</span><span class="fc-m">' + f'{t["count"]} pages</span></span>'
     return (
-        f'<a class="tcard" href="/templates/{t["slug"]}" data-does="{" ".join(t["does"])}" data-feature="{" ".join(t["features"])}" data-layout="{t["layout"]}" data-length="{t["length"]}" data-words="{esc(words)}">'
+        f'<a class="tcard" href="/templates/{t["slug"]}" data-does="{" ".join(t["does"])}" data-feature="{" ".join(t["features"])}" data-way="{t["pages"]}" data-length="{t["length"]}" data-words="{esc(words)}">'
         f"{thumb(t)}"
-        f'<span class="tcard__body"><span class="tcard__top"><b class="tcard__name">{esc(t["name"])}</b>{tag}</span>'
+        f'<span class="tcard__body"><span class="tcard__top"><b class="tcard__name">{esc(t["name"])}</b>{pages}</span>'
         f'<span class="tcard__blurb">{glue(t["blurb"])}</span>'
-        f'<span class="tcard__meta">{esc(t["industryLabel"])} <span aria-hidden="true">/</span> {meta}</span></span></a>'
+        f'<span class="tcard__meta"><span>{esc(t["industryLabel"])} <span aria-hidden="true">/</span> {questions(t)} questions</span>{tag}</span></span></a>'
     )
 
 
@@ -342,6 +295,8 @@ def field(f, pre: str = "") -> str:
     def wrap(lab, inner, cls=""):
         return f'<div class="cf__f{half}{cls}" {attrs}>{lab}{help_}{inner}{err}</div>'
 
+    if k == "statement" and f.get("title"):
+        return f'<div class="cf__f" {attrs}><h3 class="cf__sec">{esc(f["label"])}</h3></div>'
     if k == "statement":
         return f'<div class="cf__f cf__f--note" {attrs}><p class="cf__note-h">{esc(f["label"])}</p>{"<p>" + esc(f["help"]) + "</p>" if f.get("help") else ""}</div>'
     if k == "hidden":
@@ -437,8 +392,9 @@ def live_form(t, s=None, pre: str = "", mode: str = "", hidden: bool = False) ->
     data = json.dumps({"schema": s, "use": f"{APP}/forms/templates/{t['slug']}"}, ensure_ascii=False).replace("</", "<\\/")
     flags = (f' data-pages="{mode}"' if mode else "") + (" hidden" if hidden else "")
     return f"""<form class="cf" novalidate data-cf{flags}>
+  {'<span class="cf__bar" hidden aria-hidden="true"><i></i></span>' if multi else ""}
   <div class="cf__head"><h2 class="cf__title">{esc(s["title"])}</h2>{f'<p class="cf__intro">{esc(s["intro"])}</p>' if s.get("intro") else ""}</div>
-  {'<div class="cf__prog" hidden><span class="cf__prog-l"></span><span class="cf__prog-n"></span><span class="cf__bar"><i></i></span></div>' if multi else ""}
+  {'<div class="cf__prog" hidden><span class="cf__prog-l"></span><span class="cf__prog-n"></span></div>' if multi else ""}
   {cover_html(s)}
   {"".join(pages)}
   {notice}
@@ -492,7 +448,7 @@ def rail(current) -> str:
     return (
         '<nav class="trail" aria-label="Form template menus">'
         f'<a class="trail__i{" is-on" if all_on else ""}" href="/templates"{" aria-current=\"page\"" if all_on else ""}><span>All form templates</span><small>{len(T)}</small></a>'
-        + rail_row("layout", "steps", kind == "layout")
+        + rail_row("pages", "multi", kind == "pages")
         + menu("Category", cat_rows, True)
         + menu("Industry", ind_rows, True)
         + menu("Team", team_rows, kind == "team" or all_on)
@@ -501,15 +457,15 @@ def rail(current) -> str:
 
 
 # The filters worked out from each form, as chips: within a menu they widen, across menus they narrow.
-CHIP_MENUS = [("does", DATA["does"]), ("feature", DATA["features"]), ("layout", DATA["layouts"]), ("length", DATA["lengths"])]
-CHIP_SKIP = {("does", "follow-up"), ("feature", "booking"), ("feature", "score"), ("layout", "one"), ("feature", "hidden")}
+CHIP_MENUS = [("does", DATA["does"]), ("feature", DATA["features"]), ("length", DATA["lengths"])]
+CHIP_SKIP = {("does", "follow-up"), ("feature", "booking"), ("feature", "score"), ("feature", "hidden")}
 
 
-CHIP_TITLE = {"does": "What it does", "feature": "Features", "layout": "Layout", "length": "Length"}
+CHIP_TITLE = {"does": "What it does", "feature": "Features", "length": "Length"}
 
 
 def dropdown(title: str, opts: list[str], multi: bool, attrs: str = "") -> str:
-    """A menu button and its list: many picks (the filters) or one (Pages). The options are buttons."""
+    """A menu button and its list of picks. The options are buttons."""
     return (f'<div class="tdd"{" data-multi" if multi else ""}{attrs}><button type="button" class="tdd__btn" aria-haspopup="true" aria-expanded="false">'
             f'<b class="tdd__t">{esc(title)}</b><span class="tdd__n" hidden></span><svg class="tsty__chev" aria-hidden="true"><use href="#i-chev"/></svg></button>'
             f'<div class="tdd__list" role="group" aria-label="{esc(title)}">{"".join(opts)}</div></div>')
@@ -519,7 +475,7 @@ def chips_for(items) -> str:
     """The filters: one dropdown per menu, with the values that narrow these templates."""
     out = []
     for m, values in CHIP_MENUS:
-        key = {"does": "does", "feature": "features", "layout": "layout", "length": "length"}[m]
+        key = {"does": "does", "feature": "features", "length": "length"}[m]
         opts = []
         for v in values:
             if (m, v["id"]) in CHIP_SKIP:
@@ -553,7 +509,14 @@ def describe_box() -> str:
         </form>"""
 
 
-def gallery(current, items) -> str:
+def pages_switch(way: str, kept: bool = False) -> str:
+    """One page or Multi-page: every card in a gallery, or the form on its own page. `kept` starts on the last pick."""
+    names = {"one": "One page", "multi": "Multi-page"}
+    opts = "".join(f'<button type="button" role="radio" data-way="{m}" aria-checked="{"true" if m == way else "false"}" tabindex="{0 if m == way else -1}">{names[m]}</button>' for m in names)
+    return f'<div class="tpgs" role="radiogroup" aria-label="Pages" data-pgs="{way}"{" data-kept" if kept else ""}>{opts}</div>'
+
+
+def gallery(current, items, way: str = "one") -> str:
     return f"""<section class="tgal">
     <div class="wrap tgal__in">
       {rail(current)}
@@ -563,8 +526,8 @@ def gallery(current, items) -> str:
           <div class="tdds" role="group" aria-label="Filters">{chips_for(items)}</div>
         </div>
         {jump(current)}
-        <div class="tbar"><p class="tcount"><span data-count>{len(items)}</span> form templates</p>{style_bar("paper", own=True)}</div>
-        <div class="tgrid" data-grid>{"".join(card(t) for t in items)}</div>
+        <div class="tbar"><p class="tcount"><span data-count>{len(items)}</span> form templates</p><div class="tbar__r">{style_bar("paper", own=True)}{pages_switch(way, kept=way == "one")}</div></div>
+        <div class="tgrid" data-grid data-pages="{way}">{"".join(card(t) for t in items)}</div>
         <div class="tnone" hidden data-none><p>No matches.</p><button type="button" class="more" data-clear>Clear the search</button></div>
         {describe_box()}
       </div>
@@ -749,7 +712,7 @@ def list_page(kind: str, v: str, title: str, intro: str, trail: list) -> None:
   </section>
   {f'<div class="wrap tkit__wrap">{kit_strip(v)}</div>' if kind == "industry" and v in KIT_OF else ""}
   {combo_links(v) if kind == "category" else ""}
-  {gallery((kind, v), items)}
+  {gallery((kind, v), items, "multi" if kind == "pages" else "one")}
   {CLOSE(esc(title) + ".", "Live on your site in a click.", APP + "/signup", "Start free trial")}"""
     page(path, f"{title} | Claritia", f"{len(items)} free form templates. {intro}", body, [crumbs([("Form templates", "/templates")] + trail + [(label_of(kind, v), path)])])
 
@@ -807,25 +770,15 @@ FEATS = [
 
 
 def stage(t, tid: str) -> str:
-    """The form in its style. A form that goes both ways holds the other way too, hidden until Pages picks it."""
-    alt = t.get("alt")
+    """The form in its style, with the other way (one page or multi-page) beside it, hidden until Pages picks it."""
+    alt = t["alt"]
     other = "multi" if t["pages"] == "one" else "one"
-    forms = live_form(t, mode=t["pages"] if alt else "") + (live_form(t, alt, "alt-", other, True) if alt else "")
+    forms = live_form(t, mode=t["pages"]) + live_form(t, alt, "alt-", other, True)
     return f"""<div {th_attrs(tid)} data-stage>
           <div class="fth__card"><div class="fart" aria-hidden="true"></div><div class="fth__body">
           {forms}
           </div></div>
         </div>"""
-
-
-def pages_bar(t) -> str:
-    """One page or multi-page, for a form that goes both ways."""
-    if not t.get("alt"):
-        return ""
-    names = {"one": "One page", "multi": "Multi-page"}
-    opts = [f'<button type="button" class="tdd__opt" data-pages="{m}" aria-pressed="{"true" if t["pages"] == m else "false"}"><span>{names[m]}</span></button>' for m in ("one", "multi")]
-    menu = dropdown(names[t["pages"]], opts, False, f' data-pgs data-default="{t["pages"]}"')
-    return f'<div class="tpgs"><span class="tsty__l">Pages</span>{menu}</div>'
 
 
 def logos() -> str:
@@ -944,7 +897,7 @@ def template_page(t):
   <section class="tpl" id="try">
     <div class="wrap tpl__in">
       <div class="tpl__main">
-        <div class="tbar tbar--tpl">{style_bar(t["theme"])}{pages_bar(t)}</div>
+        <div class="tbar tbar--tpl">{style_bar(t["theme"])}{pages_switch(t["pages"])}</div>
         {stage(t, t["theme"])}
       </div>
       <aside class="tpl__side">
@@ -973,7 +926,7 @@ def template_page(t):
   <section class="section section--tint">
     <div class="wrap">
       <div class="sec-head reveal"><h2 class="h2">One form, {len(THEMES)} looks.<br><span class="two">Pick one, or bring your color.</span></h2></div>
-      <div class="tlooks reveal" data-delay="1">{"".join(f'<button type="button" class="tlook" data-pick="{x}" aria-label="Show the form in {esc(TH[x]["name"])}">{thumb(t, x).replace(" data-own=", " data-fixed data-own=")}<span class="tlook__n">{swatch(x)}<b>{esc(TH[x]["name"])}</b><small>{esc(TH[x]["mood"])}</small></span></button>' for x in looks)}</div>
+      <div class="tlooks reveal" data-delay="1">{"".join(f'<button type="button" class="tlook" data-pick="{x}" aria-label="Show the form in {esc(TH[x]["name"])}">{thumb(t, x)}<span class="tlook__n">{swatch(x)}<b>{esc(TH[x]["name"])}</b><small>{esc(TH[x]["mood"])}</small></span></button>' for x in looks)}</div>
     </div>
   </section>
   <section class="section">
@@ -1018,7 +971,7 @@ INDEX_QA = [
 def styles_strip() -> str:
     sample = next(x for x in T if x["id"] == "general.book-a-call")
     return '<div class="tlooks tlooks--all">' + "".join(
-        f'<button type="button" class="tlook" data-global="{x["id"]}" aria-label="Show every form template in {esc(x["name"])}">{thumb(sample, x["id"]).replace(" data-own=", " data-fixed data-own=")}<span class="tlook__n">{swatch(x["id"])}<b>{esc(x["name"])}</b><small>{esc(x["mood"])}</small></span></button>'
+        f'<button type="button" class="tlook" data-global="{x["id"]}" aria-label="Show every form template in {esc(x["name"])}">{thumb(sample, x["id"])}<span class="tlook__n">{swatch(x["id"])}<b>{esc(x["name"])}</b><small>{esc(x["mood"])}</small></span></button>'
         for x in THEMES
     ) + "</div>"
 
@@ -1040,7 +993,7 @@ LONG = sorted((t for t in T if len(t["schema"]["pages"]) >= 4), key=lambda t: (t
 
 
 def multipage_page():
-    list_page("layout", "steps", "Multi-page form templates", f"{N['layout']['steps']} form templates that take people through one page at a time, with a progress bar, skips past pages that don't apply and save and finish later on the long ones.", [])
+    list_page("pages", "multi", "Multi-page form templates", f"{N['pages']['multi']} form templates that take people through one page at a time, with a progress bar, skips past pages that don't apply and save and finish later on the long ones.", [])
 
 
 def index_page():
@@ -1056,8 +1009,8 @@ def index_page():
   {gallery(("all", ""), ORDERED)}
   <section class="section section--tint" id="multi-page">
     <div class="wrap">
-      <div class="sec-head reveal"><h2 class="h2">Long forms, one page at a time.<br><span class="two">{N["layout"]["steps"]} multi-page form templates.</span></h2></div>
-      <div class="tgrid tgrid--3 reveal" data-delay="1">{"".join(card(t) for t in LONG[:6])}</div>
+      <div class="sec-head reveal"><h2 class="h2">Long forms, one page at a time.<br><span class="two">Every form template has a multi-page version.</span></h2></div>
+      <div class="tgrid tgrid--3 reveal" data-delay="1" data-pages="multi" data-keep>{"".join(card(t) for t in LONG[:6])}</div>
       <p class="tmore reveal" data-delay="2"><a class="btn btn--ghost" href="/templates/multi-page">See all multi-page form templates <span class="nudge" aria-hidden="true">&rarr;</span></a></p>
     </div>
   </section>
