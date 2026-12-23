@@ -52,7 +52,7 @@ Every tool here has a free plan, so price alone won't decide it. These five chec
 | Tool | Best for | Free plan | Paid from | Why switch from Google Forms |
 |---|---|---|---|---|
 | [Claritia](/) | Lead forms with follow-up email | 30-day free trial, 250 submissions | $39 a month, billed yearly | Imports Google Forms for free and adds follow-up |
-| [Tally](https://tally.so/) | A free upgrade in feel | Unlimited forms and submissions (fair use) | $24 a month | Same $0 price, with payments and logic |
+| [Tally](https://tally.so/) | A free upgrade in feel | Unlimited forms and submissions (fair use) | $24 a month, billed yearly | Same $0 price, with payments and logic |
 | [Fillout](https://www.fillout.com/) | Teams that build together | 1,000 responses a month | $15 a month, billed yearly | Unlimited seats and Google Sheets link |
 | [Microsoft Forms](https://www.microsoft.com/en-us/microsoft-365/online-surveys-polls-quizzes) | Microsoft 365 users | Up to 200 responses per form | See their pricing page | Works with Excel and Teams |
 | [Typeform](https://www.typeform.com/) | Branded customer forms | Yes, with a low response cap | $28 a month, billed yearly | One question at a time |
@@ -140,8 +140,8 @@ It keeps the best part of Google Forms, the $0 price. You get unlimited forms an
 ### Price and plans
 
 - **Free:** $0, unlimited forms and submissions under fair use.
-- **Pro:** $24 a month, with two months off when you pay yearly.
-- **Business:** $74 a month.
+- **Pro:** $24 a month billed yearly, or $29 billed monthly.
+- **Business:** $74 a month billed yearly, or $89 billed monthly.
 
 ## 3. Fillout
 

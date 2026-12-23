@@ -56,7 +56,7 @@ Prices checked November 2026.
 | Tool | Best for | Free plan | Paid from | How it embeds |
 |---|---|---|---|---|
 | [Claritia](/) | Forms that start follow-up | 30-day free trial, 250 submissions | $39 a month, billed yearly | One script tag, inline or popup |
-| [Tally](https://tally.so/) | Most free answers | Unlimited forms and submissions (fair use) | $24 a month | Standard, popup or full page |
+| [Tally](https://tally.so/) | Most free answers | Unlimited forms and submissions (fair use) | $24 a month, billed yearly | Standard, popup or full page |
 | [Fillout](https://www.fillout.com/) | A big free plan for teams | 1,000 responses a month | $15 a month, billed yearly | Embed on every plan |
 | [Jotform](https://www.jotform.com/) | Templates for any form | 5 forms, 100 submissions a month | $34 a month, billed yearly | Copy and paste embed code |
 | [Cognito Forms](https://www.cognitoforms.com/) | Forms with prices and totals | 100 entries a month | $19 a month, billed yearly | Seamless or iframe code |
@@ -141,8 +141,8 @@ It has the biggest free plan here, with unlimited forms and submissions within f
 ### Price and plans
 
 - **Free:** $0, unlimited within fair use.
-- **Pro:** $24 a month.
-- **Business:** $74 a month.
+- **Pro:** $24 a month billed yearly, or $29 billed monthly.
+- **Business:** $74 a month billed yearly, or $89 billed monthly.
 
 Yearly billing gives two months off.
 

@@ -53,7 +53,7 @@ Price is only part of it. These five checks tell you more:
 |---|---|---|---|---|
 | [Claritia](/) | Forms that start follow-up email | 30-day free trial, 250 submissions | $39 a month, billed yearly | 2,000 a month |
 | [Fillout](https://www.fillout.com/) | Most free responses | 1,000 responses a month | $15 a month, billed yearly | 2,000 a month |
-| [Tally](https://tally.so/) | Low cost at volume | Unlimited forms and submissions (fair use) | $24 a month | Unlimited (fair use) |
+| [Tally](https://tally.so/) | Low cost at volume | Unlimited forms and submissions (fair use) | $24 a month, billed yearly | Unlimited (fair use) |
 | [Paperform](https://paperform.co/) | Page-style forms | 30 submissions a month | $49 a month, billed yearly | Unlimited (fair use) |
 | [Jotform](https://www.jotform.com/) | Template variety | 5 forms, 100 submissions a month | $34 a month, billed yearly | 1,000 a month |
 | [Zoho Forms](https://www.zoho.com/forms/) | Zoho users | 3 forms, 500 submissions a month | See their pricing page | 10,000 a month |
@@ -174,8 +174,8 @@ It's the cheapest way to collect large numbers of answers, since the free plan h
 ### Price and plans
 
 - **Free:** $0, unlimited forms and submissions under fair use.
-- **Pro:** $24 a month, with two months off when you pay yearly.
-- **Business:** $74 a month.
+- **Pro:** $24 a month billed yearly, or $29 billed monthly.
+- **Business:** $74 a month billed yearly, or $89 billed monthly.
 
 ## 4. Paperform
 

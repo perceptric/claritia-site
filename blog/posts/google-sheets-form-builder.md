@@ -56,7 +56,7 @@ Prices checked November 2026.
 | [Claritia](/) | Lead forms with follow-up emails | 30-day free trial, 250 submissions | Growth | $39 a month, billed yearly |
 | [Google Forms](https://www.google.com/forms/about/) | Quick internal forms | Free with a Google account | Every account | Comes with Google Workspace |
 | [Fillout](https://www.fillout.com/) | A big free plan | Yes, 1,000 responses a month | Free plan | $15 a month, billed yearly |
-| [Tally](https://tally.so/) | Free forms with no submission cap | Yes, unlimited within fair use | Free plan | $24 a month, billed monthly |
+| [Tally](https://tally.so/) | Free forms with no submission cap | Yes, unlimited within fair use | Free plan | $24 a month, billed yearly |
 | [Jotform](https://www.jotform.com/) | Updating rows that already exist | Yes, 5 forms and 100 submissions | Free plan | $34 a month, billed yearly |
 | [Paperform](https://paperform.co/) | Building a form from your sheet | Yes, 30 submissions a month | Every plan | $49 a month, billed yearly |
 | [Typeform](https://www.typeform.com/) | Branded, one-question forms | Yes, 10 responses a month | Free plan | $28 a month, billed yearly |
@@ -215,8 +215,8 @@ Its Google Sheets integration is free for all users. When you connect an existin
 ### Price and plans
 
 - **Free:** $0, unlimited within fair use.
-- **Pro:** $24 a month, billed monthly.
-- **Business:** $74 a month, billed monthly.
+- **Pro:** $24 a month billed yearly, or $29 billed monthly.
+- **Business:** $74 a month billed yearly, or $89 billed monthly.
 
 Yearly billing gives two months off.
 

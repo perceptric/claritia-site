@@ -56,7 +56,7 @@ Prices checked November 2026.
 | [Fillout](https://www.fillout.com/) | The most workflow on a free plan | Yes, 1,000 responses a month | $15 a month, billed yearly | Fillout Workflows, on every plan |
 | [Jotform](https://www.jotform.com/) | Approvals and tasks across many forms | Yes, 5 forms and 100 submissions | $34 a month, billed yearly | Free workflow builder with approvals |
 | [Paperform](https://paperform.co/) | Quotes, orders, and payments | Yes, 30 submissions a month | $49 a month, billed yearly | Stepper workflows, on every plan |
-| [Tally](https://tally.so/) | Logic and payments at $0 | Yes, unlimited within fair use | $24 a month, billed monthly | Integrations, Zapier, Make, and webhooks |
+| [Tally](https://tally.so/) | Logic and payments at $0 | Yes, unlimited within fair use | $24 a month, billed yearly | Integrations, Zapier, Make, and webhooks |
 | [Cognito Forms](https://www.cognitoforms.com/) | Forms with heavy math | Yes, 100 entries a month | $19 a month, billed yearly | Workflow and approvals on Team |
 | [Zoho Forms](https://www.zoho.com/forms/) | Teams on Zoho apps | Yes, 3 forms and 500 submissions | $10 a month, billed yearly | Approvals from Standard |
 | [Formstack](https://www.formstack.com/) | Forms that become documents | No, free trial | $83 a month, billed yearly | Documents and e-signatures on Suite |
@@ -243,8 +243,8 @@ Logic, calculations, payments, and signatures are all free, with unlimited forms
 ### Price and plans
 
 - **Free:** $0, unlimited within fair use.
-- **Pro:** $24 a month, billed monthly.
-- **Business:** $74 a month, billed monthly.
+- **Pro:** $24 a month billed yearly, or $29 billed monthly.
+- **Business:** $74 a month billed yearly, or $89 billed monthly.
 
 Yearly billing gives you two months off.
 

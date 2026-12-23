@@ -167,7 +167,7 @@ Its free plan includes multi-page forms, conditional logic, a way for people to 
 
 You can embed forms or show them as popups, and submissions can go to Notion, Slack, Airtable or Google Sheets. Tally is hosted in Europe and doesn't use cookie tracking.
 
-You can make single-page or multi-page forms for free, with unlimited submissions within fair use. Partial submissions and drop-off analytics come with the Pro plan at $24 a month, billed monthly.
+You can make single-page or multi-page forms for free, with unlimited submissions within fair use. Partial submissions and drop-off analytics come with the Pro plan, at $24 a month billed yearly or $29 billed monthly.
 
 [![Tally homepage](/assets/blog/tools/tally.webp)](https://tally.so/)
 

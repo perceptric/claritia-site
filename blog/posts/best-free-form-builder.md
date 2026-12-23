@@ -50,7 +50,7 @@ Read the limits before you build. These five checks show what you really get for
 | Tool | Best for | Free plan | Paid from | Best free feature |
 |---|---|---|---|---|
 | [Claritia](/) | Forms with follow-up emails | 30-day free trial, 250 submissions | $39 a month, billed yearly | Follow-up email workflows |
-| [Tally](https://tally.so/) | High volume on $0 | Unlimited forms and submissions (fair use) | $24 a month | No submission cap |
+| [Tally](https://tally.so/) | High volume on $0 | Unlimited forms and submissions (fair use) | $24 a month, billed yearly | No submission cap |
 | [Fillout](https://www.fillout.com/) | Teams with many builders | 1,000 responses a month, unlimited seats | $15 a month, billed yearly | Payments and logic for free |
 | [Google Forms](https://www.google.com/forms/about/) | Internal surveys | Free with a Google account | See their pricing page | Google Sheets link |
 | [Microsoft Forms](https://www.microsoft.com/en-us/microsoft-365/online-surveys-polls-quizzes) | Microsoft users | Up to 200 responses per form, 400 forms | See their pricing page | Works with Excel |
@@ -133,8 +133,8 @@ It has the most generous free plan on this list: unlimited forms and submissions
 ### Price and plans
 
 - **Free:** $0, unlimited under fair use.
-- **Pro:** $24 a month.
-- **Business:** $74 a month.
+- **Pro:** $24 a month billed yearly, or $29 billed monthly.
+- **Business:** $74 a month billed yearly, or $89 billed monthly.
 
 Paying yearly gives two months off.
 

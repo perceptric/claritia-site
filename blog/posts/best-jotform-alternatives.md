@@ -57,7 +57,7 @@ Price is only part of it. Five checks tell you more:
 | [Fillout](https://www.fillout.com/) | Large teams on a budget | 1,000 responses a month | $15 a month, billed yearly | Unlimited on every plan |
 | [Typeform](https://www.typeform.com/) | Polished one-question forms | Yes, with a low response cap | $28 a month, billed yearly | 1 on Basic, up to 5 on Business |
 | [Paperform](https://paperform.co/) | Page-style forms | 30 submissions a month | $49 a month, billed yearly | Unlimited on every plan |
-| [Tally](https://tally.so/) | Free forms at volume | Unlimited forms and submissions (fair use) | $24 a month | Team collaboration on Pro |
+| [Tally](https://tally.so/) | Free forms at volume | Unlimited forms and submissions (fair use) | $24 a month, billed yearly | Team collaboration on Pro |
 | [Cognito Forms](https://www.cognitoforms.com/) | Order forms and quotes | 100 entries a month | $19 a month, billed yearly | 1 on free, 5 on Team |
 | [Zoho Forms](https://www.zoho.com/forms/) | Zoho users | 3 forms, 500 submissions a month | See their pricing page | 1 on free, 10 on Standard |
 | [Formstack](https://www.formstack.com/) | Larger groups with approvals | No free plan, 14-day trial | $83 a month, billed yearly | 1 builder on Forms |
@@ -242,8 +242,8 @@ Its free plan removes Jotform's two big limits: forms and submissions are both u
 ### Price and plans
 
 - **Free:** $0, unlimited forms and submissions under fair use.
-- **Pro:** $24 a month, with two months off when you pay yearly.
-- **Business:** $74 a month.
+- **Pro:** $24 a month billed yearly, or $29 billed monthly.
+- **Business:** $74 a month billed yearly, or $89 billed monthly.
 
 ## 6. Cognito Forms
 

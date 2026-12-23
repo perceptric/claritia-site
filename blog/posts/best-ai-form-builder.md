@@ -55,7 +55,7 @@ Most AI builders make a decent first draft. These five checks tell them apart:
 | [Typeform](https://www.typeform.com/) | AI across building and analysis | Yes, with a low response cap | $28 a month, billed yearly | Builds from a prompt and analyzes answers |
 | [Jotform](https://www.jotform.com/) | A free AI generator | Yes, 5 forms and 100 submissions | $34 a month, billed yearly | Builds from a prompt and edits through chat |
 | [Fillout](https://www.fillout.com/) | AI that reads your PDFs | Yes, 1,000 responses a month | $15 a month, billed yearly | Builds from a prompt or a PDF and edits in plain words |
-| [Tally](https://tally.so/) | Targeted AI edits | Yes, unlimited within fair use | $24 a month, billed monthly | Builds from a prompt and rebuilds a screenshot or PDF |
+| [Tally](https://tally.so/) | Targeted AI edits | Yes, unlimited within fair use | $24 a month, billed yearly | Builds from a prompt and rebuilds a screenshot or PDF |
 | [Paperform](https://paperform.co/) | AI form creation on every plan | Yes, 30 submissions a month | $49 a month, billed yearly | Builds forms and helps with calculations |
 | [Zoho Forms](https://www.zoho.com/forms/) | Turning paper forms into online ones | Yes, 3 forms and 500 submissions | See their pricing page | PDF to form and image to form |
 | [Google Forms](https://www.google.com/forms/about/) | Quick drafts inside Google Workspace | Yes, for personal use | See their pricing page | Drafts a form or quiz from a prompt |
@@ -239,8 +239,8 @@ Tally AI builds a form from a plain-language prompt, and inside a form you can c
 ### Price and plans
 
 - **Free:** $0, unlimited within fair use.
-- **Pro:** $24 a month, billed monthly.
-- **Business:** $74 a month, billed monthly.
+- **Pro:** $24 a month billed yearly, or $29 billed monthly.
+- **Business:** $74 a month billed yearly, or $89 billed monthly.
 
 Yearly billing gives two months off.
 

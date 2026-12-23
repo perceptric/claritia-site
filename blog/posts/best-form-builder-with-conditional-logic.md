@@ -53,7 +53,7 @@ Almost every tool says it has logic. Five checks show how much you really get:
 | [Typeform](https://www.typeform.com/) | One question at a time | Yes, with a low response cap | $28 a month, billed yearly | Included from the Basic plan |
 | [Fillout](https://www.fillout.com/) | Generous free limits | Yes, 1,000 responses a month | $15 a month, billed yearly | Yes |
 | [Jotform](https://www.jotform.com/) | Long forms with many rules | Yes, 5 forms and 100 submissions | $34 a month, billed yearly | Yes |
-| [Tally](https://tally.so/) | Free forms with no submission cap | Yes, unlimited within fair use | $24 a month, billed monthly | Yes, with calculations |
+| [Tally](https://tally.so/) | Free forms with no submission cap | Yes, unlimited within fair use | $24 a month, billed yearly | Yes, with calculations |
 | [Paperform](https://paperform.co/) | Forms that read like a page | Yes, 30 submissions a month | $49 a month, billed yearly | Yes |
 | [Zoho Forms](https://www.zoho.com/forms/) | Teams already on Zoho | Yes, 3 forms and 500 submissions | See their pricing page | See their pricing page |
 | [Gravity Forms](https://www.gravityforms.com/) | WordPress sites | No free version | $59 a year | Core feature on every license |
@@ -230,8 +230,8 @@ Forms can be embedded or shown as popups, and submissions can go to Notion, Slac
 ### Price and plans
 
 - **Free:** $0, unlimited within fair use.
-- **Pro:** $24 a month, billed monthly.
-- **Business:** $74 a month, billed monthly.
+- **Pro:** $24 a month billed yearly, or $29 billed monthly.
+- **Business:** $74 a month billed yearly, or $89 billed monthly.
 
 Yearly billing gives two months off.
 

@@ -53,7 +53,7 @@ Template counts look impressive, but they rarely decide whether a form works for
 | [Typeform](https://www.typeform.com/) | Polished, branded forms | Yes, with a low response cap | $28 a month, billed yearly | One question at a time |
 | [Jotform](https://www.jotform.com/) | Huge template choice | 5 forms, 100 submissions a month | $34 a month, billed yearly | Widgets and PDF tools |
 | [Fillout](https://www.fillout.com/) | Big free allowance | 1,000 responses a month | $15 a month, billed yearly | Unlimited seats on every plan |
-| [Tally](https://tally.so/) | Free forms at volume | Unlimited forms and submissions (fair use) | $24 a month | Doc-style editor |
+| [Tally](https://tally.so/) | Free forms at volume | Unlimited forms and submissions (fair use) | $24 a month, billed yearly | Doc-style editor |
 | [Paperform](https://paperform.co/) | Forms that read like a page | 30 submissions a month | $49 a month, billed yearly | Unlimited users |
 | [Zoho Forms](https://www.zoho.com/forms/) | Teams on Zoho apps | 3 forms, 500 submissions a month | See their pricing page | Zoho CRM link |
 | [Cognito Forms](https://www.cognitoforms.com/) | Forms with heavy math | 100 entries a month | $19 a month, billed yearly | Calculations and repeating sections |
@@ -239,8 +239,8 @@ Tally is hosted in Europe and does not use cookie tracking. Its free plan has un
 ### Price and plans
 
 - **Free:** $0, unlimited under fair use.
-- **Pro:** $24 a month.
-- **Business:** $74 a month.
+- **Pro:** $24 a month billed yearly, or $29 billed monthly.
+- **Business:** $74 a month billed yearly, or $89 billed monthly.
 
 Paying yearly gives two months off.
 

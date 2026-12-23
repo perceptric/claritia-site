@@ -62,7 +62,7 @@ Price matters, but it's rarely the reason a switch goes wrong. These five checks
 | [Paperform](https://paperform.co/) | Forms that read like pages | Yes, 30 submissions a month | $49 a month, billed yearly | Direct integration that creates or updates contacts |
 | [Gravity Forms](https://www.gravityforms.com/) | WordPress sites | No free version | $59 a year | HubSpot add-on from the Basic license |
 | [Formstack](https://www.formstack.com/) | Larger teams with document needs | No, 14-day trial | $83 a month, billed yearly | Featured integration among 300+ |
-| [Tally](https://tally.so/) | Free forms with no submission cap | Yes, unlimited within fair use | $24 a month, billed monthly | Through Zapier or Make |
+| [Tally](https://tally.so/) | Free forms with no submission cap | Yes, unlimited within fair use | $24 a month, billed yearly | Through Zapier or Make |
 
 ## 1. Claritia
 
@@ -339,8 +339,8 @@ It is free, with unlimited forms and submissions within fair use, and its pricin
 ### Price and plans
 
 - **Free:** $0, unlimited within fair use.
-- **Pro:** $24 a month, billed monthly.
-- **Business:** $74 a month, billed monthly.
+- **Pro:** $24 a month billed yearly, or $29 billed monthly.
+- **Business:** $74 a month billed yearly, or $89 billed monthly.
 
 Yearly billing gives two months off.
 
