@@ -41,7 +41,6 @@ Plans are priced by how many emails you send. Forms and social come with every p
 | Stripe payment | – | Yes | Yes | Yes | Yes |
 | Redirect on completion | – | Yes | Yes | Yes | Yes |
 | Custom brand | – | Yes | Yes | Yes | Yes |
-| Route leads by any answer | – | – | Yes | Yes | Yes |
 | Form translation (soon) | – | – | Yes | Yes | Yes |
 | Block duplicate answers (soon) | – | – | Yes | Yes | Yes |
 | Partial answers | – | – | – | Yes | Yes |
