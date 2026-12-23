@@ -86,7 +86,9 @@ You can leave Mailchimp's records in place. The two can live side by side while 
 Your people move across with their tags and their choices.
 :::
 
-1. In Claritia, go to **Integrations** and find **Move from another tool**.
+Connecting Mailchimp is part of the paid plans, from Growth up. During the trial you can upload a CSV file from Mailchimp instead.
+
+1. In Claritia, go to **Apps** and find **Move from another tool**.
 2. Choose Mailchimp and sign in.
 3. Claritia shows each audience with its size. Pick the ones you want.
 4. Press the button to move them.

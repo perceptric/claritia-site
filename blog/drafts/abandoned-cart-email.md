@@ -268,6 +268,8 @@ One thing to plan for with Klaviyo: it counts [anyone it can email](https://help
 
 Once you connect your [Shopify](/integrations/shopify) store, a workflow in [Claritia](/solutions/ecommerce) can start when someone begins a checkout and doesn't finish within an hour. The trigger is called "Abandoned checkout." You could ask for "a reminder, then an answer to the sizing question the next day," and it drafts both for an owner to approve.
 
+Connecting a store is part of the paid plans, so you can write the emails in the trial and switch them on from Growth.
+
 It has limits, and it's better to know them now:
 
 - **Shopify only.** It doesn't work with WooCommerce, Wix or other stores.

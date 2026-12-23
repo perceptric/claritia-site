@@ -30,6 +30,8 @@ Resend, Postmark or Amazon SES when you only need an API; MailerLite, Brevo or K
   check email results; campaigns and posts stay in Claritia.
 - A plan is one flat price for one workspace, and each client brand needs its own workspace. Price agencies at one plan for each
   client, and never put several client brands on one plan.
+- Connections to other tools (Shopify, HubSpot, Mailchimp and so on) start on Growth, and Salesforce is on Scale only. The trial has
+  CSV upload, webhooks and Google Forms import, so never invite people to connect a tool during the trial.
 - Cart reminders work for Shopify stores only: a workflow can start when someone begins a checkout and doesn't finish within
   an hour. There's no trigger for people who only viewed a product, and none for other store builders.
 - No made-up customers, quotes, studies, test results or numbers. A Review needs a real trial account and our own

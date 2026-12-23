@@ -119,7 +119,9 @@ It does take some learning. Give yourself a couple of afternoons, and build one 
 
 There's a third arrangement that suits a lot of teams. HubSpot stays as the place where salespeople work, and a different tool handles campaigns.
 
-[Claritia](/compare/hubspot) was made to work this way. When a salesperson updates a job title in HubSpot, it changes in Claritia, and edits travel back as well. For the first-aid company, you could ask for "a renewal campaign for offices trained last spring." You'd get the emails, a LinkedIn post and a rebooking form to look over, and none of it goes live before you approve.
+[Claritia](/compare/hubspot) was made to work this way. When a salesperson updates a job title in HubSpot, it changes in Claritia, and edits travel back as well. The sync is part of every paid plan, from $49 a month.
+
+For the first-aid company, you could ask for "a renewal campaign for offices trained last spring." You'd get the emails, a LinkedIn post and a rebooking form to look over, and none of it goes live before you approve.
 
 ![A contact kept in step between HubSpot and Claritia](/assets/blog/ui/ui-email-crm-sync.webp)
 
@@ -157,6 +159,6 @@ Plenty. We compare nine in our [HubSpot alternatives list](/blog/best-hubspot-al
 
 Write your most important follow-up as a numbered list, the way we did for the first-aid company. Count the steps. If it's under ten and your team wants a CRM, open a free HubSpot account. If it's longer, build it during ActiveCampaign's 14-day trial.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days to see a full campaign drafted next to your HubSpot contacts.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days to see a full campaign drafted, and add the HubSpot sync once you pick a plan.
 
 That numbered list is useful whichever tool you choose. It's the plan, and the software only carries it out.

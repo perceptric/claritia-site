@@ -68,7 +68,7 @@ Hootsuite shows you more at once: the calendar, messages, reports and what peopl
 
 ## Which is better for planning and posting?
 
-**It's close.** Both let you schedule as many posts as you like on paid plans, help you write with AI and support the main networks, including TikTok, YouTube and Pinterest.
+**It's close.** Both let you schedule as many posts as you like on paid plans, help you write with AI and support the main networks, including TikTok. If you rely on Pinterest, check it with Hootsuite first, because its publishing page doesn't mention it.
 
 Buffer adds a few thoughtful touches for creators. You can save ideas before they're ready, keep groups of hashtags and schedule the first comment under a post.
 

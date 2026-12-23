@@ -11,7 +11,7 @@ Klaviyo should run your email if you're an online shop, because it writes to peo
 
 The two also live at very different price levels. Klaviyo's first year for 2,500 people costs $720. HubSpot's plan with full automation costs $13,680 in its first year, so it's worth being sure you need it.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to add email, posts and forms to the HubSpot contacts you already have.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to see emails, posts and forms drafted for you, then link HubSpot when you pick a plan.
 
 ## Main points
 
@@ -101,7 +101,7 @@ Set one rule before you connect them: each person gets marketing emails from one
 
 Many teams reading this already have HubSpot, like it, and have hit the ten-action limit. Their CRM is fine, and it's the emails and posts that keep slipping to next week.
 
-That's a good use for [Claritia](/compare/hubspot). It syncs contacts with HubSpot both ways, so your salespeople keep working where they are. You tell it the goal, such as "Invite past hotel clients to our spring collection," and it plans the emails, LinkedIn posts and sign-up form for you to approve.
+That's a good use for [Claritia](/compare/hubspot). It syncs contacts with HubSpot both ways from the $49 Growth plan, so your salespeople keep working where they are. You tell it the goal, such as "Invite past hotel clients to our spring collection," and it plans the emails, LinkedIn posts and sign-up form for you to approve.
 
 ![Sign-ups from one campaign in Claritia, split by email and social post](/assets/blog/ui/ui-campaigns-results.webp)
 
@@ -137,6 +137,6 @@ That's common. We've listed nine lighter options in our [HubSpot alternatives gu
 
 Write down three emails you'd send this month if the setup were already done. Beside each one, note the fact it depends on and which system holds that fact today. The system that shows up most is the one your email should sit next to.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days alongside HubSpot, with no card needed.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, with no card needed. The HubSpot sync comes with a paid plan.
 
 It's a decision you can take slowly. Both companies let you start small, and your first good email will teach you more than the pricing page did.
