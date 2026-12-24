@@ -58,6 +58,7 @@
       stop() { on = false; },
       still() { on = false; t = rest; draw(rest); },
       seek(s) { on = false; t = s; draw(s); },
+      rest,
     };
   };
   const part = (t, a, b) => clamp((t - a) / (b - a), 0, 1);
@@ -76,6 +77,8 @@
     put(e, box(P, f, x - w / 2, y - d / 2, x + w / 2, y + d / 2, z, z + h, 3, 1));
     e.fold.setAttribute("d", open([P(x - w / 2 + 2, y - d / 2 + 2, z + h), P(x, y + d * 0.12, z + h), P(x + w / 2 - 2, y - d / 2 + 2, z + h)]));
   };
+
+  window.RCKIT = { box, at, disc, story, part, ease, soft, back, see, NONE, sorter, letter, putLetter }; // for forms.js
 
   /* Learn: a scanner passes over your web page. Each part it reads stands up, and your colors come out beside it. */
   FIGS.learn = { story: true, view: "30 26 340 272", mount({ stage, svg }) {

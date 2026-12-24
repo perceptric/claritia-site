@@ -95,32 +95,24 @@ def card(t) -> str:
             f'<span class="tcard__meta"><span>{esc(t["industryLabel"])}</span></span></span></a>')
 
 
-# Each use case's icon in the list beside the cards, as FAM_ICON is for forms
-USE_ICON = {"newsletters": "n-mail", "welcome": "n-hand", "follow-up": "n-back", "launches": "n-rocket", "offers": "n-spark", "orders": "card",
-            "bookings": "clock", "events": "n-cal", "thanks": "n-heart", "win-back": "n-swap"}
+# Each use case's icon in the menu, as FAM_ICON is for forms
+USE_ICON = {"newsletters": "n-news", "welcome": "n-smile", "follow-up": "n-back", "launches": "n-rocket", "offers": "n-tag", "orders": "card",
+            "bookings": "clock", "events": "n-cal", "thanks": "g-love", "win-back": "n-swap"}
 
 
-def row(label: str, href: str, n: int, on: bool, ic: str = "") -> str:
-    return f'<a class="trail__i{" is-on" if on else ""}" href="{href}"{" aria-current=\"page\"" if on else ""}>{kit.icon(ic) if ic else ""}<span>{esc(label)}</span><small>{n}</small></a>'
+def menus(cur: str) -> str:
+    """Use case and Industry; `cur` is the address of the page they're on."""
+    u = next((u for u in USES if use_path(u["id"]) == cur), None)
+    ind = next((i for i in INDS if ind_path(i["value"]) == cur), None)
+    uses = [tpl.go_row("All use cases", HOME, len(T), "n-grid", cur == HOME)] + [tpl.go_row(x["label"], use_path(x["id"]), len(in_use(x["id"])), USE_ICON[x["id"]], x is u) for x in USES]
+    inds = [tpl.go_row("All industries", HOME, len(T), "n-grid")] + [tpl.go_row(x["label"], ind_path(x["value"]), len(in_ind(x["value"])), tpl.IND_ICON[x["value"]], x is ind) for x in INDS]
+    return (tpl.go_menu("Use case", uses, u["label"] if u else "", USE_ICON[u["id"]] if u else "")
+            + tpl.go_menu("Industry", inds, ind["label"] if ind else "", tpl.IND_ICON[ind["value"]] if ind else ""))
 
 
-def rail(cur: str) -> str:
-    """The menus as links; `cur` is the address of the page they're on."""
-    menu = lambda title, rows: f'<details class="trail__m" open><summary class="trail__h">{title}<svg aria-hidden="true"><use href="#i-chev"/></svg></summary>{"".join(rows)}</details>'
-    return ('<nav class="trail" aria-label="Email template menus">' + row("All email templates", HOME, len(T), cur == HOME, "n-grid")
-            + menu("Use case", [row(u["label"], use_path(u["id"]), len(in_use(u["id"])), cur == use_path(u["id"]), USE_ICON.get(u["id"], "")) for u in USES])
-            + menu("Industry", [row(i["label"], ind_path(i["value"]), len(in_ind(i["value"])), cur == ind_path(i["value"])) for i in INDS]) + "</nav>")
-
-
-def jump(here: str) -> str:
-    group = lambda title, links: f'<p class="tjump__h">{title}</p>' + "".join(f'<a href="{h}">{esc(n)}</a>' for n, h in links)
-    body = f'<a href="{HOME}">All email templates</a>' + group("Use case", [(u["label"], use_path(u["id"])) for u in USES]) + group("Industry", [(i["label"], ind_path(i["value"])) for i in INDS])
-    return f'<details class="tjump"><summary>{esc(here)} <svg aria-hidden="true"><use href="#i-chev"/></svg></summary><div class="tjump__list">{body}</div></details>'
-
-
-def gallery(cur: str, here: str, items) -> str:
+def gallery(cur: str, items) -> str:
     grid = f'<div class="tgrid" data-grid data-noun="email template">{"".join(card(t) for t in items)}</div>'
-    return frame("emails", rail(cur), jump(here), "Search email templates", "", grid, "email template", len(items))
+    return frame("emails", menus(cur), "Search email templates", "", grid, "email template", len(items))
 
 
 def crumb(*trail) -> str:
@@ -179,7 +171,7 @@ def index_page() -> None:
     who = (("woman-laughing-laptop", "mail", "Monthly newsletter", "In your own brand"), ("man-smiling-office", "clock", "Sent on Tuesday", "At 9 in the morning"))
     feats = '<div class="tfeats">' + "".join(f'<div class="tfeat"><h3 class="h3">{esc(a)}</h3><p>{esc(b)}</p></div>' for a, b in FEATS) + "</div>"
     body = f"""{kit.hero("Email templates", "for every moment", lead, who, cta=kit.buttons(("Browse email templates", "#all"), ("Start free", APP + "/signup")))}
-  {gallery(HOME, "All email templates", items)}
+  {gallery(HOME, items)}
   <section class="section">
     <div class="wrap">
       <div class="sec-head reveal"><h2 class="h2">What every email comes with</h2></div>
@@ -196,7 +188,7 @@ def list_page(path: str, label: str, h: str, box: str, line: str, items, title: 
     pair = tpl.PAIRS[sum(map(ord, path)) % len(tpl.PAIRS)]
     who = ((pair[0], "mail", items[0]["name"] if len(items[0]["name"]) < 25 else "New email", "In your own brand"), (pair[1], "clock", "Sent on Tuesday", "At 9 in the morning"))
     body = f"""{kit.hero(h, box, line + " Use one in your own brand, or copy the HTML.", who, crumb(("Email templates", HOME), (label, path)))}
-  {gallery(path, label, mixed(items))}
+  {gallery(path, mixed(items))}
   {when_list(items)}
   {close("Your next email", "is half written", ("Start free trial", APP + "/signup"))}"""
     page(path, f"{title} | Claritia", f"{len(items)} free {title[0].lower() + title[1:] if not title.startswith('SaaS') else title}. {line} Use one in your brand, or copy the HTML.", body, [crumbs([("Email templates", HOME), (label, path)])])

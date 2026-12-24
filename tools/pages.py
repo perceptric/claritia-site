@@ -85,7 +85,7 @@ def anim(p: dict) -> str:
 def hero(p: dict, group: str, top: str, me: dict, folder: str) -> str:
     crumb = f'<p class="pg-crumb"><a href="/">{top}</a><span aria-hidden="true">/</span>{esc(p["name"] if folder == "compare" else group)}</p>'
     show = "" if folder == "compare" else anim(p) if p.get("anim") else f'<div class="pg-shot">{shot(p)}</div>'
-    return kit.hero(p["h1"], p["tone"], p["lead"], me["who"], crumb, kit.buttons(("Start free trial", sample.SIGNUP), ("Book a demo", sample.DEMO)), show)
+    return kit.hero(p["h1"], p["tone"], p["lead"], me["who"], crumb, kit.buttons(("Start free trial", sample.SIGNUP), ("Book a demo", sample.DEMO), more=kit.own_ai() if p["slug"] == "forms" else ""), show)
 
 
 def before_after(p: dict, me: dict) -> str:
@@ -308,7 +308,7 @@ def product(p: dict, folder: str, top: str) -> str:
 {faq(p)}
 {kit.end(*me["end"], who=me["faces"])}
 </div>"""
-    head = shell.head(p["title"], p["desc"], f'/{folder}/{p["slug"]}', CSS + faq_ld(p))
+    head = shell.head(p["title"], p["desc"], f'/{folder}/{p["slug"]}', CSS + (kit.OWN_AI if p["slug"] == "forms" else "") + faq_ld(p))
     return head + shell.body(main, JS, cls="home sp-page")
 
 

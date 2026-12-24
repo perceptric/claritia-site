@@ -19,7 +19,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = json.loads((ROOT / "tools" / "templates.json").read_text())
 SITE = "https://tryclaritia.com"
 APP = "https://app.tryclaritia.com"
-CSS_V, JS_V = 25, 22
+CSS_V, JS_V = 27, 23
 
 T = DATA["templates"]
 KIND = DATA["kinds"]
@@ -177,8 +177,39 @@ def style_bar(current: str, own: bool = False) -> str:
 
 # Shared page parts, copied from the home page so the header, menu and footer stay one --------------------------
 
+# Icons only the galleries' menus use, in the same strokes as the site's (tools/nav.py)
+GALLERY_ICONS = {
+    "g-quiz": '<circle cx="12" cy="12" r="8.5"/><path d="M9.6 9.6a2.5 2.5 0 1 1 3.6 2.3c-.8.4-1.2.9-1.2 1.8M12 16.5v.1"/>',
+    "g-calc": '<rect x="5" y="3.5" width="14" height="17" rx="2.5"/><path d="M8.5 7.5h7M8.7 12v.1M12 12v.1M15.3 12v.1M8.7 16v.1M12 16v.1M15.3 16v.1"/>',
+    "g-coins": '<ellipse cx="12" cy="6.5" rx="7" ry="2.8"/><path d="M5 6.5V12c0 1.5 3.1 2.8 7 2.8s7-1.3 7-2.8V6.5M5 12v5.5c0 1.5 3.1 2.8 7 2.8s7-1.3 7-2.8V12"/>',
+    "g-umbrella": '<path d="M3.5 12a8.5 8.5 0 0 1 17 0zM12 3.5V2.5M12 12v6.5a2 2 0 0 0 4 0"/>',
+    "g-hammer": '<path d="M13 9l-8.5 8.5a1.8 1.8 0 0 0 2.5 2.5L15.5 11.5"/><path d="M11 6.5L14 3.5c2.5 0 4 1 5.5 2.5l1.5 3.5-3 3z"/>',
+    "g-sun": '<circle cx="12" cy="12" r="3.8"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6L7 7M17 17l1.4 1.4M18.4 5.6L17 7M7 17l-1.4 1.4"/>',
+    "g-tooth": '<path d="M12 6c-1.5-1.2-3-2-4.7-2C5 4 3.8 6 4 8.5c.2 2.5 1.3 3.7 1.7 6 .4 2.7.7 6 2.3 6 2 0 1.5-5.5 4-5.5s2 5.5 4 5.5c1.6 0 1.9-3.3 2.3-6 .4-2.3 1.5-3.5 1.7-6C20.2 6 19 4 16.7 4c-1.7 0-3.2.8-4.7 2z"/>',
+    "g-scissors": '<circle cx="6.5" cy="6.5" r="2.5"/><circle cx="6.5" cy="17.5" r="2.5"/><path d="M8.6 8L20 18M8.6 16L20 6"/>',
+    "g-factory": '<path d="M4 20V9.5l5 3.5V9.5l5 3.5V4h5.5v16z"/><path d="M8 16.5h1.5M13 16.5h1.5"/>',
+    "g-truck": '<path d="M3 6.5h11v10H3zM14 10h3.8l3.2 3.2v3.3h-7z"/><circle cx="7.5" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/>',
+    "g-car": '<path d="M4 12l1.8-5A2 2 0 0 1 7.7 5.5h8.6A2 2 0 0 1 18.2 7L20 12v6H4zM4 12h16M7.5 15v.1M16.5 15v.1M6 18v2M18 18v2"/>',
+    "g-bed": '<path d="M3.5 6v13M3.5 16h17M20.5 19v-5.5a3 3 0 0 0-3-3H10V16"/><circle cx="6.8" cy="12" r="1.5"/>',
+    "g-laptop": '<rect x="5" y="5" width="14" height="10" rx="2"/><path d="M2.5 18.5h19"/>',
+    "g-camera": '<path d="M4 8.5A1.5 1.5 0 0 1 5.5 7H8l1.5-2.5h5L16 7h2.5A1.5 1.5 0 0 1 20 8.5v9a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 17.5z"/><circle cx="12" cy="13" r="3.3"/>',
+    "g-target": '<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12v.1"/>',
+    "g-paw": '<circle cx="5.5" cy="11" r="1.7"/><circle cx="9.5" cy="6.5" r="1.8"/><circle cx="14.5" cy="6.5" r="1.8"/><circle cx="18.5" cy="11" r="1.7"/><path d="M12 11c-2.5 0-5 3-5 5.7C7 18.3 8.2 19 9.5 19c1 0 1.5-.4 2.5-.4s1.5.4 2.5.4c1.3 0 2.5-.7 2.5-2.3C17 14 14.5 11 12 11z"/>',
+    "g-candle": '<path d="M8.5 11h7v9.5h-7zM12 11V8.5M12 8.5c-1.5 0-2.2-1-2.2-2C9.8 5 12 3 12 3s2.2 2 2.2 3.5c0 1-.7 2-2.2 2zM6 20.5h12"/>',
+    "g-trophy": '<path d="M7.5 4h9v5.5a4.5 4.5 0 0 1-9 0zM7.5 5.5H4c0 3 1.2 5 3.8 5.3M16.5 5.5H20c0 3-1.2 5-3.8 5.3M12 14v3.5M8.5 20h7a3.5 3.5 0 0 0-7 0z"/>',
+    "g-landmark": '<path d="M4 9.5L12 4l8 5.5zM6 9.5V17M10 9.5V17M14 9.5V17M18 9.5V17M4 20h16M5 17h14"/>',
+    "g-bag": '<path d="M5.5 8h13l1 12h-15zM9 10.5V7a3 3 0 0 1 6 0v3.5"/>',
+    "g-ruler": '<path d="M15.5 3.5l5 5-12 12-5-5zM12.5 6.5l2 2M9.5 9.5l2 2M6.5 12.5l2 2"/>',
+    "g-lock": '<rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/>',
+    "g-sprout": '<path d="M12 20.5V11M12 13.5c0-4-2.5-6-7.5-6 0 4 2.5 6 7.5 6zM12 11c0-4 2.5-6.5 7.5-6.5 0 4.5-2.5 6.5-7.5 6.5z"/>',
+    "g-headset": '<path d="M4.5 14v-2a7.5 7.5 0 0 1 15 0v2"/><rect x="3.5" y="13" width="4" height="6" rx="1.5"/><rect x="16.5" y="13" width="4" height="6" rx="1.5"/><path d="M18.5 19c0 1.5-2 2.3-4.5 2.3"/>',
+    "g-badge": '<rect x="5" y="5" width="14" height="15.5" rx="2.5"/><circle cx="12" cy="11.5" r="2.3"/><path d="M8.5 17.5c.5-1.5 1.8-2.3 3.5-2.3s3 .8 3.5 2.3M10 5V3h4v2"/>',
+    "g-box": '<path d="M12 3.5l7.5 4v9L12 20.5l-7.5-4v-9zM4.5 7.5l7.5 4 7.5-4M12 11.5v9"/>',
+    "g-love": '<path d="M12 19.5S4.5 15 4.5 9.3A4.2 4.2 0 0 1 12 6.7a4.2 4.2 0 0 1 7.5 2.6C19.5 15 12 19.5 12 19.5z"/>',
+}
 SPRITE = shell.SPRITE.replace(
     "</svg>\n",
+    "".join(f'  <symbol id="{k}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">{v}</symbol>\n' for k, v in GALLERY_ICONS.items()) +
     '  <symbol id="i-search" viewBox="0 0 16 16" fill="none"><circle cx="7" cy="7" r="4.5" stroke="currentColor" stroke-width="1.5"/><path d="m10.5 10.5 3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>\n'
     '  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></symbol>\n'
     '  <symbol id="i-up" viewBox="0 0 16 16" fill="none"><path d="m4 10 4-4 4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>\n'
@@ -193,7 +224,7 @@ def page(path: str, title: str, desc: str, body: str, ld: list, fonts: str | Non
     font_links = (f'<link rel="stylesheet" href="{fonts}">\n<link rel="stylesheet" href="{FONTS_URL}" media="print" data-fonts-all>\n'
                   f'<noscript><link rel="stylesheet" href="{FONTS_URL}"></noscript>\n') if fonts else f'<link rel="stylesheet" href="{FONTS_URL}">\n'
     extra = (
-        font_links +
+        font_links + kit.OWN_AI +
         f'<link rel="stylesheet" href="/assets/forms.css?v={CSS_V}">\n'
         f'<link rel="stylesheet" href="/assets/themes.css?v={CSS_V}">\n'
         + "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>\n' for x in ld)
@@ -537,46 +568,63 @@ def gallery_hero(path: str, title: str, lead: str, items, crumb: str = "", cta: 
     return kit.hero(h, box, lead, who, crumb, cta)
 
 
-# Each category's icon in the list beside the cards; the same kind of thing keeps the same icon under Emails
-FAM_ICON = {"leads": "n-trend", "booking": "clock", "money": "card", "apply": "n-user", "events": "n-cal", "feedback": "n-heart",
-            "quizzes": "n-help", "intake": "n-users", "operations": "n-check", "legal": "n-file"}
+# The icons in the gallery's menus. The same kind of thing has the same icon in the site's Templates menu and under Emails.
+FAM_ICON = {"leads": "n-trend", "booking": "clock", "money": "card", "apply": "n-user", "events": "n-cal", "feedback": "n-star",
+            "quizzes": "g-quiz", "intake": "n-users", "operations": "n-check", "legal": "n-file"}
+IND_ICON = {"general": "n-store", "saas": "n-code", "agency": "n-brief", "consulting": "n-chat", "legal": "n-scale", "accounting": "g-calc", "finance": "g-coins",
+            "insurance": "g-umbrella", "real_estate": "n-home", "construction": "g-hammer", "solar": "g-sun", "healthcare": "n-heart", "wellness": "g-tooth", "fitness": "n-dumb",
+            "beauty": "g-scissors", "education": "n-cap", "ecommerce": "n-cart", "manufacturing": "g-factory", "logistics": "g-truck", "automotive": "g-car", "hospitality": "g-bed",
+            "events": "n-cal", "nonprofit": "n-hand", "hr": "n-users", "it": "g-laptop", "food": "n-fork", "creative": "g-camera", "coaching": "g-target", "pets": "g-paw",
+            "faith": "g-candle", "sports": "g-trophy", "government": "g-landmark", "media": "n-news", "retail": "g-bag", "architecture": "g-ruler", "security": "g-lock",
+            "agriculture": "g-sprout", "personal": "n-user"}
+TEAM_ICON = {"marketing": "n-ads", "sales": "n-trend", "success": "n-smile", "support": "g-headset", "hr": "n-users", "recruiting": "g-badge", "operations": "n-check",
+             "finance": "g-coins", "it": "g-laptop", "product": "g-box", "founders": "n-rocket", "events": "n-cal", "teachers": "n-cap", "care": "n-heart",
+             "volunteers": "n-hand", "personal": "n-user"}
 
 
-def rail_row(kind: str, v: str, on: bool, sub: bool = False) -> str:
-    cls = "trail__i" + (" trail__i--sub" if sub else "") + (" is-on" if on else "")
-    ic = {"family": FAM_ICON.get(v), "pages": "n-layers"}.get(kind)
-    return f'<a class="{cls}" href="{path_of(kind, v)}"{" aria-current=\"page\"" if on else ""}>{kit.icon(ic) if ic else ""}<span>{esc(label_of(kind, v))}</span><small>{N[kind].get(v, 0)}</small></a>'
+def go_row(label: str, href: str, n: int, ic: str = "", on: bool = False, sub: bool = False) -> str:
+    """A page in one of the gallery's menus. A `sub` sits under the row above it."""
+    return (f'<a class="tdd__opt{" tdd__opt--sub" if sub else ""}" href="{href}"{" aria-current=\"page\"" if on else ""}>{kit.icon(ic) if ic else ""}'
+            f'<span>{esc(label)}</span><small>{n:,}</small></a>')
 
 
-def rail(current) -> str:
-    """The menus as links: categories inside their group, sub-industries inside their industry, teams."""
+def go_menu(title: str, rows: list[str], here: str = "", ic: str = "") -> str:
+    """A dropdown of pages. Its button says which one you're on."""
+    return (f'<div class="tdd tdd--go{" is-on" if here else ""}"><button type="button" class="tdd__btn" aria-haspopup="true" aria-expanded="false" aria-label="{esc(f"{title}: {here}" if here else title)}">'
+            f'{kit.icon(ic) if ic else ""}<b class="tdd__t">{esc(here or title)}</b><svg class="tsty__chev" aria-hidden="true"><use href="#i-chev"/></svg></button>'
+            f'<div class="tdd__list" role="group" aria-label="{esc(title)}">{"".join(rows)}</div></div>')
+
+
+def menus(current, ind: str = "") -> str:
+    """Category, Industry and Team. A group shows its own categories under it, and an industry its smaller ones. On a
+    category's page the Industry menu keeps the category; `ind` is the industry already picked there."""
     kind, cur = current
-    fam_open = cur if kind == "family" else CAT_FAM.get(cur) if kind == "category" else None
-    ind_open = cur if kind == "industry" else SUB_PARENT.get(cur) if kind == "sub" else None
-    cat_rows = []
+    here = lambda k: label_of(k, cur) if kind == k else ""
+    fam = cur if kind == "family" else CAT_FAM.get(cur) if kind == "category" else None
+    cats = [go_row("All categories", "/templates", len(T), "n-grid", kind == "all")]
     for f in HAS_PAGE["family"]:
-        cat_rows.append(rail_row("family", f, kind == "family" and cur == f))
-        if f == fam_open:
-            cat_rows += [rail_row("category", c, kind == "category" and cur == c, True) for c in HAS_PAGE["category"] if CAT_FAM[c] == f]
-    ind_rows = []
-    for i in HAS_PAGE["industry"]:
-        if COUNT.get(i, 0) < MIN and not (kind == "industry" and cur == i):
-            continue
-        ind_rows.append(rail_row("industry", i, kind == "industry" and cur == i))
-        if i == ind_open:
-            ind_rows += [rail_row("sub", x, kind == "sub" and cur == x, True) for x in HAS_PAGE["sub"] if SUB_PARENT[x] == i]
-    team_rows = [rail_row("team", x, kind == "team" and cur == x) for x in HAS_PAGE["team"]]
-    menu = lambda title, rows, open_: f'<details class="trail__m"{" open" if open_ else ""}><summary class="trail__h">{title}<svg aria-hidden="true"><use href="#i-chev"/></svg></summary>{"".join(rows)}</details>'
-    all_on = kind == "all"
-    return (
-        '<nav class="trail" aria-label="Form template menus">'
-        f'<a class="trail__i{" is-on" if all_on else ""}" href="/templates"{" aria-current=\"page\"" if all_on else ""}>{kit.icon("n-grid")}<span>All form templates</span><small>{len(T):,}</small></a>'
-        + rail_row("pages", "multi", kind == "pages")
-        + menu("Category", cat_rows, True)
-        + menu("Industry", ind_rows, True)
-        + menu("Team", team_rows, kind == "team" or all_on)
-        + "</nav>"
-    )
+        cats.append(go_row(label_of("family", f), path_of("family", f), N["family"][f], FAM_ICON[f], kind == "family" and cur == f))
+        if f == fam:
+            cats += [go_row(label_of("category", c), path_of("category", c), N["category"][c], "", kind == "category" and cur == c and not ind, True) for c in HAS_PAGE["category"] if CAT_FAM[c] == f]
+    cats.append(go_row("Multi-page forms", path_of("pages", "multi"), N["pages"]["multi"], "n-layers", kind == "pages"))
+    both = [(i, items) for c, i, items in combos() if kind == "category" and c == cur]
+    if both:
+        inds = [go_row("All industries", path_of("category", cur), N["category"][cur], "n-grid")]
+        inds += [go_row(IND_LABEL[i], combo_path(cur, i), len(items), IND_ICON[i], i == ind) for i, items in both]
+    else:
+        par = cur if kind == "industry" else SUB_PARENT.get(cur) if kind == "sub" else None
+        inds = [go_row("All industries", "/templates", len(T), "n-grid")]
+        for i in HAS_PAGE["industry"]:
+            if COUNT.get(i, 0) < MIN and par != i:
+                continue
+            inds.append(go_row(label_of("industry", i), path_of("industry", i), N["industry"].get(i, 0), IND_ICON[i], kind == "industry" and cur == i))
+            if i == par:
+                inds += [go_row(label_of("sub", x), path_of("sub", x), N["sub"][x], "", kind == "sub" and cur == x, True) for x in HAS_PAGE["sub"] if SUB_PARENT[x] == i]
+    teams = [go_row("All teams", "/templates", len(T), "n-grid")] + [go_row(label_of("team", x), path_of("team", x), N["team"][x], TEAM_ICON[x], kind == "team" and cur == x) for x in HAS_PAGE["team"]]
+    ind_ic = IND_ICON[ind] if ind else IND_ICON.get(cur if kind == "industry" else SUB_PARENT.get(cur, "") if kind == "sub" else "", "")
+    return (go_menu("Category", cats, here("family") or here("category") or ("Multi-page forms" if kind == "pages" else ""), FAM_ICON.get(fam, "n-layers" if kind == "pages" else ""))
+            + go_menu("Industry", inds, IND_LABEL[ind] if ind else here("industry") or here("sub"), ind_ic)
+            + go_menu("Team", teams, here("team"), TEAM_ICON[cur] if kind == "team" else ""))
 
 
 # The filters worked out from each form, as chips: within a menu they widen, across menus they narrow.
@@ -611,24 +659,12 @@ def chips_for(items) -> str:
     return "".join(out)
 
 
-def jump(current) -> str:
-    kind, cur = current
-    here = "All form templates" if kind == "all" else label_of(kind, cur)
-    group = lambda title, links: f'<p class="tjump__h">{title}</p>' + "".join(f'<a href="{path_of(k, v)}">{esc(label_of(k, v))}</a>' for k, v in links)
-    fams = [("family", f) for f in HAS_PAGE["family"]]
-    fam_open = cur if kind == "family" else CAT_FAM.get(cur) if kind == "category" else None
-    cats = [("category", c) for c in HAS_PAGE["category"] if CAT_FAM[c] == fam_open] if fam_open else []
-    inds = [("industry", i) for i in HAS_PAGE["industry"] if COUNT.get(i, 0) >= MIN]
-    teams = [("team", x) for x in HAS_PAGE["team"]]
-    body = '<a href="/templates">All form templates</a><a href="/templates/multi-page">Multi-page</a>' + group("Category", fams + cats) + group("Industry", inds) + group("Team", teams)
-    return f'<details class="tjump"><summary>{esc(here)} <svg aria-hidden="true"><use href="#i-chev"/></svg></summary><div class="tjump__list">{body}</div></details>'
-
-
 def describe_box() -> str:
     return f"""<form class="tdesc" action="{APP}/forms/new" method="get" data-desc>
           <label class="tdesc__l" for="tdesc-in">Need something else? Describe the form you need.</label>
           <div class="tdesc__row"><input id="tdesc-in" class="tdesc__in" name="ask" maxlength="300" placeholder="A deposit form for custom cake orders" autocomplete="off"><button class="btn btn--primary" type="submit">Build with AI</button></div>
           <div class="tdesc__picks" hidden data-desc-picks></div>
+          <div class="tdesc__own"><span>Already use Claude or ChatGPT?</span>{kit.own_ai(size="")}</div>
         </form>"""
 
 
@@ -651,32 +687,34 @@ def switch(on: str) -> str:
         f'<a href="{h}"{" aria-current=\"true\"" if k == on else ""}>{kit.icon(ic)}{n}</a>' for k, ic, h, n in halves) + "</nav>")
 
 
-def frame(on: str, rail_: str, jump_: str, search: str, tools: str, grid: str, noun: str, n: int, after: str = "", top: str = "") -> str:
-    """A gallery page: the switch and the menus on the left; a search, the tools and the cards on the right. Under
-    1,024px the menus fold into one list, and the tools behind Filters."""
-    filters = f'<button type="button" class="tfbtn" data-tools aria-expanded="false" aria-controls="ttools">{kit.icon("filter")}Filters</button>' if tools else ""
+def frame(on: str, menus_: str, search: str, tools: str, grid: str, noun: str, n: int, after: str = "", top: str = "") -> str:
+    """A gallery page: Forms or Emails and the search, then the menus and the tools, then the cards. Under 1,024px the
+    tools wait behind Filters."""
+    filters = f'<button type="button" class="tdd__btn tfbtn" data-tools aria-expanded="false" aria-controls="ttools">{kit.icon("filter")}Filters</button>' if tools else ""
     return f"""<section class="tgal" id="all">
     <div class="wrap tgal__in">
-      <div class="tgal__rail">{switch(on)}{rail_}</div>
-      <div class="tgal__main">
+      <div class="tgal__head"><div class="tgal__top">
+        {switch(on)}
         <label class="tsearch"><span class="sr-only">{search}</span><svg aria-hidden="true"><use href="#i-search"/></svg><input type="search" placeholder="{search}" data-search></label>
-        <div class="tgal__pick">{jump_}{filters}</div>
-        {f'<div class="tgal__tools" id="ttools">{tools}</div>' if tools else ""}
-        {top}
-        <p class="tcount" role="status" hidden data-count-line><span data-count>{n:,}</span> {noun}s <button type="button" class="more" data-clear>Clear</button></p>
-        {grid}
-        <p class="tmore" hidden data-more><button type="button" class="btn btn--outline">Show more</button></p>
-        <div class="tnone" hidden data-none><p>No matches.</p><button type="button" class="more" data-clear>Clear the search</button></div>
-        {after}
       </div>
+      <div class="tgal__bar">
+        <nav class="tdds tdds--go" aria-label="{noun.capitalize()} menus">{menus_}{filters}</nav>
+        {f'<div class="tgal__tools" id="ttools">{tools}</div>' if tools else ""}
+      </div></div>
+      {top}
+      <p class="tcount" role="status" hidden data-count-line><span data-count>{n:,}</span> {noun}s <button type="button" class="more" data-clear>Clear</button></p>
+      {grid}
+      <p class="tmore" hidden data-more><button type="button" class="btn btn--outline">Show more</button></p>
+      <div class="tnone" hidden data-none><p>No matches.</p><button type="button" class="more" data-clear>Clear the search</button></div>
+      {after}
     </div>
   </section>"""
 
 
-def gallery(current, items, way: str = "one", top: str = "") -> str:
-    tools = f'<div class="tdds" role="group" aria-label="Filters">{combo_menu(current[1]) if current[0] == "category" else ""}{chips_for(items)}</div><div class="tbar__r">{style_bar("paper", own=True)}{pages_switch(way, kept=way == "one")}</div>'
+def gallery(current, items, way: str = "one", top: str = "", ind: str = "") -> str:
+    tools = f'<div class="tdds" role="group" aria-label="Filters">{chips_for(items)}</div><div class="tbar__r">{style_bar("paper", own=True)}{pages_switch(way, kept=way == "one")}</div>'
     grid = f'<div class="tgrid" data-grid data-noun="form template" data-pages="{way}">{"".join(card(t) for t in items)}</div>'
-    return frame("forms", rail(current), jump(current), "Search form templates", tools, grid, "form template", len(items), describe_box(), top)
+    return frame("forms", menus(current, ind), "Search form templates", tools, grid, "form template", len(items), describe_box(), top)
 
 
 INTROS = {
@@ -787,12 +825,6 @@ def combos():
     return out
 
 
-def combo_menu(c: str) -> str:
-    """A category's pages for one industry each, as the first of its menus."""
-    links = [(i, items) for cc, i, items in combos() if cc == c]
-    return dropdown("Industry", [f'<a class="tdd__opt" href="{combo_path(c, i)}"><span>{esc(IND_LABEL[i])}</span><small>{len(items)}</small></a>' for i, items in links], False) if links else ""
-
-
 def combo_path(c: str, i: str) -> str:
     return f"/templates/category/{c}/{ind_slug(i)}"
 
@@ -803,8 +835,8 @@ def combo_page(c: str, i: str, items) -> None:
     title = f"{cat_title(c)} for {who}"
     intro = f"{len(items)} free {low(CAT_LABEL[c])} form templates for {who}, like {and_list([t['name'] for t in items[:3]])}."
     crumb = f'<nav class="tcrumb" aria-label="Breadcrumb"><a href="/templates">Form templates</a><span aria-hidden="true">/</span><a href="{path_of("category", c)}">{esc(CAT_LABEL[c])}</a><span aria-hidden="true">/</span><span>{esc(IND_LABEL[i])}</span></nav>'
-    body = f"""{gallery_hero(path, title, intro + " Try each one, then use it in a click.", items, crumb)}
-  {gallery(("category", c), items)}
+    body = f"""{gallery_hero(path, title, intro + " Try each one, then use it in a click.", items, crumb, f'<p class="sp-cta">{kit.own_ai()}</p>')}
+  {gallery(("category", c), items, ind=i)}
   {CLOSE(esc(title) + ".", "Live on your site in a click.", APP + "/signup", "Start free trial")}"""
     page(path, f"{title} | Claritia", intro, body, [crumbs([("Form templates", "/templates"), (CAT_LABEL[c], path_of("category", c)), (IND_LABEL[i], path)])])
 
@@ -824,7 +856,7 @@ def kit_page(k) -> None:
     use = f"{APP}/templates/forms?kit={k['id']}"
     crumb = f'<nav class="tcrumb" aria-label="Breadcrumb"><a href="/templates">Form templates</a><span aria-hidden="true">/</span><a href="{path_of("industry", ind)}">{esc(IND_LABEL[ind])}</a><span aria-hidden="true">/</span><span>Starter kit</span></nav>'
     lead = f"The {len(items)} forms to start with: {and_list([x['name'] for x in items])}. Add them all in one click, in one style, each with its follow-up ready to turn on."
-    body = f"""{gallery_hero(path, k["name"], lead, items, crumb, kit.buttons((f"Use all {len(items)}", use)))}
+    body = f"""{gallery_hero(path, k["name"], lead, items, crumb, kit.buttons((f"Use all {len(items)}", use), more=kit.own_ai()))}
   <section class="section">
     <div class="wrap"><div class="tgrid tgrid--3">{"".join(card(x) for x in items)}</div></div>
   </section>
@@ -837,7 +869,7 @@ def list_page(kind: str, v: str, title: str, intro: str, trail: list) -> None:
     path = path_of(kind, v)
     crumb = "".join(f'<a href="{p}">{esc(n)}</a><span aria-hidden="true">/</span>' for n, p in trail)
     crumbs_ = f'<nav class="tcrumb" aria-label="Breadcrumb"><a href="/templates">Form templates</a><span aria-hidden="true">/</span>{crumb}<span>{esc(label_of(kind, v))}</span></nav>'
-    body = f"""{gallery_hero(path, title, intro + " Try each one, then use it in a click.", items, crumbs_)}
+    body = f"""{gallery_hero(path, title, intro + " Try each one, then use it in a click.", items, crumbs_, f'<p class="sp-cta">{kit.own_ai()}</p>')}
   {gallery((kind, v), items, "multi" if kind == "pages" else "one", kit_strip(v) if kind == "industry" else "")}
   {CLOSE(esc(title) + ".", "Live on your site in a click.", APP + "/signup", "Start free trial")}"""
     page(path, f"{title} | Claritia", f"{len(items)} free form templates. {intro}", body, [crumbs([("Form templates", "/templates")] + trail + [(label_of(kind, v), path)])])
@@ -882,16 +914,35 @@ LOGOS = [("hubspot.svg", "HubSpot"), ("salesforce.svg", "Salesforce"), ("omnisci
          ("slack.svg", "Slack"), ("gmail.svg", "Gmail"), ("mailchimp.svg", "Mailchimp"), ("typeform.svg", "Typeform"), ("googlesheets.svg", "Google Sheets"), ("notion.svg", "Notion"),
          ("stripe.svg", "Stripe"), ("zapier.svg", "Zapier"), ("webflow.svg", "Webflow"), ("wordpress.svg", "WordPress"), ("framer.svg", "Framer")]
 KINDS_SHOWN = list(KIND)
+# What a form can do. The drawing of each is in assets/recook/forms.js.
 FEATS = [
-    ("Show-if logic", "Ask the next question only when an earlier answer calls for it."),
-    ("Pages and progress", "Split long forms into pages with a progress bar."),
-    ("Scores and results", "Turn answers into a score and show each person what it means."),
-    ("Files and signatures", "Take uploads up to 10 MB and signatures drawn on any screen."),
-    ("Booking", "Open your calendar on the thank-you screen, with name and email filled in."),
-    ("Consent by region", "An opt-in box where the law asks for one, a short notice everywhere else."),
-    ("Every answer a contact", "The company comes from the work email, the campaign from the link."),
-    ("Spam stays out", "A hidden trap, rate limits and temporary emails refused."),
+    ("logic", "Show-if logic", "Ask the next question only when an earlier answer calls for it."),
+    ("pages", "Pages and progress", "Split long forms into pages with a progress bar."),
+    ("score", "Scores and results", "Turn answers into a score and show each person what it means."),
+    ("sign", "Files and signatures", "Take uploads up to 10 MB and signatures drawn on any screen."),
+    ("book", "Booking", "Open your calendar on the thank-you screen, with name and email filled in."),
+    ("consent", "Consent by region", "An opt-in box where the law asks for one, a short notice everywhere else."),
+    ("contact", "Every answer a contact", "The company comes from the work email, the campaign from the link."),
+    ("guard", "Spam stays out", "A hidden trap, rate limits and temporary emails refused."),
 ]
+# The question types in six groups, each with its icon in KIND_ICON.
+KIND_GROUPS = [
+    ("text", "Words and numbers", ("short_text", "long_text", "number", "money", "url", "statement", "hidden")),
+    ("pick", "Choices", ("single", "multi", "dropdown", "yes_no", "agree", "ranking", "matrix")),
+    ("rate", "Ratings", ("rating", "nps", "scale", "smileys", "thumbs", "slider", "range", "points")),
+    ("who", "People and dates", ("name", "email", "phone", "address", "date", "date_range", "time", "times")),
+    ("doc", "Files and tables", ("file", "signature", "terms", "table", "rows")),
+    ("pay", "Orders and payments", ("products", "amount", "calc", "payment")),
+]
+assert sorted(k for _, _, ks in KIND_GROUPS for k in ks) == sorted(KIND), "every question type belongs to one group"
+KIND_ICON = {
+    "text": '<path d="M5 6.5V5h14v1.5M12 5v14M9.5 19h5"/>',
+    "pick": '<rect x="3.5" y="5" width="6" height="6" rx="1.8"/><path d="m5.2 8 1.1 1.1 1.8-2.2M13 8h7.5M13 16h7.5"/><rect x="3.5" y="13" width="6" height="6" rx="1.8"/>',
+    "rate": '<path d="m12 4 2.4 5 5.5.8-4 3.9 1 5.5-4.9-2.6-4.9 2.6 1-5.5-4-3.9 5.5-.8z"/>',
+    "who": '<circle cx="12" cy="8.2" r="3.7"/><path d="M4.8 19.5c.8-3.6 3.6-5.4 7.2-5.4s6.4 1.8 7.2 5.4"/>',
+    "doc": '<path d="M13.5 3.5H7A1.5 1.5 0 0 0 5.5 5v14A1.5 1.5 0 0 0 7 20.5h10a1.5 1.5 0 0 0 1.5-1.5V8.5zM13.5 3.5v5h5M9 13h6M9 16.5h4"/>',
+    "pay": '<rect x="3.5" y="5.5" width="17" height="13" rx="2.5"/><path d="M3.5 10h17M7 14.5h3.5"/>',
+}
 
 
 def stage(t, tid: str) -> str:
@@ -910,22 +961,28 @@ def logos() -> str:
     return '<ul class="tlogos">' + "".join(f'<li><img src="/assets/logos/{f}" alt="{esc(n)}" width="28" height="28" loading="lazy"></li>' for f, n in LOGOS) + "</ul>"
 
 
+def scene(name: str, cls: str = "") -> str:
+    """One of the form pages' line drawings (assets/recook/forms.js). It plays once, and again when its card is pointed at."""
+    return f'<div class="{f"rc-fig {cls}".strip()}" data-fig="{name}" data-figs="forms" data-once aria-hidden="true"></div>'
+
+
 def kinds_grid() -> str:
-    return '<ul class="tkinds">' + "".join(f"<li>{esc(KIND[k])}</li>" for k in KINDS_SHOWN) + "</ul>"
+    svg = lambda k: f'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{KIND_ICON[k]}</svg>'
+    return '<div class="tkinds">' + "".join(f'<div><h3>{svg(k)}{esc(name)}</h3><ul>{"".join(f"<li>{esc(KIND[x])}</li>" for x in ks)}</ul></div>' for k, name, ks in KIND_GROUPS) + "</div>"
 
 
 def feat_grid() -> str:
-    return '<div class="tfeats">' + "".join(f'<div class="tfeat"><h3 class="h3">{esc(a)}</h3><p>{esc(b)}</p></div>' for a, b in FEATS) + "</div>"
+    return '<ul class="tscenes tscenes--4">' + "".join(f'<li data-replay>{scene(f)}<div><h3 class="h3">{esc(a)}</h3><p>{esc(b)}</p></div></li>' for f, a, b in FEATS) + "</ul>"
 
 
 def steps(t) -> str:
     one = "It opens in Claritia, in the style you picked. Take out the health record questions first, because Claritia doesn't publish those yet." if t["held"] else "It opens in Claritia ready to go, in the style you picked. Answers are linked to your contact fields and the form goes live."
-    two = ("Read it with your team", "Go through the questions with whoever looks after privacy at your practice, and keep only what you need to reply.") if t["phi"] else ("Connect your tools", "Send answers to HubSpot, Salesforce or Omniscient, add your booking link to the thank-you, and tell your team in Slack.")
-    return f"""<ol class="tsteps reveal" data-delay="1">
-        <li><span class="tsteps__n">01</span><h3 class="h3">Use the form template</h3><p>{esc(one)}</p></li>
-        <li><span class="tsteps__n">02</span><h3 class="h3">{esc(two[0])}</h3><p>{esc(two[1])}</p></li>
-        <li><span class="tsteps__n">03</span><h3 class="h3">Share it anywhere</h3><p>Send the link, or add one line to Webflow, WordPress, Framer or any page. Every answer lands as a contact.</p></li>
-      </ol>"""
+    two = ("sign", "Read it with your team", "Go through the questions with whoever looks after privacy at your practice, and keep only what you need to reply.") if t["phi"] else ("connect", "Connect your tools", "Send answers to HubSpot, Salesforce or Omniscient, add your booking link to the thank-you, and tell your team in Slack.")
+    three = ("share", "Share it anywhere", "Send the link, or add one line to Webflow, WordPress, Framer or any page. Every answer lands as a contact.")
+    return '<ol class="tscenes tscenes--3">' + "".join(
+        f'<li data-replay>{scene(f)}<div><span class="tscenes__n">{n}</span><h3 class="h3">{esc(a)}</h3><p>{esc(b)}</p></div></li>'
+        for n, (f, a, b) in enumerate((("golive", "Use the form template", one), two, three), 1)
+    ) + "</ol>"
 
 
 def short_labels(t, n=4):
@@ -1007,6 +1064,8 @@ def template_page(t):
     looks += [x for x in others if x not in looks][: 6 - len(looks)]
     qa = faqs(t)
     nm = t["name"]
+    # The request names this template. Forms with health questions we don't publish keep the general one.
+    own = kit.own_ai("" if t["held"] else nm)
     title_h = nm if nm.lower().endswith("template") else f"{nm} template" if nm.lower().endswith(" form") else f"{nm} form template"
     body = f"""<section class="thero thero--tpl">
     <div class="wrap">
@@ -1017,7 +1076,7 @@ def template_page(t):
           <p class="lead">{esc(describe(t))}</p>
           <div class="tpl__tags"><span class="tag tag--sig">Free</span>{tags}<span class="tag">{questions(t)} questions</span>{f'<span class="tag">{pages} pages</span>' if pages > 1 else ""}</div>
         </div>
-        <div class="tpl__ctas"><a class="btn btn--primary btn--lg" href="{use}?theme={t["theme"]}" data-use="{use}" data-theme="{t["theme"]}">Use form template <span class="nudge" aria-hidden="true">&rarr;</span></a><a class="btn btn--ghost btn--lg" href="#try">Explore demo</a></div>
+        <div class="tpl__ctas"><a class="btn btn--primary btn--lg" href="{use}?theme={t["theme"]}" data-use="{use}" data-theme="{t["theme"]}">Use form template <span class="nudge" aria-hidden="true">&rarr;</span></a><a class="btn btn--ghost btn--lg" href="#try">Explore demo</a>{own}</div>
       </div>
     </div>
   </section>
@@ -1059,9 +1118,15 @@ def template_page(t):
   <section class="section">
     <div class="wrap tsplit">
       <div class="sec-head reveal"><h2 class="h2">Make it yours.<br><span class="two">No code.</span></h2><p class="lead">Change any question, add your own from {len(KINDS_SHOWN)} question types, and show each one only when it matters.</p></div>
-      <div class="reveal" data-delay="1">{kinds_grid()}</div>
+      <div class="tbuild" data-replay>{scene("build")}</div>
     </div>
-    <div class="wrap">{feat_grid()}</div>
+    <div class="wrap">{kinds_grid()}</div>
+  </section>
+  <section class="section">
+    <div class="wrap">
+      <div class="sec-head reveal"><h2 class="h2">More than questions.<br><span class="two">All of this is included.</span></h2></div>
+      {feat_grid()}
+    </div>
   </section>
   <section class="section section--tint">
     <div class="wrap">
@@ -1119,7 +1184,7 @@ def kit_list() -> str:
 def index_page():
     lead = f"{len(T):,} ready forms for {len(HAS_PAGE["industry"])} industries. Try any of them here, then use one and it goes live on your site in a click."
     who = (("shop", "form", "New quote request", "Sent from your website"), ("woman-scarf-phone", "mail", "Follow-up sent", "A few seconds later"))
-    body = f"""{kit.hero("Form templates", "for every industry", lead, who, cta=kit.buttons(("Browse form templates", "#all"), ("Start free", APP + "/signup")))}
+    body = f"""{kit.hero("Form templates", "for every industry", lead, who, cta=kit.buttons(("Browse form templates", "#all"), ("Start free", APP + "/signup"), more=kit.own_ai()))}
   {gallery(("all", ""), ORDERED)}
   <section class="section" id="categories">
     <div class="wrap">

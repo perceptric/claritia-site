@@ -838,9 +838,9 @@ button.tabb { cursor: pointer; }
 @media (max-width: 900px) { .site-footer__in { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .nav__panel--plat2 { width: 340px; }
 .menu--one { grid-template-columns: minmax(0, 1fr); }
-/* Solutions menu: an icon on every link */
-.nav__panel--sol .mcol > a, .nav__panel--sol .mlinks2 a { display: flex; align-items: center; gap: 10px; }
-.nav__panel--sol .mcol > a .i, .nav__panel--sol .mlinks2 a .i { flex: none; width: 18px; height: 18px; color: var(--green-strong, #0c8c5e); }
+/* Solutions and Templates menus: an icon on every link */
+.nav__panel--sol .mcol > a, .nav__panel--sol .mlinks2 a, .nav__panel--tmpl .mcol > a { display: flex; align-items: center; gap: 10px; }
+.nav__panel--sol .mcol > a .i, .nav__panel--sol .mlinks2 a .i, .nav__panel--tmpl .mcol > a .i { flex: none; width: 18px; height: 18px; color: var(--green-strong, #0c8c5e); }
 
 /* ---------- Motion: nav glide, menu open, footer reveal, wordmark rise, Slot figure ----------
    Every hidden starting state sits under .js and a class the script adds, so the page reads

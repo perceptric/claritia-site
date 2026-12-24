@@ -1,0 +1,45 @@
+/* "Design from your own AI": the button's logos and its pop-up (assets/own-ai.js). Raise OWN_V in tools/kit.py after a change. */
+.own-btn__l { display: inline-flex; gap: 5px; margin-right: 2px; }
+.own-btn__l img { width: 16px; height: 16px; }
+.tdesc__own { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; margin-top: 6px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 15px; color: var(--body); }
+
+/* Three buttons on a template's page: under the words until there's room beside them */
+@media (min-width: 900px) and (max-width: 1199px) { .thero--tpl .tpl__top { flex-direction: column; align-items: flex-start; } }
+
+.own-open { overflow: hidden; }
+.own { width: min(520px, calc(100vw - 32px)); max-width: none; max-height: calc(100dvh - 32px); margin: auto; padding: 0; overflow: auto; border: 0; border-radius: 20px; background: var(--surface); color: var(--text); box-shadow: var(--sh-hover); overscroll-behavior: contain; }
+.own::backdrop { background: rgba(15, 15, 15, .4); }
+.own__in { position: relative; padding: 28px; }
+.own__x { position: absolute; top: 16px; right: 16px; display: grid; width: 36px; height: 36px; place-items: center; border: 0; border-radius: 999px; background: none; color: var(--body); cursor: pointer; }
+.own__x:hover { background: var(--surface-2); color: var(--ink); }
+.own__x svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; }
+.own__art { display: flex; align-items: center; gap: 6px; padding-right: 40px; }
+.own__art span { display: grid; flex: none; width: 48px; height: 48px; place-items: center; border-radius: 12px; background: var(--surface); box-shadow: var(--sh-rest); }
+.own__art i { flex: 0 1 40px; border-top: 1px dashed var(--line-strong); }
+.own__h { margin: 20px 0 0; font-size: 24px; font-weight: 500; line-height: 1.2; letter-spacing: -.03em; color: var(--ink); outline: none; }
+.own__p { margin: 8px 0 0; font-size: 15px; line-height: 1.5; color: var(--body); }
+.own__go { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+.own__go .btn { flex: 1 1 180px; justify-content: center; gap: 8px; }
+.own__lg { display: grid; width: 24px; height: 24px; place-items: center; border-radius: 999px; background: #fff; }
+.own__say { margin: 10px 0 0; font-size: 13.5px; line-height: 1.5; color: var(--body); text-align: center; }
+.own__sub { margin: 22px 0 0; padding-top: 20px; border-top: 1px solid var(--line); font-size: 15px; font-weight: 500; line-height: 1.4; letter-spacing: -.01em; color: var(--ink); }
+.own__rows { display: grid; gap: 14px; margin: 14px 0 0; padding: 0; list-style: none; }
+.own__rows li { display: flex; align-items: center; gap: 12px; min-width: 0; }
+.own__rows img { flex: none; }
+.own__rows span { display: grid; flex: 1; min-width: 0; }
+.own__rows b { font-size: 14px; font-weight: 500; line-height: 1.45; color: var(--ink); }
+.own__rows small { font-size: 13.5px; line-height: 1.45; color: var(--body); }
+.own__rows .btn { flex: none; min-width: 124px; justify-content: center; }
+.own__mcp { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 14px; margin: 16px 0 0; padding: 10px 14px; border-radius: 10px; background: var(--surface-3); box-shadow: var(--sh-input); font-size: 13.5px; line-height: 1.45; }
+.own__mcp span { min-width: 0; color: var(--text); overflow-wrap: anywhere; user-select: all; }
+.own__mcp a { color: var(--body); text-decoration: underline; text-underline-offset: 3px; }
+.own__mcp a:hover { color: var(--ink); }
+.own :is(button, a):focus-visible { outline: none; box-shadow: var(--sh-focus); }
+.own__note { margin: 22px 0 0; padding-top: 16px; border-top: 1px solid var(--line); font-size: 13.5px; line-height: 1.5; color: var(--body); }
+@media (max-width: 480px) { .own__in { padding: 22px 18px; } .own__rows li { flex-wrap: wrap; } .own__rows .btn { width: 100%; } .own__x { top: 12px; right: 12px; } }
+@media (prefers-reduced-motion: no-preference) {
+  .own[open] { animation: own-in .24s cubic-bezier(.22, 1, .36, 1); }
+  .own[open]::backdrop { animation: own-fade .2s ease-out; }
+  @keyframes own-in { from { opacity: 0; transform: translateY(6px) scale(.985); } }
+  @keyframes own-fade { from { opacity: 0; } }
+}

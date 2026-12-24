@@ -1,7 +1,7 @@
 // The form template gallery and the live forms on each template page (tools/templates.py). No library.
 // Without this file every form still shows in full and every card still links to its page.
 
-// Dropdowns (.tdd): the filters. A click opens or closes the list; a click outside, Escape or Tab closes it.
+// Dropdowns (.tdd): the filters and the menus of pages. A click opens or closes the list; a click outside, Escape or Tab closes it.
 (function () {
   var dds = Array.prototype.slice.call(document.querySelectorAll(".tdd"));
   function close(dd) {
@@ -18,6 +18,9 @@
       dd.classList.add("is-open");
       btn.setAttribute("aria-expanded", "true");
       keepInView(list);
+      // A long menu opens at the page you're on.
+      var here = list.querySelector("[aria-current]");
+      if (here) list.scrollTop = here.offsetTop - list.clientHeight / 2;
     });
     dd.addEventListener("keydown", function (e) {
       if (e.key === "Escape" && dd.classList.contains("is-open")) { close(dd); btn.focus(); }
