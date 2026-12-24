@@ -27,7 +27,7 @@ INTRO = f"""# Claritia
 - Social: posts for LinkedIn, Instagram, X and Facebook, a social calendar, one inbox for comments, and social analytics.
 - Forms and pages: forms that show one question at a time, landing pages, 1,000 form templates, and answers sent to HubSpot, Salesforce and 10 other CRMs. Forms send view, start and lead events to Google Analytics 4.
 - Moving in: move lists from Mailchimp, Kit or beehiiv with tags and unsubscribes, or import a file of up to 1,000,000 rows.
-- MCP server: use Claritia from Claude, ChatGPT or Cursor to build forms, read answers, write emails and check email results. URL: https://app.tryclaritia.com/api/mcp
+- MCP server: use Claritia from Claude, ChatGPT or Cursor to build forms, read answers, write emails and check email results. URL: https://app.tryclaritia.com/api/mcp (no account needed to make a form), or https://app.tryclaritia.com/api/mcp/workspace to sign in to your workspace. Step-by-step guide: https://tryclaritia.com/platform/mcp
 
 ## Pricing
 

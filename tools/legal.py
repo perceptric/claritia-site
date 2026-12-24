@@ -243,6 +243,6 @@ for slug, title, desc, text in [("privacy", "Privacy Policy", "How Claritia coll
 
 # Page not found
 NOT_FOUND = kit.hero("This page got", "lost in the mail", "The link may be old. Start from the home page or browse the form templates.",
-                     before=f'<div class="rc-lost">{kit.fig("envelope", "rc-env")}</div>', cta=kit.buttons(("Go home", "/"), ("Browse form templates", "/templates"))) + kit.end()
+                     before=f'<div class="rc-lost">{kit.fig("envelope", "rc-env")}</div>', cta=kit.buttons(("Go home", "/"), ("Browse form templates", "/templates"), more=kit.own_ai(label=kit.USE_OWN))) + kit.end()
 (ROOT / "404.html").write_text(shell.head("Page not found · Claritia", "This page isn't here.", "/404", '<meta name="robots" content="noindex">\n', og=False) + "\n" + shell.body(NOT_FOUND))
 print("wrote 404")

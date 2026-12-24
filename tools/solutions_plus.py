@@ -356,8 +356,8 @@ WORDS = {
         ("Automations that sell for you", "Emails that run on their own"), ("Welcome and win-back emails that run on their own.", "Welcome emails and checkup reminders, sent on time."),
         ("Spring blend is back", "New open hours"), ("The pour, up close", "Meet our front desk"), ("Three days to go", "Free talk this week"), ("Meet the roaster", "Meet Dr. Lane"), ("Why we roast to order", "Five tips for better sleep"), ("Launch day", "Health talk today"), ("Thank you, 300 of you", "Thank you for coming"),
         ("FREE SHIPPING OVER $40", "NOW OPEN SATURDAYS"), ("NORTHWIND", "MAPLE CLINIC"), ('/assets/art/pour.jpg"', '/assets/recook/photos/consult.webp" style="object-position:50% 12%"'), ("Here&#39;s 15% off your first bag.|Here's 15% off your first bag.", "It's time for your checkup."), ("Shop coffee", "Ask for a visit"),
-        ("Plan next week’s posts for our spring sale and put them on my Claritia calendar.", "Plan next week’s posts for our health talk and put them on my Claritia calendar."),
-        ("Spring sale starts Monday", "Free health talk on Friday"), ("Our new colors, up close", "Meet the speaker"), ("48 hours left on the sale", "A few seats left"), ("Last call for 20% off", "See you tonight"),
+        ("Write an email about our spring sale and send me a test.", "Write an email about our health talk and send me a test."), ("<b>Shop the sale</b>", "<b>Save a seat</b>"),
+        ("Spring sale starts Monday", "Free health talk on Friday"),
     ],
 }
 

@@ -309,7 +309,7 @@ def sample_icons() -> str:
 def page(path, title, desc, main, extra_ld=""):
     extra = (f'<link rel="stylesheet" href="{tpl.FONTS_URL}">\n<link rel="stylesheet" href="/assets/forms.css?v={tpl.CSS_V}">\n'
              f'<link rel="stylesheet" href="/assets/themes.css?v={tpl.CSS_V}">\n<link rel="stylesheet" href="/assets/products.css?v={px.PX_V}">\n'
-             f'<link rel="stylesheet" href="/assets/integrations.css?v={IX_V}">\n<link rel="stylesheet" href="/assets/pages.css?v=13">\n<link rel="stylesheet" href="/assets/recook/workspace.css?v={shell.RC_V}">\n' + extra_ld)
+             f'<link rel="stylesheet" href="/assets/integrations.css?v={IX_V}">\n<link rel="stylesheet" href="/assets/pages.css?v=14">\n<link rel="stylesheet" href="/assets/recook/workspace.css?v={shell.RC_V}">\n' + extra_ld)
     return shell.head(title, desc, path, extra) + "\n" + shell.body(sample_icons() + main)
 
 
@@ -330,7 +330,7 @@ def tool_page(k):
     h, box = (t["name"], box.strip()) if cut and not h.strip() and box.strip() else (t["h1"], "")
     if h.endswith(" to Claritia") and not box:
         h, box = h[:-12], "to Claritia"
-    hero = kit.hero(h, box, t["sub"], who, crumb + pair, kit.buttons((f"Connect {t['name']}", f"{APP}/signup"), ("All integrations", "/integrations")) + note, id="ix-h")
+    hero = kit.hero(h, box, t["sub"], who, crumb + pair, kit.buttons((f"Connect {t['name']}", f"{APP}/signup"), ("All integrations", "/integrations"), more=kit.own_ai(label=kit.USE_OWN)) + note, id="ix-h")
     workflows = f"""    <section class="pd-sec" aria-labelledby="wf-h">
       {head_block("Workflows", "flow", f"What you can do with {esc(t['name'])}", "", "wf-h")}
       {caps(t["caps"])}
@@ -377,7 +377,7 @@ var l=document.querySelector('[data-ix-kind="'+sec.id+'"]');if(l)l.hidden=!n;});
     who = (("heroR", "logo:slack.svg", "Posted in #leads", "A few seconds ago"), ("man-explaining", "logo:hubspot.svg+salesforce.svg", "Contact updated", "In both places"))
     pair = f'<div class="ix-hubfig" aria-hidden="true">{kit.fig("plug")}</div>'
     main = kit.hero("Connect Claritia", "to the tools you use", f"Send each lead to your CRM, follow up by email and tell your team where they already work. {len(ORDER)} tools, most of them one click.",
-                    who, pair, kit.buttons(("Start free trial", f"{APP}/signup"), ("See pricing", "/pricing")), id="ix-h") + frame(f"""    <div class="ix-dir">
+                    who, pair, kit.buttons(("Start free trial", f"{APP}/signup"), ("See pricing", "/pricing"), more=kit.own_ai(label=kit.USE_OWN)), id="ix-h") + frame(f"""    <div class="ix-dir">
       <aside class="ix-side" aria-label="Kinds of integrations">{search}<nav class="ix-kinds">{side}</nav></aside>
       <div class="ix-main">{popular}{kinds}<p class="ix-none" data-ix-none hidden>No integration by that name. <a href="mailto:hello@tryclaritia.com">Tell us what you use</a>.</p></div>
     </div>""") + f'<div class="sp">{windows.rows(["tools", "sync"], "Claritia with your tools")}</div>' + kit.end("Keep your tools.", "Add Claritia") + script

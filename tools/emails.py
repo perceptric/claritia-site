@@ -170,7 +170,7 @@ def index_page() -> None:
     lead = f"{len(T)} ready emails, from a first welcome to a friendly win-back. Use one in Claritia in your own brand, or copy the HTML into the tool you already have."
     who = (("woman-laughing-laptop", "mail", "Monthly newsletter", "In your own brand"), ("man-smiling-office", "clock", "Sent on Tuesday", "At 9 in the morning"))
     feats = '<div class="tfeats">' + "".join(f'<div class="tfeat"><h3 class="h3">{esc(a)}</h3><p>{esc(b)}</p></div>' for a, b in FEATS) + "</div>"
-    body = f"""{kit.hero("Email templates", "for every moment", lead, who, cta=kit.buttons(("Browse email templates", "#all"), ("Start free", APP + "/signup")))}
+    body = f"""{kit.hero("Email templates", "for every moment", lead, who, cta=kit.buttons(("Browse email templates", "#all"), ("Start free", APP + "/signup"), more=kit.own_ai()))}
   {gallery(HOME, items)}
   <section class="section">
     <div class="wrap">
@@ -187,7 +187,7 @@ def index_page() -> None:
 def list_page(path: str, label: str, h: str, box: str, line: str, items, title: str) -> None:
     pair = tpl.PAIRS[sum(map(ord, path)) % len(tpl.PAIRS)]
     who = ((pair[0], "mail", items[0]["name"] if len(items[0]["name"]) < 25 else "New email", "In your own brand"), (pair[1], "clock", "Sent on Tuesday", "At 9 in the morning"))
-    body = f"""{kit.hero(h, box, line + " Use one in your own brand, or copy the HTML.", who, crumb(("Email templates", HOME), (label, path)))}
+    body = f"""{kit.hero(h, box, line + " Use one in your own brand, or copy the HTML.", who, crumb(("Email templates", HOME), (label, path)), f'<p class="sp-cta">{kit.own_ai()}</p>')}
   {gallery(path, mixed(items))}
   {when_list(items)}
   {close("Your next email", "is half written", ("Start free trial", APP + "/signup"))}"""
@@ -234,7 +234,7 @@ def email_page(t) -> None:
           <p class="lead">{esc(t["blurb"])}</p>
           <div class="tpl__tags"><span class="tag tag--sig">Free</span><a class="tag tag--link" href="{use_path(u["id"])}">{esc(u["label"])}</a><a class="tag tag--link" href="{ind_path(t["industry"])}">{esc(t["industryLabel"])}</a><span class="tag">{sends}</span></div>
         </div>
-        <div class="tpl__ctas"><a class="btn btn--primary btn--lg" href="{use}">Use this template{icon("arrow", "i s14 arr")}</a>{copy.format("btn--outline btn--lg", COPY)}</div>
+        <div class="tpl__ctas"><a class="btn btn--primary btn--lg" href="{use}">Use this template{icon("arrow", "i s14 arr")}</a>{copy.format("btn--outline btn--lg", COPY)}{kit.own_ai(t["name"])}</div>
       </div>
     </div>
   </section>

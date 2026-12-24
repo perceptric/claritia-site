@@ -23,9 +23,11 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&amp;display=swap">
 <link rel="stylesheet" href="/assets/site.css?v=29">
 <link rel="stylesheet" href="/assets/recook/shared.css?v=13">
+<link rel="stylesheet" href="/assets/own-ai.css?v=2">
+<script src="/assets/own-ai.js?v=2" defer></script>
 <link rel="stylesheet" href="/assets/sample.css?v=21">
 <link rel="stylesheet" href="/assets/sample-demo.css?v=7">
-<link rel="stylesheet" href="/assets/pages.css?v=13">
+<link rel="stylesheet" href="/assets/pages.css?v=14">
 <link rel="stylesheet" href="/assets/ui-art.css?v=9">
 <link rel="stylesheet" href="/assets/recook/workspace.css?v=13">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need to know design?", "acceptedAnswer": {"@type": "Answer", "text": "No. Describe the email and Claritia makes it in your brand. Change anything by asking in plain words, or edit it yourself."}}, {"@type": "Question", "name": "What emails can run on their own?", "acceptedAnswer": {"@type": "Answer", "text": "Welcome series, cart reminders, thank-you emails after an order and win-backs. They start when a customer signs up, buys or clicks."}}, {"@type": "Question", "name": "Will my emails reach the inbox?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Emails go out from your own domain, and Claritia walks you through the setup step by step."}}, {"@type": "Question", "name": "Does it work with my store?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Orders from Shopify and payments from Stripe can start an email."}}, {"@type": "Question", "name": "Can I move from Mailchimp?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Bring your people over from Mailchimp, Kit or beehiiv, with their tags and unsubscribes."}}]}</script>
@@ -196,7 +198,7 @@
 <p class="pg-crumb"><a href="/">Platform</a><span aria-hidden="true">/</span>Email</p>
 <h1 class="sp-h1" id="hero-h">On-brand emails <span class="sp-green rc-tone" style="--n:15">from one prompt</span></h1>
 <p class="sp-lead">Describe the email you want. Claritia makes it in your brand, sends it from your domain and follows up with every customer on its own.</p>
-<p class="sp-cta"><a class="btn btn--primary btn--lg" href="https://app.tryclaritia.com/signup">Start free trial<svg class="i s14 arr" aria-hidden="true"><use href="#arrow"/></svg></a><a class="btn btn--outline btn--lg" href="mailto:hello@tryclaritia.com?subject=Claritia%20demo">Book a demo</a></p>
+<p class="sp-cta"><a class="btn btn--primary btn--lg" href="https://app.tryclaritia.com/signup">Start free trial<svg class="i s14 arr" aria-hidden="true"><use href="#arrow"/></svg></a><a class="btn btn--outline btn--lg" href="mailto:hello@tryclaritia.com?subject=Claritia%20demo">Book a demo</a><a class="btn btn--outline btn--lg own-btn" href="/platform/mcp/#steps" data-own-ai=""><span class="own-btn__l"><img src="/assets/logos/claude.svg" alt="" width="16" height="16"><img src="/assets/logos/openai.svg" alt="" width="16" height="16"></span>Design from your own AI</a></p>
 <div class="pg-anim"><img src="/assets/heroes/email.webp?v=3" width="1600" height="1000" alt="A one-line request becomes a three-email welcome flow for a coffee brand, then goes live." fetchpriority="high"><iframe data-src="/assets/heroes/email.html?v=3" title="A one-line request becomes a three-email welcome flow for a coffee brand, then goes live." tabindex="-1" aria-hidden="true" loading="lazy"></iframe></div><script>document.querySelectorAll(".pg-anim iframe[data-src]").forEach(f=>setTimeout(()=>{f.onload=()=>f.classList.add("on");f.src=f.dataset.src;f.removeAttribute("data-src")},2400))</script>
 </div>
 </section>
@@ -292,6 +294,8 @@
 
 <footer class="site-footer">
   <div class="site-footer__frame">
+    <div class="own-bar"><div><h2 class="own-bar__h">Use Claritia from your own AI</h2><p>We’ll write the first message for you. You can make a form with no account.</p></div>
+<div class="own-bar__go"><a class="btn own-bar__b own-chat" data-own-chat="claude" href="https://claude.ai/new?q=Help%20me%20design%20a%20form%20for%20my%20business%20with%20Claritia%3A%20https%3A%2F%2Ftryclaritia.com%2Fplatform%2Fmcp%0A%0AAsk%20me%20what%20the%20form%20is%20for%20and%20what%20it%20needs%20to%20ask.%20When%20I%27m%20happy%20with%20it%2C%20put%20it%20live%20with%20the%20Claritia%20connector.%20If%20Claritia%20isn%27t%20connected%20yet%2C%20show%20me%20how%20to%20add%20it%20with%20this%20address%3A%20https%3A%2F%2Fapp.tryclaritia.com%2Fapi%2Fmcp" target="_blank" rel="noopener"><span class="own__lg"><img src="/assets/logos/claude.svg" alt="" width="16" height="16"></span>Open in Claude</a><a class="btn own-bar__b own-chat" data-own-chat="chatgpt" href="https://chatgpt.com/?q=Help%20me%20design%20a%20form%20for%20my%20business%20with%20Claritia%3A%20https%3A%2F%2Ftryclaritia.com%2Fplatform%2Fmcp%0A%0AAsk%20me%20what%20the%20form%20is%20for%20and%20what%20it%20needs%20to%20ask.%20When%20I%27m%20happy%20with%20it%2C%20put%20it%20live%20with%20the%20Claritia%20connector.%20If%20Claritia%20isn%27t%20connected%20yet%2C%20show%20me%20how%20to%20add%20it%20with%20this%20address%3A%20https%3A%2F%2Fapp.tryclaritia.com%2Fapi%2Fmcp" target="_blank" rel="noopener"><span class="own__lg"><img src="/assets/logos/openai.svg" alt="" width="16" height="16"></span>Open in ChatGPT</a><a class="own-bar__more" href="/platform/mcp/#steps">How to connect</a></div></div>
     <div class="site-footer__in">
       <div class="site-footer__brand">
         <a class="logo" href="/" aria-label="Claritia home"><svg aria-hidden="true"><use href="#mark"/></svg>Claritia</a>

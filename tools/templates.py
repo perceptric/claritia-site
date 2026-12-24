@@ -224,7 +224,7 @@ def page(path: str, title: str, desc: str, body: str, ld: list, fonts: str | Non
     font_links = (f'<link rel="stylesheet" href="{fonts}">\n<link rel="stylesheet" href="{FONTS_URL}" media="print" data-fonts-all>\n'
                   f'<noscript><link rel="stylesheet" href="{FONTS_URL}"></noscript>\n') if fonts else f'<link rel="stylesheet" href="{FONTS_URL}">\n'
     extra = (
-        font_links + kit.OWN_AI +
+        font_links +
         f'<link rel="stylesheet" href="/assets/forms.css?v={CSS_V}">\n'
         f'<link rel="stylesheet" href="/assets/themes.css?v={CSS_V}">\n'
         + "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>\n' for x in ld)

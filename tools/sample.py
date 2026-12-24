@@ -83,7 +83,7 @@ def hero() -> str:
 <a class="sp-pill" href="#mcp"><span class="sp-pill__tag">MCP</span><span class="sp-pill__long">Use Claritia from Claude, ChatGPT and Cursor</span><span class="sp-pill__short">Works in Claude and ChatGPT</span>{i("arrow")}</a>
 <h1 class="sp-h1" id="hero-h">The Agentic Marketing Platform for <span class="sp-green sp-rot"><span class="sp-rot__w" data-words="{ADJ}">Modern</span> <span class="sp-rot__w" data-words="{WHO}">Brands</span></span></h1>
 <p class="sp-lead">One platform for all Email, Social, Forms and Campaigns.</p>
-<p class="sp-cta"><a class="btn btn--primary btn--lg" href="{SIGNUP}">Start free trial{i("arrow")}</a><a class="btn btn--outline btn--lg" href="#demo">Watch the demo</a></p>
+<p class="sp-cta"><a class="btn btn--primary btn--lg" href="{SIGNUP}">Start free trial{i("arrow")}</a><a class="btn btn--outline btn--lg" href="#demo">Watch the demo</a>{kit.own_ai(label=kit.USE_OWN)}</p>
 {sample_scenes.hero()}
 </div>
 </section>"""
@@ -135,7 +135,7 @@ def mcp() -> str:
     return f"""<section class="sp-sec sp-agents" id="mcp" aria-labelledby="mcp-h">
 <div class="sp-frame">
 <h2 class="sp-hx" id="mcp-h">Run it in Claritia, or connect {word("claude", "Claude,")} {word("openai", "ChatGPT")} or any agent.</h2>
-<p class="sp-lead sp-lead--xl">Claritia has an API and an MCP server, so Claude, ChatGPT, Gemini, Cursor or any other agent can plan your campaigns, write your emails and read your results.</p>
+<p class="sp-lead sp-lead--xl">Claritia has an API and an MCP server, so Claude, ChatGPT, Gemini, Cursor or any other agent can build your forms, write your emails and read your results.</p>
 <p class="sp-cta sp-cta--left"><a class="btn btn--outline btn--lg" href="/platform/mcp/">Connect your agent{i("arrow")}</a></p>
 </div>
 {feats()}
