@@ -59,6 +59,10 @@ ICONS = {
     "n-back": '<path d="M9 7L4.5 11.5 9 16"/><path d="M4.5 11.5H14a5.5 5.5 0 0 1 0 11h-2" transform="translate(0 -3)"/>',
     "n-swap": '<path d="M7 7h12M15 3l4 4-4 4M17 17H5M9 13l-4 4 4 4"/>',
     "n-store": '<path d="M4 9l1.5-4.5h13L20 9"/><path d="M4 9a2.7 2.7 0 0 0 5.3 0 2.7 2.7 0 0 0 5.4 0A2.7 2.7 0 0 0 20 9M5.5 11.5V20h13v-8.5M10 20v-4.5h4V20"/>',
+    "n-star": '<path d="M12 4l2.5 5 5.5.8-4 3.9 1 5.5-5-2.6-5 2.6 1-5.5-4-3.9 5.5-.8z"/>',
+    "n-news": '<path d="M4 5h13v13a2 2 0 0 0 2 2H6a2 2 0 0 1-2-2z"/><path d="M17 9h3v9a2 2 0 0 1-2 2M7.5 9h6M7.5 12.5h6M7.5 16h3.5"/>',
+    "n-smile": '<circle cx="12" cy="12" r="8.5"/><path d="M8.5 14a4.2 4.2 0 0 0 7 0M9 9.5v.4M15 9.5v.4"/>',
+    "n-tag": '<path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H12l8 8-7.5 7.5L4 11.5z"/><path d="M8.3 8.3v.1"/>',
     "n-layers": '<path d="M12 4l8.5 4.5L12 13 3.5 8.5z"/><path d="M3.5 12.5L12 17l8.5-4.5M3.5 16.5L12 21l8.5-4.5"/>',
 }
 SPRITE_ADD = "".join(f'<symbol id="{k}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">{v}</symbol>' for k, v in ICONS.items())
@@ -118,9 +122,16 @@ EMAIL_INDUSTRIES = [("SaaS and software", "saas"), ("Ecommerce", "ecommerce"), (
 EMAILS = len(json.loads((ROOT / "tools" / "emails.json").read_text())["templates"])
 
 
+# One icon for each kind of thing, the same here and in the galleries' menus (tools/templates.py, tools/emails.py)
+TMPL_ICON = {"group/leads": "n-trend", "group/booking": "clock", "group/money": "card", "group/events": "n-cal", "group/feedback": "n-star", "group/intake": "n-users",
+             "group/apply": "n-user", "group/legal": "n-file", "saas": "n-code", "agency": "n-brief", "consulting": "n-chat", "healthcare": "n-heart",
+             "real-estate": "n-home", "education": "n-cap", "fitness": "n-dumb", "legal": "n-scale", "ecommerce": "n-cart", "food": "n-fork", "nonprofit": "n-hand",
+             "newsletters": "n-news", "welcome": "n-smile", "follow-up": "n-back", "launches": "n-rocket", "offers": "n-tag", "orders": "card", "events": "n-cal", "win-back": "n-swap"}
+
+
 def templates_panel() -> str:
     def col(head: str, links: list[tuple[str, str]]) -> str:
-        return f'<div class="mcol"><b class="mcol__h">{head}</b>' + "".join(f'<a href="{h}">{esc(n)}</a>' for n, h in links) + "</div>"
+        return f'<div class="mcol"><b class="mcol__h">{head}</b>' + "".join(f'<a href="{h}">{i(TMPL_ICON[re.sub(r"^/(email-)?templates/(industry/)?", "", h)])}{esc(n)}</a>' for n, h in links) + "</div>"
 
     def half(name: str, icon: str, home: str, line: str, uses, industries) -> str:
         return (f'<div class="tmenu__half"><a class="menu__item" href="{home}"><span class="itile">{i(icon)}</span><span><b>{name}</b><small>{line}</small></span></a>'
