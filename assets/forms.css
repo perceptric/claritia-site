@@ -85,9 +85,11 @@
 @media (min-width: 1024px) { .tgrid--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .trel__head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px 24px; margin-bottom: 32px; }
 
+/* The black line round every form, thicker when you point at it */
+:root { --form-line: 0 0 0 1px var(--ink); --form-line-on: 0 0 0 2px var(--ink), 0 14px 24px -12px rgba(0,0,0,.22); }
 /* A card: the drawing of the form, then the name */
-.tcard { display: flex; flex-direction: column; overflow: hidden; box-shadow: var(--sh-rest); border-radius: var(--r-lg); background: var(--panel); content-visibility: auto; contain-intrinsic-size: auto 420px; transition: box-shadow var(--fast) var(--ease-out), transform var(--normal) var(--ease-out); }
-.tcard:hover { box-shadow: var(--sh-hover); }
+.tcard { display: flex; flex-direction: column; overflow: hidden; box-shadow: var(--form-line); border-radius: var(--r-lg); background: var(--panel); content-visibility: auto; contain-intrinsic-size: auto 420px; transition: box-shadow var(--fast) var(--ease-out), transform var(--normal) var(--ease-out); }
+.tcard:hover { box-shadow: var(--form-line-on); }
 @media (prefers-reduced-motion: no-preference) { .tcard:hover { transform: translateY(-2px); } }
 .tcard[hidden] { display: none; }
 /* 24 cards to start with, before forms.js takes over */
@@ -123,16 +125,10 @@
 .tchecks { margin: 0; padding: 14px 16px 16px; gap: 10px; }
 .tchecks li { font-size: 13.5px; }
 .tbox__cta { width: 100%; height: 44px; }
-.tsteps { display: grid; gap: 16px; margin-top: 40px; }
-@media (min-width: 900px) { .tsteps { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-.tsteps li { display: flex; flex-direction: column; gap: 10px; padding: 24px; box-shadow: var(--sh-rest); border-radius: var(--r-lg); background: var(--panel); }
-.tsteps__n { font-size: 13px; font-weight: 500; color: var(--signal-text); }
-.tsteps p { font-size: 15px; line-height: 1.6; color: var(--muted); }
-
 /* ═══ The form on a template page, in one style: it fills the frame. Its look (cf- classes) is the app's own, in
    assets/themes.css; here is only what forms.js adds or the app draws in its own way. ═══ */
 .fth { position: relative; display: block; container-type: inline-size; background: var(--brand-bg); }
-.tpl .fth { overflow: hidden; border-radius: var(--r-2xl); box-shadow: var(--sh-rest); }
+.tpl .fth { overflow: hidden; border-radius: var(--r-2xl); box-shadow: var(--form-line); }
 
 /* The style menu */
 .tbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
@@ -161,7 +157,7 @@
 .sw--own i:nth-child(1) { background: #ff5a36; } .sw--own i:nth-child(2) { background: #5b8cff; } .sw--own i:nth-child(3) { background: #3dff7a; }
 
 /* Cards: the form as it opens, in its style (its rules come from the app, at the end of assets/themes.css) */
-.tcard .fc { border-bottom: 1px solid var(--line); }
+.tcard .fc { border-bottom: 1px solid var(--ink); }
 .tcard__pg { flex: none; white-space: nowrap; }
 
 /* One page or Multi-page */
@@ -176,10 +172,10 @@
 .tlooks { display: grid; gap: 14px; margin-top: 40px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
 @media (min-width: 900px) { .tlooks { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 @media (min-width: 1100px) { .tlooks--all { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
-.tlook { display: flex; flex-direction: column; overflow: hidden; box-shadow: var(--sh-rest); border-radius: var(--r-lg); background: var(--panel); text-align: left; transition: box-shadow var(--normal) var(--ease-out), transform var(--normal) var(--ease-out); }
-.tlook:hover, .tlook.is-on { box-shadow: 0 0 0 1px var(--green), 0 0 0 4px rgba(12,140,94,.1); }
+.tlook { display: flex; flex-direction: column; overflow: hidden; box-shadow: var(--form-line); border-radius: var(--r-lg); background: var(--panel); text-align: left; transition: box-shadow var(--normal) var(--ease-out), transform var(--normal) var(--ease-out); }
+.tlook:hover, .tlook.is-on { box-shadow: 0 0 0 2px var(--green), 0 0 0 5px rgba(12,140,94,.14); }
 @media (prefers-reduced-motion: no-preference) { .tlook:hover { transform: translateY(-2px); } }
-.tlook .fc { --fc-height: 210px; border-bottom: 1px solid var(--line); }
+.tlook .fc { --fc-height: 210px; border-bottom: 1px solid var(--ink); }
 .tlooks--all .fc { --fc-height: 170px; }
 .tlook__n { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 2px 10px; padding: 12px 14px; }
 .tlook__n .sw { grid-row: span 2; }
@@ -190,16 +186,50 @@
 /* Question types, features, steps and logos */
 .tsplit { display: grid; gap: 32px; }
 @media (min-width: 1024px) { .tsplit { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: 64px; } }
-.tkinds { display: flex; flex-wrap: wrap; gap: 8px; }
-.tkinds li { display: inline-flex; align-items: center; height: 34px; padding: 0 14px; box-shadow: var(--sh-chip); border-radius: 999px; background: var(--panel); font-size: 14px; color: var(--ink-2); }
-.tkinds li:nth-child(5n + 1) { box-shadow: 0 0 0 1px var(--green-300); background: var(--signal-soft); color: var(--signal-text); }
+/* The form being built, and its question types in six groups */
+.tbuild { padding: 20px; border-radius: 28px; background: linear-gradient(180deg, #e6f5ee, var(--green-50)); }
+.tbuild .rc-fig { aspect-ratio: 384 / 210; }
+.tkinds { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 20px; margin-top: 56px; }
+@media (min-width: 720px) { .tkinds { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 1100px) { .tkinds { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
+.tkinds h3 { display: flex; align-items: center; gap: 8px; padding-bottom: 12px; border-bottom: 1.5px solid var(--ink); font-size: 14.5px; line-height: 20px; font-weight: 600; letter-spacing: -.01em; }
+.tkinds svg { flex: none; width: 18px; height: 18px; color: var(--green-strong); }
+.tkinds ul { display: grid; gap: 8px; padding-top: 14px; }
+.tkinds li { font-size: 14.5px; line-height: 20px; color: var(--ink-2); }
+
+/* Cards led by a line drawing (assets/recook/forms.js) */
+.tscenes { display: grid; gap: 14px; margin-top: 44px; }
+.tscenes li { display: grid; grid-template-columns: 124px minmax(0, 1fr); align-items: center; gap: 16px; padding: 14px 18px 14px 14px; border-radius: 24px; background: linear-gradient(180deg, #e6f5ee, var(--green-50)); }
+.tscenes .rc-fig { aspect-ratio: 400 / 284; }
+.tscenes p { margin-top: 5px; font-size: 15px; line-height: 23px; color: #4d5a54; }
+.tscenes__n { display: grid; place-items: center; width: 26px; height: 26px; margin-bottom: 10px; border-radius: 999px; background: var(--ink); font-size: 13px; font-weight: 600; color: #fff; }
+@media (min-width: 640px) {
+  .tscenes { gap: 18px; }
+  .tscenes--4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tscenes--4 li { display: block; padding: 16px 24px 26px; border-radius: 28px; }
+  .tscenes--4 .rc-fig { width: auto; margin: 0 -6px 14px; }
+  .tscenes--3 li { grid-template-columns: 240px minmax(0, 1fr); gap: 28px; }
+}
+@media (min-width: 960px) {
+  .tscenes--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .tscenes--3 li { display: block; padding: 20px 28px 30px; border-radius: 28px; }
+  .tscenes--3 .rc-fig { margin-bottom: 14px; }
+}
+@media (max-width: 480px) { .tkinds { gap: 32px 16px; } .tkinds h3 { gap: 6px; font-size: 13.5px; } }
+@media (max-width: 360px) {
+  .tkinds h3 { align-items: flex-end; min-height: 53px; }
+  .tscenes li { grid-template-columns: 84px minmax(0, 1fr); gap: 12px; padding: 14px 12px; }
+}
+@media (min-width: 1100px) { .tscenes--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 .tfeats { display: grid; gap: 16px; margin-top: 48px; }
 @media (min-width: 640px) { .tfeats { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (min-width: 1024px) { .tfeats { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 .tfeat { display: flex; flex-direction: column; gap: 8px; padding: 22px; box-shadow: var(--sh-rest); border-radius: var(--r-lg); background: var(--panel); }
 .tfeat p { font-size: 14.5px; line-height: 1.55; color: var(--muted); }
-.tlogos { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 32px; }
-.tlogos li { display: flex; align-items: center; justify-content: center; width: 56px; height: 56px; border-radius: var(--r-lg); box-shadow: var(--sh-rest); background: var(--panel); }
+.tlogos { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin-top: 18px; }
+@media (min-width: 640px) { .tlogos { grid-template-columns: repeat(8, minmax(0, 1fr)); } }
+@media (min-width: 1100px) { .tlogos { grid-template-columns: repeat(16, minmax(0, 1fr)); } }
+.tlogos li { display: flex; align-items: center; justify-content: center; height: 64px; border-radius: var(--r-lg); box-shadow: var(--sh-rest); background: var(--panel); }
 .tlogos img { width: 28px; height: 28px; object-fit: contain; }
 
 /* ═══ The live form ═══ */

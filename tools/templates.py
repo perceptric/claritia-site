@@ -19,7 +19,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = json.loads((ROOT / "tools" / "templates.json").read_text())
 SITE = "https://tryclaritia.com"
 APP = "https://app.tryclaritia.com"
-CSS_V, JS_V = 26, 23
+CSS_V, JS_V = 27, 23
 
 T = DATA["templates"]
 KIND = DATA["kinds"]
@@ -914,16 +914,35 @@ LOGOS = [("hubspot.svg", "HubSpot"), ("salesforce.svg", "Salesforce"), ("omnisci
          ("slack.svg", "Slack"), ("gmail.svg", "Gmail"), ("mailchimp.svg", "Mailchimp"), ("typeform.svg", "Typeform"), ("googlesheets.svg", "Google Sheets"), ("notion.svg", "Notion"),
          ("stripe.svg", "Stripe"), ("zapier.svg", "Zapier"), ("webflow.svg", "Webflow"), ("wordpress.svg", "WordPress"), ("framer.svg", "Framer")]
 KINDS_SHOWN = list(KIND)
+# What a form can do. The drawing of each is in assets/recook/forms.js.
 FEATS = [
-    ("Show-if logic", "Ask the next question only when an earlier answer calls for it."),
-    ("Pages and progress", "Split long forms into pages with a progress bar."),
-    ("Scores and results", "Turn answers into a score and show each person what it means."),
-    ("Files and signatures", "Take uploads up to 10 MB and signatures drawn on any screen."),
-    ("Booking", "Open your calendar on the thank-you screen, with name and email filled in."),
-    ("Consent by region", "An opt-in box where the law asks for one, a short notice everywhere else."),
-    ("Every answer a contact", "The company comes from the work email, the campaign from the link."),
-    ("Spam stays out", "A hidden trap, rate limits and temporary emails refused."),
+    ("logic", "Show-if logic", "Ask the next question only when an earlier answer calls for it."),
+    ("pages", "Pages and progress", "Split long forms into pages with a progress bar."),
+    ("score", "Scores and results", "Turn answers into a score and show each person what it means."),
+    ("sign", "Files and signatures", "Take uploads up to 10 MB and signatures drawn on any screen."),
+    ("book", "Booking", "Open your calendar on the thank-you screen, with name and email filled in."),
+    ("consent", "Consent by region", "An opt-in box where the law asks for one, a short notice everywhere else."),
+    ("contact", "Every answer a contact", "The company comes from the work email, the campaign from the link."),
+    ("guard", "Spam stays out", "A hidden trap, rate limits and temporary emails refused."),
 ]
+# The question types in six groups, each with its icon in KIND_ICON.
+KIND_GROUPS = [
+    ("text", "Words and numbers", ("short_text", "long_text", "number", "money", "url", "statement", "hidden")),
+    ("pick", "Choices", ("single", "multi", "dropdown", "yes_no", "agree", "ranking", "matrix")),
+    ("rate", "Ratings", ("rating", "nps", "scale", "smileys", "thumbs", "slider", "range", "points")),
+    ("who", "People and dates", ("name", "email", "phone", "address", "date", "date_range", "time", "times")),
+    ("doc", "Files and tables", ("file", "signature", "terms", "table", "rows")),
+    ("pay", "Orders and payments", ("products", "amount", "calc", "payment")),
+]
+assert sorted(k for _, _, ks in KIND_GROUPS for k in ks) == sorted(KIND), "every question type belongs to one group"
+KIND_ICON = {
+    "text": '<path d="M5 6.5V5h14v1.5M12 5v14M9.5 19h5"/>',
+    "pick": '<rect x="3.5" y="5" width="6" height="6" rx="1.8"/><path d="m5.2 8 1.1 1.1 1.8-2.2M13 8h7.5M13 16h7.5"/><rect x="3.5" y="13" width="6" height="6" rx="1.8"/>',
+    "rate": '<path d="m12 4 2.4 5 5.5.8-4 3.9 1 5.5-4.9-2.6-4.9 2.6 1-5.5-4-3.9 5.5-.8z"/>',
+    "who": '<circle cx="12" cy="8.2" r="3.7"/><path d="M4.8 19.5c.8-3.6 3.6-5.4 7.2-5.4s6.4 1.8 7.2 5.4"/>',
+    "doc": '<path d="M13.5 3.5H7A1.5 1.5 0 0 0 5.5 5v14A1.5 1.5 0 0 0 7 20.5h10a1.5 1.5 0 0 0 1.5-1.5V8.5zM13.5 3.5v5h5M9 13h6M9 16.5h4"/>',
+    "pay": '<rect x="3.5" y="5.5" width="17" height="13" rx="2.5"/><path d="M3.5 10h17M7 14.5h3.5"/>',
+}
 
 
 def stage(t, tid: str) -> str:
@@ -942,22 +961,28 @@ def logos() -> str:
     return '<ul class="tlogos">' + "".join(f'<li><img src="/assets/logos/{f}" alt="{esc(n)}" width="28" height="28" loading="lazy"></li>' for f, n in LOGOS) + "</ul>"
 
 
+def scene(name: str, cls: str = "") -> str:
+    """One of the form pages' line drawings (assets/recook/forms.js). It plays once, and again when its card is pointed at."""
+    return f'<div class="{f"rc-fig {cls}".strip()}" data-fig="{name}" data-figs="forms" data-once aria-hidden="true"></div>'
+
+
 def kinds_grid() -> str:
-    return '<ul class="tkinds">' + "".join(f"<li>{esc(KIND[k])}</li>" for k in KINDS_SHOWN) + "</ul>"
+    svg = lambda k: f'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{KIND_ICON[k]}</svg>'
+    return '<div class="tkinds">' + "".join(f'<div><h3>{svg(k)}{esc(name)}</h3><ul>{"".join(f"<li>{esc(KIND[x])}</li>" for x in ks)}</ul></div>' for k, name, ks in KIND_GROUPS) + "</div>"
 
 
 def feat_grid() -> str:
-    return '<div class="tfeats">' + "".join(f'<div class="tfeat"><h3 class="h3">{esc(a)}</h3><p>{esc(b)}</p></div>' for a, b in FEATS) + "</div>"
+    return '<ul class="tscenes tscenes--4">' + "".join(f'<li data-replay>{scene(f)}<div><h3 class="h3">{esc(a)}</h3><p>{esc(b)}</p></div></li>' for f, a, b in FEATS) + "</ul>"
 
 
 def steps(t) -> str:
     one = "It opens in Claritia, in the style you picked. Take out the health record questions first, because Claritia doesn't publish those yet." if t["held"] else "It opens in Claritia ready to go, in the style you picked. Answers are linked to your contact fields and the form goes live."
-    two = ("Read it with your team", "Go through the questions with whoever looks after privacy at your practice, and keep only what you need to reply.") if t["phi"] else ("Connect your tools", "Send answers to HubSpot, Salesforce or Omniscient, add your booking link to the thank-you, and tell your team in Slack.")
-    return f"""<ol class="tsteps reveal" data-delay="1">
-        <li><span class="tsteps__n">01</span><h3 class="h3">Use the form template</h3><p>{esc(one)}</p></li>
-        <li><span class="tsteps__n">02</span><h3 class="h3">{esc(two[0])}</h3><p>{esc(two[1])}</p></li>
-        <li><span class="tsteps__n">03</span><h3 class="h3">Share it anywhere</h3><p>Send the link, or add one line to Webflow, WordPress, Framer or any page. Every answer lands as a contact.</p></li>
-      </ol>"""
+    two = ("sign", "Read it with your team", "Go through the questions with whoever looks after privacy at your practice, and keep only what you need to reply.") if t["phi"] else ("connect", "Connect your tools", "Send answers to HubSpot, Salesforce or Omniscient, add your booking link to the thank-you, and tell your team in Slack.")
+    three = ("share", "Share it anywhere", "Send the link, or add one line to Webflow, WordPress, Framer or any page. Every answer lands as a contact.")
+    return '<ol class="tscenes tscenes--3">' + "".join(
+        f'<li data-replay>{scene(f)}<div><span class="tscenes__n">{n}</span><h3 class="h3">{esc(a)}</h3><p>{esc(b)}</p></div></li>'
+        for n, (f, a, b) in enumerate((("golive", "Use the form template", one), two, three), 1)
+    ) + "</ol>"
 
 
 def short_labels(t, n=4):
@@ -1093,9 +1118,15 @@ def template_page(t):
   <section class="section">
     <div class="wrap tsplit">
       <div class="sec-head reveal"><h2 class="h2">Make it yours.<br><span class="two">No code.</span></h2><p class="lead">Change any question, add your own from {len(KINDS_SHOWN)} question types, and show each one only when it matters.</p></div>
-      <div class="reveal" data-delay="1">{kinds_grid()}</div>
+      <div class="tbuild" data-replay>{scene("build")}</div>
     </div>
-    <div class="wrap">{feat_grid()}</div>
+    <div class="wrap">{kinds_grid()}</div>
+  </section>
+  <section class="section">
+    <div class="wrap">
+      <div class="sec-head reveal"><h2 class="h2">More than questions.<br><span class="two">All of this is included.</span></h2></div>
+      {feat_grid()}
+    </div>
   </section>
   <section class="section section--tint">
     <div class="wrap">

@@ -12,30 +12,34 @@
   // ---------- Drawings ----------
   var live = [];
   // A story plays while it is on screen. It starts over each time it comes into view or its step opens; the footer's envelope
-  // plays up to the open letter, and again when you point at it.
+  // plays up to the open letter, and again when you point at it. A drawing with [data-once] plays through one time, stops on
+  // its finished picture, and plays again when you point at its card ([data-replay]).
   var tell = function (el, made, me) {
-    var step = el.closest(".sp-step"), once = el.classList.contains("rc-env--once"), going = false, halt = 0;
+    var step = el.closest(".sp-step"), whole = el.hasAttribute("data-once"), once = whole || el.classList.contains("rc-env--once"), going = false, halt = 0, busy = false;
     me.story = made;
     me.sync = function (fresh) {
       var go = me.seen && !paused && (!step || step.classList.contains("is-on"));
+      if (whole && paused && !going) made.still();
       if (go === going && !fresh) return;
       going = go;
       window.clearTimeout(halt);
-      if (!go) { if (calm.matches || step) made.still(); else made.stop(); return; }
+      busy = go;
+      if (!go) { if (calm.matches || step || whole) made.still(); else made.stop(); return; }
       made.play(true);
-      if (once) halt = window.setTimeout(function () { made.stop(); }, 4600);
+      if (once) halt = window.setTimeout(function () { busy = false; if (whole) made.still(); else made.stop(); }, whole ? made.rest * 1000 : 4600);
     };
     live.push(me);
     if (step) new MutationObserver(function () { me.sync(); }).observe(step, { attributes: true, attributeFilter: ["class"] });
-    if (once) el.addEventListener("pointerenter", function () { if (going) me.sync(true); });
-    new IntersectionObserver(function (es) { me.seen = es[es.length - 1].isIntersecting; me.sync(); }, { threshold: 0.15 }).observe(el);
+    if (once) (el.closest("[data-replay]") || el).addEventListener("pointerenter", function () { if (going && !(whole && busy)) me.sync(true); });
+    if (whole && !paused) made.seek(0);
+    new IntersectionObserver(function (es) { me.seen = es[es.length - 1].isIntersecting; me.sync(); }, { threshold: whole ? 0.45 : 0.15 }).observe(el);
   };
   var draw = function (el) {
     var F = window.RCFIGS[el.dataset.fig], HL = window.HL;
     if (!F) return;
     HL.inject(document);
     el.setAttribute("data-hairline", el.dataset.fig);
-    var made = F.mount({ stage: el, svg: HL.mk("svg", { viewBox: F.view && el.closest(".rc-ico") ? F.view : "0 0 400 320", focusable: "false" }, el) });
+    var made = F.mount({ stage: el, svg: HL.mk("svg", { viewBox: F.view && (el.closest(".rc-ico") || el.hasAttribute("data-once")) ? F.view : "0 0 400 320", focusable: "false" }, el) });
     var me = { el: el, tour: null, seen: false };
     if (F.story) { tell(el, made, me); return; }
     me.sync = function () {
@@ -50,7 +54,8 @@
   var load = function () {
     if (ready) return ready;
     var add = function (src) { return new Promise(function (ok, no) { var s = document.createElement("script"); s.src = src; s.onload = ok; s.onerror = no; document.head.appendChild(s); }); };
-    ready = add("/assets/hairline/kernel.js").then(function () { return add("/assets/recook/figures.js?v=6"); });
+    ready = add("/assets/hairline/kernel.js").then(function () { return add("/assets/recook/figures.js?v=7"); })
+      .then(function () { return document.querySelector('[data-figs="forms"]') && add("/assets/recook/forms.js?v=1"); });
     return ready;
   };
   var near = new IntersectionObserver(function (es) {
