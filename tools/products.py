@@ -268,11 +268,11 @@ def forms_page():
         + frame(features("Everything you need to turn a visit into a lead", [
             ("Describe it, and Claritia builds it", "Say what the form is for. Claritia asks what's missing, writes the questions and pages and drafts the follow-ups. Change anything by asking.", None, card("Claritia", TIA)),
             ("Logic, prices and payments", "Show a question only when an earlier answer calls for it. Price every option as people answer, and take a payment or a deposit with Stripe.", "Payments on Growth", card("Catering quote", price, "Example")),
-            ("It looks like your website", "Claritia reads your site and copies its colors, fonts, buttons and fields. Or start from one of 36 styles.", None, card("Read from acme.com", brand)),
+            ("It looks like your website", "Claritia reads your site and copies its colors, fonts, buttons and fields. Or start from one of 54 styles.", None, card("Read from acme.com", brand)),
             ("Every answer, ready to use", "Each fill is saved with the page and campaign it came from, then sent to HubSpot, Salesforce, Google Sheets, Slack or your email list.", None, card("Submissions", hogan, "Example data")),
         ]))
         + frame(how("From one sentence to live in minutes", [
-            ("Describe the form", "Tell Claritia who it's for and what it needs to ask. Or pick one of 1,000 templates."),
+            ("Describe the form", "Tell Claritia who it's for and what it needs to ask. Or pick one of 1,444 templates."),
             ("Make it yours", "Your style, your logic, your thank-you screen and your follow-up emails."),
             ("Share it or put it on your site", "A link, a QR code, or one line of code for any website."),
             ("Watch the leads come in", "Answers land in Submissions and in the tools you connect."),

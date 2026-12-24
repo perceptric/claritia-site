@@ -63,7 +63,7 @@ Read the limits before you build. These five checks show what you really get for
 
 [Claritia](/) is one platform for email, social, forms and campaigns. Its forms collect leads and start follow-up email workflows, and on paid plans they send each lead to your CRM.
 
-Claritia builds forms from a sentence and drafts the emails in your brand's voice. You approve before anything goes out. You can also start from one of 1,000 templates.
+Claritia builds forms from a sentence and drafts the emails in your brand's voice. You approve before anything goes out. You can also start from one of 1,444 templates.
 
 Its 30-day free trial gives you unlimited forms and 250 submissions, and each submission can start a follow-up email workflow. The trial includes 1,000 emails and 100 AI credits, so you can start in minutes. After the trial, plans start at $49 a month.
 
@@ -74,7 +74,7 @@ Its 30-day free trial gives you unlimited forms and 250 submissions, and each su
 ### Key features
 
 - **Form tools on every plan:** Multi-page forms, conditional logic, calculations and file uploads on every plan.
-- **Templates and styles:** 1,000 form templates and 18 form styles, all free.
+- **Templates and styles:** 1,444 form templates and 54 form styles, all free.
 - **Follow-up emails:** Each submission can start an email workflow with waits and branches, with 1,000 workflow emails a month.
 - **Sharing and data:** Webhooks and CSV export, plus embeds on WordPress, Webflow, Framer, Shopify and Squarespace.
 - **Claritia's AI form builder:** Drafts a form from one plain sentence.

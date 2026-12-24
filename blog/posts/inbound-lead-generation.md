@@ -141,7 +141,7 @@ Keep follow-up short and in your own voice. Stop it as soon as the lead books or
 
 [Claritia](/) is one platform for email, social, forms and campaigns. For inbound, each form answer starts a follow-up email workflow and sends the lead to your CRM.
 
-Claritia builds forms from a sentence or by reading your website, and drafts the follow-up emails in your brand's voice. You approve before anything goes out. You can also start from one of 1,000 templates.
+Claritia builds forms from a sentence or by reading your website, and drafts the follow-up emails in your brand's voice. You approve before anything goes out. You can also start from one of 1,444 templates.
 
 Its forms come with hidden fields and spam protection on every plan. On Growth, leads go to your CRM and Slack sends an alert with the answers. On Pro, each lead can go to the right person based on its answers, with a log of why. It has no built-in meeting booking, so you use a scheduling tool next to it.
 

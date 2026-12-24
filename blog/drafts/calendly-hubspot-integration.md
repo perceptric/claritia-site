@@ -186,7 +186,7 @@ Last, add an **Edit record** action and pick the contact property to update.
 
 [Claritia](/) is a forms, scheduling and follow-up app built for small B2B teams that want every lead from their website to reach the right rep and book a meeting before they leave the page.
 
-It builds forms from a sentence or one of 1,000 templates, opens the right person's calendar the moment the form is sent, routes each lead by its answers, and drafts follow-up emails in your brand's voice for you to approve.
+It builds forms from a sentence or one of 1,444 templates, opens the right person's calendar the moment the form is sent, routes each lead by its answers, and drafts follow-up emails in your brand's voice for you to approve.
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 

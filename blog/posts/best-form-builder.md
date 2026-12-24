@@ -63,7 +63,7 @@ Template counts look impressive, but they rarely decide whether a form works for
 
 [Claritia](/) is one platform for email, social, forms and campaigns. Each form answer starts a follow-up email workflow and sends the lead to your CRM.
 
-You can start from a sentence or one of 1,000 templates. Claritia drafts the follow-up emails in your brand's voice, and you approve them before anything goes out.
+You can start from a sentence or one of 1,444 templates. Claritia drafts the follow-up emails in your brand's voice, and you approve them before anything goes out.
 
 Claritia also writes the form draft from your sentence, or reads your website to build one, and you can always build a form by hand. It fits teams whose forms should turn visitors into leads and start the follow-up.
 
@@ -75,7 +75,7 @@ Claritia also writes the form draft from your sentence, or reads your website to
 
 - **Unlimited forms for free:** Multi-page forms, conditional logic, calculations and file uploads on every plan.
 - **Claritia's AI form builder:** Describe the form in one plain sentence and it drafts it.
-- **Templates and styles:** 1,000 form templates and 18 form styles to start from.
+- **Templates and styles:** 1,444 form templates and 54 form styles to start from.
 - **CRM connections:** Send each lead to HubSpot, Pipedrive, Attio and 9 more CRMs.
 - **Follow-up workflows:** Each submission can start an email workflow with waits and branches on answers.
 
@@ -401,7 +401,7 @@ It depends on the tool. Jotform plans below Enterprise are single-user, while Fi
 
 ## Get started
 
-Build your first form from one sentence with Claritia, or pick one of the [1,000 templates](/templates).
+Build your first form from one sentence with Claritia, or pick one of the [1,444 templates](/templates).
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first form and send your first follow-up email today.
 

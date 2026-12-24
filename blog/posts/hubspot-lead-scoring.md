@@ -180,7 +180,7 @@ HubSpot's own scoring works well once you're on Professional. These tools help f
 
 ### Claritia
 
-[Claritia](/) is one platform for email, social, forms and campaigns. Each form answer starts a follow-up email workflow and sends the lead to your CRM. Claritia builds forms from a sentence or one of 1,000 templates.
+[Claritia](/) is one platform for email, social, forms and campaigns. Each form answer starts a follow-up email workflow and sends the lead to your CRM. Claritia builds forms from a sentence or one of 1,444 templates.
 
 Claritia has no lead scoring of its own. It collects the answers your HubSpot score needs and sends them over. On Growth, the HubSpot connection is two-way, and you map each question to a contact property, so fit rules have real values to score. Hidden fields carry UTM tags, the page and the referrer, so you can score by source too.
 

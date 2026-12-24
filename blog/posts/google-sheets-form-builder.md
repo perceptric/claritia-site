@@ -66,7 +66,7 @@ Prices checked November 2026.
 
 [Claritia](/) is one platform for email, social, forms and campaigns. Each form answer starts a follow-up email workflow and sends the lead to your CRM or your sheet.
 
-Claritia builds forms from a sentence and drafts the follow-up emails in your brand's voice. You approve before anything goes out. You can also start from one of 1,000 templates.
+Claritia builds forms from a sentence and drafts the follow-up emails in your brand's voice. You approve before anything goes out. You can also start from one of 1,444 templates.
 
 Its [Google Sheets integration](/integrations/google-sheets) adds a row for each fill on Growth. The same fill can also start a follow-up email and go to your CRM.
 

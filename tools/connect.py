@@ -107,7 +107,7 @@ APPS = [
 ASKS = {
     "new": ("Without an account", "Ready to try right now", [
         ("Make a feedback form for my coffee shop. Keep it to four questions.", "You get a live link to share."),
-        ("Make an RSVP form for our open house on Saturday, and ask about food allergies.", "It starts from one of 1,000 templates."),
+        ("Make an RSVP form for our open house on Saturday, and ask about food allergies.", "It starts from one of 1,444 templates."),
         ("Make the form warmer and add a question about how they found us.", "The link stays the same."),
     ]),
     "have": ("With your workspace", "After you sign in", [

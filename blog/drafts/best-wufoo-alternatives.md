@@ -66,7 +66,7 @@ We picked tools with a visual builder that a non-designer can manage, using what
 
 ## 1. Claritia: it borrows the look of your website
 
-Matching a form to a website usually means hunting for color codes. [Claritia](/platform/forms) reads your site and picks up the colors, fonts, buttons and corners for you. It can show one question at a time, and there are 18 styles if you'd like to try something different.
+Matching a form to a website usually means hunting for color codes. [Claritia](/platform/forms) reads your site and picks up the colors, fonts, buttons and corners for you. It can show one question at a time, and there are 54 styles if you'd like to try something different.
 
 ![A panel listing what was read from a website: four colors, a font, the button style and the field corners](/assets/blog/ui/ui-forms-read-from-acme-com.webp)
 

@@ -117,7 +117,7 @@ Assignment rules cover a lot for free, but they stop at the owner field. When yo
 
 [Claritia](/) is a forms, scheduling and follow-up app built for small B2B teams that want every lead from their website to reach the right rep and book a meeting before they leave the page.
 
-It builds forms from a sentence or one of 1,000 templates, opens the right person's calendar the moment the form is sent, routes each lead by its answers, and drafts follow-up emails in your brand's voice for you to approve.
+It builds forms from a sentence or one of 1,444 templates, opens the right person's calendar the moment the form is sent, routes each lead by its answers, and drafts follow-up emails in your brand's voice for you to approve.
 
 Each form lead goes to Salesforce as a lead or a contact, matched by email so it doesn't make duplicates, and you choose whether Claritia's routing or your Salesforce assignment rules set the owner.
 

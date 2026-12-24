@@ -138,7 +138,7 @@ def templates_panel() -> str:
     def half(name: str, icon: str, home: str, line: str, uses, industries) -> str:
         return (f'<div class="tmenu__half"><a class="menu__item" href="{home}"><span class="itile">{i(icon)}</span><span><b>{name}</b><small>{line}</small></span></a>'
                 f'<div class="tmenu__cols">{col("By use case", uses)}{col("By industry", industries)}</div></div>')
-    forms = half("Forms", "n-form", "/templates", "See all 1,000 form templates", [(n, f"/templates/{h}") for n, h in FORM_USES], [(n, f"/templates/{h}") for n, h in FORM_INDUSTRIES])
+    forms = half("Forms", "n-form", "/templates", "See all 1,444 form templates", [(n, f"/templates/{h}") for n, h in FORM_USES], [(n, f"/templates/{h}") for n, h in FORM_INDUSTRIES])
     emails = half("Emails", "n-mail", "/email-templates", f"See all {EMAILS} email templates", [(n, f"/email-templates/{h}") for n, h in EMAIL_USES],
                   [(n, f"/email-templates/industry/{h}") for n, h in EMAIL_INDUSTRIES])
     return f'<div class="nav__panel nav__panel--tmpl"><div class="tmenu">{forms}{emails}</div></div>'
