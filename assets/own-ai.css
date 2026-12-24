@@ -18,22 +18,25 @@
 .own__art i { flex: 0 1 40px; border-top: 1px dashed var(--line-strong); }
 .own__h { margin: 20px 0 0; font-size: 24px; font-weight: 500; line-height: 1.2; letter-spacing: -.03em; color: var(--ink); outline: none; }
 .own__p { margin: 8px 0 0; font-size: 15px; line-height: 1.5; color: var(--body); }
-.own__steps { display: grid; gap: 18px; margin: 22px 0 0; padding: 0; list-style: none; counter-reset: own; }
-.own__steps > li { display: grid; min-width: 0; gap: 8px; padding-left: 34px; position: relative; counter-increment: own; }
-.own__steps > li::before { content: counter(own); position: absolute; top: 0; left: 0; display: grid; width: 22px; height: 22px; place-items: center; border-radius: 999px; background: var(--green-100); color: var(--green-ink); font-size: 12px; font-weight: 600; }
-.own__steps b { font-size: 15px; font-weight: 500; line-height: 22px; color: var(--ink); }
-.own__steps p { margin: 0; font-size: 14px; line-height: 1.5; color: var(--body); }
-.own__copy { display: flex; align-items: center; gap: 10px; min-width: 0; padding: 6px 6px 6px 12px; border-radius: 10px; background: var(--surface-3); box-shadow: var(--sh-input); }
-.own__copy span { flex: 1; min-width: 0; font-size: 14px; line-height: 1.45; color: var(--text); overflow-wrap: anywhere; user-select: all; }
-.own__copy .btn { flex: none; min-width: 78px; justify-content: center; }
-.own__tabs { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
-.own__tabs button { display: inline-flex; align-items: center; gap: 6px; height: 34px; padding: 0 12px; border: 0; border-radius: 999px; background: var(--surface); box-shadow: var(--sh-chip); color: var(--text); font: inherit; font-size: 14px; cursor: pointer; }
-.own__tabs button[aria-pressed="true"] { background: var(--green-100); box-shadow: 0 0 0 1px var(--green-300); color: var(--green-ink); }
-.own__tabs a { padding: 6px 2px; font-size: 14px; color: var(--body); text-decoration: underline; text-underline-offset: 3px; }
-.own__tabs a:hover { color: var(--ink); }
+.own__go { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+.own__go .btn { flex: 1 1 180px; justify-content: center; gap: 8px; }
+.own__lg { display: grid; width: 24px; height: 24px; place-items: center; border-radius: 999px; background: #fff; }
+.own__say { margin: 10px 0 0; font-size: 13.5px; line-height: 1.5; color: var(--body); text-align: center; }
+.own__sub { margin: 22px 0 0; padding-top: 20px; border-top: 1px solid var(--line); font-size: 15px; font-weight: 500; line-height: 1.4; letter-spacing: -.01em; color: var(--ink); }
+.own__rows { display: grid; gap: 14px; margin: 14px 0 0; padding: 0; list-style: none; }
+.own__rows li { display: flex; align-items: center; gap: 12px; min-width: 0; }
+.own__rows img { flex: none; }
+.own__rows span { display: grid; flex: 1; min-width: 0; }
+.own__rows b { font-size: 14px; font-weight: 500; line-height: 1.45; color: var(--ink); }
+.own__rows small { font-size: 13.5px; line-height: 1.45; color: var(--body); }
+.own__rows .btn { flex: none; min-width: 124px; justify-content: center; }
+.own__mcp { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 14px; margin: 16px 0 0; padding: 10px 14px; border-radius: 10px; background: var(--surface-3); box-shadow: var(--sh-input); font-size: 13.5px; line-height: 1.45; }
+.own__mcp span { min-width: 0; color: var(--text); overflow-wrap: anywhere; user-select: all; }
+.own__mcp a { color: var(--body); text-decoration: underline; text-underline-offset: 3px; }
+.own__mcp a:hover { color: var(--ink); }
 .own :is(button, a):focus-visible { outline: none; box-shadow: var(--sh-focus); }
 .own__note { margin: 22px 0 0; padding-top: 16px; border-top: 1px solid var(--line); font-size: 13.5px; line-height: 1.5; color: var(--body); }
-@media (max-width: 480px) { .own__in { padding: 22px 18px; } .own__x { top: 12px; right: 12px; } }
+@media (max-width: 480px) { .own__in { padding: 22px 18px; } .own__rows li { flex-wrap: wrap; } .own__rows .btn { width: 100%; } .own__x { top: 12px; right: 12px; } }
 @media (prefers-reduced-motion: no-preference) {
   .own[open] { animation: own-in .24s cubic-bezier(.22, 1, .36, 1); }
   .own[open]::backdrop { animation: own-fade .2s ease-out; }

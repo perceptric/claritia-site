@@ -1008,8 +1008,8 @@ def template_page(t):
     looks += [x for x in others if x not in looks][: 6 - len(looks)]
     qa = faqs(t)
     nm = t["name"]
-    # What to say to an assistant about this form. Forms with health questions we don't publish keep the general words.
-    own = kit.own_ai("" if t["held"] else f'Use Claritia to design a form like its “{nm}” template, for my business. Ask me what it needs first.')
+    # The request names this template. Forms with health questions we don't publish keep the general one.
+    own = kit.own_ai("" if t["held"] else nm)
     title_h = nm if nm.lower().endswith("template") else f"{nm} template" if nm.lower().endswith(" form") else f"{nm} form template"
     body = f"""<section class="thero thero--tpl">
     <div class="wrap">
