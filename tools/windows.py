@@ -83,8 +83,8 @@ def _agent(logo, name, me, tool, say, body):
 
 
 _a = lambda *cells: '<p>' + "".join(f"<span>{c}</span>" for c in cells) + "</p>"
-in_claude = _agent("claude.svg", "Claude", "Plan next week’s posts for our spring menu.", "Used Claritia to plan 4 posts", "Four posts are on your calendar. Each one waits for your yes.",
-                   _a(lg("linkedin.svg"), "<b>The story behind the menu</b>", "Mon 9:00") + _a(lg("instagram.svg"), "<b>A first look at the plates</b>", "Tue 12:30") + _a(lg("x.svg"), "<b>It’s live today</b>", "Thu 9:15") + _a(lg("facebook.svg"), "<b>Last seats for the tasting</b>", "Fri 6:00"))
+in_claude = _agent("claude.svg", "Claude", "Write an email about our spring menu.", "Used Claritia to write an email", "Your draft is ready. Would you like a test in your inbox?",
+                   _a("<b>Subject</b>", "The menu is here") + _a("<b>Button</b>", "Save my seat") + _a("<b>Brand</b>", "Your colors and voice") + _a("<b>Status</b>", "Draft"))
 in_gpt = _agent("openai.svg", "ChatGPT", "Make a sign-up form for our tasting night.", "Used Claritia to build a form", "Your form is live. Want me to change anything?",
                 '<div class="rw-mini"><b>Save your seat</b>' + field("Name", "Jamie Lee") + field("Email", "jamie@example.com") + '<span class="rw-go">Save my seat</span></div>')
 in_cursor = _agent("cursor.svg", "Cursor", "How did Tuesday’s email do?", "Used Claritia to read results", "It beat your last three. Most clicks went to the tasting link.",
@@ -111,7 +111,7 @@ WIN = {
     "flow": ("Workflows", "The follow-up takes care of itself", "Send big leads to sales and write back to everyone else. You draw the path once and it runs on every answer.", ws.form_flow, "flow"),
     "notes": ("Memory", "It remembers your brand and your goals", "Claritia AI saves your goals, your audience and what it learns as notes. You can read and change every note on the Notes page.", notes, "new"),
     "confirm": ("Your say", "Nothing goes out without your yes", "Before Claritia AI sends or publishes anything, it shows you what, to whom and when. You approve it or change it.", confirm, "new"),
-    "claude": ("Claude", "Plan your week from Claude", "Add Claritia as a connector and ask in the chat you already have open. The posts show up on your Claritia calendar.", in_claude, "new"),
+    "claude": ("Claude", "Write your next email from Claude", "Add Claritia as a connector and ask in the chat you already have open. Tia writes the email in your brand, and it waits as a draft in Claritia.", in_claude, "new"),
     "gpt": ("ChatGPT", "Build a live form in ChatGPT", "Describe the form and you get a link you can share. You can even try it before you sign up.", in_gpt, "new"),
     "cursor": ("Cursor and Claude Code", "Ask for your results where you code", "Create a key in Settings, add it to the command and ask how your emails are doing. No tab to switch to.", in_cursor, "new"),
 }

@@ -278,7 +278,8 @@ def card(p: dict, big=False) -> str:
 
 def index(posts: list) -> str:
     head = kit.hero("Notes on forms,", "email and follow-up", "Guides on forms, email follow-up and campaigns, from the people who build Claritia.",
-                    (("woman-scarf-phone", "clock", "8 min read", "Best with coffee"), ("two-men-cafe", "mail", "New guide", "Good reply rates, step by step")))
+                    (("woman-scarf-phone", "clock", "8 min read", "Best with coffee"), ("two-men-cafe", "mail", "New guide", "Good reply rates, step by step")),
+                    cta=f'<p class="sp-cta">{kit.own_ai(label=kit.USE_OWN)}</p>')
     if posts:
         cats = sorted({p["category"] for p in posts})
         chips = "".join(f'<button type="button" data-bl-cat="{esc(c)}">{esc(c)}</button>' for c in cats)

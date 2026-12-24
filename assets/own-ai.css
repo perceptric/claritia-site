@@ -1,4 +1,18 @@
-/* "Design from your own AI": the button's logos and its pop-up (assets/own-ai.js). Raise OWN_V in tools/kit.py after a change. */
+/* Claritia from the visitor's own AI: the buttons, the strip above the footer and the pop-up (assets/own-ai.js). On every
+   page. Raise OWN_V in tools/shell.py after a change. */
+.own-chat { gap: 9px; padding-left: 10px; }
+.own-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 40px; padding: 32px 40px; border-bottom: 1px solid rgba(255, 255, 255, .06); }
+.site-footer .own-bar__h { font-size: 22px; font-weight: 500; line-height: 28px; letter-spacing: -.03em; color: #fff; }
+.own-bar p { margin-top: 4px; font-size: 15px; line-height: 22px; color: rgba(255, 255, 255, .7); }
+.own-bar__go { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.own-bar__b { height: 44px; padding: 0 18px 0 10px; font-size: 15px; background: rgba(255, 255, 255, .1); color: #fff; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .14); }
+.own-bar__b:hover { background: rgba(255, 255, 255, .16); }
+.own-bar__more { padding: 12px 8px; font-size: 15px; line-height: 20px; color: #fff; text-decoration: underline; text-decoration-color: rgba(255, 255, 255, .4); text-underline-offset: 4px; }
+.own-bar__more:hover { text-decoration-color: currentColor; }
+.own-bar :is(.btn, a):focus-visible { outline: 2px solid #fff; outline-offset: 2px; border-radius: 999px; }
+@media (max-width: 767px) { .own-bar { padding: 28px 20px; } }
+@media (max-width: 480px) { .own-bar__go { width: 100%; } .own-bar__b { width: 100%; } .own-bar__more { margin: 0 auto; } }
+
 .own-btn__l { display: inline-flex; gap: 5px; margin-right: 2px; }
 .own-btn__l img { width: 16px; height: 16px; }
 .tdesc__own { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; margin-top: 6px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 15px; color: var(--body); }
@@ -32,8 +46,8 @@
 .own__rows .btn { flex: none; min-width: 124px; justify-content: center; }
 .own__mcp { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 14px; margin: 16px 0 0; padding: 10px 14px; border-radius: 10px; background: var(--surface-3); box-shadow: var(--sh-input); font-size: 13.5px; line-height: 1.45; }
 .own__mcp span { min-width: 0; color: var(--text); overflow-wrap: anywhere; user-select: all; }
-.own__mcp a { color: var(--body); text-decoration: underline; text-underline-offset: 3px; }
-.own__mcp a:hover { color: var(--ink); }
+.own__mcp a, .own__rows small a, .own__note a { color: var(--body); text-decoration: underline; text-underline-offset: 3px; }
+.own__mcp a:hover, .own__rows small a:hover, .own__note a:hover { color: var(--ink); }
 .own :is(button, a):focus-visible { outline: none; box-shadow: var(--sh-focus); }
 .own__note { margin: 22px 0 0; padding-top: 16px; border-top: 1px solid var(--line); font-size: 13.5px; line-height: 1.5; color: var(--body); }
 @media (max-width: 480px) { .own__in { padding: 22px 18px; } .own__rows li { flex-wrap: wrap; } .own__rows .btn { width: 100%; } .own__x { top: 12px; right: 12px; } }

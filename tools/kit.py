@@ -8,6 +8,7 @@ import html
 import json
 import pathlib
 import subprocess
+from urllib.parse import quote
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 APP = "https://app.tryclaritia.com"
@@ -93,16 +94,39 @@ def hero(h1: str, box: str, lead: str, who=None, before: str = "", cta: str = ""
 </section>"""
 
 
-# "Design from your own AI" (assets/own-ai.css and own-ai.js), on every page about forms. A page with the button puts OWN_AI in its <head>.
-OWN_V = 1
-OWN_AI = f'<link rel="stylesheet" href="/assets/own-ai.css?v={OWN_V}">\n<script src="/assets/own-ai.js?v={OWN_V}" defer></script>\n'
+# Claritia from the visitor's own AI (assets/own-ai.css and own-ai.js, which tools/shell.py puts on every page): a button that
+# opens the pop-up, and links that open Claude or ChatGPT with the first message written in. The script fits that message to
+# the page; these are the ones that work without it.
+MCP = f"{APP}/api/mcp"
+CHAT = {"claude": ("claude", "Claude", "https://claude.ai/new?q="), "chatgpt": ("openai", "ChatGPT", "https://chatgpt.com/?q=")}
+FIRST = f"Help me design a form for my business with Claritia: https://tryclaritia.com/platform/mcp\n\nAsk me what the form is for and what it needs to ask. When I'm happy with it, put it live with the Claritia connector. If Claritia isn't connected yet, show me how to add it with this address: {MCP}"
 
 
-def own_ai(form: str = "", size: str = " btn--lg") -> str:
+def add_to_claude(url: str = MCP) -> str:
+    """Claude's own link for adding a connector: the form opens filled in, and the person confirms."""
+    return "https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Claritia&connectorUrl=" + quote(url, safe="")
+
+
+def own_chat(which: str, look: str = "btn--primary btn--lg") -> str:
+    """Open in Claude, or Open in ChatGPT."""
+    f, name, to = CHAT[which]
+    return f'<a class="btn {look} own-chat" data-own-chat="{which}" href="{esc(to + quote(FIRST, safe=""))}" target="_blank" rel="noopener"><span class="own__lg"><img src="/assets/logos/{f}.svg" alt="" width="16" height="16"></span>Open in {name}</a>'
+
+
+def own_bar() -> str:
+    """The strip at the top of every page's footer."""
+    return f"""<div class="own-bar"><div><h2 class="own-bar__h">Use Claritia from your own AI</h2><p>We’ll write the first message for you. You can make a form with no account.</p></div>
+<div class="own-bar__go">{own_chat("claude", "own-bar__b")}{own_chat("chatgpt", "own-bar__b")}<a class="own-bar__more" href="/platform/mcp/#steps">How to connect</a></div></div>"""
+
+
+def own_ai(form: str = "", size: str = " btn--lg", label: str = "Design from your own AI") -> str:
     """The button that opens the pop-up. `form` is the template's name, on a page about one template.
     Without JavaScript it's a link to the MCP page."""
     logos = "".join(f'<img src="/assets/logos/{n}.svg" alt="" width="16" height="16">' for n in ("claude", "openai"))
-    return f'<a class="btn btn--outline{size} own-btn" href="/platform/mcp/" data-own-ai="{esc(form)}"><span class="own-btn__l">{logos}</span>Design from your own AI</a>'
+    return f'<a class="btn btn--outline{size} own-btn" href="/platform/mcp/#steps" data-own-ai="{esc(form)}"><span class="own-btn__l">{logos}</span>{esc(label)}</a>'
+
+
+USE_OWN = "Use it from your own AI"  # the label on pages that aren't about forms or emails
 
 
 def buttons(*items, more: str = "") -> str:

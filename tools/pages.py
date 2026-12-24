@@ -9,6 +9,7 @@ import json
 from collections import Counter
 import re
 
+import connect
 import kit
 import nav
 import people
@@ -23,7 +24,7 @@ ROOT = shell.ROOT
 SECTIONS = [("platform", "pages.json", "Platform"), ("solutions", "solutions.json", "Solutions"), ("compare", "compare.json", "Compare")]
 DATA = {folder: json.loads((ROOT / "tools" / src).read_text()) for folder, src, _ in SECTIONS}
 CSS = ('<link rel="stylesheet" href="/assets/sample.css?v=21">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=7">\n'
-       '<link rel="stylesheet" href="/assets/pages.css?v=13">\n<link rel="stylesheet" href="/assets/ui-art.css?v=9">\n'
+       '<link rel="stylesheet" href="/assets/pages.css?v=14">\n<link rel="stylesheet" href="/assets/ui-art.css?v=9">\n'
        f'<link rel="stylesheet" href="/assets/recook/workspace.css?v={shell.RC_V}">\n')
 JS = '<script src="/assets/sample.js?v=5" defer></script>\n'
 i, lg, tag = sample.i, sample.lg, sample.tag
@@ -85,7 +86,12 @@ def anim(p: dict) -> str:
 def hero(p: dict, group: str, top: str, me: dict, folder: str) -> str:
     crumb = f'<p class="pg-crumb"><a href="/">{top}</a><span aria-hidden="true">/</span>{esc(p["name"] if folder == "compare" else group)}</p>'
     show = "" if folder == "compare" else anim(p) if p.get("anim") else f'<div class="pg-shot">{shot(p)}</div>'
-    return kit.hero(p["h1"], p["tone"], p["lead"], me["who"], crumb, kit.buttons(("Start free trial", sample.SIGNUP), ("Book a demo", sample.DEMO), more=kit.own_ai() if p["slug"] == "forms" else ""), show)
+    if p["slug"] == "mcp":  # the guide opens with its two chats and the way to the steps
+        cta = f'<p class="sp-cta">{kit.own_chat("claude")}{kit.own_chat("chatgpt")}<a class="btn btn--outline btn--lg" href="#steps">See the steps</a></p>'
+    else:
+        own = kit.own_ai() if p["slug"] in ("forms", "email") and folder == "platform" else kit.own_ai(label=kit.USE_OWN)
+        cta = kit.buttons(("Start free trial", sample.SIGNUP), ("Book a demo", sample.DEMO), more=own)
+    return kit.hero(p["h1"], p["tone"], p["lead"], me["who"], crumb, cta, show)
 
 
 def before_after(p: dict, me: dict) -> str:
@@ -191,15 +197,14 @@ new IntersectionObserver((e,o)=>{{if(e[0].isIntersecting){{load(t.findIndex(b=>b
 def mcp_sec() -> str:
     """Use Claritia from Claude, ChatGPT or any agent: the words on the left, a chat in Claude doing the work on the right."""
     logos = "".join(f'<a class="pg-agent" href="/platform/mcp/"><img src="/assets/logos/{n}.svg" alt="" width="28" height="28">{esc(label)}</a>' for n, label in sample.AGENTS)
-    posts = [("linkedin", "Spring sale starts Monday", "Mon 9:00"), ("instagram", "Our new colors, up close", "Tue 12:30"),
-             ("x", "48 hours left on the sale", "Thu 3:15"), ("facebook", "Last call for 20% off", "Fri 6:00")]
-    rows = "".join(f'<li><img src="/assets/logos/{n}.svg" alt="" width="18" height="18"><b>{esc(t)}</b><small>{esc(w)}</small></li>' for n, t, w in posts)
-    demo = f"""<div class="pg-chat" aria-label="Claude planning a week of posts in Claritia">
+    draft = [("Subject", "Spring sale starts Monday"), ("Button", "Shop the sale"), ("Goes to", "Not picked yet"), ("Status", "Draft, test sent")]
+    rows = "".join(f'<li><small>{esc(n)}</small><b>{esc(t)}</b></li>' for n, t in draft)
+    demo = f"""<div class="pg-chat" aria-label="Claude writing an email in Claritia">
 <div class="pg-chat__top"><img src="/assets/logos/claude.svg" alt="" width="20" height="20"><b>Claude</b><span class="pg-chat__on"><i></i>Claritia connected</span></div>
 <div class="pg-chat__body">
-<div class="pg-cm pg-cm--me"><p>Plan next week’s posts for our spring sale and put them on my Claritia calendar.</p><img src="/assets/demo/women-44.jpg" alt="" width="28" height="28"></div>
-<div class="pg-cm pg-cm--tool"><img src="/assets/brand/claritia-mark.svg" alt="" width="18" height="18"><span>Claritia is planning your week</span><em class="pg-cm__spin"></em><em class="pg-cm__ok">{i("check")}Done</em></div>
-<div class="pg-cm pg-cm--ai"><img src="/assets/logos/claude.svg" alt="" width="22" height="22"><div><p>Done. Four posts are on your calendar, each at the time your followers are online.</p>
+<div class="pg-cm pg-cm--me"><p>Write an email about our spring sale and send me a test.</p><img src="/assets/demo/women-44.jpg" alt="" width="28" height="28"></div>
+<div class="pg-cm pg-cm--tool"><img src="/assets/brand/claritia-mark.svg" alt="" width="18" height="18"><span>Claritia is writing your email</span><em class="pg-cm__spin"></em><em class="pg-cm__ok">{i("check")}Done</em></div>
+<div class="pg-cm pg-cm--ai"><img src="/assets/logos/claude.svg" alt="" width="22" height="22"><div><p>Your draft is ready and a test is in your inbox. Nothing goes to customers until you say so.</p>
 <ul class="pg-cm__posts">{rows}</ul></div></div>
 </div>
 <div class="pg-chat__in"><span>Reply to Claude…</span><i>{i("arrow")}</i></div>
@@ -210,7 +215,7 @@ new IntersectionObserver(e=>{{if(e[0].isIntersecting&&!on){{on=1;run();setInterv
 <div class="sp-frame pg-mcp__grid">
 <div>
 <h2 class="sp-h2" id="mcp-h">Run it in Claritia, or from {sample.word("claude", "Claude")} and {sample.word("openai", "ChatGPT")}</h2>
-<p class="sp-lead">Ask your AI chat to plan a campaign, write an email or check your results. Claritia does the work in your brand.</p>
+<p class="sp-lead">Ask your AI chat to build a form, write an email or check your results. Claritia does the work in your brand.</p>
 <div class="pg-agents">{logos}</div>
 <p class="sp-cta sp-cta--left"><a class="btn btn--outline btn--lg" href="/platform/mcp/">Connect your agent{i("arrow")}</a></p>
 </div>
@@ -296,19 +301,19 @@ def who(p: dict) -> str:
 
 def product(p: dict, folder: str, top: str) -> str:
     """A product page: hero, a row for each app window, the green band, what else it does, who it's for, questions, the envelope."""
-    me = people.PLATFORM[p["slug"]]
+    me, mcp = people.PLATFORM[p["slug"]], p["slug"] == "mcp"
     main = f"""{sample.ICONS}
 <div class="sp">
 {hero(p, p["name"], top, me, folder)}
-{works(p)}
+{works(p) if not mcp else connect.guide() + connect.first() + connect.asks()}
 {windows.rows(me["rows"], esc(p["name"]))}
 {kit.band(*me["band"])}
-{also(p) if p.get("also") else blocks(p)}
+{"" if mcp else also(p) if p.get("also") else blocks(p)}
 {who(p)}
 {faq(p)}
 {kit.end(*me["end"], who=me["faces"])}
 </div>"""
-    head = shell.head(p["title"], p["desc"], f'/{folder}/{p["slug"]}', CSS + (kit.OWN_AI if p["slug"] == "forms" else "") + faq_ld(p))
+    head = shell.head(p["title"], p["desc"], f'/{folder}/{p["slug"]}', CSS + (connect.HEAD if mcp else "") + faq_ld(p))
     return head + shell.body(main, JS, cls="home sp-page")
 
 

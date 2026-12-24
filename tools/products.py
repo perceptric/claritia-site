@@ -113,7 +113,7 @@ def rows(items):
 # Page parts -------------------------------------------------------------------------------------------------------
 
 def hero(icon, name, title, box, sub, second, shot, who):
-    cta = kit.buttons(("Start free trial", f"{APP}/signup"), (second[0], second[1]), more=kit.own_ai() if name == "Forms" else "") + '<p class="pd-note">30-day free trial. No card needed.</p>'
+    cta = kit.buttons(("Start free trial", f"{APP}/signup"), (second[0], second[1]), more=kit.own_ai() if name == "Forms" else kit.own_ai(label=kit.USE_OWN)) + '<p class="pd-note">30-day free trial. No card needed.</p>'
     return f"""{kit.hero(title, box, sub, who, cta=cta, after=shot)}
     <div class="pd-logos">
       <p>Works with</p>
@@ -207,7 +207,7 @@ def cta():
 
 def page(slug, title, desc, main, ld=""):
     extra = (f'<link rel="stylesheet" href="{tpl.FONTS_URL}">\n<link rel="stylesheet" href="/assets/forms.css?v={tpl.CSS_V}">\n'
-             f'<link rel="stylesheet" href="/assets/themes.css?v={tpl.CSS_V}">\n<link rel="stylesheet" href="/assets/products.css?v={PX_V}">\n' + kit.OWN_AI + ld)
+             f'<link rel="stylesheet" href="/assets/themes.css?v={tpl.CSS_V}">\n<link rel="stylesheet" href="/assets/products.css?v={PX_V}">\n' + ld)
     return shell.head(title, desc, slug, extra) + "\n" + shell.body(main)
 
 
@@ -387,7 +387,7 @@ def index_page():
     """Everything in one place: the four products with their windows (tools/home_workspace.py), then what happens in order."""
     head = kit.hero("From first click", "to follow-up", "Forms that turn visitors into leads, then email and social posts that follow up, run by Claritia.",
                     (("shop", "form", "New order request", "Cake for 20 people"), ("woman-laughing-laptop", "mail", "Follow-up sent", "A few seconds later")),
-                    cta=kit.buttons(("Start free trial", f"{APP}/signup"), ("See pricing", "/pricing")) + '<p class="pd-note">30-day free trial. No card needed.</p>')
+                    cta=kit.buttons(("Start free trial", f"{APP}/signup"), ("See pricing", "/pricing"), more=kit.own_ai(label=kit.USE_OWN)) + '<p class="pd-note">30-day free trial. No card needed.</p>')
     main = f"""{sample.ICONS}
 <div class="sp">
 {head}

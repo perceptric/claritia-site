@@ -37,10 +37,10 @@ PLATFORM = {
               ["What should we send this week?", "Which post brought in the most sign-ups?", "Write a thank-you email for new customers"], "two-women-red-laptop"),
         end=("Your marketing agent", "can start today"), faces=("heroR", "man-smiling-office")),
     "mcp": dict(
-        who=(("man-keyboard", "logo:claude.svg", "Claude", "4 posts planned"), ("woman-glasses-laptop", "logo:openai.svg", "ChatGPT", "Your form is live")),
+        who=(("man-keyboard", "logo:claude.svg", "Claude", "Your draft is ready"), ("woman-glasses-laptop", "logo:openai.svg", "ChatGPT", "Your form is live")),
         rows=["claude", "gpt", "cursor"],
         band=("Stay in the chat you already have open.", "Connect Claritia once. After that, you just ask.",
-              ["Plan next week's posts in Claritia", "Make a sign-up form for my workshop", "How did Tuesday's email do?"], "man-plants-desk"),
+              ["Write an email about our spring menu", "Make a sign-up form for my workshop", "How did Tuesday's email do?"], "man-plants-desk"),
         end=("Your AI chat", "just learned marketing"), faces=("woman-glasses-laptop", "endR")),
 }
 

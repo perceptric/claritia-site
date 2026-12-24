@@ -7,6 +7,8 @@ Each menu link names the page it is meant for. Until that page exists, the link 
 docs/nav-plan.md are built, the links move to them on the next run."""
 import html, json, pathlib, re
 
+import kit
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 esc = lambda s: html.escape(s, quote=True)
 SIGNUP = "https://app.tryclaritia.com/signup"
@@ -272,6 +274,7 @@ def footer() -> str:
     support = "mailto:hello@tryclaritia.com?subject=Support"
     return f"""<footer class="site-footer">
   <div class="site-footer__frame">
+    {kit.own_bar()}
     <div class="site-footer__in">
       <div class="site-footer__brand">
         <a class="logo" href="/" aria-label="Claritia home"><svg aria-hidden="true"><use href="#mark"/></svg>Claritia</a>

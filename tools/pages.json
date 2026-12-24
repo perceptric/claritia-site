@@ -1413,7 +1413,7 @@
       "h": "Use Claritia from Claude or ChatGPT",
       "text": "Add Claritia as a connector in Claude, ChatGPT or Cursor. Build forms, read answers, write emails and check email results from the chat you already use.",
       "crumb": "Connect",
-      "ask": "Connect Claritia to Claude Code.",
+      "ask": "What can you do with Claritia connected?",
       "tools": 1,
       "say": "Run the command below with your API key. Then ask for your forms or your email results.",
       "head": [
@@ -1521,15 +1521,15 @@
     "name": "MCP server",
     "short": "Use Claritia from Claude, ChatGPT or Cursor",
     "icon": "link",
-    "title": "Claritia MCP server for Claude, ChatGPT and Cursor | Claritia",
-    "desc": "Connect Claritia to Claude, ChatGPT or Cursor. Build forms, read answers, write emails and check results from your AI chat.",
+    "title": "Connect Claritia to Claude, ChatGPT and Cursor | Claritia",
+    "desc": "A step-by-step guide to the Claritia MCP server. Add it to Claude, ChatGPT, Claude Code or Cursor, then build forms and write emails from your AI chat.",
     "h1": "Use Claritia from",
     "tone": "Claude, ChatGPT or Cursor",
     "lead": "Add Claritia as a connector. Build forms, read answers, write emails and check results from the chat you already use.",
     "crumb": "Connect",
-    "ask": "Connect Claritia to Claude Code.",
-    "tools": 1,
-    "say": "Run the command below with your API key. Then ask for your forms or your email results.",
+    "ask": "What can you do with Claritia connected?",
+    "tools": 2,
+    "say": "I can build your forms and write your emails, right here in our chat. Where would you like to start?",
     "head": [
      "Tool group",
      "What it does"
@@ -1545,29 +1545,8 @@
      ]
     ],
     "acts": [
-     "Copy the command",
-     "Open API keys"
-    ],
-    "how": [
-     "Connect in",
-     "a few minutes"
-    ],
-    "blocks": [
-     [
-      "link",
-      "Claude and ChatGPT apps",
-      "Add the server address as a connector and sign in to Claritia to approve it."
-     ],
-     [
-      "lock",
-      "Claude Code and Cursor",
-      "Create a key in Settings, under API keys, and add it to the command."
-     ],
-     [
-      "form",
-      "Try it before you sign up",
-      "Without a key, ChatGPT or Claude can build a live form from a template. Claim it within 14 days."
-     ]
+     "Build a form",
+     "Write an email"
     ],
     "works": [
      [
@@ -1586,19 +1565,35 @@
     "faq": [
      [
       "What is the server address?",
-      "https://app.tryclaritia.com/api/mcp"
+      "https://app.tryclaritia.com/api/mcp works without an account. If you have a workspace, use https://app.tryclaritia.com/api/mcp/workspace, so what your AI makes lands there."
      ],
      [
-      "How do I sign in from ChatGPT or Claude?",
-      "Add the address as a connector. You approve it on a Claritia page, so no key is pasted."
+      "Why does Claude ask me to check the message?",
+      "Claude shows that note whenever a link writes the first message for you. It's a sensible habit. Read the message, change anything you like, then send it."
      ],
      [
       "What can I do from my AI chat?",
-      "Build, edit and publish forms, read answers, write emails, send a test, schedule a send and read email results."
+      "Without an account, you can make live forms and change them. With your workspace, you can also read answers, write emails, send yourself a test, schedule a campaign and read its results. Publishing and sending from your workspace need one of its owners."
      ],
      [
-      "Are campaigns and social posts on the MCP server?",
-      "Not yet. Those are inside Claritia."
+      "Will it send anything without asking me?",
+      "A new email is saved as a draft first, and most AI apps check with you before they use a tool. A campaign to more than 500 people always waits for someone to confirm it in Claritia."
+     ],
+     [
+      "Why can't I see my form in my workspace?",
+      "It was probably made with the address that works without an account. Open the claim link your AI gave you and sign in, and the form moves into a workspace of yours. You have 14 days."
+     ],
+     [
+      "It won't connect. What can I try?",
+      "Check that the address is copied in full, with nothing after it. If it still doesn't work, remove Claritia from your AI app and add it again. Write to us if you're stuck, and we'll help."
+     ],
+     [
+      "How do I disconnect it?",
+      "Remove Claritia from the connectors or plugins in your AI app. You can also open Settings, then API keys in Claritia and revoke the app there, which signs it out right away."
+     ],
+     [
+      "Can it plan campaigns and social posts?",
+      "Not yet. Those are inside Claritia, where Tia plans them with you."
      ]
     ]
    }
