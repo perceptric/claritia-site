@@ -93,9 +93,21 @@ def hero(h1: str, box: str, lead: str, who=None, before: str = "", cta: str = ""
 </section>"""
 
 
-def buttons(*items) -> str:
-    """(label, link) for each button; the first one is the dark one."""
-    return '<p class="sp-cta">' + "".join(f'<a class="btn {"btn--primary" if n == 0 else "btn--outline"} btn--lg" href="{esc(u)}">{esc(t)}{icon("arrow", "i s14 arr") if n == 0 else ""}</a>' for n, (t, u) in enumerate(items)) + "</p>"
+# "Design from your own AI" (assets/own-ai.css and own-ai.js), on every page about forms. A page with the button puts OWN_AI in its <head>.
+OWN_V = 1
+OWN_AI = f'<link rel="stylesheet" href="/assets/own-ai.css?v={OWN_V}">\n<script src="/assets/own-ai.js?v={OWN_V}" defer></script>\n'
+
+
+def own_ai(ask: str = "", size: str = " btn--lg") -> str:
+    """The button that opens the pop-up. `ask` is what to say to the assistant, when the page is about one form.
+    Without JavaScript it's a link to the MCP page."""
+    logos = "".join(f'<img src="/assets/logos/{n}.svg" alt="" width="16" height="16">' for n in ("claude", "openai"))
+    return f'<a class="btn btn--outline{size} own-btn" href="/platform/mcp/" data-own-ai="{esc(ask)}"><span class="own-btn__l">{logos}</span>Design from your own AI</a>'
+
+
+def buttons(*items, more: str = "") -> str:
+    """(label, link) for each button; the first one is the dark one. `more` is a button already written, put last."""
+    return '<p class="sp-cta">' + "".join(f'<a class="btn {"btn--primary" if n == 0 else "btn--outline"} btn--lg" href="{esc(u)}">{esc(t)}{icon("arrow", "i s14 arr") if n == 0 else ""}</a>' for n, (t, u) in enumerate(items)) + more + "</p>"
 
 
 def band(h: str, p: str, asks, pic: str) -> str:

@@ -113,7 +113,7 @@ def rows(items):
 # Page parts -------------------------------------------------------------------------------------------------------
 
 def hero(icon, name, title, box, sub, second, shot, who):
-    cta = kit.buttons(("Start free trial", f"{APP}/signup"), (second[0], second[1])) + '<p class="pd-note">30-day free trial. No card needed.</p>'
+    cta = kit.buttons(("Start free trial", f"{APP}/signup"), (second[0], second[1]), more=kit.own_ai() if name == "Forms" else "") + '<p class="pd-note">30-day free trial. No card needed.</p>'
     return f"""{kit.hero(title, box, sub, who, cta=cta, after=shot)}
     <div class="pd-logos">
       <p>Works with</p>
@@ -207,13 +207,14 @@ def cta():
 
 def page(slug, title, desc, main, ld=""):
     extra = (f'<link rel="stylesheet" href="{tpl.FONTS_URL}">\n<link rel="stylesheet" href="/assets/forms.css?v={tpl.CSS_V}">\n'
-             f'<link rel="stylesheet" href="/assets/themes.css?v={tpl.CSS_V}">\n<link rel="stylesheet" href="/assets/products.css?v={PX_V}">\n' + ld)
+             f'<link rel="stylesheet" href="/assets/themes.css?v={tpl.CSS_V}">\n<link rel="stylesheet" href="/assets/products.css?v={PX_V}">\n' + kit.OWN_AI + ld)
     return shell.head(title, desc, slug, extra) + "\n" + shell.body(main)
 
 
 FORMS_FAQ = [
     ("What is an online form builder?", "An online form builder is a tool for making forms in your browser and putting them on your website, with no code. With Claritia you describe the form in a sentence, it builds it, and every answer is saved and sent to the tools you use."),
     ("Is Claritia's online form builder free?", "You can try it free for 30 days with no card. The trial has unlimited forms, the AI form builder, conditional logic and 250 submissions. Paid plans start at $49 a month and add more submissions, payments and integrations."),
+    ("Can I design a form with ChatGPT or Claude?", "Yes. Connect Claritia MCP to your own AI assistant and ask it for the form you want. The form goes live in Claritia, and every answer is saved there. You can start without an account and claim the form within 14 days."),
     ("How do I add a form to my website?", "Paste one line of code into any page, or follow the guides for Webflow, WordPress and Framer. The form can sit in the page or open as a popup, a slide-in, a corner button or a side tab."),
     ("Can I use Claritia instead of Google Forms?", "Yes. Paste a Google Form's edit link and its questions come over as a draft in Claritia. Your Google Form stays as it is, and the import works on every plan."),
     ("Can a form take payments?", "Yes. Forms take payments and deposits with Stripe on Growth and up, paid straight to your own Stripe account."),

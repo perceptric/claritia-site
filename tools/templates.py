@@ -193,7 +193,7 @@ def page(path: str, title: str, desc: str, body: str, ld: list, fonts: str | Non
     font_links = (f'<link rel="stylesheet" href="{fonts}">\n<link rel="stylesheet" href="{FONTS_URL}" media="print" data-fonts-all>\n'
                   f'<noscript><link rel="stylesheet" href="{FONTS_URL}"></noscript>\n') if fonts else f'<link rel="stylesheet" href="{FONTS_URL}">\n'
     extra = (
-        font_links +
+        font_links + kit.OWN_AI +
         f'<link rel="stylesheet" href="/assets/forms.css?v={CSS_V}">\n'
         f'<link rel="stylesheet" href="/assets/themes.css?v={CSS_V}">\n'
         + "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>\n' for x in ld)
@@ -629,6 +629,7 @@ def describe_box() -> str:
           <label class="tdesc__l" for="tdesc-in">Need something else? Describe the form you need.</label>
           <div class="tdesc__row"><input id="tdesc-in" class="tdesc__in" name="ask" maxlength="300" placeholder="A deposit form for custom cake orders" autocomplete="off"><button class="btn btn--primary" type="submit">Build with AI</button></div>
           <div class="tdesc__picks" hidden data-desc-picks></div>
+          <div class="tdesc__own"><span>Already use Claude or ChatGPT?</span>{kit.own_ai(size="")}</div>
         </form>"""
 
 
@@ -803,7 +804,7 @@ def combo_page(c: str, i: str, items) -> None:
     title = f"{cat_title(c)} for {who}"
     intro = f"{len(items)} free {low(CAT_LABEL[c])} form templates for {who}, like {and_list([t['name'] for t in items[:3]])}."
     crumb = f'<nav class="tcrumb" aria-label="Breadcrumb"><a href="/templates">Form templates</a><span aria-hidden="true">/</span><a href="{path_of("category", c)}">{esc(CAT_LABEL[c])}</a><span aria-hidden="true">/</span><span>{esc(IND_LABEL[i])}</span></nav>'
-    body = f"""{gallery_hero(path, title, intro + " Try each one, then use it in a click.", items, crumb)}
+    body = f"""{gallery_hero(path, title, intro + " Try each one, then use it in a click.", items, crumb, f'<p class="sp-cta">{kit.own_ai()}</p>')}
   {gallery(("category", c), items)}
   {CLOSE(esc(title) + ".", "Live on your site in a click.", APP + "/signup", "Start free trial")}"""
     page(path, f"{title} | Claritia", intro, body, [crumbs([("Form templates", "/templates"), (CAT_LABEL[c], path_of("category", c)), (IND_LABEL[i], path)])])
@@ -824,7 +825,7 @@ def kit_page(k) -> None:
     use = f"{APP}/templates/forms?kit={k['id']}"
     crumb = f'<nav class="tcrumb" aria-label="Breadcrumb"><a href="/templates">Form templates</a><span aria-hidden="true">/</span><a href="{path_of("industry", ind)}">{esc(IND_LABEL[ind])}</a><span aria-hidden="true">/</span><span>Starter kit</span></nav>'
     lead = f"The {len(items)} forms to start with: {and_list([x['name'] for x in items])}. Add them all in one click, in one style, each with its follow-up ready to turn on."
-    body = f"""{gallery_hero(path, k["name"], lead, items, crumb, kit.buttons((f"Use all {len(items)}", use)))}
+    body = f"""{gallery_hero(path, k["name"], lead, items, crumb, kit.buttons((f"Use all {len(items)}", use), more=kit.own_ai()))}
   <section class="section">
     <div class="wrap"><div class="tgrid tgrid--3">{"".join(card(x) for x in items)}</div></div>
   </section>
@@ -837,7 +838,7 @@ def list_page(kind: str, v: str, title: str, intro: str, trail: list) -> None:
     path = path_of(kind, v)
     crumb = "".join(f'<a href="{p}">{esc(n)}</a><span aria-hidden="true">/</span>' for n, p in trail)
     crumbs_ = f'<nav class="tcrumb" aria-label="Breadcrumb"><a href="/templates">Form templates</a><span aria-hidden="true">/</span>{crumb}<span>{esc(label_of(kind, v))}</span></nav>'
-    body = f"""{gallery_hero(path, title, intro + " Try each one, then use it in a click.", items, crumbs_)}
+    body = f"""{gallery_hero(path, title, intro + " Try each one, then use it in a click.", items, crumbs_, f'<p class="sp-cta">{kit.own_ai()}</p>')}
   {gallery((kind, v), items, "multi" if kind == "pages" else "one", kit_strip(v) if kind == "industry" else "")}
   {CLOSE(esc(title) + ".", "Live on your site in a click.", APP + "/signup", "Start free trial")}"""
     page(path, f"{title} | Claritia", f"{len(items)} free form templates. {intro}", body, [crumbs([("Form templates", "/templates")] + trail + [(label_of(kind, v), path)])])
@@ -1007,6 +1008,8 @@ def template_page(t):
     looks += [x for x in others if x not in looks][: 6 - len(looks)]
     qa = faqs(t)
     nm = t["name"]
+    # What to say to an assistant about this form. Forms with health questions we don't publish keep the general words.
+    own = kit.own_ai("" if t["held"] else f'Use Claritia to design a form like its “{nm}” template, for my business. Ask me what it needs first.')
     title_h = nm if nm.lower().endswith("template") else f"{nm} template" if nm.lower().endswith(" form") else f"{nm} form template"
     body = f"""<section class="thero thero--tpl">
     <div class="wrap">
@@ -1017,7 +1020,7 @@ def template_page(t):
           <p class="lead">{esc(describe(t))}</p>
           <div class="tpl__tags"><span class="tag tag--sig">Free</span>{tags}<span class="tag">{questions(t)} questions</span>{f'<span class="tag">{pages} pages</span>' if pages > 1 else ""}</div>
         </div>
-        <div class="tpl__ctas"><a class="btn btn--primary btn--lg" href="{use}?theme={t["theme"]}" data-use="{use}" data-theme="{t["theme"]}">Use form template <span class="nudge" aria-hidden="true">&rarr;</span></a><a class="btn btn--ghost btn--lg" href="#try">Explore demo</a></div>
+        <div class="tpl__ctas"><a class="btn btn--primary btn--lg" href="{use}?theme={t["theme"]}" data-use="{use}" data-theme="{t["theme"]}">Use form template <span class="nudge" aria-hidden="true">&rarr;</span></a><a class="btn btn--ghost btn--lg" href="#try">Explore demo</a>{own}</div>
       </div>
     </div>
   </section>
@@ -1119,7 +1122,7 @@ def kit_list() -> str:
 def index_page():
     lead = f"{len(T):,} ready forms for {len(HAS_PAGE["industry"])} industries. Try any of them here, then use one and it goes live on your site in a click."
     who = (("shop", "form", "New quote request", "Sent from your website"), ("woman-scarf-phone", "mail", "Follow-up sent", "A few seconds later"))
-    body = f"""{kit.hero("Form templates", "for every industry", lead, who, cta=kit.buttons(("Browse form templates", "#all"), ("Start free", APP + "/signup")))}
+    body = f"""{kit.hero("Form templates", "for every industry", lead, who, cta=kit.buttons(("Browse form templates", "#all"), ("Start free", APP + "/signup"), more=kit.own_ai()))}
   {gallery(("all", ""), ORDERED)}
   <section class="section" id="categories">
     <div class="wrap">
