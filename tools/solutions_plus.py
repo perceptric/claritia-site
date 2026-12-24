@@ -330,3 +330,44 @@ PAGES = {
                 ("Report to leaders", "See what each campaign brought in.", "results")),
         facts=["team", "crm", "emails"], links=["campaigns", "email"]),
 }
+
+# An industry's own words in the shared pictures (tools/windows.py, tools/ui_art.py), where a coffee shop's would read
+# as a mistake: (what the picture says, what this page says). tools/pages.py swaps them and stops on one it can't find.
+# Health examples keep to contact details and times, never a condition, because that's all a form here should ask.
+WORDS = {
+    "healthcare": [
+        ("Tasting sign-up", "Visit request"), ("A sign-up form for our coffee tasting. Ask what they brew with.", "A visit request form for our clinic. Ask when suits them."),
+        ("Northwind colors", "Your clinic's colors"), ("Answers go to HubSpot", "The front desk gets an alert"),
+        ("Save your seat", "Request a visit"), ("Dec 14 at 6 PM, 20 seats", "We call back within one business day"),
+        ("How do you brew?", "Best time to visit"), ("Pour over", "Morning"), ("Espresso", "Afternoon"), ("French press", "Evening"),
+        ('1.55">Save my seat', '1.55">Request my visit'), ('ua-btn--brand">Save my seat', 'ua-btn--brand">Request my visit'),
+        ("Send big leads to sales and write back to everyone else.", "Send new patients to the front desk and write back to everyone else."),
+        ("<small>Get a quote</small>", "<small>Visit request</small>"), ("Team is over 50 people", "New patient is yes"), ("To Maya, sales", "To Maya, front desk"), ("#big-leads", "#new-patients"),
+        ("Your quote is on its way", "We got your request"),
+        ("Emails that sell while you sleep", "Emails that look after people"), ("Welcome new customers and win back quiet ones on autopilot.", "Welcome new patients and remind them when a checkup is due."),
+        ("New customer</b><small>Shopify", "New patient</b><small>Visit request form"), ("/assets/logos/shopify.svg\" alt=\"\" width=\"18\" height=\"18\" loading=\"lazy\"></i><span><b>New patient", "/assets/brand/claritia-mark-small.svg\" alt=\"\" width=\"18\" height=\"18\" loading=\"lazy\"></i><span><b>New patient"),
+        ("Welcome to Northwind", "Welcome to the clinic"), ("How we roast your coffee", "What to bring to your visit"), ("15% off your next bag", "Time to book your checkup"), ("Starts with the next new customer", "Starts with the next new patient"),
+        ("from the first idea to the last sale", "from the first question to the next visit"),
+        ("A sign-up form for our coffee tasting.", "A form for new patients to ask for a visit."), ('background:#3a2216">NW<', 'background:#1f6f5c">MC<'), ("Book a coffee tasting", "Ask for a visit"), ("Sat, Dec 14", "Mon, Dec 14"),
+        ("northwindcoffee.com/tasting", "mapleclinic.example/talk"), ("LIVE TASTING", "FREE HEALTH TALK"), ("Brewing at home", "Sleeping better"),
+        ("Jamie Lee filled the tasting form", "Jamie Lee asked for a visit"), ("Your seat is saved, Jamie", "We got your request, Jamie"),
+        ("Every new lead gets an email right away.", "Every request gets an email right away."),
+        ("Signs up on the site", "Asks for a visit"), ("Welcome, here&#39;s 15% off|Welcome, here's 15% off", "What to bring to your visit"), ("Still thinking it over?", "Did you find a time?"), ("If no order", "If no visit is booked"),
+        ("Automations that sell for you", "Emails that run on their own"), ("Welcome and win-back emails that run on their own.", "Welcome emails and checkup reminders, sent on time."),
+        ("Spring blend is back", "New open hours"), ("The pour, up close", "Meet our front desk"), ("Three days to go", "Free talk this week"), ("Meet the roaster", "Meet Dr. Lane"), ("Why we roast to order", "Five tips for better sleep"), ("Launch day", "Health talk today"), ("Thank you, 300 of you", "Thank you for coming"),
+        ("FREE SHIPPING OVER $40", "NOW OPEN SATURDAYS"), ("NORTHWIND", "MAPLE CLINIC"), ('/assets/art/pour.jpg"', '/assets/recook/photos/consult.webp" style="object-position:50% 12%"'), ("Here&#39;s 15% off your first bag.|Here's 15% off your first bag.", "It's time for your checkup."), ("Shop coffee", "Ask for a visit"),
+        ("Plan next week’s posts for our spring sale and put them on my Claritia calendar.", "Plan next week’s posts for our health talk and put them on my Claritia calendar."),
+        ("Spring sale starts Monday", "Free health talk on Friday"), ("Our new colors, up close", "Meet the speaker"), ("48 hours left on the sale", "A few seats left"), ("Last call for 20% off", "See you tonight"),
+    ],
+}
+
+
+def in_words_of(slug: str, page: str) -> str:
+    """The page with an industry's own words in its pictures. `a|b` is one line written two ways; either may be there."""
+    for old, new in WORDS.get(slug, []):
+        hit = [x for x in ([old] if old.startswith("/") else old.split("|")) if x in page]
+        if not hit:
+            raise SystemExit(f"tools/solutions_plus.py WORDS[{slug}]: the pictures no longer say {old!r}")
+        for x in hit:
+            page = page.replace(x, new)
+    return f'<div class="ua-own ua-own--{slug}">{page}</div>' if slug in WORDS else page

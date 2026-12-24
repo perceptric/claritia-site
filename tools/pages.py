@@ -6,6 +6,7 @@ page and which windows it shows is in tools/people.py. Names and numbers in the 
 menus link the new pages."""
 import html
 import json
+from collections import Counter
 import re
 
 import kit
@@ -22,7 +23,7 @@ ROOT = shell.ROOT
 SECTIONS = [("platform", "pages.json", "Platform"), ("solutions", "solutions.json", "Solutions"), ("compare", "compare.json", "Compare")]
 DATA = {folder: json.loads((ROOT / "tools" / src).read_text()) for folder, src, _ in SECTIONS}
 CSS = ('<link rel="stylesheet" href="/assets/sample.css?v=21">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=7">\n'
-       '<link rel="stylesheet" href="/assets/pages.css?v=13">\n<link rel="stylesheet" href="/assets/ui-art.css?v=8">\n'
+       '<link rel="stylesheet" href="/assets/pages.css?v=13">\n<link rel="stylesheet" href="/assets/ui-art.css?v=9">\n'
        f'<link rel="stylesheet" href="/assets/recook/workspace.css?v={shell.RC_V}">\n')
 JS = '<script src="/assets/sample.js?v=5" defer></script>\n'
 i, lg, tag = sample.i, sample.lg, sample.tag
@@ -372,11 +373,7 @@ def solution(p: dict, group: dict, folder: str, top: str) -> str:
 <div class="sp">
 {hero(p, group["name"], top, me, folder)}
 {works(p)}
-{windows.rows(me["rows"], "Claritia at work", more(me["rows"]))}
-{kit.band(*me["band"])}
-{sol_cards(p, x)}
-{sol_week(x)}
-{mcp_sec()}
+{plus.in_words_of(p["slug"], windows.rows(me["rows"], "Claritia at work", more(me["rows"])) + kit.band(*me["band"]) + sol_cards(p, x) + sol_week(x) + mcp_sec())}
 {industries(p["slug"])}
 {faq(p)}
 {kit.end(who=(me["who"][0][0], me["who"][1][0]))}
@@ -422,6 +419,16 @@ def sitemap(folder: str) -> None:
 
 
 def main() -> None:
+    # How many form templates an industry's page counts, from the gallery's own data, so the number is never old.
+    count = Counter(i for t in json.loads((ROOT / "tools/templates.json").read_text())["templates"] for i in t["industries"])
+    for p in (p for group in DATA["solutions"] for p in group["pages"]):
+        key = p["slug"].replace("-", "_")
+        n = count[key] or count[key.rstrip("s")]
+        for qa in p.get("faq", []):
+            if "{forms}" in qa[1]:
+                if not n:
+                    raise SystemExit(f"tools/solutions.json: no form templates for {p['slug']}")
+                qa[1] = qa[1].replace("{forms}", str(n))
     for folder, _, top in SECTIONS:
         pages = [(p, group) for group in DATA[folder] for p in group["pages"]]
         for p, group in pages:

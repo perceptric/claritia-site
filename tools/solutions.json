@@ -1067,7 +1067,7 @@
      ],
      [
       "Are there form templates for SaaS?",
-      "Yes. There are 42 ready-made SaaS forms. Start from one and change it in the editor or ask Claritia."
+      "Yes. There are {forms} ready-made SaaS forms. Start from one and change it in the editor or ask Claritia."
      ],
      [
       "Can my whole team use it?",
@@ -1187,7 +1187,7 @@
      ],
      [
       "Are there form templates for ecommerce?",
-      "Yes. There are 21 ready-made ecommerce forms. Start from one and change it in the editor or ask Claritia."
+      "Yes. There are {forms} ready-made ecommerce forms. Start from one and change it in the editor or ask Claritia."
      ],
      [
       "Can my whole team use it?",
@@ -1307,7 +1307,7 @@
      ],
      [
       "Are there form templates for agency?",
-      "Yes. There are 24 ready-made agency forms. Start from one and change it in the editor or ask Claritia."
+      "Yes. There are {forms} ready-made agency forms. Start from one and change it in the editor or ask Claritia."
      ],
      [
       "Can my whole team use it?",
@@ -1423,7 +1423,7 @@
      ],
      [
       "Are there form templates for consulting?",
-      "Yes. There are 13 ready-made consulting forms. Start from one and change it in the editor or ask Claritia."
+      "Yes. There are {forms} ready-made consulting forms. Start from one and change it in the editor or ask Claritia."
      ],
      [
       "Can my whole team use it?",
@@ -1539,7 +1539,7 @@
      ],
      [
       "Are there form templates for healthcare?",
-      "Yes. There are 20 ready-made healthcare forms. Start from one and change it in the editor or ask Claritia."
+      "Yes. There are {forms} ready-made healthcare forms. Start from one and change it in the editor or ask Claritia."
      ],
      [
       "Can my whole team use it?",
@@ -1655,7 +1655,7 @@
      ],
      [
       "Are there form templates for real estate?",
-      "Yes. There are 28 ready-made real estate forms. Start from one and change it in the editor or ask Claritia."
+      "Yes. There are {forms} ready-made real estate forms. Start from one and change it in the editor or ask Claritia."
      ],
      [
       "Can my whole team use it?",
@@ -1771,7 +1771,7 @@
      ],
      [
       "Are there form templates for education?",
-      "Yes. There are 48 ready-made education forms. Start from one and change it in the editor or ask Claritia."
+      "Yes. There are {forms} ready-made education forms. Start from one and change it in the editor or ask Claritia."
      ],
      [
       "Can my whole team use it?",
@@ -1887,7 +1887,7 @@
      ],
      [
       "Are there form templates for legal?",
-      "Yes. There are 10 ready-made legal forms. Start from one and change it in the editor or ask Claritia."
+      "Yes. There are {forms} ready-made legal forms. Start from one and change it in the editor or ask Claritia."
      ],
      [
       "Can my whole team use it?",
@@ -2003,7 +2003,7 @@
      ],
      [
       "Are there form templates for fitness?",
-      "Yes. There are 20 ready-made fitness forms. Start from one and change it in the editor or ask Claritia."
+      "Yes. There are {forms} ready-made fitness forms. Start from one and change it in the editor or ask Claritia."
      ],
      [
       "Can my whole team use it?",
@@ -2229,7 +2229,7 @@
      ],
      [
       "Are there form templates for nonprofit?",
-      "Yes. There are 24 ready-made nonprofit forms. Start from one and change it in the editor or ask Claritia."
+      "Yes. There are {forms} ready-made nonprofit forms. Start from one and change it in the editor or ask Claritia."
      ],
      [
       "Can my whole team use it?",
@@ -3602,7 +3602,7 @@
      ],
      [
       "What does Scale add?",
-      "200,000 emails and 15,000 AI credits a month, 50 social accounts, unlimited submissions, Salesforce two-way sync, your own domain for forms, partial answers, drop-off by question and chat help."
+      "200,000 emails and 15,000 AI credits a month, 50 social accounts, unlimited submissions, Salesforce two-way sync, your own domain for forms and chat help."
      ],
      [
       "Can we talk to someone first?",

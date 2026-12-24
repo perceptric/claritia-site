@@ -152,7 +152,7 @@
     box.setAttribute("aria-label", "Cookie choices");
     box.innerHTML =
       '<p class="consent__title">Cookies on Claritia</p>' +
-      '<p class="consent__text">We use the cookies the site needs to work. With your OK, we\'ll also use analytics cookies to see which pages help. You can change this any time with Cookie settings at the bottom of the page. <a href="/privacy#cookies">Privacy</a></p>' +
+      '<p class="consent__text">We use the cookies the site needs to work. With your OK, we\'ll also use analytics cookies to see which pages help. <span class="consent__later">You can change this any time with Cookie settings at the bottom of the page.</span> <a href="/privacy#cookies">Privacy</a></p>' +
       '<div class="consent__choices"' + (showChoices ? "" : " hidden") + '>' +
         '<label class="consent__row"><span><b>Needed</b><small>Keeps the site working and remembers this choice. Always on.</small></span><input type="checkbox" checked disabled></label>' +
         '<label class="consent__row"><span><b>Analytics</b><small>Counts visits and clicks so we can improve the site. Nothing is sold.</small></span><input type="checkbox" id="consent-analytics"' + (now.analytics ? " checked" : "") + '></label>' +

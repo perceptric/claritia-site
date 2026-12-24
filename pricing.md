@@ -26,25 +26,26 @@ Plans are priced by how many emails you send. Forms and social come with every p
 | **Forms** | | | | | |
 | Unlimited forms | Yes | Yes | Yes | Yes | Yes |
 | Multi-page forms + progress bar | Yes | Yes | Yes | Yes | Yes |
-| 15 field types | Yes | Yes | Yes | Yes | Yes |
+| 36 field types | Yes | Yes | Yes | Yes | Yes |
 | File uploads | Yes | Yes | Yes | Yes | Yes |
 | Conditional logic and page skips | Yes | Yes | Yes | Yes | Yes |
 | Calculations and formulas | Yes | Yes | Yes | Yes | Yes |
 | Hidden fields (UTM tags, page, referrer) | Yes | Yes | Yes | Yes | Yes |
 | Pre-fill from the link | Yes | Yes | Yes | Yes | Yes |
 | Checks on every field | Yes | Yes | Yes | Yes | Yes |
-| Thank-you screen | Yes | Yes | Yes | Yes | Yes |
-| 18 form styles | Yes | Yes | Yes | Yes | Yes |
+| Thank-you screen with a button to your booking page | Yes | Yes | Yes | Yes | Yes |
+| Save and finish later | Yes | Yes | Yes | Yes | Yes |
+| Where people leave, page by page | Yes | Yes | Yes | Yes | Yes |
+| 36 form styles | Yes | Yes | Yes | Yes | Yes |
 | 1,000 form templates | Yes | Yes | Yes | Yes | Yes |
 | Works on phones and by keyboard | Yes | Yes | Yes | Yes | Yes |
 | e-Signatures | – | Yes | Yes | Yes | Yes |
 | Stripe payment | – | Yes | Yes | Yes | Yes |
 | Redirect on completion | – | Yes | Yes | Yes | Yes |
 | Custom brand | – | Yes | Yes | Yes | Yes |
+| Partial answers, with the question each person stopped on | – | – | Yes | Yes | Yes |
 | Form translation (soon) | – | – | Yes | Yes | Yes |
 | Block duplicate answers (soon) | – | – | Yes | Yes | Yes |
-| Partial answers | – | – | – | Yes | Yes |
-| Drop-off by question | – | – | – | Yes | Yes |
 | A/B testing (soon) | – | – | – | Yes | Yes |
 | Ad pixels (soon) | – | – | – | Yes | Yes |
 | Your own domain for forms | – | – | – | Yes | Yes |

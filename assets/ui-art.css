@@ -425,3 +425,11 @@
   .pr-also .ua-person > .ua-tag { justify-self: end; width: auto; }
   .pr-also .ua-person > span, .pr-also .ua-task { font-size: 11.5px; }
 }
+
+/* A clinic's own colors in the pictures, in place of the coffee shop's browns (tools/solutions_plus.py, WORDS). */
+.ua-own--healthcare :is(.ua-btn--brand, .ua-pf .ua-btn, .ua-form .ua-btn, .ua-mail__top) { background: #1f6f5c; }
+.ua-own--healthcare :is(.ua-mail, .ua-site__b) { background: #f6fbf9; }
+.ua-own--healthcare .ua-mail__top { color: #fff; }
+.ua-own--healthcare :is(.ua-mail__logo, .ua-mail__h, .ua-site__t b) { color: #14463b; }
+.ua-own--healthcare .ua-site__t small { color: #1f6f5c; }
+.ua-own--healthcare .ua-mail__btn { background: #1f6f5c; }

@@ -19,7 +19,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = json.loads((ROOT / "tools" / "templates.json").read_text())
 SITE = "https://tryclaritia.com"
 APP = "https://app.tryclaritia.com"
-CSS_V, JS_V = 25, 21
+CSS_V, JS_V = 25, 22
 
 T = DATA["templates"]
 KIND = DATA["kinds"]
@@ -247,6 +247,17 @@ def middle(f):
     return int(n) if n == int(n) else n
 
 
+# The questions whose own box or group carries aria-required.
+SAYS_REQ = {"short_text", "email", "phone", "url", "long_text", "number", "money", "date", "time", "date_range", "address",
+            "single", "yes_no", "agree", "rating", "nps", "scale", "smileys", "thumbs", "amount"}
+
+
+def is_own(f) -> bool:
+    """Whether a contact question is about the person filling the form in: only then may the browser offer their own
+    email or phone. A reference's or a guardian's stays empty, so nobody sends their own by mistake."""
+    return f.get("map") == f["kind"] or bool(re.match(r"(your |personal |signer )?(email|phone)\b(?! for purchase)", f["label"], re.I))
+
+
 def field(f, pre: str = "", fk: str = "", ask: int = 0) -> str:
     """One question, in the same parts as in the app (its src/lib/studio/fromForm.ts, src/lib/forms/element.ts and
     src/lib/forms/extras.ts), whose classes here start with cf-. What forms.js holds on to starts with cf__. `fk` is the
@@ -254,7 +265,11 @@ def field(f, pre: str = "", fk: str = "", ask: int = 0) -> str:
     k, key = f["kind"], f["key"]
     fid = f"{pre}f-{key}"
     req = f.get("required")
-    star = '<span class="cf-rq" aria-hidden="true">*</span>' if req else ""
+    # One box, or a group of radios, says it's required itself. What has no such state (a set of checkboxes, a menu
+    # button, a file) says it in its label, for screen readers only.
+    says = k in SAYS_REQ
+    rq = ' aria-required="true"' if req else ""
+    star = ('<span class="cf-rq" aria-hidden="true">*</span>' + ("" if says else '<span class="sr-only"> (required)</span>')) if req else ""
     attrs = f'data-key="{key}" data-kind="{k}"' + (" data-req" if req else "")
     if f.get("show"):
         attrs += f' data-show="{esc(json.dumps(f["show"]))}"'
@@ -287,17 +302,20 @@ def field(f, pre: str = "", fk: str = "", ask: int = 0) -> str:
     if k in ("short_text", "email", "phone", "url"):
         typ = {"email": "email", "phone": "tel", "url": "url"}.get(k, "text")
         ac = {"email": "email", "phone": "tel", "url": "url"}.get(k, f.get("auto") or ("organization" if f.get("map") == "company" else "off"))
-        return wrap(label, f'<input class="cf-field" id="{fid}" name="{key}" type="{typ}" autocomplete="{ac}"{ph}>')
+        if k in ("email", "phone") and not is_own(f):
+            ac = "off"
+        return wrap(label, f'<input class="cf-field" id="{fid}" name="{key}" type="{typ}" autocomplete="{ac}"{ph}{rq}>')
     if k == "long_text":
-        return wrap(label, f'<textarea class="cf-field" id="{fid}" name="{key}" rows="4"{ph}></textarea>')
+        return wrap(label, f'<textarea class="cf-field" id="{fid}" name="{key}" rows="4"{ph}{rq}></textarea>')
     if k in ("number", "money"):
-        return wrap(label, f'<input class="cf-field" id="{fid}" name="{key}" type="text" inputmode="decimal"{ph}>')
+        return wrap(label, f'<input class="cf-field" id="{fid}" name="{key}" type="text" inputmode="decimal"{ph}{rq}>')
     if k in ("date", "time"):
-        return wrap(label, f'<input class="cf-field" id="{fid}" name="{key}" type="{k}">')
+        bday = ' autocomplete="bday"' if f["label"].strip().lower() in ("date of birth", "your date of birth") else ""
+        return wrap(label, f'<input class="cf-field" id="{fid}" name="{key}" type="{k}"{bday}{rq}>')
     if k == "date_range":
-        return wrap(label, f'<div class="cf-mn"><div class="cf-r2"><input class="cf-field" id="{fid}" name="{key}.from" type="date" aria-label="From"><input class="cf-field" name="{key}.to" type="date" aria-label="To"></div></div>')
+        return wrap(label, f'<div class="cf-mn"><div class="cf-r2"><input class="cf-field" id="{fid}" name="{key}.from" type="date" aria-label="From"{rq}><input class="cf-field" name="{key}.to" type="date" aria-label="To"{rq}></div></div>')
     if k == "address":
-        p = lambda n, phx, ac: f'<input class="cf-field" name="{key}.{n}" autocomplete="{ac}" placeholder="{phx}" aria-label="{phx}"' + (f' id="{fid}"' if n == "line1" else "") + ">"
+        p = lambda n, phx, ac: f'<input class="cf-field" name="{key}.{n}" autocomplete="{ac}" placeholder="{phx}" aria-label="{phx}"' + (f' id="{fid}"' if n == "line1" else "") + (rq if n in ("line1", "city") else "") + ">"
         return wrap(label, f'<div class="cf-mn">{p("line1", "Street address", "address-line1")}{p("line2", "Apartment, suite (optional)", "address-line2")}<div class="cf-r2">{p("city", "City", "address-level2")}{p("region", "State or region", "address-level1")}</div><div class="cf-r2">{p("postal", "Postal code", "postal-code")}{p("country", "Country", "country-name")}</div></div>')
     if k in ("single", "multi", "yes_no"):
         typ = "checkbox" if k == "multi" else "radio"
@@ -308,27 +326,27 @@ def field(f, pre: str = "", fk: str = "", ask: int = 0) -> str:
         if f.get("other") and k == "single":
             items += f'<label class="cf-choice"><input type="radio" name="{key}" value="__other"> Other</label>'
             other = f'<input class="cf-field cf__other" name="{key}.other" placeholder="Type your answer" aria-label="Other" hidden>'
-        return wrap(group, f'<div class="cf-choices cf__opts" role="{"radiogroup" if typ == "radio" else "group"}" aria-labelledby="{fid}-l">{items}</div>{other}', " cf-ask" if ask else "")
+        return wrap(group, f'<div class="cf-choices cf__opts" role="{"radiogroup" if typ == "radio" else "group"}" aria-labelledby="{fid}-l"{rq if typ == "radio" else ""}>{items}</div>{other}', " cf-ask" if ask else "")
     if k == "agree":
-        return f'<div class="cf__f cf-q" {attrs}><label class="cf-check cf__label"><input type="checkbox" name="{key}" value="yes"><span>{esc(f["label"])}{star}</span></label>{help_}{err}</div>'
+        return f'<div class="cf__f cf-q" {attrs}><label class="cf-check cf__label"><input type="checkbox" name="{key}" value="yes"{rq}><span>{esc(f["label"])}{star}</span></label>{help_}{err}</div>'
     if k == "dropdown":
         items = "".join(f'<li role="option" aria-selected="false" data-value="{esc(o)}"><label><input type="radio" name="{key}" value="{esc(o)}">{esc(o)}</label></li>' for o in f.get("options", []))
         return wrap(label, f'<button class="cf-field cf-cl-pick cf__dd-btn" id="{fid}" type="button" aria-haspopup="listbox" aria-expanded="false"><span class="cf__dd-val">{esc(f.get("placeholder") or "Choose one")}</span><svg aria-hidden="true"><use href="#i-chev"/></svg></button><ul class="cf__dd-list" role="listbox" aria-labelledby="{fid}">{items}</ul>', " cf__dd")
     if k == "rating":
         n = f.get("max", 5)
         items = "".join(f'<label class="cf__star"><input type="radio" name="{key}" value="{i}" aria-label="{i} of {n}"><span aria-hidden="true">★</span></label>' for i in range(1, n + 1))
-        return wrap(group, f'<div class="cf-rt cf-rs cf__stars" role="radiogroup" aria-labelledby="{fid}-l">{items}</div>', row)
+        return wrap(group, f'<div class="cf-rt cf-rs cf__stars" role="radiogroup" aria-labelledby="{fid}-l"{rq}>{items}</div>', row)
     if k in ("nps", "scale"):
         lo, hi = (0, 10) if k == "nps" else (f.get("min", 1), f.get("max", 5))
         a = f.get("minLabel") or ("Not likely" if k == "nps" else "")
         b = f.get("maxLabel") or ("Very likely" if k == "nps" else "")
         items = "".join(f'<label><input type="radio" name="{key}" value="{i}"><span>{i}</span></label>' for i in range(lo, hi + 1))
         ends = f'<p class="cf-text cf-help cf__ends"><span>{esc(a)}</span><span>{esc(b)}</span></p>' if a or b else ""
-        return wrap(group, f'<div class="cf__scale"><div class="cf-rt cf-rn cf__steps" role="radiogroup" aria-labelledby="{fid}-l" style="--n:{hi - lo + 1}">{items}</div>{ends}</div>', row)
+        return wrap(group, f'<div class="cf__scale"><div class="cf-rt cf-rn cf__steps" role="radiogroup" aria-labelledby="{fid}-l"{rq} style="--n:{hi - lo + 1}">{items}</div>{ends}</div>', row)
     if k in ("smileys", "thumbs"):
         faces = [(ICONS["thumb"].replace("<svg ", '<svg style="transform:rotate(180deg)" ', 1), "Thumbs down"), (ICONS["thumb"], "Thumbs up")] if k == "thumbs" else list(zip(ICONS["faces"], ICONS["names"]))
         items = "".join(f'<button type="button" role="radio" aria-checked="false" aria-label="{n}" data-v="{i + 1}" tabindex="{-1 if i else 0}">{svg}</button>' for i, (svg, n) in enumerate(faces))
-        return wrap(group, f'<div class="cf-xf cf__faces" role="radiogroup" {lab_by}>{items}</div>', row)
+        return wrap(group, f'<div class="cf-xf cf__faces" role="radiogroup" {lab_by}{rq}>{items}</div>', row)
     if k == "products":
         items = "".join(f'<span><span>{esc(o)}</span><br><span class="cf-xm">{money(p)}</span></span><div class="cf-xb"><button type="button" class="cf-pl" data-step="-1" aria-label="One less {esc(o)}">−</button><input class="cf-field cf-in" type="number" min="0" max="999" step="1" inputmode="numeric" name="{key}::{esc(o)}" value="0" aria-label="How many {esc(o)}"><button type="button" class="cf-pl" data-step="1" aria-label="One more {esc(o)}">+</button></div><span></span>' for o, p in zip(f["options"], f["prices"]))
         return wrap(group, f'<div class="cf-xr"><div class="cf-xq cf__items" role="group" {lab_by}>{items}</div><p class="cf-xm" aria-live="polite" data-total>Total $0.00</p></div>')
@@ -338,7 +356,7 @@ def field(f, pre: str = "", fk: str = "", ask: int = 0) -> str:
         return wrap(group, f'<div class="cf-xr"><div class="cf-xq cf__items" role="group" {lab_by}>{items}</div><p class="cf-xm" aria-live="polite" data-points="{n}">{n} of {n} points left</p></div>')
     if k == "amount":
         items = "".join(f'<button type="button" class="cf-pl" role="radio" aria-checked="false" data-v="{p}">${p:,}</button>' for p in f["prices"])
-        return wrap(group, f'<div class="cf-xr"><div class="cf-xb cf__amounts" role="radiogroup" {lab_by}>{items}</div><input class="cf-field cf-in" type="number" min="0" step="0.01" inputmode="decimal" name="{key}" placeholder="Other amount" aria-label="Other amount"></div>')
+        return wrap(group, f'<div class="cf-xr"><div class="cf-xb cf__amounts" role="radiogroup" {lab_by}{rq}>{items}</div><input class="cf-field cf-in" type="number" min="0" step="0.01" inputmode="decimal" name="{key}" placeholder="Other amount" aria-label="Other amount"></div>')
     if k in ("table", "times"):
         cols = f["options"]
         cell = lambda r, c: (f'<td><input type="checkbox" name="{key}::{esc(r)}" value="{esc(c)}" aria-label="{esc(r)}, {esc(c)}"></td>' if k == "times" else
@@ -348,7 +366,7 @@ def field(f, pre: str = "", fk: str = "", ask: int = 0) -> str:
         return wrap(group, f'<div class="cf-xs" role="group" {lab_by}><table class="cf-xt"><tbody><tr><th></th>{head}</tr>{rows}</tbody></table></div>')
     if k == "rows":
         typ = {"email": "email", "phone": "tel", "date": "date"}
-        cells = "".join(f'<div class="cf-gf" data-l="{esc(c["label"])}"><input class="cf-field cf-in" type="{typ.get(c.get("type"), "text")}" name="{key}::{i}" aria-label="{esc(c["label"])}" placeholder="{esc(c["label"])}"{" inputmode=decimal" if c.get("type") == "number" else ""}></div>' for i, c in enumerate(f["cols"]))
+        cells = "".join(f'<div class="cf-gf" data-l="{esc(c["label"])}"><input class="cf-field cf-in" type="{typ.get(c.get("type"), "text")}" autocomplete="off" name="{key}::{i}" aria-label="{esc(c["label"])}" placeholder="{esc(c["label"])}"{" inputmode=decimal" if c.get("type") == "number" else ""}></div>' for i, c in enumerate(f["cols"]))
         return wrap(group, f'<div class="cf-gr">{cells}</div><button type="button" class="cf-bt" data-add="{f.get("max", 10)}">{esc(f.get("add") or "Add another")}</button>', " cf__rows")
     if k == "slider":
         lo, hi, mid, d = f.get("min", 0), f.get("max", 100), middle(f), "$" if f.get("format") == "money" else ""
@@ -900,10 +918,12 @@ def feat_grid() -> str:
     return '<div class="tfeats">' + "".join(f'<div class="tfeat"><h3 class="h3">{esc(a)}</h3><p>{esc(b)}</p></div>' for a, b in FEATS) + "</div>"
 
 
-def steps(use: str) -> str:
+def steps(t) -> str:
+    one = "It opens in Claritia, in the style you picked. Take out the health record questions first, because Claritia doesn't publish those yet." if t["held"] else "It opens in Claritia ready to go, in the style you picked. Answers are linked to your contact fields and the form goes live."
+    two = ("Read it with your team", "Go through the questions with whoever looks after privacy at your practice, and keep only what you need to reply.") if t["phi"] else ("Connect your tools", "Send answers to HubSpot, Salesforce or Omniscient, add your booking link to the thank-you, and tell your team in Slack.")
     return f"""<ol class="tsteps reveal" data-delay="1">
-        <li><span class="tsteps__n">01</span><h3 class="h3">Use the form template</h3><p>It opens in Claritia ready to go, in the style you picked. Answers are linked to your contact fields and the form goes live.</p></li>
-        <li><span class="tsteps__n">02</span><h3 class="h3">Connect your tools</h3><p>Send answers to HubSpot, Salesforce or Omniscient, open your calendar after a booking form, and tell your team in Slack.</p></li>
+        <li><span class="tsteps__n">01</span><h3 class="h3">Use the form template</h3><p>{esc(one)}</p></li>
+        <li><span class="tsteps__n">02</span><h3 class="h3">{esc(two[0])}</h3><p>{esc(two[1])}</p></li>
         <li><span class="tsteps__n">03</span><h3 class="h3">Share it anywhere</h3><p>Send the link, or add one line to Webflow, WordPress, Framer or any page. Every answer lands as a contact.</p></li>
       </ol>"""
 
@@ -938,12 +958,12 @@ def faqs(t):
         (f"Can I customize the {low} form?", f"Yes. Add, remove and reorder questions, change the wording and options, and set which ones are required. Pick one of {len(THEMES)} styles or your own color. Tailor can also rewrite the wording for your business from one sentence."),
         (f"What does the {low} form collect?", (f"It asks for {and_list(labs)}" + (f", plus {questions(t) - len(labs)} more questions" if questions(t) > len(labs) else "") + ". You can add or remove any of them.") if labs else f"It has {questions(t)} questions, listed on this page. You can add or remove any of them."),
         (f"Is the {low} form mobile-friendly?", "Yes. Every form fits phones, tablets and computers, and works with a keyboard and screen readers."),
-        (f"Is the {low} form template free?", "Yes. Every form template is free on every plan, including the free one. Use it, change it and share it as often as you like."),
-        ("Where do the answers go?", "Each answer is saved in Claritia with the page and campaign the visitor came from. From there it can sync to HubSpot, Salesforce or Omniscient."),
+        (f"Is the {low} form template free?", "Yes. Every form template is free on every plan and in the 30-day trial. Use it, change it and share it as often as you like."),
+        ("Where do the answers go?", "Each answer is saved in Claritia with the page and campaign the visitor came from." + ("" if t["phi"] else " From there it can sync to HubSpot, Salesforce or Omniscient.")),
         ("How do I put it on my website?", "Share the link, or paste one line of code where the form should show. It fits any website, including Webflow, WordPress, Framer and plain HTML."),
     ]
     if t["phi"]:
-        qa.append(("Can it collect health information?", "This form asks for health details, so it stays a draft until your workspace confirms a signed business associate agreement (BAA) with us."))
+        qa.append(("Can it collect health information?", "Not health records, for now. This form asks about things like medicines or conditions, and Claritia doesn't publish those questions yet. Take them out and the rest is ready to use, so people can reach you and share the details in your own care system." if t["held"] else "Keep it to contact details and the reason someone is reaching out. Claritia isn't set up to hold health records yet, so ask for medical details in your own care system."))
     elif t["news"]:
         qa.append(("Does it ask for consent?", "Yes. Visitors in the EU, the UK and other strict regions see an opt-in box; everyone else sees a short notice. Claritia saves the exact words each person saw."))
     return qa
@@ -1017,8 +1037,8 @@ def template_page(t):
           <ul class="checks tchecks">
             <li><svg aria-hidden="true"><use href="#i-check"/></svg>Each answer is saved with the person who sent it.</li>
             <li><svg aria-hidden="true"><use href="#i-check"/></svg>{"The page, the campaign and the consent the visitor gave" if t["news"] else "The page and the campaign"} are saved with it.</li>
-            <li><svg aria-hidden="true"><use href="#i-check"/></svg>It can sync to HubSpot, Salesforce or Omniscient.</li>
-            {'<li><svg aria-hidden="true"><use href="#i-check"/></svg>The thank-you screen opens your booking link, with the name and email filled in.</li>' if s["end"].get("booking") else ""}
+            {'<li><svg aria-hidden="true"><use href="#i-check"/></svg>It can sync to HubSpot, Salesforce or Omniscient.</li>' if not t["phi"] else ""}
+            {'<li><svg aria-hidden="true"><use href="#i-check"/></svg>Add your booking link, and the thank-you shows a Book a time button.</li>' if t["next"] else ""}
             {'<li><svg aria-hidden="true"><use href="#i-check"/></svg>Each person sees their score and what it means.</li>' if s["end"].get("score") else ""}
             {'<li><svg aria-hidden="true"><use href="#i-check"/></svg>It comes with a follow-up email, ready for you to read and turn on.</li>' if "follow-up" in t["does"] else ""}
             {'<li><svg aria-hidden="true"><use href="#i-check"/></svg>People can save and finish later from a link sent by email.</li>' if s.get("resume") else ""}
@@ -1046,7 +1066,7 @@ def template_page(t):
   <section class="section section--tint">
     <div class="wrap">
       <div class="sec-head reveal"><h2 class="h2">Answers go where you work.<br><span class="two">Live in a minute.</span></h2></div>
-      {steps(use)}
+      {steps(t)}
       <div class="reveal" data-delay="2">{logos()}</div>
     </div>
   </section>
@@ -1066,7 +1086,7 @@ def template_page(t):
 
 
 INDEX_QA = [
-    ("Are the form templates free?", "Yes. Every form template is free on every plan, including the free one."),
+    ("Are the form templates free?", "Yes. Every form template is free on every plan and in the 30-day trial."),
     ("Can I change a form template?", "Yes. Change any question, its wording and options, the order, the style and the thank-you screen. Tailor can rewrite the wording for your business from one sentence."),
     ("Can I match my brand?", f"Pick one of {len(THEMES)} styles, then set your own button color. Every style works on phones and with a keyboard."),
     ("Where do the answers go?", "Each answer is saved in Claritia. It can sync to HubSpot, Salesforce or Omniscient."),

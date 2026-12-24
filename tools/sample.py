@@ -438,7 +438,7 @@ MAIN = f"""{ICONS}
 
 TITLE = "Claritia: The Agentic Marketing Platform"
 DESC = "One platform for all Email, Social, Forms and Campaigns. Plan, write, post and send every piece from one workspace."
-CSS = '<link rel="stylesheet" href="/assets/sample.css?v=21">\n<link rel="stylesheet" href="/assets/ui-art.css?v=8">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=7">\n'
+CSS = '<link rel="stylesheet" href="/assets/sample.css?v=21">\n<link rel="stylesheet" href="/assets/ui-art.css?v=9">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=7">\n'
 JS = '<script src="/assets/sample.js?v=8" defer></script>\n'
 
 def main() -> None:
