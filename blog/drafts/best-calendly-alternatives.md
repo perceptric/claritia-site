@@ -65,7 +65,7 @@ Most of these tools handle a single booking link well. These five checks set the
 
 [Claritia](/) is a forms, scheduling and follow-up app for small B2B teams. It gets each website lead to the right rep and booked into a meeting before they leave the page.
 
-It builds forms from a sentence or one of 1,000 templates, opens the right person's calendar the moment the form is sent, routes each lead by its answers, and drafts follow-up emails in your brand's voice for you to approve. The visitor picks a time inside the form itself, and workflows follow up after each booking.
+It builds forms from a sentence or one of 1,444 templates, opens the right person's calendar the moment the form is sent, routes each lead by its answers, and drafts follow-up emails in your brand's voice for you to approve. The visitor picks a time inside the form itself, and workflows follow up after each booking.
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 

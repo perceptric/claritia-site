@@ -152,7 +152,7 @@ Forms can be shared by email, link, or embed. Responses show up as live charts, 
 
 [Claritia](/) is one platform for email, social, forms and campaigns. Claritia builds forms from a sentence, and each answer can start a follow-up email workflow.
 
-You can also start from one of 1,000 templates. Claritia drafts the follow-up emails in your brand's voice, and you approve them before anything goes out.
+You can also start from one of 1,444 templates. Claritia drafts the follow-up emails in your brand's voice, and you approve them before anything goes out.
 
 Claritia comes with 100 AI credits in the 30-day free trial, and a whole new form uses 10. Google Forms import is free, and the Google Sheets integration starts on Growth at $39 a month, billed yearly.
 
@@ -208,4 +208,4 @@ Let AI write the first draft from a clear prompt. Add the logic and the sheet yo
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form with Claritia and send answers to Google Sheets, free for 30 days.
 
-You can also see the [Google Forms import](/integrations/google-forms) or browse 1,000 free [form templates](/templates).
+You can also see the [Google Forms import](/integrations/google-forms) or browse 1,444 free [form templates](/templates).

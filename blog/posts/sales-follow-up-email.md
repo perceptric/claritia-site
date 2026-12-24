@@ -228,7 +228,7 @@ A few rules that apply to all of them:
 
 [Claritia](/) is one platform for email, social, forms and campaigns. Each form answer starts a follow-up email workflow and sends the lead to your CRM.
 
-Claritia builds forms from a sentence or one of 1,000 templates and drafts follow-up emails in your brand's voice. You approve each one before it goes out.
+Claritia builds forms from a sentence or one of 1,444 templates and drafts follow-up emails in your brand's voice. You approve each one before it goes out.
 
 Several of the templates above can run as workflows, so they go out at the right time without anyone remembering to send them:
 

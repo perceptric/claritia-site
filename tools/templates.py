@@ -19,7 +19,19 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = json.loads((ROOT / "tools" / "templates.json").read_text())
 SITE = "https://tryclaritia.com"
 APP = "https://app.tryclaritia.com"
-CSS_V, JS_V = 27, 23
+CSS_V, JS_V = 28, 24
+
+# The app calls its general group "All industries". Here that is the name of the menu row that shows everything,
+# and these templates have a page of their own, so the site says who they are for.
+for _x in DATA["industries"]:
+    if _x["value"] == "general":
+        _x["label"] = "Any business"
+for _x in DATA["templates"]:
+    if _x["industry"] == "general":
+        _x["industryLabel"] = "Any business"
+for _x in DATA["kits"]:
+    if _x["industry"] == "general":
+        _x["name"] = "Any business starter kit"
 
 T = DATA["templates"]
 KIND = DATA["kinds"]
@@ -125,6 +137,71 @@ def items_of(kind: str, v: str):
 def low(label: str) -> str:
     """A label inside a sentence: lower case, except words that are all capitals (NPS, RSVP, IT, HR) and SaaS."""
     return " ".join(w if (w.isupper() and len(w) > 1) or w == "SaaS" else w.lower() for w in label.split())
+
+
+SMALL = {"a", "an", "and", "as", "at", "but", "by", "for", "from", "in", "near", "of", "on", "or", "the", "to", "vs", "with"}
+TITLE_MAX = 60
+
+
+def title_case(text: str) -> str:
+    """Title case for a page's <title>: every main word gets a capital, both halves of a hyphenated word too.
+    Small words stay small unless they come first or last. Words that already hold a capital (RSVP, SaaS, R&D) are left alone."""
+    words = text.split(" ")
+
+    def one(w: str, edge: bool) -> str:
+        bare = re.sub(r"[^A-Za-z']", "", w)
+        if bare in SMALL and not edge:
+            return w
+        bits = w.split("-")
+        return "-".join(b if (b in SMALL and 0 < i < len(bits) - 1) else re.sub(r"[a-z]", lambda m: m[0].upper(), b, count=1) if b == b.lower() else b for i, b in enumerate(bits))
+
+    return " ".join(one(w, i in (0, len(words) - 1)) for i, w in enumerate(words))
+
+
+def meta_title(what: str, *less: str, free: bool = True) -> str:
+    """A <title> that search results show whole: what people search for first, then "Free" and our name while they fit in 60 characters.
+    When space is short our name is dropped before "Free": search results show the site's name above the title anyway.
+    `less` holds shorter ways to say the same thing, longest first, for a page whose full name does not fit by itself."""
+    for w in (what, *less):
+        w = title_case(w)
+        for end in ((" (Free) | Claritia", " (Free)", "") if free else (" | Claritia", "")):
+            if len(w + end) <= TITLE_MAX:
+                return w + end
+    return title_case((what, *less)[-1])
+
+
+# People search for "survey template", not "survey form template", so a name that ends in one of these needs no "form".
+OWN_WORD = ("survey", "checklist", "calculator", "quiz", "questionnaire", "poll", "agreement", "waiver", "scorecard", "test", "report")
+
+
+def fit(*says: str) -> str:
+    """The longest of these that search results show whole, longest first."""
+    return next((x for x in says if len(x) <= 160), says[-1])
+
+
+def meta_desc(t) -> str:
+    """What the form does, then what you get, in the 160 characters that search results show."""
+    n = f"{t['blurb']} Free form template with {questions(t)} questions and {len(THEMES)} styles."
+    for end in (" Try it, then use it in a click.", " Try it here.", ""):
+        if len(n + end) <= 160:
+            return n + end
+    return f"{t['blurb']} Free form template."
+
+
+def searched(name: str, s: str = "") -> str:
+    """A form's name the way people search for it: "Mold inspection form template", "Year-end checklist template"."""
+    n = name.lower()
+    if n.endswith("template"):
+        return name + s
+    if n.endswith("?"):
+        return f"{name} Quiz template{s}"
+    return f"{name} template{s}" if n.endswith((" form", *OWN_WORD)) else f"{name} form template{s}"
+
+
+def form_title(t) -> str:
+    """The heading on a template's own page."""
+    n = t["name"].lower()
+    return t["name"] if n.endswith("template") else f"{t['name']} template" if n.endswith(" form") else f"{t['name']} form template"
 
 
 def fields_of(t):
@@ -802,6 +879,9 @@ TEAM_INTRO = {
 KITS = DATA.get("kits", [])
 KIT_OF = {k["industry"]: k for k in KITS}
 BY_ID = {t["id"]: t for t in T}
+_names = [t["name"].lower() for t in T]
+# Two industries can share a form's name. The search title then says which one the form is for.
+TITLES = {t["id"]: meta_title(searched(t["name"]) + (f" for {low(IND_LABEL[t['industry']]).split(' and ')[0]}" if _names.count(t["name"].lower()) > 1 and t["industry"] != "general" else "")) for t in T}
 
 
 # A category inside one industry ("Quote form templates for construction"), when 3 or more templates fit.
@@ -829,16 +909,21 @@ def combo_path(c: str, i: str) -> str:
     return f"/templates/category/{c}/{ind_slug(i)}"
 
 
+# Industries whose menu name does not read well after "for".
+WHO_FOR = {"general": "any business", "legal": "law firms", "personal": "personal use"}
+
+
 def combo_page(c: str, i: str, items) -> None:
     path = combo_path(c, i)
-    who = "any business" if i == "general" else low(IND_LABEL[i])
+    who = WHO_FOR.get(i) or low(IND_LABEL[i])
     title = f"{cat_title(c)} for {who}"
     intro = f"{len(items)} free {low(CAT_LABEL[c])} form templates for {who}, like {and_list([t['name'] for t in items[:3]])}."
     crumb = f'<nav class="tcrumb" aria-label="Breadcrumb"><a href="/templates">Form templates</a><span aria-hidden="true">/</span><a href="{path_of("category", c)}">{esc(CAT_LABEL[c])}</a><span aria-hidden="true">/</span><span>{esc(IND_LABEL[i])}</span></nav>'
     body = f"""{gallery_hero(path, title, intro + " Try each one, then use it in a click.", items, crumb, f'<p class="sp-cta">{kit.own_ai()}</p>')}
   {gallery(("category", c), items, ind=i)}
   {CLOSE(esc(title) + ".", "Live on your site in a click.", APP + "/signup", "Start free trial")}"""
-    page(path, f"{title} | Claritia", intro, body, [crumbs([("Form templates", "/templates"), (CAT_LABEL[c], path_of("category", c)), (IND_LABEL[i], path)])])
+    lab = CAT_LABEL[c]
+    page(path, meta_title(f"{searched(lab, 's')} for {who}", f"{lab} forms for {who}", f"{lab} form templates for {who.split(' and ')[0]}"), fit(intro, f"{len(items)} free {low(lab)} form templates for {who}, like {and_list([t['name'] for t in items[:2]])}."), body, [crumbs([("Form templates", "/templates"), (lab, path_of("category", c)), (IND_LABEL[i], path)])])
 
 
 def kit_strip(industry: str) -> str:
@@ -861,7 +946,11 @@ def kit_page(k) -> None:
     <div class="wrap"><div class="tgrid tgrid--3">{"".join(card(x) for x in items)}</div></div>
   </section>
   {CLOSE(esc(k["name"]) + ".", "Live on your site in a click.", use, f"Use all {len(items)}")}"""
-    page(path, f"{k['name']}: {len(items)} free form templates | Claritia", f"The {len(items)} forms to start with: {and_list([x['name'] for x in items])}. Free, ready to use in one click.", body, [crumbs([("Form templates", "/templates"), (IND_LABEL[ind], path_of("industry", ind)), (k["name"], path)])])
+    page(path, meta_title(f"{k['name']}: {len(items)} free form templates", f"{k['name']}: {len(items)} free forms", f"{k['name']}: {len(items)} forms", free=False), fit(f"The {len(items)} forms to start with: {and_list([x['name'] for x in items])}. Free, ready to use in one click.", f"{len(items)} free forms to start with, like {and_list([x['name'] for x in items[:3]])}. Use them all in one click.", f"{len(items)} free forms to start with, like {and_list([x['name'] for x in items[:2]])}. Use them all in one click."), body, [crumbs([("Form templates", "/templates"), (IND_LABEL[ind], path_of("industry", ind)), (k["name"], path)])])
+
+
+# Search titles for the groups that share a name with another list, so no two pages compete for the same words.
+LIST_TITLE = {("family", "events"): "Event and RSVP form templates", ("family", "booking"): "Booking and reservation form templates", ("team", "personal"): "Form templates for personal use"}
 
 
 def list_page(kind: str, v: str, title: str, intro: str, trail: list) -> None:
@@ -872,7 +961,8 @@ def list_page(kind: str, v: str, title: str, intro: str, trail: list) -> None:
     body = f"""{gallery_hero(path, title, intro + " Try each one, then use it in a click.", items, crumbs_, f'<p class="sp-cta">{kit.own_ai()}</p>')}
   {gallery((kind, v), items, "multi" if kind == "pages" else "one", kit_strip(v) if kind == "industry" else "")}
   {CLOSE(esc(title) + ".", "Live on your site in a click.", APP + "/signup", "Start free trial")}"""
-    page(path, f"{title} | Claritia", f"{len(items)} free form templates. {intro}", body, [crumbs([("Form templates", "/templates")] + trail + [(label_of(kind, v), path)])])
+    desc = intro if intro.startswith(str(len(items))) else f"{len(items)} free form templates. {intro}"
+    page(path, meta_title(LIST_TITLE.get((kind, v)) or (searched(label_of(kind, v), "s") if kind == "category" else title)), desc, body, [crumbs([("Form templates", "/templates")] + trail + [(label_of(kind, v), path)])])
 
 
 def cat_title(c: str) -> str:
@@ -1066,7 +1156,7 @@ def template_page(t):
     nm = t["name"]
     # The request names this template. Forms with health questions we don't publish keep the general one.
     own = kit.own_ai("" if t["held"] else nm)
-    title_h = nm if nm.lower().endswith("template") else f"{nm} template" if nm.lower().endswith(" form") else f"{nm} form template"
+    title_h = form_title(t)
     body = f"""<section class="thero thero--tpl">
     <div class="wrap">
       <nav class="tcrumb" aria-label="Breadcrumb"><a href="/templates">Form templates</a><span aria-hidden="true">/</span><a href="{ind_path}">{esc(t["industryLabel"])}</a><span aria-hidden="true">/</span><span>{esc(t["name"])}</span></nav>
@@ -1147,7 +1237,7 @@ def template_page(t):
         crumbs([("Form templates", "/templates"), (t["industryLabel"], ind_path), (t["name"], path)]),
         {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in qa]},
     ]
-    page(path, f"{title_h} (free) | Claritia", f"{t['blurb']} A free {t['name'].lower()} form with {questions(t)} questions and {len(THEMES)} styles. Try it, then use it in a click.", body, ld, fonts=theme_fonts_url(t["theme"]))
+    page(path, TITLES[t["id"]], meta_desc(t), body, ld, fonts=theme_fonts_url(t["theme"]))
 
 
 INDEX_QA = [
@@ -1173,7 +1263,7 @@ def browse() -> str:
 
 
 def multipage_page():
-    list_page("pages", "multi", "Multi-page form templates", f"{N['pages']['multi']} form templates that take people through one page at a time, with a progress bar, skips past pages that don't apply and save and finish later on the long ones.", [])
+    list_page("pages", "multi", "Multi-page form templates", f"{N['pages']['multi']} form templates that take people through one page at a time, with a progress bar, skips past pages that don't apply and saving for later on the long ones.", [])
 
 
 def kit_list() -> str:
@@ -1209,8 +1299,8 @@ def index_page():
   {CLOSE("Make your first form in minutes.", "Free for 30 days, live in a click.", APP + "/signup", "Start free trial")}"""
     page(
         "/templates",
-        "Free form templates for every industry | Claritia",
-        f"{len(T):,} free form templates for {len(HAS_PAGE['industry'])} industries in {len(THEMES)} styles: demo requests, quotes, intake, applications, surveys and quizzes. Try each one, then use it in a click.",
+        meta_title("Free form templates for every industry", free=False),
+        f"{len(T):,} free form templates for {len(HAS_PAGE['industry'])} industries in {len(THEMES)} styles: demo requests, quotes, intake, applications, surveys and quizzes. Try one, then use it in a click.",
         body,
         [crumbs([("Form templates", "/templates")]), {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in INDEX_QA]}],
     )

@@ -103,7 +103,7 @@ Plain turn-taking is the starting point. Most teams add one or more of these:
 
 [Claritia](/) is a forms, scheduling and follow-up app built for small B2B teams that want every lead from their website to reach the right rep and book a meeting before they leave the page.
 
-It builds forms from a sentence or one of 1,000 templates, opens the right person's calendar the moment the form is sent, routes each lead by its answers, and drafts follow-up emails in your brand's voice for you to approve.
+It builds forms from a sentence or one of 1,444 templates, opens the right person's calendar the moment the form is sent, routes each lead by its answers, and drafts follow-up emails in your brand's voice for you to approve.
 
 The form answers pick the team, and the rotation picks the person. Round robin on Pro comes with weights and priority, team pools, away days and daily and weekly caps.
 

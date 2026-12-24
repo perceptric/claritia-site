@@ -64,7 +64,7 @@ Most AI builders make a decent first draft. These five checks tell them apart:
 
 [Claritia](/) is one platform for email, social, forms and campaigns. Its forms collect leads and start follow-up email workflows, and each lead can go to your CRM.
 
-It builds forms from a sentence or one of 1,000 templates. Each submission can start an email workflow, and Claritia drafts the follow-up emails in your brand's voice for you to approve.
+It builds forms from a sentence or one of 1,444 templates. Each submission can start an email workflow, and Claritia drafts the follow-up emails in your brand's voice for you to approve.
 
 Claritia's AI form builder works on every plan. The forms it makes can use conditional logic and page skips. On Growth and above, each answer can go straight to your CRM.
 
@@ -79,7 +79,7 @@ Claritia's AI form builder works on every plan. The forms it makes can use condi
 - **AI credits on every plan:** 100 in the free trial, 1,000 on Growth, 5,000 on Pro and 15,000 on Scale. A small change is 1 credit, and a whole new form is 10.
 - **Follow-up after the form:** Each submission can start an email workflow, with waits and branches on the answers.
 - **Conditional logic:** Add logic and step skips to the form Claritia builds, on any plan.
-- **Templates and styles:** 1,000 form templates and 18 form styles if you would rather start from a design.
+- **Templates and styles:** 1,444 form templates and 54 form styles if you would rather start from a design.
 
 ### Pros
 

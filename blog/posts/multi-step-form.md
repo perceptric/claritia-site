@@ -133,7 +133,7 @@ These are easy to run into, and they're all simple to fix:
 
 [Claritia](/) is one platform for email, social, forms and campaigns. Its forms collect leads and start follow-up email workflows, and you can send each lead to your CRM.
 
-You can build a form by describing it in a sentence or by starting from one of 1,000 templates. Claritia drafts your follow-up emails, and you approve them before they go out.
+You can build a form by describing it in a sentence or by starting from one of 1,444 templates. Claritia drafts your follow-up emails, and you approve them before they go out.
 
 Multi-page forms, progress bars, conditional logic and page skips come with every plan, including the free trial. Forms can end on a thank-you screen, and each submission can start a follow-up email.
 

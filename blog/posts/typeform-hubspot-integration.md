@@ -139,7 +139,7 @@ Submit again with the same email and check that the contact was updated, not cop
 
 [Claritia](/) is one platform for email, social, forms and campaigns. Its forms collect leads and start follow-up email workflows, and each lead can go to HubSpot or another CRM.
 
-It builds forms from a sentence or one of 1,000 templates. Claritia drafts the follow-up emails in your brand's voice, and you approve them before anything goes out.
+It builds forms from a sentence or one of 1,444 templates. Claritia drafts the follow-up emails in your brand's voice, and you approve them before anything goes out.
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 

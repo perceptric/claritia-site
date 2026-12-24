@@ -24,7 +24,7 @@ EMAILS = [
         lead='Confirm <b style="color:#171717;font-weight:600">{{ .Email }}</b> and your account is ready. Forms, meetings and email marketing, all in one place.',
         button="Confirm my email", url="{{ .ConfirmationURL }}", expiry="Works once, for the next hour",
         code="{{ .Token }}", code_line="Or type this code on the sign-in page:",
-        next=[("Build your first form", "Describe it in a sentence or pick one of 1,000 templates."),
+        next=[("Build your first form", "Describe it in a sentence or pick one of 1,444 templates."),
               ("Connect your calendar", "Google Calendar or Outlook, in one click.")],
         reason="You got this email because someone signed up for Claritia with this address. If it wasn't you, you can ignore it.",
     ),

@@ -64,7 +64,7 @@ Prices checked November 2026.
 
 [Claritia](/) is a forms, scheduling and follow-up app built for small B2B teams that want every lead from their website to reach the right rep and book a meeting before they leave the page.
 
-It builds forms from a sentence or one of 1,000 templates, opens the right person's calendar the moment the form is sent, routes each lead by its answers, and drafts follow-up emails in your brand's voice for you to approve.
+It builds forms from a sentence or one of 1,444 templates, opens the right person's calendar the moment the form is sent, routes each lead by its answers, and drafts follow-up emails in your brand's voice for you to approve.
 
 It connects Google Calendar in one click on every plan. Google tells Claritia as soon as your calendar changes, so a taken time never shows, and each booking lands on your calendar with its own Google Meet link.
 

@@ -66,7 +66,7 @@ Prices checked November 2026.
 
 [Claritia](/) is a forms, scheduling and follow-up app built for small B2B teams that want every lead from their website to reach the right rep and book a meeting before they leave the page.
 
-It builds forms from a sentence or one of 1,000 templates, opens the right person's calendar the moment the form is sent, routes each lead by its answers, and drafts follow-up emails in your brand's voice for you to approve.
+It builds forms from a sentence or one of 1,444 templates, opens the right person's calendar the moment the form is sent, routes each lead by its answers, and drafts follow-up emails in your brand's voice for you to approve.
 
 For a service business, that means your intake questions and your calendar sit on one page. A client answers, picks a time and gets a confirmation with a calendar invite. All of this works on the free plan.
 
@@ -76,7 +76,7 @@ For a service business, that means your intake questions and your calendar sit o
 
 ### Key features
 
-- **Booking inside forms:** On the free plan, with conditional logic, file uploads and 1,000 [form templates](/templates).
+- **Booking inside forms:** On the free plan, with conditional logic, file uploads and 1,444 [form templates](/templates).
 - **Reminders on free:** Email reminders a day and an hour before, with reschedule and cancel links.
 - **Paid meetings:** Stripe, Square or PayPal on Starter. See the [Square integration](/integrations/square).
 - **Text reminders:** On Starter, through your own Twilio number, only to people who said yes.
