@@ -17,7 +17,7 @@ PLATFORM = {
         rows=["calendar", "tasks", "results"],
         band=("Name the goal. You'll have a plan before your coffee's cold.", "Claritia fills the calendar with emails, posts and a form. You move things around until it feels right.",
               ["Launch our spring menu to past customers", "Fill 40 seats for our March webinar", "Announce our new store on Elm Street"], "team-lunch"),
-        end=("Your next launch", "could start today"), faces=("founders", "endR")),
+        end=("Your next launch", "could start today"), faces=("founders", "man-denim-shirt")),
     "social": dict(
         who=(("social", IG_X, "4 posts planned", "Mon to Fri"), ("man-big-laugh", "sp-chat", "New comment", "Answered in a minute")),
         rows=["post", "month", "inbox", "stats"],
@@ -41,7 +41,7 @@ PLATFORM = {
         rows=["claude", "gpt", "cursor"],
         band=("Stay in the chat you already have open.", "Connect Claritia once. After that, you just ask.",
               ["Write an email about our spring menu", "Make a sign-up form for my workshop", "How did Tuesday's email do?"], "man-plants-desk"),
-        end=("Your AI chat", "just learned marketing"), faces=("woman-glasses-laptop", "endR")),
+        end=("Your AI chat", "just learned marketing"), faces=("woman-glasses-laptop", "man-denim-shirt")),
 }
 
 SOLUTIONS = {
@@ -67,7 +67,7 @@ SOLUTIONS = {
         band=("Your best feature needs a proper hello.", "Tell Claritia what you shipped. It writes the email, the posts and the note for people still on trial.", ["We just launched team accounts", "Help new trials finish setup", "Bring back people whose trial ended"], "man-keyboard")),
     "ecommerce": dict(who=(("shop", SHOP, "New order", "Linen shirt, size M"), ("heroL", "mail", "Back for more", "From Friday's email")), rows=["agentic", "welcome", "tx"],
         band=("New stock's in. Who should hear first?", "Pick your regulars in plain words and send them an email with your own photos.", ["Tell regulars the linen shirts are back", "Remind people what's in their cart", "Say thanks after a second order"], "box-of-donuts")),
-    "agency": dict(who=(("agency", "form", "New project inquiry", "Website and brand"), ("endR", "cal", "Client calendar", "March is planned")), rows=["form", "month", "results"],
+    "agency": dict(who=(("agency", "form", "New project inquiry", "Website and brand"), ("man-denim-shirt", "cal", "Client calendar", "March is planned")), rows=["form", "month", "results"],
         band=("Do for yourself what you do for clients.", "Your own marketing always comes last. Give Claritia ten minutes and it won't.", ["Show our last three projects on LinkedIn", "Follow up with people who asked for a quote", "A page for our spring audit offer"], "lounge-office")),
     "consulting": dict(who=(("consult", "cal", "New call request", "Pricing strategy"), ("man-in-suit", "mail", "Follow-up sent", "With your guide")), rows=["form", "post", "flow"],
         band=("You know things people would pay to hear.", "Turn what you explain every week into posts, and turn the people who read them into calls.", ["Three mistakes I see in every pricing page", "Follow up with everyone who read my guide", "A form to book a first call"], "interview-notes")),
@@ -81,7 +81,7 @@ SOLUTIONS = {
         band=("People need help before they need a lawyer.", "Answer the common questions by email, and make it easy to reach you when it's time.", ["A private form for a case review", "Explain what to bring to a first meeting", "Share what changed in tenant law"], "meeting-table")),
     "fitness": dict(who=(("man-big-laugh", "form", "Trial class booked", "Saturday at 10"), ("heroL", IG_X, "New post", "Meet the coaches")), rows=["month", "form", "welcome"],
         band=("Monday motivation, written on Sunday.", "Plan the week's posts and the member email in one go, then get back on the floor.", ["Fill the 6 AM class", "Welcome new members this month", "Bring back people who stopped coming"], "hands-in-the-air")),
-    "b2b-services": dict(who=(("two-women-meeting", HUB, "Lead added", "HubSpot, just now"), ("endR", SLACK, "Big lead", "Posted in #sales")), rows=["flow", "sync", "results"],
+    "b2b-services": dict(who=(("two-women-meeting", HUB, "Lead added", "HubSpot, just now"), ("man-denim-shirt", SLACK, "Big lead", "Posted in #sales")), rows=["flow", "sync", "results"],
         band=("Good leads go cold by lunch.", "Send the big ones to sales right away and write back to everyone else on its own.", ["Follow up with people from the trade show", "Send the pricing guide to new leads", "A form that asks for team size"], "yellow-chairs")),
     "nonprofits": dict(who=(("two-women-red-laptop", "form", "New volunteer", "Saturday food drive"), ("teams", "mail", "Thank-you sent", "To 86 donors")), rows=["agentic", "form", "welcome"],
         band=("Say thank you before they wonder.", "Every donor and volunteer hears from you, even in the busiest week of the year.", ["Thank everyone who gave this month", "Find 20 volunteers for Saturday", "Share what the garden project did"], "four-seedlings")),
@@ -102,7 +102,7 @@ SOLUTIONS = {
         band=("They liked you once. Say hello.", "Find the people who went quiet and send a note that sounds like a person wrote it.", ["Write to people who haven't bought since May", "Offer free shipping to old regulars", "Ask what we could do better"], "cafe-mailbox")),
     "marketing-results": dict(who=(("agency", "check", "Report's done", "214 sign-ups this month"), ("man-in-suit", "mail", "Best email", "The menu is here")), rows=["results", "stats", "ab"],
         band=("“So, is it working?”", "Next time someone asks, you'll have the number and the email that earned it.", ["What brought in the most sign-ups in March?", "Compare our last three emails", "Which network is worth our time?"], "conference-tables")),
-    "switch": dict(who=(("woman-glasses-laptop", "logo:mailchimp.svg", "List moved over", "With tags and opt-outs"), ("endR", "check", "All set", "Before the afternoon coffee")), rows=["audience", "agentic", "tools"],
+    "switch": dict(who=(("woman-glasses-laptop", "logo:mailchimp.svg", "List moved over", "With tags and opt-outs"), ("man-denim-shirt", "check", "All set", "Before the afternoon coffee")), rows=["audience", "agentic", "tools"],
         band=("Bring everything. Leave the mess.", "Your people, tags and unsubscribes come with you, so your first email can go out the same day.", ["Move my list from Mailchimp", "Bring answers over from Typeform", "Set up our welcome email again"], "bike-path")),
     # ---------- Company size ----------
     "small-business": dict(who=(("shop", "form", "New order request", "Cake for 20 people"), ("two-women-red-laptop", "mail", "Reply sent", "While you were busy")), rows=["agentic", "form", "post"],
@@ -117,7 +117,7 @@ COMPARE = {
     "mailchimp": dict(who=(("woman-laughing-laptop", "logo:mailchimp.svg", "List moved over", "With tags and opt-outs"), ("man-smiling-office", "check", "First email sent", "The same afternoon")), rows=["calendar", "agentic", "audience"],
         before=["mailchimp.svg", "Your list lives here", "buffer.svg", "Your posts live here", "typeform.svg", "Your forms live here"],
         band=("See your next email in Claritia.", "Bring your list, ask for an email and compare it with your last one.", ["Move my list from Mailchimp", "Make my last newsletter again, in my brand", "Welcome everyone who joined this month"], "red-and-green-postboxes")),
-    "hubspot": dict(who=(("two-women-meeting", HUB, "Contact updated", "In both places"), ("endR", "check", "Campaign ready", "6 drafts to review")), rows=["sync", "calendar", "flow"],
+    "hubspot": dict(who=(("two-women-meeting", HUB, "Contact updated", "In both places"), ("man-denim-shirt", "check", "Campaign ready", "6 drafts to review")), rows=["sync", "calendar", "flow"],
         before=["hubspot.svg", "Your contacts live here", "buffer.svg", "Your posts live here", "typeform.svg", "Your forms live here"],
         band=("Keep HubSpot. Add the part that writes.", "Connect it in a few minutes, and new leads show up in both places.", ["Plan a launch for our HubSpot contacts", "Follow up with every new lead", "A form that adds people to HubSpot"], "yellow-chairs")),
     "buffer": dict(who=(("social", IG_X, "4 posts planned", "From one idea"), ("man-denim-shirt", "form", "3 sign-ups", "From Tuesday's post")), rows=["post", "month", "landing"],

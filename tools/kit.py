@@ -21,7 +21,7 @@ fig = lambda n, cls="": f'<div class="{("rc-fig " + cls).strip()}" data-fig="{n}
 # The photos on the home page, which docs/photos.json doesn't describe
 ALT = {
     "heroL": "A woman with a big smile", "heroR": "A woman smiling over her shoulder at her desk", "endL": "A woman in glasses laughing",
-    "endR": "A man in glasses with a wide smile", "band": "Four friends laughing together outside", "founders": "A smiling woman in a dark jacket",
+    "band": "Four friends laughing together outside", "founders": "A smiling woman in a dark jacket",
     "teams": "Four people talking around a low table", "agency": "A woman presenting while her team claps", "shop": "A smiling shop owner in a blue apron",
     "social": "Three women laughing as they walk down a street", "consult": "A woman explaining a plan at a whiteboard",
 }
@@ -158,7 +158,7 @@ CREDIT = '<p class="rc-credit">Photos from Burst, Nappy, StockSnap and the WordP
 
 
 def end(h: str = "Your next launch", box: str = "could start today", lead: str = "Add your website and ask for your first campaign. The first 30 days are free, with no card.",
-        go=("Start free trial", f"{APP}/signup"), who=("endL", "endR")) -> str:
+        go=("Start free trial", f"{APP}/signup"), who=("endL", "man-denim-shirt")) -> str:
     """The end of every page: the envelope opens, a letter comes out, and it's sent."""
     return f"""<section class="sp-sec sp-endsec" aria-labelledby="end-h">
 <div class="sp-frame"><div class="sp-end">

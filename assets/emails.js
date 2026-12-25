@@ -107,18 +107,17 @@
   });
 })();
 
-// Beside the email: a subject line shows in the email when it's picked, and each drawing plays when it comes into view and
+// Beside the email: a subject line and its sender show in the email when it's picked, and each drawing plays when it comes into view and
 // again when pointed at.
 (function () {
-  var line = document.querySelector(".email__top b");
+  var line = document.querySelector(".email__top b"), who = document.querySelector(".email__who");
   var picks = Array.prototype.slice.call(document.querySelectorAll("[data-subject]"));
   picks.forEach(function (b) {
     b.addEventListener("click", function () {
       picks.forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); x.parentElement.classList.toggle("is-on", x === b); });
       line.textContent = b.getAttribute("data-subject");
-      line.classList.remove("is-new");
-      void line.offsetWidth;
-      line.classList.add("is-new");
+      who.src = b.querySelector("img").src;
+      [line, who].forEach(function (x) { x.classList.remove("is-new"); void x.offsetWidth; x.classList.add("is-new"); });
     });
   });
 

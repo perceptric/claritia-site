@@ -15,12 +15,13 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import kit  # noqa: E402
 import shell  # noqa: E402
 import templates as tpl  # noqa: E402
+from faces import FACES, face
 from send_times import SEND, short
 from templates import APP, SITE, crumbs, esc, faq_block, frame, glue, ind_slug, low  # noqa: E402
 
 ROOT = shell.ROOT
 DATA = json.loads((ROOT / "tools" / "emails.json").read_text())
-CSS_V, JS_V = 2, 2
+CSS_V, JS_V = 3, 3
 T = DATA["templates"]
 USES = DATA["useCases"]
 USE = {u["id"]: u for u in USES}
@@ -185,6 +186,7 @@ def send_pic(t) -> str:
 
 LOGO = '<rect x="4" y="4" width="16" height="16" rx="4"/><path d="M4.5 16l4.500-4.500 4 4 2.500-2.500 4 4"/><circle cx="14.500" cy="8.500" r="1.200"/>'.replace("500", "5").replace("200", "2")
 WORDS = '<path d="M5 6h14M5 10.7h14M5 15.3h14M5 20h8"/>'
+BRANDS = list(dict.fromkeys(t["brand"]["name"] for t in T))
 TIP_PHOTOS = ["typing-above", "full-notebook", "woman-laptop-smile", "coffee-and-plant", "man-keyboard", "yellow-desk-set"]
 
 
@@ -253,7 +255,10 @@ def email_page(t) -> None:
     h = heading(t)
     sends = "A workflow can send it for you" if t["sends"] == "auto" else "You send it yourself"
     copy = '<button type="button" class="btn {}" data-copy-html>{}<span>Copy HTML</span></button>'
-    subjects = "".join(f'<li{" class=is-on" if n == 0 else ""}><button type="button" class="esub__b" data-subject="{esc(s)}" aria-pressed="{"true" if n == 0 else "false"}"><span class="esub__w" style="background:{b["color"]}" aria-hidden="true">{esc(b["name"].removeprefix("The ")[0])}</span>'
+    # A face for each subject line: a brand's emails start with the same one
+    at = BRANDS.index(b["name"])
+    people = [face(list(FACES)[(at + 7 * n) % len(FACES)]) for n in range(3)]
+    subjects = "".join(f'<li{" class=is-on" if n == 0 else ""}><button type="button" class="esub__b" data-subject="{esc(s)}" aria-pressed="{"true" if n == 0 else "false"}"><img class="esub__w" src="{people[n]}" alt="" width="36" height="36">'
                        f'<span class="esub__t"><b>{esc(s)}</b><small>{len(s)} characters</small></span></button><button type="button" class="esub__c" data-copy="{esc(s)}" aria-label="Copy: {esc(s)}">{COPY}</button></li>' for n, s in enumerate([t["subject"], *t["alts"]]))
     tip_photo = TIP_PHOTOS[sum(map(ord, t["slug"])) % len(TIP_PHOTOS)]
     same = [x for x in in_use(t["useCase"]) if x is not t and x["industry"] == t["industry"]] + [x for x in in_use(t["useCase"]) if x is not t and x["industry"] != t["industry"]]
@@ -280,7 +285,7 @@ def email_page(t) -> None:
       <div class="tpl__main">
         <div class="tbar tbar--tpl">{switch2("Screen", [("desktop", "Desktop"), ("phone", "Phone")])}{switch2("Colors", [("light", "Light"), ("dark", "Dark")])}</div>
         <div class="email" data-email="/assets/email-templates/{t["slug"]}.html" data-name="{esc(b["name"])}" data-address="{esc(b["address"])}">
-          <div class="email__top"><span class="email__who" style="background:{b["color"]}" aria-hidden="true">{esc(b["name"].removeprefix("The ")[0])}</span><div><b>{esc(t["subject"])}</b><small>{esc(b["name"])}</small><small class="email__pre">{esc(t["preheader"])}</small></div></div>
+          <div class="email__top"><img class="email__who" src="{people[0]}" alt="" width="40" height="40"><div><b>{esc(t["subject"])}</b><small>{esc(b["name"])}</small><small class="email__pre">{esc(t["preheader"])}</small></div></div>
           <div class="email__in"><img src="{picture(t)}" alt="{esc(t["name"])} email from {esc(b["name"])}, a made-up brand" width="600" height="720"></div>
         </div>
         <p class="email__note">Shown in the colors of {esc(b["name"])}, a made-up brand. Yours takes its place.</p>

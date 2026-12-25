@@ -563,7 +563,7 @@ def CLOSE(line1: str, line2: str, href: str, label: str) -> str:
 
 
 # Who smiles beside each gallery headline: the pair is picked by the page's address, so it stays the same on every build
-PAIRS = [("shop", "woman-scarf-phone"), ("woman-laughing-laptop", "man-smiling-office"), ("founders", "man-big-laugh"), ("heroR", "man-denim-shirt"), ("woman-glasses-laptop", "endR"),
+PAIRS = [("shop", "woman-scarf-phone"), ("woman-laughing-laptop", "man-smiling-office"), ("founders", "man-big-laugh"), ("heroR", "man-denim-shirt"), ("woman-glasses-laptop", "man-denim-shirt"),
          ("heroL", "man-explaining"), ("consult", "man-in-suit"), ("two-women-red-laptop", "man-plants-desk")]
 
 
