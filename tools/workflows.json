@@ -334,7 +334,7 @@
     {
      "day": 0,
      "kind": "mail",
-     "label": "Your demo request: the session plan",
+     "label": "Your demo, planned around your team",
      "email": 0
     },
     {
@@ -353,14 +353,14 @@
     {
      "day": 10,
      "kind": "mail",
-     "label": "One question before we close your request",
+     "label": "Your demo, whenever the time is right",
      "email": 3
     }
    ],
    "emails": [
     {
-     "subject": "Your demo request: the session plan",
-     "preheader": "One 45-minute session, structured around your criteria.",
+     "subject": "Your demo, planned around your team",
+     "preheader": "45 minutes, built on the criteria you ranked.",
      "to": "calendar"
     },
     {
@@ -374,8 +374,8 @@
      "to": "calendar"
     },
     {
-     "subject": "One question before we close your request",
-     "preheader": "One reply is enough. Here are the usual three.",
+     "subject": "Your demo, whenever the time is right",
+     "preheader": "A one-number reply is enough, and any of the three is fine.",
      "to": "calendar"
     }
    ]
@@ -618,7 +618,7 @@
     {
      "day": 2,
      "kind": "mail",
-     "label": "Help with your trial setup",
+     "label": "A hand with your trial setup",
      "some": true,
      "email": 1
     },
@@ -631,19 +631,19 @@
     {
      "day": 11,
      "kind": "mail",
-     "label": "Your trial ends soon: plans and next steps",
+     "label": "Your trial ends soon: your choices",
      "email": 3
     }
    ],
    "emails": [
     {
      "subject": "Your trial is ready: the first step",
-     "preheader": "One step shows the product working with your own data.",
+     "preheader": "One step, and you'll see the product working with your own data.",
      "to": "product"
     },
     {
-     "subject": "Help with your trial setup",
-     "preheader": "Three ways to get started, including a call with our team.",
+     "subject": "A hand with your trial setup",
+     "preheader": "Three ways to get going. One of them is a call where we do it with you.",
      "to": "calendar"
     },
     {
@@ -652,7 +652,7 @@
      "to": "form"
     },
     {
-     "subject": "Your trial ends soon: plans and next steps",
+     "subject": "Your trial ends soon: your choices",
      "preheader": "The price, your data and billing after the trial.",
      "to": "product"
     }
@@ -1350,7 +1350,7 @@
    "emails": [
     {
      "subject": "Welcome: your goals for the first 60 days",
-     "preheader": "A short survey, so your setup fits the work you do.",
+     "preheader": "A few questions, so your setup fits the way you work.",
      "to": "form"
     },
     {
@@ -1360,12 +1360,12 @@
     },
     {
      "subject": "One month in: signs of a good start",
-     "preheader": "Four signs to look for, and help with any that are missing.",
+     "preheader": "Four signs to look for, and a hand with any that are missing.",
      "to": "calendar"
     },
     {
      "subject": "Your 60-day review",
-     "preheader": "Results against your goals, and a plan for the next quarter.",
+     "preheader": "What you set out to do, how it went and what comes next.",
      "to": "calendar"
     }
    ]
@@ -1531,7 +1531,7 @@
     {
      "day": 5,
      "kind": "mail",
-     "label": "Your feedback on the product",
+     "label": "Two questions about the product",
      "email": 1
     },
     {
@@ -1544,12 +1544,12 @@
    "emails": [
     {
      "subject": "Help for your team, if work has changed",
-     "preheader": "Three common reasons, and what we can do about each.",
+     "preheader": "Three common reasons, and how we can help with each.",
      "to": "calendar"
     },
     {
-     "subject": "Your feedback on the product",
-     "preheader": "Two questions. A person on our team reads every answer.",
+     "subject": "Two questions about the product",
+     "preheader": "What works for you, and what you'd change.",
      "to": "form"
     },
     {
@@ -1592,7 +1592,7 @@
     {
      "day": 0,
      "kind": "mail",
-     "label": "Your payment did not go through",
+     "label": "Your payment didn't go through",
      "email": 0
     },
     {
@@ -1609,24 +1609,24 @@
     {
      "day": 7,
      "kind": "mail",
-     "label": "Your account access and the open payment",
+     "label": "Your open payment, and your access after this week",
      "email": 2
     }
    ],
    "emails": [
     {
-     "subject": "Your payment did not go through",
-     "preheader": "Your account is still active. Updating the card takes a minute.",
+     "subject": "Your payment didn't go through",
+     "preheader": "Your team can keep working. Updating the card takes a minute.",
      "to": "product"
     },
     {
      "subject": "Three usual reasons for a declined payment",
-     "preheader": "Most are settled in a few minutes, by you or your bank.",
+     "preheader": "Most take a few minutes to fix. We can help with any of them.",
      "to": "calendar"
     },
     {
-     "subject": "Your account access and the open payment",
-     "preheader": "The date your access changes, and how to keep it.",
+     "subject": "Your open payment, and your access after this week",
+     "preheader": "What changes without a payment, and how to keep everything on.",
      "to": "product"
     }
    ]
@@ -1947,7 +1947,7 @@
    "emails": [
     {
      "subject": "Your renewal: a review of the past year",
-     "preheader": "A 25-minute review, well before your renewal date.",
+     "preheader": "25 minutes on what worked, well before you need to decide.",
      "to": "calendar"
     },
     {
@@ -1957,7 +1957,7 @@
     },
     {
      "subject": "The documents for your renewal",
-     "preheader": "The price, the documents and the notice period.",
+     "preheader": "The price, the documents and your notice period, on one page.",
      "to": "calendar"
     }
    ]
@@ -2201,7 +2201,7 @@
     {
      "day": 0,
      "kind": "mail",
-     "label": "Your cancellation, and one request",
+     "label": "Your cancellation is complete",
      "email": 0
     },
     {
@@ -2213,24 +2213,24 @@
     {
      "day": 90,
      "kind": "mail",
-     "label": "A simple way back, if you need one",
+     "label": "A simple way back, if you ever need one",
      "email": 2
     }
    ],
    "emails": [
     {
-     "subject": "Your cancellation, and one request",
-     "preheader": "Your data stays safe. A short survey would help us improve.",
+     "subject": "Your cancellation is complete",
+     "preheader": "What happens to your data, and one small request.",
      "to": "form"
     },
     {
      "subject": "What has changed since you left",
-     "preheader": "Three improvements, and nothing else in this email.",
+     "preheader": "Three improvements, in case any of them was the reason.",
      "to": "calendar"
     },
     {
-     "subject": "A simple way back, if you need one",
-     "preheader": "Your old setup, a clear price and no new contract to study.",
+     "subject": "A simple way back, if you ever need one",
+     "preheader": "Your old setup, your team and a clear price.",
      "to": "calendar"
     }
    ]
@@ -2601,17 +2601,17 @@
    "emails": [
     {
      "subject": "Your LinkedIn ads audit: scope and access",
-     "preheader": "What we review, and the access we need to begin.",
+     "preheader": "What we'll look at, and the one thing we need to begin.",
      "to": "calendar"
     },
     {
      "subject": "The three things we check first",
-     "preheader": "Three places to look in your account today.",
+     "preheader": "You can look at all three today, without waiting for us.",
      "to": "calendar"
     },
     {
      "subject": "Your audit findings: a 30-minute walkthrough",
-     "preheader": "The findings, the order of work and your questions.",
+     "preheader": "What we found, what to do first and time for your questions.",
      "to": "calendar"
     }
    ]
@@ -2951,13 +2951,13 @@
     {
      "day": 0,
      "kind": "mail",
-     "label": "Your retainer inquiry: how a month runs",
+     "label": "What a month with us looks like",
      "email": 0
     },
     {
      "day": 2,
      "kind": "mail",
-     "label": "One retainer client, and what changed",
+     "label": "A client with a request like yours",
      "email": 1
     },
     {
@@ -2969,18 +2969,18 @@
     {
      "day": 12,
      "kind": "mail",
-     "label": "Your retainer inquiry: before we close it",
+     "label": "Your retainer plan, whenever you're ready",
      "email": 3
     }
    ],
    "emails": [
     {
-     "subject": "Your retainer inquiry: how a month runs",
+     "subject": "What a month with us looks like",
      "preheader": "Planning, delivery and a report, week by week.",
      "to": "calendar"
     },
     {
-     "subject": "One retainer client, and what changed",
+     "subject": "A client with a request like yours",
      "preheader": "The starting point, the work and the result.",
      "to": "calendar"
     },
@@ -2990,8 +2990,8 @@
      "to": "calendar"
     },
     {
-     "subject": "Your retainer inquiry: before we close it",
-     "preheader": "One reply is enough. Here are the usual three.",
+     "subject": "Your retainer plan, whenever you're ready",
+     "preheader": "A one-number reply is enough. No explanation needed.",
      "to": "calendar"
     }
    ]
@@ -3658,7 +3658,7 @@
     {
      "day": 4,
      "kind": "mail",
-     "label": "Your intake form is still open",
+     "label": "Your intake form: a few answers are enough",
      "some": true,
      "email": 2
     },
@@ -3672,22 +3672,22 @@
    "emails": [
     {
      "subject": "Welcome: your team and the kickoff call",
-     "preheader": "Who you will work with, and the first date to agree on.",
+     "preheader": "The people you'll work with, and the first date to agree on.",
      "to": "calendar"
     },
     {
      "subject": "Access and brand files for the kickoff",
-     "preheader": "One form for logos, accounts and key dates.",
+     "preheader": "One form for all of it. Skip anything you don't have yet.",
      "to": "form"
     },
     {
-     "subject": "Your intake form is still open",
-     "preheader": "Partial answers are enough for us to begin.",
+     "subject": "Your intake form: a few answers are enough",
+     "preheader": "Send what you have. We'll go through the rest together.",
      "to": "form"
     },
     {
      "subject": "Your first month: a short review",
-     "preheader": "What went well, what to change and the next priorities.",
+     "preheader": "What went well, what we should change and what comes next.",
      "to": "calendar"
     }
    ]
@@ -3842,13 +3842,13 @@
     {
      "day": 0,
      "kind": "mail",
-     "label": "Your project is complete: a short review",
+     "label": "Your project is complete, and thank you",
      "email": 0
     },
     {
      "day": 8,
      "kind": "mail",
-     "label": "A short quote about our work",
+     "label": "Two sentences from you, if you're willing",
      "some": true,
      "email": 1
     },
@@ -3873,18 +3873,18 @@
    ],
    "emails": [
     {
-     "subject": "Your project is complete: a short review",
-     "preheader": "One score and one comment. It takes a minute.",
+     "subject": "Your project is complete, and thank you",
+     "preheader": "One score and one comment, whenever you have a minute.",
      "to": "form"
     },
     {
-     "subject": "A short quote about our work",
-     "preheader": "Two sentences in a reply are enough.",
+     "subject": "Two sentences from you, if you're willing",
+     "preheader": "You approve every word before anyone sees it.",
      "to": "calendar"
     },
     {
      "subject": "A closing review of your project",
-     "preheader": "What went well, what did not and what is still open.",
+     "preheader": "What went well, what didn't and what's still open.",
      "to": "calendar"
     },
     {
@@ -4221,7 +4221,7 @@
     {
      "day": 3,
      "kind": "mail",
-     "label": "Five numbers to have ready for our call",
+     "label": "Five numbers that make our call more useful",
      "email": 1
     },
     {
@@ -4234,17 +4234,17 @@
    "emails": [
     {
      "subject": "The first 30 days with a fractional CFO",
-     "preheader": "Cash, the monthly close, reporting and priorities.",
+     "preheader": "What changes in month one, week by week.",
      "to": "calendar"
     },
     {
-     "subject": "Five numbers to have ready for our call",
-     "preheader": "Estimates are fine. They set the agenda.",
+     "subject": "Five numbers that make our call more useful",
+     "preheader": "Rough estimates are fine. Your bookkeeper may have most of them.",
      "to": "calendar"
     },
     {
      "subject": "Full-time or fractional: a fair comparison",
-     "preheader": "Cost, time and the company each one suits.",
+     "preheader": "Sometimes the answer is full-time, and we'll say so.",
      "to": "calendar"
     }
    ]
@@ -4660,7 +4660,7 @@
    "emails": [
     {
      "subject": "Your scorecard result, explained",
-     "preheader": "The five areas behind your score, and what each one shows.",
+     "preheader": "What your score is made of, and where it can change.",
      "to": "calendar"
     },
     {
@@ -4670,7 +4670,7 @@
     },
     {
      "subject": "A first change: one written process",
-     "preheader": "One critical task, documented well enough to hand over.",
+     "preheader": "One task, written down well enough to hand over.",
      "to": "calendar"
     },
     {
@@ -4730,24 +4730,24 @@
     {
      "day": 12,
      "kind": "mail",
-     "label": "Your proposal: a decision or a new date",
+     "label": "Your proposal, and a start date that suits you",
      "email": 2
     }
    ],
    "emails": [
     {
      "subject": "Your proposal on one page",
-     "preheader": "The scope, the fee and the start date, ready to forward.",
+     "preheader": "The outcome, the fee and the start date, ready to forward.",
      "to": "calendar"
     },
     {
      "subject": "Three points clients raise before signing",
-     "preheader": "Scope, internal time and the way out.",
+     "preheader": "Scope, your team's time and the way out, answered in writing.",
      "to": "calendar"
     },
     {
-     "subject": "Your proposal: a decision or a new date",
-     "preheader": "A reply with one number is all we need.",
+     "subject": "Your proposal, and a start date that suits you",
+     "preheader": "A one-number reply is enough, whatever the answer.",
      "to": "calendar"
     }
    ]
@@ -4989,7 +4989,7 @@
     {
      "day": 0,
      "kind": "mail",
-     "label": "Checking in on your results",
+     "label": "How your results have held up",
      "email": 0
     },
     {
@@ -5007,18 +5007,18 @@
    ],
    "emails": [
     {
-     "subject": "Checking in on your results",
-     "preheader": "A short note from your former project team.",
+     "subject": "How your results have held up",
+     "preheader": "A short note, and nothing to buy.",
      "to": "calendar"
     },
     {
      "subject": "A quarterly review checklist for your team",
-     "preheader": "Six points to go through on your own, in an hour.",
+     "preheader": "Six points your team can go through in an hour, without us.",
      "to": "calendar"
     },
     {
      "subject": "An introduction, if someone comes to mind",
-     "preheader": "One name is enough. We will write to them with care.",
+     "preheader": "One name is enough, and only if you're happy to share it.",
      "to": "form"
     }
    ]
@@ -5365,17 +5365,17 @@
    "emails": [
     {
      "subject": "How a provider switch works, week by week",
-     "preheader": "A four-week schedule. Your inquiry stays confidential.",
+     "preheader": "A calm four-week schedule. Your inquiry stays confidential.",
      "to": "calendar"
     },
     {
      "subject": "Five items to confirm with your current provider",
-     "preheader": "Ask for these at any time, without giving a reason.",
+     "preheader": "They're yours to ask for at any time, with no reason given.",
      "to": "calendar"
     },
     {
      "subject": "A transition plan for your contract end date",
-     "preheader": "Working back from the date your contract ends.",
+     "preheader": "Planned back from your end date, with a week to spare.",
      "to": "calendar"
     }
    ]
@@ -5742,12 +5742,12 @@
    "emails": [
     {
      "subject": "SOC 2 preparation: the path to your report",
-     "preheader": "Four stages, and what your team does in each.",
+     "preheader": "Four stages, and what each one asks of your team.",
      "to": "calendar"
     },
     {
      "subject": "Four SOC 2 gaps to check this week",
-     "preheader": "Each one takes time to close, so it helps to start early.",
+     "preheader": "Your team can check all four without buying anything.",
      "to": "calendar"
     },
     {
@@ -6128,12 +6128,12 @@
    "emails": [
     {
      "subject": "Your downtime cost, explained",
-     "preheader": "The four parts of the figure, and which ones you can lower.",
+     "preheader": "What the figure is made of, and the two parts you can lower.",
      "to": "calendar"
     },
     {
      "subject": "Three causes of downtime to rule out",
-     "preheader": "Your own team can check all three this week.",
+     "preheader": "Your own team can check all three this week, without us.",
      "to": "calendar"
     },
     {
@@ -6424,22 +6424,22 @@
    "emails": [
     {
      "subject": "Your quote request: what happens next",
-     "preheader": "The review, the quote and the details that save time.",
+     "preheader": "An engineer has your drawings. Here is when you'll hear from us.",
      "to": "calendar"
     },
     {
      "subject": "Five details that hold up most quotes",
-     "preheader": "Reply with any that are missing from your drawings.",
+     "preheader": "Send any that are missing, and the first price can be the final one.",
      "to": "calendar"
     },
     {
      "subject": "Quality documents for your supplier file",
-     "preheader": "What your purchasing and quality teams will ask for.",
+     "preheader": "What your quality team will ask for, ready to send.",
      "to": "calendar"
     },
     {
      "subject": "A small first order",
-     "preheader": "A way to check the parts before you commit to volume.",
+     "preheader": "Hold the part in your hand before you commit to volume.",
      "to": "calendar"
     }
    ]
@@ -6775,12 +6775,12 @@
    "emails": [
     {
      "subject": "Good to meet you at our stand",
-     "preheader": "Who you met, and what we promised to send.",
+     "preheader": "Who you met, and an easy way to pick up where we left off.",
      "to": "calendar"
     },
     {
      "subject": "The demo we discussed, in more detail",
-     "preheader": "A full session, with the people who could not travel.",
+     "preheader": "Your own case, and the colleagues who couldn't travel.",
      "to": "calendar"
     },
     {
@@ -6790,7 +6790,7 @@
     },
     {
      "subject": "After the event: one last note",
-     "preheader": "Three ways to continue, including not at all.",
+     "preheader": "Our last email about the event, and three ways to reach us.",
      "to": "calendar"
     }
    ]
@@ -6862,7 +6862,7 @@
     },
     {
      "subject": "The same answers, in writing",
-     "preheader": "If a meeting is not the right way, a reply works too.",
+     "preheader": "No meeting needed. Reply with a question, and we'll write back.",
      "to": "calendar"
     }
    ]
@@ -7150,7 +7150,7 @@
    "emails": [
     {
      "subject": "Thank you for considering us",
-     "preheader": "One short interview, and no attempt to change your mind.",
+     "preheader": "No attempt to change your mind. Only a few questions, if you're willing.",
      "to": "form"
     },
     {
@@ -7160,7 +7160,7 @@
     },
     {
      "subject": "Your options before the next renewal",
-     "preheader": "What has changed here, and a comparison without pressure.",
+     "preheader": "What's new here, in case the timing is right.",
      "to": "calendar"
     }
    ]
