@@ -100,7 +100,7 @@ def hero(h1: str, box: str, lead: str, who=None, before: str = "", cta: str = ""
 # the page; these are the ones that work without it.
 MCP = f"{APP}/api/mcp"
 CHAT = {"claude": ("claude", "Claude", "https://claude.ai/new?q="), "chatgpt": ("openai", "ChatGPT", "https://chatgpt.com/?q=")}
-FIRST = f"Help me design a form for my business with Claritia: https://tryclaritia.com/platform/mcp\n\nAsk me what the form is for and what it needs to ask. When I'm happy with it, put it live with the Claritia connector. If Claritia isn't connected yet, show me how to add it with this address: {MCP}"
+FIRST = f"Help me design a form for my business with Claritia: https://tryclaritia.com/platform/mcp\n\nAsk me what the form is for and what it needs to ask. When I'm happy with it, put it live with the Claritia connector. If Claritia isn't connected yet, show me how to add it with this address: {MCP}\nThe guide: https://tryclaritia.com/platform/mcp"
 
 
 def add_to_claude(url: str = MCP) -> str:
@@ -114,10 +114,14 @@ def own_chat(which: str, look: str = "btn--primary btn--lg") -> str:
     return f'<a class="btn {look} own-chat" data-own-chat="{which}" href="{esc(to + quote(FIRST, safe=""))}" target="_blank" rel="noopener"><span class="own__lg"><img src="/assets/logos/{f}.svg" alt="" width="16" height="16"></span>Open in {name}</a>'
 
 
+SHIELD = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l7 2.6v5.2c0 4.3-2.9 7.6-7 9.2-4.1-1.6-7-4.9-7-9.2V6.1z"/><path d="M8.8 12.1l2.2 2.2 4.2-4.4"/></svg>'
+
+
 def own_bar() -> str:
     """The strip at the top of every page's footer."""
     return f"""<div class="own-bar"><div><h2 class="own-bar__h">Use Claritia from your own AI</h2><p>We’ll write the first message for you. You can make a form with no account.</p></div>
-<div class="own-bar__go">{own_chat("claude", "own-bar__b")}{own_chat("chatgpt", "own-bar__b")}<a class="own-bar__more" href="/platform/mcp/#steps">How to connect</a></div></div>"""
+<div class="own-bar__go">{own_chat("claude", "own-bar__b")}{own_chat("chatgpt", "own-bar__b")}</div>
+<p class="own-bar__safe">{SHIELD}<span>Claude shows a caution on every message a link fills in, whoever it comes from. Read it, then send it. Google has verified Claritia’s app. For a direct connection, <a data-own-add href="{esc(add_to_claude())}" target="_blank" rel="noopener">add Claritia to Claude</a> or <a href="/platform/mcp/#steps">follow the guide</a>.</span></p></div>"""
 
 
 def own_ai(form: str = "", size: str = " btn--lg", label: str = "Design from your own AI") -> str:

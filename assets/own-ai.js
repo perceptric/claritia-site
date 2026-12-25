@@ -23,7 +23,7 @@
   var CHAT = { claude: "https://claude.ai/new?q=", chatgpt: "https://chatgpt.com/?q=" };
 
   // What the chat opens with. It works whether or not Claritia is connected yet.
-  var SHOW = " If Claritia isn't connected yet, show me how to add it with this address: " + MCP;
+  var SHOW = " If Claritia isn't connected yet, show me how to add it with this address: " + MCP + "\nThe guide: " + SITE + "/platform/mcp";
   var ask = {
     form: (name ? "Help me design a form for my business, starting from Claritia's \u201c" + name + "\u201d template: " + here + "\n\nRead it first, then ask me what to change."
       : "Help me design a form for my business with Claritia: " + SITE + "/platform/mcp\n\nAsk me what the form is for and what it needs to ask.") + " When I'm happy with it, put it live with the Claritia connector." + SHOW,
@@ -34,6 +34,7 @@
   }[kind];
   var to = function (id) { return CHAT[id] + encodeURIComponent(ask); };
   document.querySelectorAll("[data-own-chat]").forEach(function (a) { a.href = to(a.getAttribute("data-own-chat")); });
+  document.querySelectorAll("[data-own-add]").forEach(function (a) { a.href = ADD; });
 
   if (!links.length || !window.HTMLDialogElement) return;
   var WORDS = {
@@ -60,6 +61,7 @@
     '<p class="own__p">' + words[1] + "</p>" +
     '<div class="own__go">' + chat("claude", "claude", "Claude") + chat("chatgpt", "openai", "ChatGPT") + "</div>" +
     '<p class="own__say" data-hint></p>' +
+    '<p class="own__safe"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l7 2.6v5.2c0 4.3-2.9 7.6-7 9.2-4.1-1.6-7-4.9-7-9.2V6.1z"/><path d="M8.8 12.1l2.2 2.2 4.2-4.4"/></svg><span><b>Google has verified Claritia\u2019s app</b>Claude shows a caution on every message a link fills in, whoever it comes from. Read it, then send it. You can also connect Claritia directly, below.</span></p>' +
     '<h3 class="own__sub">' + words[2] + "</h3>" +
     '<ul class="own__rows">' +
     "<li>" + logo("claude", 20) + '<span><b>Claude</b><small>The address is filled in. Check it and confirm.</small></span><a class="btn btn--outline" href="' + esc(ADD) + '" target="_blank" rel="noopener">Add to Claude</a></li>' +
@@ -72,7 +74,7 @@
   document.body.appendChild(box);
 
   var one = function (s) { return box.querySelector(s); };
-  var HINT = "Opens a new chat with your request written in. Claude may ask you to check it before you send it, which is normal for a link.";
+  var HINT = "Opens a new chat with your request written in.";
 
   // The page behind stays where it was while the pop-up is open.
   var shut = function () { box.close(); };
