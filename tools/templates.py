@@ -1077,7 +1077,7 @@ STEP_ICON = {
     "skip": '<path d="M4 7h6c4 0 4 10 8 10h2M17 14l3 3-3 3M4 17h5"/>',
 }
 FIRST_ROWS = 6
-SIDE_PEOPLE = ["man-smiling-office", "woman-laughing-laptop", "woman-glasses-laptop", "man-explaining", "two-women-red-laptop", "woman-laptop-smile", "man-plants-desk"]
+SIDE_PEOPLE = ["man-smiling-office", "woman-laughing-laptop", "woman-glasses-laptop", "two-women-red-laptop", "woman-laptop-smile", "man-plants-desk"]
 
 
 def line_icon(d: str) -> str:
@@ -1107,12 +1107,12 @@ def question_rows(s) -> str:
 def next_steps(t) -> str:
     """Where one answer goes, as a path that lights up: a photo, then a step for each thing this form does."""
     s = t["schema"]
-    logo = lambda *n: '<span class="tn__logos">' + "".join(f'<img src="/assets/logos/{x}.svg" alt="" width="18" height="18">' for x in n) + "</span>"
+    logo = lambda *n: '<span class="tn__logos">' + "".join(f'<img src="/assets/logos/{x}.svg" alt="{x.capitalize().replace("Hubspot", "HubSpot")}" width="18" height="18">' for x in n) + "</span>"
     items = [("person", "Contact record", "Answers, page and consent in one place" if t["news"] else "Answers, page and campaign in one place", "")]
     if s["end"].get("score"):
         items.append(("score", "Personal score", "A result and what it means", ""))
     if not t["phi"]:
-        items.append(("", "CRM sync", "HubSpot, Salesforce, Omniscient", logo("hubspot", "salesforce", "omniscient")))
+        items.append(("", "CRM sync", "A copy in your own CRM", logo("hubspot", "salesforce", "omniscient")))
     if "follow-up" in t["does"]:
         items.append(("mail", "Follow-up email", "A draft for you to read and turn on", ""))
     if t["next"]:
