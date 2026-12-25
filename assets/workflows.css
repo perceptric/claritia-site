@@ -36,24 +36,118 @@
 .wplan__t small { display: block; font-size: 12.5px; line-height: 1.4; color: var(--meta); }
 .wplan__t b { display: block; font-size: 14px; font-weight: 500; line-height: 1.4; color: var(--ink); }
 
-/* How one runs, and the three choices */
-.wrun, .wset { display: grid; gap: 16px; margin-top: 40px; }
+/* How one runs */
+.wrun { display: grid; gap: 16px; margin-top: 40px; }
 @media (min-width: 640px) { .wrun { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (min-width: 1000px) { .wrun { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
-@media (min-width: 768px) { .wset { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-.wrun li, .wset li { display: flex; flex-direction: column; gap: 8px; padding: 24px; border-radius: 16px; background: var(--surface); box-shadow: var(--sh-rest); }
-.wrun p, .wset p { font-size: 15.5px; line-height: 1.55; color: var(--body); }
+.wrun li { display: flex; flex-direction: column; gap: 8px; padding: 24px; border-radius: 16px; background: var(--surface); box-shadow: var(--sh-rest); }
+.wrun p { font-size: 15.5px; line-height: 1.55; color: var(--body); }
 .wrun__i { position: relative; display: grid; place-items: center; width: 52px; height: 52px; margin-bottom: 12px; border-radius: 15px; background: var(--green-strong); color: #fff; }
 .wrun__i svg { width: 26px; height: 26px; }
 @media (min-width: 1000px) { .wrun li:not(:last-child) { position: relative; } .wrun li:not(:last-child)::after { content: ""; position: absolute; left: 88px; right: 16px; top: 49px; height: 2px; background: repeating-linear-gradient(90deg, var(--green-300) 0 6px, transparent 6px 11px); } }
-.wset__pic { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 104px; margin: -12px -12px 12px; padding: 0 20px; border-radius: 12px; background: var(--green-50); }
-.wset__i { display: grid; place-items: center; width: 52px; height: 52px; border-radius: 15px; background: #fff; box-shadow: var(--sh-chip); color: var(--green-strong); }
-.wset__i svg { width: 26px; height: 26px; }
-.wset__logos { display: flex; gap: 8px; }
-.wset__logos img { box-sizing: border-box; width: 42px; height: 42px; padding: 9px; border-radius: 12px; background: #fff; box-shadow: var(--sh-chip); object-fit: contain; }
-.wset__sw { display: flex; }
-.wset__sw i { width: 36px; height: 36px; border-radius: 50%; background: var(--c); box-shadow: 0 0 0 3px #fff; }
-.wset__sw i + i { margin-left: -8px; }
+/* What the team chooses: the style beside the calendar and the owner. Each picker's radio shows its own picture (data-n). */
+.wset { display: grid; gap: 16px; margin-top: 40px; }
+.wset__card { position: relative; display: flex; flex-direction: column; gap: 20px; min-width: 0; padding: 24px; border-radius: 20px; background: var(--surface); box-shadow: var(--sh-rest); }
+.wset__t { display: grid; grid-template-columns: 44px minmax(0, 1fr); align-items: center; gap: 12px 14px; }
+.wset__t p { grid-column: 1 / -1; font-size: 15.5px; line-height: 1.55; color: var(--body); }
+.wset__t .h3 { font-size: 21px; line-height: 27px; }
+.wset__i { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 13px; background: var(--green-strong); color: #fff; }
+.wset__i svg { width: 23px; height: 23px; }
+.wset__stage { position: relative; display: grid; align-items: center; flex: 1; min-width: 0; border-radius: 14px; background: var(--green-50); overflow: hidden; container-type: inline-size; }
+.wset__card:not(.wset__card--style) .wset__stage { padding: 20px; }
+
+.wpick { display: flex; flex-wrap: wrap; align-content: flex-start; gap: 8px; margin: 0; padding: 0; border: 0; min-width: 0; }
+.wpick label { position: relative; display: flex; cursor: pointer; }
+.wpick input { position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.wpick span, .wpick__own { display: inline-flex; align-items: center; gap: 9px; min-height: 44px; padding: 0 15px 0 11px; box-sizing: border-box; border-radius: 999px; background: var(--surface); box-shadow: var(--sh-chip); font-size: 14.5px; font-weight: 500; line-height: 1.2; color: var(--text); transition: background-color var(--fast), box-shadow var(--fast), transform var(--fast); }
+.wpick label:hover span, .wpick__own:hover { background: var(--surface-3); box-shadow: 0 1px 2px rgba(0,0,0,.08), 0 0 0 1px rgba(0,0,0,.16); }
+.wpick label:active span { transform: scale(.97); }
+.wpick input:checked + span { background: var(--green-50); box-shadow: 0 0 0 1.5px var(--green-strong); color: var(--ink); }
+.wpick input:focus-visible + span { box-shadow: 0 0 0 1.5px var(--green-strong), 0 0 0 5px rgba(12,140,94,.22); }
+.wpick i { flex: none; width: 22px; height: 22px; border-radius: 50%; background: var(--c); box-shadow: inset 0 0 0 1px rgba(0,0,0,.08); }
+.wpick img { flex: none; width: 20px; height: 20px; object-fit: contain; }
+.wpick .is-word { width: 66px; height: 66px; margin: -22px -4px -22px 0; }
+.wpick .is-word + b { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.wpick b { font-weight: inherit; }
+.wpick__own svg { width: 21px; height: 21px; color: var(--green-strong); }
+.wpick--who span { padding-left: 8px; }
+.wpick--who img { width: 28px; height: 28px; border-radius: 50%; object-fit: cover; }
+
+/* The first email, on its style's own soft color */
+.wset__stage--mail { min-height: 300px; }
+.wlook { position: absolute; inset: 0; z-index: 0; display: flex; justify-content: center; padding: 32px 24px 0; background: var(--soft); opacity: 0; visibility: hidden; }
+.wlook img { display: block; width: min(100%, 440px); height: auto; align-self: flex-start; border-radius: 14px 14px 0 0; box-shadow: var(--sh-hover); }
+
+/* Its foot fades, so no line of the email is cut in half */
+.wlook::after { content: ""; position: absolute; inset: auto 0 0; height: 64px; background: linear-gradient(to top, var(--soft) 6%, transparent); }
+
+/* The calendar */
+.wcal, .wmsg { width: min(100%, 360px); margin: 0 auto; border-radius: 14px; background: #fff; box-shadow: var(--sh-hover); box-sizing: border-box; }
+.wcal { padding: 16px; }
+.wcal__site { display: flex; align-items: center; gap: 9px; min-height: 40px; margin-bottom: 14px; padding: 0 14px; border-radius: 999px; background: var(--surface-3); box-shadow: inset 0 0 0 1px var(--line); font-size: 14px; font-weight: 500; color: var(--ink); }
+.wcal__site svg { width: 17px; height: 17px; color: var(--green-strong); }
+.wcal__top { display: flex; align-items: center; justify-content: space-between; gap: 10px; font-size: 15.5px; color: var(--ink); }
+.wcal__top b { font-weight: 500; }
+.wcal__logo { position: relative; flex: none; width: 58px; height: 24px; }
+.wcal__logo img { position: absolute; inset: 0; width: 100%; height: 24px; object-fit: contain; object-position: right; }
+.wcal__logo .is-word { top: -21px; height: 66px; }
+.wcal i { font-style: normal; font-variant-numeric: tabular-nums; }
+.wcal__week { display: grid; grid-template-columns: repeat(5, 1fr); gap: 4px; margin: 14px 0 12px; }
+.wcal__week i { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 7px 0; border-radius: 10px; font-size: 15px; font-weight: 500; color: var(--ink); }
+.wcal__week small { font-size: 12px; font-weight: 400; color: var(--meta); }
+.wcal__week .is-on { background: var(--green-100); color: var(--green-ink); }
+.wcal__week .is-on small { color: var(--green-ink); }
+.wcal__slots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 7px; }
+.wcal__slots i { display: grid; place-items: center; height: 36px; border-radius: 9px; box-shadow: inset 0 0 0 1px var(--line-strong); font-size: 14px; font-weight: 500; color: var(--text); }
+.wcal__slots .is-on { background: var(--green-strong); box-shadow: none; color: #fff; }
+.wcal__end { display: grid; margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line); }
+.wcal__end span { grid-area: 1 / 1; display: flex; align-items: center; gap: 8px; font-size: 13.5px; font-weight: 500; line-height: 1.35; color: var(--green-ink); }
+.wcal__end .is-hand { color: var(--body); }
+.wcal__end svg { flex: none; width: 17px; height: 17px; }
+
+/* The alert */
+.wmsg__top { display: flex; align-items: center; gap: 12px; padding: 10px 16px; border-bottom: 1px solid var(--line); }
+.wmsg__to { display: grid; }
+.wmsg__to span { grid-area: 1 / 1; display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--ink); }
+.wmsg__to img { width: 28px; height: 28px; border-radius: 50%; }
+.wmsg__in { display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: 12px; padding: 16px; }
+.wmsg__in > img { border-radius: 10px; }
+.wmsg__in p { font-size: 14.5px; line-height: 1.5; color: var(--text); }
+.wmsg__from { display: flex; align-items: baseline; gap: 8px; }
+.wmsg__from b { font-weight: 600; color: var(--ink); }
+.wmsg__from small { font-size: 12.5px; color: var(--meta); }
+.wmsg__acts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.wmsg__acts i { display: inline-flex; align-items: center; height: 32px; padding: 0 12px; border-radius: 8px; box-shadow: inset 0 0 0 1px var(--line-strong); font-style: normal; font-size: 13.5px; font-weight: 500; color: var(--ink); }
+
+@container (max-width: 335px) { .wmsg__acts { margin-left: -52px; } }
+
+/* Only the picked one shows */
+.wset__stage :is(img, span)[data-n]:not(.wlook) { visibility: hidden; opacity: 0; }
+.wset__card:has(input[value="0"]:checked) .wset__stage [data-n="0"],
+.wset__card:has(input[value="1"]:checked) .wset__stage [data-n="1"],
+.wset__card:has(input[value="2"]:checked) .wset__stage [data-n="2"],
+.wset__card:has(input[value="3"]:checked) .wset__stage [data-n="3"],
+.wset__card:has(input[value="4"]:checked) .wset__stage [data-n="4"] { z-index: 2; visibility: visible; opacity: 1; }
+
+/* Browsers without :has show the first of each */
+@supports not selector(:has(*)) { .wset__stage [data-n="0"], .wset__stage :is(img, span)[data-n="0"]:not(.wlook) { visibility: visible; opacity: 1; } }
+
+@media (max-width: 599px) {
+  .wset__card { padding: 20px; }
+  .wset__card:not(.wset__card--style) .wset__stage { margin: 0 -8px -8px; padding: 14px; }
+  .wlook { padding: 20px 16px 0; }
+}
+@media (min-width: 600px) and (max-width: 1199px) {
+  .wset__card:not(.wset__card--style) { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); grid-template-rows: auto 1fr; gap: 20px 24px; }
+  .wset__card:not(.wset__card--style) .wset__stage { grid-area: 1 / 2 / 3 / 3; }
+  .wset__stage--mail { min-height: 460px; }
+}
+@media (min-width: 1200px) {
+  .wset { grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr); grid-template-rows: auto auto; }
+  .wset__card--style { grid-row: 1 / 3; }
+  .wset__card:not(.wset__card--style) { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); grid-template-rows: auto 1fr; gap: 20px 24px; }
+  .wset__card:not(.wset__card--style) .wset__stage { grid-area: 1 / 2 / 3 / 3; }
+}
 
 @media (prefers-reduced-motion: no-preference) {
   .wpane.is-new > * { animation: wf-in 320ms var(--ease-out); }
@@ -62,11 +156,28 @@
   .js .wrun:not(.is-in) .wrun__i { transform: scale(.4); }
   .js .wrun.is-in .wrun__i { animation: wf-pop 520ms cubic-bezier(.3, 1.6, .5, 1) calc(150ms + var(--i) * 220ms) both; }
   .js .wrun.is-in li:not(:last-child)::after { animation: wf-line 500ms var(--ease-out) calc(400ms + var(--i) * 220ms) both; }
+  /* A new style wipes across the old one, which stays until it's covered. */
+  .wlook { transition: opacity 0s 640ms, visibility 0s 640ms; }
+  .wset__card:has(input:checked) .wlook[data-n] { animation: none; }
+  .wset__card:has(input[value="0"]:checked) .wlook[data-n="0"], .wset__card:has(input[value="1"]:checked) .wlook[data-n="1"], .wset__card:has(input[value="2"]:checked) .wlook[data-n="2"],
+  .wset__card:has(input[value="3"]:checked) .wlook[data-n="3"], .wset__card:has(input[value="4"]:checked) .wlook[data-n="4"] { transition: none; animation: wf-wipe 640ms var(--ease-out); }
+  .wset__card .wcal__logo img, .wset__card .wmsg__to span { animation: wf-in 320ms var(--ease-out); }
+  .js .wset__card { transition: opacity 420ms var(--ease-out), transform 420ms var(--ease-out); }
+  .js .wset__card:not(.is-go) { opacity: 0; transform: translateY(10px); }
+  .js .wset__card.is-go .wcal__slots i { animation: wf-in 380ms var(--ease-out) calc(200ms + var(--i) * 60ms) both; }
+  .js .wset__card.is-go .wcal__slots .is-on { animation: wf-in 380ms var(--ease-out) 260ms both, wf-slot 460ms var(--ease-out) 900ms both; }
+  .js .wset__card.is-go .wcal__end { animation: wf-step 420ms var(--ease-out) 1250ms both; }
+  .js .wset__card.is-go .wmsg { animation: wf-msg 560ms var(--ease-out) 300ms both; }
+  .js .wset__card.is-go .wmsg__acts i { animation: wf-step 380ms var(--ease-out) 800ms both; }
+  .js .wset__card.is-go .wmsg__acts i + i { animation-delay: 900ms; }
 }
 @keyframes wf-in { from { opacity: 0; transform: translateY(8px); } }
 @keyframes wf-step { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
 @keyframes wf-pop { from { opacity: 0; transform: scale(.4); } to { opacity: 1; transform: none; } }
 @keyframes wf-line { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
+@keyframes wf-wipe { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
+@keyframes wf-slot { from { background: #fff; box-shadow: inset 0 0 0 1px var(--line-strong); color: var(--text); } 55% { transform: scale(1.06); } }
+@keyframes wf-msg { from { opacity: 0; transform: translateY(18px) scale(.97); } to { opacity: 1; transform: none; } }
 [data-wflow] { scroll-margin-top: calc(var(--header-h) + 16px); }
 .wplan__l .is-on small { color: var(--body); }
 .wcard .tcard__blurb { display: block; overflow: visible; }

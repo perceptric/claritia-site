@@ -82,6 +82,35 @@
     var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { io.disconnect(); plan.classList.add("is-go"); } }); }, { threshold: 0.05 });
     io.observe(plan);
   }
+  // The choices arrive as they come into view. The styles play through once, about a second each, and end on the workflow's
+  // own; touching a picker stops that, and so does asking for less motion.
+  var cards = all("[data-wset] > li");
+  if (!("IntersectionObserver" in window)) cards.forEach(function (c) { c.classList.add("is-go"); });
+  else {
+    var seen = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        seen.unobserve(e.target);
+        e.target.classList.add("is-go");
+        if (e.target.hasAttribute("data-wstyle")) play(e.target);
+      });
+    }, { threshold: 0.35 });
+    cards.forEach(function (c) { seen.observe(c); });
+  }
+  function play(card) {
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    var radios = all("input", card), at = 0, stopped = false, stop = function () { stopped = true; };
+    ["pointerdown", "keydown", "focusin"].forEach(function (k) { card.addEventListener(k, stop, { once: true }); });
+    (function next() {
+      setTimeout(function () {
+        if (stopped) return;
+        at = (at + 1) % radios.length;
+        radios[at].checked = true;
+        if (at) next();
+      }, at ? 950 : 1100);
+    })();
+  }
+
   // A panel taller than the screen sticks by its foot, so its button is never out of reach.
   var side = document.querySelector(".tpl__side");
   if (side && "ResizeObserver" in window) new ResizeObserver(function () { side.style.setProperty("--side-h", side.offsetHeight + "px"); }).observe(side);

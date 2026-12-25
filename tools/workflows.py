@@ -20,7 +20,7 @@ from templates import APP, SITE, crumbs, dropdown, esc, faq_block, frame, glue, 
 
 ROOT = shell.ROOT
 W = json.loads((ROOT / "tools" / "workflows.json").read_text())["workflows"]
-CSS_V, JS_V = 1, 1
+CSS_V, JS_V = 2, 2
 HOME = "/workflow-templates"
 icon = kit.icon
 
@@ -174,21 +174,86 @@ def form_panel(w) -> str:
     return f'<div class="wpane" id="the-form" data-pane="the-form">{tpl.stage(w["form"], w["style"]["id"])}</div>'
 
 
-SETUP = {
-    "style": ('<circle cx="9" cy="9" r="5"/><circle cx="15" cy="9" r="5"/><circle cx="12" cy="14.500" r="5"/>'.replace("500", "5"), "Style", "Your own brand, or one of 24 finished styles. Every part wears the same one.", ""),
-    "calendar": (tpl.ROW_ICON["date"], "Calendar", "A booking link or an embed code from the tool you already use. You can also add it later.", ("calendly.svg", "calcom.svg", "hubspot.svg")),
-    "product": (tpl.ROW_ICON["url"], "Product and calendar", "The page your customers need, and the booking link you already use.", ("calendly.svg", "calcom.svg", "stripe.svg")),
-    "lead": (tpl.STEP_ICON["person"], "Lead owner", "The person who hears about every new lead, so nobody waits for a reply.", ("slack.svg", "gmail.svg")),
-    "client": (tpl.STEP_ICON["person"], "Account owner", "The person who hears about each client, so nothing slips by.", ("slack.svg", "gmail.svg")),
+# What the team chooses when it sets one up, each as a small working scene. The pickers are plain radio buttons, and the CSS
+# shows what each one picks, so they work without JavaScript; workflows.js only plays the styles through once.
+
+GLOBE = '<circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.500c2.500 2.500 3.500 5.500 3.500 8.500s-1 6-3.500 8.500c-2.500-2.500-3.500-5.500-3.500-8.500s1-6 3.500-8.500z"/>'.replace("500", "5")
+TICK = '<path d="M5 12.500l4.500 4.500L19 7.500"/>'.replace("500", "5")
+SWATCHES = '<circle cx="9" cy="9" r="5"/><circle cx="15" cy="9" r="5"/><circle cx="12" cy="14.5" r="5"/>'
+
+# The meeting on each workflow's calendar, in two or three words.
+MEETING = {
+    "demo-committee": "Product demo", "trial-to-paid": "Setup call", "customer-onboarding": "Team training", "usage-recovery": "Reset call", "failed-payment": "Billing call", "contract-renewal": "Contract review",
+    "canceled-return": "Short call", "ads-audit": "Audit walkthrough", "retainer-proposal": "Planning call", "client-kickoff": "Kickoff call", "project-testimonial": "Results call", "fractional-cfo": "Introductory call",
+    "scorecard-review": "Results review", "proposal-signature": "Proposal review", "past-clients": "Catch-up call", "it-switch": "Planning call", "soc2-readiness": "Scoping call", "downtime-review": "Recovery review",
+    "quote-first-order": "Engineering call", "trade-show-leads": "Follow-up demo", "missed-meeting": "New meeting time", "lost-deal": "Comparison call",
 }
+# Calendars, and whether each one tells Claritia about a booking (src/lib/studio/calendar.ts in the app).
+CALENDARS = (("Calendly", "calendly.svg", True), ("Cal.com", "calcom.svg", True), ("HubSpot", "hubspot.svg", True), ("Google", "calendar.svg", False))
+SLOTS = ("9:00", "10:30", "1:00", "2:30", "3:00", "4:30")
+TEAM = (("Dana Reed", "woman-curls"), ("Sam Ortiz", "man-beard"), ("Priya Shah", "woman-long-hair"))
+
+
+def picks(name: str, label: str, items, cls: str = "", more: str = "") -> str:
+    """Radio buttons as pills: (picture, words) for each, the first one picked. `more` is a link after them."""
+    return (f'<fieldset class="wpick {cls}"><legend class="sr-only">{label}</legend>'
+            + "".join(f'<label><input type="radio" name="{name}" value="{i}"{" checked" if not i else ""}><span>{pic}<b>{esc(words)}</b></span></label>' for i, (pic, words) in enumerate(items)) + more + "</fieldset>")
+
+
+def setup_style(w) -> str:
+    looks = [w["style"], *w["others"]]
+    first = picture(w, 0)
+    mails = "".join(f'<span class="wlook" data-n="{i}" style="--soft:{x["soft"]}"><img src="{first if not i else f"/assets/workflow-templates/styles/{w["key"]}-{x["id"]}.webp"}" alt="{esc(w["emails"][0]["subject"]) + ", the first email, in " + esc(x["name"])}" width="600" height="720" loading="lazy"></span>'
+                    for i, x in enumerate(looks))
+    pills = picks("wset-style", "Style", [(f'<i style="--c:{x["accent"]}"></i>', x["name"]) for x in looks], more=f'<a class="wpick__own" href="#brand">{line_icon(GLOBE)}Your brand</a>')
+    what = "The form and every email share" if w["form"] else "Every email shares"
+    return f"""<li class="wset__card wset__card--style" data-wstyle>
+          <div class="wset__t"><span class="wset__i">{line_icon(SWATCHES)}</span><h3 class="h3">Style</h3><p>{what} one design: your own brand, or any of 24 finished styles.</p></div>
+          {pills}
+          <div class="wset__stage wset__stage--mail">{mails}</div>
+        </li>"""
+
+
+def setup_calendar(w) -> str:
+    opens = low(MEETING[w["key"]])
+    booked = "booked" in w["stops"]
+    # Cal.com's logo is its name, so its pill has no second one to read.
+    logo = lambda f: f'<img{" class=is-word" if f == "calcom.svg" else ""} src="/assets/logos/{f}" alt="" width="20" height="20">'
+    line = lambda ok: ("Follow-ups end on a booking" if ok else "You end the follow-ups") if booked else "Behind the email buttons"
+    slots = "".join(f'<i{" class=is-on" if i == 1 else ""} style="--i:{i}">{t}</i>' for i, t in enumerate(SLOTS))
+    week = "".join(f'<i{" class=is-on" if d == "Thu" else ""}><small>{d}</small>{n}</i>' for d, n in (("Mon", 12), ("Tue", 13), ("Wed", 14), ("Thu", 15), ("Fri", 16)))
+    product = f'<div class="wcal__site">{line_icon(GLOBE)}<span>app.yourcompany.com</span></div>' if w["product"] else ""
+    words = "The page your customers use, and the booking link you already have. Both open from the emails." if w["product"] else "The booking link you already use, behind the buttons in the emails. You can also add it later."
+    return f"""<li class="wset__card wset__card--cal">
+          <div class="wset__t"><span class="wset__i">{line_icon(tpl.ROW_ICON["date"])}</span><h3 class="h3">{"Product and calendar" if w["product"] else "Calendar"}</h3><p>{words}</p></div>
+          {picks("wset-cal", "Calendar", [(logo(f), n) for n, f, _ in CALENDARS])}
+          <div class="wset__stage"><div class="wcal" role="img" aria-label="A booking calendar for a {esc(opens)}, with 10:30 on Thursday picked">{product}
+            <div class="wcal__top"><b>{esc(MEETING[w["key"]])}</b><span class="wcal__logo">{"".join(f'<img data-n="{i}"{" class=is-word" if f == "calcom.svg" else ""} src="/assets/logos/{f}" alt="" width="24" height="24">' for i, (_, f, _r) in enumerate(CALENDARS))}</span></div>
+            <div class="wcal__week">{week}</div>
+            <div class="wcal__slots">{slots}</div>
+            <div class="wcal__end">{"".join(f'<span data-n="{i}"{"" if ok or not booked else " class=is-hand"}>{line_icon(TICK if ok or not booked else tpl.STEP_ICON["person"])}{line(ok)}</span>' for i, (_, _f, ok) in enumerate(CALENDARS))}</div>
+          </div></div>
+        </li>"""
+
+
+def setup_owner(w) -> str:
+    who = "Account owner" if w["clients"] else "Lead owner"
+    words = "The teammate who hears about each client, in Slack or by email, so nothing slips by." if w["clients"] else "The teammate who hears about each new lead, in Slack or by email, so nobody waits for a reply."
+    # A workflow that can end early has the two buttons in its alert (worker-intel/jobs/workflows.ts in the app).
+    acts = '<div class="wmsg__acts"><i>Open lead</i><i>Stop follow-ups</i></div>' if w["stops"] else ""
+    to = "".join(f'<span data-n="{i}"><img src="{face(f)}" alt="" width="28" height="28">{n}</span>' for i, (n, f) in enumerate(TEAM))
+    return f"""<li class="wset__card wset__card--who">
+          <div class="wset__t"><span class="wset__i">{line_icon(tpl.STEP_ICON["person"])}</span><h3 class="h3">{who}</h3><p>{words}</p></div>
+          {picks("wset-who", who, [(f'<img src="{face(f)}" alt="" width="28" height="28">', n) for n, f in TEAM], "wpick--who")}
+          <div class="wset__stage"><div class="wmsg" role="img" aria-label="A Slack message to the owner: {esc(w["alert"])}, Maya Patel at Northwind">
+            <div class="wmsg__top"><img src="/assets/logos/slack.svg" alt="" width="20" height="20"><div class="wmsg__to">{to}</div></div>
+            <div class="wmsg__in"><img src="/assets/brand/claritia-mark.svg" alt="" width="40" height="40"><div><p class="wmsg__from"><b>Claritia</b><small>10:24</small></p><p>{esc(w["alert"])}</p><p>Maya Patel at Northwind</p>{acts}</div></div>
+          </div></div>
+        </li>"""
 
 
 def setup(w) -> str:
-    items = [SETUP["style"], SETUP["product" if w["product"] else "calendar"], SETUP["client" if w["clients"] else "lead"]]
-    sw = f'<span class="wset__sw">{"".join(f"""<i style="--c:{c}"></i>""" for c in (w["style"]["accent"], "#0c8c5e", "#1e4f9a", "#e8590c"))}</span>'
-    li = "".join(f'<li><div class="wset__pic"><span class="wset__i">{line_icon(d)}</span>{f"""<span class="wset__logos">{"".join(f"<img src=/assets/logos/{l} alt= width=22 height=22>" for l in logos)}</span>""" if logos else sw}</div><h3 class="h3">{n}. {h}</h3><p>{p}</p></li>'
-                 .replace("alt= ", 'alt="" ') for n, (d, h, p, logos) in enumerate(items, 1))
-    return f'<ol class="wset reveal" data-delay="1">{li}</ol>'
+    return f'<ul class="wset" data-wset>{setup_style(w)}{setup_calendar(w)}{setup_owner(w)}</ul>'
 
 
 def faqs(w):
@@ -257,7 +322,7 @@ def workflow_page(w) -> None:
   {kit.brand_band(brand("bb-band"), "workflow", f'<img src="{picture(w, 0)}" alt="" width="600" height="720" loading="lazy">')}
   <section class="section">
     <div class="wrap">
-      <div class="sec-head reveal"><h2 class="h2">Three choices to set it up</h2></div>
+      <div class="sec-head reveal"><h2 class="h2">Your style, calendar and team</h2></div>
       {setup(w)}
     </div>
   </section>
