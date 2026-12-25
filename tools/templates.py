@@ -19,7 +19,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = json.loads((ROOT / "tools" / "templates.json").read_text())
 SITE = "https://tryclaritia.com"
 APP = "https://app.tryclaritia.com"
-CSS_V, JS_V = 27, 23
+CSS_V, JS_V = 28, 24
 
 T = DATA["templates"]
 KIND = DATA["kinds"]
@@ -47,6 +47,10 @@ def ind_slug(v: str) -> str:
 THEMES = DATA["themes"]
 TH = {x["id"]: x for x in THEMES}
 FONTS_URL = DATA["fonts"].replace("&", "&amp;")
+
+
+def is_b2b(tid: str) -> bool:
+    return bool(TH[tid].get("b2b"))
 
 
 def theme_fonts_url(tid: str) -> str:
@@ -155,12 +159,19 @@ def swatch(tid: str) -> str:
 
 
 def style_bar(current: str, own: bool = False) -> str:
-    """The style menu: Default (the style each form comes in) or any of the others, and Shuffle."""
+    """The style menu: Default (the style each form comes in) or any of the others, and Shuffle. The B2B styles have a
+    section of their own, first on a form that comes in one, as in the app."""
     data = json.dumps([x["id"] for x in THEMES])
     opts = []
     if own:
         opts.append(f'<li role="option" data-theme="" aria-selected="true"><span class="sw sw--own" aria-hidden="true"><i></i><i></i><i></i></span><span><b>Default</b><small>Each form in the style it comes in</small></span></li>')
-    for x in THEMES:
+    b2b_first = not own and is_b2b(current)
+    head = ""
+    for x in sorted(THEMES, key=lambda x: is_b2b(x["id"]) != b2b_first):
+        section = "B2B styles" if is_b2b(x["id"]) else "Styles"
+        if section != head:
+            head = section
+            opts.append(f'<li role="presentation" class="tsty__h">{head}</li>')
         sel = "true" if (x["id"] == current and not own) else "false"
         opts.append(f'<li role="option" data-theme="{x["id"]}" aria-selected="{sel}">{swatch(x["id"])}<span><b>{esc(x["name"])}</b><small>{esc(x["mood"])}</small></span></li>')
     shown = '<span class="sw sw--own" aria-hidden="true"><i></i><i></i><i></i></span><b>Default</b>' if own else f'{swatch(current)}<b>{esc(TH[current]["name"])}</b>'
@@ -304,7 +315,7 @@ def field(f, pre: str = "", fk: str = "", ask: int = 0) -> str:
     attrs = f'data-key="{key}" data-kind="{k}"' + (" data-req" if req else "")
     if f.get("show"):
         attrs += f' data-show="{esc(json.dumps(f["show"]))}"'
-    half = " cf-half" if f.get("half") and k in ("short_text", "email", "phone", "url", "number", "money", "date", "time", "dropdown") else ""
+    half = " cf-half" if f.get("half") and k in ("short_text", "email", "phone", "url", "number", "money", "date", "time", "dropdown", "single") else ""
     help_ = f'<p class="cf-text cf-help" id="{fid}-h">{esc(f["help"])}</p>' if f.get("help") else ""
     err = f'<p class="cf-error cf__err" id="{fid}-e" hidden></p>'
     ph = f' placeholder="{esc(f["placeholder"])}"' if f.get("placeholder") else ""
@@ -1059,7 +1070,8 @@ def template_page(t):
     alike = [x for x in ORDERED if x["id"] != t["id"] and set(x["categories"]) & set(t["categories"])]
     same = [x for x in ORDERED if x["id"] != t["id"] and x["industry"] == t["industry"] and x not in alike]
     related = (alike[:6] + same + alike[6:])[:12]
-    others = [x["id"] for x in THEMES if x["id"] != t["theme"]]
+    # Five more looks from its own set: B2B styles on a form that comes in one, the rest on the others.
+    others = [x["id"] for x in THEMES if x["id"] != t["theme"] and is_b2b(x["id"]) == is_b2b(t["theme"])]
     looks = [t["theme"]] + others[(T.index(t) * 5) % len(others):][:5]
     looks += [x for x in others if x not in looks][: 6 - len(looks)]
     qa = faqs(t)

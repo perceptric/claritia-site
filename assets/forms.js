@@ -225,6 +225,7 @@
   var SYM = { USD: "$", EUR: "€", GBP: "£", CAD: "$", AUD: "$", NZD: "$" };
   function shown(n, format, cur) {
     if (n == null) return format === "money" ? (SYM[cur] || "") + "0" : "0";
+    if (format === "money" && n < 0) return "-" + shown(-n, format, cur);
     if (format === "money") return (SYM[cur] || cur + " ") + n.toLocaleString("en-US", n % 1 ? { minimumFractionDigits: 2, maximumFractionDigits: 2 } : {});
     if (format === "percent") return (Math.round(n * 10) / 10).toLocaleString("en-US") + "%";
     return (Math.round(n * 100) / 100).toLocaleString("en-US");
@@ -877,7 +878,7 @@ function relink() {
     var own = bar.hasAttribute("data-own");
     var btn = bar.querySelector(".tsty__btn");
     var list = bar.querySelector(".tsty__list");
-    var items = Array.prototype.slice.call(list.querySelectorAll("li"));
+    var items = Array.prototype.slice.call(list.querySelectorAll("li[data-theme]"));
     var active = 0;
     var current = (items.filter(function (li) { return li.getAttribute("aria-selected") === "true"; })[0] || items[0]).getAttribute("data-theme");
 

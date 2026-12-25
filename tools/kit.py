@@ -11,6 +11,7 @@ import subprocess
 from urllib.parse import quote
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
+FORMS_N = len(json.loads((ROOT / "tools" / "templates.json").read_text())["templates"])  # every form in the gallery
 APP = "https://app.tryclaritia.com"
 DEMO = "mailto:hello@tryclaritia.com?subject=Claritia%20demo"
 esc = lambda s: html.escape(str(s), quote=True)
@@ -166,7 +167,7 @@ def end(h: str = "Your next launch", box: str = "could start today", lead: str =
 <h2 class="sp-h2" id="end-h">{esc(h)} <span class="sp-tone">{esc(box)}</span></h2>
 <p class="sp-lead">{esc(lead)}</p>
 <p class="sp-cta"><a class="btn btn--green btn--lg" href="{esc(go[1])}">{esc(go[0])}{icon("arrow", "i s14 arr")}</a><a class="btn sp-btn-dark btn--lg" href="{DEMO}">Book a demo</a></p>
-<div class="sp-endstats"><p><span>Form templates</span><b data-countup>1,000</b></p><p><span>Integrations</span><b data-countup>65</b></p><p><span>Free trial</span><b data-countup>30 days</b></p></div>
+<div class="sp-endstats"><p><span>Form templates</span><b data-countup>{FORMS_N:,}</b></p><p><span>Integrations</span><b data-countup>65</b></p><p><span>Free trial</span><b data-countup>30 days</b></p></div>
 </div>
 <div class="sp-end__stage" aria-hidden="true"><i class="sp-end__glow"></i><div class="sp-end__figure">{fig("envelope", "rc-env")}</div></div>
 </div>

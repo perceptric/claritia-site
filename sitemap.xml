@@ -348,6 +348,7 @@
   <url><loc>https://tryclaritia.com/templates/category/lead-generation/solar</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/demo-request/saas</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/quote/any-business</loc></url>
+  <url><loc>https://tryclaritia.com/templates/category/quote/saas</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/quote/agency</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/quote/accounting</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/quote/insurance</loc></url>
@@ -357,19 +358,26 @@
   <url><loc>https://tryclaritia.com/templates/category/quote/automotive</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/quote/hospitality</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/quote/events</loc></url>
+  <url><loc>https://tryclaritia.com/templates/category/quote/it</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/quote/food</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/quote/creative</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/quote/security</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/estimate/agency</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/estimate/construction</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/estimate/automotive</loc></url>
+  <url><loc>https://tryclaritia.com/templates/category/estimate/it</loc></url>
+  <url><loc>https://tryclaritia.com/templates/category/consultation/saas</loc></url>
+  <url><loc>https://tryclaritia.com/templates/category/consultation/agency</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/consultation/consulting</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/consultation/legal</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/consultation/finance</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/consultation/beauty</loc></url>
+  <url><loc>https://tryclaritia.com/templates/category/consultation/it</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/consultation/coaching</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/qualify/saas</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/qualify/agency</loc></url>
+  <url><loc>https://tryclaritia.com/templates/category/qualify/consulting</loc></url>
+  <url><loc>https://tryclaritia.com/templates/category/qualify/it</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/qualify/coaching</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/waitlist/ecommerce</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/referral/any-business</loc></url>
@@ -424,7 +432,9 @@
   <url><loc>https://tryclaritia.com/templates/category/sponsorship/nonprofit</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/sponsorship/sports</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/calculator/any-business</loc></url>
+  <url><loc>https://tryclaritia.com/templates/category/calculator/saas</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/calculator/agency</loc></url>
+  <url><loc>https://tryclaritia.com/templates/category/calculator/consulting</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/calculator/accounting</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/calculator/finance</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/calculator/real-estate</loc></url>
@@ -435,6 +445,7 @@
   <url><loc>https://tryclaritia.com/templates/category/calculator/logistics</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/calculator/automotive</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/calculator/events</loc></url>
+  <url><loc>https://tryclaritia.com/templates/category/calculator/hr</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/calculator/it</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/calculator/food</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/calculator/creative</loc></url>
@@ -510,13 +521,21 @@
   <url><loc>https://tryclaritia.com/templates/category/market-research/ecommerce</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/poll/personal</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/testimonial/any-business</loc></url>
+  <url><loc>https://tryclaritia.com/templates/category/quiz/saas</loc></url>
+  <url><loc>https://tryclaritia.com/templates/category/quiz/agency</loc></url>
+  <url><loc>https://tryclaritia.com/templates/category/quiz/consulting</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/quiz/finance</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/quiz/education</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/quiz/ecommerce</loc></url>
+  <url><loc>https://tryclaritia.com/templates/category/quiz/it</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/quiz/retail</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/personality/coaching</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/personality/personal</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/knowledge/education</loc></url>
+  <url><loc>https://tryclaritia.com/templates/category/scorecard/saas</loc></url>
+  <url><loc>https://tryclaritia.com/templates/category/scorecard/agency</loc></url>
+  <url><loc>https://tryclaritia.com/templates/category/scorecard/consulting</loc></url>
+  <url><loc>https://tryclaritia.com/templates/category/scorecard/it</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/product-finder/ecommerce</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/product-finder/retail</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/intake/agency</loc></url>
@@ -548,6 +567,7 @@
   <url><loc>https://tryclaritia.com/templates/category/request/any-business</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/request/saas</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/request/agency</loc></url>
+  <url><loc>https://tryclaritia.com/templates/category/request/consulting</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/request/ecommerce</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/request/manufacturing</loc></url>
   <url><loc>https://tryclaritia.com/templates/category/request/hr</loc></url>
@@ -1574,6 +1594,104 @@
   <url><loc>https://tryclaritia.com/templates/creative-photo-print-order</loc></url>
   <url><loc>https://tryclaritia.com/templates/healthcare-medical-records-release</loc></url>
   <url><loc>https://tryclaritia.com/templates/wellness-pain-and-sleep-check-in</loc></url>
+  <url><loc>https://tryclaritia.com/templates/saas-demo-for-a-buying-committee</loc></url>
+  <url><loc>https://tryclaritia.com/templates/saas-technical-demo-with-an-engineer</loc></url>
+  <url><loc>https://tryclaritia.com/templates/saas-proof-of-concept-request</loc></url>
+  <url><loc>https://tryclaritia.com/templates/saas-pilot-program-scope</loc></url>
+  <url><loc>https://tryclaritia.com/templates/saas-enterprise-pricing-request</loc></url>
+  <url><loc>https://tryclaritia.com/templates/saas-volume-discount-request</loc></url>
+  <url><loc>https://tryclaritia.com/templates/saas-education-pricing-request</loc></url>
+  <url><loc>https://tryclaritia.com/templates/saas-government-purchase-inquiry</loc></url>
+  <url><loc>https://tryclaritia.com/templates/saas-pay-by-invoice-request</loc></url>
+  <url><loc>https://tryclaritia.com/templates/saas-rfp-submission</loc></url>
+  <url><loc>https://tryclaritia.com/templates/saas-procurement-questions</loc></url>
+  <url><loc>https://tryclaritia.com/templates/saas-trial-extension-request</loc></url>
+  <url><loc>https://tryclaritia.com/templates/saas-trial-setup-assistance</loc></url>
+  <url><loc>https://tryclaritia.com/templates/saas-trial-results-review</loc></url>
+  <url><loc>https://tryclaritia.com/templates/saas-spreadsheet-replacement-consultation</loc></url>
+  <url><loc>https://tryclaritia.com/templates/saas-current-contract-end-date</loc></url>
+  <url><loc>https://tryclaritia.com/templates/saas-data-residency-inquiry</loc></url>
+  <url><loc>https://tryclaritia.com/templates/saas-private-hosting-inquiry</loc></url>
+  <url><loc>https://tryclaritia.com/templates/saas-custom-integration-quote</loc></url>
+  <url><loc>https://tryclaritia.com/templates/saas-white-label-inquiry</loc></url>
+  <url><loc>https://tryclaritia.com/templates/saas-embedded-product-inquiry</loc></url>
+  <url><loc>https://tryclaritia.com/templates/saas-company-wide-rollout-inquiry</loc></url>
+  <url><loc>https://tryclaritia.com/templates/saas-hours-saved-calculator</loc></url>
+  <url><loc>https://tryclaritia.com/templates/saas-manual-data-entry-cost-calculator</loc></url>
+  <url><loc>https://tryclaritia.com/templates/saas-software-stack-cost-calculator</loc></url>
+  <url><loc>https://tryclaritia.com/templates/saas-build-or-buy-calculator</loc></url>
+  <url><loc>https://tryclaritia.com/templates/saas-annual-billing-savings-calculator</loc></url>
+  <url><loc>https://tryclaritia.com/templates/saas-usage-bill-estimator</loc></url>
+  <url><loc>https://tryclaritia.com/templates/saas-support-ticket-savings-calculator</loc></url>
+  <url><loc>https://tryclaritia.com/templates/saas-customer-churn-cost-calculator</loc></url>
+  <url><loc>https://tryclaritia.com/templates/saas-unused-license-calculator</loc></url>
+  <url><loc>https://tryclaritia.com/templates/saas-plan-finder</loc></url>
+  <url><loc>https://tryclaritia.com/templates/saas-automation-readiness-scorecard</loc></url>
+  <url><loc>https://tryclaritia.com/templates/saas-customer-onboarding-scorecard</loc></url>
+  <url><loc>https://tryclaritia.com/templates/saas-software-migration-readiness-scorecard</loc></url>
+  <url><loc>https://tryclaritia.com/templates/agency-linkedin-ads-audit-request</loc></url>
+  <url><loc>https://tryclaritia.com/templates/agency-landing-page-review-request</loc></url>
+  <url><loc>https://tryclaritia.com/templates/agency-website-speed-review-request</loc></url>
+  <url><loc>https://tryclaritia.com/templates/agency-analytics-and-tracking-audit-request</loc></url>
+  <url><loc>https://tryclaritia.com/templates/agency-conversion-review-request</loc></url>
+  <url><loc>https://tryclaritia.com/templates/agency-ai-search-visibility-check</loc></url>
+  <url><loc>https://tryclaritia.com/templates/agency-brand-refresh-inquiry</loc></url>
+  <url><loc>https://tryclaritia.com/templates/agency-online-store-redesign-inquiry</loc></url>
+  <url><loc>https://tryclaritia.com/templates/agency-monthly-retainer-inquiry</loc></url>
+  <url><loc>https://tryclaritia.com/templates/agency-agency-transition-inquiry</loc></url>
+  <url><loc>https://tryclaritia.com/templates/agency-agency-rfp-intake</loc></url>
+  <url><loc>https://tryclaritia.com/templates/agency-white-label-partnership-inquiry</loc></url>
+  <url><loc>https://tryclaritia.com/templates/agency-webinar-production-quote</loc></url>
+  <url><loc>https://tryclaritia.com/templates/agency-podcast-production-quote</loc></url>
+  <url><loc>https://tryclaritia.com/templates/agency-content-writing-quote</loc></url>
+  <url><loc>https://tryclaritia.com/templates/agency-rush-project-request</loc></url>
+  <url><loc>https://tryclaritia.com/templates/agency-retainer-cost-calculator</loc></url>
+  <url><loc>https://tryclaritia.com/templates/agency-video-production-cost-calculator</loc></url>
+  <url><loc>https://tryclaritia.com/templates/agency-brand-identity-cost-calculator</loc></url>
+  <url><loc>https://tryclaritia.com/templates/agency-content-writing-cost-calculator</loc></url>
+  <url><loc>https://tryclaritia.com/templates/agency-cost-per-lead-calculator</loc></url>
+  <url><loc>https://tryclaritia.com/templates/agency-ad-spend-for-a-lead-goal-calculator</loc></url>
+  <url><loc>https://tryclaritia.com/templates/agency-agency-or-in-house-calculator</loc></url>
+  <url><loc>https://tryclaritia.com/templates/agency-landing-page-scorecard</loc></url>
+  <url><loc>https://tryclaritia.com/templates/agency-brand-consistency-scorecard</loc></url>
+  <url><loc>https://tryclaritia.com/templates/agency-linkedin-presence-scorecard</loc></url>
+  <url><loc>https://tryclaritia.com/templates/consulting-fractional-cfo-inquiry</loc></url>
+  <url><loc>https://tryclaritia.com/templates/consulting-fractional-marketing-leader-inquiry</loc></url>
+  <url><loc>https://tryclaritia.com/templates/consulting-fractional-operations-leader-inquiry</loc></url>
+  <url><loc>https://tryclaritia.com/templates/consulting-interim-leader-request</loc></url>
+  <url><loc>https://tryclaritia.com/templates/consulting-go-to-market-review-request</loc></url>
+  <url><loc>https://tryclaritia.com/templates/consulting-due-diligence-support-request</loc></url>
+  <url><loc>https://tryclaritia.com/templates/consulting-crm-selection-advisory</loc></url>
+  <url><loc>https://tryclaritia.com/templates/consulting-sales-team-training-inquiry</loc></url>
+  <url><loc>https://tryclaritia.com/templates/consulting-ai-adoption-advisory-inquiry</loc></url>
+  <url><loc>https://tryclaritia.com/templates/consulting-advisory-retainer-application</loc></url>
+  <url><loc>https://tryclaritia.com/templates/consulting-second-opinion-request</loc></url>
+  <url><loc>https://tryclaritia.com/templates/consulting-consulting-fee-calculator</loc></url>
+  <url><loc>https://tryclaritia.com/templates/consulting-project-payback-calculator</loc></url>
+  <url><loc>https://tryclaritia.com/templates/consulting-cost-of-a-bad-hire-calculator</loc></url>
+  <url><loc>https://tryclaritia.com/templates/consulting-meeting-cost-calculator</loc></url>
+  <url><loc>https://tryclaritia.com/templates/consulting-pricing-power-scorecard</loc></url>
+  <url><loc>https://tryclaritia.com/templates/consulting-sales-readiness-scorecard</loc></url>
+  <url><loc>https://tryclaritia.com/templates/consulting-strategy-clarity-scorecard</loc></url>
+  <url><loc>https://tryclaritia.com/templates/consulting-founder-dependency-scorecard</loc></url>
+  <url><loc>https://tryclaritia.com/templates/it-managed-it-transition-inquiry</loc></url>
+  <url><loc>https://tryclaritia.com/templates/it-co-managed-it-inquiry</loc></url>
+  <url><loc>https://tryclaritia.com/templates/it-vulnerability-scan-request</loc></url>
+  <url><loc>https://tryclaritia.com/templates/it-email-security-review-request</loc></url>
+  <url><loc>https://tryclaritia.com/templates/it-soc-2-preparation-inquiry</loc></url>
+  <url><loc>https://tryclaritia.com/templates/it-google-workspace-setup-quote</loc></url>
+  <url><loc>https://tryclaritia.com/templates/it-backup-service-quote</loc></url>
+  <url><loc>https://tryclaritia.com/templates/it-server-replacement-quote</loc></url>
+  <url><loc>https://tryclaritia.com/templates/it-after-hours-support-inquiry</loc></url>
+  <url><loc>https://tryclaritia.com/templates/it-remote-team-setup-quote</loc></url>
+  <url><loc>https://tryclaritia.com/templates/it-dashboard-and-reporting-inquiry</loc></url>
+  <url><loc>https://tryclaritia.com/templates/it-downtime-cost-calculator</loc></url>
+  <url><loc>https://tryclaritia.com/templates/it-in-house-or-outsourced-it-calculator</loc></url>
+  <url><loc>https://tryclaritia.com/templates/it-cloud-cost-estimator</loc></url>
+  <url><loc>https://tryclaritia.com/templates/it-device-replacement-budget-calculator</loc></url>
+  <url><loc>https://tryclaritia.com/templates/it-backup-cost-calculator</loc></url>
+  <url><loc>https://tryclaritia.com/templates/it-it-documentation-scorecard</loc></url>
+  <url><loc>https://tryclaritia.com/templates/it-access-control-scorecard</loc></url>
   <!-- templates:end -->
   <!-- emails:start -->
   <url><loc>https://tryclaritia.com/email-templates</loc></url>
