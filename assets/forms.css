@@ -112,18 +112,69 @@
 @media (min-width: 1024px) { .tpl__in { grid-template-columns: minmax(0, 1fr) 340px; gap: 32px; align-items: start; } }
 .tpl__main { display: flex; min-width: 0; flex-direction: column; gap: 12px; }
 .tpl__side { display: flex; flex-direction: column; gap: 16px; }
-@media (min-width: 1024px) { .tpl__side { position: sticky; top: calc(var(--header-h) + 16px); } }
+@media (min-width: 1024px) { .tpl__side { position: sticky; top: min(calc(var(--header-h) + 16px), calc(100vh - var(--side-h, 0px) - 16px)); } }
 .tbox { box-shadow: var(--sh-rest); border-radius: var(--r-lg); background: var(--panel); }
 .tbox__h { padding: 14px 16px; border-bottom: 1px solid var(--line); font-size: 13px; font-weight: 500; color: var(--muted); }
-.tasks { max-height: 360px; overflow-y: auto; }
-.tasks li { display: grid; grid-template-columns: 22px minmax(0, 1fr) auto; align-items: baseline; gap: 8px; padding: 9px 16px; border-bottom: 1px solid var(--line-light); font-size: 13.5px; }
-.tasks li:last-child { border-bottom: 0; }
-.tasks li.tasks__page { background: var(--surface-3); font-weight: 500; color: var(--ink); }
-.tasks li.tasks__page .tasks__n, .tasks li.tasks__page .tasks__k { color: var(--meta); }
-.tasks__n { font-size: 11px; color: var(--faint); }
-.tasks__k { font-size: 11px; color: var(--faint); text-transform: uppercase; letter-spacing: 0.04em; white-space: nowrap; }
-.tchecks { margin: 0; padding: 14px 16px 16px; gap: 10px; }
-.tchecks li { font-size: 13.5px; }
+.tbox__t { font-size: 15px; font-weight: 500; letter-spacing: -0.01em; color: var(--ink); }
+/* Questions included: a row each, tied to the form beside it */
+.tq { overflow: hidden; }
+.tq__head { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 16px 16px 10px; }
+.tq__count { display: inline-flex; align-items: center; gap: 7px; font-size: 13px; font-variant-numeric: tabular-nums; color: var(--meta); }
+.tq__count svg { width: 18px; height: 18px; transform: rotate(-90deg); fill: none; stroke: var(--green-100); stroke-width: 3; }
+.tq__count [data-tq-ring] { stroke: var(--green); stroke-dasharray: 0 100; stroke-linecap: butt; transition: stroke-dasharray var(--slow) var(--ease-out); }
+.tq__l { padding: 0 8px 8px; }
+.tq__page { padding: 10px 8px 4px; font-size: 12.5px; font-weight: 500; color: var(--meta); }
+.tq__l button { display: grid; grid-template-columns: 32px minmax(0, 1fr) auto; align-items: center; gap: 12px; width: 100%; min-height: 48px; padding: 6px 8px; border-radius: 10px; text-align: left; transition: background-color var(--fast); }
+.tq__l button:hover { background: var(--green-50); }
+.tq__i { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 9px; background: var(--green-100); color: var(--green-ink); transition: background-color var(--fast), color var(--fast); }
+.tq__i svg { width: 18px; height: 18px; }
+.tq__l button:hover .tq__i, .tq__l .is-done .tq__i { background: var(--green-strong); color: #fff; }
+.tq__t { font-size: 14px; line-height: 1.35; font-weight: 500; color: var(--ink); overflow-wrap: anywhere; }
+.tq__t small { display: block; font-size: 12.5px; font-weight: 400; color: var(--meta); }
+.tq__ok { width: 18px; height: 18px; border-radius: 50%; background: var(--green-strong) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5.200 9.300 2.500 2.500 5-5.500'/%3E%3C/svg%3E"); opacity: 0; transform: scale(.4); transition: opacity var(--fast), transform var(--enter) cubic-bezier(.3, 1.600, .5, 1); }
+.tq__l .is-done .tq__ok { opacity: 1; transform: none; }
+.tq--calc output { font-size: 15px; font-weight: 600; font-variant-numeric: tabular-nums; color: var(--green-ink); }
+.js .tq:not(.is-all) .is-more { display: none; }
+.tq__more { display: none; align-items: center; justify-content: center; gap: 6px; width: 100%; min-height: 44px; border-top: 1px solid var(--line-light); font-size: 13.5px; font-weight: 500; color: var(--body); }
+.js .tq__more { display: flex; }
+.tq__more:hover { color: var(--ink); background: var(--surface-3); }
+.tq__more svg { width: 12px; height: 12px; transition: transform var(--enter) var(--ease-out); }
+.tq.is-all .tq__more svg { transform: rotate(180deg); }
+.cf__f.is-shown { border-radius: 10px; outline: 2px solid var(--green); outline-offset: 8px; }
+/* Next steps for each answer: a photo, then the path */
+.tn { padding: 16px; }
+.tn__pic { position: relative; margin: 12px 0 30px; }
+.tn__pic > img { width: 100%; aspect-ratio: 1.75; object-fit: cover; border-radius: 12px; }
+.tn__note { position: absolute; left: 10px; bottom: -16px; display: flex; align-items: center; gap: 10px; max-width: calc(100% - 20px); padding: 8px 14px 8px 8px; border-radius: 12px; background: #fff; box-shadow: var(--sh-hover); }
+.tn__note > span:last-child { min-width: 0; }
+.tn__note b, .tn__note small { display: block; overflow-wrap: anywhere; }
+.tn__note b { font-size: 13px; line-height: 17px; font-weight: 600; color: var(--ink); }
+.tn__note small { font-size: 12px; line-height: 16px; color: var(--meta); }
+.tn__tick { display: grid; flex: none; place-items: center; width: 30px; height: 30px; border-radius: 9px; background: var(--green-strong); color: #fff; }
+.tn__tick svg { width: 18px; height: 18px; stroke-width: 2.400; }
+.tn__l li { position: relative; display: grid; grid-template-columns: 34px minmax(0, 1fr) auto; align-items: start; gap: 12px; padding: 7px 0; }
+.tn__l li:not(:last-child)::before { content: ""; position: absolute; left: 16px; top: 41px; bottom: -7px; width: 2px; background: var(--green-300); transform-origin: top; }
+.tn__i { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: var(--green-100); color: var(--green-ink); }
+.tn__i svg { width: 18px; height: 18px; }
+.tn__t b { display: block; font-size: 14px; font-weight: 500; color: var(--ink); }
+.tn__t small { display: block; font-size: 12.5px; line-height: 1.4; color: var(--meta); }
+.tn__logos { display: flex; gap: 4px; padding-top: 4px; }
+.tn__logos img { width: 26px; height: 26px; padding: 4px; border-radius: 50%; background: #fff; box-shadow: var(--sh-chip); }
+@media (prefers-reduced-motion: no-preference) {
+  .js [data-tn]:not(.is-go) :is(.tn__note, .tn__l li) { opacity: 0; }
+  .js [data-tn].is-go .tn__note { animation: tn-in 520ms cubic-bezier(.3, 1.400, .5, 1) 150ms both; }
+  .js [data-tn].is-go .tn__l li { animation: tn-up 420ms var(--ease-out) calc(600ms + var(--i) * 420ms) both; }
+  .js [data-tn].is-go .tn__l li:not(:last-child)::before { animation: tn-line 380ms var(--ease-out) calc(840ms + var(--i) * 420ms) both; }
+  .js [data-tn].is-go .tn__i { animation: tn-lit 900ms ease-out calc(700ms + var(--i) * 420ms) both; }
+  .js [data-tn].is-go .tn__logos img { animation: tn-in 420ms cubic-bezier(.3, 1.600, .5, 1) calc(900ms + var(--i) * 420ms) both; }
+  .js [data-tn].is-go .tn__logos img + img { animation-delay: calc(1000ms + var(--i) * 420ms); }
+  .js [data-tn].is-go .tn__logos img:last-child { animation-delay: calc(1100ms + var(--i) * 420ms); }
+  .tq.is-all .is-more { animation: tn-up 300ms var(--ease-out) both; }
+}
+@keyframes tn-in { from { opacity: 0; transform: translateY(10px) scale(.92); } }
+@keyframes tn-up { from { opacity: 0; transform: translateY(8px); } }
+@keyframes tn-line { from { transform: scaleY(0); } }
+@keyframes tn-lit { 35% { background: var(--green-strong); color: #fff; box-shadow: 0 0 0 6px var(--green-100); } }
 .tbox__cta { width: 100%; height: 44px; }
 /* ═══ The form on a template page, in one style: it fills the frame. Its look (cf- classes) is the app's own, in
    assets/themes.css; here is only what forms.js adds or the app draws in its own way. ═══ */

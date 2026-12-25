@@ -971,3 +971,89 @@ function relink() {
   var io = new IntersectionObserver(function (es) { if (es.some(function (e) { return e.isIntersecting; })) { load(); io.disconnect(); } }, { rootMargin: "150px 0px" });
   near.forEach(function (el) { io.observe(el); });
 })();
+
+// The panel beside a template's form: a question's row goes to it, an answered one gets a check, a total shows its live
+// amount, and the path of an answer lights up when it comes into view (and again when pointed at).
+(function () {
+  var box = document.querySelector("[data-tq-box]");
+  var stage = document.querySelector("[data-stage]");
+  if (!box || !stage) return;
+  var calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var rows = Array.prototype.slice.call(box.querySelectorAll("[data-tq]"));
+  var asked = rows.filter(function (r) { return !r.querySelector("[data-tq-live]"); });
+  var n = box.querySelector("[data-tq-n]");
+  var ring = box.querySelector("[data-tq-ring]");
+  function form() { return stage.querySelector("form[data-cf]:not([hidden])"); }
+  // A full name is asked as first and last name, so its row goes to the first.
+  function find(key) { var f = form(); return f && (f.querySelector('.cf__f[data-key="' + key + '"]') || f.querySelector('.cf__f[data-key="' + key + '_first"]')); }
+  var touched = {};
+  function paint() {
+    var done = 0;
+    rows.forEach(function (r) {
+      var key = r.getAttribute("data-tq"), q = find(key), live = r.querySelector("[data-tq-live]");
+      if (live) { var o = q && q.querySelector("output"); if (o) live.textContent = o.textContent; return; }
+      var on = !!q && (!!touched[key] || Array.prototype.some.call(q.querySelectorAll("input, textarea, select"), function (x) {
+        return x.type === "range" ? false : x.type === "checkbox" || x.type === "radio" ? x.checked : x.type !== "hidden" && !!x.value.trim();
+      }));
+      if (on) done++;
+      r.classList.toggle("is-done", on);
+    });
+    n.textContent = done ? done + " of " + asked.length : rows.length;
+    ring.style.strokeDasharray = (done / Math.max(1, asked.length)) * 100 + " 100";
+  }
+  var soon = function () { setTimeout(paint, 0); };
+  stage.addEventListener("input", function (e) {
+    var q = e.target.closest(".cf__f");
+    if (q && e.target.type === "range") touched[q.getAttribute("data-key")] = 1;
+    soon();
+  });
+  stage.addEventListener("change", soon);
+  stage.addEventListener("click", function (e) {
+    var b = e.target.closest(".cf__rank-b, .cf__faces button, .cf__amounts button"), q = b && b.closest(".cf__f");
+    if (q) touched[q.getAttribute("data-key")] = 1;
+    soon();
+  });
+  document.querySelectorAll("[data-way]").forEach(function (x) { x.addEventListener("click", soon); });
+  rows.forEach(function (r) {
+    r.addEventListener("click", function () {
+      var key = r.getAttribute("data-tq"), q = find(key);
+      // On another page of the form: show it all on one page, where every question is.
+      if (!q || !q.offsetParent) { var one = document.querySelector('[data-way="one"]'); if (one) one.click(); q = find(key); }
+      var to = q && q.offsetParent ? q : form();
+      to.scrollIntoView({ block: "center", behavior: calm ? "auto" : "smooth" });
+      if (to !== q) return;
+      q.classList.add("is-shown");
+      setTimeout(function () { q.classList.remove("is-shown"); }, 1600);
+      var f = q.querySelector("input, textarea, select, button");
+      if (f) f.focus({ preventScroll: true });
+    });
+  });
+  var more = box.querySelector("[data-tq-more]");
+  if (more) {
+    var all = more.querySelector("span").textContent;
+    more.addEventListener("click", function () {
+      var on = box.classList.toggle("is-all");
+      more.setAttribute("aria-expanded", on ? "true" : "false");
+      more.querySelector("span").textContent = on ? "Fewer questions" : all;
+    });
+  }
+  paint();
+  // A panel taller than the screen sticks by its foot, so its button is never out of reach.
+  var side = box.parentElement;
+  if ("ResizeObserver" in window) new ResizeObserver(function () { side.style.setProperty("--side-h", side.offsetHeight + "px"); }).observe(side);
+
+  var path = document.querySelector("[data-tn]");
+  if (!path) return;
+  var busy = 0;
+  function go() {
+    if (Date.now() < busy) return;
+    busy = Date.now() + 3500;
+    path.classList.remove("is-go");
+    void path.offsetWidth;
+    path.classList.add("is-go");
+  }
+  if (!("IntersectionObserver" in window)) return go();
+  var io = new IntersectionObserver(function (es) { if (es[0].isIntersecting) { io.disconnect(); go(); } }, { threshold: 0.35 });
+  io.observe(path);
+  path.addEventListener("mouseenter", go);
+})();

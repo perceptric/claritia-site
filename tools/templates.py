@@ -19,7 +19,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = json.loads((ROOT / "tools" / "templates.json").read_text())
 SITE = "https://tryclaritia.com"
 APP = "https://app.tryclaritia.com"
-CSS_V, JS_V = 28, 24
+CSS_V, JS_V = 29, 25
 
 T = DATA["templates"]
 KIND = DATA["kinds"]
@@ -1046,25 +1046,99 @@ def faq_block(qa, head="Questions") -> str:
   </section>"""
 
 
+# The panel beside the form: its questions, each with an icon, and where an answer goes (assets/forms.js, "The panel").
+# Icons for the kinds of question that need their own; the rest wear their group's (KIND_ICON).
+ROW_ICON = {
+    "single": '<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3" fill="currentColor" stroke="none"/>',
+    "yes_no": '<rect x="3" y="7" width="18" height="10" rx="5"/><circle cx="16" cy="12" r="2.6" fill="currentColor" stroke="none"/>',
+    "multi": '<rect x="4.5" y="4.5" width="15" height="15" rx="4"/><path d="m8.5 12.2 2.4 2.4 4.6-5"/>',
+    "dropdown": '<rect x="3.5" y="6.5" width="17" height="11" rx="3"/><path d="m13.5 11 2 2 2-2M7 12h3"/>',
+    "slider": '<path d="M3.5 12h5M15.5 12h5"/><circle cx="12" cy="12" r="3.5"/>',
+    "calc": '<rect x="5" y="3.5" width="14" height="17" rx="2.5"/><path d="M8.5 7.5h7M8.7 12v.1M12 12v.1M15.3 12v.1M8.7 16v.1M12 16v.1M15.3 16v.1"/>',
+    "date": '<rect x="4" y="5.5" width="16" height="14.5" rx="3"/><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4M8.5 14.5h3"/>',
+    "time": '<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>',
+    "email": '<rect x="3.5" y="5.5" width="17" height="13" rx="3"/><path d="m4.5 8 7.5 5.5L19.5 8"/>',
+    "phone": '<path d="M7 3.8 9.6 8 7.8 10c1.2 2.6 3.4 4.8 6.1 6.1l2-1.8 4.3 2.6c0 2-1.6 3.5-3.5 3.500C10 20 4 14 3.7 7.3 3.7 5.4 5 3.8 7 3.800z"/>',
+    "address": '<path d="M12 20.500s-6.5-5.6-6.5-10.500a6.5 6.5 0 0 1 13 0c0 4.9-6.5 10.5-6.5 10.500z"/><circle cx="12" cy="10" r="2.3"/>',
+    "file": '<path d="M12 15.500v-10M8 9l4-4 4 4M5 15v3a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-3"/>',
+    "signature": '<path d="M3.5 17c3-1 5.5-9 7.5-9s-1.5 7.5.5 7.5 2.5-3 4-3 .5 2.5 5 2M4 20.500h16"/>',
+    "url": '<path d="M10 14a4 4 0 0 0 5.7 0l3-3A4 4 0 0 0 13 5.300l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3A4 4 0 0 0 11 18.700l1-1"/>',
+    "ranking": '<path d="M7 19V5M4 8l3-3 3 3M13 7h7M13 12h5M13 17h3"/>',
+    "table": '<rect x="4" y="5" width="16" height="14" rx="2.5"/><path d="M4 10h16M10 10v9"/>',
+}
+ROW_ICON |= {"number": '<path d="M9.5 4.5 7.5 19.500M16.5 4.500l-2 15M4.5 9.500h15M4 14.500h15"/>', "range": ROW_ICON["slider"], "scale": ROW_ICON["slider"], "times": ROW_ICON["date"], "date_range": ROW_ICON["date"], "rows": ROW_ICON["table"], "matrix": ROW_ICON["table"]}
+STEP_ICON = {
+    "person": KIND_ICON["who"],
+    "mail": ROW_ICON["email"],
+    "cal": ROW_ICON["date"],
+    "score": KIND_ICON["rate"],
+    "pdf": KIND_ICON["doc"],
+    "later": ROW_ICON["time"],
+    "skip": '<path d="M4 7h6c4 0 4 10 8 10h2M17 14l3 3-3 3M4 17h5"/>',
+}
+FIRST_ROWS = 6
+SIDE_PEOPLE = ["man-smiling-office", "woman-laughing-laptop", "woman-glasses-laptop", "man-explaining", "two-women-red-laptop", "woman-laptop-smile", "man-plants-desk"]
+
+
+def line_icon(d: str) -> str:
+    return f'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{d}</svg>'
+
+
+def question_rows(s) -> str:
+    """Every question with its icon. Pressing one goes to it in the form; an answered one gets a check."""
+    paged, rows, n = len(s["pages"]) > 1, [], 0
+    for i, pg in enumerate(s["pages"]):
+        qs = [f for f in pg["fields"] if is_shown(f) and f["kind"] not in ("statement", "terms")]
+        if qs and paged:
+            rows.append(f'<li class="tq__page{" is-more" if n >= FIRST_ROWS else ""}">{esc(pg.get("title") or f"Page {i + 1}")}</li>')
+        for f in qs:
+            n += 1
+            d = ROW_ICON.get(f["kind"]) or KIND_ICON[next(k for k, _, ks in KIND_GROUPS if f["kind"] in ks)]
+            live = f'<output data-tq-live>{"$0" if f.get("format") == "money" else "0"}</output>' if f["kind"] == "calc" else ""
+            rows.append(f'<li class="{"tq--calc" if live else ""}{" is-more" if n > FIRST_ROWS else ""}" style="--i:{min(n, FIRST_ROWS)}"><button type="button" data-tq="{f["key"]}"><span class="tq__i">{line_icon(d)}</span>'
+                        f'<span class="tq__t">{esc(f["label"])}<small>{esc(KIND[f["kind"]])}</small></span>{live or """<span class="tq__ok" aria-hidden="true"></span>"""}</button></li>')
+    more = f'<button type="button" class="tq__more" data-tq-more aria-expanded="false"><span>All {n} questions</span><svg aria-hidden="true"><use href="#i-chev"/></svg></button>' if n > FIRST_ROWS else ""
+    return f"""<div class="tbox tq" data-tq-box>
+          <div class="tq__head"><h2 class="tbox__t">Questions included</h2><span class="tq__count"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8"/><circle cx="10" cy="10" r="8" pathLength="100" data-tq-ring/></svg><span data-tq-n>{n}</span></span></div>
+          <ol class="tq__l">{"".join(rows)}</ol>{more}
+        </div>"""
+
+
+def next_steps(t) -> str:
+    """Where one answer goes, as a path that lights up: a photo, then a step for each thing this form does."""
+    s = t["schema"]
+    logo = lambda *n: '<span class="tn__logos">' + "".join(f'<img src="/assets/logos/{x}.svg" alt="" width="18" height="18">' for x in n) + "</span>"
+    items = [("person", "Contact record", "Answers, page and consent in one place" if t["news"] else "Answers, page and campaign in one place", "")]
+    if s["end"].get("score"):
+        items.append(("score", "Personal score", "A result and what it means", ""))
+    if not t["phi"]:
+        items.append(("", "CRM sync", "HubSpot, Salesforce, Omniscient", logo("hubspot", "salesforce", "omniscient")))
+    if "follow-up" in t["does"]:
+        items.append(("mail", "Follow-up email", "A draft for you to read and turn on", ""))
+    if t["next"]:
+        items.append(("cal", "Booking button", "Your calendar on the thank-you screen", ""))
+    if s.get("resume"):
+        items.append(("later", "Saved progress", "A link by email to finish later", ""))
+    if s.get("copy"):
+        items.append(("pdf", "PDF copy", "A download after sending", ""))
+    if any(p.get("skip") or p.get("jumps") for p in s["pages"]):
+        items.append(("skip", "Page skipping", "Only the pages that apply", ""))
+    who = SIDE_PEOPLE[sum(map(ord, t["slug"])) % len(SIDE_PEOPLE)]
+    li = "".join(f'<li style="--i:{i}"><span class="tn__i">{line_icon(STEP_ICON[ic]) if ic else line_icon("""<path d="M4.5 9.500a8 8 0 0 1 14-2.500M19.5 14.500a8 8 0 0 1-14 2.500M18.8 3.500V7h-3.500M5.2 20.500V17h3.5"/>""")}</span><span class="tn__t"><b>{esc(h)}</b><small>{esc(d)}</small></span>{lg}</li>' for i, (ic, h, d, lg) in enumerate(items))
+    return f"""<div class="tbox tn" data-tn>
+          <h2 class="tbox__t tn__h">Next steps for each answer</h2>
+          <div class="tn__pic">{kit.photo(who)}<span class="tn__note"><span class="tn__tick">{line_icon('<path d="m6 12.5 4 4 8-9"/>')}</span><span><b>New answer</b><small>{esc(t["name"])}</small></span></span></div>
+          <ol class="tn__l">{li}</ol>
+        </div>"""
+
+
 def template_page(t):
     path = f"/templates/{t['slug']}"
     ind_path = f"/templates/{ind_slug(t['industry'])}"
     use = f"{APP}/templates/forms/{t['slug']}"
     s = t["schema"]
     fl = [f for f in fields_of(t) if is_shown(f) and f["kind"] not in ("statement", "terms")]
-    asks = "".join(f'<li><span class="tasks__n">{n + 1}</span><span class="tasks__t">{esc(f["label"])}</span><span class="tasks__k">{esc(KIND[f["kind"]])}</span></li>' for n, f in enumerate(fl))
-    if len(s["pages"]) > 1:
-        # Multi-page: the questions under each page's title, numbered straight through.
-        rows, n = [], 0
-        for i, pg in enumerate(s["pages"]):
-            qs = [f for f in pg["fields"] if is_shown(f) and f["kind"] not in ("statement", "terms")]
-            if not qs:
-                continue
-            rows.append(f'<li class="tasks__page"><span class="tasks__n">{i + 1}</span><span class="tasks__t">{esc(pg.get("title") or f"Page {i + 1}")}</span><span class="tasks__k">{len(qs)}</span></li>')
-            for f in qs:
-                n += 1
-                rows.append(f'<li><span class="tasks__n">{n}</span><span class="tasks__t">{esc(f["label"])}</span><span class="tasks__k">{esc(KIND[f["kind"]])}</span></li>')
-        asks = "".join(rows)
+    asks = question_rows(s)
     pages = len(s["pages"])
     tags = "".join(f'<a class="tag tag--link" href="{path_of("category", x)}">{esc(CAT_LABEL[x])}</a>' if x in PAGED["category"] else f'<span class="tag">{esc(CAT_LABEL[x])}</span>' for x in t["categories"])
     alike = [x for x in ORDERED if x["id"] != t["id"] and set(x["categories"]) & set(t["categories"])]
@@ -1099,24 +1173,8 @@ def template_page(t):
         {stage(t, t["theme"])}
       </div>
       <aside class="tpl__side">
-        <div class="tbox">
-          <h2 class="tbox__h">What it asks</h2>
-          <ol class="tasks">{asks}</ol>
-        </div>
-        <div class="tbox">
-          <h2 class="tbox__h">What happens to answers</h2>
-          <ul class="checks tchecks">
-            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Each answer is saved with the person who sent it.</li>
-            <li><svg aria-hidden="true"><use href="#i-check"/></svg>{"The page, the campaign and the consent the visitor gave" if t["news"] else "The page and the campaign"} are saved with it.</li>
-            {'<li><svg aria-hidden="true"><use href="#i-check"/></svg>It can sync to HubSpot, Salesforce or Omniscient.</li>' if not t["phi"] else ""}
-            {'<li><svg aria-hidden="true"><use href="#i-check"/></svg>Add your booking link, and the thank-you shows a Book a time button.</li>' if t["next"] else ""}
-            {'<li><svg aria-hidden="true"><use href="#i-check"/></svg>Each person sees their score and what it means.</li>' if s["end"].get("score") else ""}
-            {'<li><svg aria-hidden="true"><use href="#i-check"/></svg>It comes with a follow-up email, ready for you to read and turn on.</li>' if "follow-up" in t["does"] else ""}
-            {'<li><svg aria-hidden="true"><use href="#i-check"/></svg>People can save and finish later from a link sent by email.</li>' if s.get("resume") else ""}
-            {'<li><svg aria-hidden="true"><use href="#i-check"/></svg>After sending, people can download a PDF copy of their answers.</li>' if s.get("copy") else ""}
-            {'<li><svg aria-hidden="true"><use href="#i-check"/></svg>People skip the pages that don&#39;t apply to them.</li>' if any(p.get("skip") or p.get("jumps") for p in s["pages"]) else ""}
-          </ul>
-        </div>
+        {asks}
+        {next_steps(t)}
         <a class="btn btn--primary tbox__cta" href="{use}?theme={t["theme"]}" data-use="{use}" data-theme="{t["theme"]}">Use form template <span class="nudge" aria-hidden="true">&rarr;</span></a>
       </aside>
     </div>
