@@ -106,3 +106,38 @@
     });
   });
 })();
+
+// Beside the email: a subject line shows in the email when it's picked, and each drawing plays when it comes into view and
+// again when pointed at.
+(function () {
+  var line = document.querySelector(".email__top b");
+  var picks = Array.prototype.slice.call(document.querySelectorAll("[data-subject]"));
+  picks.forEach(function (b) {
+    b.addEventListener("click", function () {
+      picks.forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); x.parentElement.classList.toggle("is-on", x === b); });
+      line.textContent = b.getAttribute("data-subject");
+      line.classList.remove("is-new");
+      void line.offsetWidth;
+      line.classList.add("is-new");
+    });
+  });
+
+  var boxes = Array.prototype.slice.call(document.querySelectorAll("[data-go]"));
+  if (!("IntersectionObserver" in window)) { boxes.forEach(function (x) { x.classList.add("is-go"); }); return; }
+  var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { io.unobserve(e.target); e.target.classList.add("is-go"); e.target.busy = Date.now() + 2600; } }); }, { threshold: 0.3 });
+  boxes.forEach(function (x) {
+    io.observe(x);
+    // Subject lines are for pressing, so they stay put.
+    if (!x.querySelector(".esub")) x.addEventListener("mouseenter", function () {
+      if (!x.classList.contains("is-go") || Date.now() < x.busy) return;
+      x.busy = Date.now() + 2600;
+      x.classList.remove("is-go");
+      void x.offsetWidth;
+      x.classList.add("is-go");
+    });
+  });
+
+  // A panel taller than the screen sticks by its foot, so its button is never out of reach.
+  var side = document.querySelector(".tpl__side");
+  if (side && "ResizeObserver" in window) new ResizeObserver(function () { side.style.setProperty("--side-h", side.offsetHeight + "px"); }).observe(side);
+})();

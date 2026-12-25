@@ -24,15 +24,48 @@
 /* A phone already shows the email as phones do */
 @media (max-width: 640px) { .tbar--tpl [aria-label="Screen"] { display: none; } }
 
-/* Beside it: subject lines to copy, when to send it, a tip */
-.tbox__p { padding: 14px 16px 16px; font-size: 15px; line-height: 1.55; color: var(--body); }
-.esub li { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 8px; padding: 8px 8px 8px 16px; border-bottom: 1px solid var(--line-light); font-size: 15px; line-height: 1.4; color: var(--ink); }
-.esub li:last-child { border-bottom: 0; }
-.esub__c { display: none; place-items: center; width: 36px; height: 36px; border-radius: var(--r-sm); color: var(--meta); transition: background-color var(--fast) var(--ease-out), color var(--fast) var(--ease-out); }
+/* Beside it: subject lines that show in the email, when to send it, a tip */
+.ebox { padding: 16px; }
+.ebox .tbox__p { padding: 0; font-size: 14px; line-height: 1.55; color: var(--body); }
+.esub { display: flex; flex-direction: column; gap: 6px; margin: 12px -6px -6px; }
+.esub li { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; border-radius: 12px; transition: background-color var(--fast), box-shadow var(--fast); }
+.esub li:hover { background: var(--surface-3); }
+.esub li.is-on { background: var(--green-50); box-shadow: inset 0 0 0 1px var(--green-200); }
+.esub__b { display: grid; grid-template-columns: 34px minmax(0, 1fr); align-items: center; gap: 12px; min-height: 56px; padding: 9px 4px 9px 10px; border-radius: 12px; text-align: left; }
+.esub__w { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; color: #fff; font-size: 14px; font-weight: 600; }
+.esub__t b { display: block; font-size: 14px; line-height: 1.35; font-weight: 500; color: var(--ink); }
+.esub__t small { display: block; margin-top: 1px; font-size: 12.5px; color: var(--meta); }
+.esub__c { display: none; place-items: center; width: 44px; height: 44px; border-radius: 10px; color: var(--meta); transition: color var(--fast); }
 .js .esub__c { display: grid; }
-.esub__c:hover { background: var(--hover); color: var(--ink); }
-.esub__c .i { width: 17px; height: 17px; }
+.esub__c:hover { color: var(--ink); }
+.esub__c .i { width: 18px; height: 18px; }
 .esub__c.is-done { color: var(--green-strong); }
+.esend { margin: 14px 0 14px; padding: 16px 12px; border-radius: 12px; background: var(--green-50); }
+.esend__h { display: block; margin-bottom: 12px; font-size: 15px; font-weight: 600; text-align: center; color: var(--green-ink); }
+.esend--path { display: grid; grid-template-columns: 76px minmax(0, 1fr) 76px; align-items: start; }
+.esend__n { display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; }
+.esend__n svg { box-sizing: border-box; width: 40px; height: 40px; padding: 10px; border-radius: 12px; background: #fff; color: var(--green-ink); box-shadow: var(--sh-chip); }
+.esend__n--mail svg { background: var(--green-strong); color: #fff; box-shadow: none; }
+.esend__n small { font-size: 12.5px; line-height: 1.3; color: var(--body); }
+.esend__gap { position: relative; display: grid; place-items: center; min-height: 40px; }
+.esend__gap::before { content: ""; position: absolute; left: -14px; right: -14px; top: 19px; height: 2px; background: repeating-linear-gradient(90deg, var(--green-300) 0 6px, transparent 6px 11px); }
+.esend__gap b { position: relative; padding: 4px 10px; border-radius: 14px; background: #fff; box-shadow: var(--sh-chip); font-size: 13px; line-height: 1.3; font-weight: 600; text-align: center; color: var(--ink); }
+.esend__cells { display: grid; grid-template-columns: repeat(7, 1fr); gap: 5px; }
+.esend__cells--months { grid-template-columns: repeat(6, 1fr); }
+.esend__cells i { position: relative; display: grid; place-items: center; height: 40px; border-radius: 9px; background: #fff; box-shadow: var(--sh-chip); font-style: normal; }
+.esend__cells small { font-size: 12.5px; color: var(--meta); }
+.esend__cells .is-on { background: var(--green-strong); box-shadow: none; color: #fff; }
+.esend__cells .is-on svg { width: 16px; height: 16px; margin-bottom: -5px; }
+.esend__cells .is-on small { margin-top: -5px; font-weight: 600; font-size: 12px; line-height: 14px; color: #fff; }
+.esend__loop { position: relative; display: flex; justify-content: space-between; padding: 0 14px; }
+.esend__loop::before { content: ""; position: absolute; left: 30px; right: 30px; top: 17px; height: 2px; background: repeating-linear-gradient(90deg, var(--green-300) 0 6px, transparent 6px 11px); }
+.esend__loop i { position: relative; display: grid; place-items: center; width: 36px; height: 36px; border-radius: 11px; background: var(--green-strong); color: #fff; }
+.esend__loop svg { width: 18px; height: 18px; }
+.etip__pic { position: relative; margin-bottom: 28px; }
+.etip__pic img { width: 100%; aspect-ratio: 2.2; object-fit: cover; border-radius: 12px; }
+.etip__i { position: absolute; left: 12px; bottom: -18px; display: grid; place-items: center; width: 42px; height: 42px; border-radius: 12px; background: var(--green-strong); color: #fff; box-shadow: 0 0 0 4px #fff; }
+.etip__i svg { width: 22px; height: 22px; }
+.etip .tbox__t { margin-bottom: 4px; }
 html:not(.js) [data-copy-html] { display: none; }
 .btn[data-copy-html] .i { width: 17px; height: 17px; }
 
@@ -41,14 +74,63 @@ html:not(.js) [data-copy-html] { display: none; }
 @media (min-width: 900px) { .eways { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .eway { display: flex; flex-direction: column; gap: 16px; padding: 28px; border-radius: 16px; background: var(--surface); box-shadow: var(--sh-rest); }
 .eway ol { display: flex; flex: 1; flex-direction: column; gap: 12px; counter-reset: way; }
+.eway__pic { position: relative; overflow: hidden; height: 190px; margin: -12px -12px 4px; border-radius: 12px; background: var(--green-50); }
+.eway__pic--own { display: flex; justify-content: center; gap: clamp(14px, 5%, 32px); padding: 24px 16px 0; }
+.eway__chips { display: flex; flex: none; flex-direction: column; align-items: flex-start; gap: 10px; }
+.eway__mail { align-self: flex-start; width: 230px; min-width: 0; flex: 0 1 230px; height: auto; border-radius: 10px 10px 0 0; box-shadow: var(--sh-hover); }
+.eway__chip { display: inline-flex; align-items: center; gap: 8px; min-height: 38px; padding: 0 12px; border-radius: 12px; background: #fff; box-shadow: var(--sh-chip); font-size: 13px; font-weight: 500; white-space: nowrap; color: var(--ink); }
+.eway__chip svg { width: 18px; height: 18px; color: var(--green-strong); }
+.eway__chip i { width: 16px; height: 16px; border-radius: 50%; background: var(--c); }
+.eway__chip i + i { margin-left: -4px; }
+.eway__pic--code { display: flex; align-items: center; justify-content: center; gap: 14px; padding: 0 16px; background: var(--surface-2); }
+.eway__code { min-width: 0; flex: 0 1 380px; padding: 14px 16px 18px; border-radius: 12px; background: var(--dark); box-shadow: var(--sh-hover); }
+.eway__code > b { display: inline-block; width: 8px; height: 8px; margin: 0 5px 8px 0; border-radius: 50%; background: var(--dark-chip); }
+.eway__code code { display: block; font: 12.5px/1.75 var(--mono); color: rgba(255, 255, 255, .6); overflow-wrap: anywhere; }
+.eway__code em { font-style: normal; color: #94d4b7; }
+@media (max-width: 480px) { .eway__pic--code { height: auto; min-height: 190px; padding-block: 16px; } }
+.eway__logos { display: flex; flex: none; flex-direction: column; gap: 10px; }
+.eway__logos img { box-sizing: border-box; width: 42px; height: 42px; padding: 8px; border-radius: 12px; background: #fff; box-shadow: var(--sh-hover); object-fit: contain; }
 .eway li { display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 12px; font-size: 15.5px; line-height: 1.6; color: var(--body); counter-increment: way; }
 .eway li::before { content: counter(way); display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: var(--green-100); color: var(--green-ink); font-size: 13px; font-weight: 600; }
 .eway li b { font-weight: 500; color: var(--ink); }
 
-/* When to send each one */
-.ewhen { margin-top: 40px; border-top: 1px solid var(--line); }
-.ewhen > div { display: grid; gap: 2px 32px; padding: 16px 0; border-bottom: 1px solid var(--line); }
-@media (min-width: 768px) { .ewhen > div { grid-template-columns: minmax(0, 280px) minmax(0, 1fr); } }
-.ewhen dt a { font-size: 16px; font-weight: 500; color: var(--ink); }
-.ewhen dt a:hover { text-decoration: underline; text-underline-offset: 3px; }
-.ewhen dd { max-width: 640px; font-size: 15.5px; line-height: 1.55; color: var(--body); }
+/* Send schedule: each email's picture, its note and its time */
+.ewhen { display: grid; gap: 12px; margin-top: 40px; }
+.ewhen a { display: grid; grid-template-columns: 64px minmax(0, 1fr); align-items: center; gap: 6px 16px; padding: 10px 16px 10px 10px; border-radius: 14px; background: var(--surface); box-shadow: var(--sh-rest); transition: box-shadow var(--fast), transform var(--enter) var(--ease-out); }
+.ewhen a:hover { box-shadow: var(--sh-hover); }
+.ewhen img { grid-row: 1 / span 2; width: 64px; height: 64px; border-radius: 9px; object-fit: cover; object-position: top; box-shadow: 0 0 0 1px var(--line); }
+.ewhen__t { align-self: end; }
+.ewhen__t b { display: block; font-size: 16px; font-weight: 500; color: var(--ink); }
+.ewhen__t small { display: block; margin-top: 2px; font-size: 14.5px; line-height: 1.5; color: var(--body); }
+.ewhen__k { display: inline-flex; align-items: center; align-self: start; justify-self: start; gap: 8px; padding: 6px 12px 6px 9px; border-radius: 999px; background: var(--green-100); font-size: 13.5px; line-height: 1.35; font-weight: 500; color: var(--green-ink); }
+.ewhen__k svg { flex: none; width: 17px; height: 17px; }
+@media (min-width: 768px) { .ewhen a { grid-template-columns: 64px minmax(0, 1fr) auto; } .ewhen img { grid-row: auto; } .ewhen__t, .ewhen__k { align-self: center; } }
+
+@media (prefers-reduced-motion: no-preference) {
+  .ewhen a:hover { transform: translateY(-2px); }
+  .email__top b.is-new { animation: tn-in 420ms cubic-bezier(.3, 1.4, .5, 1); }
+  .js [data-go]:not(.is-go) :is(.esub li, .esend__n--mail svg, .esend__gap b, .is-on, .esend__loop i, .etip__i, .eway__chip, .eway__mail, .eway__code code, .eway__logos img) { opacity: 0; }
+  .js .is-go .esub li { animation: tn-up 380ms var(--ease-out) both; }
+  .js .is-go .esub li:nth-child(2) { animation-delay: 110ms; }
+  .js .is-go .esub li:nth-child(3) { animation-delay: 220ms; }
+  .js .is-go .esend__gap::before { animation: es-wipe 700ms var(--ease-out) 150ms both; }
+  .js .is-go .esend__gap b { animation: tn-in 420ms cubic-bezier(.3, 1.4, .5, 1) 600ms both; }
+  .js .is-go .esend__n--mail svg { animation: es-pop 520ms cubic-bezier(.3, 1.6, .5, 1) 850ms both; }
+  .js .is-go .esend__n--mail:first-child svg { animation-delay: 100ms; }
+  .js .is-go .esend__cells .is-on { animation: es-pop 520ms cubic-bezier(.3, 1.6, .5, 1) calc(300ms + var(--i) * 260ms) both; }
+  .js .is-go .esend__loop i { animation: es-pop 480ms cubic-bezier(.3, 1.6, .5, 1) calc(200ms + var(--i) * 260ms) both; }
+  .js .is-go .etip__i { animation: es-pop 520ms cubic-bezier(.3, 1.6, .5, 1) 250ms both; }
+  .js .is-go .etip__i svg { animation: es-write 700ms ease-in-out 800ms 2; }
+  .js .is-go .eway__mail { animation: es-rise 620ms var(--ease-out) both; }
+  .js .is-go .eway__chip { animation: tn-in 460ms cubic-bezier(.3, 1.5, .5, 1) 500ms both; }
+  .js .is-go .eway__chip:nth-child(2) { animation-delay: 700ms; }
+  .js .is-go .eway__chip:nth-child(3) { animation-delay: 900ms; }
+  .js .is-go .eway__code code { animation: es-type 480ms steps(18) calc(200ms + var(--i) * 420ms) both; }
+  .js .is-go .eway__logos img { animation: tn-in 460ms cubic-bezier(.3, 1.5, .5, 1) 1.4s both; }
+  .js .is-go .eway__logos img + img { animation-delay: 1.55s; }
+}
+@keyframes es-pop { from { opacity: 0; transform: scale(.4); } }
+@keyframes es-wipe { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
+@keyframes es-write { 30% { transform: translate(-3px, 1px) rotate(-10deg); } 70% { transform: translate(3px, -1px) rotate(6deg); } }
+@keyframes es-rise { from { opacity: 0; transform: translateY(40px); } }
+@keyframes es-type { from { clip-path: inset(0 100% 0 0); opacity: 1; } to { clip-path: inset(0); opacity: 1; } }

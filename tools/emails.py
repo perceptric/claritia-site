@@ -15,11 +15,12 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import kit  # noqa: E402
 import shell  # noqa: E402
 import templates as tpl  # noqa: E402
+from send_times import SEND, short
 from templates import APP, SITE, crumbs, esc, faq_block, frame, glue, ind_slug, low  # noqa: E402
 
 ROOT = shell.ROOT
 DATA = json.loads((ROOT / "tools" / "emails.json").read_text())
-CSS_V, JS_V = 1, 1
+CSS_V, JS_V = 2, 2
 T = DATA["templates"]
 USES = DATA["useCases"]
 USE = {u["id"]: u for u in USES}
@@ -154,13 +155,47 @@ FEATS = [
 ]
 
 
+line_icon = tpl.line_icon
+SEND_ICON = {
+    "before": '<path d="M19 5v14M4 12h11M11 8l4 4-4 4"/>',
+    "after": '<path d="M5 5v14M9 12h11M16 8l4 4-4 4"/>',
+    "days": tpl.ROW_ICON["date"], "months": tpl.ROW_ICON["date"],
+    "every": '<path d="M4.5 9.5a8 8 0 0 1 14-2.5M19.5 14.5a8 8 0 0 1-14 2.5M18.8 3.5V7h-3.5M5.2 20.5V17h3.5"/>',
+}
+MAIL, FLAG = tpl.ROW_ICON["email"], '<path d="M6 21V4M6 5h11.5l-2.500 4 2.500 4H6"/>'.replace("500", "5")
+
+
+def send_pic(t) -> str:
+    """The send time, drawn: a path between the event and the email, a week, a year or a repeat (tools/send_times.py)."""
+    s = SEND.get(t["slug"])
+    if not s:
+        return ""
+    if s[0] in ("before", "after"):
+        mail = f'<span class="esend__n esend__n--mail">{line_icon(MAIL)}<small>Email</small></span>'
+        event = f'<span class="esend__n">{line_icon(FLAG)}<small>{esc(s[2])}</small></span>'
+        a, b = (mail, event) if s[0] == "before" else (event, mail)
+        return f'<div class="esend esend--path">{a}<span class="esend__gap"><b>{esc(s[1])}</b></span>{b}</div>'
+    if s[0] == "every":
+        return f'<div class="esend"><b class="esend__h">{esc(s[1])}</b><div class="esend__loop" aria-hidden="true">' + "".join(f'<i style="--i:{i}">{line_icon(MAIL)}</i>' for i in range(4)) + "</div></div>"
+    on = {int(x) for x in s[1].split(",")}
+    names = "MTWTFSS" if s[0] == "days" else "JFMAMJJASOND"
+    cells = "".join(f'<i{f""" class="is-on" style="--i:{sorted(on).index(n)}" """ if n in on else ""}>{line_icon(MAIL) if n in on else ""}<small>{c}</small></i>' for n, c in enumerate(names, 1))
+    return f'<div class="esend"><b class="esend__h">{esc(s[2])}</b><div class="esend__cells esend__cells--{s[0]}" aria-hidden="true">{cells}</div></div>'
+
+
+LOGO = '<rect x="4" y="4" width="16" height="16" rx="4"/><path d="M4.5 16l4.500-4.500 4 4 2.500-2.500 4 4"/><circle cx="14.500" cy="8.500" r="1.200"/>'.replace("500", "5").replace("200", "2")
+WORDS = '<path d="M5 6h14M5 10.7h14M5 15.3h14M5 20h8"/>'
+TIP_PHOTOS = ["typing-above", "full-notebook", "woman-laptop-smile", "coffee-and-plant", "man-keyboard", "yellow-desk-set"]
+
+
 def when_list(items) -> str:
     """When to send each one: the emails' own notes, side by side."""
-    rows = "".join(f'<div><dt><a href="{path_of(t)}">{esc(t["name"])}</a></dt><dd>{esc(t["when"])}</dd></div>' for t in items)
+    rows = "".join(f'<li class="reveal"><a href="{path_of(t)}"><img src="{picture(t)}" alt="" width="600" height="720" loading="lazy"><span class="ewhen__t"><b>{esc(t["name"])}</b><small>{esc(t["when"])}</small></span>'
+                   + (f'<span class="ewhen__k">{line_icon(SEND_ICON[SEND[t["slug"]][0]])}{esc(short(t["slug"]))}</span>' if t["slug"] in SEND else "") + "</a></li>" for t in items)
     return f"""<section class="section">
     <div class="wrap">
       <div class="sec-head reveal"><h2 class="h2">Send schedule</h2></div>
-      <dl class="ewhen">{rows}</dl>
+      <ul class="ewhen">{rows}</ul>
     </div>
   </section>"""
 
@@ -218,7 +253,9 @@ def email_page(t) -> None:
     h = heading(t)
     sends = "A workflow can send it for you" if t["sends"] == "auto" else "You send it yourself"
     copy = '<button type="button" class="btn {}" data-copy-html>{}<span>Copy HTML</span></button>'
-    subjects = "".join(f'<li><span>{esc(s)}</span><button type="button" class="esub__c" data-copy="{esc(s)}" aria-label="Copy this subject line">{COPY}</button></li>' for s in [t["subject"], *t["alts"]])
+    subjects = "".join(f'<li{" class=is-on" if n == 0 else ""}><button type="button" class="esub__b" data-subject="{esc(s)}" aria-pressed="{"true" if n == 0 else "false"}"><span class="esub__w" style="background:{b["color"]}" aria-hidden="true">{esc(b["name"].removeprefix("The ")[0])}</span>'
+                       f'<span class="esub__t"><b>{esc(s)}</b><small>{len(s)} characters</small></span></button><button type="button" class="esub__c" data-copy="{esc(s)}" aria-label="Copy: {esc(s)}">{COPY}</button></li>' for n, s in enumerate([t["subject"], *t["alts"]]))
+    tip_photo = TIP_PHOTOS[sum(map(ord, t["slug"])) % len(TIP_PHOTOS)]
     same = [x for x in in_use(t["useCase"]) if x is not t and x["industry"] == t["industry"]] + [x for x in in_use(t["useCase"]) if x is not t and x["industry"] != t["industry"]]
     near = [x for x in in_ind(t["industry"]) if x is not t and x not in same] if t["industry"] != "general" else []
     related = mixed((same[:3] + near[:3] + same[3:])[:6])
@@ -249,9 +286,10 @@ def email_page(t) -> None:
         <p class="email__note">Shown in the colors of {esc(b["name"])}, a made-up brand. Yours takes its place.</p>
       </div>
       <aside class="tpl__side">
-        <div class="tbox"><h2 class="tbox__h">Subject lines to try</h2><ul class="esub">{subjects}</ul></div>
-        <div class="tbox"><h2 class="tbox__h">Best send time</h2><p class="tbox__p">{esc(t["when"])}</p></div>
-        <div class="tbox"><h2 class="tbox__h">A tip</h2><p class="tbox__p">{esc(t["tip"])}</p></div>
+        <div class="tbox ebox" data-go><h2 class="tbox__t">Subject line ideas</h2><ul class="esub">{subjects}</ul></div>
+        <div class="tbox ebox" data-go><h2 class="tbox__t">Best send time</h2>{send_pic(t)}<p class="tbox__p">{esc(t["when"])}</p></div>
+        <div class="tbox ebox etip" data-go><div class="etip__pic">{kit.photo(tip_photo)}<span class="etip__i">{line_icon('<path d="M4 20l1-4L16.5 4.500a2.100 2.100 0 0 1 3 3L8 19zM14.500 6.500l3 3"/>'.replace("500", "5").replace("100", "1"))}</span></div><h2 class="tbox__t">Writing tip</h2><p class="tbox__p">{esc(t["tip"])}</p></div>
+        <a class="btn btn--primary tbox__cta" href="{use}">Use this template{icon("arrow", "i s14 arr")}</a>
       </aside>
     </div>
   </section>
@@ -259,15 +297,15 @@ def email_page(t) -> None:
     <div class="wrap">
       <div class="sec-head reveal"><h2 class="h2">Two ways to use it</h2></div>
       <div class="eways">
-        <div class="eway"><h3 class="h3">In Claritia</h3>{ol("Pick <b>Use this template</b>. Claritia rewrites it for your business, in your colors and with your logo.", "Read it through and change anything you like, so it sounds like you.", last)}<p><a class="btn btn--primary" href="{use}">Use this template{icon("arrow", "i s14 arr")}</a></p></div>
-        <div class="eway"><h3 class="h3">In another email tool</h3>{ol("Pick <b>Copy HTML</b> and paste it where your tool takes your own code.", "Fill in the blanks in square brackets, like [Your company], [Your address] and [Unsubscribe link]. Most tools have their own tag for the last one.", "Swap in your words and photos, then send yourself a test to see how it lands.")}<p>{copy.format("btn--outline", COPY)}</p></div>
+        <div class="eway" data-go><div class="eway__pic eway__pic--own" aria-hidden="true"><div class="eway__chips"><span class="eway__chip">{line_icon(LOGO)}Your logo</span><span class="eway__chip"><i style="--c:#0c8c5e"></i><i style="--c:#1e4f9a"></i><i style="--c:#e8590c"></i>Your colors</span><span class="eway__chip">{line_icon(WORDS)}Your words</span></div><img class="eway__mail" src="{picture(t)}" alt="" width="600" height="720" loading="lazy"></div><h3 class="h3">In Claritia</h3>{ol("Pick <b>Use this template</b>. Claritia rewrites it for your business, in your colors and with your logo.", "Read it through and change anything you like, so it sounds like you.", last)}<p><a class="btn btn--primary" href="{use}">Use this template{icon("arrow", "i s14 arr")}</a></p></div>
+        <div class="eway" data-go><div class="eway__pic eway__pic--code" aria-hidden="true"><div class="eway__code"><b></b><b></b><b></b><code style="--i:0">&lt;h1&gt;<em>{esc(t["subject"])}</em>&lt;/h1&gt;</code><code style="--i:1">&lt;p&gt;<em>[Your company]</em>&lt;/p&gt;</code><code style="--i:2">&lt;a&gt;<em>[Unsubscribe link]</em>&lt;/a&gt;</code></div><span class="eway__logos"><img src="/assets/logos/mailchimp.svg" alt="" width="26" height="26"><img src="/assets/logos/klaviyo.png" alt="" width="26" height="26"></span></div><h3 class="h3">In another email tool</h3>{ol("Pick <b>Copy HTML</b> and paste it where your tool takes your own code.", "Fill in the blanks in square brackets, like [Your company], [Your address] and [Unsubscribe link]. Most tools have their own tag for the last one.", "Swap in your words and photos, then send yourself a test to see how it lands.")}<p>{copy.format("btn--outline", COPY)}</p></div>
       </div>
     </div>
   </section>
   {faq_block(qa)}
   <section class="section">
     <div class="wrap">
-      <div class="trel__head"><h2 class="h2">More like this</h2><span class="trel__more"><a class="more" href="{use_path(u["id"])}">{esc(u["label"])}{icon("arrow", "i s14 arr")}</a><a class="more" href="{ind_path(t["industry"])}">{esc(t["industryLabel"])}{icon("arrow", "i s14 arr")}</a></span></div>
+      <div class="trel__head"><h2 class="h2">Related email templates</h2><span class="trel__more"><a class="more" href="{use_path(u["id"])}">{esc(u["label"])}{icon("arrow", "i s14 arr")}</a><a class="more" href="{ind_path(t["industry"])}">{esc(t["industryLabel"])}{icon("arrow", "i s14 arr")}</a></span></div>
       <div class="tgrid tgrid--3">{"".join(card(x) for x in related)}</div>
     </div>
   </section>
