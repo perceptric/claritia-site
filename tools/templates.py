@@ -1272,7 +1272,7 @@ def index_page():
   </section>
   <section class="section">
     <div class="wrap">
-      <div class="sec-head reveal"><h2 class="h2">What every form comes with</h2></div>
+      <div class="sec-head reveal"><h2 class="h2">Included features</h2></div>
       {feat_grid()}
       <div class="reveal" data-delay="1">{logos()}</div>
     </div>

@@ -159,7 +159,7 @@ def when_list(items) -> str:
     rows = "".join(f'<div><dt><a href="{path_of(t)}">{esc(t["name"])}</a></dt><dd>{esc(t["when"])}</dd></div>' for t in items)
     return f"""<section class="section">
     <div class="wrap">
-      <div class="sec-head reveal"><h2 class="h2">When to send each one</h2></div>
+      <div class="sec-head reveal"><h2 class="h2">Send schedule</h2></div>
       <dl class="ewhen">{rows}</dl>
     </div>
   </section>"""
@@ -174,7 +174,7 @@ def index_page() -> None:
   {gallery(HOME, items)}
   <section class="section">
     <div class="wrap">
-      <div class="sec-head reveal"><h2 class="h2">What every email comes with</h2></div>
+      <div class="sec-head reveal"><h2 class="h2">Included features</h2></div>
       {feats}
     </div>
   </section>
@@ -250,7 +250,7 @@ def email_page(t) -> None:
       </div>
       <aside class="tpl__side">
         <div class="tbox"><h2 class="tbox__h">Subject lines to try</h2><ul class="esub">{subjects}</ul></div>
-        <div class="tbox"><h2 class="tbox__h">When to send it</h2><p class="tbox__p">{esc(t["when"])}</p></div>
+        <div class="tbox"><h2 class="tbox__h">Best send time</h2><p class="tbox__p">{esc(t["when"])}</p></div>
         <div class="tbox"><h2 class="tbox__h">A tip</h2><p class="tbox__p">{esc(t["tip"])}</p></div>
       </aside>
     </div>
