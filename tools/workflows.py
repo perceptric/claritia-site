@@ -21,12 +21,13 @@ from templates import APP, SITE, crumbs, dropdown, esc, faq_block, frame, glue, 
 ROOT = shell.ROOT
 W = json.loads((ROOT / "tools" / "workflows.json").read_text())["workflows"]
 CSS_V, JS_V = 2, 2
+B2B_STYLES = sum(bool(x.get("b2b")) for x in tpl.THEMES)
 HOME = "/workflow-templates"
 icon = kit.icon
 
 WHO = list(dict.fromkeys(w["who"] for w in W))
 WHO_ID = {x: re.sub(r"[^a-z0-9]+", "-", x.lower()).strip("-") for x in WHO}
-WHO_ICON = {"Software companies": "n-code", "Agencies": "n-brief", "Consulting firms": "n-chat", "IT and security providers": "n-shield", "Manufacturers": "g-factory", "Any B2B team": "n-users"}
+WHO_ICON = {"Software companies": "n-code", "Agencies": "n-brief", "Consulting firms": "n-chat", "IT and security providers": "n-shield", "Manufacturers": "g-factory", "Recruiting firms": "n-user", "Any B2B team": "n-users"}
 START = {"form": ("A form", "n-form"), "list": ("A contact list", "n-users"), "event": ("Your own system", "n-code")}
 BELL = '<path d="M6 16.5V11a6 6 0 0 1 12 0v5.5l1.5 2h-15zM10 21h4"/>'
 STOP = '<circle cx="12" cy="12" r="8.500"/><path d="M6 6l12 12"/>'.replace("500", "5")
@@ -47,6 +48,11 @@ def picture(w, i: int) -> str:
 
 def days(n: int) -> str:
     return "Day 0" if not n else f"Day {n}"
+
+
+def when(m) -> str:
+    """Its day, or how far it is from an event's date."""
+    return m.get("when") or days(m["day"])
 
 
 def low(s: str) -> str:
@@ -108,7 +114,7 @@ def close(line: str, box: str, go) -> str:
 # The gallery -------------------------------------------------------------------------------------------------------
 
 QA = [
-    ("What's in a workflow template?", "Everything for one follow-up: the form it starts with (or a contact list), three or four designed emails, the days between them, an alert for whoever looks after the contact, and what ends it early. It all arrives as drafts, so you can read every word before anything goes out."),
+    ("What's in a workflow template?", "Everything for one follow-up: the form it starts with (or a contact list), three to five designed emails, the days between them, an alert for whoever looks after the contact, and what ends it early. It all arrives as drafts, so you can read every word before anything goes out."),
     ("Are the workflow templates free?", "Yes. They come with every plan and with the 30-day free trial, which doesn't ask for a card."),
     ("Can they use my own booking calendar?", "Yes. Paste a link or an embed code from Calendly, Cal.com, HubSpot, Google Calendar or another tool, and it goes behind the buttons in the emails. With Calendly, Cal.com and HubSpot, Claritia also hears when someone books, so the rest of the follow-ups can stop by themselves."),
     ("Can I change the emails?", "Yes, every word, picture and button. Your brand's colors, fonts and logo go on when you pick your brand, and you can change the days and add steps too."),
@@ -118,7 +124,7 @@ QA = [
 def run_picture() -> str:
     """How any of them runs: four stops on a line that fills in."""
     steps = [(FORM, "Start", "A form answer, a new name on a list or an event from your own system"), (BELL, "Alert", "The person in charge hears about it in Slack or by email"),
-             (MAIL, "Emails", "Three or four, on working mornings, in your brand"), (tpl.ROW_ICON["date"], "Booking", "A time in your own calendar, and the follow-ups end")]
+             (MAIL, "Emails", "Three to five, on working mornings, in your brand"), (tpl.ROW_ICON["date"], "Booking", "A time in your own calendar, and the follow-ups end")]
     return '<ol class="wrun reveal">' + "".join(f'<li style="--i:{i}"><span class="wrun__i">{line_icon(d)}</span><h3 class="h3">{h}</h3><p>{p}</p></li>' for i, (d, h, p) in enumerate(steps)) + "</ol>"
 
 
@@ -154,7 +160,7 @@ def plan(w) -> str:
     rows = [row(0, START_ICON[first], "Day 0", starts_on(w), "the-form" if has_form else "", "is-start")]
     for n, m in enumerate(w["moments"], 1):
         some = " · some contacts" if m.get("some") else ""
-        rows.append(row(n, MAIL, days(m["day"]) + some, m["label"], f"mail-{m['email'] + 1}", "is-mail") if m["kind"] == "mail" else row(n, BELL, days(m["day"]), m["label"] + " in Slack or by email"))
+        rows.append(row(n, MAIL, when(m) + some, m["label"], f"mail-{m['email'] + 1}", "is-mail") if m["kind"] == "mail" else row(n, BELL, when(m), m["label"] + " in Slack or by email"))
     rows.append(row(len(rows), STOP, "Any day", ends_on(w), "", "is-end"))
     return f'<div class="tbox ebox wplan" data-wplan><h2 class="tbox__t">Schedule</h2><ol class="wplan__l">{"".join(rows)}</ol></div>'
 
@@ -187,7 +193,11 @@ MEETING = {
     "canceled-return": "Short call", "ads-audit": "Audit walkthrough", "retainer-proposal": "Planning call", "client-kickoff": "Kickoff call", "project-testimonial": "Results call", "fractional-cfo": "Introductory call",
     "scorecard-review": "Results review", "proposal-signature": "Proposal review", "past-clients": "Catch-up call", "it-switch": "Planning call", "soc2-readiness": "Scoping call", "downtime-review": "Recovery review",
     "quote-first-order": "Engineering call", "trade-show-leads": "Follow-up demo", "missed-meeting": "New meeting time", "lost-deal": "Comparison call",
+    "webinar-to-meeting": "Working session", "guide-to-call": "First call", "calculator-to-quote": "Quote call", "after-sales-call": "Next call", "overdue-invoice": "Accounts call", "placement-check-ins": "Placement check",
 }
+# The team's own page some workflows open, and how its address looks.
+PAGE = {"Product": ("The page your customers use", "app.yourcompany.com"), "Billing": ("The page where customers change how they pay", "yourcompany.com/billing"), "Webinar": ("The page people join on", "zoom.us/j/123456789"),
+        "Guide": ("The page or file with your guides", "yourcompany.com/guides"), "Payment": ("The page where customers pay an invoice", "yourcompany.com/invoices")}
 # Calendars, and whether each one tells Claritia about a booking (src/lib/studio/calendar.ts in the app).
 CALENDARS = (("Calendly", "calendly.svg", True), ("Cal.com", "calcom.svg", True), ("HubSpot", "hubspot.svg", True), ("Google", "calendar.svg", False))
 SLOTS = ("9:00", "10:30", "1:00", "2:30", "3:00", "4:30")
@@ -208,7 +218,7 @@ def setup_style(w) -> str:
     pills = picks("wset-style", "Style", [(f'<i style="--c:{x["accent"]}"></i>', x["name"]) for x in looks], more=f'<a class="wpick__own" href="#brand">{line_icon(GLOBE)}Your brand</a>')
     what = "The form and every email share" if w["form"] else "Every email shares"
     return f"""<li class="wset__card wset__card--style" data-wstyle>
-          <div class="wset__t"><span class="wset__i">{line_icon(SWATCHES)}</span><h3 class="h3">Style</h3><p>{what} one design: your own brand, or any of 24 finished styles.</p></div>
+          <div class="wset__t"><span class="wset__i">{line_icon(SWATCHES)}</span><h3 class="h3">Style</h3><p>{what} one design: your own brand, or any of {B2B_STYLES} finished styles.</p></div>
           {pills}
           <div class="wset__stage wset__stage--mail">{mails}</div>
         </li>"""
@@ -222,10 +232,10 @@ def setup_calendar(w) -> str:
     line = lambda ok: ("Follow-ups end on a booking" if ok else "You end the follow-ups") if booked else "Behind the email buttons"
     slots = "".join(f'<i{" class=is-on" if i == 1 else ""} style="--i:{i}">{t}</i>' for i, t in enumerate(SLOTS))
     week = "".join(f'<i{" class=is-on" if d == "Thu" else ""}><small>{d}</small>{n}</i>' for d, n in (("Mon", 12), ("Tue", 13), ("Wed", 14), ("Thu", 15), ("Fri", 16)))
-    product = f'<div class="wcal__site">{line_icon(GLOBE)}<span>app.yourcompany.com</span></div>' if w["product"] else ""
-    words = "The page your customers use, and the booking link you already have. Both open from the emails." if w["product"] else "The booking link you already use, behind the buttons in the emails. You can also add it later."
+    product = f'<div class="wcal__site">{line_icon(GLOBE)}<span>{PAGE.get(w["address"], PAGE["Product"])[1]}</span></div>' if w["product"] else ""
+    words = PAGE.get(w["address"], PAGE["Product"])[0] + ", and the booking link you already have. Both open from the emails." if w["product"] else "The booking link you already use, behind the buttons in the emails. You can also add it later."
     return f"""<li class="wset__card wset__card--cal">
-          <div class="wset__t"><span class="wset__i">{line_icon(tpl.ROW_ICON["date"])}</span><h3 class="h3">{"Product and calendar" if w["product"] else "Calendar"}</h3><p>{words}</p></div>
+          <div class="wset__t"><span class="wset__i">{line_icon(tpl.ROW_ICON["date"])}</span><h3 class="h3">{w["address"] + " and calendar" if w["product"] else "Calendar"}</h3><p>{words}</p></div>
           {picks("wset-cal", "Calendar", [(logo(f), n) for n, f, _ in CALENDARS])}
           <div class="wset__stage"><div class="wcal" role="img" aria-label="A booking calendar for a {esc(opens)}, with 10:30 on Thursday picked">{product}
             <div class="wcal__top"><b>{esc(MEETING[w["key"]])}</b><span class="wcal__logo">{"".join(f'<img data-n="{i}"{" class=is-word" if f == "calcom.svg" else ""} src="/assets/logos/{f}" alt="" width="24" height="24">' for i, (_, f, _r) in enumerate(CALENDARS))}</span></div>
@@ -311,7 +321,7 @@ def workflow_page(w) -> None:
       <div class="tpl__main" data-wflow>
         <div class="tbar tbar--tpl wbar"><div class="wtabs" role="tablist" aria-label="Parts of the workflow">{tabs}</div></div>
         {"".join(p for _, _, p in panes)}
-        <p class="email__note">Shown in {esc(w["style"]["name"])}, one of 24 styles. Yours takes its place.</p>
+        <p class="email__note">Shown in {esc(w["style"]["name"])}, one of {B2B_STYLES} styles. Yours takes its place.</p>
       </div>
       <aside class="tpl__side">
         {plan(w)}

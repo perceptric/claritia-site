@@ -72,7 +72,7 @@ GROUPS = [
         ("Thank-you screen with a button to your booking page", [Y, Y, Y, Y, Y]),
         ("Save and finish later", [Y, Y, Y, Y, Y]),
         ("Where people leave, page by page", [Y, Y, Y, Y, Y]),
-        ("78 form styles", [Y, Y, Y, Y, Y]),
+        ("108 form styles", [Y, Y, Y, Y, Y]),
         ("1,000 form templates", [Y, Y, Y, Y, Y]),
         ("Works on phones and by keyboard", [Y, Y, Y, Y, Y]),
         ("e-Signatures", [N, Y, Y, Y, Y]),

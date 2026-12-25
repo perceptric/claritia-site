@@ -7,6 +7,7 @@
    "line": "One demo for every decision maker, with an agenda for each role",
    "clients": false,
    "product": false,
+   "address": null,
    "starts": [
     {
      "kind": "form"
@@ -61,7 +62,7 @@
     "name": "Demo for a buying committee",
     "blurb": "Plan one demo around every stakeholder and the criteria they decide on.",
     "featured": false,
-    "theme": "signal",
+    "theme": "halo",
     "phi": false,
     "internal": false,
     "held": false,
@@ -348,7 +349,7 @@
     },
     "count": 3,
     "kind": "table",
-    "card": "<span class=\"fc\" data-s=\"signal\" aria-hidden=\"true\"><span class=\"fc-in\"><span class=\"fc-bar fc-m\" style=\"--n:3\"><i></i></span><span class=\"fc-head\"><span class=\"fc-h fc-h1\">Demo for a buying committee</span></span><span class=\"fc-h fc-name fc-m\"><span>Evaluation</span><span>1 / 3</span></span><span class=\"fc-k fc-k-table\"><span class=\"fc-qs\"><span class=\"fc-q\"><span class=\"fc-label\">Evaluation stage<i>*</i></span><span class=\"fc-choices\"><span class=\"fc-choice on\"><i class=\"on\"></i><span>Shortlisting vendors</span></span><span class=\"fc-choice\"><i class=\"\"></i><span>Comparing finalists</span></span><span class=\"fc-choice\"><i class=\"\"></i><span>Final approval</span></span></span></span><span class=\"fc-q fc-half\"><span class=\"fc-label\">Target decision date<i>*</i></span><span class=\"fc-field\"></span></span><span class=\"fc-q fc-half\"><span class=\"fc-label\">Number of decision makers<i>*</i></span><span class=\"fc-field\"></span></span><span class=\"fc-q\"><span class=\"fc-label\">Decision criteria, in order of priority</span><span class=\"fc-choices\"><span class=\"fc-rank\"><b>1</b><span>Workflow fit</span><span>↑</span><span>↓</span></span><span class=\"fc-rank\"><b>2</b><span>Security and compliance</span><span>↑</span><span>↓</span></span><span class=\"fc-rank\"><b>3</b><span>Total cost</span><span>↑</span><span>↓</span></span><span class=\"fc-rank\"><b>4</b><span>Time to value</span><span>↑</span><span>↓</span></span></span></span></span></span><span class=\"fc-nav\"><span class=\"fc-btn\"><span class=\"fc-o\">Request demo</span><span class=\"fc-m\">Next</span></span></span></span></span>",
+    "card": "<span class=\"fc\" data-s=\"halo\" aria-hidden=\"true\"><span class=\"fc-in\"><span class=\"fc-bar fc-m\" style=\"--n:3\"><i></i></span><span class=\"fc-head\"><span class=\"fc-h fc-h1\">Demo for a buying committee</span></span><span class=\"fc-h fc-name fc-m\"><span>Evaluation</span><span>1 / 3</span></span><span class=\"fc-k fc-k-table\"><span class=\"fc-qs\"><span class=\"fc-q\"><span class=\"fc-label\">Evaluation stage<i>*</i></span><span class=\"fc-choices\"><span class=\"fc-choice on\"><i class=\"on\"></i><span>Shortlisting vendors</span></span><span class=\"fc-choice\"><i class=\"\"></i><span>Comparing finalists</span></span><span class=\"fc-choice\"><i class=\"\"></i><span>Final approval</span></span></span></span><span class=\"fc-q fc-half\"><span class=\"fc-label\">Target decision date<i>*</i></span><span class=\"fc-field\"></span></span><span class=\"fc-q fc-half\"><span class=\"fc-label\">Number of decision makers<i>*</i></span><span class=\"fc-field\"></span></span><span class=\"fc-q\"><span class=\"fc-label\">Decision criteria, in order of priority</span><span class=\"fc-choices\"><span class=\"fc-rank\"><b>1</b><span>Workflow fit</span><span>↑</span><span>↓</span></span><span class=\"fc-rank\"><b>2</b><span>Security and compliance</span><span>↑</span><span>↓</span></span><span class=\"fc-rank\"><b>3</b><span>Total cost</span><span>↑</span><span>↓</span></span><span class=\"fc-rank\"><b>4</b><span>Time to value</span><span>↑</span><span>↓</span></span></span></span></span></span><span class=\"fc-nav\"><span class=\"fc-btn\"><span class=\"fc-o\">Request demo</span><span class=\"fc-m\">Next</span></span></span></span></span>",
     "trigger": true
    },
    "days": 10,
@@ -414,6 +415,7 @@
    "line": "The first step, setup help, results for the decision maker and the plans",
    "clients": false,
    "product": true,
+   "address": "Product",
    "starts": [
     {
      "kind": "form"
@@ -719,6 +721,7 @@
    "line": "Goals, a team rollout, a check of the results and a day-60 review",
    "clients": true,
    "product": false,
+   "address": null,
    "starts": [
     {
      "kind": "list",
@@ -1458,6 +1461,7 @@
    "line": "An early alert, practical help, short feedback and a reset call",
    "clients": true,
    "product": false,
+   "address": null,
    "starts": [
     {
      "kind": "event",
@@ -1674,6 +1678,7 @@
    "line": "Three polite notices in a week, ending when the payment goes through",
    "clients": true,
    "product": true,
+   "address": "Billing",
    "starts": [
     {
      "kind": "event",
@@ -1773,6 +1778,7 @@
    "line": "A review of the year, the renewal options and the documents, from 90 days ahead",
    "clients": true,
    "product": false,
+   "address": null,
    "starts": [
     {
      "kind": "list",
@@ -2131,6 +2137,7 @@
    "line": "The reason for leaving, what has changed since and a simple way back",
    "clients": true,
    "product": false,
+   "address": null,
    "starts": [
     {
      "kind": "event",
@@ -2431,6 +2438,7 @@
    "line": "The scope, the first checks and the walkthrough call",
    "clients": false,
    "product": false,
+   "address": null,
    "starts": [
     {
      "kind": "form"
@@ -2485,7 +2493,7 @@
     "name": "LinkedIn ads audit request",
     "blurb": "Audit LinkedIn campaigns by spend, objective, audience and account access.",
     "featured": false,
-    "theme": "ultraviolet",
+    "theme": "headliner",
     "phi": false,
     "internal": false,
     "held": false,
@@ -2785,7 +2793,7 @@
     },
     "count": 3,
     "kind": "classic",
-    "card": "<span class=\"fc\" data-s=\"ultraviolet\" aria-hidden=\"true\"><span class=\"fc-in\"><span class=\"fc-bar fc-m\" style=\"--n:3\"><i></i></span><span class=\"fc-head\"><span class=\"fc-h fc-h1\">LinkedIn ads audit request</span></span><span class=\"fc-h fc-name fc-m\"><span>Campaigns</span><span>1 / 3</span></span><span class=\"fc-k fc-k-classic\"><span class=\"fc-qs\"><span class=\"fc-q\"><span class=\"fc-slide\"><span class=\"fc-label\">Monthly LinkedIn ad spend<i>*</i></span><b>$51,000</b></span><span class=\"fc-line\" style=\"--b:50%\"><i></i></span><span class=\"fc-ends\"><span>$1,000</span><span>$100,000</span></span></span><span class=\"fc-q\"><span class=\"fc-label\">Campaign objective<i>*</i></span><span class=\"fc-choices\"><span class=\"fc-choice on\"><i class=\"on\"></i><span>Demo requests</span></span><span class=\"fc-choice\"><i class=\"\"></i><span>Content downloads</span></span><span class=\"fc-choice\"><i class=\"\"></i><span>Event registrations</span></span><span class=\"fc-choice\"><i class=\"\"></i><span>Brand awareness</span></span></span></span><span class=\"fc-q\"><span class=\"fc-label\">Active ad formats<i>*</i></span><span class=\"fc-choices\"><span class=\"fc-choice on\"><i class=\"fc-sq on\"></i><span>Single image</span></span><span class=\"fc-choice\"><i class=\"fc-sq\"></i><span>Video</span></span><span class=\"fc-choice\"><i class=\"fc-sq\"></i><span>Document</span></span><span class=\"fc-choice\"><i class=\"fc-sq\"></i><span>Lead gen form</span></span></span></span><span class=\"fc-q\"><span class=\"fc-label\">Target job titles<i>*</i></span><span class=\"fc-field\">Head of Finance, Controller</span></span></span></span><span class=\"fc-nav\"><span class=\"fc-btn\"><span class=\"fc-o\">Request audit</span><span class=\"fc-m\">Next</span></span></span></span></span>",
+    "card": "<span class=\"fc\" data-s=\"headliner\" aria-hidden=\"true\"><span class=\"fc-in\"><span class=\"fc-bar fc-m\" style=\"--n:3\"><i></i></span><span class=\"fc-head\"><span class=\"fc-h fc-h1\">LinkedIn ads audit request</span></span><span class=\"fc-h fc-name fc-m\"><span>Campaigns</span><span>1 / 3</span></span><span class=\"fc-k fc-k-classic\"><span class=\"fc-qs\"><span class=\"fc-q\"><span class=\"fc-slide\"><span class=\"fc-label\">Monthly LinkedIn ad spend<i>*</i></span><b>$51,000</b></span><span class=\"fc-line\" style=\"--b:50%\"><i></i></span><span class=\"fc-ends\"><span>$1,000</span><span>$100,000</span></span></span><span class=\"fc-q\"><span class=\"fc-label\">Campaign objective<i>*</i></span><span class=\"fc-choices\"><span class=\"fc-choice on\"><i class=\"on\"></i><span>Demo requests</span></span><span class=\"fc-choice\"><i class=\"\"></i><span>Content downloads</span></span><span class=\"fc-choice\"><i class=\"\"></i><span>Event registrations</span></span><span class=\"fc-choice\"><i class=\"\"></i><span>Brand awareness</span></span></span></span><span class=\"fc-q\"><span class=\"fc-label\">Active ad formats<i>*</i></span><span class=\"fc-choices\"><span class=\"fc-choice on\"><i class=\"fc-sq on\"></i><span>Single image</span></span><span class=\"fc-choice\"><i class=\"fc-sq\"></i><span>Video</span></span><span class=\"fc-choice\"><i class=\"fc-sq\"></i><span>Document</span></span><span class=\"fc-choice\"><i class=\"fc-sq\"></i><span>Lead gen form</span></span></span></span><span class=\"fc-q\"><span class=\"fc-label\">Target job titles<i>*</i></span><span class=\"fc-field\">Head of Finance, Controller</span></span></span></span><span class=\"fc-nav\"><span class=\"fc-btn\"><span class=\"fc-o\">Request audit</span><span class=\"fc-m\">Next</span></span></span></span></span>",
     "trigger": true
    },
    "days": 5,
@@ -2839,6 +2847,7 @@
    "line": "How the month runs, a comparable client and three scopes with prices",
    "clients": false,
    "product": false,
+   "address": null,
    "starts": [
     {
      "kind": "form"
@@ -2893,7 +2902,7 @@
     "name": "Monthly retainer inquiry",
     "blurb": "Scope a retainer by service mix, hours, budget and internal team.",
     "featured": false,
-    "theme": "folio",
+    "theme": "vector",
     "phi": false,
     "internal": false,
     "held": false,
@@ -3181,7 +3190,7 @@
     },
     "count": 3,
     "kind": "sliders",
-    "card": "<span class=\"fc\" data-s=\"folio\" aria-hidden=\"true\"><span class=\"fc-in\"><span class=\"fc-bar fc-m\" style=\"--n:3\"><i></i></span><span class=\"fc-head\"><span class=\"fc-h fc-h1\">Monthly retainer inquiry</span></span><span class=\"fc-h fc-name fc-m\"><span>Scope</span><span>1 / 3</span></span><span class=\"fc-k fc-k-sliders\"><span class=\"fc-qs\"><span class=\"fc-q\"><span class=\"fc-label\">Service allocation<i>*</i></span><span class=\"fc-items\"><span class=\"fc-item\"><span>Strategy</span><span class=\"fc-field fc-points\">40</span></span><span class=\"fc-item\"><span>Content</span><span class=\"fc-field fc-points\">30</span></span><span class=\"fc-item\"><span>Design</span><span class=\"fc-field fc-points\">20</span></span><span class=\"fc-item\"><span>Paid media</span><span class=\"fc-field fc-points\">10</span></span></span></span><span class=\"fc-q\"><span class=\"fc-slide\"><span class=\"fc-label\">Monthly hours<i>*</i></span><b>110 hours</b></span><span class=\"fc-line\" style=\"--b:50%\"><i></i></span><span class=\"fc-ends\"><span>10</span><span>200</span></span></span><span class=\"fc-q\"><span class=\"fc-label\">Monthly budget</span><span class=\"fc-line\" style=\"--a:20%;--b:70%\"><i class=\"fc-from\"></i><i></i></span><span class=\"fc-ends\"><span>$1,000</span><span>$50,000</span></span></span><span class=\"fc-q\"><span class=\"fc-slide\"><span class=\"fc-label\">Commitment<i>*</i></span><b>7 months</b></span><span class=\"fc-line\" style=\"--b:50%\"><i></i></span><span class=\"fc-ends\"><span>1</span><span>12</span></span></span></span></span><span class=\"fc-nav\"><span class=\"fc-btn\"><span class=\"fc-o\">Request retainer plan</span><span class=\"fc-m\">Next</span></span></span></span></span>",
+    "card": "<span class=\"fc\" data-s=\"vector\" aria-hidden=\"true\"><span class=\"fc-in\"><span class=\"fc-bar fc-m\" style=\"--n:3\"><i></i></span><span class=\"fc-head\"><span class=\"fc-h fc-h1\">Monthly retainer inquiry</span></span><span class=\"fc-h fc-name fc-m\"><span>Scope</span><span>1 / 3</span></span><span class=\"fc-k fc-k-sliders\"><span class=\"fc-qs\"><span class=\"fc-q\"><span class=\"fc-label\">Service allocation<i>*</i></span><span class=\"fc-items\"><span class=\"fc-item\"><span>Strategy</span><span class=\"fc-field fc-points\">40</span></span><span class=\"fc-item\"><span>Content</span><span class=\"fc-field fc-points\">30</span></span><span class=\"fc-item\"><span>Design</span><span class=\"fc-field fc-points\">20</span></span><span class=\"fc-item\"><span>Paid media</span><span class=\"fc-field fc-points\">10</span></span></span></span><span class=\"fc-q\"><span class=\"fc-slide\"><span class=\"fc-label\">Monthly hours<i>*</i></span><b>110 hours</b></span><span class=\"fc-line\" style=\"--b:50%\"><i></i></span><span class=\"fc-ends\"><span>10</span><span>200</span></span></span><span class=\"fc-q\"><span class=\"fc-label\">Monthly budget</span><span class=\"fc-line\" style=\"--a:20%;--b:70%\"><i class=\"fc-from\"></i><i></i></span><span class=\"fc-ends\"><span>$1,000</span><span>$50,000</span></span></span><span class=\"fc-q\"><span class=\"fc-slide\"><span class=\"fc-label\">Commitment<i>*</i></span><b>7 months</b></span><span class=\"fc-line\" style=\"--b:50%\"><i></i></span><span class=\"fc-ends\"><span>1</span><span>12</span></span></span></span></span><span class=\"fc-nav\"><span class=\"fc-btn\"><span class=\"fc-o\">Request retainer plan</span><span class=\"fc-m\">Next</span></span></span></span></span>",
     "trigger": true
    },
    "days": 12,
@@ -3240,12 +3249,429 @@
    ]
   },
   {
+   "key": "calculator-to-quote",
+   "name": "Price calculator to quote",
+   "who": "Agencies",
+   "line": "The estimate explained, a way to spend less and a fixed quote",
+   "clients": false,
+   "product": false,
+   "address": null,
+   "starts": [
+    {
+     "kind": "form"
+    }
+   ],
+   "stops": [
+    "booked"
+   ],
+   "style": {
+    "id": "sprint",
+    "name": "Sprint",
+    "accent": "#9fe870",
+    "soft": "#e3f8d2"
+   },
+   "others": [
+    {
+     "id": "ultraviolet",
+     "name": "Ultraviolet",
+     "accent": "#5318eb",
+     "soft": "#ece5fe"
+    },
+    {
+     "id": "ember",
+     "name": "Ember",
+     "accent": "#e03a00",
+     "soft": "#fff1ec"
+    },
+    {
+     "id": "corporate",
+     "name": "Corporate",
+     "accent": "#1f3f6e",
+     "soft": "#f3f6fa"
+    },
+    {
+     "id": "citron",
+     "name": "Citron",
+     "accent": "#e4f222",
+     "soft": "#f8fbcf"
+    }
+   ],
+   "alert": "New website estimate",
+   "sender": "Acme Studio",
+   "form": {
+    "id": "agency.website-cost-calculator",
+    "slug": "agency-website-cost-calculator",
+    "industry": "agency",
+    "industryLabel": "Agencies",
+    "tags": [
+     "lead",
+     "request"
+    ],
+    "name": "Website cost calculator",
+    "blurb": "Price a website by pages, design level and features.",
+    "featured": false,
+    "theme": "poster",
+    "phi": false,
+    "internal": false,
+    "held": false,
+    "next": "Book a time",
+    "news": true,
+    "categories": [
+     "calculator",
+     "estimate"
+    ],
+    "families": [
+     "money",
+     "leads"
+    ],
+    "industries": [
+     "agency"
+    ],
+    "subs": [],
+    "teams": [
+     "sales",
+     "founders"
+    ],
+    "features": [
+     "calculator"
+    ],
+    "length": "short",
+    "does": [
+     "price",
+     "follow-up"
+    ],
+    "seconds": 60,
+    "added": "2026-11-12",
+    "schema": {
+     "v": 1,
+     "title": "Website cost calculator",
+     "intro": "See an estimated cost to build and maintain your new website.",
+     "pages": [
+      {
+       "title": "Website details",
+       "fields": [
+        {
+         "key": "pages",
+         "kind": "number",
+         "label": "Number of pages",
+         "required": true,
+         "min": 1,
+         "max": 200
+        },
+        {
+         "key": "design",
+         "kind": "single",
+         "label": "Design approach",
+         "options": [
+          "Template-based design",
+          "Custom design",
+          "Premium custom design"
+         ],
+         "required": true,
+         "points": [
+          1500,
+          4000,
+          8000
+         ]
+        },
+        {
+         "key": "feat",
+         "kind": "multi",
+         "label": "Features",
+         "options": [
+          "Online store",
+          "Blog",
+          "Online booking",
+          "Member logins",
+          "Multiple languages",
+          "Copywriting"
+         ],
+         "points": [
+          3000,
+          500,
+          800,
+          2500,
+          1500,
+          1200
+         ]
+        },
+        {
+         "key": "seo",
+         "kind": "yes_no",
+         "label": "Would you like basic SEO setup?",
+         "required": true,
+         "points": [
+          800,
+          0
+         ]
+        },
+        {
+         "key": "care",
+         "kind": "single",
+         "label": "Maintenance plan after launch",
+         "options": [
+          "None",
+          "Updates and backups",
+          "Updates, backups and SEO"
+         ],
+         "required": true,
+         "points": [
+          0,
+          99,
+          299
+         ]
+        },
+        {
+         "key": "total",
+         "kind": "calc",
+         "label": "Estimated build price",
+         "formula": "round({design} + {pages} * {design} / 20 + ifempty({feat}, 0) + {seo})",
+         "format": "money",
+         "currency": "USD"
+        },
+        {
+         "key": "monthly",
+         "kind": "calc",
+         "label": "Monthly maintenance price",
+         "formula": "{care}",
+         "format": "money",
+         "currency": "USD"
+        }
+       ]
+      },
+      {
+       "title": "Contact information",
+       "fields": [
+        {
+         "key": "name",
+         "kind": "name",
+         "label": "Name",
+         "required": true,
+         "map": "name"
+        },
+        {
+         "key": "email",
+         "kind": "email",
+         "label": "Work email",
+         "required": true,
+         "map": "email"
+        },
+        {
+         "key": "company",
+         "kind": "short_text",
+         "label": "Company",
+         "map": "company"
+        },
+        {
+         "key": "website",
+         "kind": "url",
+         "label": "Current website",
+         "map": "website",
+         "placeholder": "acme.com"
+        }
+       ]
+      }
+     ],
+     "submit": "Request estimate",
+     "end": {
+      "title": "Your estimate will be sent to you shortly",
+      "text": "We will contact you within one business day to arrange a call to discuss the project scope."
+     }
+    },
+    "pages": "multi",
+    "alt": {
+     "v": 1,
+     "title": "Website cost calculator",
+     "intro": "See an estimated cost to build and maintain your new website.",
+     "pages": [
+      {
+       "fields": [
+        {
+         "key": "pages",
+         "kind": "number",
+         "label": "Number of pages",
+         "required": true,
+         "min": 1,
+         "max": 200
+        },
+        {
+         "key": "design",
+         "kind": "single",
+         "label": "Design approach",
+         "options": [
+          "Template-based design",
+          "Custom design",
+          "Premium custom design"
+         ],
+         "required": true,
+         "points": [
+          1500,
+          4000,
+          8000
+         ]
+        },
+        {
+         "key": "feat",
+         "kind": "multi",
+         "label": "Features",
+         "options": [
+          "Online store",
+          "Blog",
+          "Online booking",
+          "Member logins",
+          "Multiple languages",
+          "Copywriting"
+         ],
+         "points": [
+          3000,
+          500,
+          800,
+          2500,
+          1500,
+          1200
+         ]
+        },
+        {
+         "key": "seo",
+         "kind": "yes_no",
+         "label": "Would you like basic SEO setup?",
+         "required": true,
+         "points": [
+          800,
+          0
+         ]
+        },
+        {
+         "key": "care",
+         "kind": "single",
+         "label": "Maintenance plan after launch",
+         "options": [
+          "None",
+          "Updates and backups",
+          "Updates, backups and SEO"
+         ],
+         "required": true,
+         "points": [
+          0,
+          99,
+          299
+         ]
+        },
+        {
+         "key": "total",
+         "kind": "calc",
+         "label": "Estimated build price",
+         "formula": "round({design} + {pages} * {design} / 20 + ifempty({feat}, 0) + {seo})",
+         "format": "money",
+         "currency": "USD"
+        },
+        {
+         "key": "monthly",
+         "kind": "calc",
+         "label": "Monthly maintenance price",
+         "formula": "{care}",
+         "format": "money",
+         "currency": "USD"
+        },
+        {
+         "key": "part_2",
+         "kind": "statement",
+         "title": true,
+         "label": "Contact information"
+        },
+        {
+         "key": "name",
+         "kind": "name",
+         "label": "Name",
+         "required": true,
+         "map": "name"
+        },
+        {
+         "key": "email",
+         "kind": "email",
+         "label": "Work email",
+         "required": true,
+         "map": "email"
+        },
+        {
+         "key": "company",
+         "kind": "short_text",
+         "label": "Company",
+         "map": "company"
+        },
+        {
+         "key": "website",
+         "kind": "url",
+         "label": "Current website",
+         "map": "website",
+         "placeholder": "acme.com"
+        }
+       ]
+      }
+     ],
+     "submit": "Request estimate",
+     "end": {
+      "title": "Your estimate will be sent to you shortly",
+      "text": "We will contact you within one business day to arrange a call to discuss the project scope."
+     }
+    },
+    "count": 2,
+    "kind": "calculator",
+    "card": "<span class=\"fc\" data-s=\"poster\" aria-hidden=\"true\"><span class=\"fc-in\"><span class=\"fc-bar fc-m\" style=\"--n:2\"><i></i></span><span class=\"fc-head\"><span class=\"fc-h fc-h1\">Website cost calculator</span></span><span class=\"fc-h fc-name fc-m\"><span>Website details</span><span>1 / 2</span></span><span class=\"fc-price\"><span><span>Estimated build price</span><b>$6,350.00</b></span></span><span class=\"fc-k fc-k-calculator\"><span class=\"fc-qs\"><span class=\"fc-q\"><span class=\"fc-label\">Number of pages<i>*</i></span><span class=\"fc-field fc-full\">14</span></span><span class=\"fc-q\"><span class=\"fc-label\">Design approach<i>*</i></span><span class=\"fc-choices\"><span class=\"fc-choice on\"><i class=\"on\"></i><span>Template-based design</span></span><span class=\"fc-choice\"><i class=\"\"></i><span>Custom design</span></span><span class=\"fc-choice\"><i class=\"\"></i><span>Premium custom design</span></span></span></span><span class=\"fc-q\"><span class=\"fc-label\">Features</span><span class=\"fc-choices\"><span class=\"fc-choice on\"><i class=\"fc-sq on\"></i><span>Online store</span></span><span class=\"fc-choice\"><i class=\"fc-sq\"></i><span>Blog</span></span><span class=\"fc-choice\"><i class=\"fc-sq\"></i><span>Online booking</span></span><span class=\"fc-choice\"><i class=\"fc-sq\"></i><span>Member logins</span></span></span></span><span class=\"fc-q\"><span class=\"fc-label\">Would you like basic SEO setup?<i>*</i></span><span class=\"fc-choices\"><span class=\"fc-choice on\"><i class=\"on\"></i><span>Yes</span></span><span class=\"fc-choice\"><i class=\"\"></i><span>No</span></span></span></span><span class=\"fc-q\"><span class=\"fc-label\">Maintenance plan after launch<i>*</i></span><span class=\"fc-choices\"><span class=\"fc-choice on\"><i class=\"on\"></i><span>None</span></span><span class=\"fc-choice\"><i class=\"\"></i><span>Updates and backups</span></span><span class=\"fc-choice\"><i class=\"\"></i><span>Updates, backups and SEO</span></span></span></span></span></span><span class=\"fc-nav\"><span class=\"fc-btn\"><span class=\"fc-o\">Request estimate</span><span class=\"fc-m\">Next</span></span></span></span></span>",
+    "trigger": true
+   },
+   "days": 7,
+   "moments": [
+    {
+     "day": 0,
+     "kind": "alert",
+     "label": "Lead alert"
+    },
+    {
+     "day": 0,
+     "kind": "mail",
+     "label": "Your website estimate, and what's in it",
+     "email": 0
+    },
+    {
+     "day": 2,
+     "kind": "mail",
+     "label": "The same website, for less at the start",
+     "email": 1
+    },
+    {
+     "day": 7,
+     "kind": "mail",
+     "label": "From your estimate to a fixed price",
+     "email": 2
+    }
+   ],
+   "emails": [
+    {
+     "subject": "Your website estimate, and what's in it",
+     "preheader": "The four parts of the price, and the one that changes it most.",
+     "to": "calendar"
+    },
+    {
+     "subject": "The same website, for less at the start",
+     "preheader": "Two stages, a smaller first bill and an earlier launch.",
+     "to": "calendar"
+    },
+    {
+     "subject": "From your estimate to a fixed price",
+     "preheader": "One call, then a quote in writing that doesn't move.",
+     "to": "calendar"
+    }
+   ]
+  },
+  {
    "key": "client-kickoff",
    "name": "New client kickoff",
    "who": "Agencies",
    "line": "The team, access and brand files, a reminder when needed and a first-month review",
    "clients": true,
    "product": false,
+   "address": null,
    "starts": [
     {
      "kind": "list",
@@ -3969,6 +4395,7 @@
    "line": "A satisfaction score, a quote from happy clients and a review for everyone else",
    "clients": true,
    "product": false,
+   "address": null,
    "starts": [
     {
      "kind": "list",
@@ -4192,6 +4619,7 @@
    "line": "The first 30 days, five numbers for the call and a comparison with a full-time hire",
    "clients": false,
    "product": false,
+   "address": null,
    "starts": [
     {
      "kind": "form"
@@ -4246,7 +4674,7 @@
     "name": "Fractional CFO inquiry",
     "blurb": "Match a company with a fractional CFO by revenue, reporting and role.",
     "featured": false,
-    "theme": "atrium",
+    "theme": "vault",
     "phi": false,
     "internal": false,
     "held": false,
@@ -4520,7 +4948,7 @@
     },
     "count": 3,
     "kind": "checklist",
-    "card": "<span class=\"fc\" data-s=\"atrium\" aria-hidden=\"true\"><span class=\"fc-in\"><span class=\"fc-bar fc-m\" style=\"--n:3\"><i></i></span><span class=\"fc-head\"><span class=\"fc-h fc-h1\">Fractional CFO inquiry</span></span><span class=\"fc-h fc-name fc-m\"><span>Financial overview</span><span>1 / 3</span></span><span class=\"fc-k fc-k-checklist\"><span class=\"fc-qs\"><span class=\"fc-q\"><span class=\"fc-label\">Annual revenue<i>*</i></span><span class=\"fc-choices\"><span class=\"fc-choice on\"><i class=\"on\"></i><span>Under $1 million</span></span><span class=\"fc-choice\"><i class=\"\"></i><span>$1 to $5 million</span></span><span class=\"fc-choice\"><i class=\"\"></i><span>$5 to $20 million</span></span><span class=\"fc-choice\"><i class=\"\"></i><span>Over $20 million</span></span></span></span><span class=\"fc-q\"><span class=\"fc-label\">Reporting status<i>*</i></span><span class=\"fc-marks\" style=\"--n:3\"><span class=\"fc-mark\"><span>Monthly profit and loss</span><b class=\"is-good\">Reliable</b><b>Needs improvement</b><b>Not in place</b></span><span class=\"fc-mark\"><span>Cash flow forecast</span><b class=\"is-good\">Reliable</b><b>Needs improvement</b><b>Not in place</b></span><span class=\"fc-mark\"><span>Budget</span><b>Reliable</b><b class=\"is-bad\">Needs improvement</b><b>Not in place</b></span><span class=\"fc-mark\"><span>Investor reporting</span><b class=\"is-good\">Reliable</b><b>Needs improvement</b><b>Not in place</b></span></span></span><span class=\"fc-q\"><span class=\"fc-label\">Primary financial challenge<i>*</i></span><span class=\"fc-field fc-tall\"></span></span><span class=\"fc-h fc-h2 fc-q fc-o\">Engagement</span><span class=\"fc-q fc-o\"><span class=\"fc-label\">Upcoming events</span><span class=\"fc-choices\"><span class=\"fc-choice on\"><i class=\"fc-sq on\"></i><span>Fundraising</span></span><span class=\"fc-choice\"><i class=\"fc-sq\"></i><span>Bank financing</span></span><span class=\"fc-choice\"><i class=\"fc-sq\"></i><span>Audit</span></span><span class=\"fc-choice\"><i class=\"fc-sq\"></i><span>Acquisition</span></span></span></span></span></span><span class=\"fc-nav\"><span class=\"fc-btn\"><span class=\"fc-o\">Request CFO introduction</span><span class=\"fc-m\">Next</span></span></span></span></span>",
+    "card": "<span class=\"fc\" data-s=\"vault\" aria-hidden=\"true\"><span class=\"fc-in\"><span class=\"fc-bar fc-m\" style=\"--n:3\"><i></i></span><span class=\"fc-head\"><span class=\"fc-h fc-h1\">Fractional CFO inquiry</span></span><span class=\"fc-h fc-name fc-m\"><span>Financial overview</span><span>1 / 3</span></span><span class=\"fc-k fc-k-checklist\"><span class=\"fc-qs\"><span class=\"fc-q\"><span class=\"fc-label\">Annual revenue<i>*</i></span><span class=\"fc-choices\"><span class=\"fc-choice on\"><i class=\"on\"></i><span>Under $1 million</span></span><span class=\"fc-choice\"><i class=\"\"></i><span>$1 to $5 million</span></span><span class=\"fc-choice\"><i class=\"\"></i><span>$5 to $20 million</span></span><span class=\"fc-choice\"><i class=\"\"></i><span>Over $20 million</span></span></span></span><span class=\"fc-q\"><span class=\"fc-label\">Reporting status<i>*</i></span><span class=\"fc-marks\" style=\"--n:3\"><span class=\"fc-mark\"><span>Monthly profit and loss</span><b class=\"is-good\">Reliable</b><b>Needs improvement</b><b>Not in place</b></span><span class=\"fc-mark\"><span>Cash flow forecast</span><b class=\"is-good\">Reliable</b><b>Needs improvement</b><b>Not in place</b></span><span class=\"fc-mark\"><span>Budget</span><b>Reliable</b><b class=\"is-bad\">Needs improvement</b><b>Not in place</b></span><span class=\"fc-mark\"><span>Investor reporting</span><b class=\"is-good\">Reliable</b><b>Needs improvement</b><b>Not in place</b></span></span></span><span class=\"fc-q\"><span class=\"fc-label\">Primary financial challenge<i>*</i></span><span class=\"fc-field fc-tall\"></span></span><span class=\"fc-h fc-h2 fc-q fc-o\">Engagement</span><span class=\"fc-q fc-o\"><span class=\"fc-label\">Upcoming events</span><span class=\"fc-choices\"><span class=\"fc-choice on\"><i class=\"fc-sq on\"></i><span>Fundraising</span></span><span class=\"fc-choice\"><i class=\"fc-sq\"></i><span>Bank financing</span></span><span class=\"fc-choice\"><i class=\"fc-sq\"></i><span>Audit</span></span><span class=\"fc-choice\"><i class=\"fc-sq\"></i><span>Acquisition</span></span></span></span></span></span><span class=\"fc-nav\"><span class=\"fc-btn\"><span class=\"fc-o\">Request CFO introduction</span><span class=\"fc-m\">Next</span></span></span></span></span>",
     "trigger": true
    },
    "days": 7,
@@ -4574,6 +5002,7 @@
    "line": "The result explained, a first change chosen by their answers and a review",
    "clients": false,
    "product": false,
+   "address": null,
    "starts": [
     {
      "kind": "form"
@@ -4627,7 +5056,7 @@
     "name": "Founder dependency scorecard",
     "blurb": "Assess how well a company operates without its founder.",
     "featured": false,
-    "theme": "cobalt",
+    "theme": "daylight",
     "phi": false,
     "internal": false,
     "held": false,
@@ -4965,7 +5394,7 @@
     },
     "count": 3,
     "kind": "quiz",
-    "card": "<span class=\"fc\" data-s=\"cobalt\" aria-hidden=\"true\"><span class=\"fc-in\"><span class=\"fc-bar fc-m\" style=\"--n:3\"><i></i></span><span class=\"fc-head\"><span class=\"fc-h fc-h1\">Founder dependency scorecard</span></span><span class=\"fc-h fc-name fc-m\"><span>Continuity</span><span>1 / 3</span></span><span class=\"fc-k fc-k-quiz\"><span class=\"fc-qs\"><span class=\"fc-q fc-ask\"><span class=\"fc-label\" data-cl-n=\"1\">Spending approval</span><span class=\"fc-choices\"><span class=\"fc-choice on\"><i class=\"on\"></i><span>Already delegated</span></span><span class=\"fc-choice\"><i class=\"\"></i><span>Delegated within limits</span></span><span class=\"fc-choice\"><i class=\"\"></i><span>Founder only</span></span></span></span><span class=\"fc-q fc-ask\"><span class=\"fc-label\" data-cl-n=\"2\">Largest customer relationship</span><span class=\"fc-choices\"><span class=\"fc-choice on\"><i class=\"on\"></i><span>Held by a manager</span></span><span class=\"fc-choice\"><i class=\"\"></i><span>Shared with a manager</span></span><span class=\"fc-choice\"><i class=\"\"></i><span>Founder only</span></span></span></span><span class=\"fc-q fc-ask\"><span class=\"fc-label\" data-cl-n=\"3\">New sales during an absence</span><span class=\"fc-choices\"><span class=\"fc-choice on\"><i class=\"on\"></i><span>Continue as normal</span></span><span class=\"fc-choice\"><i class=\"\"></i><span>Slow down</span></span><span class=\"fc-choice\"><i class=\"\"></i><span>Stop</span></span></span></span><span class=\"fc-h fc-h2 fc-q fc-o\">Knowledge transfer</span><span class=\"fc-q fc-o fc-ask\"><span class=\"fc-label\" data-cl-n=\"4\">Process documentation</span><span class=\"fc-choices\"><span class=\"fc-choice on\"><i class=\"on\"></i><span>Complete and in use</span></span><span class=\"fc-choice\"><i class=\"\"></i><span>Partial</span></span><span class=\"fc-choice\"><i class=\"\"></i><span>None</span></span></span></span></span></span><span class=\"fc-nav\"><span class=\"fc-btn\"><span class=\"fc-o\">View dependency score</span><span class=\"fc-m\">Next</span></span></span></span></span>",
+    "card": "<span class=\"fc\" data-s=\"daylight\" aria-hidden=\"true\"><span class=\"fc-in\"><span class=\"fc-bar fc-m\" style=\"--n:3\"><i></i></span><span class=\"fc-head\"><span class=\"fc-h fc-h1\">Founder dependency scorecard</span></span><span class=\"fc-h fc-name fc-m\"><span>Continuity</span><span>1 / 3</span></span><span class=\"fc-k fc-k-quiz\"><span class=\"fc-qs\"><span class=\"fc-q fc-ask\"><span class=\"fc-label\" data-cl-n=\"1\">Spending approval</span><span class=\"fc-choices\"><span class=\"fc-choice on\"><i class=\"on\"></i><span>Already delegated</span></span><span class=\"fc-choice\"><i class=\"\"></i><span>Delegated within limits</span></span><span class=\"fc-choice\"><i class=\"\"></i><span>Founder only</span></span></span></span><span class=\"fc-q fc-ask\"><span class=\"fc-label\" data-cl-n=\"2\">Largest customer relationship</span><span class=\"fc-choices\"><span class=\"fc-choice on\"><i class=\"on\"></i><span>Held by a manager</span></span><span class=\"fc-choice\"><i class=\"\"></i><span>Shared with a manager</span></span><span class=\"fc-choice\"><i class=\"\"></i><span>Founder only</span></span></span></span><span class=\"fc-q fc-ask\"><span class=\"fc-label\" data-cl-n=\"3\">New sales during an absence</span><span class=\"fc-choices\"><span class=\"fc-choice on\"><i class=\"on\"></i><span>Continue as normal</span></span><span class=\"fc-choice\"><i class=\"\"></i><span>Slow down</span></span><span class=\"fc-choice\"><i class=\"\"></i><span>Stop</span></span></span></span><span class=\"fc-h fc-h2 fc-q fc-o\">Knowledge transfer</span><span class=\"fc-q fc-o fc-ask\"><span class=\"fc-label\" data-cl-n=\"4\">Process documentation</span><span class=\"fc-choices\"><span class=\"fc-choice on\"><i class=\"on\"></i><span>Complete and in use</span></span><span class=\"fc-choice\"><i class=\"\"></i><span>Partial</span></span><span class=\"fc-choice\"><i class=\"\"></i><span>None</span></span></span></span></span></span><span class=\"fc-nav\"><span class=\"fc-btn\"><span class=\"fc-o\">View dependency score</span><span class=\"fc-m\">Next</span></span></span></span></span>",
     "trigger": true
    },
    "days": 8,
@@ -5032,6 +5461,7 @@
    "line": "A summary to forward, answers to usual concerns and a polite close",
    "clients": true,
    "product": false,
+   "address": null,
    "starts": [
     {
      "kind": "list",
@@ -5131,6 +5561,7 @@
    "line": "A personal note, a useful checklist and a referral request, over four months",
    "clients": true,
    "product": false,
+   "address": null,
    "starts": [
     {
      "kind": "list",
@@ -5429,6 +5860,7 @@
    "line": "The switch week by week, a provider checklist and a planning call",
    "clients": false,
    "product": false,
+   "address": null,
    "starts": [
     {
      "kind": "form"
@@ -5483,7 +5915,7 @@
     "name": "Managed IT transition inquiry",
     "blurb": "Plan a move from another IT provider by service rating and contract date.",
     "featured": false,
-    "theme": "orbit",
+    "theme": "axis",
     "phi": false,
     "internal": false,
     "held": false,
@@ -5759,7 +6191,7 @@
     },
     "count": 3,
     "kind": "ratings",
-    "card": "<span class=\"fc\" data-s=\"orbit\" aria-hidden=\"true\"><span class=\"fc-in\"><span class=\"fc-bar fc-m\" style=\"--n:3\"><i></i></span><span class=\"fc-head\"><span class=\"fc-h fc-h1\">Managed IT transition inquiry</span></span><span class=\"fc-h fc-name fc-m\"><span>Current provider</span><span>1 / 3</span></span><span class=\"fc-k fc-k-ratings\"><span class=\"fc-qs\"><span class=\"fc-q fc-beside\"><span class=\"fc-label\">Response time<i>*</i></span><span class=\"fc-stars\"><i class=\"on\">★</i><i class=\"on\">★</i><i class=\"on\">★</i><i class=\"on\">★</i><i>★</i></span></span><span class=\"fc-q fc-beside\"><span class=\"fc-label\">First-time resolution<i>*</i></span><span class=\"fc-stars\"><i class=\"on\">★</i><i class=\"on\">★</i><i class=\"on\">★</i><i class=\"on\">★</i><i>★</i></span></span><span class=\"fc-q fc-beside\"><span class=\"fc-label\">Communication<i>*</i></span><span class=\"fc-stars\"><i class=\"on\">★</i><i class=\"on\">★</i><i class=\"on\">★</i><i class=\"on\">★</i><i>★</i></span></span><span class=\"fc-q\"><span class=\"fc-label\">Primary reason for the change<i>*</i></span><span class=\"fc-choices\"><span class=\"fc-choice on\"><i class=\"on\"></i><span>Slow response</span></span><span class=\"fc-choice\"><i class=\"\"></i><span>Extended outage</span></span><span class=\"fc-choice\"><i class=\"\"></i><span>Security concerns</span></span><span class=\"fc-choice\"><i class=\"\"></i><span>Unexpected costs</span></span></span></span></span></span><span class=\"fc-nav\"><span class=\"fc-btn\"><span class=\"fc-o\">Request transition plan</span><span class=\"fc-m\">Next</span></span></span></span></span>",
+    "card": "<span class=\"fc\" data-s=\"axis\" aria-hidden=\"true\"><span class=\"fc-in\"><span class=\"fc-bar fc-m\" style=\"--n:3\"><i></i></span><span class=\"fc-head\"><span class=\"fc-h fc-h1\">Managed IT transition inquiry</span></span><span class=\"fc-h fc-name fc-m\"><span>Current provider</span><span>1 / 3</span></span><span class=\"fc-k fc-k-ratings\"><span class=\"fc-qs\"><span class=\"fc-q fc-beside\"><span class=\"fc-label\">Response time<i>*</i></span><span class=\"fc-stars\"><i class=\"on\">★</i><i class=\"on\">★</i><i class=\"on\">★</i><i class=\"on\">★</i><i>★</i></span></span><span class=\"fc-q fc-beside\"><span class=\"fc-label\">First-time resolution<i>*</i></span><span class=\"fc-stars\"><i class=\"on\">★</i><i class=\"on\">★</i><i class=\"on\">★</i><i class=\"on\">★</i><i>★</i></span></span><span class=\"fc-q fc-beside\"><span class=\"fc-label\">Communication<i>*</i></span><span class=\"fc-stars\"><i class=\"on\">★</i><i class=\"on\">★</i><i class=\"on\">★</i><i class=\"on\">★</i><i>★</i></span></span><span class=\"fc-q\"><span class=\"fc-label\">Primary reason for the change<i>*</i></span><span class=\"fc-choices\"><span class=\"fc-choice on\"><i class=\"on\"></i><span>Slow response</span></span><span class=\"fc-choice\"><i class=\"\"></i><span>Extended outage</span></span><span class=\"fc-choice\"><i class=\"\"></i><span>Security concerns</span></span><span class=\"fc-choice\"><i class=\"\"></i><span>Unexpected costs</span></span></span></span></span></span><span class=\"fc-nav\"><span class=\"fc-btn\"><span class=\"fc-o\">Request transition plan</span><span class=\"fc-m\">Next</span></span></span></span></span>",
     "trigger": true
    },
    "days": 9,
@@ -5813,6 +6245,7 @@
    "line": "The path to a report, the first gaps to check and a readiness review",
    "clients": false,
    "product": false,
+   "address": null,
    "starts": [
     {
      "kind": "form"
@@ -5867,7 +6300,7 @@
     "name": "SOC 2 preparation inquiry",
     "blurb": "Plan SOC 2 readiness by deadline, report type and current progress.",
     "featured": false,
-    "theme": "workbench",
+    "theme": "strata",
     "phi": false,
     "internal": false,
     "held": false,
@@ -6163,7 +6596,7 @@
     },
     "count": 3,
     "kind": "checklist",
-    "card": "<span class=\"fc\" data-s=\"workbench\" aria-hidden=\"true\"><span class=\"fc-in\"><span class=\"fc-bar fc-m\" style=\"--n:3\"><i></i></span><span class=\"fc-head\"><span class=\"fc-h fc-h1\">SOC 2 preparation inquiry</span></span><span class=\"fc-h fc-name fc-m\"><span>Audit requirements</span><span>1 / 3</span></span><span class=\"fc-k fc-k-checklist\"><span class=\"fc-qs\"><span class=\"fc-q\"><span class=\"fc-label\">Customer or contract requiring the report<i>*</i></span><span class=\"fc-field\"></span></span><span class=\"fc-q fc-half\"><span class=\"fc-label\">Report due date<i>*</i></span><span class=\"fc-field\"></span></span><span class=\"fc-q fc-half\"><span class=\"fc-label\">Report type<i>*</i></span><span class=\"fc-choices\"><span class=\"fc-choice on\"><i class=\"on\"></i><span>Type 1</span></span><span class=\"fc-choice\"><i class=\"\"></i><span>Type 2</span></span><span class=\"fc-choice\"><i class=\"\"></i><span>Undecided</span></span></span></span><span class=\"fc-q\"><span class=\"fc-label\">Previous audits<i>*</i></span><span class=\"fc-choices\"><span class=\"fc-choice on\"><i class=\"on\"></i><span>None</span></span><span class=\"fc-choice\"><i class=\"\"></i><span>ISO 27001</span></span><span class=\"fc-choice\"><i class=\"\"></i><span>SOC 2, expired</span></span><span class=\"fc-choice\"><i class=\"\"></i><span>Other</span></span></span></span></span></span><span class=\"fc-nav\"><span class=\"fc-btn\"><span class=\"fc-o\">Request readiness plan</span><span class=\"fc-m\">Next</span></span></span></span></span>",
+    "card": "<span class=\"fc\" data-s=\"strata\" aria-hidden=\"true\"><span class=\"fc-in\"><span class=\"fc-bar fc-m\" style=\"--n:3\"><i></i></span><span class=\"fc-head\"><span class=\"fc-h fc-h1\">SOC 2 preparation inquiry</span></span><span class=\"fc-h fc-name fc-m\"><span>Audit requirements</span><span>1 / 3</span></span><span class=\"fc-k fc-k-checklist\"><span class=\"fc-qs\"><span class=\"fc-q\"><span class=\"fc-label\">Customer or contract requiring the report<i>*</i></span><span class=\"fc-field\"></span></span><span class=\"fc-q fc-half\"><span class=\"fc-label\">Report due date<i>*</i></span><span class=\"fc-field\"></span></span><span class=\"fc-q fc-half\"><span class=\"fc-label\">Report type<i>*</i></span><span class=\"fc-choices\"><span class=\"fc-choice on\"><i class=\"on\"></i><span>Type 1</span></span><span class=\"fc-choice\"><i class=\"\"></i><span>Type 2</span></span><span class=\"fc-choice\"><i class=\"\"></i><span>Undecided</span></span></span></span><span class=\"fc-q\"><span class=\"fc-label\">Previous audits<i>*</i></span><span class=\"fc-choices\"><span class=\"fc-choice on\"><i class=\"on\"></i><span>None</span></span><span class=\"fc-choice\"><i class=\"\"></i><span>ISO 27001</span></span><span class=\"fc-choice\"><i class=\"\"></i><span>SOC 2, expired</span></span><span class=\"fc-choice\"><i class=\"\"></i><span>Other</span></span></span></span></span></span><span class=\"fc-nav\"><span class=\"fc-btn\"><span class=\"fc-o\">Request readiness plan</span><span class=\"fc-m\">Next</span></span></span></span></span>",
     "trigger": true
    },
    "days": 8,
@@ -6217,6 +6650,7 @@
    "line": "The cost explained, three causes to rule out and a recovery review",
    "clients": false,
    "product": false,
+   "address": null,
    "starts": [
     {
      "kind": "form"
@@ -6271,7 +6705,7 @@
     "name": "Downtime cost calculator",
     "blurb": "Calculate the cost of an outage by hour, incident and year.",
     "featured": false,
-    "theme": "ember",
+    "theme": "cropmark",
     "phi": false,
     "internal": false,
     "held": false,
@@ -6576,7 +7010,7 @@
     },
     "count": 2,
     "kind": "calculator",
-    "card": "<span class=\"fc\" data-s=\"ember\" aria-hidden=\"true\"><span class=\"fc-in\"><span class=\"fc-bar fc-m\" style=\"--n:2\"><i></i></span><span class=\"fc-head\"><span class=\"fc-h fc-h1\">Downtime cost calculator</span></span><span class=\"fc-h fc-name fc-m\"><span>Outage impact</span><span>1 / 2</span></span><span class=\"fc-price\"><span><span>Cost per hour</span><b>$3,900</b></span><span><span>Cost per outage</span><b>$19,500</b></span></span><span class=\"fc-k fc-k-calculator\"><span class=\"fc-qs\"><span class=\"fc-q\"><span class=\"fc-slide\"><span class=\"fc-label\">Employees affected<i>*</i></span><b>100 people</b></span><span class=\"fc-line\" style=\"--b:50%\"><i></i></span><span class=\"fc-ends\"><span>5</span><span>195</span></span></span><span class=\"fc-q\"><span class=\"fc-slide\"><span class=\"fc-label\">Hourly cost per employee<i>*</i></span><b>$65</b></span><span class=\"fc-line\" style=\"--b:50%\"><i></i></span><span class=\"fc-ends\"><span>$15</span><span>$115</span></span></span><span class=\"fc-q\"><span class=\"fc-slide\"><span class=\"fc-label\">Productivity loss<i>*</i></span><b>60%</b></span><span class=\"fc-line\" style=\"--b:50%\"><i></i></span><span class=\"fc-ends\"><span>10</span><span>100</span></span></span><span class=\"fc-q\"><span class=\"fc-label\">Revenue lost per hour</span><span class=\"fc-field\"></span></span><span class=\"fc-q\"><span class=\"fc-slide\"><span class=\"fc-label\">Outage duration<i>*</i></span><b>5 hours</b></span><span class=\"fc-line\" style=\"--b:50%\"><i></i></span><span class=\"fc-ends\"><span>1</span><span>9</span></span></span></span></span><span class=\"fc-nav\"><span class=\"fc-btn\"><span class=\"fc-o\">Request prevention plan</span><span class=\"fc-m\">Next</span></span></span></span></span>",
+    "card": "<span class=\"fc\" data-s=\"cropmark\" aria-hidden=\"true\"><span class=\"fc-in\"><span class=\"fc-bar fc-m\" style=\"--n:2\"><i></i></span><span class=\"fc-head\"><span class=\"fc-h fc-h1\">Downtime cost calculator</span></span><span class=\"fc-h fc-name fc-m\"><span>Outage impact</span><span>1 / 2</span></span><span class=\"fc-price\"><span><span>Cost per hour</span><b>$3,900</b></span><span><span>Cost per outage</span><b>$19,500</b></span></span><span class=\"fc-k fc-k-calculator\"><span class=\"fc-qs\"><span class=\"fc-q\"><span class=\"fc-slide\"><span class=\"fc-label\">Employees affected<i>*</i></span><b>100 people</b></span><span class=\"fc-line\" style=\"--b:50%\"><i></i></span><span class=\"fc-ends\"><span>5</span><span>195</span></span></span><span class=\"fc-q\"><span class=\"fc-slide\"><span class=\"fc-label\">Hourly cost per employee<i>*</i></span><b>$65</b></span><span class=\"fc-line\" style=\"--b:50%\"><i></i></span><span class=\"fc-ends\"><span>$15</span><span>$115</span></span></span><span class=\"fc-q\"><span class=\"fc-slide\"><span class=\"fc-label\">Productivity loss<i>*</i></span><b>60%</b></span><span class=\"fc-line\" style=\"--b:50%\"><i></i></span><span class=\"fc-ends\"><span>10</span><span>100</span></span></span><span class=\"fc-q\"><span class=\"fc-label\">Revenue lost per hour</span><span class=\"fc-field\"></span></span><span class=\"fc-q\"><span class=\"fc-slide\"><span class=\"fc-label\">Outage duration<i>*</i></span><b>5 hours</b></span><span class=\"fc-line\" style=\"--b:50%\"><i></i></span><span class=\"fc-ends\"><span>1</span><span>9</span></span></span></span></span><span class=\"fc-nav\"><span class=\"fc-btn\"><span class=\"fc-o\">Request prevention plan</span><span class=\"fc-m\">Next</span></span></span></span></span>",
     "trigger": true
    },
    "days": 6,
@@ -6630,6 +7064,7 @@
    "line": "Complete drawings, quality documents, a quote review and the first order",
    "clients": false,
    "product": false,
+   "address": null,
    "starts": [
     {
      "kind": "form"
@@ -6952,12 +7387,764 @@
    ]
   },
   {
+   "key": "placement-check-ins",
+   "name": "Placement check-ins",
+   "who": "Recruiting firms",
+   "line": "Help in the first week, a check at 30 days and the next role at 90",
+   "clients": true,
+   "product": false,
+   "address": null,
+   "starts": [
+    {
+     "kind": "list",
+     "name": "New placements"
+    },
+    {
+     "kind": "event",
+     "name": "placement.started"
+    }
+   ],
+   "stops": [],
+   "style": {
+    "id": "canopy",
+    "name": "Canopy",
+    "accent": "#0a3034",
+    "soft": "#e6f7ec"
+   },
+   "others": [
+    {
+     "id": "ultraviolet",
+     "name": "Ultraviolet",
+     "accent": "#5318eb",
+     "soft": "#ece5fe"
+    },
+    {
+     "id": "ember",
+     "name": "Ember",
+     "accent": "#e03a00",
+     "soft": "#fff1ec"
+    },
+    {
+     "id": "corporate",
+     "name": "Corporate",
+     "accent": "#1f3f6e",
+     "soft": "#f3f6fa"
+    },
+    {
+     "id": "citron",
+     "name": "Citron",
+     "accent": "#e4f222",
+     "soft": "#f8fbcf"
+    }
+   ],
+   "alert": "New placement: the 90-day check-ins have started",
+   "sender": "Acme Talent",
+   "form": null,
+   "days": 88,
+   "moments": [
+    {
+     "day": 0,
+     "kind": "alert",
+     "label": "Team alert"
+    },
+    {
+     "day": 0,
+     "kind": "mail",
+     "label": "Your new hire's first week",
+     "email": 0
+    },
+    {
+     "day": 28,
+     "kind": "mail",
+     "label": "One month in: a 15-minute check",
+     "email": 1
+    },
+    {
+     "day": 58,
+     "kind": "mail",
+     "label": "Two months in: goals for the next quarter",
+     "email": 2
+    },
+    {
+     "day": 88,
+     "kind": "alert",
+     "label": "Team alert"
+    },
+    {
+     "day": 88,
+     "kind": "mail",
+     "label": "Three months in, and your next role",
+     "email": 3
+    }
+   ],
+   "emails": [
+    {
+     "subject": "Your new hire's first week",
+     "preheader": "Five small things that make a good start, and who to call.",
+     "to": "calendar"
+    },
+    {
+     "subject": "One month in: a 15-minute check",
+     "preheader": "Small worries are easy to settle now, and hard to settle later.",
+     "to": "calendar"
+    },
+    {
+     "subject": "Two months in: goals for the next quarter",
+     "preheader": "Four points for a conversation the two of you can have alone.",
+     "to": "calendar"
+    },
+    {
+     "subject": "Three months in, and your next role",
+     "preheader": "A short look back, and what your team needs next.",
+     "to": "calendar"
+    }
+   ]
+  },
+  {
+   "key": "webinar-to-meeting",
+   "name": "Webinar sign-up to meeting",
+   "who": "Any B2B team",
+   "line": "The confirmation, a reminder the day before, the recording and a next step",
+   "clients": false,
+   "product": true,
+   "address": "Webinar",
+   "starts": [
+    {
+     "kind": "form"
+    }
+   ],
+   "stops": [
+    "booked"
+   ],
+   "style": {
+    "id": "glacier",
+    "name": "Glacier",
+    "accent": "#14191e",
+    "soft": "#e6fbfd"
+   },
+   "others": [
+    {
+     "id": "meadow",
+     "name": "Meadow",
+     "accent": "#035d44",
+     "soft": "#e4f3ea"
+    },
+    {
+     "id": "ember",
+     "name": "Ember",
+     "accent": "#e03a00",
+     "soft": "#fff1ec"
+    },
+    {
+     "id": "corporate",
+     "name": "Corporate",
+     "accent": "#1f3f6e",
+     "soft": "#f3f6fa"
+    },
+    {
+     "id": "citron",
+     "name": "Citron",
+     "accent": "#e4f222",
+     "soft": "#f8fbcf"
+    }
+   ],
+   "alert": "New webinar sign-up",
+   "sender": "Acme",
+   "form": {
+    "id": "saas.product-webinar",
+    "slug": "saas-product-webinar",
+    "industry": "saas",
+    "industryLabel": "SaaS and software",
+    "tags": [
+     "registration",
+     "lead"
+    ],
+    "name": "Product webinar registration",
+    "blurb": "Let registrants rank webinar topics and submit questions in advance.",
+    "featured": false,
+    "theme": "lilac",
+    "phi": false,
+    "internal": false,
+    "held": false,
+    "next": null,
+    "news": true,
+    "categories": [
+     "webinar",
+     "lead-generation"
+    ],
+    "families": [
+     "events",
+     "leads"
+    ],
+    "industries": [
+     "saas"
+    ],
+    "subs": [],
+    "teams": [
+     "marketing",
+     "product"
+    ],
+    "features": [
+     "ranking"
+    ],
+    "length": "short",
+    "does": [
+     "follow-up"
+    ],
+    "seconds": 78,
+    "added": "2026-11-03",
+    "schema": {
+     "v": 1,
+     "title": "Product webinar registration",
+     "pages": [
+      {
+       "fields": [
+        {
+         "key": "please_rank_the_topics_you",
+         "kind": "ranking",
+         "label": "Please rank the topics you would like us to cover",
+         "options": [
+          "New features",
+          "Setup tips",
+          "Integrations",
+          "Reporting",
+          "Plans and pricing"
+         ],
+         "required": true
+        },
+        {
+         "key": "how_familiar_are_you_with",
+         "kind": "slider",
+         "label": "How familiar are you with the product?",
+         "min": 0,
+         "max": 10,
+         "required": true,
+         "help": "0 means new to the product, 10 means daily use."
+        },
+        {
+         "key": "your_question_for_the_live",
+         "kind": "long_text",
+         "label": "Your question for the live Q&A"
+        },
+        {
+         "key": "are_you_a_current_customer",
+         "kind": "single",
+         "label": "Are you a current customer?",
+         "options": [
+          "Yes, current customer",
+          "Currently on a trial",
+          "Not yet a customer"
+         ],
+         "required": true,
+         "map": "f.customer_status"
+        },
+        {
+         "key": "send_me_the_recording_if",
+         "kind": "yes_no",
+         "label": "Send me the recording if I am unable to attend"
+        },
+        {
+         "key": "name",
+         "kind": "name",
+         "label": "Name",
+         "required": true,
+         "map": "name"
+        },
+        {
+         "key": "email",
+         "kind": "email",
+         "label": "Work email",
+         "required": true,
+         "map": "email"
+        },
+        {
+         "key": "company",
+         "kind": "short_text",
+         "label": "Company",
+         "map": "company",
+         "required": true
+        }
+       ]
+      }
+     ],
+     "submit": "Register",
+     "end": {
+      "title": "Your registration is complete",
+      "text": "The link and a calendar invitation will be sent to your email."
+     }
+    },
+    "pages": "one",
+    "alt": {
+     "v": 1,
+     "title": "Product webinar registration",
+     "pages": [
+      {
+       "title": "The webinar",
+       "fields": [
+        {
+         "key": "please_rank_the_topics_you",
+         "kind": "ranking",
+         "label": "Please rank the topics you would like us to cover",
+         "options": [
+          "New features",
+          "Setup tips",
+          "Integrations",
+          "Reporting",
+          "Plans and pricing"
+         ],
+         "required": true
+        },
+        {
+         "key": "how_familiar_are_you_with",
+         "kind": "slider",
+         "label": "How familiar are you with the product?",
+         "min": 0,
+         "max": 10,
+         "required": true,
+         "help": "0 means new to the product, 10 means daily use."
+        },
+        {
+         "key": "your_question_for_the_live",
+         "kind": "long_text",
+         "label": "Your question for the live Q&A"
+        }
+       ]
+      },
+      {
+       "title": "Your seat",
+       "fields": [
+        {
+         "key": "are_you_a_current_customer",
+         "kind": "single",
+         "label": "Are you a current customer?",
+         "options": [
+          "Yes, current customer",
+          "Currently on a trial",
+          "Not yet a customer"
+         ],
+         "required": true,
+         "map": "f.customer_status"
+        },
+        {
+         "key": "send_me_the_recording_if",
+         "kind": "yes_no",
+         "label": "Send me the recording if I am unable to attend"
+        },
+        {
+         "key": "name",
+         "kind": "name",
+         "label": "Name",
+         "required": true,
+         "map": "name"
+        },
+        {
+         "key": "email",
+         "kind": "email",
+         "label": "Work email",
+         "required": true,
+         "map": "email"
+        },
+        {
+         "key": "company",
+         "kind": "short_text",
+         "label": "Company",
+         "map": "company",
+         "required": true
+        }
+       ]
+      }
+     ],
+     "submit": "Register",
+     "end": {
+      "title": "Your registration is complete",
+      "text": "The link and a calendar invitation will be sent to your email."
+     }
+    },
+    "count": 2,
+    "kind": "sliders",
+    "card": "<span class=\"fc\" data-s=\"lilac\" aria-hidden=\"true\"><span class=\"fc-in\"><span class=\"fc-bar fc-m\" style=\"--n:2\"><i></i></span><span class=\"fc-head\"><span class=\"fc-h fc-h1\">Product webinar registration</span></span><span class=\"fc-h fc-name fc-m\"><span>The webinar</span><span>1 / 2</span></span><span class=\"fc-k fc-k-sliders\"><span class=\"fc-qs\"><span class=\"fc-q\"><span class=\"fc-label\">Please rank the topics you would like us to cover<i>*</i></span><span class=\"fc-choices\"><span class=\"fc-rank\"><b>1</b><span>New features</span><span>↑</span><span>↓</span></span><span class=\"fc-rank\"><b>2</b><span>Setup tips</span><span>↑</span><span>↓</span></span><span class=\"fc-rank\"><b>3</b><span>Integrations</span><span>↑</span><span>↓</span></span><span class=\"fc-rank\"><b>4</b><span>Reporting</span><span>↑</span><span>↓</span></span></span></span><span class=\"fc-q\"><span class=\"fc-slide\"><span class=\"fc-label\">How familiar are you with the product?<i>*</i></span><b>5</b></span><span class=\"fc-line\" style=\"--b:50%\"><i></i></span><span class=\"fc-ends\"><span>0</span><span>10</span></span></span><span class=\"fc-q\"><span class=\"fc-label\">Your question for the live Q&amp;A</span><span class=\"fc-field fc-tall\"></span></span><span class=\"fc-q fc-o\"><span class=\"fc-label\">Are you a current customer?<i>*</i></span><span class=\"fc-choices\"><span class=\"fc-choice on\"><i class=\"on\"></i><span>Yes, current customer</span></span><span class=\"fc-choice\"><i class=\"\"></i><span>Currently on a trial</span></span><span class=\"fc-choice\"><i class=\"\"></i><span>Not yet a customer</span></span></span></span><span class=\"fc-q fc-o\"><span class=\"fc-label\">Send me the recording if I am unable to attend</span><span class=\"fc-choices\"><span class=\"fc-choice on\"><i class=\"on\"></i><span>Yes</span></span><span class=\"fc-choice\"><i class=\"\"></i><span>No</span></span></span></span></span></span><span class=\"fc-nav\"><span class=\"fc-btn\"><span class=\"fc-o\">Register</span><span class=\"fc-m\">Next</span></span></span></span></span>",
+    "trigger": true
+   },
+   "days": 12,
+   "moments": [
+    {
+     "day": 0,
+     "kind": "alert",
+     "label": "Lead alert"
+    },
+    {
+     "day": 0,
+     "kind": "mail",
+     "label": "Your place at the webinar is confirmed",
+     "email": 0
+    },
+    {
+     "day": 6,
+     "when": "1 day before",
+     "kind": "mail",
+     "label": "Tomorrow: your webinar, and how to join",
+     "email": 1
+    },
+    {
+     "day": 8,
+     "when": "1 day after",
+     "kind": "mail",
+     "label": "The recording, and three points to keep",
+     "email": 2
+    },
+    {
+     "day": 12,
+     "when": "5 days after",
+     "kind": "mail",
+     "label": "Three steps to use what you saw",
+     "some": true,
+     "email": 4
+    },
+    {
+     "day": 12,
+     "when": "5 days after",
+     "kind": "mail",
+     "label": "Your own numbers, in 30 minutes",
+     "some": true,
+     "email": 3
+    }
+   ],
+   "emails": [
+    {
+     "subject": "Your place at the webinar is confirmed",
+     "preheader": "The date, the time and the link you'll use on the day.",
+     "to": "product"
+    },
+    {
+     "subject": "Tomorrow: your webinar, and how to join",
+     "preheader": "The link, the time and what the session covers.",
+     "to": "product"
+    },
+    {
+     "subject": "The recording, and three points to keep",
+     "preheader": "For anyone who couldn't join, and for the colleagues who should see it.",
+     "to": "calendar"
+    },
+    {
+     "subject": "Your own numbers, in 30 minutes",
+     "preheader": "A webinar has to suit everyone. This session is only for you.",
+     "to": "calendar"
+    },
+    {
+     "subject": "Three steps to use what you saw",
+     "preheader": "A small start this week, and help if you'd like it.",
+     "to": "calendar"
+    }
+   ]
+  },
+  {
+   "key": "guide-to-call",
+   "name": "Guide download to first call",
+   "who": "Any B2B team",
+   "line": "The guide at once, a way to use it, then help that fits what they chose to read",
+   "clients": false,
+   "product": true,
+   "address": "Guide",
+   "starts": [
+    {
+     "kind": "form"
+    }
+   ],
+   "stops": [
+    "booked"
+   ],
+   "style": {
+    "id": "sundown",
+    "name": "Sundown",
+    "accent": "#21201c",
+    "soft": "#fdf1e4"
+   },
+   "others": [
+    {
+     "id": "ultraviolet",
+     "name": "Ultraviolet",
+     "accent": "#5318eb",
+     "soft": "#ece5fe"
+    },
+    {
+     "id": "meadow",
+     "name": "Meadow",
+     "accent": "#035d44",
+     "soft": "#e4f3ea"
+    },
+    {
+     "id": "corporate",
+     "name": "Corporate",
+     "accent": "#1f3f6e",
+     "soft": "#f3f6fa"
+    },
+    {
+     "id": "citron",
+     "name": "Citron",
+     "accent": "#e4f222",
+     "soft": "#f8fbcf"
+    }
+   ],
+   "alert": "New guide download",
+   "sender": "Acme",
+   "form": {
+    "id": "general.content-download",
+    "slug": "general-content-download",
+    "industry": "general",
+    "industryLabel": "All industries",
+    "tags": [
+     "lead"
+    ],
+    "name": "Content download",
+    "blurb": "Let visitors request a guide by completing a few short sentences.",
+    "featured": false,
+    "theme": "risograph",
+    "phi": false,
+    "internal": false,
+    "held": false,
+    "next": null,
+    "news": true,
+    "categories": [
+     "content-download",
+     "lead-generation"
+    ],
+    "families": [
+     "leads"
+    ],
+    "industries": [
+     "general"
+    ],
+    "subs": [],
+    "teams": [
+     "marketing"
+    ],
+    "features": [],
+    "length": "quick",
+    "does": [
+     "follow-up"
+    ],
+    "seconds": 30,
+    "added": "",
+    "schema": {
+     "v": 1,
+     "title": "Content download",
+     "pages": [
+      {
+       "fields": [
+        {
+         "key": "guide",
+         "kind": "dropdown",
+         "label": "Guide",
+         "options": [
+          "the starter guide",
+          "the buyer's checklist",
+          "the pricing report",
+          "the case studies"
+         ],
+         "required": true,
+         "placeholder": "which guide"
+        },
+        {
+         "key": "role",
+         "kind": "dropdown",
+         "label": "Your role",
+         "options": [
+          "a founder",
+          "a marketer",
+          "in sales",
+          "in operations",
+          "a student"
+         ],
+         "placeholder": "your role"
+        },
+        {
+         "key": "name",
+         "kind": "name",
+         "label": "Name",
+         "required": true,
+         "map": "name"
+        },
+        {
+         "key": "company",
+         "kind": "short_text",
+         "label": "Company",
+         "map": "company"
+        },
+        {
+         "key": "email",
+         "kind": "email",
+         "label": "Work email",
+         "required": true,
+         "map": "email"
+        }
+       ]
+      }
+     ],
+     "submit": "Request guide",
+     "end": {
+      "title": "Your guide is on its way",
+      "text": "Please check your inbox in the next few minutes."
+     },
+     "say": [
+      "Please send me {guide}.",
+      "My name is {name}, and I am {role} at {company}.",
+      "My email address is {email}."
+     ]
+    },
+    "pages": "one",
+    "alt": {
+     "v": 1,
+     "title": "Content download",
+     "pages": [
+      {
+       "title": "The guide",
+       "fields": [
+        {
+         "key": "guide",
+         "kind": "dropdown",
+         "label": "Guide",
+         "options": [
+          "the starter guide",
+          "the buyer's checklist",
+          "the pricing report",
+          "the case studies"
+         ],
+         "required": true,
+         "placeholder": "which guide"
+        },
+        {
+         "key": "role",
+         "kind": "dropdown",
+         "label": "Your role",
+         "options": [
+          "a founder",
+          "a marketer",
+          "in sales",
+          "in operations",
+          "a student"
+         ],
+         "placeholder": "your role"
+        }
+       ]
+      },
+      {
+       "title": "Contact information",
+       "fields": [
+        {
+         "key": "name",
+         "kind": "name",
+         "label": "Name",
+         "required": true,
+         "map": "name"
+        },
+        {
+         "key": "company",
+         "kind": "short_text",
+         "label": "Company",
+         "map": "company"
+        },
+        {
+         "key": "email",
+         "kind": "email",
+         "label": "Work email",
+         "required": true,
+         "map": "email"
+        }
+       ]
+      }
+     ],
+     "submit": "Request guide",
+     "end": {
+      "title": "Your guide is on its way",
+      "text": "Please check your inbox in the next few minutes."
+     },
+     "say": [
+      "Please send me {guide}.",
+      "My name is {name}, and I am {role} at {company}.",
+      "My email address is {email}."
+     ]
+    },
+    "count": 2,
+    "kind": "sentence",
+    "card": "<span class=\"fc\" data-s=\"risograph\" aria-hidden=\"true\"><span class=\"fc-in\"><span class=\"fc-bar fc-m\" style=\"--n:2\"><i></i></span><span class=\"fc-head\"><span class=\"fc-h fc-h1\">Content download</span></span><span class=\"fc-h fc-name fc-m\"><span>The guide</span><span>1 / 2</span></span><span class=\"fc-k fc-k-sentence\"><span class=\"fc-say\"><span class=\"fc-say-line\">Please send me <span class=\"fc-gap\">which guide</span>.</span><span class=\"fc-say-line\">My name is <span class=\"fc-gap\">first name</span> <span class=\"fc-gap\">last name</span>, and I am <span class=\"fc-gap\">your role</span> at <span class=\"fc-gap\">company</span>.</span><span class=\"fc-say-line fc-o\">My email address is <span class=\"fc-gap\">work email</span>.</span></span></span><span class=\"fc-nav\"><span class=\"fc-btn\"><span class=\"fc-o\">Request guide</span><span class=\"fc-m\">Next</span></span></span></span></span>",
+    "trigger": true
+   },
+   "days": 12,
+   "moments": [
+    {
+     "day": 0,
+     "kind": "alert",
+     "label": "Lead alert"
+    },
+    {
+     "day": 0,
+     "kind": "mail",
+     "label": "Your guide is ready",
+     "email": 0
+    },
+    {
+     "day": 3,
+     "kind": "mail",
+     "label": "One idea from the guide, put to use",
+     "email": 1
+    },
+    {
+     "day": 7,
+     "kind": "mail",
+     "label": "Six questions for every supplier you consider",
+     "some": true,
+     "email": 2
+    },
+    {
+     "day": 7,
+     "kind": "mail",
+     "label": "What changed for one of our customers",
+     "some": true,
+     "email": 3
+    },
+    {
+     "day": 12,
+     "kind": "mail",
+     "label": "A first call, if it would help",
+     "email": 4
+    }
+   ],
+   "emails": [
+    {
+     "subject": "Your guide is ready",
+     "preheader": "The link, and the page we'd read first if time is short.",
+     "to": "product"
+    },
+    {
+     "subject": "One idea from the guide, put to use",
+     "preheader": "Three small steps, and no help from us needed.",
+     "to": "calendar"
+    },
+    {
+     "subject": "Six questions for every supplier you consider",
+     "preheader": "Ask us the same ones. They make the prices easier to compare.",
+     "to": "calendar"
+    },
+    {
+     "subject": "What changed for one of our customers",
+     "preheader": "The same subject as your guide, in a real company.",
+     "to": "calendar"
+    },
+    {
+     "subject": "A first call, if it would help",
+     "preheader": "Twenty minutes on your own situation. This is our last email.",
+     "to": "calendar"
+    }
+   ]
+  },
+  {
    "key": "trade-show-leads",
    "name": "Trade show leads",
    "who": "Any B2B team",
    "line": "A same-day note, then a demo for buyers and a guide for everyone else",
    "clients": false,
    "product": false,
+   "address": null,
    "starts": [
     {
      "kind": "form"
@@ -7330,12 +8517,124 @@
    ]
   },
   {
+   "key": "after-sales-call",
+   "name": "After the sales call",
+   "who": "Any B2B team",
+   "line": "The next steps, a summary to forward, two references and an easy way to answer",
+   "clients": true,
+   "product": false,
+   "address": null,
+   "starts": [
+    {
+     "kind": "list",
+     "name": "Sales calls"
+    },
+    {
+     "kind": "event",
+     "name": "call.completed"
+    }
+   ],
+   "stops": [
+    "booked"
+   ],
+   "style": {
+    "id": "meridian",
+    "name": "Meridian",
+    "accent": "#2f44e0",
+    "soft": "#eef0fd"
+   },
+   "others": [
+    {
+     "id": "ultraviolet",
+     "name": "Ultraviolet",
+     "accent": "#5318eb",
+     "soft": "#ece5fe"
+    },
+    {
+     "id": "meadow",
+     "name": "Meadow",
+     "accent": "#035d44",
+     "soft": "#e4f3ea"
+    },
+    {
+     "id": "ember",
+     "name": "Ember",
+     "accent": "#e03a00",
+     "soft": "#fff1ec"
+    },
+    {
+     "id": "citron",
+     "name": "Citron",
+     "accent": "#e4f222",
+     "soft": "#f8fbcf"
+    }
+   ],
+   "alert": "Two weeks since the call and no next meeting: a personal note helps",
+   "sender": "Acme",
+   "form": null,
+   "days": 13,
+   "moments": [
+    {
+     "day": 0,
+     "kind": "mail",
+     "label": "Thank you for your time on the call",
+     "email": 0
+    },
+    {
+     "day": 3,
+     "kind": "mail",
+     "label": "A short summary for colleagues who weren't there",
+     "email": 1
+    },
+    {
+     "day": 7,
+     "kind": "mail",
+     "label": "Two customers you can call",
+     "email": 2
+    },
+    {
+     "day": 13,
+     "kind": "alert",
+     "label": "Team alert"
+    },
+    {
+     "day": 13,
+     "kind": "mail",
+     "label": "Where things stand: one word is enough",
+     "email": 3
+    }
+   ],
+   "emails": [
+    {
+     "subject": "Thank you for your time on the call",
+     "preheader": "What happens next, and a way to reach us in between.",
+     "to": "calendar"
+    },
+    {
+     "subject": "A short summary for colleagues who weren't there",
+     "preheader": "Written to be forwarded, so you don't have to explain it all.",
+     "to": "calendar"
+    },
+    {
+     "subject": "Two customers you can call",
+     "preheader": "They'll tell you what we're like to work with, without us there.",
+     "to": "calendar"
+    },
+    {
+     "subject": "Where things stand: one word is enough",
+     "preheader": "Yes, later or no. Each one helps, and none needs a reason.",
+     "to": "calendar"
+    }
+   ]
+  },
+  {
    "key": "missed-meeting",
    "name": "Missed meeting rebooking",
    "who": "Any B2B team",
    "line": "Three short notes with a new time, ending when one is booked",
    "clients": true,
    "product": false,
+   "address": null,
    "starts": [
     {
      "kind": "list",
@@ -7435,6 +8734,7 @@
    "line": "A thank-you with a short interview, then useful notes at 60 and 120 days",
    "clients": true,
    "product": false,
+   "address": null,
    "starts": [
     {
      "kind": "list",
@@ -7750,6 +9050,117 @@
      "subject": "Your options before the next renewal",
      "preheader": "What's new here, in case the timing is right.",
      "to": "calendar"
+    }
+   ]
+  },
+  {
+   "key": "overdue-invoice",
+   "name": "Overdue invoice",
+   "who": "Any B2B team",
+   "line": "A kind reminder, help with the paperwork, a payment plan and a clear last notice",
+   "clients": true,
+   "product": true,
+   "address": "Payment",
+   "starts": [
+    {
+     "kind": "list",
+     "name": "Overdue invoices"
+    },
+    {
+     "kind": "event",
+     "name": "invoice.overdue"
+    }
+   ],
+   "stops": [
+    "paid"
+   ],
+   "style": {
+    "id": "vault",
+    "name": "Vault",
+    "accent": "#151515",
+    "soft": "#eef6f2"
+   },
+   "others": [
+    {
+     "id": "ultraviolet",
+     "name": "Ultraviolet",
+     "accent": "#5318eb",
+     "soft": "#ece5fe"
+    },
+    {
+     "id": "ember",
+     "name": "Ember",
+     "accent": "#e03a00",
+     "soft": "#fff1ec"
+    },
+    {
+     "id": "corporate",
+     "name": "Corporate",
+     "accent": "#1f3f6e",
+     "soft": "#f3f6fa"
+    },
+    {
+     "id": "citron",
+     "name": "Citron",
+     "accent": "#e4f222",
+     "soft": "#f8fbcf"
+    }
+   ],
+   "alert": "An invoice is two weeks overdue: a phone call helps",
+   "sender": "Acme",
+   "form": null,
+   "days": 21,
+   "moments": [
+    {
+     "day": 0,
+     "kind": "mail",
+     "label": "A reminder: your invoice is past its due date",
+     "email": 0
+    },
+    {
+     "day": 7,
+     "kind": "mail",
+     "label": "Anything missing from your invoice",
+     "email": 1
+    },
+    {
+     "day": 14,
+     "kind": "alert",
+     "label": "Team alert"
+    },
+    {
+     "day": 14,
+     "kind": "mail",
+     "label": "Paying your invoice in parts",
+     "email": 2
+    },
+    {
+     "day": 21,
+     "kind": "mail",
+     "label": "Your open invoice: what happens next",
+     "email": 3
+    }
+   ],
+   "emails": [
+    {
+     "subject": "A reminder: your invoice is past its due date",
+     "preheader": "If it's already on its way, thank you, and please ignore this.",
+     "to": "product"
+    },
+    {
+     "subject": "Anything missing from your invoice",
+     "preheader": "A purchase order, another address or a copy for a colleague.",
+     "to": "calendar"
+    },
+    {
+     "subject": "Paying your invoice in parts",
+     "preheader": "If the timing is hard, we'd rather agree on a plan than guess.",
+     "to": "calendar"
+    },
+    {
+     "subject": "Your open invoice: what happens next",
+     "preheader": "One date, two outcomes and the quickest way to settle it.",
+     "to": "product"
     }
    ]
   }

@@ -36,7 +36,7 @@ Plans are priced by how many emails you send. Forms and social come with every p
 | Thank-you screen with a button to your booking page | Yes | Yes | Yes | Yes | Yes |
 | Save and finish later | Yes | Yes | Yes | Yes | Yes |
 | Where people leave, page by page | Yes | Yes | Yes | Yes | Yes |
-| 78 form styles | Yes | Yes | Yes | Yes | Yes |
+| 108 form styles | Yes | Yes | Yes | Yes | Yes |
 | 1,000 form templates | Yes | Yes | Yes | Yes | Yes |
 | Works on phones and by keyboard | Yes | Yes | Yes | Yes | Yes |
 | e-Signatures | – | Yes | Yes | Yes | Yes |

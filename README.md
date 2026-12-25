@@ -37,7 +37,7 @@ form templates, pricing and questions. The look is calm and light (`BRAND.md`).
 | `email-templates/` | The email template gallery: `/email-templates`, a page per use case, industry and email. Written by `tools/emails.py`. |
 | `workflow-templates/` | The workflow template gallery: `/workflow-templates` and a page per complete workflow. Written by `tools/workflows.py` from `tools/workflows.json` and `assets/workflow-templates/`, both from the app (`scripts/export-workflows.ts`). |
 | `tools/emails.py`, `tools/emails.json`, `assets/email-templates/` | Writes `email-templates/` and its lines in `sitemap.xml`. The words and HTML come from the app (`node scripts/export-emails.ts ../claritia-site`), the card pictures from `tools/email-pictures.js`. |
-| `assets/themes.css`, `assets/form-art/` | The 78 form styles (24 of them B2B) and their drawings. Written by `tools/templates.py` from the app's `src/lib/forms/gallery/themes.ts`. |
+| `assets/themes.css`, `assets/form-art/` | The 108 form styles (54 of them B2B) and their drawings. Written by `tools/templates.py` from the app's `src/lib/forms/gallery/themes.ts`. |
 | `llms.txt`, `pricing.md` | Short guides for AI tools. |
 | `.htaccess` | https and www redirects, the 404 page, app links, cache times. |
 
