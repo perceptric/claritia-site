@@ -1,8 +1,8 @@
 """The sign-in emails Claritia's sign-in service (GoTrue on the VPS, db.tryclaritia.com) sends.
 
 Writes email/auth/<name>.html. The sign-in service loads each one from https://tryclaritia.com/email/auth/<name>.html
-(GOTRUE_MAILER_TEMPLATES_* in its settings), so a push to main updates the emails. Header art: assets/email/, drawn
-from an HTML page and saved at 2x. The {{ .Name }} parts are filled in by the sign-in service when it sends.
+(GOTRUE_MAILER_TEMPLATES_* in its settings), so a push to main updates the emails. Header art: assets/email/, assets/email/auth, drawn
+by tools/auth-pictures.js. The {{ .Name }} parts are filled in by the sign-in service when it sends.
 
 Run: python3 tools/auth_emails.py
 """
@@ -19,53 +19,54 @@ FONT = "Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,
 EMAILS = [
     dict(
         name="confirm-signup", subject="Welcome to Claritia: confirm your email",
-        pre="One click and your Claritia account is ready.",
-        art="welcome", title="Welcome to Claritia",
-        lead='Confirm <b style="color:#171717;font-weight:600">{{ .Email }}</b> and your account is ready. Forms, meetings and email marketing, all in one place.',
+        pre='One click, and your account is ready.',
+        art="welcome.png", title="One click, and you're in",
+        lead='Confirm <b style="color:#171717;font-weight:600">{{ .Email }}</b> and your account is ready. Someone out there is looking for what you do, and this is where they\'ll find you.',
         button="Confirm my email", url="{{ .ConfirmationURL }}", expiry="Works once, for the next hour",
-        code="{{ .Token }}", code_line="Or type this code on the sign-in page:",
-        next=[("Build your first form", "Describe it in a sentence or pick one of 1,000 templates."),
-              ("Connect your calendar", "Google Calendar or Outlook, in one click.")],
-        reason="You got this email because someone signed up for Claritia with this address. If it wasn't you, you can ignore it.",
+        code="{{ .Token }}", code_line='Or type this code on the sign-in page',
+        next=[("Describe your first form", "One sentence, and Tia builds it in your colors."),
+              ("Share the link", "Every submission lands in one place."),
+              ("Turn on a follow-up email", "A thank-you goes out while you do something else.")],
+        reason="You're receiving this email because someone signed up for Claritia with this address. If it wasn't you, you can ignore it.",
     ),
     dict(
         name="magic-link", subject="Your Claritia sign-in link",
-        pre="Tap the button to sign in. No password needed.",
-        art="signin", title="Sign in to Claritia",
-        lead='Here is your sign-in link for <b style="color:#171717;font-weight:600">{{ .Email }}</b>. Tap the button and you\'re in.',
+        pre='Your sign-in link is inside. No password needed.',
+        art="signin.png", title='Come on in',
+        lead='This link signs <b style="color:#171717;font-weight:600">{{ .Email }}</b> in to Claritia, with no password to remember.',
         button="Sign in to Claritia", url="{{ .ConfirmationURL }}", expiry="Works once, for the next hour",
-        code="{{ .Token }}", code_line="Or type this code on the sign-in page:",
-        reason="You got this email because someone asked to sign in to Claritia with this address. If it wasn't you, you can ignore it. Your account is safe.",
+        code="{{ .Token }}", code_line='Or type this code on the sign-in page',
+        reason="You're receiving this email because someone asked to sign in to Claritia with this address. If it wasn't you, you can ignore it. Your account is safe.",
     ),
     dict(
         name="reset-password", subject="Reset your Claritia password",
-        pre="Pick a new password for your Claritia account.",
-        art="reset", title="Pick a new password",
-        lead="Someone asked to reset the password for your Claritia account. Tap the button to choose a new one.",
+        pre='Choose a new password and pick up where you were.',
+        art="reset.png", title='A fresh start for your password',
+        lead="It happens to everyone. Choose a new one, and you're back to your forms and emails in a minute.",
         button="Choose a new password", url="{{ .ConfirmationURL }}", expiry="Works once, for the next hour",
-        reason="If you didn't ask for this, you can ignore this email. Your password stays the same.",
+        reason="You're receiving this email because someone asked to reset this account's password. If it wasn't you, you can ignore it. Your password stays the same.",
     ),
     dict(
         name="invite", subject="You're invited to Claritia",
-        pre="Your team uses Claritia for forms, meetings and email. Join them.",
-        art="invite", title="You're invited to Claritia",
-        lead="Your team uses Claritia to capture leads, book meetings and follow up by email. Accept the invite to join them.",
+        pre="Your team is on Claritia, and they'd like you there.",
+        art="invite.jpg", title='Your team saved you a seat',
+        lead="They use Claritia for their forms, emails and campaigns, and they'd like to do it with you. Accept the invite and you're in the same place, on the same work.",
         button="Accept the invite", url="{{ .ConfirmationURL }}", expiry="Works once, for the next hour",
-        reason="You got this email because a Claritia user invited this address. If you weren't expecting it, you can ignore it.",
+        reason="You're receiving this email because someone on Claritia invited this address. If you weren't expecting it, you can ignore it.",
     ),
     dict(
         name="email-change", subject="Confirm your new email for Claritia",
-        pre="One click to move your Claritia account to a new email.",
-        art="change", title="Confirm your new email",
-        lead='Your Claritia account is moving from <b style="color:#171717;font-weight:600">{{ .Email }}</b> to <b style="color:#171717;font-weight:600">{{ .NewEmail }}</b>. Tap the button to confirm.',
-        button="Confirm new email", url="{{ .ConfirmationURL }}", expiry="Works once, for the next hour",
+        pre='One click, and Claritia writes to your new address.',
+        art="change.png", title='Same account, new address',
+        lead='Your account is moving from <b style="color:#171717;font-weight:600">{{ .Email }}</b> to <b style="color:#171717;font-weight:600">{{ .NewEmail }}</b>. Everything in it comes along.',
+        button='Confirm the new address', url="{{ .ConfirmationURL }}", expiry="Works once, for the next hour",
         reason="If you didn't ask for this change, ignore this email and write to hello@tryclaritia.com. Your account keeps its current email.",
     ),
     dict(
         name="reauthentication", subject="Your Claritia code",
-        pre="Use this code to confirm it's you.",
-        art="code", title="Confirm it's you",
-        lead="Enter this code in Claritia to finish your change.",
+        pre='Six digits to finish your change.',
+        art="code.png", title="One quick check that it's you",
+        lead='Type this code in Claritia to finish your change. It keeps your account yours.',
         code="{{ .Token }}", expiry="Works once, for the next hour",
         reason="If you didn't ask for a code, you can ignore this email. Nothing changes without it.",
     ),
@@ -83,7 +84,7 @@ def button(label, url):
 def code_box(code):
     return f"""<table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%">
                         <tr>
-                          <td align="center" style="padding:18px 12px;border-radius:12px;background:#f2faf6;border:1px solid #c9eadb;font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace;font-size:32px;line-height:36px;font-weight:600;letter-spacing:0.28em;color:#0f0f0f">{code}</td>
+                          <td align="center" style="padding:18px 12px;border-radius:12px;background:#f4f4ef;font-family:{FONT};font-size:34px;line-height:40px;font-weight:600;letter-spacing:0.24em;text-indent:0.24em;color:#0f0f0f">{code}</td>
                         </tr>
                       </table>"""
 
@@ -121,7 +122,7 @@ def fallback(url):
                   </tr>
                   <tr>
                     <td style="padding:16px 28px 22px">
-                      <p style="margin:0 0 4px;font-size:12px;line-height:1.5;color:#737373">Button not working? Paste this link into your browser:</p>
+                      <p style="margin:0 0 4px;font-size:12px;line-height:1.5;color:#737373">If the button doesn't open, paste this link into your browser:</p>
                       <p style="margin:0;font-size:12px;line-height:1.55;color:#a3a3a3;word-break:break-all"><a href="{url}" style="color:#a3a3a3;text-decoration:underline">{url}</a></p>
                     </td>
                   </tr>"""
@@ -166,12 +167,12 @@ def page(e):
                 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
                   <tr>
                     <td style="font-size:0;line-height:0">
-                      <img src="{CDN}/{e["art"]}.png" width="502" alt="" style="display:block;border:0;width:100%;max-width:502px;height:auto;border-radius:12px" />
+                      <img src="{CDN}/auth/{e["art"]}" width="502" alt="" style="display:block;border:0;width:100%;max-width:502px;height:auto;border-radius:12px" />
                     </td>
                   </tr>
                   <tr>
                     <td style="padding:30px 28px 26px">
-                      <h1 style="margin:0 0 10px;font-size:28px;line-height:1.15;font-weight:500;letter-spacing:-0.035em;color:#0f0f0f">{e["title"]}</h1>
+                      <h1 style="margin:0 0 10px;font-size:28px;line-height:1.15;text-wrap:balance;font-weight:500;letter-spacing:-0.035em;color:#0f0f0f">{e["title"]}</h1>
                       <p style="margin:0 0 26px;font-size:15px;line-height:1.6;color:#6c6c6d">{e["lead"]}</p>
                       {action}
                       <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin-top:16px">
@@ -194,7 +195,7 @@ def page(e):
             </tr>
             <tr>
               <td style="padding:14px 4px 0;font-size:12px;line-height:1.6;color:#a3a3a3">
-                <a href="https://tryclaritia.com" style="color:#737373;text-decoration:none;font-weight:500">Claritia</a>&nbsp;&middot;&nbsp;Forms, scheduling and email marketing in one app&nbsp;&middot;&nbsp;<a href="mailto:hello@tryclaritia.com" style="color:#737373;text-decoration:none">hello@tryclaritia.com</a>
+                <a href="https://tryclaritia.com" style="color:#737373;text-decoration:none;font-weight:500">Claritia</a>&nbsp;&nbsp;Forms, workflows and email in one app&nbsp;&nbsp;<a href="mailto:hello@tryclaritia.com" style="color:#737373;text-decoration:none">hello@tryclaritia.com</a>
               </td>
             </tr>
           </table>
