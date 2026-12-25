@@ -1,0 +1,72 @@
+/* The workflow template gallery (tools/workflows.py): its cards, the tabs and the schedule on each workflow's page. The
+   layout and the rest come from forms.css and emails.css. */
+
+/* Cards: the first email, then the parts in a row */
+.wcard__trail { display: flex; align-items: center; margin-bottom: 4px; }
+.wcard__trail i { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 9px; background: var(--surface-3); color: var(--body); }
+.wcard__trail i + i { margin-left: 14px; position: relative; }
+.wcard__trail i + i::before { content: ""; position: absolute; right: 100%; top: 13px; width: 14px; height: 2px; background: var(--green-200); }
+.wcard__trail .is-mail { background: var(--green-100); color: var(--green-ink); }
+.wcard__trail svg { width: 16px; height: 16px; }
+
+/* The parts, behind tabs */
+.wbar { overflow-x: auto; scrollbar-width: none; margin: -4px; padding: 4px; }
+.wbar::-webkit-scrollbar { display: none; }
+.wtabs { display: none; gap: 3px; padding: 3px; border-radius: 999px; background: var(--surface-3); box-shadow: inset 0 0 0 1px var(--line); }
+.js .wtabs { display: inline-flex; }
+.wtabs button { display: inline-flex; flex: none; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; border-radius: 999px; font-size: 14.5px; font-weight: 500; white-space: nowrap; color: var(--text); transition: color var(--fast) var(--ease-out); }
+.wtabs button:hover { color: var(--ink); }
+.wtabs button[aria-selected="true"] { background: var(--surface); box-shadow: var(--sh-chip); color: var(--ink); }
+.wtabs .i { width: 17px; height: 17px; }
+.wtabs button[aria-selected="true"] .i { color: var(--green-strong); }
+.wpane { scroll-margin-top: calc(var(--header-h) + 16px); }
+.wpane[hidden] { display: none; }
+.wpane .email__in > img { max-width: 640px; }
+
+/* The schedule: a line from the start to what ends it */
+.wplan__l { display: flex; flex-direction: column; margin: 8px -8px -8px; }
+.wplan__l li { position: relative; }
+.wplan__l li + li::before { content: ""; position: absolute; left: 25px; top: -9px; width: 2px; height: 18px; background: var(--green-200); }
+.wplan__l :is(button, .wplan__r) { display: grid; grid-template-columns: 36px minmax(0, 1fr); align-items: center; gap: 12px; width: 100%; min-height: 56px; padding: 9px 8px; border-radius: 12px; text-align: left; transition: background-color var(--fast), box-shadow var(--fast); }
+.wplan__l button:hover { background: var(--surface-3); }
+.wplan__l .is-on button { background: var(--green-50); box-shadow: inset 0 0 0 1px var(--green-200); }
+.wplan__i { position: relative; z-index: 1; display: grid; place-items: center; width: 36px; height: 36px; border-radius: 11px; background: #fff; box-shadow: var(--sh-chip); color: var(--green-ink); }
+.is-mail .wplan__i { background: var(--green-strong); box-shadow: none; color: #fff; }
+.wplan__i svg { width: 19px; height: 19px; }
+.wplan__t small { display: block; font-size: 12.5px; line-height: 1.4; color: var(--meta); }
+.wplan__t b { display: block; font-size: 14px; font-weight: 500; line-height: 1.4; color: var(--ink); }
+
+/* How one runs, and the three choices */
+.wrun, .wset { display: grid; gap: 16px; margin-top: 40px; }
+@media (min-width: 640px) { .wrun { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1000px) { .wrun { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (min-width: 768px) { .wset { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.wrun li, .wset li { display: flex; flex-direction: column; gap: 8px; padding: 24px; border-radius: 16px; background: var(--surface); box-shadow: var(--sh-rest); }
+.wrun p, .wset p { font-size: 15.5px; line-height: 1.55; color: var(--body); }
+.wrun__i { position: relative; display: grid; place-items: center; width: 52px; height: 52px; margin-bottom: 12px; border-radius: 15px; background: var(--green-strong); color: #fff; }
+.wrun__i svg { width: 26px; height: 26px; }
+@media (min-width: 1000px) { .wrun li:not(:last-child) { position: relative; } .wrun li:not(:last-child)::after { content: ""; position: absolute; left: 88px; right: 16px; top: 49px; height: 2px; background: repeating-linear-gradient(90deg, var(--green-300) 0 6px, transparent 6px 11px); } }
+.wset__pic { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 104px; margin: -12px -12px 12px; padding: 0 20px; border-radius: 12px; background: var(--green-50); }
+.wset__i { display: grid; place-items: center; width: 52px; height: 52px; border-radius: 15px; background: #fff; box-shadow: var(--sh-chip); color: var(--green-strong); }
+.wset__i svg { width: 26px; height: 26px; }
+.wset__logos { display: flex; gap: 8px; }
+.wset__logos img { box-sizing: border-box; width: 42px; height: 42px; padding: 9px; border-radius: 12px; background: #fff; box-shadow: var(--sh-chip); object-fit: contain; }
+.wset__sw { display: flex; }
+.wset__sw i { width: 36px; height: 36px; border-radius: 50%; background: var(--c); box-shadow: 0 0 0 3px #fff; }
+.wset__sw i + i { margin-left: -8px; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .wpane.is-new > * { animation: wf-in 320ms var(--ease-out); }
+  .js .wplan:not(.is-go) li { opacity: 0; }
+  .js .wplan.is-go li { animation: wf-step 420ms var(--ease-out) calc(var(--i) * 110ms) both; }
+  .js .wrun:not(.is-in) .wrun__i { transform: scale(.4); }
+  .js .wrun.is-in .wrun__i { animation: wf-pop 520ms cubic-bezier(.3, 1.6, .5, 1) calc(150ms + var(--i) * 220ms) both; }
+  .js .wrun.is-in li:not(:last-child)::after { animation: wf-line 500ms var(--ease-out) calc(400ms + var(--i) * 220ms) both; }
+}
+@keyframes wf-in { from { opacity: 0; transform: translateY(8px); } }
+@keyframes wf-step { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@keyframes wf-pop { from { opacity: 0; transform: scale(.4); } to { opacity: 1; transform: none; } }
+@keyframes wf-line { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
+[data-wflow] { scroll-margin-top: calc(var(--header-h) + 16px); }
+.wplan__l .is-on small { color: var(--body); }
+.wcard .tcard__blurb { display: block; overflow: visible; }

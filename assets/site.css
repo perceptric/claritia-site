@@ -734,12 +734,14 @@ button.tabb { cursor: pointer; }
 .mlinks2 a { padding: 7px 8px; border-radius: var(--r-sm); font-size: 14px; line-height: 20px; color: var(--text); transition: background-color var(--fast) var(--ease); }
 .mlinks2 a:hover { background: var(--surface-3); color: var(--ink); }
 
-/* Templates menu: forms on the left, emails on the right */
+/* Templates menu: forms on the left, emails on the right, workflows under both */
 .nav__panel--tmpl { width: min(940px, calc(100vw - 48px)); padding: 12px; }
 .tmenu { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .tmenu__half { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
 .tmenu__half + .tmenu__half { margin-left: 12px; padding-left: 12px; border-left: 1px solid var(--line); }
 .tmenu .menu__item { align-items: center; padding: 8px; }
+.tmenu__row { grid-column: 1 / -1; display: grid; grid-template-columns: 232px minmax(0, 1fr); align-items: center; gap: 12px; margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--line); }
+.tmenu__flows { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 4px; }
 .tmenu__cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px; }
 
 /* Wider than a phone menu: the menu links sit in the middle of the bar, and every menu opens centered under it. */

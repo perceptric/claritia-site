@@ -17,10 +17,11 @@
 .tgal__in { display: flex; flex-direction: column; gap: 14px; }
 .tgal__head { display: flex; flex-direction: column; gap: 14px; }
 .tgal__top { display: grid; gap: 14px; }
-@media (min-width: 768px) and (max-width: 1023px) { .tgal__top { grid-template-columns: 248px minmax(0, 1fr); align-items: center; } }
+@media (min-width: 768px) and (max-width: 1023px) { .tgal__top { grid-template-columns: 372px minmax(0, 1fr); align-items: center; } }
+@media (max-width: 400px) { .tswitch .i { display: none; } }
 
-/* Forms or Emails: the two halves of the gallery */
-.tswitch { display: grid; flex: none; grid-template-columns: 1fr 1fr; gap: 3px; padding: 3px; border-radius: 999px; background: var(--surface-3); box-shadow: inset 0 0 0 1px var(--line); }
+/* Forms, Emails or Workflows: the three parts of the gallery */
+.tswitch { display: grid; flex: none; grid-template-columns: 1fr 1fr 1.25fr; gap: 3px; padding: 3px; border-radius: 999px; background: var(--surface-3); box-shadow: inset 0 0 0 1px var(--line); }
 .tswitch a { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 38px; padding: 0 12px; border-radius: 999px; font-size: 14.5px; font-weight: 500; color: var(--text); transition: color var(--fast) var(--ease-out); }
 .tswitch a:hover { color: var(--ink); }
 .tswitch a[aria-current] { background: var(--surface); box-shadow: var(--sh-chip); color: var(--ink); }
@@ -45,8 +46,8 @@
   /* Two rows: Forms or Emails, the search, the style and the pages; then every menu */
   .tgal__head { flex-flow: row wrap; align-items: center; gap: 14px 8px; }
   .tgal__top, .tgal__bar, .js .tgal__tools, .js .tgal__tools.is-open { display: contents; }
-  .tgal__head .tswitch { width: 248px; }
-  .tgal__head .tsearch { flex: 1 1 calc(100% - 720px); min-width: 0; }
+  .tgal__head .tswitch { width: 372px; }
+  .tgal__head .tsearch { flex: 1 1 calc(100% - 844px); min-width: 0; }
   .tgal__head .tbar__r { margin-left: 6px; }
   .tgal__head .tdds { order: 1; }
   .tgal__head .tdds--go:only-child { flex-basis: 100%; }
@@ -471,3 +472,48 @@ html:not(.js) .tdd--go:is(:hover, :focus-within) .tdd__list { display: flex; fle
 .tgal__tools .tsty__l, .tgal__tools .tsty__shuffle span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .tgal__tools .tsty { position: relative; }
 .tgal__tools .tsty__shuffle { width: 36px; padding: 0; justify-content: center; }
+
+/* ═══ Build it in your brand (kit.brand_box and kit.brand_band): the website box, and the template in the brand it has ═══ */
+.bbox { display: flex; align-items: center; gap: 6px; box-sizing: border-box; width: 100%; max-width: 520px; padding: 5px; border-radius: 999px; background: var(--panel); box-shadow: var(--sh-input); transition: box-shadow var(--fast) var(--ease-out); }
+.bbox:focus-within { box-shadow: var(--sh-focus); }
+.bbox__in { display: flex; flex: 1; align-items: center; gap: 10px; min-width: 0; padding-left: 13px; cursor: text; }
+.bbox__in svg { flex: none; width: 18px; height: 18px; color: var(--green-strong); }
+.bbox__in input { flex: 1; min-width: 0; width: 100%; height: 44px; border: 0; background: none; font-size: 16px; color: var(--ink); outline: none; }
+.bbox__in input:focus-visible { box-shadow: none !important; }
+.bbox__in input::placeholder { color: var(--meta); opacity: 1; }
+.bbox .btn { flex: none; }
+@media (max-width: 479px) {
+  .bbox { flex-direction: column; align-items: stretch; gap: 8px; padding: 0; border-radius: 0; background: none; box-shadow: none; }
+  .bbox:focus-within { box-shadow: none; }
+  .bbox__in { flex: none; border-radius: 999px; background: var(--panel); box-shadow: var(--sh-input); }
+  .bbox__in:focus-within { box-shadow: var(--sh-focus); }
+  .bbox .btn { width: 100%; }
+}
+.tpl__ctas .bbox { flex: 1 0 100%; }
+@media (min-width: 900px) { .tpl__ctas { width: 480px; } }
+.tbrand__in { display: grid; align-items: center; gap: 40px; }
+@media (min-width: 1000px) { .tbrand__in { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 64px; } }
+.tbrand__t { display: flex; flex-direction: column; align-items: flex-start; gap: 18px; }
+.tbrand__t .bbox { margin-top: 6px; }
+.tbrand__s { font-size: 14px; color: var(--meta); }
+.tbrand__pic { position: relative; display: grid; grid-template-columns: minmax(0, auto) minmax(0, 1fr); gap: 18px clamp(16px, 4%, 36px); overflow: hidden; height: 400px; padding: 24px 24px 0; box-sizing: border-box; border-radius: 20px; background: var(--green-50); box-shadow: inset 0 0 0 1px var(--green-200); }
+.tbrand__bar { grid-column: 1 / -1; display: flex; align-items: center; gap: 10px; height: 44px; padding: 0 16px; border-radius: 999px; background: #fff; box-shadow: var(--sh-chip); font-size: 15px; font-weight: 500; color: var(--ink); }
+.tbrand__bar svg { flex: none; width: 18px; height: 18px; color: var(--green-strong); }
+.tbrand__bar span { overflow: hidden; white-space: nowrap; }
+.tbrand__chips { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
+.tbrand__chips li { display: inline-flex; align-items: center; gap: 9px; min-height: 40px; padding: 0 14px 0 11px; border-radius: 12px; background: #fff; box-shadow: var(--sh-chip); font-size: 14px; font-weight: 500; color: var(--ink); }
+.tbrand__chips svg { width: 18px; height: 18px; color: var(--green-strong); }
+.tbrand__doc { min-width: 0; overflow: hidden; border-radius: 12px 12px 0 0; background: #fff; box-shadow: var(--sh-hover); }
+.tbrand__doc img { display: block; width: 100%; height: auto; }
+.tbrand__pic--form .tbrand__doc { box-shadow: var(--form-line); }
+@media (max-width: 479px) { .tbrand__pic { grid-template-columns: minmax(0, 1fr); align-content: start; height: 440px; padding: 16px 16px 0; } .tbrand__chips { flex-flow: row wrap; gap: 8px; } }
+@media (prefers-reduced-motion: no-preference) {
+  .js .tbrand__pic:not(.is-in) :is(.tbrand__chips li) { opacity: 0; }
+  .js .tbrand__pic:not(.is-in) .tbrand__doc { filter: grayscale(1); opacity: .45; }
+  .js .tbrand__pic.is-in .tbrand__bar span { animation: bb-type 900ms steps(15) 150ms both; }
+  .js .tbrand__pic.is-in .tbrand__chips li { animation: bb-in 460ms cubic-bezier(.3, 1.4, .5, 1) calc(1100ms + var(--i) * 170ms) both; }
+  .js .tbrand__pic.is-in .tbrand__doc { animation: bb-color 1100ms var(--ease-out) 1500ms both; }
+}
+@keyframes bb-type { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
+@keyframes bb-in { from { opacity: 0; transform: translateX(-14px) scale(.9); } }
+@keyframes bb-color { from { filter: grayscale(1); opacity: .45; } to { filter: none; opacity: 1; } }

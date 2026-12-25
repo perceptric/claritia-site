@@ -130,6 +130,43 @@ def own_ai(form: str = "", size: str = " btn--lg", label: str = "Design from you
 USE_OWN = "Use it from your own AI"  # the label on pages that aren't about forms or emails
 
 
+GLOBE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.3 3.6 5.1 3.6 8.5s-1.2 6.2-3.6 8.5c-2.4-2.3-3.6-5.1-3.6-8.5s1.2-6.2 3.6-8.5z"/></svg>'
+BRAND_CTA = "Build it in your brand"
+
+
+def brand_box(path: str, id: str, **keep) -> str:
+    """Build it in your brand: a website box and its button. A plain form, so it works without JavaScript: the app gets the
+    template's own address with the website on it (`site`), keeps both through sign-up, reads the brand and opens the
+    template in it (docs/signup.md in the app repo). `keep` is what else the address says (use=..., style=own)."""
+    hidden = "".join(f'<input type="hidden" name="{k}" value="{esc(v)}">' for k, v in keep.items())
+    return (f'<form class="bbox" action="{APP}{path}" method="get">{hidden}<label class="bbox__in" for="{id}"><span class="sr-only">Your website</span>{GLOBE}'
+            f'<input id="{id}" name="site" type="text" inputmode="url" autocomplete="url" autocapitalize="none" spellcheck="false" maxlength="200" placeholder="yourcompany.com"></label>'
+            f'<button class="btn btn--primary btn--lg" type="submit">{BRAND_CTA}{icon("arrow", "i s14 arr")}</button></form>')
+
+
+def brand_band(box: str, what: str, pic: str, cls: str = "") -> str:
+    """The section about it on every template's page: what happens to a typed website, drawn on this very template, which
+    goes from gray to color when it comes into view. `pic` is the template's picture."""
+    li = lambda d: f'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{d}</svg>'
+    chips = [('<rect x="4" y="4" width="16" height="16" rx="4"/><path d="M4.5 16l4.5-4.5 4 4 2.5-2.5 4 4"/><circle cx="14.5" cy="8.5" r="1.2"/>', "Logo"),
+             ('<circle cx="9" cy="9" r="5"/><circle cx="15" cy="9" r="5"/><circle cx="12" cy="14.5" r="5"/>', "Colors"),
+             ('<path d="M5 7V5h14v2M12 5v14M9 19h6"/>', "Type"), ('<rect x="3.5" y="7.5" width="17" height="9" rx="4.5"/><path d="M9 12h6"/>', "Buttons")]
+    rows = "".join(f'<li style="--i:{i}">{li(d)}{t}</li>' for i, (d, t) in enumerate(chips))
+    return f"""<section class="section section--tint tbrand" id="brand">
+    <div class="wrap tbrand__in">
+      <div class="tbrand__t reveal"><h2 class="h2">Your brand, on this {what}</h2>
+        <p class="lead">Type your website, and Claritia reads your logo, colors and fonts from it. Your {what} opens in them right after you sign up, so there's no design work to do first.</p>
+        {box}
+        <p class="tbrand__s">Free for 30 days. No credit card needed.</p></div>
+      <div class="tbrand__pic {cls} reveal" data-delay="1" aria-hidden="true">
+        <div class="tbrand__bar">{GLOBE}<span>yourcompany.com</span></div>
+        <ul class="tbrand__chips">{rows}</ul>
+        <div class="tbrand__doc">{pic}</div>
+      </div>
+    </div>
+  </section>"""
+
+
 def buttons(*items, more: str = "") -> str:
     """(label, link) for each button; the first one is the dark one. `more` is a button already written, put last."""
     return '<p class="sp-cta">' + "".join(f'<a class="btn {"btn--primary" if n == 0 else "btn--outline"} btn--lg" href="{esc(u)}">{esc(t)}{icon("arrow", "i s14 arr") if n == 0 else ""}</a>' for n, (t, u) in enumerate(items)) + more + "</p>"

@@ -253,6 +253,7 @@ def email_page(t) -> None:
     u = USE[t["useCase"]]
     b = t["brand"]
     h = heading(t)
+    brand = lambda i: kit.brand_box(f"/templates/emails/{t['slug']}", i)
     sends = "A workflow can send it for you" if t["sends"] == "auto" else "You send it yourself"
     copy = '<button type="button" class="btn {}" data-copy-html>{}<span>Copy HTML</span></button>'
     # A face for each subject line: a brand's emails start with the same one
@@ -276,7 +277,7 @@ def email_page(t) -> None:
           <p class="lead">{esc(t["blurb"])}</p>
           <div class="tpl__tags"><span class="tag tag--sig">Free</span><a class="tag tag--link" href="{use_path(u["id"])}">{esc(u["label"])}</a><a class="tag tag--link" href="{ind_path(t["industry"])}">{esc(t["industryLabel"])}</a><span class="tag">{sends}</span></div>
         </div>
-        <div class="tpl__ctas"><a class="btn btn--primary btn--lg" href="{use}">Use this template{icon("arrow", "i s14 arr")}</a>{copy.format("btn--outline btn--lg", COPY)}{kit.own_ai(t["name"])}</div>
+        <div class="tpl__ctas">{brand("bb-top")}<a class="btn btn--outline btn--lg" href="{use}">Use this template</a>{copy.format("btn--outline btn--lg", COPY)}{kit.own_ai(t["name"])}</div>
       </div>
     </div>
   </section>
@@ -298,6 +299,7 @@ def email_page(t) -> None:
       </aside>
     </div>
   </section>
+  {kit.brand_band(brand("bb-band"), "email", f'<img src="{picture(t)}" alt="" width="600" height="720" loading="lazy">')}
   <section class="section">
     <div class="wrap">
       <div class="sec-head reveal"><h2 class="h2">Two ways to use it</h2></div>

@@ -20,6 +20,7 @@ Flat plans by email volume, with forms, social and unlimited teammates on every 
 - [Home](https://tryclaritia.com/): what Claritia does
 - [Form templates](https://tryclaritia.com/templates): 1,000 free forms for 38 industries
 - [Email templates](https://tryclaritia.com/email-templates): 112 free emails for 13 industries, to use in Claritia or copy as HTML
+- [Workflow templates](https://tryclaritia.com/workflow-templates): 22 complete follow-ups for B2B teams, each with its form, emails, alerts and timing
 - [Integrations](https://tryclaritia.com/integrations): every tool Claritia connects to
 - [Blog](https://tryclaritia.com/blog): guides and news
 - [App](https://app.tryclaritia.com): sign in and start

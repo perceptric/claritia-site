@@ -8,6 +8,9 @@ ROOT = shell.ROOT
 SITE = shell.SITE
 
 
+FLOWS = len(json.loads((ROOT / "tools" / "workflows.json").read_text())["workflows"])
+
+
 def section(src: str, folder: str) -> str:
     out = []
     for group in json.loads((ROOT / "tools" / src).read_text()):
@@ -38,6 +41,7 @@ Flat plans by email volume, with forms, social and unlimited teammates on every 
 - [Home]({SITE}/): what Claritia does
 - [Form templates]({SITE}/templates): 1,000 free forms for 38 industries
 - [Email templates]({SITE}/email-templates): 112 free emails for 13 industries, to use in Claritia or copy as HTML
+- [Workflow templates]({SITE}/workflow-templates): {FLOWS} complete follow-ups for B2B teams, each with its form, emails, alerts and timing
 - [Integrations]({SITE}/integrations): every tool Claritia connects to
 - [Blog]({SITE}/blog): guides and news
 - [App](https://app.tryclaritia.com): sign in and start

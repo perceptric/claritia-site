@@ -19,7 +19,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = json.loads((ROOT / "tools" / "templates.json").read_text())
 SITE = "https://tryclaritia.com"
 APP = "https://app.tryclaritia.com"
-CSS_V, JS_V = 29, 25
+CSS_V, JS_V = 30, 25
 
 T = DATA["templates"]
 KIND = DATA["kinds"]
@@ -692,8 +692,8 @@ BATCH = 24
 
 
 def switch(on: str) -> str:
-    """Forms or Emails: the two halves of the gallery, over its menus."""
-    halves = [("forms", "n-form", "/templates", "Forms"), ("emails", "n-mail", "/email-templates", "Emails")]
+    """Forms, Emails or Workflows: the three parts of the gallery, over its menus."""
+    halves = [("forms", "n-form", "/templates", "Forms"), ("emails", "n-mail", "/email-templates", "Emails"), ("workflows", "n-flow", "/workflow-templates", "Workflows")]
     return ('<nav class="tswitch" aria-label="Templates">' + "".join(
         f'<a href="{h}"{" aria-current=\"true\"" if k == on else ""}>{kit.icon(ic)}{n}</a>' for k, ic, h, n in halves) + "</nav>")
 
@@ -1152,6 +1152,7 @@ def template_page(t):
     looks += [x for x in others if x not in looks][: 6 - len(looks)]
     qa = faqs(t)
     nm = t["name"]
+    brand = lambda i: kit.brand_box(f"/templates/forms/{t['slug']}", i, theme="own")
     # The request names this template. Forms with health questions we don't publish keep the general one.
     own = kit.own_ai("" if t["held"] else nm)
     title_h = nm if nm.lower().endswith("template") else f"{nm} template" if nm.lower().endswith(" form") else f"{nm} form template"
@@ -1164,7 +1165,7 @@ def template_page(t):
           <p class="lead">{esc(describe(t))}</p>
           <div class="tpl__tags"><span class="tag tag--sig">Free</span>{tags}<span class="tag">{questions(t)} questions</span>{f'<span class="tag">{pages} pages</span>' if pages > 1 else ""}</div>
         </div>
-        <div class="tpl__ctas"><a class="btn btn--primary btn--lg" href="{use}?theme={t["theme"]}" data-use="{use}" data-theme="{t["theme"]}">Use form template <span class="nudge" aria-hidden="true">&rarr;</span></a><a class="btn btn--ghost btn--lg" href="#try">Explore demo</a>{own}</div>
+        <div class="tpl__ctas">{brand("bb-top")}<a class="btn btn--outline btn--lg" href="{use}?theme={t["theme"]}" data-use="{use}" data-theme="{t["theme"]}">Use form template</a>{own}</div>
       </div>
     </div>
   </section>
@@ -1181,7 +1182,8 @@ def template_page(t):
       </aside>
     </div>
   </section>
-  <section class="section section--tint">
+  {kit.brand_band(brand("bb-band"), "form", thumb(t), "tbrand__pic--form")}
+  <section class="section">
     <div class="wrap">
       <div class="sec-head reveal"><h2 class="h2">One form, {len(THEMES)} looks.<br><span class="two">Pick one, or bring your color.</span></h2></div>
       <div class="tlooks reveal" data-delay="1">{"".join(f'<button type="button" class="tlook" data-pick="{x}" aria-label="Show the form in {esc(TH[x]["name"])}">{thumb(t, x)}<span class="tlook__n">{swatch(x)}<b>{esc(TH[x]["name"])}</b><small>{esc(TH[x]["mood"])}</small></span></button>' for x in looks)}</div>

@@ -1868,4 +1868,29 @@
   <url><loc>https://tryclaritia.com/email-templates/thanks/job-finished</loc></url>
   <url><loc>https://tryclaritia.com/email-templates/offers/offer-for-your-neighborhood</loc></url>
   <!-- emails:end -->
+  <!-- workflows:start -->
+  <url><loc>https://tryclaritia.com/workflow-templates</loc></url>
+  <url><loc>https://tryclaritia.com/workflow-templates/demo-committee</loc></url>
+  <url><loc>https://tryclaritia.com/workflow-templates/trial-to-paid</loc></url>
+  <url><loc>https://tryclaritia.com/workflow-templates/customer-onboarding</loc></url>
+  <url><loc>https://tryclaritia.com/workflow-templates/usage-recovery</loc></url>
+  <url><loc>https://tryclaritia.com/workflow-templates/failed-payment</loc></url>
+  <url><loc>https://tryclaritia.com/workflow-templates/contract-renewal</loc></url>
+  <url><loc>https://tryclaritia.com/workflow-templates/canceled-return</loc></url>
+  <url><loc>https://tryclaritia.com/workflow-templates/ads-audit</loc></url>
+  <url><loc>https://tryclaritia.com/workflow-templates/retainer-proposal</loc></url>
+  <url><loc>https://tryclaritia.com/workflow-templates/client-kickoff</loc></url>
+  <url><loc>https://tryclaritia.com/workflow-templates/project-testimonial</loc></url>
+  <url><loc>https://tryclaritia.com/workflow-templates/fractional-cfo</loc></url>
+  <url><loc>https://tryclaritia.com/workflow-templates/scorecard-review</loc></url>
+  <url><loc>https://tryclaritia.com/workflow-templates/proposal-signature</loc></url>
+  <url><loc>https://tryclaritia.com/workflow-templates/past-clients</loc></url>
+  <url><loc>https://tryclaritia.com/workflow-templates/it-switch</loc></url>
+  <url><loc>https://tryclaritia.com/workflow-templates/soc2-readiness</loc></url>
+  <url><loc>https://tryclaritia.com/workflow-templates/downtime-review</loc></url>
+  <url><loc>https://tryclaritia.com/workflow-templates/quote-first-order</loc></url>
+  <url><loc>https://tryclaritia.com/workflow-templates/trade-show-leads</loc></url>
+  <url><loc>https://tryclaritia.com/workflow-templates/missed-meeting</loc></url>
+  <url><loc>https://tryclaritia.com/workflow-templates/lost-deal</loc></url>
+  <!-- workflows:end -->
 </urlset>

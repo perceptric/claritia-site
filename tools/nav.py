@@ -121,6 +121,10 @@ EMAIL_USES = [("Newsletters", "newsletters"), ("Welcome and onboarding", "welcom
               ("Offers", "offers"), ("Orders and payments", "orders"), ("Events", "events"), ("Win-back and seasons", "win-back")]
 EMAIL_INDUSTRIES = [("SaaS and software", "saas"), ("Ecommerce", "ecommerce"), ("Agencies", "agency"), ("Healthcare", "healthcare"),
                     ("Real estate", "real-estate"), ("Education and training", "education"), ("Restaurants and food", "food"), ("Nonprofits", "nonprofit")]
+# Complete workflows, one for each kind of company and a few more
+FLOWS = [("Trial to paid", "trial-to-paid"), ("Contract renewal", "contract-renewal"), ("Audit request", "ads-audit"),
+         ("SOC 2 preparation", "soc2-readiness"), ("Quote to first order", "quote-first-order"), ("Trade show leads", "trade-show-leads")]
+FLOWS_N = len(json.loads((ROOT / "tools" / "workflows.json").read_text())["workflows"])
 EMAILS = len(json.loads((ROOT / "tools" / "emails.json").read_text())["templates"])
 
 
@@ -128,12 +132,13 @@ EMAILS = len(json.loads((ROOT / "tools" / "emails.json").read_text())["templates
 TMPL_ICON = {"group/leads": "n-trend", "group/booking": "clock", "group/money": "card", "group/events": "n-cal", "group/feedback": "n-star", "group/intake": "n-users",
              "group/apply": "n-user", "group/legal": "n-file", "saas": "n-code", "agency": "n-brief", "consulting": "n-chat", "healthcare": "n-heart",
              "real-estate": "n-home", "education": "n-cap", "fitness": "n-dumb", "legal": "n-scale", "ecommerce": "n-cart", "food": "n-fork", "nonprofit": "n-hand",
-             "newsletters": "n-news", "welcome": "n-smile", "follow-up": "n-back", "launches": "n-rocket", "offers": "n-tag", "orders": "card", "events": "n-cal", "win-back": "n-swap"}
+             "newsletters": "n-news", "welcome": "n-smile", "follow-up": "n-back", "launches": "n-rocket", "offers": "n-tag", "orders": "card", "events": "n-cal", "win-back": "n-swap",
+             "trial-to-paid": "n-trend", "contract-renewal": "n-cal", "ads-audit": "n-ads", "soc2-readiness": "n-shield", "quote-first-order": "n-tag", "trade-show-leads": "n-flag"}
 
 
 def templates_panel() -> str:
     def col(head: str, links: list[tuple[str, str]]) -> str:
-        return f'<div class="mcol"><b class="mcol__h">{head}</b>' + "".join(f'<a href="{h}">{i(TMPL_ICON[re.sub(r"^/(email-)?templates/(industry/)?", "", h)])}{esc(n)}</a>' for n, h in links) + "</div>"
+        return f'<div class="mcol"><b class="mcol__h">{head}</b>' + "".join(f'<a href="{h}">{i(TMPL_ICON[re.sub(r"^/((email|workflow)-)?templates/(industry/)?", "", h)])}{esc(n)}</a>' for n, h in links) + "</div>"
 
     def half(name: str, icon: str, home: str, line: str, uses, industries) -> str:
         return (f'<div class="tmenu__half"><a class="menu__item" href="{home}"><span class="itile">{i(icon)}</span><span><b>{name}</b><small>{line}</small></span></a>'
@@ -141,7 +146,10 @@ def templates_panel() -> str:
     forms = half("Forms", "n-form", "/templates", f"See all {kit.FORMS_N:,} form templates", [(n, f"/templates/{h}") for n, h in FORM_USES], [(n, f"/templates/{h}") for n, h in FORM_INDUSTRIES])
     emails = half("Emails", "n-mail", "/email-templates", f"See all {EMAILS} email templates", [(n, f"/email-templates/{h}") for n, h in EMAIL_USES],
                   [(n, f"/email-templates/industry/{h}") for n, h in EMAIL_INDUSTRIES])
-    return f'<div class="nav__panel nav__panel--tmpl"><div class="tmenu">{forms}{emails}</div></div>'
+    links = "".join(f'<a href="/workflow-templates/{h}">{i(TMPL_ICON[h])}{esc(n)}</a>' for n, h in FLOWS)
+    flows = (f'<div class="tmenu__row"><a class="menu__item" href="/workflow-templates"><span class="itile">{i("n-flow")}</span><span><b>Workflows</b><small>See all {FLOWS_N} for B2B teams</small></span></a>'
+             f'<div class="mcol tmenu__flows">{links}</div></div>')
+    return f'<div class="nav__panel nav__panel--tmpl"><div class="tmenu">{forms}{emails}{flows}</div></div>'
 
 
 def tmpl_fallback(slug: str) -> str | None:
@@ -189,7 +197,7 @@ def solutions_panel() -> str:
 
 def resources_panel() -> str:
     rows = [("Blog", "n-book", "/blog", "Guides and news"), ("MCP server", "n-plug", go("/platform/mcp", "/#mcp"), "Use Claritia from Claude, ChatGPT or Cursor"),
-            ("Templates", "n-grid", "/templates", "Forms and emails to start from"), ("llms.txt", "n-file", "/llms.txt", "Claritia in plain text for AI tools")]
+            ("Templates", "n-grid", "/templates", "Forms, emails and workflows to start from"), ("llms.txt", "n-file", "/llms.txt", "Claritia in plain text for AI tools")]
     for name, slug in [("Claritia vs Mailchimp", "mailchimp"), ("Claritia vs HubSpot", "hubspot"), ("Claritia vs Buffer", "buffer"), ("Claritia vs Typeform", "typeform")]:
         if exists(f"/compare/{slug}"):
             rows.append((name, "n-vs", f"/compare/{slug}", "How they differ"))
@@ -243,6 +251,7 @@ def sheet() -> str:
     <span class="sheet__label">Templates</span>
     <a href="/templates">Form templates</a>
     <a href="/email-templates">Email templates</a>
+    <a href="/workflow-templates">Workflow templates</a>
     <span class="sheet__label">More</span>
     <a href="/integrations">Integrations</a>
     <a href="/pricing">Pricing</a>
@@ -266,7 +275,7 @@ def footer() -> str:
     plat = [(n, p) for n, _, p, _ in PLATFORM if exists(p)] + [("Claritia AI", go(TIA[1], "#demo"))]
     ix = [("HubSpot", "/integrations/hubspot"), ("Salesforce", "/integrations/salesforce"), ("Shopify", "/integrations/shopify"),
           ("WordPress", "/integrations/wordpress"), ("Webflow", "/integrations/webflow"), ("Google Analytics", "/integrations/google-analytics")]
-    res = [("Blog", "/blog"), ("Form templates", "/templates"), ("Email templates", "/email-templates"), ("MCP server", go("/platform/mcp", "#mcp")),
+    res = [("Blog", "/blog"), ("Form templates", "/templates"), ("Email templates", "/email-templates"), ("Workflow templates", "/workflow-templates"), ("MCP server", go("/platform/mcp", "#mcp")),
            ("llms.txt", "/llms.txt"), ("Pricing.md", "/pricing.md"), ("Sign in", SIGNIN)]
     company = [("Pricing", "/pricing"), ("Questions", "#faq"), ("Book a demo", DEMO), ("Privacy", "/privacy"), ("Terms", "/terms")]
     word = "".join(f'<span style="--i:{n}">{ch}</span>' for n, ch in enumerate("Claritia"))
