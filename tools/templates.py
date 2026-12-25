@@ -1108,7 +1108,9 @@ def next_steps(t) -> str:
     """Where one answer goes, as a path that lights up: a photo, then a step for each thing this form does."""
     s = t["schema"]
     logo = lambda *n: '<span class="tn__logos">' + "".join(f'<img src="/assets/logos/{x}.svg" alt="{x.capitalize().replace("Hubspot", "HubSpot")}" width="18" height="18">' for x in n) + "</span>"
-    items = [("person", "Contact record", "Answers, page and consent in one place" if t["news"] else "Answers, page and campaign in one place", "")]
+    # A form that asks for no email saves its answers without a contact.
+    items = [("pdf", "Saved answers", "Every answer, with its page and campaign", "") if "anonymous" in t["does"] else
+             ("person", "Contact record", "Answers, page and consent in one place" if t["news"] else "Answers, page and campaign in one place", "")]
     if s["end"].get("score"):
         items.append(("score", "Personal score", "A result and what it means", ""))
     if not t["phi"]:
