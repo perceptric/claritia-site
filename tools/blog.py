@@ -324,6 +324,12 @@ def seo_titles(p: dict) -> list:
     return out
 
 
+def fresh_shots(html: str) -> str:
+    """New addresses for the homepage screenshots: they were missing for part of 26 Dec 2026, and browsers were told to
+    remember that answer for a year."""
+    return re.sub(r'(/assets/blog/tools/[\w-]+\.webp)(?=")', r"\1?v=2", html)
+
+
 def post_page(p: dict, others: list) -> str:
     toc = "".join(f'<a href="#{h}">{esc(t)}</a>' for h, t in p["heads"])
     by = f'<span>{esc(p["author"])}</span>' if p.get("author") else ""
@@ -370,7 +376,7 @@ if __name__ == "__main__":
         for p in drafts:
             out = ROOT / "blog" / "preview" / p["slug"]
             out.mkdir(parents=True, exist_ok=True)
-            (out / "index.html").write_text(post_page(p, [o for o in drafts if o is not p]))
+            (out / "index.html").write_text(fresh_shots(post_page(p, [o for o in drafts if o is not p])))
         (ROOT / "blog" / "preview" / "index.html").write_text(index(drafts))
         print(f"previewed {len(drafts)} drafts in blog/preview/")
         sys.exit(0)
@@ -378,6 +384,6 @@ if __name__ == "__main__":
         p["cover"] = cover(p)
     (ROOT / "blog" / "index.html").write_text(index(posts))
     for p in posts:
-        (ROOT / "blog" / p["slug"] / "index.html").write_text(post_page(p, [o for o in posts if o is not p]))
+        (ROOT / "blog" / p["slug"] / "index.html").write_text(fresh_shots(post_page(p, [o for o in posts if o is not p])))
     sitemap(posts)
     print(f"wrote blog/ with {len(posts)} post{'s' if len(posts) != 1 else ''}")
