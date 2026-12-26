@@ -6,25 +6,29 @@ kind: email
 date: 2027-04-23
 ---
 
-Most people look past Mailjet when they bump into one particular limit. If it's automation, Sender gives you that for free. If it's the contact cap, Brevo charges by email and lets a list grow. If your marketing now includes posts and forms as well as email, Claritia keeps them together.
+Mailjet is an email tool that handles two jobs in one account: newsletters written by a marketing team, and the emails that a website or app sends by itself, such as confirmations and receipts. It charges by the number of emails you send, and its prices are low.
 
-Mailjet is still good value for what it does, so it helps to be sure which limit you've hit. We'll begin there.
+Most people start looking for an alternative because they've reached one particular limit. The free plan stops at 200 emails a day. The smaller plans hold a fixed number of contacts. Automation, which includes something as basic as a welcome email, is only on the most expensive of the standard plans. Which limit you've reached decides which tool will help, because a tool that solves one of these can be worse on another.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to run campaigns and app email together, with no cap on contacts.
+This guide starts with Mailjet's limits, so you can find yours and check whether a bigger Mailjet plan would remove it. It then compares the free plans, reviews 7 alternatives with what you'd lose by moving to each, works out the prices for one example, and explains how to switch.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to run campaigns and app email together, with no limit on contacts.
 
 ## Key takeaways
 
 - [Mailjet](https://www.mailjet.com/pricing/) keeps automations and landing pages for its Premium plan, which starts at $29 a month.
-- Its free plan sends 6,000 emails a month, up to 200 a day, to 1,000 contacts. That's more generous than most.
-- [Sender](https://www.sender.net/pricing/) goes further for free, with 15,000 emails, 2,500 subscribers and automation.
-- [Mailgun](https://www.mailgun.com/pricing/) belongs to the same company and suits you if only your app sends email.
-- At small volumes, Mailjet Premium is hard to beat on price. Stay if it does what you need.
+- Its free plan sends 6,000 emails a month, up to 200 a day, to 1,000 contacts. Most of the free plans we compared include fewer emails.
+- For a free alternative, look at [Sender](https://www.sender.net/pricing/). It includes 15,000 emails, 2,500 subscribers and automation.
+- If only your app sends email, [Mailgun](https://www.mailgun.com/pricing/) belongs to the same company as Mailjet and is made for developers.
+- Mailjet Premium is inexpensive for what it includes. In our price example, it was the cheapest tool with automation, so stay if it does what you need.
 
-Prices are monthly unless we say otherwise, and we read them on December 22, 2026. Mailjet shows yearly prices first; we worked out the monthly ones from its 10% discount.
+Prices are monthly unless we say otherwise, and we read them on December 22, 2026. Mailjet's page shows yearly prices first, so we worked out its monthly ones from the 10% yearly discount.
 
-## Limits of Mailjet
+## What are Mailjet's limits?
 
-| The wall | What Mailjet gives you | Where it's easier |
+Mailjet has four standard plans: Free, Starter at $9 a month, Essential at $19 and Premium at $29. Each one removes some of the limits of the plan before it. The table below lists the limits people run into, the plan that removes each one, and the tools that don't have it:
+
+| The limit | What Mailjet gives you | Where it's easier |
 |---|---|---|
 | Daily sending | 200 a day on Free | Sender has no daily limit |
 | Number of contacts | 1,000 on Free, 2,000 on Starter | Claritia, which has no limit |
@@ -33,11 +37,15 @@ Prices are monthly unless we say otherwise, and we read them on December 22, 202
 | Mailjet's logo in your emails | Gone from Essential up | Any paid plan here except Brevo Starter and MailerSend Hobby |
 | Social posts next to email | Not on its pricing page | Claritia |
 
-If you're on Starter and only hit the contact cap, moving up to Essential lifts it completely for $10 more. That's a smaller change than switching tools, so check it first.
+The daily limit is the one that most free users notice first. The free plan allows 6,000 emails a month and 1,000 contacts, which sounds like enough to write to everyone six times. But at 200 emails a day, a single newsletter to 1,000 people takes five days to send. If the newsletter announces something that happens on Friday, some readers will hear about it too late.
 
-## Free Mailjet alternatives and their email limits
+Before you compare other tools, check what the next Mailjet plan would cost. Suppose you're on Starter and your list has reached 2,000 people. Essential costs $10 a month more and removes the contact limit completely. If contacts are your only problem, take the upgrade. A move means exporting your lists and setting up your templates and forms again, and $10 a month is a fair price for avoiding that.
 
-Many people searching for a Mailjet alternative want one that costs nothing. Here's how many emails each free plan includes.
+Switching makes sense in the other cases: when you need automation and don't want to pay for Premium, when you want to stay on a free plan, or when you need something that isn't on Mailjet's pricing page at all.
+
+## Which Mailjet alternatives are free?
+
+Many people who look for an alternative want one that costs nothing. Several of the tools in this guide have a free plan with no end date, and this is how many emails each one includes, with Mailjet for comparison:
 
 :::chart
 title: Free emails a month
@@ -50,148 +58,168 @@ MailerLite: 2500
 MailerSend: 500
 :::
 
-Read on December 22, 2026. Brevo has a free plan too, though we couldn't read its limit. Claritia has a 30-day trial and no lasting free plan.
+We read these numbers on December 22, 2026. Brevo also has a free plan, but we couldn't read its limit. Claritia has a 30-day trial and no free plan after that.
 
-The number of people matters as well. Sender's free plan holds 2,500 subscribers, Loops sends to 1,000 and MailerLite to 250. Expect the provider's name at the bottom of free emails with Sender and Loops.
+As the chart shows, only Sender gives you more free emails than Mailjet does. If you're on Mailjet's free plan and you leave for any of the others, you'll be able to send less.
 
-## What to look for in a Mailjet alternative
+The number of people you can write to is the second thing to compare. Sender's free plan holds 2,500 subscribers, Loops holds 1,000 and MailerLite holds 250. For a list of 800 people, that rules MailerLite out, however many emails it includes. Expect a small logo or line from the company at the bottom of your free emails with Sender and Loops.
 
-We looked for tools that could take over at least one half of what Mailjet does, and preferably both. We compared what each plan leaves out, because that's what sends people looking in the first place. Claritia is ours, so it's listed first and its gaps are written out like the others.
+## How we chose these Mailjet alternatives
+
+Mailjet does two jobs, so we looked for tools that could take over at least one of them, and preferably both. For each one, we checked what the plan leaves out as well as what it includes, because a missing feature is what makes people look for an alternative in the first place. If you move without checking, you may do the same work again in a year.
+
+Each review below therefore says who the tool is for, what you'd lose by leaving Mailjet for it, and what it costs. Claritia is our own product. It's listed first, and we describe its gaps in the same way as the others.
 
 ## 1. Claritia
 
-**For teams whose marketing has grown beyond email.**
+**Best for teams whose marketing includes more than email.**
 
-Mailjet gives a marketer and a developer one place for email. [Claritia](/platform/email) takes the same idea and widens it. A campaign holds the emails, the social posts and the sign-up form, and your app can send receipts in the same design.
+Mailjet brings a marketer and a developer together in one place for email. [Claritia](/platform/email) does the same and adds the other parts of a campaign. When you announce something, the emails, the social posts and the sign-up form are planned together and share one calendar. Claritia drafts them from a short description, and nothing goes out until you approve it. Your app can send its receipts from the same account in the same design.
 
 ![Claritia holding a coffee brand's email until someone approves it](/assets/blog/ui/ui-ai-approval.webp)
 
-You don't need Premium-style upgrades to get automation or landing pages, since they're on every plan. Contacts and teammates have no limit.
+Automation and landing pages are on every plan, so you don't have to move up to a higher one to send a welcome email. There is no limit on contacts or teammates.
 
-- **What you'd miss:** a free plan, a listed dedicated IP option, and the low entry price. Mailjet starts at $9.
+The price is the main reason not to choose it. Mailjet starts at $9 and Claritia at $49, so if you only need email, you'd be paying for tools you don't use.
+
+- **What you'd miss:** a free plan, a listed option for a dedicated IP address, and Mailjet's low starting price.
 - **Price:** $49 a month for 10,000 emails, then $10 for each extra 10,000.
 
 ## 2. Brevo
 
-**For the closest swap.**
+**Best for the closest match to Mailjet.**
 
-[Brevo](https://www.brevo.com/) works in much the same way. It charges by emails sent, counts newsletters and app emails together, and has a drag-and-drop editor. Automation comes in at $18 a month, and texts and a sales tool sit in the same account.
+If you like the way Mailjet works and only want more from it, look at [Brevo](https://www.brevo.com/) first. It also charges by the emails you send, counts newsletters and app emails together, and has a drag-and-drop editor. Your team would have little to learn.
+
+The gain is in automation, which starts at $18 a month on Brevo's Standard plan and at $29 on Mailjet. Text messages and a sales tool are part of the same account too, which helps if you follow up with customers by phone or text.
 
 [![Brevo's homepage](/assets/blog/tools/brevo.webp)](https://www.brevo.com/)
 
-- **What you'd miss:** landing pages, a little. Standard includes one. Starter emails also carry Brevo's logo.
-- **Price:** $9 or $18 for 5,000 emails. We go through the volume steps in our [Brevo pricing guide](/blog/brevo-pricing).
+Compare the volumes before you decide, however. Brevo's $18 covers 5,000 emails, and Mailjet's $29 covers 15,000. For someone who sends a lot, the cheaper starting price may not stay cheaper.
+
+- **What you'd miss:** some room for landing pages, because the Standard plan includes only one. Emails on the Starter plan also carry Brevo's logo.
+- **Price:** $9 (Starter) or $18 (Standard) for 5,000 emails. Our [Brevo pricing guide](/blog/brevo-pricing) explains the steps for larger volumes.
 
 ## 3. Sender
 
-**For the most you can get for nothing.**
+**Best for a free plan with automation.**
 
-[Sender](https://www.sender.net/) puts automation, forms, popups, ten landing pages and app emails on its free plan. On Mailjet, automation and landing pages start at $29. If you're a small charity or a new shop, it's the first one we'd try.
+[Sender](https://www.sender.net/) gives away several things that other companies charge for. Its free plan includes automation, forms, popups, ten landing pages and app emails, for up to 2,500 subscribers. On Mailjet, automation and landing pages start at $29 a month.
 
 [![Sender's homepage](/assets/blog/tools/sender.webp)](https://www.sender.net/)
 
-- **What you'd miss:** a second login, because Free is for one person. A/B tests start on the paid plans.
-- **Price:** free, then $9 a month at full price for 500 subscribers. It charges by list size, so look up your own before you upgrade.
+This makes it the first tool to try if you're a small charity or a new shop and the budget is the main concern. You could set up a welcome email, a sign-up form and a monthly newsletter without paying, and move to a paid plan when the list outgrows it.
+
+- **What you'd miss:** a second login, because the free plan is for one person. A/B tests are only on the paid plans.
+- **Price:** free, then $9 a month at full price for 500 subscribers. The price depends on your list size, so look up the one for your list before you upgrade.
 
 ## 4. MailerSend
 
-**For apps where a designer makes the emails.**
+**Best for app emails that a designer makes.**
 
-[MailerSend](https://www.mailersend.com/) focuses on receipts, codes and alerts. Its drag-and-drop builder is on every plan, and five people can log in from the $7 plan. It can also send texts to the US and Canada.
+[MailerSend](https://www.mailersend.com/) covers the second of Mailjet's two jobs. It sends receipts, codes and alerts from an app. Services of this kind are usually made for developers, and changing an email means changing code. MailerSend has a drag-and-drop builder on every plan, so a designer can make the email and the developer only has to connect it.
 
 [![The MailerSend homepage](/assets/blog/tools/mailersend.webp)](https://www.mailersend.com/)
 
-- **What you'd miss:** marketing automation. Its pricing page doesn't list any, so newsletters would need a partner tool.
-- **Price:** Hobby is $7 a month with 5,000 emails, and Starter is $35 with 50,000.
+Five people can log in from the $7 plan, which makes it practical for that kind of cooperation. From the Starter plan, it can also send text messages to the US and Canada.
+
+- **What you'd miss:** marketing automation. MailerSend's pricing page doesn't list any, so you'd need another tool for newsletters.
+- **Price:** the Hobby plan is $7 a month with 5,000 emails, and Starter is $35 with 50,000.
 
 ## 5. MailerLite
 
-**For newsletters first.**
+**Best for newsletters.**
 
-[MailerLite](https://www.mailerlite.com/) is a gentle place to write. Automations, forms, landing pages and a website all come with it, even on the free plan in small amounts. People who unsubscribe don't count toward your price.
+[MailerLite](https://www.mailerlite.com/) covers the first of the two jobs. It's a simple place to write a newsletter, and it comes with automations, forms, landing pages and a website. Even the free plan includes a few of each.
 
 [![MailerLite's homepage](/assets/blog/tools/mailerlite.webp)](https://www.mailerlite.com/)
 
-- **What you'd miss:** app email. MailerLite's pricing page is about newsletters, so keep an API beside it if your shop or app sends its own receipts.
+It charges by subscriber, and Mailjet charges by email. Whether this helps you depends on how often you write. Someone who sends two newsletters a week pays the same as someone who sends one a month, as long as the lists are the same size. People who unsubscribe don't count toward the price.
+
+- **What you'd miss:** app email. MailerLite's pricing page is about newsletters, so you'd keep a separate service for receipts and confirmations.
 - **Price:** $12 a month for 500 subscribers and $49 for 5,000.
 
 ## 6. Mailgun
 
-**For developers who never open the campaign side.**
+**Best for developers who don't use the campaign tools.**
 
-[Mailgun](https://www.mailgun.com/) and Mailjet are both owned by Sinch. If your team only uses Mailjet's API, this is the more technical sibling, with incoming email, address checks and US or EU servers.
+[Mailgun](https://www.mailgun.com/) and Mailjet are both owned by Sinch. Mailjet is meant for marketers and developers together, and Mailgun is the more technical of the two. If your team only ever used Mailjet's API and nobody opens the newsletter editor, Mailgun gives you more of what you use: incoming email, checks on whether an address is real, and a choice of US or EU servers.
 
 [![Mailgun's homepage](/assets/blog/tools/mailgun.webp)](https://www.mailgun.com/)
 
-- **What you'd miss:** the form builder and campaigns. You'd also need its $35 plan to get a template builder.
-- **Price:** $15 for 10,000 emails and $35 for 50,000.
+- **What you'd miss:** the form builder and the campaigns. The template builder also starts on the $35 plan.
+- **Price:** $15 a month for 10,000 emails and $35 for 50,000.
 
 ## 7. Loops
 
-**For software companies.**
+**Best for software companies.**
 
-[Loops](https://loops.so/) sends newsletters, onboarding and receipts for one price based on subscribers. An event in your app, such as a finished setup, can start or stop a series of emails.
+[Loops](https://loops.so/) covers both of Mailjet's jobs, but only for one kind of business. It sends newsletters, onboarding emails and receipts for software products. Something that happens in your app, such as a user finishing the setup, can start a series of emails or stop one.
 
 [![Loops' homepage](/assets/blog/tools/loops.webp)](https://loops.so/)
 
-- **What you'd miss:** paying little for a big, quiet list. Subscribers set the price here.
-- **Price:** nothing up to 1,000 contacts and $49 a month up to 5,000, as we explain in [Loops pricing](/blog/loops-pricing).
+The price depends on subscribers, and paid plans have no limit on emails. That suits an app that writes to a small number of people often. It suits you less if you have a large list that you rarely write to, because every subscriber counts whether you email them or not.
+
+- **What you'd miss:** a low price for a large, quiet list.
+- **Price:** free for up to 1,000 contacts and $49 a month for up to 5,000, as we explain in [Loops pricing](/blog/loops-pricing).
 
 ## How much do Mailjet alternatives cost?
 
-Say a language school has 3,000 subscribers, writes to them weekly and sends 2,000 class confirmations. That's 14,000 emails a month. Here's what we could price, including whether automation comes with it.
+These tools charge in different ways, some by email and some by subscriber, so their starting prices can't be compared directly. The only fair way is to price the same amount of work in each.
+
+We'll use a language school as the example. It has 3,000 subscribers and writes to them every week, which makes 12,000 emails a month. Its website also sends 2,000 class confirmations. In total, the school sends 14,000 emails a month:
 
 | Tool | Monthly price | Automation included? |
 |---|---|---|
 | Mailjet Premium | $29 | Yes |
 | Mailgun Basic | $22.20 | No |
 | MailerSend Hobby | $20.50 | No |
-| MailerLite Comfort (newsletter part only) | $49 | Yes |
+| MailerLite Comfort (newsletters only) | $49 | Yes |
 | Loops | $49 | Yes |
 | Claritia Growth | $59 | Yes |
 
-Mailgun and MailerSend are their smallest plans plus extra emails, worked out from the listed rates. Brevo and Sender aren't in the table because we couldn't read their prices at this size.
+For Mailgun and MailerSend, we took the smallest plan that fits and added the extra emails at the listed rates. Brevo and Sender aren't in the table because we couldn't read their prices at this size.
 
-Mailjet does well here. If email is all the school needs, it can stay put and spend the difference on something else. The case for moving gets stronger when it's also paying for a social scheduler and a form tool, or when nobody has time to write.
+Mailjet does well in this comparison. The two tools that cost less don't include automation, so the school couldn't send new students a welcome email with them. Among the ones that do, Mailjet is the cheapest by $20 a month. If email is all the school needs, it should stay where it is.
+
+The answer changes when you look at what else the school pays for. If it also has a subscription for scheduling social posts and another for forms, the three bills together may be more than one tool that does all of it. The same is true if nobody has time to write the weekly newsletter, because a cheap tool doesn't help with an email that never gets written. Add up those costs before you compare.
 
 ## How to switch from Mailjet to another tool
 
-A switch goes more smoothly with a little housekeeping. These are the things people tend to forget:
+The new tool usually takes care of importing your contacts. The problems come from the things that aren't on the contact list and are easy to forget. Work through these before you send anything from the new account:
 
-- **Export every contact list, along with who has unsubscribed or bounced.** Load the "no" list into the new tool before anything else.
-- **Save your templates in two forms.** If you built them in MJML, keep that source file. Also save the finished HTML, since other tools can usually take it.
-- **Copy your sign-up forms.** They're easy to overlook, and an old form on your site will keep feeding the old account.
-- **Take screenshots of your automations.** You'll be rebuilding them by hand, and a picture makes it far quicker.
-- **Drop to the free plan before you close anything.** Mailjet doesn't ask for a card on Free, so you can keep the old account around to look things up.
+1. **Export every contact list, and export the people who have unsubscribed or bounced as well.** Load that second list into the new tool before anything else. If you skip it, your first newsletter may go to people who asked you to stop.
+2. **Save your templates in two forms.** If you built them in MJML, which is a code format for emails, keep that file. Also save the finished HTML, because other tools can usually take it.
+3. **List every place where your sign-up form appears.** A form that stays on your website will keep sending new people to the old account, and nobody will notice until someone asks why they never got a newsletter.
+4. **Take screenshots of your automations.** You'll have to build them again by hand, and it's much quicker with a picture of each step next to you.
+5. **Move to Mailjet's free plan before you close the account.** The free plan doesn't ask for a card, so you can keep the old account for a while and look things up in it.
 
-Start with the newsletter and leave your app's emails where they are for a couple of weeks. Then move those too, once the first part feels settled.
+Don't move everything on the same day. Start with the newsletter, and let your app or website send its emails through Mailjet for a couple of weeks longer. If something goes wrong with a newsletter, you can fix it and send it again. If confirmations stop, customers notice at once. Once the first part works well, move the second.
 
 ## FAQs about Mailjet alternatives
 
 ### What is the best free alternative to Mailjet?
 
-Sender, for most small teams. It has a larger monthly allowance and includes automation. If you're building software, look at Loops first.
+For most small teams, it's Sender. It has a larger monthly allowance than Mailjet's free plan and includes automation. If you're building a software product, look at Loops first.
 
 ### Is Brevo better than Mailjet?
 
-They're close. Brevo has cheaper automation, texts and a sales tool. Mailjet allows unlimited contacts from $19 a month and includes email previews, so you can see how a message looks in different inboxes.
+They're similar, and it depends on what you need. Brevo has cheaper automation, text messages and a sales tool. Mailjet allows unlimited contacts from $19 a month and includes email previews, which show you how a message looks in different inboxes.
 
 ### Are Mailjet and Mailgun the same company?
 
-They have the same owner, Sinch. Mailjet is for marketers and developers together, and Mailgun is mainly for developers.
+They have the same owner, Sinch, and they're separate products. Mailjet is for marketers and developers together, and Mailgun is mainly for developers.
 
 ### Does Mailjet have automation?
 
-Yes, on Premium. That plan is $29 a month for 15,000 emails, or $26.10 if you pay for the year.
+Yes, on the Premium plan. It costs $29 a month for 15,000 emails, or $26.10 a month if you pay for the year.
 
 ### Can I use different tools for newsletters and transactional emails?
 
-Yes, and plenty of teams do. Give each its own subdomain and choose one place to record opt-outs. If keeping both in step becomes a chore, that's a good time to look at a combined tool.
+Yes, and many companies do. Give each tool its own subdomain, and choose one place where opt-outs are recorded. If keeping the two in step takes too much time, consider a tool that does both.
 
 ## Get started with Claritia
 
-Find your wall in the first table. If moving up one Mailjet plan removes it, do that today. If it doesn't, open a free account with the tool in the last column and rebuild one email there.
+Go back to the table of limits and find the one that made you start looking. If the next Mailjet plan removes it, upgrade and keep everything as it is. If it doesn't, open an account with the tool in the last column and rebuild one of your emails there. One email is enough to show you whether your team would be comfortable with it.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** this month and give your newsletter, posts and receipts one shared look.
-
-Hitting a limit usually means more people want to hear from you. It's a little inconvenient, and it's also very good news.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, and plan your next newsletter together with the posts that go with it.
