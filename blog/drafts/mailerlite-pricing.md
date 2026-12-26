@@ -9,21 +9,25 @@ name: MailerLite
 date: 2027-06-09
 ---
 
-MailerLite is free for up to 250 subscribers. After that its Comfort plan costs $12 a month for 500, $19 for 1,000 and $49 for 5,000, while Power, the unlimited plan, is $25, $39 and $69 at the same sizes.
+MailerLite is an email marketing platform for small businesses, with automations, forms, landing pages and simple websites. It's free for up to 250 subscribers. Above that, you choose between two paid plans. Comfort costs $12 a month for 500 subscribers, $19 for 1,000 and $49 for 5,000. Power, the plan with unlimited sending, costs $25, $39 and $69 at the same sizes.
 
-Both paid plans come with the same main tools, so choosing between them is mostly about how much you send. That makes the interesting question *when* to move up, and there are a few list sizes where the bigger plan costs you nothing extra. We'll point them out.
+Both paid plans come with the same main tools, so the choice between them depends mostly on how many emails you send. That is less obvious than it sounds, because most people choose a plan by the size of their list. A small team that writes often can run into Comfort's sending limit, and at a few list sizes, getting past that limit costs exactly as much as moving to Power.
+
+This guide explains what each plan costs and includes, what makes you outgrow the free plan, and when Power is the better choice. It also covers five ways to lower the bill, and compares the price with our own product.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to plan your emails and social posts together, with room for everyone on your team.
 
 ## Key takeaways
 
-- [MailerLite](https://www.mailerlite.com/pricing) charges for active subscribers. People who unsubscribed or bounced don't count, and someone in several groups counts once.
-- The free plan has room for 250 subscribers, with 2,500 emails a month.
-- Comfort's monthly emails are ten times your subscriber size. Power has no monthly cap.
-- Going past your subscriber limit on a paid plan moves you to the next size right away, and you pay for the rest of the month.
-- If you often run out of sends at 2,500, 5,000 or 10,000 subscribers, Power costs the same as being moved up a size on Comfort.
+- [MailerLite](https://www.mailerlite.com/pricing) charges for active subscribers. People who unsubscribed or bounced don't count, and someone who is in several groups counts once.
+- The free plan covers 250 subscribers and 2,500 emails a month.
+- On Comfort, you can send ten emails a month for each subscriber your plan covers. Power has no monthly limit.
+- If you go past your subscriber limit on a paid plan, you move to the next size right away and pay for the rest of the month.
+- If you often run out of emails at 2,500, 5,000 or 10,000 subscribers, Power costs the same as the next size of Comfort.
 
 ## How much does MailerLite cost?
+
+The price depends on two things: the plan you choose and the number of active subscribers you have. MailerLite sells subscribers in sizes, and you pay for the size that your list fits into. A list of 640 people doesn't fit into the 500 size, so it pays for 1,000.
 
 | Subscribers | Comfort, monthly | Comfort, yearly | Power, monthly | Power, yearly |
 |---|---|---|---|---|
@@ -38,11 +42,17 @@ Both paid plans come with the same main tools, so choosing between them is mostl
 | 25,000 | $179 | $161.10 | $239 | $215.10 |
 | 30,000 | $229 | $206.10 | $279 | $251.10 |
 
-The yearly columns show the monthly cost when you pay once a year, which saves 10%. We took all of this from MailerLite's own page on December 22, 2026. Prices are in US dollars, and tax may be added. Lists of 200,000 or more get a custom Enterprise price.
+The yearly columns show what each month costs when you pay for the whole year at once, which saves 10%. We read all of these prices on MailerLite's own page on December 22, 2026. They're in US dollars, and tax may be added. Lists of 200,000 or more get a custom Enterprise price.
+
+Two things in this table are useful to know before you choose. The first is that the price per person falls as you grow. On Comfort, 1,000 subscribers cost $19 and 10,000 cost $89, so a list that is ten times larger costs less than five times as much. The second is that Power is relatively expensive for a very small list. At 500 subscribers it costs about twice as much as Comfort, and at 25,000 it costs about a third more.
+
+The word "active" also affects what you pay. MailerLite counts the people who can receive your emails. Someone who unsubscribes, or whose address stops working, leaves the count without any work on your part. Some other tools charge for those people until you delete them, so your number in MailerLite may be lower than the one you're used to.
 
 [![MailerLite's homepage](/assets/blog/tools/mailerlite.webp)](https://www.mailerlite.com/)
 
 ## What each MailerLite plan includes
+
+The three plans differ mainly in quantity. Each step up lets you send more, build more and invite more people, as this table shows:
 
 | | Free | Comfort | Power |
 |---|---|---|---|
@@ -54,28 +64,53 @@ The yearly columns show the monthly cost when you pay once a year, which saves 1
 | MailerLite logo | Shown | Removed | Removed |
 | Help | Help articles | Email | Live chat and email |
 
-It's a friendly setup, because the main tools aren't held back for the top plan. A rowing club with 640 members can pay $19 a month and still use the A/B tests, the automation builder and the AI writing help.
+What the table doesn't show is how much the two paid plans have in common. Many email platforms keep their best tools for the most expensive plan, so a small business pays for a large plan to get one feature. MailerLite doesn't do this with its main tools. The A/B tests, the automation builder and the AI writing help are all on Comfort.
 
-Power's unlimited sending follows a fair use policy and covers lists of up to 200,000. That's normal for "unlimited" plans, and a small team won't come near it.
+Let's take a rowing club as an example, with illustrative details, and follow it through this guide. The club has 640 members on its list and sends a newsletter every week. It pays $19 a month for Comfort at the 1,000 size. For that price it can test two subject lines, send new members a welcome series and take the MailerLite logo off its emails. Paying $39 for Power would give it more of everything, but the club has no use for a 51st automation.
+
+Power's unlimited sending does have a condition. It follows a fair use policy and covers lists of up to 200,000. That is common for plans that call themselves unlimited, and a small team is unlikely to come near it.
 
 ## When to upgrade from the MailerLite free plan
 
-You'll outgrow it at whichever of these comes first:
+The free plan has no time limit, so you can stay on it for as long as you fit. There are four ways to outgrow it, and you'll need to upgrade when you reach the first one that matters to you.
 
-- **The 251st subscriber.** Sending pauses, and so do new imports, until you're back under 250 or you upgrade. If you're about to run a giveaway or a stall at a fair, upgrade the day before so nobody's welcome email gets stuck.
-- **A fourth automation, or one with a sixth step.** Three is enough for a welcome, a thank-you and a win-back.
-- **A third teammate.** Free has two logins.
-- **The logo.** It's a small thing, and some businesses prefer their emails without it.
+### 1. You reach 251 subscribers
 
-New accounts start with 14 days of the paid features and then move to Free on their own. If you've built more than Free allows, MailerLite limits the account until you upgrade or trim back. It pauses the extras and deletes nothing, so you can relax about experimenting.
+This is the most common reason, and the one with the most serious effect. When your list goes over 250, MailerLite pauses your sending and stops new imports until you're back under the limit or you upgrade.
+
+The timing is what makes this a problem. Lists rarely grow by one person a day. They grow at events, and an event is when you most need your emails to work. Suppose the rowing club had started on the free plan with 230 members and then run an open day where 60 visitors signed up. The list would pass 250 in the middle of the afternoon, and the emails would pause just as the new people were waiting for theirs. If you're planning a giveaway, a fair or an open day, upgrade the day before.
+
+### 2. You need a fourth automation, or a longer one
+
+Free includes three automations of up to five steps each. That is enough for a welcome email, a thank-you after a form and a message to people who have stopped reading. When you want a fourth, or when your welcome series needs a sixth step, you need Comfort.
+
+### 3. A third person needs to log in
+
+Free has two logins. If a third person helps with the newsletter, Comfort gives you one more seat. A larger team needs Power, because Comfort stops at three.
+
+### 4. You want to remove the logo
+
+Emails from the free plan carry the MailerLite logo. It makes no difference to how the email works, but some businesses prefer their emails to show only their own brand.
+
+New accounts start with 14 days of the paid features, and then move to Free on their own. This raises a reasonable concern: if you build ten landing pages during the trial, what happens to them? MailerLite limits the account until you upgrade or cut back to what Free allows. It pauses the extra items and doesn't delete them, so you can try the paid features without risking your work.
 
 ## When to upgrade from MailerLite Comfort to Power
 
-Most people think of Power as the plan for big lists. It makes more sense to think of it as the plan for people who write *often*.
+Power is often seen as the plan for large lists. In fact, you can buy either plan at every size in the price table. What separates them most is the sending limit, so Power is mainly for people who write often.
 
-On Comfort, 2,500 subscribers come with 25,000 emails a month. That's ten to each person, or a little more than two a week. If you go over, MailerLite's page says you're moved to the next size and charged for the difference. Another answer on the same page says you can move to Power or wait for the new month, so it's worth asking support which one applies to you.
+### How Comfort's sending limit works
 
-Either way, here's what the two options cost at the sizes we read:
+Comfort lets you send ten emails a month for each subscriber your plan covers. At the 2,500 size, that is 25,000 emails. If you have the full 2,500 subscribers, you can write to each person ten times a month, or a little more than twice a week.
+
+The limit follows the size you pay for, and most lists are smaller than their size. The rowing club pays for 1,000 subscribers, so it can send 10,000 emails. With 640 members, that comes to 15 emails each. A weekly newsletter uses only about 2,560 of the 10,000, so the club can add race reports, reminders and a fundraising appeal and still stay within its plan.
+
+A business that writes three times a week, and has as many subscribers as its size allows, is in a different position. It sends about 12 or 13 emails per person each month, and it will go over the limit regularly.
+
+### What happens when you go over
+
+MailerLite's page isn't completely clear about this. One answer says that you're moved to the next size and charged for the difference. Another answer on the same page says that you can move to Power or wait for the new month. If you expect to go over, ask their support team which one applies to you before it happens.
+
+In either case, the decision comes down to two prices: Comfort at the next size, or Power at the size you have now. Here are both, for the sizes we read:
 
 | You have | Comfort today | Comfort, one size up | Power, same size |
 |---|---|---|---|
@@ -86,39 +121,47 @@ Either way, here's what the two options cost at the sizes we read:
 | 10,000 | $89 | $129 | $129 |
 | 25,000 | $179 | $229 | $239 |
 
-Look at 2,500, 5,000 and 10,000. The last two columns match. If you run over at one of those sizes, choosing Power yourself gives you unlimited sends, seats and automations for the price of a bigger Comfort plan you don't otherwise need.
+At 2,500, 5,000 and 10,000 subscribers, the last two columns are the same. A business with 5,000 subscribers that runs out of emails will pay $69 either way. If it takes the larger size of Comfort, it gets room for subscribers it doesn't have yet. If it takes Power, it gets unlimited emails, logins and automations. Since sending was the problem, Power is the better use of the same money.
 
-At 500 and 1,000 the bump up is $6 cheaper than Power. So if it's one busy month, take the bump and move back down afterward.
+At 500 and 1,000 subscribers, the next size of Comfort is $6 cheaper than Power. If you went over because of one busy month, take the larger size and move back down afterward. If it happens every month, the $6 is a reasonable price for not having to think about the limit.
 
 ### How to downgrade a MailerLite plan
 
-Going down takes effect at the end of your billing cycle. If you're leaving Power, you'll first need to fit inside Comfort's limits, which might mean switching off some automations or forms. It's a bit of housekeeping, so leave yourself an hour before your renewal date.
+You can move to a smaller plan at any time, and the change takes effect at the end of your billing cycle. You keep what you've paid for until then.
+
+Leaving Power takes some preparation, because your account has to fit inside Comfort's limits first. If you've built 14 landing pages, you'll need to go down to ten, and you may have to remove logins or switch off automations as well. Do this a few days before your renewal date, so the account is ready when the cycle ends.
 
 ## How to pay less for MailerLite
 
+Your plan and your list decide the price, so those are the places to look for savings. These five steps range from a discount that you either qualify for or don't, to habits that keep the bill from growing.
+
 ### 1. Ask for the nonprofit price if you can
 
-It's 30% off any paid plan. You can't add the yearly discount on top, because only the larger one applies. At 5,000 subscribers, Comfort would be about $34.
+Nonprofits get 30% off any paid plan. At 5,000 subscribers, Comfort would cost about $34 a month instead of $49. The yearly discount can't be added on top, because MailerLite applies only the larger of the two. That means a nonprofit gains nothing extra from paying for a year in advance, and can keep the flexibility of monthly billing.
 
-### 2. Watch the thresholds
+### 2. Check whether you're just over a size
 
-The jump from 10,000 to 15,000 subscribers is $40 a month on Comfort. If you're at 10,100, removing a hundred people who never open could save you up to $480 a year.
+Because prices go up in steps, a few subscribers can make a large difference. Going from the 10,000 size to the 15,000 size adds $40 a month on Comfort. A business with 10,100 subscribers pays the full $40 for the sake of 100 people.
 
-### 3. Go yearly after a few steady months
+If your list is only a little over a size, look for people who never open your emails. They're the ones you'd lose the least by removing. In this example, taking out 100 of them and moving down a size would save up to $480 a year.
 
-Saving 10% is pleasant, but it's a commitment to a size. If your list is growing fast, monthly keeps things simple.
+### 3. Pay yearly once your list is steady
 
-### 4. Don't remove unsubscribed people to save money
+Yearly billing saves 10%, but you choose a size when you pay. If your list is growing quickly, the size you choose today may not fit in four months. Stay on monthly billing until the list has kept roughly the same size for a while, and then take the discount.
 
-They're already free here. It's a nice difference from tools that count them.
+### 4. Leave unsubscribed people where they are
 
-### 5. Resend emails to people who missed them
+If you've used a tool that charges for every contact, you may be in the habit of deleting people who unsubscribe. In MailerLite they're already free, so deleting them saves nothing. It's also useful to keep them, because the record shows who asked not to hear from you.
 
-MailerLite can resend a campaign automatically to those who didn't open. It uses fewer emails than a second one to everybody.
+### 5. Resend to people who missed an email
+
+When a campaign matters, it's tempting to send it to the whole list twice. MailerLite can instead resend it automatically to the people who didn't open the first one. The people who already read it aren't bothered again, and you use fewer of your monthly emails, which helps you stay within Comfort's limit.
 
 ## MailerLite vs Claritia comparison
 
-They're priced on different things. MailerLite looks at how many people you have, and [Claritia](/pricing) looks at how many emails you send, with no limit on people. At four emails a month to everyone, the lines cross somewhere between 8,000 and 10,000 subscribers.
+[Claritia](/pricing) is our agentic marketing platform for email, social posts and forms, so please check these numbers against both pricing pages.
+
+The two products charge for different things. MailerLite's price depends on how many subscribers you have, and Claritia's depends on how many emails you send, with no limit on contacts. To compare them, you have to assume how often you write. The chart uses four emails a month to everyone, which is about one a week:
 
 :::chart
 title: Monthly cost if everyone gets four emails a month
@@ -132,46 +175,48 @@ series: MailerLite Comfort | MailerLite Power | Claritia
 25,000 people: 179 | 239 | 119
 :::
 
-Billed monthly. MailerLite's prices are from December 22, 2026, and Claritia's are Growth plus the email packs you'd need.
+All of these are prices for monthly billing. MailerLite's are from December 22, 2026, and Claritia's are the Growth plan plus the email packs you'd need.
 
-**MailerLite is the better pick** if you're under 5,000 people, if you'd like a free plan that lasts, or if you sell digital products and paid newsletters. It has those built in and Claritia doesn't. It also builds simple websites.
+Comfort costs less than Claritia for smaller lists, and the two cross somewhere between 8,000 and 10,000 subscribers. After that, Claritia costs less, and the difference reaches $60 a month at 25,000. If you write more often than once a week, Claritia's price goes up and Comfort's stays the same until you reach its limit, so the crossing point moves higher.
 
-**Claritia is worth a look** if the email is one part of something larger. For the rowing club's open day, you could type a single line and get the invitation, two reminders, the Instagram and Facebook posts and a sign-up form, each with a date on it. Your volunteers can all have a login, and nothing goes out until the account's owner approves it.
+MailerLite is the better choice if you have fewer than 5,000 people, or if you want a free plan that lasts. It's also the better choice if you sell digital products or paid newsletters, or need a simple website, because it has those built in and Claritia doesn't.
+
+Claritia makes sense when the email is one part of a larger job. When the rowing club holds its open day, it needs an invitation, two reminders, posts for Instagram and Facebook, and a sign-up form. In Claritia, someone describes the open day in one line and gets all of those pieces as drafts, each with a date. Every volunteer can have a login, because teammates are unlimited, and nothing goes out until the account's owner approves it. After the invitation goes out, the follow-up can depend on what each person did:
 
 ![A follow-up in Claritia that sends one email to people who opened the first and another to people who didn't](/assets/blog/ui/ui-app-email.webp)
 
-You can also use the two together. Claritia connects to [MailerLite](/integrations/mailerlite), so form answers can go straight into your MailerLite list.
+You can also use the two together. From the Growth plan, Claritia connects to [MailerLite](/integrations/mailerlite), so the answers from a form can go straight into your MailerLite list.
 
 ## FAQs about MailerLite pricing
 
 ### Is MailerLite free?
 
-Yes, until you reach 251 subscribers. You can send 2,500 emails each month on it. You don't need a card, and the first 14 days include the paid features.
+Yes, until you reach 251 subscribers. The free plan includes 2,500 emails a month and doesn't need a card. The first 14 days also include the paid features.
 
 ### How much does MailerLite cost for 10,000 subscribers?
 
-$89 a month on Comfort or $129 on Power. Paid yearly, that's $80.10 and $116.10 a month.
+It costs $89 a month on Comfort or $129 on Power. If you pay yearly, that comes to $80.10 or $116.10 a month.
 
 ### Does MailerLite charge for unsubscribed contacts?
 
-No. Only active subscribers count toward your size, and each person counts once even if they're in several groups.
+No. Only active subscribers count toward your size, and each person counts once, even if they're in several groups.
 
 ### What happens if you go over your MailerLite limit?
 
-On a paid plan you're moved to the next size and charged for the part of the month that's left. You'll see a notice in your account as you get close. On Free, sending pauses.
+If you have too many subscribers on a paid plan, you're moved to the next size and charged for the part of the month that's left. You'll see a notice in your account as you get close. On the free plan, sending pauses instead.
 
 ### Can MailerLite send receipts and password emails?
 
-That's handled by MailerSend, a separate product from the same company with its own pricing.
+Those are handled by MailerSend, a separate product from the same company with its own pricing.
 
 ### Is MailerLite cheaper than Mailchimp?
 
-At every size we compared, yes. For 5,000 people it's $49 on Comfort against $75 on Mailchimp Essentials. Our [comparison of the two](/blog/mailerlite-vs-mailchimp) covers what you'd gain and give up.
+Yes, at every size we compared. For 5,000 people, Comfort costs $49 a month and Mailchimp Essentials costs $75. Our [comparison of the two](/blog/mailerlite-vs-mailchimp) covers what you'd gain and what you'd give up.
 
 ## Get started with Claritia
 
-Check two numbers in your current tool: active subscribers and emails sent last month. Divide the second by the first. If the answer is under ten, Comfort will do the job, and if it's higher, go straight to Power.
+To choose a MailerLite plan, find two numbers in the tool you use today: your active subscribers, and the emails you sent last month. Look up your list size in the price table, and multiply that size by ten. If you sent fewer emails than the result, Comfort will cover you. If you sent more, compare the price of the next size with the price of Power before you decide.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and plan your next event from a single sentence. The first month is on us, with no card.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days with no card, and plan your next event from a single sentence.
 
-Want to see these prices beside other tools? We lined them up in [how much email marketing costs](/blog/email-marketing-cost). You're in a good spot either way, because a free plan and a trial let you try before you decide anything.
+If you'd like to see these prices next to other tools, read our guide to [how much email marketing costs](/blog/email-marketing-cost).
