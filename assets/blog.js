@@ -7,6 +7,18 @@
   var still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var root = document.documentElement;
 
+  // Messages to copy: the button copies the words in its box.
+  Array.prototype.forEach.call(document.querySelectorAll(".bl-copy"), function (b) {
+    if (!navigator.clipboard) return;
+    b.hidden = false;
+    b.addEventListener("click", function () {
+      navigator.clipboard.writeText(b.closest(".bl-box").querySelector(".bl-box__copy").innerText.trim()).then(function () {
+        b.textContent = "Copied";
+        setTimeout(function () { b.textContent = "Copy"; }, 2000);
+      });
+    });
+  });
+
   // Reading progress: a thin green bar across the top that fills as you read the post.
   var bar = document.createElement("div");
   bar.className = "bl-progress";

@@ -30,7 +30,7 @@ import products as px  # noqa: E402
 
 esc, I, frame = px.esc, px.I, px.frame
 SITE = shell.SITE
-BLOG_V = 12
+BLOG_V = 13
 POSTS = ROOT / "blog" / "posts"
 
 
@@ -126,6 +126,20 @@ def chart(block: list) -> str:
     return f'<figure class="bl-chart"><p class="bl-chart__t">{inline(meta["title"])}</p>{key}<div role="list">{"".join(out)}</div></figure>'
 
 
+# Boxes made of words: ":::answer" (the short answer), ":::note Title", ":::copy Title" (a message to copy) and ":::checklist Title".
+BOXES = {"answer": "The short answer", "note": "Good to know", "copy": "Copy this", "checklist": "Checklist"}
+
+
+def box(kind: str, title: str, block: list) -> str:
+    head = f'<p class="bl-box__t">{inline(title or BOXES[kind])}</p>'
+    if kind == "copy":
+        words = "".join(f'<p>{"<br>".join(inline(l) for l in para.splitlines())}</p>' for para in re.split(r"\n{2,}", "\n".join(block).strip()))
+        return (f'<div class="bl-box bl-box--copy"><div class="bl-box__h">{head}<button type="button" class="bl-copy" hidden>Copy</button></div>'
+                f'<div class="bl-box__copy">{words}</div></div>')
+    inner = md("\n".join(block))[0]
+    return f'<div class="bl-box bl-box--{kind}">{head}{inner}</div>'
+
+
 def md(text: str, sub: str = FORMS_SUB, seed: int = 0):
     """The post's HTML and its headings (for the contents list)."""
     out, heads, para, lst = [], [], [], None
@@ -138,7 +152,9 @@ def md(text: str, sub: str = FORMS_SUB, seed: int = 0):
             para = []
         if lst:
             tag, items = lst
-            out.append(f"<{tag}>" + "".join(f"<li>{inline(i)}</li>" for i in items) + f"</{tag}>")
+            # The list under "**Pros:**" gets ticks, and the one under "**Cons:**" gets dashes.
+            side = re.match(r"<p><strong>(Pros|Cons):</strong></p>$", out[-1]) if out else None
+            out.append(f"<{tag}" + (f' class="bl-{side.group(1).lower()}"' if side else "") + ">" + "".join(f"<li>{inline(i)}</li>" for i in items) + f"</{tag}>")
             lst = None
 
     lines = text.splitlines()
@@ -153,13 +169,15 @@ def md(text: str, sub: str = FORMS_SUB, seed: int = 0):
         if m:
             flush(); block = []
             while k < len(lines) and lines[k].strip() != ":::":
-                if lines[k].strip():
+                if lines[k].strip() or m.group(1) in BOXES:
                     block.append(lines[k].strip())
                 k += 1
             k += 1
             kind = m.group(1)
+            if kind in BOXES:
+                out.append(box(kind, m.group(2).strip(), block)); continue
             if kind != "chart" and kind not in vis.BLOCKS:
-                raise SystemExit(f":::{kind}: pick one of chart, {', '.join(vis.BLOCKS)}")
+                raise SystemExit(f":::{kind}: pick one of chart, {', '.join([*BOXES, *vis.BLOCKS])}")
             out.append(chart(block) if kind == "chart" else vis.BLOCKS[kind](m.group(2).strip(), block, inline))
             continue
         # A table: a | row, a |---| row, then more | rows.

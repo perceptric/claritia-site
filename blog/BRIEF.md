@@ -79,6 +79,18 @@ Pictures: `assets/blog/ui/ui-*.webp` are Claritia's own panels;
 
 ## Visuals
 
+Use a picture where it teaches something, about three to six in a guide. A list has its homepage screenshots, and one chart or table.
+Boxes made of words, which can hold blank lines and lists:
+
+```
+:::answer                                    the short answer, after the opening of a guide
+:::note What if they already booked?         one side point, with its own title
+:::copy The clams email                      a message to copy, with a Copy button
+:::checklist Your first month                things to tick off
+```
+
+"**Pros:**" and "**Cons:**" on their own line turn the list under them into ticks and dashes.
+
 An article should be fun to scroll through. Readers meet a picture, a drawing, an animation or a banner in nearly every main
 section, and the check asks for about one in every 280 words, five different kinds, and never more than about 420 words in a row
 without one. (Tables count toward that last one. The FAQs don't need any.)
@@ -325,6 +337,9 @@ right under a picture (it would look like a caption). `**Remember:** …` works 
 **Model to copy:** `blog/posts/what-is-lead-capture.md`.
 
 ## Voice
+
+**Read `tools/writing-samples.md` first and write like the MagpieReply articles in it. Where this part, "Shape" or "How to build a
+section" says something else, the samples win.**
 
 The owner's words: "warmer, more conversational, address the readers as you more frequently, do not use action sentences too many times."
 

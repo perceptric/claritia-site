@@ -67,6 +67,7 @@ def voice(body):
     return out
 
 
+WORDS = {"answer", "note", "copy", "checklist"}  # boxes made of words: they break up a page, but they aren't pictures
 KINDS = {"figure", "window", "photo", "steps", "compare", "stats", "form", "email", "post", "week", "chat", "score", "banner", "chart", "board", "workflow"}
 
 
@@ -75,14 +76,16 @@ def visuals(body):
     out, kinds, used, count, gap, longest, where, head, faq = [], set(), {}, 0, 0, 0, "", "", False
     words = len(re.sub(r":::.*?\n:::", "", body, flags=re.S).split())
     before = ""
+    body = re.sub(r"^:::(?:answer|note|copy|checklist)\b.*?^:::$", lambda m: re.sub(r"\n\s*\n", "\n", m.group(0)), body, flags=re.S | re.M)
     for block in re.split(r"\n\s*\n(?![^:]*\n:::(?:\n|$))", body):
         first = block.strip().split("\n")[0]
         m = re.match(r":::([a-z]+)\s*(\S*)", first)
         kind = m.group(1) if m else "picture" if re.match(r"\[?!\[", first) else "banner" if re.match(r"> \*\*\[[^\]]+\]\(https://app\.", first) else ""
         if first.startswith("## "): head, faq = first[3:], first.startswith("## FAQs about ")
         if kind:
-            if before and not (before == kind == "picture"): out.append(f"two visuals back to back, at: {first[:50]}")
-            count, gap = count + 1, 0
+            if before and not {before, kind} & WORDS and not (before == kind == "picture"): out.append(f"two visuals back to back, at: {first[:50]}")
+            gap = 0
+            if kind not in WORDS: count += 1
             kinds.add(kind)
             if m and kind in ("figure", "window", "photo"): used[f"{kind} {m.group(2)}"] = used.get(f"{kind} {m.group(2)}", 0) + 1
         elif first.lstrip().startswith("|"): gap = 0
@@ -90,9 +93,8 @@ def visuals(body):
             gap += len(block.split())
             if gap > longest: longest, where = gap, head
         before = kind
-    if count < words / 280: out.append(f"too few visuals: {count} in {words} words (aim for {-(-words // 280)})")
-    if len(kinds) < 5: out.append(f"mix the visuals more: only {', '.join(sorted(kinds))}")
-    if longest > 420: out.append(f"{longest} words in a row without a visual, in: {where}")
+    if count < 3: out.append(f"too few visuals: {count} (aim for three or more that teach something)")
+    if longest > 600: out.append(f"{longest} words in a row without a visual, in: {where}")
     out += [f"used twice: {k}" for k, n in used.items() if n > 1]
     if sum(k.startswith("window") for k in used) > 3: out.append("more than three app windows")
     # No captions, on anything (a photo's "note:" is the small card on it).
@@ -131,8 +133,9 @@ def check(slug):
     say = lambda *a: out.append(" ".join(map(str, a)))
     if not 30 <= len(meta.get("title", "")) <= 72: say("title is", len(meta.get("title", "")), "characters")
     if not 115 <= len(meta.get("description", "")) <= 162: say("description is", len(meta.get("description", "")), "characters")
-    for need in ("## Key takeaways", "## FAQs about ", "## Get started with ", "](https://app.tryclaritia.com/signup)**"):
+    for need in ("## FAQs about ", "](https://app.tryclaritia.com/signup)**"):
         if need not in body: say("missing", need)
+    if not re.search(r"^(## Key takeaways|:::answer|### Quick match)", body, re.M): say("missing a short answer: :::answer in a guide, or a Quick match table in a list")
     out += bad_headings(body) + visuals(body) + tools_named(body)
     text = re.sub(r"\]\([^)]*\)", "]", body)
     for m in re.finditer(AVOID, text, re.I): say("avoid:", m.group(0), "·", text[max(0, m.start() - 30):m.end() + 20].replace("\n", " "))

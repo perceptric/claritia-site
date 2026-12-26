@@ -5,6 +5,26 @@ like that. This is a reading list, and the owner asked for it to stay one: "don'
 
 Where the "Voice" part of `blog/BRIEF.md` sounds different from these, follow these. The notes say what each one shows well.
 
+## MagpieReply: the owner's favorite, so start here
+
+"I REALLY LIKE how MagpieReply wrote their articles. Use these samples to write. That's how it should be."
+
+- https://magpiereply.com/blog/best-ai-agents-for-customer-service/ (a list of tools)
+- About 100 more are in the repo dev-perceptric/magpiereply, in `website/src/blog/posts/`. Good ones to read first:
+  `best-shared-inbox-software`, `best-customer-service-software-for-ecommerce` (lists), `how-to-respond-to-an-angry-customer`,
+  `how-to-reduce-support-ticket-volume`, `how-to-create-a-help-center` (guides), `intercom-alternatives-for-small-support-teams`
+  (alternatives), `how-to-calculate-the-cost-of-an-ai-support-agent` (costs).
+
+What they do well:
+- They open in the reader's day ("Somebody at your company has probably asked why you don't have an AI agent yet"), then get to the point.
+- They have opinions, say who should skip a tool, and are honest about our own product's limits.
+- Small, true observations are what make them warm and funny. The jokes explain something.
+- Lists: a quick match table, then for each tool "Best for", two or three short paragraphs, pros, cons and pricing. One same example is
+  priced for every tool. Choosing is a small test you can do today.
+- Guides: a short answer box near the top, one example followed all the way, messages to copy, and few pictures.
+
+Ours that read this way: `best-newsletter-platforms` (a list) and `email-marketing-for-restaurants` (a guide).
+
 ## The owner's own writing
 
 - https://katalon.com/resources-center/blog/how-to-build-a-test-automation-techstack
