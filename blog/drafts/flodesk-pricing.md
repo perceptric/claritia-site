@@ -9,29 +9,33 @@ name: Flodesk
 date: 2027-02-10
 ---
 
-Flodesk's Email plan is $46 a month, or $38 a month if you pay for the year, and it stays there whether you have 200 subscribers or 200,000. Selling products through checkout pages moves you to the Everything plan, at $99 a month or $79 billed yearly.
+Flodesk is an email marketing tool for small businesses and creators, known for its designed templates. Its Email plan costs $46 a month, or $38 a month if you pay for the year. The price is the same whether you have 200 subscribers or 200,000. The larger plan, Everything, adds checkout pages for selling products and costs $99 a month, or $79 billed yearly.
 
-A flat price is unusual in email, and it changes the question you need to ask. With most tools you look up your list size. With Flodesk, you want to know if your list is big enough yet for a flat price to be a good deal, and how many people need to log in.
+A flat price is unusual in email marketing. Most tools charge more as your list grows, so with those you find your list size in a table and read the price next to it. With Flodesk there is nothing to look up, but that doesn't mean that the price is right for everyone. If your list is small, you pay for room that you don't use. If it's large, you pay much less than you would elsewhere.
+
+This guide explains what each plan includes and what it leaves out. It also shows the list size at which the flat price becomes cheaper than other tools, and how the number of people on your team can change the answer.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** if you'd like email, social posts and forms on one plan that your whole team can use.
 
 ## Key takeaways
 
-- [Flodesk](https://flodesk.com/pricing) has a free plan and two paid ones: Email ($46) and Everything ($99). Paying yearly brings them to $38 and $79 a month.
+- [Flodesk](https://flodesk.com/pricing) has a free plan and two paid ones: Email ($46) and Everything ($99). Paying yearly lowers them to $38 and $79 a month.
 - Both paid plans include unlimited subscribers and unlimited emails.
-- The free plan is for forms and landing pages. Its card crosses out email sending, so plan on paying before your first newsletter.
+- The free plan is for forms and landing pages. Email sending is crossed out on its card, so expect to pay before your first newsletter.
 - Email comes with one login. Everything comes with three.
-- Compared with tools that charge by list size, Flodesk tends to win from about 5,000 subscribers up. Under 1,000, you can usually pay less elsewhere.
+- Compared with tools that charge by list size, Flodesk tends to cost less from about 5,000 subscribers. Under 1,000, you can usually pay less elsewhere.
 
-These prices come from Flodesk's own page. We read it on December 22, 2026, and they're in US dollars.
+These prices come from Flodesk's own page, read on December 22, 2026. They're in US dollars.
 
 ## How much does Flodesk cost?
+
+Flodesk has three plans, and each one is for a different stage. Free lets you collect subscribers, Email lets you write to them, and Everything lets you sell to them.
 
 | | Free | Email | Everything |
 |---|---|---|---|
 | Billed monthly | $0 | $46 | $99 |
 | Billed yearly, per month | $0 | $38 | $79 |
-| Subscribers | Unlimited | Unlimited | Unlimited |
+| Subscribers | Not clear on the page | Unlimited | Unlimited |
 | Email sending | No | Unlimited | Unlimited |
 | Automated emails | No | Yes | Yes |
 | Forms and landing pages | Yes | Yes | Yes |
@@ -39,15 +43,17 @@ These prices come from Flodesk's own page. We read it on December 22, 2026, and 
 | Checkouts, upsells and subscriptions | No | No | Yes |
 | People who can log in | 1 | 1 | 3 |
 
-The yearly option is labeled "2 months free," and the sums agree. Twelve months of Email at $46 comes to $552, while a year at $38 is about $456. On Everything you'd save around $240 over the year.
+For most small businesses, Email is the plan to consider. It has everything a newsletter needs: unlimited sending, automated emails such as a welcome series, and your own look without Flodesk's branding. Move up to Everything only when you want to sell through Flodesk's checkout pages or need a second person to log in.
 
-There's a 14-day trial of the paid plans, and you don't need a card to start it. If you can, wait until you have a real newsletter ready to go. That way the two weeks tell you something useful.
+The yearly option is labeled "2 months free", and the figures agree. Twelve months of Email at $46 come to $552, and a year at $38 a month is about $456, so you save around $96. On Everything, you save around $240.
+
+You can try the paid plans for 14 days without a card. The trial is more useful if you wait until you have a real newsletter to send. Two weeks is enough time to write an issue, design it and see how your readers respond. It isn't enough if you spend the first ten days thinking about what to say.
 
 [![Flodesk's homepage, showing its designed email templates](/assets/blog/tools/flodesk.webp)](https://flodesk.com/)
 
-## When Flodesk is worth the price
+## When is Flodesk worth the price?
 
-Here's what the same $46 works out to for every 1,000 people on your list:
+A flat price is a better deal the more people you write to. You can see this if you divide the $46 by the size of the list:
 
 | Subscribers | Flodesk Email, a month | Cost per 1,000 people |
 |---|---|---|
@@ -57,7 +63,9 @@ Here's what the same $46 works out to for every 1,000 people on your list:
 | 10,000 | $46 | $4.60 |
 | 25,000 | $46 | $1.84 |
 
-So the value depends almost entirely on size. To see where the line falls, we put Flodesk next to MailerLite, which charges by subscribers, and Claritia, which charges by emails sent.
+The bill never changes, but a business with 500 subscribers pays fifty times as much for each reader as one with 25,000. Whether that is too much depends on what the same list would cost in another tool.
+
+To find that point, we compared Flodesk with two tools that charge in other ways. MailerLite charges by the number of subscribers. Claritia, which is our own product, charges by the number of emails you send.
 
 :::chart
 title: Monthly price as your list grows
@@ -70,49 +78,64 @@ series: Flodesk Email | MailerLite Comfort | Claritia
 25,000 people: 46 | 179 | 119
 :::
 
-All billed monthly. Flodesk and MailerLite read on December 22, 2026. Claritia assumes four emails a month to everyone.
+All three are billed monthly. Flodesk and MailerLite were read on December 22, 2026, and Claritia assumes four emails a month to everyone.
 
-Say you run a pottery studio with 1,200 people on your list. A tool like MailerLite would cost you $33 at the 2,500 size, so Flodesk is $13 more for now. If you're adding 300 people a month from classes and markets, though, you'd pass 5,000 in a little over a year. From then on Flodesk is the cheaper one, and the gap widens as you grow.
+At 500 people, MailerLite costs about a quarter of Flodesk's price. At 5,000, Flodesk is $3 cheaper. By 10,000 it costs about half as much as MailerLite, and by 25,000 about a quarter. So the line falls just under 5,000 subscribers. Find out which side of it you're on before you compare features.
 
-If your list has sat at 700 for two years, a flat price is mostly paying for room you don't use. It's good to weigh that up before you fall for the templates, which are lovely.
+Your list today is only half of the question. The other half is how fast it's growing. Here is an example with illustrative details. A pottery studio has 1,200 people on its list. In MailerLite it would fit the 2,500 size and pay $33, so Flodesk costs the studio $13 more a month for now. But the studio adds 300 people a month from its classes and the markets it visits:
 
-## What the Flodesk Email plan doesn't include
+:::board
+title: When the flat price starts to pay off
+columns: Time | Subscribers | MailerLite | Flodesk
+Today | 1,200 | +$33 | $46
+In 4 months | 2,400 | +$33 | $46
+In 13 months | 5,100 | $69 | +$46
+pop: chart | Growth decides it | Flodesk is cheaper after 5,000
+:::
 
-The word "unlimited" covers subscribers and sends. A few other things have edges, and it's kinder to find them now than halfway through a launch.
+The lower price is marked in each row. In a little over a year the list passes 5,000, and from then on Flodesk is the cheaper tool, by more each time the list grows. For the studio, paying $13 a month extra until then can be reasonable, because it avoids moving to a new tool later.
 
-**A second login.** The page lists one seat on Email, for the account owner. If you have an assistant, a business partner or a designer who needs access, the next step is Everything, which adds two seats. That takes a two-person team from $46 to $99 a month.
+Now take a studio whose list has stayed at 700 people for two years. The flat price protects it from growth that isn't happening. It would pay $46 every month for something that costs $19 in MailerLite. If that sounds like you, consider it before you spend time with the templates. They're very good, and it's easy to choose Flodesk for them without checking the price against the size of your list.
 
-**Selling.** Checkout pages, upsells, payment plans and sales tax all sit on Everything. Flodesk's pricing page has a question about what Checkout costs, but we couldn't read the answer, so ask about fees per sale before you price your products.
+## What doesn't the Flodesk Email plan include?
 
-**A dedicated IP.** It gives you a sending address on the internet that nobody shares, and it's a paid add-on. Most small lists do fine on the shared ones, so you can usually skip it.
+"Unlimited" refers to subscribers and emails. Some other things do have limits, and they're better to know about before you've built your emails in the tool.
 
-**Social posts.** The plans cover email, pages and checkout. If you also post to Instagram or LinkedIn, you'll keep a separate tool and bill for that.
+**A second login.** The page lists one seat on Email, for the account owner. If you have an assistant, a business partner or a designer who needs access, the next step is Everything, which has three seats. That takes a team of two from $46 to $99 a month, even if they never sell anything through it. For many small businesses, this is the limit that decides the real price.
+
+**Selling.** Checkout pages, upsells, payment plans and sales tax are all part of Everything. Flodesk's pricing page also has a question about what Checkout costs, but we couldn't read the answer. Ask whether there's a fee for each sale before you set the prices of your products.
+
+**A dedicated IP.** This is a sending address on the internet that nobody else shares, and Flodesk sells it as an add-on. Most small lists do well on the shared ones, so you can usually leave it out.
+
+**Social posts.** The plans cover email, pages and checkout. If you also post to Instagram or LinkedIn, you'll need another tool for that, and its price should be part of your comparison.
 
 ## How to pay less for Flodesk
 
-### 1. Start with the Email plan
+With most email tools, the first piece of advice is to remove inactive subscribers, because each one adds to the bill. That doesn't apply here. Cleaning your list still helps your emails reach the inbox, but it won't change what you pay. With Flodesk, you save by choosing the right plan at the right time.
 
-Upgrade in the month your product is ready, so you aren't paying an extra $53 a month while you're still writing it.
+### 1. Use the free plan to collect names first
 
-### 2. Pay monthly first, then yearly
+You can publish a form and a landing page at no cost. If you're starting from nothing, do that first, and pay for Email when there are enough people to write to. A $46 plan is hard to justify for 20 subscribers.
 
-Three months at $46 is $138. If you're still sending happily by then, the yearly price is a safe bet.
+### 2. Start with the Email plan
 
-### 3. Use the free plan to collect names early
+If you plan to sell a course or a guide later, it's tempting to begin with Everything so that all is ready. While you're still writing the product, though, that costs an extra $53 a month for checkout pages with nothing on them. Move up in the month you have something to sell.
 
-You can put up a form and a landing page at no cost, then start paying when there's someone to write to.
+### 3. Pay monthly first, then yearly
+
+The yearly price is lower, but you pay for twelve months in advance. Three months at $46 come to $138, and by the end of them you'll know whether you send regularly. If you do, the yearly price is a safe choice.
 
 ### 4. Count what Everything would replace
 
-If you already pay for a checkout tool or a sales page builder, add those bills up. When they come to more than $53 a month, moving up can lower your total.
-
-You'll notice "clean your list" isn't here. With most tools that's the first tip. With Flodesk it won't change the bill, though it still helps your emails reach the inbox.
+Everything looks expensive next to Email, but the comparison changes if you already pay for a checkout tool or a sales page builder. Add those bills together. If they come to more than $53 a month, moving up and canceling them lowers your total.
 
 ## Claritia vs Flodesk pricing
 
-If you're a team of one who only sends email, Flodesk is cheaper than [Claritia](/pricing) at every size, and you can stop reading here with a clear conscience.
+[Claritia](/pricing) is an agentic marketing platform for email, social posts, forms and campaigns. Its Growth plan costs $49 a month with 10,000 emails, and extra emails come in packs.
 
-The picture changes when two or three of you share the work. Claritia doesn't charge for teammates, so the fair match is Flodesk's Everything plan:
+If you work alone and only send email, Flodesk is cheaper than Claritia at every list size, and you don't need to compare them any further.
+
+The result is different when two or three people share the work. Claritia doesn't charge for teammates, while Flodesk needs the Everything plan for more than one login. So for a small team, these are the prices to compare:
 
 | List size | Flodesk, 3 people | Claritia, any number of people |
 |---|---|---|
@@ -122,38 +145,42 @@ The picture changes when two or three of you share the work. Claritia doesn't ch
 | 15,000 | $99 | $89 |
 | 25,000 | $99 | $119 |
 
-That's billed monthly, with everyone on the list getting four emails a month. Past 15,000 people Flodesk pulls ahead again, and if you email daily it wins much sooner.
+These are monthly prices, and everyone on the list receives four emails a month. Under these conditions, Claritia costs less up to 15,000 people, and Flodesk costs less again by 25,000. If you write more often than once a week, Flodesk catches up at a smaller list, because its emails are unlimited and ours aren't.
 
-What you get for the money is different too. Claritia plans a whole [campaign](/platform/campaigns) from one line: the emails, the sign-up form and the social posts, which can go to LinkedIn, Instagram, X or Facebook. It has no checkout pages of its own, although its forms can take a Stripe payment.
+You also get different things for the money. Flodesk is strongest at designing an email and selling from a checkout page. Claritia is made for planning a whole [campaign](/platform/campaigns). You describe it in one line, and it drafts the emails, the sign-up form and the posts for LinkedIn, Instagram, X or Facebook. Each piece waits for your approval:
 
 ![A spring menu campaign in Claritia, spread over Monday to Friday with emails, posts and a form](/assets/blog/ui/ui-campaigns-calendar.webp)
+
+For the pottery studio, a new season of classes would need all of these: an email to past students, a few photos on Instagram, and a form to reserve a place. If two people run the studio, they could both work on it for $49 a month at the current size of the list.
+
+Claritia has no checkout pages of its own, although its forms can take a Stripe payment. If you sell several products with upsells and payment plans, Flodesk's Everything plan suits you better.
 
 ## FAQs about Flodesk pricing
 
 ### Does Flodesk have a free plan?
 
-Yes, there's a plan at $0 a month. It covers forms, landing pages and a link-in-bio page. Email sending is crossed out on the plan's card, so you'd need Email or the trial to send a newsletter.
+Yes, at $0 a month. It covers forms, landing pages and a link-in-bio page. Email sending is crossed out on the plan's card, so you'd need the Email plan or the trial to send a newsletter.
 
 ### Does the Flodesk price go up as my list grows?
 
-No. That's the main idea behind it. The company says the price stays the same at any list size, on both paid plans.
+No. Flodesk says that the price stays the same at any list size, on both paid plans.
 
 ### How much is Flodesk per year?
 
-About $456 for Email and $948 for Everything. Paying month by month for the same year would be $552 and $1,188.
+It's about $456 for Email and $948 for Everything when you pay yearly. Paying month by month for the same year costs $552 and $1,188.
 
 ### Can two people use one Flodesk account?
 
-On Everything, up to three can. Email lists a single seat for the owner, so check with Flodesk if you need one more person and nothing else from the bigger plan.
+On Everything, up to three can. Email lists a single seat for the owner. If you need one more person and nothing else from the larger plan, ask Flodesk whether that's possible.
 
 ### Is Flodesk cheaper than Mailchimp?
 
-It depends on size. Mailchimp Standard is $20 at 500 contacts and $60 at 2,500, so the two cross somewhere in between. Our [Flodesk and Mailchimp comparison](/blog/flodesk-vs-mailchimp) looks at the features as well.
+It depends on the size of your list. Mailchimp Standard costs $20 at 500 contacts and $45 at 1,500, so it's cheaper for a small list. Past 1,500, the next size we read costs $60, and Flodesk is cheaper from there. Our [Flodesk and Mailchimp comparison](/blog/flodesk-vs-mailchimp) looks at the features as well.
 
 ## Get started with Claritia
 
-Take two numbers with you to Flodesk's pricing page: the size you expect your list to be a year from now, and the number of logins you need. If the first is over 5,000 and the second is one, it's a strong choice.
+Two numbers decide whether Flodesk is a good price for you: the size you expect your list to be a year from now, and the number of people who need to log in. If you expect more than 5,000 subscribers and you work alone, Flodesk is a strong choice. If your list is small and isn't growing, look at a tool that charges by subscribers. If several of you share the work, compare the team prices above.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** if there are more of you. The first 30 days cost nothing, so you can invite everyone on day one.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** if you'd like your whole team on one account. The first 30 days cost nothing, and you don't need a card.
 
-And if you're still collecting your first few hundred subscribers, our [small business email guide](/blog/email-marketing-for-small-business) will help you fill that list. Enjoy the making part. The tools can wait a week.
+If you're still collecting your first few hundred subscribers, our [small business email guide](/blog/email-marketing-for-small-business) explains how to build that list.
