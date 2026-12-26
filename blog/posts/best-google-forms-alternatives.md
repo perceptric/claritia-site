@@ -1,126 +1,104 @@
 ---
-title: 9 Best Google Forms Alternatives in 2026: Features and Pricing
-description: Compare the best Google Forms alternatives for 2026. See which tools add better design, payments, logic and meeting booking, and which import Google Forms.
+title: 9 Best Google Forms Alternatives in 2027: Features and Pricing
+description: Compare the best Google Forms alternatives for 2027. See which tools add better design, payments, logic and meeting booking, and which import Google Forms.
 category: Forms
 kind: form
 date: 2026-10-23
+updated: 2026-12-26
 ---
 
-If your Google Form is the first thing a customer sees from you, you may want a form that looks like your business and does something useful once they hit submit.
+The best free Google Forms alternative is Tally, which adds logic, payments and signatures without a response cap. If your forms bring in leads and each one needs a follow-up email, choose Claritia, which also imports the Google Forms you already have.
 
-If you'd like to keep paying $0, Tally is your closest upgrade. If your forms bring in leads and you want each one to get a quick reply, Claritia is the better fit, and it can import the Google Forms you already have.
+Google Forms is still a good tool for internal work. It's free with a Google account, several people can edit a form together, and answers go straight to Google Sheets. It falls short when customers fill in the form, because you can't fully match your brand, take a payment or send a follow-up in your own words without an add-on.
 
-Google Forms does a lot for you for free, and for plenty of jobs it's hard to beat:
+This guide compares nine alternatives on design, logic and price, shows what each free plan leaves out, and explains how to move a form without losing any requests.
 
-- Anyone with a Google account can build a form in minutes
-- Your answers land in Google Sheets
-- Several of you can edit a form together
-
-Things change when your form faces customers. You may want your own brand on it, logic that goes beyond sections, payments, or a way for a lead to book a call right after they answer. If you've reached that point, this guide is for you.
-
-**By the end of this guide, you'll know:**
-
-- How 9 Google Forms alternatives compare on design, logic and price
-- Which ones let you bring your forms or your Google Sheets along
-- When it makes sense to stay with Google Forms
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to import your Google Forms for free and start a follow-up email from each one.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to import your Google Forms and start a follow-up email from each one.
 
 ## Key takeaways
 
-- Google Forms is free and quick for internal surveys and quizzes. Forms that face customers often need more: your brand, logic beyond sections, payments or meeting booking.
-- Every other tool below has a free plan. With Claritia you get a 30-day free trial, and it imports your Google Forms on every plan.
-- Three things are worth looking at before you choose: whether the form can look like your business, how far the logic goes, and what happens after submit.
-- Top picks: [Claritia](/), [Tally](https://tally.so/), [Fillout](https://www.fillout.com/), [Microsoft Forms](https://www.microsoft.com/en-us/microsoft-365/online-surveys-polls-quizzes), [Typeform](https://www.typeform.com/), [Jotform](https://www.jotform.com/), [Paperform](https://paperform.co/), [Zoho Forms](https://www.zoho.com/forms/) and [SurveyMonkey](https://www.surveymonkey.com/).
-- [Claritia](/) is the one for you if your forms collect leads and each one should start a follow-up email. From Growth, the lead can reach your CRM too.
+- Keep Google Forms for polls, quizzes and staff surveys. Move the forms that customers see.
+- [Tally](https://tally.so/) has the most generous free plan. [Fillout](https://www.fillout.com/) is the better free choice for a team, with unlimited seats and 1,000 responses a month.
+- A free plan usually puts the tool's own badge on your form. Removing it costs from $24 to $139 a month, depending on the tool.
+- [Claritia](/) has a 30-day free trial and no lasting free plan. Its Google Forms import works on every plan, the trial included.
+- Compare tools on three things: your brand on the form, the depth of the logic, and what happens after someone submits.
+
+We read these prices on December 22, 2026. SurveyMonkey's individual plans and Zoho Forms' limits were read on December 26, and Zoho Forms' price in November 2026.
 
 ## What is a Google Forms alternative?
 
-A Google Forms alternative is a form builder that does the job Google Forms does for you now, usually with more control over the look, the logic and the next step. You share your form by link or on your site, and collect the answers there or in a spreadsheet.
+A Google Forms alternative is a form builder that does the same job with more control over the look, the logic and the next step. You share the form by link or on your site, and collect the answers there or in a spreadsheet.
 
-Let's give you a small tutoring center to run while we compare them. (It's made up, though you may know one like it.) You have three Google Forms:
+You may not need to replace every form. Here is an example for the rest of this guide, with illustrative details. A small tutoring center runs three Google Forms, and only one of them has outgrown the tool:
 
-- A poll asking your tutors when they can work
-- A short quiz after each math unit
-- A request form for parents who want a trial lesson
-
-The first two are fine where they are. Your tutors don't care how a poll looks, and the quiz marks itself.
-
-The third one is different. Picture a mom called Maya, who's comparing three tutoring centers for her son. She sees a plain form, gets a short thank-you message from you, and hears nothing until one of you opens the spreadsheet.
-
-:::photo woman-scarf-phone
-note: form | A trial lesson for Leo, age 9 | Asked at 9:40 in the evening
+:::board
+title: Which Google Forms should move?
+columns: Form | Who fills it in | Decision
+When can you work? | Tutors | +Keep
+Math quiz after each unit | Students | +Keep
+Ask for a trial lesson | Parents | -Move
+pop: flag | One form brings in new customers | It's worth the effort to replace
 :::
 
-That's the form worth moving, and your reasons are probably the usual ones:
+The poll and the quiz work well where they are. The trial lesson form is different. A parent named Maya is comparing three tutoring centers for her son Leo, who is 9. She sees a plain form, gets a short thank-you message, and hears nothing until someone opens the spreadsheet.
 
-- **Brand.** Your form should look like it belongs to your center.
-- **Logic and payments.** A parent of a 7-year-old and a parent of a 17-year-old need different questions from you, and some would happily pay for the trial lesson on the spot.
-- **A next step.** A follow-up email or a booked meeting should come right after submit.
+There are three common reasons to move a form like that:
 
-So as you compare tools, these are the features you'll want to look for:
-
-- Design controls for fonts, colors and layout
-- Conditional logic that shows or skips questions based on answers
-- Payments and calculations
-- Links to Google Sheets and your other tools
-- A way to bring your Google Forms across
-- Steps after submit, such as follow-up emails or meeting booking
+- **Brand.** The form is a parent's first contact with the center, so it should look like the center.
+- **Logic and payments.** Parents of a 7-year-old and a 17-year-old need different questions, and some would pay for the trial lesson right away.
+- **A next step.** A follow-up email or a booked time should come right after the form.
 
 ## How to choose a Google Forms alternative
 
-Almost every tool here has a free plan, so price alone won't decide it for you. What matters more is what each free plan leaves out. It helps to keep these five questions beside you as you read:
+Compare what each free plan leaves out, because almost every tool here has one. These five questions show the differences:
 
-- **Brand and design.** Can your form look like your business, with your colors and without someone else's badge?
-- **Logic.** Can your questions change with each answer, beyond simple sections?
-- **Lead follow-up.** Is there a follow-up email, or a meeting to book, after submit?
-- **Fair free plan.** Does it give you enough answers to try the tool for real before you pay?
-- **Easy move.** How quickly can you bring your Google Forms across?
+- **Brand and design.** Can the form use your colors and fonts, without someone else's badge?
+- **Logic.** Can questions change with each answer, beyond simple sections?
+- **Lead follow-up.** Does the person get an email, or a time to book, after they submit?
+- **Fair free plan.** Does it take enough answers to test the tool with real people?
+- **Easy move.** Can you bring your forms across, and keep Google Sheets?
 
-If "conditional logic" sounds like hard work, it's friendlier than its name. You're only telling the form what to ask next:
+Conditional logic matters most when one form serves different people. You set a rule such as "if the child is under 12, ask about reading," and each parent sees only the questions that apply:
 
-:::figure logic
-title: One form for ages 7 and 17
-You ask for the child's age first. Then little ones get a question about reading, and teenagers get one about exams.
+:::board
+title: One trial lesson form, two parents
+columns: Question | Leo, age 9 | Ana, age 17
+How old is your child? | 9 | 17
+Which skill needs work? | +Shown | -Skipped
+Which exam is coming up? | -Skipped | +Shown
+When could you come? | +Shown | +Shown
+pop: flow | The age decides the rest | Each parent answers three questions
 :::
 
-You don't have to move everything, either. Your poll and your quiz can stay in Google Forms while you move the one form that parents see.
+***Pro tip:** Open your Google Form on your phone and look at it as a new customer would. If nothing on the screen shows whose form it is, put brand and design first when you compare tools.*
 
-***Pro tip:** Try opening your Google Form on your own phone and pretending you've never heard of your business. If nothing on the screen tells you whose form it is, brand and design is the place to start.*
-
-And if it fails that little test, don't feel bad. Sometimes it's easier to start from a fresh form than to dress up an old one:
+A fresh form is often quicker than a redesign. If you need one for lessons, start from a finished version:
 
 :::banner photo
-title: A trial lesson form, ready for your first parent
-text: It asks for the student's name, the subject and the best time. You can add your own questions in a minute or two.
+title: Start from a finished trial lesson form
+text: It asks for the student's name, the subject and the best time. Change any question to fit your lessons.
 button: Open the trial lesson form
 link: /templates/education-trial-lesson
 show: two-women-red-laptop
 :::
 
-## The 9 best Google Forms alternatives in 2026
+## The 9 best Google Forms alternatives in 2027
 
-Here are the nine, and the last column gives you the main reason to choose each one over Google Forms:
+The last column gives the main reason to choose each tool over Google Forms:
 
 | Tool | Best for | Free plan | Paid from | Why switch from Google Forms |
 |---|---|---|---|---|
-| [Claritia](/) | Lead forms with follow-up email | 30-day free trial, 250 submissions | $39 a month, billed yearly | Imports Google Forms for free and adds follow-up |
-| [Tally](https://tally.so/) | A free upgrade in feel | Unlimited forms and submissions (fair use) | $24 a month, billed yearly | Same $0 price, with payments and logic |
-| [Fillout](https://www.fillout.com/) | Teams that build together | 1,000 responses a month | $15 a month, billed yearly | Unlimited seats and Google Sheets link |
-| [Microsoft Forms](https://www.microsoft.com/en-us/microsoft-365/online-surveys-polls-quizzes) | Microsoft 365 users | Up to 200 responses per form | See their pricing page | Works with Excel and Teams |
-| [Typeform](https://www.typeform.com/) | Branded customer forms | Yes, with a low response cap | $28 a month, billed yearly | One question at a time |
-| [Jotform](https://www.jotform.com/) | Many kinds of forms | 5 forms, 100 submissions a month | $34 a month, billed yearly | Huge template library |
+| [Claritia](/) | Lead forms with follow-up email | 30-day free trial, 250 submissions | $39 a month, billed yearly | Imports Google Forms and adds follow-up |
+| [Tally](https://tally.so/) | A free upgrade | Unlimited forms and submissions (fair use) | $24 a month, billed yearly | Still $0, with payments and logic |
+| [Fillout](https://www.fillout.com/) | Teams that build together | 1,000 responses a month | $15 a month, billed yearly | Unlimited seats and a Google Sheets link |
+| [Microsoft Forms](https://www.microsoft.com/en-us/microsoft-365/online-surveys-polls-quizzes) | Microsoft 365 users | 200 responses per form | Included in Microsoft 365 | Works with Excel and Teams |
+| [Typeform](https://www.typeform.com/) | Polished customer forms | 10 responses a month | $28 a month, billed yearly | One question at a time |
+| [Jotform](https://www.jotform.com/) | Many kinds of forms | 5 forms, 100 submissions a month | $34 a month, billed yearly | Very large template library |
 | [Paperform](https://paperform.co/) | Forms that read like a page | 30 submissions a month | $49 a month, billed yearly | Page-style design |
-| [Zoho Forms](https://www.zoho.com/forms/) | Zoho users | 3 forms, 500 submissions a month | See their pricing page | Zoho CRM link |
-| [SurveyMonkey](https://www.surveymonkey.com/) | Research surveys | Basic plan, 10 questions per survey | $39 a month, billed yearly | Survey analysis tools |
+| [Zoho Forms](https://www.zoho.com/forms/) | Zoho users | 3 forms, 500 submissions a month | $10 a month, billed yearly | Zoho CRM link |
+| [SurveyMonkey](https://www.surveymonkey.com/) | Research surveys | 10 questions per survey | $39 a month, billed yearly | Survey analysis tools |
 
-A few patterns are worth knowing before you read the reviews:
-
-- **If you want to stay free:** Tally, Fillout and Microsoft Forms leave you the most room.
-- **If you want to look better:** Typeform and Paperform put the most into design.
-- **If you want to do more with each answer:** Claritia follows up, and SurveyMonkey analyzes.
-
-You're probably not used to counting responses, because Google Forms never made you. On a free plan elsewhere, you'll often have to:
+Google Forms has no monthly limit to watch, but most free plans here do. The next chart leaves out Tally, which has no set cap within fair use, and Microsoft Forms, which allows 200 responses per form:
 
 :::chart
 title: Answers a month you can take on the free plan
@@ -132,507 +110,488 @@ Paperform: 30
 Typeform: 10
 :::
 
-Tally has no set cap within fair use, and Microsoft Forms allows 200 for each form. If you get five trial lesson requests a week, all but Typeform would hold you for now. So what else do they do for you?
+The tutoring center gets about five requests a week, or 22 a month. Every free plan in the chart except Typeform's would hold them, although Paperform's leaves little room.
+
+The second cost to check is the badge. Free forms usually carry the tool's name, which works against you when the goal is to look like your own business. This is the first plan on each tool that removes it, billed yearly:
+
+:::board
+title: What a form with only your brand costs
+columns: Tool | First plan without a badge | Price a month
+Tally | #Pro | $24
+Claritia | #Growth | $39
+Fillout | #Pro | $40
+Paperform | #Pro | $49
+Typeform | #Plus | $56
+SurveyMonkey | #Premier | $139
+pop: star | The first paid plan may not be enough | Fillout Starter still shows a small badge
+:::
+
+Jotform's and Zoho Forms' pricing pages don't state clearly which plan removes their name, so check that during a test.
 
 ## 1. Claritia
 
-[Claritia](/) is an agentic marketing platform where your emails, social posts, forms and campaigns live together. It's our own tool, and it makes the most sense when your Google Form brings in leads. Google Forms leaves you once someone hits submit, and that's where Claritia picks things up.
+[Claritia](/) is an agentic marketing platform where forms, emails, social posts and campaigns work together. It's our own product, and it makes the most sense when your Google Form brings in leads. Google Forms stores the answer. Claritia stores it and starts the follow-up.
 
-At your tutoring center, the trial lesson form would come across with its questions in place. After that, any parent who fills it in gets a follow-up email from you, even at 10 at night:
+The import copies your questions, help text, options and required fields. Your old answers stay in Google, and your original form isn't changed. Moving a form takes four steps:
+
+1. Import the Google Form from its edit link.
+2. Add logic, so each parent sees only the questions that fit.
+3. Read the follow-up email Claritia drafts, and approve it.
+4. Share the new link, or put the form on your site.
+
+Follow-up emails come with every plan. From Growth, you can write them in your own words and choose when they go out. If the tutoring center did that, Maya could fill in the form at 9:40 in the evening and get this reply while the office is closed:
 
 :::email
 from: Your tutoring center
 subject: A trial lesson for Leo
-Hi Maya, thanks for telling us about Leo. Fractions trip up a lot of nine-year-olds, so he's in good company.
-One of our math tutors will write to you tomorrow with two times that could work. Here's what a first lesson looks like.
+Hi Maya, thank you for telling us about Leo. Many of our nine-year-olds start with fractions, so our tutors know where to begin.
+A math tutor will email you tomorrow with two possible times. This page shows what happens in a first lesson.
 button: See a first lesson
+pop: mail | Sent after the form | Leo's name and subject come from the answers
 :::
 
-Moving a form takes you a few short steps:
-
-1. Import the Google Form, which is free on every plan
-2. Add logic, so each parent sees only the questions that fit
-3. Read the follow-up email Claritia drafts in your brand's voice, and approve it
-4. Share the new link, or put the form on your site
-
-One thing you should know first is that the import brings your questions and leaves your old answers in Google Sheets. Your original form isn't changed, so you can go back if you like.
+Later emails can wait a few days, or change with the child's age.
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
-If writing that first email is the part you'd put off (it usually is), you can ask for it in a sentence and change whatever doesn't sound like you:
-
-:::window agentic
-:::
-
-### Key features
-
-- **Google Forms import:** On every plan, so you keep your questions.
-- **Logic:** Conditional logic and step skips, with calculations and hidden fields for UTM tags, the labels in a link that tell you which campaign it came from.
-- **Styles and templates:** You can pick from 108 form styles and 1,000 templates, with your own brand from Growth.
-- **Follow-up after submit:** Every answer can begin an email workflow, which can wait a day or branch by what the person told you.
-- **Claritia's AI form builder:** You can draft a new form from one plain sentence, or let it read your website and build one.
-- **CRM and spreadsheets:** From Growth, your leads go to your CRM and your answers to Google Sheets.
+The finished form has its own link, and one script tag puts it on your site as part of the page, a popup or a side tab:
 
 ![Claritia's Share screen with the form link, the embed code and the ways the form can show on a page](/assets/blog/ui/ui-forms-share.webp)
 
+### Key features
+
+- **Google Forms import:** on every plan.
+- **Logic:** conditional questions and page skips, plus calculations and hidden fields that record which campaign each person came from.
+- **Styles and templates:** 108 form styles and 1,000 templates, with your own brand from Growth.
+- **Follow-up after submit:** each answer can start an email workflow.
+- **Claritia's AI form builder:** drafts a new form from one plain sentence.
+- **CRM and spreadsheets:** from Growth, leads go to your CRM and answers to Google Sheets.
+
 ### Pros
 
-- **Easy move:** You can bring your Google Forms across for free.
-- **Logic for free:** Conditional logic and calculations are on every plan.
-- **Free teammates:** Unlimited on every plan, so you can keep building forms together.
+- **Easy move:** your questions come across without retyping.
+- **Logic on every plan:** you can build a form that adapts during the trial.
+- **Free teammates:** no plan limits them, so shared editing continues.
 
 ### Cons
 
-- **Newer tool:** Its app marketplace and community are smaller than Google's.
-- **No lasting free plan:** Google Forms stays free for you, while Claritia is free for 30 days.
-- **No mobile app:** There's no native mobile app, so you'd open it in your phone's browser.
-- **No built-in meeting booking:** You'd use a scheduling tool next to it, and link to it from the thank-you screen.
-- **No Zapier or Make apps yet:** They're on the way.
+- **No lasting free plan:** Google Forms stays free, and Claritia's trial ends after 30 days.
+- **Google Sheets needs a paid plan:** the connection starts on Growth.
+- **No built-in meeting booking:** you link to your scheduling tool from the thank-you screen.
+- **No mobile app:** you work in the browser on your phone.
+- **Newer tool:** its community is smaller than Google's, and Zapier and Make apps aren't available yet.
 
 ### Pricing
 
-You can try it for 30 days, and you don't need a card. After that, you choose a plan by the number of emails you send, and each one has forms, social posts and unlimited teammates:
+The bill follows your email volume. Each plan also covers forms, social posts and as many teammates as you like:
 
-- **Free trial:** $0 for 30 days, which gives you 1,000 emails, 250 form submissions and 100 AI credits.
-- **Growth:** $49 a month, or $39 billed yearly. Your month has 10,000 emails, 2,000 submissions and 1,000 AI credits in it, and you can connect HubSpot and other CRMs, collect e-signatures and take Stripe payments.
-- **Pro:** $149 a month, or $119 billed yearly. That's 50,000 emails, 10,000 submissions and 5,000 AI credits a month. Partial answers, a custom tracking domain, inbox health and follow-up emails from your own domain start here.
-- **Scale:** $399 a month, or $319 billed yearly. That covers 200,000 emails and 15,000 AI credits a month with unlimited submissions, plus Salesforce and your own domain for forms.
-- **Enterprise:** Custom volume, with a named account manager to call on.
+- **Free trial:** 30 days with no card, 1,000 emails, 250 form submissions and 100 AI credits.
+- **Growth:** $49 a month, or $39 billed yearly. That covers 2,000 submissions, 10,000 emails and 1,000 AI credits a month. CRM connections, e-signatures and Stripe payments start here.
+- **Pro:** $149 a month, or $119 billed yearly, for 50,000 emails, 10,000 submissions and 5,000 AI credits. It also saves partial answers, and follow-ups can come from your own domain.
+- **Scale:** $399 a month, or $319 billed yearly, for 200,000 emails, 15,000 AI credits and unlimited submissions. Salesforce and a custom form domain are on this plan.
+- **Enterprise:** custom volume and a named account manager.
 
-A busy month doesn't push you into a bigger plan, since you can add 10,000 emails for $10 a month on any paid one.
+If a month runs over, 10,000 extra emails cost $10.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** and bring your first Google Form across without retyping a question.
 
 ## 2. Tally
 
-[Tally](https://tally.so/) is a free form builder that works like a document. It keeps the best part of Google Forms, the $0 price, and gives you a nicer form for it. It's the one to try first if you like things simple.
+[Tally](https://tally.so/) is a free form builder that works like a document. It's the first one to try if you want better forms and need to keep paying $0.
 
-You build by typing, much like in a Google Doc, and add blocks where you need them. Compared with Google Forms, here's what you gain on the free plan:
+You type your questions and add blocks where you need them. Compared with Google Forms, the free plan gives you:
 
 - Conditional logic and calculations
-- Stripe payments
+- Stripe payments, with no extra fee from Tally
 - Signatures and file uploads
 - Your own thank-you page, or a redirect to any page you choose
 
-Your trial lesson form could look something like this, and nobody would guess it cost you nothing:
+That covers most of what the tutoring center wants. Its form could ask:
 
 :::form
 title: Ask for a trial lesson
-text: Two minutes, and you'll hear from us tomorrow.
+text: It takes about two minutes. We reply the next working day.
 Your child's name | Leo
-How old are they? | 5 to 7 / *8 to 11* / 12 and up
+How old is your child? | 5 to 7 / *8 to 11* / 12 and up
 What would you like help with? | *Math* / Reading / Something else
-What's been tricky lately? | Fractions, mostly
+Which topic is hardest right now? | Fractions
 button: Ask for a lesson
 :::
 
-Forms and submissions are unlimited within fair use, so you wouldn't need to count parents. The one thing you might mind is Tally's name at the bottom of your form.
+Look elsewhere if you want a follow-up email to the parent on the free plan. Tally's emails to respondents start on Pro.
 
 [![Tally homepage](/assets/blog/tools/tally.webp)](https://tally.so/)
 
 ### Key features
 
-- **No limits to track:** You can collect as much as you like for free, under fair use, on as many forms as you need.
-- **Payments and calculations:** Both on the free plan.
-- **Free integrations:** Links to Google Sheets and Notion, with Slack and Airtable as well.
-- **Finish screens:** A custom thank-you page and redirect on completion at no cost.
-- **Blocks and details:** Contact details, ratings, hidden fields and answer piping, which drops an earlier answer into a later question.
-- **Where it shows:** Embedded in your page, or as a popup.
-- **Privacy:** Your data is hosted in Europe, and there's no cookie tracking.
+- **No set limits:** unlimited forms and submissions for free, under fair use.
+- **Free integrations:** Google Sheets, Notion, Airtable, Zapier and Make.
+- **Answer piping:** an earlier answer, such as the child's name, can appear in a later question.
+- **Privacy:** data is hosted in Europe, with no cookie tracking.
 
 ### Pros
 
-- **Still $0:** You pay the same as for Google Forms, and you get more features.
-- **Logic for free:** Logic is on the free plan.
+- **Still $0:** you pay the same as for Google Forms and get more features.
+- **Answers stay in Google Sheets:** whoever reads the spreadsheet today can keep doing so.
 
 ### Cons
 
-- **Free plan branding:** Free forms show Tally branding.
-- **Teams cost more:** Team collaboration and custom domains need Pro.
+- **Tally's name on free forms:** you need Pro to remove it.
+- **Team features cost more:** unlimited team members and custom domains need Pro.
+- **File size:** free uploads stop at 10 MB a file.
 
 ### Pricing
 
-- **Free:** $0, for as many forms and submissions as you like under fair use.
-- **Pro:** $24 a month billed yearly, or $29 billed monthly.
-- **Business:** $74 a month billed yearly, or $89 billed monthly.
+- **Free:** no charge for unlimited forms and submissions, under fair use.
+- **Pro:** $29 a month, or $24 on yearly billing.
+- **Business:** $89 a month, or $74 on yearly billing.
 
 ## 3. Fillout
 
-[Fillout](https://www.fillout.com/) is an online form builder made for teams that work on forms together. Every plan has unlimited seats, so sharing works the way it does in Google Forms.
+[Fillout](https://www.fillout.com/) is an online form builder with unlimited seats on every plan. It suits teams that share form work the way they do in Google Forms.
 
-You can hold on to your spreadsheet habit, too. The free plan takes 1,000 responses a month and links to Google Sheets, so whoever tracks your requests today can carry on in the same place.
+The free plan takes 1,000 responses a month, includes logic and payments, and connects to Google Sheets, HubSpot, Notion and Mailchimp. Forms can also turn answers into a PDF. From Starter, people can log in later and change what they sent.
 
-On top of that, your form can:
+Its scheduling forms are the clearest gain over Google Forms. They sync with Google Calendar or Outlook, so a parent picks a lesson time inside the form:
 
-- Offer a time to talk, synced with Google Calendar or Outlook
-- Take a payment
-- Turn the answers into a PDF
-- Let people log in later and change what they said
-
-:::figure book
-title: A parent picks the lesson time inside the form
-Fillout's scheduling forms sync with your calendar, so you can skip the "does Tuesday work?" emails.
+:::board
+title: Trial lessons booked through the form
+columns: Student | Subject | Lesson time | Calendar
+Leo, 9 | Math | Tue, 4:00 pm | +Added
+Ana, 17 | Chemistry | Tue, 5:30 pm | +Added
+Omar, 12 | Reading | Thu, 4:00 pm | +Added
+pop: cal | The form fills the calendar | Nobody emails back and forth about times
 :::
 
-If you've ever spent an afternoon agreeing on a Tuesday, you'll see the appeal.
+At 22 requests a month, the center would use a small part of the free plan.
 
 [![Fillout homepage](/assets/blog/tools/fillout.webp)](https://www.fillout.com/)
 
 ### Key features
 
-- **Unlimited seats:** On every plan.
-- **Big free plan:** 1,000 responses a month.
-- **Logic and payments:** Both come with the free plan.
-- **Spreadsheet links:** Google Sheets and Airtable at no cost.
-- **Ways to build:** You can describe the form for its AI, or drag and drop. File uploads and signatures are there when you need them.
-- **Room to grow:** Workflows, custom domains and native integrations.
+- **No seat limit:** every plan has unlimited users and forms.
+- **Free connections:** Airtable and webhooks, along with the tools named above.
+- **Two ways to build:** describe the form to its AI, or drag and drop the parts.
+- **Room to grow:** signatures and redirects from Starter, and a custom domain on Business.
 
 ### Pros
 
-- **Built for teams:** You can all build forms together, as in Google Forms.
-- **Sheets for free:** Your answers can still land in Google Sheets.
+- **Built for teams:** everyone can edit forms at no extra cost.
+- **A large free plan:** 1,000 responses a month is enough for most small businesses.
 
 ### Cons
 
-- **Free plan branding:** Your free forms carry a Fillout badge.
-- **Partial submissions cost more:** They're a Business feature, so you won't see half-finished requests before then.
+- **A badge on free forms:** Starter keeps a lighter one, and Pro removes it.
+- **Partial submissions are on Business:** below that plan, you can't see half-finished requests.
 
 ### Pricing
 
-- **Free:** $0, for up to 1,000 responses a month.
-- **Starter:** $15 a month, billed yearly.
-- **Pro:** $40 a month, billed yearly.
-- **Business:** $75 a month, billed yearly.
+All prices are billed yearly:
+
+- **Free:** up to 1,000 responses a month.
+- **Starter:** $15 a month for 2,000 responses.
+- **Pro:** $40 a month for 5,000 responses.
+- **Business:** $75 a month for unlimited responses.
 
 ## 4. Microsoft Forms
 
-[Microsoft Forms](https://www.microsoft.com/en-us/microsoft-365/online-surveys-polls-quizzes) is Microsoft's own version of Google Forms, and you'll feel at home in about a minute. It's simple, it's free with a Microsoft account, and it fits you well if your school or office already works in Excel and Teams.
+[Microsoft Forms](https://www.microsoft.com/en-us/microsoft-365/online-surveys-polls-quizzes) is Microsoft's tool for surveys, quizzes and polls, and it works much like Google Forms. Choose it if your school or office already uses Excel and Teams.
 
-You'll recognize almost everything in it:
+It has choice, text, rating and Likert questions, branching logic and themes. You can also make a form from an Excel workbook, and its AI suggests questions and designs.
 
-- Surveys, polls and quizzes
-- Choice, text, rating and Likert questions (the "strongly agree to strongly disagree" kind)
-- Branching logic and themes
-- Results that update as your answers come in
-
-A few things are its own, such as making a form from an Excel workbook, and AI that suggests questions and designs to you.
-
-Because it's so alike, it won't fix the problems that are pushing you away from Google Forms. Your trial lesson form would still look plain, so you'd make this move for the Microsoft tools around it.
+Because the two tools are so similar, the trial lesson form would still look plain. The reason to move is the Microsoft software around it.
 
 [![Microsoft Forms homepage](/assets/blog/tools/microsoft-forms.webp)](https://www.microsoft.com/en-us/microsoft-365/online-surveys-polls-quizzes)
 
 ### Key features
 
-- **Free:** With a Microsoft account.
-- **Excel:** Your answers open in Excel.
-- **Quizzes and polls:** The same kinds you'd make in Google Forms.
-- **Sharing:** Send the form by link.
-- **High limits:** Up to 5,000,000 responses for each form, on business and school accounts.
+- **Excel:** answers open in a workbook.
+- **Size:** up to 200 questions in a form, and up to 400 forms.
 
 ### Pros
 
-- **Familiar:** It works much like the Google Forms you know, inside Microsoft 365.
-- **Room to grow:** Very high response limits on business and school accounts.
+- **Familiar:** there's little to learn if you know Google Forms.
+- **Very high limits at work and school:** those accounts can take millions of responses.
 
 ### Cons
 
-- **Free limit:** Free accounts take up to 200 responses per form.
-- **Simple design:** Design and logic are about as simple as what you have in Google Forms.
+- **A low limit on free accounts:** 200 responses per form.
+- **Simple design:** the look and the logic are about as basic as in Google Forms.
 
 ### Pricing
 
-- **Free:** With a Microsoft account, up to 200 responses per form.
-- **Business and school:** It comes with Microsoft 365. See their pricing page.
-
-The gap between those two is the biggest one you'll see in this article:
+Microsoft Forms is free with a personal account and comes with Microsoft 365 for business and education. The account you sign in with decides how many responses each form can take:
 
 :::stats
-title: Responses each Microsoft form can take
-200 | with a free account
-5,000,000 | with a business or school account
+title: Responses per form in Microsoft Forms
+200 | on a free personal account
+1,000 | on a paid personal account
+5,000,000 | on a business or school account
 :::
 
-So if your school already pays for Microsoft 365, you may have more room than you realize.
+If your school already pays for Microsoft 365, you have far more room than the free plan suggests. [Microsoft's limits page](https://support.microsoft.com/en-us/forms/form-question-response-and-character-limits-in-microsoft-forms) lists the details.
 
 ## 5. Typeform
 
-[Typeform](https://www.typeform.com/) is a form builder that asks one question at a time. Imagine someone at your front desk asking Maya one friendly question, waiting for the answer, and then asking the next. It's for you if you want your form to look nothing like a list.
+[Typeform](https://www.typeform.com/) is a form builder that shows one question at a time. It suits short, customer-facing forms where design matters more than volume.
 
-You could ask about the child, the subject and the goal one at a time, in a design that fits your brand:
+A long list can put people off before they start. In Typeform, Maya would see one short question on each screen:
 
-:::chat
-You: Who are the lessons for?
-Maya: My son Leo. He's 9.
-You: Lovely. What would you like him to feel better about?
-Maya: Fractions, please. We've had tears.
+:::steps
+title: The trial lesson form, one screen at a time
+users | Who are the lessons for? | "My son Leo, he's 9"
+page | Which subject? | "Math"
+pen | What should improve? | "Fractions"
+check | Where can we reach you? | Her email address
 :::
 
-That care comes at a price, so there are a few things you should know before you fall for it:
-
-- The free plan stops at 10 responses a month
-- Basic allows you 100 a month, for 1 user
-- Every plan has a cap, and if you come from Google Forms you're not used to counting
+The limits need checking first. The free plan stops at 10 responses a month, and Basic takes 100 for one user. When you reach the limit, your forms go private until the next month or until you upgrade.
 
 [![Typeform homepage](/assets/blog/tools/typeform.webp)](https://www.typeform.com/)
 
 ### Key features
 
-- **One-question layout:** People see one question at a time.
-- **Design:** Strong design controls and many templates.
-- **Logic:** Sends people down different paths, on the free plan too.
-- **AI help:** Drafts and brands a form from your prompt, and sums up the themes and tone of the answers.
-- **Video and audio replies:** Handy when people have more to tell you than they'd type.
-- **Connections:** Google Sheets, HubSpot and Notion, plus Stripe payments and Calendly meetings.
-- **Users:** Up to 5 users on Business.
+- **Design:** strong controls and many templates.
+- **Logic:** different paths for different people, on every plan.
+- **AI help:** drafts a form from your prompt and summarizes the themes in the answers.
+- **Video and audio replies:** people can speak their answer.
+- **Connections:** Google Sheets, HubSpot, Notion, Stripe and Calendly.
 
 ### Pros
 
-- **Brand-ready forms:** Polished design that fits your brand.
-- **Smart paths:** Logic changes the questions for each person.
+- **Polished forms:** the design needs little work from you.
+- **No cap on forms:** you can build as many as you like for free.
 
 ### Cons
 
-- **Tight Basic plan:** 100 responses a month and 1 user, so your colleagues are out.
-- **Low free cap:** The free plan has a low response cap, at 10 a month.
+- **Tight limits:** 10 free responses a month, or 100 on Basic.
+- **One user on Basic:** shared editing starts on Plus, with three seats.
+- **Typeform's name stays on Basic:** removing it takes Plus.
 
 ### Pricing
 
-- **Basic:** $28 a month billed yearly ($39 monthly).
-- **Plus:** $56 a month, billed yearly.
-- **Business:** $91 a month, billed yearly.
+- **Basic:** $28 a month billed yearly, or $39 monthly.
+- **Plus:** $56 a month billed yearly, for 1,000 responses.
+- **Business:** $91 a month billed yearly, for 10,000 responses and 5 users.
 
 ## 6. Jotform
 
-[Jotform](https://www.jotform.com/) is a form builder that covers far more kinds of forms than Google does. If you've ever thought "I wish Google Forms could do that", it probably can. It works best when you build them all yourself, because plans below Enterprise are for one user.
+[Jotform](https://www.jotform.com/) is a form builder that covers far more kinds of forms than Google does. It works best when one person builds everything, because plans below Enterprise are for a single user.
 
-With it, you can:
+Beyond basic questions, it can:
 
 - Collect a signature
-- Take a one-time or a monthly payment
+- Take a one-time or recurring payment
 - Turn an answer into a PDF
 - Show the form in another language
 - Send a request to someone for approval
 
-The very large template library helps you too. You could start from a ready-made enrollment form and spend your time on the wording.
+The template library saves the most time, because you start from a finished form and change the wording. The tutoring center's three forms would fit on the free plan, but only one person could log in.
 
 [![Jotform homepage](/assets/blog/tools/jotform.webp)](https://www.jotform.com/)
 
 ### Key features
 
-- **Templates:** A very large template library.
-- **Widgets:** Many widgets for special fields like signatures and payments.
-- **Logic:** Conditional logic, answer piping and prefilled fields.
-- **After submit:** Your answers can go to CRMs and spreadsheets, or to Jotform's own tables, approvals, e-signatures and reports.
-- **Mobile apps:** You can fill in and manage forms on your phone.
-- **HIPAA features:** On Gold and Enterprise.
+- **Templates and widgets:** a very large library, with special fields for almost any need.
+- **Logic:** conditional logic, answer piping and prefilled fields.
+- **After submit:** answers can go to CRMs and spreadsheets, or to Jotform's own tables, approvals and reports.
+- **Mobile apps:** fill in and manage forms on your phone.
+- **HIPAA features:** on Gold and Enterprise.
 
 ### Pros
 
-- **Range:** You can make far more form types than in Google Forms.
-- **Forms on the go:** The mobile apps are handy when you're between lessons.
+- **Range:** it handles signatures, orders and approvals as well as questions.
+- **Works away from a desk:** the apps suit front desks and events.
 
 ### Cons
 
-- **Small free plan:** It stops at 5 forms and 100 submissions a month.
-- **Single user:** Plans below Enterprise are for one user, so you'd lose the shared editing you have today.
+- **One user:** you lose the shared editing you have today.
+- **Small free plan:** 5 forms, 100 submissions and 10 payments a month.
 
 ### Pricing
 
 - **Free:** 5 forms and 100 submissions a month.
-- **Bronze:** $34 a month billed yearly ($39 monthly).
-- **Silver:** $39 a month, billed yearly.
-- **Gold:** $99 a month, billed yearly.
-
-Your three forms would fit on the free plan. It's the one login that would make you think twice.
+- **Bronze:** $34 a month billed yearly, for 25 forms and 1,000 submissions.
+- **Silver:** $39 a month billed yearly, for 50 forms and 2,500 submissions.
+- **Gold:** $99 a month billed yearly, for 100 forms and 10,000 submissions.
 
 ## 7. Paperform
 
-[Paperform](https://paperform.co/) is a form builder that turns your form into a page, with text and images between the questions. A Google Form starts with the questions. Here, you can start with the reasons to answer them, and that helps when people need some convincing first.
+[Paperform](https://paperform.co/) is a form builder that turns a form into a full page, with text and images between the questions. Choose it when people need information before they'll answer.
 
-Your tutoring center's version might run in this order:
+A Google Form opens with the first question. On a Paperform page, the tutoring center could make its case first:
 
-1. A photo of a lesson and a few lines about how tutoring works
+1. A photo of a lesson, and a few lines about how tutoring works
 2. The prices
-3. The questions about age, subject and goals
+3. Questions about age, subject and goals
 4. A time for the trial lesson, and the payment
 
-Every plan has unlimited users, so sharing the work costs you nothing extra.
+Bookings, conditional logic and payments work on the free plan. Formulas and emails to the person who answered start on Pro.
 
 [![Paperform homepage](/assets/blog/tools/paperform.webp)](https://paperform.co/)
 
 ### Key features
 
-- **Page-style editor:** Room for content around your questions, or one question at a time.
-- **Unlimited users and forms:** On every plan.
-- **Unlimited submissions:** On paid plans, under fair use.
-- **Logic and formulas:** Conditional logic, and spreadsheet-style formulas for prices and scores.
-- **Bookings, payments and contracts:** Appointments, Stripe payments, and e-signatures through Papersign.
-- **Connections:** Integrations with CRMs, email tools and spreadsheets, plus Stepper workflows.
-- **Free trial:** 7 days, and you don't need a card.
+- **Page-style editor:** content around your questions, or one question at a time.
+- **Unlimited users and forms:** on every plan.
+- **Payments:** Stripe, PayPal, Braintree and Square, with no fee from Paperform.
+- **Contracts:** e-signatures through Papersign.
+- **Connections:** CRMs, email tools and spreadsheets.
 
 ### Pros
 
-- **Room to explain:** You can put text and images between your questions.
-- **Whole team included:** Unlimited users on every plan.
+- **Room to explain:** the form can replace a separate landing page.
+- **Whole team included:** you never pay for an extra user.
 
 ### Cons
 
-- **Small free plan:** It takes 30 submissions a month.
-- **Higher price:** You'd start paying at a higher price than with most tools here.
+- **Small free plan:** 30 submissions a month, with a Paperform badge.
+- **Higher price:** its first paid plan is the most expensive in the table above.
 
 ### Pricing
 
 - **Free:** 30 submissions a month.
-- **Pro:** $49 a month billed yearly, or $59 billed monthly.
-- **Business:** $124 a month billed yearly, or $149 billed monthly.
+- **Pro:** $49 a month billed yearly, with unlimited submissions under fair use.
+- **Business:** $124 a month billed yearly.
 
 ## 8. Zoho Forms
 
-[Zoho Forms](https://www.zoho.com/forms/) is Zoho's online form builder. It does with Zoho CRM what Google Forms does with Sheets, so it's a solid step up for you if you're on Zoho apps.
+[Zoho Forms](https://www.zoho.com/forms/) is Zoho's online form builder. It connects to Zoho CRM as closely as Google Forms connects to Sheets, so it's a sensible step up for a business that runs on Zoho.
 
-Paid plans have unlimited forms and high caps, from 10,000 submissions a month on Basic. You also get more help with messy, real-world paperwork:
+It's also strong on paperwork:
 
-- A photo or PDF of your paper form becomes an online form
+- A photo or PDF of a paper form becomes an online form
 - Business cards and IDs fill in the fields for you
-- The mobile app keeps collecting entries when you're offline
-- Requests can go through several levels of approval
+- The mobile app collects entries offline
+- Requests can pass through several levels of approval, from Standard
 
-If you've never used Zoho, this probably isn't the reason to begin. You'd be better off trying Tally or Fillout first.
+If you don't use other Zoho apps, compare Tally and Fillout first. Both have a more generous free plan.
 
 [![Zoho Forms homepage](/assets/blog/tools/zoho-forms.webp)](https://www.zoho.com/forms/)
 
 ### Key features
 
-- **Zoho CRM:** A close link with Zoho CRM.
-- **Unlimited forms:** On paid plans.
-- **High limits:** 10,000 submissions a month on Basic.
-- **Users:** Up to 10 users on Standard.
-- **Building forms:** Start from a prompt, then use many field types, subforms and payments, with no code.
-- **Mobile app:** For collecting answers on the go.
+- **Zoho CRM:** a close link between forms and customer records.
+- **Google Sheets:** answers can go there too, on every plan.
+- **Building:** start from a prompt, then add subforms, payments and logic without code.
 
 ### Pros
 
-- **High caps:** Plenty of room on paid plans.
-- **Zoho fit:** It works closely with your Zoho CRM.
+- **High limits for the price:** 10,000 submissions a month on the first paid plan.
+- **Zoho fit:** answers arrive in apps you already have open.
 
 ### Cons
 
-- **Small free plan:** 3 forms and 1 user, which is exactly your three forms and none of your colleagues.
-- **Best inside Zoho:** You'll feel its limits if you don't use other Zoho apps.
+- **Small free plan:** 3 forms and 1 user, so there's no shared editing.
+- **Best inside Zoho:** much of its value depends on the other apps.
 
 ### Pricing
 
-- **Free:** 3 forms, 500 submissions a month and 1 user.
-- **Basic:** 10,000 submissions a month.
-- **Standard:** Up to 10 users.
-
-For prices, see their pricing page.
+- **Free:** 3 forms and 500 submissions a month, for 1 user.
+- **Basic:** unlimited forms and 10,000 submissions a month for 1 user. It was $10 a month billed yearly in November 2026.
+- **Standard:** 25,000 submissions a month for up to 10 users.
 
 ## 9. SurveyMonkey
 
-[SurveyMonkey](https://www.surveymonkey.com/) is a survey tool built for customer feedback and research. It's worth your time if you use Google Forms mainly for surveys, and you'd like more out of the results than a chart for each question.
+[SurveyMonkey](https://www.surveymonkey.com/) is a survey tool for customer feedback and research. Choose it if you use Google Forms mainly for surveys and need more than one chart per question.
 
-It goes further than Google at both ends of the job:
+It offers expert-written questions and a paid panel for reaching people outside your list. Its AI also sorts long answers into themes. For a yearly parent survey, that turns 30 comments into a short list of priorities:
 
-- **Asking:** Templates, questions written by experts, or a first draft from a short AI prompt
-- **Sending:** Link, email, text message, QR code or website embed
-- **Reading:** Charts, with AI that sorts your open answers into themes
-- **Reaching more people:** A global panel of paid respondents
-
-:::figure measure
-title: What your parents said, sorted for you
-You ask once a year how things are going, and the long answers come back grouped by theme.
+:::board
+title: What 30 parents wrote about, by theme
+columns: Theme | Mentioned by | Mood
+Lesson times | 14 of 30 | -Unhappy
+Tutors | 9 of 30 | +Happy
+Progress reports | 7 of 30 | ~Mixed
+pop: chart | Start with lesson times | It came up most, and parents are unhappy
 :::
 
-A yearly parent survey would suit it well. Your trial lesson form wouldn't, so you'd still need something else for leads.
+It isn't built for leads, so the trial lesson form would need another tool.
 
 [![SurveyMonkey homepage](/assets/blog/tools/surveymonkey.webp)](https://www.surveymonkey.com/)
 
 ### Key features
 
-- **Survey analysis:** Tools that help you read the results.
-- **Yearly responses:** 15,000 responses a year on Advantage.
-- **Logic and branding:** Skip logic, and your own look on the survey.
-- **Team plans:** For 3 or more users.
-- **Extra responses:** $0.15 each on paid plans.
+- **Survey analysis:** charts, themes and tools to compare results.
+- **Sending:** by link, email, text message, QR code or website embed.
+- **Skip logic:** from the Standard plan.
 
 ### Pros
 
-- **Deeper results:** Tools to read and share what people told you.
-- **Room for teams:** Team plans cover 3 or more users.
+- **Deeper results:** it helps you read and share what people said.
+- **Room for teams:** team plans cover 3 or more users.
 
 ### Cons
 
-- **Tight free plan:** Basic allows 10 questions per survey and limited responses.
-- **Costly monthly plan:** Standard costs $149 a month for 1,000 responses.
+- **Tight free plan:** 10 questions per survey, and only a limited number of responses to view.
+- **Expensive by the month:** Standard costs $149 for 1,000 responses a month.
+- **Your own branding costs more:** white label starts on Premier.
 
 ### Pricing
 
-- **Basic:** Free, with 10 questions per survey and limited responses.
-- **Standard:** $149 a month billed monthly, for 1,000 responses.
-- **Advantage:** $39 a month billed yearly ($468 a year), with 15,000 responses a year.
-- **Premier:** $139 a month, billed yearly.
+- **Basic:** free, with 10 questions per survey.
+- **Standard:** $149 a month, billed monthly, for 1,000 responses a month.
+- **Advantage:** $39 a month billed yearly ($468), for 15,000 responses a year.
+- **Premier:** $139 a month billed yearly ($1,668), for 40,000 responses a year.
+
+Extra responses cost $0.15 each.
 
 ## Which Google Forms alternative should you pick?
 
-If you think about the one form that bothers you most, you'll probably find it here:
+Choose for the one form that causes the most trouble:
 
-- **It collects leads, and they should hear back fast:** You'll want [Claritia](/), and you can import your Google Forms on every plan.
-- **It works, but it looks plain, and you want to keep paying $0:** [Tally](https://tally.so/) is your easiest win.
-- **Your team builds it together:** You'll be comfortable in [Fillout](https://www.fillout.com/).
-- **Everyone who uses it works in Microsoft 365:** [Microsoft Forms](https://www.microsoft.com/en-us/microsoft-365/online-surveys-polls-quizzes) keeps you in one place.
-- **It's a survey:** [SurveyMonkey](https://www.surveymonkey.com/) will tell you more.
+- **It collects leads, and they need a quick reply:** [Claritia](/).
+- **It works but looks plain, and the budget is $0:** [Tally](https://tally.so/).
+- **A whole team edits it, or people need to book a time:** [Fillout](https://www.fillout.com/).
+- **Everyone who uses it works in Microsoft 365:** [Microsoft Forms](https://www.microsoft.com/en-us/microsoft-365/online-surveys-polls-quizzes).
+- **It's a survey with long answers:** [SurveyMonkey](https://www.surveymonkey.com/).
 
-Google Forms is still the right tool for a lot of your work, so you don't have to leave it completely. It's a good home for:
+The tutoring center has two good options. Fillout's free plan lets parents book a lesson time themselves. Claritia, on Growth, is the better fit if the owner wants each family to get a personal email and another one a few days later.
 
-- Staff polls and team surveys
-- Class quizzes
-- Sign-up lists for people who already know you
+Stay with Google Forms for staff polls, class quizzes and sign-up lists for people who already know you.
 
-***Pro tip:** You can put the new link in the message people see once you turn off responses in the old form. Old links live on in emails and bookmarks, so this keeps your requests from getting lost.*
-
-When you do move that one form, you can do it without losing a single parent along the way:
+When you move a form, keep the old link useful. It lives on in emails and bookmarks, so close the old form and point people to the new one:
 
 :::steps
-title: Moving your trial lesson form
-form | Your new form is ready | You've filled it in once yourself
-link | The new link goes on your site | And in your emails and posts
-lock | The old form stops taking answers | Its message points to the new link
-check | Nobody gets lost | Even with last year's bookmark
+title: Moving the trial lesson form
+form | Test the new form | Fill it in once yourself
+link | Replace the old link | On your site, in emails and posts
+lock | Close the Google Form | Add the new link to its closed message
+check | Watch for a week | Requests arrive in one place
 :::
+
+***Pro tip:** Export the old answers to a spreadsheet before you close the form. Imports bring over the questions, and your history stays in Google.*
 
 ## FAQs about Google Forms alternatives
 
 ### Can you move your Google Forms to another tool?
 
-Yes. Claritia imports the questions from your Google Form on every plan, so you don't have to retype them. Your old answers stay in Google, and new ones come to Claritia.
+Yes. Claritia imports the questions from a Google Form on every plan. Your old answers stay in Google, and new ones go to Claritia.
 
 ### What is the best free alternative to Google Forms?
 
-Tally, if you want something that stays free, because it doesn't cap your forms or submissions within fair use. If you want to test lead forms that start a follow-up email, you can use Claritia free for 30 days.
+Tally, because it doesn't cap forms or submissions within fair use. Choose Fillout instead if several people build forms and 1,000 responses a month is enough.
 
 ### Which Google Forms alternatives work with Google Sheets?
 
-You can link Tally and Fillout to Google Sheets on their free plans. Claritia does it from Growth, where it can also send your answers to CRMs like HubSpot and Pipedrive.
+Tally, Fillout and Zoho Forms connect to Google Sheets on their free plans. Claritia connects from Growth, where it can also send answers to CRMs such as HubSpot and Pipedrive.
 
 ### Is Microsoft Forms better than Google Forms?
 
-They're very alike, so you'll be happiest with whichever goes with the tools you already use. Microsoft Forms fits you if you're on Microsoft 365 and Excel, and Google Forms fits you if you're on Google Workspace and Sheets.
+They're very similar, so choose the one that matches your other software. Microsoft Forms fits Microsoft 365 and Excel. Google Forms fits Google Workspace and Sheets.
 
 ### Can Google Forms book meetings?
 
-No, Google Forms has no built-in meeting booking. Fillout and Paperform have booking fields of their own. With other form builders, Claritia included, you'd add a scheduling tool and link to it after submit.
+No, it has no built-in meeting booking. Fillout and Paperform have their own booking fields. With other form builders, Claritia included, you add a scheduling tool and link to it after the form.
 
 ## Get started with Claritia
 
-If we were sitting next to you, we'd say this: leave your internal polls where they are, and move the form your customers see.
+Leave your internal polls where they are and move the form your customers see. If that form brings in leads, test it in Claritia this week:
 
-If that form brings in leads, Claritia can import it for free and add a follow-up email, so each person hears from you as soon as they answer. To see how it feels, you can:
+- Import one Google Form.
+- Pick a style that looks like your business.
+- Fill it in yourself, then read the email that comes back.
 
-- Import one Google Form
-- Pick a style that looks like your business
-- Fill it in yourself, and read the email that comes back
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, with no card, and see your own form send its first follow-up.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to turn the form parents see into one you're proud of.
-
-You can also read how the [Google Forms import](/integrations/google-forms) works first. Your original form stays as it is, so you've got nothing to lose by trying.
+The [Google Forms import](/integrations/google-forms) page shows each step. Your original form stays as it is, so you can go back at any time.

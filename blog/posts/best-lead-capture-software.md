@@ -1,46 +1,39 @@
 ---
-title: 7 Best Lead Capture Software Tools in 2026: Features and Pricing
+title: 7 Best Lead Capture Software Tools in 2027: Features and Pricing
 description: Compare 7 lead capture software tools for small B2B teams, from forms to popups and live chat, with real prices and what happens to each lead after it.
 category: Forms
 kind: integration
 date: 2026-11-18
+updated: 2026-12-26
 ---
 
-If people visit your website and some of them could become your customers, you'll want to give them an easy way to raise a hand before they leave. Your contact page catches a few. The rest read a page and forget your name by lunch. (You've done it to other companies too. We all have.)
+Lead capture software collects contact details from the people who visit your website, using a form, a popup, a chat window or a landing page. For most small B2B teams, a form with a quick follow-up email is the right place to start. Claritia, Typeform and Fillout are the form tools to compare.
 
-Lead capture software gives your visitors a short form, a popup or a chat window instead. If you're a small B2B team, a form with a quick follow-up is usually your best place to start, and Claritia, Typeform and Fillout can all do that for you.
+Choose one of the other tools when your visitors need a different way to reach you: OptinMonster for popups, Tidio for chat, HubSpot for forms and chat inside a CRM, and Unbounce for pages behind paid ads.
 
-You'd look at OptinMonster for popups, Tidio for chat, HubSpot for forms and chat inside a CRM, and Unbounce for ad pages.
-
-**By the end of this comparison, you'll know:**
-
-- Whether a form, a popup, a chat window or a landing page suits your visitors
-- How each of the 7 tools captures leads for you, and what happens to them next
-- What you'd pay for each one, including the limits that push you to a bigger plan
+This guide explains which format suits which page, compares the seven tools on price and limits, and shows what each one does with a lead after it arrives.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to capture leads with a form or popup that starts a follow-up email right away, free for 30 days.
 
 ## Key takeaways
 
-- Lead capture tools come in three main kinds: forms, popups and live chat. You might end up with one form tool plus one of the others.
-- What happens after you capture a lead matters more than the widget. You'll want to know where the lead goes and how fast you can act on it.
-- The limits on free and entry plans deserve a careful look from you: responses, conversations, impressions or visitors.
+- Match the tool to the page. Forms suit pricing pages, popups suit articles, chat suits pages that raise questions, and landing pages suit ads.
+- Check where each lead goes and how soon the person hears back. A slow reply wastes a good form.
+- Read the limit before the price. Form tools count responses, popup tools count impressions, chat tools count conversations, and landing page tools count visitors.
 - Top picks: [Claritia](/), [HubSpot](https://www.hubspot.com/), [OptinMonster](https://optinmonster.com/), [Tidio](https://www.tidio.com/), [Typeform](https://www.typeform.com/), [Fillout](https://www.fillout.com/) and [Unbounce](https://unbounce.com/).
-- [Claritia](/) is your pick if you want each captured lead to get a follow-up email on the spot and, from Growth, reach your CRM.
+- [Claritia](/), our own product, fits when each lead should get a follow-up email immediately and, from the Growth plan, reach your CRM.
 
 ## What is lead capture software?
 
-Lead capture software collects contact details from the people who visit your website, so you can write back to them. It does that with forms, popups, chat windows or landing pages, then sends each lead to your CRM, your inbox or a sales rep.
+Lead capture software turns an anonymous visit into a contact you can write back to. It shows visitors a form, popup, chat window or landing page, saves what they enter, and passes it to your inbox, your email tool or your CRM. Our guide to [what lead capture is](/blog/what-is-lead-capture) covers the basics.
 
-If the idea is new to you, our guide to [what lead capture is](/blog/what-is-lead-capture) covers the basics.
+Here is the example we'll use throughout, with illustrative details. A two-person bookkeeping firm works only with restaurants. Three people visit its website on the same day, and each needs something different:
 
-Here's an example you'll see all the way through. Imagine you run a two-person bookkeeping firm for restaurants. (It's made up, but let's say it's yours.) People find you in a few different ways, and each one needs something different from you:
+- **Rosa** owns three restaurants. She is on the pricing page and ready to ask for a quote.
+- **Theo** manages a café. He is reading a blog post about taxes on tips and has never heard of the firm.
+- **Amira** is on the services page with one question: "Do you work with my payroll system?"
 
-- Rosa owns three restaurants. She's on your pricing page, and she's ready to ask for a quote.
-- Theo manages a café. He's reading your blog post about tips and taxes, and he's never heard of you.
-- Amira is on your services page with one question: "Do you work with my payroll system?"
-
-A form suits Rosa, a popup might reach Theo, and chat would help Amira. Here's what the first of those could look like on your site:
+A form suits Rosa, a popup could reach Theo, and chat would help Amira. This is the form Rosa sees:
 
 :::form
 title: Get a bookkeeping quote
@@ -48,454 +41,467 @@ text: Four quick questions. You'll have a price by tomorrow.
 Name | Rosa Marino
 Email | rosa@example.com
 How many restaurants do you run? | Just one / *2 to 4* / 5 or more
-What's taking up your evenings? | Tips / *Payroll* / Everything
+What takes the most time? | Tips / *Payroll* / Supplier bills
 button: Get my quote
+pop: check | Enough to price the job | Three restaurants, payroll first
 :::
 
-Lead capture software gives you those tools, and most of it comes with:
-
-- Forms you can put in your page or show as a popup
-- Triggers that time your popup or your first chat message
-- Hidden fields for UTM tags (small labels in a link that name the campaign)
-- Spam protection
-- A link to your CRM
-- A next step after someone submits, like a booked meeting
+Most lead capture tools also include spam protection, a CRM connection and hidden fields for UTM tags, which are small labels in a link that name the campaign. The better ones start a next step too, such as a follow-up email or a booked meeting.
 
 ## How to choose lead capture software
 
-It helps to begin with how your buyers like to reach you, because the best popup in the world won't help Amira with her question. After that, you're mostly following the lead and reading the limits.
+Start with how your buyers prefer to reach you, then work through these four checks.
 
 ### 1. Match the format to the page people are on
 
-You behave differently on a pricing page than on a blog, and so do your visitors. If you look at your busiest pages, you can ask yourself what someone would want to do there:
+People behave differently on a pricing page than on a blog. Look up your busiest pages and decide what a visitor wants to do on each one. The bookkeeping firm's list looks like this:
 
-- **Your pricing and services pages:** They came ready to act, so a form in the page fits.
-- **Your blog posts:** They came to read, so you could offer something useful in a popup or slide-in, once they've scrolled for a while.
-- **Your product or help pages:** They often have a question for you, so chat fits.
-- **Your paid ads:** They clicked on one promise, so they'll want a landing page about that promise.
+:::board
+title: What visitors want on each page
+columns: Page | Visits a month | They want | Best format
+Pricing | 400 | A quote | #Form
+Services | 900 | A quick answer | #Chat
+Blog posts about tax | 2,000 | Dates and advice | #Popup
+Page behind an ad | 300 | The ad's offer | #Landing page
+pop: flag | Start here | Fewest steps from buying
+:::
 
-For your bookkeeping firm, that means a form on the pricing page first. Fewer people go there than to your blog, but they're much closer to buying from you.
+The firm should start with the form on its pricing page. That page has less traffic than the blog, but its visitors are much closer to buying.
 
 ### 2. Follow the lead after it's captured
 
-A lead that waits in your inbox can go cold in a day. A booked call or a new contact in your CRM gives you a reason to act.
+A lead that waits in an inbox can go cold within a day. Find out what each tool does in the minutes after someone submits:
 
-So before you fall for a nice-looking popup, you'll want to find out:
+- **Where the lead goes first,** and whether that is a place you check every day
+- **Who gets told,** and how
+- **Whether the visitor hears back** without you doing it by hand
+- **Whether the source is saved,** such as the campaign or the page
 
-- Where your lead goes first
-- Which of you gets told, and how
-- Whether your visitor hears back without you doing it by hand
-- Whether the source comes with the lead, such as the campaign or the page
+Set up the source before launch, because you can't add it to old leads later. Hidden fields record the campaign as each lead arrives.
 
-That last one is easy to miss. Hidden fields for UTM tags show you which campaigns bring in leads, and you can't add that detail later.
+When everything is connected, Rosa's request takes this path:
 
 :::steps
-title: Rosa's quote request, if everything's connected
-form | Rosa sends your form | From the pricing page, between lunch and dinner
-save | Her answers are saved | With the page and the campaign that brought her
-mail | She hears back | A first email, while she still has your tab open
-users | You see who to call | Three restaurants, and payroll is the headache
+title: From Rosa's form to a phone call
+form | Rosa sends the form | From the pricing page
+save | Her answers are saved | With the page and the campaign
+mail | She gets an email | It says when to expect a call
+users | The firm calls her | Payroll for three restaurants
 :::
 
-In the other version, all of this lands in a shared inbox and you each think the other one replied. If that's happened to you, it may be why you're here.
+If the request only lands in a shared inbox, each partner can assume the other one replied. Decide who answers new leads before the form goes live.
 
 ### 3. Read the limit that matters for that kind of tool
 
-Every kind of tool counts something different, and that makes the prices hard for you to compare. Here's what you'll be counting:
+Each kind of tool counts something different, so similar prices can buy very different amounts:
 
-- **Form tools:** Responses or submissions a month
-- **Popup tools:** Impressions, which means each time your popup is shown
-- **Chat tools:** Conversations, and sometimes visitors reached
-- **Landing page tools:** Visitors a month
+- **Form tools** count responses or submissions a month.
+- **Popup tools** count impressions, which means each time a popup is shown.
+- **Chat tools** count conversations, and sometimes the visitors they greet.
+- **Landing page tools** count visitors a month.
 
-You'll also want to know what happens when you pass the limit. Some tools move you to a bigger plan, and others stop collecting.
+Check what happens at the limit as well. Typeform makes your forms private until the next month or an upgrade, so new leads can't get in. Fillout keeps collecting responses, and you upgrade or wait for the count to reset.
 
-***Pro tip:** It's worth looking up your monthly page views before you compare popup tools. If your blog gets 20,000 views, you can use up a small impression limit in days, even if only a few people sign up.*
+***Pro tip:** Look up your monthly page views before you compare popup tools. A blog with 20,000 views can use up a small impression limit in days, even if only a few people sign up.*
 
 ### 4. See how the price grows with you
 
-Your first bill is rarely the one that hurts. A good question to ask is what you'd pay in a year if things go well for you:
+Work out what you would pay in a year if things go well. The price can rise per seat, per website, or with your traffic, chats and emails.
 
-- **Per seat:** Your price goes up with each teammate.
-- **Per site:** It goes up when you add a second website.
-- **By usage:** It goes up with your traffic, chats or emails.
+A per-seat price is easy to underestimate. HubSpot Starter costs $20 a seat, so two people pay $40 a month and a team of 12 pays $240.
 
-With two of you, you'd hardly notice a per-seat price. With a team of 12, you will. At $20 a seat, that's $40 a month for the two of you and $240 a month for the bigger team.
+## The 7 best lead capture software tools in 2027
 
-:::stats
-title: One $20 seat price, two team sizes
-$40 | a month for 2 people
-$240 | a month for 12 people
-:::
-
-## The 7 best lead capture software tools in 2026
-
-We checked these prices in November 2026.
+We read these prices on December 22, 2026, on each company's own page. Tidio's were read on December 26, 2026, and Unbounce's in November 2026.
 
 | Tool | Best for | Free plan | Paid from | How it captures leads |
 |---|---|---|---|---|
 | [Claritia](/) | Forms that start follow-up emails and, from Growth, send leads to your CRM | 30-day free trial, 250 submissions | $39 a month, billed yearly | Forms in the page, popups, slide-ins and side tabs |
 | [HubSpot](https://www.hubspot.com/) | Teams that want forms and chat inside a CRM | Yes, for up to 2 users | $20 a seat a month (Starter) | Forms, live chat and chatbots |
-| [OptinMonster](https://optinmonster.com/) | Popups on content-heavy sites | Free trial with 500 impressions | $210 a year, billed yearly | Popups, floating bars and inline forms |
-| [Tidio](https://www.tidio.com/) | Capturing leads in live chat | Yes, 50 conversations a month | $24.17 a month, billed yearly | Live chat, chat Flows and an AI agent |
-| [Typeform](https://www.typeform.com/) | One-question-at-a-time lead forms | Yes, with a low response cap | $28 a month, billed yearly | Conversational forms |
+| [OptinMonster](https://optinmonster.com/) | Popups on content-heavy sites | Free trial with 500 impressions | $210 a year | Popups, floating bars and inline forms |
+| [Tidio](https://www.tidio.com/) | Capturing leads in live chat | Yes, 50 human conversations a month | $33 a month, billed yearly | Live chat, chat Flows and an AI agent |
+| [Typeform](https://www.typeform.com/) | One-question-at-a-time lead forms | Yes, 10 responses a month | $28 a month, billed yearly | Conversational forms |
 | [Fillout](https://www.fillout.com/) | High form volume on a small budget | Yes, 1,000 responses a month | $15 a month, billed yearly | Forms, including scheduling forms |
 | [Unbounce](https://unbounce.com/) | Landing pages for paid ads | Free trial | $22 a month, billed yearly | Landing pages with lead gen forms |
 
-Three of these are mainly form tools, and the rest each give you a different way in. So if you already have a form you like, you could skip ahead to OptinMonster, Tidio or Unbounce.
+If you already have a form you like, go straight to OptinMonster, Tidio or Unbounce. This is what the first paid plan costs a team of two for a year, at normal prices. HubSpot is counted with two seats:
 
-You'll notice that our first paid plan costs more than the others here. You'd also get email campaigns, social posts and unlimited teammates for it, but if a form is all you need, you can pay less elsewhere.
+:::chart
+title: First paid plan for two people, cost for a year
+unit: $
+pick: Claritia Growth
+Fillout Starter: 180
+OptinMonster Basic: 210
+Unbounce Starter: 264
+Typeform Basic: 336
+Tidio Starter: 390
+Claritia Growth: 468
+HubSpot Starter: 480
+:::
+
+Claritia is near the top because its plan also covers email campaigns, social posts and unlimited teammates. If a form is all you need, you can pay less elsewhere.
 
 ## 1. Claritia
 
-[Claritia](/) is an agentic marketing platform that captures a lead with a form and replies by email from the same place. It suits you if you're a small team that doesn't want to pass leads between two tools. (It's ours, so read this one with that in mind.)
+[Claritia](/) is an agentic marketing platform that captures a lead with a form and replies by email from the same place. It's our product, and it suits small teams that don't want to pass leads between two tools.
 
-You build your form once, then show it in whichever way suits the page. At your bookkeeping firm, the same quote form could turn up in all of these places:
-
-- In the page, on your pricing page
-- As a popup or a slide-in on your blog posts
-- Behind a corner button or a side tab on every other page
-
-Then the follow-up takes over for you. Each submission can start an email workflow, so when Theo signs up at 9 pm, he hears back at 9 pm.
-
-:::email
-from: Your bookkeeping firm
-subject: Your restaurant tax dates, Theo
-Hi Theo, here's the checklist you asked for, with this year's dates for tips and sales tax.
-If you'd like a hand with any of it, you can reply to this email. One of us will answer tomorrow morning.
-button: See the tax dates
-:::
-
-Claritia can write your form from one sentence or from your website, or you can choose one of 1,000 templates. It drafts the emails too, in your brand's voice, and they wait until you approve them. Email campaigns and social posts are part of the same plan.
-
-[![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
-
-Landing pages come with every plan too, which is handy when your website has nowhere good to put an offer.
-
-:::window landing
-:::
-
-### Key features
-
-- **Follow-up emails:** A submission can start an email workflow on every plan, with waits and branches on answers or clicks.
-- **Popup embed:** You can show any form as a popup on every plan, or add it with one script tag. The [Claritia forms](/products/forms) page shows you how each one looks.
-- **Tracking:** Hidden fields keep UTM tags, the page and the referrer. You can add Google Analytics, Google Tag Manager, Meta Pixel and Google Ads tags as well.
-- **Spam control:** You get Cloudflare spam protection, a honeypot (a hidden field only bots fill in), a rate limit and disposable email blocking.
-- **CRM links:** From Growth, your leads go to HubSpot, Pipedrive, Attio and other CRMs. Here's how the [HubSpot integration](/integrations/hubspot) works.
+You build a form once, then choose how it appears on each page. The bookkeeping firm could put it directly in the pricing page, show it as a slide-in on blog posts, and keep it behind a side tab everywhere else. You make that choice in the share panel:
 
 ![Claritia share panel with a form link, embed code and display options](/assets/blog/ui/ui-forms-share.webp)
 
+Each submission can then start an email workflow. If Theo asks for a tax checklist at 9 pm, the reply goes out at 9 pm:
+
+:::email
+from: The bookkeeping firm
+subject: Your restaurant tax dates, Theo
+Hi Theo, here's the checklist you asked for, with this year's dates for tips and sales tax.
+If you'd like help with any of it, reply to this email. One of us will answer tomorrow morning.
+button: See the tax dates
+pop: send | Sent at 9 pm | Both partners had gone home
+:::
+
+Claritia can write the form from one sentence or from your website, or you can start from one of 1,000 templates. It drafts the emails in your brand's voice, and they wait for your approval. Landing pages come with every plan, for offers that have no good place on your website.
+
+[![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
+
+### Key features
+
+- **Follow-up emails:** a submission can start emails on every plan. Your own wording and timing start on Growth.
+- **Popup embed:** any form can be a popup on every plan, with one script tag. The [Claritia forms](/products/forms) page shows each format.
+- **Tracking:** hidden fields keep UTM tags, the page and the referrer. You can add tags for Google Analytics, Google Tag Manager, Meta Pixel and Google Ads.
+- **Spam control:** Cloudflare spam protection, a honeypot (a hidden field only bots fill in), a rate limit and disposable email blocking.
+- **CRM links:** from Growth, leads go to HubSpot, Pipedrive, Attio and other CRMs. See how the [HubSpot integration](/integrations/hubspot) works.
+
 ### Pros
 
-- **Capture and follow-up together:** Your first email can go out the moment someone sends the form.
-- **A lot on every plan:** You have conditional logic, hidden fields, popups and spam checks from day one.
-- **Free teammates:** Adding people never changes your price.
+- **Capture and follow-up together:** you don't connect the form to a separate email tool.
+- **Core features on every plan:** including conditional logic, popups and spam checks.
+- **Free teammates:** adding people never changes the price.
 
 ### Cons
 
-- **Newer tool:** It has a smaller app marketplace and community than the big names.
-- **No Zapier or Make apps yet:** They're on the way.
-- **No live chat:** Claritia captures your leads with forms, so you'd need a chat tool for someone like Amira.
-- **No lead owners:** It won't pick which of you gets a lead, so you'd sort that out between you.
-- **No built-in meeting booking:** Your scheduling tool would sit next to it.
+- **Newer tool:** established tools have larger app marketplaces and communities.
+- **No Zapier or Make apps yet:** webhooks work on every plan, and built-in connections start on Growth.
+- **No live chat:** Amira's question would need a separate chat tool.
+- **No lead owners:** it doesn't assign a lead to a person.
+- **No built-in meeting booking:** you link to a scheduling tool.
 
 ### Pricing
 
-Your price depends on how many emails you send. All plans have forms, social posts and unlimited teammates, and you can start the trial without a card.
+You pay by the number of emails you send. Every plan includes forms, social posts and unlimited teammates, and the trial doesn't need a card.
 
-- **Free trial:** You pay $0 for 30 days, and there's room for 1,000 emails, 250 form submissions and 100 AI credits.
-- **Growth:** $49 a month ($39 billed yearly), with 10,000 emails, 2,000 submissions and 1,000 AI credits a month. You get CRMs such as HubSpot, e-signatures and Stripe payments from here up.
-- **Pro:** $149 a month ($119 billed yearly), with 50,000 emails, 10,000 submissions and 5,000 AI credits a month. Partial answers, a custom tracking domain, inbox health and follow-up emails from your own domain all start here.
-- **Scale:** $399 a month ($319 billed yearly), with 200,000 emails, 15,000 AI credits and unlimited submissions a month. This is where you'd get Salesforce and your own domain for forms.
-- **Enterprise:** Custom volume for you, and a named account manager.
+- **Free trial:** 30 days at no cost. It covers 1,000 emails, 250 submissions and 100 AI credits.
+- **Growth:** $49 a month ($39 billed yearly), with 10,000 emails, 2,000 submissions and 1,000 AI credits a month. CRMs such as HubSpot, e-signatures and Stripe payments start here.
+- **Pro:** $149 a month ($119 billed yearly), with 50,000 emails, 10,000 submissions and 5,000 AI credits a month. It adds partial answers, a custom tracking domain, inbox health and follow-up emails from your own domain.
+- **Scale:** $399 a month ($319 billed yearly), with 200,000 emails, 15,000 AI credits and unlimited submissions a month. You can also connect Salesforce and show forms on your own web address.
+- **Enterprise:** custom volume and a named account manager.
 
-If you send more than that, any paid plan can add emails in packs, starting at $10 a month for 10,000.
+Paid plans can add emails in packs, from $10 a month for 10,000.
 
 ## 2. HubSpot
 
-[HubSpot](https://www.hubspot.com/) is a customer platform built around a free CRM. It makes sense for you if you'd like lead capture and your CRM in one place, and you plan to stay there.
-
-You get its form builder, live chat and chatbot builder for free, tied to its free CRM. Everyone who fills in your form or starts a chat is stored as a contact, so whoever does your marketing, sales or customer service sees the same person.
-
-:::figure collect
-title: Every answer lands in one list
-Rosa's form and Amira's chat both become contacts, so you don't have to go looking in two places.
-:::
-
-Businesses of all sizes use it, and you grow it by adding separate products called hubs. They cover marketing, sales, service, content, data management, and quotes and billing. Once you've captured a lead, you can use HubSpot to:
-
-- Send email campaigns
-- Manage deals
-- Run a help desk
-- Build web pages
-- Set up AI agents
-
-That's a lot of tool for free. You'll want to plan for the step up after Starter, though, where the price changes sharply.
+[HubSpot](https://www.hubspot.com/) is a customer platform built around a free CRM. It suits teams that want lead capture and their CRM in one place and plan to stay there.
 
 [![HubSpot homepage](/assets/blog/tools/hubspot.webp)](https://www.hubspot.com/)
 
+The form builder, live chat and chatbot builder are free. Everyone who fills in a form or starts a chat becomes a contact that marketing, sales and service can all see. For the bookkeeping firm, one day's leads would arrive in a single list:
+
+:::board
+title: Tuesday's new contacts
+columns: Contact | Came in through | What they asked
+Rosa Marino | #Form | A quote for three restaurants
+Amira Haddad | #Live chat | Do you work with my payroll system?
+Theo Park | #Form | This year's tax dates
+pop: users | One place to look | Form and chat leads together
+:::
+
+Once a lead is in the CRM, you can send email campaigns, manage deals, run a help desk and build web pages. You extend HubSpot by adding products called hubs. The price rises sharply after Starter, so plan for that step before you build everything there.
+
 ### Key features
 
-- **Free forms:** Each form fill is added to your CRM.
-- **Live chat:** It sends chats to the right person and keeps each conversation in a shared inbox.
-- **Chatbots:** HubSpot says its bots can qualify leads, book meetings and answer common questions for you.
-- **Starter extras:** You lose the HubSpot branding on live chat, and gain email marketing and simple automation.
+- **Live chat:** chats go to the right person and stay in a shared inbox.
+- **Chatbots:** HubSpot says its bots can qualify leads, book meetings and answer common questions.
+- **Starter extras:** no HubSpot branding, multi-step forms, popups and simple automation.
 
 ### Pros
 
-- **Free to start:** You can use it with up to 2 users, with no credit card.
-- **One system:** Your forms, chat and contacts live together.
+- **Free to start:** up to 2 users, with no credit card.
+- **No sync to maintain:** forms, chat and contacts share one system.
 
 ### Cons
 
-- **Form logic costs more:** Conditional logic and multi-step forms are listed as premium features.
-- **Big jump after Starter:** Marketing Hub Professional starts at $800 a month, plus a required $3,000 onboarding fee. For a firm of two, you'd feel that.
+- **Form logic costs much more:** conditional logic needs Marketing Hub or Content Hub Professional, according to [HubSpot's help page](https://knowledge.hubspot.com/forms/create-and-edit-forms), read on December 26, 2026.
+- **Big jump after Starter:** Marketing Hub Professional costs at least $12,600 in the first year. That is 12 months at $800 plus a required $3,000 for onboarding.
 
 ### Pricing
 
+[HubSpot's Marketing Hub plans](https://www.hubspot.com/pricing/marketing) are:
+
 - **Free:** $0 for up to 2 users.
-- **Starter:** $20 a seat a month, with a lower price for new customers for a limited time. You get 1,000 marketing contacts.
-- **Professional:** From $800 a month with 3 core seats, plus onboarding.
-- **Enterprise:** From $3,600 a month, plus onboarding.
+- **Starter:** $20 a seat a month with 1,000 marketing contacts. A sale takes it to $7 for new customers.
+- **Professional:** $890 a month, or $800 billed yearly, with 3 seats, plus $3,000 for onboarding.
+- **Enterprise:** $3,600 a month, plus $7,000 for onboarding.
 
 ## 3. OptinMonster
 
-[OptinMonster](https://optinmonster.com/) is a tool for popups, floating bars and sign-up forms on your website. It's a strong fit for you if you have a site full of articles, and readers who leave without signing up.
-
-You build popups and other campaigns from templates in a drag-and-drop editor, and it works on WordPress, Shopify and other sites. You can choose from:
-
-- Popups and fullscreen overlays
-- Floating bars and slide-ins
-- Inline forms
-- Spin-a-wheel coupon offers
-
-Its real strength is letting you decide who sees a campaign, and when. You could show Theo a "restaurant tax dates" checklist only on your tax posts, and only after he's been reading for a minute.
-
-:::compare
-left: The popup people close
-right: The popup Theo fills in
-Shows up in the first second | Waits until he's read for a minute
-"Join our newsletter" on every page | "Restaurant tax dates" on your tax posts
-Comes back on every visit | Remembers he's seen it
-:::
-
-Your rules can use the page, time on site, scroll depth, inactivity, scheduled dates and past visits. Exit intent, which shows your popup as someone moves to leave, and location rules come on higher plans. A/B tests and conversion reports show you which version works.
+[OptinMonster](https://optinmonster.com/) is a tool for popups, floating bars and sign-up forms on your website. It suits sites with many articles whose readers leave without signing up.
 
 [![OptinMonster homepage](/assets/blog/tools/optinmonster.webp)](https://optinmonster.com/)
 
+You build each campaign from a template in a drag-and-drop editor, and it works on WordPress, Shopify and other sites. The formats include popups, fullscreen overlays, floating bars, slide-ins, inline forms and spin-a-wheel coupons.
+
+Its main strength is control over who sees a campaign, and when. Rules can use the page, time on site, scroll depth, inactivity, dates and past visits. The firm could show Theo a tax checklist on its tax posts only, after he has read for a minute:
+
+:::compare
+left: The popup readers close
+right: The popup Theo fills in
+Appears in the first second | Waits until he has read for a minute
+"Join our newsletter" | "Get this year's restaurant tax dates"
+On every page of the site | On the tax posts only
+:::
+
 ### Key features
 
-- **All campaign types:** You get popups, floating bars and more, with 700+ templates.
-- **Targeting:** Page, time on site and scroll triggers come on every plan.
-- **Exit intent:** You'll find it on Pro and Growth.
-- **Webhooks and Zapier:** They're on Pro and Growth too.
+- **Campaigns:** unlimited on every plan, with 700+ templates.
+- **Targeting:** page, time and scroll triggers on every plan. Location targeting needs Growth.
+- **Exit intent:** shows a popup as someone moves to leave. It starts on Pro.
+- **Webhooks and Zapier:** also from Pro.
 
 ### Pros
 
-- **Built for popups:** You get a lot of control over when and where your campaign shows.
-- **A/B testing:** You have it from the Plus plan.
+- **Precise timing:** you control the page, the moment and the reader's past visits.
+- **A/B testing:** included from Plus.
 
 ### Cons
 
-- **Key features on higher plans:** Exit intent, webhooks and badge removal start on Pro.
-- **Impression limits:** Each plan has a cap on your campaign impressions and sites.
-- **Email first:** It collects contact details, and you'd need another tool for booking a meeting.
+- **OptinMonster's badge:** it stays on your popups until Pro.
+- **Impression limits:** each plan caps impressions and the number of sites.
 
 ### Pricing
 
-Plans are billed yearly by default, and you can choose monthly billing too. These are the full yearly prices. OptinMonster was running a lower first-year offer when we checked.
+These are [OptinMonster's normal yearly prices](https://optinmonster.com/pricing/). New customers pay about half in the first year, starting at $108 for Basic, and renew at the normal price.
 
-- **Basic:** $210 a year for 1 site and 2,500 impressions.
-- **Plus:** $570 a year for 2 sites and 10,000 impressions.
-- **Pro:** $870 a year for 3 sites and 25,000 impressions.
-- **Growth:** $1,470 a year for 5 sites and 100,000 impressions.
+- **Basic:** $210 a year for 1 site and 2,500 impressions a month.
+- **Plus:** $570 a year for 2 sites and 10,000 impressions a month.
+- **Pro:** $870 a year for 3 sites and 25,000 impressions a month.
+- **Growth:** $1,470 a year for 5 sites and 100,000 impressions a month.
 
-A free trial gives you Basic features with 500 impressions.
+Targeting also decides which plan you need. The bookkeeping firm's blog gets 9,000 views a month, and 2,000 of those are on tax posts:
+
+:::board
+title: Where the checklist popup shows
+columns: Pages | Most impressions a month | Plan needed | Price a year
+Every blog post | 9,000 | -Plus | $570
+Tax posts only | 2,000 | +Basic | $210
+pop: chart | $360 a year less | And a popup that fits the page
+:::
+
+You can try it free with Basic features and 500 impressions. The account upgrades to Plus automatically when you pass 500, so set a reminder to check the count.
 
 ## 4. Tidio
 
-[Tidio](https://www.tidio.com/) is a customer service platform with chat at the center, made for online stores and growing businesses. It's for you if some of your visitors want to ask something before they share an email.
+[Tidio](https://www.tidio.com/) is a customer service platform with live chat at the center and an AI agent called Lyro. It suits businesses whose visitors want to ask something before they share an email address.
 
-For your leads, the part to look at is Flows. These are ready-made chat paths you set up without code, and they can:
+For lead capture, look at Flows first. These are chat paths you set up without code. They greet visitors, collect contact details, take quote requests and send the answers to your other tools.
 
-- Greet your visitors as they arrive
-- Collect contact details
-- Take a quote request in the chat window
-- Send what they collect to your other tools
-
-Remember Amira, with her one question? Chat could answer her and then ask for an email, before she's had time to open a competitor's site:
+A short conversation can also do the job of a form. Amira gets her answer, and the firm gets her email address:
 
 :::chat
 Amira: Hi, do you work with my payroll system?
 You: Hi Amira, probably. Which one do you use?
 Amira: The one built into our till, for two cafés
-You: That works for us. Where should we send you a price?
+You: Yes, we work with that one. Where should we send a price?
 Amira: amira@example.com, thank you
 :::
 
-Tidio also has an AI agent called Lyro. It answers from your own help content and product catalog, and passes harder cases to you. It works across live chat, email, WhatsApp, Instagram and Messenger.
-
-The catch is that one of you has to be around for the questions a Flow or Lyro can't handle. In the week before a tax deadline, would you be?
+Lyro answers from your help content and product catalog, and passes harder questions to a person. It works across live chat, email, WhatsApp, Instagram and Messenger.
 
 [![Tidio homepage](/assets/blog/tools/tidio.webp)](https://www.tidio.com/)
 
 ### Key features
 
-- **Live chat and ticketing:** You see every chat and ticket in one shared inbox.
-- **Flows:** These no-code chat paths collect data and take quote requests. Your first 100 visitors reached each month are free.
-- **Lyro AI agent:** It answers common questions, and your first 50 Lyro conversations are free.
-- **Live visitors list:** You can see who is on your site now, from Starter.
+- **Live chat and ticketing:** every chat and ticket in one shared inbox.
+- **Flows:** the first 100 visitors reached each month are free.
+- **Lyro AI agent:** the free plan includes 50 Lyro conversations once, and they don't renew.
+- **Live visitors list:** shows who is on your site now, from Starter.
 
 ### Pros
 
-- **Free plan:** You get live chat with 50 billable conversations a month.
-- **Chat that captures:** Your Flows can ask for an email inside the conversation.
+- **Useful free plan:** 50 human conversations a month can be enough for a small B2B site.
+- **Quick answers:** visitors get help while they're still deciding.
 
 ### Cons
 
-- **Usage limits:** Plans cap your conversations, AI conversations and visitors reached by Flows.
-- **Branding costs extra:** Removing Tidio branding is an add-on on lower plans.
-- **Support first:** Much of the product is built around customer service.
+- **A shared limit:** on paid plans with Lyro, AI and human conversations count toward the same number.
+- **Starter adds little room:** 50 conversations a month, the same number as the free plan's human ones.
+- **Paid extras:** a larger Flows allowance and removing Tidio's branding are add-ons.
+- **Someone has to be there:** a person still answers what Lyro and your Flows can't. Much of the product is built for customer support.
 
 ### Pricing
 
-- **Free:** $0, with 50 billable conversations a month.
-- **Starter:** $24.17 a month billed yearly, or $29 billed monthly, with 100 billable conversations.
-- **Growth:** From $49.17 a month, billed yearly.
-- **Plus:** From $300 a month, plus usage.
+Tidio's plans changed between November and December 2026, so older reviews may show other prices. These are the [plans with Lyro](https://www.tidio.com/pricing/), billed yearly:
 
-***Pro tip:** If nobody can watch your chat during the day, its first message can ask for an email and say when you'll reply. You mind a wait far less when you know how long it is, and so do your visitors.*
+- **Free:** $0, with 50 human conversations and 100 Flows visitors a month.
+- **Starter:** $33 a month ($390 a year) for 50 conversations, AI and human together.
+- **Growth:** from $63 a month ($750 a year) for 100 conversations, with sizes up to 1,000.
+- **Plus:** from $300 a month, plus usage.
+- **Premium:** custom.
+
+Add-ons include Flows from $24 a month for 2,000 visitors and branding removal for $20. Starter and Growth have a 7-day trial. The page didn't show us the monthly-billing prices, or those of the "Human only" plans without AI, so check both before you choose.
+
+Compare your own month with the free plan before you pay. The bookkeeping firm expects 35 chats it answers itself and 20 for Lyro, and it would like to greet all 900 visitors to the services page:
+
+:::board
+title: One month of chat on Tidio's free plan
+columns: What it counts | The firm needs | Free plan | Enough?
+Human conversations | 35 | 50 a month | +Yes
+Lyro conversations | 20 | 50, once | -Runs out in month 3
+Visitors greeted by a Flow | 900 | 100 a month | -Needs the add-on
+pop: chat | 35 + 20 = 55 | Too many for Starter's 50
+:::
+
+To cover all three, the firm would pay $63 for Growth and $24 for Flows, or $87 a month. If the partners answered every chat themselves, 55 would be just over the free limit. They should start on the free plan and count the chats for a month before paying.
+
+***Pro tip:** If nobody can watch the chat during the day, use the first message to ask for an email address and say when you'll reply. People accept a wait more easily when they know how long it is.*
 
 ## 5. Typeform
 
-[Typeform](https://www.typeform.com/) is a form builder for people who care a lot about how their form looks and feels. If that's you, it will probably win you over.
+[Typeform](https://www.typeform.com/) is a form builder for people who care about how a form looks and feels. It suits short lead forms on a site where design matters.
 
-Your lead sees one question per screen, so a five-question form feels more like a short conversation than paperwork. Each question can change based on their last answer.
+Visitors see one question per screen, and each question can depend on the last answer. On Rosa's phone, the whole screen would be this:
 
-:::figure pages
+:::form
+title: Question 3 of 5
+How many restaurants do you run? | Just one / *2 to 4* / 5 or more
+button: OK
 :::
 
-You can write a prompt and let it draft and brand the form for you. Marketing, product, HR and customer teams use it for surveys and quizzes as well as lead forms. After your lead comes in, Typeform can:
+Typeform can also draft and brand a form from a written prompt. After a lead comes in, it can:
 
-- Send contact, company or deal info to HubSpot
-- Send responses to Google Sheets or Notion
-- Let your lead book a meeting through Calendly
-- Take a Stripe payment
-- Sum up open answers with AI, by theme and by sentiment
-
-It accepts video and audio replies too, which can tell you more about a lead than a text box does.
+- Send contact, company or deal details to HubSpot, or responses to Google Sheets and Notion
+- Let the lead book a meeting through Calendly
+- Take a Stripe payment, on paid plans
+- Summarize open answers with AI
 
 [![Typeform homepage](/assets/blog/tools/typeform.webp)](https://www.typeform.com/)
 
 ### Key features
 
-- **Conversational layout:** Your lead sees one question per screen.
-- **Conditional logic:** You have it on every plan, the free one included.
-- **HubSpot and Calendly:** Your leads can go to HubSpot and book through Calendly.
-- **Drop-off rates and conversion tracking:** You'd need Business for these.
+- **Video and audio replies:** for answers that are hard to type.
+- **Conditional logic:** on every plan, including the free one.
+- **Drop-off rates and conversion tracking:** from Business.
 
 ### Pros
 
-- **Polished forms:** You get good design control from the start.
-- **Many integrations:** You can connect HubSpot, Calendly, Slack and webhooks.
+- **Polished forms:** good design control from the start.
+- **Many integrations:** Slack and webhooks as well as the tools above.
 
 ### Cons
 
-- **Low response cap:** Basic gives you 100 responses a month for 1 user, so one busy week could fill it.
-- **Branding on lower plans:** You can remove Typeform's branding from Plus.
+- **Low response cap:** Basic includes 100 responses a month for 1 user, and one busy week could fill it.
+- **Forms close at the limit:** they go private until the next month or an upgrade. Turn on extra responses before you run ads.
+- **Follow-up emails cost extra:** the Contacts & Automations add-on started at $25 a month, for Plus and up, in November 2026.
+- **Branding on lower plans:** removing Typeform's branding starts on Plus.
 
 ### Pricing
 
-- **Free:** Yes, with 10 responses a month.
-- **Basic:** $28 a month billed yearly, or $39 monthly. You get 100 responses a month.
-- **Plus:** $56 a month billed yearly, or $79 monthly. You get 1,000 responses a month.
-- **Business:** $91 a month billed yearly, or $129 monthly. You get 10,000 responses a month.
+[Typeform's plans](https://www.typeform.com/pricing) for forms are:
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and put a lead form with follow-up emails on your site, on any plan or in the trial.
+- **Free:** 10 responses a month.
+- **Basic:** $28 a month billed yearly, or $39 monthly, for 100 responses a month.
+- **Plus:** $56 a month billed yearly, or $79 monthly, for 1,000 responses a month.
+- **Business:** $91 a month billed yearly, or $129 monthly, for 10,000 responses a month.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and put a lead form with follow-up emails on your pricing page this week.
 
 ## 6. Fillout
 
-[Fillout](https://www.fillout.com/) is an online form builder with a generous free plan. It's worth a look if you expect a lot of form leads and don't have much to spend on them.
+[Fillout](https://www.fillout.com/) is an online form builder with a generous free plan. It suits teams that expect many form leads and have little to spend on them.
 
-Your free plan covers 1,000 responses a month, with unlimited forms and seats. That's 100 times what Typeform's free plan gives you. HubSpot is one of the integrations you get on every plan, so you can send leads to your CRM without paying Fillout first.
+The free plan covers 1,000 responses a month, which is 100 times Typeform's free allowance, with unlimited forms and seats. HubSpot works on every plan, so leads can reach your CRM before you pay Fillout anything.
 
-It's built for branded forms, surveys and quizzes that connect to the tools you use. You can drag your fields into place or describe the form to its AI. For lead capture, you might like:
+You drag fields into place or describe the form to its AI. For lead capture, the most useful parts are:
 
 - Scheduling forms that sync with Google Calendar or Outlook
-- Logic, file uploads, payments and signatures
-- Workflows and PDF generation
-- Login forms, so people can come back and edit their answers
-- Custom domains
+- Logic, file uploads and payments on the free plan
+- Workflows and PDFs that start after someone submits
+- Login forms and signatures, from Starter
 
-There's one caution if your form sits on a public page. CAPTCHA isn't on the free plan, so you'll want to watch your first few weeks for fake leads.
+CAPTCHA starts on Starter, so a free form on a public page is more open to fake entries. Watch your first few weeks of leads, and move to Starter if fakes become a problem.
 
 [![Fillout homepage](/assets/blog/tools/fillout.webp)](https://www.fillout.com/)
 
 ### Key features
 
-- **Free responses:** You get 1,000 a month.
-- **Integrations on every plan:** You can use HubSpot, Google Sheets, Airtable, Notion, webhooks and more.
-- **Scheduling forms:** They come on every plan.
-- **Partial submissions:** You'd need Business for these.
+- **Integrations on every plan:** Google Sheets, Airtable, Notion and webhooks as well as HubSpot.
+- **Scheduling forms:** on every plan.
+- **Partial submissions and Meta Pixel:** on Business.
 
 ### Pros
 
-- **Volume on a budget:** Your free allowance is large.
-- **Unlimited seats:** You can add everyone, on every plan.
+- **Unlimited seats:** everyone can have a login, on every plan.
+- **Leads keep arriving at the limit:** forms still collect responses after you pass it.
 
 ### Cons
 
-- **No CAPTCHA on free:** You'll want one on a public lead form.
-- **Salesforce costs more:** You won't find it on the Free, Starter or Pro plans.
+- **No CAPTCHA on the free plan:** you may delete fake leads by hand.
+- **Salesforce costs more:** it isn't on Free, Starter or Pro.
 
 ### Pricing
 
+[Fillout's plans](https://www.fillout.com/pricing) are:
+
 - **Free:** $0, with 1,000 responses a month.
-- **Starter:** $15 a month billed yearly, or $19 monthly. You get 2,000 responses a month.
-- **Pro:** $40 a month billed yearly, or $49 monthly. You get 5,000 responses a month.
-- **Business:** $75 a month billed yearly, or $89 monthly. Your responses are unlimited.
+- **Starter:** $15 a month billed yearly, or $19 monthly, for 2,000 responses a month.
+- **Pro:** $40 a month billed yearly, or $49 monthly, for 5,000 responses a month.
+- **Business:** $75 a month billed yearly, or $89 monthly, with unlimited responses.
 
 ## 7. Unbounce
 
-[Unbounce](https://unbounce.com/) is a landing page builder for people who pay for ads. If you want a page made for each one, it was built for you.
+[Unbounce](https://unbounce.com/) is a landing page builder for people who pay for ads. It suits marketers and agencies that want a separate page for each offer.
 
-You build a page around one offer, send your ad traffic to it and see which version brings you more leads. That's a different job from putting a form on your existing site, where a visitor can wander off to any other page.
+A form on your existing site competes with every other link on the page, while a landing page keeps the visitor on the thing they clicked for.
 
-Marketers and agencies can do all of it without a developer. Your page starts from an AI prompt, a template or a blank canvas. From there you can:
+You can start from an AI prompt, a template or a blank canvas, without a developer. From there you can:
 
 - Edit by prompt or by drag and drop
-- Run A/B tests on the whole page
 - Let Smart Traffic send visitors to the version most likely to convert
 - Add popups and sticky bars
 - Publish on your own domain, with forms that pass leads to other tools
 
-:::figure measure
-title: Two pages, one winner
-You might test "Bookkeeping for restaurants" against "Get your evenings back". An A/B test shows you which one more owners answer.
+An A/B test splits visitors between two versions and compares the results. The bookkeeping firm could test two headlines:
+
+:::board
+title: Two headlines, same form
+columns: Headline | Visitors | Quote requests | Rate
+Bookkeeping for restaurants | 400 | 20 | 5%
+Get your evenings back | 400 | 12 | 3%
+pop: flag | The plain headline wins | It says who the page is for
 :::
 
-If you don't run ads yet, you can probably leave this one for later.
+If you don't run ads yet, leave Unbounce for later.
 
 [![Unbounce homepage](/assets/blog/tools/unbounce.webp)](https://unbounce.com/)
 
 ### Key features
 
-- **Lead gen forms:** You get them on every plan.
-- **Unlimited conversions:** There's no cap on your leads.
-- **A/B testing:** You can run unlimited tests from Experiment.
-- **1,000+ integrations:** You get these from Build.
+- **Lead gen forms:** on every plan.
+- **A/B testing:** unlimited tests from Experiment.
+- **1,000+ integrations:** not on Starter.
 
 ### Pros
 
-- **Page and form together:** You can test your form along with everything around it.
-- **No lead cap:** Your conversions are unlimited on every plan.
+- **Whole-page tests:** you can test the form along with everything around it.
+- **No lead cap:** conversions are unlimited, so a good month of leads doesn't raise the bill by itself.
 
 ### Cons
 
-- **Visitor limits:** Starter allows you up to 500 visitors a month and 5 pages.
-- **Integrations cost more:** The large integration list starts on Build.
+- **Visitor limits:** Starter allows 500 visitors a month and 5 pages.
+- **Integrations cost more:** the full list starts on Build.
 
 ### Pricing
+
+We read these prices in November 2026:
 
 - **Starter:** $22 a month billed yearly, or $29 monthly.
 - **Build:** $74 a month billed yearly, or $99 monthly.
@@ -504,27 +510,32 @@ If you don't run ads yet, you can probably leave this one for later.
 
 ## Which lead capture software should you pick?
 
-Your best choice is the tool that fits the page where most of your good visitors already are:
+Pick the tool that fits the page where most of your good visitors already are:
 
-- If you want each lead to get a follow-up email and, from Growth, reach your CRM right away, you'd be happy with [Claritia](/).
-- If you already live in HubSpot and want forms and chat in one place, [HubSpot](https://www.hubspot.com/) is your easiest start.
-- If your site is full of blog posts and you want more signups from readers, you'd want [OptinMonster](https://optinmonster.com/).
-- If your visitors ask questions before they buy, you could add live chat with [Tidio](https://www.tidio.com/).
-- If you run paid ads to one offer, [Unbounce](https://unbounce.com/) fits you best.
+- **[Claritia](/):** each lead should get a follow-up email and, from Growth, reach your CRM right away.
+- **[HubSpot](https://www.hubspot.com/):** you already work in HubSpot and want forms and chat in one place.
+- **[OptinMonster](https://optinmonster.com/):** your site is full of articles and you want more signups from readers.
+- **[Tidio](https://www.tidio.com/):** your visitors ask questions before they buy, and someone can answer them.
+- **[Typeform](https://www.typeform.com/):** your form is short and its design matters.
+- **[Fillout](https://www.fillout.com/):** you expect many leads and want to stay on a free plan.
+- **[Unbounce](https://unbounce.com/):** you run paid ads to one offer.
 
-You don't have to choose only one, either. You could use a form tool for demo and quote requests, plus chat or a popup on your content pages.
+Many teams use a form for quote requests and a popup or chat elsewhere. Add them one at a time. The bookkeeping firm's plan could look like this:
 
-:::photo bright-cafe
-note: form | Rosa wants a quote | 3 restaurants, payroll first
+:::board
+title: The firm's lead capture plan
+columns: Step | Where | Add it when
+1. Quote form | Pricing page | +Now
+2. Checklist popup | Tax posts | ~The form brings leads every week
+3. Live chat | Services page | ~A partner can answer in working hours
+pop: form | One step at a time | You see what each one brings in
 :::
 
-At your bookkeeping firm, you could start with one quote form and leave the rest for later. Once that form brings you leads every week and each one gets a reply, a popup on your blog would be a sensible second step.
-
-If you've decided on forms, our comparison of [lead generation form builders](/blog/best-lead-generation-form-builders) covers more of them for you. You can also click through a longer one first:
+If you have settled on forms, our comparison of [lead generation form builders](/blog/best-lead-generation-form-builders) covers more of them. You can also look through a longer form made for accountants and bookkeepers:
 
 :::banner picture
-title: Do you keep the books for other people?
-text: You can open this tax prep form, see how seven pages stay easy to fill in, and borrow what you like.
+title: Do you prepare taxes for clients?
+text: See how this intake form spreads its questions over seven pages, and copy the parts that fit.
 button: Open the tax prep form
 link: /templates/accounting-tax-intake
 show: /assets/blog/ui/tpl-accounting-tax-intake-cover.webp
@@ -534,38 +545,38 @@ show: /assets/blog/ui/tpl-accounting-tax-intake-cover.webp
 
 ### What is the best lead capture software for a small business?
 
-It depends on how your visitors reach you. If you're a B2B team that sells through calls, a form with an automatic follow-up email, like Claritia's, gets your reply to the lead fast. If you run a content site, you may get more signups from a popup tool like OptinMonster.
+It depends on how visitors reach you. If you sell to businesses through calls, choose a form with an automatic follow-up email, such as Claritia's, so your reply arrives fast. If you run a content site, a popup tool like OptinMonster may bring more signups.
 
 ### Is there free lead capture software?
 
 Yes. HubSpot, Tidio, Typeform and Fillout all have free plans, and Claritia has a 30-day free trial.
 
-Do look at the limits first. Claritia's trial allows you 250 submissions, Fillout 1,000 responses a month, Typeform 10 responses a month and Tidio 50 billable conversations.
+The limits differ. Fillout allows 1,000 responses a month, Tidio 50 human conversations and Typeform 10 responses. Claritia's trial allows 250 submissions.
 
 ### Are popups or forms better for lead capture?
 
-They do different jobs, so you may well want both. An embedded form is for visitors who are ready to act. A popup reaches the people who would never go looking for your form.
+They do different jobs, so many sites use both. An embedded form serves visitors who are ready to act. A popup reaches readers who would never look for your form.
 
 ### Can lead capture software send leads to my CRM?
 
-Most of it can. Claritia sends your leads to HubSpot, Pipedrive, Attio and other CRMs from Growth, and to Salesforce on Scale. HubSpot stores them in its own CRM, and Typeform and Fillout connect to HubSpot.
+Most of it can. Claritia sends leads to HubSpot, Pipedrive, Attio and other CRMs from Growth, and to Salesforce on Scale. HubSpot stores them in its own CRM, and Typeform and Fillout connect to HubSpot.
 
 ### What should I do with a lead right after I capture it?
 
-You'll want to give them a next step right away, ideally a way to book a meeting while they still remember you. If you can't offer that, an automatic email that says when you'll reply is the next best thing.
+Give them a next step while they still remember you, ideally a way to book a meeting. If you can't offer that, send an automatic email that says when you'll reply.
 
-Our guide to [inbound lead generation](/blog/inbound-lead-generation) tells you more about speed to lead and follow-up.
+Our guide to [inbound lead generation](/blog/inbound-lead-generation) has more on response time and follow-up.
 
 ## Get started with Claritia
 
-If you take one thing with you, we'd make it this: start where your visitors are closest to buying, make it easy for them to raise a hand, and reply before they've moved on.
+Put your first form on the page where visitors are closest to buying, keep it short, and make sure every person hears back the same day. You can add a popup or chat once that works.
 
-With Claritia, your first form could be live after three steps:
+With Claritia, the first form takes three steps:
 
 1. Describe the form in a sentence, or pick a template.
-2. Read the follow-up email it drafts, and approve it once you're happy with it.
+2. Read the follow-up email it drafts, and approve it when you're happy with it.
 3. Add the form to your page, or show it as a popup.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to get your first form on your site and its follow-up email running today.
 
-Would you rather look at some examples first? The [lead generation templates](/templates/category/lead-generation) are a good place to borrow questions from.
+For examples of what to ask, browse the [lead generation templates](/templates/category/lead-generation).

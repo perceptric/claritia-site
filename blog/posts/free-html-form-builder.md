@@ -116,7 +116,7 @@ columns: Sender | Message | Result
 Leo Marsh | Brakes squeal downhill | +Real request
 bot-4471 | Cheap website traffic | -Background check failed
 John John | Win a prize today | -Hidden field filled in
-x9@throwaway.example | Test test | -Throwaway address
+qwerty | Test test | -Throwaway address
 Mia Torres | Flat rear tire, photo added | +Real request
 pop: shield | Three junk messages stopped | Two requests left to answer
 :::

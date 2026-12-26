@@ -1,252 +1,218 @@
 ---
-title: 8 Best Jotform Alternatives in 2026: Features and Pricing
-description: Compare the best Jotform alternatives for 2026. See which form builders include more users, more forms and fair prices, with honest pros and cons for each.
+title: 8 Best Jotform Alternatives in 2027: Features and Pricing
+description: Compare the best Jotform alternatives for 2027. See which form builders include more users, more forms and fair prices, with honest pros and cons for each.
 category: Forms
 kind: form
 date: 2026-10-27
+updated: 2026-12-26
 ---
 
-If you want your whole team to build forms, and you'd like to stop counting how many you have, you need something other than a single-user Jotform plan.
+The best Jotform alternative for a team is Fillout if you only need forms, or Claritia if each form should also start a follow-up email. Both include unlimited users and unlimited forms on every plan.
 
-For you, the short answer is probably Fillout if your budget is small, or Claritia if each form should start a follow-up email. Both give you unlimited forms and unlimited users.
-
-Jotform is still one of the most complete form builders around. Its template library is huge, and you'll find a widget for almost any field. The trouble starts when you try to share the work, because you run into two limits:
+Jotform is one of the most complete form builders available, with a huge template library and a widget for almost any field. The trouble starts when you want to share the work, because of two limits:
 
 - **One user.** Every plan below Enterprise is for a single person.
-- **A cap on forms.** Each plan limits how many you can keep, from 5 on free to 25 on Bronze.
+- **A cap on forms.** You can keep 5 forms on the free plan, 25 on Bronze, 50 on Silver and 100 on Gold.
 
-If you've bumped into either one and you'd like a fair price on the other side, you're in the right place.
+This guide compares eight alternatives on users, form limits and price, and explains what you give up by leaving Jotform.
 
-**By the end of this guide, you'll know:**
-
-- How 8 Jotform alternatives compare on users, form limits and price
-- Where each tool is strong, and what you'd give up by moving
-- Which one suits the forms your team makes most
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build unlimited forms that start a follow-up email, free for 30 days.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days to build unlimited forms with your whole team.
 
 ## Key takeaways
 
-- Jotform plans below Enterprise are for one user, and each plan caps your forms, from 5 on free to 25 on Bronze.
-- You get unlimited forms on every Claritia plan, and on the free plans of Fillout, Tally, Paperform and Cognito Forms.
-- Before you choose, you'll want to know three things: how many users each plan includes, whether your forms are capped, and what happens after submit.
-- Top picks: [Claritia](/), [Fillout](https://www.fillout.com/), [Typeform](https://www.typeform.com/), [Paperform](https://paperform.co/), [Tally](https://tally.so/), [Cognito Forms](https://www.cognitoforms.com/), [Zoho Forms](https://www.zoho.com/forms/) and [Formstack](https://www.formstack.com/).
-- [Claritia](/) is the one for you if you want unlimited forms and a follow-up email from each of them.
+- A shared Jotform login is the usual workaround for the one-user limit. It hides who changed what, and it breaks when someone leaves.
+- [Fillout](https://www.fillout.com/) solves the user limit at the lowest cost: free up to 1,000 responses a month, then $15 a month billed yearly.
+- [Claritia](/), our own product, adds follow-up emails, with unlimited teammates from $39 a month billed yearly.
+- [Cognito Forms](https://www.cognitoforms.com/) is best for orders and quotes. [Formstack](https://www.formstack.com/) is best for formal approvals.
+- Stay with Jotform if one person builds everything and you rely on its widgets.
+
+We checked each company's own page on December 22, 2026. Two exceptions are for Zoho Forms: we read its limits on December 26 and its price in November 2026.
 
 ## What is a Jotform alternative?
 
-A Jotform alternative is a form builder that takes over the job Jotform does for you today. You make your forms in the new tool, put them on your site or share a link, and read the answers there.
+A Jotform alternative is a form builder that takes over the forms you run in Jotform today. You build them in the new tool, put them on your site or share a link, and read the answers there.
 
-To see why you might move, imagine you run a small climbing gym with a team of four. We made it up, but your pile of forms may look familiar:
+To see where the limits hurt, follow one illustrative example through this guide. A climbing gym has a team of four: the owner, a front desk manager, a head coach and a camp manager. Together they need six forms, and Jotform's free plan has room for five:
 
-- A waiver for every new climber
-- Birthday party bookings
-- Sign-ups for your beginner class
-- Gear rental
-- Job applications
-- A feedback form after each kids' camp
-
-That's six forms, so you're already past Jotform's free limit of 5. And when your camp manager spots a typo, she has to come and find whoever has the login. (On a Saturday, that's you, and you're holding a rope.)
-
-:::stats
-title: Your climbing gym on Jotform's free plan
-6 | forms you'd like to keep
-5 | forms the plan lets you have
-4 | people who'd like to help
-1 | person who can log in
+:::board
+title: Six forms on a plan that holds five
+columns: Form | Who should look after it | Free plan
+Waiver for new climbers | Front desk | +Fits
+Birthday party bookings | Front desk | +Fits
+Beginner class sign-up | Head coach | +Fits
+Gear rental | Front desk | +Fits
+Job applications | Owner | +Fits
+Feedback after kids' camp | Camp manager | -No room
+pop: lock | Four people, one login | The plan is for a single user
 :::
 
-If you're thinking of leaving, it's probably for one of these reasons:
+Bronze would fix the form count for $34 a month, billed yearly. It wouldn't fix the login. When the camp manager finds a typo in her form, she still has to ask the owner to correct it.
+
+Teams usually leave Jotform for one of these reasons:
 
 - **More people on the plan.** Everyone who runs a form should be able to edit it.
-- **More forms.** A new event or class shouldn't mean deleting an old form first.
-- **A next step after submit.** A parent asking you about a party wants a reply, such as a follow-up email or a time to talk.
+- **More forms.** A new class or event shouldn't mean deleting an old form.
+- **A next step after submit.** A parent who asks about a party expects a reply, or a time to talk.
 
-You won't have to give up the basics to get those. A good alternative usually gives you templates, conditional logic (questions that appear only when an earlier answer calls for them), file uploads, payments, and links to your spreadsheets, CRM and email tools.
+A good alternative still covers the basics: templates, conditional logic, file uploads, payments, and links to your spreadsheets, CRM and email tools.
 
 ## How to choose a Jotform alternative
 
-It helps to begin with the limit that's bothering you now, because a tool that solves your user problem might still cap your forms. From there, you have five questions to ask of each one:
+Start with the limit that affects you now, then check that your new tool doesn't bring a different one. You have five questions to ask about each option:
 
-- **Users included.** How many of your teammates can build forms and read answers on each plan?
-- **Form limits.** Can you keep as many forms as you need, old ones included?
-- **Answers for the money.** How many submissions a month do you get on the free plan, and on the first paid one?
-- **Core features.** Are logic, file uploads, payments and integrations on the plan you'd buy?
-- **What happens next.** Can your form send a follow-up email or book a meeting after submit?
+- **Users included.** How many people can build forms and read answers on the plan you'd buy?
+- **Form limits.** Is there room for all your forms, including old ones you reuse?
+- **Answers for the money.** How many submissions a month does each plan take?
+- **Core features.** Are logic, file uploads, payments and signatures on that plan?
+- **What happens next.** Can the form send a follow-up email or offer a meeting?
 
-For your climbing gym, the first two matter most. Four of you need to get in, and every new class adds a form.
-
-You've probably thought about sharing one password to get around the first one. Lots of small teams do, and it works right up until it doesn't:
+Users matter most for the gym. A shared password looks like an easy way around the limit, but it causes problems that separate logins avoid:
 
 :::compare
-left: One login you all share
-right: A login for each of you
-Someone changes the waiver, and nobody knows who | Your camp manager looks after the camp form
-The code to sign in goes to your phone, on your day off | Your front desk fixes a typo while you're climbing
-Someone leaves, and you change the password for everyone | Someone leaves, and you remove one person
+left: One shared login
+right: A login for each person
+The waiver changes, and nobody knows who did it | The front desk manager owns the waiver
+The sign-in code goes to the owner's phone on a day off | Each person signs in on their own
+A coach leaves, and everyone needs a new password | A coach leaves, and you remove one user
 :::
 
-So if there's more than one of you, seats are worth getting right.
+***Pro tip:** Before you compare plans, list the forms that received an answer in the last three months. Those are the ones to rebuild. Export the rest and leave them behind.*
 
-***Pro tip:** You may have less to move than you think. Once you've marked the forms that got an answer in the last three months, those are probably the only ones you need to rebuild.*
+## The 8 best Jotform alternatives in 2027
 
-## The 8 best Jotform alternatives in 2026
-
-Here's how the eight compare on price, free plans and users. If you're moving as a team, you'll want to read the last column first:
+If you're moving as a team, read the last column first:
 
 | Tool | Best for | Free plan | Paid from | Users included |
 |---|---|---|---|---|
 | [Claritia](/) | Teams whose forms start follow-up | 30-day free trial, 250 submissions | $39 a month, billed yearly | Unlimited on every plan |
 | [Fillout](https://www.fillout.com/) | Large teams on a budget | 1,000 responses a month | $15 a month, billed yearly | Unlimited on every plan |
-| [Typeform](https://www.typeform.com/) | Polished one-question forms | Yes, with a low response cap | $28 a month, billed yearly | 1 on Basic, up to 5 on Business |
+| [Typeform](https://www.typeform.com/) | Polished one-question forms | 10 responses a month | $28 a month, billed yearly | 1 on Basic, 3 on Plus, 5 on Business |
 | [Paperform](https://paperform.co/) | Page-style forms | 30 submissions a month | $49 a month, billed yearly | Unlimited on every plan |
-| [Tally](https://tally.so/) | Free forms at volume | Unlimited forms and submissions (fair use) | $24 a month, billed yearly | Team collaboration on Pro |
-| [Cognito Forms](https://www.cognitoforms.com/) | Order forms and quotes | 100 entries a month | $19 a month, billed yearly | 1 on free, 5 on Team |
-| [Zoho Forms](https://www.zoho.com/forms/) | Zoho users | 3 forms, 500 submissions a month | See their pricing page | 1 on free, 10 on Standard |
-| [Formstack](https://www.formstack.com/) | Larger groups with approvals | No free plan, 14-day trial | $83 a month, billed yearly | 1 builder on Forms |
+| [Tally](https://tally.so/) | Free forms at volume | Unlimited forms and submissions (fair use) | $24 a month, billed yearly | Unlimited on Pro |
+| [Cognito Forms](https://www.cognitoforms.com/) | Order forms and quotes | 100 entries a month | $19 a month, billed yearly | 1 on free and Pro, 5 on Team |
+| [Zoho Forms](https://www.zoho.com/forms/) | Zoho users | 3 forms, 500 submissions a month | $10 a month, billed yearly | 1 on free and Basic, 10 on Standard |
+| [Formstack](https://www.formstack.com/) | Larger groups with approvals | No free plan, free trial | $83 a month, billed yearly | 1 builder on Forms |
 
-You can sort the eight into three groups:
-
-- **Unlimited users on every plan:** Claritia, Fillout and Paperform.
-- **More users as you pay more:** Typeform, Tally, Cognito Forms and Zoho Forms.
-- **One builder on the plan shown:** Formstack, which earns its place for approvals and paperwork.
-
-"Paid from" can fool you a little, though. The cheapest plan is no use if only one of you fits on it, so here's what you'd pay for a plan that all four of you can use:
+The "paid from" price can mislead a team, because several of those plans are for one person. The chart shows the cheapest paid plan that all four people at the gym could use:
 
 :::chart
-title: Room for four people, a month, billed yearly
+title: Paid plan with room for four people, a month, billed yearly
+unit: $
 pick: Claritia Growth
 Fillout Starter: 15
 Tally Pro: 24
 Claritia Growth: 39
 Paperform Pro: 49
+Cognito Forms Team: 49
 Typeform Business: 91
 :::
 
-Fillout is hard to beat on that chart, and it's only fair to say so before we get to our own tool. Cognito Forms Team and Zoho Forms Standard have room for four of you too.
+Fillout is the cheapest, and its free plan also has unlimited seats. Zoho Forms Standard has room for ten users, but we couldn't confirm its current price. Formstack's Suite includes three builders for $250 a month, so it's still one short.
 
 ## 1. Claritia
 
-[Claritia](/) is an agentic marketing platform for email, social posts, forms and campaigns, and it's ours. It's for you if your forms bring in customers and you wish a reply would go out by itself. Your price depends on the emails you send, so a fourth teammate or a fortieth form costs you nothing extra.
+[Claritia](/) is an agentic marketing platform where every form can start an email workflow, alongside social posts and campaigns. We make it. It suits teams whose forms bring in customers, and the price follows the emails you send, so a fourth teammate or a fortieth form costs nothing extra.
 
-Back at your climbing gym, it's Sunday evening and a dad is planning a birthday:
+Party bookings are the gym's most valuable form, and many parents plan on weekends when nobody is at the desk. A follow-up email covers the wait:
 
 :::steps
-title: A party inquiry that doesn't wait for Monday
-form | Theo fills in your party form | Sunday, 8:40 p.m.
-mail | A follow-up email goes out | Straight away, in your gym's voice
-users | Your front desk takes over | Monday morning, with Theo's answers in hand
+title: A party inquiry on a Sunday evening
+form | Theo asks about a party | Sunday, 8:40 pm
+mail | He gets the party guide | A minute later
+users | The front desk calls him | Monday morning, with his answers open
 :::
 
-Getting your forms across takes you three steps:
+Moving a form from Jotform takes three steps:
 
-1. Describe a form in a sentence, or choose one of 1,000 templates
-2. Check the questions and the follow-up email Claritia drafts in your brand's voice
-3. Approve the email, since nothing is sent before you say yes
+1. Describe the form in a sentence, or choose one of 1,000 templates.
+2. Check the questions, and the follow-up email Claritia drafts.
+3. Approve the email. Nothing is sent before you do.
 
-From the Growth plan, each lead can go on to your CRM as well.
+From Growth, you can write the follow-up in your own words, and each lead can go to your CRM as well.
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
-If you're a bit nervous about emails going out in your name, that third step is for you. You always see what's about to go out, and to whom:
-
-:::window confirm
-:::
-
-### Key features
-
-- **Unlimited forms:** On every plan, the free trial included.
-- **Free teammates:** You can invite everyone who works on forms, and no plan counts them.
-- **Core fields for free:** File uploads and conditional logic on every plan, with Stripe payments and e-signatures from Growth.
-- **Templates and styles:** 1,000 templates and 108 form styles to replace your Jotform layouts.
-- **Follow-up after submit:** A new answer can set off an email workflow that waits, then takes a different path for different answers.
+Forms can also calculate a price and take a deposit, which starts on Growth. This example is for a caterer. The gym's party form would work the same way, with climbers in place of guests:
 
 ![A Claritia catering quote form that adds up the cost for 40 guests and takes a 20% deposit with Stripe](/assets/blog/ui/ui-forms-catering-quote.webp)
 
+### Key features
+
+- **Unlimited forms and teammates:** on every plan, the free trial included.
+- **Logic, calculations and file uploads:** also on every plan.
+- **Payments and e-signatures:** from Growth, so the waiver needs a paid plan.
+- **Templates and styles:** 1,000 templates and 108 form styles to replace your Jotform layouts.
+- **Follow-up after submit:** an email workflow can wait, then send different emails for different answers.
+
 ### Pros
 
-- **Free teammates:** You can add people without changing the price, on any plan.
-- **No form cap:** Last year's camp form can sit right next to this year's.
-- **One step from form to follow-up:** Your lead fills in the form and gets your first email.
+- **No price per person:** everyone who runs a form can have a login.
+- **No form cap:** last year's camp form can stay next to this year's.
+- **Form and follow-up together:** a new inquiry gets a reply without extra software.
 
 ### Cons
 
-- **Newer tool:** You'll find a smaller app marketplace and community than Jotform's.
-- **No mobile app:** There's no native mobile app, so you'd use the browser on your phone.
-- **No Zapier or Make apps yet:** They're on the way, so if you rely on either one today, that could be a dealbreaker.
-- **No built-in meeting booking:** You'd keep your scheduling tool, and link to it from the thank-you screen.
+- **No lasting free plan:** the trial ends after 30 days.
+- **Fewer connections than Jotform:** the app marketplace is smaller, and Zapier and Make apps aren't out yet.
+- **No mobile app:** you use the browser on your phone.
+- **No built-in meeting booking:** you link to your own scheduling tool from the thank-you screen.
 
 ### Pricing
 
-You won't get a lasting free plan, but the trial runs for 30 days without a card. Every plan below has forms, social posts and unlimited teammates:
+Plans differ mainly in how many emails you can send each month:
 
-- **Free trial:** $0 for 30 days, and you can send 1,000 emails, take 250 form submissions and spend 100 AI credits.
-- **Growth:** $49 a month ($39 billed yearly) for 10,000 emails, 2,000 submissions and 1,000 AI credits a month. You can connect HubSpot and other CRMs from here, and use e-signatures and Stripe payments.
-- **Pro:** $149 a month ($119 billed yearly), which takes you to 50,000 emails, 10,000 submissions and 5,000 AI credits a month. You also get partial answers, a custom tracking domain, inbox health and follow-up emails from your own domain.
-- **Scale:** $399 a month ($319 billed yearly), with 200,000 emails, 15,000 AI credits and unlimited submissions a month, plus Salesforce and your own domain for forms.
-- **Enterprise:** Custom volume, and a named account manager for you.
+- **Free trial:** 30 days, no card. It covers 1,000 emails, 250 form submissions and 100 AI credits.
+- **Growth:** $39 a month billed yearly, or $49 monthly. You get 10,000 emails, 2,000 submissions, 1,000 AI credits and connections to HubSpot and other CRMs.
+- **Pro:** $119 a month billed yearly, or $149 monthly. You get 50,000 emails, 10,000 submissions, 5,000 AI credits and partial answers.
+- **Scale:** $319 a month billed yearly, or $399 monthly. You get 200,000 emails, 15,000 AI credits, unlimited submissions, Salesforce and your own domain for forms.
+- **Enterprise:** a custom plan with a named account manager.
 
-If you run out of emails one month, extra packs start at $10 a month for 10,000 more, on any paid plan.
+Paid plans can add emails when needed, at $10 a month for 10,000.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and keep as many forms as your gym, shop or studio needs.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and give everyone on your team a login from day one.
 
 ## 2. Fillout
 
-[Fillout](https://www.fillout.com/) is an online form builder that everyone on your team can use for the same bill. If the single login is what's driving you mad, it's the most direct answer you'll find.
+[Fillout](https://www.fillout.com/) is an online form builder with unlimited seats and unlimited forms on every plan, the free one included. It's the most direct answer to Jotform's user limit.
 
-You get unlimited seats and unlimited forms on every plan, and that includes the free one. The free plan also takes 1,000 responses a month, the same as Jotform's paid Bronze plan.
+The free plan also takes 1,000 responses a month, the same as Jotform's paid Bronze plan. All four people at the gym could have a login today, and each could run the forms they know best.
 
-So your climbing gym could start today for $0. All four of you would have a login, and you'd each look after the forms you know best:
+Check the waiver before you commit. Signatures start on Fillout's Starter plan, so the gym could run five of its six forms for free and would pay $15 a month to include the sixth. That's still less than half the price of Bronze.
 
-- Your camp manager edits the camp and feedback forms
-- Your front desk runs class sign-ups and gear rental
-- You check the job applications
-
-:::figure share
-title: Six forms, four people, one place
-Nobody has to ask you for the password again, because everyone has their own way in.
-:::
-
-The main thing you'd miss is choice. Fillout has fewer ready-made templates and widgets than Jotform, though its AI can build you a first version from a description.
+What you give up is choice. Fillout has fewer ready-made templates and widgets than Jotform, although its AI can build a first version from a description.
 
 [![Fillout homepage](/assets/blog/tools/fillout.webp)](https://www.fillout.com/)
 
 ### Key features
 
-- **Unlimited seats and forms:** On every plan.
-- **Big free plan:** 1,000 responses a month.
-- **Logic and payments:** Both on the free plan.
-- **Scheduling:** Free scheduling forms that sync with your Google Calendar or Outlook.
-- **Links to other tools:** Airtable, Google Sheets and other native integrations.
-- **Files, signatures and PDFs:** You can collect uploads and signatures, then turn an answer into a PDF.
-- **More for busy teams:** Workflows, custom domains, and login forms where people can change their past answers.
+- **Logic and payments:** free, along with unlimited file uploads.
+- **Scheduling:** forms that sync with Google Calendar or Outlook.
+- **Connections:** Airtable, Google Sheets, HubSpot and Mailchimp on the free plan.
+- **PDFs:** an answer can become a finished document.
+- **Forms with a login:** from Starter, people can return and change past answers.
 
 ### Pros
 
-- **Built for teams:** No plan makes you pay for each user.
-- **Generous free plan:** 1,000 responses a month is ten times what you get free from Jotform.
+- **Built for teams:** no plan charges for users.
+- **Generous free plan:** ten times the submissions you get free from Jotform.
 
 ### Cons
 
-- **Partial submissions cost more:** You need Business to keep answers from people who stop halfway.
-- **Fewer templates:** You'll build more from scratch than you did in Jotform.
+- **More to build yourself:** the template library is smaller.
+- **Partial submissions need Business:** cheaper plans don't keep unfinished answers.
 
 ### Pricing
 
-- **Free:** $0, and it takes 1,000 responses a month.
-- **Starter:** $15 a month, billed yearly.
-- **Pro:** $40 a month, billed yearly.
-- **Business:** $75 a month, billed yearly.
+- **Free:** $0, up to 1,000 responses a month.
+- **Starter:** $15 a month on yearly billing, up to 2,000.
+- **Pro:** $40 a month on yearly billing, up to 5,000.
+- **Business:** $75 a month on yearly billing, with no response limit.
 
 ## 3. Typeform
 
-[Typeform](https://www.typeform.com/) is a form builder that keeps things calm with one question at a time, where Jotform gives you a widget for everything. You know that feeling when a form is so nice you almost enjoy filling it in? That's usually a Typeform.
+[Typeform](https://www.typeform.com/) is a form builder that shows one question at a time, where Jotform offers a widget for everything. Choose it for short forms that should feel easy and look polished.
 
-At your climbing gym, that could work nicely for:
-
-- A short quiz that suggests the right beginner class
-- A friendly feedback form after camp
-- A party inquiry with five or six questions
+At the gym, a quiz that suggests the right beginner class would work well. Each screen asks one thing:
 
 :::form
 title: Which beginner class fits you?
@@ -255,294 +221,262 @@ Have you climbed before? | Never / *Once or twice* / Every week
 button: Next question
 :::
 
-It would be a poor fit for your waiver, though, where people want to see the whole page before they agree to it.
+It's a poor fit for the waiver, because people should see the whole page before they agree to it.
 
 [![Typeform homepage](/assets/blog/tools/typeform.webp)](https://www.typeform.com/)
 
 ### Key features
 
-- **One-question layout:** It shows one question at a time and works well on phones.
-- **Design controls:** You have a strong say over how your forms look.
-- **Logic:** It changes the path for each person, on the free plan too.
-- **AI help:** It drafts and brands your form from a written prompt, then sums up the themes and mood in the answers.
-- **Video and audio replies:** People can talk to you as well as type.
-- **Connections:** HubSpot, Google Sheets, Notion, Stripe payments and Calendly meetings.
-- **More users on higher plans:** 3 users on Plus and 5 on Business.
+- **Unlimited forms:** on every plan, including the free one.
+- **Logic:** answers decide which question comes next.
+- **AI help:** a prompt becomes a draft form, and long answers become a summary.
+- **Video and audio replies:** people can record an answer.
+- **Connections:** HubSpot, Google Sheets, Notion, Stripe and Calendly.
 
 ### Pros
 
-- **Polished forms:** The clean design keeps people moving through your questions.
-- **Team room on higher plans:** You can have up to 5 users on Business.
+- **Polished forms:** they look good with little effort.
+- **No form cap:** you can add a quiz for every class.
 
 ### Cons
 
-- **Tight Basic plan:** 100 responses a month and 1 user.
-- **Low free cap:** The free plan stops at 10 responses a month, which is enough for you to test it and little else.
+- **Low response limits:** 10 a month for free and 100 on Basic. Jotform's free plan already takes 100.
+- **Seats cost more here:** a team of four needs Business.
 
 ### Pricing
 
-- **Basic:** $28 a month billed yearly ($39 monthly).
-- **Plus:** $56 a month, billed yearly.
-- **Business:** $91 a month, billed yearly.
+- **Basic:** $28 a month billed yearly, with 1 user.
+- **Plus:** $56 a month billed yearly, with 3 users and 1,000 responses.
+- **Business:** $91 a month billed yearly, with 5 users and 10,000 responses.
 
-With four of you, you'd need Business. That makes this one of the more expensive ways to fix Jotform's user limit.
+For the gym, that makes Typeform the most expensive option in the chart above.
 
 ## 4. Paperform
 
-[Paperform](https://paperform.co/) is a form builder that lets you explain, sell and take payment on one page. Your content and your questions share the same canvas, so the result looks more like a web page than a form.
+[Paperform](https://paperform.co/) is a form builder that puts your content and your questions on one page, so you can explain, sell and take payment together. It removes both Jotform limits, with unlimited users and unlimited forms on every plan.
 
-That helps, because party parents have a lot of questions before they book. How long is it? Is there cake? Will my shy one be okay up there?
+It suits forms that people hesitate over. Before parents book a party, they want to know how long it lasts, what's included and whether a nervous child will be safe. The page can show the wall and answer those questions above the booking:
 
-On your party page, you could show the climbing wall, list what's included, let parents pick a date, and take the deposit.
-
-:::photo ceiling-balloons
-note: cal | Party for ten, all booked | Saturday at 2 p.m., deposit paid
+:::form
+title: Book a climbing party
+text: Two hours, an instructor for every group, and a table for the cake.
+Which Saturday? | *March 6* / March 13 / March 20
+How many climbers? | Up to 8 / *9 to 12* / More
+Anything we should know? | One child is afraid of heights
+Deposit | $60
+button: Pay the deposit and book
 :::
 
-It's a strong match if you want:
-
-- Everyone on your team to have access
-- No cap on your forms
-- A page that sells before it asks
+The free plan's 30 submissions a month might cover parties. They wouldn't cover waivers, which every new climber signs.
 
 [![Paperform homepage](/assets/blog/tools/paperform.webp)](https://paperform.co/)
 
 ### Key features
 
-- **Unlimited users and forms:** On every plan.
-- **Unlimited submissions:** On paid plans, under fair use.
-- **Page-like editor:** Room for text and images around your questions, or one question at a time if you prefer.
-- **Logic and sums:** Conditional logic, with spreadsheet-style formulas for your prices and scores.
-- **Bookings and payments:** Appointments and Stripe payments inside your form.
-- **Contracts:** E-signatures through Papersign.
-- **Connections:** CRMs, email tools and spreadsheets, through integrations or Stepper workflows.
-- **Free trial:** 7 days with no card needed.
+- **Page-like editor:** text and images around the questions, or one question at a time.
+- **Bookings and signatures:** both are available on the free plan.
+- **Payments:** through Stripe, PayPal, Braintree or Square.
+- **Formulas:** prices and scores that calculate themselves, from Pro.
+- **Contracts:** longer documents go through Papersign.
 
 ### Pros
 
-- **No user or form limits:** The two Jotform caps are gone.
-- **No counting answers:** You can take unlimited submissions on a paid plan, under fair use.
+- **No user or form limits:** the free plan has none either.
+- **One page does two jobs:** you may not need a separate page for each offer.
 
 ### Cons
 
-- **Small free plan:** It takes 30 submissions a month, and one good weekend could use those up.
-- **Higher price:** You'd pay more for Pro than for Jotform's Bronze plan.
+- **Small free plan:** its badge can't be removed.
+- **Higher price:** Pro costs $15 a month more than Jotform's Bronze.
 
 ### Pricing
 
-- **Free:** 30 submissions a month.
-- **Pro:** $49 a month billed yearly, or $59 billed monthly.
-- **Business:** $124 a month billed yearly, or $149 billed monthly.
+- **Free:** up to 30 submissions a month.
+- **Pro:** $49 a month, paid yearly, with unlimited submissions within fair use.
+- **Business:** $124 a month, paid yearly.
 
 ## 5. Tally
 
-[Tally](https://tally.so/) is a form builder with unlimited forms and answers on its free plan, within fair use. It suits you if you're the only one who touches the forms, and you'd rather spend your money on new holds.
+[Tally](https://tally.so/) is a form builder with unlimited forms and answers on its free plan, within fair use. It suits a business where one person looks after the forms and Jotform's caps are the only problem.
 
-You build by typing, much as you would in a document, and add blocks as you go.
+You build by typing, as you would in a document. Signatures, file uploads and Stripe payments are all free, so all six of the gym's forms could run at no cost.
 
-There's one catch if you're a team. Working together in shared workspaces is a Pro feature, so Tally's free plan lifts your form limit but leaves you with the user one.
+The catch is the team. Sharing a workspace is a Pro feature, so the free plan removes the form limit and leaves the user limit in place. At $24 a month billed yearly, Pro is still $10 less than Bronze and has unlimited team members.
 
-It's a good first choice when:
-
-- One of you looks after the forms
-- Your answers outrun Jotform's monthly limit
-- You don't mind Tally's name on your form
+- **Strong fit:** one person builds the forms, and answers often pass Jotform's monthly limit.
+- **Look elsewhere if:** you depend on widgets for unusual fields.
 
 [![Tally homepage](/assets/blog/tools/tally.webp)](https://tally.so/)
 
 ### Key features
 
-- **Nothing to count:** Unlimited forms and submissions on the free plan, under fair use.
-- **Payments and signatures:** Both on the free plan, and you take payments through Stripe.
-- **Blocks for most jobs:** Contact details, file uploads, ratings, hidden fields and calculations.
-- **Logic:** Conditional logic, and answer piping to repeat what someone told you earlier.
-- **Free integrations:** Links to Google Sheets, Notion, Airtable and webhooks. Slack works too.
-- **Ways to show a form:** You can embed it in a page or open it as a popup.
-- **Team workspaces:** Workspaces and team members on Pro.
-- **Privacy:** European hosting and no cookie tracking.
+- **Blocks for most jobs:** contact details, ratings, hidden fields and calculations.
+- **Logic:** conditional questions, and earlier answers repeated in later ones.
+- **Free connections:** Google Sheets, Notion, Airtable and webhooks.
+- **Placement:** inside a page, or as a popup.
+- **Privacy:** European hosting and no tracking cookies.
 
 ### Pros
 
-- **High volume for $0:** You'll meet no cap on forms or submissions, under fair use.
-- **Doc-style editor:** You type your form like a document.
+- **High volume for $0:** a busy month doesn't raise your bill.
+- **Signatures for free:** few tools here offer that.
 
 ### Cons
 
-- **Free plan branding:** Your free forms show Tally branding.
-- **Fewer extras:** Fewer widgets and templates than in Jotform.
+- **Tally's name on free forms:** it's removed on Pro.
+- **Fewer extras:** the widget and template choice is smaller than Jotform's.
 
 ### Pricing
 
-- **Free:** $0, unlimited forms and submissions under fair use.
-- **Pro:** $24 a month billed yearly, or $29 billed monthly.
-- **Business:** $74 a month billed yearly, or $89 billed monthly.
+- **Free:** unlimited forms and submissions, subject to fair use.
+- **Pro:** $24 a month billed yearly, $29 billed monthly.
+- **Business:** $74 a month billed yearly, $89 billed monthly.
 
-If there's a team of you, Pro is the plan to compare. At $24, you'd still pay $10 a month less than for Jotform's Bronze.
-
-:::figure measure
-:::
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to see your party form answered by email while the front desk is closed.
 
 ## 6. Cognito Forms
 
-[Cognito Forms](https://www.cognitoforms.com/) is an online form builder that's at its best with calculations and repeating sections. If you use Jotform for order forms or quotes, you'll get along well with it.
+[Cognito Forms](https://www.cognitoforms.com/) is an online form builder that works best with calculations and repeating sections. It's the natural move if you use Jotform for orders, rentals or quotes.
 
-A repeating section lets someone add the same set of fields again and again. When a parent rents gear for three children, each child gets a line, and the form adds up the price for you.
+A repeating section lets someone add the same fields several times. When Mina rents gear for her three children, she adds a line for each child, and the form works out the total:
 
-:::chat
-Mina: I need shoes and harnesses for my three kids, all different sizes. Do I fill this in three times?
-You: Just the once. You'll see a button to add another child, and each one gets a line.
-Mina: And I can see the total before I pay?
-You: You can. It goes up as you add each of them.
+:::board
+title: Gear rental for three children
+columns: Child | Shoes, $6 | Harness, $4 | Price
+Eli | #Size 1 | #Small | $10
+Noor | #Size 3 | #Small | $10
+Sami | #Size 5 | #Medium | $10
+Total | 3 pairs | 3 harnesses | $30
+pop: plus | One form for the whole family | She adds a line for each child
 :::
 
-After the form comes in, Cognito Forms can keep going for you:
-
-- Move the entry through an approval step (on the Team plan)
-- Create a document from the answers
-- Look up details saved in another form (also on Team)
-- Take payment through Square, Stripe, PayPal or its own Cognito Pay
-
-All plans include unlimited forms. Users are the tighter limit, since the free plan has one and you'd need the Team plan to reach five.
+After the form arrives, Cognito Forms can create a document from it. On the Team plan, it can also send the entry for approval or look up details from another form.
 
 [![Cognito Forms homepage](/assets/blog/tools/cognito-forms.webp)](https://www.cognitoforms.com/)
 
 ### Key features
 
-- **Calculations:** Sums and repeating sections, for your totals.
-- **Payments:** On the free plan.
-- **Unlimited forms:** On all plans.
-- **Team plan:** 5 users on Team.
-- **Drag-and-drop builder:** Many field types, signatures and file uploads.
-- **Privacy controls:** Settings that help you meet HIPAA, GDPR and CCPA rules.
+- **Unlimited forms:** on all plans.
+- **Payments:** on every plan, through Square, Stripe, PayPal or Cognito Pay.
+- **E-signatures:** from Pro.
+- **Client portal:** from Team.
+- **HIPAA support:** on Enterprise.
 
 ### Pros
 
-- **Good with numbers:** You can trust it with totals for quotes and orders.
-- **No form cap:** You can keep as many forms as you need.
+- **Reliable totals:** nobody has to check the sums by hand.
+- **Good value for one person:** Pro takes twice the submissions of Bronze for a little over half the price.
 
 ### Cons
 
+- **One user on free and Pro:** you'd still share a login until Team.
 - **Small free plan:** 100 entries a month, with Cognito Forms branding.
-- **One user on free:** The free plan has 1 user, so you're back to sharing a login.
 
 ### Pricing
 
-- **Free:** 100 entries a month and 1 user.
-- **Pro:** $19 a month billed yearly, or $24 monthly, for 2,000 entries a month.
-- **Team:** 5 users.
-
-With Pro you'd take twice the submissions of Jotform's Bronze for a little over half the price.
+- **Individual:** free for 100 entries a month.
+- **Pro:** $19 a month billed yearly, or $24 monthly, with 2,000 entries.
+- **Team:** $49 a month billed yearly, or $62 monthly, with 5 users and 10,000 entries.
 
 ## 7. Zoho Forms
 
-[Zoho Forms](https://www.zoho.com/forms/) is Zoho's own form builder, and you'll like it if your business already runs on Zoho and gets plenty of submissions. Paid plans have unlimited forms, and Standard includes up to 10 users.
+[Zoho Forms](https://www.zoho.com/forms/) is Zoho's own form builder, with unlimited forms on every paid plan. It's worth a look if your business already runs on Zoho and collects many submissions.
 
-Like Jotform, it works well when you're away from your desk. The mobile app collects entries offline, so one of your coaches could log a gear check at an outdoor wall with no signal.
+Like Jotform, it works well away from a desk. The mobile app collects entries offline, so a coach could log a gear check at an outdoor wall. It also turns a PDF or photo of a paper form into an online one, and it can read a business card or an ID into the fields.
 
-You may like it for the paper it replaces, too:
-
-- A PDF or a photo of your paper form becomes an online one
-- A business card or an ID goes straight into the fields
-- An answer can pass through several levels of approval
-
-If you don't use Zoho's other apps, you'll want to compare Fillout first.
+Without other Zoho apps, you lose much of the benefit. Compare Fillout first in that case.
 
 [![Zoho Forms homepage](/assets/blog/tools/zoho-forms.webp)](https://www.zoho.com/forms/)
 
 ### Key features
 
-- **Unlimited forms:** On paid plans.
-- **High limits:** 10,000 submissions a month on Basic.
-- **Users:** Up to 10 users on Standard.
-- **Zoho CRM:** A close link with Zoho CRM.
-- **Form building:** AI that starts from your prompt, many field types, subforms and payments.
-- **Mobile app:** For field work.
+- **Zoho CRM:** submissions can go straight to a customer record.
+- **Approvals:** an entry can pass through several people, from Standard.
+- **AI and PDF import:** two ways to avoid starting from a blank form.
+- **Subforms and payments:** for orders with more than one item.
 
 ### Pros
 
-- **Room for a team:** Up to 10 users on Standard, so all four of you fit.
-- **Zoho fit:** It works closely with Zoho CRM.
+- **Room for a team:** Standard has space for all four people at the gym.
+- **High limits:** Basic takes ten times as many submissions as Bronze.
 
 ### Cons
 
-- **Small free plan:** 3 forms and 1 user.
-- **Best inside Zoho:** You lose much of the point if you don't live in the Zoho world.
+- **Small free plan:** it holds 3 forms, fewer than Jotform's 5.
+- **One user until Standard:** Basic doesn't solve the login problem.
 
 ### Pricing
 
-- **Free:** 3 forms, 500 submissions a month and 1 user.
-- **Basic:** 10,000 submissions a month.
-- **Standard:** Up to 10 users.
-
-For prices, see their pricing page.
+- **Free:** 3 forms, 1 user and 500 submissions a month.
+- **Basic:** 10,000 submissions a month for 1 user, at $10 a month billed yearly in November 2026.
+- **Standard:** 25,000 submissions a month and up to 10 users. Check Zoho's page for the price.
 
 ## 8. Formstack
 
-[Formstack](https://www.formstack.com/) is a forms and documents tool for larger groups with approvals, paperwork and strict data rules. It's for you if a single request in your office needs three signatures and a folder. If you only need quick lead forms, it's probably more than you want.
+[Formstack](https://www.formstack.com/) is a forms and documents tool for larger groups with approvals, paperwork and strict data rules. It suits a clinic or a council office more than a gym.
 
-Its strength is what surrounds the form. If you work in a clinic or a council office, one request might have to:
+Its strength is what happens around the form. A single request can pass through several approvers, turn into a document, collect a signature and reach the CRM. At a clinic, one equipment request might look like this:
 
-- Pass through a group of people who each approve it
-- Turn into a document
-- Collect a signature
-- End up in the CRM or another business system
-
-:::figure sign
-title: From a filled-in form to a signed page
-You can follow one request through its approvals until the last person has signed.
+:::board
+title: Request for a new treatment table
+columns: Step | Who | Status
+Request form | Physiotherapist | +Sent
+Budget approval | Clinic manager | +Approved
+Medical approval | Head doctor | ~Waiting
+Signed order | Finance | #Not started
+pop: bell | Waiting for one person | Everyone can see where it stopped
 :::
 
-It won't fix either Jotform problem for your climbing gym, though. The Forms plan has the same single builder and 25 forms as Bronze.
+Documents and e-signatures are part of the Suite plan. They aren't included in Forms, the cheaper one.
 
 [![Formstack homepage](/assets/blog/tools/formstack.webp)](https://www.formstack.com/)
 
 ### Key features
 
-- **Workflows and approvals:** Built for formal processes, with step logic and group approvals.
-- **Form building:** AI form creation, prefilled links and your own branded themes, with no code.
-- **Documents and signatures:** Separate products create documents from your form data and collect eSignatures.
-- **Salesforce:** Versions of its forms and documents run inside Salesforce.
-- **Free trial:** 14 days with no card needed.
-- **Storage:** 2GB on the Forms plan.
-- **Yearly savings:** Annual billing saves two months.
+- **Approvals:** step logic and group sign-off for formal processes.
+- **Form building:** AI form creation, prefilled links and branded themes.
+- **Salesforce:** a separate plan runs forms and documents inside Salesforce.
+- **HIPAA:** available as a paid add-on.
 
 ### Pros
 
-- **Fits formal processes:** It's good for you if several people have to approve things.
-- **Try before you pay:** A 14-day trial with no card.
+- **Fits formal processes:** requests move forward without email chains.
+- **Try before you pay:** the free trial needs no card. It lasted 14 days when we read the page in November 2026.
 
 ### Cons
 
-- **Tight Forms plan:** 1 builder user and 25 forms.
-- **Higher price:** It costs more than most tools here.
+- **The same limits as Bronze:** Forms has one builder and 25 forms.
+- **Higher price:** its first plan costs more than any other tool's here.
 
 ### Pricing
 
-- **Forms:** $83 a month billed yearly, with 1,000 submissions per form.
+- **Forms:** starts at $83 a month billed yearly, with 1,000 submissions per form and 2 GB of storage.
+- **Suite:** starts at $250 a month billed yearly, with 3 builders and 100 forms.
 
-There's no free plan, so the 14-day trial is your chance to look around.
+Paying yearly saves two months on both.
 
 ## Which Jotform alternative should you pick?
 
-The forms you make most often should decide it, since that's where you'll feel the difference:
+Choose for the forms you make most often:
 
-- **Forms that bring you leads:** [Claritia](/) gives you unlimited forms that start a follow-up email.
-- **Many forms and many builders on a budget:** You'll be glad of the unlimited seats in [Fillout](https://www.fillout.com/).
-- **A few forms that must look sleek:** You'll love the one-question style of [Typeform](https://www.typeform.com/).
-- **Order forms or quotes:** You can leave the totals to [Cognito Forms](https://www.cognitoforms.com/).
-- **Forms that feed Zoho:** [Zoho Forms](https://www.zoho.com/forms/) makes sense, since you're already there.
+- **Forms that bring in customers:** [Claritia](/), for the follow-up email.
+- **Many forms and many builders on a budget:** [Fillout](https://www.fillout.com/).
+- **One builder and a high volume:** [Tally](https://tally.so/).
+- **Short forms that must look good:** [Typeform](https://www.typeform.com/).
+- **Orders, rentals or quotes:** [Cognito Forms](https://www.cognitoforms.com/).
+- **Forms that feed Zoho:** [Zoho Forms](https://www.zoho.com/forms/).
 
-For your climbing gym, you'd probably shortlist two. Fillout covers rentals, sign-ups and camp forms for nothing, and Claritia earns its price if party inquiries are what bring in the money.
+The gym should compare two tools. Fillout Starter runs all six forms with four logins for $15 a month. Claritia Growth costs $39 and is worth the difference if party inquiries bring in much of the revenue and replies are slow today.
 
-You might also be fine where you are. Staying with Jotform makes sense when one person builds everything, 25 forms is plenty for you, and you use its special widgets often.
+Staying with Jotform makes sense when one person builds everything, 25 forms is enough, and you use its special widgets often. Nonprofits and schools also get 50% off Bronze, Silver and Gold.
 
-***Pro tip:** Before you cancel Jotform, it's worth exporting your old submissions to somewhere your whole team can reach. Signed waivers and payment records are the ones you'll be asked for later.*
+***Pro tip:** Export your old submissions before you cancel, and store them where the whole team can reach them. Signed waivers and payment records are the ones you're most likely to need later.*
 
-And if the waiver is the form you dread moving, you could start from one that's already written:
+The waiver takes the most care to rewrite, so start from a finished one:
 
 :::banner picture
-title: A liability waiver you can make your own
-text: The risks in plain words, an emergency contact and a signature. E-signatures work from the Growth plan.
+title: Start from a finished liability waiver
+text: It covers the risks in plain words, an emergency contact and a signature. E-signatures work from the Growth plan.
 button: Open the waiver template
 link: /templates/fitness-waiver
 show: /assets/blog/ui/tpl-fitness-waiver-cover.webp
@@ -552,34 +486,34 @@ show: /assets/blog/ui/tpl-fitness-waiver-cover.webp
 
 ### What is the best Jotform alternative for a team?
 
-If you're a small team and you want your forms to lead to a follow-up email and a CRM record, it's Claritia, with the CRM part starting on Growth. If you only need forms and many builders, you'll be happier with Fillout.
+Fillout, if you need forms and many builders at a low price. Choose Claritia if your forms should lead to a follow-up email, and to a CRM record from Growth.
 
 ### Which Jotform alternative has unlimited forms?
 
-Claritia has no form cap on any plan. Fillout, Tally, Paperform and Cognito Forms have none either, even on their free plans.
+Claritia has no form cap on any plan. Fillout, Tally, Paperform, Typeform and Cognito Forms have none either, even on their free plans.
 
 ### Is Jotform free?
 
-Yes, up to a point. Its free Starter plan gives you 5 forms and 100 submissions a month for a single user, and your forms carry Jotform branding.
+Yes, for light use. The free Starter plan includes 5 forms, 100 submissions and 10 payments a month, for one user.
 
 ### Can you take payments without Jotform?
 
-Yes. You can take payments on the free plans of Tally, Fillout and Cognito Forms. Claritia takes Stripe, PayPal and Square payments from Growth.
+Yes. Tally, Fillout, Paperform and Cognito Forms take payments on their free plans. Claritia takes Stripe, PayPal and Square payments from Growth.
 
 ### How do you move from Jotform to Claritia?
 
-You pick a matching template or describe your form to Claritia in one sentence, then adjust the questions. When it looks right to you, you embed it with one script tag where your Jotform form used to be.
+Pick a matching template or describe the form in one sentence, then adjust the questions. When it looks right, use one script tag to embed it where your Jotform form used to be.
 
 ## Get started with Claritia
 
-You deserve a tool that gives everyone on your team a login and lets you keep every form you make. If you take one thing from this guide, let it be that.
+Your team needs a login for each person who runs a form, and room for every form you still use. Claritia includes both on every plan.
 
-Claritia does both on every plan, and your teammates are free. It's easiest to begin with one form that brings in customers. For that one, you can:
+Begin with one form that brings in customers:
 
-- Pick a match from the [form templates](/templates)
-- Invite the teammate who answers those leads
-- Read the follow-up email together before you approve it
+- Pick a match from the [form templates](/templates).
+- Invite the teammate who answers those inquiries.
+- Read the follow-up email together before you approve it.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to give your whole team a login and get your first form live.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, with no card and no limit on teammates.
 
-Jotform can keep running while you test. Once your first form feels right, the rest will go faster, and nobody will have to come looking for you to fix a typo.
+Your Jotform forms can keep running while you test. Once the first form works, move the others one at a time.

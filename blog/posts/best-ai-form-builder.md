@@ -1,585 +1,585 @@
 ---
-title: 8 Best AI Form Builders in 2026: Features and Pricing
-description: Compare the best AI form builders of 2026. See what each tool's AI really does, from a form built from one sentence to AI answer analysis, and what it costs.
+title: 8 Best AI Form Builders in 2027: Features and Pricing
+description: Compare the best AI form builders of 2027. See what each tool's AI really does, from a form built from one sentence to AI answer analysis, and what it costs.
 category: Forms
 kind: form
 date: 2026-10-25
+updated: 2026-12-26
 ---
 
-If you'd like a working form without placing every field yourself, an AI form builder can get you most of the way from one sentence.
+The best AI form builder is the one whose AI helps with the job after the first draft. Claritia turns an answer into a follow-up email, Typeform helps you read long answers, Fillout and Zoho Forms bring old PDFs online, and Tally makes small edits on a free plan.
 
-For most small teams like yours, the choice comes down to the job after the draft. Claritia turns an answer into a follow-up email, Typeform helps you read long answers, Fillout and Zoho Forms bring your old PDFs online, and Tally makes small edits on a free plan.
+Every tool on this list can turn "a quote request for a cleaning company" into questions and field types within seconds. The draft alone won't tell you which one to pay for.
 
-You can give any tool here "a quote request for a cleaning company", and it'll come back with questions and field types in seconds. It's a bit magical the first time. It also means the first draft won't tell you which one to pick, so this comparison covers what you'd want to know before you pay.
-
-**By the end of this comparison, you'll know:**
-
-- What each tool's AI does for you, from the first draft to reading the answers
-- Which plans include the AI, and where the limits are hard to find
-- Which AI form builder fits the job you have in mind
+This guide compares eight AI form builders by what their AI does, where its limits are and what each plan costs.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to describe your form in one sentence and see it built, with 100 AI credits in your 30-day trial.
 
 ## Key takeaways
 
-- All 8 tools build you a form from a prompt. They differ in what the AI does after that first draft.
-- Some can also rebuild your form from a PDF or a screenshot, and a few use AI to help you read the answers.
-- You'll want to check three things first: whether the AI can edit your form after the draft, how many AI uses your plan includes, and what your form can do once the draft is done.
+- All eight tools build a form from a prompt. They differ in what the AI does after that.
+- Fillout, Tally and Zoho Forms can rebuild a form from a PDF. Typeform and Paperform use AI to help you read the answers.
+- Check three things before you pay: whether the AI can edit a form after the draft, how many AI uses the plan includes, and what the form itself can do.
 - Top picks: [Claritia](/), [Typeform](https://www.typeform.com/), [Jotform](https://www.jotform.com/), [Fillout](https://www.fillout.com/), [Tally](https://tally.so/), [Paperform](https://paperform.co/), [Zoho Forms](https://www.zoho.com/forms/) and [Google Forms](https://www.google.com/forms/about/).
-- [Claritia](/) is the one for you if you want an AI-built form that starts a follow-up email and, from the Growth plan, sends each lead to your CRM.
+- [Claritia](/) fits best if an AI-built form should also start a follow-up email and, from the Growth plan, send each lead to your CRM.
+
+We read these prices on December 22, 2026, on each company's own pages. Zoho Forms is the exception: its submission limits were read on December 26, and its prices in November 2026.
 
 ## What is an AI form builder?
 
-An AI form builder is a form tool that writes the first draft for you. You say what you need in plain words, and the AI picks the questions and the field types.
+An AI form builder is a form tool that writes the first draft for you. You describe the form in plain words, and the AI chooses the questions and the field types. You then correct the draft and share it.
 
-Then it's your turn. You read the draft, change what's off and share the form. You could think of the AI as a helper on their first day: quick and willing, but new to your business.
+Many of these tools use AI for other jobs too:
 
-:::figure build
-title: You say it, and it takes shape
-One sentence from you, and the questions start falling into place. You still get the last word on each of them.
+- **Editing by chat,** so you can keep changing the form in your own words
+- **Rebuilding a form** from a PDF, a screenshot or a photo
+- **Writing help** with translations, formulas and answer choices
+- **Reading answers,** such as finding the themes in open replies
+
+Here is an example we'll use throughout the guide. The details are illustrative. A three-person cleaning company wants a quote request form, and the owner asks for "a cleaning form." The AI returns four sensible questions, but only the address clearly helps set a price:
+
+:::board
+title: First draft from "a cleaning form"
+columns: Question | Field type | Helps set a price?
+Name | Short text | -No
+Phone | Phone number | -No
+Address | Address | +Yes, for travel
+How can we help? | Long text | ~Sometimes
+pop: search | Rooms are missing | The prompt never mentioned them
 :::
 
-Besides that first draft, your AI form builder may offer:
+To send a price, the company also needs the number of rooms, how often the customer wants a visit, whether there are pets, and the start week. The AI can't guess these, so they belong in the prompt.
 
-- Edits by chat, so you can keep changing the form in your own words
-- A form rebuilt from a PDF, a screenshot or an image you upload
-- Help with translations, formulas or answer choices
-- Help reading your answers, such as themes in open replies
-- A set number of AI uses or credits on each plan
+***Pro tip:** Put the decision you need to make into the prompt. "A quote request for a home cleaning company. I need the number of rooms, how often they want cleaning, pets and the start week, so I can send a price" gives the AI enough to work with.*
 
-Say you run a cleaning company with two other people. (We made it up, and we'll use it to compare the tools.) You ask for a quote request form, and you get name, phone, address and "How can we help?"
-
-That's a fair start. But before you could send anyone a price, you'd also need to know:
-
-- How many rooms there are
-- How often they'd like you to come
-- Whether there are pets
-- Which week they'd like you to start
-
-The AI can't guess any of that unless you say so, which is why your prompt matters more than the tool on day one.
-
-***Pro tip:** It helps to put the decision you need to make into the prompt. "A quote request for a home cleaning company. I need the number of rooms, how often they want cleaning, pets and the start week, so I can send a price" gives you a far more useful draft than "a cleaning form".*
-
-Here's how far those extra few words carry you:
+The longer prompt changes what arrives in the inbox:
 
 :::compare
-left: You ask for "a cleaning form"
-right: You say what you need to decide
-Name, phone, address and "How can we help?" | Rooms, how often, pets and the start week
-"Hi, how much do you charge?" | "4 rooms, every two weeks, one cat"
-You write back to ask three more things | You can send a price the same day
+left: Prompt: "a cleaning form"
+right: Prompt that names the decision
+Name, phone, address, "How can we help?" | Rooms, frequency, pets and start week
+"Hi, how much do you charge?" | "5 rooms, every two weeks, one cat"
+Three more questions by email | A price the same day
 :::
 
 ## How to choose an AI form builder
 
-You'll learn the most from your second request. Most tools handle the first one well, so ask for a change and see what happens to the rest of your form.
+Judge a tool by your second request. Most of them handle the first one well, so ask for a change and check what happens to the rest of the form. This test takes a few minutes:
 
 :::steps
-title: A short test you can give any of them
-pen | You ask for a form | One sentence, with the decision in it
-chat | You ask for one change | "Make pets a yes or no question"
-search | You look at the rest | Did anything else move?
-check | You fill it in | On your phone, like a customer would
+title: A short test for any AI form builder
+pen | Ask for a form | One sentence, with the decision in it
+chat | Ask for one change | "Make pets a yes or no question"
+search | Read the whole form | Did anything else move?
+check | Fill it in | On a phone, as a customer would
 :::
 
-Once you've seen that, these five checks help you tell the tools apart:
+Then compare the tools on five points:
 
-- **What the AI really does for you.** "AI-powered" can mean a lot or very little, so it's worth reading the AI features each vendor lists on its own site.
-- **Edits after the first draft.** A good AI builder lets you keep shaping the form in plain words, so you aren't stuck fixing the draft by hand.
-- **The form under the AI.** Logic and integrations still matter once your draft is done, because that's what you and your customers will use every day.
-- **AI limits by plan.** You're looking for a number of uses or credits a month. If the page doesn't give you one, it's fair to ask before you buy.
-- **Price.** You're paying for the whole form tool, and the AI is one part of it.
+- **What the AI does.** "AI-powered" can mean a full builder or a single button. Read the feature list on the company's own site.
+- **Edits after the draft.** If the AI can't change an existing form, you make every correction by hand.
+- **The form under the AI.** Logic, payments and integrations matter long after the draft is finished.
+- **AI limits by plan.** Look for a number of uses or credits a month. If the page doesn't give one, ask before you buy.
+- **Price.** You pay for the whole form tool, and the AI is one part of it.
 
-How much AI will you really need, though? With your cleaning company, you might build three or four forms in the first month and then hardly touch them. If that's you, you can worry less about AI credits and more about how many answers your plan takes.
-
-You'll get your money's worth from a heavier plan if your work looks more like this:
+How much AI you need depends on how often you make forms. The cleaning company builds three in its first month and then rarely touches them, so the number of answers a plan accepts matters more than AI credits. More AI is worth paying for when:
 
 - You make a new form for each client, event or campaign
-- You have a drawer full of paper forms to convert
-- You collect long written answers, and you never have time to read them all
+- You have a large set of paper forms to convert
+- You collect long written answers that nobody has time to read
 - You need the same form in several languages
 
-## The 8 best AI form builders in 2026
+## The 8 best AI form builders in 2027
 
-This table shows you what each AI does next to the price of the first paid plan:
+This table puts each tool's AI next to the price of its first paid plan:
 
 | Tool | Best for | Free plan | Paid from | What the AI does |
 |---|---|---|---|---|
-| [Claritia](/) | AI forms that start follow-up | 30-day free trial, 100 AI credits | $39 a month, billed yearly | Claritia builds a form from a plain sentence |
-| [Typeform](https://www.typeform.com/) | AI across building and analysis | Yes, with a low response cap | $28 a month, billed yearly | Builds from a prompt and analyzes answers |
-| [Jotform](https://www.jotform.com/) | A free AI generator | Yes, 5 forms and 100 submissions | $34 a month, billed yearly | Builds from a prompt and edits through chat |
+| [Claritia](/) | AI forms that start follow-up | 30-day free trial, 100 AI credits | $39 a month, billed yearly | Builds from a plain sentence, edits on request, drafts follow-up emails |
+| [Typeform](https://www.typeform.com/) | AI across building and analysis | Yes, 10 responses a month | $28 a month, billed yearly | Builds from a prompt and analyzes answers |
+| [Jotform](https://www.jotform.com/) | A free AI generator | Yes, 5 forms and 100 submissions a month | $34 a month, billed yearly | Builds from a prompt and edits through chat |
 | [Fillout](https://www.fillout.com/) | AI that reads your PDFs | Yes, 1,000 responses a month | $15 a month, billed yearly | Builds from a prompt or a PDF and edits in plain words |
 | [Tally](https://tally.so/) | Targeted AI edits | Yes, unlimited within fair use | $24 a month, billed yearly | Builds from a prompt and rebuilds a screenshot or PDF |
 | [Paperform](https://paperform.co/) | AI form creation on every plan | Yes, 30 submissions a month | $49 a month, billed yearly | Builds forms and helps with calculations |
-| [Zoho Forms](https://www.zoho.com/forms/) | Turning paper forms into online ones | Yes, 3 forms and 500 submissions | See their pricing page | PDF to form and image to form |
-| [Google Forms](https://www.google.com/forms/about/) | Quick drafts inside Google Workspace | Yes, for personal use | See their pricing page | Drafts a form or quiz from a prompt |
+| [Zoho Forms](https://www.zoho.com/forms/) | Turning paper forms into online ones | Yes, 3 forms and 500 submissions a month | $10 a month, billed yearly (November 2026) | Builds from a prompt, a PDF or a photo |
+| [Google Forms](https://www.google.com/forms/about/) | Quick drafts inside Google Workspace | Yes, for personal use | Google Workspace, from $7 a user a month | Drafts a form or quiz from a prompt |
 
-If price is the first thing on your mind, here's where you'd start paying with the six that show one:
+The chart compares the six form tools whose prices we read in December:
 
 :::chart
 title: The first paid plan, per month with yearly billing
-pick: Claritia
+pick: Claritia Growth
 Fillout Starter: 15
 Tally Pro: 24
 Typeform Basic: 28
 Jotform Bronze: 34
-Claritia: 39
+Claritia Growth: 39
 Paperform Pro: 49
 :::
 
-A short row can hide a lot. (Ours comes with 10,000 emails a month, for one.) So the reviews below go into what each one would be like for you.
+These plans don't include the same things. Claritia's price covers 10,000 emails a month as well as forms, while Typeform Basic covers 100 responses. The reviews below explain what each one buys.
 
 ## 1. Claritia
 
-[Claritia](/) is an agentic marketing platform, which means AI helps you with your forms, email, social posts and campaigns in one place. It's for you if you'd like AI to handle the reply as well as the form. If a form is the whole job, you might not need it.
+[Claritia](/) is an agentic marketing platform: AI helps you with forms, email, social posts and campaigns in one place. It is our own product. It suits you if the reply matters as much as the form. If you only need the form, a cheaper tool on this list will do.
 
-You have three ways to begin. You can:
+There are three ways to start. You can describe the form in a sentence, let Claritia read your website and build a matching form, or change one of 1,000 templates.
 
-- Describe your form in a sentence
-- Let Claritia read your website and build one to match
-- Pick one of 1,000 templates and change it
+After the draft, you ask for changes in the same plain words. This is a coffee shop's form in Claritia, with a phone number being added on request:
 
-:::window form
-:::
+![A sign-up form built by Claritia from one sentence, with a phone field added by chat](/assets/blog/ui/ui-forms-build.webp)
 
-From there, you ask for changes in the same plain words. Claritia also drafts your follow-up emails in your brand's voice, and none of them go out until you approve them. On Growth and above, each answer can go to your CRM too.
-
-So for your cleaning company, one sentence could give you the quote form. A second could give you the "Thanks, here's what happens next" email that follows it:
+Claritia can also draft the email that follows the form. You approve the wording before it goes live. For the cleaning company, a customer named Nora could receive this a minute after asking for a price:
 
 :::email
 from: Your cleaning company
-subject: Thanks, Nora. Here's what happens next
-Hi Nora, we've got your request: 4 rooms, every two weeks, and a cat who may supervise.
-You'll have a price from us by tomorrow at noon. If you like it, we can start the week of the 9th.
-button: Ask us something first
+subject: We have your request, and here is what happens next
+Hi Nora, thanks for the details: 5 rooms, every two weeks, one cat.
+You'll have a price from us by noon tomorrow. If it suits you, we can start the week of the 9th.
+button: Ask us a question
+pop: cal | A clear deadline | Nora knows when to expect a price
 :::
 
-Nora knows where she stands, and you didn't have to stop work to tell her.
+Nora knows what happens next, and nobody had to stop work to tell her. Using your own wording and timing takes the Growth plan.
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
 ### Key features
 
-- **Claritia's AI form builder:** Builds your form from a plain sentence on every plan, the free trial included.
+- **Claritia's AI form builder:** builds a form from a plain sentence on every plan, including the trial.
 - **Edits after the draft:** Claritia adds and fixes questions when you ask.
-- **AI credits on every plan:** You get 100 in the free trial, 1,000 on Growth, 5,000 on Pro and 15,000 on Scale. A small change is 1 credit, and a whole new form is 10.
-- **Follow-up after the form:** A submission can start an email workflow for you, with waits and branches on the answers.
-- **Conditional logic:** You can add logic and page skips to your form on any plan.
-- **Templates and styles:** You have 1,000 form templates and 108 form styles to start from.
+- **Follow-up after the form:** each answer can start an email workflow with waits and branches.
+- **Conditional logic:** rules, page skips and calculations are on every plan.
+- **Templates and styles:** 1,000 form templates and 108 form styles.
+
+The trial includes 100 credits. For the cleaning company, a first month could look like this:
+
+:::board
+title: 100 trial credits at the cleaning company
+columns: Request | How many | Credits used
+A whole new form | 3 | 30
+A small change | 12 | 12
+Total | 15 | #42
+pop: spark | 58 credits left | A new form uses 10, a change uses 1
+:::
 
 ### Pros
 
-- **AI on every plan:** You can try it before you pay.
-- **One step from form to follow-up:** Your email can go out right after the answer comes in, and on paid plans the lead reaches your CRM as well.
-- **Free teammates:** You aren't charged for extra people on any plan.
+- **AI on every plan:** you can test it before you pay.
+- **Form and follow-up together:** the email goes out right after the answer arrives, and from Growth the lead reaches your CRM too.
+- **Free teammates:** extra people cost nothing.
 
 ### Cons
 
-- **Newer tool:** You'll find fewer apps and a smaller community than the big names have.
-- **No native mobile app:** There's no app for your phone yet.
-- **No meeting booking:** It isn't built in, so you'd add a scheduling tool.
+- **A newer tool:** it has fewer apps and a smaller community than the well-known names.
+- **No native mobile app:** you use it in a browser.
+- **No meeting booking:** you would add a scheduling tool.
 
 ### Pricing
 
-You pay by how many emails you send, and your forms, social posts and unlimited teammates are part of every plan. You don't need a card for the 30-day trial.
+Plans differ mainly by email volume. All of them include forms, social posts and unlimited teammates.
 
-- **Free trial:** $0 for your first 30 days, including 1,000 emails, 250 form submissions and 100 AI credits.
-- **Growth:** $49 a month ($39 billed yearly) gets you 10,000 emails, 2,000 submissions and 1,000 AI credits a month. This is where HubSpot and other CRMs, e-signatures and Stripe payments start.
-- **Pro:** $149 a month ($119 billed yearly) takes you to 50,000 emails, 10,000 submissions and 5,000 AI credits a month. On top of that, you'll see partial answers and inbox health, use a custom tracking domain, and send follow-up emails from your own domain.
-- **Scale:** $399 a month ($319 billed yearly) covers you for 200,000 emails, 15,000 AI credits and unlimited submissions a month. It adds Salesforce and your own domain for forms.
-- **Enterprise:** You get custom volume and a named account manager.
+| Plan | Monthly | Billed yearly | Emails | Submissions | AI credits |
+|---|---|---|---|---|---|
+| Free trial | $0 for 30 days | No card needed | 1,000 | 250 | 100 |
+| Growth | $49 | $39 a month | 10,000 | 2,000 | 1,000 |
+| Pro | $149 | $119 a month | 50,000 | 10,000 | 5,000 |
+| Scale | $399 | $319 a month | 200,000 | Unlimited | 15,000 |
+| Enterprise | Custom | Custom | Custom | Unlimited | Custom |
 
-If you need more emails on a paid plan, packs start at $10 a month for 10,000 more.
+The limits on paid plans are monthly. CRM connections, e-signatures and Stripe payments start on Growth. Pro adds partial answers and follow-ups from your own domain, and Scale adds Salesforce and a custom domain for forms. If you run short, 10,000 extra emails cost $10 a month.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and type the one sentence you'd use to explain your form to a friend.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and type the sentence you would use to explain your form to a colleague.
 
 ## 2. Typeform
 
-[Typeform](https://www.typeform.com/) is an online form builder that uses AI on both ends: to build your form, and to find patterns in the replies. It's the strongest choice here if you've ever opened 200 long answers and closed the tab again.
+[Typeform](https://www.typeform.com/) is an online form builder that uses AI both to build the form and to find patterns in the replies. It is the strongest choice here if you collect long written answers.
 
-Your form asks one thing at a time and changes with each answer, a bit like a chat. People can reply to you with video or audio as well as text.
+It shows one question at a time and picks the next one from the last answer. People can reply with video or audio as well as text.
 
-You'll meet the AI at several points along the way:
-
-- **At the start:** It drafts and brands your form from a written prompt.
-- **For other languages:** It can translate your form into more than 25 of them.
-- **While people answer:** It asks a follow-up when a reply is vague.
-- **At the end:** It sums up the themes and the mood across all your replies.
-
-That follow-up is easy to picture with your cleaning company. Nora says she needs "a big clean", and "big" could mean almost anything:
+The AI drafts the form, asks for detail when a reply is vague, and sums up the themes across all the replies. The second job saves the most back-and-forth. "A big clean" could mean almost anything until the form asks:
 
 :::chat
 Your form: What can we help you with?
-Nora: I need a big clean
-Your form: What makes it a big one? A move, a party, or a while since the last time?
-Nora: We're moving out on Friday
+Priya: I need a big clean
+Your form: What makes it a big one? For example, a move, an event, or a long gap since the last clean.
+Priya: We're moving out on Friday
 :::
 
-You find out what "big" means without having to email back and ask.
+The company can now quote for a move-out clean without writing back. With enough replies, the summary becomes useful too. Forty answers to "How could we do better?" might sort into a few themes:
 
-Your answers can go to HubSpot, Google Sheets and Notion, and your form can take Stripe payments or book Calendly meetings.
+:::board
+title: 40 answers to "How could we do better?"
+columns: Theme | Answers | A typical reply
+Arrival time | 18 of 40 | "Text me when you're close"
+Same cleaner each visit | 12 of 40 | "I liked having Rosa"
+Product smells | 6 of 40 | "Something milder, please"
+Other | 4 of 40 | "All good"
+pop: chat | Start with arrival times | Nearly half of the answers mention them
+:::
+
+Typeform sends answers to HubSpot, Google Sheets and Notion. Paid plans can take payments too.
 
 [![Typeform homepage](/assets/blog/tools/typeform.webp)](https://www.typeform.com/)
 
 ### Key features
 
-- **AI form creation:** Builds your form from a prompt, and it's included on the free plan.
-- **Translation:** Turns your form into more than 25 languages.
-- **Clarify with AI:** Asks follow-up questions for you when an open answer is vague.
-- **Ask AI:** Answers your questions about your data and draws charts.
-- **Import and brand matching:** Imports your Google Forms and matches your brand from a web address.
+- **AI form creation:** included on the free plan.
+- **Clarify with AI:** the follow-up question shown above.
+- **Ask AI:** answers questions about your data and draws charts.
+- **Translation:** turns a form into more than 25 languages. Multi-language forms need a higher plan, and Typeform's own pages disagree on whether that is Business or Growth Flow, so ask before you buy.
+- **Import and brand matching:** imports Google Forms and picks up your brand from a web address.
 
 ### Pros
 
-- **AI before and after launch:** It helps you build the form, and then it helps you read the answers.
-- **Themes in open answers:** AI finds the patterns in long, open-ended replies for you.
+- **AI before and after launch:** one tool drafts the form and helps you read the results.
+- **Themes in open answers:** you see the pattern before you read every reply.
 
 ### Cons
 
-- **Tight response caps:** You get 100 responses a month on Basic, and 10 on the free plan, so one good week could fill it.
-- **AI spread across plans:** Some AI features sit on specific plans, such as AI results analysis on Business.
+- **Tight response limits:** 10 a month on the free plan and 100 on Basic. At the limit, your forms go private until next month or an upgrade.
+- **AI spread across plans:** results analysis, for example, is on Business.
 
 ### Pricing
 
-- **Free:** Yes, with a low response cap.
-- **Basic:** $28 a month, billed yearly.
-- **Plus:** $56 a month, billed yearly.
-- **Business:** $91 a month, billed yearly.
+- **Free:** 10 responses a month, with unlimited forms.
+- **Basic:** $28 a month, billed yearly, for 100 responses.
+- **Plus:** $56 a month, billed yearly, for 1,000 responses.
+- **Business:** $91 a month, billed yearly, for 10,000 responses.
 
 ## 3. Jotform
 
-[Jotform](https://www.jotform.com/) is a long-running form builder with an AI you can talk to. You say what you want out loud, and the draft appears. Then you keep chatting: "add a phone field", "make it green".
+[Jotform](https://www.jotform.com/) is a long-running form builder with an AI you can talk to. You type or speak what you want, a draft appears, and you keep chatting to change its fields or its design.
 
-It's a good pick if you want free AI inside a form builder that's been around for a long time. Jotform says its AI Form Generator costs nothing to use, and your plan sets your form limits.
+It suits you if you want free AI inside a form tool with a wide range of features. Jotform says its AI Form Generator costs nothing to use, and your plan sets the limits on forms and submissions.
 
-Under the AI, you get a full toolbox. Once your form is finished, it can:
+Once the form is finished, it can:
 
-- Use logic, prefilled fields, translations and answer piping (an earlier answer shown again later)
+- Use logic, prefilled fields, translations and answer piping, which repeats an earlier answer in a later question
 - Take one-time or recurring payments through many gateways
 - Turn each submission into a PDF
-- Send your answers to CRMs and spreadsheets
-- Feed Jotform's own tools for tables, approvals, e-signatures and reports
+- Send answers to CRMs and spreadsheets
+- Work with Jotform's own tools for tables, approvals, e-signatures and reports
 
-It's made for schools, nonprofits and public agencies as well as businesses. The free plan is the part to keep an eye on, because your 100 submissions a month can go quickly once the form is on your home page.
+Watch the free plan's submission limit. At 100 a month, a form on your home page can use it up at just over three answers a day.
 
 [![Jotform homepage](/assets/blog/tools/jotform.webp)](https://www.jotform.com/)
 
 ### Key features
 
-- **AI Form Generator:** Builds your form from a text prompt, free to use.
-- **Chat edits:** You can change fields and design by chatting after the first draft.
-- **Voice input:** You can speak your prompt instead of typing it.
-- **AI Agents:** On every plan, with limits by tier.
+- **AI Form Generator:** text prompt in, finished draft out.
+- **Chat edits:** they cover both fields and design.
+- **Voice input:** you can speak the prompt.
+- **AI Agents:** on every plan, with limits by tier.
 
 ### Pros
 
-- **Free AI:** The generator costs you nothing to use.
-- **Edits past the draft:** Your chat changes cover both fields and design.
+- **Free AI:** the generator adds nothing to your bill.
+- **Room to grow:** payments, documents and approvals are already there when you need them.
 
 ### Cons
 
-- **Small free plan:** You get 5 forms and 100 submissions a month.
-- **Single user:** Paid plans are for one user until Enterprise, so your two colleagues couldn't have logins of their own.
+- **Small free plan:** 5 forms and 100 submissions a month.
+- **One user below Enterprise:** in a three-person company, two people would have no login of their own.
 
 ### Pricing
 
-- **Starter:** Free, with 5 forms and 100 submissions a month.
-- **Bronze:** $34 a month, billed yearly.
-- **Silver:** $39 a month, billed yearly.
-- **Gold:** $99 a month, billed yearly.
+- **Starter:** $0, limited to 5 forms and 100 submissions a month.
+- **Bronze:** $34 a month, billed yearly, with 25 forms and 1,000 submissions a month.
+- **Silver:** $39 a month, billed yearly, with 50 forms and 2,500 submissions a month.
+- **Gold:** $99 a month, billed yearly, with 100 forms and 10,000 submissions a month.
+
+Silver costs $5 more than Bronze and accepts 2.5 times as many submissions, so compare those two before you choose.
 
 ## 4. Fillout
 
-[Fillout](https://www.fillout.com/) is an online form builder with an AI that can start from a PDF. You upload one, and the AI builder, powered by Zite, turns it into an online form. A plain description works too, so it's a quick route if you have old forms lying around.
+[Fillout](https://www.fillout.com/) is an online form builder whose AI can start from a PDF. Upload an old form, and the AI builder, powered by Zite, turns it into an online one. A plain description works too.
 
-You can ask for changes in your own words, or switch to a design mode and make them by hand. Nothing goes live until you publish, so you're free to poke around and break things.
+Clean up the old form before you upload it, because the AI will carry over questions you no longer need. The cleaning company's paper form could shrink like this:
 
-You'll find the rest of the tool just as practical:
+:::board
+title: What to keep from the old PDF
+columns: Question on paper | Used last year? | Online form
+Number of rooms | +Every quote | Keep
+Pets in the home | +Every quote | Keep
+Fax number | -Never | Remove
+Where did you hear about us? | ~Rarely | Make it optional
+pop: pen | Edit first, then upload | Fewer questions to fix later
+:::
 
-- Logic, file uploads, payments and signatures
-- Scheduling forms that sync with your Google Calendar or Outlook
-- PDFs made from the answers
-- Workflows that run after someone submits
-- Login forms, so people can edit their past answers, and custom domains
+The rest of the tool is practical. Logic, payments and unlimited file uploads are on the free plan. Signatures and login forms start on Starter, and a custom domain needs Business. Scheduling forms sync with Google Calendar or Outlook.
 
-If you keep your data in other apps, you'll like the native integrations as well. One question stays open, though: how much AI you get when you pay. Fillout's AI page gives you a number for free use and leaves the paid plans blank.
+One question stays open: how much AI you get when you pay. When we read Fillout's AI page in November 2026, it gave a number for free use and none for the paid plans.
 
 [![Fillout homepage](/assets/blog/tools/fillout.webp)](https://www.fillout.com/)
 
 ### Key features
 
-- **Prompt or PDF:** Builds your form from a description or a PDF you upload.
-- **Plain-language edits:** You can ask for changes in words, or use a design mode for hands-on changes.
-- **Your brand on the draft:** It applies your brand to the first draft.
-- **Review before publish:** You see everything before your visitors do.
+- **Prompt or PDF:** both can start a form.
+- **Two ways to edit:** plain words or the design mode.
+- **Your brand on the draft:** colors and style are applied from the start.
+- **Review before publishing:** you see the whole form before visitors do.
 
 ### Pros
 
-- **Big free plan:** You get 1,000 responses a month for the forms themselves.
-- **Old PDFs to forms:** Bringing your PDF form online starts with one upload.
+- **A large free plan:** 1,000 responses a month, with unlimited forms and seats.
+- **A short route from PDF to form:** it takes one upload.
 
 ### Cons
 
-- **Unclear AI limits:** The AI builder page lists 50 AI credits a month free and leaves paid credit amounts unstated, so you'd be guessing at what an upgrade buys you.
-- **Free plan branding:** Your free forms show a Fillout badge.
+- **Unclear AI limits:** the free plan has 50 AI credits a month (read in November 2026), and the paid amounts aren't stated.
+- **Branding on lower plans:** free forms show a Fillout badge, and Starter keeps light branding.
 
 ### Pricing
 
 - **Free:** $0, with 1,000 responses a month.
-- **Starter:** $15 a month, billed yearly.
-- **Pro:** $40 a month, billed yearly.
-- **Business:** $75 a month, billed yearly.
-
-***Pro tip:** Your old paper form probably asks for things you no longer use. If you cross out every question nobody has needed in the past year before you upload it, the AI won't copy them over.*
+- **Starter:** $15 a month, billed yearly, with 2,000 responses.
+- **Pro:** $40 a month, billed yearly, with 5,000 responses.
+- **Business:** $75 a month, billed yearly, with unlimited responses.
 
 ## 5. Tally
 
-[Tally](https://tally.so/) is a form builder that works like a document, with AI for the small jobs. It's the one for you if you like to choose your own words, or if you've ever asked an AI to fix one line and got a different page back.
+[Tally](https://tally.so/) is a form builder that works like a document, with AI for the small jobs. It suits you if you like to choose your own words and want help with single lines.
 
-You can write the form yourself, the way you'd write a document, and call the AI in when you need it.
+The AI helps in three ways:
 
-It can help you in three ways:
+- **Draft:** a prompt in plain language gives you a whole form.
+- **Rebuild:** a screenshot or a PDF comes back as a form you can edit.
+- **Change one thing:** click "Ask AI" inside the form and describe the edit.
 
-- **Draft:** You write a prompt in plain language and get a whole form.
-- **Rebuild:** You upload a screenshot or a PDF and get it back as a form you can edit.
-- **Change one thing:** You click "Ask AI" inside your form and describe the edit.
+Tally says the third one leaves the rest of the form as it was. That matters once a form is live, because an unexpected change to another question can spoil your records. A safe edit looks like this:
 
-Tally says that last one leaves the rest of your form as it was. You'll be glad of that on a busy afternoon.
+:::board
+title: "Make pets a yes or no question"
+columns: Question | Before | After
+How many rooms? | Number | Number
+Do you have pets? | Long text | +Yes or no
+Which week should we start? | Date | Date
+pop: check | One question changed | The other two are untouched
+:::
 
-You still get everything else Tally does, including logic, calculations, hidden fields, signatures and Stripe payments. Your answers can go to Notion, Slack, Airtable or Google Sheets. The company hosts in Europe and skips cookie tracking.
+The free plan also has logic, calculations, hidden fields, signatures and Stripe payments. Answers can go to Notion, Airtable or Google Sheets. Tally is hosted in Europe and works without cookie tracking.
 
 [![Tally homepage](/assets/blog/tools/tally.webp)](https://tally.so/)
 
 ### Key features
 
-- **Prompt to form:** Generates your form from plain language.
-- **Ask AI:** Targeted edits that leave the rest of your form alone.
-- **Screenshot or PDF import:** Recreates your form from an upload.
-- **Any language:** Understands your prompt in any language and writes back in that language.
-- **Your data stays out of training:** Tally says your forms and submissions are never used to train AI models.
+- **Three AI tools:** a full draft, an import from a screenshot or PDF, and single edits.
+- **Any language:** understands your prompt and writes back in the same language.
+- **Data kept out of training:** Tally says forms and submissions are never used to train AI models.
 
 ### Pros
 
-- **No submission cap:** Your free plan is unlimited within fair use.
-- **Careful edits:** Changes stay with the part you asked about.
+- **No submission limit:** the free plan is unlimited within fair use.
+- **Careful edits:** you can use AI on a live form with less risk.
 
 ### Cons
 
-- **Partial submissions cost more:** You'd need Pro to see them.
-- **Fewer native integrations:** You may end up using Zapier or Make, as many teams do.
+- **Partial submissions cost more:** you need Pro to see unfinished answers.
+- **Fewer native integrations:** some connections go through Zapier or Make.
 
 ### Pricing
 
 - **Free:** $0, unlimited within fair use.
-- **Pro:** $24 a month billed yearly, $29 if you pay monthly.
-- **Business:** $74 a month billed yearly, $89 if you pay monthly.
-
-If you pay yearly, two of your twelve months are free.
+- **Pro:** $24 a month billed yearly, or $29 monthly.
+- **Business:** $74 a month billed yearly, or $89 monthly.
 
 ## 6. Paperform
 
-[Paperform](https://paperform.co/) is a form builder for small businesses that sell through their forms. It suits you if formulas make you want to close the laptop, because its AI can help with the math. AI form creation comes on every plan, the free one included, and so does AI workflow building.
+[Paperform](https://paperform.co/) is a form builder for small businesses that sell through their forms. Its AI helps with price formulas, which most tools here leave to you.
 
-You'll find the more unusual helpers from Pro. The calculations assistant writes price formulas with you, and AI report insights help you read the results.
-
-For your cleaning company, the formula could be "rooms times a rate, plus extra for pets". Nora would see something like this before she even talks to you:
+A price formula works well for the cleaning company. At an example rate of $25 a room plus $20 for pets, Nora's five rooms and one cat come to $145 a visit. She sees the estimate before she sends the form:
 
 :::form
-title: What would it cost to clean your place?
-text: You'll see a rough price as you go.
+title: What would it cost to clean your home?
+text: The estimate updates as you answer.
 Rooms | 5
 How often? | Once / *Every two weeks* / Every week
-Any pets? | No / *Yes, one*
-Your rough price | $145 a visit
+Any pets? | No / *Yes*
+Estimated price | $145 a visit
 button: Send me the full quote
+pop: grid | 5 × $25, plus $20 | The formula behind the estimate
 :::
 
-Outside the AI, you get an editor that works like a document. With the same form, you can:
+People who find the price too high leave before you spend time on a quote. If you'd rather start from a finished version, our [house cleaning price form](/templates/construction-house-cleaning-price) works out a price from rooms, visit type and extras, and you can change the rates.
 
-- Ask one question at a time
-- Take bookings and Stripe payments
-- Send a contract to sign, through Papersign
-- Pass your answers to CRMs, email tools and spreadsheets, through integrations or Stepper workflows
-
-That's a lot of tool for one price, and a bit much if all you need is a contact form.
+Outside the AI, Paperform's editor works like a document. The same form can ask one question at a time, take bookings and payments, send a contract to sign through Papersign, and pass answers to CRMs, email tools and spreadsheets. That is more than a contact form needs, so choose it when the form takes money or bookings.
 
 [![Paperform homepage](/assets/blog/tools/paperform.webp)](https://paperform.co/)
 
 ### Key features
 
-- **AI form creation:** You have it on every plan.
-- **Calculations assistant:** Helps you build formulas, on Pro and up.
-- **AI report insights:** Helps you read your results, on Pro and up.
-- **AI workflow building:** On every plan.
-- **Logic and appointments:** You get conditional logic and an appointment field on every plan.
+- **AI forms and workflows:** a prompt can build either one, on any plan.
+- **Calculations assistant:** writes formulas with you, from Pro.
+- **AI report insights:** help with reading your results, from Pro.
+- **Logic and appointments:** conditional logic and an appointment field on every plan.
 
 ### Pros
 
-- **AI on every plan:** Form creation and workflow building come with your free plan too.
-- **Help with the math:** You can get a price formula working without being a spreadsheet person.
+- **AI on the free plan:** you can try the form and workflow builders at no cost.
+- **Help with the math:** you can build a price formula without spreadsheet skills.
 
 ### Cons
 
-- **Tiny free plan:** 30 submissions a month, so you'd average about one a day.
-- **AI extras cost more:** You need a paid plan for the AI tools for reports and calculations.
+- **A very small free plan:** 30 submissions a month is about one a day.
+- **Calculations need Pro:** the free plan can't work out a price.
 
 ### Pricing
 
 - **Free:** 30 submissions a month.
-- **Pro:** $49 a month billed yearly, $59 if you pay monthly.
-- **Business:** $124 a month billed yearly, $149 if you pay monthly.
+- **Pro:** $49 a month, billed yearly, with unlimited submissions within fair use.
+- **Business:** $124 a month, billed yearly.
 
 ## 7. Zoho Forms
 
-[Zoho Forms](https://www.zoho.com/forms/) is the form builder in Zoho's family of business apps. It helps you most when you have a stack of paper to get rid of, because its AI can read what you already have. (You know the drawer. It's the one with that form from 2011.)
+[Zoho Forms](https://www.zoho.com/forms/) is the form builder in Zoho's family of business apps. Its AI is most useful when you have a stack of paper forms, because it can read what you already have.
 
-:::photo full-notebook
-note: form | Now it's an online form | Built from a photo of the page
-:::
-
-Its assistant goes by the name Zia. Between Zia and the scanning tools, you can start from:
+Its assistant is called Zia. Between Zia and the scanning tools, you can start from:
 
 - A prompt in plain words
-- A PDF of a form you already have
+- A PDF of an existing form
 - A photo of a paper form
 - A business card or an ID, which fills in the fields
 
-Zia also suggests content and answer choices as you work. Your AI use runs on credits, and you can buy more as an add-on. That's handy if you have a whole filing cabinet to convert in one go.
+Always check a scanned form against the original. Handwriting, checkboxes and small print are easy to misread:
 
-Your forms can handle payments, subforms and reviews with several approval steps. The mobile app works offline, and your answers can go into Zoho CRM.
+:::steps
+title: From a paper checklist to an online form
+page | Photograph the page | Flat, in good light
+form | Zoho builds a draft | Questions and field types
+search | Compare line by line | Look for missing checkboxes
+check | Send a test answer | Before customers see it
+:::
+
+AI use runs on credits, and extra credits are sold as an add-on, which helps if you have many forms to convert at once. The forms handle payments, subforms and approvals with several steps, the mobile app works offline, and answers can go into Zoho CRM.
 
 [![Zoho Forms homepage](/assets/blog/tools/zoho-forms.webp)](https://www.zoho.com/forms/)
 
 ### Key features
 
-- **AI forms:** Zia, its assistant, builds your forms with AI.
-- **PDF and image to form:** You also get smart scan for paper forms.
-- **Suggestions:** Zia suggests content and answer choices to you.
-- **Translation:** Translates your forms into other languages.
-- **Extra AI credits:** Sold as an add-on.
+- **AI forms:** Zia builds a form from your description.
+- **PDF and image to form:** with smart scan for paper.
+- **Writing help:** Zia suggests content and answer choices, and translates forms.
 
 ### Pros
 
-- **Many ways to start:** You can begin from a prompt, a PDF or an image.
-- **More credits when you need them:** You can buy extra AI credits as an add-on.
+- **Many ways to start:** a prompt, a PDF, a photo of the page or a scanned card.
+- **More credits when you need them:** you buy them as an add-on.
 
 ### Cons
 
-- **Unclear AI limits:** The pricing page leaves it unclear how many AI credits you'd get on each plan.
-- **Small free plan:** You can have 3 forms.
+- **Unclear AI limits:** the pricing page doesn't make clear how many AI credits each plan includes.
+- **Small free plan:** three forms.
 
 ### Pricing
 
-- **Free:** 3 forms and 500 submissions.
-- **Paid plans:** See their pricing page.
+The prices below were read in November 2026 and are billed yearly.
+
+- **Free:** 3 forms and 500 submissions a month.
+- **Basic:** $10 a month, with 10,000 submissions a month.
+- **Standard:** $25 a month, with 25,000 submissions a month.
+- **Higher plans:** 75,000 and 150,000 submissions a month.
 
 ## 8. Google Forms
 
-[Google Forms](https://www.google.com/forms/about/) is Google's tool for simple forms, surveys and quizzes. It's often enough for a quick internal form, and if your company has an eligible Google plan, you may already be paying for its AI without knowing it.
+[Google Forms](https://www.google.com/forms/about/) is Google's tool for simple forms, surveys and quizzes. It is often enough for an internal form, and an eligible Google plan already includes its AI.
 
-Its AI tool is called "Help me create a form", and it's powered by Gemini. You describe your form or quiz, and it can pull details from your Docs, Sheets, Slides and PDFs.
+The AI tool is called "Help me create a form" and runs on Gemini. You describe the form or quiz, and it can use details from your Docs, Sheets, Slides and PDFs. If the cleaning company keeps its service list in a Doc, the draft can use the real service names.
 
-:::figure learn
-:::
+The help ends with the draft. Google says the tool can't edit an existing form or build one with several sections, so you do these by hand:
 
-If you keep your cleaning company's service list in a Doc, for example, the draft can use the real names of your services.
-
-The help stops after the draft. Google says the tool can't edit a form that already exists or build one with multiple sections, so you'd do these by hand:
-
-- Changing or reordering your questions, with drag and drop
+- Changing or reordering questions
 - Adding logic that shows questions based on earlier answers
 - Splitting a long form into sections
 
-That's fine for a five-question staff survey. You'll see your answers as live charts, and you can send them to Google Sheets to dig deeper.
+That is fine for a five-question staff survey. Answers appear as live charts.
 
 [![Google Forms homepage](/assets/blog/tools/google-forms.webp)](https://www.google.com/forms/about/)
 
 ### Key features
 
-- **Help me create a form:** Drafts your form or quiz from a prompt.
-- **Your files as context:** Pulls from your Docs, Sheets, Slides and PDFs.
-- **Review first:** You check the draft before you create the form.
-- **Google Sheets:** Your answers flow into Google Sheets.
+- **Help me create a form:** the Gemini tool described above.
+- **Review first:** you check the draft before the form is created.
+- **Google Sheets:** answers flow into a spreadsheet.
 
 ### Pros
 
-- **Free to start:** Google Forms itself is free for your personal use.
-- **Fits Google Workspace:** The AI uses the Google files you already have.
+- **Free to start:** Google Forms is free for personal use.
+- **Fits Google Workspace:** the AI uses files you already have.
 
 ### Cons
 
-- **AI needs a plan:** You need an eligible Google Workspace or Google AI plan for the AI feature.
-- **Limited AI edits:** Google says it can't edit an existing form or build forms with multiple sections, so your second request is on you.
+- **The AI needs a plan:** you need an eligible Google Workspace or Google AI plan.
+- **No AI edits:** once the form exists, the AI can't change it.
 
 ### Pricing
 
-- **Personal:** Free.
-- **Workspace:** See their pricing page.
+- **Personal:** free.
+- **Workspace:** from $7 a user a month with a one-year commitment. Forms is on every Workspace plan, but check that yours includes the AI tool.
 
 ## Which AI form builder should you pick?
 
-It helps to begin with the job you'd most like to hand over, since your first draft will be about the same everywhere:
+Start with the job you most want to hand over, because the first draft will be similar everywhere:
 
-- If you want an AI-built form that starts a follow-up email and can send each lead to your CRM (from Growth), pick [Claritia](/).
-- If you want AI to help read your answers as well as build your form, pick [Typeform](https://www.typeform.com/).
-- If you have old PDF forms to bring online, pick [Fillout](https://www.fillout.com/) or [Zoho Forms](https://www.zoho.com/forms/).
-- If you want AI edits on a free plan with no submission cap, pick [Tally](https://tally.so/).
-- If you need a quick internal form and already pay for Google Workspace, use [Google Forms](https://www.google.com/forms/about/).
+- **A form that starts a follow-up email,** with leads sent to your CRM from Growth: [Claritia](/).
+- **Help reading long answers:** [Typeform](https://www.typeform.com/).
+- **A free AI generator with room to grow:** [Jotform](https://www.jotform.com/).
+- **Old PDF forms to bring online:** [Fillout](https://www.fillout.com/), or [Zoho Forms](https://www.zoho.com/forms/) if they are on paper.
+- **AI edits on a free plan with no submission limit:** [Tally](https://tally.so/).
+- **Prices worked out inside the form:** [Paperform](https://paperform.co/).
+- **A quick internal form in Google Workspace:** [Google Forms](https://www.google.com/forms/about/).
 
-If you're torn between two, you can give both the same prompt and then ask each for the same small change. The one that understands your second request is usually the one you'll enjoy using.
+The cleaning company has two sensible options, and the choice depends on who writes the reply:
 
-And if a finished form sounds easier than any prompt today, that's allowed too:
-
-:::banner drawing
-title: Do you price jobs by the room?
-text: This one works out a cleaning price from rooms, visit type and extras. You can make the rates your own.
-button: Open the house cleaning price form
-link: /templates/construction-house-cleaning-price
-show: pages
+:::board
+title: Two options for the cleaning company
+columns: What it needs | Tally Free | Claritia Growth
+Form from a prompt | +Yes | +Yes
+Price estimate | +Yes | +Yes
+Reply to the customer | ~Written by hand | +Sent for you
+Price a month | $0 | $39, billed yearly
+pop: mail | The reply decides it | Requests arrive while everyone is out
 :::
 
-**Remember:** whichever AI writes your draft, you'll want to read every question before you share the form. It's your name that people will see on it.
+If someone answers every request the same day, Tally's free plan is enough. If requests wait until the evening, the automatic reply is worth paying for.
+
+If you're undecided between two tools, give both the same prompt, then ask each for the same small change. Pick the one that handles the second request better.
+
+**Remember:** read every question before you share the form, whichever AI wrote it. Customers will see your name on it.
 
 ## FAQs about AI form builders
 
 ### What does an AI form builder do?
 
-It creates a form from your short description. The AI chooses the questions and the kind of field for each one, and you edit the result before anyone else sees it.
+It creates a form from a short description. The AI chooses the questions and the type of field for each one, and you edit the result before anyone else sees it.
 
 ### Are AI form builders free?
 
-You have plenty of free options. Jotform says its AI generator is free to use, and Paperform includes AI form creation on its free plan. With Claritia, you get 100 AI credits in the 30-day free trial.
+Several are. Jotform says its generator costs nothing, and both Paperform and Typeform include AI form creation on their free plans. With Claritia, you get 100 AI credits to use during the 30-day trial.
 
 ### Can an AI form builder turn a PDF into a form?
 
-Some can. Fillout and Tally both list PDF uploads on their own pages, and Zoho Forms lists PDF to form. Google Forms can use your PDF as context for a draft.
+Yes, with Fillout, Tally or Zoho Forms, which all list PDF uploads on their own pages. Google Forms can use a PDF as context for a draft.
 
 ### Will the AI build conditional logic for me?
 
-It depends on the tool you pick. Most AI builders draft the questions first, and you add the rules afterward. In Claritia, you can add conditional logic and page skips to the form it builds on any plan.
+It depends on the tool. Most AI builders draft the questions first, and you add the rules afterward. In Claritia, you can add conditional logic and page skips to the form on any plan.
 
 ### What should I check before picking an AI form builder?
 
-You'll want to know how many AI uses your plan includes and where each answer goes after the form. A nice-looking first draft tells you very little, because nearly every tool can make one.
+Check how many AI uses the plan includes, whether the AI can edit an existing form, and where each answer goes afterward. The first draft tells you little, because nearly every tool can produce one.
 
 ## Get started with Claritia
 
-The bottom line: you can let the AI write the first draft, and choose your tool for everything that comes after it.
+Let the AI write the first draft, and choose your tool for what comes after it. You can test that with one real form:
 
-If you have ten minutes with a cup of coffee, here's a good first try:
+1. Write down what you need to know to take the next step with a customer.
+2. Turn it into a prompt of one or two sentences.
+3. Read the draft and ask for changes in plain words.
+4. Fill in the form on your phone, as a customer would.
 
-1. Write down what you need to know to take the next step with someone.
-2. Turn that into a one or two sentence prompt.
-3. Read the draft, and ask for the changes in plain words.
-4. Fill in the form yourself, as if you were a customer in a hurry.
+Claritia can build the form and draft the follow-up email in the same place. The trial's 100 credits cover several forms with room for changes, and no email goes live before you approve it.
 
-If you'd like the reply taken care of too, Claritia can write your form and your follow-up email in the same place. Your trial's 100 credits are enough for several forms with room for changes.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days to build your first AI form and ask for a change.
 
-:::window agentic
-:::
-
-Whatever it writes, it waits for your yes before it goes to anyone.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first AI form today, and see what comes back when you ask for a change.
-
-If you'd like a closer look first, you can see how [Claritia forms](/products/forms) work or compare plans on the [pricing page](/pricing). Whichever tool you go with, we hope your first draft comes back better than you expected.
+For a closer look first, see how [Claritia forms](/products/forms) work or compare plans on the [pricing page](/pricing).

@@ -1,141 +1,124 @@
 ---
-title: 8 Best Form Builders for Google Sheets in 2026
+title: 8 Best Form Builders for Google Sheets in 2027
 description: Compare 8 form builders for Google Sheets that add every answer as a new row. See which plan includes the sync, what it can do and how to set it up.
 category: Integrations
 kind: integration
 date: 2026-11-19
+updated: 2026-12-26
 ---
 
-If you keep your orders, sign-ups or leads in a Google Sheet, you'd probably love for new answers to get there without you typing them in.
+A form builder for Google Sheets adds each form answer to your spreadsheet as a new row, so nobody has to type it in. For internal forms, [Google Forms](https://www.google.com/forms/about/) is free and already connected. For forms your customers see, [Tally](https://tally.so/) and [Fillout](https://www.fillout.com/) both include the sync on their free plans.
 
-A form builder for Google Sheets does that for you. Each time someone sends your form, their answers land as a new row in the sheet you pick. For a quick internal form, [Google Forms](https://www.google.com/forms/about/) is free and already built in. For something your customers will see, [Tally](https://tally.so/) and [Fillout](https://www.fillout.com/) both include the sync on their free plans.
+Most tools look alike on the first day. The differences appear later, when you add a question, a send fails or the same row arrives twice.
 
-You'll notice the differences later, when you add a question, a send fails or the same row arrives twice. It's worth checking those early, since you have to be able to trust your own list.
-
-**By the end of this comparison, you'll know:**
-
-- Which of the 8 tools give you Google Sheets for free, and what their limits are
-- What to check so you never lose an answer or get the same row twice
-- How to connect your form to a sheet in a few minutes
+This guide compares eight form builders by what the sync does, which plan includes it and what it costs, then walks through the setup.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your form and send a follow-up email after each answer, free for 30 days.
 
 ## Key takeaways
 
-- Every tool below adds each form answer to your Google Sheet as a new row, either through a linked sheet or a built-in integration.
-- [Google Forms](https://www.google.com/forms/about/), [Fillout](https://www.fillout.com/), [Tally](https://tally.so/), [Jotform](https://www.jotform.com/), [Paperform](https://paperform.co/), [Typeform](https://www.typeform.com/) and [Zoho Forms](https://www.zoho.com/forms/) include Google Sheets on their free plans. How many answers you get varies a lot.
-- You'll want to know three things: what happens when you add a question, whether your old answers can be sent too, and whether the tool retries when a send fails.
+- Every tool below adds each form answer to your Google Sheet as a new row, through a linked sheet or a built-in integration.
+- Seven of the eight include Google Sheets for free. How many answers you get ranges from 10 a month on Typeform to no set number on Google Forms and Tally.
+- Before you choose, find out what happens when you add a question, whether old answers can be sent too, and whether the tool retries when a send fails.
 - Top picks: [Claritia](/), [Google Forms](https://www.google.com/forms/about/), [Fillout](https://www.fillout.com/), [Tally](https://tally.so/), [Jotform](https://www.jotform.com/), [Paperform](https://paperform.co/), [Typeform](https://www.typeform.com/) and [Zoho Forms](https://www.zoho.com/forms/).
-- [Claritia](/) is for you if your form should also start a follow-up email and send the lead to your CRM. Its Google Sheets sync is on Growth and up.
+- [Claritia](/) fits when the form should also start follow-up emails and send the lead to your CRM. Its Google Sheets sync starts on the Growth plan.
 
 ## What is a form builder for Google Sheets?
 
-A form builder for Google Sheets is a form tool that sends every answer to a Google Sheet on its own. You connect your Google account once and pick a sheet. From then on, each new submission adds a row, with one column for each of your questions.
+A form builder for Google Sheets is a form tool that sends every answer to a Google Sheet on its own. You connect your Google account once and pick a sheet. From then on, each submission adds a row, with one column for each question.
 
-Picture yourself running a small pottery studio with evening classes. (It's made up, but plenty of real ones work this way.) Your sign-ups arrive by email, by text and on a clipboard at the front desk. Every Sunday, you type them all into one sheet called "Classes" and hope you haven't missed anyone.
+This guide follows an illustrative farm. You pack vegetable boxes for 160 households, and each one orders about twice a month. Customers order and change their boxes by text, by email and at the market stall, and you copy everything into one sheet before packing day. A form replaces the copying:
 
-:::compare
-left: Your Sunday with a clipboard
-right: Your Sunday with a form
-Three places to look for sign-ups | One sheet, already filled in
-"Is that a 1 or a 7?" | Phone numbers typed by their owners
-Someone turns up who isn't on your list | Everyone who signed up has a row
+:::form
+title: Order your vegetable box
+text: Orders for this week close on Tuesday at noon.
+Name | Noor Haddad
+Email | noor@example.com
+Which box? | Small / *Large*
+Pickup day | *Wednesday* / Friday
+button: Order my box
 :::
 
-With a form, that Sunday job goes away. Your student picks a class, adds their name and any allergies to clay or glaze, and the row is there before they've closed the tab.
+Seconds later, Noor's order is the newest row in the sheet you pack from:
 
-You could use the same setup for:
+:::board
+title: Box orders
+columns: Sent | Name | Box | Pickup
+Mon 18:40 | Ben Carver | Small | #Friday
+Mon 19:05 | Rosa Lim | Large | #Wednesday
+Mon 19:22 | Noor Haddad | Large | #Wednesday
+pop: grid | A new row, already filled in | One column for each question
+:::
 
-- Order lists and stock requests
-- Event and class sign-ups
-- Lead lists
-- Job applications
-- Anything else you track in a spreadsheet
-
-Your sheet becomes the list everyone shares, and the form does the typing. In most of these tools, you'll find:
-
-- A new row for each answer, in a new or existing sheet
-- One column per question, in the order you choose
-- A time stamp for each row
-- Old answers sent when you first connect
-- Files and signatures saved to Google Drive
-- Retries when a send fails
-
-You might skim past the last one, and it's the one you'll be glad of on a day when Google is slow.
+The same setup works for event sign-ups, stock requests, job applications, lead lists and anything else you track in a spreadsheet. Beyond the row itself, many tools can add a time stamp, send older answers when you first connect, save files to Google Drive, and retry when a send fails.
 
 ## How to choose a form builder for Google Sheets
 
-Nearly any form tool can add a row for you. What sets them apart is how they behave when something changes or goes wrong, so these are the five things you'd want to look at.
+Nearly any form tool can add a row. Compare them on how they behave when something changes or goes wrong.
 
 ### 1. Check which plan includes the Google Sheets sync
 
-Some tools put Google Sheets on the free plan, and others make you pay for it. Before you build anything, you'll want to look at two numbers together:
+Look at two numbers together: the price of the first plan with the sync, and the number of answers that plan allows each month. A free sync with a cap of 10 answers a month can't carry a farm with 160 customers.
 
-- The price of the first plan with the sync
-- The number of answers that plan allows you each month
-
-A free sync with a cap of 10 answers a month won't help your studio in September, when everyone wants to try something new.
+The farm expects about 320 answers a month. That number decides which free plans are large enough.
 
 ### 2. Find out what a new question does to your sheet
 
-Your form will change. Halfway through the term, you might decide to add "Have you used a wheel before?"
+Your form will change. In some tools, a new question gets its own column automatically. In others, you match it to a column by hand, and until you do, those answers may not reach the sheet.
 
-In some tools, your new question gets its own column by itself. In others, you have to match it to a column by hand, and until you do, those answers may not show up in your sheet at all.
+Suppose the farm adds "Anything to leave out?" halfway through the season. With automatic columns, the sheet looks like this the next day:
 
-Here's the kind of form we mean, with that new question at the bottom:
-
-:::form
-title: Join an evening pottery class
-text: Twelve seats a night. Aprons are on us.
-Name | Elena Ruiz
-Which night? | Tuesday / *Thursday*
-Any allergies to clay or glaze? | None that I know of
-Have you used a wheel before? | Yes / *Once, badly*
-button: Save my seat
+:::board
+title: Box orders, after adding a question
+columns: Name | Box | Leave out
+Rosa Lim | Large | ~Not asked yet
+Ben Carver | Small | ~Not asked yet
+Ivy Chen | Small | +No beets
+Omar Said | Large | +No kale
+pop: plus | The column added itself | Older rows stay as they were
 :::
 
 ### 3. Make sure the same answer can't land twice
 
-A good tool won't add the same answer again if a send runs a second time. Doubles sound harmless, but they cause you real trouble in a sheet you count from. Your Thursday class looks full when it isn't, or you pack an order twice.
+A good tool won't add an answer again when a send runs a second time. Duplicates matter most in a sheet you count from. One repeated row means the farm packs a box nobody ordered.
 
 ### 4. Look for a safe copy when a send fails
 
-You'll sleep better if your answers are saved in the form tool first and then sent to the sheet. That way you lose nothing if Google is busy or your connection has expired.
+Choose a tool that saves answers itself first and then sends them to the sheet. You then lose nothing if Google is busy or your connection has expired.
 
-It also helps to know how you'd find out. Good signs are:
+You also need to know when it happens. Look for automatic retries, an email when a sync starts to fail, and a log like this one, where you can see each send:
 
-- The tool tries again on its own
-- It emails you when a sync starts failing
-- There's a log where you can resend a missed answer
-
-:::figure connect
-title: Your form and your sheet, clicked together
-The link does its job in the background. You only want to hear from it when something's wrong.
+:::board
+title: Sync log for the box order form
+columns: Answer from | Sent to sheet | Status
+Rosa Lim | Mon 19:05 | +Added
+Noor Haddad | Mon 19:22 | -Failed, Google was busy
+Noor Haddad | Mon 19:27 | +Added on retry
+Ivy Chen | Tue 08:14 | +Added
+pop: shield | One retry, one row | Noor's order wasn't lost or doubled
 :::
 
 ### 5. Think about what else the form has to do
 
-The row in your sheet may turn out to be the smallest part of the job. Depending on your form, you might care more about:
+The row may be the smallest part of the job. Depending on your form, you might need:
 
 - Logic that hides questions some people don't need
-- Taking a payment or a deposit
+- A payment or a deposit
 - A design that matches your brand
-- An email that goes back to the person who filled it in
+- An email back to the person who filled it in
 
-If you want your students to pay when they sign up, that narrows your choice faster than anything to do with spreadsheets.
+If customers should pay when they order, that narrows your choice faster than anything to do with spreadsheets.
 
-***Pro tip:** Before you sign up, it's worth searching a tool's help pages for "Google Sheets". If the page explains what to do when a sync fails, someone has thought about it for you.*
+***Pro tip:** Before you sign up, search the tool's help pages for "Google Sheets." If a page explains what to do when a sync fails, the company has planned for it.*
 
-## The 8 best form builders for Google Sheets in 2026
+## The 8 best form builders for Google Sheets in 2027
 
-You'll get the most from this table if you read the "Google Sheets on" column next to the free plan column. Together they show what you can really do before you pay.
-
-Prices checked November 2026.
+Read the "Google Sheets on" column next to the free plan column. Together they show what you can do before you pay.
 
 | Tool | Best for | Free plan | Google Sheets on | Paid from |
 |---|---|---|---|---|
 | [Claritia](/) | Lead forms with follow-up emails | 30-day free trial, 250 submissions | Growth | $39 a month, billed yearly |
-| [Google Forms](https://www.google.com/forms/about/) | Quick internal forms | Free with a Google account | Every account | Comes with Google Workspace |
+| [Google Forms](https://www.google.com/forms/about/) | Quick internal forms | Free with a Google account | Every account | $7 a user a month, with Google Workspace |
 | [Fillout](https://www.fillout.com/) | A big free plan | Yes, 1,000 responses a month | Free plan | $15 a month, billed yearly |
 | [Tally](https://tally.so/) | Free forms with no submission cap | Yes, unlimited within fair use | Free plan | $24 a month, billed yearly |
 | [Jotform](https://www.jotform.com/) | Updating rows that already exist | Yes, 5 forms and 100 submissions | Free plan | $34 a month, billed yearly |
@@ -143,7 +126,9 @@ Prices checked November 2026.
 | [Typeform](https://www.typeform.com/) | Branded, one-question forms | Yes, 10 responses a month | Free plan | $28 a month, billed yearly |
 | [Zoho Forms](https://www.zoho.com/forms/) | High volume at a low price | Yes, 3 forms and 500 submissions | Free plan | $10 a month, billed yearly |
 
-Seven of the eight can fill your sheet for free, so the monthly limit is usually what decides it. Google Forms and Tally don't set a monthly number, and our sync starts on a paid plan. Here's how many rows you'd get from the ones that count:
+We read these prices and limits on December 22, 2026, on each company's own page. Zoho Forms is the exception: its prices and form count were read in November 2026, and its submission limits on December 26, 2026. What each Google Sheets integration does comes from the tools' pages, read in November 2026.
+
+For most forms, the monthly limit decides it. Google Forms and Tally don't set a monthly number, and Claritia's sync is on a paid plan. These are the rows you'd get for free from the other five:
 
 :::chart
 title: New rows you can add to your sheet each month for free
@@ -155,418 +140,373 @@ Paperform: 30
 Typeform: 10
 :::
 
-So it comes down to how busy your form will be:
+Match that to how busy your form will be:
 
-- **A handful of answers:** Any of them will do for you.
-- **A few hundred a month:** You'd look at Zoho Forms, Fillout or Tally.
-- **More than 1,000 a month:** Tally's free plan and Google Forms are the ones that won't stop you there.
+- **A handful of answers:** any of them will do.
+- **A few hundred a month:** Zoho Forms, Fillout or Tally.
+- **More than 1,000 a month for free:** Tally or Google Forms.
 
 ## 1. Claritia
 
-[Claritia](/) is an agentic marketing platform where your form, emails, social posts and campaigns share one workspace. It's worth a look when each new row is a person you need to get back to. (It's ours, so do read the cons as well.)
+[Claritia](/) is an agentic marketing platform that keeps your form, emails, social posts and campaigns in one workspace. It's our own product, and it fits when each new row is a person you need to write back to.
 
-You describe your form in a sentence or pick one of 1,000 templates. Claritia drafts the follow-up emails in your brand's voice, and they go out once you've approved them.
-
-On Growth and up, the [Google Sheets integration](/integrations/google-sheets) adds a row for each fill. From that same fill, you could also have:
-
-- A follow-up email on its way
-- A new lead in your CRM
-- An alert in Slack
-
-At your pottery studio, Elena's sign-up could add a row to "Classes" and send her a note about what to wear. Nobody at your front desk has to do either.
+You describe your form in a sentence or start from one of 1,000 templates. Claritia drafts the follow-up emails in your brand's voice, and you approve them before any are sent. For the farm, Noor's order adds a row to the sheet and sends her this:
 
 :::email
-from: Your pottery studio
-subject: You're in for Thursday, Elena
-Hi Elena, your seat at the Thursday class is saved. We start at 7, and the kettle's on from 6:45.
-Wear something you don't mind getting muddy, and keep your nails short if you can. Clay gets everywhere.
-button: See how to find us
+from: Your farm
+subject: Your large box is set for Wednesday
+Hi Noor, your order is in. Your large box will be ready at the farm gate on Wednesday from 3 pm to 7 pm.
+Need to change it? Reply before Tuesday at noon and we'll update your order.
+button: See what's in this week's box
 :::
 
-The free trial doesn't include the sync, so you'd test your form and emails first and download your answers as a CSV. Once you're on Growth, connecting Google Sheets takes you a few minutes.
+On Growth and up, the [Google Sheets integration](/integrations/google-sheets) adds the row, and the same answer can also create a lead in your CRM and post an alert in Slack:
+
+![Claritia's list of integrations with HubSpot, Slack and Google Sheets switched on](/assets/blog/ui/ui-forms-integrations.webp)
+
+The free trial doesn't include the sync. You test the form and the emails first, and download your answers as a CSV.
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
 ### Key features
 
-- **A row per fill:** Each fill adds one row to the sheet you pick, or to a new one.
-- **New questions, new columns:** When you add a question, its column appears on the next fill.
-- **Never twice:** When a send runs again, it looks for its row first, so you don't get doubles.
-- **Never lost:** Every fill is saved in Claritia before it's sent, and it tries again if Google Sheets is busy.
-- **Clear rows:** Each of your rows starts with the time it was sent, the fill's ID and the form.
-- **Follow-ups:** A fill can start an email workflow that waits or branches on the answers.
-
-:::window tools
-:::
+- **New questions, new columns:** a question you add gets its column on the next answer.
+- **No duplicates:** when a send runs again, it looks for its row first.
+- **A safe copy:** every answer is saved in Claritia before it's sent, and the send retries if Google Sheets is busy.
+- **Clear rows:** each one starts with the time, the submission's ID and the form.
+- **Follow-ups:** an answer can start an email workflow that waits or branches on what the person said.
 
 ### Pros
 
-- **More than a sheet:** One fill can go to HubSpot, Slack and your sheet at once.
-- **Safe sync:** You don't lose answers or see them twice.
-- **Free teammates:** You can add your whole team on every plan.
+- **More than a sheet:** one answer can go to HubSpot, Slack and your sheet at once.
+- **Free teammates:** you can add your whole team on every plan.
 
 ### Cons
 
-- **Sheets needs Growth:** In the free trial, you'd download your answers as a CSV.
-- **Newer tool:** It has a smaller marketplace than the others here, and Zapier and Make apps are still to come.
-- **No built-in meeting booking:** You'd use a separate scheduling tool.
+- **Sheets needs Growth:** the sync isn't in the free trial, and there's no lasting free plan.
+- **Newer tool:** it has a smaller marketplace than the others here, and no Zapier or Make apps yet.
+- **No built-in meeting booking:** you'd use a separate scheduling tool.
 
 ### Pricing
 
-You pay for the emails you send, and there's no charge per person or per form. There's a 30-day trial too, and you can start it without a card.
+You pay for the emails you send, with no charge per person or per form.
 
-- **Free trial:** $0 for 30 days. You get 1,000 emails to send, 250 form submissions and 100 AI credits.
-- **Growth:** $49 a month ($39 billed yearly), and the first plan with Google Sheets. You're covered for 10,000 emails, 2,000 submissions and 1,000 AI credits a month, along with HubSpot and other CRMs, e-signatures and Stripe payments.
-- **Pro:** $149 a month ($119 billed yearly) for 50,000 emails, 10,000 submissions and 5,000 AI credits. You also get partial answers, a custom tracking domain, inbox health and follow-ups sent from your own domain.
-- **Scale:** $399 a month ($319 billed yearly) for 200,000 emails, 15,000 AI credits and unlimited submissions. You'll find Salesforce and your own domain for forms here.
-- **Enterprise:** Custom volume and a named account manager.
+- **Free trial:** $0 for 30 days, with 1,000 emails, 250 form submissions and 100 AI credits. No card needed.
+- **Growth:** $49 a month ($39 billed yearly), and the first plan with Google Sheets. It includes 10,000 emails, 2,000 submissions and 1,000 AI credits a month, along with HubSpot and other CRMs, e-signatures and Stripe payments.
+- **Pro:** $149 a month ($119 billed yearly) for 50,000 emails, 10,000 submissions and 5,000 AI credits. Partial answers, inbox health and follow-ups from your own domain start here.
+- **Scale:** $399 a month ($319 billed yearly) for 200,000 emails, 15,000 AI credits and unlimited submissions, plus Salesforce and your own domain for forms.
+- **Enterprise:** custom volume and a named account manager.
 
-If you send more, each extra 10,000 emails is $10 a month on any paid plan.
+Extra emails start at $10 a month for 10,000, on any paid plan.
 
 ## 2. Google Forms
 
-[Google Forms](https://www.google.com/forms/about/) is Google's free form tool, so the sheet is already part of the package. It's the obvious first try if your form is for your own team or a class, and nobody will mind how it looks.
+[Google Forms](https://www.google.com/forms/about/) is Google's free form tool, and it links to Google Sheets without any setup. Start here if the form is for your own team or a class, and its appearance doesn't matter much.
 
-From the Responses tab, you link your form to a new spreadsheet or one you already have. Google Sheets lays the answers out as a table, and anyone who can edit your form gets access to a new response sheet without asking you.
+From the **Responses** tab, you link the form to a new spreadsheet or one you already have. Google Sheets lays the answers out as a table, and anyone who can edit the form gets access to a new response sheet automatically.
 
-The form side is plain but capable. You can:
+[![Google Forms Responses tab with a response count, a Link to Sheets button and the Accepting responses toggle](/assets/blog/vendor/google-forms-link-to-sheets-01.webp)](https://workspaceupdates.googleblog.com/2026/11/get-actionable-insights-with-gemini-in-Google-Forms.html)
 
-- Drag question types into order
-- Show questions based on earlier answers
-- Build quizzes that test knowledge
-- Share by email, link or embed
-- Watch responses come in as live charts
-
-If you only wanted to know which nights suit your students best, this would be enough.
+The farm could use it to ask regular customers which vegetables to plant next year. For orders from the public, the lack of payments and the plain design would hold it back.
 
 [![Google Forms homepage](/assets/blog/tools/google-forms.webp)](https://www.google.com/forms/about/)
 
 ### Key features
 
-- **Linked sheet:** You can create a new spreadsheet or choose one of your own.
-- **Answers as a table:** Google Sheets formats the data for you.
-- **Unlink any time:** Your old rows stay, and new answers stop arriving.
-- **Shared editing:** Several of you can work on one form.
-
-[![Google Forms Responses tab with a response count, a Link to Sheets button and the Accepting responses toggle](/assets/blog/vendor/google-forms-link-to-sheets-01.webp)](https://workspaceupdates.googleblog.com/2026/11/get-actionable-insights-with-gemini-in-Google-Forms.html)
+- **Linked sheet:** create a new spreadsheet or choose an existing one.
+- **Unlink any time:** old rows stay, and new answers stop arriving.
+- **Question logic and quizzes:** show questions based on earlier answers, or score a test.
+- **Shared editing:** several people can work on one form and watch responses come in as charts.
 
 ### Pros
 
-- **Free and built in:** You don't have another account or integration to set up.
-- **Fits Google Workspace:** Your sheet sits in your Drive like any other file.
+- **Free and built in:** there's no other account or integration to set up.
+- **Fits Google Workspace:** the sheet sits in your Drive like any other file.
 
 ### Cons
 
-- **Basic design:** You get few ways to match your brand.
-- **No payments or booking:** Neither is built in, so you'd collect class fees some other way.
+- **Basic design:** you get few ways to match your brand.
+- **No payments or booking:** neither is built in.
+- **Limits on size:** since September 2026, each form can hold 500,000 responses, with 1 GB of total storage.
 
 ### Pricing
 
-- **Personal:** Free with your Google account.
-- **Business:** Comes with Google Workspace. You'll find the price on their pricing page.
+- **Personal:** free with your Google account.
+- **Business:** part of [Google Workspace](https://workspace.google.com/pricing), which starts at $7 a month for each user on a one-year commitment.
 
 ## 3. Fillout
 
-[Fillout](https://www.fillout.com/) is an online form builder with Google Sheets included on every plan. It works well for you if your team is growing and you don't want a bill on day one. The free plan allows you 1,000 responses a month with unlimited seats.
+[Fillout](https://www.fillout.com/) is an online form builder with Google Sheets included on every plan. It's the best match for a growing team that wants to start for free, because that plan gives you 1,000 responses a month and unlimited seats.
 
-You can build by dragging fields, or describe your form and let AI set it up. Logic, file uploads, payments and signatures are there for longer forms and quizzes. A few extras are handy if your sheet is really a schedule or a client list:
+You build by dragging fields, or describe the form and let AI set it up. The farm's 320 answers a month would fit with room to spare, and it could take payment in the same form. This is what a sheet filled by Fillout looks like:
 
-- Scheduling forms that sync with Google Calendar or Outlook
-- Login forms, where people return to edit their past answers
-- PDFs generated from a submission
-- Workflows and native integrations with other tools
+[![Google Sheet filled by a Fillout form, with Submission ID, Submission time and a column for each form field](/assets/blog/vendor/fillout-google-sheets-01.webp)](https://www.fillout.com/help/google-sheets)
 
-You can also use your own domain, though that comes on a higher plan.
+Fillout also offers scheduling forms that sync with Google Calendar or Outlook, which helps if your sheet is really a list of appointments.
 
 [![Fillout homepage](/assets/blog/tools/fillout.webp)](https://www.fillout.com/)
 
 ### Key features
 
-- **Google Sheets on free:** You have Airtable, Notion, HubSpot and webhooks there too.
-- **Logic and calculations:** You can use both on the free plan.
-- **Payments:** You can collect them without upgrading.
-- **Unlimited seats:** You can bring everyone, on every plan.
-
-[![Google Sheet filled by a Fillout form, with Submission ID, Submission time and a column for each form field](/assets/blog/vendor/fillout-google-sheets-01.webp)](https://www.fillout.com/help/google-sheets)
+- **Integrations on the free plan:** Google Sheets, Airtable, Notion, HubSpot and webhooks.
+- **Logic, calculations and payments:** all three are free.
+- **PDFs:** generate one from each submission.
+- **Login forms:** people return to edit past answers, from the Starter plan.
 
 ### Pros
 
-- **Big free plan:** You can fill a lot of rows with 1,000 responses a month.
-- **Team friendly:** Everyone at your studio could build forms, and you'd pay nothing extra.
+- **Large free plan:** 1,000 responses a month is the highest set number among these free plans.
+- **No charge per person:** everyone can build forms on every plan.
 
 ### Cons
 
-- **Free plan branding:** Your free forms carry a Fillout badge.
-- **Partial answers cost more:** You'd need Business to see partial submissions.
+- **Free plan branding:** free forms carry a Fillout badge.
+- **Partial answers cost more:** you need Business to see partial submissions, and to use your own domain.
 
 ### Pricing
 
 - **Free:** $0, with 1,000 responses a month.
-- **Starter:** $15 a month, billed yearly.
-- **Pro:** $40 a month, billed yearly.
-- **Business:** $75 a month, billed yearly.
+- **Starter:** $15 a month billed yearly, with 2,000 responses.
+- **Pro:** $40 a month billed yearly, with 5,000 responses.
+- **Business:** $75 a month billed yearly, with unlimited responses.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build the form and its follow-up email first.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build the form and its follow-up email before you choose a plan.
 
 ## 4. Tally
 
-[Tally](https://tally.so/) is a form builder with a Google Sheets integration that's free for everyone. Your submissions are unlimited within fair use, so you'll find it hard to beat if you expect a lot of answers and don't want to think about limits.
+[Tally](https://tally.so/) is a form builder that works like a text document, with a Google Sheets integration that's free for everyone. Choose it if you expect a lot of answers and don't want to watch a limit, because submissions are unlimited within fair use.
 
-Building your form is closer to writing a page than filling in settings. You type, and add blocks as you go for things like file uploads, ratings, signatures and Stripe payments. Conditional logic, calculations, hidden fields and answer piping work the same way.
+You type your questions and add blocks for file uploads, ratings, signatures and Stripe payments. Conditional logic, calculations and hidden fields work the same way, all on the free plan.
 
-The sheet connection has been thought through, too:
+The sheet connection is one of the most careful in this list. When you connect, one switch sends your existing submissions too:
 
-- You can connect an existing form, and it can send all your past answers across
-- You can move or delete columns, and the sync keeps working
-- You get an email the first time a sync starts to fail
+[![Tally Connect with Google Sheets window with spreadsheet and sheet pickers and an Export existing submissions toggle](/assets/blog/vendor/tally-google-sheets-01.webp)](https://tally.so/help/google-sheets-integration)
 
-You can also show your form as a popup, and send answers to Notion, Slack or Airtable as well. Tally is hosted in Europe and uses no cookie tracking.
+Tally is hosted in Europe and uses no cookie tracking, which helps if your customers ask where their data goes.
 
 [![Tally homepage](/assets/blog/tools/tally.webp)](https://tally.so/)
 
 ### Key features
 
-- **Free Google Sheets:** Each submission becomes a new row for you.
-- **Past answers too:** You can export existing submissions when you connect.
-- **Sync log:** You can see each send, and resend any that failed.
-- **Several sheets:** You can connect one form to more than one spreadsheet.
-
-[![Tally Connect with Google Sheets window with spreadsheet and sheet pickers and an Export existing submissions toggle](/assets/blog/vendor/tally-google-sheets-01.webp)](https://tally.so/help/google-sheets-integration)
+- **Column changes are safe:** you can move or delete columns, and the sync keeps working.
+- **Sync log:** see each send, and resend any that failed.
+- **Failure alerts:** you get an email the first time a sync starts to fail.
+- **Several sheets:** connect one form to more than one spreadsheet.
 
 ### Pros
 
-- **No submission cap:** Your forms and submissions are unlimited within fair use.
-- **Clear help:** You'll hear about it by email the first time a sync starts failing.
+- **No submission cap:** forms and submissions are unlimited within fair use.
+- **Free payments:** Tally adds no fee of its own to Stripe's.
 
 ### Cons
 
-- **Partial answers skip the sheet:** Partial submissions don't trigger the integration.
-- **Times in UTC:** You add a formula to show your local time.
+- **Partial answers skip the sheet:** partial submissions don't trigger the integration.
+- **Times in UTC:** you add a formula to show your local time.
+- **Emails to respondents need Pro:** the free plan won't write back to the person who filled in the form.
 
 ### Pricing
 
-- **Free:** $0, unlimited within fair use.
-- **Pro:** You'd pay $24 a month billed yearly, or $29 billed monthly.
-- **Business:** You'd pay $74 a month billed yearly, or $89 billed monthly.
-
-Yearly billing gives you two months off.
+- **Free:** $0, with no set number of forms or submissions.
+- **Pro:** $29 a month, or $24 if you pay yearly. It removes Tally's branding and adds emails to respondents.
+- **Business:** $89 a month, or $74 if you pay yearly.
 
 ## 5. Jotform
 
-[Jotform](https://www.jotform.com/) is an online form builder that can change a row as well as add one. That makes sense if you want your form to update something that's already in the sheet, like a stock count, a membership record or a class register.
+[Jotform](https://www.jotform.com/) is an online form builder that can change a row as well as add one. That suits a sheet where each person should have a single line, such as a stock count, a membership record or an order list.
 
-Its Google Sheets integration sends your new answers across right away. Jotform also lists ways to update existing rows from a form, and to add rows to a new spreadsheet. You've probably had a week like this one:
+Its Google Sheets integration sends new answers across right away. Jotform also lists ways to update existing rows from a form. At the farm, Noor could move her own pickup day without anyone editing the sheet:
 
-:::chat
-Elena: Hi, could I move from Thursday to Tuesday?
-You: Of course. Here's a form where you can change your own night.
-Elena: Done. Do I need to tell anyone at the desk?
-You: No need, your row in our sheet has already changed.
+:::board
+title: Noor's row, before and after her change
+columns: Column | Monday | Tuesday
+Name | Noor Haddad | Noor Haddad
+Box | Large | Large
+Pickup | Wednesday | +Friday
+Rows for Noor | 1 | +Still 1
+pop: form | Changed from a form | Nobody edited the sheet by hand
 :::
 
-Because Elena changed her own row, you'd still have one line for each person, and one less thing to remember.
-
-Around that, you get a full drag and drop builder:
-
-- Conditional logic, answer piping and prefilled fields
-- Translations for forms in more than one language
-- One-time and recurring payments through many gateways
-- PDFs made from submissions
-- Related Jotform tools for tables, approvals, e-signatures and reports
-
-The free plan stops you at 100 submissions a month, though.
+The free plan stops at 100 submissions a month, so the farm would need Bronze.
 
 [![Jotform homepage](/assets/blog/tools/jotform.webp)](https://www.jotform.com/)
 
 ### Key features
 
-- **Instant rows:** Your new answers reach the sheet as they arrive.
-- **Update rows:** You can change existing data in a sheet from a form.
-- **Free data integrations:** Google Sheets is among them.
-- **Large template library:** You'll find ready-made forms for most uses.
+- **Row updates:** change existing data in a sheet from a form.
+- **Logic and prefill:** conditional logic, answer piping and prefilled fields.
+- **Payments:** one-time and recurring, through many gateways.
+- **Translations:** offer one form in several languages.
+- **Related tools:** tables, approvals, e-signatures, PDFs and reports.
 
 ### Pros
 
-- **More than adding rows:** It suits stock lists and records you keep up to date.
-- **Mature tool:** You get templates and widgets for almost any form.
+- **More than adding rows:** it suits lists you keep up to date.
+- **Large template library:** you'll find ready-made forms and widgets for most uses.
 
 ### Cons
 
-- **Small free plan:** You'd have 5 forms and 100 submissions a month to work with.
-- **One user:** Paid plans are for a single user until Enterprise.
+- **Small free plan:** 5 forms and 100 submissions a month.
+- **One user:** every plan is for a single user until Enterprise.
 
 ### Pricing
 
-- **Starter:** Free for you, with 5 forms and 100 submissions a month.
-- **Bronze:** $34 a month, billed yearly.
-- **Silver:** $39 a month, billed yearly.
-- **Gold:** $99 a month, billed yearly.
+- **Starter:** free, for 5 forms and up to 100 submissions a month.
+- **Bronze:** $34 a month billed yearly, with 1,000 submissions.
+- **Silver:** $39 a month billed yearly, with 2,500 submissions.
+- **Gold:** $99 a month billed yearly, with 10,000 submissions.
 
 ## 6. Paperform
 
-[Paperform](https://paperform.co/) is a form builder that can make a form out of a spreadsheet you already have. If your sheet came first and you need a form to match it, it saves you the most time.
+[Paperform](https://paperform.co/) is a form builder that can turn a spreadsheet you already have into a form. It saves the most time when the sheet came first.
 
-You only need three steps:
+Type /google in a blank form, pick your spreadsheet, and check the questions it creates. Each column heading becomes one, and Paperform sets up a row for each submission. The farm's sheet would turn into this:
 
-1. Type /google in a blank form.
-2. Pick your spreadsheet.
-3. Check the questions, since each column heading has become one.
-
-Paperform then sets up a row for each submission. With your studio's "Classes" sheet, "Name", "Email" and "Which night?" would be waiting as questions a minute later.
-
-:::figure build
-title: Your columns turn into questions
-"Which night?" was a heading in your sheet. Now it's something Elena can answer.
+:::board
+title: From sheet headings to form questions
+columns: Heading in the sheet | Question in the form | Check it
+Name | Name | +Ready
+Email | Email | +Ready
+Box | Box | -Add Small and Large
+Pickup | Pickup | -Add the two days
+pop: pen | A quick edit | Then the form is ready to share
 :::
 
-The editor feels like a document, with a mode that asks one question at a time, conditional logic, and spreadsheet-style formulas for prices and scores. It's aimed at small businesses like yours that want one form to take the details, the payment and the next step. So it can also:
+You start that import from Paperform's slash menu:
 
-- Take bookings and Stripe payments
-- Send contracts for e-signature through Papersign
-- Pass submissions to CRMs, email tools and spreadsheets, through integrations or Stepper workflows
+[![Paperform slash menu showing Import questions from Google Sheets under Quick integrations](/assets/blog/vendor/paperform-google-sheets-01.webp)](https://paperform.co/help/articles/quick-integrations/)
 
-The free plan is tiny, so you'd treat it as a way to try the tool.
+The editor feels like a document, and a form can show one question at a time. Paperform is aimed at small businesses that want one form to take the details, the booking and the payment.
 
 [![Paperform homepage](/assets/blog/tools/paperform.webp)](https://paperform.co/)
 
 ### Key features
 
-- **Form from a sheet:** Your column headings become questions.
-- **Add a row:** The built-in integration adds each submission.
-- **Stepper workflows:** You can look up, update and format rows, on every plan.
-- **Zapier and Make:** They're handy if you already use them.
-
-[![Paperform slash menu showing Import questions from Google Sheets under Quick integrations](/assets/blog/vendor/paperform-google-sheets-01.webp)](https://paperform.co/help/articles/quick-integrations/)
+- **Stepper workflows:** look up, update and format rows, on every plan.
+- **Bookings and payments:** take both in the form, with Stripe, PayPal, Square or Braintree.
+- **Contracts:** send them for signature through Papersign.
+- **Calculations and scoring:** spreadsheet-style formulas, from the Pro plan.
 
 ### Pros
 
-- **Fastest setup:** You start from the sheet you already have.
-- **Updates rows too:** Your returning client can update their row through Stepper.
+- **Fastest setup from an existing sheet:** you don't retype the questions.
+- **Updates rows too:** a returning customer can update their row through Stepper.
 
 ### Cons
 
-- **Tiny free plan:** You get 30 submissions a month.
-- **Sheet changes need care:** Paperform says changing a connected sheet later can push your answers into the wrong columns.
+- **Small free plan:** you get 30 submissions a month.
+- **Sheet changes need care:** Paperform says changing a connected sheet later can push answers into the wrong columns.
 
 ### Pricing
 
 - **Free:** $0, with 30 submissions a month.
-- **Pro:** $49 a month, billed yearly.
-- **Business:** $124 a month, billed yearly.
+- **Pro:** $49 a month billed yearly. Submissions are unlimited, under a fair use policy.
+- **Business:** $124 a month billed yearly.
 
 ## 7. Typeform
 
-[Typeform](https://www.typeform.com/) is a form builder that asks one question at a time and adapts to each answer, so it feels a bit like a conversation. It's the one to choose when your form is part of how customers see you, and you're happy to pay for that.
+[Typeform](https://www.typeform.com/) is a form builder that asks one question at a time and adapts to each answer. Choose it when the form is part of how customers see your brand and you're willing to pay for that.
 
-Its native Google Sheets integration syncs as your results come in, and it's on the free plan. Logic, scores and calculations are free as well. The limit is the number of answers you get: 10 a month.
+Its native Google Sheets integration sends results as they come in, and it's on the free plan, along with logic and calculations. The limit is volume: 10 answers a month for free and 100 on Basic. The farm's 320 orders would need Plus, at $56 a month.
 
-It has some features the others here don't focus on:
-
-- Forms drafted and branded from a written prompt
-- Video and audio replies
-- AI summaries of the themes and mood in your answers
-- Calendly bookings and Stripe payments inside the form
-
-Responses can go to HubSpot and Notion as well as your sheet. For a class sign-up at your pottery studio it's probably more than you need, but for a customer survey you might love it.
+It's a better fit for a customer survey, where presentation matters more than volume.
 
 [![Typeform homepage](/assets/blog/tools/typeform.webp)](https://www.typeform.com/)
 
 ### Key features
 
-- **Native Google Sheets:** Your answers sync as they arrive.
-- **One question at a time:** People tend to find the layout easy to finish.
-- **Logic and calculations:** You have both on the free plan.
-- **AI form creation:** You can build a form from a prompt.
+- **AI form creation:** draft and brand a form from a written prompt.
+- **Video and audio replies:** people can answer by speaking.
+- **AI summaries:** see the themes and mood in your answers.
+- **Bookings and payments in the form:** Calendly and Stripe, with payments on paid plans.
 
 ### Pros
 
-- **Polished forms:** You get strong design control for the forms your customers see.
-- **Many integrations:** You can use Excel Online, Notion and HubSpot too.
+- **Polished forms:** you get strong design control.
+- **Many integrations:** Excel Online, Notion and HubSpot are among them.
 
 ### Cons
 
-- **Low response caps:** You'd stop at 10 a month on free and 100 on Basic.
-- **Payments cost more:** You need a paid plan for payment and file upload questions.
+- **Low response limits:** at 100% of your limit, forms go private until the next month or an upgrade.
+- **Paid extras:** payment and file upload questions need a paid plan.
 
 ### Pricing
 
 - **Free:** $0, with 10 responses a month.
-- **Basic:** $28 a month billed yearly ($39 monthly).
-- **Plus:** $56 a month billed yearly ($79 monthly).
-- **Business:** $91 a month billed yearly ($129 monthly).
+- **Basic:** $28 a month billed yearly ($39 monthly), with 100 responses.
+- **Plus:** $56 a month billed yearly ($79 monthly), with 1,000 responses.
+- **Business:** $91 a month billed yearly ($129 monthly), with 10,000 responses.
 
 ## 8. Zoho Forms
 
-[Zoho Forms](https://www.zoho.com/forms/) is an online form builder that gives you the most answers for the least money. That matters if your sheet grows by hundreds of rows a week.
+[Zoho Forms](https://www.zoho.com/forms/) is an online form builder that gives you a lot of answers for a low price. The Basic plan costs $10 a month billed yearly and takes 10,000 submissions a month, which suits a sheet that grows by hundreds of rows a week.
 
-:::stats
-title: What the Zoho Forms Basic plan gets you
-$10 | a month, billed yearly
-10,000 | submissions a month
-:::
+It sends entries to a new or existing Google Sheet, and can save file uploads and signatures to Google Drive. Both are on the free plan. You choose what to include on one screen:
 
-It sends your entries to a new or existing Google Sheet, and it can save file uploads and signatures to Google Drive. You get that on the free plan too, which allows 3 forms.
+[![Zoho Forms Integrate with Google Sheets screen with new or existing spreadsheet options and a Google Drive section for attachments](/assets/blog/vendor/zoho-forms-google-sheets-01.webp)](https://help.zoho.com/portal/en/kb/forms/integrations/google-sheets/articles/google-sheets-integration)
 
-It also leans toward office work, where you have to check a form before anyone acts on it. With it, you can:
-
-- Build a form from a prompt, or from a PDF or photo of a paper one
-- Read business cards or IDs to fill in fields
-- Send an entry through several levels of approval
-- Collect entries offline in a mobile app
-- Take payments, use subforms and pass data into Zoho CRM
-
-You could even start from a photo of your studio's old clipboard sheet. (Clay fingerprints and all.)
+Zoho Forms also leans toward office work, where someone checks a form before anyone acts on it.
 
 [![Zoho Forms homepage](/assets/blog/tools/zoho-forms.webp)](https://www.zoho.com/forms/)
 
 ### Key features
 
-- **Sheets and Drive:** Your rows go to Sheets, and your files and signatures go to Drive.
-- **New or existing sheet:** You can make one on the spot or use your own.
-- **Approvals:** Multi-level approvals start on Standard.
-- **Offline app:** You can collect entries with no signal.
-
-[![Zoho Forms Integrate with Google Sheets screen with new or existing spreadsheet options and a Google Drive section for attachments](/assets/blog/vendor/zoho-forms-google-sheets-01.webp)](https://help.zoho.com/portal/en/kb/forms/integrations/google-sheets/articles/google-sheets-integration)
+- **Forms from paper:** build one from a prompt, a PDF or a photo of a paper form.
+- **Approvals:** send an entry through several levels, from the Standard plan.
+- **Offline app:** collect entries with no signal, such as at a market stall.
+- **Scanning:** read business cards or IDs to fill in fields.
+- **Payments and Zoho CRM:** take payments, use subforms and pass data to the CRM.
 
 ### Pros
 
-- **Cheap volume:** You get 10,000 submissions a month on the $10 Basic plan.
-- **Free plan:** You get 500 submissions a month with Google Sheets.
+- **Low-cost volume:** each step up adds a lot of room, and Basic already takes 10,000 submissions a month for $10.
+- **Useful free plan:** 500 submissions a month, with Google Sheets included.
 
 ### Cons
 
-- **3 forms on free:** That's enough for you to try it, though most businesses will need more.
-- **Built around Zoho:** Its deepest ties are to Zoho's own apps.
+- **3 forms on free:** that's enough to try it, though most businesses need more.
+- **Built around Zoho:** its closest ties are to Zoho's own apps.
 
 ### Pricing
 
-- **Free:** $0 for you, with 3 forms and 500 submissions a month.
-- **Basic:** $10 a month, billed yearly.
-- **Standard:** $25 a month, billed yearly.
-- **Professional:** $50 a month, billed yearly.
+- **Free:** $0, for 3 forms and up to 500 submissions a month.
+- **Basic:** $10 a month billed yearly, with 10,000 submissions.
+- **Standard:** $25 a month billed yearly, with 25,000 submissions.
+- **Professional:** $50 a month billed yearly, with 75,000 submissions.
 
 ## Which form builder for Google Sheets should you pick?
 
-It depends on what else you need your form to do. All eight can add the row for you, so the second job is what separates them:
+All eight can add the row, so choose by the second job the form has to do:
 
-- **You want a quick internal form at no cost:** [Google Forms](https://www.google.com/forms/about/).
-- **You want a free plan with room to grow:** [Fillout](https://www.fillout.com/) or [Tally](https://tally.so/).
-- **You need to update rows that already exist:** [Jotform](https://www.jotform.com/) or [Paperform](https://paperform.co/).
-- **You expect a lot of answers on a small budget:** [Zoho Forms](https://www.zoho.com/forms/).
-- **You want a polished form for customers:** [Typeform](https://www.typeform.com/), if 10 free answers a month or a paid plan works for you.
-- **You want to follow up with each lead as well as get a row in the sheet:** [Claritia](/), on Growth.
+- **A quick internal form at no cost:** [Google Forms](https://www.google.com/forms/about/).
+- **A free plan with room to grow:** [Fillout](https://www.fillout.com/) or [Tally](https://tally.so/).
+- **Updating rows that already exist:** [Jotform](https://www.jotform.com/) or [Paperform](https://paperform.co/).
+- **A lot of answers on a small budget:** [Zoho Forms](https://www.zoho.com/forms/).
+- **A polished form for customers:** [Typeform](https://www.typeform.com/), if 10 free answers a month or a paid plan works for you.
+- **A follow-up email to each lead as well as a row:** [Claritia](/), on Growth.
 
-For your pottery studio, you could start with Tally and pay nothing. You'd only need to move on if you wanted a follow-up email to go out with each new row.
+Volume can change the answer, so price the plan you'd really use. This is what each tool would cost the farm for 320 answers a month:
 
-:::photo terracotta-pots
-note: list | A new row in "Classes" | Elena, Thursday night
+:::chart
+title: Monthly price for 320 answers sent to Google Sheets, billed yearly
+unit: $
+pick: Claritia Growth
+Google Forms: 0
+Fillout Free: 0
+Tally Free: 0
+Zoho Forms Free: 0
+Jotform Bronze: 34
+Claritia Growth: 39
+Paperform Pro: 49
+Typeform Plus: 56
 :::
 
-If you also sell what you make, you might want a second form next to the one for classes:
+The farm should start with Tally or Fillout and pay nothing. If it later wants one confirmation email for each order, Tally Pro covers that for $24 a month billed yearly. Claritia makes sense when the emails should wait, branch on the answers or work alongside campaigns and social posts.
+
+If you take orders too, you can start from a finished form:
 
 :::banner picture
-title: Do people ask you for custom pieces?
-text: You can start from this order form, with room for the details and the date they need it by.
+title: Start from a finished order form
+text: Change the products and dates, then share the link or add it to your site.
 button: Open the custom order form
 link: /templates/ecommerce-custom-order
 show: /assets/blog/ui/tpl-ecommerce-custom-order-cover.webp
@@ -574,65 +514,69 @@ show: /assets/blog/ui/tpl-ecommerce-custom-order-cover.webp
 
 ## How to send form answers to Google Sheets
 
-You connect your Google account, pick a sheet and publish the form. The steps are much the same in every tool. Here they are in Claritia, on Growth or above:
+Connect your Google account, pick a sheet and publish the form. The steps are similar in every tool. In Claritia, on Growth or above, they are:
 
-1. **Connect Google Sheets.** Go to Apps and sign in with Google.
-2. **Pick the sheet.** Open the form's Sync tab, add Google Sheets and pick a sheet, or make a new one. You can paste the link of a sheet you already have.
-3. **Publish the form.** New fills land in the sheet as they come in.
+1. **Connect Google Sheets.** Go to **Apps** and sign in with Google.
+2. **Pick the sheet.** Open the form's **Sync** tab, add Google Sheets, and pick a sheet or make a new one. You can also paste the link of a sheet you already have.
+3. **Publish the form.** New answers reach the sheet as they come in.
 4. **Send a test.** Fill in the form once and check the new row.
 
-Once that's done, you won't have to think about it again. This is what happens each time someone fills in your form:
+After that, every order follows the same path:
 
 :::steps
-title: From Elena's phone to your sheet
-form | Elena saves her seat | On the bus home
-save | Her answers are saved | In Claritia first, so nothing gets lost
-grid | A row appears in "Classes" | One column for each answer
-mail | She gets her note | What to wear, and when to come
+title: From Noor's phone to your packing list
+form | Noor orders her box | On her phone
+save | Her answer is saved | In Claritia first
+grid | A row is added | One column for each question
+mail | She gets a confirmation | With her pickup day and time
 :::
 
-When you check your test row, it helps to go a little further than "it's there". You're looking at whether:
+Don't stop at "the row is there." Check that each answer is in the right column and in a form you can use:
 
-- Each answer is under the right heading
-- Dates and phone numbers look the way you typed them
-- A question you skipped left an empty cell and didn't shift the rest along
+:::board
+title: What to check in the test row
+columns: Look at | What you want to see | Test
+Every answer | Under its own heading | +Correct
+Pickup day | Spelled as in the form | +Correct
+Time sent | Your local time | -Shown in UTC
+Skipped question | An empty cell | +Correct
+pop: search | One column to fix | A formula turns UTC into local time
+:::
 
-A few habits will keep your sheet healthy after that, whichever tool you use:
+Three habits keep the sheet reliable afterward, whichever tool you use:
 
-- **Keep the connected tab for raw answers.** You can build your charts and totals in another tab, so a new row can't break them.
-- **Move columns before you connect.** If you add or move one later, you'll want to look at the mapping again.
-- **Reconnect if rows stop coming in.** The link to your Google account can run out. Paperform, for example, says it can expire after six months or a password change.
+- **Keep the connected tab for raw answers.** Build charts and totals in another tab, so a new row can't break them.
+- **Move columns before you connect.** If you add or move one later, check the mapping again.
+- **Reconnect if rows stop coming in.** The link to your Google account can expire. Paperform, for example, says it can end after six months or a password change.
 
-***Pro tip:** You might like a column at the far right for your own notes, such as "Called" or "Paid", once you've tested where new questions land. Then you can work from the sheet without touching the answers.*
+***Pro tip:** Test where new questions land before you add your own columns, such as "Packed" or "Paid." Once you know, put them to the far right, where a new answer won't overwrite them.*
 
 ## FAQs about form builders for Google Sheets
 
 ### What is the best form builder for Google Sheets?
 
-It depends on who fills in your form. Google Forms is the simplest for internal use, and Tally or Fillout are strong free choices for your customers. If each answer is a lead you want to email back, Claritia does both from Growth.
+It depends on who fills in the form. Google Forms is the simplest for internal use, and Tally and Fillout are strong free choices for customers. If each answer is a lead you want to email back, Claritia does both from Growth.
 
 ### Can I connect a form to a Google Sheet I already have?
 
-Yes. Google Forms, Claritia, Tally, Paperform and Zoho Forms all let you pick an existing spreadsheet. It's a good idea to make a copy of your sheet first, in case the columns don't line up.
+Yes. Google Forms, Claritia, Tally, Paperform and Zoho Forms all let you pick an existing spreadsheet. Make a copy of your sheet first, in case the columns don't line up.
 
 ### What happens when I add a new question to the form?
 
-It depends on your tool. Claritia adds a new column for it on the next fill. With some others, you match the new question to a column yourself, so you'll want to send a test answer after every change.
+It depends on the tool. Claritia adds a new column for it on the next answer. With some others, you match the new question to a column yourself, so send a test answer after every change.
 
 ### Can I send old answers to Google Sheets?
 
-Sometimes. Tally can export the submissions you already have when you set up the integration, so they show up as rows. For other tools, you'd check the help page before you rely on it.
+Sometimes. Tally can export the submissions you already have when you set up the integration, so they show up as rows. For other tools, check the help page before you rely on it.
 
 ### Is there a free form builder for Google Sheets?
 
-Yes, you have several. Google Forms is free, and Fillout, Tally, Jotform, Paperform, Zoho Forms and Typeform include the sync on their free plans. What differs is how many answers you get, from 10 a month on Typeform to unlimited within fair use on Tally.
+Yes, there are several. Google Forms is free, and Fillout, Tally, Jotform, Paperform, Zoho Forms and Typeform include the sync on their free plans. The number of answers ranges from 10 a month on Typeform to unlimited within fair use on Tally.
 
 ## Get started with Claritia
 
-What you're after is a form builder that adds each answer once, loses none of them, and has room for your busiest month.
+Choose a form builder that adds each answer once, loses none of them and has room for your busiest month. Then test it with one real answer before you share the form.
 
-If your sheet is a list of people waiting to hear from you, it's worth having the form write back as well. With Claritia, you can build your form and check the email it drafts during the trial, then move to Growth when you want the rows in Google Sheets.
+If your sheet is a list of people waiting to hear from you, have the form write back as well. In Claritia, you can build the form and check the email it drafts during the trial, then move to Growth when you want the rows in Google Sheets. Read how the [Google Sheets integration](/integrations/google-sheets) works, or see all [integrations](/integrations).
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first form and its follow-up email, free for 30 days.
-
-You can read how the [Google Sheets integration](/integrations/google-sheets) works before you decide, or see all [integrations](/integrations). Your Sunday evenings may thank you.
