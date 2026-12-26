@@ -6,27 +6,25 @@ kind: campaign
 date: 2027-07-05
 ---
 
-At ten on Wednesday morning, the newsletter goes out: "Picnic boxes are ready. Collect yours on Friday until 7."
+A content calendar template is a table that lists every message your customers will receive from you, including the date, the channel, the topic, the person responsible and the result.
 
-At twenty past ten, the same shop posts on Instagram: "We're closing early this Friday for a family wedding. See you Saturday."
+Many small teams plan their emails in one place and their social posts in another. The two plans then conflict. For example, an email invites customers to collect an order on Friday until 7 p.m., while an Instagram post says the shop closes early that day. Customers don't know which one is right, and the team only finds out when someone asks.
 
-Both are nicely written. Theo wrote the first one, Ana wrote the second, and they were sitting about nine feet apart. The first they hear of it is a message from a customer that says, "so can I get my box or not?"
+This guide solves that with one template for both channels. It includes a blank version you can copy, a full month filled in, and four ways to plan an email and its social posts together.
 
-This happens because the emails live in one plan and the posts live in another, or in somebody's head. The fix is one sheet for both. Below is a blank content calendar template you can copy, a full month filled in, and four ways to make an email and a few posts work as a team. The shop is made up. The Wednesday, I suspect, isn't.
+## Key takeaways
 
-:::answer
-A content calendar template is a table that lists everything your customers will hear from you: the date, the channel, the idea, the first line, who's responsible and what came of it. Put emails and social posts in the same sheet, and plan by idea. One idea a week, with one email and two or three posts, fills a month.
+- Keep emails and social posts in the same sheet, so you can see conflicts before anything is published.
+- Plan by topic. One topic a week, with one email and two or three posts, is enough for a month.
+- Record who sees each message, so people who have already booked don't receive another sales email.
+- Leave one day empty for news you can't plan.
+- Compare results by topic at the end of the month, and use them to plan the next one.
 
-- Copy the blank table below into Google Sheets or Excel. It's free.
-- Write down who sees each message, so nobody who's already booked gets a sales pitch.
-- Keep a day empty for the news you can't plan.
-:::
+## Free content calendar template
 
-## The content calendar template to copy
+Select the table, copy it and paste it into the first cell of a new sheet in Google Sheets or Excel. You don't need to download anything or sign up.
 
-Select the table, copy it, and paste it into the top left cell of a new sheet. Every value lands in its own cell. There's no download and nothing to sign up for.
-
-| Date | Channel | Idea | Who sees it | Subject or first line | Next step | Owner | Status | Result |
+| Date | Channel | Topic | Who sees it | Subject or first line | Next step | Owner | Status | Result |
 |---|---|---|---|---|---|---|---|---|
 | | Email | | | | | | Idea | |
 | | Instagram | | | | | | Idea | |
@@ -34,198 +32,214 @@ Select the table, copy it, and paste it into the top left cell of a new sheet. E
 | | LinkedIn | | | | | | Idea | |
 | | Keep free | | | | | | | |
 
-That's one week. Paste it four times and you've got a month.
+This covers one week. Paste it four times for a full month.
 
-A lot of templates have more columns than this, with places for hashtags, image sizes and something called "content pillar". You'll fill those in twice and then start skipping them. These nine are the ones that somebody misses when they're empty:
+Here is what to enter in each column:
 
-- **Date.** The day it reaches people. Add the day of the week, or you'll schedule a newsletter for a Sunday without noticing.
-- **Channel.** Email, or the name of one network. If a post goes to two places, it gets two rows.
-- **Idea.** Two or three words, such as "Picnic boxes". This is the column that ties an email to its posts, and it's the one I'd fight for.
-- **Who sees it.** The whole list, past customers, or people who've already booked. With email you get to choose, so write the choice down.
-- **Subject or first line.** The real words. "Something about picnics" isn't a plan.
-- **Next step.** The one thing you want people to do. If there are two, you've got two messages.
-- **Owner.** One name. Somebody else can take the photo, but this person gets asked about it.
-- **Status.** Idea, Written, Ready, Sent. "Ready" means a second person has read it.
-- **Result.** One number that matches the next step. If you asked for orders, write down orders.
+- **Date:** the day the message reaches people. Include the day of the week, so you notice if an email is planned for a Sunday.
+- **Channel:** email, or the name of one social network. A post that goes to two networks needs two rows.
+- **Topic:** two or three words, such as "Picnic boxes". This column connects an email to its posts.
+- **Who sees it:** the whole list, past customers, or people who have already booked.
+- **Subject or first line:** the actual words you'll use. A note such as "something about picnics" isn't specific enough.
+- **Next step:** the one action you want people to take. If there are two, split them into two messages.
+- **Owner:** one person who is responsible, even if others help.
+- **Status:** Idea, Written, Ready or Sent. "Ready" means that a second person has checked it.
+- **Result:** one number that matches the next step. If you asked for orders, record orders.
 
-Keep the full text of your emails somewhere else and link to it. Paste 300 words into a cell and that row will be as tall as your screen.
+Store the full text of each email in a separate document and link to it from the sheet. Long text makes the rows difficult to read.
 
-## An example of a full content calendar
+## Content calendar example for a full month
 
-Here's what August looks like at Tolland Road, our invented cheese shop. It has 1,600 people on its email list. Theo writes the emails and the LinkedIn posts, Ana does Instagram and Facebook, and they want to fill 24 seats at a tasting night on Friday, August 27.
+This example shows August for a sample cheese shop with 1,600 people on its email list. Theo writes the emails and LinkedIn posts, and Ana manages Instagram and Facebook. Their goal is to fill 24 seats at a tasting night on Friday, August 27.
 
-It's Monday the 16th today. The first two weeks have results, and the rest is still on its way.
+The calendar is shown as it looks on Monday, August 16. The first two weeks have results, and the rest is still planned.
 
-| Date | Channel | Idea | Who sees it | Subject or first line | Next step | Owner | Status | Result |
+| Date | Channel | Topic | Who sees it | Subject or first line | Next step | Owner | Status | Result |
 |---|---|---|---|---|---|---|---|---|
 | Mon, Aug 2 | Instagram | Picnic boxes | Followers | Five cheeses that travel well on a hot day | Save it | Ana | Sent | 58 saves |
 | Wed, Aug 4 | Email | Picnic boxes | Whole list | Picnic boxes are ready for the weekend | Order by Friday | Theo | Sent | 23 orders |
-| Thu, Aug 5 | Facebook | Picnic boxes | Followers | Where's your best picnic spot? Ours is behind the old mill | Comment | Ana | Sent | 31 comments |
-| Mon, Aug 9 | Facebook | Storing cheese | Followers | What goes wrong with the cheese in your fridge? | Comment | Ana | Sent | 19 comments |
+| Thu, Aug 5 | Facebook | Picnic boxes | Followers | Where is your favorite picnic spot? | Comment | Ana | Sent | 31 comments |
+| Mon, Aug 9 | Facebook | Storing cheese | Followers | What problems do you have storing cheese at home? | Comment | Ana | Sent | 19 comments |
 | Wed, Aug 11 | Email | Storing cheese | Whole list | Why cheese dries out in plastic wrap | Reply with a question | Theo | Sent | 12 replies |
 | Thu, Aug 12 | Instagram | Storing cheese | Followers | How to store cheddar in three steps | Save it | Ana | Sent | 74 saves |
 | Fri, Aug 13 | LinkedIn | Office platters | Local firms | A cheese platter for your next client meeting | Ask for prices | Theo | Sent | 2 requests |
-| Wed, Aug 18 | Email | Tasting night | Whole list | 24 seats, six cheeses. You're the first to know | Book a seat | Theo | Ready | |
+| Wed, Aug 18 | Email | Tasting night | Whole list | Book first: 24 seats at our summer tasting night | Book a seat | Theo | Ready | |
 | Fri, Aug 20 | Instagram | Tasting night | Followers | We're opening six cheeses next Friday, and [number] seats are left | Book, link in bio | Ana | Written | |
-| Sat, Aug 21 | Facebook | Tasting night | Followers | Meet Joss, who makes the blue you often ask about | Book a seat | Ana | Written | |
+| Sat, Aug 21 | Facebook | Tasting night | Followers | Meet one of the cheesemakers from our tasting night | Book a seat | Ana | Written | |
 | Mon, Aug 23 | Keep free | | | | | | | |
-| Tue, Aug 24 | LinkedIn | Office platters | Local firms | We served 30 accountants. Here's what they finished first | Ask for prices | Theo | Idea | |
-| Wed, Aug 25 | Email | Tasting night | People with a seat | See you Friday: parking, timing and what to expect | None, it's a help note | Theo | Idea | |
+| Tue, Aug 24 | LinkedIn | Office platters | Local firms | What to order for an office event of 30 people | Ask for prices | Theo | Idea | |
+| Wed, Aug 25 | Email | Tasting night | People with a seat | See you Friday: parking, timing and what to expect | None, for information | Theo | Idea | |
 | Thu, Aug 26 | Facebook | Tasting night | Followers | [Number] seats left for tomorrow | Book a seat | Ana | Idea | |
-| Sat, Aug 28 | Instagram | Tasting night | Followers | The cheese everyone went back for | See it in the shop | Ana | Idea | |
+| Sat, Aug 28 | Instagram | Tasting night | Followers | The most popular cheese from Friday's tasting | See it in the shop | Ana | Idea | |
 
-Four emails and ten posts. That sounds like a lot to come up with, until you look down the Idea column and count four ideas. Thinking of 14 things to say is a miserable Sunday afternoon. Thinking of four is a cup of tea.
+The month has 4 emails and 10 posts, but only 4 topics. Planning by topic means the team needs 4 ideas instead of 14.
 
-Two small things here are worth stealing. The seat numbers are blank until the day, so nobody publishes "nine seats left" when there are two. And August 23 is empty on purpose. Something always turns up: a late delivery, a nice review, a wheel of something wonderful that has to be eaten by Thursday.
+Two details are worth copying:
 
-## How to plan emails and posts together
+- **Seat numbers stay blank until the day.** Fill in the real number before you publish, so the post is accurate.
+- **August 23 is empty.** The shop can use it for a late delivery, a customer review or anything else that comes up.
 
-Once they share a sheet, you get to decide who goes first. It makes more difference than you'd expect. Tolland Road does it four ways in one month.
+## How to plan emails and social posts together
 
-### 1. The email sells, and the posts keep it company
+When both channels are in one sheet, you can decide which message goes first. The sample shop uses four approaches in one month.
 
-This one's for an offer with a deadline. The email asks for the order. The posts on either side give people something nice even if they never buy a box.
+### 1. Make the offer by email and support it with posts
+
+Use this for an offer with a deadline. The email asks for the order, and the posts before and after it share something useful.
 
 :::week
-title: Picnic boxes, one idea in three places
+title: One topic on three channels
 Mon, Aug 2 | instagram | Five cheeses that travel well on a hot day | A tip
 Wed, Aug 4 | mail | Picnic boxes are ready for the weekend | The offer
-Thu, Aug 5 | facebook | Where's your best picnic spot? | A question
+Thu, Aug 5 | facebook | Where is your favorite picnic spot? | A question
 :::
 
-Only one of the three asks for money. If all three did, the followers who already said no on Monday would have to say it twice more by Thursday.
+Only one of the three messages asks people to buy. This keeps the posts useful for followers who don't want the offer.
 
-### 2. A post asks, and the email answers
+### 2. Ask a question in a post and answer it by email
 
-Use this when you've run out of things to say, because your customers haven't. Ana asks on Monday, Theo answers the most common reply on Wednesday, and by Thursday the answer is three pictures on Instagram.
+Use this when you need a topic for the next email. Ana asks the question on Monday, Theo answers the most common reply on Wednesday, and the answer becomes an Instagram post on Thursday.
 
 :::post facebook
-from: Tolland Road Cheese
+from: Your cheese shop
 when: Monday at 7:00 p.m.
-What goes wrong with the cheese in your fridge? Does it dry out, sweat or pick up other smells?
-Tell us what happens and how you wrap it. We'll answer the most common problem in Wednesday's email.
+What problems do you have storing cheese at home? Does it dry out, sweat or pick up other smells?
+Tell us in the comments, along with how you wrap it. We'll answer the most common question in Wednesday's email.
 pop: chat | 19 comments | The topic for the next email
 :::
 
-It turned out to be plastic wrap. It's always plastic wrap.
+You can also work in the other direction and turn a finished email into posts. Our guide to [content repurposing](/blog/content-repurposing) shows how to do that step by step.
 
-You can go the other way as well and cut one finished email into posts. We did that line by line in our guide to [content repurposing](/blog/content-repurposing).
+### 3. Tell subscribers first and followers two days later
 
-### 3. The email goes first, and the posts wait two days
-
-This is for anything with limited places. People on the list can book on Wednesday, and everyone else hears on Friday.
+Use this for anything with limited places. Subscribers can book on Wednesday, and followers see the event on Friday.
 
 :::copy Early booking for subscribers
-**Subject:** 24 seats, six cheeses. You're the first to know
+**Subject:** Book first: [number] seats at our [event]
 
-Hi Marta,
+Hi [First name],
 
-Our summer tasting night is on Friday, August 27. We'll open six cheeses and tell you who makes each one.
+Our [event] is on [day and date]. [One sentence about what guests will do.]
 
-There are 24 seats. You can book from today, and we're announcing it on Instagram on Friday, so you've got two days before anyone else.
+There are [number] seats. You can book from today, and we'll announce the event on [network] on [day], two days from now.
 
-Theo
+**[Book a seat]**
+
+[Your name]
+[Business name]
 :::
 
-Two days' head start costs Theo nothing, and it's a better reason to join an email list than "stay up to date". It also gives Ana something honest to post next time: people on the list hear first.
+Early access gives people a clear reason to join your email list, and it doesn't cost anything to offer.
 
-### 4. The email helps the guests, and the posts fill the last seats
+### 4. Inform guests by email and fill the last seats with posts
 
-By the final week you're talking to two groups. Some people have a seat and want to know where to park. Others haven't booked and might still come. The "Who sees it" column is what stops you from sending both groups the same thing.
+In the final week, you're writing to two groups. Some people have booked and need practical details. Others haven't booked and may still come. The "Who sees it" column keeps the two messages separate.
 
 :::board
 title: Two messages in the last two days
-columns: Who | What they get | Channel
+columns: Who | What they receive | Channel
 People with a seat | Parking, timing and what to expect | Email, Aug 25
 Followers | [Number] seats left for tomorrow | facebook: Facebook, Aug 26
-The rest of the list | Nothing more, they heard on Aug 18 | No email
+The rest of the list | Nothing more, they were told on Aug 18 | No email
 :::
 
-"Last few seats" feels very different when you've already paid for one. You start to wonder if your booking went through.
+If people who have already booked receive a "last seats" message, they may think their booking didn't go through.
 
-## How to fill in your own content calendar
+## How to fill in your content calendar
 
-Give it about an hour the first time, and do it in this order:
+Allow about an hour the first time, and follow these steps in order.
 
-1. **Say what the month is for.** One line above the table. Theo's is "24 seats by August 27."
-2. **Put the emails in first.** One a week is comfortable for most small businesses, and those four dates give the month its shape.
-3. **Give each email an idea.** Two of them can work toward the goal, and two can just be useful or fun. If you're stuck, we've got [50 newsletter ideas](/blog/newsletter-ideas).
-4. **Add two or three posts to each idea.** One goes the day before or after the email. Another takes a different angle later in the week.
-5. **Look for clashes.** More on this in a second.
-6. **Put a name on every row, then stop.** The last two weeks can stay at "Idea". You'll write them better when they're closer.
+:::steps
+title: Planning a month of emails and posts
+flag | Set the goal | One line above the table
+mail | Add the emails | One a week
+chat | Add the posts | Two or three for each topic
+search | Check for conflicts | Read the next steps together
+users | Assign owners | One name on every row
+:::
 
-Step 5 is the one people skip, because by then the sheet looks finished. Read down the "Next step" column on its own. You're looking for two requests on one day, or a week where every row wants something.
+1. **Set the goal for the month.** Write it in one line above the table. For the sample shop, it's "24 seats by August 27."
+2. **Add the emails.** One a week is a comfortable pace for most small businesses.
+3. **Give each email a topic.** Two can support the goal, and two can share useful information. If you need ideas, see our [newsletter ideas](/blog/newsletter-ideas).
+4. **Add two or three posts for each topic.** Schedule one the day before or after the email, and another later in the week with a different angle.
+5. **Check for conflicts.** Read the "Next step" column from top to bottom. Look for two requests on the same day, or a week in which every message asks for something.
+6. **Assign an owner to every row.** The last two weeks can stay at "Idea" until they're closer.
 
-Tolland Road had one. In the first version, the tasting night email and the office platters post were both on August 18, one asking for a booking and the other for a price request. The tasting night had a date to meet and the platters didn't, so Theo moved the platters to the 24th. It took ten seconds. Finding out afterward takes longer.
+Don't skip step 5. In the first version of the sample calendar, the tasting night email and the office platters post were both planned for August 18. One asked for a booking and the other for a price request. The tasting night had a fixed date, so the platters post moved to August 24.
 
-If you don't send emails yet, all of this is more sheet than you need. Our [social media content calendar](/blog/social-media-content-calendar) is a posts-only version, with a fabric shop's July filled in.
+If you don't send emails yet, use our [social media content calendar](/blog/social-media-content-calendar) instead. It's a simpler template for posts only.
 
-## What to do with the calendar at the end of the month
+## How to review your content calendar at the end of the month
 
-This is where the Idea column earns its place. Sort by it, add up the results, and you've got a very short report:
+Sort the sheet by topic and add up the results. Here is the sample shop's August:
 
-| Idea | The email brought | The posts brought | Next month |
+| Topic | Results from email | Results from posts | Plan for next month |
 |---|---|---|---|
 | Picnic boxes | 23 orders | 58 saves, 31 comments | Repeat for the holiday weekend |
-| Storing cheese | 12 replies | 74 saves, 19 comments | Turn the replies into a counter card |
-| Tasting night | 17 seats | 7 seats | Same order, two days' head start |
+| Storing cheese | 12 replies | 74 saves, 19 comments | Turn the replies into a printed guide for the shop |
+| Tasting night | 17 seats | 7 seats | Tell subscribers two days early again |
 | Office platters | No email | 3 requests | Try an email to past business customers |
 
-All 24 seats went, and 17 of them came from the email. If Ana had been judged on those seven, she'd have had a bad month. But one of her posts handed Theo the topic for a whole email, so I'd let the two of them share the credit.
+All 24 seats were filled, and 17 of them came from the email. The posts still contributed, because the question on Facebook supplied the topic for a complete email.
 
-Then look at the odd ones. Storing cheese didn't sell a thing, and it got the most saves of anything in August plus 12 real conversations. It stays. Office platters limped along with three requests and never had an email behind it, which could be the reason.
+The other topics also lead to a decision:
 
-Fill in the last column while you're there. A results column that doesn't change next month's plan is just a diary.
+- **Storing cheese** didn't produce any sales, but it had the most saves of the month and 12 replies. The shop will keep it.
+- **Office platters** received 3 requests without an email. The next step is to test one.
 
-## When a content calendar spreadsheet isn't enough
+Fill in the last column during the review. The results are only useful if they change what you plan next.
 
-A spreadsheet can last a small team for years. It won't send anything, so you'll need two more tools next to it, and at this size both can be free. We read these limits on December 22, 2026:
+## When to move from a spreadsheet to a tool
 
-- **[EmailOctopus](https://emailoctopus.com/pricing)** has a free plan for up to 2,500 subscribers and 10,000 emails a month, with one user and EmailOctopus branding.
-- **[Buffer](https://buffer.com/pricing)** has one for three social accounts and one user, with ten posts waiting on each.
+A spreadsheet can work for a small team for a long time, but it can't send or publish anything. You'll need an email tool and a social media scheduler next to it. Both can be free at this size. We read these limits on December 22, 2026:
 
-Tolland Road fits in both. Four emails to 1,600 people is 6,400 at the very most, and it uses three networks. The catch is the "one user" part: Ana would end up scheduling Theo's LinkedIn posts, and he'd be asking her about them every Friday.
+- **[EmailOctopus](https://emailoctopus.com/pricing):** the free plan covers up to 2,500 subscribers and 10,000 emails a month, with one user and EmailOctopus branding.
+- **[Buffer](https://buffer.com/pricing):** the free plan covers three social accounts and one user, with ten scheduled posts for each account.
 
-If that's you, take the $0 and be happy. I'd stay there until dates start moving.
+The sample shop fits within both. Four emails to 1,600 people is 6,400 emails at most, and it uses three networks. The main limit is that each free plan has one user, so one person has to schedule everything.
 
-Say the cheesemaker can't come on the 27th and the tasting slips a week. Theo changes the sheet. Then the email tool. Then he asks Ana to change the scheduler, and she does, except for one post on Thursday. Now four people are standing outside a dark shop with a bottle of wine.
+The setup becomes harder to manage when dates change. If the tasting night moves by a week, someone has to update the sheet, the email tool and the scheduler. If they miss one post, customers will come on the wrong day.
 
-That's the job we built [Claritia](/platform/campaigns) for. You type "fill 24 seats at our tasting night on August 27", and it drafts the emails, the posts and a sign-up form, each with a date, on one calendar. Theo and Ana change what they don't like and approve the rest, and it all goes out from there. If the date moves, you're fixing it in one place.
+### How Claritia handles this
+
+[Claritia](/platform/campaigns) is our agentic marketing platform. It keeps the emails, posts and forms for a campaign on one calendar:
+
+1. **Describe the goal.** For example: "Fill 24 seats at our tasting night on August 27."
+2. **Review the plan.** Claritia drafts the emails, the posts and a sign-up form, and gives each one a date.
+3. **Edit and approve.** Your team changes what it needs to. Emails and posts wait for your approval before they go out.
 
 ![One week in Claritia with emails, a form and social posts side by side on the same calendar](/assets/blog/ui/ui-campaigns-calendar.webp)
 
-Growth is $49 a month, or $39 billed yearly, with 10,000 emails, five social accounts and as many teammates as you like. That's a lot more than nothing. So it only makes sense if you send and post every week and more than one of you is doing it.
+The Growth plan is [$49 a month](/pricing), or $39 a month billed yearly. It includes 10,000 emails, five social accounts and unlimited teammates. It's worth the cost if you send emails and publish posts every week and more than one person is involved. For a smaller schedule, the free tools above are enough.
 
-It posts to LinkedIn, Instagram, X and Facebook. If your customers are on TikTok or Pinterest, keep the sheet and use Buffer.
+Claritia posts to LinkedIn, Instagram, X and Facebook. If your customers are on TikTok or Pinterest, keep the spreadsheet and use Buffer. You can also compare other options in our guide to [marketing calendar software](/blog/marketing-calendar-software).
 
-There are other tools in between, and we've compared seven of them in our guide to [marketing calendar software](/blog/marketing-calendar-software).
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** with your goal for next month, and see the emails and posts laid out before you decide. There's no card to enter.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** with your goal for next month, and review the emails and posts it plans. You don't need to enter a card.
 
 ## Conclusion
 
-Paste the blank table into a sheet and fill in two rows. The first is your next email: date, subject line, one next step. The second is a post for the day after, using a line from that email.
+A shared content calendar helps a small team avoid conflicting messages and get more use from each idea. Copy the blank template, set one goal for the month and add your emails first. Then add two or three posts for each topic.
 
-Then turn the screen around and show it to whoever else posts for you. If one of you says "wait, we're closed that day", the template has already paid for itself.
+Before you publish anything, ask everyone who writes emails or posts to read the full calendar. They can point out wrong dates and repeated requests while there's still time to fix them.
 
 ## FAQs about content calendar templates
 
 ### What should a marketing content calendar template include?
 
-The date, the channel, the idea, the first line, one next step and a name. Add who receives it if you send email, and a status as soon as two people share the sheet.
+It should include the date, the channel, the topic, the first line, one next step and an owner. Add who receives the message if you send email, and a status when two or more people share the sheet.
 
 ### Do you need separate content calendars for email and social media?
 
-Most small teams don't. With one, you can see when the two are helping each other and when they're getting in each other's way. Separate calendars start to make sense when different teams run each channel.
+Most small teams don't. One calendar shows how the two channels support each other and where they conflict. Separate calendars make sense when different teams manage each channel.
 
 ### Is the content calendar template free to use?
 
-Yes. Copy both tables and change whatever you like. They work in Google Sheets, Excel, Notion or anything else with rows.
+Yes. You can copy both tables and change them. They work in Google Sheets, Excel, Notion and other tools that use rows.
 
 ### How many emails and posts should a content calendar have each month?
 
-Four emails and eight to twelve posts is a good size for a small business. If that looks heavy, halve it. Two emails that go out beat four that are still at "Idea".
+Four emails and eight to twelve posts is a good amount for a small business. If that's too much, start with half and add more when the schedule is easy to keep.
 
 ### Should emails and social posts go out on the same day?
 
-They can, if they say different things. I'd leave a day between them, because the people who follow you in both places then get two messages and not the same one twice.
+They can, if they say different things. Leaving a day between them is usually better, because people who follow you on both channels then hear from you twice in the week instead of twice in one day.
