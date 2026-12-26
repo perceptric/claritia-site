@@ -10,23 +10,27 @@ name: Tally
 date: 2027-04-20
 ---
 
-Tally is free for as many forms and answers as you like, within fair use. Pro costs $29 a month if you pay monthly, or $24 a month if you pay for a year, and Business costs $89 or $74.
+Tally is an online form builder that works like a text document. The free plan lets you create as many forms and collect as many answers as you like, within a fair use policy. There are two paid plans. Pro costs $29 a month, or $24 a month if you pay for a year at once, and Business costs $89, or $74 on yearly billing.
 
-You'll often see "$24 a month" quoted by itself. That's the yearly rate, so expect $29 on your card if you'd like the freedom to stop whenever you want. The bigger question is whether you need to pay at all, and for a lot of people the honest answer is no.
+Most form builders charge more as you collect more answers. Tally doesn't, so its price is simple to look up. The harder question is whether you need to pay it. The free plan covers most of what a small business asks of a form, and the features on the paid plans are ones you may never need, or may need from the first day.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** if you like your Tally forms and wish each answer got a proper reply. You can keep the forms and connect them.
+This guide explains what each plan costs, what you get for free, and how to tell when an upgrade is worth the money. It also looks at the cost that people tend to forget, which is the email tool they connect to their form.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form and the emails that follow it in one place.
 
 ## Key takeaways
 
-- Free includes logic, calculations, signatures, Stripe payments, webhooks and a Google Sheets connection.
-- Pro takes Tally's name off your forms. It also adds teammates, your own web address, partial submissions and emails to the people who answer.
-- Business is for stricter data rules. It adds automatic deletion, email checks and a longer version history.
-- Tally doesn't charge by the answer, so your price stays the same at 50 answers or 5,000.
-- The cost that grows is usually the email tool you connect to it.
+- The free plan includes unlimited forms and answers, logic, calculations, signatures, Stripe payments, webhooks and a Google Sheets connection.
+- Pro removes Tally's name from your forms. It also adds teammates, your own web address, partial submissions and emails to the people who answer.
+- Business is for companies with stricter data rules. It adds automatic deletion, email verification and a longer version history.
+- Tally charges for features and not for answers, so the price is the same at 50 answers a month and at 5,000.
+- If you email the people who fill in your form, the email tool usually costs more than Tally as your list grows.
 
-Everything below comes from [Tally's pricing page](https://tally.so/pricing), read on December 22, 2026.
+The prices and features in this guide come from [Tally's pricing page](https://tally.so/pricing), and we read it on December 22, 2026.
 
 ## How much does Tally cost?
+
+Tally has three plans, and each paid plan has two prices. The lower price is the one you'll see quoted most often, and it only applies when you pay for twelve months in advance:
 
 | Plan | Paid monthly | Paid yearly | A full year, yearly rate |
 |---|---|---|---|
@@ -34,11 +38,19 @@ Everything below comes from [Tally's pricing page](https://tally.so/pricing), re
 | Pro | $29 a month | $24 a month | $288 |
 | Business | $89 a month | $74 a month | $888 |
 
-Tally describes the yearly deal as two months off. On Pro you'd save $60 over twelve months ($348 against $288), and on Business you'd save $180 ($1,068 against $888).
+If you read that Pro costs $24 and then see $29 on your card, this is the reason. Both numbers are correct, and they belong to different ways of paying.
 
-There's no charge per person. Pro includes unlimited team members, so a team of ten pays the same $29 as a team of two.
+Tally describes the yearly price as two months free. On Pro, twelve monthly payments come to $348, so paying $288 at once saves $60. On Business, the saving is $180, because twelve monthly payments come to $1,068.
+
+The saving depends on how long you keep the plan. Ten months of Pro at $29 cost $290, which is almost exactly the price of a full year. If you expect to use Pro for at least ten months, the yearly price is the better one. If you need it for a single event or a seasonal campaign, pay by the month and stop when it's over.
+
+The number of people on your team doesn't change the price either. Pro includes unlimited team members, so a team of ten pays the same $29 as a team of two. This matters when you compare Tally with tools that charge for each seat, because there the bill grows every time a colleague needs to log in.
+
+[![Tally's homepage, with its document-style form builder](/assets/blog/tools/tally.webp)](https://tally.so/)
 
 ## What the Tally free plan includes
+
+Because Tally charges for features, the plan you need depends on what your form has to do. This table shows where each feature starts:
 
 | Feature | Free | Pro | Business |
 |---|---|---|---|
@@ -58,13 +70,31 @@ There's no charge per person. Pro includes unlimited team members, so a team of 
 | Version history | Not listed | 30 days | 90 days |
 | Automatic deletion, email verification | No | No | Yes |
 
-**Answer piping** means repeating something the person already told you, such as their first name, in a later question. **Partial submissions** are the answers from people who started and didn't finish.
+Two terms in the table need an explanation. **Answer piping** means repeating something the person already told you in a later question, so a form can ask "What size cake would you like, Maria?" after it has asked for a name. **Partial submissions** are the answers of people who started the form and left before they sent it.
 
-[![Tally's homepage, with its document-style form builder](/assets/blog/tools/tally.webp)](https://tally.so/)
+There is a pattern in how the features are divided. The free plan has almost everything the form itself needs: questions, rules, payments and a way to pass the answers on. The paid plans add what a business needs around the form, such as its own branding, its own team, and information about the people who didn't finish.
+
+An example makes this easier to see. We'll use a small bakery through the rest of this guide, with illustrative details. It wants a form for custom cake orders, and it writes down everything the form has to do:
+
+:::board
+title: What the bakery's cake order form needs
+columns: The form should | Tally plan
+Ask for the size, flavor and date | +Free
+Show the address question for deliveries only | +Free
+Add up the price and take a deposit through Stripe | +Free
+Put each order in a Google Sheet | +Free
+Email the customer a confirmation | -Pro
+Let a second person edit the form | -Pro
+pop: check | Four of six are free | The other two have workarounds
+:::
+
+The bakery could publish this form today without paying. It would miss two things, a confirmation email and a second person who can edit the form. Whether they're worth $29 a month depends on how well the bakery can manage without them, and that is the subject of the next section.
+
+The free plan has one condition that Tally doesn't put a number on. Unlimited answers are covered by a fair use policy, and the pricing page doesn't say where fair use ends. A bakery with a few hundred orders a month has no reason to think about it. If you expect tens of thousands of answers, describe your plans to Tally before you launch.
 
 ## When to upgrade to Tally Pro
 
-Each reason to buy Pro has a workaround. Some of them are good enough to live with for years, and others will convince you that $29 is money well spent.
+Nearly every feature on Pro has a free workaround. The workaround is enough for some businesses and a daily annoyance for others, so it's a good idea to try it first and let the experience decide. This table shows what to try and when to stop:
 
 | You want | Try this first | Upgrade when |
 |---|---|---|
@@ -75,23 +105,29 @@ Each reason to buy Pro has a workaround. Some of them are good enough to live wi
 | To know which ad worked | A different form for each ad | You run more than three or four ads |
 | No Tally name on the form | There isn't one | A client or your boss notices |
 
-The last row is the one that moves most businesses, and it's a fair reason. Tally gives a great deal away, so asking for its name on the form in return seems reasonable too.
+Take the confirmation email first, because it's the one most businesses miss. When someone sends a form, they want to know that it arrived and what happens next. A thank-you page can say both: "We have your order. We'll confirm the date by tomorrow at 5 pm." For many customers that's enough. The weakness is that the page is gone as soon as they close it, and a day later they have nothing to look back at. If customers begin to call and ask whether you received their order, the page isn't doing its job, and the time you spend on those calls is worth more than $29.
 
-## Who needs the Tally Business plan
+Sharing answers works in a similar way. The bakery's owner and her assistant can both read the orders in a Google Sheet, so they don't need a shared workspace in Tally to do their work. That changes when the assistant also needs to change a price or close the form for the holidays. Until then, the free plan is fine for two people.
 
-Probably not, unless someone has handed you a data policy. The step from Pro is $60 a month on monthly billing, and three things come with it:
+The question of who gave up is a little different. Partial submissions show you where people leave, but on a long form you can already guess the reason, which is the length. So shorten the form first. If it's short, plenty of people open it, and many still don't finish, then you have a problem you can't solve by guessing, and the data on Pro helps you find it.
 
-- Answers can be deleted automatically after a set time, which helps when you've promised not to keep them.
-- People can be asked to confirm their email address, so typos and made-up addresses drop out.
-- You can go back to a version of your form from up to 90 days ago.
+The last row has no workaround, and it's the reason many businesses upgrade. On the free plan, Tally's name stays on every form. For a club or a side project this rarely matters. For a company that sends its form to clients, it can look as if the business is using a free tool, and the only way to remove the name is to pay.
 
-If only the email check appeals to you, look at what your email tool does already. Many can ask new subscribers to confirm.
+## Who needs the Tally Business plan?
+
+Most small businesses don't need it. Business costs $60 a month more than Pro on monthly billing, and what it adds is mainly about how long you keep people's data and how sure you are that it's correct:
+
+- **Automatic deletion.** Answers can be deleted after a set time. This helps when your privacy policy or a client's contract says that you won't keep them, because nobody has to remember to do it.
+- **Email verification.** People can be asked to confirm their address, so typing mistakes and invented addresses don't reach your list.
+- **90 days of version history.** You can go back to an earlier version of a form from the last 90 days. Pro keeps 30 days.
+
+If somebody has given you a written data policy to follow, read it next to this list, since the first point may be a requirement. If only the second point interests you, check the email tool you already use before you pay for Business. Many of them can ask new subscribers to confirm their address, which solves the same problem.
 
 ## Cost of Tally and an email tool together
 
-Tally's own price doesn't move with size, so a table of Tally prices would be the shortest one on this site. What does change is everything around it. If you collect sign-ups and then email those people, you'll have a second bill.
+So far we've looked at the form by itself. Many businesses use a form to start a relationship, however, and that continues by email. The bakery has a cake order form and a newsletter sign-up form. Everyone who fills in the second one expects to receive a newsletter, and Tally's plans don't list a newsletter tool. The bakery therefore needs a separate email tool, and those often charge by the size of the list.
 
-Suppose a bakery uses Tally for its cake orders and its newsletter sign-up, and pays MailerLite to send a weekly email. Here's that pair next to Claritia, which does [the forms](/platform/forms) and the emails, at four emails a month to everyone.
+Suppose it uses MailerLite and writes to everyone once a week, which is about four times a month. We compared Tally Pro and MailerLite together with Claritia, our own product, which includes [forms](/platform/forms) and email in the same plan:
 
 :::chart
 title: Forms plus a weekly email, each month, billed monthly
@@ -102,11 +138,13 @@ series: Tally Pro and MailerLite | Claritia
 10,000 people: 118 | 79
 :::
 
-Tally Pro is $29. MailerLite Comfort is $19, $49 and $89. Claritia is Growth with extra email packs, and includes 2,000 form answers a month. Read on December 22, 2026.
+In every one of these totals, Tally Pro is the same $29. The rest is MailerLite's Comfort plan, which costs $19 at 1,000 people, $49 at 5,000 and $89 at 10,000. Claritia's price is the Growth plan with extra email packs where they're needed, and it includes 2,000 form answers a month. All of these prices are from December 22, 2026.
 
-At 1,000 people it's a tie. The pair costs $19 more at 5,000 and $39 more at 10,000. If you're happy on Tally Free, take $29 off the first bar each time. Then the pair is far cheaper at 1,000 people, $10 cheaper at 5,000 and $10 dearer at 10,000.
+At 1,000 people, the two options cost practically the same. At 5,000 the pair costs $19 more than Claritia, and at 10,000 it costs $39 more. The difference comes from the email side, because MailerLite charges for the size of the list and Claritia charges for the emails that go out.
 
-And if you don't send emails at all? Then compare the forms alone, where Tally wins easily.
+The result changes if the bakery stays on Tally's free plan, because then its only bill is MailerLite's. That costs $30 less than Claritia at 1,000 people and $10 less at 5,000. At 10,000 people it costs $10 more. For a small list, the free form and a separate email tool are the cheaper choice, as long as you don't need anything from Pro.
+
+If you don't send emails at all, compare the forms alone:
 
 | Form answers a month | Tally Free | Tally Pro | Claritia |
 |---|---|---|---|
@@ -114,54 +152,54 @@ And if you don't send emails at all? Then compare the forms alone, where Tally w
 | 5,000 | $0 | $29 | $149 (Pro) |
 | 20,000 | $0 | $29 | $399 (Scale) |
 
-We can't recommend paying us for forms by themselves at those volumes. Tally's fair use policy applies to the bottom row, so tell them about your plans before a very large launch.
+Tally is cheaper in every row, and the gap grows with the number of answers. We don't recommend Claritia for a business that only needs a form. It becomes a reasonable choice when the emails after the form are part of the work.
 
 ## How to connect Tally to Claritia for follow-up emails
 
-You don't have to choose one or the other. [Claritia connects to Tally](/integrations/tally) from Growth, at $49 a month or $39 billed yearly. Your form stays exactly where it is, and each answer also arrives in Claritia as a contact who can get a series of emails.
+You don't have to replace Tally to add follow-up emails. [Claritia connects to Tally](/integrations/tally) from the Growth plan, which costs $49 a month, or $39 on yearly billing. Your form stays where it is, with the same link and the same design. Each new answer also arrives in Claritia, where the person becomes a contact who can receive a series of emails.
 
-Setting it up takes three steps:
+The connection uses a webhook, which is a web address that receives each answer at the moment it's sent. Tally includes webhooks on the free plan, so you don't need Pro for this. There are three steps:
 
-1. In Claritia, open Apps, add Tally and copy the webhook address. A webhook is a web address that receives each new answer the moment it's sent.
-2. In Tally, open your form's integrations, add a webhook and paste the address. Webhooks are free there.
-3. Send a test answer and check that it arrives.
+1. **Copy the address from Claritia.** Open Apps, add Tally, and copy the webhook address you see there.
+2. **Paste it into Tally.** Open your form's integrations, add a webhook and paste the address.
+3. **Send a test answer.** Fill in the form yourself and check that you appear as a contact in Claritia.
 
-From there you might thank a cake customer straight away, ask for a photo of the party a week later, and add them to the list that hears about your seasonal menu.
+After that, you decide what each person receives. The bakery could thank a customer as soon as the cake order comes in, ask for a photo of the party a week later, and then add the customer to the list that hears about the seasonal menu. You write or approve these emails once, and every new order starts the same series:
 
 ![A workflow of three emails with a two-day wait, starting with a new customer](/assets/blog/ui/ui-email-workflow.webp)
 
-It isn't for everyone. There's no free plan after the 30-day trial, and one confirmation email per form is something Tally Pro handles by itself for less.
+This isn't worth paying for in every case. Claritia has a 30-day trial and no free plan after it, and connecting other tools starts when you choose a paid plan. If all you want is one confirmation email for each form, Tally Pro sends that for $29 a month and you don't need a second tool.
 
 ## FAQs about Tally pricing
 
 ### Is Tally free forever?
 
-Tally says so. The free plan has no end date, and unlimited forms and answers are covered by a fair use policy. The pricing page doesn't put numbers on that policy, so read it if you expect huge volumes.
+Yes, according to Tally. The free plan has no end date, and it includes unlimited forms and answers under a fair use policy. The policy's limits aren't on the pricing page, so ask Tally about them if you expect very large numbers.
 
 ### How much does Tally Pro cost per month?
 
-Both are right. It's $29 when you pay month by month, and it works out to $24 a month when you pay $288 for the year.
+It costs $29 when you pay month by month. If you pay $288 for the year in advance, it works out at $24 a month.
 
 ### Does Tally take a cut of payments?
 
-No. It says there are no extra fees on top of what Stripe charges you.
+No. Tally says it adds no fees of its own to payments. You still pay the normal Stripe fees.
 
 ### Can several people use one Tally account?
 
-Shared workspaces with unlimited members are part of Pro. If free seats matter more than anything else, look at Fillout. It has them on every plan, and our [Fillout pricing guide](/blog/fillout-pricing) covers the limits.
+They can on Pro, which includes shared workspaces with unlimited members. If you need several people and can't pay, look at Fillout, which includes free seats on every plan. Our [Fillout pricing guide](/blog/fillout-pricing) explains its limits.
 
 ### Is Tally cheaper than Typeform?
 
-Yes, by some distance. Typeform's lowest paid plan is $39 a month, or $28 billed yearly, and it includes 100 responses a month. Our [Typeform pricing guide](/blog/typeform-pricing) has the rest.
+Yes. The lowest paid plan at Typeform is $39 a month, or $28 billed yearly, and it includes 100 responses a month. Tally's free plan has no monthly number. You can compare the plans in detail in our [Typeform pricing guide](/blog/typeform-pricing).
 
 ### Does Tally work with HubSpot?
 
-It isn't named on the pages we read. You could connect the two through Zapier or Make, which both work on Tally's free plan.
+The Tally pages we read don't mention a HubSpot connection. You could link the two through Zapier or Make, and both of those work with Tally's free plan.
 
 ## Get started with Claritia
 
-If you haven't used Tally yet, open it and build the form you need today on the free plan. Leave the upgrade alone until something in the workaround table starts to annoy you. When it does, pay for one month at $29 before you commit to a year.
+If you haven't used Tally before, start on the free plan and build the form you need today. Try the workarounds in this guide when you notice that something is missing. If one of them costs you time every week, pay for a single month of Pro at $29 and see whether it helps, and only then decide about a full year.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** once your form is busy and the replies are eating your evenings. The trial is 30 days and doesn't ask for a card.
+It's also worth counting what happens after the form. If people wait for a reply because nobody has time to write it, a better form plan won't change that, and a series of emails will.
 
-It's rare to find a free plan this generous, so enjoy it for as long as it fits.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days to write the reply your customers get after they fill in a form. You don't need a card.
