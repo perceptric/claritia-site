@@ -1,297 +1,316 @@
 ---
 title: B2B Email Marketing: What to Send at Each Stage (2027)
-description: What to send B2B buyers from first interest to renewal, with a stage-by-stage table, five emails to copy and a one-page note they can forward to Finance.
+description: Learn what to email B2B buyers from first interest to renewal. Includes a table of the six buying stages, 5 templates to copy and a one-page summary for Finance.
 category: Email
 kind: logic
 date: 2027-06-14
 ---
 
-The most important email in your deal is one you'll never see. Your contact forwards your quote to somebody in Finance, adds "thoughts?", and goes to lunch.
+B2B email marketing is the use of email to win and keep customers that are companies. It covers the whole buying process, from a monthly newsletter for people who aren't looking yet to the renewal notice for a customer who signed last year.
 
-The answer comes back in one line. "What does this cost in year three?" She doesn't know. She could ask you, but she has eleven other things to do today, so the question sits there. By Friday it's under forty newer emails, and you're wondering why she went quiet.
+The main difficulty is that the person who reads your emails usually can't approve the purchase alone. They have to explain it to Finance, IT and their own manager, often without the information those people ask for. The deal then slows down, and the sales team can't see why.
 
-That's what makes B2B email different. The person reading it likes you already. She just can't say yes by herself, so your emails have to work on people who aren't on your list.
+This guide explains what to send at each stage of a B2B decision so your contact has that information when they need it. It includes 5 email templates, the signals that tell sales when to call, and a way to connect your emails to your CRM.
 
-This guide goes through the six stages of a long decision, with something to send in each. Our example is a made-up company called Copperline Access, which puts key-card doors in office buildings. Ulrich does the selling, and a deal takes him about seven months.
+## Key takeaways
 
-:::answer
-B2B email marketing works when each email helps your contact explain you to someone else. Send one useful email a month to people who aren't looking yet, be open about price and drawbacks once they compare, and write the page they'll need for Finance. When a salesperson opens a deal, stop the promotions.
+- Send one useful email a month to people who aren't looking to buy. Increase that to every two weeks once they start comparing options.
+- Find out early who else has to agree to the purchase, and prepare answers for each of them.
+- Share a price range and explain who your product doesn't suit. Buyers who are comparing options look for both.
+- Write a one-page summary that your contact can forward to Finance and IT.
+- Stop promotional emails to a contact as soon as a salesperson opens a deal with them.
 
-- Ask early who else has to agree.
-- Say who shouldn't buy from you. It saves both of you months.
-- You don't need lead scores to start. A click on your prices is reason enough to call.
-:::
+## Who is involved in a B2B purchase?
 
-## Who reads your B2B emails?
+One person may be on your email list, but several people influence the decision. Each of them has a different concern.
 
-One person reads them. Then she goes into a meeting and repeats what she remembers.
+We'll use one example throughout this guide: a sample company that installs key-card door systems in office buildings. A typical deal takes seven months. Their contact is a facilities manager with six offices, and these are the people she has to convince:
 
-At the company Ulrich hopes to win, that person is Martina. She runs facilities for six offices, and she's fed up with keys. Here's who she has to convince:
-
-| Person | What worries them | What would help |
+| Person | Main concern | What helps them decide |
 |---|---|---|
-| **Martina, facilities** | Getting the blame if it goes wrong | A visit to a building like hers |
-| **Devon, finance** | A price that grows after signing | Every cost over three years, on one page |
-| **Aisha, IT** | One more system to look after | Straight answers on logins, updates and data |
-| **The six office managers** | A day of drilling | An hour-by-hour plan for that day |
+| **Facilities manager** (your contact) | Being responsible if the project goes wrong | A visit to a similar building |
+| **Finance** | Costs that increase after signing | Every cost over three years, on one page |
+| **IT** | Another system to maintain | Clear answers about logins, updates and data |
+| **Office managers** | Disruption during installation | An hour-by-hour plan for the day |
 
-Notice that nobody in that table is worried about the card reader. You could write a gorgeous email about the card reader, and it wouldn't move any of them.
+None of these concerns are about the card reader itself. An email that only describes product features doesn't help your contact answer her colleagues.
 
-You may only ever have Martina's address, and that's fine. Ask her one thing early on: "Who else will want to see this?" You'll find out how the decision gets made, and you'll have a second name if she takes another job in month five. Over seven months, people do.
+To find out who is involved, ask your contact early on: "Who else will want to see this?" The answer shows you how the company makes decisions. It also gives you a second contact if the first one changes jobs before the deal closes.
 
 ## The six stages of a B2B decision
 
-| Stage | What they're thinking | What to send | How often |
+Most B2B purchases go through these six stages:
+
+| Stage | What the buyer is thinking | What to send | How often |
 |---|---|---|---|
-| 1. Not looking | "Our keys are a bit of a mess" | One useful story | Monthly |
-| 2. Noticing | "How bad is it, really?" | A way to check for themselves | 3 emails in 2 weeks |
-| 3. Comparing | "What's the catch?" | Who you suit, who you don't, a price range | Every 2 weeks |
-| 4. Convincing others | "How do I explain this to Devon?" | A page to forward | When there's a meeting |
-| 5. On hold | "Next year, maybe" | A polite goodbye with a date on it | Once a quarter at most |
-| 6. Signed | "Did we choose well?" | What happens next | On set dates |
+| 1. Not looking | "Our current setup works well enough" | One useful article or story | Monthly |
+| 2. Noticing a problem | "How serious is this?" | A checklist or self-assessment | 3 emails in 2 weeks |
+| 3. Comparing options | "What are the drawbacks?" | Who you suit, who you don't, and a price range | Every 2 weeks |
+| 4. Convincing others | "How do I explain this to Finance?" | A one-page summary to forward | Before each meeting |
+| 5. On hold | "Maybe next year" | A closing email with a date to check in | Once a quarter at most |
+| 6. Signed | "Did we make the right choice?" | The next steps and dates | On set dates |
 
-Marketing usually looks after the first three. From stage 4 it's sales, and the emails should come from a person who can answer them.
+Marketing usually handles the first three stages. From stage 4, the emails should come from a salesperson who can answer questions.
 
-People also move backward. A budget freezes, and somebody who was a week from signing is back at "next year, maybe." Send what fits where they are today, even if your chart said they'd be further along.
+Buyers can also move backward. If a budget is frozen, a company that was a week from signing may return to stage 5. Choose your emails based on where the buyer is now.
 
-## B2B emails for each stage
+## What to send at each stage
 
-### Stage 1: Keep in touch with people who aren't looking
+### Stage 1: Not looking
 
-Most of your list is here, and most of it will stay here for a good while. You're writing so that on the day a master key goes missing, yours is the name they think of.
+Most of your list is at this stage, and many of them will stay there for months. The goal is to be the company they think of when the problem becomes urgent.
 
-So write about things that go wrong at work. A locksmith's bill and what caused it. The door that everybody props open with a fire extinguisher. A question a customer asked last week. Your new office can wait, unless the reader has to find it.
+Write about problems your readers deal with at work. For the door system company, good topics include:
 
-### Stage 2: Help new leads measure the problem
+- What a lost master key costs, and how it usually happens
+- How to handle doors that employees prop open
+- A question that a customer asked recently, with the full answer
 
-Someone who downloads your checklist has noticed something. They haven't told their boss yet, because they'd like to know whether it's serious or whether they're just annoyed.
+Leave out company news, such as a new office, unless it changes something for the reader.
 
-:::copy The checklist they asked for
-**Subject:** Your door check, best done at 5:55
+### Stage 2: Noticing a problem
 
-Hi Martina,
+Someone who downloads a checklist or guide has noticed a problem but doesn't know how serious it is. Help them measure it before you talk about your product.
 
-Here's the door check: [link]
+:::copy Checklist delivery
+**Subject:** Your [topic] checklist
 
-It has nine questions, and it works best on foot. Start at the loading dock at five to six, when everyone's leaving, and write down which doors are being held open.
+Hi [First name],
 
-If they're all shut and you know who has every key, you're in good shape and you don't need us.
+Here is the checklist you asked for: [link]
 
-If not, take a few photos. They'll explain it to your colleagues faster than our brochure would.
+It has [number] questions and takes about [number] minutes. For the best results, complete it [when and where to do it].
 
-Ulrich
-Copperline Access
+If you can answer yes to every question, your current setup is working well and you don't need to change anything.
+
+If several answers are no, make a note of them or take photos. They will help you explain the problem to your colleagues.
+
+[Your name]
+[Company]
 :::
 
-"You don't need us" is a strange thing to put in a marketing email, and it's the line that gets the next one opened. A checklist where every answer leads to "call sales" isn't really a checklist.
+The checklist should have a result that doesn't lead to a sale. If every answer ends with "contact us", readers won't trust the next one.
 
-Two more emails follow: what other people found on the same walk, around day 7, and a short story from one building on day 14. Leave the sales call out of all three. She's still counting doors.
+Follow up with two more emails:
 
-### Stage 3: Be honest with people who are comparing
+- **Day 7:** what other companies commonly find when they complete the checklist.
+- **Day 14:** a short story about how one customer handled the problem.
 
-By now Martina has three tabs open, and each company says it's secure, simple and trusted. The two things she can't find on any of the sites are the price and the catch. If you hand her both, you've saved her two phone calls and an afternoon.
+Don't ask for a sales call in any of the three. The reader is still working out whether they have a problem worth solving.
 
-:::copy When you shouldn't buy from us
-**Subject:** When you shouldn't buy from us
+### Stage 3: Comparing options
 
-Hi Martina,
+At this stage, buyers have two or three companies on their list. Most vendor websites describe the benefits in similar terms, and few of them state the price or the limits. An email that gives both saves the buyer time.
 
-I expect you're looking at two or three companies, so here's how to tell if we belong on your list.
+:::copy Who we're a good fit for
+**Subject:** Is [product] right for your company?
 
-We're a good fit if you have between 3 and 40 buildings and want one person to manage every door.
+Hi [First name],
 
-We're a poor fit if you have a single small office. A good locksmith and a key safe will cost you far less. We also don't do face recognition, so if you need that, cross us off.
+If you're comparing a few options, this should help you decide whether we belong on your list.
 
-The price is usually between $900 and $1,400 a door, fitted. The number of doors and the age of your wiring change it most.
+**We're a good fit if** you have [number] to [number] [locations / users] and want [main benefit].
 
-Send me your door count and I'll narrow that down today.
+**We're not a good fit if** you have [situation]. In that case, [a simpler or cheaper option] will cost you less. We also don't offer [missing feature].
 
-Ulrich
+**The price** is usually between [low] and [high] per [unit]. The main factors are [factor 1] and [factor 2].
+
+Send me your [number of units], and I'll reply with a more exact figure today.
+
+[Your name]
+[Company]
 :::
 
-You'll lose a few people with this email. They're the ones who would have taken four calls and then bought a key safe.
+Some readers will rule you out after this email. They would most likely have done so later, after several calls.
 
-If you can't publish prices, give a real range or a typical total. When a website says "contact us for pricing" and nothing else, people fill in the number themselves, and they rarely guess low.
+If you can't publish exact prices, give a realistic range or the total of a typical project. Buyers need a figure to know whether you fit their budget.
 
-Martina writes back with 48 doors in six offices and a meeting on Thursday. That's when the automatic emails should stop and Ulrich should start typing.
+When a buyer replies with specific details, such as 48 doors in six offices and a meeting on Thursday, stop the automatic emails. A salesperson should answer from here.
 
-### Stage 4: Write the page your buyer has to forward
+### Stage 4: Convincing others
 
-If you only write one email from this guide, make it this one.
+This is where many deals slow down, because the discussion takes place in meetings you don't attend. Your contact has to turn a long proposal into a few lines that Finance and IT will read. You can write that summary for them.
 
-Deals slow down here, and you can't see why, because the conversation is happening without you. Somewhere Martina is trying to turn your 14-page proposal into five lines for a man who'll read three. Do it for her. Find out when the meeting is and who'll be there, and then write to *them*.
+Ask when the meeting is and who will be there. Then write the email for those people. This is how it looks for the door system company:
 
-:::copy One page for Finance and IT
-**Subject:** One page to forward before Thursday
+:::copy One-page summary for Finance and IT
+**Subject:** One-page summary for Thursday's meeting
 
-Hi Martina,
+Hi [First name],
 
-You said Devon will ask about cost and Aisha about security. The rest of this email is written for them, so forward it as it is or change anything you like.
+You mentioned that Finance will ask about cost and IT will ask about security. The summary below is written for them. You can forward it as it is or change anything you like.
 
-**What we'd do:** replace keys with cards on 48 doors in six offices.
+**What we would do:** replace keys with access cards on 48 doors in six offices.
 
-**Why now:** two lost master keys this year led to $7,300 of new locks.
+**Why now:** two lost master keys this year led to $7,300 in new locks.
 
-**What it costs:** $52,800 fitted, then $4,600 a year. Over three years that's $66,600, with nothing else to add.
+**What it costs:** $52,800 for installation, then $4,600 a year for service. The total over three years is $66,600, with no other charges.
 
-**What could go wrong:** the old doors at Mill Road may need new frames. We'll check before you sign, and the price is fixed after that.
+**What could go wrong:** some older doors may need new frames. We will check them before you sign, and the price is fixed after that.
 
-**For IT:** people sign in with the accounts they already have. Two pages of answers for Aisha are here: [link]
+**For IT:** employees sign in with the accounts they already have. Here are two pages of answers about security and data: [link]
 
-**What we'd need:** a decision by July 30, to have everything fitted in September.
+**What we need from you:** a decision by July 30, so we can finish the installation in September.
 
-If they ask something that isn't here, call me during the meeting.
+If a question comes up that isn't covered here, you can call me during the meeting at [phone number].
 
-Ulrich
+[Your name]
+[Company]
 :::
 
-Devon will check the math, so make it easy to check:
+Finance will check the figures, so show how you reached them:
 
-- 48 doors at $1,100 is **$52,800**
-- 3 years of service at $4,600 is **$13,800**
-- Together that's **$66,600**
+- 48 doors at $1,100 each: **$52,800**
+- 3 years of service at $4,600 a year: **$13,800**
+- Total over three years: **$66,600**
 
-And look at the line about Mill Road. Somebody in every meeting asks what could go wrong. It's their moment. With that line, Martina already has the answer, and the old door frames sound like a plan instead of a surprise.
+Include the risk as well. Someone in the meeting is likely to ask what could go wrong, and your contact will have an answer ready.
 
-### Stage 5: Let a quiet deal go, with a date
+### Stage 5: On hold
 
-Five weeks, no reply. You could send another "just checking in." It would be the fourth, and she knows exactly what it says without opening it.
+If a buyer hasn't replied for about five weeks, another "just checking in" email is unlikely to help. Send a closing email that names the date of your next contact.
 
-Try leaving:
+:::copy Closing email with a date
+**Subject:** Should we pick this up in [month]?
 
-:::copy Putting it away until January
-**Subject:** Shall I put this away until January?
+Hi [First name],
 
-Hi Martina,
+I haven't heard from you in a few weeks, so I assume other projects have taken priority.
 
-It's been five weeks, so I'm guessing the money went to something more urgent. That happens, and it's no problem.
+I'll stop emailing you about this project for now and check in once in [month], when your new budget opens.
 
-I'll stop writing about the project now and check in once, in January, when your new budget opens.
+If the project is still active, reply "still on" and I'll call you tomorrow.
 
-If I've read it wrong, reply "still on" and I'll call you tomorrow.
+In the meantime, here is what we recommend if you have a budget of about [amount] this year. Most of it doesn't require our product: [link]
 
-In the meantime, here's how I'd spend the first $3,000 if that's all there was this year. You wouldn't need us for most of it: [link]
-
-Ulrich
+[Your name]
+[Company]
 :::
 
-It's a relief to get this one. She's probably been feeling bad about not answering you, and now she can fix that with two words, or do nothing and still like you in January.
+This gives the buyer a simple way to reply, and it keeps the relationship open. Set the reminder in your calendar right away, and move the contact back to your monthly email. For messages to send before you reach this point, see our guide to [sales follow-up emails](/blog/sales-follow-up-email).
 
-Then you have to do what it says. Put January in your calendar before you close the window, and move her back to the monthly email. For the weeks before you reach this point, we have wording in our guide to [sales follow-up emails](/blog/sales-follow-up-email).
+### Stage 6: Signed
 
-### Stage 6: Reassure the people who signed
-
-The week after signing is an odd one. The contract is done, nothing has happened yet, and Martina has just told four colleagues that this was a good idea. Silence from you is the last thing she needs.
+After signing, there is often a gap before the work begins. Your contact has recommended you to colleagues and has nothing to show them yet. Send the next steps on the first day.
 
 :::copy Day 1 after signing
-**Subject:** You're in. Here are the next three dates
+**Subject:** Your next steps with [Company]
 
-Hi Martina,
+Hi [First name],
 
-Thank you. From here on you'll be dealing with Noor, who plans the fitting and picks up her own phone.
+Thank you for choosing [Company]. Your main contact from now on is [name], who will manage the installation. You can call them at [phone number].
 
-- **August 12:** Noor walks through all six offices and checks the frames at Mill Road.
-- **One week before we fit:** each office manager gets a plan for the day, hour by hour.
-- **30 days after:** I'll ask you what's getting in the way.
+Here are the next three dates:
+
+- **[Date]:** [name] visits all [number] locations.
+- **One week before installation:** each office manager receives a plan for the day.
+- **30 days after installation:** I'll contact you to ask how everything is working.
 
 You don't need to do anything this week.
 
-Ulrich
+[Your name]
+[Company]
 :::
 
-One more date goes in your own calendar: three months before the renewal. Tell them what they've used, what they haven't, and what next year will cost. Finance can live with nearly any invoice it was told about in advance.
+Schedule one more email for three months before the renewal date. Tell the customer what they have used, what they haven't used and what the next year will cost, so Finance can plan for it.
 
 ## When to stop sending marketing emails
 
-Here's how to ruin a good week. On Tuesday morning Ulrich sends Martina a quote at full price. On Tuesday afternoon the newsletter goes out with 15% off, and she's on that list too. Now she has a question, and it isn't about doors.
+A contact who is negotiating a price shouldn't receive a discount offer from the same company on the same day. This happens when sales sends a quote and marketing sends a promotion without checking who has an open deal.
 
-One rule prevents it: when a salesperson opens a deal, that person gets no promotions until it's won or lost. On hold counts as open. The monthly story can carry on, since there's nothing to buy in it.
+To prevent it, stop promotions to a contact as soon as a salesperson opens a deal, and start them again only when the deal is won or lost. A deal on hold counts as open. The monthly email can continue, because it doesn't contain an offer.
+
+Here is how a sample list looks before a 15% promotion:
 
 :::board
-title: Who gets this week's 15% offer?
+title: Who receives this week's 15% offer
 columns: Contact | Deal | Monthly email | Offer
 Martina Kovac | Open, quote sent | +Yes | -Stop
 Henry Osei | None | +Yes | +Send
 Lucia Ferrer | On hold until January | +Yes | -Stop
 :::
 
-Give the list to one person, by name. If it's everyone's job, you'll find out whose job it was on Tuesday afternoon.
+Make one person responsible for checking this list before every promotion.
 
-## When should sales call a B2B lead?
+## When should sales contact a B2B lead?
 
-When someone shows you a date, a price or a second person. You can do this with lead scoring, where every click earns points. With a few dozen open deals, I'd skip it and watch for these:
+Sales should contact a lead when the lead gives a specific detail, such as a date, a price question or the name of a colleague. Some teams use lead scoring for this, which adds points for every click and visit. If you have a few dozen open deals, these four signals are enough:
 
-| What happened | What to do that day |
+| Signal | What to do the same day |
 |---|---|
-| They clicked through to your prices | Tell their salesperson |
-| They filled in a form with a date in it | Call |
-| A second person from the same company signed up | Tell the salesperson. They're talking about you |
-| Someone on hold opened an old link | Send one line: "Is it back on?" |
+| They clicked a link to your pricing page | Tell their salesperson |
+| They completed a form and gave a deadline | Call them |
+| A second person from the same company signed up | Tell the salesperson, because the company is discussing it |
+| A contact on hold opened an old link | Send one line to ask if the project is active again |
 
-The second one only works if your form asks for a date. Lots of forms ask for a job title and a phone number, and forget the thing that would tell you whether to call today or in October:
+The second signal depends on your form. Many forms ask for a job title and a phone number but not for a deadline, which is the detail that tells you how soon to call. Here is an example that asks for it:
 
 :::form
 title: Get a price for your doors
-text: We'll reply with a range today.
+text: We'll reply with a price range today.
 Work email | martina@example.com
 How many doors? | 48
 How many buildings? | 6
-When do you need them fitted? | This quarter / *By September* / Next year / Not sure
+When do you need them installed? | This quarter / *By September* / Next year / Not sure
 button: Get my price range
 :::
 
-## B2B email marketing with Claritia and your CRM
+## How to run B2B email marketing with Claritia and your CRM
 
-Your CRM should stay in charge. It's where the deals live, and everyone already argues about it, so don't start a second one. Your email tool only needs a few facts from it: name, job title, company, stage.
+Your CRM should remain the main record of your deals. Your email tool only needs a few details from it: name, job title, company and stage.
 
-[Claritia](/solutions/b2b-services) is our product. It drafts the emails, the forms and the LinkedIn posts from a sentence or two, and nothing goes out until an owner approves it. It doesn't have a CRM of its own, so what matters is how it gets on with yours:
+[Claritia](/solutions/b2b-services) is our agentic marketing platform. It drafts the emails, forms and LinkedIn posts for a campaign from a short description, and nothing is sent until an owner approves it. Claritia doesn't include a CRM, so it connects to the one you have:
 
-- **[HubSpot](/integrations/hubspot):** contacts stay the same in both, from the Growth plan at $49 a month. Each form someone fills in shows on their HubSpot timeline.
-- **[Salesforce](/integrations/salesforce):** also both ways, but only on Scale, at $399 a month, or $319 billed yearly.
-- **[Pipedrive](/integrations/pipedrive), [Attio](/integrations/attio), [Close](/integrations/close) and [Zoho CRM](/integrations/zoho-crm):** new form answers go across, from Growth.
+| CRM | What syncs | Plan |
+|---|---|---|
+| [HubSpot](/integrations/hubspot) | Contacts, in both directions. Form submissions appear on the HubSpot timeline | Growth, $49 a month |
+| [Salesforce](/integrations/salesforce) | Contacts, in both directions | Scale, $399 a month, or $319 billed yearly |
+| [Pipedrive](/integrations/pipedrive), [Attio](/integrations/attio), [Close](/integrations/close) and [Zoho CRM](/integrations/zoho-crm) | New form answers go to the CRM | Growth, $49 a month |
 
-So when Martina gets promoted, you change her title once:
+With HubSpot, for example, a new job title only has to be updated once:
 
 ![The same contact in HubSpot and Claritia, with a new job title showing in both](/assets/blog/ui/ui-email-crm-sync.webp)
 
-A workflow can also post in [Slack](/integrations/slack) or [Teams](/integrations/microsoft-teams) when somebody fills in the price form or clicks a link to your prices, which covers the first two rows in the table above. The second colleague signing up is one you'll have to spot yourself. Sort new sign-ups by company once a week.
+A workflow can also post a message in [Slack](/integrations/slack) or [Microsoft Teams](/integrations/microsoft-teams) when someone completes your pricing form or clicks a link to your prices. That covers the first two signals in the table above. Claritia won't detect a second person from the same company, so sort your new sign-ups by company once a week.
 
-Now the limits. If all you want is a Salesforce connection, $399 is a lot of money for it, and our guide to [email marketing for Salesforce](/blog/email-marketing-for-salesforce) has other tools.
+There are some limits to know about:
 
-If your team lives by lead scores, Claritia doesn't have them. [HubSpot Marketing Hub](https://www.hubspot.com/pricing/marketing) does, from Professional: $890 a month billed monthly, plus a required $3,000 for onboarding, as of December 22, 2026. We put more options next to each other in our list of [B2B email marketing software](/blog/b2b-email-marketing-software).
+- **No lead scoring.** If your team depends on it, [HubSpot Marketing Hub](https://www.hubspot.com/pricing/marketing) includes it from Professional. That plan costs $890 a month billed monthly, plus a required $3,000 onboarding fee, as of December 22, 2026.
+- **Salesforce is only on Scale.** If a Salesforce connection is all you need, our guide to [email marketing for Salesforce](/blog/email-marketing-for-salesforce) covers other tools.
+- **CRM connections aren't part of the free trial.** They start on the Growth plan.
 
-Whether $49 is worth it is a short sum. One Copperline deal brings in $52,800 for the fitting alone, and a year of Growth is $588. If a better page for Finance saves one deal, ever, that's settled.
+A year of Growth billed monthly costs $588. In our example, one deal is worth $52,800 for the installation alone, so one additional deal would cover the cost many times over. For more options, see our list of [B2B email marketing software](/blog/b2b-email-marketing-software).
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to turn your own notes into a page for Finance, and read it over before anyone else does.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your pricing form and draft the emails that follow it. The trial runs for 30 days without a credit card.
 
 ## Conclusion
 
-Start at stage 4, because those deals are already open and one of them is stuck right now.
+B2B email marketing works best when each email helps your contact explain the purchase to someone else. Match the email to the buyer's stage, be clear about price and limits, and stop promotions once a deal is open.
 
-Call a customer who signed recently and ask, "What did you have to send your boss to get this approved?" They'll remember. They'll probably still be a little annoyed about it. Whatever they say is your outline, and the next buyer won't have to write it on a Wednesday night.
+Start with the one-page summary for stage 4, because it helps deals you already have. Ask a recent customer what they had to send their manager to get the purchase approved, and use the answer as your outline.
 
 ## FAQs about B2B email marketing
 
 ### What is B2B email marketing?
 
-It's using email to win and keep customers that are companies. The decision takes longer than it does for a person buying shoes, and several people have a say, so your emails have to survive being forwarded.
+It is the use of email to win and keep customers that are companies. The decision takes longer than a consumer purchase and involves several people, so the emails need to be useful to colleagues of the person who receives them.
 
 ### How often should you email B2B contacts?
 
-Once a month while they aren't looking, and about every two weeks while they're comparing. After sales is talking to them, let the conversation decide.
+Email them once a month while they aren't looking to buy, and about every two weeks while they compare options. Once a salesperson is in contact with them, let that conversation set the pace.
 
 ### When should marketing hand a lead to sales?
 
-As soon as the buyer gives you something specific, like a number of doors, a deadline or a budget. Call before that and you're early. Keep sending automatic emails after it and you look like you weren't listening.
+Hand over a lead when the buyer shares something specific, such as a quantity, a deadline or a budget. Stop the automatic emails at the same time, so the buyer only hears from the salesperson.
 
 ### Can you send cold emails to B2B contacts?
 
-The rules for business addresses differ by country, so look up yours. In the US, start with the FTC's [CAN-SPAM guide](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business). Don't plan on using Claritia for it: our terms only allow email to people who've agreed to get it.
+The rules for business addresses differ by country, so check the ones that apply to you. In the US, start with the FTC's [CAN-SPAM guide](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business). You can't use Claritia for cold email, because our terms only allow email to people who have agreed to receive it.
 
-### What do you do when your contact leaves the company?
+### What should you do when your contact leaves the company?
 
-Write to the second person you asked about at the start, on the day the first address bounces, and attach the one-page summary. If you never asked for a second name, call the front desk. It still works.
+Write to the second contact you asked about earlier, and attach the one-page summary. If you don't have a second contact, call the company's main number and ask who has taken over the project.
 
 ### Do you need different B2B emails for each job title?
 
-Not at first. You need different *pages*: one for Finance, one for IT, both easy to pass along. Separate email series make sense later, when you have enough people in each role to bother.
+Not at first. Start with one page for Finance and one for IT that your contact can forward. Separate email sequences are worth creating later, when you have enough contacts in each role.

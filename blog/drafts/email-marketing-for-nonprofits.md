@@ -1,306 +1,321 @@
 ---
 title: Email Marketing for Nonprofits: Examples, Timing and Costs (2027)
-description: A yearly email plan for nonprofits with 19 dates, five emails to copy, a December schedule, and what six tools charge once your nonprofit discount is off.
+description: Learn how to plan a year of nonprofit emails. Includes a 19-email calendar, 5 templates to copy, a GivingTuesday and year-end schedule, and prices for 6 tools.
 category: Email
 kind: campaign
 date: 2027-03-01
 ---
 
-Marisol gave $45 to a bike workshop in April. She got a receipt with a fourteen-digit transaction number on it, and then she heard nothing. No photo, no story, no bike.
+Email marketing for nonprofits is the use of email to thank donors, share results, recruit volunteers and raise money. A good program does all four across the year, so supporters know what their donations achieve before they are asked to give again.
 
-At the end of November the workshop wrote again. It had an urgent opportunity for her to make a difference. She deleted it while the kettle boiled.
+Many small nonprofits don't have time for this. A donor receives an automatic receipt in April and hears nothing more until the year-end appeal in November. By then, they may not remember the organization or know what their first gift paid for, so they are less likely to give a second time.
 
-There was nothing wrong with that email. It was just the second one she'd ever had from them, and both were about her money. If you run a small nonprofit, you've probably sent one like it, because November arrives, the budget has a hole in it, and nobody has written to the donors since spring.
+This guide explains how to plan the emails between those two appeals. It includes a 12-month calendar, 5 email templates, a schedule for November and December, and a comparison of what 6 email tools cost after their nonprofit discounts.
 
-This guide is about the emails in between. You'll get a full year of them, five you can copy, a plan for the last six weeks of the year, and what the tools cost after your discount. Marisol and the workshop are made up. We've called it Wheelhouse: teenagers repair donated bikes there and ride home on the ones they finish. Lorna runs it, and Gus is the mechanic.
+## Key takeaways
 
-:::answer
-Email marketing for nonprofits works when most of your emails don't ask for anything. Thank people right away, show them after a month what their gift did, write once a month with real news, and keep the asks for two or three seasons a year.
-
-- 19 emails a year is enough, and only seven of them ask for money.
-- Send the "here's what you paid for" email on day 30. It's the one everybody forgets.
-- When someone gives, take them off the rest of that campaign.
-:::
+- Plan about 19 emails a year. In our calendar, 7 of them ask for money and 12 don't.
+- Thank new donors within the hour, and show them what their gift paid for after 30 days.
+- Remove people from a campaign as soon as they give.
+- State a specific goal in every appeal, such as the number of items you need and the cost of each one.
+- Expect to pay between $14.50 and $49 a month for 2,500 contacts. EmailOctopus is free for a list of that size.
 
 ## How often should a nonprofit email its supporters?
 
-About once a month, with a few more when it's time to ask. This is Wheelhouse's year:
+Once a month is enough for most of the year, with additional emails during your fundraising seasons. This is a full year for a sample nonprofit, a workshop where teenagers repair donated bikes and keep the ones they finish:
 
-| Month | What goes out | Asks for money? |
+| Month | Email | Asks for money? |
 |---|---|---|
 | January | A thank-you for last year, then the impact report | No |
 | February | One person's story | No |
 | March | A call for volunteers | No |
 | April | The spring appeal, and a reminder two weeks later | Yes, both |
 | May | What the spring appeal paid for | No |
-| June | An invitation to come and see | No |
-| July | A postcard: one photo, three lines | No |
+| June | An invitation to visit | No |
+| July | A short photo update | No |
 | August | A question for supporters | No |
-| September | How this year's promises are going | No |
-| October | A story that leads into the year-end appeal | No |
-| November | A Thanksgiving note, then two for GivingTuesday | The last two |
-| December | The GivingTuesday result, then three year-end asks | The last three |
+| September | Progress on this year's goals | No |
+| October | A story that introduces the year-end appeal | No |
+| November | A Thanksgiving message, then two emails for GivingTuesday | The last two |
+| December | The GivingTuesday result, then three year-end appeals | The last three |
 
-Count them and you get 19, with seven asks. Twelve times a year Marisol hears from Lorna and it costs her nothing, so when April comes round she actually opens the thing.
+Your fundraising seasons may be different. If your supporters give during Ramadan, at harvest or at the start of the school year, move the appeals to those dates. Keep the same order each time: a story, then the appeal, then the result.
 
-Your seasons may be different. If people give at Ramadan, at harvest or when school starts, move the asks there. The order stays the same wherever you put it: a story, then the ask, then what happened because of it. In a busy year it's easy to manage only the middle one.
+If you don't have an email list yet, start with our guide to [email marketing for small businesses](/blog/email-marketing-for-small-business). It explains how to create a sign-up form and connect your domain.
 
-And if you don't have a list yet, start with our [guide for small organizations](/blog/email-marketing-for-small-business), which covers the sign-up form and connecting your domain.
+## 5 nonprofit email templates
 
-## 5 nonprofit emails to copy
-
-These do most of the work. The first two go to every new donor, whatever month it is.
+The first two templates go to every new donor, at any time of year. The other three are for specific dates.
 
 ### 1. Donation thank-you email
 
-Send it within the hour, automatically, because no human being is going to do this by hand on a Saturday night.
+Send this automatically within an hour of the donation.
 
-:::copy The thank-you
-**Subject:** Your $45 pays for a full tune-up
+:::copy Donation thank-you email
+**Subject:** Thank you. Your [amount] pays for [specific item]
 
-Dear Marisol,
+Dear [First name],
 
-Thank you. Your $45 is here, and it covers a full tune-up for one of the donated bikes in our workshop. When it's done, the teenager who did the work rides it home.
+Thank you for your donation of [amount]. It covers [specific item or service] for [who benefits].
 
-You'll get a separate receipt for your taxes. This one is only to say thank you.
+You'll receive a separate receipt for your taxes.
 
-In about a month I'll write again and show you what's been fixed. If you're nearby on a Tuesday after school, come in and look around. It's loud and it smells of oil, and you're very welcome.
+In about a month, I'll write again to show you what your donation helped us do. If you'd like to see our work in person, you're welcome to visit us on [day] at [time and place].
 
-Lorna
+[Your name]
+[Role], [Nonprofit]
 :::
 
-You'll be tempted to add "Would you consider giving monthly?" at the bottom. Leave it out. She'll notice, and the whole email turns into an ask with good manners.
+For the bike workshop, a $45 donation covers a full tune-up for one bike, so the email would say exactly that. Don't ask for a monthly donation here. A second request in the same message makes the thank-you less sincere.
 
-### 2. The day-30 update
+### 2. The 30-day update
 
-In the first email Lorna made a promise. This is her keeping it.
+This email shows the donor what happened with their money. It is easy to forget because it has no deadline, so schedule it when you set up the thank-you email.
 
-:::copy A month later
-**Subject:** The bike you helped fix went home on Saturday
+:::copy 30-day donor update
+**Subject:** What your donation helped us do
 
-Dear Marisol,
+Dear [First name],
 
-A month ago you paid for a tune-up, and I said I'd tell you what happened.
+A month ago, you donated [amount] to pay for [specific item]. I promised to tell you what happened next.
 
-On Saturday a blue mountain bike left the workshop with a 15-year-old who's been walking 40 minutes to his new job. He replaced the brakes himself. Gus checked them twice and found one thing to fix, which for Gus is high praise.
+[Describe one result in two or three sentences: what was done, who it helped and when.]
 
-[Photo of the bike, before and after]
+[Photo]
 
-There's nothing you need to do. I thought you'd like to know.
+You don't need to do anything. I wanted you to see the difference your gift made.
 
-Lorna
+[Your name]
+[Role], [Nonprofit]
 :::
 
-If you only take one email from this page, take this one. It's the easiest of all to skip, since there's no deadline that makes you. And "there's nothing you need to do" may be the nicest sentence a charity has ever written to her.
+Ask for permission before you share anyone's story. For anyone under 18, ask a parent or guardian as well, and leave out faces, full names and schools unless everyone has agreed.
 
-It has to be true, of course. Ask permission before you tell somebody's story. With teenagers, ask a parent or guardian too, and leave out faces, full names and schools unless everybody's agreed.
+### 3. Impact report email
 
-### 3. The impact report email
+Your board may need a full report, but most supporters want a short summary of what you planned and what you achieved.
 
-You may need a 24-page PDF for the board. Your supporters would like to know whether you did what you said.
+:::copy Impact report email
+**Subject:** Our goals for [year], and what we achieved
 
-:::copy The year in one email
-**Subject:** What we said we'd do, and what we did
+Dear [First name],
 
-Dear friends,
+Last January, we set three goals for the year. Here are the results.
 
-Last January I made you three promises. Here's how they turned out.
+**Goal 1: [goal].** We [result, with a number].
 
-**We said we'd fix 200 bikes.** We fixed 212.
+**Goal 2: [goal].** We [result, with a number].
 
-**We said we'd open on Saturdays.** We have since April, and it's now our busiest day.
+**Goal 3: [goal].** We didn't reach this one because [reason]. This year, we plan to [next step]. If you can help, please reply to this email.
 
-**We said we'd start a girls' evening.** We didn't. We couldn't find a second mechanic to run it. We're trying again this spring, so if you know someone, please reply.
+Of every $10 you gave, [amount] went to [program costs], [amount] to [staff] and [amount] to [rent and other costs].
 
-Of every $10 you gave, [amount] went on parts and tools, [amount] on our two part-time staff, and [amount] on rent and lights.
+Thank you for your support this year.
 
-Thank you for all of it, and for your patience with the one we still owe you.
-
-Lorna and Gus
+[Your name]
+[Role], [Nonprofit]
 :::
 
-Don't cut the third promise. It's the reason people believe the first two, and it's quite likely to find you a mechanic.
-
-Get the money line from whoever keeps your books. A guess that's off by 40 cents will be spotted by exactly the kind of donor who reads this closely.
+Include a goal you didn't reach if there is one. It makes the other results more credible, and a reader may be able to help. For the last paragraph, get the exact figures from the person who manages your accounts.
 
 ### 4. GivingTuesday email
 
-In 2027 it's on November 30. Every charity your donors have ever heard of will write that day, so "support our mission" is going to drown. A small number won't.
+GivingTuesday is on November 30 in 2027. Your supporters will receive appeals from many organizations that day, so give them a specific goal. Here is the bike workshop's version:
 
-:::copy GivingTuesday morning
-**Subject:** 22 bikes are waiting in the workshop
+:::copy GivingTuesday appeal
+**Subject:** Help us repair 22 bikes today
 
-Dear Marisol,
+Dear [First name],
 
-There are 22 donated bikes on the wall this morning. Each one needs about $120 for parts, a helmet and a lock before somebody can take it home. We'd like to pay for all 22 today.
+We have 22 donated bikes in our workshop that need repairs. Each one needs about $120 for parts, a helmet and a lock before we can give it to a teenager.
+
+Today is GivingTuesday, and our goal is to pay for all 22:
 
 - $18 buys brake pads and cables
 - $45 pays for a full tune-up
-- $120 sends one bike home
+- $120 prepares one bike and its rider
 
-[Help send one home]
+**[Donate now]**
 
-I'll write once more tonight to say how many are left. If you've given by then, you'll get a thank-you from me instead.
+I'll write again this evening to tell you how many bikes are left. If you donate before then, you'll receive a thank-you email instead.
 
-Lorna
+[Your name]
+[Role], [Nonprofit]
 :::
 
-Do the sum before you pick your goal. 22 bikes at $120 is $2,640, which is 59 people giving $45. With 2,500 people on her list, Lorna needs about one in 42 to say yes. That's hopeful, and it isn't silly. If your own number comes out at one in five, choose a smaller goal, because an unfinished one is a sad thing to report on December 8.
+Check that the goal is realistic for the size of your list before you announce it:
 
-Use the same three amounts on the donation form. It's odd how often the email says "$45 pays for a tune-up" and the form offers $50, $100 and $250.
+- 22 bikes at $120 each is **$2,640**
+- At $45 per person, that takes **59 donations**
+- With 2,500 people on the list, about **1 in 42** has to give
+
+If your own calculation requires 1 in 5 people to give, set a smaller goal.
+
+Your donation form should offer the same amounts as the email:
 
 :::form
-title: Help send a bike home
-text: Everything given today goes to the 22 bikes on the wall.
-I'd like to give | $18, brake pads and cables / *$45, a full tune-up* / $120, one bike home
+title: Help us repair a bike
+text: Every donation today goes to the 22 bikes in our workshop.
+I'd like to give | $18, brake pads and cables / *$45, a full tune-up* / $120, one bike and its rider
 Your name | Marisol Vega
 Your email | marisol@example.com
-button: Give $45
+button: Donate $45
 :::
 
-If a sponsor offers to match gifts, get it in writing before you mention it, with the limit.
+If a sponsor offers to match donations, get the agreement and its limit in writing before you mention it.
 
 ### 5. Year-end donation email
 
-Anyone who opens this one on December 31 with a card in their hand made up their mind before you wrote. They're on the sofa, looking for the link.
+Send this on December 31. Most people who respond have already decided to give, so keep the email short and put the link near the top.
 
-:::copy The last day
-**Subject:** Before midnight, if you've been meaning to
+:::copy Last day of the year
+**Subject:** Last day to give in [year]
 
-Dear Marisol,
+Dear [First name],
 
-This is my last email of the year. Six bikes are still waiting for parts, and if you'd planned to give before the year ends, today's the day.
+Today is the last day to make a donation in [year]. We still need [number] [items] to reach our goal.
 
-[Give before midnight]
+**[Donate before midnight]**
 
-If you've already given, or this isn't your year for it, thank you for reading our news. Happy new year from all of us in the workshop.
+If you've already given, thank you. Your support made this year's work possible.
 
-Lorna
+This is our last email of the year. We wish you a happy new year.
+
+[Your name]
+[Role], [Nonprofit]
 :::
 
 ## What to send in November and December
 
-Five of your seven asks land in about five weeks, so this is where you can wear people out. The column that prevents it is the one on the right:
+Five of the seven appeals in this calendar go out in about five weeks. To avoid sending too many requests to the same people, decide who to leave out of each one:
 
 | Date in 2027 | Email | Who to leave out |
 |---|---|---|
-| Tuesday, November 23 | A Thanksgiving thank-you, no ask | Nobody |
-| Tuesday, November 30, 8 am | The 22 bikes | Monthly donors |
-| Tuesday, November 30, 6 pm | How many are left | Monthly donors, and anyone who gave today |
+| Tuesday, November 23 | Thanksgiving message, no appeal | Nobody |
+| Tuesday, November 30, 8 am | GivingTuesday appeal | Monthly donors |
+| Tuesday, November 30, 6 pm | GivingTuesday update | Monthly donors, and anyone who gave that day |
 | Wednesday, December 8 | The result, with a photo | Nobody |
-| Thursday, December 16 | A story, then an ask | Monthly donors, and anyone who gave on GivingTuesday |
-| Wednesday, December 29 | A short ask | Monthly donors, and anyone who's given since November 30 |
-| Friday, December 31 | The last-day note | The same people |
+| Thursday, December 16 | A story and an appeal | Monthly donors, and anyone who gave on GivingTuesday |
+| Wednesday, December 29 | A short appeal | Monthly donors, and anyone who has given since November 30 |
+| Friday, December 31 | Last day of the year | Monthly donors, and anyone who has given since November 30 |
 
-Imagine you give $45 at breakfast, and at six you get an email asking whether you've considered giving. You'd wonder if anybody was in. So check the list just before each send:
+Update the list just before each send. For the 6 pm email on GivingTuesday, it could look like this:
 
 :::board
-title: Who gets the 6 pm email
+title: Who receives the 6 pm email
 columns: Supporter | Giving history | Evening email
 Marisol | Gave $45 this morning | #Leave out
 Devon | Gives every month | #Leave out
 Aisha | Last gave in April | +Send
 Tom | Volunteers, hasn't given | +Send
-pop: heart | Marisol gets a thank-you | It replaces the second ask
+pop: heart | Marisol gets a thank-you | It replaces the second appeal
 :::
 
-Write all seven by the middle of November. After that you'll be packing hampers, or finding a Santa, and nobody writes well with one hand.
+Write all seven emails by mid-November, before your year-end events begin.
 
-## What to send when there's no news
+## What to send when you have no news
 
-February looks empty from a distance, and so does August. The trick is to stop looking for news. Once a month, ask somebody who does the work, "What went well this week?" and take a photo of whatever they point at. That's an email.
+Some months don't have an event or a result to report. Once a month, ask someone on your team what went well that week and take a photo of it. That is usually enough for a short email.
 
-A few of them write themselves:
+Here are three ideas for quieter months:
 
-- **March, volunteers.** Name the job, the hours and the company. "Saturdays from 9 to 12, sorting parts with Gus" beats "volunteers needed" every time. Link it to a [volunteer interest form](/templates/nonprofit-volunteer-interest).
-- **July, the postcard.** One photo and three lines: "This one was finished on Tuesday. It came in with no chain and two flat tires. Thanks for getting it back on the road." It takes you five minutes, and everybody's on vacation anyway.
-- **August, the question.** Ask something you'd really like to know, such as "Should we fix scooters too?" It makes a change for your donors to be asked for something other than money.
+- **March, a volunteer request:** describe the task, the hours and who they'll work with, such as "Sort parts with our mechanic, Saturdays from 9 to 12." Link to a [volunteer interest form](/templates/nonprofit-volunteer-interest).
+- **July, a photo update:** send one photo with three lines of text about something you finished.
+- **August, a question:** ask supporters for their opinion on a real decision, such as whether to add a new program.
 
-If you're still stuck, we keep a list of [50 newsletter ideas](/blog/newsletter-ideas).
+You can find more in our list of [50 newsletter ideas](/blog/newsletter-ideas).
 
 ## How to segment a nonprofit email list
 
-Splitting the list sounds like a job for a bigger charity. You only need five groups, and most small ones could sort theirs in an evening.
+Segmenting means dividing your list so each group receives relevant emails. A small nonprofit only needs five groups:
 
-| Group | What they get | The mistake to avoid |
+| Group | What to send | What to avoid |
 |---|---|---|
-| Gave for the first time | The thank-you and the day-30 update | Asking again within the month |
-| Give every month | News before anybody else | Sending them the year-end appeal |
-| Volunteers | Shifts, and stories from the people they help | Forgetting that time is a gift too |
-| Used to give | One honest note a year | Guilt |
-| Sponsors and grant makers | The impact report with a line written by hand | "Dear Sir or Madam" |
+| First-time donors | The thank-you and the 30-day update | Another appeal in the first month |
+| Monthly donors | News before other supporters receive it | The year-end appeal |
+| Volunteers | Schedules, and stories about the people they help | Treating their time as less valuable than money |
+| Past donors | One personal message a year | Making them feel guilty |
+| Sponsors and grant makers | The impact report with a personal note | A generic greeting |
 
-For the fourth group, try asking before you appeal. A short [lapsed donor survey](/templates/nonprofit-lapsed-donor) will tell you whether they left because of money, because of you, or because they moved to another city and still think of you fondly.
+For past donors, ask why they stopped before you send another appeal. A short [lapsed donor survey](/templates/nonprofit-lapsed-donor) can show whether the reason was money, a move to another city or something your organization can change.
 
 ## How much does email marketing for nonprofits cost?
 
-Less than one bike a month. For 2,500 people you'll pay between $14.50 and $49, and possibly nothing at all. These are monthly prices with each company's nonprofit discount taken off, from what we read on December 22, 2026. You'll be asked to prove your status, and terms change, so look at the page before you put it in a budget.
+For 2,500 contacts, the paid plans below cost between $14.50 and $49 a month. These are monthly prices after each company's nonprofit discount, based on the prices we read on December 22, 2026. You'll need to prove your nonprofit status to get the discount, and terms can change, so check the pricing page before you budget for it.
 
-| Tool | Discount | 2,500 people | 5,000 people |
+| Tool | Nonprofit discount | 2,500 contacts | 5,000 contacts |
 |---|---|---|---|
-| [GetResponse](https://www.getresponse.com/pricing) Starter | 50%, paid monthly | $14.50 | $27 |
+| [GetResponse](https://www.getresponse.com/pricing) Starter | 50%, on monthly plans | $14.50 | $27 |
 | [EmailOctopus](https://emailoctopus.com/pricing) Pro | 20% | $16, or free on Starter | $25.20 |
 | [MailerLite](https://www.mailerlite.com/pricing) Comfort | 30% | $23.10 | $34.30 |
 | [Mailchimp](https://mailchimp.com/pricing/marketing/) Essentials | 15% | $38.25 | $63.75 |
 | [Campaign Monitor](https://www.campaignmonitor.com/pricing/) Lite | 15% | $39.95 | $63.75 |
-| [Claritia](/pricing) Growth | None listed, so ask us | $49 | $59 |
+| [Claritia](/pricing) Growth | None listed | $49 | $59 |
 
-For a list the size of Lorna's, I'd start with EmailOctopus's free plan. It allows 10,000 emails a month, and four emails to 2,500 people is exactly 10,000. December would only just fit, and it's the people you leave out who make room for the thank-yous. You get one login and their logo on your emails. Check that the free plan can send your thank-you automatically before you settle in.
+Here is how to choose:
 
-If you go for Mailchimp, [ask for the discount](https://mailchimp.com/help/about-nonprofit-discount/) before you buy, because it won't be applied to what you've already paid. And if you can't decide between the two famous ones, we compared [MailerLite and Mailchimp](/blog/mailerlite-vs-mailchimp).
+- **Up to 2,500 contacts:** start with EmailOctopus's free plan. It includes 10,000 emails a month, which is four emails to 2,500 people. It has one login and adds the EmailOctopus logo to your emails. The pricing page doesn't make clear whether automations are included, so confirm that it can send your thank-you email automatically.
+- **Mailchimp users:** [request the discount](https://mailchimp.com/help/about-nonprofit-discount/) before you pay, because it doesn't apply to past payments.
+- **MailerLite or Mailchimp:** see our [comparison of the two](/blog/mailerlite-vs-mailchimp).
 
-Claritia charges by emails sent. With 5,000 people on this calendar you'd pay $49 in most months, and $59 in November and December.
+Claritia charges by the number of emails you send. With 5,000 contacts and the calendar above, you would pay $49 in most months and $59 in November and December.
 
-## Where Claritia helps a nonprofit
+## How Claritia helps nonprofits plan campaigns
 
-[Claritia](/solutions/nonprofits) is our product, and if all you need is email, it's the wrong place to spend a charity's money. Take one of the cheaper tools and buy brake pads with the difference.
+[Claritia](/solutions/nonprofits) is our agentic marketing platform for email, social posts and forms. It is most useful when the same person writes the emails, builds the donation form and publishes the social posts. If you only need a newsletter, one of the cheaper tools above is a better choice.
 
-It starts to make sense when the person who writes the email also has to make the donation form, the event page and the Facebook posts, usually between two other jobs.
+Here is how a campaign works:
 
-Lorna types "GivingTuesday, 22 bikes, $120 each," and gets back a dated plan with each of those drafted. She fixes what sounds wrong and approves it. Volunteers can have their own logins for free, and what they write waits until an owner has read it.
+1. **Describe the campaign.** For example: "GivingTuesday, 22 bikes, $120 each."
+2. **Review the plan.** Claritia drafts the emails, posts and form, and puts them on one calendar with dates.
+3. **Assign the other tasks.** Volunteers can have their own logins at no extra cost, and jobs that need a person appear on the same list.
+4. **Approve each piece.** An owner has to approve every email, post and form before it goes live.
 
-The jobs that need a person go on the same list. This one is from a restaurant's spring launch, and yours would say things like "ask Gus to count the bikes":
+This task list comes from a sample restaurant campaign. A nonprofit's list works the same way:
 
 ![A shared to-do list in Claritia, with two drafts finished and three jobs given to people](/assets/blog/ui/ui-campaigns-team.webp)
 
-On Growth, the form can take gifts through your own Stripe, PayPal or Square account, and each gift can set off the thank-you. For that automatic thank-you to come from your own domain you'd need Pro, at $149 a month, which is a lot of brake pads. Appeals and newsletters use your domain on every plan.
+There are some details to know before you choose it:
 
-It isn't a donor database. Keep pledges, gift history and tax receipts in the system you have.
+- **Donations:** from the Growth plan, a form can take payments through your own Stripe, PayPal or Square account, and each donation can start the thank-you email.
+- **Your domain:** newsletters and appeals use your own domain on every plan. The automatic thank-you after a form only uses it from Pro, at $149 a month.
+- **Donor records:** Claritia isn't a donor database. Keep pledges, giving history and tax receipts in your current system.
+- **Discount:** we don't list one for nonprofits, but you can ask at hello@tryclaritia.com.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** with your next appeal, and see the story, the ask and the posts drafted before you decide anything.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to draft the emails and social posts for your next appeal.
 
 ## Conclusion
 
-Thank them, show them, tell them things, and then ask. That's all 19 emails.
+Email marketing for nonprofits works best when supporters hear about your results more often than they hear requests for money. Thank donors right away, show them what their gift paid for, and send one update a month between appeals.
 
-You can do the most useful one today. Find the last ten people who gave, pick something their money paid for, and write them four sentences about it. Don't ask for anything. Some of them will write back, and one of those replies may well be your story for next month.
+Start with the 30-day update. Choose 10 recent donors, find out what their donations paid for and write to them this week. Then add the rest of the calendar one month at a time.
 
 ## FAQs about email marketing for nonprofits
 
 ### How many emails is too many for donors?
 
-People mind the asking more than the number. Four in December is fine if they've heard good news from you all year. Four in December and nothing before it feels like a collection.
+It depends on what the emails contain. Four emails in December are reasonable if donors have received updates throughout the year. If the only emails they get are appeals, even a few can feel like too many.
 
 ### What should a nonprofit newsletter include?
 
-One story, one thing your supporters made possible and one small next step. In a month when you're asking for money, let the gift be the only step.
+Include one story, one result that your supporters made possible and one next step. During a fundraising campaign, make the donation the only next step.
 
 ### When should you send a donation thank-you email?
 
-Within the hour, automatically. For a larger gift, add a handwritten card or a phone call from a board member. Nobody files a handwritten card under "Promotions."
+Send it automatically within an hour. For a larger donation, add a handwritten card or a phone call from a board member.
 
 ### Can nonprofits get email marketing software for free?
 
-Yes, and you won't need charity papers. EmailOctopus is free for up to 2,500 people and MailerLite for up to 250. Paid plans often come with a nonprofit discount if you send proof.
+Yes. EmailOctopus is free for up to 2,500 contacts and MailerLite for up to 250. These plans are open to everyone, so you don't need to prove your nonprofit status.
 
-### What's the best email platform for a nonprofit?
+### What is the best email platform for a nonprofit?
 
-EmailOctopus, GetResponse or MailerLite for a newsletter on a small budget. If you need gift history, choose a donor system that includes email. Claritia suits a small team that also has forms and social posts to make.
+For a newsletter on a small budget, choose EmailOctopus, GetResponse or MailerLite. If you need to track giving history, choose a donor management system that includes email. Claritia suits small teams that also create forms and social posts.
 
-### Should we email people who donated years ago?
+### Should you email people who donated years ago?
 
-One warm note is fine if they agreed to hear from you. Say what's changed and ask whether they'd like to stay. If you hear nothing back, let them go.
+You can send one message if they agreed to receive email from you. Tell them what has changed and ask whether they want to stay on the list. Remove them if they don't reply.
 
 ### Who should sign a nonprofit's emails?
 
-A person, and always the same one. It's hard to write back to "The Team," and you want people to write back.
+Use the name of one person, and keep it the same throughout the year. Supporters are more likely to reply to a person than to a team name.
