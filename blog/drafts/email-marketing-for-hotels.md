@@ -1,270 +1,284 @@
 ---
 title: Email Marketing for Hotels: Examples, Timing and Costs (2027)
-description: Bring hotel guests back with groups based on why they came, a season planner, and full emails for arrival, checkout and the return invitation.
+description: Learn how to bring hotel guests back with email. Covers permission, guest groups, a season planner, templates for each stage of a stay and tool costs.
 category: Email
 kind: email
 date: 2027-06-21
 ---
 
-"We'll definitely be back," she says at the desk, and she means it. There's mud on her boots and a jar of your marmalade in her bag.
+Guests often enjoy a stay, plan to return and then book somewhere else. By the time they plan their next trip, they may not remember the name of the hotel, so they go back to a booking site and choose from whatever it shows them.
 
-Ten months later she's at her kitchen table, thinking about a few days away. She remembers the path through the reeds. She remembers the soup. What she can't remember is the name of the place. Something with "marsh" in it? So she opens a booking site, types in the coast, and picks a nice-looking inn four miles down the road from you.
+Email marketing gives you a way to reach those guests directly. You record why each person stayed with you, and you write to them a few weeks before they're likely to travel for the same reason again.
 
-You had her email address the whole time. It was sitting in the booking system, next to the note about the extra blanket.
+This guide explains which guests you can email, how to group them and when to write. It also includes templates for before, during and after a stay, and a comparison of what the tools cost.
 
-Email marketing for a hotel is mostly this: writing to people who already liked it, a few weeks before they'd want to come again.
+## Key takeaways
 
-This guide covers who you're allowed to write to, how to work out when, and the emails to send before, during and after a stay. The inn in our example is made up. It's called Saltmarsh House, it has 22 rooms by the sea, and Halina owns it.
-
-:::answer
-Email marketing for hotels works best when you note why each guest came, then write shortly before that reason comes around again. Walkers hear from you before the walking season, dog owners before the beach opens to dogs. Aim it at your emptiest weeks, and only send offers to guests who've agreed to get them.
-
-- Ask for that agreement at check-in. It takes ten seconds.
-- Four to six letters a year is plenty for most hotels.
-- Leave the emails about arrival times to your booking system. It knows who's coming.
-:::
+- Ask for permission at check-in. You can usually email guests about their stay, but offers and news often need their agreement.
+- Group guests by the reason for their stay. It's the best clue to when they'll travel again.
+- Aim your emails at the weeks with the lowest occupancy, and send them 1 to 2 weeks before guests normally book.
+- Send 4 to 6 seasonal emails a year. That is enough for most hotels.
+- Use your booking system for arrival and checkout emails, because it knows the dates of each stay.
 
 ## Which guests can a hotel email?
 
-You can usually write to anyone about the stay they've booked. Offers and news are a different thing, and in many places you need a yes first. How they booked tells you a lot:
+There are two kinds of hotel email. Messages about a booked stay are usually fine to send. Offers and news are marketing, and in many places guests have to agree to them first.
 
-| How they booked | Emails about this stay | Offers and news |
+How the guest booked tells you what to do:
+
+| How the guest booked | Emails about the stay | Offers and news |
 |---|---|---|
-| On your website, and ticked the box | Yes | Yes |
-| On your website, and left it empty | Yes | Ask them at the desk |
-| Through a booking site | Usually, sometimes only through the site's own messages | Only after they've said yes to you |
-| By phone, or walked in | Yes | Ask them at the desk |
-| Their company booked it | Yes | Ask the guest in person |
+| On your website, with the marketing box ticked | Yes | Yes |
+| On your website, with the box left empty | Yes | Ask at the front desk |
+| Through a booking site | Usually, though sometimes only through the site's own messages | Only after they agree with you directly |
+| By phone or in person | Yes | Ask at the front desk |
+| Through their company | Yes | Ask the guest in person |
 
-The rules depend on where your guests live, and booking sites have terms of their own, so read both. It's dull, and it takes one evening.
+The rules depend on where your guests live, and booking sites have their own terms, so check both.
 
-There's a practical reason to ask as well. The address that a booking site passes on may not be the guest's own, so a letter sent there might never reach her.
+Asking also gets you a better address. The one that a booking site passes on may not be the guest's own, and an email sent there might not reach them.
 
 ### How to ask for an email address at check-in
 
-Give whoever's at the desk one sentence: "We send a letter each season, and readers get first pick of the sea rooms. Would you like it?" People who are holding a room key are in an excellent mood. It's the best moment you'll get.
+Give the front desk one sentence to use: "We send a letter each season, and readers get first choice of the sea-view rooms. Would you like to receive it?"
 
-Put the form behind a QR code on the key card or the breakfast table, and keep it to two questions:
+You can also place a QR code on the key card or the breakfast table that opens a short form:
 
 :::form
-title: A letter from Saltmarsh House, four times a year
-text: When the paths are at their best, and when we have rooms at a lower price. You can leave at any time.
+title: Get our seasonal letter
+text: Four emails a year with news and quieter dates. You can unsubscribe at any time.
 Your email | nkechi@example.com
-What brought you here this time? | *Walking* / The dog / A celebration / Work / Something else
-button: Send me the letter
+What was the reason for your stay? | *Walking* / Traveling with a dog / A celebration / Work / Something else
+button: Sign up
 :::
 
-You'll be tempted to drop the second question to keep it short. Keep it. The address lets you write to her. The answer tells you what to say.
+Keep the second question even if you want a shorter form. The answer tells you what to write about and when to send it.
 
-## Group hotel guests by why they came
+## How to group hotel guests
 
-Hotels like to sort guests by age, or by country, or by how much they spent. None of that tells you when they'll be back. The reason for the last visit does, because it's usually the reason for the next one.
+Hotels often sort guests by age, country or spending. Those details don't show when someone will travel again. The reason for the last stay is more useful, because it's often the reason for the next one.
 
-| Group | How you'd know | Write to them | What to tell them |
+| Group | How to identify them | When to email | What to write about |
 |---|---|---|---|
-| Autumn walkers | Stayed in October, asked about paths | Late August | The drying room is warm and the paths are empty |
-| People with dogs | Paid the dog fee | Before the off-season | Which ground-floor rooms open onto the garden |
-| Families | Extra beds, school vacations | When school calendars come out | The two rooms with a door between them |
-| Midweek workers | One night, a Tuesday or Wednesday | Every few months | Early breakfast, a proper desk, the weekday rate |
-| Wedding guests | Came for someone else's party | A month or so later | A stay where they get to see the place |
-| Celebrating couples | They told you | Six to eight weeks ahead | The same room, if they'd like it |
+| Autumn walkers | Stayed in October or asked about trails | Late August | Quiet paths and a place to dry boots |
+| Guests with dogs | Paid the dog fee | Before the off-season | Ground-floor rooms with garden access |
+| Families | Extra beds, school vacations | When school calendars are published | Connecting rooms |
+| Midweek business guests | One night on a Tuesday or Wednesday | Every few months | Early breakfast, a desk and the weekday rate |
+| Wedding guests | Stayed for someone else's event | About a month later | A longer stay to see the area |
+| Couples celebrating | They told you about the occasion | 6 to 8 weeks ahead | The same room, if it's available |
 
-Don't skip the wedding guests. They've slept in your beds and eaten your breakfast, and they saw the sea for about nine minutes between the ceremony and the photos.
+Only mention an anniversary if the guest told you about it, and keep the wording general. Circumstances can change in a year.
 
-Go carefully with the couples. Only mention an anniversary if they brought it up, and keep the wording loose. A lot can happen in a year.
-
-To build the groups, export a short list from your booking system: name, email, month of the last stay, the reason if you know it, and whether they said yes to letters. For past guests you'll be guessing from the dog fee and the extra beds, and that's fine. Passport and card details stay where they are. A letter about the reeds has no use for them.
+To create the groups, export a list from your booking system with the guest's name, email, month of the last stay, reason for the stay and marketing permission. For past guests, you can estimate the reason from details such as the dog fee or extra beds. Leave passport and card details in the booking system.
 
 ## When to send hotel marketing emails
 
-Before the weeks you struggle to fill. It sounds too simple to write down. But the prettiest photos are always from July, so it's easy to end up sending your best email about the one month that's already full.
-
-Halina looked up last year's bookings, and then put a group and a sending date next to each period:
+Send them ahead of the periods you find hard to fill. Look up last year's occupancy, then assign a group and a sending date to each period. Here is an example for a 22-room inn by the sea:
 
 :::board
-title: Halina's year at Saltmarsh House
-columns: Stay in | Booked | Who gets a letter | Sent in
-Jan, Feb | 35% | Midweek workers | Early Dec
-Mar, Apr | 55% | People with dogs | Late Jan
-May, Jun | 75% | Celebrating couples | March
-Jul, Aug | 97% | Nobody | +Never
+title: Example email plan for a 22-room inn
+columns: Stay in | Booked | Who to email | Send in
+Jan, Feb | 35% | Midweek business guests | Early Dec
+Mar, Apr | 55% | Guests with dogs | Late Jan
+May, Jun | 75% | Couples celebrating | March
+Jul, Aug | 97% | Nobody | +No email needed
 Sep, Oct | 60% | Autumn walkers | Late Aug
 Nov, Dec | 40% | Wedding guests | Early Oct
 :::
 
-July and August sell themselves. The best thing you can do for them is to leave them alone and go and fix the radiator in room 9.
+July and August are already 97% booked, so an email would add very little. January, February, November and December have the most empty rooms and should come first.
 
-You won't need all of these in your first year. Take the emptiest line, write one letter, and see what happens.
+You don't need all of these emails in the first year. Start with the period that has the lowest occupancy, send one email and measure the bookings.
 
-**How far ahead should you write?** Look at your last 50 direct bookings and count the days between the booking and the arrival. If most people book five weeks ahead, send your letter six or seven weeks before the dates you want to fill. Your own number beats any rule you'll read, this one included, because nobody plans a city night and a week on a mountain the same way.
+### How far ahead should you send the email?
 
-## The email that brings hotel guests back
+Take your last 50 direct bookings and count the days between the booking and the arrival. If most guests book 5 weeks ahead, send your email 6 or 7 weeks before the dates you want to fill.
 
-One group, one reason, a short run of dates and a price. This is what the woman with the muddy boots should have found in her inbox in late August:
+This number varies between hotels. A city hotel and a mountain lodge will have very different results, so use your own bookings instead of a general benchmark.
 
-:::copy The letter to autumn walkers
-**Subject:** The marsh turns copper in October
+## Return invitation template
 
-Hi Nkechi,
+This is the email that brings past guests back. Send it to one group, with one reason to visit, a short range of dates and a price.
 
-You were here last October, so you know how the reeds change color and how few people are on the path.
+:::copy Return invitation
+**Subject:** [Reason to visit] in [month] at [Hotel name]
 
-We have rooms free from Sunday to Thursday between October 3 and 21. Two nights with breakfast cost $260. There's also a new map of the long walk that avoids most of the muddy section.
+Hi [First name],
 
-Book with us directly and you can choose your room. If you liked the one you had, tell me and I'll see if it's free: [link]
+You stayed with us last [month], so you already know [something the guest saw or did during that season].
 
-Would you like to hear about walking weeks only? Reply "walks" and that's all I'll send.
+We have rooms available from [day] to [day] between [start date] and [end date]. Two nights with breakfast cost [price].
 
-Halina
+New this year: [one useful detail for this group, such as a trail map or an earlier breakfast].
+
+If you book directly with us, you can choose your room. Tell me if you'd like the same one, and I'll check whether it's available.
+
+**[See the dates]**
+
+If you only want to hear about [reason for the stay], reply and let me know.
+
+[Your name]
+[Hotel name]
 :::
 
-It opens with something she's seen with her own eyes. No "book your autumn escape", no photo of a couple in white robes. She was there, she knows about the mud, and so does Halina.
+The first sentence refers to something the guest has seen, which reminds them of the stay and of the hotel's name.
 
-Is it worth an afternoon? There are 380 walkers on Halina's list. If eight of them come, that's about one in 47, and it makes 8 × $260, or **$2,080**. You'd have heated the building anyway.
+The email also gives a reason to book directly without promising a lower price. A choice of room costs you nothing. If you want to advertise a better rate than the booking sites show, read your agreement with them first, because some hotels have signed limits on this.
 
-Notice how she handles the booking site, too. She doesn't promise a lower price. She offers a choice of room, which costs her nothing and matters a great deal to anyone who has once slept next to an elevator. If you'd like to advertise a better rate than the booking sites show, read your agreement with them first, because some hotels have signed limits on that.
+### What the email can earn
 
-For people who haven't been back in years, the tone has to be a bit different. We have wording for that in our [win-back email examples](/blog/re-engagement-email).
+The example inn has 380 walkers on its list. If 8 of them book a two-night stay at $260, the email brings in **$2,080**. That is about 2% of the group.
 
-## Emails to send around a hotel stay
+For guests who haven't visited in several years, use a different message. Our [win-back email examples](/blog/re-engagement-email) cover that case.
 
-These four are about the guest who's already booked. They won't fill a room this month. They decide whether she says "we'll be back" at the desk.
+## Emails to send before, during and after a stay
 
-### 1. Pre-arrival email, three days before
+These emails go to guests with a booking. They help the stay go well, which makes a return visit and a good review more likely.
 
-Every hotel has one thing that strangers get wrong. A one-way street, a doorbell nobody can find, a garage that shuts at ten. At Saltmarsh House it's the road, and it's a fairly wet mistake to make.
+### 1. Pre-arrival email
 
-:::copy Three days before arrival
-**Subject:** Friday: take the upper road
+Send this 3 days before arrival. Use it for the one detail that new guests often get wrong, such as a one-way street, a hidden entrance or a garage that closes early.
 
-Hi Nkechi,
+:::copy Pre-arrival email
+**Subject:** Your stay on [day]: how to find us
 
-Your room will be ready from 3 on Friday.
+Hi [First name],
 
-If you're driving, please come by the upper road. The lower one floods at high tide, which is 5:40 that evening, and your GPS may not know that.
+Your room will be ready from [time] on [day].
 
-Supper runs until 9. If you'll be later than that, reply and we'll keep some soup warm for you.
+**Getting here:** [The one direction guests need most, such as which road or entrance to use.]
+**Dinner:** served until [time]. If you'll arrive later, reply and we'll keep something for you.
+**Check-in after hours:** [instructions]
 
-Would you like anything waiting in the room? A crib, a dog bed or an extra blanket are all easy if we know by Thursday: [link]
+Would you like a crib, a dog bed or an extra blanket in the room? Tell us by [day]: [link]
 
-If your plans have changed, call the desk on 555-0119.
+If your plans have changed, call the front desk at [phone number].
 
-Halina
-Saltmarsh House
+[Your name]
+[Hotel name]
 :::
 
-Leave the spa package out of it. Once you try to sell something in this email, people skim it, and then they're standing in the sea.
+Leave offers out of this email. Guests need the practical details, and a promotion makes them easier to miss.
 
-### 2. A question on the first evening
+### 2. First-evening message
 
-"Is everything all right with the room? Tell us now and we'll fix it tonight."
+Send one short question on the first evening: "Is everything all right with your room? Tell us now and we'll fix it tonight."
 
-That's the whole message. Send it, or put it behind a QR code by the bed with a [mid-stay check form](/templates/hospitality-mid-stay-check). Plenty of guests will lie there in a cold room and say nothing, because they don't want to be a bother, and then mention it to the entire internet on Monday. At 8 pm a cold radiator is a small job.
+You can also place a QR code by the bed that opens a [mid-stay check form](/templates/hospitality-mid-stay-check). Many guests don't report a problem in person, and mention it later in a review. A problem such as a cold radiator is easier to solve while they're still there.
 
-### 3. Post-stay email, the day after checkout
+### 3. Post-stay email
 
-:::copy One question after checkout
+Send this the day after checkout. It asks for private feedback, so you can resolve a problem before you ask for a public review.
+
+:::copy Post-stay email
 **Subject:** One question about your stay
 
-Hi Nkechi,
+Hi [First name],
 
-Thank you for staying with us. I hope the drive home was easy.
+Thank you for staying with us.
 
-May I ask one thing? If you could change something about your stay, what would it be? Reply and it comes straight to me. I own the inn, so I can usually do something about it.
+If you could change one thing about your stay, what would it be? Reply to this email and your answer comes directly to me.
 
-We also clear the lost property shelf on Friday. This week it holds a phone charger, a child's scarf and a black umbrella. Let me know if any of them are yours.
+We also found these items after this week's checkouts: [list of items]. Let us know if one of them is yours.
 
-Halina
+[Your name], [job title]
+[Hotel name]
 :::
 
-The umbrella is doing real work in there. It proves that a person wrote this on a particular day, looking at a particular shelf.
+The lost property list is optional, but it's useful to guests and shows that a person wrote the email.
 
-### 4. Review request, two days later
+### 4. Review request
 
-Ask for the public review separately, and ask everyone. By now you've had two days to put right whatever came back from the first email, so you're asking people whose problem you've already solved.
+Send this 2 days later, in a separate email, and send it to every guest. By then you've had time to respond to any problem from the post-stay email.
 
-## What to check before each hotel newsletter
+## What to check before you send a hotel newsletter
 
-Most embarrassing hotel emails were perfectly good emails. They went to the wrong person. Before the October letter goes out, Halina spends ten minutes with the list and finds this:
+Most mistakes happen because the list is out of date. Spend about 10 minutes on it before each email. Here is an example of what a check can find:
 
 :::board
-title: Before the October letter goes out
-columns: Guest | What she found | This letter
-Nkechi Obi | No booking yet | +Send
+title: Example list check before an October email
+columns: Guest | What the list shows | Action
+Nkechi Obi | No upcoming booking | +Send
 Tom Aldous | Arrives on September 2 | -Leave out
 Greta Holm | Complaint still open | -Hold
 Ivan Petrov | Listed under two addresses | ~Merge first
 :::
 
-Tom is the one to worry about. "We've missed you" is an odd thing to read when you've got a confirmed booking for next week. Greta shouldn't get a cheerful note about copper reeds while she's waiting to hear about her refund. And Ivan has booked once from work and once from home, so without a merge he'd get everything twice.
-
-Two more things to look at while you're in there:
-
-- **The photo.** An October letter with a July beach on it promises weather you can't deliver. Show the fog and the fire. Some people love fog, and they're exactly who you want.
-- **The neighbors.** They'll never book a room, but they may come for supper on a wet Tuesday. Keep them on their own list, and borrow a few ideas from our [restaurant email guide](/blog/email-marketing-for-restaurants).
+- **Guests with an upcoming booking:** an email that invites them back is confusing when they already have a confirmed stay.
+- **Guests with an open complaint:** resolve the issue before you send an offer.
+- **Duplicate contacts:** merge them, so nobody receives the same email twice.
+- **The photo:** use one from the season you're promoting. An October email with a summer beach sets the wrong expectation.
+- **Local residents:** they rarely book a room, but they may visit your restaurant. Keep them on a separate list, and see our [restaurant email marketing guide](/blog/email-marketing-for-restaurants) for ideas.
 
 ## Hotel email marketing tools and costs
 
-You may need two tools, because they know different things.
+You may need two tools, because each one has different information:
 
-**Your booking system** knows who arrives on Friday. If it can send emails before and after a stay, let it, and paste in the ones above.
+- **Your booking system** knows who arrives and when. If it can send emails before and after a stay, use it for those.
+- **An email marketing tool** holds your guest groups and their permissions. Use it for the seasonal emails.
 
-**An email tool** knows who's a walker and who said yes. That's where the seasonal letters come from.
-
-For the second one, here's what Halina would pay. She has 4,800 past guests, and 2,900 of them have agreed to her letters. The MailerLite price is from its own page on December 22, 2026, and we've used monthly billing for both.
+The example inn has 4,800 past guests, and 2,900 of them agreed to receive marketing. This is what the second tool would cost with monthly billing. We checked MailerLite's page on December 22, 2026.
 
 | | [MailerLite Comfort](https://www.mailerlite.com/pricing) | [Claritia Growth](/pricing) |
 |---|---|---|
-| Price for 2,900 people | $49, at the tier for up to 5,000 | $49 |
-| Priced by | The size of your list | The emails you send, up to 10,000 a month |
-| Social posts | Not mentioned on the pricing page | Instagram, Facebook, LinkedIn and X |
+| Price for 2,900 people | $49 (tier for up to 5,000) | $49 |
+| Pricing is based on | Number of subscribers | Emails sent, up to 10,000 a month |
+| Social media posts | Not mentioned on its pricing page | Instagram, Facebook, LinkedIn and X |
 
-It's the same money. Even if Halina wrote to everyone twice in a month, that'd be 5,800 emails, so she wouldn't outgrow either. If you only want to send letters, pick whichever editor you like better. And if you run a guesthouse with fewer than 250 addresses, MailerLite has a free plan that will do nicely.
+The price is the same. Two emails a month to all 2,900 people would be 5,800 emails, which fits in both plans. If you only need email, choose the editor you prefer. MailerLite also has a free plan for up to 250 subscribers, which can be enough for a small guesthouse.
 
-### Where Claritia helps a hotel
+## How to send seasonal hotel emails with Claritia
 
-[Claritia](/solutions/small-business) is ours. It's for the owner who writes one good letter and would like Instagram and Facebook to say the same thing that week.
+[Claritia](/solutions/small-business) is our agentic marketing platform for email, social posts and forms. It fits hotels that want to promote a quiet period by email and on social media at the same time.
 
-You upload your guest list and describe who you're after, such as "stayed in October and said yes to the letter." It finds them, drafts the letter in your hotel's style, and drafts the posts to go with it. Nothing goes out until an owner approves it.
+Here is how it works:
 
-This is a group found that way, from a shop's customers:
+1. **Upload your guest list** as a CSV file.
+2. **Describe the group.** For example: "Stayed in October and agreed to receive our letter."
+3. **Review the drafts.** Claritia writes the email and matching social posts in your hotel's style.
+4. **Approve them.** Nothing goes out until an owner says yes.
+
+This example shows a group created from one sentence, using a shop's customers:
 
 ![A group of past customers in Claritia, found by describing them in one sentence](/assets/blog/ui/ui-email-segment.webp)
 
-It isn't a booking engine, and it has no ready-made link to hotel property systems. It can't see that Nkechi arrives on Friday, and it can't count back three days from a date. So the arrival emails belong in your booking system.
+There are some limits to know about:
 
-If yours can't send any, there's a slightly clumsy way around it. Each Monday, export the week's arrivals, upload them as a list, and send one email to all of them. Leave out anything that changes by the day. The tide, for instance.
+- Claritia isn't a booking engine, and it has no ready-made connection to hotel property systems.
+- It can't see arrival dates or count back from them, so it can't send a pre-arrival email automatically 3 days before a stay.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** by describing your emptiest month in one sentence, and get a letter and two posts to work on. You don't need a card.
+If your booking system can't send emails, you can export the week's arrivals every Monday, upload them as a list and send one email to all of them. Only include information that applies to every guest that week.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to draft an email and social posts for your quietest month. The trial is free for 30 days, without a card.
 
 ## Conclusion
 
-Open last year's bookings and find the worst month. Then look at who did come, because somebody did, and work out why.
+Hotels can bring more guests back by writing to them before they start to plan the next trip. Find the period with the lowest occupancy last year, look at who stayed then and why, and invite that group 6 or 7 weeks ahead.
 
-Those people like your hotel in the rain. Write to them first, six or seven weeks ahead, and tell them the name of the place.
+Set up the check-in question at the same time. It gives you the permission and the reason for each stay, and both make the next email more useful.
 
 ## FAQs about email marketing for hotels
 
 ### Can a hotel email guests who booked through a booking site?
 
-About their stay, usually yes. For offers, get their own agreement first, and the card at check-in is the easiest way. Then check the site's terms and the rules where your guests live.
+Usually yes, if the email is about their stay. For offers and news, get the guest's agreement first, for example at check-in. Check the booking site's terms and the rules where your guests live as well.
 
 ### How often should a hotel send a newsletter?
 
-Four to six times a year suits most places people visit for pleasure. Guests who come for work can hear from you a bit more often, as long as there's something in it they'd use.
+Leisure hotels can send 4 to 6 a year. Business guests can receive emails more often if the content is useful to them.
 
 ### When should a hotel send a pre-arrival email?
 
-Three days ahead for a short break. They've started packing, and you still have time to find a crib. For a longer trip, add one about two weeks before, with anything that needs booking.
+Send it 3 days before a short stay. For a longer trip, add another email about 2 weeks before arrival with anything that needs to be booked in advance.
 
 ### What is the best email marketing software for hotels?
 
-Look at your property system first, especially if what you want is automatic emails around each stay. For seasonal letters, a general email tool gives you more room to write, and the price should decide less than whether you'll enjoy opening it.
+Your property system is the best place for automatic emails around a stay, if it supports them. For seasonal campaigns, use a general email marketing tool such as MailerLite, or Claritia if you also want social posts.
 
 ### Should hotels offer returning guests a discount?
 
-You don't have to. Their old room, a late checkout or something small at breakfast often means more, and your price stays where it is.
+It isn't necessary. The same room, a late checkout or a small extra at breakfast can be a good reason to return, and your room rate stays the same.
 
-### How do you build a hotel email list from nothing?
+### How do you build a hotel email list from scratch?
 
-With the sentence at the desk and a box on your booking page. Three yeses a day is about 90 a month. We've written down more places to ask in our guide to [building an email list](/blog/how-to-build-an-email-list).
+Ask every guest at check-in and add a checkbox to your booking page. Three sign-ups a day add up to about 90 a month. Our guide to [building an email list](/blog/how-to-build-an-email-list) covers more methods.

@@ -1,77 +1,71 @@
 ---
 title: 12 Marketing Campaign Examples From Small Teams (2027)
-description: Twelve real marketing campaign examples from small teams, with what each one did, who counted the results, what luck had to do with it and what to copy.
+description: See 12 real marketing campaign examples from small teams, with the results, who reported them and one step you can copy from each. Includes a one-week plan.
 category: Campaigns
 kind: campaign
 date: 2027-05-17
 ---
 
-Somebody in the meeting says "we should run a campaign for this." Everyone nods. Then everyone looks at you.
+A marketing campaign is a planned set of messages, such as emails, social posts and a web page, that work toward one goal within a fixed period. The goal could be to launch a product, fill an event, raise money or bring customers back.
 
-So you go and find some examples. The first five were made by film directors. The sixth has a singer you've heard of, and a budget bigger than your building. You have 900 email addresses, a phone, and about four free hours before Friday.
+Most well-known marketing campaign examples come from large brands with large budgets. If you run marketing for a small business or a nonprofit, it's hard to apply them when you have a short email list and a few hours a week.
 
-What you need is the man who had $1,000 left on his credit card and offered to spend it on burritos for strangers, so that his mother's bookstore would get through the winter. Or the two people at a library who asked a colleague's grandmother to be in a video.
+This guide covers 12 real campaigns from small teams and organizations. For each one, we explain what the team did, what the result was and which part you can copy. At the end, you'll find a one-week campaign plan that combines several of these ideas. We read all of the sources on December 22, 2026.
 
-The 12 campaigns below are all like that. They're real, they were small, and we read each story on December 22, 2026. For every one you'll find what happened, how much of it was luck, and a piece you can copy this week.
+## Key takeaways
 
-:::answer
-The best marketing campaign examples for a small team have one idea you can say in a sentence, one thing for people to do, and an end date. Think of a waiting list before a shop opens, a small gift for spending over $50, or a request for the last part of a nearly finished goal.
+- The best campaigns for small teams have one clear idea, one action for people to take and an end date.
+- Choose the example that matches your problem, and start with one part of it.
+- Check who reported each result. Many case studies come from the company that sold the software.
+- Plan the follow-up before you start, so new contacts hear from you again.
+- Record which piece brought in each sale or sign-up, so you know what to repeat.
 
-- Pick the example that matches your problem, and copy one piece of it first.
-- Check who reported the result. Often it's the company that sold the software.
-- Know what you'll do with the attention before you ask for it.
-:::
+## Which marketing campaign example fits your goal?
 
-## What is a marketing campaign?
+Use this table to find the most relevant example:
 
-A marketing campaign is a set of pieces, such as emails, posts and a page, that push toward one goal and then stop. The stopping matters more than it sounds. It's what gives people a reason to act on Thursday, and it's what lets you find out whether the thing worked.
-
-You'll see one example of our own along the way, to show how these ideas travel. It's a climbing gym, and we made it up. It has 900 people on its email list and a beginners' night with 20 places. Eleven are taken. Everything the gym borrows is meant to fill the other nine.
-
-## Which marketing campaign example fits your problem?
-
-You don't have to read all 12. Find your problem in the first column and start there:
-
-| Your problem | Start with | Who counted the result |
+| Your situation | Example | Who reported the result |
 |---|---|---|
-| You don't know if anyone wants it | 1. Buffer | Buffer itself |
-| You open in a few weeks | 2. Wimp Decaf | Its email tool |
-| Sales are down and so is your budget | 3. Broadway Books | A newspaper |
-| You're nearly at a goal | 4. Vanderburgh Humane Society | Its donation tool |
-| You have one day to do it | 5. Center for Community Solutions | Its donation tool |
-| You have funny colleagues and no money | 6. Milwaukee Public Library | Public radio |
-| Nobody reads your flyers | 7. The Wright Museum | A museum association |
-| Your ads look like everyone else's | 8. Visit Oslo | Visit Oslo, in an award entry |
-| You're out of photos | 9. Old School Virginia | Public radio |
-| Everyone gets the same email | 10. Kaylin + Kaylin | Its email tool |
-| You change your message every spring | 11. Manning, Iowa | The city itself |
-| You're hoping to go viral | 12. Billy's Donuts | An online magazine |
+| You want to test demand for a product | 1. Buffer | Buffer |
+| You're opening or launching soon | 2. Wimp Decaf | Its email tool |
+| Sales are down and your budget is small | 3. Broadway Books | A newspaper |
+| You're close to a fundraising goal | 4. Vanderburgh Humane Society | Its donation tool |
+| You have one day to raise money | 5. Center for Community Solutions | Its donation tool |
+| You want to make videos with your team | 6. Milwaukee Public Library | Public radio |
+| People ignore your flyers | 7. The Wright Museum | A museum association |
+| Your ads look like your competitors' ads | 8. Visit Oslo | Visit Oslo, in an award entry |
+| You need more photos | 9. Old School Virginia | Public radio |
+| All your contacts get the same email | 10. Kaylin + Kaylin | Its email tool |
+| Your message changes too often | 11. Manning, Iowa | The city |
+| You want to prepare for sudden demand | 12. Billy's Donuts | An online magazine |
 
-That last column is worth a look before you believe any number in this article. A newspaper has no reason to flatter a burrito. A software company telling you how well its customer did has a very good one. It doesn't make the story false, but I'd be slower to put its numbers in my own plan. (We're not claiming any of these teams as Claritia customers, by the way.)
+The last column matters when you use these numbers in your own plan. A news outlet has less reason to present a campaign favorably than a software company writing about its own customer. We aren't presenting any of these organizations as Claritia customers.
+
+To show how each idea applies to a small business, we use one sample business throughout: a climbing gym with 900 email contacts. It wants to fill a beginners' night with 20 places, and 11 are already taken.
 
 ## Product launch campaign examples
 
-### 1. Buffer's landing page (2010)
+### 1. Buffer: a landing page to test demand (2010)
 
-Joel wanted an easier way to schedule tweets. Before he wrote any code, he tried to find out whether anyone else wanted it too.
+Buffer's founder wanted a simpler way to schedule tweets. Before he wrote any code, he checked whether other people wanted it too.
 
-The first version went out seven weeks later, with a plain landing page, and it only worked with Twitter. According to [the company's own history](https://buffer.com/library/from-0-to-1000000-users-the-journey-and-statistics-of-buffer), somebody paid four days after launch, and about 100 people signed up in the first few weeks.
+- **What they did:** the first version was released seven weeks later with a simple landing page. It only worked with Twitter.
+- **Result:** the first customer paid four days after launch, and about 100 people signed up in the first few weeks, according to [the company's own history](https://buffer.com/library/from-0-to-1000000-users-the-journey-and-statistics-of-buffer).
+- **Why it worked:** the page tested whether people would sign up and pay, which is stronger evidence than positive feedback.
 
-A hundred people isn't a lot. But one of them had paid, and that's worth more than a room full of friends saying "great idea." Friends are generous with compliments. They get a lot more careful when there's a card number involved.
+**What to copy:** create one page that describes the product you plan to sell, with a button that says "Tell me when it's ready". Send it to 20 people who have the problem it solves. If more than half of them click, continue. If only 2 or 3 do, change the idea before you spend more time on it.
 
-**Copy this week:** write one page about the thing you're thinking of selling, with one button that says "Tell me when it's ready." Send it to 20 people who have the problem. If 13 of them click, go ahead. If it's three, you've lost an evening and saved a season.
+### 2. Wimp Decaf: a waiting list before opening (2024)
 
-### 2. Wimp Decaf's waiting list (2024)
+Wimp Decaf is a coffee company started by three people. They began collecting email addresses six weeks before they had anything to sell.
 
-Three people were starting a coffee company. On July 5 they put up a small website with a sign-up form and nothing to buy. If you signed up, you got one welcome email with the opening date and a request to tell a friend.
+- **What they did:** on July 5, they published a small website with a sign-up form. New subscribers received one welcome email with the opening date and a request to tell a friend.
+- **Result:** when the store opened on August 16, it had 498 subscribers and received [76 orders that day](https://klaviyo.com/blog/startup-diaries-wimp-decaf) without paid ads. If every order came from the list, about 15% of subscribers bought something.
+- **What to consider:** Klaviyo published this story, and the company uses its email tool. The founder had also run a well-known email site before, so he already had an audience.
 
-When the store opened on August 16, 498 people were on the list, and [76 orders came in that day](https://klaviyo.com/blog/startup-diaries-wimp-decaf) without any paid ads.
+The team also changed its web address days before the first planned launch. It had to set up email again and move the date, so confirm your domain early.
 
-That's the difference between opening a door and opening a door with people outside it. If every order came from the list, about 15 in 100 people bought something on day one.
-
-A few warnings, though. Klaviyo tells this story, and Klaviyo sells the email tool they used. The founder had also run a well-known email site before, so he wasn't starting from an empty address book. And they changed their web address days before the first launch, which meant setting up email all over again and moving the date.
-
-**Copy this week:** put up a waiting list for your next product or class, with a real date on it. The gym's version has three questions, and the third one will be useful later:
+**What to copy:** create a waiting list for your next product or class, and include the date. For the sample gym, the form could look like this:
 
 :::form
 title: Join the list for beginners' night
@@ -79,242 +73,267 @@ text: We run one a month, and people on this list hear first.
 Your name | Tom Alvarez
 Email | tom@example.com
 Have you climbed before? | *Never* / Once or twice / Often
-button: Tell me first
+button: Notify me
 :::
+
+The third question lets the gym send different emails to beginners and experienced climbers, which we cover in example 10.
 
 ## Sales and fundraising campaign examples
 
-### 3. Broadway Books and the burritos (2008)
+### 3. Broadway Books: a small gift with a purchase (2008)
 
-This is my favorite of the 12. Sales at a bookstore in Portland fell so sharply in the 2008 crash that the owner didn't know if it would last the winter. Her son went online and said he'd buy a burrito for anyone who spent more than $50 there. He was going to pay with the last $1,000 on his credit card.
+Sales at Broadway Books, a bookstore in Portland, fell sharply during the 2008 financial crisis. The owner wasn't sure the store would survive the winter.
 
-The store went on to have [its best holiday season up to then](https://www.csmonitor.com/Books/chapter-and-verse/2012/0511/An-indie-bookstore-saved-by-a-tweet), by the owner's account. His blog normally had three or four visits a day, so luck did some of the lifting.
+- **What they did:** the owner's son announced online that he would buy a burrito for anyone who spent more than $50 at the store. He planned to pay with the last $1,000 available on his credit card.
+- **Result:** the store had [its best holiday season up to that point](https://www.csmonitor.com/Books/chapter-and-verse/2012/0511/An-indie-bookstore-saved-by-a-tweet), according to the owner.
+- **Why it worked:** the offer was specific and easy to repeat to a friend. "Spend $50 and get a burrito" gives people a clearer reason to act than "Support local shops".
+- **What to consider:** the son's blog normally had three or four visits a day, so the reach was partly luck.
 
-Still, look at what he offered. "Please support local shops" makes people feel vaguely guilty. "My son will buy you a burrito" is something you tell your coworkers at lunch.
+**What to copy:** choose a small gift and connect it to an order value that still leaves you a profit. Calculate the limit before you announce it. If the gym has $200 to spend and a coffee costs $4, it can offer coffee to the first 50 people who buy a pass.
 
-**Copy this week:** find a small gift you'd enjoy handing over in person, and tie it to an order size that still leaves you a profit. Do the sum before you announce it. If the gym has $200 to spend and a coffee costs $4, that's 50 coffees, so the offer says "for the first 50 people who buy a pass."
+### 4. Vanderburgh Humane Society: the last part of a goal (2024)
 
-### 4. Vanderburgh Humane Society's last $10,000 (2024)
+This animal shelter in Indiana was renovating its adoption kennels and had already raised about $90,000.
 
-The Vanderburgh Humane Society in Indiana was renovating its adoption kennels and had already raised about $90,000. On Giving Tuesday it could have asked people to "support our renovation." It asked for the last $10,000 instead.
+- **What they did:** on Giving Tuesday, it asked for the last $10,000 instead of general support. The page had a video, a short message and a donate button. It also explained why the new waterproof floor mattered: it leaves germs nowhere to settle.
+- **Result:** the campaign [raised $14,176](https://www.giveffect.com/nonprofit-resource-center/?p=6648), according to Giveffect, the donation software it used.
+- **Why it worked:** donors could see that their gift would complete the project. The shelter sent them photos when the work was finished.
 
-The page had a video, a short message and a donate button. It [raised $14,176](https://www.giveffect.com/nonprofit-resource-center/?p=6648), says Giveffect, which makes the software they used.
+**What to copy:** find a goal you've nearly reached and ask for help with the remaining part. The sample gym has 9 places left, so it could send this email to 15 of its most active members:
 
-People like to be the one who finishes something. The team also told donors why a new floor matters to a dog, which is that a waterproof floor leaves germs nowhere to settle. Then, when the work was done, they sent photos. I'd guess that a donor who gets a photo of a clean kennel is easier to write to next year.
+:::copy Invitation to bring a friend
+**Subject:** [Nine] places left at [event name]
 
-**Copy this week:** look for something you've nearly completed and ask for help with the end of it. The gym is at 11 of 20, so it writes to 15 of its friendliest members:
+Hi [First name],
 
-:::copy Nine places left
-**Subject:** Nine places left at beginners' night
+[Eleven] people have signed up for [event name] on [day], and we have room for [nine] more.
 
-Hi Nadia,
+Do you know someone who would like to try [activity]? [Equipment] is included, and [a coach] stays with the group the whole time.
 
-Eleven people have signed up for beginners' night next Thursday, and we have room for nine more.
+You can forward this email or bring a friend with you.
 
-Is there a friend who keeps asking about your climbing? Shoes and a harness are included, and a coach stays with the group the whole time. Forward them this email, or bring them along and we'll look after them.
+**[Reserve a place]**
 
-Jo, front desk
+[Your name]
+[Business name]
 :::
 
-### 5. Center for Community Solutions' 24 hours (2017)
+### 5. Center for Community Solutions: a 24-hour fundraiser (2017)
 
-The Center for Community Solutions in San Diego supports survivors of violence. For Giving Tuesday it doubled its goal to $10,000, asked the board to match gifts, and wrote its emails well ahead of the day.
+This nonprofit in San Diego supports survivors of violence. It ran a one-day campaign for Giving Tuesday.
 
-It also did something easy to overlook. Staff and volunteers gave first, in a small early launch, so when everybody else arrived the page already had gifts on it. Nobody wants to be first on an empty dance floor.
+- **What they did:** the team doubled its goal to $10,000, asked the board to match donations and wrote the emails well in advance. Staff and volunteers donated first, in a small early launch.
+- **Result:** the campaign [raised $26,190 in 24 hours](https://www.causevox.com/blog/giving-tuesday-24-hour-fundraiser-example), according to CauseVox, the fundraising platform it used.
+- **Why it worked:** the page already showed donations when the public launch began, which made other people more comfortable giving.
+- **What to consider:** $10,000 came from one past donor who gave at the last minute after seeing the emails. Without that gift, the total was $16,190.
 
-In 24 hours it [raised $26,190](https://www.causevox.com/blog/giving-tuesday-24-hour-fundraiser-example), as told by CauseVox, whose platform it used. But $10,000 of that came from one past donor at the last minute, who had noticed the emails. Take that gift away and you get $16,190, which is still well past the goal:
+Use the lower number if you plan a similar campaign, because you can't count on one large gift. Both charities still passed their $10,000 goal:
 
 :::chart
-title: What each charity asked for, and what it raised without the surprise gift
+title: Goal and amount raised, without the single $10,000 gift
 unit: $
 series: Goal | Raised
 Vanderburgh Humane Society, 2024: 10000 | 14176
-Community Solutions, without the $10,000 gift: 10000 | 16190
+Center for Community Solutions, 2017: 10000 | 16190
 :::
 
-If you're writing a plan, use the smaller number. You can be grateful for a miracle, but you can't put it in a spreadsheet.
-
-**Copy this week:** ask five friendly customers to go first, one day before you tell everybody else.
+**What to copy:** ask five loyal customers or supporters to take part one day before you announce the campaign to everyone else.
 
 ## Brand awareness campaign examples
 
-### 6. Milwaukee Public Library's videos (2021 to 2023)
+### 6. Milwaukee Public Library: short videos with staff (2021 to 2023)
 
-Visits were far down in the pandemic, so two people at the library started making short, funny videos for TikTok and Instagram. It wasn't their job. They had full-time ones, almost no budget, and colleagues they could talk into acting.
+Library visits fell during the pandemic. Two employees started making short, funny videos for TikTok and Instagram in addition to their full-time jobs.
 
-Two years later the accounts had [250,000 followers between them](https://www.wuwm.com/how-the-milwaukee-public-library-became-a-social-media-star-tiktok-instagram), local public radio reported. The clip with a staff member's grandmother was seen 8.6 million times.
+- **What they did:** they worked with almost no budget and asked colleagues to appear in the videos. They keep a list of their colleagues' skills, such as karate or playing the ukulele, and use it to find ideas.
+- **Result:** after two years, the accounts had [250,000 followers in total](https://www.wuwm.com/how-the-milwaukee-public-library-became-a-social-media-star-tiktok-instagram), according to local public radio. One video with a staff member's grandmother was viewed 8.6 million times.
+- **What to consider:** many of those followers don't live near Milwaukee. For a local business, a smaller audience of nearby customers is more valuable.
 
-They keep a list of what their colleagues can do, such as karate or playing the ukulele. That's the part I'd steal. On a dull Tuesday, when nobody has an idea, you can look down the list and go and find the person with the ukulele.
+**What to copy:** ask each person on your team for one skill or fact that customers wouldn't expect. At the sample gym, the bookkeeper is afraid of heights, so the gym could film her first climb on the easiest wall.
 
-Plenty of those followers live nowhere near Milwaukee. The library is happy with that. If you fix sinks in Milwaukee, you might be less happy, so decide who you want watching before you count them.
+### 7. The Wright Museum: a short comedy series (2026)
 
-**Copy this week:** ask everyone you work with for one thing they can do that customers would never guess. At the gym it turns out that Ruth, who does the books, is afraid of heights. That's a video. You put her on the easiest wall and film her face.
+The creative director at the Charles H. Wright Museum of African American History said he was "tired of flyers" and suggested a different way to promote its events.
 
-### 7. The Wright Museum's sitcom (2026)
+- **What they did:** he created a comedy series set in the museum and wrote its events and shop products into the story.
+- **Result:** the series has [millions of views](https://www.aam-us.org/2026/03/30/what-the-wright-museums-viral-series-teaches-us-about-museum-content/), according to the American Alliance of Museums. The article doesn't say how many viewers visited the museum.
+- **Why it was approved:** he had already tested the format on his own accounts, so he had examples to show. He also connected the idea to a goal his managers cared about, which was more visitors.
 
-The creative director at the Charles H. Wright Museum of African American History was "tired of flyers," as he put it. He'd been filming funny clips with colleagues for his own accounts, so he suggested a sitcom for the museum, with its events and shop items written into the story.
+**What to copy:** look at the statistics for your last video and find the point where most people stopped watching. The museum's creative director does this after each episode and shortens that part in the next one.
 
-It has had [millions of views](https://www.aam-us.org/2026/03/30/what-the-wright-museums-viral-series-teaches-us-about-museum-content/), says the American Alliance of Museums. The article doesn't say how many of those viewers came to the museum.
+### 8. Visit Oslo: criticism as a compliment (2025 award)
 
-If your boss is nervous about this sort of thing, look at how he asked. He'd already tried the style on his own page, so he had something to show. And he talked about what his managers cared about, which was more visitors. They said yes straight away.
+Oslo's tourism office avoided the usual style of travel advertising. Its video, "Is it even a city?", features a resident named Halfdan who complains about Oslo while the video shows its streets.
 
-**Copy this week:** open the statistics for your last video and find the moment when people left. He does this after each one, and tightens that part the next time. In Ruth's video it would probably be the 15 seconds where a coach explains the rope.
+- **What they did:** the complaints describe advantages for visitors. For example, the city is easy to walk around and isn't full of tourists.
+- **Result:** the team reported [7.2 million views on its own channels](https://www.simpleviewinc.com/blog/stories/post/emea-summit-2025-client-awards-celebrating-digital-campaign-excellence-and-best-social-media-campaign/), more than 20 million on X and a 17% increase in flight searches after the launch.
+- **What to consider:** these figures come from an award run by a software company, and Visit Oslo is its client.
 
-### 8. Visit Oslo's unimpressed local (2025 award)
-
-Most travel ads are the same ad: a drone, a sunset, somebody laughing at a salad. Oslo's tourism office went the other way. Its video, "Is it even a city?", stars a resident named Halfdan who complains about the place while beautiful streets go by behind him.
-
-The team reported [7.2 million views on its own channels](https://www.simpleviewinc.com/blog/stories/post/emea-summit-2025-client-awards-celebrating-digital-campaign-excellence-and-best-social-media-campaign/), more than 20 million on X, and a 17% rise in flight searches after launch. Those numbers come from an award run by a software company, and Visit Oslo is its client, so keep the salt handy.
-
-The trick works because his complaints are compliments. The city is easy to walk around, and it isn't full of tourists. How awful.
-
-**Copy this week:** write down three complaints about your business that are really praise, and post one. The gym has a good one:
+**What to copy:** write down three complaints about your business that are really compliments, and publish one. For the sample gym, it could look like this:
 
 :::post instagram
 from: Your climbing gym
 when: Friday at 18:00
-"I came for one hour and stayed for three. My arms are useless today."
-We hear this most Fridays. If you've never climbed, beginners' night is the place to start.
+"I came for one hour and stayed for three. My arms are so tired today."
+We hear this most Fridays. If you've never climbed before, beginners' night is a good place to start.
 :::
 
-### 9. Old School Virginia's cheap cameras (2013)
+### 9. Old School Virginia: photos from local partners (2013)
 
-Virginia's tourism office wanted its local partners to join a campaign. Many of them had less than $10,000 to spend on advertising. So it asked for pictures in place of money. Each town got a cheap film camera in the mail, and a request for seven shots of the coolest things there.
+Virginia's tourism office wanted small towns to join a campaign, but many of them had less than $10,000 to spend on advertising.
 
-The photos became Old School Virginia, where travelers could add their own and enter contests. [Over 40,000 entries](https://www.wvtf.org/arts-culture/2013-08-22/showing-the-love-for-old-school-virginia) arrived from 68 countries, public radio reported.
+- **What they did:** the office asked for photos instead of money. It mailed each town a low-cost film camera and asked for seven photos of the best things there. Travelers could then add their own photos and enter contests.
+- **Result:** the campaign received [more than 40,000 entries](https://www.wvtf.org/arts-culture/2013-08-22/showing-the-love-for-old-school-virginia) from 68 countries, according to public radio.
+- **Why it worked:** "Take seven photos" is a clear request that anyone can complete. "Contribute content to our campaign" is not.
+- **What to consider:** the office wanted visitors from places such as New York and North Carolina, but 2,000 entries came from Germany. Contests also attract people who only want the prize.
 
-A state office isn't a small team, I know. It's on this list because the towns were tiny, and because "take seven photos" is a request that anybody will say yes to. "Please contribute content to our campaign" gets a very different response.
+A state tourism office isn't a small team, but the towns that took part were small.
 
-One thing went sideways. The office was hoping for people from places like New York and North Carolina, and 2,000 of the entries came from Germany. Contests attract people who like contests. Choose a prize that only your future customers would want.
-
-**Copy this week:** give a cheap camera to five regulars and ask for their seven favorite things about your place. That's up to 35 photos, and none of them will look like stock pictures. Ask for permission to publish them when you hand over the camera.
+**What to copy:** give a low-cost camera to five regular customers and ask each of them for seven photos of your business. This gives you up to 35 original photos. Ask for permission to publish them when you hand over the camera. If you run a contest, choose a prize that only your target customers would want.
 
 ## Customer retention campaign examples
 
-### 10. Kaylin + Kaylin's pickle quiz (2025)
+### 10. Kaylin + Kaylin: a quiz to group subscribers (2025)
 
-This Los Angeles pickle company moved to Mailchimp in early 2025 and added a pop-up with a short quiz. Spicy or sweet? Your answer puts you in a group, and the group decides which emails you get.
+Kaylin + Kaylin is a pickle company in Los Angeles. It moved to Mailchimp in early 2025 and started sending different emails to different groups.
 
-The [open rate went from 20.5% in February to 54.4% in July](https://mailchimp.com/case-studies/kaylin-and-kaylin-pickles-increase-engagement-switch-klaviyo/). Mailchimp is the one telling the story, and two things changed at once: the tool, and the habit of grouping people, which was new. Their manager gives the credit to the groups. The page doesn't say what happened to sales.
+- **What they did:** the company added a pop-up with a short quiz that asks whether visitors prefer spicy or sweet pickles. The answer decides which emails they receive.
+- **Result:** its [open rate rose from 20.5% in February to 54.4% in July](https://mailchimp.com/case-studies/kaylin-and-kaylin-pickles-increase-engagement-switch-klaviyo/). The company's manager credits the groups.
+- **What to consider:** Mailchimp published this case study, and the company changed its tool and its method at the same time. The page doesn't say how sales changed.
 
-I believe the manager. If you've told a company that you like sweet pickles and it writes to you about sweet pickles, you'll open that.
-
-**Copy this week:** add one question to your sign-up form, but only if you'll do something different with each answer. That's what the gym's third question is for:
+**What to copy:** add one question to your sign-up form, but only if you'll send a different email for each answer. The sample gym could use its question about experience like this:
 
 :::board
-title: One question, three different emails
+title: One question, three first emails
 columns: Climbed before? | People | First email
 Never | 410 | What happens at beginners' night
-Once or twice | 290 | How to get past your first hard route
+Once or twice | 290 | How to climb your first harder route
 Often | 200 | New routes on the main wall this week
 pop: mail | Write this one first | "Never" is the largest group
 :::
 
-### 11. Manning, Iowa's one slogan (2017 to 2025)
+### 11. Manning, Iowa: one message for eight years (2017 to 2025)
 
-Manning has one line, "It's Refreshing," and it's been saying it since 2017: on a new website in 2020, in a newsletter every other month from 2023, in short videos and in ads it shares with the state tourism office.
+The city of Manning has used the same slogan, "It's Refreshing", since 2017.
 
-In 2025 it won a state award for places with marketing budgets under $50,000. The city says its [hotel tax income nearly tripled in four years](https://www.kdsnradio.com/news.asp?key=3798). A lot of things can fill a hotel, so the slogan should probably share the credit.
+- **What they did:** the slogan appeared on a new website in 2020, in a newsletter every two months from 2023, in short videos and in ads shared with the state tourism office.
+- **Result:** in 2025, Manning won a state award for places with marketing budgets under $50,000. The city says its [hotel tax income nearly tripled in four years](https://www.kdsnradio.com/news.asp?key=3798).
+- **What to consider:** many factors affect hotel bookings, so the slogan can't explain the whole increase.
 
-By about the third month you'll be bored of your own message. That's normally when customers start to notice it. They weren't in the meeting where you all got tired of it.
+Your team will tire of a message long before customers do, because the team sees it every day.
 
-**Copy this week:** write down the one thing you'd like people to remember, in under six words. The gym goes with "Your first climb starts here." Put it on the door, in your email footer and on your profiles. Then leave it alone for a year, which is the hard part.
+**What to copy:** write one message in under six words and use it for a year on your website, in your emails and on your social profiles. The sample gym could use "Your first climb starts here."
 
 ## Viral marketing campaign example
 
-### 12. Billy's Donuts and its long line (2019)
+### 12. Billy's Donuts: a post that spread overnight (2019)
 
-Billy By's parents had just opened a donut shop in Missouri City, Texas, and hardly anyone was coming in. He had about 20 followers on Twitter. He posted a few photos to let his friends know about it.
+Billy By's parents had just opened a donut shop in Missouri City, Texas, and had very few customers. He had about 20 followers on Twitter.
 
-Strangers shared them all evening. One was a YouTuber with a large following. In the morning there was a line out the door.
+- **What they did:** he posted a few photos of the shop to tell his friends about it. Strangers shared the post, including a YouTuber with a large following.
+- **Result:** there was a line outside the shop the next morning, and [the long lines continued for a month](https://www.inverse.com/input/features/doughnut-shop-billys-donuts-independent-stores-viral-twitter-facebook).
+- **What to consider:** the family normally made about 1,000 donuts a day and suddenly needed four times as many. They sold out, closed early and asked relatives to help.
 
-What did he do right? He was a son being nice about his parents' shop, and then he got lucky.
+You can't plan for a post to go viral, but you can prepare for higher demand. The same article describes a grocer in Australia whose post also spread widely. Customers came, but she couldn't afford to restock, and the shop closed.
 
-What came next is more useful. The family usually made about 1,000 donuts a day. Suddenly they needed four times that. They sold out, closed early and called in the relatives. [The long lines lasted a month](https://www.inverse.com/input/features/doughnut-shop-billys-donuts-independent-stores-viral-twitter-facebook), and Billy worked weekends in the shop on top of his weekday job.
+**What to copy:** before you promote an offer, answer three questions:
 
-The same article has a sadder one. A grocer in Australia wrote an honest post that spread too. People came, but she couldn't afford to restock the shelves, and the shop closed.
+- Who can help if you receive four times your usual orders?
+- What will you tell customers when you sell out?
+- Where can they leave an email address to hear about the next batch?
 
-**Copy this week:** imagine four times your normal orders, tomorrow. Who would you call? What would you say when you sell out? Where could people leave their email address, so you can tell them about the next batch? If you've got three answers, go ahead and post.
+## What do successful marketing campaigns have in common?
 
-## What do good marketing campaigns have in common?
+These 12 campaigns share four characteristics:
 
-After 12 of these, you start to see the same things:
+- **A simple idea:** you can explain it in one sentence, such as "Spend $50 and get a burrito."
+- **A specific action:** people know exactly what to do, whether that's giving to the last $10,000, choosing spicy or sweet, or taking seven photos.
+- **Real people:** many of them feature employees, residents, customers or family members instead of stock photos.
+- **A follow-up:** the coffee company emailed its list on opening day, and the animal shelter sent photos to its donors.
 
-- **You can say the idea in one breath.** A burrito if you spend over $50. If yours needs a slide, it isn't ready yet.
-- **The next step is small and exact.** Give to the last $10,000. Pick spicy or sweet. Take seven photos.
-- **There's a real person in it.** We remember Halfdan and somebody's grandmother. I couldn't describe one stock photo from this year.
-- **Something happens afterward.** The coffee list got an opening-day email, and the kennel donors got pictures. Without that, you've had a nice day and you start again from zero.
+## A one-week marketing campaign plan
 
-Money isn't on the list. Posting photos of donuts is free.
+This plan combines ideas from five of the examples to fill the 9 remaining places at the sample gym's beginners' night, which takes place the following Thursday.
 
-## A one-week marketing campaign to copy
-
-So let's fill those nine places. Beginners' night is next Thursday, and the gym borrows from five of the examples:
-
-| Day | Piece | What it says | Borrowed from |
+| Day | Piece | Message | Based on |
 |---|---|---|---|
-| Monday | Sign-up page | The date, the price and "nine places left" | Example 4 |
-| Tuesday | Email to 15 friendly members | "Would you bring someone?" | Example 5 |
-| Wednesday | Video | Ruth, who's afraid of heights, on the easy wall | Example 6 |
-| Thursday | Email to all 900 | What to wear, who it's for, how many places remain | Example 4 |
-| Friday | Post | A photo taken by a member, with permission | Example 9 |
-| Sunday | Email to anyone who clicked and didn't book | "Is it the heights? Come and watch first" | Example 10 |
+| Monday | Sign-up page | The date, the price and "9 places left" | Example 4 |
+| Tuesday | Email to 15 active members | "Would you like to bring a friend?" | Example 5 |
+| Wednesday | Video | The bookkeeper's first climb | Example 6 |
+| Thursday | Email to all 900 contacts | Who it's for, what to wear and how many places remain | Example 4 |
+| Friday | Social post | A photo taken by a member, with permission | Example 9 |
+| Sunday | Email to people who clicked but didn't book | "Do you have questions about your first climb?" | Example 10 |
 
-Change the number on the page every time somebody books. "Nine places left" on a night that sold out on Friday makes you look asleep. When it does fill up, turn the page into a waiting list for the next one.
+Update the number of places on the page after each booking. When the event is full, change the page to a waiting list for the next one.
 
-Then comes the step everybody skips, because by then they're tired. Write down where each booking came from. The gym's list could look like this:
+### Track the results of each piece
+
+After the campaign, record where each booking came from. The results for the sample gym could look like this:
 
 :::board
-title: What filled the last nine places
+title: Where the last 9 bookings came from
 columns: Piece | Day | Places filled
 Email to 15 members | Tuesday | 3 of 9
-Video with Ruth | Wednesday | 1 of 9
+Video with the bookkeeper | Wednesday | 1 of 9
 Email to all 900 | Thursday | 3 of 9
 Photo from a member | Friday | 0 of 9
 Email to people who clicked | Sunday | 2 of 9
-pop: mail | Fifteen people filled three places | So did nine hundred
+pop: mail | The small list did as well | 15 people and 900 people each filled 3 places
 :::
 
-One email to 15 friends did as well as one email to 900 people. Next time the gym starts with 30 friends, and drops the Friday photo, or at least gives it a link that's easier to find. No case study could have told them that, including the 12 above.
+In this example, the email to 15 members brought in as many bookings as the email to 900 contacts. Next time, the gym could invite 30 members first and replace the Friday photo with something else.
 
-## Plan a marketing campaign with Claritia
+## How to plan a marketing campaign with Claritia
 
-[Claritia](/platform/campaigns) is our product, and planning a week like that one is its main job.
+A campaign like this needs a page, three emails, two posts and a schedule. [Claritia](/platform/campaigns) is our agentic marketing platform, and it can plan and draft the whole campaign from one sentence.
 
-You type a line, such as "Fill the last nine places at our beginners' night next Thursday." It suggests the pieces and the days, drafts the emails, the posts and the sign-up form in your voice, and puts them on one calendar. You change what you don't like. Nothing goes out until an owner approves it.
+Here is how it works:
 
-This is a restaurant's new menu, spread over five days:
+1. **Describe the goal.** For example: "Fill the last 9 places at our beginners' night next Thursday."
+2. **Review the plan.** Claritia suggests the pieces and the days, and puts them on one calendar.
+3. **Edit the drafts.** It writes the emails, the posts and the sign-up form in your brand's voice.
+4. **Approve each piece.** An owner has to say yes before anything is sent or published.
+
+This is a five-day campaign for a restaurant's new menu:
 
 ![A spring menu campaign in Claritia, planned over five days with emails, posts and a tasting sign-up](/assets/blog/ui/ui-campaigns-calendar.webp)
 
-It posts to LinkedIn, Instagram, X and Facebook. It doesn't post to TikTok, so if you're planning to be the next Milwaukee library, publish those videos from the app itself or use a tool like Buffer. There's also no free plan, only a 30-day trial. And it doesn't know which of your colleagues is afraid of heights. You'll have to ask around.
+There are some limits to know about:
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** with one sentence about the thing you need to fill or sell, and have the week drafted before your next meeting.
+- Claritia posts to LinkedIn, Instagram, X and Facebook. For TikTok, publish from the app itself or use a tool such as Buffer.
+- There's no free plan. Paid plans start at $49 a month after a 30-day trial.
+- The ideas about your team and your customers have to come from you.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to plan your next campaign. Describe the event you need to fill or the product you want to sell, and review the first drafts.
 
 ## Conclusion
 
-Go back to the table, find your problem, and do only the "Copy this week" part of that example. It'll take an hour or two. If people respond, build the rest of the week around it. If they don't, you found out for the price of an evening.
+Small teams can run effective campaigns with one clear idea, a specific action and an end date. Choose the example closest to your situation, copy one part of it and measure the response before you add more.
 
-And when that meeting comes round again, you can say "remember the burritos?" It's a better start than a singer.
+Before you start, write down your goal and your current numbers. After the campaign ends, compare the results and keep the pieces that worked.
 
 ## FAQs about marketing campaign examples
 
+### What is a marketing campaign?
+
+A marketing campaign is a planned set of messages that work toward one goal within a fixed period. It can include emails, social posts, ads, events and a web page.
+
 ### How much does a small marketing campaign cost?
 
-It can be almost nothing. In these examples one person paid for burritos and another posted photos for free. Your hours are usually the bigger cost, so count those before you count the ads.
+It can cost very little. In these examples, Broadway Books offered burritos and Billy's Donuts posted photos for free. For most small teams, the main cost is the time spent on planning and writing.
 
 ### How long should a marketing campaign run?
 
-One to three weeks suits most small teams. A single day works when the date does some of the work for you, like Giving Tuesday, but then the preparation has to start weeks before.
+One to three weeks works for most small teams. A one-day campaign can work around a fixed date such as Giving Tuesday, but you need to prepare it weeks in advance.
 
 ### What is an example of a drip campaign?
 
-A drip campaign is a short series of emails that goes out over days or weeks after someone signs up. Wimp Decaf had the shortest one possible, a single welcome email. You could add a tip on day three and an invitation on day seven. Our [welcome email examples](/blog/welcome-email) show a whole series.
+A drip campaign is a series of automatic emails sent over days or weeks after someone signs up. For example, you could send a welcome email right away, a tip on day 3 and an invitation on day 7. Our [welcome email examples](/blog/welcome-email) include a full series.
 
 ### How do I know if my marketing campaign worked?
 
-Choose one number before you start, such as places filled or orders placed, and write down where it is today. Look at it again when the campaign ends. Views are nice, and they're no help if the number you chose hasn't moved.
+Choose one measure before you start, such as places filled or orders placed, and record the current number. Compare it with the number at the end of the campaign. Views and likes are useful only if that measure also improves.
 
 ### What should I do between campaigns?
 
-Keep in touch, with less effort. A regular email is enough for most businesses, and we have a list of [newsletter ideas](/blog/newsletter-ideas) for the weeks when nothing's happening. If you'd like to post as well, our [small business guide to social media](/blog/social-media-marketing-for-small-business) helps you choose where.
+Stay in touch with a regular email. Our list of [newsletter ideas](/blog/newsletter-ideas) can help when you have no news, and our guide to [social media for small businesses](/blog/social-media-marketing-for-small-business) explains how to choose a network for your posts.
