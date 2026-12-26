@@ -1,4 +1,4 @@
-# Files the site never serves stay out of the image (Caddyfile refuses them too).
+# Files the site never serves: deploy/publish.sh leaves them out (Caddyfile refuses them too).
 .git
 .github
 .gitignore

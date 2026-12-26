@@ -1,10 +1,11 @@
 # tryclaritia.com
 
 Static site for Claritia. Plain HTML, CSS and a little JavaScript: no WordPress, no build step, no library.
-Push to `main` and OVH deploys it: `.github/workflows/build-images.yml` builds the image (`Dockerfile`, Caddy with the
-rules in `Caddyfile`), publishes `ghcr.io/perceptric/claritia-site`, and the server's autodeploy container restarts the
-site within 5 minutes. The run then checks the server shows the new commit at `/version.json`. On the server the site
-lives in `/docker/claritia-site/` (`deploy/docker-compose.yml`), behind Traefik. `.htaccess` is the old Hostinger
+Push to `main` and it's live in a minute or two. The OVH server does it by itself, without GitHub Actions: the `claritia-publisher`
+container looks for new changes every minute (`deploy/publish.sh`), publishes the blog articles that are due
+(`tools/blog-schedule.txt`) and hands the finished site to the `claritia-site` container, Caddy with the rules in `Caddyfile`,
+behind Traefik. `/version.json` shows the commit that's live. If something doesn't go live, `docker logs claritia-publisher` on the
+server says why. The setup is in `/docker/claritia-site/` there (`deploy/docker-compose.yml`). `.htaccess` is the old Hostinger
 version of the rules, kept for reference.
 
 The home page shows the product: forms, meetings, workflows and routing, a sample of the app, the tools it connects,

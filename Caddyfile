@@ -1,5 +1,5 @@
 # tryclaritia.com on the OVH server (Dec 2026), in place of Hostinger's .htaccess (kept for reference): the same rules,
-# served by Caddy behind Traefik (which handles HTTPS). Built by Dockerfile, published by .github/workflows/build-images.yml.
+# served by Caddy behind Traefik (which handles HTTPS). Put live by deploy/publish.sh.
 {
 	auto_https off
 	admin off

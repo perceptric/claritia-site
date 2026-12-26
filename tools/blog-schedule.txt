@@ -1,5 +1,6 @@
 # Articles the owner said yes to, and when each one goes live (UTC): 3 to 5 a day at random times, weekends included.
-# .github/workflows/publish-blog.yml runs tools/blog-publish.py every 15 minutes, which publishes only what's listed here.
+# The server checks this list every minute (deploy/publish.sh) and publishes only what's here. Keep the line of an article that's
+# live while its file is still in blog/drafts/: taking the line out takes the article off the site.
 # When it goes live, article, the day its prices were last read on the companies' own pages. Change the last date only
 # after reading them again.
 2026-12-26T11:38 agentic-marketing 2026-12-22

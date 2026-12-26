@@ -33,7 +33,7 @@ if ! python3 tools/blog-publish.py --planned --go > "$WORK/out" 2>&1; then
   exit 1
 fi
 printf '{"commit":"%s"}\n' "$commit" > version.json
-# The same files stay out as in .dockerignore. Unchanged files are left alone, and the new pages arrive before old ones go.
+# What's in .dockerignore stays out. Unchanged files are left alone, and the new pages arrive before old ones go.
 rsync -rlc --delete-after --exclude-from=.dockerignore --exclude=.dockerignore ./ "$SITE/"
 printf '%s' "$now" > "$WORK/live"
 say "Live: $now"
