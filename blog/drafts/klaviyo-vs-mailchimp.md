@@ -1,44 +1,38 @@
 ---
 title: Klaviyo vs Mailchimp: Pricing, Features and Limits (2027)
-description: Klaviyo and Mailchimp cost about the same up to 5,000 contacts. See what each does best for a small store in 2027, where prices split, and how to choose calmly.
+description: Klaviyo and Mailchimp cost about the same up to 5,000 contacts. See what each does best for a small store in 2027, where prices split, and which to choose.
 category: Email
 kind: versus
 logos: /assets/logos/klaviyo.png, /assets/logos/mailchimp.svg
 date: 2027-01-26
 ---
 
-Choosing between Klaviyo and Mailchimp gets easier once you know what your emails should react to. If you'd like them to follow what each person buys, Klaviyo is the stronger pick. If they're mostly news and offers for everyone, you'll find Mailchimp easier to learn.
+Klaviyo is the better choice when your emails should react to what each customer buys. Mailchimp is the better choice when you mostly send news and offers to everyone, and it is easier to learn.
 
-[Klaviyo](https://www.klaviyo.com/) is an email and text marketing platform built around customer data, and it suits you if you run an online store with regular orders. [Mailchimp](https://mailchimp.com/) is a general email marketing tool with automations, templates and landing pages. It's a good match if you send newsletters, sell a service or have a smaller shop.
+[Klaviyo](https://www.klaviyo.com/) is an email and text marketing platform built around customer data. It suits online stores with regular orders. [Mailchimp](https://mailchimp.com/) is a general email marketing tool with automations, templates and landing pages. It suits newsletters, service businesses and smaller shops.
 
-Price won't settle it for you if your list is small. The two popular plans cost the same at 500, 1,500, 2,500 and 5,000 contacts, and Mailchimp becomes the cheaper one as you grow past that.
+Price rarely decides it for a small list. The two most popular plans cost the same at 500, 1,500, 2,500 and 5,000 contacts, and Mailchimp becomes cheaper above that.
 
-The wrong fit costs you in other ways. You could spend weekends learning a tool you use a tenth of, or find that the reorder email you've been dreaming up won't fit in the one you picked.
+This comparison covers what each tool costs as your list grows, who each one counts, and how they differ in store emails, texts and ease of use. It ends with a recommendation for different kinds of shop.
 
-**By the end of this comparison, you'll know:**
-
-- What each tool costs as your list grows, and who it counts
-- Where you'd feel the difference in store emails, texts and ease of use
-- Which one fits a shop like yours, and when a third option makes sense
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to run your store's emails, social posts and sign-up forms from one plan.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to write your store's emails, social posts and sign-up forms in one place.
 
 ## Key takeaways
 
-- Klaviyo Email and Mailchimp Standard cost you the same at most sizes up to 5,000 contacts: $20 for 500, $60 for 2,500 and $100 for 5,000.
-- From 10,000 contacts, you'd pay more for Klaviyo. At 50,000 it's $720 against Mailchimp's $450.
-- Klaviyo counts everyone you can email. Mailchimp counts unsubscribed people too, until you archive them.
-- Klaviyo suits you if your store gets regular repeat orders. Mailchimp suits newsletters, services and smaller shops.
-- You can try both for free, and a week with your own products will tell you more than any table.
+- Klaviyo Email and Mailchimp Standard cost the same at most sizes up to 5,000 contacts: $20 for 500, $60 for 2,500 and $100 for 5,000.
+- From 10,000 contacts, Klaviyo costs more. At 50,000 it is $720 a month, against Mailchimp's $450.
+- Klaviyo counts everyone you can email. Mailchimp also counts unsubscribed people until you archive them.
+- Klaviyo suits stores with regular repeat orders. Mailchimp suits newsletters, services and smaller shops.
+- Both have a free plan, so you can test each one with your own products before you pay.
 
 ## Klaviyo vs Mailchimp comparison
 
-The free plans are twins, so the rows that'll separate these two for you are texts and automations:
+The free plans are almost identical. The biggest differences are in texts and automations:
 
 | | Klaviyo | Mailchimp |
 |---|---|---|
 | Best for | Stores that sell online every day | Newsletters and small shops |
-| Free plan | 250 profiles, 500 emails a month | 250 contacts, 500 emails a month |
+| Free plan | 250 profiles, 500 emails a month | 250 contacts, 500 emails a month, 250 a day |
 | First paid plan | Email, from $20 | Essentials, from $13 |
 | Emails included | 10 per person | 10 to 15 per person, by plan |
 | Texts | Built in, billed by use | An extra on paid plans |
@@ -46,11 +40,11 @@ The free plans are twins, so the rows that'll separate these two for you are tex
 
 Prices come from [Klaviyo](https://www.klaviyo.com/pricing) and [Mailchimp](https://mailchimp.com/pricing/marketing/), read on December 22, 2026.
 
-To make this less abstract, picture yourself with a small coffee roastery that sells beans online. (We invented it, but the prices are real.) You have a few thousand customers, a growing newsletter and exactly one person looking after both. That's you, usually with flour-fine coffee dust on your sleeves.
+To show what these differences mean in practice, we'll use an illustrative example with real prices. A coffee roastery sells beans online. It has a few thousand customers and a growing newsletter, and the owner looks after both.
 
 ## Klaviyo vs Mailchimp pricing
 
-It's a tie on most small lists, and Mailchimp wins on larger ones. The two plans you'd most likely compare are Klaviyo's Email plan and Mailchimp's Standard plan. Here they are at full monthly prices, before any sale, read on December 22, 2026:
+The two are tied on most small lists, and Mailchimp is cheaper on larger ones. The closest match is Klaviyo's Email plan and Mailchimp's Standard plan. These are full monthly prices, before any sale, read on December 22, 2026:
 
 :::chart
 title: Monthly price by list size
@@ -65,189 +59,191 @@ series: Klaviyo Email | Mailchimp Standard
 50,000 people: 720 | 450
 :::
 
-You'll see the gap open at 10,000 people and get wide at 15,000, where Klaviyo costs you $120 more a month.
+The gap opens at 10,000 people and widens at 15,000, where Klaviyo costs $120 more a month.
 
-There are two exceptions on your way up:
+Two details change the picture for smaller lists:
 
-- **At 1,000 people, Klaviyo is cheaper.** It has a $30 step there. On Mailchimp you'd pay for the 1,500 size, which is $45 on Standard.
-- **Mailchimp has a lower plan.** Essentials is $75 for 5,000 contacts, and it's a fair choice if you mostly send newsletters. Its automations stop at four steps, so a longer welcome series won't fit.
+- **At 1,000 people, Klaviyo is cheaper than Standard.** It has a $30 step there. Mailchimp charges for its 1,500 size, which is $45 on Standard.
+- **Mailchimp has a lower plan.** Essentials costs $75 for 5,000 contacts and works well for newsletters. Its automations stop at four steps, so a longer welcome series won't fit.
 
 ### How Klaviyo and Mailchimp count contacts
 
-This can matter more to you than the price list, because the same people can put you in two different sizes. Say your roastery has 5,800 contacts, and 800 of them have unsubscribed.
+The count can matter more than the price list, because the same people can put you in two different sizes. Klaviyo leaves out people who have unsubscribed from email. Mailchimp [counts unsubscribed people](https://mailchimp.com/help/about-mailchimp-pricing-plans/) until you archive them.
 
-- **Klaviyo** leaves out people who've unsubscribed from email, so you'd pay for 5,000. That's $100.
-- **Mailchimp** [counts unsubscribed people](https://mailchimp.com/help/about-mailchimp-pricing-plans/) until you archive them, so you'd pay for 5,800. That's the next size up, at $135.
+The roastery has 5,800 contacts, and 800 of them have unsubscribed:
 
-:::stats
-title: One roastery, two ways to count
-5,000 | people on your Klaviyo bill
-5,800 | people on your Mailchimp bill
-$35 | a month between them
+:::board
+title: The same 5,800 contacts on two bills
+columns: Contacts | Klaviyo Email | Mailchimp Standard
+5,000 subscribed | Klaviyo counts them | Mailchimp counts them
+800 unsubscribed | +Klaviyo leaves them out | -Mailchimp counts them
+Size you pay for | 5,000 on Klaviyo | 10,000 on Mailchimp
+Monthly price | $100 on Klaviyo | $135 on Mailchimp
+pop: users | $35 more on Mailchimp | Until the 800 are archived
 :::
 
-So the same people would cost you $35 more a month on Mailchimp, until you tidy up.
+Mailchimp's next price after 5,000 is for 10,000 contacts, which is why 800 extra people change the bill. Archiving them removes the difference.
 
-There's a catch on the other side, though. Klaviyo counts shoppers who gave you their email at checkout and never signed up. If you get lots of one-time buyers (hello, December), that group can be large, and our [Klaviyo pricing guide](/blog/klaviyo-pricing) shows how to keep it under control.
+Klaviyo has its own catch. It counts shoppers who gave their email at checkout and never signed up. If you have many one-time buyers, that group can be large, and our [Klaviyo pricing guide](/blog/klaviyo-pricing) shows how to keep it under control.
 
-***Pro tip:** Mailchimp bills you on the highest contact count of the month. If you plan to archive people, it's best done before you import a new list, so the two groups never count at the same time.*
+***Pro tip:** Mailchimp bills by the highest contact count of the month. Archive old contacts before you import a new list, so the two groups never count at the same time.*
 
 ## Ecommerce emails
 
-Klaviyo is ahead here, since store emails are what it was made for. It keeps each shopper's views and orders on one page, and you can use them in almost any email.
+Klaviyo is stronger here, because store emails are what it was made for. It keeps each shopper's views and orders on one page, and you can use that data in almost any email.
 
-At the roastery, you could write to people who've bought the same beans twice and are likely to be running low. Your email arrives when the bag is nearly empty, which is about the only time anyone wants to hear about coffee beans.
+The roastery could write to people who have bought the same beans twice and are likely to be running low. The email arrives when the bag is nearly empty, which is when a reminder is most useful:
 
 :::email
 from: Your coffee roastery
-subject: Lena, how's that second bag holding up?
+subject: Lena, are you running low on beans?
 photo: coffee-with-a-view
-By our guess you've got about four mornings left.
+Your second bag of house blend should be nearly finished by now.
 We're roasting the same beans on Tuesday, and we can have a bag at your door by Friday.
 button: Send me another bag
+pop: cal | Timed to her last order | It goes out by itself
 :::
 
-That's an email you'd be glad to get yourself. And once you've built it, it goes out to the right person at the right time while you're busy roasting.
+Klaviyo's automated emails cover the moments that bring stores the most sales. You can start from any of these:
 
-Klaviyo's automated emails cover the moments that bring stores the most sales, so you can start from any of these:
-
-- The first visit
-- The cart left behind
-- The thank-you after an order
-- The "we miss you" note
+- A first visit
+- An abandoned cart
+- A thank-you after an order
+- A win-back message for customers who have gone cold
 
 [![Klaviyo's homepage](/assets/blog/tools/klaviyo.webp)](https://www.klaviyo.com/)
 
-Mailchimp connects to Shopify, WooCommerce and Wix, and it can send many of the same emails. If your shop gets a few orders a day, that's often all you need.
+Mailchimp connects to Shopify, WooCommerce and Wix, and it can send many of the same emails. If your shop gets a few orders a day, that is often enough.
 
-You'd feel the limits when you want to combine several conditions, such as what someone bought, how often and how long ago.
+You reach Mailchimp's limits when you want to combine several conditions, such as what someone bought, how often and how long ago. At the roastery, those three facts decide which email each customer should get:
 
-:::figure nurture
-title: Two customers, two different emails
-Someone who buys every month could get a "running low?" note from you. Someone who bought one gift bag last year could get your holiday news.
+:::board
+title: Four customers, four different emails
+columns: Customer | Orders | Last order | Next email
+Lena | 6 orders | 24 days ago | #Running low?
+Omar | 1 gift order | 11 months ago | #Holiday blend
+Grace | 2 orders | 5 months ago | #We miss you
+Ben | 1 order | 3 days ago | #Brewing guide
+pop: flow | Orders choose the email | Nobody gets all four
 :::
 
-If you caught yourself nodding at that split, it's a good sign you'd use what Klaviyo gives you. If it sounded like homework, that tells you something too.
+If you'd use a split like this every month, you'd get good value from Klaviyo. If you'd send all four people the same newsletter, you don't need it.
 
 ## Ease of use
 
-Mailchimp is the easier one for you to start with. It's been teaching beginners for a long time, and it shows in three places:
+Mailchimp is easier to start with. It has served beginners for a long time, and it shows in three places:
 
-- **The editor** is friendly and hard to get lost in
-- **The templates** cover most occasions, so you rarely face a blank page
-- **The guides** answer nearly any question you'd type into a search box
-
-Klaviyo gives you more to work with, so it takes longer to learn. If you're like many store owners, you'll need a weekend to feel at home.
-
-That weekend has a real cost for you at the roastery, because you're also the one packing the orders:
-
-:::week
-title: Your week, with a new email tool in it
-Thu | list | Pack the orders | As always
-Fri | bolt | Roast for the weekend | From 7:00
-Sat | gear | Connect the shop, look around | After closing
-Sun | pen | Build your first automation | There goes your slow morning
-Mon | mail | Your first reorder email is on | Worth it
-:::
-
-If your own week already looks full, it's completely fine to start with the easier one. You can always move up later, once you know what you're missing.
+- **The editor** is friendly and simple to find your way around.
+- **The templates** cover most occasions, so you rarely start from a blank page.
+- **The guides** answer most questions a new user would ask.
 
 [![Mailchimp's homepage](/assets/blog/tools/mailchimp.webp)](https://mailchimp.com/)
 
+Klaviyo gives you more to work with, so it takes longer to learn. Many store owners need about a weekend to feel comfortable: one day to connect the shop and look around, and one to build the first automation.
+
+That time matters when one person does everything. The roastery's owner also roasts and packs the orders, so the weekend has to come from somewhere. If your week is already full, start with the easier tool and move later, once you know what you're missing.
+
 ## Texts
 
-If texts are part of your plan, Klaviyo is the one for you. They live beside your emails, so one automation can send an email first and a text two days later. Each paid plan comes with $5 of messages a month, so you can try it.
+Choose Klaviyo if texts are part of your plan. They sit beside your emails, so one automation can send an email first and a text two days later. Each paid plan includes $5 of messages a month, which covers a small test.
 
-For your roastery's reorder reminder, you could set it up like this:
+For the roastery's reorder reminder, the automation could work like this:
 
 :::steps
-title: An email first, and a text only if it's needed
-mail | Your email goes out | "Running low on beans?"
-cal | You wait two days | Some people reorder right away
-chat | Then you send a text | Only to people who said yes to texts
-heart | A new bag is on its way | And nobody ran out
+title: An email first, then a text if it's needed
+mail | Send the reorder email | "Running low on beans?"
+cal | Wait two days | Some people order right away
+chat | Send a text to the rest | Only if they agreed to texts
+heart | The customer reorders | A new bag is on its way
 :::
 
-Mailchimp offers you texts as an add-on to its paid plans. It works well for the odd announcement, like "The holiday blend is back."
+Mailchimp offers texts as an add-on to its paid plans. That works for an occasional announcement, such as the return of a seasonal blend.
 
-With either tool, you pay for texts on top of the plan. Before you commit, you'll want a price based on:
+Both tools charge for texts on top of the plan. Before you commit, get a price based on three numbers:
 
 - How many texts you'd send in a normal month
-- How many you'd send in your busiest one
+- How many you'd send in your busiest month
 - Which countries they'd go to, because that changes the cost a lot
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to get your next product launch written, posted and planned from one sentence.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to draft your next product launch, emails and posts included, from one sentence.
 
 ## Features for a growing store
 
-Your better choice depends on which way you're growing. More orders and more subscribers sound like the same good news, but they pull you toward different tools.
+The better tool depends on what is growing. More orders and more subscribers point to different choices:
 
-- **Your orders are growing.** Klaviyo keeps giving you more to do with them, and the extra cost can pay for itself.
-- **Your list is growing faster than your sales,** say from giveaways or a popular newsletter. Mailchimp will be gentler on your budget.
+- **Your orders are growing.** Klaviyo gives you more ways to use them, and the extra cost can pay for itself.
+- **Your list is growing faster than your sales,** for example from giveaways or a popular newsletter. Mailchimp costs less.
 
-Imagine your brewing tips take off and 15,000 people sign up, most of them to read. On Klaviyo that's $350 a month, against $230 on Mailchimp Standard, and readers who never order don't give Klaviyo much to work with.
+Suppose the roastery's brewing tips become popular and the list reaches 15,000. Most of the newcomers only read:
 
-Both make it possible for you to leave. You can export your contacts at any time, so a choice you make today isn't forever.
+:::board
+title: Who is on the list at 15,000
+columns: Group | People | Share of the list
+Never ordered | 10,500 people | 70%
+Ordered once | 3,000 people | 20%
+Ordered twice or more | 1,500 people | 10%
+pop: chart | 1,500 repeat buyers | The people Klaviyo helps most
+:::
 
-***Pro tip:** It helps to save a copy of your best emails and a screenshot of each automation as you build them. Your contacts are easy to export, and the wording and wait times are the parts you'd miss.*
+At this size, Klaviyo Email costs $350 a month and Mailchimp Standard costs $230. Readers who never order give Klaviyo little to work with, so the owner would need the repeat buyers to earn back that $120 difference.
+
+You can leave either tool. Both let you export your contacts at any time.
+
+***Pro tip:** Save a copy of your best emails and a screenshot of each automation as you build it. Contacts are easy to export, while the wording and waiting times are easy to lose.*
 
 ## Which should you choose, Klaviyo or Mailchimp?
 
-You'll be happier with Klaviyo if repeat orders carry your store, and with Mailchimp if one good newsletter does most of the work. Here's how that looks for three other shops we made up, and one of them may sound like yours:
+Choose Klaviyo if repeat orders carry your store. Choose Mailchimp if one good newsletter does most of the work. Here is how that applies to three other illustrative shops:
 
-- **A candle shop with 900 customers and ten orders a week:** Mailchimp. A newsletter and a short welcome series will cover it.
-- **A skincare brand with 6,000 customers who reorder every two months:** Klaviyo. Timed reorder emails and texts are worth the learning curve.
-- **A bakery and café with 4,000 people on the list, where most sales happen in person:** either works, and you may get more from a tool that also handles your social posts.
+- **A candle shop with 900 customers and ten orders a week:** Mailchimp. A newsletter and a short welcome series will cover its needs.
+- **A skincare brand with 6,000 customers who reorder every two months:** Klaviyo. Timed reorder emails and texts are worth the learning time.
+- **A bakery and café with 4,000 people on its list and most sales in person:** either works. It may get more from a tool that also handles social posts.
 
-:::photo tiny-shopfront
-note: heart | A small shop, a small list | One newsletter you enjoy writing goes a long way
-:::
-
-With your coffee roastery, you'd lean toward Klaviyo, because beans run out on a schedule. But if you know yourself, and you know you'd never get round to building those reorder emails, Mailchimp is the more honest choice.
+The roastery should lean toward Klaviyo, because beans run out on a predictable schedule. If the owner doesn't have time to build the reorder emails, Mailchimp is the better value.
 
 ## Claritia as an alternative to Klaviyo and Mailchimp
 
-[Claritia](/) is an agentic marketing platform for shops and small teams: you say what you're launching, and it plans the campaign and writes the emails, posts and forms. It's our own tool, and it suits you if email is only one piece of your job.
+[Claritia](/) is an agentic marketing platform for shops and small teams. You say what you're launching, and it plans the campaign and writes the emails, posts and forms. It is our product, and it suits you if email is only one part of your marketing.
 
-Klaviyo and Mailchimp are both built around messages, with some social features added on. You might spend just as much time on Instagram posts, event sign-ups and holiday launches, and the planning for those often ends up in other apps.
+Klaviyo and Mailchimp are both built around messages, with some social features added. If you spend as much time on Instagram posts, event sign-ups and seasonal launches, the planning often ends up in other apps.
 
-With Claritia, you type one line, like "Launch our holiday blend to past customers," and it:
+In Claritia, you type one line, such as "Launch our holiday blend to past customers." It then:
 
 - Plans the campaign and puts every piece on one calendar
 - Writes the emails and the posts
 - Builds the sign-up form
 - Waits for you to approve each piece
 
-![A week of launch emails and posts on one calendar in Claritia](/assets/blog/ui/ui-campaigns-calendar.webp)
+Here is a launch email for a holiday blend, with the request on the left and the draft on the right:
 
-The posts come out a little different for each network, so you don't have to paste the same words four times. Here's a made-up roaster with a holiday blend to announce:
+![A holiday blend email in Claritia, drafted from a one-line request](/assets/blog/ui/ui-email-write.webp)
 
-:::window post
+The posts are worded for each network, so you don't paste the same text everywhere. For the roastery, the finished week could look like this:
+
+:::week
+title: The holiday blend launch on one calendar
+Mon | form | Early order form | Goes live at 9:00
+Tue | mail | First look by email | 10:00
+Wed | instagram | The first roast of the season | 12:00
+Thu | facebook | Tasting day | 9:00
+Fri | mail | Last day for early orders | 10:00
+pop: check | Nothing goes out without a yes | You approve each piece
 :::
 
-You could do the same for that bakery and café we met above. A quiet Tuesday might call for something like this:
+Claritia also charges differently. You pay for the emails you send, so 5,000 people who hear from you four times a month cost $59, and 25,000 cost $119.
 
-:::post instagram
-from: Your bakery and café
-when: Tuesday at 8:30
-photo: plant-cafe
-The ferns have been watered, the cinnamon buns are out, and the table by the big window is free.
-:::
-
-You'd also pay for it differently. Claritia charges for the emails you send, so 5,000 people who hear from you four times a month cost you $59, and 25,000 cost $119.
-
-It won't replace Klaviyo for everyone, though. There are a few limits you should know about:
+It has two limits a store should know about:
 
 - **Store triggers:** the [Shopify connection](/integrations/shopify) starts on the Growth plan. An order can start a thank-you, and a checkout left for an hour can start a reminder. It can't follow up on products someone only viewed.
-- **Texts:** you'd need your own Twilio account for them.
+- **Texts:** you need your own Twilio account.
 
-If you'd like the details next to Mailchimp's, we have a [Claritia vs Mailchimp page](/compare/mailchimp).
+For a closer look next to Mailchimp, see our [Claritia vs Mailchimp page](/compare/mailchimp).
 
 ## FAQs about Klaviyo vs Mailchimp
 
 ### Is Klaviyo better than Mailchimp?
 
-If your store depends on automated emails and texts, usually yes. If you send newsletters, sell a service or want something you can learn quickly, Mailchimp is often the better fit.
+It usually is for stores that depend on automated emails and texts. If you send newsletters, sell a service or want something you can learn quickly, Mailchimp is often the better fit.
 
 ### Is Klaviyo or Mailchimp better for Shopify?
 
@@ -255,24 +251,24 @@ Klaviyo does more with your Shopify data, so it's the common choice for busy sho
 
 ### Why is Klaviyo more expensive than Mailchimp?
 
-It's only more expensive on larger lists. The two are level or close up to 5,000 people, and then Klaviyo's price climbs faster. Mailchimp's Essentials plan is cheaper at every size, with shorter automations.
+It is only more expensive than Standard on larger lists. The two are level or close up to 5,000 people, and then Klaviyo's price climbs faster. Mailchimp's Essentials plan is cheaper at every size it covers, up to 50,000 contacts, but its automations are shorter.
 
 ### Can you switch from Mailchimp to Klaviyo?
 
-Yes. You can connect the two and bring your contacts across. You'll need to rebuild your templates and automations, so it's wise to set aside a few days.
+Yes. You can connect the two and bring your contacts across. You'll need to rebuild your templates and automations, so set aside a few days.
 
 ### Do Klaviyo and Mailchimp have a free plan?
 
-Yes, and the limits match: 250 contacts and 500 emails a month. That's enough for you to build a first email in each and see which one you enjoy more.
+Yes. Both allow 250 contacts and 500 emails a month, and Mailchimp also limits you to 250 emails a day. That is enough to build a first email in each and compare them.
 
 ### Is Omnisend an alternative to Klaviyo and Mailchimp?
 
-Yes. Omnisend is an email and text marketing tool for online stores, so it's a good third option for you. Paid plans start at $16 a month before discounts, and texts come with the Pro plan, from $59. If Klaviyo feels like too much, [Omnisend's pricing page](https://www.omnisend.com/pricing/) is worth a look.
+Yes. Omnisend is an email and text marketing tool for online stores. Paid plans start at $16 a month before discounts, and texts come with the Pro plan, from $59. If Klaviyo feels like more than you need, compare it on [Omnisend's pricing page](https://www.omnisend.com/pricing/).
 
 ## Get started with Claritia
 
-You can let your next three emails decide. If you write down the ones you'd love to send, you'll see it for yourself. When they depend on what people bought, Klaviyo's free plan is your place to start. When they're news and offers for everyone, Mailchimp's is.
+Your next three emails can decide this. Write down the ones you most want to send. If they depend on what people bought, start with Klaviyo's free plan. If they're news and offers for everyone, start with Mailchimp's.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days if those three emails also need a post and a sign-up form to go with them.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days if those three emails also need a social post and a sign-up form.
 
-You can't go badly wrong here. Both are good tools, and the emails you send will matter far more than the logo at the bottom.
+Whichever you choose, build one of those emails first. It will show you more about the tool than another comparison table.
