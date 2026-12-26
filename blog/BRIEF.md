@@ -125,6 +125,20 @@ form | Dana sends the form | In the evening
 mail | Dana gets a reply | A minute later
 :::
 
+:::workflow                                 how an AI agent runs a campaign, with its two loops: icon or network | step | detail
+title: Your spring launch as an agentic marketing workflow
+goal: Launch our spring menu to past customers
+agent: Works out the steps by itself | You can get back to the kitchen
+read: globe | Your website | Menu, colors, tone      (three "read" and four "make" lines look best; two or three "out")
+plan: One week | Four pieces, in order
+make: mail | Launch email | Thursday
+check: You read every piece | Nothing goes out until you say yes
+back: Ask for a change
+yes: Approve
+out: mail | Get your email
+learn: You see which piece filled the most seats | That's where your next goal starts
+:::
+
 :::compare                                  the way that loses people | the way that works
 left: The form people close
 right: The form people finish

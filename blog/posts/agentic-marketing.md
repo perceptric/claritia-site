@@ -47,9 +47,25 @@ A writing tool would hand you a paragraph about the menu. An agent would come ba
 
 It drafts each one, puts them on a calendar and waits for the two of you to look them over.
 
-:::figure plan
-title: One line in, a whole plan back
-You asked for a menu launch. You got the form, the posts and the email that go with it, each on its own day.
+:::workflow
+title: Your spring launch as an agentic marketing workflow
+goal: Launch our spring menu to past customers
+agent: Works out the steps by itself | You can get back to the kitchen
+read: globe | Your website | Menu, colors, tone
+read: users | Your guest list | Who's been before
+read: chart | Past emails | What got opened
+plan: One week | Four pieces, in order
+make: form | Tasting night form | Monday
+make: instagram | Teaser post | Tuesday
+make: mail | Launch email | Thursday
+make: facebook | Last-call post | Friday
+check: You read every piece | Nothing goes out until you say yes
+back: Ask for a change
+yes: Approve
+out: social | See your posts
+out: mail | Get your email
+out: form | Save a seat
+learn: You see which piece filled the most seats | That's where your next goal starts
 :::
 
 You'll notice that you never told it to build a form. It worked that out from the goal, and that's the part that makes it an agent.

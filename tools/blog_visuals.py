@@ -6,6 +6,7 @@ one when it comes on screen. Without JavaScript, or with "Reduce motion" on, eve
   window    a Claritia app window that plays (tools/windows.py)
   photo     a photo with a small card on it
   steps     a path with an icon for each step and a light that travels along it
+  workflow  how an AI agent runs a campaign: who does what, with the loops back for changes and for the next goal
   compare   two cards: the way that loses people, and the way that works
   stats     two to four big numbers
   form      a form that fills itself in
@@ -105,6 +106,44 @@ def steps(name, block, inline):
         li += f'<li style="--i:{n}"><span class="bl-v-ic">{icon(pick("steps", ic, ICONS))}</span><span><b>{inline(bold)}</b>{f"<small>{inline(small)}</small>" if small else ""}</span></li>'
     head = f'<p class="bl-v-h">{inline(meta["title"])}</p>' if meta.get("title") else ""
     return wrap("steps", f'{head}<ol style="--n:{len(rows)}">{li}</ol>', " bl-v-steps--row" if len(rows) <= 4 else "")
+
+
+def workflow(name, block, inline):
+    """A goal goes to the agent, which reads, plans and makes; you check it; it goes out; what you learn starts the next goal.
+    "read", "make" and "out" lines repeat: icon or network | bold | detail. The rest come once."""
+    many, one = {"read": [], "make": [], "out": []}, {}
+    for line in block:
+        k, _, v = line.partition(":")
+        k, v = k.strip(), v.strip()
+        if k in many:
+            many[k].append((cells(v) + [""])[:3])
+        elif k in ("title", "goal", "agent", "plan", "check", "back", "yes", "learn"):
+            one[k] = (cells(v) + [""])[:2]
+        else:
+            raise SystemExit(f":::workflow: this line isn't one it knows: {line[:70]}")
+    gone = [k for k in ("title", "goal", "agent", "plan", "check", "back", "yes", "learn") if k not in one] + [k for k in many if not many[k]]
+    if gone:
+        raise SystemExit(f":::workflow: add {', '.join(gone)}")
+    mark = lambda ic: f'<span class="bl-v-wk">{network(ic) if ic in NETWORKS else icon(pick("workflow", ic, ICONS))}</span>'
+    small = lambda t: f"<small>{inline(t)}</small>" if t else ""
+    words = lambda pair: f"<b>{inline(pair[0])}</b>{small(pair[1])}"
+    who = lambda c, t: f'<span class="wf-who wf-who--{c}">{t}</span>'
+    line = lambda c, t: f'<i class="wf-l wf-l--{c}" style="--t:{t}" aria-hidden="true"></i>'  # --t: when the light runs along it, in seconds
+    rows = lambda k, t: "".join(f"<li>{mark(ic)}<span>{words((b, d))}</span>{line('arm', t)}</li>" for ic, b, d in many[k])
+    return wrap("flow", f'''<div class="bl-stage"><p class="bl-v-h">{inline(one["title"][0])}</p><div class="wf">
+<div class="wf-n wf-goal" style="--i:0;--t:0">{who("you", "You")}<span>{small("You type one goal")}<b>{inline(one["goal"][0])}</b></span><span class="wf-send">{icon("send")}</span></div>
+{line("down", .6)}
+<div class="wf-n wf-agent" style="--i:2;--t:1.4"><div class="wf-top">{who("agent", "Agent")}<span>{words(one["agent"])}</span></div>
+<div class="wf-in"><div class="wf-col wf-col--read"><p>Reads</p><ul>{rows("read", 1.8)}</ul></div>{line("down", 2.2)}
+<div class="wf-col wf-col--plan"><p>Plans</p><div class="wf-plan">{line("arm", 2.5)}<span class="bl-v-ic">{icon("list")}</span><span>{words(one["plan"])}</span>{line("arm", 3.1)}</div></div>{line("down", 3.1)}
+<div class="wf-col wf-col--make"><p>Makes</p><ul>{rows("make", 3.6)}</ul></div></div></div>
+{line("down", 4.4)}
+<div class="wf-n wf-check" style="--i:4;--t:5.2">{line("back", 5.8)}{who("you", "You")}<span>{words(one["check"])}</span><div class="wf-pick"><span class="wf-no">{icon("pen")}{inline(one["back"][0])}</span><span class="wf-yes">{icon("check")}{inline(one["yes"][0])}</span></div></div>
+{line("down", 6.8)}
+<div class="wf-n wf-out" style="--i:6;--t:7.6">{who("them", "Your customers")}<ul>{"".join(f"<li>{mark(ic)}<span>{words((b, d))}</span></li>" for ic, b, d in many["out"])}</ul></div>
+{line("down", 8.2)}
+<div class="wf-n wf-learn" style="--i:8;--t:9">{who("you", "You")}<span>{words(one["learn"])}</span><span class="wf-tail">{icon("chart")}</span></div>
+{line("again", 9.6)}</div></div>''')
 
 
 def compare(name, block, inline):
@@ -243,5 +282,5 @@ def auto_banner(n: int, seed: int, title: str, text: str, label: str, href: str,
     return banner(style, title, text, label, href, inline, draw if style == "drawing" else PEOPLE[seed % len(PEOPLE)], turn(FORM_ASKS if forms else ALL_ASKS, seed))
 
 
-BLOCKS = {"figure": figure, "window": window, "photo": photo, "steps": steps, "compare": compare, "stats": stats, "form": form, "email": email, "post": post, "week": week,
+BLOCKS = {"figure": figure, "window": window, "photo": photo, "steps": steps, "workflow": workflow, "compare": compare, "stats": stats, "form": form, "email": email, "post": post, "week": week,
           "chat": chat, "score": score, "banner": written_banner}

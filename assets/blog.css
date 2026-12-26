@@ -200,6 +200,123 @@ html:not(.js) .bl-vis .rc-fig, html:not(.js) .bl-v-figure__d { display: none; }
   .bl-v-steps--row li:not(:last-child)::after { background: linear-gradient(90deg, transparent, var(--green)); transform: scaleX(0); }
 }
 
+/* How an agent runs a campaign (:::workflow): cards down the middle, elbow lines between them, and two loops at the sides.
+   Lines are drawn from borders, so they follow the cards at any height. --t is when the light reaches a line or a card. */
+.bl-v-flow .bl-stage { padding: 32px 20px; }
+.bl-body .bl-v-flow .bl-stage > .bl-v-h { margin-bottom: 22px; text-align: center; color: #0c3b2a; }
+.wf { --wire: #2b8560; --gut: 26px; position: relative; padding: 0 var(--gut); }
+.wf-n { position: relative; display: flex; align-items: center; gap: 14px; padding: 16px 18px; border-radius: 18px; background: #fff; box-shadow: 0 18px 34px -22px rgba(8, 70, 48, .6), 0 0 0 1px rgba(8, 70, 48, .07); }
+.wf-n > span:not([class]), .wf-top > span:not([class]) { flex: 1; min-width: 0; }
+.wf b, .wf small { display: block; }
+.wf b { font-size: 15px; line-height: 1.35; font-weight: 500; color: var(--ink); text-wrap: balance; }
+.wf small { font-size: 13px; line-height: 1.4; color: var(--meta); }
+.wf-who { flex: none; padding: 3px 9px; border-radius: 6px; font-size: 12px; line-height: 18px; font-weight: 600; }
+.wf-who--you { background: var(--btn); color: #fff; }
+.wf-who--agent { background: var(--green-strong); color: #fff; }
+.wf-who--them { background: var(--tag-orange); color: var(--tag-orange-ink); }
+.wf-tail { flex: none; display: grid; place-items: center; width: 38px; height: 38px; border-radius: 50%; background: var(--green-100); color: var(--green-strong); }
+.wf-goal b { font-size: 17px; letter-spacing: -.01em; }
+.wf-send { flex: none; display: grid; place-items: center; width: 38px; height: 38px; border-radius: 50%; background: var(--green-strong); color: #fff; }
+.wf-agent { display: block; padding: 18px; }
+.wf-top { display: flex; align-items: center; gap: 14px; padding-bottom: 16px; border-bottom: 1px solid var(--line); }
+.wf-in { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .62fr) minmax(0, 1.08fr); gap: 0 40px; margin-top: 14px; }
+.wf-in > .wf-l--down { display: none; }
+.wf-col { display: grid; grid-template-rows: auto 1fr; min-width: 0; }
+.bl-body .wf-col > p { margin-bottom: 8px; font-size: 13px; line-height: 18px; font-weight: 500; color: var(--green-strong); }
+.bl-body .wf-col ul { display: grid; grid-auto-rows: 1fr; gap: 10px; }
+.bl-body .wf-col li { position: relative; display: flex; align-items: center; gap: 9px; padding: 9px 11px; border-radius: 12px; background: var(--green-50); box-shadow: 0 0 0 1px var(--green-200); }
+.wf-col li b, .wf-plan b, .wf-out b { font-size: 14px; }
+.wf li > span:last-of-type { min-width: 0; }
+.wf .bl-v-wk { flex: none; width: 22px; height: 22px; }
+.bl-body .wf .bl-v-wk img { display: block; width: 18px; height: 18px; object-fit: contain; }
+.wf-plan { position: relative; display: grid; align-content: center; justify-items: center; gap: 10px; text-align: center; padding: 12px 6px; border-radius: 14px; background: var(--green-100); box-shadow: 0 0 0 1.5px var(--green); }
+.wf-plan .bl-v-ic { background: var(--green-strong); color: #fff; }
+/* "Ask for a change" sits where the loop back starts, and "Approve" above the arrow down */
+.wf-check { flex-wrap: wrap; }
+.wf-pick { flex-basis: 100%; display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: 8px; }
+.wf-pick .wf-no { justify-self: start; }
+.wf-pick span { display: inline-flex; align-items: center; gap: 7px; padding: 8px 14px; border-radius: 999px; font-size: 14px; line-height: 20px; font-weight: 500; white-space: nowrap; }
+.bl-vis .wf-pick .i { width: 15px; height: 15px; }
+.wf-no { background: var(--tag-orange); color: var(--tag-orange-ink); }
+.wf-yes { background: var(--green-strong); color: #fff; }
+.bl-body .wf-out ul { flex: 1; display: grid; grid-template-columns: repeat(auto-fit, minmax(116px, 1fr)); gap: 8px 12px; }
+.wf-out li { display: flex; align-items: center; gap: 8px; }
+
+/* Lines */
+.wf-l { position: relative; display: block; box-sizing: border-box; border: 0 solid var(--wire); }
+.wf-l--down { width: 2px; height: 34px; margin: 0 auto; background: linear-gradient(var(--wire), var(--wire)) 0 0 / 2px calc(100% - 3px) no-repeat; }
+.wf-l--down::before, .wf-plan .wf-l--arm:first-child::before, .wf-col--make .wf-l--arm::before, .wf-l--back::before, .wf-l--again::before { content: ""; position: absolute; width: 8px; height: 8px; box-sizing: border-box; border: solid var(--wire); border-width: 0 2px 2px 0; }
+.wf-l--down::before { left: -3px; bottom: 2px; transform: rotate(45deg); }
+/* Elbows between the three columns: the first and last rows turn, the ones between run straight into the upright. */
+.wf-col .wf-l--arm { position: absolute; width: 20px; }
+.wf-col--read li .wf-l--arm { left: calc(100% + 1px); }
+.wf-col--make li .wf-l--arm { right: calc(100% + 1px); }
+.wf-col li:first-child .wf-l--arm { top: calc(50% - 1px); bottom: -5px; border-top-width: 2px; }
+.wf-col li:last-child .wf-l--arm { top: -5px; bottom: calc(50% - 1px); border-bottom-width: 2px; }
+.wf-col li:not(:first-child):not(:last-child) .wf-l--arm { top: -5px; bottom: -5px; background: linear-gradient(var(--wire), var(--wire)) 0 50% / 100% 2px no-repeat; }
+.wf-col--read li .wf-l--arm { border-right-width: 2px; }
+.wf-col--make li .wf-l--arm { border-left-width: 2px; }
+.wf-col--read li:first-child .wf-l--arm { border-top-right-radius: 12px; }
+.wf-col--read li:last-child .wf-l--arm { border-bottom-right-radius: 12px; }
+.wf-col--make li:first-child .wf-l--arm { border-top-left-radius: 12px; }
+.wf-col--make li:last-child .wf-l--arm { border-bottom-left-radius: 12px; }
+.wf-col--make .wf-l--arm::before { right: 1px; top: calc(50% - 4px); transform: rotate(-45deg); }
+.wf-col--make li:first-child .wf-l--arm::before { top: -5px; }
+.wf-col--make li:last-child .wf-l--arm::before { top: auto; bottom: -5px; }
+.wf-plan .wf-l--arm { top: calc(50% - 1px); width: 20px; height: 2px; background: var(--wire); }
+.wf-plan .wf-l--arm:first-child { right: calc(100% + 1px); }
+.wf-plan .wf-l--arm:last-child { left: calc(100% + 1px); }
+.wf-plan .wf-l--arm:first-child::before { right: 1px; top: -3px; transform: rotate(-45deg); }
+/* The two loops: a change goes back to the agent (left), what you learn goes back to the goal (right) */
+.wf-l--back { position: absolute; right: 100%; bottom: 33px; width: calc(var(--gut) - 8px); height: calc(100% + 34px + 30px); border: 2px dashed #d08a3c; border-right: 0; border-radius: 14px 0 0 14px; }
+.wf-l--back::before { right: 1px; top: -5px; border-color: #d08a3c; transform: rotate(-45deg); }
+.wf-l--again { position: absolute; left: calc(100% - var(--gut)); top: 34px; bottom: 34px; width: calc(var(--gut) - 8px); border: 2px solid var(--wire); border-left: 0; border-radius: 0 14px 14px 0; }
+.wf-l--again::before { left: 1px; top: -5px; transform: rotate(135deg); }
+
+@media (max-width: 720px) {
+  .bl-v-flow .bl-stage { padding: 26px 6px; }
+  .wf { --gut: 20px; }
+  .wf-n { flex-wrap: wrap; gap: 10px; padding: 14px; }
+  .wf-goal { flex-wrap: nowrap; }
+  .wf-n > span:not([class]) { flex-basis: 150px; }
+  .wf-top { flex-wrap: wrap; gap: 8px 12px; }
+  .wf-in { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .wf-in > .wf-l--down { display: block; height: 28px; margin-top: 8px; }
+  .wf-col .wf-l--arm { display: none; }
+  .wf-plan { grid-template-columns: auto minmax(0, 1fr); justify-items: start; text-align: left; padding: 12px; }
+  .wf-pick { grid-template-columns: auto auto; justify-content: space-between; }
+  .wf-pick span { padding: 8px 12px; }
+  .wf-learn { flex-wrap: nowrap; }
+  .bl-body .wf-col--make ul { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .bl-body .wf-col--make li { gap: 7px; padding: 9px; }
+  .bl-body .wf-col--read ul { gap: 8px; }
+  .bl-body .wf-out ul { flex-basis: 100%; grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 374px) {
+  .bl-body .wf-col--make ul, .wf-pick { grid-template-columns: minmax(0, 1fr); }
+  .wf-pick .wf-no { justify-self: stretch; }
+  .wf-pick span { justify-content: center; }
+  .wf-l--back { bottom: 77px; height: calc(100% + 34px - 14px); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  /* A light goes round: along each line, then a ring on the card it reaches. It rests while the picture is off screen. */
+  .wf-l::after { content: ""; position: absolute; inset: 0; opacity: 0; box-sizing: border-box; pointer-events: none; }
+  .wf-l--down::after { background: linear-gradient(transparent, #fff 60%, #fff); }
+  .wf-l--arm::after { inset: -2px; border: inherit; border-radius: inherit; border-color: var(--green-strong); }
+  .wf-plan .wf-l--arm::after { inset: 0; background: var(--green-strong); }
+  .wf-l--back::after { inset: -2px; border: 2px solid #9a4a12; border-right: 0; border-radius: inherit; }
+  .wf-l--again::after { inset: -2px; border: 2px solid #fff; border-left: 0; border-radius: inherit; }
+  .bl-wait.is-seen .wf-l--down::after { animation: wf-down 11s linear calc(var(--t) * 1s + 1.6s) infinite; }
+  .bl-wait.is-seen .wf-l--arm::after { animation: wf-right 11s linear calc(var(--t) * 1s + 1.6s) infinite; }
+  .bl-wait.is-seen :is(.wf-l--back, .wf-l--again)::after { animation: wf-up 11s linear calc(var(--t) * 1s + 1.6s) infinite; }
+  .wf-n::after { content: ""; position: absolute; inset: 0; border-radius: inherit; box-shadow: 0 0 0 2.5px var(--green); opacity: 0; pointer-events: none; }
+  .bl-wait.is-seen .wf-n::after { animation: wf-ring 11s linear calc(var(--t) * 1s + 1.6s) infinite; }
+}
+@keyframes wf-down { 0% { clip-path: inset(0 0 100% 0); opacity: 1; } 4% { clip-path: inset(0); opacity: 1; } 8% { clip-path: inset(100% 0 0 0); opacity: 1; } 8.1%, 100% { opacity: 0; } }
+@keyframes wf-right { 0% { clip-path: inset(0 100% 0 0); opacity: 1; } 4% { clip-path: inset(0); opacity: 1; } 9% { clip-path: inset(0 0 0 100%); opacity: 1; } 9.1%, 100% { opacity: 0; } }
+@keyframes wf-up { 0% { clip-path: inset(100% 0 0 0); opacity: 1; } 8% { clip-path: inset(0); opacity: 1; } 14% { clip-path: inset(0 0 100% 0); opacity: 1; } 14.1%, 100% { opacity: 0; } }
+@keyframes wf-ring { 0%, 14%, 100% { opacity: 0; } 3%, 9% { opacity: 1; } }
+
 .bl-v-sides { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
 .bl-v-side { padding: 24px; border-radius: 24px; background: var(--surface); box-shadow: var(--sh-rest); }
 .bl-v-side--yes { background: var(--green-50); box-shadow: 0 0 0 1px var(--green-200); }
