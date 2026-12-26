@@ -132,11 +132,6 @@ Add the domain in Claritia, then copy the records it gives you into your domain 
 
 There are two ways to import. Connecting Mailchimp directly is available on paid plans, from Growth up. On the free trial, upload a CSV file exported from Mailchimp.
 
-:::figure collect
-title: One import, one list
-Names, tags, sign-up dates and unsubscribes arrive together.
-:::
-
 To import with the direct connection:
 
 1. In Claritia, go to **Apps** and find **Move from another tool**.
@@ -146,7 +141,18 @@ To import with the direct connection:
 
 The import runs in the background, so you can close the page. If the connection drops, press **Try again** and it continues from where it stopped, without creating duplicates.
 
-When it finishes, compare the size of the new list with the number in Mailchimp. Then open three contacts you know and check their tags.
+The cinema has three audiences in Mailchimp and still uses two of them, so it moves those two:
+
+:::board
+title: Choose what to move from Mailchimp
+columns: Audience | Contacts | Move it?
+Monthly newsletter | 3,150 | +Yes
+Film club | 250 | +Yes
+Test list from 2022 | 0 | -Leave behind
+pop: users | 3,400 contacts to move | The number to check afterward
+:::
+
+When it finishes, compare the size of each new list with the number in Mailchimp. Then open three contacts you know and check their tags.
 
 ### If you upload a CSV file, keep your unsubscribes separate
 
@@ -167,9 +173,16 @@ Look up three kinds of contact:
 - **Someone whose address bounced.** They should show as blocked.
 - **Someone who opted out in another tool.** If your shop or ticket system keeps its own list, make sure those people are unsubscribed or blocked in Claritia too.
 
-:::figure consent
-title: An unsubscribe still counts after the move
-Someone who left your list in 2019 has still left it.
+This is what the cinema should see when it looks up four people it knows:
+
+:::board
+title: Four contacts to check
+columns: Contact | Tag | Permission
+Sam Reed | #Classics | +Subscribed
+Ana Flores | #Family films | +Subscribed
+Leo Grant | #Documentaries | -Unsubscribed
+box-office@old-address.example | No tag | -Blocked
+pop: shield | Two people to leave alone | Leo opted out, and the last address bounced
 :::
 
 ***Pro tip:** Mailchimp keeps collecting unsubscribes from emails you already sent. Check it again on the morning of your first Claritia send.*
@@ -246,11 +259,19 @@ You are ready to close it when no new contact has joined your old Mailchimp list
 2. Download a full export of your Mailchimp audience and store it safely.
 3. Check your billing date, then downgrade or close the account.
 
-:::photo roadside-mailbox
-note: flag | A late sign-up in the old list | Move again brings it over
+A new sign-up in the old list means one form still points to Mailchimp. Go back through the places from step 5 to find it. The cinema's check turns up one:
+
+:::board
+title: Where people still sign up
+columns: Place | Form in use | Status
+Website footer | Claritia | +Done
+Checkout page | Claritia | +Done
+Link page on Instagram | Claritia | +Done
+QR code on the lobby poster | Mailchimp | -Replace
+pop: flag | One late sign-up | It came from the lobby poster
 :::
 
-A new sign-up in the old list means one form still points to Mailchimp. Find it and replace it, then start the two weeks again.
+Replace that form, run **Move again**, then start the two weeks again.
 
 ## FAQs about moving from Mailchimp to Claritia
 

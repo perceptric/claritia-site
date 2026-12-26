@@ -14,6 +14,7 @@ one when it comes on screen. Without JavaScript, or with "Reduce motion" on, eve
   post      a social post as people see it, with its network, words and photo
   week      a week's plan: a day, where it goes and what it is
   chat      a few messages between two people
+  board     a filled-in screen: a title, columns, rows, colored statuses and bars
   score     points that add up to a lead score
   banner    a banner to click: drawing, photo, prompt or picture"""
 import html
@@ -86,6 +87,16 @@ def window(name, block, inline):
     bare(f"window {name}", block)
     w = windows.window(pick("window", name, WINDOWS))
     return wrap("window", w, " bl-v-window--fit" if "rw-stack" in w else "")
+
+
+def pop(meta, inline) -> str:
+    """The small card that pops out of a screen to point at the one detail that matters: "pop: icon | bold | small"."""
+    if not meta.get("pop"):
+        return ""
+    ic, bold, small = (cells(meta["pop"]) + [""])[:3]
+    warn = " bl-pop--warn" if ic in ("x", "flag", "bell") else ""
+    return (f'<div class="bl-note bl-pop{warn}"><span class="bl-note__i">{icon(pick("pop", ic, ICONS))}</span>'
+            f'<span><b>{inline(bold)}</b>{f"<small>{inline(small)}</small>" if small else ""}</span></div>')
 
 
 def photo(name, block, inline):
@@ -163,7 +174,7 @@ def stats(name, block, inline):
 
 def form(name, block, inline):
     """Rows: "Name | Dana Reyes", or "Budget | $10k / *$25k* / $50k" for choices with one picked."""
-    meta, rows = parts(block, ("title", "text", "button"))
+    meta, rows = parts(block, ("title", "text", "button", "pop"))
     out = ""
     for n, row in enumerate(rows):
         label, val = cells(row)[:2]
@@ -175,18 +186,18 @@ def form(name, block, inline):
         out += f'<div class="bl-v-row" style="--i:{n}"><small>{inline(label)}</small>{body}</div>'
     text = f'<p class="bl-v-sub">{inline(meta["text"])}</p>' if meta.get("text") else ""
     card = f'<div class="bl-v-card"><p class="bl-v-h">{inline(meta["title"])}</p>{text}{out}<span class="bl-v-btn" style="--i:{len(rows)}">{esc(meta.get("button", "Send"))}</span></div>'
-    return wrap("form", f'<div class="bl-stage">{card}</div>')
+    return wrap("form", f'<div class="bl-stage">{card}{pop(meta, inline)}</div>')
 
 
 def email(name, block, inline):
-    meta, rows = parts(block, ("from", "subject", "photo", "button"))
+    meta, rows = parts(block, ("from", "subject", "photo", "button", "pop"))
     who = meta.get("from", "You")
     btn = f'<span class="bl-v-btn" style="--i:{len(rows) + 1}">{esc(meta["button"])}</span>' if meta.get("button") else ""
     pic = f'<div class="bl-v-pic" style="--i:0">{kit.photo(meta["photo"])}</div>' if meta.get("photo") else ""
     body = pic + "".join(f'<p style="--i:{n + 1}">{inline(r)}</p>' for n, r in enumerate(rows))
     card = (f'<div class="bl-v-card"><div class="bl-v-mailh"><span class="bl-v-ic">{icon("mail")}</span><span><b>{inline(meta["subject"])}</b><small>From {inline(who)}</small></span></div>'
             f'<div class="bl-v-mailb">{body}{btn}</div></div>')
-    return wrap("email", f'<div class="bl-stage">{card}</div>')
+    return wrap("email", f'<div class="bl-stage">{card}{pop(meta, inline)}</div>')
 
 
 NETWORKS = {"linkedin": "LinkedIn", "instagram": "Instagram", "facebook": "Facebook", "x": "X", "tiktok": "TikTok", "youtube": "YouTube", "threads": "Threads", "pinterest": "Pinterest"}
@@ -197,24 +208,24 @@ network = lambda n: f'<img src="/assets/logos/{n}.svg" alt="{NETWORKS[n]}" width
 def post(name, block, inline):
     """:::post linkedin, then from, when, photo (all optional but from) and the post's own lines."""
     pick("post", name, NETWORKS)
-    meta, rows = parts(block, ("from", "when", "photo"))
+    meta, rows = parts(block, ("from", "when", "photo", "pop"))
     when = f'<span class="bl-v-when">{icon("cal")}{inline(meta["when"])}</span>' if meta.get("when") else ""
     pic = f'<div class="bl-v-pic" style="--i:{len(rows)}">{kit.photo(meta["photo"])}</div>' if meta.get("photo") else ""
     card = (f'<div class="bl-v-card"><div class="bl-v-mailh"><span class="bl-v-ic">{network(name)}</span><span><b>{inline(meta["from"])}</b><small>{NETWORKS[name]}</small></span>{when}</div>'
             f'<div class="bl-v-mailb">{"".join(f'<p style="--i:{n}">{inline(r)}</p>' for n, r in enumerate(rows))}{pic}</div></div>')
-    return wrap("post", f'<div class="bl-stage">{card}</div>')
+    return wrap("post", f'<div class="bl-stage">{card}{pop(meta, inline)}</div>')
 
 
 def week(name, block, inline):
     """Rows: "Mon | linkedin | How the menu started | 9:00": a day, a network or an icon, what it is, and a time or detail."""
-    meta, rows = parts(block, ("title",))
+    meta, rows = parts(block, ("title", "pop"))
     li = ""
     for n, row in enumerate(rows):
         day, ic, bold, small = (cells(row) + [""])[:4]
         mark = network(ic) if ic in NETWORKS else icon(pick("week", ic, ICONS))
         li += f'<li><small>{inline(day)}</small><div style="--i:{n}"><span class="bl-v-wk">{mark}</span><b>{inline(bold)}</b>{f"<i>{inline(small)}</i>" if small else ""}</div></li>'
     head = f'<p class="bl-v-h">{inline(meta["title"])}</p>' if meta.get("title") else ""
-    return wrap("week", f'<div class="bl-stage">{head}<ol style="--n:{len(rows)}">{li}</ol></div>', " bl-v-week--row" if len(rows) <= 5 else "")
+    return wrap("week", f'<div class="bl-stage">{head}<ol style="--n:{len(rows)}">{li}</ol>{pop(meta, inline)}</div>', " bl-v-week--row" if len(rows) <= 5 else "")
 
 
 def chat(name, block, inline):
@@ -235,6 +246,50 @@ def score(name, block, inline):
     end = f'<p class="bl-v-total" style="--i:{len(rows)}"><span><small>Score</small><b data-count>{total}</b></span><em>{inline(meta.get("verdict", ""))}</em></p>'
     card = f'<div class="bl-v-card"><p class="bl-v-h">{inline(meta["title"])}</p><ul>{li}</ul>{end}</div>'
     return wrap("score", f'<div class="bl-stage">{card}</div>')
+
+
+def board(name, block, inline):
+    """A filled-in screen. Rows: "Sam Reed | Classics | +Subscribed". A cell can open with + (good), - (needs a look), ~ (waiting) or
+    # (a tag) for a colored label, be a bar ("60%", or "14 of 30"), or open with a network ("instagram: The red machine").
+    "group: This week" starts a new part."""
+    groups, one = [["", []]], {}
+    for line in block:
+        k, sep, v = line.partition(":")
+        if sep and k.strip() in ("title", "columns", "pop"):
+            one[k.strip()] = v.strip()
+        elif sep and k.strip() == "group":
+            groups.append([v.strip(), []])
+        else:
+            groups[-1][1].append(cells(line))
+    groups = [g for g in groups if g[1]]
+    rows = [row for _, g in groups for row in g]
+    head = cells(one["columns"])
+    if any(len(row) != len(head) for row in rows):
+        raise SystemExit(f":::board {one['title']}: every row needs {len(head)} cells, like the columns")
+    tone = {"+": "good", "-": "look", "~": "wait", "#": "tag"}
+
+    def cell(c):
+        n = re.fullmatch(r"(\d+)%", c) or re.fullmatch(r"(\d+) of (\d+)", c)
+        if n:
+            part = int(n[1]) if c.endswith("%") else round(100 * int(n[1]) / int(n[2]))
+            return f'<span class="bl-b-bar"><i style="--w:{min(part, 100)}%"></i></span><em>{esc(c)}</em>'
+        if c[:1] in tone and len(c) > 1:
+            return "".join(f'<span class="bl-b-tag bl-b-tag--{tone[c[0]]}">{inline(x.strip())}</span>' for x in c[1:].split(" / "))
+        net, sep, said = c.partition(":")
+        return f"{network(net)}<span>{inline(said.strip())}</span>" if sep and net in NETWORKS else f"<span>{inline(c)}</span>"
+
+    bar = lambda n: any(re.fullmatch(r"\d+(%| of \d+)", row[n]) for row in rows)
+    width = lambda n: min(max(max(len(row[n]) for row in rows), len(head[n]), 20 if bar(n) else 11), 34)
+    out, i = f'<li class="bl-b-head" aria-hidden="true">{"".join(f"<small>{inline(h)}</small>" for h in head)}</li>', 0
+    for g, rs in groups:
+        if g:
+            out += f'<li class="bl-b-group">{inline(g)}</li>'
+        for row in rs:
+            out += f'<li class="bl-b-row" style="--i:{i}">{"".join(f"<div>{cell(c)}</div>" for c in row)}</li>'
+            i += 1
+    cols = " ".join(f"minmax(0, {width(n)}fr)" for n in range(len(head)))
+    card = f'<div class="bl-b"><div class="bl-b-bar3" aria-hidden="true"><i></i><i></i><i></i></div><p class="bl-v-h">{inline(one["title"])}</p><ul style="--cols:{cols}">{out}</ul></div>'
+    return wrap("board", f'<div class="bl-stage">{card}{pop(one, inline)}</div>')
 
 
 # Banners ---------------------------------------------------------------------------------------------------------
@@ -283,4 +338,4 @@ def auto_banner(n: int, seed: int, title: str, text: str, label: str, href: str,
 
 
 BLOCKS = {"figure": figure, "window": window, "photo": photo, "steps": steps, "workflow": workflow, "compare": compare, "stats": stats, "form": form, "email": email, "post": post, "week": week,
-          "chat": chat, "score": score, "banner": written_banner}
+          "chat": chat, "board": board, "score": score, "banner": written_banner}

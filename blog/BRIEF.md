@@ -152,6 +152,15 @@ Free email address | -5
 verdict: Call today
 :::
 
+:::board                                    a filled-in screen that shows the idea just explained
+title: Four contacts to check
+columns: Contact | Tag | Permission
+group: This week                            (optional: starts a new part)
+Sam Reed | #Classics | +Subscribed          (+ good, - needs a look, ~ waiting, # a tag; "60%" or "14 of 30" is a bar;
+Leo Grant | #Documentaries | -Unsubscribed   "instagram: Jo" adds the logo)
+pop: shield | One person to leave alone | Leo opted out    (optional, and it works in form, email, post and week too)
+:::
+
 :::stats                                    two to four big numbers that count up: number | what it is
 title: What 1,000 contacts cost you
 $59 | a month on Growth
@@ -343,6 +352,6 @@ The owner's words: "warmer, more conversational, address the readers as you more
 
 ## Order of work
 
-1. Read this file, the facts and one finished article of the same type.
+1. Read this file, the facts, two or three of the owner's samples (`tools/writing-samples.md`) and one finished article of the same type.
 2. Write the draft. 3. Cut AI habits (no-ai-slop). 4. Warm it up last (warm-tone).
 5. `python3 tools/blog-check.py <slug>` until it's clean, then `python3 tools/blog.py --drafts` and look at the page.

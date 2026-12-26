@@ -112,6 +112,7 @@ subject: You're invited: our spring tasting night
 Hi Priya, spring is on the menu, and we'd love you to try it first.
 Join us on Friday, March 12, from 6 to 8 pm. There's a full vegan menu too.
 button: Save my seat
+pop: x | There is no vegan menu | The agent guessed this line
 :::
 
 The email reads well, and one line is wrong. This restaurant has no vegan menu. The agent added a detail that sounded plausible, and a guest who relied on it would find out at the table.
@@ -143,7 +144,7 @@ Knowing your customers still makes the difference. An agent could draft most of 
 :::post facebook
 from: Your restaurant
 when: Tuesday at 11:00
-photo: gold-balloons
+photo: bright-cafe
 Table six has been asking about the lamb since October. It's finally back.
 We're opening early on Friday, March 12, for a free tasting of the spring menu. Save your seat with the link in our profile.
 :::
@@ -181,9 +182,19 @@ The agent can read your website. It can't read what only you and your team know,
 - How many places or items you have
 - Words you always use, and words you never use
 
-:::figure learn
-title: The website, plus what you know
-The site shows how you look and sound. You add the facts, such as parking on Mill Street.
+This is how the restaurant's information splits between the two:
+
+:::board
+title: What the agent needs to know
+columns: Detail | Where it comes from | Status
+group: On the website
+Colors, fonts and tone | Home page | +Found
+Spring dishes and prices | Menu page | +Found
+group: Only the owners know
+Seats available | 40 | +Added
+Parking | Mill Street | +Added
+Vegan options | Not mentioned anywhere | -Missing
+pop: bell | Add this before it writes | A gap is where a guess gets in
 :::
 
 The first list will miss something. When a draft shows a gap, add the fact then, and it's there for the next campaign.
@@ -201,6 +212,7 @@ Tue | facebook | A teaser about the lamb | 11:00
 Wed | instagram | Takeout is back | 17:00
 Thu | mail | You're invited | 10:00
 Fri | instagram | A reminder to save a seat | 12:00
+pop: flag | Wednesday sells takeout | It competes with the tasting night
 :::
 
 Check each piece against the goal. Four of these lead people to save a seat. Wednesday's post promotes takeout, so it competes with the event. Move it to another week.
@@ -239,9 +251,15 @@ After the campaign ends, ask the agent which email or post produced the sign-ups
 
 Measure sign-ups before likes. A post can be popular with people who live too far away to visit, and that tells you nothing about how to fill the room.
 
-These are illustrative results for a restaurant with a larger launch:
+Here is what the restaurant might see. The numbers are illustrative:
 
-:::window results
+:::board
+title: Where 30 sign-ups came from
+columns: Piece | Day | Sign-ups
+Invitation email | Thursday | 16 of 30
+facebook: Teaser post | Tuesday | 9 of 30
+instagram: Reminder post | Friday | 5 of 30
+pop: mail | Over half came from the email | Start the next plan with it
 :::
 
 ### A prompt to copy

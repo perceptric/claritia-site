@@ -32,11 +32,23 @@ In practice, it does three jobs:
 - **Proof.** A photo of finished work shows quality in a way that a claim can't.
 - **Recall.** When people finally need what you sell, yours is the name they know.
 
-![Plants in pots outside a small flower shop on a cobbled street](/assets/email-photos/insurance-business-intake-welcome.jpg)
-
 It also has a limit. Each network decides which followers see a post, so you never fully control your reach. Use social media to attract people, then move the interested ones to a channel you own, such as an email list. Step 7 covers this.
 
 Give the plan three months before you judge it. Two busy weeks won't tell you anything reliable.
+
+Here is the whole plan at a glance. Each step has its own section below:
+
+:::steps
+title: The plan in eight steps
+globe | Choose a network | One to start, two at most
+flag | Set a goal | An action and a number
+users | Complete your profile | Before the first post
+pen | Choose what to post | Five types, in rotation
+cal | Make a schedule | About three hours a week
+chat | Reply to people | Within a working day
+form | Collect leads | One link a week
+chart | Measure results | Once a month
+:::
 
 ## Step 1: Choose a social network for a small business
 
@@ -92,9 +104,16 @@ Complete your profile before you publish anything, because every good post sends
 - **Link.** Send people to one page where they can act. A long menu of links loses visitors.
 - **Pinned posts.** Show your best work, your prices and the people behind the business.
 
-:::figure contact
-title: Four questions your profile should answer
-What you do, where you are, whether you're open and how to get a price.
+Here is how Hartley's profile covers all four questions:
+
+:::board
+title: Hartley Shoe Repair's profile
+columns: Visitor's question | What the profile says | Where
+What do you do? | Resoling and stitching for boots worth keeping | #First line
+Where are you? | Hartley Shoe Repair, Asheville | #Name
+Are you open? | A post from this week, with opening hours | #Pinned post
+How do I get a price? | Send us a photo | #Link
+pop: link | One link, one action | Visitors don't have to choose
 :::
 
 To test the profile, show it to someone who doesn't know your business and ask what you do. If they hesitate, rewrite the first line.
@@ -216,9 +235,15 @@ Jo: Great, sending one now.
 
 All three replies follow the same pattern: use the person's name when you have it, give a real answer or say what you need, and offer a next step.
 
-If you use more than one network, a shared inbox saves you from checking each app:
+If you use more than one network, a shared inbox saves you from checking each app. Hartley's Wednesday looks like this:
 
-:::window inbox
+:::board
+title: Comments and messages
+columns: From | Message | Status
+instagram: Jo | How much for new soles? | -To answer
+facebook: Ravi | My heel came loose again | -To answer
+facebook: Marcus | They look new, thank you | +Answered
+pop: chat | Start with Ravi | An unhappy customer comes first
 :::
 
 ***Pro tip:** Save your five most common answers in your phone's notes. Rewrite the first line each time, so customers don't see the same pasted reply.*
@@ -321,9 +346,14 @@ Before you ask for a post, write down:
 - Who the post is for
 - What you want them to do next
 
-From those notes, one story can become a post for each network:
+From those notes, one story can become a post for each network. Here is Hartley's offer, worded twice:
 
-:::window post
+:::board
+title: One offer, two drafts
+columns: Network | Draft | Status
+facebook: Facebook | Heels back in 48 hours this week. Send us a photo and we'll tell you the price before you visit. | ~Waiting for you
+instagram: Instagram | Worn on Monday, back on Wednesday. Tap the link in our profile to send a photo of your heels. | ~Waiting for you
+pop: check | Check the 48 hours | A draft can't know if Dee is away
 :::
 
 Check every draft before it goes out. Read it aloud, change anything you wouldn't say to a customer, and confirm names, prices and dates. For tools that plan a whole campaign and wait for your approval, see our guide to [agentic marketing](/blog/agentic-marketing).
@@ -341,9 +371,18 @@ One month is enough to go from no plan to a working routine. Keep the first two 
 
 Week 2 is often the hardest, because the work continues and results haven't arrived yet. Write that week's posts before you publish the first one, so they're ready when you need them.
 
-:::photo beer-cheers
-note: flag | Day 30 | Your first month is complete
+On day 30, Hartley's review could look like this. The numbers are illustrative:
+
+:::board
+title: Hartley's first 30 days
+columns: What we planned | Result
+Posts published | 8 of 8
+Repair requests | 6 of 10
+Messages answered in a day | 19 of 20
+pop: pen | The one-sentence review | People responded to before-and-after photos, so we'll do more of them
 :::
+
+Six requests out of ten is a reasonable first month. The posts and replies are on track, so the goal stays the same for month two.
 
 ## FAQs about social media marketing for small businesses
 

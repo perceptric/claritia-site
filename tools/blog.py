@@ -30,7 +30,7 @@ import products as px  # noqa: E402
 
 esc, I, frame = px.esc, px.I, px.frame
 SITE = shell.SITE
-BLOG_V = 11
+BLOG_V = 12
 POSTS = ROOT / "blog" / "posts"
 
 

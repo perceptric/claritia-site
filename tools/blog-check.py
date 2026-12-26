@@ -67,7 +67,7 @@ def voice(body):
     return out
 
 
-KINDS = {"figure", "window", "photo", "steps", "compare", "stats", "form", "email", "post", "week", "chat", "score", "banner", "chart"}
+KINDS = {"figure", "window", "photo", "steps", "compare", "stats", "form", "email", "post", "week", "chat", "score", "banner", "chart", "board", "workflow"}
 
 
 def visuals(body):
