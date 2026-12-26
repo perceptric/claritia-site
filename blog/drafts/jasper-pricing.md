@@ -9,23 +9,35 @@ name: Jasper
 date: 2027-04-09
 ---
 
-Jasper Pro costs $69 a month for one person, or $59 a month when you pay for a full year. The larger plan, Business, has no public price. If you're a team, that second fact matters more, because Pro is listed as a single-user plan.
+Jasper is an AI tool that writes marketing copy and makes images. It has two plans. Pro costs $69 a month for one person, or $59 a month if you pay for a full year. Business is for larger teams, and its price isn't published.
 
-So the sticker price only answers the question for people who work alone. For everyone else, we've worked out what 1, 3 and 10 seats would come to, and written down the questions that will get you a clear quote for Business.
+If you work alone, the first price tells you nearly everything you need. If you work with other people, it tells you less than it seems to. Pro is listed as a single-user plan, so a second person needs either a separate Pro account or the Business plan, and you only learn what Business costs by asking.
+
+This guide explains what each plan includes, what Jasper would cost for 1, 3 and 10 people, and when it makes sense to pay for a year. It also covers the credits that some features use, and the questions to ask before you accept a quote for Business. It's written for small marketing teams and for people who write marketing copy by themselves.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** if you'd like to add the whole team without counting seats.
 
 ## Key takeaways
 
-- [Jasper](https://www.jasper.ai/pricing) sells two plans: Pro at $69 a month ($59 billed yearly) and Business at a price you ask for.
-- One seat for a year costs $708 paid yearly or $828 paid monthly. That's a difference of $120.
-- Yearly billing pays off if you keep Jasper for 11 months or longer.
-- Three separate Pro accounts would be $207 a month, and ten would be $690. They wouldn't share documents.
-- You can try Pro for seven days at no cost. After that, there's no free plan to fall back on.
+- [Jasper](https://www.jasper.ai/pricing) sells two plans: Pro, at $69 a month or $59 billed yearly, and Business, at a price you have to ask for.
+- One Pro seat costs $708 for a year when you pay yearly, and $828 when you pay monthly. The difference is $120.
+- Yearly billing is the cheaper choice if you'll use Jasper for 11 months or longer.
+- Three separate Pro accounts would cost $207 a month and ten would cost $690, and the people using them couldn't share documents.
+- There is a seven-day free trial, but no free plan to return to when it ends.
 
-We read these prices on Jasper's website on December 22, 2026, in US dollars.
+We read these prices on Jasper's website on December 22, 2026. They're in US dollars.
 
-## Jasper plans
+## How much does Jasper cost?
+
+Jasper charges for seats, and one seat is one person. This is a common way to price software for teams, but it works a little differently here, because Pro comes with one seat and is described as a plan for a single user. You can't start on Pro and add colleagues to it one at a time. The next step up is Business.
+
+The two plans also differ in how much Jasper can remember about your company. The table uses three of Jasper's own words, so here is what they mean:
+
+- **Brand voice:** a saved description of how your company sounds. Jasper follows it when it writes, so you don't have to explain your tone every time.
+- **Knowledge file:** a document that Jasper can read before it writes, such as a price list or a product sheet.
+- **Audience:** a description of the people you're writing to.
+
+With those in mind, this is how the plans compare:
 
 | | Pro | Business |
 |---|---|---|
@@ -40,13 +52,28 @@ We read these prices on Jasper's website on December 22, 2026, in US dollars.
 | Build your own agents | No | Yes |
 | API and connections such as Google Sheets and Zapier | No | Yes |
 
-A few of those words need explaining. A **brand voice** is a saved description of how you sound. A **knowledge file** is something Jasper can read before it writes, such as a price list or a product sheet. An **audience** is a description of who you're writing to.
+The limits on Pro fit one person who writes for one or two brands. Two voices are enough for a company and its founder, for example, and five files can hold the documents that you quote from most often.
+
+The lower half of the table matters more to a team. A style guide keeps ten people from writing in ten different ways, and shared documents let a colleague correct a draft where it was written. Both are only on Business, so a team that needs them can't get around the quote by buying more Pro accounts.
 
 [![Jasper's homepage, an AI platform for marketing teams](/assets/blog/tools/jasper.webp)](https://www.jasper.ai/)
 
-## Cost of Jasper for 1, 3 or 10 people
+## What the Jasper Pro plan includes
 
-Here's the sum, using Pro's price for each person.
+Pro covers most of what one person needs to write and illustrate marketing content. It includes:
+
+- **A document editor and a chat.** You can write from an empty page or ask for a draft, then change its tone or length with one click.
+- **More than 100 ready-made agents.** Each agent is set up for one kind of marketing task, so you fill in the details and don't have to write the instructions yourself.
+- **Image tools.** They create pictures, replace backgrounds and sharpen photos.
+- **More than 30 languages,** and a browser extension for Chrome and Edge.
+
+There are two limits that you may not notice until they affect you. The first is that Jasper keeps old versions of a document for seven days. If you rewrite a page and decide two weeks later that the first version was better, it will be gone. Save a copy of anything important somewhere else.
+
+The second is what happens after the writing. Jasper's page describes creating content, and it doesn't mention sending emails or publishing posts. A finished newsletter still has to be moved into an email tool, and a finished caption has to go into a scheduler. If you don't already pay for those tools, include them when you work out what Jasper will cost you.
+
+## What Jasper costs for 1, 3 or 10 people
+
+Since there is no public price for Business, the closest you can get is to multiply the price of Pro. The table does that for three team sizes:
 
 | People | Paid monthly | A year of that | Paid yearly, per month | A year of that | You'd save |
 |---|---|---|---|---|---|
@@ -54,84 +81,91 @@ Here's the sum, using Pro's price for each person.
 | 3 | $207 | $2,484 | $177 | $2,124 | $360 |
 | 10 | $690 | $8,280 | $590 | $7,080 | $1,200 |
 
-Please read the rows for 3 and 10 as a yardstick. They assume each person signs up for their own Pro account, and that isn't how Jasper would like a team to do it. With separate accounts, everyone would save their own brand voice, and nobody could open a colleague's draft.
+The first row is a price you can pay today. The other two are only a way to judge a quote, because they assume that every person signs up for a Pro account of their own, and Jasper doesn't intend Pro to be used that way.
 
-Jasper's own help text says Business is the plan for adding teammates to a shared workspace. The page also lists the question "What's the cost of additional users?" and we couldn't see the answer. If you're two or more, ask before you assume the numbers above.
+To see why, consider a small museum where three people share the marketing. (It's an example, and we'll return to it below.) With three Pro accounts, each person has to save the museum's voice, its opening hours and its exhibition texts separately. When the hours change, all three have to correct their own copy. If one of them starts a newsletter and then goes on holiday, the other two can't open the draft. The museum would pay for three seats and still work as three separate people.
 
-## Jasper monthly vs yearly billing
+Jasper's own help text says that Business is the plan for adding teammates to a shared workspace. The pricing page also lists the question "What's the cost of additional users?", but we couldn't see the answer. So if there are two or more of you, ask Jasper before you build a budget on the numbers above.
 
-Ten months at $69 is $690, which is still a little less than the $708 you'd pay for a year. The eleventh month tips it the other way. So the real question is whether you're confident you'll still be using it next spring.
+## Should you pay for Jasper monthly or yearly?
 
-A good way to decide is to start with a month. If you've opened Jasper in each of the four weeks without having to remind yourself, the yearly plan is a fair bet.
+Paying yearly costs less per month, but you commit to twelve months at once. The choice depends on how long you expect to keep using it, and there is a clear point where one becomes cheaper than the other.
 
-You may notice a label on the page that says yearly billing saves about 20%. Going by the two prices shown for Pro, the saving works out to about 14%. It's still worthwhile, and it's good to know the exact figure when you're planning a budget.
+A year paid in advance costs $708. Ten months at the monthly price come to $690, so if you stop after ten months, paying monthly was still slightly cheaper. The eleventh month brings the total to $759, and from then on the yearly plan wins. In other words, yearly billing only saves money if you're confident that you'll still be using Jasper almost a year from now.
 
-## What the Jasper Pro plan includes
+Few people can know that before they've used it. It's safer to pay for one month first and watch what you do. If you opened Jasper in each of the four weeks because the work needed it, you'll probably keep it, and the yearly plan is reasonable. If you had to remind yourself to use it, stay on monthly until the habit is there or cancel.
 
-Quite a lot, if you write for a living. Pro includes:
+The page has a label saying that yearly billing saves about 20%. For Pro, the two prices shown work out to a saving of about 14%. That is still worth having, but use the actual prices when you plan a budget.
 
-- **A document editor and a chat,** with one-click rewrites to change the tone or length.
-- **More than 100 ready-made agents,** each set up for one kind of marketing task.
-- **Image tools** that make pictures, replace backgrounds and sharpen photos.
-- **More than 30 languages** and a browser extension for Chrome and Edge.
+## How Jasper credits work
 
-Two limits are easy to miss. Jasper keeps old versions of a document for seven days, so save copies of anything important. And the page describes creating content, without mentioning emails being sent or posts being published. You'd pay for those tools separately.
+Some of Jasper's features are charged by use, in addition to the seat. The unit is a credit. This can sound worrying if you've used AI tools where every draft costs something, so it helps to know which work uses credits and which doesn't.
 
-## Jasper credits
+Jasper says that ordinary writing in its chat and in Canvas, its document editor, isn't what uses credits. Someone who drafts emails and articles all day shouldn't see a difference on the bill.
 
-For ordinary writing, it doesn't look that way. Jasper says standard work in its chat and its Canvas editor isn't what uses credits.
+Credits apply to certain features on Business. One example is the GEO Hub, which is Jasper's area for brands that want to be found in AI search. Each report there uses some credits. An administrator can see how many the team spends, so the cost can be kept under control once you know it.
 
-Credits come into play on Business, for certain features charged by use. One example is the GEO Hub, Jasper's area for brands that want to be found in AI search. Each report uses some. An administrator can see how many the team spends and keep it in check. The rates sit on a separate credits rate card, so ask for a copy along with your quote.
+The difficulty is knowing it in advance. The rates are on a separate credits rate card and not on the pricing page. Ask for that card together with your quote. Otherwise you'll be comparing the price of the seats while part of the cost is still missing.
 
-## How to choose a Jasper plan
+## Which Jasper plan should you choose?
 
-**A freelance copywriter** who writes for six clients would fit on Pro at $69 a month. The catch is the two brand voices. She'd need to swap them around, or keep her clients' style notes in documents and paste them in.
+The right plan depends less on the size of your company than on how many people write, and on whether they need to work on the same drafts. Three examples show how this plays out:
 
-**A small museum with three people** sharing the marketing has a harder choice. Three Pro accounts cost $2,124 for a year, and they'd be working apart. It makes sense for them to have one Pro seat for the person who writes most, at $708, and to send drafts round for comments.
+**A freelance copywriter with six clients** fits on Pro at $69 a month. She works alone, so the single seat isn't a problem. The two brand voices are, because she needs six. She can replace a saved voice whenever she changes clients, or keep each client's style notes in a document and paste them in. Both take a little time, and both cost less than a plan made for large teams.
 
-**A furniture company with ten people** should go straight to a Business quote. At ten Pro seats they'd be spending $7,080 a year without shared documents or a style guide, so that's a handy number to hold the quote up against.
+**The museum with three people** has a harder decision. As we saw, three Pro accounts would cost $2,124 for a year and wouldn't let anyone work together. For most small teams like this one, it makes more sense to buy one Pro seat for the person who writes the most, at $708 for the year. That person writes the drafts and sends them to the other two for comments, much as they would without Jasper.
+
+**A furniture company where ten people write** should ask for a Business quote. Ten Pro seats would cost $7,080 a year without shared documents or a style guide, and with ten writers those are the features that keep the work consistent. The $7,080 is still useful, because it gives the company something to compare the quote with. If Business costs a good deal more, the difference is the price of working together, and the company can decide whether it's worth that.
 
 ## What to ask about the Jasper Business plan
 
-Sales calls go better with a list. These seven questions cover what the pricing page leaves out.
+A quote is easier to judge when you know what it covers. The pricing page leaves out several things that affect the total, so bring these seven questions to the call:
 
-1. What's the smallest number of seats, and the price for each?
-2. What does one more person cost halfway through the year?
-3. How many credits are included, and what does a typical month use?
-4. Which features on this page cost extra?
-5. Is the contract yearly, and how much notice do you need if we leave?
-6. Is setup included, or is there a fee?
+1. What is the smallest number of seats we can buy, and what does each one cost?
+2. What does it cost to add one more person halfway through the year?
+3. How many credits are included, and how many does a typical team use in a month?
+4. Which of the features on the pricing page cost extra?
+5. Is the contract yearly, and how much notice do we have to give if we leave?
+6. Is setup included, or is there a fee for it?
 7. If we stop, how do we get our documents and brand voices out?
 
-Ask for the answers by email. It's a polite request, and it saves confusion later.
+The first two tell you what you'll pay when the team changes, which it probably will within a year. The third and fourth cover costs that may appear later. The last three are about leaving, and they're easier to ask before you sign than afterward.
+
+Ask for the answers by email as well. If the person you spoke to changes jobs, you'll still have a written record of what was agreed.
 
 ## How to pay less for Jasper
 
-### 1. Start the free trial in a busy week
+There is no list of discounts on the page, but you can avoid paying for seats and months that nobody uses. These four steps are in the order you'd take them.
 
-Seven days pass quickly, so have three real pieces of work lined up for day one.
+### 1. Plan the free trial around real work
 
-### 2. Buy one seat first
+The trial lasts seven days, and it's easy to spend most of them looking around. Start it in a busy week, with three pieces of work ready for the first day. By the end you'll know whether Jasper helped with things you had to write anyway, which is a better test than a sample brief.
 
-Let the main writer use it for a month, and see who else asks for it.
+### 2. Buy one seat before you buy three
+
+Give the first seat to the person who writes the most, and let them use it for a month. If colleagues start asking them to run things through Jasper, you have a reason to look at more seats. If nobody asks, one was enough.
 
 ### 3. Ask about nonprofit pricing
 
-The question is on Jasper's page, and the answer didn't show for us.
+Jasper's page includes a question about nonprofits, but the answer didn't show for us. A charity or a museum should ask directly, because a discount could change which option is cheapest.
 
-### 4. Check what you already own
+### 4. Check the tools you already have
 
-Your email tool or scheduler may include AI writing. If that covers half of your work, you might not need a separate writer. Our list of [AI marketing tools](/blog/ai-marketing-tools) shows what each kind does.
+Your email tool or your social scheduler may include AI writing, and it may be part of the price you already pay. If it can handle half of what you write, you may not need a separate writing tool. Our list of [AI marketing tools](/blog/ai-marketing-tools) shows what each kind does.
 
 ## Is Jasper worth it?
 
-It often is for one person who writes marketing copy most days, especially if they also make images. At about $2.30 a day, saving even a quarter of an hour each day would justify it for many people.
+Jasper is often worth the price for one person who writes marketing copy on most days, especially if that person also makes images. Paid monthly, Pro works out to about $2.30 a day. If it saves a writer even a small part of each working day, it will usually cost less than the time it saves.
 
-It's harder to justify when writing is a small slice of several people's jobs. You'd be paying per person for something each of them opens twice a week.
+It's harder to justify when writing is a small part of several people's jobs. Jasper charges for each person, whether they write every day or once a month. In the museum, the events manager might write two invitations a month. A seat for her costs the same $69 as a seat for a full-time copywriter, so each invitation becomes quite expensive.
 
-## Jasper vs Claritia comparison
+So before you decide, look at how the writing is spread across your team. If one person does most of it, a price per seat works in your favor. If many people each do a little, look for a tool that doesn't charge by the person.
 
-These two do different work, so please don't read this as a like-for-like contest. Jasper is a writing and image tool. [Claritia AI](/platform/ai) writes a campaign and then sends the emails and publishes the posts, once an owner approves them. What we can compare is how each bill grows with your team.
+## Jasper vs Claritia pricing
+
+[Claritia AI](/platform/ai) is our own product, and it does a different job. Jasper writes copy and makes images. Claritia writes a campaign, then sends the emails and publishes the posts after an owner has approved them. So we can't say that one is simply cheaper than the other for the same work. What we can compare is how each bill changes when your team grows.
+
+In the chart, Jasper is shown as one Pro account for each person, using the prices from December 22, 2026. Claritia is the Growth plan, which includes 10,000 emails a month, 5 social accounts and 1,000 AI credits. Both are billed monthly:
 
 :::chart
 title: Monthly bill as the team grows
@@ -142,44 +176,44 @@ series: Jasper Pro, one account each | Claritia
 10 people: 690 | 49
 :::
 
-Billed monthly. Claritia is the Growth plan with 10,000 emails, 5 social accounts and 1,000 AI credits. Jasper's price read on December 22, 2026.
+Claritia's bars stay level because teammates are free on every plan. Its price goes up with something else, which is the number of emails you send. If the ten people wrote to a list of 10,000 four times a month, they would send 40,000 emails. Growth covers the first 10,000, and extra emails cost $10 for each 10,000, so the bill would be $79. If you pay for a year, Growth itself is $39 a month before any extras.
 
-Claritia's price moves when you send more email. If ten people wrote to a list of 10,000 four times a month, they'd pay $79, because extra emails are $10 for each 10,000. The yearly rate for Growth is $39 a month before any extras.
+Because everyone can have a login, the work can be divided inside the tool. Each task shows who it belongs to and whether it's finished:
 
 ![A task list in Claritia showing which jobs are done, in review or still to do for each person](/assets/blog/ui/ui-campaigns-team.webp)
 
-Jasper is ahead on images, languages and long articles. Claritia doesn't write blog posts, and its social posting covers LinkedIn, Instagram, X and Facebook. If you want both a writer and a sender, the museum in our example could keep one Jasper seat for its articles and use Claritia for the newsletter and events.
+Jasper is the better choice for images, for many languages and for long articles. Claritia doesn't write blog posts, and its social posting covers LinkedIn, Instagram, X and Facebook only. The two can also work side by side. The museum could keep one Jasper seat for its exhibition articles, and use Claritia for the newsletter and the event invitations that all three people help with.
 
 ## FAQs about Jasper pricing
 
 ### How much does Jasper cost per month?
 
-Pro is $69 a month for one seat, or $59 a month if you pay for a year at once. Business is priced by quote.
+Jasper Pro costs $69 a month for one seat. If you pay for a year at once, it's $59 a month. The Business plan has no public price, so you need to ask for a quote.
 
 ### Is there a free version of Jasper?
 
-There isn't. You can try it free for seven days, and then you'd need to pick a plan.
+No. Jasper has a free trial that lasts seven days, and after that you need a paid plan to continue.
 
 ### Can I share one Jasper Pro login with my team?
 
-Pro is described as a single-user plan, so we'd advise against it. Read the terms or ask Jasper, since a shared login can also mix up everyone's saved voices.
+Pro is described as a single-user plan, so we'd advise against it. Read the terms or ask Jasper if you're unsure. A shared login also causes practical problems, because everyone would be using and changing the same two brand voices.
 
 ### How much does Jasper cost for a team of five?
 
-Five separate Pro accounts would be $345 a month, or $295 a month paid yearly. For a shared workspace, ask for a Business quote and compare it with those figures.
+Five separate Pro accounts would cost $345 a month, or $295 a month when paid yearly. They wouldn't give you a shared workspace. For that, ask for a Business quote and compare it with those two figures.
 
 ### Can I cancel Jasper at any time?
 
-The page says you can cancel the monthly plan anytime. For yearly and Business plans, look at the contract before you sign.
+The page says that you can cancel the monthly plan at any time. For a yearly plan or a Business contract, read the terms before you sign.
 
 ### What is a cheaper alternative to Jasper?
 
-It depends on what you need it for. We compare eight, with the cost for three people, in our guide to [Jasper alternatives](/blog/best-jasper-alternatives).
+It depends on what you use Jasper for, because some alternatives only write and others also publish. Our guide to [Jasper alternatives](/blog/best-jasper-alternatives) compares eight of them, with the cost for three people.
 
 ## Get started with Claritia
 
-Look at last month and count two things: how many people wrote something for customers, and how many days they did it. One person on most days points to a single Pro seat. Several people on a few days points to a tool that doesn't charge by the person.
+To choose between these prices, look back at last month and count two things: how many people wrote something for customers, and on how many days they did it. If one person wrote on most days, a single Jasper Pro seat is probably the right purchase. If several people wrote on a few days each, you'd be paying for seats that are mostly unused, and a price that covers the whole team will suit you better.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** with everyone who counted, and see how it feels to work in one place for a month.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days with everyone you counted, and draft your next newsletter together.
 
-Whatever you choose, try it on a real deadline during the trial. That's when you'll find out whether it takes some weight off or adds one more thing to check.
+Whichever one you try, use the trial for work with a real deadline. That will show you whether the tool saves time on a normal day, which no pricing page can tell you.
