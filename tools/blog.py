@@ -29,7 +29,7 @@ import products as px  # noqa: E402
 
 esc, I, frame = px.esc, px.I, px.frame
 SITE = shell.SITE
-BLOG_V = 9
+BLOG_V = 10
 POSTS = ROOT / "blog" / "posts"
 
 
@@ -88,7 +88,7 @@ def cta_banner(block: list, sub: str = FORMS_SUB, n: int = 0, seed: int = 0):
 
 def chart(block: list) -> str:
     """Bars drawn in HTML, so the words stay readable on a phone. Lines: title, unit ($ goes before the number, anything
-    else after it), note, series (names split by |, for two or three bars a row), pick (the row to show in green), then
+    else after it), note, series (names split by |, for two to four bars a row), pick (the row to show in green), then
     one "label: number" or "label: number | number" per row."""
     meta, rows = {}, []
     for line in block:
@@ -102,8 +102,10 @@ def chart(block: list) -> str:
         raise SystemExit(":::chart needs a title and rows")
     if names and any(len(v) != len(names) for _, v in rows):
         raise SystemExit(f":::chart {meta['title']}: every row needs {len(names)} numbers (leave a blank between | | when there is none)")
-    # Green is Claritia's in every chart, so a reader never has to relearn the colors. The others go blue, then orange.
+    # Green is Claritia's in every chart, so a reader never has to relearn the colors. The others go blue, orange, then purple.
     rest = iter(("s2", "s3", "s4"))
+    if sum(not n.startswith("Claritia") for n in names) > 3:
+        raise SystemExit(f":::chart {meta['title']}: Claritia and three others at most, because there are four bar colors")
     tones = ["s1" if n.startswith("Claritia") else next(rest) for n in names]
     top = max(n for _, v in rows for n in v if n is not None) or 1
     unit = meta.get("unit", "$")

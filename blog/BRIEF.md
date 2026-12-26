@@ -91,6 +91,20 @@ Hi Dana, thanks for telling us about your kitchen.
 button: Pick a time to talk
 :::
 
+:::post linkedin                            a social post: linkedin, instagram, facebook, x (see NETWORKS in the tool)
+from: Your bakery
+when: Friday at 9:00                        (optional)
+photo: fresh-rolls                          (optional; an email takes "photo:" too)
+We started with one oven and a borrowed mixer.
+:::
+
+:::week                                     a week's plan: day | network or icon | what | time or detail
+title: One launch, spread over a week
+Mon | mail | A first look for regulars | 10:00
+Tue | instagram | The oven at 5 am | 12:00
+Fri | linkedin | Why we opened a second shop | 9:00
+:::
+
 :::chat                                     messages between a customer and the reader ("You")
 Dana: Do you do small kitchens?
 You: We do. Would you like a rough price first?

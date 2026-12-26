@@ -9,7 +9,9 @@ one when it comes on screen. Without JavaScript, or with "Reduce motion" on, eve
   compare   two cards: the way that loses people, and the way that works
   stats     two to four big numbers
   form      a form that fills itself in
-  email     an email with its subject and button
+  email     an email with its subject and button, and a photo at the top if it has one
+  post      a social post as people see it, with its network, words and photo
+  week      a week's plan: a day, where it goes and what it is
   chat      a few messages between two people
   score     points that add up to a lead score
   banner    a banner to click: drawing, photo, prompt or picture"""
@@ -138,13 +140,42 @@ def form(name, block, inline):
 
 
 def email(name, block, inline):
-    meta, rows = parts(block, ("from", "subject", "button"))
+    meta, rows = parts(block, ("from", "subject", "photo", "button"))
     who = meta.get("from", "You")
     btn = f'<span class="bl-v-btn" style="--i:{len(rows) + 1}">{esc(meta["button"])}</span>' if meta.get("button") else ""
-    body = "".join(f'<p style="--i:{n + 1}">{inline(r)}</p>' for n, r in enumerate(rows))
+    pic = f'<div class="bl-v-pic" style="--i:0">{kit.photo(meta["photo"])}</div>' if meta.get("photo") else ""
+    body = pic + "".join(f'<p style="--i:{n + 1}">{inline(r)}</p>' for n, r in enumerate(rows))
     card = (f'<div class="bl-v-card"><div class="bl-v-mailh"><span class="bl-v-ic">{icon("mail")}</span><span><b>{inline(meta["subject"])}</b><small>From {inline(who)}</small></span></div>'
             f'<div class="bl-v-mailb">{body}{btn}</div></div>')
     return wrap("email", f'<div class="bl-stage">{card}</div>')
+
+
+NETWORKS = {"linkedin": "LinkedIn", "instagram": "Instagram", "facebook": "Facebook", "x": "X", "tiktok": "TikTok", "youtube": "YouTube", "threads": "Threads", "pinterest": "Pinterest"}
+NETWORKS = {k: v for k, v in NETWORKS.items() if (kit.ROOT / "assets" / "logos" / f"{k}.svg").exists()}
+network = lambda n: f'<img src="/assets/logos/{n}.svg" alt="{NETWORKS[n]}" width="20" height="20" loading="lazy">'
+
+
+def post(name, block, inline):
+    """:::post linkedin, then from, when, photo (all optional but from) and the post's own lines."""
+    pick("post", name, NETWORKS)
+    meta, rows = parts(block, ("from", "when", "photo"))
+    when = f'<span class="bl-v-when">{icon("cal")}{inline(meta["when"])}</span>' if meta.get("when") else ""
+    pic = f'<div class="bl-v-pic" style="--i:{len(rows)}">{kit.photo(meta["photo"])}</div>' if meta.get("photo") else ""
+    card = (f'<div class="bl-v-card"><div class="bl-v-mailh"><span class="bl-v-ic">{network(name)}</span><span><b>{inline(meta["from"])}</b><small>{NETWORKS[name]}</small></span>{when}</div>'
+            f'<div class="bl-v-mailb">{"".join(f'<p style="--i:{n}">{inline(r)}</p>' for n, r in enumerate(rows))}{pic}</div></div>')
+    return wrap("post", f'<div class="bl-stage">{card}</div>')
+
+
+def week(name, block, inline):
+    """Rows: "Mon | linkedin | How the menu started | 9:00": a day, a network or an icon, what it is, and a time or detail."""
+    meta, rows = parts(block, ("title",))
+    li = ""
+    for n, row in enumerate(rows):
+        day, ic, bold, small = (cells(row) + [""])[:4]
+        mark = network(ic) if ic in NETWORKS else icon(pick("week", ic, ICONS))
+        li += f'<li><small>{inline(day)}</small><div style="--i:{n}"><span class="bl-v-wk">{mark}</span><b>{inline(bold)}</b>{f"<i>{inline(small)}</i>" if small else ""}</div></li>'
+    head = f'<p class="bl-v-h">{inline(meta["title"])}</p>' if meta.get("title") else ""
+    return wrap("week", f'<div class="bl-stage">{head}<ol style="--n:{len(rows)}">{li}</ol></div>', " bl-v-week--row" if len(rows) <= 5 else "")
 
 
 def chat(name, block, inline):
@@ -172,7 +203,7 @@ def score(name, block, inline):
 PEOPLE = ("woman-laptop-smile", "two-women-red-laptop", "man-big-laugh", "man-smiling-office", "woman-scarf-phone", "team-lunch", "two-men-cafe", "woman-laughing-laptop",
           "man-plants-desk", "consult", "shop", "man-denim-shirt", "woman-glasses-laptop", "teams")
 FORM_ASKS = ("A quote form for kitchen remodels", "A demo request form with 4 questions", "A sign-up form for our spring class", "An intake form for new clients",
-             "A feedback form for our cafe", "An order form for custom cakes", "A short contact form in our brand", "A waitlist form for our launch")
+             "A feedback form for our cafe", "A short survey for new customers", "A short contact form in our brand", "A waitlist form for our launch")
 ALL_ASKS = ("Write a welcome email for new subscribers", "Plan a week of LinkedIn posts for us", "A form for our spring tasting night", "Write an email that wins back quiet customers",
             "Turn our launch into five social posts", "Plan a campaign for our summer sale")
 
@@ -212,5 +243,5 @@ def auto_banner(n: int, seed: int, title: str, text: str, label: str, href: str,
     return banner(style, title, text, label, href, inline, draw if style == "drawing" else PEOPLE[seed % len(PEOPLE)], turn(FORM_ASKS if forms else ALL_ASKS, seed))
 
 
-BLOCKS = {"figure": figure, "window": window, "photo": photo, "steps": steps, "compare": compare, "stats": stats, "form": form, "email": email,
+BLOCKS = {"figure": figure, "window": window, "photo": photo, "steps": steps, "compare": compare, "stats": stats, "form": form, "email": email, "post": post, "week": week,
           "chat": chat, "score": score, "banner": written_banner}

@@ -67,7 +67,7 @@ def voice(body):
     return out
 
 
-KINDS = {"figure", "window", "photo", "steps", "compare", "stats", "form", "email", "chat", "score", "banner", "chart"}
+KINDS = {"figure", "window", "photo", "steps", "compare", "stats", "form", "email", "post", "week", "chat", "score", "banner", "chart"}
 
 
 def visuals(body):
@@ -97,7 +97,7 @@ def visuals(body):
     if sum(k.startswith("window") for k in used) > 3: out.append("more than three app windows")
     # No captions, on anything (a photo's "note:" is the small card on it).
     for cap in re.findall(r"^\[?!\[[^\n]*\n\s*(\*(?!\*)[^\n]+\*)[ \t]*$", body, re.M): out.append("a caption: " + cap[:50])
-    for b in re.findall(r"^:::(?!photo).*?^:::$", body, re.S | re.M):
+    for b in re.findall(r"^:::(?!photo)[a-z].*?^:::$", body, re.S | re.M):
         for cap in re.findall(r"^note:.*", b, re.M): out.append("a caption: " + cap[:50])
     return out
 
