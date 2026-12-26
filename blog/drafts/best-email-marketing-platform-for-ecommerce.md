@@ -1,37 +1,43 @@
 ---
 title: 8 Best Email Marketing Platforms for Ecommerce (2027)
-description: Eight email marketing platforms for ecommerce, sorted by the store builder you use, with prices at 20,000 shoppers and how many extra orders cover each bill.
+description: Compare 8 email marketing platforms for ecommerce by store builder, with prices for 5,000 and 20,000 shoppers and the extra orders needed to cover each one.
 category: Email
 kind: email
 date: 2027-03-23
 ---
 
-Last night somebody put two jars of smoked paprika in your cart, typed in their email address, and went to bed.
+Online stores lose orders when a shopper leaves without paying and nobody follows up. Some of those shoppers were only comparing prices, but others were interrupted and would finish the order if they were reminded. An email the next morning can bring some of them back. It can only be sent if the email tool knows that the cart existed.
 
-They might come back. More likely they'll wake up, make coffee and forget you exist. One friendly email this morning could change that, and whether it goes out has very little to do with your writing. It depends on whether your email tool knows the cart was ever there.
+That depends on how the tool connects to your store builder. A platform that works well with Shopify may not send cart reminders on WooCommerce or Wix, even if both appear in its list of integrations. For this reason, the store builder is a better place to start than templates or price. Once you know which tools work fully with yours, about half of the options can be ruled out.
 
-That's why most lists of email platforms aren't much use to a store. They compare templates. You need to start one step earlier: what does your store run on? Shopify, WooCommerce, Wix and Squarespace each lead to a different answer, and once you've said yours out loud, half of these eight tools drop away.
+This guide compares 8 email marketing platforms for ecommerce by store builder, features and price. It also shows how many extra orders each one has to bring in to pay for itself, so you can judge the price against the size of your store.
 
-We read the prices on each company's own pages on December 22, 2026. Claritia is our product. It's first for stores that sell through launches, and there's one common job it can only do on Shopify.
+Prices come from each company's own pages, read on December 22, 2026. Claritia is our product. It's listed first for stores that sell through launches, and its cart reminders only work on Shopify.
 
 ## What is an ecommerce email marketing platform?
 
-It's an email tool that can see into your store. An ordinary one knows a name and an address. This kind also knows that Mina buys cumin every ten weeks and is about to run out.
+An ecommerce email marketing platform is an email tool that connects to an online store and uses its data to decide what to send and when.
 
-What it can do with that depends on the connection, but most of them cover:
+A general email tool stores names and addresses, so it can send the same newsletter to everyone. An ecommerce platform also knows what each customer bought and on which date. If a customer orders the same spice every ten weeks, the platform can send a reminder in week nine, when the jar is nearly empty. The message is useful because of the timing, and the timing comes from the store's data.
 
-- Newsletters and sale announcements, with your products dropped in
-- A reminder when someone leaves a checkout
-- A thank-you, a restock note or a review request after an order
-- Reports that show sales next to opens
+What a platform can do depends on how much data the connection passes on. Most of them cover:
+
+- Newsletters and sale announcements that include your products
+- Reminders for unfinished checkouts
+- Thank-you, restock and review emails after an order
+- Reports that show sales as well as opens
+
+The last item helps you decide which emails to keep. An email that many people open but nobody orders from is less useful than its open rate suggests.
 
 ## Why do online stores use email marketing?
 
-- **You've already paid for the visit.** That ad click cost you something whether or not they bought. An email is a second try for almost nothing.
-- **People run out of things.** Coffee, cat food, face cream. If you write in the right week, you're being helpful.
-- **It warms up a launch.** A new product shown to people who liked the last one starts with a crowd.
+The first reason is the cost of a visit. When a shopper arrives through an ad, the store pays for the click whether or not they buy. If they leave, that money is gone. An email gives the store another chance to make the sale, and it costs very little compared with a second ad.
 
-Email won't fix the store itself, though. If shoppers leave because shipping is $9, a cart reminder will remind them that shipping is $9. Buy something from your own shop once, on your phone, before you spend money on bringing people back to it.
+The second reason is repeat orders. Products such as coffee, cat food and skincare run out, and customers often buy the replacement wherever it's easiest at that moment. An email that arrives in the right week makes your store the easy option.
+
+Email also helps with new products. Past customers have already trusted you with an order, so they're more likely to look at something new than a person who has never heard of the store. A launch that starts with them has a better chance of early sales.
+
+Email can't fix a problem in the store itself. If shoppers leave because shipping costs $9, a reminder brings them back to the same price, and they leave again. Before you pay for a platform, place a test order on your own phone. If something in the checkout makes you hesitate, fix that first.
 
 ## The 8 best email marketing platforms for ecommerce in 2027
 
@@ -52,18 +58,20 @@ Email won't fix the store itself, though. If shoppers leave because shipping is 
 
 [![Claritia's homepage](/assets/blog/tools/claritia.webp)](/)
 
-**Best for:** stores where a new product is an event
+**Best for:** stores that sell through product launches
 
-[Claritia](/) is an agentic marketing platform that plans a product launch from one sentence, and it's made by us. Type "our barbecue rub set comes out on Thursday, free shipping until Sunday." You get a sign-up page, two emails and the posts for Instagram, Facebook, LinkedIn and X, each with a day on the calendar. You approve them one at a time.
+[Claritia](/) is an agentic marketing platform that plans a product launch from one sentence, and it's our own product. For example, you can enter "our barbecue rub set comes out on Thursday, free shipping until Sunday." It drafts a sign-up page, two emails and posts for Instagram, Facebook, LinkedIn and X, each with a date on the calendar. You approve them one at a time.
 
-We put it first for [stores that work this way](/solutions/ecommerce) because that week is usually the hardest one to staff. Between launches it does the ordinary jobs on Shopify as well. A welcome email can start from a new customer, and a reminder can go out when a checkout has been sitting unfinished for an hour.
+We recommend it for [stores that depend on launches](/solutions/ecommerce) because of how much has to happen in that week. The emails and posts have to be written, agree with each other and go out in the right order, often while the same people are packing orders. Preparing everything in one place, from one description, removes a large part of that work.
 
-Here's the gap. Cart reminders work with Shopify only, so on WooCommerce or Wix you should look at Omnisend. Nothing starts when a shopper only browses, either. If your sales come from "you looked at this twice," that's Klaviyo's territory.
+It also covers some everyday emails on Shopify. A new customer can start a welcome email, and a checkout left unfinished for an hour can start a reminder.
+
+There are two gaps to know about. Cart reminders only work with Shopify, so a store on WooCommerce or Wix should choose Omnisend. Claritia also has no emails that start when a shopper only views a product. If a lot of your sales come from people who look at an item several times before they buy, choose Klaviyo.
 
 **Pros:**
 - Emails, posts and the sign-up page planned together
 - A long list of past customers doesn't raise the bill
-- Unlimited logins, for the photographer too
+- Unlimited logins for your team
 
 **Cons:**
 - Cart reminders on Shopify only
@@ -79,13 +87,15 @@ Here's the gap. Cart reminders work with Shopify only, so on WooCommerce or Wix 
 
 [![Shopify's page about its email tool](/assets/blog/tools/shopify-email.webp)](https://www.shopify.com/email-marketing)
 
-**Best for:** new Shopify stores, and older ones that never got around to email
+**Best for:** new Shopify stores, and older ones that haven't started with email
 
-[Shopify Messaging](https://www.shopify.com/email-marketing) is Shopify's own email tool, and it's in your admin already. If you've been open for a year and haven't sent anything yet, close this page and send something with it today. You can finish reading afterwards.
+[Shopify Messaging](https://www.shopify.com/email-marketing) is Shopify's own email tool, and it's already in your admin. There is no account to create and no connection to set up, so it's the fastest way to start. If you're on Shopify and haven't sent any marketing emails yet, use it before you compare anything else.
 
-The first 10,000 emails a month cost nothing. [Abandoned checkout emails](https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/email/pricing) don't count toward that, so the paprika person gets a nudge for free. You can put an express checkout button right inside an email, and every step you take out is one less chance to wander off.
+The price is also hard to improve on. The first 10,000 emails a month are free, and [abandoned checkout emails](https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/email/pricing) don't count toward that limit. You can add an express checkout button to an email too. Every step between the email and the payment is a point where the shopper may stop, so a shorter path helps.
 
-It stays behind if you ever leave Shopify. And it won't follow each shopper around the way Klaviyo does. For a store with 60 orders a month, that's fine. There aren't enough shoppers to follow yet.
+It has two limits. The first is that it only works with Shopify, so your emails and automations stay behind if you move to another builder. The second is that it doesn't respond to each shopper's behavior in as much detail as Klaviyo.
+
+For a small store, the second limit isn't important yet. With around 60 orders a month, there are too few shoppers for detailed targeting to make a noticeable difference. A cart reminder, a welcome email and a regular newsletter will do most of the work.
 
 **Pros:**
 - Nothing to connect
@@ -106,11 +116,13 @@ It stays behind if you ever leave Shopify. And it won't follow each shopper arou
 
 **Best for:** stores with enough orders for small improvements to add up
 
-[Klaviyo](https://www.klaviyo.com/) is an email and text marketing platform built around what each shopper looks at and buys. It can [record the products a known visitor views](https://help.klaviyo.com/hc/en-us/articles/115005080407). So the person who opened smoked paprika twice gets a recipe with smoked paprika, and Mina hears about cumin in week nine. Nobody at the shop has to remember either of them.
+[Klaviyo](https://www.klaviyo.com/) is an email and text marketing platform built around what each shopper views and buys. It's the strongest tool in this list for emails based on behavior.
 
-It's the strongest tool here for that kind of thing, and it charges accordingly. You're billed for every person you're allowed to email, and that includes someone who only typed an address at checkout. Our paprika friend is on the bill before buying a single jar.
+It can [record the products a known visitor views](https://help.klaviyo.com/hc/en-us/articles/115005080407). If someone looks at smoked paprika twice and doesn't buy it, Klaviyo can send them a recipe that uses it. If another customer orders cumin every ten weeks, they can get a reminder shortly before they run out. Once these emails are set up, nobody at the store has to remember either customer.
 
-Then there's the step. 10,000 profiles cost $150 a month, and 15,000 cost $350. One good Black Friday can carry you across it. Work out what you'd pay on the far side before you move in, and use [our breakdown of Klaviyo's prices](/blog/klaviyo-pricing) if you'd like every size.
+You pay more for this. Klaviyo charges for everyone you're allowed to email, including shoppers who only entered an address at checkout and never bought anything. This means the bill grows with your traffic as well as with your sales.
+
+The price also rises in steps. It's $150 a month for 10,000 profiles and $350 for 15,000. A busy season such as Black Friday can add enough people to move you from one to the other, so work out the cost at the next size up before you sign up. Our [Klaviyo pricing guide](/blog/klaviyo-pricing) lists every size.
 
 **Pros:**
 - Emails that react to views, carts and orders
@@ -130,13 +142,15 @@ Then there's the step. 10,000 profiles cost $150 a month, and 15,000 cost $350. 
 
 ### 4. Omnisend
 
-**Best for:** WooCommerce, BigCommerce and Wix stores that want cart emails this week
+**Best for:** WooCommerce, BigCommerce and Wix stores that want cart emails quickly
 
-[Omnisend](https://www.omnisend.com/) is an email, text and web push tool made for online stores. If you aren't on Shopify, you've probably noticed that half the ecommerce world pretends you don't exist. Omnisend connects to WooCommerce, BigCommerce and Wix, and it brings the emails stores need already built. You change the words and the timing, and turn them on.
+[Omnisend](https://www.omnisend.com/) is an email, text and web push tool made for online stores. It connects to WooCommerce, BigCommerce and Wix as well as Shopify, which makes it the first option to consider if your store isn't on Shopify.
 
-The support is a real selling point. People answer around the clock, and they'll move your old account over for free, in up to five days.
+It's quick to set up because the main emails already exist. Cart reminders, welcome emails and after-purchase messages come as finished workflows. You change the text and the timing, then turn them on. For a store that has never had automatic emails, this saves the work of deciding what should happen and when.
 
-Look closely at the two plans, because which one is better depends on your size. At 5,000 contacts Pro costs $90 against $81 for Standard, and it adds unlimited emails and the option to send texts, which are charged one by one. Take Pro. At 23,500 contacts the gap is $122, and then you should have a good reason.
+Support is available 24 hours a day. The team also moves your old account over for free, in up to five days.
+
+Which of the two plans is better value depends on the size of your list. At 5,000 contacts, Standard costs $81 and Pro costs $90. For $9 more, Pro gives you unlimited emails and the option to send texts, which are charged separately, so it's the better choice at that size. At 23,500 contacts, the difference is $122 a month. At that point, choose Pro only if you send a lot of emails or plan to use texts.
 
 **Pros:**
 - Ready-made cart, welcome and after-purchase emails
@@ -157,13 +171,15 @@ Look closely at the two plans, because which one is better depends on your size.
 
 [![MailerLite's homepage](/assets/blog/tools/mailerlite.webp)](https://www.mailerlite.com/)
 
-**Best for:** WooCommerce shops that mostly send news
+**Best for:** WooCommerce shops that mostly send newsletters
 
-[MailerLite](https://www.mailerlite.com/) is a general email marketing tool that syncs with WooCommerce. Say you send a new blend and a recipe on the first of every month, and a thank-you after each order. You don't need a machine that predicts anything. You need an editor that lets you drop a product in and get back to grinding coriander.
+[MailerLite](https://www.mailerlite.com/) is a general email marketing tool that syncs with WooCommerce. It isn't built only for stores, and for some shops that's an advantage.
 
-It does that for less than the store specialists charge. When people unsubscribe, you stop paying for them, and over a few years that's a lot of people.
+Consider a shop that sends a newsletter on the first of every month and a thank-you email after each order. It doesn't need predictions or browsing data. It needs an editor where someone can add a product, write a few paragraphs and send the email. MailerLite does this, and it costs less than Omnisend and Klaviyo at 5,000 and 20,000 shoppers.
 
-It can chase a cart, too. The [cart trigger](https://www.mailerlite.com/help/e-commerce-automation-triggers) works with WooCommerce, but only for people who've already agreed to get your marketing. A first-time visitor who didn't tick that box hears nothing. If carts are the main reason you're shopping for a tool, look at Omnisend, which was made for stores.
+You also stop paying for people when they unsubscribe. Every list loses some subscribers each month, so over a few years this can make a real difference to the bill.
+
+It can send cart reminders too, but with a condition. The [cart trigger](https://www.mailerlite.com/help/e-commerce-automation-triggers) works with WooCommerce only for people who have already agreed to receive your marketing. A first-time visitor who didn't opt in won't get a reminder, so some of your abandoned carts will get no follow-up at all. If recovering carts is your main goal, choose Omnisend.
 
 **Pros:**
 - Products from WooCommerce in your emails
@@ -183,13 +199,15 @@ It can chase a cart, too. The [cart trigger](https://www.mailerlite.com/help/e-c
 
 [![Mailchimp's homepage](/assets/blog/tools/mailchimp.webp)](https://mailchimp.com/)
 
-**Best for:** stores that are only one part of the business
+**Best for:** businesses where the online store is only one part
 
-[Mailchimp](https://mailchimp.com/) is an email marketing tool that connects with around 300 other apps, WooCommerce, Shopify and Wix among them. Picture a shop with a café next door, cooking classes on Sundays and a market stall. The online orders are one pile of customers out of four. Mailchimp is good at getting all four into the same list.
+[Mailchimp](https://mailchimp.com/) is an email marketing tool that connects with around 300 other apps, including WooCommerce, Shopify and Wix.
 
-As a pure store tool, it's hard to love at this price. With 20,000 contacts it costs more than Omnisend, which was made for the job. We compared it with the other big name in [Klaviyo vs Mailchimp](/blog/klaviyo-vs-mailchimp).
+The number of connections is the reason to choose it. Some stores are only one part of a business. A spice shop might also run a café, teach cooking classes and sell at a market. Its customers then come from four places, and only one of them is the online store. Mailchimp can bring them into one list, so a person who attended a class can hear about a new product.
 
-Whatever you decide, archive people who unsubscribe. They count until you do.
+If the online store is your whole business, that advantage doesn't apply, and the price is hard to justify. At 20,000 contacts, Mailchimp Standard costs $285 a month, while Omnisend, which is made for stores, costs $276 for a slightly larger list. Our [Klaviyo vs Mailchimp](/blog/klaviyo-vs-mailchimp) comparison looks at how it performs against the other large platform.
+
+If you choose Mailchimp, archive people when they unsubscribe. Until you do, they count toward your bill even though you can't email them.
 
 **Pros:**
 - 300+ integrations, the big store builders included
@@ -199,7 +217,7 @@ Whatever you decide, archive people who unsubscribe. They count until you do.
 **Cons:**
 - You pay for people who opted out
 - Automations stop at four steps on Essentials
-- Pricey for a store and nothing else
+- Expensive if you only need it for a store
 
 **Pricing (Standard, billed monthly):**
 - 2,500 contacts: $60
@@ -208,13 +226,15 @@ Whatever you decide, archive people who unsubscribe. They count until you do.
 
 ### 7. Wix Email Marketing
 
-**Best for:** a new Wix store with its first hundred customers
+**Best for:** a new Wix store with up to about 100 customers
 
-[Wix Email Marketing](https://support.wix.com/en/article/email-marketing-understanding-your-monthly-balance) is the email tool in your Wix dashboard, with 200 free emails a month. That's one message to 200 people, or two messages to 100. Order confirmations from Wix's own apps don't use any of it.
+[Wix Email Marketing](https://support.wix.com/en/article/email-marketing-understanding-your-monthly-balance) is the email tool in your Wix dashboard, with 200 free emails a month. That covers one message to 200 people or two messages to 100. Order confirmations from Wix's own apps don't count toward the limit.
 
-It's a fine place to learn what your customers open. But you'll reach 200 sooner than you expect, and then newsletters and promotional automations wait until next month, or until you upgrade. Being out of stamps on December 3 is no fun.
+For a new store, this is enough to learn from. You can send a few emails, see which subjects your customers open, and find out if they order afterward, without paying or connecting anything.
 
-The help pages we read don't show what the paid plans cost. Our [guide to Wix email prices](/blog/wix-email-marketing-pricing) explains where to look.
+The limit arrives sooner than many owners expect. Once you've used the 200 emails, newsletters and promotional automations stop until the next month or until you upgrade. If that happens in the first week of December, you lose the most useful weeks of the year. Compare your list size with the limit before each busy period.
+
+It's also difficult to plan the cost of upgrading, because the help pages we read don't show the prices of the paid plans. Our guide to [Wix Email Marketing pricing](/blog/wix-email-marketing-pricing) explains how to find the price in your account.
 
 **Pros:**
 - Already in your dashboard
@@ -233,13 +253,13 @@ The help pages we read don't show what the paid plans cost. Our [guide to Wix em
 
 [![Squarespace's homepage](/assets/blog/tools/squarespace.webp)](https://www.squarespace.com/)
 
-**Best for:** good-looking Squarespace shops that write once or twice a month
+**Best for:** Squarespace shops that send one or two emails a month
 
-[Squarespace Email Campaigns](https://www.squarespace.com/email-marketing) is an email tool that borrows the look of your Squarespace site. You chose those fonts carefully once. You shouldn't have to do it again for a newsletter. Products, blog posts and discount codes come across too, and a cart reminder is among the ready-made automations.
+[Squarespace Email Campaigns](https://www.squarespace.com/email-marketing) is an email tool that uses the design of your Squarespace site. The fonts and colors you chose for the store also appear in your emails, so you don't have to design them again in a second product. You can add products, blog posts and discount codes, and a cart reminder is one of the ready-made automations.
 
-Contacts are unlimited and you pay by the email. So a list of 6,000 people who hear from you at Christmas is no problem. A weekly newsletter to the same people is another matter, and the page is shy about it: we could only read the first price, $8 for 500 emails.
+Contacts are unlimited, and you pay by the number of emails. How well this works for you depends on how often you write. A store with 6,000 past customers that sends one email at Christmas needs 6,000 emails that month and none for the rest of the year. If the same store sends a weekly newsletter, it needs about 24,000 emails every month, and the cost is much higher.
 
-Move the slider to four times your list size before you commit.
+We could only read the first price on the page, which is $8 for 500 emails. To see what you'd really pay, multiply your list size by the number of emails you plan to send each month, and set the slider on the page to that number before you commit.
 
 **Pros:**
 - Matches your site without any design work
@@ -254,11 +274,11 @@ Move the slider to four times your list size before you commit.
 **Pricing (billed monthly):**
 - From $8, with 500 emails a month
 
-Two more names come up a lot. Drip's pricing page wouldn't open for us. Privy is good if popups are what you're missing, and it's in our list of [Klaviyo alternatives](/blog/best-klaviyo-alternatives).
+We left out two other well-known names. Drip's pricing page didn't open for us. Privy is a good option if you mainly need popups, and we cover it in our list of [Klaviyo alternatives](/blog/best-klaviyo-alternatives).
 
 ## Ecommerce email marketing platforms compared
 
-Meet our example store. It sells spice blends, it's made up, and it keeps about $12 from an average order after the spice, the jar and the postage. It writes to everyone once a week, so four times a month.
+To compare the prices, we used a sample store that sells spice blends. It emails everyone on its list four times a month and keeps about $12 from an average order after product and shipping costs.
 
 | Tool and plan | Best with | 5,000 shoppers | 20,000 shoppers |
 |---|---|---|---|
@@ -271,9 +291,13 @@ Meet our example store. It sells spice blends, it's made up, and it keeps about 
 | Wix Email Marketing | Wix | Not public | Not public |
 | Squarespace Email Campaigns | Squarespace | Move the slider | Move the slider |
 
-These are monthly prices before tax and before any sale. Omnisend's last figure is for 23,500 contacts, the nearest size up that we could read. The first two charge by the email, and 20,000 people four times a month makes 80,000 emails.
+These are monthly prices before tax and before any sale. Omnisend's last figure is for 23,500 contacts, the nearest larger size we could read. Shopify Messaging and Claritia charge by the email, and 20,000 people four times a month comes to 80,000 emails.
 
-A price on its own doesn't tell you much. $375 is nothing to one store and a month's profit to another. So divide it by $12 and see how many extra orders have to turn up before the tool has paid for itself:
+### How many orders each tool needs to pay for itself
+
+A price means little until you compare it with what the store earns. $375 a month is a small cost for one store and a month's profit for another. A simple way to compare is to divide the price by what you keep from each order. The result is the number of extra orders the tool has to bring in before it has paid for itself.
+
+For the sample store, which keeps $12 from an order, Klaviyo's $375 comes to 32 orders. The chart shows the same calculation for each tool:
 
 :::chart
 title: Extra orders a month that pay for each tool, with 20,000 shoppers
@@ -287,62 +311,81 @@ Mailchimp Standard: 24
 Klaviyo Email: 32
 :::
 
-Klaviyo has to find 26 more orders than Shopify's free-ish tool. If the spice shop gets 2,000 orders a month, that's 1.3% more, and good cart and restock emails could well do it. If it gets 500, it's 5.2%, which is worth a three-month test. If it gets 90, it needs 29% more orders just to draw level, and the money is better spent on postage.
+Klaviyo has to bring in 26 more orders a month than Shopify Messaging to cover the difference in price. If that is realistic depends on how many orders the store already has:
+
+| Orders a month | Increase needed | What to do |
+|---|---|---|
+| 2,000 | 1.3% | Consider Klaviyo |
+| 500 | 5.2% | Test Klaviyo for three months |
+| 90 | 29% | Stay with the cheaper tool |
+
+At 2,000 orders a month, good cart and restock emails could well add 1.3%. At 500, the result is less certain, so a test with a fixed end date is safer than a permanent switch. At 90 orders, the store would need almost a third more sales only to get back to where it started. The money would do more good somewhere else, such as lower shipping costs. You can repeat this calculation with your own profit per order.
 
 ## How to choose an email marketing platform for ecommerce
 
-Open your last 50 orders and look at the dates.
+### 1. Look at when your orders arrive
 
-**Did they come in clumps?** A quiet fortnight, then 30 orders in three days because something new came out. Then launches sell for you, and the hard part is getting the emails and posts done in time. That's Claritia, or Shopify Messaging plus a free evening.
+Open your last 50 orders and look at the dates. The pattern shows what makes your customers buy, and that tells you which kind of email will help.
 
-**Did they trickle in all month?** Then people buy when they run out, or when they finally make up their mind. You want emails that start by themselves, so take Klaviyo or Omnisend, or your builder's own tool while you're small.
+**If most orders came within a few days of a launch or sale,** your customers respond to news. The difficult part for you is preparing the emails and posts on time. Choose Claritia, or use Shopify Messaging and write everything yourself.
 
-Next, once your store is connected, abandon a cart on purpose. Go to your own shop in a private window, add something, type in a spare email address and leave. Then see what arrives, and when. If nothing comes by the next morning, you've learned more about that connection than any feature list would have told you.
+**If orders came in steadily all month,** customers buy when they run out or when they finally decide. You can't predict that day for each person, so you need emails that start automatically. Choose Klaviyo or Omnisend, or use your store builder's own tool while the store is small.
 
-### A restock email to copy
+### 2. Test the cart reminder
 
-This one works with any tool that can send a message some weeks after an order, and a lot of stores never think of it. To find the right week, take ten customers who bought the same thing twice, count the days in between, and go one week under the middle one.
+A list of features can say that a tool sends cart reminders, but this doesn't tell you if it works with your store and your checkout. Test it yourself once the store is connected.
 
-:::copy The jar is nearly empty
-**Subject:** Is your garam masala running low?
+Open your store in a private window, so it treats you as a new visitor. Add a product, enter a spare email address and leave. Then check what arrives, how long it takes and if it shows the right product. If nothing has arrived by the next morning, real shoppers aren't getting a reminder either.
 
-Hi Dana,
+### 3. Set up a restock email
 
-You bought a jar of our garam masala in January. Most people finish one in about ten weeks, and you're in week nine.
+Many stores set up a cart reminder and stop there. A restock email is a good second step for any product that runs out, and it works with any tool that can send a message a set number of weeks after an order.
 
-We ground a fresh batch on Monday, so this is a good time for a new one: [link to the product]
+The timing decides if it's useful. If it arrives too early, the customer still has plenty. If it arrives too late, they've already bought a replacement. To find the right week, take ten customers who bought the same product twice and count the days between their two orders. Put the ten numbers in order, take the middle one, and send the email a week before that.
 
-Still got plenty? Fry a pinch in butter and pour it over roast carrots. That usually speeds things up.
+:::copy Restock reminder
+**Subject:** Is your [product] running low?
 
-Noor
+Hi [First name],
+
+You bought [product] in [month]. Most customers finish one in about [number] weeks, so yours may be running low.
+
+You can reorder it here:
+
+**[Order again]**
+
+If you still have plenty left, here is one way to use it: [short tip or recipe].
+
+[Your name]
+[Store name]
 :::
 
-It's one of seven in our guide to [email marketing for online stores](/blog/email-marketing-for-ecommerce).
+The last lines are for customers who aren't ready to reorder. A tip helps them use what they have, so the email is useful to them as well. For more templates, see our guide to [email marketing for ecommerce](/blog/email-marketing-for-ecommerce).
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to see your next launch drafted as emails and posts before you pick a date for it.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to see your next product launch drafted as emails and social posts.
 
 ## FAQs about email marketing platforms for ecommerce
 
 ### What is the best email marketing platform for Shopify?
 
-For most new stores it's Shopify Messaging, since it's there already and close to free. Move to Klaviyo when you get hundreds of orders a month and want emails that follow each shopper. Take Claritia if launches bring in most of your sales.
+For most new stores, it's Shopify Messaging, because it's already in the admin and costs very little. Move to Klaviyo when you have hundreds of orders a month and want emails based on each shopper's behavior. Choose Claritia if most of your sales come from launches.
 
 ### What is the best email marketing platform for WooCommerce?
 
-Omnisend, if you want cart and after-purchase emails without building them yourself. If you only send a newsletter and a thank-you, MailerLite does that for less.
+Omnisend is the best choice if you want ready-made cart and after-purchase emails. If you only send a newsletter and a thank-you email, MailerLite costs less.
 
-### What's the cheapest platform for 20,000 contacts?
+### What is the cheapest email platform for 20,000 contacts?
 
-On Shopify it's the built-in tool, at about $70 a month for a weekly email. Elsewhere, Claritia is $109 at the same pace and MailerLite is $159. Claritia can't send cart reminders outside Shopify, though, so don't choose on price alone.
+On Shopify, the built-in tool costs about $70 a month for a weekly email. On other builders, Claritia costs $109 for the same volume and MailerLite costs $159. Claritia can't send cart reminders outside Shopify, so consider the features as well as the price.
 
 ### Can Claritia send abandoned cart emails?
 
-Yes, in Shopify stores on a paid plan. The reminder goes to people who typed their email at checkout and didn't finish within an hour. For other store builders, use Omnisend or the tool that came with your store.
+Yes, for Shopify stores on a paid plan. The reminder goes to people who entered their email address at checkout and didn't finish within an hour. For other store builders, use Omnisend or the tool that came with your store.
 
 ### Do online stores need text messages too?
 
-Not in the beginning. Each text costs money, and people have to agree to them separately. Get the cart, welcome and restock emails running first. Omnisend has texts on Pro, and Klaviyo charges for each one.
+Not at first. Each text costs money, and customers have to agree to texts separately. Set up the cart, welcome and restock emails before you add them. Omnisend includes texts on Pro, and Klaviyo charges for each one.
 
-### When is a good time to switch platforms?
+### When is the best time to switch email platforms?
 
-Your slowest month. Rebuilding a cart email in February is a mild annoyance. Rebuilding it in the third week of November will take years off you.
+Switch during your slowest month. You'll need to rebuild and test your automatic emails, and it's risky to do that just before a busy period such as Black Friday.

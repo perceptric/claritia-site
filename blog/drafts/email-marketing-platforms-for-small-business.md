@@ -1,50 +1,65 @@
 ---
 title: 9 Best Email Marketing Platforms for Small Business (2027)
-description: Nine email marketing platforms for small business, priced for the list you have today and for twice as many people, with who each one suits and its catch.
+description: Compare the 9 best email marketing platforms for small business, with prices for your list today and after it doubles, plus the pros and cons of each one.
 category: Email
 kind: email
 date: 2027-06-09
 ---
 
-You're going through September's card statement, looking for something else, and there it is. The email tool went from $60 to $100. Nobody called about it. You had a good summer, more people signed up, and this is what you get for it.
+An email marketing platform is software that stores your contacts, sends emails to all of them at once and removes people who unsubscribe. Small businesses use it for newsletters, offers and automatic messages such as a welcome email.
 
-It's an odd thing to shop for. You compare prices for the list you have now, and then you spend a year doing everything you can to make that list longer.
+Choosing one is harder than it looks, because most platforms charge by the number of contacts. You compare prices for the list you have today, sign up, and then spend the next year trying to make that list longer. Every time it passes a limit, the price goes up. On one plan in this guide, a list that grows from 2,500 to 5,000 people costs $40 a month more, even though the business sends the same newsletter as before.
 
-So answer one question before you look at features: how many people will be on your list a year from now? We read the prices of nine email marketing platforms on their own pages on December 22, 2026, and worked out what each one costs today and after your list doubles. One bill doesn't move at all. Another goes up by $40 a month.
+You can avoid this surprise by comparing prices for the list you expect to have. This guide shows what 9 platforms cost at both sizes. For each one, you'll also find who it suits, its pros and cons, and the limits to check before you pay.
 
-Claritia is ours. It comes first for owners who have posts and forms to make as well as emails. It's also one of the dearer ones to start with, and we'll say who should skip it.
+We checked every price on the provider's own page on December 22, 2026. Claritia is our product. It's listed first for owners who manage emails, social posts and forms themselves, and we explain who should choose a cheaper tool.
 
-## What is an email marketing platform?
+## Key takeaways
 
-An email marketing platform is software that keeps your contacts, sends one email to all of them and stops writing to the people who opt out. You write the email. It does the dull parts, at 3 in the morning if that's when somebody unsubscribes.
+- Estimate the size of your list a year from now, and compare prices at that size.
+- MailerLite is a good first tool for most small businesses, from $12 a month for 500 people.
+- EmailOctopus is free for up to 2,500 people, and Shopify Messaging is free for 10,000 emails a month if you have a Shopify store.
+- Zoho Campaigns has the lowest paid price, from $4 a month.
+- Flodesk charges the same price for any list size, so it suits a business that's growing quickly.
+- Claritia is worth considering when you also need social posts and forms. It's too expensive for a small list and one newsletter.
+
+## What does an email marketing platform include?
+
+You write the email, and the platform handles everything around it. It keeps the contacts in one place, sends the email to each person separately and stops writing to anyone who unsubscribes, even if they do it in the middle of the night.
 
 Most platforms include:
 
-- An editor with templates, so you don't start from a blank page
+- An editor with templates
 - Sign-up forms for your website
-- Automatic emails, such as a welcome for each new person
-- Reports on who opened and who clicked
+- Automatic emails, such as a welcome message for new contacts
+- Reports that show who opened an email and who clicked
 
-## Why do small businesses use email marketing?
+Since nearly every platform has these features, they won't help you choose between them. The differences are in how you're charged, how many people can log in and how much you can automate. Those are the points we compare below.
 
-- **Happy customers forget you.** Someone had a lovely day with you in June. By October they're trying to remember your name, and an email is easier than hoping they do.
-- **It sells while you're busy.** A welcome email goes out on Saturday at noon, when there's a line at the counter and you couldn't have written it anyway.
-- **You can take the list with you.** If you change tools, the names come along. Followers don't.
+## Why small businesses use email marketing
 
-The part no platform can do is know what's new. If you never tell it that the lake opens on May 1, it has nothing to say. Plan for an hour a week, and pick a tool that makes that hour easier.
+The most common reason is that customers forget. Someone can have a great experience with your business in June and still not remember your name in October. They haven't stopped liking you. They've only had no reason to think about you since. A regular email gives them one, and it's there when they need your service again.
+
+Email also works while you're busy. A small business rarely has someone free to answer every new contact at once. If a person joins your list on a Saturday, when you're serving other customers, an automatic welcome email can introduce the business right away. You write it once, and it does the same job for everyone who joins later.
+
+The third reason is that you keep the list. On social media, your followers belong to the platform, and you can't take them with you when you leave. Email contacts can be exported. If a tool becomes too expensive, you can move the names to another one and continue.
+
+The platform can't tell you what to write, though. You're the only one who knows that a new season is starting or that a popular product is back. Set aside about an hour a week for this, and choose a tool that makes that hour easier.
 
 ## The 9 best email marketing platforms for small business in 2027
 
 ### Quick match
 
+Each platform on this list is a good choice for a certain type of business. Use the table to find yours, then read the section for the price and the limits.
+
 | Your situation | Start with |
 |---|---|
-| Emails, posts and forms are all your job | Claritia |
+| You manage emails, posts and forms yourself | Claritia |
 | You've never sent a marketing email before | MailerLite |
-| You'd like to pay nothing for the first year | EmailOctopus |
-| You want the lowest price with a few logins | Zoho Campaigns |
-| You have a long list and little to say | Brevo |
-| You expect to grow fast | Flodesk |
+| You want to pay nothing for the first year | EmailOctopus |
+| You want the lowest price with several logins | Zoho Campaigns |
+| You have a long list and rarely email it | Brevo |
+| You expect to grow quickly | Flodesk |
 | You sell on Shopify | Shopify Messaging |
 | You teach classes or workshops | GetResponse |
 | Your booking system needs a ready-made connection | Mailchimp |
@@ -53,25 +68,25 @@ The part no platform can do is know what's new. If you never tell it that the la
 
 [![Claritia's homepage](/assets/blog/tools/claritia.webp)](/)
 
-**Best for:** owners who are also the whole marketing department
+**Best for:** owners who do all of the marketing themselves
 
-[Claritia](/) is an agentic marketing platform that drafts your emails, social posts and forms from one sentence, and we make it.
+[Claritia](/) is an agentic marketing platform that drafts emails, social posts and forms from one sentence. It's designed for owners who do all of the marketing themselves and have little time for it.
 
-Say you rent out kayaks. In April you need an email about opening day, some posts, and a form for school groups. You'd type "We open May 1, and school groups get a guide for free," and find all of it drafted on one calendar. You fix what doesn't sound like you, and nothing goes out until you approve it.
+For those owners, sending the email is usually the smaller part of the work. A kayak rental business that opens on May 1 needs an email about it, several social posts and a form for school groups. With separate tools, that means three accounts and writing the same news three times. In Claritia, the owner types "We open May 1, and school groups get a guide for free". It drafts all of the pieces and places them on one calendar. The owner edits what doesn't sound right, and nothing goes out until they approve it.
 
-We built it for [small teams without a marketer](/solutions/small-business), and the price follows that. You pay for the emails you send. New sign-ups don't raise the bill by themselves, and the weekend helper gets a login for free.
+We built it for [small teams without a marketer](/solutions/small-business), and the pricing follows from that. The price depends on how many emails you send, so new contacts don't raise the bill by themselves. You can add team members for free.
 
-The catch is where it starts. If you have 300 people and one newsletter a month, $49 is too much, and there's no free plan to wait on while you grow. Take EmailOctopus or Zoho Campaigns below and come back when the posts and forms start eating your evenings.
+The starting price is the main drawback. If you have 300 contacts and send one newsletter a month, you'd pay $49 for something that other tools do for free. There's no free plan to use while your list grows, either. Start with EmailOctopus or Zoho Campaigns instead, and consider Claritia when social posts and forms begin to take up your time.
 
 **Pros:**
 - One sentence becomes the email, the posts and the form
 - Unlimited contacts and unlimited logins
 - Doubling a 2,500-person list adds $10 a month
-- Nothing is sent without your yes
+- Nothing is sent without your approval
 
 **Cons:**
 - No free plan after the 30-day trial
-- Overpriced for a small list and one newsletter
+- Too expensive for a small list and one newsletter
 - Posts go to Instagram, Facebook, LinkedIn and X, so TikTok needs another tool
 
 **Pricing (four emails a month to everyone):**
@@ -83,13 +98,15 @@ The catch is where it starts. If you have 300 people and one newsletter a month,
 
 [![MailerLite's homepage](/assets/blog/tools/mailerlite.webp)](https://www.mailerlite.com/)
 
-**Best for:** your first real email tool
+**Best for:** businesses choosing their first email tool
 
-[MailerLite](https://www.mailerlite.com/) is an email marketing tool with forms, automations and small websites built in. If a friend asked me what to start with and told me nothing else, I'd probably say this. It has what most small businesses use, and both paid plans have the same main features, so you aren't forever bumping into a button with a padlock on it.
+[MailerLite](https://www.mailerlite.com/) is an email marketing tool with forms, automations and small websites built in. We'd recommend it to most businesses that are choosing their first email tool.
 
-It's fair about counting, too. When people unsubscribe, they drop off your bill. That sounds like it should be normal. Wait until you get to number 9.
+Beginners often don't know which features they'll need. With some tools, you find out later that the one you want is only on a higher plan. MailerLite's two paid plans have the same main features, so you can start on the cheaper one and learn as you go. The plans differ in their limits instead. Comfort includes three logins and lets you send up to ten times your list size each month. Power removes both limits for $16 more at 2,500 people.
 
-Comfort gives you three logins, and it sends up to ten times your list size a month. Power takes both limits away, for $16 more at 2,500 people. Watch your count as you grow, because going over your level moves you up the same day.
+It's also fair about who counts toward your bill. When someone unsubscribes, you stop paying for them. That may sound obvious, but Mailchimp, for example, keeps counting those people until you archive them.
+
+Keep an eye on your list size as you grow. If you pass the limit of your plan, MailerLite moves you to the next level the same day. The steps are moderate at first, from $33 at 2,500 people to $49 at 5,000. At 10,000 people, the price rises to $89, so compare your options again before you reach that point.
 
 **Pros:**
 - Easy to learn, with the main features on both paid plans
@@ -98,8 +115,8 @@ Comfort gives you three logins, and it sends up to ten times your list size a mo
 
 **Cons:**
 - Three logins on Comfort
-- A big step later, to $89 at 10,000 people
-- The free plan is tiny
+- The price rises to $89 at 10,000 people
+- The free plan is very small
 
 **Pricing (billed monthly):**
 - Comfort: $33 for 2,500 people, $49 for 5,000
@@ -109,13 +126,15 @@ Comfort gives you three logins, and it sends up to ten times your list size a mo
 
 [![EmailOctopus' homepage](/assets/blog/tools/emailoctopus.webp)](https://emailoctopus.com/)
 
-**Best for:** one person, one newsletter and no budget yet
+**Best for:** one person who sends a newsletter without a budget
 
-[EmailOctopus](https://emailoctopus.com/) is a plain newsletter tool with an unusually large free plan. It holds 2,500 people and sends 10,000 emails a month, so everyone can hear from you four times. For a lot of small businesses that's the first year paid for.
+[EmailOctopus](https://emailoctopus.com/) is a simple newsletter tool with a large free plan. It allows 2,500 people and 10,000 emails a month, so you can write to everyone four times without paying.
 
-There isn't much to it, and that's a reason to like it. You'll find templates, forms, landing pages and basic automations. If your hour a week is really forty minutes, a tool with fewer rooms to wander into is a good thing.
+For a new business, this removes the pressure to choose correctly the first time. You can spend a year finding out what your customers like to read, and only start paying when the list has shown that it brings in business. The free plan has no time limit.
 
-You'll notice what's missing after a season. The free plan throws reports away after 30 days, so next spring you can't look up what worked this spring. It also has one login and their logo on it. Copy your numbers into a spreadsheet and you can put off paying for a good while.
+It has templates, forms, landing pages and basic automations. There are fewer features than in most tools on this list, which also means there's less to learn. If you can only spend forty minutes a week on marketing, that's an advantage.
+
+The free plan has some limits that become noticeable after a few months. Reports are deleted after 30 days. If you want to know which spring offer worked best last year, the numbers are no longer there. You can solve this by copying your results into a spreadsheet after each email. There's also only one login, and the EmailOctopus logo appears on your emails. Once those limits get in the way, Pro costs $20 for 2,500 people.
 
 **Pros:**
 - Free for 2,500 people, with no time limit
@@ -134,13 +153,15 @@ You'll notice what's missing after a season. The free plan throws reports away a
 
 [![Zoho Campaigns' homepage](/assets/blog/tools/zoho-campaigns.webp)](https://www.zoho.com/campaigns/)
 
-**Best for:** the lowest bill with room for your team
+**Best for:** teams that want the lowest paid price
 
-[Zoho Campaigns](https://www.zoho.com/campaigns/) is an email marketing tool from the company that also makes Zoho CRM and accounting software. Nobody gets excited about it at dinner. But it's $4 a month for 500 people, and at 5,000 it still costs less than a third of Mailchimp Standard.
+[Zoho Campaigns](https://www.zoho.com/campaigns/) is an email marketing tool from the company behind Zoho CRM. Price is the main reason to choose it. It costs $4 a month for 500 people. At 5,000 people, it costs $31, which is less than a third of the price of Mailchimp Standard.
 
-You also get ten logins and unlimited emails on Standard, which is generous at that price. If your invoices already live in Zoho, stop reading and try it.
+Low prices often come with a limit on users or sending. That isn't the case here, because the Standard plan includes ten logins and unlimited emails. If your business already uses other Zoho products, such as its accounting software, adding Campaigns is an easy decision, since you'll be working with a company you already know.
 
-Look at what you'd want to automate, though. A longer series of emails, or a fine-grained group like "came twice, never in winter," needs Professional. That's $52 at 5,000 people, and at that point MailerLite deserves a look as well.
+The limit is in the automation. Standard is enough for newsletters. Longer email series require Professional, and so do detailed groups. A detailed group is one that combines several conditions, such as customers who visited twice but never in winter.
+
+Professional costs $52 at 5,000 people. At that price, Zoho is no longer the cheapest choice, and MailerLite Comfort costs $49. Before you sign up, write down the automatic emails you want to send and check which plan they need.
 
 **Pros:**
 - The cheapest paid plan on this list
@@ -150,7 +171,7 @@ Look at what you'd want to automate, though. A longer series of emails, or a fin
 **Cons:**
 - Advanced automations and groups need Professional
 - Tax is added on top
-- The page doesn't explain what happens on the day you outgrow your level
+- The page doesn't explain what happens when you pass your contact limit
 
 **Pricing (billed monthly):**
 - Standard: $17 for 2,500 people, $31 for 5,000
@@ -160,24 +181,26 @@ Look at what you'd want to automate, though. A longer series of emails, or a fin
 
 [![Brevo's homepage](/assets/blog/tools/brevo.webp)](https://www.brevo.com/)
 
-**Best for:** a long list that hears from you now and then
+**Best for:** businesses with a long list and few emails to send
 
-[Brevo](https://www.brevo.com/) is an email and text marketing tool that charges for what you send. Think of a roofer with 4,000 past customers. He has something to tell them in spring, and again before winter. On most tools he'd pay all twelve months to store the names.
+[Brevo](https://www.brevo.com/) is an email and text marketing tool that charges by the number of emails you send. Most other tools on this list charge for the contacts you store. The difference matters if you have a long list and don't write to it often.
 
-Here 5,000 emails cost $9 a month, or $18 with automation. He could also buy one-off credits, which don't expire, and spend them whenever the gutters start leaking.
+Think of a roofer with 4,000 past customers. People rarely need a new roof, so the business may only send an email in spring and another before winter. With a tool that charges by contact, the roofer pays for all 4,000 people every month, including the ten months without an email. With Brevo, 5,000 emails cost $9 a month, or $18 with automation. You can also buy one-off credits, which don't expire, and use them when you have something to say.
 
-Read the small print before you import everybody. Starter's summary mentions 500 contacts and doesn't say what happens with more, so ask first. And keep an eye on the next plan up: Professional is $499. We went through the steps in our [Brevo pricing guide](/blog/brevo-pricing).
+Before you import your list, ask how many contacts your plan allows. The Starter summary mentions 500 contacts and doesn't explain what happens above that. The answer decides whether Brevo is as cheap for you as it looks.
+
+Think about your growth as well. The next plan after Standard is Professional, at $499 a month. Our [Brevo pricing guide](/blog/brevo-pricing) explains each step.
 
 **Pros:**
-- The price follows your emails
+- The price is based on the emails you send
 - One-off credits that never expire
 - Unlimited automations on Standard
 - Comes with a sales CRM
 
 **Cons:**
 - No automation on Starter
-- Their logo stays on Starter emails unless you pay $10.80 more
-- Prices for bigger amounts are hidden in a menu
+- Brevo's logo stays on Starter emails unless you pay $10.80 more
+- Prices for larger volumes are inside a menu
 
 **Pricing (billed monthly, 5,000 emails):**
 - Starter: $9
@@ -187,18 +210,20 @@ Read the small print before you import everybody. Starter's summary mentions 500
 
 [![Flodesk's homepage](/assets/blog/tools/flodesk.webp)](https://flodesk.com/)
 
-**Best for:** a photogenic business that's about to get bigger
+**Best for:** visual businesses that expect to grow quickly
 
-[Flodesk](https://flodesk.com/) is an email marketing tool with good-looking templates and one price for any list. You pay $46 with 300 people and $46 with 30,000. It's the only bill here that can't surprise you.
+[Flodesk](https://flodesk.com/) is an email marketing tool with designed templates and one price for any list size. You pay $46 a month with 300 people or with 30,000, so your list can grow without changing your budget.
 
-So it's a bet on yourself. At 2,500 people you pay $13 more than on MailerLite. Around 5,000 it turns in your favor, and past 10,000 it's cheaper than EmailOctopus too. If you're a wedding photographer going to three fairs this spring, that's a good bet. If your list has been 800 people since 2022, you'd be paying for growth that isn't coming.
+Whether that saves you money depends on how quickly you expect to grow. At 2,500 people, Flodesk costs $13 more than MailerLite, so you're paying extra for a benefit you don't have yet. At around 5,000 people, it becomes the cheaper of the two. Past 10,000, it's also cheaper than EmailOctopus.
 
-One person can log in. For a business run by a couple, that's already one too few, and the plan with three logins is $99.
+Take a wedding photographer who plans to attend three fairs this spring. The list could grow quickly, and the templates suit a business that depends on its pictures. Flodesk is a sensible choice there. For a business whose list has stayed at 800 people for years, the same $46 is poor value, because it pays for growth that isn't happening.
+
+Check the number of logins too. The Email plan has one, so two people who run a business together would have to share it. For three logins, you need the $99 plan.
 
 **Pros:**
 - Your bill never grows with your list
 - Unlimited emails
-- Designs that look expensive without a designer
+- Professional designs without a designer
 
 **Cons:**
 - One login on the Email plan
@@ -213,18 +238,20 @@ One person can log in. For a business run by a couple, that's already one too fe
 
 [![Shopify's email marketing page](/assets/blog/tools/shopify-email.webp)](https://www.shopify.com/email-marketing)
 
-**Best for:** shops that already run on Shopify
+**Best for:** stores that already use Shopify
 
-[Shopify Messaging](https://www.shopify.com/email-marketing) is the email tool inside every Shopify store, and it used to be called Shopify Email. You may have been paying for something else while this sat in your menu. The first 10,000 emails each month are free, and [the next 1,000 cost $1](https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/email/pricing).
+[Shopify Messaging](https://www.shopify.com/email-marketing), previously called Shopify Email, is the email tool built into every Shopify store. If you have a store there, check it before you pay for anything else, because you may already have what you need. The first 10,000 emails each month are free, and [the next 1,000 cost $1](https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/email/pricing).
 
-It knows your products, so you pick the blue mug and the photo and price are there. Welcome and win-back emails come ready-made. For most small shops it's enough until somebody on the team starts asking for clever groups and longer series.
+Its main advantage is that it already knows your products. With a separate tool, you have to connect the store or copy the product details yourself. In Shopify Messaging, you choose an item, and its photo and price are added to the email. Welcome and win-back emails are included as well.
 
-No Shopify, no Shopify Messaging. Wix and Squarespace have their own versions: Wix includes 200 emails a month, and Squarespace starts at $8 for 500.
+Most small stores won't need more than this for some time. The point to look for another tool is when you want to send different emails to more specific groups, or build longer series.
+
+You can only use it with Shopify. If your website is on another builder, check whether it has its own email tool. Wix includes 200 emails a month, and Squarespace starts at $8 for 500.
 
 **Pros:**
 - Free for 2,500 people at four emails a month
 - Products, prices and logo come from your store
-- You pay only in busy months
+- You only pay in months when you send more than 10,000 emails
 
 **Cons:**
 - Only for Shopify stores
@@ -238,13 +265,15 @@ No Shopify, no Shopify Messaging. Wix and Squarespace have their own versions: W
 
 [![GetResponse's homepage](/assets/blog/tools/getresponse.webp)](https://www.getresponse.com/)
 
-**Best for:** people who teach what they know
+**Best for:** businesses that teach classes or workshops
 
-[GetResponse](https://www.getresponse.com/) is an email marketing platform that also runs webinars and sells online courses. If you're a baker who makes more from Saturday classes than from bread, you can invite people, teach them and email them afterwards without gluing three tools together.
+[GetResponse](https://www.getresponse.com/) is an email marketing platform that also runs webinars and sells online courses. It's a good fit for businesses that earn money from teaching or use classes to find customers.
 
-You have to buy the right plan, though. Webinars and courses are on Creator, at $79 for 2,500 people. Starter costs $29 and includes a welcome series plus a single automation of your own. Use that one for "how was the class?" and there's nothing left for a reminder.
+A bakery that offers bread classes shows how this helps. With separate tools, the owner invites people from an email platform, teaches the class in a video tool and then exports the list of guests to send a follow-up. In GetResponse, all three steps happen in one account, so the follow-up can go out without moving any names.
 
-If you don't teach, I'd leave this one alone. You'd be paying for a classroom you never open.
+You need the right plan for this. Webinars and courses are on Creator, which costs $79 for 2,500 people. Starter looks attractive at $29, but it only includes a welcome series and one automation. If you use that automation to ask for feedback after a class, you can't add another one to remind people before it.
+
+If you don't teach, choose a different tool. The features that make GetResponse special would stay unused, and the other platforms on this list cover newsletters well.
 
 **Pros:**
 - Webinars, courses and email in one account
@@ -265,17 +294,19 @@ If you don't teach, I'd leave this one alone. You'd be paying for a classroom yo
 
 [![Mailchimp's homepage](/assets/blog/tools/mailchimp.webp)](https://mailchimp.com/)
 
-**Best for:** teams that know it already, or need its connections
+**Best for:** teams that already know it or need its connections
 
-[Mailchimp](https://mailchimp.com/) is an email marketing tool with more than 300 connections to other apps. Somebody on your team has probably used it before. If your booking system, your till and your website all have a "Connect to Mailchimp" button, that can save you a week.
+[Mailchimp](https://mailchimp.com/) is an email marketing tool with more than 300 connections to other apps. Those connections are the best reason to choose it. If your booking system, your checkout and your website all connect to Mailchimp, new customers can reach your list without extra work. With another tool, you may have to set up some of those connections yourself. Someone on your team may have used it before, too.
 
-Now the counting. People who unsubscribed stay on your bill until you archive them, and the bill follows your highest number of the month. Cleaning up on the 30th doesn't help. You're paying for people who asked you to stop writing.
+Before you sign up, look at how it counts contacts. When someone unsubscribes, they stay on your bill until you archive them. The bill is also based on your highest number of contacts in the month. If you clean your list on the 30th, you've already been charged for the higher number. The savings only start the following month.
 
-It's the steepest climb here as well, from $60 to $100. If you stay, put a monthly reminder in your calendar to archive, and see [what that saves](/blog/mailchimp-pricing).
+This makes growth expensive. Mailchimp Standard has the largest price increase in our comparison, from $60 at 2,500 people to $100 at 5,000. Some of that increase may come from people who no longer receive your emails.
+
+If you use Mailchimp, set a monthly reminder to archive unsubscribed contacts. Our [Mailchimp pricing guide](/blog/mailchimp-pricing) shows how much this saves.
 
 **Pros:**
 - 300+ integrations
-- Familiar to a lot of people
+- Familiar to many people
 - Up to 200 automations on Standard
 
 **Cons:**
@@ -287,11 +318,13 @@ It's the steepest climb here as well, from $60 to $100. If you stay, put a month
 - Essentials: $45 for 2,500 people, $75 for 5,000
 - Standard: $60 for 2,500 people, $100 for 5,000
 
-Kit and Constant Contact are missing because their pricing pages wouldn't open for us, and we'd rather leave a gap than guess.
+We left out Kit and Constant Contact because we couldn't open their pricing pages.
 
-## Email marketing platforms compared
+## Email marketing platforms comparison
 
-Here's one example for all nine: a kayak rental with four staff. We made it up, but the problem is common. It has 2,500 people on its list this June, expects 5,000 by next June, and writes to everyone four times a month.
+The prices above are easier to compare with a real situation in mind. We used a sample kayak rental business with four staff members. It has 2,500 contacts this June, expects 5,000 by next June, and emails everyone four times a month.
+
+The table shows the monthly price at both sizes. We added a column for 500 people in case your list is still short.
 
 | Platform and plan | With 500 people | This June, 2,500 | Next June, 5,000 | Logins |
 |---|---|---|---|---|
@@ -305,11 +338,11 @@ Here's one example for all nine: a kayak rental with four staff. We made it up, 
 | [Mailchimp Standard](https://mailchimp.com/pricing/marketing/) | $20 | $60 | $100 | 5 |
 | [Brevo Standard](https://www.brevo.com/pricing/) | $18 | Ask | Ask | Not stated |
 
-These are monthly prices before tax. GetResponse starts at 1,000 people, so that's its first price. Brevo's $18 covers 5,000 emails, and the kayak rental would need 10,000 and then 20,000.
+These are monthly prices before tax. GetResponse starts at 1,000 people, so we used that price in the first column. Brevo's $18 covers 5,000 emails, and this business would need 10,000 and later 20,000.
 
-Look at the first column, too. With 500 people, Claritia and Flodesk are the most expensive things here by a distance, and Zoho Campaigns costs less than a coffee and a bun. Being small is a good reason to buy small.
+The order changes depending on which column you read. With 500 people, Claritia and Flodesk are the most expensive options, and a business of that size should choose something cheaper. At 5,000 people, both cost much less than Mailchimp, and Flodesk is also cheaper than MailerLite and GetResponse. This is why it's worth comparing the size you expect to reach.
 
-And this is what doubling the list adds each month:
+The next chart shows only the increase, or how much each monthly bill rises when the list doubles from 2,500 to 5,000 people:
 
 :::chart
 title: What 2,500 more people add to the monthly bill
@@ -325,40 +358,43 @@ Shopify Messaging: 10
 Flodesk Email: 0
 :::
 
-A slow climb and a low price are two separate things. Zoho Campaigns goes up by more than Claritia and still costs about half as much at the end.
+A small increase doesn't always mean a low price. Zoho Campaigns rises by $14 and Claritia by $10, but Zoho still costs about half as much at 5,000 people. Use the chart to see how predictable each bill is, and the table to see what you'll pay in total.
 
 ## How to choose an email marketing platform for a small business
 
-Open your list, wherever it lives now, and count how many people joined in the last twelve months. Add that to what you have. That's next year, near enough.
+You can narrow the list with four numbers: your future list, your monthly emails, your logins and the price. Here's how the kayak rental from the example would do it:
 
-The kayak rental gained 2,400 people, so it'll have 4,900. Four emails each makes 19,600 a month. Two people work the desk and two are on the water, and all four want to log in. That rules out MailerLite Comfort and Flodesk without anybody watching a demo. The three cheapest that say they have room for all four are Zoho Campaigns at $31, EmailOctopus at $31.50 and Claritia at $59.
+1. **Estimate next year's list.** Count how many people joined in the last 12 months and add that number to your current total. The business gained 2,400 people, so it expects 4,900.
+2. **Calculate your monthly emails.** Multiply the list by the number of emails you send. Four emails to 4,900 people is 19,600 a month. You need this number for tools that charge by email.
+3. **Count the logins you need.** Two people work at the desk and two on the water, and all four want access. This rules out MailerLite Comfort, with three logins, and Flodesk, with one.
+4. **Compare the prices that remain.** The three cheapest platforms that state they have room for all four are Zoho Campaigns at $31, EmailOctopus at $31.50 and Claritia at $59.
 
-If the emails are all they need, I'd tell them to take one of the first two. Claritia is worth the extra $28 if it also saves them the evening they spend on posts and the group booking form.
+The last decision depends on the work. If this business only needs email, it should choose Zoho Campaigns or EmailOctopus, because it would get the same result for about half the price. Claritia is worth the extra $28 if it also replaces the time spent on social posts and the group booking form.
 
-Do the same with your numbers and you'll probably be down to two. Put one real email into both, send it to yourself, and find the export button before you import anybody. Then pay by the month for a while. A yearly discount is only a saving if you're still there in month twelve.
+Once you have two finalists, create one real email in each and send it to yourself. You'll quickly notice which editor you prefer. Find the export button as well, so you know you can move your contacts later. Pay monthly at first. A yearly plan costs less, but it only saves you money if you're still using the tool at the end of the year.
 
-Your own hours are part of the price too, and we worked those out in [what email marketing costs](/blog/email-marketing-cost).
+Your own time is also part of the cost. Our guide to [email marketing costs](/blog/email-marketing-cost) shows how to calculate it.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days and see how much of next week's email, posts and form it can draft for you.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days to draft next week's email, social posts and form from one sentence.
 
 ## FAQs about email marketing platforms for small businesses
 
 ### What is the best email marketing platform for a small business?
 
-For newsletters alone, MailerLite or EmailOctopus. Both are cheap and easy to learn. If you also run the social accounts and build the forms, try Claritia, because it drafts those together with the email.
+MailerLite and EmailOctopus are the best choices if you only send newsletters. Both are affordable and easy to learn. If you also manage social media and forms, try Claritia, which drafts them together with your emails.
 
 ### What's the cheapest email platform for a small business?
 
-With a Shopify store, it's Shopify Messaging, which is free for 10,000 emails a month. Without one, EmailOctopus is free up to 2,500 people. The lowest paid price is Zoho Campaigns, from $4 a month.
+Shopify Messaging is free for 10,000 emails a month if you have a Shopify store. Without one, EmailOctopus is free for up to 2,500 people. Zoho Campaigns has the lowest paid price, from $4 a month.
 
 ### How much does email marketing cost for 5,000 subscribers?
 
-Between $31 and $100 a month on most of the platforms here, or about $10 on Shopify. Zoho Campaigns and EmailOctopus are at the low end and Mailchimp Standard is at the top.
+Most platforms in this guide cost between $31 and $100 a month, and Shopify Messaging costs about $10. Zoho Campaigns and EmailOctopus are the cheapest of the others, and Mailchimp Standard is the most expensive.
 
-### Will my bill go up by itself?
+### Does the price go up automatically as my list grows?
 
-On several of these, yes. MailerLite and EmailOctopus move you up a level when you pass your limit, and Mailchimp adds a charge for the extra people. On Claritia, more people cost nothing until you need more than 10,000 emails, and then you add another 10,000 for $10.
+On several platforms, yes. MailerLite and EmailOctopus move you to a higher level when you pass your limit, and Mailchimp adds a charge for the extra contacts. Claritia doesn't charge for contacts. If you need more than 10,000 emails a month, you can add 10,000 for $10.
 
 ### What should a small business send first?
 
-A short email with one piece of news and one thing to click. Our guide to [email marketing for small business](/blog/email-marketing-for-small-business) has a plan for the first week and emails you can copy.
+Send a short email with one piece of news and one link. Our guide to [email marketing for small business](/blog/email-marketing-for-small-business) includes a plan for the first week and emails you can copy.
