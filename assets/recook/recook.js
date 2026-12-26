@@ -1,13 +1,12 @@
 /* Every page: draws the figures when they come near (the envelope in the footer too), plays the app windows when they come
-   on screen, types the prompts in the green band, and lets one button stop everything that moves. The home page also has
-   the changing green box in its headline and the "One workspace" tabs. */
+   on screen and types the prompts in the green band. The home page also has the changing green box in its headline, and
+   the products page the "One workspace" tabs. */
 (function () {
   "use strict";
   var root = document.documentElement;
   var calm = window.matchMedia("(prefers-reduced-motion: reduce)");
   var all = function (sel) { return Array.prototype.slice.call(document.querySelectorAll(sel)); };
   var paused = calm.matches;
-  window.rcPaused = paused;
 
   // ---------- Drawings ----------
   var live = [];
@@ -153,25 +152,10 @@
   }, { rootMargin: "0px 0px -20% 0px" });
   all(".rc-live").forEach(function (el) { plays.observe(el); });
 
-  // ---------- The pause buttons: one press stops everything ----------
-  var btns = all(".rc-pause");
-  var set = function (on) {
-    paused = on;
-    window.rcPaused = on;
-    root.classList.toggle("rc-paused", on);
+  // ---------- "Reduce motion" on the visitor's device stops everything ----------
+  live.forEach(function (m) { m.sync(); });
+  calm.addEventListener("change", function () {
+    paused = calm.matches;
     live.forEach(function (m) { m.sync(); });
-    btns.forEach(function (btn) {
-      btn.setAttribute("aria-pressed", String(on));
-      btn.setAttribute("aria-label", on ? "Play motion" : "Pause motion");
-      btn.title = on ? "Play motion" : "Pause motion";
-    });
-  };
-  set(paused);
-  btns.forEach(function (btn) {
-    btn.addEventListener("click", function () {
-      set(!paused);
-      var tab = document.querySelector(".sp-dtab.is-on");
-      if (tab) tab.click(); // the open tab finishes its scene, or plays it again
-    });
   });
 })();

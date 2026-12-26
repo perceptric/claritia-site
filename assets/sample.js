@@ -100,7 +100,7 @@
   var current = 0;
   var next = 0;
   var inView = false;
-  var still = function () { return CALM.matches || window.rcPaused; };
+  var still = function () { return CALM.matches; };
   var mark = function (n) {
     current = n;
     tabs.forEach(function (t, i) {
@@ -166,13 +166,9 @@
       });
     }, { threshold: SEEN }).observe(demo);
     tabs.forEach(function (t, i) {
-      t.addEventListener("click", function (e) {
-        if (!WIDE.matches) { show(i); return; }
-        if (e.isTrusted) { panes[i].scrollIntoView({ behavior: CALM.matches ? "auto" : "smooth", block: "start" }); return; }
-        // The pause button presses the open tab: stop where it ends, or play it again
-        tabs[i].classList.remove("is-run");
-        prime();
-        if (!still()) arrive(i);
+      t.addEventListener("click", function () {
+        if (WIDE.matches) panes[i].scrollIntoView({ behavior: CALM.matches ? "auto" : "smooth", block: "start" });
+        else show(i);
       });
     });
     WIDE.addEventListener("change", function () {
@@ -209,7 +205,6 @@
   if (slots.length && !CALM.matches) {
     var turn = 0;
     window.setInterval(function () {
-      if (window.rcPaused) return;
       turn += 1;
       slots.forEach(function (w) {
         var words = w.dataset.words.split("|");

@@ -468,7 +468,7 @@ MAIN = f"""{ICONS}{app_ui.SYMBOLS}
 TITLE = "Claritia: The Agentic Marketing Platform"
 DESC = "One platform for all Email, Social, Forms and Campaigns. Plan, write, post and send every piece from one workspace."
 CSS = '<link rel="stylesheet" href="/assets/sample.css?v=22">\n<link rel="stylesheet" href="/assets/ui-art.css?v=9">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=9">\n' + app_ui.CSS
-JS = '<script src="/assets/sample.js?v=10" defer></script>\n'
+JS = '<script src="/assets/sample.js?v=11" defer></script>\n'
 
 def main() -> None:
     # The home page. index.html also holds the header, phone menu and footer that tools/shell.py copies into every other

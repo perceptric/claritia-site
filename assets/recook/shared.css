@@ -51,7 +51,7 @@
 .rc-fig .sil.hi ~ .cr2 { stroke: #d9f5e8; }
 .rc-fig .sil:is(.g2, .g3) ~ .cr2 { stroke: var(--green-strong); }
 .rc-fig .sil.hi ~ .tick { stroke: #fff; }
-.rc-paused *, .rc-paused *::before, .rc-paused *::after { animation-play-state: paused !important; }
+@media (prefers-reduced-motion: reduce) { .rc *, .rc *::before, .rc *::after { animation-play-state: paused !important; } }
 
 /* ---------- Hero ---------- */
 .sp-hero { padding-bottom: 96px; text-align: center; position: relative; isolation: isolate; overflow: clip; padding-top: calc(var(--sp-head) + 72px); background: linear-gradient(180deg, #dff3e9 0, var(--green-50) 420px, var(--surface) 900px); }
@@ -69,14 +69,6 @@
 @keyframes rc-floor { to { transform: translateY(calc(var(--r) * 12)); } }
 /* The second half of a headline sits in a green box; --n is how many letters it has, so long ones shrink to fit a phone */
 .sp-h1 .rc-tone { display: block; width: fit-content; max-width: 100%; margin: 8px auto 0; padding: 2px 20px 6px; border-radius: 18px; background: var(--green-strong); color: #fff; white-space: nowrap; }
-.rc-hero .rc-pause { position: absolute; z-index: 2; right: max(16px, calc(50% - 704px)); bottom: 20px; background: rgba(255, 255, 255, .8); box-shadow: var(--sh-chip); }
-.rc-pause { order: 9; flex: none; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; color: var(--meta); }
-.rc-pause:hover { background: var(--surface-2, #f5f5f5); color: var(--ink); }
-.rc-pause:focus-visible { outline: none; box-shadow: var(--sh-focus); }
-.rc-pause svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
-.rc-pause__b, .rc-paused .rc-pause__a { display: none; }
-.rc-paused .rc-pause__b { display: inline; }
-html:not(.js) .rc-pause { display: none; }
 /* Pages that used to sit between thin rails are plain white now, like the home page */
 .rc-page { background: var(--surface); }
 body.rc-page::before { display: none; }
@@ -288,7 +280,6 @@ body.rc-page main#main:has(.rc-hero) { padding-top: 0; }
   .rc-note__i { display: none; }
   .rc-cards, .rc-cards--4 { grid-template-columns: minmax(0, 1fr); }
   .sp-h1 .rc-tone { padding: 1px 13px 4px; border-radius: 13px; font-size: min(38px, calc((100vw - 62px) / (var(--n) * .54))); }
-  .rc-hero .rc-pause { bottom: 8px; right: 8px; }
   .rc-scenes__l { gap: 12px; }
   .rc-scenes__l li { padding: 8px 20px 24px; }
   .rc-band { width: calc(100% - 24px); border-radius: 26px; }

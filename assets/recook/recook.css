@@ -2,28 +2,34 @@
    Loaded after shared.css, sample.css and sample-demo.css; every new class starts with rc-. */
 /* The demo: one white panel. With room for it, the tabs stay on the left while the five scenes scroll past, and each
    scene plays as it arrives. On smaller screens the tabs sit on the panel's edge and one scene shows at a time. */
-.sp-demo { --sp-demo-w: min(1400px, calc(100vw - 48px)); position: relative; margin-top: 96px; padding: 20px; border-radius: 32px; background: #fff; box-shadow: 0 0 0 1px rgba(8, 100, 68, .1), 0 50px 90px -50px rgba(8, 100, 68, .4); }
+.sp-demo { --sp-demo-w: min(1400px, calc(100vw - 48px)); --sp-pad: 24px; position: relative; margin-top: 96px; padding: var(--sp-pad); border-radius: 40px; background: #fff; box-shadow: 0 0 0 1px rgba(8, 100, 68, .1), 0 50px 90px -50px rgba(8, 100, 68, .4); }
 .sp-dstages { container-type: inline-size; }
 .sp-dsay { text-wrap: balance; }
 .sp-dsay img { display: inline; vertical-align: -2px; }
+/* One rhythm: --sp-pad on every side and between the tabs and the scene, and 52px for each tab and each scene's line, so
+   the line sits level with the first tab. */
 @media (min-width: 1101px) {
-  .sp-demo { grid-template-columns: 212px minmax(0, 1fr); gap: 20px; }
-  .sp-dtabs { top: calc(var(--sp-head) + 14px); gap: 4px; margin-top: 0; padding: 0; background: none; box-shadow: none; }
-  .sp-dtab { padding: 10px 10px 8px; }
+  .sp-demo { grid-template-columns: 200px minmax(0, 1fr); gap: var(--sp-pad); }
+  .sp-dtabs { top: calc(var(--sp-head) + 14px); gap: 4px; margin-top: 0; padding: 0; border-radius: 0; background: none; box-shadow: none; }
+  .sp-dtabw { border-radius: 16px; overflow: hidden; }
+  .sp-dtabw:has(.sp-dtab.is-on) { box-shadow: none; }
+  .sp-dtab { height: 52px; padding: 0 44px 0 8px; }
+  .sp-dtab__ic, .sp-dtab__t { position: relative; z-index: 1; } /* over the bar that fills the row */
   .sp-dtab__t small { display: none; }
   .sp-dtab__t b { font-size: 16px; }
-  .sp-dtab__bar { left: 3px; }
-  .sp-dtab__go { display: grid; grid-template-rows: 0fr; margin: 0 0 0 58px; visibility: hidden; opacity: 0; }
-  .sp-dtab__go > span { display: flex; align-items: center; gap: 4px; min-height: 0; overflow: hidden; }
-  .sp-dtabw:has(.sp-dtab.is-on) .sp-dtab__go { grid-template-rows: 1fr; padding-bottom: 12px; visibility: visible; opacity: 1; }
-  .sp-dtabs .rc-pause { order: 9; margin: 8px 0 0 10px; }
-  .sp-dstages { display: grid; gap: 64px; }
+  .sp-dtab__bar { inset: 0; width: auto; border-radius: 0; background: var(--green-100); transform: scaleX(0); transform-origin: left; }
+  .sp-dtab.is-run .sp-dtab__bar { animation-name: sp-fill; }
+  .sp-dtab__go { position: absolute; right: 8px; top: 8px; display: grid; place-items: center; width: 36px; height: 36px; margin: 0; border-radius: 10px; opacity: 0; }
+  .sp-dtab__go span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .sp-dtab__go .i { width: 16px; height: 16px; }
+  .sp-dtabw:has(.sp-dtab.is-on) .sp-dtab__go, .sp-dtabw:hover .sp-dtab__go, .sp-dtab__go:focus-visible { opacity: 1; }
+  .sp-dstages { display: grid; gap: 56px; }
   .sp-dstage { grid-area: auto; visibility: visible; opacity: 1; scroll-margin-top: 18px; /* on top of the page's own scroll-padding */ }
-  .sp-dsay { min-height: 46px; display: block; padding-top: 10px; font-size: 20px; line-height: 28px; }
-  .sp-dstage .k { margin-top: 10px; }
+  .sp-dsay { min-height: 52px; padding: 12px 0; font-size: 20px; line-height: 28px; }
+  .sp-dstage .k { margin-top: 12px; }
 }
 @media (min-width: 1101px) and (prefers-reduced-motion: no-preference) {
-  .sp-dtab__go { transition: grid-template-rows .4s var(--ease-out), opacity .3s ease, padding .4s var(--ease-out); }
+  .sp-dtab__go { transition: opacity .25s ease, color var(--fast) var(--ease); }
 }
 @media (max-width: 1100px) {
   .sp-dtabs { position: absolute; left: 50%; top: 0; z-index: 3; display: flex; flex-direction: row; align-items: center; gap: 2px; max-width: calc(100% - 24px); margin: 0; padding: 6px; border-radius: 40px; transform: translate(-50%, -50%); overflow-x: auto; scrollbar-width: none; box-shadow: var(--sh-hover); }
@@ -37,7 +43,6 @@
   .sp-dtab__bar { top: auto; left: 48px; right: 20px; bottom: 5px; width: auto; height: 3px; transform: scaleX(0); transform-origin: left; }
   .sp-dtab.is-run .sp-dtab__bar { animation-name: sp-fill; }
   .sp-dsay { max-width: 760px; margin: 0 auto; text-align: center; text-wrap: balance; }
-  .sp-dtabs .rc-pause { margin-left: 4px; }
 }
 
 /* ---------- Connect your agent, and the six steps ---------- */

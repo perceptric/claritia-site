@@ -54,7 +54,6 @@ def steps() -> None:
     swap("|Market-leading|", "|")
     swap("|Email Marketers|", "|Email Teams|")
     swap('<p class="sp-lead">One platform for all Email, Social, Forms and Campaigns.</p>', '<p class="sp-lead">Tell Claritia what you\'re launching. It plans the campaign and writes the emails, the posts and the form, so you can review them all in one place.</p>')
-    swap('<div class="sp-dtabs" role="group" aria-label="What Claritia does">', '<div class="sp-dtabs" role="group" aria-label="What Claritia does"><button type="button" class="rc-pause" aria-pressed="false" aria-label="Pause motion" title="Pause motion"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="rc-pause__a" d="M9 6v12M15 6v12"/><path class="rc-pause__b" d="M8.5 5.8v12.4L18.5 12z"/></svg></button>')
 
     # ---------- Who it's for ----------
     WHO = [

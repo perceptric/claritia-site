@@ -55,8 +55,6 @@ def photo(name: str, eager: bool = False, big: bool = False) -> str:
 
 FLOOR = ('<div class="rc-floor" aria-hidden="true"><div><div class="rc-floor__t">' + "".join(
     f'<i style="--x:{x};--y:{y + 12 * k}"></i>' for k in (0, 1) for x, y in [(3, 1), (13, 2), (5, 6), (11, 8), (2, 10)]) + "</div></div></div>")
-PAUSE = ('<button type="button" class="rc-pause" aria-pressed="false" aria-label="Pause motion" title="Pause motion"><svg viewBox="0 0 24 24" aria-hidden="true">'
-         '<path class="rc-pause__a" d="M9 6v12M15 6v12"/><path class="rc-pause__b" d="M8 5.5v13l10-6.5z"/></svg></button>')
 
 
 def _note(mark: str, bold: str, small: str) -> str:
@@ -83,7 +81,6 @@ def hero(h1: str, box: str, lead: str, who=None, before: str = "", cta: str = ""
     """The opening of a page: headline with its green box, a line or two, the buttons, and whatever comes under them."""
     return f"""<section class="sp-hero rc-hero" aria-labelledby="{id}">
 {FLOOR}
-{PAUSE}
 <div class="sp-frame">
 {people(*who) if who else ""}
 {before}

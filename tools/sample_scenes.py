@@ -292,7 +292,7 @@ def hero() -> str:
         f'<div class="sp-dtabw{" is-on" if n == 0 else ""}"><button type="button" class="sp-dtab{" is-on" if n == 0 else ""}" data-tab="{n}" aria-pressed="{"true" if n == 0 else "false"}">'
         f'<span class="sp-dtab__ic">{i(TAB_ICON[name])}</span><span class="sp-dtab__t"><b>{name}</b><small>{TAB_PAGE[name][0]}</small></span>'
         f'<span class="sp-dtab__bar" aria-hidden="true"></span></button>'
-        f'<a class="sp-dtab__go" href="{TAB_PAGE[name][1]}"><span>See {TAB_PAGE[name][2]}{i("arrow")}</span></a></div>'
+        f'<a class="sp-dtab__go" href="{TAB_PAGE[name][1]}"><span>See {TAB_PAGE[name][2]}</span>{i("arrow")}</a></div>'
         for n, (name, _say, _fn) in enumerate(TABS))
     stages = "".join(
         f'<div class="sp-dstage{" is-on" if n == 0 else ""}"><p class="sp-dsay">{say}</p>{fn()}</div>'
