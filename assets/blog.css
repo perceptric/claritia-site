@@ -468,6 +468,9 @@ html:not(.js) .bl-vis .rc-fig, html:not(.js) .bl-v-figure__d { display: none; }
   .bl-b-row { display: flex; flex-wrap: wrap; gap: 6px 12px; }
   .bl-b-row > div:first-child { flex: 1 0 100%; }
   .bl-b-row > div:has(.bl-b-bar) { flex: 1 1 140px; }
+  .bl-b-row > div[data-h] { flex: 1 1 calc(50% - 6px); min-width: min-content; align-content: flex-start; }
+  .bl-b-row > div[data-h]::before { content: attr(data-h); flex: 1 0 100%; font-size: 12px; line-height: 16px; color: var(--meta); }
+  .bl-b-row > div[data-h]:has(.bl-b-bar) { flex-wrap: wrap; }
   .bl-body .bl-v-week .bl-pop, .bl-body .bl-pop { margin-left: auto; margin-right: 0; }
   .bl-body .bl-ask { flex-direction: column; align-items: stretch; gap: 10px; padding: 14px 10px 10px; border-radius: 24px; }
   .bl-ask__t { min-height: 48px; padding: 0 8px; }

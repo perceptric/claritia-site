@@ -278,6 +278,8 @@ def board(name, block, inline):
         net, sep, said = c.partition(":")
         return f"{network(net)}<span>{inline(said.strip())}</span>" if sep and net in NETWORKS else f"<span>{inline(c)}</span>"
 
+    # A phone has no room for the line of column names, so there each value carries its own (assets/blog.css).
+    named = lambda n: f' data-h="{esc(head[n])}"' if n and len(head) > 2 else ""
     bar = lambda n: any(re.fullmatch(r"\d+(%| of \d+)", row[n]) for row in rows)
     width = lambda n: min(max(max(len(row[n]) for row in rows), len(head[n]), 20 if bar(n) else 11), 34)
     out, i = f'<li class="bl-b-head" aria-hidden="true">{"".join(f"<small>{inline(h)}</small>" for h in head)}</li>', 0
@@ -285,7 +287,7 @@ def board(name, block, inline):
         if g:
             out += f'<li class="bl-b-group">{inline(g)}</li>'
         for row in rs:
-            out += f'<li class="bl-b-row" style="--i:{i}">{"".join(f"<div>{cell(c)}</div>" for c in row)}</li>'
+            out += f'<li class="bl-b-row" style="--i:{i}">{"".join(f"<div{named(n)}>{cell(c)}</div>" for n, c in enumerate(row))}</li>'
             i += 1
     cols = " ".join(f"minmax(0, {width(n)}fr)" for n in range(len(head)))
     card = f'<div class="bl-b"><div class="bl-b-bar3" aria-hidden="true"><i></i><i></i><i></i></div><p class="bl-v-h">{inline(one["title"])}</p><ul style="--cols:{cols}">{out}</ul></div>'
