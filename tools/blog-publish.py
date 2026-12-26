@@ -1,12 +1,13 @@
 """Publishes the blog articles that are due, from the list the owner approved (tools/blog-schedule.txt).
 
-  python3 tools/blog-publish.py          shows what's due today and what's holding anything back. Changes nothing.
+  python3 tools/blog-publish.py          shows what's due now and what's holding anything back. Changes nothing.
   python3 tools/blog-publish.py --go     moves the ready ones from blog/drafts/ to blog/posts/ and builds the blog
-  --today 2027-01-04                     pretends it's another day, for a try-out in a copy of the site
+  --today 2027-01-04T09:30               pretends it's another time, for a try-out in a copy of the site
 
 An article waits when its prices were read more than 30 days ago (read them again, fix the article and its "read on" date,
 then change the last date on its line in tools/blog-schedule.txt), or when it links to an article that isn't live yet. An article that goes
-out late gets the day it really went out. Days are UTC. Commit and push afterwards: nothing is live before that.
+out late gets the day it really went out. Times are UTC (a day with no time means midnight). Commit and push
+afterwards: nothing is live before that. .github/workflows/publish-blog.yml does all of it by itself every 15 minutes.
 """
 import datetime, pathlib, re, subprocess, sys
 
@@ -14,11 +15,13 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 DRAFTS, POSTS = ROOT / "blog" / "drafts", ROOT / "blog" / "posts"
 MAX_AGE = 30
 day = datetime.date.fromisoformat
-today = day(sys.argv[sys.argv.index("--today") + 1]) if "--today" in sys.argv else datetime.datetime.now(datetime.timezone.utc).date()
+when = datetime.datetime.fromisoformat
+now = when(sys.argv[sys.argv.index("--today") + 1]) if "--today" in sys.argv else datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None)
+today = now.date()
 
 rows = [line.split() for line in (ROOT / "tools" / "blog-schedule.txt").read_text().splitlines() if line.strip() and not line.startswith("#")]
-waiting = [(day(d), slug, day(seen)) for d, slug, seen in rows if not (POSTS / f"{slug}.md").exists()]
-due = {slug: seen for d, slug, seen in waiting if d <= today}
+waiting = [(when(d), slug, day(seen)) for d, slug, seen in rows if not (POSTS / f"{slug}.md").exists()]
+due = {slug: seen for d, slug, seen in waiting if d <= now}
 live = {p.stem for p in POSTS.glob("*.md")}
 
 held = {}
@@ -40,7 +43,7 @@ while True:
     held.update(more)
 
 ready = [slug for slug in due if slug not in held]
-print(f"{today}: {len(due)} due, {len(waiting)} of {len(rows)} still to publish")
+print(f"{now:%Y-%m-%d %H:%M} UTC: {len(due)} due, {len(waiting)} of {len(rows)} still to publish")
 for slug in ready:
     print(f"  ready  {slug}")
 for slug, why in held.items():
@@ -48,7 +51,7 @@ for slug, why in held.items():
 if not waiting:
     print("  everything on the list is live")
 elif not due:
-    print(f"  next: {min(waiting)[0]}")
+    print(f"  next: {min(waiting)[0]:%Y-%m-%d %H:%M}")
 
 if "--go" in sys.argv and ready:
     for slug in ready:

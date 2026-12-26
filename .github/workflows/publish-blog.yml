@@ -1,0 +1,48 @@
+# Publishes the approved blog articles when their time comes (tools/blog-schedule.txt). Every 15 minutes it runs
+# tools/blog-publish.py, pushes what was due to main and starts the deploy (build-images.yml), because a push made by a
+# workflow doesn't start other workflows. It turns itself off when everything on the list is live. To publish more, add lines to the list
+# and turn it on again: Actions, Publish blog, Enable workflow.
+# Covers have to be in the repo already (blog/<name>/cover.png, drawn by tools/blog.py): there's no browser here to draw them.
+name: Publish blog
+
+on:
+  schedule:
+    - cron: '4,19,34,49 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: publish-blog
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Publish what's due
+        # bash with pipefail: when the checks find a problem, the run stops and nothing is pushed.
+        shell: bash
+        run: |
+          pip install -q pillow
+          export PYTHONDONTWRITEBYTECODE=1
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for try in 1 2 3; do
+            python3 tools/blog-publish.py --go | tee /tmp/out
+            git add -A
+            if git diff --cached --quiet; then break; fi
+            git commit -qm "Publish blog articles: $(sed -n 's/^published in this copy: \(.*\)\. Commit.*/\1/p' /tmp/out)"
+            if git push origin HEAD:main; then gh workflow run build-images.yml --ref main; break; fi
+            if [ "$try" = 3 ]; then echo "main kept moving, so nothing was published this time." >&2; exit 1; fi
+            git fetch -q origin main && git reset -q --hard origin/main
+          done
+          if grep -q "everything on the list is live" <(python3 tools/blog-publish.py); then gh workflow disable publish-blog.yml; fi

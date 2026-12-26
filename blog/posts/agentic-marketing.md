@@ -3,7 +3,7 @@ title: What Is Agentic Marketing? How It Works, With Examples (2027)
 description: Agentic marketing means an AI agent plans and builds your campaign while you approve each step. See how it works, what to hand over, and how to start safely.
 category: AI
 kind: campaign
-date: 2027-01-04
+date: 2026-12-26
 ---
 
 If you want campaigns to go out regularly without hiring another person, you need someone or something to take on the setup work. Agentic marketing hands that part to an AI agent.
