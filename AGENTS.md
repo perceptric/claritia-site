@@ -61,9 +61,14 @@
 This covers articles, blog posts, landing pages, docs, help text, emails, social posts, release notes and any other prose for readers. Buttons, labels and short UI text keep this file's copy rules, and they stay kind and respectful too.
 
 - Write like a friendly expert helping a smart beginner. Readers should feel welcome, respected and helped, and never lectured or rushed.
-- Speak to the reader as "you" and use contractions (you're, it's, don't). Use plain 9th grade words, and explain any term a beginner might not know the first time it shows up.
+- **Talk with the reader, one person to another.** Picture a friend across the table who asked you about this over coffee. You'd say "you'll probably want" and "here's the part people often miss", and you'd notice when something sounds like a lot of work.
+- **Say "you" often,** in nearly every paragraph and about five times in every 100 words. When a sentence is about "visitors", "teams" or "businesses", see if it's really about the reader: "Teams often lose leads here" becomes "This is where you might be losing leads".
+- **Go easy on action sentences.** An action sentence opens with an order: "Add a field", "Check your plan", "Keep it short". A page of them feels like being bossed around. Most advice sounds kinder as something you're telling the reader: "You'll want a field for the budget", "Your form can stay short". Keep orders to about one sentence in 15, and never two in a row, bullets included. Numbered steps in an app ("Click **Forms**") and headings are fine, because there the reader wants the order.
+- **Notice how the reader feels.** "If your form's been up for two years and you've never looked at it since, you're in good company." One line like that per section is plenty.
+- **Let small asides in.** "(Yes, even the boring one.)" or "I know, it's one more thing to set up." A few per article make it sound like a person wrote it.
+- Use contractions (you're, it's, don't). Use plain 9th grade words, and explain any term a beginner might not know the first time it shows up.
 - Mix short and longer sentences, so the writing flows and explains why. Where another rule here asks for short sentences, mix lengths in prose instead.
-- Give every tip a reason in the same or next sentence: "Put easy questions first, so people build momentum before the harder ones." Never write two or more bare commands in a row.
+- Give every tip a reason in the same or next sentence: "Put easy questions first, so people build momentum before the harder ones."
 - Offer advice gently with "try", "it helps to", "a good rule is" or "you'll usually want". Keep firm wording for steps that truly must happen.
 - Keep linking words such as "so", "that way", "for example" and "here's why". Cut stiff ones such as "Furthermore" and "Moreover".
 - Keep honest hedges ("usually", "often", "in most cases") when they're true.
@@ -73,7 +78,16 @@ This covers articles, blog posts, landing pages, docs, help text, emails, social
 - Avoid "not X, Y" and "X, not Y" patterns, groups of three used for rhythm, the word "quietly", hype words (delve, unlock, leverage, seamless, robust, game-changer, supercharge), chatbot lines ("Great question", "Let's dive in"), sarcasm, "obviously", "simply", ALL CAPS and stacked exclamation points.
 - Article headings are plain labels ("Lead capture best practices"), with a question only where a reader would ask one ("What is
   lead capture?"). Points under them are numbered. Never punchy. The patterns are in `blog/BRIEF.md` under "Headings", and `tools/blog-check.py` checks them.
-- Before you finish, reread the piece as a new reader would. Rewrite any line that sounds cold, bossy or scolding, and check that every fact, number, link and heading is still there.
+- Before you finish, read the piece aloud. Rewrite any line you wouldn't say to a friend, and any that sounds cold, bossy or scolding, and check that every fact, number, link and heading is still there.
+
+| Sounds like orders | Sounds like a person talking with you |
+|---|---|
+| Add hidden fields for UTM tags. Track the source of every lead. | You'll want to know which ad brought each person in. A few hidden fields can note that for you, and your visitors never see them. |
+| Ask only for what you need. Remove extra fields. | You might love to know someone's job title. But if you wouldn't use it this week, your form can live without it. |
+| Decide who replies before the form goes live. | It helps to know who'll answer before your first lead arrives, so nobody's left waiting while you work it out. |
+| Teams should follow up quickly. | You've probably waited days for a quote yourself, so you know how fast that interest fades. |
+
+`tools/blog-check.py` counts both things in blog articles and says when there are too many orders or too few "you"s.
 
 ## Article headings are plain labels, with a few natural questions
 

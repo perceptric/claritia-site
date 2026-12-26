@@ -175,9 +175,25 @@ right under a picture (it would become the caption). `**Remember:** …` works o
 
 ## Voice
 
-- Plain words, 9th grade level, "you", contractions, active voice. Explain a term the first time it shows up.
-- Warm and helpful. Give each tip its reason. Offer advice with "try", "it helps to" or "a good rule is".
-- Mix short and long sentences. Never two or more bare commands in a row.
+The owner's words: "warmer, more conversational, address the readers as you more frequently, do not use action sentences too many times."
+
+- **Talk with the reader, one person to another.** Picture a friend across the table who asked you about this over coffee. You'd say "you'll probably want" and "here's the part people often miss", and you'd notice when something sounds like a lot of work.
+- **Say "you" often,** in nearly every paragraph and about five times in every 100 words. When a sentence is about "visitors", "teams" or "businesses", see if it's really about the reader: "Teams often lose leads here" becomes "This is where you might be losing leads".
+- **Go easy on action sentences.** An action sentence opens with an order: "Add a field", "Check your plan", "Keep it short". A page of them feels like being bossed around. Most advice sounds kinder as something you're telling the reader: "You'll want a field for the budget", "Your form can stay short". Keep orders to about one sentence in 15, and never two in a row, bullets included. Numbered steps in an app ("Click **Forms**") and headings are fine, because there the reader wants the order.
+- **Notice how the reader feels.** "If your form's been up for two years and you've never looked at it since, you're in good company." One line like that per section is plenty.
+- **Let small asides in.** "(Yes, even the boring one.)" or "I know, it's one more thing to set up." A few per article make it sound like a person wrote it.
+
+| Sounds like orders | Sounds like a person talking with you |
+|---|---|
+| Add hidden fields for UTM tags. Track the source of every lead. | You'll want to know which ad brought each person in. A few hidden fields can note that for you, and your visitors never see them. |
+| Ask only for what you need. Remove extra fields. | You might love to know someone's job title. But if you wouldn't use it this week, your form can live without it. |
+| Decide who replies before the form goes live. | It helps to know who'll answer before your first lead arrives, so nobody's left waiting while you work it out. |
+| Teams should follow up quickly. | You've probably waited days for a quote yourself, so you know how fast that interest fades. |
+
+- Plain words, 9th grade level, contractions, active voice. Explain a term the first time it shows up.
+- Give each tip its reason, in the same sentence or the next. "It helps to", "you'll probably want" and "a good rule is" all work, so switch between them.
+- In bullets, turn orders into things the reader gets, has or can check: "**A budget range,** so you know which jobs fit you" in place of "Ask for a budget range". After "you can:" or "it helps you to:", short verb bullets are fine.
+- Mix short and long sentences.
 - Keep honest hedges ("usually", "in most cases"). Say kindly when a step is slow or tricky.
 - Fair to every tool. Say what each does well.
 - Avoid "not X, but Y", "not X, Y" and "X, not Y". Avoid groups of three for rhythm. No "quietly", "simply", "obviously", no

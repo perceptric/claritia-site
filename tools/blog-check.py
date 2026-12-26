@@ -1,7 +1,7 @@
 """Checks blog drafts before they're published: python3 tools/blog-check.py [--planned] [slug …]  (no slug: every draft dated 2027 or later;
 --planned: links to articles in tools/blog-plan.json count as fine before they're written)
 Links and pictures exist, lengths fit, the words in blog/BRIEF.md's "avoid" list are absent, headings are plain (its
-"Headings" part), and no sentence is shared with another post. Prints one line per problem; exits 1 when there is any."""
+"Headings" part), the text talks to the reader without too many orders (its "Voice" part), and no sentence is shared with another post. Prints one line per problem; exits 1 when there is any."""
 import json
 import pathlib
 import re
@@ -37,6 +37,36 @@ def bad_headings(body):
     return out
 
 
+# The voice: about five "you"s in 100 words, and few sentences that open with an order (blog/BRIEF.md, "Voice").
+ORDER = r"(?:(?:then|so|and|but|instead|first|next|always|never|please|just)\s+)?(?:don't|add|aim|ask|avoid|begin|build|buy|call|change|check|choose|click|close|collect|compare|connect|consider|copy|count|create|cut|decide|delete|describe|download|draft|drop|edit|explain|export|fill|find|fix|follow|get|give|go|group|import|include|invite|keep|leave|let|limit|link|list|look|make|mark|measure|mention|move|name|note|offer|open|pay|pick|plan|post|prepare|print|pull|put|read|record|remember|remove|repeat|replace|reply|reread|review|run|save|say|schedule|search|see|select|send|set|share|show|skip|sort|split|start|stay|stick|stop|store|swap|switch|tag|take|talk|tell|test|think|track|treat|trim|try|turn|update|upload|use|wait|watch|write)\b(?!-)(?!\s+(?:is|are|was|were|can|will)\b)"
+CAN = r"(?:\bto|\bcan|could|might|may|will|'ll|you|helps?|lets?|let's)\W*:\W*$"
+
+
+def voice(body):
+    """Too many orders, or too few "you"s, one line for each."""
+    body = re.sub(r"!\[[^\]]*\]\([^)]*\)", "", re.sub(r":::.*?\n:::", "", body, flags=re.S))
+    said, orders, run, longest, words, lead, first = 0, 0, 0, 0, [], "", ""
+    for line in re.sub(r"\]\([^)]*\)", "]", body).split("\n"):
+        if not line.strip() or re.match(r"\s*(#|\||>|\d+\. |\*[^*])", line): continue
+        words += re.findall(r"[\w']+", line)
+        bullet = line.lstrip().startswith("- ")
+        if not bullet: lead = line
+        text = re.sub(r"^\s*- |[*\[\]\"]", "", re.sub(r"^(\s*- )?\*\*(?:Pro tip|[^*]{2,70}?)[.:]\*\*\s*(?=\S)", "", line.replace("***", "**")))
+        for s in re.split(r"(?<=[.?:])\s+", text):
+            if len(s.split()) < 3: continue
+            said += 1
+            if re.match(ORDER, s, re.I) and not (bullet and re.search(CAN, lead)):
+                orders, run = orders + 1, run + 1
+                if run > longest: longest, first = run, s[:60]
+            else: run = 0
+    you = 100 * sum(bool(re.match(r"you(r|rs|rself|'\w+)?$", w, re.I)) for w in words) / max(len(words), 1)
+    out = []
+    if orders > said / 12: out.append(f"too many orders: {orders} of {said} sentences open with one (keep it near 1 in 15)")
+    if longest > 2: out.append(f"{longest} orders in a row, up to: {first}")
+    if you < 4: out.append(f'talk to the reader more: {you:.1f} "you"s in 100 words (aim for 5)')
+    return out
+
+
 def meta_of(path):
     m = re.match(r"^---\n(.*?)\n---\n(.*)$", path.read_text(), re.S)
     return dict((k.strip(), v.strip()) for k, v in (l.split(":", 1) for l in m.group(1).splitlines() if ":" in l)), m.group(2)
@@ -58,7 +88,7 @@ def check(slug):
     if not 115 <= len(meta.get("description", "")) <= 162: say("description is", len(meta.get("description", "")), "characters")
     for need in ("## Key takeaways", "## FAQs about ", "## Get started with ", "](https://app.tryclaritia.com/signup)**"):
         if need not in body: say("missing", need)
-    out += bad_headings(body)
+    out += bad_headings(body) + voice(body)
     text = re.sub(r"\]\([^)]*\)", "]", body)
     for m in re.finditer(AVOID, text, re.I): say("avoid:", m.group(0), "·", text[max(0, m.start() - 30):m.end() + 20].replace("\n", " "))
     for m in re.finditer(GONE, text): say("claim:", m.group(0))
