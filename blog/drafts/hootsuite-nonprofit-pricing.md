@@ -10,23 +10,27 @@ name: Hootsuite
 date: 2027-05-21
 ---
 
-Hootsuite's nonprofit price starts at $27 a month for one person with five accounts, down from $69. For a group, it's $39 a person on the Standard plan, so three volunteers who each need a login would pay $117 a month. Both prices need yearly billing and an approved application.
+Hootsuite offers registered charities a discount of about 60% on its social media tool. With it, the Essentials plan costs $27 a month for one person with five accounts, down from $69. The Standard plan, which is the first one a group can use, costs $39 a person instead of $99. Both prices need yearly billing and an approved application.
 
-That's a real saving of about 60%. Whether it's the best deal for you mostly depends on how many people help with your posts, so let's look at that alongside five other choices.
+For a charity with one member of staff who does all the posting, this is a very good price. The difficulty comes with volunteers. Hootsuite charges for each person who logs in, and the discount lowers that price without changing the rule. Three volunteers who each need a login pay $117 a month, and six pay $234. A business can often limit how many people post, but a charity may depend on many people who each give an hour a week.
+
+This guide explains what each plan costs with the discount, who can get it and how to apply. It then shows how the price changes as more people help, and compares Hootsuite with five other tools for the same small charity, so you can see where the discount is the best offer and where it isn't.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to give every volunteer a login at no extra cost.
 
 ## Key takeaways
 
-- [Hootsuite's nonprofit program](https://www.hootsuite.com/about/hootgiving) is called HootGiving. It covers Essentials, Standard, Professional and Advanced.
-- Registered charities can apply. Schools, hospitals and several other kinds of group can't.
-- The discount lowers the price of each seat, but you still pay for every person.
-- For one staff member, $27 a month is a very good offer.
+- [Hootsuite's nonprofit program](https://www.hootsuite.com/about/hootgiving) is called HootGiving. It covers the Essentials, Standard, Professional and Advanced plans.
+- Registered charities can apply. Schools, hospitals and several other kinds of group can't, even when they don't make a profit.
+- The discount lowers the price of each seat, but you still pay for every person who logs in.
+- For one member of staff with up to five accounts, $27 a month is a very good offer.
 - For three or more helpers, Buffer at half price or a tool with unlimited people will usually cost less.
 
-All prices below were checked on December 22, 2026. Tax isn't included, and amounts are in US dollars.
+We checked every price below on December 22, 2026. The amounts are in US dollars and don't include tax.
 
-## Hootsuite nonprofit discount
+## How much does Hootsuite cost for nonprofits?
+
+The discount applies to four of Hootsuite's plans, and it takes about 60% off each of them. The table shows the price for one person each month, with and without the discount, and what that saves over a year:
 
 | Plan | Regular price | Nonprofit price | You save in a year, per person | What it covers |
 |---|---|---|---|---|
@@ -35,35 +39,43 @@ All prices below were checked on December 22, 2026. Tax isn't included, and amou
 | Professional | $199 a person | $79 a person | $1,440 | Unlimited accounts, automatic replies, custom reports |
 | Advanced | $399 a person | $159 a person | $2,880 | Approvals, passing messages to the right person |
 
-You may see other percentages around the web. Hootsuite's main nonprofit page says up to 60%, while [one of its application pages](https://hootsuite.com/pages/landing/non-profit-discount-application-percent) says up to 75%. The prices in the table are the ones shown on the main page, so use those for your budget and treat anything lower as a nice surprise.
+The plans are the same ones that businesses buy, so a charity doesn't get a reduced version. What matters is which plan you need. Essentials is enough if one person schedules posts and nobody else logs in. As soon as a second person needs access, or you want an inbox for comments and messages, you need Standard, and the price becomes $39 for each person.
+
+You may see a larger discount mentioned on other pages. Hootsuite's main nonprofit page says up to 60%, while [one of its application pages](https://hootsuite.com/pages/landing/non-profit-discount-application-percent) says up to 75%. The prices in the table are the ones on the main page, so use those for your budget. If Hootsuite then offers you a lower price, you'll have money left over, and your plans won't depend on it.
 
 [![Hootsuite's homepage](/assets/blog/tools/hootsuite.webp)](https://www.hootsuite.com/)
 
-## Who can get the Hootsuite nonprofit discount
+## Who can get the Hootsuite nonprofit discount?
 
-You need to be a registered charity, and a partner organization checks that for Hootsuite. These groups are left out, even when they don't make a profit:
+You need to be a registered charity, and a partner organization checks your status for Hootsuite. Registration is the part to pay attention to. Many groups do charitable work without being registered as a charity, such as a neighborhood group or a parents' committee, and the program is for organizations that can prove their status.
+
+Being nonprofit isn't enough by itself either. These groups are left out, even when they don't make a profit:
 
 - Schools and hospitals
 - Government bodies
 - Credit unions
 - Political, labor and fraternal groups
 
-If you're in that list, don't lose heart. Other companies write their own rules, so you may qualify elsewhere.
+There is one exception to know about. A foundation that raises money for a hospital can apply, although the hospital itself can't.
+
+If your group is on this list, the discount isn't available to you, but this is only Hootsuite's rule. Other companies decide for themselves who counts as a nonprofit, so a group that Hootsuite turns down may still qualify for one of the discounts later in this guide.
 
 ## How to apply for the Hootsuite nonprofit discount
 
-It takes a little paperwork, and it helps to gather it first.
+The application asks you to prove that you're a charity, so most of the work is gathering information before you start. The order of the steps matters, because one mistake can cost you the discount on your first payment.
 
-1. **Pick your plan before you apply.** Count the people and the accounts, and use the table above.
-2. **Find your proof of status.** Keep your registration number and official letter close by. Hootsuite's page also answers a question about what you'll need, so give that a quick read first.
-3. **Choose a route.** You can apply directly from Hootsuite's nonprofit page, or through [TechSoup](https://go.techsoup.org/hootgiving) if your group already uses it.
-4. **Wait for the yes before you pay.** The discount can't be applied to payments you've already made, so buying first could cost you.
+1. **Choose your plan.** Count the people who will log in and the accounts you'll connect, and find the plan in the table above. Do this first, so you know the yearly cost before you apply for anything.
+2. **Find your proof of status.** Have your registration number and official letter ready. Hootsuite's nonprofit page also answers a question about what you'll need, so read it before you begin.
+3. **Choose where to apply.** You can apply directly from Hootsuite's nonprofit page, or through [TechSoup](https://go.techsoup.org/hootgiving) if your organization already uses it for other software.
+4. **Wait for the approval before you pay.** The discount can't be applied to payments you've already made. If you buy a yearly plan at the regular price and are approved a week later, you've paid the full amount for that year.
 
-Current customers can apply too. If that's you, look up your renewal date and send the application well ahead of it.
+Charities that already use Hootsuite can apply as well, and the same rule about payments affects them. Find your renewal date and send the application well before it, so that the answer arrives before the next payment is taken.
 
-## Cost of Hootsuite for a team of volunteers
+## What does Hootsuite cost for a team of volunteers?
 
-This is where charities differ from most businesses. You might have one member of staff and five kind people who each give an hour a week. In Hootsuite every one of them needs a seat to post.
+The nonprofit price is easy to like when you look at one person. To see what your charity would pay, multiply it by everyone who needs to log in, because each of them needs a seat.
+
+We'll use one example from here on: a food bank with illustrative details. It has five social accounts, one member of staff, and a group of volunteers who take photos, write posts and answer questions about opening hours. This chart shows its monthly bill as more of those people get a login, next to our own product, which doesn't charge for people:
 
 :::chart
 title: Monthly price as more people help, with 5 social accounts
@@ -76,15 +88,27 @@ series: Hootsuite, nonprofit price | Claritia
 10 people: 390 | 39
 :::
 
-Yearly billing. Hootsuite is Essentials for one person and Standard for the rest, read on December 22, 2026. Claritia is the Growth plan.
+These are yearly rates. Hootsuite is Essentials for one person and Standard for the rest, read on December 22, 2026. Claritia is the Growth plan.
 
-And if you'd like to check volunteers' posts before the public sees them, Hootsuite's approvals are on Advanced. Three people there would be $477 a month, even with the discount.
+With one person, Hootsuite costs less than ours. The change comes with the second person, and it's bigger than $39. Essentials holds only one person, so when a volunteer joins, the member of staff has to move to Standard too, and the bill goes from $27 to $78. After that, every new volunteer adds $39 a month, or $468 a year.
 
-There is a workaround. Volunteers can send words and photos to one person, who does all the posting from a single seat. It's free and it works, as long as that person has the time and a backup for vacations.
+This matters more for a food bank than for a company, because the number of helpers changes. Ten people may want to help in December and three in February. With yearly billing, seats for the busy month are part of a commitment for the whole year.
+
+### The cost of checking volunteers' posts
+
+Many charities want someone to read a volunteer's post before the public sees it, especially when it mentions the people they help. In Hootsuite, approvals are part of the Advanced plan. Three people on Advanced cost $477 a month, even with the discount, compared with $117 on Standard.
+
+If you want approvals and have several helpers, this is likely to decide the question. Three of the tools below include approvals, and each of them costs under $40 a month for three people.
+
+### How to use Hootsuite with one login
+
+There is a way to keep the price at $27. Volunteers send their words and photos to one person, by email or in a group chat, and that person does all the posting from a single seat. Because everything passes through them, they can also check each post, so you have a simple form of approval at no cost.
+
+It works as long as that person has the time. The volunteers' work turns into a queue for one member of staff, and nothing is posted when that person is away. Before you choose this route, agree on who takes over during vacations, and be realistic about how many hours a week it takes.
 
 ## The best Hootsuite alternatives for nonprofits
 
-To compare them, imagine a food bank with five social accounts. We've priced three people and then six, because groups like this tend to grow around the holidays.
+If your charity needs more than one login, compare the discount with what other tools charge. The table uses the food bank's five accounts, first with three people and then with six, because a tool that suits a small group can become expensive as the group grows:
 
 | Tool | 3 people | 6 people | Nonprofit discount |
 |---|---|---|---|
@@ -95,59 +119,75 @@ To compare them, imagine a food bank with five social accounts. We've priced thr
 | Claritia Growth | $39 | $39 | None listed |
 | Metricool Advanced | $53 | $53 | None listed |
 
-Loomly is shown at half its monthly rate. The others are yearly rates, and Buffer's is half of $50, so confirm with Buffer that the discount works with yearly billing. Without that, half the monthly rate would be $30. Metricool adds $10 a month if one of the five accounts is on X.
+Compare the two columns for each tool. Where the number stays the same, the tool charges for accounts or for a plan, and you can add volunteers freely. Where it rises, the tool charges for people, or it has a limit on them.
+
+A few of these prices need an explanation. Loomly is shown at half its monthly rate, and the others are yearly rates. Buffer's $25 is half of $50, so confirm with Buffer that the discount works together with yearly billing. If it doesn't, half of the monthly rate would be $30. Metricool adds $10 a month if one of the five accounts is on X.
 
 ### 1. Meta Business Suite
 
+Meta Business Suite is Meta's own free tool for Facebook and Instagram. You can write and schedule posts and stories, reply to messages from both networks in one place, and see how each post did.
+
 [![Meta Business Suite's page](/assets/blog/tools/meta-business-suite.webp)](https://www.facebook.com/business/tools/meta-business-suite)
 
-With this free tool you can write and schedule posts and stories, reply to messages and check how each one did. Many small charities could stop right here. It doesn't cover LinkedIn, X or any other network outside Meta.
+For many small charities, this is enough. If your supporters follow you on Facebook and Instagram and you don't use other networks, a paid tool would mostly repeat what you already have. Try it for a month before you apply for any discount.
+
+It has one clear limit. It doesn't cover LinkedIn, X or any other network outside Meta. If you look for corporate donors on LinkedIn, for example, you'd post there separately. Its page also doesn't mention approvals, so you'd check volunteers' posts in another way.
 
 ### 2. Buffer
 
-[Buffer's Team plan](/blog/buffer-pricing) allows unlimited people and includes approvals, and charities get half off. It connects to twelve networks, including TikTok, YouTube and Google Business Profile. The bill grows with accounts, so it's best when your list of accounts is short.
+Buffer is a simple scheduling tool that charges by social account. [Its Team plan](/blog/buffer-pricing) allows unlimited people and includes approvals, and charities get half off. That combination answers both of the problems in the previous section: volunteers can each have a login, and someone can check their posts, for about $25 a month with five accounts.
+
+It also connects to twelve networks, including TikTok, YouTube and Google Business Profile, which is more than most tools on this list.
+
+Because you pay for each account, the bill grows when you add accounts, and people have no effect on it. This makes it a good choice for a food bank with five accounts and many volunteers. For a charity with a separate page for each of its branches, the number of accounts becomes the expensive part, so calculate that price first.
 
 ### 3. Loomly
 
-At $32.50 a month, Starter gives you twelve accounts and three logins, with approvals built in. A fourth person means moving to a much larger plan, which is why the second column jumps. There's more about that step in our [Loomly price guide](/blog/loomly-pricing).
+Loomly is a social media calendar with approvals built in. Its Starter plan includes twelve accounts and three logins, and with the nonprofit discount it's $32.50 a month. The discount lasts for as long as you stay a customer, so you don't have to plan for a higher price in the second year.
+
+The three logins are the limit to consider. A fourth person means moving to a much larger plan, which is why the price in the table goes from $32.50 to $166. If your group is three people and will stay that way, Loomly gives you more accounts than Buffer for a similar amount. If you expect to grow, choose a tool without a limit on people. Our [Loomly price guide](/blog/loomly-pricing) explains that step in more detail.
 
 ### 4. Claritia
 
-[Claritia](/) doesn't list a nonprofit discount, so the price you see is the price. For $39 a month billed yearly, or $49 paid monthly, you get five social accounts, 10,000 emails a month, forms, and as many teammates as you can find.
+[Claritia](/) is our own product, an agentic marketing platform for email, social posts and forms. We don't list a nonprofit discount, so the regular price applies. Growth costs $39 a month billed yearly, or $49 paid monthly, and includes five social accounts, 10,000 emails a month, forms, and as many teammates as you want to invite.
 
-It suits a group whose posts and emails tell the same story. You could write one line about a winter coat drive and get a sign-up form for volunteers, a post for each network and a thank-you email. The drafts wait until an owner approves them, which is a comfort when new people are helping.
+It suits a charity whose posts and emails are about the same things. For a winter coat drive, the food bank could describe the campaign in one line, and Claritia would draft a sign-up form for volunteers, a post for each network and a thank-you email. Everything waits on one calendar until an owner approves it, so a new volunteer can help without publishing something by mistake.
 
 ![Claritia's week view, with posts for LinkedIn, Instagram and X placed on different days](/assets/blog/ui/ui-app-social.webp)
 
-Where it falls short: posts go to LinkedIn, Instagram, X and Facebook, and there's no brand monitoring. A youth group whose audience lives on TikTok should pick Buffer. See what else it does [for nonprofits](/solutions/nonprofits).
+There are two reasons to choose something else. Posts go to LinkedIn, Instagram, X and Facebook only, and there's no brand monitoring. A youth group whose audience is on TikTok should pick Buffer. If you only need to schedule posts and already have an email tool that you like, Buffer also costs less. You can see what else Claritia does [for nonprofits](/solutions/nonprofits).
 
 ### 5. Metricool
 
-Metricool's free plan covers one organization with 20 posts a month, though it leaves out LinkedIn and X. For a single volunteer, that could be enough for years. Team logins are the costly part, since they begin on Advanced at $53 a month. Its pricing page doesn't mention charities, but you could still ask.
+Metricool combines scheduling with detailed reports. Its free plan covers one organization with 20 posts a month, which is about one post every working day. It leaves out LinkedIn and X. A small charity that posts a few times a week on other networks could stay on it for a long time, because the plan has no end date.
 
-[Publer](https://publer.com/plans) is worth a quick look as well. It charges by account and gives charities 50% off once you send proof.
+Working as a team is the expensive part. Separate roles for team members start on the Advanced plan, at $53 a month billed yearly. At that price you can invite everyone, but the food bank would pay about twice as much as with Buffer. Metricool's pricing page doesn't mention a discount for charities. That doesn't mean it has none, so ask before you buy.
 
-## When to choose Hootsuite for a nonprofit
+[Publer](https://publer.com/plans) is worth checking as well. It charges by account and by extra team member, and gives charities 50% off when they send proof of their status.
 
-- **One person does all the posting.** At $27 for five accounts, it's among the best prices you'll find for a tool with this much in it.
-- **You run many local pages.** One seat on Professional is $79 with unlimited accounts. For a charity with 30 branch pages, that's less than $3 each.
-- **You need to know what people are saying.** Brand monitoring from $39 is hard to match.
+## When is Hootsuite the best choice for a nonprofit?
 
-For the full list of regular prices and the points where they jump, see our [Hootsuite pricing guide](/blog/hootsuite-pricing). If you'd like a wider choice, we've also gathered [social media tools for nonprofits](/blog/social-media-management-tools-for-nonprofits).
+The comparison above is about a group that shares the work, which is where Hootsuite's price is weakest. In other situations, the discounted price is hard to beat:
+
+- **One person does all the posting.** At $27 a month for five accounts, Hootsuite is among the lowest prices on this page, and the plan includes unlimited posts, AI captions and basic reports.
+- **You run many local pages.** One seat on Professional costs $79 a month with unlimited accounts. A charity with 30 branch pages, managed by one person, would pay less than $3 for each page. A tool that charges by account can't match that.
+- **You need to know what people say about you.** Brand monitoring is part of Standard, at $39 a person. If your charity works on a public issue and has to respond when it's discussed, this is a good reason to choose Hootsuite, even if posting alone would be cheaper elsewhere.
+
+The pattern is that Hootsuite is good value for a charity when few people do a lot of work in it. If you want to see the regular prices and the points where they increase, read our [Hootsuite pricing guide](/blog/hootsuite-pricing). For a wider choice of tools, we've also compared [social media tools for nonprofits](/blog/social-media-management-tools-for-nonprofits).
 
 ## FAQs about Hootsuite nonprofit pricing
 
 ### Is Hootsuite free for nonprofits?
 
-No, it's discounted. The lowest nonprofit price is $27 a month with yearly billing. There's a 14-day trial of the regular product if you want to look around first.
+No, it's discounted. The lowest nonprofit price is $27 a month with yearly billing. If you want to look at the tool before you apply, the regular product has a 14-day trial.
 
 ### Which Hootsuite plan is best for a small charity?
 
-Essentials, if one person can handle the posting and you have five accounts or fewer. Once a second person needs to log in, you'd both move to Standard at $39 each.
+Essentials is enough if one person does the posting and you have five accounts or fewer. When a second person needs to log in, both of you move to Standard, at $39 each.
 
 ### Can a nonprofit get the discount if it already uses Hootsuite?
 
-Yes. New and existing customers can both apply. Past payments won't be refunded, so it's best to do it before you renew.
+Yes, both new and existing customers can apply. Payments you've already made aren't refunded, so apply before your plan renews.
 
 ### Do schools qualify for the Hootsuite nonprofit discount?
 
@@ -155,16 +195,16 @@ No. Schools are on the list of groups that can't use the program, along with hos
 
 ### Does each volunteer need a Hootsuite seat?
 
-Each person who logs in does. Someone who only sends you photos or ideas doesn't.
+Only the ones who log in. A volunteer who sends you photos or ideas by email doesn't need a seat, because someone else publishes them.
 
 ### Can nonprofits get a discount on email marketing too?
 
-Some email companies have their own nonprofit rates. [Mailchimp's offer for nonprofits](/blog/mailchimp-for-nonprofits) is one to check, and our guide to [email for nonprofits](/blog/email-marketing-for-nonprofits) covers what to send.
+Some email companies have their own nonprofit rates. [Mailchimp's offer for nonprofits](/blog/mailchimp-for-nonprofits) is one to compare, and our guide to [email for nonprofits](/blog/email-marketing-for-nonprofits) explains what to send to donors and volunteers.
 
 ## Get started with Claritia
 
-Ask your team one question this week: who would really log in to post? If the answer is one name, apply for HootGiving and enjoy the saving. If it's three or more, start with Buffer or a plan that includes everyone.
+The choice depends on one number, which is how many people would log in to post. Ask your team this week, and count only the people who would publish or reply themselves. Someone who takes photos at events and sends them to you doesn't count.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to plan your next appeal with everyone who helps you. The trial lasts 30 days and doesn't need a card.
+If the answer is one person, apply for HootGiving and wait for the approval before you pay. If it's two, compare Hootsuite's $78 with the tools above, and decide whether you'd use the inbox and monitoring. If it's three or more, start with Buffer, or with another plan that lets everyone in for one price. When all of your followers are on Facebook and Instagram, try Meta's free tool before any of these.
 
-Whichever way you go, the money you save is money for your cause. Thank you for the work you do.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, without a card, and plan your next appeal with everyone who helps you.
