@@ -75,32 +75,29 @@ This covers articles, blog posts, landing pages, docs, help text, emails, social
   lead capture?"). Points under them are numbered. Never punchy. The patterns are in `blog/BRIEF.md` under "Headings", and `tools/blog-check.py` checks them.
 - Before you finish, reread the piece as a new reader would. Rewrite any line that sounds cold, bossy or scolding, and check that every fact, number, link and heading is still there.
 
-## Article headings are questions people search
+## Article headings are plain labels, with a few natural questions
 
-This covers every H2 and H3 in articles: blog posts, guides, comparisons, alternatives, reviews, pricing posts, free-tool guides and help articles. Landing pages, product pages and UI text keep their own rules.
+This covers every H2 and H3 in articles: blog posts, guides, comparisons, alternatives, reviews, pricing posts, free-tool guides and help articles. Landing pages, product pages and UI text keep their own rules. The full version is in `blog/BRIEF.md` under "Headings".
 
-- Write each heading as a plain question someone would type into Google. Most of them start with What is, Why, How, How much, How long, Which, When, Does, Is or Can.
-- Put the article's keyword, or a close form of it, in the heading. "How much does SEO for lawyers cost?" works. "How much does it cost?" leaves out the topic.
-- Boring and repetitive is right. Use the same question shapes in every article, and repeat the keyword in heading after heading. Never reword a heading to sound fresh or clever.
-- Start with the basics, in this order when they fit: What is X? Why is X important? How does X work? How do you do X? What are the best X? How much does X cost? How long does X take? Then the FAQ.
-- For comparisons, use "What is the difference between A and B?", "A vs B: which is better for [job]?", "How much do A and B cost?" and "When should you choose A over B?".
-- Answer the question in the first sentence or two under the heading. If the section answers a different question, change the heading to that one.
-- Ask each question once per article. An FAQ question can't repeat a heading.
-- Before you publish, read only the headings and ask of each one, "Would anyone search this?" If the answer is no, rewrite it.
+- Use a question only where a reader would naturally ask one: What is X? Why is X important? How does X work? Is X worth it? How much does X cost? Which should you choose? That's usually 1 to 4 in an article, mostly near the top.
+- Name everything else plainly: "Lead capture best practices", "Common lead capture mistakes", "Types of lead capture", "The 8 best Typeform alternatives in 2026", "When to stay with Mailchimp".
+- Put the article's keyword, or a close form of it, in most main headings where it reads naturally.
+- Plain is right. Never reword a heading to sound fresh or clever.
+- Answer or explain the heading in the first sentence or two under it. If the section covers something else, change the heading.
+- FAQ entries are always questions, and none of them repeats a heading.
 
-| Nobody searches this | People search this |
+| Don't write | Write |
 |---|---|
-| How people look for a lawyer | How do you do keyword research for a law firm? |
-| Where the numbers come from | Where does backlink checker data come from? |
-| Common mistakes | What are common robots.txt mistakes? |
-| Ahrefs cost examples by team size | How much does Ahrefs cost for a team? |
-| Summary: best GEO tools | What is the best GEO tool? |
+| What are the best practices for lead capture? | Lead capture best practices |
+| What are common robots.txt mistakes? | Common robots.txt mistakes |
+| How people look for a lawyer | Keyword research for law firms |
+| Summary: best GEO tools | The best GEO tools |
 
-These can stay as they are: numbered names in a list ("1. Semrush"), step names ("Step 2: ..."), "How to ..." headings, and the FAQ label. Keep the site's usual capitalization. This rule wins over any skill or guide that asks for descriptive, benefit-led or clever article headings.
+Numbered points ("1. Keep the form short"), step names ("Step 2: ...") and "How to ..." headings are fine. Keep the site's usual capitalization. This rule wins over any skill or guide that asks for all-question, benefit-led or clever article headings.
 
 ## Make articles interesting to read
 
-Headings stay plain questions (see the rule above). The interest goes in the text under them. These habits come from studying a law firm SEO guide by Clio, a legal software company, that explains a dry topic well. We borrow its methods and never its sentences.
+Headings stay plain (see the rule above). The interest goes in the text under them. These habits come from studying a law firm SEO guide by Clio, a legal software company, that explains a dry topic well. We borrow its methods and never its sentences.
 
 - **Open with the reader's goal and what's at stake.** Say what they want and what happens without it, then list what they'll be able to do by the end ("By the end of this guide, you'll know how to...").
 - **Answer first, then add the interesting part.** Start each section with a straight answer, then give the catch, the reason or the exception.
