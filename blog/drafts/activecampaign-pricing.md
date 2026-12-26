@@ -9,33 +9,27 @@ name: ActiveCampaign
 date: 2027-01-14
 ---
 
-To budget for ActiveCampaign, you need two facts: how many contacts you have, and which one feature you can't work without. You'd start at $15 a month for 1,000 contacts when you pay for the year. At 10,000 contacts the same plan costs you $149, and Plus, the next one up, is $189.
+ActiveCampaign costs from $15 a month for 1,000 contacts on its Starter plan, billed yearly. At 10,000 contacts, Starter costs $149 a month and Plus, the next plan up, costs $189.
 
-So the starting price tells you very little until you match it to your own list. Your plan matters just as much, because one feature, such as AI writing, can put you on a higher price for the whole year.
+Two facts decide your price: how many contacts you have, and which one feature you can't work without. The feature matters as much as the list size, because a single need, such as AI writing, can move you to a higher plan for the whole year.
 
-If you've had the pricing page open for a while and you're still not sure, that's normal. There are a lot of boxes on it, and you only need one of them.
-
-**By the end of this guide, you'll know:**
-
-- What each of the four plans costs you, from 1,000 to 50,000 contacts
-- Which features and how many users you get with each one
-- What can add to your bill, and four ways to keep it down
+This guide lists the price of all four plans by list size, explains what each one adds, and covers the extra costs and the ways to reduce them.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to plan, write and send your campaigns with no contact limit.
 
 ## Key takeaways
 
-- [ActiveCampaign](https://www.activecampaign.com/pricing) is an email marketing and automation tool with four plans: Starter, Plus, Pro and Enterprise. You pay by the number of contacts on all of them.
-- With 1,000 contacts, you'd pay $15, $49, $79 or $145 a month, billed yearly.
-- You get AI writing and landing pages from Plus. Predictive sending and conditional content begin on Pro.
-- Starter and Plus give you one user. Pro gives you three, and Enterprise gives you five.
-- At 25,000 contacts Plus costs you slightly less than Starter, so you'll want to look at both before you buy.
+- [ActiveCampaign](https://www.activecampaign.com/pricing) is an email marketing and automation tool with four plans: Starter, Plus, Pro and Enterprise. All four charge by number of contacts.
+- With 1,000 contacts, the plans cost $15, $49, $79 and $145 a month, billed yearly.
+- AI writing and landing pages start on Plus. Predictive sending and conditional content start on Pro.
+- Starter and Plus include one user, Pro includes three, and Enterprise includes five.
+- At 25,000 contacts, Plus costs slightly less than Starter, so check both before you buy.
 
-We read all these prices on ActiveCampaign's pricing page on December 22, 2026. They're in US dollars, before tax, and billed yearly.
+These prices come from ActiveCampaign's pricing page, read on December 22, 2026. They are in US dollars, before tax, and billed yearly.
 
 ## How much does ActiveCampaign cost?
 
-ActiveCampaign costs you from $15 to $1,169 a month, depending on your plan and how many contacts you keep. As you move right in this table you get more features, and as you move down you get room for more people:
+ActiveCampaign costs $15 to $1,169 a month for lists of 1,000 to 50,000 contacts. The price rises with each plan and with each list size:
 
 | Contacts | Starter | Plus | Pro | Enterprise |
 |---|---|---|---|---|
@@ -47,14 +41,14 @@ ActiveCampaign costs you from $15 to $1,169 a month, depending on your plan and 
 | 25,000 | $391 | $389 | $629 | $879 |
 | 50,000 | Not offered | $609 | $969 | $1,169 |
 
-Two things might jump out at you:
+Two patterns are worth noticing:
 
-- **The distance between Starter and Plus shrinks as you grow.** It's wide at the bottom ($15 or $49) and narrow at 10,000 ($149 or $189).
-- **By 25,000 contacts it's gone completely.** If your list is near that size, you have no reason to pick Starter.
+- **The gap between Starter and Plus shrinks as lists grow.** At 1,000 contacts, Plus costs more than three times as much ($15 or $49). At 10,000, the two are close ($149 or $189).
+- **By 25,000 contacts the gap is gone.** At that size there is no reason to choose Starter.
 
-Say you and a friend run a bike tour company. (It's made up, and you'll be using it to test each plan.) You have 2,500 past guests and people who asked about a trip, so you're looking at $39 on Starter or $95 on Plus.
+The rest of this guide uses one example, and its details are illustrative. Two friends run a bike tour company with 2,500 contacts: past guests, and people who asked about a trip. They are choosing between Starter at $39 and Plus at $95.
 
-If one good summer doubles your list, those prices become $79 and $145. Here's how your Plus plan would climb from size to size:
+If a good summer doubles their list, those prices become $79 and $145. This is how Plus climbs with list size:
 
 :::chart
 title: ActiveCampaign Plus, monthly price by list size, billed yearly
@@ -67,196 +61,226 @@ unit: $
 50,000 contacts: 609
 :::
 
-You can see that a growing list costs you more every season, even when you haven't touched your plan. It's nicer to find that out now than halfway through your best summer.
+A growing list raises the bill even when the plan stays the same.
 
-***Pro tip:** Before you settle on a price, you can look up two sizes on ActiveCampaign's page: your list today, and the one you expect at your next renewal. The second is the number to budget for.*
+***Pro tip:** Look up two sizes on ActiveCampaign's page: your list today, and the list you expect at your next renewal. Budget for the second one.*
 
 ## What each ActiveCampaign plan includes
 
-You get automation with all four plans. What changes as you go up is AI, landing pages, fine-tuning and how many of you can log in.
+Every plan includes multi-step automation. Higher plans add AI writing, landing pages, finer targeting and more users.
+
+The bike company wrote down five needs and checked them against the first three plans:
+
+:::board
+title: Which plan covers each need?
+columns: Need | Starter | Plus | Pro
+Automatic trip follow-up | +Yes | +Yes | +Yes
+A landing page per route | -No | +Yes | +Yes
+AI writing | -No | +Yes | +Yes
+Different text by rider type | -No | -No | +Yes
+A login for each owner | -No | -No | +Yes
+pop: users | Two owners | The second login is what points to Pro
+:::
+
+A list like this shows which need sets the price. The sections below explain each plan.
 
 ### ActiveCampaign Starter plan
 
-Starter suits you if you work alone and want real automation at a low price. An automation is a set of emails that sends on its own after something happens, like a sign-up. You get:
+Starter suits one person who wants real automation at a low price. An automation is a series of emails that sends on its own after an event, such as a sign-up. The plan includes:
 
 - Email campaigns, with more than 250 templates
 - Multi-step automations
 - Ten emails a month for each contact
 - One user
 
-In your bike company, you could build one for people who ask about a trip and then go quiet. It would run while you're out checking brake pads:
+The bike company could use one automation for people who ask about a trip and then go quiet:
 
 :::steps
-title: From "maybe" to a place on the tour
-form | Lee asks about the river route | On a Tuesday
-mail | Lee gets the dates and the price | A minute later
-heart | What a day on the bike is like | Two days later
-bell | A note that places are filling up | The week after
+title: Follow-up for a trip inquiry
+form | Lee asks about the river route | Tuesday
+mail | Dates and price | One minute later
+heart | What a day on the route is like | Two days later
+bell | Places left on the tour | One week later
 :::
 
-What you won't have on Starter is AI writing and landing pages.
+Starter doesn't include AI writing or landing pages.
 
 ### ActiveCampaign Plus plan
 
-Plus is for you if you'd like help making things. When a guide tells you to use ActiveCampaign's AI to write or design something, this is the first plan that has it. You get everything in Starter, plus:
+Plus suits teams that want help producing content. It includes everything in Starter, and adds:
 
-- AI that writes text and makes images for you
+- AI that writes text and makes images
 - Landing pages
 - Texts and WhatsApp
 
-With landing pages, you could give each of your routes its own page, with its own short form at the bottom:
+If a tutorial tells you to use ActiveCampaign's AI to write or design something, this is the first plan that can do it.
+
+Landing pages let the bike company give each route its own page, ending in a short form:
 
 :::form
-title: Save a place on the river route
-text: Three flat days, one very good bakery.
+title: Reserve a place on the river route
+text: Three flat days, with luggage transfer between stops.
 Name | Lee Park
-How many of you are coming? | Just me / Two of us / *A family of four*
-Do you need bikes? | *Yes, please* / We'll bring our own
-button: Save our places
+How many people are coming? | 1 / 2 / *4*
+Do you need bikes? | *Yes* / We'll bring our own
+button: Reserve our places
 :::
 
-You still have one user and ten sends per contact. If there are two of you, that's the part to weigh, because only one of you would have a login.
+Plus still includes one user and ten sends per contact. For a business with two owners, that single login is the main drawback.
 
 ### ActiveCampaign Pro plan
 
-Pro is for you if you already get good results and want better ones. You get three users and twelve sends per contact, along with:
+Pro suits teams that already get results from email and want to improve them. It includes three users and twelve sends per contact, along with:
 
-- **Predictive sending:** each email goes out at the time that person usually opens
-- **Conditional content:** different people see different things inside one email
+- **Predictive sending:** each email goes out at the time that person usually opens.
+- **Conditional content:** people see different text or images inside the same email.
 
-With conditional content, you could send one newsletter where families see your flat river route and keen cyclists see the mountain pass. So while Lee's family reads about the bakery, someone with stronger legs gets this:
+With conditional content, the bike company writes one newsletter, and each reader sees the route that suits them:
+
+:::board
+title: One June newsletter, three versions
+columns: Reader | Interest | Route shown
+Lee Park | #Family | River route, 3 flat days
+Ines Moreau | #Climbing | Mountain pass, 2 days uphill
+Tom Alder | No tag | All routes for the summer
+pop: mail | One email to write | The tag decides which section appears
+:::
+
+Ines would receive this version:
 
 :::email
 from: Your bike tour company
 subject: The mountain pass opens in June
 photo: heart-on-the-hill
-Hi Ines, you asked for something steeper last year. This one climbs for two days, and then you get that view.
+Hi Ines, last year you asked for a steeper route. This one climbs for two days and ends at the best view on our map.
 button: See the mountain route
 :::
 
-It's a lovely thing to be able to do. At $149 a month for 2,500 contacts, it also needs to earn its place in your budget.
+At 2,500 contacts, Pro costs $149 a month. Choose it when better targeting is likely to bring in more than the extra $54 over Plus.
 
 ### ActiveCampaign Enterprise plan
 
-Enterprise is for you if you're in a larger organization, with rules to follow or systems to connect. You get five users and fifteen sends per contact, and it adds:
+Enterprise suits larger organizations with compliance rules or other systems to connect. It includes five users and fifteen sends per contact, and adds:
 
-- Single sign-on, so your staff use their company login
+- Single sign-on, so staff use their company login
 - HIPAA support, for US health information
-- Custom objects, which let you store things like orders or properties next to each contact
+- Custom objects, which store records such as orders or properties next to each contact
 - A Salesforce connection
 
-:::figure contact
-title: More than a name and an email
-With custom objects, you could keep every trip a guest has booked beside their name.
+Custom objects are the hardest of these to picture. A larger tour operator could store every booking beside the guest who made it:
+
+:::board
+title: Ines Moreau's trips
+columns: Trip | Dates | Status
+Coast route | June 2025 | +Completed
+River route | May 2026 | +Completed
+Mountain pass | June 2027 | ~Deposit paid
+pop: layers | Each trip is its own record | Stored next to the guest's details
 :::
 
-If you read that list and shrugged at most of it, you can happily leave this plan to the big companies.
+If none of these four features is a requirement, choose a lower plan.
 
 [![ActiveCampaign's homepage](/assets/blog/tools/activecampaign.webp)](https://www.activecampaign.com/)
 
-So those are your four boxes. Next come the things you might not spot in the table.
-
 ## Hidden costs of ActiveCampaign
 
-ActiveCampaign says you won't pay any setup costs. Your extras come from growth, people and add-ons, so here are five to look at before you pay for a year.
+ActiveCampaign says it has no setup costs. The extras come from growth, users and add-ons. Check these five before you pay for a year.
 
 ### 1. A bigger list means a bigger plan
 
-This is the big one. When your list passes your plan's size, you move to the next one up. ActiveCampaign says you won't be locked out or charged a penalty. It doesn't say whether the move happens by itself, so you'll want to ask before a busy season.
+When your list passes your plan's size, you upgrade to the next one. ActiveCampaign says you won't be locked out or charged a penalty. Its pricing page doesn't say whether the upgrade happens by itself, so ask before a busy season.
 
 ### 2. The two lower plans cover one user
 
-If two of you need to log in, you can ask what an extra user costs, or compare it with Pro. For you and your friend, going from Plus to Pro would add $54 a month at 2,500 contacts.
-
-:::photo two-men-cafe
-note: lock | Two owners, one login | On Starter and on Plus
-:::
-
-That's a fair bit of money for a second password, so it's a good chat to have over coffee before you buy.
+If two people need to log in, ask what an extra user costs, because the pricing page doesn't show it. The alternative is Pro. For the bike company, moving from Plus to Pro adds $54 a month at 2,500 contacts, which is a high price for a second login.
 
 ### 3. AI credits pay for the extras
 
-You get some with every plan: 10 on Starter, 50 on Plus and 500 on Pro. They pay for extras such as making images, and your basic AI help keeps working when they run out.
+Starter includes 10 credits, Plus includes 50 and Pro includes 500. They pay for advanced features such as making images. The basic AI tools keep working when the credits run out.
 
 ### 4. The full CRM is sold separately
 
-A CRM is where you track your deals and customers. You can get ActiveCampaign's fuller version from Plus up, and it's sold as an extra. If you have a sales team, you'll want one quoted price that includes both.
+A CRM tracks your deals and customers. ActiveCampaign's fuller version is a paid extra from Plus up. If you have a sales team, ask for one quote that includes both.
 
 ### 5. The prices shown are for a full year
 
-You see "$95 a month" on Plus, and it's easy to picture $95 leaving your account. What you're agreeing to is $1,140 for the year.
+The page shows Plus at $95 a month for 2,500 contacts. What you agree to is $1,140 for the year:
 
 :::stats
 title: Plus with 2,500 contacts, billed yearly
-$95 | a month, as you see it on the page
-$1,140 | for the year you're buying
-30 | days to change your mind and get it back
+$95 | a month, as shown on the page
+$1,140 | for the full year
+30 | days in the money-back guarantee
 :::
 
-If you'd like to pay month by month, you can ask for that price before you budget. And if you change your mind early, you're covered by a 30-day money-back guarantee.
+If you prefer to pay monthly, ask for that price before you budget, since the page doesn't list it.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a page for your next trip, with every teammate on their own login.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a page for your next trip, with a login for every teammate.
 
 ## Which ActiveCampaign plan should you choose?
 
-You'll usually be happiest on the lowest plan that has the one feature you can't do without. For most people, that comes down to one of these:
+Choose the lowest plan that has the one feature you can't do without:
 
-- **You work alone and want simple automations:** Starter. It's strong value for you under about 2,500 contacts.
-- **You want AI to help you write, or you need landing pages:** Plus.
-- **You have three people and a big enough list to tune:** Pro.
+- **You work alone and want simple automations:** Starter. It is strong value under about 2,500 contacts.
+- **You want AI writing or landing pages:** Plus.
+- **You have three users and a list large enough to fine-tune:** Pro.
 - **You need Salesforce or HIPAA support:** Enterprise.
 
-It's easy to buy for the marketing you hope to do next year. (We've all bought the running shoes first.) Moving up later is quick, so you can wait until you need it.
+Buy for the marketing you do now. You can move up when you need to, while a yearly plan that is too large costs you every month.
 
-With your bike tour company, you'd probably begin on Starter, with one of you building the emails. If you catch yourself wishing for a landing page every month, that's your sign to move to Plus.
+The bike company should begin on Starter, with one owner building the emails. If they need a new landing page every month, that is the reason to move to Plus.
 
 ## How to pay less for ActiveCampaign
 
-Your contact count sets your price, so that's where most of your savings are. These four checks are worth doing before you commit to a year.
+Your contact count sets your price, so start there. Go through these four checks before you commit to a year.
 
 ### 1. Clean your list before you renew
 
-You're choosing a size for the whole year, so the weeks before renewal are a good time to remove people who never open your emails. If you go from 5,000 contacts to 2,500 on Plus, you save $600 over a year.
+You choose a size for the whole year, so remove inactive contacts in the weeks before renewal. Send quiet contacts one last email first, because some of them will want to stay. Suppose the bike company has reached 5,000 contacts:
 
-:::compare
-left: You renew without looking
-right: You tidy up first
-5,000 contacts, and half never open | 2,500 people who like hearing from you
-$145 a month on Plus | $95 a month on Plus
-You're set for the year at the bigger size | You've saved $600 over the year
+:::board
+title: List check before renewal
+columns: Group | Contacts | Decision
+Opened or clicked this year | 2,300 | +Keep
+Past guests, quiet for a year | 900 | ~Ask once, 200 stay
+Never opened an email | 1,800 | -Remove
+pop: check | 2,500 contacts remain | Down from 5,000
 :::
 
-It's an afternoon of slightly dull work, and that's a good rate for an afternoon.
+On Plus, going from 5,000 contacts to 2,500 lowers the price from $145 to $95 a month, which saves $600 over the year. The pricing page doesn't say whether unsubscribed contacts count, so ask about those too.
 
 ### 2. Compare Starter and Plus at your exact size
 
-Above 10,000 contacts they're close enough that Plus often makes more sense for you. At 15,000, landing pages and an AI writer cost you $34 a month more.
+Above 10,000 contacts, the two prices are close enough that Plus is often the better buy. At 15,000, it adds landing pages and AI writing for $34 a month more.
 
 ### 3. Use the 14-day trial on a real campaign
 
-You can try the feature you'd be upgrading for, and see if you'd use it every week. You won't need a card for the trial.
+Test the feature you would upgrade for, and see whether you use it every week. The trial doesn't need a card.
 
 ### 4. Check how many of your included emails you send
 
-If you email your big list twice a month, you're paying for five times as much sending as you use. A tool that charges you by the email may suit you better.
+Starter and Plus include ten emails a month per contact. If you email everyone twice a month, you pay for five times the sending you use. A tool that charges by the email may cost less.
 
-***Pro tip:** ActiveCampaign moves your contacts over for free, so it's worth asking about before you start. You'll want to keep your own time for rebuilding your automations.*
+***Pro tip:** ActiveCampaign moves your contacts over for free, so ask about it before you start. Set aside your own time for rebuilding automations.*
 
 ## Is ActiveCampaign worth it?
 
-Yes, if automations are the heart of your marketing. It's one of the best tools around when you want to:
+Yes, if automation is central to your marketing. It is one of the strongest tools for businesses that want to:
 
-- Build paths that branch in many ways
-- Start from ready-made automations and change the details
-- Show your sales team each person's history, if you add the CRM
+- Build paths with many branches
+- Start from ready-made automations and adjust them
+- Show a sales team each person's history, with the CRM added
 
-It can feel like a lot if you mostly send a newsletter and a few follow-ups. You'll need time to learn it, and your bill grows with every contact, including people you rarely email. For your bike tour company, that includes guests who came once and may not book again for three years.
+It is harder to justify if you mostly send a newsletter and a few follow-ups. It takes time to learn, and the bill includes every contact, even people you rarely email. For the bike company, that means guests who came once and may not book again for three years.
+
+- **Strong fit:** businesses that run several automations and have someone to maintain them.
+- **Consider another tool:** large lists that hear from you only a few times a month.
 
 ## Claritia vs ActiveCampaign pricing
 
-[Claritia](/) is an agentic marketing platform where you plan campaigns and make the emails, social posts and forms for them. It's ours, so you should know that before you read the table. It suits you if you have a large list that you email a few times a month, because you pay by emails sent.
+[Claritia](/) is an agentic marketing platform that plans campaigns and drafts their emails, social posts and forms for your approval. It is our own product, so check these figures against your own list. It charges by emails sent, which suits a large list that you email a few times a month.
 
-Here's what you'd pay with each if you email everyone four times a month, billed monthly for Claritia and yearly for ActiveCampaign:
+This table assumes four emails a month to everyone. Claritia is billed monthly and ActiveCampaign yearly:
 
 | Contacts | ActiveCampaign Plus | Claritia |
 |---|---|---|
@@ -266,56 +290,52 @@ Here's what you'd pay with each if you email everyone four times a month, billed
 | 25,000 | $389 | $119 |
 | 50,000 | $609 | $189 |
 
-The Claritia price is for Growth with extra email packs. You get AI writing, forms, landing pages and social posts for five accounts. Everyone on your team can log in too, so you and your friend could both work in it.
+Claritia's price is the Growth plan plus extra email packs where they are needed. It includes AI writing, forms, landing pages, social posts for five accounts and unlimited teammates, so both owners of the bike company could log in.
 
-If you'd like a page for one of your routes, you describe it in a sentence, and you'll have a first version to change:
+Landing pages start from a sentence. This one was made for a restaurant's tasting night, and a page for a bike route would work the same way:
 
-:::window landing
-:::
+![A landing page in Claritia, built from one sentence about a tasting night](/assets/blog/ui/ui-forms-landing-page.webp)
 
-Your automations are called workflows here. They start when something happens, wait as long as you like, and send the next email for you:
+Automations are called workflows in Claritia. A workflow starts when something happens, waits as long as you choose, and sends the next email:
 
 ![A workflow in Claritia that welcomes a new customer over several days](/assets/blog/ui/ui-email-workflow.webp)
 
-**Where ActiveCampaign is stronger:** deeper automation paths, predictive sending, a CRM of its own and built-in texts. It's also far cheaper for you if your list is tiny, at $15 for 1,000 contacts on Starter.
+**Where ActiveCampaign is stronger:** deeper automation paths, predictive sending, a CRM of its own and built-in texts. It is also cheaper for small lists. Starter costs $15 at 1,000 contacts and $39 at 2,500, and Claritia starts at $49.
 
-Claritia has no CRM. From Growth, it keeps your contacts in step with [HubSpot](/integrations/hubspot), Pipedrive and others, and you get two-way Salesforce sync with the Scale plan.
+Claritia has no CRM. From Growth, it syncs contacts both ways with [HubSpot](/integrations/hubspot) and sends form answers to Pipedrive and other CRMs. Two-way Salesforce sync is on the Scale plan.
 
-:::window sync
-:::
-
-If your automations are simple and you'd love help with the whole campaign, Claritia is worth a try. If you've built twenty careful automations you depend on, staying put is a sensible choice.
+Consider Claritia if your automations are simple and you want help with the whole campaign. If you depend on twenty detailed automations in ActiveCampaign, stay where you are.
 
 ## FAQs about ActiveCampaign pricing
 
 ### Is there a free ActiveCampaign plan?
 
-No. You get a 14-day free trial without a card, and paid plans start at $15 a month billed yearly.
+No. There is a 14-day free trial without a card, and paid plans start at $15 a month, billed yearly.
 
 ### How much is ActiveCampaign for 5,000 contacts?
 
-You'd pay $79 a month on Starter, $145 on Plus, $205 on Pro and $375 on Enterprise, all billed yearly.
+It costs $79 a month on Starter, $145 on Plus, $205 on Pro and $375 on Enterprise, all billed yearly.
 
 ### Does ActiveCampaign include a CRM?
 
-You can add an enhanced CRM with Plus and above, and it's sold separately. If your sales team will use it, you'll want the full price with it included.
+An enhanced CRM is available from Plus up, and it is sold separately. If your sales team will use it, ask for the full price with it included.
 
 ### Can you send texts with ActiveCampaign?
 
-Yes, from the Plus plan. Texts and WhatsApp are part of what it calls cross-channel marketing, so you can mix them with email in one automation.
+Yes, from the Plus plan. Texts and WhatsApp are part of its cross-channel marketing, so one automation can combine them with email.
 
 ### Does ActiveCampaign charge for setup?
 
-No, it says you won't pay setup costs or hidden fees. You'll still need some of your own time, though, since moving your automations over takes patience.
+No. It says there are no setup costs or hidden fees. You will still need your own time to rebuild automations from another tool.
 
 ### Which is cheaper, ActiveCampaign or Mailchimp?
 
-At 5,000 contacts they're close: you'd pay $79 for ActiveCampaign Starter billed yearly, and $75 for Mailchimp Essentials billed monthly. So you can choose on features. ActiveCampaign gives you fuller automations on its lowest plan.
+At 5,000 contacts they are close: $79 for ActiveCampaign Starter, billed yearly, and $75 for Mailchimp Essentials, billed monthly. Choose on features at that size. ActiveCampaign has fuller automations on its lowest plan.
 
 ## Get started with Claritia
 
-The right ActiveCampaign plan for you is usually smaller than the one you're tempted by. Once you have your contact count and the one feature you truly need, those two things will point you to a single box in the first table, and that's your price.
+The right ActiveCampaign plan is usually the smallest one that has your essential feature. Write down your contact count and that feature, then find where they meet in the first table. That is your price.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days with no card, and see if a lighter setup does the job.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days with no card, and see whether a lighter setup does the job.
 
-Whichever way you go, an hour spent cleaning your list first is a small chore that pays you back every month.
+Whichever tool you choose, clean your list first. Every inactive contact you remove helps keep you in a lower price band for the year.

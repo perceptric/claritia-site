@@ -7,37 +7,27 @@ logos: /assets/logos/activecampaign.png, /assets/logos/mailchimp.svg
 date: 2027-01-29
 ---
 
-If you're choosing between ActiveCampaign and Mailchimp, the quickest way to decide is to look at your follow-ups.
+ActiveCampaign is the better choice if your follow-ups branch depending on what each person does. Mailchimp is the better choice if you send a few planned emails and want less to maintain.
 
-ActiveCampaign is a marketing automation tool, and it's the better fit if your follow-ups branch depending on what each person does. Mailchimp is an email marketing tool with ready-made templates, and it suits you if you send a few planned emails and would like to spend less time looking after them.
+The quickest way to decide is to sketch the most detailed follow-up you would build this year, then find the smallest plan in each tool that can run it. Buying the more powerful tool as a precaution has a cost: automations that nobody checks keep sending old prices to new leads.
 
-It's tempting to pick the more powerful one just in case. (We've all bought the bigger toolbox.) Then your automations need checking every month, you can't find the time, and your new leads get an email with last year's prices in it.
-
-You can find out which side you're on with a pen and ten minutes. You sketch the most detailed follow-up you'd honestly build this year, then you look for the smallest plan that can run it.
-
-We'll do it together here, with a small driving school that you'll be running until the end of this page. (It's made up, and so are its sketches.)
-
-**By the end of this comparison, you'll know:**
-
-- Which plan your own follow-up needs in each tool
-- What both cost as your list grows, and where the two prices cross over
-- How users, upkeep, AI and texts differ, so nothing surprises you later
+This comparison works through three sketches, from simple to detailed. It then compares price by list size, users, upkeep, AI writing and texts.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to type out the follow-up you have in mind and read the finished drafts today.
 
 ## Key takeaways
 
-- [ActiveCampaign](https://www.activecampaign.com/) gives you multi-step automation on its cheapest plan. With 1,000 contacts and a yearly bill, you'd pay $15 a month.
-- [Mailchimp](https://mailchimp.com/) Essentials limits your flow to four steps. For longer paths you'd want Standard, from $20 a month.
-- ActiveCampaign Starter costs you less up to about 5,000 contacts. By 10,000, Mailchimp Standard is cheaper.
-- You get one user each on ActiveCampaign's Starter and Plus. Mailchimp gives you three on Essentials and five on Standard.
-- If you'd like to show different text to different people in one email, that comes with Mailchimp Standard. In ActiveCampaign it's a Pro feature.
+- [ActiveCampaign](https://www.activecampaign.com/) includes multi-step automation on its cheapest plan, which costs $15 a month for 1,000 contacts, billed yearly.
+- [Mailchimp](https://mailchimp.com/) Essentials limits a flow to four steps, and waits are likely to count. Longer paths need Standard, from $20 a month.
+- ActiveCampaign Starter costs less up to about 5,000 contacts. By 10,000, Mailchimp Standard is cheaper.
+- ActiveCampaign includes one user on Starter and on Plus. Mailchimp includes three on Essentials and five on Standard.
+- Showing different text to different people in one email starts on Mailchimp Standard. In ActiveCampaign, it starts on Pro.
 
 ## Plans with automation
 
-You can run a follow-up on the first paid plan of either tool. How far it can go on that plan is where they part ways.
+Both tools can run a follow-up on their first paid plan. The difference is how long and how detailed it can be.
 
-Say someone sends your driving school an inquiry through your website. Here are three ways you could handle what comes next, from simple to detailed.
+The example throughout is a small driving school, and its details are illustrative. The owner teaches and writes the emails, and Marta runs the office. When someone sends an inquiry through the website, the school could follow up in three ways.
 
 **Sketch 1, a straight line:**
 
@@ -45,50 +35,61 @@ Say someone sends your driving school an inquiry through your website. Here are 
 2. Two days later, send lesson prices
 3. A week later, ask if they have any questions
 
-**Sketch 2, a path with forks.** It starts with the same welcome, and then the next email depends on what the person did:
+**Sketch 2, a path that branches.** It starts with the same welcome and prices. The next email depends on what the learner does:
 
-- If they clicked the prices, they get your booking link
-- If they didn't, they get a story from a nervous learner who passed
-- If they book, they leave this path and start another one about their first lesson
-
-:::figure nurture
-title: One inquiry, two possible next emails
-The learner who clicked your prices is nearly ready. The one who didn't might need some courage first.
+:::board
+title: Sketch 2: after the price email
+columns: If the learner… | The next message is…
+Clicks the prices | #Booking link
+Doesn't click | #Story from a nervous learner who passed
+Books a lesson | #Guide to the first lesson
+pop: flow | Booking ends this path | A new one starts for the first lesson
 :::
 
-**Sketch 3, a path that adapts to each person.** You'd have all of the above, plus one monthly email where learners see theory tips, parents see payment options and past students see your refresher course.
+**Sketch 3, a path that adapts to each reader.** It includes everything in Sketch 2, plus one monthly email with different sections. Learners see theory tips, parents see payment options, and past students see the refresher course.
 
-So what's the smallest plan that can run each sketch for you? These prices are for 2,500 contacts:
+These are the smallest plans that can run each sketch with 2,500 contacts:
 
 | | ActiveCampaign, billed yearly | Mailchimp, billed monthly |
 |---|---|---|
-| Sketch 1 | Starter, $39 | Essentials, $45 |
+| Sketch 1 | Starter, $39 | Standard, $60 |
 | Sketch 2 | Starter, $39 | Standard, $60 |
 | Sketch 3 | Pro, $149 | Standard, $60 |
 
-The last row may surprise you. ActiveCampaign is known for detailed automation, and it does go deeper. Yet the feature you need for Sketch 3 (ActiveCampaign calls it conditional content, and Mailchimp calls it dynamic content) sits two plans higher there.
+The first row needs an explanation, because Mailchimp Essentials costs less, at $45. Its flows stop at four steps. [Mailchimp's help center](https://mailchimp.com/help/about-customer-journeys/) describes a step as a rule or an action that follows the trigger, and it lists time delays as rules. Counted that way, three emails become five steps:
 
-If that's the one thing you're after, Mailchimp gets you to it for less.
+:::board
+title: Sketch 1, counted in steps
+columns: Step | What happens | Fits Essentials?
+1 | Welcome email | +Yes
+2 | Wait 2 days | +Yes
+3 | Lesson prices | +Yes
+4 | Wait 1 week | +Yes
+5 | Any questions? | -Over the limit
+pop: cal | The waits use two steps | Two emails and one wait would fit
+:::
 
-***Pro tip:** If you're leaning toward Mailchimp Essentials, it's worth sketching your whole path before you decide. A welcome, two reminders and a last call already fill all four steps, and a fifth email would mean moving to Standard.*
+The third row favors Mailchimp too. ActiveCampaign goes deeper on automation, but the feature behind Sketch 3 sits two plans higher there. ActiveCampaign calls it conditional content, and Mailchimp calls it dynamic content.
 
-Whichever sketch you're drawn to, the emails inside it can stay short. Here's what your nervous learner might open on day three:
+***Pro tip:** If you are leaning toward Mailchimp Essentials, build your whole path in the trial before you pay. You will see at once whether it fits within four steps.*
+
+Whichever sketch you choose, keep the emails short. This one is for the learner who didn't click the prices:
 
 :::email
 from: Your driving school
-subject: Marcus stalled eleven times on day one
-Hi Ellie, a lot of people tell us they're scared of the first lesson. Marcus was too.
-He spent his first hour in an empty parking lot, and nobody honked at him once. He passed in June.
-button: See the first lesson, minute by minute
+subject: What happens in a first driving lesson
+Hi Ellie, many new learners tell us they are nervous about the first lesson. Marcus was too.
+He spent his first hour in an empty parking lot, practicing starts and stops with no other cars around. He passed in June.
+button: See the first lesson, step by step
 :::
 
-It's one small story with one button, and you'd only have to write it once.
+It has one story and one button, and it only has to be written once.
 
 ## ActiveCampaign vs Mailchimp pricing
 
-ActiveCampaign is cheaper for you while your list is small, and Mailchimp is cheaper once it's large.
+ActiveCampaign is cheaper for small lists, and Mailchimp is cheaper for large ones.
 
-To keep it fair, we've matched ActiveCampaign Starter with Mailchimp Standard, because those are the first plans in each tool with proper multi-step automation. We read the prices on activecampaign.com and mailchimp.com on December 22, 2026. ActiveCampaign's page only shows you prices for yearly billing, so its month-to-month price will differ.
+The chart compares ActiveCampaign Starter with Mailchimp Standard, the first plans in each tool that can run a long multi-step automation. The prices were read on activecampaign.com and mailchimp.com on December 22, 2026. ActiveCampaign's page shows prices for yearly billing only, so its month-to-month price will differ.
 
 :::chart
 title: The first plan with multi-step automation, by number of contacts
@@ -103,172 +104,186 @@ series: ActiveCampaign Starter, billed yearly | Mailchimp Standard, billed month
 50,000: | 450
 :::
 
-You can see the two swap places somewhere between 5,000 and 10,000 contacts. And if you're planning on a very long list, you should know that Starter isn't sold above 25,000.
+The two prices cross somewhere between 5,000 and 10,000 contacts. ActiveCampaign doesn't sell Starter above 25,000, so a longer list needs a higher plan.
 
-You'll want to keep the billing in mind as you read those bars. At 5,000 contacts, $79 a month means you're agreeing to $948 for the year. With Mailchimp you can leave after any month, and if you're not sure you'll stick with it, that freedom is worth something to you too.
+Consider the billing terms along with the price. At 5,000 contacts, $79 a month on ActiveCampaign means agreeing to $948 for the year. Mailchimp bills monthly, so you can leave sooner if it doesn't suit you.
 
-ActiveCampaign does soften the risk for you in two ways:
+ActiveCampaign reduces that risk in two ways:
 
 - A 14-day trial without a card
 - A 30-day money-back guarantee after you buy
 
-Your driving school has 2,500 past and present learners, so Starter would save you $21 a month on Mailchimp Standard. That's real money when you're small, as long as one login is enough for you. (More on that next.)
+The driving school has 2,500 past and present learners. Starter would save it $21 a month compared with Mailchimp Standard, as long as one login is enough. The next section covers that limit.
 
-You'll find the current numbers on [ActiveCampaign's pricing page](https://www.activecampaign.com/pricing) and [Mailchimp's pricing page](https://mailchimp.com/pricing/marketing/). If you'd like the full picture, we've also put [every ActiveCampaign plan and size](/blog/activecampaign-pricing) in one place.
+Current prices are on [ActiveCampaign's pricing page](https://www.activecampaign.com/pricing) and [Mailchimp's pricing page](https://mailchimp.com/pricing/marketing/). Our [ActiveCampaign pricing guide](/blog/activecampaign-pricing) covers every plan and size.
 
 ## Number of users
 
-Mailchimp is the easier one to share. You'd be forgiven for missing this, because it's in the small print of the plan cards:
+Mailchimp is easier to share. The number of users is listed in the details of each plan, so it is simple to overlook:
 
-- **ActiveCampaign** includes a single user on Starter and on Plus. Pro has room for three of you, and it costs $205 a month for 5,000 contacts.
-- **Mailchimp** has three users on Essentials and five on Standard.
+- **ActiveCampaign** includes one user on Starter and on Plus. Pro includes three, and it costs $205 a month for 5,000 contacts.
+- **Mailchimp** includes three users on Essentials and five on Standard.
 
-Picture your driving school again. You write the emails, and Marta in the office checks the replies while you're out in the car with a learner. That's two logins.
+The driving school needs two logins. The owner writes the emails, and Marta checks the replies while the owner is teaching. At 2,500 contacts, its options are:
 
-:::photo two-women-red-laptop
-note: users | Two of you, two logins | You write, Marta answers
+:::board
+title: Two logins with 2,500 contacts
+columns: Plan | Price a month | Users | Enough?
+ActiveCampaign Starter | $39 | 1 | -One short
+ActiveCampaign Pro | $149 | 3 | +Yes
+Mailchimp Essentials | $45 | 3 | +Yes
+Mailchimp Standard | $60 | 5 | +Yes
+pop: users | One extra login | It means moving up two plans in ActiveCampaign
 :::
 
-On ActiveCampaign, you'd have to pay for an extra user or move up two plans. Mailchimp covers you both at its lowest price.
-
-If you work alone, none of this matters to you, and Starter is a lovely deal.
+You can also ask ActiveCampaign what an extra user costs, because its pricing page doesn't say. If you work alone, this limit doesn't affect you, and Starter is excellent value.
 
 [![ActiveCampaign's homepage](/assets/blog/tools/activecampaign.webp)](https://www.activecampaign.com/)
 
 ## How easy they are to manage
 
-You'll spend less time looking after Mailchimp, mostly because there's less of it. Automations are a bit like a garden: the more you plant, the more there is to weed.
+Mailchimp takes less time to look after, mostly because there is less to maintain. Every branch you add in ActiveCampaign is one more path to check.
 
-If your path has six forks, you'll need to be the one who notices when:
+Someone has to notice when:
 
 - A link breaks
 - A price changes
 - Two paths email the same person on the same day
 
-The price is the one that tends to catch people. Your lessons go up in January, you update your website, and one forgotten email keeps the old number. Then you get a message like this:
+Price changes cause the most trouble. Suppose the driving school raises its lesson prices in January and updates the website. One email still shows the old figure, and a learner finds it first:
 
 :::chat
 Ellie: Hi, your email has one price for ten lessons and your website has another. Which one is right?
-You: The website, sorry. That email needed an update and I missed it.
-Ellie: No problem. Is it okay if I book at the email price?
-You: This time, yes. That one's on me.
+You: The website is right. I'm sorry, that email should have been updated.
+Ellie: Can I still book at the email price?
+You: Yes, we'll honor it for you. I'll correct the email today.
 :::
 
-ActiveCampaign gives you a lot of help with upkeep. Its AI can build campaigns and automations from your request, and that core help carries on even when your monthly AI credits run out. You'd still have to decide what should happen, and check that it does.
+A short review whenever prices change would have caught it. List each automated email, note what it mentions, and check it:
 
-Mailchimp has fewer moving parts, and you may find that's a relief. You pick a template, write three emails, turn the flow on and look at it again next season. The Standard plan includes ready-made flows and an onboarding session, so you won't be starting from a blank page.
+:::board
+title: January price check
+columns: Email | What it mentions | Status
+Welcome | Link to the price page | +Fine
+Lesson prices | Last year's price | -Update
+First lesson guide | Meeting point | +Fine
+Refresher offer | Ends December 31 | -Turn off
+pop: pen | Two emails to fix | Both had a price or a date in the text
+:::
 
-A fair question to ask yourself is who'll own this in six months. If your honest answer is "nobody, really," you'll be happier with the simple one, and there's no shame in that.
+ActiveCampaign helps with some of this work. Its AI can build campaigns and automations from a request, and those core tools keep working when your monthly AI credits run out. You still decide what should happen and check that it does.
 
-***Pro tip:** You'll save yourself work if prices and dates live in as few emails as possible, with a link to a page on your website for the rest. When your lesson prices change, you update one page and leave your automations alone.*
+Mailchimp has fewer parts to check. You choose a template, write the emails, turn the flow on and review it next season. The Standard plan includes ready-made flows and an onboarding session.
+
+Before you choose, name the person who will look after your automations in six months. If nobody comes to mind, choose the simpler tool.
+
+***Pro tip:** Keep prices and dates on one page of your website, and link to it from your emails. When lesson prices change, you update that page and leave the automations alone.*
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to describe your welcome email in one sentence and change what you don't like.
 
 ## ActiveCampaign vs Mailchimp features
 
-Once you've settled price and users, three features tend to decide it. You'll pay less for AI writing in Mailchimp, and you can do more with texts and sales in ActiveCampaign.
+After price and users, three features tend to decide the choice. AI writing costs less in Mailchimp, while texts and sales tracking go further in ActiveCampaign.
 
 ### 1. AI writing costs less on Mailchimp
 
-ActiveCampaign's Starter doesn't include AI for writing your text or making images. You get that with Plus, at $95 a month for 2,500 contacts.
+ActiveCampaign Starter doesn't include AI for writing text or making images. Both come with Plus, which costs $95 a month for 2,500 contacts.
 
-Mailchimp has it on Standard for $60 at the same size, and leaves it out of Essentials. So if a blank page is your biggest hurdle, those are the two plans you'd compare, and you can set the cheaper ones aside.
+Mailchimp includes AI writing on Standard, which costs $60 at the same size. Essentials doesn't have it. If you need help with drafts, compare those two plans and ignore the cheaper ones.
 
 ### 2. Text messages fit more closely into ActiveCampaign
 
-ActiveCampaign adds texts and WhatsApp from Plus, so you can mix them with email on one path. For your driving school, that could mean an email with the lesson plan, and then a text the evening before, so nobody forgets you're coming:
+ActiveCampaign adds texts and WhatsApp from Plus, and one automation can combine them with email. For the driving school, email can carry the detail and a text can carry the reminder:
 
 :::week
-title: Ellie's lesson week, by email and text
+title: Ellie's lesson week
 Mon | mail | What you'll practice on Thursday | 9:00 am
-Wed | chat | Text: See you tomorrow at 4 | 6:00 pm
-Thu | flag | The lesson | 4:00 pm
-Fri | mail | How it went, and what's next | 10:00 am
+Wed | chat | Text: Your lesson is tomorrow at 4 pm | 6:00 pm
+Thu | flag | Driving lesson | 4:00 pm
+Fri | mail | Your progress and the next lesson | 10:00 am
 :::
 
-In Mailchimp, texts are something you add to a paid plan, and only certain countries are covered, so you'd want to look for yours first. We didn't see WhatsApp on its plan page.
+In Mailchimp, texts are an extra on paid plans and cover only certain countries, so check yours first. We didn't see WhatsApp on its plan page.
 
 ### 3. Only ActiveCampaign tracks sales
 
-You can extend ActiveCampaign with deal pipelines, which show you how close each person is to buying. They're a paid extra from the Plus plan up.
+ActiveCampaign offers deal pipelines, which show how close each person is to buying. They are a paid extra from the Plus plan up.
 
-If your follow-ups end with you picking up the phone, this could save you a separate tool. Mailchimp doesn't offer anything like it on the pages we read.
+If your follow-ups end with a phone call, pipelines could save you a separate tool. We found nothing similar in Mailchimp on the pages we read.
 
 [![Mailchimp's homepage, where its automation flows are introduced](/assets/blog/tools/mailchimp.webp)](https://mailchimp.com/)
 
 ## Which should you choose, ActiveCampaign or Mailchimp?
 
-You can let your sketch and the number of logins decide. See which line sounds most like you:
+Let your sketch and the number of logins decide:
 
-- **You run the business alone and love building systems:** ActiveCampaign Starter, while your list is under 5,000.
-- **You send a monthly update and one welcome series:** Mailchimp Essentials.
-- **Two to five of you share the work:** Mailchimp Standard.
-- **You've drawn Sketch 3 and your list is worth fine-tuning:** Both Mailchimp Standard and ActiveCampaign Pro deserve a trial from you. Pro also picks the best time to email each person.
-- **You already have a dozen automations running in ActiveCampaign:** You're better off staying. Rebuilding them would cost you more than you'd save.
+- **You work alone and want detailed automations:** ActiveCampaign Starter, while your list is under 5,000.
+- **You send a monthly update and a welcome of one or two emails:** Mailchimp Essentials.
+- **Two to five people share the work:** Mailchimp Standard.
+- **You need Sketch 3 and have a list worth fine-tuning:** try both Mailchimp Standard and ActiveCampaign Pro. Pro also picks the best time to email each person.
+- **You already run a dozen automations in ActiveCampaign:** stay. Rebuilding them would cost more than you would save.
 
-Your driving school lands on the third line. Sketch 2 would run on ActiveCampaign Starter for less, but you and Marta both need to get in, so Mailchimp Standard at $60 is the simpler fit for you.
+The driving school matches the third line. Sketch 2 would run on ActiveCampaign Starter for less, but the owner and Marta both need to log in. Mailchimp Standard at $60 is the better fit.
 
 ## Claritia as an alternative to ActiveCampaign and Mailchimp
 
-[Claritia](/) is an agentic marketing platform, which means its AI drafts your emails, social posts, forms and campaigns and you approve them. It's our own product, so please weigh this part with that in mind. It's worth a look if you'd sooner describe a follow-up than draw one.
+[Claritia](/) is an agentic marketing platform: its AI drafts emails, social posts, forms and campaigns, and you approve them. It is our own product, so weigh this section with that in mind. It suits people who would rather describe a follow-up than draw one.
 
-Some people enjoy joining boxes with arrows. If you don't, a sentence will do: "When someone asks about lessons, send prices, wait two days, and nudge them if they haven't opened it." You get the steps and the emails as drafts, and you read each one before it's switched on.
+A sentence is enough to start: "When someone asks about lessons, send prices, wait two days, and send a reminder if they haven't opened it." Claritia returns the steps and the emails as drafts, and you read each one before you switch it on. This example is a follow-up for a report, with a different email for people who opened the first one:
 
 ![Claritia's email screen, where readers who opened get one email and everyone else gets another](/assets/blog/ui/ui-app-email.webp)
 
-It'll handle your first two sketches well. For long, finely tuned paths with predictive timing, ActiveCampaign is the stronger tool, and Claritia has no pipelines of its own.
+Claritia handles the first two sketches well. For long, finely tuned paths with predictive timing, ActiveCampaign is stronger. Claritia also has no sales pipelines.
 
-Where it helps you most is with everything around the follow-up:
+It helps most with the work around the follow-up:
 
 - The inquiry form that starts it
-- The posts that bring people to your form
-- A [campaign calendar](/platform/campaigns) that shows you all of it
+- The posts that bring people to the form
+- A [campaign calendar](/platform/campaigns) that shows every piece
 
-A finished path reads from top to bottom, a bit like your own sketch would. This one belongs to a coffee roaster:
+For the driving school, the form could answer the most common question, which is the price. Our [driving lesson price form](/templates/education-driving-school-calculator) works out the cost from the number and length of lessons, using your own prices:
 
-:::window welcome
+:::form
+title: What will your lessons cost?
+text: Choose your lessons and see the price before you book.
+Number of lessons | 5 / *10* / 20
+Lesson length | *1 hour* / 90 minutes / 2 hours
+Your email | ellie@example.com
+button: See my price
 :::
 
-What you pay follows the emails you send. With 10,000 people on your list and four emails a month, you'd pay $79, and you and Marta can both log in at no extra cost.
-
-:::banner drawing
-title: Do your learners always ask about the price first?
-text: This form works out the cost from the number and length of lessons. You can put in your own prices.
-button: Open the lesson price form
-link: /templates/education-driving-school-calculator
-show: build
-:::
+Claritia charges by emails sent. With 10,000 contacts and four emails a month to everyone, it costs $79 a month. Teammates are unlimited, so the owner and Marta can both log in.
 
 ## FAQs about ActiveCampaign vs Mailchimp
 
 ### Is ActiveCampaign better than Mailchimp for automation?
 
-Yes, if you want branching paths on a small list. You get multi-step automation on its cheapest plan, while Mailchimp's cheapest one ends at four steps. If you mainly need one long welcome series, Mailchimp Standard will manage it for you.
+Yes, if you want branching paths on a small list. Its cheapest plan includes multi-step automation, while Mailchimp's cheapest paid plan stops at four steps. For one long welcome series, Mailchimp Standard is enough.
 
 ### Is ActiveCampaign harder to learn than Mailchimp?
 
-Usually, yes, because there's more for you to learn. ActiveCampaign offers you video tutorials, workshops and free help with moving your contacts. You'll probably want a couple of quiet afternoons before anything goes live.
+Usually, yes, because it has more features. ActiveCampaign offers video tutorials, workshops and free help with moving your contacts. Plan a couple of afternoons to learn it before anything goes live.
 
 ### Does ActiveCampaign have a free plan?
 
-No, you only get the 14-day trial. Mailchimp's free plan holds 250 contacts and sends 500 emails a month. If you try one of its paid plans, you'll be asked for payment details up front.
+No, only a 14-day trial. Mailchimp's free plan holds 250 contacts and sends 500 emails a month. A trial of its paid plans asks for payment details.
 
 ### Can I move from Mailchimp to ActiveCampaign?
 
-Yes, and ActiveCampaign will move your contacts for free. You'd have to rebuild your flows by hand, so it's a good moment to bring over the ones that still earn their keep and let the old ones rest.
+Yes, and ActiveCampaign will move your contacts for free. You have to rebuild your flows by hand, so bring over only the ones that still produce results.
 
 ### Which is better for a small business, ActiveCampaign or Mailchimp?
 
-It depends on who'll look after it. If you'll build and maintain automations, ActiveCampaign gives you more for a low starting price. If marketing is one of ten jobs you do each week, Mailchimp's lighter setup is likely to last you longer.
+It depends on who will maintain it. If someone will build and check automations, ActiveCampaign offers more for a low starting price. If marketing is one of many jobs you do each week, Mailchimp's lighter setup is easier to keep going.
 
 ## Get started with Claritia
 
-The best tool here is the one that can run your real follow-up without wearing you out.
+The best tool is the one that can run your real follow-up and that someone will maintain.
 
-You could draw your sketch today, on the back of an envelope if that's what's nearby, and count the forks. With none or one, simple is fine for you. With three or more, ActiveCampaign's trial deserves an afternoon of your time.
+Draw your sketch today and count the branches. With none or one, a simple tool is enough. With three or more, give ActiveCampaign's trial an afternoon.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** and turn that same sketch into drafted emails by typing it out.
 
-If your sketch is mostly about what people buy in your online store, you may want to see [how Klaviyo compares](/blog/klaviyo-vs-mailchimp) as well.
+If your follow-ups depend on what people buy in your online store, read [how Klaviyo compares with Mailchimp](/blog/klaviyo-vs-mailchimp) as well.
 
-Whatever you choose, we'd launch the straight-line version first. A plain follow-up that's running today will help more people than a perfect one that's still on your envelope.
+Launch the straight-line version first. A basic follow-up that runs today is more useful than a detailed one that is still being planned.

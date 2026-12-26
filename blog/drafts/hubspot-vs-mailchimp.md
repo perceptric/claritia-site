@@ -7,40 +7,45 @@ logos: /assets/logos/hubspot.svg, /assets/logos/mailchimp.svg
 date: 2027-01-20
 ---
 
-To choose between HubSpot and Mailchimp, start with how people buy from you. Do they talk to you first, or do they pay without a conversation?
+Choose HubSpot if your team follows up with leads one by one, because its email tools are built on a CRM. Choose Mailchimp if customers buy without talking to you, because you would otherwise pay for sales features you don't use.
 
-If someone on your team has to follow up with leads one by one, HubSpot is your tool, because its emails sit on top of a CRM. If people buy without ever talking to you, go with Mailchimp. You'd otherwise be paying for sales tools you won't open.
+A CRM (customer relationship manager) is a shared record of everyone you sell to: who they are, what was said and what happens next. That record is the main difference between the two products:
 
-A CRM (customer relationship manager) is a shared record of everyone you're selling to: who they are, what was said and what happens next. So here's what you're really comparing:
+- **[HubSpot Marketing Hub](https://www.hubspot.com/)** is marketing software built on HubSpot's own CRM, with email, forms, ads and reports. It suits companies where marketing and sales work with the same people.
+- **[Mailchimp](https://mailchimp.com/)** is an email marketing tool with automations and landing pages, plus texts as a paid extra. It suits businesses where a good email brings in the order.
 
-- **[HubSpot Marketing Hub](https://www.hubspot.com/)** is marketing software built on HubSpot's own CRM, with email, forms, ads and reports. It suits you if marketing and sales need to see the same people.
-- **[Mailchimp](https://mailchimp.com/)** is an email marketing tool with automations, landing pages and texts as an extra. It suits you if a good email is what brings your orders in.
-
-Whether you need a CRM settles most of this decision, and the number of people who'll log in settles much of the rest.
-
-**By the end of this comparison, you'll know:**
-
-- Whether your team needs a CRM at all, with a five-question check
-- Which tool costs less for your team size and contact count
-- How to use HubSpot's free tools with a separate email tool
+This comparison starts with a five-question check to see whether you need a CRM. It then covers price by team size, how each tool counts contacts, email features, and how to use the two together.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to draft your next campaign's emails and posts from one line, with every teammate included.
 
 ## Key takeaways
 
-- If there are one or two of you and 1,000 contacts, HubSpot Starter costs you less than Mailchimp Standard: $20 a seat against a flat $45.
-- From three people up, Mailchimp is your cheaper option, since Standard already includes five logins.
-- HubSpot only bills you for contacts you market to. Mailchimp bills you for everyone you store.
-- HubSpot saves A/B tests, social posting and unlimited automation for Professional. That plan is $890 a month when billed monthly, and onboarding is another $3,000, paid once.
-- You can also keep HubSpot's free CRM and send your campaigns from a different tool.
+- With one or two people and 1,000 contacts, HubSpot Starter costs less than Mailchimp Standard: $20 a seat against a flat $45.
+- From three people up, Mailchimp costs less, because Standard includes five logins.
+- HubSpot bills only for contacts you market to. Mailchimp bills for everyone you store.
+- A/B tests, social posting and unlimited automation require HubSpot Professional. It costs $890 a month billed monthly, plus a one-time $3,000 for onboarding.
+- You can use HubSpot for sales records and send campaigns from another tool. HubSpot's free CRM covers two users and 1,000 contacts.
 
-We took these figures from [HubSpot's](https://www.hubspot.com/pricing/marketing) and [Mailchimp's](https://mailchimp.com/pricing/marketing/) own pages on December 22, 2026. HubSpot had a Starter sale for new customers that day, and we've left it out so you can plan with the normal price.
+These figures come from [HubSpot's](https://www.hubspot.com/pricing/marketing) and [Mailchimp's](https://mailchimp.com/pricing/marketing/) own pages, read on December 22, 2026. HubSpot had a Starter sale for new customers that day. We use the normal price, so your budget still works when the sale ends.
 
 ## Do you need a CRM like HubSpot or an email tool like Mailchimp?
 
-You need a CRM if sales get lost between your conversations. You need an email tool if your job is mostly to keep a crowd of people informed and interested.
+You need a CRM if sales get lost between conversations. You need an email tool if your main job is to keep a large group of people informed and interested.
 
-It's not always easy to tell from the inside, so try answering these with last month in mind (and be honest, nobody's looking):
+A CRM is easiest to understand with real work in it. The example here is an office-cleaning company with one salesperson and three marketers, and its details are illustrative. Its open quotes would look like this:
+
+:::board
+title: Open quotes this week
+columns: Client | Stage | Next step
+Harbor Dental | #Site visit | +Thursday at 10:00
+Alder Law | #Quote sent | ~Call back Friday
+Northside Offices | #New request | -No reply for 9 days
+pop: bell | Northside asked for a site visit | Nobody has called back yet
+:::
+
+Without a shared record, the third request stays in one person's inbox until the client hires someone else.
+
+To see which side you are on, answer these questions about the last month:
 
 1. Did a lead go cold because nobody remembered to call back?
 2. Do two or more of you talk to the same customer?
@@ -48,40 +53,32 @@ It's not always easy to tell from the inside, so try answering these with last m
 4. Would you like to know which email a customer read before they bought?
 5. Do you send quotes or proposals?
 
-**Three or more yeses** point you to HubSpot, or at least to its free tools. You have a sales process, and it'll go better when it's written down somewhere.
+**Three or more yeses** point to HubSpot, or at least to its free tools. You have a sales process, and it should be written down where everyone can see it.
 
-**Two or fewer** point you to Mailchimp or another marketing tool. If you run a cafe, a dance school or a newsletter, you don't have "deals" to track, and an empty pipeline gets depressing to look at.
+**Two or fewer** point to Mailchimp or another marketing tool. A cafe, a dance school or a newsletter has no deals to track, so a sales pipeline would sit empty.
 
-Let's try it on an office-cleaning company with one salesperson and three people doing marketing. (It's made up, and it's a useful test for you because it needs a bit of both.)
-
-A building manager asks for a quote and wants a site visit. Then a busy week comes along, and nobody calls back.
-
-:::photo conference-tables
-note: chat | "Could you come and see it?" | Asked nine days ago
-:::
-
-You've probably lost one like that yourself, and it stings. Run that single lead through the five questions, and you get three yeses already:
+The Northside request alone gives the cleaning company three yeses:
 
 :::score
-title: One lost lead, five questions
-It went cold, and nobody called back | +1
-Two of you talk to the same customer | +0
-It takes more than one conversation | +1
-You'd like to know which email they read | +0
-You send a quote | +1
-verdict: Three yeses: open HubSpot's free tools
+title: One lost request, five questions
+It went cold because nobody called back | +1
+Two people talk to the same customer | +0
+The sale takes more than one conversation | +1
+Someone wants to know which email they read | +0
+The company sends a quote | +1
+verdict: Three yeses: start with a CRM
 :::
 
-If your own score is a one or a two, you can relax. You'll save money, and there's one less system for you to keep tidy.
+If your own total is one or two, an email tool costs less and leaves you one less system to maintain.
 
 ## How much do HubSpot and Mailchimp cost?
 
-HubSpot Starter is cheaper if there are one or two of you, and Mailchimp Standard is cheaper from three. The order flips because they charge you for different things:
+HubSpot Starter is cheaper for one or two people, and Mailchimp Standard is cheaper from three. The order changes because the two tools charge for different things:
 
-- **HubSpot** charges Starter by the seat, meaning each person who gets paid access.
-- **Mailchimp** charges by the size of your list and gives you a set number of logins.
+- **HubSpot** charges for Starter by the seat, which means each person with paid access.
+- **Mailchimp** charges by the size of your list and includes a set number of logins.
 
-These are full monthly prices. With HubSpot, you get 1,000 marketing contacts and 5,000 emails. Mailchimp's price covers up to 1,500 contacts, 18,000 emails and five logins.
+The chart shows full monthly prices for a business with 1,000 contacts. HubSpot includes 1,000 marketing contacts and 5,000 emails. Mailchimp's price covers up to 1,500 contacts, 18,000 emails and five logins.
 
 :::chart
 title: Monthly cost with 1,000 contacts, by people on the team
@@ -94,57 +91,69 @@ series: HubSpot Starter | Mailchimp Standard
 5 people: 100 | 45
 :::
 
-If you and your partner run a business together, you'd pay HubSpot $40 and get a CRM with it, which is good value. If there are five of you, it's $100 for the same thing.
+For two people, HubSpot costs $40 with a CRM included, which is good value. For five people, the same plan costs $100.
 
-You'll want to look at the emails too. HubSpot Starter allows you five a month for each marketing contact, and Mailchimp Standard allows twelve. A weekly newsletter fits in both, but a weekly newsletter plus a welcome series could take you past five.
+Check the email limits as well. HubSpot Starter allows five emails a month for each marketing contact, and Mailchimp Standard allows twelve. A weekly newsletter fits both. A weekly newsletter plus a welcome series can exceed five.
 
-***Pro tip:** Before you count seats, it helps to separate the people who'll change things in HubSpot from the ones who only want to look. Then you can ask HubSpot which of them need a paid seat, because each one you leave out saves you $20 a month.*
+***Pro tip:** Separate the people who will edit things in HubSpot from those who only need to look. Then ask HubSpot which of them need a paid seat. Each one you leave out saves $20 a month.*
 
 ### What it costs to upgrade from HubSpot Starter to Professional
 
-Your first year of Professional comes to $12,600. That's $800 a month when you pay for the year, plus a one-time $3,000 for onboarding.
+The first year of Professional costs $12,600 when you pay for the year: $800 a month, plus the required onboarding.
 
 :::stats
-title: Your first year on HubSpot Professional
-$800 | a month, when you pay yearly
+title: The first year on HubSpot Professional, billed yearly
+$800 | a month
 $3,000 | once, for onboarding
 $12,600 | in total
 :::
 
-I know, that's quite a number to meet after a $20 plan. There's nothing between Starter and Professional, so you'll want to know about that step before you start. You'd usually reach it because you need one of these:
+There is no plan between Starter and Professional, so learn about this step before you begin. Teams usually reach it because they need one of these:
 
 - More than Starter's ten automated actions
-- A/B tests on your emails
+- A/B tests on emails
 - Social media posting from the same tool
 
-For comparison, Mailchimp Standard for 2,500 contacts costs you $720 over the same twelve months. These two plans do very different jobs, so please don't read that as a like-for-like race. It shows you what you'd be signing up for if your team outgrows Starter.
+For scale, Mailchimp Standard with 2,500 contacts costs $720 over the same twelve months. The two plans do very different jobs, so the figure is a guide to commitment more than a direct comparison. It shows what outgrowing Starter would cost.
 
 [![HubSpot's homepage](/assets/blog/tools/hubspot.webp)](https://www.hubspot.com/)
 
 ## How HubSpot and Mailchimp count contacts
 
-HubSpot lets you store people for free as long as you don't market to them. With Mailchimp, a name in your audience costs you the same whether you email it weekly or never.
+On HubSpot's paid plans, you can store people for free as long as you don't market to them. In Mailchimp, a contact in your audience costs the same whether you email it every week or never.
 
-That matters if your business has a long memory. Our cleaning company has 4,000 people in its records: old clients, building managers, suppliers and past quotes. Only 900 of them get the monthly email.
+This matters for any business with years of records. The cleaning company has 4,000 people on file, and only 900 of them get the monthly newsletter:
 
-- **In HubSpot** the other 3,100 can be marked as non-marketing contacts, and [those are free](https://knowledge.hubspot.com/account/understand-marketing-contacts-billing). The 900 fit inside Starter's 1,000.
-- **In Mailchimp** all 4,000 would count if you stored them there, which is $100 on Standard. If you uploaded only the 900, it'd be $45, and the other names would live in a spreadsheet.
+:::board
+title: 4,000 people on file
+columns: Group | People | HubSpot Starter | Mailchimp
+Newsletter readers | 900 | +Billed | +Billed
+Past clients | 1,400 | #Free | -Billed
+Old quotes | 1,200 | #Free | -Billed
+Suppliers | 500 | #Free | -Billed
+pop: users | 3,100 people get no email | Only Mailchimp charges for them
+:::
+
+The difference shows up in the bill:
+
+- **In HubSpot,** the other 3,100 are marked as non-marketing contacts, and [those are free](https://knowledge.hubspot.com/account/understand-marketing-contacts-billing). The 900 readers fit within Starter's 1,000.
+- **In Mailchimp,** all 4,000 count if you store them there, which costs $100 on Standard. Uploading only the 900 costs $45, and the other records have to live somewhere else.
 
 :::chart
-title: 4,000 people on file, 900 on the newsletter: your price each month
+title: Price a month with 4,000 people on file and 900 newsletter readers
 unit: $
 HubSpot Starter, one seat: 20
 Mailchimp Standard, only the 900: 45
 Mailchimp Standard, all 4,000: 100
 :::
 
-HubSpot's rule comes with a sharp edge, though. One marketing contact over your limit moves you to the next tier, and you stay there until your plan renews. You might not notice until the invoice does it for you.
+HubSpot's rule has a serious catch. One marketing contact over your limit moves you to the next tier, and you stay there until your plan renews.
 
-***Pro tip:** You can set a maximum number of marketing contacts in HubSpot's billing settings, and your first day is a good time for it. That way a big import is far less likely to change your bill by accident.*
+***Pro tip:** Set a maximum number of marketing contacts in HubSpot's billing settings on your first day. It helps prevent a large import from raising your bill.*
 
 ## Email marketing
 
-If you ignore the CRM and compare only the email tools, Mailchimp gives you more at the low end. You'll see it best in the rows on emails, automation and A/B tests.
+Leaving the CRM aside, Mailchimp gives you more email features at the low end. The largest gaps are in monthly emails, automation and A/B tests:
 
 | | HubSpot Free | HubSpot Starter | Mailchimp Standard |
 |---|---|---|---|
@@ -156,122 +165,132 @@ If you ignore the CRM and compare only the email tools, Mailchimp gives you more
 | Social posting | No | No | Not listed in the plan table |
 | Sales records and pipeline | Basic, free | Included | None that we found |
 
-HubSpot's strength shows up one step later, when your email meets a real person. Say a building manager calls the cleaning company about the spring offer. In HubSpot, whoever picks up can open the contact and see:
+HubSpot's advantage appears when a customer replies in person. Suppose a client calls the cleaning company about the spring offer. Whoever answers can open the contact and read the history:
 
-- The form that person filled in
-- The emails they got
-- What was said last time
-
-:::figure contact
-title: You pick up, and you already know the story
-The form, the emails and the last call sit on one card, so nobody has to ask "Sorry, who am I speaking to?"
+:::board
+title: Tomas Diaz, Alder Law
+columns: Date | What happened | Where
+March 2 | Asked for a quote | #Form
+March 4 | Two floors, evenings only | #Call note
+March 9 | Opened the spring offer | #Email
+Today | Calling about the offer | ~On the phone
+pop: chat | Two floors, evenings only | He doesn't have to explain it again
 :::
 
-With Mailchimp you'd see opens and clicks, then switch to another tool to find out whether any of you ever rang them.
+In Mailchimp, you would see opens and clicks. The call notes would be in another tool.
 
-Mailchimp, for its part, puts most of its effort into the email itself. You get more than 300 templates to choose from, a Free plan for up to 250 contacts, and texts as an extra on paid plans.
+Mailchimp puts its effort into the email itself. It offers more than 300 templates, a Free plan for up to 250 contacts, and texts as an extra on paid plans.
 
 [![Mailchimp's homepage, showing its email builder](/assets/blog/tools/mailchimp.webp)](https://mailchimp.com/)
 
+- **Choose HubSpot** when the person who answers the phone needs to know what marketing sent.
+- **Choose Mailchimp** when most replies are clicks and online orders.
+
 ## Can you use HubSpot and Mailchimp together?
 
-Yes, and you may find it's a sensible place to end up. HubSpot's free tools cover two users, which is often enough for you and one salesperson. Your campaigns then go out from a tool that's priced for marketing.
+Yes, and it is a sensible setup for small teams. HubSpot keeps the sales records, and a tool priced for marketing sends the campaigns.
 
-It works well for you when three things are true:
+HubSpot's free CRM covers two users and [1,000 contacts](https://www.hubspot.com/products/crm). If you have more records than that, one Starter seat costs $20 a month and stores the people you don't market to for free.
 
-- Your sales team is small and mostly needs a tidy list of who to call.
-- You don't need automations that react to a deal moving forward.
-- The two tools share contacts by themselves. You'll want to check how the connection works before you commit, because copying lists by hand gets old in about a week.
+The setup works well when three things are true:
 
-The weak spot is people who opt out. If someone unsubscribes in one tool and the other doesn't hear about it, they may get an email they asked you to stop. So it's the first thing you'd want to test, and your own address will do nicely:
+- Your sales team is small and mostly needs a clear list of who to call.
+- You don't need automations that react when a deal moves forward.
+- The two tools share contacts automatically. Check how the connection works before you commit, because copying lists by hand leads to mistakes.
+
+The weak point is opt-outs. If someone unsubscribes in one tool and the other doesn't receive the change, they may get an email they asked you to stop. Test this first, with your own address:
 
 :::steps
-title: A ten-minute test before you trust the connection
-mail | You unsubscribe yourself | From a real newsletter, in your email tool
-link | The connection passes it on | Give it a little while
-users | You look yourself up in HubSpot | It should say you've opted out
-check | You're safe to send | And nobody gets an email they said no to
+title: Test the connection before you rely on it
+mail | Unsubscribe your own address | From a real newsletter
+link | Wait for the sync | Check how long it should take
+users | Find yourself in HubSpot | The contact should say opted out
+check | Start sending | Only after the test passes
 :::
 
-If the third step doesn't work, you've found it with your own name and spared a customer. We've written more about this route in our list of [HubSpot alternatives](/blog/best-hubspot-alternatives).
+If the third step fails, fix the connection before you email customers. Our list of [HubSpot alternatives](/blog/best-hubspot-alternatives) covers other tools that work beside its CRM.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to see a whole campaign planned for you before you pay for another tool.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to see a whole campaign planned before you pay for another tool.
 
 ## Which should you choose, HubSpot or Mailchimp?
 
-You can go by who does the selling. If it's a person, lean toward HubSpot, and if it's your website, lean toward Mailchimp. Maybe you'll spot yourself in one of these four teams:
+Decide by who does the selling. If a person does, lean toward HubSpot. If your website does, lean toward Mailchimp. Four common cases:
 
-- **A two-person consultancy that sends proposals:** HubSpot Starter. At $40 a month it's hard to beat.
-- **A swim school with 2,000 parents on its list:** Mailchimp. Parents sign up online, so there's nobody for you to chase.
-- **An office-cleaning company with one salesperson and three people doing marketing:** HubSpot's free tools for sales, with a separate tool for campaigns.
-- **A software company with a sales team of six and a long sales cycle:** HubSpot Professional, once the leads it brings you can cover the cost.
+- **A two-person consultancy that sends proposals:** HubSpot Starter. At $40 a month with a CRM, it is hard to beat.
+- **A swim school with 2,000 parents on its list:** Mailchimp. Parents sign up online, so there are no leads to chase.
+- **An office-cleaning company with one salesperson and three marketers:** one HubSpot Starter seat for sales, and a separate tool for campaigns.
+- **A software company with six salespeople and a long sales cycle:** HubSpot Professional, once the leads it brings in cover the cost. The plan includes three seats, so budget for the others.
 
-If you're torn, the smaller commitment is the kinder one to yourself. You can add a CRM to an email tool later, while a yearly Professional contract is hard to walk back from.
+If two options look equal, take the smaller commitment. You can add a CRM to an email tool later, while a yearly Professional contract can't be canceled partway through.
 
 ## Claritia as an alternative to HubSpot and Mailchimp
 
-[Claritia](/) is an agentic marketing platform: you describe a campaign in one line, and it plans and writes the emails, social posts and forms, then waits for your approval. It's our own product, and it suits you if sales is in good hands and it's the campaigns that never get finished.
+[Claritia](/) is an agentic marketing platform: you describe a campaign in one line, and it plans and drafts the emails, social posts and forms, then waits for your approval. It is our own product. It suits companies where sales is under control and campaigns are the work that doesn't get finished.
 
-It has no CRM, and that's on purpose. It does the campaign side, and from the Growth plan it keeps your contacts matched with HubSpot. If a job title changes in HubSpot, it changes in Claritia, and the other way round.
+Claritia has no CRM. From the Growth plan, it keeps contacts matched with HubSpot in both directions, so a new job title in one appears in the other:
 
 ![A contact shown in both HubSpot and Claritia with matching details](/assets/blog/ui/ui-email-crm-sync.webp)
 
-For that cleaning company, you could split the work like this:
+The cleaning company could divide the work like this:
 
-- **The free HubSpot tools** hold all 4,000 records.
-- **A quote form built in Claritia** adds each new lead to HubSpot and sends a thank-you right away.
-- **The spring deep-clean offer** starts as one line, and comes back as a plan with emails, posts and a form, all waiting for your approval.
+- **One HubSpot Starter seat** holds all 4,000 records for the salesperson.
+- **A quote form built in Claritia** adds each new lead to HubSpot and sends a thank-you email right away.
+- **The spring deep-clean offer** starts as one line in Claritia and comes back as a plan with emails, posts and a form.
 
-The first email in that plan might read something like this:
+Here is what that plan could contain, with each piece on its own day:
+
+:::week
+title: Spring deep-clean offer
+Mon | form | Quote form for a Saturday clean | On the website
+Tue | mail | Offer to 900 readers | 9:00
+Wed | linkedin | What a deep clean covers | 12:00
+Fri | mail | Reminder: 6 Saturdays left | 9:00
+pop: check | The marketers approve each piece | Then it goes out on its day
+:::
+
+Tuesday's email could read:
 
 :::email
 from: Your cleaning company
-subject: Your meeting room has seen some things this winter
+subject: Book a Saturday deep clean this spring
 photo: four-chairs
-Hi Tomas, coffee rings, muddy boots, that one birthday cake. We'll take care of it.
-Book a spring deep clean for a Saturday, and you'll walk into a fresh office on Monday.
+Hi Tomas, winter is hard on carpets, kitchens and entrances. A deep clean takes one Saturday, and your office is ready again on Monday morning.
+Tell us how many floors you have, and we'll send a price within a day.
 button: Get a price for your office
 :::
 
-You'd see it on a calendar next to everything else that's going out, each piece on its own day.
+Growth costs $49 a month with unlimited teammates and includes the [HubSpot connection](/integrations/hubspot). With one HubSpot Starter seat, the total is $69 a month. The free trial doesn't include the connection, so use those 30 days to judge the drafts.
 
-Growth is $49 a month with as many teammates as you want, and the [HubSpot connection](/integrations/hubspot) is part of it. When someone's details change on one side, they change on the other, so you never have to wonder which copy is right:
-
-:::window sync
-:::
-
-The free trial doesn't include that connection, so you'd use those 30 days to judge the drafts first.
-
-Claritia won't replace HubSpot's pipeline, lead scoring or ad tools for you. If you need those, HubSpot is the right home, and our [Claritia vs HubSpot page](/compare/hubspot) explains where each one stops.
+Claritia doesn't replace HubSpot's pipeline, lead scoring or ad tools. If you need those, choose HubSpot. Our [Claritia vs HubSpot page](/compare/hubspot) explains where each one stops.
 
 ## FAQs about HubSpot vs Mailchimp
 
 ### Is HubSpot better than Mailchimp?
 
-It's better for you if you sell through conversations, because marketing and sales share one record. For newsletters, offers and online sales, Mailchimp does the job with less setup and a smaller bill.
+It is better for selling through conversations, because marketing and sales share one record. For newsletters, offers and online sales, Mailchimp does the job with less setup and a smaller bill.
 
 ### Is HubSpot cheaper than Mailchimp?
 
-Yes, if there are one or two of you with up to 1,000 marketing contacts, since HubSpot Starter is $20 a seat each month. With three or more people Mailchimp Standard wins. It stays ahead by a wide margin once you'd need HubSpot Professional.
+Yes, for one or two people with up to 1,000 marketing contacts, because HubSpot Starter costs $20 a seat each month. From three people, Mailchimp Standard costs less. The gap becomes much wider if you need HubSpot Professional.
 
 ### Does Mailchimp have a CRM?
 
-Not a full one, as far as we could find. It keeps a profile for each contact with their activity, which is enough for you to choose who gets an email. We saw no sales pipeline or deal tracking on the pages we read, so you'd want a separate CRM if you need those.
+We found no full CRM. Mailchimp keeps a profile for each contact with their activity, which helps you choose who gets an email. The pages we read show no sales pipeline or deal tracking, so use a separate CRM if you need those.
 
 ### Can you send newsletters with HubSpot's free tools?
 
-Yes, to a small list. You get 2,000 emails a month, two users and one automated action, with HubSpot's branding on your emails. Mailchimp Free covers 250 contacts and 500 emails.
+Yes, to a small list. The free tools include 2,000 emails a month, two users and one automated action, with HubSpot's branding on your emails. Mailchimp Free covers 250 contacts and 500 emails.
 
 ### Can you cancel a HubSpot contract early?
 
-No, [the plan runs until its renewal date](https://knowledge.hubspot.com/account/how-do-i-cancel-my-hubspot-account), though you can turn off renewal at any time. You can't move down in the middle of a term either, so a monthly commitment on Starter is the safer start if you're unsure.
+No, [the plan runs until its renewal date](https://knowledge.hubspot.com/account/how-do-i-cancel-my-hubspot-account), though you can turn off renewal at any time. You can't move down in the middle of a term either, so a monthly commitment on Starter is the safer start.
 
 ## Get started with Claritia
 
-Your choice comes down to follow-up. HubSpot helps when people need a call back from you, and Mailchimp is enough when a good email does the selling.
+The choice comes down to follow-up. HubSpot helps when customers need a call back, and Mailchimp is enough when an email makes the sale.
 
-It's worth taking the five questions to whoever talks to your customers and answering them together. If you get three yeses, you could open HubSpot's free tools and add your ten warmest leads. You'll know within a week if the habit sticks.
+Go through the five questions with whoever talks to your customers. If you count three yeses, open HubSpot's free tools and add your ten most promising leads. After a week, you will know whether the team keeps the records up to date.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for a month if sales is under control and it's the campaigns that keep slipping.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for a month if sales is under control and campaigns are what keep slipping.
 
-If the yeses don't come, you're shopping for an email tool, and our [comparison of MailerLite and Mailchimp](/blog/mailerlite-vs-mailchimp) is a good next read. A CRM only helps when you and your team use it, so begin small and let it grow. You'll be glad you gave it a fair test first.
+If you count fewer than three, you need an email tool. Our [comparison of MailerLite and Mailchimp](/blog/mailerlite-vs-mailchimp) is a good next step.
