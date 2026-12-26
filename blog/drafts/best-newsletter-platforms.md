@@ -207,7 +207,7 @@ It's a hard one to justify if you work alone, since you'd be paying for the seat
 
 **Cons:**
 - Lite caps your sends at five times your list
-- No lasting free plan
+- No lasting free plan on its pricing page
 - Phone support only on Premier
 
 **Pricing (2,500 contacts, billed monthly):**
@@ -313,7 +313,7 @@ You can't compare the two groups with one number, so we did two. First, the busi
 
 At 2,500 readers, four issues use up all 10,000 emails on Claritia's Growth plan. A month with a fifth issue needs an extra pack, from $10. And if you only send twice a month, double every price in the third column. A tool you open twice a month had better be cheap or very pleasant.
 
-Now the paid newsletters. Say you charge $7 a month and have up to 1,000 subscribers in total, some of them paying. This is what the platform costs you, before card fees:
+Now the paid newsletters. Say you charge $7 a month and have up to 1,000 subscribers in total, some of them paying. This is what the platform costs you, before card fees, with beehiiv billed monthly and Ghost billed yearly:
 
 :::chart
 title: What the platform costs a month when readers pay you $7

@@ -1,64 +1,26 @@
 ---
 title: 7 Best AI Campaign Generators (2027)
-description: Compare 7 AI campaign generators by what you get back from one line, including dates, copy, pictures and scheduling. With a prompt and finished drafts to copy.
+description: Seven AI campaign generators compared by what you get back from one line, what's left for you to do, and the cost of one real campaign. With a prompt to copy.
 category: Campaigns
 kind: campaign
 date: 2027-07-13
 ---
 
-An AI campaign generator turns a short description into the parts of a campaign: the plan, the emails, the posts and sometimes the form or page behind them. Claritia and HubSpot's Campaign Agent build the whole set. Most others make one part of it well, such as emails, pictures or ad copy.
+"Lace up and join the movement."
 
-The result depends heavily on what you type. A vague request brings back a vague campaign, whichever tool you use.
+Somebody used to get paid for writing that. Now you can have it eleven seconds after typing "create a campaign for our new running group," along with nine more like it and a small rocket at the end of each.
 
-This guide shows how to turn a weak request into a strong one, what the drafts should look like and how to correct them. It then compares seven generators by what each one gives you back.
+And you still don't have a campaign. Nothing in there says what goes out on Tuesday, who hears first, where people sign up, or that it costs $85. You've got ten captions and the same empty calendar you had before lunch.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and see what comes back from a single sentence about your next campaign.
+So the question to ask about any AI campaign generator is what it hands back. Some give you the whole set: a plan with dates, the emails, the posts and the form behind them. Most make one part of it, and a few make that part very well.
 
-## Key takeaways
+We sorted seven of them that way, using the pricing and feature pages each company had up on December 22, 2026. We didn't run one prompt through all seven, but there's a prompt further down so you can. Claritia is ours. It's in the first group, and it doesn't do ads.
 
-- Ask any generator for dates as well as words. Captions without a schedule are only half a campaign.
-- Your prompt needs six facts: the offer, who it's for, the date, the price, the action and what to avoid.
-- For email campaigns alone, look at Mailmodo or GetResponse. For pictures and video, look at Predis.ai.
-- Every generator fills gaps with guesses, so check any detail you didn't give it.
-- First paid plans here run from $19 to $99 a month. HubSpot is the exception, at $890 plus setup.
+## What is an AI campaign generator?
 
-## How to write a prompt for an AI campaign generator
+An AI campaign generator is software that turns a short description into the pieces of a marketing campaign. The better ones start with a plan, so you see the order and the dates before anyone writes a word.
 
-A good prompt gives the generator facts it can't find or guess. Three minutes spent on them saves far more time in editing.
-
-The example in this guide is illustrative. An independent running shop wants 40 people in a paid training group. The owner's first request is one line:
-
-> Create a campaign for our new running group.
-
-The generator would return something cheerful and general. It doesn't know what the group is, when it starts or why anyone would pay for it. Compare the same request with the facts put back in:
-
-> Fill 40 places in our 10-week 10K training group. It starts Tuesday, September 7, at 6:30 pm from the shop and costs $85.
-> It's for people who can jog for 20 minutes and have never raced.
-> Tell our 5K group first, on August 10, then everyone else on August 12.
-> Every piece should lead to one sign-up form.
-> Sound like a coach who remembers being slow. Don't promise finish times, and don't call anyone "athletes."
-
-These five lines cover all six facts. Checked against the first request, the difference is clear:
-
-:::board
-title: What each request tells the generator
-columns: Fact | First request | Second request
-The offer | ~Only "running group" | +10-week 10K training
-Who it's for | -Missing | +Can jog 20 minutes
-The date | -Missing | +Tuesday, September 7
-The price | -Missing | +$85
-The action | -Missing | +Fill in one form
-What to avoid | -Missing | +Finish times, "athletes"
-pop: bell | Five gaps | Each one gets filled with a guess
-:::
-
-Do not leave out the last fact. Telling AI what to avoid removes most of the clichés before you have to edit them.
-
-***Pro tip:** Save the prompt in a document you can find again. When the spring group opens, you only need to change the dates and the price.*
-
-## What an AI campaign generator creates
-
-The first thing you should get back is a plan with dates, before any finished writing. For the running shop, a sensible one has five pieces over about three weeks:
+That order matters more than people expect. Here's a plan for a running shop we made up. It wants to fill 40 places in a paid 10K training group:
 
 :::week
 title: Fill the 10K training group
@@ -66,14 +28,274 @@ Aug 10 | mail | First places for the 5K group | 9:00
 Aug 12 | instagram | "I'm too slow for a group" | 12:00
 Aug 12 | mail | The invitation to everyone else | 17:00
 Aug 24 | mail | What if I miss a week? | 9:00
-Sep 3 | mail | Last places in the group | 9:00
+Aug 31 | mail | Last places in the group | 9:00
 :::
 
-Move or remove pieces at this stage, while a change still takes seconds. Then ask for the drafts. The three below are ours, written to show a good first version, and we left one mistake in on purpose.
+Five pieces in three weeks, and each has its own job. The people who finished the beginner group hear two days early. The late email answers the question everyone has and nobody asks. You can look at that for thirty seconds and say "move the last one," which is much harder to do with five finished emails in front of you.
 
-### 1. An email
+A generator can include any of these parts, and few include them all:
 
-This one goes to people who finished the shop's 5K group:
+- A plan with dates
+- Emails and social posts
+- Images, carousels or short videos
+- A landing page or sign-up form
+- The button that sends or posts it
+
+## Why do small businesses use one?
+
+Mostly because of the second email.
+
+The first one gets written. You're excited, it's new, and it goes out more or less on time. The reminder on day fourteen is where campaigns die, because by then you're running the thing you were advertising. A generator doesn't get bored, so the reminder gets written on the same afternoon as the announcement.
+
+It also gets rid of the blank page. It's far easier to be annoyed by a draft than to start one, and being annoyed is a perfectly good way to edit.
+
+There's a catch that comes with every tool here, ours included. What you don't tell it, it makes up. You leave out the meeting point, and it decides on the park. It'll sound very sure about the park.
+
+## The 7 best AI campaign generators in 2027
+
+### Quick match
+
+| What you want handed back | Start with |
+|---|---|
+| Emails, posts and a form, with dates | Claritia |
+| Emails, and a landing page to go with them | GetResponse |
+| Emails people can answer without leaving the inbox | Mailmodo |
+| Images, carousels and videos | Predis.ai |
+| Posts for a lot of networks | Ocoya |
+| Ad copy in several versions | Anyword |
+| Campaigns your sales team can follow up | HubSpot |
+
+### 1. Claritia
+
+[![Claritia's own homepage](/assets/blog/tools/claritia.webp)](/)
+
+**Best for:** getting all the parts of one campaign from one request
+
+[Claritia](/) is an agentic marketing platform, made by us, that plans a campaign before it writes it. You type a line, and it puts the pieces on a calendar. Move one, delete one, then let it draft the emails, the posts and the sign-up form in the tone it picked up from your website.
+
+For the running shop, that means the form asks how far you can jog, takes the $85, and says the same start date as the email. That sounds like a low bar. Try it with three separate tools and one change of date.
+
+[Campaigns](/platform/campaigns) can be saved as a template, so the spring group starts from the autumn one. An owner has to approve every piece. And if your campaign is mostly paid ads, blog articles or TikTok, it's the wrong tool: Claritia writes for email, forms, LinkedIn, Instagram, Facebook and X.
+
+**Pros:**
+- The plan comes first, with dates you can move
+- Emails, posts, forms and landing pages together
+- Finished campaigns become templates
+- Unlimited teammates
+
+**Cons:**
+- No ads, blog posts or TikTok
+- Taking payment in a form starts on Growth, so you can't try it in the trial
+- Costs more than you need for one email
+
+**[Pricing](/pricing) (billed monthly):**
+- Free trial: 30 days, without a card
+- Growth: $49, including 10,000 emails and 5 social accounts
+- Pro: $149, including 50,000 emails and 15 social accounts
+
+### 2. GetResponse
+
+[![GetResponse's homepage](/assets/blog/tools/getresponse.webp)](https://www.getresponse.com/)
+
+**Best for:** a small business whose campaigns are mostly email
+
+[GetResponse](https://www.getresponse.com/) is an email marketing tool that writes emails from a prompt and drafts a landing page to match. Its [AI campaign tool](https://www.getresponse.com/help/what-are-ai-campaigns.html) asks about your offer and makes a landing page, a welcome email and a newsletter. Forms and popups come with the first plan, too. For $19 a month that's a lot of campaign.
+
+Emails are unlimited on every plan, and I like that for a reason that has nothing to do with money. When each send costs something, you talk yourself out of the reminder. When it doesn't, you send it.
+
+It's an email tool first, so plan on making the social posts somewhere else. And Starter has one automation. If you'd like people who clicked to get a different email from people who didn't, count on Marketer at $59.
+
+**Pros:**
+- Unlimited emails on every plan
+- Landing pages and forms from $19
+- 14-day trial without a card
+- Half price for charities
+
+**Cons:**
+- One automation on Starter
+- Its page doesn't say if the AI gives you a plan with dates
+- Webinars and the website builder need the $69 plan
+
+**[Pricing](https://www.getresponse.com/pricing) (1,000 contacts, billed monthly):**
+- Starter: $19
+- Marketer: $59
+- Creator: $69
+
+### 3. Mailmodo
+
+[![Mailmodo's homepage](/assets/blog/tools/mailmodo.webp)](https://www.mailmodo.com/)
+
+**Best for:** campaigns where you need a quick answer from people
+
+[Mailmodo](https://www.mailmodo.com/) is an email marketing tool whose emails can hold a working form. Somebody opens the email, picks "20 to 30 minutes" as their longest run, and that's it. They never left the inbox, so they never got distracted on the way to your website.
+
+It has AI tools for templates, campaigns, segments and automations, and they come with every plan. That includes Lite, which is free for 500 contacts. If your list is small, this may be the best deal on the page.
+
+Then your list grows, and the mood changes. The next plan is $99 a month, and that's still for 500 contacts. For the same money you could have five GetResponse accounts and some change.
+
+**Pros:**
+- Forms inside the email itself
+- AI tools on the free plan
+- Free for 500 contacts, with no card
+
+**Cons:**
+- Jumps from $0 to $99
+- One team member on Lite
+- One automated journey at a time on Lite
+
+**[Pricing](https://www.mailmodo.com/pricing/) (500 contacts):**
+- Lite: free, with 2,000 sending credits
+- Pro: $99 a month, with 3,000 sending credits
+- Max: ask for a quote
+
+### 4. Predis.ai
+
+[![Predis.ai's homepage](/assets/blog/tools/predis.webp)](https://predis.ai/)
+
+**Best for:** campaigns where people have to see the thing
+
+[Predis.ai](https://predis.ai/) is an AI tool that makes ads, carousels and short videos from a description. It adds the caption and the hashtags as well. If you sell cakes, shoes or holiday lets, the picture *is* the campaign, and this is where I'd start.
+
+Look closely at the word "posting," though. Core, at $32, makes the content and leaves the posting to you. Auto posting begins on Rise at $79. Every image, video and edit also uses credits, so "make the background a bit warmer" isn't free the sixth time.
+
+The trial is three days and wants a card, which it charges when day three ends. Have your idea ready before you sign up, and put a reminder on your phone.
+
+**Pros:**
+- Images, carousels and videos in one tool
+- Captions and hashtags included
+- Can keep an eye on competitors
+
+**Cons:**
+- No auto posting on the $32 plan
+- Three-day trial, with a card
+- Edits use up credits
+
+**[Pricing](https://predis.ai/pricing/) (normal monthly price):**
+- Core: $32, for 1 brand
+- Rise: $79, for up to 4 brands
+- Enterprise+: $249
+
+### 5. Ocoya
+
+[![Ocoya's homepage](/assets/blog/tools/ocoya.webp)](https://www.ocoya.com/)
+
+**Best for:** putting one message in many places
+
+[Ocoya](https://www.ocoya.com/) is a social publishing tool with AI captions, a design studio and a scheduler. Its pricing has a nice bit of logic in it: publishing a post takes one credit, however many channels it goes to. So there's no penalty for remembering LinkedIn.
+
+Every plan lists Facebook, Instagram, X, LinkedIn, TikTok and YouTube Shorts. If you look after more than one brand, they can all share a plan.
+
+It won't help with the emails or the form, and its pricing page doesn't mention approvals. If your boss likes to see things first, you'll be sending screenshots.
+
+**Pros:**
+- One credit per post, on any number of channels
+- TikTok and YouTube Shorts from the first plan
+- Several brands on one plan
+- Unused credits last 12 months
+
+**Cons:**
+- Social only
+- No sign-off step that we could find
+- Seven-day trial needs a card
+
+**[Pricing](https://www.ocoya.com/pricing) (billed monthly):**
+- Starter: $29, with 5 channels
+- Team: $79, with 20 channels
+- Agency: $199, with 100 channels
+
+### 6. Anyword
+
+[![Anyword's homepage](/assets/blog/tools/anyword.webp)](https://www.anyword.com/)
+
+**Best for:** people about to spend real money on ads
+
+[Anyword](https://www.anyword.com/) is an AI copywriting tool that writes several versions of a text and predicts which one will do better. When every click costs you a dollar, a second opinion on the headline is cheap.
+
+Treat the score as advice from a well-read friend who has never met your customers. It can tell you that a line looks weak. It can't know that everyone in your town calls the park "the rec."
+
+You get words here, in 30+ languages, and the page doesn't say that it sends or posts any of them. So plan on copying and pasting, and on having another tool for the rest.
+
+**Pros:**
+- Several versions, each with a prediction
+- Unlimited words
+- 100+ templates and a Chrome extension
+
+**Cons:**
+- You take the copy somewhere else to use it
+- One seat and 50 predictions a month on Starter
+- Extra seats need the $99 plan
+
+**[Pricing](https://www.anyword.com/pricing) (billed monthly):**
+- Starter: $49
+- Data-Driven: $99, with 3 seats
+- Business: ask for a quote
+
+### 7. HubSpot
+
+[![HubSpot's homepage](/assets/blog/tools/hubspot.webp)](https://www.hubspot.com/)
+
+**Best for:** companies where every reply goes to a salesperson
+
+[HubSpot](https://www.hubspot.com/) is a marketing platform attached to a CRM. Email, forms, ads and social media are all in it, and so is the record of the person who filled in the form. When somebody answers your campaign, sales can see it.
+
+It has AI agents as well, and they run on monthly credits: 3,000 on Professional. We couldn't confirm what they give you back from a single line, so make that your first request in the demo. Bring your own line. Don't let them use theirs.
+
+For a running shop this would be like hiring a stadium for the 10K group. For a company with six salespeople and a long sales cycle, it's a normal thing to buy.
+
+**Pros:**
+- The campaign and the customer record in one place
+- Covers email, ads, forms and social
+- 2,000+ integrations
+
+**Cons:**
+- $3,000 of required onboarding on Professional
+- A yearly commitment on Professional
+- Social media and A/B tests aren't on Starter
+
+**[Pricing](https://www.hubspot.com/pricing/marketing) (billed monthly):**
+- Starter: $20 a seat
+- Professional: $890, plus $3,000 once
+- Enterprise: $3,600, plus $7,000 once
+
+## AI campaign generator comparison
+
+Back to the running shop. It has 480 people on its email list, and 60 of them finished the beginner group. The campaign is the five pieces from the plan above, plus a form that takes $85. That's 60 emails first and then three to everyone, so 1,500 in all.
+
+| Tool and plan | One month | What it makes for you | What's left to do |
+|---|---|---|---|
+| Mailmodo Lite | $0 | The four emails | The post, and checking how you'd take payment |
+| GetResponse Starter | $19 | The emails, a landing page | The post, and checking how you'd take payment |
+| Ocoya Starter | $29 | The post, on up to five channels | All the emails and the form |
+| Predis.ai Core | $32 | The picture and the caption | Posting it, the emails, the form |
+| Anyword Starter | $49 | Words for all of it | Design, sending, the form |
+| Claritia Growth | $49 | Emails, post, form and payment | A real photo, and your approval |
+| HubSpot Professional | $890, plus $3,000 | Tools for the emails, post and form | Finding a bigger running group |
+
+Mailmodo's free plan comes with 2,000 sending credits, so it should cover all four emails, though the page doesn't say whether the credits come back next month. I'd be wrong to hide that in a table. If you have a small list and one good evening, take it and write the Instagram post yourself.
+
+Is the $49 worth it? A full group brings in 40 × $85 = $3,400. The coaches cost $90 a session, so $900 for ten weeks, and $2,500 is left. The tool takes about 2% of that. If it gets one extra person to sign up, it has paid for itself, with $36 left for bananas.
+
+For a campaign that might bring in $200, skip all seven. Write one email and one post, and go home early.
+
+## How to choose an AI campaign generator
+
+Write one good request and give it to two tools. You can do it today, and it takes less time than reading another list.
+
+The request needs six facts: what you're offering, who it's for, when, how much, what people should do, and what to avoid. This is the shop's:
+
+:::copy A campaign prompt with all six facts
+Fill 40 places in our 10-week 10K training group. It starts Tuesday, September 7, at 6:30 pm from the shop and costs $85.
+
+It's for people who can jog for 20 minutes and have never raced.
+
+Tell our 5K group first, on August 10, then everyone else on August 12. Every piece should lead to one sign-up form.
+
+Sound like a coach who remembers being slow. Don't promise finish times, and don't call anyone an athlete.
+:::
+
+Don't drop the last line because it feels fussy. Telling AI what to avoid is the quickest way to get rid of the movement and the rocket.
+
+When the drafts come back, look at the dates first. Then read every sentence and ask, "Did I tell it that?" Try it on this one:
 
 :::email
 from: Your running shop
@@ -82,216 +304,34 @@ Hi Amara, remember the first week of the 5K group, when two minutes of running f
 We'll meet at the shop at 6:30 pm every week for ten weeks. If you can jog for 20 minutes now, you're ready. There are two pace groups, and a coach stays at the back of each one.
 It's $85, and there are 40 places. Everyone else hears about it on Thursday.
 button: Save my place
-pop: x | Two pace groups? | That wasn't in the prompt
 :::
 
-The email is specific, and it gives this reader a reason to be first. Now look at the pace groups. The prompt never mentioned them. The generator added a detail that sounded reasonable, and if it isn't true, 40 people will arrive expecting it.
+It's a good email. It's also wrong. Nobody said anything about two pace groups. The sentence sounds so reasonable that you'd probably approve it, and then 40 people turn up expecting to choose.
 
-This is the mistake to look for in every draft. Read each sentence and ask, "Did I tell it that?"
+So the real test is the correction. Write back: "There's one pace group, with a coach at the front and one at the back. Fix that everywhere." A good generator changes the email you're looking at and the other one that repeats it. A weaker one fixes the first and leaves you to find the second, usually in public.
 
-### 2. An Instagram post
+Keep the tool that needed fewer corrections, and keep the request. When the spring group opens, you'll change the dates and the price and be done before your coffee's cold.
 
-The post starts from a worry the shop hears often, which gives people a reason to stop scrolling:
-
-:::post instagram
-from: Your running shop
-when: Thursday at 12:00
-"I'm too slow for a running group." We hear this in the shop most weeks. If it's you, come and meet the other people who said it.
-Our 10K group runs on Tuesdays from September 7, for ten weeks. You'll need to be able to jog for 20 minutes. $85, 40 places, link in bio.
-:::
-
-Add a photo of last year's group instead of a stock picture. Readers are deciding whether they would fit in, and real faces answer that better than any caption.
-
-### 3. A sign-up form
-
-Every piece leads here, so the form has to repeat the facts and ask only what the coaches need:
-
-:::form
-title: Join the 10K training group
-text: Tuesdays at 6:30 pm from September 7, for ten weeks.
-Your name | Amara Cole
-Email | amara@example.com
-What's the longest you've run lately? | Under 20 minutes / *20 to 30* / Over 30
-Anything your coach should know? | An old ankle injury
-button: Pay $85 and save my place
-:::
-
-If someone picks "Under 20 minutes," a form with conditional logic can point them to the next 5K group. That keeps a beginner from paying for a class that is too hard.
-
-## How to fix an AI-generated campaign
-
-You rarely need to start again. Send short corrections that say what is wrong, what is true and where it applies. These four cover most first drafts:
-
-- **A wrong fact:** "There's one pace group. One coach runs at the front and one at the back. Correct that everywhere."
-- **A repeated message:** "The August 24 email repeats the first one. Make it answer the question 'What if I miss a week?'"
-- **A bad date:** "Move the last reminder from September 3 to August 31. People are away for the long weekend."
-- **The wrong tone:** "The post sounds like an ad. Write it the way we wrote the email."
-
-The word "everywhere" matters in the first one. The same mistake often appears in several pieces, and it's easy to correct only the one you're reading:
-
-:::board
-title: Where the pace groups appear
-columns: Piece | What it says | Status
-Email to the 5K group | Two pace groups | -Correct it
-Invitation to everyone | Choose your pace group | -Correct it
-instagram: Post | Nothing about pace | +Fine
-Sign-up form | Nothing about pace | +Fine
-pop: search | One guess, two emails | Ask for the change in both
-:::
-
-If your tool can remember corrections, save the facts there. You shouldn't have to explain the pace group again next season.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to get the plan, the drafts and the form from one request.
-
-## The best AI campaign generators compared
-
-We read each company's pricing and feature pages on December 22, 2026. "Not stated" means we couldn't find it there, so check during a trial.
-
-| Generator | Dated plan? | Words | Pictures and design | Sends or posts it? | First paid plan, monthly |
-|---|---|---|---|---|---|
-| [Claritia](/pricing) | Yes | Emails, posts, forms, pages | Emails and pages in your brand | Yes, once an owner approves | $49 |
-| [HubSpot](https://www.hubspot.com/pricing/marketing) | Yes | Posts, pages, blogs, email | Not stated for the agent | Yes | $890, plus $3,000 once |
-| [GetResponse](https://www.getresponse.com/pricing) | Not stated | Emails, landing pages | AI page layouts | Yes, emails | $19 for 1,000 contacts |
-| [Mailmodo](https://www.mailmodo.com/pricing/) | Has a planner for email | Emails | Email templates | Yes, emails | $99 for 500 contacts |
-| [Predis.ai](https://predis.ai/pricing/) | Has a calendar | Captions, hashtags, ads | Images, carousels, videos | From the $79 plan | $32 |
-| [Ocoya](https://www.ocoya.com/pricing) | Not stated | Captions and posts | Design studio | Yes, posts | $29 |
-| [Anyword](https://www.anyword.com/pricing) | Not stated | Ads, emails, pages, posts | Not stated | Not stated | $49 |
-
-HubSpot's cheaper Starter plan doesn't list the Campaign Agent, so the table shows Professional. The reviews below rely on each company's own pages. We haven't run the same prompt through all seven.
-
-## 1. Claritia
-
-[Claritia](/) is our own agentic marketing platform, so weigh this review with that in mind. It suits small teams that need the emails, posts and form for one campaign, made together.
-
-It puts the pieces on a calendar first, so you can move or remove any before the writing starts. Then it writes every piece, sign-up form included, in the tone it learned from your website. This is the plan it made for a restaurant's spring menu:
-
-![A spring menu campaign planned by Claritia, with nine pieces across five days](/assets/blog/ui/ui-campaigns-calendar.webp)
-
-An owner approves each piece before it is sent or published. You can save a finished campaign as a template and start the next one from it. [Our campaigns page](/platform/campaigns) shows the steps.
-
-**Price:** $49 a month, after a 30-day trial with no card. Taking a payment inside a form, as the running shop does, starts on this plan and isn't part of the trial.
-
-**Less suited to:** paid ads, blog articles, or posts for TikTok and YouTube. It covers LinkedIn, Instagram, X and Facebook.
-
-## 2. HubSpot Campaign Agent
-
-[HubSpot](https://www.hubspot.com/) is a marketing and sales platform built on its own CRM. Its Campaign Agent takes a single goal and plans a campaign around it, and a separate Content Agent creates the posts, blogs and landing pages.
-
-[![HubSpot's home page](/assets/blog/tools/hubspot.webp)](https://www.hubspot.com/)
-
-It suits companies with a sales team. The work sits beside your sales records, so salespeople can follow up with everyone who responds.
-
-**Price:** $890 a month for Professional, plus $3,000 once for onboarding.
-
-**Less suited to:** small budgets. Professional is a yearly commitment, and AI work uses a monthly allowance of 3,000 credits.
-
-## 3. GetResponse
-
-[GetResponse](https://www.getresponse.com/) is an email marketing tool that writes emails from a prompt and can draft a landing page to go with them. It suits a small business that runs its campaigns mostly by email.
-
-[![GetResponse's home page](/assets/blog/tools/getresponse.webp)](https://www.getresponse.com/)
-
-Every plan includes unlimited emails. The running shop could send all four of its campaign emails, and a weekly note to the group afterward, without the bill changing.
-
-**Price:** $19 a month for 1,000 contacts, with a 14-day trial.
-
-**Less suited to:** follow-ups with several branches, unless you move to Marketer at $59. Starter includes one automation.
-
-## 4. Mailmodo
-
-[Mailmodo](https://www.mailmodo.com/) is an email marketing tool that makes interactive emails, where someone can fill in a form without leaving their inbox. It suits campaigns that depend on a quick answer.
-
-[![Mailmodo's home page](/assets/blog/tools/mailmodo.webp)](https://www.mailmodo.com/)
-
-It lists separate AI tools for the plan, the campaign, the audience and the automation, and all of them come with the free Lite plan. For the running shop, people could pick their longest recent run inside the email itself.
-
-**Price:** free for 500 contacts, then $99 a month for Pro at the same size, with more of everything else.
-
-**Less suited to:** bigger lists on a small budget.
-
-## 5. Predis.ai
-
-[Predis.ai](https://predis.ai/) is an AI tool that makes images, carousels and short videos for ads and posts. You describe the idea, and it adds captions and hashtags. It is the strongest match here if your campaign depends on pictures.
-
-[![Predis.ai's home page](/assets/blog/tools/predis.webp)](https://predis.ai/)
-
-**Price:** $32 a month for Core. The three-day trial needs a card, so have your idea ready before you begin.
-
-**Less suited to:** automatic posting on the first plan. That starts on Rise, at $79 a month.
-
-## 6. Ocoya
-
-[Ocoya](https://www.ocoya.com/) is a social publishing tool that joins AI captions, a design studio and a scheduler. It suits teams that post the same campaign to many networks.
-
-[![Ocoya's home page](/assets/blog/tools/ocoya.webp)](https://www.ocoya.com/)
-
-One post costs a single credit, however many networks it goes to. Every plan includes TikTok and YouTube Shorts along with Facebook, Instagram, X and LinkedIn.
-
-**Price:** $29 a month for Starter, with five channels. The seven-day trial needs a card.
-
-**Less suited to:** teams that need a sign-off step, because its pricing page doesn't mention one.
-
-## 7. Anyword
-
-[Anyword](https://www.anyword.com/) is an AI copywriting tool that writes several versions of your text and predicts which may do better. It suits people who write ads and want a second opinion before spending on them.
-
-[![Anyword's home page](/assets/blog/tools/anyword.webp)](https://www.anyword.com/)
-
-Treat the predicted score as advice. Your own results will tell you more, once a campaign has run.
-
-**Price:** $49 a month for Starter, with one seat and 50 predictions a month.
-
-**Less suited to:** anyone who wants the campaign sent for them. The page describes creating copy, which you then take to another tool.
-
-## Is an AI campaign generator worth it?
-
-It is worth paying for when the campaign brings in many times the price of the tool. Work out what the campaign is worth before you choose.
-
-For the running shop, 40 places at $85 bring in $3,400. Its two coaches cost $60 an hour between them, and each session takes 90 minutes. That is $90 a week, or $900 over ten weeks:
-
-:::stats
-title: What a full training group is worth
-$3,400 | from 40 places at $85
-$900 | for two coaches over ten weeks
-$2,500 | left, before tax and tools
-:::
-
-At that size, a $49 tool takes about 2 percent of what's left. HubSpot Professional would take more than a third of it in the first month, before onboarding. A free assistant plus a couple of evenings of your own time is also a fair choice.
-
-For a campaign worth $200, keep it to one email and one post, and write them yourself.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** with your own six facts, and get a dated plan you can change before anything is written.
 
 ## FAQs about AI campaign generators
 
-### What is an AI campaign generator?
+### What's the best AI campaign generator?
 
-It's software that creates campaign pieces from a description. Some plan the dates and every channel, and others only write the copy or make the pictures.
+Claritia if you want the emails, posts and form together. GetResponse is better value if you only need email and a page, and Predis.ai is the one for pictures and video.
 
-### Is there a free AI marketing campaign generator?
+### Is there a free AI campaign generator?
 
-Yes. Mailmodo has a free plan for 500 contacts. You can also ask a free chat assistant for a plan and drafts, then send everything yourself. Claritia, GetResponse, Predis.ai, Ocoya and Anyword have free trials.
+Mailmodo is free for 500 contacts, AI tools included. You can also paste the prompt above into a free chat assistant and get a decent plan. You'd then do the sending, the design and the form yourself, which is most of the work.
 
-### What should you put in an AI campaign prompt?
+### Can AI plan the whole campaign for me?
 
-Say what you're offering, who it's for, when it happens, what it costs, what people should do next and what to avoid. A line about your tone helps too.
+It can suggest the pieces, the order and the dates. It can't know that the coach is away on the 24th. Give it the facts, then read the plan as if a new colleague had made it: hopeful, and a little suspicious.
 
-### Can AI generate a whole email campaign?
+### How long should a campaign be?
 
-Yes, including the subject lines, the emails and the timing. Read each one for made-up details before you approve it, especially names, prices and promises.
+For a class, an event or a small offer, five to eight pieces in three or four weeks is plenty. If you'd like to see how others space theirs, we've collected some [marketing campaign examples](/blog/marketing-campaign-examples).
 
-### How long should an AI-generated campaign be?
+### Is a campaign generator the same as an AI marketing agent?
 
-For a small event or offer, five to eight pieces over three or four weeks is usually enough. If you're short of ideas, look through these [marketing campaign examples](/blog/marketing-campaign-examples).
-
-### Is an AI campaign generator the same as an AI marketing agent?
-
-They overlap. A generator makes the pieces, while an agent may also check results and handle the next step. Our guide to [AI marketing agents](/blog/ai-marketing-agent) shows one at work.
-
-## Get started with Claritia
-
-A strong campaign starts with a specific request, and that request works in any tool on this page.
-
-Write your own version of the running shop's five lines, with the six facts in it. Try it in two generators and compare what comes back: the dates first, then the details you didn't supply.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** with those five lines, and start from a calendar you can edit.
-
-Keep the prompt when the campaign ends. It is the first draft of your next one.
+They overlap. A generator makes the pieces, and an agent may also look at the results and suggest what to do next. We follow one through a normal week in our guide to [AI marketing agents](/blog/ai-marketing-agent).

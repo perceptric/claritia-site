@@ -34,7 +34,7 @@ Like a good one, mostly. That's why it's easier to see with an example.
 
 Maple Street Opticians is a practice we made up. This is everything the assistant was told:
 
-> Free eye checks for children aged 4 to 12. Saturday, June 5, from 10 to 3. About 15 minutes each. 36 places, and people need to book.
+> Free eye checks for children aged 4 to 12. Saturday, June 5, from 10 to 3. About 15 minutes each, with Dr. Rao. 36 places, and people need to book.
 
 And here's what came back. We wrote it ourselves, using the kinds of mistakes AI tools make:
 
@@ -199,10 +199,14 @@ You need software once people start skipping the rule. These three will hold a s
 | Tool | Price a month | For Maple Street, with Facebook and Instagram |
 |---|---|---|
 | [Buffer Team](https://buffer.com/pricing) | $12 for each channel | $24, with everyone invited |
-| [Planable](https://planable.io/pricing/) | First 50 posts free, then $39 for each workspace | Free for about four months at three posts a week, then $39 |
+| [Planable](https://planable.io/pricing/) | First 50 posts free, then $39 for each workspace | Free for about two months at three posts a week, then $39 |
 | [CoSchedule Professional](https://coschedule.com/pricing) | $59 for 5 profiles and 2 people | $59, plus $29 for a third person, and it stops at three |
 
-Buffer is the cheap answer if you only have a couple of accounts. Planable is the better place to try the habit, since you can run the whole thing for months without paying, and it doesn't charge for people. I'd skip CoSchedule here. Maple Street has four people who'd need to look at something, and Professional has room for three.
+Buffer is the cheap answer if you only have a couple of accounts.
+
+Planable is the better place to try the habit, since you can run the whole thing for a couple of months without paying, and it doesn't charge for people. It [counts one post for each network](https://help.planable.io/hc/en-us/articles/21715365190300-How-many-posts-can-I-create), so the same post on Facebook and Instagram uses two of your 50.
+
+I'd skip CoSchedule here. Maple Street has four people who'd need to look at something, and Professional has room for three.
 
 They're all built for social posts, so your newsletter and your booking page still need the house rule. If posts are your main worry, we compared more options in our list of [Planable alternatives](/blog/best-planable-alternatives).
 
