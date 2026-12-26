@@ -201,7 +201,7 @@ The two are close. Each has a drag-and-drop editor, ready-made templates and an 
 
 The difference is in how the plans are divided. MailerLite puts nearly all its tools on both paid plans, so Comfort and Power differ mainly in how much you can use. When you read about a feature, you usually have it already. Mailchimp spreads its tools over three plans, so a feature you want may sit one plan higher than the one you pay for, and you may only find out when you try to use it. If you're considering Mailchimp, write down what you need before you read its plan table, and check each item.
 
-The fairest test is to rebuild your last newsletter in MailerLite. The 14-day trial doesn't ask for a card, and its importer brings over your subscribers, your custom fields and your segments, which are saved groups of people. You can then work with your own list and an email you know well. If the result looks right and you got there without much searching, you have your answer, and it's a better one than a list of features could give you.
+The fairest test is to rebuild your last newsletter in MailerLite. The 14-day trial doesn't ask for a card, and its importer brings over your subscribers, your custom fields and your basic segments, which are saved groups of people. You can then work with your own list and an email you know well. If the result looks right and you got there without much searching, you have your answer, and it's a better one than a list of features could give you.
 
 [![Mailchimp's homepage, with its email and text message tools](/assets/blog/tools/mailchimp.webp)](https://mailchimp.com/)
 
@@ -255,7 +255,7 @@ Yes. The free plan covers up to 250 subscribers and 2,500 emails a month, with n
 
 ### Can you move your list from Mailchimp to MailerLite?
 
-Yes. MailerLite's importer brings your subscribers, custom fields and segments. You rebuild the automations yourself. Replace every sign-up form on your website too, because old forms keep feeding the old list.
+Yes. MailerLite's importer brings your subscribers, custom fields and [basic segments](https://www.mailerlite.com/help/how-to-switch-from-mailchimp-to-mailerlite). You rebuild the automations yourself, along with any segments based on what people did or bought. Replace every sign-up form on your website too, because old forms keep feeding the old list.
 
 ### What happens if you go over the MailerLite Comfort email limit?
 

@@ -91,7 +91,7 @@ For newsletters, Starter really is a good price. The limit is in the automations
 Mailchimp Essentials sets the limit in a different place. You can have several automations, but each one ends after four steps. Which limit is better depends on what you want to build:
 
 - **Several short follow-ups.** Three automations of up to four steps each fit within Essentials. On GetResponse you'd need Marketer, so Mailchimp is the cheaper choice.
-- **One longer follow-up.** A single series with six emails has more than four steps, so it doesn't fit within Essentials. On GetResponse, it can be the one automation that Starter allows.
+- **One longer follow-up.** A single series with six emails has more than four steps, so it doesn't fit within Essentials. It probably doesn't fit in GetResponse Starter's one custom automation either. That one stops at [six elements](https://www.getresponse.com/help/which-workflow-templates-are-available-in-my-plan.html), and the series needs a trigger as well as its six emails.
 - **Only newsletters.** You won't reach either limit, so GetResponse Starter is better value.
 
 ## GetResponse vs Mailchimp pricing for automation

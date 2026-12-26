@@ -195,9 +195,9 @@ ActiveCampaign says it has no setup costs, and nothing here is hidden in the sen
 
 ### 1. A bigger list means a bigger plan
 
-When your list passes the size you paid for, you upgrade to the next one. ActiveCampaign says you won't be locked out or charged a penalty, so your emails won't stop in the middle of a campaign. The cost is the higher price itself, and for the bike company on Plus, passing 2,500 contacts means moving toward the $145 it would pay at 5,000.
+When your list passes the size you paid for, you upgrade to the next one. ActiveCampaign says you won't be locked out or charged a penalty, but its [help center](https://help.activecampaign.com/hc/en-us/articles/115000364264-What-happens-when-I-reach-my-contact-limit) says you can't send campaigns until you upgrade, and your automations skip their emails. The cost is the higher price itself, and for the bike company on Plus, passing 2,500 contacts means moving toward the $145 it would pay at 5,000.
 
-The pricing page doesn't say whether the upgrade happens by itself. That's worth asking before a busy season, since a business that expects a choice and doesn't get one will find out from its bill.
+The upgrade only happens by itself if you turn on [auto-upgrade](https://help.activecampaign.com/hc/en-us/articles/115000337284-Does-ActiveCampaign-automatically-increase-my-contact-limit) in your billing settings. That's worth deciding before a busy season, since a business that expects it and hasn't turned it on will find that its emails have stopped.
 
 ### 2. The two lower plans cover one user
 
