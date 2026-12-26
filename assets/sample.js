@@ -44,6 +44,7 @@
   var finish = function (stage) {
     stopStage(stage);
     parts(stage).forEach(function (el) {
+      if (el.hasAttribute("data-live")) { el.classList.remove("on", "off"); return; } // only while it plays
       if (el.hasAttribute("data-at")) el.classList.add("on");
       if (el.hasAttribute("data-off")) el.classList.add("off");
       if (el.dataset.type !== undefined) el.textContent = el.hasAttribute("data-clear") ? "" : el.dataset.type;
@@ -118,6 +119,26 @@
         if (!inView && was) { window.clearTimeout(next); tabs[current].classList.remove("is-run"); finish(stages[current]); }
       });
     }, { threshold: SEEN }).observe(demo);
+  }
+
+  // ---------- Tia looks at the pointer, as she does in the app ----------
+  var LOOK = 2.6; // how far her eyes move, in her own drawing's units
+  var looking = 0;
+  if (demo && !CALM.matches && window.matchMedia("(hover: hover)").matches) {
+    demo.addEventListener("pointermove", function (e) {
+      if (looking) return;
+      looking = window.requestAnimationFrame(function () {
+        looking = 0;
+        all(panes[current], ".tia-b").forEach(function (t) {
+          var r = t.getBoundingClientRect();
+          if (!r.width) return;
+          var dx = e.clientX - (r.left + r.width / 2), dy = e.clientY - (r.top + r.height / 2);
+          var far = Math.max(1, Math.hypot(dx, dy));
+          t.style.setProperty("--ex", (dx / far * LOOK).toFixed(2) + "px");
+          t.style.setProperty("--ey", (dy / far * LOOK).toFixed(2) + "px");
+        });
+      });
+    });
   }
 
   // ---------- Hero: the words after "for" take turns ----------

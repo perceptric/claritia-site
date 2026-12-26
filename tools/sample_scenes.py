@@ -1,19 +1,24 @@
-"""The animated demo on /sample: five tabs (Campaign, Email, Social, Forms, Results). Each tab is a stage with the
-Claritia app, its chat and, at the end, the real screen where the work lands (Gmail, LinkedIn, Instagram, a website
-form, HubSpot, Slack, Google Analytics). Timing lives in data attributes, read by assets/sample.js:
+"""The animated demo on the home page: five tabs (Campaign, Email, Social, Forms, Results). Each tab is a stage with the
+Claritia app as it looks today (its sidebar, a real page and Tia, drawn by tools/app_ui.py) and, at the end, the real
+screen where the work lands (Gmail, LinkedIn, Instagram, a website form, HubSpot, Slack, Google Analytics). Timing lives
+in data attributes, read by assets/sample.js:
   data-at="ms"    shown at this time        data-off="ms"   hidden at this time
   data-type="..." typed out (data-dur ms)   data-clear="ms" emptied at this time
   data-count="n"  counts up (data-pre, data-suf)
+  data-live       this step only happens while the scene plays; the finished picture leaves it out
 Without JavaScript, or with reduced motion, every stage shows its finished state."""
 import html
+
+import app_ui
+from app_ui import composer, ic, made, sidebar, tile, work
 
 esc = lambda s: html.escape(s, quote=True)
 
 SEND = 1600      # the prompt leaves the input
-BUSY = 1900      # Claritia starts working
-VIEW = 2300      # the app switches from empty to the result
-DONE = 4000      # Claritia says what it did
-SAY = 4200       # Claritia's reply starts typing
+BUSY = 1900      # Tia starts working
+VIEW = 2300      # the app switches from the start screen to the result
+DONE = 4000      # Tia says what she did
+SAY = 4200       # Tia's reply starts typing
 
 
 def i(name: str, cls: str = "i") -> str:
@@ -26,130 +31,157 @@ def logo(name: str, ext: str = "svg", cls: str = "k-lg") -> str:
 
 IG = '<img class="k-ig" src="/assets/logos/instagram.svg" alt="" width="16" height="16" loading="lazy">'
 XL = '<img class="k-x" src="/assets/logos/x.svg" alt="" width="16" height="16" loading="lazy">'
-
-RAIL = ["home", "spark", "flag", "users", "mail", "social", "form", "chart", "gear"]
-
-
-def app(on: str, crumb_end: str, view: str) -> str:
-    rail = "".join(f'<span class="k-ri{" is-on" if n == on else ""}">{i(n)}</span>' for n in RAIL)
-    return f"""<div class="k-app">
-<div class="k-rail" aria-hidden="true"><span class="k-mark"><svg><use href="#mark"/></svg></span>{rail}<img class="k-me" src="/assets/demo/men-32.jpg" alt="" width="26" height="26" loading="lazy"></div>
-<div class="k-main">
-<div class="k-top"><span class="k-crumb" data-off="{VIEW}">Home</span><span class="k-crumb" data-at="{VIEW}">{crumb_end}</span><span class="k-fill"></span><span class="k-search">{i("search")}Search<kbd>Ctrl K</kbd></span><span class="k-newchat">{i("plus")}New chat</span></div>
-<div class="k-body">
-<div class="k-view k-empty" data-off="{VIEW}"><span class="k-spark">{i("spark")}</span><b>Ask Claritia anything</b><span>It knows your audience, your brand and your results.</span></div>
-<div class="k-view" data-at="{VIEW}">{view}</div>
-</div></div></div>"""
+NET = {"li": logo("linkedin"), "x": XL, "ig": IG}
 
 
-def tia(ask: str, busy: str, did: str, say: str) -> str:
-    return f"""<div class="k-tia">
-<div class="k-tia__top"><span class="k-tia__tab is-on">Chat</span><span class="k-tia__tab">History</span></div>
+def head(icon: str, hue: str, title: str, crumb: str = "", right: str = "", by_tia: bool = False) -> str:
+    """A page's header: its colored tile, where it sits, its name, Tia's mark when she made it, and the buttons."""
+    return (f'<div class="au-head">{tile(icon, hue, "au-tile--lg")}{f"<span class=au-head__c>{crumb} /</span>" if crumb else ""}<b>{title}</b>{app_ui.TIA_S if by_tia else ""}'
+            f'<span class="au-gap"></span>{right}</div>')
+
+
+def btn(label: str, icon: str = "", cls: str = "", more: str = "") -> str:
+    return f'<span class="au-btn{" " + cls if cls else ""}">{icon}{label}{more}</span>'
+
+
+def tag(text: str, tone: str) -> str:
+    return f'<span class="au-tag au-tag--{tone}">{text}</span>'
+
+
+def stage(n: int, cls: str, on: str, start: str, page: str, chat: str, over: str) -> str:
+    """One scene: the app window with a page and Tia beside it, then whatever opens on top."""
+    return f"""<div class="k k--{cls}" data-scene="{n}"><div class="au-app">{sidebar(on)}
+<div class="au-panel"><div class="au-page">
+<div class="k-view k-empty" data-off="{VIEW}">{app_ui.tia(96)}<b>{start}</b><span>Tell Tia what you need</span></div>
+<div class="k-view k-page" data-at="{VIEW}">{page}</div>
+</div>{chat}</div></div>{over}</div>"""
+
+
+def tia(start: str, about: str, ask: str, busy: str, skill: str, say: str, after: str) -> str:
+    """Tia's panel, first about the page you start on, then about what she made: your message, Tia at work, then the skill she used, her reply and what she made."""
+    typed = f'<span class="k-in__t" data-type="{esc(ask)}" data-at="0" data-dur="1300" data-clear="{SEND}"></span>'
+    now = about if start == about else f'<span data-off="{VIEW}">{start}</span><span class="k-now" data-at="{VIEW}">{about}</span>'
+    return f"""<div class="au-tia">
+<div class="au-tia__top">{app_ui.tia(24)}<b>Tia</b><span>{now}</span><span class="au-gap"></span>{ic("plus")}{ic("x")}</div>
 <div class="k-chat">
 <p class="k-you" data-at="{SEND}">{esc(ask)}</p>
-<p class="k-busy" data-at="{BUSY}" data-off="{DONE}"><span class="k-spin" aria-hidden="true"></span>{busy}</p>
-<p class="k-did" data-at="{DONE}">{i("check")}<span>{did}</span><em>{i("chev")}</em></p>
-<p class="k-say" data-at="{SAY}" data-type="{esc(say)}" data-dur="1500">{esc(say)}</p>
+<div class="k-work" data-at="{BUSY}" data-off="{DONE}">{app_ui.tia(26, "thinking")}<p class="k-busy">{busy}...</p></div>
+<div class="k-reply" data-at="{DONE}">{app_ui.tia(26, "happy")}<div>
+<p class="k-did">{ic("box")}Used {skill}</p>
+<p class="k-say" data-at="{SAY}" data-type="{esc(say)}" data-dur="1300">{esc(say)}</p>
+<div class="k-after" data-at="{SAY + 1200}">{after}</div></div></div>
 </div>
-<div class="k-in"><p class="k-in__line"><span class="k-in__t" data-type="{esc(ask)}" data-at="0" data-dur="1300" data-clear="{SEND}"></span><span class="k-in__ph">Ask Claritia, or type / for a skill</span></p>
-<div class="k-in__bar">{i("plus")}<span class="k-model">{i("spark")}Claritia</span><span class="k-fill"></span><span class="k-go">{i("up")}</span></div></div>
-</div>"""
+{composer(now, typed)}</div>"""
 
 
-def stage(n: int, cls: str, on: str, crumb: str, view: str, chat: str, over: str) -> str:
-    return f'<div class="k k--{cls}" data-scene="{n}">{app(on, crumb, view)}{chat}{over}</div>'
-
-
-# ---------- 1. Campaign ----------
-CARDS = [
-    ("blog", "page", "Blog post", "The State of Email 2027", "Jan 11",
-     '<small>2027 report</small><b class="k-art__big">The State<br>of Email</b><span class="k-art__tiles" aria-hidden="true"></span>'),
-    ("mail", "mail", "Email", "The report is here", "Jan 11",
-     '<span class="k-art__paper"><small>Acme</small><b>1,200 marketers told us what changed</b><i></i><i></i><i class="k-short"></i></span>'),
-    ("li", None, "LinkedIn post", "3 findings that surprised us", "Jan 12",
-     '<small>Finding 1</small><b class="k-art__num">72%</b><span class="k-art__cap">open email on a phone</span>'),
-    ("x", None, "X post", "Where budgets are going", "Jan 12",
-     '<small>Finding 2</small><span class="k-art__cap">more spent on email</span><b class="k-art__num k-art__num--r">2x</b>'),
-    ("ig", None, "Instagram carousel", "What top teams do", "Jan 13",
-     '<span class="k-art__list"><span><small>01</small>Send every week</span><span><small>02</small>Own your list</span><span><small>03</small>Measure revenue</span></span>'),
-    ("web", "cal", "Webinar", "The report, walked through", "Jan 13",
-     '<span class="k-art__date"><small>Jan</small><b>13</b></span><b class="k-art__mid">The report, walked through</b><small class="k-art__live">Live at 9:00 AM</small>'),
+# ---------- 1. Campaign: the campaign's Overview, with the drafts Tia wrote ----------
+DRAFTS = [
+    ("blog", ic("book"), "Blog post", "The State of Email 2027", "Jan 11",
+     '<small>2027 report</small><b class="k-art__big">The State<br>of Email</b><span class="k-art__tiles"></span>'),
+    ("mail", ic("mail"), "Email", "The report is here", "Jan 11",
+     '<span class="k-art__paper"><b>1,200 marketers told us</b><i></i><i></i><i class="k-short"></i></span>'),
+    ("li", NET["li"], "LinkedIn post", "3 findings that surprised us", "Jan 12",
+     '<b class="k-art__num">72%</b><span class="k-art__cap">read on a phone</span>'),
+    ("x", NET["x"], "X post", "Where budgets are going", "Jan 12",
+     '<b class="k-art__num">2x</b><span class="k-art__cap">more for email</span>'),
 ]
-KIND_ICON = {"li": logo("linkedin"), "x": XL, "ig": IG}
+OK = 7000  # you approve the drafts
+
+
+def tabs(on: str) -> str:
+    items = [("Overview", "home", ""), ("Tasks", "checks", "3"), ("Pieces", "layers", "5"), ("Calendar", "calendar", ""), ("Docs", "file", ""), ("Results", "chart", ""), ("Activity", "history", "")]
+    return '<p class="k-tabs">' + "".join(f'<span{" class=is-on" if t == on else ""}>{ic(c)}{t}{f"<em>{n}</em>" if n else ""}</span>' for t, c, n in items) + "</p>"
+
+
+def facts(status: str, tone: str, n: int, goal: int, count: str = "") -> str:
+    return (f'<p class="k-facts">{tag(status, tone)}<span>Jan 11 <em>to</em> Jan 13</span><span><img src="/assets/demo/men-32.jpg" alt="" width="18" height="18" loading="lazy">Alex Kim</span>'
+            f'<span>{ic("target")}<i class="k-meter"><i style="--w:{round(100 * n / goal)}%"></i></i><b{count}>{n}</b><em>/ {goal} sign-ups</em></span><span class="k-facts__on">{ic("mail")}{NET["li"]}{XL}{IG}</span></p>')
 
 
 def campaign() -> str:
-    cards = "".join(
-        f"""<div class="k-card" data-at="{VIEW + 300 + n * 220}"><div class="k-art k-art--{k}">{art}</div>
-<div class="k-meta"><span class="k-kind">{KIND_ICON.get(k) or i(ic)}{kind}<span class="k-draft"><i></i>Draft</span></span><b>{title}</b><span class="k-date">{i("cal")}{date}, 2027</span></div></div>"""
-        for n, (k, ic, kind, title, date, art) in enumerate(CARDS))
-    view = f"""<div class="k-camp">
-<div class="k-tabs"><span>{i("page")}Brief</span><span>{i("check")}Tasks</span><span class="is-on">{i("grid")}Deliverables</span><span>{i("flow")}Automations</span><span>{i("chart")}Results</span></div>
-<div class="k-camp__h"><b>Deliverables</b><span class="k-tag k-tag--o">6 to review</span></div>
-<div class="k-cards">{cards}</div></div>"""
-    over = f"""<div class="k-toast k-toast--camp" data-at="6200"><span class="k-toast__i">{i("check")}</span><span><b>Campaign ready for review</b><small>6 drafts, from 1 report</small></span><span class="k-toast__btn">Review</span></div>"""
-    return stage(0, "camp", "flag", 'Campaigns <span class="k-sep">›</span> <b>State of Email 2027</b>', view,
-                 tia("Our State of Email report is ready. Can you plan the launch?", "Creating campaign",
-                     "Created <b>State of Email 2027</b>",
-                     "Done. A blog post, an email, three social posts and a webinar, all drafted from the report. Want to review them?"),
-                 over)
+    rows = "".join(
+        f"""<div class="k-draft" data-at="{VIEW + 400 + n * 260}"><span class="k-art k-art--{k}">{art}</span>
+<span class="k-draft__t"><b>{title}</b><small>{icon}{kind}<i></i>{date}</small></span>
+<span class="k-draft__do" data-off="{OK + 300 + n * 160}" data-live>{btn("Change", ic("pencil"), "au-btn--bare")}{btn("Approve", ic("check"))}</span>
+<span class="k-draft__ok" data-at="{OK + 300 + n * 160}" data-live>{tag("Scheduled", "blue")}</span></div>"""
+        for n, (k, icon, kind, title, date, art) in enumerate(DRAFTS))
+    page = f"""{head("megaphone", "pink", "State of Email 2027", "Campaigns", ic("star") + ic("dots"), True)}
+<div class="k-camp">{facts("Planning", "orange", 0, 250)}{tabs("Overview")}
+<p class="k-todo"><b>Action items</b><i class="k-meter"><i style="--w:80%"></i></i>4 of 5 written</p>
+<div class="k-card"><p class="k-card__h">{app_ui.tia(24)}<b>Tia wrote 4 drafts</b><span class="k-all" data-at="{VIEW + 1500}"><span data-off="{OK + 1000}" data-live>{btn("Approve all 4", ic("check"), "au-btn--ink")}</span><span class="k-tap" data-at="{OK - 900}" data-off="{OK + 900}" data-live></span></span></p>{rows}</div>
+<div class="k-card k-next" data-at="{VIEW + 1700}"><span class="k-next__d"><b>Jan 13</b><small>Wed</small></span><span class="k-next__i">{IG}</span><span class="k-draft__t"><b>What top teams do</b><small>Instagram carousel{ic("clock")}12:30</small></span>{btn("Write", app_ui.TIA_S)}</div>
+</div>"""
+    return stage(0, "camp", "campaigns", "Plan your next campaign", page,
+                 tia("Campaigns", "State of Email 2027", "Our State of Email report is ready. Can you plan the launch?", "Planning the launch",
+                     "Plan a campaign",
+                     "Here's the plan: 5 pieces from Jan 11 to 13. I wrote 4 of them from your report. Nothing goes out until you approve it.",
+                     made("Created", "Campaign", "State of Email 2027")), "")
 
 
-# ---------- 2. Email ----------
+# ---------- 2. Email: the workflow editor ----------
 def email() -> str:
-    def step(at: int, ic: str, title: str, when: str, cls: str = "") -> str:
-        return f'<p class="k-step{cls}" data-at="{at}"><span class="k-step__i">{i(ic)}</span><b>{title}</b><em>{when}</em></p>'
-    view = f"""<div class="k-wf">
-<div class="k-camp__h"><b>Report follow-up</b><span class="k-tag k-tag--o">Waiting for you</span></div>
-<p class="k-wf__sub">{i("flow")}Starts when someone fills the report form</p>
-<div class="k-wf__steps">
-{step(VIEW + 200, "form", "Fills the report form", "Start", " k-step--start")}
-{step(VIEW + 500, "mail", "Here is your report", "Right away")}
-{step(VIEW + 800, "cal", "Wait 2 days", "", " k-step--wait")}
-<div class="k-wf__split" data-at="{VIEW + 1100}"><p class="k-wf__if">Opened the first email?</p>
-<div class="k-wf__two">
-<p class="k-step"><span class="k-step__i">{i("mail")}</span><b>3 findings you may have missed</b><em>Yes</em></p>
-<p class="k-step"><span class="k-step__i">{i("mail")}</span><b>Your report is waiting</b><em>No</em></p>
-</div></div>
-{step(VIEW + 1500, "cal", "Wait 3 days", "", " k-step--wait")}
-{step(VIEW + 1800, "mail", "Want a 15-minute walkthrough?", "Day 5")}
-</div></div>"""
-    rows = [("Team calendar", "Your week ahead", "4 meetings and 2 deadlines", "8:41 AM"),
-            ("Receipts", "Your December invoice", "Thanks for your payment", "Yesterday"),
-            ("Product updates", "New in December", "Five small things that save you time", "Dec 16")]
+    letter = '<span class="k-mini"><i></i><b></b><em></em><em></em><em class="k-short"></em></span>'
+
+    def node(at: int, tone: str, icon: str, kind: str, line: str, art: str = "") -> str:
+        return f'<div class="k-node" data-at="{at}"><span class="k-node__i k-node__i--{tone}">{ic(icon)}</span><span><b>{kind}</b><small>{line}</small></span>{art}</div>'
+
+    def add(at: int) -> str:
+        return f'<span class="k-wire" data-at="{at}">{ic("plus")}</span>'
+
+    v = VIEW
+    page = f"""{head("mail", "amber", "Report follow-up", "Workflows", f'<span class="k-hide">{tag("Draft", "gray")}</span><span class="k-saved k-hide">Saved</span><span class="k-tools">{ic("undo")}{ic("redo")}{ic("history")}</span>{btn("Test", ic("play"))}{btn("Publish", ic("globe"), "au-btn--ink")}')}
+<div class="k-flow">
+<div class="k-node k-node--start" data-at="{v + 200}"><p>{ic("bolt")}Trigger</p><b>Form submitted</b><small>Report download</small></div>{add(v + 400)}
+{node(v + 500, "sage", "mail", "Send email", "&ldquo;Here is your report&rdquo;", letter)}{add(v + 750)}
+{node(v + 850, "orange", "clock", "Delay", "2 days, then at 9:00 AM")}{add(v + 1050)}
+{node(v + 1150, "lilac", "branch", "If/else branch", "If they opened the first email")}
+<div class="k-split" data-at="{v + 1400}"><i class="k-split__w"></i>
+<div><p>Yes</p>{node(v + 1500, "sage", "mail", "Send email", "&ldquo;3 findings you may have missed&rdquo;", letter)}{add(v + 1800)}</div>
+<div><p>No</p>{node(v + 1700, "sage", "mail", "Send email", "&ldquo;Your report is waiting&rdquo;", letter)}{add(v + 1900)}</div></div>
+<span class="k-zoom">{ic("minus")}97%{ic("plus")}</span>
+</div>"""
+    rows = [("Team calendar", "Your week ahead", "4 meetings", "8:41 AM"),
+            ("Receipts", "Your December invoice", "Thank you", "Yesterday"),
+            ("Product updates", "New in December", "Five time savers", "Dec 16")]
     old = "".join(f'<p class="k-grow"><i class="k-box"></i>{i("star")}<b>{a}</b><span>{b} <em>– {c}</em></span><time>{t}</time></p>' for a, b, c, t in rows)
     over = f"""<div class="k-win k-gmail" data-at="5800">
 <div class="k-gbar"><img src="/assets/logos/gmail.svg" alt="" width="22" height="22" loading="lazy"><b>Gmail</b><span class="k-gsearch">{i("search")}Search mail</span><img class="k-av k-av--g" src="/assets/demo/women-65.jpg" alt="" width="26" height="26" loading="lazy"></div>
 <div class="k-gbody">
 <div class="k-gside"><span class="k-compose">{i("pen")}Compose</span><span class="is-on">Inbox<b>4</b></span><span>Starred</span><span>Sent</span><span>Drafts</span></div>
 <div class="k-glist"><p class="k-gtabs"><span class="is-on">Primary</span><span>Promotions</span><span>Updates</span></p>
-<p class="k-grow k-grow--new" data-at="6300"><i class="k-box"></i>{i("star")}<b>Acme</b><span><b>Here is your report</b> <em>– The State of Email 2027, as promised</em></span><time>Now</time></p>
+<p class="k-grow k-grow--new" data-at="6300"><i class="k-box"></i>{i("star")}<b>Acme</b><span><b>Here is your report</b> <em>– The State of Email 2027</em></span><time>Now</time></p>
 {old}</div></div></div>"""
-    return stage(1, "mail", "mail", 'Email <span class="k-sep">›</span> <b>Report follow-up</b>', view,
-                 tia("Plan a follow-up for people who download the report.", "Planning workflow",
-                     "Built <b>Report follow-up</b>",
-                     "4 emails over 5 days. The first goes out the moment someone fills the form. Approve it to start."),
+    return stage(1, "mail", "emails", "Write to the right people", page,
+                 tia("Workflows", "Report follow-up", "Plan a follow-up for people who download the report.", "Building the workflow",
+                     "Create a workflow",
+                     "I built it as a draft: 3 emails over 2 days. It splits on who opened the first one. Publish it when it looks right.",
+                     made("Created", "Workflow", "Report follow-up")),
                  over)
 
 
-# ---------- 3. Social ----------
-DAYS = ["Mon 12", "Tue 13", "Wed 14", "Thu 15", "Fri 16", "Sat 17", "Sun 18"]
-
-
+# ---------- 3. Social: the calendar ----------
 def social() -> str:
-    old = {0: [("li", "8:30", "Hiring: email lead")], 2: [("x", "16:00", "Office hours recap")], 4: [("ig", "11:00", "Team photo")]}
-    new = {1: ("li", "9:00", "3 findings that surprised us"), 2: ("ig", "12:30", "What top teams do"), 3: ("x", "8:15", "Where budgets are going")}
-    cols = []
-    for d, name in enumerate(DAYS):
-        chips = "".join(f'<span class="k-post k-post--old">{KIND_ICON[k]}<em>{t}</em>{txt}</span>' for k, t, txt in old.get(d, []))
-        if d in new:
-            k, t, txt = new[d]
-            chips += f'<span class="k-post k-post--{k}" data-at="{VIEW + 300 + (d - 1) * 380}">{KIND_ICON[k]}<em>{t}</em>{txt}</span>'
-        cols.append(f'<div class="k-day{" is-today" if d == 1 else ""}"><p>{name}</p>{chips}</div>')
-    view = f"""<div class="k-social">
-<div class="k-social__h"><b>January 12 to 18</b><span class="k-seg"><span>Day</span><span class="is-on">Week</span><span>Month</span></span><span class="k-chan">{logo("linkedin")}{IG}{XL}</span></div>
-<div class="k-week">{"".join(cols)}</div>
-<p class="k-best" data-at="{VIEW + 1600}">{i("spark")}Picked the hours your followers are most active</p></div>"""
+    old = {5: ("x", "16:00", "Office hours recap", "gray"), 7: ("li", "08:30", "Hiring: email lead", "gray"), 21: ("ig", "11:00", "Team photo", "sky")}
+    new = {12: [("li", "09:00", "3 findings that surprised us", "sky"), ("x", "10:15", "Where budgets are going", "sun")], 13: [("ig", "12:30", "What top teams do", "plum")]}
+    today, at, cells = 11, VIEW + 500, []
+
+    def post(k: str, t: str, title: str, tone: str, mark: str, cls: str = "", when: str = "") -> str:
+        return f'<span class="k-post{cls}"{when}><i class="k-post__s k-post__s--{tone}">{ic("lines")}</i><span><small><b>{t}</b>{NET[k]}{mark}</small><em>{title}</em></span></span>'
+
+    for d in range(4, 25):
+        chips = ""
+        if d in old:
+            k, t, title, tone = old[d]
+            chips = post(k, t, title, tone, ic("checks" if d < today else "clock"), " k-post--old" if d < today else "")
+        for k, t, title, tone in new.get(d, []):
+            chips += post(k, t, title, tone, ic("pencil"), " k-post--new", f' data-at="{at}"')
+            at += 380
+        cells.append(f'<div class="k-day{" is-past" if d < today else ""}{" is-today" if d == today else ""}"><p>{d}</p>{chips}</div>')
+    names = "".join(f"<span>{d}</span>" for d in ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"])
+    page = f"""{head("calendar", "sky", "Calendar", "", btn("Approve 3", ic("check")) + btn("New post", ic("plus"), "au-btn--ink"))}
+<div class="k-bar">{ic("left")}{ic("right")}<b>January 2027</b>{btn("Today", ic("calendar"), "k-hide")}<span class="au-gap"></span>{NET["li"]}{XL}{IG}{btn("Fill with Tia", app_ui.TIA_S)}<span class="k-seg"><span class="is-on">{ic("calendar")}Month</span><span>{ic("columns")}Week</span><span class="k-hide">{ic("lines")}List</span></span></div>
+<div class="k-week">{names}</div>
+<div class="k-month">{"".join(cells)}</div>"""
     over = f"""<div class="k-win k-li" data-at="5600">
 <div class="k-libar"><img src="/assets/logos/linkedin.svg" alt="" width="22" height="22" loading="lazy"><span class="k-lisearch">{i("search")}Search</span><span class="k-linav">{i("home")}{i("users")}{i("mail")}{i("bell")}</span></div>
 <div class="k-lipost">
@@ -167,27 +199,22 @@ def social() -> str:
 <p class="k-igliked"><b>Liked by <span data-at="7000" data-count="214">214</span> others</b></p>
 <p class="k-igcap"><b>acme</b> What top teams do differently, from our 2027 report.</p>
 </div>"""
-    return stage(2, "social", "social", 'Social <span class="k-sep">›</span> <b>Calendar</b>', view,
-                 tia("Turn the report into posts for LinkedIn, Instagram and X.", "Writing 3 posts",
-                     "Scheduled <b>3 posts</b>",
-                     "They go out this week, at the hours your followers are most active. Here is how the LinkedIn post looks."),
+    return stage(2, "social", "social", "Plan your next post", page,
+                 tia("Calendar", "Calendar", "Turn the report into posts for LinkedIn, Instagram and X.", "Writing 3 posts",
+                     "Write social posts",
+                     "I wrote 3 posts and gave each one a time this week. They go out once you approve them.",
+                     made("Created", "Social post", "3 findings that surprised us")),
                  over)
 
 
-# ---------- 4. Forms ----------
+# ---------- 4. Forms: a chat with the form Tia made beside it ----------
 def forms() -> str:
-    fields = [("Full name", "Jamie Lee", "text"), ("Work email", "jamie@northwind.io", "text"), ("Company", "Northwind", "text"), ("Role", "Head of Marketing", "pick")]
-    rows = "".join(
-        f'<div class="k-field" data-at="{VIEW + 200 + n * 260}"><span class="k-grip">⋮⋮</span><span><small>{lab}</small><span class="k-input{" k-input--pick" if kind == "pick" else ""}">{ph}</span></span></div>'
-        for n, (lab, ph, kind) in enumerate(fields))
-    view = f"""<div class="k-forms">
-<div class="k-build"><p class="k-build__h"><b>Report download</b><span class="k-tag k-tag--g">Live</span></p>{rows}
-<span class="k-submit" data-at="{VIEW + 1300}">Get the report</span></div>
-<div class="k-after"><p class="k-after__h">When someone submits</p>
-<p class="k-step" data-at="{VIEW + 1600}">{logo("hubspot")}<span><b>Add to HubSpot</b><small>As a lead, source Report form</small></span><span class="k-sw is-on"></span></p>
-<p class="k-step" data-at="{VIEW + 1850}">{logo("slack")}<span><b>Post in Slack</b><small>#marketing</small></span><span class="k-sw is-on"></span></p>
-<p class="k-step" data-at="{VIEW + 2100}">{i("mail")}<span><b>Send the report</b><small>By email, right away</small></span><span class="k-sw is-on"></span></p>
-</div></div>"""
+    fields = [("Full name", ""), ("Work email", ""), ("Company", ""), ("Role", "Pick one")]
+    rows = "".join(f'<div class="k-field" data-at="{VIEW + 400 + n * 220}"><b>{lab}</b><span{" class=k-pick" if ph else ""}>{ph}</span></div>' for n, (lab, ph) in enumerate(fields))
+    page = f"""{head("chat", "lilac", "Report download form", "", ic("pencil") + ic("dots"))}
+<p class="k-sub">{tile("form", "sage")}<b>Report download</b><span class="k-swap"><span data-off="5200" data-live>{tag("Draft", "gray")}</span><span data-at="5200" data-live>{tag("Live", "green")}</span></span><span class="au-gap"></span>{btn("Edit", ic("pencil"))}{ic("x")}</p>
+<div class="k-desk"><div class="k-paper" data-at="{VIEW + 200}"><p class="k-paper__h">Get the State of Email report</p><p class="k-paper__p">What 1,200 marketers changed this year, and what worked.</p>
+<div class="k-paper__f">{rows}</div><span class="k-submit" data-at="{VIEW + 1300}">Get the report</span></div></div>"""
     over = f"""<div class="k-win k-site" data-at="5400">
 <div class="k-browser"><span class="k-url">{i("lock")}acme.com/report</span></div>
 <div class="k-sitebody">
@@ -206,67 +233,45 @@ def forms() -> str:
 <dl class="k-hubprops"><dt>Lifecycle stage</dt><dd>Lead</dd><dt>Original source</dt><dd>Claritia, Report form</dd><dt>Company</dt><dd>Northwind</dd></dl>
 </div>
 <div class="k-slack" data-at="9100"><img src="/assets/logos/slack.svg" alt="" width="20" height="20" loading="lazy"><span><b>Claritia</b> <small>#marketing · now</small><span>New lead from the report form: Jamie Lee, Northwind</span></span></div>"""
-    return stage(3, "forms", "form", 'Forms <span class="k-sep">›</span> <b>Report download</b>', view,
-                 tia("Add a download form for the report to our site, and send new leads to HubSpot.", "Building form",
-                     "Published <b>Report download</b>",
-                     "It is live on acme.com/report. New leads go to HubSpot, and the team hears about them in Slack."),
+    return stage(3, "forms", "chat", "Assign a task to Tia", page,
+                 tia("New chat", "Report download", "Make a download form for the report, and send new leads to HubSpot.", "Building the form",
+                     "Build a lead form",
+                     "Your form is ready. Once it's live, each new lead goes to HubSpot and your team hears about it in Slack.",
+                     work("form", "sage", "Report download", "Form · Created")),
                  over)
 
 
-# ---------- 5. Results ----------
+# ---------- 5. Results: the campaign's Results tab ----------
 def results() -> str:
-    bars = [18, 26, 64, 52, 40, 34, 46, 88, 72, 58, 44, 38, 30, 28]
-    barhtml = "".join(f'<i style="--h:{h}%" data-at="{VIEW + 300 + n * 70}"{" class=is-hi" if h > 70 else ""}></i>' for n, h in enumerate(bars))
-    src = [("linkedin", "LinkedIn", 38), ("mail", "Email", 31), ("globe", "Search", 19), ("x", "X", 12)]
-    srows = "".join(
-        f'<p class="k-src" data-at="{VIEW + 1300 + n * 200}">{logo("linkedin") if k == "linkedin" else (XL if k == "x" else i(k))}<span>{name}</span><span class="k-srcbar"><i style="--w:{p}%"></i></span><b>{p}%</b></p>'
-        for n, (k, name, p) in enumerate(src))
-    view = f"""<div class="k-results">
-<div class="k-kpis">
-<p><small>Downloads</small><b data-at="{VIEW}" data-count="412">412</b><em class="k-up">{i("up")}24%</em></p>
-<p><small>New leads</small><b data-at="{VIEW + 150}" data-count="186">186</b><em class="k-up">{i("up")}31%</em></p>
-<p><small>Pipeline</small><b data-at="{VIEW + 300}" data-count="48" data-pre="$" data-suf="k">$48k</b><em class="k-up">{i("up")}18%</em></p>
-</div>
-<div class="k-chart"><p><b>Downloads by day</b><span class="k-mu">Jan 11 to 24</span></p><div class="k-bars">{barhtml}</div></div>
-<div class="k-srcs"><p class="k-srcs__h">Where downloads came from</p>{srows}</div>
+    src = [(NET["li"], "LinkedIn", "3 findings that surprised us", 71), (ic("mail"), "Email", "The report is here", 58),
+           (ic("globe"), "Google", "The State of Email 2027", 35), (XL, "X", "Where budgets are going", 22)]
+    rows = "".join(
+        f'<div class="k-src" data-at="{VIEW + 600 + n * 260}"><span>{icon}<b>{name}</b></span><span>{piece}</span><span><i class="k-meter"><i style="--w:{round(100 * v / 71)}%"></i></i><b data-at="{VIEW + 600 + n * 260}" data-count="{v}">{v}</b></span></div>'
+        for n, (icon, name, piece, v) in enumerate(src))
+    page = f"""{head("megaphone", "pink", "State of Email 2027", "Campaigns", ic("star") + ic("dots"), True)}
+<div class="k-camp">{facts("Live", "green", 186, 250, f' data-at="{VIEW + 200}" data-count="186"')}{tabs("Results")}
+<p class="k-todo"><b>Sign-up sources</b></p>
+<div class="k-card k-srcs"><div class="k-src k-src--h"><span>Source</span><span>Piece</span><span>Sign-ups</span></div>{rows}</div>
 </div>"""
     over = f"""<div class="k-win k-ga" data-at="5600">
 <div class="k-gabar"><img src="/assets/logos/googleanalytics.svg" alt="" width="20" height="20" loading="lazy"><b>Analytics</b><span class="k-mu">acme.com</span></div>
 <p class="k-gah"><small>Sessions · utm_campaign = state-of-email</small><b data-at="5800" data-count="9214">9,214</b></p>
 <svg class="k-line" viewBox="0 0 300 90" preserveAspectRatio="none" aria-hidden="true"><path class="k-line__a" d="M0 80 L25 74 L50 70 L75 52 L100 58 L125 40 L150 44 L175 30 L200 34 L225 18 L250 24 L275 12 L300 16 L300 90 L0 90Z"/><path class="k-line__p" data-at="5800" pathLength="1" d="M0 80 L25 74 L50 70 L75 52 L100 58 L125 40 L150 44 L175 30 L200 34 L225 18 L250 24 L275 12 L300 16"/></svg>
 </div>"""
-    return stage(4, "results", "chart", 'Campaigns <span class="k-sep">›</span> <b>State of Email 2027</b> <span class="k-sep">›</span> Results', view,
-                 tia("How did the launch do?", "Reading 5 reports", "Read <b>5 reports</b>",
-                     "412 downloads and 186 new leads. LinkedIn brought 38% of them, so I moved it first in next month's plan."),
+    return stage(4, "results", "campaigns", "Plan your next campaign", page,
+                 tia("State of Email 2027", "State of Email 2027", "How did the launch do?", "Reading the results", "Review results",
+                     "186 sign-ups so far, 74% of your goal. LinkedIn brought in 71 of them, more than any other piece. I'd plan 2 more posts there.",
+                     ""),
                  over)
 
 
 TABS = [
-    ("Campaign", "Give Claritia a campaign goal. It writes the blog post, the emails, the social posts and the webinar invite.", campaign),
-    ("Email", f'Plan an email workflow: which email goes out, when, and what to send next. Emails land in <u>Gmail</u> {logo("gmail", cls="k-inl")} and <u>Outlook</u> {logo("outlook", "jpg", "k-inl")}.', email),
-    ("Social", f'Write posts for <u>LinkedIn</u> {logo("linkedin", cls="k-inl")}, <u>Instagram</u> {IG.replace("k-ig", "k-inl")} and <u>X</u> {XL.replace("k-x", "k-inl")} and schedules each one.', social),
-    ("Forms", f'A form on your site sends each new lead to <u>HubSpot</u> {logo("hubspot", cls="k-inl")} and <u>Slack</u> {logo("slack", cls="k-inl")}.', forms),
-    ("Results", f'Claritia reads <u>Google Analytics</u> {logo("googleanalytics", cls="k-inl")} and shows the visits and leads from each piece.', results),
+    ("Campaign", "Give Tia a campaign goal. Tia plans it and writes the blog post, the email and the social posts.", campaign),
+    ("Email", f'Tia plans an email workflow: which email goes out, when, and what to send next. Emails land in <u>Gmail</u> {logo("gmail", cls="k-inl")} and <u>Outlook</u> {logo("outlook", "jpg", "k-inl")}.', email),
+    ("Social", f'Tia writes posts for <u>LinkedIn</u> {logo("linkedin", cls="k-inl")}, <u>Instagram</u> {IG.replace("k-ig", "k-inl")} and <u>X</u> {XL.replace("k-x", "k-inl")} and schedules each one.', social),
+    ("Forms", f'Ask Tia for a form. It sends each new lead to <u>HubSpot</u> {logo("hubspot", cls="k-inl")} and <u>Slack</u> {logo("slack", cls="k-inl")}.', forms),
+    ("Results", f'Tia reads <u>Google Analytics</u> {logo("googleanalytics", cls="k-inl")} and shows the visits and leads from each piece.', results),
 ]
-
-
-def section() -> str:
-    names = "".join(
-        f'<button type="button" class="sp-verb{" is-on" if n == 0 else ""}" data-tab="{n}"><small>0{n + 1}</small><b>{name}</b></button>'
-        for n, (name, _say, _fn) in enumerate(TABS))
-    steps = "".join(
-        f'<div class="sp-step{" is-on" if n == 0 else ""}"><p class="sp-step__m"><small>0{n + 1}</small>{name}</p><p class="sp-step__say">{say}</p>{fn()}</div>'
-        for n, (name, say, fn) in enumerate(TABS))
-    return f"""<section class="sp-sec sp-verbs" id="how" aria-labelledby="how-h">
-<div class="sp-frame">
-<div class="sp-verbs__head"><h2 class="sp-h2 sp-h2--xl" id="how-h">One agent for every email, post and form.</h2>
-<p class="sp-lead">Say what you want. It plans the campaign, writes each piece, posts and sends it at the right time, and learns from what happened.</p></div>
-<div class="sp-verbs__track"><div class="sp-verbs__pin">
-<nav class="sp-verblist" aria-label="What Claritia does">{names}</nav>
-<div class="sp-steps">{steps}</div>
-</div></div>
-</div>
-</section>"""
 
 
 TAB_ICON = {"Campaign": "flag", "Email": "mail", "Social": "social", "Forms": "form", "Results": "chart"}

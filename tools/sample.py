@@ -3,6 +3,7 @@ tour that changes as you scroll, every integration on a moving strip, everything
 questions and a dark end. Claritia's tokens and green. Run: python3 tools/sample.py"""
 import re
 
+import app_ui
 import sample_scenes
 import home as home_page
 import kit
@@ -165,18 +166,32 @@ def strip() -> str:
 
 
 # ---------- The feature cards that stack as you scroll ----------
-def win(crumb: str, ask: str, tools: int, say: str, body: str) -> str:
+# Where each window sits in the app: the sidebar item, its icon, its color and the page it's under
+AREAS = {
+    "identity": ("radar", "rose", "Identity"), "campaigns": ("megaphone", "pink", "Campaigns"), "social": ("message", "sky", "Social"),
+    "forms": ("form", "sage", "Forms"), "emails": ("mail", "amber", "Workflows"), "chat": ("chat", "lilac", "Chats"),
+}
+RAIL = [("chat", "chat", "lilac")] + [(key, icon, hue) for key, _name, icon, hue, _more in app_ui.NAV]
+
+
+def win(crumb: str, ask: str, tools: int, say: str, body: str, area: str = "chat", by: str = "tia") -> str:
+    """The app with its sidebar folded: the page's header, your message, the reply with what was made, and the box. `by` is who
+    answers: Tia, or "claude" when the page is about your own AI using Claritia."""
+    icon, hue, under = AREAS[area]
+    crumbs = "" if area == "chat" else f'<span class="au-head__c">{under} /</span>'
+    face = app_ui.tia(30, "happy") if by == "tia" else f'<img src="/assets/logos/{by}.svg" alt="" width="26" height="26" loading="lazy">'
+    rail = "".join(f'<span class="sp-win__n{" is-on" if key == area else ""}">{app_ui.tile(ic, h)}</span>' for key, ic, h in RAIL)
     return f"""<div class="sp-shot"><div class="sp-win">
-<div class="sp-win__rail"><span class="sp-win__mark"><svg aria-hidden="true"><use href="#mark"/></svg></span>{i("spark")}{i("flag")}{i("mail")}{i("social")}</div>
+<div class="sp-win__rail" aria-hidden="true"><span class="sp-win__mark"><svg><use href="#mark"/></svg></span>{rail}<img src="/assets/demo/men-32.jpg" alt="" width="24" height="24" loading="lazy"></div>
 <div class="sp-win__main">
-<p class="sp-win__crumb"><span class="sp-av">A</span><b>Acme</b><span>/</span><b>{crumb}</b></p>
+<div class="au-head">{app_ui.tile(icon, hue, "au-tile--lg")}{crumbs}<b>{crumb}</b><span class="au-gap"></span>{app_ui.ic("star")}{app_ui.ic("dots")}</div>
 <div class="sp-win__body">
 <p class="sp-ask">{ask}</p>
-<p class="sp-used">{i("bolt")}Used {tools} tools</p>
-<p class="sp-says">{say}</p>
+<div class="sp-tia">{face}<div><p class="sp-used">{app_ui.ic("box")}Used {tools} tools</p>
+<p class="sp-says">{say}</p></div></div>
 {body}
 </div>
-</div>
+{app_ui.composer("", "")}</div>
 </div></div>"""
 
 
@@ -207,34 +222,46 @@ BRAND_BODY = f"""<div class="sp-brand">
 </div>"""
 
 CAMP_BODY = table(["Piece", "Channel", "Goes out", ""], [
-    [f'{i("page")}The State of Email 2027', "Blog", "Jan 11", tag("Draft", "o")],
-    [f'{i("mail")}The report is here', "Email", "Jan 11", tag("Draft", "o")],
-    [f'{lg("linkedin")}3 findings that surprised us', "LinkedIn", "Jan 12", tag("Ready")],
-    [f'{XL}Where budgets are going', "X", "Jan 12", tag("Ready")],
-    [f'{IG}What top teams do', "Instagram", "Jan 13", tag("Ready")],
+    [f'{i("page")}The State of Email 2027', "Blog", "Jan 11", tag("Draft", "gr")],
+    [f'{i("mail")}The report is here', "Email", "Jan 11", tag("Draft", "gr")],
+    [f'{lg("linkedin")}3 findings that surprised us', "LinkedIn", "Jan 12", tag("Ready", "p")],
+    [f'{XL}Where budgets are going', "X", "Jan 12", tag("Ready", "p")],
+    [f'{IG}What top teams do', "Instagram", "Jan 13", tag("Ready", "p")],
 ]) + f'<p class="sp-acts"><span class="sp-act sp-act--on">Approve all 5</span><span class="sp-act">Open the campaign</span></p>'
 
-def node(ic: str, kind: str, title: str, sub: str, cls: str = "") -> str:
-    return f'<div class="sp-fn {cls}"><span class="sp-fn__i">{i(ic)}</span><span class="sp-fn__t"><b>{kind}</b><em>{title}</em><small>{sub}</small></span></div>'
+def node(ic: str, kind: str, line: str, hue: str, cls: str = "") -> str:
+    """A step in the workflow editor, as the app draws it: a round icon, what it does, then its detail."""
+    return f'<div class="sp-fn {cls}"><span class="sp-fn__i sp-fn__i--{hue}">{app_ui.ic(ic)}</span><span class="sp-fn__t"><b>{kind}</b><em>{line}</em></span></div>'
 
 
 FL = '<i class="sp-fl"></i>'
 
 MAIL_BODY = f"""<div class="sp-flow">
-{node("form", "Trigger", "Report form is sent", "Starts for each new lead", "sp-fn--g")}{FL}
-{node("mail", "Send email", "Here is your report", "Right away")}{FL}
-{node("cal", "Wait", "2 days", "Then check the first email", "sp-fn--w")}{FL}
-{node("flow", "If", "Opened the report email?", "Splits the leads in two", "sp-fn--c")}{FL}
+{node("bolt", "Form submitted", "Report download", "sage", "sp-fn--g")}{FL}
+{node("mail", "Send email", "&ldquo;Here is your report&rdquo;", "sage")}{FL}
+{node("clock", "Delay", "2 days, then at 9:00 AM", "orange")}{FL}
+{node("branch", "If/else branch", "If they opened the first email", "lilac")}{FL}
 <div class="sp-fb">
-<div><em class="sp-fb__l">Yes</em>{FL}{node("mail", "Send email", "3 findings you may have missed", "Day 2")}</div>
-<div><em class="sp-fb__l">No</em>{FL}{node("mail", "Send email", "Your report is waiting", "Day 2")}</div>
+<div><em class="sp-fb__l">Yes</em>{node("mail", "Send email", "&ldquo;3 findings you may have missed&rdquo;", "sage")}</div>
+<div><em class="sp-fb__l">No</em>{node("mail", "Send email", "&ldquo;Your report is waiting&rdquo;", "sage")}</div>
 </div>
 </div>
 <p class="sp-acts"><span class="sp-act sp-act--on">Approve and start</span><span class="sp-act">Edit a step</span></p>"""
 
 
+# The picture on each post in the tour's week, in the colors of the home page demo (sample-demo.css)
+POST_ART = {
+    "a": ('blog', '<b class="k-art__big">The report<br>is live</b><span class="k-art__tiles"></span>'),
+    "b": ('li', '<b class="k-art__num">72%</b><span class="k-art__cap">read on a phone</span>'),
+    "c": ('ig', '<b class="k-art__big">What top<br>teams do</b>'),
+    "d": ('x', '<b class="k-art__num">2x</b><span class="k-art__cap">more for email</span>'),
+    "e": ('mail', '<b class="k-art__num">60</b><span class="k-art__cap">seconds</span>'),
+}
+
+
 def post(net: str, label: str, title: str, when: str, tone: str) -> str:
-    return f'<div class="sp-pc"><span class="sp-pc__img sp-pc__img--{tone}"></span><p class="sp-pc__t">{net}<b>{label}</b></p><p class="sp-pc__x">{title}</p><p class="sp-pc__w">{when}</p></div>'
+    color, art = POST_ART[tone]
+    return f'<div class="sp-pc"><span class="sp-pc__img k-art k-art--{color}" aria-hidden="true">{art}</span><p class="sp-pc__t">{net}<b>{label}</b></p><p class="sp-pc__x">{title}</p><p class="sp-pc__w">{when}</p></div>'
 
 
 SOCIAL_BODY = f"""<div class="sp-cal">
@@ -269,9 +296,9 @@ RESULT_BODY = f"""<div class="sp-kpis"><p><span>Clicks</span><b>3,900</b></p><p>
 
 # word, id, line above the window, crumb, ask, tools, say, body
 FEATS = [
-    ("Learn", "brand", "Claritia reads your website and saves your voice, your colors and your readers.",
+    ("Learn", "brand", "Tia reads your website and saves your voice, your colors and your readers.",
      "brand.md", "Learn our brand from acme.com", 4, "I read 38 pages. Here is your voice, your colors and your readers.", BRAND_BODY),
-    ("Plan", "campaigns", "Type a goal. Claritia lists every piece, gives it a date and writes it in your voice.",
+    ("Plan", "campaigns", "Type a goal. Tia lists every piece, gives it a date and writes it in your voice.",
      "State of Email 2027", "Plan the launch of our State of Email report.", 6, "Here is the plan: 5 pieces over 3 days. 3 are ready, 2 need a look.", CAMP_BODY),
     ("Attract", "social", "One idea becomes a post for each network, set for the hour your followers are most active.",
      "Calendar", "Turn the report into posts for this week.", 3, "I wrote 5 posts and set them at your best hours. Friday is close, not best.", SOCIAL_BODY),
@@ -287,6 +314,8 @@ FEATS = [
 # The icon beside each word in the tour, by step id
 STEP_ICONS = {"brand": "globe", "campaigns": "flag", "social": "social", "forms": "form", "workflows": "flow", "results": "chart"}
 
+STEP_AREAS = {"brand": "identity", "campaigns": "campaigns", "social": "social", "forms": "forms", "workflows": "emails", "results": "campaigns"}
+
 
 def feats() -> str:
     steps = []
@@ -295,7 +324,7 @@ def feats() -> str:
         steps.append(f"""<li class="sp-step{" is-on" if n == 0 else ""}" id="{sid}" data-step="{n}">
 <button type="button" class="sp-step__h"><span class="sp-step__ic">{i(icon)}</span><span class="sp-step__w">{word_}</span></button>
 <div class="sp-step__more"><div><p class="sp-step__line">{line}</p></div></div>
-<div class="sp-step__pane">{win(crumb, ask, tools, say, body)}</div>
+<div class="sp-step__pane">{win(crumb, ask, tools, say, body, STEP_AREAS[sid])}</div>
 </li>""")
     return f"""<div class="sp-frame sp-tour" style="--steps:{len(FEATS)}">
 <div class="sp-tour__stick"><span class="sp-tour__rail" aria-hidden="true"><i></i></span><ol class="sp-tour__list">{"".join(steps)}</ol></div>
@@ -423,7 +452,7 @@ def faq() -> str:
 </section>"""
 
 
-MAIN = f"""{ICONS}
+MAIN = f"""{ICONS}{app_ui.SYMBOLS}
 <div class="sp">
 {hero()}
 {diff()}
@@ -438,8 +467,8 @@ MAIN = f"""{ICONS}
 
 TITLE = "Claritia: The Agentic Marketing Platform"
 DESC = "One platform for all Email, Social, Forms and Campaigns. Plan, write, post and send every piece from one workspace."
-CSS = '<link rel="stylesheet" href="/assets/sample.css?v=21">\n<link rel="stylesheet" href="/assets/ui-art.css?v=9">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=7">\n'
-JS = '<script src="/assets/sample.js?v=8" defer></script>\n'
+CSS = '<link rel="stylesheet" href="/assets/sample.css?v=22">\n<link rel="stylesheet" href="/assets/ui-art.css?v=9">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=8">\n' + app_ui.CSS
+JS = '<script src="/assets/sample.js?v=9" defer></script>\n'
 
 def main() -> None:
     # The home page. index.html also holds the header, phone menu and footer that tools/shell.py copies into every other

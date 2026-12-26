@@ -9,6 +9,7 @@ import json
 from collections import Counter
 import re
 
+import app_ui
 import connect
 import kit
 import nav
@@ -23,7 +24,7 @@ ROOT = shell.ROOT
 # (folder, data file, the first word of the breadcrumb)
 SECTIONS = [("platform", "pages.json", "Platform"), ("solutions", "solutions.json", "Solutions"), ("compare", "compare.json", "Compare")]
 DATA = {folder: json.loads((ROOT / "tools" / src).read_text()) for folder, src, _ in SECTIONS}
-CSS = ('<link rel="stylesheet" href="/assets/sample.css?v=21">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=7">\n'
+CSS = ('<link rel="stylesheet" href="/assets/sample.css?v=22">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=8">\n' + app_ui.CSS +
        '<link rel="stylesheet" href="/assets/pages.css?v=14">\n<link rel="stylesheet" href="/assets/ui-art.css?v=9">\n'
        f'<link rel="stylesheet" href="/assets/recook/workspace.css?v={shell.RC_V}">\n')
 JS = '<script src="/assets/sample.js?v=5" defer></script>\n'
@@ -66,7 +67,7 @@ def shot(p: dict) -> str:
     rows = [[cell(c) for c in r] for r in p["rows"]]
     acts = "".join(f'<span class="sp-act{" sp-act--on" if n == 0 else ""}">{esc(a)}</span>' for n, a in enumerate(p["acts"]))
     body = sample.table([esc(h) for h in p["head"]], rows) + f'<p class="sp-acts">{acts}</p>'
-    return sample.win(esc(p["crumb"]), esc(p["ask"]), p["tools"], esc(p["say"]), body)
+    return sample.win(esc(p["crumb"]), esc(p["ask"]), p["tools"], esc(p["say"]), body, by="claude" if p["slug"] == "mcp" else "tia")
 
 
 ANIM_V = 3
@@ -302,7 +303,7 @@ def who(p: dict) -> str:
 def product(p: dict, folder: str, top: str) -> str:
     """A product page: hero, a row for each app window, the green band, what else it does, who it's for, questions, the envelope."""
     me, mcp = people.PLATFORM[p["slug"]], p["slug"] == "mcp"
-    main = f"""{sample.ICONS}
+    main = f"""{sample.ICONS}{app_ui.SYMBOLS}
 <div class="sp">
 {hero(p, p["name"], top, me, folder)}
 {works(p) if not mcp else connect.guide() + connect.first() + connect.asks()}
@@ -374,7 +375,7 @@ def solution(p: dict, group: dict, folder: str, top: str) -> str:
     p = dict(p, h1=x["h1"], tone=x["tone"], lead=x["lead"], desc=x["lead"], anim=x["anim"], anim_alt=plus.ANIM_ALT[x["anim"]])
     if (ROOT / "assets/heroes/v" / f'{p["slug"]}.html').exists():  # this industry's own version of the animation
         p["anim"] = f'v/{p["slug"]}'
-    main = f"""{sample.ICONS}
+    main = f"""{sample.ICONS}{app_ui.SYMBOLS}
 <div class="sp">
 {hero(p, group["name"], top, me, folder)}
 {works(p)}
@@ -393,7 +394,7 @@ def page(p: dict, group: dict, folder: str, top: str) -> str:
     if folder == "solutions" and p["slug"] in plus.PAGES:
         return solution(p, group, folder, top)
     me = people.COMPARE[p["slug"]]
-    main = f"""{sample.ICONS}
+    main = f"""{sample.ICONS}{app_ui.SYMBOLS}
 <div class="sp">
 {hero(p, group["name"], top, me, folder)}
 {before_after(p, me)}

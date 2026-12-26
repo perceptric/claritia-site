@@ -1,0 +1,127 @@
+/* The Claritia app as the website draws it (tools/app_ui.py): the gray shell, the sidebar, the white page panel, Tia
+   and her chat. Colors, sizes and shadows are the app's own (claritia: src/app/globals.css, light theme). Used by the
+   home page demo (sample-demo.css) and the product windows (sample.css). */
+
+:root {
+  --au-shell: #f1f1ef; --au-paper: #f7f7f5; --au-deep: #efefec; --au-chip: #e8e8e5;
+  --au-ink: #0a0a0a; --au-body: #2b2b2b; --au-muted: #595959; --au-line: #e3e3e0; --au-line-2: #ebebe8;
+  --au-ring: 0 0 0 1px rgba(0,0,0,.11), 0 1px 2px rgba(0,0,0,.05);
+  --au-lift: 0 0 0 1px rgba(0,0,0,.12), 0 1px 2px rgba(0,0,0,.08);
+  --au-pink: #be185d; --au-pink-w: #fce7f3; --au-sage: #086444; --au-sage-w: #e3f4ec; --au-amber: #b45309; --au-amber-w: #fdf0c7;
+  --au-rose: #b42318; --au-rose-w: #fdecea; --au-sky: #1e4f9a; --au-sky-w: #e2effd; --au-orange: #c2410c; --au-orange-w: #ffeadb;
+  --au-teal: #0f766e; --au-teal-w: #d5f5ef; --au-cyan: #0e7490; --au-cyan-w: #d4f4fa; --au-lilac: #5429d6; --au-lilac-w: #e9e3fd;
+}
+
+.au-i { flex: none; width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.au-i:has(use[href="#au-dots"]) { stroke-width: 2.8; }
+.au-lg { flex: none; width: 14px; height: 14px; }
+.au-gap { flex: 1 1 auto; }
+.au-tias { flex: none; width: 17px; height: 17px; }
+
+/* A colored icon tile: one color for each part of the app */
+.au-tile { flex: none; display: grid; place-items: center; width: 20px; height: 20px; border-radius: 6px; background: var(--au-chip); color: var(--au-body); }
+.au-tile .au-i { width: 12px; height: 12px; }
+.au-tile--lg { width: 28px; height: 28px; border-radius: 8px; }
+.au-tile--lg .au-i { width: 17px; height: 17px; }
+.au-tile--pink { background: var(--au-pink-w); color: var(--au-pink); }
+.au-tile--sage { background: var(--au-sage-w); color: var(--au-sage); }
+.au-tile--amber { background: var(--au-amber-w); color: var(--au-amber); }
+.au-tile--rose { background: var(--au-rose-w); color: var(--au-rose); }
+.au-tile--sky { background: var(--au-sky-w); color: var(--au-sky); }
+.au-tile--orange { background: var(--au-orange-w); color: var(--au-orange); }
+.au-tile--teal { background: var(--au-teal-w); color: var(--au-teal); }
+.au-tile--cyan { background: var(--au-cyan-w); color: var(--au-cyan); }
+.au-tile--lilac { background: var(--au-lilac-w); color: var(--au-lilac); }
+
+/* The window: sidebar, then the page and Tia in one white panel */
+.au-app { --au-tia: 292px; display: grid; grid-template-columns: 172px minmax(0, 1fr); min-width: 0; min-height: 0; padding: 6px 6px 6px 0; border-radius: 16px; background: var(--au-shell); color: var(--au-body); font-size: 13px; line-height: 18px; letter-spacing: -.006em; text-align: left; box-shadow: 0 30px 60px -28px rgba(8,100,68,.35), 0 0 0 1px rgba(0,0,0,.08); overflow: hidden; }
+.au-side { display: flex; flex-direction: column; min-height: 0; padding: 6px 8px 4px; }
+.au-brand { display: flex; align-items: center; gap: 8px; padding: 0 6px; color: var(--au-body); }
+.au-brand b { flex: 1 1 auto; font-size: 15px; font-weight: 600; letter-spacing: -.03em; color: var(--au-ink); }
+.au-mark { width: 22px; height: 22px; }
+.au-ws { padding: 3px 6px 8px; font-size: 12px; line-height: 16px; color: var(--au-muted); }
+.au-create { display: flex; align-items: center; justify-content: center; gap: 6px; height: 32px; margin-bottom: 8px; border-radius: 8px; background: #fff; box-shadow: var(--au-lift); font-weight: 600; color: var(--au-ink); }
+.au-create .au-i { width: 13px; height: 13px; }
+.au-side__l { margin: 12px 6px 4px; font-size: 11.5px; line-height: 16px; font-weight: 500; color: var(--au-muted); }
+.au-nav { display: flex; align-items: center; gap: 8px; height: 30px; padding: 0 6px; border-radius: 8px; font-weight: 500; white-space: nowrap; }
+.au-nav.is-on { background: #fff; box-shadow: var(--au-lift); font-weight: 600; color: var(--au-ink); }
+.au-nav__more { width: 13px; height: 13px; margin-left: auto; color: var(--au-muted); }
+.au-side__gap { flex: 1 1 auto; }
+.au-me { display: flex; align-items: center; gap: 8px; height: 32px; padding: 0 6px; font-weight: 500; white-space: nowrap; }
+.au-me img { width: 22px; height: 22px; border-radius: 50%; object-fit: cover; }
+.au-panel { display: grid; grid-template-columns: minmax(0, 1fr) var(--au-tia); min-width: 0; min-height: 0; border-radius: 11px; background: #fff; box-shadow: var(--au-ring); overflow: hidden; }
+.au-page { display: grid; min-width: 0; min-height: 0; }
+
+/* A page's header */
+.au-head { flex: none; display: flex; align-items: center; gap: 8px; min-height: 50px; padding: 0 14px 0 16px; border-bottom: 1px solid var(--au-line); white-space: nowrap; }
+.au-head > b { min-width: 0; overflow: hidden; text-overflow: ellipsis; font-size: 18px; line-height: 24px; font-weight: 700; letter-spacing: -.028em; color: var(--au-ink); }
+.au-head__c { margin-left: 2px; color: var(--au-muted); }
+.au-head > .au-i { width: 16px; height: 16px; margin-left: 6px; }
+.au-btn { flex: none; display: inline-flex; align-items: center; gap: 6px; height: 28px; padding: 0 10px; border-radius: 7px; background: #fff; box-shadow: var(--au-lift); font-size: 12.5px; font-weight: 500; color: var(--au-ink); white-space: nowrap; }
+.au-btn .au-i { width: 13px; height: 13px; }
+.au-btn--ink { background: var(--au-ink); color: #fff; box-shadow: none; }
+.au-btn--bare { background: none; box-shadow: none; color: var(--au-body); }
+.au-tag { flex: none; display: inline-flex; align-items: center; height: 21px; padding: 0 7px; border-radius: 6px; font-size: 12px; font-weight: 500; white-space: nowrap; }
+.au-tag--gray { background: var(--au-chip); color: var(--au-ink); }
+.au-tag--green { background: var(--tag-green); color: var(--tag-green-ink); }
+.au-tag--blue { background: var(--tag-blue); color: var(--tag-blue-ink); }
+.au-tag--orange { background: var(--tag-orange); color: var(--tag-orange-ink); }
+
+/* Tia */
+.tia-b { flex: none; display: block; overflow: visible; }
+.tia__w { opacity: 0; }
+.tia__p { transform: translate(var(--ex, 0px), var(--ey, 0px)); transition: transform .12s linear; }
+.tia-b--thinking .tia__p { transform: translate(2.5px, -3px); }
+.tia__e, .tia__s { transform-box: fill-box; transform-origin: center; }
+@media (prefers-reduced-motion: no-preference) {
+  .tia__e { animation: tia-blink 5.2s linear infinite; }
+  .tia__s { animation: tia-twinkle 3.6s ease-in-out infinite; }
+  .tia-b--thinking .tia__b { animation: tia-bob 1.6s ease-in-out infinite; }
+  .tia-b--thinking .tia__s { animation: tia-turn 1.6s ease-in-out infinite; }
+  .on > .tia-b--happy { animation: tia-hop .7s var(--ease-out); }
+  .on > .tia-b--happy .tia__w { animation: tia-smile 2.4s linear; }
+}
+@keyframes tia-blink { 0%, 94%, 98%, 100% { transform: none; } 96% { transform: scaleY(.1); } }
+@keyframes tia-twinkle { 0%, 100% { transform: none; } 50% { transform: scale(.7) rotate(20deg); } }
+@keyframes tia-turn { 0%, 100% { transform: rotate(0); } 50% { transform: rotate(90deg) scale(1.15); } }
+@keyframes tia-bob { 50% { transform: translateY(-3px); } }
+@keyframes tia-hop { 0% { transform: none; } 35% { transform: translateY(-5px) rotate(-6deg); } 70% { transform: translateY(0) rotate(3deg); } 100% { transform: none; } }
+@keyframes tia-smile { 0%, 85% { opacity: 1; } 100% { opacity: 0; } }
+
+/* Tia's panel */
+.au-tia { display: flex; flex-direction: column; min-width: 0; min-height: 0; border-left: 1px solid var(--au-line); background: #fff; }
+.au-tia__top { flex: none; display: flex; align-items: center; gap: 7px; min-height: 40px; padding: 0 12px; border-bottom: 1px solid var(--au-line); white-space: nowrap; }
+.au-tia__top b { font-size: 14px; font-weight: 600; color: var(--au-ink); }
+.au-tia__top > span:not(.au-gap) { min-width: 0; overflow: hidden; text-overflow: ellipsis; font-size: 12.5px; color: var(--au-muted); }
+.au-tia__top > .au-i { margin-left: 5px; }
+.au-in { flex: none; margin: 0 10px 10px; padding: 9px 10px 8px; border-radius: 14px; background: #fff; box-shadow: 0 0 0 1px rgba(0,0,0,.12), 0 8px 18px -8px rgba(0,0,0,.14); }
+.au-chip { display: inline-flex; align-items: center; gap: 5px; max-width: 100%; height: 21px; padding: 0 6px; border-radius: 6px; background: var(--au-chip); font-size: 11.5px; font-weight: 500; color: var(--au-ink); white-space: nowrap; }
+.au-chip .au-i { width: 10px; height: 10px; }
+.au-in__line { min-height: 20px; margin-top: 6px; color: var(--au-ink); }
+.au-in__ph { color: var(--au-muted); }
+.au-in__bar { display: flex; align-items: center; gap: 9px; margin-top: 8px; color: var(--au-body); }
+.au-model { display: inline-flex; align-items: center; gap: 5px; font-size: 12.5px; font-weight: 500; }
+.au-model .au-i { width: 11px; height: 11px; }
+.au-go { display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: var(--au-chip); color: var(--au-ink); transition: background-color .2s, color .2s; }
+.au-go .au-i { width: 13px; height: 13px; }
+.au-in:has(.k-in__t:not(:empty)) .au-go { background: var(--au-ink); color: #fff; }
+.au-made { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; font-size: 12.5px; color: var(--au-muted); }
+.au-made > span { padding: 2px 7px; border-radius: 6px; background: var(--au-paper); box-shadow: 0 0 0 1px var(--au-line); }
+.au-made b { font-weight: 500; color: var(--au-ink); }
+.au-work { display: flex; align-items: center; gap: 9px; padding: 9px 10px; border-radius: 10px; box-shadow: 0 0 0 1.5px var(--au-ink); }
+.au-work .au-tile { width: 28px; height: 28px; border-radius: 8px; }
+.au-work .au-tile .au-i { width: 16px; height: 16px; }
+.au-work > span:nth-child(2) { flex: 1 1 auto; min-width: 0; }
+.au-work b { display: block; font-weight: 600; color: var(--au-ink); }
+.au-work small { display: block; font-size: 11.5px; line-height: 15px; color: var(--au-muted); }
+
+/* Less room: the sidebar folds to its icons */
+@media (max-width: 1240px) {
+  .au-app { --au-tia: 264px; grid-template-columns: 46px minmax(0, 1fr); }
+  .au-side { align-items: center; padding: 6px 6px 4px; }
+  .au-brand b, .au-brand .au-i, .au-ws, .au-create span, .au-create .au-i:last-child, .au-side__l, .au-nav > span:not(.au-tile), .au-nav__more, .au-me span { display: none; }
+  .au-brand { padding: 0; margin-bottom: 12px; }
+  .au-tia__top { padding: 0 10px; gap: 6px; }
+  .au-tia__top > .au-i { margin-left: 2px; }
+  .au-create, .au-nav { width: 32px; justify-content: center; padding: 0; }
+}

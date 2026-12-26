@@ -10,6 +10,9 @@
   copied in as one file and never edited. It draws every moving line drawing (`assets/recook/figures.js`),
   and `assets/recook/recook.js` loads it only when a drawing comes near. Ask before adding another.
 - The look follows `BRAND.md` and the Claritia design system (https://claude.ai/artifact/2ZKbX3ATfS3Fr7LnEVTUkA).
+- The product pictures copy the real app: `tools/app_ui.py` and `assets/app-ui.css` draw its sidebar, page headers,
+  colors and Tia, and the home page demo (`tools/sample_scenes.py`) and tour windows (`win()` in `tools/sample.py`) use
+  them. When the app's look changes, change it there, raise `APP_V` and rebuild.
 - The header, phone menu and footer are written into `index.html` by `tools/nav.py` (edit the menus there).
   `tools/sample.py` builds the home page around them, and `tools/home.py` (with `tools/home_workspace.py`, the "One
   workspace" windows) is its second half: people, moving drawings and the closing envelope, styled in `assets/recook/`. `tools/shell.py` copies them into every generated page, so after changing
