@@ -32,7 +32,7 @@ This table puts the main differences side by side. "App emails" are the ones you
 | | Resend | Brevo |
 |---|---|---|
 | Made for | Developers | Small marketing and sales teams |
-| Free plan | 3,000 app emails, plus newsletters to 1,000 contacts | Yes, though we couldn't read its limits |
+| Free plan | 3,000 app emails, plus newsletters to 1,000 contacts | [300 emails a day](https://help.brevo.com/hc/en-us/articles/208580669-FAQs-What-are-the-limits-of-the-Free-plan) |
 | First paid plan | $20 for 50,000 app emails | $9 for 5,000 emails of any kind |
 | Newsletter price follows | Contacts | Emails sent |
 | Email editor | For newsletters and templates | Drag and drop, for everything |
@@ -117,7 +117,7 @@ Tom's newsletter | 4,000 | -500 too many
 pop: flag | Both draw on one number | The app needs its share too
 :::
 
-The team is 500 emails short, and some of what is missing could be sign-in codes. Brevo's page doesn't explain what happens past the limit, so ask its support team in advance. Then choose a step with enough room for your biggest month and not only for an ordinary one.
+The team is 500 emails short, and some of what is missing could be sign-in codes. Brevo's [terms](https://www.brevo.com/legal/termsofuse/) say that sending is suspended when you reach the limit, so the team would have to buy more emails or wait for the next month. Choose a step with enough room for your biggest month and not only for an ordinary one.
 
 On Resend this can't happen, because the two kinds of email are counted separately. However many newsletters Tom sends, the app's allowance stays the same. The price of that safety is that the newsletter side has its own plan to pay for once you pass 1,000 contacts.
 

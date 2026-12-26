@@ -21,7 +21,7 @@ We'll take those two first, then compare the prices, the limits of Zoho Campaign
 - Zoho gives you 5 users for free, 10 on Standard and 20 on Professional. Mailchimp gives you 1, 3 or 5 before Premium.
 - Zoho's paid plans have unlimited emails. Mailchimp allows 10 to 15 for each contact.
 - Zoho's deeper automations, and content that changes by reader, are on its Professional plan.
-- Mailchimp has more templates (about 300) and more than 300 connections to outside apps.
+- Mailchimp has more than 300 connections to outside apps and a large template library.
 
 The numbers come from [Zoho's](https://www.zoho.com/campaigns/pricing.html) and [Mailchimp's](https://mailchimp.com/pricing/marketing/) pricing pages on December 22, 2026, billed monthly. Zoho adds local tax on top.
 
@@ -95,7 +95,7 @@ A lower price usually means that something is left out or sold separately. In Zo
 
 **The CRM can fill your list for you.** The connection that saves work can also add more contacts than you've paid for, because a CRM often holds years of old leads. When you set it up, choose which people come across, such as customers and recent leads, and leave the rest where they are.
 
-**There are fewer templates.** Standard includes about 120, and Mailchimp has around 300. This makes little difference if you design one template and use it every month, which is what many small teams do.
+**The template library may be smaller.** Standard includes about 120, and Mailchimp has a large library but gives no clear total. This makes little difference if you design one template and use it every month, which is what many small teams do.
 
 ## What Mailchimp does better than Zoho Campaigns
 
@@ -143,7 +143,7 @@ It costs more than Zoho Campaigns at every size. For 2,500 people at four emails
 
 ### Is Zoho Campaigns better than Mailchimp?
 
-It's better for teams that already use Zoho, and for anyone who needs many logins at a low price. Mailchimp is better if you use a wide mix of outside apps, want more templates, or are new to email marketing.
+It's better for teams that already use Zoho, and for anyone who needs many logins at a low price. Mailchimp is better if you use a wide mix of outside apps or are new to email marketing.
 
 ### Is Zoho Campaigns free?
 

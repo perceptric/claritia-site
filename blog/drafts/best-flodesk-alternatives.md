@@ -256,7 +256,7 @@ The price follows your emails, and contacts are unlimited. It starts at $8 a mon
 
 **Best for:** connecting email to the other tools you use
 
-[Mailchimp](https://mailchimp.com/) is an email marketing tool with over 300 integrations and more than 300 templates.
+[Mailchimp](https://mailchimp.com/) is an email marketing tool with over 300 integrations and a large template library.
 
 The integrations are the reason to consider it. If you take bookings in one system and payments in another, your customer list is in both of them and up to date in neither. Mailchimp is likely to connect to at least one, so new customers can reach your email list without anyone copying them over. Its Standard plan has five seats, and support by email and chat is available around the clock.
 

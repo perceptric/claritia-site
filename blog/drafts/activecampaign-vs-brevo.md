@@ -127,7 +127,7 @@ Most companies are somewhere between 5,000 and 150,000 emails a month, and for t
 
 Emails keep a lead warm, but in a business like this one, a person closes the sale. The solar company's two salespeople need to see where each quote stands: who is waiting for a survey, who has the paperwork, and who hasn't answered in two weeks. Such a view is usually called a pipeline.
 
-Brevo gives you a sales tool at no cost for one seat. Sales Essentials adds more for $27.92 a month (shown with yearly billing), also with one seat. Sales Advanced is $58.50 a month for each person and appears beside the larger plans. One salesperson can therefore start for free, and a team of two should look closely at which of these allows a second seat.
+Brevo gives you a sales tool at no cost for one seat. Sales Essentials adds more for $27.92 a month (shown with yearly billing), also with one seat. Sales Advanced is $58.50 a month for each person and appears beside the larger plans. One salesperson can therefore start for free. A second one needs Sales Essentials, where each extra seat costs the same again, so the solar company's two salespeople would pay $55.84 a month on top of the email plan.
 
 ActiveCampaign sells its pipeline and sales tools as add-ons, available from the Plus plan. The pricing page doesn't show how much they cost. Ask for that number before you compare anything else, because the price of Plus alone leaves out the part this company needs most.
 
@@ -185,7 +185,7 @@ No. A sign-up form can trigger one follow-up email, but multi-step automation st
 
 ### How many users do ActiveCampaign and Brevo include?
 
-ActiveCampaign includes one user on Starter and Plus, and three on Pro. Brevo describes Starter as best for single users and gives ten seats on Professional. Its page doesn't state a number for Standard, so ask.
+ActiveCampaign includes one user on Starter and Plus, and three on Pro. Brevo describes Starter as best for single users and gives ten seats on Professional. Standard includes one login, and you can [add up to two more](https://help.brevo.com/hc/en-us/articles/4409354969746-Customize-your-plan-with-add-ons) for $12 a month each, billed monthly.
 
 ### Can you try ActiveCampaign and Brevo for free?
 

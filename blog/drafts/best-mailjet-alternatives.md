@@ -58,7 +58,7 @@ MailerLite: 2500
 MailerSend: 500
 :::
 
-We read these numbers on December 22, 2026. Brevo also has a free plan, but we couldn't read its limit. Claritia has a 30-day trial and no free plan after that.
+We read these numbers on December 22, 2026. Brevo also has a free plan, which sends up to [300 emails a day](https://help.brevo.com/hc/en-us/articles/208580669-FAQs-What-are-the-limits-of-the-Free-plan). Claritia has a 30-day trial and no free plan after that.
 
 As the chart shows, only Sender gives you more free emails than Mailjet does. If you're on Mailjet's free plan and you leave for any of the others, you'll be able to send less.
 

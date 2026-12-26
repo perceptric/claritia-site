@@ -85,7 +85,7 @@ If you're somewhere between 100,000 and 150,000 emails, ask Brevo whether Standa
 
 Its weak point is how far back you can look. You can search three days of activity on Essentials and seven on Pro. If a guest calls about a ticket that was sent last week, you may not be able to see what happened to it. You can buy a longer history from Pro up.
 
-Brevo handles this kind of email well enough for most small shops. There are two questions to ask before you depend on it. The first is how long it keeps records, since the pricing page doesn't say. The second is what happens when the monthly allowance runs out. Newsletters and receipts draw on the same number, so a large newsletter at the end of the month could leave too little for the receipts that follow it. The page doesn't explain that case.
+Brevo handles this kind of email well enough for most small shops. There are two things to know before you depend on it. The first is how long it keeps records, which the pricing page doesn't say, so ask. The second is what happens when the monthly allowance runs out. Brevo's [terms](https://www.brevo.com/legal/termsofuse/) say that sending is suspended at that point. Newsletters and receipts draw on the same number, so a large newsletter at the end of the month could leave too little for the receipts that follow it.
 
 ## Email marketing
 
@@ -105,9 +105,9 @@ Price and sending decide most cases. The three points below are smaller, but eac
 
 ### Number of users
 
-Brevo describes Starter as best for single users. Its page doesn't give a number of seats for Standard, and Professional has ten. SendGrid gives you one teammate besides yourself on Essentials and on Basic, and the next plan up on either side allows 1,000.
+Brevo describes Starter as best for single users. Standard includes one login, and you can [add up to two more](https://help.brevo.com/hc/en-us/articles/4409354969746-Customize-your-plan-with-add-ons) for $12 a month each. Professional has ten. SendGrid gives you one teammate besides yourself on Essentials and on Basic, and the next plan up on either side allows 1,000.
 
-For an owner and one assistant, SendGrid's small plans are enough, and Brevo's Standard may be. If four or five people need to log in, get the exact number from Brevo in writing first.
+For an owner and one assistant, SendGrid's small plans are enough, and Brevo Standard is $30 a month with the second login. If four or five people need to log in, Brevo Standard is too small, and the next plan is $499.
 
 ### Support
 

@@ -170,7 +170,7 @@ So far HubSpot has looked like the better deal for a very small team, because a 
 
 The automation row needs a word of explanation, because the two tools don't count the same thing. An action is a single step, such as sending one email, so a welcome series of a few emails already uses several of the ten. A flow is a whole series with its own steps, and two hundred of them is far more than most small businesses will build.
 
-Mailchimp puts the rest of its effort into the email itself as well. It offers more than 300 templates, a Free plan for up to 250 contacts, and texts as an extra on paid plans.
+Mailchimp puts the rest of its effort into the email itself as well. It offers a large template library, a Free plan for up to 250 contacts, and texts as an extra on paid plans.
 
 [![Mailchimp's homepage, showing its email builder](/assets/blog/tools/mailchimp.webp)](https://mailchimp.com/)
 

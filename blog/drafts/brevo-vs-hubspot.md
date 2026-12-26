@@ -7,7 +7,7 @@ logos: /assets/logos/brevo.svg, /assets/logos/hubspot.svg
 date: 2027-05-25
 ---
 
-Brevo is an email marketing tool with automation, text messages and a small CRM. HubSpot is a much larger system that keeps marketing, sales and customer records in one place. For most small teams, Brevo is enough, and with yearly billing it costs under $50 a month even if you add a paid seat for sales. HubSpot becomes worth its price when several people in sales and marketing work with the same customers and need to see everything in one record.
+Brevo is an email marketing tool with automation, text messages and a small CRM. HubSpot is a much larger system that keeps marketing, sales and customer records in one place. For a small team that mainly sends email, Brevo is enough, and it starts at $18 a month for one login or $42 for three. HubSpot becomes worth its price when several people in sales and marketing work with the same customers and need to see everything in one record.
 
 The choice is difficult because both companies can look right on the day you compare them. HubSpot does more, and it's natural to think that a growing business should buy the tool it will grow into. But the full version costs hundreds of dollars a month, and it takes someone's time to run. A small team can end up paying for a system that it uses mainly to send a newsletter.
 
@@ -18,6 +18,7 @@ This guide starts with six questions about how your team works, because the answ
 ## Key takeaways
 
 - Brevo Standard is $18 a month for 5,000 emails and includes unlimited automations.
+- For a team of three, Brevo costs $42 a month and HubSpot Starter $60. With Brevo's paid sales tools it's $73, and HubSpot is cheaper.
 - HubSpot also has a low entry price. It's free for two people, or $20 a seat for Starter.
 - The expensive step is HubSpot Professional, at $890 a month plus a one-time $3,000 for onboarding.
 - Brevo has a large step of its own. Professional costs $499 a month and covers 150,000 emails and ten seats.
@@ -62,12 +63,13 @@ HubSpot has the better CRM. If the groomer keeps notes on every dog and every cl
 
 ### 2. Cost for a team of three
 
-A few years later, the groomer has three vans and two employees, and all three people need to log in. This is where the two ways of charging begin to separate, because HubSpot Starter charges for each seat and Brevo charges for emails.
+A few years later, the groomer has three vans and two employees, and all three people need to log in. This is where the two ways of charging begin to separate, because HubSpot Starter charges the same for every seat, and Brevo charges for emails and adds a smaller fee for each extra login. All three totals are billed monthly:
 
-- **HubSpot Starter:** 3 seats at $20 each come to $60 a month, paid monthly.
-- **Brevo Standard with a sales seat:** the email plan is $16.17 a month with yearly billing. One Sales Essentials seat, which the page shows with yearly billing too, is $27.92. Together they are $44.09 a month.
+- **HubSpot Starter:** 3 seats at $20 each come to $60 a month.
+- **Brevo Standard with three logins:** the email plan is $18. Brevo's [help center](https://help.brevo.com/hc/en-us/articles/4409354969746-Customize-your-plan-with-add-ons) lists each extra login at $12, for up to three people in total, so this comes to $42 a month.
+- **The same Brevo plan with paid sales tools:** one Sales Essentials seat adds $31, which makes $73 a month.
 
-Brevo is about $16 cheaper, but the two aren't equal. The HubSpot price covers three people, while the Brevo price covers sales tools for one. Brevo's page also doesn't say how many people can log in on Standard. If the answer turns out to be one, HubSpot is the better deal for this business, so ask before you decide.
+If the three people mainly share the emails, Brevo is $18 cheaper, and its free sales tool covers one of them. Once the business needs the paid sales tools, HubSpot is $13 cheaper. Its price also covers the CRM for all three people, while Brevo's covers sales tools for one. The groomer's team looks after the same clients together, so HubSpot Starter is the better deal here.
 
 ### 3. Cost of the Professional plans
 
@@ -148,7 +150,7 @@ Sometimes a team says that it needs a bigger tool when the actual problem is tha
 
 ![A form answer in Claritia starting two different follow-ups](/assets/blog/ui/ui-forms-follow-up.webp)
 
-The Growth plan costs $49 a month and includes 10,000 emails and five social accounts, with no limit on contacts or logins. For the three-van business, that is more than Brevo's $44.09 and less than HubSpot's $60.
+The Growth plan costs $49 a month and includes 10,000 emails and five social accounts, with no limit on contacts or logins. For the three-van business, that is more than the $42 for Brevo with three logins and less than HubSpot's $60.
 
 Claritia has no CRM of its own. A team that needs one can connect it to [HubSpot](/integrations/hubspot) on a paid plan and use HubSpot for sales. And if you only send a monthly newsletter, Brevo costs less and does that well.
 
@@ -168,7 +170,7 @@ You're paying for a system that covers marketing, sales and customer records tog
 
 ### Does Brevo have a CRM?
 
-It has sales tools with one free seat, and a paid level from $27.92 a month that adds custom pipelines and sales automation. For a small team that tracks a few dozen deals, that's often enough.
+It has sales tools with one free seat, and a paid level from $31 a month, or $27.92 billed yearly, that adds custom pipelines and sales automation. For a small team that tracks a few dozen deals, that's often enough.
 
 ### Can I use Brevo and HubSpot together?
 

@@ -228,7 +228,7 @@ One question decides whether Brevo is right for you. The pricing page mentions 5
 **Cons:**
 - Unclear contact allowance
 - One landing page on Standard
-- The number of logins on Standard isn't given
+- Standard stops at three logins, and the second and third cost $12 a month each
 
 **Pricing (from 5,000 emails a month, billed monthly):**
 - Starter: $9, without automations
@@ -266,7 +266,7 @@ To compare the prices, we used two sample users with 2,000 contacts each: a solo
 
 | Tool | Type | Solo agent | Team of five |
 |---|---|---|---|
-| [Brevo](https://www.brevo.com/pricing/) | Email, priced by volume | $18 | Ask about logins |
+| [Brevo](https://www.brevo.com/pricing/) | Email, priced by volume | $18 | Stops at 3 logins |
 | [MailerLite](https://www.mailerlite.com/pricing) | Newsletters | $33 | $49 |
 | [Mailchimp](https://mailchimp.com/pricing/marketing/) | Newsletters, many connections | $45 | $60 |
 | [Flodesk](https://flodesk.com/pricing) | Designed newsletters | $46 | Stops at 3 logins |

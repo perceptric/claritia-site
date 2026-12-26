@@ -73,7 +73,7 @@ When two plans cost the same, the question is what each one spends the money on.
 
 **AWeber Plus removes the limits.** Lists, segments, automations, landing pages and users are all unlimited. You don't have to plan around a number, and you don't have to decide which colleague gets the last login. This suits an office where many people help with the emails, or someone who builds a new landing page for every event.
 
-**Mailchimp Standard gives you more ways to study your audience.** You can test several changes to an email at once, build custom reports, divide your list into detailed segments, and copy ready-made flows instead of designing your own. There are around 300 templates to start from as well. It suits a business where one or two people look after the emails and want to know why one did better than another.
+**Mailchimp Standard gives you more ways to study your audience.** You can test several changes to an email at once, build custom reports, divide your list into detailed segments, and copy ready-made flows instead of designing your own. There's a large template library to start from as well. It suits a business where one or two people look after the emails and want to know why one did better than another.
 
 [![Mailchimp's homepage](/assets/blog/tools/mailchimp.webp)](https://mailchimp.com/)
 

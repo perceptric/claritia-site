@@ -90,7 +90,7 @@ The price you start with won't stay the same, and because the two tools count di
 | You send one extra email this month | It uses up your allowance | Nothing, if you're within ten to fifteen per contact |
 | 300 people unsubscribe | You stop paying to email them | They keep counting until you archive them |
 | Your shop sends 900 order emails | They come out of the same allowance | Those need Mailchimp's transactional add-on |
-| You go past the limit | Not explained on its pricing page | Sending carries on, and an extra block of contacts is added to your bill |
+| You go past the limit | [Sending is suspended](https://www.brevo.com/legal/termsofuse/) until the allowance resets or you buy more emails | Sending carries on, and an extra block of contacts is added to your bill |
 
 ### Keeping a Mailchimp bill down
 
@@ -104,7 +104,7 @@ Timing matters as well. Mailchimp bills on your [busiest day for contacts](https
 
 ### Keeping a Brevo bill down
 
-Brevo's price doesn't follow your contacts, so what you need to watch is the calendar. The garden center's sends rise from 6,000 in March to 24,000 in April. If it forgets to choose a larger step, it could reach its limit in the first weeks of its best season. If it forgets to go back down in June, it pays the spring price for a quiet summer. Two reminders, one in late March and one in early June, prevent both.
+Brevo's price doesn't follow your contacts, so what you need to watch is the calendar. The garden center's sends rise from 6,000 in March to 24,000 in April. If it forgets to choose a larger step, it could reach its limit in the first weeks of its best season, and its emails would stop. If it forgets to go back down in June, it pays the spring price for a quiet summer. Two reminders, one in late March and one in early June, prevent both.
 
 ## Brevo vs Mailchimp plans
 
@@ -133,8 +133,8 @@ A test takes a little extra work each time, so it's most useful for emails that 
 
 Most small businesses will choose between these two, because both can send automatic emails without a tight limit.
 
-- **Brevo Standard:** $18 for 5,000 emails, with unlimited automations, A/B tests, heatmaps that show where people click, and one landing page. It also removes the Brevo logo.
-- **Mailchimp Standard:** $20 for 500 contacts and $45 for 1,500. The higher price brings about 300 templates, five logins and more than 300 app connections.
+- **Brevo Standard:** $18 for 5,000 emails, with unlimited automations, A/B tests, heatmaps that show where people click, and one landing page. It also removes the Brevo logo. One login is included, and you can [add up to two more](https://help.brevo.com/hc/en-us/articles/4409354969746-Customize-your-plan-with-add-ons) for $12 a month each.
+- **Mailchimp Standard:** $20 for 500 contacts and $45 for 1,500. The higher price brings a large template library, five logins and more than 300 app connections.
 
 Look at what you'd use from Mailchimp's list. The five logins matter if several people work on your emails. The connections matter if your customers' details are in another app and need to reach your email tool. A business with one marketer and few other apps would pay for both and use neither.
 
@@ -177,12 +177,10 @@ For the garden center, 900 is a small addition. For a shop with many orders and 
 
 ## What to ask Brevo before you buy a plan
 
-Brevo's pricing page is clear about emails and less clear about everything else. We couldn't find answers to these four questions on it:
+Brevo's pricing page is clear about emails and less clear about everything else. Its help center and its terms answer two common questions: Standard can have up to three logins, and sending is suspended when you reach your limit. We couldn't find answers to these two:
 
 1. How many contacts can I store on this plan?
-2. How many people can log in on Standard?
-3. What happens on the day I reach my email limit?
-4. What's the sending limit on the free plan?
+2. What happens to a newsletter that is only partly sent when I reach my limit?
 
 The answers may be perfectly good. The reason to ask first is that moving a list takes work, and you don't want to discover a limit after you've moved. The first question matters most in this comparison, because Brevo's main advantage is a low price for a long list. If your plan only holds part of that list, the advantage is gone.
 
@@ -190,31 +188,31 @@ Put your own numbers in the message, so the reply fits your case. The garden cen
 
 :::email
 from: The garden center
-subject: Three questions before I sign up
+subject: Two questions before I sign up
 Hi, I have 6,000 contacts. I'd send 6,000 emails in a quiet month and up to 30,000 in May.
-Would all of my contacts fit on Standard, and can two of us log in?
-What happens to a newsletter that is partly sent when I reach my limit?
+Would all of my contacts fit on Standard?
+If I reach my limit in the middle of a newsletter, can the rest go out the same day once I buy more emails?
 :::
 
-The last question is important for any seasonal business. If sending stopped halfway through the list in the second week of April, half the customers wouldn't hear about that week's plants, and the garden center could lose sales in its busiest season.
+The second question is important for any seasonal business. If sending stopped halfway through the list in the second week of April, half the customers wouldn't hear about that week's plants, and the garden center could lose sales in its busiest season.
 
 ***Pro tip:** Ask by email or chat, and save the reply. Plans change, and a dated written answer helps if your bill ever differs from what you were told.*
 
 ## Which should you choose, Brevo or Mailchimp?
 
-Choose Brevo if you write rarely to many people. Choose Mailchimp if you write often to fewer people. The number of logins can change the answer, because Mailchimp states how many each plan includes and we couldn't find it for Brevo Standard.
+Choose Brevo if you write rarely to many people. Choose Mailchimp if you write often to fewer people. The number of logins can change the answer, because Mailchimp Standard includes five and Brevo Standard stops at three, with the second and third at $12 a month each.
 
 | Your situation | Best choice |
 |---|---|
 | A big list, with one or two emails a month | Brevo |
 | A small shop that sends receipts and a newsletter | Brevo Standard |
 | A newsletter that goes out twice a week | Mailchimp Standard |
-| Four or five people who share the work | Mailchimp Standard, which states its five logins |
+| Four or five people who share the work | Mailchimp Standard, which includes five logins |
 | Fewer than 250 contacts and a small budget | Try both free plans |
 
 If you send very often, check one more limit. Mailchimp Standard includes twelve emails a month for each contact. Two newsletters a week fit within that, but three can go past it in a longer month, so price Premium as well if you send that often.
 
-For the garden center, we would choose Brevo. It has a long list, writes about once a month for most of the year, and needs only two logins. The recommendation depends on one answer, which is whether the plan has room for 6,000 contacts.
+For the garden center, we would choose Brevo. It has a long list, writes about once a month for most of the year, and needs only two logins, so the second one would add $12 a month. The recommendation depends on one answer, which is whether the plan has room for 6,000 contacts.
 
 ## Claritia as an alternative to Brevo and Mailchimp
 
@@ -256,7 +254,7 @@ Usually, if you send fewer than about five emails a month to each person. One mo
 
 ### Do Brevo and Mailchimp both have a free plan?
 
-Yes. Mailchimp's covers 250 contacts and 500 emails a month. Brevo's is described as free forever and needs no card, but Brevo [removes free accounts](https://help.brevo.com/hc/en-us/articles/4410311028626-About-the-deletion-of-inactive-Free-plan-accounts) that nobody has used for four months. Log in now and then to keep yours.
+Yes. Mailchimp's covers 250 contacts and 500 emails a month. Brevo's sends up to [300 emails a day](https://help.brevo.com/hc/en-us/articles/208580669-FAQs-What-are-the-limits-of-the-Free-plan), is described as free forever and needs no card, but Brevo [removes free accounts](https://help.brevo.com/hc/en-us/articles/4410311028626-About-the-deletion-of-inactive-Free-plan-accounts) that nobody has used for four months. Log in now and then to keep yours.
 
 ### Does Brevo have a daily sending limit?
 

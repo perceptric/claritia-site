@@ -95,7 +95,7 @@ One person can make a good-looking email in either tool. Both have drag-and-drop
 
 **Campaign Monitor** has more tools for this problem. On Premier, you can lock parts of an email, so that a curator can change the text and can't move the logo. Essentials includes a preview of how an email will look in different inboxes, which helps you find a broken layout before your readers do. Its newer Marketing Studio can also draft emails and images with your branding already in place.
 
-**Mailchimp** gives you more to start from, with around 300 templates. On Standard, you can save templates in your own branding and give people different roles, such as author or viewer, which limits who can send an email. That prevents mistakes with the send button, but a role doesn't protect the design in the way that a locked section does.
+**Mailchimp** gives you a large template library to start from. On Standard, you can save templates in your own branding and give people different roles, such as author or viewer, which limits who can send an email. That prevents mistakes with the send button, but a role doesn't protect the design in the way that a locked section does.
 
 There's one more difference if a designer codes your emails by hand. Campaign Monitor includes custom-coded templates from Lite, its cheapest plan. In Mailchimp, you can build them on Essentials, but you need Standard to send them.
 

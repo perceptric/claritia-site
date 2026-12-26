@@ -43,7 +43,7 @@ The table shows Starter and Standard at their smallest size. That was the only s
 
 The largest gap in the table is between Standard and Professional. The price goes from $18 to $499 because Professional is made for a different kind of customer: a team that sends 150,000 emails a month or more and wants WhatsApp messages, popups and phone support. A small business that wants only one of those features, such as popups, would pay for a great deal it doesn't use. In that case, check whether a separate tool can do that one job for less.
 
-The free plan is described as "free forever", and it doesn't ask for a card. Its sending limit wasn't in the text we could read. If you hope to stay on it for a long time, that limit is the first thing to look up.
+The free plan is described as "free forever", and it doesn't ask for a card. Brevo's help center puts its limit at [300 emails a day](https://help.brevo.com/hc/en-us/articles/208580669-FAQs-What-are-the-limits-of-the-Free-plan), with room for up to 100,000 contacts. That is enough for a small list, but a newsletter to 1,200 people would take four days to send.
 
 [![Brevo's homepage, with its email, SMS and sales tools](/assets/blog/tools/brevo.webp)](https://www.brevo.com/)
 
@@ -80,7 +80,7 @@ Brevo step that covers it | 10,000 | 15,000
 pop: flag | One reminder, one step up | It goes to the whole list
 :::
 
-One extra email to everyone takes the theater from the 10,000 step to the 15,000 step. Brevo's page doesn't say what happens if you reach your limit partway through a month, so ask before you choose a step that only just fits. Smaller emails add up as well. A welcome message for each new subscriber, or a second attempt to reach people who missed the first one, comes out of the same total.
+One extra email to everyone takes the theater from the 10,000 step to the 15,000 step. Brevo's [terms](https://www.brevo.com/legal/termsofuse/) say that sending is suspended when you reach your limit, so don't choose a step that only just fits. Smaller emails add up as well. A welcome message for each new subscriber, or a second attempt to reach people who missed the first one, comes out of the same total.
 
 ## Brevo Starter vs Standard: which plan should you choose?
 
@@ -132,7 +132,7 @@ The plan price covers email. Four other things can add to the bill, or use up yo
 
 **Receipts and alerts.** These don't cost extra, but they use your allowance, and it's easy to leave them out when you estimate your volume. A shop that sends an order email and a shipping email uses 2,000 emails for every 1,000 orders.
 
-**More people on the account.** Brevo describes Starter as a plan for single users, and Professional includes 10 seats. The page doesn't list a number for Standard. If two people need to log in, ask about this before you choose.
+**More people on the account.** Brevo describes Starter as a plan for single users, and Professional includes 10 seats. Standard comes with one login, and Brevo's [help center](https://help.brevo.com/hc/en-us/articles/4409354969746-Customize-your-plan-with-add-ons) says you can add up to two more for $12 a month each, billed monthly. At the smallest size, that makes Standard $30 a month for two people and $42 for three. A fourth person needs Professional.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** if several people work on your emails. Every plan includes unlimited teammates.
 
@@ -194,7 +194,7 @@ Brevo is the better choice if you want a lasting free plan, WhatsApp or text mes
 
 ### Is Brevo free?
 
-There's a free plan with no card required and no end date. If you stop using it, keep in mind that Brevo [deletes free accounts](https://help.brevo.com/hc/en-us/articles/4410311028626-About-the-deletion-of-inactive-Free-plan-accounts) that sit unused for four months.
+There's a free plan with no card required and no end date, and it sends up to 300 emails a day. If you stop using it, keep in mind that Brevo [deletes free accounts](https://help.brevo.com/hc/en-us/articles/4410311028626-About-the-deletion-of-inactive-Free-plan-accounts) that sit unused for four months.
 
 ### How much does Brevo cost per email?
 

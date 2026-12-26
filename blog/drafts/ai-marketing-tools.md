@@ -66,7 +66,7 @@ A basic set costs nothing, a comfortable one costs about $41 a month, and a full
 
 The first two columns contain the same tools, except that three of them move from a free plan to a paid one. The $41 therefore doesn't buy the shop anything new to do. It buys room to do the same things more often. The third column is different, because it adds two new jobs, search and video. Those two cost $88 a month together, which is more than twice the price of everything in the comfortable set.
 
-The totals are before tax and leave out Canva, because we couldn't read its price. Brevo's page doesn't show the limits of its free plan, so check those against the size of your list first.
+The totals are before tax and leave out Canva, because we couldn't read its price. Brevo's free plan sends up to [300 emails a day](https://help.brevo.com/hc/en-us/articles/208580669-FAQs-What-are-the-limits-of-the-Free-plan), so a newsletter to a longer list would have to go out over several days.
 
 :::chart
 title: Three sets of AI tools for a two-person shop, per month

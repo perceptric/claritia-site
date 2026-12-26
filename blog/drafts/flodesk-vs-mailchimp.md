@@ -35,7 +35,7 @@ The result is that you don't need design training to send something that looks f
 
 [![Flodesk's homepage, with examples of its styled emails](/assets/blog/tools/flodesk.webp)](https://flodesk.com/)
 
-Mailchimp gives you a larger toolbox. It has about 300 templates across seasons and industries, plus an editor where you drag blocks into place. The Standard plan also includes AI help with headlines and designs, templates saved in your brand, and the option to send an email you've coded yourself.
+Mailchimp gives you a larger toolbox. It has a large template library across seasons and industries, plus an editor where you drag blocks into place. The Standard plan also includes AI help with headlines and designs, templates saved in your brand, and the option to send an email you've coded yourself.
 
 You can make a beautiful email in Mailchimp too. The difference is that you make more of the design choices yourself, so the quality depends more on you. If you have an eye for spacing, that freedom is useful. If you don't, you may spend an evening moving blocks and still feel that something is off.
 

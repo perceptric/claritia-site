@@ -164,7 +164,7 @@ Yes. Keep your order history in your store platform, since Klaviyo can bring it 
 
 ### Do Brevo and Klaviyo both have a free plan?
 
-Yes. Klaviyo's covers 250 people and 500 emails a month. Brevo's has no end date, but its limits weren't on the page we read, so look for them when you sign up.
+Yes. Klaviyo's covers 250 people and 500 emails a month. Brevo's has no end date, and its help center lists a limit of [300 emails a day](https://help.brevo.com/hc/en-us/articles/208580669-FAQs-What-are-the-limits-of-the-Free-plan).
 
 ### Is Mailchimp an alternative to Brevo and Klaviyo?
 

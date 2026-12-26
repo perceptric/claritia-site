@@ -96,7 +96,7 @@ This balance works well when the owner is also the only salesperson. Someone who
 
 The pricing suits companies with many past customers. You pay for the emails you send and not for the number of people you store, so a long list doesn't raise the bill unless you write to it often.
 
-The situation changes when a second salesperson joins, because additional sales seats are charged separately. We couldn't confirm what those seats cost. Before you move in, ask Brevo for a price based on the team you expect to have next year, so the cost of growing isn't a surprise.
+The situation changes when a second salesperson joins, because additional sales seats are charged separately. Brevo's help center lists the paid sales package at [$31 a month for each person](https://help.brevo.com/hc/en-us/articles/4409354969746-Customize-your-plan-with-add-ons). Before you move in, work out the price for the team you expect to have next year, so the cost of growing isn't a surprise.
 
 **Pros:**
 - One free sales seat to try the pipeline
@@ -291,7 +291,7 @@ To compare prices, we used the garden office company from the examples above. It
 | Tool | What they'd buy | A month | Still to add |
 |---|---|---|---|
 | [Systeme.io](https://systeme.io/pricing) | Startup | $17 | Nothing |
-| [Brevo](https://www.brevo.com/pricing/) | Standard, with the free sales seat | $18 | Sales seats for three people |
+| [Brevo](https://www.brevo.com/pricing/) | Standard, with the free sales seat | $18 | Paid sales seats, at $31 each |
 | [Zoho CRM](https://www.zoho.com/crm/zohocrm-pricing.html) | 4 × $14, and Zoho Campaigns at $12.75 | $68.75* | Nothing |
 | [HubSpot Starter](https://www.hubspot.com/pricing/marketing) | 4 × $20 | $80 | 1,500 more marketing contacts |
 | [ActiveCampaign Plus](https://www.activecampaign.com/pricing) | 2,500 contacts | $95* | Pipelines and three users |
@@ -304,7 +304,7 @@ Prices are before tax. A star means that some or all of the price is billed year
 
 The order by price can be misleading, so read the last column before you compare the numbers. Brevo looks almost as cheap as Systeme.io, but only one of the four people would have a sales seat. ActiveCampaign costs $95 without the pipelines that would make it a CRM. HighLevel's $97 doesn't include any messages.
 
-For HubSpot, Brevo, ActiveCampaign and HighLevel, we couldn't find the price of the missing part. Ask each company for it in writing. It's usually the part of the bill that grows with your business, because it depends on the number of users, contacts or messages.
+For HubSpot, ActiveCampaign and HighLevel, we couldn't find the price of the missing part. Ask each company for it in writing. It's usually the part of the bill that grows with your business, because it depends on the number of users, contacts or messages.
 
 ## When to keep your CRM and email marketing separate
 
@@ -396,7 +396,7 @@ Brevo is a good choice if one person sells, because the first sales seat is free
 
 ### Is there a free CRM with email marketing?
 
-Yes, there are three in this list. Systeme.io includes 2,000 contacts and unlimited emails, with one campaign and one automation. HubSpot is free for two users and 2,000 emails a month, with its branding on them. Brevo has a free plan and one free sales seat, but we couldn't read the plan's email limit, so check it first.
+Yes, there are three in this list. Systeme.io includes 2,000 contacts and unlimited emails, with one campaign and one automation. HubSpot is free for two users and 2,000 emails a month, with its branding on them. Brevo has a free plan and one free sales seat, and it sends up to [300 emails a day](https://help.brevo.com/hc/en-us/articles/208580669-FAQs-What-are-the-limits-of-the-Free-plan).
 
 ### Is Mailchimp a CRM?
 
