@@ -1,13 +1,49 @@
-# tryclaritia.com on the OVH server, in /docker/claritia-site/. Started once by hand:
-#   docker compose -f /docker/claritia-site/docker-compose.yml up -d
-# After that every push to main publishes a new :latest image and the server's autodeploy container restarts this one
-# within 5 minutes. Caddy inside listens on 8080 without HTTPS; Traefik handles HTTPS (Let's Encrypt) from the labels.
+# tryclaritia.com on the OVH server, in /docker/claritia-site/. `publisher` looks for new changes on main and for due blog
+# articles every minute (deploy/publish.sh), and `site` serves what it made, so nothing here waits for GitHub Actions. It reads
+# the repo without a password, which works while the repo is public. To start it, or after a change to this file, on the server:
+#   cd /docker/claritia-site
+#   curl -fsSO https://raw.githubusercontent.com/perceptric/claritia-site/main/deploy/docker-compose.yml
+#   docker compose up -d --wait publisher && docker compose up -d
+# The first `up` gets the new copy ready while the old site keeps running; the second swaps them in under a second.
+# Caddy inside listens on 8080 without HTTPS; Traefik handles HTTPS (Let's Encrypt) from the labels.
 services:
+  publisher:
+    build:
+      context: .
+      dockerfile_inline: |
+        FROM ubuntu:24.04
+        RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates git python3 python3-pil rsync && rm -rf /var/lib/apt/lists/*
+    container_name: claritia-publisher
+    restart: unless-stopped
+    init: true
+    mem_limit: 768m
+    volumes:
+      - work:/work
+      - srv:/srv
+    # The first time there's no script yet, so it gets the repo first. After that the script comes with every change to main.
+    command:
+      - sh
+      - -c
+      - |
+        cd /work
+        [ -d repo/.git ] || { rm -rf repo.new; git clone -q --depth 1 --branch main https://github.com/perceptric/claritia-site.git repo.new && mv repo.new repo; }
+        while true; do cp repo/deploy/publish.sh /tmp/publish.sh && sh /tmp/publish.sh; sleep 60; done
+    healthcheck:
+      test: ["CMD", "test", "-f", "/srv/version.json"]
+      interval: 5s
+      timeout: 5s
+      retries: 120
   site:
-    image: ghcr.io/perceptric/claritia-site:latest
+    image: caddy:2.10-alpine
     container_name: claritia-site
     restart: unless-stopped
     mem_limit: 128m
+    depends_on:
+      publisher:
+        condition: service_healthy
+    volumes:
+      - srv:/srv:ro
+    command: caddy run --config /srv/Caddyfile --adapter caddyfile --watch
     labels:
       - traefik.enable=true
       - traefik.http.routers.claritia-site.rule=Host(`tryclaritia.com`) || Host(`www.tryclaritia.com`)
@@ -15,3 +51,6 @@ services:
       - traefik.http.routers.claritia-site.tls=true
       - traefik.http.routers.claritia-site.tls.certresolver=letsencrypt
       - traefik.http.services.claritia-site.loadbalancer.server.port=8080
+volumes:
+  work:
+  srv:

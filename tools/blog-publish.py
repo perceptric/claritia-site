@@ -2,12 +2,13 @@
 
   python3 tools/blog-publish.py          shows what's due now and what's holding anything back. Changes nothing.
   python3 tools/blog-publish.py --go     moves the ready ones from blog/drafts/ to blog/posts/ and builds the blog
+  --planned                              counts every article as out at its planned time, so the result is the same whenever it runs
   --today 2027-01-04T09:30               pretends it's another time, for a try-out in a copy of the site
 
 An article waits when its prices were read more than 30 days ago (read them again, fix the article and its "read on" date,
 then change the last date on its line in tools/blog-schedule.txt), or when it links to an article that isn't live yet. An article that goes
 out late gets the day it really went out. Times are UTC (a day with no time means midnight). Commit and push
-afterwards: nothing is live before that. .github/workflows/publish-blog.yml does all of it by itself every 15 minutes.
+afterwards: nothing is live before that. On the server deploy/publish.sh does all of it by itself, every minute.
 """
 import datetime, pathlib, re, subprocess, sys
 
@@ -22,14 +23,15 @@ today = now.date()
 rows = [line.split() for line in (ROOT / "tools" / "blog-schedule.txt").read_text().splitlines() if line.strip() and not line.startswith("#")]
 waiting = [(when(d), slug, day(seen)) for d, slug, seen in rows if not (POSTS / f"{slug}.md").exists()]
 due = {slug: seen for d, slug, seen in waiting if d <= now}
+planned_on = {slug: d.date() if "--planned" in sys.argv else today for d, slug, seen in waiting}
 live = {p.stem for p in POSTS.glob("*.md")}
 
 held = {}
 for slug, seen in due.items():
     if not (DRAFTS / f"{slug}.md").exists():
         held[slug] = "its draft is missing"
-    elif (today - seen).days > MAX_AGE:
-        held[slug] = f"its prices were read {(today - seen).days} days ago, on {seen}, so they need reading again"
+    elif (planned_on[slug] - seen).days > MAX_AGE:
+        held[slug] = f"its prices were read {(planned_on[slug] - seen).days} days before, on {seen}, so they need reading again"
 # An article can link to one that goes out the same day, so keep looking until nothing changes.
 while True:
     going = live | (set(due) - set(held))
@@ -56,9 +58,7 @@ elif not due:
 if "--go" in sys.argv and ready:
     for slug in ready:
         text = (DRAFTS / f"{slug}.md").read_text()
-        planned = day(re.search(r"^date: (\S+)", text, re.M).group(1))
-        if planned != today:
-            text = re.sub(r"^date: \S+", f"date: {today}", text, count=1, flags=re.M)
+        text = re.sub(r"^date: \S+", f"date: {planned_on[slug]}", text, count=1, flags=re.M)
         (POSTS / f"{slug}.md").write_text(text)
         (DRAFTS / f"{slug}.md").unlink()
     subprocess.run([sys.executable, str(ROOT / "tools" / "blog.py")], check=True)
