@@ -120,7 +120,7 @@ Sometimes "we need a bigger tool" really means "nothing is going out." A CRM won
 
 ![A form answer in Claritia starting two different follow-ups](/assets/blog/ui/ui-forms-follow-up.webp)
 
-*What happens after someone fills in a quote form. This example uses sample data, and sending leads to a named teammate needs the Pro plan.*
+*What happens after someone fills in a quote form. This example uses sample data, and the Slack message needs Growth or higher.*
 
 The Growth plan costs $49 a month. You get 10,000 emails, five social accounts and no limit on contacts or logins. That sits between Brevo and HubSpot in price. It has no CRM, so teams who need one connect it to [HubSpot](/integrations/hubspot) and use HubSpot's side for sales.
 

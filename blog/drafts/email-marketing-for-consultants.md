@@ -6,9 +6,17 @@ kind: form
 date: 2027-01-11
 ---
 
-For most consultants, email works best as a slow introduction. You offer one useful page in return for an email address, send five short emails over two weeks, and invite the reader to talk once they've seen how you think.
+If you want clients to come to you already half convinced, you need a way to show them how you think before you ever talk. For most consultants, email does that best as a slow introduction.
 
-You'll need three pieces: a report or checklist, a form with four questions, and the emails themselves. All three are written out below for a made-up consultant named Odile Brandt, who helps vet clinics stop running late.
+Here's the whole idea. You offer one useful page in return for an email address, send five short emails over two weeks, and invite the reader to talk once they've seen how you work.
+
+It suits consulting because the timing is rarely yours to choose. Someone may read your article in March and only get the budget in September, and if you have no way to stay in touch, they'll hire whoever they heard from last.
+
+**By the end of this guide, you'll know:**
+
+- How to turn something you already do with clients into a one-page report people want
+- What to ask on the form, and what to write in each of the five emails that follow
+- How to keep it going in the months when client work takes over
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to turn a checklist you already use into a download page, a form and the emails that follow.
 
@@ -21,6 +29,8 @@ You'll need three pieces: a report or checklist, a form with four questions, and
 - Answer every reply yourself, within a day. This is the step where strangers become clients.
 
 ## How does email marketing for consultants work?
+
+It works in three pieces: a report or checklist, a form with four questions, and the emails themselves. Each piece asks a little more of the reader than the one before.
 
 | Piece | What it does | When |
 |---|---|---|
@@ -35,9 +45,18 @@ You'll need three pieces: a report or checklist, a form with four questions, and
 
 People hire a consultant when a problem finally gets annoying enough. That could be next week or next spring, so the monthly letter at the bottom is as important as the five emails above it.
 
+All three pieces are written out below for Odile Brandt, a made-up consultant who helps vet clinics stop running late. By the time someone books a call with her, they've already:
+
+- Used her checklist on their own clinic
+- Tried one of her ideas
+- Seen what happened at a clinic like theirs
+- Had a personal answer from her, if they wrote back
+
+That makes for an easier first call than a cold one. Neither of you has to spend it on introductions.
+
 ## How to choose a lead magnet for a consulting business
 
-Think about the first thing you check when you start with a new client. You probably have a list for it, in a notebook or in your head. That list is your report.
+Think about the first thing you check when you start with a new client. You probably have a list for it, in a notebook or in your head, and that list is your report. (Marketers call it a lead magnet: something useful that people get in return for their email address.)
 
 It works because it's the start of your real job, made small. People who get value from it can picture what the rest would be like.
 
@@ -49,6 +68,13 @@ It works because it's the start of your real job, made small. People who get val
 | IT for small firms | What to switch off the day someone leaves | A cyber security white paper |
 
 The titles in the middle would only appeal to someone with the problem. That's useful, because a broad title brings in students, competitors and people who download everything.
+
+Before you settle on yours, see if it passes these four checks:
+
+- Can someone finish it in one sitting?
+- Can they do it with things they already have on their desk?
+- Would only a possible client care about the answer?
+- Does it tell them what to do with the result?
 
 ### Example of a lead magnet for consultants
 
@@ -70,9 +96,11 @@ This is Odile's. It takes ten minutes, and the reader needs nothing but last wee
 
 It ends with a short verdict, so the reader knows what to do next. A list that trails off leaves them to work that out alone.
 
+***Pro tip:** Watch one person from your field do the check while you say nothing. The question that makes them stop and ask "what do you mean by that?" is the one to rewrite.*
+
 ## What to ask on a sign-up form
 
-Every question costs you a few sign-ups, so each one needs a reason to be there.
+Four questions are enough: a first name, an email, a role and the reason they came. Every question costs you a few sign-ups, so each one needs a reason to be there.
 
 | Ask | Why it's worth it |
 |---|---|
@@ -81,9 +109,13 @@ Every question costs you a few sign-ups, so each one needs a reason to be there.
 | What's your role? | It tells you whether they can say yes to a project |
 | What made you look for this today? (optional) | The best opening line you'll ever be handed |
 
-It's tempting to block personal addresses such as Gmail to keep the list serious. We'd leave them in. Plenty of clinic owners run their whole business from one.
+That last question does the most work. "Two people quit and I'm still here at eight" tells Odile far more than a job title could, and it gives her a natural way to begin when they talk.
 
-Here are the words for the page above the form:
+It's tempting to block personal addresses such as Gmail to keep the list serious. We'd leave them in, because plenty of clinic owners run their whole business from one.
+
+### Words to put above the form
+
+The text above the form should say what they'll get, how long it takes and what you'll send afterward. Here's Odile's:
 
 > **Why does your clinic always run late?**
 >
@@ -95,9 +127,11 @@ Telling people about the later emails might cost you a sign-up or two. The ones 
 
 ## Emails to send to new leads
 
-Each one is under 130 words, because clinic managers read on their phones between patients. Yours probably do something similar.
+Send five emails over 14 days, each with a single job. These are all under 130 words, because clinic managers read on their phones between patients, and your readers probably do something similar.
 
-### 1. Report email sent right away
+### 1. Report email, sent right away
+
+Hand over the page at the top, then suggest one small thing to do with it now. A report that gets saved for later often stays saved.
 
 > **Subject:** The Late Clinic Check (begin with question 4)
 > **Preview:** Ten minutes, one page, last week's appointment book.
@@ -117,7 +151,9 @@ Each one is under 130 words, because clinic managers read on their phones betwee
 
 The sticky note is a small trick. It gets them started, and it sets up the question in email 4.
 
-### 2. Tip email on day 2
+### 2. Tip email with one thing to try, on day 2
+
+Choose a tip they can use tomorrow without asking anyone's permission. The quicker it works, the more they'll trust the next one.
 
 > **Subject:** Leave two gaps in tomorrow's book
 > **Preview:** 11:15 and 3:30. That's the whole tip.
@@ -134,7 +170,9 @@ The sticky note is a small trick. It gets them started, and it sets up the quest
 
 Give away something that really works. Readers who can fix it alone were never going to hire you, and they'll tell people where the idea came from.
 
-### 3. Client story email on day 5
+### 3. Client story email, on day 5
+
+By now they know your advice is sensible. What they're wondering is whether it works in a place like theirs, so tell them about one.
 
 > **Subject:** They booked fewer patients and went home on time
 > **Preview:** What changed at a clinic with [number] vets.
@@ -155,7 +193,9 @@ Give away something that really works. Readers who can fix it alone were never g
 
 We've left blanks here on purpose. A story only helps if it's true, so use a client who's happy to be mentioned. If you don't have one yet, describe a pattern you've seen and say that's what it is.
 
-### 4. Question email on day 9
+### 4. Question email with no links, on day 9
+
+This is the shortest of the five, and it's the one that starts conversations.
 
 > **Subject:** What was your number?
 > **Preview:** The one on the sticky note.
@@ -170,7 +210,9 @@ We've left blanks here on purpose. A story only helps if it's true, so use a cli
 
 There's no button and no pitch. Replying takes a few seconds, and you'll learn more from the answer than from any download count.
 
-### 5. Call invitation email on day 14
+### 5. Call invitation email, on day 14
+
+Now you can offer your time. Someone who has read this far has had two weeks to decide whether they like how you work.
 
 > **Subject:** Half an hour with your appointment book?
 > **Preview:** Bring last week's. I'll bring the red pen.
@@ -187,11 +229,18 @@ There's no button and no pitch. Replying takes a few seconds, and you'll learn m
 >
 > Odile
 
-The button opens your own calendar page, from whichever scheduling tool you use. Say how long the call is, what will happen and what it costs, because "Book a discovery call" leaves people wondering what they're walking into.
+The button opens your own calendar page, from whichever scheduling tool you use. "Book a discovery call" leaves people wondering what they're walking into, so spell out:
+
+- How long the call is
+- What will happen on it
+- What it costs
+- What they'll keep afterward, even if they never hire you
 
 ## How to reply to a lead by email
 
-Automation ends here, and it should. Say Priyam answers email 4 with "31. Is that bad?" Odile might send this:
+Answer in person, within a day, and answer the question they asked before anything else. Automation ends here, and it should.
+
+Say Priyam answers email 4 with "31. Is that bad?" Odile might send this:
 
 > Hi Priyam,
 >
@@ -201,11 +250,21 @@ Automation ends here, and it should. Say Priyam answers email 4 with "31. Is tha
 >
 > Odile
 
-She's answered the question, shown that she knows clinics and arranged to talk again, all without mentioning a fee. When it's time to send a proposal and chase it kindly, our [sales follow-up emails](/blog/sales-follow-up-email) pick up from there.
+In a few lines, and without mentioning a fee, she has:
+
+- Answered the question
+- Shown that she knows clinics
+- Arranged to talk again
+
+It can feel odd to help someone who hasn't paid you. But a reply like this is a small sample of the work, and it's a better one than any brochure. When it's time to send a proposal and chase it kindly, our [sales follow-up emails](/blog/sales-follow-up-email) pick up from there.
+
+***Pro tip:** Save the questions people send you, in their own words. They make good subject lines later, because the next reader is probably asking the same thing in the same way.*
 
 ## How to keep up email marketing during client work
 
-You may know this pattern. You market when things are slow, a project lands, the marketing stops, and three months later things are slow again. The way out is to write ahead during the lull.
+Write ahead while things are slow, so there's something ready to send when they aren't. You may know the pattern: you market when work is thin, a project lands, the marketing stops, and three months later things are thin again.
+
+This is roughly what it takes to break it:
 
 | When | What to do | Time |
 |---|---|---|
@@ -217,29 +276,46 @@ You may know this pattern. You market when things are slow, a project lands, the
 
 The three questions in the fourth row become your next three letters, so you never face an empty page.
 
-A letter can be very short: one thing you noticed at work, one thing to try, and a line about your calendar. "I have room for one new clinic from October" is honest and helpful, and it gives somebody who's been putting it off a reason to write.
+A letter can be very short. All it needs is:
+
+- One thing you noticed at work
+- One thing to try
+- A line about your calendar
+
+"I have room for one new clinic from October" is honest and helpful. It gives somebody who's been putting it off a reason to write.
 
 ## Is email marketing worth it for consultants?
 
-It helps to work out what one download is worth to you, because consulting runs on small numbers and large fees. Here's an example with invented figures.
+Usually, yes, because consulting runs on small numbers and large fees. One new client can pay for a year of letters.
 
-Over three months, 60 people download the check. Nine reply, four have a call and one hires Odile for a $7,500 project. Divide $7,500 by 60, and each download was worth $125, including the 59 who didn't hire her.
+It helps to work out what one download is worth to you. Here's an example with invented figures, over three months:
+
+- 60 people download the check
+- Nine reply
+- Four have a call
+- One hires Odile for a $7,500 project
+
+Divide $7,500 by 60, and each download was worth $125, including the 59 who didn't hire her.
 
 Do the same sum with your own typical fee. It'll tell you how much you can sensibly spend on getting the page seen. It also shows why 60 of the right people can be worth more than 2,000 followers from another trade.
 
+The honest catch is that it's slow. If you need a client this month, a personal note to five people you've worked with before is a better use of your morning.
+
 ## Common email marketing mistakes consultants make
+
+Knowing your subject well causes most of these. It's easy to forget what the problem looks like to someone who's living with it.
 
 ### 1. Writing for other consultants
 
-If your title is full of terms only your peers use, your peers will sign up. Use the words a client says when they're fed up.
+If your title is full of terms only your peers use, your peers will sign up. Use the words a client says when they're fed up. "Workflow optimization for veterinary practices" is Odile's job, but "we never get out on time" is what they'd type.
 
 ### 2. Sharing a story that's easy to trace
 
-In a small field, "a four-vet clinic near the coast" may be enough for everyone to guess. Ask permission even when you leave the name out.
+In a small field, "a four-vet clinic near the coast" may be enough for everyone to guess. Ask permission even when you leave the name out, because trust is most of what you sell.
 
 ### 3. Calling right after a download
 
-They asked for a page. A sales call ten minutes later can feel like a trap, however friendly you are.
+They asked for a page. A sales call ten minutes later can feel like a trap, however friendly you are. Let the emails do their two weeks first, unless they write to you sooner.
 
 ### 4. Asking for an email for everything
 
@@ -253,9 +329,14 @@ You can ask [Claritia](/solutions/consulting) for the whole thing in a line: "Ma
 
 *A similar follow-up for a report, planned in the chat. The people and the report are sample data.*
 
-It can also turn the check into a run of [LinkedIn posts](/platform/social), one question at a time, which is a natural way to get the page seen. New sign-ups can go to [HubSpot](/integrations/hubspot) or a spreadsheet as they come in.
+It can also turn the check into a run of [LinkedIn posts](/platform/social), one question at a time, which is a natural way to get the page seen.
 
-Claritia doesn't book meetings, so you'd paste in the link from the calendar tool you use now. After a 30-day trial it's $49 a month. Your monthly letter goes out from your own domain on that plan. If you want the five emails that follow the form to do the same, you'd need Pro at $149, so weigh that up before you choose.
+After a 30-day trial it's $49 a month on Growth. Before you choose, it's worth knowing where the edges are:
+
+- **Meetings:** Claritia doesn't book them, so you'd paste in the link from the calendar tool you use now.
+- **Your own domain:** The monthly letter goes out from it on Growth. If you want the five emails that follow the form to do the same, you'd need Pro at $149.
+- **Wording and waits:** Setting your own on emails that follow a form starts on Growth, so use the trial to see the drafts.
+- **Other tools:** From Growth, new sign-ups can go to [HubSpot](/integrations/hubspot) or a spreadsheet as they come in. The trial doesn't include connections.
 
 If all you want is this one sequence and a small list, [MailerLite](https://www.mailerlite.com/pricing) has a free plan for up to 250 people. Its free automations stop at five steps, so you'd need to shorten the series. We read that on December 22, 2026.
 
@@ -263,7 +344,7 @@ If all you want is this one sequence and a small list, [MailerLite](https://www.
 
 ### What should a consultant offer as a lead magnet?
 
-A short version of your first day with a client works well: a checklist, a set of questions or a one-page score. A lead magnet is anything useful that people get in return for their email address.
+A short version of your first day with a client works well: a checklist, a set of questions or a one-page score. Keep it to one problem, so the people who sign up are the ones you can help.
 
 ### How many emails should a consultant send after a download?
 
@@ -275,11 +356,11 @@ Mention the report wherever people already listen to you, such as talks, LinkedI
 
 ### Can consultants email people they met at an event?
 
-Send them a personal note that mentions where you met, with a link to your page, and let them choose to join. Collecting business cards and adding everyone tends to go down badly.
+It's best to send a personal note that mentions where you met and links to your page, so they can choose to join. Collecting business cards and adding everyone tends to go down badly.
 
 ## Get started with Claritia
 
-Write down the eight things you check first with a new client, as roughly as you like. If you can answer all eight about your own last project, you've got a report.
+You don't need new ideas for this, because the page people want is the check you already do on day one. Write down the eight things you look at first with a new client, as roughly as you like. If you can answer all eight about your own last project, you've got a report.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** and paste in those eight lines. You'll see the page, the form and the first draft of all five emails.
 

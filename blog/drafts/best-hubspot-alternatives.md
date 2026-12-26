@@ -6,9 +6,17 @@ kind: campaign
 date: 2027-01-12
 ---
 
-HubSpot is a fine product with one difficult step in it. Starter is $20 a month for each person. The next plan, Professional, is $890 a month plus a one-time $3,000 for setup, and that's where full automation and social posting begin. If you're a small team standing on that step, one of these nine tools can probably do the job for far less.
+If you want to grow past HubSpot Starter without paying for HubSpot Professional, you need a tool that covers the one or two jobs you were about to upgrade for.
 
-You'll find what each one is best at, what it costs and what you'd give up. We'll also tell you when staying with HubSpot is the smart choice.
+One of the nine tools below can probably do that for far less. Claritia fits whole campaigns, ActiveCampaign fits deep automation, and MailerLite or Brevo fit the smallest budgets.
+
+HubSpot is a fine product with one difficult step in it. Starter is $20 a month for each person. The next plan, Professional, is $890 a month plus a one-time $3,000 for setup, and that's where full automation and social posting begin.
+
+**By the end of this comparison, you'll know:**
+
+- What each of the 9 tools does best, and what you'd give up
+- What a first year costs with 2,000 to 2,500 contacts
+- When staying with HubSpot is the smart choice, and how to leave if it isn't
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to plan and send whole campaigns, with email, social and forms on one plan.
 
@@ -24,11 +32,15 @@ We read HubSpot's prices, and everyone else's, on their own pages on December 22
 
 ## Why use a HubSpot alternative?
 
-It's rarely because HubSpot is bad. Three reasons come up most:
+Usually because of the gap between two plans. It's rarely because HubSpot is bad, and three reasons come up most:
 
 - **The jump in price.** [HubSpot's Marketing Hub](https://www.hubspot.com/pricing/marketing) goes from $20 to $890 a month with nothing in between.
 - **The limits on Starter.** You get simple automation with up to ten actions, and no social media tools.
 - **More than you need.** HubSpot covers sales, service and content too. A team of two may only use a corner of it.
+
+Take a four-person company that builds garden saunas. (It's made up, and it'll help us compare.) Two people sell, two do the marketing, and about 2,000 past customers and curious visitors sit in HubSpot Starter.
+
+They'd like to send a few emails after each showroom visit and post on Instagram from the same place. That wish list is short, but in HubSpot it means Professional. Here's how the first year would look next to some alternatives:
 
 :::chart
 title: What the first year costs with 2,000 to 2,500 contacts
@@ -43,15 +55,27 @@ MailerLite Comfort: 356
 note: HubSpot is $890 a month plus $3,000 onboarding for 2,000 marketing contacts. ActiveCampaign and MailerLite are billed yearly, the rest monthly, for 2,500 contacts. Claritia is 10,000 emails a month. Read on December 22, 2026.
 :::
 
-These tools don't all do the same things, so treat the chart as a sense of scale. The sections below explain what you'd get for each price.
+These tools don't all do the same things, so treat the chart as a sense of scale. The reviews below explain what you'd get for each price.
 
 ## What to look for in a HubSpot alternative
 
-We looked for tools a team of one to ten could set up without a consultant. Then we compared them on five points: what they do beyond email, how the price grows, how good the automation is, how much AI help you get and how hard it is to leave.
+Look for the job you'd miss first, then check how the price grows. A tool that's cheap today may not be once your list doubles.
 
-We make Claritia, so we've put it first and listed its gaps like everyone else's. We haven't scored the tools, because the right one depends on your work.
+We compared the nine on five points:
+
+- **What it does beyond email.** If posts and forms need two more tools, add their prices too.
+- **How the price grows.** Some charge for contacts, some for emails sent and some for seats.
+- **How good the automation is.** Check that it can wait, split and stop when someone replies or buys.
+- **How much AI help you get.** On some plans, writing help starts one step up.
+- **How hard it is to leave.** You'll want your contacts and unsubscribes in a file you can take with you.
+
+We looked for tools a team of one to ten could set up without a consultant. We haven't scored them, because the right one depends on your work. We make Claritia, so we've put it first and listed its gaps like everyone else's.
+
+***Pro tip:** Write down how many emails you sent last month and how many people you stored. If you store many and email few, a tool that charges by sends will usually be cheaper. If it's the other way round, look at one that charges by contacts.*
 
 ## The best HubSpot alternatives compared
+
+Most of these start at $20 a month or less, so the "best for" column matters more than the price:
 
 | Tool | Best for | Starts at | Free plan |
 |---|---|---|---|
@@ -67,227 +91,266 @@ We make Claritia, so we've put it first and listed its gaps like everyone else's
 
 ## 1. Claritia
 
-[Claritia](/) runs the whole campaign. You type one line, such as "Fill our March workshop," and it plans the pieces, writes the emails and posts, builds the sign-up form and lines them all up on a calendar. You approve each piece before it goes out.
+You can't replace HubSpot's CRM with [Claritia](/), so let's get that out of the way. What it replaces is the marketing side: it runs the whole campaign from one typed line.
+
+Our sauna builders could type "Fill our March open day." Claritia plans the pieces, writes the emails and posts, builds the sign-up form and lines them all up on a calendar. They approve each piece before it goes out.
 
 ![A launch in Claritia with emails, posts and a form across one week](/assets/blog/ui/ui-campaigns-calendar.webp)
 
 *One campaign, planned on one calendar. The brand is sample data.*
 
-**What it does well**
+It suits you if you're one of a few people doing all the marketing, and campaigns stall because the pieces live in different tools. If you'd rather build every branch of an automation by hand, ActiveCampaign gives you more to play with.
 
-- Email, [social posts](/platform/social), forms and landing pages come together on every plan.
-- Claritia AI learns your brand from your website, so drafts begin in your voice.
-- There's no contact limit and no charge for teammates.
-- It keeps contacts in step with [HubSpot](/integrations/hubspot), so you can use both.
+### Pros
 
-**Where it falls short**
+- **Everything for a campaign:** email, [social posts](/platform/social), forms and landing pages are on every plan.
+- **Drafts in your voice:** Claritia AI learns your brand from your website.
+- **No contact limit:** there's no charge for teammates either.
+- **Works beside HubSpot:** from Growth, it keeps contacts in step with [HubSpot](/integrations/hubspot), so you can use both.
 
-- There's no CRM of its own.
-- Social posting covers LinkedIn, Instagram, X and Facebook only.
-- There's no free plan after the 30-day trial.
+### Cons
 
-**Price:** Growth is $49 a month, or $39 billed yearly, with 10,000 emails and five social accounts. Pro is $149 and Scale is $399.
+- **No CRM of its own:** deals and call notes need another home.
+- **Four social networks:** LinkedIn, Instagram, X and Facebook. For TikTok, you'd need a second tool.
+- **No free plan:** after the 30-day trial, you pick a paid one.
 
-**Pick it if** you're one of a few people doing all the marketing, and campaigns stall because the pieces live in different tools. Our [HubSpot comparison](/compare/hubspot) goes deeper.
+### Pricing
+
+Growth is $49 a month, or $39 billed yearly, with 10,000 emails and five social accounts. Pro is $149 and Scale is $399. Our [HubSpot comparison](/compare/hubspot) goes deeper.
 
 ## 2. ActiveCampaign
 
-[ActiveCampaign](https://www.activecampaign.com/) is the closest match for HubSpot's automation at a small-team price. You can build long, branching paths that react to what people open, click and buy.
+If full automation is the reason you were about to upgrade, [ActiveCampaign](https://www.activecampaign.com/) is the closest match at a small-team price. You can build long, branching paths that react to what people open, click and buy.
 
 [![ActiveCampaign's homepage](/assets/blog/tools/activecampaign.webp)](https://www.activecampaign.com/)
 
-**What it does well**
+For the sauna company, one path could follow up after a showroom visit, wait a week, then split by whether the person opened the price guide. People who enjoy drawing that kind of map will love it.
 
-- Multi-step automation is included on the cheapest plan.
-- There are over 250 email templates to start from.
-- You can add a CRM from the Plus plan.
+A busy owner may not, because automations need looking after once they're running.
 
-**Where it falls short**
+### Pros
 
-- AI writing and landing pages begin on Plus, at $49 a month.
-- Starter and Plus include one user each.
-- The price climbs with your list. Plus is $189 at 10,000 contacts.
+- **Multi-step automation on the cheapest plan:** HubSpot's Starter stops at ten actions.
+- **Over 250 email templates:** you rarely start from a blank page.
+- **Room for sales:** you can add a CRM from the Plus plan.
 
-**Price:** from $15 a month for 1,000 contacts, billed yearly.
+### Cons
 
-**Pick it if** you love building automations and have the time to look after them.
+- **AI writing and landing pages begin on Plus:** that's $49 a month, more than three times the starting price.
+- **One user each on Starter and Plus:** a second person means a higher plan.
+- **The price climbs with your list:** Plus is $189 at 10,000 contacts.
+
+### Pricing
+
+ActiveCampaign starts at $15 a month for 1,000 contacts, billed yearly.
 
 ## 3. Brevo
 
-[Brevo](https://www.brevo.com/) charges by the number of emails you send, so you can store a large list for very little. It also sends texts, and you can add its sales tool for a small extra fee.
+Most tools here charge you for storing people. [Brevo](https://www.brevo.com/) charges for the number of emails you send, so you can hold a large list for very little.
 
 [![Brevo's homepage](/assets/blog/tools/brevo.webp)](https://www.brevo.com/)
 
-**What it does well**
+That's a good fit for a business like the sauna builders, whose customers buy once and only need to hear from them now and then. It also sends texts, and it has a free sales tool with one seat.
 
-- It's one of the cheapest ways to email a big list once or twice a month.
-- Marketing emails and app emails are both included.
-- Automation and A/B tests begin at $18 a month.
+You'd outgrow it awkwardly, though. After the $18 plan, the next step is nearly as steep as HubSpot's.
 
-**Where it falls short**
+### Pros
 
-- Starter is for one user, and it shows Brevo's logo unless you pay $10.80 more.
-- The next step after Standard is Professional, at $499 a month.
-- Only one landing page is included on Standard.
+- **Cheap for big lists:** it's one of the lowest-cost ways to email a lot of people once or twice a month.
+- **Marketing emails and app emails together:** receipts and newsletters share one plan.
+- **Affordable automation:** that and A/B tests begin at $18 a month.
 
-**Price:** from $9 a month for 5,000 emails.
+### Cons
 
-**Pick it if** you have lots of contacts and email them only now and then.
+- **Starter is for one user:** it also shows Brevo's logo unless you pay $10.80 more.
+- **A big gap in the middle:** after Standard comes Professional, at $499 a month.
+- **One landing page on Standard:** a second offer needs another tool.
+
+### Pricing
+
+Brevo starts at $9 a month for 5,000 emails.
 
 ## 4. Mailchimp
 
-[Mailchimp](https://mailchimp.com/) is where many people send their first newsletter, and it's still a comfortable place to learn. There are guides for almost everything.
+Chances are someone on your team has used [Mailchimp](https://mailchimp.com/) before. It's where many people send their first newsletter, and it's still a comfortable place to learn, with guides for almost everything.
 
 [![Mailchimp's homepage](/assets/blog/tools/mailchimp.webp)](https://mailchimp.com/)
 
-**What it does well**
+It's a good pick when you want something familiar and your list is small. It gets annoying as the list grows, since you can end up paying for people who've opted out. MailerLite doesn't charge for them.
 
-- The editor is friendly, and templates cover most occasions.
-- It connects to a very wide range of other apps.
-- Standard includes AI writing and up to 200 automations.
+### Pros
 
-**Where it falls short**
+- **A friendly editor:** templates cover most occasions.
+- **Lots of connections:** it links to a very wide range of other apps.
+- **A capable middle plan:** Standard includes AI writing and up to 200 automations.
 
-- Unsubscribed people count toward your bill until you archive them.
-- Essentials limits automations to four steps.
-- Costs rise with every contact, whether or not you email them.
+### Cons
 
-**Price:** Essentials from $13 and Standard from $20 a month, both for 500 contacts.
+- **Unsubscribed people count toward your bill:** you have to archive them to stop paying.
+- **Short automations on Essentials:** four steps is enough for a welcome, and little more.
+- **Costs rise with every contact:** it makes no difference whether you email them.
 
-**Pick it if** you want something familiar and your list is small. If you outgrow it, here's [how to move](/blog/move-from-mailchimp-to-claritia).
+### Pricing
+
+Essentials starts at $13 and Standard at $20 a month, both for 500 contacts. If you outgrow it, here's [how to move from Mailchimp to Claritia](/blog/move-from-mailchimp-to-claritia).
 
 ## 5. MailerLite
 
-[MailerLite](https://www.mailerlite.com/) keeps things light and good-looking. For newsletters, a simple website and a few automations, it's hard to find better value.
+The shortest bar in the chart above belongs to [MailerLite](https://www.mailerlite.com/). For newsletters, a simple website and a few automations, it's hard to find better value.
 
 [![MailerLite's homepage](/assets/blog/tools/mailerlite.webp)](https://www.mailerlite.com/)
 
-**What it does well**
+It keeps things light and good-looking, which is a relief after HubSpot's long menus. If your marketing is mostly a newsletter, you may never need more. The sauna builders would still need another tool for their Instagram posts.
 
-- The free plan includes automations, a website and a landing page.
-- People who unsubscribe or bounce don't count toward your price.
-- Nonprofits get 30% off.
+### Pros
 
-**Where it falls short**
+- **A useful free plan:** it includes automations, a website and a landing page.
+- **Fair counting:** people who unsubscribe or bounce don't add to your price.
+- **A nonprofit discount:** 30% off.
 
-- There's no social media posting.
-- Comfort limits you to 50 automations and three users.
-- It's lighter on sales features than HubSpot.
+### Cons
 
-**Price:** Comfort is $12 a month for 500 people, or $29.70 for 2,500 when billed yearly.
+- **No social media posting:** add the cost of a scheduler when you compare.
+- **Limits on Comfort:** 50 automations and three users.
+- **Lighter on sales features:** you won't see deals next to contacts as you do in HubSpot.
 
-**Pick it if** your marketing is mostly a newsletter and you'd like to keep the bill low.
+### Pricing
+
+Comfort is $12 a month for 500 people, or $29.70 for 2,500 when billed yearly.
 
 ## 6. Klaviyo
 
-[Klaviyo](https://www.klaviyo.com/) is built for online stores. It knows what each shopper looked at and bought, and it can write to them by email or text at the right moment.
+Someone looks at the same pair of boots three times and leaves. [Klaviyo](https://www.klaviyo.com/) is built to notice that. It knows what each shopper looked at and bought, and it can write to them by email or text at the right moment.
 
 [![Klaviyo's homepage](/assets/blog/tools/klaviyo.webp)](https://www.klaviyo.com/)
 
-**What it does well**
+If most of your sales happen in an online shop, start here. If you sell by quote or by appointment, as our sauna company does, you'd pay for store features you can't use.
 
-- Store data and messages sit side by side.
-- Email and texts can share one automation.
-- Product reviews are available in the same account.
+### Pros
 
-**Where it falls short**
+- **Store data and messages sit together:** you can write to people based on what they bought.
+- **One automation for email and texts:** nobody gets the same reminder twice from two tools.
+- **Product reviews:** they're available in the same account.
 
-- It's less useful if you don't sell online.
-- The bill grows quickly past 10,000 people.
-- Checkout shoppers count, even when they never signed up.
+### Cons
 
-**Price:** from $20 a month for 500 people. We explain every tier in our [Klaviyo pricing guide](/blog/klaviyo-pricing).
+- **Less useful if you don't sell online:** its best features need orders to work with.
+- **The bill grows quickly past 10,000 people:** plan for that before a big sale brings in new names.
+- **Checkout shoppers count:** that's true even when they never signed up.
 
-**Pick it if** most of your sales happen in an online shop.
+### Pricing
+
+Klaviyo starts at $20 a month for 500 people. We explain every tier in our [Klaviyo pricing guide](/blog/klaviyo-pricing).
 
 ## 7. GetResponse
 
-[GetResponse](https://www.getresponse.com/) goes beyond email into teaching. Its Creator plan lets you run webinars and sell courses, which few tools at this price can do.
+Teaching is where [GetResponse](https://www.getresponse.com/) pulls away from the rest of this list. Its Creator plan lets you run webinars and sell courses, which few tools at this price can do.
 
 [![GetResponse's homepage](/assets/blog/tools/getresponse.webp)](https://www.getresponse.com/)
 
-**What it does well**
+It's a natural home for coaches, trainers and anyone who hosts events online. If you never plan to teach, MailerLite covers the email part for less.
 
-- Every plan includes unlimited emails and a landing page builder.
-- Marketer adds unlimited automations and abandoned-cart emails.
-- Creator adds webinars, courses and paid newsletters.
+### Pros
 
-**Where it falls short**
+- **Unlimited emails and a landing page builder:** both are on every plan.
+- **Strong middle plan:** Marketer adds unlimited automations and abandoned-cart emails.
+- **More ways to earn:** Creator adds webinars, courses and paid newsletters.
 
-- Starter includes only one custom automation.
-- Social media planning isn't its focus.
-- You'd need the $69 plan for the teaching tools.
+### Cons
 
-**Price:** $19, $59 or $69 a month for 1,000 contacts, with 18% off if you pay yearly.
+- **One custom automation on Starter:** a welcome series could use it up.
+- **Little for social media:** planning posts isn't its focus.
+- **Teaching tools cost more:** you'd need the $69 plan.
 
-**Pick it if** you teach, coach or host events online.
+### Pricing
+
+The three plans are $19, $59 or $69 a month for 1,000 contacts, with 18% off if you pay yearly.
 
 ## 8. Customer.io
 
-[Customer.io](https://customer.io/) sends messages based on what people do inside your app. For example, it can write to someone who signed up three days ago and still hasn't added a teammate.
+Picture someone who signed up for your app three days ago and still hasn't added a teammate. [Customer.io](https://customer.io/) can write to exactly that person, because it sends messages based on what people do inside your product.
 
 [![Customer.io's homepage](/assets/blog/tools/customer-io.webp)](https://customer.io/)
 
-**What it does well**
+App teams with a developer nearby tend to get the most from it. For a company that sells something you can touch, like a sauna, there'd be very little for it to react to.
 
-- Unlimited seats are included on every plan.
-- Email, push, in-app messages and texts can work together.
-- The Flex plan is free to start, then you pay for what you use.
+### Pros
 
-**Where it falls short**
+- **Unlimited seats on every plan:** product, support and marketing can all log in.
+- **Many channels:** email, push, in-app messages and texts can work together.
+- **Free to start:** on Flex, you then pay for what you use.
 
-- You'll want a developer to connect your app.
-- Pay-as-you-go bills are harder to predict.
-- Premium starts at $1,000 a month.
+### Cons
 
-**Price:** free to start on Flex, then by use.
+- **You'll want a developer:** someone has to connect your app first.
+- **Bills are harder to predict:** pay-as-you-go follows your activity, so a busy month costs more.
+- **A high next step:** Premium starts at $1,000 a month, which is more than HubSpot Professional.
 
-**Pick it if** you run an app and your messages depend on how people use it.
+### Pricing
+
+Flex is free to start, then you pay by use.
 
 ## 9. Loops
 
-[Loops](https://loops.so/) is a calm, modern email tool for software companies. It handles newsletters, onboarding emails and receipts with one price for all of them.
+Customer.io can feel like a lot for a company with one product and 600 users. [Loops](https://loops.so/) is the calmer choice: a modern email tool for software companies that handles newsletters, onboarding emails and receipts for one price.
 
 [![The homepage of Loops](/assets/blog/tools/loops.webp)](https://loops.so/)
 
-**What it does well**
+Young software teams who want one tidy place for all their email will like it. Anyone hoping to replace HubSpot's wider set of tools will find it narrow by design.
 
-- Every feature is on every plan, including the free one.
-- Paid plans have unlimited sends and no charge for seats.
-- Unsubscribed people never count.
+### Pros
 
-**Where it falls short**
+- **Nothing held back:** every feature is on every plan, including the free one.
+- **Unlimited sends on paid plans:** there's no charge for seats.
+- **You pay for subscribers:** people who unsubscribe never count.
 
-- It's made for email, so social posts and forms need other tools.
-- Free emails show a "Powered by Loops" footer.
-- The first paid step is $49, even if you're only slightly over the free limit.
+### Cons
 
-**Price:** free up to 1,000 contacts, then $49 a month for up to 5,000.
+- **Made for email:** social posts and forms need other tools.
+- **A footer on free emails:** they say "Powered by Loops."
+- **A sudden first bill:** it's $49, even if you're only slightly over the free limit.
 
-**Pick it if** you're a young software company and want one tidy place for all your email.
+### Pricing
+
+Loops is free up to 1,000 contacts, then $49 a month for up to 5,000.
 
 ## Do you need a new CRM when you replace HubSpot?
 
-A CRM is where you keep track of customers and deals. If HubSpot's CRM is the part you want to replace, a marketing tool alone won't do it. Look at Pipedrive, Attio, Copper or Zoho CRM, then connect it to the marketing tool you choose. Claritia works with [all of these](/integrations).
+Only if the CRM is the part you want to leave. A CRM is where you keep track of customers and deals, and a marketing tool alone won't replace it.
 
-Also remember that HubSpot's CRM has a free version for two users. Many small teams keep that and move only the marketing, which is the expensive part.
+You have two sensible routes:
+
+- **Keep HubSpot's CRM.** It has a free version for two users. Many small teams keep that and move only the marketing, which is the expensive part.
+- **Move to another CRM.** Look at Pipedrive, Attio, Copper or Zoho CRM, then connect it to the marketing tool you choose. Claritia works with [all of these CRMs](/integrations) from its Growth plan.
+
+For the sauna builders, the first route is the easy one. The two people who sell can keep working in HubSpot, and only the two who do the marketing have to learn something new.
 
 ## When to stay with HubSpot
 
-Stay with HubSpot if:
+Stay if HubSpot already links your marketing to your sales, and you use that link every week. A cheaper tool can't rebuild it for you.
+
+It's worth keeping if:
 
 - Sales and marketing share every contact, and you need one full history for each.
 - You already have months of work in Professional, and it's bringing in business.
 - You need detailed reports that link marketing to closed deals.
 - You're on Starter and the simple automation is enough. At $20 a person, it's a fair price.
 
+If you're only halfway sure, stay on Starter and move one job out. That costs far less than a year of Professional.
+
 ## How to switch from HubSpot to another marketing tool
 
+Move in small pieces, and start with a list of what you really use. A slow move is safer, because you can fix one thing before the next depends on it.
+
 1. **List what you use.** Open HubSpot and write down the emails, forms and automations that ran in the last 90 days. The list is usually shorter than people expect.
-2. **Check your contract.** Yearly plans have a renewal date, so find it before you do anything else.
+2. **Check your contract.** Yearly plans have a renewal date, so find it before you do anything else. Professional is a yearly commitment even when you pay by the month.
 3. **Export your contacts,** including who has unsubscribed. Bring that list across first, so nobody gets an email they said no to.
 4. **Move one thing at a time.** Start with a form and its follow-up email, and run it for two weeks.
 5. **Then move the rest,** and keep a full export somewhere safe.
+
+The sauna company might begin with its "Book a showroom visit" form, where a mistake would show up within days.
+
+***Pro tip:** Search your website for old HubSpot forms before you close anything. A form on a forgotten page can stop working on the day the account does, and nobody will tell you.*
 
 ## FAQs about HubSpot alternatives
 
@@ -297,7 +360,7 @@ It depends on your main job. Claritia fits teams that run campaigns across email
 
 ### Is there a free alternative to HubSpot?
 
-Brevo, MailerLite, Mailchimp, Klaviyo and Loops all have free plans. HubSpot has one too, so it's worth checking whether you've outgrown it.
+Yes. Brevo, MailerLite, Mailchimp, Klaviyo and Loops all have free plans. HubSpot has one too, so it's worth checking whether you've outgrown it.
 
 ### Why is HubSpot so expensive?
 
@@ -305,7 +368,7 @@ Professional is made for teams that want marketing, sales data and reporting in 
 
 ### Can I keep HubSpot's CRM and use another marketing tool?
 
-Yes. Many tools connect to it. In Claritia, a change to a contact in HubSpot shows up on both sides.
+Yes, many tools connect to it. In Claritia, from the Growth plan, a change to a contact in HubSpot shows up on both sides.
 
 ### Which is cheaper, HubSpot or Mailchimp?
 
@@ -317,7 +380,7 @@ Claritia includes social posts for LinkedIn, Instagram, X and Facebook on every 
 
 ## Get started with Claritia
 
-Take five minutes to write down the three things you do most in HubSpot. Then find the tool above whose first strength matches your first line, and try that one before the others.
+You only need to replace the part of HubSpot you were about to pay a lot more for. Take five minutes to write down the three things you do most in it. Then find the tool above whose first strength matches your first line, and try that one before the others.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days with no card, and run one real campaign from start to finish.
 

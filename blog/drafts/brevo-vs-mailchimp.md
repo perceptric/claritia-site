@@ -7,9 +7,17 @@ logos: /assets/logos/brevo.svg, /assets/logos/mailchimp.svg
 date: 2027-02-02
 ---
 
-Brevo is usually cheaper if you have lots of contacts and write to them once or twice a month. Mailchimp makes more sense if you write several times a week, because each contact you pay for comes with ten to fifteen emails.
+How often does each person on your list hear from you? Brevo charges for emails and Mailchimp charges for contacts, so that one number usually tells you which will cost less.
 
-So the best question to start with is how often each person hears from you. Once you know that number, the pricing pages get much easier to read.
+Brevo tends to cost less if you have lots of contacts and write to them once or twice a month. Mailchimp makes more sense if you write several times a week, because each contact you pay for comes with ten to fifteen emails.
+
+Choose the wrong one and you pay for something you don't use: either a big list that sits idle, or a pile of emails you never send.
+
+**By the end of this comparison, you'll know:**
+
+- How many emails a month it takes before Mailchimp becomes the better value
+- What makes each bill go up, and what leaves it alone
+- Which questions to put to Brevo before you pay
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to keep every contact you've ever had and pay only for the emails you send.
 
@@ -25,7 +33,11 @@ Both companies' prices were checked on December 22, 2026, on the [Brevo](https:/
 
 ## Brevo vs Mailchimp pricing
 
-Here's what you'd really be paying for every 1,000 emails on Mailchimp Standard with 5,000 contacts. The plan costs $100 whatever you do, so each extra send makes it better value.
+Brevo is cheaper per email until you write to people about six times a month. After that, Mailchimp is.
+
+Think of a gym membership next to a pay-per-class pass. Mailchimp is the membership: with 5,000 contacts, Standard costs $100 whatever you do, so each extra send makes it better value. Brevo is closer to the pass, because you choose how many emails you want.
+
+Here's what every 1,000 emails would really cost you:
 
 :::chart
 title: What 1,000 emails cost you, at different habits
@@ -38,21 +50,33 @@ Brevo Standard, at any habit: 3.60
 note: Our own sums. Mailchimp Standard at 5,000 contacts is $100 a month with up to 60,000 emails. Brevo Standard is $18 for 5,000 emails, and larger steps have their own prices.
 :::
 
-At one or two emails a month, you'd pay several times more per email with Mailchimp. At about six a month they draw level, going by Brevo's smallest step. Past that point Mailchimp pulls ahead.
+Going by Brevo's smallest step, that gives you three zones:
+
+- **One or two emails a month:** You'd pay several times more per email with Mailchimp.
+- **About six a month:** They draw level.
+- **More than that:** Mailchimp pulls ahead.
 
 ### Cost of Brevo and Mailchimp a year for 6,000 contacts
 
-A garden center has 6,000 people from its loyalty card. It writes once a month in winter, weekly in April and May, and now and then through the rest of the year. That comes to 20 emails.
+Few businesses send the same amount every month, so let's take one with seasons.
+
+A garden center (made up, with real prices) has 6,000 people from its loyalty card. It writes once a month in winter, weekly in April and May, and now and then through the rest of the year. That comes to 20 emails.
 
 - **Emails sent in the year:** 20 × 6,000 = 120,000.
 - **Mailchimp Standard:** 6,000 contacts sit in the group that runs to 10,000, so it's $135 a month and $1,620 for the year.
-- **What that includes:** up to 120,000 emails *each month*. The garden center would use in a year what it's allowed in one month.
+- **What that includes:** Up to 120,000 emails *each month*. The garden center would use in a year what it's allowed in one month.
 
-With Brevo, that business would pick a 10,000-email step for most of the year and a larger one for spring. We couldn't read the prices above 5,000 emails, so slide the bar on Brevo's page to your own number. The pattern is clear even so: quiet months should cost less there, and in Mailchimp they don't.
+With Brevo, that business would pick a 10,000-email step for most of the year and a larger one for spring. We couldn't read the prices above 5,000 emails, so slide the bar on Brevo's page to your own number.
+
+The pattern is clear even so: quiet months should cost less there, and in Mailchimp they don't.
+
+***Pro tip:** Add up your sends for each of the last twelve months before you compare. An average hides the busy season, and the busy season is when you'd need Brevo's larger step.*
 
 [![Brevo's homepage](/assets/blog/tools/brevo.webp)](https://www.brevo.com/)
 
 ## Why do Brevo and Mailchimp bills go up?
+
+Brevo's bill moves when you send more. Mailchimp's moves when you store more people. The same ordinary week can leave one alone and push the other up:
 
 | When this happens | Brevo | Mailchimp |
 |---|---|---|
@@ -62,41 +86,63 @@ With Brevo, that business would pick a 10,000-email step for most of the year an
 | Your shop sends 900 order emails | They come out of the same allowance | Those need Mailchimp's transactional add-on |
 | You go past the limit | Not explained on its pricing page | Sending carries on, and an extra block of contacts is added to your bill |
 
-The unsubscribe row catches people out. Mailchimp also bills on your [busiest day for contacts](https://mailchimp.com/help/about-additional-charges/), so tidying up on the 29th won't lower that month's bill. Do it early in the billing cycle instead.
+The unsubscribe row catches people out. Mailchimp also bills on your [busiest day for contacts](https://mailchimp.com/help/about-additional-charges/), so tidying up on the 29th won't lower that month's bill.
+
+If you're on Mailchimp, a small routine early in the billing cycle takes care of it:
+
+- Archive the people who've unsubscribed
+- Archive anyone you never write to, such as one-time shoppers
+- Check that your contact limit matches the new, lower count
+
+On Brevo, the thing to watch is the calendar. When the garden center goes weekly in April, its sends jump from 6,000 a month to 24,000 or more, so the time to change steps is late March.
 
 ## Brevo vs Mailchimp plans
 
+Match the plans by the job they do, because the names don't line up. The big question at the low end is whether you need automation, since that's what separates Brevo's two cheaper plans.
+
 ### 1. Brevo Starter vs Mailchimp Essentials
 
-Compare **Brevo Starter** with **Mailchimp Essentials**. Starter is $9 for 5,000 emails and has templates, forms, AI writing and segments, which are groups you pick by what people did or where they live. Brevo's logo sits at the bottom of each email unless you pay to take it off.
+These are for people who mostly send newsletters. Brevo is cheaper to begin with, and Mailchimp is the better one to share.
 
-Essentials is $13 for up to 500 contacts and $75 for 5,000. It has A/B tests, which Starter doesn't, and it lets three people log in.
+- **Brevo Starter:** $9 for 5,000 emails, with templates, forms, AI writing and segments, which are groups you pick by what people did or where they live. Brevo's logo sits at the bottom of each email unless you pay to take it off.
+- **Mailchimp Essentials:** $13 for up to 500 contacts and $75 for 5,000. It has A/B tests, which Starter doesn't, and it lets three people log in.
+
+If you'd like to try two subject lines and see which one wins, Starter will frustrate you.
 
 ### 2. Brevo Standard vs Mailchimp Standard
 
-Compare **Brevo Standard** with **Mailchimp Standard**. For $18, Brevo includes unlimited automations, A/B tests, heatmaps that show where people click, and one landing page. The logo is gone as well.
+This is the pair most small businesses should compare, because both let emails send themselves.
 
-Mailchimp Standard starts at $20 for 500 contacts, and it's $45 for 1,500. You'd be paying for more templates (300 or so), five logins and more than 300 app connections.
+- **Brevo Standard:** For $18, you get unlimited automations, A/B tests, heatmaps that show where people click, and one landing page. The logo is gone as well.
+- **Mailchimp Standard:** It starts at $20 for 500 contacts, and it's $45 for 1,500. You'd be paying for more templates (300 or so), five logins and more than 300 app connections.
+
+The garden center could run its loyalty welcome and its spring reminders on either one. For 20 emails a year, Brevo's way of charging fits it better.
 
 ### 3. Brevo Professional vs Mailchimp Premium
 
-Brevo's next plan is Professional at $499, for 150,000 emails and up. It comes with 10 seats, WhatsApp, popups and phone support. Mailchimp's is Premium, which starts at $350 for up to 10,000 contacts and has phone support and unlimited seats. Those two are for bigger teams, and we'd get a quote from each.
+Those two are for bigger teams, and we'd get a quote from each before deciding.
+
+- **Brevo Professional:** $499, for 150,000 emails and up. It comes with 10 seats, WhatsApp, popups and phone support.
+- **Mailchimp Premium:** From $350 for up to 10,000 contacts, with phone support and unlimited seats.
+
+The jump from Brevo Standard is a long one, so check that you'd really use WhatsApp, popups or the extra seats before you make it.
 
 ## Other features
 
-**Sales tools.** Brevo includes a free, basic sales package for one person, with a paid one above it. If you'd like to see your customers and your newsletters in one place, that's a plus.
+Beyond newsletters, Brevo includes more in its normal plans, while Mailchimp sells more of it as extras. Four differences are worth a look:
 
-**Texts.** Both sell them separately. Brevo prices them by volume and country. Mailchimp's credits run out at the end of each month, so buy only what you'll use.
+- **Sales tools.** Brevo includes a free, basic sales package for one person, with a paid one above it. If you'd like to see your customers and your newsletters in one place, that's a plus.
+- **Texts.** Both sell them separately. Brevo prices them by volume and country. Mailchimp's credits run out at the end of each month, so buy only what you'll use.
+- **Receipts and password emails.** Brevo sends these on its normal plans. If they're most of what you send, a tool made for that job may suit you better, and our [SendGrid pricing guide](/blog/sendgrid-pricing) is a good place to compare.
+- **Using it from ChatGPT or Claude.** Brevo lists this from Starter up. Mailchimp's connectors for those two apps are on Standard and Premium.
 
-**Receipts and password emails.** Brevo sends these on its normal plans. If they're most of what you send, a tool made for that job may suit you better, and our [SendGrid pricing guide](/blog/sendgrid-pricing) is a good place to compare.
-
-**Using it from ChatGPT or Claude.** Brevo lists this from Starter up. Mailchimp's connectors for those two apps are on Standard and Premium.
+For a small shop, receipts are often the one that matters. Every order sends an email, and with Brevo those come out of an allowance you've already paid for.
 
 [![Mailchimp's homepage, with email and text messages side by side](/assets/blog/tools/mailchimp.webp)](https://mailchimp.com/)
 
 ## What to ask Brevo before you buy a plan
 
-Brevo's page is clear about emails and vague about a few other things. A quick message to its support team can clear these up:
+Ask about contacts, logins and limits. Brevo's page is clear about emails and vague about a few other things, and a quick message to its support team can clear these up:
 
 1. How many contacts can I store on this plan?
 2. How many people can log in on Standard?
@@ -105,17 +151,29 @@ Brevo's page is clear about emails and vague about a few other things. A quick m
 
 We looked for all four answers on its pricing page and couldn't find them. The answers may be perfectly good. You'd still want them in hand before you move 6,000 people.
 
+The third one matters most if you have a season. If sending ever paused halfway through a list in the second week of April, a garden center would feel it.
+
+***Pro tip:** Ask by email or chat and save the reply. Plans change, and a written answer with a date on it helps if your bill ever looks different from what you were told.*
+
 ## Which should you choose, Brevo or Mailchimp?
+
+Choose Brevo if you write rarely to many people, and Mailchimp if you write often to fewer. For the cases in between, here's where we'd start:
 
 - **Big list, one or two emails a month:** Brevo.
 - **Small shop that sends receipts and a newsletter:** Brevo Standard.
 - **Newsletter that goes out three times a week:** Mailchimp.
 - **Team of four or five sharing the work:** Mailchimp Standard, since the logins are spelled out.
-- **Fewer than 250 contacts and not much to spend:** try both free plans and keep the one you enjoy opening.
+- **Fewer than 250 contacts and not much to spend:** Try both free plans and keep the one you enjoy opening.
+
+The garden center would go with Brevo, as long as the answer about stored contacts comes back with room for 6,000.
 
 ## Claritia as an alternative to Brevo and Mailchimp
 
-[Claritia](/) prices its plans the way Brevo does, by what you send. It starts higher, at $49 a month for 10,000 emails, because email is one part of what you get. Social posting for five accounts, forms, landing pages and AI that drafts all of it are included.
+[Claritia](/) prices its plans the way Brevo does, by what you send. It starts higher, at $49 a month for 10,000 emails, because email is one part of what you get. Also included are:
+
+- Social posting for five accounts
+- Forms and landing pages
+- AI that drafts all of it, for you to approve
 
 ![Claritia sending an order receipt, with a log of who opened it](/assets/blog/ui/ui-email-transactional.webp)
 
@@ -133,11 +191,11 @@ Usually, when you send fewer than about five emails a month to each person. As a
 
 ### Do Brevo and Mailchimp both have a free plan?
 
-Yes. Mailchimp's stops at 250 contacts and 500 emails a month. Brevo's is described as free forever and needs no card, though it [removes free accounts](https://help.brevo.com/hc/en-us/articles/4410311028626-About-the-deletion-of-inactive-Free-plan-accounts) that nobody has used for four months. Log in now and then if you're between seasons.
+Yes. Mailchimp's stops at 250 contacts and 500 emails a month. Brevo's is described as free forever and needs no card, though it [removes free accounts](https://help.brevo.com/hc/en-us/articles/4410311028626-About-the-deletion-of-inactive-Free-plan-accounts) that nobody has used for four months, so log in now and then if you're between seasons.
 
 ### Does Brevo have a daily sending limit?
 
-Its one-time email credits have no daily limit. The page doesn't give a daily figure for the free plan, so look for one when you sign up.
+Not on its one-time email credits. For the free plan, the pricing page doesn't give a daily figure, so look for one when you sign up.
 
 ### Which is better for automation, Brevo or Mailchimp?
 
@@ -149,8 +207,12 @@ Yes. Export your audience from Mailchimp as a file and import it into Brevo. Mak
 
 ## Get started with Claritia
 
-Take last month's total emails and divide by the size of your list. If the answer is under five, open Brevo's slider and look up your volume. If it's over six, price Mailchimp first.
+One small sum answers most of this. Take last month's total emails and divide by the size of your list:
+
+- **Under five:** Open Brevo's slider and look up your volume.
+- **Between five and six:** The prices are close, so go by features and logins.
+- **Over six:** Price Mailchimp first.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days if you also want the posts and sign-up forms that go with those emails.
 
-Not sure how often to write? Our [email guide for small businesses](/blog/email-marketing-for-small-business) can help you pick a rhythm. One small division can save you a surprising amount. And if you find out you write less often than you thought, that's fine too. Your readers may be happy to hear from you a little more.
+Not sure how often to write? Our [email guide for small businesses](/blog/email-marketing-for-small-business) can help you pick a rhythm. And if you find out you write less often than you thought, that's fine too. Your readers may be happy to hear from you a little more.

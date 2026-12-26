@@ -68,9 +68,9 @@ We read all seven pages on December 22, 2026. Where we haven't written "yearly,"
 
 **How it nurtures:** you put a question on your form, and each answer can start its own emails. Someone who wants a pool this summer gets dates and a call. Someone who's dreaming gets ideas and time. [Claritia](/) drafts the form and every path from a description, and nothing is sent until an owner has approved it.
 
-![A quote form in Claritia where large teams go to a salesperson and everyone else gets a set of emails](/assets/blog/ui/ui-forms-follow-up.webp)
+![A quote form in Claritia where large teams start a Slack message to sales and everyone else gets a set of emails](/assets/blog/ui/ui-forms-follow-up.webp)
 
-*One answer splits the leads in two. The names here are sample data, and sending a lead to a chosen salesperson by answer needs the Pro plan.*
+*One answer splits the leads in two. The names here are sample data, and Slack messages start on the Growth plan.*
 
 **Good for:** small teams with a clear question to ask, who'd also like posts and landing pages to bring the leads in.
 

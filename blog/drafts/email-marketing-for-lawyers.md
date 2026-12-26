@@ -6,9 +6,19 @@ kind: form
 date: 2027-02-08
 ---
 
-A law firm needs three kinds of email: a fast, careful reply to people who ask for help, an occasional useful letter to past clients, and a short note to the professionals who send work your way. None of them should ever mention the details of a case.
+A law firm that wants more of the right clients needs email that's fast, kind and careful about what it says. The careful part is what makes it different from email for any other business.
+
+You need three kinds: a quick reply to people who ask for help, an occasional useful letter to past clients, and a short note to the professionals who send work your way. None of them should ever mention the details of a case.
+
+The stakes are higher than usual. A slow reply can send someone to another firm, and a careless one can tell a whole household something they weren't ready to share.
 
 Before you send any of it, read your own bar's rules on advertising and confidentiality. They differ from state to state and country to country, so no single guide can settle them for you, including this one. What we can do is give you good drafts and the right questions to ask.
+
+**By the end of this guide, you'll know:**
+
+- Which questions to take to your bar before you send anything
+- What to ask on an inquiry form, and how to reply without giving anything away
+- How to write a kind decline, a client letter and a note to referral partners
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a short inquiry form and a first reply that a lawyer approves before it's switched on.
 
@@ -24,7 +34,9 @@ This page is about marketing, and it isn't legal advice. Someone at your firm wh
 
 ## What to ask your bar about law firm email marketing
 
-You'll find the rules on your state bar's website, or your law society's if you're outside the US. Many have an ethics helpline as well. These are the points that tend to come up with email, so write down the answers and keep them beside your templates.
+Ask about labels, wording, past results, who you may write to, and what you have to keep. You'll find the rules on your state bar's website, or your law society's if you're outside the US, and many have an ethics helpline as well.
+
+These are the points that tend to come up with email, so write down the answers and keep them beside your templates.
 
 | Ask about | Because in email… |
 |---|---|
@@ -35,11 +47,21 @@ You'll find the rules on your state bar's website, or your law society's if you'
 | Keeping copies | You may need to save what you sent, and when |
 | Work done by staff or software | You'll want to know who's responsible for the wording |
 
-There's also a general law for marketing email in the US. The [FTC's guide to CAN-SPAM](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) says to use a true sender name and subject, include your postal address and give people a working way to unsubscribe. Requests to leave have to be honored within 10 business days.
+There's also a general law for marketing email in the US. The [FTC's guide to CAN-SPAM](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) says to:
+
+- Use a true sender name and subject
+- Include your postal address
+- Give people a working way to unsubscribe
+
+Requests to leave have to be honored within 10 business days.
+
+***Pro tip:** Put the date and the source next to each answer your bar gives you. Rules get updated, and whoever takes over your newsletter will want to know how old the advice is.*
 
 ## What to ask on a law firm inquiry form
 
-It's natural to want the whole story up front. On a web form, though, a big empty box invites people to type things that neither of you wants sitting in a marketing tool. Here's how our made-up firm, Harlan & Voss, does it.
+Ask only for what you need to check for conflicts and call the person back. It's natural to want the whole story up front, but a big empty box on a web form invites people to type things that neither of you wants sitting in a marketing tool.
+
+We'll use a made-up firm, Harlan & Voss, from here on. Beatrix Lund calls the people who write in, and Ines Harlan signs the letters. Here's how they decided what stays on the form:
 
 | Question | Keep it? | Why |
 |---|---|---|
@@ -51,11 +73,25 @@ It's natural to want the whole story up front. On a web form, though, a big empt
 | "Tell us what happened" | Leave it out | That conversation belongs with a lawyer |
 | Uploads of papers or records | Leave it out | Use your secure portal once they're a client |
 
-Put a line above the button that says the form is for getting in touch, and that they shouldn't include private details. Your bar may have views on the wording, so check that too. We have a [short contact form for law firms](/templates/legal-short-contact) that you can trim to fit.
+Put a line above the button that covers two things:
+
+- The form is for getting in touch
+- They shouldn't include private details
+
+Your bar may have views on the wording, so check that too. We have a [short contact form for law firms](/templates/legal-short-contact) that you can trim to fit.
 
 ## How to reply to a new inquiry by email
 
-People who write to a lawyer are often having one of the worst weeks of their year. A reply within a minute tells them a person will be along soon. This one goes out by itself.
+Reply within a minute, with an automatic email that says who will call and when. People who write to a lawyer are often having one of the worst weeks of their year, and it helps to know a person will be along soon.
+
+After pressing the button, someone is probably wondering:
+
+- Did that go through?
+- Who's going to read it?
+- When will they call, and on which number?
+- Do I have a lawyer now?
+
+This reply answers all four, and it goes out by itself.
 
 > **Subject:** We have your message, and Beatrix will call tomorrow
 >
@@ -76,9 +112,11 @@ The email never mentions what he asked about, even though the form told them. Me
 
 In family law, go one step further. Even the firm's name can say too much, so ask on the form whether email is safe at all, and call instead when it isn't.
 
+***Pro tip:** Read the "From" name and the first line of your reply along with the subject. Phones usually show all three before the message is opened, so each of them has to be safe for a stranger to see.*
+
 ## How to follow up after a missed call
 
-Send one short note the same day, and one more three days later. After that, leave it with them.
+Send one short note the same day, and one more three days later. After that, leave it with them, because there may be a good reason they've gone silent.
 
 > **Subject:** Sorry we missed each other
 >
@@ -91,11 +129,24 @@ Send one short note the same day, and one more three days later. After that, lea
 > Beatrix Lund
 > Harlan & Voss
 
-It's considerate, and it's short enough to answer in a waiting room.
+It's considerate, and it's short enough to answer in a waiting room. A few choices make it work:
+
+- It explains why there's no voicemail, so he doesn't think he was skipped
+- It gives exact hours, so he can pick a private moment
+- It asks for a time or a number, and nothing about the case
 
 ## How to write an email that declines a potential client
 
-You'll sometimes have to turn people away. Silence leaves someone wondering whether you're still thinking about it, and a clear answer lets them look elsewhere while there's time.
+Say clearly that you can't represent them, say it soon, and point them somewhere else. Silence leaves someone wondering whether you're still thinking about it, and a clear answer lets them look elsewhere while there's time.
+
+A good decline covers four things:
+
+- You aren't their lawyer in this matter
+- You haven't judged whether their case is a good one
+- There may be time limits, so they shouldn't wait
+- Where they can find someone else
+
+Here's how Ines Harlan writes it:
 
 > **Subject:** About your message to our office
 >
@@ -116,7 +167,9 @@ Have a lawyer settle this wording once and approve who gets it each time. It's t
 
 ## How to write a law firm newsletter for past clients
 
-Someone who came to you for a will six years ago has probably forgotten that wills need looking after. A letter four times a year reminds them, and it gives them something to pass on to a sister who needs a lawyer.
+Send one letter every three months, about one idea, written for someone who isn't a lawyer. Someone who came to you for a will six years ago has probably forgotten that wills need looking after.
+
+A letter four times a year reminds them. It also gives them something to pass on to a sister who needs a lawyer.
 
 > **Subject:** Three life changes that should send you back to your will
 >
@@ -140,9 +193,16 @@ Someone who came to you for a will six years ago has probably forgotten that wil
 
 It teaches one idea and talks to everyone in the same way. Nobody on the list could tell what anyone else hired you for, and that's the standard to aim at.
 
+If you're stuck for the next topic, these tend to be close at hand:
+
+- A question three clients asked you this season
+- Something people often do too late
+- A document worth taking out and rereading
+- A word from a contract or a will, explained in plain English
+
 ## Emails for referral partners
 
-Accountants, financial planners and other lawyers don't need a newsletter. They need to know what you're taking on right now. Twice a year is enough.
+Tell them what you're taking on right now, and what you aren't. Accountants, financial planners and other lawyers don't need a newsletter, and twice a year is enough.
 
 > **Subject:** What we're taking on this spring
 >
@@ -158,9 +218,13 @@ Accountants, financial planners and other lawyers don't need a newsletter. They 
 >
 > Ines
 
+The honest "no" is what makes it useful. Rashid now knows not to send Ines a contested probate case, and he's saved a client from being passed around.
+
 Check your rules on referrals before you offer or accept anything in return for one.
 
 ## What to keep out of law firm emails
+
+Keep out anything about a client's matter, even when you've taken the name off. In a small town, "a recent case about a bakery lease" may be all it takes for people to guess.
 
 | Fine in marketing email | Keep it out |
 |---|---|
@@ -174,9 +238,11 @@ Three smaller habits help here as well:
 - **Keep client facts out of AI prompts.** That goes for Claritia and for every other tool. Ask for "a letter about when to update a will," and don't paste in the story that made you think of it.
 - **Pick groups by what they asked to receive.** Let people tick the topics they'd like, so you aren't sorting them by their legal troubles.
 
+A simple test covers most of what's left. Before you send, imagine the email open on a shared computer, and see if you'd still be comfortable.
+
 ## When to send law firm emails
 
-People think about lawyers at certain moments. These are the ones we'd plan around, and your own calendar from last year is a better guide than our table.
+Send them just before the moment people usually need you. These are the times we'd plan around, and your own calendar from last year is a better guide than our table.
 
 | Practice | Good moments | A topic that fits |
 |---|---|---|
@@ -186,19 +252,28 @@ People think about lawyers at certain moments. These are the ones we'd plan arou
 | Home buying and selling | Late winter | What to gather before you make an offer |
 | Family | Before school starts, and with great care | How to plan holidays in two homes |
 
+Harlan & Voss does mostly estate plans and small business contracts, so two of its four letters choose themselves: wills in January, and contracts that renew by themselves toward the end of the year.
+
 Laws change, so have a lawyer check each letter in the week it goes out. A tax figure that was right in January can be wrong by June.
 
 ## How Claritia helps with email marketing for law firms
 
-[Claritia](/solutions/legal) can build the short form, send the first reply and draft your quarterly letter, along with a LinkedIn post on the same topic. Growth, at $49 a month, covers that. Many firms will want Pro at $149, because it adds two things: the area of law someone chooses can send their message to the right partner, and the first reply can come from your firm's own domain.
-
-What we think suits lawyers best is that nothing goes out until a workspace owner approves it. Make that owner the person who answers for your advertising.
+[Claritia](/solutions/legal) can build the short form, send the first reply and draft your quarterly letter, along with a LinkedIn post on the same topic. What we think suits lawyers best is that nothing goes out until a workspace owner approves it. Make that owner the person who answers for your advertising.
 
 ![Claritia waiting for a yes, with the subject, the list and the send time shown together](/assets/blog/ui/ui-ai-approval.webp)
 
 *One person sees the wording, the audience and the time, then decides. The details are sample data.*
 
-Please use it for marketing only. It isn't practice management software, it doesn't check for conflicts, and client matters should stay in the secure system you already use.
+Two plans fit most firms:
+
+- **Growth, at $49 a month,** covers everything above. It's also where you can put the first reply in your own words, which matters when your bar has views on wording.
+- **Pro, at $149 a month,** lets the first reply come from your firm's own domain. Many firms will want that, since the reply is the first thing a worried person sees from you.
+
+Please use it for marketing only. There are three jobs it doesn't do:
+
+- It isn't practice management software, and client matters should stay in the secure system you already use
+- It doesn't check for conflicts
+- It doesn't pick which lawyer gets an inquiry, so someone at the firm still reads each one and passes it on
 
 And if all you want is a letter to 1,200 past clients four times a year, you can spend less. [EmailOctopus](https://emailoctopus.com/pricing) is free for up to 2,500 people, with its own branding on the emails, and [MailerLite](https://www.mailerlite.com/pricing) is $33 a month for 2,500. We read those prices on December 22, 2026.
 
@@ -230,7 +305,9 @@ It can write a first draft. A lawyer has to check every statement of law, date a
 
 ## Get started with Claritia
 
-Send a message through your own website tonight, as if you needed help. See how long the answer takes, and what it gives away on your phone's lock screen. That will show you which of these emails to write first.
+The emails that matter most to a firm are short, prompt and safe for anyone to see.
+
+To find out where yours stand, send a message through your own website tonight, as if you needed help. See how long the answer takes, and what it gives away on your phone's lock screen. That will show you which of these emails to write first.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to set up the short form and the first reply, then share both with whoever looks after compliance at your firm.
 
