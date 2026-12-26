@@ -6,198 +6,293 @@ kind: workflow
 date: 2027-04-22
 ---
 
-Email sequence software sends a set of emails in order, by itself, after someone does something like fill in a form. For most small marketing teams we'd look at Claritia, ActiveCampaign or Sender, depending on whether you want help writing, lots of branching or a free plan. If the sequence should react to what people do inside your app, Customer.io and Loops were made for that.
+Email sequence software sends a set of emails in order, on a schedule, after someone takes an action such as filling in a form. You write the emails once, and each new person receives them from the beginning.
 
-First, though, it helps to know there are two kinds of sequence sold under this name. They have different tools and different manners, and picking the wrong kind is an easy way to waste a month.
+For most small marketing teams, the choice is between three tools. Claritia helps you write the sequence, ActiveCampaign handles complex branching, and Sender has the most generous free plan. If the emails should react to what people do inside your app, look at Customer.io or Loops.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to go from one sentence about your offer to a drafted sequence you can edit.
+This guide explains the two kinds of sequence sold under this name, compares seven tools using one real plan, and gives you a 30-minute test for any free trial.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to turn one sentence about your offer into a drafted sequence you can edit.
 
 ## Key takeaways
 
-- A marketing sequence goes to people who asked to hear from you. A cold sales sequence goes to people who've never heard of you.
-- All seven tools here are for the first kind. [Claritia](/platform/email) isn't built for cold outreach, so please don't choose it for that.
-- Sender's free plan runs sequences of any length for up to 2,500 people, which makes it the cheapest way to start.
+- A marketing sequence goes to people who asked to hear from you. A cold sales sequence goes to people who have never heard of you.
+- All seven tools here are for marketing sequences. [Claritia](/platform/email) is ours, and it isn't built for cold outreach.
+- Sender's free plan runs sequences with any number of steps for up to 2,500 people, so it's the cheapest way to start.
 - GetResponse's lowest plan allows one automation. If you want three sequences, compare its next plan up.
-- A sequence sends less email than you'd guess. Five emails to 300 new people is 1,500 a month.
+- Sequences use fewer emails than most people expect. Five emails to 300 new people is 1,500 a month.
 
 ## What is the difference between a marketing and a cold sales sequence?
+
+The difference is permission. People in a marketing sequence signed up, asked or bought. People in a cold sequence are on a list you put together. That changes the tool, the tone and the rules:
 
 | | Marketing sequence | Cold sales sequence |
 |---|---|---|
 | Who gets it | People who signed up, asked or bought | People from a list you put together |
-| How it starts | They do something | You press go |
+| How it starts | They take an action | You start it |
 | Where it's sent from | Your marketing domain, through an email platform | A salesperson's own mailbox |
 | How it looks | Designed or plain, often with links and pictures | A short, plain note |
 | What ends it | They buy, book, or reach the last email | They reply |
 | Tools to look at | The seven below | [lemlist](https://www.lemlist.com/) and other sales outreach tools |
 
-If you load a bought list into a marketing tool, people will mark the emails as spam, and then even your real customers may stop seeing you in their inbox. Most marketing platforms don't want that kind of list either, so read their rules first.
+Don't load a bought list into a marketing tool. People will mark the emails as spam, and your real customers may then stop seeing you in their inbox. Most marketing platforms don't want that kind of list either, so read their rules first.
 
-When a salesperson needs to nudge someone they've already spoken to, that's a third thing, and a few personal emails will do. We have [follow-up emails you can copy](/blog/sales-follow-up-email) for that.
+A third case is a salesperson following up with someone they have already spoken to. A few personal emails are enough for that, and we have [follow-up emails you can copy](/blog/sales-follow-up-email).
 
 ## Example of an email sequence
 
-It's much easier to judge a tool with a real plan in your hand. Here's one for a sailing school that sells a weekend beginners' course. It starts when somebody downloads the packing list, "What to bring on your first day afloat."
+Write your plan before you compare tools, because it shows you which features you need. Here is one we'll use throughout the guide. The details are illustrative. A sailing school sells a weekend course for beginners, and the sequence starts when someone downloads its packing list for the first day.
 
-| Email | When | Its one job |
+| Email | When | Its job |
 |---|---|---|
 | 1 | Right away | Deliver the packing list |
-| 2 | Day 2 | Answer the worry most people have: "What if I fall in?" |
+| 2 | Day 2 | Answer the most common worry: "What if I fall in?" |
 | 3 | Day 5 | Show one learner's weekend, hour by hour |
 | 4 | Day 9 | Give the next three course dates |
 | 5 | Day 14, only if they haven't booked | Offer a phone call with an instructor |
 
-Two things in there separate the tools. Email 5 needs a condition ("only if"), and the whole set should stop when a person books. Ask every tool on your list if it can do both.
+Two details in this plan separate the tools. Email 5 needs a condition, and the whole sequence should stop when a person books. Ten days after launch, three people could be in three different places:
 
-Here's email 2, in case you'd like to borrow it:
+:::board
+title: Packing list sequence, day 10
+columns: Person | Joined | Last email | What happens next
+Amir | 10 days ago | 4 of 5 | ~Email 5 in 4 days
+Beth | 6 days ago | 3 of 5 | ~Email 4 in 3 days
+Jonas | 10 days ago | 3 of 5 | +Booked, so it stopped
+pop: check | Jonas booked on day 8 | He gets no more reminders
+:::
 
-> **Subject:** What happens if you fall in
-> **Preview:** You get wet, then you get cocoa.
->
-> Hi Amir,
->
-> Nearly everyone asks me this, usually in a whisper. So here's how it goes.
->
-> You'll be wearing a buoyancy aid, which keeps you floating without any effort from you. The water by our slipway is about chest deep. An instructor in a small motorboat is close by the whole time, and it takes a minute or so to get you back on board.
->
-> On Saturday afternoon we all capsize once on purpose. By then most people are laughing, and nobody worries about it on Sunday.
->
-> Is there anything else you've been wondering about? Reply and I'll answer it myself.
->
-> Carys, chief instructor
+Ask every tool on your list whether it can do both. If bookings happen in another system, ask how that system tells the email tool.
+
+Email 2 does the most work in this plan, because it removes the worry that keeps people from booking. You're welcome to adapt it:
+
+:::email
+from: Carys, chief instructor
+subject: What happens if you fall in
+Hi Amir,
+Nearly every beginner asks me this, so here is exactly how it works.
+You'll wear a buoyancy aid, which keeps you floating without any effort. The water by our slipway is about chest deep. An instructor in a small motorboat stays close the whole time, and it takes about a minute to get you back on board.
+On Saturday afternoon we all capsize once on purpose, with an instructor beside you. By Sunday, most people have stopped worrying about it.
+Is there anything else you'd like to know before you book? Reply, and I'll answer it myself.
+Carys
+:::
+
+It answers one question fully, with facts a nervous person can picture. The question at the end brings in replies you can use for your next email.
 
 ## The best email sequence tools compared
+
+Start with the second column. If a tool can't react to the action your sequence begins with, its price doesn't matter.
 
 | Tool | A good match when it starts with | How many you can run | 2,500 contacts, a month |
 |---|---|---|---|
 | [Claritia](/pricing) | A form answer, a sign-up, a Shopify order or a Stripe payment | On every plan | $49, for 10,000 emails |
 | [Sender](https://www.sender.net/pricing/) | A sign-up | Any number of steps, on the free plan too | $0, for 15,000 emails |
 | [GetResponse](https://www.getresponse.com/pricing) | A sign-up, a webinar or a course | 1 on Starter, no limit on Marketer | $29 or $69 |
-| [ActiveCampaign](https://www.activecampaign.com/pricing) | Anything, if the path has lots of steps | Steps on every plan. The number isn't stated | $39, billed yearly |
-| [Mailmodo](https://www.mailmodo.com/pricing/) | An answer given inside the email | 1 on Lite, 10 on Pro | $99 on Pro at 500 contacts. Check the slider for 2,500 |
-| [Customer.io](https://customer.io/pricing) | Something done in your app | Not limited on the page | About $32 by our sum |
-| [Loops](https://loops.so/pricing) | Something done in your app | Every feature on every plan | $49 |
+| [ActiveCampaign](https://www.activecampaign.com/pricing) | Almost any action, when the path has many steps | Steps on every plan. The number isn't stated | $39, billed yearly |
+| [Mailmodo](https://www.mailmodo.com/pricing/) | An answer given inside the email | 1 on Lite, 10 on Pro | $99 on Pro at 500 contacts. Ask for the 2,500 price |
+| [Customer.io](https://customer.io/pricing) | An action in your app | No limit on the page | About $32 by our sum |
+| [Loops](https://loops.so/pricing) | An action in your app | Every feature on every plan | $49 |
 
-We read these pages on December 22, 2026. Prices are month to month unless we say so, and Sender's free plan puts its logo on your emails.
+We read these prices on December 22, 2026. They are billed monthly unless the table says otherwise. Sender's free plan puts its logo on your emails.
 
-The Customer.io figure needs explaining, because it charges for use. We took the sailing school with 2,500 people stored and 300 new sign-ups getting five emails each. That's $30 for storage, $1 for 50 active people above the free 250, and about 83 cents for 1,500 emails. A monthly newsletter to all 2,500 would add around $1.40, plus something for the extra people who become active.
+Customer.io charges by use, so we worked out its figure for the sailing school, with 2,500 people stored and 300 new sign-ups getting five emails each:
+
+- **Storage:** $30 for up to 5,000 stored people.
+- **Active people:** $1 for the 50 people above the free 250.
+- **Emails:** about 83 cents for 1,500.
+
+Two newsletters a month to all 2,500 people would add about $2.75, plus 2 cents for each extra person who becomes active.
 
 ## Best email sequence tools for forms and sign-ups
 
+These three suit sequences that begin when someone downloads a guide, joins a list or signs up for a class.
+
 ### 1. Claritia
 
-**Choose it if** the blank page is what's stopping you. You'd write "five emails for people who downloaded our packing list, ending with a call from an instructor," and [Claritia](/) drafts them in your school's voice, with the waits between them. You can build the download form in the same place, so nothing has to be wired together.
+[Claritia](/) is an agentic marketing platform that drafts the sequence, the form that starts it and the social posts that bring people in. It's our own product. It suits small teams that have a good offer and no finished emails to go with it.
+
+You could write "five emails for people who downloaded our packing list, ending with a call from an instructor." Claritia drafts them in your school's voice and sets the waits between them. This is a sequence it built for people who download a report:
 
 ![A Claritia sequence that sends a report, waits, then takes a different path depending on what the reader does](/assets/blog/ui/ui-app-email.webp)
 
-Nothing goes live until an owner says yes, which helps when several people have opinions about the wording.
+Nothing goes live until an owner approves it, which helps when several people have opinions about the wording.
 
-**Look elsewhere if** you sell to strangers by cold email, or if you'd like the tool to score each contact. It does neither. There's no lasting free plan, and every email in a sequence counts toward your monthly total.
+- **Strong fit:** teams that want the form, the emails and the posts in one place.
+- **Look elsewhere if:** you sell by cold email, or you want each contact to have a score. Claritia does neither.
+- **Know first:** there's no free plan after the 30-day trial, and every email in a sequence counts toward your monthly total.
 
 ### 2. Sender
 
-**Choose it if** money is tight and your plan is straightforward. [Sender's](https://www.sender.net/) free plan doesn't cap the number of steps, so the whole sailing plan would fit. Chat and email support answer around the clock, even for people who aren't paying.
+[Sender](https://www.sender.net/) is an email and text marketing tool with a free plan that includes automation. The plan doesn't limit the number of steps, so all five sailing school emails would fit.
 
 [![Sender's homepage](/assets/blog/tools/sender.webp)](https://www.sender.net/)
 
-**Look elsewhere if** two of you need to log in, since free means one seat. Testing one subject line against another needs a paid plan, and so do texts.
+It also offers chat and email support at any hour, even to people on the free plan, which helps when this is your first sequence.
+
+- **Strong fit:** a simple sequence and a small budget.
+- **Look elsewhere if:** two people need to log in, because the free plan has one seat. Testing two subject lines and sending texts both need a paid plan.
 
 ### 3. GetResponse
 
-**Choose it if** a class or webinar is part of the story. With [GetResponse](https://www.getresponse.com/) you could invite people to an online "knots for beginners" evening, run it, and follow up with everybody who came, all from one account. Webinars come with the Creator plan, which is $79 a month at this list size.
+[GetResponse](https://www.getresponse.com/) is an email marketing platform that also runs webinars and online courses. It suits you if a live class is part of how you sell.
 
 [![GetResponse's homepage](/assets/blog/tools/getresponse.webp)](https://www.getresponse.com/)
 
-**Look elsewhere if** you want several small sequences for little money. Starter includes a welcome series and one automation, and then you're on to Marketer at $69.
+The sailing school could invite people to an online evening about basic knots, run it, and follow up with everyone who came, all from one account. Webinars come with the Creator plan, which costs $79 a month at this list size.
+
+- **Strong fit:** schools, coaches and trainers who teach online.
+- **Look elsewhere if:** you want several small sequences at a low price. Starter includes a welcome series and one automation, and the next plan is $69.
 
 ## Best email sequence tools for branching paths
 
+Choose one of these when different people need different emails, depending on what they click or answer.
+
 ### 4. ActiveCampaign
 
-**Choose it if** your drawing of the sequence looks more like a tree than a line. Automation is [ActiveCampaign's](https://www.activecampaign.com/) main subject, and even its lowest plan includes automations with many steps. You can ask its AI to build a first version, then move the pieces around.
+[ActiveCampaign](https://www.activecampaign.com/) is an email marketing and automation tool for sequences with many branches. Even its lowest plan includes automations with many steps, and its AI can build a first version for you to rearrange.
 
 [![ActiveCampaign's homepage](/assets/blog/tools/activecampaign.webp)](https://www.activecampaign.com/)
 
-**Look elsewhere if** nobody on the team enjoys that kind of puzzle. Starter has one user, its AI won't write the emails until Plus, and prices are shown for yearly billing only. Our [ActiveCampaign pricing guide](/blog/activecampaign-pricing) lists every step.
+Branching means the next email depends on an answer. For the sailing school, the plan could split at three points:
+
+:::board
+title: Where the sailing sequence splits
+columns: The tool checks | If yes | If no
+Opened the packing list? | +Send email 2 | ~Resend it once
+Clicked a course date? | +Send that date's details | ~Send all three dates
+Booked a place? | +Stop the sequence | ~Offer a call
+pop: flow | Three checks, six paths | Draw this before you build it
+:::
+
+- **Strong fit:** a marketer who will keep improving the path over time.
+- **Look elsewhere if:** nobody on your team has time to maintain it. Starter has one user, and its AI doesn't write the emails until the Plus plan.
+
+The page shows prices for yearly billing only. Our [ActiveCampaign pricing guide](/blog/activecampaign-pricing) covers every list size.
 
 ### 5. Mailmodo
 
-**Choose it if** you'd love people to answer without leaving their inbox. [Mailmodo](https://www.mailmodo.com/) can put interactive pieces, such as a short form, inside the email. The school could ask "Which weekend suits you?" and send the matching details next. Not every inbox shows these, so always check the plain version too.
+[Mailmodo](https://www.mailmodo.com/) is an email marketing tool that puts interactive pieces, such as a short form, inside the email itself. People can answer without opening a web page.
 
 [![Mailmodo's homepage](/assets/blog/tools/mailmodo.webp)](https://www.mailmodo.com/)
 
-**Look elsewhere if** your lists are big. On Lite and Pro, each journey (Mailmodo's word for a sequence) holds 500 active people.
+The school could ask one question inside email 4 and send the matching details next:
+
+:::form
+title: Which weekend suits you?
+text: Pick one here, and we'll email you the full details.
+Course dates | May 8 and 9 / *May 22 and 23* / June 5 and 6
+Have you sailed before? | *Never* / Once or twice
+button: Send me the details
+:::
+
+Not every inbox shows interactive emails, so check that the plain version makes sense as well.
+
+- **Strong fit:** sequences built around a question, a choice of dates or a short survey.
+- **Look elsewhere if:** your lists are large. On Lite and Pro, each journey, which is Mailmodo's word for a sequence, holds 500 active people.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and describe the action that should start your first sequence.
 
 ## Best email sequence tools for apps
 
+If you run a software product, the useful triggers are inside it: a finished setup step, an invited teammate, a completed lesson. Both of these tools can start a sequence from them.
+
 ### 6. Customer.io
 
-**Choose it if** you have a developer who can send it events such as "finished lesson two." [Customer.io](https://customer.io/) can then mix email, push messages and texts in one sequence, and it doesn't charge for teammates.
+[Customer.io](https://customer.io/) is a messaging platform that sends emails, push messages and texts based on what people do in your product. It suits companies with a developer who can send it events such as "finished lesson two."
 
 [![Customer.io's homepage](/assets/blog/tools/customer-io.webp)](https://customer.io/)
 
-**Look elsewhere if** you want a bill that's the same every month. You buy credit ahead of time, and sending stops when it runs out.
+One sequence can mix all of those channels, and there is no charge for teammates.
+
+- **Strong fit:** an app with a developer and several kinds of message to send.
+- **Look elsewhere if:** you need the same bill every month. You buy credit ahead of time, and sending pauses when it runs out.
 
 ### 7. Loops
 
-**Choose it if** you're a small software company and Customer.io looks like a lot. A [Loops](https://loops.so/) sequence can begin with a sign-up, an event or a change to someone's details, and receipts can go out from the same place.
+[Loops](https://loops.so/) is an email tool for software companies that covers marketing emails, product emails and receipts. It is the simpler of the two if you have one product and a small team.
 
 [![Loops's homepage](/assets/blog/tools/loops.webp)](https://loops.so/)
 
-**Look elsewhere if** you need landing pages or social posts, which its page doesn't mention. We've covered what you get for free, and when you'd pay, in [Loops pricing](/blog/loops-pricing).
+A sequence can begin with a sign-up, an event, or a change to someone's details.
 
-Drip and Encharge are two more names you may have on your list. Their price pages wouldn't open for us, so you'll need to check those directly.
+- **Strong fit:** a young software company that wants all its email in one place.
+- **Look elsewhere if:** you need landing pages or social posts, which its page doesn't mention.
+
+Our [Loops pricing guide](/blog/loops-pricing) explains what the free plan covers and when you start to pay.
+
+Drip and Encharge may also be on your list. We couldn't read their prices, so check those on their own pages.
 
 ## How to test email sequence software in a free trial
 
-Demos always go well. This test shows you the parts that don't get demonstrated. Set up the first three emails of your plan with waits of a few minutes, then sign up with your own address and work through it.
+Set up the first three emails of your plan with waits of a few minutes, then sign up with your own address and work through this list. It takes about 30 minutes and covers what a demo usually leaves out.
 
-| Try this | You're hoping to see |
+| Try this | A good result |
 |---|---|
 | Sign up with a second address and book right away | The sequence stops for that person |
 | Sign up twice with one address | One set of emails, unless you chose otherwise |
 | Edit email 3 while someone is waiting for it | A clear message about who gets the new version |
-| Unsubscribe halfway | No more emails, straight away |
-| Set a wait that ends at 2 a.m. | A way to hold it until morning |
-| Leave the first name empty | "Hi there," or something else that reads well |
-| Look for one person's history | Every email they got, with dates |
+| Unsubscribe halfway | No more emails from that moment |
+| Set a wait that ends at 2 a.m. | A way to hold the email until morning |
+| Leave the first name empty | "Hi there," or another greeting that reads well |
+| Look for one person's history | Every email they received, with dates |
 
-If a tool stumbles on the first or fourth line, we'd cross it off. The others are things you can often work around.
+Write the results down for each tool, because they are hard to remember a week later. The school's notes on two trials could look like this:
 
-We built this list from what each company says on its site and haven't put all seven through the test ourselves. It's there so you can do it with your own emails, which matter more.
+:::board
+title: Trial notes after 30 minutes
+columns: Test | Tool A | Tool B
+Stops when someone books | +Yes | -Kept sending
+Unsubscribe halfway | +Stopped | +Stopped
+Waits until morning | ~Set by hand | +Built in
+Empty first name | +Hi there | -Hi ,
+pop: flag | Tool B is out | It emails people who already booked
+:::
+
+Rule a tool out if it fails the first or the fourth test in the table. Emailing people who have booked is annoying, and emailing people who have unsubscribed can break the law in many countries. You can often work around the others.
+
+We chose these tools from what each company publishes and haven't run this test on all seven. Run it yourself with your own emails before you decide.
 
 ## How many emails a sequence uses each month
 
-Multiply the people who join each month by the emails in the sequence. For the sailing school that's 300 × 5, or 1,500. Its newsletter, sent twice to 2,500 people, adds 5,000. So the total is 6,500, and any plan with 10,000 emails leaves some breathing room.
+Multiply the people who join each month by the emails in the sequence, then add your newsletters. For the sailing school, that comes to:
 
-The number to watch is the first one. If a good article or an ad doubles your sign-ups for a month, the sequence doubles along with them.
+:::stats
+title: The sailing school's emails in a month
+1,500 | sequence: 300 new people, 5 emails each
+5,000 | newsletter: 2 issues to 2,500 people
+6,500 | in total, well inside a 10,000 plan
+:::
+
+The real sequence number is a little lower, because people who book early stop receiving it.
+
+Watch the number of new people most closely. If an article or an ad doubles sign-ups for a month, the sequence doubles with them. For the school, that would be 3,000 sequence emails and 8,000 in total, which still fits.
 
 ## FAQs about email sequence software
 
 ### What is email sequence software?
 
-It's a tool that sends a series of emails on a schedule once a person does something, such as signing up. You write the set once, and each new person gets it from the beginning.
+It's a tool that sends a series of emails on a schedule once a person takes an action, such as signing up. You write the set once, and each new person gets it from the beginning.
 
 ### What's the difference between an email sequence and a newsletter?
 
-Everyone gets a newsletter on the same day. In a sequence, each person starts on their own day, so somebody joining in May still gets your best first email.
+Everyone gets a newsletter on the same day. In a sequence, each person starts on their own day, so someone who joins in May still gets your best first email.
 
 ### Can I use email sequence software for cold email?
 
-We'd advise against it. They're made for people who've given permission, and complaints from strangers hurt your sending. Use a sales outreach tool with a separate domain, and have a lawyer look at the rules for the countries you write to. For the US, the [FTC's guide](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) is a readable place to begin.
+We advise against it. These tools are made for people who gave permission, and complaints from strangers hurt your sending. Use a sales outreach tool with a separate domain, and have a lawyer check the rules for the countries you write to. For the US, start with the [FTC's guide](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business).
 
 ### Is there free email sequence software?
 
-Sender is free for up to 2,500 people, and Loops for up to 1,000. Mailmodo's Lite plan is free for 500 contacts and one active journey.
+Yes. Sender is free for up to 2,500 people, and Loops for up to 1,000. Mailmodo's Lite plan is free for 500 contacts and one active journey.
 
 ### How long should an email sequence be?
 
-As long as you have something helpful to say. Three to five emails over two weeks suits a lot of small businesses, and you can add a sixth later if people are still opening the fifth.
+Three to five emails over two weeks suits most small businesses. Add a sixth if people are still opening the fifth and you have something useful to say.
 
 ## Get started with Claritia
 
-Take a piece of paper and write down the question your customers ask most often before they buy. That's your second email. With the first one being whatever they signed up for, you're almost halfway through a five-part sequence already.
+Write down the question your customers ask most often before they buy. That is your second email. The first one delivers whatever they signed up for, so you already have two of the five.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** with those two ideas, and let it suggest the other three. Change anything that doesn't sound like you.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** with those two ideas, and it will draft the other three for you to edit.
 
-Then run the 30-minute test before you turn it on for real people. It's a nice feeling when the next stranger signs up, and the right words are already on their way.
+Run the 30-minute test before you switch the sequence on for real people. After that, each new sign-up gets the right emails in the right order, on the day they need them.

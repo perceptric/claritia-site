@@ -6,23 +6,25 @@ kind: form
 date: 2027-05-27
 ---
 
-Choose Follow Up Boss if your trouble is losing track of leads, and choose Claritia if your trouble is that nobody has written the listing email, the posts or the open house form. They fix different problems, and plenty of agents need one of each kind.
+The best email marketing software for real estate depends on where you lose business. Choose Follow Up Boss if leads slip away because nobody tracks them. Choose Claritia if the listing emails, posts and open house forms never get written. Many agents need one tool of each kind.
 
-Real estate email has two quirks that most software lists skip. Your list is slow, since someone you meet on Sunday might not move for three years. It's also really two lists, because the couple touring the kitchen and the neighbor who came to snoop want very different things from you. The picks below are sorted with that in mind, and there's a form and two emails you can borrow.
+A real estate list differs from most others in two ways. It is slow, because someone you meet on Sunday might not move for three years. It also holds two groups, buyers and neighbors, who want different emails from you.
+
+This guide compares seven tools for a solo agent and for a team of five, then covers what to ask at an open house, what to send afterward, and the rules to check first.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to turn your next open house into a sign-in form, a page and the emails that follow.
 
 ## Key takeaways
 
-- First decide if you need a CRM (a place to track each lead and deal) or an email tool for your whole list. Two of our seven are CRMs.
-- For 2,000 people and one agent, prices run from $18 a month on Brevo Standard to $97 on HighLevel.
-- For a team of five, count logins. [Claritia](/pricing) and HighLevel don't charge for them, and Follow Up Boss charges per person.
-- With a slow list, paying per email can work out well. One email a month to 5,000 people costs $49 on Claritia and $100 on Mailchimp Standard.
-- Ask one extra question at the door: "Are you thinking of buying, selling or neither?" It splits your two lists for you.
+- Decide first whether you need a CRM, which tracks each lead and deal, or an email tool for your whole list. Two of these seven are CRMs.
+- For one agent with 2,000 contacts, prices run from $18 a month on Brevo Standard to $97 on HighLevel.
+- For a team of five, count the logins. [Claritia](/pricing) and HighLevel don't charge for them. Follow Up Boss charges for each person on its first plan.
+- A list you email rarely can cost less on a tool that charges by emails sent. One email a month to 5,000 people costs $49 on Claritia and $100 on Mailchimp Standard.
+- Ask every open house visitor, "Are you thinking of buying, selling or neither?" The answer decides which emails they get.
 
 ## How much does email marketing software for real estate cost?
 
-We've priced a solo agent and a five-person team, each with 2,000 people who get two emails a month. The numbers come from the companies' own pages, as they stood on December 22, 2026.
+Expect to pay between $18 and $97 a month as a solo agent. We priced each tool for 2,000 contacts who get two emails a month, using the prices on each company's own page on December 22, 2026.
 
 | Tool | What it is | One agent | Team of five |
 |---|---|---|---|
@@ -34,93 +36,130 @@ We've priced a solo agent and a five-person team, each with 2,000 people who get
 | [Brevo](https://www.brevo.com/pricing/) Standard | Email by volume | $18 | Ask about logins |
 | [Mailchimp](https://mailchimp.com/pricing/marketing/) Standard | Newsletters, many connections | $60 | $60 |
 
-Everything is billed monthly unless it says otherwise. Follow Up Boss starts at $69 when you pay by the month.
+Prices are billed monthly unless the table says otherwise. Follow Up Boss starts at $69 when you pay by the month.
 
-A note on fairness: we make Claritia. We haven't used the other six in a real estate office, so treat this as careful reading of their public pages and use the free trials to judge how each one feels.
+We make Claritia, so weigh our view of it accordingly. We compared the other six from their public pages and haven't used them in a real estate office. Use the free trials to judge how each one feels to work in.
 
 ### Cost of Follow Up Boss for a team
 
-If you're leaning that way, there's a sum worth doing first. Grow is $58 for each user and Pro is $416 for up to ten. Seven people on Grow cost $406, and eight cost $464, so Pro is the better deal from the eighth person.
+Compare its first two plans before you add people. Grow costs $58 for each user, and Pro costs $416 for up to ten. Pro becomes the cheaper plan at eight people:
 
-Calling changes that. It adds $33 a user on Grow and it's included in Pro. With calling, five people on Grow would be $455, so a team of five is already better off on Pro. These are all yearly-billing prices.
+:::chart
+title: Follow Up Boss by team size, a month, billed yearly
+unit: $
+series: Grow | Pro
+5 people: 290 | 416
+7 people: 406 | 416
+8 people: 464 | 416
+10 people: 580 | 416
+:::
+
+Calling moves that point. It adds $33 a user on Grow and is included in Pro. With calling, five people on Grow would cost $455, so a team of five that makes calls from the app already pays less on Pro.
 
 ## Best real estate email marketing software for tracking leads
 
+Choose one of these two if your main problem is follow-up. Both store each lead with its history, and both send automated emails.
+
 ### 1. Follow Up Boss
 
-[Follow Up Boss](https://www.followupboss.com/) was made for agents, and you can tell. It takes in leads from over 200 sources, shares them out by turn, by price or by ZIP code, and keeps calls, texts and emails beside each name.
+[Follow Up Boss](https://www.followupboss.com/) is a CRM made for real estate agents and teams. It collects leads from more than 200 sources and keeps calls, texts and emails beside each name.
 
 [![Follow Up Boss's homepage, a real estate CRM](/assets/blog/tools/follow-up-boss.webp)](https://www.followupboss.com/)
 
-**For email, you get** automatic drip emails, batch emails, templates, and open and click tracking. Contacts are unlimited.
+Its strength for teams is sharing out new leads by turn, by price or by ZIP code. With illustrative leads and three agents, a morning could look like this:
 
-**You may still want** something for newsletters and design. The page doesn't mention landing pages or social posts. It does list a Mailchimp connection, which is one common way to fill the gap.
+:::board
+title: New leads this morning
+columns: Lead | Price range | Rule | Goes to
+Tara Quinn | $300k to $350k | #By turn | Colin
+Joel Perez | $900k and up | #By price | Marcus
+Amina Yusuf | $400k to $450k | #By ZIP code | Dee
+pop: bell | No lead without a name | Each agent knows who to call
+:::
+
+- **For email, you get:** automated drip emails, batch emails, templates, and open and click tracking. Contacts are unlimited.
+- **You may still need:** a tool for designed newsletters. Its pricing page doesn't mention landing pages or social posts. It does list a Mailchimp connection, which is one way to fill the gap.
 
 ### 2. HighLevel
 
-[HighLevel](https://www.gohighlevel.com/) packs in nearly everything: a CRM, funnels, websites, forms, texts, calling, calendars and social posting. Users and contacts are unlimited, so a busy team can do well on the $97 plan.
+[HighLevel](https://www.gohighlevel.com/) is an all-in-one CRM and marketing platform with funnels, websites, forms, texts, calling, calendars and social posting. Users and contacts are unlimited, so a larger team can share the $97 plan.
 
-**For email, you get** campaigns and automated workflows in the same place as your pipeline.
+- **For email, you get:** campaigns and automated workflows in the same place as your pipeline.
+- **You may still need:** someone to set it up. It is a large system, so allow a few weeks to learn it before you rely on it.
 
-**You may still want** someone to set it up. It's a big system, so give yourself a few unhurried weeks to learn it. You also pay a little for each email and text on top of the plan, and for most of the AI, so ask what your own volume would come to.
+The $97 isn't the whole bill. Emails, texts, phone numbers and most of the AI are charged by use, so ask what your own volume would cost.
 
 ## Best email marketing software for a whole real estate list
 
+These five tools suit the hundreds of people who aren't ready to move yet. They focus on newsletters, sign-up pages and design, and most cost less than $50 a month for one agent.
+
 ### 3. Claritia
 
-Think about what one listing asks of you. There's a page, a post for each network, an email to people who like that area, a sign-in form for Sunday and a follow-up that night. Most agents do two of those and feel bad about the rest.
+[Claritia](/solutions/real-estate) is an agentic marketing platform: you describe a listing in one line, and it drafts the emails, social posts, page and form. It's our own product. It suits agents who have good listings and no time to promote each one fully.
 
-[Claritia](/solutions/real-estate) starts from the listing. You could type "Open house at 42 Maple Street, Sunday 1 to 3, three bedrooms, big garden," add your photos, and get drafts of all five. Read them over, change what you'd say differently, and approve each piece when it's right.
+Renata Cole, our illustrative solo agent, types "Open house at 42 Maple Street, Sunday 1 to 3, three bedrooms, big garden" and adds her photos. She then reads each draft, changes what she would say differently, and approves it:
 
-![A landing page with a sign-up form in Claritia, written from one line](/assets/blog/ui/ui-forms-landing-page.webp)
+:::board
+title: Open house, 42 Maple Street
+columns: Piece | Goes out | Status
+Listing page with photos | Monday | +Approved
+Email to people who asked about the area | Tuesday, 9:00 | +Approved
+instagram: The garden in the evening | Thursday, 18:00 | ~Waiting for Renata
+Sign-in form for the door | Sunday, 13:00 | +Approved
+Floor plan email | After each sign-in | ~Waiting for Renata
+pop: check | One listing, five pieces | Nothing goes out unapproved
+:::
 
-**For email, you get** follow-ups that start from a form answer, and groups you describe in words, such as everyone who asked about the north side. There are 28 real estate forms to start from.
+- **For email, you get:** follow-ups that start from a form answer, and groups you describe in plain words, such as everyone who asked about the north side. There are 28 real estate forms to start from.
+- **You may still need:** a CRM, because Claritia doesn't have its own. From Growth, it sends leads to [HubSpot](/integrations/hubspot), [HighLevel](/integrations/gohighlevel) and several others. Follow Up Boss isn't on that list.
 
-**You may still want** a CRM, because Claritia doesn't have its own. It sends leads to [HubSpot](/integrations/hubspot), [HighLevel](/integrations/gohighlevel) and several others. Follow Up Boss isn't on that list, and there's no MLS feed, so you'd add listing details yourself. Sending a lead to a certain teammate based on their answers needs Pro, at $149.
+Two more limits matter here. There's no MLS feed, so you add listing details yourself. The automatic emails after a form come from your own domain only on Pro, at $149 a month.
 
 ### 4. MailerLite
 
-For a monthly market update and a tidy sign-up page, [MailerLite](https://www.mailerlite.com/) is hard to beat on price. It also has something unusual for this job: its feature list includes an iPad app that collects sign-ups offline. That's handy in an empty house with no Wi-Fi. Check which plans include it before you count on it.
+[MailerLite](https://www.mailerlite.com/) is an email marketing tool with sign-up pages and automations at a low price. It suits an agent who sends one market update a month.
 
 [![MailerLite's homepage](/assets/blog/tools/mailerlite.webp)](https://www.mailerlite.com/)
 
-**For email, you get** an easy editor, 50 automations on Comfort and no charge for people who've opted out.
+Its feature list also includes an iPad app that collects sign-ups offline, which is useful in an empty house without Wi-Fi. Check which plans include it before you count on it.
 
-**You may still want** a place for notes on each person. Comfort has three logins, so a bigger team would move to Power.
+- **For email, you get:** an easy editor, 50 automations on Comfort, and no charge for people who unsubscribe.
+- **You may still need:** a place for notes on each person. Comfort also stops at three logins, so a bigger team would move to Power.
 
 ### 5. Flodesk
 
-If your brand is all light, linen and lovely photos, you'll like [Flodesk](https://flodesk.com/). Its templates put the picture first. The price doesn't change with your list, so you can keep every past client on it for good.
+[Flodesk](https://flodesk.com/) is an email marketing tool with designed templates that put large photos first. It suits agents whose brand depends on how their listings look.
 
 [![Flodesk's homepage](/assets/blog/tools/flodesk.webp)](https://flodesk.com/)
 
-**For email, you get** unlimited sending, automations and forms, for one person.
+The price stays the same at any list size. You can keep every past client on the list for years without the bill changing.
 
-**You may still want** more logins. The most any plan includes is three, on Everything at $99.
+- **For email, you get:** unlimited sending, automations and forms, with one login.
+- **You may still need:** more logins. The most any plan includes is three, on Everything at $99.
 
 ### 6. Brevo
 
-An agent with thousands of old contacts and one newsletter a month is a good match for [Brevo](https://www.brevo.com/). You pay for the emails and store the people for free. It also has a small sales tool with one seat, which could hold your first few deals.
+[Brevo](https://www.brevo.com/) is an email and text marketing tool that charges by the emails you send. It suits an agent with many old contacts and one newsletter a month. It also includes a small sales tool with one free seat, which could hold your first few deals.
 
 [![Brevo's homepage](/assets/blog/tools/brevo.webp)](https://www.brevo.com/)
 
-**For email, you get** automation from the $18 plan, and texts you can buy separately.
+- **For email, you get:** automation from the $18 plan, and texts you can buy separately.
+- **You may still need:** more pages, because Standard includes a single landing page.
 
-**You may still want** more pages, since Standard includes a single landing page. Before you import, also ask how many contacts your plan covers. Its summary says 500 at the starting price and leaves it there.
+Confirm the contact allowance before you import a large list. The pricing page lists 500 contacts at the starting price and doesn't explain what happens above that.
 
 ### 7. Mailchimp
 
-[Mailchimp](https://mailchimp.com/) makes most sense as a partner. Follow Up Boss lists it as an integration, so your CRM can look after the leads while Mailchimp sends the newsletter. Standard includes five logins.
+[Mailchimp](https://mailchimp.com/) is an email marketing tool that connects to more than 300 other apps. It works best beside a CRM: Follow Up Boss lists it as an integration, so the CRM can manage leads while Mailchimp sends the newsletter.
 
 [![Mailchimp's homepage](/assets/blog/tools/mailchimp.webp)](https://mailchimp.com/)
 
-**For email, you get** good templates, AI writing on Standard and a huge set of connections.
-
-**You may still want** to clean up often. Real estate lists collect people who moved away years ago, and Mailchimp counts everyone who hasn't been archived.
+- **For email, you get:** ready-made templates, AI writing and five logins on Standard.
+- **You may still need:** a regular cleanup. Real estate lists collect people who moved away years ago, and Mailchimp counts everyone you haven't archived.
 
 ## What it costs to email a real estate list once a month
 
-A shop might email someone fifty times before Christmas. You might write twelve times a year to a person who'll need you once. So here's a different way to compare: what it costs to stay in touch with 5,000 people for a year, sending one good email a month.
+A store may email the same person every week. You might write twelve times a year to someone who needs you once, so compare the tools at that pace. This chart shows a year of one email a month to 5,000 people, as twelve monthly payments at the December 22, 2026 prices:
 
 :::chart
 title: A year of one email a month to 5,000 people
@@ -133,98 +172,137 @@ Flodesk Email: 552
 Brevo Standard: 216
 :::
 
-Twelve monthly payments, from prices read on December 22, 2026. Claritia and Brevo are priced for 5,000 emails a month.
+Brevo is the cheapest here, if its contact allowance covers your list. Claritia's $49 a month includes 10,000 emails, so the same price covers a second email to all 5,000 people, or one email to 10,000.
 
-On Claritia, the same $49 would stretch to 10,000 people at this pace, or let you write to 5,000 people twice. On Brevo you'd move to a higher volume. If you send every week, the order shifts again, and Flodesk's flat price starts to look very good.
+Sending every week changes the order. Tools that charge by volume cost more, and Flodesk's flat price becomes one of the better deals.
 
 ## What to ask on an open house sign-in form
 
-Put it on a tablet by the door and print a QR code for people who'd rather use their own phone. Keep it to five questions, because there's usually someone waiting behind them.
+Ask five questions at most, because someone is usually waiting behind the person who is typing. Put the form on a tablet by the door, and print a QR code for visitors who prefer their own phone.
 
-| Question | Why you're asking |
+| Question | Why you ask |
 |---|---|
-| First name | So your email starts like a person wrote it |
-| Email | To send the floor plan you promised |
+| First name | Your email can greet them properly |
+| Email | You need it to send the floor plan |
 | Are you thinking of buying, selling or neither? | It decides which emails they get |
-| When might you move? (Soon, this year, later, only looking) | It sets how often you write |
-| Would you like my monthly note about homes in this area? | A clear yes, so you're not guessing |
+| When might you move? | It sets how often you write |
+| Would you like my monthly note about homes in this area? | It gives you clear permission |
 
-Offer something for their trouble. "I'll email you the floor plan tonight" works better than a clipboard, because people give a real address when there's something coming to it.
+Offer something in return. People give a real address when they expect the floor plan that evening. Filled in, the form looks like this:
 
-Add the property's address to each form as a hidden answer. In a year you'll have forgotten which house you met them in, and that detail makes a check-in feel personal.
+:::form
+title: Welcome to 42 Maple Street
+text: Leave your email and I'll send you the floor plan tonight.
+First name | Caleb
+Email | caleb@example.com
+Are you thinking of buying, selling or neither? | *Buying* / Selling / Neither
+When might you move? | Soon / *This year* / Later / Only looking
+Would you like my monthly note about homes in this area? | *Yes* / No
+button: Send me the floor plan
+pop: home | Saved with this answer | 42 Maple Street
+:::
+
+Add the property's address to each form as a hidden field. A year later, it tells you where you met each person. To start from a finished version, use our [open house form template](/templates/real-estate-open-house) and cut it to these five questions.
 
 ## Emails to send after an open house
 
-**Buyers** hear from you that evening, then two days later with one or two similar homes, then once a month. If they said "soon," call them too.
+Send the floor plan the same evening, then follow a different plan for each group. The answers from the form decide who gets what:
 
-> **Subject:** The floor plan for 42 Maple Street
-> **Preview:** Plus the answer about the roof.
->
-> Hi Theo,
->
-> It was good to meet you this afternoon. The floor plan is on the page below, along with all the photos.
->
-> You asked about the roof. It was replaced in 2019, and the seller has the paperwork.
->
-> **[See the floor plan]**
->
-> If you'd like a second look when it's quieter, reply with a day that suits you. And if it wasn't the one, tell me what was missing. That helps me more than a polite yes.
->
-> Nadia
+:::board
+title: Sunday's visitors and their next email
+columns: Visitor | Answer | Monthly note? | Next step
+Caleb | #Buying / This year | +Yes | Two similar homes, Tuesday
+Lena | #Buying / Soon | +Yes | Call on Monday
+Bev | #Neither | +Yes | News when it sells
+Mr. Okafor | #Neither | -No | Floor plan only
+pop: shield | One person said no | He gets nothing after tonight
+:::
 
-**Neighbors and maybe-sellers** get a thank-you that night, then a note when the house sells, then something every three months. This is the email they're waiting for:
+**Buyers** hear from you that evening, two days later with one or two similar homes, and then once a month if they asked for your note. If they plan to move soon, call them as well. This is the first email:
 
-> **Subject:** 42 Maple Street has a new owner
-> **Preview:** How long it took, and what surprised me.
->
-> Hi Bev,
->
-> You came by the open house in May, so I thought you'd like to know how it ended. It went under contract in 11 days, with four offers.
->
-> What surprised me was the garden. Nearly everyone brought it up before the kitchen.
->
-> If you ever wonder what that means for your place, I'm happy to give you a rough idea over coffee. There's no rush at all. Some people ask me two years before they do anything.
->
-> Nadia
+:::email
+from: Renata Cole
+subject: The floor plan for 42 Maple Street
+Hi Caleb,
+It was good to meet you this afternoon. The floor plan is on the page below, along with all the photos.
+You asked about the roof. It was replaced in 2019, and the seller has the paperwork.
+If you'd like a second look at a quieter time, reply with a day that suits you. If this wasn't the right home, tell me what was missing, and I'll look for something closer.
+button: See the floor plan
+:::
 
-The names and numbers are ours, to show the shape. Before you share sale details, check with your broker about what you're allowed to publish and when.
+It delivers what the form promised, answers the question he asked in person, and makes a reply easy whether he liked the home or not.
 
-If you'd like longer sequences, our guides to [email marketing for real estate](/blog/email-marketing-for-real-estate) and [real estate automation](/blog/marketing-automation-for-real-estate) go month by month.
+**Neighbors and future sellers** need fewer emails over a longer time, as long as they said yes to your note:
+
+:::steps
+title: One neighbor, from open house to coffee
+mail | The same evening | A thank-you and the floor plan
+flag | When the house sells | How long it took
+cal | Every three months | One piece of local news
+chat | When they ask | A rough idea of their own price
+:::
+
+The second email is the one they open, because it tells them how quickly a home on their own street sold:
+
+:::email
+from: Renata Cole
+subject: 42 Maple Street has sold
+Hi Bev,
+You came to the open house in May, so I thought you'd like to know how it ended. The home went under contract in 11 days, with four offers.
+The garden made the difference. Nearly every buyer mentioned it before the kitchen.
+If you ever wonder what that means for your own home, I'm happy to give you a rough idea over coffee. There's no rush. Some people ask me two years before they do anything.
+Renata
+:::
+
+Before you share sale details, check with your broker what you're allowed to publish and when.
+
+For longer sequences, see our guides to [email marketing for real estate](/blog/email-marketing-for-real-estate) and [real estate automation](/blog/marketing-automation-for-real-estate), which plan several months of emails.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build the sign-in form and draft both follow-up emails before your next open house.
 
 ## Fair Housing Act rules for real estate emails
 
-It's easy to write "perfect for a young family" without a second thought. Under the Fair Housing Act, an ad can't show a preference based on a protected trait, and that covers small phrases too. [The federal rule on housing ads](https://www.law.cornell.edu/cfr/text/24/100.75) is worth ten minutes of your time.
+Describe the home, and leave the buyer out of it. Under the Fair Housing Act, an ad can't show a preference based on a protected trait, and short phrases count too. Read [the federal rule on housing ads](https://www.law.cornell.edu/cfr/text/24/100.75) before you write your next listing.
 
-Two habits help. Describe the home and never the buyer, so "three bedrooms and a fenced garden" in place of "great for kids." And choose who gets a listing by what they asked for, such as area, size or price. AI drafts can slip here as easily as people do, so read for it before you approve anything. If you're unsure about a line, ask your broker or a lawyer.
+Small changes in wording fix most problems:
 
-You also need a postal address and a working way to unsubscribe in every marketing email. The FTC's [CAN-SPAM guide](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) covers the basics.
+:::compare
+left: Describes the buyer
+right: Describes the home
+"Perfect for a young family" | "Three bedrooms and a fenced garden"
+"Great for kids" | "A large garden with a level lawn"
+:::
+
+Apply the same care to who receives a listing. Choose people by what they asked for, such as area, size or price. Check AI drafts for these phrases as closely as your own, and ask your broker or a lawyer about any line you're unsure of.
+
+Every marketing email also needs a postal address and a working way to unsubscribe. The FTC's [CAN-SPAM guide](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) covers the basics.
 
 ## FAQs about email marketing software for real estate
 
 ### What is the best email marketing software for real estate agents?
 
-For lead tracking with email built in, Follow Up Boss. For listing emails, posts, pages and forms, Claritia. If all you want is a monthly newsletter at a low price, MailerLite or Brevo will look after you well.
+Follow Up Boss is best for tracking leads with email built in. Claritia is best for listing emails, posts, pages and forms. For a monthly newsletter at a low price, choose MailerLite or Brevo.
 
 ### Do real estate agents need a CRM if they have an email tool?
 
-Once you have more than a handful of active clients, a CRM helps. It reminds you who to call and what you talked about. An email tool speaks to everyone else, the hundreds of people who aren't ready yet.
+Yes, once you have more than a handful of active clients. A CRM reminds you who to call and what you discussed. An email tool keeps in touch with everyone who isn't ready yet.
 
 ### How often should a real estate agent email their list?
 
-Once a month is plenty for most people. Active buyers can hear from you weekly, or whenever a home fits what they asked for.
+Once a month is enough for most people. Active buyers can hear from you weekly, or whenever a home matches what they asked for.
 
 ### What should a real estate agent send to past clients?
 
-Local news they'd use: what sold nearby, when to clean the gutters, a plumber you trust. Add a note on the date they moved in, since nobody else will remember it.
+Send local news they can use: what sold nearby, when to clean the gutters, a plumber you trust. Add a note on the anniversary of the day they moved in.
 
 ### Can I add open house visitors to my real estate newsletter?
 
-Ask them first. A yes-or-no question on the sign-in form takes a second, and it means the people on your list want to be there.
+Ask them first. A yes-or-no question on the sign-in form takes a second, and it gives you a list of people who want to hear from you.
 
 ## Get started with Claritia
 
-Before your next open house, make the five-question form and write the email people will get that evening. Those two pieces matter more than which tool you choose, and you can have both ready in an hour.
+Before your next open house, prepare two things: the five-question form, and the email people receive that evening. Together they matter more than which tool you choose, and they take about an hour.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days. Describe the property once, and check the form and the follow-up before Sunday.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)**, with no card needed for the 30-day trial. Describe the property once, then check the form and the follow-up before Sunday.
 
-Then enjoy the open house. You'll be able to talk to people, knowing the follow-up is already taken care of.
+With both in place, you can spend the open house talking to people, and each visitor still hears from you the same day.

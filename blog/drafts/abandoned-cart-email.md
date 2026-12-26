@@ -6,226 +6,293 @@ kind: email
 date: 2027-05-03
 ---
 
-An abandoned cart email reminds a shopper about something they nearly bought, and the best ones also clear up the doubt that made them stop. Send the first within a few hours, a second the next day that answers a question, and a last one around day three.
+An abandoned cart email is an automatic message to a shopper who left your store before paying. It shows what they left, links back to the cart, and answers the question that made them stop.
 
-You'll find eight here to copy, each from a made-up shop with a different reason for the empty checkout. We'll also show you which tools can send them, including ours, which does it for Shopify stores only.
+Send up to three. The first goes out within a few hours as a reminder, the second goes out the next day and answers a likely doubt, and the last goes out around day three. All of them stop when the shopper buys.
+
+This guide gives you eight emails to copy, explains when to use each one, and compares the tools that can send them. One of those tools is ours, and it does this job for Shopify stores only.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to draft a checkout reminder for your Shopify store, plus the thank-you that follows when someone buys.
 
 ## Key takeaways
 
-- On Shopify, abandoned checkout emails are free, so switch those on before you pay for anything.
-- Klaviyo and Omnisend go deepest for online stores, with built-in texts too, and both have small free plans to try.
-- Claritia can send these emails for a connected Shopify store. On WooCommerce, Wix or anything else, choose another tool.
-- Lead with help. Often it's the shipping cost or a question about size that stopped them.
+- On Shopify, abandoned checkout emails are free. Turn those on before you pay for another tool.
+- Klaviyo and Omnisend go deepest for online stores and have texts built in. Both have a small free plan you can test.
+- Claritia sends these emails for a connected Shopify store. On WooCommerce, Wix or any other store builder, choose another tool.
+- Lead with help. The shipping cost or a question about size is often what stopped the shopper.
 - Save any discount for the last email, so shoppers don't learn to wait for it.
-- Stop the series the moment someone buys. It's the one setting to check twice.
+- Stop the series as soon as someone buys. Test this setting before any other.
 
 ## When to send an abandoned cart email
 
-This plan suits most things under about $150. For a big purchase, stretch it to one day, three days and a week, because people need time to think and perhaps to ask someone at home.
+Send the first email one to four hours after the shopper leaves, the second the next day, and the third around day three. This schedule suits most products under about $150.
 
 | Email | When | Its job | Use example |
 |---|---|---|---|
 | First | 1 to 4 hours after they leave | Remind | 1 or 5 |
-| Second | The next day | Answer the doubt | 2, 3, 4 or 6 |
-| Third | About day 3 | A small nudge, or a goodbye | 7 or 8 |
+| Second | The next day | Answer the doubt | 2, 3 or 4 |
+| Third | About day 3 | Make a small offer, or close the series | 7 or 8 |
 
-Three is plenty. If someone hasn't come back after that, they've given you an answer, and your regular newsletter can keep in touch if they've joined it.
+For an expensive product, stretch the schedule to one day, three days and a week. People need time to think, and many will discuss the purchase with someone at home first. Example 6 is written for the middle email in that slower schedule.
+
+Here is the standard schedule for one shopper. The details are illustrative, and we'll return to this store throughout the guide. Wren & Walnut sells handmade cutting boards on Shopify. Ada reaches the checkout with a $68 walnut board on Monday afternoon, types her email address and leaves:
+
+:::week
+title: Ada's cart emails, if she never buys
+Mon, 2 pm | form | Ada leaves the checkout | Board in cart, $68
+Mon, 4 pm | mail | First email | A reminder
+Tue, 10 am | chat | Second email | An answer to a doubt
+Thu, 10 am | flag | Third email | The last one
+pop: check | One order ends the series | Nothing more is sent after she buys
+:::
+
+Stop after three. A shopper who ignores all of them has made a decision, and more reminders will only lead to unsubscribes. If they also joined your newsletter, that keeps you in touch.
 
 ## 8 examples of abandoned cart emails
 
-In a real one, your tool will drop in the shopper's name, a photo of the item and a link to their saved cart. We've written the words around those.
+Each example below is filled in for a different illustrative store, because a pair of boots and a teak desk raise different questions. Replace the products, prices and policies with your own. Your tool fills in the parts in curly brackets, and usually adds a photo of the item.
+
+Before you choose, find out what stops your shoppers. Read the last 30 questions your customers sent and group them by topic. Wren & Walnut's list looks like this:
+
+:::board
+title: What 30 shoppers asked before buying
+columns: Topic | Questions | Use example
+Shipping cost | 12 of 30 | #1 or 7
+How the wood looks in person | 8 of 30 | #4
+Which size fits a counter | 6 of 30 | #3
+Payment didn't go through | 4 of 30 | #2
+pop: search | Shipping comes up most | So the first email states the cost
+:::
 
 ### 1. Cart reminder email
 
-**Best moment:** two hours after they leave. Plenty of carts are left because the bus arrived or a child woke up.
+**When to send it:** two hours after they leave. Many shoppers were interrupted and still intend to buy.
 
-> **Subject:** Your walnut board is still here
-> **Preview:** We kept your cart just as you left it.
+> **Subject:** Your walnut board is still in your cart
+> **Preview:** We've saved everything you picked.
 >
-> Hi Ada,
+> Hi {first name},
 >
-> You were looking at the long walnut board earlier, and then life happened. It's still in your cart.
+> You left a long walnut board in your cart earlier today. We've saved it, so you can finish your order whenever you're ready.
 >
-> Long walnut board, $68. Shipping is $7, and it leaves our workshop within two days.
+> Long walnut board: $68
+> Shipping: $7
+> Leaves our workshop within two business days
 >
-> **[Go back to my cart]**
+> **[Return to my cart]**
 >
-> Changed your mind? That's fine too.
+> If you have a question before you order, reply to this email and I'll help.
 >
-> Sam
+> Sam Whitlock
 > Wren & Walnut
 
-**Why it helps:** it's short, and it puts the shipping cost in plain sight. If the total was the surprise, they now know it before they click.
+**Why it works:** it is short, and it states the shipping cost. If the total was the surprise, the shopper sees the full price before they click.
 
 ### 2. Checkout problem email
 
-**Best moment:** the next morning, for anyone who got as far as the payment page.
+**When to send it:** the next morning, to anyone who reached the payment page.
 
-> **Subject:** Did our checkout misbehave?
-> **Preview:** If it did, I can fix it or take your order by phone.
+> **Subject:** Did something go wrong at checkout?
+> **Preview:** We can fix it today or take your order by phone.
 >
-> Hi Luis,
+> Hi {first name},
 >
-> I look after orders at Paddle Loft, and I noticed yours stopped right before the end.
+> I look after orders at Paddle Loft, and I noticed yours stopped at the payment step.
 >
-> If the page froze or your card was turned down, I'm sorry. Reply with what you saw and I'll sort it out today, or call me on 555-0148 between 9 and 5.
+> If the page froze or your card was declined, I'm sorry about that. Reply and tell me what you saw, and I'll look into it today. You can also call me at 555-0148 between 9 and 5 to place the order by phone.
 >
-> Your dry bag and paddle leash are saved here.
+> Your dry bag and paddle leash are still in your cart.
 >
 > **[Finish my order]**
 >
-> And if you were only looking, carry on. It's a good week for dreaming about rivers.
->
-> Kit
-> Paddle Loft
+> Kit Moreno
+> Orders, Paddle Loft
 
-**Why it helps:** sometimes something really did go wrong, and you'd never hear about it otherwise. Read the replies closely in the first month, since they can point to a problem that's costing you orders every day.
+**Why it works:** some checkouts really do fail, and most shoppers leave without telling you. One reply can reveal a fault that affects every order:
+
+:::chat
+Luis: The page said my zip code was invalid. I tried twice and gave up.
+You: Thank you for telling me. The checkout was rejecting zip codes that start with a zero. It's fixed, and your cart is saved.
+Luis: It worked this time. Thanks for the quick reply.
+:::
+
+Read these replies closely in the first month, and pass any error on to whoever manages your store the same day.
 
 ### 3. Sizing help email
 
-**Best moment:** the next day, for clothes, shoes and anything else that has to fit.
+**When to send it:** the next day, for clothes, shoes and anything else that has to fit.
 
-> **Subject:** Between two sizes? Here's how to choose
-> **Preview:** And if we get it wrong, the exchange is free.
+> **Subject:** Not sure about your size? Here's how to choose
+> **Preview:** Exchanges are free for 60 days.
 >
-> Hi Hanna,
+> Hi {first name},
 >
-> The Harbor boots in your cart run snug, and sizing is what people ask us about most. Here's the short version:
+> The Harbor boots in your cart have a snug fit, and sizing is the question we hear most often. Here's what we recommend:
 >
-> - If you're always the same size, order that one.
-> - If you're between sizes, go up. Thick socks will fill the gap.
-> - If your feet are wide, choose the W. It costs the same.
+> - If you always wear the same size, order that size.
+> - If you're between sizes, choose the larger one and wear a thicker sock.
+> - If you have wide feet, choose the W width. It costs the same.
 >
-> If they still don't fit, send them back within 60 days and we'll pay for the exchange both ways.
+> If the fit isn't right, send the boots back within 60 days. We pay for shipping both ways on exchanges.
 >
-> **[Check my size and finish]**
+> **[Choose my size]**
 >
-> Elsa
+> Elsa Norrby
 > Norrby Boots
 
-**Why it helps:** it gives a firm answer to the question that was holding things up. To write your own, ask whoever handles your customer emails which question comes up most.
+**Why it works:** it gives a firm answer to the question that was holding up the order, and the exchange policy removes the remaining risk. To write your own, ask whoever answers your customer emails which question comes up most.
 
 ### 4. Customer review email
 
-**Best moment:** the next day, for things that are hard to judge from a photo.
+**When to send it:** the next day, for products that are hard to judge from a photo.
 
-> **Subject:** What it's like to live with this lamp
-> **Preview:** Two owners, including one with a complaint.
+> **Subject:** What owners say about the clay reading lamp
+> **Preview:** Two reviews, including one with a criticism.
 >
-> Hi Marcus,
+> Hi {first name},
 >
-> You had our clay reading lamp in your cart. A photo can't show you what it's like at ten at night, so here's what two owners told us.
+> You had our clay reading lamp in your cart. A photo can't show how the light looks in a room at night, so here is what two owners told us:
 >
-> "[A real review about the light it gives]"
+> "[A real review about the quality of the light]"
 > [First name, town]
 >
 > "[A real review that mentions the short cord]"
 > [First name, town]
 >
-> We kept the second one in because it's fair. The cord is short, so ask and we'll add a free extension.
+> We included the second review because it's a fair point. The cord is short, so we'll add a free extension to your order if you ask for one.
 >
-> **[Take another look at the lamp]**
+> **[See the lamp again]**
 >
-> Juno
+> Juno Adler
 > Low Lamp Studio
 
-**Why it helps:** a small, true complaint makes the praise easier to believe. We've left the quotes blank on purpose. Use words from real customers, with their OK, and never fill the gap with invented ones.
+**Why it works:** a small, true criticism makes the praise easier to believe, and the free extension resolves it. The quotes are blank on purpose. Use the words of real customers, with their permission, and never fill the space with invented ones.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to have your second cart email written around the question your shoppers ask most.
 
 ### 5. One-of-a-kind item email
 
-**Best moment:** within an hour or two, and only when it's true.
+**When to send it:** within an hour or two, and only when the item really is limited.
 
-> **Subject:** There's only one of these
-> **Preview:** The teak desk, plus three things the photos don't show.
+> **Subject:** The teak desk: only one available
+> **Preview:** Three details the photos don't show.
 >
-> Hi Nell,
+> Hi {first name},
 >
-> You saved the teak desk with the brass handles. Like everything in the shop, it's the only one we have, so I can't hold it in a cart.
+> You added the teak desk with brass handles to your cart. It's the only one we have, and we can't reserve items in a cart.
 >
-> Three things that are hard to see in the pictures: the left drawer sticks in damp weather, I re-oiled the top in March, and it comes apart in two, so it'll go up a narrow stair.
+> Three details are hard to see in the photos:
 >
-> Delivery within 50 miles is $60, and two of us carry it in.
+> - The left drawer sticks in humid weather.
+> - The top was re-oiled in March.
+> - The desk separates into two parts, so it fits up a narrow staircase.
 >
-> **[See the desk again]**
+> Delivery within 50 miles is $60 and includes carrying it inside.
 >
-> If somebody beats you to it, write back and tell me what you're looking for. I'm at three sales this month.
+> **[See the desk]**
 >
-> Frank
+> If it sells before you decide, reply and tell me what you're looking for. I attend several estate sales each month and can keep an eye out.
+>
+> Frank Ivers
 > Ivy Row Vintage
 
-**Why it helps:** the scarcity is real, and Frank points out the flaw himself. If your stock isn't limited, skip this one, because people remember a "last one" that's still there a week later.
+**Why it works:** the scarcity is real, and Frank points out the flaw himself. If your stock isn't limited, skip this email. Shoppers remember a "last one" that is still for sale a week later.
+
+:::compare
+left: Pressure that costs you trust
+right: Urgency that is true
+"Only a few left" on an item you restock weekly | "It's the only one we have"
+A countdown that restarts on each visit | One date, the same for everyone
+No mention of the sticking drawer | The flaw, listed next to the good points
+:::
 
 ### 6. High-price item email
 
-**Best moment:** two or three days later, once the idea has had time to settle.
+**When to send it:** two or three days after they leave, once they've had time to compare options.
 
-> **Subject:** Choosing a bike is hard on a screen
-> **Preview:** Tell me three things and I'll give you a straight answer.
+> **Subject:** Questions about the Ford 3?
+> **Preview:** Tell us how you ride and we'll recommend a setup.
 >
-> Hi Colm,
+> Hi {first name},
 >
-> The Ford 3 is a lovely bike and a lot of money, so I'd be surprised if anyone bought it in one sitting.
+> The Ford 3 is a significant purchase, and most customers have questions before they decide.
 >
-> People usually get stuck on the frame size, or on whether they need the electric version. I can help with both. Tell me your height, where you'll ride and how hilly it is. I'll tell you what I'd buy, even if it's the cheaper one.
+> The two we hear most are which frame size to choose and whether the electric version is worth the extra cost. I can help with both. Reply with your height, where you plan to ride and how hilly it is, and I'll tell you which model I'd recommend, even if it's a less expensive one.
 >
-> **[Ask Rhona about the Ford 3]**
+> **[Ask Rhona a question]**
 >
-> Your cart is saved, and you can pay over six months if that makes it easier.
+> Your cart is saved, and you can spread the cost over six months if you prefer.
 >
-> Rhona
-> Workshop manager, Fell & Ford Bicycles
+> Rhona Fell
+> Workshop Manager, Fell & Ford Bicycles
 
-**Why it helps:** it offers a person. For a purchase this size, a five-minute chat does more than a third reminder ever could.
+**Why it works:** it offers access to an expert. For a purchase this size, a short conversation helps more than a third reminder. Each of the three questions also leads to a specific recommendation:
+
+:::board
+title: What Colm's answers decide
+columns: Rhona asks | Colm's answer | What it decides
+Your height? | 5 ft 10 | #Large frame
+Where will you ride? | Paved roads, 6 miles to work | #Road tires
+How hilly is it? | One short climb | #Standard version
+pop: heart | The cheaper version suits him | Saying so earns his trust
+:::
 
 ### 7. Free shipping email
 
-**Best moment:** day three, as your last try, and only if your prices can take it.
+**When to send it:** day three, as your last email, and only if your margins allow it.
 
-> **Subject:** We'll cover the shipping on your soap box
-> **Preview:** Until Sunday night, with a tip that makes each bar last.
+> **Subject:** Free shipping on your soap box until Sunday
+> **Preview:** Use code SOAPBOX at checkout.
 >
-> Hi Bette,
+> Hi {first name},
 >
-> Your box is still waiting: sea salt, oat, and the green one everybody argues about.
+> Your soap box is still in your cart: sea salt, oat and rosemary.
 >
-> I'd love you to try them, so use **SOAPBOX** and we'll cover the shipping. It works until midnight on Sunday.
+> If you'd like to try it, we'll cover the shipping. Enter **SOAPBOX** at checkout before midnight on Sunday.
 >
-> **[Get my box with free shipping]**
+> **[Get free shipping]**
 >
-> Here's a tip whatever you decide. Keep a bar on a dish that drains and it'll last much longer. I'm probably doing myself out of business.
+> A tip for when it arrives: keep each bar on a dish that drains. It dries between uses and lasts much longer.
 >
-> Morwenna
+> Morwenna Hale
 > Saltmarsh Soap
 
-**Why it helps:** free shipping removes a common annoyance and keeps your prices whole. Leave out people who've had a code from you in the last month or two, so the offer stays a treat.
+**Why it works:** free shipping removes a common objection and leaves your product prices unchanged. Limit who receives it, though. A shopper who gets a code every month will stop paying full price, so leave out anyone who had one in the last month or two:
+
+:::board
+title: Who gets the free shipping code on day 3
+columns: Shopper | Last code | Third email
+Bette | Never | +Example 7, with the code
+Owen | 3 weeks ago | ~Example 8, no code
+Priya | 5 months ago | +Example 7, with the code
+Dan | Bought yesterday | -No email
+:::
 
 ### 8. Last cart reminder email
 
-**Best moment:** the day before the cart really does empty itself.
+**When to send it:** around day three, while the cart is still saved, if you'd rather not make an offer.
 
-> **Subject:** We're tidying your cart on Friday
-> **Preview:** My last note about the yellow raincoat.
+> **Subject:** We'll hold your cart until Friday
+> **Preview:** This is our last reminder about the yellow raincoat.
 >
-> Hi Jo,
+> Hi {first name},
 >
-> This is the last I'll say about the yellow raincoat. Carts clear themselves after seven days, so yours goes on Friday.
+> We save carts for seven days, so yours will be cleared on Friday. It still has the yellow raincoat in it.
 >
 > **[Keep the raincoat]**
 >
-> If it wasn't right, would you tell me why? Too pricey, wrong size, found another one: a single word is plenty, and it helps us choose what to stock.
+> If it wasn't right for you, would you tell us why? A one-word reply, such as "price," "size" or "color," helps us choose what to stock.
 >
-> Thanks for stopping by either way. Wet socks happen to the best of us.
+> This is the last email we'll send about it. Thank you for visiting.
 >
-> Tess
+> Tess Bramble
 > Pip & Bramble
 
-**Why it helps:** it gives a true deadline and then lets go. The question often brings back the most useful replies of the whole series.
+**Why it works:** it gives a true deadline and then ends the series. The question often brings the most useful replies of the three emails. Check how long your store keeps a cart before you name a day.
 
 ## Tools that can send abandoned cart emails
 
-Your store has to notice that someone left, and it needs an email address to write to. That's why these messages come from tools connected closely to your checkout. We read these prices on December 22, 2026.
+Your tool has to see that a shopper left, and it needs an email address to write to. That is why these emails come from tools with a close connection to your checkout. We read these prices on December 22, 2026.
 
 | Tool | Cart emails | What it costs |
 |---|---|---|
@@ -235,19 +302,22 @@ Your store has to notice that someone left, and it needs an email address to wri
 | [GetResponse](https://www.getresponse.com/pricing) | From the Marketer plan | $59 a month at 1,000 contacts |
 | [Claritia](/pricing) | A workflow for abandoned Shopify checkouts | $49 a month for 10,000 emails, after a 30-day trial |
 
-Mailchimp, Flodesk and Squarespace also offer cart emails. If you already pay for one of those, look there first.
+Mailchimp, Flodesk and Squarespace also offer cart emails. If you already pay for one of them, check it first.
 
 [![Shopify's page for its built-in email and text message tool](/assets/blog/tools/shopify-email.webp)](https://www.shopify.com/email-marketing)
 
 ### How to send abandoned cart emails on Shopify
 
-Turn on the built-in abandoned checkout email today. It costs nothing, and one plain reminder gets you a good part of the way. Shopify's help pages have the current steps, and you can paste in example 1 with your own details.
+Turn on Shopify's built-in abandoned checkout email today. It costs nothing, and a single reminder does a good part of the job. Shopify's help pages have the current steps. Use example 1 with your own details.
 
-You'll outgrow it when you want a full series with its own waits and paths. Claritia can do that alongside your newsletter and posts. If you want deeper store flows, or texts from the same tool, Klaviyo or Omnisend will suit you better.
+Look for another tool when you need more than that:
+
+- **A series of two or three emails that sits alongside your newsletter and social posts:** Claritia can do this.
+- **Detailed store flows, or texts from the same tool:** Klaviyo or Omnisend will suit you better.
 
 ### Klaviyo vs Omnisend for abandoned cart emails
 
-Both are made for online stores. Klaviyo gives you finer control over who gets what. Omnisend tends to cost a little less at the same size.
+Both are made for online stores. Choose Klaviyo for finer control over who gets each message. Choose Omnisend for a lower price at the same list size. These are the full monthly prices from each company's own page, read on December 22, 2026:
 
 :::chart
 title: What each costs a month as your list grows
@@ -259,28 +329,30 @@ series: Klaviyo Email | Omnisend Standard
 10,000 people: 150 | 132
 :::
 
-Full monthly prices from each tool's own page, read on December 22, 2026.
+Texts are priced separately. Klaviyo bills them per message, and Omnisend includes texting on its Pro plan only.
 
-One thing to plan for with Klaviyo: it counts [anyone it can email](https://help.klaviyo.com/hc/en-us/articles/115000976672), and that includes a shopper who typed an address at checkout and never signed up. Stores with lots of abandoned carts can see their count climb, and our [Klaviyo pricing guide](/blog/klaviyo-pricing) explains how to keep it in check.
+Klaviyo's contact count needs attention if you have many abandoned carts. It charges for [anyone it can email](https://help.klaviyo.com/hc/en-us/articles/115000976672), which includes a shopper who typed an address at checkout and never signed up. Our [Klaviyo pricing guide](/blog/klaviyo-pricing) explains how to keep that number down.
 
 [![Klaviyo's homepage for online stores](/assets/blog/tools/klaviyo.webp)](https://www.klaviyo.com/)
 
 ## How Claritia helps with abandoned cart emails
 
-Once you connect your [Shopify](/integrations/shopify) store, a workflow in [Claritia](/solutions/ecommerce) can start when someone begins a checkout and doesn't finish within an hour. The trigger is called "Abandoned checkout." You could ask for "a reminder, then an answer to the sizing question the next day," and it drafts both for an owner to approve.
+[Claritia](/solutions/ecommerce) is our own product, an agentic marketing platform for email, social posts, forms and campaigns. Once you connect a [Shopify](/integrations/shopify) store, a workflow can start when a shopper begins a checkout and doesn't finish within an hour. The trigger is called "Abandoned checkout."
 
-Connecting a store is part of the paid plans, so you can write the emails in the trial and switch them on from Growth.
+You describe the series in a sentence, such as "a reminder, then an answer to the sizing question the next day." Claritia drafts both emails, and an owner approves them before the workflow goes live. The store connection is part of the paid plans, so you can write the emails during the trial and turn them on from Growth.
 
-It has limits, and it's better to know them now:
+Check these limits before you choose it:
 
-- **Shopify only.** It doesn't work with WooCommerce, Wix or other stores.
-- **They need to reach the checkout.** The shopper has to have typed an email address there. Someone who adds a board to the cart and wanders off can't be reached.
-- **Looking doesn't count.** There's no trigger for people who only viewed a product.
-- **Texts need your own Twilio account.** Klaviyo and Omnisend have them built in, though Omnisend keeps them for its Pro plan.
+- **It works with Shopify only.** WooCommerce, Wix and other stores have no cart trigger.
+- **The shopper has to reach the checkout.** They need to type an email address there. Someone who adds a board to the cart and leaves can't be reached.
+- **Product views don't count.** There is no trigger for people who only looked at a product.
+- **Texts need your own Twilio account.** Klaviyo and Omnisend have texting built in.
 
-If store emails bring in a big share of your sales, one of those two is the stronger choice. Klaviyo, for example, can also [track the products people view](https://help.klaviyo.com/hc/en-us/articles/115005080407).
+If store emails bring in a large share of your sales, Klaviyo or Omnisend is the stronger choice. Klaviyo, for example, can also [track the products people view](https://help.klaviyo.com/hc/en-us/articles/115005080407).
 
-After somebody buys, an order can start a second workflow that looks after the new customer and gives them a reason to come back. The days are counted from the order, so set the waits to match your usual delivery time.
+### Emails to send after the order
+
+An order can start a second workflow that looks after the new customer and gives them a reason to return. The waits are counted from the order, so add your usual delivery time.
 
 | After the order | Email |
 |---|---|
@@ -289,48 +361,78 @@ After somebody buys, an order can start a second workflow that looks after the n
 | Two weeks later | A request for an honest review |
 | When it's about to run out | A reminder to restock |
 
-Here's the second one, from our friend with the walnut boards:
-
-> **Subject:** Two minutes that will save your board
-> **Preview:** Do this before you chop anything.
->
-> Hi Ada,
->
-> Your board should be with you by now. Before the first onion, rub it all over with food-safe mineral oil and leave it overnight. That keeps water out, so the wood won't crack.
->
-> Do it again whenever it looks pale and thirsty. And please keep it out of the dishwasher. I've seen things.
->
-> **[Watch me oil a board]**
->
-> Sam
+The workflow below starts with a new Shopify customer and sends three emails, with a two-day wait after the first:
 
 ![A Claritia workflow set off by a first Shopify order, with emails and a two-day delay below it](/assets/blog/ui/ui-email-workflow.webp)
 
-You can also mix and match. Keep Shopify's free reminder for the checkout and use Claritia for what comes after it, along with your launch emails, posts and sign-up form. Make sure only one tool sends the cart emails, or shoppers will hear from you twice.
+The second email in the table is the one stores most often leave out. This is Wren & Walnut's version, sent the day after the board arrives:
 
-Cart and order emails count toward your monthly total, and Growth includes 10,000. A store that writes to 2,000 people four times a month would have about 2,000 left for its workflows.
+> **Subject:** How to oil your new walnut board
+> **Preview:** Do this once before you use it.
+>
+> Hi {first name},
+>
+> Your walnut board should have arrived by now. Before you use it, rub food-safe mineral oil over every side and leave it overnight. The oil keeps water out, which helps prevent cracks.
+>
+> Repeat this whenever the wood looks pale or dry. Wash the board by hand and keep it out of the dishwasher.
+>
+> **[Watch the two-minute guide]**
+>
+> If you have a question about looking after it, reply to this email.
+>
+> Sam Whitlock
+> Wren & Walnut
+
+You can combine tools. Keep Shopify's free reminder for the checkout, and use Claritia for the emails after the order, your launches, your posts and your sign-up form. Make sure only one tool sends the cart emails, or shoppers will hear from you twice.
+
+### How many emails a cart workflow uses
+
+Cart and order emails count toward your monthly total, and Growth includes 10,000. Wren & Walnut emails 2,000 subscribers four times a month, which leaves 2,000 for its workflows. A cutting board never needs restocking, so its order workflow has three emails. Everything fits:
+
+:::board
+title: A month of email at Wren & Walnut
+columns: Emails | How many people | Total
+Newsletter, 4 times a month | 2,000 | 8,000
+Cart emails, up to 3 each | 100 | 300
+After-order emails, 3 each | 120 | 360
+Left on Growth | Not used yet | +1,340
+pop: chart | 8,660 of 10,000 used | The newsletter is most of it
+:::
 
 ## How to test an abandoned cart email
 
-Run one test order of your own and leave it unfinished. It takes ten minutes and catches nearly everything.
+Place one test order and leave it unfinished. The hands-on part takes about ten minutes and catches most mistakes. Follow it through to the next day:
 
-- **Does it stop when you buy?** Finish the order after the first email, then make sure the second never comes.
-- **Does the button open your cart?** Try it on a phone that isn't logged in, since that's how most people will press it.
-- **Is the price right?** If you've changed prices or started a sale, the email should show today's number.
-- **Do out-of-stock items behave?** It's disappointing to return for something that's gone.
-- **Is there a way out?** Include an unsubscribe link and your postal address.
+:::board
+title: One test order from start to finish
+columns: Time | What you do | What should happen
+2:00 pm | Leave the checkout | Nothing yet
+4:00 pm | Wait for the reminder | +First email arrives
+4:05 pm | Press the button on a phone | +Your cart opens
+4:10 pm | Pay for the order | +Receipt arrives
+Next day | Check your inbox | +No second email
+pop: bolt | The next day matters most | It proves that an order stops the series
+:::
 
-Rules about writing to someone who typed an address but never bought differ from country to country, so check the ones where your shoppers live.
+While you're testing, check five things:
+
+- **The series stops when you buy.** Finish the order after the first email, then confirm that the second never arrives.
+- **The button opens your cart.** Try it on a phone that isn't logged in, because that is how most people will press it.
+- **The price is current.** If you've changed prices or started a sale, the email should show today's number.
+- **Sold-out items are handled.** Find out what the email shows when an item is no longer available.
+- **There is a way to unsubscribe.** Include an unsubscribe link and your postal address.
+
+The rules about emailing someone who typed an address but never bought differ from country to country. Check the ones that apply where your shoppers live.
 
 ## FAQs about abandoned cart emails
 
 ### What is an abandoned cart email?
 
-It's an automated message to someone who put items in an online cart and left before paying. It usually shows the item, links back to the cart and offers help or a small reason to finish.
+It's an automated message to someone who put items in an online cart and left before paying. It usually shows the item, links back to the cart, and offers help or a small reason to finish the order.
 
 ### How soon should you send the first abandoned cart email?
 
-Between one and four hours after they leave suits most shops. Sooner can feel like being followed around the store, and by the next day some people will have bought elsewhere.
+One to four hours after they leave suits most stores. An earlier email can feel intrusive, and by the next day some shoppers will have bought elsewhere.
 
 ### How many abandoned cart emails should I send?
 
@@ -338,7 +440,7 @@ Two or three. For low-priced items, a reminder and one follow-up are often enoug
 
 ### Should I offer a discount in an abandoned cart email?
 
-Try answering questions first. If you do offer something, put it in the final email and consider free shipping before a percentage off, since regular shoppers soon notice a code that always turns up.
+Answer questions first. If you do make an offer, put it in the final email and consider free shipping before a percentage off. Regular shoppers soon notice a code that always appears.
 
 ### Are abandoned cart emails free on Shopify?
 
@@ -346,12 +448,12 @@ Yes. Shopify doesn't charge for abandoned checkout emails, and its other marketi
 
 ### Are abandoned cart emails worth it?
 
-For most online stores, yes, because the shopper already wanted the item. Mailchimp says its paid users with a connected store saw [up to 1.7 times more revenue](https://mailchimp.com/solutions/ai-tools/) credited to cart automations than to bulk emails between January 2025 and January 2026. That's the company's own figure and results vary, so treat your first month's orders as the better guide.
+For most online stores, yes, because the shopper already wanted the item. Mailchimp says its paid users with a connected store saw [up to 1.7 times more revenue](https://mailchimp.com/solutions/ai-tools/) credited to cart automations than to bulk emails between January 2025 and January 2026. That's the company's own figure and results vary, so rely on your own first month of orders.
 
 ## Get started with Claritia
 
-Ask yourself what usually stops your shoppers: the shipping, the size, the price or a glitch. Pick the example that answers it, change the details, and turn on that single email this week. You can build the other two once it's running.
+Start with the reason your shoppers stop: shipping, size, price or a checkout error. Pick the example that answers it, replace the details with your own, and turn on that one email this week. Add the other two once it's running.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** if your store runs on Shopify, and see your first checkout reminder drafted from a single sentence.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** if your store runs on Shopify, and see your first checkout reminder drafted from one sentence.
 
-If you want more designs to copy, our [email template gallery](/email-templates) includes cart emails too, and you can copy the HTML into whichever tool you send from. And say hello properly to the people who do buy: our [welcome email examples](/blog/welcome-email) pick up right where this page ends.
+For more designs, browse our [email template gallery](/email-templates). It includes cart emails, and you can copy the HTML into whichever tool you send from. For the shoppers who do buy, our [welcome email examples](/blog/welcome-email) cover the next message.

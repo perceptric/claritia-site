@@ -7,9 +7,11 @@ kind: social
 date: 2027-02-15
 ---
 
-If you want one slot to start with, try Wednesday between 6 and 9 p.m. in your followers' time zone. Three of the four big studies we compared point there, and Wednesday is the strongest day in two of them. The fourth study says 5 a.m., and it has a fair reason.
+The best time to post on Instagram is Wednesday between 6 and 9 p.m. in your followers' time zone. Three of the four large studies we compared point there, and Wednesday is the strongest day in two of them. The fourth study says 5 a.m., and it has a reasonable explanation.
 
-So there isn't one magic hour, and anyone who gives you one is leaving something out. What you can have is a smart first guess, followed by a small test on your own account. This page gives you both.
+No single hour wins for every account. The studies give you a good first guess, and a small test on your own account tells you whether it holds for your followers.
+
+This guide compares the four studies by day, industry and format, explains why they disagree, and walks through a two-week test you can run with eight posts.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to have each post go out when your own followers are online.
 
@@ -17,13 +19,13 @@ So there isn't one magic hour, and anyone who gives you one is leaving something
 
 - Buffer, Sprout Social and Metricool all favor weekday afternoons or evenings. Later's study favors 3 to 6 a.m.
 - Tuesday and Wednesday do well almost everywhere. Saturday is weak in three of the four studies.
-- For many industries, Sprout Social and Later agree on a slot around lunch or mid-afternoon. The table further down shows which.
+- For many industries, Sprout Social and Later agree on a slot around lunch or mid-afternoon. The industry table below shows which.
 - The studies measure different things, so averaging their answers would give you an hour that none of them found.
 - Two weeks and eight posts are enough for a first answer of your own.
 
 ## What studies say about the best time to post on Instagram
 
-Each of these comes from a company that makes posting tools. That's useful, because they can see millions of posts, and it also means the accounts are mostly businesses and creators who use that tool.
+Each study comes from a company that makes posting tools. These companies can see millions of posts, which makes the results useful. It also means the accounts belong mostly to businesses and creators who use that tool.
 
 | Study | What they looked at | When | Best time they found |
 |---|---|---|---|
@@ -32,25 +34,44 @@ Each of these comes from a company that makes posting tools. That's useful, beca
 | [Metricool](https://metricool.com/best-time-to-post-on-instagram/) | 24,364,803 posts from 375,118 accounts | Its 2026 study | Tuesday 8 p.m., with 6 to 9 p.m. strong all week |
 | [Later](https://later.com/blog/best-time-to-post-on-instagram/) | More than 6 million posts, including 975,000 Reels | January to October 2024 | 5 a.m., with Monday the best day |
 
-Buffer, Sprout Social and Later all say their times are local, so 6 p.m. means 6 p.m. where the audience is. Metricool's page doesn't spell this out.
+Buffer, Sprout Social and Later say their times are local, so 6 p.m. means 6 p.m. where the audience is. Metricool's page doesn't say.
+
+Wednesday evening is our first choice because it appears in three of the four lists for that day:
+
+:::board
+title: Is Wednesday, 6 to 9 p.m., a good slot?
+columns: Study | Best hours on Wednesday | In the slot?
+Buffer | 12 p.m., 6 p.m., 8 a.m. | +Yes
+Sprout Social | 12 to 9 p.m., and 11 p.m. | +Yes
+Metricool | 7 to 9 p.m. | +Yes
+Later | 3 a.m. | -No
+pop: check | Three out of four | A strong first guess
+:::
 
 ## Why do studies disagree on the best time to post on Instagram?
 
-They're answering slightly different questions.
+They disagree because each one answers a slightly different question:
 
-**Buffer** takes the likes, comments, shares and saves on each post and divides them by followers. Then it looks at the middle result for each hour. That tells you when a typical post does well for its account's size.
+- **Buffer asks when a typical post does well for its account's size.** It adds up the likes, comments, shares and saves on each post, divides them by followers, and takes the middle result for each hour.
+- **Sprout Social and Metricool ask when the most activity happens.** Evenings probably win because more people are on the app. More people are posting then too, so your post has more competition.
+- **Later also uses engagement rates, and its early hours come first.** Its explanation is that few posts go out at 5 a.m., so yours is waiting when people wake up and open the app.
 
-**Sprout Social and Metricool** look at how much activity happens in each hour. Evenings probably win there because more people are on the app. More people are posting too, so your post has more company.
+Metricool has numbers that show this trade-off. In its 2024 study of short videos, Reels shared at midnight averaged 25,159 views, and Reels shared at 6 p.m. averaged 15,928:
 
-**Later** also uses engagement rates, and its early hours come out on top. Its explanation is that fewer posts go up at 5 a.m., so yours is waiting when people wake up and reach for their phones.
+:::chart
+title: Average views for each Reel in Metricool's 2024 study
+unit:
+Shared at midnight: 25,159
+Shared at 6 p.m.: 15,928
+:::
 
-Metricool has a number that shows this trade-off. In its 2024 study of short videos, Reels shared at midnight averaged 25,159 views, and those shared at 6 p.m. averaged 15,928. But over three times as many Reels went up at 6. A busy hour brings a bigger crowd and more noise.
+Over three times as many Reels were published at 6 p.m. A busy hour brings a larger audience and more posts competing for it.
 
-There's one more reason to be careful. Accounts that post at 5 a.m. on purpose may be better planned than the rest, so some of their success could come from the posts themselves. A study like this can show what goes together, but it can't prove the hour did the work.
+There is one more reason for caution. Accounts that post at 5 a.m. on purpose may plan more carefully than the rest, so some of their success could come from the posts themselves. A study like this can show that two things happen together. It can't prove that the hour caused the result.
 
 ## The best time to post on Instagram by day
 
-Here are the answers side by side. Use the row for the day you want, and look for hours that show up more than once.
+Find the row for the day you want, and look for hours that appear in more than one column:
 
 | Day | Buffer's top three | Sprout Social | Metricool | Later |
 |---|---|---|---|---|
@@ -64,19 +85,21 @@ Here are the answers side by side. Use the row for the day you want, and look fo
 
 ### Instagram posting times the studies agree on
 
-- **Tuesday around 7 p.m.** is in the lists from Buffer, Sprout Social and Metricool.
-- **Wednesday evening** is too. Buffer and Sprout Social also like Wednesday at noon.
+- **Tuesday around 7 p.m.** appears in the lists from Buffer, Sprout Social and Metricool.
+- **Wednesday evening** does too. Buffer and Sprout Social also rate Wednesday at noon.
 - **The middle of the week beats the end of it.** Buffer ranks Friday and Saturday lowest, and Sprout Social and Later both put Saturday last.
 
 ### Instagram posting times the studies disagree on
 
 - **Early morning.** Buffer and Metricool both call roughly 2 to 5 a.m. the worst time of all. Later calls 3 to 6 a.m. the best.
-- **Thursday.** Buffer says breakfast, Sprout Social says lunch and Metricool says after work. If Thursday matters to you, it's a good day to test.
+- **Thursday.** Buffer points to the morning, Sprout Social to lunchtime and Metricool to the evening. If Thursday matters to your business, test it first.
 - **Saturday.** Metricool found it as busy as a weekday, which goes against the other three.
+
+If you want to start this week, take Tuesday at 7 p.m. and Wednesday at 6 or 7 p.m. Both evenings are among the best hours in three of the four studies.
 
 ## The best time to post on Instagram by industry
 
-Sprout Social and Later both split their results by industry. They used different accounts and different years, so when they land on the same hour, that's worth noticing. This table shows only the overlap.
+Sprout Social and Later both split their results by industry. They used different accounts and different years, so an hour that appears in both is worth testing. This table shows where the two overlap:
 
 | Industry | Sprout Social's windows | Later's times | Where both agree |
 |---|---|---|---|
@@ -87,9 +110,9 @@ Sprout Social and Later both split their results by industry. They used differen
 | Health | Mon 12 to 9 p.m., Wed 11 a.m. to 5 p.m. | 6 a.m. and 5 p.m., Mon and Wed | 5 p.m. on Monday |
 | Software | Tue 11 a.m. to 4 p.m., Thu 11 a.m. to 3 p.m. | 10 a.m. and 2 p.m., Tue and Thu | 2 p.m. on Tuesday or Thursday |
 
-Later calls its health group "health and wellness," while Sprout Social's is hospitals and healthcare, so treat that row a little more loosely.
+Treat the health row with some care. Later calls its group "health and wellness," while Sprout Social's is hospitals and healthcare.
 
-A few industries appear in only one list:
+A few industries appear in only one of the two studies:
 
 - **Nonprofits (Sprout Social):** Tuesday and Thursday until 4 p.m. and Wednesday until 5 p.m., starting from 10 or 11 a.m.
 - **Government (Sprout Social):** Tuesday 1 to 6 p.m., Wednesday 10 a.m. to 7 p.m., Thursday 10 a.m. to 5 p.m.
@@ -98,29 +121,46 @@ A few industries appear in only one list:
 
 ## The best time to post Reels, carousels and Stories on Instagram
 
-Maybe a little. Sprout Social found the same windows for Reels as for everything else. Buffer studied all formats together and suggests evenings for Reels, since that's when people have time to watch.
+The format makes a small difference, and the studies don't agree on it. Start with one time for all your posts. Split them by format later, once you know your overall best slot.
 
-Later did split them. It has Reels at midnight, with Monday the best day, and carousels at 5 a.m. on Tuesday. For Stories, it suggests 6 to 8 a.m. and 7 to 9 p.m., while Metricool says 11 a.m. to 2 p.m.
+| Format | What the studies suggest |
+|---|---|
+| Reels | Sprout Social found the same windows as for other posts. Buffer studied all formats together and suggests evenings, when people have time to watch. Later says midnight, with Monday the best day. |
+| Carousels | Later says 5 a.m. on Tuesday. |
+| Stories | Later suggests 6 to 8 a.m. and 7 to 9 p.m. Metricool says 11 a.m. to 2 p.m. |
 
-If you're new to this, use one time for all your posts first. You can split them later, once you know your overall best slot.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to plan the eight test posts below on one calendar.
 
 ## How to find your own best time to post on Instagram
 
-Your followers aren't an average. A night-shift nurse and a kindergarten teacher open Instagram at very different hours. This test takes about ten minutes to set up.
+Your followers aren't an average. Night-shift nurses and kindergarten teachers open Instagram at very different hours, and a study of millions of posts can't tell you which of them follow you. A short test can.
+
+:::steps
+title: The two-week test in five steps
+users | See when followers are active | In the Instagram app
+cal | Choose two times | At least four hours apart
+list | Plan eight posts | Swap the times in week two
+chart | Compare the pairs | Three days after each post
+flag | Keep testing | Once a season
+:::
+
+We'll follow one example through the steps, with illustrative details. Second Season is a vintage clothing shop that posts four times a week, and its owner wants to know whether noon or 7 p.m. works better.
 
 ### Step 1: See when your Instagram followers are active
 
-You'll need a professional account, which is free to switch to. In the Instagram app, go to your profile, tap **Professional dashboard**, open your follower details and scroll to **Follower active times**. [Buffer's guide](https://buffer.com/resources/when-is-the-best-time-to-post-on-instagram/) shows the taps, though Instagram moves its menus now and then.
+You need a professional account, which is free to switch to. In the Instagram app, go to your profile, tap **Professional dashboard**, open your follower details and scroll to **Follower active times**. [Buffer's guide](https://buffer.com/resources/when-is-the-best-time-to-post-on-instagram/) shows the taps, though Instagram moves its menus from time to time.
 
-This tells you when people are online. It doesn't tell you when they like, save or reply, so use it to choose what to test.
+This screen tells you when people are online. It doesn't tell you when they like, save or reply, so use it to choose which times to test.
 
 ### Step 2: Choose two Instagram posting times to test
 
-Choose one from your followers' active times and one from the tables above. Keep at least four hours between them. If you test 6 p.m. against 7 p.m., the difference will be too small to see.
+Choose one time from your followers' active times and one from the tables above. Keep at least four hours between them. If you test 6 p.m. against 7 p.m., the difference will be too small to see.
+
+Second Season sees the most followers online at around 7 p.m. For the second time, it takes noon from the shops row in the industry table.
 
 ### Step 3: Plan a two-week Instagram posting time test
 
-This matters because a Wednesday post might win thanks to the day, and you'd give the hour the credit. Swapping makes it fair. Here's a plan for a vintage clothing shop testing noon against 7 p.m.
+Post at both times on the same day of the week. If you only post at 7 p.m. on Wednesdays, a good result could come from the day, and you would credit the hour. Swapping the times in week two removes that problem:
 
 | Day | Week 1 | Week 2 | Kind of post in both weeks |
 |---|---|---|---|
@@ -129,11 +169,30 @@ This matters because a Wednesday post might win thanks to the day, and you'd giv
 | Wednesday | 12 p.m. | 7 p.m. | Behind the counter |
 | Thursday | 7 p.m. | 12 p.m. | Question for followers |
 
-Each slot gets four posts, two in each week, and each kind of post appears once at both times. Try to keep the photos about equally good, too.
+Each time gets four posts, two in each week, and each kind of post appears once at both times. Keep the two posts in a pair as similar as you can:
+
+:::compare
+left: A pair you can't compare
+right: A pair you can
+Week 1: one photo of a denim jacket at noon | Week 1: one photo of a denim jacket at noon
+Week 2: a ten-slide carousel of coats at 7 p.m. | Week 2: one photo of a wool coat at 7 p.m.
+The format could explain the result | The main difference is the time
+:::
+
+This is Second Season's Thursday post for week one, at 7 p.m. Its partner in week two is another short question with one photo, at noon:
+
+:::post instagram
+from: Second Season Vintage
+when: Thursday at 7:00 p.m.
+photo: vintage-shop-sign
+Our new sign is out on the corner, and it's already sending people our way.
+How did you first find the shop?
+pop: cal | Question, 7 p.m. | Its pair runs next Thursday at noon
+:::
 
 ### Step 4: Compare your Instagram post results
 
-Give every post three full days before you write its numbers down. Then add likes, comments, saves and shares together for each one. Here's how our shop's sheet might look.
+Give every post three full days before you write down its numbers. Then add likes, comments, saves and shares together for each one. Second Season's sheet looks like this:
 
 | Post | At 12 p.m. | At 7 p.m. |
 |---|---|---|
@@ -143,27 +202,40 @@ Give every post three full days before you write its numbers down. Then add like
 | Question for followers | 52 | 49 |
 | **Total** | **185** | **215** |
 
-Seven o'clock wins three of the four pairs and has 30 more actions overall, about 16% more. That's a good sign for a small account, and one lucky post didn't cause it. If a single post had made all the difference, we'd call it a draw and run the test again.
+Seven o'clock wins three of the four pairs. It has 30 more actions overall, which is about 16% more than noon.
+
+That is a good sign for a small account, because the lead comes from more than one post. If a single post had made all the difference, the right call would be a draw and a second test.
 
 ### Step 5: Keep testing your best time to post on Instagram
 
-Use your best slot for a month. After that, test it against something different, like 8 a.m. Repeat when the season changes, because school holidays and dark evenings move people's habits around.
+Use your best slot for a month. After that, test it against something different, such as 8 a.m. Repeat when the season changes, because school holidays and dark evenings change people's habits.
+
+Keep a short log, so you never test the same pair twice by accident. Second Season's log might look like this by the summer:
+
+:::board
+title: Posting time tests
+columns: Month | Tested | Result
+March | 12 p.m. and 7 p.m. | +7 p.m. won
+May | 7 p.m. and 8 a.m. | +7 p.m. won
+July | 7 p.m. and 9 p.m. | ~Draw
+pop: flag | 7 p.m. stays | Test again when school starts
+:::
 
 ## Does posting time matter on Instagram?
 
-Less than what you post. A photo people want to send to a friend will do fine at an awkward hour, and a dull one won't be saved by a good slot. We'd spend one hour on timing this month and all the rest on better posts.
+Yes, but less than what you post. A photo people want to send to a friend will do well at an awkward hour, and a good slot won't rescue a dull one. Spend about an hour on timing this month and the rest of your time on better posts.
 
-Keeping a steady rhythm helps as well. Buffer suggests three to five posts a week, and it's fine to begin with two. If you're still finding ideas, there are five kinds of post you can rotate in our [small business social media guide](/blog/social-media-marketing-for-small-business).
+A steady rhythm helps as well. Buffer suggests three to five posts a week, and two is a fine place to begin. If you need ideas, our [small business social media guide](/blog/social-media-marketing-for-small-business) describes five kinds of post you can rotate.
 
 ## Using a scheduler to choose the best time
 
-Many can. They look at your followers or your past posts and suggest hours. Buffer, Later, Metricool and Sprout Social all have a version of this.
+Many schedulers can suggest a posting time. They look at your followers or your past posts and recommend hours. Buffer, Later, Metricool and Sprout Social all have a version of this.
 
-[Claritia](/platform/social) does it by looking at when your followers are online, on Instagram, LinkedIn, X and Facebook. You can accept the time or choose your own. It's a handy starting point if you don't want to run a test, though the test will still teach you something about replies and saves.
+[Claritia](/platform/social), our own product, looks at when your followers are online on Instagram, LinkedIn, X and Facebook. You can accept the time it picks or choose your own. This is a quick starting point if you don't want to run a test. The test still adds something, because it shows when people reply and save, and online hours alone can't.
 
 ![A month of posts in Claritia, with a note that each goes out when followers are online](/assets/blog/ui/ui-social-calendar.webp)
 
-If you're deciding between two of the companies in this study, we've compared [Sprout Social and Hootsuite](/blog/sprout-social-vs-hootsuite), and there's a list of [Buffer alternatives](/blog/best-buffer-alternatives) too.
+If you're choosing between two of the companies in this guide, read our comparison of [Sprout Social and Hootsuite](/blog/sprout-social-vs-hootsuite) or our list of [Buffer alternatives](/blog/best-buffer-alternatives).
 
 ## FAQs about the best time to post on Instagram
 
@@ -177,7 +249,7 @@ Buffer says 1 to 5 a.m. on any day, and Metricool says 2 to 5 a.m. Later disagre
 
 ### Is it better to post on Instagram in the morning or the evening?
 
-For most accounts, evening is the safer first guess, since two studies favor it on most days. Thursday morning is the exception in Buffer's data. Try both in the two-week test.
+For most accounts, evening is the safer first guess, because two studies favor it on most days. Thursday morning is the exception in Buffer's data. Try both in the two-week test.
 
 ### Which time zone should I use to post on Instagram?
 
@@ -185,7 +257,7 @@ Use the one where most of your followers live. If they're split between two, pic
 
 ### Should I post on Instagram on weekends?
 
-You can, especially if your business is busy then. Sunday evening is the better bet in Buffer's study. Keep your strongest post of the week for Tuesday or Wednesday.
+Yes, if your business is busy then. Sunday evening is the better choice in Buffer's study. Save your strongest post of the week for Tuesday or Wednesday.
 
 ### Does the best time to post on Instagram change every year?
 
@@ -193,8 +265,8 @@ It moves a little, and so do the studies. Check your own numbers every few month
 
 ## Get started with Claritia
 
-Open Follower active times today and write down the two busiest hours. Pick one, find its rival in the tables above, and plan your first four posts for next week.
+Open **Follower active times** today and write down your two busiest hours. With one of those and a second time from the tables above, you can plan your first four posts for next week.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to plan those eight test posts on one calendar and see which ones brought sign-ups.
+In two weeks you'll know something about your followers that no study can tell you. If both times perform the same, that is useful too, because you can post whenever it suits your day.
 
-In two weeks you'll know something about your followers that no study can tell you. And if both slots come out the same, that's good news as well, because you can post whenever it suits your day.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days to schedule your test posts and see which ones brought sign-ups.
