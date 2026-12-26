@@ -1,38 +1,34 @@
 ---
-title: Typeform Pricing 2026: Plans, Response Limits and Costs
-description: Typeform pricing for 2026, plan by plan. See what the free plan allows, what Basic, Plus, Business and Growth cost, the response limits and add-ons.
+title: Typeform Pricing 2027: Plans, Response Limits and Costs
+description: Typeform pricing for 2027, plan by plan. See what the free plan allows, what Basic, Plus, Business and Growth cost, the response limits and add-ons.
 category: Forms
 kind: form
 date: 2026-11-18
+updated: 2026-12-26
 ---
 
-If you want to know what Typeform will really cost you, it helps to start by counting the answers you expect each month. The main paid plans run from $28 to $266 a month billed yearly, and your number of responses decides most of the bill.
+Typeform charges by the number of answers you collect each month. Its main paid plans cost $28, $56, $91 and $266 a month billed yearly, and there is a free plan with 10 responses a month.
 
-Each plan gives you a set number of responses, shared across all your forms, and a set number of users. When your responses run out, your forms stop taking answers until next month, or until you pay for more.
+Each plan includes a set number of responses, shared by all your forms, and a set number of users. When the responses run out, your forms stop taking answers until the next month starts or you pay for more. That makes your busiest month the number to plan around.
 
-If you're on the free plan, this is the part that can catch you out. You share your form, you have a lovely first day, and only then do you find out where the limit is.
-
-**By the end of this guide, you'll know:**
-
-- What each Typeform plan costs you, and how many responses and users come with it
-- What you can and can't do on the free plan
-- Which extra costs to plan for, and when another tool may suit you better
+This guide covers what each plan costs and includes, what the free plan leaves out, which extra costs to budget for, and when another form builder is the better choice.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form with conditional logic and calculations, and collect up to 250 submissions over 30 days.
 
 ## Key takeaways
 
-- Yes, [Typeform](https://www.typeform.com/) is free, but you only get 10 responses a month across all your forms.
+- [Typeform](https://www.typeform.com/) is free for up to 10 responses a month across all your forms.
 - Paid plans are Basic at $28 a month billed yearly ($39 monthly), Plus at $56 ($79), Business at $91 ($129) and Growth Flow at $266 ($379).
-- Your plan sets your monthly response limit: 100 on Basic, 1,000 on Plus and 10,000 on Business and Growth Flow.
-- You can remove Typeform's branding from Plus. Salesforce, drop-off analysis and conversion tracking start on Business.
-- If you'd like forms that start your follow-up emails, [Claritia](/) gives you 250 submissions in a 30-day free trial.
+- The monthly response limit is 100 on Basic, 1,000 on Plus and 10,000 on Business and Growth Flow.
+- Typeform's branding comes off from Plus. Drop-off analysis and conversion tracking start on Business.
+- The pricing page lists Salesforce under Growth Flow. If you need it, ask Typeform which plan applies to you before you pay.
+- [Claritia](/), our own product, suits small teams that want a form and the emails after it in one tool. The free trial includes 250 submissions over 30 days.
 
 ## Is Typeform free?
 
-Yes. You can have unlimited forms on Typeform's free plan, but it takes only 10 responses a month in total, across every form in your account. The ones you don't use won't carry over to next month either.
+Yes. The free plan has unlimited forms, and it takes 10 responses a month in total across your whole account. Responses you don't use don't carry over.
 
-You might expect the features to be just as tight, and they're a nice surprise. Typeform says your free plan includes:
+The features are more generous than the limit. The free plan includes:
 
 - Logic with branching, scores and calculations
 - Custom endings and embedding
@@ -40,18 +36,25 @@ You might expect the features to be just as tight, and they're a nice surprise. 
 - Integrations and API access
 - Typeform AI for building your forms
 
-You can also try the paid features in trial mode, though you'll need a paid plan to publish a form that uses them.
+You can also try paid features in trial mode, but a form that uses them can't be published until you upgrade.
 
-:::figure collect
-title: Ten answers add up fast
-Every form you have draws on the same 10 responses, so one busy afternoon can use up your month.
+Because every form draws on the same 10 responses, two or three small forms can use them up in days. Here is how that could happen at a two-person wedding photography studio, an illustrative example we'll use throughout this guide:
+
+:::board
+title: The studio's first week on the free plan
+columns: Form | Answers | Left this month
+Wedding inquiry | 5 | 5 of 10
+Album order | 2 | 3 of 10
+Photo print request | 2 | 1 of 10
+Your own test answer | 1 | 0 of 10
+pop: lock | All three forms close | They reopen next month
 :::
 
-So it's a good way to find out whether you enjoy using Typeform. Once your form is out in the world, you'll probably want more room than this.
+Use the free plan to decide whether you like building in Typeform, and plan to pay once the form is public.
 
 ## How much does Typeform cost?
 
-[Typeform](https://www.typeform.com/) costs you from $0 to $379 a month at its listed prices. You can choose from a free plan, four main paid plans and Enterprise, plus a Talent plan if you work in HR. You pay per account.
+[Typeform](https://www.typeform.com/) costs from $0 to $379 a month at its listed prices. There is a free plan, four main paid plans and Enterprise, plus a Talent plan for hiring teams. You pay per account.
 
 [![Typeform homepage](/assets/blog/tools/typeform.webp)](https://www.typeform.com/)
 
@@ -62,11 +65,11 @@ So it's a good way to find out whether you enjoy using Typeform. Once your form 
 | Plus | $79 a month | $56 a month | 1,000 responses a month, 3 users |
 | Business | $129 a month | $91 a month | 10,000 responses a month, 5 users |
 | Growth Flow | $379 a month | $266 a month | 10,000 responses a month, 5 users |
-| Enterprise | Custom | Custom | Custom responses and seats |
+| Enterprise | Custom | Custom | Custom responses, 6 or more users |
 
-Prices checked November 2026 on [Typeform's pricing page](https://www.typeform.com/pricing/).
+We read these prices on December 22, 2026, on [Typeform's pricing page](https://www.typeform.com/pricing/).
 
-Typeform says you'll save up to 30% when you pay for a year. In dollars, that keeps $132 a year in your pocket on Basic, $276 on Plus and $456 on Business.
+Paying for a year saves up to 30%. That comes to $132 a year on Basic, $276 on Plus and $456 on Business.
 
 :::chart
 title: Typeform plans, a month, billed yearly
@@ -76,33 +79,36 @@ Business: 91
 Growth Flow: 266
 :::
 
-If you need a few more responses, you can buy them, but your plan still has a ceiling:
+If you need more responses without changing plans, you can buy them up to a ceiling:
 
 - **Basic:** 750 responses a month
 - **Plus:** 2,500 a month
 - **Business and Growth Flow:** 50,000 a month
 
-To see how this plays out, let's say you run a wedding photography studio with one partner. (It's made up, and we'll check each plan against what the two of you need.) You get about 40 inquiries in a normal month and 130 in January, when newly engaged couples start planning.
+The pricing page doesn't show what the extra responses cost. Ask before you count on them, because the next plan up may be the better deal.
+
+Now back to the studio. It gets about 40 inquiries in a normal month and 130 in January, when newly engaged couples start planning. Each couple fills in this form:
 
 :::form
-title: Tell us about your day
-text: We'll write back within two days, usually with too many questions.
+title: Tell us about your wedding
+text: We reply to every inquiry within two days.
 Your names | Maya and Jonah
 Email | maya@example.com
-Your date | June 14
+Wedding date | June 14
 How long do you need us? | Half a day / *All day* / Not sure yet
-button: Ask if we're free
+Your budget | $3,200
+button: Check our availability
 :::
 
-Each couple who sends that form uses one of your responses, whether or not they book you.
+Every form sent uses one response, whether or not the couple books.
 
-***Pro tip:** It's worth picking your plan by your busiest month. An average hides the very weeks when your form is most likely to hit its limit.*
+***Pro tip:** Choose your plan by your busiest month. An average hides the weeks when your form is most likely to hit its limit.*
 
 ## Typeform Basic plan
 
-Basic suits you if you work alone and run a few forms with modest traffic, like a lead form for your small service business.
+Basic suits one person who runs a few forms with modest traffic, such as a lead form for a small service business.
 
-You'll pay $28 a month billed yearly, or $39 billed monthly. For that you get 100 responses a month for 1 user, plus:
+It costs $28 a month billed yearly, or $39 billed monthly. You get 100 responses a month and 1 user, plus:
 
 - Unlimited forms and questions
 - Payments, and file uploads up to 1 GB
@@ -110,100 +116,106 @@ You'll pay $28 a month billed yearly, or $39 billed monthly. For that you get 10
 - Logic, scores and calculations
 - Connections to HubSpot, Google Sheets, Slack, Airtable, Pipedrive, Mailchimp and Calendly, and to more than 500 apps through Zapier
 
-That's most of what you'd ask a form to do. What you give up is some say in how it looks and who can spam it:
+These are the limits you're most likely to notice:
 
-- Your forms keep Typeform's branding
-- You don't get a custom subdomain
-- There's no reCAPTCHA, which helps keep bots out
-- You can't send people to a web page of yours after they submit
+- Forms keep Typeform's branding
+- There is no custom subdomain
+- There is no reCAPTCHA, which helps keep bots out
+- You can't send people to your own web page after they submit
 
-At your studio, you'd be fine here for most of the year. Then January comes along.
+Basic covers the studio for most of the year. January is the exception:
 
-:::stats
-title: Your studio's year on Basic
-40 | inquiries in a normal month
-100 | responses Basic gives you
-130 | inquiries in January
+:::board
+title: The studio's winter on Basic
+columns: Month | Inquiries | Against the 100 limit
+November | 40 | +60 to spare
+December | 40 | +60 to spare
+January | 130 | -30 over
+February | 40 | +60 to spare
+pop: flag | 30 couples can't get through | In the best month for bookings
 :::
 
-Those 30 extra couples don't fit, so you'd need to buy more responses. And with 1 user, you and your partner would have to agree on who gets the login. (We'll stay out of that one.)
+The studio would have to buy extra responses for January. The single user is a second problem, because both partners need to read inquiries.
 
 ## Typeform Plus plan
 
-Plus is for you if you're a small team and you want your forms to look like your own. It's the first plan where you can take Typeform's name off.
+Plus suits a small team that wants forms in its own brand. It is the first plan that removes Typeform's name.
 
-It costs you $56 a month billed yearly, or $79 billed monthly. That's double Basic on yearly billing, and you get ten times the responses: 1,000 a month. You also get 3 users, and you can:
+It costs $56 a month billed yearly, or $79 billed monthly. On yearly billing that is double the price of Basic for ten times the responses: 1,000 a month. You also get 3 users and 2 GB of file uploads. Your visitors would notice these differences:
 
-- Remove Typeform branding
-- Use premium themes and a custom subdomain
-- Send people to a web page of yours after submit
-- Block spam with reCAPTCHA
-- Accept file uploads up to 2 GB
-
-The gaps are mostly in reporting, so you'll feel them more if you pay for your traffic:
-
-- No Salesforce integration
-- No drop-off analysis, which shows you where people leave a form
-- No conversion tracking with Google Analytics, Google Tag Manager or Meta Pixel
-- No more than 2,500 responses a month, even if you buy extra
-
-For your studio, this is the comfortable fit. January's rush is covered, you can both log in, and couples see your name on the form.
-
-:::photo camera-hand
-note: heart | Maya and Jonah, June 14 | Sent on a Sunday in January
+:::compare
+left: The studio's form on Basic
+right: The studio's form on Plus
+Typeform's branding on the form | No Typeform branding
+Standard themes | Premium themes and a custom subdomain
+Ends on the form's last screen | Opens the studio's price page after submit
+No bot check | reCAPTCHA blocks spam
 :::
 
-If you're a team of two or three with a busy season, you can probably stop reading plans right here.
+The gaps are in reporting, and they matter most if you pay for traffic:
+
+- No drop-off analysis, which shows where people leave a form
+- No conversion tracking with Google Analytics, Google Tag Manager or Meta Pixel
+- No Salesforce integration
+- No more than 2,500 responses a month, even if you buy extra
+
+Plus is the right plan for the studio. It covers January, gives both partners a login and puts the studio's own name on the form. Most teams of two or three with one busy season can stop here.
 
 ## Typeform Business plan
 
-Business makes sense for you if your team gets real traffic and you need to see where people give up.
+Business suits a team with steady traffic that needs to see where people give up. If you pay for ads that lead to a form, it shows which ad brought each answer and which question makes people leave.
 
-Say you're paying for ads that lead to your form. You'd want to know which ad brought you each answer, and which question makes people close the tab. Business is the first plan that shows you both.
-
-You get 10,000 responses a month, 5 users and:
+It costs $91 a month billed yearly, or $129 billed monthly. You get 10,000 responses a month, 5 users and:
 
 - Drop-off analysis for each question
 - Conversion tracking with Google Analytics, Google Tag Manager and Meta Pixel
-- The Salesforce integration
-- Forms in more than one language
 - Up to 3 partial submit points instead of 1
 - 4 GB of file uploads and priority support
 
-:::figure measure
+Drop-off analysis is the main reason to upgrade. Suppose 200 couples start the studio's form in January and 130 finish it. A question-by-question report shows where the other 70 went:
+
+:::board
+title: Where couples leave the inquiry form
+columns: Question | Reached it | Left here
+Your names | 200 of 200 | 4
+Email | 196 of 200 | 5
+Wedding date | 191 of 200 | 1
+How long do you need us? | 190 of 200 | 2
+Your budget | 188 of 200 | -58
+pop: chart | One question loses 58 couples | Offer price ranges instead
 :::
 
-You'll pay $91 a month billed yearly, or $129 billed monthly. You won't find data enrichment, Smart Insights, video questions or signature questions here, since Typeform saves those for Growth Flow.
+Business makes sense when each lost answer costs you ad money. A form with 200 visits a month rarely justifies it.
 
-For your studio, this would be too much plan. You'd be paying for 10,000 responses and using 130 at most.
+**Check two features before you buy Business for them.** Typeform's own pages disagree about where they start:
+
+- **Salesforce:** the pricing page lists it under Growth Flow. The help center describes an older app, [Salesforce Classic](https://help.typeform.com/hc/en-us/articles/360042732171-Salesforce-Classic-Installation-and-setup), that works from Business and isn't available in the EU data center.
+- **Forms in more than one language:** the pricing page lists them under Growth Flow, while [the help center](https://help.typeform.com/hc/en-us/articles/23541138531732-Create-multi-language-forms) includes Business.
+
+Data enrichment, Smart Insights, video questions and signature questions are all on Growth Flow.
 
 ## Typeform Growth Flow plan
 
-Growth Flow is for you if you work in growth or marketing and want Typeform to fill in missing details about your leads, then follow up with them too.
+Growth Flow suits a marketing team that wants Typeform to fill in missing details about each lead and follow up by email or text.
 
-You get everything in Business, and on top of that:
+It costs $266 a month billed yearly, or $379 billed monthly. The response limit and the number of users are the same as on Business, so the extra $175 a month pays for features alone:
 
-- Enrichment of 1,500 responses a month, which adds details to what your lead typed in
-- Smart Insights and AI clarifying questions
-- Video questions and answers, and signature questions
-- Blocking of duplicate responses
-- Email and text follow-ups
-- The Contacts & Automations add-on at no extra cost
+| | Business | Growth Flow |
+|---|---|---|
+| Price, billed yearly | $91 a month | $266 a month |
+| Responses | 10,000 a month | 10,000 a month |
+| Users | 5 | 5 |
+| Lead details added for you | No | 1,500 responses a month |
+| Follow-up messages | Email, with a paid add-on | Email and text, included |
+| Smart Insights and AI clarifying questions | No | Yes |
+| Video and signature questions | No | Yes |
+| Duplicate responses blocked | No | Yes |
 
-:::figure nurture
-title: The follow-up comes with it
-Your leads hear from you by email or text, and you don't pay for the add-on separately.
-:::
-
-What may surprise you is the part that doesn't grow. You still have 10,000 responses and 5 users, the same as on Business, so your extra money goes to features.
-
-You'd pay $266 a month billed yearly, or $379 billed monthly. If you're curious, you can try it free for 14 days, though you'll need a credit card to start.
+You can try it free for 14 days with a credit card. We read the trial length and the enrichment limit in November 2026.
 
 ## Typeform Talent and Enterprise plans
 
-These two sit a little outside the main lineup, and you'll likely know right away if one was made for you.
-
-**Talent** is for you if you work in HR, for example when you're screening job applicants. It starts at $119 a month billed yearly ($169 monthly), and you get:
+**Talent** is for HR work such as screening job applicants. When we read the page in November 2026, it started at $119 a month billed yearly ($169 monthly) and included:
 
 - 3,000 responses a month and 3 users
 - Video questions and answers
@@ -211,80 +223,75 @@ These two sit a little outside the main lineup, and you'll likely know right awa
 - Forms in more than one language
 - AI clarifying questions
 
-**Enterprise** is for you if you need 6 or more users in a large organization. You'll talk to Typeform's sales team about the price, and it adds:
+**Enterprise** is for organizations that need 6 or more users. The price comes from Typeform's sales team, and the plan adds:
 
-- Custom limits on your responses and seats
-- Single sign-on, so your staff use their company login
-- HIPAA compliance and a choice of US or EU data center
-- Custom domains and branding
+- Custom limits on responses and seats
+- Single sign-on, so staff use their company login
+- HIPAA compliance and custom domains, which no other Typeform plan has
+- Custom branding and a choice of US or EU data center
 - A dedicated success manager and help with setup
 
 ## What the Typeform free plan doesn't include
 
-The main thing you'll miss is volume. You'd also need a paid plan for a few of the features:
+The 10-response limit is the main gap. These features also need a paid plan:
 
-- **Responses.** You get 10 a month across all your forms, which is enough to test.
-- **Payments and file uploads.** Typeform lists these as paid features.
-- **Partial responses.** You can't keep the answers of people who leave early until you pay.
-- **Your own brand.** You'll need Plus or higher to remove Typeform's.
-- **More users.** You can add team members from Plus, which has 3 users.
-- **Paid features on live forms.** You can try them in trial mode, but you can't publish a form that uses them.
+- **Payments and file uploads:** both start on Basic.
+- **Partial responses:** answers from people who leave early are kept from Basic up.
+- **Your own brand:** Typeform's branding stays until Plus.
+- **More users:** extra team members start on Plus, which has 3 users.
 
-You may have noticed that logic isn't on that list. If you want branching questions and you're only asking a handful of people, the free plan may be all you need.
+Logic is included. If you want branching questions for a handful of people, the free plan is enough.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to give your inquiry form a follow-up email that goes out while you're at a shoot.
 
 ## Hidden costs of Typeform
 
-Your plan's price is only part of the bill. If something surprises you, it'll most likely be your responses, your users or what happens when you cancel.
+Most surprises on a Typeform bill come from responses, users and cancellation.
 
 ### 1. Your forms go private when responses run out
 
-Typeform emails you at 90% of your limit and again at 100%. At 100%, your forms go into Private mode until next month starts or you upgrade.
+Typeform emails you at 90% of your limit and again at 100%. At 100%, your forms switch to private until the next month starts or you upgrade. On Basic, the studio's January could go like this:
 
-If your studio were on Basic, you might not notice until a couple told you:
-
-:::chat
-Jonah: Hi, we tried to send your inquiry form tonight and it wouldn't let us.
-You: I'm so sorry. We had a busy January and our form ran out of room.
-Jonah: No problem. Are you free on June 14?
-You: We are, and I'd love to hear all about it.
+:::steps
+title: How Basic runs out in January
+mail | January 22: 90 responses | Typeform sends a warning
+lock | January 24: 100 responses | Every form goes private
+x | January 24 to 31 | About 30 couples find it closed
+cal | February 1 | The count resets, forms reopen
 :::
 
-You can avoid this if you buy extra responses as an add-on or turn on auto-upgrade, up to your plan's maximum. You'll pay more either way.
+To prevent this, buy extra responses or turn on auto-upgrade before the busy month. Both add to the bill, so compare the cost with the next plan up.
 
 ### 2. Your own test answers count toward the limit
 
-When you send yourself an answer through a published form, it uses up one of your responses, and you don't get it back by deleting it.
+An answer you send yourself through a published form uses a response, and deleting it doesn't give the response back. On the free plan, three quick tests leave 7 responses for the month.
 
-On the free plan, three quick tests leave you with 7 responses for the rest of the month. That stings a bit when you were only checking the button.
-
-***Pro tip:** You can check your questions and branching before you publish, then send one last test through the live form. That way you keep nearly all your responses for real people.*
+Check your questions and branching before you publish, then send one final test through the live form.
 
 ### 3. Contacts & Automations is a separate monthly charge
 
-You pay for this add-on every month, and you can choose between two sizes:
+This add-on sends email follow-ups. It is charged every month and came in two sizes when we read the page in November 2026:
 
 - $25 a month for 2,400 actions, on Plus and up
 - $75 a month for 12,000 actions, on Business and up
 
-You only get it at no extra cost on Growth Flow.
+It is included at no extra cost only on Growth Flow. For the studio, the smaller size would bring Plus to $81 a month.
 
 ### 4. Each plan has a fixed number of users
 
-You get 1 user on Basic, 3 on Plus and 5 on Business. If you need more than that, you're looking at Enterprise, so it helps to count everyone who'll build your forms or read the answers before you choose.
+Beyond the 5 users on Business, you need Enterprise. Count everyone who will build forms or read answers before you choose.
 
 ### 5. Cancelling doesn't get you a refund
 
-When you cancel, your plan runs to the end of the period you paid for. Typeform doesn't refund you for the time left, and you can't pause a plan.
+When you cancel, the plan runs to the end of the period you paid for. Typeform doesn't refund the remaining time, and you can't pause a plan.
 
-Some of your forms may also lock. If one uses paid features, it goes into trial mode and can't take responses until you upgrade or remove those features. You'll lose your extra seats too.
+Cancelling can also lock forms. Any form that uses paid features stops taking responses until you upgrade or remove those features, and extra seats are lost.
 
-If you're not sure yet, monthly billing costs you more but leaves you free to walk away sooner.
+If you aren't sure Typeform will suit you, pay monthly for the first two or three months. It costs more per month, but it limits what you lose if you leave.
 
 :::banner picture
 title: Do your clients sign a photo release?
-text: This form asks where their pictures may appear, and you can change every question.
+text: This form asks where their pictures may appear. Change any question to fit your studio.
 button: Open the photo release form
 link: /templates/creative-photo-release
 show: /assets/blog/ui/tpl-creative-photo-release-cover.webp
@@ -292,93 +299,107 @@ show: /assets/blog/ui/tpl-creative-photo-release-cover.webp
 
 ## Is Typeform worth it?
 
-Typeform is worth it if you care most about how your form looks. Your visitors see one question at a time in a calm, polished style, and you get logic and calculations even on the free plan.
+Typeform is worth the price when the look of the form matters and your volume fits the plan. It shows visitors one question at a time in a polished layout, and logic and calculations are included even on the free plan.
 
-The harder question is volume. Basic's 100 responses for $28 a month billed yearly work out to 28 cents each if you use them all. Do the same sum for Plus and you're at 5.6 cents, and Business comes to just under a cent.
+The value depends on how much of the limit you use. If you use all of it, billed yearly, each answer costs 28 cents on Basic, 5.6 cents on Plus and just under a cent on Business:
 
 :::chart
-title: What one answer costs you, billed yearly
+title: Cost of one answer at the full limit, billed yearly
 unit: ¢
 Basic: 28
 Plus: 5.6
 Business: 0.91
 :::
 
-Of course, that only works in your favor if the answers come. Here's a quick way for you to choose:
+You only get those prices if you fill the plan. The studio receives 570 inquiries a year, counting 11 normal months and one January. Plus costs $672 for the year, or about $1.18 for each inquiry.
 
-- **You're testing, or only a few people will answer:** Free
+Choose by what you need most:
+
+- **Testing, or only a few people will answer:** Free
 - **You work alone and get under 100 answers a month:** Basic, at $28 billed yearly
 - **You have teammates or want Typeform's branding gone:** Plus, at $56 billed yearly
-- **You need Salesforce or conversion tracking:** Business, at $91 billed yearly
+- **You pay for ads and need drop-off or conversion data:** Business, at $91 billed yearly
+- **You need Salesforce, or lead details filled in for you:** Growth Flow, at $266 billed yearly
 
-You'll also want to leave some budget for what happens after the form. If you like to book a meeting with each lead, you'll connect a scheduling tool, and that may be another bill.
+If you book a meeting with each lead, budget for a scheduling tool as well.
 
 ## The best Typeform alternatives
 
-The best one for you depends on what's pushing you away. If it's the response limit, our list of [the best Typeform alternatives](/blog/best-typeform-alternatives) compares other form builders by price and limits.
+The best alternative depends on what doesn't fit. If it's the response limit, our list of [the best Typeform alternatives](/blog/best-typeform-alternatives) compares other form builders by price and limits.
 
-[Claritia](/) is one of them, and it's ours. It suits you if you're a small team and you want the form, the emails after it and your social posts in one place. When someone submits, your follow-up workflow can start by itself, and from Growth the lead can also go to your CRM.
+[Claritia](/) is one of them, and it's our product. It suits small teams that want the form, the emails after it and their social posts in one place. When someone submits, a follow-up workflow starts by itself. From Growth, the lead can also go to your CRM, and you write the reply in your own words. Maya and Jonah could get this one:
 
 :::email
 from: Your photography studio
 subject: June 14 is still free
-Hi Maya and Jonah, congratulations, and thanks for telling us about your day.
-We're free on June 14 and we'd love to be there. You'll find our full-day prices below, and one of us will write to you tomorrow.
+Hi Maya and Jonah, congratulations, and thank you for telling us about your wedding.
+We're available on June 14. Our full-day prices are below, and one of us will write to you personally tomorrow.
 button: See full-day prices
 :::
 
-Here's what you'd pay:
+You build that reply as a workflow. A workflow can also branch on an answer, wait a few days and send a second email:
+
+![A Claritia workflow that starts from a form, branches on an answer and sends different follow-up emails](/assets/blog/ui/ui-forms-follow-up.webp)
+
+Here is how the two compare at the same number of answers, billed yearly:
+
+| Answers a month | Typeform | Claritia |
+|---|---|---|
+| Up to 100 | Basic, $28 a month | Growth, $39 a month |
+| Up to 1,000 | Plus, $56 a month | Growth, $39 a month |
+| Up to 2,000 | Plus and extra responses, over $56 | Growth, $39 a month |
+| Up to 10,000 | Business, $91 a month | Pro, $119 a month |
+
+Typeform costs less for 100 answers, and again above 2,000, where Claritia moves to Pro. Claritia costs less at 1,000 and 2,000, and its price includes the follow-up emails. These are its plans in full:
 
 - **Free trial:** $0 for 30 days with no card. You get 250 form submissions, 1,000 emails and 100 AI credits.
-- **Growth:** $49 a month, or $39 billed yearly. Each month you get 2,000 submissions, 10,000 emails and 1,000 AI credits. This is the first plan with HubSpot and other CRMs, e-signatures and Stripe payments.
-- **Pro:** $149 a month, or $119 billed yearly. You get 10,000 submissions, 50,000 emails and 5,000 AI credits, along with partial answers, inbox health, a custom tracking domain and follow-up emails from your own domain.
-- **Scale:** $399 a month, or $319 billed yearly. Your submissions are unlimited, with 200,000 emails, 15,000 AI credits, Salesforce and your own domain for forms.
-- **Enterprise:** Custom volume and a named account manager.
+- **Growth:** $49 a month, or $39 billed yearly, for 2,000 submissions, 10,000 emails and 1,000 AI credits. HubSpot and other CRMs, e-signatures and Stripe payments start here.
+- **Pro:** $149 a month, or $119 billed yearly, for 10,000 submissions, 50,000 emails and 5,000 AI credits. It adds partial answers, inbox health, a custom tracking domain and follow-up emails from your own domain.
+- **Scale:** $399 a month, or $319 billed yearly, for unlimited submissions, 200,000 emails and 15,000 AI credits, plus Salesforce and your own domain for forms.
+- **Enterprise:** custom volume and a named account manager.
 
-You can add as many teammates as you like on any plan, and you always get forms and social posts. On a paid plan, another 10,000 emails a month costs you $10.
+Every plan has unlimited teammates, forms and social posts. On a paid plan, another 10,000 emails a month costs $10.
 
-![A Claritia quote form that prices options as people answer and takes a deposit with Stripe](/assets/blog/ui/ui-forms-catering-quote.webp)
+**Look elsewhere if** any of these matter to you:
 
-There are a few trade-offs you'll want to weigh before you switch:
+- You need a free plan that lasts. Claritia has a 30-day trial only.
+- You rely on Zapier or Make. Claritia's apps for them aren't listed yet, and its marketplace is smaller.
+- You want a tool with a longer track record. Claritia is newer than Typeform.
 
-- Claritia is a newer tool than Typeform
-- You'll find fewer apps in its marketplace, and its Zapier and Make apps aren't listed yet
-- You get a 30-day trial, and no lasting free plan after it
-
-If you'd like to move slowly, Growth lets you bring [Typeform answers into Claritia](/integrations/typeform) while your old forms stay live. You can also look through all of [Claritia's form features](/products/forms) first.
+You can also switch gradually. Growth can bring [Typeform answers into Claritia](/integrations/typeform) while your old forms stay live, and you can review all of [Claritia's form features](/products/forms) first.
 
 ## FAQs about Typeform pricing
 
 ### Does Typeform have a free plan?
 
-Yes. You get unlimited forms, logic and integrations on Typeform's free plan. It takes only 10 responses a month across all your forms, and your forms show Typeform branding.
+Yes. The free plan includes unlimited forms, logic and integrations. It takes 10 responses a month across all your forms, and the forms show Typeform branding.
 
 ### How many responses do you get on Typeform for free?
 
-You get 10 a month in total, shared by every form in your account. Your count resets each month, and the responses you don't use won't roll over.
+You get 10 a month in total, shared by every form in your account. The count resets each month, and unused responses don't roll over.
 
 ### How much does Typeform cost per month?
 
-If you pay monthly, Basic is $39, Plus is $79, Business is $129 and Growth Flow is $379. If you pay for a year, those drop to $28, $56, $91 and $266 a month.
+Billed monthly, Basic is $39, Plus is $79, Business is $129 and Growth Flow is $379. Billed yearly, they cost $28, $56, $91 and $266 a month.
 
 ### What happens when you reach your Typeform response limit?
 
-Your forms go into Private mode until next month, or until you upgrade. Typeform emails you at 90% and at 100%, so you do get a warning. You can also add responses up to your plan's maximum.
+Your forms go private until the next month or until you upgrade. Typeform emails you at 90% and at 100%, and you can add responses up to your plan's maximum.
 
 ### Which Typeform plan removes the branding?
 
-You can remove it on Plus and every plan above it. Plus costs you $56 a month billed yearly, or $79 billed monthly.
+Plus and every plan above it. Plus costs $56 a month billed yearly, or $79 billed monthly.
 
 ### Does Typeform offer a free trial?
 
-Yes, on Growth Flow. Your trial lasts 14 days and needs a credit card. On other plans, you can try paid features in trial mode, but you'll need to pay to publish forms that use them.
+Yes, on Growth Flow. The trial lasts 14 days and needs a credit card. On other plans you can test paid features in trial mode, but you have to upgrade to publish a form that uses them.
 
 ## Get started with Claritia
 
-If you take one thing away, let it be your busiest month. Once you know how many responses you'd get then, and how many of you need a login, you can pick the smallest Typeform plan that covers both.
+Start with two numbers: the answers you expect in your busiest month, and the people who need a login. The smallest Typeform plan that covers both is the right one.
 
-And if you'd like each answer to start a follow-up email, you're welcome to give Claritia a look. You can describe your form to its AI form builder, or pick a template and change the questions.
+If you also want each answer to start a follow-up email, compare that plan with Claritia. Describe your form to the AI form builder, or pick a template and change the questions.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first form today, with 250 submissions included over 30 days.
 
-Still comparing? That's fine, there's no rush. You can have a look through our [form templates](/templates), or see what you'd get with each plan on the [pricing page](/pricing).
+You can also browse our [form templates](/templates), or see what each plan includes on the [pricing page](/pricing).

@@ -1,34 +1,32 @@
 ---
-title: Google Forms vs Typeform: Pricing, Features and Limits (2026)
-description: Google Forms vs Typeform compared on price, response limits, design, logic and teamwork, with a clear verdict on which form builder to use in 2026.
+title: Google Forms vs Typeform: Pricing, Features and Limits (2027)
+description: Google Forms is free and suits people who know you. Typeform costs from $28 a month and suits your website. Compare limits, design, logic and users.
 category: Forms
 kind: form
 date: 2026-11-18
+updated: 2026-12-26
 ---
 
-If you need answers from people who already know you, Google Forms will probably do the job for free. If you need them from strangers on your website, Typeform can be worth paying for.
+Google Forms is the better choice for people who already know you, such as staff, students and members. It's free, and they won't judge you by the design. Typeform is the better choice for strangers on your website, because its one-question layout looks more polished and its logic goes further.
 
-The catch is that you might need both kinds of form. Many of us start with the free tool, then wonder whether the nicer one is worth the bill. And Typeform's response limits make your bill harder to guess than it looks.
+The main risk with Typeform is its response limit. The free plan takes 10 answers a month and Basic takes 100, so a form that does well can push you to a $56 plan.
 
-**By the end of this comparison, you'll know:**
+This comparison covers price at real response counts, design, logic, uploads, payments, quizzes and team access.
 
-- What each tool costs you once real answers start coming in
-- Where each one wins on design, logic, uploads and teamwork
-- Which one fits the form you're about to build
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to import a Google Form and start a follow-up email with each answer, free for 30 days.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days to import a Google Form and send a follow-up email after each answer.
 
 ## Key takeaways
 
-- [Google Forms](https://www.google.com/forms/about/) suits your internal forms, surveys, sign-ups and quizzes, where free and fast matter more to you than looks.
-- [Typeform](https://www.typeform.com/) suits your customer-facing forms, where design and a calm, one-question flow help people finish.
-- Typeform's free plan gives you 10 responses a month, and Basic costs $28 a month billed yearly for 100 responses and 1 user.
-- Google Forms branches by section. Typeform gives you branching, scores and calculations, even on free.
-- [Claritia](/) suits you if your form collects leads and each one should get a follow-up email and, from Growth, reach your CRM.
+- [Google Forms](https://www.google.com/forms/about/) suits internal forms, surveys, sign-ups and graded quizzes, where free and fast matter more than looks.
+- [Typeform](https://www.typeform.com/) suits customer-facing forms that need to match your brand.
+- Typeform Basic costs $28 a month billed yearly, for 100 responses and one user. Plus costs $56 for 1,000 responses and three users.
+- Typeform counts the answers from all your forms together, and your forms go private when you reach the limit.
+- Google Forms branches by section. Typeform adds scores and calculations, even on its free plan.
+- [Claritia](/) suits forms that collect leads, because each answer can start a follow-up email. From Growth, it can also reach your CRM.
 
 ## Google Forms vs Typeform comparison
 
-Here are the differences you're most likely to care about, all in one place:
+The two tools overlap less than they seem to. These rows show where they part:
 
 | | [Google Forms](https://www.google.com/forms/about/) | [Typeform](https://www.typeform.com/) |
 |---|---|---|
@@ -41,59 +39,70 @@ Here are the differences you're most likely to care about, all in one place:
 | Payments | No payment field | On paid plans |
 | Teamwork | Collaborators edit together | 1 user on Basic, 3 on Plus, 5 on Business |
 
-Prices checked November 2026.
+We read Typeform's prices and limits on [its pricing page](https://www.typeform.com/pricing) on December 22, 2026.
 
 ## What is Google Forms?
 
-[Google Forms](https://www.google.com/forms/about/) is the free form and survey tool that comes with your Google account. You'll like it if you want to ask a group of people some questions and have the answers in a spreadsheet by the afternoon.
+[Google Forms](https://www.google.com/forms/about/) is the free form and survey tool that comes with a Google account. It suits anyone who wants to ask a group some questions and have the answers in a spreadsheet the same afternoon.
 
-You pick your question types, drag them into order and share the form by email or link, or embed it in a page. There's little for you to set up, and it works on any device. Once it's out there, you can:
+You drag your questions into order and share the form by email, link or embed. Once it's live, you can:
 
-- Send people to different sections depending on what they answer
+- Send people to different sections depending on their answers
 - Watch the answers arrive as live charts
 - Export everything to Google Sheets
-- Turn any form into a quiz with an answer key, points and feedback
+- Turn a form into a quiz with an answer key, points and feedback
 
 [![Google Forms homepage](/assets/blog/tools/google-forms.webp)](https://www.google.com/forms/about/)
 
-Picture yourself running a small language school with six teachers. (We made it up, and it's yours for the rest of the comparison.) Each term, you ask them which evenings they can work, and a Google Form is all you need for that.
+Consider a small language school with six teachers. We'll use it as the example from here on, and its details are illustrative. Each term, the director asks the teachers which evenings they can work. Google Forms turns the six replies into a chart as they come in:
 
-:::photo training-room
-note: cal | Tuesday evenings | 4 of your 6 teachers are free
+:::chart
+title: Which evenings can you teach? (6 responses)
+unit:
+Monday: 3
+Tuesday: 5
+Wednesday: 2
+Thursday: 4
 :::
+
+The director can schedule classes on Tuesday and Thursday without calling anyone. For a question like this, Google Forms does the whole job at no cost.
 
 ## What is Typeform?
 
-[Typeform](https://www.typeform.com/) is a paid form builder with a small free plan. It's for you if your forms are part of how customers see you, and you'll find marketing, product, HR and customer teams using it.
+[Typeform](https://www.typeform.com/) is a form builder known for showing one question at a time. It's a paid product with a small free plan. Marketing, product, HR and customer teams use it for forms their customers see.
 
-You'll recognize it by the layout. Each question fills your screen, and you move through one answer at a time.
+Along with the layout, you get:
 
-Along with that look, you get:
+- **AI help:** Typeform drafts and brands a form from a written prompt, and sums up the themes and sentiment in the answers.
+- **Richer answers:** People can reply with video or audio.
+- **Connections:** It sends answers to HubSpot, Notion and Google Sheets. Forms can take Stripe payments and book Calendly meetings.
+- **Logic and hidden fields:** The form can change with each answer and carry details along from the link.
 
-- **AI help:** Typeform drafts and brands a form from your written prompt, and sums up the themes and sentiment in the answers.
-- **Richer answers:** People can reply to you with video or audio.
-- **Connections:** Your answers can go to HubSpot, Salesforce, Google Sheets and Notion. Your forms can take Stripe payments and book Calendly meetings.
-- **Logic and hidden fields:** Your form can change with each answer and carry details along from the link.
+Check the plan before you count on Salesforce. The pricing page lists it under Growth Flow, while the help center describes an older app that works from Business.
 
 [![Typeform homepage](/assets/blog/tools/typeform.webp)](https://www.typeform.com/)
 
-Your language school has a use for this one too. Your website offers a free trial lesson, and the people asking for one have never met you. This form is their first contact with your school, so it has more to prove than a staff survey does.
+The language school has a job for this tool too. Its website offers a free trial lesson, and the people who ask for one have never met the school. This is the form they fill in:
 
 :::form
 title: Your free trial lesson
-text: Thirty minutes, one teacher, no homework.
+text: Thirty minutes with one teacher, online or in class.
 What should we call you? | Amara
 Which language? | *Spanish* / Italian / Portuguese
 How much do you know already? | None yet / *A little* / I get by
 When suits you? | Mornings / *Evenings*
+Where should we write? | amara@example.com
 button: Ask for my lesson
+pop: globe | Amara's first contact with the school | She found it through search
 :::
+
+The staff survey only has to work. The trial lesson form also has to persuade, and that is what you pay Typeform for.
 
 ## Google Forms vs Typeform pricing
 
-Google Forms costs you nothing with a Google account. If you want your own domain and admin controls, you'd pay for Google Workspace, and Forms comes with it.
+Google Forms costs nothing with a Google account. If you want your own domain and admin controls, Google Workspace includes Forms and starts at $7 a user each month with a one-year commitment.
 
-Typeform charges you by plan, and each plan has a monthly response limit:
+Typeform charges by plan, and each plan has a monthly response limit:
 
 | Typeform plan | Yearly | Monthly | Responses a month | Users |
 |---|---|---|---|---|
@@ -102,201 +111,230 @@ Typeform charges you by plan, and each plan has a monthly response limit:
 | Plus | $56 a month | $79 a month | 1,000 | 3 |
 | Business | $91 a month | $129 a month | 10,000 | 5 |
 
-It's easy for your eye to skip the responses column, but that's the one that decides your bill. Two things about it might catch you out:
+The responses column decides your bill:
 
-- **It covers all your forms together.** On the free plan, two forms with five answers each use up your 10 responses for the month.
-- **Your forms close when you reach it.** Typeform says they go private until the next month or until you upgrade, so your next visitor can't fill one in.
+- **It covers all your forms together.** On the free plan, two forms with five answers each use up the month.
+- **Your forms close when you reach it.** Typeform emails you at 90% and at 100%. At 100%, forms go private until the next month starts or you upgrade.
 
-Say your language school gets a few hundred trial lesson requests each September. Basic includes 100 responses, so you'd plan on Plus at least, even though you're the only one running the form.
+To estimate your own plan, add up every form in your busiest month. September is the school's busiest, with three forms live:
+
+:::board
+title: Answers in September
+columns: Form | Answers | Share
+Trial lesson request | 320 | 75%
+Newsletter sign-up | 60 | 14%
+Course feedback | 45 | 11%
+#All forms | 425 | 100%
+pop: flag | 425 answers, one shared limit | Basic includes 100
+:::
+
+The safe choice for 425 answers is Plus, which comes to $672 for a year at $56 a month. The school needs it even with only one person building the forms.
+
+The alternative is to stay on Basic and add responses, up to 750 a month. The pricing page doesn't show what the extra ones cost, so get that price before you choose Basic for its lower rate.
 
 :::chart
-title: What Typeform costs you each month
+title: What Typeform costs each month
 series: Billed yearly | Billed monthly
 Basic, 100 responses: 28 | 39
 Plus, 1,000 responses: 56 | 79
 Business, 10,000 responses: 91 | 129
 :::
 
-A busy September would put your school on the middle row.
+Google Forms has no monthly plan to outgrow. Its limits sit inside each form:
 
-You won't outgrow a monthly plan with Google Forms, because there isn't one. Its limits sit inside each form, which can hold up to 300 pieces of content, such as questions, images and videos, and up to 75 sections.
+- **Size:** 300 pieces of content, such as questions, images and videos, and 75 sections, as read in November 2026.
+- **Volume:** 500,000 responses and 1 GB of total storage, according to a [Google help page](https://support.google.com/docs/answer/139706) on limits from September 2026.
 
-***Pro tip:** Before you pick a Typeform plan, it helps to add up the answers from all your forms in your busiest month. The limit counts them together, and a quiet month makes a small plan look safer than it is.*
+***Pro tip:** Set a calendar reminder for the middle of your busiest month and check your Typeform response count then. Unused responses don't roll over, so quiet months give you no buffer.*
 
 ## Form design
 
-Typeform wins on design, and it's the main reason you'd pay for it. One question at a time keeps people focused, and the layout looks good on a phone.
+Typeform has the better design, and it's the main reason to pay for it. One question at a time keeps people focused, and the layout works well on a phone.
 
-Here's what you can change in each:
+This is what you can change in each tool:
 
-- **Typeform:** Themes and your logo. With Plus, you can also remove Typeform's branding and use a custom subdomain.
-- **Google Forms:** The theme color, the font and the header image. You can add images or videos between your questions too.
+- **Typeform:** Themes and your logo. Plus also takes Typeform's branding off and adds a custom subdomain.
+- **Google Forms:** The theme color, the font and the header image. You can also place images or videos between questions.
 
-Even with those changes, your Google Form will still look like a Google Form. How much that matters to you depends on what the person filling it in is thinking:
+Even with those changes, a Google Form still looks like a Google Form. The larger difference is how the questions are presented. In Typeform, the school's trial lesson form becomes five short screens:
 
-- **A teacher filling in your term survey:** "Which evenings am I free?"
-- **A stranger booking a trial lesson:** "Is this school any good? Is this even their real website?"
-
-Your teacher won't notice the design. The stranger is judging your school by it, so that's where the polish may be worth your money.
-
-:::figure pages
+:::steps
+title: The trial lesson form on Amara's phone
+pen | What should we call you? | Screen 1
+globe | Which language? | Screen 2
+chart | How much do you know? | Screen 3
+cal | When suits you? | Screen 4
+mail | Where should we write? | Screen 5
 :::
 
-If you've ever closed a form because it looked endless, you know why this helps.
+Amara only ever has one thing to answer, so the form feels short. In Google Forms, the same five questions appear together on one page.
+
+Whether that is worth paying for depends on the person answering:
+
+- **A teacher filling in the term survey** wants to finish it. The design makes no difference.
+- **A stranger asking for a trial lesson** is deciding whether the school is any good. The form is part of the evidence.
 
 ## Logic and question types
 
-Typeform goes further with logic, and you don't have to pay to use it. Your free plan includes branching, scores and calculations.
+Typeform goes further with logic, and the free plan includes branching, scores and calculations.
 
-Google Forms has the question types you'll need most of the time:
+Google Forms has the question types most forms need:
 
 - **Text:** Short answer and paragraph
 - **Choices:** Multiple choice, checkboxes and dropdown
-- **Scores:** Linear scale, rating and grids
-- **Everything else:** Date, time and file upload
+- **Ratings:** Linear scale, rating and grids
+- **Other:** Date, time and file upload
 
-Its logic works through sections. Each answer to a choice question can lead to a different section or end your form. That's enough for you to ask "Are you a new or returning student?" and give each group its own page.
+Its logic works through sections: the answer to a choice question decides which section comes next. That's enough to ask "Are you a new or returning student?" and give each group its own page.
 
-Typeform lets you react to smaller details:
+Typeform can react to smaller details:
 
-- **Recall:** You can repeat an earlier answer in a later question, such as the person's name.
-- **Hidden fields:** You can pass in data like a name or a campaign tag.
-- **Scores:** You can add up points and show each person their own result.
+- **Recall** repeats an earlier answer in a later question, such as the person's name.
+- **Hidden fields** pass in data such as a name or a campaign tag.
+- **Scores** add up points and show each person their own result.
 
-With these, you could build a "Which course suits you?" quiz that ends with a different suggestion for each person. Your trial lesson form could also skip the questions that don't apply.
+With scores, the school could build a "Which course suits you?" quiz. Each answer adds points, and the total decides which course the person sees at the end. This is one student's result:
 
 :::score
-title: "Which course suits you?" by Tomas
+title: Which course suits Tomas?
 Can order dinner in Spanish | +20
 Follows a film with subtitles | +25
-Hasn't practiced since school | -10
-Wants to talk more than write | +15
-verdict: Evening conversation class
+Can write a short email | +10
+Wants to talk more than write | +5
+verdict: 40 to 69 points: evening conversation class
 :::
 
-A quiz like this is fun to fill in, and it saves you a phone call about levels. (It does take you an afternoon to get the points right.)
+Someone with 10 points would see the beginners' course. The quiz sorts people by level before anyone picks up the phone, although the points take some testing to get right.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to write back to every new student, even while you're teaching.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to reply to every new student automatically, including while you're teaching.
 
 ## File uploads, payments and quizzes
 
-For payments and customer uploads, you'll do better with Typeform. For graded tests, Google Forms is your friend. Here's how each one handles the three:
+Typeform is better for payments and customer uploads. Google Forms is better for graded tests.
 
-- **File uploads:** Google Forms has them, but people must sign in to a Google account to send you anything. Typeform's pricing FAQ says you get file upload questions on paid plans.
-- **Payments:** Google Forms has no payment question type. Typeform adds payment questions on paid plans.
+- **File uploads:** Google Forms requires a Google sign-in from anyone who sends a file. Typeform includes upload questions on paid plans, with 1 GB of space on Basic.
+- **Payments:** Google Forms has no payment question. Typeform takes payments through Stripe and PayPal on paid plans.
 - **Quizzes:** Google Forms gives you answer keys, points, automatic grading and feedback. Typeform offers knowledge quizzes and outcome quizzes.
 
-Going back to your language school, a placement test with 30 grammar questions belongs in Google Forms, which marks it for you for free. If you also want a form that takes a deposit for the course, you'll need Typeform or another tool.
+The school's placement test, with 30 grammar questions, belongs in Google Forms. It marks each test for free, and the director only has to match scores to levels:
+
+:::board
+title: Spanish placement test
+columns: Student | Score | Class
+Amara | 9 of 30 | #Beginner
+Tomas | 21 of 30 | #Intermediate
+Ines | 28 of 30 | #Advanced
+pop: check | Marked by Google Forms | The school set the score for each level
+:::
+
+If the course needs a deposit, use Typeform or another tool with payments.
 
 ## Team features
 
-You'll find Google Forms easier to share. You add collaborators who edit the form with you, and answers flow into a shared Google Sheet, with no price per seat to think about.
+Google Forms is easier to share. Collaborators edit the form with you, answers flow into a shared Google Sheet, and nobody counts seats.
 
-Typeform counts users, so a second person who builds forms can move you up a plan before your responses do. Here's what you get with each:
+Typeform charges for users: 1 on Basic, 3 on Plus and 5 on Business. A second person who builds forms can therefore move you up a plan before your responses do.
 
-- **Basic:** 1 user
-- **Plus:** 3 users
-- **Business:** 5 users
-
-Your answers stay in Typeform, where you can view and download them. If your team works somewhere else, its integrations can send them on to tools like Google Sheets, HubSpot and Slack, and more than 500 apps connect through Zapier.
-
-:::figure collect
-title: Everyone reads, one of you builds
-Your answers can pile up in a sheet the whole school opens, while you keep the form itself to one user.
-:::
-
-That small difference can save you a whole plan, so it's worth a quick count.
-
-***Pro tip:** You can count the people who build forms separately from the people who read the answers. If your team only needs to read them, one Typeform user and a connected Google Sheet may be enough for you.*
+***Pro tip:** If your colleagues only read the answers, one Typeform user and a connected Google Sheet or Slack channel may be enough.*
 
 ## Pros and cons of Google Forms and Typeform
+
+Google Forms saves money, and Typeform makes a better impression.
 
 ### Google Forms pros and cons
 
 Pros:
 
-- **Free:** You only need a Google account.
-- **Google Sheets:** Your answers go straight to a shared sheet.
-- **Easy teamwork:** You and your collaborators edit forms together.
-- **Quizzes:** Answer keys, points and grading come with it.
+- Free with a Google account
+- Answers go straight to a shared Google Sheet
+- Collaborators edit forms together
+- Quizzes with answer keys, points and grading
 
 Cons:
 
-- **Plain look:** You'll find it hard to make a form match your brand.
-- **Section logic only:** You can't show or hide a single question.
-- **No payments:** You'll need another tool to take money.
-- **Uploads need a Google sign-in:** That can put your customers off.
+- Few ways to match your brand
+- No way to show or hide a single question
+- No payments
+- A Google sign-in for uploads, which can put customers off
 
 ### Typeform pros and cons
 
 Pros:
 
-- **Form experience:** You show one question at a time, in a layout that looks good on phones.
-- **Logic on free:** You get branching, scores and calculations without paying.
-- **Brand control:** You get themes and your logo, and no Typeform branding from Plus.
-- **Integrations:** You can connect HubSpot, Salesforce, Google Sheets and more.
+- One question at a time, in a layout that works well on phones
+- Branching, scores and calculations on the free plan
+- Themes and your logo, with no Typeform branding from Plus
+- Integrations with HubSpot, Google Sheets, Notion and more
 
 Cons:
 
-- **Low response caps:** You can take 10 a month on free, and 100 with Basic.
-- **Price climbs fast:** If you need 1,000 responses a month, you're on Plus at $56 billed yearly.
-- **Users cost more:** Basic is only for you, so a teammate means Plus.
+- Only 10 responses a month on free, and 100 on Basic
+- Plus costs twice as much as Basic
+- A second user means moving to Plus
 
 ## Which should you choose, Google Forms or Typeform?
 
-It helps to start with who fills in your form, because that usually settles it:
+Start with who fills in the form, because that usually settles it:
 
-- **You'd choose Google Forms** if they're your team, students or members who already trust you.
-- **You'd choose Typeform** if your form sits on your website and has to win over strangers.
-- **You'd choose Google Forms** if you need quizzes with grading, or you collect lots of answers on no budget.
-- **You'd choose Typeform** if you want branching, scores and calculations in a form that looks like your brand.
+- **Choose Google Forms** if they are your team, students or members and already trust you.
+- **Choose Google Forms** if you need graded quizzes, or you collect many answers with no budget.
+- **Choose Typeform** if the form sits on your website and has to win over strangers.
+- **Choose Typeform** if you want scores and calculations in a form that looks like your brand.
 
-You can also use both. At your language school, you'd keep Google Forms for the teacher schedule and the placement test, and pay for Typeform only if your trial lesson form brings in enough students to cover it.
+You can also use both. The language school would keep Google Forms for the teacher schedule and the placement test. It would pay for Typeform only if the trial lesson form brings in enough students to cover $672 a year.
 
-That leaves you one job. Once Amara asks for a trial lesson, who writes back?
+Neither choice covers what happens after the form. Amara asks for her lesson at 5:50 in the evening, when every teacher is in class. The next few hours can go two ways:
 
-:::steps
-title: What Amara would love to happen next
-form | Amara asks for a lesson | On the bus, at ten to six
-mail | She hears from you | A friendly email, minutes later
-chat | She asks one more thing | "Do I need to buy a book?"
-heart | She turns up on Thursday | Already feeling like she knows you
+:::compare
+left: No reply until morning
+right: A reply within minutes
+Amara wonders if the form worked | Amara knows her request arrived
+She asks a second school that evening | She sees which evenings have places
+The director writes back at 9:00 | The director only has to confirm the time
 :::
 
-If you're in the classroom at ten to six, that second step is the one that slips. It happens to everyone with a day job and an inbox.
+If your form brings in customers, plan the reply before you pay for a better form.
 
 ## Claritia as an alternative to Google Forms and Typeform
 
-[Claritia](/) is an agentic marketing platform with forms, email, social posts and campaigns in one place. This one's ours, so please read it with that in mind. It fits you when someone is waiting to hear from you after the form, because an answer can start a follow-up email workflow by itself.
+[Claritia](/) is an agentic marketing platform with forms, email, social posts and campaigns in one place. We make it, so weigh this section accordingly. It fits when someone is waiting to hear from you after the form, because an answer can start a follow-up email workflow by itself.
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
-Claritia drafts the emails for you, and they wait until you've approved them. You can see the rest on the [Claritia Forms](/products/forms) page.
+Claritia drafts the emails, and they wait until you approve them. For the language school, the first one could reach Amara while the teachers are still in class:
 
-:::window confirm
+:::email
+from: Your language school
+subject: Your Spanish trial lesson
+Hi Amara, thanks for asking about a trial lesson. You said evenings suit you, and our Spanish teachers have places on Tuesdays and Thursdays.
+You don't need a book or any preparation. Reply with the day you prefer, and we'll confirm the time tomorrow morning.
+button: See how a trial lesson works
+pop: check | Approved once by the director | It answers every new request
 :::
 
-What helps you most will depend on what you use now:
+You can see the rest on the [Claritia Forms](/products/forms) page. What helps you most depends on your current tool:
 
-- **From Google Forms:** You can [import a Google Form](/integrations/google-forms) on every plan by pasting its edit link. Your questions, options and required fields come across, and your Google Form isn't changed.
+- **From Google Forms:** You can [import a Google Form](/integrations/google-forms) on every plan from its edit link. Questions, options and required fields come across, and the original isn't changed.
 - **From Typeform:** On Growth, Claritia takes in answers from [Typeform](/integrations/typeform), so your old forms keep working while you move.
-- **In your 30-day free trial:** You get unlimited forms, 250 submissions, conditional logic, calculations and hidden fields for UTM tags (the labels in a link that name the campaign).
-- **Your brand:** You can set a custom brand on Growth, and on Pro Claritia can dress a form in your site's look.
-- **Your CRM:** From Growth, each answer can go there too.
+- **During the 30-day free trial:** You get unlimited forms, 250 submissions, conditional logic, calculations and hidden fields for UTM tags, the labels in a link that name the campaign.
+- **For your CRM:** From Growth, each answer can go there too.
+
+Custom branding starts on Growth. On Pro, Claritia can read your website and dress an imported form in the same colors, font and buttons:
 
 ![Claritia reading a website's colors, font, buttons and fields to style a form](/assets/blog/ui/ui-forms-read-from-acme-com.webp)
 
-Growth is $49 a month ($39 billed yearly), and you'll find every plan on our [pricing](/pricing) page.
+Growth costs $49 a month ($39 billed yearly) and Pro costs $149 ($119 billed yearly). The [pricing](/pricing) page lists every plan.
 
-We've got gaps too, and you should know about them first:
+Consider these gaps before you decide:
 
-- We're newer, with a smaller app marketplace and community, and no Zapier or Make apps listed yet.
-- Claritia doesn't grade quizzes for you the way Google Forms does.
-- It has no built-in meeting booking, so you'd add a scheduling tool for that.
+- Claritia is newer, with a smaller app marketplace and community, and no Zapier or Make apps listed yet.
+- It doesn't grade quizzes the way Google Forms does.
+- It has no built-in meeting booking, so you would add a scheduling tool.
+- It has no lasting free plan.
 
 :::banner drawing
-title: Four questions, and your trial lesson form is done
-text: Name, email, subject and best time. You can change any of them to suit your school.
+title: Start from a finished trial lesson form
+text: It asks for a name, an email, a subject and the best time. Change any question to suit your school.
 button: Open the trial lesson form
 link: /templates/education-trial-lesson
 show: build
@@ -306,30 +344,30 @@ show: build
 
 ### Is Typeform better than Google Forms?
 
-Typeform is better for branded forms that your customers see, thanks to its one-question layout and its logic. Google Forms is better if you want free internal forms or quizzes, or your team works in Google Sheets.
+Typeform is better for branded forms that customers see, because of its one-question layout and its logic. Google Forms is better for free internal forms, graded quizzes and teams that work in Google Sheets.
 
 ### Is Typeform worth paying for?
 
-It can be, if the form is a key part of your website and the design helps people finish. If you expect hundreds of answers a month, you'll want to price it on Plus, since Basic comes with 100.
+It can be, if the form is a key part of your website and the design helps people finish. If you expect hundreds of answers a month, budget for Plus, because Basic includes 100.
 
 ### Does Typeform have a free plan like Google Forms?
 
-Yes, but yours would be much smaller. Typeform's free plan takes 10 responses a month across all your forms, while Google Forms is free with a Google account.
+Yes, but it's much smaller. Typeform's free plan takes 10 responses a month across all your forms, while Google Forms has no monthly plan to run out of.
 
 ### Can Google Forms show one question at a time?
 
-Only with a workaround, since you won't find a layout setting for it. If you put each question in its own section, people see one per page, though it won't feel like Typeform.
+Only with a workaround, because there is no layout setting for it. Put each question in its own section and people see one per page, although it won't feel like Typeform.
 
 ### Can I move from Google Forms to a branded form builder?
 
-Yes. Claritia, for example, imports your Google Form on every plan from the form's edit link. From there you can add logic and start a follow-up email with each answer, and custom branding starts on Growth.
+Yes. Claritia, for example, imports a Google Form on every plan from the form's edit link. You can then add logic and follow-up emails, and custom branding starts on Growth.
 
 ## Get started with Claritia
 
-If you've read this far, you probably know your answer. You'd use Google Forms when the people answering already know you, and Typeform when your form has to make a good first impression.
+Use Google Forms when the people answering already know you. Use Typeform when the form has to make a good first impression and you can predict your response count.
 
-And if it's your reply afterwards that keeps slipping, you could bring one of your Google Forms into Claritia and see how the follow-up feels.
+If the reply is what keeps slipping, test that part first. Import one Google Form into Claritia, fill it in yourself, and read the email that comes back.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to import your first Google Form, free for 30 days.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, starting with a Google Form you already use.
 
-Still comparing? Our guides to [Google Forms alternatives](/blog/best-google-forms-alternatives) and [Typeform alternatives](/blog/best-typeform-alternatives) cover more tools, and one of them may suit you better than either of these. Good luck with your form, and with the irregular verbs.
+To compare more tools, read our guides to [Google Forms alternatives](/blog/best-google-forms-alternatives) and [Typeform alternatives](/blog/best-typeform-alternatives).

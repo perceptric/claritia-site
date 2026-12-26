@@ -30,7 +30,7 @@ Here's where people get confused, and it's fair enough. We found three statement
 | [Help center, "Create with Salesforce"](https://help.typeform.com/hc/en-us/articles/41820389393812-Create-with-Salesforce-FAQ) | The newer app needs a Growth Custom plan, and works with US and EU data centers |
 | [Help center, "Salesforce Classic"](https://help.typeform.com/hc/en-us/articles/360042732171-Salesforce-Classic-Installation-and-setup) | The older app needs a Business account, and isn't available if your data is stored in the EU |
 
-We read the pricing page ourselves. The help center refused our visit, so those two rows come from search results on the same day. Our own [Typeform pricing guide](/blog/typeform-pricing) from November 2026 has Salesforce under Business, which fits the older app. For a new account, we'd plan around Growth Flow and treat anything cheaper as a nice surprise.
+We read the pricing page ourselves. The help center refused our visit, so those two rows come from search results on the same day. Our [Typeform pricing guide](/blog/typeform-pricing) covers what else each plan includes. For a new account, plan around Growth Flow.
 
 ### How to ask Typeform which plan includes Salesforce
 

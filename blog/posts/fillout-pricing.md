@@ -1,64 +1,56 @@
 ---
-title: Fillout Pricing 2026: Plans, Response Limits and Costs
-description: Fillout pricing for 2026, plan by plan. See if Fillout is free, what Starter, Pro and Business cost, the response limits, add-ons and team plans.
+title: Fillout Pricing 2027: Plans, Response Limits and Costs
+description: Fillout pricing for 2027, plan by plan. See if Fillout is free, what Starter, Pro and Business cost, the response limits, add-ons and team plans.
 category: Forms
 kind: form
 date: 2026-11-19
+updated: 2026-12-26
 ---
 
-If you have several people who need to build forms, Fillout pricing works in your favor. You get unlimited teammates and forms on every plan, even the free one, so you pay for responses and features instead.
+Fillout is free for up to 1,000 responses a month. Its paid plans cost $15, $40 and $75 a month billed yearly, and every plan, including the free one, has unlimited teammates and forms.
 
-On the free plan you get 1,000 responses a month. Paid plans cost you $15, $40 or $75 a month billed yearly, and most of the jump between them is about branding, data on unfinished forms and a custom domain.
+Since you never pay per person, the price depends on responses and features. Most of the difference between plans is about branding, data on unfinished forms and a custom domain, so the plan you need often comes down to a single feature.
 
-So the plan you need often comes down to one feature. If you know which one it is, you won't have to pay for a bigger plan than you'll use.
-
-**By the end of this guide, you'll know:**
-
-- What each Fillout plan costs you, and what it adds
-- What you can do on the free plan, and where it stops
-- Which add-ons can raise your bill, and when another tool may suit you better
+This guide covers what each plan costs and adds, where the free plan stops, which add-ons raise the bill, and when another tool is the better choice.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form with conditional logic that starts a follow-up email after each answer.
 
 ## Key takeaways
 
-- Yes, [Fillout](https://www.fillout.com/) is free. You can stay on the free plan for good, with unlimited forms, unlimited seats and 1,000 responses a month.
-- Paid plans are Starter at $15 a month billed yearly ($19 monthly), Pro at $40 ($49) and Business at $75 ($89). You save 20% with yearly billing.
-- Your responses go from 1,000 a month on Free to 2,000 on Starter, 5,000 on Pro and unlimited on Business.
-- You can remove all branding from Pro. Partial submissions, drop-off rates and a custom domain start on Business. For Salesforce, you'd need the Team bundle at $250 a month billed yearly.
-- If you want forms that start your follow-up emails on their own, [Claritia](/) has email workflows on every plan, with a 30-day free trial.
+- [Fillout](https://www.fillout.com/) has a lasting free plan with unlimited forms, unlimited seats and 1,000 responses a month.
+- Paid plans are Starter at $15 a month billed yearly ($19 monthly), Pro at $40 ($49) and Business at $75 ($89).
+- Responses go from 1,000 a month on Free to 2,000 on Starter, 5,000 on Pro and unlimited on Business.
+- All branding comes off on Pro. Partial submissions, drop-off rates and a custom domain start on Business.
+- Salesforce needs the Team bundle, at $250 a month billed yearly, or Enterprise.
+- [Claritia](/), our own product, costs more for forms alone. It makes sense when you also want the follow-up emails and social posts in the same tool.
 
 ## Is Fillout free?
 
-Yes, and Fillout calls the plan free forever. You get unlimited forms, unlimited seats and 1,000 responses a month across your organization, and you don't need a card.
+Yes, and Fillout calls the plan free forever. You get unlimited forms, unlimited seats and 1,000 responses a month across your organization, with no card needed.
 
-You'll find a lot in it that other form builders charge you for:
+It includes features that many form builders charge for:
 
 - Multi-page forms, conditional logic, and calculations with scoring
 - Answer piping, which repeats an earlier answer inside a later question
 - Pre-fill and hidden fields
 - Payments, scheduling forms and PDF generation
-- Unlimited file uploads
-- Fillout Workflows, for things you'd like to happen after someone submits
+- Unlimited file uploads, up to 20 MB a file
+- Fillout Workflows, for actions that run after someone submits
 
-You get most integrations for free too. That covers Airtable, Google Sheets, Notion, HubSpot, Mailchimp and webhooks, plus CSV export and API access.
+Most integrations are free too. They cover Airtable, Google Sheets, Notion, HubSpot, Mailchimp and webhooks, plus CSV export and API access.
 
-So what's the catch? It's mostly how your form looks and how well it's protected. Your free forms:
+The limits are in how the form looks and how well it's protected. Free forms:
 
 - Carry a Fillout badge and can't show your logo
 - Have no CAPTCHA, the check that keeps bots out
 - Can't use custom endings or send people to another page after submit
 - Can't use login forms
-- Cap file uploads at 20 MB each
 
-:::figure guard
-:::
-
-If you can live with the badge, you may never need to pay at all.
+If the badge doesn't bother you and spam stays low, you may never need to pay.
 
 ## How much does Fillout cost?
 
-[Fillout](https://www.fillout.com/) costs you from $0 to $89 a month for its four main plans, and from $250 a month for the Team bundle. Each plan is one flat fee for as many of you as you like, and all the forms in your organization share its response limit.
+[Fillout](https://www.fillout.com/) costs from $0 to $89 a month for its four main plans, and from $250 a month for the Team bundle. Each plan is one flat fee for any number of people, and all the forms in your organization share its response limit.
 
 [![Fillout homepage](/assets/blog/tools/fillout.webp)](https://www.fillout.com/)
 
@@ -71,50 +63,50 @@ If you can live with the badge, you may never need to pay at all.
 | Team bundle | $300 a month | $250 a month | Unlimited users and workspaces |
 | Enterprise | Custom | Custom | Custom contract |
 
-Prices checked November 2026 on [Fillout's pricing page](https://www.fillout.com/pricing). Over a full year, here's how your two ways of paying compare:
+We read these prices on December 22, 2026, on [Fillout's pricing page](https://www.fillout.com/pricing). The Team bundle's price is from November 2026.
 
-- **Starter:** $180 billed yearly, or $228 billed monthly
-- **Pro:** $480 billed yearly, or $588 billed monthly
-- **Business:** $900 billed yearly, or $1,068 billed monthly
-- **Team bundle:** $3,000 billed yearly
+Fillout advertises 20% off for paying yearly. The real saving is 21% on Starter, 18% on Pro and 16% on Business:
 
 :::chart
-title: What a full year of Fillout costs you
+title: What a full year of Fillout costs
 series: Billed monthly | Billed yearly
 Starter: 228 | 180
 Pro: 588 | 480
 Business: 1,068 | 900
 :::
 
-For that money, you get a form builder that also does some of the work around your form. You can describe a form for its AI to build, or drag and drop the pieces yourself, then add:
+The Team bundle comes to $3,000 for a year, billed yearly.
+
+For that price, you can describe a form for the AI to build or drag and drop it yourself, then add:
 
 - Logic, file uploads, payments and signatures
 - Scheduling forms that sync with Google Calendar or Outlook
 - PDFs and workflows made from the answers
-- Login forms, so people can come back and edit what they sent you
+- Login forms, so people can come back and edit what they sent
 - A custom domain and built-in integrations
 
-You may also spot the name Zite on Fillout's site and wonder if you've clicked the wrong thing. You haven't. Zite is the platform behind Fillout, and the larger plans add its apps and databases.
+You will also see the name Zite on Fillout's site. Zite is the platform behind Fillout, and the larger plans add its apps and databases.
 
-To make the plans easier to compare, let's say you run a tutoring company with six tutors. (It's made up.) Parents tell you about their child and book a trial lesson, and about 300 of them do it in a busy month.
+To compare the plans, take an illustrative tutoring company with six tutors. Parents describe what their child needs and book a trial lesson, and about 300 of them do it in a busy month:
 
 :::form
-title: Tell us about your child
-text: Then you'll pick a time for a free trial lesson.
+title: Book a free trial lesson
+text: Tell us about your child, then choose a time.
 Your name | Grace Kim
 Email | grace@example.com
 Which grade? | 4th
 What would help most? | Reading / *Fractions* / A bit of everything
-button: Find a trial lesson
+Trial lesson | *Thursday, 4:30* / Saturday, 10:00
+button: Book the lesson
 :::
 
-A form like Grace's needs very little, so you can start at the bottom of the price list and see how far you get.
+The next sections test this form against each plan, so you can do the same with yours.
 
 ## Fillout Free plan
 
-Free suits you if you need working forms with logic, payments or booking, and you get fewer than 1,000 responses a month. It doesn't matter whether you're on your own or in a team.
+Free suits anyone who needs working forms with logic, payments or booking, and gets fewer than 1,000 responses a month. Team size doesn't matter.
 
-You get unlimited forms, questions and seats, and you can also use:
+Along with unlimited forms, questions and seats, you can use:
 
 - More than 50 field types
 - Conditional logic, calculations and hidden fields
@@ -122,103 +114,115 @@ You get unlimited forms, questions and seats, and you can also use:
 - Payments, scheduling forms and PDF generation
 - Workflows, most integrations and API access
 
-In return, you'll have a "Made with Fillout" badge on every page. You don't get CAPTCHA, premium field types, login forms, custom themes, custom endings or redirects, and your files stop at 20 MB.
+In return, every page shows a "Made with Fillout" badge. CAPTCHA, premium field types, login forms, custom themes, custom endings and redirects all need a paid plan.
 
-You could run your tutoring company on this for real. Parents can even book the trial lesson in the same form.
+The tutoring company could run on this plan from day one. Here is what it needs and what Free covers:
 
-:::stats
-title: Your tutoring company on the free plan
-6 | tutors who can log in
-300 | answers in a busy month
-1,000 | answers you're allowed
+:::board
+title: The tutoring company on Free
+columns: What it needs | On the free plan
+Logins for 6 tutors | +Included
+300 responses a month | 300 of 1000
+Trial lesson booking | +Included
+Different questions for each grade | +Included
+Its own logo on the form | -Starter or higher
+Protection from spam bots | -Starter or higher
+pop: check | The essentials are free | Only looks and spam cost money
 :::
 
-With that much room left over, you'd only pay for a feature you really want.
-
-***Pro tip:** You might like to run your real form on the free plan for a few weeks before you upgrade. You'll see how many responses you get, and whether the badge or the spam bothers you enough to pay.*
+***Pro tip:** Run your real form on the free plan for a few weeks before you upgrade. You'll see how many responses you get, and whether the badge or the spam is worth paying to remove.*
 
 ## Fillout Starter plan
 
-Starter is for you if you have a small business and you'd like your forms to look more like your own, with a bit more volume.
+Starter suits a small business that wants its own look, some spam protection and a higher limit.
 
-You'll pay $15 a month billed yearly, or $19 billed monthly. Your limit goes up to 2,000 responses a month, and you can use:
+It costs $15 a month billed yearly, or $19 billed monthly. You get 2,000 responses a month and:
 
 - All question types, including signatures
 - Custom endings, more than one ending, and a redirect after submit
 - CAPTCHA and login forms
 - Custom themes and your logo
-- Emails to the person who filled in your form
+- Emails to the person who filled in the form
 - Calendly scheduling
 
-You'll see lighter branding, though it doesn't go away. Fillout's help center says the "Made with Fillout" button still shows as light branding, and Fillout's name stays in your email notifications. You also can't use your own fonts, CSS or favicon (the small icon in a browser tab).
+Branding gets lighter and doesn't disappear. Fillout's help center says the "Made with Fillout" button still shows, and Fillout's name stays in email notifications. Your own fonts, CSS and favicon, the small icon in a browser tab, start on Pro.
 
-For your tutoring company, Starter would be worth it once spam shows up, or when you want parents to see your logo and get a confirmation email.
+If you want to email the person who filled in the form, that alone is a good reason to choose Starter. The tutoring company writes it once, and every parent gets it after booking:
 
 :::email
 from: Your tutoring company
-subject: We've got your note about fractions
-Hi Grace, thanks for telling us about your 4th grader.
-Fractions trip up a lot of kids, so you're in good hands. You'll hear from one of our tutors before the trial lesson.
+subject: Your trial lesson is on Thursday at 4:30
+Hi Grace, thank you for telling us about your 4th grader.
+The trial lesson takes 30 minutes. Please bring one recent fractions worksheet, so the tutor can see where to start.
+pop: mail | Sent after every booking | Needs Starter or higher
 :::
-
-An email like that takes you a few minutes to write once, and every parent after Grace gets it too.
 
 ## Fillout Pro plan
 
-Pro is for you if you want forms with no Fillout name on them at all.
+Pro suits a business that wants no trace of Fillout on its forms or emails.
 
-You'll pay $40 a month billed yearly, or $49 billed monthly. That gets you 5,000 responses a month and:
+It costs $40 a month billed yearly, or $49 billed monthly. You get 5,000 responses a month and:
 
 - Removal of all branding, including on scheduling emails and calendar events
-- White-label emails, which means they carry no Fillout name
+- White-label emails, which carry no Fillout name
 - Custom share links and link previews
 - Custom fonts, favicon and CSS
-- A setting to prevent duplicate submissions
+- A setting that prevents duplicate submissions
+
+This is what a parent would notice after the upgrade:
 
 :::compare
-left: Your form on Starter
-right: Your form on Pro
+left: The form on Starter
+right: The form on Pro
 A light "Made with Fillout" button | No Fillout button
-Fillout's name in your email notifications | Emails without Fillout's name
+Fillout's name in email notifications | Emails without Fillout's name
 The fonts and favicon you're given | Your own fonts and favicon
+A standard link preview | A preview you design
 :::
 
-You might assume Pro also shows you how your form is doing. It's an easy mistake to make, but you'll have to wait for Business to get these:
+Pro doesn't tell you how the form performs. These features wait for Business:
 
 - Partial submissions and drop-off rates
 - Form analytics and Meta Pixel
 - A custom domain
 
-So Pro is the right step when your forms need to look like yours. If you're really after more finished forms, the features that help you are one plan up.
+Choose Pro for the look of your forms. If you want more people to finish them, go to Business.
 
 ## Fillout Business plan
 
-Business is made for you if you run lead forms with real traffic. This is where you find out who started your form and gave up.
+Business suits a company that runs lead forms with steady traffic and wants to know who started a form and left.
 
-You'll pay $75 a month billed yearly, or $89 billed monthly. Your responses are unlimited under Fillout's fair use policy, and you get:
+It costs $75 a month billed yearly, or $89 billed monthly. Responses are unlimited under Fillout's fair use policy, and you get:
 
 - Partial submissions, so you can read answers from people who left early
 - Drop-off rates, form analytics and conversion tracking
-- Meta Pixel, for measuring your Facebook and Instagram ads
+- Meta Pixel, for measuring Facebook and Instagram ads
 - A custom domain
 - Custom code and HTML blocks
-- Pre-fetching, which pulls data into your form before someone fills it in
+- Pre-fetching, which pulls data into the form before someone fills it in
 - Files of 1 GB or more, and priority support
 
-:::figure pages
-title: Which page loses people?
-If you see parents leaving on page two, you know where to look first.
+Drop-off rates tell you which part of the form to fix. Suppose the tutoring company starts running ads and adds a page about prices. In one month, 400 parents start the form and 300 finish:
+
+:::board
+title: Where parents leave the form
+columns: Page | Reached it | Left here
+Your child | 400 of 400 | 20
+Subject and grade | 380 of 400 | 12
+Prices | 368 of 400 | -60
+Pick a time | 308 of 400 | 8
+pop: chart | 60 of 100 leave at the prices | Fix this page first
 :::
 
-A few things are still held back for the Team bundle and Enterprise: Salesforce, granular permissions and two-factor sign-in that you can require for every user.
+If each visit comes from an ad, recovering some of those 60 parents can cover the plan. Without paid traffic, the same company has little reason to leave Free or Starter.
 
-If you started paying for ads for your tutoring company, this is the plan that would show you whether parents quit at the question about price or the one about schedule.
+Salesforce, granular permissions and required two-factor sign-in are still held back for the Team bundle and Enterprise.
 
 ## Fillout Team bundle and Enterprise plan
 
-These two are for you if you're in a bigger team, or if you need Salesforce.
+These two plans suit larger teams and anyone who needs Salesforce. We read their details in November 2026.
 
-**The Team bundle** costs you $250 a month billed yearly, or $3,000 a year. It's an all-in-one plan for forms, apps and databases built on Zite, and it's where you get the Salesforce integration. Fillout lists:
+**The Team bundle** costs $250 a month billed yearly, or $3,000 a year. It covers forms, apps and databases built on Zite, and it's the lowest plan with the Salesforce integration. Fillout lists:
 
 - More than 800 credits a month
 - Unlimited users and workspaces
@@ -227,134 +231,146 @@ These two are for you if you're in a bigger team, or if you need Salesforce.
 - Roles, granular permissions and required two-factor sign-in
 - Unlimited brand kits
 
-**Enterprise** has a custom price that you'd get from Fillout's sales team. It's built for you if your company has stricter rules about security and data:
+**Enterprise** has a custom price from Fillout's sales team. It is built for companies with stricter rules about security and data:
 
 - Single sign-on (SSO) and audit logs
 - Unlimited workflow runs and revision history
 - Dedicated support, custom agreements and SLAs
 - The option to store files only in your own storage
 
-If you only need forms, neither is likely to be worth the jump for you unless Salesforce is a must.
+If you only need forms, stay on the four main plans unless Salesforce is a must.
 
 ## What the Fillout free plan doesn't include
 
-What you're missing is mostly polish, plus data on who didn't finish. Here's where you'd get each piece:
+The free plan leaves out polish, protection and data on who didn't finish. This is where each missing piece starts:
 
-- **Your own brand.** Your free forms show a Fillout badge. You get lighter branding on Starter, and none on Pro.
-- **Spam protection.** You get CAPTCHA from Starter.
-- **Custom endings and redirects.** You'll need Starter to send people to your own thank-you page.
-- **Login forms and signatures.** You can use both from Starter.
-- **Partial submissions, drop-off rates and Meta Pixel.** You need Business for all three.
-- **A custom domain.** You need Business to host forms on your own URL.
-- **Salesforce.** You won't find it on any of the four main plans. You'd need the Team bundle or Enterprise.
+| What you're missing | First plan that has it |
+|---|---|
+| CAPTCHA | Starter |
+| Custom endings and redirects | Starter |
+| Login forms and signatures | Starter |
+| Your logo and lighter branding | Starter |
+| No Fillout branding at all | Pro |
+| Partial submissions, drop-off rates and Meta Pixel | Business |
+| A custom domain | Business |
+| Salesforce | Team bundle |
 
-Did you notice how much of that starts on Starter? For $15 a month billed yearly, you may be able to fix everything on the list that a visitor would see, apart from the last bit of branding.
+Starter fixes most of what a visitor would see for $15 a month billed yearly. Only the last of the branding and the custom domain cost more.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to have a confirmation email go out after every answer, from the same place as your form.
 
 ## Hidden costs of Fillout
 
-Your plan's price is most of what you'll pay. These are the things that can still change it for you.
+The plan price is most of what you pay. These four things can change it.
 
 ### 1. Going over your response limit too often
 
-Your forms keep collecting responses when you pass the limit, which is kinder to you than tools that switch the form off. Fillout only gets firmer if it keeps happening.
+Your forms keep collecting responses after you pass the limit, so a busy week doesn't cost you leads. Fillout acts only when it keeps happening:
 
 :::steps
 title: What happens when you go over
-form | You pass your limit | Your forms keep taking answers
+form | You pass your limit | Forms keep taking answers
 mail | It happens often | Fillout asks you to upgrade
-lock | You carry on anyway | It may limit or suspend some features
-cal | The 1st comes round | Your count starts again
+lock | You stay on the same plan | Some features may be limited
+cal | The 1st of the month | The count starts again
 :::
 
-It helps to know what counts toward your limit:
+The reset happens on the 1st in UTC time, even if your billing date is different. Not everything counts toward the limit, which matters when you test a form:
 
-- **Counts:** Every real response, and any test you submit through the live link
-- **Doesn't count:** Tests in preview mode, and partial submissions
-
-Your count resets on the 1st of each month in UTC time, even if your billing date is different.
-
-***Pro tip:** You can do your testing in preview mode. That lets you fill in your form as often as you like without using up any responses.*
+:::board
+title: What uses up a response
+columns: What happened | Where | Counts?
+Grace books a lesson | Live form | -Yes
+You send a test | Live form | -Yes
+You send a test | Preview mode | +No
+A parent leaves on page 3 | Live form | +No
+pop: check | Test in preview mode | It never uses a response
+:::
 
 ### 2. The Conversion Kit add-on
 
-The Conversion Kit costs you $100 a month, and you can only add it to the Business plan. With Business billed yearly, your total comes to $175 a month. For that you get:
+The Conversion Kit cost $100 a month in November 2026, and you can only add it to Business. With Business billed yearly, the total is $175 a month. It includes:
 
 - Form abandonment recovery and drop-off alerts
 - Lead enrichment for 300 leads a month, which adds details about who they are
 - Email validation and address autocomplete
 - Lead routing by company data
 
-It's built for you if you sell to other businesses. At your tutoring company, you'd be writing to parents, so company data wouldn't tell you much.
+The kit is built for companies that sell to other businesses. The tutoring company writes to parents, so company data wouldn't help it.
 
 ### 3. The jump to get Salesforce
 
-Business is $75 a month and the Team bundle is $250, both billed yearly. Moving up is the only way for you to get Salesforce without talking to sales, so it effectively costs you $175 a month more.
+Business is $75 a month and the Team bundle is $250, both billed yearly. Moving from one to the other for Salesforce costs $175 a month more, or $2,100 a year:
 
 :::chart
-title: The biggest steps up, each month
+title: The biggest steps up, a month, billed yearly
 Business: 75
 Business and the Conversion Kit: 175
 Team bundle, with Salesforce: 250
 :::
 
-If you were only after one of those extras, that's a lot to pay for it, so you'll want to be sure you'd use it every week.
+Before you pay that, check whether you'd use the connection every week. A CSV export is on every plan, and it may be enough for a few leads.
 
 ### 4. Paying month to month
 
-If you pay monthly, you'll add $4 a month on Starter, $9 on Pro and $14 on Business. That's a fair price for flexibility if you only need the plan for a short time, since Fillout says you can cancel whenever you want.
+Monthly billing adds $4 a month on Starter, $9 on Pro and $14 on Business. That is a fair price for flexibility on a short project, since Fillout lets you cancel at any time.
 
-You can also get a discount if you're a nonprofit, a student, a startup or a school. You have to apply for it, so it's worth asking before you pay full price.
+Nonprofits, students and schools can apply for a discount. Ask before you pay full price.
 
 ## Is Fillout worth it?
 
-If you're a small team, most likely yes. The free plan covers more than most form builders' free plans, and all of you can work on forms without raising your bill.
+For most small teams, yes. The free plan covers more than most form builders' free plans, and adding people never raises the bill.
 
-:::photo full-notebook
-note: pen | 4th grade, fractions | Trial lesson on Thursday
-:::
+Choose by the one thing you can't do without:
 
-Your best plan depends on the one thing you can't do without:
+- **Working forms, and the badge is fine:** Free, with 1,000 responses a month
+- **Spam protection, your logo and custom endings:** Starter, at $15 billed yearly
+- **No Fillout name anywhere:** Pro, at $40 billed yearly
+- **Partial submissions, drop-off data and your own domain:** Business, at $75 billed yearly
 
-- **You need working forms and don't mind a badge:** Free, with 1,000 responses a month
-- **You want spam protection, your logo and custom endings:** Starter, at $15 billed yearly
-- **You want the Fillout name gone completely:** Pro, at $40 billed yearly
-- **You run lead forms and need partial submissions, drop-off data and your own domain:** Business, at $75 billed yearly
+Add the Conversion Kit only if you would use enrichment and abandonment recovery, since it more than doubles the price of Business.
 
-You'll only want the Conversion Kit if you'd use enrichment and abandonment recovery, since it more than doubles your price for Business.
+**Look elsewhere if** you need Salesforce on a budget. At $250 a month billed yearly, the Team bundle is a high price for one integration.
 
-Fillout is a weaker fit if you need Salesforce on a budget, because you'd be paying $250 a month billed yearly for the Team bundle.
+For the tutoring company, Free is enough to launch, and Starter is worth $15 a month once it wants its logo and a confirmation email.
 
 ## The best Fillout alternatives
 
-If Fillout's plans don't fit you, we have two lists that can help. You'll find paid and free options in [the best Typeform alternatives](/blog/best-typeform-alternatives), and tools that cost you nothing in [the best free form builders](/blog/best-free-form-builder).
+If Fillout's plans don't fit, start with one of our two lists. [The best Typeform alternatives](/blog/best-typeform-alternatives) covers paid and free options, and [the best free form builders](/blog/best-free-form-builder) covers tools that cost nothing.
 
-[Claritia](/), which is ours, is worth a look if the emails after your form matter to you as much as the form. You describe what you need in a sentence, and it builds the form and drafts the follow-up emails for you to approve. From Growth, it can also send each lead to your CRM.
+[Claritia](/) is our own product, so weigh this part with that in mind. It suits teams that care as much about the emails after the form as the form itself. You describe what you need in a sentence, and it builds the form and drafts the follow-up emails for you to approve. From Growth, it can also send each lead to your CRM.
 
-:::window form
-:::
+![Claritia building a sign-up form from a one-sentence request, then adding a phone number field](/assets/blog/ui/ui-forms-build.webp)
 
-Your price goes up with the number of emails you send:
+For forms alone, Fillout costs less at every size. These are the prices billed yearly:
+
+| Responses a month | Fillout | Claritia |
+|---|---|---|
+| Up to 1,000 | Free | Growth, $39 a month |
+| Up to 2,000 | Starter, $15 a month | Growth, $39 a month |
+| Up to 5,000 | Pro, $40 a month | Pro, $119 a month |
+| Up to 10,000 | Business, $75 a month | Pro, $119 a month |
+
+Claritia's price also covers email campaigns, automated follow-ups and social posts, so compare it with what you pay for all of those tools together. It goes up with the number of emails you send:
 
 - **Free trial:** $0 for 30 days, no card needed. You get 1,000 emails, 250 form submissions and 100 AI credits.
-- **Growth ($49 a month, $39 billed yearly):** 10,000 emails, 2,000 submissions and 1,000 AI credits each month. This is where you get HubSpot and other CRMs, e-signatures and Stripe payments.
-- **Pro ($149 a month, $119 billed yearly):** 50,000 emails, 10,000 submissions and 5,000 AI credits each month. Partial answers, a custom tracking domain and inbox health come in here, and your follow-ups go out from your own domain.
+- **Growth ($49 a month, $39 billed yearly):** 10,000 emails, 2,000 submissions and 1,000 AI credits each month. It's the first plan with HubSpot and other CRMs, e-signatures and Stripe payments.
+- **Pro ($149 a month, $119 billed yearly):** 50,000 emails, 10,000 submissions and 5,000 AI credits each month, plus partial answers, a custom tracking domain, inbox health and follow-ups from your own domain.
 - **Scale ($399 a month, $319 billed yearly):** 200,000 emails, 15,000 AI credits and unlimited submissions each month, with Salesforce and your own domain for forms.
-- **Enterprise:** Custom volume and a named account manager.
+- **Enterprise:** custom volume and a named account manager.
 
-You also get social posts and unlimited teammates on all of them, and on paid plans you can add 10,000 emails for $10 a month.
+Teammates are unlimited on all of them. On paid plans, another 10,000 emails cost $10 a month.
 
-Fillout still has the edge for you in some areas:
+**Fillout is the better choice for:**
 
-- **A lasting free plan:** You get 1,000 responses a month for good. With Claritia, you get a 30-day trial with 250 submissions.
-- **Booking:** Fillout has scheduling forms. Claritia has no built-in meeting booking, so you'd use a scheduling tool next to it.
-- **App marketplace:** Claritia is a newer tool with a smaller one, and its Zapier and Make apps aren't listed yet.
+- **A lasting free plan:** Fillout gives you 1,000 responses a month for good. Claritia has a 30-day trial with 250 submissions.
+- **Booking:** Fillout has scheduling forms. Claritia has no built-in meeting booking, so you'd add a scheduling tool.
+- **Apps:** Claritia is newer, its marketplace is smaller, and its Zapier and Make apps aren't listed yet.
 
-With your tutoring company, for example, you'd probably stay with Fillout for the booking. (We'd understand.) If you want to compare the rest, you can see [Claritia's form features](/products/forms).
+The tutoring company should stay with Fillout, because every request ends in a booking. If your forms lead to emails instead, look through [Claritia's form features](/products/forms).
 
 :::banner picture
-title: Want to see where a new student is starting from?
+title: Do you want to test new students before the first lesson?
 text: This short quiz scores itself, and you can swap in your own questions.
 button: Open the knowledge check
 link: /templates/education-knowledge-check
@@ -365,34 +381,34 @@ show: /assets/blog/ui/tpl-education-knowledge-check-cover.webp
 
 ### Does Fillout have a free plan?
 
-Yes, and you can use it for as long as you like. You get unlimited forms, unlimited seats and 1,000 responses a month, along with logic, payments, scheduling forms and most integrations.
+Yes, with no end date. It includes unlimited forms, unlimited seats and 1,000 responses a month, along with logic, payments, scheduling forms and most integrations.
 
 ### How much does Fillout cost per month?
 
-If you pay monthly, Starter is $19, Pro is $49 and Business is $89. With yearly billing, you'd pay $15, $40 and $75 a month. The Team bundle is $250 a month billed yearly.
+Billed monthly, Starter is $19, Pro is $49 and Business is $89. Billed yearly, they cost $15, $40 and $75 a month. The Team bundle is $250 a month billed yearly.
 
 ### Does Fillout charge per user?
 
-No. You get unlimited seats on every Fillout plan, including Free. You pay one flat fee for your plan, and your forms share its response limit.
+No. Every plan has unlimited seats, including Free. You pay one flat fee, and your forms share the plan's response limit.
 
 ### What happens if you go over your Fillout response limit?
 
-Your forms keep taking responses. Fillout asks you to upgrade if it happens often, and it may limit some features if you carry on. Your count starts again on the 1st of each month.
+Your forms keep taking responses. Fillout asks you to upgrade if it happens often, and it may limit some features if you don't. The count starts again on the 1st of each month.
 
 ### Which Fillout plan removes the branding?
 
-You can remove all Fillout branding on Pro and every plan above it. Starter keeps light branding, and Free shows the full badge.
+Pro and every plan above it. Starter keeps light branding, and Free shows the full badge.
 
 ### Does Fillout integrate with Salesforce?
 
-Yes, but you'll only get it on the Team bundle and Enterprise. HubSpot, Airtable, Google Sheets, Notion and most other integrations are on the free plan.
+Yes, on the Team bundle and Enterprise. HubSpot, Airtable, Google Sheets, Notion and most other integrations are on the free plan.
 
 ## Get started with Claritia
 
-You can happily start on Fillout's free plan, and hold off on paying until you can name the feature you're missing.
+Start on Fillout's free plan if forms are all you need, and pay once you can name the feature you're missing.
 
-If that feature is a follow-up email that goes out after each answer, you'll have it in Claritia from the first day of your trial. You can describe your form to the AI form builder, or start from one of 1,000 templates.
+If that feature is a follow-up email after each answer, compare Starter with a Claritia trial, where it works from the first day. Describe your form to the AI form builder, or start from one of 1,000 templates.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form and set up the email that follows it, with 30 days to test both.
 
-If you'd rather look around first, you're welcome to browse our [form templates](/templates) or compare plans on the [pricing page](/pricing). Either way, we hope your next form is an easy one.
+You can also browse our [form templates](/templates) or compare plans on the [pricing page](/pricing).

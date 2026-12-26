@@ -1,221 +1,230 @@
 ---
-title: What Is a Multi-Step Form? How It Works and 6 Examples (2026)
-seo_title: What Is a Multi-Step Form? 6 Examples (2026)
+title: What Is a Multi-Step Form? How It Works and 6 Examples (2027)
+seo_title: What Is a Multi-Step Form? 6 Examples (2027)
 description: What is a multi-step form? Learn when it beats a single page, how to split questions into steps, use progress bars and skips, plus 6 multi-step form examples.
 category: Forms
 kind: form
 date: 2026-11-19
+updated: 2026-12-26
 ---
 
-If you have a long form that people keep giving up on, you could try showing it a page at a time before you cut any questions.
+A multi-step form is a form split into several short pages, with a **Next** button between them. It can ask the same questions as a single long page, but people see only a few at a time and skip the pages that don't apply to them.
 
-That's what a multi-step form does for you. It asks the same things in small groups, with a **Next** button between them. People start with something easy, see how far they've come, and skip whatever doesn't apply to them.
+If people keep giving up on your long form, try splitting it before you cut any questions. Seeing twenty fields at once can put people off before they read the first one.
 
-You've almost certainly met the other version. You open a form, see twenty fields stacked down the page, think "I'll do this later", and never come back. The multi-step version can hold the same twenty questions and still feel much shorter to you.
-
-**By the end of this guide, you'll know:**
-
-- When a multi-step form is worth it, and when you're better off with one page
-- How to split your questions into steps, with a progress bar and page skips
-- What six real multi-step forms ask, page by page
+This guide explains when a multi-step form is worth it, how to split your questions, how to use progress bars and page skips, and what six real multi-step forms ask, page by page.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to split your long form into short pages, with a progress bar and page skips.
 
 ## Key takeaways
 
-- A multi-step form splits your form into short pages, with a **Next** button between them and a progress bar at the top.
-- It works best when you need more than a handful of answers, or when different people need different questions from you.
-- It helps to start with easy questions, keep each step on one topic, and let people skip steps that don't apply to them.
-- When you save partial answers, you can see where people stop, so you can improve that step and follow up with the people who left.
-- [Claritia](/), [Typeform](https://www.typeform.com/), [Fillout](https://www.fillout.com/), [Tally](https://tally.so/) and [Gravity Forms](https://www.gravityforms.com/) all handle multi-step forms well.
+- Use a multi-step form when you need more than six or seven answers, or when different people need different questions. Keep short forms on one page.
+- Start with easy questions, keep each page on one topic, and leave file uploads and long answers for the end.
+- Skip rules shorten a form the most, because nobody reads a page that doesn't apply to them.
+- Partial answers show you where people stop, so you can fix that page and follow up with the people who left.
+- [Claritia](/), [Typeform](https://www.typeform.com/), [Fillout](https://www.fillout.com/), [Tally](https://tally.so/) and [Gravity Forms](https://www.gravityforms.com/) all handle multi-step forms well. They differ in which plan saves partial answers.
 
 ## What is a multi-step form?
 
-A multi-step form is a form split into several short pages. You answer one group of questions, select **Next**, and move on to the next group.
+A multi-step form shows one group of questions at a time. You answer the group, select **Next**, and move on. Most have three parts:
 
-Most of the ones you'll meet share three parts:
+- **Pages:** each one holds a few questions on the same topic.
+- **A progress bar:** it shows how far you've come and how much is left.
+- **Logic:** it skips pages that don't apply, based on earlier answers.
 
-- **Pages:** Each one holds a few questions on the same topic.
-- **A progress bar:** It shows you how far you've come and how much is left.
-- **Logic:** It skips pages that don't apply to you, based on your earlier answers.
+It's also called a multi-page form, a step form or a wizard. A close relative shows a single question on each screen, the style [Typeform](https://www.typeform.com/) is known for.
 
-:::figure pages
+We'll follow one example through this guide, and its details and numbers are illustrative. You run a four-person tax office, and every new client gets the same intake form each January. It has 32 questions, and on one long page it looks like an afternoon's work. Split by topic, it becomes seven pages, and two of them appear only for some clients:
+
+:::board
+title: A 32-question intake form in seven pages
+columns: Page | Questions | Who sees it
+About you | 7 | +Everyone
+Dependents | 4 | ~With dependents
+Income | 4 | +Everyone
+Deductions | 4 | +Everyone
+Business income | 6 | ~Self-employed
+Uploads | 4 | +Everyone
+Review and sign | 3 | +Everyone
+pop: flow | Two pages are optional | An earlier answer decides
 :::
-
-You might also hear it called a multi-page form, a step form or a wizard. A close cousin shows you just one question per screen, which is the style [Typeform](https://www.typeform.com/) is known for.
-
-Let's give it a real job. Say you run a four-person tax office, and you send every new client the same intake form each January. (Your office is made up, but if you've ever filed taxes, you know the form.) It has 32 questions, and on one long page it looks like an afternoon's work.
-
-Now meet Leo, a self-employed electrician with no kids. He needs only some of your questions. A multi-step form can work that out from his answers and leave the rest out.
 
 ## When to use a multi-step form
 
-It's usually the better choice when your form is long, or when people need different questions.
+Use one when the form is long, or when people need different questions. These are the signs:
 
-If you're on the fence, these are the signs to look for:
+- **You need more than six or seven answers.** Intake forms, applications and quote requests feel lighter in small groups.
+- **Different people need different questions.** Someone with a family law case and someone with a workplace issue should each see only their own details page.
+- **You want an easy start.** One or two simple choices on the first page get people going before they hesitate.
+- **The form ends with a result.** A price or a score makes a satisfying last step.
 
-- **You need more than six or seven answers.** Intake forms, applications and quote requests feel much lighter in small groups.
-- **Different people need different questions from you.** Someone with a family law case and someone with a workplace issue need different details pages, so each person sees only what fits.
-- **You want to start with something easy.** A first step with one or two simple choices gets people going before they've had time to hesitate.
-- **Your form ends with a result.** A price, a score or a booked meeting makes a satisfying last step.
+Keep a newsletter sign-up, an RSVP or a three-field contact form on one page. Splitting those adds a click and gives people nothing in return.
 
-A single page is still the better fit when you only need something short, such as:
+Your tax office has four forms, and only two of them need steps:
 
-- A newsletter signup
-- A contact form with three fields
-- An RSVP
-
-If you add a **Next** button to those, you give people one more click and nothing in return. At your tax office, you'd keep the "Ask us a question" form on one page and split only the intake.
-
-:::photo full-notebook
-note: form | 32 questions, one page | Leo has decided to do it tomorrow
+:::board
+title: Which forms to split
+columns: Form | Questions | Layout
+New client intake | 32 | +Several pages
+Fee quote request | 8 | +Several pages
+Ask us a question | 3 | One page
+Newsletter sign-up | 1 | One page
 :::
 
 ## How does a multi-step form work?
 
-Five things happen between the first page and the last. It's easiest to picture them if you're the visitor for a minute:
+Five things happen from the first page to the last:
 
-1. **You see step one.** It usually holds a few easy questions or a single choice.
-2. **You select Next.** The form checks your answers on that page before moving on, so any mistakes get fixed right away.
-3. **Logic picks your next page.** Based on your answers so far, the form shows the right page next, or jumps past pages that don't apply.
-4. **The progress bar moves forward.** That way, you always know how much is left.
-5. **The last step sends the form.** Then you see a thank-you screen, a result, or a calendar to book a call.
+1. **The visitor sees page one.** It holds a few easy questions or a single choice.
+2. **They select Next.** The form checks the answers on that page before it moves on.
+3. **Logic picks the next page.** Based on the answers so far, the form shows the right page or jumps past the ones that don't apply.
+4. **The progress bar moves forward.** The visitor always knows how much is left.
+5. **The last page sends the form.** A thank-you screen, a result or a link to book a call follows.
 
-Step 2 saves a lot of frustration. On a long single page, you often find out about a typo in your phone number only after you press the button at the bottom, and then you have to hunt for the red text.
+The check in step 2 saves frustration. On a long single page, people often learn about a typo only after they press the button at the bottom, and then they have to search for it.
 
-Here's what Leo gets as his first page, once your intake form has steps:
+One of your new clients is Leo, a self-employed electrician with no children. This is his first page:
 
 :::form
-title: Let's get your taxes started
-text: Step 1 of 7. Last year's return will help later on.
-Full name | Leo Marsh
+title: About you
+text: About 10 minutes. Have last year's return nearby.
+Name | Leo Marsh
 Email | leo@example.com
 Phone | 555 0117
 Filing status | *Single* / Married / Head of household
+Do you have dependents? | Yes / *No*
 button: Next
+pop: flow | One answer skips a page | No dependents, so Income is next
 :::
 
 ## How to split questions into steps in a multi-step form
 
-You can start with every question on its own line, then group the ones people would think about together. Those groups become your pages.
-
-(Sticky notes are good for this, if you still have some in a drawer.) These five habits help you put your pages in a good order.
+Write every question on its own line, then group the ones people would think about together. Each group becomes a page. These five habits put the pages in a good order.
 
 ### 1. Open with a question people can tap
 
-A simple choice works well first, like what someone needs from you or how big their team is. Tapping a button feels easier than typing a name and email, so people get started without a second thought.
+Start with a simple choice, such as what someone needs or how big their team is. Tapping a button takes less effort than typing a name and email, so people get started without a second thought.
 
 ### 2. Keep each step on one topic
 
-A page feels focused when its questions belong together. You'll probably end up with groups like these:
+A page feels focused when its questions belong together: contact details, the project, the budget, the timeline. If a page title needs the word "and", as in "Your budget and your address", you probably have two pages.
 
-- Contact details
-- The project
-- The budget
-- The timeline
-
-If your page title needs the word "and", such as "Your budget and your address", you've probably got two pages.
+Give each page a title that says what it covers, such as "Your income". It tells people why you're asking and gives the progress bar meaning.
 
 ### 3. Aim for three to five questions a page
 
-That's short enough for people to take in at a glance. If you have to scroll a page on your phone, it's usually a sign to split it.
+That's short enough to take in at a glance. A page of familiar details, such as name, email and phone, can hold a few more. Open each page on your phone, and split any page that needs a lot of scrolling.
 
 ### 4. Think about where contact details go
 
-It depends on how sure the person is that they'll finish:
+The right place depends on how sure the person is that they'll finish:
 
-- **On your lead forms,** name and email often work better on a later step, after people have already put in a little time.
-- **On your intake forms,** they can go first, since the person already plans to finish.
+- **On a lead form,** name and email often work better on a later page, after people have put in a little time.
+- **On an intake form,** they can go first, because the person already plans to finish.
 
-Leo has already hired your tax office, so asking for his name on page one won't put him off.
+Leo has already hired you, so asking for his name on page one won't put him off. Someone who only wants a fee quote is less committed.
 
 ### 5. Save the harder questions for the end
 
-Long written answers and file uploads take more effort. They fit best near the end, when people have already done most of the work and want to finish.
+Long written answers and file uploads take more effort. People are more willing to do them once most of the form is behind them. If you need documents, say so on the first page, so people have them ready.
 
-If you'll need documents, it's kind to mention it on the first page. Leo can have last year's return ready before he gets there.
+Together, the five habits give your 8-question fee quote form this order:
 
-:::figure build
-title: Your first version won't be your last
-You can move a question from one page to another in a second, so there's no need to get the order right on the first try.
+:::steps
+title: Page order for the fee quote form
+check | What do you need? | 1 question, answered with a tap
+list | Your situation | 3 questions on income and family
+cal | Timing | 2 questions, including the deadline
+mail | Where to send the quote | 2 questions, name and email
 :::
-
-Once you have your pages, you'll want to name them.
-
-***Pro tip:** A title on each page can say what it's about, like "Your income" or "Your home". It tells people why you're asking, and it makes the progress bar mean something.*
 
 ## Why use a progress bar in a multi-step form?
 
-You'd use one because people are more patient when they can see the end. Without it, you could be on page three and have no idea if there are two pages left or ten.
+People are more patient when they can see the end. Without a progress bar, someone on page three can't tell whether two pages are left or ten.
 
-A progress bar answers the questions you'd be asking yourself as you go:
+The bar has to be accurate. When logic skips a page, the bar should jump ahead too, so people see they're closer to the finish. Leo's does, because he has no dependents:
 
-- How much of this is left?
-- Can I finish before my next meeting?
-- Is it worth carrying on?
+:::board
+title: Leo's progress through the intake form
+columns: Page Leo sees | Progress
+About you | 1 of 7
+Income | 3 of 7
+Deductions | 4 of 7
+Business income | 5 of 7
+Uploads | 6 of 7
+Review and sign | 7 of 7
+pop: bolt | Straight from 1 to 3 | The dependents page is skipped
+:::
 
-Your bar has to be accurate, though. If logic skips a few pages, it should jump ahead too, so people can see they're closer to the finish. For a very long form, you may find a step count like "Step 2 of 5" clearer than a bar.
+For a very long form, a step count such as "Step 2 of 5" can be clearer than a bar alone.
 
-In Claritia, you get a progress bar with multi-page forms on every plan, including the free trial.
+In Claritia, multi-page forms come with a progress bar on every plan, including the free trial.
 
 ## How to skip steps in a multi-step form
 
-You add a skip rule, which reads an answer and jumps past the pages that don't fit. Skips are what make your long form feel short, because nobody has to read a page just to leave it blank.
+Add a skip rule, which reads an answer and jumps past the pages that don't fit. In an onboarding survey, for example, someone who plans to set up your tool on their own can skip the page about a setup call.
 
-Two common examples:
+Your intake form needs two rules, one for dependents and one for self-employment. Together they give you four versions of the form without building four forms. The counts are the most each client could be asked:
 
-- Someone with no dependents never sees the dependents page.
-- Someone who plans to set up your tool on their own skips the page for booking a setup call.
-
-At your tax office, Leo answers "No" to dependents and moves on. He does have self-employment income, so he gets the business page that a client with one salary would never see.
-
-:::steps
-title: Leo's way through your intake form
-form | Leo gives his details | The same first page as everyone
-down | "Any dependents?" No | He goes straight past that page
-page | "Self-employed?" Yes | The business page opens for him
-up | He adds last year's return | You told him to have it ready
-pen | He signs, and he's done | With no empty boxes on the way
+:::board
+title: What two skip rules do for each client
+columns: Client | Dependents | Business | Questions
+One salary, no children | Skipped | Skipped | 22
+Leo, self-employed | Skipped | +Shown | 28
+One salary, two children | +Shown | Skipped | 26
+Self-employed, one child | +Shown | +Shown | 32
+pop: check | Four paths to test | One test answer for each
 :::
 
-It's best to keep your rules simple and try each path yourself before you share the form. That way, you'll catch any rule that sends someone to the wrong page.
+The dependents page holds 4 questions and the business page holds 6, so a client who needs neither answers 10 fewer.
 
-If you'd like to compare what different tools can do here, we have a guide to [form builders with conditional logic](/blog/best-form-builder-with-conditional-logic).
+Keep the rules simple, and test each path before you share the form. Our guide to [form builders with conditional logic](/blog/best-form-builder-with-conditional-logic) compares what different tools can do.
 
-***Pro tip:** Before you build the rules, you can draw your pages as boxes on paper and connect them with arrows. If two arrows leave a box, you need a rule there, and a box with no arrow in means nobody will ever see that page.*
+***Pro tip:** Before you build the rules, draw the pages as boxes and connect them with arrows. Two arrows leaving a box means you need a rule there. A box with no arrow going in is a page nobody will see.*
 
 ## How to save partial answers in a multi-step form
 
-You turn on partial answers in your form builder, if your plan includes them. Some people will leave partway through, however good your form is, and this saves what they typed.
+Turn on partial answers in your form builder, if your plan includes them. Some people leave partway through any form, and this saves what they typed. It helps you in two ways:
 
-It helps you in two ways:
+- **You can fix the form.** You see which page loses the most people.
+- **You can follow up.** If the person already gave an email address, you can offer help.
 
-- **You can fix the form.** You see which step loses the most people. If half your clients stop at the uploads page, that's the one to work on.
-- **You can follow up.** On a lead form, you may already have an email address, so you can offer help.
+Suppose 40 clients start the intake form in January. The page-by-page count shows you where to look first. The two optional pages are left out, because nobody stopped on them:
 
-It's only fair to tell people, so you'll want a short note near your form saying that you save unfinished answers. It's also a good idea to follow up only when your privacy policy allows it.
+:::board
+title: Where 40 clients stopped
+columns: Page | Reached it | Left here
+About you | 40 of 40 | 1
+Income | 39 of 40 | 2
+Deductions | 37 of 40 | 1
+Uploads | 36 of 40 | -16
+Review and sign | 20 of 40 | 0
+pop: flag | Fix the uploads page first | 16 of the 20 who left stopped here
+:::
 
-If you do write to someone, it can be a very gentle email. Suppose another client, Amara, stopped at the uploads page on a Sunday evening:
+Nearly half of the people who reach the uploads page stop there, most likely because they don't have their documents at hand. You can make the uploads optional, or let people come back to them later.
+
+You can also write to the people who stopped. Add a short note near the form that says you save unfinished answers, and follow up only when your privacy policy allows it. Amara stopped at the uploads page on Sunday evening, and this is what she could receive:
 
 :::email
 from: Your tax office
-subject: You're nearly there, and there's no rush
-Hi Amara, you got as far as the uploads page on Sunday, so the long part is behind you.
-If last year's return is hiding in a drawer somewhere, that's fine. You can send what you have, and we'll find the rest together.
+subject: Your tax intake form is nearly done
+Hi Amara, you got as far as the uploads page on Sunday, so most of the form is finished.
+If you can't find last year's return, send what you have. We'll work out the rest with you.
 button: Finish my form
 :::
 
-A related feature, often called save and finish later, puts your visitor in charge. They ask for a link by email, and it opens the form where they stopped. That suits you if your form is long and people need to go and find a document.
+A related feature, usually called save and finish later, puts the visitor in charge. They ask for a link by email, and it opens the form where they stopped. It suits long forms where people need to go and find a document.
 
-In Claritia, you get saving to finish later and seeing which page people leave from on every plan. Partial answers, with the question each person stopped on, start on the Pro plan.
+In Claritia, saving to finish later and seeing which page people leave from are on every plan. Partial answers, with the question each person stopped on, start on Pro.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to see which page of your form people leave from, so you know what to fix.
 
 ## Examples of multi-step forms
 
-Each example below is a real template you can fill in right now. As you look through them, you might notice what the first page asks, which answer decides the next page, and how the form ends.
+Each example is a real template you can fill in now. Look at three things in each: what the first page asks, which answer decides the next page, and how the form ends.
 
-You'll find all of them on the [multi-page form templates](/templates/multi-page) page, along with more than 300 forms that guide people through one page at a time.
+All six are on the [multi-page form templates](/templates/multi-page) page, among more than 480 forms that take people through one page at a time.
 
 :::chart
 title: How many questions each example holds
@@ -228,59 +237,66 @@ Job application, 6 pages: 30
 Tax prep intake, 7 pages: 32
 :::
 
-Even the longest one gives you only a few questions on each page, and people answer fewer when the form skips a page for them. Here they are, starting with the shortest.
+The larger numbers are the most anyone would answer. Skipped pages bring them down.
 
 ### 1. Multi-step demo request form
 
-The [demo request](/templates/saas-demo-request) form has 8 questions over 2 pages, so it's a good first one for you to copy.
+The [demo request](/templates/saas-demo-request) form has 8 questions over 2 pages, which makes it a good first one to copy.
 
-- **Page 1:** Name, work email, company and job title.
-- **Page 2, "A bit about your team":** Team size, current tools, goals and timing.
+- **Page 1, "A bit about your team":** team size, current tools, goals and timing.
+- **Page 2, "Your details":** name, work email, company and job title.
 
-The first page takes a few seconds. The second tells you enough to understand each lead before you reach out.
+It puts contact details second, as habit 4 suggests for a lead form. The first question is a single tap:
 
-[![The first page of Claritia's demo request template: name, work email, company and job title, with step 1 of 2 on the progress bar](/assets/blog/ui/tpl-saas-demo-request.webp)](/templates/saas-demo-request)
+:::form
+title: Demo request
+text: Page 1 of 2, a bit about your team
+Team size | Just me / 2–10 / *11–50* / 51–200
+What do you use today? | Spreadsheets
+What do you want to get done? | Stop losing track of new leads
+When are you hoping to start? | *Within a month* / In 1–3 months / Just researching
+button: Next
+:::
 
 ### 2. Multi-step discovery questionnaire
 
-If you're a consultant, you'll like the [discovery questionnaire](/templates/consulting-discovery). It has 9 questions over 3 pages, and its pages follow the way your client would tell the story:
+The [discovery questionnaire](/templates/consulting-discovery) is for consultants. It has 9 questions over 3 pages, in the order a client would tell the story:
 
 - Where things stand today
 - Where they want to be
-- Who makes the decision
+- Who makes the decision, and when
 
-You can read the answers and come to the first call prepared, so you don't both spend twenty minutes on background.
+You read the answers before the first call, so neither of you spends it on background.
 
 ### 3. Multi-step onboarding survey
 
-The [onboarding survey](/templates/saas-onboarding-survey) has 22 questions over 5 pages, covering team and tools through to goals and setup help.
+The [onboarding survey](/templates/saas-onboarding-survey) has 22 questions over 5 pages, from team and tools through to goals and setup help.
 
-One answer changes the ending. If you pick "I'll set it up myself", you skip the setup call page. Everyone else chooses days and times for a call.
+One answer changes the ending. People who pick "I'll set it up myself" skip the setup call page. Everyone else chooses days and times for a call.
 
 ### 4. Multi-step case evaluation form
 
-The [case evaluation](/templates/legal-case-evaluation) form has 26 questions over 6 pages, but you'd never see all of them. The type of case decides what comes next:
+The [case evaluation](/templates/legal-case-evaluation) form has 26 questions over 6 pages, and nobody sees all of them. The first page asks only for a location and the type of case, and the type decides what comes next:
 
-- **Personal injury:** Injury details.
-- **A family matter:** Family questions.
-- **A work or business case:** Questions about the job or the business.
+- **Personal injury:** injury details.
+- **A family matter:** family questions.
+- **A work or business case:** questions about the job or the business.
+- **Anything else:** straight to the timeline.
 
-After that, everyone gives a timeline, adds any documents and ticks a consent box.
-
-[![The first page of Claritia's case evaluation template: contact details and a type of case menu](/assets/blog/ui/tpl-legal-case-evaluation.webp)](/templates/legal-case-evaluation)
+Everyone then describes what happened, adds any documents, and finishes with contact details and a consent box. Someone with an injury case answers 17 questions at most.
 
 ### 5. Multi-step tax prep intake form
 
-The [tax prep intake](/templates/accounting-tax-intake) form is the one you'd use at your tax office. It has 32 questions over 7 pages, with two pages that only some of your clients see:
+The [tax prep intake](/templates/accounting-tax-intake) form is the one your tax office uses in this guide. Two of its 7 pages depend on earlier answers:
 
-- **Dependents:** People with no dependents skip it.
-- **Business income:** Only people with self-employment income see it.
+- **Dependents:** people with no dependents skip it.
+- **Business income:** only people with self-employment or business income see it.
 
-It ends with file uploads and a signature, which is where the slow parts belong.
+It holds 32 questions in all, and it ends with file uploads and a signature, so the slow parts come last.
 
 :::banner picture
-title: Would you like to walk through it as Leo?
-text: You can answer "No" to dependents and watch that page disappear.
+title: Walk through the tax form as Leo
+text: Answer "No" to dependents, and the form skips that page.
 button: Open the tax prep form
 link: /templates/accounting-tax-intake
 show: /assets/blog/ui/tpl-accounting-tax-intake-cover.webp
@@ -288,170 +304,163 @@ show: /assets/blog/ui/tpl-accounting-tax-intake-cover.webp
 
 ### 6. Multi-step job application form
 
-You may be hiring before you're doing taxes. The [job application](/templates/hr-job-application) has 30 questions over 6 pages. It covers the applicant, the role, experience, education and a few extra questions, then ends with uploads and consent.
+The [job application](/templates/hr-job-application) has 30 questions over 6 pages. It covers the applicant, the role, experience, education and a few extra questions, then ends with uploads and consent.
 
-Someone who doesn't have work experience yet skips the experience page, so they never have to stare at empty boxes. (If you remember your own first job application, you'll know how kind that is.)
+Applicants who pick "None yet" for their years of experience skip the experience page, so first-time job seekers don't face a page of empty boxes.
 
 ## Common multi-step form mistakes
 
-If you've made one of these, so has nearly everyone who's built a form. They're all quick for you to fix once you know what to look for.
+Each of these is quick to fix once you know to look for it.
 
 ### 1. Adding too many steps
 
-If you split a four-field form across four pages, you've just added clicks. Your short forms will usually work best on one page.
+Four fields across four pages is just extra clicks. Keep short forms on one page.
 
 ### 2. Starting with a hard step
 
-A long text box or a file upload at the start can stop people before they begin. If you asked for last year's return on page one, Leo would close the tab and go looking for it. It helps to move those toward the end.
+A long text box or a file upload at the start can stop people before they begin. If you asked for last year's return on page one, Leo would leave to look for it and might not come back.
 
 ### 3. Leaving out a back button
 
-Sometimes you want to fix an earlier answer, and so do your visitors. If they can't go back without losing everything else, they'll either start again or send you something wrong.
+People often want to correct an earlier answer. If they can't go back without losing the rest, they either start again or send you something wrong.
 
 ### 4. Sharing the form before testing every path
 
-A skip rule that sends someone to the wrong page affects everyone in that group, and they rarely write in to tell you. Before you share your form, it's worth filling it in once for each kind of visitor.
-
-For your tax office, that means a client with children, a client with a business, one with both and one with neither.
+A skip rule that sends people to the wrong page affects everyone in that group, and they rarely write in to tell you. Fill in the form once for each kind of visitor. Your intake form has four, one for each row of the skip rules above.
 
 ### 5. Ending with no next step
 
-After six pages, a blank "Submitted" is a letdown. You can give people something clear to expect, like a booked call or a note on when they'll hear back from you.
+After six pages, a bare "Submitted" is a letdown. Tell people what happens next, such as when they'll hear from you.
 
-If you'd like to check your own form against that list, this is roughly what you're aiming for:
+Check your own form against this comparison:
 
 :::compare
-left: A form that wears people out
-right: A form that carries them along
+left: A form that loses people
+right: A form that people finish
 "Upload last year's return" on page one | "What's your filing status?" on page one
 Everyone sees the dependents page | Only clients with dependents see it
-There's no way back to page two | A back button that keeps every answer
+No way back to page two | A back button that keeps every answer
 "Submitted" | "We'll call you by Friday"
 :::
 
 ## Tools that can build a multi-step form
 
-All five tools below can split your form into pages. They differ in what happens after someone submits, and in which plan saves your partial answers.
+All five tools can split a form into pages. The biggest difference is what you pay to see partial answers. We read these prices on December 22, 2026:
+
+| Tool | Multi-step forms start on | Partial answers start on |
+|---|---|---|
+| Claritia | 30-day trial, then Growth at $49 a month | Pro, $149 a month ($119 billed yearly) |
+| [Typeform](https://www.typeform.com/pricing) | Free plan, 10 responses a month | Basic, $28 a month billed yearly |
+| [Fillout](https://www.fillout.com/pricing) | Free plan, 1,000 responses a month | Business, $75 a month billed yearly |
+| [Tally](https://tally.so/pricing) | Free plan, unlimited within fair use | Pro, $29 a month ($24 billed yearly) |
+| [Gravity Forms](https://www.gravityforms.com/pricing/) | Basic, $59 a year for one site | Elite, $259 a year |
+
+If partial answers are the main thing you need, Gravity Forms and Tally cost the least here. Gravity Forms needs a WordPress site.
 
 ### 1. Claritia
 
-[Claritia](/) is an agentic marketing platform where forms, email, social posts and campaigns share one workspace. We make it, so you may want a pinch of salt handy. It suits you if you want an email to go out as soon as your form comes in.
-
-You can start from a sentence or from one of 1,000 templates. Claritia drafts your follow-up emails, and they wait for your approval.
-
-:::window agentic
-:::
-
-For your multi-step forms, here's what each plan gives you:
-
-- **Every plan, including the free trial:** Multi-page forms, progress bars, conditional logic, page skips, save and finish later, and a thank-you screen.
-- **From Growth, $49 a month ($39 billed yearly):** Your leads go to your CRM.
-- **From Pro, $149 a month ($119 billed yearly):** Partial answers, with the question each person stopped on.
-
-It has gaps too. Claritia is newer than the other tools here, so its Zapier and Make apps aren't listed yet. It also doesn't have built-in meeting booking, so you'll want to pair it with a scheduling tool.
+[Claritia](/) is an agentic marketing platform where forms, email, social posts and campaigns share one workspace. It's our product. You start from a sentence or from one of 1,000 templates, and Claritia drafts follow-up emails that wait for your approval.
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
+What each plan gives a multi-step form:
+
+- **Every plan, including the free trial:** multi-page forms, progress bars, conditional logic, page skips, save and finish later, and a thank-you screen.
+- **From Growth, $49 a month ($39 billed yearly):** answers sent to your CRM.
+- **From Pro:** partial answers, with the question each person stopped on.
+
+It has gaps. Claritia is newer than the other tools here, and its Zapier and Make apps aren't listed yet. It has no built-in meeting booking, so you pair it with a scheduling tool.
+
+**Strong fit:** forms where an email should go out as soon as someone finishes. **Look elsewhere if** you need a lasting free plan.
+
 ### 2. Typeform
 
-[Typeform](https://www.typeform.com/) is a form builder that shows one question on each screen. Marketing, product, HR and customer teams use it for forms, surveys and quizzes that feel more like a conversation than paperwork.
-
-Some of what it offers you:
-
-- Forms drafted and branded from your written prompt
-- Video and audio replies
-- Stripe payments and Calendly bookings
-- AI summaries of themes and sentiment
-- Connections to tools like HubSpot, Google Sheets and Notion
-
-You get logic with branching on the free plan, which allows 10 responses a month. Partial responses start on the Basic plan at $28 a month billed yearly, and question drop-off analysis starts on the Business plan.
+[Typeform](https://www.typeform.com/) is a form builder that shows one question on each screen. Marketing, product, HR and customer teams use it for forms, surveys and quizzes that feel like a conversation.
 
 [![Typeform homepage](/assets/blog/tools/typeform.webp)](https://www.typeform.com/)
 
+It drafts and brands a form from a written prompt, takes video and audio replies, and summarizes themes and sentiment with AI. It connects to Calendly, HubSpot, Google Sheets and Notion, and takes Stripe payments on paid plans.
+
+Logic with branching is on the free plan. Drop-off analysis, which shows the question where people leave, starts on Business at $91 a month billed yearly.
+
+**Strong fit:** short, polished surveys and quizzes. **Look elsewhere if** you expect more than 10 responses a month and want to stay on a free plan.
+
 ### 3. Fillout
 
-[Fillout](https://www.fillout.com/) is an online form builder with a generous free plan, and its forms work with tools you already have. You can describe your form for its AI to build, or use drag and drop.
-
-Beyond the basics, it covers:
-
-- **In your form:** Logic, file uploads, payments and signatures.
-- **Scheduling:** Forms that sync with Google Calendar or Outlook.
-- **After the form:** PDF generation, workflows and native integrations.
-- **For returning people:** Login forms that let them edit past answers.
-- **For your brand:** Custom domains.
-
-Its free plan gives you multi-page forms, conditional logic, a way for people to resume forms they've started, and 1,000 responses a month. Viewing partial submissions starts on the Business plan at $75 a month billed yearly.
+[Fillout](https://www.fillout.com/) is an online form builder that puts most multi-step features on its free plan. You describe the form for its AI to build, or use drag and drop.
 
 [![Fillout homepage](/assets/blog/tools/fillout.webp)](https://www.fillout.com/)
 
+- **On the free plan:** multi-page forms, conditional logic, file uploads, payments, PDFs and a way for people to resume a form they've started.
+- **From Starter, $15 a month billed yearly:** signatures, and login forms that let people edit past answers.
+- **On Business:** partial submissions, drop-off rates and custom domains.
+
+It also has scheduling forms that sync with Google Calendar or Outlook.
+
+**Strong fit:** multi-step forms with payments and logic at no cost. **Look elsewhere if** you need partial answers on a small budget.
+
 ### 4. Tally
 
-[Tally](https://tally.so/) is a form builder for people who'd rather type than drag. You write your form like a document and add blocks for contact details, file uploads, ratings, signatures and Stripe payments.
-
-You'll find it goes further than it first looks:
-
-- Conditional logic, calculations and hidden fields
-- Answer piping, which repeats an earlier answer inside a later question
-- Forms embedded in your page or shown as popups
-- Submissions sent to Notion, Slack, Airtable or Google Sheets
-- Hosting in Europe, with no cookie tracking
-
-You can make single-page or multi-page forms for free, with unlimited submissions within fair use. Partial submissions and drop-off analytics come with the Pro plan, at $24 a month billed yearly or $29 billed monthly.
+[Tally](https://tally.so/) is a form builder that works like a document. You type your form and add blocks for contact details, file uploads, ratings, signatures and Stripe payments.
 
 [![Tally homepage](/assets/blog/tools/tally.webp)](https://tally.so/)
 
+The free plan covers multi-page forms, conditional logic, calculations, hidden fields and answer piping, which repeats an earlier answer inside a later question. You can embed a form or show it as a popup, and send submissions to Notion, Slack, Airtable or Google Sheets.
+
+Drop-off analytics come with Pro, alongside partial submissions. Tally is hosted in Europe, with no cookie tracking.
+
+**Strong fit:** small teams that want unlimited forms now and partial answers later. **Look elsewhere if** you want email campaigns in the same tool.
+
 ### 5. Gravity Forms
 
-[Gravity Forms](https://www.gravityforms.com/) is a WordPress plugin for building forms, from a short contact form to a long application. It's the one to look at if your site runs on WordPress and you'd like your forms to live there too.
-
-The parts that matter for your multi-step forms are:
-
-- **Page breaks and logic:** Conditional logic can hide whole pages.
-- **Save and continue:** People can finish later.
-- **Calculations and payments:** It works with Stripe, Square and other processors.
-- **After submit:** It can register users, create posts from entries, send notifications based on answers, and pass your data to other tools through a REST API and webhooks.
-
-Partial Entries and one-question-at-a-time Conversational Forms come with the Elite license at $259 a year. The Basic license is $59 a year for one site.
+[Gravity Forms](https://www.gravityforms.com/) is a WordPress plugin for building forms, from a short contact form to a long application. The forms live inside your own site.
 
 [![Gravity Forms homepage](/assets/blog/tools/gravity-forms.webp)](https://www.gravityforms.com/)
 
-Prices checked November 2026.
+The parts that matter for multi-step forms:
+
+- **Page breaks and logic:** conditional logic can hide whole pages.
+- **Save and continue:** people can finish later.
+- **Calculations and payments:** it does sums in the form, and takes payments through Stripe, Square and other processors from the Pro license, at $159 a year.
+- **After submit:** it can register users, create posts from entries, send notifications based on answers and pass data to other tools.
+
+Partial Entries, webhooks and one-question-at-a-time Conversational Forms need the Elite license.
+
+**Strong fit:** WordPress sites that want forms and entries in one place. **Look elsewhere if** your site runs on anything else.
 
 ## FAQs about multi-step forms
 
 ### What's the difference between a multi-step form and a multi-page form?
 
-You can use the two terms to mean the same thing, and most people do: one form split into pages. Some people keep "multi-step" for forms that show one question per screen.
+Most people use the two terms for the same thing: one form split into pages. Some keep "multi-step" for forms that show one question per screen.
 
 ### Do multi-step forms get more people to finish?
 
-They often help on long forms, because each page looks short and people can see their progress. On your very short forms, they usually don't make much difference. The best way for you to know for sure is to try both versions and compare how many people finish.
+They often help on long forms, because each page looks short and people can see their progress. On very short forms they usually make little difference. To know for sure, try both versions and compare how many people finish.
 
 ### How many steps should a multi-step form have?
 
-Just as many as your questions need. A 15-question form might have three to five steps. If you let people skip a step that doesn't apply, that often helps more than cutting one page.
+As many as the questions need. A 15-question form might have three to five steps. Letting people skip a step that doesn't apply often helps more than cutting a page.
 
 ### Can a multi-step form save answers if someone leaves?
 
-Yes, on many builders, though you usually pay for it. Claritia and Tally keep partial answers on their Pro plans, Fillout on Business, and Gravity Forms with its Partial Entries add-on.
+Yes, on many builders, usually on a paid plan. Typeform saves partial answers from Basic, Claritia and Tally from Pro, Fillout on Business, and Gravity Forms with its Partial Entries add-on on Elite.
 
 ### Which multi-step form builder is free?
 
-You get multi-page forms on the free plans of both Fillout and Tally. Claritia has no lasting free plan, but you can try it free for 30 days with multi-page forms, a progress bar and page skips included.
+Fillout and Tally both include multi-page forms on their free plans. Claritia has no lasting free plan, but the 30-day trial includes multi-page forms, a progress bar and page skips.
 
 ## Get started with Claritia
 
-The bottom line: you can keep the questions you need, show them a few at a time, and let people skip the rest.
+A multi-step form lets you keep the questions you need, show them a few at a time, and let people skip the rest.
 
-Your longest form is a good one to begin with. Here's what you'd do with it:
+Start with your longest form:
 
-- Your easy questions go first
-- The rest go in groups by topic, three to five to a page
-- Pages that don't apply to someone get a skip rule
-- You watch how many people reach the end
-
-Then you send it to one real person, and see if they come out the other side smiling.
+1. Move the easy questions to the front and the uploads to the end.
+2. Group the rest by topic, three to five to a page.
+3. Add a skip rule for each page that some people don't need.
+4. Send it to one real person, then watch how many people reach the last page.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your multi-step form from a sentence, and thank each person who finishes it by email.
 
-Would you like some ideas first? You're welcome to browse the [multi-page form templates](/templates/multi-page), or see what [Claritia forms](/products/forms) can do. Leo would thank you.
+For ideas first, browse the [multi-page form templates](/templates/multi-page) or see what [Claritia forms](/products/forms) can do.

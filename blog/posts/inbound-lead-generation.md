@@ -1,94 +1,107 @@
 ---
-title: What Is Inbound Lead Generation? Channels and Tools (2026)
-seo_title: What Is Inbound Lead Generation? (2026 Guide)
+title: What Is Inbound Lead Generation? Channels and Tools (2027)
+seo_title: What Is Inbound Lead Generation? (2027 Guide)
 description: Inbound lead generation for small B2B teams: the channels that bring buyers to you, the form that captures them, speed to lead, booking and follow-up.
 category: Forms
 kind: form
 date: 2026-11-18
+updated: 2026-12-26
 ---
 
-If you want buyers to come to you, you need two things: a reason for them to show up, and a quick way for them to reach you once they do.
+Inbound lead generation is the work of attracting potential buyers and getting them to contact you first. It needs two things: a reason for buyers to find you, and a quick way for them to reach you once they do.
 
-If you're in a small B2B team, you probably work hard on the first and don't have much time left for the second. So someone reads your post, looks at your pricing, fills in a long form, then waits a day for an email that asks them to pick a time.
+Small B2B teams tend to spend their effort on the first and run out of time for the second. A buyer fills in a long form, then waits a day for an email that asks for a good time to talk. Many leads are lost at that point, and it's often the easiest part to fix.
 
-Inbound lead generation covers that whole path, from a buyer finding you to a meeting on your calendar. You can lose people at each step, and the steps after your form are often the easiest to fix.
-
-**By the end of this guide, you'll know:**
-
-- How inbound lead generation works, from someone's first visit to a booked meeting
-- Which channels bring buyers to you, and how to choose two or three you can keep up
-- How to reply, book and follow up so your good leads don't go cold
+This guide covers which channels to choose, what the form should ask, how fast to reply, and how to book and follow up.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form for your inbound leads and start a follow-up email for each one, free for 30 days.
 
 ## Key takeaways
 
 - Inbound lead generation brings buyers to you, then turns their interest into a conversation.
-- You'll do better with two or three channels you can keep up, such as search, useful content and referrals. If you try them all at once, you'll spread yourselves thin.
-- Your form can stay short, as long as it saves the campaign data and each lead ends up with one owner.
-- Speed to lead matters most. When your reply goes out the moment someone sends the form, nobody has to wait for you.
-- Tools that can help you: [Claritia](/), [HubSpot](https://www.hubspot.com/), [OptinMonster](https://optinmonster.com/) and [Unbounce](https://unbounce.com/).
+- Two or three channels you can keep up every month, such as search, useful content and referrals, beat seven you can't.
+- Keep the form short, save the campaign data with it, and give each lead one owner.
+- Speed to lead matters most. An automatic reply means nobody waits for you to get back to your desk.
+- Tools that can help: [Claritia](/), [HubSpot](https://www.hubspot.com/), [OptinMonster](https://optinmonster.com/) and [Unbounce](https://unbounce.com/).
 
 ## What is inbound lead generation?
 
-Inbound lead generation is the work of attracting potential buyers and getting them to contact you first. The people who do are called your inbound leads.
+Inbound lead generation means publishing something useful, showing up where your buyers look, and giving them an easy way to reach you, such as a short form or a booking page. The people who get in touch are called inbound leads.
 
-Your side of the work comes down to three things:
+Our example in this guide is illustrative. A company of six people runs forklift and machine safety training for small factories. Marta manages operations at one of those factories. She has new hires starting soon and nobody to train them.
 
-- Publishing something useful
-- Showing up where your buyers look
-- Giving people an easy way to reach you, like a short form or a booking page
+Marta is one of four inbound leads the training company gets that week. Each arrives by a different route, and the buyer makes the first move every time:
 
-Let's say you work at an IT support company with six people and one kind of customer: dental offices. (It's made up, and it'll keep us company through this guide.) Priya manages an office whose computers keep freezing, and she's had enough of it.
-
-:::steps
-title: How Priya finds you
-search | Priya searches for help | "Why are our office computers so slow"
-page | She reads your guide | The one about slow office networks
-form | She fills in your form | It's right there at the bottom
-chat | You have a conversation | And she started it
+:::board
+title: Inbound leads this week
+columns: Lead | How they found us | First contact
+Marta, operations manager | Search, then a guide | #Form
+Owen, plant owner | A customer's advice | #Phone call
+Ines, HR manager | An AI tool's answer | #Form
+Paul, site supervisor | A review site | #Chat
+pop: users | All four wrote or called first | That makes them inbound
 :::
 
-Outbound works the other way round: you pick the people and contact them first. If you're weighing the two, you can see how [inbound and outbound leads](/blog/inbound-vs-outbound-leads) compare.
+Outbound works the other way round: you pick the people and contact them first. Our comparison of [inbound and outbound leads](/blog/inbound-vs-outbound-leads) covers when each one makes sense.
 
 ## How does inbound lead generation work?
 
-You can think of it as six steps, and each one hands your lead to the next:
+It works in six steps, and each one hands the lead to the next:
 
 1. **Attract.** Buyers find you through search, AI answers, content, referrals or ads.
-2. **Convert.** Your clear offer and short form turn a visitor into a lead.
-3. **Qualify.** A few questions show you who fits and what they need.
-4. **Route.** Each lead goes to the right person on your team, fast.
-5. **Book.** Your lead picks a time with that person, ideally right after the form.
-6. **Follow up.** Reminders go out before your call, and a nudge goes to anyone who didn't book or didn't show.
+2. **Convert.** A clear offer and a short form turn a visitor into a lead.
+3. **Qualify.** A few questions show who fits and what they need.
+4. **Route.** Each lead goes to the right person, fast.
+5. **Book.** The lead picks a time, ideally right after the form.
+6. **Follow up.** Reminders and nudges reach anyone who goes silent.
 
-Most of the advice you'll read stops at step 2. You might win the most at steps 4 to 6, though, because answering Priya faster is a much smaller job than finding more readers for your guide.
+For Marta, the six steps look like this:
+
+:::steps
+title: From a search to a call with Marta
+search | Attract | She finds the guide to training new forklift drivers
+form | Convert | She fills in the form below it
+check | Qualify | 12 people to train, within a month
+users | Route | Her request goes to Jon, who plans the courses
+cal | Book | She picks Tuesday at 10
+bell | Follow up | A reminder goes out on Monday
+:::
+
+Most advice stops at step 2. Steps 4 to 6 often bring a small team the bigger gain, because replying to Marta sooner takes less work than finding more readers.
 
 ## Inbound lead generation channels
 
-You don't need every channel, and it's a relief once you accept that. A good rule is to choose two or three that pass both of these tests:
+Choose two or three channels, because each one needs regular work. Put every idea through two tests:
 
-- Your buyers already use it when they have the problem you solve
-- You can keep it going every month, even in a busy one
+- Your buyers already use it when they have the problem you solve.
+- You can keep it going every month, including a busy one.
+
+The training company runs five ideas through both tests and starts with the three that pass:
+
+:::board
+title: Which channels should we start with?
+columns: Channel | Buyers use it? | Can we keep it up? | Decision
+Guides for search | +Yes | +One a month | Start now
+Customer referrals | +Yes | +After each course | Start now
+Factory managers' group | +Yes | +An hour a week | Start now
+Paid ads | +Yes | ~Needs a budget | Later
+Weekly podcast | -Not that we know of | -No | Skip
+pop: check | Three are enough | Each has a clear monthly task
+:::
 
 ### 1. Answer the questions buyers type into search
 
-If your page answers a buyer's search plainly, it can bring you leads for years. For your IT company, those searches might be:
+A page that answers a buyer's search plainly can bring in leads for years. Cover three kinds of search:
 
-- **The problem:** "why are our office computers so slow"
-- **The solution:** "IT support for dental offices"
-- **The comparison:** "in-house IT or an outside company"
+- **The problem:** "how to train new forklift drivers"
+- **The solution:** "on-site forklift training for factories"
+- **The comparison:** "in-house trainer or outside company"
 
-If you're not sure where to begin, you can borrow the questions your sales team hears every week.
+The questions your sales team hears every week are the pages to write first.
 
 ### 2. Write pages that AI tools can draw on
 
-More of your buyers now ask AI tools for recommendations. Those tools draw on pages that answer questions clearly, and on what other sites say about you.
-
-:::figure learn
-:::
-
-You can't control the answer, but you can give these tools good material:
+Buyers also ask AI tools for recommendations. You can't control the answer, but you can give those tools good material:
 
 - Clear pages that answer one question each
 - Honest comparisons, including where someone else fits better
@@ -96,247 +109,248 @@ You can't control the answer, but you can give these tools good material:
 
 ### 3. Offer content that's worth an email address
 
-When you share a guide, template, calculator or checklist, you give buyers a reason to come back, and a reason to tell you who they are.
-
-Each one should be useful even if your reader never buys from you. A checklist called "What to ask before you switch IT providers" helps Priya whoever she picks.
+A guide, template, calculator or checklist gives buyers a reason to tell you who they are. It should be useful even to someone who never buys from you. The training company's checklist helps Marta whichever trainer she picks:
 
 :::form
-title: What to ask before you switch IT providers
-text: A one-page checklist, straight to your inbox.
-Your email | priya@example.com
+title: What to ask before you book a safety trainer
+text: A one-page checklist, sent to your inbox.
+Your email | marta@example.com
 Would you like our monthly tips too? | Yes please / *Just the checklist*
 button: Send me the checklist
 :::
 
-You'll notice there's no phone number on it. That's a lot to ask for one page.
+The form leaves out the phone number, which is too much to ask for one page. The monthly tips are a separate choice, so nobody joins a newsletter by accident.
 
 ### 4. Ask happy customers to send people your way
 
-Most of your happy customers would recommend you, and it just doesn't cross their minds. You can ask at a good moment, such as right after you've solved a problem for them. It also helps if you have a link that's easy for them to pass on.
+Most happy customers would recommend you and never think to do it. Ask at a good moment, such as right after you've solved a problem for them, and give them a link that's easy to pass on.
 
 ### 5. Keep your review site and directory listings current
 
-Your B2B buyers check review sites and app listings before they talk to you. A listing with last year's features can put them off before you know they exist, so you'll want to look yours over a few times a year. (It's dull, and it takes about as long as a coffee.)
+B2B buyers check review sites and directories before they talk to you, and an outdated listing can put them off before you know they exist. Review each one a few times a year.
 
 ### 6. Share what you know on social media
 
-When you or your teammates post, you bring people to your site, and so do your helpful answers in the places your buyers gather.
-
-For your IT company, that could be a group for dental office managers. One clear answer about backups shows the whole group what you know.
+Posts from you and your teammates bring people to your site, and so do helpful answers in the places your buyers gather. One clear answer in a group for factory managers shows every member what the training company knows:
 
 :::chat
-Luis: Does anyone know how to tell if our backups really work?
-You: You can try to restore one file you don't need. If it opens, that's a good sign.
-Luis: That took me two minutes. Thank you.
-You: Happy to help. If it ever doesn't open, come and find me.
+Luis: How do you all keep track of whose training is about to run out?
+You: One sheet, with an expiry date next to each name. Sort it by date on the first of the month and book anyone with less than 60 days left.
+Luis: That's simpler than what we do now. Thank you.
+You: Glad it helps. We have a blank copy of the sheet if you'd like it.
 :::
 
 ### 7. Send paid ads to a page with one offer
 
-Ads bring you traffic quickly while your slower channels grow. The catch is that you pay for the visit whether or not anyone fills in your form. So you'll want to send people to a page with one offer, one form and very little else to click.
+Ads bring traffic quickly while slower channels grow, and you pay for the visit whether or not anyone fills in your form. Send people to a page with one offer, one form and very little else to click.
 
-***Pro tip:** You could add a question to your form that asks "How did you hear about us?" UTM tags catch the last click, but only the person can tell you that a friend mentioned you first.*
+***Pro tip:** Add the question "How did you hear about us?" to your form. UTM tags catch the last click, but only the person can tell you that a colleague mentioned you first.*
 
 ## How forms help with inbound lead generation
 
-Your form is where a visitor becomes a lead, so a small fix here helps every channel above. If yours isn't bringing in much, here's what you can check first:
+The form is where a visitor becomes a lead, so an improvement here helps every channel above it. Check these first:
 
-- **Only what you need.** That's a name, a work email and one to three questions that help you send the lead to the right person or prepare for the call.
-- **Logic.** You can show a question only when an earlier answer calls for it, so most people see a short form.
-- **The source.** Hidden fields save UTM tags (labels in a link that name the campaign), the page and the referrer with each of your leads.
-- **Spam.** Spam protection and disposable email blocking keep fake leads away from you.
-- **A place where people act.** You'll want it on your pricing, product and demo pages, plus a popup or slide-in on your blog posts.
-- **A next step.** You can offer a calendar, a guide or a clear promise of when you'll reply.
+- **Only what you need.** Ask for a name, a work email, and one to three questions that help you prepare for the call or choose who takes it.
+- **Logic.** Show a question only when an earlier answer calls for it, so most people see a short form.
+- **The source.** Hidden fields save UTM tags (labels in a link that name the campaign), the page and the referrer with each lead.
+- **Spam.** Spam protection and disposable email blocking keep fake leads out.
+- **Placement.** Put the form on your pricing, product and demo pages, with a popup or slide-in on blog posts.
+- **A next step.** Offer a calendar, a guide or a clear promise of when you'll reply.
 
-At your IT company, you might ask for four things. That's enough for you to know how big the job is before you pick up the phone:
+The training company asks for five things. The answers show how big the job is and how soon it's needed:
 
 :::form
-title: Tell us what's slowing you down
-text: Four questions, and you'll hear from us right away.
-Name | Priya Nair
-Work email | priya@example.com
-Number of computers | 1 to 5 / *6 to 20* / More than 20
-What's the main problem? | They freeze every afternoon
-button: Get help with this
+title: Tell us who needs training
+text: Five questions. A reply with the next step arrives right away.
+Name | Marta Silva
+Work email | marta@example.com
+How many people? | 1 to 5 / *6 to 20* / More than 20
+When do you need it? | *Within a month* / Within three months / Not sure yet
+What should they learn? | Forklift basics, for new hires
+button: Ask about training
+pop: users | A worthwhile job | 6 to 20 people, within a month
 :::
 
-You'll find more on the form itself in our guide to [what lead capture is](/blog/what-is-lead-capture), or you can start from a [lead generation template](/templates/category/lead-generation).
+Our guide to [what lead capture is](/blog/what-is-lead-capture) goes deeper into the form itself, or you can start from a [lead generation template](/templates/category/lead-generation).
 
 ## Why is speed to lead important?
 
-Because interest fades quickly. Speed to lead is the time between someone reaching out to you and you responding, and it's often the biggest gap in the whole path.
+Interest fades quickly. Speed to lead is the time between someone reaching out and you responding, and it's often the biggest gap in the whole path.
 
-Say Priya sends your form at 4:40 on a Friday afternoon. Right then, she's staring at a frozen screen and thinking about nothing else. An hour later she's sorting out Monday's appointments. By Monday morning, she may have booked a call with another company.
+Marta sends her form at 4:40 on a Friday afternoon, while the problem is on her mind. This is how the next few days go with and without an automatic reply:
 
-:::photo office-evening
-note: bell | Priya's computers froze again | Sent Friday at 4:40 p.m.
+:::board
+title: The same lead, with and without a fast reply
+columns: When | Without an automatic reply | With one
+Friday, 4:40 pm | Marta sends the form | Marta sends the form
+Friday, 4:41 pm | -Nothing arrives | +An email with a booking link
+Friday, 5:15 pm | She tries another company | +She picks Tuesday at 10
+Monday, 9:00 am | -You reply, and she has a trainer | +You read her answers before the call
+pop: bell | Lost before Monday | The reply came one weekend late
 :::
 
-You don't have to work weekends to fix that. A few settings cover most of it, and depending on your tools, you could have:
+You don't have to work weekends to close that gap. Depending on your tools, a few settings cover most of it:
 
-- **A reply the moment they submit.** An automatic email with the next step, such as a link to book a call, means there's nothing to wait for.
-- **An owner for each lead.** In some tools, rules can choose one the second a lead arrives.
-- **An alert for the owner.** You could get a message in Slack or Teams with the lead's answers.
-- **A nudge for slow days.** If a lead sits untouched, one of you should hear about it.
-- **Cover for the gaps.** You'll want to skip anyone who's away, and have a fallback for when nobody in a rule is free.
+- **A reply the moment they submit.** An automatic email with the next step, such as a link to book a call.
+- **An owner for each lead.** In some tools, rules can choose one as soon as a lead arrives.
+- **An alert for the owner.** A message in Slack or Teams with the lead's answers.
+- **Cover for slow days and absences.** Someone should hear about a lead that sits untouched, and a fallback should step in when the owner is away.
 
-If you only do one of these this week, we'd make it the automatic reply.
+If you do only one of these this week, set up the automatic reply. It takes one email to write.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to answer Friday's leads on Friday, even after you've shut your laptop.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to send every new lead a reply right after the form, including on a Friday evening.
 
 ## How to book meetings with inbound leads
 
-The quickest way is to let your lead choose a time as soon as they finish the form.
+Let leads choose a time as soon as they finish the form. Suggesting times by email takes several messages and a day or two, while a calendar takes one click and sends the invite itself. Set up a few things in your scheduling tool first:
 
-You've probably been on both ends of the usual way. You email a few times, your lead picks one, and you send an invite. That's several emails and a day or two lost.
+- **The right person.** Choose by answers such as team size, country or product, and send known accounts to whoever already looks after them.
+- **Fair turns.** Round robin, where people take leads in turn, shares them evenly.
+- **Sensible limits.** Set working hours, buffers between calls, a minimum notice and a daily cap.
+- **A path for poor fits.** Send leads who are too small, or not a match, to a guide or a self-serve option.
 
-When your form ends on the right person's calendar, your lead's name and email are already filled in. They pick a time and get a confirmation with a calendar invite, and you see the booking next to their answers.
+The training company needs only one rule, based on the number of people to train:
 
-:::figure book
-title: Your form ends on a calendar
-Priya picks a time while your page is still open, and neither of you has to write another email.
+:::board
+title: What happens after the training form
+columns: People to train | Who takes it | Next step
+#1 to 5 | Nobody yet | Dates of the next open course
+#6 to 20 | Jon | A 20-minute call
+#More than 20 | Jon and Rosa | A visit to the factory
+pop: cal | Small groups skip the call | They only need a date
 :::
 
-There are a few things you'll want to set up first in your scheduling tool:
-
-- **The right person.** You can choose by answers like team size, country or product, and send known accounts to whoever already looks after them.
-- **Fair turns.** Round robin, where you take leads in turn, shares them evenly. Weights let you give some reps more than others.
-- **Sensible limits.** These are your working hours, buffers between calls, a minimum notice and a daily cap for each of you.
-- **A path for poor fits.** If a lead is too small for you, or not a match, you can send them to a guide or a self-serve plan.
-
-Claritia has no booking of its own. On Growth and up, your form can send people to your scheduling tool's booking page as soon as they finish, and your follow-up email can carry the same link.
+Claritia has no booking of its own. On every plan, the form's thank-you screen can have a button to your booking page, and from Growth the form can send people straight there.
 
 ## How to follow up with inbound leads
 
-Some of your leads won't book, and some who do won't show up. It's nothing personal, and four short emails catch most of them:
+Some leads won't book, and some who book won't show up. Four short emails cover both:
 
-- **Reminders before the meeting.** They work well a day before and an hour before.
-- **A nudge for leads who didn't book.** You can send it the next day, with your booking link in it.
-- **A no-show follow-up.** All you need is a short, friendly note with the reschedule link.
-- **A thank-you after the meeting.** This is where you repeat the next step you agreed on.
+- **Reminders before the meeting.** They work well the day before and an hour ahead.
+- **A nudge for leads who didn't book.** Send it the next working day, with the booking link in it.
+- **A no-show follow-up.** Keep it short and friendly, with a link to reschedule.
+- **A thank-you after the meeting.** Repeat the next step you agreed on.
 
-If Priya fills in your form but doesn't pick a time, Saturday's email could be as short as this:
+If Marta had sent the form and never picked a time, Monday's email could be this short:
 
 :::email
-from: Your IT support company
-subject: Your freezing computers
-Hi Priya, thanks for getting in touch about the computers freezing at your office. If you'd like us to take a look, you can pick a time here:
+from: Jon at your training company
+subject: Forklift training for your new hires
+Hi Marta, thanks for asking about forklift basics for your new hires. You mentioned you need it within a month.
+A 20-minute call is enough to plan it. If you haven't picked a time yet, choose one here:
 button: Pick a time
+pop: pen | Two details from her form | The topic and the deadline
 :::
 
-In Claritia, each form submission can start an email workflow for you. It can send an email right away, wait a day, then take a different path depending on whether your lead clicked the booking link. You can choose your own wording and wait times from Growth.
+In Claritia, each form submission can start an email workflow. It can send an email right away, wait a day, then take a different path depending on whether the lead clicked the booking link. It can also split by an answer, as this one does for a company that gives quotes:
 
-:::window welcome
-:::
+![A Claritia workflow that starts from a quote form, splits by team size and sends a different follow-up to each group](/assets/blog/ui/ui-forms-follow-up.webp)
 
-Yours can be shorter. Two emails and a wait are plenty to begin with.
+Your own wording and wait times start on Growth. Two emails and one wait are enough to begin with.
 
-***Pro tip:** You'll want "stop when they book or reply" as the first rule you set up. A reminder to do something you did yesterday makes the whole company look careless.*
+***Pro tip:** Decide how the emails stop before you switch them on. If your tool only sees clicks and can't tell who booked, write "if you haven't picked a time yet" in the reminder, so it still makes sense to someone who has.*
 
 ## Common inbound lead generation mistakes
 
-These creep in slowly, so they're worth a look even if your setup worked fine a year ago.
+Check for these even if your setup worked well a year ago.
 
 ### 1. Chasing traffic while the form loses people
 
-More visitors won't help you if they give up at question nine. Before you pay for more clicks, it's worth seeing how many of the people who start your form finish it.
+More visitors won't help if they give up at question nine. Look at how many people finish the form before you pay for more clicks.
 
 ### 2. Asking for everything on the first visit
 
-A buyer who has known you for four minutes doesn't want to share a budget and a phone number. You can ask for the rest once you're talking.
+A buyer who has known you for four minutes doesn't want to share a budget and a phone number. Ask for the rest once you're talking.
 
 ### 3. Sending every lead to a shared inbox
 
-You can all see the lead, so you all assume someone else has it. One named owner for each lead fixes this, even if there are only three of you.
+When everyone can see a lead, everyone assumes someone else has it. One named owner for each lead fixes this, even in a team of three.
 
 ### 4. Arranging meetings over email
 
-If you send a link hours later, you'll get fewer bookings than you would with a calendar shown right away. By then, your lead is busy with something else.
+A link sent hours later gets fewer bookings than a calendar shown right away. By then, the lead is busy with something else.
 
 ### 5. Losing track of where leads came from
 
-If you can't tell which channel brought you your last ten customers, you can't tell which one deserves more of your time.
+If you can't tell which channel brought your last ten customers, you can't tell which one deserves more of your time. Save the source with every lead, then compare leads with customers. The training company's count changes its plan:
+
+:::board
+title: Where the last ten customers came from
+columns: Channel | Leads | Customers | Next step
+Guides for search | 14 | 4 | +Write another
+Customer referrals | 5 | 4 | +Ask after every course
+Managers' group | 9 | 2 | ~Keep going
+pop: chart | 4 of 5 referrals became customers | The best rate, from the fewest leads
+:::
+
+Search brings the most leads, but referrals turn into customers far more often. Asking for one after every course is the cheapest improvement the company can make.
 
 ### 6. Treating every lead the same
 
 A student and a buyer at a 200-person company need different things from you. One question, such as company size, is often enough to tell them apart.
 
+Taken together, the mistakes and their fixes look like this from Marta's side:
+
 :::compare
-left: How you'd lose Priya
-right: How you'd keep her
-Nine questions, one about her budget | Four questions about her computers
-A shared inbox that everyone's watching | One of you with her name on your list
+left: How the company loses Marta
+right: How it keeps her
+Nine questions, one about her budget | Five questions about the training
+A shared inbox that everyone watches | Jon's name on her request
 "What times work for you?" on Monday | A booking link on Friday at 4:41
 :::
 
-If you see yourself on the left, please don't feel bad. Most of us have run a shared inbox at some point.
-
 ## Tools for inbound lead generation
 
-These four each cover a different part of the path, so your best pick depends on where your leads get stuck.
+The best choice depends on where your leads get stuck. HubSpot and OptinMonster prices were read on December 22, 2026.
 
 ### 1. Claritia
 
-[Claritia](/) is an agentic marketing platform for forms, email, social posts and campaigns. It's ours, so you'll want to read this one with that in mind. It suits you if you're a small team and want your form and the emails after it in one place.
+[Claritia](/) is an agentic marketing platform for forms, email, social posts and campaigns. It's our product. It suits small teams that want the form and its follow-up emails in one place.
 
-You can describe a form in a sentence, have Claritia read your website and build one, or start from one of 1,000 templates. It drafts your follow-up emails in your brand's voice, and they wait for your approval.
+You can describe a form in a sentence, have Claritia read your website and build one, or start from one of 1,000 templates. It drafts the follow-up emails in your brand's voice, and they wait for your approval. What you get depends on the plan:
 
-:::window agentic
-:::
+- **Every plan:** hidden fields, spam protection and a follow-up email after each submission.
+- **From Growth, $49 a month or $39 billed yearly:** leads go to your CRM, and Slack gets an alert with the answers.
 
-What you get depends on your plan:
-
-- **Every plan:** Hidden fields, spam protection and a follow-up email after each submission.
-- **From Growth:** Your leads go to your CRM, and Slack sends you an alert with the answers.
-
-Booking isn't built in, so you'd need a scheduling tool next to it. It won't choose an owner for each lead either, so you'd agree on that between you.
+**Look elsewhere if** you need booking built in or rules that choose an owner for each lead. Claritia has neither, so you'd add a scheduling tool and agree on owners between you.
 
 ### 2. HubSpot
 
-[HubSpot](https://www.hubspot.com/) is a customer platform that keeps your content, email and contacts in one system. Your marketing, sales and customer service all look at the same records.
+[HubSpot](https://www.hubspot.com/) is a customer platform that keeps content, email and contacts in one system. Marketing, sales and customer service all look at the same records.
 
 [![HubSpot home page](/assets/blog/tools/hubspot.webp)](https://www.hubspot.com/)
 
-Everything sits on a shared CRM. On top of that, you add separate products, called hubs, for marketing, sales, service, content, data management, and quotes and billing.
+Everything sits on a shared CRM. On top of it, you add separate products, called hubs, for marketing, sales, service, content, data management, and quotes and billing. They include email campaigns, web pages, a help desk and AI agents.
 
-You can use its forms, live chat and chatbot builder for free. You can also use it to:
+The free tools cover 2 users and include forms, live chat and a chatbot builder. [Marketing Hub Starter](https://www.hubspot.com/pricing/marketing) is $20 a month for each seat.
 
-- Send email campaigns and build web pages
-- Manage deals and run a help desk
-- Set up AI agents
+**Look elsewhere if** you need full automation on a small budget. It starts on Marketing Hub Professional, at $890 a month plus $3,000 for onboarding.
 
 ### 3. OptinMonster
 
-[OptinMonster](https://optinmonster.com/) is a tool for building popups and forms that turn your readers into subscribers and leads. It's worth a look if plenty of people read your blog and few of them leave you an email.
+[OptinMonster](https://optinmonster.com/) is a tool for building popups and forms that turn readers into subscribers and leads. It's a strong fit if plenty of people read your blog and few of them leave an email address.
 
 [![OptinMonster home page](/assets/blog/tools/optinmonster.webp)](https://optinmonster.com/)
 
-You start from a template in a drag-and-drop editor. You can choose popups, floating bars, fullscreen overlays, slide-ins, inline forms and spin-a-wheel coupon offers, and it works on WordPress, Shopify and other sites.
+You start from a template in a drag-and-drop editor and choose popups, floating bars, fullscreen overlays, slide-ins or inline forms. Then you decide when each one appears, by page, time on site or scroll. [Plans](https://optinmonster.com/pricing/) start at $108 for the first year, then $210 a year, and A/B tests start on Plus.
 
-You decide when each one appears, using rules such as:
-
-- Time on site and scroll
-- Exit intent or inactivity
-- Scheduled dates
-- The page being viewed and past visitor behavior
-
-You also get A/B tests and conversion reports.
+**Look elsewhere if** you want exit intent, which shows a form as someone is about to leave, on a small budget. It starts on Pro, at $444 for the first year and $870 a year after that.
 
 ### 4. Unbounce
 
-[Unbounce](https://unbounce.com/) is a landing page builder for paid ads. Marketers and agencies use it to build and test pages without waiting for a developer, so it's for you if you're sending your ads to one offer.
+[Unbounce](https://unbounce.com/) is a landing page builder for paid ads. It suits marketers and agencies that want to build and test pages without waiting for a developer.
 
 [![Unbounce home page](/assets/blog/tools/unbounce.webp)](https://unbounce.com/)
 
-You can start your page from an AI prompt, a template or a blank canvas, then edit it by prompt or by dragging things around. Your pages publish to your own domain, and their forms pass leads to your other tools.
+You can start from an AI prompt, a template or a blank canvas. Pages publish to your own domain, and their forms pass leads to your other tools. Testing is its strong point: you can run A/B tests, and a feature called Smart Traffic sends each visitor to the version most likely to convert. It also makes popups and sticky bars.
 
-Testing is its strong point. You can run A/B tests, and a feature called Smart Traffic sends each visitor to the version most likely to convert. You can add popups and sticky bars as well.
+**Look elsewhere if** you don't run ads. A form on your existing pages does the same job for less work.
 
-If you'd like more options with prices, you can see our list of the [best lead capture software](/blog/best-lead-capture-software).
+For more options with prices, see our list of the [best lead capture software](/blog/best-lead-capture-software). If you'd rather begin with the questions you ask before a first call, this form is ready to edit:
 
 :::banner picture
-title: Want to know more before your first call?
-text: This questionnaire asks where things stand today, so you walk in prepared.
+title: Start from a finished discovery form
+text: It asks where things stand today, so you're prepared for the first call.
 button: Open the discovery form
 link: /templates/consulting-discovery
 show: /assets/blog/ui/tpl-consulting-discovery-cover.webp
@@ -346,34 +360,34 @@ show: /assets/blog/ui/tpl-consulting-discovery-cover.webp
 
 ### What does inbound lead generation mean?
 
-It means you attract buyers so that they reach out to you first. Your content, search and referrals bring them in, and a form, a chat or a booking page gives them a way to get in touch.
+It means attracting buyers so that they contact you first, usually through a form, a chat or a booking page.
 
 ### What are examples of inbound lead generation?
 
-Your blog post that ranks in search and ends with a demo form is one. Others are a free template people download with their email, a customer who refers a friend to you, and a pricing page with a short form that books a call.
+A blog post that ranks in search and ends with a demo form, a free template people download with their email, a customer who refers a friend, and a pricing page with a short form that leads to a call.
 
 ### How long does inbound lead generation take to work?
 
-Paid ads and referrals can bring you leads within days. Search and content take you longer to build, often months, but they tend to keep working after you've done the effort.
+Paid ads and referrals can bring leads within days. Search and content take longer to build, often months, but they tend to keep working after the effort is done.
 
 ### What is speed to lead?
 
-Speed to lead is how fast you respond after a lead reaches out. The faster you are, the more likely they still care. An automatic email that goes out as soon as they send your form is the fastest response you can give.
+It's how fast you respond after a lead reaches out. An automatic email that goes out as soon as they send the form is the fastest response you can give.
 
 ### What is the best inbound lead generation strategy for a small B2B team?
 
-You can go a long way by answering the questions your buyers search for, keeping your form short, and letting every good lead book with the right person right away. Then you follow up with anyone who didn't book.
+Answer the questions your buyers search for, keep your form short, and let every good lead book with the right person right away. Then follow up with anyone who didn't book.
 
 ### Is inbound or outbound better for B2B?
 
-It depends on your market. Your inbound leads are usually warmer, while outbound lets you pick exactly who to reach, so you may well end up using both. Our comparison of [inbound vs outbound leads](/blog/inbound-vs-outbound-leads) goes into the details.
+It depends on your market. Inbound leads are usually warmer, while outbound lets you pick exactly who to reach, so many teams use both. Our comparison of [inbound vs outbound leads](/blog/inbound-vs-outbound-leads) goes into the details.
 
 ## Get started with Claritia
 
-You don't need a big plan to begin. If you pick a couple of channels you can keep up, and everyone who raises a hand hears back from you within minutes, you've done most of it.
+Good inbound lead generation comes down to a few channels you can keep up, and a reply within minutes for everyone who gets in touch.
 
-Your reply is the quickest part to fix. All it takes is one short form, a decision about who owns the leads, and a first email that goes out on its own.
+Start with the reply, because it's the quickest part to fix. You need one short form, one owner for the leads, and a first email that goes out on its own. Then add channels.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first inbound lead form with a follow-up email behind it, free for 30 days.
 
-If you'd rather look around first, the [lead generation templates](/templates/category/lead-generation) are a good source of questions for you to borrow. We hope your next Priya hears back before she's found her coat.
+If you'd rather look around first, the [lead generation templates](/templates/category/lead-generation) are a good source of questions to borrow.

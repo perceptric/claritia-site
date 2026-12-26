@@ -1,38 +1,34 @@
 ---
-title: Jotform Pricing 2026: Plans, Limits and Costs
-description: Jotform pricing for 2026 explained. See what the free Starter plan includes, what Bronze, Silver and Gold cost, each plan's limits and the costs to watch.
+title: Jotform Pricing 2027: Plans, Limits and Costs
+description: Jotform pricing for 2027 explained. See what the free Starter plan includes, what Bronze, Silver and Gold cost, each plan's limits and the costs to watch.
 category: Forms
 kind: form
 date: 2026-11-18
+updated: 2026-12-26
 ---
 
-If you want to use Jotform without overpaying, it helps to know which of its limits you'll hit first. The free plan gives you 5 forms and 100 submissions a month, and paid plans run from $34 to $99 a month billed yearly.
+Jotform is free for up to 5 forms and 100 submissions a month. Its paid plans cost $34, $39 and $99 a month billed yearly, and Enterprise has a custom price.
 
-On every plan, free or paid, you'll find a cap on how many forms you can keep, how many submissions you get each month, how much file space you have and how many people can see your forms.
+Every plan caps several things at once: forms, submissions, payments, file space and views. The first cap you reach decides your plan, and it often isn't the one you were watching. A club that takes payments, for example, can outgrow a plan while most of its submissions go unused.
 
-With that many numbers, it's easy to end up on the wrong plan. You might buy Bronze for its submission count and then run out of forms, or stay on the free plan and fill up your storage without noticing.
-
-**By the end of this guide, you'll know:**
-
-- What each Jotform plan costs you, with all its limits
-- Which limit is likely to push you up a plan
-- How you can pay less, and when another form builder fits you better
+This guide covers what each plan costs, how to find the limit that decides yours, which costs are easy to miss, and how to pay less.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to build unlimited forms with conditional logic on every plan, and share them with teammates at no cost.
 
 ## Key takeaways
 
-- Yes, [Jotform](https://www.jotform.com/) is free. The Starter plan costs you $0 and gives you 5 forms and 100 submissions a month, with Jotform branding.
+- [Jotform](https://www.jotform.com/) has a free plan called Starter, with 5 forms, 100 submissions a month and Jotform branding.
 - Paid plans are Bronze at $34 a month billed yearly ($39 monthly), Silver at $39 ($49) and Gold at $99 ($129).
-- You get one user on every plan below Enterprise. Enterprise has custom pricing, more users and unlimited forms.
-- If you're a nonprofit or a school, you get 50% off Bronze, Silver and Gold, and every paid plan has a 30-day money-back promise.
-- If you need unlimited forms and a team on a small budget, [Claritia](/) gives you both on every plan, starting with a $0 trial for 30 days.
+- Every plan below Enterprise is for one user. A team needs several accounts or an Enterprise quote.
+- Silver costs $5 a month more than Bronze and more than doubles most limits, so it is usually the better buy.
+- Nonprofits and schools pay half price on Bronze, Silver and Gold, and you can get a full refund within 30 days of a payment.
+- [Claritia](/), our own product, has unlimited forms and teammates on every plan. It starts with a free 30-day trial.
 
 ## Is Jotform free?
 
-Yes, and you can stay on it as long as you like. Jotform's free plan is called Starter, and it's for one user. Jotform says you get all of its standard features, such as templates, widgets and payment integrations.
+Yes, for as long as you like. The free plan is called Starter, and it's for one user. It includes Jotform's standard features, such as templates, widgets and payment integrations.
 
-What's small is how much you can do with them:
+The caps are what limit it:
 
 - 5 forms
 - 100 submissions a month, and 500 stored in total
@@ -40,20 +36,13 @@ What's small is how much you can do with them:
 - 10,000 form views a month
 - 10 payments a month
 
-Your forms also show Jotform's branding. Once you hit any of these caps, you'll need a paid plan to raise it.
+Forms also show Jotform's branding. To raise any of these caps, you need a paid plan.
 
-:::stats
-title: Three free-plan caps you might meet first
-5 | forms you can keep
-10 | payments a month
-500 | submissions stored in total
-:::
-
-The storage cap is the one that might surprise you. It doesn't reset each month, so a steady form can fill it even if you never go over 100 submissions.
+Watch the 500 stored submissions. That total doesn't reset each month, so a steady form can fill it without ever passing 100 in a month.
 
 ## How much does Jotform cost?
 
-[Jotform](https://www.jotform.com/) costs you from $0 to $129 a month, and Enterprise has a custom price. You can choose from five plans, and each step up raises the same set of limits. You pay per account, and each plan below Enterprise covers one user.
+[Jotform](https://www.jotform.com/) costs from $0 to $129 a month at its listed prices. There are five plans, and each step up raises the same set of limits. You pay per account.
 
 [![Jotform homepage](/assets/blog/tools/jotform.webp)](https://www.jotform.com/)
 
@@ -65,11 +54,9 @@ The storage cap is the one that might surprise you. It doesn't reset each month,
 | Gold | $129 a month | $99 a month | 100 forms, 10,000 submissions a month, 100 GB |
 | Enterprise | Custom | Custom | Unlimited forms and submissions, many users |
 
-Prices checked November 2026 on [Jotform's pricing page](https://www.jotform.com/pricing/). Jotform says you'll save up to 20% with yearly billing.
+We read the yearly prices and these limits on December 22, 2026, on [Jotform's pricing page](https://www.jotform.com/pricing/). The monthly prices were read in November 2026. Jotform also runs an end of year sale on yearly plans, and you only see the sale price after you sign up.
 
-When we checked, it was also showing a Black Friday offer on yearly plans, which you see after you sign up. You won't get the offer on Enterprise.
-
-You're probably comparing forms and submissions first, like most people. These other limits are easier to miss:
+Most people compare forms and submissions first. These other limits decide the plan just as often:
 
 | Limit | Starter | Bronze | Silver | Gold |
 |---|---|---|---|---|
@@ -80,167 +67,176 @@ You're probably comparing forms and submissions first, like most people. These o
 | Signed documents a month | 10 | 100 | 250 | 1,000 |
 | HIPAA features | No | No | No | Yes |
 
-So which row matters to you? Let's say you're the volunteer who runs sign-ups for a youth soccer club. (It's made up, but you'll be using it to test the plans.) In August, 120 families register and pay the season fee through your one form.
+The view and signed document limits were read in November 2026.
+
+To see how that works, take an illustrative example that runs through this guide. You volunteer for a youth soccer club that is a registered nonprofit. In August, 120 families register and pay the season fee through one form:
 
 :::form
 title: Fall season registration
-text: You'll need a card and your player's birth year.
+text: Have a card and your player's birth year ready.
 Player | Leo Marsh
 Parent's email | carla@example.com
 Age group | Under 8 / *Under 10* / Under 12
-Can you help on match days? | *I'll bring oranges* / Not this season
+Can you help on match days? | *Yes* / Not this season
+Season fee | $85
 button: Register and pay
 :::
 
-You have few forms and few submissions, so at a glance almost any plan looks big enough. The row that decides yours is payments.
+The club also has a form for questions and one for volunteers, which bring in 45 more answers. That makes 3 forms, 165 submissions and 120 payments in its busiest month. Check those three numbers against each plan:
 
-:::chart
-title: Payments you can take in one month
-unit:
-Starter: 10
-Bronze: 100
-Your club in August: 120
-Silver: 250
-Gold: 1,000
+:::board
+title: The club's August against each plan
+columns: Plan | 3 forms | 165 submissions | 120 payments
+Starter | +Fits | -65 over | -110 over
+Bronze | +Fits | +Fits | -20 over
+Silver | +Fits | +Fits | +Fits
+Gold | +Fits | +Fits | +Fits
+pop: check | Silver is the first full fit | Payments decide it
 :::
 
-To find your own deciding row, you can write down a few numbers for your busiest month:
+Bronze has room for six times the club's submissions, and it still fails on payments.
+
+To find your own deciding limit, write down these numbers for your busiest month:
 
 - The forms you need live at the same time
 - Your submissions across all of them
 - Your payments and signed documents
 - The people who need to log in
 
-Your plan is the first one where every number fits. One low cap is enough to move you up, even when you have room to spare everywhere else.
+Choose the first plan where every number fits.
 
 ## Jotform Starter plan
 
-Starter suits you if you're trying Jotform out, or if you only need one or two small forms, like a contact form or a club sign-up.
+Starter suits anyone testing Jotform, or running one or two small forms such as a contact form or a club sign-up. It costs nothing.
 
-It's free, and you can use Jotform's templates, widgets and payment integrations. Along with the limits above, you get up to 100 fields a form and 10 signed documents a month.
+You can use Jotform's templates, widgets and payment integrations, with up to 100 fields a form and 10 signed documents a month. These are the reasons people outgrow it:
 
-A few things may bother you after a while:
+- **Branding:** Jotform's name appears on your forms and signed documents.
+- **Storage:** you can keep 500 submissions in total.
+- **Payments:** ten a month is the most you can take.
+- **HIPAA:** the features for handling health data aren't included.
 
-- **Branding:** You'll see Jotform's name on your forms and signed documents.
-- **Storage:** You can keep only 500 submissions in total, so a busy form fills up fast.
-- **HIPAA:** You don't get the features for handling health data.
-
-You could run your club's "Ask a question" form here all year. Registration is another matter, since your eleventh payment of the month wouldn't fit. (That's Leo's little sister, still waiting for a team.)
+The club could run its question form here all year. Registration needs a paid plan, at least in August.
 
 ## Jotform Bronze plan
 
-Bronze fits you if you're a freelancer or a small business with a handful of steady forms. It's also the first plan that takes Jotform's branding off.
+Bronze suits a freelancer or small business with a handful of steady forms. It is the first plan without Jotform's branding.
 
-You'll pay $34 a month billed yearly, or $39 billed monthly, and your limits go up to:
+It costs $34 a month billed yearly, or $39 billed monthly, and raises the limits to:
 
 - 25 forms, with 250 fields each
 - 1,000 submissions a month, and 10,000 stored in total
 - 100 payments and 100 signed documents a month
 - 1 GB of space and 100,000 views a month
 
-You still have one user and no HIPAA features. If you make a new form for each event or client, that 25-form cap can also come up sooner than you'd think.
+You still have one user and no HIPAA features. The 25-form cap can also arrive early if you make a new form for each event or client.
 
-:::figure logic
-title: One form can do several jobs
-When you ask "Which event is this for?" first, each family sees only the questions that fit, and you keep a spare form.
+One form with conditional logic can replace several. Ask what the person is signing up for first, then show only the questions that apply. The soccer club could cover its whole year with one form:
+
+:::board
+title: One form in place of three
+columns: If a parent picks | The form asks | Forms used
+Fall season | Age group, match-day help, fee | 1 of 25
+Summer camp | Week, allergies, fee | Same form
+Goalkeeper clinic | Experience, glove size | Same form
+pop: form | Two forms saved | Each family sees only its questions
 :::
 
-Your club comes close here and then misses. Those 120 August payments are over Bronze's 100, and it's a little painful to be 20 short.
-
-***Pro tip:** Before you pay for more forms, you could see if one form can do several jobs. With a question about the event at the top, you can reuse a single form all season.*
+This saves forms and leaves payments unchanged. The club's 120 payments are still 20 over Bronze's limit.
 
 ## Jotform Silver plan
 
-Silver is for you if your business is growing and you have more forms or more traffic. Jotform marks it as the best value.
+Silver suits a growing business with more forms or more traffic, and it's the plan we recommend to most people who pay for Jotform.
 
-The price tells you why. You pay $39 a month billed yearly, only $5 more than Bronze, or $49 billed monthly. For that you get double the forms and more than double the submissions:
+It costs $39 a month billed yearly, $5 more than Bronze, or $49 billed monthly. That $5 raises every limit except the single user:
 
-- 50 forms, with 500 fields each
-- 2,500 submissions a month, and 25,000 stored in total
-- 250 payments and 250 signed documents a month
-- 10 GB of space and 1,000,000 views a month
-
-Two things stay the same as on Bronze: you have one user, and you don't get HIPAA features.
-
-This is where your soccer club ends up, with room for all 120 payments. If you're a registered nonprofit, the 50% discount would bring Silver's yearly-billed price down to $19.50 a month.
-
-:::photo hands-in-the-air
-note: check | 120 families registered | Every payment went through
+:::compare
+left: Bronze, $34 a month
+right: Silver, $39 a month
+25 forms | 50 forms
+1,000 submissions a month | 2,500 submissions a month
+100 payments a month | 250 payments a month
+1 GB of space | 10 GB of space
+100,000 views a month | 1,000,000 views a month
 :::
 
-If you're torn between Bronze and Silver, this is the one we'd point you to. You may never need the extra room, but at $5 a month you won't mind having it.
+Each form can have 500 fields, and you can store 25,000 submissions in total. Two things stay the same as on Bronze: there is one user, and there are no HIPAA features.
+
+Silver is the club's plan, with room for all 120 payments. As a nonprofit it would pay half, which brings the yearly-billed price down to $19.50 a month.
 
 ## Jotform Gold plan
 
-Gold is for you if you have a lot of volume, or if you run a health business that needs HIPAA features. It's the only plan below Enterprise that has them.
+Gold suits a business with high volume, or a health practice that needs HIPAA features. It is the only plan below Enterprise that has them.
 
-You'll pay $99 a month billed yearly, or $129 billed monthly. Your limits go up to:
+It costs $99 a month billed yearly, or $129 billed monthly, and raises the limits to:
 
 - 100 forms, with 1,000 fields each
 - 10,000 submissions a month, and 100,000 stored in total
 - 1,000 payments and 1,000 signed documents a month
 - 100 GB of space and 10,000,000 views a month
 
-It's still a single-user plan, which may give you pause at this price. The jump from Silver is large too, at $60 more a month on yearly billing.
-
-So unless you need HIPAA features or you have the volume to match, you'll usually be happy on Silver.
+Gold costs $60 a month more than Silver on yearly billing, and it is still a single-user plan. Stay on Silver unless you need HIPAA features or have the volume to match.
 
 ## Jotform Enterprise plan
 
-Enterprise is for you if you're in a larger organization and you need many users in one account, single sign-on or a set data region.
+Enterprise suits a larger organization that needs many users in one account, single sign-on or a set data region. There is no public price, so you ask Jotform's sales team for a quote.
 
-You won't find a public price, so you'd ask Jotform's sales team for a quote. You get unlimited forms and submissions, HIPAA features and:
+It includes unlimited forms and submissions, HIPAA features and:
 
-- **User management:** You can have many people working in one account.
-- **Single sign-on (SSO):** Your staff get in with their company login.
-- **Your own branding and domain:** Your forms look like they come from you.
-- **Data residency:** You choose the region where your data is kept.
-- **Extra help:** You get service level agreements, dedicated support and professional services.
+- **User management:** many people can work in one account.
+- **Single sign-on (SSO):** staff use their company login.
+- **Your own branding and domain:** forms look like they come from you.
+- **Data residency:** you choose the region where your data is kept.
+- **Extra help:** service level agreements, dedicated support and professional services.
 
-:::figure consent
-:::
-
-It's the only Jotform plan made for a team, so you'd be asking for a quote even if all you need is a second login.
+It's also the only Jotform plan made for a team, so you need a quote even if all you want is a second login.
 
 ## What the Jotform free plan doesn't include
 
-You get most of Jotform's features for free, so what you're missing is mostly room to grow:
+Starter has most of Jotform's features. What it lacks is room:
 
-- **More forms.** Five forms is a low ceiling if you build a new one for each use.
-- **More submissions.** 100 a month is plenty for your contact form. A lead form with real traffic will pass it.
-- **Long-term storage.** You can store only 500 submissions in total across your account.
-- **Payments at volume.** The free plan stops you at 10 payments a month.
-- **Your own brand.** You'll have Jotform branding on forms and signed documents until you pay.
-- **HIPAA features.** You need Gold or Enterprise for these.
-- **A second user.** You'd need Enterprise for this one, since no plan below it adds more users.
+| What you're missing | Free limit | The first plan that fixes it |
+|---|---|---|
+| More forms | 5 | Bronze |
+| More submissions | 100 a month | Bronze |
+| Long-term storage | 500 in total | Bronze |
+| Payments at volume | 10 a month | Bronze |
+| Your own brand | Jotform branding | Bronze |
+| HIPAA features | None | Gold |
+| A second user | 1 user | Enterprise |
 
-Bronze fixes the first five for you. The last two are the expensive ones, so if you need either, you can skip the small plans and look at Gold or Enterprise from the start.
+Bronze fixes the first five. If you need either of the last two, skip the small plans and look at Gold or Enterprise from the start.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to make a form with the rest of your team, each of you on your own login.
 
 ## Hidden costs of Jotform
 
-Jotform doesn't keep any of these secret. They're just easy to miss when you have a row of pricing pages open.
+All of these are on Jotform's own pages. They're easy to miss when you compare several tools at once.
 
 ### 1. Each person who builds forms needs their own account
 
-You get one user on every plan below Enterprise. If two or three of you make forms, you'll each need a separate account, or you'll have to move to Enterprise.
+Every plan below Enterprise has one user. If two or three people make forms, each one needs a separate account, or the team moves to Enterprise.
 
-At your soccer club, you and the treasurer would each need an account, even though you're working on the same season.
+List who has to sign in before you buy. At the soccer club, the list is shorter than it first looks:
+
+:::board
+title: Who needs a Jotform login?
+columns: Person | What they do | What they need
+You | Build and edit the forms | #Account 1
+Treasurer | Checks the season fees | #Account 2
+Coach | Reads the player list | +A copy from you
+pop: users | Two accounts for one club | Each has its own price
+:::
+
+If the treasurer can also work from a copy, one account is enough. The club's costs below assume that.
 
 ### 2. You can't raise one limit without the others
 
-Jotform's pricing page lists no add-ons for a single limit. If you only need more forms, you move up a plan and pay for all of its limits.
-
-That's what happens to your club. You pay for 50 forms and 2,500 submissions so you can take 20 more payments than Bronze allows.
+Jotform's pricing page lists no add-ons for a single limit. If you only need more payments, you move up a plan and pay for all of its limits. The club pays for 50 forms and 2,500 submissions to take 20 more payments than Bronze allows.
 
 ### 3. Monthly billing costs up to $30 more a month
 
-If you'd rather pay by the month, you'll add:
-
-- $5 a month on Bronze
-- $10 a month on Silver
-- $30 a month on Gold
+Paying by the month adds $5 on Bronze, $10 on Silver and $30 on Gold:
 
 :::chart
 title: Paying by the month or for a year
@@ -250,67 +246,98 @@ Silver: 49 | 39
 Gold: 129 | 99
 :::
 
-Monthly can still be the cheaper choice for you if you only need Jotform for one season and cancel after it.
+Monthly billing is still cheaper if you need the higher limits for only a month or two, as the club's numbers below show.
 
 ### 4. HIPAA features start at $99 a month
 
-If you collect health data, Gold is the lowest plan you can use for its HIPAA features. That's $99 a month billed yearly, even if all you have is one short intake form.
+If you collect health data, Gold is the lowest plan with HIPAA features. That is $99 a month billed yearly, even for one short intake form.
 
 ### 5. Old submissions fill up your storage
 
-Your busy form can reach the total stored limit before the monthly one, especially on the free plan. At 100 submissions a month, you'd have five months of answers before you hit 500.
+A busy form can reach the total stored limit before the monthly one, especially on the free plan. At 100 submissions a month, it takes five months:
 
 :::steps
 title: How a steady form fills your free storage
-form | Your first month | 100 answers stored
-layers | Your third month | 300 answers stored
-save | Your fifth month | 500, and you're full
+form | Month 1 | 100 answers stored
+layers | Month 3 | 300 answers stored
+save | Month 5 | 500 stored, and it's full
 :::
 
-You wouldn't have gone over your monthly limit once in that time, which is why it can feel so unfair.
+You would reach that point without going over the monthly limit once. Check your stored total every month or two if you stay on Starter.
 
 ### Ways to pay less for Jotform
 
-You'll be glad to hear there's good news here too. A few things bring your price down or make a wrong choice easier to undo:
+Four things bring the price down or limit the cost of a wrong choice:
 
-- **Nonprofits and schools** get 50% off Bronze, Silver and Gold, and 30% off Enterprise.
-- **Yearly billing** saves you up to 20%.
-- **The 30-day refund** gives you a payment back in full if you cancel within 30 days, and you can cancel at any time.
+- **The nonprofit and school discount** takes 50% off Bronze, Silver and Gold, and 30% off Enterprise.
+- **Yearly billing** saves up to 20%.
+- **Paying for busy months only** works if one season brings most of your payments. Take a monthly plan, then downgrade to Starter afterward.
+- **The 30-day refund** returns a payment in full if you cancel within 30 days. After that you can still cancel at any time.
 
-***Pro tip:** If you qualify for the nonprofit or school discount, you'll want to work out your discounted price before you compare tools. Half off Silver costs you less than full-price Bronze.*
+For the club, where nearly all fees arrive in August, the choice makes a large difference:
+
+:::chart
+title: What Silver costs the club for one year
+unit: $
+pick: August only, then Starter
+Billed monthly all year: 588
+Billed yearly: 468
+Billed yearly, nonprofit price: 234
+August only, then Starter: 49
+:::
+
+Before you downgrade, check that what you keep fits Starter: 5 forms, 500 stored submissions and 10 payments a month. Save a copy of your registrations first.
+
+***Pro tip:** If you qualify for the nonprofit or school discount, work out your discounted price before you compare tools. Half-price Silver costs less than full-price Bronze.*
 
 ## Is Jotform worth it?
 
-If you work alone, often yes. It's a harder choice if you're a team, because every plan below Enterprise is for one user.
+For one person, often yes. For a team it's harder to justify, because every plan below Enterprise has a single user.
 
-Jotform is a good fit for you if you:
+**Strong fit** if you:
 
-- Need a lot of field types and widgets in one place
-- Work in health and want HIPAA features without a sales call
-- Like to try things first, since the free plan includes the standard features
+- Need many field types and widgets in one place
+- Work in health care and want HIPAA features without a sales call
+- Want to test the standard features on a free plan first
 
-You may find it fits you less well if you:
+**Look elsewhere** if you:
 
-- Share form work, because your team either shares a login or talks to sales
-- Build many small forms, since the form caps can catch you out
+- Share form work with other people
+- Build many small forms, since the form caps arrive early
 - Need to raise only one limit
 
-If you do choose a paid plan for yourself, we'd look at Silver billed yearly first. It's often your best deal, at $5 a month more than Bronze.
+If you choose a paid plan for yourself, start with Silver billed yearly.
 
 ## The best Jotform alternatives
 
-You have plenty to choose from, and the right one depends on the limit you've run into. We compared 8 of them by users, form limits and price in [the best Jotform alternatives](/blog/best-jotform-alternatives).
+The right alternative depends on the limit you've reached. We compared 8 tools by users, form limits and price in [the best Jotform alternatives](/blog/best-jotform-alternatives).
 
-[Claritia](/) is one of them, and since it's ours, you'll want to weigh this part accordingly. It's made for small teams who share the work, so you get unlimited forms and unlimited teammates on every plan. After someone submits, it can start your follow-up email, and from Growth it can add the lead to your CRM too.
+[Claritia](/) is one of them, and it's our product, so check this section against both pricing pages. It suits small teams that share the work, because every plan has unlimited forms and unlimited teammates. The number of people changes the comparison, billed yearly:
 
-:::window tasks
+| Your team | Jotform | Claritia |
+|---|---|---|
+| 1 person, 1,000 submissions a month | Bronze, $34 a month | Growth, $39 a month |
+| 1 person, 2,500 submissions | Silver, $39 a month | Pro, $119 a month |
+| 2 people, 1,000 submissions | Two Bronze accounts, $68 a month | Growth, $39 a month |
+| 3 people, 2,000 submissions | Three Bronze accounts, $102 a month | Growth, $39 a month |
+
+For one person, Jotform costs less or about the same. Once two people each need a paid account, Claritia costs less, up to 2,000 submissions a month.
+
+The other difference is what happens after someone submits. Claritia can send a follow-up email by itself, and from Growth you write it in your own words and add the contact to your CRM. A family that registers could get this:
+
+:::email
+from: Your soccer club
+subject: Leo is registered for the fall season
+Hi Carla, thank you. Leo is on the Under 10 list and your season fee is paid.
+Practice starts the first week of September. We'll send the team and the coach's name before then.
+button: See the season calendar
 :::
 
-When your form is ready, you decide where people find it. You could put it on your club's site, for instance, and print a code for the clubhouse door.
+You can put the form on the club's site, or print its QR code for the clubhouse door:
 
 ![Claritia's Share screen, with the form link, the embed code and the ways a form can show](/assets/blog/ui/ui-forms-share.webp)
 
-Your price depends on how many emails you send, and social posts are included:
+Claritia's price depends on how many emails you send, and social posts are included:
 
 | Claritia plan | Price monthly | Price yearly | What you get each month |
 |---|---|---|---|
@@ -320,51 +347,52 @@ Your price depends on how many emails you send, and social posts are included:
 | Scale | $399 a month | $319 a month | Unlimited submissions, 200,000 emails, 15,000 AI credits, Salesforce, your own domain for forms |
 | Enterprise | Custom | Custom | Custom volume and a named account manager |
 
-If you need more email on a paid plan, you can add 10,000 a month for $10.
+On a paid plan, you can add 10,000 emails a month for $10.
 
-You'd still be better off with Jotform in a few cases:
+**Stay with Jotform if:**
 
 - You need HIPAA features, which Claritia doesn't list
 - You rely on Jotform's widgets, since Claritia has fewer
-- You want a big app marketplace, or a Zapier or Make app, because Claritia is newer and doesn't have those listed yet
+- You want a large app marketplace, or a Zapier or Make app, which Claritia doesn't have listed yet
 - You need a free plan that lasts past 30 days
+- You work alone and qualify for the 50% discount, like the soccer club
 
-If none of those sound like you, you can have a look at [Claritia's form features](/products/forms) or browse the [form templates](/templates).
+To look closer, see [Claritia's form features](/products/forms) or open the [season registration template](/templates/sports-season-registration) and change the questions.
 
 ## FAQs about Jotform pricing
 
 ### Does Jotform have a free plan?
 
-Yes. It's called Starter, and you can keep it for good. As its one user, you get 5 forms, 100 submissions a month and 100 MB of space, with Jotform branding on every form.
+Yes. It's called Starter, and you can keep it for good. It gives one user 5 forms, 100 submissions a month and 100 MB of space, with Jotform branding on every form.
 
 ### What are the limits of the Jotform free plan?
 
-The main ones you'll notice are 5 forms, 100 submissions a month and 500 stored submissions in total.
+The main ones are 5 forms, 100 submissions a month and 500 stored submissions in total.
 
-You also get 100 MB of space, 10,000 form views a month and 100 fields a form, plus 10 payments and 10 signed documents a month.
+There is also 100 MB of space, 10,000 form views a month, 100 fields a form, and 10 payments and 10 signed documents a month.
 
 ### How much is Jotform per month?
 
-If you pay monthly, Bronze is $39 a month, Silver is $49 and Gold is $129. Billed yearly, you'd pay $34, $39 and $99. Enterprise has custom pricing.
+Billed monthly, Bronze is $39, Silver is $49 and Gold is $129. Billed yearly, they cost $34, $39 and $99 a month. Enterprise has custom pricing.
 
 ### Does Jotform charge per user?
 
-No, you pay one price per account. The catch is that you only get one user on plans below Enterprise, so your team would need Enterprise to work in one account.
+No, you pay one price per account. Plans below Enterprise include only one user, so a team needs Enterprise to work in one account.
 
 ### Does Jotform offer discounts?
 
-Yes. If you're a nonprofit or a school, you get 50% off Bronze, Silver and Gold and 30% off Enterprise. You also save up to 20% when you pay yearly.
+Yes. If you're a nonprofit or a school, you get 50% off Bronze, Silver and Gold, and 30% off Enterprise. Yearly billing saves up to 20%.
 
 ### Can I get a refund from Jotform?
 
-Yes, if you cancel within 30 days of a payment. Jotform says you'll get a full refund in that case, and you ask its support team for it.
+Yes, if you cancel within 30 days of a payment. Jotform says it refunds the payment in full, and you request it from the support team.
 
 ## Get started with Claritia
 
-Once you know which Jotform limit you'd hit first, whether that's forms, payments, storage or users, you can choose the plan that clears it and stop worrying about the rest.
+Find the Jotform limit you'd reach first, whether that's forms, payments, storage or users. The cheapest plan that clears it is the one to buy.
 
-If your limit is people or forms, you could try Claritia next to it. You can pick a template or describe the form you need in one sentence, then invite whoever shares the work with you.
+If the limit is people or forms, try Claritia next to it. Pick a template or describe the form you need in one sentence, then invite whoever shares the work.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first form today, with no card needed.
 
-You can compare plans on our [pricing page](/pricing), or start from one of our [form templates](/templates) and change what you need. Good luck with sign-up week, whatever yours looks like.
+You can also compare plans on our [pricing page](/pricing), or start from one of our [form templates](/templates).
