@@ -4,7 +4,7 @@ description: Move your Mailchimp audience to Claritia in seven steps. See what t
 category: Email
 kind: switch
 logos: /assets/logos/mailchimp.svg
-date: 2027-01-05
+date: 2026-12-26
 ---
 
 Moving from Mailchimp to Claritia takes two jobs: importing your contacts, and rebuilding the templates, forms and automations around them. The import takes a few minutes. The rebuild takes about an afternoon.
