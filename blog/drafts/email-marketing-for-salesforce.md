@@ -147,7 +147,7 @@ There are a few settings to agree on with sales before you connect the two. They
 
 [Campaign Monitor](https://www.campaignmonitor.com/pricing/) is an email marketing tool with a drag-and-drop builder and no charge for logins. That second part is more useful here than it sounds. Six salespeople can each have an account and check what their leads received this morning. They'll stop asking you.
 
-It names Salesforce as one of its 250+ integrations, and the pricing page stops there. So you'll have to ask: who built the connector and who supports it, do opens and clicks go back to Salesforce, and which plan does it need? If the answers are vague, that's an answer.
+The Salesforce link is a separate app from another company, Beaufort 12, with a bill of its own. It [starts at $25 a month](https://www.beaufort12.com/campaignmonitor/pricing) for up to 10,000 subscribers, as of December 26, 2026, and it shows opens and clicks on the lead or contact in Salesforce. Campaign Monitor's own pricing page doesn't mention that second bill, so put it in your sums now. And ask who picks up the phone when the two stop talking.
 
 The trial lasts 30 days, with 500 contacts. That's plenty for the test further down.
 
@@ -157,7 +157,7 @@ The trial lasts 30 days, with 500 contacts. That's plenty for the test further d
 - A 30-day trial
 
 **Cons:**
-- The pricing page says very little about how Salesforce connects
+- The Salesforce app comes from another company and costs extra
 - Lite caps your sends at five times your contacts
 - Phone support only on Premier
 
@@ -165,6 +165,7 @@ The trial lasts 30 days, with 500 contacts. That's plenty for the test further d
 - Lite: $117
 - Essentials: $182
 - Premier: $300
+- The Salesforce app: from $25 on top
 
 ### 5. Salesforce Marketing Cloud
 
@@ -194,7 +195,7 @@ Let's give them all the same customer. It's a made-up company that sells fridges
 | Tool and plan | How it connects | For 9,000 contacts | Can all eight log in? |
 |---|---|---|---|
 | [Mailchimp Standard](https://mailchimp.com/pricing/marketing/) | App by Beaufort 12 | $135, plus the app | 5 seats |
-| Campaign Monitor Essentials | On its list of integrations, so ask | $182 | Yes |
+| Campaign Monitor Essentials | App by Beaufort 12 | $182, plus $25 for the app | Yes |
 | Claritia Scale | Built in, both ways, every 5 minutes | $399, or $319 billed yearly | Yes |
 | ActiveCampaign Enterprise | Listed as a premium integration | $589, billed yearly | 5 users |
 | Marketing Cloud | Salesforce's own | Ask for a quote | Ask |
