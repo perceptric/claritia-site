@@ -1,302 +1,325 @@
 ---
 title: Abandoned Cart Email: 8 Examples and When to Send Them (2027)
-description: Copy 8 abandoned cart email examples with timing and notes, see which tools send them for you (one is free on Shopify), and learn when to offer a discount.
+description: Learn what an abandoned cart email is, when to send it and what to write. Includes 8 templates to copy, a 3-email schedule and the tools that can send them.
 category: Email
 kind: email
 date: 2027-05-03
 ---
 
-Ada has a $68 walnut cutting board in her cart. She's typed in her email address and her street, and she's looking for her card. Then the page adds $7 for shipping, she says "hm", and behind her the pasta boils over.
+An abandoned cart email is an automatic message sent to a shopper who added products to their cart, entered an email address and left without paying. It shows what they picked and links back to the checkout so they can finish the order.
 
-Two hours later she still hasn't come back. Was it the seven dollars or the pasta?
+Most stores lose sales at this step for reasons they could fix. Shipping costs more than the shopper expected, the payment fails, or a question about size or delivery goes unanswered. The shopper leaves, and the store has no way to follow up unless an email goes out automatically.
 
-Your store can't tell you. All it knows is that a cart is sitting there. So most shops send "Oops, you forgot something", which is a slightly odd thing to say to a woman who knows exactly what she left and has just spent ten minutes cleaning a stove.
+This guide explains when to send abandoned cart emails and what to put in them. It includes 8 templates you can copy, and a comparison of the tools that can send them.
 
-A good abandoned cart email works in both cases. It takes her back to the cart in one tap, in case it was the pasta, and it answers the question she had, in case it was the money. Here are eight of them to copy, with the timing, and the tools that can send them. One of those tools is ours, and it only does this for Shopify stores.
+## Key takeaways
 
-:::answer
-Send up to three abandoned cart emails: a reminder within one to four hours, an answer to a likely doubt the next day, and a last note around day three. Stop the moment the person buys.
+- Send up to 3 emails: a reminder 1 to 4 hours after the shopper leaves, an answer to a common question the next day, and a final email around day 3.
+- Show the product, the price and the shipping cost in the first email. Unexpected shipping is one of the most common reasons to leave.
+- Keep discounts for the last email. If you offer one every time, regular customers learn to wait for it.
+- Stop the sequence as soon as the shopper buys.
+- Shopify includes abandoned checkout emails for free. Other platforms need a tool that connects to the checkout.
 
-- If you're on Shopify, checkout reminders are free. Start with those.
-- Put the shipping cost in the first email.
-- Keep any discount for the third one, or don't offer it at all.
-:::
+## Why shoppers abandon their carts
 
-## Why do people abandon their carts?
+Some shoppers are only comparing prices, and an email won't change that. The others usually leave for one of these reasons:
 
-Some of them were only looking. A cart is also a wish list, and there's nothing you can send that turns a wish into $68.
+- **Extra costs:** shipping or tax appears late in the checkout.
+- **Unanswered questions:** they aren't sure about the size, the material or the return policy.
+- **Checkout problems:** the card is declined, or a form field shows an error.
+- **Bad timing:** they were interrupted, or they want to check with someone first.
 
-The rest had a question, and you probably know what it was, because other people have been asking it in your inbox. Read the last 30 messages from people who hadn't bought yet, and sort them by topic. Ada's store is one we made up, called Wren & Walnut, and Sam, who runs it, finds this:
+Each reason needs a different email, so find out which one is most common in your store before you write anything. Read the last 30 messages from people who asked a question before buying, and group them by topic.
+
+Here is what that looks like for a sample store that sells wooden kitchenware:
 
 :::board
-title: What 30 shoppers asked before buying
-columns: Topic | Questions | Use example
+title: Questions from 30 shoppers before they bought
+columns: Topic | Questions | Template to use
 Shipping cost | 12 of 30 | #1 or 7
-How the wood looks in person | 8 of 30 | #4
-Which size fits a counter | 6 of 30 | #3
+How the product looks in person | 8 of 30 | #4
+Which size to order | 6 of 30 | #3
 Payment didn't go through | 4 of 30 | #2
-pop: search | Shipping comes up most | So the first email states the cost
+pop: search | Shipping comes up most | State the cost in the first email
 :::
 
-It takes about half an hour, and it decides what your emails should say. Without it you're guessing between eight templates, and people who guess tend to pick the discount.
+In this store, shipping is the main concern. The first email should therefore show the shipping cost, and the last one could offer free shipping.
 
-## When to send an abandoned cart email
+## When to send abandoned cart emails
 
-For most things under about $150, this works:
+A sequence of 3 emails over 3 days works for most products under about $150.
 
-| Email | When | What it's for | Examples |
+| Email | When to send | Purpose | Templates |
 |---|---|---|---|
-| First | 1 to 4 hours after they leave | Getting them back to the cart | 1 or 5 |
-| Second | The next day | Answering a doubt | 2, 3 or 4 |
-| Third | Around day 3 | A small offer, or a goodbye | 7 or 8 |
+| Email 1 | 1 to 4 hours after they leave | Remind them and link back to the cart | 1 or 5 |
+| Email 2 | The next day | Answer a likely question | 2, 3 or 4 |
+| Email 3 | Around day 3 | Make a small offer, or close the cart | 7 or 8 |
 
-If they left at two on a Monday afternoon and never bought, it would look like this:
+For a shopper who leaves on Monday at 2 pm, the schedule looks like this:
 
 :::week
-title: Ada's cart emails, if she never buys
-Mon, 2 pm | form | Ada leaves the checkout | Board in cart, $68
-Mon, 4 pm | mail | First email | A reminder
-Tue, 10 am | chat | Second email | An answer to a doubt
-Thu, 10 am | flag | Third email | The last one
-pop: check | One order ends the series | Nothing more is sent after she buys
+title: A 3-email abandoned cart sequence
+Mon, 2 pm | form | Shopper leaves | Checkout not finished
+Mon, 4 pm | mail | Email 1 | Cart reminder
+Tue, 10 am | chat | Email 2 | Answer to a question
+Thu, 10 am | flag | Email 3 | Offer or last reminder
+pop: check | Stop after a purchase | No more emails once they buy
 :::
 
-Ten minutes after she leaves is too soon. She's still holding the pan. By the next evening, on the other hand, she may own somebody else's cutting board.
+Adjust the timing to the price of the product. Expensive items take longer to decide on, so send the emails after 1 day, 3 days and a week. For a low-cost item, one reminder and one follow-up are enough.
 
-If you sell something expensive, slow the whole thing down to one day, three days and a week. Nobody buys a $2,000 bicycle without mentioning it at home first, and example 6 is for the middle of that conversation.
+## What to include in an abandoned cart email
 
-Then stop. Someone who has ignored three emails about a cutting board has given you an answer.
+Every email in the sequence needs these elements:
 
-## 8 abandoned cart email examples
+- **The product:** its name, photo and price, exactly as the shopper left it.
+- **The full cost:** shipping included, so there is no surprise at the checkout.
+- **One button:** a link that opens the saved cart, on any device.
+- **A way to ask a question:** a reply address that a person reads.
+- **An unsubscribe link and your postal address:** many countries require both in marketing emails.
 
-Each one is for a different kind of store, because a pair of boots and a teak desk leave people wondering about different things. Most tools can add the photo, the name and the price for you. The rest has to be true at your place.
+Most email tools fill in the name, photo and price automatically. The rest of the message is yours to write.
 
-### 1. Simple cart reminder email
+## 8 abandoned cart email templates
 
-:::copy Reminder, two hours later
-**Subject:** Your walnut board is still here
+Replace the text in brackets with your own details before you use these templates.
 
-Hi Ada,
+### 1. Simple cart reminder
 
-You left a long walnut board in your cart this afternoon, so I've kept everything as you had it.
+Use this as the first email, 1 to 4 hours after the shopper leaves. It works for any store.
 
-Long walnut board: $68
-Shipping: $7
-Leaves our workshop within two business days
+:::copy Simple cart reminder
+**Subject:** Your [product] is still in your cart
 
-[Back to my cart]
+Hi [First name],
 
-If something's holding you up, reply and ask. It comes to me.
+You left a [product] in your cart, and we've saved it for you.
 
-Sam
-Wren & Walnut
+[Product]: [price]
+Shipping: [cost]
+Delivery: [number] business days
+
+**[Return to your cart]**
+
+If you have a question before you order, reply to this email and our team will help.
+
+[Your name]
+[Store name]
 :::
 
-It has the shipping cost in it, on its own line, before she clicks. That looks like bad salesmanship. But if $7 was the problem, she'll meet it again at the checkout, and it's better that she's already made peace with it.
+The shipping cost appears before the shopper clicks. If shipping was the reason they left, they can decide right away.
 
-### 2. Checkout problem email
+### 2. Checkout problem
 
-:::copy Did the page break?
-**Subject:** Did something go wrong at checkout?
+Send this the next morning to people who reached the payment step. It helps you find technical problems as well as recover the order.
 
-Hi Luis,
+:::copy Checkout problem
+**Subject:** Did you have trouble checking out?
 
-I look after orders at Paddle Loft, and yours stopped at the payment step.
+Hi [First name],
 
-If the page froze or your card was refused, I'm sorry. Tell me what you saw and I'll look into it today. You can also call me on 555-0148 between 9 and 5, and we'll do it by phone.
+Your order stopped at the payment step. If the page showed an error or your card was declined, we'd like to fix it.
 
-Your dry bag and paddle leash are still in the cart.
+Reply and tell us what you saw. You can also order by phone at [phone number], [opening hours].
 
-[Finish my order]
+Your items are still in your cart:
 
-Kit
-Paddle Loft
+**[Finish your order]**
+
+[Your name]
+[Store name]
 :::
 
-Send this one the next morning, to people who reached the payment page. Most will have changed their minds. And once in a while you get this:
+Keep a record of the replies. If several people report the same error, pass it to whoever manages your checkout, because other shoppers are likely leaving without telling you.
 
-:::chat
-Luis: The page said my zip code was invalid. I tried twice and gave up.
-You: Thank you for telling me. The checkout was rejecting zip codes that start with a zero. It's fixed, and your cart is saved.
-Luis: It worked this time. Thanks for the quick reply.
+### 3. Sizing help
+
+Use this for clothing, shoes and anything else that comes in sizes.
+
+:::copy Sizing help
+**Subject:** Not sure which size to order?
+
+Hi [First name],
+
+The [product] in your cart runs [small / true to size / large]. Here is what we recommend:
+
+- If you usually wear the same size, order that size.
+- If you're between two sizes, order the [larger / smaller] one.
+- If you have wide feet, choose the [wide version].
+
+If it doesn't fit, you can exchange it within [number] days. [We pay for return shipping.]
+
+**[Choose your size]**
+
+[Your name]
+[Store name]
 :::
 
-Everyone in Boston had been leaving that store for weeks. They weren't going to write in about it. They just bought a dry bag somewhere else.
+Give a clear recommendation in the email itself. A link to a size chart leaves the shopper with the same question. Your customer service team already knows which sizing questions come up most.
 
-### 3. Sizing help email
+### 4. Customer reviews
 
-:::copy Which size to order
-**Subject:** Between two sizes? Here's what I'd do
+Use this when shoppers can't judge the product from photos, such as furniture, lighting or skincare.
 
-Hi Hannah,
+:::copy Customer reviews
+**Subject:** What customers say about the [product]
 
-The Harbor boots in your cart run snug, and size is what people ask us about most. So:
+Hi [First name],
 
-- If you wear the same size in everything, order that one.
-- If you're between two, take the bigger one and a thicker sock.
-- If your feet are wide, choose the W. It costs the same.
+If you're still deciding on the [product], here is what two customers say about it:
 
-If we've got it wrong, send them back within 60 days. We pay for the shipping both ways on an exchange.
+"[Review about the main benefit]"
+[First name, city]
 
-[Choose my size]
+"[Review that mentions a limitation]"
+[First name, city]
 
-Elsa
-Norrby Boots
+[One sentence that answers the limitation.]
+
+**[See the product]**
+
+[Your name]
+[Store name]
 :::
 
-"See our size guide" makes Hannah find a tape measure. This makes the decision for her, and promises that a wrong guess costs nothing. Get yours from whoever answers the emails at your place, because they've been giving this speech for years.
+Use real reviews from customers who agreed to be quoted. Including one that mentions a limitation makes both easier to trust, and it lets you explain how you handle the issue.
 
-### 4. Customer review email
+### 5. One-of-a-kind item
 
-:::copy Two honest reviews
-**Subject:** What owners say about the clay lamp (including one complaint)
+Use this for vintage, handmade or used products. Send it within 1 to 2 hours, because another shopper may buy the item first.
 
-Hi Owen,
+:::copy One-of-a-kind item
+**Subject:** The [product] in your cart is the only one we have
 
-A photo of a lamp in daylight doesn't tell you much. Here's what two people who own the clay reading lamp say about it:
+Hi [First name],
 
-"[A real review about the light in the evening]"
-[First name, town]
+You have the [product] in your cart. We only have one, and we can't reserve it.
 
-"[A real review that mentions the short cord]"
-[First name, town]
+Here are a few details that the photos don't show:
 
-They're right about the cord. It's short. If you'd like an extension, say so when you order and I'll put one in the box for free.
+- [Condition or sign of wear]
+- [Repair or restoration]
+- [Size or delivery detail]
 
-[See the lamp again]
+Delivery costs [cost] within [area].
 
-Juno
-Low Lamp Studio
+**[View the item]**
+
+If it sells before you order, reply and tell us what you're looking for.
+
+[Your name]
+[Store name]
 :::
 
-The complaint is what makes the other review believable. Fill the gaps with real words from real customers who've said yes to being quoted. If you don't have any yet, use a different email and come back to this one in a few months.
+Only use this template when the item really is the last one. Shoppers who see the same "only one left" message every week stop believing it.
 
-### 5. One-of-a-kind item email
+### 6. High-price item
 
-:::copy There's only one
-**Subject:** The teak desk (three things the photos don't show)
+Use this for products that take time to decide on, such as bicycles, furniture or equipment. Wait 2 to 3 days before you send it.
 
-Hi Priya,
+:::copy High-price item
+**Subject:** Questions about the [product]?
 
-You had the teak desk with the brass handles in your cart. It's the only one, and I can't reserve it while you think, so here's what I'd want to know:
+Hi [First name],
 
-- The left drawer sticks when it's humid.
-- I re-oiled the top in March.
-- It comes apart in two pieces, so it'll go up a narrow staircase.
+The [product] is a big purchase, and most customers have a few questions first. The two we hear most are:
 
-Delivery within 50 miles is $60, and we carry it in.
+- [Question 1]: [short answer]
+- [Question 2]: [short answer]
 
-[See the desk]
+Tell me how you plan to use it, and I'll recommend the right model for you.
 
-If somebody beats you to it, tell me what you were looking for. I'm at estate sales most weekends.
+**[Ask an expert]**
 
-Frank
-Ivy Row Vintage
+Your cart is saved. [You can also pay in monthly installments.]
+
+[Name and job title]
+[Store name]
 :::
 
-Send it within an hour or two, and only if it's true. If you make 400 of something a week, "only one left" will be found out the following Tuesday by the first person who checks. Frank can say it because there's one desk, and because he told her about the drawer.
+Name a specific person who knows the product. If a cheaper model fits the shopper's needs, recommend it. You're more likely to make a sale and avoid a return.
 
-### 6. High-price item email
+### 7. Free shipping offer
 
-:::copy Offer an expert
-**Subject:** Questions about the Ford 3?
+Use this as the last email if shipping is the most common concern in your store.
 
-Hi Colm,
+:::copy Free shipping offer
+**Subject:** Free shipping on your order until [day]
 
-The Ford 3 is a lot of bicycle, and a lot of money. People usually ask me two things before they decide: which frame size, and whether the electric one is worth it.
+Hi [First name],
 
-Send me your height, where you'll be riding and how hilly it is, and I'll tell you what I'd buy. It might be the cheaper one.
+Your [product] is still in your cart. Order by [day] and we'll cover the shipping.
 
-[Ask Rhona]
+Use code **[CODE]** at checkout.
 
-Your cart's saved. You can also spread the cost over six months.
+**[Get free shipping]**
 
-Rhona, workshop manager
-Fell & Ford Bicycles
+The code expires at midnight on [day].
+
+[Your name]
+[Store name]
 :::
 
-Wait two or three days before this one. If Colm writes back that he's 5 ft 10 and rides six miles of flat road to work, Rhona should tell him to skip the electric version. She'll lose some money on the bicycle, and he'll send her his whole office.
+Free shipping removes the extra cost without lowering the price of the product. Leave out anyone who received a code in the last 2 months, so customers don't get used to abandoning a cart to receive one.
 
-### 7. Free shipping email
+### 8. Last reminder
 
-:::copy A small offer, day three
-**Subject:** Free shipping on your soap box until Sunday
+Use this as the last email if you don't want to make an offer.
 
-Hi Bette,
+:::copy Last reminder
+**Subject:** Your cart expires on [day]
 
-Sea salt, oat and rosemary: your soap box is still in your cart.
+Hi [First name],
 
-If you'd like to try them, I'll cover the shipping. Type **SOAPBOX** at checkout before midnight on Sunday.
+We save carts for [number] days, so yours will be cleared on [day].
 
-[Get free shipping]
+**[Return to your cart]**
 
-Whenever you get them, stand each bar on a dish that drains. It'll last a lot longer.
+If the [product] wasn't right for you, could you tell us why? A one-word reply helps: price, size, color or delivery.
 
-Morwenna
-Saltmarsh Soap
+This is the last email we'll send about this order.
+
+[Your name]
+[Store name]
 :::
 
-If you're going to give something away, this is the thing to give. It removes the one cost that nobody enjoys paying, and your soap still costs what it costs.
+Check how long your store saves a cart before you name a date. Read the replies too. If the same reason keeps coming up, fix that on the product page.
 
-Leave out anyone who got a code in the last two months, though. Regular customers work this out surprisingly fast: fill the cart, close the tab, wait until Thursday.
+## Common abandoned cart email mistakes
 
-### 8. Last cart reminder email
+Some common phrases make shoppers less likely to open the email. These are easy to replace:
 
-:::copy The goodbye
-**Subject:** I'm clearing your cart on Friday
-
-Hi Dana,
-
-We keep carts for seven days, so yours goes on Friday. The yellow raincoat's still in it.
-
-[Keep the raincoat]
-
-If it wasn't right for you, would you tell me why? One word is enough: price, size, color.
-
-I won't write about it again. Thanks for having a look.
-
-Tess
-Pip & Bramble
-:::
-
-This is the one I'd use if you don't want to make an offer. It gives a real deadline, so check how long your store keeps a cart before you name a day. And read the one-word answers. If "color" comes back nine times, you've learned something about yellow.
-
-## What not to write in a cart email
-
-| You write | They think | Try |
+| Avoid | Why | Write this instead |
 |---|---|---|
-| "Oops, you forgot something" | "I didn't" | "Your walnut board is still here" |
-| "Your cart misses you" | "It's a cart" | The name of the product |
-| "Hurry, almost gone" | "It was almost gone last week too" | A date, if there is one |
-| "10% off if you order now" | "What's the offer tomorrow?" | An answer to their question |
-| "We noticed you were browsing" | "Please don't" | Nothing. Start with the product |
+| "Oops, you forgot something" | The shopper may have left on purpose | "Your [product] is still in your cart" |
+| "Hurry, almost gone" | It isn't believable without a number or a date | The date the cart expires |
+| "10% off if you order now" | It teaches people to wait for a discount | An answer to their question |
+| "We noticed you were browsing" | It feels like being watched | The product name |
 
 ## Best tools for abandoned cart emails
 
-The tool has to see that somebody left, and it needs their email address. That's why this job belongs to tools that plug into your checkout. We read these prices on December 22, 2026:
+The tool has to detect that a shopper left, and it needs their email address. That means it has to connect to your store's checkout. We read these prices on December 22, 2026:
 
-| Tool | What it does here | What it costs |
+| Tool | Abandoned cart feature | Price |
 |---|---|---|
-| [Shopify Messaging](https://www.shopify.com/email-marketing) | Abandoned checkout emails, built in | [Always free](https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/email/pricing) |
-| [Klaviyo](https://www.klaviyo.com/pricing) | Detailed cart flows, with texts if you want them | Free for 250 profiles and 500 emails a month, then from $20 |
-| [Omnisend](https://www.omnisend.com/pricing/) | A ready-made cart workflow | Free for 250 contacts and 500 emails a month, then from $16 |
+| [Shopify Messaging](https://www.shopify.com/email-marketing) | Built-in abandoned checkout emails | [Free](https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/email/pricing) |
+| [Klaviyo](https://www.klaviyo.com/pricing) | Detailed cart flows, with text messages | Free for 250 profiles and 500 emails a month, then from $20 |
+| [Omnisend](https://www.omnisend.com/pricing/) | Ready-made cart workflow | Free for 250 contacts and 500 emails a month, then from $16 |
 | [GetResponse](https://www.getresponse.com/pricing) | Cart emails from the Marketer plan | $59 a month at 1,000 contacts |
-| [Claritia](/pricing) | A workflow for unfinished Shopify checkouts | $49 a month with 10,000 emails |
+| [Claritia](/pricing) | Workflow for unfinished Shopify checkouts | $49 a month with 10,000 emails |
 
-Squarespace has a ready-made cart email too, so if that's where your store lives, look there before you shop around.
+### Shopify Messaging
 
-### Abandoned cart emails on Shopify
+If your store is on Shopify, start with the built-in reminder. Shopify doesn't charge for abandoned checkout emails, and they don't count toward the 10,000 free emails a month.
 
-Switch on Shopify's own reminder first, today if you can. It's free, even in a month when you've used up the 10,000 other emails that Shopify includes. Paste in example 1, change the details, and you're done until you want a second email.
+For a store with a small number of orders, this may be all you need. Move to another tool when you want several emails, different versions for different products or text messages.
 
-You may never want one. If you sell twenty orders a month, a single free reminder is a sensible place to stop reading.
+### Klaviyo and Omnisend
 
-### Klaviyo vs Omnisend for cart emails
-
-Once store emails bring in real money, it's usually between these two. Klaviyo gives you finer control over who gets what, and it can also track the [products people look at](https://help.klaviyo.com/hc/en-us/articles/115005080407). Omnisend costs less at every size we compared:
+Both tools are built for online stores. Klaviyo gives you more control over who receives each email, and it can also [track the products people view](https://help.klaviyo.com/hc/en-us/articles/115005080407). Omnisend costs less at every list size we compared:
 
 :::chart
-title: What each costs a month as your list grows
+title: Monthly price by number of contacts
 unit: $
 series: Klaviyo Email | Omnisend Standard
 500 people: 20 | 16
@@ -305,104 +328,91 @@ series: Klaviyo Email | Omnisend Standard
 10,000 people: 150 | 132
 :::
 
-For a small store I'd take Omnisend and spend the difference on better photos. If you want texts, check again: Klaviyo bills them per message, and Omnisend only has them on Pro, which starts at $59.
+There are two details to check before you choose:
 
-There's one line in Klaviyo's rules that matters if a lot of people leave your checkout. You pay for [everyone it can email](https://help.klaviyo.com/hc/en-us/articles/115000976672), and that includes a person who typed an address, left, and never signed up for anything. So Ada counts, pasta and all. Our [Klaviyo pricing guide](/blog/klaviyo-pricing) shows how to keep that number down.
+- **Text messages:** Klaviyo charges for each message. Omnisend includes texting only on Pro, which starts at $59.
+- **Who counts toward your bill:** Klaviyo charges for [everyone it can email](https://help.klaviyo.com/hc/en-us/articles/115000976672), including shoppers who entered an address at checkout and never subscribed.
 
-## Abandoned cart emails in Claritia
+Our [Klaviyo pricing guide](/blog/klaviyo-pricing) explains how to keep that number down.
 
-[Claritia](/solutions/ecommerce) is our product, and cart emails are one part of what it does. If your [Shopify](/integrations/shopify) store is connected, a workflow can start when somebody begins a checkout and hasn't finished it an hour later. You type something like "send a reminder, then answer the size question the next day", it writes both emails in your brand's voice, and nothing goes live until you approve it.
+## How to send abandoned cart emails with Claritia
 
-Now the limits, because there are a few:
+[Claritia](/solutions/ecommerce) is our agentic marketing platform for email, social posts and forms. If you use [Shopify](/integrations/shopify), it can start a workflow when a shopper begins a checkout and doesn't finish it within an hour.
 
-- **Shopify only.** On WooCommerce, Wix or anything else, there's no cart trigger.
-- **They have to reach the checkout** and type an email address. Someone who adds a board to the cart and wanders off stays a mystery.
-- **Looking doesn't count.** Nothing starts when a person only views a product.
-- **Texts need your own Twilio account.**
-- **The store connection comes with the paid plans,** from Growth. During the trial you can write the emails, and that's as far as it goes.
+Here is how it works:
 
-If the cart is where most of your email money comes from, choose Klaviyo or Omnisend. Claritia makes sense when the same person also has to write the newsletter, the launch and this week's Instagram posts, and would like to do it in one place.
+1. **Connect your store.** Store connections are available from the Growth plan.
+2. **Describe the sequence.** For example: "Send a reminder, then answer the size question the next day."
+3. **Review the emails.** Claritia writes them in your brand's voice. Nothing is sent until you approve it.
 
-A typical month would fit easily. Sam emails 2,000 subscribers four times, which is 8,000 emails. Add three cart emails to 100 people and three after-order emails to 120 more, and he's at 8,660 of the 10,000 that come with Growth.
+There are some limits to know about:
 
-## What to send after they buy
+- Cart workflows are only available for Shopify stores.
+- The shopper has to start the checkout and enter an email address. Adding a product to the cart or viewing a page doesn't start a workflow.
+- Text messages need your own Twilio account.
+- You can't connect a store during the free trial, but you can write the emails.
 
-The reminder worked, Ada has her board, and most stores now go silent until the next sale. It's a waste, because this is when she likes you most.
+Choose Klaviyo or Omnisend if cart recovery is your main goal. Claritia is a better fit if the same team also handles newsletters, product launches and social posts, and wants to manage them in one place.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to draft your cart reminder and the thank-you email that follows it. The trial lasts 30 days and doesn't need a credit card.
+
+## What to send after the purchase
+
+When a shopper completes the order, the cart sequence stops and a new one should begin. A short series after the purchase helps customers get value from the product and gives them a reason to return.
 
 | When | Email |
 |---|---|
-| Within the hour | Thanks, and when it ships |
-| The day after it arrives | How to use it or look after it |
-| Two weeks later | A request for an honest review |
-| When it's about to run out | A reminder, if it's something that runs out |
+| Right after the order | Order confirmation and shipping details |
+| The day after delivery | How to use or care for the product |
+| 2 weeks later | Request for a review |
+| Before the product runs out | Reorder reminder, for products that need replacing |
 
-The second one gets skipped nearly everywhere, and it's the most useful:
+If you use two tools, make sure only one of them sends cart emails. Otherwise, shoppers receive the same reminder twice.
 
-:::copy The day after delivery
-**Subject:** Before you cut anything on your new board
+## How to test your abandoned cart emails
 
-Hi Ada,
+Place a test order before you turn the sequence on for customers. It takes about 10 minutes, plus a day to wait for the second email.
 
-Your board should be there by now. Before you use it, rub food-safe mineral oil over every side and leave it overnight. It keeps the water out, and water is what cracks a board.
-
-Do it again whenever the wood looks pale. Wash it by hand, and please keep it away from the dishwasher.
-
-[Watch the two-minute guide]
-
-Sam
-Wren & Walnut
+:::checklist Abandoned cart test
+- Add a product, enter your email address and leave at the payment step
+- Confirm that the first email arrives with the right product, price and photo
+- Open the link on a phone where you aren't signed in, and check that the cart loads
+- Complete the order
+- Confirm that the second email doesn't arrive
+- Check for an unsubscribe link and your postal address
+- Check what the email shows when a product is sold out
 :::
 
-You can mix tools for this: Shopify's free reminder for the cart, something else for everything after the order. Just make sure only one of them is sending the cart email. Two reminders about one cutting board feels like being followed around a shop.
-
-## Test your abandoned cart email with one order
-
-Buy something from yourself. It takes about ten minutes, plus one night of waiting:
-
-:::checklist One test order
-- Fill the cart, type your email address, and leave at the payment step
-- Wait for the first email, and check that the price and the photo are right
-- Press the button on a phone where you're not logged in, and see if your cart opens
-- Pay for the order
-- Check your inbox the next day. The second email shouldn't be there
-- Look for the unsubscribe link and your postal address
-- Find out what the email shows when an item has sold out
-:::
-
-The fifth line is the important one. An email that says "still thinking about it?" to somebody who paid yesterday makes you look like you don't know your own customers.
-
-The law on writing to people who typed an address and never bought isn't the same everywhere. Look up the rules for the countries you sell to.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to draft your cart reminder and the thank-you that follows it, and read both before you decide on a plan.
+The rules for emailing people who haven't bought or subscribed vary by country. Check the requirements for each country you sell to.
 
 ## Conclusion
 
-Go and read those 30 messages. By the time you've got through them, you'll know whether your first email should mention shipping, sizes or a broken zip code field.
+Abandoned cart emails work best when they solve the problem that made the shopper leave. Find the most common question in your store, answer it in the first or second email, and stop when the shopper buys.
 
-Then switch on one email, with the answer in it. Ada will either come back for the board or she won't, but at least she won't have to be told that she forgot it. And when somebody does buy for the first time, our [welcome email examples](/blog/welcome-email) have one for that, too. If you'd like a finished design for any of these, there are cart emails in our [email templates](/email-templates).
+Start with one reminder and add the other emails once it's working. If you want a finished design, browse our [email templates](/email-templates). For customers who have just placed a first order, see our [welcome email examples](/blog/welcome-email).
 
 ## FAQs about abandoned cart emails
 
 ### What is an abandoned cart email?
 
-It's an automatic message to someone who started buying in your online store and left before paying. It shows what they picked, links back to the cart, and ideally answers whatever stopped them.
+It's an automatic email to a shopper who started an order in an online store and left before paying. It shows the products in the cart and links back to the checkout.
 
-### How soon should you send the first cart email?
+### How soon should you send the first abandoned cart email?
 
-One to four hours after they leave. Much sooner feels like someone's watching, and a day later they may have bought it elsewhere.
+Send it 1 to 4 hours after the shopper leaves. This gives them time to come back without a reminder, and it reaches them before they buy elsewhere.
 
 ### How many abandoned cart emails should you send?
 
-Two or three. For something that costs $12, one reminder and one follow-up is plenty.
+Send 2 or 3. For a low-cost product, one reminder and one follow-up are enough.
 
-### Should you offer a discount in a cart email?
+### Should you offer a discount in an abandoned cart email?
 
-Try answering a question first. If you do offer something, make it free shipping, put it in the last email, and don't give it to the same person every month.
+Answer common questions first. If you decide to make an offer, use free shipping, put it in the last email and limit how often each customer can receive it.
 
 ### Are abandoned cart emails free on Shopify?
 
-Yes. Shopify doesn't charge for abandoned checkout emails. Its other emails are free up to 10,000 a month, and after that they cost $1 per 1,000.
+Yes. Shopify doesn't charge for abandoned checkout emails. Its other marketing emails are free up to 10,000 a month, then cost $1 per 1,000.
 
-### Do abandoned cart emails work if someone didn't log in?
+### Can you email shoppers who didn't log in?
 
-Only if they typed an email address before they left. If they closed the tab at the cart page, there's nobody to write to.
+Yes, if they entered an email address before they left. If they closed the page before that step, there's no address to send to.
