@@ -1,171 +1,180 @@
 ---
 title: Re-Engagement Email: 7 Win-Back Templates (2027)
-description: Copy 7 re-engagement email templates that win people back, follow a two-week plan, and see how much removing silent contacts can save you.
+description: Learn what a re-engagement email is, when to send it and what to do with contacts who don't respond. Includes 7 templates and a two-week schedule.
 category: Email
 kind: email
 date: 2027-05-31
 ---
 
-There's a number at the top of your email tool, and you're probably a little proud of it. 15,000 subscribers. You may have mentioned it at dinner.
+A re-engagement email is a message to people on your list who have stopped clicking, replying or buying. It gives them a reason to come back and an easy way to leave. It's also called a win-back email.
 
-Then one day you open the list and sort it by last click. The first few screens look healthy. After that the dates start going backwards: March, last autumn, the year before. Thousands of people, all of them getting your newsletter every Friday, and none of them have touched it since the leaves came down.
+Every email list collects inactive contacts over time. They cost money, because most email tools charge by the number of contacts. They can also affect delivery to the rest of your list, because people who no longer recognize a sender are more likely to report its emails as spam.
 
-Most of them aren't angry with you. They got busy, or their job changed, or they bought the thing they needed and they don't need another. Some would be glad to hear from you again if you had something to say. The rest would like to leave, and haven't got around to it.
+A short re-engagement campaign separates the people who are still interested from those who aren't. This guide explains who to include and when to write to them. It includes 7 templates you can copy, a two-week schedule and instructions for handling the contacts who don't respond.
 
-A re-engagement email sorts one group from the other. Below are seven you can copy, a two-week plan for sending them, and what to do about the people who never answer. That last part can take $200 a month off your bill, so don't skip it.
+## Key takeaways
 
-:::answer
-A re-engagement email goes to people who've stopped clicking, replying or buying. Send three over about two weeks: some real news or a question, then a choice, then a goodbye. Stop emailing everyone who doesn't respond.
+- Define inactive contacts by clicks, replies and orders. Opens aren't reliable.
+- Write to people when they've been inactive for about twice their usual gap between visits or orders.
+- Send up to 3 emails in two weeks: news or a question, then a choice, then a final message.
+- Stop emailing everyone who doesn't respond, and archive or suppress them so you don't pay for them.
+- Keep the record of people who unsubscribed, so nobody adds them again by mistake.
 
-- Count clicks, replies and orders. Opens aren't reliable.
-- Give a reason to come back. Missing them isn't one.
-- Make leaving as easy as staying.
-:::
+## Who counts as an inactive subscriber?
 
-## Who counts as inactive?
+It depends on how often people normally buy from you or read your emails. A café customer who hasn't visited for 6 months has probably stopped coming. A heating customer who hasn't called for 6 months may simply not need a service yet.
 
-It depends on how often people normally need you. Somebody who hasn't been to your café for six months has found another café. Somebody who hasn't called their furnace company for six months has a furnace that works.
+As a starting point, take the usual gap between two visits or orders and double it. If your regular customers come every 6 weeks, write to them after 12 weeks.
 
-So take the usual gap between visits or orders, and double it. If your regulars come every six weeks, write to them at twelve.
-
-| If you're a... | Write when there's been |
+| Type of business | When to send a re-engagement email |
 |---|---|
-| Shop people buy from every month | No order or click for 90 days |
+| Store with monthly purchases | No order or click for 90 days |
 | Weekly newsletter | No click or reply for 3 months |
 | Monthly newsletter | No click or reply for 6 months |
 | Salon, gym or café | No visit for twice the usual gap |
 | Yearly service, such as heating | No booking after 12 to 13 months |
-| Business with slow sales, such as an architect | No reply for 3 months after an inquiry |
+| Business with long sales cycles, such as an architect | No reply for 3 months after an inquiry |
 
-Go by clicks and replies here. Some email apps open messages by themselves, so a person can "open" every newsletter you've ever sent without having seen one.
+Use clicks and replies instead of opens. Some email apps open messages automatically, so a contact can appear active without having read anything.
 
-Then take a few people off the list again, before you do something embarrassing. Our example from here on is Cinder Lane Books, an online bookshop we made up, with 15,000 subscribers and a newsletter every Friday:
+### Who to leave out
+
+Some contacts look inactive but shouldn't receive this campaign. The rest of this guide uses an example: Cinder Lane Books, a made-up online bookstore with 15,000 subscribers and a newsletter every Friday. Here is how it sorts 5 of its contacts:
 
 :::board
-title: Who gets a re-engagement email?
+title: Who should get a re-engagement email?
 columns: Subscriber | Last activity | Decision
 Desmond | Clicked 5 months ago | +Include
 Margit | Clicked 4 months ago | +Include
 Ana | Joined 3 weeks ago | -Leave out
 Luis | Ordered on Monday | -Leave out
 Ruth | Waiting for a refund | -Leave out
-pop: shield | Three people to leave alone | A win-back would confuse them
+pop: shield | Three contacts to leave out | New, active or waiting for help
 :::
 
-Imagine being Ruth. You've been waiting nine days for your money, and the shop writes to say it misses you.
+Leave out these groups:
 
-And leave out anyone who has unsubscribed, always. They've already told you, and writing to them again may be against the law.
+- **New subscribers,** who haven't had time to respond yet.
+- **Recent customers,** even if they never click your emails.
+- **People with an open complaint or refund.** Solve the problem first.
+- **Anyone who has unsubscribed.** Emailing them again may be against the law.
 
-## A two-week re-engagement plan
+## When to send re-engagement emails
 
-Three emails in twelve days, and each one goes only to the people who didn't react to the one before:
+A campaign of 3 emails over 12 days gives people enough time to respond. Each email goes only to the contacts who didn't react to the previous one.
 
-| Day | Send | If they click or reply |
-|---|---|---|
-| 1 | News (template 1), a question (2) or your best work (3) | They go back to your normal emails |
-| 6 | A choice of how often (4), a reminder (5) or an offer (6) | The same |
-| 12 | The goodbye (7) | They stay on the list |
-| 14 | Nothing. Stop here | |
+| Day | Email | Templates | If they click or reply |
+|---|---|---|---|
+| 1 | News, a question or your best content | 1, 2 or 3 | They return to your normal emails |
+| 6 | A choice, a reminder or an offer | 4, 5 or 6 | They return to your normal emails |
+| 12 | Final message | 7 | They stay on the list |
+| 14 | No email | None | The campaign ends |
 
-If your list is small, a question and a goodbye will do the job in two. More than three is where it goes wrong. By the fourth "are you still there?", even the people who liked you are looking for the spam button.
+For a small list, two emails are enough: a question and a final message. Avoid sending more than 3, because repeated messages to people who aren't responding lead to more spam reports.
 
 ## 7 re-engagement email templates
 
-Every business in these is invented. Put in your own news, prices and dates, and keep them short. The person reading has been ignoring you for months, so they aren't about to start with six paragraphs.
+Replace the text in brackets with your own details. Keep each email short, because the reader hasn't engaged with your messages for months.
 
-### 1. Something has changed
+### 1. News since their last visit
 
-:::copy News since they left
-**Subject:** The front room is quiet now
+Use this when something has improved since the customer left, such as your opening hours, your location or your product.
 
-Hi Marcus,
+:::copy News since their last visit
+**Subject:** What's new at [business name]
 
-It's been about three months since you last climbed with us, and a few things are different:
+Hi [First name],
 
-- The overhang moved to the back, so the front room is much calmer.
-- There's a new corner for beginners, with twelve easy routes.
-- We open at 6 am on weekdays, and hardly anyone's here before 8.
+It's been about [number] months since your last visit, and we've made a few changes:
 
-Your pass still works. If your arms have gone soft, start on the green routes. Nobody's watching.
+- [Change that fixes a common complaint]
+- [New product, class or service]
+- [New opening hours or location]
 
-[See this week's routes]
+[Your membership / account / pass is still active.]
 
-Mika
-Granite Hall Climbing
+**[See what's new]**
+
+[Your name]
+[Business name]
 :::
 
-People rarely quit over something big. It was loud, or the parking was annoying, or there was one bad evening, and then a month had gone by. If you've fixed something that used to bother people, tell the ones who left. They're the only group who'll be truly excited about it.
+Customers often leave because of a small problem, such as noise, parking or waiting times. If you've fixed one of these, put it first in the list.
 
 ### 2. One question
 
-:::copy Did you find someone?
-**Subject:** Did you ever sort out the office coffee?
+Use this for people who asked for a quote and then stopped replying.
 
-Hi Nina,
+:::copy One question
+**Subject:** Are you still looking for [product or service]?
 
-In February you asked me about coffee for 25 people, and then we both went silent. Where are you with it?
+Hi [First name],
 
-[We found someone]
-[We're still looking]
-[Not this year]
+In [month], you asked us about [product or service]. Is this still something you need?
 
-If you've found someone, good, and I'll stop writing. If you're still looking, I'll send one price for 25 people and a bag to try.
+**[Yes, I'm still looking]**
+**[I found someone else]**
+**[Not this year]**
 
-Jonah
-Tern Office Coffee
+If you're still looking, I'll send you an updated price. If you found someone else, I'll stop writing.
+
+[Your name]
+[Company name]
 :::
 
-This is the one for anybody who sends quotes. Nina feels slightly guilty about not answering, and you've just given her a way to say no without having to write a sentence. A lot of people will take it, and a few will press "still looking" and surprise you.
+The buttons let people answer in one click, including those who want to say no. Decide what happens after each answer before you send it. "Not this year," for example, should create a reminder to contact the person in January.
 
-Decide what happens after each button before you send it. "Not this year" should put a note in your calendar for January. If no one clicks, they get the goodbye.
+### 3. Your best content
 
-### 3. Your best work
+Use this for newsletter readers who have stopped clicking.
 
-:::copy For people who fell behind
-**Subject:** You haven't missed much. Three things, maybe
+:::copy Best content
+**Subject:** The 3 most popular articles since [month]
 
-Hi Elin,
+Hi [First name],
 
-If a few issues of The Slow Stitch have piled up, let them go. Out of everything since spring, these are the three that readers wrote to me about:
+If you've missed a few issues of [newsletter name], here are the 3 articles that readers liked most:
 
-1. How to rescue a stitch you dropped six rows ago
-2. The $9 needles I like better than my $60 pair
-3. A hat you can finish in one weekend
+1. [Article title and what it helps with]
+2. [Article title and what it helps with]
+3. [Article title and what it helps with]
 
-[Read the top three]
+**[Read the top 3]**
 
-If you only have time for one, take the first. It once saved me a whole sweater.
+If you only have time for one, start with the first.
 
-Ilse
-The Slow Stitch
+[Your name]
+[Newsletter name]
 :::
 
-Unread newsletters pile up like library books. After a while people avoid the whole pile, because opening one means admitting to the other eleven. "Let them go" clears it, and three links is something you can manage on the bus.
+Readers who have missed many issues may feel they have to catch up. A list of 3 articles gives them an easy place to start again.
 
-### 4. Fewer emails
+### 4. Choice of frequency
 
-:::copy How often should we write?
-**Subject:** Every Friday is a lot, isn't it?
+Use this when you send emails weekly or more often. Some people want to hear from you, but less often.
 
-Hi Desmond,
+:::copy Choice of frequency
+**Subject:** How often would you like to hear from us?
 
-We send a newsletter every week, and I know that's more books than most people can read. What would suit you?
+Hi [First name],
 
-[Every Friday, as it is now]
-[Once a month, only the five best books]
-[Four times a year]
+We send a newsletter every [Friday]. If that's too often, you can choose another option:
 
-We'll do whatever you pick, starting with the next one.
+**[Every week, as now]**
+**[Once a month]**
+**[Four times a year]**
 
-If you've been reading all along and our system missed it, I'm sorry. Some email apps don't tell us.
+Your choice applies from the next issue.
 
-Winnie
-Cinder Lane Books
+If you already read our emails regularly, thank you. Some email apps don't report this to us.
+
+[Your name]
+[Business name]
 :::
 
-Lots of people who've stopped reading you still like you. They like you once a month. Before you send this, set up the monthly list and the four-times-a-year list, because Desmond will notice if he asks for monthly and gets a newsletter on Friday.
+Create the monthly and quarterly lists before you send this email. A subscriber who chooses monthly and then receives the next weekly issue will probably unsubscribe.
 
-You can also link to a short form and ask one more thing while you're at it:
+You can also link to a short form and ask about their interests at the same time:
 
 :::form
 title: Choose how often we write
@@ -175,95 +184,101 @@ What do you like to read? | *Novels* / History / Children's books
 button: Save my choice
 :::
 
-### 5. It's time again
+### 5. Service reminder
 
-:::copy Yearly service reminder
-**Subject:** Your furnace is due (three mornings in September)
+Use this for services that people need once a year, such as heating maintenance, dental check-ups or tax returns.
 
-Hi Ruben,
+:::copy Service reminder
+**Subject:** Your [service] is due in [month]
 
-I serviced your furnace a year ago and it was in good shape. It's time to look at it again, and it's easier to find you a morning now than on the first cold day, when everybody calls.
+Hi [First name],
 
-I've got these free:
+Your last [service] was a year ago, so it's time for the next one. These appointments are available:
 
-[Tuesday, September 14]
-[Thursday, September 16]
-[Monday, September 20]
+**[Date 1]**
+**[Date 2]**
+**[Date 3]**
 
-It's $129, same as last year, and it takes about an hour.
+The price is [price], and the visit takes about [time].
 
-If you've moved, or you've found someone else, reply "stop" and I'll take you off the reminder list.
+If you've moved or found another provider, reply "stop" and I'll remove you from our reminders.
 
-Dolores
-Hob & Hearth Heating
+[Your name]
+[Company name]
 :::
 
-Ruben hasn't gone anywhere. He forgot, as everyone does about a furnace that's working. Three real dates turn "I should call them some time" into one tap. Keep your usual unsubscribe link at the bottom as well, for the people who don't write "stop".
+Most of these customers haven't decided to leave. They've forgotten, and specific dates make it easy to book. Keep your usual unsubscribe link at the bottom as well.
 
-### 6. A small present
+### 6. Offer without a discount
 
-:::copy An offer that isn't a discount
-**Subject:** There's a head massage in it for you
+Use this for salons, restaurants and other businesses that can add something extra to a visit.
 
-Hi Sofia,
+:::copy Offer without a discount
+**Subject:** A free [extra] with your next visit
 
-I haven't seen you since January, and by now your hair must have opinions.
+Hi [First name],
 
-If you come in before June 30, I'll add a deep conditioning treatment and a head massage to your cut. No code, just tell me you got this email.
+We haven't seen you since [month]. If you visit before [date], we'll add a free [extra] to your [service].
 
-Tuesdays and Wednesdays are the calm days, if you'd like some peace.
+You don't need a code. Mention this email when you arrive.
 
-[Book a cut]
+[Days] are our quietest days, if you'd like to avoid a wait.
 
-Carla
-Plum Street Salon
+**[Book a visit]**
+
+[Your name]
+[Business name]
 :::
 
-I'd pick this over "20% off, we miss you" nearly every time. A discount tells Sofia that the old price was negotiable. A head massage tells her she's getting a head massage. It also costs Carla ten minutes on a Tuesday, when she had them anyway.
+An extra service keeps your normal price unchanged. A discount can make customers expect a lower price every time. Choose something that costs you little, such as 10 minutes of staff time on a quiet day.
 
-### 7. The goodbye
+### 7. Final message
 
-:::copy Last email before you stop
-**Subject:** Should we stop writing?
+Use this as the last email in the campaign.
 
-Hi Walter,
+:::copy Final message
+**Subject:** Do you still want our emails?
 
-You haven't clicked or ordered anything for about eight months, so we may just be filling up your inbox.
+Hi [First name],
 
-If you'd like to keep hearing from us, press this and nothing changes:
+You haven't clicked or ordered anything for about [number] months. If you'd like to keep receiving our emails, please confirm here:
 
-[Keep me on the list]
+**[Keep me on the list]**
 
-If not, you don't have to do anything. Friday's the last one, and you can sign up again on our website whenever you feel like it.
+If not, you don't need to do anything. We'll stop writing after [day]. You can sign up again on our website at any time.
 
-Thank you for the orders. We remember packing them.
+Thank you for your past orders.
 
-Hattie
-Long Field Farm
+[Your name]
+[Business name]
 :::
 
-Doing nothing means leaving, and that's what makes it honest. Whoever presses the button really wants to be there. And when you've said that Friday is the last one, Friday has to be the last one. Nothing spoils a graceful exit like coming back for your umbrella.
+People who do nothing are removed, so everyone who stays has chosen to. Stop on the day you named in the email.
 
-## What to expect from a re-engagement campaign
+## What results to expect from a re-engagement campaign
 
-Less than you hope. Here's how it could go for Cinder Lane, with made-up numbers. It starts with 5,600 people who've been silent for three months:
+Most inactive contacts won't respond. This example shows how the campaign could go for Cinder Lane Books. The numbers are illustrative, and they start with 5,600 contacts who haven't clicked for 3 months.
 
-| Step | Emailed | Came back |
+| Step | Contacts emailed | Contacts who came back |
 |---|---|---|
-| Day 1, best articles | 5,600 | 260 |
-| Day 6, how often? | 5,340 | 220 |
-| Day 12, the goodbye | 5,120 | 120 |
-| **After two weeks** | **5,000 still silent** | **600** |
+| Day 1: best content | 5,600 | 260 |
+| Day 6: choice of frequency | 5,340 | 220 |
+| Day 12: final message | 5,120 | 120 |
+| **Total after two weeks** | **5,000 still inactive** | **600** |
 
-600 out of 5,600 is about one in nine. It'd be easy to look at the other 5,000 and feel that it failed. I'd look at the 600. They'd been gone for months, and now they've each told you what they want, which is more than you know about most of the people who never left.
+In this example, 600 of 5,600 contacts return, or about 11%. The other 5,000 can be removed from the mailing list. Both results are useful, because the store now knows which contacts want its emails.
 
-## What to do with inactive subscribers who don't respond
+## What to do with subscribers who don't respond
 
-Stop emailing them. I know. You collected those addresses one at a time, and some of them came from that rainy trade fair. But keeping them costs you twice.
+Stop emailing them. There are two reasons to do this.
 
-**It hurts the emails to everybody else.** When lots of people ignore you, and a few forget who you are and report you, more of your mail ends up in spam, and that includes the copy for your best customer. Google asks senders to [keep spam reports under 0.1%](https://support.google.com/a/answer/14229414) and never let them reach 0.3%. On a send of 15,000, a tenth of a percent is 15 people.
+### Inactive contacts can hurt delivery
 
-**You're paying for them.** Most tools charge by the size of the list, whether anyone's reading or not. This is Cinder Lane's bill before and after it lets 5,000 people go. We read the prices on December 22, 2026, and Claritia's assumes four emails a month to everyone:
+When people ignore your emails or report them as spam, more of your messages can end up in the spam folder. This affects active subscribers too. Google asks senders to [keep spam reports under 0.1%](https://support.google.com/a/answer/14229414) and to never reach 0.3%. For a send to 15,000 people, 0.1% is only 15 reports.
+
+### Inactive contacts increase your bill
+
+Most email tools charge by the size of the list. The chart shows the monthly price for Cinder Lane Books before and after it removes 5,000 contacts. We read the prices on December 22, 2026. The Claritia price assumes 4 emails a month to every contact.
 
 :::chart
 title: Monthly price before and after removing 5,000 contacts
@@ -273,65 +288,77 @@ series: Klaviyo Email | Mailchimp Standard | Claritia
 10,000 people: 150 | 135 | 79
 :::
 
-On [Klaviyo](https://www.klaviyo.com/pricing) that's $200 a month, or $2,400 a year for emails nobody was reading. On [Mailchimp](https://mailchimp.com/pricing/marketing/) it's $95 a month. On Claritia it's only $10, because you pay for what you send and the contacts are free, so there's less to win back.
+The savings in this example are:
 
-The savings don't always arrive by themselves, though. Every tool has its own idea of when a person stops counting:
+- **[Klaviyo](https://www.klaviyo.com/pricing):** $200 a month, or $2,400 a year.
+- **[Mailchimp](https://mailchimp.com/pricing/marketing/):** $95 a month.
+- **[Claritia](/pricing):** $10 a month. The saving is smaller because Claritia charges for the emails you send and doesn't limit contacts.
 
-- **Klaviyo:** suppress them. Suppressed profiles don't count, but your plan won't drop to a smaller one unless you turn on auto-downgrade.
-- **Mailchimp:** archive them. [Unsubscribed people still count](https://mailchimp.com/help/about-mailchimp-pricing-plans/) toward your bill until you do.
-- **MailerLite:** unsubscribed people don't count, and the smaller plan starts at the end of your billing cycle.
-- **Claritia:** leave them out of your sends. There's nothing to delete.
+### How to remove inactive contacts in each tool
 
-:::note Keep the list of people who said no
-Archive or suppress people, and hold on to the record of who unsubscribed. If you wipe them completely, somebody will find an old spreadsheet next year, import it with the best intentions, and email everyone who ever asked you to stop.
+Each tool has different rules for who counts toward your bill:
+
+| Tool | What to do | Effect on your bill |
+|---|---|---|
+| Klaviyo | Suppress the profiles | They stop counting, but your plan only moves down if you turn on auto-downgrade |
+| Mailchimp | Archive the contacts | [Unsubscribed contacts still count](https://mailchimp.com/help/about-mailchimp-pricing-plans/) until you archive them |
+| MailerLite | Unsubscribe them | They stop counting, and a smaller plan starts at the end of your billing cycle |
+| Claritia | Leave them out of your sends | You don't pay for contacts, so there is nothing to delete |
+
+:::note Keep your unsubscribe records
+Archive or suppress contacts instead of deleting them completely. If you delete the record of who unsubscribed, someone could import an old spreadsheet later and email those people again.
 :::
 
-## How to win people back with Claritia
+## How to run a re-engagement campaign with Claritia
 
-[Claritia](/solutions/win-back) is our product. For this job it helps with the part most people dread, which is working out who to write to. You describe them in plain words and it finds them:
+[Claritia](/solutions/win-back) is our agentic marketing platform for email, social posts and forms. It can find your inactive contacts and write the emails for them.
+
+Here is how it works:
+
+1. **Describe the group.** For example: "Bought twice, but nothing in the last 90 days." New contacts join the group automatically when they match.
+2. **Ask for the emails.** For example: "Write three emails over two weeks. Start with what's new and end with a goodbye."
+3. **Review and approve.** Claritia writes the drafts in your brand's voice and adds the waits. Nothing is sent until an owner approves it.
 
 ![A group in Claritia made from the sentence bought twice, but nothing in the last 90 days](/assets/blog/ui/ui-email-segment.webp)
 
-New people join the group when they start to match, so you don't have to do this by hand again next spring. Then you ask for the emails: "Write three over two weeks. Start with what's new, end with a goodbye." It drafts them in your brand's voice with the waits in between, and an owner approves the set before the first one leaves.
+There are some limits to know about:
 
-It needs a bit of help from you in three places:
+- **Replies:** Claritia can't see answers that arrive in your own inbox. If someone writes back, remove them from the campaign yourself.
+- **Orders:** it only knows what people bought if your store is connected. [Shopify](/integrations/shopify) connections start on the Growth plan, at $49 a month.
+- **Email volume:** the campaign counts toward your monthly emails. The Cinder Lane example adds 16,060 emails to the usual newsletter, so check your allowance first or split the group in two.
 
-- **Replies.** It can't see an answer that lands in your own inbox. If Nina writes back, take her out before the next email goes.
-- **Orders.** It only knows who bought what if your store is connected. [Shopify](/integrations/shopify) connections come with the paid plans, from Growth at $49 a month.
-- **Volume.** You pay by the email. Cinder Lane's plan above adds up to 16,060 emails on top of the newsletter, so check that a big silent group fits your month, or do it in two halves.
+If you'd like to start from a finished design, see our [win-back email templates](/email-templates/win-back).
 
-There are finished designs to start from in our [win-back email templates](/email-templates/win-back).
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and ask for a question, a choice and a goodbye, over two weeks. You'll have three drafts to read today.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to draft a three-email win-back campaign: a question, a choice and a final message.
 
 ## Conclusion
 
-Open your email tool and count the people who haven't clicked in six months. Don't be upset by the number. Everybody has one.
+A re-engagement campaign shows you who still wants your emails, and it lets you stop paying for the contacts who don't. Send 2 or 3 emails over two weeks, then remove everyone who hasn't responded.
 
-Then pick the template that sounds most like you and send it to a hundred of them. Only a hundred, so you can read every reply. If people write back, send it to the rest. And when they do come back, treat them a bit like new subscribers, since a lot may have changed while they were away. Our [welcome email examples](/blog/welcome-email) need very little editing for that.
+Start by counting the contacts who haven't clicked in 6 months. Choose one template and send it to 100 of them, so that you can read every reply. If the response is good, send it to the rest. People who return may need a new introduction to your business, and our [welcome email templates](/blog/welcome-email) can be adapted for this.
 
 ## FAQs about re-engagement emails
 
 ### What is a re-engagement email?
 
-It's an email to somebody on your list who has stopped clicking, replying or buying. It gives them a reason to come back and an easy way out. People also call it a win-back email.
+It's an email to someone on your list who has stopped clicking, replying or buying. It offers a reason to come back and a simple way to stop receiving emails.
 
 ### When should you send a win-back email?
 
-When someone's been silent for about twice as long as usual. If you only send a monthly newsletter, six months without a click is a fair place to draw the line.
+Send it when someone has been inactive for about twice as long as usual. For a monthly newsletter, 6 months without a click is a reasonable limit.
 
 ### How many re-engagement emails should you send?
 
-Two or three, over about two weeks. If those didn't work, the seventh won't either.
+Send 2 or 3 over about two weeks. If a contact doesn't respond to these, more emails are unlikely to help.
 
 ### Should you delete inactive subscribers?
 
-Stop emailing them, and archive or suppress them so you don't pay for them. Keep the record of anyone who unsubscribed, so nobody adds them again by accident.
+Stop emailing them, and archive or suppress them so they don't count toward your bill. Keep the record of anyone who unsubscribed.
 
 ### Do you need a discount to win customers back?
 
-Usually not. Try news, a question or a well-timed reminder first, since those are free. If you do want to give something, add an extra and leave the price alone.
+Usually not. Start with news, a question or a service reminder, which cost nothing. If you want to make an offer, add an extra service or product and keep your price the same.
 
-### What's a good subject line for a re-engagement email?
+### What is a good subject line for a re-engagement email?
 
-The reason to come back: "The front room is quiet now" or "Your furnace is due". "We miss you" isn't terrible, but it's about you, and they've seen it from every shop they ever bought socks from.
+State the reason for the email, such as "Your heating service is due in September" or "How often would you like to hear from us?" This tells the reader more than "We miss you."

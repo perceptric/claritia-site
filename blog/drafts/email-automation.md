@@ -1,45 +1,41 @@
 ---
 title: Email Automation: How It Works and 9 Workflow Examples (2027)
-description: Nine email automation workflows for small teams, each tied to a real trigger, with the steps, the stop rule, words to borrow and a count of what they send.
+description: Learn how email automation works, with 9 workflow examples for small teams. Covers triggers, email templates, monthly send volumes and tool prices.
 category: Email
 kind: workflow
 date: 2027-07-05
 ---
 
-"Thanks for getting in touch. Mags will send you a price by noon tomorrow."
+Email automation is the use of software to send emails automatically when something happens, such as a form submission, a new subscriber or an order. You write the email and set the rules once, and the software sends it to each person at the right time.
 
-You've typed that four times this week. You're good at it by now. You can do it while you're on the phone, and you have.
+Small teams write many of the same emails every week: replies to inquiries, booking confirmations, thank-you messages and reminders. Writing them by hand takes time, and on a busy day some are sent late or not at all. A late reply can cost you the customer, especially when people contact several companies at once.
 
-The trouble is the fifth one. It came in on Tuesday, in the middle of a delivery. You read it, thought "I'll do that in a minute", and you're remembering it now.
+Automating these emails solves both problems. This guide explains how email automation works and describes 9 workflows for small teams. It also covers how many emails they send, which one to set up first and what the tools cost.
 
-Email automation is for exactly that email: the one you've already written forty times, and that only works if it goes out on time. Software sends it for you, as soon as it's needed.
+## Key takeaways
 
-Below are nine of these for a small business, with what starts each one, what it says and when it should stop. Then we'll count how many emails that adds up to, pick the one to build first, and look at what the tools charge.
-
-:::answer
-Email automation is software that sends an email by itself when something happens, such as a sign-up, a form or an order. Start with the email you write by hand most often. For most small teams that's the reply to an inquiry or the welcome.
-
-- Every automation needs an event that your tool can see.
-- Every automation needs a reason to stop.
-- Build one, let it run for two weeks, then build the next.
-:::
+- Every automation needs a trigger, which is an event that your email tool can detect.
+- Every automation also needs a stop rule, so people don't receive emails that no longer apply to them.
+- Start with the email you write by hand most often. For many small teams, this is the reply to an inquiry or the welcome email.
+- Set up one workflow, let it run for two weeks and then add the next. Two or three are enough for the first year.
+- Prices range from free to $49 a month for a small list. Check how many automations and steps each plan allows.
 
 ## How does email automation work?
 
-There are five parts, and they're the same in nearly every tool, whatever it calls them:
+Most tools use the same 5 parts, although the names differ:
 
-| Part | What it is | For example |
+| Part | What it does | Example |
 |---|---|---|
-| **Trigger** | The event that starts it | Someone fills in the quote form |
-| **Action** | What it does | Sends an email, or tells a teammate |
-| **Wait** | A pause | Two days |
-| **Check** | A question with two answers | Have they bought since? |
-| **Stop** | When it's over for this person | As soon as they buy |
+| **Trigger** | Starts the workflow | Someone fills in the quote form |
+| **Action** | Carries out a task | Sends an email or notifies a teammate |
+| **Wait** | Adds a pause | Two days |
+| **Check** | Splits people into two paths | Have they bought since? |
+| **Stop** | Ends the workflow for that person | They place an order |
 
-The trigger is the one to think about, since it has to be something the software can notice. We'll follow a made-up business called Anvil & Edge. It sells kitchen knives online, sharpens them for restaurants, and teaches a sharpening class on Saturdays. Here's what its email tool knows about, and what it doesn't:
+The trigger has to be something the software can detect. To show what this means, we'll use an example throughout this guide. Anvil & Edge is a made-up business that sells kitchen knives online, sharpens knives for restaurants and teaches a sharpening class on Saturdays.
 
 :::board
-title: What the email tool can see at Anvil & Edge
+title: Which events can start a workflow at Anvil & Edge?
 columns: Event | Where it happens | Can it start a workflow?
 Someone fills in the quote form | Website form | +Yes
 Someone orders a knife | Connected Shopify store | +Yes
@@ -48,238 +44,243 @@ A chef calls about sharpening | Phone | -Only if a person adds it
 pop: bolt | Three of four can start one | The phone call needs a person
 :::
 
-If you can't name the event, you don't have an automation. "Every now and then, to stay in touch" is a newsletter, and it's a perfectly good one.
+If there is no clear event, automation isn't the right choice. Regular updates for the whole list belong in a newsletter.
 
 ## 9 email automation workflow examples
 
-| | Workflow | What starts it | Emails |
+The first 4 workflows are for people who haven't bought yet. The other 5 are for customers.
+
+| # | Workflow | Trigger | Emails |
 |---|---|---|---|
 | 1 | Welcome | Joins your list | 3 |
 | 2 | Inquiry reply | Fills in a form | 2 |
-| 3 | Class or event reminder | Signs up through a form | 3 |
-| 4 | Link click follow-up | Clicks a certain link | 1 |
+| 3 | Event reminder | Registers through a form | 3 |
+| 4 | Link click follow-up | Clicks a specific link | 1 |
 | 5 | First order thank-you | Places a first order | 1 |
-| 6 | How-to, then a review request | An order, plus a wait | 2 |
-| 7 | Time to reorder | An order, plus a long wait | 1 |
+| 6 | How-to and review request | Places an order, plus a wait | 2 |
+| 7 | Reorder reminder | Places an order, plus a long wait | 1 |
 | 8 | New client | Makes a payment | 2 |
 | 9 | Win-back | Hasn't bought for a long time | 2 |
 
-The first four are for people who haven't bought yet. They're curious today, and by Friday they'll be curious about something else, so speed counts. The other five are for customers.
+Replace the text in brackets in each template with your own details.
 
 ### 1. Welcome workflow
 
-- **Starts:** when someone joins your list
-- **Sends:** a hello right away, a useful tip two days later, an offer three days after that
-- **Stops:** when they buy, and then number 5 takes over
+- **Trigger:** someone joins your list.
+- **Emails:** a welcome right away, a useful tip 2 days later and an offer 3 days after that.
+- **Stop rule:** they buy something. Workflow 5 then takes over.
 
-:::copy The first welcome email
-**Subject:** Welcome, and a test for tonight
+:::copy Welcome
+**Subject:** Welcome to [business name]
 
-Hi Aiko,
+Hi [First name],
 
-Thanks for joining. I write once a week about choosing knives and keeping them sharp.
+Thank you for joining our list. I write once a week about [topic].
 
-Here's something to try tonight. Rest your knife on a ripe tomato and pull it back without pressing. If it's sharp, it goes through the skin by itself. If it squashes the tomato, well, at least you've started a sauce.
+Here is a tip you can use today: [one short, practical tip].
 
-[How to sharpen at home]
+**[Read the full guide]**
 
-Wes
-Anvil & Edge
+[Your name]
+[Business name]
 :::
 
-This one will run more often than all the rest, so give it a proper afternoon. The full series, with ten different openings, is in our [welcome email examples](/blog/welcome-email).
+New subscribers join throughout the year, so this workflow usually runs more often than the others. You can find the complete series and 10 templates in our [welcome email guide](/blog/welcome-email).
 
 ### 2. Inquiry reply workflow
 
-- **Starts:** when someone fills in your contact or quote form
-- **Sends:** a reply within a minute, and a follow-up three days later
-- **Stops:** when somebody on your team has talked to them, and taken them out
+- **Trigger:** someone fills in your contact or quote form.
+- **Emails:** a reply within a minute and a follow-up 3 days later.
+- **Stop rule:** someone on your team has spoken to them and removes them from the workflow.
 
-:::copy The reply that buys you time
-**Subject:** Your sharpening quote is on its way
+:::copy Inquiry reply
+**Subject:** Your [service] quote
 
-Hi Camille,
+Hi [First name],
 
-Thanks for asking about the knives at your restaurant. Mags does our quotes, and you'll have a price from her by noon tomorrow.
+Thank you for asking about [service]. [Name] prepares our quotes, and you'll receive a price by [time and day].
 
-One thing would help her: are any of them serrated? Those take longer, so they cost a little more. A photo of the knife drawer is fine.
+One detail would help us: [question that affects the price]. You can reply to this email or send a photo.
 
-[Send a photo]
+**[Send a photo]**
 
-If it can't wait, call us on 555-0172.
+If it's urgent, call us on [phone number].
 
-Wes
-Anvil & Edge
+[Your name]
+[Business name]
 :::
 
-If I could only have one of the nine, it would be this. Camille has probably written to two other places as well. She now has a name, a time and something to do, and you were unloading a van when she got it.
+The customer learns who will help and when, even if your team is busy at that moment. If you only set up one workflow, this is a good choice for any business that sends quotes.
 
-You can add a check. If someone has more than 20 knives, the workflow also sends Mags a message, and she calls that same day. A big order shouldn't wait politely in line behind a bread knife.
+You can also add a check for large requests. At Anvil & Edge, the workflow notifies the person who prepares quotes when a restaurant has more than 20 knives, so that she can call the same day.
 
 ### 3. Event reminder workflow
 
-- **Starts:** when someone signs up for a class, a webinar or an open day
-- **Sends:** a confirmation, a "what to bring" note two days before, a short hello on the morning
-- **Stops:** when they tell you they can't make it
+- **Trigger:** someone registers for a class, a webinar or an open day.
+- **Emails:** a confirmation, preparation details 2 days before and a short reminder on the day.
+- **Stop rule:** they tell you that they can't attend.
+
+For a class on a Saturday, the schedule could look like this:
 
 :::week
-title: Benoît's emails before the class
-Mon, July 12 | form | He books a seat | Confirmation right away
-Thu, July 22 | list | What to bring | Parking, apron, two knives
-Sat, July 24 | bell | See you at 10 am | Sent at 7 am
-pop: users | "Can't make it?" | One click frees his seat
+title: Event reminders for a Saturday class
+Mon, July 12 | form | Registration | Confirmation right away
+Thu, July 22 | list | Preparation details | Parking and what to bring
+Sat, July 24 | bell | Reminder | Sent at 7 am for a 10 am class
+pop: users | "I can't attend" | One click frees the place
 :::
 
-The middle one is the one that gets him there:
+The second email is the most important one, because it answers practical questions:
 
-:::copy Two days before
-**Subject:** Saturday: where to park and what to bring
+:::copy Event preparation
+**Subject:** [Event] on [day]: parking and what to bring
 
-Hi Benoît,
+Hi [First name],
 
-See you on Saturday at 10. Park behind the building, because the street fills up early.
+We look forward to seeing you on [day] at [time]. Here is what you need to know:
 
-Bring two knives that annoy you, wrapped in a kitchen towel, and wear something that can get wet. We have aprons. You'll spend the first ten minutes watching, so nobody's going to hand you a whetstone and stare.
+- **Parking:** [where to park]
+- **What to bring:** [items]
+- **What to wear:** [clothing]
+- **What happens first:** [the first 10 minutes]
 
-If you can't come, [tell me here] and I'll give your seat to someone on the waiting list.
+If you can't come, [let us know here] and we'll offer your place to someone on the waiting list.
 
-Wes
+[Your name]
+[Business name]
 :::
 
-People don't skip a class because they've stopped wanting to learn. It's Saturday, it's raining, they don't know where to park, and the sofa has made no such demands.
+People sometimes miss an event because of small obstacles, such as not knowing where to park. Clear instructions remove these, and the cancellation link helps you fill empty places.
 
 ### 4. Link click workflow
 
-- **Starts:** when someone clicks one particular link in your newsletter
-- **Sends:** one note, the next day
-- **Stops:** after that note
+- **Trigger:** someone clicks a specific link in your newsletter.
+- **Emails:** one follow-up the next day.
+- **Stop rule:** the workflow ends after that email.
 
-:::copy The day after a click
-**Subject:** The sharpening class on July 24
+:::copy Link click follow-up
+**Subject:** The next [class or event] is on [date]
 
-Hi Aiko,
+Hi [First name],
 
-The next Saturday class is on July 24, and there are four places left. You don't need any experience. Most people who come have never sharpened anything.
+The next [class or event] is on [date], and there are [number] places left. You don't need any experience.
 
-[Save me a place]
+**[Reserve a place]**
 
-If you're wondering about something, just reply.
+If you have a question, reply to this email.
 
-Wes
+[Your name]
+[Business name]
 :::
 
-Notice that Wes doesn't say "I saw you clicked". Everyone knows this happens, and nobody wants to hear about it.
-
-Only do it for links that mean something, like prices or dates. If every click gets a follow-up, people will learn to stop clicking.
+Don't mention that you saw the click, because many people find this intrusive. Use the workflow only for links that show interest in buying, such as prices or class dates.
 
 ### 5. First order workflow
 
-- **Starts:** when someone places their first order
-- **Sends:** one email, about an hour later
-- **Stops:** after that email
+- **Trigger:** someone places a first order.
+- **Emails:** one thank-you about an hour later.
+- **Stop rule:** the workflow ends after that email.
 
-:::copy A thank-you from a person
-**Subject:** Your knife is on my bench
+:::copy First order thank-you
+**Subject:** Thank you for your first order
 
-Hi Aiko,
+Hi [First name],
 
-Thanks for your first order. I'm checking the edge on your knife this afternoon, and it ships tomorrow.
+Thank you for ordering from us. We're preparing your [product] today, and it ships on [day].
 
-If anything's wrong with it when it arrives, write to me and I'll sort it out. You won't have to fill in a form.
+If anything is wrong when it arrives, reply to this email and I'll take care of it.
 
-Wes
+[Your name]
+[Business name]
 :::
 
-The receipt has already gone out from the store, so this one can sound like somebody. Leave out "you might also like". She bought a knife an hour ago. Let her enjoy it.
+The store has already sent a receipt, so this email can be short and personal. Leave out product recommendations at this point.
 
 ### 6. How-to and review workflow
 
-- **Starts:** with the same order
-- **Sends:** care advice around the day it arrives, and a review request two weeks later
-- **Stops:** if they send it back or tell you there's a problem
+- **Trigger:** someone places an order.
+- **Emails:** care instructions around the delivery date and a review request 2 weeks later.
+- **Stop rule:** they return the product or report a problem.
 
-Set the first wait to your usual delivery time. For a knife, the how-to would cover the three things that ruin an edge, and the dishwasher would be all over the first paragraph.
+Set the first wait to match your usual delivery time. The first email explains how to use and care for the product. The second asks for a review, after the customer has had time to use it. If you ask on the delivery day, the review can only cover the packaging and the shipping.
 
-Two weeks later, ask for the review. The order matters: she's had help, she's cooked with it, and now she has something to say. Ask on delivery day and you'll get five stars for the box.
+Someone on your team has to remove customers who complain. Otherwise, a person with a damaged product receives a request to review it.
 
-Somebody has to take people out by hand when they complain, though. "How are you enjoying your new knife?" is a hard email to receive when the tip has broken off.
+### 7. Reorder reminder workflow
 
-### 7. Time to reorder workflow
+- **Trigger:** someone buys a product that runs out or a service that needs repeating.
+- **Emails:** one reminder shortly before they need it again.
+- **Stop rule:** they've already reordered. Add a check right before the email is sent.
 
-- **Starts:** when they buy something that runs out or wears down
-- **Sends:** one email, a little before they need it again
-- **Stops:** if they've already reordered, so check right before sending
+:::copy Reorder reminder
+**Subject:** Is it time for your next [product or service]?
 
-:::copy Six months later
-**Subject:** Try the tomato test
+Hi [First name],
 
-Hi Aiko,
+It's been about [number] months since your last [product or service]. Here is how to tell if you need it again: [a simple test or sign].
 
-It's been about six months since we sharpened your knives. If you cook most days, they're probably starting to go.
+**[Order again]**
 
-Rest the blade on a ripe tomato and pull it back without pressing. If it doesn't break the skin, it's time.
+The price is still [price], and it takes [number] days.
 
-[Book a sharpening]
+If you don't need it yet, you can wait another month.
 
-It's still $8 a knife, and you'll have them back within four days. If they pass, leave it another month and save your money.
-
-Wes
+[Your name]
+[Business name]
 :::
 
-"Save your money" is the line that sells it. She'll trust the next email from a man who told her not to buy anything in the last one.
+To set the wait, look at the usual time between two orders and subtract a week or two. An estimate is enough for the first version.
 
-To find your own wait, look at how long customers usually leave between two orders, and take off a week or two. A guess will do for the first version.
-
-Workflows 5, 6 and 7 all begin with one order, so draw them on one line before you build them. This is what a customer gets when delivery takes four days:
+Workflows 5, 6 and 7 all start with the same order, so plan them together. Here is what a customer of Anvil & Edge receives when delivery takes 4 days:
 
 :::steps
-title: What one order starts
+title: Emails that follow one order
 heart | One hour later | Thank-you (5)
-page | Day 5 | How to care for the knife (6)
+page | Day 5 | Care instructions (6)
 star | Day 19 | Review request (6)
-bell | About six months | Time to sharpen? (7)
+bell | About six months | Reorder reminder (7)
 :::
 
 ### 8. New client workflow
 
-- **Starts:** when a payment goes through
-- **Sends:** a "what happens now" note right away, and a check-in after two weeks
-- **Stops:** after the check-in
+- **Trigger:** a payment goes through.
+- **Emails:** an explanation of the next steps right away and a check-in after 2 weeks.
+- **Stop rule:** the workflow ends after the check-in.
 
-People have doubts in the hour after they've paid. Even happy people. So tell them the next date, who to call, and what you need from them, and most of that goes away.
+New clients want to know what happens after they pay. Tell them the next date, who to contact and what you need from them.
 
-If you run an app, start it when someone opens an account. There's more about that version in our guide to [email for SaaS](/blog/saas-email-marketing).
+If you sell software, start this workflow when someone opens an account. Our guide to [email marketing for SaaS](/blog/saas-email-marketing) covers that version.
 
 ### 9. Win-back workflow
 
-- **Starts:** when someone fits a description, such as "ordered twice, nothing for a year"
-- **Sends:** some news, and a goodbye two weeks later if there's no answer
-- **Stops:** when they click, buy or write back
+- **Trigger:** a customer matches a description, such as "ordered twice, no order for a year."
+- **Emails:** news about your business, and a final message 2 weeks later.
+- **Stop rule:** they click, buy or reply.
 
-Everybody puts this one off, because it means looking at the list of people who left. You'll feel better afterwards, and so will your email bill. We've written [seven re-engagement emails](/blog/re-engagement-email) to choose from.
+This workflow brings back some customers and shows you which contacts to remove from your list. See our [re-engagement email templates](/blog/re-engagement-email) for 7 versions.
 
 :::note What about abandoned carts?
-If you sell online, that's your tenth. It needs a tool that can see your checkout. Claritia has a trigger for it on Shopify, for shoppers who typed an email address and hadn't finished an hour later, and on no other store builder. Klaviyo and Omnisend go deeper here and have texts too. The emails are in our [abandoned cart guide](/blog/abandoned-cart-email).
+Online stores can add a tenth workflow for unfinished orders. It needs a tool that connects to your checkout. Claritia supports this for Shopify only, when a shopper has entered an email address and hasn't finished the order after an hour. Klaviyo and Omnisend offer more cart features and text messages. You can find templates in our [abandoned cart email guide](/blog/abandoned-cart-email).
 :::
 
 ## How many emails does automation send?
 
-Fewer than you'd fear. This is a normal month at Anvil & Edge, with numbers we made up:
+Automated emails usually add a small number to your monthly total. This example shows one month at Anvil & Edge, with illustrative numbers:
 
 | Workflow | People | Emails each | Total |
 |---|---|---|---|
 | 1. Welcome | 120 | 3 | 360 |
 | 2. Inquiry reply | 30 | 2 | 60 |
-| 3. Class reminder | 40 | 3 | 120 |
-| 4. Link click | 50 | 1 | 50 |
-| 5. First order | 80 | 1 | 80 |
-| 6. How-to and review | 80 | 2 | 160 |
-| 7. Time to reorder | 60 | 1 | 60 |
+| 3. Event reminder | 40 | 3 | 120 |
+| 4. Link click follow-up | 50 | 1 | 50 |
+| 5. First order thank-you | 80 | 1 | 80 |
+| 6. How-to and review request | 80 | 2 | 160 |
+| 7. Reorder reminder | 60 | 1 | 60 |
 | 8. New client | 15 | 2 | 30 |
 | 9. Win-back | 45 | 2 | 90 |
-| **All nine** | | | **1,010** |
+| **Total** | | | **1,010** |
 
-The newsletter goes to 2,000 people four times a month, and that's 8,000:
+The company also sends a newsletter to 2,000 people 4 times a month, which is 8,000 emails:
 
 :::chart
 title: Emails Anvil & Edge sends in a month
@@ -289,97 +290,111 @@ Newsletter: 8000
 All nine workflows: 1010
 :::
 
-So nine workflows add about an eighth to what the shop was already sending. And nobody gets all nine. Aiko, who joined in spring and bought a knife in the same month, gets about seven emails spread over half a year, and each one arrives when it has something to do with her.
+The 9 workflows add about an eighth to the newsletter volume. This matters if your tool charges by the number of emails you send.
 
 ## Which email automation should you set up first?
 
-Whichever one takes over something you do by hand every week:
+Choose the one that replaces the task you do by hand most often:
 
-| If your week is mostly... | Start with | Then add |
+| Your main weekly task | Start with | Then add |
 |---|---|---|
-| Answering quote requests | 2 | 8 |
-| Packing orders | 5 | 6 and 7 |
-| Running classes or events | 3 | 1 |
-| Writing a newsletter | 1 | 9 |
-| Selling software | 8, started by a new account | 1 |
+| Answering quote requests | 2. Inquiry reply | 8. New client |
+| Packing orders | 5. First order thank-you | 6 and 7 |
+| Running classes or events | 3. Event reminder | 1. Welcome |
+| Writing a newsletter | 1. Welcome | 9. Win-back |
+| Selling software | 8, triggered by a new account | 1. Welcome |
 
-Anvil & Edge does nearly all of these, so it starts where a slow answer costs the most. That's the quote form, since a restaurant with 40 blunt knives won't wait until evening.
-
-Then leave it for two weeks and read every reply. You'll find out that people don't know what "serrated" means, or that everyone asks about pickup, and your second workflow will be much better than the first. Two or three of these are plenty for the first year. Nine is a number for an article.
+Let the first workflow run for 2 weeks and read every reply. The replies show you which parts are unclear and which questions come up most, and you can use this when you write the next one.
 
 ## How much does email automation cost?
 
-For a small list, somewhere between nothing and $49 a month. Look at the last column before you compare prices, because "includes automation" can mean one. We read these pages on December 22, 2026, and the prices are billed monthly.
+For a small list, the tools below cost between $0 and $49 a month. Check the limits as well as the price, because some plans include only one automation. We read these prices on December 22, 2026, and they're for monthly billing.
 
-| Tool | Cheapest plan with automation | Price a month | The limit |
+| Tool | Cheapest plan with automation | Price a month | Limit |
 |---|---|---|---|
-| [MailerLite](https://www.mailerlite.com/pricing) | Free | $0 up to 250 people | 3 automations of up to 5 steps |
+| [MailerLite](https://www.mailerlite.com/pricing) | Free | $0 up to 250 people | 3 automations with up to 5 steps |
 | [Omnisend](https://www.omnisend.com/pricing/) | Free | $0 up to 250 people | Ready-made store workflows; custom ones from $16 |
 | [Mailchimp](https://mailchimp.com/pricing/marketing/) | Essentials | $13 at 500 people | Up to 4 steps in each |
 | [Brevo](https://www.brevo.com/pricing/) | Standard | $18 | Unlimited automations, priced by emails sent |
 | [GetResponse](https://www.getresponse.com/pricing) | Starter | $19 at 1,000 people | 1 automation; unlimited from $59 |
 | [HubSpot](https://www.hubspot.com/pricing/marketing) | Starter | $20 a seat | Up to 10 automated actions |
-| [Claritia](/pricing) | Growth | $49 for 10,000 emails | The emails you send |
+| [Claritia](/pricing) | Growth | $49 for 10,000 emails | The number of emails you send |
 
-If you want a welcome series and nothing else, take MailerLite's free plan and enjoy the quiet. A three-email welcome with two waits comes to five steps, even if waits count, so it should just fit.
+Here is how to choose:
 
-If you want five or six workflows, Brevo Standard is the cheapest one here that promises unlimited automations, though its price goes up with the emails you send. Claritia has the highest starting price in the table, and it's only worth it if you'd use the rest of what's in there, which is the forms, the social posts and the campaigns.
+- **You only need a welcome series:** use MailerLite's free plan. Three emails and two waits come to 5 steps, which fits the limit even if waits count as steps.
+- **You need 5 or 6 workflows:** Brevo Standard has the lowest price in this table for unlimited automations. The price rises with the number of emails you send.
+- **You also need forms, social posts and campaigns:** consider Claritia. It has the highest starting price here, so it isn't the best choice for automation alone.
 
-## Email automation in Claritia
+## How to set up email automation with Claritia
 
-[Claritia](/platform/email) is our own product. You tell it what you want the way you'd tell a colleague:
+[Claritia](/platform/email) is our agentic marketing platform for email, social posts and forms. You describe the workflow in plain words, and it creates the steps and writes the emails.
 
-> When someone fills in the quote form, reply right away. Tell Mags in Slack if they have more than 20 knives. Follow up after three days.
+Here is how it works:
 
-It draws the steps and writes the emails in your brand's voice. You change what you don't like, and it goes live when you approve it. This one starts from a quote form and splits by the size of the customer's team:
+1. **Describe the workflow.** For example: "When someone fills in the quote form, reply right away. Notify Mags in Slack if they have more than 20 knives. Follow up after three days."
+2. **Review the steps and emails.** You can change the text, the waits and the checks.
+3. **Approve it.** The workflow starts only after you approve it.
+
+This workflow starts with a quote form and splits by team size:
 
 ![A Claritia workflow that starts from a quote form and splits into two paths by team size](/assets/blog/ui/ui-forms-follow-up.webp)
 
-A workflow can start from a form, a new name on a list, a clicked link, a [Shopify](/integrations/shopify) order, a [Stripe](/integrations/stripe) payment or an event in your own app. That covers the first eight. For the ninth you describe who's gone silent, and people join that group as they start to match.
+A workflow can start when someone:
 
-Two things to know first. Shopify, Stripe and Slack come with the paid plans, so in the trial you'd build the form and draft the emails. And Claritia can't see an answer that lands in your own inbox, so when a customer writes back, somebody has to take them out.
+- Submits a form
+- Joins a list
+- Clicks a link
+- Places a [Shopify](/integrations/shopify) order
+- Makes a [Stripe](/integrations/stripe) payment
+- Triggers an event in your own app
 
-All of Anvil & Edge's email, newsletter included, comes to 9,010 a month, which fits in Growth with a little room left.
+For the win-back workflow, you describe the group, and customers join it when they match.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your quote form and draft the reply that goes out while you're unloading the van.
+There are some limits to know about:
+
+- Shopify, Stripe and Slack connections are only available on paid plans. During the trial, you can build the form and draft the emails.
+- Claritia can't see replies that arrive in your own inbox. Someone on your team has to remove those contacts from the workflow.
+
+In our example, Anvil & Edge sends 9,010 emails a month, including the newsletter. This fits within the 10,000 emails on the Growth plan.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a quote form and draft the automatic reply that follows it.
 
 ## Common email automation mistakes
 
-- **Two workflows at once.** Someone joins the list, buys within the hour, and has four emails from you by dinner. Put a check for recent orders in the welcome, so buyers go straight to the thank-you.
-- **Switching it on for everybody.** Start a new welcome series with the next person who joins. Someone who's been reading you for three years doesn't need to be welcomed. They'll wonder what they did.
-- **Prices and dates in the text.** Link to a page that you keep up to date. When a price has to be in the email, like Wes's $8, write down that it's there.
-- **Never looking at it again.** This is the big one. Automations don't break loudly. They keep telling people that Mags will call, months after Mags moved to Portugal.
-
-For that last one, put 20 minutes in your calendar every three months. Read each email as if you'd just received it, and press the buttons. In October, Wes would find a class reminder that still says July 24, and he'd be glad that he found it first.
+- **Overlapping workflows:** a person who joins the list and buys on the same day can receive a welcome series and an order series together. Add a check for recent orders to the welcome workflow.
+- **Including existing subscribers:** start a new welcome series with the next person who joins. People who have been on your list for years don't need it.
+- **Prices and dates in the text:** these go out of date. Link to a page that you keep current, or keep a list of the emails that contain a price or a date.
+- **No regular review:** automated emails keep running after a teammate leaves or an offer ends. Set a reminder to read every email and test every link once every 3 months.
 
 ## Conclusion
 
-Look in your sent folder from last week and find the email you wrote more than twice. That's your first automation, and most of the writing is done.
+Email automation saves time on messages you already send, and it makes sure they arrive when the customer needs them. Each workflow needs a clear trigger, a short email and a rule for when to stop.
 
-Copy it into a document, take out the parts that only fit one person, and read it aloud. If it still sounds like you, set it up. If you don't have a form or a list to start it from yet, that comes first, and here's how to [build an email list](/blog/how-to-build-an-email-list).
+Look through your sent emails from last week and find the one you wrote most often. Turn it into your first workflow. If you don't have a form or a list to start it from yet, read our guide on [how to build an email list](/blog/how-to-build-an-email-list).
 
 ## FAQs about email automation
 
 ### What is email automation?
 
-Email that sends itself when something happens, following steps you've set up beforehand. The welcome message you get after joining a list is the one everybody knows.
+It's the use of software to send emails automatically after a specific event, based on steps you set up in advance. A welcome email after a newsletter sign-up is a common example.
 
-### What's an example of an automated follow-up email?
+### What is an example of an automated follow-up email?
 
-Someone asks for a quote through your form. They get a reply in a minute that says when they'll have a price, and three days later a short "did you get everything you need?" if nobody has spoken to them.
+Someone requests a quote through your form. They receive a reply within a minute that says when the price will arrive, and a follow-up 3 days later if nobody has spoken to them.
 
 ### How many automated emails do you need?
 
-Two or three workflows will cover most small teams for a year. Build the next one when you notice that you're typing the same thing again.
+Two or three workflows are enough for most small teams in the first year. Add another when you notice that you're writing the same email repeatedly.
 
 ### Is email automation free?
 
-It can be. MailerLite and Omnisend both have some automation in their free plans, for up to 250 people. Beyond that, or for longer workflows, expect to pay.
+It can be. MailerLite and Omnisend include some automation in their free plans for up to 250 people. For larger lists or longer workflows, you need a paid plan.
 
 ### Do automated emails feel impersonal?
 
-Only if you write them that way. Write to one customer you know, sign it with your name, and read the replies. The timing helps too, because an answer that comes within a minute feels like somebody was there.
+They don't have to. Write the email as if it were for one customer, sign it with a real name and answer the replies. A fast response also helps, because the customer gets an answer when they need it.
 
-### What's the difference between email automation and a newsletter?
+### What is the difference between email automation and a newsletter?
 
-You choose the day for a newsletter, and everybody gets it. An automated email goes to one person, on the day they did something. Most businesses should have both.
+A newsletter goes to the whole list on a date you choose. An automated email goes to one person after a specific action. Most businesses use both.
