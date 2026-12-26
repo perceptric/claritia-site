@@ -13,7 +13,7 @@ social accounts, 100 credits, 250 submissions). No free plan.
 
 What a list costs when you email everyone about 4 times a month (Growth plus the cheapest packs, billed monthly):
 2,500 people = 10,000 emails = $49 · 5,000 = 20,000 = $59 · 10,000 = 40,000 = $79 (three +10,000 packs) · 25,000 = 100,000 =
-$119 (one +100,000 pack) · 50,000 = 200,000 = $189 (two +100,000 packs). Pro's extras (routing, inbox health, tracking
+$119 (one +100,000 pack) · 50,000 = 200,000 = $189 (two +100,000 packs). Pro's extras (inbox health, tracking
 domain, 15 social accounts) start at $149. Every plan sends campaigns from your own domain.
 Shopify stores: workflows can start on a new customer, an order, or a checkout left unfinished for an hour.
 

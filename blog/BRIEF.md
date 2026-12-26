@@ -24,7 +24,7 @@ Resend, Postmark or Amazon SES when you only need an API; MailerLite, Brevo or K
 - Claritia's facts are in `pricing.md`, `tools/blog-facts.md` and the live pages under `/platform/`. Never add a feature.
 - Rivals' prices are in `tools/blog-facts.md`, with the day they were read and the page they came from. Say that day in the
   article, link the page, and read the page again before publishing if the date is more than 30 days old.
-- **Never claim:** TikTok, YouTube, Pinterest or Threads posting; meeting booking; a CRM of our own; lead scoring; HIPAA;
+- **Never claim:** TikTok, YouTube, Pinterest or Threads posting; meeting booking; a CRM of our own; lead scoring; lead routing or picking an owner (removed from the app); HIPAA;
   blog writing; visitor tracking; a free plan; anything marked "soon" in pricing.md. Texts and WhatsApp
   only work through the reader's own Twilio. From Claude or ChatGPT you can build forms, read answers, write emails and
   check email results; campaigns and posts stay in Claritia.
@@ -116,7 +116,7 @@ lawyers? Is X worth it? How much does X cost? Which should you choose, X or Y? F
   A short list can stay as bullets. Steps are "Step 3: Test the form".
 - Tool reviews use `### Key features`, `### Pros`, `### Cons` and `### Pricing`. Plans are named plainly: "Typeform Basic plan".
 - Fixed ones: `## Key takeaways`, `## FAQs about <keyword>`, `## Get started with Claritia`.
-- Use the keyword in most main headings, where it reads naturally.
+- Use the keyword in a few main headings, where it reads naturally. Don't force it into every one.
 - Never write about searchers or the article: no "Why people look for…", "How we chose" or "The tools side by side".
 - No wordplay, metaphors, teasers, verdicts, colons with a payoff, or made-up names from the article's example.
 - The section must match its heading, and no two main headings are the same.
@@ -134,7 +134,7 @@ Also from the Clio guide. We use its methods and never its sentences.
 
 **The opening**
 1. One sentence with what the reader wants and what it takes: "If you want X, you need Y."
-2. One or two short paragraphs with what's at stake and who the guide is for.
+2. One or two short paragraphs with the short answer to the search, what's at stake and who the guide is for.
 3. `**By the end of this guide, you'll know:**` (or "comparison", "list") and three short bullets. It replaces any "Below, we cover…" line.
 4. The banner, then Key takeaways.
 
@@ -147,17 +147,29 @@ Also from the Clio guide. We use its methods and never its sentences.
    or a bold label and one sentence. Questions in the customer's own words work well.
 5. **Close with what it means,** a tip, or one plain sentence that leads to the next section: "So what should the form ask?"
 
+**Text and bullets together** (the owner's words: "don't write too short, have some text, but use bullet lists more generously")
+- Give almost every main section a list, and longer ones two. Around it goes real text: one or two short paragraphs before that answer
+  and explain, and usually a sentence or two after that says what it means or what to do with it.
+- Good things to put in bullets: what to check, what to include, who it suits, reasons, options, signs, examples, questions a customer
+  asks, what happens at each step, and any sentence that lists three or more things.
+- A bullet can be a few words, or a **bold label** and one or two sentences that explain it. Mix the two kinds in an article.
+- Three to seven bullets in a list, all worded the same way. Always introduce them with a sentence.
+- Never leave a section as bullets alone or as one thin line, and never put two lists back to back without text between them.
+- Keep the reasoning, the story and the running example in paragraphs. Lists are for things people scan.
+
 **Paragraphs**
 - One to three sentences, and never more than about 55 words. One-sentence paragraphs are welcome, especially first in a section.
 - One idea in each. When a paragraph turns ("But…", "That's because…", "So…"), start a new one.
 - Three or more things in a row become bullets. Bullets that need three sentences each become paragraphs with `###` headings.
-- Never go more than about four paragraphs without a list, table, picture, example or tip.
+- Never go more than about three paragraphs without a list, table, picture, example or tip.
 - No section under a `###` is a single flat line. Give the reason and an example, or make the whole group a bullet list.
 
 **Tips:** `***Pro tip:** One useful detail, and why it helps.*` on its own line, where the reader needs it. Two to four in an article, never
 right under a picture (it would become the caption). `**Remember:** …` works once for the point people forget.
 
-**A question inside the text** ("But how do you know which campaign it came from?") carries people along. Use a few, and answer each at once.
+**A question inside the text** ("But how do you know which campaign it came from?") carries people along. Use one or two in an article, and answer each at once.
+
+**Links:** the link text says where it goes ("our lead scoring guide"), never "here", "this list" or "these tips".
 
 **Model to copy:** `blog/posts/what-is-lead-capture.md`.
 

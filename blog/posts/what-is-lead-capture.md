@@ -111,6 +111,12 @@ The best way to plan a form is to start from what happens after it. Here are six
 
 Notice how the questions grow with the offer. A newsletter is a small favor, so it asks for an email and stops there. A quote takes real work on your side, so people expect to answer more.
 
+A few things all six have in common:
+
+- One clear offer, named in the heading or on the button
+- Only questions someone on the team will use
+- A next step that starts right after submit
+
 You can start from a [demo request template](/templates/category/demo-request) and change the questions to fit your offer.
 
 [![The first page of questions in Claritia's SaaS demo request template](/assets/blog/ui/tpl-saas-demo-request.webp)](/templates/saas-demo-request)
@@ -125,7 +131,14 @@ What makes one form bring in good leads while another sits empty? It usually com
 
 Each extra field is one more reason to leave.
 
-A good test is to ask what you'd do with each answer. The remodeling company needs a name, an email, the type of project and a rough budget to send a first estimate. It doesn't need a street address until someone visits the house.
+A good test is to ask what you'd do with each answer. To send a first estimate, the remodeling company needs:
+
+- A name and an email
+- The type of project, such as a full kitchen or only the cabinets
+- A rough budget
+- When they'd like the work to start
+
+It doesn't need a street address until someone visits the house, so that question can wait for the call.
 
 If some questions only matter for certain leads, use conditional logic. That shows a question only when an earlier answer calls for it, so everyone else gets a shorter form.
 
@@ -157,7 +170,14 @@ An automatic email sent right after submit covers you when nobody is at their de
 
 A lead in a shared inbox waits, because everyone assumes someone else has it.
 
-You can avoid that by sending each lead to one named person, based on their answers. At the remodeling company, kitchens could go to one estimator and bathrooms to another. The form can also add the lead to your CRM and alert that person in Slack.
+You can avoid that by sending each lead to one named person, based on their answers. A few common ways to split them:
+
+- **By service:** Kitchens go to one estimator and bathrooms to another.
+- **By place:** Each person covers the towns closest to them.
+- **By size:** Bigger budgets go to whoever handles the larger projects.
+- **In turn:** Each new lead goes to the next person on the list, which keeps things fair.
+
+Then make sure that person finds out. Many form tools can add the lead to your CRM and send an alert in Slack, so nobody has to keep checking an inbox.
 
 ***Pro tip:** If you get more leads than you can answer in a day, [lead scoring](/blog/what-is-lead-scoring) helps you see which ones to call first.*
 
@@ -175,7 +195,13 @@ Three things keep most of them out:
 
 People are more willing to share an email when they know what they'll get.
 
-One line near the button is enough: "We'll email your quote within two days." If you'd also like to send a newsletter, ask with a separate checkbox, and don't add people who didn't choose it.
+One or two lines near the button are usually enough. Try to cover:
+
+- What you'll send, and when: "We'll email your quote within two days."
+- Whether someone will call
+- A link to your privacy policy
+
+If you'd also like to send a newsletter, ask with a separate checkbox, and don't add people who didn't choose it. It's fairer to them, and a list of people who asked to be there is a far better list to email.
 
 ## Common lead capture mistakes
 
@@ -213,7 +239,11 @@ See how [Claritia forms](/products/forms) work.
 
 [HubSpot](https://www.hubspot.com/) is a customer platform built around a shared CRM, so marketing, sales and customer service all work from the same customer data. It's a natural pick if your team already lives in HubSpot.
 
-Its form builder, live chat and chatbot builder are free, and each form fill is added to the CRM. HubSpot lists conditional logic and multi-step forms as premium form features.
+For lead capture, it gives you:
+
+- **Free tools:** A form builder, live chat and a chatbot builder.
+- **A built-in CRM:** Each form fill is added to it.
+- **Premium form features:** HubSpot puts conditional logic and multi-step forms in this group, so check which plan you'd need.
 
 Beyond lead capture, you can add separate products, called hubs, for marketing, sales, service, content, data management, and quotes and billing.
 
@@ -234,7 +264,14 @@ Its strength is deciding when a form appears. You can set rules for:
 
 [Tidio](https://www.tidio.com/) captures leads through chat. It's a customer service platform for online stores and growing businesses that want to answer shoppers quickly.
 
-Its no-code Flows greet visitors, collect contact details, take quote requests in the chat window and send the data to other tools. The free plan includes a small number of conversations each month.
+Its no-code Flows can:
+
+- Greet visitors on the page
+- Collect their contact details
+- Take a quote request inside the chat window
+- Send the data to other tools
+
+The free plan includes a small number of conversations each month, which is enough to see whether your visitors like to chat.
 
 Tidio also has an AI agent called Lyro. It answers questions from your own help content and product catalog across live chat, email, WhatsApp, Instagram and Messenger, and hands harder cases to a person.
 
@@ -242,7 +279,12 @@ Tidio also has an AI agent called Lyro. It answers questions from your own help 
 
 [Typeform](https://www.typeform.com/) is an online form builder that shows one question at a time, which can make a lead form feel like a chat.
 
-It can draft and brand a form from a written prompt, and it accepts video and audio replies. Responses can go to tools like HubSpot, Google Sheets and Notion, and forms can take Stripe payments or book Calendly meetings.
+It suits teams that care most about how the form looks and feels. A few things it can do:
+
+- Draft and brand a form from a written prompt
+- Accept video and audio replies
+- Send responses to tools like HubSpot, Google Sheets and Notion
+- Take Stripe payments or book Calendly meetings
 
 It has a free plan with conditional logic, though it stops at 10 responses a month.
 
@@ -276,9 +318,16 @@ As fast as you can. A lead that just filled in your form is thinking about the p
 
 ## Get started with Claritia
 
-The bottom line: keep the form short, save where each lead came from, and reply right away.
+The bottom line: a short form with a fast reply beats a clever form that nobody follows up on.
 
-If you'd like all three in one place, Claritia can build the form, keep the source with every answer, and start a follow-up email the moment someone submits.
+If you're not sure where to begin, this order works well:
+
+1. Pick the one page where visitors are closest to deciding.
+2. Put a short form there, with one clear offer.
+3. Write the email people get right after they submit.
+4. Fill it in yourself and check that everything arrives.
+
+Claritia can help with each step. It builds the form, keeps the source with every answer, and starts a follow-up email the moment someone submits.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first lead capture form and send its first follow-up email today.
 

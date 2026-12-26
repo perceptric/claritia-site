@@ -6,13 +6,19 @@ kind: workflow
 date: 2026-11-19
 ---
 
-A lead asks for a demo, then never picks a time. Another has a good first call, says they'll talk to their team, and goes quiet. Neither of them said no. They got busy, and nobody sent the next email.
+If you want more inbound leads to turn into meetings, you need a short follow-up email ready for each moment when people tend to go quiet.
 
-Plenty of inbound deals stall in these gaps. The fix is a short follow-up, sent at the right moment, that makes the next step easy. Writing each one from scratch is why teams skip them.
+One lead asks for a demo, then never picks a time. Another has a good first call, says they'll talk to their team, and disappears. Neither said no. They got busy, and nobody sent the next email.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form that starts a follow-up email the next day and sends each lead to your CRM, free for 30 days.
+A good sales follow-up email names what happened last, asks for one next step, and makes that step easy. Writing each one from scratch is why teams skip them, so here are nine you can copy, each with the best time to send it.
 
-Below are 9 sales follow-up email templates for inbound leads, each with when to send it. At the end, we show how to send them on a schedule without writing each by hand.
+**By the end of this guide, you'll know:**
+
+- What belongs in a follow-up email, and what to leave out
+- Which template to send after a demo request, a call, a no-show or a quote
+- How long to wait between emails, and when to stop
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form that starts a follow-up email for every new lead, free for 30 days.
 
 ## Key takeaways
 
@@ -24,22 +30,41 @@ Below are 9 sales follow-up email templates for inbound leads, each with when to
 
 ## What is a sales follow-up email?
 
-A sales follow-up email is a message you send to a lead after they take a step with you, such as asking for a demo, joining a call or getting a quote. It reminds them where things stand and asks for the next step. For inbound leads, that step is usually a booked meeting or a quick reply.
+A sales follow-up email is a message you send to a lead after they've taken a step with you. It reminds them where things stand and asks for the next step.
 
-Inbound leads came to you first, so your follow-up can be warm and direct. You don't need to explain who you are. You need to make the next step take less than a minute. If you're not sure which leads count as inbound, see what an inbound lead is.
+That earlier step might have been:
+
+- Asking for a demo
+- Joining a call
+- Getting a quote
+- Booking a meeting they then missed
+
+For inbound leads, the next step is usually a booked meeting or a quick reply.
+
+Inbound leads came to you first, so your email can be warm and direct. You don't need to explain who you are. You need to make saying yes take less than a minute.
+
+Here's who we'll be writing to. Imagine a small company that makes booking software for yoga studios, and a lead called Marcus who runs three of them. Both are made up. Marcus asked for a demo between two classes, and he reads his email on his phone.
 
 ## What to include in a sales follow-up email
 
+Six things, and all of them fit in a few lines:
+
 - **A clear subject line.** Name the thing they did: their demo request, your call, the quote.
-- **One reason for writing.** A recap, a missed meeting or a question. Pick one.
-- **One next step.** A booking link, a yes or no question, or a document to read.
-- **Their own words.** Something from their form or the call, so the email reads as written for them.
-- **A short length.** Most follow-ups fit in a few lines.
-- **A real person.** Your name and an inbox a reply will reach.
+- **One reason for writing.** It could be a recap, a missed meeting or a question. Pick one.
+- **One next step.** Give them a booking link, a yes or no question, or a document to read.
+- **Their own words.** Use something from their form or the call, so the email reads as written for them.
+- **A short length.** Most follow-ups fit on a phone screen without scrolling.
+- **A real person.** Sign with your name, and send from an inbox where a reply will reach you.
+
+Their own words make the biggest difference. "You said your front desk spends every Monday moving bookings around" could only have been sent to Marcus. "I wanted to touch base about your scheduling needs" could have gone to anyone.
+
+***Pro tip:** Read the email on your own phone before you send it. If the link or the question is below the first screen, cut something above it.*
 
 ## 9 sales follow-up email templates
 
-Each template has a line on when to send it, the email itself and why it works. Swap the words in curly brackets for your own details.
+They run roughly in the order a deal does, so you can start with the moment where you lose the most people. Each one says when to send it and why it works.
+
+Swap the parts in curly brackets for your own details, and change any line that doesn't sound like you.
 
 ### 1. Follow-up email after a demo request
 
@@ -59,6 +84,8 @@ Each template has a line on when to send it, the email itself and why it works. 
 
 **Why it works:** It uses their own answer from the form, gives one link, and offers a way out if the calendar doesn't fit.
 
+For Marcus, the second line would read: "You said you want to stop double bookings at your three studios." That one detail tells him a person read his form.
+
 ### 2. Follow-up email after a sales call
 
 **When to send it:** The same day as your first call, within a few hours if you can.
@@ -77,7 +104,13 @@ Each template has a line on when to send it, the email itself and why it works. 
 >
 > {your name}
 
-**Why it works:** A short recap shows you listened and gives them something to forward. It ends on a date, so "let me know" never becomes the plan.
+**Why it works:** A short recap shows you listened, and it gives them something to forward. It also ends on a date, so "let me know" never becomes the plan.
+
+While you're still on the call, jot down these three things and the email almost writes itself:
+
+- The problem, in the words they used
+- Anything you promised to send
+- The day and time of the next step
 
 ### 3. Follow-up email after a no-show
 
@@ -93,7 +126,9 @@ Each template has a line on when to send it, the email itself and why it works. 
 >
 > {your name}
 
-**Why it works:** No guilt and no long message. The reschedule link does the work while the meeting is still on their mind.
+**Why it works:** There's no guilt and no long message. The reschedule link does the work while the meeting is still on their mind.
+
+People who miss a call often feel a bit awkward about it. An easy, friendly way back in helps more than asking what happened.
 
 ### 4. Follow-up email after sending a quote
 
@@ -113,6 +148,14 @@ Each template has a line on when to send it, the email itself and why it works. 
 
 **Why it works:** It asks for the objection directly. A quote often stalls on one line item, and this gives the lead a reason to name it.
 
+A quiet lead with a quote in hand is often thinking one of these:
+
+- "It's more than I expected."
+- "I don't understand what this line is for."
+- "I need to show it to someone first."
+
+You can help with all three, once you know which one it is.
+
 ### 5. Follow-up email after one week
 
 **When to send it:** About a week after your last email, when the lead hasn't replied.
@@ -131,6 +174,8 @@ Each template has a line on when to send it, the email itself and why it works. 
 
 **Why it works:** A one-word reply is easy to send. Even "later" tells you where the lead stands and when to write again.
 
+It also gives Marcus an honest way to say that January, when everyone joins a yoga studio, is a terrible month to change his software.
+
 ### 6. Follow-up email after a demo
 
 **When to send it:** Within a day of the demo.
@@ -147,7 +192,9 @@ Each template has a line on when to send it, the email itself and why it works. 
 >
 > {your name}
 
-**Why it works:** It answers the question they raised and makes it easy to bring in the other people who need to say yes.
+**Why it works:** It answers the question they raised, and it makes it easy to bring in the other people who need to say yes.
+
+If they asked several questions, answer the most important one in the email and offer to cover the rest on a call. A long list of answers tends to get saved for later and forgotten.
 
 ### 7. Follow-up email for team approval
 
@@ -167,6 +214,13 @@ Each template has a line on when to send it, the email itself and why it works. 
 
 **Why it works:** It gives your contact something to forward, so the pitch doesn't depend on what they remember from your call.
 
+A useful one-page summary has:
+
+- The problem, in their company's words
+- What changes if they go ahead
+- The price for their size
+- What happens in the first week
+
 ### 8. Follow-up email after a cancelled meeting
 
 **When to send it:** Right after they cancel, or the next morning.
@@ -184,6 +238,8 @@ Each template has a line on when to send it, the email itself and why it works. 
 > {your name}
 
 **Why it works:** It keeps the door open the moment the meeting drops, while the lead still meant to talk to you.
+
+Canceling is a better sign than a no-show. The person took the time to tell you, so treat it as a request for another day.
 
 ### 9. Last follow-up email
 
@@ -203,7 +259,11 @@ Each template has a line on when to send it, the email itself and why it works. 
 
 **Why it works:** A clear end gives the lead an easy reason to reply, even with a no. Either answer beats silence, and the booking link stays in their inbox.
 
+If you send this one, mean it. An email two weeks later that starts with "One more thing" undoes the goodwill.
+
 ## When to send a sales follow-up email
+
+As a rule, the closer someone is to a meeting, the sooner you write. Here's the timing for all nine moments:
 
 | Moment | When to send | Goal |
 |---|---|---|
@@ -217,60 +277,81 @@ Each template has a line on when to send it, the email itself and why it works. 
 | No reply | About a week later | Get a yes, a no or a "later" |
 | Last try | About two weeks after the last email | Close the loop |
 
-A few rules that apply to all of them:
+A few habits keep all of them welcome:
 
 - **Stop when they book or reply.** A "just checking in" to someone who booked yesterday shows you weren't paying attention.
 - **Space them out.** Two or three follow-ups over two to three weeks is plenty for most inbound leads.
 - **Send from a person.** Use your own name and inbox, so a reply reaches someone who can answer it.
 - **Send in their working hours.** Check the lead's time zone before you schedule anything.
 
+Their working hours may not match yours. Marcus teaches in the early morning and the evening, so an email at 11 a.m. has a better chance than one at 6 p.m.
+
+***Pro tip:** Reply in the same email thread each time after a call or a quote. The lead can scroll down to see what you talked about, and you don't have to explain it again.*
+
 ## How Claritia sends follow-up emails
 
-[Claritia](/) is one platform for email, social, forms and campaigns. Each form answer starts a follow-up email workflow and sends the lead to your CRM.
+[Claritia](/) sends follow-ups that begin with a form. Someone fills it in, an email workflow starts, and the next message goes out without anyone remembering to send it.
 
-Claritia builds forms from a sentence or one of 1,000 templates and drafts follow-up emails in your brand's voice. You approve each one before it goes out.
+You build the form from a sentence or one of 1,000 templates. Claritia drafts the emails in your brand's voice, and nothing sends until you approve it.
 
-Several of the templates above can run as workflows, so they go out at the right time without anyone remembering to send them:
+Several of the templates above can run this way:
 
 - **Demo request with no booking (template 1):** Each form submission can start a workflow. Add a one-day wait, then send template 1 with their own answer in it.
 - **A quiet lead (templates 5 and 9):** Branch on whether they clicked the link in your last email. If they didn't, wait a week and send the next one.
-- **The right person:** On Pro and above, each lead can go to the right person by its answers, with a log of why.
-- **Your team in the loop:** A workflow step can post the new lead to Slack, Microsoft Teams or Discord, or send it to a webhook.
+- **Your team in the loop:** From Growth, a workflow step can post the new lead to Slack, Microsoft Teams or Discord. Sending it to a webhook works on every plan.
 - **Your CRM:** On Growth and above, each lead goes to HubSpot (two-way), Pipedrive, Close, Attio and other CRMs. Salesforce is on Scale.
 
-Emails run up to 1,000 in the 30-day free trial and 10,000 a month on Growth. On Pro, follow-up emails go out from your own domain.
+The free trial sends follow-ups after each submission, up to 1,000 emails in 30 days. Using your own wording and wait times, as in the templates here, starts on Growth.
 
-Claritia drafts follow-up emails in your brand's voice, and nothing sends until you approve it. Growth is $49 a month ($39 billed yearly) and Pro is $149 ($119 billed yearly), with unlimited teammates on both.
+Here's what the paid plans cost, with unlimited teammates on both:
 
-Claritia has real limits too. It's a newer tool with a smaller marketplace, and its Zapier and Make apps aren't listed yet. It has no built-in meeting booking, so you use a scheduling tool next to it, and follow-ups after a no-show or a canceled call (templates 3 and 8) come from that tool.
+- **Growth:** $49 a month ($39 billed yearly), with 10,000 emails a month.
+- **Pro:** $149 a month ($119 billed yearly). Follow-up emails go out from your own domain.
+
+Claritia has real limits too:
+
+- **No built-in meeting booking.** You use a scheduling tool next to it, and follow-ups after a no-show or a canceled call (templates 3 and 8) come from that tool.
+- **A smaller marketplace.** It's a newer tool, and its Zapier and Make apps aren't listed yet.
 
 ## Tools that can send sales follow-up emails
 
-Claritia follows up from the form. If your follow-up lives in a CRM pipeline, these tools fit better.
+Claritia follows up from the form. If your follow-up lives in a sales pipeline, where reps move deals from stage to stage, one of these two will fit better.
 
 ### 1. HubSpot Sales Hub
 
-[HubSpot Sales Hub](https://www.hubspot.com/products/sales) is HubSpot's sales software for sales teams that want to find prospects, work deals and forecast revenue from one workspace tied to the CRM. It tracks leads and deals in pipelines, sends automated email sequences, places and logs calls from a dialer, records meetings, and scores deals by how likely they are to close.
+[HubSpot Sales Hub](https://www.hubspot.com/products/sales) suits sales teams that want follow-ups tied to a full CRM. A rep adds a contact to a sequence, and HubSpot sends a timed series of emails and creates tasks along the way.
 
-AI tools point out accounts showing buying signals, draft follow-ups and suggest CRM updates, while managers get forecasts, coaching tools and reports. A rep enrolls a contact in a sequence, and HubSpot sends a timed series of emails and tasks. Sequences start on the Professional plan.
+The same workspace also covers:
+
+- **Pipelines:** Track leads and deals, with a score for how likely each deal is to close.
+- **Calls and meetings:** Place and log calls from a dialer, and record meetings.
+- **AI help:** Spot accounts showing buying signals, draft follow-ups and suggest CRM updates.
+- **For managers:** Forecasts, coaching tools and reports.
+
+Sequences start on the Professional plan, so check that price before you choose it for follow-ups alone.
 
 ### 2. Close
 
-[Close](https://www.close.com/) is a sales CRM for small and growing businesses that want their reps to call, email and text leads without switching between tools. It logs every call, email, text, note and meeting on the lead record, builds smart lists of leads that need attention, and runs automated follow-up workflows across email, phone and SMS.
+[Close](https://www.close.com/) suits small teams whose reps spend the day calling, emailing and texting leads. Everything happens in one window, and every contact with a lead is saved on their record.
 
-It also records and transcribes meetings, reports on rep activity, and includes an AI agent named Chloe that can qualify leads and book meetings. Automated workflows that send email and SMS start on its Growth plan.
+For follow-ups, it gives you:
 
-For prices and a side-by-side look, see our list of the best lead follow-up software.
+- **Smart lists:** Leads that need attention, gathered for you.
+- **Automated workflows:** Follow-ups across email, phone and SMS.
+- **Meeting notes:** Recordings and transcripts, plus reports on what each rep did.
+- **An AI agent named Chloe:** She can qualify leads and book meetings.
+
+Automated workflows that send email and SMS start on its Growth plan.
 
 ## FAQs about sales follow-up emails
 
 ### How do you write a follow-up email after a sales call?
 
-Thank them, recap what you heard in two or three lines, send anything you promised, and confirm the next step with a date. Add a booking link in case that date no longer works.
+Thank them, then recap what you heard in two or three lines. Send anything you promised, confirm the next step with a date, and add a booking link in case that date no longer works.
 
 ### How soon should you send a follow-up email after a sales call?
 
-The same day, while the call is fresh for both of you. For a demo request with no booking, the next day works well.
+The same day, while the call is fresh for both of you. If you have calls all afternoon, a short recap that evening is better than a perfect one on Thursday.
 
 ### How many follow-up emails should you send?
 
@@ -278,7 +359,7 @@ For most inbound leads, two or three over two to three weeks, then a last try. S
 
 ### What do you say in a follow-up email when there's no response?
 
-Keep it short and ask a question that's easy to answer, such as whether the project is still on. Offer "later" as an answer, and include your booking link.
+Ask one question that's easy to answer, such as whether the project is still on. Offer "later" as an answer and include your booking link, so any reply takes a few seconds.
 
 ### What is a good subject line for a sales follow-up email?
 
@@ -286,12 +367,20 @@ One that names what they did or what you're sending, such as "Your demo request 
 
 ### Can you automate sales follow-up emails?
 
-Yes. In Claritia, each form submission can start an email workflow with waits and branches on answers or clicks, on every plan. CRMs like HubSpot and Close run sequences and workflows too.
+Yes. In Claritia, each form submission can start an email workflow on every plan, with branches on answers or clicks, and your own wording and wait times start on Growth. CRMs like HubSpot and Close run sequences and workflows too.
 
 ## Get started with Claritia
 
-Pick the three moments where your leads go quiet most often, and set up a follow-up for each. Once they run on their own, every lead gets a second chance to book.
+The bottom line: most quiet leads are busy, and a short, well-timed email gives them an easy way back.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form today and let each new lead start its own follow-up emails, free for 30 days.
+You don't need all nine on day one. Start with the three moments where your leads go quiet most often:
 
-You can also see how Claritia workflows work, or start from a free [demo request template](/templates/category/demo-request).
+- After a demo request, when nobody picked a time
+- After a quote
+- After a week of silence
+
+Your own three may be different, so look at your last few lost deals before you choose.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form today and let each new lead start its own follow-up email, free for 30 days.
+
+For ideas, look through our [workflow templates](/workflow-templates), or start from a free [demo request template](/templates/category/demo-request).

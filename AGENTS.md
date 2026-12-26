@@ -81,7 +81,7 @@ This covers every H2 and H3 in articles: blog posts, guides, comparisons, altern
 
 - Use a question only where a reader would naturally ask one: What is X? Why is X important? How does X work? Is X worth it? How much does X cost? Which should you choose? That's usually 1 to 4 in an article, mostly near the top.
 - Name everything else plainly: "Lead capture best practices", "Common lead capture mistakes", "Types of lead capture", "The 8 best Typeform alternatives in 2026", "When to stay with Mailchimp".
-- Put the article's keyword, or a close form of it, in most main headings where it reads naturally.
+- Put the article's keyword, or a close form of it, in a few main headings, where it reads naturally.
 - Plain is right. Never reword a heading to sound fresh or clever.
 - Answer or explain the heading in the first sentence or two under it. If the section covers something else, change the heading.
 - FAQ entries are always questions, and none of them repeats a heading.
@@ -110,6 +110,7 @@ Headings stay plain (see the rule above). The interest goes in the text under th
 - **Drop tips where they're needed.** A short "Tip:" with one useful detail beats a list of tips at the end.
 - **Say the honest part.** Tell people what's slow, what may not work and when they don't need this at all. It's often the line they remember.
 - **Offer the fork in the road.** Say who can do it alone, who should get help, and which warning signs to look for when hiring.
+- **Mix real text with plenty of bullet lists.** Almost every main section gets a list, with a paragraph or two around it that explains. Don't write too short, and never leave a section as bullets alone. The details are in `blog/BRIEF.md` under "Text and bullets together".
 - **Keep paragraphs to one to three sentences,** and let an aside in brackets sound like a person now and then.
 
 Interest never comes from made-up facts, quotes, clients or results. It also doesn't need hype, worn phrases ("a marathon, not a sprint"), jokes about people or a long story before the answer.
