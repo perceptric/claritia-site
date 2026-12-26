@@ -1,6 +1,6 @@
 # tryclaritia.com on the OVH server: the repo's files served by Caddy with the rules in Caddyfile, behind Traefik (which handles
 # HTTPS). Built and published by .github/workflows/build-images.yml on every push to main.
-FROM public.ecr.aws/docker/library/caddy:2.10-alpine
+FROM mirror.gcr.io/library/caddy:2.10-alpine
 COPY Caddyfile /etc/caddy/Caddyfile
 COPY . /srv
 EXPOSE 8080
