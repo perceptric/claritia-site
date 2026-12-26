@@ -147,7 +147,9 @@ There are a few settings to agree on with sales before you connect the two. They
 
 [Campaign Monitor](https://www.campaignmonitor.com/pricing/) is an email marketing tool with a drag-and-drop builder and no charge for logins. That second part is more useful here than it sounds. Six salespeople can each have an account and check what their leads received this morning. They'll stop asking you.
 
-The Salesforce link is a separate app from another company, Beaufort 12, with a bill of its own. It [starts at $25 a month](https://www.beaufort12.com/campaignmonitor/pricing) for up to 10,000 subscribers, as of December 26, 2026, and it shows opens and clicks on the lead or contact in Salesforce. Campaign Monitor's own pricing page doesn't mention that second bill, so put it in your sums now. And ask who picks up the phone when the two stop talking.
+To reach Salesforce you add an app by Beaufort 12, the same people who make Mailchimp's. You pay for it separately. It [starts at $25 a month](https://www.beaufort12.com/campaignmonitor/pricing) for up to 10,000 subscribers, as of December 26, 2026, and it shows opens and clicks on the lead or contact in Salesforce.
+
+Campaign Monitor's own pricing page doesn't mention that second bill, so put it in your sums now. And ask who picks up the phone when the two stop talking.
 
 The trial lasts 30 days, with 500 contacts. That's plenty for the test further down.
 
