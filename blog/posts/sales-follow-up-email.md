@@ -395,7 +395,7 @@ The same workspace also includes:
 - **AI help:** accounts showing buying signals, drafted follow-ups and suggested CRM updates.
 - **For managers:** forecasts, coaching tools and reports.
 
-Sequences come with the Professional plan, which starts at $100 a seat a month. That's a lot to pay for follow-ups alone.
+You need the Professional plan to use sequences. At $100 or more a seat each month, that's a lot to pay for follow-ups alone.
 
 ### 2. Close
 
