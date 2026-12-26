@@ -9,23 +9,27 @@ name: Zoho Campaigns
 date: 2027-03-31
 ---
 
-Zoho Campaigns costs $7 a month for 1,000 contacts, $31 for 5,000 and $49 for 10,000 on its Standard plan, and you can send as many emails as you like. Pay for the year and each of those drops by a quarter. It's one of the lowest prices we've found for an email tool with unlimited sending.
+Zoho Campaigns is the email marketing tool from Zoho, the company that also makes Zoho CRM. It charges by the number of contacts you have, and both of its paid plans include unlimited emails. The Standard plan costs $7 a month for 1,000 contacts, $31 for 5,000 and $49 for 10,000. If you pay for a year at once, each of those prices drops by a quarter. It's one of the lowest prices we've found for an email tool with unlimited sending.
 
-What makes the bill pleasant to live with is the size of the steps. Zoho adds contacts in small slices, so a good month of sign-ups nudges your price up by a few dollars.
+Because the price is so low, the total is rarely what worries people. The harder question is which of the two plans to choose. Professional costs more than Standard at every size, and the difference is only $2 a month for a small list and $58 for a list of 25,000. There are also a few costs that aren't part of either plan, such as text messages and tax.
+
+This guide shows both plans at six list sizes and explains how the price changes when your list grows. It then covers what Professional adds, which extra costs to plan for, how to pay less, and how Zoho compares with our own product, which costs more.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** if you'd like the campaign planned and written for you, along with the social posts.
 
 ## Key takeaways
 
 - [Zoho Campaigns](https://www.zoho.com/campaigns/pricing.html) is free for up to 500 contacts and 2,000 emails a month, with five users.
-- Standard starts at $4 a month and Professional at $6, both for 500 contacts. Billed yearly, that's $3 and $4.50.
-- Both paid plans include unlimited email sends.
-- Texts and WhatsApp messages need credits you buy on top. Taxes are added too.
-- It costs less than Claritia at every list size we compared, and we'll show you by how much.
+- Standard starts at $4 a month and Professional at $6, both for 500 contacts. Billed yearly, they cost $3 and $4.50 a month.
+- The price rises in small steps, so a few hundred new contacts add a few dollars and not a new price band.
+- Text and WhatsApp messages need credits that you buy separately, and local taxes are added to the price.
+- Zoho costs less than Claritia at every list size we compared. We show by how much below.
 
-Prices were read on Zoho's page on December 22, 2026, in US dollars.
+We read these prices on Zoho's website on December 22, 2026. They're in US dollars.
 
 ## How much does Zoho Campaigns cost?
+
+Your price depends on the plan and on the number of contacts. The number of emails doesn't matter on a paid plan. A business that writes once a month and one that writes three times a week pay the same for the same list.
 
 | Contacts | Standard, monthly | Standard, yearly | Professional, monthly | Professional, yearly |
 |---|---|---|---|---|
@@ -36,33 +40,35 @@ Prices were read on Zoho's page on December 22, 2026, in US dollars.
 | 10,000 | $49 | $36.75 | $81 | $60.75 |
 | 25,000 | $86 | $64.50 | $144 | $108 |
 
-The yearly columns show the price per month when you pay for twelve months at once. Standard goes up to 100,000 contacts, and Professional covers lists of up to 500,000.
+The yearly columns show what you'd pay per month if you pay for twelve months at once. Standard is available for up to 100,000 contacts and Professional for up to 500,000, so a small business is unlikely to outgrow either of them.
+
+The table also shows that contacts get cheaper as you add more. On Standard, 1,000 contacts cost $7, and 10,000 cost $49, which is $4.90 for each 1,000. A growing list therefore raises the bill more slowly than you might expect.
 
 [![Zoho Campaigns' homepage, showing its email marketing tools](/assets/blog/tools/zoho-campaigns.webp)](https://www.zoho.com/campaigns/)
 
-## How the price goes up with more contacts
+## How does the price change as your list grows?
 
-Many email tools group list sizes into wide bands. Go one person over, and you're paying for thousands of contacts you don't have yet.
+It goes up in small steps, and this is one of the best things about Zoho's pricing. To see why, it helps to look at how other tools do it.
 
-Zoho's list of sizes is long. After 3,000 contacts it goes up by 1,000 at a time until you reach 25,000, and then by 5,000 until 100,000. Between 5,000 and 10,000 contacts, the Standard price climbs from $31 to $49 across five steps. That averages out to $3.60 a step.
+Many email tools put lists into a few wide bands. When you go one person over the top of a band, you pay for the whole of the next one. Mailchimp is an example. Its sizes go from 5,000 contacts straight to 10,000, and on the Essentials plan that takes the price from $75 to $110 a month. The first new contact costs $35, and the next 4,999 cost nothing extra.
 
-Compare that with Mailchimp, where the sizes go straight from 5,000 to 10,000 contacts. On its Essentials plan, that one move takes you from $75 to $110.
+Zoho has many more sizes. After 3,000 contacts, they go up by 1,000 at a time until 25,000, and then by 5,000 until 100,000. Between 5,000 and 10,000 contacts there are five steps, and together they raise the Standard price from $31 to $49. That is an average of $3.60 for each step.
 
-Here's a plain example. A tutoring center has 5,000 parents on its list, and 300 more join at a school fair. On Zoho it moves up one notch, to the size for 5,001 to 6,000. That makes it easier to run a sign-up drive without worrying about what the new names will cost.
+We'll use a tutoring center as an example in the rest of this guide, with illustrative details. It has 5,000 parents on its list, and 300 more sign up at a school fair. In a tool with wide bands, those 300 people could make the fair an expensive day. On Zoho, the center moves to the size for up to 6,000 contacts and pays a few dollars more a month. It can collect sign-ups without first working out whether it can afford them.
 
 ## What is the difference between Zoho Campaigns Standard and Professional?
 
-Standard covers newsletters well. You get A/B tests, more than 120 templates, builders for text and WhatsApp campaigns, and room for 10 users.
+Standard is for sending the same email to many people. Professional is for emails that change depending on who receives them and what that person has done.
 
-Professional is for making emails react to people. It adds:
+Standard includes A/B tests, more than 120 templates, builders for text and WhatsApp campaigns, and room for 10 users. That covers a newsletter, seasonal offers and announcements. Professional includes all of it and adds:
 
-- **Advanced workflows**, which are automatic emails with several branches and conditions.
-- **Dynamic content**, so one email can show different things to different readers.
-- **Contact scoring**, which ranks people by how interested they seem.
-- **Send-time optimization and frequency capping**, to pick a good hour and avoid writing to someone too often.
-- **Follow-ups for online stores**, webhooks, workspaces and 20 users.
+- **Advanced workflows.** These are automatic emails with several branches and conditions. A parent who opens the first email can receive a different second one from a parent who doesn't.
+- **Dynamic content.** One email can show different parts to different readers.
+- **Contact scoring.** It ranks people by how interested they seem.
+- **Send-time optimization and frequency capping.** The first picks a good hour to send, and the second stops you from writing to someone too often.
+- **Follow-ups for online stores**, along with webhooks, workspaces and room for 20 users.
 
-The gap between the two is tiny at first and grows with your list, so the right answer can change over time.
+The price of these extras depends on the size of your list. The chart shows how much more Professional costs than Standard each month, using the monthly prices from December 22, 2026:
 
 :::chart
 title: What Professional adds to the monthly bill
@@ -75,55 +81,59 @@ unit: $
 25,000 contacts: 58
 :::
 
-The difference between Professional and Standard, billed monthly, on December 22, 2026.
+If you have 1,000 contacts or fewer, the difference is $5 a month at most. At that price you can choose Professional just to find out whether you use its features. With 5,000 contacts or more, the difference is $21 or higher, and you should have a specific use for it.
 
-If you have 1,000 contacts or fewer, Professional is worth trying even if you're only curious, because it's $5 more at most. Past 5,000 it's better to have a job for it. A good test is to name the first workflow you'd build. If one comes to mind right away, go for it.
+A simple way to decide is to describe the first workflow you would build. The tutoring center might say: "When a parent asks about math lessons, send the price list, wait three days, and then send a different email depending on whether they've booked a trial lesson." That has a condition and two branches, so it's a job for Professional. If the center can't think of anything beyond a monthly newsletter, Standard is the right plan, and it can move up when that changes.
 
-Before you settle on Standard, open the comparison table on Zoho's page and look at the row called "Email marketing automation". It shows which workflow steps each plan has. We couldn't read the marks in that table, and it's the detail most likely to change your mind.
+Check one more thing before you choose Standard. The comparison table on Zoho's page has a row called "Email marketing automation", which shows the workflow steps that each plan includes. We couldn't read the marks in that table. If you plan to use even simple automations, look at that row yourself, because it's the detail most likely to change your decision.
 
-## Hidden costs of Zoho Campaigns
+## What does Zoho Campaigns charge extra for?
 
-**Texts and WhatsApp.** The plans include the tools for building these campaigns. The messages themselves use credits, and you buy those separately.
+The prices above cover email. Depending on how you use the tool, there are three other costs to plan for, and one other way to pay.
 
-**Tax.** VAT, GST and similar local taxes are added to the prices above. If you're outside the US, leave room for that when you compare.
+**Text and WhatsApp messages.** Both plans include the tools to build these campaigns, but the messages use credits, and you buy those separately. If you plan to send texts regularly, find out the price of the credits first. A text campaign to a few thousand people could cost more than the email plan.
 
-**A dedicated IP.** This is an internet address that only your emails use. Zoho suggests thinking about one if you send more than 100,000 emails a month. It's bought separately, and smaller senders rarely need it.
+**Tax.** VAT, GST and similar local taxes are added to the price. If your business is outside the US, include them when you compare Zoho with a tool that shows prices with tax.
 
-**Very occasional sending.** Zoho also sells pay-as-you-go credits with no subscription. If you email twice a year, look at those before you pick a plan.
+**A dedicated IP address.** This is an address on the internet that only your emails are sent from, so your reputation with inbox providers doesn't depend on other senders. Zoho suggests considering one if you send more than 100,000 emails a month. It's sold separately, and a small sender rarely needs it.
 
-**Daily limits.** "Unlimited" describes your month. Zoho's page has a question about how many emails you can send per day, though the answer wasn't in what we saved. If you plan to reach 50,000 people in one morning, ask support first.
+**Pay-as-you-go credits.** These replace a plan, so they aren't an extra cost. If you only write to your list twice a year, buying credits may cost less than a subscription that is unused for ten months. Compare the two before you choose a plan.
+
+There's also one limit to ask about. "Unlimited" describes how much you can send in a month. Zoho's page includes a question about how many emails you can send in a day, but we couldn't read the answer. For most small lists it won't matter. If you plan to write to 50,000 people in one morning, ask support before you depend on it.
 
 ## How to pay less for Zoho Campaigns
 
-### 1. Stay on the free plan at first
+Zoho is inexpensive to begin with, so the savings are small in dollars. The first two steps are the ones worth doing for everyone.
 
-Five hundred contacts, 2,000 emails and five users is a kind starting point. It covers a weekly newsletter to 500 people.
+### 1. Start on the free plan
 
-### 2. Pay yearly once you're settled
+The free plan covers 500 contacts, 2,000 emails a month and five users. With 500 contacts, that is four emails to everyone in a month. It's enough for a weekly newsletter in most months, and you can stay on it until your list or your sending outgrows it.
 
-The 25% saving is larger than most tools offer. At 5,000 contacts on Standard it's worth $93 over the year.
+### 2. Pay yearly once you know you'll stay
 
-### 3. Trim your list near a step
+Yearly billing saves 25%, and several other email tools only take off 10%. At 5,000 contacts on Standard, it saves $93 over the year. Because you pay in advance, use the tool for a month or two first.
 
-Because steps are only 1,000 wide, removing 150 people who never open can be enough to drop you down one.
+### 3. Use the trial to test Professional
 
-### 4. Try both plans in the trial
+The trial of the paid plans lasts 14 days and doesn't need a card. Build the workflow that made you consider Professional, and send it to a few colleagues. If it works as you hoped, you know what the extra money is for. If you don't get around to building it in two weeks, you probably won't in the following months either, and Standard is enough.
 
-It lasts 14 days and doesn't need a card, so build the workflow you have in mind and see if it earns the difference.
+### 4. Remove inactive contacts when you're near a step
 
-### 5. Check what else you pay Zoho for
+Zoho's steps are only 1,000 contacts wide for most small lists, so a small cleanup can take you down one. If the tutoring center has 6,150 contacts, removing 150 people who never open its emails lowers the price. The saving is a few dollars a month, so do this as part of normal list care and not as a project of its own.
 
-If you use several of its apps, ask whether they come cheaper together. It's a short email that could save you money every month.
+### 5. Ask about a bundle if you use other Zoho apps
 
-## Who Zoho Campaigns is best for
+If you already pay for Zoho CRM or other Zoho products, ask whether they cost less together. We don't know what the answer will be for your account, but it only takes one email to find out.
 
-It suits teams that watch every dollar and don't mind spending a little time learning. If you already use Zoho CRM, it's a natural partner, since your customer records and your emails come from the same company.
+## Who is Zoho Campaigns best for?
 
-It may be a harder fit if you want someone, or something, to do the planning and writing with you. The price covers the tool, and you bring the ideas, the calendar and the hours.
+Zoho Campaigns suits a team that watches its spending and is willing to spend some time learning the tool. It's also a natural choice for a company that already uses Zoho CRM, since the customer records and the emails then come from the same company.
+
+It's a harder fit for a business that finds the work around the email difficult. The price covers the tool. Someone still has to decide what to send, write it, prepare the social posts that go with it, and do that again next month. If your newsletter keeps getting postponed because nobody has time to write it, a cheaper tool won't change that.
 
 ## Claritia vs Zoho Campaigns pricing
 
-[Claritia](/platform/campaigns) charges by emails sent, so here's the cost when everyone on your list gets four emails a month.
+[Claritia](/platform/campaigns) is our own product, and it costs more than Zoho Campaigns. It charges by the number of emails you send, with no limit on contacts. This is what both cost when each person on the list receives four emails a month, billed monthly:
 
 | Contacts | Zoho Campaigns Standard | Claritia |
 |---|---|---|
@@ -133,46 +143,48 @@ It may be a harder fit if you want someone, or something, to do the planning and
 | 10,000 | $49 | $79 |
 | 25,000 | $86 | $119 |
 
-Both are billed monthly. Zoho is cheaper in every row, by $28 to $42 a month. So the question is whether Claritia saves you enough work to be worth a dollar or so a day.
+Zoho is cheaper in every row, by $28 to $42 a month. If you send more often than this, the difference gets larger, because Zoho's price stays the same and ours goes up. We can't win this comparison on price, so the question is whether Claritia saves you enough work to be worth about a dollar a day.
 
-For the tutoring center, that might look like this. In August someone types "Fill our fall reading groups", and Claritia drafts four emails, a week of posts for Facebook and Instagram, and a sign-up form that asks for the child's grade. The director reads them, changes a few lines and approves.
-
-If that replaces an afternoon every month, it pays for itself. If you enjoy writing your own emails and don't post much, Zoho is the better buy.
-
-Already on Zoho for sales? Claritia also connects to [Zoho CRM](/integrations/zoho-crm), so new form answers can land where your team expects them.
+For the tutoring center, the work in question is the start of the school year. It needs parents to sign up for its fall reading groups, which means several emails, posts for Facebook and Instagram, and a form that asks for the child's grade. With Zoho, someone at the center writes all of it. In Claritia, the director types "Fill our fall reading groups" and receives a draft of each piece. She reads them, changes a few lines and approves them, and nothing goes out before she does. The form is made in the same way, from one sentence:
 
 ![A sign-up form being built from one sentence in Claritia, with name, email and a question](/assets/blog/ui/ui-forms-build.webp)
+
+If this replaces an afternoon of work each month, it's worth the difference. If you enjoy writing your own emails and rarely post on social media, choose Zoho, because you'd be paying us for help you don't need.
+
+The two companies' products can also work together. If your sales team uses [Zoho CRM](/integrations/zoho-crm), Claritia can send new form answers to it. That connection is part of the paid plans, starting with Growth.
 
 ## FAQs about Zoho Campaigns pricing
 
 ### Is Zoho Campaigns free forever?
 
-Yes, that's how Zoho describes it. The plan covers up to 500 contacts and 2,000 emails a month, with the drag-and-drop editor and AI help included.
+Yes, that is how Zoho describes its free plan. It covers up to 500 contacts and 2,000 emails a month, and it includes the drag-and-drop editor and the AI features.
 
 ### How much is Zoho Campaigns for 10,000 contacts?
 
-$49 a month on Standard or $81 on Professional. With yearly billing, it's $36.75 or $60.75 a month.
+It costs $49 a month on Standard or $81 on Professional. If you pay for a year, that comes to $36.75 or $60.75 a month.
 
 ### Does Zoho Campaigns have an email sending limit?
 
-Paid plans have unlimited sends. The free plan stops at 2,000 a month.
+The paid plans have no monthly limit. The free plan stops at 2,000 emails a month. There may be a daily limit, so ask support if you plan to send a very large campaign at once.
 
 ### Is Zoho Campaigns included with Zoho CRM?
 
-They're separate products with their own prices. If you plan to use both, ask Zoho whether buying them together costs less.
+They're separate products with their own prices. If you want both, ask Zoho whether there's a lower price for buying them together.
 
 ### Does Zoho Campaigns have a nonprofit discount?
 
-Zoho lists that question on its pricing page, but we weren't able to read the answer. Their support team can tell you before you subscribe.
+We don't know. Zoho lists the question on its pricing page, but we weren't able to read the answer. Ask its support team before you subscribe.
 
 ### How does Zoho Campaigns compare with Brevo?
 
-Zoho charges for contacts and lets you send freely. Brevo charges for emails and lets you pick a volume. If you write weekly, start with Zoho. For a large list you write to once a month, our [Brevo pricing guide](/blog/brevo-pricing) will help you check the other way.
+They charge for different things. Zoho charges for contacts and lets you send as much as you like, and Brevo charges for the emails. Zoho is the better place to start if you write every week. If you have a large list and write to it once a month, Brevo may cost less, and our [Brevo pricing guide](/blog/brevo-pricing) explains how to check.
 
 ## Get started with Claritia
 
-Count your contacts, find the row that fits, and spend a few days with the trial on whichever plan you're leaning toward. It's an easy one to try, since even a wrong guess costs very little.
+If you've decided on Zoho, count your contacts, find your row in the first table and start the free trial on the plan you're leaning toward. A wrong choice costs little here, because the plans are close in price for small lists.
+
+If the writing and planning are what hold you back, compare the two tools on a real task. Take one campaign you've been postponing and see how far you get with it in each.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** and hand it one campaign you've been putting off. The trial runs for 30 days and skips the card.
 
-If you'd like a wider view first, we compare more options in [the best newsletter platforms](/blog/best-newsletter-platforms). A small, tidy list and a habit of writing to it will take you further than any plan.
+Our guide to [the best newsletter platforms](/blog/best-newsletter-platforms) compares more tools if you're still deciding.

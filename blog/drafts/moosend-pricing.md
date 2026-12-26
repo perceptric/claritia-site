@@ -9,25 +9,29 @@ name: Moosend
 date: 2027-07-09
 ---
 
-Moosend costs $9 a month for 500 contacts, $16 for 1,000, $48 for 5,000 and $88 for 10,000. There's one main plan, called Pro, and it includes unlimited emails and automation at every one of those sizes.
+Moosend is an email marketing tool with automations, landing pages and sign-up forms. It has one main plan, called Pro, and the price depends on the number of contacts you have. Pro costs $9 a month for 500 contacts, $16 for 1,000, $48 for 5,000 and $88 for 10,000. Unlimited emails and automations are included at each of those sizes.
 
-That makes Moosend easy to understand and good value for a small list that hears from you often. The part to plan for is what happens after 10,000 contacts, because the next size on the list is 25,000.
+This makes Moosend simpler than most email tools. You don't have to compare three plans to find the one with the feature you need, and you don't have to count how many emails you send. For a small list that hears from you often, it's good value.
+
+The price does have one surprise, and it comes when the list grows. After 10,000 contacts, the next size is 25,000, with nothing in between. A business with 10,001 contacts therefore pays for 15,000 people more than it has. This guide shows the price at every size and explains what to do if you're near that step. It then covers what Pro includes, when email credits are cheaper than a monthly plan, which discounts you can combine, and how the price compares with our own product.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** if your list is growing past the usual size bands and you'd like to pay by the email.
 
 ## Key takeaways
 
-- [Moosend](https://moosend.com/pricing/) Pro is priced by contacts. Someone who's on several of your lists is billed once.
-- Paying every six months saves 15%, and paying yearly saves 20%. Nonprofits get another 25% off on top.
-- If you only send now and then, you can buy email credits that never expire.
-- Between 10,000 and 25,000 contacts there's no size in the middle. The price goes from $88 to $160.
-- There's a 30-day trial without a card. After it, you'll need a paid plan or credits.
+- [Moosend](https://moosend.com/pricing/) Pro is priced by contacts. Someone who is on several of your lists is only billed once.
+- Paying every six months saves 15%, and paying yearly saves 20%. Nonprofits get another 25% off on top of that.
+- If you only send a few times a year, you can buy email credits that never expire.
+- There is no size between 10,000 and 25,000 contacts. The price goes from $88 to $160 a month.
+- The trial lasts 30 days and doesn't need a card. After it, you need a paid plan or credits.
 
-Prices are in US dollars and come from Moosend's pricing page, which we read on December 22, 2026.
+The prices come from Moosend's pricing page, which we read on December 22, 2026. They're in US dollars.
 
 ## How much does Moosend cost?
 
-| Contacts, up to | Billed monthly | Billed yearly, per month | Monthly cost for each 1,000 contacts |
+You choose a size that fits your list, and you pay for that size. The table shows the price of Pro when it's billed monthly and when it's billed once a year. The last column divides the monthly price by the size, so you can see what each 1,000 contacts cost you:
+
+| Contacts, up to | Billed monthly | Billed yearly, per month | Cost for each 1,000 contacts |
 |---|---|---|---|
 | 500 | $9 | $7 | $18.00 |
 | 1,000 | $16 | $13 | $16.00 |
@@ -39,70 +43,109 @@ Prices are in US dollars and come from Moosend's pricing page, which we read on 
 | 25,000 | $160 | $128 | $6.40 |
 | 50,000 | $315 | $252 | $6.30 |
 
-The last column is there to help you spot the good and less good places to be. The price for each contact falls steadily until 8,000, rises a little at 10,000, then falls again. If you're hovering at 8,100, a quick tidy of your list saves you $24 a month.
+In general, each contact gets cheaper as the list grows. A business with 500 contacts pays $18 for each 1,000, and one with 50,000 pays $6.30.
+
+There is one exception, at 10,000. The step from 8,000 to 10,000 adds $24 a month for 2,000 people, while the step before it added $16 for 3,000. If your list has just passed 8,000, it's a good moment to look for contacts you no longer need. Going from 8,100 back to 8,000 lowers the bill from $88 to $64.
+
+The last column also assumes that your size is full. If you have 11,000 contacts and pay for 25,000, your real cost for each 1,000 is much higher than $6.40, and that is the subject of the next section.
 
 [![Moosend's homepage](/assets/blog/tools/moosend.webp)](https://moosend.com/)
 
-## Cost of Moosend for 11,000 contacts
+## What happens when you pass 10,000 contacts on Moosend?
 
-You'd pay for 25,000. Moosend's size list goes 8,000, then 10,000, then 25,000, so the 10,001st contact moves you from $88 to $160 a month. That's $72 for one more name, or $864 over a year.
+You pay for 25,000. The contact that takes you from 10,000 to 10,001 also takes you from $88 to $160 a month, and the difference is $864 over a year:
 
-It's fair to say that you also get lots of room to grow. If your list is climbing by a thousand a month, you'll use that room before long. If it's been sitting near 10,000 for a while, you have a few options:
+:::stats
+title: What one more contact costs at 10,000
+$88 | a month with 10,000 contacts
+$160 | a month with 10,001 contacts
+$864 | more over a year
+:::
 
-1. **Remove people who haven't opened anything in a year.** On most lists that's more than enough to get back under 10,000, and your remaining readers are the ones who care.
-2. **Look for repeated addresses with small spelling differences.** Moosend counts each unique email address, so jane@ and jane.smith@ are two people as far as the bill goes.
-3. **Compare another tool at your exact size.** We do that further down.
+Whether this is a problem depends on how fast your list grows. If you add 1,000 contacts a month, you'll be using a good part of the larger size within the year, and the price won't rise again for a long time. If your list has stayed around 10,000 for years, you'd be paying for room you may never use.
 
-Moosend shows a banner when you go over, and you'll need to upgrade to keep things running smoothly. It doesn't describe a grace period, so it's best to act before you cross.
+In the second case, you have three options:
 
-## What the Moosend Pro plan includes
+1. **Remove people who no longer read your emails.** Look for anyone who hasn't opened an email in a year. If your list has been around for a while, this may be enough to bring it under 10,000. You lose very little, because these people weren't reading what you sent.
+2. **Look for people who are in your account twice.** Moosend counts each unique email address. If a customer signed up once as jane@ and once as jane.smith@, the bill treats her as two people.
+3. **Compare another tool at your exact size.** Some tools have smaller steps after 10,000, and others don't charge for contacts at all. We compare one of them further down.
+
+Try to do this before you cross the line. Moosend shows a banner when you've outgrown your plan and says that you need to upgrade. We didn't find a grace period described on the page, so don't count on having a few weeks to clean up the list afterward.
+
+## What does the Moosend Pro plan include?
+
+Pro includes the features that most small businesses look for in an email tool:
 
 - Unlimited email campaigns
-- Automations, with ready-made ones to start from (Moosend calls them recipes)
+- Automations, with ready-made versions to start from, which Moosend calls recipes
 - Landing pages and sign-up forms
 - A/B tests and an AI writer
-- An SMTP server, which lets another app send email through Moosend
+- An SMTP server, which allows another app to send email through Moosend
 - Five team members
 
-There are two bigger plans, Moosend+ and Enterprise, and both have custom prices. Moosend+ is Pro with only the extras you choose, such as a dedicated IP, custom reports, single sign-on or more team members. If you're missing one thing, ask for a Moosend+ quote with that single extra before you look at Enterprise.
+You get all of these at 500 contacts as well as at 50,000. In many other tools, automation or unlimited sending only comes with a more expensive plan, so when you compare prices, make sure you're comparing Pro with a plan that includes both.
 
-Transactional emails are worth a question too. These are the receipts and password resets your app sends. The plan table lists them as an add-on for Moosend+, while an answer on the same page says Moosend supports them through SMTP. If you need them, ask support what Pro allows.
+Above Pro there are two larger plans, Moosend+ and Enterprise. Neither has a public price. Moosend+ is Pro with the extras you choose, such as a dedicated IP address, custom reports, single sign-on or more team members. Enterprise includes all of those together. If you're only missing one thing, ask for a quote for Moosend+ with that single extra first, since you won't be paying for a full set of features you don't need.
+
+### Does Pro include transactional email?
+
+Transactional emails are the ones your website or app sends to one person at a time, such as receipts and password resets. The page isn't clear about them. The plan table lists transactional email as an extra for Moosend+, and an answer further down the page says that Moosend supports it through SMTP, which is part of Pro.
+
+Both could be true if Pro only allows it within some limit. If your shop or app depends on these emails, ask support what Pro covers before you sign up. A receipt that doesn't arrive causes more trouble than a late newsletter.
 
 ## Moosend credits vs a monthly plan
 
-One credit sends one email to one person, credits don't expire, and you'll get a notice when 80% are gone. For some businesses that beats any subscription.
+You don't have to take a subscription. Moosend also sells email credits. One credit sends one email to one person, credits don't expire, and you get a notice when you've used 80% of them. For a business that only writes at certain times of the year, this can be the better way to pay.
 
-Picture a Christmas tree farm with 3,000 customers. It writes to them four times a year: once in October and three times before the holidays. That's 12,000 emails. On Pro it would pay $32 a month, or $384 over a year, and the account would sit idle from January to September. Paying only for October to December would be $96.
+Take a Christmas tree farm as an example, with illustrative details. It has 3,000 customers and writes to them four times a year: once in October, and three times before the holidays. That is 12,000 emails in a year. The rest of the time, the account isn't used.
 
-| How you send | A better fit |
+There are three ways it could pay:
+
+| How the farm pays | Cost for the year | Cost for each 1,000 emails |
+|---|---|---|
+| Pro, every month of the year | $384 | $32 |
+| Pro, from October to December only | $96 | $8 |
+| Credits for 12,000 emails | Ask Moosend for the price | Compare it with $8 |
+
+Paying all year makes no sense for the farm, because nine of the twelve months would be empty. The choice is between three months of Pro and credits. The price of credits wasn't on the page we read, so the farm needs to look it up in its account. If 1,000 credits cost less than $8, they're the cheaper option. They also remove a small risk, which is forgetting to cancel Pro in January.
+
+For other businesses, how often you send is a good first guide:
+
+| How you send | What usually fits |
 |---|---|
 | A few times a year | Credits |
 | Every month, or whenever there's news | Pro, billed monthly |
 | Every week, all year | Pro, billed yearly |
-| Automations running every day | Pro, so they never run out |
+| Automations that run every day | Pro, because credits could run out while nobody is watching |
 
-The price of credits wasn't in the page we saved. Look it up in your account and set it against the farm's sums. Its 12,000 emails would cost $8 for every 1,000 with three months of Pro, or $32 for every 1,000 with a full year. If credits come in under $8, they're the cheapest way to go, and there's nothing to remember to cancel.
+The last row is the one to be careful with. A welcome email uses a credit every time someone signs up. If the credits run out over a weekend, new subscribers might not hear from you until somebody notices, so automations are safer on a plan without a limit.
 
-## Moosend discounts
+## Which discounts does Moosend offer?
 
-| 5,000 contacts on Pro | Price a month |
+There are two kinds of discount: one for paying in advance, and one for nonprofits. This is what they do to the price of Pro at 5,000 contacts:
+
+| How you pay | Price a month |
 |---|---|
-| Billed monthly | $48 |
-| Every six months (15% off) | About $41 |
-| Yearly (20% off) | $38 |
-| Yearly, for a nonprofit (another 25% off) | About $29 |
+| Monthly | $48 |
+| Every six months, 15% off | About $41 |
+| Yearly, 20% off | $38 |
+| Yearly as a nonprofit, another 25% off | About $29 |
 
-Some tools make a nonprofit choose between discounts. Moosend lets you use both, and together they come to 40% off the monthly price, so a food bank or a youth theater should make sure to ask.
+The last row matters because the two discounts can be combined. Some companies let a nonprofit have either the yearly discount or the nonprofit one, and only the larger of the two counts. With Moosend, a food bank or a youth theater can use both and pay 40% less than the monthly price. You have to ask for the nonprofit discount, so do that before you pay.
 
-If you downgrade, the change waits until your paid period ends. With yearly billing that could be many months away. When you expect your list to shrink, six-month billing is a comfortable middle ground.
+Paying for a year has a disadvantage, however. If you move to a smaller size, the change only takes effect when the period you've paid for ends. A business that cleans up its list in February and renews in November would keep paying for the larger size until then. If you expect your list to get smaller, clean it up first and choose the yearly plan afterward, or pay every six months to keep the wait shorter.
 
 ## Who owns Moosend?
 
-Moosend's site says it's now a Constant Contact company. That doesn't change anything you need to do. If you're about to pay for a full year, though, it's reasonable to ask support whether prices or plans are due to change, and to keep an export of your list somewhere safe. That second habit is a good one with any tool.
+Moosend's website says that it's now a Constant Contact company. Nothing about this requires you to act. The plans and prices in this guide were still on sale when we read the page.
+
+It's a reason to ask one question before you pay for a full year, though: are any changes planned to the plans or prices? Whatever the answer is, download a copy of your contacts from time to time and keep it somewhere safe. Then you can move if you ever need to, and the same advice applies to any email tool.
 
 ## Moosend vs Claritia pricing
 
-[Claritia](/pricing) has no size bands. The price depends on how many emails go out, so at four emails a month, 11,000 contacts and 14,000 contacts both come to $89.
+[Claritia](/pricing) is our own product. It's a marketing platform for email, social posts, forms and campaigns, and it charges by the number of emails you send. There are no contact sizes, so the step after 10,000 doesn't exist. If you send four emails a month to everyone, a list of 11,000 and a list of 14,000 both cost $89.
+
+The chart compares the two at that pace. The prices are billed monthly. Moosend's are from December 22, 2026, and Claritia's are the Growth plan with extra email packs where the list needs them:
 
 :::chart
 title: Monthly price when each contact gets four emails
@@ -117,44 +160,42 @@ series: Moosend Pro | Claritia
 50,000 contacts: 315 | 189
 :::
 
-Billed monthly. Moosend's prices are from December 22, 2026. Claritia's are Growth with packs added. Moosend includes unlimited emails, so it gains if you send more often.
+Up to 8,000 contacts, Moosend is cheaper, and for a list of 1,000 it's much cheaper. At 10,000 the order changes. The difference is largest just after Moosend's big step, where a list of 12,000 costs $160 in one tool and $89 in the other.
 
-Up to 8,000 contacts, Moosend costs less. From 10,000 it's the other way around at this pace, and the widest gap is right after that big step. If you email several times a week, Moosend's unlimited sending changes the result, so work it out with your own number.
+The number of emails can change this result. Moosend's price stays the same however often you send, and Claritia's goes up. If you write to 10,000 people three times a week, that is about 120,000 emails a month. Moosend would still cost $88, and Claritia would cost $129. So count your own emails before you compare.
 
-There's a second difference, which is who does the writing and planning. Moosend gives you a capable email tool. Claritia takes a line like "Tree tagging opens on Saturday" and comes back with the emails, the social posts and a form to reserve a tree, all waiting for your approval.
-
-It can also find the right people from a plain description, such as customers who bought twice and then went quiet.
+Price isn't the only difference. Moosend gives you a capable email tool, and you bring the plan and the words. Claritia also helps with those. The tree farm could write "Tree tagging opens on Saturday", and it would draft the emails, the social posts and a form to reserve a tree. The owner reads them, makes changes and approves what goes out. You can also describe the people you want to reach in plain words, such as past customers who have gone quiet:
 
 ![A group of past customers found in Claritia from the words "bought twice, but nothing in the last 90 days"](/assets/blog/ui/ui-email-segment.webp)
 
-**Pick Moosend if** you run an online store and want emails triggered by the products and pages people look at. Claritia doesn't track visitors on your site, so it can't do that. Moosend is also a great fit for frequent senders on a small list.
+Moosend is the better choice in two cases. The first is an online store that wants to send emails based on the products and pages people look at. Claritia doesn't track visitors on your website, so it can't do this. The second is a small list that you write to very often, where unlimited sending at a low price is hard to beat.
 
 ## FAQs about Moosend pricing
 
 ### Does Moosend have a free plan?
 
-It has a free trial of 30 days, with unlimited emails to up to 1,000 contacts. After that you choose a plan or buy credits. Your account and data stay in place while you decide.
+No, it has a free trial. It lasts 30 days and includes unlimited emails to up to 1,000 contacts. When it ends, you choose a plan or buy credits. Your account and data stay in place while you decide.
 
 ### How much is Moosend for 2,500 contacts?
 
-You'd be in the size for 3,000, which is $32 a month, or $26 a month billed yearly.
+There's no size for exactly 2,500, so you would pay for 3,000. That is $32 a month, or $26 a month when you pay for a year.
 
 ### Does Moosend have unlimited emails?
 
-On Pro, yes, the pricing page lists unlimited campaigns and sends. If you plan to send very large volumes, ask whether there's a fair use rule, because the page doesn't mention one either way.
+Yes, the pricing page lists unlimited campaigns and sends on Pro. It doesn't say whether a fair use rule applies. If you plan to send very large volumes, ask support first.
 
 ### How many people can use a Moosend account?
 
-Pro includes five team members. You can add more through Moosend+, and Enterprise starts at ten.
+Five team members can use a Pro account. You can add more with Moosend+, and Enterprise starts at ten.
 
 ### Is Moosend cheaper than MailerLite?
 
-It's close below 10,000 contacts. At 5,000 they're $48 and $49 a month, and at 1,000 Moosend is $3 less. MailerLite has a lasting free plan and more sizes above 10,000. You can check them all in our [MailerLite pricing guide](/blog/mailerlite-pricing).
+Slightly, for lists of up to 10,000. At 1,000 contacts, Moosend costs $16 and MailerLite's Comfort plan costs $19. At 5,000 they're $48 and $49. MailerLite has a free plan and more sizes above 10,000, so it can be the cheaper one just after that point. At 15,000 contacts it costs $129, and Moosend costs $160. Our [MailerLite pricing guide](/blog/mailerlite-pricing) has all of its sizes.
 
 ## Get started with Claritia
 
-Find your size in the first table, then look one row down. If the next price would hurt, spend half an hour clearing out old contacts this week, before a banner asks you to.
+To see what Moosend will cost you, find your size in the first table and then look at the row below it. The first number is your price today, and the second is what you'll pay once the list outgrows its size. If the second one is more than you want to spend, remove old contacts now, while you're still under the line.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** and see what your real sending would cost. It's 30 days, and no card changes hands.
 
-If you'd like to keep looking, we've put together the [best Moosend alternatives](/blog/best-moosend-alternatives), with who each one suits. You're asking the right questions, and a month's trial will answer most of the rest.
+If you'd like to compare more tools, our guide to the [best Moosend alternatives](/blog/best-moosend-alternatives) explains who each one suits.

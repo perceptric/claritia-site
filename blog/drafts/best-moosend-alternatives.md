@@ -6,53 +6,64 @@ kind: email
 date: 2027-04-27
 ---
 
-If Moosend's new owner has you wondering about a plan B, MailerLite is the most familiar move, Zoho Campaigns is the cheapest like-for-like one, and Claritia is the pick if you'd like social posts and forms planned with your emails. There's no emergency, though, and you may find you're happiest staying.
+The Moosend alternative that will feel most familiar is MailerLite. Zoho Campaigns does a similar job for less, and Omnisend is the better choice for an online store. Claritia suits teams that want their social posts and forms planned together with their emails.
 
-Moosend still does what it did: unlimited emails and proper automation at a small price. What's changed is the line at the bottom of its website, which now says it's a Constant Contact company. We'll separate what that tells you from what it doesn't, then look at seven good places to go.
+People look for an alternative to Moosend for one of two reasons. The first is that the company has changed hands. Its website now says that it's a Constant Contact company, and customers want to know what that means for their account. The second is the price. Moosend is inexpensive up to 10,000 contacts, but there's a large step after that, and a growing business can see its bill nearly double.
+
+Neither reason means that you have to leave. Moosend still offers unlimited emails and automation at a low price. This guide starts with what is known about the new owner and what you should ask before you renew. It then looks at the price step, compares seven alternatives at two list sizes, and explains what each one would and wouldn't replace. At the end, there's a list of what to save from your account, which is useful even if you stay.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** beside Moosend for a month, and see which one you open first.
 
 ## Key takeaways
 
-- We found nothing on Moosend's site saying that its plans or prices are about to change. It's reasonable to ask before you pay for a year.
-- The bigger surprise is a price step. At 10,000 contacts Moosend is $88 a month, and one more person makes it $160.
-- **For the same job at a lower price:** Zoho Campaigns, at $31 for 5,000 contacts.
-- **For an online store:** Omnisend, which also sends texts.
-- **For whole campaigns:** [Claritia](/platform/campaigns), at $59 for 5,000 people and four emails a month to each.
-- Whatever you decide, keep a copy of your list and automations. There's a checklist for that further down.
+- We found nothing on Moosend's website that says its plans or prices will change. It's still reasonable to ask before you pay for a year.
+- The price step affects more people. Moosend costs $88 a month at 10,000 contacts and $160 as soon as you have one more.
+- **For a similar tool at a lower price:** Zoho Campaigns, at $31 for 5,000 contacts.
+- **For an online store:** Omnisend, which can also send texts.
+- **For whole campaigns:** [Claritia](/platform/campaigns), at $59 for 5,000 people who each get four emails a month.
+- Keep a copy of your contacts and automations, whatever you decide.
 
 ## Is Moosend now part of Constant Contact?
 
-We read [Moosend's pricing page](https://moosend.com/pricing/) and homepage on December 22, 2026. Here's what they do and don't say.
+Yes. Moosend's website says so, but it doesn't say much more than that. We read its homepage and its [pricing page](https://moosend.com/pricing/) on December 22, 2026, and looked for anything that would affect an existing customer:
 
-| On the site | Not on the site |
+| What the site says | What it doesn't say |
 |---|---|
-| "Moosend is now a Constant Contact company" | Any date for merging the two tools |
-| Moosend's own plans and prices, still on sale | Any planned price change |
-| A 30-day trial that's open to new customers | Any plan to close Moosend |
-| A link to Constant Contact for texts, social posts and events | What happens to Moosend accounts later on |
+| "Moosend is now a Constant Contact company" | Whether the two tools will be merged, or when |
+| Moosend's own plans are still on sale, with prices | Whether prices will change |
+| New customers can start a 30-day trial | Whether Moosend will be closed |
+| A link leads to Constant Contact for texts, social posts and events | What would happen to existing accounts |
 
-Owners change often in software, and plenty of tools carry on for years afterward. Still, a business that runs its reminders and receipts through one account has a right to plan ahead. A polite email will usually get you further than guessing, so here's one you can copy.
+The left column is reassuring. A company that is about to close a product doesn't usually invite new customers to try it. Software companies are bought often, and many products continue for years without a visible change.
 
-> **Subject:** A question before we renew
->
-> Hi there,
->
-> We're a small toy shop with 4,200 contacts on Pro, and our yearly plan renews in June. Before we pay, could you help with three things?
->
-> 1. Are any changes planned to Pro's price or features in the next year?
-> 2. Will our account stay in Moosend, or could it be moved to Constant Contact?
-> 3. If it's ever moved, how much notice would we get, and would our automations come along?
->
-> We like the tool and would be glad to stay. Thank you for your help.
->
-> Priya, Little Acorn Toys
+The right column is the part you can't settle by reading the website. If your yearly plan is about to renew, you'd be paying for twelve months without knowing the answers. The simplest solution is to ask. Here is an email for a small toy shop that you can adapt:
 
-If the reply is clear, you can relax and skip the rest of this page. If it's vague, paying monthly for a while keeps your options open.
+:::copy Questions to ask Moosend before you renew
+**Subject:** A few questions before we renew
 
-## Cost of Moosend alternatives after 10,000 contacts
+Hi there,
 
-For some shops this matters more than who owns the company. Moosend's sizes go from 10,000 straight to 25,000. So a list of 12,000 pays for 25,000, at $160 a month. We looked at what the same growth would add elsewhere.
+We're a small toy shop with 4,200 contacts on the Pro plan, and our yearly plan renews in June. Before we pay, could you answer three questions?
+
+1. Are any changes planned to the price or features of Pro in the next year?
+2. Will our account stay in Moosend, or could it be moved to Constant Contact?
+3. If it's moved, how much notice would we get, and would our automations move with it?
+
+We're happy with the tool and would like to stay. Thank you for your help.
+
+[Your name]
+[Your shop]
+:::
+
+The third question is the most important one. A change of price is easy to deal with, because you can compare it with other tools and decide. A move to a different system could mean rebuilding every automation, so you'd want to hear about it months in advance.
+
+If the reply is clear, you probably don't need the rest of this guide. If it's vague, there's no need to leave at once, but you could pay monthly for a while. It costs more than the yearly plan, and it means that you can leave at any time.
+
+## What does Moosend cost after 10,000 contacts?
+
+For many businesses, this question matters more than who owns the company. Moosend's sizes go from 10,000 straight to 25,000. A business with 12,000 contacts therefore pays for 25,000, at $160 a month.
+
+Suppose a shop with 10,000 contacts has a good year and reaches 12,000. We worked out how much those 2,000 people would add to the monthly bill in Moosend and in five other tools. All prices are billed monthly and were read on December 22, 2026. Each tool is priced at the size that covers 12,000 contacts, and Claritia assumes four emails a month to each person:
 
 :::chart
 title: What growing from 10,000 to 12,000 contacts adds each month
@@ -66,138 +77,244 @@ EmailOctopus Pro: 15.50
 Claritia: 10
 :::
 
-Billed monthly. Each tool is priced at its next size up. Claritia is one more pack of 10,000 emails, at four emails a month to each person. Read on December 22, 2026.
+The same growth costs $10 in one tool and $95 in another. The reason is how each company divides its sizes. GetResponse and Moosend both go straight from 10,000 to 25,000. The others have a smaller step in between, or in our case no contact sizes at all.
 
-And here's the full price at a common size and at that awkward one.
+A small step isn't the whole answer, because a tool with small steps can still be expensive to begin with. This table shows the full monthly price at 5,000 contacts, which is a common size, and at 12,000:
 
 | Tool and plan | 5,000 contacts | 12,000 contacts |
 |---|---|---|
 | Moosend Pro | $48 | $160 |
-| [Claritia](/pricing) with four emails each a month | $59 | $89 |
+| [Claritia](/pricing), with four emails a month to each | $59 | $89 |
 | [Zoho Campaigns Standard](https://www.zoho.com/campaigns/pricing.html) | $31 | Between $49 and $86 |
 | [MailerLite Comfort](https://www.mailerlite.com/pricing) | $49 | $129 |
 | [EmailOctopus Pro](https://emailoctopus.com/pricing) | $31.50 | $60 |
 | [Omnisend Standard](https://www.omnisend.com/pricing/) | $81 | $175 |
 | [GetResponse Starter](https://www.getresponse.com/pricing) | $54 | $174 |
 
-All of it is billed monthly. Zoho has a size for exactly 12,000, but we only noted its prices at 10,000 and 25,000. Brevo isn't here because it charges by emails and shows larger amounts only in its calculator.
+At 5,000 contacts, Moosend is one of the cheaper tools here, and leaving it to save money only makes sense if Zoho Campaigns or EmailOctopus covers what you need. At 12,000 the picture is different. Four of the six alternatives cost less, and only Omnisend and GetResponse cost more.
 
-This list leans toward tools that keep Moosend's best habits: a low price, a lot of sending and automation that doesn't need an expert. Everything comes from public pages, since we haven't run each tool ourselves. One of the seven is ours.
+Two notes on the table. Zoho has a size for exactly 12,000, but we only recorded its prices at 10,000 and 25,000, so we show the range. Brevo is missing because it charges by emails and only shows its larger amounts in a calculator.
 
-## 1. Claritia
+We chose tools that share what people like about Moosend: a low price, plenty of sending, and automation that doesn't need an expert. Our information comes from public pages, since we haven't run each tool ourselves. Claritia is our own product.
 
-In Moosend you bring the idea and the words. [Claritia](/) can help with those as well. You'd type something like "Launch our wooden train sets for spring," and it plans the week, then drafts the emails, a sign-up form and posts for four networks: LinkedIn, Instagram, X and Facebook. You read it all on a calendar and approve what you like.
+## The 7 best Moosend alternatives
+
+For each tool, we describe what it would replace and what you'd have to give up. If you use Moosend for a store, pay special attention to the second part. Emails that react to what a shopper looks at are the feature that is hardest to find elsewhere at a similar price.
+
+### 1. Claritia
+
+**Best for:** small teams that need help with the planning and writing as well as the sending.
+
+With Moosend, you decide what to say, write it and build the email. [Claritia](/) takes on more of that work. You describe the goal, such as "Launch our wooden train sets for spring", and it plans the week. It drafts the emails, a sign-up form and the posts for LinkedIn, Instagram, X and Facebook. Everything appears on one calendar, where you change what you want and approve it:
 
 ![A month of social posts laid out on a calendar in Claritia, with a mark for each network](/assets/blog/ui/ui-social-calendar.webp)
 
-**Comes across well:** your list, your welcome emails and your newsletter. A Shopify checkout that's been left for an hour can start a reminder, if the shopper typed an email.
+Your contacts, your newsletter and your welcome emails would all move across without a problem. If your store is on Shopify, a reminder can also go out when someone starts a checkout, types an email address and doesn't finish within an hour.
 
-**Doesn't come across:** emails triggered by someone looking at a product. Claritia doesn't track visitors, and its cart reminders work with Shopify only. If those bring in sales for you, look at numbers five and seven. Sending is counted, too, so a shop that writes every day should compare totals first. The free trial is 30 days, and paid plans start at $49.
+What wouldn't move is any email triggered by someone looking at a product. Claritia doesn't track visitors on your website. If those emails bring in sales for you, look at Omnisend or Brevo first.
 
-## 2. Zoho Campaigns
+**Pros:**
 
-Unlimited emails, a low price that grows in small steps, and room for ten people where Moosend Pro has five. [Zoho Campaigns](https://www.zoho.com/campaigns/) also lets you build text and WhatsApp campaigns, paid for with credits.
+- No contact sizes, so growing from 10,000 to 12,000 adds $10
+- Social posts and forms are part of the plan
+- Unlimited teammates
+
+**Cons:**
+
+- Sending is counted, so a business that writes every day should compare the totals first
+- No emails based on what visitors view
+- Checkout reminders work with Shopify only, from the Growth plan
+
+**Cost:** from $49 a month with 10,000 emails. There's a 30-day free trial and no lasting free plan.
+
+### 2. Zoho Campaigns
+
+**Best for:** businesses that want unlimited emails for less than Moosend charges.
+
+[Zoho Campaigns](https://www.zoho.com/campaigns/) keeps the part of Moosend's pricing that people like, which is that you never count emails. It also solves the problem with the large step, because it adds contacts in small amounts and the price rises a few dollars at a time. Ten people can use the account, and Moosend Pro allows five.
 
 [![Zoho Campaigns' homepage](/assets/blog/tools/zoho-campaigns.webp)](https://www.zoho.com/campaigns/)
 
-**Comes across well:** newsletters, A/B tests and simple automations.
+The low price belongs to the Standard plan, which covers newsletters, A/B tests and simple automations. Follow-up emails for online stores and workflows with several branches are only on Professional. That plan costs $52 for 5,000 contacts, which is $4 more than Moosend. If you use those features today, Zoho isn't the cheaper tool at that size, so check which automations you have before you decide.
 
-**Doesn't come across:** store follow-ups and branching workflows, unless you choose Professional at $52 for 5,000 contacts. That's $4 more than Moosend. We've laid out both plans in our [Zoho Campaigns pricing guide](/blog/zoho-campaigns-pricing).
+**Pros:**
 
-## 3. MailerLite
+- Unlimited emails and small price steps
+- Ten users on Standard
+- Tools for text and WhatsApp campaigns, with messages paid for in credits
 
-[MailerLite](https://www.mailerlite.com/) Comfort costs $1 more than Moosend at 5,000 contacts, and the two feel alike: a tidy editor, landing pages, forms, automations. It says its plans can use store triggers as well, and it connects to more than 130 apps.
+**Cons:**
+
+- Store follow-ups and branching workflows need Professional
+
+**Cost:** $31 a month for 5,000 contacts on Standard. Our [Zoho Campaigns pricing guide](/blog/zoho-campaigns-pricing) compares both plans.
+
+### 3. MailerLite
+
+**Best for:** service businesses and clubs that want a tool much like the one they have.
+
+[MailerLite](https://www.mailerlite.com/) is the easiest move to picture. It has a tidy editor, landing pages, forms and automations, and at 5,000 contacts the Comfort plan costs $1 more than Moosend. It connects to more than 130 apps. It also says that its plans can use store triggers, so ask which ones if you sell online.
 
 [![MailerLite's homepage](/assets/blog/tools/mailerlite.webp)](https://www.mailerlite.com/)
 
-**Comes across well:** almost everything a service business or club would have built.
+The main thing you'd lose is unlimited sending. Comfort allows ten emails a month for each subscriber. For a weekly newsletter, that is more than enough. If you write three times a week, you'd use about twelve, and you would need the Power plan at $69.
 
-**Doesn't come across:** unlimited sending. Comfort allows ten emails a month for each subscriber, and the Power plan that lifts the limit is $69. You'd have three logins, two fewer than now. If it's already on your shortlist, our [MailerLite alternatives](/blog/best-mailerlite-alternatives) show how its price changes as you grow.
+**Pros:**
 
-## 4. EmailOctopus
+- Close to Moosend in price and in how it works
+- A size for 15,000 contacts, so the step after 10,000 is smaller
+- A free plan for up to 250 subscribers
 
-It's easy to buy a tool for its automations and then only send a monthly letter. If you recognize yourself there, [EmailOctopus](https://emailoctopus.com/) costs $31.50 for 5,000 people, and it's free up to 2,500.
+**Cons:**
+
+- Comfort limits monthly emails
+- Comfort has three seats, which is two fewer than Moosend Pro
+
+**Cost:** $49 a month for 5,000 subscribers. Our guide to [MailerLite alternatives](/blog/best-mailerlite-alternatives) shows how its price changes as you grow.
+
+### 4. EmailOctopus
+
+**Best for:** people who send a newsletter and little else.
+
+Some people choose a tool for its automations and then find, a year later, that all they send is a monthly newsletter. If that sounds like you, you're paying for features you don't use, and a simpler tool would do. [EmailOctopus](https://emailoctopus.com/) is built for newsletters. It costs $31.50 a month for 5,000 subscribers and is free for up to 2,500.
 
 [![EmailOctopus' homepage](/assets/blog/tools/emailoctopus.webp)](https://emailoctopus.com/)
 
-**Comes across well:** letters, forms, landing pages and as many teammates as you like on Pro.
+It has forms and landing pages, and the Pro plan allows as many users as you like. It isn't meant to replace Moosend's recipes, its product recommendations or anything else that depends on what shoppers do. If you use any of those, this isn't the right tool.
 
-**Doesn't come across:** recipes, product recommendations and anything tied to what shoppers do. It's meant to stay small, and many people love it for that.
+**Pros:**
 
-## 5. Omnisend
+- Free for up to 2,500 subscribers
+- A small step after 10,000: $15.50 more a month
+- Unlimited users on Pro
 
-[Omnisend](https://www.omnisend.com/) covers what a shop owner would miss most from Moosend, with ready-made emails for left-behind carts, first orders and thank-yous. It links with Shopify, WooCommerce, BigCommerce and Wix, and its team moves your automations and templates for you at no charge.
+**Cons:**
 
-**Comes across well:** store automations, plus texts if you take the Pro plan at $90 for 5,000 contacts.
+- No product recommendations or emails based on shopping
 
-**Doesn't come across:** the price. You'd pay $33 a month more at 5,000, and Standard has a limit of 12 emails for each contact. Shops comparing bigger names can see more in our [Klaviyo alternatives](/blog/best-klaviyo-alternatives).
+**Cost:** $31.50 a month for 5,000 subscribers on Pro.
 
-## 6. GetResponse
+### 5. Omnisend
 
-Perhaps the toy shop now runs craft classes over video. [GetResponse](https://www.getresponse.com/) Creator has webinars, a course builder and paid newsletters, at $109 for 5,000 contacts. Every plan keeps unlimited emails.
+**Best for:** online stores that depend on automated emails.
+
+A store owner who leaves Moosend would mostly miss the emails that react to shoppers, and [Omnisend](https://www.omnisend.com/) is built around those. It has ready-made emails for unfinished carts, first orders and thank-yous. It works with Shopify, WooCommerce, BigCommerce and Wix. Its team also moves your automations and templates for you at no charge, which takes care of the most time-consuming part of a move.
+
+You pay more for it. At 5,000 contacts, Standard costs $81, which is $33 more than Moosend. It's also not unlimited: it allows 12 emails a month for each contact. For a store, the right question is whether better cart emails would bring in more than $33 a month. A few recovered orders could cover it. If you mainly send newsletters, there would be little to recover, and the extra $33 would be hard to justify.
+
+**Pros:**
+
+- Ready-made automations for stores
+- Free migration
+- Texts on the Pro plan, at $90 for 5,000 contacts
+
+**Cons:**
+
+- More expensive than Moosend at both sizes we compared
+- Standard has a monthly send limit
+
+**Cost:** $81 a month for 5,000 contacts on Standard. For more tools of this kind, see our [Klaviyo alternatives](/blog/best-klaviyo-alternatives).
+
+### 6. GetResponse
+
+**Best for:** businesses that teach as well as sell.
+
+Suppose the toy shop starts running craft classes over video. It would need somewhere to hold the class, take sign-ups and send the reminders. [GetResponse](https://www.getresponse.com/) has all of that on its Creator plan, which includes webinars, a course builder and paid newsletters. Creator costs $109 a month for 5,000 contacts. Every plan has unlimited emails, as Moosend does.
 
 [![GetResponse's homepage](/assets/blog/tools/getresponse.webp)](https://www.getresponse.com/)
 
-**Comes across well:** landing pages, popups and big sends.
+If you don't teach, it's harder to recommend as a replacement. Starter costs $54 and only has room for one automation of your own. To rebuild a collection of automations from Moosend, you'd need Marketer, at $95. It also has the same wide step after 10,000 contacts, so it doesn't help if that is why you're leaving.
 
-**Doesn't come across:** your collection of automations, at least on Starter, which has room for one of your own. Marketer brings back as many as you want for $95. It has the same wide step after 10,000 contacts, so it isn't the answer to that problem.
+**Pros:**
 
-## 7. Brevo
+- Webinars and courses in the same tool as the emails
+- Unlimited emails on every plan
+- Landing pages and popups from the first plan
 
-Some people never took a Moosend plan. They buy credits and send four times a year. [Brevo](https://www.brevo.com/) sells credits that don't expire either, and its monthly plans go by emails sent, from $9.
+**Cons:**
+
+- One automation of your own on Starter
+- No size between 10,000 and 25,000 contacts
+
+**Cost:** $54 a month for 5,000 contacts on Starter.
+
+### 7. Brevo
+
+**Best for:** businesses that send a few times a year, and those that send receipts too.
+
+Not everyone who uses Moosend has a monthly plan. Some buy credits and write to their customers four times a year. [Brevo](https://www.brevo.com/) is the closest match for them, because it also sells email credits that don't expire. Its monthly plans charge by the emails you send and start at $9.
 
 [![Brevo's homepage](/assets/blog/tools/brevo.webp)](https://www.brevo.com/)
 
-**Comes across well:** occasional big sends, receipts and texts. From the $18 plan, automations can also react to what people do on your website.
+It covers receipts and text messages as well. From the Standard plan, at $18, automations can also react to what people do on your website, so it can take over some of what Moosend does for a store.
 
-**Doesn't come across:** more than one landing page on that plan, and maybe your team. Access for several people is listed on the $499 plan, so ask how many can log in on the smaller ones. There's more detail in our [Brevo pricing guide](/blog/brevo-pricing).
+The limits are in the smaller plans. Standard includes one landing page. Access for several people is listed on the Professional plan, which costs $499 a month. If more than one person needs to log in, ask how many the smaller plans allow.
+
+**Pros:**
+
+- Credits that don't expire
+- Newsletters and receipts from one tool
+- Automations that react to website visits, from $18 a month
+
+**Cons:**
+
+- One landing page on Standard
+- It isn't clear from the page how many people can use the smaller plans
+
+**Cost:** from $9 a month for 5,000 emails. Our [Brevo pricing guide](/blog/brevo-pricing) has more detail.
 
 ## How to back up your Moosend account
 
-A safety copy is a good habit with any tool. Put it in the diary twice a year.
+You can make a copy of what is in your account today, before you've decided anything. If you stay, it's a safety copy. If you leave, it's most of the preparation for the move.
 
-- Download every contact, with sign-up dates and tags if you can.
-- Download the unsubscribed list as its own file. It's the one people forget.
-- Paste the words of each automated email into a document, with the number of days between them.
-- Take a screenshot of each automation from start to finish.
-- Save your logo, header images and favorite template pictures in one folder.
-- Write down where your forms live: the footer, the checkout page, that old blog post.
+Your contacts are the easy part, because you can download them. Automations are harder. They exist only inside the tool, so you have to write them down in a way that you could follow later:
 
-With that folder, you could rebuild in any tool on this page within a weekend.
+:::checklist What to save from Moosend
+- All contacts, with their sign-up dates and tags if possible
+- The unsubscribed contacts, in a file of their own
+- The text of every automated email, with the number of days between them
+- A screenshot of each automation from start to finish
+- Your logo, header images and favorite templates
+- A list of every place your sign-up forms appear, such as the footer, the checkout page and old blog posts
+:::
+
+The unsubscribed list is the one that people forget, and it's the one with the most serious consequences. Without it, a new tool would treat those people as normal contacts, and you'd write to people who have asked you not to.
+
+Repeat this twice a year. With an up-to-date copy, a change at any software company is an inconvenience and not an emergency.
 
 ## When to stay with Moosend
 
-- You use emails that react to products or pages people have viewed. That's rare at Moosend's price.
-- You're under 10,000 contacts and send a lot. Unlimited emails for $48 at 5,000 contacts is very good value.
-- You're a nonprofit. Moosend takes 25% off on top of the 20% for paying yearly, which brings that $48 to about $29.
-- You asked the questions in the email above and liked the answers.
+For many of its customers, Moosend is still the best choice. Consider staying in these cases:
+
+- **You send emails based on the products or pages people look at.** Few tools offer this at Moosend's price.
+- **You have fewer than 10,000 contacts and write often.** Unlimited emails for $48 a month at 5,000 contacts is good value, and the large step doesn't affect you yet.
+- **You're a nonprofit.** Moosend gives 25% off in addition to the 20% for paying yearly. Together they bring the $48 down to about $29.
+- **You asked the three questions and were satisfied with the answers.** In that case, neither of the two reasons for leaving applies to you.
 
 ## FAQs about Moosend alternatives
 
 ### Is Moosend shutting down?
 
-We saw no sign of it. Its plans are on sale and it's taking new customers. The change we found is that it now belongs to Constant Contact.
+We saw no sign of it. When we read the website, its plans were on sale and new customers could start a trial. The change we found is that it now belongs to Constant Contact.
 
 ### Should I switch from Moosend to Constant Contact?
 
-It could suit you if you want texts, social posts and event tools from the same family. Moosend's homepage points people there for those. We weren't able to read Constant Contact's current prices, so check them on its site and ask if Moosend customers get any help moving.
+It could suit you if you want texts, social posts and event tools, because Moosend's own homepage sends people there for those. We couldn't read Constant Contact's current prices, so check them on its website. Ask as well whether Moosend customers get help with the move.
 
 ### What's the best free Moosend alternative?
 
-EmailOctopus and [Sender](https://www.sender.net/pricing/) both hold 2,500 people for free. Sender includes automations without a step limit, so it's nearer to what you have now.
+EmailOctopus and [Sender](https://www.sender.net/pricing/) are both free for up to 2,500 people. Sender includes automations with no limit on the number of steps, so it's closer to what you have in Moosend. EmailOctopus is the simpler of the two.
 
 ### Can I cancel a yearly Moosend plan early?
 
-You can stop using it whenever you like, though you've already paid for the year. Moosend says downgrades begin when the billing period ends. If you have months left, use them to move slowly.
+You can stop using it, but you've already paid for the year. Moosend says that downgrades take effect at the end of the billing period. If you have several months left, use them to rebuild your automations and test the new tool.
 
 ### Which alternative is closest to Moosend?
 
-MailerLite for look and price. Zoho Campaigns if unlimited sending is what you care about most.
+MailerLite is the closest in how it works and what it costs. If unlimited sending is what you care about most, Zoho Campaigns is closer.
 
 ## Get started with Claritia
 
-Send that email to Moosend this week, and make your safety copy while you wait for the answer. You'll feel calmer straight away, and you'll be ready for whichever way it goes.
+If the new owner is your concern, send Moosend the three questions this week and save a copy of your account while you wait for the reply. If the price is your concern, check how close you are to 10,000 contacts. Below that number, you have time to clean up your list or compare tools. Once you've passed it, use the 12,000 column in the table above to see what you'd pay elsewhere.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** in the meantime by planning one small launch. There's no card to add, and Moosend can keep running as it is.
-
-New owners or not, your list and your words are yours. Everything else can be rebuilt over a couple of quiet evenings.
