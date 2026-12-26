@@ -6,98 +6,83 @@ kind: campaign
 date: 2027-04-26
 ---
 
-Email marketing for higher education is the planned email a college sends to applicants, open day visitors, parents and alumni. It works when each group has its own list, its own schedule and a named person who signs and approves what goes out.
+An applicant sends you a screenshot of her inbox. Five emails from your college, all of them from Monday: admissions, housing, the library, sports and finance. Above it she has typed one line. "Hi, is something wrong?"
 
-The four groups want different things. Applicants want to know what happens next. Visitors are deciding whether they'd fit in. Parents want to know their child will be looked after, and alumni want to be remembered before they're asked for money.
+You go through them, and every one is reasonable. The library tour is a nice idea. Housing had a deadline. Whoever wrote the one about sports trials even made it funny. They just all happened to a 17-year-old before lunch.
 
-This guide covers each group in turn, with one full email you can adapt. It then puts everything on a yearly calendar, and shows how to stop departments from overloading the same reader.
+That's the odd thing about email marketing for higher education. Most colleges write perfectly good emails, and the trouble is that nobody can see all of them except the person receiving them.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to plan next term's emails with everyone in the office on one calendar.
+So this guide gives you an email to copy for each of your four groups, then a calendar for the year, and then a way to stop five departments from meeting in one inbox. Our examples come from Larkhill College, which is small, friendly and made up.
 
-## Key takeaways
+:::answer
+Email marketing for higher education works when applicants, open day visitors, parents and alumni each have their own list, their own pace and a named person who signs the emails. Put every department's sends on one calendar, and set a limit for how many marketing emails one person can get in a week.
 
-- Ask your school's own privacy office what you may send, and to whom, before you load any student data.
-- Keep admission decisions in your applicant portal. An email can say there's news and leave the decision itself out.
-- Follow up on open days by subject, and answer the question that tutor was asked most.
-- Collect a personal email address before students graduate, since the college one may be switched off.
-- Agree on a limit for how many marketing emails one person can get in a week, across every department.
+- Ask your privacy office what you may send, and to whom, before you load any student data.
+- Say that there's news about a decision. Leave the decision itself in the portal.
+- Write to alumni before you need money from them.
+:::
 
-## How to segment an email list in higher education
+## Who are you writing to?
 
-Start with four lists. The people on each one have a different question in mind, so each needs its own sender and pace.
+Four groups of people, and they have almost nothing in common except your logo.
 
-| | What they want to know | Who should sign it | A good pace |
+| | The question in their head | Who should sign it | A good pace |
 |---|---|---|---|
 | **Applicants** | Did you get it? When will I hear? | A named person in admissions | When something happens, plus every two weeks |
 | **Open day visitors** | Would I be happy here? | The tutor or a student from that subject | Three emails around the visit |
 | **Parents and guardians** | Will they be all right? What do I pay, and when? | Whoever runs student support | Monthly at first, then once a term |
 | **Alumni** | Does anyone there remember me? | Someone who was there at the time | Four to six a year |
 
-Sign each email with a person's name and give an address that accepts replies. A message from "The Office of Enrollment Management" tells readers nothing about who will answer, and a real name does more for replies than a new design.
+If you only fix one column, fix the third. "The Office of Enrollment Management" has never once been invited to anything. A name, and an address that accepts replies, tells people there's somebody on the other end, and that does more for you than a new template.
 
-The examples in this guide come from Larkhill College, a small college we use as an illustration. Its four senders are Bronagh in admissions, Petra in ceramics, Moira in student support and Conor in the alumni office.
+At Larkhill that's Bronagh in admissions, Petra in ceramics, Moira in student support and Conor in the alumni office. You'll meet all of them below.
 
-## Privacy rules for higher education emails
+### Check the privacy rules before you load a list
 
-Student privacy rules differ by country, and sometimes by the age of the student or the type of school. We can't tell you which ones apply to you. Your registrar, privacy officer or data protection office can, so start with three questions:
+Student privacy rules differ by country, and sometimes by the student's age or the type of school. We can't tell you which ones apply to you. Your registrar, privacy officer or data protection office can, and these three questions are a good start:
 
-1. Which details may leave our student records system, and which must stay?
+1. Which details may leave our student records system, and which have to stay?
 2. May we write to the parents of adult students, and about what?
 3. Which messages are official notices, and which are marketing that people can opt out of?
 
-The third answer shapes your lists. A fee deadline and an invitation to a choir concert shouldn't come from the same one, because a student who opts out of concert news still needs the deadline. Sort every regular message before you load any contacts:
+The third one matters more than it looks. A student who never wants to hear about the choir again still needs the fee deadline, so those two can't go out from the same list. Sort every regular message into one pile or the other before anybody uploads a spreadsheet, and ask about the ones you can't place. The parent newsletter is usually one of those.
 
-:::board
-title: Larkhill's messages, sorted by type
-columns: Message | Type | Can people opt out?
-Fee deadline | #Official notice | -No
-Move-in instructions | #Official notice | -No
-Open day invitation | #Marketing | +Yes
-Choir concert | #Marketing | +Yes
-Parent newsletter | ~Ask privacy office | ~Waiting
-pop: shield | Settle the unclear ones first | Then build the lists
-:::
+## Emails to applicants
 
-Your own office may sort these differently, so treat the board as a format and fill it with its answers.
+Applying to college is mostly waiting. Someone presses a button in January, and then for weeks there's nothing, except from the other colleges, who are writing to her too.
 
-## Emails to send to applicants
+So write whenever her application moves, and about every two weeks in the gaps. You don't have to hint at the decision to be useful. Tell her the file is complete, give her a date, and give her something to read that isn't a brochure.
 
-Write to applicants whenever their application moves, and about every two weeks in between. The gap between applying and hearing back is long, and other colleges are writing to the same people during it.
+:::copy Your application is complete
+**Subject:** Your application is complete. You'll hear by May 14
 
-You can be useful without revealing anything about the decision. Confirm that you have everything, give a date, and offer something worth reading:
-
-:::email
-from: Bronagh Keane, Larkhill College admissions
-subject: Your application is complete. You'll hear by May 14
 Hi Amara,
-Your application is complete. We have the form, your transcript and both references, so there's nothing more to send.
-Two people from the nursing department read every application. You'll hear by Friday, May 14. We'll email to say there's news, and you'll find the decision itself in your applicant portal.
-While you wait, you might like to read this. Yusuf is in his second year, and he has written down what he wishes he'd known before his first hospital placement.
-If anything changes, reply to this email. It comes straight to me, and I'm in from Monday to Thursday.
+
+That's everything. We have your form, your transcript and both references, so there's nothing more for you to send.
+
+Two people from the nursing department read each application. You'll hear from us by Friday, May 14. We'll email you to say there's news, and the decision itself will be in your applicant portal.
+
+Until then, here's something Yusuf wrote. He's in his second year, and it's a list of what he wishes he'd known before his first hospital placement. The part about shoes is serious.
+
+**[Read Yusuf's notes]**
+
+If anything changes on your side, reply to this email. It comes straight to me, Monday to Thursday.
+
 Bronagh Keane
-button: Read Yusuf's notes
-pop: lock | No decision in the email | It says where the news will be
+Admissions, Larkhill College
 :::
 
-This email should only reach people with complete files, so admissions has to supply that list each week. An email tool can't see inside your student system, and keeping them separate is safer.
+She'll read "there's nothing more for you to send" at least twice. That's the line she was waiting for.
 
-Applicants with something missing need a different email. Name the missing item, the deadline and the person to call. That's far more helpful than a portal that only says "Incomplete." Here is how one weekly list from admissions divides the two:
+Of course, it has to be true. This email may only go to people with complete files, so admissions needs to hand over a fresh list every week. Your email tool can't see inside your student system, and it's safer that way.
 
-:::board
-title: Applicants to email this week
-columns: Applicant | File | Email to send
-Amara O. | +Complete | We have everything
-Lucas P. | -One reference missing | One item is missing
-Mei T. | +Complete | We have everything
-Jonah R. | -Transcript missing | One item is missing
-pop: list | A fresh list each week | It comes from admissions
-:::
+The people who are missing something get their own email. Name the thing that's missing, the deadline and a person to call: "We're still waiting for one reference, and we need it by April 9. If your teacher is hard to reach, call me." Compare that with a portal that says "Incomplete" in red and leaves a teenager to work out why.
 
-## How to write a follow-up email after a college open day
+## Open day follow-up emails
 
-Follow up by subject. A general "Thanks for visiting" could come from any college, and what people remember is the workshop they stood in and the person who answered their question.
+Visitors forget the welcome speech by the parking lot. What they remember is the workshop they stood in, how it smelled, and the person who answered their question. A "Thanks for visiting" email that could come from any college throws all of that away.
 
-Ask one extra thing when visitors sign up: which subject they're coming to see. The answer decides which follow-up they get.
+So follow up by subject. You only have to ask one extra thing when people sign up:
 
 :::form
 title: Come to our spring open day
@@ -109,80 +94,92 @@ How many people are coming? | 2
 button: Save my place
 :::
 
-You can adapt our [open day form](/templates/education-open-house-signup) for this. Then, on the evening of the open day, ask each tutor one question: "What did people ask you most?" The answer becomes the email.
+You can start from our [open day form](/templates/education-open-house-signup) and put in your own subjects.
 
-> **Subject:** Yes, first-years can use the big kiln
->
-> **Preview:** You weren't the only one who asked on Saturday.
->
-> Hi Joel,
->
-> Thank you for coming to see ceramics on Saturday. Nearly everybody asked me the same question, so here's the full answer.
->
-> First-years can use the big kiln from week six, once they've completed the safety morning. Before that, you'll fire your work in the two smaller ones.
->
-> I've also put a real first-year schedule online, including the free afternoons.
->
-> **[See an ordinary week]**
->
-> If you thought of another question on the way home, send it to me. If a student would answer it better, I'll pass it on to one.
->
-> Petra Lindqvist
-> Ceramics, Larkhill College
+Then comes the clever bit, and it takes a minute. When the day is over and everybody's stacking chairs, ask each tutor: "What did people ask you most?" Whatever they say is the email.
 
-For the invitations, the reminders and the note to people who didn't come, use our guide to [email for events](/blog/email-marketing-for-events). An open day follows the same countdown.
+:::copy The question everybody asked
+**Subject:** Yes, first-years can use the big kiln
+**Preview:** You weren't the only one who asked on Saturday.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build an open day form and draft a follow-up for each subject.
+Hi Joel,
 
-## Emails to send to parents
+Thanks for coming to see ceramics on Saturday. Nearly everyone asked me about the big kiln, so here's the proper answer.
 
-Give parents dates, practical help and a way to reach you in an emergency, and be clear about what you can't discuss. They may be paying the fees and they're often worried, but your formal relationship is with their son or daughter.
+You can use it from week six of your first year, once you've done the safety morning. Before that, your work goes in the two smaller ones, which are perfectly good and a lot less dramatic.
 
-> **Subject:** The first two weeks, and how to help from a distance
->
-> **Preview:** Move-in is Saturday, September 4. Here's what to bring.
->
-> Hello,
->
-> Move-in day is Saturday, September 4, from 9 until 4. Come to the east gate, where second-year students with carts will meet you.
->
-> In the first week, some students call home every day and others don't call at all. Both are normal. If you're planning a care package, week three is a good time for it.
->
-> [Your privacy office's wording on what you can and can't share with parents.]
->
-> We can always listen. If you're worried about someone's safety, call 555-0150 at any hour, and we'll go and check on them.
->
-> **[See the move-in map]**
->
-> Moira Castellan
-> Student support, Larkhill College
+I've also put a real first-year schedule online, free afternoons included.
 
-If you run a school for younger children, parents are your main readers. Send one email a week on the same day, with dates at the top and a short list of what to bring. That routine saves the front office many calls. Our [parent newsletter](/email-templates/newsletters/parent-newsletter) design is a good place to start.
+**[See an ordinary week]**
 
-## How to write an email to college alumni
+If you thought of another question on the way home, send it to me. If a student would answer it better, I'll ask one.
 
-Start with a small question that only they can answer, and leave the donation page out. Many graduates hear nothing for years and then get a request for money, and they notice the order.
-
-:::email
-from: Conor Blythe, Larkhill College alumni office
-subject: The green sofa is leaving Hale Building
-Hi Delphine,
-The common room in Hale is being repainted in July, and the green sofa is finally going. As far as we can tell, it arrived in 1998, so it was already well used when your class started in 2004.
-Before it goes, we're collecting stories about it. Do you have one? Reply with a line or two. If you're happy for us to share it, say so, and we'll print it in the summer letter.
-There's no donation request in this email. It's been a while since we wrote, and we'd like to catch up first.
-Conor Blythe
-Class of 2003
-button: Update my address and news
-pop: users | The class year does the work | It chooses what each reader remembers
+Petra Lindqvist
+Ceramics, Larkhill College
 :::
 
-The class year is enough to make this personal. Even if you know nothing else about someone, you can write about the building, the band or the cafeteria from their years.
+Petra couldn't have written that in advance, and neither could another college. For the invitations, the reminders and the note to people who signed up and stayed in bed, our guide to [email for events](/blog/email-marketing-for-events) has the wording. An open day follows the same countdown as any other event.
 
-**Plan ahead for this year's graduates.** College email accounts are often closed some time after graduation. In the final term, while everyone is still on campus, share a form with two questions: "Which address should we use after June?" and "What would you like to hear about?" It's the least expensive way to grow an alumni list.
+## Emails to parents
 
-## What a yearly email calendar for a college looks like
+Parents are often the ones paying, and they're nearly always the ones worrying. But your formal relationship is with their son or daughter, which makes these emails harder to write than they look. Give dates, practical help and an emergency number, and be clear about what you can't discuss.
 
-This calendar assumes a September start, so move it along if yours is different. Empty squares are intentional, because they give each group a rest from you.
+:::copy The first two weeks
+**Subject:** The first two weeks, and how to help from a distance
+**Preview:** Move-in is Saturday, September 4. Here's what to bring.
+
+Hello,
+
+Move-in day is Saturday, September 4, from 9 until 4. Come to the east gate. Second-year students will be there with carts, and they've all done this before.
+
+Some students call home every day in the first week, and some don't call at all. Both are normal. If you're planning a care package, aim for week three. That's when the first one gets really appreciated.
+
+[Your privacy office's wording on what you can and can't share with parents.]
+
+We can always listen, though. If you're worried about someone's safety, call 555-0150 at any hour and we'll go and check on them.
+
+**[See the move-in map]**
+
+Moira Castellan
+Student support, Larkhill College
+:::
+
+"Both are normal" is there for one particular parent, who's been looking at a silent phone since Sunday.
+
+If you run a school for younger children, parents are your main readers, and routine beats style. One email a week, always on the same day, with the dates at the top and what to bring underneath. It'll save your front office a great many calls about whether Thursday is swimming. Our [parent newsletter](/email-templates/newsletters/parent-newsletter) design is laid out that way.
+
+## Emails to alumni
+
+Here's how it often goes. Someone graduates, hears nothing for eleven years, and then gets a letter that begins "As a valued member of the Larkhill family." They know what the second paragraph will say.
+
+Start with a small question that only they can answer, and leave the donation page out of it.
+
+:::copy The green sofa
+**Subject:** The green sofa is leaving Hale Building
+
+Hi Delphine,
+
+They're repainting the common room in Hale this July, and the green sofa is finally going. As far as we can tell it arrived in 1998, so it had already lived a full life when your class started in 2004.
+
+Before it goes, we're collecting stories about it. Do you have one? A line or two is plenty. If you're happy for us to share it, say so and it'll go in the summer letter.
+
+There's no donation request in this email. It's been a while since we wrote, and it seemed rude to start with that.
+
+**[Update my address and news]**
+
+Conor Blythe
+Class of 2003
+:::
+
+All Conor needed for this was a class year. You may know nothing else about most of your alumni, and that's fine, because every year had a building, a band or something terrible in the cafeteria.
+
+:::note Get a new address before they graduate
+College email accounts are often closed some time after graduation. In the final term, while everybody's still on campus, share a form with two questions: "Which address should we use after June?" and "What would you like to hear about?" It's the cheapest way there is to grow an alumni list, and it only works while you can still catch them at lunch.
+:::
+
+## A yearly email calendar for a college
+
+This one assumes a September start, so slide it along if yours is different. Leave the empty squares empty. They're where people get a rest from you.
 
 | | Applicants | Visitors | Parents | Alumni |
 |---|---|---|---|---|
@@ -194,61 +191,60 @@ This calendar assumes a September start, so move it along if yours is different.
 | **Apr to May** | There's news in your portal | | Exam weeks | Final-years: your new address |
 | **Jun to Aug** | What to bring, who you'll meet | Summer visits | Move-in day | The summer letter, with one request |
 
-Alumni hear from you four times in this plan, and any request for money waits for the summer letter. If you haven't written to them for years, send an email like Conor's before any of these.
+Alumni hear from Larkhill four times in this plan, and the request for money waits until the summer letter. If you haven't written to yours in years, send something like the sofa email before you start on any of it.
 
-## Common problems with email marketing in higher education
+## How to stop departments from emailing the same person
 
-Two problems cause most of the trouble, and both come from departments working separately.
+Back to that screenshot. No department can see the problem, because each of them sent one email. You need somewhere that all five show up together, and three rules that everybody has agreed to:
 
-### 1. Too many emails from different departments
+- **Every planned send goes on one shared calendar,** with the group it's for.
+- **Nobody gets more than two marketing emails a week,** whoever they're from. Confirmations and urgent notices don't count.
+- **One person can move an email to next week,** and nobody argues.
 
-Admissions, housing, the library, sports and finance each send one reasonable email on Monday, and the applicant gets five. No single department sees the problem, because each one only sees its own.
+The third rule is the one that makes the other two work. Give that job to somebody the sports department likes.
 
-Three house rules can fix it:
-
-- Every planned send goes on one shared calendar, with the group it's for.
-- Nobody gets more than two marketing emails a week, whoever they're from. Confirmations and urgent notices don't count.
-- One person can move an email to next week, and everyone agrees to accept it.
-
-This is what Larkhill's Monday problem looks like after that person has applied the rules:
+Here's the same Monday after Larkhill's person has been through it:
 
 :::week
-title: One week of emails to applicants
+title: The same five emails, one applicant, a calmer week
 Mon | mail | Admissions: your application is complete | Confirmation
 Tue | mail | Housing: how rooms are chosen | Marketing, 1 of 2
 Thu | mail | Sports: trials for new students | Marketing, 2 of 2
 Fri | cal | Library: tour dates | Moved to next week
 :::
 
-The finance email is an official notice, so it goes out separately when it's due.
+Finance isn't in there, because theirs is an official notice, and it goes out separately on the day it's due.
 
-### 2. An admission email sent to the wrong list
+## How to avoid sending an admission email to the wrong list
 
-Telling people they've been admitted when they haven't is one of the worst mistakes an admissions office can make. It usually has an ordinary cause: two lists with similar names.
+Telling 1,200 people that they got in, when 312 did, is about the worst morning an admissions office can have. It rarely takes anything dramatic. Two lists had similar names, and somebody was in a hurry.
 
-Keep decisions out of your marketing lists until the portal has released them. Then put the date and the headcount in each list's name, and have a second person compare that number with the one from admissions before anything is sent:
+Keep decisions out of your marketing lists until the portal has released them. Then put the date and the headcount in the name of the list, so it's called "Admitted, May 14, 312" and nothing vaguer. Before anything goes out, a second person reads the number on the screen and compares it with the number from admissions:
 
 :::board
-title: Before the email to admitted students
-columns: Check | Expected | Found
+title: Two minutes before the email to admitted students
+columns: Check | Should be | Is
 List name | Admitted, May 14, 312 | +Matches
 People on the list | 312 | -1,200
-Second person has checked | Yes | ~Waiting
-pop: flag | Stop here | 1,200 is every applicant
+Second person has checked | Yes | ~On the way
+pop: flag | Don't press send | 1,200 is every applicant
 :::
 
-## How Claritia helps with email marketing for higher education
+The name was right and the list was wrong. It takes a human about four seconds to notice, provided that someone has asked a human to look.
 
-[Claritia](/solutions/education) is an agentic marketing platform, and it's our own product. It plans campaigns and drafts the emails, posts and forms in them. There's no charge per person, so every department can share the calendar, and each email waits for an owner's approval. The owner sees who the email goes to before saying yes, which is the moment to catch a wrong list:
+## Planning college emails with Claritia
+
+[Claritia](/solutions/education) is an agentic marketing platform, and it's our own product. It plans campaigns and drafts the emails, posts and forms that go in them. For a college, two ordinary things about it are the most useful: there's no charge per person, so all five departments can be on the calendar, and every email waits for an owner to approve it.
+
+The owner sees who it's going to before saying yes. That's your second pair of eyes, right where the mistake would happen:
 
 ![Claritia waiting for a yes, with the subject, the list and the send time shown together](/assets/blog/ui/ui-ai-approval.webp)
 
-- **Strong fit:** a small college, a language school or a busy continuing education office that wants open days, parent news and alumni letters planned in one place.
-- **Look elsewhere if:** you need an admissions system. Claritia has no link to student records, and we don't claim that it meets a particular student privacy law. Show your privacy office what you plan to store before you begin.
+It isn't an admissions system. Claritia has no link to student records, and we don't claim that it meets a particular student privacy law, so show your privacy office what you plan to store before you store it.
 
-If you already have an admissions CRM that sends good emails, keep it for applicants and use Claritia for the other three groups.
+If you already have an admissions CRM that sends good emails, keep it for applicants and use Claritia for the other three groups. It suits a small college, a language school or a busy continuing education office best.
 
-Claritia charges by the emails you send. Here is what Larkhill sends in a busy month:
+The price goes by how many emails you send. This is a heavy month at Larkhill, with the summer letter in it:
 
 | Group | People | Emails each | Sends |
 |---|---|---|---|
@@ -257,42 +253,40 @@ Claritia charges by the emails you send. Here is what Larkhill sends in a busy m
 | Alumni | 14,000 | 1 | 14,000 |
 | **Total** | | | **20,600** |
 
-Growth covers the first 10,000 at $49 a month. Two extra packs of 10,000 cost $10 each and bring the bill to $69. You can drop the packs once the summer letter is done, and storing alumni you write to a few times a year costs nothing.
+Growth is $49 a month and includes 10,000 emails. Two extra packs of 10,000 are $10 each, which makes $69. In September they can drop the packs again. And 14,000 alumni who hear from you four times a year cost nothing to keep on the list, which isn't true of every tool.
 
-Talk to IT early about the sending address, because they'll need to add a few records to the college's domain and may have a queue. A large alumni letter also brings extra rules. From 5,000 emails a day to Gmail users, [Google asks for](https://support.google.com/a/answer/14229414) three of those records (SPF, DKIM and DMARC) and an unsubscribe that takes one click.
+One more thing, and do it early: talk to IT. They'll have to add a few records to the college's domain before you can send from it, and IT departments have queues. A big alumni letter brings its own rules as well. From 5,000 emails a day to Gmail users, [Google asks for](https://support.google.com/a/answer/14229414) three of those records (SPF, DKIM and DMARC) and an unsubscribe that takes one click.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your open day form and draft a follow-up for each subject.
+
+## Conclusion
+
+List everyone at your college who can email an applicant today. It'll be longer than you expect, and at least one name on it will surprise you.
+
+Then get those people into a room for half an hour, with an empty calendar on the screen, and agree on the number two. You can write the emails afterward. When new students do arrive, they'll need a hello as well, and our [welcome email examples](/blog/welcome-email) include one for a first class.
 
 ## FAQs about email marketing for higher education
 
 ### What is email marketing in higher education?
 
-It's the planned email a college or school sends to people outside its daily teaching, such as applicants, visitors, parents and alumni. Official notices about grades or fees are a separate job with stricter rules.
+It's the planned email a college or school sends to people outside its daily teaching: applicants, visitors, parents and alumni. Official notices about grades or fees are a separate job with stricter rules.
 
 ### How often should a college email applicants?
 
-Write whenever their application moves, and about every two weeks in the gaps. A short "nothing new yet, you'll hear by the 14th" is better than silence, which makes people worry.
+Whenever their application moves, and about every two weeks in between. Even "nothing new yet, you'll hear by the 14th" is worth sending, because silence makes people imagine things.
 
 ### Can a college email the parents of its students?
 
-Often you can send general information, such as dates and move-in details. What you may say about their own child is a matter for your privacy office, and it varies from country to country.
+General information, such as dates and move-in details, is often fine. What you may say about their own child is a question for your privacy office, and the answer varies from country to country.
 
 ### Should a college send admission decisions by email?
 
-It's safer to send a note that says there's news and link to the portal. Email can land in a shared inbox or go to an old address, where someone else may read the decision first.
+It's safer to send a note that there's news and link to the portal. A family may share an inbox, or the address may be an old one, and then someone else reads the decision first.
 
 ### How do you get alumni to read college emails?
 
-Write to them by class year or subject, and begin with something they'd remember. A question that takes a minute to answer tends to do better than a page of campus news.
+Write to them by class year or by subject, and open with something they'd remember. People will answer a question about a sofa. A page of campus news is easy to save for later and never open.
 
 ### Should every college department have its own newsletter?
 
-Only if it has readers who would miss it. A shared monthly email with a section for each subject is easier to keep going, and it reduces the number of emails everyone gets.
-
-## Get started with Claritia
-
-The four emails in this guide are the easy part. The harder part is agreeing on who may write to whom, and how often.
-
-Start by listing everyone at your college who can email applicants today. The list is often longer than anyone expects. Invite them to one short meeting, open the empty calendar, and settle the weekly limit before you plan a single email.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days without a card, and put that calendar where every department can see it.
-
-New students will need a welcome too. Our [welcome email examples](/blog/welcome-email) include one for a first class.
+Only if it has readers who'd miss it. One shared email a month, with a section for each subject, is easier to keep alive, and it's one email in place of six.

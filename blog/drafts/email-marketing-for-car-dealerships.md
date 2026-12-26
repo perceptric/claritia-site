@@ -6,59 +6,45 @@ kind: workflow
 date: 2027-03-22
 ---
 
-Email marketing for a car dealership means staying in touch with each buyer from the first test-drive request to the next car. The most important email is the first one. Someone who asks for a test drive has often asked about a similar car elsewhere that evening, so a quick reply keeps you in the running.
+A man is lying on the sofa with a baby asleep on his chest, shopping for a wagon with one thumb. He's found three he likes, at three dealerships, and he asks each of them for a test drive. Then he falls asleep too.
 
-After the sale, the job changes. Several years can pass between cars, and service reminders, lease notes and a useful monthly email are what bring that customer back to you.
+In the morning he has one proper reply. It names the car, and it says who'll call and when. The second dealership sent him "Thank you for your inquiry." The third rings him two days later and asks which car it was about.
 
-This guide covers eight campaigns in the order a buyer meets them, with five emails you can copy, a sending schedule and the number of emails to budget for. The dealership in the examples, Tamarack Auto, is illustrative, and so are its people and prices.
+You know who gets the Saturday visit. All three had the wagon, and the price was about the same. One of them had written a better email, months ago, on a slow afternoon.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a test-drive form that answers people the moment they press Send.
+This guide covers that email and seven more, in the order a customer meets them, with five written out for you to copy. Our dealership is called Tamarack Auto. We made it up, along with its people and prices.
 
-## Key takeaways
+:::answer
+The best email marketing for a car dealership starts with a fast reply to every test-drive request. After the sale, send service reminders with the car, the price and the time it takes, write to lease customers six months before the end, and keep one useful monthly email going in between.
 
-- Answer a test-drive form within a minute, even at 10 pm. Then have a person call to confirm the time.
-- Keep stock, deals and service history in your dealer system. An email tool only needs a name, an address, the car and a date or two.
-- Remove this week's buyers before every send, so nobody is asked if they're still looking after they've signed.
-- Write about a lease ending about six months ahead, while the customer still has choices.
-- A dealership with 6,000 past customers needs about 7,100 emails a month for all eight campaigns.
-
-## What's the difference between a dealer CRM and an email tool?
-
-A dealer CRM tracks each lead and the salesperson who owns it. An email tool writes and sends the messages. You probably have a dealer management system already, and perhaps a CRM with it. Keep both, and divide the work like this:
-
-| Job | Your dealer system | Your email tool |
-|---|---|---|
-| Stock, prices and what's sold | Yes | No |
-| Deals, finance and trade-in figures | Yes | No |
-| Which salesperson has which lead | Yes | Can alert them |
-| Service history and lease end dates | Yes | Gets a short list from you |
-| The test-drive form and its first reply | If you like how it does it | Yes |
-| Reminders, news and the monthly email | Sometimes | Yes |
-
-If your CRM already answers web leads in seconds, and those replies sound like your team, leave them alone and start this guide at campaign 4.
-
-For everything else, one person exports a small list from the dealer system once a month. Next to each person's email address, Tamarack Auto's list has the car, a date and the reminder it's for:
-
-:::board
-title: April's list from the dealer system
-columns: Name | Car | Date | Reminder
-Marcus Bell | Hybrid wagon | Due May 12 | #Service
-Ruth Okafor | Compact hatchback | Due May 14 | #Service
-Grace Holm | Black pickup | Ends Oct 22 | #Lease
-pop: shield | No finance details | The emails don't need them
+- Reply automatically within a minute. Have a person call the next morning.
+- Take this week's buyers off the list before every send.
+- With 6,000 past customers, plan for about 7,100 emails a month.
 :::
 
-Leave out loan balances, credit details and anything else you wouldn't want in a mailing list. If the file is ever sent to the wrong person, a car and a service date do far less harm.
+## Dealer CRM or email tool: what each one does
 
-## Emails to send before a sale
+You probably own a dealer management system, and maybe a CRM on top of it. Keep them. Nobody needs a third place to look up who's selling what to whom.
 
-These three emails cover the time between a first request and a decision. Speed matters most in the first one, and personal detail matters most in the second.
+| Job | Your dealer system | An email tool |
+|---|---|---|
+| Stock, prices, what's sold | Yes | No |
+| Deals, finance, trade-in figures | Yes | No |
+| Service history and lease end dates | Yes | Gets a short list from you |
+| The test-drive form and its first reply | If it does it well | Yes |
+| Reminders and the monthly email | Sometimes | Yes |
+
+If your CRM already answers web leads in seconds, and the replies sound like somebody who works there, leave that alone and start at campaign 4.
+
+For the rest, one person exports a small list once a month: name, email, car, one date, and what the date is for. That's all. Loan balances and credit details stay where they are. One day a file will go to the wrong person, because one day a file always does, and "Marcus, hybrid wagon, service due May 12" is a much better thing to have leaked.
+
+## 8 email campaigns for car dealerships
 
 ### 1. Test drive reply email
 
-**When it goes out:** as soon as the form arrives.
+**When:** the second the form arrives.
 
-The form decides how good the reply can be. Ask for the model, a preferred day, morning or afternoon, the car they drive now, and how to reach them. Our [test-drive form template](/templates/automotive-test-drive) covers all of these. Marcus fills in Tamarack Auto's version on a Wednesday evening:
+The reply can only be as good as the form. If you ask for "name, email, message", all you can write back is thank you. Ask about the car, the day and what they drive now, and you have something to say:
 
 :::form
 title: Ask for a test drive
@@ -73,276 +59,201 @@ Your phone | 555-0148
 button: Send my request
 :::
 
-This reply uses those answers, so he can see at once that the right request arrived:
+We have a [test-drive form](/templates/automotive-test-drive) with these questions in it already. Here's what Marcus gets back, while he's still on the sofa:
 
-> **Subject:** The blue hybrid wagon, Saturday morning
-> **Preview:** We have your request. Lena will call to agree a time.
->
-> Hi Marcus,
->
-> Thanks for asking to drive the blue hybrid wagon. We have your request for Saturday morning, and Lena will call by 10 on the next day we're open to agree a time.
->
-> Please bring your driver's license. If you'd like a trade-in price for your hatchback, bring six photos as well: all four sides, the inside and the mileage.
->
-> Allow 40 minutes, so you can try the car on the hill as well as the highway.
->
-> If somebody buys the wagon before Saturday, Lena will tell you straight away and suggest the closest car we have.
->
-> If you have a question now, reply to this email. It reaches the sales desk, which is open until 7.
->
-> Lena Ortiz
-> Tamarack Auto
+:::copy The reply to a test-drive request
+**Subject:** The blue hybrid wagon, Saturday morning
 
-The wording is careful in two places. An email tool can't see whether that car or that hour is free, so the email confirms a request and promises a call. "By 10 on the next day we're open" also stays true when the form arrives late on a Saturday night:
+Hi Marcus,
 
-:::compare
-left: A promise the email can't keep
-right: A promise the team can keep
-"You're booked for Saturday at 10" | "We have your request for Saturday morning"
-"Lena will call you tomorrow" | "Lena will call by 10 on the next day we're open"
-"The wagon is reserved for you" | "If it sells first, Lena will tell you"
+We have your request to drive the blue hybrid wagon on Saturday morning. Lena will call you by 10 on the next day we're open to agree a time.
+
+Please bring your driver's license. If you'd like a price for your hatchback, bring six photos too: all four sides, the inside and the mileage.
+
+Allow about 40 minutes, so you can try it on the hill as well as the highway.
+
+If somebody buys the wagon before Saturday, Lena will tell you straight away and suggest the closest thing we have.
+
+Any questions, reply here. It goes to the sales desk.
+
+Lena Ortiz
+Tamarack Auto
 :::
 
-If Lena can't reach him by phone, one short check-in two days after the form asks if his drive has been arranged.
+Read it again and see what it doesn't say. It never says "you're booked", because an email tool has no idea whether the wagon is free on Saturday or already in someone's driveway. It says "we have your request", which is true at any hour.
+
+"By 10 on the next day we're open" was picked with the same care. "Lena will call you tomorrow" is a lovely sentence, right up until somebody fills in the form on a Saturday night.
+
+If she can't get him on the phone, send one short check-in two days after the form: "Did we manage to arrange your drive?"
 
 ### 2. Test drive follow-up email
 
-**When it goes out:** the day after the drive, from the salesperson.
+**When:** the day after the drive, from the person who was in the car.
 
-Add one true detail from the visit by hand. It answers the doubt that is most likely to stop the sale:
+Most follow-ups say it was great to meet you. This one does something:
 
-> **Subject:** The stroller fits in the wagon
->
-> Hi Marcus,
->
-> Thanks for coming in on Saturday. You weren't sure your stroller would go behind the back seats, so I borrowed one from a colleague and tried it. It goes in sideways, with room for two grocery bags.
->
-> The wagon is still here this morning at $27,900. I can't hold it without a deposit, so please call before you make the trip.
->
-> If you've decided against it, tell me what put you off and I'll look for something closer.
->
-> Lena
+:::copy The day after the drive
+**Subject:** The stroller fits in the wagon
 
-Save this email as a template with a gap for the detail. If someone missed their drive, two lines are enough: "Did something come up? Sunday at 11 is free." Our guide to [sales follow-up emails](/blog/sales-follow-up-email) has wording for later in the conversation.
+Hi Marcus,
+
+You weren't sure your stroller would go behind the back seats, so I borrowed one from a colleague and tried it. It goes in sideways, with room for two grocery bags.
+
+The wagon is still here this morning, at $27,900. I can't hold it without a deposit, so please call before you make the trip.
+
+If you've decided against it, tell me what put you off and I'll look for something closer.
+
+Lena
+:::
+
+There was a reason he didn't buy it on Saturday, and it was the stroller. There nearly always is a stroller. For the next customer it's the height of the garage door, or whether the dog can get in by himself. Ask your salespeople to write that one thing down while the customer's walking back to their own car, because by Monday it's gone.
+
+You can save the rest as a template with a gap in the middle. For someone who missed their drive, two lines will do: "Did something come up? Sunday at 11 is free." And for the weeks after that, here's our guide to [sales follow-up emails](/blog/sales-follow-up-email).
 
 ### 3. Trade-in value email
 
-**When it goes out:** twice a year, to people who bought from you three to five years ago.
+**When:** twice a year, to people who bought from you three to five years ago.
 
-Many owners already wonder what their car is worth, so this email answers a question they have. Link to a [trade-in form](/templates/automotive-trade-in) that asks for the mileage, any damage and a few photos. Then have a person reply with a price range, because photos can't show how the gearbox feels.
+Everybody with a four-year-old car has wondered what it's worth. They haven't asked, because asking feels like starting something. So make it small: "What is your 2023 hatchback worth today? Send six photos and we'll reply with a price range."
 
-Two subject lines to try:
-
-- "What is your 2023 hatchback worth today?"
-- "Send six photos and we'll reply with a price range"
-
-## Emails to send after a sale
-
-After the handover, your emails should help the customer look after the car. The next sale is easier when the earlier emails were useful.
+Link to a [trade-in form](/templates/automotive-trade-in) that asks for the mileage, any damage and the photos. A person should write the answer, and it should be a range. Photos can't tell you what the gearbox sounds like.
 
 ### 4. New owner email
 
-**When it goes out:** two days after pickup, then on day 30.
+**When:** two days after pickup, and again on day 30.
 
-The first email answers the questions new owners phone about most, such as how to pair a phone or turn off the lane alert. Put the service desk's direct number at the top.
+The first one answers what new owners phone you about: how to pair the phone, how to stop the lane alert from shouting, who to call. You explained all of it at the handover, and they nodded, and they were looking at their new car the entire time.
 
-The second one asks a single question: "Is anything rattling, or not working the way you expected?" It finds small annoyances before they turn into a bad review. Someone at the dealership then has to act on the answers:
+The second one asks a single question. "Is anything rattling, or not working the way you expected?"
 
-:::board
-title: Replies to the day 30 email
-columns: Owner | What they said | Next step
-Marcus Bell | Phone won't stay paired | ~Service calls today
-Ines Calder | Everything is fine | +Ask for a review
-Theo Marsh | Rattle in the rear door | -Book a repair first
-pop: star | Fix it before you ask | Reviews come after the repair
-:::
-
-Once a problem is fixed, that's a natural time to ask those owners for a review too.
+That's a brave thing to send, and it's cheaper than the alternative. Someone with a rattle will tell somebody about it. You'd like it to be you, before it's everyone who reads your reviews. Fix what comes back, and *then* ask those people for a review. They tend to write the best ones.
 
 ### 5. Service reminder email
 
-**When it goes out:** about three weeks before the car is due, from your monthly service list.
+**When:** about three weeks before the car is due.
 
-Name the car, the date, the work, the price and the time it takes. Those are the five things a customer needs to decide:
+People put off a service because they don't know what it'll cost or how much of the day it'll eat. Tell them both.
 
-> **Subject:** Your wagon is due for service around May 12
-> **Preview:** Oil, brakes and tires, in about 90 minutes.
->
-> Hi Marcus,
->
-> It's nearly a year since you collected your wagon, so it's ready for its first service.
->
-> We'll change the oil and filter, check the brakes and rotate the tires. It costs $189 and takes about 90 minutes. You're welcome to wait here.
->
-> Tell me which day suits you and I'll write back with a time.
->
-> **[Ask for a day]**
->
-> If you've sold the car or had it serviced somewhere else, reply and let me know. I'll correct our records so you don't get this reminder again.
->
-> Sanjay
-> Service desk, Tamarack Auto
+:::copy Service is due
+**Subject:** Your wagon is due for service around May 12
 
-Keep the last paragraph in your version. Cars change hands while email addresses stay the same, so a year of replies to that line will clean up your service list at no cost. The first replies in April already include one:
+Hi Marcus,
 
-:::board
-title: Replies to April's service reminders
-columns: Customer | Their reply | What Sanjay does
-Marcus Bell | Any Tuesday morning | +Offers May 11
-Ruth Okafor | We sold it in March | -Corrects the record
-Leon Vasquez | How long will it take? | ~Answers today
+It's nearly a year since you picked up your wagon, so it's ready for its first service.
+
+We'll change the oil and filter, check the brakes and rotate the tires. It costs $189 and takes about 90 minutes. You're welcome to wait here.
+
+Tell me which day suits you and I'll write back with a time: [link]
+
+If you've sold the car or had it serviced somewhere else, reply and let me know. I'll correct our records so you don't get this again.
+
+Sanjay
+Service desk, Tamarack Auto
 :::
+
+Name the car every time. Plenty of couples share one email address and own two cars, and you'd like the right one to turn up.
+
+And keep the last paragraph. Cars get sold while email addresses stay the same, so a year of replies to that one sentence will clean up your service list for free.
+
+This is also the email that pays for the others. Say you send 350 reminders in a month and only 40 people book. At $189 each, that's $7,560 for the workshop.
 
 ### 6. Winter battery check email
 
-**When it goes out:** the day the forecast says frost.
+**When:** the day the forecast says frost.
 
-Timing does the work here. "Will your battery start on Thursday?" is worth opening on a Tuesday when a freeze is on the way, and worth very little in July.
+"Will your battery start on Thursday?" is a very good subject line on a Tuesday with a freeze coming. In July it's a strange thing to ask a person.
 
-Write the email in September and keep it as a draft. Offer a free battery check, say how long it takes, and send it to everyone who lives close enough to drive in.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to draft your service reminder and battery check in one sitting, ready for you to approve.
-
-## Emails to send before the next purchase
-
-These two emails reach people when they're about to need a car again. One follows a date in a contract, and the other follows something the customer told you they want.
+Write it in September, keep it as a draft, and wait. Offer a free check, say how long it takes, and send it to people who live close enough to drive in. Then make sure somebody is watching the weather, since your email tool isn't.
 
 ### 7. Lease ending email
 
-**When it goes out:** six months, three months and six weeks before the date.
+**When:** six months, three months and six weeks before the date.
 
-Start early. A customer who has six months can compare every option, and a customer with two weeks usually takes the easiest one, which may be another dealer. Dana's lease ends on September 18, so her three emails fall on these days:
+A customer with six months left can compare everything. A customer with two weeks left takes whatever is easiest, and that might be the dealer across the road. Dana's lease ends on September 18, so here are her dates:
 
 :::steps
 title: Dana's three lease emails
-cal | March 18 | The four options, and a mileage check
+cal | March 18 | Her four options, and a mileage check
 search | June 18 | An offer to look the car over
 list | August 7 | What to bring on the day
 flag | September 18 | The lease ends
 :::
 
-The first email lists her choices and asks for nothing more than an early preference:
+The first one gives her the choices and asks for almost nothing:
 
-> **Subject:** Your lease ends on September 18
-> **Preview:** Nothing to decide yet. Here are your four options.
->
-> Hi Dana,
->
-> The lease on your silver SUV ends on September 18. That's six months away, so there's nothing to sign today. I'm writing now so you have time to choose.
->
-> 1. **Hand it back.** I'll go over the car with you first, so any charges for wear don't come as a surprise.
-> 2. **Buy it.** The price should be in your contract, and I can look it up for you.
-> 3. **Lease something new.** Tell me what you'd change about this car and we'll start from there.
-> 4. **Stay a little longer.** Some leasing companies allow an extension. I would have to ask.
->
-> One thing is worth doing this week. Compare your mileage with the limit in your contract. If you're over, there's still time to plan for it.
->
-> **[Tell me which option you prefer]**
->
-> Joel
-> Tamarack Auto
+:::copy Six months before the lease ends
+**Subject:** Your lease ends on September 18
 
-The other two are shorter and more practical:
+Hi Dana,
 
-| When | What the email says |
-|---|---|
-| 3 months before | "Shall we look it over together?" Offer a free check for scratches and tire wear |
-| 6 weeks before | What to bring on the day: both keys, the charging cable and the service records |
+The lease on your silver SUV ends on September 18. That's six months away, so there's nothing to sign today. I'm writing now so you have time to choose.
+
+1. **Hand it back.** I'll go over the car with you first, so charges for wear don't come as a surprise.
+2. **Buy it.** The price should be in your contract, and I can look it up for you.
+3. **Lease something new.** Tell me what you'd change about this one and we'll start there.
+4. **Stay a little longer.** Some leasing companies allow an extension. I'd have to ask.
+
+One thing is worth doing this week: compare your mileage with the limit in your contract. If you're over, there's still time to plan for it.
+
+Which one are you leaning toward? Just hit reply.
+
+Joel
+Tamarack Auto
+:::
+
+Yes, "hand it back" is first. It's what she's thinking about anyway, and a dealer who says it out loud is one she'll believe about the other three.
+
+The June email offers a look at the scratches and the tires. The August one is a list: both keys, the charging cable, the service records. The second key is always somewhere, and six weeks is about how long it takes to find it.
 
 ### 8. New arrival email
 
-**When it goes out:** when you take in a car that people have asked for.
+**When:** you take in a car that people have been waiting for.
 
-Put a small form on your sold-out pages with two questions: what are you looking for, and what's your limit? The answers become a list of people who have told you what they'd buy. When a seven-seater arrives, Lena checks that list first:
+A sold-out page is usually a dead end. Put two questions on it instead: what are you looking for, and what's your limit? Each answer is a person telling you exactly what they'd buy, which doesn't happen often in this business.
 
-:::board
-title: Who asked for a seven-seater?
-columns: Name | Limit | Send it?
-Colette Brun | $30,000 | +Send
-Amir Haddad | $32,000 | +Send
-Joy Lindqvist | $22,000 | -Too far over
-pop: users | 11 people match | They all hear at the same time
+:::copy The car they asked for
+**Subject:** A seven-seater under $30,000, as of this morning
+
+Hi Colette,
+
+In January you asked us to look out for a seven-seater under $30,000. One came in today: a 2022 model, dark green, 31,000 miles, one owner.
+
+It hasn't been cleaned yet, and it won't be on the website until Thursday. If you'd like to see it first, come in tomorrow. The photos are here: [link]
+
+Eleven people asked for a car like this, and I'm writing to all of you at the same time to keep it fair.
+
+Lena
 :::
 
-Then she writes to all 11 matches at once:
+I'd keep the bit about it not being cleaned. It proves that this isn't an ad. Lena has to press Send herself, because no email tool can see what just rolled onto your lot.
 
-> **Subject:** A seven-seater under $30,000, as of this morning
->
-> Hi Colette,
->
-> In January you asked us to look out for a seven-seater under $30,000. One came in today: a 2022 model, dark green, 31,000 miles, one owner.
->
-> It hasn't been cleaned yet, and it won't be on the website until Thursday. If you'd like to see it first, come in tomorrow.
->
-> **[See the photos]**
->
-> Eleven people asked for a car like this, and I'm writing to all of you at the same time to keep it fair.
->
-> Lena
+## When to send each dealership email
 
-A person has to press Send on this one, because an email tool can't see what arrives on your lot.
+Print this one. The last column matters most, because it tells you which emails need somebody to remember them.
 
-## When to send each email
-
-This is the full schedule for one customer, from the first form to the next car. The last column shows who or what has to start each email:
-
-| When | They get | What starts it |
+| When | What they get | What starts it |
 |---|---|---|
 | Within a minute of the form | Test-drive reply (1) | The form |
 | Two days after the form | A short check-in | The form |
 | The day after the drive | A personal note (2) | The salesperson |
-| Day 2 and day 30 with the car | Settings, then "Is anything rattling?" (4) | Being added to the new owners list |
+| Day 2 and day 30 with the car | Settings, then "is anything rattling?" (4) | Being added to the new owners list |
 | Three weeks before a service | Service due (5) | This month's service list |
 | First frost | Battery check (6) | You and the forecast |
 | Six months before a lease ends | The four options (7) | This month's lease list |
-| Three to five years in, if they own it | A price for their car (3) | A send in spring or fall |
+| Three to five years in | What's it worth? (3) | A send in spring or fall |
 
-New arrival emails (8) have no fixed place, because they depend on the car that comes in.
+New arrivals (8) aren't in there, because they depend on what turns up.
 
-## How many emails a car dealership sends in a month
+## Common car dealership email mistakes
 
-Count people and emails for each campaign, then add them up. This is a busy month at Tamarack Auto, which has 6,000 past customers and 25 leases ending every month:
+Every one of these comes from a list or a listing that's a few days old.
 
-| Campaign | People | Emails each | Sends |
-|---|---|---|---|
-| The monthly email | 6,000 | 1 | 6,000 |
-| Test-drive reply, check-in and follow-up | 90 | 3 | 270 |
-| The first month of ownership | 40 | 2 | 80 |
-| Service reminder, plus a nudge | 350 | 2 | 700 |
-| Lease endings | 25 | 3 | 75 |
-| **Total** | | | **7,125** |
+- **Selling to someone who just bought.** "Still looking for your perfect wagon?" arrives on Thursday. He collected it on Tuesday.
+- **Sending three replies to one form.** The carmaker's site sends one, your CRM sends one, and the new form sends one. To the customer it sounds like three dealerships sharing a building. Pick the best and switch off the others.
+- **Advertising a car that's sold.** Link to the live listing and write "as of this morning." Someone may drive an hour for it.
+- **Putting a monthly payment in the subject line.** Finance offers often need extra wording that won't fit up there. Whoever checks your ads should read those emails too.
 
-The lease row counts three groups of 25, because one group is at each stage. The monthly email is the largest part by far. Trade-in, battery check and new arrival emails take its place for the people who get them, so nobody receives all of them in the same month.
-
-[Claritia's Growth plan](/pricing) covers this total. It costs $49 a month for up to 10,000 emails, with no limit on contacts or teammates.
-
-## How Claritia helps with email marketing for car dealerships
-
-Claritia is our own product, an agentic marketing platform for forms, email, social posts and campaigns. For a dealership it can run the form, the emails and the [follow-up](/solutions/lead-follow-up).
-
-You describe what you want in a sentence: "When someone fills in the test-drive form, reply right away, tell Lena in Slack and check in after two days." Claritia drafts the steps and the wording, and an owner approves them before the first email goes out. Here is a workflow of that kind, built for a quote form. It alerts the sales team about some leads and emails the rest:
-
-![A Claritia workflow that starts with a form, then alerts sales for some leads and emails the rest](/assets/blog/ui/ui-forms-follow-up.webp)
-
-It also has limits that matter to a dealership:
-
-- **It isn't a dealer CRM.** It doesn't track deals, stock or commission. It can pass form answers to general CRMs such as [HubSpot](/integrations/hubspot) or [Pipedrive](/integrations/pipedrive). For a dealer system, ask your provider if it accepts leads by webhook, which is a way for one tool to hand data to another.
-- **It can't count back from a date.** Nothing starts by itself "six months before the lease ends." You upload that month's list, and the emails begin from there.
-- **It doesn't book appointments.** The form collects a preferred day, and your team confirms it.
-- **Text messages need your own Twilio account,** along with permission from the person you're texting.
-
-Check one plan detail before you choose. Slack alerts and your own wording for form replies start on Growth. Form replies sent from your own domain start on Pro, at $149 a month. The emails you send to a whole list go from your domain on every plan.
-
-- **Strong fit:** dealerships that want faster form replies, service and lease reminders, and social posts from one tool.
-- **Look elsewhere if:** your dealer CRM already sends these emails well, or you need reminders that start from dates in your dealer system without a monthly upload.
-
-## Common car dealership email marketing mistakes
-
-These five mistakes come from lists and listings that are out of date, so each one can be fixed with a check before you send.
-
-### 1. Selling to someone who already bought
-
-Ask the sales desk for the week's buyers before each send, and leave them out. The same check catches anyone with an open complaint:
+The first one takes a single call to the sales desk before each send:
 
 :::board
 title: Check before Thursday's email
@@ -350,47 +261,68 @@ columns: Name | What happened | This send
 Marcus Bell | Bought the wagon on Tuesday | -Leave out
 Theo Marsh | Rear door still in repair | -Leave out
 Priya Nair | Test drive, still deciding | +Keep in
-pop: flag | Two names to remove | It takes one call to the sales desk
 :::
 
-### 2. Sending three replies to one form
+## How many emails does a dealership send in a month?
 
-The carmaker's site, your CRM and a new form may each send a reply. Three different messages make the dealership look disorganized. Choose one and switch off the others.
+Fewer than you'd guess from that long list, since most of these go to small groups. Here's a busy month at Tamarack Auto, with 6,000 past customers and 25 leases ending every month:
 
-### 3. Advertising a car that's sold
+| Campaign | People | Emails each | Total |
+|---|---|---|---|
+| The monthly email | 6,000 | 1 | 6,000 |
+| Test-drive reply, check-in and follow-up | 90 | 3 | 270 |
+| The first month of ownership | 40 | 2 | 80 |
+| Service reminder and one nudge | 350 | 2 | 700 |
+| Lease endings (three groups of 25) | 75 | 1 | 75 |
+| **All of it** | | | **7,125** |
 
-Link to the live listing and write "as of this morning." It saves someone an hour's drive to see a car that has gone.
+The monthly email is most of the bill, and the other 1,125 do most of the work. Trade-in, battery and new arrival emails take the monthly one's place for the people who get them, so nobody hears from you five times in a week.
 
-### 4. Putting a payment or rate in the subject line
+On [Claritia's Growth plan](/pricing), that fits in the 10,000 emails you get for $49 a month, with no limit on contacts or on how many of your team log in.
 
-Finance offers often need extra wording that won't fit in a subject line. Have whoever checks your ads read those emails first.
+## Set up your test drive emails in Claritia
 
-### 5. Not naming the car in each email
+Claritia is our product, so we'll be careful here too. You describe what you'd like: "When someone fills in the test-drive form, reply right away, tell Lena in Slack and check in after two days." It drafts the steps and the wording, and an owner approves them before the first one goes out. This one was built for a quote form, and yours would have the same bones:
 
-Couples often share an email address and own two cars. If the reminder doesn't say which one is due, they may bring in the wrong one.
+![A Claritia workflow that starts with a form, sends an email, posts big leads in Slack and checks in after two days](/assets/blog/ui/ui-forms-follow-up.webp)
+
+There's more on this kind of setup on our [lead follow-up page](/solutions/lead-follow-up). What it doesn't do:
+
+- **It isn't a dealer CRM.** No stock, no deals, no commission. On paid plans it can pass form answers to [HubSpot](/integrations/hubspot) or [Pipedrive](/integrations/pipedrive). For a dealer system, ask your provider whether it accepts leads by webhook, which is how one tool hands data to another.
+- **It can't count back from a date.** Nothing starts by itself "six months before the lease ends." You upload that month's list and it goes from there.
+- **It doesn't book appointments.** The form asks for a day, and Lena calls.
+- **Texts need your own Twilio account,** and the customer's permission.
+
+Check the plans before you decide, because two details matter to a dealership. Slack alerts and your own wording for form replies start on Growth. Form replies from your own domain start on Pro, at $149 a month. The emails you send to a whole list come from your domain on every plan.
+
+If your dealer CRM does all this already and does it well, you don't need us. You might just need to rewrite what it sends.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, with no card, and build a test-drive form that answers while people are still on the sofa.
+
+## Conclusion
+
+Tonight, after you've closed, get out your phone and ask your own dealership for a test drive. Use a name nobody at work will recognize.
+
+Then look at what comes back, and when. If it's fast and it names the car, you're doing better than two of the three at the top of this page, and the service reminder is your next job. If it says "Thank you for your inquiry", you know what to do on the next slow afternoon.
 
 ## FAQs about email marketing for car dealerships
 
-### How fast should a car dealership reply to a test drive request?
+### How fast should a dealership reply to a test drive request?
 
-Send an automatic reply within a minute, and call by the next morning you're open. The reply shows people they've been heard while they're still browsing. The call agrees a time.
+Automatically within a minute, and by phone the next morning you're open. The email tells people they've been heard while they're still browsing. The call sorts out the time.
 
 ### How often should a car dealership email past customers?
 
-Once a month suits most dealerships, plus reminders tied to the customer's own car. If you have nothing useful to say one month, skip it.
+Once a month, plus the reminders about their own car. If there's nothing useful to say in March, skip March. Nobody has ever complained about a missing dealership newsletter.
 
-### Can a car dealership email everyone who bought a car?
+### Can a dealership email everyone who bought a car?
 
-It depends on where they live and what they agreed to, so check your local rules first. For US customers, the FTC's [CAN-SPAM guide](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) asks for honest sender details and a postal address. Anyone who unsubscribes must be off your list within 10 business days.
+That depends on where they live and what they agreed to, so check your local rules. For customers in the US, the FTC's [CAN-SPAM guide](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) asks for honest sender details and a postal address, and anyone who unsubscribes has to be off your list within 10 business days.
 
 ### What emails should a used car dealership send?
 
-Skip the lease emails and focus on new arrivals. Used stock changes every week, so a list of people waiting for a certain kind of car is one of the best things you can build. If you're starting from scratch, our [small business email guide](/blog/email-marketing-for-small-business) covers the list and the sending address.
+Skip the leases and put your effort into new arrivals. Your stock changes every week, so a list of people waiting for a certain kind of car is about the best thing you can own. If you don't have a list yet, our [small business email guide](/blog/email-marketing-for-small-business) starts from the beginning.
 
-## Get started with Claritia
+### Do we need a separate email tool if we have a dealer CRM?
 
-Begin with the test-drive reply, because it reaches people who are ready to buy this week. This evening, around nine, open your own website on your phone and ask for a test drive. Note how long the answer takes and what it says.
-
-If the reply is slow or vague, fix that first. If it's already good, move to the service reminder, which brings in work every month.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, with no card, and have a better test-drive reply ready before Saturday.
+Only if yours is slow, or if every reply sounds like a machine. Test it first. You may already be paying for something that can do half of this list, in a settings page nobody has opened since the training day.

@@ -6,102 +6,96 @@ kind: email
 date: 2027-04-26
 ---
 
-A welcome email is the message someone gets right after they join your list, open an account or buy from you for the first time. It has two jobs: remind them what they signed up for, and give them one clear thing to do next.
+> **Subscription confirmed.** You have been added to the list "Newsletter_2023_NEW". If you did not request this, please ignore this message.
 
-You write it once and turn it on. From then on, every new subscriber gets a prompt, useful reply, whatever time they sign up.
+Thirty seconds before that arrived, somebody liked you enough to give you their email address. They typed it on a phone, with one thumb, and went back to fix the typo. They may never be this interested in you again, and they've been answered by what sounds like a parking meter.
 
-This guide gives you ten welcome emails to copy, each for a different kind of business, followed by a complete three-email series and the steps to automate it. The businesses are illustrative, and the wording is yours to use.
+If you can't remember writing your own welcome email, go and look at it, because it may well sound like this one.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to have a welcome email drafted in your own colors and tone this afternoon.
+It's an easy thing to fix, and you only have to do it once. Below are ten welcome emails you can copy, sorted by what the person did just before, and then a series of three for when one isn't enough. We made up the businesses. The wording is yours to take.
 
-## Key takeaways
+:::answer
+A good welcome email arrives within minutes, gives people what they signed up for in the first two lines, and suggests one thing to do next. Say how often you'll write, and sign it with a real name that people can reply to.
 
-- Send the first email within minutes, while people still remember your name and expect to hear from you.
-- Say how often you'll write. Unexpected emails are a common reason people unsubscribe.
-- Give one next step. Five links compete with each other, and many readers choose none.
-- Three emails suit most small teams: a greeting, something useful, then an offer.
-- Sign it with a person's name, and make sure replies reach someone.
-
-## Which welcome email example should you use?
-
-Choose by what the person did just before the email. That action tells you what they expect to find inside.
-
-| If someone just… | Start with |
-|---|---|
-| Asked for a discount code | 1, the candle shop |
-| Joined a newsletter | 2, the recipe newsletter |
-| Sent you a question through a form | 3, the chimney company |
-| Signed up for a class or a club | 4 or 9 |
-| Opened an account in your app | 5, the restaurant software |
-| Joined a cause | 6, the book charity |
-| Bought for the first time | 7, the pottery studio |
-| Downloaded a guide | 8, the sign maker |
-| Did any of these, and you need something today | 10, the short note |
-
-## 10 examples of welcome emails
-
-Your email tool fills in {first name}. Everything else should be true for your business, so replace the products, prices, dates and names. Specific details are what make these emails credible, so put your own in and avoid general phrases such as "great quality."
-
-### 1. Welcome email with a discount code
-
-**When to send it:** within a minute or two. The shopper may be on your site with a full cart, waiting for the code.
-
-> **Subject:** Your 10% off code, and where to start
-> **Preview:** Use HELLO10 on anything in the shop.
->
-> Hi {first name},
->
-> Thank you for joining Harbor Wick. Here is your code for 10% off: **HELLO10**. It works on everything in the shop until the end of next month.
->
-> If you're choosing your first candle, we suggest Driftwood. It has a light cedar and sea salt scent, and it's our best seller.
->
-> **[Shop candles]**
->
-> We pour in small batches and write every other week when a new one is ready.
->
-> Marit Olsen
-> Founder, Harbor Wick
-
-**Why it works:** a code alone leaves people facing a whole shop. One recommendation gives them a place to use it. The email also covers the five parts that any welcome needs:
-
-:::board
-title: Five parts of a welcome email
-columns: Part | Harbor Wick's version
-What they asked for | The 10% code, in the first two lines
-One suggestion | Driftwood, the best seller
-One button | Shop candles
-How often you'll write | Every other week
-A real sender | Marit, the founder
-pop: check | The code comes first | It's the reason they signed up
+- If you promised a code or a download, it goes at the top.
+- One button is enough.
+- Start with a single email. You can add a second and third later.
 :::
+
+## What goes in a welcome email?
+
+Five things, and most of them fit on one line:
+
+1. **What they came for.** The code, the guide, the date of the first class. Until they have it, they won't read anything else.
+2. **One suggestion.** "Start with this one" is a relief when you've just walked into a shop with sixty candles.
+3. **One button.** Give people five links and they'll plan to come back later and choose. They don't come back later.
+4. **How often you'll write.** "Every other Thursday" turns the next email into something they expected.
+5. **A person.** Someone called Marit, with an inbox that works.
+
+The history of your company isn't on the list. It's a good story, and it'll be a better one in about three weeks, when they know who you are.
+
+## 10 welcome email examples to copy
+
+Choose by what somebody did a minute ago, since that's what they're expecting to hear about:
+
+| They just… | Use |
+|---|---|
+| Asked for a discount code | 1 |
+| Joined your newsletter | 2 |
+| Sent you a question through a form | 3 |
+| Booked a first class or session | 4 or 9 |
+| Opened an account in your app | 5 |
+| Joined a cause | 6 |
+| Bought from you for the first time | 7 |
+| Downloaded a guide | 8 |
+| Did any of these, and you have ten minutes | 10 |
+
+Then swap in your own products, prices and names. The small details do the work here, so "our best seller, and it smells of cedar" should become something equally specific about you.
+
+### 1. Discount code welcome email
+
+:::copy The code, and where to use it
+**Subject:** Your 10% off code, and where to start
+
+Hi Nadia,
+
+Here's your code: **HELLO10**. It takes 10% off anything in the shop until the end of next month.
+
+If it's your first candle from us, I'd go for Driftwood. It smells of cedar and sea salt, it isn't too strong for a small room, and it's the one people reorder.
+
+[Shop candles]
+
+We pour in small batches, and I write every other week when a new one is ready.
+
+Marit
+Harbor Wick
+:::
+
+Send it within a minute or two. Nadia may be standing at your checkout with a full cart, refreshing her inbox, and every minute she waits is a minute to wonder if she needs a candle.
 
 ### 2. Newsletter welcome email
 
-**When to send it:** right away, with something to read now. The first regular issue may be days away, and by then a new subscriber may have forgotten your name.
+:::copy Something to read right now
+**Subject:** Welcome to The Sunday Pot (your first recipe is in here)
 
-> **Subject:** Welcome to The Sunday Pot
-> **Preview:** One recipe, every Sunday at 8 am. Here's one to start with.
->
-> Hi {first name},
->
-> Thank you for subscribing. Every Sunday at 8 am you'll get one recipe that feeds four people for under $15.
->
-> While you wait for the first one, try our most requested recipe. It's a lentil soup that takes 35 minutes and uses ingredients you may already have.
->
-> **[Get the lentil soup recipe]**
->
-> I have one question for you: is there anything you don't eat? Reply and tell me. I use the answers to plan future recipes.
->
-> Wen Li
-> Editor, The Sunday Pot
+Hi Vera,
 
-**Why it works:** the first paragraph gives the day, the time and the budget, so nobody is surprised on Sunday. The question invites a reply, and replies are a good sign to inbox providers.
+Every Sunday at 8 am you'll get one recipe that feeds four people for under $15.
+
+Sunday's a while away, so here's the one readers ask for most. It's a lentil soup, it takes 35 minutes, and you may have everything already.
+
+[Get the lentil soup]
+
+One question: is there anything you don't eat? Hit reply and tell me. I plan the next month around the answers.
+
+Wen
+:::
+
+If someone joins on a Monday and hears nothing until Sunday, you'll arrive as a stranger. The soup fixes that. The question at the end is there because people love telling you what they don't eat, and now Wen has a list of recipes to avoid.
 
 ### 3. Welcome email for a local service
 
-**When to send it:** as soon as the form comes in, day or night. People often contact several companies, and the one that answers first has an advantage.
-
-Gordon has a smoking fireplace and fills in this form at 9 pm, long after the office has closed:
+It's nine in the evening, the living room smells of smoke, and Gordon has found your website:
 
 :::form
 title: Ask us about your chimney
@@ -112,220 +106,174 @@ What's the problem? | *Smoke in the room* / Yearly sweep / Damage or leak
 button: Send my question
 :::
 
-The email uses his answer in the subject line and tells him what to do tonight:
+Your office is closed. This can go out anyway:
 
-> **Subject:** We received your message about the smoky fireplace
-> **Preview:** Ruth will call you by 5 pm tomorrow.
->
-> Hi {first name},
->
-> Thank you for contacting Copper & Flue. Ruth will call you by 5 pm tomorrow at the number you gave us.
->
-> Until then, please don't light the fireplace. Smoke coming back into the room can mean there is a blockage. If you can, send us a photo of the fireplace from the front so we bring the right equipment.
->
-> **[Send a photo]**
->
-> A standard sweep costs $140 and takes about an hour. If yours needs more work, we'll give you the price before we start.
->
-> Ruth Delgado
-> Copper & Flue
+:::copy A reply while you're closed
+**Subject:** We've got your message about the smoky fireplace
 
-**Why it works:** it answers the three questions people have after they press Send. Did it arrive? When will I hear from you? What will it cost?
+Hi Gordon,
+
+Ruth will call you by 5 pm tomorrow, on the number you gave us.
+
+Until then, please don't light it again. Smoke coming back into a room can mean there's a blockage. If you get a minute, send us a photo of the fireplace from the front, so we bring the right equipment.
+
+[Send a photo]
+
+A standard sweep is $140 and takes about an hour. If yours needs more than that, you'll have the price before we start.
+
+Ruth
+Copper & Flue
+:::
+
+Gordon has probably written to two other companies tonight. Yours is the one that told him when, how much, and what to do about the smoke. By the time the others open their inbox in the morning, he's already sent Ruth a photo.
 
 ### 4. Welcome email for a club
 
-**When to send it:** as soon as they book, with a short reminder the day before.
+:::copy First session
+**Subject:** Your first rowing session is on Saturday
 
-> **Subject:** Your first rowing session is on Saturday
-> **Preview:** Where to go, what to wear and who to ask for.
->
-> Hi {first name},
->
-> Welcome to Tideway Rowing Club. Your first session is on Saturday at 9 am. Come to the green boathouse and ask for Bea, who will be coaching you.
->
-> Wear stretchy clothes and shoes that can get damp. We have life jackets in every size. You'll spend the first 20 minutes on dry land learning the stroke.
->
-> New members often ask about falling in. It's rare, and the water at our dock is waist deep.
->
-> **[See the map and parking]**
->
-> Bea Lindqvist
-> Head Coach, Tideway Rowing Club
+Hi Priya,
 
-**Why it works:** it names the worries that beginners have and answers each one with a fact. A new member who knows where to go and who to look for has fewer reasons to stay home.
+You're in. Come to the green boathouse on Saturday at 9 am and ask for me.
 
-:::board
-title: What a new rower worries about
-columns: The worry | The line that answers it
-Where do I go? | The green boathouse, with a map
-Who do I ask for? | Bea, the coach
-What do I wear? | Stretchy clothes, shoes that can get damp
-What if I fall in? | It's rare, and the water is waist deep
-pop: chat | Ask your last ten members | Their worries are your list
+Wear something stretchy and shoes you don't mind getting damp. We have life jackets in every size. You'll spend the first 20 minutes on dry land, learning the stroke.
+
+Everyone wonders about falling in. It's rare, and the water by our dock is waist deep.
+
+[See the map and parking]
+
+Bea, head coach
+Tideway Rowing Club
 :::
+
+Beginners seldom ask their real questions, because the questions sound silly. They just don't turn up. So ask your last ten members what they were nervous about before their first day, and answer that. It'll be parking, clothes, and looking like an idiot.
 
 ### 5. App welcome email
 
-**When to send it:** the minute the account is created, while your app is still open in a tab.
+:::copy One useful result
+**Subject:** Cost your first dish in five minutes
 
-> **Subject:** Cost your first dish in five minutes
-> **Preview:** Three steps, starting with your best seller.
->
-> Hi {first name},
->
-> Your Larder Ledger account is ready. The fastest way to see what it does is to cost one dish, so start with your best seller.
->
-> 1. Add the ingredients. Rough amounts are fine.
-> 2. Enter what you paid for each one.
-> 3. Read the total at the bottom. That is what the plate costs you.
->
-> **[Cost my first dish]**
->
-> If the number surprises you, reply and tell me which dish it was. I ran a café for nine years, and I'm happy to suggest where to look first.
->
-> Noor Haddad
-> Founder, Larder Ledger
+Hi Femi,
 
-**Why it works:** it skips the tour of features and leads to one result the customer cares about. Femi follows the three steps for his chicken wrap, and this is what he sees:
+Your Larder Ledger account is ready. The quickest way to see what it's good for is to cost one dish, so take your best seller.
 
-:::board
-title: What a chicken wrap costs to make
-columns: Ingredient | Cost per plate
-Chicken | $1.90
-Tortilla | $0.45
-Salad and sauce | $0.65
-Total | $3.00
-pop: spark | His first useful number | He reaches it in five minutes
+1. Add the ingredients. Rough amounts are fine.
+2. Enter what you paid for each one.
+3. Look at the total. That's what the plate costs you.
+
+[Cost my first dish]
+
+If the number gives you a fright, reply and tell me which dish it was. I ran a café for nine years, and I can usually guess where the money's going.
+
+Noor
+Larder Ledger
 :::
 
-To write your own version, find the first result that makes a new customer glad they signed up. Send them straight to it.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to turn your first result into a welcome email, with the button and the steps already written.
+Nobody has ever opened an account because they wanted a tour of the features. Femi wants to know whether his chicken wrap makes money. Work out what the equivalent is in your app, the first thing that makes someone say "huh", and send people straight there.
 
 ### 6. Nonprofit welcome email
 
-**When to send it:** within the hour, and well before you ask for a donation.
+:::copy One child, one book
+**Subject:** Where one of our books went last month
 
-> **Subject:** Welcome to Second Shelf
-> **Preview:** How one donated book reached a three-year-old.
->
-> Hi {first name},
->
-> Thank you for joining Second Shelf. We collect children's books that families no longer need and give them to children who have none at home.
->
-> Last month, a picture book about a digger went to a three-year-old named Milo. His mother told us he asks for it every night.
->
-> I'll write once a month with one story and one way to help. Sometimes that means a donation. More often it means a Saturday morning, or a box of books you no longer need.
->
-> **[See what we need this month]**
->
-> Asha Raman
-> Director, Second Shelf
+Hi Hannah,
 
-**Why it works:** one child and one book are easier to care about than a total. If you use this structure, tell a true story and ask the family's permission first.
+Thanks for joining Second Shelf. We collect children's books that families have finished with, and give them to children who don't have any at home.
 
-### 7. Welcome email for a first-time customer
+Last month a picture book about a digger went to Milo, who's three. His mother says he asks for it every night. We've apologized to her.
 
-**When to send it:** about an hour after the order. Your store's receipt has already covered the payment details.
+I'll write once a month, with one story and one way to help. Sometimes that'll be money. More often it's a Saturday morning, or the box of books in your hallway.
 
-> **Subject:** Your first order ships on Thursday
-> **Preview:** How to prepare your pots before you plant.
->
-> Hi {first name},
->
-> Thank you for your first order from Moss & Kiln. We're packing both pots now, and they ship on Thursday.
->
-> When they arrive, soak them in water for ten minutes before you plant anything. Dry clay absorbs the water your plant needs, and soaking prevents that.
->
-> If a pot arrives broken, send me a photo and I'll replace it free of charge.
->
-> **[Read the planting guide]**
->
-> Lucia Ferro
-> Moss & Kiln
+[See what we need this month]
 
-**Why it works:** a first order takes some trust. This email says what happens next, removes the worry about breakages and teaches something useful, all before the package arrives. It also fills the gap between two emails that every store sends:
-
-:::steps
-title: Paul's first order from Moss & Kiln
-check | Receipt | At once, from the store
-mail | Welcome email | An hour later
-send | Shipping notice | Thursday, with tracking
-home | The pots arrive | He knows to soak them
+Asha
+Second Shelf
 :::
 
-### 8. Welcome email after a guide download
+It doesn't ask for a donation, and I'd hold off for at least one more email. She signed up a few minutes ago. If you borrow this shape, use a true story, and ask the family before you tell it.
 
-**When to send it:** immediately, with the download at the top.
+### 7. First order welcome email
 
-> **Subject:** Your shop sign checklist
-> **Preview:** Start with the question on page 2.
->
-> Hi {first name},
->
-> Here is the checklist for planning your shop sign.
->
-> **[Open the checklist]**
->
-> If you're short on time, go to page 2. It has a question to ask your landlord before you pay for a design, and skipping it is the most common reason projects start over.
->
-> Next week I'll send photos of three shopfronts at three budgets, with prices. After that, you'll hear from us once a month.
->
-> What kind of shop do you have? Reply and tell me, and I'll choose examples that match.
->
-> Martin Holt
-> Holt & Vane Signs
+:::copy After a first order
+**Subject:** Your pots ship on Thursday (soak them first)
 
-**Why it works:** the reader gets what they asked for in the first line, and the preview of next week's email means they'll expect it. The order of the parts matters:
+Hi Paul,
 
-:::compare
-left: The download is buried
-right: The download comes first
-Two paragraphs about the company | One line, then the button
-The link sits below the signature | "Open the checklist" on the first screen
-No mention of more emails | "Next week I'll send photos of three shopfronts"
+Both of your pots are on the packing table, and they leave on Thursday.
+
+When they arrive, give them ten minutes in a bucket of water before you plant anything. Dry clay drinks the water that your plant was hoping for.
+
+If one turns up broken, send me a photo and I'll replace it for free.
+
+[Read the planting guide]
+
+Lucia
+Moss & Kiln
 :::
 
-### 9. Welcome email for a new student
+Your store has already sent the receipt, so wait about an hour with this one. It lands in the odd little gap after paying, when people wonder if a clay pot can survive the mail. Answer that before they ask it.
 
-**When to send it:** on the day they enroll, with a short reminder the day before class.
+### 8. Guide download welcome email
 
-> **Subject:** Welcome to Spanish for Beginners
-> **Preview:** One thing to do before Monday at 7.
->
-> Hi {first name},
->
-> You're enrolled in Spanish for Beginners, Mondays at 7 pm. There are nine students in the group, and all of them are beginners.
->
-> Before Monday, please open the class link once to check your sound and camera. It takes about 30 seconds.
->
-> **[Test my class link]**
->
-> Here is your first word: "vale" means "okay," and you'll hear it all the time in Spain.
->
-> Why are you learning Spanish? Reply with a line or two. It helps me plan the lessons around what you need.
->
-> Tomás Rey
-> Nightjar Language School
+:::copy The download, then one tip
+**Subject:** Your shop sign checklist
 
-**Why it works:** the student learns something before the first lesson, and the one practical task prevents ten minutes of sound problems on Monday.
+Hi Dana,
 
-### 10. Short welcome email
+Here it is:
 
-**When to send it:** about an hour after they join, so it reads as a personal note.
+[Open the checklist]
 
-> **Subject:** A quick question about your sign-up
-> **Preview:** Your answer helps me decide what to write about.
->
-> Hi {first name},
->
-> I'm Grace, and I run Quill Street Stationery with my sister. Thank you for joining our list today.
->
-> What made you sign up? One line is plenty, and I read every reply.
->
-> Grace Quill
+If you only have two minutes, go to page 2. There's a question on it to ask your landlord before you pay anyone for a design. Skipping it is how people end up buying two signs.
 
-**Why it works:** there is no button, so replying is the only thing to do. Use it only if you'll read and answer what comes back. The answers are useful:
+Next week I'll send you three shopfronts at three budgets, with prices. After that it's once a month.
+
+What kind of shop is it? Tell me and I'll pick examples that look like yours.
+
+Martin
+Holt & Vane Signs
+:::
+
+The button comes before the first full sentence, which feels rude for about a second. But she asked for a checklist. Two paragraphs on how long you've been making signs would be the rude version.
+
+### 9. New student welcome email
+
+:::copy Before the first class
+**Subject:** Spanish on Monday at 7: one small thing to do first
+
+Hola Joel,
+
+You've got a place in Spanish for Beginners, Mondays at 7 pm. There are nine of you, and nobody speaks any Spanish yet.
+
+Before Monday, please open the class link once and check your sound and camera. It takes 30 seconds.
+
+[Test my class link]
+
+Your first word is "vale". It means "okay", and in Spain you'll hear it about four times a minute.
+
+Why are you learning? A line or two is plenty. I'll build the lessons around it.
+
+Tomás
+Nightjar Language School
+:::
+
+The link test saves the whole class from ten minutes of "can you hear me?" And Joel already knows a word, so he can tell someone at dinner.
+
+### 10. Short personal welcome email
+
+:::copy Short and personal
+**Subject:** Quick question about your sign-up
+
+Hi Simon,
+
+I'm Grace, and I run Quill Street Stationery with my sister. You joined our list today, so thank you.
+
+What made you sign up? One line is fine, and I read them all.
+
+Grace
+:::
+
+Hold this for an hour, so it reads like Grace noticed. There's no button, so the only thing Simon can do is answer:
 
 :::chat
 Simon: I'm looking for paper that doesn't bleed with a fountain pen.
@@ -333,51 +281,42 @@ You: We have two that work well. I'll send you a sample sheet of each. What's yo
 Simon: That's very kind. I'll reply with it now.
 :::
 
-If several people give Grace the same answer, it can become the subject of her next newsletter.
+When the fourth person mentions fountain pens, Grace knows what the next newsletter is about. Only send this if you'll write back, though. Asking somebody a question and then ignoring the answer is worse than "Subscription confirmed".
 
 ## Example of a 3-email welcome series
 
-One email greets a new subscriber. Three give them time to get to know you before you ask them to buy. This series is for Linden Bedding, an illustrative online shop that sells sheets and blankets, and it runs over five days:
+One email says hello. If people need a bit longer before they buy, because the thing costs $200 or they've never heard of you, add two more.
 
-| | When | Its job | Skip it if |
-|---|---|---|---|
-| Email 1 | Right away | A greeting and one easy question | Never |
-| Email 2 | 2 days later | Free, useful advice | Never |
-| Email 3 | 3 days after that | A first offer | They've already bought |
-
-Leah joins the list on a Monday, so this is what she receives:
+Our example is Linden Bedding, which sells sheets and blankets online. Leah joins on a Monday, and here's her week:
 
 :::week
 title: Leah's first week with Linden Bedding
 Mon | mail | How do you sleep? | She clicks one of three buttons
-Wed | page | How to keep sheets soft | Free advice
+Wed | page | Why sheets go rough | Free advice
 Sat | heart | Free shipping on her first set | Matched to her answer
 pop: users | Three emails in one week | Then two a month
 :::
 
-### 1. First welcome email
+### 1. Welcome and one easy question
 
-> **Subject:** Welcome to Linden. How do you sleep?
-> **Preview:** One click helps us suggest the right sheets.
->
-> Hi {first name},
->
-> Thank you for joining Linden Bedding. We make cotton sheets and wool blankets, and we'd like to recommend ones that suit you.
->
-> How do you usually sleep?
->
-> **[I get too warm]**
->
-> **[I get cold]**
->
-> **[It changes with the season]**
->
-> You'll hear from me twice more this week, once with advice on keeping sheets soft and once with an offer on your first order. After that, we write twice a month.
->
-> Owen Linden
-> Linden Bedding
+:::copy Welcome series, email 1 (right away)
+**Subject:** Welcome to Linden. How do you sleep?
 
-The three buttons do more than start a conversation. In many email tools, each click can add a tag to the contact, and the tag then decides what email 3 recommends:
+Hi Leah,
+
+We make cotton sheets and wool blankets, and which ones you'd like depends mostly on one thing. How do you sleep?
+
+[I get too warm]
+[I get cold]
+[It changes with the season]
+
+You'll hear from me twice more this week: once about keeping sheets soft, and once with something off your first order. After that it's twice a month.
+
+Owen
+Linden Bedding
+:::
+
+It takes one click, and people enjoy being asked. The click is useful for you, too. In many email tools it can put a tag on the contact, and that tag decides what email 3 recommends:
 
 :::board
 title: What each button changes
@@ -389,123 +328,108 @@ No click | No tag | The swatch pack
 pop: flow | Leah sleeps warm | So she gets the percale version
 :::
 
-### 2. Second welcome email
+### 2. Advice that costs nothing
 
-> **Subject:** Why sheets start to feel rough
-> **Preview:** The usual cause is easy to fix.
->
-> Hi {first name},
->
-> If your sheets feel rougher than they used to, the detergent is often the reason. Too much of it leaves a residue in the fabric.
->
-> Three changes help:
->
-> - Use half the detergent you normally would.
-> - Skip the fabric softener, which coats the cotton.
-> - Dry on low heat, and take the sheets out while they're slightly damp.
->
-> This works on any cotton sheets, including ones you bought somewhere else.
->
-> **[Read the full care guide]**
->
-> Owen Linden
-> Linden Bedding
+:::copy Welcome series, email 2 (two days later)
+**Subject:** Why your sheets went rough
 
-This email asks for nothing, and that is why it earns trust. For your own version, choose something you explain to customers every week.
+Hi Leah,
 
-### 3. Third welcome email
+It's usually the detergent. Too much of it stays in the fabric, and after a year you're sleeping on it.
 
-> **Subject:** Free shipping on your first order
-> **Preview:** Use FIRSTSET within the next ten days.
->
-> Hi {first name},
->
-> You told us you get too warm at night, so we recommend starting with our percale sheets. The weave is light and stays cool.
->
-> Use **FIRSTSET** at checkout and we'll cover the shipping on your first order. The code is valid for ten days.
->
-> **[Shop percale sheets]**
->
-> If you'd like to feel the fabric first, our swatch pack has six samples for $12.
->
-> There's no hurry. You'll hear from us again in two weeks, when the new season's colors arrive.
->
-> Owen Linden
-> Linden Bedding
+Three things help:
 
-The offer comes last, once the reader knows who you are. Free shipping also protects your prices better than a large discount would. Only the recommendation changes from one group to the next. Marcus chose "I get cold," so his version opens like this:
+- Use half of what you use now.
+- Skip the fabric softener. It coats the cotton.
+- Dry on low, and take the sheets out while they're still a little damp.
 
-:::email
-from: Owen at Linden Bedding
-subject: Free shipping on your first order
-Hi Marcus, you told us you get cold at night, so we recommend starting with our flannel sheets. The brushed cotton holds warmth.
-Use FIRSTSET at checkout and we'll cover the shipping on your first order.
-button: Shop flannel sheets
-pop: pen | Two sentences and a button changed | The offer is the same
+It works on any cotton sheets, including the ones you didn't buy from us.
+
+[Read the full care guide]
+
+Owen
 :::
 
-For subscribers who didn't click a button in email 1, remove the first paragraph and lead with the swatch pack.
+A company that sells sheets has just told her how to keep the old ones. That's why she'll open the next email. For yours, take the thing you explain to customers every single week and write it down once.
+
+### 3. The first offer
+
+:::copy Welcome series, email 3 (three days after that)
+**Subject:** Free shipping on your first set
+
+Hi Leah,
+
+You said you get too warm, so I'd start with our percale sheets. The weave is light, and they stay cool.
+
+Use **FIRSTSET** at checkout in the next ten days, and the shipping's on us.
+
+[Shop percale sheets]
+
+If you'd rather feel them first, there's a swatch pack with six samples for $12.
+
+And if now isn't the time, that's fine. The new colors arrive in two weeks and I'll show you then.
+
+Owen
+:::
+
+For someone who gets cold, change the first paragraph and the button to flannel. For someone who never clicked, start with the swatch pack. Everything else stays the same, so three versions are maybe ten minutes of extra work.
+
+I'd choose free shipping over 20% off for a first order. It takes away an annoyance and leaves your prices alone, and nobody learns to wait for the next sale.
 
 ## How to set up a welcome email automation
 
-You can do this in nearly any email tool. The button names differ, and the order is the same:
+It takes about the same five steps in any email tool, whatever the buttons are called:
 
-1. **Choose the trigger.** This is usually "joins a list" or "fills in a form." If you have several forms, start a different welcome from each one, because a quote request and a newsletter sign-up need different replies.
-2. **Add the first email with no delay.** Then add a two-day wait, email 2, a three-day wait and email 3.
-3. **Add a check before the offer.** Anyone who has already bought should skip it. A first-order code that arrives after the first order looks careless.
-4. **Test it on yourself.** Join with a personal address, read every email on your phone and press every button.
-5. **Review it every three months.** Codes expire and staff change, and the series keeps running either way.
+1. **Pick what starts it.** Usually that's "joins a list" or "fills in a form". If you have several forms, give each its own welcome. Gordon with the smoke and Vera with the soup need different emails.
+2. **Send the first email with no delay.** Then a two-day wait, email 2, a three-day wait, email 3.
+3. **Check for an order before the offer.** People who've bought should skip email 3.
+4. **Sign up yourself.** Use your personal address, read it on your phone, press everything.
+5. **Come back every three months.** Codes expire, and Bea goes on parental leave, and the email has no idea.
 
-The check in step 3 is the one people most often leave out. This is what it does for four people who joined Linden's list on the same Monday:
+Step 3 is the one that gets skipped. Say Dina joins on Monday and pays for her sheets, with shipping, on Tuesday. On Saturday you cheerfully email her about free shipping. She now has a reason to write to you, and it won't be to say thanks.
 
-:::board
-title: The check before email 3
-columns: Subscriber | Since joining | On Saturday
-Leah | No order | +Gets the offer
-Marcus | No order | +Gets the offer
-Dina | Ordered on Tuesday | #Skips it
-Joel | Unsubscribed | -No email
-pop: shield | Dina paid full shipping on Tuesday | An offer now would annoy her
-:::
+## Set up a welcome series with Claritia
 
-In [Claritia](/platform/email), our own agentic marketing platform, you can describe the whole series in one sentence: "When someone joins the Linden list, greet them, share care advice two days later and offer free shipping on day five." It drafts the emails and the steps, and waits for your approval before anything goes live.
+Claritia is our own product, and a welcome series is a good first thing to try in it. You describe the series in a sentence: "When someone joins the Linden list, greet them, send care advice two days later, and offer free shipping on day five." [It writes the emails](/platform/email) in your colors and tone, puts the waits in between, and holds everything until you approve it.
 
-A workflow can start from a form answer, a list, a link click, a Shopify order or a Stripe payment. This one starts from a first order:
+A workflow can start when someone joins a list, fills in a form or clicks a link. On the paid plans it can also start from a Shopify order or a Stripe payment, which is what you'd need for Lucia's email about the pots:
 
 ![A welcome workflow in Claritia, with a new customer at the top, a delay and three emails](/assets/blog/ui/ui-email-workflow.webp)
 
-Welcome emails count toward your monthly total. If 200 people join in a month and each one gets three emails, that is 600 of the 10,000 emails included with Growth at $49 a month.
+You pay for the emails you send. If 200 people join in a month and each gets three, that's 600 emails out of the 10,000 that come with Growth, at $49 a month. There's no free plan after the 30-day trial, so if a welcome email and a small newsletter are all you'll ever send, a tool with a lasting free plan is the better deal.
+
+Want to begin with a finished design? There's a welcome section in our [email templates](/email-templates), and if you don't have a sign-up form yet, there are [form templates](/templates) too.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to get your sign-up form and the welcome email behind it, ready for you to approve.
+
+## Conclusion
+
+Sign up for your own list today, with an address your email tool doesn't know. Then wait, and see what comes.
+
+If it's nothing, or the parking meter, take the example closest to your business, change the details, and switch on that one email. It'll greet everyone who joins from tonight on, including the ones who find you at two in the morning. After that you can start worrying about [what to put in the newsletter](/blog/newsletter-ideas).
 
 ## FAQs about welcome emails
 
 ### What should a welcome email say?
 
-Thank them, remind them what they'll get and how often, and offer one next step. If you promised a code or a download, put it near the top.
+Give them what they signed up for, tell them how often you'll write, and suggest one next step. A sentence of thanks is nice. A paragraph of it is a speech.
 
-### When should a welcome email be sent?
+### When should you send a welcome email?
 
-Within a few minutes of signing up. There are two exceptions. A personal note like example 10 reads more naturally after an hour, and a first-order email can follow the receipt.
+Within a few minutes, while your site is still open in another tab. The exceptions are a personal note like number 10, which reads better after an hour, and a first-order email, which should let the receipt go first.
 
-### How many emails should be in a welcome series?
+### How many emails should a welcome series have?
 
-Three suits most small businesses. Use up to five if there is a lot to learn, as with software, and one if you only send a monthly newsletter.
+Three is plenty for most small businesses. Software with a lot to learn might need five. If all you send is a monthly newsletter, one good email will do.
 
 ### Should you put a discount in a welcome email?
 
-Only if you promised one, or if you're willing to give it to everyone who joins. Free shipping, a guide or a good recommendation can work as well, and none of them teaches people to wait for a sale.
+If you promised one, yes, and right at the top. If you didn't, try a recommendation or some free advice first. Once everybody who joins gets a code, that's your price.
 
 ### Do welcome emails need an unsubscribe link?
 
-Yes, include one. Emails that promote your business need a way to opt out and a postal address under the US [CAN-SPAM rules](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business). It's good practice wherever your readers live.
+Put one in. In the US, the [CAN-SPAM rules](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) ask for a way to opt out and a postal address in any email that promotes your business, and a welcome email nearly always does.
 
-### What is a good subject line for a welcome email?
+### What's a good subject line for a welcome email?
 
-Name the useful thing inside. "Your 10% off code, and where to start" gives people a reason to open. A plain "Welcome to The Sunday Pot" also works, so don't let the subject line delay you.
-
-## Get started with Claritia
-
-Pick the example closest to your business, copy it into a blank document and change every detail that isn't true for you. Turn on that single email first, then add the second and third once it's running.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to see the same email designed in your brand, with the waits and steps already in place.
-
-If you'd like a finished design to start from, the [email template gallery](/email-templates) has a section for welcome emails. If you still need the sign-up form that starts the series, look through the [form templates](/templates). When the welcome is done, our [50 newsletter ideas](/blog/newsletter-ideas) will help you plan what comes next.
+Name the thing inside: "Your 10% off code, and where to start". If you can't think of one, "Welcome to The Sunday Pot" is perfectly good. Don't let the subject line hold up the email.

@@ -245,7 +245,7 @@ If it isn't, here are two that fit. We read MailerLite's prices on December 22, 
 | Price for 1,600 people | $33 | $49 |
 | Priced by | The size of your list | The emails you send |
 | Emails you can send | 10 times your list tier | 10,000 a month |
-| Social posts | No | Yes |
+| Social posts | Not mentioned on its pricing page | Yes |
 | Good for | Restaurants that only need email | One special that has to become several posts |
 
 Either one costs less than what a single better Tuesday brings in.
