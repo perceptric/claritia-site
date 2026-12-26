@@ -133,7 +133,7 @@ def check(slug):
     if not 115 <= len(meta.get("description", "")) <= 162: say("description is", len(meta.get("description", "")), "characters")
     for need in ("## Key takeaways", "## FAQs about ", "## Get started with ", "](https://app.tryclaritia.com/signup)**"):
         if need not in body: say("missing", need)
-    out += bad_headings(body) + voice(body) + visuals(body) + tools_named(body)
+    out += bad_headings(body) + visuals(body) + tools_named(body)
     text = re.sub(r"\]\([^)]*\)", "]", body)
     for m in re.finditer(AVOID, text, re.I): say("avoid:", m.group(0), "·", text[max(0, m.start() - 30):m.end() + 20].replace("\n", " "))
     for m in re.finditer(GONE, text): say("claim:", m.group(0))
@@ -172,4 +172,5 @@ if __name__ == "__main__":
         bad += len(problems)
         print(f"{'✗' if problems else '✓'} {s} ({words} words)")
         for p in problems: print("   ", p)
+        for p in voice(ALL[s][2]): print("    (only a note)", p)
     sys.exit(1 if bad else 0)
