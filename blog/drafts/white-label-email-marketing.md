@@ -1,66 +1,76 @@
 ---
 title: 7 White Label Email Marketing Tools for Agencies (2027)
-description: See what 7 white label email marketing tools let your agency rebrand, what they'd cost with six clients, and the questions to ask before you sign.
+description: Compare 7 white label email marketing tools by what your agency can rebrand and what 6 clients cost. Includes 4 questions to send to vendors before you sign.
 category: Email
 kind: campaign
 date: 2027-04-20
 ---
 
-Your client has forgotten their password. They click the link, and a minute later they get an email from a software company they've never heard of, asking them to reset something. So they call you. "Is this a scam?"
+White label email marketing means using an email tool made by another company under your agency's own name. Clients see your brand instead of the vendor's.
 
-It isn't. It's the tool you've been calling "our platform" since you signed them.
+Agencies look for this when a client starts to notice the software behind the service. A client clicks on "forgot password", for example, and receives an email from a company they've never heard of. They call the agency to ask if it's a scam. Nothing is wrong, but the agency has to explain that its platform belongs to someone else.
 
-White label email marketing is supposed to prevent that call. The software company's name comes off, and your agency's name goes on. How far that goes is another matter. In one tool it covers the whole app. In another it means that a single gray line disappears from the bottom of an email, and both of them will use the words "white label" with a straight face.
+The difficulty is that vendors use the term for different things. In one product, your logo appears on the whole app. In another, "white label" only means that the vendor's name is removed from the bottom of each email. An agency that chooses the wrong kind may pay for a feature its clients never see, or find that the vendor's name still appears where it matters.
 
-So before you look at a price, answer this: will your clients ever log in? If they will, you need your logo on the app, and very few tools offer that. If they won't, you need clean emails and forms, and you can stop paying for a login page nobody opens.
+This guide compares 7 tools by what you can rebrand and what they cost for 6 clients. It also lists the places where a vendor's name can still appear and gives you 4 questions to send before you sign.
 
-The details below are what each company says on its own pages. We read them on December 22, 2026, and didn't open accounts. Claritia is ours, and it isn't a full white label tool. It's second here, for the kind of agency that does the work and only needs the client to say yes. If your clients are going to log in, number one is the place to start.
+## Key takeaways
+
+- First decide whether your clients will log in. If they will, you need your logo on the app. If they won't, clean emails and forms are enough.
+- HighLevel is the only tool here with a public price for putting your logo on the app, from $297 a month plus usage.
+- Claritia isn't a white label tool. The emails and forms carry the client's brand, but the app shows our name. It suits agencies that do the work and only need the client to approve it.
+- Brevo, Mailjet and MailerSend remove their name from emails on plans from $18 to $35 a month.
+- "Private labeling" can mean several things, so ask each vendor what it covers.
 
 ## What is white label email marketing?
 
-White label email marketing means using an email tool that one company makes under another company's name. A vendor builds it, and your clients see you.
+In general, a white label product is made by one company and sold under the name of another. In email marketing, agencies use the phrase for 3 different arrangements, and it's worth deciding which one you mean before you talk to a vendor:
 
-People use the phrase for three things, and it saves an awkward sales call if you know which one you're after:
+- **A rebranded app:** clients log in and see your logo. Some agencies charge a monthly fee for access.
+- **Unbranded emails:** you use the tool under its real name, but nothing like "Sent with..." appears in the emails.
+- **Outsourced work:** another agency writes and sends the emails, and you present them to the client.
 
-- **The app is yours.** Clients log in and see your logo. Some agencies charge a monthly fee for it.
-- **The emails are clean.** You use the tool under its real name, but nothing like "Sent with..." shows up at the bottom.
-- **The work is yours.** Another agency writes and sends the emails, and you present them. That's a hiring question, and we cover it in [outsourcing email marketing](/blog/outsource-email-marketing).
+The right arrangement depends on who uses the software. If clients log in to check results or edit emails, they see the app, so the app needs your brand. If your team does all the work, clients never see the app. In that case, only the emails and forms that reach their customers have to be free of the vendor's name, and you can avoid paying for a rebranded login that nobody uses.
 
-This list is about the first two.
+This list covers the first 2 arrangements. The third is a hiring decision, and we explain it in our guide to [outsourcing email marketing](/blog/outsource-email-marketing).
 
 ## Why do agencies use white label email tools?
 
-- **You'd like to sell the software as well.** A client who pays you $99 a month for "your" platform is harder to lose than one who pays you for four emails.
-- **It raises fewer questions.** When another company's logo is on everything, sooner or later somebody looks up what that company charges.
-- **The client's readers shouldn't see anyone else.** A vet's reminder about a dog's vaccination is no place for a software ad.
+The reason that applies to every agency is the client's own image. When a veterinary clinic sends a vaccination reminder, the pet owner should see the clinic's name and nothing else. A line that advertises a software company makes the message look less professional, and it adds a link that takes readers away from the clinic.
 
-That last one matters to every agency. The first two depend on how you make your money. And there's a price for owning the app: once your name is on it, your phone rings when it breaks.
+Other reasons depend on how you earn your money. Some agencies want to sell software as well as services. A client who pays for four emails can compare your price with another agency's every month. If the same client also logs in to your platform, with their contacts and reports inside it, leaving takes more thought. That can give the agency a steadier income.
+
+A rebranded app also avoids questions about cost. If another company's logo is on everything, some clients will look up what that company charges and compare it with your invoice.
+
+There is a cost on your side, too. Once your name is on the app, clients expect you to support it. They will contact you when they can't log in or when a page doesn't load, even though another company runs the software. Consider whether your team has time for that before you decide that you need a full white label.
 
 ## The 7 best white label email marketing tools in 2027
 
-### Quick match
+These details come from each company's own pages, which we read on December 22, 2026. We didn't open accounts. Claritia is our product. It's second on this list because it isn't a full white label tool, so if your clients will log in, start with HighLevel.
+
+The first row in the table separates the tools for reselling from the rest. If it describes your agency, you can compare HighLevel with Campaign Monitor and skip most of the list. If it doesn't, choose by the way you work with clients:
 
 | Your situation | Start with |
 |---|---|
 | Clients log in, or you want to resell the software | HighLevel |
 | You do the work, and clients only approve it | Claritia |
-| You sell email only, and want to bill through the tool | Campaign Monitor |
-| Clients sell courses and have no money yet | Systeme.io |
-| Many small clients in one account | Mailjet |
-| Clients who should own their account | Brevo |
-| You build websites, and the sites send emails | MailerSend |
+| You only sell email and want to bill clients through the tool | Campaign Monitor |
+| Your clients sell courses and have a small budget | Systeme.io |
+| You manage many small clients in one account | Mailjet |
+| Each client should own their account | Brevo |
+| You build websites that send automatic emails | MailerSend |
 
 ### 1. HighLevel
 
-**Best for:** agencies that want to be a software company on the side
+**Best for:** agencies that want to sell software under their own brand
 
-[HighLevel](https://www.gohighlevel.com/pricing) is a CRM and marketing platform built for agencies, with email, texts, funnels and forms around the contact list. If your clients will log in, you can more or less stop reading after this one. It's the only one of the seven with a public price for putting your logo on the app.
+[HighLevel](https://www.gohighlevel.com/pricing) is a CRM and marketing platform built for agencies, with email, texts, funnels and forms around the contact list. It comes first because it answers the main white label question most clearly. It's the only one of the 7 with a public price for putting your logo on the app.
 
-Your logo on the desktop app starts with Unlimited, at $297 a month. With Founder, at $497, you can sell the whole thing as your own software and set your own price. A phone app under your name is another $497 a month, so perhaps wait until a client asks for one.
+How much you can rebrand depends on the plan. Your logo on the desktop app starts with Unlimited, at $297 a month. Founder, at $497, lets you sell the product as your own software and set the price. A phone app under your name costs another $497 a month, which doubles the price of Founder, so confirm that clients want one before you add it.
 
-There's a lot in it. Set aside several evenings before you show it to anybody who pays you. If all you send is a newsletter each month, this is a delivery truck for a birthday card.
+HighLevel has many features and takes time to learn. That matters more with a white label product, because clients will bring their questions to you. Set up your own account and learn it well before you show it to anyone. If you only send a monthly newsletter for each client, it includes far more than you need.
 
-And get one number in writing. Emails, texts and AI are charged by use, and the pricing page doesn't say what an email costs.
+Ask for the email rate in writing. Emails, texts and AI are charged by use, and the pricing page doesn't say what an email costs. You need that number to work out your own price.
 
 **Pros:**
 - Your name on the desktop app
@@ -82,15 +92,15 @@ And get one number in writing. Emails, texts and AI are charged by use, and the 
 
 ![Colors, a font, buttons and fields that Claritia picked up from a company's website](/assets/blog/ui/ui-forms-read-from-acme-com.webp)
 
-**Best for:** agencies whose clients buy the marketing and never ask what it's made with
+**Best for:** agencies whose clients buy the marketing and don't need to use the software
 
-[Claritia](/solutions/agencies) is an agentic marketing platform for email, social posts and forms, and it's our own product. You give it the client's website and it picks up the colors, the font and the way they talk. Then you type a line, such as "remind owners about spring vaccinations," and get an email, a few posts and a form that look like that client made them.
+[Claritia](/solutions/agencies) is an agentic marketing platform for email, social posts and forms, and it's our own product. It reads the client's website to learn their colors, font and tone. You then type a request, such as "remind owners about spring vaccinations", and it drafts an email, several posts and a form in the client's style.
 
-What the client's own customers see is clean. Campaign emails go out from the client's domain, and the Claritia badge comes off the forms on every paid plan.
+It suits agencies that do the work themselves and only need the client to approve it. What the client's customers receive carries the client's brand. Campaign emails are sent from the client's domain, and the Claritia badge is removed from forms on every paid plan.
 
-The app is where it stops. A client you invite will see our name at login, and our plan page doesn't list a way to put yours there or to run the app on your domain. Two smaller things cost more: thank-you emails after a form use the client's domain from Pro, at $149, and forms can live on the client's own address on Scale, at $399.
+The app itself isn't white label. Clients you invite will see our name when they log in, and our plan page doesn't list a way to replace it or to run the app on your domain. If you want to present the software as your own, choose HighLevel instead.
 
-Every client brand needs its own plan, too. That's easy to add to an invoice, and it gets expensive with a long client list.
+Two other options need a higher plan. Thank-you emails after a form use the client's domain from Pro, at $149, and forms can be hosted on the client's own address on Scale, at $399. Each client brand also needs its own plan. The cost is easy to add to an invoice, but it rises with every client.
 
 **Pros:**
 - Drafts start in the client's colors and voice
@@ -112,13 +122,13 @@ Every client brand needs its own plan, too. That's easy to add to an invoice, an
 
 [![Campaign Monitor's homepage, an email tool with features for agencies](/assets/blog/tools/campaign-monitor.webp)](https://www.campaignmonitor.com/)
 
-**Best for:** agencies that sell email and nothing but email
+**Best for:** agencies that only sell email marketing
 
-[Campaign Monitor](https://www.campaignmonitor.com/) is an email marketing tool with a set of features for agencies. Its page [lists private labeling](https://www.campaignmonitor.com/pricing/), templates you can share between clients, and client billing with your own markup. That last one is rarer than it should be. The client pays, your share is already in there, and you don't have to write an invoice for $11.
+[Campaign Monitor](https://www.campaignmonitor.com/) is an email marketing tool with a set of features for agencies. Its page [lists private labeling](https://www.campaignmonitor.com/pricing/), templates you can share between clients, and client billing with your own markup. The billing feature is useful if you want to resell email. The client pays through the tool with your margin already included, so you don't have to send a separate invoice for a small amount each month.
 
-On Premier you can lock parts of a design. The client can fix a date without moving the logo, and anyone who has let a client into a template will understand the appeal.
+It also helps when clients edit their own emails. On Premier, you can lock sections of a design. A client can then change a date without moving the logo or breaking the layout, and your team doesn't have to repair the template afterward.
 
-What we can't tell you is how much "private labeling" covers, or what an agency pays. Neither is on the page. Ask for both, and read our [Campaign Monitor alternatives](/blog/best-campaign-monitor-alternatives) while you wait for the reply.
+Two important details are missing from the page: what private labeling covers and what an agency pays. As explained above, the phrase could mean your logo on the app or only a clean footer, so ask for both answers before you compare it with HighLevel. Our guide to [Campaign Monitor alternatives](/blog/best-campaign-monitor-alternatives) lists other options if they don't suit you.
 
 **Pros:**
 - Clients can be billed through the tool
@@ -138,13 +148,13 @@ What we can't tell you is how much "private labeling" covers, or what an agency 
 
 [![Systeme.io's homepage, with funnels, email and courses](/assets/blog/tools/systeme-io.webp)](https://systeme.io/)
 
-**Best for:** clients who sell a course from their kitchen table
+**Best for:** agencies whose clients sell online courses
 
-[Systeme.io](https://systeme.io/) is an all-in-one tool for sales funnels, email, websites and courses. For an agency, two things on [its pricing page](https://systeme.io/pricing) jump out. You get unlimited sub-accounts on every plan, and unlimited emails. Both of those are on the free plan too.
+[Systeme.io](https://systeme.io/) is an all-in-one tool for sales funnels, email, websites and courses. [Its pricing page](https://systeme.io/pricing) lists unlimited sub-accounts and unlimited emails on every plan, including the free one. For an agency, that means each client can have a separate space without an extra charge, which none of the other tools here offers at that price.
 
-So why isn't it higher? Because we can't tell you what you'd be able to rebrand. There's a white label page in the site's menu, and the pricing page we read says nothing about what it changes or costs.
+We ranked it fourth because we couldn't confirm what you can rebrand. The site's menu includes a white label page, but the pricing page doesn't say what that option changes or costs.
 
-If you like the price, send them two questions. What does my client see when they log in? And do all my clients' contacts count toward one limit? With six small clients, the second answer decides which plan you need.
+Send them 2 questions before you decide. The first is what a client sees when they log in. The second is whether all your clients' contacts count toward one limit. That answer affects the price directly. With 6 small clients, the free plan's 2,000 contacts may be enough if each client has a separate allowance, but not if they all share one.
 
 **Pros:**
 - Unlimited sub-accounts and emails on every plan
@@ -166,13 +176,13 @@ If you like the price, send them two questions. What does my client see when the
 
 [![Mailjet's homepage](/assets/blog/tools/mailjet.webp)](https://www.mailjet.com/)
 
-**Best for:** a dozen small clients and one bill
+**Best for:** agencies with many small clients and one bill
 
-[Mailjet](https://www.mailjet.com/) is an email tool that charges by the email and lets you split one account into smaller ones. Premium has [up to 20 of these sub-accounts](https://www.mailjet.com/pricing/). It keeps the bakery's list away from the dentist's, which is the kind of mistake you only make once.
+[Mailjet](https://www.mailjet.com/) is an email tool that charges by the number of emails and lets you divide one account into smaller ones. Premium includes [up to 20 sub-accounts](https://www.mailjet.com/pricing/). Each client's list stays separate, so there's less risk of sending one client's email to another client's readers, and you still receive a single bill.
 
-The Mailjet logo is gone from the emails on Essential, one plan down. For an agency that does all the sending, that may be all the white label you need, and it costs $19.
+The Mailjet logo is removed from emails on Essential, at $19 a month. If your agency does all the sending and clients never log in, that may be all the white labeling you need. You only have to move up to Premium for the sub-accounts, or for automations and landing pages.
 
-We found nothing about putting your own logo on the login. If a client wants to see how an email did, plan on sending them a report.
+We found nothing about putting your own logo on the login page. If clients want to see their results, plan to send them a report instead of giving them access.
 
 **Pros:**
 - Up to 20 sub-accounts on Premium
@@ -192,13 +202,13 @@ We found nothing about putting your own logo on the login. If a client wants to 
 
 [![Brevo's homepage](/assets/blog/tools/brevo.webp)](https://www.brevo.com/)
 
-**Best for:** agencies that think about the goodbye before the hello
+**Best for:** agencies that want each client to own their account
 
-[Brevo](https://www.brevo.com/) is an email and text marketing tool, priced by the emails you send. On Standard the "Sent with Brevo" line goes away and automation comes in, [from $18 a month](https://www.brevo.com/pricing/). At that price each client can have an account of their own.
+[Brevo](https://www.brevo.com/) is an email and text marketing tool priced by the emails you send. Standard removes the "Sent with Brevo" line and adds automation, [from $18 a month](https://www.brevo.com/pricing/). At that price, each client can have a separate account in their own name.
 
-I like that setup more than it sounds. The client owns the list, the login and the history. If you part ways, there's nothing to untangle and nobody asks who owns the subscribers. It also makes you look like somebody with nothing to hide.
+That arrangement is the opposite of a rebranded app, and it has its own advantage. The client owns the contact list, the login and the sending history from the first day. If they leave your agency, there's nothing to transfer and no disagreement about who owns the subscribers. Some clients will see that as a reason to trust you.
 
-What you give up is the overview. Several accounts under one roof is an Enterprise feature, and that starts at $2,499. Below it, you log out and log in again, six times on a Monday. Our [Brevo pricing guide](/blog/brevo-pricing) shows what happens as clients send more.
+The disadvantage is that you can't manage all clients from one place. Several accounts under one organization is an Enterprise feature, which starts at $2,499 a month. On lower plans, you have to log in to each account separately. That is manageable with 6 clients and becomes slow with 20. Our [Brevo pricing guide](/blog/brevo-pricing) shows how the cost changes as clients send more emails.
 
 **Pros:**
 - Low price for a small client
@@ -220,11 +230,11 @@ What you give up is the overview. Several accounts under one roof is an Enterpri
 
 **Best for:** web agencies whose sites send booking notices and password resets
 
-[MailerSend](https://www.mailersend.com/) is a service for the emails a website or app sends by itself. If you build and look after sites, those messages are your problem anyway. Here you can send them for up to ten clients on one $35 plan, each from the client's own domain and without MailerSend's logo.
+[MailerSend](https://www.mailersend.com/) is a service for emails that a website or app sends automatically, such as booking confirmations and password resets. If you build and maintain client websites, you're usually responsible for those messages, and clients will call you if they don't arrive. On the $35 plan, you can send them for up to 10 clients. Each client uses their own domain, and MailerSend's logo doesn't appear.
 
-The company describes its $110 plan as one [for agencies and white-label resellers](https://www.mailersend.com/pricing). You get unlimited domains and users, within limits, and a longer history. We looked for what a reseller could put their own name on, and couldn't find it spelled out. Worth an email before you pay three times as much.
+The company describes its $110 plan as one [for agencies and white-label resellers](https://www.mailersend.com/pricing). It includes unlimited domains and users, within limits, and a longer activity history. We couldn't find what a reseller can put their own name on. The plan costs about 3 times as much as Starter, so ask before you upgrade for that reason.
 
-It isn't made for newsletters. We saw no marketing automations on the page, so you'd need something else for campaigns.
+MailerSend isn't designed for newsletters. The page doesn't list marketing automations, so you would need another tool for campaigns.
 
 **Pros:**
 - Ten client domains on Starter
@@ -242,23 +252,29 @@ It isn't made for newsletters. We saw no marketing automations on the page, so y
 
 ## White label email marketing comparison
 
-One example for all of them. Tess runs an agency that looks after six veterinary clinics (she's made up, and so are they). Each clinic has 1,500 pet owners on its list and sends two emails a month. That's 3,000 emails a clinic, and 18,000 in total.
+This comparison uses a sample agency with 6 veterinary clinics as clients. Each clinic has 1,500 pet owners on its list and sends 2 emails a month. That is 3,000 emails per clinic and 18,000 in total.
 
-| Tool | Your logo at login | Its name off the emails | Six clinics, a month |
+The table separates the 2 kinds of white labeling, because a tool can offer one without the other. The second column is about the app, and the third is about the emails:
+
+| Tool | Your logo at login | Vendor's name removed from emails | 6 clinics, per month |
 |---|---|---|---|
 | [HighLevel](https://www.gohighlevel.com/pricing) | Yes, from $297 | Not stated | $297, plus every email |
 | [Claritia](/pricing) | No | Form badge comes off. The plan page lists no email badge | $294, or $234 billed yearly |
 | [Campaign Monitor](https://www.campaignmonitor.com/pricing/) | "Private labeling," no details | Not stated | Ask for a quote |
-| [Systeme.io](https://systeme.io/pricing) | Not clear | Not stated | $47, if all six can share 10,000 contacts |
+| [Systeme.io](https://systeme.io/pricing) | Not clear | Not stated | $47, if all 6 can share 10,000 contacts |
 | [Mailjet](https://www.mailjet.com/pricing/) | Not stated | Yes, from $19 | Premium, above its first 15,000 emails |
-| [Brevo](https://www.brevo.com/pricing/) | Not stated | Yes, from $18 | $108 for six accounts |
+| [Brevo](https://www.brevo.com/pricing/) | Not stated | Yes, from $18 | $108 for 6 accounts |
 | [MailerSend](https://www.mailersend.com/pricing) | Not stated | Yes, from $35 | $35, for site emails only |
 
-"Not stated" means we couldn't find it on the page. The answer might be yes, so ask.
+"Not stated" means that we couldn't find the information on the page. The feature may exist, so ask the vendor.
 
-For Tess it's Brevo if the clinics only want those two emails. We're nearly three times the price, and that only makes sense if she's selling posts and forms with them. She'd still want Brevo to explain the 500 contacts first, since every clinic has three times that many.
+If the clinics only want 2 emails a month and never log in, Brevo is the best choice for this agency. It costs $108 for all 6, and the emails don't carry its name. Before choosing it, the agency should ask about the 500 contacts listed on the page, because each clinic has 3 times that number.
 
-Against HighLevel, it comes down to how many clients you have. One price stays flat and the other climbs:
+Claritia costs nearly 3 times as much as Brevo. That only makes sense if the agency also sells social posts and forms, because the same plan covers all 3. HighLevel costs about the same as Claritia at this size, so the choice between them depends on whether the clinics will use the software themselves.
+
+### HighLevel and Claritia as you add clients
+
+The 2 prices are almost equal with 6 clients, but they don't stay that way. HighLevel's Unlimited plan has the same base price for any number of clients, while Claritia's total rises by $49 with each one:
 
 :::chart
 title: Monthly cost as your client list grows, before HighLevel's charge for each email
@@ -269,80 +285,111 @@ series: HighLevel Unlimited | Claritia
 12 clients: 297 | 588
 :::
 
-You can also have each client pay for their own plan. We suggest that in our [email guide for agencies](/blog/email-marketing-for-agencies), because the bill and the account then belong to the client.
+With 3 clients, Claritia costs about half as much as Unlimited. HighLevel's $97 plan also covers 3 clients and is cheaper still, but it doesn't list any rebranding. With 12, Claritia costs about twice as much as Unlimited, although HighLevel's charge for each email reduces the difference. If you expect to grow quickly and want one bill, that favors HighLevel.
+
+You can also let each client pay for their own Claritia plan. Your costs then stay the same as you grow, and the bill and the account belong to the client. That is the setup we recommend in our [email guide for agencies](/blog/email-marketing-for-agencies).
 
 ### How many clients you need to resell HighLevel
 
-Say you take the $497 plan and charge each client $99 a month for access. Five clients bring in $495, and you've paid $2 for the privilege. The sixth takes you to $594, so you're $97 ahead, before the charges for emails and texts.
+Reselling software sounds like easy income, so it's worth calculating before you commit. Suppose you use the $497 Founder plan and charge each client $99 a month for access:
 
-It's a decent little business at 20 clients. At four it's a hobby that phones you. Count the hours you'll spend answering "where do I click?" before you decide on your $99.
+| Clients | Income | Left after the $497 plan |
+|---|---|---|
+| 4 | $396 | −$101 |
+| 5 | $495 | −$2 |
+| 6 | $594 | $97 |
+| 20 | $1,980 | $1,483 |
 
-## Where the vendor's name still shows up
+You need 6 clients to cover the plan, before the charges for emails and texts. With fewer than that, you pay for the right to resell.
 
-Even a good white label setup leaks, and a sales page won't bring it up. With a trial account open, go and look here:
+The table also leaves out your time. Each client who uses the app will have questions, and they'll ask you instead of HighLevel. If 6 clients take 2 hours of support in a month, the $97 that is left pays less than $50 an hour. Estimate those hours before you set your price, and charge more than $99 if the result is too low.
 
-| Where | Who sees it |
+## Where the vendor's name can still appear
+
+A white label plan may not cover every page and message. The logo in the app is the part that vendors show in a demo. The vendor's name can remain in places that nobody mentions, and you may only find out when a client asks about it.
+
+Check these places during a trial:
+
+| Where to look | Who sees it |
 |---|---|
 | The login page and its web address | Your client |
-| Password reset emails | Your client, in a panic |
+| Password reset emails | Your client |
 | Help articles and support replies | Your client |
 | The invoice | Your client, if they pay the vendor directly |
 | The email footer | Everyone on the client's list |
-| The address behind each link | Anyone who hovers over it |
-| The unsubscribe page | People who are already annoyed |
+| The address behind each link | Anyone who hovers over the link |
+| The unsubscribe page | People who leave the list |
 
-Then send this to every vendor you're considering. How they answer will also tell you a good deal about their support.
+The first 4 only matter if clients use the software. The last 3 matter to every agency, because the client's customers can see them.
 
-:::copy Four questions for a white label vendor
-**Subject:** Four questions about white label for our agency
+Password reset emails are the easiest to miss. The system sends them automatically, and you won't see one unless you request it. Create a test client, reset the password and look at the sender's name. That is the message most likely to make a client ask who the company is.
+
+### Questions to ask a white label vendor
+
+Pricing pages leave many of these points out, as the comparison above shows. Send the same questions to every vendor you're considering, so you can compare the answers. The replies also give you an idea of how fast and how clearly each company supports its customers:
+
+:::copy Email to a white label vendor
+**Subject:** 4 questions about white label for our agency
 
 Hello,
 
-We manage email for six clients and may move them to you. Before we book a demo, could you tell me:
+We manage email marketing for [6] clients and are considering your product. Before we book a demo, could you answer these questions?
 
 1. When a client logs in, whose logo and web address do they see?
 2. Which emails does your system send to our clients, and from what name?
 3. Does your name appear in the footer, the links or the unsubscribe page of the emails we send?
-4. What would six client accounts cost a month, with 18,000 emails in total?
+4. What would [6] client accounts cost per month, with [18,000] emails in total?
 
 A link to a help page is fine for any of these.
 
 Thank you,
-Tess
+[Your name]
+[Agency name]
 :::
 
 :::note Whose name goes on the email itself?
-Always the client's. White label is about the software, and the person reading should know who's really writing to them. In the US, the [FTC's guide](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) asks for an honest sender, a postal address and a way to unsubscribe. So it's the clinic's name, the clinic's address, and no sign of your agency.
+Always the client's. White label applies to the software, and readers should know which business is writing to them. In the US, the [FTC's guide](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) asks for an honest sender, a postal address and a way to unsubscribe. In this example, the email shows the clinic's name and address, not the agency's.
 :::
 
 ## How to choose a white label email tool
 
-Write your clients' names down the side of a page. Next to each one, write the date they last logged in to anything you manage for them.
+Base the decision on what your clients do now, not on what they might do. List your clients and write down when each one last logged in to a tool you manage for them.
 
-Tess did it in ten minutes. Four clinics had never logged in. One had, two years ago. One logs in most months, and that's because the practice manager likes a chart. She doesn't need a white label app. She needs clean emails, and one monthly report with a nice chart in it.
+In our sample agency, 4 of the 6 clinics have never logged in. One logged in 2 years ago, and one logs in most months to look at a chart. The agency might have paid $297 a month for a rebranded app that only one client opens. What it needs instead is clean emails and a clear monthly report with a chart in it.
 
-If most of your dates are recent, it goes the other way: start a HighLevel trial, send Campaign Monitor the four questions, and compare the answers. If most are blank, pick from the rest by what your clients buy from you, and spend the difference on better emails.
+Your own list will point to one of these options:
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** with one client's website address, and see if the first draft sounds like them. You have 30 days and don't need a card.
+- **Most clients logged in recently.** They see the app often, so your brand should be on it. Start a HighLevel trial, send Campaign Monitor the 4 questions, and compare the answers.
+- **Most clients have never logged in.** You need unbranded emails, not a rebranded app. Compare the other tools by the services you sell, and spend the difference on the work itself.
+- **You sell email, posts and forms together.** Claritia can draft all 3 in the client's style, as long as the client is fine with seeing our name in the app.
+- **You expect clients to take over later.** Choose a tool where they own the account, such as Brevo, so that they can continue without moving their contacts.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** with one client's website address, and check whether the first draft matches their brand. The first 30 days are free, and you don't have to enter a card.
+
+## Conclusion
+
+Choose a white label tool by who will use it. If clients log in or you want to resell software, HighLevel is the clearest option, because it's the only one here that publishes a price for it. If your agency does the work, focus on emails and forms that carry the client's brand, and compare Brevo, Mailjet and Claritia on price and services.
+
+Before you sign, test the login page, the password reset email and the unsubscribe page yourself. Those 3 places show how complete the white label really is.
 
 ## FAQs about white label email marketing
 
 ### What is the best white label email marketing platform?
 
-HighLevel, if clients will log in or you want to resell it. For email alone, ask Campaign Monitor for an agency quote. If nobody logs in, you probably don't need the full thing, and Brevo or Mailjet will do.
+HighLevel is the best choice if clients will log in or you want to resell the software. If you only sell email, ask Campaign Monitor for an agency quote. If nobody logs in, Brevo or Mailjet may be enough.
 
 ### Can I white label Mailchimp?
 
-We didn't see it offered on Mailchimp's pricing page. If you've promised a client your own logo at login, look at HighLevel.
+We didn't see a white label option on Mailchimp's pricing page. If you've promised clients your own logo at login, look at HighLevel.
 
 ### Does Claritia have a white label plan?
 
-No. Emails and forms carry your client's brand, and the app keeps ours. That's fine if you do the work and wrong if you sell the login.
+No. Emails and forms carry your client's brand, and the app keeps ours. That works if your agency does the marketing, but not if you want to sell access to the software.
 
 ### How many clients can I manage on one Claritia plan?
 
-One. Each client brand needs a workspace of its own, and a plan covers one workspace. Three clients come to $147 a month.
+One. A plan covers a single workspace, and every client brand needs its own. For 3 clients, the total is $147 a month.
 
 ### Are there white label tools for social media?
 
-[Sendible](https://www.sendible.com/pricing) sells white label as an add-on to its two largest plans, which start at $299 a month. The add-on's own price isn't on the page. It's for social posts, so you'd still need one of the tools above for email. For everything else an agency uses, from approvals to reports, see our list of [marketing software for agencies](/blog/marketing-software-for-agencies).
+[Sendible](https://www.sendible.com/pricing) sells white label as an add-on to its 2 largest plans, which start at $299 a month. The page doesn't show the add-on's price. It only covers social posts, so you would still need an email tool. Our list of [marketing software for agencies](/blog/marketing-software-for-agencies) also covers approvals and reports.
