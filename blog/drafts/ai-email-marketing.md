@@ -1,5 +1,5 @@
 ---
-title: AI Email Marketing: What Works and What to Check (2027)
+title: AI Email Marketing: Uses, Prompts and Tools (2027)
 description: See which email jobs AI does well, spot six mistakes in a real-looking AI draft, and run 12 quick checks before any AI email goes out to your customers.
 category: Email
 kind: email
@@ -12,7 +12,7 @@ That check is the heart of this guide. We'll start with an AI draft that looks f
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to get an email drafted in your brand that can't go out until you've approved it.
 
-## Main points
+## Key takeaways
 
 - Give AI the first draft, the subject line ideas and the shortening. Keep the facts, the promises and the final read.
 - AI tends to fill gaps with things that sound right, such as a customer count or a delivery promise. Those are the lines to check first.
@@ -20,7 +20,7 @@ That check is the heart of this guide. We'll start with an AI draft that looks f
 - The full check takes about ten minutes the first few times, and less once it's a habit.
 - Most email tools now include some AI, though it can sit on a higher plan. There's a table further down.
 
-## Can you spot the problems in this email?
+## What are common problems with AI marketing emails?
 
 Imagine Larkspur, a small flower shop. The owner asks a chat tool to "write an email about our peonies," and gets this:
 
@@ -66,7 +66,7 @@ None of these are strange. They're the kind of thing AI writes when nobody has t
 
 It's a little longer and far more useful, because every line now holds something true about this shop.
 
-## Which email jobs should you give to AI?
+## Which email marketing tasks can AI do?
 
 | Job | Hand it over? | Why |
 |---|---|---|
@@ -82,7 +82,7 @@ It's a little longer and far more useful, because every line now holds something
 
 A handy way to remember it: let AI decide how something is said, and keep deciding what is said.
 
-## 12 checks before an AI email goes out
+## How to check an AI email before you send it
 
 Save this table somewhere you'll see it. It works for any tool, and it catches human mistakes too.
 
@@ -109,7 +109,7 @@ Here's a trick that makes checks 1 to 5 faster. Paste the finished draft back to
 
 It can miss things, so treat this as a first pass and still do your own read.
 
-## How to write a prompt that needs less fixing
+## How to write an AI prompt for a marketing email
 
 Most disappointing drafts come from a short request. It's the same with people: brief a new colleague in six words and you'd get something generic back too. This takes two minutes to fill in.
 
@@ -128,7 +128,7 @@ The last paragraph does most of the work. Giving the AI permission to ask is wha
 
 If you want it to sound more like you, paste in two emails you wrote yourself and were happy with. Real examples teach it more than any list of adjectives.
 
-## Which email tools have AI built in?
+## Which email marketing tools have AI?
 
 You can use a chat tool such as ChatGPT or Claude and paste the result across. It's a fine way to begin. A tool with AI inside saves you the copying, and it already knows your list. These are the cheapest paid plans where each one lists AI writing, read on December 22, 2026.
 
@@ -143,7 +143,7 @@ You can use a chat tool such as ChatGPT or Claude and paste the result across. I
 
 Except for ActiveCampaign, those are month-to-month prices. If you're comparing AI tools beyond email, our roundup of [AI marketing tools](/blog/ai-marketing-tools) covers more ground.
 
-## How Claritia handles the risky parts
+## How does Claritia help with AI email marketing?
 
 [Claritia's AI](/platform/ai) can get things wrong too, as all AI does. Two parts of it make that easier to catch.
 
@@ -157,7 +157,7 @@ Except for ActiveCampaign, those are month-to-month prices. If you're comparing 
 
 You can also reach it from Claude or ChatGPT to write emails and look at how they did, though the sending itself stays in Claritia. And if a simple monthly newsletter from a chat tool is working for you, there's no need to change a thing.
 
-## How will you know if AI is helping?
+## How to measure AI email marketing
 
 Try it for a month and look at two things.
 
@@ -170,7 +170,7 @@ Try it for a month and look at two things.
 
 It's worth watching replies as well. If people stop writing back, the emails may have become correct and a bit bland, and that's a sign to put more of yourself in.
 
-## Questions
+## FAQs about AI email marketing
 
 ### How do I use AI for email marketing?
 
@@ -184,11 +184,11 @@ Some tools can be set up that way. We'd suggest one where a person approves each
 
 Inboxes mostly look at who's sending, how many people complain and how easy it is to unsubscribe. Dull or misleading emails earn complaints whoever writes them, so the check on honesty is your best protection.
 
-### Is it safe to put customer data into an AI tool?
+### Is it safe to put customer data into an AI email tool?
 
 Read the tool's data terms first, and share as little as you can. For a good draft, "people who bought twice last year" is all it needs. Names and addresses can stay where they are.
 
-### Can AI write in my brand's voice?
+### Can AI write emails in your brand voice?
 
 It gets close when it has real examples and a short list of words you never use. Expect to keep adjusting for the first few emails.
 
@@ -196,7 +196,7 @@ It gets close when it has real examples and a short list of words you never use.
 
 It depends on what you already have. If your current tool includes AI on your plan, start there. Klaviyo suits online stores, and Claritia fits small teams that want emails, posts and forms drafted together.
 
-## Get started
+## How do you get started with Claritia?
 
 Take the last email you sent and run the 12 checks on it. You'll learn the list on something harmless, and you may find one small thing to fix for next time.
 

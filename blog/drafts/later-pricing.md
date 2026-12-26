@@ -1,5 +1,5 @@
 ---
-title: Later Pricing 2027: Every Plan and Limit
+title: Later Pricing 2027: Plans, Limits and Costs
 description: Later costs $18.75 to $82.50 a month billed yearly in 2027. See what a social set covers, what three real team sizes would pay, and how to spend less.
 category: Social
 kind: price
@@ -15,7 +15,7 @@ Below you'll find each plan, the sums for three different teams, and the point w
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to plan posts and newsletters together, with five social accounts on the smallest plan.
 
-## Main points
+## Key takeaways
 
 - [Later](https://later.com/pricing/) sells three plans: Starter at $18.75, Growth at $37.50 and Scale at $82.50 a month, billed yearly.
 - A social set is one profile on each of eight networks. Two Instagram accounts need two sets, even if the rest of both sets stays empty.
@@ -43,7 +43,7 @@ Paying yearly takes 25% off. Working backward from that, month-to-month billing 
 
 [![Later's homepage, a scheduling tool for social media managers](/assets/blog/tools/later.webp)](https://later.com/)
 
-## What is a social set?
+## What is a social set in Later?
 
 Think of a set as one brand's shelf with eight slots: Instagram, TikTok, Pinterest, Facebook, YouTube, LinkedIn, Snapchat and Threads. Each slot holds one profile. You can leave slots empty, but you can't put a second Instagram account in an empty Pinterest slot.
 
@@ -60,7 +60,7 @@ note: Billed yearly. Eight sets is Scale plus two extra sets at $11.25. Worked o
 
 So before you compare plans, write your accounts down in rows, one row per brand or location. The number of rows is the number of sets you need.
 
-## What would your team pay?
+## How much does Later cost for a team?
 
 These three teams are made up, but the sums are real. All are billed yearly.
 
@@ -72,7 +72,7 @@ These three teams are made up, but the sums are real. All are billed yearly.
 
 That last case surprises people. Later suits brands that show up in many places far better than it suits a long line of single accounts.
 
-## When should you add sets, and when should you move up?
+## When should you add a social set or upgrade your Later plan?
 
 Growth lets you add as many sets as you like, so there's a crossover point worth knowing.
 
@@ -86,41 +86,55 @@ Growth lets you add as many sets as you like, so there's a crossover point worth
 
 At six sets the price is the same, and Scale also brings two more people, unlimited posts and an extra year of history. With four people on the team, the lines meet sooner: Growth with five sets and two added people is $78.75, only $3.75 less than Scale.
 
-## What's easy to miss on each plan
+## What are the limits of each Later plan?
 
-### Starter has a hard edge
+### 1. Starter plan limits
 
 If a helper joins you or you open a second Instagram account, Starter can't grow with you. The next step is Growth, which doubles the price. It's still a small bill, but it helps to see it coming.
 
-### Approvals and the inbox start on Growth
+### 2. Approvals and the social inbox
 
 An approval is a step where someone checks a post before it goes out. On Growth, reviewers can leave feedback without a Later login, which is handy when a client or a busy owner wants a look. The inbox for comments and messages begins there too.
 
-### AI credits are small on the lower plans
+### 3. AI credits
 
 Starter has five a month. If you want AI to help with most of your captions, five won't last the first week. Growth has 50, and another 100 cost $3.75 a month.
 
-### Check your networks first
+### 4. Posting to X (Twitter)
 
 No plan adds X, so if your customers are there, you'd need a second tool. On the other hand, Later covers Snapchat and Pinterest, which some schedulers leave out.
 
 ## How to pay less for Later
 
-1. **Count brands again.** People often buy a set for a profile they stopped using last spring. Each extra set you let go saves $135 a year.
-2. **Pay yearly once you're sure.** Use the 14-day trial first, then commit. The saving is worth three months.
-3. **Let outside reviewers stay outside.** Since they can comment without a login, you may not need to buy a seat for the person who only says yes or no.
-4. **Post a little less.** If you're near 30 posts on one profile, look at which ones did nothing. Our guide to the [best time to post on Instagram](/blog/best-time-to-post-on-instagram) can help fewer posts work harder.
-5. **Stop at Growth if you don't report to anyone.** Custom analytics, competitor comparison and brand mentions are the main reasons to choose Scale at a small size.
+### 1. Count your brands again
+
+People often buy a set for a profile they stopped using last spring. Each extra set you let go saves $135 a year.
+
+### 2. Pay yearly once you're sure
+
+Use the 14-day trial first, then commit. The saving is worth three months.
+
+### 3. Don't pay for outside reviewers
+
+Since they can comment without a login, you may not need to buy a seat for the person who only says yes or no.
+
+### 4. Post less often
+
+If you're near 30 posts on one profile, look at which ones did nothing. Our guide to the [best time to post on Instagram](/blog/best-time-to-post-on-instagram) can help fewer posts work harder.
+
+### 5. Stop at Growth if you don't report to anyone
+
+Custom analytics, competitor comparison and brand mentions are the main reasons to choose Scale at a small size.
 
 If you run a charity, ask about a discount. Later lists that question on its pricing page, though we couldn't see the answer.
 
-## Is Later worth the money?
+## Is Later worth it?
 
 For a visual brand, very often. It shows you how your feed will look, suggests good hours for Instagram, Facebook and TikTok, and gives you a link in bio page. A **link in bio** page is the small web page behind the one link on your profile. At $18.75 for a solo business, that's a fair deal.
 
 You may want to look elsewhere if you post to X, manage many single-network accounts, or have a big team. For those, our roundup of [Buffer alternatives](/blog/best-buffer-alternatives) covers tools that count in other ways.
 
-## How does Claritia compare on price?
+## Is Later cheaper than Claritia?
 
 Honestly, if scheduling is all you need, Later is cheaper at most sizes. [Claritia](/) is priced for the whole campaign, so its plans carry email and forms as well as social.
 
@@ -140,7 +154,7 @@ Claritia's Growth plan would be $39 for both jobs, at four emails a month to eve
 
 There's an important limit to weigh. Claritia publishes to LinkedIn, Instagram, X and Facebook, and that's the full list. If TikTok or Pinterest brings you customers, Later is the better home for your posts. You can see what's included on our [social page](/platform/social).
 
-## Questions
+## FAQs about Later pricing
 
 ### Is Later free?
 
@@ -158,15 +172,15 @@ Yes, on Growth and Scale, for $3.75 a month each when billed yearly. Starter is 
 
 X isn't in the list of supported profiles. What you do get is Snapchat, Threads, YouTube and TikTok, along with Facebook, Instagram, LinkedIn and Pinterest.
 
-### Is it cheaper to pay Later yearly?
+### Is it cheaper to pay for Later yearly?
 
 Yes, by 25%. The trade-off is that you pay for all twelve months at the start, so it's kinder to your budget to finish the trial first.
 
-### What happens if I reach the post limit?
+### What happens if you reach the Later post limit?
 
 Starter allows 30 posts per profile each month and Growth allows 180. If you expect to go past 30, plan for Growth, since Starter has no add-ons.
 
-## Get started
+## How do you get started with Claritia?
 
 Take a sheet of paper and give each brand or location its own row. Count the rows, then count the people who need a login. With those two numbers and the tables above, you'll have your Later price in under a minute.
 

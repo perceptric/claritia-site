@@ -14,7 +14,7 @@ It doesn't have to work like that. Typeform has its own HubSpot app that sends e
 
 Below: what the integration does, what you need on each side, how to connect it step by step, and how to fix the usual problems.
 
-## What should you know about the Typeform HubSpot integration?
+## Key takeaways
 
 - [Typeform](https://www.typeform.com/) has a native [HubSpot](https://www.hubspot.com/) integration, built by Typeform and certified by HubSpot.
 - It creates or updates HubSpot contacts, companies and deals from each response. You map each question to a HubSpot property.
@@ -60,7 +60,7 @@ On the HubSpot side, HubSpot's marketplace lists every feature of the Typeform a
 
 Watch the response cap most. Ten responses a month on Free will test the connection, but they won't run lead capture. Our [Typeform pricing guide](/blog/typeform-pricing) covers each plan.
 
-## Step 1: How to plan your Typeform and HubSpot fields
+## Step 1: Plan your Typeform and HubSpot fields
 
 Before you connect anything, write a short list with two columns: each question in your typeform, and the HubSpot property it should fill. Mark which record each one belongs to: contact, company or deal.
 
@@ -70,7 +70,7 @@ Then check HubSpot. Every property on your list should exist there, so create th
 
 *HubSpot's Properties settings, where you pick contact, company or deal properties and create the ones you're missing. Image: [HubSpot Knowledge Base](https://knowledge.hubspot.com/properties/create-and-edit-properties).*
 
-## Step 2: How to connect HubSpot to Typeform
+## Step 2: Connect HubSpot to Typeform
 
 1. Open your form in Typeform and go to the **Connect** panel.
 2. Find HubSpot and select **Connect**.
@@ -79,7 +79,7 @@ Then check HubSpot. Every property on your list should exist there, so create th
 
 You can also connect while you build. In the Create panel, select **+ Add content** and choose **Create with HubSpot**. Typeform checks that the right HubSpot account is connected, then maps each new question to a matching HubSpot field as you add it.
 
-## Step 3: How to map Typeform questions to HubSpot properties
+## Step 3: Map Typeform questions to HubSpot properties
 
 For each question, pick the HubSpot property it should fill from the **Map to** list. Work through contacts first, then companies and deals if you use them.
 
@@ -93,13 +93,13 @@ A few tips:
 
 *Dropdown and radio select are two of HubSpot's property field types, and each type takes a different kind of answer. Image: [HubSpot Knowledge Base](https://knowledge.hubspot.com/properties/property-field-types-in-hubspot).*
 
-## Step 4: How to match Typeform answers to HubSpot records
+## Step 4: Match Typeform answers to HubSpot records
 
 For contacts, the email decides. For companies, the company domain name decides. For deals, choose a property, such as the deal name, that marks a deal as the same one.
 
 If you don't map an email for contacts, choose other properties to match on. Typeform has said that with no match properties, a new contact is created each time someone submits.
 
-## Step 5: How to test the Typeform HubSpot integration
+## Step 5: Test the Typeform HubSpot integration
 
 Finish and save the mapping. Then fill in your typeform with a test email and check HubSpot:
 

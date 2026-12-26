@@ -1,5 +1,5 @@
 ---
-title: Resend MCP: Setup and What It Can Send (2027)
+title: Resend MCP: How to Connect and Use It (2027)
 description: Connect Resend to Claude, Cursor or Claude Code, then find a missing email in five messages. Includes what it can send or delete, and how to stay in control.
 category: Integrations
 kind: integration
@@ -12,7 +12,7 @@ With Resend's MCP server connected, you can ask Claude or Cursor to check why an
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** if a marketer on your team needs the same kind of help with forms and newsletters.
 
-## Main points
+## Key takeaways
 
 - There are two versions. The hosted one signs you in through the browser. The local one runs on your computer with an API key.
 - In Claude, Resend is in the connector directory. In other apps you add the server address.
@@ -22,7 +22,7 @@ With Resend's MCP server connected, you can ask Claude or Cursor to check why an
 
 We read [Resend's MCP page](https://resend.com/docs/mcp-server) on December 22, 2026.
 
-## Hosted or local: which should you use?
+## Which Resend MCP server should you use, hosted or local?
 
 Start with hosted unless you have a reason not to. There's nothing to install and no key sitting in a file.
 
@@ -37,9 +37,9 @@ Start with hosted unless you have a reason not to. There's nothing to install an
 
 There's a middle case as well. If your AI tool runs on a server where no browser can open, you can use the hosted address and pass an API key along with it.
 
-## How to connect it
+## How to connect the Resend MCP
 
-### Claude on the web or desktop
+### 1. Claude
 
 The quickest way is the connector directory, where Resend connects in one click. That also installs Resend's **skills**, which are written instructions that teach Claude good email habits.
 
@@ -50,7 +50,7 @@ If you'd like the tools without the skills, add it by hand:
 3. Paste `https://mcp.resend.com/mcp`.
 4. Sign in to Resend in the window that opens, and approve the access.
 
-### Claude Code
+### 2. Claude Code
 
 For a machine without a browser, Resend gives this command. Replace the last part with your own key.
 
@@ -58,13 +58,13 @@ For a machine without a browser, Resend gives this command. Replace the last par
 
 An API key is as good as a password, so keep it out of screenshots and shared projects.
 
-### Cursor and other apps
+### 3. Cursor
 
 Resend's page has a tab for Cursor, Codex, Copilot, Gemini CLI, Zed, Warp and several more, each with its own steps. Copy from the tab for your app, because the format differs a little between them. Any app that supports remote MCP servers should be able to use the hosted address.
 
 [![Resend's homepage, an email service for developers](/assets/blog/tools/resend.webp)](https://resend.com/)
 
-### Your first message
+### 4. Check that the connection works
 
 Choose something that only looks:
 
@@ -72,7 +72,7 @@ Choose something that only looks:
 
 If you get your own domains back, the connection works.
 
-## What can it do in your account?
+## What can the Resend MCP do?
 
 Resend describes the server as access to its full platform. Here's how we'd sort its tools by risk.
 
@@ -89,7 +89,7 @@ Two of these deserve a second look.
 
 **Logs** include the full text of requests and answers. That's great for fixing bugs. It also means customer names and addresses may pass through your AI app, so check your company's rules on that.
 
-## A worked example: the booking email that never came
+## How to find a missing email with the Resend MCP
 
 Imagine you built a small app that books squash courts. It's on Resend's free plan. Dana writes in to say she paid for a court on Tuesday and never got a confirmation. Here's how you could work it out from the chat.
 
@@ -125,7 +125,7 @@ This is the message that turns one support ticket into 14 people you can help. C
 
 You've still got a cause to fix. You could move to a paid plan, which starts at $20 a month and has no daily limit, or teach your app to try again later. Our [Resend pricing guide](/blog/resend-pricing) has the numbers for each step.
 
-## Five habits that keep it safe
+## How to use the Resend MCP safely
 
 - **Begin with "read only" or "don't send."** It sets the tone of the chat, and it's quick to type.
 - **Name the exact address.** "Send it to me" leaves room for a guess. A full email address doesn't.
@@ -135,7 +135,7 @@ You've still got a cause to fix. You could move to a paid plan, which starts at 
 
 It also helps to treat incoming email with some suspicion. If you ask the chat to read your inbox, a stranger's message could contain text that tries to give it orders. Ask for a summary, and don't let it act on what a message says.
 
-## What does it cost to use?
+## How much does the Resend MCP cost?
 
 Resend's page doesn't list a charge for the MCP server. You pay for what you send, the same as always.
 
@@ -143,13 +143,13 @@ Resend's page doesn't list a charge for the MCP server. You pay for what you sen
 - Newsletters, which Resend calls broadcasts: free up to 1,000 contacts.
 - Each address in To, CC and BCC counts as one email, so a test sent to three teammates uses three.
 
-## How to remove access
+## How to remove Resend MCP access
 
 The page we read doesn't cover this, so here's the sensible route. If you signed in through the browser, open the connector list in your AI app and disconnect Resend there. If you used an API key, delete that key in Resend. Anything still using it will stop working, so give each tool its own key and you'll know what you're switching off.
 
 If you want to be sure an old connection is gone, ask Resend's support to confirm.
 
-## When a marketer needs this too
+## How do the Resend MCP and Claritia MCP compare?
 
 Resend is at its best with someone technical nearby. A marketer usually wants to ask for different things: a sign-up form, a newsletter, how last week's email did.
 
@@ -169,21 +169,21 @@ Resend is at its best with someone technical nearby. A marketer usually wants to
 
 The address is `https://app.tryclaritia.com/api/mcp`. Plans begin at $49 a month, so if all you send is receipts and sign-in codes, stay with Resend. It's a lovely fit for that.
 
-## Questions
+## FAQs about the Resend MCP
 
 ### Is the Resend MCP server free?
 
 We didn't see a charge for it. Emails you send through it use your plan's allowance.
 
-### Can it send marketing emails?
+### Can the Resend MCP send marketing emails?
 
 Yes. It can create, schedule and send broadcasts, and manage the contacts and segments they go to. Ask for the number of people first.
 
-### Do I need a verified domain?
+### Do I need a verified domain for the Resend MCP?
 
 The local version asks for one, and you'll want one in any case before you email customers. You can check yours by asking the chat to list your domains.
 
-### Can it receive and answer emails?
+### Can the Resend MCP receive and answer emails?
 
 Yes, if you use Resend's inboxes. It can read messages, search them, save drafts and send replies.
 
@@ -191,11 +191,11 @@ Yes, if you use Resend's inboxes. It can read messages, search them, save drafts
 
 They're sets of instructions that go with the tools, covering things such as landing in the inbox and checking webhooks. The one-click connector in Claude installs both.
 
-### Why does it keep asking for a sender address?
+### Why does the Resend MCP keep asking for a sender address?
 
 On the local version, that happens when no default is set. You can add one with the `--sender` option or the `SENDER_EMAIL_ADDRESS` setting.
 
-## Get started
+## How do you get started with Claritia?
 
 Connect the hosted server, then ask it the domain question from earlier. If something comes back unverified, you've found your first useful job, because emails from that domain may not be going out at all.
 

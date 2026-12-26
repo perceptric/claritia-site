@@ -12,7 +12,7 @@ The connecting part is short. What takes a little thought is deciding which of t
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** if you'd like HubSpot, your forms and your emails to share the same contact details.
 
-## Main points
+## Key takeaways
 
 - The path is **Settings**, then **Integrations**, then HubSpot, all inside Jotform's Form Builder.
 - Jotform's support team lists four things a submission can create: contacts, deals, tickets and companies.
@@ -20,7 +20,7 @@ The connecting part is short. What takes a little thought is deciding which of t
 - Jotform's pages don't say which plan the connection needs, so try it on the free Starter plan first.
 - Moving the lead is half the work. Someone, or something, still has to write back.
 
-## Decide what each form should create
+## What should a Jotform form create in HubSpot?
 
 Let's use a wedding venue, a converted barn that takes bookings two years ahead. It has four forms on its website, and each one means something different to the team.
 
@@ -35,7 +35,7 @@ If words like "deal" and "ticket" are new to you, here's the short version. A co
 
 It's tempting to tick every box so nothing gets missed. Try to hold back. When 200 brochure readers all have a deal, your forecast says you're about to sell 200 weddings, and nobody trusts the number again.
 
-## Get both sides ready
+## What do you need for the Jotform HubSpot integration?
 
 **In HubSpot,** create any fields you'll need. HubSpot calls them properties. For the barn that's the wedding date, the guest count and the couple's second name.
 
@@ -45,7 +45,7 @@ It's tempting to tick every box so nothing gets missed. Try to hold back. When 2
 
 Then check who has access. You'll need a HubSpot login that's allowed to connect other apps, and it helps to use one that will still exist if a colleague leaves.
 
-## Connect Jotform and HubSpot
+## How to connect Jotform to HubSpot
 
 We put these steps together from a [Jotform support answer](https://www.jotform.com/answers/27404491-integrating-form-to-hubspot) and [Jotform's announcement](https://www.jotform.com/blog/hubspot-integration/) of the integration, both read on December 22, 2026. The setup window may have changed since they were written, so use the names below as a guide.
 
@@ -58,7 +58,7 @@ We put these steps together from a [Jotform support answer](https://www.jotform.
 7. For the tour form, look for the option to create a new deal, then choose the settings you want for it.
 8. Save, then send a test submission.
 
-### A mapping you can copy
+### How to map Jotform questions to HubSpot fields
 
 | Jotform question | Goes to | HubSpot field |
 |---|---|---|
@@ -77,7 +77,7 @@ If a field you need isn't there, map the essentials and put the rest in one long
 
 [![Jotform home page](/assets/blog/tools/jotform.webp)](https://www.jotform.com/)
 
-## Duplicates: two kinds to watch
+## How to avoid duplicate HubSpot contacts from Jotform
 
 **Duplicate people.** Someone downloads the brochure in January and books a tour in March. You want one contact with both facts on it. The pages we read don't explain how Jotform matches people, so test it: submit your form twice with the same email and a different phone number. One contact with the newer number is what you're hoping for.
 
@@ -85,7 +85,7 @@ If a field you need isn't there, map the essentials and put the rest in one long
 
 You can't stop people from submitting twice. You can lower the odds by showing a clear thank-you page, and by having one person tidy the pipeline each Friday. For a venue with 60 tour requests a month, that's a ten-minute job.
 
-## What you'll pay
+## How much does the Jotform HubSpot integration cost?
 
 Neither of the Jotform pages names a plan for the HubSpot connection, and [Jotform's pricing page](https://www.jotform.com/pricing/) doesn't either. Here's what the plans cost, so you can see where 60 or 600 submissions a month would put you.
 
@@ -100,7 +100,7 @@ On the HubSpot side, the free tools cover two users. Its paid marketing plans ch
 
 You can put a [ceiling on marketing contacts](https://knowledge.hubspot.com/account/understand-marketing-contacts-billing) in your account, which is wise for anyone whose forms feed the CRM.
 
-## When leads don't show up
+## Why are Jotform leads not showing up in HubSpot?
 
 Start at the top and stop when you find it.
 
@@ -112,7 +112,7 @@ Start at the top and stop when you find it.
 
 That last step is slow, so save it for when the others come up clean.
 
-## The part after the lead arrives
+## How to follow up with Jotform leads in HubSpot
 
 A couple who asks for a tour on Sunday evening has probably written to a few other venues as well. If your reply waits for Tuesday, theirs may not. The connection puts the couple in HubSpot. It doesn't write to them.
 
@@ -132,7 +132,7 @@ The two also stay in step. When a rep fixes a phone number in HubSpot, it change
 
 Be aware of two limits. Claritia sends contacts to HubSpot, so if you need every submission to open a deal, Jotform's connection does something ours doesn't. And there's no tour booking calendar inside Claritia, so you'd link to the one you use. The [HubSpot integration page](/integrations/hubspot) lists what syncs.
 
-## Questions
+## FAQs about the Jotform HubSpot integration
 
 ### Does Jotform integrate with HubSpot?
 
@@ -154,11 +154,11 @@ We found nothing that says they will, so plan for new submissions only. If you n
 
 Create the property in HubSpot, then look for it while you're mapping. Early users reported a short list of fields, so confirm yours appears before you rely on it.
 
-### Is it better to use a HubSpot form instead?
+### Is it better to use HubSpot forms or Jotform with HubSpot?
 
 If you already pay for HubSpot and your forms are short, a HubSpot form saves you a connection. Our [guide to HubSpot forms](/blog/hubspot-forms) explains what they can do, and there are [other form tools for HubSpot](/blog/best-hubspot-forms-alternatives) too.
 
-## Get started
+## How do you get started with Claritia?
 
 Take your busiest form and decide which of the four records it should create. Connect that one, send two test submissions with the same email, and look at what HubSpot made of them. When you're happy, the other forms will go much faster.
 

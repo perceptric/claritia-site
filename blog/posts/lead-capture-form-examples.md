@@ -14,7 +14,7 @@ The fix is to match each form to the offer. Ask only what you need for the next 
 
 Below are 10 lead capture form examples, with the fields each one should ask, why each field is there, and a free template to start from.
 
-## What should you know about lead capture forms?
+## Key takeaways
 
 - A good lead capture form asks only what you need for the next step. A newsletter needs an email. A quote needs scope and timing.
 - High-intent forms, like demo requests, quotes and consultations, can ask more because the lead wants something specific.
@@ -246,12 +246,29 @@ The rule of thumb: the more the lead wants from you, the more you can ask. For t
 
 ## What are common lead capture form mistakes?
 
-- **The same form everywhere.** A newsletter box with eight fields, or a demo form with two.
-- **Asking for a phone number you won't call.** If you only email, don't ask.
-- **No hidden fields.** Leads arrive with no record of the ad or page that brought them.
-- **A dead end after submit.** A plain "Thanks" with no booking, file or clear reply time.
-- **Questions every lead must answer, even when they don't apply.** Use conditional logic to show them only when an earlier answer calls for it.
-- **No spam protection.** Bots fill in public forms, so block disposable emails and use a honeypot.
+### 1. Using the same form everywhere
+
+A newsletter box with eight fields, or a demo form with two.
+
+### 2. Asking for a phone number you won't call
+
+If you only email, don't ask.
+
+### 3. Leaving out hidden fields
+
+Leads arrive with no record of the ad or page that brought them.
+
+### 4. Leaving people with no next step
+
+A plain "Thanks" with no booking, file or clear reply time.
+
+### 5. Asking questions that don't apply
+
+Use conditional logic to show them only when an earlier answer calls for it.
+
+### 6. Leaving out spam protection
+
+Bots fill in public forms, so block disposable emails and use a honeypot.
 
 ## How does Claritia help with lead capture forms?
 

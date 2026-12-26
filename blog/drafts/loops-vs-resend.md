@@ -13,7 +13,7 @@ On price, the tipping point is about 1,000 subscribers. Below that, Resend usual
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** if your launches need posts and sign-up pages as well as emails.
 
-## Main points
+## Key takeaways
 
 - [Loops](https://loops.so/pricing) is $49 a month for up to 5,000 subscribed contacts, with every email included.
 - [Resend](https://resend.com/pricing) is $20 for 50,000 app emails, plus $40 if you have between 1,000 and 5,000 newsletter contacts.
@@ -23,7 +23,7 @@ On price, the tipping point is about 1,000 subscribers. Below that, Resend usual
 
 Prices were read on December 22, 2026. Both are month to month.
 
-## Find your price
+## How much do Loops and Resend cost?
 
 Choose the row for what your app sends and the column for your newsletter size. The grid assumes two newsletters a month.
 
@@ -38,7 +38,7 @@ The cheaper one is in bold. The differences are small in most boxes, between $9 
 
 Two details sit behind the numbers. The Loops price in the top-left box works because 2,000 app emails and 2,000 newsletters add up to exactly its free limit of 4,000. And Resend's $0 needs your app to stay under 100 emails on every single day.
 
-## How onboarding works in each
+## How do onboarding emails work in Loops and Resend?
 
 Say you make a scheduling app for dog walkers. A new user signs up on Monday. You'd like to welcome them, nudge them if they haven't added a dog by Wednesday, and stop nudging as soon as they do.
 
@@ -50,7 +50,7 @@ Say you make a scheduling app for dog walkers. A new user signs up on Monday. Yo
 
 If you plan to test and adjust onboarding every month, Loops is the better home for it. Goals and experiments are included on every plan, even Free.
 
-## How it feels to write an email
+## How do you create emails in Loops and Resend?
 
 Resend is happiest when emails are code. Developers can build them in React, keep them in the same place as the app and review changes like any other. There's a visual editor in the dashboard for templates and newsletters too.
 
@@ -60,7 +60,7 @@ Loops is happiest when emails are words. You set your colors and fonts once as a
 
 Neither is better in general. A good test is to think about the last three times someone wanted to change an email. If the request went to a developer and sat for a week, that's a point for Loops.
 
-## Where the free plans run out
+## What are the limits of the Loops and Resend free plans?
 
 | | Loops Free | Resend Free |
 |---|---|---|
@@ -73,7 +73,7 @@ Resend's daily limit resets at midnight UTC. A good launch day could reach it by
 
 If you're about to launch in public, it's worth paying for a month of whichever you choose. That's a small price for everyone being able to log in.
 
-## Things a developer will want to know
+## How do Loops and Resend compare for developers?
 
 - **History:** Resend keeps email data for 30 days on every plan. Loops doesn't give a number on its pricing page, so ask.
 - **Speed:** Loops sends up to 1,000 emails a second on paid plans. Resend allows ten requests a second, and one batch request can hold 100 emails.
@@ -85,7 +85,7 @@ If you're about to launch in public, it's worth paying for a month of whichever 
 
 For apps where each customer sends from their own domain, that last point alone makes Resend the one to pick.
 
-## Can you use them together?
+## Can you use Loops and Resend together?
 
 Yes, and it's a reasonable halfway step. If your sign-in codes already run through Resend and work well, leave them. Then use Loops for onboarding and product news. At a small size that could be $0 plus $49.
 
@@ -93,7 +93,7 @@ Use two subdomains, and send new sign-ups to both. The part to watch is unsubscr
 
 If you haven't written any code yet, start with one. You can always split later.
 
-## What about the rest of the launch?
+## Is Claritia an alternative to Loops and Resend?
 
 Loops and Resend both stop at the inbox. A new feature usually needs a bit more: a LinkedIn post, a page with a form for early access, a reminder the day before. In a small company, all of that lands on one person.
 
@@ -105,13 +105,13 @@ Loops and Resend both stop at the inbox. A new feature usually needs a bit more:
 
 It charges by the email, so on the grid above it would be $69 for 1,000 subscribers and 20,000 app emails, and $89 for 5,000 and 50,000. That's more than either rival. It also has less to offer for deep in-app behavior than Loops does. We'd suggest it when you're ready to stop paying for a social tool and a form tool, and gently suggest waiting until then.
 
-## Questions
+## FAQs about Loops vs Resend
 
 ### Is Loops better than Resend?
 
 For lifecycle email, such as onboarding and win-backs, yes for most teams. For sending from code, receiving mail and using many domains, Resend is stronger.
 
-### Does Loops charge for every user of my app?
+### Does Loops charge for every user of your app?
 
 It charges for the ones marked as subscribed. If every sign-up joins your newsletter, that's all of them, so think about when you ask people to subscribe.
 
@@ -119,7 +119,7 @@ It charges for the ones marked as subscribed. If every sign-up joins your newsle
 
 Yes. App emails are part of every plan and go out with one API call. On Free, they share the monthly total with your newsletters.
 
-### Which is cheaper for a new SaaS?
+### Which is cheaper for a new SaaS, Loops or Resend?
 
 Both can be free at the start. With under 1,000 subscribers and more than 4,000 emails a month, Resend is cheaper at $20.
 
@@ -127,11 +127,11 @@ Both can be free at the start. With under 1,000 subscribers and more than 4,000 
 
 The code change is small, and Loops publishes a migration skill for AI coding tools. Rebuilding React emails in its editor takes longer, so begin with the two or three you send most.
 
-### Do either of them do social posts or texts?
+### Can Loops or Resend send social posts or texts?
 
 We didn't find those on their pricing pages. You'd pair them with another tool.
 
-## Get started
+## How do you get started with Claritia?
 
 Write your onboarding series on paper first: five boxes, with what each email asks the person to do. If you can already picture who'll edit those boxes, you know which tool to open.
 

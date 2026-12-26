@@ -14,7 +14,7 @@ Weighted round robin fixes that. You give each person a weight, and they get tur
 
 This guide explains what weighted round robin means in networking and in sales, how it works, and how to set weights with simple worked examples.
 
-## Main points
+## Key takeaways
 
 - Weighted round robin is round robin where each person or server gets a weight, and turns are shared in proportion to those weights.
 - In networking, load balancers use it to send more requests to bigger servers. In sales, teams use it to send more leads to reps who can take them.
@@ -30,7 +30,7 @@ A member with weight 2 gets two turns for every one turn that a member with weig
 
 The idea is the same wherever it's used. Only the members change: servers in a network, or people on a team.
 
-### Weighted round robin in networking
+### 1. In networking
 
 Many people first meet the term in load balancing. A load balancer sits in front of several servers and passes each new request to one of them. With plain round robin, each server gets the next request in turn. That works when the servers are the same size.
 
@@ -40,7 +40,7 @@ Many load balancers, NGINX among them, use round robin by default and let you se
 
 Weighted round robin doesn't look at how busy each server is right now. If that matters, load balancers have other methods, such as least connections, which sends each request to the server with the fewest open connections.
 
-### Weighted round robin for sales teams
+### 2. In sales teams
 
 Sales teams use the same idea for leads and meetings. Each rep gets a weight, and new leads are shared in proportion to it. Common reasons to weight reps differently:
 
@@ -49,7 +49,7 @@ Sales teams use the same idea for leads and meetings. Each rep gets a weight, an
 - **Ramp-up.** A new hire starts low and moves up as they learn.
 - **Other work.** A rep who also manages the team takes fewer calls.
 
-## How weighted round robin works
+## How does weighted round robin work?
 
 Here's how a scheduling tool handles a weighted rotation when a new lead books:
 
@@ -62,9 +62,9 @@ Here's how a scheduling tool handles a weighted rotation when a new lead books:
 
 Step 5 is what keeps things fair. A tool that only follows a fixed order can let someone fall behind when they're busy. A tool that tracks shares gives them the next leads until they catch up.
 
-## Examples
+## What are examples of weighted round robin?
 
-### Example 1: two reps, weights 2 and 1
+### 1. Two sales reps
 
 Rep A has weight 2 and rep B has weight 1. The total is 3, so A's share is 2 in 3 and B's share is 1 in 3. If both are always free, the first six leads could go like this:
 
@@ -79,7 +79,7 @@ Rep A has weight 2 and rep B has weight 1. The total is 3, so A's share is 2 in 
 
 After 6 leads, A has 4 and B has 2. Over 30 leads, A gets about 20 and B gets about 10. The exact order can differ from tool to tool. The shares are what stay the same.
 
-### Example 2: three reps and a busy week
+### 2. Three sales reps
 
 Maya has weight 2, and Lena and Sam have weight 1 each. The total is 4. If the team books 40 meetings in a week, Maya's share is about 20, and Lena and Sam get about 10 each.
 
@@ -89,19 +89,19 @@ Now add a daily cap of 6 meetings for each person. On a busy Monday, Maya reache
 
 *A similar setup in Claritia: Maya has weight two, the others have weight one, and caps limit meetings per day and per week.*
 
-### Example 3: catching up after a busy slot
+### 3. Catching up after a busy slot
 
 Rep A has weight 2 and rep B has weight 1. After 6 leads, A should have 4 and B should have 2. But A was in meetings for two of the slots that leads picked, so B took them. Now A has 2 and B has 4.
 
 A tool that follows a fixed order would carry on as if nothing happened. A tool that tracks shares sees A is 2 behind, so the next leads A is free for go to A until the counts are back in line.
 
-### Example 4: ramping up a new hire
+### 4. A new sales rep
 
 A new rep joins a team of two senior reps who each have weight 3. In their first month, the new rep gets weight 1, so they take 1 in 7 leads. In the second month, raise it to 2, for 2 in 8. By month three, at weight 3, they take a full third.
 
 Some tools show weights as percentages instead. In [Cal.com](https://cal.com/), a host at 150% gets one and a half times the calls of a host at 100%. The math works the same way.
 
-## Weighted vs plain round robin
+## How do weighted round robin and plain round robin compare?
 
 | | Plain round robin | Weighted round robin |
 |---|---|---|
@@ -110,18 +110,35 @@ Some tools show weights as percentages instead. In [Cal.com](https://cal.com/), 
 | Setup | Add people to the team | Add people and set a weight for each |
 | Upkeep | Very little | Review weights as roles change |
 
-## Best practices
+## What are the best practices for weighted round robin?
 
-- **Base weights on capacity.** Use hours, experience and other duties. Keep the numbers small and simple, like 1, 2 and 3.
-- **Use caps with weights.** A weight sets the share. A daily or weekly cap sets a ceiling, so no one gets buried on a busy day.
-- **Use away days for time off.** Mark people as away instead of changing their weight. Their share comes back on its own when they return.
-- **Route first, then rotate.** A form can send enterprise leads to one team and small accounts to another, and each team can have its own weights.
-- **Check the counts each month.** If the split looks wrong, change the weights rather than moving meetings by hand.
-- **Explain the weights.** Reps trust a rotation more when they can see the rules and a log of who got what.
+### 1. Base weights on capacity
 
-## Tools for weighted round robin
+Use hours, experience and other duties. Keep the numbers small and simple, like 1, 2 and 3.
 
-### Claritia
+### 2. Use caps with weights
+
+A weight sets the share. A daily or weekly cap sets a ceiling, so no one gets buried on a busy day.
+
+### 3. Use away days for time off
+
+Mark people as away instead of changing their weight. Their share comes back on its own when they return.
+
+### 4. Route leads first, then rotate
+
+A form can send enterprise leads to one team and small accounts to another, and each team can have its own weights.
+
+### 5. Check the counts each month
+
+If the split looks wrong, change the weights rather than moving meetings by hand.
+
+### 6. Explain the weights
+
+Reps trust a rotation more when they can see the rules and a log of who got what.
+
+## Which tools can you use for weighted round robin?
+
+### 1. Claritia
 
 [Claritia](/) is a forms, scheduling and follow-up app built for small B2B teams that want every lead from their website to reach the right rep and book a meeting before they leave the page.
 
@@ -137,7 +154,7 @@ Forms can send each lead to the right team pool first, and each meeting shows th
 
 Claritia is a newer tool, with a smaller marketplace and no Zapier or Make apps listed yet. See [Claritia routing](/products/routing).
 
-### Cal.com
+### 2. Cal.com
 
 [Cal.com](https://cal.com/) is scheduling software for individuals and companies that want booking links they can shape around their own process. It syncs calendars, detects time zones, sends reminders, and runs video calls through Zoom, Google Meet, Microsoft Teams, or its own Cal Video.
 
@@ -145,13 +162,13 @@ Teams can use round robin, collective events where every host must be free, rout
 
 Its Teams plan has round robin with priority and optional weights, set as percentages. Among the hosts free at the chosen time, the host furthest behind their share gets the booking. Teams is $12 a user a month billed yearly ($16 monthly).
 
-### Chili Piper
+### 3. Chili Piper
 
 [Chili Piper](https://www.chilipiper.com/) is a meeting booking and lead routing platform for B2B revenue teams that want inbound buyers to book with the right rep right away. When someone submits a form, it qualifies them, routes them by rules such as company size, region or account owner, and shows that rep's calendar on the spot.
 
 It also routes Salesforce records by rep workload, identifies visiting companies, runs an AI chat, blocks fake bookings and sends reps a brief before each meeting. It lists weighting, caps and meeting limits among its distribution features, along with round robin across reps and teams. Its Growth plan starts at $1,250 a month with 15 seats included.
 
-### Distribution Engine
+### 4. Distribution Engine
 
 [Distribution Engine](https://www.distributionengine.com/) is a lead routing and case assignment app built inside Salesforce for revenue operations teams and Salesforce admins who want every record to reach the right rep fast, without writing code.
 
@@ -161,7 +178,7 @@ A companion product, Booking Engine, books meetings and hands qualified leads to
 
 For more tools, see our guides to [round robin scheduling software](/blog/best-round-robin-scheduling-software) and [lead routing software](/blog/best-lead-routing-software).
 
-## Questions
+## FAQs about weighted round robin
 
 ### What is weighted round robin in load balancing?
 
@@ -171,15 +188,15 @@ It's a way to share requests across servers of different sizes. Each server gets
 
 Plain round robin gives everyone an equal share. Weighted round robin gives each member a share based on their weight, so some get more turns than others.
 
-### How do I choose weights for my sales reps?
+### How do you choose round robin weights for sales reps?
 
 Start from capacity. Give full-time, experienced reps a higher weight and new or part-time reps a lower one. Keep the numbers small, and review them each month.
 
-### What happens when a weighted rep is on vacation?
+### What happens in weighted round robin when a rep is on vacation?
 
 In most tools, they drop out while they're away. In Claritia, away days remove a person from the rotation until they're back, and their weight stays as it was.
 
-### Does weighted round robin look at how busy someone is?
+### Does weighted round robin check how busy someone is?
 
 Not by itself. It shares turns by weight. Scheduling tools add calendar checks, so only people free at the chosen time can take the meeting, and caps stop anyone from taking too many.
 
@@ -187,7 +204,7 @@ Not by itself. It shares turns by weight. Scheduling tools add calendar checks, 
 
 Pro, at $39 a seat a month or $31 billed yearly. Business adds owner first and double round robin.
 
-## Get started
+## How do you get started with Claritia?
 
 Set weights that match how much each person can take, and let the rotation keep the counts fair.
 

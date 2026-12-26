@@ -13,7 +13,7 @@ So the real work starts before the import. If your newsletter brings customers t
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to see your own reader list inside it before you change anything in beehiiv.
 
-## Main points
+## Key takeaways
 
 - beehiiv connects with an API key, a long password that lets one tool read another. Only a workspace owner in Claritia can start the move.
 - Unsubscribed readers arrive blocked, so they won't get your next email by accident.
@@ -21,7 +21,7 @@ So the real work starts before the import. If your newsletter brings customers t
 - Paying readers need a plan of their own. Sort that out before you downgrade or close anything.
 - How often you send decides the price. At 10,000 readers, weekly sending is cheaper in Claritia and daily sending is cheaper in beehiiv.
 
-## First, ask how the newsletter earns its keep
+## Should you move from beehiiv to Claritia?
 
 [![beehiiv's home page](/assets/blog/tools/beehiiv.webp)](https://www.beehiiv.com/)
 
@@ -38,7 +38,7 @@ beehiiv was made for people who publish, and it's very good at helping them earn
 
 Picture a language school with 10,000 readers. Its weekly letter shares a phrase, a story and the next course date. Nobody pays for the letter, and the school's real income is course bookings. That school would gain from having the letter, the booking request form and the Instagram posts in one place, and it wouldn't miss the ad tools.
 
-## What moves on its own, and what you carry
+## What can you move from beehiiv to Claritia?
 
 | In beehiiv | What happens in Claritia |
 |---|---|
@@ -56,7 +56,7 @@ Picture a language school with 10,000 readers. Its weekly letter shares a phrase
 
 One nice detail is that joining this way doesn't set off a welcome email. Nobody who has read you for three years gets greeted like a stranger.
 
-## Save these two files before you touch anything
+## How to export your posts and subscribers from beehiiv
 
 A download is your safety net, and beehiiv lets any admin make one on every plan. In the left panel, open **Settings**, make sure you're looking at the right publication, then choose **Export Data**.
 
@@ -67,7 +67,7 @@ A download is your safety net, and beehiiv lets any admin make one on every plan
 
 If a link runs out, there's no harm done while your account is still open. Look under the historical exports on the same page, or ask for a new one.
 
-## If anyone pays you, stop here for a moment
+## Can you move paid subscribers from beehiiv to Claritia?
 
 This is the part that can cost real money. Paid readers signed up through beehiiv, and Claritia can't take over charging them. Importing their email addresses moves the reader and leaves the payment behind.
 
@@ -75,7 +75,7 @@ Before you downgrade or close a publication with paying readers, ask beehiiv's s
 
 Plenty of people settle on a split. The paid letter stays on beehiiv, and the business emails move.
 
-## Bring your readers across
+## How to import beehiiv subscribers into Claritia
 
 :::figure collect
 Readers, tags and unsubscribe choices travel together.
@@ -94,13 +94,13 @@ If something interrupts it, press **Try again** and it carries on from the same 
 
 When it finishes, look up three readers: one who's active, one who unsubscribed and one with a tag you care about. The unsubscribed one matters most. If all three look right, the rest almost certainly are too.
 
-## Find a new home for your back issues
+## Where should you move your beehiiv newsletter archive?
 
 A public archive does more work than it gets credit for. People find old issues through Google, and other sites link to them. Claritia sends email and doesn't host an archive of past newsletters, so those pages would go when the beehiiv publication does.
 
 Your posts export has the text. The gentlest plan is to republish your ten or twenty most-read issues as articles on your own website. If you've been using a web address you own, check whether you can point the old links at the new pages. When the archive brings in a steady stream of readers, keeping a small beehiiv publication open for it is a perfectly good answer.
 
-## What sending costs at 10,000 readers
+## Which is cheaper for 10,000 subscribers, beehiiv or Claritia?
 
 beehiiv charges by subscribers and lets you send as much as you like. Claritia charges by emails sent and lets you keep as many contacts as you like. That means the calendar decides, and this is what the language school would pay each month, billed monthly.
 
@@ -117,7 +117,7 @@ note: Growth plan plus extra emails for Claritia. beehiiv's price read on Decemb
 
 Up to about three issues a week, Claritia comes out lower. Every weekday, beehiiv wins by a wide margin. [beehiiv's calculator](https://www.beehiiv.com/pricing) has the price for your own list size, and [ours is here](/pricing).
 
-## Tell readers before the first new issue
+## How to tell subscribers you are moving from beehiiv
 
 A short note keeps replies friendly and helps people recognize you in their inbox. Send this one from beehiiv, a few days before you switch:
 
@@ -133,7 +133,7 @@ A short note keeps replies friendly and helps people recognize you in their inbo
 
 Before you send the next issue from Claritia, connect the domain your emails come from. The app gives you a few short records to add wherever you manage your web address, and they show inboxes that the mail is really yours. Start with your most active readers and add the rest over the following week.
 
-## When it's safe to close beehiiv
+## When should you close your beehiiv account?
 
 Give it a month. By then you'll have swapped the sign-up form on your site, in your social profiles and anywhere else readers find you. Our [guide to leaving Mailchimp](/blog/move-from-mailchimp-to-claritia) has more on warming up a new sender, and the advice is the same here.
 
@@ -145,17 +145,17 @@ Closing a publication or an account is the step you may not be able to take back
 - You've run the move one last time to catch late sign-ups.
 - Two issues have gone out from Claritia without trouble.
 
-## Questions
+## FAQs about moving from beehiiv to Claritia
 
 ### Can I move my beehiiv subscribers without asking them to sign up again?
 
 Yes, for active readers who agreed to your emails. Their permission and sign-up date move with them. People who never confirmed their address stay unmailable until they sign up properly.
 
-### Do beehiiv automations transfer?
+### Do beehiiv automations transfer to Claritia?
 
 No, you'll build them again. In Claritia you can describe one in a sentence, such as "welcome new readers, then send our three best issues a week apart", and edit the draft it makes.
 
-### Will my referral program keep working?
+### Will my beehiiv referral program work in Claritia?
 
 It won't, since Claritia has nothing like it. If readers have earned rewards they haven't received, send those before you close the publication.
 
@@ -163,11 +163,11 @@ It won't, since Claritia has nothing like it. If readers have earned rewards the
 
 The free plan covers up to 2,500 subscribers, so it can suit a small publication kept for its web pages. Check with beehiiv first if your account is above that number.
 
-### Which has the better free plan?
+### Which has a better free plan, beehiiv or Claritia?
 
 beehiiv does. It's free to 2,500 readers with unlimited sends. Claritia has a 30-day trial with 1,000 emails and then starts at $49 a month, or $39 a month billed yearly.
 
-## Get started
+## How do you get started with Claritia?
 
 Open your beehiiv export page and ask for the posts file and the full subscriber file. It's five minutes of clicking, it changes nothing, and you'll be glad to have both files even if you decide to stay.
 

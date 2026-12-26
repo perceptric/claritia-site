@@ -1,5 +1,5 @@
 ---
-title: Marketing Automation for Small Business: A Plain Guide (2027)
+title: Marketing Automation for Small Business: Examples and Tools (2027)
 description: A plain guide to marketing automation for small business, with three automations to set up first, the emails written out and a way to tell if each one works.
 category: Workflows
 kind: workflow
@@ -12,7 +12,7 @@ You might already do all three by hand, on a good week. The trouble is the busy 
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to describe one of these in a sentence and get the emails drafted for you.
 
-## Main points
+## Key takeaways
 
 - Start with the reply to new inquiries. It's one email, and it helps people who already want to hire you.
 - Send each message by hand five times before you automate it. You'll find out what people ask next.
@@ -20,7 +20,7 @@ You might already do all three by hand, on a good week. The trouble is the busy 
 - Count one thing for each automation, before and after. Opens don't pay the bills.
 - Prices for a list of 500 start at $0. We've checked which plans have room for all three.
 
-## Our example: two people and a van
+## Why use marketing automation for a small business?
 
 Bridie Halloran sweeps chimneys with her nephew Cal. They're made up, and so are their numbers, but the week will be familiar. They do about 40 visits a month and get around 25 inquiries through their website. Nobody's in the office, because there isn't one.
 
@@ -34,7 +34,7 @@ Here's where things slip:
 
 Every row is a sale or a good word that gets lost. If your business is a salon, a dog groomer or a boiler repair firm, you can swap the words and keep the shape.
 
-## Automation 1: answer every inquiry right away
+## How do you automate replies to small business inquiries?
 
 **Starts when:** someone sends the form on your website.
 
@@ -67,7 +67,7 @@ Look at what it does. It admits it's automatic, says when a person will reply an
 
 The form matters as much as the reply. Our [lead form examples](/blog/lead-capture-form-examples) show which questions are worth asking, and the [follow-up emails](/blog/sales-follow-up-email) are for people who go silent after your quote.
 
-## Automation 2: the note after the job
+## How do you automate a thank-you email after a job?
 
 **Starts when:** you tell the tool that the visit is done.
 
@@ -121,7 +121,7 @@ Send that one to every customer whose visit went normally, and don't offer a rew
 
 **How to tell if it works:** count new reviews each month, and read them. If 40 visits used to bring one review and now bring four, that's a clear win. It's also a good sign if fewer people call to ask when they can light the fire.
 
-## Automation 3: the yearly reminder
+## How do you automate a yearly reminder email?
 
 **Starts when:** it's been eleven months since the last visit.
 
@@ -150,7 +150,7 @@ There are two ways to build it. Some tools let you add an eleven-month wait to t
 
 **How to tell if it works:** out of everyone reminded in a month, how many booked within six weeks? If 12 of 40 do, that's 12 sweeps, or $2,160 in our example. Compare it with how many came back on their own the year before.
 
-## What is it worth?
+## How much is marketing automation worth to a small business?
 
 It helps to put the three side by side before you spend anything. These figures are for Bridie's business, so put your own in.
 
@@ -162,7 +162,7 @@ It helps to put the three side by side before you spend anything. These figures 
 
 That's 185 emails a month at the very most. Nearly any plan can hold that, so don't pay for volume you won't use. One extra sweep covers more than three months of a $49 tool, or a whole year of a cheap one.
 
-## Which tools have room for all three?
+## What are the best marketing automation tools for small business?
 
 A low price can hide a small limit, such as one automation or four steps. We looked up what each company charges for around 500 customers on December 22, 2026.
 
@@ -180,7 +180,7 @@ A low price can hide a small limit, such as one automation or four steps. We loo
 
 For Bridie, we'd start with Sender or MailerLite. We make Claritia, and three small automations on their own aren't a reason to spend $49. If you'd like more names, we've compared [email platforms for small businesses](/blog/email-marketing-platforms-for-small-business) by how the price grows.
 
-## When Claritia is the better fit
+## When should a small business use Claritia for marketing automation?
 
 The sums change when the emails are one job among several. Bridie also wants to post before-and-after photos, fill quiet weeks in July and put up a page about bird guards. That's usually three more tools, and an evening she doesn't have.
 
@@ -192,7 +192,7 @@ In [Claritia](/solutions/small-business) you'd type something like "When someone
 
 From the same place you can plan the July posts for Facebook and Instagram, and see how each one did. It isn't a job calendar or a customer database, so you'd keep whatever you use for bookings. There's a 30-day trial with 1,000 emails, and no free plan after it.
 
-## How to set these up without losing a weekend
+## How to set up marketing automation for a small business
 
 One automation a week is a comfortable pace. This order works because each step teaches you something for the next.
 
@@ -206,7 +206,7 @@ One automation a week is a comfortable pace. This order works because each step 
 
 Then put a date in your calendar three months out to read all of them again. Prices change, Cal might leave for college, and an automatic email will go on promising both until you tell it to stop.
 
-## What to keep doing yourself
+## What should a small business not automate?
 
 Some messages are worth more because a person wrote them. We'd leave these alone:
 
@@ -217,7 +217,7 @@ Some messages are worth more because a person wrote them. We'd leave these alone
 
 The time you save on the routine messages is what makes room for these.
 
-## Questions
+## FAQs about marketing automation for small business
 
 ### What is marketing automation in simple terms?
 
@@ -227,19 +227,19 @@ It's a rule: when this happens, send that. For example, when someone fills in yo
 
 Yes. Sender's free plan includes automations for up to 2,500 people, and MailerLite's has three automations for up to 250. Both are enough for everything in this guide while your list is small.
 
-### Do I need a CRM as well?
+### Do I need a CRM for marketing automation?
 
 Probably not at the start. A list with names, emails and the date of the last visit covers these three. A CRM helps once several people are working on the same quotes and need to see who said what.
 
-### Will customers mind getting automatic emails?
+### Do customers mind getting automatic emails?
 
 Most don't, as long as the message is useful and there's a way to reach a person. Say it's automatic when it is, keep the tone you'd use in person and make sure someone reads the replies.
 
-### How long before I see results?
+### How long does marketing automation take to show results?
 
 You'll see the inquiry reply working in days, because people answer it. Give reviews a month or two. The yearly reminder pays off as each month's customers come due.
 
-## Get started
+## How do you get started with Claritia?
 
 Open the last message you sent to someone who asked for a price. Tidy it up, add the question they asked next, and you have your first automation written.
 

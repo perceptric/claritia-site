@@ -1,5 +1,5 @@
 ---
-title: Klaviyo vs HubSpot: Which Should Run Your Email? (2027)
+title: Klaviyo vs HubSpot: Pricing and Email Features (2027)
 description: Klaviyo keeps email next to your store's orders, and HubSpot keeps it next to your sales team's deals. See first-year costs for 2027 and when to use both.
 category: Email
 kind: versus
@@ -13,7 +13,7 @@ The two also live at very different price levels. Klaviyo's first year for 2,500
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to see emails, posts and forms drafted for you, then link HubSpot when you pick a plan.
 
-## Main points
+## Key takeaways
 
 - Choose the tool that holds the facts your emails depend on: orders in Klaviyo, deals in HubSpot.
 - HubSpot Starter is $20 a seat and allows up to ten automated actions. Full automation begins on Professional, at $890 a month plus $3,000 for onboarding.
@@ -23,7 +23,7 @@ The two also live at very different price levels. Klaviyo's first year for 2,500
 
 All prices are from [Klaviyo's](https://www.klaviyo.com/pricing) and [HubSpot's](https://www.hubspot.com/pricing/marketing) own pages. We read them on December 22, 2026, and we've left out short sales.
 
-## Start with where your customer facts live
+## Which is better for your customer data, Klaviyo or HubSpot?
 
 Think of the last email you wished you could send. What would the tool have to know to send it for you?
 
@@ -35,7 +35,7 @@ If your answers are nearly all of one kind, you have your winner. A furniture ma
 
 [![HubSpot's homepage](/assets/blog/tools/hubspot.webp)](https://www.hubspot.com/)
 
-## HubSpot is two products at two prices
+## What is the difference between HubSpot Starter and Professional for email?
 
 Comparisons often talk about "HubSpot" as if it were one thing. For email, Starter and Professional are so far apart that it helps to look at them separately.
 
@@ -53,7 +53,7 @@ Starter is a friendly deal for a small sales team. You get the CRM, forms and si
 
 Klaviyo has no such jump. You get the same automations at 500 people as at 50,000, and the price climbs with your list.
 
-## What does the first year cost?
+## How much do Klaviyo and HubSpot cost?
 
 :::chart
 title: First-year cost, billed monthly
@@ -72,7 +72,7 @@ Paying HubSpot for the year brings Professional down to $800 a month, or $12,600
 
 That can still be money well spent. If one closed deal is worth $20,000 and better follow-up wins you two more a year, Professional has covered itself. A shop with a $45 average order has a much harder sum to do.
 
-## They count people in opposite ways
+## How do Klaviyo and HubSpot count contacts?
 
 Say you have 1,200 contacts. You email 900 of them, and the other 300 are suppliers, old enquiries and people who bought once by phone.
 
@@ -80,7 +80,7 @@ Say you have 1,200 contacts. You email 900 of them, and the other 300 are suppli
 
 **In Klaviyo**, anyone who can be emailed counts, so you'd pay for 1,200 until you suppress the 300. Suppressing means Klaviyo stops emailing them and keeps their history. We explain how to do it in our [Klaviyo pricing guide](/blog/klaviyo-pricing).
 
-## If you sell to shoppers and to companies
+## Can you use Klaviyo and HubSpot together?
 
 Back to the furniture maker. Chairs sell online every day, and four hotels a year each bring in a large order. Forcing both into one tool usually means one side gets ignored.
 
@@ -97,7 +97,7 @@ Set one rule before you connect them: each person gets marketing emails from one
 
 [![Klaviyo's homepage](/assets/blog/tools/klaviyo.webp)](https://www.klaviyo.com/)
 
-## If HubSpot is staying and email is the gap
+## Is Claritia an alternative to Klaviyo for HubSpot users?
 
 Many teams reading this already have HubSpot, like it, and have hit the ten-action limit. Their CRM is fine, and it's the emails and posts that keep slipping to next week.
 
@@ -111,13 +111,13 @@ Growth costs $49 a month for 10,000 emails. That's enough to write to 2,500 peop
 
 It doesn't score leads, and its store emails are lighter than Klaviyo's: a nudge for an unfinished Shopify checkout, and nothing for people who were browsing. So if you'd use HubSpot's scoring every day, or shopping emails bring in most of your income, stay with the tool that does that.
 
-## Questions
+## FAQs about Klaviyo vs HubSpot
 
 ### Is Klaviyo a CRM?
 
 Klaviyo calls itself a CRM for consumer brands. It stores profiles and orders very well. It isn't laid out for a salesperson who wants to track meetings and deals, which is what most people mean by the word.
 
-### Can HubSpot do email for an online store?
+### Can HubSpot send emails for an online store?
 
 It can send the emails. The plan with full automation costs far more than most small shops can justify, so check what Klaviyo would do for the same job first.
 
@@ -125,15 +125,15 @@ It can send the emails. The plan with full automation costs far more than most s
 
 It can be, for a while. You get 2,000 emails a month for two users, with HubSpot's branding on them and one automated action. Our [HubSpot and Mailchimp comparison](/blog/hubspot-vs-mailchimp) covers the low-cost end in more depth.
 
-### How do I move from HubSpot to Klaviyo?
+### How do you move from HubSpot to Klaviyo?
 
 Export your active contacts and your unsubscribes as two separate files. Load the unsubscribes into Klaviyo's suppression list first, so nobody who said no gets an email by accident. Then import the active list and rebuild your templates.
 
-### What if both feel too big?
+### What are the alternatives to Klaviyo and HubSpot?
 
 That's common. We've listed nine lighter options in our [HubSpot alternatives guide](/blog/best-hubspot-alternatives), including a few that cost under $20 a month.
 
-## Get started
+## How do you get started with Claritia?
 
 Write down three emails you'd send this month if the setup were already done. Beside each one, note the fact it depends on and which system holds that fact today. The system that shows up most is the one your email should sit next to.
 

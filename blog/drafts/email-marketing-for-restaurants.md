@@ -1,5 +1,5 @@
 ---
-title: Email Marketing for Restaurants: Fill Tables on Slow Nights (2027)
+title: Email Marketing for Restaurants: Examples, Timing and Costs (2027)
 description: Email marketing for restaurants that fills slow nights. Work out what a quiet Tuesday costs you, copy five emails, and turn one special into a week of posts.
 category: Email
 kind: email
@@ -12,7 +12,7 @@ We'll use a made-up place, Casa Andorinha, a Portuguese restaurant with 46 seats
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to type in tonight's special and get the email and the posts to go with it.
 
-## Main points
+## Key takeaways
 
 - Work out what one slow night is worth before you plan any emails. It tells you how small the target really is.
 - One email a week to everyone is enough. Aim it at the weakest night, and leave Friday alone.
@@ -20,7 +20,7 @@ We'll use a made-up place, Casa Andorinha, a Portuguese restaurant with 46 seats
 - For birthdays, ask for the month only, and send one batch a month.
 - Tell the kitchen before you tell the list.
 
-## What's an empty Tuesday costing you?
+## How much can a restaurant earn from email marketing on a slow night?
 
 Here are Casa Andorinha's numbers. They're invented, so swap in your own as you read.
 
@@ -30,7 +30,7 @@ Do that every Tuesday and it's around $1,072 a month.
 
 Now for the encouraging part. Twelve guests is six tables of two. With 1,600 people on the list, Rui needs one booking for every 267 emails. He can live with nearly everyone being busy that night.
 
-## Getting people onto your list during service
+## How to collect email addresses in a restaurant
 
 Nobody wants to spell out an email address while their food goes cold. Let guests do it themselves, at the moments when they're waiting anyway.
 
@@ -46,13 +46,13 @@ Ask for a first name, an email and the month of their birthday. Leave the birthd
 
 People who booked a table gave you their address for that booking. It's considerate to invite them to the list and let them decide.
 
-## One special, a whole week of marketing
+## How to promote a restaurant special
 
 On Monday morning, Filipa hears that good clams are coming. She tells Rui: "Clams for two on Tuesday. One big pot, bread, $39. We can do 15 pots."
 
 That sentence has everything you need: the dish, the night, the price and the limit. Here's what becomes of it.
 
-### The email, Monday at 3 pm
+### 1. Send an email about the special
 
 > **Subject:** 15 pots of clams, tomorrow night only
 > **Preview:** One pot, two forks, all the bread you want.
@@ -72,7 +72,7 @@ That sentence has everything you need: the dish, the night, the price and the li
 
 He's made the quiet night part of the appeal. For parents, older guests and anyone on a second date, an easy table and a calm room are worth more than 10% off.
 
-### The posts
+### 2. Post the special on social media
 
 - **Instagram, Monday evening:** "Fifteen pots. Tomorrow. Bring someone who'll share the last piece of bread." Use a photo of the clams going into the pan.
 - **Facebook, Monday evening:** "Clams for two are on tomorrow, $39 with bread. We've got 15 pots and a few window tables. Call us on 555-0163 or book from the link."
@@ -81,17 +81,17 @@ He's made the quiet night part of the appeal. For parents, older guests and anyo
 
 Only post the last one if six pots are truly left.
 
-### Google, by hand
+### 3. Add the special to Google Business Profile
 
 Many people check your Google listing before they choose where to eat, so it's worth putting the special there too. Claritia can't post to Google Business Profile. You'd open your profile, add an update, and paste in two lines and the photo. It takes a couple of minutes.
 
 > Clams for two, this Tuesday only. $39 a pot with bread, 15 pots. Call 555-0163 to save one.
 
-### The card on the table
+### 4. Put a card on each table
 
 Print a small one for Sunday's guests: "Back on Tuesday? Ask Rui to hold you a pot." The people already sitting in your dining room are the easiest ones to invite.
 
-## A week that fits around service
+## What does a weekly restaurant marketing schedule look like?
 
 Casa Andorinha is closed on Mondays, so that's when the thinking gets done. The times are our suggestion. Give them a month, then shift them to suit your own guests.
 
@@ -107,9 +107,9 @@ That Sunday count is your best report. An email tool can show you who clicked, b
 
 When you'd like a change from specials, tell a story every fourth week. Where the olive oil comes from, or the cousin who still makes the plates, will do nicely, and there are more prompts in our [newsletter ideas](/blog/newsletter-ideas).
 
-## Four more emails to keep ready
+## What other emails should a restaurant send?
 
-### The birthday month
+### 1. Restaurant birthday email
 
 > **Subject:** There's a custard tart with your name on it
 >
@@ -125,7 +125,7 @@ When you'd like a change from specials, tell a story every fourth week. Where th
 
 Giving people the whole month makes this work. Hardly anyone can go out on the exact day, and the midweek rule sends the visits to the nights you need them.
 
-### The table that came free
+### 2. Cancellation table email
 
 Keep a second, smaller list of people who've asked to hear about late cancellations. This one goes out at short notice, so only use it when you mean it.
 
@@ -139,7 +139,7 @@ Keep a second, smaller list of people who've asked to hear about late cancellati
 >
 > Rui
 
-### The office party
+### 3. Office party email
 
 Send this in early October, before somebody in accounting books the place across the road.
 
@@ -159,7 +159,7 @@ Send this in early October, before somebody in accounting books the place across
 
 It answers what an organizer has to find out: how many, how much and what about the person who can't eat nuts. The button can open a form like our [private dining request](/templates/food-private-dining).
 
-### The "it's been a while"
+### 4. Win-back email
 
 > **Subject:** We changed the chicken
 >
@@ -175,7 +175,7 @@ It answers what an organizer has to find out: how many, how much and what about 
 
 Send it to people who haven't clicked in six months or so. Remember that your email tool doesn't know who's eaten with you, so word it in a way that won't puzzle a regular.
 
-## Dates to get ahead of
+## When should a restaurant send holiday emails?
 
 | Date | When to send | A thought |
 |---|---|---|
@@ -188,13 +188,13 @@ Send it to people who haven't clicked in six months or so. Remember that your em
 
 These nights fill themselves to some degree. The email's job is to fill them early, so you can order properly and get on with cooking.
 
-## How to handle birthdays without a fuss
+## How to send birthday emails to restaurant guests
 
 Claritia doesn't have a trigger that watches for a date of birth, so here's a simple way around it. Your sign-up form asks for the birthday month. You save a group for each month once, and on about the 25th, you send next month's group its email.
 
 With 1,600 people, that's around 130 birthday emails a month, and a job that takes five minutes.
 
-## What it costs, and where to look first
+## How much does restaurant email marketing cost?
 
 Before you pay for anything, check your booking system and your payment system. Some already include email, and yours may be good enough for a weekly special.
 
@@ -211,19 +211,33 @@ Claritia is most useful for the clams part of this page. Rui types Filipa's sent
 
 It doesn't take table bookings, so your buttons should point to the booking page or phone number you use now.
 
-## What tends to go wrong when you're busy
+## What are common restaurant email marketing mistakes?
 
-- **Sending at 5 pm.** By then most people have decided about dinner, and you're too busy to answer replies.
-- **Discounting a night that's already full.** You'd be giving away money to people who were coming anyway.
-- **Putting the menu in as a picture.** Some inboxes hide images, and screen readers can't read them. Type out the dish and the price.
-- **Forgetting to brief the team.** If a guest asks for the clams and the server looks blank, the evening starts badly. Put the email up by the pass.
-- **Letting replies pile up.** People will try to book by replying. Decide who checks, and when.
+### 1. Sending the email too late in the day
+
+By then most people have decided about dinner, and you're too busy to answer replies.
+
+### 2. Discounting a night that's already full
+
+You'd be giving away money to people who were coming anyway.
+
+### 3. Putting the menu in as a picture
+
+Some inboxes hide images, and screen readers can't read them. Type out the dish and the price.
+
+### 4. Forgetting to brief the team
+
+If a guest asks for the clams and the server looks blank, the evening starts badly. Put the email up by the pass.
+
+### 5. Not answering replies
+
+People will try to book by replying. Decide who checks, and when.
 
 If your offer includes alcohol, look up your local rules first, since they differ from place to place.
 
-## Questions
+## FAQs about email marketing for restaurants
 
-### How many people do I need on my restaurant's list?
+### How many people does a restaurant email list need?
 
 Fewer than you'd expect. With 300 regulars who really like your food, two or three bookings from one email would already brighten a slow Tuesday.
 
@@ -235,7 +249,7 @@ Once a week suits most places if there's a real special to share. If your menu r
 
 The afternoon before the night you want to fill is a good first try. For weekend events, send on Wednesday or Thursday, when people are making plans.
 
-### Should I offer discounts to fill slow nights?
+### Should restaurants offer discounts on slow nights?
 
 Try a special dish, a free dessert or the best table first. A regular discount teaches people to wait for it, and it lowers what you earn from guests who'd have paid full price.
 
@@ -243,11 +257,11 @@ Try a special dish, a free dessert or the best table first. A regular discount t
 
 Start with whatever comes with your booking system. After that, MailerLite is good value for email alone, and Claritia suits places that want the email and the week's posts from one idea.
 
-### Can I email everyone who's booked a table?
+### Can a restaurant email everyone who booked a table?
 
 Rules vary by country, so check yours. The friendly way is to add an invitation to your booking confirmation and let guests join if they'd like to.
 
-## Get started
+## How do you get started with Claritia?
 
 Look at last week's bookings and circle the emptiest night. Then ask your chef one question: "What could we make that evening that we can't manage on a Saturday?" The answer is your first subject line.
 

@@ -1,5 +1,5 @@
 ---
-title: How Much Does Email Marketing Cost? Real Prices by List Size (2027)
+title: How Much Does Email Marketing Cost? Prices by List Size (2027)
 description: Email marketing costs about $7 to $59 a month for 1,000 people and $31 to $109 for 5,000. Compare 13 tools by list size, then add time and help.
 category: Email
 kind: email
@@ -12,7 +12,7 @@ The software is only part of it, though. Someone has to write the emails, and th
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to bring down the half most budgets forget: the hours.
 
-## Main points
+## Key takeaways
 
 - At 5,000 people, most well-known tools fall between $31 and $109 a month.
 - What a tool counts matters as much as its price. Some charge for people, some for emails, and one charges a flat rate.
@@ -22,7 +22,7 @@ The software is only part of it, though. Someone has to write the emails, and th
 
 We collected these prices from the companies' own sites on December 22, 2026. Unless we say otherwise, they're monthly, in US dollars and without tax.
 
-## Email marketing prices for 1,000, 5,000 and 25,000 people
+## How much does email marketing cost for 1,000, 5,000 and 25,000 contacts?
 
 These are the lowest paid plans that send newsletters, sorted by the price at 5,000 people.
 
@@ -68,7 +68,7 @@ Two more depend on what else you use:
 - **[Brevo](https://www.brevo.com/pricing/)** charges by emails. Its Standard plan is $18 for 5,000 emails, which covers 1,000 people every week. You can see larger volumes on its page, and we explain the maths in our [Brevo pricing guide](/blog/brevo-pricing).
 - **[Shopify Messaging](https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/email/pricing)** is only for Shopify stores. The first 10,000 emails each month are free, then it's $1 for every 1,000. Writing to 5,000 people four times would cost $10.
 
-## Can you do it for free?
+## Can you do email marketing for free?
 
 At 1,000 people, yes. These plans cost nothing and don't end after a trial:
 
@@ -85,7 +85,7 @@ You'll usually see the tool's logo in your emails, and some features are held ba
 
 If you're starting out, begin with one of these. You'll learn what you need from a paid plan, and you won't be guessing.
 
-## Why two tools with the same list can cost so differently
+## Why do email marketing tools cost different amounts?
 
 Three things move the bill more than the list size does.
 
@@ -97,7 +97,7 @@ Three things move the bill more than the list size does.
 
 A quick rule: for a big list that hears from you every few weeks, look at paying by the email. If you write weekly to a small list, pay by contact. If you have a large list and write constantly, look for a flat price or unlimited sends.
 
-## What does your time cost?
+## How much does your time cost in email marketing?
 
 Time belongs in the budget too, even if nobody sends you an invoice for it. Choose how long an email takes you, from the first idea to pressing send, and what an hour of your time is worth. This table assumes four emails a month.
 
@@ -112,7 +112,7 @@ These are examples to plug your own numbers into. The total can be a bit of a su
 
 It works the other way too. If you love writing and it only takes you 45 minutes, a plain, low-cost tool is all you need.
 
-## What does help cost?
+## How much does it cost to get help with email marketing?
 
 If you'd like someone else to do part of the work, there are a few levels:
 
@@ -121,7 +121,7 @@ If you'd like someone else to do part of the work, there are a few levels:
 - **A required setup.** HubSpot's Marketing Hub Professional is $890 a month and adds a one-time $3,000 for onboarding. It's a much bigger system, and the fee is easy to miss when you first look.
 - **A freelancer or an agency.** Prices vary so much that we won't guess. Ask for a quote for each email and one for each month, and find out who writes, who designs and who checks the results. Our guide to [outsourcing email marketing](/blog/outsource-email-marketing) covers what to ask.
 
-## Three sample budgets for a year
+## What are examples of email marketing budgets?
 
 These are made-up businesses with real software prices. We've valued time at $30 an hour.
 
@@ -137,7 +137,7 @@ These are made-up businesses with real software prices. We've valued time at $30
 
 For the first two, time is nearly the whole cost. For the gear store, software catches up, so that's where shopping around pays off most. If it has no need for store automations and texts, moving to Zoho Campaigns would bring the software to $1,032, and Claritia would be $1,428.
 
-## How to bring the cost down
+## How to reduce email marketing costs
 
 1. **Keep only the people who still read you.** Once or twice a year, ask readers who've gone quiet if they want to stay, then let the rest go. You'll pay less nearly everywhere, and more of your emails will reach the inbox.
 2. **Reuse a layout.** Build one good newsletter design and change only the words. It can take an hour off each issue.
@@ -155,7 +155,7 @@ For the first two, time is nearly the whole cost. For the gear store, software c
 | Mailchimp | Ask sales | 15% |
 | Claritia | 20% | Ask |
 
-## Where does Claritia fit in the budget?
+## How much does Claritia cost for email marketing?
 
 Going by software price alone, [Claritia](/) sits in the middle. At 1,000 people it's one of the more expensive choices. At 25,000 it's among the lower ones, because its price follows the emails you send.
 
@@ -171,7 +171,7 @@ We'd be overselling if we promised you that exact number. It depends on how much
 
 It isn't the right spend for everyone. If you have a few hundred people and enjoy writing to them, a free plan is the better choice. If your store runs on abandoned-cart emails and texts, Klaviyo or Omnisend will serve you better, and we break down the first one in our [Klaviyo pricing guide](/blog/klaviyo-pricing).
 
-## Questions
+## FAQs about email marketing costs
 
 ### How much should a small business spend on email marketing?
 
@@ -181,7 +181,7 @@ With up to 5,000 people, $0 to $60 a month covers the software. Then add the hou
 
 Among the paid plans here, Zoho Campaigns is the lowest at 1,000 and 5,000 people, and Flodesk's flat rate is the lowest at 25,000. Under 2,500 people, several free plans beat them all.
 
-### How much does it cost to send 10,000 emails?
+### How much does it cost to send 10,000 marketing emails?
 
 It depends on how the tool charges. Zoho's $17 plan for 2,500 contacts would cover it at four emails each. Shopify stores can send that many free, and Claritia's Growth plan includes 10,000 for $49.
 
@@ -197,7 +197,7 @@ The usual ones are extra logins, texts, fees for going over a limit and charges 
 
 Usually, once a welcome email or a bigger list would bring in more than the plan costs. If one extra sale a month covers the bill, you've got your answer.
 
-## Get started
+## How do you get started with Claritia?
 
 Write three numbers on a sticky note: how many people you'll have in a year, how many emails you'll send a month, and how many hours each one takes. The first two pick your tool, and the third tells you whether to buy yourself some time.
 

@@ -14,7 +14,7 @@ You don't have to pay to get past those limits. Several tools give more for free
 
 Below, we compare 9 free Calendly alternatives on what their free plan includes, so you can see what you gain and give up before you switch.
 
-## Main points
+## Key takeaways
 
 - Calendly Free gives you one event type and one calendar, with no reminders and Calendly branding on your page.
 - For more meeting types at $0, [Zcal](https://zcal.co/), [Cal.com](https://cal.com/), [Koalendar](https://koalendar.com/) and [TidyCal](https://tidycal.com/) all offer unlimited links or booking types.
@@ -47,7 +47,7 @@ Start with the limit that pushed you off Calendly Free, then check these five th
 - **Branding.** Whether the tool's name stays on your page. On most free plans, it does.
 - **The hard cap.** A booking limit, a single user, or a feature that only works on paid plans.
 
-## The 9 best free Calendly alternatives in 2026
+## What are the 9 best free Calendly alternatives in 2026?
 
 Prices checked November 2026.
 
@@ -98,7 +98,7 @@ Its free plan puts the booking inside a form, so a visitor answers your question
 - **Branding stays until Pro:** Claritia branding comes off on the Pro plan.
 - **Newer tool:** Its marketplace is smaller, and Zapier and Make apps aren't listed yet.
 
-### Price and plans
+### Pricing
 
 You can start on the free plan with no card. Paid plans are priced per seat, and a seat is a teammate people can book a meeting with.
 
@@ -132,7 +132,7 @@ Teams can use round robin and collective events, while group events, sign-up she
 - **Branding stays:** Removing Zcal branding needs Pro.
 - **One reminder:** Multiple reminders and custom reminder text are on paid plans.
 
-### Price and plans
+### Pricing
 
 - **Free:** $0 for one person.
 - **Pro:** $7 a user a month, billed yearly. Adds teams, round robin and SMS reminders.
@@ -167,7 +167,7 @@ Its free plan is built for one user and doesn't cap links or calendars, and it a
 - **One user only:** Shared availability and round robin need Teams.
 - **Branding stays:** Removing Cal.com branding is a Teams feature.
 
-### Price and plans
+### Pricing
 
 - **Free:** $0 for one user.
 - **Teams:** $12 a user a month billed yearly ($16 monthly).
@@ -198,7 +198,7 @@ It detects time zones, sends email and SMS reminders, supports group, collective
 - **No reminders on free:** Email and SMS reminders are on Pro.
 - **Branding and payments cost more:** Both need Pro.
 
-### Price and plans
+### Pricing
 
 - **Free:** $0, with unlimited bookings and event types.
 - **Pro:** $6.99 a seat a month billed yearly ($9.99 monthly).
@@ -230,7 +230,7 @@ The free plan has unlimited booking types and bookings and lets you take paid bo
 - **One calendar on free:** The same limit as Calendly Free.
 - **No auto video links on free:** Zoom, Meet and Teams links start on Individual Lifetime.
 
-### Price and plans
+### Pricing
 
 - **Free:** $0, with one calendar.
 - **Individual Lifetime:** $29 once, with 10 calendar connections.
@@ -262,7 +262,7 @@ Routing forms qualify leads before they book, workflows send email and SMS and u
 - **One user:** The free plan is for one person.
 - **Built around Zoho:** Its deeper ties, like Zoho CRM and Bigin sync, matter most if you use Zoho apps.
 
-### Price and plans
+### Pricing
 
 - **Free:** $0 for one user.
 - **Basic:** $6 a user a month billed yearly ($8 monthly).
@@ -292,7 +292,7 @@ Its scheduling engine handles one-on-one, multi-host, and group meetings, create
 - **One booking link:** No more meeting types than Calendly Free.
 - **Basic notifications:** Custom email and text notices start on Schedule.
 
-### Price and plans
+### Pricing
 
 - **Basic:** Free for one user.
 - **Schedule:** $10 a seat a month billed yearly ($12 monthly).
@@ -324,7 +324,7 @@ It sends confirmations, reminders, and follow-ups by email and SMS, triggers web
 - **30 bookings a month:** A busy week can hit the cap.
 - **Reminders cost more:** Custom reminder emails and texts start on Individual.
 
-### Price and plans
+### Pricing
 
 - **Free:** $0, with 30 bookings a month.
 - **Individual:** $8.10 a month billed yearly ($9 monthly).
@@ -355,7 +355,7 @@ It checks your calendars to prevent double bookings, sends confirmation emails, 
 - **No reminders on free:** Google lists automatic email reminders as a premium feature.
 - **One schedule:** More than one schedule, checks across calendars and payments are premium too.
 
-### Price and plans
+### Pricing
 
 - **Personal Google account:** Free, with one booking page.
 - **Workspace or Google One:** Eligible paid plans add the premium features. See Google's pricing page.
@@ -368,7 +368,7 @@ It checks your calendars to prevent double bookings, sends confirmation emails, 
 - If you offer many meeting types to clients in other countries, pick [Koalendar](https://koalendar.com/).
 - If you sell sessions and dislike subscriptions, pick [TidyCal](https://tidycal.com/).
 
-## Questions
+## FAQs about free Calendly alternatives
 
 ### Is there a free Calendly alternative with unlimited event types?
 
@@ -390,7 +390,7 @@ Cal.com and Koalendar both offer a one-click Calendly import. Claritia's Starter
 
 Most free plans keep their branding. On the tools here, removing it needs a paid plan. In Claritia, it comes off on Pro.
 
-## Get started
+## How do you get started with Claritia?
 
 Pick the free plan that fixes the limit you hit in Calendly. If your meetings start on your website, start with a form that books them.
 

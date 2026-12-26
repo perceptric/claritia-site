@@ -138,6 +138,7 @@ def chart(block: list) -> str:
 def md(text: str, sub: str = FORMS_SUB):
     """The post's HTML and its headings (for the contents list)."""
     out, heads, para, lst = [], [], [], None
+    ids = {}
 
     def flush():
         nonlocal para, lst
@@ -184,6 +185,8 @@ def md(text: str, sub: str = FORMS_SUB):
             flush()
             level, words = len(m.group(1)), m.group(2).strip()
             hid = re.sub(r"[^a-z0-9]+", "-", words.lower()).strip("-")
+            ids[hid] = ids.get(hid, 0) + 1
+            if ids[hid] > 1: hid += f"-{ids[hid]}"  # "Pros" comes up once for each tool
             if level == 2:
                 heads.append((hid, words))
             out.append(f'<h{level} id="{hid}">{inline(words)}</h{level}>')

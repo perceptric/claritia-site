@@ -1,5 +1,5 @@
 ---
-title: "HubSpot Lead Routing: How to Send Every Lead to the Right Rep (2026)"
+title: "HubSpot Lead Routing: How to Set It Up Step by Step (2026)"
 description: "HubSpot lead routing, step by step: rotate owners with workflows, add round robin meeting pages, and see which HubSpot plan each part of the setup needs."
 category: Routing
 kind: route
@@ -14,7 +14,7 @@ HubSpot can route leads on its own, but the tools are spread across workflows, m
 
 Below, you'll set up lead routing in HubSpot step by step, see which plan each step needs and fix the most common problems.
 
-## Main points
+## Key takeaways
 
 - HubSpot routes leads with the **Rotate record to owner** workflow action. It needs Sales Hub or Service Hub Professional or Enterprise, and every rep in the rotation needs a paid Sales or Service seat.
 - Round robin meeting pages work on Sales Hub or Service Hub Starter and up, and can show a known contact's owner first.
@@ -32,7 +32,7 @@ HubSpot gives you three tools for it:
 - **Round robin meeting pages** that book the lead with the next free rep.
 - **Form settings** that notify the owner, and on Enterprise, send the lead to a meeting page based on answers.
 
-## What you need
+## What do you need for HubSpot lead routing?
 
 Check these before you start. Prices are from HubSpot's pricing page, checked November 2026.
 
@@ -52,7 +52,7 @@ You also need:
 - **The fields routing needs** on your form, such as country, company size or what the lead wants.
 - **Super Admin or Workflows permission** to build the workflow.
 
-## Step 1: Write down who should get which lead
+## Step 1: Write lead routing rules
 
 Before you touch HubSpot, write your rules on one page. Keep it short:
 
@@ -63,7 +63,7 @@ Before you touch HubSpot, write your rules on one page. Keep it short:
 
 Each rule becomes a branch in your workflow. If you can't write a rule in one line, it's too complex for the first version.
 
-## Step 2: Set up teams and seats
+## Step 2: Set up teams and seats in HubSpot
 
 Open Settings, then Users and teams, and put your reps into teams. A workflow can rotate within a team, which is easier to keep up than a hand-picked list of names.
 
@@ -73,7 +73,7 @@ Open Settings, then Users and teams, and put your reps into teams. A workflow ca
 
 Check every rep's seat. HubSpot only rotates to active users with a paid Sales or Service Professional or Enterprise seat. Users with core or view-only seats are greyed out, and so are people who haven't accepted their invite. For team rotation, only main team members with the right seat get leads.
 
-## Step 3: Ask the right questions on your form
+## Step 3: Add routing questions to a HubSpot form
 
 Routing can only use what you know. Add the fields your rules need to the form, and make the key ones required. A dropdown for country or company size works better than a text box, because a workflow branch can match the exact value.
 
@@ -83,7 +83,7 @@ Routing can only use what you know. Add the fields your rules need to the form, 
 
 In the form's settings, turn on **Notify contact owner** if you want the owner alerted each time a contact they own sends the form. If the contact has no owner yet, no alert goes out, so the workflow in the next step matters.
 
-## Step 4: Build a workflow that rotates the owner
+## Step 4: Build a HubSpot workflow that rotates the owner
 
 1. Go to Automation, then Workflows, and create a contact-based workflow.
 2. Set the enrollment trigger to a submission of your form.
@@ -110,7 +110,7 @@ Turn off the setting that syncs the lead owner with the contact or company owner
 
 *A finished workflow on the canvas: the enrollment trigger on top, then the rotate action that shares contacts within a team. Image: [HubSpot Knowledge Base](https://knowledge.hubspot.com/user-management/create-and-manage-teams).*
 
-## Step 5: Let the lead book with a rep
+## Step 5: Let leads book a meeting with a rep in HubSpot
 
 An owner on the record is only half the job. The lead still needs to talk to someone. Create a round robin scheduling page in the meetings tool and add the same reps. It shows the open times of everyone on the page, so the lead books with whoever is free.
 
@@ -124,11 +124,11 @@ On the page's welcome tab, turn on **Prioritize contact owner**. A known contact
 
 *The Logic panel in HubSpot's form editor, where Add logic starts a rule that can send qualified leads straight to sales. Image: [HubSpot Knowledge Base](https://knowledge.hubspot.com/forms/create-and-edit-forms).*
 
-## Step 6: Test it, then keep an eye on it
+## Step 6: Test HubSpot lead routing
 
 Send a few test entries, one for each branch. Check that each contact got the right owner, that the alert reached the rep, and that the meeting page showed the right people. Then check the workflow's history each week for the first month, so you catch leads that fell through a gap in your rules.
 
-## Common problems
+## What are common problems with HubSpot lead routing?
 
 - **The lead has no owner.** If no eligible user is left in the rotation, or no team is picked, HubSpot assigns no one. Check seats and add a catch-all branch.
 - **The rotation looks uneven.** Adding or removing reps from the action resets its counts, and new leads are spread evenly from that point.
@@ -137,11 +137,11 @@ Send a few test entries, one for each branch. Check that each contact got the ri
 - **Reps are greyed out.** They need a paid Sales or Service seat and an accepted invite.
 - **The action is locked.** Free and Starter plans don't include Rotate record to owner. Use round robin meeting pages on Starter, or a form tool that sets the owner for you.
 
-## Tools for HubSpot lead routing
+## Which tools can you use for HubSpot lead routing?
 
 HubSpot's own tools work well once you're on Professional. If you're not, or if you want the lead routed and booked in one step, these tools connect to HubSpot.
 
-### Claritia
+### 1. Claritia
 
 [Claritia](/) is a forms, scheduling and follow-up app built for small B2B teams that want every lead from their website to reach the right rep and book a meeting before they leave the page.
 
@@ -163,7 +163,7 @@ On Starter, each fill creates or updates a HubSpot contact matched by email, and
 
 Claritia is a newer tool, so its app marketplace is smaller than HubSpot's, and its Zapier and Make apps aren't listed yet.
 
-### Chili Piper
+### 2. Chili Piper
 
 [Chili Piper](https://www.chilipiper.com/) is a meeting booking and lead routing platform for B2B revenue teams that want inbound buyers to book with the right rep right away.
 
@@ -171,7 +171,7 @@ When someone submits a form, it qualifies them, routes them by rules such as com
 
 It works with HubSpot and Salesforce, and its Growth plan adds form routing, territory and assignment rules, and fair lead distribution. Growth starts at $15,000 a year with 15 seats, all plans are billed yearly, and it fits larger sales teams.
 
-### Calendly
+### 3. Calendly
 
 [Calendly](https://calendly.com/) is scheduling software for professionals and teams who want people to book meetings without trading emails. You connect your calendars, set hours, buffers, and daily limits, and share booking links for one-on-one, multi-host, or group meetings.
 
@@ -181,7 +181,7 @@ Its Teams plan adds routing forms and round robin at $16 a seat a month billed y
 
 For more options, see our list of the [best lead routing software](/blog/best-lead-routing-software).
 
-## Questions
+## FAQs about HubSpot lead routing
 
 ### Does HubSpot have lead routing?
 
@@ -203,11 +203,11 @@ It sends a form lead to the right meeting page based on their answers. HubSpot l
 
 Most often, no one in the rotation has an active paid Sales or Service seat, or no team was picked. HubSpot then leaves the record with no owner.
 
-### Can a known contact go to their existing owner?
+### Can a known contact go to their existing owner in HubSpot?
 
 Yes. Leave "overwrite existing owner" off in the workflow, and turn on Prioritize contact owner on round robin meeting pages. In Claritia, owner first does the same on Business.
 
-## Get started
+## How do you get started with Claritia?
 
 Write down your rules, check your HubSpot plan, then build the workflow and the meeting page. If your plan doesn't include the rotate action, route from the form instead.
 

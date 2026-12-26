@@ -14,7 +14,7 @@ The difference between inbound and outbound leads comes down to who makes the fi
 
 Below, we compare the two side by side, with examples, and cover how to handle each.
 
-## What should you know about inbound vs outbound leads?
+## Key takeaways
 
 - An inbound lead reached out to you first. An outbound lead is someone your team contacted first.
 - Inbound leads are usually warmer and easier to book. Outbound lets you choose exactly who you talk to.
@@ -63,14 +63,14 @@ The work happens before and after the lead arrives. Before, you make your busine
 
 ## What are examples of inbound and outbound leads?
 
-### What are examples of inbound leads?
+### Inbound lead examples
 
 - An operations lead reads your blog post on a problem they have, then fills in your demo request form.
 - A founder asks a peer for a tool, gets your name and books a call on your site.
 - A buyer finds you on a review site and starts a chat on your pricing page.
 - A marketer downloads your guide and later replies to your follow-up email.
 
-### What are examples of outbound leads?
+### Outbound lead examples
 
 - A rep emails heads of sales at 50 companies that just raised money, and three reply.
 - A founder sends a short LinkedIn message to a buyer they met at an event.
@@ -78,7 +78,7 @@ The work happens before and after the lead arrives. Before, you make your busine
 
 ## What are the pros and cons of inbound and outbound leads?
 
-### What are the pros and cons of inbound leads?
+### Inbound leads pros and cons
 
 **Pros:**
 
@@ -92,7 +92,7 @@ The work happens before and after the lead arrives. Before, you make your busine
 - It takes time before content and search bring steady leads.
 - Leads go cold fast if nobody responds right away.
 
-### What are the pros and cons of outbound leads?
+### Outbound leads pros and cons
 
 **Pros:**
 
@@ -118,15 +118,29 @@ Most teams end up with both. The bigger gain often comes from handling inbound w
 
 ## What are common mistakes with inbound and outbound leads?
 
-- **Treating inbound leads like outbound ones.** Sending a warm demo request into a slow, multi-week sequence.
-- **No owner for inbound leads.** They sit in a shared inbox while reps focus on outbound targets.
-- **Mixing the numbers.** Inbound and outbound convert at different rates, so track them apart.
-- **Losing the source.** Without UTM tags and a source field, you can't tell which leads came from where.
-- **Cold email from your main domain at high volume.** Many teams send outbound from a separate domain to protect their main one.
+### 1. Treating inbound leads like outbound ones
+
+Sending a warm demo request into a slow, multi-week sequence.
+
+### 2. Leaving inbound leads without an owner
+
+They sit in a shared inbox while reps focus on outbound targets.
+
+### 3. Mixing inbound and outbound numbers
+
+Inbound and outbound convert at different rates, so track them apart.
+
+### 4. Losing the lead source
+
+Without UTM tags and a source field, you can't tell which leads came from where.
+
+### 5. Sending cold email from your main domain
+
+Many teams send outbound from a separate domain to protect their main one.
 
 ## Which tools can you use for inbound and outbound leads?
 
-### What is Claritia?
+### 1. Claritia
 
 [Claritia](/) is one platform for email, social, forms and campaigns. Its forms collect inbound leads, start follow-up email workflows and send each lead to your CRM.
 
@@ -134,19 +148,19 @@ Claritia builds a form from one sentence or by reading your website, and drafts 
 
 It covers the inbound side. On Growth, leads go to HubSpot, Pipedrive, Attio and other CRMs. On Pro, each lead can go to the right person based on its answers, with a log of why. It has no built-in meeting booking, so you use a scheduling tool next to it.
 
-### What is lemlist?
+### 2. lemlist
 
 [lemlist](https://www.lemlist.com/) is a sales outreach platform for sales teams that want to find prospects and run outbound campaigns across several channels. It offers a B2B lead database, finds and verifies emails and phone numbers, and enriches leads with data from LinkedIn, company websites and the CRM.
 
 Teams build sequences that mix email, LinkedIn visits and messages, calls, WhatsApp and SMS, handle every reply in one inbox, and watch mailbox and domain health to keep emails out of spam. LinkedIn steps and calls join the same sequence on its Multichannel plan, which suits teams that reach out first.
 
-### What is HubSpot Sales Hub?
+### 3. HubSpot Sales Hub
 
 [HubSpot Sales Hub](https://www.hubspot.com/products/sales) is HubSpot's sales software for sales teams that want to find prospects, work deals and forecast revenue from one workspace tied to the CRM. It tracks leads and deals in pipelines, sends automated email sequences, places and logs calls from a dialer, records meetings, and scores deals by how likely they are to close.
 
 AI tools point out accounts showing buying signals, draft follow-ups and suggest CRM updates, while managers get forecasts, coaching tools and reports. It tracks inbound and outbound leads in the same CRM, reps can enroll contacts in sequences on Professional, and the CRM is free for up to 2 users.
 
-### What is Close?
+### 4. Close
 
 [Close](https://www.close.com/) is a sales CRM for small and growing businesses that want their reps to call, email and text leads without switching between tools. It logs every call, email, text, note and meeting on the lead record, builds smart lists of leads that need attention, and runs automated follow-up workflows across email, phone and SMS.
 

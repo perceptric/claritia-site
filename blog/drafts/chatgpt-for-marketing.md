@@ -1,5 +1,5 @@
 ---
-title: ChatGPT for Marketing: What It Can Do Once It's Connected (2027)
+title: ChatGPT for Marketing: How to Connect It and Use It (2027)
 description: ChatGPT drafts well alone. Connected to your email and social tools, it can read results and fill a calendar. See the setup and a sample week.
 category: AI
 kind: integration
@@ -12,7 +12,7 @@ That second kind of use is where the hours come back. It's also where a careless
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to give ChatGPT a form builder and an email tool to work with.
 
-## Main points
+## Key takeaways
 
 - ChatGPT by itself is good for ideas, first drafts, rewrites and summaries. It can't see your customers or your results unless you show it.
 - Connecting it takes a few minutes per tool. The link is called **MCP**, a shared standard that lets an AI chat use your other apps when you ask.
@@ -20,7 +20,7 @@ That second kind of use is where the hours come back. It's also where a careless
 - For email, Brevo, Mailchimp, Klaviyo and AWeber all mention ChatGPT. Which plan you need varies.
 - Think in three levels: let it look, let it draft, and only later let it act.
 
-## What changes when ChatGPT is connected?
+## What can ChatGPT do for marketing when you connect your tools?
 
 Here's the same request in both worlds. We've used a small bookshop, since its owner has plenty to say and very little time.
 
@@ -34,7 +34,7 @@ Here's the same request in both worlds. We've used a small bookshop, since its o
 
 Notice that the writing is much the same on both sides. The difference is that the connected version knows what happened last time and leaves its work in the right place.
 
-## What is ChatGPT good at without any connections?
+## What can ChatGPT do for marketing without connected tools?
 
 Quite a lot, and it's worth getting comfortable here first. A connected tool with a weak request gives you a weak post, only faster.
 
@@ -45,7 +45,7 @@ Quite a lot, and it's worth getting comfortable here first. A connected tool wit
 
 It's weaker on facts. If you don't give it a date or a price, it may fill the gap with something that sounds right. A good rule is to end each request with "If you're missing a fact, ask me."
 
-### A starting message you can copy
+### What is a good ChatGPT prompt for marketing?
 
 > I run [shop] in [town]. We sell [what] to [who]. We sound [two or three words], and we never say [words you dislike].
 > This month I want [one goal, with a number].
@@ -90,29 +90,29 @@ People often miss that last step. The app may be connected and still not be swit
 
 ChatGPT warns you before you add an app this way, and it's a fair warning. Only add addresses from a company you already trust with your account, and copy them from its official help page. We couldn't open OpenAI's pricing page, so please [check with ChatGPT](https://chatgpt.com/) which plans include Developer mode.
 
-## Look, draft, act: how much should you allow?
+## How much access should you give ChatGPT to your marketing tools?
 
 When you connect a tool, you usually approve everything in one go. What you ask for afterward is up to you, so it helps to move through three stages.
 
-### Weeks one and two: let it look
+### 1. Let ChatGPT read your marketing results
 
 > What did we post in the last 30 days, and which three got the most comments? Read only, please.
 
 Nothing can go wrong here except a wrong answer. Check a couple of numbers against the tool itself. You'll soon learn how far to trust its counting.
 
-### Weeks three and four: let it draft
+### 2. Let ChatGPT draft your marketing posts
 
 > Write two posts about our July reading club and save them as drafts. Don't schedule anything.
 
 Now it's leaving work in your tools. Open each draft there and fix it. If your tool can't save drafts from a chat, keep them in the conversation until you're happy. Pay attention to what you keep changing, because those are lines to add to your starting message.
 
-### After that: let it act, with a stop sign
+### 3. Let ChatGPT publish posts and send emails
 
 > Show me the final text, the network, the date and the time. Wait for me to say "go."
 
 This is the stage where posts are published and emails reach people. Some tools add their own stop as well. Mailchimp says each change is previewed and confirmed before it runs. In Claritia, an email waits for an owner's approval. With others, your "wait for me" is the only one there is.
 
-## A connected week at the bookshop
+## What is an example of using ChatGPT for marketing?
 
 The shop wants 30 children in a summer reading club that starts on Thursday, July 8, 2027. The owner has Metricool for social and Claritia for forms and email, both connected. Here's what she types.
 
@@ -135,7 +135,7 @@ One small caution about the first row. Metricool's free plan goes back 30 days, 
 
 *A form made from one sentence in ChatGPT. The tasting night is sample data.*
 
-## Using ChatGPT for email marketing
+## How to use ChatGPT for email marketing
 
 Email deserves extra care, because you can't take it back.
 
@@ -143,7 +143,7 @@ Start by asking for three subject lines that say what's inside. Then get the dra
 
 What ChatGPT can't do is own the list. You'll still need an email tool to hold your subscribers, manage people who opt out and get your message to the inbox. We compare a few in [the best AI email writers](/blog/ai-email-writer), and there's a longer checklist in [AI email marketing](/blog/ai-email-marketing).
 
-## Where does Claritia fit?
+## How does Claritia work with ChatGPT?
 
 ChatGPT is a fine place to think out loud. What it lacks is a home for the finished work, with your logo, your lists and a record of what was approved.
 
@@ -153,14 +153,14 @@ Two honest limits. Campaigns and social posts can't be reached from ChatGPT yet,
 
 If you're curious, there's no need to sign up first. ChatGPT can build a form from one of Claritia's templates without an account, and you'd have 14 days to claim it.
 
-## How to stay safe
+## How to use ChatGPT for marketing safely
 
 - **Share less than you could.** Ask about "people who joined in June" instead of pasting their names and emails.
 - **Be wary of text from strangers.** Reviews, comments and incoming emails can contain instructions meant to trick an AI. It's fine to have them summed up. Acting on them should stay with you.
 - **Connect only what you use.** Three tools you check are better than nine you've forgotten.
 - **Review your apps each season.** Open the app list in ChatGPT's settings and disconnect the ones you no longer need. It's good to do this when someone leaves, too.
 
-## Questions
+## FAQs about ChatGPT for marketing
 
 ### Can ChatGPT post to social media by itself?
 
@@ -170,23 +170,23 @@ It needs a social tool behind it, such as Buffer or Metricool. With one connecte
 
 It can through a connected email tool. Mailchimp, for example, says you can draft and schedule campaigns from the chat.
 
-### Is ChatGPT enough for a small business's marketing?
+### Is ChatGPT enough for small business marketing?
 
 For writing and planning, it may well be. You'll want an email tool and a scheduler too, and free versions of both exist.
 
-### Do I need Developer mode?
+### Do you need Developer mode to connect tools to ChatGPT?
 
 Only for tools you add by address. If the tool is in ChatGPT's app list, you can connect it from there.
 
-### Will people know that AI wrote it?
+### Can people tell that ChatGPT wrote your marketing?
 
 They might, if you post the first draft. Add one detail that only you would know, such as what a customer said this morning, and it'll sound like you again.
 
-### What if ChatGPT gets a number wrong?
+### What should you do if ChatGPT gets a marketing number wrong?
 
 It happens. Ask it to name the post or campaign that each figure came from, then look that up in the tool before you repeat it.
 
-## Get started
+## How do you get started with Claritia?
 
 Connect one tool you already use, then ask one question: "What did our best post last month have in common with the second best?" Check the answer against your own hunch. It's a friendly first test, and nothing can break.
 

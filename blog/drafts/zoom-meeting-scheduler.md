@@ -14,7 +14,7 @@ A Zoom meeting scheduler turns all of that into a link. The other person opens i
 
 In this guide, we show how to let people book Zoom meetings from a link or a form, step by step, plus fixes for the problems people hit most.
 
-## Main points
+## Key takeaways
 
 - Zoom's own booking app, [Zoom Scheduler](https://www.zoom.com/en/products/appointment-scheduler/), costs $4.99 a user a month billed yearly, or comes with Zoom Workplace Business. Zoom's free plan includes only limited Scheduler features.
 - A booking tool like [Claritia](/) connects to your Zoom account and your Google or Outlook calendar, and creates a new Zoom meeting for each booking.
@@ -22,7 +22,7 @@ In this guide, we show how to let people book Zoom meetings from a link or a for
 - Google Calendar's own booking pages can't add a Zoom link by themselves. You'd have to add it to each event by hand.
 - Other options: [Calendly](https://calendly.com/), [Cal.com](https://cal.com/) and [YouCanBookMe](https://youcanbook.me/) all add Zoom links, even on their free plans.
 
-## What you need
+## What do you need to schedule Zoom meetings?
 
 Before you start, check these four things:
 
@@ -31,7 +31,7 @@ Before you start, check these four things:
 - **Your working hours.** Decide which days and times you take calls, and how much break you need between them.
 - **A place to share the link.** Your email signature, your website, or the end of a form.
 
-## Step 1: Pick the right route
+## Step 1: Choose a Zoom meeting scheduler
 
 Each route fits a different job. Pick one before you set anything up.
 
@@ -44,7 +44,7 @@ Each route fits a different job. Pick one before you set anything up.
 
 Zoom's Schedule button is the classic way: you pick a time and invite people, so it doesn't let anyone choose for themselves. If you want others to pick, go to Step 2 or Step 3. If the meeting starts on your website, Step 4 fits better.
 
-## Step 2: Use Zoom Scheduler
+## Step 2: Set up Zoom Scheduler
 
 Zoom Scheduler is Zoom's booking app. It lets people book time with you from a booking page, and Zoom says every booking makes its own Zoom link, invite and reminders without extra setup.
 
@@ -75,7 +75,7 @@ When the page is ready, the share window gives you the link, a QR code, an email
 
 *The Add to Website tab gives you embed code and lets you set the size, colors and font. Image: [Zoom Developer Docs](https://developers.zoom.us/docs/scheduler/integrate/).*
 
-## Step 3: Or use a booking tool connected to Zoom
+## Step 3: Connect a booking tool to Zoom
 
 A booking tool makes sense if you don't want another Zoom add-on, or if you need a feature Zoom doesn't have, like booking inside a form. Here's how it works in [Claritia](/):
 
@@ -91,7 +91,7 @@ A booking tool makes sense if you don't want another Zoom add-on, or if you need
 
 From then on, each booking makes a new Zoom meeting on the host's account. The join link goes on the calendar event and on the guest's invite. If a step ever has to run again, Claritia reuses the Zoom meeting it already made, so a guest never gets two links. See the [Zoom integration](/integrations/zoom) for the details.
 
-## Step 4: Put the booking inside a form
+## Step 4: Add Zoom booking to a form
 
 When your Zoom calls come from your website, a plain link loses you the chance to ask questions first. A form that ends in booking fixes that.
 
@@ -109,7 +109,7 @@ The visitor answers your questions, then picks a time on the same page, with the
 
 *Right after submit, the thank-you screen opens the calendar of the rep who gets the lead.*
 
-## Step 5: Test your link
+## Step 5: Test a Zoom booking link
 
 Before you share the link widely, book a meeting with yourself from a private browser window. Check four things:
 
@@ -118,7 +118,7 @@ Before you share the link widely, book a meeting with yourself from a private br
 - The time shows in the right time zone.
 - The slot you booked is gone from the page right after.
 
-## Common problems
+## What are common problems with Zoom meeting schedulers?
 
 - **No Zoom link on bookings.** Check that the meeting type's location is set to Zoom and that the host has connected their Zoom account.
 - **Calls end after 40 minutes.** The host is on Zoom's free Basic plan, which limits meetings to 40 minutes. The booking tool can't change Zoom's own limits.
@@ -127,9 +127,9 @@ Before you share the link widely, book a meeting with yourself from a private br
 - **Guests get no reminders.** On Zoom Scheduler's free tier and on Calendly's free plan, automated reminders aren't included. Claritia sends reminders a day and an hour before on every plan.
 - **People book over busy times.** Make sure every calendar you use is connected and counts as busy. Free plans in most tools check only one calendar.
 
-## Tools for scheduling Zoom meetings
+## Which tools can you use to schedule Zoom meetings?
 
-### Claritia
+### 1. Claritia
 
 [Claritia](/) is a forms, scheduling and follow-up app built for small B2B teams that want every lead from their website to reach the right rep and book a meeting before they leave the page.
 
@@ -137,7 +137,7 @@ It builds forms from a sentence or one of 1,000 templates, opens the right perso
 
 Zoom links are on every plan, Free included. Each booking makes a new Zoom meeting on the host's own account, with Google Calendar or Outlook. The free plan has one meeting type on one calendar, and Claritia is a newer tool, with a smaller marketplace and no Zapier or Make apps listed yet.
 
-### Zoom Scheduler
+### 2. Zoom Scheduler
 
 [Zoom Scheduler](https://www.zoom.com/en/products/appointment-scheduler/) is Zoom's booking app for small businesses and sales, support and HR teams that want clients and candidates to book time without trading emails. You share a booking page, and people pick a slot that fits your connected calendars.
 
@@ -147,19 +147,19 @@ Zoom's FAQ says the free tier has one booking page, one calendar and automatic c
 
 [![Zoom Scheduler homepage](/assets/blog/tools/zoom-scheduler.webp)](https://www.zoom.com/en/products/appointment-scheduler/)
 
-### Calendly
+### 3. Calendly
 
 [Calendly](https://calendly.com/) is scheduling software for professionals and teams who want people to book meetings without trading emails. You connect your calendars, set hours, buffers, and daily limits, and share booking links for one-on-one, multi-host, or group meetings. It sends email and text reminders, has routing forms that send website leads to the right teammate, and collects payments.
 
 Newer additions include an AI assistant that finds times over email and a notetaker that writes meeting recaps. Zoom links work on every plan, and on Teams an admin can connect Zoom for the whole team. The free plan has one event type and no automated reminders.
 
-### Cal.com
+### 4. Cal.com
 
 [Cal.com](https://cal.com/) is scheduling software for individuals and companies that want booking links they can shape around their own process. It syncs calendars, detects time zones, sends reminders, and runs video calls through Zoom, Google Meet, Microsoft Teams, or its own Cal Video.
 
 Teams can use round robin, collective events where every host must be free, routing forms, and workflows, plus admin tools such as SAML SSO and audit logs. Its source code is published on GitHub. The free plan is for one user, with unlimited links and calendars.
 
-### YouCanBookMe
+### 5. YouCanBookMe
 
 [YouCanBookMe](https://youcanbook.me/) is an online scheduling tool for small and midsize businesses that want a branded booking page tied to their calendars. It syncs with Google, Apple, Outlook, and Fastmail calendars, and has booking forms with conditional questions, approval of requests before they are confirmed, password protected pages, and paid bookings through Stripe.
 
@@ -167,7 +167,7 @@ It sends confirmations, reminders, and follow-ups by email and SMS, triggers web
 
 For more choices, see our list of the [best Calendly alternatives](/blog/best-calendly-alternatives).
 
-## Questions
+## FAQs about Zoom meeting schedulers
 
 ### Does Zoom have a meeting scheduler?
 
@@ -193,7 +193,7 @@ Yes. Zoom Scheduler and Calendly have round robin on paid plans. In Claritia, ro
 
 Yes, in Claritia. The visitor answers your form, then picks a time on the same page, and the Zoom link is made as soon as they book.
 
-## Get started
+## How do you get started with Claritia?
 
 Connect Zoom once, set it as the location on your meeting type, and stop pasting links into invites.
 

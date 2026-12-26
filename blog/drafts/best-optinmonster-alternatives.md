@@ -12,7 +12,7 @@ OptinMonster still earns its keep when you run lots of offers on a busy site and
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to put a sign-up popup on your site and have a welcome email waiting for everyone who joins.
 
-## Main points
+## Key takeaways
 
 - OptinMonster's low prices are for the first year. Basic goes from $108 to $210 at renewal, and Pro goes from $444 to $870.
 - It doesn't send your newsletters, so most people pay for an email tool as well.
@@ -21,7 +21,7 @@ OptinMonster still earns its keep when you run lots of offers on a busy site and
 
 We read each company's prices on its own page on December 22, 2026. Where there's an introductory price, we've used the normal one.
 
-## What OptinMonster costs after year one
+## How much does OptinMonster cost?
 
 [OptinMonster](https://optinmonster.com/pricing/) charges by the year. What you pay depends on **impressions**, which is roughly how often your campaigns are shown, and on how many websites you have.
 
@@ -38,7 +38,7 @@ To be fair to it, there's a lot here: 700+ templates, targeting by page, time an
 
 [![OptinMonster's homepage](/assets/blog/tools/optinmonster.webp)](https://optinmonster.com/)
 
-## The two-bill problem
+## How much do OptinMonster alternatives cost for 2,500 contacts?
 
 A popup collects the address. Something else has to write to that person. Here's what a full year looks like for a list of 2,500 people who get one email a week.
 
@@ -57,7 +57,7 @@ note: All billed yearly at normal prices, rounded. OptinMonster is the $870 rene
 
 The top figure is easy to miss, because the two bills often arrive months apart. The other rows give you less control over the popup, and that trade is what the rest of this guide is about.
 
-## Seven alternatives compared
+## How do the best OptinMonster alternatives compare?
 
 | Tool | Popup strengths | Sends email | Starts at |
 |---|---|---|---|
@@ -141,7 +141,7 @@ If you're already there and wondering about a move, see our [MailerLite alternat
 - **Price:** the Email plan is $46 a month, or $38 billed yearly, at any list size. We explain the details in our [Flodesk pricing guide](/blog/flodesk-pricing).
 - **Where it falls short:** the free plan is for forms and landing pages, without sending. The page doesn't mention exit intent, and we couldn't tell which plan has A/B tests.
 
-## Three popups are plenty
+## How many popups should a website have?
 
 It's tempting to add one for every page. Three well-chosen ones are usually enough, and it's easier to keep them from piling up on one visitor. This set is written for a garden center, and you can swap in your own offer.
 
@@ -162,13 +162,13 @@ A few courtesies make a difference to how people feel about them:
 
 The [welcome email guide](/blog/welcome-email) has ready-made wording for that first message.
 
-## Is OptinMonster paying for itself?
+## Is OptinMonster worth it?
 
 You can find out with one sum. Divide the yearly price by the people it brings in each year. As an example, say Pro costs you $870 at renewal and collects 80 new subscribers a month. That's 960 a year, or about 91 cents each. If a typical subscriber spends more than that with you, keep it and enjoy it.
 
 If it brings in ten people a month, each one costs $7.25. At that point a simpler popup in your email tool would probably do about as well.
 
-## Questions
+## FAQs about OptinMonster alternatives
 
 ### Is there a free version of OptinMonster?
 
@@ -178,7 +178,7 @@ You can try it free with 500 impressions and the Basic features. When those run 
 
 Sender, for its exit-intent popups and its limit of 2,500 subscribers. Omnisend's free plan is the one to look at for a store with a very small list.
 
-### Do popups still work?
+### Do website popups still work?
 
 They can, when the offer suits the page. The honest way to find out is to count sign-ups for a month with the popup and compare them with the month before.
 
@@ -194,7 +194,7 @@ Yes. Any [Claritia form](/platform/forms) can open as a popup on every plan, tri
 
 If your popups send addresses to an email tool, they're already there. Export anything stored only in OptinMonster before your plan ends.
 
-## Get started
+## How do you get started with Claritia?
 
 Look up two dates and two numbers: when OptinMonster renews, when your email tool renews, and what each will charge. With those side by side, you'll know whether one tool could do both jobs.
 

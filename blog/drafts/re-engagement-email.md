@@ -12,7 +12,7 @@ Here are seven to copy, a two-week plan that puts them in order, and a kind way 
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to find your silent regulars in plain words and draft a note to them the same day.
 
-## Main points
+## Key takeaways
 
 - Decide what "silent" means for your business first. Six months is a long time for a café and no time at all for a furnace repair company.
 - Judge by clicks, replies and orders. Opens are unreliable, because some email apps open messages by themselves.
@@ -20,7 +20,7 @@ Here are seven to copy, a two-week plan that puts them in order, and a kind way 
 - Take out the people who don't respond. It helps your emails reach the ones who want them.
 - At 15,000 contacts, clearing out 5,000 silent ones would take Klaviyo's Email plan from $350 a month to $150.
 
-## Who counts as silent?
+## When should you send a re-engagement email?
 
 Think about how often a happy customer would normally be in touch, then double it. Someone who usually comes every six weeks is worth a note at twelve.
 
@@ -35,7 +35,7 @@ Think about how often a happy customer would normally be in touch, then double i
 
 Before you send, leave out anyone who joined in the last two months, bought recently or has an open question with you. A "we miss you" that lands the day after somebody's order is a bit embarrassing for everyone.
 
-## A two-week plan
+## How to plan a re-engagement email campaign
 
 | Day | Email | What to do with the answers |
 |---|---|---|
@@ -46,11 +46,11 @@ Before you send, leave out anyone who joined in the last two months, bought rece
 
 You don't have to use all three slots. If your list is small, one good question followed by a goodbye does the job.
 
-## 7 re-engagement emails to copy
+## What are 7 re-engagement email templates?
 
 The businesses are invented. Change the news, the names and the dates to your own, and keep the tone: warm, brief and free of guilt.
 
-### 1. Here's what's changed
+### 1. Product update email
 
 **Use it when:** something really is different since they left, even something small.
 
@@ -72,7 +72,7 @@ The businesses are invented. Change the news, the names and the dates to your ow
 
 **The idea behind it:** people often drift away over one small thing, such as a crowded room. Telling them what's different lets them picture a better visit.
 
-### 2. One easy question
+### 2. One-question email
 
 **Use it when:** someone asked about your work and then disappeared. It's especially good for services and business customers.
 
@@ -96,7 +96,7 @@ The businesses are invented. Change the news, the names and the dates to your ow
 
 **The idea behind it:** "no" is as easy to press as "yes," so more people answer. Each reply also tells you what to do next, which a silent list never does.
 
-### 3. The best of what they missed
+### 3. Best content email
 
 **Use it when:** you send a newsletter and people have fallen behind.
 
@@ -122,7 +122,7 @@ The businesses are invented. Change the news, the names and the dates to your ow
 
 **The idea behind it:** a pile of unread emails feels like homework. This throws out the pile and hands over the good bits.
 
-### 4. Choose your own pace
+### 4. Email preferences email
 
 **Use it when:** you write often. For lots of people it's the number of emails that's too much, and they still like you.
 
@@ -148,7 +148,7 @@ The businesses are invented. Change the news, the names and the dates to your ow
 
 **The idea behind it:** it offers something between staying and leaving. Only send it if you can keep the promise, so set up the slower lists before you press send.
 
-### 5. It's about that time
+### 5. Yearly service reminder email
 
 **Use it when:** what you sell has a natural rhythm, such as a yearly check, a refill or a renewal.
 
@@ -176,7 +176,7 @@ The businesses are invented. Change the news, the names and the dates to your ow
 
 **The idea behind it:** they haven't gone off you. The furnace slipped their mind, as furnaces do. Three real dates turn a vague "I should do that" into one tap.
 
-### 6. A small treat
+### 6. Special offer email
 
 **Use it when:** you know they enjoyed it before, and you have room for them.
 
@@ -200,7 +200,7 @@ The businesses are invented. Change the news, the names and the dates to your ow
 
 **The idea behind it:** a treat feels like a gift, while a percentage off can feel like the old price was too high. The line about the other stylist shows there's no sulking.
 
-### 7. The goodbye
+### 7. Goodbye email
 
 **Use it when:** the first two got no answer. This is the one that decides who stays.
 
@@ -224,7 +224,7 @@ The businesses are invented. Change the news, the names and the dates to your ow
 
 **The idea behind it:** the easy path is to leave, so everyone who presses the button really means it. Then keep your word on Friday, because a goodbye followed by another email undoes the trust you've built.
 
-## What to do with the people who stay silent
+## What should you do with inactive subscribers?
 
 This part can sting. You worked hard for those names. It still helps to let them go, and here's why.
 
@@ -250,7 +250,7 @@ That's $200 a month less on [Klaviyo](https://www.klaviyo.com/pricing) and $95 l
 
 Whatever you use, keep a record of everyone who unsubscribed. If you delete them completely and import an old file next year, you could end up writing to people who asked you to stop.
 
-## Setting it up in Claritia
+## How to set up re-engagement emails in Claritia
 
 You can describe the group the way you'd say it out loud, such as "regulars who haven't ordered since spring." [Claritia](/solutions/win-back) turns that into a list you can look through, and new people join it when they fit.
 
@@ -262,7 +262,7 @@ Then ask for the emails: "Write three over two weeks, starting with what's new a
 
 If you'd like a different starting point, our gallery has a page of [win-back email templates](/email-templates/win-back).
 
-## Questions
+## FAQs about re-engagement emails
 
 ### What is a re-engagement email?
 
@@ -284,11 +284,11 @@ Stop emailing them, and archive or suppress them so they don't cost you anything
 
 No. News, a question or a well-timed reminder often does it, and those cost nothing. Save an offer for the second email if you use one at all.
 
-### What's a good re-engagement subject line?
+### What is a good re-engagement email subject line?
 
 Something specific and a little human, like "We moved the scary wall." Lines such as "We miss you" are fine, though people have seen them many times.
 
-## Get started
+## How do you get started with Claritia?
 
 Open your email tool and count the people who haven't clicked anything in six months. Then pick the one email above that sounds most like you and send it to a hundred of them first, so you can read the replies before the rest go out.
 

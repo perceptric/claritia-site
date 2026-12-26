@@ -12,7 +12,7 @@ Both can take months to make up their minds, and most of your work happens in th
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a buyer form and a home value form, each with its own follow-up.
 
-## Main points
+## Key takeaways
 
 - One question on your form does the sorting: are you buying, selling or both?
 - For buyers, ask what they need before you send any listings. People stop opening alerts that don't fit.
@@ -20,7 +20,7 @@ Both can take months to make up their minds, and most of your work happens in th
 - Describe the home and leave out who it would suit. It's safer under fair housing rules, and it's better writing.
 - After an open house, email the visitors that evening and the owner by midweek.
 
-## What's on their mind, month by month
+## Why should real estate agents email buyers and sellers separately?
 
 | | A buyer is wondering… | A seller is wondering… |
 |---|---|---|
@@ -31,7 +31,7 @@ Both can take months to make up their minds, and most of your work happens in th
 
 Read across any row and you can see the problem with one newsletter for everybody. "Five ways to add value to your kitchen" is no use to someone who's renting, and "how to win a bidding war" can make a seller nervous about you.
 
-## Sort people with one question
+## How to segment a real estate email list
 
 Put the question first on every form you use: website, open house sign-in and the link in your profile.
 
@@ -41,7 +41,7 @@ Put the question first on every form you use: website, open house sign-in and th
 
 You can start from our [buyer inquiry form](/templates/real-estate-buyer-inquiry) and [home value request](/templates/real-estate-home-value-request).
 
-## The buyer list
+## What emails should a real estate agent send to buyers?
 
 | Email | When | What it does |
 |---|---|---|
@@ -53,7 +53,7 @@ You can start from our [buyer inquiry form](/templates/real-estate-buyer-inquiry
 
 Between these, send homes that match what they told you. Here are three of the five in full.
 
-### Buyer email 1: before you send a single listing
+### 1. First email to a home buyer
 
 > **Subject:** Three questions before I send you any houses
 >
@@ -70,7 +70,7 @@ Between these, send homes that match what they told you. Here are three of the f
 > Noelle Bascombe
 > [Your brokerage, and any license details your state asks for]
 
-### Buyer email 4: how to look at a house
+### 2. House viewing tips email
 
 > **Subject:** What I do in the first five minutes of a viewing
 >
@@ -90,7 +90,7 @@ Between these, send homes that match what they told you. Here are three of the f
 >
 > Noelle
 
-### Buyer email 5: the check-in
+### 3. Check-in email
 
 > **Subject:** Still looking, or taking a breather?
 >
@@ -110,7 +110,7 @@ Between these, send homes that match what they told you. Here are three of the f
 
 Each button can start something different. The first keeps the listings going, the second switches to one note a month, and the third takes them off the buyer list before they get an alert for a house they no longer need.
 
-## The seller list
+## What emails should a real estate agent send to sellers?
 
 | Email | When | What it does |
 |---|---|---|
@@ -122,7 +122,7 @@ Each button can start something different. The first keeps the listings going, t
 
 Sellers go slower than buyers, so the gaps are longer. Someone who asks for a value in January may only be testing the idea for next summer.
 
-### Seller email 1: the honest number
+### 1. Home value email
 
 > **Subject:** 14 Fenn Street: a range, and what would change it
 >
@@ -140,7 +140,7 @@ Sellers go slower than buyers, so the gaps are longer. Someone who asks for a va
 >
 > Noelle
 
-### Seller email 2: what to fix and what to leave
+### 2. Home preparation email
 
 > **Subject:** Please don't replace the kitchen
 >
@@ -161,7 +161,7 @@ Sellers go slower than buyers, so the gaps are longer. Someone who asks for a va
 >
 > Noelle
 
-### Seller email 4: a sale near you
+### 3. Nearby home sale email
 
 > **Subject:** The blue house on Fenn Street sold
 >
@@ -177,7 +177,7 @@ Sellers go slower than buyers, so the gaps are longer. Someone who asks for a va
 
 Leave the blanks until you have the real sale in front of you. This email takes the most effort of the six, and it's the one that shows you know the street.
 
-## Describe the home, and leave out the "ideal" buyer
+## How does the Fair Housing Act apply to real estate emails?
 
 In the US, the Fair Housing Act bans ads that show a preference or a limit based on a protected trait. [The federal rule lists examples of wording to avoid](https://www.law.cornell.edu/cfr/text/24/100.75). Your emails and posts are advertising too, so the same care belongs in them.
 
@@ -193,7 +193,7 @@ The same goes for choosing who gets an email. Pick people by what they asked for
 
 We're a marketing tool, and this is only a starting point. Your state or city may have rules of its own, so ask your broker to look over your templates before you switch them on.
 
-## An open house, hour by hour
+## What emails should you send before and after an open house?
 
 Say the open house is Sunday from 1 to 3.
 
@@ -209,20 +209,31 @@ The Wednesday email is easy to forget. Owners spend that Sunday walking around a
 
 For the sign-in sheet, a form on a tablet saves you from guessing at handwriting. We have an [open house form](/templates/real-estate-open-house) you can put on one.
 
-## After the keys
+## What should a real estate agent email to past clients?
 
 Past clients are the people most likely to recommend you, so keep a third, small list for them. Once or twice a year is plenty.
 
 Good moments are the first cold week (how to shut off the outdoor faucet), the anniversary of the move and the month when property tax letters arrive. Ask nothing, or ask one small thing: "Who fixed your roof? A client needs somebody good."
 
-## Where agents run into trouble
+## What are common real estate email marketing mistakes?
 
-- **Sending everything to everyone.** A renter with a small budget who keeps getting luxury listings will leave, and you may never learn that they had a wealthy aunt.
-- **Going silent under contract.** The weeks between offer and closing are the most nervous of all. One short "here's what happens this week" message each Friday saves a lot of calls.
-- **Alerts for homes that are gone.** Check the status on the morning you send. Falling for a sold house is a sore start to a relationship.
-- **Writing like a listing.** "Stunning, must-see gem" tells nobody anything. "The kitchen gets sun until four" does.
+### 1. Sending everything to everyone
 
-## What you'd need to send all this
+A renter with a small budget who keeps getting luxury listings will leave, and you may never learn that they had a wealthy aunt.
+
+### 2. Going quiet once a home is under contract
+
+The weeks between offer and closing are the most nervous of all. One short "here's what happens this week" message each Friday saves a lot of calls.
+
+### 3. Sending alerts for sold homes
+
+Check the status on the morning you send. Falling for a sold house is a sore start to a relationship.
+
+### 4. Writing emails like a property listing
+
+"Stunning, must-see gem" tells nobody anything. "The kitchen gets sun until four" does.
+
+## Which tools can you use for real estate email marketing?
 
 [Claritia](/solutions/real-estate) fits agents who want the forms, both sequences and the listing posts in one place. The answer to your first question can send people down two paths. You can also save a group such as "buyers who asked about Larkfield," then write one line about a new listing to get an email for that group and posts for Instagram and Facebook. It all waits for your approval.
 
@@ -237,13 +248,13 @@ You'll have to tell it about each listing, since there's no MLS connection in ou
 - **[Follow Up Boss](https://www.followupboss.com/pricing)** is a CRM made for real estate teams, with texting, automated follow-up and leads shared out by price or ZIP code. It starts at $69 a month, or $58 per user if you pay yearly.
 - **[MailerLite](https://www.mailerlite.com/pricing)** is a good home for a newsletter on its own, at $19 a month for 1,000 people.
 
-## Questions
+## FAQs about email marketing for real estate
 
 ### What should a real estate agent put in a newsletter?
 
 One local sale and what it means, one practical tip and one question. If you serve both groups, write two versions, since a seller and a buyer read the same sale very differently.
 
-### How often should I email buyers?
+### How often should a real estate agent email buyers?
 
 Send matching homes as they come up, with a limit of about two alerts a week. Add a how-to every few weeks for people who aren't ready yet.
 
@@ -255,11 +266,11 @@ Try open house sign-ins, a home value form and a guide to one area that sticks t
 
 If you need a CRM with calls and texts, look at Follow Up Boss or HighLevel. If you want forms, email and social posts from one tool, try Claritia, and if you only send a newsletter, MailerLite costs less.
 
-### Do I need to include my brokerage's name in emails?
+### Do real estate emails need to include the brokerage's name?
 
 Many agents do in every email, and your state may require certain details. Your broker will know exactly what has to appear and where.
 
-## Get started
+## How do you get started with Claritia?
 
 Look at the last ten people who contacted you and write B, S or both beside each name. Then send the right first email to whoever has gone longest without hearing from you.
 

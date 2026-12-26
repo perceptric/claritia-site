@@ -12,7 +12,7 @@ Its homepage says it does email marketing and "nothing else." That's a lovely pr
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to turn your next letter into posts and a sign-up form as well.
 
-## Main points
+## Key takeaways
 
 - If your trouble is one login, one form or missing old reports, move to EmailOctopus Pro and stay. It's $20 a month for 2,500 subscribers.
 - Nearly every alternative costs more. At 5,000 subscribers, Pro is $31.50, Flodesk is $46 and MailerLite is $49.
@@ -20,7 +20,7 @@ Its homepage says it does email marketing and "nothing else." That's a lovely pr
 - Want to stay free? Sender's plan holds 2,500 people too, with 5,000 more emails a month and automations included.
 - We've added a one-page handover note you can copy, so the newsletter survives a change of tool or a change of editor.
 
-## What did you wish for last month?
+## When do you need an EmailOctopus alternative?
 
 You can usually hear it when a newsletter outgrows its tool. Find the sentence that sounds like your team.
 
@@ -37,7 +37,7 @@ You can usually hear it when a newsletter outgrows its tool. Find the sentence t
 
 The first three rows are limits of the free plan. [Pro](https://emailoctopus.com/pricing) lifts all of them, and it takes the EmailOctopus logo off your emails. If yours is one of those, you've got your answer for the price of a couple of pizzas.
 
-## What the extra features cost
+## How much do EmailOctopus alternatives cost?
 
 :::chart
 title: How much more than EmailOctopus Pro, each month
@@ -155,7 +155,7 @@ With over 300 connections, [Mailchimp](https://mailchimp.com/) can often link to
 
 **Look elsewhere if** price brought you to EmailOctopus. Standard is more than three times as much at 5,000 contacts, and unsubscribed people count until you archive them.
 
-## A handover note for whoever sends the next one
+## What should a newsletter handover note include?
 
 Newsletters often stop when the person who runs them moves on. This page takes ten minutes to fill in, and it helps you just as much if you're the one changing tools. Copy it into a shared document.
 
@@ -185,7 +185,7 @@ Newsletters often stop when the person who runs them moves on. This page takes t
 
 The "next three" part is the most useful bit. An editor with three ideas in hand rarely misses a month. If you'd like a few more, we keep a list of [newsletter ideas](/blog/newsletter-ideas).
 
-## When EmailOctopus is still your best friend
+## When should you stay with EmailOctopus?
 
 - You send a letter, people read it, and nobody has asked for anything more.
 - You're under 2,500 subscribers and happy on the free plan.
@@ -194,9 +194,9 @@ The "next three" part is the most useful bit. An editor with three ideas in hand
 
 There's no rule that says a growing newsletter needs a bigger tool. Many wonderful ones have been plain text for years.
 
-## Questions
+## FAQs about EmailOctopus alternatives
 
-### Is anything cheaper than EmailOctopus?
+### Is there a cheaper alternative to EmailOctopus?
 
 Zoho Campaigns is, by a little, at some sizes: $17 a month for 2,500 contacts, against $20. The two are almost the same at 5,000, and EmailOctopus is cheaper at 10,000. It's also a busier tool, as we explain in [Zoho Campaigns alternatives](/blog/best-zoho-campaigns-alternatives).
 
@@ -204,19 +204,19 @@ Zoho Campaigns is, by a little, at some sizes: $17 a month for 2,500 contacts, a
 
 It lists them as a feature. The marks in its comparison table weren't readable when we saved the page, so check that they're on the plan you want.
 
-### What about Substack?
+### Is Substack a good EmailOctopus alternative?
 
 [Substack](https://substack.com/going-paid) is free to use and suits personal writing. If you charge readers, it keeps 10% plus card fees. For a business or a club, one of the tools above will usually feel more like your own.
 
-### How do I move my subscribers over?
+### How do I move my subscribers from EmailOctopus to another tool?
 
 Download them as a file, along with the people who've unsubscribed, and upload both to the new tool. Send your next issue as usual and add a line saying you've moved house, in case it looks a bit different. Then change the form on your website.
 
-### Which one is best for a small charity?
+### Which newsletter tool is best for a small charity?
 
 EmailOctopus or MailerLite, since both have nonprofit discounts and take little time to run. If appeals also need posts and forms, try Claritia during its free month and see if it saves your volunteers some evenings.
 
-## Get started
+## How do you get started with Claritia?
 
 Ask the two people who help with your newsletter what they wish it could do. If you hear the same answer twice, that's the tool to try. If you hear "nothing, it's great," enjoy it.
 

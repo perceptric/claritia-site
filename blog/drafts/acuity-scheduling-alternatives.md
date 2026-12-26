@@ -14,7 +14,7 @@ For a salon, a studio or a coach with a few staff, those limits add up. Find the
 
 Below, we compare 8 Acuity Scheduling alternatives on free plans, prices, payments, reminders and team booking, and say what you give up with each.
 
-## Main points
+## Key takeaways
 
 - Acuity has no free plan. Its paid plans run from $16 to $55 a month billed yearly, priced by number of calendars.
 - For a free plan with staff, [Setmore](https://www.setmore.com/) lets up to four people take bookings for $0, with payments included.
@@ -47,7 +47,7 @@ Start with what you sell and who books it. Then check these five things:
 - **Reminders.** Check if text reminders are included or cost extra credits.
 - **Packages and classes.** If clients prepay for sessions or join group classes, check that the tool sells them.
 
-## The 8 best Acuity Scheduling alternatives in 2026
+## What are the 8 best Acuity Scheduling alternatives in 2026?
 
 Prices checked November 2026.
 
@@ -98,7 +98,7 @@ For a service business, that means your intake questions and your calendar sit o
 - **Per seat pricing:** A business with many bookable staff pays for each one.
 - **Newer tool:** No native mobile app, a smaller marketplace, and Zapier and Make apps aren't listed yet.
 
-### Price and plans
+### Pricing
 
 You can start on the free plan with no card. Paid plans are priced per seat, and a seat is a teammate people can book a meeting with.
 
@@ -134,7 +134,7 @@ Setmore books one-on-one appointments and group classes, sends email and text re
 - **No two-way sync on free:** Two-way calendar sync is on Pro.
 - **Text credits:** Pro includes 500 SMS credits a month per user, with more bought in the app.
 
-### Price and plans
+### Pricing
 
 - **Free:** $0 for up to 4 users.
 - **Pro:** $5 a user a month billed yearly, or $12 billed monthly.
@@ -166,7 +166,7 @@ It sends reminders by email, SMS and WhatsApp, and takes payments online or in p
 - **Texts cost extra:** SMS comes in packs, at $8 for 100 credits.
 - **More to learn:** The long list of add-ons takes time to set up.
 
-### Price and plans
+### Pricing
 
 - **Free:** $0 for 1 provider and 50 bookings a month.
 - **Basic:** $11.90 a month billed yearly ($13.90 monthly), with 5 providers and 100 bookings.
@@ -199,7 +199,7 @@ It sends email and text reminders, has routing forms that send website leads to 
 - **Per seat:** Every host pays, so a staff of five costs five seats.
 - **Less for salons and studios:** No waitlist or gift certificates listed.
 
-### Price and plans
+### Pricing
 
 - **Free:** $0, with 1 event type.
 - **Standard:** $10 a seat a month billed yearly ($12 monthly).
@@ -231,7 +231,7 @@ Routing forms qualify leads before they book, workflows send email and SMS and u
 - **Payments need Premium:** Basic doesn't connect payment providers.
 - **Rooms cost extra:** Resources like rooms and equipment are paid add-ons.
 
-### Price and plans
+### Pricing
 
 - **Free:** $0 for 1 user.
 - **Basic:** $6 a user a month billed yearly ($8 monthly).
@@ -262,7 +262,7 @@ It sends confirmations, reminders, and follow-ups by email and SMS, triggers web
 - **Free cap:** 30 bookings a month on one booking page.
 - **Reminders cost extra:** Reminder emails and SMS start on Individual.
 
-### Price and plans
+### Pricing
 
 - **Free:** $0, with 1 calendar, 1 booking page and 30 bookings a month.
 - **Individual:** $8.10 a month billed yearly ($9 monthly).
@@ -295,7 +295,7 @@ Clients can pay through Stripe or PayPal when they book, buy session packages or
 - **Few texts:** SMS reminders are 10 a month on Agency Lifetime, US and Canada only.
 - **One calendar on free:** More calendars need a paid plan.
 
-### Price and plans
+### Pricing
 
 - **Free:** $0.
 - **Individual Lifetime:** $29 one time.
@@ -327,14 +327,14 @@ Teams can use round robin, collective events where every host must be free, rout
 - **Built for meetings:** No packages, memberships or gift certificates listed.
 - **Many settings:** The long list of options takes time to learn.
 
-### Price and plans
+### Pricing
 
 - **Free:** $0 for 1 user.
 - **Teams:** $12 a user a month billed yearly.
 - **Organizations:** $28 a user a month billed yearly.
 - **Enterprise:** Custom pricing.
 
-## Which Acuity Scheduling alternative should you pick?
+## Which Acuity Scheduling alternative should you choose?
 
 - If your bookings start on your website and you want intake questions in front of the calendar, pick [Claritia](/).
 - If you have up to four staff and want to pay nothing, pick [Setmore](https://www.setmore.com/).
@@ -343,7 +343,7 @@ Teams can use round robin, collective events where every host must be free, rout
 - If you want to pay once and sell packages, pick [TidyCal](https://tidycal.com/).
 - If Acuity Standard covers your staff and features, staying is fine. See [Acuity Scheduling pricing](/blog/acuity-scheduling-pricing) to check the plan math.
 
-## Questions
+## FAQs about Acuity Scheduling alternatives
 
 ### Is there a free alternative to Acuity Scheduling?
 
@@ -357,15 +357,15 @@ Usually it's the lack of a free plan, the single calendar on Starter, and featur
 
 For a small staff, Setmore Pro is $5 a user a month billed yearly and Zoho Bookings Basic is $6. TidyCal sells lifetime plans from $29 one time.
 
-### Is Calendly better than Acuity?
+### Is Calendly better than Acuity Scheduling?
 
 For meetings with leads, clients or candidates, Calendly usually fits better. For appointment businesses that need intake forms, packages and memberships, Acuity often does. See our [Calendly vs Acuity](/blog/calendly-vs-acuity) comparison.
 
-### Which Acuity alternative supports HIPAA?
+### Which Acuity Scheduling alternative supports HIPAA?
 
 Setmore Pro includes a signed BAA, SimplyBook.me lists HIPAA from Standard, and Cal.com lists it on Organizations. Check each vendor's terms for your practice before you switch.
 
-## Get started
+## How do you get started with Claritia?
 
 If you want your intake questions and your calendar on one page, you can start on Claritia for free. Build a form from a template, connect your calendar and share the link.
 

@@ -12,7 +12,7 @@ Choosing gets easier once you know two things: which payment service you already
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to build the form and the emails that follow it, then add payments when you choose a paid plan.
 
-## Main points
+## Key takeaways
 
 - Tally, Paperform, Cognito Forms and Jotform can all take a payment on their free plans, within their limits.
 - Tally and Paperform say outright that they add no fee. Your processor (Stripe, PayPal or Square, for example) still charges its own.
@@ -22,7 +22,7 @@ Choosing gets easier once you know two things: which payment service you already
 
 All prices come from each company's own page, read on December 22, 2026.
 
-## Start with the payment service you already have
+## Which payment processors work with online forms?
 
 A **payment processor** is the company that charges the card and sends the money to your bank. The form passes the amount along. If you already take cards through one of these, it makes sense to stay with it, so your records and payouts remain in one place.
 
@@ -37,7 +37,7 @@ A **payment processor** is the company that charges the card and sends the money
 
 Cognito Forms and Jotform both take payments, but their pricing pages don't say which processors they work with. It's a quick question for their support teams before you build anything.
 
-## The seven tools side by side
+## How do the best online forms with payment compare?
 
 | Tool | First plan with payments | Fee the form tool adds |
 |---|---|---|
@@ -53,7 +53,7 @@ Cognito Forms and Jotform both take payments, but their pricing pages don't say 
 
 We make Claritia, so we're not neutral. To keep things fair, we compared everyone on processors, plan limits and stated fees, and each entry says what we couldn't confirm.
 
-## 1. Claritia: when paying is the start of a conversation
+## 1. Claritia
 
 In [Claritia](/platform/forms), a payment can set off the next email by itself. The parent who pays a party deposit gets a thank-you straight away, then a "what to wear and where to park" note a few days later. You approve the emails once, and they run from there.
 
@@ -66,7 +66,7 @@ In [Claritia](/platform/forms), a payment can set off the next email by itself. 
 - **Processors:** [Stripe](/integrations/stripe), [PayPal](/integrations/paypal) and [Square](/integrations/square). The money goes to your own account, and we never hold it.
 - **The catch:** payments aren't part of the 30-day trial, and there's no lasting free plan. If all you need is a pay button, Tally does it for nothing.
 
-## 2. Tally: when you'd like to pay nothing
+## 2. Tally
 
 [Tally](https://tally.so/) puts Stripe payments, calculations and logic on its free plan, with unlimited forms and submissions under a fair use policy. For a small club or a side project, that's hard to argue with.
 
@@ -77,7 +77,7 @@ In [Claritia](/platform/forms), a payment can set off the next email by itself. 
 - **Processors:** Stripe only, as far as its pages say.
 - **The catch:** the free form carries Tally's branding, and emails to the buyer need Pro ($29 a month, or $24 billed yearly).
 
-## 3. Paperform: when the form has to sell as well
+## 3. Paperform
 
 [Paperform](https://paperform.com/) lets you put photos and text between the questions, so one page can explain the pottery party and take the money. Four processors work on every plan, and it says it takes no cut of your sales.
 
@@ -88,7 +88,7 @@ In [Claritia](/platform/forms), a payment can set off the next email by itself. 
 - **Processors:** Stripe, PayPal, Square and Braintree.
 - **The catch:** Free stops at 30 submissions a month, and Pro is $49 a month billed yearly. That's a big step for a single event.
 
-## 4. Cognito Forms: when you take orders every month
+## 4. Cognito Forms
 
 [Cognito Forms](https://www.cognitoforms.com/) includes payments on all its plans, and the first paid one is only $24 a month ($19 billed yearly) for 2,000 entries. It's a steady choice for order forms that never really close.
 
@@ -99,7 +99,7 @@ In [Claritia](/platform/forms), a payment can set off the next email by itself. 
 - **Processors:** not named on the pricing page.
 - **The catch:** Free and Pro are for one user. A shared account for a committee starts with Team, at $62 a month or $49 billed yearly.
 
-## 5. Jotform: when you want to start from a template
+## 5. Jotform
 
 [Jotform](https://www.jotform.com/) has more than 20,000 templates, so there's a fair chance someone has already laid out the form you're picturing.
 
@@ -110,7 +110,7 @@ In [Claritia](/platform/forms), a payment can set off the next email by itself. 
 - **Processors:** not named on the pricing page.
 - **The catch:** payments have their own monthly limit, separate from submissions. It's easy to look at the bigger number and miss the smaller one. Every plan below Enterprise is for one user too, so our [Jotform alternatives](/blog/best-jotform-alternatives) may help if you share the work.
 
-## 6. Gravity Forms: when your site runs on WordPress
+## 6. Gravity Forms
 
 [Gravity Forms](https://www.gravityforms.com/) is a plugin, so the form lives inside your own WordPress site and you pay by the year. [WPForms](https://wpforms.com/pricing/) is the other well-known choice. Its payments come with Pro, normally $399 a year, and it promises no transaction fees.
 
@@ -121,7 +121,7 @@ In [Claritia](/platform/forms), a payment can set off the next email by itself. 
 - **Processors:** Stripe, Square, PayPal Checkout and Mollie on Pro. Elite adds 2Checkout.
 - **The catch:** the $59 Basic license has no payment add-ons at all, and someone has to keep the plugin updated.
 
-## 7. Wufoo: when your processor is a less common one
+## 7. Wufoo
 
 [Wufoo](https://www.wufoo.com/) names eight payment services, the longest list here. It's also the only one of the seven that mentions Authorize.Net and USAePay.
 
@@ -132,7 +132,7 @@ In [Claritia](/platform/forms), a payment can set off the next email by itself. 
 - **Processors:** Stripe, PayPal, Square, Authorize.Net, Braintree, Chargify, Freshbooks and USAePay.
 - **The catch:** payments start on Professional, which is $399 for the year.
 
-## What 120 ticket orders would cost you
+## How much does an online form with payment cost?
 
 Now for the choir. Say 120 people order in the same month. A family of four buying together fills in the form once, so that's one order and one submission.
 
@@ -148,7 +148,7 @@ Now for the choir. Say 120 people order in the same month. A family of four buyi
 
 Processor fees come on top in every row. Wufoo, Jotform and Paperform also offer monthly billing, and their pages showed us only the yearly price, so check the monthly one if you sell tickets once a year.
 
-## How to set up a deposit that doesn't cause arguments
+## How to take a deposit with an online form
 
 Our pottery studio charges $30 a child, so a party of 12 is $360. A 25% deposit is $90, which leaves $270 to pay later. The sums are easy. Misunderstandings usually come from the wording, so it helps to put these four lines right above the pay button:
 
@@ -159,14 +159,14 @@ Our pottery studio charges $30 a child, so a party of 12 is $360. A 25% deposit 
 
 Change the names, dates and refund terms to match your own. Then build a second, shorter form for the balance and send its link a week before the date, so nobody has to bring cash on the day.
 
-## Before you share the link
+## How to test an online form with payment
 
 1. Pay a small real amount yourself, on your phone. You'll see what your buyers see, including any step that feels slow.
 2. Check that the money shows up in your processor account under a name people will recognize on their statement.
 3. Refund it. That way you'll already know the steps when a customer needs one.
 4. Read the confirmation message. It should say what was paid, what happens next and who to contact.
 
-## Questions
+## FAQs about online forms with payment
 
 ### Can I take payments with a free online form?
 
@@ -176,23 +176,23 @@ Yes. Tally has no set submission limit under fair use, Paperform allows 30 submi
 
 Neither one lists payments on the pages we read. You could paste a payment link into the thank-you message, but you'd have to match each payment to its answer by hand.
 
-### Do form builders take a percentage of each sale?
+### Do form builders take a percentage of each payment?
 
 Tally, Paperform and WPForms say they don't. In Claritia, buyers pay your own processor account directly. For any tool that doesn't mention a cut, ask before you launch.
 
-### Is it safe to ask for card details in a form?
+### Is it safe to ask for card details in an online form?
 
 Use the tool's own payment field, which hands the card to your processor. Please don't ask for a card number in an ordinary text box, because it would then sit in your list of answers for anyone with access to read.
 
-### Can a form charge a different price depending on the answers?
+### Can an online form charge a different price depending on the answers?
 
 Often, yes. Claritia works out prices on every plan and charges them from Growth. Paperform does it from Pro. For the others, try your real price list in a trial first.
 
-### What's best for a quote that turns into a payment?
+### What is the best online form for a quote with payment?
 
 Pick a form that calculates the total and can charge part of it. That's what the catering example above does, and it saves you from writing the same quote by email again and again.
 
-## Get started
+## How do you get started with Claritia?
 
 Write down your processor and your busiest month's number of payments. Those two facts will usually cut this list to two names. Build the same small form in both, pay yourself a dollar, and keep whichever felt clearer.
 

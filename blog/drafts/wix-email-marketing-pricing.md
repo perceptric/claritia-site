@@ -15,7 +15,7 @@ One thing up front: Wix's help pages explain these plans, but they don't print t
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** if you've outgrown 200 emails and want your posts and sign-up forms in the same place.
 
-## Main points
+## Key takeaways
 
 - Wix charges by emails sent. One newsletter to 50 people uses 50 of your monthly emails.
 - The free allowance is [200 emails a month](https://support.wix.com/en/article/email-marketing-understanding-your-monthly-balance), and it starts fresh on the first of each month.
@@ -23,7 +23,7 @@ One thing up front: Wix's help pages explain these plans, but they don't print t
 - When you run out, newsletters stop, and so do promotional automations. Order confirmations and password emails keep going.
 - Paid prices and the send limit on each paid plan weren't on the pages we read on December 22, 2026, so please check both in your account.
 
-## What do you get with each Wix email plan?
+## What does each Wix email marketing plan include?
 
 This is what Wix's help pages confirm. The two rows marked "in your account" are the ones to look up yourself.
 
@@ -40,7 +40,7 @@ Wix says [upgrading](https://support.wix.com/en/article/email-marketing-upgradin
 
 It's worth giving some thought to the own-domain row. An email from hello@yourstudio.com tends to feel more trustworthy than one from a shared address, and it helps readers recognize you. If that's important to you, plan on Core or above.
 
-## How many emails do you need?
+## How many emails do you need in a Wix email marketing plan?
 
 Multiply the people on your list by the emails you send them in a month. Then add your automated emails.
 
@@ -57,7 +57,7 @@ The bold numbers are where the free plan runs out.
 
 Let's say you teach yoga and your site runs on Wix. You have 320 students on your list and send a class update twice a month, which is 640 emails. Twenty new people join each month and get a two-part welcome, so that's 40 more. You need about 680 emails a month, and it's sensible to look for a plan with room for 1,000.
 
-## What counts toward the limit?
+## What counts toward the Wix email marketing limit?
 
 Wix is clear about this part, and a couple of the rules may surprise you.
 
@@ -76,7 +76,7 @@ Wix is clear about this part, and a couple of the rules may surprise you.
 Every person who gets a copy counts as one email, so 50 people and one newsletter is 50.
 :::
 
-## How to find your Wix email price
+## How to find your Wix email marketing price
 
 It takes about two minutes, and you won't be charged for looking.
 
@@ -88,7 +88,7 @@ It takes about two minutes, and you won't be charged for looking.
 
 That last sum keeps you honest about size. A plan with 5,000 emails looks generous, but if you send 700, the other 4,300 do nothing for you.
 
-## What's a fair price? A few to compare with
+## How much do other email marketing tools cost compared with Wix?
 
 Since we can't print Wix's numbers, here's what other tools charge for a similar amount of sending. All are billed monthly, and we read them on December 22, 2026.
 
@@ -103,14 +103,14 @@ Since we can't print Wix's numbers, here's what other tools charge for a similar
 
 Our yoga teacher's 680 emails would fit the free Zoho plan. She'd be giving up the convenience of having everything in the Wix dashboard, and moving takes an evening. If Wix quotes her a few dollars a month, staying is the easy choice. If it's more than about $15, the alternatives are worth a look.
 
-## How to make a small allowance go further
+## How to send fewer emails with Wix email marketing
 
 - **Split your list by interest.** Send the kids' class news to parents and the evening schedule to adults. Each person gets fewer emails, and so does your balance.
 - **Take out people who've gone quiet.** If someone hasn't opened anything in a year, one last friendly "still interested?" email costs you one send and may save dozens.
 - **Turn two short emails into one.** Many small businesses can combine their news and their offer, and readers tend to appreciate it.
 - **Save your last 50 emails.** Automations share the same balance, so if a newsletter uses it all up, new subscribers won't get their welcome until it resets.
 
-## When is it time to use something other than Wix?
+## When should you use an alternative to Wix email marketing?
 
 Wix email is a good fit when your site, bookings or store already live there, your list is small and one person does everything. Having it all in one dashboard saves real time.
 
@@ -122,7 +122,7 @@ That second case is where [Claritia](/platform/email) comes in. You type what yo
 
 *You describe the email on the left and see it take shape on the right. The coffee brand is sample data.*
 
-## Questions
+## FAQs about Wix email marketing pricing
 
 ### Is Wix email marketing free?
 
@@ -132,7 +132,7 @@ Yes, up to 200 emails a month, with the editor, templates, automated emails and 
 
 You get the free 200 emails, but a paid site plan doesn't raise that number. Wix sells email plans on their own.
 
-### What happens if I go over my Wix email limit?
+### What happens if you go over your Wix email limit?
 
 New campaigns won't send until your balance resets or you upgrade. There's no surprise charge mentioned on the help page. Messages your customers rely on, such as order confirmations from Wix apps, continue as normal.
 
@@ -140,11 +140,11 @@ New campaigns won't send until your balance resets or you upgrade. There's no su
 
 Custom automations all count. App automations marked as business emails, such as a shipping notice, don't. You can check an automation's email type if you're unsure.
 
-### Can I send Wix emails from my own domain?
+### Can you send Wix emails from your own domain?
 
 Yes, on Core and Advanced, once a domain is connected to your site. If you later disconnect it, old links to your emails stop working.
 
-## Get started
+## How do you get started with Claritia?
 
 Work out your monthly number with the table above, then open your dashboard and compare it with the plans you're shown. Ten minutes of sums now can save you from paying for the wrong size all year.
 

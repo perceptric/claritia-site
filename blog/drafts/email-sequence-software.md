@@ -12,7 +12,7 @@ First, though, it helps to know there are two kinds of sequence sold under this 
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to go from one sentence about your offer to a drafted sequence you can edit.
 
-## Main points
+## Key takeaways
 
 - A marketing sequence goes to people who asked to hear from you. A cold sales sequence goes to people who've never heard of you.
 - All seven tools here are for the first kind. [Claritia](/platform/email) isn't built for cold outreach, so please don't choose it for that.
@@ -20,7 +20,7 @@ First, though, it helps to know there are two kinds of sequence sold under this 
 - GetResponse's lowest plan allows one automation. If you want three sequences, compare its next plan up.
 - A sequence sends less email than you'd guess. Five emails to 300 new people is 1,500 a month.
 
-## Marketing sequence or cold sales sequence?
+## What is the difference between a marketing and a cold sales sequence?
 
 | | Marketing sequence | Cold sales sequence |
 |---|---|---|
@@ -35,7 +35,7 @@ If you load a bought list into a marketing tool, people will mark the emails as 
 
 When a salesperson needs to nudge someone they've already spoken to, that's a third thing, and a few personal emails will do. We have [follow-up emails you can copy](/blog/sales-follow-up-email) for that.
 
-## A sequence to have in mind while you compare
+## What is an example of an email sequence?
 
 It's much easier to judge a tool with a real plan in your hand. Here's one for a sailing school that sells a weekend beginners' course. It starts when somebody downloads the packing list, "What to bring on your first day afloat."
 
@@ -66,7 +66,7 @@ Here's email 2, in case you'd like to borrow it:
 >
 > Carys, chief instructor
 
-## The seven tools side by side
+## How do the best email sequence tools compare?
 
 | Tool | A good match when it starts with | How many you can run | 2,500 contacts, a month |
 |---|---|---|---|
@@ -82,7 +82,7 @@ We read these pages on December 22, 2026. Prices are month to month unless we sa
 
 The Customer.io figure needs explaining, because it charges for use. We took the sailing school with 2,500 people stored and 300 new sign-ups getting five emails each. That's $30 for storage, $1 for 50 active people above the free 250, and about 83 cents for 1,500 emails. A monthly newsletter to all 2,500 would add around $1.40, plus something for the extra people who become active.
 
-## If a form or a sign-up starts it
+## Which email sequence tools are best for forms and sign-ups?
 
 ### 1. Claritia
 
@@ -112,7 +112,7 @@ Nothing goes live until an owner says yes, which helps when several people have 
 
 **Look elsewhere if** you want several small sequences for little money. Starter includes a welcome series and one automation, and then you're on to Marketer at $69.
 
-## If the path should change as people go
+## Which email sequence tools are best for branching paths?
 
 ### 4. ActiveCampaign
 
@@ -130,7 +130,7 @@ Nothing goes live until an owner says yes, which helps when several people have 
 
 **Look elsewhere if** your lists are big. On Lite and Pro, each journey (Mailmodo's word for a sequence) holds 500 active people.
 
-## If your own app starts it
+## Which email sequence tools are best for apps?
 
 ### 6. Customer.io
 
@@ -150,7 +150,7 @@ Nothing goes live until an owner says yes, which helps when several people have 
 
 Drip and Encharge are two more names you may have on your list. Their price pages wouldn't open for us, so you'll need to check those directly.
 
-## A 30-minute test for any free trial
+## How to test email sequence software in a free trial
 
 Demos always go well. This test shows you the parts that don't get demonstrated. Set up the first three emails of your plan with waits of a few minutes, then sign up with your own address and work through it.
 
@@ -168,23 +168,23 @@ If a tool stumbles on the first or fourth line, we'd cross it off. The others ar
 
 We built this list from what each company says on its site and haven't put all seven through the test ourselves. It's there so you can do it with your own emails, which matter more.
 
-## How many emails should you budget for?
+## How many emails does an email sequence use each month?
 
 Multiply the people who join each month by the emails in the sequence. For the sailing school that's 300 × 5, or 1,500. Its newsletter, sent twice to 2,500 people, adds 5,000. So the total is 6,500, and any plan with 10,000 emails leaves some breathing room.
 
 The number to watch is the first one. If a good article or an ad doubles your sign-ups for a month, the sequence doubles along with them.
 
-## Questions
+## FAQs about email sequence software
 
 ### What is email sequence software?
 
 It's a tool that sends a series of emails on a schedule once a person does something, such as signing up. You write the set once, and each new person gets it from the beginning.
 
-### What's the difference between a sequence and a newsletter?
+### What's the difference between an email sequence and a newsletter?
 
 Everyone gets a newsletter on the same day. In a sequence, each person starts on their own day, so somebody joining in May still gets your best first email.
 
-### Can I use these tools for cold email?
+### Can I use email sequence software for cold email?
 
 We'd advise against it. They're made for people who've given permission, and complaints from strangers hurt your sending. Use a sales outreach tool with a separate domain, and have a lawyer look at the rules for the countries you write to. For the US, the [FTC's guide](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) is a readable place to begin.
 
@@ -196,7 +196,7 @@ Sender is free for up to 2,500 people, and Loops for up to 1,000. Mailmodo's Lit
 
 As long as you have something helpful to say. Three to five emails over two weeks suits a lot of small businesses, and you can add a sixth later if people are still opening the fifth.
 
-## Get started
+## How do you get started with Claritia?
 
 Take a piece of paper and write down the question your customers ask most often before they buy. That's your second email. With the first one being whatever they signed up for, you're almost halfway through a five-part sequence already.
 

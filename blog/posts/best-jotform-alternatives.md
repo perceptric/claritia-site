@@ -16,7 +16,7 @@ A good Jotform alternative lets your whole team build forms and keep as many as 
 
 Below, we compare 8 Jotform alternatives by users, form limits and price.
 
-## What should you know about Jotform alternatives?
+## Key takeaways
 
 - Jotform plans below Enterprise are for one user, and each plan caps your forms, from 5 on free to 25 on Bronze.
 - Claritia includes unlimited forms on every plan, and Fillout, Tally, Paperform and Cognito Forms include them on their free plans.
@@ -74,7 +74,7 @@ Every plan has unlimited teammates, and the price depends on how many emails you
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** and keep as many forms as you need on every plan.
 
-### What are the key features of Claritia?
+### Key features
 
 - **Unlimited forms:** On every plan, the free trial included.
 - **Free teammates:** Every plan has unlimited teammates.
@@ -87,20 +87,20 @@ Every plan has unlimited teammates, and the price depends on how many emails you
 
 *A Claritia quote form works out the total from the answers and takes a deposit with Stripe.*
 
-### What are the pros of Claritia?
+### Pros
 
 - **Free teammates:** Every plan has unlimited teammates, so adding people does not change the price.
 - **No form cap:** Keep as many forms as you need on every plan.
 - **One step from form to follow-up:** The lead fills in the form and gets your first email.
 
-### What are the cons of Claritia?
+### Cons
 
 - **Newer tool:** Its app marketplace and community are smaller than Jotform's.
 - **No mobile app:** There's no native mobile app.
 - **No Zapier or Make apps yet:** They're on the way.
 - **No built-in meeting booking:** Use a scheduling tool next to it.
 
-### How much does Claritia cost?
+### Pricing
 
 You can try Claritia free for 30 days with no card. Plans are priced by how many emails you send, and every plan has forms, social posts and unlimited teammates.
 
@@ -122,24 +122,24 @@ It's the most direct answer to Jotform's single-user plans. Every plan, free inc
 
 [![Fillout homepage](/assets/blog/tools/fillout.webp)](https://www.fillout.com/)
 
-### What are the key features of Fillout?
+### Key features
 
 - **Unlimited seats and forms:** On every plan.
 - **Big free plan:** 1,000 responses a month.
 - **Logic and payments:** Both on the free plan.
 - **Scheduling and links:** Scheduling forms for free, plus Airtable and Google Sheets links.
 
-### What are the pros of Fillout?
+### Pros
 
 - **Built for teams:** No per-user limits on any plan.
 - **Generous free plan:** 1,000 responses a month beats most paid entry plans.
 
-### What are the cons of Fillout?
+### Cons
 
 - **Partial submissions cost more:** They're a Business feature.
 - **Fewer templates:** It has fewer ready-made templates and widgets than Jotform.
 
-### How much does Fillout cost?
+### Pricing
 
 - **Free:** $0, with 1,000 responses a month.
 - **Starter:** $15 a month, billed yearly.
@@ -156,24 +156,24 @@ Where Jotform offers every widget, Typeform keeps things calm with one question 
 
 [![Typeform homepage](/assets/blog/tools/typeform.webp)](https://www.typeform.com/)
 
-### What are the key features of Typeform?
+### Key features
 
 - **One-question layout:** Shows one question at a time and works well on phones.
 - **Design controls:** Strong control over how forms look.
 - **Logic:** Changes the path for each person.
 - **More users on higher plans:** 3 users on Plus and 5 on Business.
 
-### What are the pros of Typeform?
+### Pros
 
 - **Polished forms:** Clean design that keeps people moving.
 - **Team room on higher plans:** Up to 5 users on Business.
 
-### What are the cons of Typeform?
+### Cons
 
 - **Tight Basic plan:** 100 responses a month and 1 user.
 - **Low free cap:** The free plan has a low response cap.
 
-### How much does Typeform cost?
+### Pricing
 
 - **Basic:** $28 a month billed yearly ($39 monthly).
 - **Plus:** $56 a month, billed yearly.
@@ -189,24 +189,24 @@ Every plan has unlimited users and unlimited forms. Content and questions sit on
 
 [![Paperform homepage](/assets/blog/tools/paperform.webp)](https://paperform.co/)
 
-### What are the key features of Paperform?
+### Key features
 
 - **Unlimited users and forms:** On every plan.
 - **Unlimited submissions:** On paid plans, under fair use.
 - **Page-like editor:** Room for text and images around your questions.
 - **Free trial:** 7 days with no card needed.
 
-### What are the pros of Paperform?
+### Pros
 
 - **No user or form limits:** The two Jotform caps are gone.
 - **No counting answers:** Paid plans take unlimited submissions under fair use.
 
-### What are the cons of Paperform?
+### Cons
 
 - **Small free plan:** It takes 30 submissions a month.
 - **Higher price:** Pro costs more than Jotform's Bronze plan.
 
-### How much does Paperform cost?
+### Pricing
 
 - **Free:** 30 submissions a month.
 - **Pro:** $49 a month billed yearly, or $59 billed monthly.
@@ -222,24 +222,24 @@ Its free plan removes Jotform's two big limits: forms and submissions are both u
 
 [![Tally homepage](/assets/blog/tools/tally.webp)](https://tally.so/)
 
-### What are the key features of Tally?
+### Key features
 
 - **Unlimited forms:** Unlimited forms and submissions for free, under fair use.
 - **Payments and signatures:** Both on the free plan.
 - **Free integrations:** Links to Google Sheets, Notion, Airtable and webhooks.
 - **Team workspaces:** Workspaces and team members on Pro.
 
-### What are the pros of Tally?
+### Pros
 
 - **High volume for $0:** No cap on forms or submissions, under fair use.
 - **Doc-style editor:** You type your form like a document.
 
-### What are the cons of Tally?
+### Cons
 
 - **Free plan branding:** Free forms show Tally branding.
 - **Fewer extras:** It offers fewer widgets and templates than Jotform.
 
-### How much does Tally cost?
+### Pricing
 
 - **Free:** $0, unlimited forms and submissions under fair use.
 - **Pro:** $24 a month billed yearly, or $29 billed monthly.
@@ -255,24 +255,24 @@ If you used Jotform for order forms or quotes, it's a good swap. It handles calc
 
 [![Cognito Forms homepage](/assets/blog/tools/cognito-forms.webp)](https://www.cognitoforms.com/)
 
-### What are the key features of Cognito Forms?
+### Key features
 
 - **Calculations:** Calculations and repeating sections for totals.
 - **Payments:** On the free plan.
 - **Unlimited forms:** On all plans.
 - **Team plan:** 5 users on Team.
 
-### What are the pros of Cognito Forms?
+### Pros
 
 - **Good with numbers:** Totals for quotes and orders work well.
 - **No form cap:** Keep as many forms as you need.
 
-### What are the cons of Cognito Forms?
+### Cons
 
 - **Small free plan:** 100 entries a month, with Cognito Forms branding.
 - **One user on free:** The free plan has 1 user.
 
-### How much does Cognito Forms cost?
+### Pricing
 
 - **Free:** 100 entries a month and 1 user.
 - **Pro:** $19 a month billed yearly ($24 monthly), with 2,000 entries a month.
@@ -286,7 +286,7 @@ Forms support many field types, subforms, payments, and multi-level approvals, a
 
 [![Zoho Forms homepage](/assets/blog/tools/zoho-forms.webp)](https://www.zoho.com/forms/)
 
-### What are the key features of Zoho Forms?
+### Key features
 
 - **Unlimited forms:** On paid plans.
 - **High limits:** 10,000 submissions a month on Basic.
@@ -294,17 +294,17 @@ Forms support many field types, subforms, payments, and multi-level approvals, a
 - **Zoho CRM:** A close link with Zoho CRM.
 - **Mobile app:** For field work.
 
-### What are the pros of Zoho Forms?
+### Pros
 
 - **Room for a team:** Up to 10 users on Standard.
 - **Zoho fit:** Works closely with Zoho CRM.
 
-### What are the cons of Zoho Forms?
+### Cons
 
 - **Small free plan:** 3 forms and 1 user.
 - **Best inside Zoho:** It fits best inside the Zoho world.
 
-### How much does Zoho Forms cost?
+### Pricing
 
 - **Free:** 3 forms, 500 submissions a month and 1 user.
 - **Basic:** 10,000 submissions a month.
@@ -320,24 +320,24 @@ Separate products generate documents from the data a form collects and capture e
 
 [![Formstack homepage](/assets/blog/tools/formstack.webp)](https://www.formstack.com/)
 
-### What are the key features of Formstack?
+### Key features
 
 - **Workflows and approvals:** Built for formal processes.
 - **Free trial:** 14 days with no card needed.
 - **Storage:** 2GB on the Forms plan.
 - **Yearly savings:** Annual billing saves two months.
 
-### What are the pros of Formstack?
+### Pros
 
 - **Fits formal processes:** Good for groups with approval steps.
 - **Try before you pay:** A 14-day trial with no card.
 
-### What are the cons of Formstack?
+### Cons
 
 - **Tight Forms plan:** 1 builder user and 25 forms.
 - **Higher price:** It costs more than most tools here.
 
-### How much does Formstack cost?
+### Pricing
 
 - **Forms:** $83 a month billed yearly, with 1,000 submissions per form.
 

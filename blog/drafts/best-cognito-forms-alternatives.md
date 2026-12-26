@@ -12,14 +12,14 @@ For more people at a lower price, look at Fillout. For emails after the order, l
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to rebuild one order form with live totals and see the thank-you email your customer would get.
 
-## Main points
+## Key takeaways
 
 - People tend to choose Cognito Forms for its calculations, repeating sections, payments and low price. Check those four before anything else.
 - **Repeating sections** are the hardest to replace. On the pages we read, only Gravity Forms and WPForms mention an equivalent.
 - For three people, Cognito Forms' Team plan is $588 a year. Fillout does it for $180 and Claritia for $468.
 - Before you move, run the sample order further down. If a tool gets $72.90, it can probably handle your real form.
 
-## What you'd need to replace
+## How do the best Cognito Forms alternatives compare?
 
 Here's what each tool's own pages say, with the lowest plan that includes it. "Not listed" means we didn't see it there. It may still exist, so treat it as a question to ask during the trial.
 
@@ -37,7 +37,7 @@ A repeating section is a block of questions a person can add again, such as one 
 
 [![Cognito Forms' homepage](/assets/blog/tools/cognito-forms.webp)](https://www.cognitoforms.com/)
 
-## The sample order
+## What is an example of an order form with calculations?
 
 Say you run a school uniform shop. A parent orders for three children, and each one needs two polo shirts at $14 and one sweater at $26. Families with three or more children get 10% off, and you take half today.
 
@@ -51,7 +51,7 @@ Say you run a school uniform shop. A parent orders for three children, and each 
 
 Build this in a trial and enter it three times: once as written, once with two children (the discount should vanish and today's payment should be $54), and once after changing your mind halfway. That last one matters, because a total that doesn't update when someone removes an item is the kind of slip you'd only hear about from a customer.
 
-## What a team of three pays
+## How much do Cognito Forms alternatives cost for three users?
 
 :::chart
 title: One year for three people, billed yearly
@@ -70,9 +70,9 @@ For one person the picture is different. Cognito Forms Pro is $228 a year. Among
 
 The comparison is based on each company's own pages. We haven't scored anyone, because a single missing feature can matter more to you than any average would show. Claritia is our own tool.
 
-## Seven tools, and who each one suits
+## What are the 7 best Cognito Forms alternatives?
 
-### 1. Claritia, when the order is the beginning
+### 1. Claritia
 
 After someone orders uniforms, there's a surprising amount to say. Thank you, here's your receipt, sizes are being checked, it's ready to collect, and next August, it's time to reorder. In [Claritia](/), the first few can start from the form itself, and the August one can go to everyone who ordered. You approve the wording before anything is sent.
 
@@ -86,7 +86,7 @@ Growth costs $49 a month, or $39 billed yearly, for 2,000 answers, 10,000 emails
 
 **What you'd miss:** repeating sections, a client portal and approval steps. There's also no free plan to fall back on after the 30-day trial, and Cognito Forms has one.
 
-### 2. Fillout, when more people need to get in
+### 2. Fillout
 
 Cognito Forms jumps from one user to five, and the price jumps with it. [Fillout](https://www.fillout.com/pricing) doesn't count users at all. Sums, payments and picking up a half-finished form are all on its free plan, up to 1,000 responses a month.
 
@@ -96,7 +96,7 @@ Starter is $19 a month, or $15 billed yearly, for 2,000 responses. The next plan
 
 **What you'd miss:** clean branding at a low price. Cognito Forms removes its name at $24, and Fillout waits until $49. Its pricing page doesn't name its payment processors either, so confirm yours.
 
-### 3. Gravity Forms, when the form lives on WordPress
+### 3. Gravity Forms
 
 [Gravity Forms](https://www.gravityforms.com/pricing/) lists a repeater field, which makes it the closest match for a form that adds a block per child. Everything happens inside your WordPress site, so your orders stay alongside the rest of your pages.
 
@@ -106,7 +106,7 @@ Pro is $159 a year for three sites, with Stripe, Square, PayPal Checkout and Mol
 
 **What you'd miss:** someone else looking after the software. You'll need to keep the plugin and your site up to date, and that takes a little time each month.
 
-### 4. WPForms, when you'd like WordPress with fewer decisions
+### 4. WPForms
 
 [WPForms](https://wpforms.com/pricing/) puts calculations, coupons, signatures, save and resume, and five payment services into one license. Submissions and users are unlimited, and it promises no transaction fees.
 
@@ -116,7 +116,7 @@ That license is Pro, at a normal price of $399 a year for five sites. New custom
 
 **What you'd miss:** a gentle start. The $99 Basic license leaves out both payments and calculations. We compare more plugins in our guide to [WordPress form builders](/blog/best-wordpress-form-builder).
 
-### 5. Tally, when you'd like to stop paying
+### 5. Tally
 
 If your form is a price list and a pay button, [Tally](https://tally.so/pricing) may do everything you need for free. It has calculations, logic and Stripe payments with no added fee, and there's no set number of answers under fair use.
 
@@ -126,7 +126,7 @@ Pro is $29 a month, or $24 billed yearly. It removes Tally's name and adds teamm
 
 **What you'd miss:** the business side. Its pages don't mention approvals, a client portal or any processor besides Stripe.
 
-### 6. Paperform, when the order form is also the shop window
+### 6. Paperform
 
 Uniforms don't need much selling. Birthday cakes and handmade candles do. [Paperform](https://paperform.com/pricing/) mixes pictures and text with the order, and Pro adds product lists with stock, coupons, subscriptions and prices that follow the answers.
 
@@ -136,7 +136,7 @@ Pro is $49 a month billed yearly, with unlimited users. The free plan takes 30 s
 
 **What you'd miss:** the low price, if you work alone. You'd go from $228 a year to $588.
 
-### 7. Jotform, when you'd like the form half built already
+### 7. Jotform
 
 With more than 20,000 templates, [Jotform](https://www.jotform.com/pricing/) probably has an order form close to yours. It's a comfortable choice for one person who makes many kinds of forms.
 
@@ -146,7 +146,7 @@ Bronze is $34 a month billed yearly, with 25 forms, 1,000 submissions and 100 pa
 
 **What you'd miss:** unlimited forms and payments. Cognito Forms has both on every plan.
 
-## Moving an order form without losing an order
+## How to switch from Cognito Forms to another form builder
 
 Order forms deserve more care than a contact form, because people have paid. It helps to change over like this:
 
@@ -156,29 +156,29 @@ Order forms deserve more care than a contact form, because people have paid. It 
 - Let unfinished orders finish where they started. Save-and-resume links won't follow you to another tool.
 - Keep your Cognito Forms account on the free plan afterward, so past orders are easy to look up. Ask support what stays visible when you step down.
 
-## Questions
+## FAQs about Cognito Forms alternatives
 
 ### Is there a free Cognito Forms alternative?
 
 Tally and Fillout both have free plans with calculations and payments, and more room than Cognito Forms' 100 entries. Paperform and Jotform have smaller ones.
 
-### Which alternative handles calculations best?
+### Which Cognito Forms alternative is best for calculations?
 
 We can't rank them without testing, and we haven't done that. Fillout, Tally and Claritia include calculations on every plan, so you can try your own formula in all three at no cost.
 
-### Does anything replace the client portal?
+### Is there a Cognito Forms alternative with a client portal?
 
 Among these seven, nobody lists one that matches. If outside people log in to see their entries, staying on Cognito Forms' Team plan is likely your best move.
 
-### What about HIPAA?
+### Does Cognito Forms support HIPAA?
 
 Cognito Forms has it on Enterprise, and Jotform has it on Gold and Enterprise. Claritia doesn't offer it. Our [Formstack alternatives](/blog/best-formstack-alternatives) guide has a section on health forms.
 
-### Can I keep Cognito Forms and add follow-up emails?
+### Can I add follow-up emails to Cognito Forms?
 
 You can. Export your entries to an email tool, or connect the two if yours is supported, and leave the form as it is. If that turns into a weekly chore, that's a good sign it's time to bring the two together.
 
-## Get started
+## How do you get started with Claritia?
 
 Build the uniform order in the tool you like most, and see whether it says $72.90. Set aside an hour or so. By the end you'll know more than any list could tell you.
 

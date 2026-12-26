@@ -1,5 +1,5 @@
 ---
-title: How to Schedule Meetings Across Time Zones Without Mistakes (2026)
+title: How to Schedule Meetings Across Time Zones (2026)
 description: Learn how to schedule meetings across time zones without mistakes, using a time zone meeting scheduler, working hours, polls and a world clock.
 category: Scheduling
 kind: meeting
@@ -14,7 +14,7 @@ Most of them come from doing the math by hand. Someone converts a time in their 
 
 Below are seven steps to book meetings across time zones, the problems people hit most, and the tools that help.
 
-## Main points
+## Key takeaways
 
 - Let a booking page do the math. Tools like [Claritia](/), [Cal.com](https://cal.com/) and [YouCanBookMe](https://youcanbook.me/) show each guest your open times in their own time zone.
 - Set your working hours in your own time zone first, so people abroad only see times when you're really free.
@@ -22,7 +22,7 @@ Below are seven steps to book meetings across time zones, the problems people hi
 - Name cities, not abbreviations. "CST" can mean US Central Standard Time or China Standard Time.
 - Double-check the weeks around daylight saving changes, when the gap between two cities can shift by an hour.
 
-## What you need
+## What do you need to schedule meetings across time zones?
 
 Before you start, have these four things ready:
 
@@ -31,7 +31,7 @@ Before you start, have these four things ready:
 - **Where each person is.** A city for each guest, since a city tells you the time zone and its daylight saving rules.
 - **A tool that converts times.** A booking page or poll that shows each guest their local time.
 
-## Step 1: Check your own time zone and working hours
+## Step 1: Check your calendar time zone and working hours
 
 Every tool starts from your calendar, so a wrong setting there spreads to every booking. In Google Calendar, you can change the time zone for all your calendars, and Google says your calendar shows local time when you travel.
 
@@ -49,7 +49,7 @@ In Claritia, working hours, buffers, notice and daily caps come on every plan. S
 
 *In Claritia, you set working hours for each day, plus a buffer and minimum notice.*
 
-## Step 2: Find the overlap in working hours
+## Step 2: Find overlapping working hours across time zones
 
 Before you offer times, look at where everyone's workday overlaps. A world clock lines up the hours side by side. Here is one moment on a weekday in late November 2026:
 
@@ -70,7 +70,7 @@ No hour fits a normal workday in all six cities. When that happens, you have thr
 
 Pick cities instead of zone names when you use a world clock. The timeanddate.com planner, for example, asks you to choose a city such as London instead of UTC or GMT, because the UK moves its clocks in summer.
 
-## Step 3: Share a booking page that shows the guest's time zone
+## Step 3: Share a booking page in the guest's time zone
 
 For one-on-one calls, a booking page removes nearly all of the math. You set your hours once in your own zone. Each guest opens the link and sees your open times in their own local time, and the meeting lands on both calendars at the right hour.
 
@@ -86,7 +86,7 @@ Claritia shows each visitor's time zone and language on every plan. Cal.com dete
 
 *A Claritia booking page lists the open times for the meeting, and each visitor sees them in their own time zone.*
 
-## Step 4: Use a meeting poll for a group
+## Step 4: Use a meeting poll across time zones
 
 When three or more people must agree on a time, use a meeting poll. Pick 3 to 5 options inside the overlap you found in Step 2, share one link, and let everyone vote.
 
@@ -94,7 +94,7 @@ Make sure each voter sees the options in their own time zone. Doodle and Rallly 
 
 In Claritia, meeting polls come on Starter. Our guide to [group meeting schedulers](/blog/group-meeting-scheduler) compares more poll tools.
 
-## Step 5: Write every time with a city
+## Step 5: Write a meeting time with a time zone
 
 Sometimes you still need to put times in an email. When you do, name the city and add the other person's time in brackets:
 
@@ -105,7 +105,7 @@ Abbreviations cause mix-ups. CST can be US Central or China Standard Time, and I
 
 Better yet, send a booking link instead of a list of times. In Claritia, Starter can also copy your open times into an email for you.
 
-## Step 6: Send a calendar invite, not just a time
+## Step 6: Send a calendar invite across time zones
 
 A time typed in a chat message stays fixed in the writer's zone. A calendar invite converts itself. Google says an event shows up in the local time zone of each person you invite, even if they're somewhere else.
 
@@ -117,7 +117,7 @@ In Google Calendar, you can set an event's time zone by typing a city or country
 
 *Each match shows the city with its time zone and offset, so you pick the right one. Image: [Google Workspace Updates](https://workspaceupdates.googleblog.com/2026/03/easily-find-and-set-time-zones-in-Google-Calendar-by-searching-for-city-or-country.html).*
 
-## Step 7: Double-check around daylight saving changes
+## Step 7: Schedule meetings around daylight saving changes
 
 Clocks don't change on the same day everywhere. The US moves its clocks on the second Sunday in March and the first Sunday in November. The EU changes on the last Sunday in March and the last Sunday in October.
 
@@ -125,7 +125,7 @@ For a few weeks each spring and fall, New York and London are 4 hours apart inst
 
 Places in the southern hemisphere that use daylight saving change in the opposite season, and many places never change. A weekly meeting stays fixed in the zone it was created in, so for some guests it can move by an hour during these weeks.
 
-## Common problems
+## What are common problems with meetings across time zones?
 
 - **A guest booked the wrong time.** The page probably showed your zone, not theirs. Open your link from a private window and check which time zone it shows.
 - **Your own invites look an hour off.** Your calendar or computer may still be set to a zone you traveled from. Check the time zone setting in your calendar.
@@ -134,9 +134,9 @@ Places in the southern hemisphere that use daylight saving change in the opposit
 - **The date is off by a day.** Tuesday evening in California is already Wednesday in Sydney. Write the date with the city, and let the invite convert it.
 - **A recurring meeting moved.** Daylight saving started or ended in one country first. Confirm the time with the group during those weeks.
 
-## Tools for scheduling across time zones
+## Which tools can you use to schedule meetings across time zones?
 
-### Claritia
+### 1. Claritia
 
 [Claritia](/) is a forms, scheduling and follow-up app built for small B2B teams that want every lead from their website to reach the right rep and book a meeting before they leave the page.
 
@@ -146,7 +146,7 @@ Its booking pages show each visitor's time zone and language on every plan, with
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
-### Cal.com
+### 2. Cal.com
 
 [Cal.com](https://cal.com/) is scheduling software for individuals and companies that want booking links they can shape around their own process. It syncs calendars, detects time zones, sends reminders, and runs video calls through Zoom, Google Meet, Microsoft Teams, or its own Cal Video.
 
@@ -154,7 +154,7 @@ Teams can use round robin, collective events where every host must be free, rout
 
 [![Cal.com homepage](/assets/blog/tools/cal-com.webp)](https://cal.com/)
 
-### YouCanBookMe
+### 3. YouCanBookMe
 
 [YouCanBookMe](https://youcanbook.me/) is an online scheduling tool for small and midsize businesses that want a branded booking page tied to their calendars. It syncs with Google, Apple, Outlook, and Fastmail calendars, and offers booking forms with conditional questions, approval of requests before they are confirmed, password protected pages, and paid bookings through Stripe.
 
@@ -162,7 +162,7 @@ It sends confirmations, reminders, and follow-ups by email and SMS, triggers web
 
 [![YouCanBookMe homepage](/assets/blog/tools/youcanbookme.webp)](https://youcanbook.me/)
 
-### Rallly
+### 4. Rallly
 
 [Rallly](https://rallly.co/) is an open-source meeting poll tool for groups that want to agree on one time without a long email thread. You propose a few times, share a link, and everyone marks the times they can make, with no account needed to create a poll or vote.
 
@@ -170,7 +170,7 @@ Each person sees the options in their own time zone, so nobody converts times by
 
 [![Rallly homepage](/assets/blog/tools/rallly.webp)](https://rallly.co/)
 
-### World Time Buddy
+### 5. World Time Buddy
 
 [World Time Buddy](https://www.worldtimebuddy.com/) is a world clock, time zone converter and meeting planner for people who work with others in other countries. You add cities or time zones, and it lines up their hours in rows, so you can hover over an hour to see the local time everywhere.
 
@@ -178,13 +178,13 @@ Click an hour to pick a time, then share it as a link or add it to Google Calend
 
 [![World Time Buddy homepage](/assets/blog/tools/world-time-buddy.webp)](https://www.worldtimebuddy.com/)
 
-### timeanddate.com Meeting Planner
+### 6. timeanddate.com Meeting Planner
 
 The [timeanddate.com Meeting Planner](https://www.timeanddate.com/worldclock/meeting.html) is a free web tool for finding a good time to call people in other time zones. You pick a date and add the cities where people are, and it shows how the hours line up in each place.
 
 It adjusts for daylight saving time on its own. The same site's Event Time Announcer makes a page you can share that shows the local time of an event in cities around the world.
 
-## Questions
+## FAQs about scheduling meetings across time zones
 
 ### What is the best time to schedule a meeting across time zones?
 
@@ -210,7 +210,7 @@ Set it in the time zone of the person it matters most to, and tell the group whi
 
 UTC is common inside engineering teams, but many guests would rather not convert it. Write the time in a city's local time and add the guest's time in brackets, or send a calendar invite that converts it for them.
 
-## Get started
+## How do you get started with Claritia?
 
 Set your hours once in your own zone, then let a booking page or poll convert the times for everyone else. Send a real calendar invite, and check again when clocks change.
 

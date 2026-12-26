@@ -1,5 +1,5 @@
 ---
-title: What Is Agentic Marketing? How AI Agents Run Campaigns (2027)
+title: What Is Agentic Marketing? How It Works, With Examples (2027)
 description: Agentic marketing means an AI agent plans and builds your campaign while you approve each step. See how it works, what to hand over, and how to start safely.
 category: AI
 kind: campaign
@@ -12,7 +12,7 @@ In this guide you'll see how it differs from the AI tools you may already use, w
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to turn one line into a full campaign, and approve every piece before it goes out.
 
-## Main points
+## Key takeaways
 
 - An AI agent works toward a goal in several steps. A writing tool gives you one answer at a time.
 - In marketing, an agent can plan the calendar, write emails and posts, build the sign-up form and read the results.
@@ -34,7 +34,7 @@ A writing tool would give you a paragraph about the menu. An agent would come ba
 One goal turns into a set of dated pieces, each waiting for a person to approve it.
 :::
 
-## How is it different from other marketing AI?
+## How is agentic marketing different from other AI marketing?
 
 The words get mixed up a lot, so this table may help.
 
@@ -46,7 +46,7 @@ The words get mixed up a lot, so this table may help.
 
 You'll likely want more than one of these. Automation is still the best choice for a welcome email, because it should happen the same way every time. An agent is more helpful when the work changes from week to week.
 
-## What can a marketing agent do today?
+## What can an AI marketing agent do?
 
 It helps to think of a campaign as a line of small jobs. An agent can take many of them.
 
@@ -62,7 +62,7 @@ It helps to think of a campaign as a line of small jobs. An agent can take many 
 
 *A launch planned on one calendar in Claritia, shown with sample data.*
 
-## What should stay with you?
+## Which marketing tasks should you not give to an AI agent?
 
 Agents are quick, and they can also be wrong with great confidence. Keep these jobs with a person:
 
@@ -87,31 +87,31 @@ It tends to help most when the ideas are there and the hours aren't. It's a good
 
 You may want to wait if you're still working out what you sell and who it's for. An agent will help you say things faster, and it can't tell you whether they're the right things to say. A few conversations with customers will do more for you at that stage.
 
-## How to run your first agentic campaign
+## How to run an agentic marketing campaign
 
 This takes an afternoon, and it can feel slow the first time. That's normal. Most of the effort goes into teaching the agent about you, and you only do that once.
 
-### 1. Pick one small goal with a number
+### Step 1: Set a goal for an agentic marketing campaign
 
 "Get 30 people to our open evening on March 12" gives the agent something to plan around. "Grow our brand" leaves it guessing.
 
-### 2. Give it your brand and your facts
+### Step 2: Give an AI marketing agent your brand and facts
 
 Point it at your website, then add what the site doesn't say. Include dates, prices, who the event is for and any words you never use. Five minutes here saves a lot of editing.
 
-### 3. Ask for a plan before any writing
+### Step 3: Ask an AI marketing agent for a campaign plan
 
 Read the plan first. It's much easier to remove two posts from a list than to edit two finished ones. Check that every piece leads to the same action.
 
-### 4. Edit the first piece carefully
+### Step 4: Edit what an AI marketing agent writes
 
 Fix the first email until it sounds like you, and tell the agent what you changed. Good tools remember that. In Claritia those notes sit on a page you can open and correct.
 
-### 5. Send to a small, friendly group
+### Step 5: Test an agentic marketing campaign
 
 Start with people who know you. If something looks off, they'll tell you, and little harm is done.
 
-### 6. Look at the results together
+### Step 6: Check the results of an agentic marketing campaign
 
 After a week, ask which piece brought in sign-ups. Then keep what worked and drop the rest from your next plan.
 
@@ -123,7 +123,7 @@ Here's a prompt you can copy and change:
 > Must say: it's free, places are limited to 40, parking is on Mill Street.
 > Plan the pieces first. Don't write anything until I approve the plan.
 
-## What to ask before you choose a tool
+## How to choose an agentic marketing tool
 
 Many products use the word "agent" now, and they don't all mean the same thing. These questions will help you tell them apart:
 
@@ -133,7 +133,7 @@ Many products use the word "agent" now, and they don't all mean the same thing. 
 - **What does it charge for?** Some tools bill by AI use, some by contacts and some by what you send.
 - **Can you take your data out?** Look for a simple export of your contacts and results.
 
-## Where Claritia fits
+## How does Claritia help with agentic marketing?
 
 [Claritia](/) is an agentic marketing platform for small teams. You type one line, and it plans the campaign, writes the emails and posts, builds the form and puts everything on one calendar. Email, [social](/platform/social) and [forms](/platform/forms) live in the same place, so nothing needs to be copied across.
 
@@ -141,7 +141,7 @@ It posts to LinkedIn, Instagram, X and Facebook. You can also connect it to Clau
 
 It isn't right for everyone. If you need to post videos to TikTok or YouTube, or you want a sales CRM built in, another tool will suit you better. Plans start at $49 a month for the whole team, and you can see the details on our [pricing page](/pricing).
 
-## Questions
+## FAQs about agentic marketing
 
 ### What does agentic mean in marketing?
 
@@ -163,11 +163,11 @@ It's safest when a person approves each send. Check that your tool asks first, a
 
 It depends on what the tool charges for. Claritia starts at $49 a month, which includes 10,000 emails and 1,000 AI credits. A small edit uses about one credit.
 
-### Do I need to know how to write prompts?
+### Do you need to write prompts for agentic marketing?
 
 No special skill is needed. Tell it the goal, the audience, the date and what must be said, the way you'd brief a new teammate.
 
-## Get started
+## How do you get started with Claritia?
 
 Pick something real that's coming up in the next month, like an event or a new product, and write its goal in one sentence. That sentence is all you need to begin.
 

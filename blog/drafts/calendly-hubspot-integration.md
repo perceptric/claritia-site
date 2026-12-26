@@ -14,7 +14,7 @@ Calendly and HubSpot fix this with a direct connection. Each booking can create 
 
 Below, you'll see what the Calendly HubSpot integration does and what you need on each side. Then we set it up step by step and fix the usual problems.
 
-## Main points
+## Key takeaways
 
 - The [Calendly](https://calendly.com/) app for [HubSpot](https://www.hubspot.com/) creates a contact for each new invitee and logs each meeting on the contact's timeline.
 - It needs Calendly Standard or higher. It works with HubSpot's free CRM, and you need admin rights on both sides.
@@ -22,7 +22,7 @@ Below, you'll see what the Calendly HubSpot integration does and what you need o
 - Answers to your Calendly questions land in the contact's activity. Moving them into contact properties takes HubSpot workflows, which need a Professional or Enterprise HubSpot plan.
 - If your bookings start on a form, [Claritia](/) sends each lead to HubSpot and books the meeting, with HubSpot on its Starter plan.
 
-## What the integration does
+## What does the Calendly HubSpot integration do?
 
 Calendly built the HubSpot app, and it is a HubSpot certified app in the HubSpot marketplace. Once it's on, here is what happens each time someone books, based on Calendly's help center and its marketplace listing.
 
@@ -40,7 +40,7 @@ Calendly built the HubSpot app, and it is a HubSpot certified app in the HubSpot
 
 **Routing, on Teams and up.** Calendly can read your existing HubSpot forms and open the right booking page after someone submits. It can also look up a known contact in HubSpot and book them with their contact owner.
 
-## What you need
+## What do you need for the Calendly HubSpot integration?
 
 Prices checked November 2026 on [Calendly's pricing page](https://calendly.com/pricing) and HubSpot's marketplace listing.
 
@@ -64,7 +64,7 @@ You'll also need:
 
 Calendly's free plan can't connect to HubSpot at all. If you're weighing plans, our [Calendly pricing guide](/blog/calendly-pricing) covers each one.
 
-## Step 1: Connect HubSpot in Calendly
+## Step 1: Connect HubSpot to Calendly
 
 1. In Calendly, go to **Automations**, then **Integrations & apps**.
 2. Find and select **HubSpot**, then select **Connect HubSpot**.
@@ -84,7 +84,7 @@ The permissions screen comes next. It lists what Calendly can view and change in
 
 Calendly takes you back to its own settings once the connection is made.
 
-## Step 2: Choose what syncs
+## Step 2: Choose what Calendly syncs to HubSpot
 
 Open the HubSpot settings in Calendly and set three switches:
 
@@ -94,7 +94,7 @@ Open the HubSpot settings in Calendly and set three switches:
 
 Then pick whose meetings sync. By default, every user in your Calendly organization syncs. Choose **Specific groups** if only your sales team's meetings belong in HubSpot.
 
-## Step 3: Book a test meeting
+## Step 3: Test the Calendly HubSpot integration
 
 Book a meeting on one of your own event types with an email that isn't in HubSpot yet. Then open HubSpot and check three things:
 
@@ -108,7 +108,7 @@ Book a meeting on one of your own event types with an email that isn't in HubSpo
 
 Now cancel the test meeting and check that its title starts with "[Canceled]".
 
-## Step 4: Route leads from your HubSpot forms (Teams and up)
+## Step 4: Route leads from HubSpot forms in Calendly
 
 This step lets a lead who fills in your HubSpot form pick a time with the right person on the same page.
 
@@ -129,7 +129,7 @@ Your HubSpot form stays the same. When someone submits it, Calendly shows a book
 
 *Dropdown and radio select fields like these are the answers Calendly routes can read. Image: [HubSpot Knowledge Base](https://knowledge.hubspot.com/properties/property-field-types-in-hubspot).*
 
-## Step 5: Book known contacts with their owner (Teams and up)
+## Step 5: Route Calendly meetings to the HubSpot contact owner
 
 HubSpot lookup lets Calendly find a contact or company in HubSpot and send them to their owner. It uses managed events, so set one up first.
 
@@ -141,7 +141,7 @@ HubSpot lookup lets Calendly find a contact or company in HubSpot and send them 
 
 For this to work, each Calendly user must also be a HubSpot user who can own contacts, with the same email in both tools. For routing beyond meetings, see our guide to [HubSpot lead routing](/blog/hubspot-lead-routing).
 
-## Step 6: Move custom answers into properties (optional)
+## Step 6: Send Calendly answers to HubSpot properties
 
 Calendly puts answers in the activity feed, and it won't update properties on contacts HubSpot already has. To copy an answer like job title or company into a contact property, build a HubSpot workflow. HubSpot workflows need a Professional or Enterprise plan.
 
@@ -159,7 +159,7 @@ Then filter on **Activity (Associated Object)** and search for **Meeting name**,
 
 Last, add an **Edit record** action and pick the contact property to update.
 
-## What it can't do
+## What can't the Calendly HubSpot integration do?
 
 - **It doesn't pull data back.** Calendly's help center says the integration isn't two-way. It reads the form and sends meeting details to HubSpot, and doesn't pull other data out.
 - **It won't refresh known contacts.** New answers from a repeat booker don't overwrite the contact's properties.
@@ -168,7 +168,7 @@ Last, add an **Edit record** action and pick the contact property to update.
 - **It routes on a few field types.** Routes can't use free text answers, only radio buttons, dropdowns, hidden fields and the email domain.
 - **It needs a paid plan for everything.** There's no HubSpot connection on Calendly Free, and no routing on Standard.
 
-## Common problems
+## What are common problems with the Calendly HubSpot integration?
 
 **Meetings show up twice on your calendar.** You're likely running both Calendly's and HubSpot's calendar sync. Calendly suggests turning off HubSpot's calendar sync, but that affects every event in HubSpot. The same goes for duplicate Zoom events when both tools connect to Zoom.
 
@@ -182,7 +182,7 @@ Last, add an **Edit record** action and pick the contact property to update.
 
 **Lookup sends people to the wrong place.** Check that the rep exists in HubSpot, can own contacts, and uses the same email in both tools.
 
-## Another way: Claritia
+## Is Claritia an alternative to the Calendly HubSpot integration?
 
 [Claritia](/) is a forms, scheduling and follow-up app built for small B2B teams that want every lead from their website to reach the right rep and book a meeting before they leave the page.
 
@@ -212,13 +212,13 @@ Setup takes three steps: sign in with HubSpot under Settings, then Integrations,
 
 **Cons:** Claritia is a newer tool with a smaller marketplace than Calendly's, and its Zapier and Make apps aren't listed yet.
 
-## Questions
+## FAQs about the Calendly HubSpot integration
 
 ### Does Calendly integrate with HubSpot?
 
 Yes. Calendly has its own HubSpot app, built by Calendly and certified by HubSpot. It creates contacts for new invitees and logs each meeting on the contact's timeline in HubSpot.
 
-### Is the HubSpot Calendly integration free?
+### Is the Calendly HubSpot integration free?
 
 Not fully. It works with HubSpot's free CRM, but you need a paid Calendly plan. The sync starts on Standard, at $10 a seat a month billed yearly. Routing from HubSpot forms needs Teams, at $16 a seat a month billed yearly.
 
@@ -234,11 +234,11 @@ It adds the new meeting to an existing contact, but it doesn't change the contac
 
 Yes, on Teams, Teams Plus and Enterprise. You import the HubSpot form into a Calendly routing form, set routes on its dropdowns, radio buttons, hidden fields or email domain, and paste Calendly's code after your form.
 
-### Can I keep using HubSpot Meetings instead?
+### Can you use HubSpot Meetings instead of Calendly?
 
 Yes. If you use both, watch your calendar: Calendly's help center says running Calendly's and HubSpot's calendar sync together can create duplicate meetings. If you're choosing one scheduler, compare the options in our [Calendly alternatives guide](/blog/best-calendly-alternatives).
 
-## Get started
+## How do you get started with Claritia?
 
 The Calendly HubSpot integration takes about five minutes to connect once you're on the right plan. Test it with one booking, then add routing if you're on Teams.
 

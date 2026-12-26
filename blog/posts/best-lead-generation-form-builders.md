@@ -14,7 +14,7 @@ The best lead generation form builders keep the form short and move the lead to 
 
 Below, we compare 8 lead generation form builders on what happens to each lead after the form, what each tool costs, and where it falls short.
 
-## What should you know about lead generation form builders?
+## Key takeaways
 
 - The minute after someone hits submit matters most. A booked call or a CRM sync beats a lead sitting in a spreadsheet.
 - Hidden fields for UTM tags and ad pixels show you which campaigns bring in leads.
@@ -70,7 +70,7 @@ Each submission can start an email workflow. It can send an email right away, wa
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** and set up a lead form with follow-up emails on every plan.
 
-### What are the key features of Claritia?
+### Key features
 
 - **Follow-up emails:** Each submission can start an email workflow, with 1,000 emails in the free trial and 10,000 a month on Growth.
 - **Tracking:** Hidden fields catch UTM tags, and you can add Google Analytics, Google Tag Manager, Meta Pixel and Google Ads tags.
@@ -79,19 +79,19 @@ Each submission can start an email workflow. It can send an email right away, wa
 - **Alerts:** On Growth, a Slack, Teams or Discord message tells your team about each new lead.
 - **Lead owners:** On Pro, each lead can go to the right person based on their answers, with a log of why.
 
-### What are the pros of Claritia?
+### Pros
 
 - **Follow-up from the form:** The lead fills in the form and the first follow-up email can go out right away.
 - **Spam control for free:** Every spam check is on every plan.
 - **Free teammates:** Every plan has unlimited teammates.
 
-### What are the cons of Claritia?
+### Cons
 
 - **Newer tool:** Its app marketplace and community are smaller than the big names.
 - **Built for small teams:** It's made for small teams, not large enterprises.
 - **No built-in meeting booking:** Use a scheduling tool next to it.
 
-### How much does Claritia cost?
+### Pricing
 
 You can try Claritia free for 30 days with no card. Plans are priced by how many emails you send, and every plan has forms, social posts and unlimited teammates.
 
@@ -111,19 +111,19 @@ Each submission is saved to the contact database, can trigger a follow-up email 
 
 [![HubSpot forms homepage](/assets/blog/tools/hubspot-forms.webp)](https://www.hubspot.com/products/marketing/forms)
 
-### What are the key features of HubSpot forms?
+### Key features
 
 - **Free CRM forms:** Every visitor who fills in a form is added to the CRM.
 - **Follow-up and spam:** Automatic follow-up emails and spam filtering.
 - **Form shortening:** Fills known fields, so returning visitors see fewer questions.
 - **One system:** Forms live with your contacts and emails.
 
-### What are the pros of HubSpot forms?
+### Pros
 
 - **Free to start:** The form builder costs nothing.
 - **No sync to set up:** Leads land straight in HubSpot.
 
-### What are the cons of HubSpot forms?
+### Cons
 
 - **Logic costs more:** HubSpot lists conditional logic and multi-step forms as premium features.
 - **Rising cost:** Paid Marketing Hub plans add up as you add seats and contacts.
@@ -143,24 +143,24 @@ Its AI can also ask a follow-up question when an answer is vague, and its automa
 
 [![Typeform homepage](/assets/blog/tools/typeform.webp)](https://www.typeform.com/)
 
-### What are the key features of Typeform?
+### Key features
 
 - **Conversational layout:** Suits short lead forms.
 - **Clarify with AI:** Asks follow-up questions when an open answer is vague.
 - **Automations:** Sort respondents and send follow-ups.
 - **HubSpot mapping:** Answers can map to HubSpot properties.
 
-### What are the pros of Typeform?
+### Pros
 
 - **Polished forms:** A lead form that feels like a chat.
 - **Follow-up built in:** Automations can sort leads and send emails.
 
-### What are the cons of Typeform?
+### Cons
 
 - **Low cap on Basic:** 100 responses a month.
 - **Free plan for testing:** The low response cap suits testing more than live campaigns.
 
-### How much does Typeform cost?
+### Pricing
 
 - **Free:** Yes, with a low response cap.
 - **Basic:** $28 a month, billed yearly.
@@ -177,24 +177,24 @@ It has one of the most generous free plans for lead forms, with 1,000 responses 
 
 [![Fillout homepage](/assets/blog/tools/fillout.webp)](https://www.fillout.com/)
 
-### What are the key features of Fillout?
+### Key features
 
 - **Free responses:** 1,000 a month.
 - **Logic and scheduling:** Conditional logic and scheduling forms on all plans.
 - **Integrations:** Most of them, HubSpot included, on every plan.
 - **Partial submissions:** On the Business plan, so you see leads who stopped halfway.
 
-### What are the pros of Fillout?
+### Pros
 
 - **Volume on a budget:** A large free allowance for lead forms.
 - **CRM on the free plan:** HubSpot without an upgrade.
 
-### What are the cons of Fillout?
+### Cons
 
 - **No CAPTCHA on free:** That matters for public lead forms.
 - **Salesforce costs more:** It's only on the Team and Enterprise plans.
 
-### How much does Fillout cost?
+### Pricing
 
 - **Free:** $0, with 1,000 responses a month.
 - **Starter:** $15 a month, billed yearly.
@@ -211,24 +211,24 @@ It is a large, mature builder with a form for almost every case, and its HubSpot
 
 [![Jotform homepage](/assets/blog/tools/jotform.webp)](https://www.jotform.com/)
 
-### What are the key features of Jotform?
+### Key features
 
 - **HubSpot integration:** Creates contacts, deals, tickets and companies from a submission.
 - **Conditional logic:** On the free plan.
 - **AI form generator:** Free to use.
 - **AI Agents:** With limits by plan.
 
-### What are the pros of Jotform?
+### Pros
 
 - **More than contacts:** A lead form can open a deal in HubSpot.
 - **Payments:** A good fit when the lead form takes a deposit.
 
-### What are the cons of Jotform?
+### Cons
 
 - **Small free plan:** 5 forms and 100 submissions a month.
 - **Single user:** Paid plans are for one user until Enterprise.
 
-### How much does Jotform cost?
+### Pricing
 
 - **Starter:** Free, with 5 forms and 100 submissions a month.
 - **Bronze:** $34 a month, billed yearly.
@@ -245,24 +245,24 @@ Its forms look like web pages, with text and images mixed in, and its appointmen
 
 [![Paperform homepage](/assets/blog/tools/paperform.webp)](https://paperform.co/)
 
-### What are the key features of Paperform?
+### Key features
 
 - **Appointment field:** On every plan, with Google Calendar sync.
 - **Conditional logic:** On all plans.
 - **Unlimited submissions on Pro:** Within fair use.
 - **HubSpot integration:** Creates or updates a contact directly.
 
-### What are the pros of Paperform?
+### Pros
 
 - **Room to explain:** Good for businesses that sell with a story.
 - **Booking on every plan:** A lead can pick a time from the form.
 
-### What are the cons of Paperform?
+### Cons
 
 - **Tiny free plan:** 30 submissions a month.
 - **Partial responses cost more:** They need Pro or higher.
 
-### How much does Paperform cost?
+### Pricing
 
 - **Free:** 30 submissions a month.
 - **Pro:** $49 a month billed yearly, or $59 billed monthly.
@@ -278,24 +278,24 @@ You build the whole page around the form. Conversions are uncapped on every plan
 
 [![Unbounce homepage](/assets/blog/tools/unbounce.webp)](https://unbounce.com/)
 
-### What are the key features of Unbounce?
+### Key features
 
 - **Lead gen forms:** Built into landing pages.
 - **Uncapped conversions:** No cap on any plan.
 - **AI credits:** On every plan, for writing page copy.
 - **Free trial:** 14 days with full features and no credit card.
 
-### What are the pros of Unbounce?
+### Pros
 
 - **Page and form together:** Test versions of the whole page.
 - **No lead cap:** Conversions are uncapped on every plan.
 
-### What are the cons of Unbounce?
+### Cons
 
 - **Visitor limits:** Starter allows 500 visitors a month.
 - **Page builder first:** Complex forms need another tool.
 
-### How much does Unbounce cost?
+### Pricing
 
 Prices below are billed monthly. Yearly billing costs less.
 
@@ -314,24 +314,24 @@ A Zoho CRM field and the integration come on every plan, and paid plans have hig
 
 [![Zoho Forms homepage](/assets/blog/tools/zoho-forms.webp)](https://www.zoho.com/forms/)
 
-### What are the key features of Zoho Forms?
+### Key features
 
 - **Zoho CRM:** On every plan.
 - **Save and resume:** A lead can finish later.
 - **AI tools:** Turn a PDF or an image into a form.
 - **High caps:** On paid plans.
 
-### What are the pros of Zoho Forms?
+### Pros
 
 - **Leads straight to Zoho CRM:** No extra tool in the middle.
 - **Room for volume:** Paid plans start at 10,000 submissions a month.
 
-### What are the cons of Zoho Forms?
+### Cons
 
 - **Small free plan:** 3 forms.
 - **Best inside Zoho:** It works best for teams already on other Zoho apps.
 
-### How much does Zoho Forms cost?
+### Pricing
 
 - **Free:** 3 forms and 500 submissions.
 - **Paid plans:** See their pricing page.

@@ -1,5 +1,5 @@
 ---
-title: How to Export Brevo Contacts and Move Them Safely (2027)
+title: How to Export Contacts From Brevo and Import Them (2027)
 description: Export your Brevo contacts and carry every opt-out with them. Includes a sample CSV layout, a way to split the file, and what to check before you close.
 category: Email
 kind: switch
@@ -13,7 +13,7 @@ Here's the problem. A CSV is only rows of text. In Brevo, a person who unsubscri
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** and test the whole routine with ten contacts before you move thousands.
 
-## Main points
+## Key takeaways
 
 - To export everyone, open Brevo's contacts with no list or filter switched on, or you'll only get part of your audience.
 - Include the columns that show who has opted out. Without them the file can't tell a fan from someone who left.
@@ -21,7 +21,7 @@ Here's the problem. A CSV is only rows of text. In Brevo, a person who unsubscri
 - Block the second group in your new tool first, then import the first group.
 - Unsubscribes keep arriving after you've moved, because old emails still have working links. Check for new ones every week for a month.
 
-## Get the file out of Brevo
+## How to export contacts from Brevo
 
 [![Brevo's home page](/assets/blog/tools/brevo.webp)](https://www.brevo.com/)
 
@@ -37,7 +37,7 @@ Now compare two numbers: the rows in your file and the contacts Brevo says you h
 
 Keep this first download untouched, with the date in its name. Do all your sorting in a copy.
 
-## What a safe file looks like
+## What does a Brevo contact export file look like?
 
 This is an example layout, using a pottery studio's list. Your own column names will differ, so match the meaning and don't worry about the exact labels.
 
@@ -55,7 +55,7 @@ Look at Dev's row for a second. He's happy to get email and has said no to texts
 
 You may find that your export has a simple yes or no for "blocked", with no reason given. That's fine. A blocked person stays blocked whatever the reason was.
 
-## Split it into two files
+## How to separate subscribed and unsubscribed Brevo contacts
 
 Sort the copy by the status column, then cut and paste into two new sheets. This table tells you which way each row goes.
 
@@ -78,7 +78,7 @@ Then do one small sum, because it catches nearly every mistake. Suppose the stud
 
 If your two files don't add up to the original, stop and find the gap before you import anything.
 
-### Three small things that spoil a CSV
+### What are common problems with a Brevo CSV file?
 
 Accents can turn into odd symbols, so "Chloé" becomes "ChloÃ©". Saving the file as "CSV UTF-8" usually cures it.
 
@@ -86,7 +86,7 @@ Phone numbers can lose their plus sign or their first zero when a spreadsheet de
 
 Dates written as 03/04/2026 mean March in one country and April in another. A format such as 2026-04-03 leaves no doubt.
 
-## Load the "no" list first
+## How to import unsubscribed Brevo contacts into a new tool
 
 Whatever tool you're moving to, look for its suppression list or block list. The names differ, and the idea is the same: a list of addresses the system refuses to email, even if somebody adds them again by accident.
 
@@ -102,7 +102,7 @@ A blocked address gets nothing from Claritia, receipts and order updates include
 
 Now test it. Add your own second email address to the blocked list, put it in a small list with a colleague's, and send that list a hello. Your colleague should get it and you shouldn't. Once you've seen it work, unblock your own address again.
 
-## The unsubscribes that arrive later
+## How to handle Brevo unsubscribes after you switch tools
 
 The move is done and your new tool is sending. Meanwhile, somebody opens an email you sent from Brevo three weeks ago and clicks unsubscribe. That "no" lands in Brevo, and your new tool has no idea.
 
@@ -119,7 +119,7 @@ A simple calendar covers it:
 
 A weekly check keeps you well inside those ten business days. It's five minutes of work, and a repeating calendar reminder is the best way to make sure it happens.
 
-## Downgrade it or close it?
+## Should you downgrade or close your Brevo account?
 
 Contacts are only part of what lives in Brevo. Before you decide, look for three other things: receipts or password emails that your website or shop sends through it, sign-up forms still sitting on your pages, and deals in its sales tools. A contact export won't bring any of them along, and receipts that stop working are the kind of surprise nobody enjoys.
 
@@ -129,7 +129,7 @@ Contacts are only part of what lives in Brevo. Before you decide, look for three
 
 Have these saved first: the untouched contact export, the final opt-out list, your best email designs, notes on every automation, and your campaign reports.
 
-## Is moving worth it?
+## Is it worth switching from Brevo to Claritia?
 
 Brevo is good value, so it's a fair question. It charges by emails sent, as Claritia does, and its Standard plan starts at [$18 a month from 5,000 emails](https://www.brevo.com/pricing/), billed monthly (read on December 22, 2026). Claritia's Growth plan is $49 a month for 10,000. If you mostly send newsletters and Brevo is treating you well, staying is sensible.
 
@@ -139,29 +139,29 @@ People tend to move to us when they want the emails, the social posts and the si
 
 *Asking for an email in Claritia. The coffee brand is sample data.*
 
-## Questions
+## FAQs about exporting Brevo contacts
 
 ### Does Brevo's export include unsubscribed contacts?
 
 An export of all contacts should hold everyone, as long as no filter is on. Check it by searching the file for someone you know has opted out, and by looking for a column that shows it.
 
-### Can I export only my opt-outs?
+### Can I export only unsubscribed contacts from Brevo?
 
 Brevo lets you filter contacts, so you may be able to show the blocked ones and export that view. If you can't find the right filter, export everybody and sort the file.
 
-### Why is my Brevo export still not ready?
+### Why is my Brevo export taking so long?
 
 It can take a few minutes, and longer for a big list. Look at the bell icon for the notification instead of waiting for a download to start by itself.
 
-### Can I ask unsubscribed people to join again from my new tool?
+### Can I ask unsubscribed contacts to subscribe again?
 
 Please don't email them to ask, since that's the very thing they opted out of. A sign-up form on your site or a note at the till is a kinder way, because then they choose.
 
-### Will my automations come with the contacts?
+### Do Brevo automations export with contacts?
 
 No. The export holds people and their details. Write down what starts each automation and what it sends, and rebuild from your notes.
 
-## Get started
+## How do you get started with Claritia?
 
 Run the export today, even if moving is months away. It gives you a backup, and one look at the status column will tell you how tidy your list really is.
 

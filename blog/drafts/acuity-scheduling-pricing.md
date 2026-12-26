@@ -1,5 +1,5 @@
 ---
-title: Acuity Scheduling Pricing 2026: Every Plan, Limit and Hidden Cost
+title: Acuity Scheduling Pricing 2026: Plans, Limits and Costs
 description: Acuity Scheduling pricing for 2026, plan by plan. See if it's free, what Starter, Standard and Premium cost, the calendar limits and the extra costs.
 category: Scheduling
 kind: meeting
@@ -14,7 +14,7 @@ If you run a salon, a studio or a practice, you want to know what you'll pay thi
 
 Below is each Acuity plan, what you give up on Starter, the extra costs, and when another tool may fit better.
 
-## Main points
+## Key takeaways
 
 - No, [Acuity Scheduling](https://acuityscheduling.com/) isn't free. There's no free plan, only a 7-day trial with no credit card needed.
 - Starter is $16 a month billed yearly ($20 monthly), Standard is $27 ($34) and Premium is $55 ($69). Yearly billing saves 20%.
@@ -30,7 +30,7 @@ You get a 7-day free trial of any plan instead, and you don't need a credit card
 
 For a booking tool that stays free, look elsewhere. We list free options in [the best Acuity Scheduling alternatives](/blog/acuity-scheduling-alternatives).
 
-## Acuity Scheduling pricing: how much does it cost?
+## How much does Acuity Scheduling cost?
 
 [Acuity Scheduling](https://acuityscheduling.com/) is appointment scheduling software for service businesses such as salons, coaches, wellness providers, fitness studios, and tutors that want clients to book and pay on their own. Clients pick times on a branded booking page, fill out intake forms, and get automatic confirmations and reminders.
 
@@ -49,7 +49,7 @@ Prices checked November 2026 on [Acuity's pricing page](https://acuityscheduling
 
 Every plan includes client self-scheduling, unlimited services and appointments, payments and deposits through Stripe, Square, PayPal or Venmo, and online meetings through Google Meet, Zoom and GoToMeeting. Every plan also has confirmation, reminder and follow-up emails, custom intake forms, automatic time zone conversion, your logo, your brand colors and the mobile admin app.
 
-## Acuity Starter
+## Acuity Scheduling Starter plan
 
 **Who it fits:** A solo service provider with one calendar, like a personal trainer, a tutor or a coach working alone.
 
@@ -59,7 +59,7 @@ Every plan includes client self-scheduling, unlimited services and appointments,
 
 **Price:** $16 a month billed yearly, or $20 billed monthly.
 
-## Acuity Standard
+## Acuity Scheduling Standard plan
 
 **Who it fits:** A small business with a few staff members or rooms, such as a salon with four chairs or a studio with two teachers.
 
@@ -69,7 +69,7 @@ Every plan includes client self-scheduling, unlimited services and appointments,
 
 **Price:** $27 a month billed yearly, or $34 billed monthly.
 
-## Acuity Premium
+## Acuity Scheduling Premium plan
 
 **Who it fits:** Health and wellness practices, businesses with several locations, and anyone who wants the booking page to carry only their brand.
 
@@ -79,7 +79,7 @@ Every plan includes client self-scheduling, unlimited services and appointments,
 
 **Price:** $55 a month billed yearly, or $69 billed monthly.
 
-## Acuity Enterprise
+## Acuity Scheduling Enterprise plan
 
 **Who it fits:** Chains and groups with many locations.
 
@@ -87,7 +87,7 @@ Every plan includes client self-scheduling, unlimited services and appointments,
 
 **Limits:** There's no public price. You contact Acuity's Enterprise team for a quote.
 
-## What the free trial and Starter leave out
+## What does the Acuity Scheduling Starter plan not include?
 
 Acuity has no free plan, so the real question is what you miss on the cheapest plan. On Starter, you go without:
 
@@ -98,7 +98,7 @@ Acuity has no free plan, so the real question is what you miss on the cheapest p
 - **Your brand alone.** The Acuity footer stays on every plan below Premium.
 - **HIPAA support.** A signed BAA is only on Premium.
 
-## Extra costs to watch
+## What are the hidden costs of Acuity Scheduling?
 
 Acuity says there are no set-up, cancellation or support fees. These costs still add up:
 
@@ -120,7 +120,7 @@ Premium makes sense for health practices that need a signed BAA, or for business
 
 Teams that book meetings with leads should look harder. Acuity's pricing page doesn't list round robin or lead routing, and HubSpot and Salesforce aren't in its CRM list. If that's you, compare it with Calendly in our [Calendly vs Acuity](/blog/calendly-vs-acuity) guide.
 
-## Acuity Scheduling alternatives
+## What are the best Acuity Scheduling alternatives?
 
 If Acuity's plans don't fit, several other tools have free plans. We compared them in [the best Acuity Scheduling alternatives](/blog/acuity-scheduling-alternatives), and you can see more tools in [the best appointment scheduling software](/blog/best-appointment-scheduling-software).
 
@@ -137,9 +137,9 @@ If Acuity's plans don't fit, several other tools have free plans. We compared th
 
 To be fair, Claritia charges per seat, so a business with many staff can pay more than on Acuity Standard. It doesn't sell packages, memberships or gift certificates, it has no native mobile app, and it's a newer tool with a smaller app marketplace. Its Zapier and Make apps aren't listed yet. See the [meetings features](/products/meetings) and the full [pricing](/pricing).
 
-## Questions
+## FAQs about Acuity Scheduling pricing
 
-### Is Acuity Scheduling free?
+### Does Acuity Scheduling have a free plan?
 
 No. Acuity has no free plan. It offers a 7-day free trial of any plan with no credit card needed, and paid plans start at $16 a month billed yearly.
 
@@ -163,7 +163,7 @@ Text message reminders start on Standard, at $27 a month billed yearly. Acuity n
 
 On Premium, you can sign a Business Associate Agreement (BAA) for HIPAA compliance. Starter and Standard don't include it.
 
-## Get started
+## How do you get started with Claritia?
 
 Claritia's free plan puts your questions and your calendar on one page, and it has no time limit. Build a form, connect Google Calendar or Outlook and share the link.
 

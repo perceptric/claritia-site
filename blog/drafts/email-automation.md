@@ -1,5 +1,5 @@
 ---
-title: Email Automation: 9 Workflows Every Small Team Needs (2027)
+title: Email Automation: How It Works and 9 Workflow Examples (2027)
 description: Nine email automation workflows for small teams, each tied to a real trigger, with the steps, the stop rule, words to borrow and a count of what they send.
 category: Email
 kind: workflow
@@ -12,7 +12,7 @@ This guide covers the nine that earn their keep for a small team. For each one y
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to describe any of these nine in a sentence and get the whole workflow drafted for you.
 
-## Main points
+## Key takeaways
 
 - Every automation needs a real event to start it. If you can't name the event, you probably want a newsletter.
 - Build one at a time. The welcome and the inquiry reply are the best two to begin with.
@@ -20,7 +20,7 @@ This guide covers the nine that earn their keep for a small team. For each one y
 - All nine together send about 1,000 emails a month for our example shop, far fewer than its newsletter does.
 - Check them every three months. They'll keep promising last spring's prices until someone tells them to stop.
 
-## How does an automated email work?
+## How does email automation work?
 
 Nearly every workflow, in any tool, is made of the same five parts.
 
@@ -34,7 +34,7 @@ Nearly every workflow, in any tool, is made of the same five parts.
 
 The trigger is the part to think about hardest. It has to be something your tool can truly see. An email tool knows when someone joins a list or clicks a link. It only knows about an order if your store is connected, and it won't know somebody phoned you unless a person tells it.
 
-## The nine at a glance
+## What are 9 examples of email automation workflows?
 
 | | Workflow | Trigger | Emails |
 |---|---|---|---|
@@ -48,9 +48,9 @@ The trigger is the part to think about hardest. It has to be something your tool
 | 8 | Start a new client well | Makes a payment | 2 |
 | 9 | Win people back | Fits a "gone silent" group | 2 |
 
-## Workflows for people who are new to you
+## Which email automation workflows can you use for new contacts?
 
-### 1. Say hello to new subscribers
+### 1. Welcome email workflow
 
 **Starts when:** someone joins your list.
 **Then:** a hello right away, a useful tip two days later, and a first offer three days after that.
@@ -58,7 +58,7 @@ The trigger is the part to think about hardest. It has to be something your tool
 
 This one runs most often, so it's worth writing with care. Anvil & Edge opens with: "You'll hear from me twice a month. First, here's how to tell if your knife is truly blunt, using a tomato." Our [welcome email examples](/blog/welcome-email) have a full three-part series you can copy.
 
-### 2. Answer an inquiry
+### 2. Inquiry reply workflow
 
 **Starts when:** someone fills in your contact or quote form.
 **Then:** a reply within a minute, and a gentle follow-up after three days if you haven't spoken.
@@ -84,7 +84,7 @@ People often write to two or three companies at once. A quick, specific answer k
 
 It gives a name, a time and one easy thing to do. A check can help here too. If the form says "more than 20 knives," send Mags a message straight away so she can call.
 
-### 3. Get people to an event
+### 3. Event reminder workflow
 
 **Starts when:** someone signs up for your class, webinar or open day.
 **Then:** a confirmation right away, a "what to bring" note two days before, and a short reminder on the morning.
@@ -92,7 +92,7 @@ It gives a name, a time and one easy thing to do. A check can help here too. If 
 
 The middle email does the most work. Tell people where to park, what to wear and what the first ten minutes will be like, because those small worries are what keep people at home. Include a one-tap way to give up the seat, so you can offer it to someone else.
 
-### 4. Follow up on interest
+### 4. Link click follow-up workflow
 
 **Starts when:** someone clicks a certain link in one of your emails.
 **Then:** one short, personal note the next day.
@@ -102,9 +102,9 @@ Say your newsletter links to a page about the Saturday class. Everyone who click
 
 Keep it for links that show real intent, such as prices or dates. Following up on every click would feel like being watched.
 
-## Workflows for people who've bought
+## Which email automation workflows can you use for customers?
 
-### 5. Thank a first-time buyer
+### 5. First purchase thank-you workflow
 
 **Starts when:** an order comes in, and it's their first.
 **Then:** one email about an hour later.
@@ -112,7 +112,7 @@ Keep it for links that show real intent, such as prices or dates. Following up o
 
 Your store already sends a receipt, so this can be human. Say who's packing it, when it leaves and what to do if something's wrong. Leave out the "you may also like," since they've only this minute bought something.
 
-### 6. Help them use it, then ask how it went
+### 6. Product how-to and feedback workflow
 
 **Starts when:** the same order comes in.
 **Then:** a how-to around the day it arrives, and a request for a review two weeks later.
@@ -120,7 +120,7 @@ Your store already sends a receipt, so this can be human. Say who's packing it, 
 
 Set the first wait to your normal delivery time. For a knife, the how-to might be: "Three things that ruin a good edge, and the dishwasher is all of them." Helping comes first, because someone who's had good use out of a thing has something to say about it.
 
-### 7. Remind them to restock
+### 7. Restock reminder workflow
 
 **Starts when:** they order something that runs out or wears down.
 **Then:** one email shortly before they'd need it again.
@@ -143,7 +143,7 @@ Set the first wait to your normal delivery time. For a knife, the how-to might b
 
 To find the right wait, look at how long people usually leave between orders and take off a week or two. A guess is fine for the first version.
 
-### 8. Start a new client or member well
+### 8. New client onboarding workflow
 
 **Starts when:** a payment goes through.
 **Then:** a "here's what happens next" note at once, and a check-in after two weeks.
@@ -151,7 +151,7 @@ To find the right wait, look at how long people usually leave between orders and
 
 The hour after paying is when people wonder if they made a good choice. Tell them the next date, the person to call and what they need to send you. If you run an app, the same idea works with "created an account" as the trigger, and our guide to [email for SaaS](/blog/saas-email-marketing) goes through that version.
 
-### 9. Win back people who've gone silent
+### 9. Re-engagement email workflow
 
 **Starts when:** someone fits a group such as "ordered twice, nothing for a year."
 **Then:** a friendly note with some news, and a goodbye two weeks later if there's no answer.
@@ -159,13 +159,13 @@ The hour after paying is when people wonder if they made a good choice. Tell the
 
 It's the one people tend to put off, and it keeps your list healthy. We've written [seven re-engagement emails](/blog/re-engagement-email) for it, including a kind last one.
 
-### What about abandoned carts?
+### Do you need an abandoned cart email workflow?
 
 If you sell online, a cart reminder belongs on your list too. It needs a tool that can see your checkout. For Shopify stores, Claritia has a trigger that fires when a shopper has typed their email at checkout and hasn't finished an hour later.
 
 It can't do this for WooCommerce, Wix or other stores, and it won't notice someone who only looked at a product. Klaviyo and Omnisend go deeper for online stores and have texts built in. Our [abandoned cart email guide](/blog/abandoned-cart-email) has eight examples and compares the tools.
 
-## How many emails will all this send?
+## How many emails do email automation workflows send?
 
 It's easy to worry that nine workflows will flood people. Here's a normal month for Anvil & Edge, with numbers we've made up to show the sums.
 
@@ -184,7 +184,7 @@ It's easy to worry that nine workflows will flood people. Here's a normal month 
 
 Its newsletter goes to 2,000 people four times a month, which is 8,000 emails. So the workflows add about an eighth on top, and each one arrives when it's most useful.
 
-## Which should you build first?
+## Which email automation workflow should you set up first?
 
 | If your week mostly looks like… | Begin with | Then add |
 |---|---|---|
@@ -196,7 +196,7 @@ Its newsletter goes to 2,000 people four times a month, which is 8,000 emails. S
 
 Build the first, let it run for two weeks and read every reply. You'll learn something about your customers that makes the second one better.
 
-## What do email tools charge for automation?
+## How much does email automation cost?
 
 Many tools keep automation for a higher plan or limit how much you get, so check this before you compare prices. We read these pages on December 22, 2026, and all the prices are month to month.
 
@@ -212,7 +212,7 @@ Many tools keep automation for a higher plan or limit how much you get, so check
 
 If you want one welcome series and little else, MailerLite's free plan will do it nicely.
 
-## Building these in Claritia
+## How to set up email automation in Claritia
 
 [Claritia's workflows](/platform/email) can begin with a filled-in form, a new name on a list, a click, a [Shopify](/integrations/shopify) order, a [Stripe](/integrations/stripe) payment or an event from your own app. That covers numbers 1 to 8. For number 9, you describe the silent group in plain words, and new matches join it by themselves.
 
@@ -224,14 +224,25 @@ You describe what you want, for example: "When someone fills in the quote form, 
 
 For Anvil & Edge, the 9,010 emails a month from its newsletter and workflows fit inside Growth at $49. Texts are possible too, through your own Twilio account.
 
-## Slips that are easy to make
+## What are common email automation mistakes?
 
-- **Two workflows, same person, same day.** Someone joins and buys within an hour, then gets four emails by dinner. Add a check for recent orders to number 1.
-- **Switching it on for everybody.** A new welcome series should start with the next person who joins. Your old contacts will be puzzled by a hello after three years.
-- **Dates and prices in the text.** Link to a page for anything that changes, so you only have to update it once.
-- **Forgetting it exists.** Put 20 minutes in your calendar every three months, read each email as a customer would and press the buttons.
+### 1. Sending one person two workflows on the same day
 
-## Questions
+Someone joins and buys within an hour, then gets four emails by dinner. Add a check for recent orders to number 1.
+
+### 2. Turning a workflow on for everyone
+
+A new welcome series should start with the next person who joins. Your old contacts will be puzzled by a hello after three years.
+
+### 3. Putting dates and prices in the text
+
+Link to a page for anything that changes, so you only have to update it once.
+
+### 4. Forgetting to check old workflows
+
+Put 20 minutes in your calendar every three months, read each email as a customer would and press the buttons.
+
+## FAQs about email automation
 
 ### What is email automation?
 
@@ -241,7 +252,7 @@ It's email that sends itself when a certain event happens, following steps you s
 
 Someone asks for a quote through your form. They get an instant reply with a time to expect an answer, and a short nudge three days later if nobody has replied. It stops when they write back.
 
-### How many automated emails do I need?
+### How many automated emails do you need?
 
 Most small teams do well with two or three workflows in the first year. Nine is a good place to end up, and there's no hurry to get there.
 
@@ -249,15 +260,15 @@ Most small teams do well with two or three workflows in the first year. Nine is 
 
 It can be, for small lists. MailerLite and Omnisend both include some automation on their free plans for up to 250 people. Larger lists and longer workflows usually need a paid plan.
 
-### Will automated emails feel impersonal?
+### Are automated emails impersonal?
 
 They don't have to. Write each one as if it's going to a single person you like, sign it with a real name and let replies reach you. Good timing makes an email feel more personal too.
 
-### What's the difference between automation and a newsletter?
+### What's the difference between email automation and a newsletter?
 
 A newsletter goes to everyone on a day you choose. An automated email goes to one person when they do something. Most businesses need both.
 
-## Get started
+## How do you get started with Claritia?
 
 Choose the row in "Which should you build first?" that sounds like your week. Write that one email today, in plain text, and read it aloud before you go anywhere near a tool.
 

@@ -1,5 +1,5 @@
 ---
-title: Mailgun vs Mailchimp: Do You Need Both? (2027)
+title: Mailgun vs Mailchimp: Pricing, Features and Limits (2027)
 description: Mailgun sends the emails your app triggers. Mailchimp sends the ones you write. See when you need both, what the pair costs, and when one tool is enough.
 category: Email API
 kind: versus
@@ -13,7 +13,7 @@ And if both are true, you still have a choice. A few tools do the two jobs on on
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to see your booking emails and your newsletter in one place.
 
-## Main points
+## Key takeaways
 
 - [Mailgun](https://www.mailgun.com/pricing/) is plumbing for developers. [Mailchimp](https://mailchimp.com/pricing/marketing/) is a writing desk for marketers. They hardly compete.
 - Together they cost about $75 a month for 10,000 app emails and 2,500 contacts.
@@ -23,7 +23,7 @@ And if both are true, you still have a choice. A few tools do the two jobs on on
 
 All prices are for monthly billing, without sales, and were read on December 22, 2026.
 
-## Three questions that settle it
+## Do you need Mailgun, Mailchimp or both?
 
 Take these in order and stop at the first "no."
 
@@ -31,7 +31,7 @@ Take these in order and stop at the first "no."
 2. **Does someone write to a list at least a few times a year?** If not, you only need Mailgun or another email API.
 3. **Do different people look after those two jobs?** If a developer owns one and a marketer owns the other, two tools can live happily apart. If it's the same one or two people, a single tool will save them a lot of switching.
 
-## How the two compare
+## How do Mailgun and Mailchimp compare?
 
 | | Mailgun | Mailchimp |
 |---|---|---|
@@ -47,7 +47,7 @@ Take these in order and stop at the first "no."
 
 [![Mailgun's homepage for developers](/assets/blog/tools/mailgun.webp)](https://www.mailgun.com/)
 
-## What happens if you only use Mailchimp
+## Can you use Mailchimp for transactional emails?
 
 For the newsletter side, nothing changes. For app emails, you'd add Transactional Email to a Standard or Premium plan. Mailchimp describes it as a tool for developers that takes HTML and API knowledge, so you'd still need someone technical.
 
@@ -57,13 +57,13 @@ There's one shortcut to avoid. It's easy to think you could store every customer
 
 [![The Mailchimp homepage](/assets/blog/tools/mailchimp.webp)](https://mailchimp.com/)
 
-## What happens if you only use Mailgun
+## Can you send newsletters with Mailgun?
 
 You can send a newsletter this way, and some developers like it. Four emails a month to 5,000 people is 20,000 sends, which fits inside the $35 plan with 30,000 left over. Mailchimp Standard would be $100 for that list.
 
 The savings come with chores. You'd write the email in a template builder or in code. You'd handle sign-up forms yourself. Welcome emails and follow-ups would be small programming jobs. If a developer writes your monthly update and enjoys it, that's a fine trade. If a marketer has to ask for each send, it soon stops being cheap.
 
-## What the pair costs
+## How much do Mailgun and Mailchimp cost together?
 
 Picture a bike rental shop with its own booking app. In year one it has 2,500 people on its list and sends 10,000 booking emails a month. By year three it has 5,000 people and 50,000 booking emails. The newsletter goes out weekly.
 
@@ -80,7 +80,7 @@ Mailchimp is the bigger half of the pair both times. Dropping to its Essentials 
 
 [Loops](https://loops.so/pricing) comes out lowest because it charges by contact and doesn't count emails. It's made for software companies, so a rental shop may find it a slightly odd fit. We cover its limits in our [Loops pricing guide](/blog/loops-pricing).
 
-## If you do run both
+## How to use Mailgun and Mailchimp together
 
 Lots of businesses do, and it works well with a bit of care up front.
 
@@ -90,7 +90,7 @@ Lots of businesses do, and it works well with a bit of care up front.
 - **Save your booking emails somewhere else too.** On Mailgun's $15 plan, logs disappear after one day. Ask your developer to keep a record of what was sent and when.
 - **Put a date in the calendar.** Once a quarter, read one email from each tool side by side. They drift apart faster than you'd think.
 
-## When one plan is easier
+## Is Claritia an alternative to Mailgun and Mailchimp?
 
 If the same person fixes the booking email and writes the news, that person is doing double work in two tools. [Claritia](/) gives them one. The booking confirmation, the welcome email and the spring offer share a design library, and the app sends its part through an API.
 
@@ -104,7 +104,7 @@ Plans start at $49 a month with no limit on contacts, so a growing list doesn't 
 
 We'd steer you elsewhere in two cases. If your app has to receive and sort incoming email, Mailgun does that well and it isn't something we list. If you need a very long list of store and app connections, Mailchimp's is longer than ours.
 
-## Questions
+## FAQs about Mailgun vs Mailchimp
 
 ### Is Mailgun the same kind of tool as Mailchimp?
 
@@ -118,19 +118,19 @@ Only if a developer is happy to run your newsletter. It can send to lists at a l
 
 Yes, with the Transactional Email add-on and a developer to set it up. It isn't part of the Free or Essentials plans.
 
-### Which is cheaper?
+### Which is cheaper, Mailgun or Mailchimp?
 
 For app email, Mailgun. For a newsletter, it depends on who does the work, since Mailgun's price is lower and the effort is higher. At 500 contacts, Mailchimp starts at $13 a month.
 
-### Should my newsletter and receipts come from the same address?
+### Should newsletters and receipts come from the same email address?
 
 It's better to keep them on separate subdomains. Customers will still see your name, and a problem with one is less likely to spread to the other.
 
-### Is SendGrid a middle ground?
+### Is SendGrid an alternative to Mailgun and Mailchimp?
 
 In a way. It sells an API and a newsletter tool under one name, with a price for each. We compare it with both of these in [SendGrid vs Mailgun](/blog/sendgrid-vs-mailgun) and [Mailchimp vs SendGrid](/blog/mailchimp-vs-sendgrid).
 
-## Get started
+## How do you get started with Claritia?
 
 Go back to the three questions and write your answers down. If you stopped at the first or second, you're done, and you've saved yourself a subscription.
 

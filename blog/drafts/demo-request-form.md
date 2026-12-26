@@ -1,5 +1,5 @@
 ---
-title: Demo Request Form: What to Ask, 3 Example Layouts and What Happens Next (2026)
+title: Demo Request Form: What to Ask and 3 Examples (2026)
 description: Build a demo request form that books the call. See what to ask, what to skip, 3 request a demo form layouts, and what should happen the moment someone submits.
 category: Forms
 kind: form
@@ -14,7 +14,7 @@ A good request a demo form does two jobs. It asks just enough to send the lead t
 
 Below: what to ask, what to skip, three layouts you can copy, and what should happen the moment someone hits submit.
 
-## Main points
+## Key takeaways
 
 - A demo request form needs a name, a work email, a company and one or two questions that shape the call.
 - Skip anything a rep can look up or ask on the call, such as revenue, address or a long list of features.
@@ -28,7 +28,7 @@ A demo request form is a web form where a buyer asks to see your product with so
 
 It's one of the highest-intent forms on a B2B site. For how it compares with newsletter, quote and contact forms, see our [lead capture form examples](/blog/lead-capture-form-examples).
 
-## What to ask on a demo request form
+## What should you ask on a demo request form?
 
 Every field should help you do one of three things: reach the lead, send them to the right person, or prepare the call.
 
@@ -45,7 +45,7 @@ Every field should help you do one of three things: reach the lead, send them to
 
 Keep the campaign source in hidden fields too. UTM tags, the page and the referrer tell you which ad or post brought each demo request, and the lead never sees them.
 
-## What to skip
+## What should you leave off a demo request form?
 
 Each extra question is one more reason to close the tab. Leave these off your demo form:
 
@@ -58,11 +58,11 @@ Each extra question is one more reason to close the tab. Leave these off your de
 
 If you need more detail to qualify, ask it on a second page or with conditional logic, so only some leads see it. Our guide to [lead qualification](/blog/lead-qualification) covers which questions are worth asking.
 
-## 3 demo request form examples
+## What are 3 examples of demo request forms?
 
 Each example says when to use it, what it asks and why it works, with a free template to start from. All three end on a calendar.
 
-### 1. The short demo form
+### 1. Short demo request form
 
 **When to use it:** Most B2B sites, especially when any rep can take any demo.
 
@@ -83,7 +83,7 @@ Start from the [book a call template](/templates/general-book-a-call).
 
 *The book a call template asks four quick fields and one open question before the calendar.*
 
-### 2. The qualifying demo form
+### 2. Qualifying demo request form
 
 **When to use it:** When different reps cover different team sizes, or when you want context before every call.
 
@@ -111,7 +111,7 @@ Start from the [demo request template](/templates/saas-demo-request).
 
 *Page 1 of the demo request template keeps to name, work email, company and job title.*
 
-### 3. The enterprise demo form
+### 3. Enterprise demo request form
 
 **When to use it:** Large accounts with security reviews, several teams and a buying group.
 
@@ -129,7 +129,7 @@ Start from the [demo request template](/templates/saas-demo-request).
 
 Start from the [enterprise demo request template](/templates/saas-enterprise-demo), or browse all [demo request templates](/templates/category/demo-request).
 
-## What should happen after someone submits
+## What should happen after someone fills in a demo request form?
 
 Most demo forms lose people in the moment after submit. Here's what should happen instead:
 
@@ -146,17 +146,31 @@ A buyer who picks a time on the page doesn't sit in an inbox waiting for a reply
 
 *In Claritia, the thank-you screen opens the right rep's calendar as soon as the form is sent.*
 
-## Common mistakes
+## What are common demo request form mistakes?
 
-- **Ending on "We'll be in touch."** The lead has to wait, and you have to chase them.
-- **The same form for every lead.** A five-person team and a 5,000-person company get the same 15 questions.
-- **Every question required.** Make the open questions optional, so the form never stops someone who is ready to book.
-- **No hidden fields.** You can't tell which campaign brings in demos that close.
-- **Sending every demo to one inbox.** Leads wait while someone decides whose turn it is.
+### 1. Ending with no next step
 
-## Tools for demo request forms
+The lead has to wait, and you have to chase them.
 
-### Claritia
+### 2. Using the same form for every lead
+
+A five-person team and a 5,000-person company get the same 15 questions.
+
+### 3. Making every question required
+
+Make the open questions optional, so the form never stops someone who is ready to book.
+
+### 4. Leaving out hidden fields
+
+You can't tell which campaign brings in demos that close.
+
+### 5. Sending every demo to one inbox
+
+Leads wait while someone decides whose turn it is.
+
+## Which tools can you use for demo request forms?
+
+### 1. Claritia
 
 [Claritia](/) is a forms, scheduling and follow-up app for small B2B teams. It gets each website lead to the right rep and booked into a meeting before they leave the page.
 
@@ -166,31 +180,31 @@ Booking inside the form, conditional logic and hidden fields are on the free pla
 
 Claritia is newer than the other tools here, with a smaller marketplace, and its Zapier and Make apps aren't listed yet.
 
-### Chili Piper
+### 2. Chili Piper
 
 [Chili Piper](https://www.chilipiper.com/) is a meeting booking and lead routing platform for B2B revenue teams that want inbound buyers to book with the right rep right away. When someone submits a form, it qualifies them, routes them by rules such as company size, region or account owner, and shows that rep's calendar on the spot.
 
 It also routes Salesforce records by rep workload, identifies visiting companies, runs an AI chat, blocks fake bookings and sends reps a brief before each meeting. It works on top of your existing demo form and suits larger sales teams.
 
-### Default
+### 3. Default
 
 [Default](https://www.default.com/) is a go-to-market platform for B2B revenue and RevOps teams that want inbound leads qualified, routed, and booked without manual work. When a visitor submits a demo form, it enriches the record from a chain of data providers, checks it against ideal customer rules, assigns a rep by round robin or territory, and opens that rep's branded scheduler.
 
 It also offers a Chrome extension, two-way CRM sync, an API, and access for AI agents through MCP.
 
-### RevenueHero
+### 4. RevenueHero
 
 [RevenueHero](https://www.revenuehero.io/) is a lead routing and scheduling tool for B2B demand gen, sales, and RevOps teams that want each qualified lead booked with the right rep. It matches leads to accounts and owners already in the CRM, routes the rest by territory and other rules, and runs round robin with weights, caps, and paired AE and SE booking.
 
 It logs the reason behind every assignment, returns credit for no-shows, and syncs meetings to HubSpot, Salesforce, or Attio.
 
-## Questions
+## FAQs about demo request forms
 
 ### What should be on a demo request form?
 
 A name, a work email, a company, team size and one open question about what they want to get done. End it with a calendar so the lead can book the demo right away.
 
-### How many fields should a request a demo form have?
+### How many fields should a demo request form have?
 
 Four to six for most sites. Larger accounts will answer more, so an enterprise form can run longer if it uses pages and skips the ones that don't apply.
 
@@ -210,7 +224,7 @@ Ask two or three questions that change what happens next, such as team size, tim
 
 Claritia has free templates for short, qualifying and enterprise demo forms, each with booking at the end. Browse the [demo request templates](/templates/category/demo-request).
 
-## Get started
+## How do you get started with Claritia?
 
 Cut your demo form down to the fields that change the next step, and let the lead book before they leave. The demo you book today beats the one you chase next week.
 

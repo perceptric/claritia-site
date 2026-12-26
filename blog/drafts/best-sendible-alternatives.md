@@ -12,7 +12,7 @@ Sendible does have one thing SocialPilot can't match on that plan, because it ne
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** with one client who'd love a newsletter to go with their posts.
 
-## Main points
+## Key takeaways
 
 - Sendible's plans are $35, $99, $199, $299 and $750 a month, for 1, 3, 7, 15 and 50 workspaces. A **workspace** is the space for one client.
 - Reports with your own branding start on the $199 plan. SocialPilot, Metricool and ContentStudio offer them for less.
@@ -22,7 +22,7 @@ Sendible does have one thing SocialPilot can't match on that plan, because it ne
 
 The figures below were on each company's site on December 22, 2026. They're monthly rates, apart from Social Champ, whose main plans only showed us a yearly rate.
 
-## What would your client list cost elsewhere?
+## How much do Sendible alternatives cost for an agency?
 
 Take an agency of four people. Clients are a farm shop, an osteopath, a driving school and others of that size, with four accounts each. Posts need the client's approval.
 
@@ -52,7 +52,7 @@ note: Four accounts for each client, billed monthly. SocialPilot adds $4 for eac
 
 Now flip it around and grow the team. With ten people and five clients, Sendible is still $199. SocialPilot would be $105, because five extra logins cost $5 each. Pallyy would be $169. Metricool's Advanced plan doesn't count people either, so it stays at $67. If you have a big team and few clients, those free seats matter a great deal.
 
-## Which client features come at what price?
+## Which Sendible alternatives have client approvals and white-label reports?
 
 Clients tend to notice how they approve a post and whose logo is on the report. Each tool puts those on a different plan.
 
@@ -67,11 +67,11 @@ Clients tend to notice how they approve a post and whose logo is on the report. 
 | Vista Social | $199 | Ask | Yes |
 | Claritia | $49 a client, by an owner | Not offered | No |
 
-## How the seven earned a place
+## What should you look for in a Sendible alternative?
 
 We wanted tools that treat each client as a separate space, have an approval step and don't punish you for winning work. We compared what their plan pages say and did the sums for four client counts. None of it is a hands-on review. The first tool, Claritia, is made by us.
 
-## 1. Claritia: when you sell email as well as posts
+## 1. Claritia
 
 If your invoices say "social and newsletters," you're probably paying for a scheduler plus an email tool for every client. [Claritia](/solutions/agencies) puts both in one place. For the farm shop, you'd type "strawberry picking opens on Saturday," and get posts, an email and a sign-up form in that shop's own voice.
 
@@ -85,7 +85,7 @@ If your invoices say "social and newsletters," you're probably paying for a sche
 
 **With five clients:** $245 a month, or $195 if you pay yearly. Each client gets five accounts and 10,000 emails. For posts alone, choose nearly anything else on this page.
 
-## 2. SocialPilot: the calmest climb in price
+## 2. SocialPilot
 
 SocialPilot is the one we'd look at first for a typical small agency. Clients get free seats to approve posts, reports carry your brand, and an inbox covers comments and private messages. Your sixth client would add $16 a month. At Sendible, going from three clients to four adds $100.
 
@@ -97,7 +97,7 @@ SocialPilot is the one we'd look at first for a typical small agency. Clients ge
 
 **With five clients:** $80 a month.
 
-## 3. Metricool: lots of small brands on one bill
+## 3. Metricool
 
 A brand here can hold one profile on every network. So a client who adds Pinterest and YouTube next month won't cost you a thing. You can also give a client access to their own brand without showing them the others.
 
@@ -109,7 +109,7 @@ A brand here can hold one profile on every network. So a client who adds Pintere
 
 **With five clients:** $67 a month, or $117 if all five are on X.
 
-## 4. Pallyy: a price you can explain to a client
+## 4. Pallyy
 
 One more client is $10. That's the whole rule once you're past ten, and it makes quoting easy. Clients can view a shared calendar on your own web address, which looks lovely for a small studio.
 
@@ -121,7 +121,7 @@ One more client is $10. That's the whole rule once you're past ten, and it makes
 
 **With five clients:** $109 a month for four people.
 
-## 5. Social Champ: free seats, like you have now
+## 5. Social Champ
 
 Agencies with a lot of staff should put this one beside Sendible. From the Agency plan, users and workspaces are unlimited, and you get listening and reports in your own brand. An account past the 30th is only $3.
 
@@ -133,7 +133,7 @@ Agencies with a lot of staff should put this one beside Sendible. From the Agenc
 
 **With five clients:** $119.20 a month, paid as $1,430.40 for the year.
 
-## 6. ContentStudio: when you make the content too
+## 6. ContentStudio
 
 ContentStudio includes AI images, video and clipping, with a bigger allowance on the agency plan. That could replace a design app or two. Users and workspaces are unlimited, so a freelancer can join for a month without a fuss.
 
@@ -145,7 +145,7 @@ ContentStudio includes AI images, video and clipping, with a bigger allowance on
 
 **With five clients:** $139 a month at the regular price.
 
-## 7. Vista Social: when clients live by their reviews
+## 7. Vista Social
 
 It's by far the priciest row in our table, so why is it here? Because a restaurant or hotel client may care more about TripAdvisor, OpenTable and Google reviews than about posts. Vista Social collects those, and listening is included as well.
 
@@ -157,7 +157,7 @@ It's by far the priciest row in our table, so why is it here? Because a restaura
 
 **With five clients:** $449 a month before X.
 
-## Does moving pay for itself?
+## Is it worth switching from Sendible?
 
 A cheaper tool still costs you time, so it's worth a quick sum before you commit.
 
@@ -167,7 +167,7 @@ Say you have eight clients and set aside 45 minutes for each. That's six hours. 
 
 Try the same sum with three clients. The hours come to 2.25, or $135. Going from $99 to $80 saves $19 a month, and it takes over seven months to win back your time. At that size, we'd stay put unless something else is bothering you.
 
-## A four-week plan for eight clients
+## How to move clients from Sendible to another tool
 
 Moving everyone at once is stressful, mostly because each client has to sign in to their accounts again. This plan spreads it out.
 
@@ -195,7 +195,7 @@ This is the message that gets accounts reconnected. The subject line and deadlin
 
 It's easy to overlook who holds the logins. Ask that question in week one, since the answer is sometimes "my nephew."
 
-## Reasons to stay with Sendible
+## When should you stay with Sendible?
 
 - You have 13 to 15 clients. At $299 for 15 workspaces, each one costs you about $20 to $23.
 - You have a large team, or clients and freelancers who all log in.
@@ -203,7 +203,7 @@ It's easy to overlook who holds the logins. Ask that question in week one, since
 - You want clients to see your brand on the platform itself. White label is a paid add-on from the Elite plan up, so get a quote before you compare.
 - You're stuck only because of client number four, and an extra workspace turns out to be affordable.
 
-## Questions
+## FAQs about Sendible alternatives
 
 ### Is there a free alternative to Sendible for agencies?
 
@@ -217,15 +217,15 @@ Social Champ Agency, ContentStudio Agency Unlimited, Metricool Advanced and Clar
 
 Pinterest isn't on its supported list. Most tools in this article do have it, so a client in fashion or interiors may settle the question for you.
 
-### What's the cheapest option for ten or more clients?
+### What is the cheapest Sendible alternative for ten or more clients?
 
 Metricool, if few of them use X. It holds 15 brands for $67 a month, and 25 for $107.
 
-### Do clients need their own paid login?
+### Do clients need a paid login to approve posts?
 
 They don't with SocialPilot, since the Agency plan has as many client seats as you need. Social Champ goes a step further and lets a client approve from a link in an email.
 
-## Get started
+## How do you get started with Claritia?
 
 Write your clients in a list, then add three numbers beside it: accounts, people on your team and clients on X. Those will point you to one row in the first table within a minute or two.
 

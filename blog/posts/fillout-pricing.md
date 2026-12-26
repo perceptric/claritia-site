@@ -14,7 +14,7 @@ That makes Fillout cheaper than most form builders for a team. It also means you
 
 Below, we walk through every plan on Fillout.com's pricing page, what the free plan leaves out, the costs to watch and when another tool may fit better.
 
-## What should you know about Fillout pricing?
+## Key takeaways
 
 - Yes, [Fillout](https://www.fillout.com/) is free. The free plan has no time limit and gives you unlimited forms, unlimited seats and 1,000 responses a month.
 - Paid plans are Starter at $15 a month billed yearly ($19 monthly), Pro at $40 ($49) and Business at $75 ($89). Yearly billing saves 20%.
@@ -53,7 +53,7 @@ Fillout charges one flat fee per plan, with unlimited users on every plan. The r
 
 Prices checked November 2026 on [Fillout's pricing page](https://www.fillout.com/pricing). Billed yearly, Starter is $180 a year, Pro is $480 and Business is $900, against $228, $588 and $1,068 when billed monthly. The Team bundle is $3,000 a year billed yearly.
 
-## What does the Fillout Free plan include?
+## Fillout Free plan
 
 **Who it fits:** Individuals and teams who need working forms with logic, payments or booking, and fewer than 1,000 responses a month.
 
@@ -61,7 +61,7 @@ Prices checked November 2026 on [Fillout's pricing page](https://www.fillout.com
 
 **Limits:** A "Made with Fillout" badge on every page, no CAPTCHA, no premium field types, no login forms, no custom themes, no custom endings and no redirect on completion. Files are capped at 20 MB.
 
-## What does the Fillout Starter plan include?
+## Fillout Starter plan
 
 **Who it fits:** Small businesses that want forms that look more like their own and a bit more volume.
 
@@ -71,7 +71,7 @@ Prices checked November 2026 on [Fillout's pricing page](https://www.fillout.com
 
 **Price:** $15 a month billed yearly, or $19 billed monthly.
 
-## What does the Fillout Pro plan include?
+## Fillout Pro plan
 
 **Who it fits:** Teams that want forms with no Fillout name on them at all.
 
@@ -81,7 +81,7 @@ Prices checked November 2026 on [Fillout's pricing page](https://www.fillout.com
 
 **Price:** $40 a month billed yearly, or $49 billed monthly.
 
-## What does the Fillout Business plan include?
+## Fillout Business plan
 
 **Who it fits:** Marketing teams running lead forms with real traffic.
 
@@ -91,7 +91,7 @@ Prices checked November 2026 on [Fillout's pricing page](https://www.fillout.com
 
 **Price:** $75 a month billed yearly, or $89 billed monthly.
 
-## What do the Fillout Team bundle and Enterprise plan include?
+## Fillout Team bundle and Enterprise plan
 
 **The Team bundle** is $250 a month billed yearly, or $3,000 a year. It's an all-in-one plan for forms, apps and databases built on Zite. Fillout lists more than 800 credits a month, unlimited users and workspaces, 1,000,000 records, 250,000 workflow runs a month, roles, granular permissions, unlimited brand kits and enforced two-factor sign in. It also adds the Salesforce integration.
 

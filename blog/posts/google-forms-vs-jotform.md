@@ -16,7 +16,7 @@ They don't fit the same people, though. Pick the wrong one and you hit a wall la
 
 Below, we compare the two on price, limits, logic, payments, design and teamwork, then give a pick for each kind of team.
 
-## What should you know about Google Forms vs Jotform?
+## Key takeaways
 
 - Pick [Google Forms](https://www.google.com/forms/about/) if you want free internal forms, surveys or quizzes, with answers in Google Sheets and teammates editing together.
 - Pick [Jotform](https://www.jotform.com/) if your forms face customers and need payments, e-signatures, special fields or a template for almost any use.
@@ -103,7 +103,7 @@ Jotform's plans below Enterprise are for one user. Answers land in your Jotform 
 
 ## What are the pros and cons of Google Forms and Jotform?
 
-### What are the pros and cons of Google Forms?
+### Google Forms pros and cons
 
 Pros:
 
@@ -119,7 +119,7 @@ Cons:
 - **No payments or signatures:** You need another tool for both.
 - **Uploads need a Google sign-in:** That puts off customers without an account.
 
-### What are the pros and cons of Jotform?
+### Jotform pros and cons
 
 Pros:
 

@@ -1,5 +1,5 @@
 ---
-title: Social Media Management for Real Estate: A Weekly System (2027)
+title: Social Media Management for Real Estate: Posts and Tools (2027)
 description: A weekly social media system for real estate agents. See one listing turned into four posts, fair housing wording to check, and tools from free to $149.
 category: Social
 kind: social
@@ -12,7 +12,7 @@ The hard part of this job is that houses come and go, so your posts tend to arri
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to turn a new address into posts, a listing email and a showing form.
 
-## Main points
+## Key takeaways
 
 - Plan four posts a week. Only one has to be about a home for sale.
 - One listing can give you four good posts, spread over two or three weeks.
@@ -20,13 +20,13 @@ The hard part of this job is that houses come and go, so your posts tend to arri
 - Get the owner's yes before you show the inside of their home, and once more before you share that it sold.
 - Meta Business Suite is enough for one agent on Facebook and Instagram. Teams will usually want approvals.
 
-## Why people follow an agent
+## Why do people follow real estate agents on social media?
 
 Most people who see your posts aren't moving this year. They follow because they like where they live and they're curious about it. They want to know what's opening on the corner, what the green house sold for and whether the river path floods.
 
 If you're the person who tells them, they'll think of you when their lease runs out or their mother needs a smaller place. That could be two years away, so your posts have a long and gentle job to do. It's a good reason to be useful and a bad reason to post "Just listed" eleven times.
 
-## The four-post week
+## What is an example of a weekly social media plan for real estate?
 
 Our example is Omar Vance, a made-up agent in a made-up town called Pinewater. He works alone and has two active listings.
 
@@ -46,7 +46,7 @@ And here's where his two hours go.
 
 Omar keeps those extra photos in one album. On a slow Monday, that album saves him.
 
-### What to post when you have no listings
+### What should a real estate agent post with no listings?
 
 New agents worry about this one, and it's kinder than it looks. Try these:
 
@@ -56,11 +56,11 @@ New agents worry about this one, and it's kinder than it looks. Try these:
 - Tell people what you'd check in a basement after heavy rain.
 - Share what sold on one street this year, using public records, with no names.
 
-## One listing, four posts
+## How to post a real estate listing on social media
 
 Here's a full set for 18 Alder Court, a three-bedroom house with an odd feature: a workshop with its own heating. Each post does a different job, so people who see all four won't feel they've read the same thing.
 
-### Post 1: one detail (the day it goes live)
+### 1. The day the listing goes live
 
 This suits Instagram, with a single strong photo.
 
@@ -70,7 +70,7 @@ This suits Instagram, with a single strong photo.
 >
 > Three bedrooms, one and a half baths. Link in profile for the rest.
 
-### Post 2: the honest walk-through (three days later)
+### 2. Three days later
 
 This works well on Facebook, where people ask questions.
 
@@ -82,7 +82,7 @@ This works well on Facebook, where people ask questions.
 
 Naming the kitchen and the train may feel risky. It saves everyone a wasted trip, though, and people trust the rest of what you say. Check with the seller first, since it's their home you're describing.
 
-### Post 3: the invitation (two days before the open house)
+### 3. Before the open house
 
 Short enough for X, and useful on every network.
 
@@ -90,7 +90,7 @@ Short enough for X, and useful on every network.
 
 The link can go to a short form. Our free [showing request](/templates/real-estate-showing-request) asks for the times that suit people, and the [open house sign-in](/templates/real-estate-open-house) lets visitors rate the home as they leave.
 
-### Post 4: what we learned (after it sells)
+### 4. After the home sells
 
 This one fits LinkedIn, because it shows how you work.
 
@@ -106,7 +106,7 @@ You'll notice none of these says "stunning," "dream home" or "won't last." Real 
 
 *The same idea works with any news. This sample brand sells coffee, and yours could be an address.*
 
-## Keep your wording fair
+## What are the Fair Housing rules for real estate social media posts?
 
 In the United States, it's against the Fair Housing Act for a housing ad to prefer or shut out people because of a protected trait. [The federal rule on housing ads](https://www.law.cornell.edu/cfr/text/24/100.75) explains it. In everyday terms, talk about the building and leave out the person you imagine living there.
 
@@ -123,7 +123,7 @@ The same care applies to who sees a listing. Don't choose the audience for an em
 
 Your state, your brokerage and your listing service may add rules, such as showing the brokerage's name on every post. Ask your broker which ones apply, and check with a lawyer about anything that worries you. It takes one conversation, and then you can write without second-guessing yourself.
 
-## Photos, privacy and permission
+## How to handle photos and privacy in real estate posts
 
 A home for sale is still someone's home. These habits prevent most problems:
 
@@ -135,7 +135,7 @@ A home for sale is still someone's home. These habits prevent most problems:
 
 You can collect a yes with a [photo release form](/templates/creative-photo-release) and keep the answers together.
 
-## Replying so people stay in touch
+## How should a real estate agent reply to comments and messages?
 
 Speed helps, and tone helps more. A person asking "is this still available?" may have been turned down three times this month.
 
@@ -153,11 +153,11 @@ Speed helps, and tone helps more. A person asking "is this still available?" may
 
 When the talk gets serious, move it to a call or an email, so it doesn't get lost under a photo of a porch. Then keep in touch over the months it takes. Our guide to [email marketing for real estate](/blog/email-marketing-for-real-estate) has the messages for that part.
 
-## Tools for one agent, and for a small team
+## Which social media tools can real estate agents use?
 
 These are prices for monthly billing, from each company's website on December 22, 2026.
 
-### If you work alone
+### 1. For one real estate agent
 
 | Tool | Cost for 3 accounts | Good for |
 |---|---|---|
@@ -169,7 +169,7 @@ We'd tell Omar to begin with Meta's free tool. When he starts sending listing em
 
 [![Buffer's homepage](/assets/blog/tools/buffer.webp)](https://buffer.com/)
 
-### If you're a team of four with ten accounts
+### 2. For a real estate team
 
 | Tool | Monthly price | People | Check posts before they go out? |
 |---|---|---|---|
@@ -180,13 +180,13 @@ We'd tell Omar to begin with Meta's free tool. When he starts sending listing em
 
 For posts alone, SocialPilot and Sendible are the better buys. Claritia's Pro plan makes sense for a brokerage that also mails its buyers and sellers, because 50,000 emails a month come with it. One brokerage is one plan, however many people log in. Approval is worth having on a team of any size, because a second pair of eyes will catch a wording problem before the public does.
 
-### What Claritia does with a new listing
+### 3. For posts, emails and forms together
 
 You give [Claritia](/solutions/real-estate) the address and a few facts. It drafts a post for LinkedIn, Instagram, X and Facebook, an email for buyers and a page with a showing form. Everything stays a draft until you approve it. You'd still read each one with the table above in mind, since you know the rules where you work and a tool doesn't.
 
 It can't post to TikTok or YouTube. If video tours are your main thing, Buffer covers both.
 
-## Check these numbers each month
+## How to measure social media for real estate
 
 - How many people asked for a showing after seeing a post?
 - How many local people followed you? Ten neighbors are worth more than 500 agents in other states.
@@ -195,7 +195,7 @@ It can't post to TikTok or YouTube. If video tours are your main thing, Buffer c
 
 Omar had three showing requests from posts in March, and two came from the honest walk-through. So in April he'll write one of those for every home.
 
-## Questions
+## FAQs about social media management for real estate
 
 ### What should real estate agents post on social media?
 
@@ -205,23 +205,23 @@ A mix works best: local places, answers to common questions, homes for sale and 
 
 Start with Facebook if your clients own homes and have lived locally for years. Instagram suits agents who like taking photos. LinkedIn is useful for relocations and commercial property.
 
-### How often should an agent post?
+### How often should a real estate agent post on social media?
 
 Four times a week is a good target, and two is fine while you're building the habit. It helps to choose a number you can keep during your busiest month.
 
-### When should I post a new listing?
+### When should you post a new real estate listing?
 
 Put it up as soon as the listing is live and the owner has agreed. For everything else, our guides to timing on [Facebook](/blog/best-time-to-post-on-facebook) and [Instagram](/blog/best-time-to-post-on-instagram) will give you hours to test.
 
-### Can AI write my listing posts?
+### Can AI write real estate listing posts?
 
 It can draft them from the facts you give it. Read every draft for accuracy, and check that it describes the house and leaves out who should live there. You're responsible for what goes out.
 
-### Should each agent have their own page, or share the brokerage's?
+### Should each real estate agent have their own social media page?
 
 People like to follow a person, so a personal account often does better. The brokerage page can share the best posts from everyone.
 
-## Get started
+## How do you get started with Claritia?
 
 On your way home today, take one photo of a place you'd miss if you moved. Write two sentences about why. That's Tuesday's post, and you haven't needed a listing to make it.
 

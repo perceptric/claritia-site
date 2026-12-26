@@ -14,7 +14,7 @@ Lead capture software gives those visitors an easy way to raise a hand: a short 
 
 Below, we compare 7 lead capture tools for small B2B teams: how each one captures leads, what it costs and where it falls short.
 
-## What should you know about lead capture software?
+## Key takeaways
 
 - Lead capture tools come in three main kinds: forms, popups and live chat. Many teams use one form tool plus one of the others.
 - What happens after the lead is captured matters more than the widget. Check where the lead goes and how fast someone can act.
@@ -64,7 +64,7 @@ The same form can sit in the page or show as a popup, a slide-in, a corner butto
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** and put a lead form with follow-up emails on your site on every plan.
 
-### What are the key features of Claritia?
+### Key features
 
 - **Follow-up emails:** Each submission can start an email workflow on every plan, with waits and branches on answers or clicks.
 - **Popup embed:** Show any form as a popup on every plan, or add it with one script tag. See [Claritia forms](/products/forms).
@@ -77,20 +77,20 @@ The same form can sit in the page or show as a popup, a slide-in, a corner butto
 
 *Claritia's share panel gives you a link and one line of embed code, and shows the form in the page, as a popup, a slide-in, a corner button or a side tab.*
 
-### What are the pros of Claritia?
+### Pros
 
 - **Capture and follow-up in one step:** The first email can go out the moment the form is sent.
 - **A lot on every plan:** Conditional logic, hidden fields, popups and spam checks.
 - **Free teammates:** Every plan has unlimited teammates.
 
-### What are the cons of Claritia?
+### Cons
 
 - **Newer tool:** Its app marketplace and community are smaller than the big names.
 - **No Zapier or Make apps yet:** They're on the way.
 - **No live chat:** Claritia captures leads with forms, so add a chat tool if you want one.
 - **No built-in meeting booking:** Use a scheduling tool next to it.
 
-### How much does Claritia cost?
+### Pricing
 
 You can try Claritia free for 30 days with no card. Plans are priced by how many emails you send, and every plan has forms, social posts and unlimited teammates.
 
@@ -112,24 +112,24 @@ Its form builder, live chat and chatbot builder are free and tied to its free CR
 
 [![HubSpot homepage](/assets/blog/tools/hubspot.webp)](https://www.hubspot.com/)
 
-### What are the key features of HubSpot?
+### Key features
 
 - **Free forms:** Each form fill is added to the CRM.
 - **Live chat:** Routes chats to the right person and keeps each conversation in a shared inbox.
 - **Chatbots:** HubSpot says its bots can qualify leads, book meetings and answer common questions.
 - **Starter extras:** Removes HubSpot branding from live chat and adds email marketing and simple automation.
 
-### What are the pros of HubSpot?
+### Pros
 
 - **Free to start:** For up to 2 users, with no credit card.
 - **One system:** Forms, chat and contacts live together.
 
-### What are the cons of HubSpot?
+### Cons
 
 - **Form logic costs more:** HubSpot lists conditional logic and multi-step forms as premium features.
 - **Big jump after Starter:** Marketing Hub Professional starts at $800 a month, plus a required $3,000 onboarding fee.
 
-### How much does HubSpot cost?
+### Pricing
 
 - **Free:** $0 for up to 2 users.
 - **Starter:** $20 a seat a month, with a lower price for new customers for a limited time. Includes 1,000 marketing contacts.
@@ -146,25 +146,25 @@ Targeting can also use time on site and scroll depth, while exit intent and loca
 
 [![OptinMonster homepage](/assets/blog/tools/optinmonster.webp)](https://optinmonster.com/)
 
-### What are the key features of OptinMonster?
+### Key features
 
 - **All campaign types:** Popups, floating bars and more, with 700+ templates.
 - **Targeting:** Page, time on site and scroll triggers on every plan.
 - **Exit intent:** On Pro and Growth.
 - **Webhooks and Zapier:** On Pro and Growth.
 
-### What are the pros of OptinMonster?
+### Pros
 
 - **Built for popups:** Lots of control over when and where a campaign shows.
 - **A/B testing:** From the Plus plan.
 
-### What are the cons of OptinMonster?
+### Cons
 
 - **Key features on higher plans:** Exit intent, webhooks and badge removal start on Pro.
 - **Impression limits:** Each plan has a cap on campaign impressions and sites.
 - **Email first:** It collects contact details, and booking a meeting needs another tool.
 
-### How much does OptinMonster cost?
+### Pricing
 
 Plans are billed yearly by default, and monthly billing is also offered. These are the full yearly prices. OptinMonster was running a lower first-year offer when we checked.
 
@@ -183,25 +183,25 @@ Tidio also offers a shared inbox, ticketing, a live chat widget and no-code Flow
 
 [![Tidio homepage](/assets/blog/tools/tidio.webp)](https://www.tidio.com/)
 
-### What are the key features of Tidio?
+### Key features
 
 - **Live chat and ticketing:** Every chat and ticket in one inbox.
 - **Flows:** No-code chat paths that collect data and take quote requests. Your first 100 visitors reached each month are free.
 - **Lyro AI agent:** Answers common questions. Your first 50 Lyro conversations are free.
 - **Live visitors list:** See who is on your site now, from Starter.
 
-### What are the pros of Tidio?
+### Pros
 
 - **Free plan:** Live chat with 50 billable conversations a month.
 - **Chat that captures:** Flows can ask for an email inside the conversation.
 
-### What are the cons of Tidio?
+### Cons
 
 - **Usage limits:** Plans cap conversations, AI conversations and visitors reached by Flows.
 - **Branding costs extra:** Removing Tidio branding is an add-on on lower plans.
 - **Support first:** Much of the product is built around customer service.
 
-### How much does Tidio cost?
+### Pricing
 
 - **Free:** $0, with 50 billable conversations a month.
 - **Starter:** $24.17 a month billed yearly, or $29 billed monthly, with 100 billable conversations.
@@ -218,24 +218,24 @@ It shows one question at a time, so a lead form feels closer to a conversation, 
 
 [![Typeform homepage](/assets/blog/tools/typeform.webp)](https://www.typeform.com/)
 
-### What are the key features of Typeform?
+### Key features
 
 - **Conversational layout:** One question per screen.
 - **Conditional logic:** On every paid plan.
 - **HubSpot and Calendly:** Send leads to HubSpot and let them book through Calendly.
 - **Drop-off rates and conversion tracking:** On Business.
 
-### What are the pros of Typeform?
+### Pros
 
 - **Polished forms:** Good design control out of the box.
 - **Many integrations:** HubSpot, Calendly, Slack and webhooks.
 
-### What are the cons of Typeform?
+### Cons
 
 - **Low response cap:** Basic includes 100 responses a month for 1 user.
 - **Branding on lower plans:** Removing Typeform branding starts on Plus.
 
-### How much does Typeform cost?
+### Pricing
 
 - **Free:** Yes, with a low response cap.
 - **Basic:** $28 a month billed yearly, or $39 monthly. 100 responses a month.
@@ -250,24 +250,24 @@ It also offers scheduling forms that sync with Google Calendar or Outlook, PDF g
 
 [![Fillout homepage](/assets/blog/tools/fillout.webp)](https://www.fillout.com/)
 
-### What are the key features of Fillout?
+### Key features
 
 - **Free responses:** 1,000 a month.
 - **Integrations on every plan:** HubSpot, Google Sheets, Airtable, Notion, webhooks and more.
 - **Scheduling forms:** On every plan.
 - **Partial submissions:** On Business.
 
-### What are the pros of Fillout?
+### Pros
 
 - **Volume on a budget:** A big free allowance.
 - **Unlimited seats:** On every plan.
 
-### What are the cons of Fillout?
+### Cons
 
 - **No CAPTCHA on free:** That matters for public lead forms.
 - **Salesforce costs more:** It isn't on the Free, Starter or Pro plans.
 
-### How much does Fillout cost?
+### Pricing
 
 - **Free:** $0, with 1,000 responses a month.
 - **Starter:** $15 a month billed yearly, or $19 monthly. 2,000 responses a month.
@@ -284,24 +284,24 @@ You build a page around one offer, send ad traffic to it and see which version b
 
 [![Unbounce homepage](/assets/blog/tools/unbounce.webp)](https://unbounce.com/)
 
-### What are the key features of Unbounce?
+### Key features
 
 - **Lead gen forms:** On every plan.
 - **Unlimited conversions:** No cap on leads.
 - **A/B testing:** Unlimited tests from Experiment.
 - **1,000+ integrations:** From Build.
 
-### What are the pros of Unbounce?
+### Pros
 
 - **Page and form together:** Test versions of the whole page, form included.
 - **No lead cap:** Conversions are unlimited on every plan.
 
-### What are the cons of Unbounce?
+### Cons
 
 - **Visitor limits:** Starter allows up to 500 visitors a month and 5 pages.
 - **Integrations cost more:** The large integration list starts on Build.
 
-### How much does Unbounce cost?
+### Pricing
 
 - **Starter:** $22 a month billed yearly, or $29 monthly.
 - **Build:** $74 a month billed yearly, or $99 monthly.

@@ -14,7 +14,7 @@ The choice usually comes down to two things: how many answers you collect each m
 
 Below, we compare Typeform and Jotform on price, response limits, design, logic, payments, users and integrations, then give a clear pick for each kind of team.
 
-## What should you know about Typeform vs Jotform?
+## Key takeaways
 
 - Pick [Typeform](https://www.typeform.com/) if the look and feel of the form matters most, you collect a modest number of answers, and you want a few teammates on one account.
 - Pick [Jotform](https://www.jotform.com/) if you need more submissions for the money, payment and signature fields, or a template for almost any form.
@@ -114,7 +114,7 @@ Jotform lists Google Sheets, Salesforce, HubSpot, Slack, Stripe, PayPal, Square 
 
 ## What are the pros and cons of Typeform and Jotform?
 
-### What are the pros and cons of Typeform?
+### Typeform pros and cons
 
 Pros:
 
@@ -129,7 +129,7 @@ Cons:
 - **Forms pause at the cap:** They go private until next month unless you upgrade or buy more.
 - **Payments cost extra:** Payment and upload questions need a paid plan.
 
-### What are the pros and cons of Jotform?
+### Jotform pros and cons
 
 Pros:
 

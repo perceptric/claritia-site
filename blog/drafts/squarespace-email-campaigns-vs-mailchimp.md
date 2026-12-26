@@ -13,7 +13,7 @@ The two also charge in different ways. Squarespace counts the emails you send, a
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to add forms, emails and social posts to the Squarespace site you already have.
 
-## Main points
+## Key takeaways
 
 - Squarespace Email Campaigns starts at $8 a month for up to 500 emails, with unlimited contacts.
 - Mailchimp is free for 250 contacts. After that, Essentials starts at $13 and Standard at $20.
@@ -23,7 +23,7 @@ The two also charge in different ways. Squarespace counts the emails you send, a
 
 We read [Squarespace's email page](https://www.squarespace.com/email-marketing) and [Mailchimp's prices](https://mailchimp.com/pricing/marketing/) on December 22, 2026. All prices here are for monthly billing.
 
-## Is your website already on Squarespace?
+## Which Squarespace Email Campaigns features need a Squarespace website?
 
 Start here, because the answer changes what you get. Squarespace will sell you email even if your site lives elsewhere, and its own page explains that some features only work with a Squarespace website.
 
@@ -44,7 +44,7 @@ The right column is a basic email tool. It works, but at that point nothing ties
 
 [![Squarespace's homepage](/assets/blog/tools/squarespace.webp)](https://www.squarespace.com/)
 
-## Paying by email or by person
+## Which is cheaper, Squarespace Email Campaigns or Mailchimp?
 
 Here's a guesthouse by the sea. It has four rooms, a Squarespace website and 900 past guests. The owner writes in March to open bookings and in September with autumn offers. That's 1,800 emails in a year, all in two months.
 
@@ -54,7 +54,7 @@ Here's a guesthouse by the sea. It has four rooms, a Squarespace website and 900
 
 We can't give you that larger price, because it sits behind a slider that didn't show in the copy we saved. Move it to your own number and compare.
 
-### What do 500 emails cover?
+### How many newsletters can you send with 500 Squarespace emails?
 
 | People on your list | Newsletters a month on the $8 plan |
 |---|---|
@@ -66,7 +66,7 @@ We can't give you that larger price, because it sits behind a slider that didn't
 
 Automated emails probably use up the same allowance, so leave some room for welcome messages. It's worth asking Squarespace about that, and about what happens if you go over.
 
-## Which one does more after someone signs up?
+## Which has better automation, Squarespace Email Campaigns or Mailchimp?
 
 Squarespace has the automations a small shop reaches for first: a welcome email, a discount for new subscribers and a reminder about a forgotten cart. They're ready-made, so you can switch one on in a few minutes.
 
@@ -76,7 +76,7 @@ Ask yourself how likely you are to build that. For four rooms, a warm email twic
 
 [![Mailchimp's homepage](/assets/blog/tools/mailchimp.webp)](https://mailchimp.com/)
 
-## Five things to check inside your account
+## What should you check before you buy Squarespace Email Campaigns?
 
 Squarespace's public page leaves a few questions open. If you have a site there already, you can answer them in about ten minutes:
 
@@ -92,7 +92,7 @@ Yes. You'd put a Mailchimp sign-up form on your site, and new names go to your M
 
 What you'd give up is the shortcut. You'd recreate your colors in Mailchimp once and add product photos by hand or through a connection. If you email weekly and want proper testing, that's a fair trade.
 
-## A quick decision table
+## Which should you choose, Squarespace Email Campaigns or Mailchimp?
 
 | Your situation | Start with |
 |---|---|
@@ -105,7 +105,7 @@ What you'd give up is the shortcut. You'd recreate your colors in Mailchimp once
 
 That fourth row is there because Mailchimp's free plan allows 500 emails a month. Four weekly emails to 125 people uses all of them.
 
-## When the site is fine and you need more sign-ups
+## How does Claritia work with a Squarespace website?
 
 The guesthouse has a pretty website and a kind newsletter. What it lacks is a steady flow of new names, because its form sits at the bottom of the contact page.
 
@@ -119,7 +119,7 @@ Like Squarespace, it charges by emails sent, so 900 past guests don't raise the 
 
 Claritia starts to make sense when you'd like the posts, the form and the follow-ups looked after too. Its reminders for unfinished checkouts only work with Shopify, so if you sell through your Squarespace site, keep that email in Squarespace.
 
-## Questions
+## FAQs about Squarespace Email Campaigns vs Mailchimp
 
 ### Is Squarespace Email Campaigns free?
 
@@ -137,11 +137,11 @@ Yes, it's sold separately too. You'd have templates, automations and a sign-up p
 
 If you have 250 contacts or fewer and send under 500 emails a month, yes, because it's free. With a long list and only a few emails, Squarespace may well cost less, since it doesn't charge for contacts. Compare both at your own numbers.
 
-### Can I move from Mailchimp to Squarespace later?
+### Can you switch from Mailchimp to Squarespace Email Campaigns?
 
 Yes. Export your contacts, import them and rebuild your template. Do it in a quiet month, so you have time to send yourself a few tests.
 
-## Get started
+## How do you get started with Claritia?
 
 Look back at the past twelve months and find the one when you sent the most emails. Multiply the number of newsletters by the number of people, then put that figure into Squarespace's slider and set it beside Mailchimp's price for your list.
 

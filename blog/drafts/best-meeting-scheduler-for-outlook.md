@@ -14,7 +14,7 @@ A meeting scheduler for Outlook fixes that with a booking link. It reads your Ou
 
 Below, we compare 9 meeting schedulers that sync with Outlook and Microsoft 365, and what each one costs.
 
-## Main points
+## Key takeaways
 
 - Every tool here reads your Outlook or Microsoft 365 calendar for busy times and adds bookings back to it.
 - Teams links usually need a work or school Microsoft 365 account. Personal Outlook.com accounts can book, but often without a Teams link.
@@ -47,7 +47,7 @@ Most tools say they work with Outlook. Five checks show how well:
 - **More than one calendar.** Whether the tool checks a second calendar, like a team or personal one.
 - **Team booking.** Round robin and shared pages, if more than one person takes the calls.
 
-## The 9 best meeting schedulers for Outlook in 2026
+## What are the 9 best meeting schedulers for Outlook in 2026?
 
 Prices checked November 2026.
 
@@ -99,7 +99,7 @@ It connects to Outlook or Microsoft 365 in one click on every plan, the free one
 - **Teams alerts cost more:** Posting leads to a Teams channel needs Starter.
 - **Newer tool:** Its marketplace is smaller, and Zapier and Make apps aren't listed yet.
 
-### Price and plans
+### Pricing
 
 You can start on the free plan with no card. Paid plans are priced per seat, and a seat is a teammate people can book a meeting with.
 
@@ -135,7 +135,7 @@ Bookings works with Outlook calendars, creates a Microsoft Teams link for online
 - **Not sold alone:** You need an eligible Microsoft 365 or Office 365 plan.
 - **Admin work:** Each shared booking calendar creates a mailbox in Exchange, and staff outside your company can't share their free and busy times.
 
-### Price and plans
+### Pricing
 
 Microsoft lists Bookings in Microsoft 365 Business Basic, Business Standard and Business Premium, the E and F plans, and Teams Essentials and Teams Premium.
 
@@ -167,7 +167,7 @@ Newer tools include an AI assistant that finds times over email and a notetaker 
 - **One event type on free:** And no reminders until Standard.
 - **Dynamics costs more:** Microsoft Dynamics 365 is on Enterprise.
 
-### Price and plans
+### Pricing
 
 - **Free:** $0, with 1 event type and 1 calendar.
 - **Standard:** $10 a seat a month billed yearly.
@@ -200,7 +200,7 @@ Its free Microsoft 365/Teams app, set up together with its Outlook calendar app,
 - **One user on free:** Round robin and shared availability need Teams.
 - **Work account needed:** The Teams app won't work with a personal account.
 
-### Price and plans
+### Pricing
 
 - **Free:** $0 for one user.
 - **Teams:** $12 a user a month billed yearly ($16 monthly).
@@ -231,7 +231,7 @@ Routing forms qualify leads before they book, workflows send email and SMS and u
 - **One user on free:** Teams need a paid plan.
 - **Rooms cost extra:** Resources are paid add-ons.
 
-### Price and plans
+### Pricing
 
 - **Free:** $0 for one user.
 - **Basic:** $6 a user a month billed yearly ($8 monthly).
@@ -261,7 +261,7 @@ Its scheduling engine handles one-on-one, multi-host, and group meetings, create
 - **Small free plan:** One user, one calendar and one booking link.
 - **Add-on cost:** The security add-on is $5 a seat a month billed yearly.
 
-### Price and plans
+### Pricing
 
 - **Basic:** Free for one user.
 - **Schedule:** $10 a seat a month billed yearly ($12 monthly).
@@ -293,7 +293,7 @@ Hosts set buffers, limits, preferred times, and time blocks, put links on their 
 - **No free booking:** People can only book you on a paid plan.
 - **No self-serve trial:** There's a 30-day money-back guarantee instead.
 
-### Price and plans
+### Pricing
 
 - **Basic:** $10 a user a month billed yearly ($12 monthly).
 - **Premium:** $17 a user a month billed yearly ($20 monthly).
@@ -323,7 +323,7 @@ It sends confirmations, reminders, and follow-ups by email and SMS, triggers web
 - **Booking cap on free:** 30 bookings a month.
 - **One calendar on free:** A second calendar means Individual.
 
-### Price and plans
+### Pricing
 
 - **Free:** $0, with 30 bookings a month.
 - **Individual:** $8.10 a month billed yearly ($9 monthly).
@@ -355,7 +355,7 @@ It supports round robin and group meeting links, logs booked meetings on contact
 - **Branding on free:** The free link carries HubSpot branding.
 - **Team links cost more:** They need a paid Sales Hub plan.
 
-### Price and plans
+### Pricing
 
 - **Free:** One personal link, with HubSpot branding.
 - **Sales Hub plans:** Team links and no branding. See their pricing page.
@@ -368,13 +368,13 @@ It supports round robin and group meeting links, logs booked meetings on contact
 - If you're on Exchange or have strict IT rules, look at [OnceHub](https://www.oncehub.com/).
 - If price per user matters most, pick [Zoho Bookings](https://www.zoho.com/bookings/).
 
-## Questions
+## FAQs about meeting schedulers for Outlook
 
 ### Does Outlook have a built-in meeting scheduler?
 
 Yes, in a few forms. The Scheduling Assistant compares calendars inside your company, and Scheduling Poll lets people vote on times. Microsoft Bookings adds booking pages and comes with many Microsoft 365 plans.
 
-### Can I add a Teams link to every booking?
+### Can you add a Teams link to every Outlook booking?
 
 Yes, with most tools here. Teams links usually need a work or school Microsoft 365 account. In Claritia, personal Outlook.com accounts can book, but without a Teams link.
 
@@ -382,7 +382,7 @@ Yes, with most tools here. Teams links usually need a work or school Microsoft 3
 
 It isn't sold on its own. It comes with eligible plans such as Microsoft 365 Business Basic, Business Standard and Business Premium.
 
-### Do guests need Outlook to book?
+### Do guests need Outlook to book a meeting?
 
 No. Guests book from any browser. In Claritia, they get a calendar invite that works in Outlook, Google and Apple Calendar.
 
@@ -390,7 +390,7 @@ No. Guests book from any browser. In Claritia, they get a calendar invite that w
 
 Microsoft replaced the FindTime add-in with Scheduling Poll in Outlook, as announced in July 2022.
 
-## Get started
+## How do you get started with Claritia?
 
 Connect Outlook once and let people book your open times from a link or a form.
 

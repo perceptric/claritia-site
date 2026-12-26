@@ -14,7 +14,7 @@ AI can write the first draft in seconds. You have three ways to get it: Google's
 
 Below, we go through each one, from the prompt to a tested form that puts its answers in a sheet.
 
-## What should you know about building a Google Form with AI?
+## Key takeaways
 
 - Google Forms has its own AI tool, "Help me create a form", powered by Gemini. It needs an eligible Google Workspace or Google AI plan.
 - Gemini drafts new forms and quizzes, but Google says it can't edit an existing form or build forms with several sections.
@@ -29,7 +29,7 @@ Below, we go through each one, from the prompt to a tested form that puts its an
 - **A clear idea of the form.** Who fills it in, what you need to learn and what happens next.
 - **A Google Sheet, or a place for one.** Each method below can put answers in a sheet.
 
-## Step 1: How to choose a way to build a Google Form with AI
+## Step 1: Choose a way to build a Google Form with AI
 
 | Way | Best for | What it costs | Answers in Google Sheets |
 |---|---|---|---|
@@ -39,7 +39,7 @@ Below, we go through each one, from the prompt to a tested form that puts its an
 
 For an internal survey or a class quiz, start with Gemini or an add-on. For a form that faces customers, an AI form builder gives you more control over design, logic and what happens after submit.
 
-## Step 2: How to write a prompt for an AI form builder
+## Step 2: Write a prompt for an AI form builder
 
 The draft can only be as good as the prompt. Say who the form is for, what it should collect and how long it should be. Name any answer choices you already know.
 
@@ -49,7 +49,7 @@ A better prompt: "Create a registration form for a half-day product workshop. As
 
 Google's own help page gives the same tip: include more detail to get a better form.
 
-## Step 3: How to create a Google Form with Gemini
+## Step 3: Create a Google Form with Gemini
 
 Here's how Google's help page describes it:
 
@@ -77,7 +77,7 @@ To add questions later, use **Help me write a question** or **Suggest questions*
 
 *Suggested questions shows up below your form, and you tick the ones to keep before you insert them. Image: [Google Workspace Updates](https://workspaceupdates.googleblog.com/2025/08/gemini-google-forms-suggest-questions.html).*
 
-## Step 4: How to create a Google Form with an AI add-on
+## Step 4: Create a Google Form with an AI add-on
 
 No Gemini in Forms? Add-ons from the [Google Workspace Marketplace](https://workspace.google.com/marketplace) bring AI to Google Forms. You install one, open it from your form, and it adds the questions it writes to that form.
 
@@ -88,7 +88,7 @@ Two examples:
 
 Add-ons are made by other companies, not by Google. Read the permissions one asks for, and its privacy policy, before you install it.
 
-## Step 5: How to create a form with an AI form builder
+## Step 5: Create a form with an AI form builder
 
 An AI form builder drafts the whole form from your prompt, in its own editor. You then share it by link or put it on your site, and turn on its Google Sheets integration so answers land in a sheet.
 
@@ -102,7 +102,7 @@ In [Claritia](/), it works like this:
 
 Already built a Google Form with Gemini? You can [import it into Claritia](/integrations/google-forms) by pasting its edit link. The questions come over, and your Google Form isn't changed.
 
-## Step 6: How to add logic and sections to a Google Form
+## Step 6: Add logic and sections to a Google Form
 
 AI drafts rarely get logic right the first time. Check which questions should show only for some people, and set those rules yourself.
 
@@ -110,7 +110,7 @@ In Google Forms, logic works through sections: you send people to a section base
 
 In most AI form builders, you can ask the AI for a change or add show-if rules in the editor. Claritia includes conditional logic and page skips on every plan.
 
-## Step 7: How to send Google Form answers to Google Sheets
+## Step 7: Send Google Form answers to Google Sheets
 
 - **Google Forms:** Open **Responses**, click **More** and choose **Select destination for responses**. Create a new spreadsheet or pick one you have.
 - **Claritia:** On Growth, each fill adds a row to the sheet you pick, and a new question gets its own column. See the [Google Sheets integration](/integrations/google-sheets).
@@ -122,7 +122,7 @@ In Google Forms, the sheet link sits at the top of the **Responses** tab.
 
 *Link to Sheets and the More menu next to it are where you pick the sheet for your answers. Image: [Google Workspace Updates](https://workspaceupdates.googleblog.com/2026/11/get-actionable-insights-with-gemini-in-Google-Forms.html).*
 
-## Step 8: How to test and share a Google Form
+## Step 8: Test and share a Google Form
 
 Fill in the form yourself once, from a phone and a computer. Check that each answer lands in the right column and that any logic sends you down the right path.
 
@@ -142,13 +142,13 @@ Then share the link, embed the form on your site or send it by email. Watch the 
 
 ## Which tools can build a Google Form with AI?
 
-### What is Google Forms with Gemini?
+### 1. Google Forms with Gemini
 
 [Google Forms](https://www.google.com/forms/about/) is the survey and form tool in Google Workspace, for people and teams who want to gather answers from any device with little setup. You pick question types and arrange them with drag and drop. You can add logic that shows questions based on earlier answers, or build quizzes.
 
 Forms can be shared by email, link, or embed. Responses show up as live charts, and you can export them to Google Sheets. With an eligible Google Workspace or Google AI plan, Gemini drafts new forms and quizzes from a prompt.
 
-### What is Claritia?
+### 2. Claritia
 
 [Claritia](/) is one platform for email, social, forms and campaigns. Claritia builds forms from a sentence, and each answer can start a follow-up email workflow.
 
@@ -156,19 +156,19 @@ You can also start from one of 1,000 templates. Claritia drafts the follow-up em
 
 Claritia comes with 100 AI credits in the 30-day free trial, and a whole new form uses 10. Google Forms import is free, and the Google Sheets integration starts on Growth at $39 a month, billed yearly.
 
-### What is Fillout?
+### 3. Fillout
 
 [Fillout](https://www.fillout.com/) is a form builder for teams that want branded forms, surveys, and quizzes connected to the tools they already use. You can describe a form for its AI to build or use drag and drop, then add logic, file uploads, payments, and signatures.
 
 It also offers scheduling forms that sync with Google Calendar or Outlook, PDF generation, workflows, login forms that let people edit past answers, custom domains, and native integrations. Google Sheets is among the integrations on its free plan.
 
-### What is Tally?
+### 4. Tally
 
 [Tally](https://tally.so/) is a form builder for individuals and teams who want to make forms by typing, much like writing in a document. You insert blocks for contact details, file uploads, ratings, signatures and Stripe payments. Then you add conditional logic, calculations, hidden fields and answer piping.
 
 Forms can be embedded or shown as popups, and submissions can go to Notion, Slack, Airtable, or Google Sheets. Tally is hosted in Europe and does not use cookie tracking. Tally AI builds a form from a prompt, and its Google Sheets integration is free for all users.
 
-### What is Jotform?
+### 5. Jotform
 
 [Jotform](https://www.jotform.com/) is a drag and drop form builder for businesses, schools, nonprofits, and public agencies that want to collect data, payments, and signatures without writing code. Forms can use conditional logic, answer piping, prefilled fields, and translations, and they accept one-time or recurring payments through many gateways.
 

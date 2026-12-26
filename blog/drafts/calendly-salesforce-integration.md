@@ -14,7 +14,7 @@ Calendly for Salesforce does this for you. It installs a package in your Salesfo
 
 Below: what the Calendly Salesforce integration does, what you need on each side, the install steps, and fixes for the usual problems.
 
-## Main points
+## Key takeaways
 
 - The [Calendly](https://calendly.com/) integration with [Salesforce](https://www.salesforce.com/) is a managed package. By default it adds an event to a known lead or contact, or creates a new lead and event.
 - It needs Calendly Teams or Enterprise, and Salesforce Enterprise edition or higher. Professional and Group editions won't work.
@@ -22,7 +22,7 @@ Below: what the Calendly Salesforce integration does, what you need on each side
 - After you install it, the flow templates are off. You copy them and turn the copies on before anything syncs.
 - For form leads, [Claritia](/) sends each lead to Salesforce and books the meeting with the record owner, on its Business plan.
 
-## What the integration does
+## What does the Calendly Salesforce integration do?
 
 Calendly's Salesforce integration is a package you install in Salesforce. It adds its own objects and flows to your org. Here is the default behavior, based on Calendly's help center.
 
@@ -42,7 +42,7 @@ Calendly's Salesforce integration is a package you install in Salesforce. It add
 
 **Routing by owner, on Enterprise.** Calendly can look up a lead, contact, account, opportunity or custom object in Salesforce and book the person with its owner.
 
-## What you need
+## What do you need for the Calendly Salesforce integration?
 
 Prices checked November 2026 on [Calendly's pricing page](https://calendly.com/pricing).
 
@@ -64,7 +64,7 @@ You'll also need:
 
 Calendly Standard doesn't include Salesforce at all. Our [Calendly pricing guide](/blog/calendly-pricing) covers what each plan adds.
 
-## Step 1: Connect Salesforce in Calendly
+## Step 1: Connect Salesforce to Calendly
 
 1. In Calendly, go to **Automations**, then **Integrations & apps**.
 2. Under **Sales and CRM**, select **Salesforce**.
@@ -73,7 +73,7 @@ Calendly Standard doesn't include Salesforce at all. Our [Calendly pricing guide
 
 Calendly says it doesn't use your Salesforce client ID or client secret to reach your data directly.
 
-## Step 2: Install the Calendly package
+## Step 2: Install the Calendly package in Salesforce
 
 Once Salesforce is connected, Calendly shows a box with the two steps left: install the package, then refresh.
 
@@ -93,7 +93,7 @@ Once Salesforce is connected, Calendly shows a box with the two steps left: inst
 
 If the install fails, you're likely on Salesforce Group or Professional edition. The integration uses Salesforce's web service API, which needs Enterprise edition or higher.
 
-## Step 3: Turn on the flows
+## Step 3: Turn on Calendly flows in Salesforce
 
 This is the step people miss. In package version 2.3 and later, the flow templates come turned off, so admins choose when changes go live. Calendly recommends making copies and turning those on.
 
@@ -112,7 +112,7 @@ This is the step people miss. In package version 2.3 and later, the flow templat
 
 Do this for each template you need. From version 2.5, keep the two subflow templates inside CreateEventTemplate active as they are, unless you're changing the subflows themselves.
 
-## Step 4: Book a test meeting
+## Step 4: Test the Calendly Salesforce integration
 
 Book a meeting with an email that isn't in Salesforce yet. Then check:
 
@@ -126,7 +126,7 @@ Book a meeting with an email that isn't in Salesforce yet. Then check:
 
 Then book again with an email that belongs to an existing contact, and check that the event lands on that contact.
 
-## Step 5: Customize what gets created (optional)
+## Step 5: Change what Calendly creates in Salesforce
 
 Open your copied flows in Salesforce to change the default behavior. Common changes from Calendly's help center:
 
@@ -141,7 +141,7 @@ Open your copied flows in Salesforce to change the default behavior. Common chan
 
 If you base a new flow on a template, turn the template off so you don't get duplicate events.
 
-## Step 6: Route by Salesforce owner (Enterprise)
+## Step 6: Route Calendly meetings by Salesforce owner
 
 Routing with Salesforce lookup sends known leads and customers straight to their owner's calendar.
 
@@ -154,7 +154,7 @@ Routing with Salesforce lookup sends known leads and customers straight to their
 
 The rep has to exist in Salesforce and be able to own the records you look up. If you already route leads in Salesforce, our guide to [Salesforce lead routing](/blog/salesforce-lead-routing) covers assignment rules.
 
-## What it can't do
+## What can't the Calendly Salesforce integration do?
 
 - **It doesn't work on lower Salesforce editions.** Group and Professional editions can't install it.
 - **It doesn't reassign known records.** By default, an existing lead or contact keeps its owner, even if a different rep took the meeting.
@@ -163,7 +163,7 @@ The rep has to exist in Salesforce and be able to own the records you look up. I
 - **It isn't a quick switch.** Changing what gets created means editing Salesforce flows, so you'll want an admin who knows them.
 - **It has limits with encryption.** Routing doesn't work on fields with Shield probabilistic encryption. With deterministic encryption, it only matches exact, case-sensitive values.
 
-## Common problems
+## What are common problems with the Calendly Salesforce integration?
 
 **The install fails.** Check your Salesforce edition. It must be Enterprise or higher.
 
@@ -179,7 +179,7 @@ The rep has to exist in Salesforce and be able to own the records you look up. I
 
 **Only some teams should sync.** By default, the whole Calendly organization syncs. On Enterprise, you can limit it to chosen groups.
 
-## Another way: Claritia
+## Is Claritia an alternative to the Calendly Salesforce integration?
 
 [Claritia](/) is a forms, scheduling and follow-up app built for small B2B teams that want every lead from their website to reach the right rep and book a meeting before they leave the page.
 
@@ -206,7 +206,7 @@ Setup is three steps: sign in with Salesforce under Settings, then Integrations,
 
 **Cons:** Claritia is a newer tool with a smaller marketplace than Calendly's, and its Zapier and Make apps aren't listed yet. Salesforce sits on its top plan.
 
-## Questions
+## FAQs about the Calendly Salesforce integration
 
 ### Does Calendly integrate with Salesforce?
 
@@ -228,7 +228,7 @@ By default, it adds an event to an existing lead or contact when the email match
 
 New leads go to the Calendly user who took the meeting. Existing leads and contacts keep their owner unless an admin edits the flow to update the lead owner to match the event owner.
 
-## Get started
+## How do you get started with Claritia?
 
 The Calendly Salesforce integration comes down to four steps: connect, install the package, turn on the flows and test. Add Salesforce lookup routing once that works, if you're on Enterprise.
 

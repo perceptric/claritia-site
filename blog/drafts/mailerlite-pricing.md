@@ -15,7 +15,7 @@ Both paid plans come with the same main tools, so choosing between them is mostl
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to plan your emails and social posts together, with room for everyone on your team.
 
-## Main points
+## Key takeaways
 
 - [MailerLite](https://www.mailerlite.com/pricing) charges for active subscribers. People who unsubscribed or bounced don't count, and someone in several groups counts once.
 - The free plan has room for 250 subscribers, with 2,500 emails a month.
@@ -23,7 +23,7 @@ Both paid plans come with the same main tools, so choosing between them is mostl
 - Going past your subscriber limit on a paid plan moves you to the next size right away, and you pay for the rest of the month.
 - If you often run out of sends at 2,500, 5,000 or 10,000 subscribers, Power costs the same as being moved up a size on Comfort.
 
-## MailerLite prices at every size
+## How much does MailerLite cost?
 
 | Subscribers | Comfort, monthly | Comfort, yearly | Power, monthly | Power, yearly |
 |---|---|---|---|---|
@@ -42,7 +42,7 @@ The yearly columns show the monthly cost when you pay once a year, which saves 1
 
 [![MailerLite's homepage](/assets/blog/tools/mailerlite.webp)](https://www.mailerlite.com/)
 
-## What does each plan include?
+## What does each MailerLite plan include?
 
 | | Free | Comfort | Power |
 |---|---|---|---|
@@ -58,7 +58,7 @@ It's a friendly setup, because the main tools aren't held back for the top plan.
 
 Power's unlimited sending follows a fair use policy and covers lists of up to 200,000. That's normal for "unlimited" plans, and a small team won't come near it.
 
-## When will you need to leave the free plan?
+## When should you upgrade from the MailerLite free plan?
 
 You'll outgrow it at whichever of these comes first:
 
@@ -69,7 +69,7 @@ You'll outgrow it at whichever of these comes first:
 
 New accounts start with 14 days of the paid features and then move to Free on their own. If you've built more than Free allows, MailerLite limits the account until you upgrade or trim back. It pauses the extras and deletes nothing, so you can relax about experimenting.
 
-## When should you move from Comfort to Power?
+## When should you upgrade from MailerLite Comfort to Power?
 
 Most people think of Power as the plan for big lists. It makes more sense to think of it as the plan for people who write *often*.
 
@@ -90,19 +90,33 @@ Look at 2,500, 5,000 and 10,000. The last two columns match. If you run over at 
 
 At 500 and 1,000 the bump up is $6 cheaper than Power. So if it's one busy month, take the bump and move back down afterward.
 
-### Moving back down
+### How to downgrade a MailerLite plan
 
 Going down takes effect at the end of your billing cycle. If you're leaving Power, you'll first need to fit inside Comfort's limits, which might mean switching off some automations or forms. It's a bit of housekeeping, so leave yourself an hour before your renewal date.
 
 ## How to pay less for MailerLite
 
-1. **Ask for the nonprofit price if you can.** It's 30% off any paid plan. You can't add the yearly discount on top, because only the larger one applies. At 5,000 subscribers, Comfort would be about $34.
-2. **Watch the thresholds.** The jump from 10,000 to 15,000 subscribers is $40 a month on Comfort. If you're at 10,100, removing a hundred people who never open could save you up to $480 a year.
-3. **Go yearly after a few steady months.** Saving 10% is pleasant, but it's a commitment to a size. If your list is growing fast, monthly keeps things simple.
-4. **Don't bother removing unsubscribed people for the price.** They're already free here. It's a nice difference from tools that count them.
-5. **Resend to people who missed it instead of writing again.** MailerLite can resend a campaign automatically to those who didn't open. It uses fewer emails than a second one to everybody.
+### 1. Ask for the nonprofit price if you can
 
-## MailerLite or Claritia?
+It's 30% off any paid plan. You can't add the yearly discount on top, because only the larger one applies. At 5,000 subscribers, Comfort would be about $34.
+
+### 2. Watch the thresholds
+
+The jump from 10,000 to 15,000 subscribers is $40 a month on Comfort. If you're at 10,100, removing a hundred people who never open could save you up to $480 a year.
+
+### 3. Go yearly after a few steady months
+
+Saving 10% is pleasant, but it's a commitment to a size. If your list is growing fast, monthly keeps things simple.
+
+### 4. Don't remove unsubscribed people to save money
+
+They're already free here. It's a nice difference from tools that count them.
+
+### 5. Resend emails to people who missed them
+
+MailerLite can resend a campaign automatically to those who didn't open. It uses fewer emails than a second one to everybody.
+
+## How do MailerLite and Claritia compare?
 
 They're priced on different things. MailerLite looks at how many people you have, and [Claritia](/pricing) looks at how many emails you send, with no limit on people. At four emails a month to everyone, the lines cross somewhere between 8,000 and 10,000 subscribers.
 
@@ -129,21 +143,21 @@ note: Billed monthly. MailerLite's prices are from December 22, 2026, and Clarit
 
 You can also use the two together. Claritia connects to [MailerLite](/integrations/mailerlite), so form answers can go straight into your MailerLite list.
 
-## Questions
+## FAQs about MailerLite pricing
 
 ### Is MailerLite free?
 
 Yes, until you reach 251 subscribers. You can send 2,500 emails each month on it. You don't need a card, and the first 14 days include the paid features.
 
-### How much is MailerLite for 10,000 subscribers?
+### How much does MailerLite cost for 10,000 subscribers?
 
 $89 a month on Comfort or $129 on Power. Paid yearly, that's $80.10 and $116.10 a month.
 
-### Does MailerLite charge for unsubscribed people?
+### Does MailerLite charge for unsubscribed contacts?
 
 No. Only active subscribers count toward your size, and each person counts once even if they're in several groups.
 
-### What happens if I go over my MailerLite limit?
+### What happens if you go over your MailerLite limit?
 
 On a paid plan you're moved to the next size and charged for the part of the month that's left. You'll see a notice in your account as you get close. On Free, sending pauses.
 
@@ -155,7 +169,7 @@ That's handled by MailerSend, a separate product from the same company with its 
 
 At every size we compared, yes. For 5,000 people it's $49 on Comfort against $75 on Mailchimp Essentials. Our [comparison of the two](/blog/mailerlite-vs-mailchimp) covers what you'd gain and give up.
 
-## Get started
+## How do you get started with Claritia?
 
 Check two numbers in your current tool: active subscribers and emails sent last month. Divide the second by the first. If the answer is under ten, Comfort will do the job, and if it's higher, go straight to Power.
 

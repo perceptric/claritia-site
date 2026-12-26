@@ -1,5 +1,5 @@
 ---
-title: Email Marketing for Ecommerce: 7 Emails Every Store Needs (2027)
+title: Email Marketing for Ecommerce: 7 Email Examples for Stores (2027)
 description: Seven ecommerce emails with full text to copy, what starts each one in Shopify or Stripe, when to skip it, and what the tools cost at 5,000 and 10,000 people.
 category: Email
 kind: workflow
@@ -12,7 +12,7 @@ We'll go through them in the order a customer meets them. The examples all come 
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to have your thank-you email drafted in your own style, ready for when you connect your Shopify store.
 
-## Main points
+## Key takeaways
 
 - Five of the seven depend on orders, so connecting your store comes first.
 - Write the thank-you and the how-to before the discount emails. They give nothing away, and they help decide whether someone orders again.
@@ -20,7 +20,7 @@ We'll go through them in the order a customer meets them. The examples all come 
 - Decide what happens when two emails want the same person on the same day. A simple order of importance solves most of it.
 - For a Shopify store on a tight budget, Shopify's own email tool is hard to beat on price.
 
-## What starts each email
+## What triggers each ecommerce email?
 
 This table shows where each one begins in Claritia. If you use another tool, the same events usually exist under slightly different names.
 
@@ -36,9 +36,9 @@ This table shows where each one begins in Claritia. If you use another tool, the
 
 Nothing here starts when someone only looks at a product, because Claritia has no trigger for that.
 
-## The seven emails, written out
+## What are 7 examples of ecommerce emails?
 
-### 1. The welcome
+### 1. Welcome email
 
 **Starts:** the moment they join. **Hold it if:** they've already ordered, since they'd be getting a first-order code a day late.
 
@@ -59,7 +59,7 @@ Nothing here starts when someone only looks at a product, because Claritia has n
 
 Shoppers who've never tasted your product need help choosing far more than they need a bigger discount.
 
-### 2. The checkout reminder
+### 2. Checkout reminder email
 
 **Starts:** an hour after they leave the checkout. **Hold it if:** the order went through on another device.
 
@@ -80,7 +80,7 @@ Look at the step where people leave, and answer whatever that page asked of them
 
 Shopify also has an abandoned checkout email of its own, and it's [always free](https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/email/pricing). If one reminder is all you want, use that and spend your time on the next five.
 
-### 3. The first thank-you
+### 3. Order thank-you email
 
 **Starts:** when a new customer's order comes in. **Hold it if:** never. Everyone deserves this one.
 
@@ -97,7 +97,7 @@ Shopify also has an abandoned checkout email of its own, and it's [always free](
 
 There's nothing to buy and no button. The receipt has already dealt with the order number.
 
-### 4. How to use it
+### 4. Product how-to email
 
 **Starts:** an order, then a wait of your usual delivery time plus one day. **Hold it if:** the package is delayed.
 
@@ -120,7 +120,7 @@ There's nothing to buy and no button. The receipt has already dealt with the ord
 
 A sauce that sits unopened never gets reordered. The same is true of running shoes, candles and face cream, so help people to the first use.
 
-### 5. The review request
+### 5. Review request email
 
 **Starts:** an order, then about three weeks. **Hold it if:** they've written to you with a problem that isn't fixed yet.
 
@@ -143,7 +143,7 @@ A sauce that sits unopened never gets reordered. The same is true of running sho
 
 An easy first question gets people going, where an empty box with five stars above it can feel like homework. Send all three answers to the same review page. Showing it only to the happy ones wouldn't be fair to your next customer.
 
-### 6. The restock note
+### 6. Restock reminder email
 
 **Starts:** an order, then about eight weeks. **Hold it if:** they've ordered since.
 
@@ -162,7 +162,7 @@ An easy first question gets people going, where an empty box with five stars abo
 
 To find your own number of weeks, look at customers who've ordered twice and see how long they left between orders. Then send this a little before that point. It only makes sense for things that run out or wear down, so a furniture shop could skip it and send care tips.
 
-### 7. The win-back
+### 7. Win-back email
 
 **Starts:** when someone lands in a group you've described, such as two orders and nothing for 120 days. **Hold it if:** a sale is running, since they'll hear about that anyway.
 
@@ -185,7 +185,7 @@ To find your own number of weeks, look at customers who've ordered twice and see
 
 Include an easy way to leave. People who've lost interest cost you money with most tools, and their silence can make inboxes trust you less.
 
-## When two emails want the same person
+## How to stop ecommerce emails from overlapping
 
 This happens sooner than you'd think. Marlon joins your list on Monday, leaves a checkout on Tuesday and buys on Wednesday morning, and your regular newsletter goes out at noon. Without any rules, he hears from you four times in three days.
 
@@ -199,7 +199,7 @@ Give your emails an order of importance, and let the top one win:
 
 In practice, that means adding a check to each workflow ("Has he ordered since this started?") and leaving out recent buyers when you choose who gets the newsletter. Three days is a comfortable gap after an order.
 
-## What to change before a big sale
+## How to prepare ecommerce emails for a sale
 
 Your automatic emails don't know there's a sale on, so set aside half an hour the day before.
 
@@ -214,7 +214,7 @@ Put a note in your calendar to change them all back. That second half hour is th
 
 If you sell gifts, add your last safe shipping date to the thank-you and the newsletter from the start of December. It saves you a week of the same question.
 
-## What it costs to send them
+## How much does ecommerce email marketing cost?
 
 These are monthly prices, read on December 22, 2026, for a store that emails everyone four times a month.
 
@@ -227,13 +227,13 @@ These are monthly prices, read on December 22, 2026, for a store that emails eve
 
 [![Shopify's page for its own email tool, Shopify Messaging](/assets/blog/tools/shopify-email.webp)](https://www.shopify.com/email-marketing)
 
-### How many extra orders pay for it?
+### How many orders does ecommerce email marketing need to pay for itself?
 
 Take what you keep from an average order once the product, packaging and shipping are paid for. Ember Row's average order is $34, and about $15 of that is left. At 5,000 people, Claritia at $59 needs four extra orders a month to pay for itself, and Klaviyo at $100 needs seven.
 
 Those are pretend figures, so put in your own. If the answer comes out at 40 orders, start with a cheaper tool and come back later.
 
-## Which one should you pick?
+## Which ecommerce email marketing tool should you choose?
 
 **Klaviyo** goes deepest. If you want emails that react to browsing, predictions about who'll buy next and fine control over every group, it's the stronger tool, and we explain its bill in our [Klaviyo pricing guide](/blog/klaviyo-pricing).
 
@@ -249,14 +249,25 @@ Launches work the same way. Type "the summer box is out on June 3" and you'd get
 
 It can't remind shoppers who leave a WooCommerce or Wix checkout, and texts only work through your own Twilio account.
 
-## Four things to look over once a month
+## What are common ecommerce email marketing mistakes?
 
-- **Two reminders from two tools.** If Shopify's checkout email is on and you build another one, switch one of them off.
-- **Asking for a review of something that hasn't arrived.** Count from delivery, and add extra days for orders abroad.
-- **A restock link to a sold-out product.** When something's gone, send people to a [back-in-stock form](/templates/ecommerce-back-in-stock) so you can tell them the day it returns.
-- **Codes that never end.** If every email has 10% off, your real price is 10% lower. Keep codes for the welcome and the odd thank-you.
+### 1. Sending reminders from two tools
 
-## Questions
+If Shopify's checkout email is on and you build another one, switch one of them off.
+
+### 2. Asking for a review of something that hasn't arrived
+
+Count from delivery, and add extra days for orders abroad.
+
+### 3. Linking to a sold-out product
+
+When something's gone, send people to a [back-in-stock form](/templates/ecommerce-back-in-stock) so you can tell them the day it returns.
+
+### 4. Using discount codes that never end
+
+If every email has 10% off, your real price is 10% lower. Keep codes for the welcome and the odd thank-you.
+
+## FAQs about email marketing for ecommerce
 
 ### What emails should an online store send?
 
@@ -266,23 +277,23 @@ Start with a thank-you, a how-to and a checkout reminder. Add the welcome, revie
 
 Klaviyo suits stores that want the most control, Omnisend covers the widest range of store builders, and Shopify Messaging costs the least on Shopify. Claritia is a good match if you'd like emails, posts and forms planned together.
 
-### How many emails a week is too many for a store?
+### How many emails a week should an online store send?
 
 One newsletter a week is comfortable for most lists, plus whatever a shopper sets off by ordering. If unsubscribes jump after a certain email, that's your answer about that one.
 
-### Can I do ecommerce email marketing without Shopify?
+### Can you do ecommerce email marketing without Shopify?
 
 Yes. If you take payments with Stripe, you can run every email here except the checkout reminder in Claritia. For reminders on WooCommerce, BigCommerce or Wix, Omnisend is the better choice.
 
-### Do I need a discount in every email?
+### Do ecommerce emails need a discount?
 
 No. Of the seven here, only the welcome has one. Cooking ideas, sizing help and honest shipping dates give people a reason to open as well.
 
-### How long before store emails make a difference?
+### How long does ecommerce email marketing take to work?
 
 Thank-you and checkout emails can help within days, because they act on orders happening now. Restock and win-back emails need a few months of order history before they've got much to work with.
 
-## Get started
+## How do you get started with Claritia?
 
 Order something from your own shop today and read what arrives in your inbox. If all you get is a receipt, write email 3 tonight. It's the shortest of the seven and the nicest to receive.
 

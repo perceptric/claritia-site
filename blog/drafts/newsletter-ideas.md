@@ -12,7 +12,7 @@ We've sorted them by what kind of week you're having. To keep the subject lines 
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to turn one of these ideas into a finished newsletter and a post for each network.
 
-## Main points
+## Key takeaways
 
 - The easiest source of ideas is your own inbox. A question two people asked this week is a newsletter.
 - One idea per issue is plenty. It's quicker to write, and people remember it.
@@ -20,7 +20,7 @@ We've sorted them by what kind of week you're having. To keep the subject lines 
 - Nearly every idea here works twice: once as an email, and again as a post for people who aren't on your list yet.
 - Can't decide? Start with number 11.
 
-## Ideas from behind the scenes
+## What are behind-the-scenes newsletter ideas?
 
 People like knowing who they're buying from. These take almost no research, because you were there. Our example is Marrow Lane, a garden center.
 
@@ -37,7 +37,7 @@ People like knowing who they're buying from. These take almost no research, beca
 | 9. Last month in numbers | 41 bags of compost and one escaped hen | One number in large type |
 | 10. Someone who supplies you | The family who grows our roses | Their portrait, if they're happy to share it |
 
-## Ideas that teach something small
+## What are educational newsletter ideas?
 
 Useful emails get saved, and people think of you when the bigger job comes up. The trick is to teach one thing at a time. Here we've borrowed Pell & Daughters, a bookkeeping firm.
 
@@ -54,7 +54,7 @@ Useful emails get saved, and people think of you when the bigger job comes up. T
 | 19. A date worth writing down | Two dates for your fridge door | The dates, nothing else |
 | 20. A belief that isn't quite right | Three things people believe about audits | One of the three, and invite guesses |
 
-## Ideas that put your customers first
+## What are customer newsletter ideas?
 
 You don't have to be the star of every issue. For this group, picture The Long Table, a board game café.
 
@@ -71,7 +71,7 @@ You don't have to be the star of every issue. For this group, picture The Long T
 | 29. A thank-you with nothing to buy | A year of Tuesdays, thanks to you | A group photo |
 | 30. Five questions for a regular | Meet Alma, who has never lost at checkers | Her best answer as a quote |
 
-## Ideas that sell, kindly
+## What are sales newsletter ideas?
 
 Selling is part of the deal, and most readers don't mind it when it's clear and well timed. The school in these examples is Otter Street Swim School.
 
@@ -88,7 +88,7 @@ Selling is part of the deal, and most readers don't mind it when it's clear and 
 | 39. The worry that stops people | "What if he cries?" He might. Here's what we do | The worry and your honest answer |
 | 40. A gift for someone hard to buy for | For the grandparent who says they need nothing | The gift, wrapped |
 
-## Ideas for weeks when nothing happened
+## What are newsletter ideas for slow weeks?
 
 Some weeks are quiet, and that's fine. Your readers enjoy good company as much as they enjoy news. This last set is written for Brightwater, a picture framer.
 
@@ -105,7 +105,7 @@ Some weeks are quiet, and that's fine. Your readers enjoy good company as much a
 | 49. A list of small joys | Ten things that made us smile this month | Your favorite of the ten |
 | 50. A plain letter | A short note from the workshop | The first paragraph |
 
-## One idea, written out in full
+## What is an example of a business newsletter?
 
 Here's idea 1 as a finished newsletter. Copy the shape, swap in your own mishap and you're most of the way there.
 
@@ -129,7 +129,7 @@ Here's idea 1 as a finished newsletter. Copy the shape, swap in your own mishap 
 
 **What makes it work:** it opens on a real moment, so people keep reading. The advice about cold nights is useful even to someone who buys nothing, and there's a single button to press.
 
-### The same story as four posts
+### How to turn a newsletter into social media posts
 
 - **LinkedIn:** "One stuck vent cost us 200 seedlings. The fix cost less than a tray of plants: an alarm that rings my phone. If something in your business has to work overnight, who finds out when it stops?"
 - **Instagram:** "200 seedlings, one cold night. Round two is looking good." Pair it with a photo of the new batch.
@@ -138,7 +138,7 @@ Here's idea 1 as a finished newsletter. Copy the shape, swap in your own mishap 
 
 Each one says the same thing in the way people talk on that network. Our guide to [social media for small businesses](/blog/social-media-marketing-for-small-business) goes deeper on that, and if Instagram matters most to you, we've gathered what the big studies say about [the best times to post](/blog/best-time-to-post-on-instagram).
 
-## A 12-week plan you can start on Monday
+## How to plan 12 weeks of newsletters
 
 This rotates four kinds of email, so you never have to teach or sell two weeks in a row. If you write once a month, take the first three rows and you're set until summer.
 
@@ -159,7 +159,7 @@ This rotates four kinds of email, so you never have to teach or sell two weeks i
 
 It helps to keep one running note on your phone for the rest of the year. Every time a customer asks something, laughs at something or thanks you for something, write down six words. By week 12 you'll have your next 12.
 
-## How Claritia can help with the writing part
+## How does Claritia help with writing newsletters?
 
 Having the idea is the fun bit. Turning it into an email and then four posts is where an evening disappears.
 
@@ -171,7 +171,7 @@ In [Claritia](/platform/email) you type the idea the way you'd tell a friend, an
 
 Growth costs $49 a month, which covers a weekly newsletter to about 2,500 people (four emails a month each). If your list is smaller and a newsletter is all you need, a free plan may suit you better: [beehiiv](https://www.beehiiv.com/pricing) is free up to 2,500 subscribers, and [MailerLite](https://www.mailerlite.com/pricing) is free up to 250. We read both pages on December 22, 2026.
 
-## Questions
+## FAQs about newsletter ideas
 
 ### What should I write about in my newsletter?
 
@@ -197,7 +197,7 @@ Say what's inside in the plainest, most specific way you can. "Nine things to ga
 
 One good photo is lovely, and none is fine too. A plain letter from a person can feel warmer than a page full of images.
 
-## Get started
+## How do you get started with Claritia?
 
 Open your inbox and find the last question a customer sent you. Write the answer as if you were replying to them, add a subject line, and you've written idea 11.
 

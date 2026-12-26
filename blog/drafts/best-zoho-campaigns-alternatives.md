@@ -12,7 +12,7 @@ Your story might go something like this. You signed up because the company used 
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** and bring the customer app you already have.
 
-## Main points
+## Key takeaways
 
 - Zoho Campaigns is at its best next to other Zoho apps. If you use Zoho CRM and like it, staying makes sense.
 - At 2,500 contacts, Zoho Standard is $17 a month. The paid plans we compare it with run from $33 to $60.
@@ -20,7 +20,7 @@ Your story might go something like this. You signed up because the company used 
 - [Claritia](/platform/email) is $49 at that size and passes form answers to HubSpot, Pipedrive, Zoho CRM and others.
 - Before you move, find out what else your Zoho account is doing. There's a short list to help.
 
-## How much time does a dearer tool have to save?
+## Is a more expensive Zoho Campaigns alternative worth it?
 
 Zoho's price is so low that you can't win on money alone. You can win on hours. Take what you'd pay above Zoho each month, and turn it into minutes of your own time.
 
@@ -40,7 +40,7 @@ Think about where your minutes go now. A bike repair shop we made up for this ar
 
 If you can't name the task that would get faster, that's useful to know as well. It probably means Zoho is doing fine.
 
-## Prices for a small team's list
+## How much do Zoho Campaigns alternatives cost?
 
 | Tool and plan | 1,000 contacts | 2,500 | 5,000 | People who can log in |
 |---|---|---|---|---|
@@ -130,7 +130,7 @@ If opening Zoho feels like office work to you, [Flodesk](https://flodesk.com/) m
 
 **What you'd give up:** nine logins, contact scoring and an easy link to sales records. Look at how it charges in [Flodesk pricing](/blog/flodesk-pricing) before you add colleagues.
 
-## Before you switch off Zoho
+## What should you check before you leave Zoho Campaigns?
 
 An email tool that's been around for a few years tends to have other things leaning on it. Spend 20 minutes looking for these, so nothing breaks on a Friday.
 
@@ -151,7 +151,7 @@ That fifth one is worth reading twice. If you're unsure which line belongs to wh
 
 There's no shame in keeping the cheap tool. If it goes out on time and people read it, it's working.
 
-## Questions
+## FAQs about Zoho Campaigns alternatives
 
 ### What's the best free alternative to Zoho Campaigns?
 
@@ -161,7 +161,7 @@ Zoho's free plan holds 500 contacts. [EmailOctopus](https://emailoctopus.com/pri
 
 Rarely, on paid plans. EmailOctopus Pro is a little less at 10,000 contacts, at $44.50 against $49. At 5,000 the two are 50 cents apart. We cover it in [EmailOctopus alternatives](/blog/best-emailoctopus-alternatives).
 
-### Can I keep Zoho CRM and change the email tool?
+### Can I keep Zoho CRM and use a different email marketing tool?
 
 Yes. Look for Zoho CRM in the new tool's list of connections, and ask which way the information moves. Claritia, for example, sends form answers into Zoho CRM as leads.
 
@@ -169,11 +169,11 @@ Yes. Look for Zoho CRM in the new tool's list of connections, and ask which way 
 
 That depends on what you're used to. It has a drag-and-drop editor and more than 120 templates, so a newsletter shouldn't take long. Setting up syncs between apps takes more patience, as it does with most tools.
 
-### How long does it take to switch?
+### How long does it take to switch from Zoho Campaigns?
 
 Allow a weekend for a list, two templates and a welcome email. Add another week if you have branching workflows, because you'll want to test each path. Our guide to [email marketing costs](/blog/email-marketing-cost) can help you budget for the overlap while you pay for both.
 
-## Get started
+## How do you get started with Claritia?
 
 This week, write down each time you do something by hand because Zoho and another app don't talk. Add up the minutes on Friday and compare them with the chart. You'll have your answer in one number.
 

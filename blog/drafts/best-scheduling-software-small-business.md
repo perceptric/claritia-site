@@ -14,7 +14,7 @@ The biggest difference between these tools is how they charge. Most charge per p
 
 Below, we compare 8 scheduling tools for small business on free plans, how each one charges, reminders and client forms.
 
-## Main points
+## Key takeaways
 
 - The right tool lets clients book on their own, asks your questions up front and sends reminders for you.
 - The biggest difference is how each tool charges: per person, per calendar, or by bookings a month.
@@ -45,7 +45,7 @@ Most tools here handle a basic booking page. These five checks show which one fi
 - **Calendar and video links.** Google Calendar or Outlook, plus a meeting link on each booking.
 - **Ease for clients.** A booking page that works on a phone in the client's time zone.
 
-## The 8 best scheduling software tools for small business in 2026
+## What are the 8 best scheduling software tools for small business in 2026?
 
 | Tool | Best for | Free plan | Paid from | How you're charged |
 |---|---|---|---|---|
@@ -93,7 +93,7 @@ A client fills in your form and books a time inside it, so you get their details
 - **No native mobile app:** You manage bookings in the browser.
 - **Built-in SMS still coming:** Text reminders go through your own Twilio number on Starter and up, only to people who said yes. Built-in SMS reminders on Pro and Business are coming soon.
 
-### Price and plans
+### Pricing
 
 You can start on the free plan with no card. Paid plans are priced per seat, and a seat is a teammate people can book a meeting with.
 
@@ -127,7 +127,7 @@ Owners can take deposits or full payments through Stripe, Square, or PayPal, sel
 - **No free plan:** Only a 7-day trial, with no card needed.
 - **One calendar on Starter:** A second staff member means Standard.
 
-### Price and plans
+### Pricing
 
 - **Starter:** $16 a month billed yearly ($20 monthly), with one calendar.
 - **Standard:** $27 a month billed yearly ($34 monthly).
@@ -158,7 +158,7 @@ Setmore books one-on-one appointments and group classes, sends email and text re
 - **Email reminders only on free:** Text reminders need a paid plan.
 - **Unclear paid price:** The pricing page shows different numbers in different places, so confirm the paid price before you buy.
 
-### Price and plans
+### Pricing
 
 Paid plans are charged per user.
 
@@ -192,7 +192,7 @@ If your business already pays for Microsoft 365, you may already have it, since 
 - **Needs the right plan:** You need a Microsoft 365 plan that includes it.
 - **Made for Microsoft:** Teams that live in Google Workspace will find less to like.
 
-### Price and plans
+### Pricing
 
 - **Microsoft 365 business plans:** Part of a Microsoft 365 licence, included with some plans. See their pricing page.
 
@@ -221,7 +221,7 @@ Newer tools include an AI assistant that finds times over email and a notetaker 
 - **Small free plan:** One event type and no reminders.
 - **Team features cost more:** Round robin and routing need Teams at $16 a seat a month billed yearly.
 
-### Price and plans
+### Pricing
 
 - **Free:** $0, with one event type.
 - **Standard:** $10 a seat a month billed yearly.
@@ -253,7 +253,7 @@ Routing forms qualify leads before they book, workflows send email and SMS and u
 - **One person on free:** The free plan covers one person only.
 - **Add-on costs:** Rooms and equipment are paid add-ons on top of the plan price.
 
-### Price and plans
+### Pricing
 
 - **Free:** $0 for one user.
 - **Basic:** $6 a user a month billed yearly ($8 monthly).
@@ -285,7 +285,7 @@ Prices are set by bookings and providers, and higher plans raise both the bookin
 - **Booking caps:** A busy month can push you to the next plan.
 - **One provider on free:** A team needs a paid plan.
 
-### Price and plans
+### Pricing
 
 - **Free:** 50 bookings and one provider.
 - **Basic:** $11.90 a month billed yearly ($13.90 monthly), for 100 bookings and five providers.
@@ -317,7 +317,7 @@ It detects time zones, sends email and SMS reminders, supports group, collective
 - **Free plan limits:** Free connects two calendars and keeps Koalendar branding.
 - **No reminders on free:** Reminders start on Pro.
 
-### Price and plans
+### Pricing
 
 - **Free:** $0, with two calendars and Koalendar branding.
 - **Pro:** $6.99 a seat a month billed yearly ($9.99 monthly).
@@ -331,7 +331,7 @@ It detects time zones, sends email and SMS reminders, supports group, collective
 - If your business already pays for Microsoft 365, try [Microsoft Bookings](https://www.microsoft.com/en-us/microsoft-365/business/scheduling-and-booking-app) before buying anything new.
 - If you get a small, steady number of bookings each month, compare [SimplyBook.me](https://simplybook.me/)'s booking caps with your volume.
 
-## Questions
+## FAQs about scheduling software for small business
 
 ### What is the best scheduling software for a small business?
 
@@ -341,15 +341,15 @@ It depends on how you charge and book. Claritia fits teams that win clients from
 
 Yes. Setmore is free for up to four users. Claritia is free with unlimited forms and one meeting type, and its form builders never need a seat.
 
-### Can clients pay when they book?
+### Can clients pay when they book an appointment online?
 
 Yes, in most of these tools. Claritia takes payment for meetings from Starter, through Stripe or PayPal. Acuity takes payment on every plan.
 
-### Do you need text reminders?
+### Do you need text reminders for appointments?
 
 Email reminders cover most bookings. Text reminders help with walk-in style businesses where clients miss emails. Acuity adds them on Standard, and Microsoft Bookings sends text notifications.
 
-### How do you stop double bookings?
+### How do you prevent double bookings?
 
 Connect every calendar your team uses, so the tool hides times that are already taken. Claritia adds buffers and daily caps on the free plan to keep each day manageable.
 
@@ -357,7 +357,7 @@ Connect every calendar your team uses, so the tool hides times that are already 
 
 *In Claritia you connect your calendar and set working hours, a buffer and notice.*
 
-## Get started
+## How do you get started with Claritia?
 
 Build a booking form for your business in a few minutes.
 

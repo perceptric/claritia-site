@@ -1,5 +1,5 @@
 ---
-title: 8 Best Free Meeting Schedulers for Booking Time With Others (2026)
+title: 8 Best Free Meeting Schedulers in 2026: Features and Limits
 description: Compare the best free meeting scheduler for 2026, from booking links to group polls, and see what each free plan lets you do with other people.
 category: Scheduling
 kind: meeting
@@ -14,7 +14,7 @@ A free meeting scheduler ends that thread. For one person, you send a link that 
 
 Below, we compare 8 free meeting schedulers on those two jobs: booking one-on-one calls and finding one time for a group.
 
-## Main points
+## Key takeaways
 
 - A free meeting scheduler does two jobs: a booking link for one-on-one calls, and a meeting poll to find one time with a group.
 - For both jobs on one free plan, look at [Zcal](https://zcal.co/), [Calendly](https://calendly.com/) and [Doodle](https://doodle.com/en/). Zcal has the fewest limits.
@@ -44,7 +44,7 @@ Start with who you meet with, then check these five things:
 - **Calendar checks.** A tool that reads your calendar won't offer a time you've already filled.
 - **Time zones.** Guests should see times in their own time zone, so nobody does the math.
 
-## The 8 best free meeting schedulers in 2026
+## What are the 8 best free meeting schedulers in 2026?
 
 Prices checked November 2026.
 
@@ -94,7 +94,7 @@ Its free plan gives you one meeting type on one calendar, shown in each visitor'
 - **One meeting type on free:** A second kind of meeting means Starter.
 - **Newer tool:** Its marketplace is smaller, and Zapier and Make apps aren't listed yet.
 
-### Price and plans
+### Pricing
 
 You can start on the free plan with no card. Paid plans are priced per seat, and a seat is a teammate people can book a meeting with.
 
@@ -127,7 +127,7 @@ It also offers booking pages, one-to-one links and sign-up sheets, and it reads 
 - **One of each on free:** A second poll or booking page means a paid plan.
 - **Limits on free:** The free plan shows ads, and deadlines, reminders and polls with more than 20 time slots are paid features.
 
-### Price and plans
+### Pricing
 
 - **Free:** $0, with one group poll, booking page, 1:1 link and sign-up sheet.
 - **Pro:** Priced per seat, for one person. Adds unlimited polls and pages, deadlines, reminders, Zoom, Teams and Webex links, and no ads.
@@ -163,7 +163,7 @@ At $0 it covers both jobs, with unlimited links, meeting polls and group events 
 - **Branding stays:** Removing Zcal branding needs Pro.
 - **One reminder:** Multiple email reminders and SMS reminders are on paid plans.
 
-### Price and plans
+### Pricing
 
 - **Free:** $0 for one person.
 - **Pro:** $7 a user a month, billed yearly. Adds teams, round robin, collective events and SMS reminders.
@@ -197,7 +197,7 @@ Its free plan gives one person one event type and one calendar connection. Meeti
 - **No reminders on free:** Automations and reminders start on Standard.
 - **One event type:** A second kind of meeting needs Standard.
 
-### Price and plans
+### Pricing
 
 - **Free:** $0, with one event type and one calendar.
 - **Standard:** $10 a seat a month, billed yearly.
@@ -230,7 +230,7 @@ Its free plan is for one user, with unlimited links and calendars, email and SMS
 - **One user only:** Shared availability and round robin need Teams.
 - **No collective events on free:** Meetings where every host must be free are a Teams feature.
 
-### Price and plans
+### Pricing
 
 - **Free:** $0 for one user.
 - **Teams:** $12 a user a month, billed yearly.
@@ -261,7 +261,7 @@ It checks your calendars to prevent double bookings, sends confirmation emails, 
 - **Browser only for setup:** You can't create a schedule in the phone app.
 - **Other video tools by hand:** For Zoom or another service, you add the link to each booking yourself.
 
-### Price and plans
+### Pricing
 
 - **Personal Google account:** Free, with one booking page.
 - **Eligible Workspace or Google One plans:** Add the premium features. See Google's pricing page.
@@ -293,7 +293,7 @@ For groups, Outlook's Scheduling Poll lets people vote on up to 15 times, sugges
 - **Work accounts only for polls:** Microsoft says Scheduling Poll isn't supported for Outlook.com consumer accounts.
 - **No payments:** Microsoft says Bookings has no payment support.
 
-### Price and plans
+### Pricing
 
 Microsoft lists Bookings in Microsoft 365 Business Basic, Business Standard and Business Premium, the E and F plans, and Teams Essentials and Teams Premium.
 
@@ -321,7 +321,7 @@ Each person sees the options in their own time zone. When you pick a time, Ralll
 - **Polls only:** It has no booking page for one-on-one calls.
 - **Short memory on free:** Polls are deleted once their dates are more than 30 days past and nobody has touched them for 30 days.
 
-### Price and plans
+### Pricing
 
 - **Hobby:** Free, with up to 3 open polls.
 - **Pro:** $6 a seat a month, billed yearly. Adds unlimited open polls, polls kept for good, custom branding and team spaces.
@@ -334,13 +334,13 @@ Each person sees the options in their own time zone. When you pick a time, Ralll
 - If you only need to settle a group time, pick [Rallly](https://rallly.co/).
 - If your company already pays for Google Workspace or Microsoft 365, try [Google Calendar appointment schedules](https://workspace.google.com/resources/appointment-scheduling/) or [Microsoft Bookings](https://www.microsoft.com/en-us/microsoft-365/business/scheduling-and-booking-app) first.
 
-## Questions
+## FAQs about free meeting schedulers
 
 ### What is the best free meeting scheduler?
 
 It depends on who you meet with. Zcal covers booking links and polls for free with the fewest limits. Rallly is the simplest free poll. Claritia fits when bookings start on your website and you want a form before the calendar.
 
-### Is there a free scheduler for group meetings?
+### Is there a free meeting scheduler for group meetings?
 
 Yes. Zcal and Calendly include meeting polls on free, Doodle includes one group poll, and Rallly lets you keep up to 3 polls open at once. In Claritia, meeting polls and group meetings with a guest limit start on Starter. See our guide to [group meeting schedulers](/blog/group-meeting-scheduler).
 
@@ -348,7 +348,7 @@ Yes. Zcal and Calendly include meeting polls on free, Doodle includes one group 
 
 Yes. A personal Google account can make one booking page with appointment schedules. Reminders, more schedules and payments need an eligible paid Google plan.
 
-### Is Doodle still free?
+### Is Doodle free?
 
 Yes. Doodle's free plan includes one group poll, one booking page, one 1:1 link and one sign-up sheet. Unlimited polls and pages need Pro.
 
@@ -356,7 +356,7 @@ Yes. Doodle's free plan includes one group poll, one booking page, one 1:1 link 
 
 Several do. Doodle and Rallly show poll times in each person's time zone, Cal.com detects time zones on free, and Claritia shows the visitor's time zone and language on every plan. Our guide on how to [schedule meetings across time zones](/blog/schedule-meetings-across-time-zones) covers the rest.
 
-## Get started
+## How do you get started with Claritia?
 
 Match the tool to how you meet: a link for one person, a poll for a group. If your meetings start on your website, put the booking at the end of a form.
 

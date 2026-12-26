@@ -12,7 +12,7 @@ Connecting takes a few minutes. The mapping deserves more of your time, because 
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a lead form and its follow-up emails in one place.
 
-## Main points
+## Key takeaways
 
 - The setup lives in Form Builder: **Settings**, then **Integrations**, then **Salesforce**.
 - You choose between your live Salesforce account and a Sandbox, which is a safe copy for testing.
@@ -20,7 +20,7 @@ Connecting takes a few minutes. The mapping deserves more of your time, because 
 - Connect with a shared integration login. When the person who set it up leaves, the connection can stop.
 - If the form collects photos, look at Jotform's storage limit before you pick a plan.
 
-## Check these before you connect
+## What do you need for the Jotform Salesforce integration?
 
 **Your Jotform plan.** We read Jotform's pricing page and its [Salesforce guide](https://www.jotform.com/help/1063-how-to-integrate-jotform-with-salesforce/) on December 22, 2026, and neither one names a plan for this connection. The free Starter plan is labeled "All Features Included," which is encouraging. The easy way to be sure is to open the Integrations list in a free account and try to connect before you pay.
 
@@ -30,7 +30,7 @@ Connecting takes a few minutes. The mapping deserves more of your time, because 
 
 **Your required fields.** Have your admin list every field that must be filled in before Salesforce will save a new lead. Keep the list beside you while you map.
 
-## Our example: a roofing company
+## How to map Jotform fields to Salesforce
 
 Say you repair roofs. Your form asks for the address, the type of roof and a few photos, and you'd like each request to arrive in Salesforce as a lead.
 
@@ -51,7 +51,7 @@ The second row solves a real puzzle. Homeowners don't have a company, yet Salesf
 
 You'll notice that custom fields end in `__c` in Salesforce. If your admin sends you a name like that, it's a field your company added.
 
-### Do the storage sum
+### How much storage do Jotform photo uploads use?
 
 Photos fill up space faster than you'd think. Suppose you get 120 requests a month with four photos each, at about 3 MB a photo. That's 1,440 MB, or roughly 1.4 GB every month.
 
@@ -64,7 +64,7 @@ Photos fill up space faster than you'd think. Suppose you get 120 requests a mon
 
 These are from [Jotform's pricing page](https://www.jotform.com/pricing/). Going by submissions alone, Bronze looks perfect. With photos, Silver is the better buy for $5 more, and it still helps to clear out old files once they're safely in Salesforce.
 
-## Connect Jotform to Salesforce
+## How to connect Jotform to Salesforce
 
 These steps follow Jotform's guide, last updated on August 7, 2026.
 
@@ -81,13 +81,13 @@ Afterward you'll see your action in a list, with a gear to edit it, a trash can 
 
 [![Jotform home page](/assets/blog/tools/jotform.webp)](https://www.jotform.com/)
 
-### Which action should you pick?
+### Which Jotform Salesforce action should you choose?
 
 **Create or Update a Record** suits most lead forms. New people become leads, and people you know get their record refreshed.
 
 **Find Existing Record** is for forms where you expect the person to be in Salesforce already, such as a warranty claim from a past customer. It can also create a record when nothing matches, if you switch on **Create a Record** and map the fields.
 
-## How to avoid duplicates
+## How to avoid duplicate Salesforce records from Jotform
 
 With **Update an Existing Record** on, Jotform compares the fields you choose with what's in Salesforce. Email is the best one to start with, because names are spelled in many ways and phone numbers change format.
 
@@ -100,7 +100,7 @@ Two more things we learned from the comments under Jotform's guide:
 
 There's also a case that no setting fixes. As we read the guide, the check looks inside the object you picked. If a past customer is saved as a contact and your form creates leads, you may still get a new lead for them. For most teams that's fine, and even useful, as long as the sales team knows to look.
 
-## Test it with four submissions
+## How to test the Jotform Salesforce integration
 
 A single test proves very little. These four cover the situations you'll meet in real life:
 
@@ -111,7 +111,7 @@ A single test proves very little. These four cover the situations you'll meet in
 
 If you tested in a Sandbox, you'll connect again to Production when you're happy. Readers have asked Jotform for a way to move the mapping across, so write yours down in case you need to do it twice.
 
-## What breaks, and how to fix it
+## What are common problems with the Jotform Salesforce integration?
 
 | What you see | Likely reason | What to do |
 |---|---|---|
@@ -123,7 +123,7 @@ If you tested in a Sandbox, you'll connect again to Production when you're happy
 
 The first row catches a lot of teams. In November 2025 a reader explained that there was no way to swap the user on an existing connection, so they had to rebuild it. That may have changed since, but a shared login from day one means you won't need to find out.
 
-## When a two-way sync is worth paying for
+## When should you use a two-way Salesforce sync instead of Jotform?
 
 Jotform's connection sends answers from the form to Salesforce. For many teams, that's the whole job, and we'd leave it there.
 
@@ -139,7 +139,7 @@ The catch is the price. Salesforce sync is on Scale, at $399 a month or $319 bil
 
 If you only need form answers in Salesforce, Silver at $39 is far better value. The [Salesforce integration page](/integrations/salesforce) has the full list of what syncs.
 
-## Questions
+## FAQs about the Jotform Salesforce integration
 
 ### Does Jotform integrate with Salesforce?
 
@@ -153,7 +153,7 @@ Jotform's pricing page and guide don't name a plan or an extra fee. Try connecti
 
 Yes. Choose **Create or Update a Record**, select the contact object, and turn on **Update an Existing Record** with email as the match.
 
-### Can I send answers to a custom object?
+### Can Jotform send answers to a Salesforce custom object?
 
 The guide lets you select a Salesforce object from a list, so it's worth looking for yours there. If it's missing, ask your admin whether the connected user has access to it.
 
@@ -161,11 +161,11 @@ The guide lets you select a Salesforce object from a list, so it's worth looking
 
 We couldn't confirm it. In 2023 a reader said the newer connection had lost this feature. Check the object list in your own account before you plan an event around it.
 
-### Do I need Zapier for this?
+### Do you need Zapier to connect Jotform to Salesforce?
 
 No, the built-in connection covers the usual cases. Zapier helps when one submission has to do several things in other apps at once.
 
-## Get started
+## How do you get started with Claritia?
 
 Before you open Jotform, spend ten minutes with your Salesforce admin and write down two things: the required lead fields and the login you'll use. With those in hand, the rest of the setup goes smoothly.
 

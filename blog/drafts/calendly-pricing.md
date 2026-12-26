@@ -1,5 +1,5 @@
 ---
-title: Calendly Pricing 2026: Every Plan, Limit and Hidden Cost
+title: Calendly Pricing 2026: Plans, Limits and Costs
 description: Calendly pricing for 2026, plan by plan. See what the free plan includes, what Standard, Teams and Enterprise cost per seat, and the extra costs to plan for.
 category: Scheduling
 kind: meeting
@@ -14,7 +14,7 @@ If you're choosing a plan, or trying to work out why your bill went up, you need
 
 Below, we walk through each Calendly plan, what the free plan leaves out, the costs that are easy to miss, and when another tool fits better.
 
-## Main points
+## Key takeaways
 
 - Yes, [Calendly](https://calendly.com/) is free. The Free plan has no time limit and gives you one event type, one calendar and unlimited one-on-one meetings.
 - Paid plans are per seat: Standard is $10 a seat a month billed yearly ($12 monthly), and Teams is $16 billed yearly ($20 monthly).
@@ -28,7 +28,7 @@ Yes. Calendly has a Free plan that you can use for as long as you like, with no 
 
 The catch is the word "one." One event type means one kind of meeting, like a 30-minute call. One calendar means Calendly checks a single calendar for conflicts. Reminders, payments, group meetings and integrations like HubSpot all need a paid plan.
 
-## Calendly pricing: how much does Calendly cost?
+## How much does Calendly cost?
 
 [Calendly](https://calendly.com/) has four main plans: Free, Standard, Teams and Enterprise. Standard and Teams each also come in a Plus version that adds AI features. Every paid plan is priced per seat. A seat is a person who connects a calendar and hosts meetings. The people who book with you don't need a seat or an account.
 
@@ -45,7 +45,7 @@ The catch is the word "one." One event type means one kind of meeting, like a 30
 
 Prices checked November 2026 on [Calendly's pricing page](https://calendly.com/pricing). Yearly billing saves 17% on Standard, 20% on Teams and 25% on the Plus plans.
 
-## Calendly Free
+## Calendly Free plan
 
 **Who it fits:** One person who needs a single booking link, such as a freelancer or a founder taking intro calls.
 
@@ -53,7 +53,7 @@ Prices checked November 2026 on [Calendly's pricing page](https://calendly.com/p
 
 **Limits:** You can't create a second meeting type, check more than one calendar, send automatic reminders, take payments or host group meetings. Calendly branding stays on your page.
 
-## Calendly Standard
+## Calendly Standard plan
 
 **Who it fits:** A solo professional or a small team where each person books their own meetings.
 
@@ -63,7 +63,7 @@ Prices checked November 2026 on [Calendly's pricing page](https://calendly.com/p
 
 **Price:** $10 a seat a month billed yearly, or $12 billed monthly.
 
-## Calendly Teams
+## Calendly Teams plan
 
 **Who it fits:** Sales, success and recruiting teams that share meetings across people.
 
@@ -73,7 +73,7 @@ Prices checked November 2026 on [Calendly's pricing page](https://calendly.com/p
 
 **Price:** $16 a seat a month billed yearly, or $20 billed monthly.
 
-## Standard Plus and Teams Plus
+## Calendly Standard Plus and Teams Plus plans
 
 **Who it fits:** People who want meeting notes and email scheduling help without a separate AI tool.
 
@@ -81,7 +81,7 @@ Prices checked November 2026 on [Calendly's pricing page](https://calendly.com/p
 
 **Price:** Standard Plus is $18 a seat a month billed yearly ($24 monthly). Teams Plus is $24 a seat a month billed yearly ($32 monthly).
 
-## Calendly Enterprise
+## Calendly Enterprise plan
 
 **Who it fits:** Large companies with security reviews, single sign-on and many seats.
 
@@ -89,7 +89,7 @@ Prices checked November 2026 on [Calendly's pricing page](https://calendly.com/p
 
 **Limits:** It starts at $15,000 a year with a minimum of 50 seats, and you buy it through Calendly's sales team.
 
-## What the free plan leaves out
+## What does the Calendly free plan not include?
 
 The Free plan is enough to try Calendly. For most working use, you'll miss these things:
 
@@ -102,7 +102,7 @@ The Free plan is enough to try Calendly. For most working use, you'll miss these
 - **Your own look.** Removing Calendly branding and setting your own embed colors need Standard.
 - **Team features.** Round robin and lead routing need Teams.
 
-## Extra costs to watch
+## What are the hidden costs of Calendly?
 
 Calendly's list price is only part of the bill. These are the costs people tend to find later:
 
@@ -125,7 +125,7 @@ Teams makes sense when leads are shared. Round robin and routing forms save a lo
 
 Calendly is a weaker fit if your main goal is to turn website visitors into booked meetings. Its routing forms only start on Teams, so on Standard the form and the booking usually live in two tools. In that case it's worth looking at a tool that does both.
 
-## Calendly alternatives
+## What are the best Calendly alternatives?
 
 If Calendly's pricing doesn't fit, you have good options. We compared them in detail in [the best Calendly alternatives](/blog/best-calendly-alternatives), and if you want to pay nothing, see [the best free scheduling software](/blog/best-free-scheduling-software).
 
@@ -142,9 +142,9 @@ If Calendly's pricing doesn't fit, you have good options. We compared them in de
 
 Teammates who only build forms or read results don't need a seat. To be fair, Claritia's round robin costs more than Calendly's Teams plan, Claritia is a newer tool with a smaller app marketplace, and its Zapier and Make apps aren't listed yet. You can see the full [meetings features](/products/meetings) and the [pricing](/pricing).
 
-## Questions
+## FAQs about Calendly pricing
 
-### Is Calendly free?
+### Does Calendly have a free plan?
 
 Yes. The Free plan costs nothing and has no time limit. It includes one event type, one calendar connection and unlimited one-on-one meetings. Reminders, payments and more meeting types need a paid plan.
 
@@ -168,7 +168,7 @@ Yes. Calendly offers a 14-day trial, and you can invite teammates to it at no co
 
 Round robin starts on Teams, at $16 a seat a month billed yearly. Standard and Free don't include it.
 
-## Get started
+## How do you get started with Claritia?
 
 If you want one tool for the form and the booking, you can try Claritia for free. Build a form, connect your calendar and share the link in a few minutes.
 

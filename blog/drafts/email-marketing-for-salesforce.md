@@ -12,7 +12,7 @@ The word "connects" covers a lot, though. One tool updates a lead's record withi
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to draft your next product email and its follow-up before you talk to anyone in IT.
 
-## Main points
+## Key takeaways
 
 - Claritia and ActiveCampaign build the connection themselves, and both keep it for their top self-serve plans.
 - Claritia's Scale plan costs $399 a month, or $319 billed yearly, with 200,000 emails and unlimited contacts.
@@ -22,7 +22,7 @@ The word "connects" covers a lot, though. One tool updates a lead's record withi
 
 We looked for seven tools and stopped at five. Four say on their own sites that they connect to Salesforce, and the fifth is Salesforce's own.
 
-## Decide what should show up in Salesforce
+## Which email marketing data should you send to Salesforce?
 
 Picture a company that sells laboratory fridges. It has two marketers, six salespeople and 9,000 contacts in Salesforce. A sale takes four months and starts with a brochure download. Before looking at any tool, the team could fill in this table.
 
@@ -37,7 +37,7 @@ Picture a company that sells laboratory fridges. It has two marketers, six sales
 
 Three "right away" or "same day" answers point to a tool with a frequent two-way sync. If yours are all "weekly", almost anything will do, and you can save a good deal of money.
 
-## The five tools side by side
+## How do the best email marketing tools for Salesforce compare?
 
 | Tool | How it connects | Plan you need | Price with 10,000 contacts |
 |---|---|---|---|
@@ -122,7 +122,7 @@ We couldn't open Salesforce's pages for this guide, so we won't guess at feature
 
 That last line is often the one that decides it. A company with a Salesforce admin and a marketing team of fifteen can put a large system to good use. Two marketers with a brochure to send usually want something they can run by themselves.
 
-## If you came here for transactional email
+## Do you need Salesforce Marketing Cloud for transactional email?
 
 A transactional email is one a person sets off, such as a receipt, a password reset or a delivery update. People often search for Marketing Cloud when all they need is this.
 
@@ -130,7 +130,7 @@ Ask yourself where the message starts. If your website or app knows the order ha
 
 If the message has to start from a record in Salesforce, ask your admin what your current Salesforce plan can already send. You may own the answer.
 
-## Test the connection with five made-up leads
+## How to test an email marketing integration with Salesforce
 
 Whichever tool you're leaning toward, run this before you sign a yearly contract. It takes about an hour, plus one night of waiting. Use your own spare email addresses.
 
@@ -142,13 +142,13 @@ Whichever tool you're leaning toward, run this before you sign a yearly contract
 
 Write down the result for each and share it with your admin. If a vendor can't pass the third one, please keep looking. An email to someone who opted out is the mistake that costs you trust.
 
-## Questions
+## FAQs about email marketing for Salesforce
 
 ### Which email marketing platform works best with Salesforce?
 
 It depends on size. For a small team with a few thousand contacts or more, Claritia or ActiveCampaign gives the closest connection. With a simple newsletter, Mailchimp and its app are enough. For a large marketing department, start with Salesforce's own.
 
-### Can I use a cheaper tool and connect it with Zapier?
+### Can I connect a cheaper email tool to Salesforce with Zapier?
 
 Possibly. [Zapier](https://zapier.com/pricing) links more than 10,000 apps, and its Professional plan starts at $19.99 a month, billed yearly, for 750 tasks. Check that both Salesforce and your email tool are listed. Each new or changed contact can use up a task, so a busy CRM may run through them quickly.
 
@@ -160,11 +160,11 @@ Klaviyo's site lists Salesforce Commerce Cloud, which is Salesforce's online sto
 
 No. The other four tools here send the emails themselves and share results with your CRM. Your Salesforce plan may also include basic email sending, so ask your admin what you already pay for.
 
-### Will a connected email tool slow down my Salesforce?
+### Will a connected email marketing tool slow down Salesforce?
 
 Connected apps share a daily allowance of requests. A small team rarely gets near it, though several busy apps together might. Ask each vendor what theirs does when the limit is close.
 
-## Get started
+## How do you get started with Claritia?
 
 Fill in the "does sales need to see it" table with one person from sales in the room. Twenty minutes of that will probably rule out a tool or two, and it stops you paying for a connection nobody looks at.
 

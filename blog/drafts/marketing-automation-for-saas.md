@@ -1,5 +1,5 @@
 ---
-title: Marketing Automation for SaaS: From Signup to Paid (2027)
+title: Marketing Automation for SaaS: Workflows, Setup and Tools (2027)
 description: Set up marketing automation for SaaS: the signals your app must send, a signup-to-paid workflow with every wait and check, and an afternoon test plan.
 category: Workflows
 kind: workflow
@@ -12,7 +12,7 @@ This guide covers the wiring. You'll get a list of the signals your app has to s
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to describe your trial in a sentence and see the workflow laid out, step by step.
 
-## Main points
+## Key takeaways
 
 - Sort out your signals first. If your app doesn't report "this person is set up," no tool can treat them differently.
 - Split people by what they've done. Someone who's stuck on day four needs help, and someone who's flying needs the price.
@@ -20,7 +20,7 @@ This guide covers the wiring. You'll get a list of the signals your app has to s
 - Test with four pretend people, each on a different path.
 - For a few hundred signups a month, plan on roughly four or five emails for each person.
 
-## What does the tool need to know?
+## What data does SaaS marketing automation need?
 
 Your email tool can't see inside your app. It only knows what it's told, and there are two kinds of telling.
 
@@ -42,13 +42,13 @@ Our example is Berthside, an app we've made up for small marinas. It shows which
 
 Six signals will carry you a long way. It's tempting to track every click, but each one you add is another thing to keep working when the app changes.
 
-### How to pick your "set up" moment
+### How to choose an activation event for a SaaS product
 
 Most products have a point where they begin to make sense. People call it **activation**. To find yours, open the accounts of your last 20 paying customers and note what they'd done by the end of day two. Then look at 20 who left. The step that most payers took and most leavers didn't is a good first guess.
 
 For Berthside it's the map. Before the berths are in, it's an empty screen. Afterward, the owner can see the whole harbor from the kitchen table.
 
-## The signup-to-paid workflow, hour by hour
+## What is an example of a SaaS trial workflow?
 
 Read this table from top to bottom. At each time, the workflow asks its question and then sends one of two things, or nothing at all.
 
@@ -63,20 +63,20 @@ Read this table from top to bottom. At each time, the workflow asks its question
 
 Two of those boxes say "send nothing," and they're doing useful work. A person who has their map ready doesn't need a second email about maps. Leaving a gap there makes the next message feel like it was sent on purpose.
 
-### Why the waits are uneven
+### 1. Time between trial emails
 
 The first day is when people have the tab open and still remember why they signed up. That's why help for anyone who's stuck comes after 24 hours. By day four they've had a chance to try it during real work, so a question gets a real answer.
 
 Day 11 leaves three days to talk to a boss or find the company card. If your trial is seven days, squeeze it to hour 3, day 2, day 5 and day 8. For a 30-day trial, keep the first two steps where they are and spread out the rest.
 
-### Four ways a person can leave
+### 2. When the workflow stops
 
 1. **They pay.** The most common slip is to check this only at the end. Put the check before every email after the welcome, since some people buy early.
 2. **They reply.** A person from your team takes over, and the workflow waits or ends. If your tool can't see replies, agree on who will remove people by hand.
 3. **They unsubscribe** from marketing. They should still get receipts and password resets, so send those separately.
 4. **They cancel or delete the account.** Your app should report this one too. "How's your trial going?" is an awkward thing to receive after you've closed the door.
 
-## Three small workflows for after they pay
+## Which SaaS workflows do you need after a customer pays?
 
 These start from the payment side, so they don't need much help from your app.
 
@@ -86,7 +86,7 @@ These start from the payment side, so they don't need much help from your app.
 
 **A cancellation.** Send one email that confirms the end date, explains how to export their data and asks a single question. Then leave them be for at least 60 days.
 
-## What if one customer has five logins?
+## How do you handle SaaS accounts with several users?
 
 SaaS has a wrinkle that shops don't: the person who tries your product, the person who uses it every day and the person with the card may all be different. If the workflow treats each login as a new trial, the dock staff at one marina will all be told the price on day 11.
 
@@ -94,7 +94,7 @@ A simple rule covers most small products. Trial emails go to whoever created the
 
 If most of your customers are teams of ten or more, choose a tool that understands companies as well as people. Userlist is built around that idea.
 
-## Test it with four pretend customers
+## How to test a SaaS marketing automation workflow
 
 Set up four accounts with addresses you own, shorten every wait to a few minutes, and act out each role. It usually takes an afternoon, and we'd suggest doing it with the person who writes your support replies, because they know how people really behave.
 
@@ -109,7 +109,7 @@ If the early buyer gets an email about the trial ending, you've found a very com
 
 Keep these four accounts. Run them again whenever you rename a plan, change the trial length or move something in the signup.
 
-## What tends to break
+## What are common problems with SaaS marketing automation?
 
 - **The same signal arrives twice.** Apps often try again when a connection drops. Make sure a second "trial began" for the same person doesn't restart the welcome.
 - **There's no email address on it.** Some signups go through Google or a company login, and the address may be saved a second later. Send the signal once the address is there.
@@ -119,7 +119,7 @@ Keep these four accounts. Run them again whenever you rename a plan, change the 
 
 Careful teams run into these too, because two systems are passing notes to each other. A look at the first 20 people who go through will catch most of them.
 
-## How many emails is that?
+## How many emails does SaaS marketing automation send?
 
 Let's say Berthside gets 120 signups a month. The numbers are invented, but the sum is one you can redo with yours.
 
@@ -136,7 +136,7 @@ Let's say Berthside gets 120 signups a month. The numbers are invented, but the 
 
 That's about five emails for each signup. Add a product update to 1,500 people twice a month and the total reaches 3,613, which is well inside the 10,000 emails on Claritia's smallest plan.
 
-## Tools that can start from an app event
+## What are the best marketing automation tools for SaaS?
 
 We read these pricing pages on December 22, 2026.
 
@@ -153,7 +153,7 @@ Loops has a feature that suits this job well. You can set a rule on the workflow
 
 If you'd rather build the logic yourself and only need something to deliver the mail, a sending API costs less. Our [Resend pricing guide](/blog/resend-pricing) covers one of them.
 
-## Setting this up in Claritia
+## How to set up SaaS marketing automation in Claritia
 
 In [Claritia](/solutions/saas), a workflow can start from an event your app sends through the API or through Segment. It can also start from a [Stripe](/integrations/stripe) event, a filled-in form or a name added to a list.
 
@@ -173,7 +173,7 @@ A few practical notes before you start:
 
 Where it earns its place is the rest of your week. The feature you're announcing on Thursday needs an email, a few posts and a page, and those come from the same plan. We explain that way of working in our guide to [agentic marketing](/blog/agentic-marketing).
 
-## Questions
+## FAQs about marketing automation for SaaS
 
 ### What is marketing automation in SaaS?
 
@@ -183,11 +183,11 @@ It's software that sends messages based on what people do in your product. A new
 
 The signup-to-paid one, with only three steps: a welcome, a check after 24 hours and a price note three days before the trial ends. You can add the others once you've watched people go through it.
 
-### Do I need a developer?
+### Do I need a developer for SaaS marketing automation?
 
 For an hour or two, usually yes. Someone has to send the events from your app. After that, whoever writes your emails can change the waits and the wording without them.
 
-### Can I start without any app events?
+### Can I start SaaS marketing automation without app events?
 
 You can. Use the signup as the start and Stripe as the finish, with timed emails in between. You won't be able to tell who's stuck, so offer help to everyone on day two.
 
@@ -195,11 +195,11 @@ You can. Use the signup as the start and Stripe as the finish, with timed emails
 
 As long as the trial, plus one or two days. Anything after that belongs in a separate, slower series for people who weren't ready.
 
-### What should I measure?
+### What should I measure in SaaS marketing automation?
 
 Two numbers will do at first: the share of signups who reach your set-up moment, and the share who pay. If the first is low, work on the early help. If it's high and few people pay, look at the price note.
 
-## Get started
+## How do you get started with Claritia?
 
 Copy the signals table, swap in your own six and send it to whoever looks after your app. Ask them one question: "Which of these do we already record?" You may be closer than you think.
 

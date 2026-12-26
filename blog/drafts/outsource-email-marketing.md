@@ -1,5 +1,5 @@
 ---
-title: Should You Outsource Email Marketing? Costs and a Middle Way (2027)
+title: How to Outsource Email Marketing: Costs and Options (2027)
 description: Outsource email marketing or keep it in-house? Work out the real monthly cost, copy a brief that gets clear quotes, and see a middle way.
 category: Email
 kind: email
@@ -12,7 +12,7 @@ This page helps you work out which one fits. You'll price the work with your own
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to see how much of the job is left once the first drafts write themselves.
 
-## Main points
+## Key takeaways
 
 - Fees vary so much that an average won't help you. Hours multiplied by a rate will.
 - For four emails a month, plan for roughly nine hours of work. We show the breakdown below so you can change it.
@@ -20,7 +20,7 @@ This page helps you work out which one fits. You'll price the work with your own
 - Hand over the whole job when the setup is complex, such as a store with many automated emails.
 - Try the middle way first if your emails are simple and your problem is finding the time.
 
-## What are you really handing over?
+## What email marketing tasks can you outsource?
 
 "Email marketing" is about eight small jobs wearing one coat. Some need a specialist, some need patience, and a few need you.
 
@@ -58,13 +58,13 @@ We'd love to give you one tidy number, and we haven't found a source we trust en
 
 If a quote comes in as a flat monthly fee, turn it around. Divide the fee by nine hours and see what rate you'd be paying. A figure that looks high may include strategy or design you'd value, and a very low one is worth a friendly question about who does the writing.
 
-### One fixed price we can point to
+### How much does AWeber Done For You cost?
 
 [AWeber](https://www.aweber.com/pricing.htm) sells a "Done For You" setup. Its team builds a branded template, landing pages, a sign-up form and a welcome series in seven days, then makes edits for 30 days. The normal setup fee is $599, on top of a plan that starts at $20 a month billed yearly for up to 500 subscribers. We read that on December 22, 2026.
 
 It suits someone who wants to start well and then carry on alone. The page also lists weekly newsletter drafts, so ask whether those continue after the first month.
 
-## Three ways to get it done, side by side
+## Is it cheaper to outsource email marketing or do it yourself?
 
 Same school, same four emails. We've valued the owner's time at $45 an hour, and the outside rate is the $60 from above. Swap in your own figures, since they'll change the answer.
 
@@ -79,7 +79,7 @@ Same school, same four emails. We've valued the owner's time at $45 an hour, and
 
 The middle column buys you judgment and a skilled pair of hands, which can be worth every cent. The last column assumes your emails are fairly simple and that you're comfortable editing a draft.
 
-## The middle way: an agent drafts, you approve
+## How to use an AI agent for email marketing
 
 An **AI agent** is software that takes several steps toward a goal and checks with you along the way. For email, that means you say what's happening this month, and it comes back with a plan and written, designed drafts.
 
@@ -98,7 +98,7 @@ Growth is $49 a month. Four emails to 1,900 people is 7,600 sends, so it fits in
 
 There are limits. An agent can't watch a class or chat with your customers, and it can get a detail wrong while sounding sure of itself. Someone who knows the business has to read every draft. We wrote more about that split in [what AI agents can do for a small business](/blog/ai-agents-for-small-business).
 
-## When should you hire a person or an agency?
+## When should you outsource email marketing?
 
 Pay for a specialist when one of these sounds like you:
 
@@ -109,7 +109,7 @@ Pay for a specialist when one of these sounds like you:
 
 If you want an agency to use AI and pass the savings on, our piece on [AI marketing agencies](/blog/ai-marketing-agency) covers what to ask them.
 
-## A brief you can copy
+## How to write a brief for outsourced email marketing
 
 A vague request gets vague quotes that you can't compare. Send this to two or three people and you'll get answers that line up.
 
@@ -135,7 +135,7 @@ A vague request gets vague quotes that you can't compare. Send this to two or th
 
 The two-month trial is there for both of you. It's long enough to get past the awkward first drafts, and short enough to part as friends if it isn't working.
 
-## What to keep in your own name
+## What should you own when you outsource email marketing?
 
 People change jobs and agencies close, so it's kind to your future self to set this up properly on day one.
 
@@ -147,13 +147,13 @@ People change jobs and agencies close, so it's kind to your future self to set t
 
 One more thing about rules. In the US, the [CAN-SPAM guide](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) asks for an honest sender and subject line, a postal address and an unsubscribe link that works. Requests to leave must be honored within 10 business days. Ask your lawyer who's responsible for that when someone else presses send, and write it into the agreement.
 
-## Questions
+## FAQs about outsourcing email marketing
 
 ### How much should I pay someone to do my email marketing?
 
 Work out the hours first, then compare rates. With our example of nine hours a month, every $10 on the hourly rate adds $90 to the bill, so the scope matters as much as the rate.
 
-### Is it better to hire a freelancer or an agency for email?
+### Is it better to hire a freelancer or an agency for email marketing?
 
 A freelancer often suits one steady monthly job, and you'll talk to the person doing it. An agency helps when you need writing, design and technical work together, or cover when someone's away.
 
@@ -165,15 +165,15 @@ Ask who'll write the emails, how many edits are included, which tool they use, w
 
 It can take on much of the drafting and scheduling for simple emails. It can't replace someone with deep knowledge of store automations or a feel for your customers, so many teams use both.
 
-### Can I outsource only part of it?
+### Can I outsource only part of my email marketing?
 
 Yes, and it's often the best value. Pay a specialist once to set up your template, welcome series and domain, then write the monthly emails yourself or with an AI draft.
 
-### How long before outsourced emails feel right?
+### How long does it take to get good outsourced emails?
 
 Expect the first month to need more edits than you'd like. Save your corrections in one shared document, and by the third month there should be far fewer.
 
-## Get started
+## How do you get started with Claritia?
 
 Take the hours table above and change each number to match your month. Ten minutes with it will tell you whether you're short of skill, short of time or a little of both.
 

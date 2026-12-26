@@ -14,7 +14,7 @@ Salesforce has routing built in. Lead assignment rules can send each lead to the
 
 In this post, you'll set up lead routing in Salesforce step by step, add a simple round robin, fix the usual problems, and see when an add-on tool makes sense.
 
-## Main points
+## Key takeaways
 
 - Salesforce routes leads with lead assignment rules. Only one lead assignment rule can be active at a time, and it holds a list of entries checked in order.
 - The first entry that matches wins and assigns the lead to a user or a queue. Add a catch-all entry at the end.
@@ -30,7 +30,7 @@ Lead routing in Salesforce means giving each new lead record an owner based on r
 
 *In the leads list, the Owner Alias column shows who owns each lead, a rep or a queue such as GeneralQueue. Image: [Salesforce Trailhead](https://trailhead.salesforce.com/content/learn/modules/leads_opportunities_lightning_experience/create-and-convert-leads-lightning).*
 
-## What you need
+## What do you need for lead routing in Salesforce?
 
 - **Admin access** to Setup in your Salesforce org.
 - **Your routing rules on paper.** Who gets which lead, and who gets the rest.
@@ -38,7 +38,7 @@ Lead routing in Salesforce means giving each new lead record an owner based on r
 - **Queues**, if a team should share leads from one list.
 - **A sandbox**, if you have one, to test before you change live routing.
 
-## Step 1: Write your rules in order
+## Step 1: Write lead routing rules for Salesforce
 
 Assignment rules check each entry from the top down and stop at the first match. So the order matters as much as the rules. Write them as a short list, most specific first:
 
@@ -49,11 +49,11 @@ Assignment rules check each entry from the top down and stop at the first match.
 
 The last line is your catch-all. Without it, a lead that matches nothing won't be assigned by the rule.
 
-## Step 2: Set a default lead owner
+## Step 2: Set a default lead owner in Salesforce
 
 In Setup, open Lead Settings and pick a default lead owner. When an assignment rule can't find an owner for a web lead, Salesforce gives it to this person or queue. Pick someone who checks it every day, or a queue your team watches.
 
-## Step 3: Create queues for your teams
+## Step 3: Create lead queues in Salesforce
 
 If a team should share leads, create a queue for it in Setup under Queues. Pick Lead as the object and add the team members. A queue keeps leads in one list until someone takes them. That's handy, but it's also where leads wait, so the team needs a habit of picking them up.
 
@@ -61,7 +61,7 @@ If a team should share leads, create a queue for it in Setup under Queues. Pick 
 
 *The Queue Members section of a new queue, where you move users from Available Members into the queue. Image: [Salesforce Trailhead](https://trailhead.salesforce.com/content/learn/projects/customize-an-org-to-support-a-new-business-unit/automate-your-business-process).*
 
-## Step 4: Create the lead assignment rule
+## Step 4: Create a lead assignment rule in Salesforce
 
 1. In Setup, search for Lead Assignment Rules and click New.
 2. Name the rule and mark it active. Only one lead assignment rule can be active, so this one replaces any rule that was active before.
@@ -72,7 +72,7 @@ If a team should share leads, create a queue for it in Setup under Queues. Pick 
 
 Keep each entry to one clear idea, so you can tell later why a lead went where it did.
 
-## Step 5: Add a simple round robin
+## Step 5: Set up round robin lead assignment in Salesforce
 
 Lead assignment rules have no round robin setting. Salesforce's own help shows a workaround that uses fields on the lead:
 
@@ -82,7 +82,7 @@ Lead assignment rules have no round robin setting. Salesforce's own help shows a
 
 This shares leads evenly, but it's rigid. When a rep joins, leaves or goes on holiday, someone has to change the formula and the entries by hand.
 
-## Step 6: Make sure the rule runs
+## Step 6: Make sure a Salesforce lead assignment rule runs
 
 An active rule doesn't run on every lead by default. Check each way leads come in:
 
@@ -92,7 +92,7 @@ An active rule doesn't run on every lead by default. Check each way leads come i
 - **Flows:** A flow that creates leads may skip the rule too. Check Salesforce's help for how to apply assignment rules from a flow, and test it.
 - **Imports:** Check the assignment option in the import tool before you load a file.
 
-## Step 7: Test with real examples
+## Step 7: Test lead routing in Salesforce
 
 Create one test lead for each rule entry, plus one that should hit the catch-all. Check the owner on each, and check that the alert email arrived. Then watch new leads for a week and fix the order of any entries that clash.
 
@@ -100,7 +100,7 @@ Create one test lead for each rule entry, plus one that should hit the catch-all
 
 *The New Lead form in Salesforce, where you fill in the fields your rules check, such as Industry or Lead Source, for each test lead. Image: [Salesforce Trailhead](https://trailhead.salesforce.com/content/learn/modules/prospect-tracking-with-salesforce-leads-quick-look/track-prospects-with-salesforce-leads).*
 
-## Common problems
+## What are common problems with lead routing in Salesforce?
 
 - **The rule didn't run.** The lead came in by code, a flow or an import that skipped assignment. See Step 6.
 - **The wrong rep got the lead.** An earlier entry matched first. Move the more specific entry higher.
@@ -109,11 +109,11 @@ Create one test lead for each rule entry, plus one that should hit the catch-all
 - **A customer lands with a new rep.** Assignment rules look at the lead's own fields. They don't check whether the company is already an account someone owns.
 - **Owners flip back.** If you also sync owners with another system, such as HubSpot, the two can overwrite each other. Pick one system to own assignment.
 
-## Tools for lead routing in Salesforce
+## Which tools can you use for lead routing in Salesforce?
 
 Assignment rules cover a lot for free, but they stop at the owner field. When you need fair rotation with time off, account matching, or a meeting booked on the spot, an add-on helps. For a full comparison, see our list of the [best lead routing software](/blog/best-lead-routing-software).
 
-### Claritia
+### 1. Claritia
 
 [Claritia](/) is a forms, scheduling and follow-up app built for small B2B teams that want every lead from their website to reach the right rep and book a meeting before they leave the page.
 
@@ -133,7 +133,7 @@ A lead Salesforce already knows books with its owner first, new leads go to the 
 
 The [Salesforce integration](/integrations/salesforce) is on Business, at $79 a seat a month ($63 billed yearly). Claritia is a newer tool with a smaller app marketplace than the Salesforce-native tools, and its Zapier and Make apps aren't listed yet.
 
-### LeanData
+### 2. LeanData
 
 [LeanData](https://www.leandata.com/) is a revenue orchestration platform for B2B marketing, sales, operations, and customer success teams that want every lead and account handled by the right person.
 
@@ -141,7 +141,7 @@ It matches leads to accounts and opportunities, routes them by territory rules, 
 
 Its Standard edition covers round robin, territory and account-based routing, plus matching leads to accounts, while Advanced and Premium add contacts, accounts and any Salesforce object. Pricing is by quote, based on features, objects and the number of Salesforce users or queues, and onboarding is billed apart.
 
-### Distribution Engine
+### 3. Distribution Engine
 
 [Distribution Engine](https://www.distributionengine.com/) is a lead routing and case assignment app built inside Salesforce for revenue operations teams and Salesforce admins who want every record to reach the right rep fast, without writing code.
 
@@ -149,7 +149,7 @@ It assigns leads, cases and other records by round robin, territory, skills, wor
 
 A companion product, Booking Engine, books meetings and hands qualified leads to reps inside Salesforce. It installs from the Salesforce AppExchange, and plans start at $20 a user a month, billed yearly, with a minimum of 5 licenses and a 30-day free trial.
 
-### Chili Piper
+### 4. Chili Piper
 
 [Chili Piper](https://www.chilipiper.com/) is a meeting booking and lead routing platform for B2B revenue teams that want inbound buyers to book with the right rep right away.
 
@@ -159,7 +159,7 @@ It works with Salesforce and HubSpot, and its Growth plan adds form routing, ter
 
 Prices checked November 2026.
 
-## Questions
+## FAQs about lead routing in Salesforce
 
 ### Does Salesforce have built-in lead routing?
 
@@ -173,11 +173,11 @@ One. You can create several rules, but only one lead assignment rule is active a
 
 Not with a single setting. The common workaround is an auto-number field and a formula field that numbers leads 1, 2, 3 and so on, with one rule entry per rep. Add-on tools handle round robin with time off and weights.
 
-### Why are my Salesforce assignment rules not working?
+### Why are my Salesforce lead assignment rules not working?
 
 Most often the lead came in a way that skips the rule, such as Apex code, a flow or an import with assignment turned off. Also check that the rule you edited is the active one.
 
-### Where do leads go if no assignment rule matches?
+### Where do Salesforce leads go if no assignment rule matches?
 
 Web leads go to the default lead owner set in Lead Settings. Add a catch-all entry at the end of your rule so every lead gets an owner you chose.
 
@@ -185,7 +185,7 @@ Web leads go to the default lead owner set in Lead Settings. Add a catch-all ent
 
 Not with standard assignment rules, since they read the lead's own fields. Tools like LeanData match leads to accounts. In Claritia, a lead Salesforce already knows books with its owner on Business.
 
-## Get started
+## How do you get started with Claritia?
 
 Write your rules in order, add a catch-all, and test each way leads come in. When you need time off, owner matching or a booked meeting, add a tool on top.
 

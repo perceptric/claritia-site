@@ -16,7 +16,7 @@ The best editor is one you can come back to in six months and still find your wa
 
 Below, we compare 8 form builders by how they feel to build in, with what each costs and where it falls short.
 
-## What should you know about drag and drop form builders?
+## Key takeaways
 
 - A drag and drop form builder lets you build a form by moving fields onto a page, with no code.
 - The editors differ in what you can drag, how you set logic, and how long a big form stays easy to manage.
@@ -78,7 +78,7 @@ It works differently from a classic drag and drop builder. Claritia's AI form bu
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** and get your first form drafted from one sentence.
 
-### What are the key features of Claritia?
+### Key features
 
 - **Claritia's AI form builder:** Builds a form from a plain sentence, and adds or fixes questions when you ask.
 - **15 field types:** Including file uploads, on every plan.
@@ -86,19 +86,19 @@ It works differently from a classic drag and drop builder. Claritia's AI form bu
 - **1,000 templates and 18 styles:** Start from a real form in your field. See the [form templates](/templates).
 - **Follow-up after the form:** Each answer can start an email workflow, with waits and branches on the answers.
 
-### What are the pros of Claritia?
+### Pros
 
 - **Fast first draft:** A full form from one sentence.
 - **Logic for free:** Conditional logic and calculations are on every plan.
 - **Free teammates:** Every plan has unlimited teammates.
 
-### What are the cons of Claritia?
+### Cons
 
 - **A different way to build:** The quickest path is describing the form. If you'd rather place every field yourself, compare it with a classic builder like Jotform.
 - **Newer tool:** Its app marketplace is smaller, and its Zapier and Make apps aren't listed yet.
 - **No meeting booking:** There is no built-in booking. Use a scheduling tool next to it.
 
-### How much does Claritia cost?
+### Pricing
 
 You can try Claritia free for 30 days with no card. Plans are priced by how many emails you send, and every plan has forms, social posts and unlimited teammates.
 
@@ -118,24 +118,24 @@ Submissions can become PDFs, flow into CRMs and spreadsheets, and be managed in 
 
 [![Jotform homepage](/assets/blog/tools/jotform.webp)](https://www.jotform.com/)
 
-### What are the key features of Jotform?
+### Key features
 
 - **Drag and drop builder:** Fields, images and widgets added with a click or a drag.
 - **20,000+ templates:** One for almost every use.
 - **150+ integrations:** Listed on its features page.
 - **Embed code:** Copy and paste it into your site builder.
 
-### What are the pros of Jotform?
+### Pros
 
 - **Huge template library:** You rarely start from a blank page.
 - **Widgets for odd needs:** Many extra field types beyond the basics.
 
-### What are the cons of Jotform?
+### Cons
 
 - **Small free plan:** 5 forms and 100 submissions a month, with Jotform branding.
 - **Single user:** Plans below Enterprise are for one user.
 
-### How much does Jotform cost?
+### Pricing
 
 - **Starter:** Free, 5 forms and 100 submissions a month.
 - **Bronze:** $34 a month billed yearly, or $39 monthly. 25 forms and 1,000 submissions a month.
@@ -150,24 +150,24 @@ It also offers scheduling forms that sync with Google Calendar or Outlook, PDF g
 
 [![Fillout homepage](/assets/blog/tools/fillout.webp)](https://www.fillout.com/)
 
-### What are the key features of Fillout?
+### Key features
 
 - **Drag and drop or AI:** Pick the way you like to work.
 - **Unlimited seats:** On every plan.
 - **Logic and payments:** On the free plan.
 - **Embedding:** On every plan, free included.
 
-### What are the pros of Fillout?
+### Pros
 
 - **Big free plan:** 1,000 responses a month.
 - **Room for the team:** Everyone can build at no extra cost.
 
-### What are the cons of Fillout?
+### Cons
 
 - **Branding on lower plans:** Free forms show a Fillout badge and Starter shows light branding.
 - **Partial submissions cost more:** They're on Business.
 
-### How much does Fillout cost?
+### Pricing
 
 - **Free:** $0, 1,000 responses a month.
 - **Starter:** $15 a month billed yearly, 2,000 responses.
@@ -184,24 +184,24 @@ You build in your WordPress dashboard, and every paid plan includes unlimited fo
 
 [![WPForms homepage](/assets/blog/tools/wpforms.webp)](https://wpforms.com/)
 
-### What are the key features of WPForms?
+### Key features
 
 - **Drag and drop in WordPress:** No separate app to log in to.
 - **Conditional logic:** On every paid plan.
 - **Multi-page forms and file uploads:** From Basic.
 - **WPForms AI:** Drafts forms you can then edit.
 
-### What are the pros of WPForms?
+### Pros
 
 - **No caps on paid plans:** Unlimited forms, submissions and users.
 - **Free version:** WPForms Lite lets you try the editor.
 
-### What are the cons of WPForms?
+### Cons
 
 - **WordPress only:** It doesn't work on other site builders.
 - **Renewals cost more:** First-year prices are introductory, and renewals are at full price. The free version also takes a 3% fee on payments.
 
-### How much does WPForms cost?
+### Pricing
 
 Prices are per year, for the first year.
 
@@ -218,24 +218,24 @@ Forms support many field types, subforms, payments, and multi-level approvals, a
 
 [![Zoho Forms homepage](/assets/blog/tools/zoho-forms.webp)](https://www.zoho.com/forms/)
 
-### What are the key features of Zoho Forms?
+### Key features
 
 - **Drag and drop builder:** Drag elements onto the form and set them up.
 - **Conditional logic:** Built into the editor.
 - **High caps:** From 10,000 submissions a month.
 - **Zoho apps:** A close link with Zoho CRM.
 
-### What are the pros of Zoho Forms?
+### Pros
 
 - **Low entry price:** Basic is $10 a month billed yearly.
 - **Room to grow:** Higher plans add users and answers.
 
-### What are the cons of Zoho Forms?
+### Cons
 
 - **Small free plan:** 3 forms.
 - **Basic is one user:** You need Standard for a team.
 
-### How much does Zoho Forms cost?
+### Pricing
 
 All prices are billed yearly.
 
@@ -252,23 +252,23 @@ Separate products generate documents from the data a form collects and capture e
 
 [![Formstack homepage](/assets/blog/tools/formstack.webp)](https://www.formstack.com/)
 
-### What are the key features of Formstack?
+### Key features
 
 - **Drag and drop builder:** No code and no help from IT.
 - **Conditional logic:** Show or hide fields based on answers.
 - **Documents and signatures:** In the Suite plan.
 - **Free trial:** 14 days with no card.
 
-### What are the pros of Formstack?
+### Pros
 
 - **Built for bigger teams:** Forms, documents and signatures together, plus a Salesforce Solutions plan.
 
-### What are the cons of Formstack?
+### Cons
 
 - **No free plan:** Only a 14-day trial.
 - **Tight limits on Forms:** 1 builder user, 25 forms and 1,000 submissions per form.
 
-### How much does Formstack cost?
+### Pricing
 
 - **Forms:** $83 a month billed yearly, or $99 monthly.
 - **Suite:** $250 a month billed yearly, or $299 monthly. 3 builder users and 100 forms.
@@ -284,24 +284,24 @@ Its builder is strong at math, with repeating sections and tables that suit quot
 
 [![Cognito Forms homepage](/assets/blog/tools/cognito-forms.webp)](https://www.cognitoforms.com/)
 
-### What are the key features of Cognito Forms?
+### Key features
 
 - **Drag and drop builder:** Build forms visually.
 - **Calculations:** Prices, totals and dates.
 - **Repeating sections and tables:** For lists of items or people.
 - **Payments:** On the free plan.
 
-### What are the pros of Cognito Forms?
+### Pros
 
 - **Good at quotes:** Totals and repeating items are where it shines.
 - **Paid forms for free:** Take payments before you upgrade.
 
-### What are the cons of Cognito Forms?
+### Cons
 
 - **Small free plan:** 100 entries a month, 1 user, with Cognito Forms branding.
 - **More than a quick form needs:** The builder suits detailed forms more than short, styled ones.
 
-### How much does Cognito Forms cost?
+### Pricing
 
 - **Free:** 100 entries a month and 1 user.
 - **Pro:** $19 a month billed yearly, or $24 monthly. 2,000 entries a month.
@@ -315,23 +315,23 @@ Forms can be shared by email, link, or embed. Responses appear as live charts an
 
 [![Google Forms homepage](/assets/blog/tools/google-forms.webp)](https://www.google.com/forms/about/)
 
-### What are the key features of Google Forms?
+### Key features
 
 - **Drag to reorder:** Move questions into place.
 - **Google Sheets:** Answers go straight to a sheet.
 - **Embed HTML:** Copy the code and paste it on your site.
 - **Shared editing:** Several people can work on one form.
 
-### What are the pros of Google Forms?
+### Pros
 
 - **Free and familiar:** Anyone with a Google account can start in minutes.
 
-### What are the cons of Google Forms?
+### Cons
 
 - **Few design options:** Forms look like Google Forms.
 - **Simple logic:** Section-based branching only, and no payments or booking.
 
-### How much does Google Forms cost?
+### Pricing
 
 - **Personal:** Free with a Google account.
 - **Business:** Comes with Google Workspace. See their pricing page.

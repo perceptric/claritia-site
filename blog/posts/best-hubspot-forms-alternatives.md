@@ -18,7 +18,7 @@ A good HubSpot Forms alternative keeps your leads flowing into HubSpot and fills
 
 Below, we compare 8 form builders that work with HubSpot: how each one connects, what it costs and where it falls short.
 
-## What should you know about HubSpot Forms alternatives?
+## Key takeaways
 
 - HubSpot's free forms add contacts to your CRM, but conditional logic and multi-step forms need a paid HubSpot plan.
 - Every tool below sends answers to HubSpot, either through a native connection, an add-on, or Zapier.
@@ -76,7 +76,7 @@ Its forms send leads to HubSpot on the Growth plan, and the HubSpot connection w
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** and connect HubSpot in one click on Growth.
 
-### What are the key features of Claritia?
+### Key features
 
 - **HubSpot connection:** Each form fill becomes a HubSpot contact on Growth. See the [HubSpot integration](/integrations/hubspot).
 - **Follow-up after submit:** Each form fill can start an email workflow with waits and branches on answers.
@@ -89,19 +89,19 @@ Its forms send leads to HubSpot on the Growth plan, and the HubSpot connection w
 
 *Share a Claritia form by link, or embed it on your site with one script tag.*
 
-### What are the pros of Claritia?
+### Pros
 
 - **One step from form to follow-up:** The lead fills in the form, lands in HubSpot and gets your first email.
 - **Logic for free:** Conditional logic and calculations are on every plan.
 - **Free teammates:** Every plan has unlimited teammates.
 
-### What are the cons of Claritia?
+### Cons
 
 - **Newer tool:** Its app marketplace and community are smaller than the big names.
 - **No built-in meeting booking:** Use a scheduling tool next to it.
 - **No Zapier or Make apps yet:** They're on the way and are yet to be listed.
 
-### How much does Claritia cost?
+### Pricing
 
 You can try Claritia free for 30 days with no card. Plans are priced by how many emails you send, and every plan has forms, social posts and unlimited teammates.
 
@@ -123,24 +123,24 @@ HubSpot is one of the integrations on every plan, the free one too. The free pla
 
 [![Fillout homepage](/assets/blog/tools/fillout.webp)](https://www.fillout.com/)
 
-### What are the key features of Fillout?
+### Key features
 
 - **HubSpot on every plan:** The native connection is included on the free plan.
 - **Conditional logic:** Available on all plans.
 - **Scheduling forms:** Forms that let people pick a time, on all plans.
 - **Partial submissions:** Save answers from people who leave early, on Business.
 
-### What are the pros of Fillout?
+### Pros
 
 - **Big free plan:** 1,000 responses a month with unlimited forms and seats.
 - **HubSpot without an upgrade:** No paid plan needed to send leads to HubSpot.
 
-### What are the cons of Fillout?
+### Cons
 
 - **Free plan branding:** Free forms show a Fillout badge and have no CAPTCHA.
 - **Salesforce costs more:** Salesforce is only on the Team and Enterprise plans, if you ever move CRMs.
 
-### How much does Fillout cost?
+### Pricing
 
 - **Free:** $0, with 1,000 responses a month.
 - **Starter:** $15 a month, billed yearly.
@@ -155,25 +155,25 @@ Responses can go to tools like HubSpot, Google Sheets, and Notion, take Stripe p
 
 [![Typeform homepage](/assets/blog/tools/typeform.webp)](https://www.typeform.com/)
 
-### What are the key features of Typeform?
+### Key features
 
 - **HubSpot field mapping:** Map any question to a HubSpot property.
 - **One-question layout:** A conversational format that suits short lead forms.
 - **AI tools:** AI builds forms and asks a follow-up question when an answer is vague.
 - **Conditional logic:** Available from the Basic plan.
 
-### What are the pros of Typeform?
+### Pros
 
 - **Design control:** Forms look polished and match your brand.
 - **Flexible mapping:** Any question can fill any HubSpot property.
 - **Zapier for more:** Extra HubSpot actions through Zapier workflows.
 
-### What are the cons of Typeform?
+### Cons
 
 - **Low response cap:** The Basic plan allows 100 responses a month.
 - **Unclear plan limits:** Typeform's HubSpot page doesn't say which plans include the integration.
 
-### How much does Typeform cost?
+### Pricing
 
 - **Basic:** $28 a month, billed yearly.
 - **Plus:** $56 a month, billed yearly.
@@ -189,24 +189,24 @@ Its HubSpot integration goes past contacts. Its help pages list actions to creat
 
 [![Jotform homepage](/assets/blog/tools/jotform.webp)](https://www.jotform.com/)
 
-### What are the key features of Jotform?
+### Key features
 
 - **More HubSpot records:** Create contacts, deals, tickets, companies or custom records from a submission.
 - **Conditional logic:** Included on the free plan.
 - **AI form generator:** Free to use.
 - **Large template library:** Ready-made forms for most uses.
 
-### What are the pros of Jotform?
+### Pros
 
 - **Deals and tickets:** Good fit when a form should open a sales or support process.
 - **Logic for free:** Conditional logic on the free Starter plan.
 
-### What are the cons of Jotform?
+### Cons
 
 - **Small free plan:** 5 forms and 100 submissions a month.
 - **Single user:** Paid plans are for one user until Enterprise.
 
-### How much does Jotform cost?
+### Pricing
 
 - **Starter:** Free, with 5 forms and 100 submissions a month.
 - **Bronze:** $34 a month, billed yearly.
@@ -223,24 +223,24 @@ Its direct HubSpot integration creates or updates a contact, and its forms look 
 
 [![Paperform homepage](/assets/blog/tools/paperform.webp)](https://paperform.co/)
 
-### What are the key features of Paperform?
+### Key features
 
 - **HubSpot integration:** Creates or updates contacts directly.
 - **Page-style forms:** Mix text, images and questions on one page.
 - **Appointment field:** Book times with Google Calendar sync, on every plan.
 - **AI form creation:** On every plan.
 
-### What are the pros of Paperform?
+### Pros
 
 - **Room to explain:** Good for service businesses that need to describe the offer.
 - **Logic on all plans:** Conditional logic is included everywhere.
 
-### What are the cons of Paperform?
+### Cons
 
 - **Tiny free plan:** 30 submissions a month.
 - **Partial responses cost more:** They need Pro or higher.
 
-### How much does Paperform cost?
+### Pricing
 
 - **Pro:** $49 a month billed yearly, or $59 billed monthly.
 - **Business:** $124 a month billed yearly, or $149 billed monthly.
@@ -255,24 +255,24 @@ A HubSpot add-on comes with the Basic license, so entries stay in your WordPress
 
 [![Gravity Forms homepage](/assets/blog/tools/gravity-forms.webp)](https://www.gravityforms.com/)
 
-### What are the key features of Gravity Forms?
+### Key features
 
 - **HubSpot add-on:** Included from the Basic license.
 - **Conditional logic:** On every license.
 - **Partial Entries:** Save unfinished forms, on Elite.
 - **Salesforce:** On Elite, if you need both CRMs.
 
-### What are the pros of Gravity Forms?
+### Pros
 
 - **Your own data:** Entries stay in your WordPress database.
 - **Mature plugin:** Logic and add-ons for most WordPress needs.
 
-### What are the cons of Gravity Forms?
+### Cons
 
 - **No free version:** And no trial.
 - **WordPress only:** It doesn't work on other site builders.
 
-### How much does Gravity Forms cost?
+### Pricing
 
 - **Basic:** $59 a year for 1 site.
 - **Pro:** $159 a year for 3 sites.
@@ -286,24 +286,24 @@ Separate products generate documents from the data a form collects and capture e
 
 [![Formstack homepage](/assets/blog/tools/formstack.webp)](https://www.formstack.com/)
 
-### What are the key features of Formstack?
+### Key features
 
 - **HubSpot integration:** Listed as a featured integration.
 - **300+ integrations:** Connects to most business tools.
 - **Documents and e-signatures:** Included in the Suite plan.
 - **Free trial:** 14 days with no credit card.
 
-### What are the pros of Formstack?
+### Pros
 
 - **Built for bigger teams:** Forms, documents and signatures in one place.
 - **Salesforce options:** A separate Salesforce Solutions plan.
 
-### What are the cons of Formstack?
+### Cons
 
 - **No free plan:** Only a 14-day trial.
 - **Tight limits on Forms:** 1 builder user and 25 forms.
 
-### How much does Formstack cost?
+### Pricing
 
 - **Forms:** $83 a month, billed yearly.
 - **Suite:** $250 a month, billed yearly.
@@ -319,24 +319,24 @@ It is free, with unlimited forms and submissions within fair use, and its pricin
 
 [![Tally homepage](/assets/blog/tools/tally.webp)](https://tally.so/)
 
-### What are the key features of Tally?
+### Key features
 
 - **Unlimited forms:** Unlimited forms and submissions within fair use.
 - **Logic and calculations:** Both on the free plan.
 - **Zapier, Make and webhooks:** On the free plan.
 - **Document-style editor:** Quick to learn.
 
-### What are the pros of Tally?
+### Pros
 
 - **Free goes far:** Most features are on the free plan.
 - **Easy to use:** Type your form like a document.
 
-### What are the cons of Tally?
+### Cons
 
 - **No native HubSpot connection:** You need a Zapier or Make step in the middle.
 - **Partial submissions cost more:** They need Pro.
 
-### How much does Tally cost?
+### Pricing
 
 - **Free:** $0, unlimited within fair use.
 - **Pro:** $24 a month billed yearly, or $29 billed monthly.

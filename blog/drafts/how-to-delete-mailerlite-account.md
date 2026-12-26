@@ -13,7 +13,7 @@ There's one more thing to think about before you ask, and it catches people out.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** if you'd like your list settled somewhere new before the 25 days begin.
 
-## Main points
+## Key takeaways
 
 - There are three ways out: go down to the free plan, delete the account, or stop signing in. They end very differently.
 - Export each kind of subscriber as its own file. MailerLite lets you show active, unsubscribed, bounced and other people separately, so the sorting is done for you.
@@ -21,7 +21,7 @@ There's one more thing to think about before you ask, and it catches people out.
 - After the 25 days, the account can't be reopened. You'd need to start a new one.
 - An account nobody touches for three years may be deleted by MailerLite itself, after a warning.
 
-## Three ways to leave
+## Should you downgrade or delete your MailerLite account?
 
 [![MailerLite's home page](/assets/blog/tools/mailerlite.webp)](https://www.mailerlite.com/)
 
@@ -33,13 +33,13 @@ There's one more thing to think about before you ask, and it catches people out.
 
 If you're on a paid plan and choose to drift, cancel the plan at least. Otherwise you'll be paying for something you no longer open. MailerLite keeps the cancel option under **Billing and Plan**.
 
-### What the free plan can hold
+### What does the MailerLite free plan include?
 
 The free plan covers 250 active subscribers, 2,500 emails a month, three automations, three forms, one landing page and one website. Go over the 250 and MailerLite pauses your campaigns, your automations and new imports. The subscribers themselves stay put.
 
 For an account you're keeping only as an archive, that pause may not bother you at all. You can still look up what you sent last spring. If you wanted to keep emailing 900 people for nothing, though, free won't do it.
 
-## Make a list of what's still switched on
+## What should you check before you delete a MailerLite account?
 
 Take a yoga teacher with 900 subscribers. She thinks of MailerLite as "the newsletter thing". When she looks properly, it also runs her class timetable page, a waiting list form for the spring retreat, and a three-email series for beginners.
 
@@ -53,7 +53,7 @@ Spend ten minutes looking for the same in your account:
 
 That list is your real to-do list. The export below is the easy part.
 
-## Save your list, one kind of person at a time
+## How to export subscribers from MailerLite
 
 [MailerLite's export guide](https://www.mailerlite.com/help/how-to-export-subscribers) says only an account administrator can do this. If you can't see the option, that's probably why. People on the older version, called Legacy or Classic, have their own help pages inside the account.
 
@@ -75,13 +75,13 @@ Then repeat it for the other kinds. You'll finish with up to five files, and eac
 
 Add up the rows in all five and compare the total with the number of subscribers MailerLite shows for everyone. When they match, you're safe to carry on.
 
-### A bonus file: your warmest readers
+### How to export your most active MailerLite subscribers
 
 This one is optional and worth the effort. Open **Campaigns**, go to **Sent**, and pick **View report** on a recent email. Under **Subscriber activity** you can choose the people who opened or clicked and export them.
 
 Do that for your last three emails, and you have a list of your keenest readers. They're the right people to email first from a new address, since inboxes warm to a sender whose first messages get opened.
 
-## The 25-day calendar
+## When should you delete a MailerLite account?
 
 There's no rush here, and the wait works in your favor. This is one way to use it, spread over about six weeks.
 
@@ -97,7 +97,7 @@ There's no rush here, and the wait works in your favor. This is one way to use i
 
 Some businesses need to keep records of who agreed to email and when. Your export has part of that, so ask an accountant or a lawyer how long to hold on to it.
 
-## Asking for the deletion
+## How to delete a MailerLite account
 
 We could read MailerLite's rules on closing accounts, though we couldn't read its click-by-click page, so we won't guess at button names. Start from [the closing article](https://www.mailerlite.com/help/account-closure-what-happens-to-inactive-accounts), which links to a short guide called "How to delete my account". It's written for the screen you'll have in front of you.
 
@@ -110,7 +110,7 @@ Before the last click, check these four things:
 
 If you regret it the next morning, contact MailerLite without waiting. The window is generous, and it does close.
 
-## Should you leave at all?
+## Should you switch from MailerLite to another tool?
 
 On price alone, a small list has little reason to go. MailerLite's Comfort plan is $19 a month for 1,000 subscribers and $49 for 5,000, [billed monthly](https://www.mailerlite.com/pricing) and read on December 22, 2026. Claritia is $49 a month up to 2,500 people and $59 at 5,000, at four emails a month to everyone. Our prices come out lower from about 10,000 people.
 
@@ -122,7 +122,7 @@ What you'd give up is a home for your website and your online shop, since Clarit
 
 *One campaign on Claritia's calendar. The restaurant and its menu are sample data.*
 
-## Questions
+## FAQs about deleting a MailerLite account
 
 ### Can I get my MailerLite account back after deleting it?
 
@@ -132,23 +132,23 @@ During the 25 days there's still a chance, so get in touch quickly. After that i
 
 It can, once three years have gone by without activity. You'd get email reminders and 60 days to export your data or sign in again.
 
-### I got an email saying my account will close, but I use MailerLite every week. Why?
+### Why does MailerLite say my account will close when I still use it?
 
 It's most likely about a second, forgotten account. Compare the account name in the message with the one you use, and reply to the email if you're unsure.
 
-### Do unsubscribed people count toward my plan?
+### Do unsubscribed people count toward my MailerLite plan?
 
 They don't, and neither do bounced addresses. Deleting them to save money isn't necessary, and keeping them means you know who asked to leave.
 
-### Can I delete only my list and keep the account?
+### Can I delete only my MailerLite list and keep the account?
 
 You can remove subscribers and keep the account open. Export first, because a removed subscriber takes their history along.
 
-### What happens to my landing pages?
+### What happens to my landing pages when I delete MailerLite?
 
 Published pages are deleted along with the account. Rebuild the ones people still visit, and change the links that lead to them, before you ask for the deletion.
 
-## Get started
+## How do you get started with Claritia?
 
 Open your Subscribers page and switch the menu from "All" to "Unsubscribed". Export that list today. It's the smallest file you'll make and the one you'd miss the most.
 

@@ -12,7 +12,7 @@ Many teams end up with both, and that's a sensible place to land. Below you'll f
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to rebuild one customer form in your own colors, with a reply that goes out on its own.
 
-## Main points
+## Key takeaways
 
 - Leave staff surveys, quizzes and team polls in Microsoft Forms. You'd gain little by moving them.
 - Move the forms strangers see: quote requests, event sign-ups, applications and contact forms.
@@ -20,7 +20,7 @@ Many teams end up with both, and that's a sensible place to land. Below you'll f
 - For forms with your logo and no one else's, a team of four would pay from $24 a month (Tally Pro, billed yearly).
 - Microsoft's own next step is Dynamics 365 Customer Voice, which it suggests for more branding and question types.
 
-## First, sort the forms you already have
+## When should you use a Microsoft Forms alternative?
 
 Open your list of forms and ask one question about each: does the person filling it in work here? Here's how that tends to come out.
 
@@ -37,7 +37,7 @@ Open your list of forms and ask one question about each: does the person filling
 
 If everything lands in the first half, you're done, and you've saved yourself a subscription.
 
-## What Microsoft Forms does well, and where it stops
+## What are the limits of Microsoft Forms?
 
 The limits are generous. [Microsoft's help page](https://support.microsoft.com/en-us/forms/form-question-response-and-character-limits-in-microsoft-forms) gives each person up to 400 forms with 200 questions in each, plus another 400 forms shared with a team. How many answers you can collect depends on your account.
 
@@ -53,7 +53,7 @@ For more advanced branding, question types and analysis, that same page points y
 
 [![Microsoft Forms' home page for surveys, polls and quizzes](/assets/blog/tools/microsoft-forms.webp)](https://www.microsoft.com/en-us/microsoft-365/online-surveys-polls-quizzes)
 
-## What a branded form costs a team of four
+## How much do Microsoft Forms alternatives cost for four users?
 
 Picture a landscaping firm where four people in the office share the forms. They want their own logo on top and nobody else's at the bottom. This is the lowest plan at each tool that covers both the people and the branding.
 
@@ -75,7 +75,7 @@ Tally is the least expensive way to get there. Claritia's price also covers emai
 
 We read every tool's own pricing and feature pages to put this together. One of the eight is ours, and its gaps are listed along with the rest.
 
-## If you want to write back to people outside
+## Which Microsoft Forms alternative is best for follow-up emails?
 
 ### 1. Claritia
 
@@ -91,7 +91,7 @@ It also gets along with the Microsoft tools your office lives in. New answers ca
 - **Price:** $49 a month, or $39 billed yearly, with as many teammates as you like. The trial lasts 30 days.
 - **What to know:** there's no import from Microsoft Forms, so you'd describe the form and let Claritia rebuild it. There's no free plan afterward, and it's more than you need for staff surveys.
 
-## If you want it to look like you
+## Which Microsoft Forms alternatives are best for design?
 
 ### 2. Tally
 
@@ -123,7 +123,7 @@ Choose [Paperform](https://paperform.com/) when a form needs to do some explaini
 - **Price:** [Plus](https://www.typeform.com/pricing) is $79 a month, or $56 billed yearly, for 1,000 responses and three people.
 - **What to know:** at 100% of your monthly responses, your forms go private until the next month or an upgrade. After Microsoft's limits, that may take some getting used to.
 
-## If you want forms that adapt, add up or take payment
+## Which Microsoft Forms alternatives are best for logic and payments?
 
 ### 5. Fillout
 
@@ -145,7 +145,7 @@ If your form is one stop in a longer process, look at [Cognito Forms](https://ww
 - **Price:** [Pro](https://www.cognitoforms.com/pricing) is $24 a month ($19 billed yearly) for one user. Team is $62 ($49) for five.
 - **What to know:** approvals wait until Team, so skip Pro if that's what you came for.
 
-## If it's really a survey
+## Which Microsoft Forms alternatives are best for surveys?
 
 ### 7. Dynamics 365 Customer Voice
 
@@ -165,7 +165,7 @@ This is the one Microsoft recommends when its free tool runs out. It used to be 
 - **Price:** [Team Advantage](https://www.surveymonkey.com/pricing/) is $30 for each person a month, billed yearly, with at least three people. That makes $90 a month the smallest team bill.
 - **What to know:** CRM connections are listed under Enterprise only.
 
-## How to move one form without losing your place
+## How to move a form from Microsoft Forms to another tool
 
 There's no button that carries a Microsoft form across to these tools, as far as we could find. Luckily most forms are shorter than we remember, and rebuilding one is a good moment to drop questions nobody reads.
 
@@ -178,7 +178,7 @@ Here's a description you can copy and change:
 
 > A quote request form for a landscaping company. Ask for name, email, postcode and type of job (new garden, regular care, tree work). If they pick tree work, ask how tall the tree is and for a photo. If they pick regular care, ask how often. End by saying we'll reply within one working day.
 
-## Questions
+## FAQs about Microsoft Forms alternatives
 
 ### Is Microsoft Forms free?
 
@@ -192,19 +192,19 @@ The page we read doesn't say, so try it in your account. If replying to customer
 
 Fillout, if several people will build forms, because seats are free. Tally, if you expect a lot of answers.
 
-### Can I still get answers in Excel?
+### Can I export answers to Excel from a Microsoft Forms alternative?
 
 In most cases, through a CSV file, which Excel opens. Fillout exports one on its free plan, and Claritia does on every plan. From Growth, Claritia can also add each answer to an Excel Online workbook as it arrives.
 
-### Is Google Forms a better choice than Microsoft Forms?
+### Is Google Forms better than Microsoft Forms?
 
 They're close cousins. If your office runs on Microsoft 365, moving to Google's version probably won't fix a branding or follow-up problem. Our [Google Forms alternatives](/blog/best-google-forms-alternatives) guide covers tools that go further than both.
 
-### Will my customers notice the difference?
+### Will customers notice if I replace Microsoft Forms?
 
 They'll probably notice the reply more than the design. Someone who asks for a quote and hears back the same evening remembers it.
 
-## Get started
+## How do you get started with Claritia?
 
 Pick the form your customers see most, copy the description above, and rebuild that one. Leave everything else in Microsoft Forms for now, since it's doing its job.
 

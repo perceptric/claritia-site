@@ -1,5 +1,5 @@
 ---
-title: Marketing Automation for Ecommerce: 8 Flows That Pay Off (2027)
+title: Marketing Automation for Ecommerce: 8 Flows to Set Up (2027)
 description: Eight marketing automation flows for ecommerce with the waits, forks and stop rules for each, plus which ones need Klaviyo or Omnisend and what they cost.
 category: Workflows
 kind: workflow
@@ -12,7 +12,7 @@ That split is the most useful thing to know before you pay for anything. Below y
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to have your first order flow drafted this week, ready for your Shopify store.
 
-## Main points
+## Key takeaways
 
 - Flows built on sign-ups, checkouts and orders work with most tools. In Claritia the checkout and order flows need a Shopify store.
 - For "looked at a product and left" or automatic back-in-stock alerts, choose Klaviyo.
@@ -20,7 +20,7 @@ That split is the most useful thing to know before you pay for anything. Below y
 - Take your waits from your own order dates. Ten past customers are enough for a first guess.
 - Shopify's built-in tool can handle several of these for very little money, so check it before you shop around.
 
-## The 8 flows and what each one has to see
+## What are the 8 best marketing automation flows for ecommerce?
 
 A **flow** is a short set of automatic messages with a starting point, some waiting and an end. What decides whether you can run one is the middle column here.
 
@@ -39,7 +39,7 @@ Klaviyo's help pages explain how it [tracks the products people view](https://he
 
 Our example store is Fernlea Tea, an imaginary shop that sells loose-leaf tea on Shopify to about 5,000 people. Tea suits this well, because it runs out.
 
-## Before the first order: flows 1 to 3
+## Which ecommerce flows should you send before the first order?
 
 | Flow | Waits | The fork | It ends when |
 |---|---|---|---|
@@ -57,7 +57,7 @@ That story has another idea worth borrowing. When someone is in the welcome flow
 
 In Claritia, the checkout flow begins once a Shopify checkout has sat unfinished for an hour. The shopper has to have typed an email address by then. If you also use Shopify's own free reminder, keep only one of the two switched on.
 
-## After the first order: flows 4 to 6
+## Which ecommerce flows should you send after the first order?
 
 | Flow | Waits | The fork | It ends when |
 |---|---|---|---|
@@ -77,7 +77,7 @@ Someone with a broken jar shouldn't be asked for five stars. Most email tools ca
 
 *The first-order flow and two follow-ups, set out in Claritia. Northwind Coffee is a sample brand.*
 
-### Work out your reorder wait from ten customers
+### When should you send a reorder email?
 
 You don't need a data team for this one. Pick ten people who've ordered at least twice, and count the days between their first and second order. Here are Fernlea's, from shortest to longest:
 
@@ -89,7 +89,7 @@ Use the middle value here. The average is about 46 days, because one slow drinke
 
 If you sell things that last very different lengths of time, do this for each kind. That's also the point where one wait for everybody stops working, and a tool like Klaviyo starts to earn its price.
 
-## When people drift: flows 7 and 8
+## Which ecommerce flows bring customers back?
 
 | Flow | Waits | The fork | It ends when |
 |---|---|---|---|
@@ -104,7 +104,7 @@ Without a tool that sees your stock, you can still do a manual version. Put a [b
 
 In Claritia you describe that group in a sentence, such as "ordered twice or more, nothing in 82 days," and new people join it on their own.
 
-## Set up in this order
+## Which ecommerce flows should you set up first?
 
 Building all eight at once is a lot, and it makes mistakes hard to trace. A calmer order for most stores looks like this:
 
@@ -117,7 +117,7 @@ Building all eight at once is a lot, and it makes mistakes hard to trace. A calm
 
 For the words inside each email, our guide to [ecommerce email marketing](/blog/email-marketing-for-ecommerce) has seven of them written out.
 
-## Test the whole thing with one purchase
+## How to test ecommerce marketing automation
 
 Use an address your store has never seen, and buy something small. You can refund it afterward.
 
@@ -132,7 +132,7 @@ Use an address your store has never seen, and buy something small. You can refun
 
 Steps 3 and 5 are where problems tend to show up. If you only have ten minutes, do those two.
 
-## What goes wrong, and how you'd notice
+## What are common problems with ecommerce marketing automation?
 
 - **Two tools send the same reminder.** Shopify's email and your new one both go out. You'd spot it in step 2.
 - **The review request beats the parcel.** A slow week at the post office is enough. Add three days to flow 5 in December and take them off again in January.
@@ -140,7 +140,7 @@ Steps 3 and 5 are where problems tend to show up. If you only have ten minutes, 
 - **A flow links to something you no longer sell.** Check every link twice a year, on the same day you change your clocks.
 - **Refunds count as orders.** Someone who sent everything back gets a cheerful reorder note. Ask your tool how it treats refunded orders, because they vary.
 
-## What would it cost for 5,000 people?
+## How much does marketing automation for ecommerce cost?
 
 Say Fernlea sends three newsletters a month. Its flows add the following, with made-up but realistic numbers.
 
@@ -171,7 +171,7 @@ If you run Shopify and money is tight, begin with Shopify's own tool. If flows b
 
 Then the same tool writes the launch email, the Instagram posts and the page for your spring blend. Texts work through your own Twilio account.
 
-## Questions
+## FAQs about marketing automation for ecommerce
 
 ### What is marketing automation for ecommerce?
 
@@ -189,15 +189,15 @@ No. It has no trigger for people who only viewed a product. Klaviyo does, so cho
 
 You can put its forms on many kinds of websites, so flow 1 works. The checkout and order triggers are for Shopify. Omnisend links to WooCommerce, BigCommerce and Wix.
 
-### How many flows should a small store have?
+### How many ecommerce flows should a small store have?
 
 Three good ones will do more for you than eight half-finished ones. Checkout, first order and after delivery make a strong set for the first few months.
 
-### Do flows replace newsletters?
+### Do ecommerce flows replace newsletters?
 
 They sit beside them. Flows answer something a person did, while a newsletter shares your news. People in the middle of a checkout flow can skip that week's newsletter.
 
-## Get started
+## How do you get started with Claritia?
 
 Find ten customers who've ordered twice, write down the days between their orders and circle the middle of the list. That one number sets the wait for flow 6 and flow 8, and it takes about fifteen minutes.
 

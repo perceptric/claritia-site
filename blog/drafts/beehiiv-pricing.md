@@ -1,5 +1,5 @@
 ---
-title: beehiiv Pricing 2027: Plans, Limits and What You Pay
+title: beehiiv Pricing 2027: Plans, Limits and Costs
 description: beehiiv is free up to 2,500 subscribers with unlimited sends. See Lite and Pro at every size, and how many paying readers it takes to cover the bill.
 category: Email
 kind: price
@@ -15,7 +15,7 @@ So you can run a real newsletter for nothing, for quite a while. The bill arrive
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** if your newsletter supports a business and you need posts and forms to go with it.
 
-## Main points
+## Key takeaways
 
 - [beehiiv](https://www.beehiiv.com/pricing) prices by subscribers. Every plan has unlimited sends, including Free.
 - Free has no automations, A/B tests or paid subscriptions. Those start on Lite.
@@ -25,7 +25,7 @@ So you can run a real newsletter for nothing, for quite a while. The bill arrive
 
 We read these prices on beehiiv's site on December 22, 2026. They're in US dollars.
 
-## What does beehiiv cost at your size?
+## How much does beehiiv cost?
 
 | Subscribers | Free | Lite, monthly | Lite, yearly | Pro, monthly | Pro, yearly |
 |---|---|---|---|---|---|
@@ -41,7 +41,7 @@ We read these prices on beehiiv's site on December 22, 2026. They're in US dolla
 
 [![beehiiv's homepage, a platform for newsletters](/assets/blog/tools/beehiiv.webp)](https://www.beehiiv.com/)
 
-## What happens at subscriber 2,501?
+## How much does beehiiv cost after 2,500 subscribers?
 
 You go from $0 to a paid plan. The next size we read is 5,000 subscribers, at $109 a month on Lite. There may be a smaller size in between on beehiiv's slider, so check it, but it's wise to set aside about $100 a month from that point.
 
@@ -53,7 +53,7 @@ That can feel sudden after a free start. A few things make it gentler:
 
 beehiiv's page has a question about how it counts subscribers, but we couldn't read its answer. It's a good one to ask support, especially if lots of people have unsubscribed over the years.
 
-## How many paying readers cover the bill?
+## How many paid subscribers do you need to cover the cost of beehiiv?
 
 Because beehiiv keeps 0% of what readers pay you, this sum is easy to do. Card processing fees still apply, so treat these as the minimum.
 
@@ -69,7 +69,7 @@ The share shrinks as you grow, which is the good news in this table. Imagine you
 
 Ads can help too. beehiiv's plan cards show an average of $39 a month from ads, so it's better to see that as a contribution to the bill than the whole of it.
 
-## Free, Lite or Pro?
+## What do the beehiiv Free, Lite and Pro plans include?
 
 | | Free | Lite | Pro |
 |---|---|---|---|
@@ -87,7 +87,7 @@ Ads can help too. beehiiv's plan cards show an average of $39 a month from ads, 
 
 **Pro** costs $90 more than Lite at 5,000 subscribers. beehiiv's branding goes away, and you get content that changes by reader, webinars and round-the-clock priority help. If you run several newsletters or have an editor, a designer and a salesperson, the ten logins may decide it for you.
 
-## Is unlimited sending worth it for you?
+## Is unlimited sending on beehiiv worth it?
 
 This is where beehiiv's pricing shines or doesn't, depending on how often you write. We took a list of 10,000 and changed only the number of issues a month. beehiiv Lite stays at $139. [Claritia](/pricing) charges by the email, so its price moves.
 
@@ -107,12 +107,23 @@ The two meet at 13 issues, or about three a week. If you publish every weekday, 
 
 ## How to pay less for beehiiv
 
-1. **Stay on Free as long as it does the job.** With unlimited sends up to 2,500 readers, it's one of the most generous starting points there is.
-2. **Pay yearly after your first paid month or two.** At 5,000 subscribers on Lite you'd save $168 over the year. By then you'll know the newsletter is sticking.
-3. **Keep Lite if the branding doesn't bother your readers.** Going to Pro for the logo alone is $90 a month at 5,000 subscribers.
-4. **Bring more than one newsletter under the same roof.** Lite allows three publications. If you're paying for two accounts, ask beehiiv how the subscribers would be counted together.
+### 1. Stay on the Free plan as long as you can
 
-## Newsletter as the product, or as the marketing?
+With unlimited sends up to 2,500 readers, it's one of the most generous starting points there is.
+
+### 2. Pay yearly after your first paid month or two
+
+At 5,000 subscribers on Lite you'd save $168 over the year. By then you'll know the newsletter is sticking.
+
+### 3. Keep Lite if the branding doesn't bother your readers
+
+Going to Pro for the logo alone is $90 a month at 5,000 subscribers.
+
+### 4. Put several newsletters in one account
+
+Lite allows three publications. If you're paying for two accounts, ask beehiiv how the subscribers would be counted together.
+
+## Which should you choose, beehiiv or Claritia?
 
 That's the question we'd ask before choosing. If the newsletter *is* your business, beehiiv gives you a website, a recommendation network, paid tiers and an ad network in one place. We'd pick it over our own tool for that, happily.
 
@@ -126,9 +137,9 @@ Claritia covers that side. You tell it what's coming up, and it drafts the email
 
 If you've already built up a list and decide the second description fits you better, [moving from beehiiv to Claritia](/blog/move-from-beehiiv-to-claritia) walks you through it. beehiiv lets you export your subscribers and posts on every plan, which is considerate of them.
 
-## Questions
+## FAQs about beehiiv pricing
 
-### Is beehiiv really free?
+### Is beehiiv free?
 
 Yes, up to 2,500 subscribers, with unlimited sends, landing pages and the recommendation network. You get one login and one publication.
 
@@ -152,7 +163,7 @@ There is one, and it doesn't ask for a card. The pricing page didn't show us how
 
 Under 2,500 subscribers, beehiiv's free plan beats any paid one. At 10,000, Lite is $139 and Mailchimp Standard is $135, so they're nearly even and the choice comes down to what you're making. We compare them fully in [beehiiv vs Mailchimp](/blog/beehiiv-vs-mailchimp).
 
-## Get started
+## How do you get started with Claritia?
 
 Write down how many issues you'll send in a normal month and how many readers you expect by the end of the year. If you're under 2,500, open a free account and start writing this week. Nothing about pricing needs to hold you back.
 

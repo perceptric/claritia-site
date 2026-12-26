@@ -1,5 +1,5 @@
 ---
-title: Typeform vs Tally: Is Free Good Enough? (2027)
+title: Typeform vs Tally: Pricing, Features and Limits (2027)
 description: Tally gives you unlimited answers for free. Typeform charges from $28 a month for a more polished feel. Work out if the look will pay for itself.
 category: Forms
 kind: versus
@@ -13,7 +13,7 @@ Typeform's one-question-at-a-time style is that reason for some people. It feels
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to add friendly follow-up emails to the forms you already have.
 
-## Main points
+## Key takeaways
 
 - **Tally** is free for as many answers as fair use allows. Pro is $29 a month billed monthly, or $24 a month billed yearly.
 - **Typeform** has a free plan with 10 answers a month. Paid plans start at $39 a month billed monthly, or $28 billed yearly.
@@ -21,7 +21,7 @@ Typeform's one-question-at-a-time style is that reason for some people. It feels
 - If one more finished form each month is worth more than that to you, Typeform can pay for itself.
 - Need your data stored in Europe? Tally is hosted in the EU. Typeform offers that choice on Enterprise.
 
-## The price gap, with both kinds of billing
+## Which is cheaper, Typeform or Tally?
 
 Tally's price is quoted in two ways around the web, and we've been guilty of using the shorter version ourselves. So here it is with the billing spelled out.
 
@@ -51,7 +51,7 @@ The gap grows with your answers, because Typeform charges by volume and Tally ch
 
 Reaching the limit feels different as well. Typeform makes your forms private at 100% until the next month or an upgrade. You can add responses, up to 750 on Basic and 2,500 on Plus. Tally asks you to stay within its fair use guidelines and doesn't print a number on its pricing page, so if you expect tens of thousands of answers, send them a note first.
 
-## Is the look worth it? Do this sum
+## Is Typeform worth the extra cost over Tally?
 
 Typeform's home page says its forms double the completion rate of traditional ones. That's the company's own claim, and your visitors may behave differently. Luckily, you don't need to double anything to come out ahead.
 
@@ -71,13 +71,13 @@ The webinar host could go either way. Nine more sign-ups is very possible with 4
 
 The club should stay with Tally and spend the money on snacks.
 
-### Test it on your own visitors
+### How to test Typeform and Tally with your visitors
 
 If your sum lands in the middle, let your audience decide. Build the same five questions in both tools. Then send link A to half of your email list and link B to the other half, on the same morning, and count the finished forms after a week.
 
 You'd need a month of Typeform for this, because 10 free answers won't be enough. Basic at $39 on monthly billing covers 100. Tally's side costs nothing. It's a small price for an answer that's about your readers and nobody else's.
 
-## How they feel to build and fill in
+## Which is easier to use, Typeform or Tally?
 
 **Typeform** puts one question on the screen and moves on when you answer. It's lovely on a phone, and it suits short forms with a bit of personality. Longer ones can drag, since people can't glance ahead.
 
@@ -89,7 +89,7 @@ You'd need a month of Typeform for this, because 10 free answers won't be enough
 
 You can get some of the Typeform feeling for free, too. Tally lets you split a form into pages and jump between them with logic, so you could put a single question on each page. It won't have the same polish, but it does keep people focused.
 
-## What's missing from Tally's free plan?
+## What does the Tally free plan not include?
 
 Less than you'd expect. You get logic, calculations, signatures, Stripe payments without a Tally fee, a custom thank-you page and links to Google Sheets, Notion, Airtable, Zapier and Make.
 
@@ -109,7 +109,7 @@ About those emails: Typeform's plan table also has a row for follow-ups to respo
 
 Tally Pro looks very good in the middle of that table. For $29 on monthly billing you get drop-off reports, unlimited teammates and partial answers. On Typeform you'd need Business at $129 to see where people drop off.
 
-## Where Typeform is ahead
+## What does Typeform do better than Tally?
 
 It wouldn't be fair to stop there, because Typeform does several things Tally doesn't list.
 
@@ -120,7 +120,7 @@ It wouldn't be fair to stop there, because Typeform does several things Tally do
 
 If a sales team is waiting for your leads, that first point may matter more than the price.
 
-## Our pick for different readers
+## Which should you choose, Typeform or Tally?
 
 - **A side project, club or school group:** Tally Free.
 - **A small business with a few hundred inquiries a month:** Tally Pro, unless your sum says otherwise.
@@ -128,7 +128,7 @@ If a sales team is waiting for your leads, that first point may matter more than
 - **A company in Europe that wants its form data kept there:** Tally.
 - **A sales team that lives in HubSpot:** Typeform, or a tool made for follow-up.
 
-## When the form isn't the real problem
+## Is Claritia an alternative to Typeform and Tally?
 
 Sometimes people switch form tools because leads go cold, and the new form doesn't fix it. If your answers sit in an inbox until Thursday, a prettier question won't help much. A quick reply would.
 
@@ -142,13 +142,13 @@ Or build the form in Claritia. It can show one question at a time on a phone, wi
 
 It costs $49 a month, or $39 billed yearly, for 2,000 form answers and 10,000 emails, and there's no lasting free plan. So it makes no sense as a cheaper Tally. It makes sense when it also replaces your email tool. Our [Typeform comparison page](/compare/typeform) shows the differences side by side.
 
-## Questions
+## FAQs about Typeform vs Tally
 
-### Is Tally really free?
+### Is Tally free?
 
 Yes. Forms and answers are unlimited on the free plan, within its fair use guidelines. Tally makes its money from people who want extras such as removing its branding.
 
-### How much is Tally Pro?
+### How much does Tally Pro cost?
 
 It's $29 a month if you pay monthly, and $24 a month if you pay for a year. Our [Tally pricing guide](/blog/tally-pricing) goes through each plan.
 
@@ -156,7 +156,7 @@ It's $29 a month if you pay monthly, and $24 a month if you pay for a year. Our 
 
 It's cleaner and plainer. You can change the design on Pro, and add your own CSS if you know how. Typeform has more personality without any work from you.
 
-### Can I move from Typeform to Tally?
+### Can you switch from Typeform to Tally?
 
 You'd rebuild your questions, and for a short form that takes less than an hour. Download your old answers from Typeform first. It keeps your forms and responses if you cancel, but it's comforting to have your own copy.
 
@@ -164,11 +164,11 @@ You'd rebuild your questions, and for a short form that takes less than an hour.
 
 The plans with public prices all have a monthly number. Business and Growth Flow can go up to 50,000 responses, and Enterprise is set up with their sales team.
 
-### What if neither one fits?
+### What are the best alternatives to Typeform and Tally?
 
 Have a look at our [Tally alternatives](/blog/best-tally-alternatives). Several of them sit between these two on price.
 
-## Get started
+## How do you get started with Claritia?
 
 Do the sum with your own numbers. If you'd need more than ten extra answers a month to cover the gap, make your form in Tally this afternoon and don't look back.
 

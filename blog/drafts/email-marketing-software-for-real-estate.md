@@ -12,7 +12,7 @@ Real estate email has two quirks that most software lists skip. Your list is slo
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to turn your next open house into a sign-in form, a page and the emails that follow.
 
-## Main points
+## Key takeaways
 
 - First decide if you need a CRM (a place to track each lead and deal) or an email tool for your whole list. Two of our seven are CRMs.
 - For 2,000 people and one agent, prices run from $18 a month on Brevo Standard to $97 on HighLevel.
@@ -20,7 +20,7 @@ Real estate email has two quirks that most software lists skip. Your list is slo
 - With a slow list, paying per email can work out well. One email a month to 5,000 people costs $49 on Claritia and $100 on Mailchimp Standard.
 - Ask one extra question at the door: "Are you thinking of buying, selling or neither?" It splits your two lists for you.
 
-## What would it cost you?
+## How much does email marketing software for real estate cost?
 
 We've priced a solo agent and a five-person team, each with 2,000 people who get two emails a month. The numbers come from the companies' own pages, as they stood on December 22, 2026.
 
@@ -38,13 +38,13 @@ Everything is billed monthly unless it says otherwise. Follow Up Boss starts at 
 
 A note on fairness: we make Claritia. We haven't used the other six in a real estate office, so treat this as careful reading of their public pages and use the free trials to judge how each one feels.
 
-### Follow Up Boss gets cheaper per person as you grow
+### How much does Follow Up Boss cost for a team?
 
 If you're leaning that way, there's a sum worth doing first. Grow is $58 for each user and Pro is $416 for up to ten. Seven people on Grow cost $406, and eight cost $464, so Pro is the better deal from the eighth person.
 
 Calling changes that. It adds $33 a user on Grow and it's included in Pro. With calling, five people on Grow would be $455, so a team of five is already better off on Pro. These are all yearly-billing prices.
 
-## If you need to track every lead
+## Which real estate email marketing software is best for tracking leads?
 
 ### 1. Follow Up Boss
 
@@ -64,7 +64,7 @@ Calling changes that. It adds $33 a user on Grow and it's included in Pro. With 
 
 **You may still want** someone to set it up. It's a big system, so give yourself a few unhurried weeks to learn it. You also pay a little for each email and text on top of the plan, and for most of the AI, so ask what your own volume would come to.
 
-## If you need to reach the whole list
+## Which email marketing software is best for a whole real estate list?
 
 ### 3. Claritia
 
@@ -120,7 +120,7 @@ An agent with thousands of old contacts and one newsletter a month is a good mat
 
 **You may still want** to clean up often. Real estate lists collect people who moved away years ago, and Mailchimp counts everyone who hasn't been archived.
 
-## Why a slow list changes the math
+## How much does it cost to email a real estate list once a month?
 
 A shop might email someone fifty times before Christmas. You might write twelve times a year to a person who'll need you once. So here's a different way to compare: what it costs to stay in touch with 5,000 people for a year, sending one good email a month.
 
@@ -138,7 +138,7 @@ note: Twelve monthly payments, from prices read on December 22, 2026. Claritia a
 
 On Claritia, the same $49 would stretch to 10,000 people at this pace, or let you write to 5,000 people twice. On Brevo you'd move to a higher volume. If you send every week, the order shifts again, and Flodesk's flat price starts to look very good.
 
-## An open house form that sorts your two lists
+## What should an open house sign-in form ask?
 
 Put it on a tablet by the door and print a QR code for people who'd rather use their own phone. Keep it to five questions, because there's usually someone waiting behind them.
 
@@ -154,7 +154,7 @@ Offer something for their trouble. "I'll email you the floor plan tonight" works
 
 Add the property's address to each form as a hidden answer. In a year you'll have forgotten which house you met them in, and that detail makes a check-in feel personal.
 
-## Two paths, with the first email of each
+## What emails should you send after an open house?
 
 **Buyers** hear from you that evening, then two days later with one or two similar homes, then once a month. If they said "soon," call them too.
 
@@ -192,7 +192,7 @@ The names and numbers are ours, to show the shape. Before you share sale details
 
 If you'd like longer sequences, our guides to [email marketing for real estate](/blog/email-marketing-for-real-estate) and [real estate automation](/blog/marketing-automation-for-real-estate) go month by month.
 
-## Fair housing applies to email too
+## Does the Fair Housing Act apply to real estate emails?
 
 It's easy to write "perfect for a young family" without a second thought. Under the Fair Housing Act, an ad can't show a preference based on a protected trait, and that covers small phrases too. [The federal rule on housing ads](https://www.law.cornell.edu/cfr/text/24/100.75) is worth ten minutes of your time.
 
@@ -200,13 +200,13 @@ Two habits help. Describe the home and never the buyer, so "three bedrooms and a
 
 You also need a postal address and a working way to unsubscribe in every marketing email. The FTC's [CAN-SPAM guide](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) covers the basics.
 
-## Questions
+## FAQs about email marketing software for real estate
 
 ### What is the best email marketing software for real estate agents?
 
 For lead tracking with email built in, Follow Up Boss. For listing emails, posts, pages and forms, Claritia. If all you want is a monthly newsletter at a low price, MailerLite or Brevo will look after you well.
 
-### Do I need a CRM if I have an email tool?
+### Do real estate agents need a CRM if they have an email tool?
 
 Once you have more than a handful of active clients, a CRM helps. It reminds you who to call and what you talked about. An email tool speaks to everyone else, the hundreds of people who aren't ready yet.
 
@@ -214,15 +214,15 @@ Once you have more than a handful of active clients, a CRM helps. It reminds you
 
 Once a month is plenty for most people. Active buyers can hear from you weekly, or whenever a home fits what they asked for.
 
-### What should I send to past clients?
+### What should a real estate agent send to past clients?
 
 Local news they'd use: what sold nearby, when to clean the gutters, a plumber you trust. Add a note on the date they moved in, since nobody else will remember it.
 
-### Can I add open house visitors to my newsletter?
+### Can I add open house visitors to my real estate newsletter?
 
 Ask them first. A yes-or-no question on the sign-in form takes a second, and it means the people on your list want to be there.
 
-## Get started
+## How do you get started with Claritia?
 
 Before your next open house, make the five-question form and write the email people will get that evening. Those two pieces matter more than which tool you choose, and you can have both ready in an hour.
 

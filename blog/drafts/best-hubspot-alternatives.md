@@ -12,7 +12,7 @@ You'll find what each one is best at, what it costs and what you'd give up. We'l
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to plan and send whole campaigns, with email, social and forms on one plan.
 
-## Main points
+## Key takeaways
 
 - HubSpot's first year on Professional comes to $13,680 if you pay monthly: twelve months at $890, plus $3,000 for onboarding.
 - For whole campaigns across email, social and forms, look at [Claritia](/).
@@ -22,7 +22,7 @@ You'll find what each one is best at, what it costs and what you'd give up. We'l
 
 We read HubSpot's prices, and everyone else's, on their own pages on December 22, 2026.
 
-## Why people look for a HubSpot alternative
+## Why use a HubSpot alternative?
 
 It's rarely because HubSpot is bad. Three reasons come up most:
 
@@ -45,13 +45,13 @@ note: HubSpot is $890 a month plus $3,000 onboarding for 2,000 marketing contact
 
 These tools don't all do the same things, so treat the chart as a sense of scale. The sections below explain what you'd get for each price.
 
-## How we chose
+## What should you look for in a HubSpot alternative?
 
 We looked for tools a team of one to ten could set up without a consultant. Then we compared them on five points: what they do beyond email, how the price grows, how good the automation is, how much AI help you get and how hard it is to leave.
 
 We make Claritia, so we've put it first and listed its gaps like everyone else's. We haven't scored the tools, because the right one depends on your work.
 
-## The 9 best HubSpot alternatives compared
+## How do the best HubSpot alternatives compare?
 
 | Tool | Best for | Starts at | Free plan |
 |---|---|---|---|
@@ -266,13 +266,13 @@ We make Claritia, so we've put it first and listed its gaps like everyone else's
 
 **Pick it if** you're a young software company and want one tidy place for all your email.
 
-## Do you need a new CRM too?
+## Do you need a new CRM when you replace HubSpot?
 
 A CRM is where you keep track of customers and deals. If HubSpot's CRM is the part you want to replace, a marketing tool alone won't do it. Look at Pipedrive, Attio, Copper or Zoho CRM, then connect it to the marketing tool you choose. Claritia works with [all of these](/integrations).
 
 Also remember that HubSpot's CRM has a free version for two users. Many small teams keep that and move only the marketing, which is the expensive part.
 
-## When HubSpot is worth keeping
+## When should you stay with HubSpot?
 
 Stay with HubSpot if:
 
@@ -281,7 +281,7 @@ Stay with HubSpot if:
 - You need detailed reports that link marketing to closed deals.
 - You're on Starter and the simple automation is enough. At $20 a person, it's a fair price.
 
-## How to switch without losing anything
+## How to switch from HubSpot to another marketing tool
 
 1. **List what you use.** Open HubSpot and write down the emails, forms and automations that ran in the last 90 days. The list is usually shorter than people expect.
 2. **Check your contract.** Yearly plans have a renewal date, so find it before you do anything else.
@@ -289,7 +289,7 @@ Stay with HubSpot if:
 4. **Move one thing at a time.** Start with a form and its follow-up email, and run it for two weeks.
 5. **Then move the rest,** and keep a full export somewhere safe.
 
-## Questions
+## FAQs about HubSpot alternatives
 
 ### What is the best alternative to HubSpot for a small business?
 
@@ -307,7 +307,7 @@ Professional is made for teams that want marketing, sales data and reporting in 
 
 Yes. Many tools connect to it. In Claritia, a change to a contact in HubSpot shows up on both sides.
 
-### What is cheaper, HubSpot or Mailchimp?
+### Which is cheaper, HubSpot or Mailchimp?
 
 They start close together, at $20 a person for HubSpot Starter and $20 for Mailchimp Standard. Once you need full automation, Mailchimp costs far less than HubSpot Professional.
 
@@ -315,7 +315,7 @@ They start close together, at $20 a person for HubSpot Starter and $20 for Mailc
 
 Claritia includes social posts for LinkedIn, Instagram, X and Facebook on every plan. Klaviyo and Mailchimp have some social tools too, so check that they cover the networks you use.
 
-## Get started
+## How do you get started with Claritia?
 
 Take five minutes to write down the three things you do most in HubSpot. Then find the tool above whose first strength matches your first line, and try that one before the others.
 

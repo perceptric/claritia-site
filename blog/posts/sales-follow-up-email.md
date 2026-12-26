@@ -14,7 +14,7 @@ Plenty of inbound deals stall in these gaps. The fix is a short follow-up, sent 
 
 Below are 9 sales follow-up email templates for inbound leads, each with when to send it. At the end, we show how to send them on a schedule without writing each by hand.
 
-## What should you know about sales follow-up emails?
+## Key takeaways
 
 - A sales follow-up email asks for one next step, such as booking a time, reading a quote or replying with a yes or no.
 - Send the first follow-up within a day. A lead who asked for a demo yesterday still remembers why.
@@ -248,13 +248,13 @@ Claritia has real limits too. It's a newer tool with a smaller marketplace, and 
 
 Claritia follows up from the form. If your follow-up lives in a CRM pipeline, these tools fit better.
 
-### What is HubSpot Sales Hub?
+### 1. HubSpot Sales Hub
 
 [HubSpot Sales Hub](https://www.hubspot.com/products/sales) is HubSpot's sales software for sales teams that want to find prospects, work deals and forecast revenue from one workspace tied to the CRM. It tracks leads and deals in pipelines, sends automated email sequences, places and logs calls from a dialer, records meetings, and scores deals by how likely they are to close.
 
 AI tools point out accounts showing buying signals, draft follow-ups and suggest CRM updates, while managers get forecasts, coaching tools and reports. A rep enrolls a contact in a sequence, and HubSpot sends a timed series of emails and tasks. Sequences start on the Professional plan.
 
-### What is Close?
+### 2. Close
 
 [Close](https://www.close.com/) is a sales CRM for small and growing businesses that want their reps to call, email and text leads without switching between tools. It logs every call, email, text, note and meeting on the lead record, builds smart lists of leads that need attention, and runs automated follow-up workflows across email, phone and SMS.
 

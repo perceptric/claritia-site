@@ -12,7 +12,7 @@ What you get depends a great deal on the line you type. So before the list, we'l
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** and see what comes back from a single sentence about your next campaign.
 
-## Main points
+## Key takeaways
 
 - Ask any generator for dates as well as words. A pile of captions with no schedule is only half a campaign.
 - Your prompt needs six facts: the offer, who it's for, the date, the price, the action and what to avoid.
@@ -20,7 +20,7 @@ What you get depends a great deal on the line you type. So before the list, we'l
 - Every generator fills gaps with guesses, so check any detail you didn't give it.
 - First paid plans here run from $19 to $99 a month. HubSpot is the exception, at $890 plus setup.
 
-## The same campaign, asked for twice
+## How to write a prompt for an AI campaign generator
 
 Our example is an independent running shop, invented for this article. It wants 40 people in a paid training group. Here's what many of us would type at the end of a long day:
 
@@ -38,11 +38,11 @@ Now the same request with the facts put back in:
 
 That took about three minutes to write. The last line does more than you'd expect, since telling AI what to leave out gets rid of most of the clichés.
 
-## What should come back
+## What does an AI campaign generator create?
 
 Below are three of the pieces, written by us as an example of a good first draft. We've left in one mistake on purpose.
 
-### The email to the 5K group
+### 1. An email
 
 > **Subject:** 10K starts September 7
 > **Preview:** You've done the hard part once already.
@@ -62,7 +62,7 @@ Below are three of the pieces, written by us as an example of a good first draft
 
 It's warm, short and specific. Now look at the pace groups and the coach at the back. Neither was in the prompt. The software made up a reasonable-sounding detail, and if it isn't true, 40 people will arrive expecting it.
 
-### The Instagram post
+### 2. An Instagram post
 
 > "I'm too slow for a running group."
 >
@@ -72,7 +72,7 @@ It's warm, short and specific. Now look at the pace groups and the coach at the 
 
 A photo of last year's group, red-faced and laughing, would suit this far better than a stock picture of a sunrise.
 
-### The sign-up form
+### 3. A sign-up form
 
 > 1. Your name
 > 2. Email
@@ -82,7 +82,7 @@ A photo of last year's group, red-faced and laughing, would suit this far better
 
 If someone picks "Under 20 minutes," a good form can point them kindly to the next 5K group. That saves an awkward first Tuesday.
 
-## Fix it with one more message
+## How to fix an AI-generated campaign
 
 You rarely need to start again. Short, specific corrections work best, and these four cover most first drafts:
 
@@ -93,7 +93,7 @@ You rarely need to start again. Short, specific corrections work best, and these
 
 If you use the tool again, ask it to remember the first one. Facts you correct once shouldn't need correcting twice.
 
-## 7 AI campaign generators compared
+## How do the best AI campaign generators compare?
 
 We read each company's pricing and feature pages on December 22, 2026. "Not stated" means we couldn't find it there, so check during a trial.
 
@@ -109,7 +109,7 @@ We read each company's pricing and feature pages on December 22, 2026. "Not stat
 
 HubSpot's cheaper Starter plan doesn't list the Campaign Agent, which is why the table shows Professional.
 
-## Claritia: the plan, the pieces and one form behind them
+## What does Claritia do as an AI campaign generator?
 
 This is our tool, and the running shop's request is close to what people type into it. Claritia lays the pieces on a calendar first, so you can move or remove any before the writing starts. After that it writes every piece, sign-up form included, in the voice it learned from your website.
 
@@ -121,7 +121,7 @@ A finished campaign can be saved as a template, which is handy when the spring g
 
 **Less suited to:** paid ads, blog articles, or posts for TikTok and YouTube. It covers LinkedIn, Instagram, X and Facebook.
 
-## HubSpot Campaign Agent: one goal, spread across a big system
+## What does the HubSpot Campaign Agent do?
 
 [![HubSpot's home page](/assets/blog/tools/hubspot.webp)](https://www.hubspot.com/)
 
@@ -129,7 +129,7 @@ A finished campaign can be saved as a template, which is handy when the spring g
 
 **Less suited to:** small budgets. Professional means a yearly commitment, and AI work draws on a monthly pot of 3,000 credits.
 
-## GetResponse: an AI email campaign generator with pages
+## What does the GetResponse AI campaign generator do?
 
 [![GetResponse's home page](/assets/blog/tools/getresponse.webp)](https://www.getresponse.com/)
 
@@ -137,7 +137,7 @@ A finished campaign can be saved as a template, which is handy when the spring g
 
 **Less suited to:** follow-ups with several branches, unless you move to Marketer at $59. Starter includes one automation.
 
-## Mailmodo: a set of AI helpers for email
+## What does the Mailmodo AI campaign generator do?
 
 [![Mailmodo's home page](/assets/blog/tools/mailmodo.webp)](https://www.mailmodo.com/)
 
@@ -145,7 +145,7 @@ A finished campaign can be saved as a template, which is handy when the spring g
 
 **Less suited to:** bigger lists on a budget. Lite covers 500 contacts, and Pro is $99 for the same number with more of everything else.
 
-## Predis.ai: posts and videos from a line of text
+## What does Predis.ai do as an AI campaign generator?
 
 [![Predis.ai's home page](/assets/blog/tools/predis.webp)](https://predis.ai/)
 
@@ -153,7 +153,7 @@ If your campaign lives on pictures, [Predis.ai](https://predis.ai/) is the stron
 
 **Less suited to:** hands-off posting on the first plan, since automatic posting starts at Rise. The three-day trial is brief and needs a card, so have your idea ready before you begin.
 
-## Ocoya: write, design and publish in one tab
+## What does Ocoya do as an AI campaign generator?
 
 [![Ocoya's home page](/assets/blog/tools/ocoya.webp)](https://www.ocoya.com/)
 
@@ -161,7 +161,7 @@ If your campaign lives on pictures, [Predis.ai](https://predis.ai/) is the stron
 
 **Less suited to:** teams who need a sign-off step, because its pricing page doesn't mention one.
 
-## Anyword: words with a forecast attached
+## What does Anyword do as an AI campaign generator?
 
 [![Anyword's home page](/assets/blog/tools/anyword.webp)](https://www.anyword.com/)
 
@@ -169,13 +169,13 @@ If your campaign lives on pictures, [Predis.ai](https://predis.ai/) is the stron
 
 **Less suited to:** anyone who wants it sent for them. The page talks about creating copy, and you'd take it elsewhere from there.
 
-## Is the paid group worth promoting?
+## Is an AI campaign generator worth it?
 
 A quick sum helps you decide how much effort a campaign deserves. Forty places at $85 is $3,400. If two coaches cost $60 an hour between them and each week takes 90 minutes, that's $90 a week, or $900 over ten weeks. The shop keeps $2,500 before tax and tools.
 
 At that size, a $49 tool is easy to justify, and so is a free one plus a couple of evenings. For a campaign worth $200, keep it to one email and one post.
 
-## Questions
+## FAQs about AI campaign generators
 
 ### What is an AI campaign generator?
 
@@ -185,7 +185,7 @@ It's software that creates campaign pieces from a description. Some plan the dat
 
 Mailmodo has a free plan for 500 contacts. You can also ask a free chat assistant for a plan and drafts, then send everything yourself. Claritia, GetResponse, Predis.ai, Ocoya and Anyword have free trials.
 
-### What should I put in a campaign prompt?
+### What should you put in an AI campaign prompt?
 
 Say what you're offering, who it's for, when it happens, what it costs, what people should do next and what to avoid. A line about your voice helps too.
 
@@ -197,11 +197,11 @@ Yes, including the subject lines, the emails and the timing. Read each one for m
 
 For a small event or offer, five to eight pieces over three or four weeks is usually plenty. If you're short of ideas, browse these [marketing campaign examples](/blog/marketing-campaign-examples).
 
-### Is a campaign generator the same as an AI marketing agent?
+### Is an AI campaign generator the same as an AI marketing agent?
 
 There's a lot of overlap. A generator makes the pieces, while an agent may also check results and handle the next step. Our guide to [AI marketing agents](/blog/ai-marketing-agent) shows one at work.
 
-## Get started
+## How do you get started with Claritia?
 
 Open a blank note and write your own version of the running shop's five lines. It works in any tool on this page, so you can try it in two and compare what comes back.
 

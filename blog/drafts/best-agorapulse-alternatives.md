@@ -12,7 +12,7 @@ The other picks here are better for particular jobs, such as hiding rude comment
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to answer comments, plan posts and send emails with as many teammates as you like.
 
-## Main points
+## Key takeaways
 
 - Agorapulse is $99, $149 or $199 for each person a month, or $79, $119 or $149 billed yearly.
 - Some teamwork features cost more. Assigning a message starts on Professional, and saved replies start on Advanced.
@@ -22,7 +22,7 @@ The other picks here are better for particular jobs, such as hiding rude comment
 
 We noted these prices from the companies' sites on December 22, 2026. They're monthly unless marked.
 
-## Where the bill comes from
+## How much does Agorapulse cost for a team?
 
 Think of a dog grooming business with three salons. The owner and three salon managers all answer questions like "do you take big dogs?" from ten accounts. On [Agorapulse](https://www.agorapulse.com/pricing/), every one of them needs a paid seat, even if someone only replies on Saturdays.
 
@@ -41,7 +41,7 @@ The features matter as well. If the salons want to assign a question to the righ
 
 X is a further step. Agorapulse sells it as an add-on, and the page asks you to get in touch for the price.
 
-## What does each inbox collect?
+## Which Agorapulse alternatives have a social media inbox?
 
 This table is based on what each plan page says. Where a page doesn't spell something out, we've written "ask," so you know which question to bring to a trial.
 
@@ -57,11 +57,11 @@ This table is based on what each plan page says. Where a page doesn't spell some
 | [Social Champ](https://www.socialchamp.com/pricing/) Professional | Yes | Ask | Ask | Ask | $47.20, billed yearly |
 | [HeyOrca](https://www.heyorca.com/pricing) Pro | Yes | Yes | Ask | Ask | $149 |
 
-## How we made this list
+## What should you look for in an Agorapulse alternative?
 
 We kept to tools with a real inbox, then asked what happens when a fourth person wants to help. All of it comes from public pages, and none of it from hands-on testing. One tool is ours. That's Claritia, which we've put first and marked "no" twice in the table above.
 
-## The 8 alternatives
+## What are the 8 best Agorapulse alternatives?
 
 ### 1. Claritia
 
@@ -161,7 +161,7 @@ HeyOrca's Pro plan is good when lots of people pitch in, because nobody needs th
 
 **For four people:** Pro is $149 a month for one brand with ten profiles. On the $59 Basic plan, the inbox is $39 more.
 
-## Five saved replies to take with you
+## What are examples of saved replies for social media?
 
 Saved replies are worth more than most software features, and they work in any inbox. Here are five you can copy. Change the details, and keep one human line in each so it never sounds like a machine.
 
@@ -187,7 +187,7 @@ Saved replies are worth more than most software features, and they work in any i
 
 It also helps to agree who looks when. For example, each manager takes one morning, and the owner checks for anything still open at 4 pm. That way nobody answers twice, and nobody assumes someone else did.
 
-## When Agorapulse is the better choice
+## When should you stay with Agorapulse?
 
 Agorapulse earns its price for some teams, and you may be one of them:
 
@@ -198,7 +198,7 @@ Agorapulse earns its price for some teams, and you may be one of them:
 
 If you're close to staying, ask yourself how many seats are really busy. Removing one sleepy login on Standard saves $1,188 a year on monthly billing.
 
-## Questions
+## FAQs about Agorapulse alternatives
 
 ### Does Agorapulse have a free plan?
 
@@ -208,19 +208,19 @@ Its page gives two signals. The questions section says you can keep using a free
 
 For Facebook, Instagram and Messenger, Meta Business Suite is free and lets you answer messages. Buffer's free plan includes comment replies on three accounts. Neither has the teamwork features you'd be leaving behind.
 
-### What is the cheapest shared inbox for a small team?
+### What is the cheapest social media inbox for a small team?
 
 For four people and one brand, Social Champ Professional is $47.20 a month and Zoho Social Premium is $50 with one added person, both billed yearly. SocialPilot is $80 paid by the month.
 
-### Is Sprout Social a good replacement for Agorapulse?
+### Is Sprout Social a good Agorapulse alternative?
 
 It has deeper tools for customer care, but it also charges per person, from $199 a month for a seat with an inbox. We cover it in our [Sprout Social alternatives](/blog/best-sprout-social-alternatives). Hootsuite works the same way, and our [Hootsuite alternatives](/blog/best-hootsuite-alternatives) may help if you're weighing both.
 
-### Can I move old conversations to a new inbox?
+### Can I move old conversations from Agorapulse to a new inbox?
 
 Plan as if you can't. Finish open conversations in Agorapulse, export the reports you need and start fresh on a set date.
 
-## Get started
+## How do you get started with Claritia?
 
 For one week, tally what arrives: comments, private messages, reviews and ad comments. The biggest pile tells you which column of the table matters most.
 

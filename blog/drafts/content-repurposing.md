@@ -1,5 +1,5 @@
 ---
-title: Content Repurposing: Turn One Email Into a Week of Posts (2027)
+title: Content Repurposing: How to Turn an Email Into Social Posts (2027)
 description: See one real-length email become eight posts for LinkedIn, Instagram, X and Facebook, each written out in full, with a table showing which line became what.
 category: Campaigns
 kind: social
@@ -12,7 +12,7 @@ Below is one finished email from a made-up chair restorer, followed by all eight
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to turn your next email into drafts for all four networks, ready for you to edit.
 
-## Main points
+## Key takeaways
 
 - Write the email first. It's the longest piece, so everything shorter can be cut from it.
 - Give each post one idea from the email. A post that squeezes in the whole thing tends to say very little.
@@ -20,7 +20,7 @@ Below is one finished email from a made-up chair restorer, followed by all eight
 - Leave one slot empty until the end of the week. The best post is often about what happened after you sent the email.
 - Set aside about an hour the first time. The photos usually take longest.
 
-## The email we're starting from
+## What is an example of an email you can repurpose?
 
 Low Barn Chairs is a two-person workshop that repairs old wooden furniture. Maeve writes to 1,100 people every second Tuesday. This one goes out on June 8.
 
@@ -50,7 +50,7 @@ Low Barn Chairs is a two-person workshop that repairs old wooden furniture. Maev
 
 It runs to about 220 words and takes a minute to read. What makes it so easy to reuse is that it has five separate parts, and each one makes sense alone.
 
-## Take it apart before you write anything
+## How to break an email into social media posts
 
 Copy your email into a table like this one. If a row won't stand up without the rest of the email, leave it out.
 
@@ -65,9 +65,9 @@ Copy your email into a table like this one. If a row won't stand up without the 
 
 The last row is blank on purpose. Maeve can't know on Tuesday what will come through the door on Saturday, so she holds the space.
 
-## The week of posts, written out
+## What are examples of content repurposing?
 
-### Wednesday, June 9: LinkedIn
+### 1. LinkedIn post
 
 > A quick fix cost one of our customers two days of repair work.
 >
@@ -83,7 +83,7 @@ The last row is blank on purpose. Maeve can't know on Tuesday what will come thr
 
 The chair is still there, but the lesson is now for people who run things. The link is missing on purpose, since this post is for conversation.
 
-### Wednesday, June 9: X
+### 2. X post
 
 > Wobbly chair? Try this before you throw it out.
 >
@@ -93,7 +93,7 @@ The chair is still there, but the lesson is now for people who run things. The l
 
 That's the whole tip in under 280 characters. Nobody has to click anything to get the good part, which makes it easier to share.
 
-### Thursday, June 10: Instagram, five slides
+### 3. Instagram carousel
 
 > **Slide 1:** Is your chair worth saving? A ten-second test
 >
@@ -109,7 +109,7 @@ That's the whole tip in under 280 characters. Nobody has to click anything to ge
 
 The email explained the test in one paragraph. Here each step gets its own picture, because it's easier to follow with your hands on a chair. Notice that the link moves to the bio.
 
-### Thursday, June 10: Facebook
+### 4. Facebook post
 
 > Every house has one. The chair nobody's allowed to sit on.
 >
@@ -119,7 +119,7 @@ The email explained the test in one paragraph. Here each step gets its own pictu
 
 This was the very last line of the email, and here it's the whole post. Maeve answers first herself, which makes it much easier for the next person to join in.
 
-### Friday, June 11: Instagram, one photo
+### 5. Instagram photo post
 
 > Ruth's father bought this chair in 1962. Six children learned to lean back on it.
 >
@@ -131,7 +131,7 @@ This was the very last line of the email, and here it's the whole post. Maeve an
 
 Maeve asked Ruth before posting. An email to 1,100 subscribers and a public photo feel quite different to the person in the story, so it's kind to check again even if they agreed to the first one.
 
-### Friday, June 11: Facebook
+### 6. Facebook event post
 
 > Tomorrow, 9 to noon: free chair check at the workshop.
 >
@@ -141,7 +141,7 @@ Maeve asked Ruth before posting. An email to 1,100 subscribers and a public phot
 
 An event post works best close to the day, when people know if they're free. It also answers what a stranger would ask, such as where to park. Email readers already knew the workshop.
 
-### Saturday, June 12: X
+### 7. X post during the event
 
 > We're open until noon for free chair checks. Four in so far, one of them older than the building.
 >
@@ -149,7 +149,7 @@ An event post works best close to the day, when people know if they're free. It 
 
 Maeve drafts this on Tuesday and changes the number on the day. It takes her ten seconds, and it tells people something is happening right now.
 
-### Monday, June 14: LinkedIn
+### 8. LinkedIn post after the event
 
 > We checked [number] chairs for free on Saturday. [Number] could be saved, and we told [number] people to keep their money.
 >
@@ -159,7 +159,7 @@ Maeve drafts this on Tuesday and changes the number on the day. It takes her ten
 
 This one waits, half written. It's quick to finish on Monday morning, and it'll probably be the most interesting of the eight, because nobody else could have written it.
 
-## What changes from one network to the next
+## How to change repurposed content for each social network
 
 | Network | What we kept | What we changed | The ask |
 |---|---|---|---|
@@ -170,7 +170,7 @@ This one waits, half written. It's quick to finish on Monday morning, and it'll 
 
 Timing matters less than the writing, though it's worth a look once you have a rhythm. We've gathered what the big studies say about the [best time to post on Instagram](/blog/best-time-to-post-on-instagram) and on [Facebook](/blog/best-time-to-post-on-facebook).
 
-## Won't people see the same thing twice?
+## Can you use the same content in emails and on social media?
 
 A few will, and it's rarely a problem. Someone who read Maeve's email on Tuesday might see the slides on Thursday and finally go and rock the chair. Meanwhile, most of the people who follow her on Facebook have never been on her email list.
 
@@ -183,7 +183,7 @@ A few other slips are easy to make:
 - **Pointing every post at the shop.** Only three of these eight invite people in. The others are useful or fun by themselves, so the invitations are easier to take.
 - **Forgetting to go the other way.** If the Facebook question gets 40 lovely answers, those answers are your next email.
 
-## How Claritia can help with the first draft
+## How does Claritia help with content repurposing?
 
 The slow part is rewriting the same thought for four places. [Claritia](/platform/campaigns) can take that on. You give it the email or a report and ask for posts, and it drafts one for each network in your usual tone, then sets them on the calendar beside the email.
 
@@ -197,29 +197,29 @@ Two things it can't do for you: post to TikTok, YouTube, Pinterest or Threads, o
 
 If you'd like to do it by hand, that works well too. [Buffer's](https://buffer.com/pricing) free plan can hold the posts for three accounts, so you'd post to the fourth yourself. The two tables above will get you through your first few weeks.
 
-## Questions
+## FAQs about content repurposing
 
 ### What is content repurposing?
 
 It's reusing one piece of content in a new form. An email becomes a few posts, a talk becomes an article, or a customer's question becomes a short video. You change the shape and the opening, and keep the idea.
 
-### How many posts can I get from one email?
+### How many social media posts can you get from one email?
 
 Between three and eight is realistic for an email of around 200 words. Count the parts that make sense alone, and that's your number.
 
-### Should I write the email or the posts first?
+### Should you write the email or the social media posts first?
 
 The email, if you have both to do. It's easier to cut 220 words down to 40 than to build 220 out of a caption. If a post has already done well, though, growing it into an email is a safe bet.
 
-### Is it bad to post the same text on every network?
+### Is it bad to post the same text on every social network?
 
 It won't get you in trouble, but it often falls flat. Links don't work in Instagram captions, and X has a character limit. Changing the first line and the ask is usually enough.
 
-### Can AI do the repurposing for me?
+### Can AI repurpose content?
 
 It can do a good first pass, since the facts are already in your email. Read each draft for things it may have added, such as a price or a promise that isn't in the original.
 
-## Get started
+## How do you get started with Claritia?
 
 Open the last email you sent and put a line under every sentence that would make sense to a stranger. Pick the best one and post it today, with a new first line. That's your first repurposed post.
 

@@ -12,7 +12,7 @@ Before the tools, we'll plan one small campaign from start to finish. It's worth
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to type your goal in a sentence and get a first plan back, with dates on it.
 
-## Main points
+## Key takeaways
 
 - A plan has five parts: a number, a deadline, tasks, one owner for each task and a day to check if it's working.
 - Work backward from the goal. In our example, 36 empty places turn into about 230 page visits a week.
@@ -20,11 +20,11 @@ Before the tools, we'll plan one small campaign from start to finish. It's worth
 - Goals are a paid feature in some project tools. ClickUp includes them on Core at $9 a person, while Asana keeps them for Advanced at $24.99, both billed yearly.
 - AI can give you a decent first draft of a plan. It can't know that Lars is on vacation in week three.
 
-## Plan a campaign from the goal backward
+## How to plan a marketing campaign from a goal
 
 Pinecone Camp is a made-up summer day camp with four staff. It has 48 places, and returning families have already taken 12. Registration closes on Friday, June 18, which leaves five weeks.
 
-### First, turn the goal into a weekly number
+### 1. Turn the goal into weekly numbers
 
 The camp looks at last summer's records. About one in four parents who asked for the info pack went on to book, and about one in eight visitors to the page asked for the pack. Yours will be different, so use your own if you have them.
 
@@ -37,7 +37,7 @@ The camp looks at last summer's records. About one in four parents who asked for
 
 "Fill the camp" felt vague. "230 visits a week" is something four people can talk about over coffee. It also tells them early if the plan is too small. With 900 past families on the email list, they can see that email alone won't get there, so they add posts and a call to the local schools.
 
-### Then write the tasks
+### 2. Write the task list
 
 | Task | Owner | Due | Waits for |
 |---|---|---|---|
@@ -60,7 +60,7 @@ A few choices here will help with any plan:
 - **A "waits for" column.** The email can't go before the page exists. Writing that down in May saves a scramble on the 25th.
 - **A check in the middle.** Seventy-two is half the packs they need. If they have 40 by June 1, there are still two weeks to change something.
 
-## The one-page brief to fill in first
+## What should a one-page marketing brief include?
 
 Any tool on this page works better when you give it clear answers. Copy this and fill it in before you open one.
 
@@ -82,7 +82,7 @@ Any tool on this page works better when you give it clear answers. Copy this and
 
 The line about worries is the one people leave blank, and it often turns into the best email.
 
-## 7 marketing planning tools compared
+## How do the best marketing planning software tools compare?
 
 Prices are for four people. We've used the yearly rate where there is one, taken from each company's pricing page on December 22, 2026.
 
@@ -98,9 +98,9 @@ Prices are for four people. We've used the yearly rate where there is one, taken
 
 Claritia is made by us. We picked the rest to cover both ways of planning, and we compared what their pages say about goals, owners and dates. We haven't planned a campaign in each one, so please treat the notes below as a careful reading of what's on offer.
 
-## Tools that draft the plan with you
+## Which marketing planning software can write a plan for you?
 
-### Claritia, for a campaign with email in it
+### 1. Claritia
 
 **From goal to tasks:** you'd type "fill 36 camp places by June 18," and it proposes the emails, posts and form with dates, plus tasks for people. You approve the plan first, then each piece. Because the goal is saved in its notes, later drafts keep pointing the same way.
 
@@ -114,7 +114,7 @@ When the plan is ready, the emails and posts in it are already written. The proj
 
 **Price:** $49 a month, or $39 billed yearly, with unlimited people.
 
-### Averi, for a plan built on articles
+### 2. Averi
 
 **From goal to tasks:** Averi researches your market and produces a content strategy with a roadmap, then writes the articles on it. Drafts are unlimited, and a strategy session with a person is included on both plans.
 
@@ -124,7 +124,7 @@ When the plan is ready, the emails and posts in it are already written. The proj
 
 **Price:** $99 a month for one person, or $199 for a team.
 
-### Blaze, for social and local search
+### 3. Blaze
 
 **From goal to tasks:** Blaze gives you a benchmark of your social accounts and a strategy to go with it, then writes and publishes the posts. On Growth you can plan up to a year ahead and look after your Google reviews too, which suits a business people find on a map.
 
@@ -134,7 +134,7 @@ When the plan is ready, the emails and posts in it are already written. The proj
 
 **Price:** Growth is $149 a month, or $99 on a 12-month term. Creator is $49, or $39 on the long term, for one person.
 
-### Okara, for software and online businesses
+### 4. Okara
 
 **From goal to tasks:** Okara reads your website and writes a 30-day marketing strategy, then its AI agents get on with search fixes, posts on X and ads. It calls itself an AI CMO, and we explain what that means in our [guide to AI CMO tools](/blog/ai-cmo).
 
@@ -144,9 +144,9 @@ When the plan is ready, the emails and posts in it are already written. The proj
 
 **Price:** Lite is $129 a month, or $108 billed yearly. The seven-day trial costs $1.
 
-## Tools that hold the plan you write
+## Which marketing planning software is best for managing tasks?
 
-### ClickUp, for goals at a fair price
+### 5. ClickUp
 
 **From goal to tasks:** you set the goal, add tasks and watch them on a list, a board or a calendar. Goals begin on Core, along with Gantt charts, which are timelines that show what's waiting for what. The "waits for" column in our example would look right at home there.
 
@@ -156,7 +156,7 @@ When the plan is ready, the emails and posts in it are already written. The proj
 
 **Price:** the free plan covers tasks without goals. Core is $12 a person each month, or $9 billed yearly.
 
-### Asana, for several campaigns at once
+### 6. Asana
 
 **From goal to tasks:** Advanced adds goals, portfolios and approvals. A portfolio lets you see every campaign in one list, so a manager can spot the late one without opening six projects. Asana has project templates to start from as well.
 
@@ -166,7 +166,7 @@ When the plan is ready, the emails and posts in it are already written. The proj
 
 **Price:** $10.99 a person on Starter and $24.99 on Advanced, billed yearly.
 
-### Trello, for a plan you can see at a glance
+### 7. Trello
 
 **From goal to tasks:** each task is a card you move from "to do" to "done." From Standard, you can describe a goal and Trello's AI makes a starter board with lists and cards. Owners and due dates are on every plan, including the free one.
 
@@ -176,7 +176,7 @@ When the plan is ready, the emails and posts in it are already written. The proj
 
 **Price:** free for up to 10 people, then $6 a person each month on Standard, or $5 billed yearly.
 
-## Which kind of planner do you need?
+## How to choose marketing planning software
 
 - **The plan exists and people forget it.** Choose ClickUp, Asana or Trello. You need reminders and names more than ideas.
 - **You know the goal and freeze at the blank page.** Choose one of the four that draft. Editing a rough plan is much easier than starting one.
@@ -185,7 +185,7 @@ When the plan is ready, the emails and posts in it are already written. The proj
 
 If you already plan well and mostly want everyone to see the dates, a calendar may be the better buy. We compared those in [marketing calendar software](/blog/marketing-calendar-software).
 
-## Questions
+## FAQs about marketing planning software
 
 ### What is marketing planning software?
 
@@ -199,7 +199,7 @@ It can write a good first draft, especially if you give it a clear goal, a deadl
 
 Trello is free for up to 10 people and ClickUp's free plan has no limit on members. Both hold owners and due dates. The features that work with goals start on their paid plans.
 
-### What's the difference between a marketing plan and a marketing calendar?
+### What is the difference between a marketing plan and a marketing calendar?
 
 The plan says why you're doing something and what result you're after. The calendar says when. If you only have a calendar, it's easy to stay busy for a month and not know whether it helped.
 
@@ -207,7 +207,7 @@ The plan says why you're doing something and what result you're after. The calen
 
 One page for the brief and one table for the tasks will do. If it's longer than your team will read on a Monday morning, it's too long to follow.
 
-## Get started
+## How do you get started with Claritia?
 
 Take the goal that's been on your mind and do the four-line sum with your own numbers. If you don't have last year's figures, guess, write "guess" beside it, and correct it after the first week.
 

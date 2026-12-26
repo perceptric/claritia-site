@@ -14,7 +14,7 @@ A form builder for Google Sheets does that for you. Each time someone sends the 
 
 Below are 8 form builders that send answers to Google Sheets, and how to set one up in a few minutes.
 
-## What should you know about form builders for Google Sheets?
+## Key takeaways
 
 - Every tool below adds each form answer to Google Sheets as a new row, either through a linked sheet or a built-in integration.
 - [Google Forms](https://www.google.com/forms/about/), [Fillout](https://www.fillout.com/), [Tally](https://tally.so/), [Jotform](https://www.jotform.com/) and [Zoho Forms](https://www.zoho.com/forms/) include Google Sheets on their free plans.
@@ -74,7 +74,7 @@ Its [Google Sheets integration](/integrations/google-sheets) adds a row for each
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** and connect Google Sheets in a few minutes on Growth.
 
-### What are the key features of Claritia?
+### Key features
 
 - **A row per fill:** Each fill adds one row to the sheet you pick, or to a new one.
 - **New questions, new columns:** Add a question and the sheet gets its column on the next fill.
@@ -83,19 +83,19 @@ Its [Google Sheets integration](/integrations/google-sheets) adds a row for each
 - **Clear rows:** Each row starts with when it was sent, the fill's ID and the form.
 - **Follow-ups:** Each fill can start an email workflow, with waits and branches on the answers.
 
-### What are the pros of Claritia?
+### Pros
 
 - **More than a sheet:** The same fill can go to HubSpot, Slack and your sheet at once.
 - **Safe sync:** No lost answers and no double rows.
 - **Free teammates:** Every plan has unlimited teammates.
 
-### What are the cons of Claritia?
+### Cons
 
 - **Sheets needs Growth:** In the free trial, answers go out as a CSV.
 - **Newer tool:** Its marketplace is smaller, and Zapier and Make apps aren't listed yet.
 - **No built-in meeting booking:** Use a scheduling tool next to it.
 
-### How much does Claritia cost?
+### Pricing
 
 You can try Claritia free for 30 days with no card. Plans are priced by how many emails you send, and every plan has forms, social posts and unlimited teammates.
 
@@ -117,7 +117,7 @@ You link a form to a new or existing spreadsheet from the Responses tab, and Goo
 
 [![Google Forms homepage](/assets/blog/tools/google-forms.webp)](https://www.google.com/forms/about/)
 
-### What are the key features of Google Forms?
+### Key features
 
 - **Linked sheet:** Create a new spreadsheet or pick one you have.
 - **Answers as a table:** Google Sheets formats the data for you.
@@ -128,17 +128,17 @@ You link a form to a new or existing spreadsheet from the Responses tab, and Goo
 
 *The Link to Sheets button sits at the top of the Responses tab in Google Forms. Image: [Google Workspace Updates](https://workspaceupdates.googleblog.com/2026/11/get-actionable-insights-with-gemini-in-Google-Forms.html).*
 
-### What are the pros of Google Forms?
+### Pros
 
 - **Free and built in:** No other account or integration to set up.
 - **Fits Google Workspace:** The sheet sits in your Drive like any other file.
 
-### What are the cons of Google Forms?
+### Cons
 
 - **Basic design:** Few ways to match your brand.
 - **No payments or booking:** Neither is built in.
 
-### How much does Google Forms cost?
+### Pricing
 
 - **Personal:** Free with a Google account.
 - **Business:** Comes with Google Workspace. See their pricing page.
@@ -153,7 +153,7 @@ Google Sheets is among the integrations on every plan, the free one too, and the
 
 [![Fillout homepage](/assets/blog/tools/fillout.webp)](https://www.fillout.com/)
 
-### What are the key features of Fillout?
+### Key features
 
 - **Google Sheets on free:** Along with Airtable, Notion, HubSpot and webhooks.
 - **Logic and calculations:** On the free plan.
@@ -164,17 +164,17 @@ Google Sheets is among the integrations on every plan, the free one too, and the
 
 *Each Fillout response becomes a row, starting with its submission ID and time. Image: [Fillout Help Center](https://www.fillout.com/help/google-sheets).*
 
-### What are the pros of Fillout?
+### Pros
 
 - **Big free plan:** 1,000 responses a month is a lot of rows.
 - **Team friendly:** Everyone can build forms at no extra cost.
 
-### What are the cons of Fillout?
+### Cons
 
 - **Free plan branding:** Free forms show a Fillout badge.
 - **Partial answers cost more:** Partial submissions are on Business.
 
-### How much does Fillout cost?
+### Pricing
 
 - **Free:** $0, with 1,000 responses a month.
 - **Starter:** $15 a month, billed yearly.
@@ -191,7 +191,7 @@ Its Google Sheets integration is free for all users. When you connect an existin
 
 [![Tally homepage](/assets/blog/tools/tally.webp)](https://tally.so/)
 
-### What are the key features of Tally?
+### Key features
 
 - **Free Google Sheets:** A new row for each submission.
 - **Past answers too:** Export existing submissions when you connect.
@@ -202,17 +202,17 @@ Its Google Sheets integration is free for all users. When you connect an existin
 
 *The Export existing submissions toggle is how Tally sends past answers when you connect. Image: [Tally Help Center](https://tally.so/help/google-sheets-integration).*
 
-### What are the pros of Tally?
+### Pros
 
 - **No submission cap:** Unlimited forms and submissions within fair use.
 - **Clear help:** Tally emails you the first time a sync starts failing.
 
-### What are the cons of Tally?
+### Cons
 
 - **Partial answers skip the sheet:** Partial submissions don't trigger the integration.
 - **Times in UTC:** You add a formula to show your local time.
 
-### How much does Tally cost?
+### Pricing
 
 - **Free:** $0, unlimited within fair use.
 - **Pro:** $24 a month billed yearly, or $29 billed monthly.
@@ -230,24 +230,24 @@ Its Google Sheets integration sends new answers to your sheet right away. Jotfor
 
 [![Jotform homepage](/assets/blog/tools/jotform.webp)](https://www.jotform.com/)
 
-### What are the key features of Jotform?
+### Key features
 
 - **Instant rows:** New answers reach the sheet as they arrive.
 - **Update rows:** Change existing data in a sheet from a form.
 - **Free data integrations:** Google Sheets is among them.
 - **Large template library:** Ready-made forms for most uses.
 
-### What are the pros of Jotform?
+### Pros
 
 - **More than adding rows:** Useful for stock lists or records you update.
 - **Mature tool:** Templates and widgets for almost any form.
 
-### What are the cons of Jotform?
+### Cons
 
 - **Small free plan:** 5 forms and 100 submissions a month.
 - **One user:** Paid plans are for a single user until Enterprise.
 
-### How much does Jotform cost?
+### Pricing
 
 - **Starter:** Free, with 5 forms and 100 submissions a month.
 - **Bronze:** $34 a month, billed yearly.
@@ -264,7 +264,7 @@ It can also start from your sheet. Type /google in a blank form, pick the spread
 
 [![Paperform homepage](/assets/blog/tools/paperform.webp)](https://paperform.co/)
 
-### What are the key features of Paperform?
+### Key features
 
 - **Form from a sheet:** Column headings become questions.
 - **Add a row:** The built-in integration adds each submission.
@@ -275,17 +275,17 @@ It can also start from your sheet. Type /google in a blank form, pick the spread
 
 *Typing a slash in the Paperform editor opens the menu with Import questions from Google Sheets. Image: [Paperform Help Center](https://paperform.co/help/articles/quick-integrations/).*
 
-### What are the pros of Paperform?
+### Pros
 
 - **Fastest setup:** Start from the sheet you already have.
 - **Updates rows too:** A returning client can update their row through Stepper.
 
-### What are the cons of Paperform?
+### Cons
 
 - **Tiny free plan:** 30 submissions a month.
 - **Sheet changes need care:** Paperform says changing a connected sheet later can push answers into the wrong columns.
 
-### How much does Paperform cost?
+### Pricing
 
 - **Free:** $0, with 30 submissions a month.
 - **Pro:** $49 a month, billed yearly.
@@ -301,24 +301,24 @@ Its native Google Sheets integration syncs as results come in. Typeform's free p
 
 [![Typeform homepage](/assets/blog/tools/typeform.webp)](https://www.typeform.com/)
 
-### What are the key features of Typeform?
+### Key features
 
 - **Native Google Sheets:** Answers sync as they arrive.
 - **One question at a time:** A layout people find easy to finish.
 - **Logic and calculations:** On the free plan.
 - **AI form creation:** Build a form from a prompt.
 
-### What are the pros of Typeform?
+### Pros
 
 - **Polished forms:** Strong design control for customer-facing forms.
 - **Many integrations:** Excel Online, Notion and HubSpot too.
 
-### What are the cons of Typeform?
+### Cons
 
 - **Low response caps:** 10 a month on free and 100 on Basic.
 - **Payments cost more:** Payment and file upload questions need a paid plan.
 
-### How much does Typeform cost?
+### Pricing
 
 - **Free:** $0, with 10 responses a month.
 - **Basic:** $28 a month billed yearly ($39 monthly).
@@ -335,7 +335,7 @@ It pushes entries to a new or existing Google Sheet and can save file uploads an
 
 [![Zoho Forms homepage](/assets/blog/tools/zoho-forms.webp)](https://www.zoho.com/forms/)
 
-### What are the key features of Zoho Forms?
+### Key features
 
 - **Sheets and Drive:** Rows in Sheets, files and signatures in Drive.
 - **New or existing sheet:** Make one on the spot or use your own.
@@ -346,17 +346,17 @@ It pushes entries to a new or existing Google Sheet and can save file uploads an
 
 *One Zoho Forms screen sets the spreadsheet, the extra columns to add and the Drive folder for files. Image: [Zoho Forms User Guide](https://help.zoho.com/portal/en/kb/forms/integrations/google-sheets/articles/google-sheets-integration).*
 
-### What are the pros of Zoho Forms?
+### Pros
 
 - **Cheap volume:** 10,000 submissions a month on the $10 Basic plan.
 - **Free plan:** 500 submissions a month with Google Sheets.
 
-### What are the cons of Zoho Forms?
+### Cons
 
 - **3 forms on free:** Enough to try, not to run a business.
 - **Built around Zoho:** Its deepest ties are to Zoho apps.
 
-### How much does Zoho Forms cost?
+### Pricing
 
 - **Free:** $0, with 3 forms and 500 submissions a month.
 - **Basic:** $10 a month, billed yearly.

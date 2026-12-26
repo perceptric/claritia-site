@@ -14,7 +14,7 @@ Most form builders list conditional logic. How far it goes is another matter. A 
 
 Below, we compare 8 form builders with conditional logic: how deep each one's rules go, what it costs, and where it falls short.
 
-## What should you know about form builders with conditional logic?
+## Key takeaways
 
 - Every tool below has conditional logic, but some put it on the free plan and others start it on a paid plan.
 - Deeper logic means page skips, calculations and hidden values, beyond showing or hiding a question.
@@ -70,7 +70,7 @@ Its forms come with conditional logic and step skips on every plan, plus calcula
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** and build your first branching form on every plan.
 
-### What are the key features of Claritia?
+### Key features
 
 - **Logic on every plan:** Conditional logic, step skips, calculations and formulas are all free.
 - **Hidden fields:** Capture UTM tags and where the visitor came from, and pre-fill the form from the link.
@@ -78,19 +78,19 @@ Its forms come with conditional logic and step skips on every plan, plus calcula
 - **Branching follow-ups:** The email workflow after submit can branch on answers or clicks.
 - **Claritia's AI form builder:** Builds a form from a plain sentence, so you start with questions in place.
 
-### What are the pros of Claritia?
+### Pros
 
 - **Test before you pay:** Step skips and calculations work without a paid plan.
 - **Logic that leads somewhere:** The answers can decide which follow-up email the lead gets.
 - **Free teammates:** Every plan has unlimited teammates.
 
-### What are the cons of Claritia?
+### Cons
 
 - **Newer tool:** Its app marketplace and community are smaller than the big names.
 - **No Zapier or Make apps yet:** They're on the way and are yet to be listed.
 - **No built-in meeting booking:** Use a scheduling tool next to it.
 
-### How much does Claritia cost?
+### Pricing
 
 You can try Claritia free for 30 days with no card. Plans are priced by how many emails you send, and every plan has forms, social posts and unlimited teammates.
 
@@ -112,24 +112,24 @@ Showing one question at a time makes branching feel natural. That suits brand-le
 
 [![Typeform homepage](/assets/blog/tools/typeform.webp)](https://www.typeform.com/)
 
-### What are the key features of Typeform?
+### Key features
 
 - **Conditional logic:** Part of every plan from Basic up.
 - **One question at a time:** Keeps long branching forms easy to follow.
 - **Typeform AI:** Builds a form from a prompt and translates it into more than 25 languages.
 - **AI answer analysis:** Helps you read open-ended replies.
 
-### What are the pros of Typeform?
+### Pros
 
 - **Smooth branching:** The person filling it in never sees the questions they skip.
 - **Design control:** A good fit when the look of each question matters.
 
-### What are the cons of Typeform?
+### Cons
 
 - **Tight response caps:** 100 a month on Basic and 1,000 on Plus.
 - **Free plan for trying out:** It's mainly for testing the tool.
 
-### How much does Typeform cost?
+### Pricing
 
 - **Free:** Yes, with a low response cap.
 - **Basic:** $28 a month, billed yearly.
@@ -144,24 +144,24 @@ It also offers scheduling forms that sync with Google Calendar or Outlook, PDF g
 
 [![Fillout homepage](/assets/blog/tools/fillout.webp)](https://www.fillout.com/)
 
-### What are the key features of Fillout?
+### Key features
 
 - **Logic on every plan:** The free plan included.
 - **Free allowance:** 1,000 responses a month and unlimited seats.
 - **Scheduling forms:** On all plans.
 - **Partial submissions:** On the Business plan.
 
-### What are the pros of Fillout?
+### Pros
 
 - **Test rules for free:** Real logic and real volume before you pay.
 - **Room for the team:** Unlimited seats on the free plan.
 
-### What are the cons of Fillout?
+### Cons
 
 - **Free plan limits:** It shows a Fillout badge and leaves out custom endings and redirects.
 - **Salesforce costs more:** It's only on the top Team and Enterprise plans.
 
-### How much does Fillout cost?
+### Pricing
 
 - **Free:** $0, with 1,000 responses a month.
 - **Starter:** $15 a month, billed yearly.
@@ -178,24 +178,24 @@ Jotform says conditional logic is on every plan, the free one included, which su
 
 [![Jotform homepage](/assets/blog/tools/jotform.webp)](https://www.jotform.com/)
 
-### What are the key features of Jotform?
+### Key features
 
 - **Conditional logic:** On the free Starter plan.
 - **Rules for fields and pages:** Show fields, skip pages, change emails and pick the thank-you page.
 - **AI form generator:** Free to use.
 - **AI Agents:** On every plan, with limits by tier.
 
-### What are the pros of Jotform?
+### Pros
 
 - **Many rule types:** Good for forms with dozens of branches.
 - **Logic for free:** Every plan includes it.
 
-### What are the cons of Jotform?
+### Cons
 
 - **Small free plan:** 5 forms and 100 submissions a month.
 - **Single user:** Each plan is for one user until you reach Enterprise.
 
-### How much does Jotform cost?
+### Pricing
 
 - **Starter:** Free, with 5 forms and 100 submissions a month.
 - **Bronze:** $34 a month, billed yearly.
@@ -210,24 +210,24 @@ Forms can be embedded or shown as popups, and submissions can go to Notion, Slac
 
 [![Tally homepage](/assets/blog/tools/tally.webp)](https://tally.so/)
 
-### What are the key features of Tally?
+### Key features
 
 - **Logic and calculations:** Both on the free plan.
 - **Unlimited use:** Unlimited forms and submissions within fair use.
 - **Answer piping:** Reuse earlier answers in later questions.
 - **Languages:** Over 45, with right-to-left support.
 
-### What are the pros of Tally?
+### Pros
 
 - **Logic with no cap:** Rules and math on a free plan with no submission cap.
 - **Easy to build:** Logic blocks sit right in the document.
 
-### What are the cons of Tally?
+### Cons
 
 - **Drop-off data costs more:** Partial submissions and drop-off analytics need Pro.
 - **Fewer native integrations:** Many teams lean on Zapier or Make.
 
-### How much does Tally cost?
+### Pricing
 
 - **Free:** $0, unlimited within fair use.
 - **Pro:** $24 a month billed yearly, or $29 billed monthly.
@@ -245,24 +245,24 @@ Conditional logic is on every plan, and a calculations assistant comes on Pro an
 
 [![Paperform homepage](/assets/blog/tools/paperform.webp)](https://paperform.co/)
 
-### What are the key features of Paperform?
+### Key features
 
 - **Conditional logic:** On all plans, the free one included.
 - **Calculations assistant:** On Pro and up.
 - **Appointment field:** On every plan, with Google Calendar sync.
 - **AI form creation:** On every plan.
 
-### What are the pros of Paperform?
+### Pros
 
 - **Logic on every plan:** No upgrade needed to test your rules.
 - **Unlimited submissions on Pro:** Within fair use.
 
-### What are the cons of Paperform?
+### Cons
 
 - **Tiny free plan:** Only 30 submissions a month.
 - **Partial responses cost more:** They need Pro or higher.
 
-### How much does Paperform cost?
+### Pricing
 
 - **Free:** 30 submissions a month.
 - **Pro:** $49 a month billed yearly, or $59 billed monthly.
@@ -278,24 +278,24 @@ Its rules are detailed. The pricing page lists field rules, form rules, page rul
 
 [![Zoho Forms homepage](/assets/blog/tools/zoho-forms.webp)](https://www.zoho.com/forms/)
 
-### What are the key features of Zoho Forms?
+### Key features
 
 - **Rule types:** Field rules, form rules, page rules and set value actions, each with an advanced version.
 - **Zoho CRM:** A Zoho CRM field and the Zoho CRM integration on every plan.
 - **High caps:** Paid plans start at 10,000 submissions a month on Basic.
 - **AI tools:** Turn a PDF or an image into a form.
 
-### What are the pros of Zoho Forms?
+### Pros
 
 - **Detailed rules:** Many rule types for complex forms.
 - **Made for Zoho teams:** Zoho CRM is on every plan.
 
-### What are the cons of Zoho Forms?
+### Cons
 
 - **Unclear plan limits:** The pricing page leaves it unclear which rule types sit on which plan.
 - **Small free plan:** 3 forms.
 
-### How much does Zoho Forms cost?
+### Pricing
 
 - **Free:** 3 forms and 500 submissions.
 - **Paid plans:** See their pricing page.
@@ -310,24 +310,24 @@ Conditional logic is a core feature on every license and works on fields and on 
 
 [![Gravity Forms homepage](/assets/blog/tools/gravity-forms.webp)](https://www.gravityforms.com/)
 
-### What are the key features of Gravity Forms?
+### Key features
 
 - **Conditional logic:** On every license.
 - **Logic after the fill:** On notifications and confirmation messages.
 - **Advanced Conditional Logic:** An add-on for grouped AND and OR rules.
 - **HubSpot add-on:** From the Basic license.
 
-### What are the pros of Gravity Forms?
+### Pros
 
 - **Your own data:** Entries stay on your own server.
 - **Logic everywhere:** Rules work on fields and on the emails sent after.
 
-### What are the cons of Gravity Forms?
+### Cons
 
 - **No free version:** And no trial.
 - **WordPress only:** It doesn't work on other site builders.
 
-### How much does Gravity Forms cost?
+### Pricing
 
 - **Basic:** $59 a year.
 - **Pro:** $159 a year.

@@ -14,7 +14,7 @@ Things change when a form faces your customers. You may want your own brand on i
 
 Below, we compare 9 Google Forms alternatives by design, logic, price and what happens after submit.
 
-## What should you know about Google Forms alternatives?
+## Key takeaways
 
 - Google Forms is free and quick for internal surveys and quizzes. Forms that face customers often need more: your brand, logic beyond sections, payments or meeting booking.
 - Every other tool below has a free plan. Claritia has a 30-day free trial and imports your Google Forms on every plan.
@@ -73,7 +73,7 @@ It picks up where Google Forms stops. You can import your Google Forms on every 
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** and bring your first Google Form across without retyping a question.
 
-### What are the key features of Claritia?
+### Key features
 
 - **Google Forms import:** On every plan, so you keep your questions.
 - **Logic:** Conditional logic and step skips, with calculations and hidden fields for UTM tags.
@@ -85,20 +85,20 @@ It picks up where Google Forms stops. You can import your Google Forms on every 
 
 *Share a Claritia form by link like a Google Form, or embed it on your site with one script tag.*
 
-### What are the pros of Claritia?
+### Pros
 
 - **Easy move:** Your Google Forms come across for free.
 - **Logic for free:** Conditional logic and calculations are on every plan.
 - **Free teammates:** Every plan has unlimited teammates.
 
-### What are the cons of Claritia?
+### Cons
 
 - **Newer tool:** Its app marketplace and community are smaller than Google's.
 - **No mobile app:** There's no native mobile app.
 - **No built-in meeting booking:** Use a scheduling tool next to it.
 - **No Zapier or Make apps yet:** They're on the way.
 
-### How much does Claritia cost?
+### Pricing
 
 You can try Claritia free for 30 days with no card. Plans are priced by how many emails you send, and every plan has forms, social posts and unlimited teammates.
 
@@ -120,24 +120,24 @@ It keeps the best part of Google Forms, the $0 price. You get unlimited forms an
 
 [![Tally homepage](/assets/blog/tools/tally.webp)](https://tally.so/)
 
-### What are the key features of Tally?
+### Key features
 
 - **Unlimited forms:** Unlimited forms and submissions for free, under fair use.
 - **Payments and calculations:** Both on the free plan.
 - **Free integrations:** Links to Google Sheets and Notion.
 - **Finish screens:** A custom thank-you page and redirect on completion at no cost.
 
-### What are the pros of Tally?
+### Pros
 
 - **Still $0:** The same price as Google Forms, with more features.
 - **Logic for free:** Logic is on the free plan.
 
-### What are the cons of Tally?
+### Cons
 
 - **Free plan branding:** Free forms show Tally branding.
 - **Teams cost more:** Team collaboration and custom domains need Pro.
 
-### How much does Tally cost?
+### Pricing
 
 - **Free:** $0, unlimited forms and submissions under fair use.
 - **Pro:** $24 a month billed yearly, or $29 billed monthly.
@@ -153,24 +153,24 @@ It's a good fit if your team shares form work, like it does in Google Forms, sin
 
 [![Fillout homepage](/assets/blog/tools/fillout.webp)](https://www.fillout.com/)
 
-### What are the key features of Fillout?
+### Key features
 
 - **Unlimited seats:** On every plan.
 - **Big free plan:** 1,000 responses a month.
 - **Logic and payments:** Both on the free plan.
 - **Spreadsheet links:** Google Sheets and Airtable at no cost.
 
-### What are the pros of Fillout?
+### Pros
 
 - **Built for teams:** Everyone can build forms together, as in Google Forms.
 - **Sheets for free:** Answers can still land in Google Sheets.
 
-### What are the cons of Fillout?
+### Cons
 
 - **Free plan branding:** Free forms carry a Fillout badge.
 - **Partial submissions cost more:** They're a Business feature.
 
-### How much does Fillout cost?
+### Pricing
 
 - **Free:** $0, with 1,000 responses a month.
 - **Starter:** $15 a month, billed yearly.
@@ -185,24 +185,24 @@ Built-in AI suggests questions and designs, results appear as answers come in, a
 
 [![Microsoft Forms homepage](/assets/blog/tools/microsoft-forms.webp)](https://www.microsoft.com/en-us/microsoft-365/online-surveys-polls-quizzes)
 
-### What are the key features of Microsoft Forms?
+### Key features
 
 - **Free:** With a Microsoft account.
 - **Excel:** Answers open in Excel.
 - **Quizzes and polls:** The same kinds you'd make in Google Forms.
 - **High limits:** Up to 5,000,000 responses per form on business and school accounts.
 
-### What are the pros of Microsoft Forms?
+### Pros
 
 - **Familiar:** It works much like Google Forms, inside Microsoft 365.
 - **Room to grow:** Very high response limits on business and school accounts.
 
-### What are the cons of Microsoft Forms?
+### Cons
 
 - **Free limit:** Free accounts take up to 200 responses per form.
 - **Simple design:** Design and logic are about as simple as Google Forms.
 
-### How much does Microsoft Forms cost?
+### Pricing
 
 - **Free:** With a Microsoft account, up to 200 responses per form.
 - **Business and school:** Comes with Microsoft 365. See their pricing page.
@@ -217,24 +217,24 @@ It shows one question at a time with polished design that fits a brand, so it's 
 
 [![Typeform homepage](/assets/blog/tools/typeform.webp)](https://www.typeform.com/)
 
-### What are the key features of Typeform?
+### Key features
 
 - **One-question layout:** Shows one question at a time.
 - **Design:** Strong design controls and many templates.
 - **Logic:** Sends people down different paths.
 - **Users:** Up to 5 users on Business.
 
-### What are the pros of Typeform?
+### Pros
 
 - **Brand-ready forms:** Polished design that fits a brand.
 - **Smart paths:** Logic changes the questions for each person.
 
-### What are the cons of Typeform?
+### Cons
 
 - **Tight Basic plan:** 100 responses a month and 1 user.
 - **Low free cap:** The free plan has a low response cap.
 
-### How much does Typeform cost?
+### Pricing
 
 - **Basic:** $28 a month billed yearly ($39 monthly).
 - **Plus:** $56 a month, billed yearly.
@@ -248,24 +248,24 @@ Submissions can become PDFs, flow into CRMs and spreadsheets, and be managed in 
 
 [![Jotform homepage](/assets/blog/tools/jotform.webp)](https://www.jotform.com/)
 
-### What are the key features of Jotform?
+### Key features
 
 - **Templates:** A very large template library.
 - **Widgets:** Many widgets for special fields like signatures and payments.
 - **Mobile apps:** For filling and managing forms.
 - **HIPAA features:** On Gold and Enterprise.
 
-### What are the pros of Jotform?
+### Pros
 
 - **Range:** It covers far more form types than Google Forms.
 - **Forms on the go:** Mobile apps for filling and managing forms.
 
-### What are the cons of Jotform?
+### Cons
 
 - **Small free plan:** It stops at 5 forms and 100 submissions a month.
 - **Single user:** Plans below Enterprise are for one user.
 
-### How much does Jotform cost?
+### Pricing
 
 - **Free:** 5 forms and 100 submissions a month.
 - **Bronze:** $34 a month billed yearly ($39 monthly).
@@ -280,24 +280,24 @@ Forms can take bookings and Stripe payments, send contracts for e-signature thro
 
 [![Paperform homepage](/assets/blog/tools/paperform.webp)](https://paperform.co/)
 
-### What are the key features of Paperform?
+### Key features
 
 - **Page-style editor:** Room for content around your questions.
 - **Unlimited users and forms:** On every plan.
 - **Unlimited submissions:** On paid plans, under fair use.
 - **Free trial:** 7 days with no card needed.
 
-### What are the pros of Paperform?
+### Pros
 
 - **Room to explain:** Text and images sit between your questions.
 - **Whole team included:** Unlimited users on every plan.
 
-### What are the cons of Paperform?
+### Cons
 
 - **Small free plan:** It takes 30 submissions a month.
 - **Higher price:** Paid plans start higher than most here.
 
-### How much does Paperform cost?
+### Pricing
 
 - **Free:** 30 submissions a month.
 - **Pro:** $49 a month billed yearly, or $59 billed monthly.
@@ -311,7 +311,7 @@ Forms support many field types, subforms, payments, and multi-level approvals, a
 
 [![Zoho Forms homepage](/assets/blog/tools/zoho-forms.webp)](https://www.zoho.com/forms/)
 
-### What are the key features of Zoho Forms?
+### Key features
 
 - **Zoho CRM:** A close link with Zoho CRM.
 - **Unlimited forms:** On paid plans.
@@ -319,17 +319,17 @@ Forms support many field types, subforms, payments, and multi-level approvals, a
 - **Users:** Up to 10 users on Standard.
 - **Mobile app:** For collecting answers on the go.
 
-### What are the pros of Zoho Forms?
+### Pros
 
 - **High caps:** Plenty of room on paid plans.
 - **Zoho fit:** Works closely with Zoho CRM.
 
-### What are the cons of Zoho Forms?
+### Cons
 
 - **Small free plan:** 3 forms and 1 user.
 - **Best inside Zoho:** It fits best inside the Zoho world.
 
-### How much does Zoho Forms cost?
+### Pricing
 
 - **Free:** 3 forms, 500 submissions a month and 1 user.
 - **Basic:** 10,000 submissions a month.
@@ -345,24 +345,24 @@ It summarizes results with charts and AI-sorted themes for open answers, and it 
 
 [![SurveyMonkey homepage](/assets/blog/tools/surveymonkey.webp)](https://www.surveymonkey.com/)
 
-### What are the key features of SurveyMonkey?
+### Key features
 
 - **Survey analysis:** Tools for reading results.
 - **Yearly responses:** 15,000 responses a year on Advantage.
 - **Team plans:** For 3 or more users.
 - **Extra responses:** $0.15 each on paid plans.
 
-### What are the pros of SurveyMonkey?
+### Pros
 
 - **Deeper results:** Tools to read and share what people said.
 - **Room for teams:** Team plans cover 3 or more users.
 
-### What are the cons of SurveyMonkey?
+### Cons
 
 - **Tight free plan:** Basic allows 10 questions per survey and limited responses.
 - **Costly monthly plan:** Standard costs $149 a month for 1,000 responses.
 
-### How much does SurveyMonkey cost?
+### Pricing
 
 - **Basic:** Free, with 10 questions per survey and limited responses.
 - **Standard:** $149 a month billed monthly, for 1,000 responses.

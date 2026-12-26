@@ -74,8 +74,7 @@ Pictures: `assets/blog/ui/ui-*.webp` are Claritia's own panels (say "sample data
 
 ## Shape
 
-Every article: a short opening that answers the question, the banner, `## What should you know about <keyword>?` (the main
-points), then the body, `## FAQs about <keyword>` with 4 to 6 real questions, and `## How do you get started with Claritia?`. Write as long as the subject needs, usually 1,400 to 2,600 words. Add the thing
+Every article: a short opening that answers the question, the banner, `## Key takeaways`, then the body, `## FAQs about <keyword>` with 4 to 6 real questions, and `## How do you get started with Claritia?`. Write as long as the subject needs, usually 1,400 to 2,600 words. Add the thing
 nobody else has: a price worked out at real list sizes, a chart, a copy-and-paste email, a checklist from our own product.
 
 - **Pricing:** the answer in one line, a table of plans, a chart by list size, what the bill counts, costs people miss, how
@@ -91,18 +90,30 @@ Each article must stand on its own. Never copy a paragraph from another article;
 
 ## Headings (the owner's rule)
 
-Headings are boring, repetitive and question-driven. **Never write a punchy heading.** Each one is a question someone would type
-into Google about the keyword, or a plain "How to …". `tools/blog-check.py` stops a draft that breaks this.
+Main headings are plain questions about the keyword. The points under them are plain, numbered list headings. **Never write a
+punchy heading.** `tools/blog-check.py` stops a draft that breaks this.
 
-- Start with What, Why, How, Which, When, Where, Who, Is, Are, Do, Does, Can, Should or Will, and end with "?". "How to …" has no "?".
-- Name the keyword or the product in every heading, so it makes sense alone: "How much does Later cost?", never "What it costs".
+**Main headings (`##`)**
+- Ask what someone would type into Google, starting with What, Why, How, Which, When, Is, Does or Can: "How much does Later cost?"
+  "How to …" is fine too, with no "?".
+- Name the keyword or the product, so the heading makes sense alone: never "What it costs".
 - Repeat the same patterns: What is X? How does X work? Why use X? When should you use X? How to choose X. How much does X cost?
-  Is X worth it? What are the hidden costs of X? What are the pros of X? What are the cons of X? What are the key features of X? Which is
-  cheaper, X or Y? Which should you choose, X or Y? What are common X mistakes? How does Claritia help with X?
+  Is X worth it? What are the hidden costs of X? Which is cheaper, X or Y? What are common X mistakes? How does Claritia help with X?
+- Plain fixed ones: `## Key takeaways`, `## FAQs about <keyword>`, `## 3. MailerLite`, `## Step 3: Test the form`.
+
+**Headings under them (`###`)**
+- Several points under one question become a numbered list, in short plain words: under "What are the best practices for lead
+  capture?" write "1. Keep the lead capture form short", "2. Track where each lead came from". Same for mistakes, types, tools,
+  examples, ways to save and email templates.
+- Don't repeat the question for each point. "1. Search engines", not "How does search bring inbound leads?".
+- Tool reviews use `### Key features`, `### Pros`, `### Cons` and `### Pricing`. Plans are named plainly: "Typeform Basic plan".
+- Only the FAQs use questions for every `###`.
+- A short list can stay as bullets. Use list headings when each point has a sentence or more of its own.
+
+**Always**
 - Never write about searchers or the article: no "Why people look for…", "How we chose" or "The tools side by side".
 - No wordplay, metaphors, teasers, verdicts, colons with a payoff, or made-up names from the article's example.
-- The section must answer its heading, and no two headings in an article are the same.
-- Numbered names stay plain: `## 3. MailerLite`, `### 2. Quote request form`. Steps are `## Step 3: How to …`.
+- The section must answer its heading.
 - Titles follow the same rule: "8 Best Typeform Alternatives in 2026: Features and Pricing", "Later Pricing 2027: Plans, Limits and Costs".
 
 ## Voice

@@ -1,5 +1,5 @@
 ---
-title: Flodesk Pricing 2027: What's Included and What Isn't
+title: Flodesk Pricing 2027: Plans, Limits and Costs
 description: Flodesk charges one flat price at any list size. See the monthly and yearly cost, what each plan leaves out, and the list size where a flat price pays off.
 category: Email
 kind: price
@@ -15,7 +15,7 @@ A flat price is unusual in email, and it changes the question you need to ask. W
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** if you'd like email, social posts and forms on one plan that your whole team can use.
 
-## Main points
+## Key takeaways
 
 - [Flodesk](https://flodesk.com/pricing) has a free plan and two paid ones: Email ($46) and Everything ($99). Paying yearly brings them to $38 and $79 a month.
 - Both paid plans include unlimited subscribers and unlimited emails.
@@ -25,7 +25,7 @@ A flat price is unusual in email, and it changes the question you need to ask. W
 
 These prices come from Flodesk's own page. We read it on December 22, 2026, and they're in US dollars.
 
-## Flodesk's plans side by side
+## How much does Flodesk cost?
 
 | | Free | Email | Everything |
 |---|---|---|---|
@@ -45,7 +45,7 @@ There's a 14-day trial of the paid plans, and you don't need a card to start it.
 
 [![Flodesk's homepage, showing its designed email templates](/assets/blog/tools/flodesk.webp)](https://flodesk.com/)
 
-## At what list size is Flodesk a good deal?
+## When is Flodesk worth the price?
 
 Here's what the same $46 works out to for every 1,000 people on your list:
 
@@ -75,7 +75,7 @@ Say you run a pottery studio with 1,200 people on your list. A tool like MailerL
 
 If your list has sat at 700 for two years, a flat price is mostly paying for room you don't use. It's good to weigh that up before you fall for the templates, which are lovely.
 
-## What isn't included in the Email plan?
+## What does the Flodesk Email plan not include?
 
 The word "unlimited" covers subscribers and sends. A few other things have edges, and it's kinder to find them now than halfway through a launch.
 
@@ -89,14 +89,25 @@ The word "unlimited" covers subscribers and sends. A few other things have edges
 
 ## How to pay less for Flodesk
 
-1. **Pick Email first, even if you plan to sell.** Upgrade in the month your product is ready, so you aren't paying an extra $53 a month while you're still writing it.
-2. **Go monthly for a short season, then yearly.** Three months at $46 is $138. If you're still sending happily by then, the yearly price is a safe bet.
-3. **Use the free plan to collect names early.** You can put up a form and a landing page at no cost, then start paying when there's someone to write to.
-4. **Count what Everything would replace.** If you already pay for a checkout tool or a sales page builder, add those bills up. When they come to more than $53 a month, moving up can lower your total.
+### 1. Start with the Email plan
+
+Upgrade in the month your product is ready, so you aren't paying an extra $53 a month while you're still writing it.
+
+### 2. Pay monthly first, then yearly
+
+Three months at $46 is $138. If you're still sending happily by then, the yearly price is a safe bet.
+
+### 3. Use the free plan to collect names early
+
+You can put up a form and a landing page at no cost, then start paying when there's someone to write to.
+
+### 4. Count what Everything would replace
+
+If you already pay for a checkout tool or a sales page builder, add those bills up. When they come to more than $53 a month, moving up can lower your total.
 
 You'll notice "clean your list" isn't here. With most tools that's the first tip. With Flodesk it won't change the bill, though it still helps your emails reach the inbox.
 
-## What would the same work cost in Claritia?
+## Is Claritia cheaper than Flodesk?
 
 If you're a team of one who only sends email, Flodesk is cheaper than [Claritia](/pricing) at every size, and you can stop reading here with a clear conscience.
 
@@ -118,7 +129,7 @@ What you get for the money is different too. Claritia plans a whole [campaign](/
 
 *One line at the top became nine pieces on a calendar. The restaurant and its menu are sample data.*
 
-## Questions
+## FAQs about Flodesk pricing
 
 ### Does Flodesk have a free plan?
 
@@ -128,7 +139,7 @@ Yes, there's a plan at $0 a month. It covers forms, landing pages and a link-in-
 
 No. That's the main idea behind it. The company says the price stays the same at any list size, on both paid plans.
 
-### How much is Flodesk for a year?
+### How much is Flodesk per year?
 
 About $456 for Email and $948 for Everything. Paying month by month for the same year would be $552 and $1,188.
 
@@ -140,7 +151,7 @@ On Everything, up to three can. Email lists a single seat for the owner, so chec
 
 It depends on size. Mailchimp Standard is $20 at 500 contacts and $60 at 2,500, so the two cross somewhere in between. Our [Flodesk and Mailchimp comparison](/blog/flodesk-vs-mailchimp) looks at the features as well.
 
-## Get started
+## How do you get started with Claritia?
 
 Take two numbers with you to Flodesk's pricing page: the size you expect your list to be a year from now, and the number of logins you need. If the first is over 5,000 and the second is one, it's a strong choice.
 

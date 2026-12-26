@@ -1,5 +1,5 @@
 ---
-title: Marketing Automation for Real Estate: Follow Up Every Lead (2027)
+title: Marketing Automation for Real Estate: Setup and Examples (2027)
 description: Use marketing automation in real estate to answer every inquiry fast. See the path for six lead sources, who gets told, when to wait and when to stop.
 category: Workflows
 kind: workflow
@@ -12,7 +12,7 @@ If you've ever found a three-day-old inquiry while standing in someone's drivewa
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to make a showing request form that writes back to people while you're out on a viewing.
 
-## Main points
+## Key takeaways
 
 - Sort your setup by where the lead came from. A person at your open house and a person on a listing site need different first replies.
 - The automatic reply buys you time. A human still has to call, so every path needs one name on it.
@@ -20,7 +20,7 @@ If you've ever found a three-day-old inquiry while standing in someone's drivewa
 - Claritia doesn't include a CRM, lead scores or a booking calendar. If those are what you need, pay for Follow Up Boss first.
 - Split people by what they ask for, never by who they seem to be. Fair housing rules cover your automated messages too.
 
-## Six sources and how each one reaches you
+## Where do real estate leads come from?
 
 We'll use a pretend team, Marlow & Reyes, who sell homes around a lake. There are two agents, Tess and Omar, plus an assistant named June. Here's where their inquiries come from.
 
@@ -35,7 +35,7 @@ We'll use a pretend team, Marlow & Reyes, who sell homes around a lake. There ar
 
 Look at the third column before you buy anything. If most of your leads come from the second and third rows, an email tool can't fix the problem on its own, because it never sees them arrive.
 
-## The first ten minutes
+## How does marketing automation for real estate work?
 
 This is the path for a form on your own website. The others borrow from it.
 
@@ -52,9 +52,9 @@ Only one line in that email needs real care, and it's the promise. "Omar will ca
 
 *A form with a fork in it. This sample sorts by team size, and yours might sort by "buying" or "selling." Sample data.*
 
-## Setting up each path
+## How to automate follow-up for each real estate lead source
 
-### Listing sites
+### 1. Listing sites
 
 These leads often ask about a home that's already under contract. So the first thing your path needs is an honest answer about whether it's available, and that means someone has to keep the status up to date.
 
@@ -62,7 +62,7 @@ Follow Up Boss says it connects with more than 200 lead sources, and it can shar
 
 **Watch for:** the same person asking about four homes in one evening. Without a check for duplicates, they'll get four cheerful introductions. Ask your CRM how it treats a second inquiry from the same email address.
 
-### Facebook lead ads
+### 2. Facebook ads
 
 A lead ad collects the name inside Facebook, so your website never sees it. Follow Up Boss lists a connection for this. Claritia doesn't. It has the Meta Pixel for measuring ads, but it doesn't collect the answers from that kind of form.
 
@@ -70,7 +70,7 @@ There's another way that suits small budgets. Point the ad at a page with your o
 
 **Watch for:** people who don't remember filling anything in. Name the ad in your first line, such as "You asked for our list of lake homes with docks."
 
-### Open house sign-ins
+### 3. Open house sign-ins
 
 Everyone arrives at once, so this path starts differently. Set the reply to go out right after they sign in, with a link to the info sheet. It's helpful while they're still in the kitchen.
 
@@ -78,17 +78,17 @@ Add one question that does the sorting: "What brings you by today?" with choices
 
 **Watch for:** a house with no signal. Test the tablet in the hallway before the doors open, and bring paper anyway.
 
-### Calls, texts and signs
+### 4. Calls and yard signs
 
 Automation can't pick up the phone, but it can stop a caller from vanishing. After each call, whoever answered fills in a short form of their own: name, number, which home, what was promised. That puts the caller on the same path as the others, minus the "thanks for reaching out" email.
 
 A QR code on the sign helps too. It lets someone outside at 9 p.m. ask for the details without having to talk to anybody.
 
-### Referrals
+### 5. Referrals
 
 Leave these alone. A person sent by a friend should hear a voice, and an instant template makes the friend look less close to you than they said. The one automatic step we'd keep is a reminder to thank whoever sent them.
 
-## What happens after the first day
+## How to follow up with real estate leads after the first day
 
 Most people aren't ready on the day they write. Here's how Marlow & Reyes handle the weeks that follow, depending on what the person said.
 
@@ -107,13 +107,13 @@ If you use a CRM, moving the lead to a new stage can do the same job.
 
 For what these messages could say, our guide to [real estate email](/blog/email-marketing-for-real-estate) has six written out for buyers and sellers.
 
-### Evenings, weekends and texts
+### When should you send automatic texts to real estate leads?
 
 Emails can go out at any hour. For anything that makes a phone buzz, hold it until morning. If your reply goes out at 11 p.m., it should say when you'll be awake: "We're back at 8, and Tess will call you then."
 
 Only text people who've agreed to it. The simplest way is a separate box on the form that isn't ticked for them. In Claritia, texts go through your own Twilio account, and when a text can't be sent, it falls back to email.
 
-## Fair housing rules apply to forks as well
+## How do fair housing rules apply to real estate marketing automation?
 
 A fork decides who gets which message, so it's worth a careful look. Under the US Fair Housing Act, ads can't show a preference or a limit based on a protected trait, and you shouldn't choose who gets a listing email by one either. [The federal rule](https://www.law.cornell.edu/cfr/text/24/100.75) is short enough to read over coffee.
 
@@ -122,7 +122,7 @@ A fork decides who gets which message, so it's worth a careful look. Under the U
 
 If someone asks about the north shore, send the north shore. When you're not sure about a question on your form, ask your broker or a lawyer before it goes live.
 
-## Find the leak with a one-week log
+## How to measure your real estate lead response time
 
 Before you automate anything, write down every inquiry for a week. It can be a sheet of paper. This is a sample from our pretend team.
 
@@ -138,7 +138,7 @@ Tess had assumed the website was the problem. The log says it's doing fine, and 
 
 Do the log again a month later. If the gap is shorter, it's working.
 
-## A test for a quiet Tuesday
+## How to test marketing automation for real estate
 
 It helps to do this with everyone on the team, because each person sees a different part.
 
@@ -150,7 +150,7 @@ It helps to do this with everyone on the team, because each person sees a differ
 
 Then ask, "What if Omar's on a plane?" If the answer is a shrug, choose a backup now.
 
-## Which software should you use?
+## Which marketing automation software is best for real estate?
 
 | | [Follow Up Boss](https://www.followupboss.com/pricing) | [Claritia](/solutions/real-estate) |
 |---|---|---|
@@ -174,33 +174,33 @@ On the $49 plan every lead can go to one Slack channel. Sending leads to differe
 
 **Use both** if you can. Billed yearly, that's $213 a month for Marlow & Reyes. The two don't have a ready-made connection on our integrations page, so plan on a **webhook**, which passes each form answer along on its own. You'd want someone technical to set that up. If you'd like a CRM that Claritia already connects to, look at HubSpot or Pipedrive.
 
-## Questions
+## FAQs about marketing automation for real estate
 
 ### What is marketing automation in real estate?
 
 It's a set of messages and alerts that run when someone asks about a home, signs in at an open house or wants to know what theirs is worth. It replies at once and makes sure a person follows up.
 
-### What should I automate first?
+### What should I automate first in real estate marketing?
 
 The path with the longest wait in your one-week log. For many small teams that'll be open houses or ads, since those arrive when you're busiest.
 
-### Will people know the first reply is automatic?
+### Will real estate leads know the first reply is automatic?
 
 Often, and that's fine. They mind far less when it answers their question and says who'll call. Avoid pretending you typed it from the car.
 
-### How many times should I follow up?
+### How many times should I follow up with a real estate lead?
 
 Two or three short messages in the first week is plenty for someone who asked about a certain home. After that, once a month works if they've agreed to hear from you.
 
-### Can Claritia book showings?
+### Can Claritia book real estate showings?
 
 No, it has no booking calendar. A form can ask for two times that suit the person, and you confirm one. If you already use a scheduling tool, put its link in the first reply.
 
-### Do solo agents need this?
+### Do solo real estate agents need marketing automation?
 
 You may need it most, because there's nobody to cover for you. Start with one form, one honest reply and an alert to your phone.
 
-## Get started
+## How do you get started with Claritia?
 
 Keep the one-week log. You don't have to buy or change anything, and by Sunday you'll know which source to fix first.
 

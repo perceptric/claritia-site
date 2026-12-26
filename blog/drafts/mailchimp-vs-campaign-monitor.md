@@ -13,7 +13,7 @@ Each tool is generous in one place and careful in another. So the useful thing t
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to invite the whole office and plan your next campaign together.
 
-## Main points
+## Key takeaways
 
 - Campaign Monitor allows unlimited users on every plan. Mailchimp allows three on Essentials and five on Standard.
 - For five people or fewer, Mailchimp Standard is cheaper than Campaign Monitor Essentials at every size we checked.
@@ -23,7 +23,7 @@ Each tool is generous in one place and careful in another. So the useful thing t
 
 The prices below are the full monthly ones from [Mailchimp](https://mailchimp.com/pricing/marketing/) and [Campaign Monitor](https://www.campaignmonitor.com/pricing/), read on December 22, 2026.
 
-## First limit: how many people need to log in?
+## How many users can log in to Mailchimp and Campaign Monitor?
 
 A regional museum has 8,000 people on its list. Nine of its staff touch the newsletter: two in marketing, three curators, the shop manager, the events pair and a director who likes to read everything first.
 
@@ -37,7 +37,7 @@ Mailchimp Standard would be $135 for that list, and it stops at five seats. The 
 
 If only two or three of you will ever open the tool, you can cross this limit off and move to the next one.
 
-## Second limit: how often do you send?
+## How many emails can you send with Mailchimp and Campaign Monitor?
 
 Here's what each plan allows for every contact, every month:
 
@@ -58,7 +58,7 @@ Daily sending is where Campaign Monitor pays off. Say a job board emails 5,000 p
 
 The two also behave differently when you go over. Mailchimp keeps sending and [adds a charge](https://mailchimp.com/help/about-additional-charges/) to your bill. Campaign Monitor lets you know, then gives you the choice of a bigger plan or paying for the extra emails.
 
-## Price for a small team
+## How much do Mailchimp and Campaign Monitor cost for a small team?
 
 Now suppose neither of those limits touches you. You're a team of three, sending once a week. These are the two plans most teams like yours would compare.
 
@@ -80,7 +80,7 @@ Mailchimp wins every row. The gap is $11 for a tiny list and $119 for one with 2
 
 At the entry level it's almost a tie. Campaign Monitor Lite and Mailchimp Essentials both cost $13 at 500 contacts and $75 at 5,000. Mailchimp gives you twice the emails for that money.
 
-## Design: how do you keep many hands on brand?
+## Which has better email design, Mailchimp or Campaign Monitor?
 
 Both have drag-and-drop editors and good template libraries, and one person can make a handsome email in either. The harder problem is nine people making emails that still look like one museum.
 
@@ -92,7 +92,7 @@ Both have drag-and-drop editors and good template libraries, and one person can 
 
 If a designer codes your emails by hand, look closely at the plans. Campaign Monitor includes custom templates from Lite. In Mailchimp you can build them on Essentials and only send them on Standard.
 
-## If you send email for clients
+## Which is better for agencies, Mailchimp or Campaign Monitor?
 
 Campaign Monitor has a set of tools for agencies: a private label, client billing in their own currency, reports you can share, and templates you can copy between accounts. If you look after a dozen clients, that could save you hours each month. Ask which discounts apply to agency accounts, because the sale we saw on the page left them out.
 
@@ -100,7 +100,7 @@ Mailchimp has a program for agencies and freelancers too. On its regular plans, 
 
 [![Mailchimp's homepage](/assets/blog/tools/mailchimp.webp)](https://mailchimp.com/)
 
-## Would you like to be able to call someone?
+## Do Mailchimp and Campaign Monitor have phone support?
 
 Both save the phone for their top plan, and the prices are far apart for smaller lists.
 
@@ -114,7 +114,7 @@ Both save the phone for their top plan, and the prices are far apart for smaller
 
 Only at the largest size does Mailchimp cost less. Premier also picks a good send time for each campaign and includes a website builder, which is $10 a month extra on the smaller plans.
 
-## A short guide to choosing
+## Which should you choose, Mailchimp or Campaign Monitor?
 
 Pick **Mailchimp** when you're five people or fewer, you send weekly, you want to start free, or you rely on lots of other apps (it connects to over 300, and Campaign Monitor to more than 250).
 
@@ -122,7 +122,7 @@ Pick **Campaign Monitor** when lots of colleagues need access, you send nearly e
 
 Pick **neither yet** if you're still deciding what to send. A free plan somewhere and three months of practice will teach you more than a bigger bill.
 
-## When the whole team works on more than email
+## Is Claritia an alternative to Mailchimp and Campaign Monitor?
 
 At that museum, the newsletter is one piece of each exhibition. There's also a members' evening to fill, posts to write and a page for school groups. Nine people can log in to an email tool and still not know who's doing the Instagram post.
 
@@ -136,7 +136,7 @@ There's no limit on teammates. For 8,000 people at four emails a month, the pric
 
 Campaign Monitor is ahead on agency billing, locked sections and phone help. If those are why you're looking, it deserves your trial first. For anyone leaving Mailchimp, we've written down [what moves across and what doesn't](/blog/move-from-mailchimp-to-claritia).
 
-## Questions
+## FAQs about Mailchimp vs Campaign Monitor
 
 ### Is Campaign Monitor more expensive than Mailchimp?
 
@@ -146,19 +146,19 @@ On the main plans, yes, at every size we compared. It can work out cheaper if yo
 
 No, only a trial. It lasts 30 days, and you can load 500 contacts and send 500 emails in that time. Mailchimp's free plan covers 250 contacts with no end date.
 
-### Which is better for nonprofits?
+### Which is better for nonprofits, Mailchimp or Campaign Monitor?
 
 The discount is the same, 15% with either one. If volunteers help with your emails, Campaign Monitor's unlimited users are a real help. We go further into this in [Mailchimp for nonprofits](/blog/mailchimp-for-nonprofits).
 
-### Do unsubscribed contacts count toward the price?
+### Do Mailchimp and Campaign Monitor charge for unsubscribed contacts?
 
 In Mailchimp they do, until you archive them. Campaign Monitor's pricing page doesn't say either way, so ask before you upload an older list.
 
-### Can I switch from Mailchimp to Campaign Monitor?
+### Can you switch from Mailchimp to Campaign Monitor?
 
 Yes. Export your audience, import it, and rebuild your templates and automated emails. If your emails are hand-coded, that part is quicker, since you can bring the code with you.
 
-## Get started
+## How do you get started with Claritia?
 
 Write down the names of everyone who'd need to log in, then your number of sends last month. If the list of names is longer than five, begin with Campaign Monitor's trial. If it's short, price Mailchimp.
 

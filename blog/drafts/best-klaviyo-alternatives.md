@@ -12,7 +12,7 @@ Klaviyo is excellent at what it does. Many smaller shops leave because of who it
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** and pay for the emails you send, however many past customers you keep on file.
 
-## Main points
+## Key takeaways
 
 - Klaviyo's Email plan is $100 a month at 5,000 active profiles and $150 at 10,000. An active profile is anyone it can email.
 - At four emails a month to everyone, those same lists cost $59 and $79 in [Claritia](/), and $10 and $30 in Shopify Messaging.
@@ -22,7 +22,7 @@ Klaviyo is excellent at what it does. Many smaller shops leave because of who it
 
 Every price comes from the company's own page, read on December 22, 2026, before tax.
 
-## First, see who you're paying for
+## Why is Klaviyo so expensive?
 
 Imagine a yarn shop with 5,000 active profiles. When the owner looks closer, 3,100 of them signed up for the newsletter. The other 1,900 typed an email address at checkout, bought some wool and never asked for more.
 
@@ -30,7 +30,7 @@ Klaviyo [counts both groups](https://help.klaviyo.com/hc/en-us/articles/11500097
 
 There's a fix inside Klaviyo as well. You can suppress the 1,900, which tells Klaviyo to stop emailing them and stop counting them, then choose the smaller plan yourself. Our [Klaviyo pricing guide](/blog/klaviyo-pricing) walks through it. If that solves the problem, you can close this page with a clear conscience.
 
-## Which jobs does each tool cover?
+## Which Klaviyo alternatives have cart reminders, SMS and social posts?
 
 A small store leans on four things: a cart reminder, texts, emails about new products and posts. No tool here covers all four equally well, so tick the ones that earn you money.
 
@@ -46,7 +46,7 @@ A small store leans on four things: a cart reminder, texts, emails about new pro
 | Moosend | Tracks carts; ask which plan | Not on its plan list | Not on its plan list |
 | Flodesk | Ready-made template | Not on its plan list | Link-in-bio page |
 
-## What 5,000 and 10,000 shoppers cost
+## How much do Klaviyo alternatives cost for 5,000 and 10,000 contacts?
 
 | Tool and plan | 5,000 | 10,000 |
 |---|---|---|
@@ -61,7 +61,7 @@ A small store leans on four things: a cart reminder, texts, emails about new pro
 
 These are all month-to-month prices. Claritia and Shopify charge by email, so their figures assume four emails a month to each person. [Privy](https://www.privy.com/pricing) starts at $30 for 1,500 people and doesn't list bigger sizes. Shopify Messaging also needs a Shopify plan, which you'd be paying for already.
 
-## 1. Claritia: for stores that sell through launches
+## 1. Claritia
 
 Some shops live on carts. Others live on moments: a new dye lot, a holiday box, a workshop with twelve seats. If that's you, [Claritia](/) may be a better match than any store-flow tool. Tell it what's launching, and it plans a run of emails and posts around the date, along with a sign-up form for early access.
 
@@ -80,7 +80,7 @@ It connects to Shopify, so a new order can start a thank-you or a "how to care f
 
 **Cost:** from $49 a month, which includes 10,000 emails and posting to five social accounts. Contacts have no limit. We're the makers of Claritia, so please weigh our enthusiasm accordingly.
 
-## 2. Omnisend: the nearest thing to Klaviyo for less
+## 2. Omnisend
 
 [Omnisend](https://www.omnisend.com/) thinks the way Klaviyo thinks. Orders, carts and browsing decide who gets what. The welcome, cart and after-purchase workflows come ready to edit, and it works with Shopify, WooCommerce, BigCommerce and Wix.
 
@@ -90,7 +90,7 @@ The move is about as painless as these things get. Its team brings over your lis
 
 **Cost:** free for 250 contacts and 500 emails a month. Standard is $16 for 500 contacts, billed monthly.
 
-## 3. Shopify Messaging: the one you may already have
+## 3. Shopify Messaging
 
 If your store runs on Shopify, you have an email tool in your admin right now. [Shopify Messaging](https://www.shopify.com/email-marketing), once called Shopify Email, pulls in your logo, products and prices. It has ready-made welcome, win-back and upsell automations.
 
@@ -102,7 +102,7 @@ You get 10,000 emails free each month, then pay $1 for every extra 1,000. A shop
 
 **Cost:** $0 up to 10,000 emails, and [reminders about abandoned checkouts are always free](https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/email/pricing).
 
-## 4. Privy: for turning visitors into subscribers
+## 4. Privy
 
 Popups are the star of [Privy](https://www.privy.com/). You can show an offer when someone's about to leave, run a spin-to-win wheel or suggest one more item to a shopper with something in the cart.
 
@@ -112,7 +112,7 @@ Like Klaviyo, it charges for people you can email. The difference is that sends 
 
 **Cost:** $30 a month for up to 1,500 contacts, with 250 text credits.
 
-## 5. MailerLite: for shops with a simple newsletter
+## 5. MailerLite
 
 A small ceramics studio that sends two emails a month doesn't need a data platform. [MailerLite](https://www.mailerlite.com/) connects to Shopify and WooCommerce, drops products into an email and can start an automation after a purchase.
 
@@ -124,7 +124,7 @@ It's also fair about counting. Anyone who unsubscribes or bounces drops out of y
 
 **Cost:** $49 a month for 5,000 subscribers on Comfort, or $44.10 if you pay for the year.
 
-## 6. GetResponse: for stores that also teach
+## 6. GetResponse
 
 Perhaps you sell sourdough starters and run a baking class. [GetResponse](https://www.getresponse.com/) can handle the shop emails and the lesson. Marketer has cart recovery, promo codes and web push messages, and Creator adds webinars and courses for $14 more at 5,000 contacts.
 
@@ -134,7 +134,7 @@ Perhaps you sell sourdough starters and run a baking class. [GetResponse](https:
 
 **Cost:** Marketer is $95 a month at 5,000 contacts, close to Klaviyo's $100. The gap opens later, at $215 against $400 for 25,000.
 
-## 7. Moosend: for browse-based emails on a budget
+## 7. Moosend
 
 [Moosend](https://moosend.com/) lists triggers for someone viewing a page or a product, which is handy to have at this price. They let you write to a person who looked at the same boots twice this week.
 
@@ -144,7 +144,7 @@ Perhaps you sell sourdough starters and run a baking class. [GetResponse](https:
 
 **Cost:** $48 a month for 5,000 contacts with unlimited emails.
 
-## 8. Flodesk: for a few beautiful products
+## 8. Flodesk
 
 If you sell a short range and care a lot about how your emails look, [Flodesk](https://flodesk.com/) is a pleasure. The bill stays the same at any list size, so all those one-time buyers cost nothing extra.
 
@@ -154,13 +154,13 @@ If you sell a short range and care a lot about how your emails look, [Flodesk](h
 
 **Cost:** $46 a month, or $38 paid yearly. More in our [Flodesk pricing guide](/blog/flodesk-pricing).
 
-## A two-tool setup worth considering
+## Can you use Claritia with Shopify checkout reminders?
 
 Shopify owners don't have to pick one tool for everything. You could leave Shopify's free checkout reminders switched on and use Claritia for launches, newsletters and posts. At 5,000 shoppers and four emails a month, the pair costs $59.
 
 It needs one careful habit. When someone unsubscribes in one tool, make sure the other one knows. Set a weekly reminder to compare the two lists, because writing to a person who said no is the fastest way to lose their goodwill.
 
-## When a small store should keep Klaviyo
+## When should you stay with Klaviyo?
 
 - **Your flows are earning.** Open the report for your automated emails. If they bring in many times the bill, a cheaper tool could cost you sales.
 - **You time messages to buying habits.** Reorder reminders and predicted spending are Klaviyo's home ground.
@@ -169,9 +169,9 @@ It needs one careful habit. When someone unsubscribes in one tool, make sure the
 
 Klaviyo bills month by month, so waiting until after your busy season costs you very little. We'd do that before we'd move a store in November.
 
-## Questions
+## FAQs about Klaviyo alternatives
 
-### What's the best Klaviyo alternative for Shopify?
+### What is the best Klaviyo alternative for Shopify?
 
 Start with Shopify Messaging if your needs are basic, since it's built in. Move to Omnisend when you want richer flows, or to Claritia when you want help planning launches across email and social.
 
@@ -183,15 +183,15 @@ It does if it can email them, and that includes people who only gave an address 
 
 [Sender](https://www.sender.net/pricing/) lists a cart trigger on its free plan, which holds 2,500 subscribers and 15,000 emails a month with its logo shown. Shopify's checkout reminders are free too.
 
-### Why isn't Mailchimp on this list?
+### Is Mailchimp a good Klaviyo alternative?
 
 At 5,000 contacts its Standard plan is $100, the same as Klaviyo, and it counts unsubscribed people as well. It's a good tool, and we cover it in [Klaviyo vs Mailchimp](/blog/klaviyo-vs-mailchimp).
 
-### Can I bring my flows with me?
+### Can I move my Klaviyo flows to another tool?
 
 Omnisend rebuilds them for you. With the others, copy the text and the wait times first, then set them up again. A few flows often bring in most of the sales, so begin with those.
 
-## Get started
+## How do you get started with Claritia?
 
 Open Klaviyo, look at your active profiles and find out how many of them ever joined your list. The answer tells you whether to tidy up, or to look for a tool that counts differently.
 

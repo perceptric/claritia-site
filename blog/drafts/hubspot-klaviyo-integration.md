@@ -1,5 +1,5 @@
 ---
-title: HubSpot Klaviyo Integration: Do You Need Both? (2027)
+title: HubSpot Klaviyo Integration: How to Connect Them and Costs (2027)
 description: How the HubSpot Klaviyo integration works, what syncs, what it costs from $29 a month, and a quick overlap test that shows if you need both tools at all.
 category: Integrations
 kind: integration
@@ -12,7 +12,7 @@ Before you install anything, find out how many people are in both tools. If the 
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to see whether one marketing tool beside your HubSpot CRM would cover what you do today.
 
-## Main points
+## Key takeaways
 
 - The app brings HubSpot contacts and deal changes into Klaviyo, and shows Klaviyo opens and clicks on each HubSpot contact.
 - You'll pay three bills: Klaviyo, HubSpot if you're on a paid plan, and KAV Labs for the link.
@@ -20,7 +20,7 @@ Before you install anything, find out how many people are in both tools. If the 
 - Shops with a real sales team often need both. A small team with one kind of customer rarely does.
 - If you keep HubSpot for sales and want one simpler tool for marketing, Claritia syncs with HubSpot from $49 a month.
 
-## The overlap test
+## Do you need both HubSpot and Klaviyo?
 
 Export the email column from both tools and count the addresses that appear in each. A spreadsheet can do it, and so can a colleague who's good with spreadsheets, in about ten minutes.
 
@@ -34,7 +34,7 @@ Say you run a skincare brand. You sell creams online to 4,800 shoppers, and you 
 
 These groups are a rule of thumb from us, so let your own work have the final say. The skincare brand has 40, and it would be paying for a connection to help 40 people.
 
-## What the KAV Labs app moves
+## What does the HubSpot Klaviyo integration sync?
 
 [![HubSpot's home page](/assets/blog/tools/hubspot.webp)](https://www.hubspot.com/)
 
@@ -53,7 +53,7 @@ The page shows more than 400 installs and a full five-star rating, though from t
 
 **Before you install,** make sure of three things. The marketplace page lists which HubSpot plans it works with. You'll need the right HubSpot permissions, so an admin should do it. And you need a Klaviyo account on a plan it supports.
 
-## What it all costs together
+## How much do HubSpot and Klaviyo cost together?
 
 Here's the monthly bill for our skincare brand, with two people in sales. Everything is billed monthly, for 5,000 people on the marketing side.
 
@@ -72,7 +72,7 @@ Two things can push the first column up:
 - **Klaviyo counts everyone it can email.** The brand has 4,800 shoppers. Add 700 spas and it passes 5,000, so Klaviyo's price moves up a step. Send across only the spas that should get marketing.
 - **The app has its own steps.** Above 1,000 HubSpot contacts, you'd need its Growth size, for up to 5,000, or Pro, for up to 15,000. The page doesn't show those prices, so ask KAV Labs before you plan on them.
 
-## Connect them without a mess
+## How to connect HubSpot and Klaviyo
 
 [![Klaviyo's home page](/assets/blog/tools/klaviyo.webp)](https://www.klaviyo.com/)
 
@@ -87,7 +87,7 @@ Most trouble with linked tools comes from the first hour. This order avoids the 
 
 Look again after a week. If the number of emailable people in Klaviyo has jumped, a list you didn't mean to send has probably come along.
 
-## Doing it by hand
+## How to move contacts between HubSpot and Klaviyo by hand
 
 A file is enough when things change slowly. Moving a list of new spas once a month is a short job, and it costs nothing.
 
@@ -98,7 +98,7 @@ A file is enough when things change slowly. Moving a list of new spas once a mon
 
 That last step is the one that slips when someone's on vacation. If you've missed it twice, the $29 app starts to look cheap.
 
-## When one tool is enough
+## When should you use only HubSpot or only Klaviyo?
 
 **Keep only Klaviyo** if nearly all your income is online orders. It writes to people based on what they bought, and a handful of wholesale customers can be looked after from your inbox.
 
@@ -116,13 +116,13 @@ It also connects to Shopify. New customers, orders and checkouts left for an hou
 
 One more thing to know: the HubSpot sync starts on Growth, so the free trial lets you try the emails, posts and forms, and the sync comes once you've picked a plan.
 
-## Questions
+## FAQs about the HubSpot Klaviyo integration
 
 ### Does Klaviyo integrate with HubSpot?
 
 Yes, through the KAV Labs app in HubSpot's marketplace. Klaviyo's own help center says it has no built-in integration, so there's no switch for it inside Klaviyo.
 
-### Is the integration free?
+### Is the HubSpot Klaviyo integration free?
 
 There's a 30-day free trial, and then it's $29 a month for up to 1,000 contacts. You may see older pages that mention a free version. The marketplace page we read doesn't show one.
 
@@ -130,19 +130,19 @@ There's a 30-day free trial, and then it's $29 a month for up to 1,000 contacts.
 
 Orders and purchases are on the app's list of shared data, though we couldn't confirm from the page that they travel into HubSpot. Ask KAV Labs, then test it with one real order during the trial.
 
-### Will contacts be emailed twice?
+### Will contacts get emails from both HubSpot and Klaviyo?
 
 They can be, if both tools send marketing to the same person. Give each group of people one sending tool, and leave the other for records and personal replies.
 
-### Can I use Zapier instead?
+### Can I connect HubSpot and Klaviyo with Zapier?
 
 Zapier links thousands of apps, so it can be an option for one small task, such as adding a new HubSpot contact to a list. Check that it offers the steps you need for both tools. For unsubscribes and full history, a dedicated app is a safer choice.
 
-### What happens if I cancel the connector?
+### What happens if I cancel the HubSpot Klaviyo connector?
 
 The sync stops, and whatever has been copied will likely stay in each tool. Ask KAV Labs to confirm that. Then export both lists on the day you cancel, so you have a clean starting point.
 
-## Get started
+## How do you get started with Claritia?
 
 Do the overlap count this week. One number, written on a sticky note, will tell you more than any feature table.
 

@@ -1,5 +1,5 @@
 ---
-title: Abandoned Cart Email: 8 Examples That Win Sales Back (2027)
+title: Abandoned Cart Email: 8 Examples and When to Send Them (2027)
 description: Copy 8 abandoned cart email examples with timing and notes, see which tools send them for you (one is free on Shopify), and learn when to offer a discount.
 category: Email
 kind: email
@@ -12,7 +12,7 @@ You'll find eight here to copy, each from a made-up shop with a different reason
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to draft a checkout reminder for your Shopify store, plus the thank-you that follows when someone buys.
 
-## Main points
+## Key takeaways
 
 - On Shopify, abandoned checkout emails are free, so switch those on before you pay for anything.
 - Klaviyo and Omnisend go deepest for online stores, with built-in texts too, and both have small free plans to try.
@@ -21,7 +21,7 @@ You'll find eight here to copy, each from a made-up shop with a different reason
 - Save any discount for the last email, so shoppers don't learn to wait for it.
 - Stop the series the moment someone buys. It's the one setting to check twice.
 
-## When to send each one
+## When should you send an abandoned cart email?
 
 This plan suits most things under about $150. For a big purchase, stretch it to one day, three days and a week, because people need time to think and perhaps to ask someone at home.
 
@@ -33,11 +33,11 @@ This plan suits most things under about $150. For a big purchase, stretch it to 
 
 Three is plenty. If someone hasn't come back after that, they've given you an answer, and your regular newsletter can keep in touch if they've joined it.
 
-## 8 abandoned cart emails to copy
+## What are 8 examples of abandoned cart emails?
 
 In a real one, your tool will drop in the shopper's name, a photo of the item and a link to their saved cart. We've written the words around those.
 
-### 1. The gentle reminder
+### 1. Cart reminder email
 
 **Best moment:** two hours after they leave. Plenty of carts are left because the bus arrived or a child woke up.
 
@@ -59,7 +59,7 @@ In a real one, your tool will drop in the shopper's name, a photo of the item an
 
 **Why it helps:** it's short, and it puts the shipping cost in plain sight. If the total was the surprise, they now know it before they click.
 
-### 2. The "did it break?" email
+### 2. Checkout problem email
 
 **Best moment:** the next morning, for anyone who got as far as the payment page.
 
@@ -83,7 +83,7 @@ In a real one, your tool will drop in the shopper's name, a photo of the item an
 
 **Why it helps:** sometimes something really did go wrong, and you'd never hear about it otherwise. Read the replies closely in the first month, since they can point to a problem that's costing you orders every day.
 
-### 3. The sizing answer
+### 3. Sizing help email
 
 **Best moment:** the next day, for clothes, shoes and anything else that has to fit.
 
@@ -107,7 +107,7 @@ In a real one, your tool will drop in the shopper's name, a photo of the item an
 
 **Why it helps:** it gives a firm answer to the question that was holding things up. To write your own, ask whoever handles your customer emails which question comes up most.
 
-### 4. The honest review
+### 4. Customer review email
 
 **Best moment:** the next day, for things that are hard to judge from a photo.
 
@@ -133,7 +133,7 @@ In a real one, your tool will drop in the shopper's name, a photo of the item an
 
 **Why it helps:** a small, true complaint makes the praise easier to believe. We've left the quotes blank on purpose. Use words from real customers, with their OK, and never fill the gap with invented ones.
 
-### 5. The only one we have
+### 5. One-of-a-kind item email
 
 **Best moment:** within an hour or two, and only when it's true.
 
@@ -157,7 +157,7 @@ In a real one, your tool will drop in the shopper's name, a photo of the item an
 
 **Why it helps:** the scarcity is real, and Frank points out the flaw himself. If your stock isn't limited, skip this one, because people remember a "last one" that's still there a week later.
 
-### 6. The big purchase
+### 6. High-price item email
 
 **Best moment:** two or three days later, once the idea has had time to settle.
 
@@ -179,7 +179,7 @@ In a real one, your tool will drop in the shopper's name, a photo of the item an
 
 **Why it helps:** it offers a person. For a purchase this size, a five-minute chat does more than a third reminder ever could.
 
-### 7. The small thank-you
+### 7. Free shipping email
 
 **Best moment:** day three, as your last try, and only if your prices can take it.
 
@@ -201,7 +201,7 @@ In a real one, your tool will drop in the shopper's name, a photo of the item an
 
 **Why it helps:** free shipping removes a common annoyance and keeps your prices whole. Leave out people who've had a code from you in the last month or two, so the offer stays a treat.
 
-### 8. The goodbye
+### 8. Last cart reminder email
 
 **Best moment:** the day before the cart really does empty itself.
 
@@ -239,13 +239,13 @@ Mailchimp, Flodesk and Squarespace also offer cart emails. If you already pay fo
 
 [![Shopify's page for its built-in email and text message tool](/assets/blog/tools/shopify-email.webp)](https://www.shopify.com/email-marketing)
 
-### If you're on Shopify
+### How to send abandoned cart emails on Shopify
 
 Turn on the built-in abandoned checkout email today. It costs nothing, and one plain reminder gets you a good part of the way. Shopify's help pages have the current steps, and you can paste in example 1 with your own details.
 
 You'll outgrow it when you want a full series with its own waits and paths. Claritia can do that alongside your newsletter and posts. If you want deeper store flows, or texts from the same tool, Klaviyo or Omnisend will suit you better.
 
-### Klaviyo or Omnisend?
+### Which is better for abandoned cart emails, Klaviyo or Omnisend?
 
 Both are made for online stores. Klaviyo gives you finer control over who gets what. Omnisend tends to cost a little less at the same size.
 
@@ -264,7 +264,7 @@ One thing to plan for with Klaviyo: it counts [anyone it can email](https://help
 
 [![Klaviyo's homepage for online stores](/assets/blog/tools/klaviyo.webp)](https://www.klaviyo.com/)
 
-## What Claritia can do, before and after the order
+## How does Claritia help with abandoned cart emails?
 
 Once you connect your [Shopify](/integrations/shopify) store, a workflow in [Claritia](/solutions/ecommerce) can start when someone begins a checkout and doesn't finish within an hour. The trigger is called "Abandoned checkout." You could ask for "a reminder, then an answer to the sizing question the next day," and it drafts both for an owner to approve.
 
@@ -311,7 +311,7 @@ You can also mix and match. Keep Shopify's free reminder for the checkout and us
 
 Cart and order emails count toward your monthly total, and Growth includes 10,000. A store that writes to 2,000 people four times a month would have about 2,000 left for its workflows.
 
-## Before you switch your cart emails on
+## How to test an abandoned cart email
 
 Run one test order of your own and leave it unfinished. It takes ten minutes and catches nearly everything.
 
@@ -323,13 +323,13 @@ Run one test order of your own and leave it unfinished. It takes ten minutes and
 
 Rules about writing to someone who typed an address but never bought differ from country to country, so check the ones where your shoppers live.
 
-## Questions
+## FAQs about abandoned cart emails
 
 ### What is an abandoned cart email?
 
 It's an automated message to someone who put items in an online cart and left before paying. It usually shows the item, links back to the cart and offers help or a small reason to finish.
 
-### How soon should I send an abandoned cart email?
+### How soon should you send the first abandoned cart email?
 
 Between one and four hours after they leave suits most shops. Sooner can feel like being followed around the store, and by the next day some people will have bought elsewhere.
 
@@ -349,7 +349,7 @@ Yes. Shopify doesn't charge for abandoned checkout emails, and its other marketi
 
 For most online stores, yes, because the shopper already wanted the item. Mailchimp says its paid users with a connected store saw [up to 1.7 times more revenue](https://mailchimp.com/solutions/ai-tools/) credited to cart automations than to bulk emails between January 2025 and January 2026. That's the company's own figure and results vary, so treat your first month's orders as the better guide.
 
-## Get started
+## How do you get started with Claritia?
 
 Ask yourself what usually stops your shoppers: the shipping, the size, the price or a glitch. Pick the example that answers it, change the details, and turn on that single email this week. You can build the other two once it's running.
 

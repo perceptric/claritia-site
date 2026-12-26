@@ -12,7 +12,7 @@ That X charge is what catches people out, because it repeats for every client wh
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to plan posts, X included, for your first client.
 
-## Main points
+## Key takeaways
 
 - [Vista Social](https://vistasocial.com/pricing/) is $99, $199 or $449 a month. Every plan charges $29 more for each X profile, which is $348 a year.
 - Approval steps begin on the $199 plan. SocialPilot, Pallyy and Metricool include them for $100 or less.
@@ -22,7 +22,7 @@ That X charge is what catches people out, because it repeats for every client wh
 
 We read these monthly prices on the companies' own pages on December 22, 2026.
 
-## What the same agency pays elsewhere
+## How much do Vista Social alternatives cost for an agency?
 
 Imagine three people looking after a vet, a wedding venue, a bakery and an accountant. Each client has three accounts, and one of those is on X. That's 12 accounts, and clients like to approve their posts.
 
@@ -52,7 +52,7 @@ note: Billed monthly. Vista Social adds $29 for each X profile and Metricool add
 
 Both lines climb. With Metricool, though, eight X accounts still cost less than Vista Social does with none.
 
-## What does one X post cost you?
+## How much does it cost to post on X with Vista Social?
 
 Before you change tools, it's worth asking whether X is still doing its job. Divide the $29 by the number of posts you publish there in a month.
 
@@ -77,7 +77,7 @@ It's the client's decision, of course. You could send something like this:
 
 The numbers in brackets are placeholders, so swap in your own. Clients often say yes, because a shorter list is easier for them too. If the accountant says her best leads come from X, you've learned something valuable.
 
-## Would you miss what Vista Social includes?
+## How do the best Vista Social alternatives compare?
 
 Vista Social isn't expensive for nothing. Here's how its broader features compare, going by each tool's plan page.
 
@@ -94,7 +94,7 @@ Vista Social isn't expensive for nothing. Here's how its broader features compar
 
 **Listening** means watching for people who mention a brand without tagging it. If you never open that screen, you're paying for something you can happily give up. If the wedding venue reads its reviews every morning, stay close to tools with a "yes" in the middle column.
 
-## What we based this on
+## What should you look for in a Vista Social alternative?
 
 Our starting point was the X fee. After that, a tool had to offer approvals, separate clients and room for 12 accounts at a clearly lower price than $315. All the information is from public plan and feature pages, and none of it is a verdict from daily use. The product at number one is Claritia, which we build and sell.
 
@@ -172,7 +172,7 @@ Sendible suits an agency where everybody needs a login. There's no charge for pe
 - **Where it falls short:** at four clients you've only just passed its $99 plan, which holds three. Pinterest isn't supported. We cover that jump in our [Sendible alternatives](/blog/best-sendible-alternatives).
 - **Four clients:** $199 a month.
 
-## Before you cancel
+## How to switch from Vista Social to another tool
 
 Give yourself a fortnight with both tools running. That's usually enough, and it's calmer than a single moving day. Here's the order we'd follow, with the reason for each step:
 
@@ -182,7 +182,7 @@ Give yourself a fortnight with both tools running. That's usually enough, and it
 4. **Ask the X clients your question.** There's no sense in connecting an account you're about to pause.
 5. **Check your billing date.** On a yearly plan, you might have months left that you've already paid for.
 
-## When Vista Social is worth the money
+## When should you stay with Vista Social?
 
 Some agencies should stay, and be glad about it. That's likely if you:
 
@@ -193,7 +193,7 @@ Some agencies should stay, and be glad about it. That's likely if you:
 
 If only one or two clients use X, you could also pass the $29 on. A line that says "X software fee" is fair, and most people understand it. All the plans are laid out in our [Vista Social price guide](/blog/vista-social-pricing).
 
-## Questions
+## FAQs about Vista Social alternatives
 
 ### Why does Vista Social charge extra for X?
 
@@ -203,19 +203,19 @@ Its page lists X as an add-on without going into the reasons. Software companies
 
 No free plan is listed. There's a 14-day trial, and it doesn't need a card.
 
-### What's the cheapest alternative with client approvals?
+### What is the cheapest Vista Social alternative with client approvals?
 
 For our agency, SocialPilot at $80 a month. With only four or five accounts in total, Social Champ would be lower, at $9 each.
 
-### Can I keep X and still pay less?
+### Can I post on X and pay less than with Vista Social?
 
 Yes. Going by their price pages, all seven tools here cost less than $315 for the same 12 accounts, and that's with X connected.
 
-### Which alternative is best for one brand?
+### Which Vista Social alternative is best for one brand?
 
 It's a different list, because agency plans are more than you need. Our roundup of [cheap social media tools](/blog/cheap-social-media-management-tools) starts from small budgets.
 
-## Get started
+## How do you get started with Claritia?
 
 Count the X profiles on your next Vista Social bill and multiply by $29. If the answer is under $60, talk to those clients first. If it's more, start a trial of SocialPilot or Pallyy with one friendly client.
 

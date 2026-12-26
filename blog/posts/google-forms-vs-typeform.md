@@ -14,7 +14,7 @@ It depends on who fills in the form. A form for your own team rarely needs to lo
 
 Below, we compare the two on price, response limits, design, logic, uploads and teamwork, then give a pick for each kind of form.
 
-## What should you know about Google Forms vs Typeform?
+## Key takeaways
 
 - Pick [Google Forms](https://www.google.com/forms/about/) for internal forms, surveys, sign-ups and quizzes, where free and fast matter more than looks.
 - Pick [Typeform](https://www.typeform.com/) for customer-facing forms where design and a calm, one-question flow help people finish.
@@ -96,7 +96,7 @@ Typeform includes 1 user on Basic, 3 on Plus and 5 on Business. Answers stay in 
 
 ## What are the pros and cons of Google Forms and Typeform?
 
-### What are the pros and cons of Google Forms?
+### Google Forms pros and cons
 
 Pros:
 
@@ -112,7 +112,7 @@ Cons:
 - **No payments:** You need another tool to take money.
 - **Uploads need a Google sign-in:** That puts off many customers.
 
-### What are the pros and cons of Typeform?
+### Typeform pros and cons
 
 Pros:
 

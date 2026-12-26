@@ -1,5 +1,5 @@
 ---
-title: Marketing Automation for Agencies: What to Set Up for Clients (2027)
+title: Marketing Automation for Agencies: Workflows and Client Setup (2027)
 description: A repeatable marketing automation kit for agencies: five workflows to reuse, an intake sheet, a handover checklist and a worked example of what to charge.
 category: Workflows
 kind: workflow
@@ -12,7 +12,7 @@ This guide gives you that kit, the questions to ask before you start and the che
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to paste in one of the recipes below and watch it turn into a workflow.
 
-## Main points
+## Key takeaways
 
 - Local service businesses need much the same five workflows. What differs is the timing and the first question on the form.
 - Keep your master copy in a shared document. It survives a change of tool, and it's easy to improve.
@@ -20,7 +20,7 @@ This guide gives you that kit, the questions to ask before you start and the che
 - Charge for the setup and the care separately. Our worked example comes to $1,000, then $210 a month.
 - For three clients, Claritia costs $147 a month and HighLevel starts at $97 plus usage. If you want your own logo on the software, HighLevel is the one to look at.
 
-## The kit: five workflows worth reusing
+## What are the best marketing automation workflows for agencies?
 
 Each recipe is written the way you'd say it to a colleague. The parts in square brackets are the ones you change.
 
@@ -46,7 +46,7 @@ Each recipe is written the way you'd say it to a colleague. The parts in square 
 
 Three of these start when a name lands on a list. That's on purpose. Plenty of small businesses have no booking software you can connect to, but nearly anyone can add a name to a list before going home.
 
-## What stays the same and what changes
+## How to change a marketing automation workflow for each client
 
 The wording of a recipe hardly moves. These are the parts Hatch Lane rewrote for each client.
 
@@ -63,7 +63,7 @@ Look at the first row for a moment. A person standing outside their own front do
 
 That's why the intake call is worth an hour. The kit gets you most of the way, and the last part comes from knowing how the business really runs.
 
-## The intake sheet
+## What should agencies ask clients before setting up marketing automation?
 
 Send this before the call, and fill in the gaps together. You're welcome to copy it.
 
@@ -82,7 +82,7 @@ Question 7 can turn up a surprise. If the "customer list" is ten years of busine
 
 Question 8 saves the most time. If nobody can say yes within a day, every date in your plan will slip.
 
-## How long does each setup take?
+## How long does it take to set up marketing automation for a client?
 
 These are Hatch Lane's hours. They're made up for this example, so time your own first two clients and swap in the real ones.
 
@@ -99,7 +99,7 @@ These are Hatch Lane's hours. They're made up for this example, so time your own
 
 Try not to shave the three hours in the middle. If two groomers in the same town get the same emails with the names swapped, their customers will notice before you do.
 
-## Test it with the client in the room
+## How to test marketing automation with a client
 
 Shorten the waits to a few minutes and go through this together. It takes about an hour, and it's often the moment a client understands what they've bought.
 
@@ -111,7 +111,7 @@ Shorten the waits to a few minutes and go through this together. It takes about 
 
 Write down every sentence they'd say differently. Those notes improve the kit for the next client as well.
 
-## The handover checklist
+## How to hand over marketing automation to a client
 
 A handover goes well when the client could run things for a month without calling you. It helps to go through these before you send the last setup invoice.
 
@@ -128,7 +128,7 @@ A handover goes well when the client could run things for a month without callin
 
 The sixth line decides whether the kit works. Recipes 2, 3 and 4 depend on someone adding names. If that stops in week three, so do the emails, and nothing on the screen will look broken.
 
-## What could you charge?
+## How much should agencies charge for marketing automation?
 
 We can't tell you what the market pays, and we'd be wary of anyone who gives one number for every town. What we can do is show how Hatch Lane worked out its own price, using an example rate of $80 for an hour of its time.
 
@@ -147,15 +147,29 @@ Spreading the kit over eight clients is a bet. After three, Hatch Lane has earne
 
 Our guide to [email marketing for agencies](/blog/email-marketing-for-agencies) goes further into packages and proposals, including what to say about extra rounds of changes.
 
-## Where agency setups come undone
+## What are common marketing automation mistakes for agencies?
 
-- **The clever version.** It's tempting to build 14 branches for the first client. You'll be the only person who understands them, and you'll be on vacation when one breaks.
-- **One login for everybody.** When an apprentice leaves, you have to change it everywhere. Give each person their own.
-- **Fixing the client and forgetting the kit.** If you improve recipe 3 for the groomer, update the master document on the same day.
-- **Old offers.** A spring discount inside a workflow keeps going out in October. Put an end date beside every offer in your notes.
-- **No one looks after launch.** Problems tend to show up early, so put the 30-day check in your calendar before you leave the handover.
+### 1. Making the workflow too complicated
 
-## Which platform suits the way you work?
+It's tempting to build 14 branches for the first client. You'll be the only person who understands them, and you'll be on vacation when one breaks.
+
+### 2. Sharing one login
+
+When an apprentice leaves, you have to change it everywhere. Give each person their own.
+
+### 3. Not updating your master workflow
+
+If you improve recipe 3 for the groomer, update the master document on the same day.
+
+### 4. Leaving old offers in emails
+
+A spring discount inside a workflow keeps going out in October. Put an end date beside every offer in your notes.
+
+### 5. Not checking the workflow after launch
+
+Problems tend to show up early, so put the 30-day check in your calendar before you leave the handover.
+
+## How do Claritia and HighLevel compare for agencies?
 
 Prices are per month, billed monthly, and were read on December 22, 2026.
 
@@ -185,33 +199,33 @@ We don't mention a button for copying a workflow from one workspace to another, 
 
 You can invite the client for free, and the workspace owner gives the final yes before anything goes out. If your client runs a shop, start from our [eight ecommerce flows](/blog/marketing-automation-for-ecommerce) in place of this kit, because orders can do the work that lists do here.
 
-## Questions
+## FAQs about marketing automation for agencies
 
 ### What is marketing automation for an agency?
 
 It's setting up messages that send themselves for your clients, such as a reply to a new inquiry or a reminder to come back. Agencies usually charge once to build it and monthly to look after it.
 
-### What's the best marketing automation platform for agencies?
+### What is the best marketing automation platform for agencies?
 
 HighLevel, if you want to put your brand on the software or resell it. Claritia fits when you run each client's emails, posts and forms and the client only needs to approve them.
 
-### Should each client have a separate account?
+### Should each agency client have a separate marketing automation account?
 
 Yes. It keeps lists, brands and unsubscribes apart, and it makes leaving simple for both of you. In Claritia that means a separate plan for each client.
 
-### How many workflows should I set up for a new client?
+### How many marketing automation workflows does a new client need?
 
 Two in the first week: new inquiry and job done. Add the rest after a month, when the client has got used to updating the lists.
 
-### Can I reuse the same emails for several clients?
+### Can agencies reuse the same emails for several clients?
 
 Reuse the structure and the timing. The words should be rewritten for each business, since the whole point of a reply is that it sounds like the person who'll turn up.
 
-### What happens to the workflows if a client leaves?
+### What happens to marketing automation workflows if a client leaves?
 
 If the account is in their name, they keep everything and you hand back your login. If it's in yours, you'll need to export the lists and rebuild the workflows somewhere else, so it's kinder to set it up their way from the start.
 
-## Get started
+## How do you get started with Claritia?
 
 Take your easiest current client and write recipe 1 for them, with the brackets filled in. Read it to them over the phone. If they say "yes, that's what I'd want to happen," you have the first page of your kit.
 

@@ -1,5 +1,5 @@
 ---
-title: Microsoft Teams Meeting Scheduler: How to Let People Book Teams Calls (2026)
+title: Microsoft Teams Meeting Scheduler: How to Set It Up (2026)
 description: Set up a Microsoft Teams meeting scheduler so people book Teams calls from a link, with Microsoft Bookings, Outlook Scheduling Poll or a booking tool.
 category: Scheduling
 kind: meeting
@@ -14,7 +14,7 @@ A Teams meeting scheduler turns that into a link. The other person opens it, see
 
 This guide shows three ways to let people book Teams meetings from a link, step by step, plus fixes for the problems people hit most.
 
-## Main points
+## Key takeaways
 
 - [Microsoft Bookings](https://www.microsoft.com/en-us/microsoft-365/business/scheduling-and-booking-app) has a personal booking page (Bookings with me) and shared pages for teams. Both can add a unique Teams link to each booking.
 - Outlook's Scheduling Poll is for finding one time with a group. It lets people vote, then you send the final invite.
@@ -22,7 +22,7 @@ This guide shows three ways to let people book Teams meetings from a link, step 
 - Teams links need a Microsoft 365 work or school account. Personal Outlook.com accounts can't create them in most tools.
 - Other options: [Calendly](https://calendly.com/), [Zoho Bookings](https://www.zoho.com/bookings/) and [YouCanBookMe](https://youcanbook.me/) also add Teams links.
 
-## What you need
+## What do you need to schedule Microsoft Teams meetings?
 
 Before you start, check these four things:
 
@@ -31,7 +31,7 @@ Before you start, check these four things:
 - **A plan that includes Bookings,** if you go the Microsoft route. Microsoft lists Business Basic, Business Standard and Business Premium, plus E, F and A plans and Teams Essentials and Teams Premium.
 - **Your working hours set in Outlook.** Every route reads your calendar to decide which times to show.
 
-## Step 1: Pick the right route
+## Step 1: Choose a Microsoft Teams meeting scheduler
 
 Each route fits a different job. Pick one before you set anything up.
 
@@ -44,7 +44,7 @@ Each route fits a different job. Pick one before you set anything up.
 
 If you only need a link for your own calls, start with Step 2. If several people share the calls, go to Step 3. If the meeting starts from your website, Step 4 is the better fit.
 
-## Step 2: Set up a personal page with Bookings with me
+## Step 2: Set up Bookings with me for Teams meetings
 
 Bookings with me, also called Personal Bookings, gives you a one-on-one booking page tied to your Outlook calendar.
 
@@ -64,7 +64,7 @@ The Bookings home page shows your personal page at the top, with each meeting ty
 
 *Each card shows whether a meeting type is public or private and how long it runs, and Create meeting type sits at the top right. Image: [Microsoft Learn](https://learn.microsoft.com/en-us/microsoft-365/bookings/bookings-overview).*
 
-## Step 3: Set up a shared page for your team
+## Step 3: Set up a shared Microsoft Bookings page
 
 Shared Bookings is for a team that takes calls together, like sales, support or advising.
 
@@ -102,7 +102,7 @@ Here is what a published page looks like to the person booking.
 
 *People pick a day and time, can choose a staff member, and add their details before they select Book. Image: [Microsoft Learn](https://learn.microsoft.com/en-us/microsoft-365/bookings/customize-booking-page).*
 
-## Step 4: Or use a booking tool connected to Outlook
+## Step 4: Use a booking tool with Outlook and Teams
 
 A booking tool makes sense when your meetings start on your website, when you want questions answered before the call, or when you need round robin across a sales team. Here's how it works in [Claritia](/):
 
@@ -120,7 +120,7 @@ Outlook tells Claritia as soon as your calendar changes, so a taken time never s
 
 If you want new leads posted in a Teams channel as well, the [Microsoft Teams integration](/integrations/microsoft-teams) does that on Starter and up.
 
-## Step 5: Find a time with a group using Scheduling Poll
+## Step 5: Find a meeting time with Scheduling Poll
 
 When you need one time that works for five people, a booking page isn't the right tool. Outlook's Scheduling Poll is. In the new Outlook for Windows and Outlook on the web:
 
@@ -154,7 +154,7 @@ The holds look like this on each calendar until the poll ends.
 
 *Each poll option shows as a hold, so no one books over it while votes come in. Image: [Microsoft Support](https://support.microsoft.com/en-us/topic/09f21fc7-3f38-4421-83b8-01a98bf19447).*
 
-## Step 6: Test your link
+## Step 6: Test a Microsoft Teams booking link
 
 Before you share the link widely, book a meeting with yourself from a private browser window. Check three things:
 
@@ -162,7 +162,7 @@ Before you share the link widely, book a meeting with yourself from a private br
 - The time shows in the right time zone.
 - The slot you booked is gone from the page right after.
 
-## Common problems
+## What are common problems with Microsoft Teams booking links?
 
 - **No Teams link on bookings.** Check that you're using a work or school account. In Shared Bookings, check that **Add online meeting** is on for the service and that Teams is the default meeting client.
 - **People can book over busy times.** In Shared Bookings, make sure calendar events affect availability for each staff member. Staff from outside your company can't share their free and busy times with Bookings.
@@ -171,9 +171,9 @@ Before you share the link widely, book a meeting with yourself from a private br
 - **Scheduling Poll is missing.** Microsoft says it isn't supported for Outlook.com consumer accounts or for Gmail, Yahoo and other POP or IMAP accounts.
 - **You need to take payment.** Microsoft says Bookings has no payment support, so use a booking tool with Stripe instead.
 
-## Tools for scheduling Teams meetings
+## Which tools can you use to schedule Microsoft Teams meetings?
 
-### Claritia
+### 1. Claritia
 
 [Claritia](/) is a forms, scheduling and follow-up app built for small B2B teams that want every lead from their website to reach the right rep and book a meeting before they leave the page.
 
@@ -183,25 +183,25 @@ It connects Outlook or Microsoft 365 on every plan and adds a Teams link to each
 
 Round robin with weights is on Pro. The free plan has one meeting type on one calendar, and Claritia is a newer tool with a smaller marketplace than the big names.
 
-### Microsoft Bookings
+### 2. Microsoft Bookings
 
 [Microsoft Bookings](https://www.microsoft.com/en-us/microsoft-365/business/scheduling-and-booking-app) is a scheduling app included with many Microsoft 365 business subscriptions, built for organizations that want customers or colleagues to book time without the back and forth. It offers personal booking pages for one person's availability and shared booking pages where teams define services, staff, and business hours.
 
 Bookings works with Outlook calendars, creates a Microsoft Teams link for online appointments, sends email and text reminders, and stores its data in Exchange Online. If your company already pays for an eligible Microsoft 365 plan, it's the natural first try, though it isn't sold on its own and can't take payments.
 
-### Calendly
+### 3. Calendly
 
 [Calendly](https://calendly.com/) is scheduling software for professionals and teams who want people to book meetings without trading emails. You connect your calendars, set hours, buffers, and daily limits, and share booking links for one-on-one, multi-host, or group meetings. It sends email and text reminders, offers routing forms that send website leads to the right teammate, and collects payments.
 
 Newer tools include an AI assistant that finds times over email and a notetaker that writes meeting recaps. It connects Outlook and Office 365 calendars, and its Teams video integration is on every plan. The free plan has one event type and no reminders.
 
-### Zoho Bookings
+### 4. Zoho Bookings
 
 [Zoho Bookings](https://www.zoho.com/bookings/) is appointment scheduling software for businesses of any size that want meetings to land on their calendar without back and forth. It offers one-on-one, group, collective, and resource-based event types, with workspaces for branches or departments, staff roles, and booking limits.
 
 Routing forms qualify leads before they book, workflows send email and SMS and update records, and it connects with Zoho CRM, Zoho Desk, and other Zoho apps. It syncs with Microsoft 365 and Outlook.com calendars and can add a Teams link to virtual meetings. Its free plan is for one user.
 
-### YouCanBookMe
+### 5. YouCanBookMe
 
 [YouCanBookMe](https://youcanbook.me/) is an online scheduling tool for small and midsize businesses that want a branded booking page tied to their calendars. It syncs with Google, Apple, Outlook, and Fastmail calendars, and offers booking forms with conditional questions, approval of requests before they are confirmed, password protected pages, and paid bookings through Stripe.
 
@@ -209,7 +209,7 @@ It sends confirmations, reminders, and follow-ups by email and SMS, triggers web
 
 For a full comparison, see our list of the [best meeting schedulers for Outlook](/blog/best-meeting-scheduler-for-outlook).
 
-## Questions
+## FAQs about Microsoft Teams meeting schedulers
 
 ### Can people outside my company book a Teams meeting with me?
 
@@ -219,7 +219,7 @@ Yes. With Bookings with me, anyone with your link can book, even without a Micro
 
 Teams lets you schedule meetings with people you invite. To let others pick a time from a link, add the Bookings app to Teams or use a booking tool that adds Teams links.
 
-### Do I need a work account for Teams links?
+### Do I need a work account for Microsoft Teams meeting links?
 
 In most tools, yes. Teams links come from a Microsoft 365 work or school account. In Claritia, personal Outlook.com accounts can still book, but without a Teams link.
 
@@ -231,7 +231,7 @@ Yes, in booking tools that support both. In Claritia, connect Zoom and pick it a
 
 Yes. Shared Bookings lets customers book with your staff. In Claritia, round robin on Pro shares bookings across the team and reads each person's Outlook calendar.
 
-## Get started
+## How do you get started with Claritia?
 
 Pick the route that fits your calls, set it up once, and stop trading times by email.
 

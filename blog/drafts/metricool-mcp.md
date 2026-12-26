@@ -1,5 +1,5 @@
 ---
-title: Metricool MCP: Setup and What You Can Ask (2027)
+title: Metricool MCP: How to Connect and Use It (2027)
 description: Connect Metricool to Claude or ChatGPT, on the free plan too. See the setup steps, which requests only read and which ones post, and how to remove access.
 category: Integrations
 kind: integration
@@ -12,7 +12,7 @@ Metricool's MCP lets you ask Claude or ChatGPT about your social accounts, and s
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to add sign-up forms and emails to the same chat.
 
-## Main points
+## Key takeaways
 
 - You'll need a Metricool account and an AI app that can connect to outside tools. No coding is needed for the web versions.
 - Most requests only read. In the tool list Metricool publishes, two tools change something: one schedules a post, and one edits a post that's already scheduled.
@@ -20,7 +20,7 @@ Metricool's MCP lets you ask Claude or ChatGPT about your social accounts, and s
 - Your plan's limits still apply. On Free, that's 20 posts a month, 30 days of results, and no LinkedIn or X.
 - A safe habit is to ask for the text, the network and the time first, and only then say "schedule it."
 
-## Before you connect
+## What do you need to connect the Metricool MCP?
 
 Take two minutes for these, since they prevent most of the trouble people run into.
 
@@ -29,7 +29,7 @@ Take two minutes for these, since they prevent most of the trouble people run in
 - **Ask whoever owns the account.** If it belongs to a client or an employer, get a yes in writing before you link it to an AI app.
 - **Read the AI app's privacy policy.** Metricool suggests this too, because your results and messages will pass through that app.
 
-## How to connect Metricool to your AI app
+## How to connect the Metricool MCP
 
 Metricool supports a few ways of connecting, and [its help page](https://help.metricool.com/how-to-connect-metricools-mcp-eqp9h) says that picking the wrong one is a common reason a connection never finishes. This table should point you to the right one.
 
@@ -41,7 +41,7 @@ Metricool supports a few ways of connecting, and [its help page](https://help.me
 | Claude Code, Gemini CLI | Add it with a command in the terminal |
 | n8n | Use a token in the header |
 
-### In Claude
+### 1. Connect the Metricool MCP to Claude
 
 1. Open your Claude account settings and find the list of connectors.
 2. Look for Metricool in that list and connect it.
@@ -50,11 +50,11 @@ Metricool supports a few ways of connecting, and [its help page](https://help.me
 
 If you use the Claude desktop app and the connector doesn't work there, the help page describes a workaround called mcp-remote. It involves a bit of technical setup, so try the connector first.
 
-### In ChatGPT
+### 2. Connect the Metricool MCP to ChatGPT
 
 Metricool's page says this works with ChatGPT's **Developer mode**. You turn that on in ChatGPT's settings, add `https://ai.metricool.com/mcp` as the address, sign in to Metricool and grant access. Screens in ChatGPT change fairly often, so keep Metricool's own ChatGPT guide open beside you. It's linked from the help page above.
 
-### Check that it worked
+### 3. Check that the connection works
 
 Start with a question that can't break anything:
 
@@ -64,11 +64,11 @@ If the answer matches your account, you're ready. If the chat says it can't find
 
 [![Metricool's homepage, with its planner and results](/assets/blog/tools/metricool.webp)](https://metricool.com/)
 
-## What can you ask?
+## What can you ask the Metricool MCP?
 
 We sorted these by what happens afterward, because that's what you'll want to know in the moment.
 
-### Requests that only read
+### 1. Requests that only read data
 
 You can try these freely. The worst outcome is an answer that isn't helpful.
 
@@ -82,7 +82,7 @@ You can try these freely. The worst outcome is an answer that isn't helpful.
 
 > How are our Meta and Google ad campaigns doing this month?
 
-### Requests that change something
+### 2. Requests that change your account
 
 These have a real effect, so slow down for a moment before each one.
 
@@ -96,7 +96,7 @@ The last one deserves the most care. Metricool says it's up to you whether a pos
 
 We counted 27 tools in [the list on Metricool's site](https://metricool.com/metricool-mcp-claude/) on December 22, 2026. Twenty-five of them fetch information. We didn't see one for deleting a post, so plan to do that in Metricool itself. The list gets updated, and Metricool keeps the newest version in its public GitHub project.
 
-## A worked example: Monday morning at a climbing gym
+## How to schedule social media posts with the Metricool MCP
 
 Say you run a small climbing gym. New routes go up on the big wall on Wednesday, March 10, and you want the evening sessions to fill. You have a free Metricool account with Instagram and Facebook connected. Here's a conversation that takes you from question to calendar.
 
@@ -132,7 +132,7 @@ Say you run a small climbing gym. New routes go up on the big wall on Wednesday,
 
 Two posts leave you 18 of the 20 that Free allows in a month. If you do this every week, you'd use about eight, so there's plenty of room.
 
-## What are you giving access to?
+## What can the Metricool MCP access?
 
 More than posting, so it's worth reading the list before you click approve. Metricool says a connected AI app can:
 
@@ -146,13 +146,13 @@ More than posting, so it's worth reading the list before you click approve. Metr
 
 The help page describes this as full access, similar to signing in directly. It also doesn't mention a read-only setting. If you run paid ads through Metricool, or your inbox holds private customer messages, think about whether you're comfortable with that before you start.
 
-## How to remove access
+## How to remove Metricool MCP access
 
 Go to the place where you made the connection. In Claude, that's the same connectors list, and in ChatGPT it's wherever you added the app. Metricool's page also says you can revoke access from your settings at any time.
 
 A good rule is to disconnect when a project ends or when someone leaves the team. You can always reconnect in a few minutes.
 
-## How your plan changes what you can do
+## Which Metricool plan do you need for the MCP?
 
 | | Free | Starter | Advanced |
 |---|---|---|---|
@@ -165,7 +165,7 @@ A good rule is to disconnect when a project ends or when someone leaves the team
 
 So if the chat tells you it can't post to LinkedIn, your plan may be the reason. It can look like a connection problem, and people sometimes spend an hour fixing something that isn't broken.
 
-## Can you add email and forms to the same chat?
+## Can you use the Metricool MCP with email and forms?
 
 Yes, and this is where it starts to feel useful for a whole launch. Metricool covers social, so the gym would still need somewhere for people to sign up and an email to tell members about it.
 
@@ -181,33 +181,33 @@ A form can go live with a link you can share, so read its questions before you p
 
 If you only post to social and never send email, Metricool alone will do nicely.
 
-## Questions
+## FAQs about the Metricool MCP
 
-### Is Metricool's MCP free?
+### Is the Metricool MCP free?
 
 It's included on every plan, and that covers the free account. You may need a paid plan for the AI app itself, so check what yours allows.
 
-### Do I need to know how to code?
+### Do I need to know how to code to use the Metricool MCP?
 
 No, as long as you use the web version of an AI app. The terminal version for Claude Code uses a command you copy and paste once.
 
-### Can Claude post to Instagram for me?
+### Can Claude post to Instagram with the Metricool MCP?
 
 Through Metricool, yes. You can ask it to schedule a post or publish one straight away. Ask to see the final text, date and account first.
 
-### Which networks can the chat see?
+### Which social networks can the Metricool MCP see?
 
 Metricool lists Instagram, TikTok, LinkedIn, Facebook, X, YouTube, Pinterest, Threads, Bluesky and Twitch, plus ad results from Meta, Google and TikTok. You'll see the ones you've connected and your plan includes.
 
-### Is my data safe?
+### Is the Metricool MCP safe?
 
 Metricool says the connection uses your account's own permissions and that your data isn't stored in the AI model. The AI company has its own rules as well, so read both.
 
-### What's the difference between the MCP and the API?
+### What is the difference between the Metricool MCP and the API?
 
 The MCP is for talking to an AI chat, and it comes with every plan. The API is for connecting software such as Zapier and Make, and Metricool lists it from the Advanced plan.
 
-## Get started
+## How do you get started with Claritia?
 
 Connect one brand today and spend the first week asking questions only. You'll learn what the chat gets right about your accounts, and where it guesses, before it's allowed to touch your calendar.
 

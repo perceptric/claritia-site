@@ -1,5 +1,5 @@
 ---
-title: AI Marketing Agency or AI Tool: Which Should You Pay For? (2027)
+title: AI Marketing Agency vs AI Tool: How to Choose (2027)
 description: Choose between an AI marketing agency and an AI tool by budget, time and goals, with a short quiz, three worked examples and questions to ask before you sign.
 category: AI
 kind: logic
@@ -12,7 +12,7 @@ Plenty of small businesses sit between those two. For them, a tool for the weekl
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to find out how much you can do in-house before you ask for quotes.
 
-## Main points
+## Key takeaways
 
 - An agency sells skill and hours. A tool sells speed, and you supply the direction.
 - "AI marketing agency" can mean two different businesses, so ask which one you're talking to.
@@ -30,7 +30,7 @@ The name covers two kinds of company, and it's easy to hire the wrong one.
 
 An early question settles it: "At the end of month one, what will you have made for us?" If the answer is posts, ads or emails, it's the first kind. If it's a workflow or an assistant, it's the second.
 
-## Take the quiz
+## Do you need an AI marketing agency or an AI tool?
 
 For each line, give yourself 0, 1 or 2 points. A middle answer scores 1.
 
@@ -53,11 +53,11 @@ For each line, give yourself 0, 1 or 2 points. A middle answer scores 1.
 
 One answer can outweigh the total. If your budget is under $300, a full-service agency is unlikely to be realistic yet, whatever the other lines say. That's fine, and it's a good reason to build up slowly.
 
-## Three businesses, three different answers
+## Which businesses need an AI marketing agency?
 
 These companies and quotes are made up so you can follow the sums. Only [Claritia's prices](/pricing) are real, read on December 22, 2026. Agency fees vary so much by country, skill and scope that we haven't given an average. Swap in the real quotes you receive.
 
-### A roofing company that needs new enquiries
+### 1. A roofing company
 
 Six people, no email list, and a phone that goes silent every February. The owner scores 13. People look for a roofer when water is coming in, so being found in search and ads matters far more than a newsletter.
 
@@ -69,7 +69,7 @@ An agency quotes $2,400 a month with a $1,500 setup fee and a six-month minimum.
 
 If the company makes about $3,000 on a typical roof, it needs eight extra jobs to come out ahead. The owner should ask the agency, plainly, whether that's plausible in their area. This is a case for an agency, provided the answer holds up.
 
-### An accountant's office with loyal clients
+### 2. An accounting firm
 
 Three people and 900 clients who trust them. Score: 2. They know exactly what to say, which is "please send your papers before the deadline," and they never find the afternoon to say it well.
 
@@ -79,7 +79,7 @@ Three people and 900 clients who trust them. Score: 2. They know exactly what to
 
 Notice that their own time is the bigger number. A tool only saves money here if it brings the hours down, so they should track them for the first two months.
 
-### An online camping shop getting ready to grow
+### 3. An online store
 
 Nine people and 22,000 subscribers. They score 8. Weekly emails and posts are steady work, while the spring range launch needs photography, film and ads that nobody in the building can do.
 
@@ -89,7 +89,7 @@ Nine people and 22,000 subscribers. They score 8. Weekly emails and posts are st
 
 The shop keeps its own voice in the weekly emails, and it brings in specialists for the weeks that need them. It also learns what good agency work looks like before signing anything longer.
 
-## What does each one do well?
+## How do AI marketing agencies and AI tools compare?
 
 | | An agency is stronger at | A tool is stronger at |
 |---|---|---|
@@ -102,7 +102,7 @@ The shop keeps its own voice in the weekly emails, and it brings in specialists 
 
 There's a middle option as well: software with a person attached. [Blaze Pro](https://www.blaze.ai/pricing), for example, is $499 a month with a named specialist who works while you approve, and it starts with three months. For a fuller look at what software covers alone, see our guide to [AI CMO tools](/blog/ai-cmo).
 
-## Questions to ask an AI marketing agency
+## What questions should you ask an AI marketing agency?
 
 Send these before the first call. A good agency will be glad you asked, because clear clients are easier to work with.
 
@@ -118,11 +118,11 @@ Send these before the first call. A good agency will be glad you asked, because 
 
 The third question deserves an extra minute. Your customers gave their details to you, so it's worth getting the answer in writing. If you handle health, legal or financial information, ask your own lawyer to look at it too.
 
-### Do you need an agency near you?
+### Do you need a local marketing agency?
 
 Being close helps if they'll photograph your work, film in your shop or know the local paper. For email, ads and search, a good agency three states away can serve you as well as one around the corner. Choose for skill first and visit if you can.
 
-## Check these six things in the contract
+## What should an AI marketing agency contract include?
 
 1. **Ownership.** Your website, ad accounts, social profiles and email list should be in your name, with the agency invited as a guest.
 2. **The work itself.** You keep the copy, designs, photos and source files once you've paid.
@@ -133,7 +133,7 @@ Being close helps if they'll photograph your work, film in your shop or know the
 
 Number one trips people up the most. If the agency sets up the ad account under its own name, you can lose the history when you leave, and it's slow to rebuild.
 
-## If you go with a tool
+## How to use an AI marketing tool instead of an agency
 
 A tool needs somebody to steer it. Pick that person before you pick the software, and protect their three hours in the calendar.
 
@@ -145,23 +145,23 @@ A tool needs somebody to steer it. Pick that person before you pick the software
 
 It doesn't run ads, write blog articles or do search work. If those are your main needs, you may be better off with an agency, or with one of the other [AI marketing tools for small businesses](/blog/ai-marketing-tools).
 
-## If you go with an agency
+## How to work with an AI marketing agency
 
 Give them what they can't find out alone: your best customers, your real margins, the season you dread and the jobs you'd rather not have. Then agree on one number to watch for the first quarter.
 
 It also helps to answer quickly. Many agency projects slow down while a draft sits in the client's inbox, so choose one person to approve and give them two days. After three months, look at the number together and decide whether to carry on.
 
-## Questions
+## FAQs about AI marketing agencies
 
 ### How much does an AI marketing agency cost?
 
 It varies widely, so collect three quotes for the same written request. Compare what's included each month, the setup fee, the minimum term and whether ad spend is separate.
 
-### Is an AI marketing agency cheaper than a normal one?
+### Is an AI marketing agency cheaper than a normal agency?
 
 It could be, if the time saved shows in the fee. Ask how AI changed the price or the amount of work you'll receive. If it changed neither, judge them as you would any other agency.
 
-### Can an AI tool replace my agency?
+### Can an AI tool replace a marketing agency?
 
 It might cover routine emails, posts and forms. It won't replace someone who manages your ad budget or challenges your plan. Some businesses keep the agency for those parts and bring the weekly work in-house.
 
@@ -173,11 +173,11 @@ Most offer a mix of ads, search, content, email and reports, with AI helping beh
 
 If you run the agency, look for separate client spaces, approvals and clear reports. [Claritia for agencies](/solutions/agencies) keeps each client's brand and contacts in a workspace of their own. You'll also want separate tools for ads and search.
 
-### How long should I try an agency before deciding?
+### How long should you try an AI marketing agency?
 
 Three months shows you how they work. Ads and search may need closer to six before the numbers mean much. Agree on the review dates before you begin.
 
-## Get started
+## How do you get started with Claritia?
 
 Take the quiz again with a colleague and compare scores. If you differ by two points on any line, talk that one through before you ask anyone for a quote.
 

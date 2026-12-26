@@ -14,7 +14,7 @@ A group meeting scheduler fixes this in one of two ways. A meeting poll lets eve
 
 Below, we explain how group scheduling works and how to set up a group meeting step by step. Then we compare 8 tools on polls, group events and price.
 
-## Main points
+## Key takeaways
 
 - A group meeting scheduler does one of two jobs. A meeting poll finds one time for many people, and a group event lets many people book one slot up to a limit.
 - Free meeting polls: [Zcal](https://zcal.co/), [Calendly](https://calendly.com/), [SavvyCal](https://savvycal.com/), [Rallly](https://rallly.co/) and [When2meet](https://www.when2meet.com/). [Doodle](https://doodle.com/en/) gives you one free poll.
@@ -58,7 +58,7 @@ For a group event with a guest limit:
 3. **Turn on reminders.** A reminder before the event cuts no-shows.
 4. **Share the link.** Each person books a seat until the slot is full.
 
-## The 8 best group meeting schedulers in 2026
+## What are the 8 best group meeting schedulers in 2026?
 
 Prices checked November 2026.
 
@@ -106,7 +106,7 @@ For groups, Starter adds meeting polls and group meetings with a guest limit, ne
 - **No polls on free:** Meeting polls and group meetings start on Starter.
 - **Newer tool:** Its marketplace is smaller, and Zapier and Make apps aren't listed yet.
 
-### Price and plans
+### Pricing
 
 You can start on the free plan with no card. Paid plans are priced per seat, and a seat is a teammate people can book a meeting with.
 
@@ -139,7 +139,7 @@ It also offers booking pages, one-to-one links and sign-up sheets, and it reads 
 - **One of each on free:** One group poll and one sign-up sheet.
 - **Paid extras:** Deadlines, reminders and polls with more than 20 time slots need a paid plan, and the free plan shows ads.
 
-### Price and plans
+### Pricing
 
 - **Free:** $0, with one group poll, booking page, 1:1 link and sign-up sheet.
 - **Pro:** Priced per seat, for one person. Adds unlimited polls and sheets, deadlines and reminders.
@@ -174,7 +174,7 @@ Its free plan covers both group formats: unlimited meeting polls, and group even
 - **Small groups on free:** Five people per slot won't fit a webinar.
 - **Branding stays:** Removing Zcal branding needs Pro.
 
-### Price and plans
+### Pricing
 
 - **Free:** $0 for one person.
 - **Pro:** $7 a user a month, billed yearly. Removes the group event cap and adds teams.
@@ -208,7 +208,7 @@ Meeting polls and one-off meetings are on every plan, Free included. Group and c
 - **No group events on free:** Multi-person meeting types need Standard.
 - **No reminders on free:** Automations and reminders need Standard.
 
-### Price and plans
+### Pricing
 
 - **Free:** $0, with one event type and meeting polls.
 - **Standard:** $10 a seat a month, billed yearly.
@@ -241,7 +241,7 @@ SavvyCal lets you use meeting polls for free. Letting people book from your link
 - **No booking on free:** People can book from your links only on a paid plan.
 - **No trial:** SavvyCal offers a 30-day money-back guarantee instead.
 
-### Price and plans
+### Pricing
 
 - **Free:** Set up links and use meeting polls.
 - **Basic:** $10 a user a month billed yearly ($12 monthly).
@@ -271,7 +271,7 @@ Each person sees the options in their own time zone. When you pick a time, Ralll
 - **Polls only:** No group events or booking pages.
 - **Three open polls on free:** Finalize or close one to open another.
 
-### Price and plans
+### Pricing
 
 - **Hobby:** Free, with up to 3 open polls and 30 days of poll retention.
 - **Pro:** $6 a seat a month, billed yearly. Adds unlimited open polls, custom branding and the option to hide votes.
@@ -300,7 +300,7 @@ Then you share the link, and each person marks when they're free, so you can see
 - **Ads on the page:** Third-party ads appear below the planner.
 - **Few extras:** There's little to set up beyond dates, hours and a time zone.
 
-### Price and plans
+### Pricing
 
 When2meet is free. You can donate from its home page if you like it.
 
@@ -330,7 +330,7 @@ For groups, its free plan lets you offer seats, so several people book the same 
 - **No polls on its plan list:** Its pricing page lists no meeting polls, so pair it with a poll tool.
 - **One user on free:** Team features need Teams.
 
-### Price and plans
+### Pricing
 
 - **Free:** $0 for one user.
 - **Teams:** $12 a user a month, billed yearly.
@@ -344,13 +344,13 @@ For groups, its free plan lets you offer seats, so several people book the same 
 - If you already use [Calendly](https://calendly.com/) for one-on-one calls, use its free meeting polls.
 - If you run classes or sessions with a cap, pick a tool with group events, like [Claritia](/), [Zcal](https://zcal.co/) or [Doodle](https://doodle.com/en/) sign-up sheets.
 
-## Questions
+## FAQs about group meeting schedulers
 
 ### What is the best free group meeting scheduler?
 
 For polls, Zcal, Calendly, SavvyCal, Rallly and When2meet are all free. Zcal also gives free group events with up to 5 people per slot. For group meetings with a larger guest limit, Claritia's Starter plan costs $12 a seat a month billed yearly.
 
-### How do I find a time that works for everyone?
+### How do I find a meeting time that works for everyone?
 
 Send a meeting poll with 3 to 5 options. Each person marks the times they can make, and you confirm the one with the most yes votes. Then send one calendar invite to the whole group.
 
@@ -362,11 +362,11 @@ A poll finds one time that suits a set group of people. A group event fixes the 
 
 Yes. Outlook's Scheduling Poll, in the new Outlook and Outlook on the web for work accounts, suggests times from everyone's free and busy times. Our [Teams meeting scheduler guide](/blog/microsoft-teams-meeting-scheduler) shows the steps.
 
-### How do group polls handle time zones?
+### How do group meeting polls handle time zones?
 
 Doodle and Rallly show poll times in each person's own time zone. When2meet asks you to set a time zone for the event. Our guide on how to [schedule meetings across time zones](/blog/schedule-meetings-across-time-zones) has more tips.
 
-## Get started
+## How do you get started with Claritia?
 
 Decide first whether you need a poll or a group event, then pick the tool with the right free cap. If you want both next to your one-on-one booking, you can set them up in one place.
 

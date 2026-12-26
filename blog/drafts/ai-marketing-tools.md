@@ -12,7 +12,7 @@ So this guide goes job by job. You'll get one pick for each, a plain word about 
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** if you'd like email, posts and forms drafted together in one place.
 
-## Main points
+## Key takeaways
 
 - Begin with a chat assistant such as Claude or ChatGPT. It helps with nearly every other job on this page.
 - Add a tool only when a job comes back every week. A yearly brochure doesn't need its own subscription.
@@ -20,7 +20,7 @@ So this guide goes job by job. You'll get one pick for each, a plain word about 
 - Search and video tools cost the most here, so leave them until you know you'll use them.
 - If you keep running out of time to join the pieces up, one system may suit you better than four apps.
 
-## The nine tools, one for each job
+## What are the 9 best AI marketing tools for small business?
 
 We read every pricing page in this table on December 22, 2026. Prices are for paying month by month.
 
@@ -38,7 +38,7 @@ We read every pricing page in this table on December 22, 2026. Prices are for pa
 
 Two gaps in that table are deliberate. Canva's pricing page turned our visit away, and Grammarly's didn't make clear whether its Pro price was monthly or yearly. We'd rather send you to look than guess.
 
-## What would a small set cost?
+## How much do AI marketing tools cost for a small business?
 
 Here's an example with real prices and a made-up shop. Two people run a picture-framing business. They have 450 people on their email list, post to Instagram and Facebook, and would like more quote requests.
 
@@ -64,9 +64,9 @@ The full bench: 129
 note: Monthly billing, before tax. Prices read on December 22, 2026. Canva isn't included because we couldn't read its price.
 :::
 
-## A closer look at each pick
+## What does each AI marketing tool do?
 
-### Claude for writing and thinking
+### 1. Claude for writing and planning
 
 A chat assistant is the most flexible thing you can own. Claude can turn messy notes into a newsletter, pull five post ideas out of a customer question, or read last year's price list and point out what's confusing. [ChatGPT](https://chatgpt.com/) and Google's Gemini do similar work, so if you already like one of those, stay with it.
 
@@ -74,13 +74,13 @@ A chat assistant is the most flexible thing you can own. Claude can turn messy n
 
 **Where it stops:** you still copy the words into another app to send or post them.
 
-### Canva for design
+### 2. Canva for marketing design
 
 Canva is the app many owners reach for when they need a poster by four o'clock. You begin with a template and change the words, colors and pictures. Since we couldn't read its prices, look at [the current plans](https://www.canva.com/pricing/) to see which AI features come with each one.
 
 **Where it stops:** a template used by thousands of people looks like one. Set up your own colors and use your own photos, and that problem mostly goes away.
 
-### Grammarly for a second pair of eyes
+### 3. Grammarly for checking copy
 
 [Grammarly](https://www.grammarly.com/) works inside your browser, Word and Google Docs, and on your phone. The free version catches spelling and grammar slips and shows how your tone comes across. Full-sentence rewrites need Pro.
 
@@ -88,7 +88,7 @@ Canva is the app many owners reach for when they need a poster by four o'clock. 
 
 **Where it stops:** it can polish a sentence that's wrong about your opening hours. Facts are still your job.
 
-### Brevo for email
+### 4. Brevo for email marketing
 
 [Brevo](https://www.brevo.com/) charges for the emails you send, so a small list costs very little. Starter is $9 a month from 5,000 emails and already includes AI writing and sign-up forms.
 
@@ -96,7 +96,7 @@ Canva is the app many owners reach for when they need a poster by four o'clock. 
 
 **Where it stops:** automatic emails, such as a welcome series, begin on the $18 Standard plan. Removing Brevo's logo on Starter costs $10.80 more. If email is new to you, our [email guide for small businesses](/blog/email-marketing-for-small-business) covers what to send first.
 
-### Buffer for social posts
+### 5. Buffer for social media posts
 
 [Buffer](https://buffer.com/) has an AI Assistant on every plan, the free one included. Give it one thought and it'll suggest versions for each network. It posts to 12 of them, including TikTok, YouTube and Pinterest, which our own tool doesn't cover.
 
@@ -104,7 +104,7 @@ Canva is the app many owners reach for when they need a poster by four o'clock. 
 
 **Where it stops:** the free plan holds ten scheduled posts per channel at a time. For what to post, try our [social media guide](/blog/social-media-marketing-for-small-business).
 
-### Tally for forms
+### 6. Tally for online forms
 
 A quote request form does more for a business like the framers' than another month of posts. [Tally](https://tally.so/) lets you type a form like a document, or describe it and let its AI build it. Unlimited forms and answers are free within fair use.
 
@@ -112,7 +112,7 @@ A quote request form does more for a business like the framers' than another mon
 
 **Where it stops:** Tally's branding stays until you're on Pro, at $29 a month. We compare more options in [AI form builders](/blog/best-ai-form-builder).
 
-### Surfer for getting found
+### 7. Surfer for SEO
 
 [Surfer](https://surfer.ai/pricing/) gives each page a content score and suggests what to add or change so it has a better chance in Google and AI answers. Discovery is $59 a month, or $49 billed yearly, with 120 documents and one seat.
 
@@ -120,7 +120,7 @@ A quote request form does more for a business like the framers' than another mon
 
 **Where it stops:** it pays off for people who publish pages often. With a five-page website, ask Claude to help you answer your customers' ten most common questions first. That costs nothing.
 
-### Blotato for short video
+### 8. Blotato for short videos
 
 [Blotato](https://www.blotato.com/) makes videos and images with AI, adds a voice and captions, then posts them to your accounts. Solo includes five social accounts and 1,250 credits for pictures and video.
 
@@ -128,7 +128,7 @@ A quote request form does more for a business like the framers' than another mon
 
 **Where it stops:** AI footage can't show your real workshop. A shaky phone clip of a frame being joined will often do more good than a polished one of nowhere in particular.
 
-### Claritia for the whole campaign
+### 9. Claritia for marketing campaigns
 
 We make [Claritia](/platform/ai), so weigh this one with that in mind. You type a line like "Tell past customers about our October framing week." It plans the pieces, then drafts the emails, the posts and the sign-up form to match. An owner approves each one before it goes anywhere.
 
@@ -138,7 +138,7 @@ We make [Claritia](/platform/ai), so weigh this one with that in mind. You type 
 
 **Where it stops:** it posts to LinkedIn, Instagram, X and Facebook only. It doesn't write blog articles, edit video or run ads, so you'd keep Surfer or Blotato if you need them.
 
-## Separate tools or one system?
+## Should you use separate AI marketing tools or one platform?
 
 Look at the comfortable set again. Brevo, Buffer and Tally come to $21 a month there. Claritia's Growth plan is $49. If those three apps already do what you need, keep them and keep the change.
 
@@ -146,14 +146,14 @@ The case for one system is time. With separate tools you write the email, then r
 
 There's also a middle path. Try one real campaign each way and write down how long both took.
 
-## Four signs you should skip a tool
+## When should you not buy an AI marketing tool?
 
 - **You can't name the weekly job it does.** "It might be handy" usually means it won't be opened.
 - **Something you own already does it.** Brevo has forms, and Buffer writes captions. Check before you add another.
 - **It needs a card before you've seen it work.** That's common and it's fine, as long as you set a reminder to cancel.
 - **It promises results.** No tool knows your customers well enough to guarantee sales.
 
-## Questions
+## FAQs about AI marketing tools
 
 ### What is the best AI marketing tool for a small business?
 
@@ -163,7 +163,7 @@ A general chat assistant is the best first one, since it helps with writing, pla
 
 Yes. Claude, Grammarly, Brevo, Buffer and Tally all had free plans when we read their pages. Each has a limit, so look for the one you'd reach first.
 
-### Which AI tools work for digital marketing on several channels?
+### Which AI marketing tools work on several channels?
 
 Claritia covers email, forms and four social networks. For more networks, pair Buffer with an email tool. If you'd like software that plans the work too, read [what agentic marketing means](/blog/agentic-marketing).
 
@@ -171,15 +171,15 @@ Claritia covers email, forms and four social networks. For more networks, pair B
 
 You can do a lot on a free plan. Consider paying when you keep hitting the usage limit in the middle of your work.
 
-### Can AI tools do all my marketing?
+### Can AI marketing tools do all your marketing?
 
 They can draft, resize, schedule and tidy. Choosing what to offer, checking the facts and talking to customers still need you.
 
-### How many AI tools should a small business use?
+### How many AI marketing tools should a small business use?
 
 Three or four is a good rule. Past that, you may spend more time moving things between apps than you save.
 
-## Get started
+## How do you get started with Claritia?
 
 Write down the marketing jobs you did last week and circle the one that dragged. Find it in the table, try that single tool for a fortnight, and leave the other eight alone for now.
 

@@ -14,7 +14,7 @@ A free HTML form builder does that work for you. You build the form in a visual 
 
 Below, we compare 7 free tools that give you a form for any HTML site, with what each free plan allows and how to embed a form step by step.
 
-## What should you know about free HTML form builders?
+## Key takeaways
 
 - A free HTML form builder gives you a form you can paste into any website as a snippet of code.
 - Free plans differ most in monthly answer limits, branding and what happens after someone hits submit.
@@ -75,7 +75,7 @@ Claritia's AI form builder drafts the form, and you paste one script tag into yo
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** and put your first form on your site with one script tag.
 
-### What are the key features of Claritia?
+### Key features
 
 - **One script tag:** Works on any site, on every plan. See the steps for [WordPress](/integrations/wordpress) and [Webflow](/integrations/webflow).
 - **Ways to show it:** In the page, as a popup, slide in, corner button or side tab.
@@ -87,19 +87,19 @@ Claritia's AI form builder drafts the form, and you paste one script tag into yo
 
 *Claritia's share panel gives you the form link, the embed code and a choice of in page, popup, slide in, corner button or side tab.*
 
-### What are the pros of Claritia?
+### Pros
 
 - **Light on your page:** The script loads after the page, so your site draws first.
 - **Keep your own form:** On Growth and above, answers from Typeform, Tally and Webflow forms can come into Claritia.
 - **Answers keep coming:** When the free trial ends, forms keep saving every answer until you pick a plan.
 
-### What are the cons of Claritia?
+### Cons
 
 - **Badge in the trial:** The Claritia badge shows on forms until you pick a paid plan.
 - **Newer tool:** Its app marketplace is smaller, and its Zapier and Make apps aren't listed yet.
 - **No meeting booking:** There is no built-in booking. Use a scheduling tool next to it.
 
-### How much does Claritia cost?
+### Pricing
 
 You can try Claritia free for 30 days with no card. Plans are priced by how many emails you send, and every plan has forms, social posts and unlimited teammates.
 
@@ -121,24 +121,24 @@ It has the biggest free plan here, with unlimited forms and submissions within f
 
 [![Tally homepage](/assets/blog/tools/tally.webp)](https://tally.so/)
 
-### What are the key features of Tally?
+### Key features
 
 - **Unlimited free answers:** Within fair use.
 - **Three embed types:** Standard, popup and full page.
 - **Logic and webhooks:** On the free plan.
 - **Works with site builders:** WordPress, Webflow, Framer and more.
 
-### What are the pros of Tally?
+### Pros
 
 - **No answer cap:** Volume doesn't push you to pay.
 - **Easy to learn:** Building feels like typing a note.
 
-### What are the cons of Tally?
+### Cons
 
 - **Branding on Free:** Removing it needs Pro.
 - **Pro for extras:** Custom domains, custom CSS and partial submissions need Pro.
 
-### How much does Tally cost?
+### Pricing
 
 - **Free:** $0, unlimited within fair use.
 - **Pro:** $24 a month billed yearly, or $29 billed monthly.
@@ -154,24 +154,24 @@ It also has scheduling forms that sync with Google Calendar or Outlook, PDF gene
 
 [![Fillout homepage](/assets/blog/tools/fillout.webp)](https://www.fillout.com/)
 
-### What are the key features of Fillout?
+### Key features
 
 - **Embedding on every plan:** Free included.
 - **1,000 free responses:** A month.
 - **Drag and drop or AI:** Two ways to build.
 - **Unlimited seats:** On every plan.
 
-### What are the pros of Fillout?
+### Pros
 
 - **Generous free plan:** Enough for most small sites.
 - **Room for the team:** No cost per builder.
 
-### What are the cons of Fillout?
+### Cons
 
 - **Fillout badge:** Free forms show it, and Starter shows light branding.
 - **Custom domains cost more:** They're on Business.
 
-### How much does Fillout cost?
+### Pricing
 
 - **Free:** $0, 1,000 responses a month.
 - **Starter:** $15 a month billed yearly, 2,000 responses.
@@ -188,24 +188,24 @@ The free plan is small, so it fits low-volume forms. For more on its editor, see
 
 [![Jotform homepage](/assets/blog/tools/jotform.webp)](https://www.jotform.com/)
 
-### What are the key features of Jotform?
+### Key features
 
 - **Embed code:** Copy and paste into any page.
 - **20,000+ templates:** A starting point for almost anything.
 - **Drag and drop builder:** With widgets for extra fields.
 - **AI form builder:** Create forms with AI.
 
-### What are the pros of Jotform?
+### Pros
 
 - **Templates for everything:** You rarely start blank.
 - **Easy embed:** No coding needed.
 
-### What are the cons of Jotform?
+### Cons
 
 - **Small free plan:** 5 forms and 100 submissions a month, with Jotform branding.
 - **Single user:** Plans below Enterprise are for one user.
 
-### How much does Jotform cost?
+### Pricing
 
 - **Starter:** Free, 5 forms and 100 submissions a month.
 - **Bronze:** $34 a month billed yearly, or $39 monthly.
@@ -222,24 +222,24 @@ It gives you two embed codes. Seamless puts the form right into your page, and i
 
 [![Cognito Forms homepage](/assets/blog/tools/cognito-forms.webp)](https://www.cognitoforms.com/)
 
-### What are the key features of Cognito Forms?
+### Key features
 
 - **Seamless and iframe embeds:** Pick the one that suits your site.
 - **Prefill:** Pass data into the form from your page.
 - **Calculations:** Prices, totals and dates.
 - **Payments:** On the free plan.
 
-### What are the pros of Cognito Forms?
+### Pros
 
 - **Good at quotes:** Totals and repeating sections work well.
 - **Paid forms for free:** Take payments before you upgrade.
 
-### What are the cons of Cognito Forms?
+### Cons
 
 - **Small free plan:** 100 entries a month and 1 user.
 - **Cognito branding:** Shown on free forms.
 
-### How much does Cognito Forms cost?
+### Pricing
 
 - **Free:** 100 entries a month and 1 user.
 - **Pro:** $19 a month billed yearly, or $24 monthly. 2,000 entries a month.
@@ -253,24 +253,24 @@ Forms can be shared by email, link, or embed. Responses appear as live charts an
 
 [![Google Forms homepage](/assets/blog/tools/google-forms.webp)](https://www.google.com/forms/about/)
 
-### What are the key features of Google Forms?
+### Key features
 
 - **Embed HTML:** Copy and paste from the More menu.
 - **Google Sheets:** Answers go straight to a sheet.
 - **Sharing:** By link, email or embed.
 - **Quizzes:** With grading.
 
-### What are the pros of Google Forms?
+### Pros
 
 - **Free and familiar:** Most people already know it.
 - **Fast to set up:** A form in minutes.
 
-### What are the cons of Google Forms?
+### Cons
 
 - **Looks like Google Forms:** Few design options to match your site.
 - **No booking or payments:** Neither is built in.
 
-### How much does Google Forms cost?
+### Pricing
 
 - **Personal:** Free with a Google account.
 - **Business:** Comes with Google Workspace. See their pricing page.
@@ -283,24 +283,24 @@ It sends notification emails and autoresponses, routes submissions by rules, con
 
 [![Formspree homepage](/assets/blog/tools/formspree.webp)](https://formspree.io/)
 
-### What are the key features of Formspree?
+### Key features
 
 - **Bring your own form:** Any markup, styles or scripts.
 - **One line to connect:** Set the form's action to your Formspree address.
 - **Spam filtering:** Basic filtering on the free plan.
 - **Unlimited forms:** On every plan.
 
-### What are the pros of Formspree?
+### Pros
 
 - **Full control:** The form looks exactly as you code it.
 - **No builder to learn:** Plain HTML is enough.
 
-### What are the cons of Formspree?
+### Cons
 
 - **You write the form:** There's no visual editor.
 - **Tight free plan:** 50 submissions a month, 1 team member, no file uploads, no custom thank-you page and a 30-day archive.
 
-### How much does Formspree cost?
+### Pricing
 
 - **Free:** $0, 50 submissions a month.
 - **Personal:** $10 a month billed yearly, 200 submissions.

@@ -14,7 +14,7 @@ That makes it easy to pick the wrong plan. You might buy Bronze for its submissi
 
 Below, we go through each Jotform plan with its real numbers, then what the free plan leaves out, the extra costs, and when another form builder fits better.
 
-## What should you know about Jotform pricing?
+## Key takeaways
 
 - Yes, [Jotform](https://www.jotform.com/) is free. The Starter plan costs $0 and gives you 5 forms and 100 submissions a month, with Jotform branding.
 - Paid plans are Bronze at $34 a month billed yearly ($39 monthly), Silver at $39 ($49) and Gold at $99 ($129).
@@ -55,7 +55,7 @@ Here are the other limits, side by side:
 | Signed documents a month | 10 | 100 | 250 | 1,000 |
 | HIPAA features | No | No | No | Yes |
 
-## What does the Jotform Starter plan include?
+## Jotform Starter plan
 
 **Who it fits:** Someone testing Jotform, or a person with one or two small forms, like a contact form or a club sign-up.
 
@@ -63,7 +63,7 @@ Here are the other limits, side by side:
 
 **Limits:** Jotform branding shows on your forms and signed documents. You can store only 500 submissions in total, so a busy form fills up fast. HIPAA features aren't available.
 
-## What does the Jotform Bronze plan include?
+## Jotform Bronze plan
 
 **Who it fits:** A freelancer or a small business with a handful of steady forms.
 
@@ -73,7 +73,7 @@ Here are the other limits, side by side:
 
 **Price:** $34 a month billed yearly, or $39 billed monthly.
 
-## What does the Jotform Silver plan include?
+## Jotform Silver plan
 
 **Who it fits:** A growing business with more forms or more traffic. Jotform marks it as the best value.
 
@@ -83,7 +83,7 @@ Here are the other limits, side by side:
 
 **Price:** $39 a month billed yearly, or $49 billed monthly. Billed yearly, Silver costs only $5 a month more than Bronze, with double the forms and more than double the submissions.
 
-## What does the Jotform Gold plan include?
+## Jotform Gold plan
 
 **Who it fits:** High-volume users and health businesses that need HIPAA features.
 
@@ -93,7 +93,7 @@ Here are the other limits, side by side:
 
 **Price:** $99 a month billed yearly, or $129 billed monthly.
 
-## What does the Jotform Enterprise plan include?
+## Jotform Enterprise plan
 
 **Who it fits:** Larger organizations that need many users, single sign-on or a set data region.
 

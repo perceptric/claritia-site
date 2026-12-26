@@ -12,7 +12,7 @@ Klaviyo's MCP server lets you ask Claude or ChatGPT about your store's emails, f
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to do the same with sign-up forms and launch emails.
 
-## Main points
+## Key takeaways
 
 - The server address is `https://mcp.klaviyo.com/mcp`, with no slash at the end. Claude and ChatGPT also have ready-made Klaviyo apps.
 - You need to be an Owner, Admin or Manager in Klaviyo, or have a custom role that includes Integrations.
@@ -22,7 +22,7 @@ Klaviyo's MCP server lets you ask Claude or ChatGPT about your store's emails, f
 
 These details come from [Klaviyo's setup guide](https://developers.klaviyo.com/en/docs/connect_to_the_klaviyo_mcp_server) and its [help page for Claude](https://help.klaviyo.com/hc/en-us/articles/51798102561435), read on December 22, 2026.
 
-## What can you do with it?
+## What can you do with Klaviyo MCP?
 
 | Job | Something you could ask | Changes your account? |
 |---|---|---|
@@ -39,7 +39,7 @@ A **flow** is Klaviyo's word for a series that sends itself, such as a welcome o
 
 You might be wondering whether it can press send. The two pages describe creating campaigns that people then "review and ship," and they don't say the chat can send one. We'd plan on doing that last step in Klaviyo, which is a sensible place for it anyway.
 
-## Before you connect
+## What do you need to connect Klaviyo MCP?
 
 - **Check your role.** If you can't open Integrations in Klaviyo, ask an Admin for help.
 - **Is your company connecting for the first time?** An Admin may need to approve the app in Integrations before anyone else can sign in.
@@ -50,7 +50,7 @@ You might be wondering whether it can press send. The two pages describe creatin
 
 There are two ways, and they suit different moods.
 
-### The careful way: read-only
+### 1. Connect with read-only access
 
 This takes about two extra minutes. It switches off every tool that could change your account.
 
@@ -67,7 +67,7 @@ This takes about two extra minutes. It switches off every tool that could change
 
 Klaviyo's guide lists custom connectors for Claude's Pro, Max, Team and Enterprise plans.
 
-### The quick way: the listed connector
+### 2. Connect with full access
 
 Go to **Settings**, then **Connectors**, then **Browse Connectors**. Search for Klaviyo, connect, sign in and allow access. It's faster, and it comes with full access, because the read-only setting can't be added to the listed version.
 
@@ -85,7 +85,7 @@ For read-only access or several stores, add it yourself. In ChatGPT, open **Sett
 
 Tick the box to say you understand, select **Create**, then approve and allow. When you start a new chat, press **+**, then **More**, and choose Klaviyo.
 
-## What about Claude Code and Cursor?
+## How to connect Klaviyo MCP to Claude Code and Cursor
 
 For Claude Code, run this once in your terminal, start Claude Code, then type `/mcp` to sign in:
 
@@ -93,7 +93,7 @@ For Claude Code, run this once in your terminal, start Claude Code, then type `/
 
 Cursor, VS Code and Codex are covered in Klaviyo's guide, each with a short piece of text to paste. If the chat gets muddled by too many tools, adding `core-tools-only=true` to the address cuts them to about 30.
 
-## A worked example: is the tea shop's welcome flow working?
+## How to check a Klaviyo flow with MCP
 
 Let's say you run an online tea shop with 2,500 active profiles. New subscribers get three emails over ten days. Sales from the flow feel lower than they did in April, and you'd like to know why before you rewrite anything. You're connected in read-only mode.
 
@@ -123,7 +123,7 @@ Look at the numbers first, then change one thing, so you can tell what helped.
 
 In two weeks, ask the first question again for the days since your fix. If you do decide to refresh the whole series later, our [welcome email examples](/blog/welcome-email) are a good place to borrow from.
 
-## When you're ready to let it build
+## How to give Klaviyo MCP write access
 
 After a few weeks of reading, you may want the chat to save you some clicking. Add a second connector without `read-only=true`, and keep the first. Then you can choose which one to switch on in each chat.
 
@@ -137,7 +137,7 @@ Try these habits with the second one:
 
 Keep that last line in every time. Adding someone to marketing without their agreement can annoy them and may break the law where they live, so it's a job to do by hand.
 
-## What does the AI get to see?
+## What data can AI see through Klaviyo MCP?
 
 When you approve the connection, the list of permissions is long. It includes reading and changing campaigns, flows, profiles, lists, segments and subscriptions. Klaviyo explains that a permission doesn't mean every matching action exists in the chat, but it's still wise to treat it as wide access.
 
@@ -153,13 +153,13 @@ You can narrow things in the address you paste:
 
 The middle one guards against a sneaky problem. A review or a profile field could contain words meant to trick the AI into doing something. Put `?` before the first setting and `&` between the others.
 
-## How to see what it did, and how to disconnect
+## How to check Klaviyo MCP activity and disconnect it
 
 In Klaviyo, select your account name, then go to **Settings**, **General**, **API keys**, **View developer tools** and **Logs**. The Source filter lets you pick the connected app. Klaviyo is upfront that these logs aren't complete, and that they don't show which person connected.
 
 The pages we read don't spell out how to disconnect. In most AI apps you can remove a connector from the same screen where you added it. For the Klaviyo side, look in Integrations, or ask its support team to confirm that access has ended.
 
-## How does it compare with other MCP servers?
+## How does Klaviyo MCP compare with other MCP servers?
 
 Each one opens a different door, so the right choice depends on the job. Here are the four we've read up on.
 
@@ -175,7 +175,7 @@ Each one opens a different door, so the right choice depends on the job. Here ar
 
 Klaviyo's read-only setting is the best thing in this table, and we'd like to see it everywhere. For the other two, we have separate guides to [Metricool's MCP](/blog/metricool-mcp) and [Resend's MCP](/blog/resend-mcp).
 
-## When would you use Claritia instead?
+## When should you use Claritia instead of Klaviyo?
 
 If your store runs on Klaviyo's flows and predictions, stay there. Its knowledge of what each shopper bought is hard to match.
 
@@ -187,7 +187,7 @@ If your store runs on Klaviyo's flows and predictions, stay there. Its knowledge
 
 The two can share the work as well. A Claritia form can [pass new sign-ups to Klaviyo](/integrations/klaviyo), so the people from your tasting land in the welcome flow you've just fixed. Claritia is $49 a month, which is on top of what you pay Klaviyo, so it's worth it only if you hold events or launches often enough.
 
-## Questions
+## FAQs about Klaviyo MCP
 
 ### Is Klaviyo's MCP server free?
 
@@ -197,23 +197,23 @@ We didn't see a separate charge on the pages we read. You'll need a Klaviyo acco
 
 The pages describe creating campaigns and assigning templates, with a person reviewing them. They don't mention sending, so finish that step in Klaviyo.
 
-### Why won't it connect?
+### Why won't Klaviyo MCP connect?
 
 Check for a slash at the end of the address and remove it. Then check your role. If your company is new to it, ask an Admin to approve the app.
 
-### Can I connect more than one store?
+### Can you connect more than one Klaviyo store to MCP?
 
 Yes. Add one custom connector for each store and give each a clear name, so you never edit the wrong one. In Claude, Klaviyo also asks you to put the store's name in the address, such as `?company=tea-shop`.
 
-### Should I trust the numbers it gives me?
+### Is Klaviyo MCP accurate?
 
 Trust them after a check. Klaviyo itself says the AI can be wrong, and suggests having a person review anything you'll act on.
 
-### Can I choose which AI apps my team connects?
+### Can you choose which AI apps connect to Klaviyo?
 
 Klaviyo says there's no setting for that at the moment. Agree on a short list as a team, and write it down.
 
-## Get started
+## How do you get started with Claritia?
 
 Set up the read-only connector and ask about one flow that you already know well. You'll be able to tell at once whether the answer is right, and that's a comfortable way to learn how much to rely on it.
 

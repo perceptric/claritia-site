@@ -1,5 +1,5 @@
 ---
-title: How to Leave HubSpot Marketing Hub but Keep the Free CRM (2027)
+title: How to Cancel HubSpot Marketing Hub and Keep the Free CRM (2027)
 description: Cancel HubSpot Marketing Hub at the right time and keep your free CRM. Contract dates, a countdown plan, what you lose, and how to keep sending email.
 category: Campaigns
 kind: switch
@@ -13,7 +13,7 @@ The timing is what trips people up. HubSpot doesn't cancel in the middle of a co
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to see how your campaigns would look in it while your HubSpot contract runs out.
 
-## Main points
+## Key takeaways
 
 - Turning off auto-renewal ends the plan on your renewal date. You keep paying, and keep the features, until then.
 - Marketing Hub Professional is a yearly commitment, even when you're billed each month.
@@ -21,7 +21,7 @@ The timing is what trips people up. HubSpot doesn't cancel in the middle of a co
 - Leave the **Delete Account** tab alone. Deleting removes the whole account for good, CRM included.
 - HubSpot's free tools are listed for up to 2 users, so check who on your team needs a login.
 
-## Find your renewal date
+## How to find your HubSpot Marketing Hub renewal date
 
 [![HubSpot's home page](/assets/blog/tools/hubspot.webp)](https://www.hubspot.com/)
 
@@ -38,7 +38,7 @@ Your billing area shows the term and the date it renews. While you're there, not
 
 If you miss the date on Professional, the cost is real. Another year at $890 a month is $10,680. [HubSpot's prices](https://www.hubspot.com/pricing/marketing) were read on December 22, 2026.
 
-## Turn off auto-renewal, step by step
+## How to turn off auto-renewal for HubSpot Marketing Hub
 
 You'll need to be a Super Admin or have billing admin permission.
 
@@ -53,11 +53,11 @@ HubSpot sends the billing admin a notice with the date the plan ends. Save that 
 
 You can change your mind until that date. A button on the same tab turns renewal back on. It switches it on for every product you canceled, so look over the list afterward.
 
-### The step you can't undo
+### Should you delete your HubSpot account to cancel Marketing Hub?
 
 In that same area there's a tab called **Delete Account**. It asks for your Hub ID and then removes everything permanently. It has nothing to do with canceling Marketing Hub, and you don't need it. If a colleague is doing the clicking, it's worth telling them this out loud.
 
-## What stays and what goes
+## What happens when you cancel HubSpot Marketing Hub?
 
 Once the paid term ends, your account runs on the free tools. This is what HubSpot's plan table shows for them.
 
@@ -80,7 +80,7 @@ Two of these deserve a second look. The first is the user limit. If five salespe
 
 HubSpot's page doesn't say what becomes of landing pages and forms built with Professional features. Ask your contact there, in writing, before the last week.
 
-## A countdown you can copy
+## When should you start canceling HubSpot Marketing Hub?
 
 Here's how a small IT support company might plan it. Its Professional contract renews on August 31, 2027, and it sends one newsletter and two follow-up series.
 
@@ -96,7 +96,7 @@ Here's how a small IT support company might plan it. Its Professional contract r
 
 Running both tools for a month or two costs more for a little while. It also means a workflow you forgot is still sitting there, ready to be copied.
 
-### An email for your HubSpot contact
+### How to write a HubSpot cancellation email
 
 Send something like this as soon as you've turned renewal off. A written answer now saves a tense phone call later.
 
@@ -113,7 +113,7 @@ Send something like this as soon as you've turned renewal off. A written answer 
 >
 > We've enjoyed working with you, and the CRM is staying put. Thanks for your help.
 
-## Save these before the last day
+## What should you save before you cancel HubSpot Marketing Hub?
 
 - **Workflow maps.** A screenshot of each, plus what starts it and who's excluded.
 - **Email designs.** Copy the text and pictures of the ones you send often.
@@ -121,7 +121,7 @@ Send something like this as soon as you've turned renewal off. A written answer 
 - **Campaign results.** Your last twelve months of opens, clicks and form fills give the new tool something to be measured against.
 - **Everyone who has unsubscribed from email.** Even with a sync in place, a file with a date on it is good insurance.
 
-## Keep the CRM and still send great email
+## How does Claritia work with the free HubSpot CRM?
 
 You have a CRM with nobody writing the campaigns, and that's the gap [Claritia fills](/compare/hubspot). It works on top of HubSpot, so your sales team carries on as before.
 
@@ -139,39 +139,39 @@ Here's what to watch for when you connect:
 
 Growth is $49 a month, or $39 billed yearly, with 10,000 emails and as many teammates as you like. Over a year that's $588, billed monthly. You'd get email, social posts for four networks, and forms. You'd give up ads management, lead scoring and the deep reporting that Professional is known for.
 
-## When you should stay
+## When should you stay with HubSpot Marketing Hub?
 
 Keep Marketing Hub if your sales and marketing teams both work from its scores and reports every week, or if you run large ad accounts through it. HubSpot is very good at showing which campaign led to which deal, and rebuilding that elsewhere takes a lot of patience.
 
 Moving to Starter is a fair middle road if you send simple emails to about a thousand people. And if you're a nonprofit, ask about [HubSpot's 40% discount](https://www.hubspot.com/nonprofits) before you decide anything.
 
-## Questions
+## FAQs about canceling HubSpot Marketing Hub
 
 ### Can I cancel HubSpot Marketing Hub before my contract ends?
 
 You can turn off renewal at any time, and the plan still runs to the end of the term. HubSpot's help page says cancellations in the middle of a contract aren't permitted.
 
-### Will I lose my contacts if I cancel?
+### Will you lose your HubSpot contacts if you cancel Marketing Hub?
 
 Your account moves to the free tools with the CRM in it. Export your contacts anyway before the date, because a backup costs you ten minutes and no money.
 
-### Is the HubSpot CRM really free forever?
+### Is the HubSpot CRM free forever?
 
 HubSpot lists its free tools at no cost for up to 2 users, with no card needed. Limits can change over the years, so check the pricing page when you're planning around it.
 
-### What happens to my marketing contacts?
+### What happens to HubSpot marketing contacts after you cancel?
 
 They're ordinary contacts in the CRM. "Marketing contact" is a billing label for people you email or show ads to, and it's what your paid price was based on.
 
-### Can I get a refund for the months I don't use?
+### Can you get a refund for HubSpot Marketing Hub?
 
 HubSpot's cancellation page doesn't offer one, and it says you're charged until the term ends. If something unusual has happened to your business, it's still worth asking your contact.
 
-### Do I have to pay the $3,000 onboarding again if I come back?
+### Do you pay the HubSpot onboarding fee again if you come back?
 
 The fee is charged once when you buy Professional. Ask HubSpot in writing how it treats returning customers, since the pricing page doesn't cover it.
 
-## Get started
+## How do you get started with Claritia?
 
 Open **Account & Billing** and write your renewal date on a calendar everyone can see. Add a reminder three months before it. That one small habit decides whether you leave on your terms or a year later.
 

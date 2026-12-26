@@ -12,7 +12,7 @@ Those are three separate jobs, and people often mix them up. Once you see which 
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to import your Google Form and send a friendly reply to everyone who fills it in.
 
-## Main points
+## Key takeaways
 
 - The built-in alert goes to you. It tells you a response came in and links to it, so you'll need to open the form to read the answers.
 - Each owner or editor switches the alert on for themselves.
@@ -20,7 +20,7 @@ Those are three separate jobs, and people often mix them up. Once you see which 
 - A reply in your own words needs the Form notifications add-on, a script, or another form tool.
 - Google's help page shows one on-off switch for alerts, with no way to choose which answers should trigger one.
 
-## Which email are you looking for?
+## What are the types of Google Forms email notifications?
 
 | The email | Who gets it | What's inside | Where it comes from |
 |---|---|---|---|
@@ -30,7 +30,7 @@ Those are three separate jobs, and people often mix them up. Once you see which 
 
 If you run sign-ups for a club, the first two may be all you need. If the form brings in customers, the third one is worth the extra effort, because it's the one that keeps people interested while you're busy.
 
-## Email 1: an alert for you
+## How to get an email when someone fills in a Google Form
 
 These steps come from [Google's help page](https://support.google.com/docs/answer/139706), which we read on December 22, 2026.
 
@@ -43,13 +43,13 @@ To stop the emails later, go back to the same menu and click it again.
 
 It's a good idea to send one test answer now. Fill in the form as if you were a visitor, then check the inbox of the Google account you were signed in with. If you have both a work and a personal account, it's easy to turn alerts on in one and then wait for them in the other.
 
-### What to do when several people need the alert
+### How to send Google Forms notifications to multiple people
 
 Each person who can edit the form can turn on alerts for their own inbox. So if Priya and Tom both answer requests, both of them follow the four steps above, signed in as themselves.
 
 This has one side effect. When everyone gets the same alert, nobody knows who's replying. A small rule helps, such as "Priya takes mornings, Tom takes afternoons." Write it down somewhere you'll both see it.
 
-### If the alerts never arrive
+### Why are my Google Forms email notifications not working?
 
 Work through these in order, since the first two are the quickest to rule out:
 
@@ -58,7 +58,7 @@ Work through these in order, since the first two are the quickest to rule out:
 - **Open the Responses tab.** If your test answer isn't there either, the form itself may be closed to new responses.
 - **Turn the alert off and on again,** then send another test.
 
-## Email 2: a copy for the person who filled it in
+## How to send people a copy of their Google Forms answers
 
 Google calls this a response receipt. It's handy for registrations and orders, where people like to have proof of what they chose.
 
@@ -68,13 +68,13 @@ A receipt has limits. It repeats the person's answers back to them, and that's i
 
 [![Google Forms home page](/assets/blog/tools/google-forms.webp)](https://workspace.google.com/products/forms/)
 
-## Email 3: a real reply
+## How to send an automatic reply from Google Forms
 
 Say you run a small dog training school. Someone fills in your form on Sunday night because their new puppy won't stop biting. A receipt tells them they typed "biting." A reply tells them you've read it, gives them something to try tonight and says when you'll call.
 
 You have three ways to send that second kind.
 
-### Use the Form notifications add-on
+### 1. Use the Form notifications add-on
 
 Google's own help page points to the **Form notifications** add-on for more alert options and customized follow-up emails to respondents. If you're happy with Google Forms and want one thank-you note, start here.
 
@@ -87,15 +87,15 @@ Before you install any add-on, it helps to check four things on its listing:
 
 We haven't listed prices or limits for it because we couldn't confirm them.
 
-### Write a script
+### 2. Use Google Apps Script
 
 Google Apps Script can send an email when a response arrives. It's flexible, and it suits people who enjoy a bit of code. The catch is upkeep: if the script breaks in six months, someone has to notice and fix it.
 
-### Move the form to a tool that replies
+### 3. Use another form tool
 
 If replies matter to your business, a form tool with email built in is easier to live with. We'll show how that works in [Claritia](/) further down, and our list of [Google Forms alternatives](/blog/best-google-forms-alternatives) covers others.
 
-## Two reply emails you can copy
+## What are examples of Google Forms reply emails?
 
 Here's the pair we'd write for the puppy form. Change the details and they'll work for most service businesses.
 
@@ -127,7 +127,7 @@ Here's the pair we'd write for the puppy form. Change the details and they'll wo
 
 The first email works because it says when to expect an answer. The second gives an easy question to reply to. You'll need to collect a first name and the dog's name as separate questions, so the blanks can fill themselves in. If the second email goes out automatically, change the wording so it still makes sense to someone you've already called.
 
-## What Google Forms can't do alone
+## What are the limits of Google Forms email notifications?
 
 Google Forms is quick to learn and a pleasure to share, and for a class quiz or a team lunch it's hard to beat. For customer requests, these are the gaps you'd run into:
 
@@ -138,7 +138,7 @@ Google Forms is quick to learn and a pleasure to share, and for a class quiz or 
 
 There's also a newer limit to know about. The same help page says that starting in September 2026, Forms has 1 GB of total storage and 500,000 responses per form. Few small teams will get near the response number, though a form that collects photos could fill the storage.
 
-## Bring the form into Claritia
+## How to import a Google Form into Claritia
 
 You don't have to rebuild anything by hand. In Claritia, go to **Forms**, pick **Import from Google Forms** and paste the form's edit link. The first time, you'll sign in with Google.
 
@@ -159,7 +159,7 @@ A few details so you can plan:
 
 The [Google Forms integration page](/integrations/google-forms) shows the import step by step.
 
-## Questions
+## FAQs about Google Forms email notifications
 
 ### Can Google Forms send an email notification with the answers in it?
 
@@ -169,11 +169,11 @@ The built-in alert doesn't include them. It tells you something arrived and give
 
 Yes, if each person can edit the form. They each open it, go to **Responses** and turn alerts on for themselves. You can't switch it on for someone else.
 
-### Does the person who fills in my form get an email automatically?
+### Does the person who fills in my Google Form get an email automatically?
 
 Only if you turn on response receipts, and a receipt is a copy of their answers. A message written by you needs an add-on, a script or a different tool.
 
-### Do I need a paid Google plan for notifications?
+### Do I need a paid Google plan for Google Forms notifications?
 
 Google's help page doesn't list a plan for them. Forms is part of Google Workspace, and you can also sign in to it with a Google account. If a setting is missing at work, your admin may have limited it.
 
@@ -181,11 +181,11 @@ Google's help page doesn't list a plan for them. Forms is part of Google Workspa
 
 Open the form, click **Responses**, then **More**, and click the notification option again. This only changes your own alerts, so other editors keep theirs.
 
-### Can answers go to a spreadsheet as well?
+### Can Google Forms send answers to a spreadsheet as well?
 
 Yes. The **Responses** tab can send everything to a spreadsheet, and alerts work beside it. Our guide to [form builders for Google Sheets](/blog/google-sheets-form-builder) compares other tools that fill a sheet for you.
 
-## Get started
+## How do you get started with Claritia?
 
 Turn on the alert now while the four steps are fresh, then send yourself one test answer. After that, read your form as a visitor and ask what you'd want to hear in the next hour. If the answer is "something from a person," write that first reply today.
 

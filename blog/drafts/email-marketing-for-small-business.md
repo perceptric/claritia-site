@@ -1,5 +1,5 @@
 ---
-title: Email Marketing for Small Business: The Complete Guide (2027)
+title: Email Marketing for Small Business: How to Start (2027)
 description: Start email marketing for your small business in a week. Build a list, set up your domain, write five emails you can copy, and pick a tool that fits your budget.
 category: Email
 kind: email
@@ -12,7 +12,7 @@ This guide takes you from nothing to a working setup in about a week. You'll fin
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to write your first email from one sentence and send it from your own address.
 
-## Main points
+## Key takeaways
 
 - Begin with people who already know you: customers, event guests and anyone who's asked you a question. Ask before you add them.
 - Send from your own domain, like you@yourshop.com. Gmail and Yahoo expect it, and it looks more trustworthy.
@@ -20,21 +20,21 @@ This guide takes you from nothing to a working setup in about a week. You'll fin
 - One helpful email a month is a fine start. Keeping it steady matters more than sending often.
 - For a list under 500 people, several tools are free or cost less than $20 a month.
 
-## Why email still works for small businesses
+## Why use email marketing for a small business?
 
 Social media is great for being found. The trouble is that you don't decide who sees a post. With email, your message goes to the people who asked for it, and the list belongs to you. If you change tools, you take it along.
 
 Email also suits the way small businesses sell. A person might like your work today and need you in five months. A short, useful note each month keeps you in mind until then.
 
-## Step 1: Build a list people want to be on
+## Step 1: Build an email list for a small business
 
-### Who to ask first
+### 1. Ask the people you already serve
 
 Start with your past customers, then people who've asked for a quote, visited your stall or come to an event. Send each of them a personal message and ask if they'd like your updates. It takes longer than uploading everyone at once, and the people who say yes will be glad to hear from you.
 
 It's tempting to buy a list. Please don't, even a cheap one. Those people never asked to hear from you, so many will mark you as spam, and that makes it harder to reach your real customers.
 
-### Give them a reason to join
+### 2. Give people a reason to sign up
 
 "Sign up for our newsletter" doesn't tell anyone what they'll get. Say it plainly:
 
@@ -42,11 +42,11 @@ It's tempting to buy a list. Please don't, even a cheap one. Those people never 
 - **A bookkeeper:** "One tax date and one tip, on the first of each month."
 - **A studio:** "Hear about new classes a day before everyone else."
 
-### Put the form where people are ready
+### 3. Put the sign-up form where people look
 
 Try the end of a helpful page, your checkout, your contact page and a small sign with a QR code on the counter. Ask for an email address and a first name. Every extra question loses a few people, so save the rest for later. Our guide to [lead capture forms](/blog/lead-capture-form-examples) has examples you can borrow.
 
-## Step 2: Set up your sending address
+## Step 2: Set up a sending address for email marketing
 
 This is the most technical part, and it's a one-time job. Your email tool will give you some short lines of text to paste into your domain settings. They prove the email really came from you.
 
@@ -60,11 +60,11 @@ If you send 5,000 or more emails a day to Gmail addresses, [Google requires all 
 
 If you get stuck, the company where you bought your domain can usually help over chat. It's a very common question.
 
-## Step 3: Write these five emails
+## Step 3: Write small business marketing emails
 
 You can go a long way with five emails. Here are short versions to change and make your own.
 
-### 1. The welcome email
+### 1. Welcome email
 
 Send it right after someone joins, while they still remember why.
 
@@ -80,7 +80,7 @@ Send it right after someone joins, while they still remember why.
 >
 > Priya
 
-### 2. The monthly note
+### 2. Monthly newsletter email
 
 > **Subject:** Two new loaves, and a question
 >
@@ -92,7 +92,7 @@ Send it right after someone joins, while they still remember why.
 >
 > Priya
 
-### 3. The offer
+### 3. Offer email
 
 > **Subject:** Order by Thursday for the long weekend
 >
@@ -104,7 +104,7 @@ Send it right after someone joins, while they still remember why.
 >
 > Priya
 
-### 4. The thank you
+### 4. Thank-you email
 
 > **Subject:** How was the cake?
 >
@@ -116,7 +116,7 @@ Send it right after someone joins, while they still remember why.
 >
 > Priya
 
-### 5. The "still interested?" email
+### 5. Re-engagement email
 
 > **Subject:** Should I keep sending these?
 >
@@ -132,7 +132,7 @@ Send it right after someone joins, while they still remember why.
 
 Each one has a single thing to do, a real person's name at the end and a subject line that tells you what's inside. If you're following up on a quote or a call, our [sales follow-up emails](/blog/sales-follow-up-email) will be a better match.
 
-## Step 4: Let the repeat emails send themselves
+## Step 4: Set up email automation for a small business
 
 An **automation** is an email that goes out on its own when something happens. Begin with the welcome email. Once that's running, add a thank-you a few days after a purchase, then the "still interested?" email for people who've gone silent for six months.
 
@@ -142,7 +142,7 @@ An **automation** is an email that goes out on its own when something happens. B
 
 Two or three automations are plenty for the first year. Each one needs a quick check now and then, since prices and opening hours change.
 
-## Step 5: Plan a month in ten minutes
+## Step 5: Plan a monthly email calendar
 
 You only need to answer three questions: what's new, what's useful, and what can people buy? Then give each email a date.
 
@@ -155,7 +155,7 @@ You only need to answer three questions: what's new, what's useful, and what can
 
 If you run a launch or an event, it helps to plan the emails beside your social posts, so they tell the same story. That's what a [campaign calendar](/platform/campaigns) is for.
 
-## Which numbers should you watch?
+## Which email marketing metrics should a small business track?
 
 Three will tell you nearly everything:
 
@@ -165,7 +165,7 @@ Three will tell you nearly everything:
 
 Opens are only a rough guide, because some email apps load every message by themselves and count it as opened. Use opens to compare your own subject lines, and don't worry about matching anyone else's average.
 
-## How much does email marketing cost?
+## How much does email marketing cost for a small business?
 
 Tools charge in one of two ways: by how many people are on your list, or by how many emails you send. Here's what a few well-known ones cost, read from their own sites on December 22, 2026.
 
@@ -189,15 +189,29 @@ Which one fits?
 
 *You describe the email and Claritia drafts it in your brand. The brand shown is sample data.*
 
-## Mistakes that are easy to make
+## What are common small business email marketing mistakes?
 
-- **Waiting for a perfect design.** Plain emails often do well because they feel like they're from a person.
-- **Using a no-reply address.** Replies are where you learn what people want, so let them write back.
-- **Putting five messages in one email.** Pick the main one. The others can wait for next month.
-- **Going silent, then selling.** If it's been six months, send something helpful first.
-- **Hiding the unsubscribe link.** People who can't find it will press the spam button, which hurts you more.
+### 1. Waiting for a perfect design
 
-## Your first week
+Plain emails often do well because they feel like they're from a person.
+
+### 2. Using a no-reply address
+
+Replies are where you learn what people want, so let them write back.
+
+### 3. Putting five messages in one email
+
+Pick the main one. The others can wait for next month.
+
+### 4. Going quiet and then selling
+
+If it's been six months, send something helpful first.
+
+### 5. Hiding the unsubscribe link
+
+People who can't find it will press the spam button, which hurts you more.
+
+## What should you do in the first week of email marketing?
 
 - **Day 1:** Choose a tool and connect your domain.
 - **Day 2:** Write one sentence that says what people get for joining.
@@ -207,7 +221,7 @@ Which one fits?
 - **Day 6:** Draft your first monthly note.
 - **Day 7:** Send it, then read the replies with a cup of tea.
 
-## Questions
+## FAQs about email marketing for small businesses
 
 ### How do I start email marketing for my small business?
 
@@ -217,15 +231,15 @@ Choose a tool, connect your own domain, add a sign-up form to your site and writ
 
 It depends on your list and what else you need. MailerLite is great value for small lists, Klaviyo suits online stores, and Claritia fits teams that want email, social posts and forms together.
 
-### How often should I send emails?
+### How often should a small business send marketing emails?
 
 Once or twice a month is a comfortable start. You can send more when you have more to say, as long as clicks hold steady and unsubscribes stay low.
 
-### Can I add all my customers to my email list?
+### Can I add all my customers to my marketing email list?
 
 Rules differ by country, so check the ones where your customers live. The kind and safe approach is to ask first and keep a record of who said yes.
 
-### How many people do I need on my list?
+### How many people does a small business need on its email list?
 
 There's no minimum. Fifty people who know you can bring in more business than five thousand who don't.
 
@@ -233,7 +247,7 @@ There's no minimum. Fifty people who know you can bring in more business than fi
 
 It's better to use an address on your own domain. Free addresses aren't meant for bulk sending, and many inboxes will turn those emails away.
 
-## Get started
+## How do you get started with Claritia?
 
 If you do one thing today, write the sentence that tells people what they'll get for joining. Everything else in this guide grows out of it.
 

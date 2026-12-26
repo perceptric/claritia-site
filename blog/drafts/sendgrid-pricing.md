@@ -1,5 +1,5 @@
 ---
-title: SendGrid Pricing 2027: API and Marketing Plans Explained
+title: SendGrid Pricing 2027: API and Marketing Plan Costs
 description: SendGrid sells two separate plans. See what the Email API and Marketing Campaigns cost in 2027, what extra emails do to your bill, and which one you need.
 category: Email API
 kind: price
@@ -15,7 +15,7 @@ We'll walk through both price lists, then work out what a few common setups cost
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to send app emails and newsletters on one plan with no contact limit.
 
-## Main points
+## Key takeaways
 
 - SendGrid is owned by Twilio, and its prices now live on Twilio's site.
 - **Email API** is for emails your app sends. Essentials is $19.95 for 50,000 emails, and Pro starts at $89.95 for 100,000.
@@ -25,7 +25,7 @@ We'll walk through both price lists, then work out what a few common setups cost
 
 Prices come from Twilio's [Email API](https://www.twilio.com/en-us/products/email-api/pricing) and [Marketing Campaigns](https://www.twilio.com/en-us/products/marketing-campaigns/pricing) pages, read on December 22, 2026.
 
-## Which SendGrid product do you need?
+## Which SendGrid plan do you need, Email API or Marketing Campaigns?
 
 - Choose the **Email API** if a developer will connect your app, store or website, so it can send receipts, sign-in codes and alerts.
 - Choose **Marketing Campaigns** if a person will write and send newsletters from a dashboard.
@@ -33,7 +33,7 @@ Prices come from Twilio's [Email API](https://www.twilio.com/en-us/products/emai
 
 It's a common mix-up to buy the API plan and expect the newsletter tools to come with full limits. Checking this first can save you an awkward second bill.
 
-## SendGrid Email API pricing
+## How much does the SendGrid Email API cost?
 
 | Plan | Emails a month | Price | What it adds |
 |---|---|---|---|
@@ -50,7 +50,7 @@ At 100,000 emails, Essentials is $34.95 and Pro is $89.95. The main thing you're
 
 Teammates are the other difference. Essentials lets you add one more person, so a team of four would need Pro.
 
-## SendGrid Marketing Campaigns pricing
+## How much does SendGrid Marketing Campaigns cost?
 
 Here the price depends on contacts and emails together.
 
@@ -79,7 +79,7 @@ For most small businesses a welcome email is the first automation worth having, 
 
 [![Twilio SendGrid's homepage](/assets/blog/tools/sendgrid.webp)](https://www.twilio.com/en-us/sendgrid)
 
-## What happens if you send too much?
+## What happens if you go over your SendGrid email limit?
 
 SendGrid keeps sending and charges you for each extra email. That's reassuring on a busy day, and there are two details to know:
 
@@ -90,7 +90,7 @@ Twilio's own advice is that moving up a tier usually costs less than paying for 
 
 The free trial is stricter. You can't go past 100 emails a day, and it ends after 60 days.
 
-## Three real budgets
+## What are examples of SendGrid costs per month?
 
 **A small app.** 30,000 receipts and sign-in codes a month fits Essentials at **$19.95**.
 
@@ -98,20 +98,20 @@ The free trial is stricter. You can't go past 100 emails a day, and it ends afte
 
 **A newsletter alone.** 20,000 people and no automation is **$50** on Basic, which is a fair price for that size.
 
-## How to spend less on SendGrid
+## How to pay less for SendGrid
 
 - **Remove people who never open.** Marketing Campaigns charges for stored contacts, so a yearly cleanup can drop you a tier.
 - **Combine small alerts.** One daily summary in place of ten separate alerts uses a tenth of the emails, and it's kinder to people's inboxes.
 - **Stay on Essentials** until you need more teammates or your own IP address.
 - **Check your forms for fake sign-ups.** Every one of them can cost you an email and hurt your reputation.
 
-## When is SendGrid a good choice?
+## When should you use SendGrid?
 
 SendGrid has been around for a long time, and it handles very large volumes. It has solid tools for developers, and the price at 50,000 emails is hard to argue with. If your company already uses Twilio for texts, keeping both under one roof is convenient.
 
 You may want to look elsewhere if you need a free plan that lasts, or if the person sending newsletters also runs your social media and sign-up forms. In that case you'd be adding two or three more tools around it.
 
-## How Claritia compares
+## How much does Claritia cost compared with SendGrid?
 
 [Claritia](/) puts both kinds of email on one plan. Growth is $49 a month for 10,000 emails, and you add more in packs: 10,000 for $10, 50,000 for $40 or 100,000 for $70.
 
@@ -127,7 +127,7 @@ SendGrid costs less when email is all you need, and we'd rather you know that no
 
 *An automation in Claritia that starts with a new order, shown with sample data. Every email in it waits for your approval before the workflow goes live.*
 
-## Questions
+## FAQs about SendGrid pricing
 
 ### Is SendGrid free?
 
@@ -141,7 +141,7 @@ $34.95 a month on Essentials, or $89.95 on Pro with a dedicated IP address.
 
 Pro adds a dedicated IP, single sign-on, email testing, separate sub-accounts and up to 1,000 teammates. Essentials is the lighter plan for smaller senders.
 
-### Do I need both SendGrid plans?
+### Do you need both SendGrid Email API and Marketing Campaigns?
 
 Only if you send app emails and newsletters in real volume. They're separate products, so each has its own monthly price.
 
@@ -153,7 +153,7 @@ The pricing pages list monthly prices. For custom volume, Twilio's sales team ca
 
 [Resend](https://resend.com/pricing) is free for 3,000 emails a month. We cover its limits in our [Resend pricing guide](/blog/resend-pricing).
 
-## Get started
+## How do you get started with Claritia?
 
 Write down how many app emails and how many newsletters you sent last month, as two separate numbers. Those point you to the right product and the right row above, and you can start small because it's easy to move up.
 

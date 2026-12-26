@@ -12,7 +12,7 @@ That second group is smaller than you'd expect. Many tools sold as marketing cal
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to put next month's emails, posts and sign-up form on one calendar that also sends them.
 
-## Main points
+## Key takeaways
 
 - A **planning calendar** shows work and who's doing it. ClickUp, Asana, monday.com, Notion and Airtable belong here.
 - A **publishing calendar** also does the last step. CoSchedule publishes to social networks, and [Claritia](/platform/campaigns) sends emails and publishes posts.
@@ -20,7 +20,7 @@ That second group is smaller than you'd expect. Many tools sold as marketing cal
 - With a planning calendar, budget for an email tool and a social scheduler as well.
 - A good way to choose is to imagine your launch slipping by three days, then count what you'd have to change.
 
-## See everything, or send everything?
+## What are the types of marketing calendar software?
 
 Let's take a real-feeling week. The Locked Pantry is a made-up escape room with five staff and 1,800 people on its email list. A new room opens on Friday, April 16. Here's what the calendar holds, and what each kind of tool does when the hour arrives.
 
@@ -36,7 +36,7 @@ Five of the six items have to leave the building somehow. On a planning calendar
 
 Thursday is the interesting row. Training hosts has nothing to do with publishing, and planning calendars handle that kind of work beautifully. If most of your calendar looks like Thursday, you don't need the other kind.
 
-### Now the opening slips to Monday
+### How do you change dates in marketing calendar software?
 
 The inspector can't come until Friday afternoon, so everything from Wednesday onward moves by three days. This is where the two kinds feel most different.
 
@@ -45,7 +45,7 @@ The inspector can't come until Friday afternoon, so everything from Wednesday on
 
 Try this on any tool in a trial. It takes five minutes, and it tells you more than the feature list will.
 
-## The 7 tools side by side
+## How do the best marketing calendar software tools compare?
 
 Prices are for five people, billed yearly, so they compare fairly. All of it comes from the companies' own plan pages as they stood on December 22, 2026. "Not mentioned" means the page says nothing about it, so ask before you rule a tool out.
 
@@ -61,9 +61,9 @@ Prices are for five people, billed yearly, so they compare fairly. All of it com
 
 We make Claritia and list it first. The order after that follows the split above, with the publishing kind before the planning kind.
 
-## Calendars that also send or publish
+## Which marketing calendar software can send emails or publish posts?
 
-### Claritia
+### 1. Claritia
 
 Claritia puts a whole campaign on one calendar. Each entry is the real thing, so the email you see on Tuesday is the one that goes out on Tuesday. You can start by describing the goal in a line, and it fills the days with emails, posts, a form and tasks for your team.
 
@@ -77,7 +77,7 @@ It publishes to LinkedIn, Instagram, X and Facebook. If TikTok, YouTube or Pinte
 
 **Price:** $49 a month, or $39 billed yearly, for everyone on your team. That includes 10,000 emails and five social accounts.
 
-### CoSchedule
+### 2. CoSchedule
 
 CoSchedule is built around its calendar, and it shows in the details. You drag posts between days, let it repost your older favorites, and share a read-only calendar with people who only need to look.
 
@@ -89,9 +89,9 @@ Seats matter too. Starter is for one person, and Professional stops at three. Th
 
 **Price:** $29 for Starter and $49 for Professional, billed yearly, or $39 and $59 month by month. There's a free plan with one social profile and 15 posts at a time.
 
-## Calendars that show the work
+## Which marketing calendar software is best for planning work?
 
-### ClickUp
+### 3. ClickUp
 
 For a team that wants a shared calendar this week and has no budget for one, start here. The free plan has a calendar view with unlimited tasks and members, and you can flip the same tasks into a board.
 
@@ -101,7 +101,7 @@ The limit you'll hit is storage. Free includes 60 MB, which is only a handful of
 
 **Price:** free, then $12 a person each month on Core, or $9 billed yearly.
 
-### Asana
+### 4. Asana
 
 Asana shows the same tasks as a list, a board or a calendar, so your writer and your planner can each keep the view they like. All three come with every plan. Guests are free from Starter, which means your photographer can see the dates without adding to the bill.
 
@@ -111,7 +111,7 @@ The free plan is for two people. For five, you'd be on Starter. Approvals are he
 
 **Price:** Starter works out at $10.99 for each person every month when you pay for the year.
 
-### monday.com
+### 5. monday.com
 
 Picture a colorful board where every row is a piece of work and every column is a fact about it, such as who has it and when it's due. That's monday.com, and there are more than 200 templates to begin from.
 
@@ -121,7 +121,7 @@ Check the plan carefully. Free and Basic don't list a calendar view. It begins o
 
 **Price:** $14 a person each month on Standard, billed yearly. We worked that out from the price shown for ten people.
 
-### Notion
+### 6. Notion
 
 Notion suits teams whose plan is mostly writing: briefs, notes, first drafts. You keep each piece as a page with a date, so the calendar entry opens straight into the brief behind it.
 
@@ -131,7 +131,7 @@ You'll be building the system yourself. That's a pleasure for some people and a 
 
 **Price:** free to start, then $10 a person each month on Plus, billed yearly.
 
-### Airtable
+### 7. Airtable
 
 Airtable is a spreadsheet that can also be a calendar, a board or a gallery. It's the strongest here when each item carries a lot of detail, such as region, product, language and budget, and you want to filter by any of them.
 
@@ -141,7 +141,7 @@ It's also the most expensive for five people. Before you pay, look at the free p
 
 **Price:** $24 a person each month on Team, or $20 billed yearly.
 
-## What a planning calendar leaves you to buy
+## Which other tools do you need with a marketing planning calendar?
 
 A planning calendar needs company. For The Locked Pantry, with 1,800 subscribers and three social accounts, a fair pairing at yearly rates would be:
 
@@ -150,7 +150,7 @@ A planning calendar needs company. For The Locked Pantry, with 1,800 subscribers
 
 Add ClickUp's free plan and the total is $44.70. That's $5.70 more than Claritia's yearly rate, so price won't settle this one. What you're choosing between is two well-loved specialist tools with a calendar beside them, or one calendar that does the sending.
 
-## A setup that people keep using
+## How to set up a marketing calendar for your team
 
 Shared calendars tend to fade in month two. These habits help yours last:
 
@@ -161,7 +161,7 @@ Shared calendars tend to fade in month two. These habits help yours last:
 
 If the days are there and the ideas aren't, our list of [50 newsletter ideas](/blog/newsletter-ideas) comes with a matching post for each one.
 
-## Questions
+## FAQs about marketing calendar software
 
 ### Is there free marketing calendar software?
 
@@ -175,15 +175,15 @@ Anything a customer will see, plus the deadlines behind it: emails, posts, event
 
 A social calendar holds posts. A marketing calendar holds everything, so you can see that the sale email and the sale post are on the same day. Small teams rarely need both.
 
-### Can I use Google Calendar for this?
+### Can I use Google Calendar as a marketing calendar?
 
 For dates alone, yes, and it's a sensible start. It gets awkward once you need drafts, owners and a status on each item, because all of that ends up in the notes field.
 
-### How far ahead should we plan?
+### How far ahead should you plan a marketing calendar?
 
 Try the next four weeks in detail and the next three months in outline. Planning a full year of posts sounds organized, though you'll probably rewrite most of them.
 
-## Get started
+## How do you get started with Claritia?
 
 Write next week on a sheet of paper, one line for each thing a customer will see. Then put a small mark beside each one a person has to log in somewhere to send. If there are two marks, a planning calendar will serve you well. If there are ten, try the other kind.
 

@@ -14,7 +14,7 @@ Inbound lead generation covers the full path from a buyer finding you to a meeti
 
 This guide covers the channels that bring inbound leads, the form that captures them, speed to lead, booking and follow-up.
 
-## What should you know about inbound lead generation?
+## Key takeaways
 
 - Inbound lead generation brings buyers to you, then turns their interest into a conversation.
 - Pick two or three channels you can keep up, such as search, useful content and referrals, instead of trying them all.
@@ -43,31 +43,31 @@ Most advice stops at step 2. Small teams often win the most at steps 4 to 6.
 
 You don't need every channel. Pick the ones your buyers use and you can keep up with.
 
-### How does search bring inbound leads?
+### 1. Search engines
 
 Buyers search for their problem, for tools like yours, and for comparisons. Pages that answer those searches plainly can bring leads for years. Start with the questions your sales team hears every week.
 
-### How do AI answers bring inbound leads?
+### 2. AI answers
 
 More buyers now ask AI tools for recommendations. These tools draw on pages that answer questions clearly and on what other sites say about you. Clear pages, honest comparisons and mentions on review sites all help.
 
-### How does content bring inbound leads?
+### 3. Content
 
 Guides, templates, calculators and checklists give a buyer a reason to come back and a reason to share their email. Make each one useful on its own.
 
-### How do referrals bring inbound leads?
+### 4. Referrals
 
 Happy customers send people to you. Make it easy: ask at the right moment, and give them a link to share.
 
-### How do review sites and directories bring inbound leads?
+### 5. Review sites and directories
 
 B2B buyers check review sites and app listings before they talk to sales. Keep your listings current.
 
-### How does social media bring inbound leads?
+### 6. Social media
 
 Posts from founders and team members, and helpful answers in the places your buyers gather, bring people to your site.
 
-### How do paid ads bring inbound leads?
+### 7. Paid ads
 
 Ads bring traffic quickly while slower channels grow. Send that traffic to a page with one offer and one form.
 
@@ -128,16 +128,33 @@ Keep follow-up short and in your own voice. Stop it as soon as the lead books or
 
 ## What are common inbound lead generation mistakes?
 
-- **Chasing traffic and ignoring the form.** More visitors don't help if the form loses them.
-- **Long forms on the first visit.** Ask more later, once they're talking to you.
-- **A shared inbox.** Leads wait while everyone assumes someone else has it.
-- **Booking by email.** A link sent hours later gets fewer bookings than a calendar shown right away.
-- **No source tracking.** You can't double down on a channel you can't measure.
-- **Treating every lead the same.** A student and a buyer at a 200-person company need different paths.
+### 1. Chasing traffic and ignoring the form
+
+More visitors don't help if the form loses them.
+
+### 2. Using long forms on the first visit
+
+Ask more later, once they're talking to you.
+
+### 3. Using a shared inbox
+
+Leads wait while everyone assumes someone else has it.
+
+### 4. Booking meetings by email
+
+A link sent hours later gets fewer bookings than a calendar shown right away.
+
+### 5. Not tracking the source
+
+You can't double down on a channel you can't measure.
+
+### 6. Treating every lead the same
+
+A student and a buyer at a 200-person company need different paths.
 
 ## Which tools can you use for inbound lead generation?
 
-### What is Claritia?
+### 1. Claritia
 
 [Claritia](/) is one platform for email, social, forms and campaigns. For inbound, each form answer starts a follow-up email workflow and sends the lead to your CRM.
 
@@ -145,19 +162,19 @@ Claritia builds forms from a sentence or by reading your website, and drafts the
 
 Its forms come with hidden fields and spam protection on every plan. On Growth, leads go to your CRM and Slack sends an alert with the answers. On Pro, each lead can go to the right person based on its answers, with a log of why. It has no built-in meeting booking, so you use a scheduling tool next to it.
 
-### What is HubSpot?
+### 2. HubSpot
 
 [HubSpot](https://www.hubspot.com/) is a customer platform for businesses of all sizes that want their marketing, sales and customer service teams to work from the same customer data. It is built around a shared CRM and adds separate products, called hubs, for marketing, sales, service, content, data management, and quotes and billing.
 
 Teams use it to capture leads with forms and chat, send email campaigns, manage deals, run a help desk, build web pages and set up AI agents. Its forms, live chat and chatbot builder are free, and it suits teams that want content, email and contacts in one system.
 
-### What is OptinMonster?
+### 3. OptinMonster
 
 [OptinMonster](https://optinmonster.com/) is a lead generation tool for website owners and marketers who want to turn more visitors into email subscribers, leads and sales. It builds popups, floating bars, fullscreen overlays, slide-ins, inline forms and spin-a-wheel coupon offers from templates in a drag-and-drop editor.
 
 Campaigns show up based on rules such as exit intent, inactivity, scheduled dates, the page being viewed and past visitor behavior, and it includes A/B tests and conversion reports. It works on WordPress, Shopify and other sites. Its triggers also include time on site and scroll, which helps turn blog readers into subscribers.
 
-### What is Unbounce?
+### 4. Unbounce
 
 [Unbounce](https://unbounce.com/) is a landing page builder for marketers and agencies who want to build and test campaign pages without a developer. A page can start from an AI prompt, a template or a blank canvas, then be edited by prompt or drag and drop.
 

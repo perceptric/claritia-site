@@ -12,7 +12,7 @@ That changes what goes in the emails. This guide sets out six stages of a long d
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to draft a set of emails for one stage and keep the names in step with your CRM.
 
-## Main points
+## Key takeaways
 
 - Find out who else is in the room. Four people often weigh in, and each has a different worry.
 - Tell buyers early when you're a poor fit and roughly what you cost. It saves both of you months.
@@ -20,7 +20,7 @@ That changes what goes in the emails. This guide sets out six stages of a long d
 - Pause marketing emails once a salesperson is talking money with someone.
 - You don't need lead scores to begin with. A click on your price page is a clear enough signal to pick up the phone.
 
-## Who's really reading?
+## Who reads B2B marketing emails?
 
 Martina runs facilities for a company with six offices. She found Copperline, she likes it, and she controls none of the budget. Here's who she has to win over.
 
@@ -33,7 +33,7 @@ Martina runs facilities for a company with six offices. She found Copperline, sh
 
 You may only ever have Martina's address. That's fine, as long as you give her things to pass along. It's also worth asking her, "Who else will want to see this?" You'll find out how the decision gets made, and you'll have a second name if she changes jobs.
 
-## The six stages at a glance
+## What are the stages of B2B email marketing?
 
 | Stage | What they're thinking | What to send | How often | Who sends it |
 |---|---|---|---|---|
@@ -44,13 +44,13 @@ You may only ever have Martina's address. That's fine, as long as you give her t
 | 5. On hold | "Next year, maybe" | A polite pause, then a check-in | Once a quarter | Sales |
 | 6. Signed | "Did we choose well?" | What happens next, then early renewal help | Set dates | Whoever looks after them |
 
-## Stage 1: they aren't looking yet
+## What B2B emails should you send to people who aren't ready to buy?
 
 Most of your list is here, and most of it will stay here for a while. One short email a month is enough. Its only task is to make sure they think of you on the day a master key goes missing.
 
 Write about things that happened at work. A locksmith's bill, a door that everybody props open, or a question a customer asked on Tuesday will all do. Company news can wait, unless it changes something for the reader.
 
-## Stage 2: they've started to see a problem
+## What B2B emails should you send to new leads?
 
 Someone downloads a checklist or signs up for a talk. They've noticed something, and they'd like to know how serious it is before they mention it to anyone.
 
@@ -74,7 +74,7 @@ Someone downloads a checklist or signs up for a talk. They've noticed something,
 
 Two more emails can follow over the next two weeks: what others found on the same walk, then a short story from one building. Keep the sales call out of all three. She's still working out whether there's a problem at all.
 
-## Stage 3: they're comparing you with others
+## What B2B emails should you send to leads who are comparing options?
 
 By now she has three browser tabs open. You'll stand out by answering the two things most companies dodge, which are the price and the drawbacks.
 
@@ -99,7 +99,7 @@ By now she has three browser tabs open. You'll stand out by answering the two th
 
 The button leads to a list of questions that would be fair to any supplier, including Copperline. If you can't publish prices, share a real range or a typical total. Leaving it blank tends to make people assume the worst.
 
-## Stage 4: she needs a yes from the others
+## What B2B emails should you send to help a buyer get approval?
 
 This is where deals slow down, and it often happens out of your sight. Ask when the meeting is, then write the page she'd otherwise have to write herself on Wednesday night.
 
@@ -130,7 +130,7 @@ The sums are easy to follow: 48 doors at $1,100 each is $52,800, and three years
 
 It also names a risk before anyone else can. Someone in that meeting is going to ask what could go wrong, and Martina will look well prepared.
 
-## Stage 5: it's all gone still
+## What B2B emails should you send when a deal goes quiet?
 
 Budgets freeze and people go on leave. After a few weeks without a word, it's kinder to put the project down gently than to send a fourth "just checking in."
 
@@ -153,7 +153,7 @@ Budgets freeze and people go on leave. After a few weeks without a word, it's ki
 
 Then keep the promise. Set the January reminder the moment you press send, and move her back to the monthly note in between. Our [sales follow-up emails](/blog/sales-follow-up-email) have more wording for earlier in the silence.
 
-## Stage 6: they've signed
+## What B2B emails should you send to new customers?
 
 The weeks after signing are when a buyer wonders whether they've made a mistake in front of their colleagues. A few dated emails can settle that:
 
@@ -162,13 +162,13 @@ The weeks after signing are when a buyer wonders whether they've made a mistake 
 - **Day 30:** "What's annoying about it?" You want to hear it now, while it's small.
 - **Three months before renewal:** what they've used, what they haven't and what the next year will cost. Nobody in Finance likes a surprise invoice.
 
-## Know when to stop marketing
+## When should you stop sending B2B marketing emails?
 
 Picture Ulrich sending a full-price quote on Tuesday morning. On Tuesday afternoon, Martina gets a newsletter offering 15% off. Now he has an awkward call to make.
 
 The fix is one shared rule: when a salesperson opens a deal with someone, promotions stop for that person until it's won, lost or on hold. The monthly note can carry on, since it isn't selling. Agree on who flips the switch, because if it's everyone's job it won't get done.
 
-## Signals that are worth a phone call
+## When should you call a B2B lead?
 
 Some teams use lead scoring, which gives points for each click and visit. Claritia doesn't do that, and with a few dozen live deals you may not miss it. These four signals say plenty by themselves:
 
@@ -181,7 +181,7 @@ Some teams use lead scoring, which gives points for each click and visit. Clarit
 
 A workflow can handle the first two, since a click or a form can start one and post the news in [Slack](/integrations/slack) or [Teams](/integrations/microsoft-teams). The third takes a quick look at company names once a week.
 
-## Working with the CRM you already have
+## How to use B2B email marketing with your CRM
 
 A CRM is the shared record of your customers and deals, and it should stay in charge. Your email tool needs only a handful of facts from it, such as name, job title, company and stage. In return, it can hand back the form answers.
 
@@ -199,7 +199,7 @@ If Salesforce is the only reason you'd choose Scale, $399 is a lot to pay for a 
 
 For help choosing between tools, see our comparison of [B2B email marketing software](/blog/b2b-email-marketing-software).
 
-## Questions
+## FAQs about B2B email marketing
 
 ### What is B2B email marketing?
 
@@ -209,23 +209,23 @@ It's using email to win and keep customers that are companies. The decision usua
 
 Once a month suits people who aren't looking yet. While someone is comparing, every two weeks is fine. Once they're in talks with sales, let the conversation set the pace.
 
-### When should sales take over from marketing?
+### When should sales take over from marketing in B2B?
 
 When the buyer shares something specific, such as a door count, a deadline or a budget. Before that, a call can feel early. After it, an automated email can feel cold.
 
-### Can I send cold emails to companies?
+### Can you send cold emails to B2B contacts?
 
 Rules for business addresses vary by country, so check yours. For US email, the FTC's [CAN-SPAM guide](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) is the place to begin. Claritia's terms only allow email to people who've agreed to get it, so it isn't the right tool for cold outreach.
 
-### What if my contact leaves the company?
+### What should you do when a B2B contact leaves the company?
 
 It happens often in a seven-month decision. Ask for a second name in stage 3, and when an address starts bouncing, write to that person the same day with the one-page summary.
 
-### Do I need different emails for each job title?
+### Do you need different B2B emails for each job title?
 
 You need different pages more than different emails. Write one for Finance and one for IT, and let your main contact pass them along. Separate email series can come later, when you have enough of each to make it worthwhile.
 
-## Get started
+## How do you get started with Claritia?
 
 Call the last three customers who signed and ask: "What did you have to send to your boss to get this approved?" Whatever they tell you is your stage 4 email, nearly written.
 

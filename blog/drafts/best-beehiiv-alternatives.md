@@ -12,7 +12,7 @@ beehiiv is made first of all for people who publish. It has an ad network, paid 
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** and turn your next newsletter issue into a full week of emails and posts.
 
-## Main points
+## Key takeaways
 
 - beehiiv is free up to 2,500 subscribers, and that plan has no automations or A/B tests. Those start on Lite, at $79 a month for 2,500 people.
 - Its branding stays on your emails until Pro, which is $149 at the same size.
@@ -22,7 +22,7 @@ beehiiv is made first of all for people who publish. It has an ad network, paid 
 
 Prices are month to month unless we say otherwise. We took them from each company's website on December 22, 2026.
 
-## Is your newsletter the product or the marketing?
+## How to choose a beehiiv alternative
 
 Three quick questions will sort most people out.
 
@@ -32,7 +32,7 @@ Three quick questions will sort most people out.
 
 Two or more answers on the marketing side mean the first group of tools below is for you.
 
-## What 5,000 readers cost, by how often you write
+## How much do beehiiv alternatives cost for 5,000 subscribers?
 
 Most price tables only ask how big your list is. For a newsletter, the number of issues matters as much. Here a weekly email is four a month and a weekday email is 22.
 
@@ -47,7 +47,7 @@ Most price tables only ask how big your list is. For a newsletter, the number of
 
 Claritia is the only one here that charges by email, so it's a poor deal for a daily and a good one for a weekly. We'd rather you knew that before you signed up. The list includes our own product, and we worked from public plan pages without trying the others ourselves.
 
-## For newsletters that support a business
+## What are the best beehiiv alternatives for business newsletters?
 
 ### 1. Claritia
 
@@ -107,7 +107,7 @@ Perhaps your letter leads people to a webinar or a course. [GetResponse](https:/
 
 **Price:** $54 a month for 5,000 contacts on Starter.
 
-## For newsletters that are still the main thing
+## What are the best beehiiv alternatives for newsletter publishers?
 
 ### 6. Ghost
 
@@ -141,7 +141,7 @@ You want to write, press send and get on with your day. [EmailOctopus](https://e
 
 Kit comes up in most conversations about creator newsletters as well. We couldn't read its prices, so we've left it unranked. It's worth a look if you sell courses or downloads.
 
-## Make one issue last a week
+## How to turn a newsletter into social media posts
 
 Here's what changes when a newsletter becomes a campaign. The landscaping company's early-March letter could stretch like this:
 
@@ -155,7 +155,7 @@ Here's what changes when a newsletter becomes a campaign. The landscaping compan
 
 You write one good idea and use it five times. If you're short on topics, our list of [newsletter ideas](/blog/newsletter-ideas) has plenty to borrow.
 
-## Keep beehiiv if any of these are true
+## When should you stay with beehiiv?
 
 - You earn from ads, sponsors or paying readers.
 - The recommendation network is bringing you subscribers each month.
@@ -165,13 +165,13 @@ You write one good idea and use it five times. If you're short on topics, our li
 
 You can also keep both. Some companies leave the public letter on beehiiv and run client follow-ups elsewhere. It's a little more admin, so give each tool its own audience.
 
-## Take your readers and your archive with you
+## How to export subscribers and posts from beehiiv
 
 beehiiv makes this easy, and it's on every plan. An admin opens Settings, then Export Data. Choose the full subscriber export, since it includes custom fields and statistics that the quick one leaves out. Export your posts too. That file holds drafts and archived issues as well as published ones.
 
 One small trap is that the [download links last 24 hours](https://www.beehiiv.com/support/article/12258595483543-exporting-post-content-or-subscriber-data-from-beehiiv). Save both files the day you ask for them. Then send your next issue from the new tool with a line at the top saying you've moved, so the new address doesn't surprise anyone.
 
-## Questions
+## FAQs about beehiiv alternatives
 
 ### What is the best free alternative to beehiiv?
 
@@ -189,11 +189,11 @@ Substack costs less while you're small, because you only pay from what you earn.
 
 Claritia writes and schedules posts for LinkedIn, Instagram, X and Facebook alongside your emails.
 
-### Will I lose subscribers if I switch?
+### Will I lose subscribers if I switch from beehiiv?
 
 The list itself moves safely as a file. A few people may miss your first issue from a new sender, so write to your most loyal readers first and ask them to reply.
 
-## Get started
+## How do you get started with Claritia?
 
 Look at your last four issues and note what you hoped readers would do after each one. If the answer is "get in touch" or "buy," try the next issue as a small campaign.
 

@@ -16,7 +16,7 @@ It should also share leads fairly and show why each lead went where it did. And 
 
 Below, we compare 9 tools that route leads and book meetings, with what each one routes on, what it costs and how it bills.
 
-## Main points
+## Key takeaways
 
 - Chili Piper's Growth plan starts at $15,000 a year with 15 seats, billed yearly, and its pricing page lists no free plan or trial.
 - Most tools below route form leads to a meeting and a person. Some live inside Salesforce, and several bill month to month.
@@ -47,7 +47,7 @@ Price matters, but so does the contract behind it. These five checks help:
 - **An entry price a small team can start on.** Some tools start at a few dollars a seat, others at thousands a year.
 - **Billing terms.** Plans range from month to month to yearly contracts and quotes.
 
-## The 9 best Chili Piper alternatives in 2026
+## What are the 9 best Chili Piper alternatives in 2026?
 
 | Tool | Best for | Free plan | Paid from | Billing |
 |---|---|---|---|---|
@@ -97,7 +97,7 @@ Routing and round robin come on the Pro plan, and you can pay for it month to mo
 - **Built for small teams:** It's made for small teams, not large enterprises.
 - **No Zapier or Make apps yet:** They're on the way and aren't listed yet.
 
-### Price and plans
+### Pricing
 
 You can start on the free plan with no card. Paid plans are priced per seat, and a seat is a teammate people can book a meeting with.
 
@@ -132,7 +132,7 @@ It also offers a Chrome extension, two-way CRM sync, an API, and access for AI a
 - **Seats cost extra:** $540 a user a year for Routing and Scheduling, $240 for Scheduling only.
 - **Yearly billing only:** Plans are billed yearly.
 
-### Price and plans
+### Pricing
 
 Plans are billed yearly, and each rep needs a seat on top.
 
@@ -169,7 +169,7 @@ It books meetings from web forms and booking pages, with round robin and custom 
 - **No free trial:** Its FAQ suggests starting on the monthly plan.
 - **Owner updates cost more:** Updating owners in the CRM needs the Advanced plan.
 
-### Price and plans
+### Pricing
 
 - **Essentials:** $79 a month plus $25 a seat, billed yearly, or $99 plus $35 a seat billed monthly.
 - **Advanced:** $159 plus $35 a seat, billed yearly.
@@ -202,7 +202,7 @@ Routing forms and round robin come on the Teams plan, which also routes by the o
 - **Routing needs Teams:** Standard leaves out forms that route leads.
 - **Large Enterprise contract:** Enterprise starts at $15,000 a year with a 50-seat minimum.
 
-### Price and plans
+### Pricing
 
 - **Free:** 1 event type.
 - **Standard:** $10 a seat a month billed yearly ($12 monthly).
@@ -235,7 +235,7 @@ Its scheduling engine handles one-on-one, multi-host, and group meetings, create
 - **Chatbots cost more:** They only come on Engage, at $39 a user a month billed yearly.
 - **Enterprise minimum:** Enterprise needs 30 users or more.
 
-### Price and plans
+### Pricing
 
 Paid plans start at $10 a user a month, billed yearly.
 
@@ -272,7 +272,7 @@ Routing forms and round robin come on its Teams plan, and the free plan already 
 - **Owner routing unclear:** Routing by CRM owner isn't spelled out on its pricing page.
 - **Setup time:** The many options can take time to set up well.
 
-### Price and plans
+### Pricing
 
 - **Free:** $0 for 1 user.
 - **Teams:** $16 a user a month, or $12 billed yearly.
@@ -303,7 +303,7 @@ Its BookIt tool lets prospects schedule with the assigned rep, and Journeys trac
 - **Quote pricing:** Prices are by quote, and setup is billed apart.
 - **Salesforce only:** It's built around Salesforce, so teams on other CRMs will look elsewhere.
 
-### Price and plans
+### Pricing
 
 LeanData has no free plan.
 
@@ -338,7 +338,7 @@ A companion product, Booking Engine, books meetings and hands qualified leads to
 - **Needs Salesforce:** It only works inside Salesforce.
 - **License minimum:** Paid plans need at least 5 licenses, billed yearly.
 
-### Price and plans
+### Pricing
 
 Paid plans need at least 5 licenses and are billed yearly.
 
@@ -373,7 +373,7 @@ Its meetings tool lives in the CRM, and team scheduling pages, round robin inclu
 - **Unclear routing plans:** Its pricing page doesn't show which plans include lead form routing.
 - **Paid seat for team pages:** Round robin needs a paid Sales Hub or Service Hub plan and a Sales or Service seat.
 
-### Price and plans
+### Pricing
 
 - **Free:** For up to 2 users.
 - **Starter:** $20 a seat a month paid monthly, lower billed yearly.
@@ -387,7 +387,7 @@ Its meetings tool lives in the CRM, and team scheduling pages, round robin inclu
 - If you live in Salesforce and need territory rules, compare [LeanData](https://www.leandata.com/) with [Distribution Engine](https://www.distributionengine.com/).
 - If you already run sales in HubSpot, use [HubSpot](https://www.hubspot.com/)'s team scheduling pages.
 
-## Questions
+## FAQs about Chili Piper alternatives
 
 ### What is the best Chili Piper alternative for small teams?
 
@@ -405,11 +405,11 @@ LeanData and Distribution Engine are built inside Salesforce. Claritia Business 
 
 Its pricing page lists no free plan or trial. You book a demo to start.
 
-### What should you move first when you switch?
+### What should you move first when you switch from Chili Piper?
 
 Start with your main demo form and its routing rules. Rebuild one path, test it with a few real leads, then move the rest.
 
-## Get started
+## How do you get started with Claritia?
 
 Start with one form. Each lead gets the right rep and a booked meeting, with no yearly contract.
 

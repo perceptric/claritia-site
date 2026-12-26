@@ -15,7 +15,7 @@ It's a helpful saving and a fairly small one. Several other email tools take off
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to write your next appeal, its posts and the donation form together.
 
-## Main points
+## Key takeaways
 
 - The discount is 15%, and it isn't paid back for months you've already bought. Apply first, then pay.
 - Mailchimp counts people who unsubscribed, and people who never subscribed, unless you archive them. Donor lists are full of both.
@@ -23,7 +23,7 @@ It's a helpful saving and a fairly small one. Several other email tools take off
 - GetResponse takes 50% off its monthly plans for charities, MailerLite takes 30% off, Moosend 25% and EmailOctopus 20%.
 - The free plan holds 250 contacts and 500 sends a month, so most groups outgrow it in their first season.
 
-## What nonprofits pay for Mailchimp
+## How much does Mailchimp cost for nonprofits?
 
 [![Mailchimp's home page](/assets/blog/tools/mailchimp.webp)](https://mailchimp.com/)
 
@@ -44,7 +44,7 @@ Essentials suits a group that mostly sends newsletters. It has 3 seats and autom
 
 Mailchimp sometimes shows a sale to new customers as well. Its help page doesn't say if a sale and the nonprofit discount can be combined, so ask that question when you apply.
 
-## Clean the list before you count on the discount
+## How to clean a nonprofit's Mailchimp list to pay less
 
 Here's where charities lose money without noticing. A shop's list is mostly people who signed up. A charity's list also holds one-time donors, event guests, past volunteers and names from an old spreadsheet. [Mailchimp counts](https://mailchimp.com/help/about-mailchimp-pricing-plans/) contacts who unsubscribed and contacts who never opted in. Archived contacts don't count.
 
@@ -67,7 +67,7 @@ Both together come to $600 a year, which buys a lot of children's books. Archivi
 
 One caution about those 3,200 donors. Someone who gave once at a fun run hasn't agreed to a weekly newsletter. A thank-you letter or a personal note is a better way to stay in touch, and it can invite them to join the list.
 
-## How to apply
+## How to apply for the Mailchimp nonprofit discount
 
 Mailchimp's [nonprofit help page](https://mailchimp.com/help/about-nonprofit-discount/) sets out the process. Do it in this order, because past payments aren't refunded.
 
@@ -92,7 +92,7 @@ You can paste this into the form and change the details:
 
 Already paying? Ask anyway. You won't get past months back, though a lower bill from now on is still worth ten minutes.
 
-## Limits to know about
+## What are the limits of Mailchimp for nonprofits?
 
 **The free plan is small.** It covers 250 contacts, 500 emails a month and 250 a day, with one login. Writing twice a month to 250 people uses all of it. When you reach a limit, sending stops until the next month or an upgrade.
 
@@ -102,7 +102,7 @@ Already paying? Ask anyway. You won't get past months back, though a lower bill 
 
 Our [Mailchimp pricing guide](/blog/mailchimp-pricing) explains the extra charges in more detail.
 
-## Email tools with nonprofit discounts, compared
+## Which email tools have nonprofit discounts?
 
 Here's the same comparison with each company's nonprofit offer taken off. All prices are billed monthly.
 
@@ -126,7 +126,7 @@ A few things the table can't show:
 - **Mailchimp** connects to a lot of other software, with more than 300 integrations. If your donor system already links to it, that's a strong reason to stay.
 - **HubSpot** takes [40% off for eligible nonprofits](https://www.hubspot.com/nonprofits), arranged through its sales team. It's a much bigger system, better suited to a charity with paid marketing staff.
 
-## Where Claritia fits for a charity
+## Is Claritia an alternative to Mailchimp for nonprofits?
 
 If email is the only thing you need, one of the first four tools in that table will cost you less than we do. We don't list a nonprofit discount, and you're welcome to ask at hello@tryclaritia.com.
 
@@ -138,21 +138,21 @@ Claritia earns its price when one or two people do everything. A spring appeal u
 
 [Donation and volunteer forms](/solutions/nonprofits) can take payments through Stripe, PayPal or Square from the Growth plan. The thank-you email can leave the moment someone gives. Every volunteer can have a login at no extra cost, and there's no charge for storing donors you rarely write to.
 
-## Questions
+## FAQs about Mailchimp for nonprofits
 
 ### Is Mailchimp free for nonprofits?
 
 Only on the same free plan everyone gets, with up to 250 contacts. Paid plans are 15% off for verified nonprofits.
 
-### Does the discount apply to churches and schools?
+### Does the Mailchimp nonprofit discount apply to churches and schools?
 
 Mailchimp's page says it's for verified nonprofit organizations and charities, and it lists the proof needed. It doesn't mention churches or schools by name, so ask before you plan a budget around it.
 
-### Can we get the discount if we're outside the United States?
+### Can you get the Mailchimp nonprofit discount outside the United States?
 
 Yes. Send a link to your organization's website with the request, and pick the international option in the form. The team may ask for more proof.
 
-### How long does the approval take?
+### How long does Mailchimp nonprofit approval take?
 
 The help page doesn't give a time. If you have a campaign with a fixed date, such as a year-end appeal, try to apply a few weeks ahead so the discount is in place before you pay.
 
@@ -160,11 +160,11 @@ The help page doesn't give a time. If you have a campaign with a fixed date, suc
 
 Of the ones we compared, GetResponse does, with 50% off every monthly plan for charities. The biggest discount doesn't always mean the lowest price, though. At 10,000 contacts, EmailOctopus comes out cheaper with 20% off.
 
-### How often should a small charity email its supporters?
+### How often should a small nonprofit email its supporters?
 
 Once or twice a month is a comfortable start for most. Our guide to [email marketing for nonprofits](/blog/email-marketing-for-nonprofits) has a year of ideas to fill those slots.
 
-## Get started
+## How do you get started with Claritia?
 
 Open your audience in Mailchimp and count three groups: subscribed, unsubscribed and never subscribed. Those three numbers tell you which row of the table you belong in, and whether a cleanup should come before the form.
 

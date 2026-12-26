@@ -13,7 +13,7 @@ Neither one has a secret trick for reaching the inbox. What differs is the set o
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** if someone other than a developer needs to write your emails.
 
-## Main points
+## Key takeaways
 
 - At 50,000 emails a month, [SendGrid](https://www.twilio.com/en-us/products/email-api/pricing) is $19.95 and [Mailgun](https://www.mailgun.com/pricing/) is $35.
 - At 100,000 with a dedicated IP, they're five cents apart: $89.95 and $90.
@@ -23,7 +23,7 @@ Neither one has a secret trick for reaching the inbox. What differs is the set o
 
 Prices are for monthly billing and were read on December 22, 2026.
 
-## Who should pick which
+## Which should you choose, SendGrid or Mailgun?
 
 | You are | Pick | Because |
 |---|---|---|
@@ -34,7 +34,7 @@ Prices are for monthly billing and were read on December 22, 2026.
 | A team that also sends newsletters | SendGrid | Marketing Campaigns is a sister product |
 | An app that reads replies | Mailgun | Inbound routes are on every plan |
 
-## Price at six sizes
+## Which is cheaper, SendGrid or Mailgun?
 
 :::chart
 title: Monthly cost by number of emails
@@ -51,13 +51,13 @@ note: Read on December 22, 2026. Above 100,000, SendGrid is its 300,000-email Pr
 
 The lead changes hands more than once. Mailgun wins at 10,000 because it sells a plan that small. SendGrid then wins all the way to 100,000 on a shared address. Between 100,000 and roughly 240,000, paying Mailgun for extras comes out lower than SendGrid's next step up.
 
-### What about going over?
+### How much do extra emails cost on SendGrid and Mailgun?
 
 Mailgun lists its price for extra emails, from $1.80 per 1,000 on Basic and $1.30 on Foundation. So if you're on Foundation and send 60,000, you'd pay $35 plus $13.
 
 SendGrid charges for extras too, but the rate isn't on its pricing page. At 60,000 you'd be better off on the 100,000-email Essentials plan anyway, at $34.95. If your volume swings a lot from month to month, ask SendGrid for the rate before you sign up.
 
-## Deliverability: what each plan gives you
+## What deliverability features do SendGrid and Mailgun include?
 
 Deliverability means how often your email reaches the inbox and stays out of spam. Most of it comes from your own habits, and these tools make those habits easier to keep.
 
@@ -74,11 +74,11 @@ An address check looks at an email before you send and tells you whether it's li
 
 A **dedicated IP** is an address that only you send from. It helps when you send a lot, every day. With small or bumpy volume it can hurt, because inboxes don't see enough email to trust you.
 
-### Google's rules apply to both
+### What are Google's sender rules for SendGrid and Mailgun users?
 
 Once your app reaches 5,000 Gmail addresses in a day, [Google asks for](https://support.google.com/a/answer/14229414) three domain records (SPF, DKIM and DMARC) and a one-click unsubscribe on marketing email. It also wants spam reports under 0.1%. No sending service can do that part for you, though both will help you set up the records.
 
-## The "where's my email?" test
+## How long do SendGrid and Mailgun keep email logs?
 
 Here's a small test that says more about daily life than any feature list. Say you run a ticket app. On Monday, a customer writes that they never got the ticket they bought last Tuesday, six days ago. Can you look it up?
 
@@ -89,7 +89,7 @@ Here's a small test that says more about daily life than any feature list. Say y
 
 SendGrid sells longer history as an extra. With either tool, your developer can also save each delivery event in your own database as it happens. It's a small project, and it means you're never tied to someone else's clock.
 
-## Setup: how the first afternoon goes
+## How to set up SendGrid or Mailgun
 
 Both follow the same path. You add a domain, put a few records in your domain settings, copy a key, and send through an API or SMTP (the older, standard way for apps to send email). Both have code libraries for common languages.
 
@@ -103,13 +103,13 @@ Both follow the same path. You add a domain, put a few records in your domain se
 
 Whichever you choose, try sending to a Gmail, an Outlook and a Yahoo address before real customers see anything. Then check what each one shows as the sender.
 
-## Can a marketer use either one?
+## Can you use SendGrid or Mailgun for email marketing?
 
 A little. SendGrid's editor lets someone change the look of a template, and its separate Marketing Campaigns plan covers newsletters from $15 a month. Automated emails, such as a welcome series, need the $60 Advanced plan. We list every tier in our [SendGrid pricing guide](/blog/sendgrid-pricing).
 
 Mailgun says it's "built for developers" and "shared with marketers." It has mailing lists and a template builder, but its pricing page doesn't show campaigns or automation. Its parent company, Sinch, points marketers to a different brand, Mailjet.
 
-## Where do Mailjet and Resend fit?
+## How do Mailjet and Resend compare with SendGrid and Mailgun?
 
 People often compare all four, so here's the short version.
 
@@ -118,7 +118,7 @@ People often compare all four, so here's the short version.
 
 If long logs on a small budget are what you're after, Resend beats both of the tools in this article.
 
-## A third option when marketing shares the work
+## Is Claritia an alternative to SendGrid and Mailgun?
 
 SendGrid and Mailgun assume a developer is close by. In many small companies, the person asking for changes to the receipt is the one who runs the newsletter, and every tweak becomes a ticket.
 
@@ -130,7 +130,7 @@ With [Claritia](/platform/email), that person can open the receipt, change it an
 
 It costs more per email: $49 for 10,000, $89 for 50,000 and $119 for 100,000 on monthly billing. We don't offer a listed dedicated IP or address checks. So for a developer who needs a pipe and nothing else, SendGrid or Mailgun is the right call.
 
-## Questions
+## FAQs about SendGrid vs Mailgun
 
 ### Is Mailgun better than SendGrid?
 
@@ -144,15 +144,15 @@ We don't have fair data to name a winner, and results vary by sender. Both suppo
 
 Yes, up to 3,000 emails a month with a limit of 100 a day. Logs last one day on that plan.
 
-### Do I need a dedicated IP for sign-in codes?
+### Do you need a dedicated IP with SendGrid or Mailgun?
 
 Usually not. If you send a few hundred codes a day, a shared address is kept busy by other senders, and that steady traffic works in your favor.
 
-### Can I switch from SendGrid to Mailgun later?
+### Can you switch from SendGrid to Mailgun later?
 
 Yes. The sending code is short, and templates are the slow part because each tool has its own format. Keep a plain copy of your email designs outside the tool and the move gets much easier. Our list of [SendGrid alternatives](/blog/best-sendgrid-alternatives) has a step-by-step plan.
 
-## Get started
+## How do you get started with Claritia?
 
 Look up your busiest month from last year and find that row in the chart. Then check how far back your last three "I never got it" messages went. Those two facts will settle this for most teams.
 

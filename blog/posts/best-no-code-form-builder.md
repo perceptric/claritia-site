@@ -14,7 +14,7 @@ If your tool can't handle those steps, you end up writing scripts, connecting ap
 
 This guide compares 8 no-code form builders on the work they do around the form: logic, calculations, payments, integrations, and the steps that run after someone submits. By the end, you'll know which one fits the steps your form needs to run.
 
-## What should you know about no-code form builders?
+## Key takeaways
 
 - A no-code form builder helps you build a form and the work that follows it, like logic, prices, payments, and follow-ups, without code.
 - Check the free plan before you commit. Logic is common at $0, while payments, calculations, and integrations often sit on paid plans.
@@ -73,7 +73,7 @@ Conditional logic, page skips, calculations, and a follow-up email workflow come
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** and build your first workflow from a single sentence.
 
-### What are the key features of Claritia?
+### Key features
 
 - **Logic and math on every plan:** Show-if logic, page skips, calculations, and formulas.
 - **Hidden fields:** Keep UTM tags (the tags on a link that show which ad or post someone came from), the page, and the referrer with each answer.
@@ -87,20 +87,20 @@ Conditional logic, page skips, calculations, and a follow-up email workflow come
 
 *A Claritia quote form adds up the price as people pick options, then takes a deposit with Stripe.*
 
-### What are the pros of Claritia?
+### Pros
 
 - **One flow from form to follow-up:** You don't need a separate email tool or spreadsheet to keep in sync.
 - **Logic and calculations on every plan:** Quote and price forms work in the free trial too.
 - **Free teammates:** Every plan includes unlimited teammates.
 
-### What are the cons of Claritia?
+### Cons
 
 - **Newer tool:** Its app marketplace and community are still smaller than those of the bigger names.
 - **No Zapier or Make apps yet:** Claritia isn't listed there yet, so for now you'll connect other apps with a webhook.
 - **Payments need Growth:** Stripe and e-signatures aren't in the free trial.
 - **No built-in meeting booking:** You'll want a scheduling tool alongside it.
 
-### How much does Claritia cost?
+### Pricing
 
 You can try Claritia free for 30 days with no card. Plans are priced by how many emails you send, and every plan includes forms, social posts, and unlimited teammates.
 
@@ -122,24 +122,24 @@ Its free plan covers more workflow than most. Payments, calculations and scoring
 
 [![Fillout homepage](/assets/blog/tools/fillout.webp)](https://www.fillout.com/)
 
-### What are the key features of Fillout?
+### Key features
 
 - **Fillout Workflows:** Built-in form, scheduling, and approval workflows, on every plan.
 - **Calculations and scoring:** On the free plan, along with pre-fill and hidden fields.
 - **Payments:** Collect payments on the free plan.
 - **Integrations:** Google Sheets, Airtable, Notion, HubSpot, Mailchimp, and webhooks on the free plan.
 
-### What are the pros of Fillout?
+### Pros
 
 - **Big free plan:** Most workflow features cost nothing.
 - **Unlimited seats:** Your whole team can build forms without per-seat fees.
 
-### What are the cons of Fillout?
+### Cons
 
 - **Emails to respondents cost extra:** Respondent emails and redirects start on the Starter plan.
 - **Free plan branding:** Free forms show a Fillout badge and don't include CAPTCHA (a check that blocks spam bots).
 
-### How much does Fillout cost?
+### Pricing
 
 - **Free:** $0, with 1,000 responses a month.
 - **Starter:** $15 a month, billed yearly.
@@ -156,24 +156,24 @@ Its free workflow builder starts a flow with each submission. At any step, it ca
 
 [![Jotform homepage](/assets/blog/tools/jotform.webp)](https://www.jotform.com/)
 
-### What are the key features of Jotform?
+### Key features
 
 - **Workflow builder:** Approvals, task assignments, and payment requests, free to build.
 - **40+ payment gateways:** Including Stripe, Square, PayPal, and Authorize.Net.
 - **Workflow templates:** More than 200 ready-made flows to start from.
 - **Many integrations:** CRMs, spreadsheets, and storage apps.
 
-### What are the pros of Jotform?
+### Pros
 
 - **Approvals built in:** A good fit for requests that need a manager's yes.
 - **Mature tool:** Templates and widgets for almost any form.
 
-### What are the cons of Jotform?
+### Cons
 
 - **Small free plan:** You get 5 forms, 100 submissions, and 10 payment submissions a month.
 - **One user:** Paid plans cover a single user until you reach Enterprise.
 
-### How much does Jotform cost?
+### Pricing
 
 - **Starter:** Free, with 5 forms and 100 submissions a month.
 - **Bronze:** $34 a month, billed yearly.
@@ -190,24 +190,24 @@ Stepper, its workflow tool, comes with every plan. The free plan includes 200 wo
 
 [![Paperform homepage](/assets/blog/tools/paperform.webp)](https://paperform.co/)
 
-### What are the key features of Paperform?
+### Key features
 
 - **Calculation field:** Works out quotes, totals, and appointment lengths from the answers.
 - **Payments:** One-time and recurring payments, coupons, and tax, with no Paperform transaction fee.
 - **Stepper workflows:** Multi-step automations on every plan.
 - **Conditional success pages:** Show a different ending based on the answers.
 
-### What are the pros of Paperform?
+### Pros
 
 - **Built for selling:** Product, subscription, and price features in one form.
 - **Unlimited users:** Seats are unlimited on every plan.
 
-### What are the cons of Paperform?
+### Cons
 
 - **Key fields are paid-only:** Forms with calculation, hidden, product, or subscription fields won't publish on the free plan.
 - **Tiny free plan:** 30 submissions a month.
 
-### How much does Paperform cost?
+### Pricing
 
 - **Free:** $0, with 30 submissions a month.
 - **Pro:** $49 a month, billed yearly.
@@ -223,24 +223,24 @@ Logic, calculations, payments, and signatures are all free, with unlimited forms
 
 [![Tally homepage](/assets/blog/tools/tally.webp)](https://tally.so/)
 
-### What are the key features of Tally?
+### Key features
 
 - **Logic and calculations:** On the free plan.
 - **Payments and signatures:** Collect both for free.
 - **Free integrations:** Google Sheets, Notion, Airtable, Zapier, Make, and webhooks.
 - **Redirect on completion:** Send people to any page after they submit.
 
-### What are the pros of Tally?
+### Pros
 
 - **Free goes far:** Most workflow pieces cost nothing.
 - **Quick to learn:** Typing a form feels like writing a note.
 
-### What are the cons of Tally?
+### Cons
 
 - **Few built-in steps:** For approvals or multi-step flows, you'll lean on Zapier or Make.
 - **Some features cost extra:** Partial submissions (answers from people who start but don't finish) and emails to respondents need Pro.
 
-### How much does Tally cost?
+### Pricing
 
 - **Free:** $0, unlimited within fair use.
 - **Pro:** $24 a month billed yearly, or $29 billed monthly.
@@ -258,24 +258,24 @@ Payments come on every plan, the free one included. Workflow and approvals, data
 
 [![Cognito Forms homepage](/assets/blog/tools/cognito-forms.webp)](https://www.cognitoforms.com/)
 
-### What are the key features of Cognito Forms?
+### Key features
 
 - **Calculations:** Automatic math across fields for quotes and totals.
 - **Payments on every plan:** Including Cognito Pay.
 - **Workflow and approvals:** Move entries through review steps, on Team.
 - **Data lookups:** Pull data from other forms, on Team.
 
-### What are the pros of Cognito Forms?
+### Pros
 
 - **Strong with math:** A good fit for order forms and price sheets.
 - **Payments at $0:** You don't need to upgrade to take money.
 
-### What are the cons of Cognito Forms?
+### Cons
 
 - **Low free limit:** 100 entries a month for one user.
 - **Workflows cost more:** Approvals need the Team plan, one step above Pro.
 
-### How much does Cognito Forms cost?
+### Pricing
 
 - **Individual:** Free, with 100 entries a month.
 - **Pro:** $19 a month billed yearly ($24 monthly), with 2,000 entries.
@@ -291,24 +291,24 @@ Its free plan connects to Zoho apps, Google Sheets, Microsoft Excel, webhooks, a
 
 [![Zoho Forms homepage](/assets/blog/tools/zoho-forms.webp)](https://www.zoho.com/forms/)
 
-### What are the key features of Zoho Forms?
+### Key features
 
 - **Approvals:** Multi-level approval steps, from Standard.
 - **Payments:** Stripe, PayPal, Square, and many other gateways.
 - **Zoho apps:** Sends entries to Zoho CRM, Desk, Books, and more.
 - **Offline app:** Collect entries on a phone with no signal.
 
-### What are the pros of Zoho Forms?
+### Pros
 
 - **High submission limits:** 10,000 a month on the $10 Basic plan.
 - **Fits Zoho:** Quick to connect if your team already runs on Zoho.
 
-### What are the cons of Zoho Forms?
+### Cons
 
 - **3 forms on free:** The free plan also caps payments at 10 submissions a month.
 - **Users cost more:** Basic is for 1 user, and Standard adds 10.
 
-### How much does Zoho Forms cost?
+### Pricing
 
 - **Free:** $0, with 3 forms and 500 submissions a month.
 - **Basic:** $10 a month, billed yearly.
@@ -326,24 +326,24 @@ It suits larger teams whose forms should end in a contract or a filled-in docume
 
 [![Formstack homepage](/assets/blog/tools/formstack.webp)](https://www.formstack.com/)
 
-### What are the key features of Formstack?
+### Key features
 
 - **Approvals:** Route submissions for approval.
 - **Documents:** Turn answers into documents, on Suite.
 - **E-signatures:** Unlimited on Suite.
 - **300+ integrations:** Plus native Salesforce options.
 
-### What are the pros of Formstack?
+### Pros
 
 - **Form to signed document:** The whole paperwork chain in one place.
 - **Built for regulated work:** HIPAA options are available as an add-on.
 
-### What are the cons of Formstack?
+### Cons
 
 - **No free plan:** Only a free trial.
 - **Tight limits on the Forms plan:** 1 builder user and 25 forms.
 
-### How much does Formstack cost?
+### Pricing
 
 - **Forms:** $83 a month billed yearly ($99 monthly).
 - **Suite:** $250 a month billed yearly ($299 monthly).

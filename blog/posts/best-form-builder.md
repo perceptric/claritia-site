@@ -14,7 +14,7 @@ A good form builder is one you can set up in an afternoon and trust for years. I
 
 Below, we compare 9 form builders for small teams, with what each one costs and where it falls short.
 
-## What should you know about form builders?
+## Key takeaways
 
 - Most form builders cover the basics. The real differences are answer limits, seat pricing and what happens after submit.
 - Free plans range from 30 submissions a month to unlimited within fair use.
@@ -71,7 +71,7 @@ Claritia also writes the form draft from your sentence, or reads your website to
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** and build your first form from one sentence.
 
-### What are the key features of Claritia?
+### Key features
 
 - **Unlimited forms for free:** Multi-page forms, conditional logic, calculations and file uploads on every plan.
 - **Claritia's AI form builder:** Describe the form in one plain sentence and it drafts it.
@@ -83,19 +83,19 @@ Claritia also writes the form draft from your sentence, or reads your website to
 
 *Claritia reads your website and picks up its colors, font, buttons and fields for your form.*
 
-### What are the pros of Claritia?
+### Pros
 
 - **Forms that lead somewhere:** The follow-up email and the CRM record start from the form.
 - **Free teammates:** Every plan has unlimited teammates.
 - **A lot on every plan:** Logic, calculations and file uploads cost nothing.
 
-### What are the cons of Claritia?
+### Cons
 
 - **Newer tool:** Its app marketplace and community are smaller than the big names.
 - **Gaps still filling in:** There's no native mobile app yet, and the Zapier and Make apps are still on the way.
 - **No built-in meeting booking:** Use a scheduling tool next to it.
 
-### How much does Claritia cost?
+### Pricing
 
 You can try Claritia free for 30 days with no card. Plans are priced by how many emails you send, and every plan has forms, social posts and unlimited teammates.
 
@@ -117,24 +117,24 @@ It shows one question at a time, which makes a long form feel like a short chat,
 
 [![Typeform homepage](/assets/blog/tools/typeform.webp)](https://www.typeform.com/)
 
-### What are the key features of Typeform?
+### Key features
 
 - **One question at a time:** A layout that works well on phones.
 - **Design controls:** Strong styling tools and a large set of templates.
 - **Logic:** Sends people down different paths based on their answers.
 - **More users as you grow:** Up to 5 users on Business.
 
-### What are the pros of Typeform?
+### Pros
 
 - **Polished forms:** A form looks finished with little work.
 - **Many apps:** Connects to tools like HubSpot, Google Sheets and Notion.
 
-### What are the cons of Typeform?
+### Cons
 
 - **Low caps on Basic:** 100 responses a month and 1 user.
 - **Free plan for testing:** The low response cap suits testing more than live use.
 
-### How much does Typeform cost?
+### Pricing
 
 - **Free:** Yes, with a low response cap.
 - **Basic:** $28 a month billed yearly, or $39 billed monthly.
@@ -151,24 +151,24 @@ It has one of the largest template libraries of any form builder, plus widgets f
 
 [![Jotform homepage](/assets/blog/tools/jotform.webp)](https://www.jotform.com/)
 
-### What are the key features of Jotform?
+### Key features
 
 - **Templates and widgets:** A very large template library and a long list of widgets.
 - **Extra tools:** A PDF editor and Jotform Tables in the same account.
 - **HIPAA features:** On Gold and Enterprise.
 - **Mobile apps:** For filling in and managing forms.
 
-### What are the pros of Jotform?
+### Pros
 
 - **Little to build from scratch:** There's likely a template close to what you need.
 - **More than forms:** PDFs and tables live in one account.
 
-### What are the cons of Jotform?
+### Cons
 
 - **Single user:** Plans below Enterprise are for one user, which is hard for a growing team.
 - **Small free plan:** 5 forms and 100 submissions a month, with Jotform branding.
 
-### How much does Jotform cost?
+### Pricing
 
 - **Starter:** Free, with 5 forms and 100 submissions a month.
 - **Bronze:** $34 a month billed yearly, or $39 billed monthly. 25 forms and 1,000 submissions a month.
@@ -185,24 +185,24 @@ Its free plan is one of the most generous you'll find, with 1,000 responses a mo
 
 [![Fillout homepage](/assets/blog/tools/fillout.webp)](https://www.fillout.com/)
 
-### What are the key features of Fillout?
+### Key features
 
 - **Big free allowance:** 1,000 responses a month.
 - **Unlimited seats:** On every plan.
 - **Scheduling:** Scheduling forms on the free plan, and Calendly scheduling from Starter.
 - **Airtable and Google Sheets:** Linked on the free plan.
 
-### What are the pros of Fillout?
+### Pros
 
 - **Room for the whole team:** Everyone can build forms at no extra cost.
 - **Logic and payments for free:** Both are on the free plan.
 
-### What are the cons of Fillout?
+### Cons
 
 - **Partial submissions cost more:** They're a Business feature.
 - **Free plan limits:** Free forms carry a Fillout badge and skip custom themes.
 
-### How much does Fillout cost?
+### Pricing
 
 - **Free:** $0, with 1,000 responses a month.
 - **Starter:** $15 a month, billed yearly.
@@ -219,24 +219,24 @@ Tally is hosted in Europe and does not use cookie tracking. Its free plan has un
 
 [![Tally homepage](/assets/blog/tools/tally.webp)](https://tally.so/)
 
-### What are the key features of Tally?
+### Key features
 
 - **Unlimited free use:** Unlimited forms and submissions on the free plan, under fair use rules.
 - **Calculations and signatures:** At no cost.
 - **Free integrations:** Google Sheets, Notion, Airtable and webhooks.
 - **Languages:** More than 45, with right-to-left support.
 
-### What are the pros of Tally?
+### Pros
 
 - **No answer cap:** Volume doesn't push you to pay.
 - **Easy to learn:** Building a form feels like typing a note.
 
-### What are the cons of Tally?
+### Cons
 
 - **Branding and partial submissions:** Removing Tally branding and seeing partial submissions need Pro.
 - **Team features cost more:** Team collaboration and custom domains are also on Pro.
 
-### How much does Tally cost?
+### Pricing
 
 - **Free:** $0, unlimited under fair use.
 - **Pro:** $24 a month billed yearly, or $29 billed monthly.
@@ -254,24 +254,24 @@ Content and questions sit side by side, so a form can double as a landing page. 
 
 [![Paperform homepage](/assets/blog/tools/paperform.webp)](https://paperform.co/)
 
-### What are the key features of Paperform?
+### Key features
 
 - **Page-like editor:** Mix content and questions on one page.
 - **Unlimited users:** On every plan.
 - **Unlimited submissions:** On paid plans, under fair use.
 - **Free trial:** 7 days of paid features with no card.
 
-### What are the pros of Paperform?
+### Pros
 
 - **Forms that sell:** Room to explain your offer next to the questions.
 - **No seat math:** Everyone on the team can use it on any plan.
 
-### What are the cons of Paperform?
+### Cons
 
 - **Tiny free plan:** 30 submissions a month is enough for testing and little more.
 - **Higher starting price:** Pro costs more than many rivals' first paid plan.
 
-### How much does Paperform cost?
+### Pricing
 
 - **Free:** 30 submissions a month.
 - **Pro:** $49 a month billed yearly, or $59 billed monthly.
@@ -285,24 +285,24 @@ Forms support many field types, subforms, payments, and multi-level approvals, a
 
 [![Zoho Forms homepage](/assets/blog/tools/zoho-forms.webp)](https://www.zoho.com/forms/)
 
-### What are the key features of Zoho Forms?
+### Key features
 
 - **Zoho CRM:** A close link with Zoho CRM.
 - **High caps:** From 10,000 submissions a month on Basic.
 - **Team size:** Up to 10 users on Standard.
 - **Mobile app:** Collect answers on the go.
 
-### What are the pros of Zoho Forms?
+### Pros
 
 - **Made for Zoho teams:** Answers fit straight into Zoho CRM.
 - **Room for volume:** Paid plans start with high submission caps.
 
-### What are the cons of Zoho Forms?
+### Cons
 
 - **Best inside Zoho:** Outside Zoho apps, you lose its main draw.
 - **Small free plan:** It stops at 3 forms.
 
-### How much does Zoho Forms cost?
+### Pricing
 
 - **Free:** 1 user, 3 forms and 500 submissions a month.
 - **Paid plans:** See their pricing page.
@@ -317,24 +317,24 @@ It also includes controls that help teams meet HIPAA, GDPR and CCPA rules. It ha
 
 [![Cognito Forms homepage](/assets/blog/tools/cognito-forms.webp)](https://www.cognitoforms.com/)
 
-### What are the key features of Cognito Forms?
+### Key features
 
 - **Calculations:** Work out prices and totals.
 - **Repeating sections:** For lists of items or people.
 - **Payments:** On the free plan.
 - **Unlimited forms:** Build as many as you need.
 
-### What are the pros of Cognito Forms?
+### Pros
 
 - **Good at quotes:** Totals and repeating items are where it shines.
 - **Paid forms for free:** Take payments before you upgrade.
 
-### What are the cons of Cognito Forms?
+### Cons
 
 - **Small free plan:** 100 entries a month, with Cognito branding.
 - **Less suited to quick forms:** The builder fits detailed forms more than quick, styled ones.
 
-### How much does Cognito Forms cost?
+### Pricing
 
 - **Free:** 100 entries a month.
 - **Pro:** $19 a month billed yearly, or $24 billed monthly. 2,000 entries a month.
@@ -347,24 +347,24 @@ Forms can be shared by email, link, or embed. Responses appear as live charts an
 
 [![Google Forms homepage](/assets/blog/tools/google-forms.webp)](https://www.google.com/forms/about/)
 
-### What are the key features of Google Forms?
+### Key features
 
 - **Free:** With a Google account.
 - **Google Sheets:** Answers go straight to a sheet.
 - **Quizzes:** With grading.
 - **Shared editing:** Several editors can work on one form at the same time.
 
-### What are the pros of Google Forms?
+### Pros
 
 - **Nothing to set up:** Anyone with a Google account can start in minutes.
 - **Good for internal work:** It suits surveys and quizzes for your own team.
 
-### What are the cons of Google Forms?
+### Cons
 
 - **Basic design and logic:** Few design options and simple, section-based logic.
 - **No payments or booking:** Neither is built in.
 
-### How much does Google Forms cost?
+### Pricing
 
 - **Personal:** Free with a Google account.
 - **Business:** Comes with Google Workspace. See their pricing page.

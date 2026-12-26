@@ -12,7 +12,7 @@ Mailjet is still good value for what it does, so it helps to be sure which limit
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to run campaigns and app email together, with no cap on contacts.
 
-## Main points
+## Key takeaways
 
 - [Mailjet](https://www.mailjet.com/pricing/) keeps automations and landing pages for its Premium plan, which starts at $29 a month.
 - Its free plan sends 6,000 emails a month, up to 200 a day, to 1,000 contacts. That's more generous than most.
@@ -22,7 +22,7 @@ Mailjet is still good value for what it does, so it helps to be sure which limit
 
 Prices are monthly unless we say otherwise, and we read them on December 22, 2026. Mailjet shows yearly prices first; we worked out the monthly ones from its 10% discount.
 
-## Which limit did you hit?
+## What are the limits of Mailjet?
 
 | The wall | What Mailjet gives you | Where it's easier |
 |---|---|---|
@@ -35,7 +35,7 @@ Prices are monthly unless we say otherwise, and we read them on December 22, 202
 
 If you're on Starter and only hit the contact cap, moving up to Essential lifts it completely for $10 more. That's a smaller change than switching tools, so check it first.
 
-## The free plans, side by side
+## How many emails can you send with free Mailjet alternatives?
 
 Many people searching for a Mailjet alternative want one that costs nothing. Here's how many emails each free plan includes.
 
@@ -53,7 +53,7 @@ note: Read on December 22, 2026. Brevo has a free plan too, though we couldn't r
 
 The number of people matters as well. Sender's free plan holds 2,500 subscribers, Loops sends to 1,000 and MailerLite to 250. Expect the provider's name at the bottom of free emails with Sender and Loops.
 
-## How we chose these seven
+## What should you look for in a Mailjet alternative?
 
 We looked for tools that could take over at least one half of what Mailjet does, and preferably both. We compared what each plan leaves out, because that's what sends people looking in the first place. Claritia is ours, so it's listed first and its gaps are written out like the others.
 
@@ -138,7 +138,7 @@ You don't need Premium-style upgrades to get automation or landing pages, since 
 - **What you'd miss:** paying little for a big, quiet list. Subscribers set the price here.
 - **Price:** nothing up to 1,000 contacts and $49 a month up to 5,000, as we explain in [Loops pricing](/blog/loops-pricing).
 
-## What one busy month costs
+## How much do Mailjet alternatives cost?
 
 Say a language school has 3,000 subscribers, writes to them weekly and sends 2,000 class confirmations. That's 14,000 emails a month. Here's what we could price, including whether automation comes with it.
 
@@ -155,7 +155,7 @@ Mailgun and MailerSend are their smallest plans plus extra emails, worked out fr
 
 Mailjet does well here. If email is all the school needs, it can stay put and spend the difference on something else. The case for moving gets stronger when it's also paying for a social scheduler and a form tool, or when nobody has time to write.
 
-## Before you move
+## How to switch from Mailjet to another tool
 
 A switch goes more smoothly with a little housekeeping. These are the things people tend to forget:
 
@@ -167,9 +167,9 @@ A switch goes more smoothly with a little housekeeping. These are the things peo
 
 Start with the newsletter and leave your app's emails where they are for a couple of weeks. Then move those too, once the first part feels settled.
 
-## Questions
+## FAQs about Mailjet alternatives
 
-### What's the best free alternative to Mailjet?
+### What is the best free alternative to Mailjet?
 
 Sender, for most small teams. It has a larger monthly allowance and includes automation. If you're building software, look at Loops first.
 
@@ -185,11 +185,11 @@ They have the same owner, Sinch. Mailjet is for marketers and developers togethe
 
 Yes, on Premium. That plan is $29 a month for 15,000 emails, or $26.10 if you pay for the year.
 
-### Can I use one tool for newsletters and another for receipts?
+### Can I use different tools for newsletters and transactional emails?
 
 Yes, and plenty of teams do. Give each its own subdomain and choose one place to record opt-outs. If keeping both in step becomes a chore, that's a good time to look at a combined tool.
 
-## Get started
+## How do you get started with Claritia?
 
 Find your wall in the first table. If moving up one Mailjet plan removes it, do that today. If it doesn't, open a free account with the tool in the last column and rebuild one email there.
 

@@ -14,7 +14,7 @@ A booking form fixes that. It asks what you need to know, shows the times or dat
 
 Below: what a booking form is, how it differs from a booking page, which fields to include, 8 examples with free templates, and how to put one on your website.
 
-## Main points
+## Key takeaways
 
 - A booking form collects a customer's details and their chosen time or dates in one step, so they can book without calling or emailing.
 - A booking page shows open times first. A booking form asks questions first, then books the time that fits the answers.
@@ -28,7 +28,7 @@ A booking form is an online form where a customer reserves a time, a date or an 
 
 The best booking forms connect to your calendar. They show only the times you're free, put each booking on your calendar and send the customer a confirmation and reminders.
 
-## Booking form vs booking page
+## What is the difference between a booking form and a booking page?
 
 The two overlap, but they start in a different place.
 
@@ -47,7 +47,7 @@ A booking page is fine when every booking is the same. A booking form is better 
 
 If you're picking a scheduling tool for the calendar side, see our list of the [best appointment scheduling software](/blog/best-appointment-scheduling-software).
 
-## Fields to include in a booking form
+## What fields should you include in a booking form?
 
 Start with the fields every booking needs:
 
@@ -68,7 +68,7 @@ Then add only the fields that change the job:
 
 Keep the campaign source in hidden fields, so you know which ad or post brought the booking.
 
-## 8 booking form examples
+## What are 8 examples of booking forms?
 
 Each example has a line on when to use it, the fields to ask, why it works and free templates to start from.
 
@@ -199,7 +199,7 @@ Start from the [reservation form templates](/templates/category/reservation).
 
 Browse every [booking form template](/templates/group/booking) to find one for your business.
 
-## Booking form templates at a glance
+## How do booking form templates compare?
 
 | Booking form | Booked by | Extra fields that matter | Template |
 |---|---|---|---|
@@ -226,17 +226,31 @@ Browse every [booking form template](/templates/group/booking) to find one for y
 
 *After each booking, Claritia sends a confirmation with the invite, then reminders a day and an hour before.*
 
-## Common mistakes
+## What are common booking form mistakes?
 
-- **Asking everything up front.** Long forms lose people. Ask the rest at the visit or in a follow-up.
-- **No calendar connection.** Customers pick times you're busy, and you spend the day rescheduling.
-- **Free text for the service.** "The usual" doesn't tell you how long to book. Use a list.
-- **No reminders.** A booking a week out is easy to forget.
-- **No way to reschedule.** Without a link, people cancel or don't show up.
+### 1. Asking everything up front
 
-## Tools for booking forms
+Long forms lose people. Ask the rest at the visit or in a follow-up.
 
-### Claritia
+### 2. Not connecting a calendar
+
+Customers pick times you're busy, and you spend the day rescheduling.
+
+### 3. Using free text for the service
+
+"The usual" doesn't tell you how long to book. Use a list.
+
+### 4. Not sending reminders
+
+A booking a week out is easy to forget.
+
+### 5. Leaving out a way to reschedule
+
+Without a link, people cancel or don't show up.
+
+## Which tools can you use for booking forms?
+
+### 1. Claritia
 
 [Claritia](/) is a forms, scheduling and follow-up app built for small B2B teams that want every lead from their website to reach the right rep and book a meeting before they leave the page.
 
@@ -246,27 +260,27 @@ Meeting booking inside forms, Google Calendar and Outlook, reminders a day and a
 
 Claritia's booking is built around meetings with your team, so for rentals or rooms, check that a request form and your own confirmation fit how you work. It's also newer, with a smaller marketplace, and its Zapier and Make apps aren't listed yet. See how [Claritia meetings](/products/meetings) work.
 
-### Jotform
+### 2. Jotform
 
 [Jotform](https://www.jotform.com/) is a drag and drop form builder for businesses, schools, nonprofits, and public agencies that want to collect data, payments, and signatures without writing code. Forms can use conditional logic, answer piping, prefilled fields, and translations, and they accept one-time or recurring payments through many gateways.
 
 Submissions can become PDFs, flow into CRMs and spreadsheets, and be managed in related Jotform tools for tables, approval workflows, e-signatures, and reports. Its Appointments feature adds booking to a form, syncs with Google Calendar, Outlook and Calendly, and can take payment before a booking is confirmed.
 
-### Fillout
+### 3. Fillout
 
 [Fillout](https://www.fillout.com/) is a form builder for teams that want branded forms, surveys, and quizzes connected to the tools they already use. You can describe a form for its AI to build or use drag and drop, then add logic, file uploads, payments, and signatures.
 
 It also offers scheduling forms that sync with Google Calendar or Outlook, PDF generation, workflows, login forms that let people edit past answers, custom domains, and native integrations. Its scheduling forms can collect payment through Stripe and send email and SMS reminders.
 
-### Acuity Scheduling
+### 4. Acuity Scheduling
 
 [Acuity Scheduling](https://acuityscheduling.com/) is appointment scheduling software for service businesses such as salons, coaches, wellness providers, fitness studios, and tutors that want clients to book and pay on their own. Clients pick times on a branded booking page, fill out intake forms, and get automatic confirmations and reminders.
 
 Owners can take deposits or full payments through Stripe, Square, or PayPal, sell packages, subscriptions, and gift certificates, run waitlists, and manage staff calendars across locations. It starts from the booking page, with the intake form as part of the booking.
 
-## Questions
+## FAQs about booking forms
 
-### What is a booking form?
+### What does booking form mean?
 
 An online form where a customer reserves a time, a date or an item with your business. It collects their details and choice, then confirms the booking or sends it to you to approve.
 
@@ -290,7 +304,7 @@ Yes. Claritia has free booking form templates for appointments, consultations, c
 
 Yes, in many tools. Claritia forms take payments and deposits with Stripe on Starter, and paid meetings with Stripe are on Starter too.
 
-## Get started
+## How do you get started with Claritia?
 
 Pick the example closest to what you sell and cut every field you won't use. Then connect your calendar, so each booking confirms itself.
 

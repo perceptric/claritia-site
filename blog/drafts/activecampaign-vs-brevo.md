@@ -13,7 +13,7 @@ The easiest way to feel the difference is to build one thing in both. So that's 
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to describe a follow-up in plain words and have the emails drafted for you.
 
-## Main points
+## Key takeaways
 
 - Basic automation costs about the same: $15 a month at ActiveCampaign for 1,000 contacts, $16.17 at Brevo for 5,000 emails, both billed yearly.
 - Brevo's cheapest plan, Starter, has no automation. Budget for Standard.
@@ -21,7 +21,7 @@ The easiest way to feel the difference is to build one thing in both. So that's 
 - For a large list that you email lightly, Brevo can cost hundreds less.
 - One person can use Brevo's sales tool for free. ActiveCampaign's pipeline costs extra, from the Plus plan.
 
-## One follow-up, built step by step
+## How do ActiveCampaign and Brevo automations compare?
 
 A homeowner asks for a solar quote. The survey, the paperwork and the decision can take two months, so the emails have to be patient. Here's what we'd like to happen, and the plan you'd need at each step.
 
@@ -39,7 +39,7 @@ A homeowner asks for a solar quote. The survey, the paperwork and the decision c
 
 **Step 7. Tell the installer which leads are warmest.** Brevo's contact scoring sits on Professional. For ActiveCampaign, ask how scoring works with the pipeline add-on.
 
-### What that adds up to
+### How much does automation cost in ActiveCampaign and Brevo?
 
 :::chart
 title: Price of each stage for 1,000 contacts, billed yearly
@@ -57,7 +57,7 @@ Two cautions about the Brevo figure. It covers 5,000 emails, so five for each of
 
 [![ActiveCampaign's homepage](/assets/blog/tools/activecampaign.webp)](https://www.activecampaign.com/)
 
-## The same 150,000 emails, priced for two kinds of list
+## Which is cheaper for 150,000 emails a month, ActiveCampaign or Brevo?
 
 At bigger sizes, what you pay depends on the shape of your list. ActiveCampaign charges for contacts, and Brevo charges for emails. So let's hold the emails still at 150,000 a month and change the number of people.
 
@@ -73,7 +73,7 @@ With a smaller, busier list, ActiveCampaign Plus is the bargain, and the two upp
 
 For anything between 5,000 and 150,000 emails, use the slider on Brevo's page. Those in-between prices weren't in the version we could read, so multiply your contacts by your monthly emails, set it to that number, and compare the Standard price with your row in our [ActiveCampaign pricing guide](/blog/activecampaign-pricing). There's more on Brevo's side in the [Brevo pricing guide](/blog/brevo-pricing).
 
-## The sales side
+## Which is better for sales, ActiveCampaign or Brevo?
 
 The solar company has two people who visit homes, so they need to see where each quote stands.
 
@@ -83,7 +83,7 @@ ActiveCampaign sells its pipeline and sales tools as add-ons from Plus, and the 
 
 If sales is the bigger half of your work, it may be worth reading [ActiveCampaign vs HubSpot](/blog/activecampaign-vs-hubspot) as well.
 
-## Building it: patience or speed?
+## Which is easier to use, ActiveCampaign or Brevo?
 
 Automation tools ask for your time as well as your money, and people often forget to budget for that.
 
@@ -93,7 +93,7 @@ Brevo has fewer choices to make. If you have one welcome series and one quote fo
 
 [![Brevo's homepage](/assets/blog/tools/brevo.webp)](https://www.brevo.com/)
 
-## Our picks
+## Which should you choose, ActiveCampaign or Brevo?
 
 - **Long decisions and high-value jobs** (solar, legal, software, training): ActiveCampaign.
 - **Simple follow-ups on a small budget:** Brevo Standard.
@@ -101,7 +101,7 @@ Brevo has fewer choices to make. If you have one welcome series and one quote fo
 - **Different messages for different customers, all in one email:** ActiveCampaign Pro.
 - **A mix of newsletters and order confirmations:** Brevo.
 
-## If you'd rather not build it at all
+## Is Claritia an alternative to ActiveCampaign and Brevo?
 
 Seven steps is a lot to draw, write and test when you're also answering the phone. Plenty of small companies buy an automation tool and never get past step one, which is an easy thing to have happen.
 
@@ -115,13 +115,13 @@ It starts at $49 a month for 10,000 emails, whatever the number of contacts or t
 
 You'd give up some things. It has no lead scoring and no sales pipeline, and its automations are simpler than ActiveCampaign's. For a company living off long, careful follow-up, that could matter a lot.
 
-## Questions
+## FAQs about ActiveCampaign vs Brevo
 
 ### Is Brevo's automation as good as ActiveCampaign's?
 
 For welcome emails, reminders and simple branches, it'll do the job well. ActiveCampaign goes further with personal content, goals and reports on what led to a sale.
 
-### Which is cheaper?
+### Which is cheaper, ActiveCampaign or Brevo?
 
 At the entry level they're about a dollar apart, billed yearly. For large lists with light sending, Brevo is cheaper. For smaller lists that get many emails, ActiveCampaign Plus often is.
 
@@ -129,19 +129,19 @@ At the entry level they're about a dollar apart, billed yearly. For large lists 
 
 No. A sign-up form can trigger a follow-up email, but multi-step automation starts with Standard, at $18 a month or $16.17 billed yearly.
 
-### How many people can use each account?
+### How many users do ActiveCampaign and Brevo include?
 
 With ActiveCampaign you'd need Pro to get past a single login, since it's the first plan with three. Brevo describes Starter as best for single users and gives ten seats on Professional. Ask about Standard.
 
-### Can I test both for free?
+### Can you try ActiveCampaign and Brevo for free?
 
 Yes. ActiveCampaign has a 14-day trial without a card, and Brevo has a free plan that doesn't expire. Try building steps 1 and 2 in each.
 
-### Are there other automation tools to consider?
+### What are the best alternatives to ActiveCampaign and Brevo?
 
 There are several good ones. Our list of [ActiveCampaign alternatives](/blog/best-activecampaign-alternatives) compares them by price and by how much they can do.
 
-## Get started
+## How do you get started with Claritia?
 
 Write your own follow-up as seven short steps, like the solar one. Mark the two steps you believe would win you the most business. Then check which plan each tool needs for those two, and ignore the rest for now.
 

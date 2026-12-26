@@ -14,7 +14,7 @@ A plugin keeps everything in WordPress admin. A hosted tool keeps forms working 
 
 Below, we compare 8 WordPress form builders, plugins and hosted tools both, with real prices.
 
-## What should you know about WordPress form builders?
+## Key takeaways
 
 - WordPress forms come in two kinds: native plugins that store entries in your WordPress database, and hosted tools you embed on your pages.
 - Many plugins discount the first year, so check what you pay at renewal.
@@ -70,7 +70,7 @@ It is a hosted tool, so there is no plugin to install or update. You paste one s
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** and embed your first form on WordPress with one script tag.
 
-### What are the key features of Claritia?
+### Key features
 
 - **WordPress embed:** One script tag in a Custom HTML block, or a popup. See the [WordPress embed](/integrations/wordpress).
 - **Follow-up email:** Each answer can start an email workflow, with 1,000 emails in the free trial and 10,000 a month on Growth.
@@ -82,19 +82,19 @@ It is a hosted tool, so there is no plugin to install or update. You paste one s
 
 *Claritia's share panel gives you the one-line embed code and lets you show the form in the page, as a popup, a slide in, a corner button or a side tab.*
 
-### What are the pros of Claritia?
+### Pros
 
 - **No plugin to maintain:** Nothing to install or update on your site.
 - **Light on your server:** The form loads from Claritia, with no database work on your site.
 - **Free teammates:** Every plan has unlimited teammates.
 
-### What are the cons of Claritia?
+### Cons
 
 - **Entries live outside WordPress:** Answers live in Claritia's app instead of your WordPress database. If you want entries inside WordPress admin, a native plugin fits better.
 - **Newer tool:** Its app marketplace and community are smaller than the big plugins.
 - **No meeting booking:** There is no built-in booking. Use a scheduling tool next to it.
 
-### How much does Claritia cost?
+### Pricing
 
 You can try Claritia free for 30 days with no card. Plans are priced by how many emails you send, and every plan has forms, social posts and unlimited teammates.
 
@@ -116,7 +116,7 @@ It is the most installed form plugin on this list, with over 5 million active in
 
 [![WPForms homepage](/assets/blog/tools/wpforms.webp)](https://wpforms.com/)
 
-### What are the key features of WPForms?
+### Key features
 
 - **Free Lite version:** Over 5 million active installs.
 - **Smart conditional logic:** From the Basic plan.
@@ -124,17 +124,17 @@ It is the most installed form plugin on this list, with over 5 million active in
 - **Form abandonment:** On Pro, so you can see who stopped halfway.
 - **CRMs:** HubSpot and Salesforce on the Elite plan.
 
-### What are the pros of WPForms?
+### Pros
 
 - **Easy to learn:** A drag-and-drop builder for beginners.
 - **Logic on every paid plan:** No need to buy a higher tier for it.
 
-### What are the cons of WPForms?
+### Cons
 
 - **CRMs cost more:** Integrations like HubSpot are only on Elite.
 - **Renewals cost more:** First-year prices are half off, and renewals are at full price.
 
-### How much does WPForms cost?
+### Pricing
 
 Prices below are for the first year. Renewals are at the normal price.
 
@@ -154,24 +154,24 @@ It has long been a favorite of WordPress developers. Conditional logic is a core
 
 [![Gravity Forms homepage](/assets/blog/tools/gravity-forms.webp)](https://www.gravityforms.com/)
 
-### What are the key features of Gravity Forms?
+### Key features
 
 - **Conditional logic:** On every license.
 - **HubSpot add-on:** From the Basic license.
 - **Elite extras:** Partial Entries and Salesforce on Elite.
 - **Advanced Conditional Logic:** An add-on for grouped rules.
 
-### What are the pros of Gravity Forms?
+### Pros
 
 - **Built for complex forms:** A large set of add-ons covers payments and CRMs.
 - **HubSpot on the first license:** No need for a top plan to reach your CRM.
 
-### What are the cons of Gravity Forms?
+### Cons
 
 - **No free version:** And no trial.
 - **More setup:** Many features come as add-ons, so setup takes more time.
 
-### How much does Gravity Forms cost?
+### Pricing
 
 - **Basic:** $59 a year for 1 site.
 - **Pro:** $159 a year for 3 sites.
@@ -187,24 +187,24 @@ Conditional logic and calculations are on every plan, so quote forms and calcula
 
 [![Formidable Forms homepage](/assets/blog/tools/formidable-forms.webp)](https://formidableforms.com/)
 
-### What are the key features of Formidable Forms?
+### Key features
 
 - **Logic and calculations:** On every plan.
 - **Form abandonment:** On Business and Elite.
 - **AI requests:** On Business and Elite.
 - **CRMs:** HubSpot and Salesforce on Elite.
 
-### What are the pros of Formidable Forms?
+### Pros
 
 - **Good with numbers:** Calculators and quote forms on every plan.
 - **Free version:** You can start before you pay.
 
-### What are the cons of Formidable Forms?
+### Cons
 
 - **CRMs cost more:** Integrations are only on Elite.
 - **Renewals cost more:** First-year prices are introductory, and renewals are at full price.
 
-### How much does Formidable Forms cost?
+### Pricing
 
 Prices below are for the first year. Renewals are at the normal price.
 
@@ -224,24 +224,24 @@ Every paid plan gets the full feature set, and plans differ only by number of si
 
 [![Fluent Forms homepage](/assets/blog/tools/fluent-forms.webp)](https://fluentforms.com/)
 
-### What are the key features of Fluent Forms?
+### Key features
 
 - **All features on every Pro plan:** Plans differ only by the number of sites.
 - **AI form builder:** Included.
 - **Partial entries:** With save and resume.
 - **Lifetime licenses:** As well as yearly ones.
 
-### What are the pros of Fluent Forms?
+### Pros
 
 - **No tiers to compare:** The single-site plan has every feature.
 - **Lifetime option:** Pay once instead of every year.
 
-### What are the cons of Fluent Forms?
+### Cons
 
 - **Unnamed integrations:** Its pricing page lists 60+ integrations without naming each one, so check the list for your CRM.
 - **Some features need Pro:** Calculations, for example, are not in the free version.
 
-### How much does Fluent Forms cost?
+### Pricing
 
 - **Free version:** $0.
 - **Single Site:** $63 a year.
@@ -255,24 +255,24 @@ Every paid plan gets the full feature set, and plans differ only by number of si
 
 Paid add-ons bring conditional logic, multi-step forms, the option for visitors to save progress and finish later, and connections to CRMs such as HubSpot and Salesforce. Conditional logic and multi-step forms come in the Plus plan, while HubSpot, Salesforce and save progress come in Pro.
 
-### What are the key features of Ninja Forms?
+### Key features
 
 - **Free Core plugin:** A base to start from.
 - **Plus:** Conditional logic and multi-step forms.
 - **Pro:** HubSpot, Salesforce and save progress.
 - **Many sites:** Pro covers up to 20 sites.
 
-### What are the pros of Ninja Forms?
+### Pros
 
 - **Pay for what you need:** Start free and add only the features you use.
 - **CRMs below the top plan:** HubSpot and Salesforce come in Pro.
 
-### What are the cons of Ninja Forms?
+### Cons
 
 - **No logic in Core:** The free Core has no conditional logic.
 - **Renewals cost more:** First-year prices include a 40% discount, and renewals are at full price.
 
-### How much does Ninja Forms cost?
+### Pricing
 
 Prices below are for the first year. Renewals are at normal prices, such as $99 a year for Plus.
 
@@ -289,24 +289,24 @@ It takes Stripe and PayPal payments and blocks spam with CAPTCHA tools, and its 
 
 [![Forminator homepage](/assets/blog/tools/forminator.webp)](https://wpmudev.com/project/forminator-pro/)
 
-### What are the key features of Forminator?
+### Key features
 
 - **Conditional logic:** In the free version.
 - **Payments:** Stripe and PayPal with no Pro upgrade.
 - **HubSpot:** An integration listed on its plugin page.
 - **Calculations:** Calculation fields that do math on answers.
 
-### What are the pros of Forminator?
+### Pros
 
 - **A lot for free:** Logic and payments without paying.
 - **Low Pro price:** Pro Basic is $50 a year for 1 site.
 
-### What are the cons of Forminator?
+### Cons
 
 - **Unclear free limits:** The free listing doesn't spell out which features need Pro.
 - **Plans take a moment:** It's part of a wider WPMU DEV suite, so the plans can take a moment to compare.
 
-### How much does Forminator cost?
+### Pricing
 
 - **Free plugin:** $0.
 - **Pro Basic:** $50 a year for 1 site.
@@ -321,24 +321,24 @@ Entries live in Jotform, so the same forms work on any site. Teams that run seve
 
 [![Jotform homepage](/assets/blog/tools/jotform.webp)](https://www.jotform.com/)
 
-### What are the key features of Jotform?
+### Key features
 
 - **Official plugin:** For embedding forms in WordPress.
 - **Conditional logic:** On the free plan.
 - **AI form generator:** Free to use.
 - **HubSpot:** A native integration.
 
-### What are the pros of Jotform?
+### Pros
 
 - **One tool for many sites:** Build once, embed anywhere.
 - **Logic for free:** Conditional logic is on the free plan.
 
-### What are the cons of Jotform?
+### Cons
 
 - **Small free plan:** 5 forms and 100 submissions a month.
 - **Script clashes:** Jotform notes its embed script can clash with other scripts on a site, and suggests the iFrame method if it does.
 
-### How much does Jotform cost?
+### Pricing
 
 - **Starter:** Free, with 5 forms and 100 submissions a month.
 - **Bronze:** $34 a month, billed yearly.

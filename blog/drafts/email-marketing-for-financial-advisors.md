@@ -1,5 +1,5 @@
 ---
-title: Email Marketing for Financial Advisors: Ideas That Build Trust (2027)
+title: Email Marketing for Financial Advisors: Ideas and Examples (2027)
 description: Client emails for financial advisors that are easier to approve: a note for compliance, a calm email for bad market weeks, review prep and a year of ideas.
 category: Email
 kind: email
@@ -12,7 +12,7 @@ So this page starts with the approval, then moves to the ideas. You'll find a no
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to draft client emails that sit and wait until the right person has said yes.
 
-## Main points
+## Key takeaways
 
 - Ask compliance seven questions before you write anything. There's an email below that does it.
 - Help clients get ready for things. Leave out returns, forecasts and product names unless your firm has cleared them.
@@ -20,7 +20,7 @@ So this page starts with the approval, then moves to the ideas. You'll find a no
 - Tell clients not to send buy or sell instructions by reply.
 - An approval step in your email tool is handy, and your firm still has to keep its own records.
 
-## Settle the approval route first
+## How to get compliance approval for financial advisor emails
 
 We wanted to quote the regulators here. The SEC and FINRA websites both turned our visit away while we were researching, so you won't find rules or rule numbers on this page. That's no great loss, since your firm's own policy may be stricter than the rule. Your compliance team decides what you can send, and their answer beats ours every time.
 
@@ -47,7 +47,7 @@ Here's a way to get those answers in one go.
 
 Question four can save you weeks. Some firms only allow certain tools, and it's better to learn that before you've built a year of emails somewhere else.
 
-### Ten working days, start to finish
+### How long does compliance approval take for financial advisor emails?
 
 | Day | What happens |
 |---|---|
@@ -61,7 +61,7 @@ Question four can save you weeks. Some firms only allow certain tools, and it's 
 
 Subject lines are easy to forget on day three. They're the one part every client sees, so they belong in the review with the rest.
 
-## What's likely to be an easy yes?
+## Which financial advisor emails are easy to get approved?
 
 This is our own common-sense sort, so check it with your team before you lean on it.
 
@@ -74,11 +74,11 @@ This is our own common-sense sort, so check it with your team before you lean on
 
 If you stay in the first column for your first six months, you'll build up a set of useful emails and a compliance team that's glad to see your name.
 
-## Three client emails to adapt
+## What are examples of financial advisor emails to clients?
 
 The last line of each is a gap for your firm's required wording. We've left it blank, because we can't know what yours says.
 
-### Before the yearly review
+### 1. Annual review email
 
 > **Subject:** Your review on May 11, and four things to bring
 > **Preview:** Ten minutes now means more time to talk on the day.
@@ -103,7 +103,7 @@ The last line of each is a gap for your firm's required wording. We've left it b
 
 This email changes only by name, date and time. Ask whether compliance can approve it once as a template, so you won't need a fresh review for every client.
 
-### For a bad week in the markets
+### 2. Market downturn email
 
 > **Subject:** If this week's news has you worried
 > **Preview:** I've kept two afternoons free to talk.
@@ -125,7 +125,7 @@ There are no market figures in it, and no "history shows" either. Lines like tha
 
 Write yours this month while things are calm. Get it approved, note the date, and look at it again every six months. When a rough morning comes, you can send it within the hour while everyone else is still drafting.
 
-### When life changes
+### 3. Life changes email
 
 > **Subject:** Has any of this happened lately?
 > **Preview:** One tap, and I'll send the right checklist.
@@ -149,7 +149,7 @@ Write yours this month while things are calm. Get it approved, note the date, an
 
 Send it twice a year. The four checklists are general information, so compliance may only need to see each one once, and a tap gives you a kind reason to phone. A tap is also personal information, so ask your firm how it should be stored.
 
-## A year of emails, with compliance dates
+## What emails should a financial advisor send each month?
 
 | Send in | The email | Compliance sees it in |
 |---|---|---|
@@ -168,21 +168,35 @@ July deserves a special mention. Tell clients what you'll never ask for by email
 
 For more prompts, take any everyday word you explained in a meeting last week and write 150 words about it. Our [newsletter ideas](/blog/newsletter-ideas) can fill any gaps.
 
-### What about people who aren't clients yet?
+### How should financial advisors email prospects?
 
 An evening at the library on "questions to ask before you stop working" suits this trade better than a hard sell. Invite people through a short form, send a reminder, and follow up with the handout. Our guide to [email for events](/blog/email-marketing-for-events) has the wording. For people who'd like a phone call, start from the [advisor callback form](/templates/finance-advisor-callback).
 
 Ask compliance about these too, since the approval steps for strangers may differ from the ones for clients.
 
-## Mistakes that hurt more in this trade
+## What are common email marketing mistakes financial advisors make?
 
-- **Writing to someone who has died.** A cheerful review reminder to a widow, addressed to her husband, is hard to undo. Before every send, have the person who answers the phone read down the list.
-- **Copying last year's footer.** Required wording changes. Paste it from the current master each time.
-- **"One tiny fix" after approval.** Even a changed word may count as a new version, so send it back and ask.
-- **Forgetting that emails travel.** A client may forward yours to a brother-in-law. Write each one so it would still be fine in a stranger's inbox.
-- **Too much detail in the tool.** For most of these emails, a name, an email address and a meeting month are plenty. Balances and account numbers should stay in your main system.
+### 1. Writing to someone who has died
 
-## Using Claritia with an approval step
+A cheerful review reminder to a widow, addressed to her husband, is hard to undo. Before every send, have the person who answers the phone read down the list.
+
+### 2. Copying last year's footer
+
+Required wording changes. Paste it from the current master each time.
+
+### 3. Changing an email after approval
+
+Even a changed word may count as a new version, so send it back and ask.
+
+### 4. Forgetting that emails get forwarded
+
+A client may forward yours to a brother-in-law. Write each one so it would still be fine in a stranger's inbox.
+
+### 5. Keeping too much detail in the email tool
+
+For most of these emails, a name, an email address and a meeting month are plenty. Balances and account numbers should stay in your main system.
+
+## How does Claritia help with email marketing for financial advisors?
 
 Nothing in [Claritia](/solutions/consulting) goes out until an owner says yes. Before that, a card shows the subject, who it's going to and when. You can invite as many teammates as you like at no extra cost, so your compliance reviewer can log in and read the real thing in place of a pasted copy.
 
@@ -196,33 +210,33 @@ Please be clear with your firm about the limits. Claritia isn't a compliance arc
 
 On cost, a practice with 210 client households sending twice a month uses about 420 emails. That's far below the 10,000 in Growth at $49 a month, so whether your firm allows a tool matters much more than its price.
 
-## Questions
+## FAQs about email marketing for financial advisors
 
 ### What should a financial advisor write about in emails?
 
 Write about what clients need to do or bring, what a term means, and how to reach you when they're worried. Those topics help people straight away and rarely need a view on the markets.
 
-### Does compliance have to approve every email?
+### Does compliance have to approve every financial advisor email?
 
 Your firm decides that, and the answer may depend on who gets the email and how many people it goes to. Ask for the policy in writing, and ask about templates while you're at it.
 
-### How often should advisors email their clients?
+### How often should financial advisors email their clients?
 
 Once a month is a comfortable pace, with an extra note before each review. It also gives compliance a steady, predictable amount to read.
 
-### Can I mention investment performance in a newsletter?
+### Can financial advisors mention investment performance in a newsletter?
 
 Not without asking your compliance team first. None of our samples include any, and you can keep in touch for years without it.
 
-### Can I use AI to write client emails?
+### Can financial advisors use AI to write client emails?
 
 Check your firm's policy, then treat whatever it writes as a rough draft. Give it general topics and never a client's details. A person who knows the rules needs to read the result.
 
-### Do I need an unsubscribe link on client emails?
+### Do financial advisors need an unsubscribe link on client emails?
 
 Include one on anything that promotes your services. The US [CAN-SPAM guide](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) also asks for your postal address and an honest subject line. Your firm may have more to add.
 
-## Get started
+## How do you get started with Claritia?
 
 Copy the note to Tobias, change the name and send it today. Everything else on this page gets easier once those seven answers are back.
 

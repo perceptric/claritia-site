@@ -12,7 +12,7 @@ Everything you need is on this page: the steps, two complete sequences to copy a
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to turn one sentence into a drip campaign with the emails, waits and stop rules filled in.
 
-## Main points
+## Key takeaways
 
 - One drip, one goal. If you want people to book a visit and also buy a book, make two.
 - Plan it backward from the goal: what would someone need to know, believe or try before saying yes?
@@ -20,7 +20,7 @@ Everything you need is on this page: the steps, two complete sequences to copy a
 - Put more space between emails as you go, so the series fades out gently.
 - Stop the drip as soon as someone does the thing. It's the setting that makes you look like you're paying attention.
 
-## Is a drip campaign the right tool?
+## What's the difference between a drip campaign and a newsletter?
 
 The words overlap, and people use them loosely. Here's a simple way to tell them apart.
 
@@ -32,37 +32,37 @@ The words overlap, and people use them loosely. Here's a simple way to tell them
 
 A drip suits anything people need to think over. For a $12 candle, one reminder is enough. A new kitchen, a course or a piece of software takes longer, and a few well-spaced emails keep you company with someone while they decide.
 
-## How to build a drip campaign in seven steps
+## How to build an email drip campaign in 7 steps
 
-### 1. Name one goal
+### Step 1: Set a goal for a drip campaign
 
 Write it as something a person does: "books a garden visit" or "adds their first horse." If you can't count it, it'll be hard to know whether the drip worked.
 
-### 2. Choose what starts it
+### Step 2: Choose a trigger for a drip campaign
 
 Pick an event that shows interest, such as a download, a quote request, a trial or an event sign-up. The closer it is to your goal, the fewer emails you'll need.
 
-### 3. List what stands in the way
+### Step 3: Choose topics for drip emails
 
 Ask the person who talks to customers most: "What do people ask you before they say yes?" You'll usually hear four or five things, such as the cost, the time it takes or whether it'll work for them. Each one becomes an email.
 
-### 4. Put them in order
+### Step 4: Put drip emails in order
 
 Start with a quick win, answer the harder questions in the middle, show proof, then ask. Money can come earlier than you'd think. People wonder about it from the first day, and dodging it makes them nervous.
 
-### 5. Set the waits
+### Step 5: Set the time between drip emails
 
 Day 0, 2, 5, 8 and 12 is a good starting pattern. For a trial, fit the pattern inside the trial. For a big purchase, stretch it to a month or more.
 
-### 6. Decide when it stops
+### Step 6: Decide when a drip campaign stops
 
 The drip should end when they reach the goal, reply to you or unsubscribe. If a person replies on day three with a real question, it's odd for them to get a cheerful automated tip on day five.
 
-### 7. Go through it yourself
+### Step 7: Test a drip campaign
 
 Sign up with your own address, shorten the waits to a few minutes and read the whole set on your phone. This is the dullest step and it finds the most mistakes.
 
-## Example 1: a five-email drip for a service business
+## What is an example of a drip campaign for a service business?
 
 Alder & Finch designs gardens. Someone downloads its guide to planning a small garden, and the goal is a paid one-hour visit. The figures in these emails are invented, so put your own in.
 
@@ -74,7 +74,7 @@ Alder & Finch designs gardens. Someone downloads its guide to planning a small g
 | 4 | 8 | Have you done this for someone like me? |
 | 5 | 12 | What's the next step? |
 
-### Email 1, right away
+### 1. Guide email sent right away
 
 > **Subject:** Your small garden guide
 > **Preview:** Start on page 3. You'll need a chair and a cup of tea.
@@ -94,7 +94,7 @@ Alder & Finch designs gardens. Someone downloads its guide to planning a small g
 > Ros
 > Alder & Finch Garden Design
 
-### Email 2, day 2
+### 2. Tip email on day 2
 
 > **Subject:** Draw the paths first
 > **Preview:** It'll look like less garden and feel like more.
@@ -109,7 +109,7 @@ Alder & Finch designs gardens. Someone downloads its guide to planning a small g
 >
 > Ros
 
-### Email 3, day 5
+### 3. Pricing email on day 5
 
 > **Subject:** What a small garden costs
 > **Preview:** Three real budgets, and the part you never see.
@@ -132,7 +132,7 @@ Alder & Finch designs gardens. Someone downloads its guide to planning a small g
 >
 > Ros
 
-### Email 4, day 8
+### 4. Customer story email on day 8
 
 > **Subject:** The lawn that belonged to a dog
 > **Preview:** Before, after, and the bit I got wrong.
@@ -149,7 +149,7 @@ Alder & Finch designs gardens. Someone downloads its guide to planning a small g
 >
 > Ros
 
-### Email 5, day 12
+### 5. Visit invitation email on day 12
 
 > **Subject:** Shall I come and look at it with you?
 > **Preview:** An hour in your garden, and a sketch to keep.
@@ -170,13 +170,13 @@ Alder & Finch designs gardens. Someone downloads its guide to planning a small g
 
 **Why this order works.** The first two emails are useful even to someone who'll never hire Ros, so people keep opening them. The price comes third, which lets anyone who can't afford it bow out without embarrassment. By the time she asks for something, she's shown her work, admitted a mistake and answered the money question.
 
-## Example 2: a four-email drip for a software trial
+## What is an example of a drip campaign for a software trial?
 
 Paddock is an imaginary app that helps riding stables plan lessons. A trial lasts 14 days, and the goal of this drip is a stable that's added its horses and stays on.
 
 The big difference is that software can see what people do. So the second email only goes to those who haven't started, and everyone else skips ahead to the third.
 
-### Email 1, day 0
+### 1. Trial welcome email on day 0
 
 > **Subject:** Add one horse and one lesson
 > **Preview:** Three minutes, and your week starts to appear.
@@ -194,7 +194,7 @@ The big difference is that software can see what people do. So the second email 
 > Bryn
 > Paddock
 
-### Email 2, day 2, only if no horse has been added
+### 2. Setup reminder email for inactive trials on day 2
 
 > **Subject:** Want us to add them for you?
 > **Preview:** Send your list in any shape at all.
@@ -209,7 +209,7 @@ The big difference is that software can see what people do. So the second email 
 >
 > Bryn
 
-### Email 3, day 6
+### 3. Feature email on day 6
 
 > **Subject:** When a horse goes lame on a Tuesday
 > **Preview:** Move a week of lessons in four taps.
@@ -226,7 +226,7 @@ The big difference is that software can see what people do. So the second email 
 >
 > Bryn
 
-### Email 4, day 11
+### 4. Trial ending email on day 11
 
 > **Subject:** Your trial ends on Friday
 > **Preview:** What it costs, and what happens to your data.
@@ -247,7 +247,7 @@ The big difference is that software can see what people do. So the second email 
 
 If you sell software, we go further into this in our guide to [email marketing for SaaS](/blog/saas-email-marketing).
 
-## Three more drips you can sketch today
+## What are other examples of drip campaigns?
 
 | | Starts with | Emails | Goal |
 |---|---|---|---|
@@ -257,7 +257,7 @@ If you sell software, we go further into this in our guide to [email marketing f
 
 For quotes, our [sales follow-up emails](/blog/sales-follow-up-email) give you wording for each step.
 
-## Build your drip from one prompt
+## How to build a drip campaign with AI
 
 If you've done steps 1 to 6, you already have all the ingredients. Fill in this prompt and give it to [Claritia](/platform/email) or whichever AI tool you use.
 
@@ -281,13 +281,13 @@ In Claritia that gives you the workflow as well as the words. You'll see each em
 
 Do read every line before you approve it. AI can invent a price or a happy customer without blinking, and a drip repeats its mistakes to each new person.
 
-### Doing it in Mailchimp
+### How to build a drip campaign in Mailchimp
 
 Mailchimp calls these automation flows. On [its pricing page](https://mailchimp.com/pricing/marketing/), the Essentials plan (from $13 a month at 500 contacts) limits a flow to four steps, so a five-email drip won't fit. For a longer one, look at Standard, from $20 at the same size, and check its current step limit before you upgrade. We read both prices on December 22, 2026.
 
 If Mailchimp is already home, that's a perfectly good place to build it. For a wider look, we've compared [email sequence software](/blog/email-sequence-software) by price and limits.
 
-## How do you know if it's working?
+## How to measure an email drip campaign
 
 Give it a month, or until about 50 people have gone through, then look at the drip as a whole.
 
@@ -297,7 +297,7 @@ Give it a month, or until about 50 people have gone through, then look at the dr
 
 Change one email at a time. If you rewrite all five at once, you won't know which change helped.
 
-## Questions
+## FAQs about email drip campaigns
 
 ### What is an email drip campaign?
 
@@ -319,11 +319,11 @@ Automation is the wider idea: any email that sends itself. A drip is one type, w
 
 They can be, when each email is useful by itself and the series stops at the right moment. The ones that struggle are usually five versions of "just checking in."
 
-### Can I run a drip campaign for free?
+### Can you run an email drip campaign for free?
 
 For a small list, yes. MailerLite's free plan covers up to 250 people and includes automations of up to five steps, though the waits may count as steps too, so check how yours adds up.
 
-## Get started
+## How do you get started with Claritia?
 
 Ask whoever talks to your customers for the four questions people ask before they say yes. Write them on a sheet of paper, in order, and you're looking at your drip campaign.
 

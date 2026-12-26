@@ -1,5 +1,5 @@
 ---
-title: "Appointment Reminder Templates: 14 Emails and Texts to Copy (2026)"
+title: "14 Appointment Reminder Templates for Email and Text (2026)"
 description: Copy 14 appointment reminder templates for email and text, from a day-before email to a no-show text, with every text kept under 160 characters.
 category: Scheduling
 kind: meeting
@@ -14,7 +14,7 @@ A short reminder fixes most of this. It tells the client when and where, and it 
 
 Below are reminder templates for email and text, when to send each one, and tools that send them for you.
 
-## Main points
+## Key takeaways
 
 - An appointment reminder tells the client what, when and where, and gives them an easy way to move the time.
 - Send one a day before and one an hour before. Add one a week out for visits booked far ahead.
@@ -28,7 +28,7 @@ An appointment reminder is a short email or text sent to a client before a booke
 
 Most businesses send two. Email suits the details, like an address, parking or a list of what to bring. A text suits the last nudge, since it's short and lands on the phone in the client's pocket.
 
-## What a good appointment reminder includes
+## What should an appointment reminder include?
 
 - **Who it's from.** Your business name first, so the client knows the message is real.
 - **What and when.** The kind of appointment, the day, the date and the time. Add the time zone for online visits.
@@ -37,7 +37,7 @@ Most businesses send two. Email suits the details, like an address, parking or a
 - **A way to change it.** A reschedule or cancel link, or a phone number.
 - **A short length.** A few lines for an email, one or two sentences for a text.
 
-## When to send appointment reminders
+## When should you send appointment reminders?
 
 | Reminder | When to send it | Best channel |
 |---|---|---|
@@ -49,11 +49,11 @@ Most businesses send two. Email suits the details, like an address, parking or a
 
 Send reminders in the client's time zone, and stop them as soon as a visit is moved or canceled. A reminder for a time that no longer exists confuses people.
 
-## Appointment reminder email templates
+## What are examples of appointment reminder emails?
 
 Each template says when to send it and why it works. Swap the words in curly brackets for your own details.
 
-### 1. Consultation reminder
+### 1. Consultation reminder email
 
 **When to send it:** A day before a first consultation.
 
@@ -75,7 +75,7 @@ Each template says when to send it and why it works. Swap the words in curly bra
 
 **Why it works:** The subject line holds the time, so the client sees it without opening the email. Saying what to prepare means the first minutes aren't spent looking for papers.
 
-### 2. Service visit reminder
+### 2. Service visit reminder email
 
 **When to send it:** A day before you visit a client's home or site.
 
@@ -93,7 +93,7 @@ Each template says when to send it and why it works. Swap the words in curly bra
 
 **Why it works:** An arrival window sets a fair expectation, and the prep note saves a wasted trip for your team.
 
-### 3. Class reminder
+### 3. Class reminder email
 
 **When to send it:** A day before a class, workshop or group session.
 
@@ -111,7 +111,7 @@ Each template says when to send it and why it works. Swap the words in curly bra
 
 **Why it works:** Classes have a fixed number of places. Asking people to cancel early, and saying why, frees spots for others.
 
-### 4. A day before
+### 4. Day-before reminder email
 
 **When to send it:** About 24 hours before any appointment.
 
@@ -129,7 +129,7 @@ Each template says when to send it and why it works. Swap the words in curly bra
 
 **Why it works:** It's plain and short, so it fits almost any business. The reschedule link gives a way out that doesn't leave you with an empty slot.
 
-### 5. An hour before
+### 5. Hour-before reminder email
 
 **When to send it:** One hour before, or two to three hours if the client has to travel.
 
@@ -147,7 +147,7 @@ Each template says when to send it and why it works. Swap the words in curly bra
 
 **Why it works:** It arrives while the client is planning their next hour. The parking tip or the link is the one thing they need right then.
 
-### 6. Reschedule nudge
+### 6. Reschedule reminder email
 
 **When to send it:** When a client hasn't confirmed, or tells you their plans changed.
 
@@ -165,7 +165,7 @@ Each template says when to send it and why it works. Swap the words in curly bra
 
 **Why it works:** It makes changing the time feel normal. A client who moves the visit is better than one who quietly doesn't come.
 
-### 7. No-show follow-up
+### 7. No-show follow-up email
 
 **When to send it:** Within an hour or so after the missed appointment.
 
@@ -183,13 +183,13 @@ Each template says when to send it and why it works. Swap the words in curly bra
 
 **Why it works:** It's kind, and it puts the reschedule link in front of the client while the missed visit is still on their mind.
 
-## Appointment reminder text templates
+## What are examples of appointment reminder texts?
 
 Every text below is under 160 characters as written. Names, dates and links add length, so count again once you fill them in. A single SMS holds 160 plain characters. Longer texts split into parts, and an emoji or a curly quote can cut the limit to 70.
 
 Only text clients who agreed to get texts from you, and tell them how to stop, for example with "Reply STOP to opt out." Start each text with your business name, so it doesn't read like spam.
 
-### 8. Text a day before
+### 8. Day-before reminder text
 
 **When to send it:** About 24 hours before the appointment.
 
@@ -197,7 +197,7 @@ Only text clients who agreed to get texts from you, and tell them how to stop, f
 
 **Why it works:** One line with the time and one link. Nothing to scroll.
 
-### 9. Text an hour before
+### 9. Hour-before reminder text
 
 **When to send it:** An hour before the appointment.
 
@@ -205,7 +205,7 @@ Only text clients who agreed to get texts from you, and tell them how to stop, f
 
 **Why it works:** It gives the place and a number to call, which is all a client on the move needs.
 
-### 10. Consultation text
+### 10. Consultation reminder text
 
 **When to send it:** A day before a first consultation.
 
@@ -213,7 +213,7 @@ Only text clients who agreed to get texts from you, and tell them how to stop, f
 
 **Why it works:** It names the person they'll see and the one thing to bring.
 
-### 11. Service visit text
+### 11. Service visit reminder text
 
 **When to send it:** The evening before or the morning of the visit.
 
@@ -221,7 +221,7 @@ Only text clients who agreed to get texts from you, and tell them how to stop, f
 
 **Why it works:** The arrival window and one prep step fit in a single message.
 
-### 12. Class text
+### 12. Class reminder text
 
 **When to send it:** A day before the class.
 
@@ -229,7 +229,7 @@ Only text clients who agreed to get texts from you, and tell them how to stop, f
 
 **Why it works:** "Free your spot" tells the client that canceling helps someone else.
 
-### 13. Reschedule nudge text
+### 13. Reschedule reminder text
 
 **When to send it:** Two or three days before, when a client hasn't confirmed.
 
@@ -237,7 +237,7 @@ Only text clients who agreed to get texts from you, and tell them how to stop, f
 
 **Why it works:** A yes or no question is easy to answer from a lock screen.
 
-### 14. No-show text
+### 14. No-show follow-up text
 
 **When to send it:** Within an hour or so after the missed time.
 
@@ -245,11 +245,11 @@ Only text clients who agreed to get texts from you, and tell them how to stop, f
 
 **Why it works:** No blame, no fee talk, and one link. The longer conversation can happen by email if it's needed.
 
-## Tools that send appointment reminders for you
+## Which tools can send appointment reminders?
 
 Sending each reminder by hand works for a few clients a week. Past that, some get missed. Scheduling tools send them on a timer from the booking, and stop them when the visit moves. Prices checked November 2026.
 
-### Claritia
+### 1. Claritia
 
 [Claritia](/) is a forms, scheduling and follow-up app for small B2B teams. It gets each website lead to the right rep and booked into a meeting before they leave the page.
 
@@ -271,7 +271,7 @@ For reminders, here's what each plan includes:
 
 Claritia has limits too. It's newer, with a smaller marketplace, its Zapier and Make apps aren't listed yet, and its built-in SMS reminders haven't shipped yet. For now, texts go through your own Twilio number. See [Claritia meetings](/products/meetings) for how booking and reminders fit together.
 
-### Acuity Scheduling
+### 2. Acuity Scheduling
 
 [Acuity Scheduling](https://acuityscheduling.com/) is appointment scheduling software for service businesses such as salons, coaches, wellness providers, fitness studios, and tutors that want clients to book and pay on their own. Clients pick times on a branded booking page, fill out intake forms, and get automatic confirmations and reminders.
 
@@ -281,7 +281,7 @@ Owners can take deposits or full payments through Stripe, Square, or PayPal, sel
 
 Confirmation, reminder and follow-up emails come with every plan, from Starter at $16 a month billed yearly. Text reminders start on Standard at $27 a month billed yearly, and Acuity says to check whether they work in your country. There's a 7-day free trial and no free plan.
 
-### Setmore
+### 3. Setmore
 
 [Setmore](https://www.setmore.com/) is an online appointment scheduling app for service businesses and teams that want customers to book and pay without back-and-forth calls. Each business gets a branded booking page with its services, real-time availability and reviews, which it can share on its website, Facebook, Instagram or a QR code.
 
@@ -291,7 +291,7 @@ Setmore books one-on-one appointments and group classes, sends email and text re
 
 Its free plan covers up to 4 users with email reminders and confirmations. The Pro plan, at $5 a user a month billed yearly, adds SMS reminders, recurring appointments and two-way calendar sync.
 
-### Calendly
+### 4. Calendly
 
 [Calendly](https://calendly.com/) is scheduling software for professionals and teams who want people to book meetings without trading emails. You connect your calendars, set hours, buffers, and daily limits, and share booking links for one-on-one, multi-host, or group meetings.
 
@@ -301,7 +301,7 @@ It sends email and text reminders, offers routing forms that send website leads 
 
 Calendly's free plan doesn't send automatic reminders. They start on Standard, at $10 a seat a month billed yearly, which also adds unlimited event types. For more options side by side, see our list of the [best appointment scheduling software](/blog/best-appointment-scheduling-software).
 
-## Questions
+## FAQs about appointment reminders
 
 ### How do you write an appointment reminder?
 
@@ -315,7 +315,7 @@ Your business name, the time, the place or link, and a way to change it. For exa
 
 Under 160 characters, so it goes out as one message. Count again after you fill in names and links, and leave out emoji, since they can cut the limit to 70.
 
-### When should you send an appointment reminder?
+### How far ahead should you send an appointment reminder?
 
 A day before and an hour before work for most visits. For appointments booked weeks ahead, add one a week out. If the client travels, send the last one two to three hours ahead.
 
@@ -327,7 +327,7 @@ A short, kind note within an hour or so, with a link to book a new time. If you 
 
 Yes. Claritia sends email reminders a day and an hour before on every plan, free included. Acuity, Setmore and Calendly send reminders too, with text reminders on their paid plans.
 
-## Get started
+## How do you get started with Claritia?
 
 Pick the two reminders you'll send every time, a day before and an hour before, and set them up once. Then add the no-show follow-up, so a missed visit has a path to a new booking.
 

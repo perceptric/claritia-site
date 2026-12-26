@@ -12,7 +12,7 @@ It helps to know the difference before you pay for anything. Making an issue loo
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to give one sentence to your marketing AI and get a newsletter in your own colors.
 
-## Main points
+## Key takeaways
 
 - Give the AI more than a topic. Five rough notes make a better issue than one polished title.
 - Ask it to sort before it writes. "Which of these matters most to my readers?" saves you a lot of editing.
@@ -20,7 +20,7 @@ It helps to know the difference before you pay for anything. Making an issue loo
 - Claude can help for free, but you'd need something else to send with.
 - You still choose the stories, check the facts, add what only you know and give the final yes.
 
-## From five notes to one issue
+## How to create a newsletter with AI
 
 Rowan Street Hardware is a shop we've invented, with a monthly newsletter called The Saturday List. Here's what's on the owner's desk on the last Friday of June:
 
@@ -30,7 +30,7 @@ Rowan Street Hardware is a shop we've invented, with a monthly newsletter called
 4. A sticky note from Gus at the counter: "3 people this week asked why paint won't stick to their deck."
 5. The kids' birdhouse morning: Saturday, July 17, 10 to noon, free, 15 places.
 
-### Step 1: ask it to sort
+### Step 1: Sort newsletter ideas with AI
 
 The usual mistake is to paste all five and say "write a newsletter." You'd get five cheerful paragraphs of equal length, starting with the trimmer. Try this first:
 
@@ -40,13 +40,13 @@ The usual mistake is to paste all five and say "write a newsletter." You'd get f
 
 A sensible answer puts Gus's sticky note first, because real people asked. It pairs the watering rule with the dripping tap, and it leaves out the trimmer, which would be better as its own email later. You might disagree, and that's fine. You're the editor.
 
-### Step 2: add what only you know
+### Step 2: Add your own details to an AI newsletter
 
 This takes three minutes and does more than any setting. Ask Gus what he told those three people. He says: "Flick some water on the boards. If it sits there in beads, the old sealer's still on, so nothing will stick until you sand it. If it soaks in, you're good to go."
 
 No AI had that answer in its notes, and it's the best thing in the issue.
 
-### Step 3: ask for the draft
+### Step 3: Write a newsletter draft with AI
 
 > Now write it. Lead with the deck question and use Gus's answer in his own words. Second, the watering times with a link to the tap repair. Last, the birdhouse morning. Three short sections, under 180 words in all. One button, for the birdhouse morning. Don't add anything I haven't told you.
 
@@ -71,7 +71,7 @@ Here's the kind of issue you're hoping for. We wrote this sample ourselves:
 
 Did you spot the slip? "A washer that costs less than a coffee" wasn't in the notes. It sounds lovely and it might be true, but somebody has to look at the price tag. That sort of friendly extra is what to hunt for in every draft.
 
-## Who does what?
+## Which parts of a newsletter can AI do?
 
 | Part of the job | AI is a real help | It needs you |
 |---|---|---|
@@ -85,7 +85,7 @@ Did you spot the slip? "A washer that costs less than a coffee" wasn't in the no
 
 If one part of that right-hand column gets skipped in a busy week, it's usually the facts. Put two minutes for it in your calendar, right before the send.
 
-## The seven tools side by side
+## How do the best AI newsletter generators compare?
 
 Each company's website was our source, visited on December 22, 2026. Prices are monthly.
 
@@ -101,7 +101,7 @@ Each company's website was our source, visited on December 22, 2026. Prices are 
 
 One of these is ours. We haven't run the same newsletter through all seven, so we can tell you what each says it does, and the trials can tell you if you like the results.
 
-## If you're starting with an idea
+## Which AI newsletter generators can write from an idea?
 
 ### 1. Claritia
 
@@ -147,7 +147,7 @@ You can start with a sentence in [Flodesk](https://flodesk.com/) too, then drag 
 
 **It may not suit you if** your list is past 500 and your budget is small. The free plan stops there, and Pro is $99 for the same number of people.
 
-## If you're starting with a pile of links
+## Which AI newsletter generators can write from links?
 
 ### 5. Claude
 
@@ -179,11 +179,11 @@ Do you publish articles on your own site already? [MailerLite](https://www.maile
 
 **It may not suit you if** you're a small business. The price depends on your yearly income, with a call before you see it, and the site doesn't explain how its AI works.
 
-### And beehiiv?
+### Does beehiiv have AI for newsletters?
 
 If the newsletter itself is your business, [beehiiv](https://www.beehiiv.com/) deserves a look, with a free plan up to 2,500 readers and AI in its editor. We cover it with the others in [best newsletter platforms](/blog/best-newsletter-platforms).
 
-## A routine for every issue after this one
+## How to write a regular newsletter with AI
 
 The first issue takes the longest. After that, try spreading it over a week, so you're never facing a blank page on send day.
 
@@ -197,7 +197,7 @@ The first issue takes the longest. After that, try spreading it over a week, so 
 
 That adds up to about 40 minutes. It may be more at first, and that's normal. If you're short on notes some months, our list of [50 newsletter ideas](/blog/newsletter-ideas) is there to raid.
 
-## Questions
+## FAQs about AI newsletter generators
 
 ### What is the best AI newsletter generator?
 
@@ -211,7 +211,7 @@ It can fill the page. It has no way of knowing what your customers asked on Tues
 
 Mailmodo is free for up to 500 contacts and includes its AI tools. Claude's free plan can write the text for you to send from somewhere else, and MailerLite sends for free up to 250 people.
 
-### Can I use AI to summarize other people's articles?
+### Can you use AI to summarize articles for a newsletter?
 
 Yes, with some manners. Write the point in your own words, add why it matters to your readers and link to the original. Copying whole paragraphs can land you in copyright trouble, and readers would rather hear your take anyway.
 
@@ -219,7 +219,7 @@ Yes, with some manners. Write the point in your own words, add why it matters to
 
 Shorter than the AI wants. Around 150 to 250 words suits a small business, or three short sections with one button.
 
-## Get started
+## How do you get started with Claritia?
 
 Open a note on your phone and name it "newsletter." Every time a customer asks something twice this month, write it down. By the time your next issue is due, you'll have better material than any prompt could give you.
 

@@ -12,14 +12,14 @@ Most small teams keep these apart. The newsletter lives in one person's head and
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** if you'd like the sheet to fill itself in and send what's on it.
 
-## Main points
+## Key takeaways
 
 - The template has nine columns. "Idea" and "Who sees it" are the two that a posts-only calendar usually lacks.
 - Plan by idea, with one a week. Each idea gets one email and a few posts, which is far less to think up than 14 separate things.
 - Decide who hears first. Sometimes the email leads, and sometimes a post does the asking and the email gives the answer.
 - For a small list and three social accounts, a spreadsheet with two free tools can run the whole month for $0.
 
-## The blank template
+## How to copy a content calendar template into Google Sheets or Excel
 
 Highlight the table, copy it and paste it into the top left cell of Google Sheets or Excel. Each cell lands in its own box. There's no file to download and nothing to sign up for.
 
@@ -31,7 +31,7 @@ Highlight the table, copy it and paste it into the top left cell of Google Sheet
 | | LinkedIn | | | | | | Idea | |
 | | Keep free | | | | | | | |
 
-## What each column does for you
+## What are the columns in a content calendar template?
 
 - **Date.** The day it reaches people. Put the day of the week in too, so a Sunday newsletter doesn't slip through by accident.
 - **Channel.** Email, or the name of one network. Filter by it when you want to check one channel alone, such as every subject line this month.
@@ -45,7 +45,7 @@ Highlight the table, copy it and paste it into the top left cell of Google Sheet
 
 The full email doesn't belong in here, since long text makes the rows balloon. Keep it in a document and link to it from the first-line cell.
 
-## A month filled in: Tolland Road Cheese
+## What is an example of a filled-in content calendar?
 
 Tolland Road is a made-up cheese shop with 1,600 people on its email list. Theo writes the emails and Ana looks after Instagram and Facebook. They want to fill 24 seats at a tasting night on Friday, August 27.
 
@@ -73,33 +73,33 @@ That's four emails, ten posts and one gap. It looks like a lot of rows, but ther
 
 Two small things are worth copying. The seat numbers are blank until the day, so nobody posts an old figure. And August 23 is empty on purpose, because a goat's cheese will arrive early or the fridge will break, and either one deserves a post.
 
-## Four ways to pair an email with posts
+## How to plan emails and social posts in one content calendar
 
 When both channels share a sheet, you can choose which one goes first. Tolland Road uses a different order each week.
 
-### 1. The email sells, and the posts keep it company
+### 1. Offer email with supporting posts
 
 *Picnic boxes, August 2 to 5.* The email asks for orders. The posts around it don't. One gives a tip and the other starts a chat, so followers get something even if they never buy a box.
 
 Use this when you have an offer with a deadline.
 
-### 2. A post asks, and the email answers
+### 2. Question post with an answer email
 
 *Storing cheese, August 9 to 12.* Ana asks what goes wrong on Monday. Theo reads the comments and answers the most common one in Wednesday's email. On Thursday the answer becomes three pictures.
 
 It's the easiest week to write, because customers hand you the topic. If you like this one, [our worked example of repurposing](/blog/content-repurposing) shows a whole email being turned into posts.
 
-### 3. The list hears first
+### 3. Early access email before the posts
 
 *Tasting night, August 18 to 21.* Subscribers get the booking link on Wednesday. Followers get it on Friday. Those two days are a real reward for being on the list, and Theo can say so in the email.
 
 This works well for anything with limited places. It also gives you an honest reason to invite followers to sign up.
 
-### 4. The posts carry on, and the email changes readers
+### 4. Event reminder email with last seats posts
 
 *Tasting night, August 25 and 26.* By now some people have booked. They get a friendly note about parking. Everyone else sees the last seats on Facebook. The two messages would be odd the other way round, and the "Who sees it" column is what keeps them straight.
 
-## How to fill in your own month
+## How to fill in a content calendar
 
 Set aside an hour or so, and do it in this order. It gets quicker after the first one.
 
@@ -112,7 +112,7 @@ Set aside an hour or so, and do it in this order. It gets quicker after the firs
 
 If you only post and don't send emails yet, a posts-only sheet is simpler. There's one in our [social media content calendar](/blog/social-media-content-calendar), with a fabric shop's July filled in and advice on days and times.
 
-## What to do on the last day of the month
+## How to review a content calendar at the end of the month
 
 Sort the sheet by "Idea" and copy the results into a smaller table. Here's how Tolland Road's might look when August is over.
 
@@ -127,7 +127,7 @@ Looking at ideas instead of single posts changes what you notice. Storing cheese
 
 Try to write one decision in each row. A results column that nobody acts on is only homework.
 
-## When to move on from a spreadsheet
+## When should you stop using a content calendar spreadsheet?
 
 You can stay with a sheet for a long time. It won't send anything, so you'd pair it with an email tool and a scheduler. At this size both can be free: [EmailOctopus](https://emailoctopus.com/pricing) covers up to 2,500 subscribers and 10,000 emails a month for one user, and [Buffer](https://buffer.com/pricing) covers three social accounts with ten posts waiting on each. That was their pricing on December 22, 2026.
 
@@ -141,29 +141,29 @@ That's the point where [Claritia](/platform/campaigns) can help. You'd type "fil
 
 It costs $49 a month, or $39 billed yearly, with 10,000 emails and five social accounts. It posts to LinkedIn, Instagram, X and Facebook, so if you're big on TikTok or Pinterest, a sheet with Buffer will suit you better. We've also compared seven kinds of [marketing calendar software](/blog/marketing-calendar-software) if you'd like to look around.
 
-## Questions
+## FAQs about content calendar templates
 
 ### What should a marketing content calendar template include?
 
 At the least, you'll want the date, the channel, the idea, the first line, one next step and a name. If you send email, add who receives it. A status column helps as soon as two people share the sheet.
 
-### Do I need separate calendars for email and social media?
+### Do you need separate content calendars for email and social media?
 
 Most small teams are better off with one. You'll see when both are saying the same thing, and when they're pulling in different directions. Separate ones make sense once different teams run each channel.
 
-### Is this content calendar template free?
+### Is the content calendar template free to use?
 
 Yes. Both tables are here to copy, and you can change them however you like. They work in Google Sheets, Excel, Notion or anything else with rows.
 
-### How many emails and posts should I plan each month?
+### How many emails and posts should a content calendar have each month?
 
 Four emails and eight to twelve posts is a good size for a small business. If that feels heavy, halve it. A smaller plan you finish will do more for you than a big one you give up on.
 
-### Should the email and the posts go out on the same day?
+### Should emails and social posts go out on the same day?
 
 They can, if they say different things. A day apart is often nicer, because people who follow you in both places get two small touches and don't see an echo.
 
-## Get started
+## How do you get started with Claritia?
 
 Paste the blank table into a sheet and fill in one row: your next email. Give it a date, a subject line and one next step. Then add a single post for the day after, using a line you liked from the email.
 

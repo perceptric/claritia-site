@@ -1,5 +1,5 @@
 ---
-title: Metricool Pricing 2027: Plans by Number of Brands
+title: Metricool Pricing 2027: Plans, Limits and Costs
 description: Metricool is free for one brand, then $20 to $159 a month billed yearly in 2027. See what a brand holds, why X costs extra, and which plan fits your team.
 category: Social
 kind: price
@@ -15,7 +15,7 @@ A brand here means one business and all of its social profiles together. That ma
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to bring your whole team in from the first plan, with X included as a normal account.
 
-## Main points
+## Key takeaways
 
 - [Metricool](https://metricool.com/pricing/) charges by brand. Each one can hold a single profile per network.
 - Free covers one brand and 20 posts a month, without LinkedIn or X.
@@ -41,7 +41,7 @@ These figures are from Metricool's pricing page, read on December 22, 2026. Amou
 
 [![Metricool's homepage, with its planner and analytics](/assets/blog/tools/metricool.webp)](https://metricool.com/)
 
-## What fits inside one brand?
+## What is a brand in Metricool?
 
 One profile from each network. So a bakery with Instagram, Facebook, TikTok, YouTube and LinkedIn accounts is one brand, and it costs the same as a bakery with only Instagram.
 
@@ -49,7 +49,7 @@ Two Instagram accounts need two brands. The same goes for shops: Metricool's own
 
 Here's a quick way to count. For every business you look after, find the network where it has the most profiles. That number is how many brands it needs.
 
-## What does each brand cost as you grow?
+## How much does each Metricool brand cost?
 
 Divide the yearly rate by the number of brands and you can see how gently the price falls.
 
@@ -66,7 +66,7 @@ note: Yearly billing, before X and other extras. Worked out from the pricing pag
 
 Those are full plans, of course. If you have six brands on the ten-brand plan, each one is really costing you $6. It's still low, but it's a good reason to check which step you're on.
 
-## The X add-on, and other extras
+## What are the hidden costs of Metricool?
 
 Every other network is included, so X is the one to plan for. It isn't on Free at all, and results from X are kept for 30 days even with the add-on.
 
@@ -79,25 +79,25 @@ Every other network is included, so X is the one to plan for. It isn't on Free a
 
 The hashtag price is by the day, so it's easy to misread. A three-day conference on Instagram would be $75.
 
-## Which plan would you need?
+## Which Metricool plan do you need?
 
 Three made-up teams, all paying yearly:
 
-### A wedding photographer: 1 person, 4 accounts
+### 1. One person
 
 She's on Instagram, Facebook, Pinterest and TikTok, and posts about four times a week. That's one brand and under 20 posts a month, so **Free** covers it. Adding LinkedIn would move her to Starter at **$20**. If she wants X as well, it's **$30**.
 
-### Two bike shops: 3 people, 8 accounts
+### 2. A small team
 
 Each shop has Instagram, Facebook, TikTok and X, so there are two brands. Five brands would fit on Starter, but Starter doesn't offer team access. For three logins they need Advanced at $53, plus $20 for two X accounts. The total is **$73 a month**.
 
-### An agency: 25 accounts
+### 3. An agency
 
 Say the 25 accounts belong to seven clients, and five of those clients use X. Seven brands fit in the 15-brand Advanced plan, so it's $53 plus $50, or **$103 a month**, with as many teammates as you need. Without X it would be $53.
 
 If the 25 accounts are 25 separate store locations, you'd need 25 brands instead. That's the $85 step.
 
-## How to keep the price down
+## How to pay less for Metricool
 
 - **Start on Free and let the post limit tell you when to move.** Twenty posts a month is about five a week. Many small businesses never pass it.
 - **Drop X where it isn't earning its place.** Look at the last month of X posts for each client. If hardly anyone replied, that's $120 a year you could put elsewhere.
@@ -107,7 +107,7 @@ If the 25 accounts are 25 separate store locations, you'd need 25 brands instead
 
 If you move down a plan, the change begins once your current paid period is over. If you upgrade partway through, Metricool takes the unused part off the new price.
 
-### Is there a discount for nonprofits?
+### Does Metricool have a nonprofit discount?
 
 The pricing page doesn't mention one. It's still worth writing to them, because companies don't always list these. Meanwhile, a small charity that skips LinkedIn and X can run on Free with no end date.
 
@@ -117,7 +117,7 @@ If numbers help you decide what to post, yes. It pulls social results and ad res
 
 It's a weaker fit for one brand with several people, since you'd be buying room for 15 brands to get team access. In that case, compare it with a tool that charges by account. Our [Metricool and Buffer comparison](/blog/metricool-vs-buffer) goes through that choice.
 
-## How does it compare with Claritia?
+## How do Metricool and Claritia compare?
 
 [Claritia](/) gives each brand a plan of its own, with five social accounts to begin with, and everyone on your team is included from the start. So the cheaper one depends on the shape of your team. Both columns are yearly rates.
 
@@ -136,9 +136,9 @@ For an agency that only does social, Metricool is the clear winner on price. The
 
 Do check your list of networks. In Claritia you can post to LinkedIn, Instagram, X and Facebook. For TikTok, YouTube, Pinterest, Threads, Bluesky or Google Business Profile, Metricool has you covered and we don't.
 
-## Questions
+## FAQs about Metricool pricing
 
-### Is Metricool really free?
+### Does Metricool have a free plan?
 
 Yes, and there's no time limit. You get one brand, 20 posts a month and 30 days of results. LinkedIn and X are the two networks left out.
 
@@ -146,7 +146,7 @@ Yes, and there's no time limit. You get one brand, 20 posts a month and 30 days 
 
 With monthly billing, paid plans run from $25 for five brands to $210 for fifty. The same plans are $20 to $159 if you pay for the year.
 
-### Why does X cost extra?
+### Why does Metricool charge extra for X?
 
 The page doesn't give a reason. X sits in the list of add-ons, at $10 a month per connected account, while other networks are part of the plan.
 
@@ -154,15 +154,15 @@ The page doesn't give a reason. X sits in the list of add-ons, at $10 a month pe
 
 Advanced and Custom list unlimited team members. Starter and Free don't include team access, so plan on one login there.
 
-### Can I cancel at any time?
+### Can I cancel Metricool at any time?
 
 Yes. Your plan keeps working until the end of the time you've paid for, and then the account becomes a free one.
 
-### Does Metricool include an inbox?
+### Does Metricool have an inbox?
 
 Its help text says you can manage messages even on Free. Messages from X need the add-on.
 
-## Get started
+## How do you get started with Claritia?
 
 Make a short list of the businesses you post for, and put a star next to each one that uses X. The length of the list picks your plan, and every star adds $10. If two or more people need a login, begin at Advanced.
 

@@ -1,5 +1,5 @@
 ---
-title: How to Move From Mailchimp to Claritia in an Afternoon (2027)
+title: How to Move From Mailchimp to Claritia (2027)
 description: Move your Mailchimp audience to Claritia step by step. See what comes over, what you'll need to rebuild, and how to send your first email without trouble.
 category: Email
 kind: switch
@@ -13,7 +13,7 @@ We'll take it one step at a time, and we'll be clear about what's left behind. Y
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, so you can move your list and test it before you pay for anything.
 
-## Main points
+## Key takeaways
 
 - The import brings each person's email, first and last name, tags, sign-up date and permission to email them.
 - People who unsubscribed in Mailchimp stay unsubscribed. Addresses that bounced stay blocked.
@@ -21,7 +21,7 @@ We'll take it one step at a time, and we'll be clear about what's left behind. Y
 - Set up your sending domain first, because it can take a little while to be confirmed.
 - Send your first campaign to your most active readers, then to everyone else a few days later.
 
-## Should you move at all?
+## Should you move from Mailchimp to Claritia?
 
 Moving takes effort, so it's fair to ask whether it's worth it for you. The most common reason is price. Mailchimp charges by contacts, and [unsubscribed people count too](https://mailchimp.com/help/about-mailchimp-pricing-plans/) unless you archive them. Claritia charges for the emails you send and lets you keep as many contacts as you like.
 
@@ -37,7 +37,7 @@ Mailchimp's prices were read on December 22, 2026. The other reason people move 
 
 **You may want to stay** if your list is under about 2,000 people and Mailchimp does all you need, if you rely on its free plan, or if you send texts through it. There's nothing wrong with a tool that's working for you.
 
-## What moves and what doesn't
+## What can you move from Mailchimp to Claritia?
 
 | | Comes over? | What to do |
 |---|---|---|
@@ -54,7 +54,7 @@ Mailchimp's prices were read on December 22, 2026. The other reason people move 
 
 Custom fields are the part people tend to notice late. If you use "City" to pick who gets an email, open Mailchimp and add a tag for each city before you begin. Tags travel with each person.
 
-## Before you start
+## What do you need to move from Mailchimp to Claritia?
 
 Set aside about three hours, and have these ready:
 
@@ -63,7 +63,7 @@ Set aside about three hours, and have these ready:
 - A list of the automations that are live right now.
 - An owner's login in Claritia, since only an owner can run the move.
 
-## Step 1: Tidy up in Mailchimp
+## Step 1: Clean up your Mailchimp account
 
 A little cleaning now makes everything after it easier.
 
@@ -72,7 +72,7 @@ A little cleaning now makes everything after it easier.
 3. Export any reports you'd like to keep. Your open and click rates from the last few emails are useful to compare against later.
 4. Copy the text of your best emails into a document.
 
-## Step 2: Connect your sending domain
+## Step 2: Connect your sending domain to Claritia
 
 Do this early, since your domain settings can take anywhere from minutes to a day to update.
 
@@ -80,7 +80,7 @@ In Claritia, add the domain you send from. You'll get a few short records to pas
 
 You can leave Mailchimp's records in place. The two can live side by side while you're switching.
 
-## Step 3: Bring your people over
+## Step 3: Import Mailchimp contacts into Claritia
 
 :::figure collect
 Your people move across with their tags and their choices.
@@ -97,13 +97,13 @@ It runs in the background, so you can close the page. If your connection drops h
 
 When it's done, open the new list and compare the number with Mailchimp's. Then look up three people you know well and check their tags. This takes two minutes, and it's a nice way to feel sure about it.
 
-## Step 4: Check that unsubscribes came across
+## Step 4: Check your Mailchimp unsubscribes in Claritia
 
 This is the step to be strict about. Emailing someone who has already said no can break the law in many places, and it's an unkind surprise for them.
 
 Find someone who unsubscribed in Mailchimp and search for them in Claritia. They should show as unsubscribed. If you use other tools that keep their own list of opt-outs, bring those in as well before you send.
 
-## Step 5: Rebuild what you still use
+## Step 5: Rebuild Mailchimp automations in Claritia
 
 Start with the automation that matters most, which is usually the welcome email. In Claritia you can describe it in a sentence:
 
@@ -121,7 +121,7 @@ Next, swap your sign-up forms. Make a new [form](/platform/forms) in Claritia an
 
 As for templates, bring only the one or two you use often. Claritia reads your website for your colors, fonts and tone, so new emails will already look like you.
 
-## Step 6: Send to your warmest readers first
+## Step 6: Send your first emails after leaving Mailchimp
 
 Inboxes notice when a sender changes. Going from zero to your full list on day one can look odd to them, so ease in:
 
@@ -143,7 +143,7 @@ If you have fewer than about 2,000 people, two groups are enough. Here's an emai
 
 Replies are a good sign to inboxes, so a friendly question does double duty.
 
-## Step 7: Close your Mailchimp account when you're ready
+## Step 7: Close your Mailchimp account
 
 Keep it open for one full month if you can. When everything you need is running in Claritia:
 
@@ -151,7 +151,7 @@ Keep it open for one full month if you can. When everything you need is running 
 2. Download a full export of your Mailchimp audience, and store it somewhere safe.
 3. Check your billing date, then downgrade or close the account.
 
-## Questions
+## FAQs about moving from Mailchimp to Claritia
 
 ### Will I lose my subscribers if I leave Mailchimp?
 
@@ -161,7 +161,7 @@ No. Your list is copied to Claritia, and the originals stay in Mailchimp until y
 
 They don't, so you'll rebuild them. Most small businesses have one to three, and describing each one in a sentence makes it quicker than it sounds.
 
-### How long does the move take?
+### How long does it take to move from Mailchimp to Claritia?
 
 The import itself is usually quick and runs in the background. Allow an afternoon for the forms, the welcome email and your domain.
 
@@ -169,7 +169,7 @@ The import itself is usually quick and runs in the background. Allow an afternoo
 
 Yes, and it's a good idea for the first month. Make sure each automation is only on in one of them.
 
-### Will my emails go to spam after switching?
+### Will my emails go to spam after switching from Mailchimp?
 
 It's less likely if you connect your domain, start with active readers and keep your list clean. Some ups and downs in the first two weeks are normal.
 
@@ -177,7 +177,7 @@ It's less likely if you connect your domain, start with active readers and keep 
 
 Growth is $49 a month with 10,000 emails, or $39 if you pay for the year. If the trial ends before you've chosen a plan, sending waits, and your forms keep saving answers.
 
-## Get started
+## How do you get started with Claritia?
 
 The easiest first step is to list your live automations on a piece of paper. Once you see how short that list is, the whole move feels lighter.
 

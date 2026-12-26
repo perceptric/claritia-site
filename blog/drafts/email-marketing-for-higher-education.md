@@ -12,7 +12,7 @@ Email works when each group has its own list, its own pace and its own person si
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to plan next term's emails with everyone in the office on one calendar.
 
-## Main points
+## Key takeaways
 
 - Ask your school's own privacy office what you may send, and to whom, before you load any student data.
 - Keep admission decisions in your applicant portal. An email can say there's news, and leave the news itself out.
@@ -20,7 +20,7 @@ Email works when each group has its own list, its own pace and its own person si
 - Collect a personal email address before students graduate, since the college one may be switched off.
 - Agree on a limit for how many emails one person can get in a week, across every department.
 
-## The four groups side by side
+## How to segment an email list in higher education
 
 | | What's on their mind | Who should sign it | A good pace |
 |---|---|---|---|
@@ -31,7 +31,7 @@ Email works when each group has its own list, its own pace and its own person si
 
 "The Office of Enrollment Management" is on nobody's list of people they like hearing from. A first name and a direct reply address will do more for you than a new design.
 
-## Before you load a single name
+## What privacy rules apply to email marketing in higher education?
 
 Student privacy rules differ by country, and sometimes by the age of the student or the type of school. We can't tell you what applies to yours. Your registrar, privacy officer or data protection office can, so start with three questions:
 
@@ -41,7 +41,7 @@ Student privacy rules differ by country, and sometimes by the age of the student
 
 The third answer shapes everything else. A fee deadline and an invitation to a choir concert shouldn't come from the same list, because someone who opts out of the choir still needs the deadline.
 
-## Applicants: fill the silence
+## What emails should a college send to applicants?
 
 The weeks between applying and hearing back are long, and that's when other colleges are writing. You don't have to share a decision to be good company. Tell people you've got everything, give a date and offer something worth reading.
 
@@ -67,7 +67,7 @@ For this to go only to people with complete files, admissions has to supply that
 
 The twin of this email is "One thing is missing." Name the missing piece, the deadline and the person to call. It's a relief to get, compared with a portal that says "Incomplete."
 
-## Open day visitors: write by subject
+## How to write a follow-up email after a college open day
 
 A general "Thanks for visiting" email could come from any college. What people remember is the workshop they stood in and the person who answered their question. So ask one thing on the [open day form](/templates/education-open-house-signup), "Which subject are you coming to see?", and let the answer choose the follow-up.
 
@@ -93,7 +93,7 @@ On the evening of the open day, ask each tutor: "What did people ask you most?" 
 
 For the invitations, the reminders and the note to people who didn't make it, borrow from our guide to [email for events](/blog/email-marketing-for-events). An open day follows the same countdown.
 
-## Parents: helpful, and careful
+## What should a college email to parents?
 
 Parents of college students are in an odd spot. They may be paying, they're certainly worrying, and the person you're allowed to discuss things with is their son or daughter. An email that admits this is kinder than one that dodges it.
 
@@ -117,7 +117,7 @@ Parents of college students are in an odd spot. They may be paying, they're cert
 
 If you run a school for younger children, parents are your main readers, so the balance shifts. One email a week on the same day, with dates at the top and a short list of what to bring, saves the front office a great many calls. There's a [parent newsletter](/email-templates/newsletters/parent-newsletter) design to start from.
 
-## Alumni: ask for a memory first
+## How to write an email to college alumni
 
 It's very common for the first email in nine years to be a request for money. People notice. Try a small question that only they can answer, and leave the donation page out of it.
 
@@ -141,7 +141,7 @@ The class year does the heavy lifting. Even if you know nothing else about someo
 
 **Plan ahead for this year's graduates.** College email accounts are often closed some time after graduation. Put up a two-question form in the final term, while everyone's still around: "Which address should we use after June?" and "What would you like to hear about?" It's the cheapest way there is to grow an alumni list.
 
-## The year on one page
+## What does a yearly email calendar for a college look like?
 
 This assumes a September start, so slide it along if yours is different.
 
@@ -157,9 +157,9 @@ This assumes a September start, so slide it along if yours is different.
 
 Blank squares are good. They're where people get a rest from you.
 
-## Two problems to get ahead of
+## What are common problems with email marketing in higher education?
 
-### Five departments, one inbox
+### 1. Too many emails from different departments
 
 Admissions, housing, the library, sports and finance each send one reasonable email on Monday. The applicant gets five. Nobody did anything wrong, and it still feels like being shouted at.
 
@@ -169,11 +169,11 @@ A few house rules can fix it:
 - Nobody gets more than two marketing emails a week, whoever they're from. Confirmations and urgent notices don't count.
 - One person can move an email to next week, and everyone agrees to accept it.
 
-### The right email to the wrong list
+### 2. An admission email sent to the wrong list
 
 Telling people they've been admitted when they haven't is about the worst mistake an admissions office can make. It has a dull cause, usually two lists with similar names. So keep decisions out of your marketing lists until the portal has released them. Put the date and the headcount in each list's name, and have a second person compare that number with the one from admissions before anything goes.
 
-## Doing this in Claritia
+## How does Claritia help with email marketing for higher education?
 
 [Claritia](/solutions/education) suits a small college, a language school or a busy continuing education office. There's no charge per person, so all five departments can share the calendar, and each email waits for an owner's approval.
 
@@ -196,33 +196,33 @@ The first 10,000 are covered by Growth at $49 a month. Two extra packs of 10,000
 
 Talk to IT early about the sending address. They'll need to add a few records to the college's domain, and you may have to wait your turn. A big alumni letter can also bring extra rules. From 5,000 emails a day to Gmail users, [Google asks for](https://support.google.com/a/answer/14229414) three of those records (SPF, DKIM and DMARC) and an unsubscribe that takes one click.
 
-## Questions
+## FAQs about email marketing for higher education
 
 ### What is email marketing in higher education?
 
 It's the planned email a college or school sends to people outside its daily teaching, such as applicants, visitors, parents and alumni. Official notices about grades or fees are a separate job with stricter rules.
 
-### How often should we email applicants?
+### How often should a college email applicants?
 
 Write whenever their application moves, and about every two weeks in the gaps. Silence worries people more than a short "nothing new yet, you'll hear by the 14th."
 
-### Can we email the parents of college students?
+### Can a college email the parents of its students?
 
 Often you can send general information, such as dates and move-in details. What you may say about their own child is a matter for your privacy office, and it varies from country to country.
 
-### Should we send admission decisions by email?
+### Should a college send admission decisions by email?
 
 It's wiser to send a note that says there's news and link to the portal. Email can land in a shared inbox or go to an old address, and a decision deserves better than that.
 
-### How do we get alumni to read our emails?
+### How do you get alumni to read college emails?
 
 Write to them by class year or subject and begin with something they'd remember. A question that takes a minute to answer tends to do better than a page of campus news.
 
-### Should every department have its own newsletter?
+### Should every college department have its own newsletter?
 
 Only if it has readers who'd miss it. A shared monthly email with a section for each subject is easier to keep going, and it cuts down the pile in everyone's inbox.
 
-## Get started
+## How do you get started with Claritia?
 
 Ask around and write down everyone at your college who can email applicants today. The number is usually a surprise. Invite them all to one short meeting, and bring the empty calendar.
 

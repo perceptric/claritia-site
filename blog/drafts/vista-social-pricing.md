@@ -15,7 +15,7 @@ For a business on X, that add-on can grow larger than the plan itself. So this g
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** if you post to X and would like it counted like any other account.
 
-## Main points
+## Key takeaways
 
 - [Vista Social](https://vistasocial.com/pricing/) has three listed plans: Professional at $99 a month, Advanced at $199 and Scale at $449. Billed yearly, they're $80, $160 and $360.
 - Each plan has a limit on profiles and a limit on people. Small teams usually run into the people limit first.
@@ -43,7 +43,7 @@ The cost-per-profile row tells you something useful. Moving up a plan barely cha
 
 [![Vista Social's homepage](/assets/blog/tools/vista-social.webp)](https://vistasocial.com/)
 
-## What does X do to the bill?
+## How much does it cost to add X to Vista Social?
 
 Most networks are part of the plan, and X is sold separately. It adds $29 a month for each X profile you connect, and we saw the same figure beside every plan. Nothing else on the page changes your total as quickly.
 
@@ -59,7 +59,7 @@ note: Plans at the yearly rate, plus $29 a month for each X profile. Read on Dec
 
 In the last example, more than half of the money goes to six X profiles. That's $2,088 over a year. If X brings your clients real conversations, it may be worth every dollar. If it's there out of habit, this is the first place to look for savings.
 
-## Which limit will you reach first?
+## What are the profile and user limits on Vista Social?
 
 Most small teams have plenty of room for profiles and hardly any for people. Here's a quick way to find your plan.
 
@@ -74,7 +74,7 @@ Most small teams have plenty of room for profiles and hardly any for people. Her
 
 Vista Social says you can add profiles and people as you grow, but its pricing page doesn't show what they cost. That's worth an email. One extra seat on Professional might be a lot cheaper than doubling your bill to reach Advanced.
 
-## Three examples to compare with yours
+## What are examples of Vista Social costs for different teams?
 
 The businesses are imaginary, and the prices use the yearly rate.
 
@@ -84,7 +84,7 @@ The businesses are imaginary, and the prices use the yearly rate.
 
 **An agency with 25 profiles.** Three people look after six clients, and each client has an X account. Advanced plus six X profiles comes to **$334 a month**. If a fourth person joins and they move to Scale, it's **$534**.
 
-## Other add-ons to know about
+## How much do Vista Social add-ons cost?
 
 - **More listening keywords:** from $75 a month. Listening means finding posts that mention a word or a brand name, even if nobody tagged you.
 - **Extra AI credits:** $10 a month for 1,000.
@@ -93,23 +93,37 @@ The businesses are imaginary, and the prices use the yearly rate.
 
 Most small teams can ignore all four in the first year. It's still good to know they're there, in case a demo makes one of them look included.
 
-## Ways to lower the cost
+## How to pay less for Vista Social
 
-1. **Post to X by hand for the quieter accounts.** Someone who posts there twice a week can do it from their phone in a minute or two, and each profile you leave out saves $348 a year.
-2. **Match people to seats with care.** A person who only reads reports doesn't need a login. Sending them a report each month keeps you under the limit.
-3. **Think about how you approve.** Moving to Advanced for approvals alone costs $80 more a month. If you publish a few posts a week, a quick message might do the same job.
-4. **Go yearly after the trial.** It saves about 20%, or $238 a year on Professional.
-5. **Run the busy parts of your week during the trial.** You have 14 days, so try answering reviews and messages as well as scheduling. Those tools are a big share of what you'd be paying for.
+### 1. Post to X by hand for the quieter accounts
+
+Someone who posts there twice a week can do it from their phone in a minute or two, and each profile you leave out saves $348 a year.
+
+### 2. Give seats only to people who need them
+
+A person who only reads reports doesn't need a login. Sending them a report each month keeps you under the limit.
+
+### 3. Check whether you need built-in approvals
+
+Moving to Advanced for approvals alone costs $80 more a month. If you publish a few posts a week, a quick message might do the same job.
+
+### 4. Go yearly after the trial
+
+It saves about 20%, or $238 a year on Professional.
+
+### 5. Test your busiest tasks during the trial
+
+You have 14 days, so try answering reviews and messages as well as scheduling. Those tools are a big share of what you'd be paying for.
 
 A charity should ask about special pricing. The question appears in Vista Social's help section on the pricing page, although we couldn't read the reply.
 
-## When is it a good buy?
+## Is Vista Social worth it?
 
 Vista Social gives small businesses things that other tools hold back. On Professional you can answer comments and messages, reply to reviews and follow mentions of your brand. At Sprout Social, an inbox starts on a plan that costs $199 for each person.
 
 So it suits a restaurant, a clinic or any local business whose reviews matter as much as its posts. It's a harder choice if you only schedule. You might be happier with [Metricool's price per brand](/blog/metricool-pricing) or with [Loomly, where approvals come on the first plan](/blog/loomly-pricing).
 
-## What would Claritia cost for the same teams?
+## How much does Claritia cost compared with Vista Social?
 
 [Claritia](/) treats X as one of its four standard networks, so there's nothing to add for it. People are unlimited. All prices below are yearly rates, and Vista Social includes the X profiles from the examples.
 
@@ -129,7 +143,7 @@ What you get is different as well. Claritia adds email, forms and campaigns, and
 
 You can read more about [posting and replies in Claritia](/platform/social) if your networks match.
 
-## Questions
+## FAQs about Vista Social pricing
 
 ### Is there a free version of Vista Social?
 
@@ -143,7 +157,7 @@ The page lists X as an add-on without explaining it. What matters for your budge
 
 Two on Professional, three on Advanced and four on Scale. You can add more, and their sales team can tell you the price.
 
-### Which plan has approvals?
+### Which Vista Social plan has approvals?
 
 Advanced is the first plan that lists approval steps. It's $199 a month, or $160 billed yearly.
 
@@ -151,11 +165,11 @@ Advanced is the first plan that lists approval steps. It's $199 a month, or $160
 
 For most small teams, yes. Two people with ten accounts would pay $80 a month here before X. On [Hootsuite's Standard plan](/blog/hootsuite-pricing) they'd pay $198. Both are yearly rates.
 
-### Does it cover reviews?
+### Does Vista Social include review management?
 
 Yes, on every plan. Listening and an inbox are there from Professional too.
 
-## Get started
+## How do you get started with Claritia?
 
 Count your X profiles before anything else and multiply by $29. Add that to the plan that fits your people, and you'll have your true price. Then decide which of those X profiles you'd really miss.
 

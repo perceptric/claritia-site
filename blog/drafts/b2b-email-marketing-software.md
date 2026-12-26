@@ -12,7 +12,7 @@ Selling to businesses is a different kind of email job. Your whole list might be
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to plan a quarter of emails and LinkedIn posts around one customer problem.
 
-## Main points
+## Key takeaways
 
 - Small lists make most B2B tools cheap. At 1,000 contacts, five of these eight cost less than $65 a month.
 - The CRM link is where the money goes. A two-way HubSpot sync comes with [Claritia](/solutions/b2b-services) Growth at $49. For Salesforce it's on Scale only, at $399.
@@ -20,7 +20,7 @@ Selling to businesses is a different kind of email job. Your whole list might be
 - Userlist is the one to see if you sell software, since it can treat a whole company as one customer.
 - Write for the person who has to convince their boss. An email they can forward does more than one they enjoy alone.
 
-## What makes B2B email different?
+## How is B2B email marketing different from B2C?
 
 | | Selling to shoppers | Selling to businesses |
 |---|---|---|
@@ -32,7 +32,7 @@ Selling to businesses is a different kind of email job. Your whole list might be
 
 That last row explains why the CRM comes up so much in this guide. If a buyer has read three emails about winter breakdowns, the person calling them on Thursday would love to know.
 
-## Start from your CRM
+## Which B2B email marketing software works with your CRM?
 
 | Your sales team uses | Look at | What you'd get |
 |---|---|---|
@@ -43,7 +43,7 @@ That last row explains why the CRM comes up so much in this guide. If a buyer ha
 | Your own software | Userlist | Emails based on what each customer company does |
 | Webinars, mostly | GetResponse | Sign-up page, webinar and follow-up in one account |
 
-## What a small B2B team would pay
+## How much does B2B email marketing software cost?
 
 Our example firm looks after boilers in schools and office buildings. It has 900 contacts and a contract that usually comes up for renewal once a year. Three of the team need to log in. We've priced 1,000 contacts, or the nearest size we could read.
 
@@ -62,9 +62,9 @@ Prices are from December 22, 2026, billed monthly unless marked, and tax is extr
 
 If the firm used Salesforce, Claritia would cost $399, since that sync needs Scale. For 900 contacts that's a lot, and we'd point you to one of the other two first.
 
-## The eight tools
+## What are the 8 best B2B email marketing tools?
 
-### 1. HubSpot: sales and marketing on one screen
+### 1. HubSpot
 
 A caretaker at a school fills in a form, and [HubSpot](https://www.hubspot.com/) puts that on the same page as the site visit and last year's quote. Nobody has to ask marketing for a report. For a long sale with several people in it, that shared memory is worth a lot.
 
@@ -72,7 +72,7 @@ A caretaker at a school fills in a form, and [HubSpot](https://www.hubspot.com/)
 
 **The catch:** Starter keeps automation very short. Scoring leads and building longer workflows takes Professional. That's $890 a month for at least a year, and a $3,000 setup fee on top.
 
-### 2. Claritia: for a small team that has to fill nine months
+### 2. Claritia
 
 Coming up with ideas is the hard part of a slow sale. Tell [Claritia](/) "help school site managers get through winter without a breakdown," and it'll suggest a run of emails, LinkedIn posts and a checklist page to go with them. Your salespeople can check the facts at no extra cost, because logins are free.
 
@@ -84,7 +84,7 @@ With HubSpot connected, a phone number changed by sales is changed in Claritia t
 
 **The catch:** there's no lead scoring and no CRM of its own. Salesforce users need the $399 plan for the sync.
 
-### 3. ActiveCampaign: for Salesforce teams that love automation
+### 3. ActiveCampaign
 
 Enterprise is the plan where [ActiveCampaign](https://www.activecampaign.com/) lists its Salesforce connection. It also comes with five users and content that changes for each reader, so a finance director and a site manager can get different paragraphs in the same email.
 
@@ -92,7 +92,7 @@ Enterprise is the plan where [ActiveCampaign](https://www.activecampaign.com/) l
 
 **The catch:** it's sold by the year, and at 5,000 contacts Enterprise reaches $375 a month. Make sure you'd use the clever parts.
 
-### 4. Campaign Monitor: for tidy updates that everyone signs off
+### 4. Campaign Monitor
 
 Some B2B firms want one handsome email a month, checked by six people. [Campaign Monitor](https://www.campaignmonitor.com/) names Salesforce among its 250 or so integrations and never charges for users, so engineers and directors can all have a look before it goes.
 
@@ -100,7 +100,7 @@ Some B2B firms want one handsome email a month, checked by six people. [Campaign
 
 **The catch:** its page doesn't say what the Salesforce link does. Ask whether opens and clicks go back to the lead, because that's the bit your sales team will care about.
 
-### 5. Zoho Campaigns: a lot of B2B features for $12
+### 5. Zoho Campaigns
 
 For the price of a sandwich and a coffee, [Zoho Campaigns](https://www.zoho.com/campaigns/) Professional gives you contact scoring, sections that change by reader, and room for 20 people. If you already run on Zoho CRM, staying in the family makes sense.
 
@@ -108,7 +108,7 @@ For the price of a sandwich and a coffee, [Zoho Campaigns](https://www.zoho.com/
 
 **The catch:** the best parts are on Professional, so skip Standard if scoring is what brought you here.
 
-### 6. Brevo: when there's no CRM and no budget
+### 6. Brevo
 
 [Brevo](https://www.brevo.com/) has a small sales tool with one free seat, so the owner of a young firm can keep deals and newsletters together. You pay by the email. With 900 people and two emails a month, you'd use 1,800 of the 5,000 included.
 
@@ -116,7 +116,7 @@ For the price of a sandwich and a coffee, [Zoho Campaigns](https://www.zoho.com/
 
 **The catch:** scoring only arrives with Professional, at $499 a month, which is meant for much bigger senders.
 
-### 7. Userlist: when your customers are companies using your software
+### 7. Userlist
 
 In [Userlist](https://userlist.com/) people belong to a company, as they do in real life. That means a set of emails can start for a whole account, such as every company whose trial ends next week. New customers also get an hour of planning help.
 
@@ -124,7 +124,7 @@ In [Userlist](https://userlist.com/) people belong to a company, as they do in r
 
 **The catch:** the starting price covers 10,000 users, so a firm with 900 contacts pays for a lot of empty seats. The trial asks for a card.
 
-### 8. GetResponse: when a webinar opens the door
+### 8. GetResponse
 
 If your buyers will give you 40 minutes on a Wednesday, [GetResponse](https://www.getresponse.com/) can hold the event and the emails around it. A short talk such as "What the inspector checks first" can bring in people who'd never answer a sales call.
 
@@ -134,7 +134,7 @@ If your buyers will give you 40 minutes on a Wednesday, [GetResponse](https://ww
 
 If you already pay for Pipedrive, Freshsales or Salesforce, ask your account manager whether your plan includes marketing email. We couldn't read their price pages, so we can't tell you.
 
-## Nine months of email for one slow decision
+## What is an example of a B2B email marketing plan?
 
 Here's how the boiler firm might use whichever tool it picks. Contracts usually renew in September, so the plan starts in January and gives each kind of reader something useful.
 
@@ -154,7 +154,7 @@ April is the month to look after. Each reply gives you a date, and a date is wha
 
 At 900 people, the whole plan is about 8,100 emails in nine months. Any tool in this guide can carry that.
 
-### The email they can forward
+### What is an example of a B2B marketing email?
 
 June's message is for a site manager who agrees with you and has to persuade somebody else. So write the part they'd otherwise have to write:
 
@@ -174,7 +174,7 @@ June's message is for a site manager who agrees with you and has to persuade som
 
 Being useful even about a rival's quote is a slow way to sell. In a business where people remember you for ten years, it tends to pay.
 
-## Tell sales what they need, and little more
+## Which B2B email leads should you send to sales?
 
 Salespeople stop looking at alerts when there are too many. Agree on two or three signs that deserve a call, and leave the rest in the reports.
 
@@ -186,17 +186,17 @@ An open isn't on the list. Some email apps load pictures by themselves, which co
 
 If you'd like posts to back all this up, a simple [LinkedIn posting plan](/blog/linkedin-post-scheduler) gives buyers a second place to see your name between emails.
 
-## How we chose
+## What should you look for in B2B email marketing software?
 
 We picked tools that fit a list under a few thousand and a small team, then grouped them by the CRM they go with. The facts come from public pages, and we haven't used all eight on a live B2B list. Bigger platforms such as Marketo are missing because they're made for bigger teams.
 
-## Questions
+## FAQs about B2B email marketing software
 
 ### What is B2B email marketing software?
 
 It's an email tool that works well for companies selling to other companies. Good ones share information with your CRM, handle a long wait between first contact and sale, and let you write to different roles.
 
-### What's the best email tool for B2B if we use Salesforce?
+### What is the best B2B email marketing software for Salesforce?
 
 Try Campaign Monitor for simple updates and ActiveCampaign Enterprise for automation. Claritia's sync covers leads, contacts and accounts, but only on Scale. There's more in our guide to [email marketing for Salesforce](/blog/email-marketing-for-salesforce).
 
@@ -208,11 +208,11 @@ Once or twice a month is plenty for most. Buyers in the middle of a decision may
 
 It can be, if sales and marketing will both use it every day. If you only want better emails, a separate tool beside HubSpot's CRM costs less. We compare the choices in our list of [HubSpot alternatives](/blog/best-hubspot-alternatives).
 
-### Do I need lead scoring?
+### Do you need lead scoring for B2B email marketing?
 
 Probably not at 900 contacts. You can read the names. Scoring starts to help when more people come in each week than your team can look at.
 
-## Get started
+## How do you get started with Claritia?
 
 Ask your salesperson for the last five deals you won, and how long each one took from first contact. Take the average, and that's how many months your emails need to cover.
 

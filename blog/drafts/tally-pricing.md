@@ -1,5 +1,5 @@
 ---
-title: Tally Pricing 2027: What's Free and What's Paid
+title: Tally Pricing 2027: Free, Pro and Business Plan Costs
 description: Tally is free for unlimited forms. Pro is $29 a month, or $24 billed yearly. See what each plan adds, free workarounds, and the real total at three sizes.
 category: Forms
 kind: price
@@ -15,7 +15,7 @@ You'll often see "$24 a month" quoted by itself. That's the yearly rate, so expe
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** if you like your Tally forms and wish each answer got a proper reply. You can keep the forms and connect them.
 
-## Main points
+## Key takeaways
 
 - Free includes logic, calculations, signatures, Stripe payments, webhooks and a Google Sheets connection.
 - Pro takes Tally's name off your forms. It also adds teammates, your own web address, partial submissions and emails to the people who answer.
@@ -25,7 +25,7 @@ You'll often see "$24 a month" quoted by itself. That's the yearly rate, so expe
 
 Everything below comes from [Tally's pricing page](https://tally.so/pricing), read on December 22, 2026.
 
-## What each Tally plan costs
+## How much does Tally cost?
 
 | Plan | Paid monthly | Paid yearly | A full year, yearly rate |
 |---|---|---|---|
@@ -37,7 +37,7 @@ Tally describes the yearly deal as two months off. On Pro you'd save $60 over tw
 
 There's no charge per person. Pro includes unlimited team members, so a team of ten pays the same $29 as a team of two.
 
-## What's free and what isn't
+## What does the Tally free plan include?
 
 | Feature | Free | Pro | Business |
 |---|---|---|---|
@@ -61,7 +61,7 @@ There's no charge per person. Pro includes unlimited team members, so a team of 
 
 [![Tally's homepage, with its document-style form builder](/assets/blog/tools/tally.webp)](https://tally.so/)
 
-## Before you upgrade, try the free way round
+## When should you upgrade to Tally Pro?
 
 Each reason to buy Pro has a workaround. Some of them are good enough to live with for years, and others will convince you that $29 is money well spent.
 
@@ -76,7 +76,7 @@ Each reason to buy Pro has a workaround. Some of them are good enough to live wi
 
 The last row is the one that moves most businesses, and it's a fair reason. Tally gives a great deal away, so asking for its name on the form in return seems reasonable too.
 
-## Do you need Business?
+## Who needs the Tally Business plan?
 
 Probably not, unless someone has handed you a data policy. The step from Pro is $60 a month on monthly billing, and three things come with it:
 
@@ -86,7 +86,7 @@ Probably not, unless someone has handed you a data policy. The step from Pro is 
 
 If only the email check appeals to you, look at what your email tool does already. Many can ask new subscribers to confirm.
 
-## Your total at three sizes
+## How much do Tally and an email tool cost together?
 
 Tally's own price doesn't move with size, so a table of Tally prices would be the shortest one on this site. What does change is everything around it. If you collect sign-ups and then email those people, you'll have a second bill.
 
@@ -114,7 +114,7 @@ And if you don't send emails at all? Then compare the forms alone, where Tally w
 
 We can't recommend paying us for forms by themselves at those volumes. Tally's fair use policy applies to the bottom row, so tell them about your plans before a very large launch.
 
-## Keep Tally and add the follow-up
+## How to connect Tally to Claritia for follow-up emails
 
 You don't have to choose one or the other. [Claritia connects to Tally](/integrations/tally) from Growth, at $49 a month or $39 billed yearly. Your form stays exactly where it is, and each answer also arrives in Claritia as a contact who can get a series of emails.
 
@@ -132,13 +132,13 @@ From there you might thank a cake customer straight away, ask for a photo of the
 
 It isn't for everyone. There's no free plan after the 30-day trial, and one confirmation email per form is something Tally Pro handles by itself for less.
 
-## Questions
+## FAQs about Tally pricing
 
 ### Is Tally free forever?
 
 Tally says so. The free plan has no end date, and unlimited forms and answers are covered by a fair use policy. The pricing page doesn't put numbers on that policy, so read it if you expect huge volumes.
 
-### Is Tally Pro $24 or $29?
+### How much does Tally Pro cost per month?
 
 Both are right. It's $29 when you pay month by month, and it works out to $24 a month when you pay $288 for the year.
 
@@ -158,7 +158,7 @@ Yes, by some distance. Typeform's lowest paid plan is $39 a month, or $28 billed
 
 It isn't named on the pages we read. You could connect the two through Zapier or Make, which both work on Tally's free plan.
 
-## Get started
+## How do you get started with Claritia?
 
 If you haven't used Tally yet, open it and build the form you need today on the free plan. Leave the upgrade alone until something in the workaround table starts to annoy you. When it does, pay for one month at $29 before you commit to a year.
 

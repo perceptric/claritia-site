@@ -12,7 +12,7 @@ They're grouped by the problem you might be facing, so feel free to jump to your
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to turn one of these ideas into a dated plan with the emails, posts and form already drafted.
 
-## Main points
+## Key takeaways
 
 - Several of these began with one person, one clear idea and very little money.
 - A small, nearly finished goal is easier to get behind than a big one. One charity here beat its target by 40% that way.
@@ -20,7 +20,7 @@ They're grouped by the problem you might be facing, so feel free to jump to your
 - Going viral is partly luck, and it can be hard work. The donut shop at the end of this list ran out of donuts.
 - Always check who did the counting. Many success stories are told by the company that sold the software.
 
-## All 12 at a glance
+## What are 12 examples of marketing campaigns?
 
 | | Campaign | When | The idea | Who reports the result |
 |---|---|---|---|---|
@@ -39,9 +39,9 @@ They're grouped by the problem you might be facing, so feel free to jump to your
 
 We found these on public pages, all opened on December 22, 2026. We aren't suggesting that any of them used Claritia.
 
-## When you're launching something new
+## What are examples of product launch campaigns?
 
-### 1. Buffer sold the idea before writing the code (2010)
+### 1. Buffer landing page campaign (2010)
 
 **What they did.** Joel wanted an easier way to schedule tweets. Before he wrote any code, he set out to learn whether other people wanted it too. The first version arrived seven weeks later with a plain landing page, and it only worked with Twitter. [Buffer's own history](https://buffer.com/library/from-0-to-1000000-users-the-journey-and-statistics-of-buffer) says the first person paid four days after launch, and about 100 signed up in the first few weeks.
 
@@ -49,7 +49,7 @@ We found these on public pages, all opened on December 22, 2026. We aren't sugge
 
 **Copy this week.** Write one page about the thing you're thinking of selling, with a single button such as "Tell me when it's ready." Send it to 20 people who have the problem, then see who clicks.
 
-### 2. Wimp Decaf opened a waiting list first (2024)
+### 2. Wimp Decaf waiting list campaign (2024)
 
 **What they did.** This three-person coffee company put up a light website on July 5 with a sign-up form and nothing for sale. New sign-ups got one welcome email with the opening date and a request to tell a friend. By opening day on August 16 there were 498 people on the list, and [the store took 76 orders that day](https://klaviyo.com/blog/startup-diaries-wimp-decaf) with no paid ads.
 
@@ -59,9 +59,9 @@ We found these on public pages, all opened on December 22, 2026. We aren't sugge
 
 **Copy this week.** Put a waiting-list form on your site for your next product or class, and name a date. If your address might change, settle that first.
 
-## When you need orders or gifts by a certain day
+## What are examples of sales and fundraising campaigns?
 
-### 3. Broadway Books and the burrito (2008)
+### 3. Broadway Books burrito campaign (2008)
 
 **What they did.** Sales at a Portland bookstore dropped so sharply in the 2008 crash that its owner wasn't sure it would last the winter. Her son announced online that he'd buy a burrito for anyone who spent more than $50 there, using the last $1,000 on his credit card. The store went on to have [its best holiday season up to then](https://www.csmonitor.com/Books/chapter-and-verse/2012/0511/An-indie-bookstore-saved-by-a-tweet), by the owner's account.
 
@@ -69,7 +69,7 @@ We found these on public pages, all opened on December 22, 2026. We aren't sugge
 
 **Copy this week.** Think of a small gift you'd enjoy handing over in person, tie it to an order size that still leaves you a profit, and say how many you can afford.
 
-### 4. A humane society asked for the last $10,000 (2024)
+### 4. Vanderburgh Humane Society Giving Tuesday campaign (2024)
 
 **What they did.** The Vanderburgh Humane Society in Indiana had already raised about $90,000 to renovate its adoption kennels. For Giving Tuesday it asked only for the final $10,000. The page held a video, a short message and a donate button. It [raised $14,176](https://www.giveffect.com/nonprofit-resource-center/?p=6648), according to Giveffect, which makes the software they used.
 
@@ -77,7 +77,7 @@ We found these on public pages, all opened on December 22, 2026. We aren't sugge
 
 **Copy this week.** Look for something you've nearly completed, then ask for help with the last part only. "Nine more sign-ups and the evening class goes ahead" is easy to act on.
 
-### 5. A charity got its board to go first (2017)
+### 5. Center for Community Solutions Giving Tuesday campaign (2017)
 
 **What they did.** The Center for Community Solutions in San Diego supports survivors of violence. For Giving Tuesday 2017 it doubled its goal to $10,000. It asked the board to match gifts, tried a small early launch with staff and volunteers, and prepared its emails well ahead. It [raised $26,190 in 24 hours](https://www.causevox.com/blog/giving-tuesday-24-hour-fundraiser-example), as told by CauseVox, whose platform it used.
 
@@ -96,9 +96,9 @@ Center for Community Solutions, 2017: 10000 | 26190
 note: As reported by Giveffect and CauseVox, which sell the software each charity used. The second total includes one gift of $10,000.
 :::
 
-## When you'd like more people to notice you
+## What are examples of brand awareness campaigns?
 
-### 6. The library staff who became comedians (2021 to 2023)
+### 6. Milwaukee Public Library video campaign (2021 to 2023)
 
 **What they did.** With visits way down in the pandemic, two people at the Milwaukee Public Library started making short, funny videos for TikTok and Instagram. They did it beside their full-time jobs, on a minimal budget, and recruited colleagues to act. After two years the accounts had [250,000 followers between them](https://www.wuwm.com/how-the-milwaukee-public-library-became-a-social-media-star-tiktok-instagram), local public radio reported. One clip, starring a staff member's grandmother, had 8.6 million views.
 
@@ -108,7 +108,7 @@ note: As reported by Giveffect and CauseVox, which sell the software each charit
 
 **Copy this week.** Ask everyone you work with for one thing they can do that customers would never guess. Film the best answer on a phone.
 
-### 7. The Wright Museum gave up on flyers (2026)
+### 7. Wright Museum video series campaign (2026)
 
 **What they did.** The creative director at the Charles H. Wright Museum of African American History was, in his words, "tired of flyers." He'd been filming funny clips with colleagues on his own accounts, so he proposed a sitcom-style series for the museum, with events and shop items tucked into the story.
 
@@ -118,7 +118,7 @@ The series has had [millions of views](https://www.aam-us.org/2026/03/30/what-th
 
 **Copy this week.** Open your last video's stats and find where viewers left. Whatever was on screen at that second is what to shorten.
 
-### 8. Visit Oslo undersold its own city (2025 award)
+### 8. Visit Oslo video campaign (2025 award)
 
 **What they did.** Oslo's tourism office made one video in which a resident named Halfdan complains about the place while beautiful streets go by behind him. It's called "Is it even a city?" The team reported [7.2 million views on its own channels](https://www.simpleviewinc.com/blog/stories/post/emea-summit-2025-client-awards-celebrating-digital-campaign-excellence-and-best-social-media-campaign/), more than 20 million on X and a 17% rise in flight searches after launch.
 
@@ -126,7 +126,7 @@ The series has had [millions of views](https://www.aam-us.org/2026/03/30/what-th
 
 **Copy this week.** List three complaints about your business that are secretly compliments. "You can never get a table on Friday" could be your next post.
 
-### 9. Virginia mailed plastic cameras to small towns (2013)
+### 9. Old School Virginia photo campaign (2013)
 
 **What they did.** Many of the state's local tourism partners had less than $10,000 for advertising. The tourism office asked them for photos in place of money. It mailed each one a cheap film camera and asked for seven shots of the coolest things in town.
 
@@ -138,9 +138,9 @@ Those pictures became a campaign called Old School Virginia, where travelers cou
 
 **Copy this week.** Hand a cheap camera to five regulars and ask for their seven favorite things about your place. You'll have a month of posts, with permission built in if you ask for it up front.
 
-## When you want people to come back
+## What are examples of customer retention campaigns?
 
-### 10. Kaylin + Kaylin asked which pickles you like (2025)
+### 10. Kaylin + Kaylin email quiz campaign (2025)
 
 **What they did.** This Los Angeles pickle company moved its email to Mailchimp in early 2025 and added a pop-up with a short quiz. The answers sort people into groups, such as spicy or sweet, so each group gets emails that suit them. Its [open rate went from 20.5% in February to 54.4% in July](https://mailchimp.com/case-studies/kaylin-and-kaylin-pickles-increase-engagement-switch-klaviyo/).
 
@@ -148,7 +148,7 @@ Those pictures became a campaign called Old School Virginia, where travelers cou
 
 **Copy this week.** Add one question to your sign-up form, with two to four answers, and only ask it if you'll really send different emails. Then write one email for one of the groups.
 
-### 11. A small Iowa city kept saying the same thing (2017 to 2025)
+### 11. Manning city branding campaign (2017 to 2025)
 
 **What they did.** Manning has used one theme, "It's Refreshing," since 2017. Around it came a new website in 2020, a newsletter every other month from 2023, short videos and some shared ads with the state tourism office. In 2025 it won a state award for places with marketing budgets under $50,000. The city says [hotel tax income nearly tripled in four years](https://www.kdsnradio.com/news.asp?key=3798).
 
@@ -156,9 +156,9 @@ Those pictures became a campaign called Old School Virginia, where travelers cou
 
 **Copy this week.** Write down the one thing you want people to remember about you, in under six words. Put it in your email footer, your social profiles and on your door, and leave it there for a year.
 
-## When it works better than you'd planned
+## What is an example of a viral marketing campaign?
 
-### 12. Billy's Donuts ran out of donuts (2019)
+### 12. Billy's Donuts Twitter campaign (2019)
 
 **What they did.** Billy By's parents had opened a donut shop in Missouri City, Texas, a few weeks earlier, and business was slow. He had about 20 Twitter followers. He posted some photos to let friends know about it, and strangers passed them on all evening. The next morning there was a line out the door.
 
@@ -170,7 +170,7 @@ The same article follows a grocer in Australia whose honest post also spread. Sh
 
 **Copy this week.** Before you post anything you hope will spread, answer three questions. What would you do with four times the orders tomorrow? Who could you call? Where do people leave an email address if you've sold out?
 
-## What the good ones share
+## What makes a good marketing campaign?
 
 Reading all twelve side by side, a few habits keep turning up.
 
@@ -179,7 +179,7 @@ Reading all twelve side by side, a few habits keep turning up.
 - **Real people in front.** A grandmother, an accountant and a man called Halfdan did more than stock photos would.
 - **Something ready afterward.** The waiting list got an opening-day email. The kennel donors got photos. That's how one good day turns into a second one.
 
-## A one-week campaign calendar to copy
+## What is an example of a one-week marketing campaign calendar?
 
 Here's how you might combine five of these ideas. It's a made-up example: a climbing gym with 900 people on its email list and 20 places to fill at a beginners' night. Eleven are already taken, so the campaign only asks for the last nine.
 
@@ -194,7 +194,7 @@ Here's how you might combine five of these ideas. It's a made-up example: a clim
 
 The night itself is the following Thursday. Update the number of places as they go, and if it fills up early, change the page to a waiting list for the next date, so late arrivals still have something to do.
 
-## Building yours in Claritia
+## How to create a marketing campaign in Claritia
 
 You can give [Claritia](/platform/campaigns) a line like "Fill the last nine places at our beginners' night next Thursday." It suggests the pieces and the days, drafts the emails, posts and sign-up form in your own voice, and puts them on one calendar. You edit whatever you like. An owner has to approve before anything goes out.
 
@@ -206,7 +206,7 @@ It posts to LinkedIn, Instagram, X and Facebook. If TikTok is where your library
 
 If you'd like a calmer pace, our [newsletter ideas](/blog/newsletter-ideas) can fill the weeks between campaigns, and the [small business guide to social media](/blog/social-media-marketing-for-small-business) covers where to post first.
 
-## Questions
+## FAQs about marketing campaigns
 
 ### What is a marketing campaign?
 
@@ -216,19 +216,19 @@ It's a set of pieces, such as emails, posts and a page, that work toward one goa
 
 It can cost very little. In these examples, one person paid for burritos and another posted photos for free. Time is usually the larger cost, so count the hours before you count the ads.
 
-### What's an example of a drip campaign?
+### What is an example of a drip campaign?
 
 A drip campaign is a short series of emails sent over days or weeks. Wimp's welcome email was a simple start, with a single message for each new sign-up. A longer version might add a tip on day three and an invitation on day seven. Our [welcome email examples](/blog/welcome-email) show a full series.
 
-### How long should a campaign run?
+### How long should a marketing campaign run?
 
 One to three weeks suits most small teams. A single day can work when there's a natural date, like Giving Tuesday, as long as the preparation starts weeks earlier.
 
-### How do I know if my campaign worked?
+### How do I know if my marketing campaign worked?
 
 Pick one number before you start, such as places filled or orders placed, and write down where it stands today. Views and likes are nice to see, but they're hard to compare with rent.
 
-## Get started
+## How do you get started with Claritia?
 
 Choose the example closest to your own problem and do only its "Copy this week" step. It's a small enough job to finish by Friday, and you'll learn whether your customers enjoy it before you plan anything larger.
 

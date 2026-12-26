@@ -1,5 +1,5 @@
 ---
-title: Mailchimp Pricing 2027: Every Plan and Hidden Cost
+title: Mailchimp Pricing 2027: Plans, Limits and Hidden Costs
 description: Mailchimp costs $13 to $385 a month on Essentials, by contacts. See every price, why unsubscribed people count, and a 15-minute cleanup that cuts the bill.
 category: Email
 kind: price
@@ -15,7 +15,7 @@ Those are the prices on the page. The number on your card can be higher, for two
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to send campaigns without counting contacts at all.
 
-## Main points
+## Key takeaways
 
 - [Mailchimp](https://mailchimp.com/pricing/marketing/) has a free plan for 250 contacts and 500 emails a month, then Essentials, Standard and Premium.
 - You're billed for contacts stored, including unsubscribed and non-subscribed ones. Archived contacts don't count.
@@ -23,7 +23,7 @@ Those are the prices on the page. The number on your card can be higher, for two
 - The bill follows your highest contact count of the month, so cleaning up late in the month won't help until the next one.
 - Archiving people you can't email anyway is the quickest saving, and it often drops you a whole price level.
 
-## Mailchimp prices for every list size
+## How much does Mailchimp cost?
 
 We read these on Mailchimp's site on December 22, 2026. They're monthly prices in US dollars, before tax and without any promotion.
 
@@ -49,7 +49,7 @@ If you see a first-year discount for 10,000 contacts or more, ask what the price
 
 [![Mailchimp's homepage](/assets/blog/tools/mailchimp.webp)](https://mailchimp.com/)
 
-## Who counts as a contact?
+## What counts as a contact in Mailchimp?
 
 It's easy to assume you only pay for people who get your emails. Mailchimp's [help page](https://mailchimp.com/help/about-mailchimp-pricing-plans/) shows that the count is wider than that:
 
@@ -64,7 +64,7 @@ It's easy to assume you only pay for people who get your emails. Mailchimp's [he
 
 It can feel odd to pay for someone who asked you to stop writing. The fix is to archive them, which takes them off your count without deleting them.
 
-### What it looks like on a bill
+### What is an example of a Mailchimp bill?
 
 Imagine a garden center on the Essentials plan. Its Mailchimp account holds:
 
@@ -74,7 +74,7 @@ Imagine a garden center on the Essentials plan. Its Mailchimp account holds:
 
 That's 5,350 contacts, so it needs the 10,000 size at **$110 a month**. If the owner archives the 800 and the 250, the count falls to 4,300 and the 5,000 size covers it at **$75**. Nobody on the newsletter notices a thing, and the garden center keeps $420 a year.
 
-## What happens when you go over your limit?
+## What happens when you go over your Mailchimp contact limit?
 
 On a paid plan, Mailchimp [doesn't stop your emails](https://mailchimp.com/help/about-additional-charges/). It charges you for an extra set of contacts, called an add-on block, and for more than one if you need it. Each block brings some extra sends too. Mailchimp's example is a block of 1,000 contacts on Standard, which comes with 12,000 sends.
 
@@ -82,13 +82,13 @@ The price of a block depends on your plan and size, and it isn't on the public p
 
 The free plan works differently. Pass 250 contacts and sending goes on hold until you trim the list or upgrade.
 
-### The month's peak sets the price
+### How does Mailchimp charge for contacts added during the month?
 
 Say you import 2,000 names from a trade show on the 3rd, then delete half of them on the 20th. Your bill still reflects the higher number. Mailchimp's advice is to keep the lower count for a full billing cycle, and then the extra charge goes away.
 
 So if you have a list to import, clean it in a spreadsheet first. Take out duplicates, old addresses and anyone who didn't agree to hear from you. The names you leave out never touch your bill.
 
-## Which emails use up your sends?
+## Which emails count toward your Mailchimp send limit?
 
 Each plan gives you a monthly number of emails, based on your contact limit: 10 per contact on Essentials, 12 on Standard and 15 on Premium. At the 5,000 size, that's 50,000 emails on Essentials.
 
@@ -106,31 +106,45 @@ Most small teams never get close with newsletters alone. Test emails count, thou
 
 A handy way to decide between the middle two is to sketch your welcome series on paper. If it needs more than four steps, plan on Standard.
 
-## A 15-minute cleanup to lower your bill
+## How to lower your Mailchimp bill
 
 Set a timer and work down this list once every few months. It's best done a day or two before a new billing cycle starts.
 
-1. **Archive everyone who has unsubscribed.** They can't get your newsletter either way, so nothing changes except your count.
-2. **Look at your non-subscribed contacts.** If they came from your store and you never write to them, archive those as well.
-3. **Find people in two audiences.** Mailchimp adds up contacts across all your audiences, so someone who's in both can be counted twice. One audience with tags usually works better.
-4. **Make a group of people who haven't opened or clicked in a year.** Send them one friendly note asking if they'd like to stay, and archive the ones who don't answer.
-5. **Lower your contact limit to match.** Check the setting afterward, so you're paying for the size you now have.
+### 1. Archive everyone who has unsubscribed
+
+They can't get your newsletter either way, so nothing changes except your count.
+
+### 2. Look at your non-subscribed contacts
+
+If they came from your store and you never write to them, archive those as well.
+
+### 3. Find people in two audiences
+
+Mailchimp adds up contacts across all your audiences, so someone who's in both can be counted twice. One audience with tags usually works better.
+
+### 4. Group people who haven't opened in a year
+
+Send them one friendly note asking if they'd like to stay, and archive the ones who don't answer.
+
+### 5. Lower your contact limit to match
+
+Check the setting afterward, so you're paying for the size you now have.
 
 Two more savings are worth asking about. Verified [nonprofits get 15% off](https://mailchimp.com/help/about-nonprofit-discount/), and you need to request it before you buy because it can't be applied to past payments. And if you only send a few times a year, pay-as-you-go credits come with the same features as Essentials.
 
-## What else can add to the cost?
+## What are the hidden costs of Mailchimp?
 
 - **Texts.** SMS is an add-on for paid plans in some countries. Credits arrive each month, and the ones you don't use expire.
 - **App emails.** If a developer wants to send password resets and order alerts through Mailchimp Transactional, that's another add-on, for Standard and Premium.
 - **The other tools around it.** Think about what you pay for scheduling social posts, forms and design. The email bill is only one line of what your marketing costs.
 
-## Is Mailchimp worth the price?
+## Is Mailchimp worth it?
 
 For a list under about 2,000 people, it often is. It connects to more than 300 other tools, and the paid plans come with email and chat help at any hour. If your team is comfortable there, that has real value.
 
 It gets harder to justify as your list grows faster than your sending. If you have 20,000 contacts and write to them twice a month, Standard costs $285 and you'd be using a sixth of the emails you pay for.
 
-## What does the same list cost in Claritia?
+## Is Claritia cheaper than Mailchimp?
 
 [Claritia](/compare/mailchimp) counts emails. Unsubscribed people, old customers and trade show leads can all sit in your account without changing the price.
 
@@ -157,13 +171,13 @@ For the garden center, 4,300 readers and a weekly email come to 17,200 sends, or
 
 **Stay with Mailchimp if** you depend on one of its many integrations, you want texts in the same account, or the free plan still fits. Claritia has a 30-day trial and no free plan after it.
 
-## Questions
+## FAQs about Mailchimp pricing
 
 ### How much does Mailchimp cost for 1,000 contacts?
 
 You'd be in the band for up to 1,500, so $26.50 a month on Essentials or $45 on Standard.
 
-### Is Mailchimp still free?
+### Is Mailchimp free?
 
 Yes, for up to 250 contacts and 500 emails a month, with a limit of 250 emails a day. Essentials and Standard have a 14-day trial too, and you'll need to enter payment details to start it.
 
@@ -171,7 +185,7 @@ Yes, for up to 250 contacts and 500 emails a month, with a limit of 250 emails a
 
 It does, until you archive them. Archived contacts stay in your account and don't count toward the price.
 
-### Can I pay for Mailchimp yearly?
+### Can you pay for Mailchimp yearly?
 
 The page mentions annual plans for Premium, and for Standard with 10,000 contacts or more. You'd talk to Mailchimp's sales team to get a price.
 
@@ -179,11 +193,11 @@ The page mentions annual plans for Premium, and for Standard with 10,000 contact
 
 Usually because your contact count crossed your limit at some point in the month, even briefly. Look for "additional charges" on the invoice, then compare your highest count with your plan's size.
 
-### What's a cheaper alternative to Mailchimp?
+### What is a cheaper alternative to Mailchimp?
 
 It depends on what drives your cost. MailerLite doesn't count unsubscribed people and is $49 at 5,000 subscribers, which we cover in [MailerLite vs Mailchimp](/blog/mailerlite-vs-mailchimp). If you have a big list and write rarely, paying by the email with [Brevo](/blog/brevo-pricing) may suit you better.
 
-## Get started
+## How do you get started with Claritia?
 
 Open your audience in Mailchimp and look at how many contacts are unsubscribed or non-subscribed. If leaving them out would put you in a smaller size in the first table, you've found your saving, and it only takes a few minutes to claim.
 

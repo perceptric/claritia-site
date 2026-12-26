@@ -1,5 +1,5 @@
 ---
-title: Resend Pricing 2027: Plans, Limits and Overage Explained
+title: Resend Pricing 2027: Plans, Limits and Costs
 description: What Resend costs in 2027 for app emails and newsletters, how its two plans add up, what happens at each limit, and which plan fits how much you send.
 category: Email API
 kind: price
@@ -15,7 +15,7 @@ Here you'll find both price lists, what happens when you reach a limit, and a fe
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to send receipts, newsletters and social posts from one plan.
 
-## Main points
+## Key takeaways
 
 - [Resend](https://resend.com/pricing) has two separate plans: Transactional (emails your app sends) and Marketing (newsletters and announcements).
 - Transactional is priced by email: free for 3,000 a month, $20 for 50,000, $35 for 100,000.
@@ -29,7 +29,7 @@ Prices were read on Resend's own site on December 22, 2026, in US dollars.
 
 A **transactional** email is one your app sends because someone did something: a receipt, a sign-in code, a password reset. A **marketing** email goes to a list, like a monthly update. Resend prices them in different ways.
 
-### Transactional plans
+### 1. Transactional plans
 
 | Plan | Emails a month | Price | Extra emails | Domains |
 |---|---|---|---|---|
@@ -43,7 +43,7 @@ A **transactional** email is one your app sends because someone did something: a
 
 Notice that 100,000 emails costs $35 on Pro and $90 on Scale. The emails are the same. Scale adds room for 1,000 domains, a Slack channel with Resend's team, and the option to add your own IP address. If you don't need those, Pro is the better deal.
 
-### Marketing plans
+### 2. Marketing plans
 
 | Contacts | Price a month | Sends |
 |---|---|---|
@@ -58,7 +58,7 @@ Newsletters sent this way don't use up your transactional emails, so a big annou
 
 [![Resend's homepage, an email service for developers](/assets/blog/tools/resend.webp)](https://resend.com/)
 
-## What will you pay? Three examples
+## What are examples of Resend monthly costs?
 
 Prices make more sense with a real case beside them.
 
@@ -80,7 +80,7 @@ unit: $
 note: Marketing plans only, read on resend.com on December 22, 2026. App emails are billed on a separate plan.
 :::
 
-## What happens when you hit a limit?
+## What happens when you reach a Resend limit?
 
 This part is worth reading slowly, because a missed limit can mean a customer never gets their sign-in code. Resend explains its rules in its [help pages](https://resend.com/docs/knowledge-base/account-quotas-and-limits), and these are the ones that catch people out.
 
@@ -93,7 +93,7 @@ This part is worth reading slowly, because a missed limit can mean a customer ne
 
 A good first step after you upgrade is to turn on pay-as-you-go, then set an alert in your own app for failed sends. That way a busy day costs you a few dollars and nobody is locked out.
 
-## Costs that are easy to miss
+## What are the hidden costs of Resend?
 
 - **More domains:** $20 a month for 100 more. This matters if each of your customers sends from their own domain.
 - **Your own IP address:** $30 a month, and only on Scale. Most senders do fine without one.
@@ -111,7 +111,7 @@ It's a harder fit when a marketer runs the emails. Resend is built around sendin
 
 If you only need an API at very high volume, [Amazon SES](https://aws.amazon.com/ses/) is worth pricing too. It takes more setup and gives you fewer screens to work with, so weigh the savings against your team's time.
 
-## How Claritia compares
+## How do Resend and Claritia compare?
 
 [Claritia](/) is a marketing platform that also sends app emails. One plan covers both kinds, and there's no charge per contact.
 
@@ -130,13 +130,13 @@ Claritia here is Growth at $49 a month with 10,000 emails, plus extra packs. As 
 
 So if you're a developer who only needs to send, pick Resend with confidence. If your marketer and your app share the same brand and the same customers, one home for both can save you a second tool. You can see how it works on our [email page](/platform/email).
 
-## Questions
+## FAQs about Resend pricing
 
-### Is Resend free?
+### Does Resend have a free plan?
 
 Yes. You get 3,000 app emails a month (100 a day), plus newsletters to up to 1,000 contacts. There's no time limit on the free plan.
 
-### How much does 100,000 emails cost on Resend?
+### How much do 100,000 emails cost on Resend?
 
 $35 a month on Pro, or $90 on Scale. Both are for app emails. Newsletters are priced by how many contacts you keep.
 
@@ -156,7 +156,7 @@ Yes. They're called Broadcasts, and they can be written in Resend's own editor. 
 
 They're almost the same at 50,000 emails: $20 on Resend and $19.95 on SendGrid. The bigger gap is the free plan, since SendGrid's is a 60-day trial.
 
-## Get started
+## How do you get started with Claritia?
 
 Look up two numbers before you choose: how many app emails you sent last month, and how many people get your newsletter. Match them to the tables above and you'll have your real price in a minute or two.
 

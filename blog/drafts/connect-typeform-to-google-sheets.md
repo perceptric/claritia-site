@@ -12,7 +12,7 @@ The setup is the easy bit. Trouble tends to arrive three weeks later, when someo
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to collect answers and email each person back from the same place.
 
-## Main points
+## Key takeaways
 
 - Typeform's pricing page lists Google Sheets among its apps, and says the free plan includes integrations.
 - Every submitted response counts toward your monthly limit, and that includes your own tests on a published form.
@@ -20,7 +20,7 @@ The setup is the easy bit. Trouble tends to arrive three weeks later, when someo
 - Before you edit a live form, try the same change on a copy. It takes five minutes, and we've written out the test below.
 - If rows stop appearing, check your response limit first.
 
-## Before you connect
+## What do you need to connect Typeform to Google Sheets?
 
 You'll need three things: a published typeform, a Google account that can create spreadsheets, and a quick look at how many responses you have left this month.
 
@@ -35,7 +35,7 @@ These come from [Typeform's pricing page](https://www.typeform.com/pricing), rea
 
 It also helps to choose the right Google account now. If the sheet belongs to a colleague's personal account and they leave, the answers go with them. A shared work account is a safer home.
 
-## Connect Typeform to Google Sheets
+## How to connect Typeform to Google Sheets
 
 Typeform's help site didn't let us in when we wrote this, so we'll give you the order of the steps and leave out the exact button names. They may differ a little from what you see. If you get stuck, search for "Google Sheets" in [Typeform's help center](https://help.typeform.com/hc/en-us).
 
@@ -48,7 +48,7 @@ Typeform's help site didn't let us in when we wrote this, so we'll give you the 
 
 Do this for each form you want to connect. It's worth naming the spreadsheet after the form as well, because "Untitled 4" is no help in October.
 
-## What should appear in the sheet
+## How do Typeform responses appear in Google Sheets?
 
 Expect one row for each person and one column for each question, with the date they answered. Your test row tells you the rest, so go through it slowly:
 
@@ -60,7 +60,7 @@ Expect one row for each person and one column for each question, with the date t
 
 Write down anything odd. Five minutes here saves a lot of guessing when there are 300 rows.
 
-## What happens when you edit a question?
+## What happens in Google Sheets when you edit a Typeform question?
 
 It depends on the kind of edit, and this is where we have to be honest: we couldn't confirm Typeform's exact behavior from its own pages. Here's a safe way to find out for your form.
 
@@ -77,7 +77,7 @@ That's five answers in total. On the free plan it's half your month, so you may 
 
 Until you've run it, a good rule is to treat live questions gently. Fixing a typo is usually fine. If the meaning changes, say from "How many people?" to "How many adults?", add a new question and retire the old one. The numbers wouldn't be comparable anyway.
 
-## Build a sheet that survives changes
+## How to set up a Google Sheet for Typeform responses
 
 Let's say you teach bike repair and take class sign-ups through a typeform. Set up three tabs.
 
@@ -103,14 +103,14 @@ Swap **Email**, **Class** and **Date** for the headings in your own sheet, copie
 
 **Tab 3, Follow-up.** Make four columns: email, who's replying, status and next step. Paste in each new email address as you deal with it. Because this tab doesn't move, your notes stay with the right person.
 
-### A Monday routine that takes ten minutes
+### How to check Typeform responses in Google Sheets every week
 
 1. Open Summary and look at last week's count.
 2. Copy any new email addresses into Follow-up.
 3. Put a name next to each one.
 4. Mark anyone who's waited more than two working days, and write to them first.
 
-## If rows stop arriving
+## Why are Typeform responses not showing in Google Sheets?
 
 Check these in order. The first one is easy to forget.
 
@@ -123,13 +123,13 @@ Your answers should still be safe in the meantime, because Typeform keeps respon
 
 [![Typeform's home page with its AI form builder](/assets/blog/tools/typeform.webp)](https://www.typeform.com/)
 
-## Do you need a live connection at all?
+## Can you move Typeform responses to Google Sheets without an integration?
 
 Maybe you don't. If you look at your answers once a month, download the responses and open the file in Google Sheets. There's nothing to keep connected, and nothing to break.
 
 A live connection earns its place when several people work from the sheet, or when a late reply costs you something. If someone signs up for Saturday's class on Friday night, you'll want to see it before Monday.
 
-## When a sheet isn't quite enough
+## How does Claritia work with Typeform and Google Sheets?
 
 A spreadsheet is great at remembering things. It won't write to anyone, though, and that's why the Monday routine above needs a person.
 
@@ -143,7 +143,7 @@ If you build the form in Claritia too, we can answer the editing question for ce
 
 Growth costs $49 month to month, or $39 on yearly billing, for up to 2,000 form answers and 10,000 emails. If you only need rows in a sheet, Typeform's own connection will do that without another subscription. Have a look at the [Google Sheets](/integrations/google-sheets) and [Typeform](/integrations/typeform) pages to see both setups.
 
-## Questions
+## FAQs about connecting Typeform to Google Sheets
 
 ### Is the Typeform Google Sheets integration free?
 
@@ -157,19 +157,19 @@ You can always download them and import the file. We couldn't confirm that conne
 
 A simpler way is to send answers to one sheet and let the second read from it. In Google Sheets, the `IMPORTRANGE` function copies a range from another file and keeps it up to date.
 
-### Do test answers count toward my limit?
+### Do Typeform test answers count toward the response limit?
 
 Yes, if you send them through the published form. Typeform says that testing in the preview doesn't count, and neither do its AI-generated test responses.
 
-### Can Google Sheets email people when they fill in my form?
+### Can Google Sheets send an email when someone fills in a form?
 
 Not without help. You'd need a script, an add-on or a tool that sends email. Our guide to [form builders for Google Sheets](/blog/google-sheets-form-builder) lists several that do both.
 
-### Is a CRM better than a spreadsheet?
+### Is a CRM better than Google Sheets for form responses?
 
 Once two or more people share the follow-up, it often is, because everyone can see who spoke to whom. If you use HubSpot, here's how to [connect it to Typeform](/blog/typeform-hubspot-integration).
 
-## Get started
+## How do you get started with Claritia?
 
 Connect one form, send one careful test and copy the three formulas into a Summary tab. Next time you want to change a question, you'll know what to try first.
 

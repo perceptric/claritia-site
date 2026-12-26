@@ -1,5 +1,5 @@
 ---
-title: Email Marketing for Coaches: From Free Guide to Paid Client (2027)
+title: Email Marketing for Coaches: How It Works, With Examples (2027)
 description: Turn a free five-day guide into coaching clients with four welcome emails, an honest offer without promises, and notes that keep people going in week five.
 category: Email
 kind: campaign
@@ -12,7 +12,7 @@ Here's that path in full: a five-day guide, four welcome emails, an offer with n
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to put your guide behind a friendly sign-up page and have the welcome emails drafted around it.
 
-## Main points
+## Key takeaways
 
 - Make your guide something people do for five days. Doing it shows them more than reading about it would.
 - Expect people to fall behind, and write to them kindly about it on day three.
@@ -20,7 +20,7 @@ Here's that path in full: a five-day guide, four welcome emails, an offer with n
 - Describe what happens in the sessions, and leave results, income and job offers out of your promises.
 - Keep writing after they pay. A short note in the slump halfway through is part of the coaching.
 
-## Give away a week of the real thing
+## How to create a free guide for coaching leads
 
 Picture the smallest exercise you'd give a new client in their first session. Now picture five of them, ten minutes each. That's your guide, and one page a day is plenty.
 
@@ -41,15 +41,15 @@ None of it needs a résumé, and by Friday they've done something brave. Yours m
 | Parents of teenagers | A question at dinner that can't be answered with "fine" |
 | People who used to draw | One object from the kitchen, five minutes, pen only |
 
-### The sign-up page
+### How to make a sign-up page for a coaching guide
 
 Keep it to a name, an email address and one gentle question, such as "What would you like to be different by summer?" Mark the question as optional. Some answers will be personal, so say who reads them: "Only I see this."
 
 Then tell people what's coming. "Five short exercises, three emails to keep you company, and a letter every second Thursday" is clear enough that nobody feels tricked later.
 
-## Four welcome emails over ten days
+## What welcome emails should a coach send?
 
-### Day 0: the guide
+### 1. Guide email on day 0
 
 > **Subject:** Your five mornings are here
 > **Preview:** You'll need a pen and ten minutes. Leave the laptop shut.
@@ -69,7 +69,7 @@ Then tell people what's coming. "Five short exercises, three emails to keep you 
 > Ines
 > Second Start
 
-### Day 3: for anyone who's fallen behind
+### 2. Check-in email on day 3
 
 > **Subject:** Still on Monday? That's allowed
 > **Preview:** A one-minute version, if this week got away from you.
@@ -88,7 +88,7 @@ Then tell people what's coming. "Five short exercises, three emails to keep you 
 
 This may be the most useful email a coach can send. When people drop something that was meant to be good for them, they often start avoiding whoever gave it to them. A kind note opens the door again. It goes to everyone, so you don't need to track who did what.
 
-### Day 6: what did you notice?
+### 3. Question email on day 6
 
 > **Subject:** Which of these is truest?
 > **Preview:** One tap. It decides what I send you next.
@@ -117,7 +117,7 @@ This may be the most useful email a coach can send. When people drop something t
 
 A tap tells you where someone is without asking for an essay. Holding the offer back from the third group is good manners, and it's good sense too, since they haven't tried your coaching yet.
 
-### Day 10: the offer
+### 4. Coaching offer email on day 10
 
 > **Subject:** Eight Tuesdays, starting May 4
 > **Preview:** What we do, what it costs, and who should skip it.
@@ -144,7 +144,7 @@ A tap tells you where someone is without asking for an essay. Holding the offer 
 
 The second button goes to her page in the calendar tool she already uses. If a call feels like too much for some readers, "reply with a question" can sit in its place.
 
-## How to describe change without promising it
+## How to describe coaching results without promising them
 
 It's tempting to write the headline you think people want. The trouble is that you don't control the ending: your client does the work, and the rest of the world has a say too. Promises about money or jobs may also run into advertising rules, so ask a lawyer before you publish any claim about earnings.
 
@@ -161,7 +161,7 @@ The versions on the right are more tempting too, because someone can picture an 
 
 If a client's story helps, use a true one with their permission, include how long it took, and mention what else was going on in their life. "It took Sana seven months, and she nearly quit in the second" is easier to believe than a before-and-after photo.
 
-## Should your doors be open or closed?
+## Should coaching enrollment be open or closed?
 
 One-to-one coaches can take people at any time, so the ten-day series can run all year with your next free place in the last email. Groups have a start date, which changes what each reader should get.
 
@@ -177,7 +177,7 @@ What about someone who downloads the guide in June, with the next group in Septe
 
 Keep the closing date real. If doors "close Friday" and open again on Monday, readers learn to ignore you.
 
-## Emails for people who've said yes
+## What emails should a coach send to paying clients?
 
 Most advice stops at the sale. For a coach, though, the hard weeks are still ahead, and email can carry some of the weight between sessions.
 
@@ -206,7 +206,7 @@ Here's the week five one:
 
 The note a month later is where true stories come from. Ask how things are going before you ask for a testimonial, and be ready for a mixed answer.
 
-## Take care with what people tell you
+## How should coaches handle personal information in email replies?
 
 Readers will send a coach things they haven't told their friends. A few habits keep that safe:
 
@@ -214,7 +214,7 @@ Readers will send a coach things they haven't told their friends. A few habits k
 - **Never reuse a reply without asking,** even with the name removed.
 - **Know when to pass someone on.** If a message worries you, answer it personally and point to a doctor, a therapist or a local helpline. Take them out of the sales emails that day.
 
-## What you need, and what it costs
+## How much does email marketing for coaches cost?
 
 You need a sign-up page, an email tool, a calendar link and a way to be paid. Say you have 420 readers. A letter every second Thursday is about 840 emails a month, and 30 newcomers getting four welcome emails adds 120. That's 960, which is tiny.
 
@@ -228,29 +228,29 @@ Claritia is $49 a month after a 30-day trial, so it makes sense when you want mo
 
 It has no course area for lessons and no calendar for bookings, so keep the tools you use for those. For questions to ask before a first call, borrow from our [discovery call form](/templates/coaching-discovery-call).
 
-## Questions
+## FAQs about email marketing for coaches
 
 ### What should a coach's free guide be about?
 
 Choose the first small thing you'd have a new client do, and stretch it over about five days. If a reader can finish it and feel slightly different, it's a good one.
 
-### How do I sell coaching by email without being pushy?
+### How do you sell coaching by email without being pushy?
 
 Give people time to try the guide first, about ten days for a five-day one. Then say what happens, what it costs and who it won't suit, and let them decide. Sending the offer once or twice and going back to helpful letters rarely annoys anyone.
 
-### Is a small list enough to fill a coaching group?
+### Is a small email list enough to fill a coaching group?
 
 It can be. Eight places are easier to fill from 200 people who've done your exercises than from 5,000 who once entered a prize draw. Watch how many finish the guide, because that tells you more than the size of the list.
 
-### Should clients and readers get the same emails?
+### Should coaching clients and readers get the same emails?
 
 Give clients their own list. It's odd to be offered a program you're already in, and they'll need different things from you, such as session links and encouragement. They can have your regular letter too.
 
-### How is email different for consultants?
+### How is email marketing different for coaches and consultants?
 
 A consultant usually shows expertise to someone who's buying for a company. Our [guide for consultants](/blog/email-marketing-for-consultants) covers that version, from the one-page report to the first call.
 
-## Get started
+## How do you get started with Claritia?
 
 Think of the last client who made real progress and the first small thing you asked them to do. Write it as if it's Monday's page. You'll only need four more.
 

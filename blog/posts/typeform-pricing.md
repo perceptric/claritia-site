@@ -14,7 +14,7 @@ The free plan adds to the confusion. It exists, but it's small, and many people 
 
 Below is every Typeform plan, what the free plan leaves out, the extra costs and when another tool may fit better.
 
-## What should you know about Typeform pricing?
+## Key takeaways
 
 - Yes, [Typeform](https://www.typeform.com/) is free, but the free plan allows only 10 responses a month across all your forms.
 - Paid plans are Basic at $28 a month billed yearly ($39 monthly), Plus at $56 ($79), Business at $91 ($129) and Growth Flow at $266 ($379).
@@ -49,7 +49,7 @@ Prices checked November 2026 on [Typeform's pricing page](https://www.typeform.c
 
 Each paid plan also has a maximum you can reach with extra responses: 750 a month on Basic, 2,500 on Plus and 50,000 on Business and Growth Flow.
 
-## What does the Typeform Basic plan include?
+## Typeform Basic plan
 
 **Who it fits:** One person who runs a few forms with modest traffic, like a lead form for a small service business.
 
@@ -59,7 +59,7 @@ Each paid plan also has a maximum you can reach with extra responses: 750 a mont
 
 **Price:** $28 a month billed yearly, or $39 billed monthly.
 
-## What does the Typeform Plus plan include?
+## Typeform Plus plan
 
 **Who it fits:** Small teams that want their forms to look fully on brand.
 
@@ -69,7 +69,7 @@ Each paid plan also has a maximum you can reach with extra responses: 750 a mont
 
 **Price:** $56 a month billed yearly, or $79 billed monthly.
 
-## What does the Typeform Business plan include?
+## Typeform Business plan
 
 **Who it fits:** Marketing teams with real traffic that need to see where people drop off.
 
@@ -79,7 +79,7 @@ Each paid plan also has a maximum you can reach with extra responses: 750 a mont
 
 **Price:** $91 a month billed yearly, or $129 billed monthly.
 
-## What does the Typeform Growth Flow plan include?
+## Typeform Growth Flow plan
 
 **Who it fits:** Growth and marketing teams that want Typeform to enrich and follow up with leads.
 
@@ -89,7 +89,7 @@ Each paid plan also has a maximum you can reach with extra responses: 750 a mont
 
 **Price:** $266 a month billed yearly, or $379 billed monthly.
 
-## What do the Typeform Talent and Enterprise plans include?
+## Typeform Talent and Enterprise plans
 
 **Talent** is for HR and people teams. It starts at $119 a month billed yearly ($169 monthly) and includes 3,000 responses a month, 3 users, video questions and answers, reCAPTCHA, forms in more than one language and AI clarifying questions.
 

@@ -14,7 +14,7 @@ Lead follow-up software sends the next message at the right time, so a good lead
 
 Below are 8 lead follow-up tools for small teams, with what starts each one's follow-up, the channels it uses and what each plan costs.
 
-## Main points
+## Key takeaways
 
 - List the moments when a lead needs a nudge, then pick the tool whose triggers match them.
 - Tools differ by channel. Some send email, some call and text, and some add LinkedIn steps.
@@ -44,7 +44,7 @@ Pick your moments first. Then run these five checks:
 - **A clear stop.** Follow-up should end when the lead books or replies.
 - **Price for a small team.** Check what the plan with the triggers you need costs for your team.
 
-## The 8 best lead follow-up software tools in 2026
+## What are the 8 best lead follow-up software tools in 2026?
 
 | Tool | Best for | Free plan | Paid from | Follow-up channels |
 |---|---|---|---|---|
@@ -93,7 +93,7 @@ When someone fills your form but doesn't book, Starter follows up the next day u
 - **Built-in SMS still coming:** Text reminders go through your own Twilio number on Starter and up, only to people who said yes. Built-in SMS reminders on Pro and Business are coming soon.
 - **No Zapier or Make apps yet:** They're on the way and aren't listed yet.
 
-### Price and plans
+### Pricing
 
 You can start on the free plan with no card. Paid plans are priced per seat, and a seat is a teammate people can book a meeting with.
 
@@ -127,7 +127,7 @@ AI tools point out accounts showing buying signals, draft follow-ups and suggest
 - **Sequences cost more:** They start on Professional, which adds a required $1,500 onboarding fee.
 - **LinkedIn costs extra:** LinkedIn steps need a separate Sales Navigator subscription.
 
-### Price and plans
+### Pricing
 
 - **Free:** For up to 2 users.
 - **Starter:** $20 a seat a month paid monthly, lower billed yearly.
@@ -159,7 +159,7 @@ It also records and transcribes meetings, reports on rep activity, and includes 
 - **Automation costs more:** Automated workflows start on Growth at $99 a user a month billed yearly.
 - **Solo is for one:** It covers a single user.
 
-### Price and plans
+### Pricing
 
 - **Solo:** $9 a user a month billed yearly ($19 monthly).
 - **Essentials:** $35 a user a month billed yearly ($49 monthly).
@@ -191,7 +191,7 @@ Its AI, called Active Intelligence, drafts campaigns and automations in the bran
 - **No built-in scheduler:** Meeting booking comes through Calendly.
 - **Short automations on Starter:** Limited to 5 actions.
 
-### Price and plans
+### Pricing
 
 Prices scale with your contact count, so see their pricing page for yours.
 
@@ -223,7 +223,7 @@ Teams build sequences that mix email, LinkedIn visits and messages, calls, Whats
 - **Made for cold outreach:** It's built for cold outreach more than follow-up after a form fill.
 - **LinkedIn costs more:** LinkedIn and call steps need Multichannel.
 
-### Price and plans
+### Pricing
 
 - **Email:** $55 a month billed yearly ($69 monthly).
 - **Multichannel:** $87 a month billed yearly ($109 monthly).
@@ -253,7 +253,7 @@ Kixie also handles inbound calling and business texting, and it logs calls, text
 - **No prices listed:** Its pricing page doesn't list prices.
 - **No email follow-up:** Email follow-up sits with your CRM, outside Kixie.
 
-### Price and plans
+### Pricing
 
 - **All plans:** See their pricing page. It doesn't list prices.
 - **Trial:** 7 days free, with no credit card.
@@ -283,7 +283,7 @@ Newer tools include an AI assistant that finds times over email and a notetaker 
 - **Small free plan:** The free plan has one event type.
 - **Booked meetings only:** Its follow-up starts once a meeting exists, so leads who never booked get none.
 
-### Price and plans
+### Pricing
 
 - **Free:** 1 event type.
 - **Standard:** $10 a seat a month billed yearly ($12 monthly).
@@ -316,7 +316,7 @@ Its free plan sends automated email reminders, and Pro adds follow-up emails, cu
 - **Booked meetings only:** Follow-up runs around meetings, so form leads who never book are out of reach.
 - **One team on Pro:** Pro covers one team.
 
-### Price and plans
+### Pricing
 
 - **Free:** $0, with email reminders.
 - **Pro:** $7 a user a month, with 750 SMS credits a month.
@@ -330,9 +330,9 @@ Its free plan sends automated email reminders, and Pro adds follow-up emails, cu
 - If you reach out first, before any form fill, pick [lemlist](https://www.lemlist.com/).
 - If you only need text reminders before meetings, [Zcal](https://zcal.co/) Pro is the low-cost choice.
 
-## Questions
+## FAQs about lead follow-up software
 
-### What is lead follow-up software?
+### What does lead follow-up software do?
 
 It sends the next message to a lead at the right moment, such as a day after a form fill or right after a missed meeting. It stops once the lead books or replies.
 
@@ -340,11 +340,11 @@ It sends the next message to a lead at the right moment, such as a day after a f
 
 Send a short email the next day with your booking link. Claritia does this on Starter, every day until they book.
 
-### What should you send after a no-show?
+### What should you send a lead after a no-show?
 
 A friendly note with a link to pick a new time. Claritia Pro sends a no-show follow-up with the reschedule link.
 
-### Can follow-up emails come from your own inbox?
+### Can lead follow-up software send emails from your own inbox?
 
 Yes, with Claritia Starter. Emails go out from your own Gmail or Outlook, with your own wording and times.
 
@@ -352,7 +352,7 @@ Yes, with Claritia Starter. Emails go out from your own Gmail or Outlook, with y
 
 Yes, through your own Twilio number on Starter and up, only to people who said yes. Built-in SMS reminders on Pro and Business are coming soon. Email reminders a day and an hour before each meeting come on every plan.
 
-## Get started
+## How do you get started with Claritia?
 
 Turn form fills into booked meetings with follow-up that runs on its own.
 

@@ -12,7 +12,7 @@ An AI agent is software that takes a goal and works through the steps itself, us
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to hand over the campaign work and keep the send button.
 
-## Main points
+## Key takeaways
 
 - Match the agent to one job first. Lindy suits an inbox, Marblism can take phone calls, and [Claritia](/platform/ai) handles campaigns.
 - Agents differ most in when they stop. Sintra and Claritia wait for a yes before posting. Marblism's pages describe work that goes out by itself.
@@ -20,7 +20,7 @@ An AI agent is software that takes a goal and works through the steps itself, us
 - Gumloop and Relevance AI don't show a public price, so they suit companies ready for a sales call.
 - Start any agent on drafts only. Let it do more once you've checked a couple of weeks of its work.
 
-## How much should you let an agent do?
+## How much should you let an AI agent do in a small business?
 
 It helps to settle this before you look at products. We think of it as four steps, and each job in your business can sit on a different one.
 
@@ -33,7 +33,7 @@ It helps to settle this before you look at products. We think of it as four step
 
 Most marketing belongs on step 2 or 3, because a mistake reaches everyone at once. Step 4 is for the plumbing behind the scenes.
 
-## The eight agents compared
+## How do the best AI agents for small business compare?
 
 We read these details on each company's own site on December 22, 2026. "Not stated" means the pages we read don't say, so it's a good question for the trial.
 
@@ -50,7 +50,7 @@ We read these details on each company's own site on December 22, 2026. "Not stat
 
 Sintra was running a sale that day. We've used its full prices, since sales end.
 
-## Running a campaign: Claritia
+## Is Claritia a good AI agent for marketing campaigns?
 
 This one's ours, so here's the narrow job it's good at. You tell [Claritia](/solutions/small-business) what's happening, such as a spring opening, and it lists the pieces with dates. Then it drafts the emails and the posts for LinkedIn, Instagram, X and Facebook, and builds the sign-up form.
 
@@ -60,7 +60,7 @@ This one's ours, so here's the narrow job it's good at. You tell [Claritia](/sol
 
 It won't answer your phone, manage your diary or write blog posts. It has no lasting free plan either, only a 30-day trial. If campaigns aren't your bottleneck, one of the next few will help more.
 
-## Clearing your inbox and diary: Lindy
+## Is Lindy a good AI agent for email and calendars?
 
 [Lindy](https://www.lindy.ai/) works in Slack and connects to more than 3,000 other tools. It sorts your inbox, drafts replies that sound like you, takes meeting notes and can write a proposal from a week of calls.
 
@@ -70,7 +70,7 @@ You pay per person who uses it. Each $49.99 seat adds 5,000 credits to a shared 
 
 **Ask in the trial:** which actions need approval by default? The list of features mentions approvals, and the page stops there.
 
-## Answering calls and posting daily: Marblism
+## Is Marblism a good AI agent for phone calls and daily posts?
 
 [Marblism](https://www.marblism.com/) sells a set of what it calls "AI employees," each with a name and a role. One answers your phone and books jobs, one posts to social media, one writes articles for your website, and one finds leads and emails them.
 
@@ -80,7 +80,7 @@ The price covers all seven roles and 50 hours of work, for as many businesses as
 
 **Go carefully with** the lead finder. Emailing strangers can annoy people and hurt your standing with inboxes, whoever or whatever wrote the message.
 
-## Social posts with a yes button: Sintra
+## Is Sintra a good AI agent for social media posts?
 
 [Sintra](https://sintra.ai/) also describes its helpers as AI employees, twelve of them. The part we like for a small business is its own list of people it won't suit, which includes anyone wanting "fully automated AI that publishes without your approval."
 
@@ -90,7 +90,7 @@ You get 250 credits a month. A written, designed and published post costs about 
 
 **Know before you pay:** there's no free trial. There's a 14-day money-back guarantee instead.
 
-## Moving information between apps: Zapier
+## Is Zapier a good AI agent for connecting apps?
 
 [Zapier](https://zapier.com/) connects over 10,000 apps. A typical job is "when someone books, add them to my sheet and tell the team." You can add an AI step in the middle, for example to sort messages into questions and complaints.
 
@@ -98,13 +98,13 @@ You get 250 credits a month. A written, designed and published post costs about 
 
 Zapier counts tasks, and nearly every action is one. If each booking sets off three actions, the 750 tasks on Professional cover 250 bookings a month. The free plan has 100 tasks and two-step automations, which is enough to try a single idea.
 
-## Building your own, with a human check: n8n
+## Is n8n a good AI agent builder for small business?
 
 [n8n](https://n8n.io/) is for someone who enjoys tinkering. You draw a workflow, drop in an AI agent and decide which tools it may use. Its Starter and Pro plans list "human approval for tool calls," so you can make the agent stop and ask at the exact step that worries you.
 
 It counts a full run once, however many steps it has, and Starter includes 2,500 runs. Prices are in euros. Starter's support is a community forum, so this is a tricky choice if nobody on your team likes solving puzzles.
 
-## When you've outgrown a small-team tool: Gumloop and Relevance AI
+## When should you use Gumloop or Relevance AI?
 
 Both of these let a company design its own agents. [Gumloop](https://www.gumloop.com/) lists unlimited agents and seats, with controls over which AI models and connectors people may use. [Relevance AI](https://relevanceai.com/) offers ready-made groups of agents, such as one for sales outreach, and ways to test an agent before you rely on it.
 
@@ -112,7 +112,7 @@ Both of these let a company design its own agents. [Gumloop](https://www.gumloop
 
 Neither showed a price when we looked, though Relevance AI has a "Try for free" button without saying what's included. For a team of four, that's usually a sign to wait. Come back when you have a process that several people repeat all day and someone who can own the setup.
 
-## A worked week: a kayak rental with four staff
+## What is an example of AI agents in a small business?
 
 Let's put the four steps to use. This is an invented business on a river, about to open for the season. The owner lists everything that eats into a week, then decides how far an agent may go with each.
 
@@ -129,7 +129,7 @@ Two agents would cover that list: one for the bookings and one for the campaign.
 
 If you'd like to see one full campaign laid out day by day, our guide to [agentic marketing](/blog/agentic-marketing) walks through the idea from the start.
 
-## House rules you can paste into any agent
+## What rules should you give an AI agent?
 
 Most agents let you save standing instructions. These are written for the kayak business, so change the details and keep the shape.
 
@@ -146,7 +146,7 @@ Most agents let you save standing instructions. These are written for the kayak 
 
 The Friday list earns its keep. It takes two minutes to read, and it's how you find out an agent has been misreading something before a customer tells you.
 
-## Questions
+## FAQs about AI agents for small business
 
 ### What can an AI agent do for a small business?
 
@@ -160,11 +160,11 @@ They can be, if one job eats several hours a week. Add up those hours for a norm
 
 Zapier has a free plan with 100 tasks a month, and n8n offers a version you can host yourself. Lindy gives you $50 in credits for seven days, and Claritia has a 30-day trial without a card.
 
-### Can an AI agent send emails to customers without me?
+### Can an AI agent send emails to customers without approval?
 
 Some can. Marblism's pages describe sending follow-ups, and Zapier will send whatever you've set up. If that makes you nervous, pick an agent that waits for approval, or keep it on drafts.
 
-### How do I stop an agent from making a costly mistake?
+### How do you stop an AI agent from making a costly mistake?
 
 Give it the fewest permissions that let it do the job, and keep spending and sending behind a yes. Read its work every day for the first two weeks, then weekly.
 
@@ -172,7 +172,7 @@ Give it the fewest permissions that let it do the job, and keep spending and sen
 
 An agent does a task. An "AI CMO" claims to cover the planning above it too. We look at how far that goes in [what an AI CMO can do](/blog/ai-cmo).
 
-## Get started
+## How do you get started with Claritia?
 
 Pick one job from your own week and give it a step from the first table. If it lands on step 3 or 4, you've found a good first task for an agent.
 

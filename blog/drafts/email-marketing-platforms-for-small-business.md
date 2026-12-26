@@ -12,7 +12,7 @@ Most lists like this one show you a starting price. Yours won't stay there, beca
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** and add everyone you know, since a longer list doesn't raise the price by itself.
 
-## Main points
+## Key takeaways
 
 - Going from 2,500 people to 5,000 adds $40 a month on Mailchimp Standard, $16 on MailerLite, $10 on [Claritia](/pricing) and nothing on Flodesk.
 - The cheapest tools at both sizes are Shopify Messaging, if you have a Shopify store, and EmailOctopus and Zoho Campaigns if you don't.
@@ -20,7 +20,7 @@ Most lists like this one show you a starting price. Yours won't stay there, beca
 - Claritia and Brevo charge for emails sent. They suit a big list that hears from you now and then.
 - Check the number of logins too. It runs from one person to everyone, and it's easy to miss.
 
-## Today's price and next year's, side by side
+## How much do email marketing platforms cost for a small business?
 
 Find the column closest to your list. The first number is now, and the second is after it doubles.
 
@@ -39,11 +39,9 @@ These are month-to-month prices, before tax. Claritia and Shopify charge by the 
 
 The ninth tool, [Brevo](https://www.brevo.com/pricing/), also goes by emails. Standard costs $18 with 5,000 of them, enough for 1,250 people at the same pace. Prices for bigger amounts sit behind a menu on its page, so choose your own number there.
 
-### How we put this together
-
 On December 22, 2026 we went through all nine tools' pricing and feature pages and copied down what they say. We haven't given star ratings, and we should tell you that Claritia is ours. Kit and Constant Contact are popular with small businesses too, but their pages wouldn't open for us, so we'd only be guessing at the numbers.
 
-## Which bill grows the most?
+## Which email marketing platform gets more expensive as your list grows?
 
 Picture a kayak rental on a lake. It has 2,500 people on its list this June, and it's hoping for 5,000 by the next one. Here's how much more it would pay each month by then.
 
@@ -75,7 +73,7 @@ It's also worth asking what happens on the day you cross the line, because tools
 
 We didn't find a clear answer for Zoho Campaigns, GetResponse or Brevo. Send their support team that question before you import your list.
 
-## The price follows what you send
+## Which email marketing platforms charge by emails sent?
 
 ### 1. Claritia
 
@@ -111,7 +109,7 @@ If your shop runs on Shopify, you already have an email tool with 10,000 free em
 
 **Check first:** you need a Shopify store. Wix and Squarespace owners have something similar. Wix includes 200 emails a month, and Squarespace's plans start at $8 for 500 emails.
 
-## The price never moves
+## Which email marketing platform has a flat price?
 
 ### 4. Flodesk
 
@@ -123,7 +121,7 @@ If your shop runs on Shopify, you already have an email tool with 10,000 free em
 
 **Check first:** only one person can log in on this plan. For three logins you'd need Everything, at $99. On a short list you'd also be paying ahead for growth that hasn't come yet. Flodesk becomes cheaper than MailerLite at around 5,000 people, and cheaper than EmailOctopus somewhere past 10,000.
 
-## The price climbs in small steps
+## Which email marketing platforms have small price increases?
 
 ### 5. Zoho Campaigns
 
@@ -155,7 +153,7 @@ If you've never sent a newsletter before, [MailerLite](https://www.mailerlite.co
 
 **Check first:** Comfort has three logins and sends up to ten times your list size each month. Power removes both limits, at $49 and then $69.
 
-## The price climbs faster, and you get more with it
+## Which email marketing platforms cost more but have more features?
 
 ### 8. GetResponse
 
@@ -177,7 +175,7 @@ Chances are someone on your team has used [Mailchimp](https://mailchimp.com/) al
 
 **Check first:** people who've unsubscribed stay on the bill until you archive them. On a fast-growing list, that's a small tidy-up to do every month. Our [Mailchimp pricing guide](/blog/mailchimp-pricing) shows how much it can save.
 
-## Which one should you start with?
+## Which email marketing platform should a small business choose?
 
 | If this sounds like you | Try first | Because |
 |---|---|---|
@@ -191,7 +189,7 @@ Chances are someone on your team has used [Mailchimp](https://mailchimp.com/) al
 
 If you're torn between two, picture the busiest week of your year and ask which one would take work off you. That's usually the better buy, even when it's $20 more. Our breakdown of [what email marketing costs](/blog/email-marketing-cost) helps you put a price on those hours.
 
-## Before you sign up
+## How to choose an email marketing platform for a small business
 
 A few minutes here can save an awkward move next year:
 
@@ -201,7 +199,7 @@ A few minutes here can save an awkward move next year:
 4. **Look at the export button.** You want to be able to leave with your contacts, along with a record of who opted out.
 5. **Wait before you pay yearly.** The discount is nice, but three months on a monthly plan will show you if the tool suits you.
 
-## Questions
+## FAQs about email marketing platforms for small businesses
 
 ### What is the best email marketing platform for a small business?
 
@@ -211,19 +209,19 @@ For most small lists, MailerLite or EmailOctopus is the best place to begin, sin
 
 Shopify Messaging, if you have a Shopify store. Otherwise EmailOctopus is free up to 2,500 people, and Zoho Campaigns has the lowest paid price, from $4 a month.
 
-### How much should I expect to pay for 5,000 subscribers?
+### How much does an email marketing platform cost for 5,000 subscribers?
 
 Between $31 and $100 a month for most of the tools here, or about $10 if you're on Shopify. Zoho Campaigns and EmailOctopus are at the lower end, Claritia is $59 if everyone gets four emails a month, and Mailchimp Standard is at the top.
 
-### Will my email bill go up automatically?
+### Do email marketing platforms raise your bill automatically?
 
 On several tools, yes. MailerLite and EmailOctopus move you up a level by themselves, and Mailchimp adds a charge. Set a reminder to look at your count once a month so it never catches you out.
 
-### Is a free plan good enough for a business?
+### Is a free email marketing plan good enough for a small business?
 
 Often it is, for the first year. The usual catches are the tool's logo in your emails, fewer automations and one or two logins. When one of those starts to get in your way, it's a good sign that you're ready to pay.
 
-## Get started
+## How do you get started with Claritia?
 
 Work out the two numbers that matter most here: how many people you have today, and how many you'd have after a good year. Circle the row in the first table that you'd be comfortable paying in both.
 

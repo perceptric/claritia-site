@@ -14,7 +14,7 @@ Every tool on this list can draft a form from a prompt, so the first draft won't
 
 Below, we compare 8 AI form builders by what their AI does, what they cost and where they fall short.
 
-## What should you know about AI form builders?
+## Key takeaways
 
 - Every tool below builds a form from a prompt. They differ in what the AI does after the first draft.
 - Some also rebuild a form from a PDF or a screenshot, and a few use AI to help you read the answers.
@@ -72,7 +72,7 @@ Claritia's AI form builder works on every plan. The forms it makes can use condi
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** and describe your first form in one sentence.
 
-### What are the key features of Claritia?
+### Key features
 
 - **Claritia's AI form builder:** Builds a form from a plain sentence on every plan, the free trial included.
 - **Edits after the draft:** Claritia adds and fixes questions, and it can read your website to build a form.
@@ -81,19 +81,19 @@ Claritia's AI form builder works on every plan. The forms it makes can use condi
 - **Conditional logic:** Add logic and step skips to the form Claritia builds, on any plan.
 - **Templates and styles:** 1,000 form templates and 18 form styles if you would rather start from a design.
 
-### What are the pros of Claritia?
+### Pros
 
 - **AI on every plan:** Claritia comes with every plan, and the free trial has 100 AI credits.
 - **One step from form to follow-up:** A submission can start a follow-up email and reach your CRM right away.
 - **Free teammates:** Every plan has unlimited teammates.
 
-### What are the cons of Claritia?
+### Cons
 
 - **Newer tool:** Its app marketplace and community are smaller than the big names.
 - **No native mobile app:** There is no app for phones yet.
 - **No meeting booking:** There is no built-in booking. Use a scheduling tool next to it.
 
-### How much does Claritia cost?
+### Pricing
 
 You can try Claritia free for 30 days with no card. Plans are priced by how many emails you send, and every plan has forms, social posts and unlimited teammates.
 
@@ -115,7 +115,7 @@ Its AI can also translate a form into more than 25 languages and ask a follow-up
 
 [![Typeform homepage](/assets/blog/tools/typeform.webp)](https://www.typeform.com/)
 
-### What are the key features of Typeform?
+### Key features
 
 - **AI form creation:** Builds a form from a prompt, from the Basic plan.
 - **Translation:** Turns a form into more than 25 languages.
@@ -123,17 +123,17 @@ Its AI can also translate a form into more than 25 languages and ask a follow-up
 - **Ask AI:** Answers questions about your data and draws charts.
 - **Import and brand matching:** Imports Google Forms and matches your brand from a web address.
 
-### What are the pros of Typeform?
+### Pros
 
 - **AI before and after launch:** Help with building the form and with reading the answers.
 - **Themes in open answers:** AI finds patterns in long, open-ended replies.
 
-### What are the cons of Typeform?
+### Cons
 
 - **Tight response caps:** 100 responses a month on Basic.
 - **AI spread across plans:** Some AI features sit on specific plans, such as AI results analysis on Business.
 
-### How much does Typeform cost?
+### Pricing
 
 - **Free:** Yes, with a low response cap.
 - **Basic:** $28 a month, billed yearly.
@@ -150,24 +150,24 @@ Jotform says the generator is free to use, with form limits set by your plan. Yo
 
 [![Jotform homepage](/assets/blog/tools/jotform.webp)](https://www.jotform.com/)
 
-### What are the key features of Jotform?
+### Key features
 
 - **AI Form Generator:** Builds a form from a text prompt, free to use.
 - **Chat edits:** Change fields and design by chatting after the first draft.
 - **Voice input:** Speak your prompt instead of typing it.
 - **AI Agents:** On every plan, with limits by tier.
 
-### What are the pros of Jotform?
+### Pros
 
 - **Free AI:** The generator costs nothing to use.
 - **Edits past the draft:** Chat changes cover both fields and design.
 
-### What are the cons of Jotform?
+### Cons
 
 - **Small free plan:** 5 forms and 100 submissions a month.
 - **Single user:** Paid plans are for one user until Enterprise.
 
-### How much does Jotform cost?
+### Pricing
 
 - **Starter:** Free, with 5 forms and 100 submissions a month.
 - **Bronze:** $34 a month, billed yearly.
@@ -184,24 +184,24 @@ Its AI form builder is powered by Zite and can also start from an uploaded PDF. 
 
 [![Fillout homepage](/assets/blog/tools/fillout.webp)](https://www.fillout.com/)
 
-### What are the key features of Fillout?
+### Key features
 
 - **Prompt or PDF:** Builds a form from a description or an uploaded PDF.
 - **Plain-language edits:** Ask for changes in words, or use a design mode for hands-on changes.
 - **Your brand on the draft:** Applies your brand to the first draft.
 - **Review before publish:** Nothing goes live until you publish.
 
-### What are the pros of Fillout?
+### Pros
 
 - **Big free plan:** 1,000 responses a month for the forms themselves.
 - **Old PDFs to forms:** A quick way to bring PDF forms online.
 
-### What are the cons of Fillout?
+### Cons
 
 - **Unclear AI limits:** The AI builder page lists 50 AI credits a month free and leaves paid credit amounts unstated.
 - **Free plan branding:** Free forms show a Fillout badge.
 
-### How much does Fillout cost?
+### Pricing
 
 - **Free:** $0, with 1,000 responses a month.
 - **Starter:** $15 a month, billed yearly.
@@ -218,7 +218,7 @@ Tally AI builds a form from a plain-language prompt, and inside a form you can c
 
 [![Tally homepage](/assets/blog/tools/tally.webp)](https://tally.so/)
 
-### What are the key features of Tally?
+### Key features
 
 - **Prompt to form:** Generates a form from plain language.
 - **Ask AI:** Targeted edits that leave the rest of the form alone.
@@ -226,17 +226,17 @@ Tally AI builds a form from a plain-language prompt, and inside a form you can c
 - **Any language:** Understands prompts in any language and writes back in that language.
 - **Your data stays out of training:** Tally says your forms and submissions are never used to train AI models.
 
-### What are the pros of Tally?
+### Pros
 
 - **No submission cap:** The free plan is unlimited within fair use.
 - **Careful edits:** Changes stay with the part you asked about.
 
-### What are the cons of Tally?
+### Cons
 
 - **Partial submissions cost more:** They need Pro.
 - **Fewer native integrations:** Many teams use Zapier or Make.
 
-### How much does Tally cost?
+### Pricing
 
 - **Free:** $0, unlimited within fair use.
 - **Pro:** $24 a month billed yearly, or $29 billed monthly.
@@ -254,7 +254,7 @@ On Pro and up, an AI calculations assistant helps you build formulas, and AI rep
 
 [![Paperform homepage](/assets/blog/tools/paperform.webp)](https://paperform.co/)
 
-### What are the key features of Paperform?
+### Key features
 
 - **AI form creation:** On every plan.
 - **Calculations assistant:** Helps you build formulas, on Pro and up.
@@ -262,17 +262,17 @@ On Pro and up, an AI calculations assistant helps you build formulas, and AI rep
 - **AI workflow building:** On every plan.
 - **Logic and appointments:** Conditional logic and an appointment field on every plan.
 
-### What are the pros of Paperform?
+### Pros
 
 - **AI on every plan:** Form creation and workflow building come with the free plan too.
 - **Help with the math:** The calculations assistant helps you write formulas.
 
-### What are the cons of Paperform?
+### Cons
 
 - **Tiny free plan:** 30 submissions a month.
 - **AI extras cost more:** The AI tools for reports and calculations need a paid plan.
 
-### How much does Paperform cost?
+### Pricing
 
 - **Free:** 30 submissions a month.
 - **Pro:** $49 a month billed yearly, or $59 billed monthly.
@@ -288,7 +288,7 @@ Its AI tools sit under the Zia assistant, which also suggests content and choice
 
 [![Zoho Forms homepage](/assets/blog/tools/zoho-forms.webp)](https://www.zoho.com/forms/)
 
-### What are the key features of Zoho Forms?
+### Key features
 
 - **AI forms:** Zia, its assistant, builds forms with AI.
 - **PDF and image to form:** Plus smart scan for paper forms.
@@ -296,17 +296,17 @@ Its AI tools sit under the Zia assistant, which also suggests content and choice
 - **Translation:** Translates your forms into other languages.
 - **Extra AI credits:** Sold as an add-on.
 
-### What are the pros of Zoho Forms?
+### Pros
 
 - **Many ways to start:** Begin from a prompt, a PDF or an image.
 - **More credits when you need them:** Buy extra AI credits as an add-on.
 
-### What are the cons of Zoho Forms?
+### Cons
 
 - **Unclear AI limits:** The pricing page leaves it unclear how many AI credits each plan gets.
 - **Small free plan:** 3 forms.
 
-### How much does Zoho Forms cost?
+### Pricing
 
 - **Free:** 3 forms and 500 submissions.
 - **Paid plans:** See their pricing page.
@@ -321,24 +321,24 @@ Its "Help me create a form" tool, powered by Gemini, drafts a form or quiz from 
 
 [![Google Forms homepage](/assets/blog/tools/google-forms.webp)](https://www.google.com/forms/about/)
 
-### What are the key features of Google Forms?
+### Key features
 
 - **Help me create a form:** Drafts a form or a quiz from a prompt.
 - **Your files as context:** Pulls from your Docs, Sheets, Slides and PDFs.
 - **Review first:** You check the draft before you create the form.
 - **Google Sheets:** Answers flow into Google Sheets.
 
-### What are the pros of Google Forms?
+### Pros
 
 - **Free to start:** Google Forms itself is free for personal use.
 - **Fits Google Workspace:** The AI uses the Google files you already have.
 
-### What are the cons of Google Forms?
+### Cons
 
 - **AI needs a plan:** The AI feature needs an eligible Google Workspace or Google AI plan.
 - **Limited AI edits:** Google says it can't edit an existing form or build forms with multiple sections.
 
-### How much does Google Forms cost?
+### Pricing
 
 - **Personal:** Free.
 - **Workspace:** See their pricing page.

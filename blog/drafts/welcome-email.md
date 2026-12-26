@@ -12,7 +12,7 @@ Below are ten to copy, each for a different kind of business, followed by a thre
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to have a welcome email drafted in your own colors and tone this afternoon.
 
-## Main points
+## Key takeaways
 
 - Send the first one within minutes. That's when people still remember your name and expect to hear from you.
 - Tell them how often you'll write. Surprise is a common reason people reach for the unsubscribe link.
@@ -20,7 +20,7 @@ Below are ten to copy, each for a different kind of business, followed by a thre
 - A series of three is a good size for most small teams: hello, something useful, then an offer.
 - Sign it with a person's name and let replies come back to you.
 
-## Which example should you start from?
+## Which welcome email example should you use?
 
 | If someone just… | Start with |
 |---|---|
@@ -34,11 +34,11 @@ Below are ten to copy, each for a different kind of business, followed by a thre
 | Downloaded a guide | 8, the sign maker |
 | Did any of these, and you have ten minutes | 10, the four-line note |
 
-## 10 welcome emails to copy
+## What are 10 examples of welcome emails?
 
 Swap the first name for your tool's name tag, and change the details to true ones. The small, odd facts are what make these sound like people, so put in your own.
 
-### 1. A shop with a first-order code
+### 1. Welcome email with a discount code
 
 **Send it:** within a minute or two. They may be sitting on your site with a full basket, waiting for the code.
 
@@ -60,7 +60,7 @@ Swap the first name for your tool's name tag, and change the details to true one
 
 **What makes it work:** a code on its own leaves people facing a whole shop. One honest recommendation gives it somewhere to go.
 
-### 2. A weekly newsletter
+### 2. Newsletter welcome email
 
 **Send it:** right away, with something to read now. Otherwise the first real issue may land days later, from a name they've half forgotten.
 
@@ -82,7 +82,7 @@ Swap the first name for your tool's name tag, and change the details to true one
 
 **What makes it work:** the day, the time and the price are all in the first line, so nobody's surprised on Sunday. The reply question starts a conversation, and replies are a good sign to inboxes too.
 
-### 3. A local service, after someone asks a question
+### 3. Welcome email for a local service
 
 **Send it:** the moment the form comes in, day or night. People often write to several companies, and silence is what sends them to the next one.
 
@@ -104,7 +104,7 @@ Swap the first name for your tool's name tag, and change the details to true one
 
 **What makes it work:** it answers the three questions everyone has after pressing Send: did it arrive, when will I hear, and what will it cost?
 
-### 4. A club, before the first session
+### 4. Welcome email for a club
 
 **Send it:** as soon as they book, then once more the day before.
 
@@ -126,7 +126,7 @@ Swap the first name for your tool's name tag, and change the details to true one
 
 **What makes it work:** it says the fear out loud and answers it. New members are usually nervous about looking silly, and a good laugh about a hat helps.
 
-### 5. An app, on day one
+### 5. App welcome email
 
 **Send it:** the minute the account is made, while the tab is still open.
 
@@ -150,7 +150,7 @@ Swap the first name for your tool's name tag, and change the details to true one
 
 **What makes it work:** it skips the tour of features and leads to one result that matters. The story at the end tells the reader that the person behind the app has stood where they stand.
 
-### 6. A nonprofit
+### 6. Nonprofit welcome email
 
 **Send it:** within the hour, and well before you ask for a donation.
 
@@ -172,7 +172,7 @@ Swap the first name for your tool's name tag, and change the details to true one
 
 **What makes it work:** one book and one child are easier to care about than a total. If you borrow this shape, use a true story and ask the family first.
 
-### 7. A first-time customer
+### 7. Welcome email for a first-time customer
 
 **Send it:** an hour or so after the order. Your store's receipt will already have handled the numbers.
 
@@ -194,7 +194,7 @@ Swap the first name for your tool's name tag, and change the details to true one
 
 **What makes it work:** the first order is a small act of trust. This tells them what's happening, takes away the worry about breakages and teaches them something, all before the box arrives.
 
-### 8. Someone who downloaded a guide
+### 8. Welcome email after a guide download
 
 **Send it:** immediately, with the download at the very top. Keep the hello for afterward.
 
@@ -218,7 +218,7 @@ Swap the first name for your tool's name tag, and change the details to true one
 
 **What makes it work:** people get what they came for in the first line. The rest is a preview, so the next email will feel expected.
 
-### 9. A new student
+### 9. Welcome email for a new student
 
 **Send it:** on the day they enroll. Follow up with a short reminder the day before class.
 
@@ -242,7 +242,7 @@ Swap the first name for your tool's name tag, and change the details to true one
 
 **What makes it work:** the student learns something before the first lesson, which is a lovely way to begin. The one practical task saves ten minutes of "can you hear me?" on Monday.
 
-### 10. The four-line note
+### 10. Short welcome email
 
 **Send it:** about an hour after they join, so it feels like a person noticed.
 
@@ -259,7 +259,7 @@ Swap the first name for your tool's name tag, and change the details to true one
 
 **What makes it work:** there's no button on purpose. It only suits you if you'll truly read the answers, and if you do, they'll teach you more than any report.
 
-## A 3-email welcome series, ready to use
+## What is an example of a 3-email welcome series?
 
 One email says hello. Three let someone get to know you before you ask them to buy. This set is for Fernhill, a small tea shop, and it runs over five days.
 
@@ -269,7 +269,7 @@ One email says hello. Three let someone get to know you before you ask them to b
 | Email 2 | 2 days later | Teach something free | Never |
 | Email 3 | 3 days after that | A first offer | They've already bought |
 
-### Email 1: hello
+### 1. First welcome email
 
 > **Subject:** How do you take your tea?
 > **Preview:** One tap, and we'll suggest the right tin.
@@ -293,7 +293,7 @@ One email says hello. Three let someone get to know you before you ask them to b
 
 The three buttons do more than they seem to. Each tap can add a tag to that person, so email 3 can suggest the right tea.
 
-### Email 2: something useful
+### 2. Second welcome email
 
 > **Subject:** Why your green tea tastes bitter
 > **Preview:** It's the water, and it costs nothing to fix.
@@ -314,7 +314,7 @@ The three buttons do more than they seem to. Each tap can add a tag to that pers
 
 It asks for nothing, which is why it earns some trust. Pick a small thing you explain to customers every week and you've got your own version.
 
-### Email 3: a first offer
+### 3. Third welcome email
 
 > **Subject:** Your first tin, with the shipping on us
 > **Preview:** Good for the next ten days.
@@ -351,7 +351,7 @@ In [Claritia](/platform/email) you can describe the whole series in a sentence, 
 
 Welcome emails count toward your monthly total. If 200 people join in a month and each gets three, that's 600 of the 10,000 emails included with Growth at $49.
 
-## Questions
+## FAQs about welcome emails
 
 ### What should a welcome email say?
 
@@ -365,7 +365,7 @@ Within a few minutes of signing up. The two exceptions are a personal note like 
 
 Three suits most small businesses. Go to five if there's a lot to learn, as with software, and stop at one if you only send a monthly letter.
 
-### Should I put a discount in my welcome email?
+### Should you put a discount in a welcome email?
 
 Only if you promised one or you're happy to give it to everyone who joins. Free shipping, a guide or a good recommendation can work just as well and won't teach people to wait for a sale.
 
@@ -373,11 +373,11 @@ Only if you promised one or you're happy to give it to everyone who joins. Free 
 
 Yes, include one. Emails that promote your business need a way out and a postal address under the US [CAN-SPAM rules](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business), and it's good manners anywhere.
 
-### What's a good subject line for a welcome email?
+### What is a good subject line for a welcome email?
 
 Name the useful thing inside. "Your 10% off, and which candle to start with" gives people a reason to open. A plain "Welcome to our newsletter" still works, so don't let the subject line hold you up.
 
-## Get started
+## How do you get started with Claritia?
 
 Pick the example closest to your business, copy it into a blank document and change every detail that isn't true for you. You'll have a first draft in about ten minutes.
 

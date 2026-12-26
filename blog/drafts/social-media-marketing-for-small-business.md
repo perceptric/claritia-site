@@ -1,5 +1,5 @@
 ---
-title: Social Media Marketing for Small Business: The Complete Guide (2027)
+title: Social Media Marketing for Small Business: How to Start (2027)
 description: A social media guide for owners with about three hours a week. Pick your networks, plan what to post, copy our captions and see what tools really cost.
 category: Social
 kind: social
@@ -12,7 +12,7 @@ That's the whole job. The rest of this guide shows you how to do each part, usin
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to turn one bit of news into a post for each network you use.
 
-## Main points
+## Key takeaways
 
 - Start with one network you can keep up for six months. You can add a second once the first feels easy.
 - Decide what you'd like people to do, such as call, visit or sign up. That makes every later choice simpler.
@@ -28,7 +28,7 @@ It's slower at bringing in sales this week. A post reaches only some of your fol
 
 Give yourself a fair test, too. Three months of steady posting will tell you far more than two busy weeks.
 
-## Step 1: Choose one or two networks
+## Step 1: Choose a social network for a small business
 
 Being everywhere sounds sensible until you're writing for five apps on a Sunday night. Pick by asking where your customers already go when they're thinking about your kind of thing.
 
@@ -45,13 +45,13 @@ Not sure? Ask your next ten customers which app they opened this morning. It fee
 
 Our shoe shop picks Facebook, because its customers are local, and Instagram, because worn boots turning new again make great photos. It can share most posts on both, with small changes.
 
-## Step 2: Pick one goal you can count
+## Step 2: Set a social media marketing goal
 
 "Get our name out there" is hard to measure, so you never know if it's working. Try finishing this sentence: "In three months, I'd like social media to bring me ___."
 
 For the shop, that's "ten repair requests a month." For you it might be table bookings, quote requests or people on your email list. Choose something that already matters to the business. Followers can grow for a year without a single one of them buying, which is why we'd leave that number out of the goal.
 
-## Step 3: Make your profile answer the first question
+## Step 3: Set up a social media profile for a small business
 
 A stranger who taps your name wants to know if you're for them. Spend half an hour here before you post, since every good post sends people to this page.
 
@@ -61,7 +61,7 @@ A stranger who taps your name wants to know if you're for them. Spend half an ho
 - **Link:** send people to one page where they can act. A long menu of links makes them choose, and many will leave.
 - **Three pinned or recent posts:** show your best work, your prices or how it works, and the people behind the counter.
 
-## Step 4: Know what to post
+## Step 4: Choose what to post on social media
 
 Most owners run out of ideas because they start from "what should I post?" Starting from a type of post is much easier. Here are five, with captions you can adapt.
 
@@ -75,7 +75,7 @@ Most owners run out of ideas because they start from "what should I post?" Start
 
 A comfortable mix is four helpful or interesting posts for every offer. People stay for the first four, so they're still around to see the fifth. Ask before you share a customer's name or photo, and save their yes somewhere you can find it.
 
-### Collect a month of photos in one hour
+### How to take photos for social media posts
 
 Taking photos is the part that stalls people. It's easier in one go. Once a month, set aside an hour and look for these:
 
@@ -88,7 +88,7 @@ Taking photos is the part that stalls people. It's easier in one go. Once a mont
 
 Your phone is fine. Stand near a window, wipe the lens first, and take more than you think you need.
 
-## Step 5: Fit it into three hours a week
+## Step 5: Make a weekly social media schedule
 
 Here's how the shoe shop does it. The times add up to 180 minutes, and most of the work happens on Monday, so a busy Thursday can't knock it over.
 
@@ -107,15 +107,15 @@ If you only have one hour, write one post and keep the replies. A quiet page whe
 
 *A week planned in Claritia, with room left for the unexpected. The company is sample data.*
 
-### How often should you post?
+### 1. Decide how often to post
 
 Two or three times a week is a realistic start. Buffer studied 9.6 million Instagram posts and [suggests three to five a week](https://buffer.com/resources/when-is-the-best-time-to-post-on-instagram/) once you're up to it. Pick the number you could manage in your busiest month, because long silences are what make people wonder if you've closed.
 
-### What time should you post?
+### 2. Decide what time to post
 
 The big studies disagree with each other more than you'd expect. [Sprout Social](https://sproutsocial.com/insights/best-times-to-post-on-instagram/) points to weekday afternoons on Instagram, while Buffer sees most evenings do well. A fair way to begin is to choose two times when your customers are likely to be free, keep to them for a month, and then compare.
 
-## Step 6: Reply like you would at the counter
+## Step 6: Reply to comments on social media
 
 Answering people is the cheapest marketing you'll ever do, because everyone else can read it too. Try to reply within a working day. These three cover the awkward moments.
 
@@ -133,7 +133,7 @@ Answering people is the cheapest marketing you'll ever do, because everyone else
 
 Then leave it there. One calm answer is for everyone reading, and you don't owe anyone a second round.
 
-## Step 7: Give followers somewhere to go
+## Step 7: Get leads from social media
 
 This is where social media starts paying you back. Each week, let one post point to a single next step, such as a form for a repair quote. Keep it short, because every extra question gives people a reason to stop. Our [lead capture form examples](/blog/lead-capture-form-examples) show how little you need to ask.
 
@@ -141,7 +141,7 @@ Then keep in touch by email. If an app changes its rules next year, your list co
 
 Here's how that looks for the shop: a boot photo on Tuesday, a link to "send us a picture for a price," a thank-you email with the quote, and a note in October about winter soles. Each piece is small. Together they carry a person from "nice boots" to "here are mine."
 
-## Step 8: Check four numbers once a month
+## Step 8: Measure social media marketing results
 
 Looking daily will only make you nervous, since single posts bounce around for no clear reason. Once a month is plenty.
 
@@ -154,7 +154,7 @@ Say the shop posted 12 times in March. The posts sent 140 people to the form, 21
 
 Write one sentence each month: "People liked ___, so we'll do more of it." After six of those you'll have a strategy that came from your own customers.
 
-## What do the tools cost?
+## How much do social media marketing tools cost?
 
 You can begin with nothing. Once posting by hand becomes a chore, a scheduler lets you write everything in one sitting. These are prices for one person with three accounts, read from each company's page on December 22, 2026.
 
@@ -171,13 +171,13 @@ Our shoe shop could happily stay on Meta Business Suite for its first few months
 
 Claritia writes a version of your news for LinkedIn, Instagram, X and Facebook, then waits for your approval. It doesn't post to TikTok, YouTube or Pinterest, so choose Buffer or Metricool if those are your main stage.
 
-## Should you let AI write your posts?
+## Should a small business use AI to write social media posts?
 
 It's a good helper for first drafts, especially on a day when you're tired. It can't know that Dee guards the green thread, though, and details like that are what people come back for. Try giving it the real story in one or two sentences, and let it do the shaping.
 
 A useful habit is to read each draft out loud. If you wouldn't say it to a customer, change it. If you're curious how far this can go, our piece on [agentic marketing](/blog/agentic-marketing) explains tools that plan a whole campaign and check with you before anything goes out.
 
-## Your first 30 days
+## How to start social media marketing in 30 days
 
 - **Days 1 to 3:** choose your network, write your goal and tidy your profile.
 - **Days 4 to 7:** do the one-hour photo session and publish your first post.
@@ -188,33 +188,33 @@ A useful habit is to read each draft out loud. If you wouldn't say it to a custo
 
 The second week is usually the hardest. The excitement has gone and the results haven't arrived yet. That's normal, and it passes.
 
-## Questions
+## FAQs about social media marketing for small businesses
 
 ### Which social media is best for a small business?
 
 The one your customers use and you can keep up. For local services that's often Facebook. For work people enjoy looking at, it's Instagram, and for selling to companies, LinkedIn.
 
-### How much time does social media take?
+### How much time does social media marketing take?
 
 Plan for about three hours a week with two networks and three posts. You can do it in one hour if you post once and answer your messages.
 
-### Do I need to pay for ads?
+### Does a small business need to pay for social media ads?
 
 You can get going without them. If a normal post does well by itself, that's a good one to put a small budget behind, since you already know people like it.
 
-### How long until I see results?
+### How long does social media marketing take to work?
 
 Give it about three months. You'll probably see replies first, then visits, then sales. Businesses that people need only now and then can take longer.
 
-### Can I post the same thing on every network?
+### Can you post the same thing on every social network?
 
 You can share the same idea, and it helps to change the words. A LinkedIn reader might want the lesson, while someone on Instagram mostly wants to see the boots.
 
-### What should I do if nobody likes my posts?
+### What should you do if nobody likes your social media posts?
 
 Keep the goal in view, because quiet followers buy things too. Then try showing more people and more finished work, and ask a real question at the end of a post now and then.
 
-## Get started
+## How do you get started with Claritia?
 
 Open your phone and find one photo of work you're proud of. Write two sentences under it: what it was, and why it mattered to the person who asked for it. That's your first post, and it's better than a perfect plan you haven't begun.
 

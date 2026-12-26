@@ -12,7 +12,7 @@ You'll want to embed a form from another tool when the questions should change f
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form for your Framer site that answers people while you're designing.
 
-## Main points
+## Key takeaways
 
 - Framer's form has more than ten input types, and you can design every state, from the empty box to the error message.
 - Answers go to email, Google Sheets or a webhook. We found no built-in HubSpot or Salesforce connection on Framer's forms or pricing pages.
@@ -20,7 +20,7 @@ You'll want to embed a form from another tool when the questions should change f
 - An embedded form takes two lines of code and an Embed component.
 - You need a paid Framer plan for your own domain, from $10 a month at the yearly price.
 
-## Framer's form or an embedded one?
+## Should you use a Framer form or an embedded form?
 
 | What you need | Framer's form | An embedded form |
 |---|---|---|
@@ -35,7 +35,7 @@ You'll want to embed a form from another tool when the questions should change f
 
 "Not listed" means exactly that. We read Framer's [forms announcement](https://www.framer.com/updates/forms) and its [pricing page](https://www.framer.com/pricing) on December 22, 2026, and Framer adds features often. If one of those rows decides it for you, take a quick look in your own project first.
 
-## What Framer's own form does well
+## What can Framer forms do?
 
 The best part is control. In many form tools you choose a theme and change the colors. In Framer you draw the form the same way you draw the rest of the page.
 
@@ -51,7 +51,7 @@ The best part is control. In many form tools you choose a theme and change the c
 
 [![Framer home page](/assets/blog/tools/framer.webp)](https://www.framer.com/)
 
-## Add a Framer form to your page
+## How to add a form in Framer
 
 We're describing these in general terms, because the pages we read explain what the form does and don't list each click. Labels in your version may be a little different.
 
@@ -68,7 +68,7 @@ A small tip for step 4: put the page name in the subject line, such as "Contact 
 
 There are two roads, and the right one depends on how attached you are to the form you've drawn.
 
-### Keep your Framer form and use the webhook
+### 1. Send Framer form leads with a webhook
 
 A webhook is a message one app sends to another the moment something happens. Framer can send one for each answer. Your CRM needs that message in its own format, though, so a tool like Zapier usually sits in between and does the translating.
 
@@ -76,7 +76,7 @@ You'd set up three things: a webhook address in the middle tool, that address in
 
 It works well once it's running. Keep in mind that it's one more service to look after. If you rename a field in Framer, check the middle step too.
 
-### Embed a form that already connects
+### 2. Embed a form in Framer
 
 Here the form tool sends the contact itself, so there's nothing in the middle. You give up a little design freedom in return.
 
@@ -100,7 +100,7 @@ The script loads after the page does, so your visitors see your design first. It
 
 Then connect your CRM once. HubSpot and ten other CRMs are included from Growth, at $49 a month or $39 billed yearly. Salesforce is on Scale, at $399 or $319 billed yearly. Logic, multiple pages and embeds are on every plan. Follow-up emails are too, and writing them in your own words starts on Growth.
 
-## One site, two forms: an example
+## What is an example of forms on a Framer site?
 
 Picture a small architecture studio with a beautiful Framer site and two very different kinds of visitor.
 
@@ -120,7 +120,7 @@ Asking for contact details last is deliberate. By page four, people have describ
 
 The family then gets an email that explains how a first visit works. The developer gets a call. If you'd like to plan your own version, our guide to [multi-step forms](/blog/multi-step-form) goes deeper into page order.
 
-### The email the family receives
+### What is an example of a follow-up email after a Framer form?
 
 > **Subject:** Your home addition, and what happens next
 >
@@ -137,7 +137,7 @@ The family then gets an email that explains how a first visit works. The develop
 
 You write it once and approve it, and then it goes out within moments of each request.
 
-## What it costs on Framer's side
+## How much do Framer forms cost?
 
 Embeds and forms don't have their own line on Framer's pricing page, and it doesn't mention a cap on submissions. These are the parts that will affect you:
 
@@ -151,7 +151,7 @@ Framer describes the free plan as ideal for non-commercial use, and it runs on a
 
 There's also an add-on for testing two versions of a page and following visitors from view to submit. It's $50 for each 500,000 events, and it's listed for Pro. A submission through a tracked form counts as one event.
 
-## Before you publish
+## What should you check before you publish a Framer form?
 
 Whichever form you choose, run through this list. Each line is something that's easy to miss on a big screen.
 
@@ -163,7 +163,7 @@ Whichever form you choose, run through this list. Each line is something that's 
 - A test answer arrived everywhere it should: inbox, sheet, CRM.
 - If the form is embedded, it still looks right on your smallest and widest page layouts.
 
-## Questions
+## FAQs about Framer forms
 
 ### Does Framer have forms?
 
@@ -181,7 +181,7 @@ The pricing page doesn't list forms as an extra or say which plan they need. You
 
 The forms page doesn't list steps as a feature. You could design your own with variants if you know Framer well. For most people, embedding a multi-step form is quicker.
 
-### Will an embedded form slow down my site?
+### Will an embedded form slow down my Framer site?
 
 Any added script does a little work. Claritia's loads after the page, so your content shows first. After you embed something, test the live page on a phone connection to be sure you're happy.
 
@@ -189,7 +189,7 @@ Any added script does a little work. Claritia's loads after the page, so your co
 
 If the tool gives you an embed code, an Embed component is the place for it. Our list of [free form builders](/blog/best-free-form-builder) compares several, and the steps are close to those in our [Webflow forms guide](/blog/webflow-forms).
 
-## Get started
+## How do you get started with Claritia?
 
 Open your site and count the forms on it. For each one, ask if a person needs to hear back within the hour. Leave the others as Framer forms, and embed one for the page where a quick reply wins you work.
 

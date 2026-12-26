@@ -12,7 +12,7 @@ Discounts are hard to compare, since a big percentage off a high price can still
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** and invite your whole committee, because every plan includes as many logins as you need.
 
-## Main points
+## Key takeaways
 
 - At 5,000 people, the price after the nonprofit discount runs from $25.20 on EmailOctopus to $85 on Mailchimp Standard.
 - GetResponse takes 50% off its monthly plans, HubSpot 40%, MailerLite 30%, Moosend 25%, EmailOctopus 20%, and Mailchimp and Campaign Monitor 15%.
@@ -20,7 +20,7 @@ Discounts are hard to compare, since a big percentage off a high price can still
 - None of these replaces a donor database. Keep your gift history there, and bring over only what your emails need.
 - Ask for the discount before you pay. Mailchimp says it won't refund earlier purchases.
 
-## What you'd pay after the discount
+## How much do email marketing platforms cost for nonprofits?
 
 We took each full monthly price and applied the discount on the company's own site. Everything was read on December 22, 2026.
 
@@ -41,7 +41,7 @@ Some discounts can be added to a yearly one, and some can't. Moosend's can, whic
 
 Two more to ask about. Zoho Campaigns is $31 for 5,000 people at full price, and its site has a question about nonprofits whose answer we couldn't open. Constant Contact and Kit wouldn't load for us at all, so please check those pages yourself.
 
-## What happens when ten volunteers need a login?
+## How much do nonprofit email platforms cost with ten users?
 
 Our example here is a tool library, where neighbors borrow drills and ladders for free. It has 5,000 people on its list and one paid coordinator. Ten others help out: someone writes the newsletter, someone runs repair night, and the treasurer checks the numbers.
 
@@ -63,7 +63,7 @@ The other three don't fit neatly. Moosend Pro stops at five team members. HubSpo
 
 It's also good to know who can do what. A new volunteer should be able to write a draft without being able to email five thousand people by accident. In Claritia, for example, a send waits until an owner approves it.
 
-## If one person does all the sending
+## Which email marketing platforms are best for nonprofits with one sender?
 
 ### 1. EmailOctopus
 
@@ -101,7 +101,7 @@ People who unsubscribe or bounce don't count, which helps with an older list ful
 
 **Think twice if** your team is growing, because of that five-person limit.
 
-## If several volunteers share the work
+## Which email marketing platforms are best for nonprofits with volunteers?
 
 ### 5. Claritia
 
@@ -125,7 +125,7 @@ You can also take gifts through a form, using your own Stripe, PayPal or Square 
 
 **Think twice if** you write weekly. Lite allows five emails per person each month. Unlimited sending starts on Essentials, which is $99.45 at 5,000 people with the discount.
 
-## If fundraising staff run on other systems
+## Which email marketing platforms are best for nonprofits with fundraising staff?
 
 ### 7. Mailchimp
 
@@ -143,7 +143,7 @@ For a larger organization with several paid staff, [HubSpot](https://www.hubspot
 
 **Think twice if** nobody has time to run it. Even at 40% off, it's a big system with a yearly commitment. There are free tools for two users if you'd like a look around first.
 
-## Four groups that shouldn't get the same email
+## How to segment a nonprofit email list
 
 Whichever tool you choose, this next part will do more for you than any feature. Give each person a tag for how they know you. Someone can have more than one.
 
@@ -174,7 +174,7 @@ Here's a thank-you the tool library could send. It's our own sample, so change a
 
 It doesn't ask for anything. Your next appeal will be easier to write, and easier to read, because this one came first.
 
-## How to get each discount
+## How to get a nonprofit discount on an email marketing platform
 
 Set aside half an hour and have a copy of your charity paperwork ready.
 
@@ -188,7 +188,7 @@ Set aside half an hour and have a copy of your charity paperwork ready.
 
 In the US, the paperwork is usually your IRS tax exemption letter. For groups in Europe, MailerLite also accepts an official government paper that shows your status. Ask when the discount starts and if it needs renewing, and keep the reply somewhere the next coordinator will find it.
 
-## Questions
+## FAQs about email marketing platforms for nonprofits
 
 ### What is the best email platform for a small nonprofit?
 
@@ -202,11 +202,11 @@ Yes. EmailOctopus and beehiiv both have free plans for up to 2,500 people, and y
 
 It does, at 15% for verified nonprofits and charities. You have to request it, and it isn't applied to past payments.
 
-### Can volunteers have their own logins?
+### Can nonprofit volunteers have their own email platform logins?
 
 They can on EmailOctopus Pro, MailerLite Power, Campaign Monitor and Claritia, which don't limit users. Others cap the number, so count your helpers before you choose.
 
-### Do we need a donor database as well?
+### Do nonprofits need a donor database and an email platform?
 
 If people give to you more than once a year, probably. A donor system keeps gift history and receipts, and an email platform handles the messages. A spreadsheet can stand in for the first while you're small.
 
@@ -214,7 +214,7 @@ If people give to you more than once a year, probably. A donor system keeps gift
 
 Once a month is a comfortable rhythm for most. Try to send at least two emails about what's been done for each one that asks for help.
 
-## Get started
+## How do you get started with Claritia?
 
 Write down two numbers: people on your list, and people who need a login. With those you can find your row in the table and the chart in about a minute. Then send one email to ask for the discount, today if you can.
 

@@ -12,7 +12,7 @@ That's the real choice here. Writing is the first of four steps in getting an em
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to go from a one-line idea to an email that looks like yours and is ready for a yes.
 
-## Main points
+## Key takeaways
 
 - Every email has four steps: write, design, approve, send. [Claritia](/platform/email) and Brew cover all of them or nearly all.
 - A chat assistant is the cheapest way to get a draft. Claude and Gemini both have free plans.
@@ -20,7 +20,7 @@ That's the real choice here. Writing is the first of four steps in getting an em
 - The prompt matters more than the tool. Give it facts, a reader and one thing to do.
 - None of them knows if what it wrote is true. A person has to check that part.
 
-## How much of the job does each one finish?
+## How do the best AI email writers compare?
 
 We read each company's website on December 22, 2026 and looked for every step by name. "Not mentioned" means exactly that, so it's worth asking if a step matters to you. ChatGPT's pricing page wouldn't open for us, so its row has gaps.
 
@@ -37,7 +37,7 @@ We read each company's website on December 22, 2026 and looked for every step by
 
 We make Claritia, so of course it does well in a table about finishing the job. If finishing isn't your problem, a cheaper tool further down may suit you better. We also haven't compared the quality of everyone's writing. That depends so much on your prompt and your taste that you're the best judge.
 
-## Start with a better prompt
+## How to write a prompt for an AI email writer
 
 You can use this with any of the eight, so let's do it first. Our example is a made-up optician called Brightwell, which has started opening late one evening a week.
 
@@ -59,7 +59,7 @@ A short request such as "write an email about our late opening" gets you a short
 
 The line about why they've put it off is what gives the email something to say. Try to include one like it every time. It's the thing you know from talking to customers, and no AI can guess it.
 
-### What a good draft looks like
+### What does a good AI-written email look like?
 
 This is our own sample, written to show what you're aiming for. It isn't the output of any tool on this page.
 
@@ -82,7 +82,7 @@ This is our own sample, written to show what you're aiming for. It isn't the out
 
 Hold your own draft next to it and look for four things. Does the subject tell people what's inside? Is there a reason it's going to this reader? Can you find every fact in your prompt? And is there only one thing to click?
 
-### Three follow-up requests that nearly always help
+### How to improve an AI-written email
 
 - **"Cut a third and keep the facts."** First drafts run long, and this one request fixes most of it.
 - **"Which sentence could be in anyone's email? Replace it or delete it."** It finds the filler for you.
@@ -90,7 +90,7 @@ Hold your own draft next to it and look for four things. Does the subject tell p
 
 When you're happy with the words, run through our [12 checks for AI emails](/blog/ai-email-marketing) before anything goes out. It covers names, dates, links and the rest.
 
-## Tools that take it all the way to sent
+## Which AI email writers can also send emails?
 
 ### 1. Claritia
 
@@ -120,7 +120,7 @@ The finished email can go out from your own domain, or you can export it to Klav
 
 **A cheaper choice makes sense if** you don't send enough to use it, or you need social posts too. The page doesn't mention those.
 
-## Assistants that write, then hand it back to you
+## Which AI chatbots can write emails?
 
 ### 3. ChatGPT
 
@@ -146,7 +146,7 @@ If your work happens in Gmail, [Gemini](https://gemini.google/subscriptions/) is
 
 **You'll still need:** an email marketing tool for anything that goes to a list. Gmail is at its best when you're writing to one person.
 
-## Writers built for marketing teams
+## Which AI email writers are made for marketing teams?
 
 ### 6. Jasper
 
@@ -168,7 +168,7 @@ With five seats for $29 a month, [Copy.ai](https://www.copy.ai/) is the best dea
 
 **You'll still need:** design, approval and sending. Its automated workflows run on credits, and the page doesn't say if the $29 plan includes any.
 
-## A helper for emails you've already written
+## Which AI tool can check emails you've already written?
 
 ### 8. Grammarly
 
@@ -182,7 +182,7 @@ Some people don't want AI to write for them. They want to write it themselves an
 
 One more name to know is [Anyword](https://www.anyword.com/pricing). It scores your copy with a guess at how well it'll do, starting at $49 a month for one person and 50 guesses. A small team will usually learn more from testing two real subject lines.
 
-## What would three people pay?
+## How much do AI email writers cost for a team of three?
 
 Here's the monthly cost for a marketing team of three, billed by the month. The last column is the part that's easy to forget.
 
@@ -199,7 +199,7 @@ A separate email tool can cost very little for a small list, or nothing at all. 
 
 As your sending grows, the copying starts to cost more than the software. A good rule is to count how many times each email gets pasted, exported or sent to someone for a look. If it's more than three, a tool that does the whole job is worth a try.
 
-## Questions
+## FAQs about AI email writers
 
 ### What is the best AI email writer?
 
@@ -217,11 +217,11 @@ Some tools can. Claritia waits for an owner to approve each one, and that's a se
 
 Often they can, when it's vague and very cheerful. Add one detail that only you would know, and cut any sentence that could come from another company. Most of the giveaway goes with it.
 
-### Should I give an AI tool my customer list?
+### Should you give an AI email writer your customer list?
 
 You don't need to for writing. Describe the group in words, such as "people who haven't visited in two years." Names and addresses can stay in your email tool, and you should read any AI tool's privacy terms before sharing more.
 
-## Get started
+## How do you get started with Claritia?
 
 Take the next email on your list and write the line that explains why your reader hasn't acted yet. Put it in the prompt above, along with your facts, and see what comes back.
 

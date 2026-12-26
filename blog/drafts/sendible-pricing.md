@@ -1,5 +1,5 @@
 ---
-title: Sendible Pricing 2027: What Agencies Pay
+title: Sendible Pricing 2027: Plans, Limits and Costs for Agencies
 description: Sendible costs $35 to $750 a month in 2027 with unlimited users on every plan. See what each client costs you, where the price steps up, and how to plan for it.
 category: Social
 kind: price
@@ -15,7 +15,7 @@ For an agency, the more useful number is what each client costs you. That runs f
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** if your clients ask for newsletters and forms along with their posts.
 
-## Main points
+## Key takeaways
 
 - [Sendible](https://www.sendible.com/pricing) prices its plans by workspaces and social profiles. A workspace usually holds one client or brand.
 - Monthly prices are $35 (Core), $99 (Plus), $199 (Premium), $299 (Elite) and $750 (Enterprise).
@@ -39,7 +39,7 @@ Sendible shows the yearly price for Core and Premium. For the other three we too
 
 [![Sendible's homepage, a social media tool for agencies](/assets/blog/tools/sendible.webp)](https://www.sendible.com/)
 
-## What does each client cost you?
+## How much does Sendible cost per client?
 
 Divide the plan by the number of clients you really have, and you'll see where the comfortable spots are.
 
@@ -60,7 +60,7 @@ The fourth, eighth and sixteenth clients are the expensive ones. Winning a fourt
 
 You can use that when you quote. If you're at three clients and talking to a fourth, price the work as if each client costs you $50. As you fill the plan, the difference becomes your margin.
 
-### A small worksheet for your fees
+### How to work out your Sendible cost per client
 
 1. Write down your Sendible plan and divide it by your clients today.
 2. Do the same with one more client. If the second number is higher, you're at a step.
@@ -69,7 +69,7 @@ You can use that when you quote. If you're at three clients and talking to a fou
 
 If the tool is more than a small slice, the client may be too small for your current plan, or the fee may need a gentle review.
 
-## What do you get on each plan?
+## What does each Sendible plan include?
 
 **Core** has unlimited scheduling and AI writing, bulk scheduling, comment replies and standard reports. It's meant for one or two brands or locations.
 
@@ -83,7 +83,7 @@ If the tool is more than a small slice, the client may be too small for your cur
 
 You can put your own brand on the whole product with the white label add-on. It's sold for Elite and Enterprise only, and the price isn't shown.
 
-## Three teams, priced
+## What are examples of Sendible costs for different teams?
 
 We've invented these to test the plans, using monthly billing.
 
@@ -95,7 +95,7 @@ We've invented these to test the plans, using monthly billing.
 
 In all three cases the number of people makes no difference. An agency with twelve staff pays the same as one with two, and that's where Sendible stands out. On [Hootsuite's Professional plan](/blog/hootsuite-pricing), three people alone would be $597 at the yearly rate.
 
-## Which limit should you watch?
+## What are the workspace and profile limits on Sendible?
 
 There are two, and agencies often reach the first one sooner.
 
@@ -104,13 +104,27 @@ There are two, and agencies often reach the first one sooner.
 
 The daily posting limit is high enough that few people will notice it. Even Core allows 100 posts a day.
 
-## How to pay less
+## How to pay less for Sendible
 
-1. **Fill the plan you have.** Before your eighth client arrives, see if one of the first seven is winding down. Staying on Premium keeps $100 a month in your pocket.
-2. **Put sister brands in one workspace.** Two cafés with the same owner might share one, provided they fit within the profiles and you don't mind seeing them together.
-3. **Pay yearly after a steady quarter.** The 15% saving on Premium is $360 a year. It's best to wait until your client list has settled.
-4. **Ask for a custom plan if you're between sizes.** Sendible invites you to do that. Sixteen clients on a 50-client plan is a fair reason to call.
-5. **Use the trial with a real client.** You get 14 days without a card, and there's no contract afterward.
+### 1. Use every profile in your plan
+
+Before your eighth client arrives, see if one of the first seven is winding down. Staying on Premium keeps $100 a month in your pocket.
+
+### 2. Put sister brands in one workspace
+
+Two cafés with the same owner might share one, provided they fit within the profiles and you don't mind seeing them together.
+
+### 3. Pay yearly after a steady quarter
+
+The 15% saving on Premium is $360 a year. It's best to wait until your client list has settled.
+
+### 4. Ask for a custom plan if you're between sizes
+
+Sendible invites you to do that. Sixteen clients on a 50-client plan is a fair reason to call.
+
+### 5. Test the trial with a real client
+
+You get 14 days without a card, and there's no contract afterward.
 
 If you work for a charity, its pricing page has a question on discounts. The answer didn't come through in what we read, so do ask.
 
@@ -122,7 +136,7 @@ Look closely at the network list first. It covers Instagram, Facebook, TikTok, X
 
 If you'd like to compare, [Metricool](/blog/metricool-pricing) holds up to 15 brands for $67 a month with unlimited team members, though X is extra. Our list of [Sendible alternatives](/blog/best-sendible-alternatives) has more.
 
-## Where Claritia fits for agencies
+## How much does Claritia cost compared with Sendible?
 
 Neither tool charges for people, so this comparison is about what's in the box. At monthly rates:
 
@@ -144,7 +158,7 @@ The way you work changes too. You type what a client is launching, and Claritia 
 
 Two things to check before you switch. Claritia only publishes to LinkedIn, Instagram, X and Facebook, so a client on TikTok or Google Business would still need another tool. And because we charge for each client's workspace, your bill grows with every client you win. If your list is long, write to hello@tryclaritia.com before you sign up. There's more on our page [for agencies](/solutions/agencies).
 
-## Questions
+## FAQs about Sendible pricing
 
 ### How much is Sendible per month?
 
@@ -158,19 +172,19 @@ No. All five plans have unlimited users, and that includes clients and freelance
 
 No free plan is shown. You can try it for 14 days, and it doesn't ask for a card.
 
-### What is a workspace?
+### What is a workspace in Sendible?
 
 It's a separate space for one brand, client or location, with its own social profiles. Core has one and Enterprise has fifty.
 
-### Can I cancel at any time?
+### Can you cancel Sendible at any time?
 
 Sendible says there's no contract and you can cancel when you like. If you've paid for a year, ask what happens to the months you haven't used.
 
-### Does Sendible include X?
+### Does Sendible support X (Twitter)?
 
 Yes. X is in its list of supported networks, and we saw no added charge for it.
 
-## Get started
+## How do you get started with Claritia?
 
 Make a table with your clients down the side and their number of profiles next to each name. Count the names, then add the profiles. The larger of the two needs decides your plan, and you'll see right away how close you are to the next step.
 

@@ -12,7 +12,7 @@ We'll give you real tool prices, because companies publish them. Freelancers and
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to have the first drafts written for you, so the hours shrink before you hire anyone.
 
-## Main points
+## Key takeaways
 
 - For a team of three with eight accounts, the same job costs $40 to $897 a month depending on the tool you choose.
 - Your own time is part of the cost. Count it, even if no one sends you a bill.
@@ -22,7 +22,7 @@ We'll give you real tool prices, because companies publish them. Freelancers and
 
 We read the tool prices on December 22, 2026, each from the company that sets it. They're US dollar amounts without tax.
 
-## Route 1: Do it yourself with a tool
+## How much does it cost to manage social media yourself with a tool?
 
 Here's what ten tools would charge three different teams each month. We used yearly billing wherever the page shows it.
 
@@ -67,7 +67,7 @@ Sprout Social: 897
 note: Yearly billing, except Sendible, which shows only its monthly price for this plan. X add-ons aren't included.
 :::
 
-## How much time does it take?
+## How much time does social media management take?
 
 This cost is easy to miss, because the hours are spread over the whole month and never feel like much. Below is an example for a small shop posting three times a week, or about twelve posts a month.
 
@@ -83,7 +83,7 @@ This cost is easy to miss, because the hours are spread over the whole month and
 
 Your minutes will be different, and that's the point of writing them down. Try timing yourself for one normal week, then multiply by four. In this example, writing and photos take more than half of the time.
 
-## Route 2: Hire a freelancer
+## How do freelance social media managers charge?
 
 A freelancer usually charges by the hour, by the post or a flat amount each month. To compare them, turn everything into hours. The table shows what different rates come to. The rates are round numbers to make the sums easy, so swap in the ones you're quoted.
 
@@ -95,7 +95,7 @@ A freelancer usually charges by the hour, by the post or a flat amount each mont
 
 Then add two costs that often get left out. The first is your own time to brief them and check posts, which might be an hour or two a month. The second is their login.
 
-### What does it cost to give a freelancer access?
+### How much does it cost to add a freelancer to a social media tool?
 
 This depends on how your tool counts people. These examples assume one owner with five accounts who adds one helper, at yearly rates.
 
@@ -109,7 +109,7 @@ This depends on how your tool counts people. These examples assume one owner wit
 
 Over a year, the last row adds up to $1,548. So ask about seats before you agree on a start date.
 
-## Route 3: Hire an agency
+## How do social media agencies charge?
 
 An agency normally asks for a monthly fee and gives you a small team, such as a planner who works with a writer and a designer. You're paying for a wider set of skills and for not having to manage each person.
 
@@ -125,7 +125,7 @@ Before you sign, it's worth asking about:
 
 Some agencies now use AI for much of the writing. Our guide to [AI marketing agencies](/blog/ai-marketing-agency) explains what that changes for you.
 
-## A message that gets you quotes you can compare
+## How to ask for a social media management quote
 
 Quotes are hard to compare when each one covers different work. If you send the same list to three people, their answers will line up. Copy this and change the parts in brackets.
 
@@ -147,7 +147,7 @@ Quotes are hard to compare when each one covers different work. If you send the 
 
 When the answers come back, divide each price by the number of posts. That gives you a cost per finished post, which is the easiest number to hold next to another quote.
 
-## Which route makes sense for you?
+## Which is best for social media, a tool, a freelancer or an agency?
 
 | If this sounds like you | Try this first |
 |---|---|
@@ -159,7 +159,7 @@ When the answers come back, divide each price by the number of posts. That gives
 
 That last row can feel slow. It's still a useful step, because you'll know which posts your customers respond to, and you can hand that to whoever comes next.
 
-## A middle path: let software do the first draft
+## How does Claritia help with social media management costs?
 
 Writing is one of the largest rows in the time table, so it's a good one to shorten. [Claritia](/) reads your website to learn how you sound. You type one idea, and it writes a post for each network and suggests a time. You change what you don't like, and nothing is published until you approve it.
 
@@ -169,7 +169,7 @@ Writing is one of the largest rows in the time table, so it's a good one to shor
 
 The Growth plan costs $49 a month, or $39 if you pay for the year. That includes five social accounts, forms and 10,000 emails, and your freelancer can join for free. Photos and judgment are still your job. If TikTok or YouTube is where your customers are, one of the other tools above will suit you better.
 
-## Questions
+## FAQs about social media management costs
 
 ### What is a reasonable price for social media management?
 
@@ -179,23 +179,23 @@ One you can explain. Work out your hours, multiply by the rate you're quoted, an
 
 For one person with four accounts, paid plans in our table run from $10 to $80 a month on yearly billing. Free plans exist too, such as Buffer's for three accounts.
 
-### Is it cheaper to do social media myself?
+### Is it cheaper to do social media management yourself?
 
 In cash, yes. In time, it depends on what else you'd do with those hours. If you could be serving paying customers, a freelancer may cost you less.
 
-### Can I hire someone for a few posts?
+### Can you hire a freelancer for a few social media posts?
 
 Often, yes. Ask for a price for one month of posts as a trial. You'll both find out if it works before anyone commits.
 
-### Do I need a paid tool if I hire an agency?
+### Do you need a social media tool if you hire an agency?
 
 Usually not, because many use their own. Ask whether it's in the fee, and make sure you can see the calendar and approve posts.
 
-### How many posts should I pay for?
+### How many social media posts should you pay for each month?
 
 Start with the number you could keep up for six months. For many small businesses, two or three good posts a week is plenty. Our [guide to social media for small businesses](/blog/social-media-marketing-for-small-business) can help you plan them.
 
-## Get started
+## How do you get started with Claritia?
 
 This week, time yourself. Keep a note on your phone and write down the minutes each time you plan, write, post or reply. By Friday you'll have a number that makes every quote easier to judge.
 

@@ -15,7 +15,7 @@ What makes the bill pleasant to live with is the size of the steps. Zoho adds co
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** if you'd like the campaign planned and written for you, along with the social posts.
 
-## Main points
+## Key takeaways
 
 - [Zoho Campaigns](https://www.zoho.com/campaigns/pricing.html) is free for up to 500 contacts and 2,000 emails a month, with five users.
 - Standard starts at $4 a month and Professional at $6, both for 500 contacts. Billed yearly, that's $3 and $4.50.
@@ -25,7 +25,7 @@ What makes the bill pleasant to live with is the size of the steps. Zoho adds co
 
 Prices were read on Zoho's page on December 22, 2026, in US dollars.
 
-## Zoho Campaigns prices by list size
+## How much does Zoho Campaigns cost?
 
 | Contacts | Standard, monthly | Standard, yearly | Professional, monthly | Professional, yearly |
 |---|---|---|---|---|
@@ -40,7 +40,7 @@ The yearly columns show the price per month when you pay for twelve months at on
 
 [![Zoho Campaigns' homepage, showing its email marketing tools](/assets/blog/tools/zoho-campaigns.webp)](https://www.zoho.com/campaigns/)
 
-## Why do the small steps matter?
+## How does the Zoho Campaigns price go up with more contacts?
 
 Many email tools group list sizes into wide bands. Go one person over, and you're paying for thousands of contacts you don't have yet.
 
@@ -50,7 +50,7 @@ Compare that with Mailchimp, where the sizes go straight from 5,000 to 10,000 co
 
 Here's a plain example. A tutoring center has 5,000 parents on its list, and 300 more join at a school fair. On Zoho it moves up one notch, to the size for 5,001 to 6,000. That makes it easier to run a sign-up drive without worrying about what the new names will cost.
 
-## Standard or Professional?
+## What is the difference between Zoho Campaigns Standard and Professional?
 
 Standard covers newsletters well. You get A/B tests, more than 120 templates, builders for text and WhatsApp campaigns, and room for 10 users.
 
@@ -80,7 +80,7 @@ If you have 1,000 contacts or fewer, Professional is worth trying even if you're
 
 Before you settle on Standard, open the comparison table on Zoho's page and look at the row called "Email marketing automation". It shows which workflow steps each plan has. We couldn't read the marks in that table, and it's the detail most likely to change your mind.
 
-## What isn't in the price?
+## What are the hidden costs of Zoho Campaigns?
 
 **Texts and WhatsApp.** The plans include the tools for building these campaigns. The messages themselves use credits, and you buy those separately.
 
@@ -92,13 +92,27 @@ Before you settle on Standard, open the comparison table on Zoho's page and look
 
 **Daily limits.** "Unlimited" describes your month. Zoho's page has a question about how many emails you can send per day, though the answer wasn't in what we saved. If you plan to reach 50,000 people in one morning, ask support first.
 
-## How to keep the bill low
+## How to pay less for Zoho Campaigns
 
-1. **Stay on the free plan until you hit a wall.** Five hundred contacts, 2,000 emails and five users is a kind starting point. It covers a weekly newsletter to 500 people.
-2. **Pay yearly once you're settled.** The 25% saving is larger than most tools offer. At 5,000 contacts on Standard it's worth $93 over the year.
-3. **Trim your list near a step.** Because steps are only 1,000 wide, removing 150 people who never open can be enough to drop you down one.
-4. **Try both plans in the trial.** It lasts 14 days and doesn't need a card, so build the workflow you have in mind and see if it earns the difference.
-5. **Check what else you pay Zoho for.** If you use several of its apps, ask whether they come cheaper together. It's a short email that could save you money every month.
+### 1. Stay on the free plan at first
+
+Five hundred contacts, 2,000 emails and five users is a kind starting point. It covers a weekly newsletter to 500 people.
+
+### 2. Pay yearly once you're settled
+
+The 25% saving is larger than most tools offer. At 5,000 contacts on Standard it's worth $93 over the year.
+
+### 3. Trim your list near a step
+
+Because steps are only 1,000 wide, removing 150 people who never open can be enough to drop you down one.
+
+### 4. Try both plans in the trial
+
+It lasts 14 days and doesn't need a card, so build the workflow you have in mind and see if it earns the difference.
+
+### 5. Check what else you pay Zoho for
+
+If you use several of its apps, ask whether they come cheaper together. It's a short email that could save you money every month.
 
 ## Who is Zoho Campaigns best for?
 
@@ -106,7 +120,7 @@ It suits teams that watch every dollar and don't mind spending a little time lea
 
 It may be a harder fit if you want someone, or something, to do the planning and writing with you. The price covers the tool, and you bring the ideas, the calendar and the hours.
 
-## What does Claritia cost at the same sizes?
+## How much does Claritia cost compared with Zoho Campaigns?
 
 [Claritia](/platform/campaigns) charges by emails sent, so here's the cost when everyone on your list gets four emails a month.
 
@@ -130,7 +144,7 @@ Already on Zoho for sales? Claritia also connects to [Zoho CRM](/integrations/zo
 
 *You describe the form and Claritia lays it out. The coffee tasting shown here is sample data.*
 
-## Questions
+## FAQs about Zoho Campaigns pricing
 
 ### Is Zoho Campaigns free forever?
 
@@ -140,7 +154,7 @@ Yes, that's how Zoho describes it. The plan covers up to 500 contacts and 2,000 
 
 $49 a month on Standard or $81 on Professional. With yearly billing, it's $36.75 or $60.75 a month.
 
-### Does Zoho Campaigns limit how many emails I send?
+### Does Zoho Campaigns have an email sending limit?
 
 Paid plans have unlimited sends. The free plan stops at 2,000 a month.
 
@@ -156,7 +170,7 @@ Zoho lists that question on its pricing page, but we weren't able to read the an
 
 Zoho charges for contacts and lets you send freely. Brevo charges for emails and lets you pick a volume. If you write weekly, start with Zoho. For a large list you write to once a month, our [Brevo pricing guide](/blog/brevo-pricing) will help you check the other way.
 
-## Get started
+## How do you get started with Claritia?
 
 Count your contacts, find the row that fits, and spend a few days with the trial on whichever plan you're leaning toward. It's an easy one to try, since even a wrong guess costs very little.
 

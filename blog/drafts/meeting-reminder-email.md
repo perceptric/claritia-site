@@ -14,7 +14,7 @@ A short reminder the day before changes that. It brings the meeting back to mind
 
 Below are 8 meeting reminder email templates for B2B meetings, the steps to send one, and tools that send them for you.
 
-## Main points
+## Key takeaways
 
 - A meeting reminder email confirms the time, the link and what the meeting is for, and offers a way to reschedule.
 - Send the first reminder a day before and a second one about an hour before.
@@ -28,7 +28,7 @@ A meeting reminder email is a short message sent before a scheduled meeting to c
 
 It's different from the calendar invite. The invite holds the time. The reminder gives the reason to show up and a way to move the time if it no longer works. For client appointments like consultations or classes, see our [appointment reminder templates](/blog/appointment-reminder-templates) instead.
 
-## What a good meeting reminder email includes
+## What should a meeting reminder email include?
 
 - **A subject line with the time.** People should see when the meeting is without opening the email.
 - **The meeting name and who's on it.** Especially when a new person joins from your side.
@@ -37,7 +37,7 @@ It's different from the calendar invite. The invite holds the time. The reminder
 - **A way to reschedule.** A link, so a conflict turns into a new time.
 - **Something to prepare, if needed.** A question to think about, or who else to bring.
 
-## How to send a reminder email
+## How to send a meeting reminder email
 
 Seven steps, with an example at the end:
 
@@ -51,7 +51,7 @@ Seven steps, with an example at the end:
 
 Example: "Subject: Tomorrow at 10am: intro call with {your company}. Hi {first name}, a quick reminder that we're talking tomorrow, {date}, at 10am {time zone}. Here's the link: {video link}. We'll spend 20 minutes on {their goal}. If the time no longer works, pick another here: {reschedule link}. {your name}"
 
-## 8 meeting reminder email templates
+## What are 8 meeting reminder email templates?
 
 Each template has a line on when to send it, the email itself and why it works. Swap the words in curly brackets for your own details.
 
@@ -137,7 +137,7 @@ Each template has a line on when to send it, the email itself and why it works. 
 
 **Why it works:** It asks for prep in one line and gives people who can't join a way to still take part.
 
-### 5. Second reminder, an hour before
+### 5. One-hour meeting reminder
 
 **When to send it:** About an hour before any meeting.
 
@@ -155,7 +155,7 @@ Each template has a line on when to send it, the email itself and why it works. 
 
 **Why it works:** Short enough to read on a phone between meetings, with the link right at the top.
 
-### 6. Polite nudge when someone hasn't confirmed
+### 6. Meeting confirmation reminder
 
 **When to send it:** Two or three days before, when the invite still shows no reply.
 
@@ -171,7 +171,7 @@ Each template has a line on when to send it, the email itself and why it works. 
 
 **Why it works:** It asks for a one-word answer and makes changing the time easy, so you find out early instead of on the day.
 
-### 7. Reminder after a reschedule
+### 7. Rescheduled meeting reminder
 
 **When to send it:** Right after the meeting moves, and again a day before the new time.
 
@@ -189,7 +189,7 @@ Each template has a line on when to send it, the email itself and why it works. 
 
 **Why it works:** It clears up which time counts, which stops people from joining the old slot.
 
-### 8. Reminder a week ahead
+### 8. One-week meeting reminder
 
 **When to send it:** A week before a meeting that was booked a month or more ago.
 
@@ -207,7 +207,7 @@ Each template has a line on when to send it, the email itself and why it works. 
 
 **Why it works:** Meetings booked far ahead are the easiest to forget. A week's notice leaves time to move it without a scramble.
 
-## When to send each meeting reminder
+## When should you send a meeting reminder email?
 
 | Reminder | When to send | Goal |
 |---|---|---|
@@ -219,11 +219,11 @@ Each template has a line on when to send it, the email itself and why it works. 
 
 If the meeting doesn't happen at all, a no-show follow-up comes next. Our [sales follow-up email templates](/blog/sales-follow-up-email) include one, plus emails for after a demo and after a call.
 
-## Tools that send meeting reminders for you
+## Which tools can send meeting reminder emails?
 
 Writing each reminder by hand works for a few meetings a week. Once your team books more, scheduling tools send them from the booking. Prices checked November 2026.
 
-### Claritia
+### 1. Claritia
 
 [Claritia](/) is a forms, scheduling and follow-up app built for small B2B teams that want every lead from their website to reach the right rep and book a meeting before they leave the page.
 
@@ -243,7 +243,7 @@ For reminders and follow-ups, here's what each plan includes:
 
 Claritia has a smaller marketplace, and its Zapier and Make apps aren't listed yet. Built-in SMS reminders on Pro and Business are still coming soon. For now, texts go through your own Twilio number on Starter and up.
 
-### HubSpot Meetings
+### 2. HubSpot Meetings
 
 [HubSpot Meetings](https://www.hubspot.com/products/sales/schedule-meeting) is the meeting scheduler inside HubSpot's CRM, built for sales and service teams that want prospects to book time and have every meeting recorded. You connect a Google or Office 365 calendar, then share a booking link or embed it on a web page or in live chat.
 
@@ -253,7 +253,7 @@ It supports round robin and group meeting links, logs booked meetings on contact
 
 Each scheduling page can send a booking confirmation and up to three reminder emails before the meeting, timed in weeks, days, hours or minutes. Reminders only go out when your calendar is connected, and changing their subject and text needs an assigned Sales or Service seat.
 
-### Calendly
+### 3. Calendly
 
 [Calendly](https://calendly.com/) is scheduling software for professionals and teams who want people to book meetings without trading emails. You connect your calendars, set hours, buffers, and daily limits, and share booking links for one-on-one, multi-host, or group meetings.
 
@@ -263,21 +263,21 @@ It sends email and text reminders, offers routing forms that send website leads 
 
 Automatic reminders aren't on Calendly's free plan. They start on Standard at $10 a seat a month billed yearly, and Teams, at $16 a seat a month billed yearly, adds round robin and lead routing.
 
-## Questions
+## FAQs about meeting reminder emails
 
-### How do you write a reminder email for a meeting?
+### How do you write a meeting reminder email?
 
 Put the meeting name and time in the subject line. In the email, give the day, date, time zone and link, one line on what you'll cover, and a reschedule link. Sign it from the host.
 
-### How do you send a reminder email politely?
+### How do you send a meeting reminder politely?
 
 Keep it short, thank them for their time, and make changing the time easy. "Wanted to check the time still works" reads as helpful. "Don't forget" can read as a scold.
 
-### When should you send a meeting reminder email?
+### How long before a meeting should you send a reminder email?
 
 A day before and about an hour before. For meetings booked weeks ahead, add one a week out. If someone hasn't accepted the invite, nudge them two or three days before.
 
-### What is a good subject line for a meeting reminder?
+### What is a good subject line for a meeting reminder email?
 
 The meeting name and time, such as "Tomorrow at 2pm: {company} demo" or "Starting in an hour: weekly check-in." Plain subjects tell people what's inside before they open it.
 
@@ -285,11 +285,11 @@ The meeting name and time, such as "Tomorrow at 2pm: {company} demo" or "Startin
 
 Yes. Claritia sends reminders a day and an hour before on every plan. HubSpot Meetings can send up to three reminder emails per scheduling page, and Calendly sends reminders from its Standard plan.
 
-### What do you send if someone misses the meeting?
+### What email do you send if someone misses a meeting?
 
 A short note with a link to pick a new time, sent soon after. Our [sales follow-up email templates](/blog/sales-follow-up-email) include a no-show email you can copy.
 
-## Get started
+## How do you get started with Claritia?
 
 Start with the day-before reminder for your demos and intro calls, then add the hour-before one. Once both send from the booking, every meeting gets a reminder without anyone writing it.
 

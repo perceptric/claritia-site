@@ -12,7 +12,7 @@ The word "API" on a pricing page can mean very different things, though. Some on
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to let your team design the emails and your app send them.
 
-## Main points
+## Key takeaways
 
 - A sending API delivers one email. A marketing API also handles contacts, consent, series and campaigns.
 - [Resend](https://resend.com/pricing), [Loops](https://loops.so/pricing), [SendGrid](https://www.twilio.com/en-us/products/marketing-campaigns/pricing) and [Customer.io](https://customer.io/pricing) cover both. [Amazon SES](https://aws.amazon.com/ses/pricing/) covers sending.
@@ -34,7 +34,7 @@ Here are five jobs. You may not need them all, so mark the ones you do.
 
 If you only marked number three, you want a sending API. You'll save money, and our picks further down will point you there.
 
-## Seven APIs compared
+## How do the best email marketing APIs compare?
 
 | API | Contacts and lists | Series from an event | Campaigns | Who can design an email |
 |---|---|---|---|---|
@@ -48,7 +48,7 @@ If you only marked number three, you want a sending API. You'll save money, and 
 
 This comes from each tool's public pages. Documentation changes often, so read the exact endpoint you'll depend on before you plan a sprint around it.
 
-## Price at three volumes
+## How much do email marketing APIs cost?
 
 | Emails a month | 10,000 | 50,000 | 100,000 | What else you pay |
 |---|---|---|---|---|
@@ -67,7 +67,7 @@ Read this table with the last column in mind. SendGrid at $34.95 looks lower tha
 One event from your app can start a whole series, so your code only has to say what happened.
 :::
 
-## Will it keep up with a big send?
+## How fast can an email marketing API send emails?
 
 Most APIs have a speed limit, and you may have to dig for it. Two examples show why it's worth looking up.
 
@@ -151,7 +151,7 @@ It sends, receives and reports for a fraction of a cent per email. Everything ab
 
 **Keep in mind** what your team's time costs. At 50,000 emails, SES saves you about $12 a month against Resend. The gap is well worth chasing at a few million emails, and less so at this size.
 
-## Five small tests before you commit
+## How to test an email marketing API
 
 Try these in an afternoon with a free account or trial. Each one takes a few minutes, and together they show you what the docs leave out.
 
@@ -161,7 +161,7 @@ Try these in an afternoon with a free account or trial. Each one takes a few min
 - **Ask a colleague to change one word.** Time how long it takes from their request to the live email.
 - **Look up an email from last week.** You'll learn how long the history really lasts.
 
-## Questions
+## FAQs about email marketing APIs
 
 ### What's the difference between an email API and an email marketing API?
 
@@ -171,19 +171,19 @@ An email API sends messages your code asks for. An email marketing API also mana
 
 Yes. Resend, Loops and Mailjet all have free plans that include marketing email. Limits differ, so compare their daily and monthly caps with your busiest day.
 
-### Can I use one API for receipts and newsletters?
+### Can you use one email API for receipts and newsletters?
 
 You can. Use a separate subdomain for each kind, so a complaint about a newsletter has less effect on your receipts.
 
-### Do I need a developer?
+### Do you need a developer to use an email marketing API?
 
 For the first setup, yes. After that it depends on the tool. In Claritia, Loops and Customer.io, someone else can edit and send without touching code.
 
-### What about Brevo, Mailgun and Postmark?
+### Are Brevo, Mailgun and Postmark good email APIs?
 
 They're good services too. Brevo covers both kinds of email on one allowance, and we compare it with [Resend here](/blog/resend-vs-brevo). Mailgun and Postmark lean toward app email.
 
-## Get started
+## How do you get started with Claritia?
 
 Go back to the five jobs and count your marks. One mark means a sending API such as SES or Resend. Three or more means it's worth paying for a tool that does the marketing part for you.
 

@@ -12,7 +12,7 @@ A transactional email is one that a person sets off by doing something, like pay
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to design receipts your customers will recognize, and send them with one call.
 
-## Main points
+## Key takeaways
 
 - Check three things before price: how long emails are kept, what happens at your monthly limit, and whether bulk email is kept apart.
 - History runs from a single day on the smallest Mailgun and MailerSend plans to 45 days on Postmark.
@@ -22,7 +22,7 @@ A transactional email is one that a person sets off by doing something, like pay
 
 Prices are for paying monthly. We read them on December 22, 2026.
 
-## Quick picks
+## What are the best transactional email services?
 
 - **You can't afford a lost sign-in code:** [Postmark](https://postmarkapp.com/)
 - **You're building on evenings and weekends:** [Resend](https://resend.com/)
@@ -33,11 +33,11 @@ Prices are for paying monthly. We read them on December 22, 2026.
 - **You're already a Twilio customer:** [SendGrid](https://www.twilio.com/en-us/sendgrid)
 - **One small team runs the app and the marketing:** [Claritia](/)
 
-## How we chose
+## How to choose a transactional email service
 
 We make Claritia and we list it first, so let's be plain about that. For the rest, we read each company's pricing and feature pages and looked for answers to three questions a support team would ask. We haven't scored delivery speed, because we don't have fair numbers for it, and a company's own claims about speed aren't the same as a test.
 
-### Can you look up an email from last week?
+### 1. Check how long email history is kept
 
 When somebody says a receipt never came, history is what lets you answer.
 
@@ -57,7 +57,7 @@ MailerSend Hobby: 1
 note: Read on December 22, 2026. Amazon SES and Claritia don't give a number of days on their pricing pages, so ask before you rely on it.
 :::
 
-### What happens when you hit your limit?
+### 2. Check what happens at the limit
 
 | Service | At your monthly limit |
 |---|---|
@@ -72,7 +72,7 @@ note: Read on December 22, 2026. Amazon SES and Claritia don't give a number of 
 
 Neither approach is wrong. Stopping protects your wallet from a runaway bug, and carrying on protects your customers from a silent checkout. Decide which worries you more.
 
-### What will it cost as you grow?
+### 3. Compare the price at your volume
 
 | Service | 10,000 emails | 50,000 | 100,000 |
 |---|---|---|---|
@@ -195,7 +195,7 @@ It breaks results down by mailbox provider, so you can tell if only Outlook user
 
 **Price:** from $19.95 a month. If it isn't quite right, we keep a list of [SendGrid alternatives](/blog/best-sendgrid-alternatives).
 
-## Which ones are free?
+## Which transactional email services are free?
 
 These have a free plan with no end date. The monthly number looks generous, so check the daily one too.
 
@@ -210,7 +210,7 @@ These have a free plan with no end date. The monthly number looks generous, so c
 
 [Mailjet](https://www.mailjet.com/pricing/) isn't in our eight because it leans toward newsletters. For a small app that also has a mailing list, though, it's a good free place to begin.
 
-## Two emails you can copy
+## What are examples of transactional emails?
 
 Good services deliver emails, and somebody still has to write them. These two cover most apps. Swap the parts in brackets.
 
@@ -248,7 +248,7 @@ The code goes in the subject, so people can read it from a notification. There a
 
 It says what happens next and how to fix a mistake. Those are the two things that otherwise turn into support messages.
 
-## Before you go live
+## How to set up a transactional email service
 
 Set aside an hour for these. They're easy to put off, and they prevent most of the bad days.
 
@@ -258,7 +258,7 @@ Set aside an hour for these. They're easy to put off, and they prevent most of t
 4. **Send each email to yourself on a phone.** Plenty of people will read their sign-in code there.
 5. **Keep a copy of important emails** in your own database if your service only stores a few days.
 
-## Questions
+## FAQs about transactional email services
 
 ### What is a transactional email service?
 
@@ -272,7 +272,7 @@ For a handful a day, people do. An app that's growing is better off with a servi
 
 Amazon SES, at about $16 for 100,000 emails on its Essentials plan. Resend and SendGrid follow at around $35.
 
-### Can I send newsletters from the same service?
+### Can you send newsletters from a transactional email service?
 
 Often, yes. Keep them on a separate stream or subdomain. If newsletters are a big part of your plan, our guide to [email APIs for marketing](/blog/email-marketing-api) is a better place to choose from.
 
@@ -280,7 +280,7 @@ Often, yes. Keep them on a separate stream or subdomain. If newsletters are a bi
 
 Most apps don't. A shared address with a good reputation works well until you send a lot every day, and a quiet dedicated one can be worse.
 
-## Get started
+## How do you get started with Claritia?
 
 Pick one service from the quick list and send yourself the sign-in email above. See how long it takes to arrive and how easy it is to find in the log. You'll have a good feel for it within the hour.
 
