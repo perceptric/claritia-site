@@ -1,6 +1,6 @@
 ---
 title: Mailchimp for Nonprofits: Discount, Limits and Other Options (2027)
-description: Mailchimp for nonprofits is 15% off. See the real price at eight list sizes, a cleanup that can save more, how to apply, and tools with bigger discounts.
+description: Mailchimp for nonprofits is 15% off. See the real price at eight list sizes, a cleanup that can save more, a message to copy, and tools with bigger discounts.
 category: Email
 kind: price
 logos: /assets/logos/mailchimp.svg
@@ -9,29 +9,25 @@ name: Mailchimp
 date: 2027-04-14
 ---
 
-Mailchimp gives verified nonprofits 15% off its paid plans. With 5,000 contacts, that brings Standard from $100 a month to $85. You have to ask for the discount before you buy a plan, because earlier payments aren't refunded.
+A grant form asks how many people read your newsletter. "Lots" won't do, so you log in to Mailchimp to check. It says 9,800 contacts, and for about a minute it's a very good morning.
 
-The saving is useful and fairly small. Several other email tools take 20% to 50% off for charities, and removing contacts you can't email may cut your Mailchimp bill by more than the discount does.
+Then you look at who actually gets the newsletter. It's 4,700. The other 5,100 have unsubscribed, or did your fun run one rainy Sunday in 2019, or came in with a spreadsheet from a colleague who left. They'll never see a single issue. You've been paying for every one of them.
 
-This guide covers the discounted price at eight list sizes, how to clean your list, how to apply, the limits to plan for, and what other tools charge nonprofits.
+People look up Mailchimp for nonprofits because of the discount, and you should get it. It's 15%. But for a lot of charities the bigger saving is sitting in the list, and nobody has to approve that one.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to draft your next appeal and the posts that go with it.
+We'll do both here, with the numbers from a literacy charity we made up, called Second Chapter. You'll see the discounted prices, the cleanup, what to write when you ask, and which other tools would cost you less. We make one of those other tools, Claritia, and it isn't the cheapest.
 
-## Key takeaways
+:::answer
+Mailchimp gives verified nonprofits 15% off, which brings Standard for 5,000 contacts from $100 a month to $85. Ask before you pay, because the discount doesn't cover past payments. Before that, archive the contacts you can't email, since Mailchimp charges for those too.
 
-- The discount is 15%, and it doesn't apply to months you've already paid for. Apply first, then pay.
-- Mailchimp counts people who unsubscribed, and people who never subscribed, unless you archive them. Donor lists often hold many of both.
-- In the example below, archiving those contacts saves $35 a month, and the discount alone saves about $20. Doing both saves $50.
-- GetResponse takes 50% off its monthly plans for charities, MailerLite takes 30% off, Moosend 25% and EmailOctopus 20%.
-- The free plan holds 250 contacts and 500 sends a month, so many groups outgrow it quickly.
+- The cleanup saves our example charity $35 a month. The discount alone saves it about $20.
+- The free plan stops at 250 contacts and 500 emails a month.
+- GetResponse, MailerLite, Moosend and EmailOctopus all give nonprofits a bigger discount.
+:::
 
-## Cost of Mailchimp for nonprofits
+## How much does Mailchimp cost for nonprofits?
 
-After the 15% discount, a nonprofit pays from $11.05 a month for Essentials and from $17 for Standard, both with 500 contacts. The price then rises with your list.
-
-[![Mailchimp's home page](/assets/blog/tools/mailchimp.webp)](https://mailchimp.com/)
-
-These are the [regular monthly prices](https://mailchimp.com/pricing/marketing/), billed monthly and read on December 22, 2026, with 15% taken off:
+With 500 contacts you'd pay $11.05 a month for Essentials or $17 for Standard. After that it follows your list. We took the [regular prices](https://mailchimp.com/pricing/marketing/), billed monthly and read on December 22, 2026, and took 15% off:
 
 | Contacts | Essentials | With 15% off | Standard | With 15% off |
 |---|---|---|---|---|
@@ -44,20 +40,15 @@ These are the [regular monthly prices](https://mailchimp.com/pricing/marketing/)
 | 25,000 | $270 | $229.50 | $310 | $263.50 |
 | 50,000 | $385 | $327.25 | $450 | $382.50 |
 
-Choose between the two plans by what your team needs:
+I'd start by assuming you only need Essentials. It has three logins and automations of up to four steps, which covers a newsletter and a welcome series. Standard adds AI writing, custom reports and two more logins. If you can't name the person who'd use those, you've just saved about $21 a month at 5,000 contacts.
 
-- **Essentials** suits a group that mostly sends newsletters. It has 3 seats and automations of up to four steps.
-- **Standard** suits a group where several people share the work. It adds the AI writing tools, custom reports and 2 more seats.
+Mailchimp sometimes runs a sale as well. Its help page doesn't say whether you can have the sale and the nonprofit discount together, so ask. It costs you one sentence.
 
-Mailchimp sometimes runs a sale as well. Its help page doesn't say whether a sale and the nonprofit discount can be combined, so ask that question when you apply.
+## How to clean up a nonprofit's Mailchimp list
 
-## How to clean a nonprofit's Mailchimp list to pay less
+Mailchimp [counts](https://mailchimp.com/help/about-mailchimp-pricing-plans/) people who've unsubscribed, and people who never subscribed in the first place. It doesn't count the ones you've archived. A shop barely notices this, because most of its list signed up on purpose. Charities collect people in every other way there is: raffle tickets, event sign-ins, the volunteer rota, a shoebox.
 
-Archive the contacts you can't email. [Mailchimp counts](https://mailchimp.com/help/about-mailchimp-pricing-plans/) contacts who unsubscribed and contacts who never opted in, and it doesn't count archived ones.
-
-This matters more for a charity than for most businesses. A shop's list is mostly people who signed up. A charity's list also holds one-time donors, event guests, past volunteers and names from old spreadsheets, and all of them can add to the bill.
-
-Here is an illustrative example. Second Chapter is a literacy charity with 9,800 contacts in Mailchimp, so it pays for the 10,000 size on Standard. Fewer than half of those contacts can receive its newsletter:
+This is what Second Chapter finds when it looks:
 
 :::board
 title: Second Chapter's 9,800 contacts
@@ -65,23 +56,33 @@ columns: Group | Contacts | On the bill? | What to do
 Newsletter readers | 4,700 | Yes | +Keep
 Unsubscribed | 1,900 | Yes | -Archive
 One-time donors, never opted in | 3,200 | Yes | -Archive
-pop: users | 5,100 contacts to archive | They can't be emailed, and they still count
+pop: users | 5,100 contacts to archive | They don't get the newsletter, and they still count
 :::
 
-With 4,700 contacts left, the charity fits the 5,000 size. This is what each fix does to the bill:
+More than half. And because 9,800 needs the 10,000 size, the charity has been paying for twice the list it uses. Here's what each fix does to its Standard plan:
 
-| What the charity does | Monthly bill | Saved each month |
+| What they do | Monthly bill | Saved each month |
 |---|---|---|
 | Nothing | $135.00 | $0 |
-| Gets the 15% discount only | $114.75 | $20.25 |
-| Archives the 5,100 people it can't email | $100.00 | $35.00 |
-| Does both | $85.00 | $50.00 |
+| Get the 15% discount | $114.75 | $20.25 |
+| Archive the 5,100 | $100.00 | $35.00 |
+| Both | $85.00 | $50.00 |
 
-Doing both saves $600 a year. The cleanup saves more than the discount, and it doesn't need anyone's approval, so do it first.
+That's $600 a year for an afternoon of tidying and one message. If they also decide that Essentials is enough, the bill is $63.75, and the saving is $855. For a small literacy charity, that's a lot of children's books.
 
-Archiving keeps each person's history, and you can bring someone back if they sign up again. Before you begin, download a copy of the full audience, so that you have a backup if you archive the wrong group.
+Before you touch anything, download a copy of the whole audience. You probably won't need it. You'll archive much more bravely with it on your desktop, though. Archiving keeps each person's history, and somebody can come back later if they sign up.
 
-Treat the one-time donors with care. Someone who gave once at a fun run hasn't agreed to a regular newsletter. A thank-you letter or a personal note is a better way to stay in touch, and it can invite them to join the list. Second Chapter puts a short form behind that invitation, so every new name comes with clear permission:
+### What to do about the one-time donors
+
+The 3,200 are the painful ones. They gave you money, and archiving them feels rude.
+
+But somebody who sponsored a friend's fun run hasn't agreed to a monthly newsletter, and if you send it anyway, you'll meet the spam button. Ask them somewhere else. A thank-you letter has room for two more lines:
+
+:::copy The end of a thank-you letter
+P.S. Would you like to hear what your gift does next? We send one email a month with a story from one of our reading groups, and you can leave whenever you like. Sign up at [your link], or write your email address on the slip and post it back to us.
+:::
+
+Point the link at a form that says the same thing:
 
 :::form
 title: Hear what your gift does next
@@ -92,69 +93,51 @@ What would you like to hear about? | *Reading programs* / Volunteering / Events
 button: Send me the newsletter
 :::
 
-## How to apply for the Mailchimp nonprofit discount
+You won't get 3,200 sign-ups. You might get 150 people who really want to read it, and they're worth more to you in December than the other three thousand ever were in a database.
 
-Apply through Mailchimp's contact form while you're still on the free plan. Its [nonprofit help page](https://mailchimp.com/help/about-nonprofit-discount/) sets out the process, and the order matters because past payments aren't refunded.
+## How to get the Mailchimp nonprofit discount
 
-:::steps
-title: From free account to discounted plan
-users | Open a free account | No paid plan yet
-page | Gather your proof | EIN or website
-send | Contact billing | Through the form
-check | Confirm, then buy | Discount shows first
+You have to ask for it. It won't appear because your address ends in .org. Mailchimp gives it to verified nonprofits and charities, so have your proof of status ready, and look at its [nonprofit discount page](https://mailchimp.com/help/about-nonprofit-discount/) for the current steps and what they accept.
+
+Ask before you choose a paid plan. Months you've already paid for aren't refunded, and that's an annoying way to lose $20.
+
+:::copy Your request
+Hello,
+
+We're a registered nonprofit and we'd like the 15% nonprofit discount on our account.
+
+Organization: [name]
+Account email: [the email you log in with]
+Contacts: about [number]
+Plan: [Essentials or Standard]
+
+Two questions: can we combine this with any sale on your pricing page? And will the discount carry on by itself next year, or do we need to ask again?
+
+We have proof of our nonprofit status ready if you'd like to see it.
+
+Thank you,
+[Your name and role]
 :::
 
-The steps in detail:
+If you've been paying for two years already, like Second Chapter, send it anyway. You won't get those months back, but next month is still ahead of you. And do the cleanup first, so the number you write in the "Contacts" line is the real one.
 
-1. **Create a Mailchimp account and stay on the free plan for now.** Don't choose a paid plan yet.
-2. **Add your proof.** In the United States, that's your EIN, the tax number for your organization. Elsewhere, have a link to your website ready.
-3. **Open Mailchimp's contact page.** Choose **Billing** as the topic, then the nonprofit discount option for the US or for other countries.
-4. **Click through to the contact form.** It's in the part of the page that asks whether you found what you were looking for.
-5. **Wait for the billing team's reply.** They may ask for more, such as your 501(c)(3) letter, the document that shows a US charity is tax-exempt.
-6. **Check that the discount shows, then buy the plan.**
-
-You can paste this message into the form and change the details:
-
-> Hello. We're a registered nonprofit, and we'd like the 15% nonprofit discount added to our account before we choose a plan.
->
-> Organization: [Your organization's name]
->
-> EIN: [Your EIN]
->
-> Account email: [The email on your Mailchimp account]
->
-> We expect to have about [number] contacts on the [Essentials or Standard] plan. Could you also tell us whether the discount can be combined with any sale on your pricing page? Our 501(c)(3) letter is ready if you'd like to see it.
-
-If you already pay for Mailchimp, as Second Chapter does, ask anyway and leave out the words about choosing a plan. You won't get past months back, but a lower bill from now on is worth the short time it takes to write.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to write a thank-you email for new donors while you wait for the reply.
+:::note Applying close to a campaign
+Mailchimp's page doesn't say how long the check takes. If you're getting ready for a year-end appeal, ask in October. You don't want to be waiting for an answer about 15% while your best fundraising week goes by.
+:::
 
 ## Limits of Mailchimp for nonprofits
 
-Three limits matter most to a small charity, and two of them appear in your busiest season.
+The free plan is good for learning where the buttons are. It holds 250 contacts and sends 500 emails a month, with one login. Two newsletters to 250 people and you're done until the first. At the limit, sending stops.
 
-**The free plan is small.** It covers 250 contacts, 500 emails a month and 250 a day, with one login. Writing twice a month to 250 people uses all of it. When you reach a limit, sending stops until the next month or an upgrade.
+Paid plans do the opposite. If you go over your contacts, Mailchimp keeps sending and charges you for extra blocks. That's kind in the last week of December, when a paused appeal would be a disaster. It also means that the surprise comes in January, with the invoice.
 
-**Your busy season costs more.** The bill follows the highest number of contacts you had that month, even if some of them leave before it ends.
+And the bill follows your highest number of the month. Say Second Chapter starts December at 4,700 and its appeal brings in 800 new people. By the 31st it has 5,500, which is 500 over its plan. If 600 of them leave again on January 2, December still costs what it costs.
 
-**Paid plans keep sending when you go over.** Mailchimp doesn't stop your campaign. It charges for extra blocks of contacts instead, which keeps your appeal running in the last week of December and adds to the bill afterward.
+None of this is a reason to panic. It's a reason to leave some room. If your appeal usually adds names, archive in November, and look at the counter once a week until it's over. Our [Mailchimp pricing guide](/blog/mailchimp-pricing) goes through the extra charges in more detail.
 
-Here is how the last two limits work together. Second Chapter has cleaned its list to 4,700 contacts, and its year-end appeal brings in 800 new ones:
+## Other email tools with nonprofit discounts
 
-:::board
-title: Second Chapter's contacts in December
-columns: Date | Contacts | On the 5,000 plan
-December 1 | 4,700 | +Within the plan
-December 15 | 5,050 | -Over by 50
-December 31 | 5,500 | -Over by 500
-pop: chart | 5,500 sets the bill | The month's highest count is what matters
-:::
-
-If you expect a campaign to add names, archive old contacts in the month before it starts. Our [Mailchimp pricing guide](/blog/mailchimp-pricing) explains the extra charges in more detail.
-
-## Email tools with nonprofit discounts
-
-Mailchimp's discount is the smallest of the five in this table. These are the prices with each company's nonprofit offer taken off, all billed monthly and read on December 22, 2026:
+Mailchimp's 15% is the smallest discount of the five below. All of these are monthly prices, with the nonprofit discount already off, read on December 22, 2026:
 
 | Tool and plan | Nonprofit discount | 2,500 contacts | 5,000 | 10,000 |
 |---|---|---|---|---|
@@ -166,9 +149,9 @@ Mailchimp's discount is the smallest of the five in this table. These are the pr
 | Mailchimp Standard | 15% | $51.00 | $85.00 | $114.75 |
 | [Claritia Growth](/pricing) | None listed | $49.00 | $59.00 | $79.00 |
 
-Moosend's first price is for its 3,000 size, since it doesn't sell one for 2,500. Claritia's prices are for four emails a month to everyone.
+(Moosend's first price is for up to 3,000 people. Claritia charges for emails, so its prices assume four a month to everybody.)
 
-At 5,000 contacts, which is the size Second Chapter needs after its cleanup, the difference is easy to see:
+For Second Chapter, after its cleanup, it looks like this:
 
 :::chart
 title: Monthly price for 5,000 contacts, after nonprofit discounts
@@ -183,61 +166,62 @@ Mailchimp Essentials: 63.75
 Mailchimp Standard: 85
 :::
 
-Price is only part of the choice. Each tool has a detail that may decide it for you:
+You could halve the bill and more by moving. Whether you should depends on what you do with the thing:
 
-- **EmailOctopus** has a free plan for up to 2,500 subscribers and 10,000 emails a month. It's the best value here for a small group that sends one plain letter a month.
-- **GetResponse Starter** has one automation. That covers a welcome series and little else.
-- **MailerLite** gives you the bigger of its two discounts, so the 30% doesn't add to its yearly saving. Unsubscribed people don't count toward your plan.
-- **Mailchimp** connects to more than 300 other tools. If your donor system already links to it, that's a strong reason to stay.
-- **HubSpot** takes [40% off for eligible nonprofits](https://www.hubspot.com/nonprofits), arranged through its sales team. It's a much bigger system, better suited to a charity with paid marketing staff.
+- **One plain newsletter a month?** Go to EmailOctopus. It's even free up to 2,500 people, and you'll be used to it by the second issue.
+- **A few automatic emails and some web pages?** MailerLite. It doesn't count people who've unsubscribed, so you won't need another afternoon like this one.
+- **Several automations?** Be careful with GetResponse Starter, which has one. Moosend has a single plan with automations in it, at $36.
+- **A donor system that already connects to Mailchimp?** Stay. It links to more than 300 other tools, and copying new donors over by hand every Friday is a bad way to save $38 a month.
+- **Paid fundraising staff?** [HubSpot takes 40% off](https://www.hubspot.com/nonprofits) for eligible nonprofits, through its sales team. It's a much bigger system, and somebody has to run it.
 
-## Claritia as an alternative to Mailchimp for nonprofits
+If you're leaning towards leaving, we compared more of them in our list of [Mailchimp alternatives](/blog/best-mailchimp-alternatives).
 
-[Claritia](/solutions/nonprofits) is an agentic marketing platform for email, social posts, forms and campaigns. It's our own product. If email is the only thing you need, one of the first four tools in that table will cost you less. We don't list a nonprofit discount, and you're welcome to ask at hello@tryclaritia.com.
+## Claritia as a Mailchimp alternative for nonprofits
 
-Claritia fits when one or two people do all of a charity's marketing. A spring appeal usually means an email to past donors, another to volunteers, a week of posts and a page where people can give. You type what the appeal is for, and Claritia drafts all of those in your charity's own voice. An owner on your team approves each piece before it goes out.
+[Claritia](/solutions/nonprofits) is our own agentic marketing platform, for email, social posts and forms. For a newsletter and nothing else, four of the tools in that table are cheaper and you should take one of them. We don't list a nonprofit discount either, though you can ask at hello@tryclaritia.com.
 
-Every piece then sits on one calendar. This one shows a restaurant's spring launch, and an appeal is laid out the same way:
+It's worth a look when one or two people do all of it. A spring appeal is never only an email. You need one for past donors, another for the volunteers, a week of posts and a page where people can give, and it all has to say the same thing.
+
+You type what the appeal is for, and Claritia drafts the lot in your charity's voice. Then it waits for an owner's yes, piece by piece.
+
+Here's a week of that on the calendar. This one's a restaurant launching a menu, and yours would have fewer desserts:
 
 ![A campaign in Claritia with emails, posts and a form across five days](/assets/blog/ui/ui-campaigns-calendar.webp)
 
-- **Strong fit:** small teams that run appeals across email and social media, share the work with volunteers, and hold a large donor list they write to only a few times a year. Logins are free, and there's no charge for storing contacts.
-- **Look elsewhere if:** you only send a newsletter, or you need a plan that stays free. Ours is a 30-day trial, and after that you pay.
+There's no charge for storing contacts, so the 3,200 one-time donors could sit there until you've asked them. With 4,700 readers and two newsletters a month, Second Chapter would pay $49. Logins are free for volunteers. From the Growth plan, a donation form can take payments through Stripe, PayPal or Square, and send the thank-you by itself.
 
-From the Growth plan, your donation form can take payments through Stripe, PayPal or Square, and the thank-you email can leave as soon as someone gives.
+You'd have a 30-day trial, and then you'd have to pay. There's no free plan.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** with your next appeal, and compare the drafts with what you'd have written at eleven at night.
+
+## Conclusion
+
+Open your audience in Mailchimp and write down three numbers: subscribed, unsubscribed, never subscribed. The first one is what you should be paying for. The other two are why you aren't.
+
+Archive them, send the message, and then look at the table again with your real number. You may find that Mailchimp is fine now. You may also find that it's still $38 a month more than you need to spend. Either way, you'll have an honest answer for that grant form.
 
 ## FAQs about Mailchimp for nonprofits
 
 ### Is Mailchimp free for nonprofits?
 
-Only on the same free plan everyone gets, with up to 250 contacts. Paid plans are 15% off for verified nonprofits.
+No more than it is for anyone. There's one free plan, with 250 contacts and 500 emails a month, and nonprofits get the same one. Paid plans are 15% off.
 
-### Does the Mailchimp nonprofit discount apply to churches and schools?
+### Does the discount apply to churches and schools?
 
-Mailchimp's page says it's for verified nonprofit organizations and charities, and it lists the proof needed. It doesn't mention churches or schools by name, so ask before you plan a budget around it.
+The page says it's for verified nonprofit organizations and charities. It doesn't mention churches or schools by name, so ask before you put it in the budget.
 
-### Can you get the Mailchimp nonprofit discount outside the United States?
+### Does Mailchimp charge for unsubscribed contacts?
 
-Yes. Send a link to your organization's website with the request, and choose the international option in the form. The team may ask for more proof.
-
-### How long does Mailchimp nonprofit approval take?
-
-The help page doesn't give a time. If you have a campaign with a fixed date, such as a year-end appeal, apply a few weeks ahead so the discount is in place before you pay.
+Yes, until you archive them. That's true for everybody, but it hurts charities more, because so many of their contacts never signed up for a newsletter.
 
 ### Which email tool has the biggest nonprofit discount?
 
-Of the ones we compared, GetResponse does, with 50% off every monthly plan for charities. The biggest discount doesn't always mean the lowest price, though. At 10,000 contacts, EmailOctopus is cheaper with 20% off.
+GetResponse, with 50% off its monthly plans. It still isn't always the cheapest. At 10,000 contacts, EmailOctopus costs less with only 20% off.
+
+### Should we leave Mailchimp?
+
+If you're only sending a newsletter, you'd save money by going. If your donation page and ticket system feed into it, clean the list, get the discount and stay where you are.
 
 ### How often should a small nonprofit email its supporters?
 
-Once or twice a month is a comfortable start for most. Our guide to [email marketing for nonprofits](/blog/email-marketing-for-nonprofits) has a full year of emails to fill those slots.
-
-## Get started with Claritia
-
-Before you choose a tool or fill in a form, open your audience in Mailchimp and count three groups: subscribed, unsubscribed and never subscribed. The first number tells you which list size you really need to pay for. The other two tell you how much a cleanup would save.
-
-Then archive, apply for the discount, and compare the new price with the table above.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, and plan one appeal from the first email to the thank-you note.
-
-If the numbers point you to another tool, our list of [Mailchimp alternatives](/blog/best-mailchimp-alternatives) compares more of them.
+Once or twice a month is plenty for most. If you'd like the whole year planned out, use the calendar in our guide to [email marketing for nonprofits](/blog/email-marketing-for-nonprofits).

@@ -6,292 +6,356 @@ kind: campaign
 date: 2027-06-30
 ---
 
-An all-in-one marketing platform is one account that handles several marketing jobs, such as email, social posts, forms and landing pages. The best one for you covers the three or four jobs you do every week, because none of the nine below covers everything well.
+The harvest tasting is moving back a week, because the grapes aren't ready and nobody can argue with a grape. So you change the date in the email. You change it on the booking form, on the web page and in the Facebook post. Eleven minutes, all done.
 
-For emails, posts and forms, start with Claritia or Zoho. For funnels and courses, systeme.io costs the least. If a sales team is involved, look at HubSpot or HighLevel.
+On Saturday, four people are standing at a locked gate with your Instagram post open on a phone.
 
-This guide shows what each platform includes, prices eight setups against separate tools for one three-person team, and explains when each approach makes sense.
+That's about when somebody says, "Can't we have one tool for all of this?" You can, more or less. But "all-in-one" means whatever the company saying it happens to make. Five of the nine platforms below don't mention social posting anywhere on their pricing pages.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to run your emails, posts and sign-up forms together for 30 days, before you cancel anything.
+So answer one question first: where do people make up their minds to buy from you? If it's in your emails and posts, read numbers 1 and 2, and then 8 and 9. If it's on a web page with a button, go to 3, 4 and 5. If somebody has to talk to them first, you want 6 or 7.
 
-## Key takeaways
+We read the prices on each company's own page on December 22, 2026. Then we worked out the bill for one vineyard, which we made up: three people, 5,000 contacts, four emails a month and four social accounts. Claritia is our product, and it has no CRM, so a sales team should skip it.
 
-- For three people, 5,000 contacts and four social accounts, a low-cost set of separate tools is $55.50 a month. Claritia is $59, and a set that gives everyone a login is $97.
-- One platform rarely saves much money. It saves the work of copying details between tools.
-- "All-in-one" has no fixed meaning. Five of these nine don't list social posting on their pricing pages.
-- Check which jobs are included, which cost extra and which are missing before you compare prices.
-- Choose one platform when the same person handles the emails, the posts and the forms. Choose separate tools when you have a specialist, or when one job matters far more than the rest.
+## What is an all-in-one marketing platform?
 
-## What counts as an all-in-one marketing platform
+An all-in-one marketing platform is one account that does several marketing jobs, usually email plus some mix of social posts, forms, landing pages, texts and a customer list.
 
-We included tools that call themselves all-in-one, or that replace at least two others. The comparison uses what each company lists and charges on its own pricing page, and we haven't run a business on each one. Claritia is our own product, so check our sums against the linked pages.
+The mix is the whole story. One company starts from email and adds pages. Another starts from a sales database and adds email. They'll all tell you they have everything, in the way that a hotel with a rowing machine has a gym.
 
-The useful test is whether one piece of work carries over to the next. A form answer, for example, should land in the contact list your emails use, without anyone exporting a file.
+You can test whether the parts really belong together. When someone fills in your form, do they land in the list your emails use, without anybody exporting a file? If they don't, you've bought several tools with one invoice.
 
-## What an all-in-one marketing platform includes
+## Why do small teams use one platform?
 
-Read down the column you use most, and cross off every platform that can't do that job. This is what each company's plan page listed on December 22, 2026. "Not listed" means we couldn't find it there, so ask the company before you rule it out.
+- **A change happens once.** The date moves, and you aren't trying to remember where else you wrote it.
+- **Writing goes further.** The harvest email already has everything the four posts need.
+- **You can see what worked.** Nobody has to open three reports and guess which one brought in the wedding party.
 
-| Platform | Email | Social posts | Landing pages | CRM | Texts |
-|---|---|---|---|---|---|
-| Claritia | Yes | 4 networks | Yes | No, it connects to yours | Through your own Twilio |
-| HubSpot | Yes | From Professional | Yes | Yes | Not listed |
-| HighLevel | Yes, billed by use | Yes | Yes | Yes | Yes, billed by use |
-| Zoho | Yes | In Zoho Social | Not listed | In Zoho CRM | With credits |
-| Brevo | Yes | Not listed | From Standard | Yes | Sold separately |
-| systeme.io | Yes | Not listed | Yes | Yes | Listed, no price |
-| ActiveCampaign | Yes | Not listed | From Plus | Pipelines cost extra | From Plus |
-| GetResponse | Yes | Not listed | Yes | Not listed | On Enterprise |
-| ClickFunnels | Yes | Not listed | Yes | Yes | Not listed |
+Leaving is harder, though. With everything in one account, a bad price rise is a bigger problem than it would be with five small tools. Find the export button before you need it.
 
-## All-in-one marketing platforms vs separate tools
+## The 9 best all-in-one marketing platforms in 2027
 
-Separate tools can cost slightly less, and one platform takes less work to run. To compare them fairly, price both for the same team.
+### Quick match
 
-Here is the example we'll use throughout. The details are illustrative, and the prices are real. A vineyard with a tasting room has three people who share the marketing. This is what they need each month:
-
-:::board
-title: The vineyard's marketing in a normal month
-columns: Job | Amount | Who does it
-Email newsletter | 4 emails to 5,000 contacts | Marta
-instagram: Social posts | 4 accounts | Marta, Joel
-Tasting bookings | 1 form | Priya
-Customer list | 5,000 contacts | All three
-pop: mail | 20,000 emails a month | 4 emails to 5,000 people
-:::
-
-### Cost of separate marketing tools
-
-There are two sensible sets of separate tools for this team. The first keeps the bill low. The second lets all three people work in both main tools. Prices are for monthly billing:
-
-| Job | The low-cost set | The set with a login for everyone |
-|---|---|---|
-| Email | [EmailOctopus](https://emailoctopus.com/pricing) Pro, $31.50 | [MailerLite](https://www.mailerlite.com/pricing) Comfort, $49 |
-| Social posts | [Buffer](https://buffer.com/pricing) Essentials, $24 | Buffer Team, $48 |
-| Forms | [Tally](https://tally.so/pricing), free | Tally, free |
-| Customer list | [Zoho CRM](https://www.zoho.com/crm/zohocrm-pricing.html), free for three | Zoho CRM, free for three |
-| **Each month** | **$55.50** | **$97** |
-
-The low-cost set has one real limit. Buffer Essentials is for a single user, so one person has to do all the posting. Buffer Team removes that limit and adds an approval step for posts.
-
-### Cost of an all-in-one marketing platform
-
-Where a platform has no social posting, we added Buffer Team so every setup covers the same jobs:
-
-| Platform and plan | Each month | What's still missing |
-|---|---|---|
-| Claritia Growth, plus 10,000 extra emails | $59 | A CRM. It connects to Zoho CRM and others |
-| systeme.io Startup, plus Buffer Team | $65 | Social needs a second tool |
-| Zoho Campaigns Standard and Zoho Social Premium | $96 | It's two apps, with a free CRM as a third |
-| GetResponse Marketer, plus Buffer Team | $143 | A CRM, and social needs a second tool |
-| ClickFunnels Launch, plus Buffer Team | $145 | Social, and a third login. Launch has two |
-| ActiveCampaign Plus, plus Buffer Team, both billed yearly | $185 | Plus has one user |
-| HighLevel Starter | $97 and usage | Emails and texts are charged on top |
-| HubSpot Professional | From $890, and $3,000 once | It includes 2,000 contacts, so 5,000 costs more |
-
-Two of these have a cheaper plan. GetResponse Starter with Buffer Team is $102, with one automation and no funnels. ActiveCampaign Starter with Buffer Team is $119, billed yearly, with no landing pages.
-
-Brevo isn't in the table because its page didn't show us a price for 20,000 emails. Standard starts at $18, and the slider on its site gives the figure for your volume.
-
-The chart compares the setups that bill monthly and have a fixed price. The first one allows only one person to post:
-
-:::chart
-title: Marketing software for one three-person team, each month
-unit: $
-pick: Claritia
-EmailOctopus and Buffer Essentials: 55.50
-Claritia: 59
-systeme.io and Buffer Team: 65
-Zoho Campaigns and Social: 96
-MailerLite and Buffer Team: 97
-GetResponse and Buffer Team: 143
-:::
-
-Separate tools win on price by $3.50 a month. A gap that small shouldn't decide it. The time your team spends moving work between tools should.
-
-## Hidden costs of separate marketing tools
-
-Separate tools don't share information, so your team does it by hand. That work never appears on an invoice. At the vineyard, it happens in four places:
-
-1. A guest completes the tasting form. Someone copies the name into the email list, or sets up a connection between the two tools.
-2. The harvest email is finished. Someone rewrites it as four posts in Buffer.
-3. The harvest date changes. Someone corrects it in every tool.
-4. The owner asks what brought guests in. Someone opens three reports and compares them.
-
-The third one causes the most trouble, because a missed copy sends guests to the vineyard on the wrong day. Suppose the harvest tasting moves from October 9 to October 16, and one person updates everything in a hurry:
-
-:::board
-title: Changing one date in three tools
-columns: Where the date appears | Tool | Now says
-Harvest email | MailerLite | +October 16
-facebook: Event post | Buffer | +October 16
-instagram: Reminder post | Buffer | -October 9
-Booking form | Tally | +October 16
-pop: flag | One copy was missed | Followers will turn up a week early
-:::
-
-Put a price on that work before you choose. If these tasks take two hours a month and an hour of your time is worth $25, they cost $50. That is more than the difference between any two fixed-price setups above that cost under $100. If they take ten minutes, buy the tools you like best.
-
-One platform has a hidden cost too. Everything sits in one place, so leaving later is a bigger job. Before you commit, find out how to export your contacts, and what happens to your forms and pages when you cancel.
-
-## Best all-in-one marketing platforms for emails, posts and forms
+| Your situation | Start with |
+|---|---|
+| The same few people do emails, posts and forms | Claritia |
+| You want low prices and don't mind several apps | Zoho |
+| You sell a course and have almost no budget | systeme.io |
+| Your business is one offer on one page | ClickFunnels |
+| You teach live classes online | GetResponse |
+| Marketing and sales share every customer | HubSpot |
+| You win jobs by texting back first | HighLevel |
+| Your follow-up emails need a lot of ifs | ActiveCampaign |
+| You have a big list and rarely email it | Brevo |
 
 ### 1. Claritia
 
-[Claritia](/platform/campaigns) is an agentic marketing platform for small teams that run email, social posts and forms together. It's our product. You describe a goal, such as "fill our harvest tastings," and it plans and drafts the emails, posts, form and landing page as one campaign.
+[![Claritia's homepage](/assets/blog/tools/claritia.webp)](/)
 
-It removes most of the four tasks above. When a date moves, you move the piece on one calendar. An owner approves each piece before it goes out. Afterward, the results show how many sign-ups each piece brought in. This is a restaurant's spring campaign:
+**Best for:** two or three people who share the emails, the posts and the forms
 
-![A Claritia results page listing sign-ups from two emails and two posts](/assets/blog/ui/ui-campaigns-results.webp)
+[Claritia](/platform/campaigns) is an agentic marketing platform for email, social posts, forms and landing pages, and we make it. You type a goal, such as "fill our harvest tastings," and it drafts the whole campaign on one calendar. An owner approves each piece before anything goes out.
 
-**Look elsewhere if** you need sales pipelines, ads or blog writing, because it has none of those. It doesn't post to TikTok, YouTube, Pinterest or Threads either.
+The locked-gate problem is the one it's built for. The email and the posts sit on the same calendar, so when the tasting moves, you can see everything that has to move with it. Afterward, you can see how many sign-ups each piece brought in, which settles a few arguments.
 
-**Price:** [Growth](/pricing) is $49 a month, or $39 billed yearly, with 10,000 emails, five social accounts and unlimited teammates. Every extra 10,000 emails cost $10 a month.
+It stops at four networks: Instagram, Facebook, LinkedIn and X. If your customers are on TikTok or Pinterest, you'd need another tool, and then the "all" in all-in-one is gone. There's no sales pipeline and no ads, either.
+
+**Pros:**
+- Emails, posts, form and page planned together
+- Unlimited teammates on every plan
+- Priced by emails sent, with no contact limit
+
+**Cons:**
+- No CRM of its own
+- No TikTok, YouTube, Pinterest or Threads
+- No free plan after the 30-day trial
+
+**Pricing (billed monthly):**
+- Growth: $49 for the whole team, 10,000 emails, 5 social accounts
+- Pro: $149, 50,000 emails, 15 social accounts
+- Extra emails: $10 a month for each 10,000
 
 ### 2. Zoho
 
-[Zoho](https://www.zoho.com/campaigns/) is a software company with a separate app for almost every business task. Zoho Campaigns sends email, Zoho Social publishes posts, and a CRM is free for three people. Each app is good value by itself, and Zoho Social lists far more networks than Claritia does.
-
 [![Zoho Campaigns' homepage](/assets/blog/tools/zoho-campaigns.webp)](https://www.zoho.com/campaigns/)
 
-**Look elsewhere if** you want one screen. These are separate products with separate prices, and someone has to set them up to work together. Our guide to [Zoho Campaigns pricing](/blog/zoho-campaigns-pricing) covers the email side in detail.
+**Best for:** patient people who like a bargain
 
-**Price:** Campaigns Standard is $31 a month for 5,000 contacts. Social Premium is $65 a month with three members.
+[Zoho](https://www.zoho.com/campaigns/) is a software company with a separate app for nearly every job in an office. Zoho Campaigns sends the email. Zoho Social does the posts, on far more networks than we do. Zoho CRM keeps the customers and is free for three people, which happens to be exactly one vineyard.
 
-## Best all-in-one marketing platforms for funnels and courses
+Each app is good value. They're still separate products, though, and somebody has to spend an afternoon or three getting them to work together. If you have a person who enjoys that, you'll get a lot for your money. If that person is you and you don't enjoy it, keep reading.
+
+**Pros:**
+- Low prices for each app
+- Unlimited emails on Campaigns Standard
+- Posts to TikTok, YouTube and Pinterest, among others
+
+**Cons:**
+- Three apps, with separate plans
+- Post approvals need Zoho Social's top plan
+
+**Pricing (billed monthly):**
+- Campaigns Standard: $31 for 5,000 contacts ([more sizes here](/blog/zoho-campaigns-pricing))
+- Social Premium: $65, with 3 members
+- CRM: free for 3 people
 
 ### 3. systeme.io
 
-[systeme.io](https://systeme.io/) is an all-in-one tool for selling online, with sales funnels, a website, a blog, courses, booking pages and unlimited emails. The free plan holds 2,000 contacts and three funnels. A coach or course creator on a small budget should try it first.
-
 [![systeme.io's homepage](/assets/blog/tools/systeme-io.webp)](https://systeme.io/)
 
-A funnel is a short series of pages that leads to one purchase. The vineyard could use one to sell an online tasting course to guests who live too far away to visit:
+**Best for:** a first online course, on a coffee budget
 
-:::steps
-title: A funnel for an online tasting course
-page | Free tasting guide | In exchange for an email
-mail | Three emails | One lesson in each
-page | The course page | With a price and a button
-check | Course opens | After payment
-:::
+[systeme.io](https://systeme.io/) is an all-in-one tool for selling things online, with funnels, a website, a blog, courses and unlimited emails. A funnel is a short row of pages that ends at one "buy" button. Our vineyard could use one to sell a tasting course to people who live too far away to visit: a free guide, three emails, then the course.
 
-**Look elsewhere if** social media is a large part of your week. Its pricing page mentions neither social posting nor AI writing.
+The free plan is remarkably generous. It holds 2,000 contacts and three funnels, and it never expires. If you cancel a paid plan later, you drop back to it, so there's no cliff at the end.
 
-**Price:** Startup is $17 a month for 5,000 contacts, and Webinar is $47 for 10,000.
+You'll have to do social media somewhere else. The pricing page doesn't mention posting, and it doesn't mention AI writing.
+
+**Pros:**
+- Free for 2,000 contacts, with no time limit
+- Unlimited emails on every plan
+- No transaction fees on what you sell
+
+**Cons:**
+- No social posting that we could find
+- One automation rule on the free plan
+- Going past 10,000 contacts means the $97 plan
+
+**Pricing:**
+- Free: 2,000 contacts, 3 funnels
+- Startup: $17 a month, 5,000 contacts
+- Webinar: $47 a month, 10,000 contacts
 
 ### 4. ClickFunnels
 
-[ClickFunnels](https://www.clickfunnels.com/) is a sales funnel builder for businesses that sell mainly through a web page. It also includes a store, appointments, courses, email and a sales pipeline.
-
 [![ClickFunnels' homepage](/assets/blog/tools/clickfunnels.webp)](https://www.clickfunnels.com/)
 
-**Look elsewhere if** you need a newsletter and a few forms. You would pay for funnels you won't build.
+**Best for:** people who sell one thing very well, on one page
 
-**Price:** Launch is $97 a month, or $81 billed yearly, with 10,000 contacts and two team members.
+[ClickFunnels](https://www.clickfunnels.com/) is a sales funnel builder that also has a store, courses, appointments, email and a sales pipeline. You can tell what it cares about. The page comes first and everything else is there to help the page sell.
+
+If most of your income arrives through a checkout button, that focus is worth paying for. If you mostly want a newsletter and a booking form, you'd be paying for funnels you'll never build. And systeme.io does a similar job for $80 a month less, so I'd start there and move when it feels small.
+
+**Pros:**
+- 10,000 contacts and 50,000 emails on the first plan
+- Store, courses and appointments included
+- Unlimited visitors
+
+**Cons:**
+- Two team members on Launch
+- Live chat support starts at $197
+- No social posting listed
+
+**Pricing:**
+- Launch: $97 a month, or $81 billed yearly
+- Scale: $197 a month, or $164 billed yearly
 
 ### 5. GetResponse
 
-[GetResponse](https://www.getresponse.com/) is an email marketing platform with landing pages and pop-ups on every plan. Marketer adds funnels and unlimited automations, and Creator adds webinars and courses. If you teach live classes online, Creator replaces a separate webinar tool.
-
 [![GetResponse's homepage](/assets/blog/tools/getresponse.webp)](https://www.getresponse.com/)
 
-**Look elsewhere if** you want a CRM or social posting in the same place.
+**Best for:** teachers, trainers and coaches who go live
 
-**Price:** for 5,000 contacts, Starter is $54 a month, Marketer is $95 and Creator is $109.
+[GetResponse](https://www.getresponse.com/) is an email marketing platform that has grown well past email. Landing pages and pop-ups come with every plan. Funnels arrive on Marketer, and webinars and courses on Creator.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to see your next event planned as emails, posts and a booking form on one calendar.
+Creator is the interesting one. You can invite people to a class, run it, and email everyone who came, all without leaving.
 
-## Best all-in-one marketing platforms for sales teams
+Look at Starter closely before you fall for the first number. It has a welcome series and one automation, and that's all the automatic email you get.
+
+**Pros:**
+- Unlimited emails on every plan
+- Webinars and courses in the same account
+- 50% off monthly plans for charities
+
+**Cons:**
+- One automation on Starter
+- Texts are listed only on Enterprise
+- No social posting listed
+
+**Pricing (5,000 contacts, billed monthly):**
+- Starter: $54
+- Marketer: $95
+- Creator: $109
 
 ### 6. HubSpot
 
-[HubSpot](https://www.hubspot.com/products/marketing) is a marketing platform built on a CRM, and it comes closest to covering every job. Email, forms, ads and reports share one record for each customer, so marketing and sales see the same history. Free tools let you try it with two users.
-
 [![HubSpot's homepage](/assets/blog/tools/hubspot.webp)](https://www.hubspot.com/products/marketing)
 
-**Look elsewhere if** you need full automation and social posting on a small budget. Both start on Professional, which costs far more than Starter. We cover the options in between in [HubSpot alternatives](/blog/best-hubspot-alternatives).
+**Best for:** companies with salespeople, and a budget to match
 
-**Price:** Starter is $20 a month for each seat with 1,000 marketing contacts. Professional is $890 a month, plus $3,000 once for required onboarding.
+[HubSpot](https://www.hubspot.com/products/marketing) is a marketing platform built on a CRM, and it's the closest thing here to a real all-in-one. Email, forms, ads and reports share one record for each customer. When a salesperson picks up the phone, she can see which emails the person has read.
+
+The price list has a hole in the middle. Starter is $20 a seat and very limited: automations stop at 10 actions, and there's no social media. The next step is $890 a month, plus $3,000 once for onboarding, and it's a yearly commitment. We looked at what lives in that gap in our [HubSpot alternatives](/blog/best-hubspot-alternatives).
+
+For the vineyard, no. For a company with four salespeople and a long sales cycle, it could be the obvious choice.
+
+**Pros:**
+- Marketing and sales see the same customer
+- Free tools for two users
+- 2,000+ integrations
+
+**Cons:**
+- Social posting starts at $890 a month
+- Required $3,000 onboarding on Professional
+- One contact over your limit moves you up a tier until renewal
+
+**Pricing (billed monthly):**
+- Starter: $20 a seat, 1,000 marketing contacts
+- Professional: $890, 3 seats, 2,000 marketing contacts
 
 ### 7. HighLevel
 
-[HighLevel](https://www.gohighlevel.com/pricing) is a CRM and marketing platform for agencies and local businesses. Also called GoHighLevel, it includes booking calendars, texts, funnels, social posting and invoicing.
+**Best for:** roofers, dentists, movers, and the agencies that work for them
 
-It suits a business that wins customers by replying to inquiries quickly and following each one through to a sale. For the vineyard's private events, one inquiry might progress like this:
+[HighLevel](https://www.gohighlevel.com/pricing) is a CRM and marketing platform that you may know as GoHighLevel. It has texts, funnels, workflows, social posting and a pipeline, with no limit on contacts or users. If you quote for jobs, and the first business to reply usually gets the work, this is the kind of tool that pays for itself.
 
-:::board
-title: Private event inquiries
-columns: Inquiry | Stage | Next step
-Wedding lunch, 40 guests | #New | Text back today
-Team day, 18 guests | #Tour booked | Tour on Thursday
-Birthday, 25 guests | #Quote sent | Call on Monday
-pop: chat | Each inquiry has a next step | This is what a CRM is for
-:::
+It's a big system, and nothing useful happens on day one. I'd give it a named person and two clear weeks.
 
-**Look elsewhere if** nobody on your team wants to manage the setup. It's a large system, and it isn't useful until it's configured. Ask for the email and text rates as well, because the pricing page doesn't show them.
+Then there's the part of the bill you can't see. Emails, texts and phone numbers cost extra, and the pricing page doesn't give the rates. Usage fees can even apply during the trial.
 
-**Price:** Starter is $97 a month with unlimited contacts and users, plus usage.
+**Pros:**
+- Unlimited contacts and users
+- Texts, email and pipeline in one place
+- Up to 3 separate accounts on the first plan
+
+**Cons:**
+- Every email and text is charged on top
+- Takes real work to set up
+- The page doesn't say which social networks it covers
+
+**Pricing (billed monthly):**
+- Starter: $97, plus usage
+- Unlimited: $297, plus usage
 
 ### 8. ActiveCampaign
 
-[ActiveCampaign](https://www.activecampaign.com/) is an email marketing and automation tool for follow-up that reacts to what each contact does. Every plan has multi-step automation. Texts and landing pages start on Plus.
-
 [![ActiveCampaign's homepage](/assets/blog/tools/activecampaign.webp)](https://www.activecampaign.com/)
 
-**Look elsewhere if** several people need a login. Starter and Plus include one user. Pro includes three, and costs $205 a month for 5,000 contacts, billed yearly.
+**Best for:** one careful person who thinks in flowcharts
 
-**Price:** for 5,000 contacts, billed yearly, Starter is $79 a month and Plus is $145.
+[ActiveCampaign](https://www.activecampaign.com/) is an email marketing tool with some of the deepest automation on this list. If they booked, stop. If they didn't, wait three days and send the other one. You can build that on every plan, including the cheapest.
 
-## Best all-in-one marketing platform for email and texts
+Calling it an all-in-one is a stretch. Landing pages and texts need Plus, the sales pipeline is a paid extra, and we didn't see social posting. It's really a very good follow-up tool with friends.
+
+And it's priced for a team of one. Starter and Plus both come with a single user, and the page gives no price for extra ones. For the vineyard's three people, that means Pro at $205.
+
+**Pros:**
+- Multi-step automation on every plan
+- Free help moving your contacts over
+- 14-day trial without a card
+
+**Cons:**
+- One user until Pro
+- Pipelines cost extra
+- No month-to-month price on the page
+
+**Pricing (5,000 contacts, billed yearly):**
+- Starter: $79
+- Plus: $145
+- Pro: $205, with 3 users
 
 ### 9. Brevo
 
-[Brevo](https://www.brevo.com/) is an email and text marketing tool that charges by the number of emails you send. A large list that you contact only occasionally therefore costs little. Newsletters, receipts and a simple sales pipeline share one account, and you buy texts as you need them.
-
 [![Brevo's homepage](/assets/blog/tools/brevo.webp)](https://www.brevo.com/)
 
-**Look elsewhere if** you want social posting in the same place, or several landing pages. Standard includes one.
+**Best for:** a long list that hears from you four times a year
 
-**Price:** Starter begins at $9 a month and Standard at $18. The next step is Professional at $499, for 150,000 emails.
+[Brevo](https://www.brevo.com/) is an email and text marketing tool that charges for what you send. Say you have 20,000 past guests and write to them once a season. A tool that charges by contact would bill you for all 20,000 every month, including the months when you say nothing. Brevo bills you for the emails.
 
-## Which all-in-one marketing platform should you choose?
+Newsletters and receipts can share one plan, and there's a small set of sales tools for one person. Take Standard, because Starter has no automation. Then look at the ladder: after Standard, the next plan is $499.
 
-Decide by who does the work, then by price:
+**Pros:**
+- You pay for sending, so a big list is fine
+- A lasting free plan
+- Unlimited automations on Standard
 
-- **One person does everything:** choose one platform. The copying between tools falls on you, so removing it saves the most time here.
-- **You have an email specialist and a social specialist:** choose separate tools. Each person gets more control in a tool built for their job.
-- **You're just starting:** wait before you buy a platform. MailerLite is free for up to 250 subscribers, and Buffer is free for three accounts.
-- **Sales calls drive your business:** start with the CRM and add marketing to it. Our list of [CRMs with email marketing](/blog/best-crm-with-email-marketing) compares the options.
+**Cons:**
+- One landing page on Standard
+- A long jump from $18 to $499
+- No social posting listed
 
-The vineyard is close to the first case. Three people share the work, none of them is a specialist, and a change of date affects every channel at once. One platform is the better choice for them, even at $3.50 a month more.
+**Pricing (billed monthly):**
+- Starter: from $9, for 5,000 emails
+- Standard: from $18
+- Professional: $499, for 150,000 emails
+
+## All-in-one marketing platform comparison
+
+Read down the job you do most, and cross out anyone who can't do it. "Not listed" means we didn't find it on the pricing page, so ask before you rule a company out.
+
+| Platform | Social posts | Landing pages | CRM | Texts |
+|---|---|---|---|---|
+| Claritia | 4 networks | Yes | Connects to yours | Through your own Twilio |
+| Zoho | In Zoho Social | Not listed | In Zoho CRM | With credits |
+| systeme.io | Not listed | Yes | Contacts and tags | Listed, no price |
+| ClickFunnels | Not listed | Yes | Pipeline | Not listed |
+| GetResponse | Not listed | Yes | Not listed | On Enterprise |
+| HubSpot | From Professional | Yes | Yes | Not listed |
+| HighLevel | Yes | Yes | Yes | Yes, by use |
+| ActiveCampaign | Not listed | From Plus | Pipelines cost extra | From Plus |
+| Brevo | Not listed | From Standard | Sales tools | Sold separately |
+
+They all send email. That's the one thing "all-in-one" reliably includes.
+
+## All-in-one platform vs separate tools
+
+Here's what the vineyard would pay if it ignored this whole list and bought good small tools. The first set keeps the bill low. In the second, all three people can log in to the email and the posts. (Tally's free plan has no team members, so one person looks after the form either way.)
+
+| Job | Cheapest set | Everyone in email and posts |
+|---|---|---|
+| Email, 5,000 contacts | [EmailOctopus](https://emailoctopus.com/pricing) Pro, $31.50 | [MailerLite](https://www.mailerlite.com/pricing) Comfort, $49 |
+| 4 social accounts | [Buffer](https://buffer.com/pricing) Essentials, $24 | Buffer Team, $48 |
+| Booking form | [Tally](https://tally.so/pricing), free | Tally, free |
+| Customer list | [Zoho CRM](https://www.zoho.com/crm/zohocrm-pricing.html), free | Zoho CRM, free |
+| **A month** | **$55.50** | **$97** |
+
+And here are the platforms. Where one doesn't list social posting, we added Buffer Team, so that every row does the same work:
+
+| Platform and plan | A month | What's still missing |
+|---|---|---|
+| [Claritia Growth](/pricing) and 10,000 extra emails | $59 | A CRM |
+| systeme.io Startup and Buffer Team | $65 | It's two tools |
+| Zoho Campaigns Standard and Social Premium | $96 | It's two apps, plus the free CRM |
+| HighLevel Starter | $97 and usage | The email and text rates |
+| GetResponse Marketer and Buffer Team | $143 | A CRM |
+| ClickFunnels Launch and Buffer Team | $145 | A third login |
+| ActiveCampaign Plus and Buffer Team, billed yearly | $185 | Two more logins |
+| HubSpot Professional | Over $890, and $3,000 once | 3,000 more contacts |
+
+Brevo is missing because its page didn't show us a price for 20,000 emails a month. You can move the slider on its site and see.
+
+So the pile of cheap tools beats us by $3.50 a month. We'd love to tell you otherwise. In that pile, Buffer has one login, so one person does all the posting. EmailOctopus Pro [allows ten emails a month for each subscriber](https://emailoctopus.com/the-facts), so four to everybody fits easily. If you're after the smallest number, there it is.
+
+What the pile costs you is the copying. If moving names, dates and text between tools takes two hours a month, and your hour is worth $25, that's $50. It never shows up on an invoice. It shows up as four people at a gate.
+
+## How to choose an all-in-one marketing platform
+
+Pick the last event or offer you ran, and pretend its date has moved by a week. Now go and find every place you'd have to change it. Open the tabs. It takes five minutes, and you can do it right now.
+
+**One or two places?** You don't have this problem. Keep your tools, and spend the money on a better photo.
+
+**Four or more?** Then look at who does the changing. If it's one person or a few generalists, take a tool that puts it all on one calendar. If you have an email specialist and a social specialist, separate tools will probably make both of them happier.
+
+If the honest answer was "I'd have to phone some people," you're a sales business. Start with the customer list and let marketing grow around it. We compared those in [CRMs with email marketing](/blog/best-crm-with-email-marketing).
+
+Whatever you pick, move one job first. Run it beside the old tool for a month, and cancel the old one when nobody has opened it for two weeks.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, and plan one small event with its emails, posts and form on the same calendar.
 
 ## FAQs about all-in-one marketing platforms
 
-### What is an all-in-one marketing platform?
+### What's the best all-in-one marketing platform for a small business?
 
-It's one account that does several marketing jobs, such as email, social posts, forms and landing pages. The mix varies widely, so compare the list of jobs before the price.
+Claritia, if your week is mostly emails, posts and forms. systeme.io is the better buy if you sell courses, and HighLevel if you win work by phone and text. A one-person business with a small list may not need any of them yet.
 
-### Is an all-in-one marketing platform cheaper than separate tools?
+### Is an all-in-one platform cheaper than separate tools?
 
-Sometimes. In our example, one platform cost $59 a month, against $55.50 or $97 for separate tools, depending on how many people needed access. The larger saving is usually time, and that depends on how much copying you do today.
+Usually about the same. In our sums, one platform was $59 a month and separate tools were $55.50 or $97, depending on how many people needed a login. Any real saving is in the hours.
 
-### What's the best free all-in-one marketing platform?
+### Is there a free all-in-one marketing platform?
 
-systeme.io has the most generous free plan of these nine, with 2,000 contacts and unlimited emails. HubSpot's free tools are a good fit if you want a CRM first. Claritia has a 30-day trial and no free plan.
+systeme.io's free plan is the strongest one here, with 2,000 contacts and unlimited emails. HubSpot has free tools for two users, and Brevo has a free plan as well. Claritia only has a trial.
 
-### Can you move to an all-in-one marketing platform one tool at a time?
+### What happens to my contacts if I leave?
 
-Yes, and it's the safer way. Start with the job that causes the most rework, run it for a month beside the old tool, then cancel the old one when nothing depends on it.
-
-### Do you need a CRM with an all-in-one marketing platform?
-
-You need one if you follow up with people individually, for example on quotes or private events. If you mostly send news and offers to a list, an email list with a few tags is enough.
-
-## Get started with Claritia
-
-Measure the problem before you pay to solve it. For one week, keep a tally of every time you copy something from one marketing tool into another. At five or fewer, keep the tools you have. If the count is higher, test one platform with a single small campaign.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days with no card, and build your next small campaign with its emails, posts and form in one place.
-
-Run your current tools alongside it during the trial. When the campaign ends, compare the time it took with the last one you built by hand.
+You should be able to download them, and you should test that while you're still on the trial. Ask what happens to your forms and landing pages, too, because a dead booking link does more damage than a missing newsletter.
