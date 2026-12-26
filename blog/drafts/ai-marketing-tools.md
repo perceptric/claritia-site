@@ -1,42 +1,36 @@
 ---
 title: 9 Best AI Marketing Tools for Small Business (2027)
-description: One AI marketing tool for each job, from writing and design to email, forms and video. See what's free, what isn't, and what a small set costs a month.
+description: Compare the best AI marketing tool for each job, from writing and design to email, forms and video, with prices, limits and what a small set costs a month.
 category: AI
 kind: campaign
 date: 2027-01-07
 ---
 
-If you want AI to take some marketing off your plate, you need a small set of tools you'll really open each week. For most small businesses that's three or four, and at least two of them can be free.
+An AI marketing tool uses artificial intelligence to do part of a marketing job, such as drafting an email, adapting a post for each network or building a form. Most small businesses need three or four of them, and at least two can be free.
 
-The hard part is knowing which of your jobs deserve one. It's easy to end up with nine logins, a card statement full of small charges and no more customers than you had before. (If that's you right now, you're in good company.)
+The hard part is deciding which jobs deserve a tool. Subscriptions are easy to collect, and each one adds a login, a monthly charge and another place to copy your work into.
 
-So this list goes job by job. You'll get one pick for each, and a plain word about where it stops being useful to you.
+This guide recommends one tool for each of nine jobs, works out what three different sets cost a month, and explains when a single platform makes more sense and when to buy nothing.
 
-**By the end of this list, you'll know:**
-
-- Which AI marketing tool fits each job, from writing to video
-- What a free set, a comfortable set and a full set would cost you a month
-- When one platform makes more sense than several apps, and when you're better off buying nothing
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** if you'd like email, posts and forms drafted together in one place.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to draft your email, posts and form together in one place.
 
 ## Key takeaways
 
-- You'll want a chat assistant such as Claude or ChatGPT first. It helps you with nearly every other job on this page.
-- A tool earns its place when you do the job every week. Your yearly brochure doesn't need its own subscription.
-- A useful starter set costs you $0. A comfortable one for two people comes to about $41 a month.
-- Search and video tools cost the most here, so they can wait until you know you'll use them.
-- If you keep running out of time to join the pieces up, one system may suit you better than four apps.
+- Start with a chat assistant such as Claude or ChatGPT. It helps with nearly every other job in this guide.
+- Pay for a tool only when you do its job every week. A yearly brochure doesn't need a subscription.
+- A useful starter set costs $0. A comfortable set for two people costs about $41 a month.
+- Search and video tools add $88 a month to that set, so leave them until you know you'll use them.
+- Consider one platform if your campaigns stall because the email, posts and form each live in a different app.
 
 ## The 9 best AI marketing tools for small business
 
-You'll find our picks below, one for each job. We read these pricing pages on December 22, 2026, and the prices are what you'd pay month by month.
+These are our picks, one for each job. Prices are for monthly billing, read on each company's pricing page on December 22, 2026.
 
-| The job | Our pick | What its AI does for you | Can you start free? | First paid plan |
+| The job | Our pick | What its AI does | Free to start? | First paid plan |
 |---|---|---|---|---|
-| Writing and thinking | [Claude](https://claude.com/pricing) | Drafts, plans, sums up long files | Yes, with limits | $20 |
+| Writing and planning | [Claude](https://claude.com/pricing) | Drafts, plans, summarizes long files | Yes, with limits | $20 |
 | Design | [Canva](https://www.canva.com/pricing/) | Helps you make posts, flyers and signs from templates | See its page | See its page |
-| Proofreading | [Grammarly](https://www.grammarly.com/plans) | Fixes spelling, grammar and tone as you type | Yes, 100 AI prompts a month | See its page |
+| Proofreading | [Grammarly](https://www.grammarly.com/plans) | Checks spelling, grammar and tone as you type | Yes, 100 AI prompts a month | See its page |
 | Email | [Brevo](https://www.brevo.com/pricing/) | Writes email copy inside the editor | Yes | $9 |
 | Social posts | [Buffer](https://buffer.com/pricing) | Rewrites one idea for each network | Yes, 3 channels | $6 a channel |
 | Forms | [Tally](https://tally.so/pricing) | Builds a form from a description | Yes, unlimited forms | $29 |
@@ -44,134 +38,139 @@ You'll find our picks below, one for each job. We read these pricing pages on De
 | Video | [Blotato](https://www.blotato.com/pricing) | Makes short videos with voices and captions | 7-day trial, card needed | $29 |
 | Whole campaigns | [Claritia](/pricing) | Plans and drafts the email, posts and form together | 30-day trial, no card | $49 |
 
-You'll spot two gaps in that table, and we left them on purpose. Canva's pricing page turned our visit away, and Grammarly's didn't make clear whether its Pro price was monthly or yearly. We'd rather send you to look than guess.
+Two prices are missing. Canva's pricing page refused our visit, and Grammarly's page didn't say whether its Pro price was monthly or yearly. Check both pages before you decide.
 
-You don't need all nine, and you'll probably recognize yourself in one of these:
+You don't need all nine. Start from the description closest to your business:
 
-- **You're starting from nothing:** Claude and one free tool for your busiest channel.
-- **You post a lot and rarely email:** Claude, Canva and Buffer.
-- **You have a list and never write to it:** Claude and Brevo.
-- **You do a bit of everything, always late:** Claritia, or the comfortable set below.
+- **New to marketing:** Claude, plus one free tool for your busiest channel.
+- **You post often and rarely email:** Claude, Canva and Buffer.
+- **You have an email list and seldom write to it:** Claude and Brevo.
+- **You use several channels and fall behind on all of them:** Claritia, or the comfortable set below.
 
 ## Cost of AI marketing tools for a small business
 
-You can expect to pay nothing for a basic set, about $41 a month for a comfortable one, and $129 once you add search and video.
+A basic set costs nothing, a comfortable one costs about $41 a month, and a full set with search and video costs $129.
 
-To see where those totals come from, let's say you and a friend run a picture-framing shop. (The shop is made up and the prices are real.) You have 450 people on your email list, you post to Instagram and Facebook, and you'd love more quote requests.
+Here is the example we'll use throughout. The shop is illustrative, and the prices are the ones in the table above. A two-person picture-framing shop has 450 people on its email list, posts to Instagram and Facebook, and wants more quote requests.
 
-Here are three sets the two of you could put together:
-
-| | The free shelf | The comfortable set | The full bench |
+| | Free set | Comfortable set | Full set |
 |---|---|---|---|
 | Writing | Claude Free | Claude Pro, $20 | Claude Pro, $20 |
 | Email | Brevo's free plan | Brevo Starter, $9 | Brevo Starter, $9 |
-| Social | Buffer Free | Buffer Essentials for two channels, $12 | Same, $12 |
+| Social | Buffer Free | Buffer Essentials, two channels, $12 | Buffer Essentials, two channels, $12 |
 | Forms | Tally Free | Tally Free | Tally Free |
 | Proofreading | Grammarly Free | Grammarly Free | Grammarly Free |
 | Search | None | None | Surfer Discovery, $59 |
 | Video | None | None | Blotato Solo, $29 |
 | **Total a month** | **$0** | **$41** | **$129** |
 
-Those totals are for monthly billing, before tax, at the prices we read on December 22, 2026. Canva isn't in them, because we couldn't read its price. Brevo's page didn't show the limits on its free plan either, so you'll want to check those against your own list first.
+The totals are before tax and leave out Canva, because we couldn't read its price. Brevo's page doesn't show the limits of its free plan, so check those against the size of your list first.
 
 :::chart
-title: Three AI toolboxes for a two-person shop, per month
+title: Three sets of AI tools for a two-person shop, per month
 unit: $
-The free shelf: 0
-The comfortable set: 41
-The full bench: 129
+Free set: 0
+Comfortable set: 41
+Full set: 129
 :::
 
-If it were our shop, we'd spend a month on the free shelf. By then you'd know which limit keeps getting in your way, and that's the one worth paying to remove. It might be:
+Use the free set for one month before you pay for anything. By the end you'll know which limit gets in your way, and that is the upgrade worth buying. The framing shop's month might look like this:
 
-- Claude pausing halfway through your newsletter
-- Buffer's queue filling up before the month does
-- Brevo's free plan falling short of your 450 people
+:::board
+title: The shop's first month on free plans
+columns: Tool | Free limit | Where the shop ended up
+Buffer | 10 posts waiting per channel | -Reached in week 1
+Claude | Resets every five hours | ~Paused twice
+Grammarly | 100 AI prompts | 30 of 100
+Tally | Unlimited forms | +No limit reached
+pop: up | Upgrade Buffer first | $12 a month for two channels
+:::
 
-***Pro tip:** On the day you sign up for a trial, you can put a reminder in your calendar for three days before it ends. Small monthly charges are easy to miss on a statement, and that way you decide while you still remember what you thought of it.*
+Here the first $12 goes to Buffer, because the owners post three times a week and like to plan the whole month at once. Claude's pauses were an inconvenience, so the $20 plan can wait.
+
+***Pro tip:** On the day you start a trial, set a reminder for three days before it ends. You can then decide while you still remember how useful the tool was.*
 
 ## What each AI marketing tool does
 
-You should know that we haven't tried these hands on. What follows comes from each company's own pages, plus our view of who'd be glad they bought it and who wouldn't.
+We haven't tested these tools hands-on, apart from Claritia, which is ours. The reviews below rely on each company's own pages, and the advice on who should use them is our judgment.
 
 ### 1. Claude for writing and planning
 
-[Claude](https://claude.com/) is an AI chat assistant that helps you write, plan and make sense of long files. It suits nearly anyone, because you can use it before you've even decided what to make. You type a request in plain words, and it answers you the same way.
+[Claude](https://claude.com/) is an AI chat assistant that writes, plans and works through long files. Choose it first, because it is useful before you've decided what to make. You type a request in plain language and refine the answer in the same chat.
 
-Back at your framing shop, you could ask it to:
+The framing shop could ask it to:
 
-- Turn your messy notes about a new line of frames into a newsletter
-- Pull five post ideas out of one customer question
-- Read last year's price list and point out what's confusing
+- Turn rough notes about a new line of frames into a newsletter
+- Find five post ideas in one customer question
+- Read last year's price list and point out what is confusing
 
-[ChatGPT](https://chatgpt.com/) and Google's Gemini do similar work, so if you already like one of those, you can happily stay with it.
+The quality of the answer depends on what you give it. Paste in your prices, your opening hours and two emails you were happy with, then make the request specific:
 
-The Free plan has usage limits that reset every five hours, along with a weekly one. Pro is $20 a month, or $17 a month if you pay $200 for the year up front.
-
-:::figure learn
-title: It's only as good as your notes
-Your prices, your opening hours and two emails you were proud of will get you a much better first draft.
+:::compare
+left: A request with no details
+right: A request with your details
+"Write a post about our frames" | "Write a post about our three new oak frames"
+Nothing about the reader | "It's for people who still have a print in a tube"
+No example of your style | "Match the tone of the two emails below"
 :::
 
-**Where it stops:** you still copy the words into another app to send or post them.
+[ChatGPT](https://chatgpt.com/) and Google's Gemini do similar work. If you already use one of them, stay with it.
+
+The Free plan has usage limits that reset every five hours, plus a weekly limit. Pro costs $20 a month, or $17 a month if you pay $200 for the year up front.
+
+**Where it stops:** Claude drafts the words. You still move them into another app to send or post them.
 
 ### 2. Canva for marketing design
 
-Canva is an online design tool where you begin with a template and change the words, colors and pictures. It suits you if you need something decent today and you'd never call yourself a designer.
+Canva is an online design tool that starts you with a template and lets you change the words, colors and pictures. It suits anyone who needs a decent poster, flyer or post today and has no design training.
 
-You know the afternoon it was made for. It's two o'clock, and you need a poster in your shop window by four.
+For the framing shop, that covers a window poster for a sale, a price card for the counter and a matching picture for Instagram. A designer who prefers a blank page may find the templates limiting.
 
-:::photo man-keyboard
-note: cal | Window poster | Due at 4 today
-:::
+We couldn't read Canva's prices. Look at [its current plans](https://www.canva.com/pricing/) to see which AI features come with each one.
 
-If you enjoy a blank page, you may find it limiting. The rest of us tend to feel relieved. Since we couldn't read its prices, you'll want to look at [Canva's current plans](https://www.canva.com/pricing/) to see which AI features come with each one.
-
-**Where it stops:** a template used by thousands of people looks like one. If you set up your own colors and use your own photos, that problem mostly goes away.
+**Where it stops:** thousands of businesses use the same templates, and it can show. Set up your own colors and use your own photos to avoid most of that.
 
 ### 3. Grammarly for checking copy
 
-[Grammarly](https://www.grammarly.com/) is a writing assistant that checks your spelling, grammar and tone while you type. It's for you if you answer customers in a hurry and spot the typo a second after you hit send.
+[Grammarly](https://www.grammarly.com/) is a writing assistant that checks spelling, grammar and tone while you type. It suits people who answer customers quickly and don't have time to reread every message.
 
-You could ask Claude to proofread, but you'd have to remember to. Grammarly sits inside your browser, Word, Google Docs and your phone, so it catches the slip for you while you're still writing the reply.
+A chat assistant can proofread too, but only when you remember to ask. Grammarly works in your browser, Word, Google Docs and on your phone, so it catches a mistake while the reply is still open.
 
 [![Grammarly's home page](/assets/blog/tools/grammarly.webp)](https://www.grammarly.com/)
 
-The free version fixes your spelling and grammar and shows how your tone comes across. If you'd like full-sentence rewrites, you'll need Pro. And if you write in a deliberately loose style, some of its corrections may annoy you.
+The free version corrects spelling and grammar and shows how your tone comes across. Full-sentence rewrites need Pro. If you write in a deliberately loose style, expect to dismiss some of its suggestions.
 
-**Where it stops:** it can polish a sentence that's wrong about your opening hours. Your facts are still your job.
+**Where it stops:** it checks how a sentence is written, and it can't tell that your opening hours are wrong. Check the facts yourself.
 
 ### 4. Brevo for email marketing
 
-[Brevo](https://www.brevo.com/) is an email marketing tool that charges you for the emails you send. It suits a small list like yours very well, since many email tools charge for every person on it, whether you write to them or not.
+[Brevo](https://www.brevo.com/) is an email marketing tool that charges by the number of emails you send. That suits a small list you write to regularly, because many email tools charge for every contact, whether you email them or not.
 
 [![Brevo's home page](/assets/blog/tools/brevo.webp)](https://www.brevo.com/)
 
-Starter is $9 a month from 5,000 emails, and it already includes AI writing and sign-up forms. With your 450 people, you could write to everyone ten times a month and stay inside that. (Please don't, though. Once or twice is plenty for a framing shop.)
+Starter costs $9 a month from 5,000 emails, and it includes AI writing and sign-up forms. The framing shop could email all 450 people ten times a month within that limit. Once or twice is enough for a business like this one.
 
-One short email about one thing will usually do more for you than a long one about six:
+Keep each email to one subject. A short message about one thing gives the reader one clear action:
 
 :::email
 from: Your framing shop
-subject: That print in your closet
-Hi Priya, you told us last spring about a print you never got around to framing.
-We have three new oak frames in, and one of them would look lovely with it. You're welcome to bring it by any afternoon.
+subject: The print you never framed
+Hi Priya, you told us last spring about a print you hadn't got around to framing.
+We have three new oak frames in the shop, and one of them would suit it. Bring the print in any afternoon and we'll try them together.
 button: See the oak frames
 :::
 
-**Where it stops:** automatic emails, such as a welcome series, begin on the $18 Standard plan. If you want Brevo's logo gone on Starter, that costs you $10.80 more, so at that point Standard is the better buy.
+**Where it stops:** automated emails, such as a welcome series, start on the $18 Standard plan. Removing Brevo's logo on Starter costs $10.80 a month extra, which brings it to $19.80, so Standard is the better buy at that point.
 
-If email is new to you, our [email guide for small businesses](/blog/email-marketing-for-small-business) covers what to send first.
+For what to send first, see our [email guide for small businesses](/blog/email-marketing-for-small-business).
 
 ### 5. Buffer for social media posts
 
-[Buffer](https://buffer.com/) is a tool for planning and scheduling your social media posts. It's a good match if you have plenty to share and you'd like to line it all up in one sitting.
+[Buffer](https://buffer.com/) is a tool for planning and scheduling social media posts. It suits people who have plenty to share and want to line up a week or a month in one sitting.
 
 [![Buffer's home page](/assets/blog/tools/buffer.webp)](https://buffer.com/)
 
-One photo of a finished frame needs a chatty caption for Facebook and a shorter one for Instagram. Buffer's AI Assistant takes your one thought and suggests a version for each network, and you get it on every plan, the free one included.
-
-Say someone brings you a photo from their honeymoon. The short version might come out like this:
+Its AI Assistant takes one idea and suggests a version for each network. It comes with every plan, including the free one. When a customer brings in a travel photo to be framed, the shop can use a longer story on Facebook and this shorter version on Instagram:
 
 :::post instagram
 from: Your framing shop
@@ -181,154 +180,165 @@ Ten years on a phone. Now it's going on the wall.
 What's the oldest photo you still haven't printed?
 :::
 
-Buffer posts to 12 networks in all, including TikTok, YouTube and Pinterest, which our own tool doesn't cover.
+Buffer posts to 12 networks, including TikTok, YouTube and Pinterest, which Claritia doesn't cover.
 
-**Where it stops:** the free plan holds ten scheduled posts per channel at a time, so if you like to plan a whole month in one go, you'll run out of room. If you're stuck on what to post, you can try our [social media guide](/blog/social-media-marketing-for-small-business).
+**Where it stops:** the free plan holds ten scheduled posts per channel at a time, which is too few to plan a busy month in one go. If you need ideas for posts, use our [social media guide](/blog/social-media-marketing-for-small-business).
 
 ### 6. Tally for online forms
 
-[Tally](https://tally.so/) is an online form builder that works like a text document, so you type your questions much as you'd type a letter. You'll like it if you want a form on your site this afternoon and you'd rather not pay for it.
+[Tally](https://tally.so/) is an online form builder that works like a text document: you type the questions, and they become a form. It suits anyone who wants a form on their site today without paying for it.
 
 [![Tally's home page](/assets/blog/tools/tally.webp)](https://tally.so/)
 
-You can also describe your form and let its AI build it. Unlimited forms and answers are free within fair use, which makes this the most generous free plan on the page.
+You can also describe the form and let its AI build it. Forms and answers are unlimited on the free plan, within fair use, which makes it the most generous free plan in this guide.
 
-For a shop like yours, a quote request form does more than another month of posts. It asks for the size, the type of picture and a photo, so you can reply with a real price:
+For the framing shop, a quote form is worth more than extra posts, because it collects what the owners need to reply with a real price:
 
 :::form
 title: What would you like framed?
-text: You'll have a price from us by tomorrow.
+text: We'll send you a price by tomorrow.
 Name | Priya Nair
 Email | priya@example.com
-What is it? | *A photo* / A painting / Something odd
+What is it? | *A photo* / A painting / Something else
 Rough size | 16 by 20 inches
 Add a picture | honeymoon-beach.jpg
 button: Get my price
 :::
 
-**Where it stops:** Tally's branding stays on your forms until you're on Pro, at $29 a month. You can compare more options in our list of the [best AI form builders](/blog/best-ai-form-builder).
+**Where it stops:** Tally's branding stays on your forms until you move to Pro, at $29 a month. Compare more options in our list of the [best AI form builders](/blog/best-ai-form-builder).
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to get a form, and an email that answers it, from one sentence.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to create a form, and the email that answers it, from one sentence.
 
 ### 7. Surfer for SEO
 
-[Surfer](https://surfer.ai/pricing/) is an SEO tool that scores your web pages and suggests what to add or change. SEO (search engine optimization) is the work of helping your pages show up when people search, so this one suits you if you write new pages all the time.
+[Surfer](https://surfer.ai/pricing/) is an SEO tool that scores your web pages and suggests what to add or change. SEO (search engine optimization) means helping your pages appear when people search. Surfer suits businesses that publish new pages every week.
 
 [![Surfer's home page](/assets/blog/tools/surfer.webp)](https://surfer.ai/pricing/)
 
-Each page gets a content score, and the idea is to give it a better chance in Google and in AI answers. Discovery is $59 a month, or $49 billed yearly, with 120 documents and one seat. If you publish every week, you could get good value from it.
+Each page gets a content score, with suggestions meant to help it show up in Google and in AI answers. Discovery costs $59 a month, or $49 billed yearly, with 120 documents and one seat.
 
-**Where it stops:** with a five-page website like your shop's, there's very little for it to score. You could ask Claude to help you answer your customers' ten most common questions first, and that costs you nothing.
+**Where it stops:** a five-page website like the framing shop's gives it very little to score. Use Claude to help you answer your customers' ten most common questions on your site first. That costs nothing.
 
 ### 8. Blotato for short videos
 
-[Blotato](https://www.blotato.com/) is a tool that makes images and videos with AI, adds a voice and captions, then posts them to your accounts. It's for you if you'd like to have videos and the thought of filming yourself makes you want to lie down.
+[Blotato](https://www.blotato.com/) is a tool that makes images and videos with AI, adds voices and captions, and posts them to your accounts. It suits people who want regular videos and don't want to appear on camera.
 
 [![Blotato's home page](/assets/blog/tools/blotato.webp)](https://www.blotato.com/)
 
-Solo is $29 a month and includes five social accounts and 1,250 credits for pictures and video. You'll need to enter a card before the seven-day trial, so this is where that calendar reminder comes in handy.
+Solo costs $29 a month and includes five social accounts and 1,250 credits for images and video. The seven-day trial needs a card, so set the reminder described above.
 
-**Where it stops:** AI footage can't show anyone your real workshop. Your shaky phone clip of a frame being joined will often do more good than a polished one of nowhere in particular.
+**Where it stops:** AI footage can't show your real workshop. For the framing shop, a phone clip of a frame being joined says more about the work than a generated scene.
 
 ### 9. Claritia for marketing campaigns
 
-[Claritia](/platform/ai) is an agentic marketing platform, which means you give it a goal and it plans and drafts the emails, social posts and forms to get there. We make it, so you'll want to weigh this one with that in mind. It suits you if you're tired of doing the joining up that the other eight leave to you.
+[Claritia](/platform/ai) is our own agentic marketing platform, so weigh this review with that in mind. You give it a goal, and it plans and drafts the emails, social posts and forms to reach it. It suits businesses whose campaigns stall between tools.
 
-You type a line like "Tell past customers about our October framing week." It plans the pieces, then drafts the emails, the posts and the sign-up form to match.
+The framing shop could type, "Tell past customers about our October framing week." Claritia plans the pieces by day, then drafts each one with the same dates:
 
-:::window agentic
+:::week
+title: The week before October framing week
+Mon | form | Reserve a framing slot | Live all week
+Tue | facebook | Framing week starts Monday | 12:00
+Wed | mail | An invitation to past customers | 10:00
+Fri | instagram | Three days left to reserve | 17:00
 :::
 
-One idea can become a post for each of your networks, worded for the people who read it there.
+It also words one idea differently for each network. This is how one line of news becomes four posts:
 
 ![One idea turned into four posts by Claritia, one each for LinkedIn, Instagram, Facebook and X](/assets/blog/ui/ui-social-posts.webp)
 
-An owner approves each piece before it goes anywhere, so nothing reaches your customers behind your back.
+An owner approves every piece before it is sent or published.
 
-**Where it stops:** it posts to LinkedIn, Instagram, X and Facebook only. It doesn't write blog articles, edit video or run ads, so you'd keep Surfer or Blotato if you need them.
+**Where it stops:** it posts to LinkedIn, Instagram, X and Facebook only. It doesn't write blog articles, edit video or run ads, so keep Surfer or Blotato if you need those.
 
 ## Should you use separate AI marketing tools or one platform?
 
-You can stay with separate tools if they already do what you need. One platform makes more sense if joining them up is what keeps your campaigns from going out.
+Keep separate tools if they already do what you need. Choose one platform if the work of joining them up is what stops your campaigns from going out.
 
-On price alone, separate tools win. Brevo, Buffer and Tally come to $21 a month in the comfortable set, and Claritia's Growth plan is $49. So you'd be paying $28 more to have it all in one place.
+Separate tools win on price. Brevo, Buffer and Tally cost $21 a month in the comfortable set, and Claritia's Growth plan costs $49. One platform costs $28 more.
 
-:::stats
-title: What email, posts and forms cost you a month
-$21 | with three separate tools
-$49 | on one platform
-$28 | is the difference
-:::
-
-What you'd get for that $28 is time. With separate tools, your October framing week would go like this:
+What the $28 buys is less setup. With separate tools, the shop's October framing week takes five steps:
 
 1. Write the email in Brevo.
 2. Rewrite it as posts in Buffer.
 3. Build a form in Tally.
-4. Check that all three have the same dates.
-5. Look in three places later to see what worked.
+4. Check that all three show the same dates.
+5. Look in three places afterward to see what worked.
 
-If that list is why your last campaign never left the drafts folder, the extra money may be a good trade for you. If you send one newsletter a month, it probably isn't.
+Step 4 is where mistakes happen. Suppose the owners move the event back a week after everything is written:
 
-There's also a middle path. You could run one real campaign each way and write down how long both took you.
+:::board
+title: Framing week, in three separate tools
+columns: Tool | Dates shown | Status
+Brevo email | October 11 to 16 | +Up to date
+Buffer posts | October 11 to 16 | +Up to date
+Tally form | October 4 to 9 | -Old dates
+pop: flag | One form was missed | Customers reserve the wrong week
+:::
+
+- **Strong fit for one platform:** you run a campaign most months, and the last one was late because of the setup.
+- **Consider separate tools:** you send one newsletter a month, you post to networks Claritia doesn't cover, or the price matters more than the time.
+
+If you're unsure, run one real campaign each way and write down how long each took.
 
 ## When not to buy an AI marketing tool
 
-You can skip a tool if you can't say what you'd use it for next Tuesday. One that only might be useful tends to become one more password you've forgotten.
+Don't buy a tool if you can't name the job it will do next week. A tool that only might be useful usually goes unused.
 
-These are the signs we'd watch for in your shoes:
+Watch for these signs:
 
-- **You can't name the weekly job it does.** "It might be handy" usually means you won't open it.
-- **Something you own already does it.** Brevo has forms, and Buffer writes captions, so you may be covered.
-- **It needs a card before you've seen it work.** That's common and it's fine, as long as you've set yourself a reminder to cancel.
-- **It promises you results.** No tool knows your customers well enough to guarantee sales.
+- **You can't name its weekly job.** "It might be handy" means you probably won't open it.
+- **Something you own already does it.** Brevo has forms, and Buffer writes captions.
+- **It promises results.** No tool knows your customers well enough to guarantee sales.
+- **You can't try it first.** If a trial needs a card, that's fine, as long as you set a reminder to cancel.
 
-For your framing shop, that rules out Surfer and Blotato for now. You publish too little for the first, and your own workshop makes a better video than the second.
+To decide, list your marketing jobs and how often you do each one. The framing shop's list rules out three tools straight away:
 
-:::compare
-left: A tool you'll forget about
-right: A tool you'll be glad of
-"It might be handy one day" | "It writes my Thursday post"
-Nobody's opened it since the trial | You open it with your first coffee
-You find out what it costs from your statement | You know what it costs, and what it saves you
+:::board
+title: Which jobs need a tool?
+columns: Job | How often | Decision
+Social posts | Three times a week | +Buffer
+Quote requests | Most days | +Tally
+Newsletter | Once a month | +Brevo's free plan
+Window poster | Twice a year | -By hand
+New web pages | Once a year | -Skip Surfer
+Videos | When there's time | -Film on a phone
 :::
 
-And if you end up buying nothing this month, that's a perfectly good answer too.
+The three jobs at the top happen regularly and have free plans to start with. The other three don't come up often enough to pay for.
 
-***Pro tip:** Before you pay, it helps to do the job once by hand and time yourself. If it takes you 20 minutes a month, even a very good tool can't save you much.*
+***Pro tip:** Before you pay, do the job once by hand and time it. If it takes 20 minutes a month, even a very good tool can't save you much.*
 
 ## FAQs about AI marketing tools
 
 ### What is the best AI marketing tool for a small business?
 
-A general chat assistant is the best first one for you, since it helps with writing, planning and ideas. After that, you can choose by your busiest channel: Brevo if it's email, Buffer if it's social.
+A general chat assistant is the best first tool, because it helps with writing, planning and ideas. After that, choose by your busiest channel: Brevo for email, or Buffer for social media.
 
 ### Are there free AI marketing tools?
 
-Yes. Claude, Grammarly, Brevo, Buffer and Tally all had free plans when we read their pages. Each has a limit, so it's worth looking for the one you'd reach first.
+Yes. Claude, Grammarly, Brevo, Buffer and Tally all had free plans on December 22, 2026. Each one has limits, so check which you would reach first.
 
 ### Which AI marketing tools work on several channels?
 
-Claritia covers email, forms and four social networks. If you need more networks, you could pair Buffer with an email tool. If you'd like software that plans the work too, you can read [what agentic marketing means](/blog/agentic-marketing).
+Claritia covers email, forms and four social networks. If you need more networks, pair Buffer with an email tool. For software that plans the work as well, read [what agentic marketing means](/blog/agentic-marketing).
 
 ### Do I need to pay for ChatGPT or Claude to do marketing?
 
-You can do a lot on a free plan. It's worth paying once you keep hitting the usage limit in the middle of your work.
+No. The free plans are enough to start. Pay when you regularly reach the usage limit in the middle of your work.
 
 ### Can AI marketing tools do all your marketing?
 
-No, though they can take a good share of the drafting, resizing and scheduling. Choosing what to offer, checking the facts and talking to your customers still need you.
+No. They can do much of the drafting, adapting and scheduling. Choosing what to offer, checking facts and talking to customers still need a person.
 
 ### How many AI marketing tools should a small business use?
 
-Three or four is a good rule. Past that, you may spend more time moving things between apps than you save.
+Three or four is a good limit. Beyond that, you may spend more time moving work between apps than you save.
 
 ## Get started with Claritia
 
-The right first tool for you is the one that fixes the job you keep putting off.
+The right first tool is the one that fixes the job you keep putting off.
 
-If you're not sure which job that is, you could write down the marketing you did last week and circle the one that dragged. Then you'd find it in the table and give that single tool a fortnight. The other eight can wait.
+To find it, write down the marketing you did last week and circle the task that took longest. Look up that task in the first table, and use that one tool for two weeks before you add another.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, no card needed, if the circled job was "getting it all out the door."
-
-A small toolbox you know well will beat a big one you're still setting up. Enjoy the extra hour when it comes.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, with no card, if the slowest task was putting a whole campaign together.
