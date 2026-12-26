@@ -6,123 +6,121 @@ kind: campaign
 date: 2026-12-26
 ---
 
-If you want campaigns to go out regularly without hiring another person, you need someone or something to take on the setup work. Agentic marketing hands that part to an AI agent.
+If you want to run campaigns consistently without hiring, you need a way to get the setup work done. Agentic marketing gives that work to an AI agent.
 
-You give the agent a goal. It plans the campaign, makes the pieces and gets them ready to send, and you approve each step before your customers see anything.
+You set a goal. The agent plans the campaign, drafts each piece and prepares it to send. You review the work, and nothing reaches your customers until you approve it.
 
-That speed cuts both ways, of course. The same agent could put a wrong price in front of your whole list before you've finished your coffee. So this guide is for you if you'd like the help, and you'd also like to stay in charge of what goes out.
+The approval matters as much as the speed. An agent that can prepare a week of marketing in minutes can also put a wrong price in front of your whole list. This guide shows you how to get the first without risking the second.
 
 **By the end of this guide, you'll know:**
 
-- What agentic marketing is, and how it differs from the AI tools you may already use
-- Which jobs you can safely hand over, and which ones you'll want to keep
-- How to run your first campaign in six steps, with a prompt you can copy
+- What agentic marketing is, and how it differs from writing assistants and automation
+- Which tasks you can hand to an agent, and which decisions should stay with you
+- How to run a first campaign in six steps, with a prompt you can copy
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to turn one line into a full campaign, and approve every piece before it goes out.
 
 ## Key takeaways
 
-- An AI agent works toward your goal in several steps. A writing tool gives you one answer at a time.
-- In your marketing, an agent can plan the calendar, write emails and posts, build the sign-up form and read the results.
-- You still set the goal, supply the facts and approve what goes out.
-- Your best first project is small and easy to undo, such as an event invite to people who already know you.
-- Before you trust any tool, it's worth asking whether it can send something without your approval.
+- An AI agent works toward your goal across several steps. A writing assistant answers one request at a time.
+- An agent can plan the calendar, draft emails and posts, build the sign-up form and report on results.
+- You remain responsible for the goal, the facts and the final approval.
+- Your first project should be small and easy to correct, such as an event invitation to existing customers.
+- The most important question to ask a vendor is whether the tool can send anything without your approval.
 
 ## What is agentic marketing?
 
-Agentic marketing means giving a marketing goal to an AI agent, which works out the steps, prepares the work and brings it back for your approval.
+Agentic marketing is the use of an AI agent to plan and carry out marketing work toward a goal you set, with your approval before anything is published.
 
-**Agentic** comes from "agent," which here means software that can take steps by itself to reach a goal. It's a bit like briefing a capable new colleague. You say what you want, they decide what needs doing, and they check with you before anything leaves the building.
+**Agentic** comes from "agent": software that can decide on and complete a series of steps by itself. You describe the result you want, and the agent works out what has to happen to get there.
 
-Let's say you and your partner run a 40-seat restaurant, and you do the marketing yourselves between lunch and dinner. (We made it up, but it's yours for the rest of this guide.) One quiet afternoon you type:
+Here's an example we'll use throughout this guide. A 40-seat restaurant (invented for this article) has no marketing staff, and the owners want past customers to try the new spring menu. They type one line:
 
 > Launch our spring menu to past customers.
 
-A writing tool would hand you a paragraph about the menu. An agent would come back to you with a plan:
+A writing assistant would return a paragraph about the menu. An agent returns a plan:
 
 - **Monday:** a sign-up form for a free tasting night
-- **Tuesday:** a teaser post
-- **Thursday:** a launch email
-- **Friday:** a last-call post
+- **Tuesday:** a teaser post on Facebook
+- **Thursday:** an invitation email
+- **Friday:** a reminder on Instagram
 
-It drafts each one, puts them on a calendar and waits for the two of you to look them over.
+Once the owners approve the plan, it drafts all four, places them on a calendar and waits for their review.
 
 :::workflow
-title: Your spring launch as an agentic marketing workflow
+title: A spring launch as an agentic marketing workflow
 goal: Launch our spring menu to past customers
-agent: Works out the steps by itself | You can get back to the kitchen
+agent: Works out the steps by itself | From one line
 read: globe | Your website | Menu, colors, tone
 read: users | Your guest list | Who's been before
 read: chart | Past emails | What got opened
 plan: One week | Four pieces, in order
 make: form | Tasting night form | Monday
-make: instagram | Teaser post | Tuesday
-make: mail | Launch email | Thursday
-make: facebook | Last-call post | Friday
-check: You read every piece | Nothing goes out until you say yes
+make: facebook | Teaser post | Tuesday
+make: mail | Invitation email | Thursday
+make: instagram | Reminder post | Friday
+check: You review every piece | Nothing goes out until you approve it
 back: Ask for a change
 yes: Approve
 out: social | See your posts
 out: mail | Get your email
 out: form | Save a seat
-learn: You see which piece filled the most seats | That's where your next goal starts
+learn: You see which piece filled the most seats | That informs your next goal
 :::
 
-You'll notice that you never told it to build a form. It worked that out from the goal, and that's the part that makes it an agent.
+The owners asked only for a launch. The agent suggested a tasting night, which they're free to reject, and added the form that event would need. Working out the steps is what separates an agent from a writing tool.
 
 ## Agentic marketing vs other AI marketing
 
-The main difference is how much you have to decide before the software starts. A writing assistant needs you for every piece, automation needs you once at the beginning, and an agent needs you at the goal and again at the approval.
-
-If you've been mixing these words up, you're in good company, because the people selling the tools do it too. This table may help you keep them apart:
+The difference is how much you have to decide before the software can start. A writing assistant needs a request for every piece. Automation needs its rules written in advance. An agent needs a goal, and then your approval.
 
 | | You do | It does | Example |
 |---|---|---|---|
-| **Writing assistant** | Ask for each piece, then move it where it belongs | Writes text | "Write a subject line" |
-| **Automation** | Build the rules ahead of time | Follows them the same way each time | "When someone signs up, send email 1" |
-| **Agent** | Give a goal and approve the work | Plans, makes and prepares several pieces | "Fill our tasting night on March 12" |
+| **Writing assistant** | Request each piece, then place it yourself | Writes text | "Write a subject line" |
+| **Automation** | Build the rules in advance | Follows them the same way each time | "When someone signs up, send email 1" |
+| **Agent** | Set a goal and approve the work | Plans, drafts and prepares several pieces | "Fill our tasting night on March 12" |
 
-You'll likely want more than one of these. At your restaurant, you might use:
+These tools work well together. The restaurant could reasonably use all three:
 
-- A writing assistant to shorten the description of a new dish
-- An automation for your welcome email
-- An agent for the spring launch
+- A writing assistant to shorten a dish description
+- An automation to welcome each new subscriber
+- An agent to run the spring launch
 
-A handy way to sort your own jobs is to ask whether they ever change. If the answer's no, automation can have them. The ones where you find yourself staring at a blank page are the agent's.
+To decide which one a task needs, look at how often the task changes. If it's the same every time, automation is the more predictable choice. If you start from a blank page each time, an agent will save you more work.
 
 ## What an AI marketing agent can do
 
-An agent can take on most of the small jobs that make up a campaign, from reading your website to telling you how it all went.
+An agent can handle most of the production work in a campaign, from reading your website to reporting on the results.
 
-You probably know how it goes without one. You write the email, copy bits of it into a post, build a form somewhere else, and then try to remember which version had the right start time.
+Without one, much of your time goes into moving information between tools. The same event details get typed into an email, a post and a form, and every copy is another chance for a mistake.
 
 :::compare
-left: Your launch, done by hand
-right: Your launch, with an agent
+left: A launch, done by hand
+right: A launch, with an agent
 Three tools, and three copies of the start time | One plan, with the start time in it once
-A form you'll build "tonight, after service" | A form that's waiting for you to check
-You find the typo after it's sent | You read every piece before it's sent
+The form gets built last, if there's time | The form is drafted with everything else
+Mistakes turn up after the email is sent | You review every piece before it's sent
 :::
 
-So where can you expect it to help? Here's what an agent can pick up for you along the way:
+Depending on the tool you choose, an agent can:
 
-1. **Learn your brand.** It reads your website and saves your colors, fonts and tone, so drafts sound like you.
-2. **Plan the pieces.** It suggests what to send, where and on which day.
+1. **Learn your brand.** It reads your website and saves your colors, fonts and tone, so drafts start close to your style.
+2. **Plan the campaign.** It proposes what to send, on which channel and on which day.
 3. **Write and design.** It drafts your emails, social posts, landing pages and forms.
-4. **Pick the audience.** You describe the group in plain words, like "people who bought twice but not since summer."
-5. **Test versions.** It writes two subject lines and sends the better one to everyone else.
-6. **Follow up.** When someone fills in your form, the right email goes out.
-7. **Report back.** It tells you which piece brought in the most sign-ups.
+4. **Select the audience.** You describe the group in plain language, such as "people who bought twice but not since summer."
+5. **Test versions.** It writes two subject lines for you to approve, then sends the stronger one to the rest of your list.
+6. **Follow up.** It sends the email you approved when someone completes your form.
+7. **Report results.** It shows which piece brought in the most sign-ups.
 
 ![A campaign calendar in Claritia with emails, posts and a form across one week](/assets/blog/ui/ui-campaigns-calendar.webp)
 
-You may only need two or three of these, and that's fine. It's still worth deciding which ones before you compare tools, so you don't end up paying for the other four.
+You may not need all seven. If you choose the two or three that take most of your time before you compare tools, you'll avoid paying for features you won't use.
 
 ## Marketing tasks to keep for yourself
 
-You'll want to keep anything that depends on judgment, on facts only you know, or on how a person might feel. Agents are quick, and they can also be wrong with great confidence.
+You should keep any task that depends on judgment, on facts only you know, or on how a customer will feel. AI can state something false as confidently as something true, so it can't be the last check on its own work.
 
-Suppose the draft for your tasting night comes back like this:
+Suppose the restaurant's agent drafts this invitation:
 
 :::email
 from: Your restaurant
@@ -132,117 +130,121 @@ Join us on Friday, March 12, from 6 to 8 pm. There's a full vegan menu too.
 button: Save my seat
 :::
 
-It reads well, doesn't it? But you don't have a vegan menu. The agent added one because plenty of restaurants do, and you'd have found out from a disappointed guest at table four.
+The email reads well, and one line is wrong. This restaurant has no vegan menu. The agent added a detail that sounded plausible, and a guest who relied on it would find out at the table.
 
-That's why these four jobs are worth holding on to:
+You can be held responsible for a mistake like that, even when software makes it. In February 2024, a Canadian tribunal ordered Air Canada to compensate a customer who had relied on wrong refund advice from the airline's website chatbot. The airline argued that the chatbot was responsible for its own actions, and [the tribunal disagreed](https://www.americanbar.org/groups/business_law/resources/business-law-today/2024-february/bc-tribunal-confirms-companies-remain-liable-information-provided-ai-chatbot/).
 
-- **The goal.** An agent can fill your calendar. It can't know that you'd rather have ten great clients than a hundred sign-ups.
-- **The facts.** You'll want to check prices, dates and promises yourself, since AI can make up details that sound right.
-- **Anything sensitive.** Apologies, complaints and hard news deserve your own words.
-- **The final yes.** Anything your customers will see should pass by a person first.
+Four responsibilities should stay with you:
 
-That last one is the habit that keeps you safe. In Claritia, sending, scheduling and publishing all show you a card with what's going out, to whom and when, and an owner has to approve it.
+- **The goal.** An agent can fill your calendar. Only you can say whether ten loyal clients are worth more to you than a hundred sign-ups.
+- **The facts.** Prices, dates, availability and promises need a check by someone who knows the right answer.
+- **Sensitive messages.** Apologies, complaints and bad news deserve your own words.
+- **Final approval.** A person should review everything your customers will see.
+
+Your software should enforce that last one. In Claritia, sending, scheduling and publishing each show a card with the content, the audience and the time, and an owner has to approve it.
 
 ![Claritia showing the subject, audience and send time of an email before asking for approval](/assets/blog/ui/ui-ai-approval.webp)
 
-When you're the one approving, it helps to read in this order: who gets it, when it goes, the facts, and then the wording. You can live with a clumsy sentence. A good email sent to the wrong list will bother you for a lot longer.
+When you review a draft, start with the mistakes that are hardest to undo: the audience, then the send time, then the facts, and the wording last. A clumsy sentence costs you very little. An email to the wrong list can't be taken back.
 
 ## Is agentic marketing right for a small team?
 
-Yes, if you have more ideas than hours. An agent takes on setup, so it helps you most when setup is what's holding you back.
+Yes, if setup work is what limits you. An agent gives you more production capacity. It won't give you a strategy.
 
-You'll probably get along well with one if:
+It's a good fit when:
 
-- One or two of you handle all your marketing.
+- One or two people handle all of your marketing.
 - Your campaigns stall because each piece lives in a different tool.
-- You know your customers well, and you can tell a good draft from a weak one.
+- You know your customers well enough to tell a strong draft from a weak one.
 
-Your restaurant ticks all three. You know your regulars by name, and there's still never a free hour to write to them. And because you know them, you can add the kind of line no agent would think of, like the first one here:
+That last point is easy to underestimate. The best line in the restaurant's post below came from an owner who knows the regulars. No agent would have known to write it:
 
 :::post facebook
 from: Your restaurant
 when: Tuesday at 11:00
 photo: gold-balloons
 Table six has been asking about the lamb since October. It's finally back.
-We're opening early on Friday, March 12, for a free tasting of the spring menu. The balloons are up already.
+We're opening early on Friday, March 12, for a free tasting of the spring menu. Save your seat with the link in our profile.
 :::
 
-You may want to wait, though, if you're still working out what you sell and who it's for. An agent will help you say things faster, and it can't tell you whether they're the right things to say.
+It's worth waiting if you're still deciding what you sell and who it's for. An agent will help you say things faster, and it can't tell you whether they're the right things to say. A few conversations with customers will teach you more at that stage, and they cost nothing.
 
-If that's where you are, a few conversations with customers will do more for you right now. (They're cheaper, too.)
+You also have time to do this carefully. In [McKinsey's 2026 survey](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai), 22 percent of respondents at companies with under $1 billion in revenue said they were scaling AI agents, about the same share as a year earlier. Most of those companies are far larger than yours, and most weren't scaling agents yet, so you have time to start carefully.
 
 ## How to run an agentic marketing campaign
 
-You'll want to start with one small campaign and give yourself an afternoon for it. It can feel slow the first time, which is normal, because most of your effort goes into teaching the agent about you. You'll only do that part once.
+Your first campaign should be small, with one goal, one audience and one clear action. Set aside an afternoon for it. Much of that time goes into teaching the agent about your business, which you only do in full once.
+
+A narrow start also limits the risks that analysts have warned about. In 2025, [Gartner predicted](https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027) that more than 40 percent of agentic AI projects would be canceled by the end of 2027, because of rising costs, unclear business value or weak risk controls. The six steps below give you a measurable result and a review at each point where something could go wrong.
 
 :::steps
-title: Your first campaign, from goal to results
-flag | You set one goal | With a number and a date
-globe | You fill in the gaps | What your website doesn't say
-list | You check the plan | Before anything is written
-pen | You fix the first draft | And say why
-send | You send to regulars | They'll tell you if something's off
-chart | You see what worked | Then plan the next one
+title: A first campaign, from goal to results
+flag | Set one goal | With a number and a date
+globe | Fill in the gaps | What your website doesn't say
+list | Review the plan | Before anything is written
+pen | Correct the first draft | And explain why
+send | Send to people you know | They'll report problems
+chart | Measure sign-ups | Then plan the next one
 :::
-
-Here's how each of those looks at your restaurant.
 
 ### Step 1: Set a goal with a number and a date
 
-"Get 30 people to our tasting night on March 12" gives your agent something to plan around. "Grow our brand" leaves it guessing.
+"Get 30 guests to our tasting night on March 12" gives the agent something to plan around. "Grow our brand" doesn't.
 
-A number also tells you when you can stop. If you reach 30 sign-ups early, you can skip the last-call post and go home on time for once.
+A number also tells you when to stop. If the restaurant has 30 guests by Thursday, it can cancel Friday's reminder.
 
 ### Step 2: Tell the agent what your website doesn't say
 
-Your website is the easy part, since the agent can read it by itself. What it can't read is everything that only lives in your head, so five minutes here will save you a lot of editing.
+The agent can read your website by itself. It can't read what only you and your team know, and those gaps are where wrong details get in.
 
-It'll want to know:
+Five minutes spent on these will save you a round of corrections:
 
-- Your dates, times and prices
-- Who the event or offer is for
-- How many places you have
-- Any words you never use
+- Dates, times and prices
+- Who the offer is for, and who it isn't for
+- How many places or items you have
+- Words you always use, and words you never use
 
 :::figure learn
 title: It reads, then you fill the gaps
-Your site tells it how you look and sound. Only you can tell it that parking is on Mill Street.
+Your site shows it how you look and sound. Only you can tell it that parking is on Mill Street.
 :::
 
-Nobody gets this list complete the first time. When a draft makes you think "ah, I should've mentioned that," you can add it then.
+Your first list will miss something. When a draft shows you a gap, you can add the fact then, and it's there for the next campaign.
 
 ### Step 3: Ask for the plan before any drafts
 
-It's much easier to remove two posts from a list than to edit two finished ones. That's why you'll want to see the plan by itself first, and yours might look like this:
+Removing two posts from a plan takes seconds. Rewriting two finished posts takes much longer, so you'll want to approve the plan before the agent writes anything.
+
+Here's a fuller plan the agent might propose, for the week before the restaurant's tasting night:
 
 :::week
-title: Your tasting night, planned over a week
+title: The week before the tasting night
 Mon | form | A form to save a seat | Live all week
 Tue | facebook | A teaser about the lamb | 11:00
 Wed | instagram | Takeout is back | 17:00
 Thu | mail | You're invited | 10:00
-Fri | instagram | Last few seats | 12:00
+Fri | instagram | A reminder to save a seat | 12:00
 :::
 
-As you read it, you can ask one question: does every piece lead to the same action? Here, that's signing up for the tasting night. So Wednesday's post about takeout pulls against it, and you'd take it out before anyone writes a word.
+The test for each piece is whether it leads to the goal. Four of these ask people to save a seat. Wednesday's post promotes takeout, so it competes with the event and should move to another week.
 
 ### Step 4: Edit the first draft until it sounds like you
 
-It's worth being fussy with the first email. If you tell the agent what you changed and why, a small note like "We say guests, never diners" improves everything it writes for you after that.
+Your corrections to the first email shape everything that follows, so be exact and explain them. "We say guests, never diners" is a rule the agent can apply to every later draft. "Make it better" isn't.
 
-Good tools remember that kind of correction. In Claritia, those notes sit on a page you can open and correct.
+The tool should store those corrections where you can see them. In Claritia, they're kept on a page you can open and edit.
 
-***Pro tip:** You could paste in one email you wrote yourself and were happy with. A real sample shows an agent your rhythm and your greeting, which are hard to describe in a list of adjectives.*
+***Pro tip:** Give the agent one email you wrote yourself and were happy with. A real sample shows your greeting, sentence length and level of formality more clearly than a list of adjectives.*
 
 ### Step 5: Send it first to people who know you
 
-Your regulars and past customers make the kindest first audience. If something looks off, they'll tell you, and little harm is done.
+Your existing customers are the safest first audience. They recognize your name, and they're more likely to tell you when something looks wrong.
 
-Before that first send, you can check three things yourself:
+Before you approve that first send, confirm three things yourself:
 
 - The link opens the right form on your phone
-- The date, time and place match everywhere
-- You've filled in the form once and seen the reply arrive
+- The date, time and place match in every piece
+- A test sign-up arrives, and so does the reply
 
 :::form
 title: Save your seat at the spring tasting
@@ -254,113 +256,115 @@ Anything you don't eat? | Shellfish, please
 button: Save my seat
 :::
 
-It feels a little silly to sign up for your own dinner. But it's how you'll find the broken link before Priya does.
+The test sign-up takes a minute, and it checks the whole path your customer will follow, including the reply.
 
 ### Step 6: Look at which piece brought people in
 
-After a week, you can ask the agent which email or post led to sign-ups. You'll keep what worked, and the rest can drop out of your next plan.
+After the campaign ends, ask the agent which email or post produced the sign-ups. Keep what worked in your next plan, and drop what didn't.
 
-It's tempting to look at the likes first, because they're the nice part. The sign-ups tell you more. A post can be popular with people who live far away and will never sit at one of your tables.
+Sign-ups are a better measure than likes. A post can be popular with people who live too far away to visit, and that tells you nothing about how to fill the room.
 
-This is how it might look for a restaurant with a bigger spring launch than yours:
+This is how results could look for a restaurant with a larger launch:
 
 :::window results
 :::
 
-If one email brought in most of your guests, you've just learned where to spend your next free hour.
+If one email brought in most of the guests, your next campaign should start with that email.
 
 ### A prompt to copy
 
-Here's how you could write the request for your restaurant. You're welcome to take it and change the details to suit your own business:
+This is the restaurant's full request. You can replace the details with your own:
 
-> Goal: 30 sign-ups for our free tasting night on Friday, March 12, 6 to 8 pm.
+> Goal: 30 guests at our free tasting night on Friday, March 12, 6 to 8 pm.
 > Audience: people who bought from us in the last year.
 > Tone: warm, short, no hype.
 > Must say: it's free, places are limited to 40, parking is on Mill Street.
 > Plan the pieces first. Don't write anything until I approve the plan.
 
-That last line is the one we'd never leave out. It gives you a natural place to stop and think before you have nine drafts waiting.
+The last line matters most. It gives you a decision to make while changes are still easy.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to paste in that prompt with your own event, and see the plan you get.
 
 ## How to choose an agentic marketing tool
 
-You can look past the word "agent" and find out what the tool finishes, what it leaves to you and when it stops to ask. Many products use the word now, and they don't all mean the same thing by it.
+You should judge a tool by what it finishes, what it leaves to you and when it stops to ask. The word "agent" on a product page won't tell you any of that.
 
-These questions will help you tell them apart:
+Gartner calls the problem "agent washing": vendors renaming older products, such as chatbots and assistants, without adding real agent abilities. In 2025, it estimated that only about 130 of the thousands of companies selling agentic AI offered the real thing.
 
-- **Can it send without your approval?** You'll want to know who can approve, and whether that can be switched off.
-- **Does it do the work or only write it?** If you still copy text into three other tools, you've bought a writing assistant.
+Five questions will help you tell them apart:
+
+- **Can it send without your approval?** You need to know who can approve, and whether anyone can turn approval off.
+- **Does it finish the work or only write it?** If you still copy text into three other tools, you've bought a writing assistant.
 - **Can you see and correct what it remembers?** Wrong notes lead to wrong drafts.
-- **What does it charge you for?** Some tools bill by AI use, some by contacts and some by what you send.
-- **Can you take your data out?** You're looking for a simple export of your contacts and results.
+- **What does the price depend on?** Some tools charge by AI use, some by contacts and some by emails sent.
+- **Can you export your data?** Your contacts and results should be yours to take.
 
-You can answer the first two in a trial, by asking for a real campaign and watching where it pauses.
+A trial will answer the first two. Give the tool a real campaign, and note where it stops.
 
-***Pro tip:** You can leave one gap in your test request on purpose, such as the start time. A careful agent asks you for it. One that fills in a time by itself has shown you how it'll treat your customers.*
+***Pro tip:** Leave one important fact out of your test request, such as the start time. A careful agent will ask for it. If it invents a time instead, expect to check all of its facts closely.*
 
-If it goes well, the start of that conversation will look something like this:
+A good response looks like this:
 
 :::chat
 You: Invite our regulars to a tasting night on March 12.
-Agent: Happy to. What time does it start? You didn't say, and I don't want to guess.
-You: 6 to 8 pm. Good catch.
+Agent: I can do that. What time does it start? Your request doesn't say.
+You: 6 to 8 pm.
 Agent: Thanks. Here's a plan with five pieces. I'll start writing once you've approved it.
 :::
 
-It's a small thing, and it tells you more than a page of features would.
+The agent found the gap, asked one question and waited for approval. Those are the three behaviors you're looking for.
 
 ## How Claritia helps with agentic marketing
 
-[Claritia](/) is an agentic marketing platform for small teams, with email, social posts, forms and campaigns in one place. It's ours, so you'll hear the good parts first and the gaps right after.
+[Claritia](/) is an agentic marketing platform for small teams, with email, social posts, forms and campaigns in one place. It's our product, so we'll also tell you where it falls short.
 
-You type one line, and it plans the campaign, writes the emails and posts, builds the form and puts everything on one calendar for you.
+You type one line. Claritia plans the campaign, drafts the emails and posts, builds the form and puts everything on one calendar for your approval.
 
-For a business like your restaurant, that covers:
+For a business like the restaurant, that includes:
 
-- **Everything in one place:** Email, [social](/platform/social) and [forms](/platform/forms) sit together, so you don't have to copy anything across.
-- **Four social networks:** It posts to LinkedIn, Instagram, X and Facebook.
-- **The chat you already use:** You can connect it to Claude or ChatGPT to build forms and write emails from there.
+- **One workspace:** Email, [social](/platform/social) and [forms](/platform/forms) share the same details, so you don't copy anything between tools.
+- **Four social networks:** You can post to LinkedIn, Instagram, X and Facebook.
+- **A connection to Claude or ChatGPT:** You can build forms and write emails from the chat you already use.
 
 :::window gpt
 :::
 
-It isn't right for everyone. If you need to post videos to TikTok or YouTube, or you want a sales CRM (a database of deals and contacts) built in, another tool will suit you better.
+Claritia isn't the right choice for everyone. If you need to publish videos to TikTok or YouTube, or you want a built-in sales CRM (a database of deals and contacts), another tool will suit you better.
 
-Plans start at $49 a month for your whole team, and you can see the details on our [pricing page](/pricing).
+Plans start at $49 a month for your whole team. You can compare them on our [pricing page](/pricing).
 
 ## FAQs about agentic marketing
 
 ### What does agentic mean in marketing?
 
-It describes software that works toward a marketing goal in several steps, such as planning, writing and scheduling. You set the goal, and you approve the result.
+It describes software that works toward a marketing goal in several steps, such as planning, writing and scheduling. You set the goal and approve the result.
 
 ### Is agentic marketing the same as marketing automation?
 
-They're related, and they do different jobs for you. Automation repeats rules you wrote in advance, while an agent decides on the steps for something new and then asks you to approve them. You may well end up using both.
+No. Automation repeats rules you wrote in advance. An agent decides on the steps for a new task, then asks you to approve them. You can use both: automation for routine messages, and an agent for new campaigns.
 
 ### Will AI agents replace marketers?
 
-They're more likely to change what your day looks like. A lot of setup and first drafting can go to the agent. Knowing your customers, choosing the goal and judging what's good still need a person.
+They're more likely to change what marketers spend time on. An agent can take over much of the setup and first drafting. Understanding customers, choosing the goal and judging quality still need a person.
 
 ### Is it safe to let AI send emails to my customers?
 
-It's safest when a person approves each send. You'll want to check that your tool asks first, and you can send early campaigns to a small group so any slip stays small.
+It's safest when a person approves every send. Before you choose a tool, confirm that approval is required, and send your early campaigns to a small group so any mistake stays small.
 
 ### How much does an AI marketing agent cost?
 
-It depends on what the tool charges for, so it helps to compare the thing you'd use most. Claritia starts at $49 a month, which includes 10,000 emails and 1,000 AI credits, and a small edit uses about one credit.
+It depends on what the tool charges for, so compare prices using the item you'll use most. Claritia starts at $49 a month, which includes 10,000 emails and 1,000 AI credits. A small edit uses about one credit.
 
 ### Do you need to write prompts for agentic marketing?
 
-You don't need any special skill. You can tell it the goal, the audience, the date and what must be said, the way you'd brief a new teammate.
+You don't need any special skill. A clear request covers the goal, the audience, the date and anything that must be said, as you would when briefing a colleague.
 
 ## Get started with Claritia
 
-An agent is only as good as the goal you hand it, so that's the part worth your time.
+The quality of an agent's work depends on the goal you give it, so that's the best place to spend your time.
 
-You probably have something real coming up in the next month, like an event or a new product. If you write its goal in one sentence, with a number and a date, you have all you need to begin.
+Think of one event, launch or offer you have coming up in the next month. Write its goal in one sentence, with a number and a date. That sentence is enough for an agent to begin.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days with no card, and see the plan it makes from your sentence.
 
-You can say yes to one piece, change another and throw out the rest. It's your campaign the whole way through, and you'll have a bit of help carrying it.
+You can approve one piece, change another and reject the rest, so the first try costs you very little.
