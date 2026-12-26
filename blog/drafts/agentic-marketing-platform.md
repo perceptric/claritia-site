@@ -1,45 +1,55 @@
 ---
 title: 7 Best Agentic Marketing Platforms (2027)
-description: Seven agentic marketing platforms compared by the customer data they can see, what each AI does with it, and what you'd pay at 10,000 and 15,000 contacts.
+description: Compare the 7 best agentic marketing platforms by the customer data they use, what their AI does with it, and the monthly price at 10,000 and 15,000 contacts.
 category: AI
 kind: workflow
 date: 2027-05-20
 ---
 
-The demo always goes well. Someone types a goal into a box, and a campaign appears for a shop with a tidy name, where every customer has a first name and bought something sensible last month. You nod. It's impressive.
+An agentic marketing platform plans and prepares campaigns from a goal you give it. You type something like "bring back customers who haven't ordered since spring," and the AI chooses the audience, drafts the emails and suggests the dates. How good that work is depends mostly on the customer data the platform can see, such as orders, sales records and email activity.
 
-Then you connect your own list. A third of the names are blank, the wholesale accounts live in a spreadsheet that belongs to Greg, and the AI writes a lovely email to people who bought nothing from you, ever.
+This is where many small teams run into trouble. The online store holds one part of the data, the sales pipeline holds another, and the rest is in spreadsheets. The AI can't tell you that something is missing. It works with whatever it has, so it may write to the wrong people, or send a general message to customers who should have received a specific one.
 
-That's the thing to know before you shop for an agentic marketing platform: the AI can only work with the customers it can see. So ask one question first. Where is most of what you know about your customers right now? In your store, in a sales pipeline, in an email list, or a bit of everywhere? Your answer cuts this list of seven down to about two.
+The best starting point is therefore your data and not the list of AI features. Once you know where most of your customer information is, only two or three of the platforms in this list are a realistic choice.
 
-We read the prices on each company's own page on December 22, 2026, and we haven't run the seven against each other. Claritia is our own product, and it's wrong for some of you, which we'll get to.
+This guide compares 7 of them in that way. For each one, we explain what data it works from, what its AI does with that data, and what it costs at 10,000 and 15,000 contacts. We read the prices on each company's own page on December 22, 2026, and we haven't tested the 7 platforms against each other. Claritia is our own product, and we explain when another tool is a better choice.
 
 ## What is an agentic marketing platform?
 
-An agentic marketing platform is marketing software with an AI that starts from a goal. You say what you want to happen, it works out the steps, and it prepares the work using the contacts, orders and results stored inside it or connected to it.
+An agentic marketing platform is marketing software with an AI that starts from a goal. You describe the result you want, and it works out the steps and prepares the work. To do that, it uses the contacts, orders and results that are stored in the platform or connected to it.
 
-A lot of homepages found the word "agentic" this year, so here's a quick way to tell who means it. A writing assistant gives you a paragraph when you ask for one. An agent hands you a plan with a segment, three emails and dates, and then asks whether it looks right. We explain the idea in full in our guide to [agentic marketing](/blog/agentic-marketing).
+The word "agentic" appears on many homepages this year, so it helps to know how an agent differs from an AI writing assistant. An assistant responds to one request at a time. You ask for a paragraph, it writes the paragraph, and you decide what to do with it. The planning stays with you: who should receive the message, when it should go out and what should follow.
 
-Most of them include:
+An agent takes on part of that planning. If you ask it to promote a new product, it comes back with a segment, several emails and a set of dates, then asks you to review them. You still make the decisions, but you make them about a complete proposal instead of a blank page. Our guide to [agentic marketing](/blog/agentic-marketing) explains the idea in full.
 
-- A place for contacts, and the history that goes with them
+Most platforms include these parts:
+
+- A place to store contacts and their history
 - An AI that plans or builds campaigns from a sentence
-- Sending, by email at the very least
-- A step where a person says yes
+- Sending, at least by email
+- A step where a person approves the work
+
+The first part is the one that separates the platforms in this list. All of them can write an email, but they start from very different information about the person who will read it.
 
 ## Why do small teams use one?
 
-- **The ideas were never the problem.** You already know you should write to people who haven't ordered since spring. It's been on the list since spring.
-- **One launch is nine small jobs.** An email, a reminder, four posts, a sign-up form, a segment, a report. Each takes half an hour, and none of them is anybody's favorite.
-- **The follow-up gets forgotten.** By the time you'd look at the results, you're busy with the next thing.
+Small teams rarely lack ideas for campaigns. What they lack is the time to carry them out, and an agentic platform helps at three points where the work usually stops.
 
-What it won't do is know your business. If nobody logs the café orders, no agent can notice that a café stopped ordering. It'll write to them anyway, very politely, about the wrong thing.
+The first is getting started. Most teams already know they should write to customers who haven't ordered in months. The task stays on the list because it has no deadline, and because someone has to find those customers and decide what to say to them. When an AI prepares the segment and a first draft, the remaining work is a review, which is much easier to fit into a normal day.
+
+The second is the number of pieces. One launch can need an email, a reminder, 4 posts, a sign-up form, a segment and a report. None of these is difficult, but each one is a separate task in a separate tool. Preparing them together saves the time spent switching between tools and copying the same details from one to the next.
+
+The third is the follow-up. By the time the results of a campaign come in, the team is working on the next project, and nobody writes to the people who clicked and didn't buy. A platform that keeps the results can suggest that next step while it's still useful.
+
+There's one thing it can't do, and that's fill gaps in your data. Suppose your wholesale customers order by phone and nobody records it. The AI has no way to notice that one of them stopped ordering, and it may send that customer an offer that makes no sense. If that sounds familiar, plan some time to organize your records before you start.
 
 ## The 7 best agentic marketing platforms in 2027
 
+The table below matches each platform to the place where your customer data is today. Use it to find your first candidate, then read that section and the one for the closest alternative.
+
 ### Quick match
 
-| Where your customers live | Start with |
+| Where your customer data is | Start with |
 |---|---|
 | Forms, a store and a few spreadsheets | Claritia |
 | A Shopify store or another online shop | Klaviyo |
@@ -47,25 +57,27 @@ What it won't do is know your business. If nobody logs the café orders, no agen
 | A list that needs a lot of automatic follow-up | ActiveCampaign |
 | A Mailchimp account you already pay for | Mailchimp |
 | A big list you write to once a month | Brevo |
-| Several clients, one login for you | HighLevel |
+| Several clients, managed from one login | HighLevel |
 
 ### 1. Claritia
 
 [![The Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
-**Best for:** small teams whose next job is a launch, and whose data is in three places
+**Best for:** small teams that run launches across several channels and keep their data in more than one place
 
-[Claritia](/) is an agentic marketing platform for email, social posts and forms, and yes, it's ours. You give it a goal in one line. It reads your website for your colors and tone, then comes back with dated pieces: the emails, a sign-up form, a landing page, and posts for LinkedIn, Instagram, Facebook and X.
+[Claritia](/) is our agentic marketing platform for email, social posts and forms. You give it a goal in one line. It reads your website for your colors and tone, then prepares a dated plan with the emails, a sign-up form, a landing page, and posts for LinkedIn, Instagram, Facebook and X.
 
-We put it first for one kind of reader. You're two or three people, a campaign for you means several channels at once, and today you make each piece in a different app. [Claritia's AI](/platform/ai) makes them together, and an owner has to approve each one before it leaves.
+We put it first for one type of reader: a team of 2 or 3 people who currently make each piece of a campaign in a different app. When the email is written in one tool, the form in another and the posts in a third, every change has to be made three times. If the date moves, somebody has to remember all the places where it appears. [Claritia's AI](/platform/ai) makes the pieces together from the same goal, so they start with the same offer and the same date. An owner then has to approve each one before it goes out.
 
-If you have a sales team, stop here and scroll to HubSpot. Claritia has no CRM of its own, so there are no deal stages, no lead scores and no call records. It can connect to the CRM or store you already use, from the Growth plan up.
+Its data comes from your forms, the contacts you upload and the tools you connect. From the Growth plan, it can connect to the CRM or store you already use, which suits a business whose customer information is spread over several places.
+
+It isn't the right choice for a company with a sales team. Claritia has no CRM of its own, so there are no deal stages, lead scores or call records. If your salespeople need those every day, look at HubSpot below.
 
 **Pros:**
 - One goal becomes emails, posts, a form and a landing page
 - No limit on contacts, and teammates are free
-- Ask for a group in plain words, and see how many people match
-- Nothing leaves without an owner's yes
+- Describe a group in plain words, and see how many people match
+- Nothing is sent without an owner's approval
 
 **Cons:**
 - No CRM or sales pipeline
@@ -81,13 +93,15 @@ If you have a sales team, stop here and scroll to HubSpot. Claritia has no CRM o
 
 [![Klaviyo's homepage](/assets/blog/tools/klaviyo.webp)](https://www.klaviyo.com/)
 
-**Best for:** online stores, and it isn't very close
+**Best for:** online stores
 
-[Klaviyo](https://www.klaviyo.com/) is an email and text marketing platform built around what people buy. It calls itself "the autonomous B2C CRM." Its agent is named Composer, and it goes looking through your store's data for an opening, then plans a campaign around it.
+[Klaviyo](https://www.klaviyo.com/) is an email and text marketing platform built around what people buy. It calls itself "the autonomous B2C CRM." Its agent, Composer, looks through your store's data for an opportunity and plans a campaign around it. Klaviyo says you approve every step.
 
-That's the difference good data makes. "Write something about green tea" gets you an email about green tea. "These 412 people bought green tea last April and haven't been back" gets you a reason to send one. Klaviyo says you approve every step, so it can suggest all it likes.
+The order data is what makes this useful. Consider a store that sells tea. Without order history, the best the AI can do with "promote our green tea" is a general email about green tea, sent to everyone. With it, the store can write to the people who bought green tea last April and haven't ordered since. That message has a reason to arrive, and it goes to people who have already shown they like the product.
 
-The bill needs a longer look than the demo. Each plan comes with $10 of Composer use a month, and more is sold in $10 steps. Then there's the list. At 10,000 profiles the Email plan is $150. At 15,000 it's $350. Few things make a marketer sadder than good growth with that attached.
+There are two costs to check before you choose a plan. The first is the AI itself. Each plan includes $10 of Composer use a month, and more is sold in $10 steps, so a team that relies on it heavily should expect to pay extra.
+
+The second is the size of your list, because Klaviyo charges by the number of profiles. The Email plan costs $150 at 10,000 profiles and $350 at 15,000. A store that grows by half would therefore pay more than twice as much. If your list is close to that step, include the higher price in your decision now.
 
 **Pros:**
 - The AI starts from real orders
@@ -109,13 +123,15 @@ The bill needs a longer look than the demo. Each plan comes with $10 of Composer
 
 [![HubSpot's homepage](/assets/blog/tools/hubspot.webp)](https://www.hubspot.com/)
 
-**Best for:** companies where marketing and sales argue about the same customers
+**Best for:** companies where marketing and sales work with the same customers
 
-[HubSpot](https://www.hubspot.com/) is a marketing platform that sits on its own CRM. Your salespeople's records and your campaigns are in one system, and it has AI agents that you pay for with credits. If your cafés, clinics or contractors each have an owner and a deal, this is where that history has a home.
+[HubSpot](https://www.hubspot.com/) is a marketing platform built on its own CRM. The records your salespeople keep and the campaigns your marketers send are in one system. It also has AI agents, which you pay for with credits.
 
-It's a serious purchase, though. Professional is $890 a month and comes with a required $3,000 onboarding. That makes the first year $13,680, and it's a yearly commitment even if you pay by the month. For that you get 2,000 marketing contacts. The Professional price for 10,000 isn't on the page.
+This matters most when customers are managed one by one. In a company that sells to clinics or contractors, each customer usually has an account owner, an open deal and a history of conversations. If marketing can't see that history, it may send a "getting started" email to someone who is about to sign a contract. With a shared record, both teams work from the same information.
 
-Ask about approvals before you sign. Email approvals start on Enterprise, at $3,600 a month. On a platform where software writes the emails, you'd want to hear exactly how sign-off works on the plan below.
+The cost is much higher than for the other platforms here. Professional is $890 a month and has a required $3,000 onboarding fee, so the first year comes to 12 × $890 + $3,000 = $13,680. It's a yearly commitment even if you pay by the month. The plan includes 2,000 marketing contacts, and the page doesn't show the Professional price for 10,000, so ask for that figure in writing.
+
+Ask how approvals work too. Email approvals start on Enterprise, at $3,600 a month. On a platform where software drafts the emails, you need to know how a second person would review them on the Professional plan.
 
 **Pros:**
 - Marketing and sales share one record
@@ -124,7 +140,7 @@ Ask about approvals before you sign. Email approvals start on Enterprise, at $3,
 - 40% off for nonprofits
 
 **Cons:**
-- Professional costs $3,000 before you've sent anything
+- Professional has a required $3,000 onboarding fee
 - Email approvals need Enterprise
 - Agents spend credits, and unused ones don't roll over
 
@@ -137,13 +153,15 @@ Ask about approvals before you sign. Email approvals start on Enterprise, at $3,
 
 [![ActiveCampaign's homepage](/assets/blog/tools/activecampaign.webp)](https://www.activecampaign.com/)
 
-**Best for:** one careful person who runs a lot of follow-up
+**Best for:** one marketer who manages a lot of automatic follow-up
 
-[ActiveCampaign](https://www.activecampaign.com/) is an email marketing and automation platform, and it has the best manners on this list. Its site says "Nothing changes until you approve it," and I wish every company on this list would write that down.
+[ActiveCampaign](https://www.activecampaign.com/) is an email marketing and automation platform. Its AI builds campaigns and automations from a request, and it checks your account every week for problems. The site says "Nothing changes until you approve it."
 
-The AI builds campaigns and automations from a request, and it checks your account every week for problems. A typical job: a café orders, sixty days go by, no new order, so a reminder goes out. You could set that up by hand. You could have done it last year, too.
+Its strength is follow-up that depends on what a contact does. A typical example is a reminder for customers who haven't ordered in 60 days. To build it by hand, you would choose a starting point, set the waiting time, add a condition that checks for a new order and write the email. In ActiveCampaign, you can describe the same thing in a sentence and then review the automation it creates. This lowers the effort for teams that have known for a long time which automations they need and never found the time to build them.
 
-The word "one" in "one careful person" is there for a reason. Plus has a single user, and so does Starter. For a second login you need Pro, which is $375 a month at 10,000 contacts, and that's a steep price for a colleague. We've compared it with HubSpot [in more detail](/blog/activecampaign-vs-hubspot).
+The main limit is the number of people who can use it. Starter and Plus include one user each. A second login needs Pro, which costs $375 a month at 10,000 contacts, compared with $189 for Plus. If one person looks after all your email, this won't affect you. If two people share the work, the price of the second login is a large part of the decision.
+
+Our [ActiveCampaign and HubSpot comparison](/blog/activecampaign-vs-hubspot) covers the differences between the two in more detail.
 
 **Pros:**
 - Automation on every plan
@@ -165,13 +183,15 @@ The word "one" in "one careful person" is there for a reason. Plus has a single 
 
 [![Mailchimp's homepage](/assets/blog/tools/mailchimp.webp)](https://mailchimp.com/)
 
-**Best for:** people who already have a list there and don't fancy moving
+**Best for:** teams that already have their list in Mailchimp
 
-[Mailchimp](https://mailchimp.com/) is an email marketing tool you can now run from a chat with Claude or ChatGPT. You ask for last month's report, then a segment, then a draft, and it shows you each change before it makes it. It's a pleasant way to avoid menus.
+[Mailchimp](https://mailchimp.com/) is an email marketing tool that you can also run from a chat with Claude or ChatGPT. You can ask for last month's report, then for a segment, then for a draft. It shows you each change before it makes it.
 
-So if your list is already in Mailchimp, try this before you migrate anything. You may find that the itch was the menus.
+This is worth trying if your list is already in Mailchimp and you're thinking about leaving. If your reason is that routine tasks take too many clicks, working through a chat may solve that without a move. Moving a list means exporting contacts, rebuilding automations and setting up your domain again, so it makes sense to test the smaller change first.
 
-Its pricing page puts that connection and the AI writing on Standard and Premium, so check your plan first. And look at who's on your list. Mailchimp counts people who unsubscribed, so you can pay for years for somebody who asked you to leave them alone. Archiving them fixes it, and our [Mailchimp pricing guide](/blog/mailchimp-pricing) covers the rest of the bill.
+Check your plan before you start. The pricing page puts the chat connection and the AI writing on Standard and Premium, so they aren't available on Free or Essentials.
+
+Review your contacts as well, because they decide what you pay. Mailchimp counts people who unsubscribed toward your total until you archive them. On an older list, that can mean paying each month for people you're no longer allowed to email. Our [Mailchimp pricing guide](/blog/mailchimp-pricing) explains how archiving works and what else affects the bill.
 
 **Pros:**
 - Works from Claude or ChatGPT
@@ -193,13 +213,13 @@ Its pricing page puts that connection and the AI writing on Standard and Premium
 
 [![Brevo's homepage](/assets/blog/tools/brevo.webp)](https://www.brevo.com/)
 
-**Best for:** long lists that hear from you once in a while
+**Best for:** long lists that you email occasionally
 
-[Brevo](https://www.brevo.com/) is an email and text marketing platform that charges for what you send. Write to 5,000 people this month and that's 5,000 emails, however many others are asleep in the list.
+[Brevo](https://www.brevo.com/) is an email and text marketing platform that charges for the emails you send. Most of the other tools here charge for the contacts you store, and the difference is significant if you have a long list and write to it rarely. When you email 5,000 people this month, you use 5,000 emails, however many other contacts are in your account.
 
-It's the least agentic tool here, and I'd rather say so than stretch the word. You get AI writing from the $9 plan, and you can connect ChatGPT or Claude to it. The planning is still mostly up to you. For a business that sends one good email a month, that may be exactly enough AI.
+It's also the least agentic platform on this list. AI writing starts on the $9 plan, and you can connect ChatGPT or Claude, but choosing the audience, the timing and the sequence is mostly up to you. For a business that sends one email a month, that isn't a serious drawback. There's little to plan, and help with the text may be all you need.
 
-Go for Standard over Starter. Starter has no automation and no A/B tests, and those are the parts you'd miss by week two.
+We recommend Standard over Starter for most readers of this guide. Starter has no automation and no A/B tests. Without automation, every follow-up has to be sent by hand, which is one of the problems an agentic platform is supposed to solve. Standard costs $18 a month from 5,000 emails and includes both.
 
 **Pros:**
 - Cheap to start
@@ -219,13 +239,15 @@ Go for Standard over Starter. Starter has no automation and no A/B tests, and th
 
 ### 7. HighLevel
 
-**Best for:** agencies that want to run every client from one place
+**Best for:** agencies that manage every client from one place
 
-[HighLevel](https://www.gohighlevel.com/pricing) is an all-in-one CRM and marketing platform for agencies. Each client gets a sub-account, with funnels, email, texts and social posts inside. The AI side handles conversations, phone calls and reviews, so it's closer to a receptionist than a campaign planner.
+[HighLevel](https://www.gohighlevel.com/pricing) is an all-in-one CRM and marketing platform for agencies. Each client gets a sub-account with its own funnels, email, texts and social posts, and the agency manages all of them from one login. That separation is the main reason to choose it, because it keeps one client's contacts and campaigns away from another's.
 
-The $97 plan is a bit of an opening line. AI Employee costs $50 or $97 a month for each sub-account, so three clients on the cheaper one come to $97 + $150 = $247, before any emails, texts or calls. The AI costs more than the platform it lives in.
+The AI has a different purpose from the others in this list. It handles conversations, phone calls and reviews, so it's closer to customer communication than to campaign planning. That suits agencies whose clients miss calls or answer messages late. It's less helpful if your clients mainly need someone to plan their campaigns.
 
-HighLevel's own page says its AI needs "ongoing human oversight." Good. Believe it, and give yourself a full week for the setup. If your clients mostly need campaigns, [Claritia for agencies](/solutions/agencies) works out simpler, at one plan for each client.
+Include the AI when you work out the budget, since it's charged for each client. AI Employee costs $50 or $97 a month for each sub-account. An agency with 3 clients on the $50 option pays $97 for the Starter plan and $150 for the AI, or $247 a month, before any emails, texts or calls.
+
+HighLevel's own page says its AI needs "ongoing human oversight," so plan for someone to review the conversations, and allow a full week for setup. If your clients mainly need campaigns, [Claritia for agencies](/solutions/agencies) has simpler pricing, at one plan for each client.
 
 **Pros:**
 - A separate space for every client
@@ -242,11 +264,11 @@ HighLevel's own page says its AI needs "ongoing human oversight." Good. Believe 
 - Unlimited: $297, with unlimited sub-accounts
 - AI Employee: $50 or $97 for each sub-account
 
-You'll also run into Hightouch, which uses the phrase "agentic marketing platform" for itself. We haven't read its prices, so it isn't ranked here. If it's on your list, put it through the same test as the rest.
+Hightouch also describes itself as an "agentic marketing platform." We haven't read its prices, so it isn't ranked here.
 
 ## Agentic marketing platform comparison
 
-Here's one company for all seven. We made it up: a tea importer with 9,700 shoppers in Shopify and 300 cafés that order wholesale. That's 10,000 people, and everyone gets four emails a month. The second price is the same company after a good year, with 15,000.
+Prices are hard to compare when each platform counts something different, so we applied all 7 to one sample company. It's a tea importer with 9,700 shoppers in Shopify and 300 cafés that order wholesale. That makes 10,000 contacts, and each one receives 4 emails a month. The second price column shows the same company after its list has grown to 15,000.
 
 | Platform and plan | 10,000 people | 15,000 people | What it could see |
 |---|---|---|---|
@@ -258,27 +280,35 @@ Here's one company for all seven. We made it up: a tea importer with 9,700 shopp
 | HubSpot Professional | From $890 | Ask them | The cafés, if sales logs them |
 | Brevo Standard | Not in the page we read | Same | The list |
 
-Claritia's number covers 40,000 emails. If the importer writes to everybody eight times a month, it's $109, so do this sum with your own habits. Klaviyo's $150 already includes ten emails for each person.
+The first thing the table shows is that the price depends on how you use the platform. Claritia charges for emails, so its $79 covers 10,000 people × 4 emails = 40,000 emails. If the importer wrote to everyone 8 times a month, it would need 80,000 emails and pay $109. Klaviyo charges for profiles, and its $150 already includes 10 emails for each of them. A company that emails often should therefore run this calculation with its own numbers.
 
-Read the 15,000 column twice. You're choosing a system you'd hate to leave, so the price that matters is the one you'll pay after it has worked.
+The second is the effect of growth. The importer gains 5,000 contacts, and the monthly price rises by $10 on Claritia, $95 on Mailchimp and $200 on Klaviyo. Moving a list to another platform takes time, so most companies stay with the one they choose. The price you'll pay after a good year matters more than the price in the first month.
 
-And no row says "everything." The importer has two kinds of customers in two places, and none of the seven would see both on day one without some work from you.
+The third is in the last column. The importer has two kinds of customers, stored in two places, and none of the platforms would see both on the first day without some setup.
 
-If repeat orders from shoppers pay the rent, take Klaviyo. If it's the cafés, HubSpot. If the money comes from launches (a new harvest, a tasting box), I'd say Claritia, and I'd say it with the usual warning about who's talking. The [Klaviyo and HubSpot comparison](/blog/klaviyo-vs-hubspot) goes deeper on the first two.
+For that reason, the choice depends on which customers bring in the revenue. If most of it comes from shoppers who order again, Klaviyo fits best, because it works from their orders. If it comes from the cafés, HubSpot is the better choice, because each café is a sales relationship. If the revenue comes from launches, such as a new harvest or a tasting box, we'd choose our own product, Claritia, because a launch needs several pieces at the same time. The [Klaviyo and HubSpot comparison](/blog/klaviyo-vs-hubspot) covers the first two in more depth.
 
 ## How to choose an agentic marketing platform
 
-Take a piece of paper and write down three things you'd ask an agent to do next month. Real ones. Then write next to each where the information is.
+A demo shows what a platform can do with well-organized sample data. To find out what it can do with yours, start from the campaigns you need, check where the information is, and then run a small trial.
 
-The importer's paper would say:
+### 1. List the campaigns you need next month
 
-1. Tell last year's green tea buyers that the new harvest is in. (Shopify)
-2. Remind cafés that haven't ordered in 60 days. (Greg's spreadsheet)
-3. Launch the tasting box in a week. (Nowhere, we just have to make it)
+Write down 3 campaigns that you would give to an agent, and note where the information for each one is stored. The tea importer's list could look like this:
 
-You now know more than any demo will tell you. Circle the one that brings in the most money, and choose for that. If the answer is Greg's spreadsheet, fix that before you buy anything.
+| Campaign | Where the information is |
+|---|---|
+| Tell last year's green tea buyers about the new harvest | Shopify |
+| Remind cafés that haven't ordered in 60 days | A spreadsheet |
+| Launch the tasting box within a week | Not needed, since everything is new |
 
-This is what you're hoping to get from the first one:
+The list usually makes the decision clearer than a comparison of features does. Each of the importer's campaigns points to a different type of platform: the first needs order data, the second needs sales records, and the third needs a tool that creates several pieces quickly.
+
+Choose the platform that fits the campaign with the most revenue behind it. If that campaign depends on a spreadsheet, clean up the spreadsheet before you buy anything. Even a good platform can't remind the right cafés if the order dates are missing.
+
+### 2. Check that the data reaches the email
+
+Next, picture the email you would want to receive from the platform. For the importer's first campaign, a good result would look like this example:
 
 :::email
 from: Your tea company
@@ -288,34 +318,47 @@ It's a little sweeter than the last one. We have 400 tins, and past buyers can o
 button: Order this year's harvest
 :::
 
-Every good line in there came from an order. The writing is the easy part.
+The writing here is simple. What makes the email relevant is the information in it: the product Hana bought, how many tins, and when. All of that comes from her order. During a demo, ask the company to show you where these details would come from in your account. If the platform can't access them, it can't write this email, however good its AI is.
 
-Then run one trial with 200 real people. Sample data makes every tool look clever, because nobody at your company would notice a mistake in it.
+### 3. Run a trial with real contacts
 
-Ask for the campaign you circled, send it to 50 customers who know you well, and wait two days. When the platform tells you that 41 people clicked, open the list and count them. If you count 41, you can trust its reports from then on. If you count 29, you've saved yourself a year.
+Use about 200 real contacts instead of sample data. Nobody at your company would notice a mistake about an invented customer, but your team will notice right away if the AI gets a familiar one wrong.
 
-Klaviyo's free plan is big enough for that, though check how much of Composer comes with it. ActiveCampaign, HighLevel and Mailchimp give you 14 days, and on Mailchimp you should pick the Standard trial, since Essentials has no AI writing. With Claritia you have 30 days and 1,000 emails, and you'd upload your 200 people as a CSV file.
+Then follow these steps:
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** with the launch on your list, and see the whole plan before you approve a single piece.
+1. Ask the platform for the most important campaign on your list.
+2. Send it to 50 customers who know your business well.
+3. Wait 2 days, then open the list of people who clicked.
+4. Count the names and compare the total with the number in the report.
+
+The last step checks something that's easy to overlook. An agentic platform uses its own results to suggest what to do next, so those results have to be right. If the report and the list agree, you can rely on them later. If they don't, ask the company why before you go further.
+
+The trial terms differ between platforms:
+
+- **Klaviyo:** the free plan has room for 200 contacts. Check how much Composer use it includes.
+- **ActiveCampaign, HighLevel and Mailchimp:** 14 days. On Mailchimp, choose the Standard trial, because Essentials has no AI writing.
+- **Claritia:** 30 days and 1,000 emails. You upload your contacts as a CSV file, since store and CRM connections aren't part of the trial.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to plan your next launch, and review the emails, posts and form before you approve them.
 
 ## FAQs about agentic marketing platforms
 
 ### What's the best agentic marketing platform for a small business?
 
-Klaviyo if you have a store, Claritia if you want emails, posts and forms made from one goal. If you send one newsletter a month and like it that way, Brevo or your current Mailchimp account will do.
+It depends on where your customers are. Choose Klaviyo if you have an online store, because it works from order data. Choose Claritia if you run launches and want emails, posts and forms made from one goal. If you only send one newsletter a month, Brevo or your current Mailchimp account is enough.
 
 ### How is an agentic marketing platform different from an AI agent?
 
-The platform holds your contacts, does the sending and keeps the results. An agent can be a feature inside it, or a separate tool that does one job. We cover the second kind in [AI marketing agents](/blog/ai-marketing-agent).
+The platform stores your contacts, sends the campaigns and keeps the results. An agent is the part that plans and prepares the work. It can be a feature inside a platform, as in this list, or a separate tool that does one job. Our guide to [AI marketing agents](/blog/ai-marketing-agent) covers the second type.
 
 ### How much does an agentic marketing platform cost?
 
-For 10,000 people, between $79 and $189 a month on the five where we could work it out. HubSpot Professional starts at $890 with fewer contacts, plus $3,000 for onboarding.
+For 10,000 contacts, the 5 platforms we could price cost between $79 and $189 a month. HubSpot Professional starts at $890 with fewer contacts, plus $3,000 for onboarding. Check what each price is based on as well, since some platforms charge for contacts and others for emails.
 
 ### Will it send emails without asking me?
 
-Klaviyo and ActiveCampaign say you approve the work first, and Claritia waits for an owner every time. On anything else, find that setting on day one and test it with an email to yourself. You don't want to discover it on a Friday.
+Klaviyo and ActiveCampaign say that you approve the work first, and Claritia always waits for an owner. On other platforms, find the approval setting on the first day and test it with an email to yourself. It's better to learn how it behaves before real customers are on the list.
 
 ### Do I have to move all my contacts to try one?
 
-No, and please don't. A couple of hundred people who know you are plenty. Leave the big move until you've decided.
+No. About 200 contacts are enough to see how the platform handles your data. Keep your full list where it is until you've chosen, so your regular emails continue during the trial.
