@@ -38,6 +38,14 @@ Resend, Postmark or Amazon SES when you only need an API; MailerLite, Brevo or K
 - No made-up customers, quotes, studies, test results or numbers. A Review needs a real trial account and our own
   screenshots, so leave it until someone has one. If a fact can't be checked, leave it out.
 
+
+## Publishing on the planned dates
+
+`tools/blog-schedule.txt` lists the articles the owner said yes to, each with its day and the day its prices were last read. Nothing else in
+`blog/drafts/` may go out. `python3 tools/blog-publish.py` shows what's due and what's waiting, and `--go` moves the ready articles to
+`blog/posts/` and builds the blog. Then commit and push. An article waits when its prices were read more than 30 days ago: read them again on
+the company's own page, fix the article, its "read on" date and `tools/facts/`, then change the last date on its line in the list.
+
 ## The file
 
 `blog/drafts/<slug>.md` until it's published, then `blog/posts/<slug>.md`. Front matter:

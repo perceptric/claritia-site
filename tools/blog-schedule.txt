@@ -1,0 +1,43 @@
+# Articles the owner said yes to, and the day each one goes live. tools/blog-publish.py publishes only what's listed here.
+# Day it goes live, article, the day its prices were last read on the companies' own pages. Change the last date only
+# after reading them again.
+2027-01-04 agentic-marketing 2026-12-22
+2027-01-04 email-marketing-for-small-business 2026-12-22
+2027-01-05 move-from-mailchimp-to-claritia 2026-12-22
+2027-01-05 social-media-marketing-for-small-business 2026-12-22
+2027-01-06 move-from-beehiiv-to-claritia 2026-12-22
+2027-01-07 ai-marketing-tools 2026-12-22
+2027-01-08 klaviyo-pricing 2026-12-22
+2027-01-08 resend-pricing 2026-12-22
+2027-01-11 email-marketing-for-agencies 2026-12-22
+2027-01-11 email-marketing-for-consultants 2026-12-22
+2027-01-12 best-hubspot-alternatives 2026-12-22
+2027-01-12 email-marketing-for-real-estate 2026-12-22
+2027-01-14 activecampaign-pricing 2026-12-22
+2027-01-14 sendgrid-pricing 2026-12-22
+2027-01-15 best-sendgrid-alternatives 2026-12-22
+2027-01-15 mailerlite-vs-mailchimp 2026-12-22
+2027-01-18 marketing-automation-for-saas 2026-12-22
+2027-01-19 best-buffer-alternatives 2026-12-22
+2027-01-20 hubspot-vs-mailchimp 2026-12-22
+2027-01-21 resend-vs-sendgrid 2026-12-22
+2027-01-21 sprout-social-vs-hootsuite 2026-12-22
+2027-01-22 google-forms-email-notification 2026-12-22
+2027-01-22 linkedin-post-scheduler 2026-12-22
+2027-01-25 email-marketing-for-ecommerce 2026-12-22
+2027-01-26 klaviyo-vs-mailchimp 2026-12-22
+2027-01-27 hootsuite-vs-buffer 2026-12-22
+2027-01-28 ai-agents-for-small-business 2026-12-22
+2027-01-28 ai-cmo 2026-12-22
+2027-01-29 activecampaign-vs-mailchimp 2026-12-22
+2027-01-29 best-sprout-social-alternatives 2026-12-22
+2027-02-01 marketing-automation-for-ecommerce 2026-12-22
+2027-02-02 brevo-vs-mailchimp 2026-12-22
+2027-02-03 best-activecampaign-alternatives 2026-12-22
+2027-02-03 sendgrid-vs-mailgun 2026-12-22
+2027-02-04 best-resend-alternatives 2026-12-22
+2027-02-04 flodesk-vs-mailchimp 2026-12-22
+2027-02-05 ai-marketing-agency 2026-12-22
+2027-02-05 ai-marketing-agent 2026-12-22
+2027-02-08 email-marketing-for-lawyers 2026-12-22
+2027-02-08 social-media-management-for-churches 2026-12-22
