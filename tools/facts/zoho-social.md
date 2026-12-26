@@ -25,3 +25,5 @@ Prices: Billed monthly (billed yearly): Standard $15 ($10), Professional $40 ($3
 **Good at:** low price for one brand; many networks; Zoho CRM and Desk links; bulk scheduling from Professional.
 **Limits to know:** approvals, the inbox and custom reports need Premium. Free and Standard list no way to add brands or members. The Free plan doesn't list scheduling.
 **Not on the page:** monthly billing prices, agency plan prices (there's an agency tab), nonprofit discount, exact meaning of a channel.
+
+**Added December 26, 2026:** A second person can be added from the $40 plan, and the page says which plan gets which network.

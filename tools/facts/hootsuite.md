@@ -26,3 +26,5 @@ Networks: The publishing page names LinkedIn, Instagram, Facebook, TikTok, YouTu
 **Good at:** AI on every plan; Canva and Adobe Express; adding seats from Standard up.
 **Limits to know:** Essentials can't add a second user. Trials allow 10 to 20 posts a day and no bulk scheduling.
 **Not on the page:** monthly billing prices, the full network list, Enterprise price, add-on prices.
+
+**Added December 26, 2026:** Nonprofit discount: political groups are excluded, hospital foundations can apply.

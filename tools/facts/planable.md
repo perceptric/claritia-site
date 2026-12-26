@@ -34,3 +34,5 @@ How we know it's yearly: yearly gives 2 months free, and the add-on prices besid
 **Not on the page:** monthly prices for Basic and Pro, the network list, nonprofit discount.
 
 **Added December 26, 2026** (from search results quoting the company's own pages, so open the page before leaning on it): The free 50 posts count one post per network, so the same post on Facebook and Instagram uses two.
+
+**Added December 26, 2026:** One-time links only allow comments, and approving needs a free account. Optional approval on Basic ($39), required approval from Pro ($59) (from search results).

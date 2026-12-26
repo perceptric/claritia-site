@@ -21,3 +21,5 @@ You can also pay by account: Starter is $5 an account a month (1 user) and Growt
 **Good at:** an inbox and design editor on every plan; scheduling from Claude or ChatGPT, on Free too.
 **Limits to know:** White-label reports are Agency only.
 **Not on the page:** When the offer ends. On December 26 new customers got about half off their first year on the three main plans, and 40% off for 3 months when paying by account.
+
+**Added December 26, 2026:** Five accounts and one helper cost $29 on its bundle, with basic approvals.

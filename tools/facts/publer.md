@@ -27,3 +27,5 @@ The price rises with accounts and members. The saved text doesn't show how many 
 **Good at:** wide network choice; recycling old posts; bulk upload by CSV; RSS posting.
 **Limits to know:** daily post limits per profile, such as 20 Instagram posts on Professional and 25 on Business. Facebook Groups get a reminder, not automatic posting. On Free, Pinterest needs 100 followers or a claimed website.
 **Not on the page:** price for a given number of accounts, price per extra member, Enterprise price.
+
+**Added December 26, 2026:** Instagram Stories post by themselves on business accounts (from search results).

@@ -24,3 +24,5 @@ Prices: Billed monthly, per workspace: Basic $59, Pro $149. Yearly billing saves
 **Limits to know:** The inbox covers Facebook, Instagram, LinkedIn and TikTok only. Reports cover those four plus YouTube and Meta Ads.
 **Add-ons on Basic:** Reports & Listening is $79 and Social Inbox is $39, each per workspace a month. Pro includes both.
 **Not on the page:** which plans have custom (rather than default) approvals, and any X support or fee.
+
+**Added December 26, 2026:** People outside the team can approve from a shared link without an account. It has an audit trail; which plan isn't clear (from search results).

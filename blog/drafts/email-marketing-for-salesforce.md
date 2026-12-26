@@ -204,7 +204,7 @@ Look at our row with some suspicion. If the fridge company emails all 9,000 peop
 
 On our Growth plan the same emails cost $79, with three extra packs and no Salesforce. So the question is whether a fresh record is worth another $320 a month to six salespeople. With one fridge order in the balance, it may well be. For a team that sells $90 accessories, I doubt it.
 
-The two tools with a clear Salesforce plan cross over somewhere between 2,500 and 5,000 contacts:
+The two tools with Salesforce included in a plan cross over somewhere between 2,500 and 5,000 contacts:
 
 :::chart
 title: Monthly cost with a Salesforce connection, billed yearly

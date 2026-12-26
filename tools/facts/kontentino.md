@@ -19,3 +19,5 @@ Raw: kontentino.txt
 **Good at:** client sign-off; calendar and list views on all plans; AI captions, translation and images; an iPhone and Android app; giving a global post to local markets.
 **Limits to know:** Analytics costs extra below Pro. Kanban, grid view and bulk actions start at Standard.
 **Not on the page:** Monthly-billing prices, the full network list, X support or any X fee, the price of more users, and whether a client counts as a user (asked in the FAQ, answer not saved).
+
+**Added December 26, 2026:** Its iPhone and Android app can approve posts. Clients you invite use a user seat, per the help center; the blog says approving by emailed link doesn't. The pricing page puts client approval on every plan, some comparison pages say Standard (from search results).

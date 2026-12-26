@@ -26,3 +26,5 @@ Networks: The integrations page lists LinkedIn, Instagram, Facebook, TikTok, You
 **Good at:** adding teammates and clients at no extra cost; bulk scheduling on every plan; RSS auto-posting; Canva link.
 **Limits to know:** daily sends per workspace are capped: 100 on Core, 200 on Plus, 300 on Premium, 500 on Elite and Enterprise. Core has no approvals.
 **Not on the page:** yearly prices for Plus, Elite and Enterprise; white label price; price of an extra workspace; what counts as a social profile; nonprofit discount.
+
+**Added December 26, 2026:** Read on its pages: replies to ad comments, grid preview, first comments and Instagram DMs. Posts to Instagram without reminders, except carousels with video and Stories with stickers. Pinterest isn't on its network list.
