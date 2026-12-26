@@ -7,35 +7,29 @@ logos: /assets/logos/resend.svg, /assets/logos/twilio.svg
 date: 2027-01-21
 ---
 
-To choose between Resend and SendGrid, you can look past the price. They're five cents apart at 50,000 emails a month, so the better question is how your team works and what you'd like to happen when you hit a limit.
+Resend and SendGrid cost almost the same for app email: they are five cents apart at 50,000 emails a month. The choice comes down to your team, your volume, and what you want to happen when you reach a limit.
 
-[Resend](https://resend.com/) is an email service for developers, for both app emails and newsletters. It suits you if you're a small team building something new, because its free plan lasts and it's a pleasure to set up.
+[Resend](https://resend.com/) is an email service for developers, covering app emails and newsletters. It suits small teams building something new, because its free plan has no end date and setup is quick.
 
-[SendGrid](https://www.twilio.com/en-us/sendgrid) is Twilio's email service, with an API for your app and a separate product for newsletters. It suits you if you send hundreds of thousands of emails a month, or need separate accounts for many customers, since it has more of the controls you'll want.
+[SendGrid](https://www.twilio.com/en-us/sendgrid) is Twilio's email service, with an API for your app and a separate product for newsletters. It suits companies that send hundreds of thousands of emails a month or need separate accounts for many customers.
 
-It's worth choosing with some care. These are the emails people wait for with your page open, and moving them later means changing code that already works.
-
-**By the end of this comparison, you'll know:**
-
-- Where the two really differ on price, once you count the extras
-- What each one does when you go over your plan
-- Which one suits your app, your newsletter and your customers
+Moving later means changing code that already works, so choose with some care. This comparison covers price, setup, limits, deliverability, newsletters and sending for many customers, with a recommendation for each case.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** if you'd like your app emails and newsletters to come from one place.
 
 ## Key takeaways
 
-- At 50,000 emails a month, [Resend](https://resend.com/pricing) costs you $20 and [SendGrid](https://www.twilio.com/en-us/products/email-api/pricing) $19.95.
-- Resend is free for your first 3,000 emails a month with no end date. SendGrid's trial lasts 60 days.
+- At 50,000 emails a month, [Resend](https://resend.com/pricing) costs $20 and [SendGrid](https://www.twilio.com/en-us/products/email-api/pricing) costs $19.95.
+- Resend is free for your first 3,000 emails a month, with no end date. SendGrid's trial lasts 60 days.
 - Resend stops at your limit unless you turn on extra emails. SendGrid keeps sending and bills you for them.
-- SendGrid's Pro plan includes your own IP address. On Resend it's $30 more, on the Scale plan.
-- For newsletters, Resend charges you by contact with unlimited sends. SendGrid charges you by contacts and emails.
+- SendGrid's Pro plan includes your own IP address. On Resend it costs $30 more, on the Scale plan.
+- For newsletters, Resend charges by contact with unlimited sends. SendGrid limits both contacts and emails.
 
 All prices were read on December 22, 2026.
 
 ## Resend vs SendGrid comparison
 
-The prices in this table nearly match, so you'll want to spend your time on the last five rows:
+The prices nearly match, so the rows below them matter more:
 
 | | Resend | SendGrid |
 |---|---|---|
@@ -50,34 +44,33 @@ The prices in this table nearly match, so you'll want to spend your time on the 
 | Email history you can look up | 30 days | 3 days on Essentials, 7 on Pro |
 | Newsletter plan | From $40, unlimited sends | From $15, sends limited |
 
-Two terms in there may be new to you. Your **own IP address** (also called a dedicated IP) is an internet address nobody else sends from. **Single sign-on** lets your staff log in with their company account.
+Two terms in the table need explaining. Your **own IP address**, also called a dedicated IP, is an internet address nobody else sends from. **Single sign-on** lets your staff log in with their company account.
 
-And if "app email" still sounds a bit abstract, it's this sort of thing. You press a button somewhere, and a message like this is supposed to be there before you've picked up your phone:
+"App email" means the messages your software sends when someone does something. Here is one from the example we'll follow in this comparison. The details are illustrative: two founders are building court-booking software for tennis clubs, and their app emails every player who books.
 
 :::email
 from: Your booking app
-subject: You're on court 2 at 10:00
-Hi Priya, your court is booked for Saturday morning.
-Bring water, and the green door is the one that opens.
+subject: Court 2 is yours, Saturday at 10:00
+Hi Priya, your court is booked for one hour.
+If your plans change, please cancel by Friday evening so someone else can play.
 button: Move or cancel
+pop: bolt | Sent by the app | Nobody at the club has to press send
 :::
-
-Nobody thinks about an email like that when it arrives. You'll only hear about it when it doesn't.
 
 ## Resend vs SendGrid pricing
 
-**It's a tie for most people, and probably for you.** The difference is five cents at 50,000 emails and at 100,000. Even at 1.5 million, they're within $26 of each other.
+Price is a tie for most teams. The difference is five cents at 50,000 emails and at 100,000, and only $26 at 1.5 million.
 
-It gets more interesting when you look at what you get for the money at 100,000, though. Each company has two plans at that size:
+What you get for the money does differ. At 100,000 emails, each company sells two plans:
 
 | At 100,000 emails | Lower plan | Higher plan |
 |---|---|---|
 | Resend | Pro, $35 | Scale, $90 |
 | SendGrid | Essentials, $34.95 | Pro, $89.95 |
 
-**On the lower plans, Resend gives your team more room.** You can use ten domains, and its pricing page doesn't charge you by seat. SendGrid's Essentials allows one more teammate besides you.
+**On the lower plans, Resend gives your team more room.** You can use ten domains, and its pricing page doesn't charge by seat. SendGrid's Essentials allows one more teammate besides you.
 
-**On the higher plans, SendGrid includes more.** You get a dedicated IP and single sign-on with Pro. Resend sells them as extras on Scale, at $30 and $150 a month, so the same setup would cost you $270 there against $89.95.
+**On the higher plans, SendGrid includes more.** Pro comes with a dedicated IP and single sign-on. Resend sells them as extras on Scale, at $30 and $150 a month, so the same setup costs $270 there against $89.95:
 
 :::chart
 title: 100,000 emails a month with your own IP and single sign-on
@@ -86,100 +79,96 @@ SendGrid Pro: 89.95
 Resend Scale with both extras: 270
 :::
 
-You may never need either extra. If a big customer's security team asks you for single sign-on, though, you'll be glad you saw this chart first.
+You may never need either extra. If a large customer's security team asks for single sign-on, though, this gap decides the matter.
 
-Now let's say you and a friend are building court-booking software for tennis clubs. (You're made up for the next few minutes, but the job is a common one.) Your app sends booking confirmations to players at four clubs, and there's very little money.
-
-Resend's free plan wins easily for the two of you. You can launch, find your first clubs and stay at $0 for as long as you're small. On SendGrid, the free part ends after 60 days.
+For the tennis app, Resend's free plan wins. Four clubs send few enough emails to stay under 3,000 a month and 100 a day, so the founders pay $0 while they find their first customers. On SendGrid, the free period ends after 60 days.
 
 ## How easy they are to set up
 
-You'll be up and running faster with Resend, and SendGrid takes a little longer to learn. If you're a developer, you can handle either one.
+Resend is faster to start with, and SendGrid takes longer to learn. Any developer can handle either one.
 
-**With Resend,** you're three steps away from your first email:
+**Resend** takes three steps to a first email:
 
 :::steps
 title: Your first email with Resend
-globe | You add your domain | The address your emails will come from
-lock | You copy a key | It works like a password for your app
-send | You send | With a few lines of code
+globe | Add your domain | The address your emails come from
+lock | Copy a key | It works like a password for your app
+send | Send | With a few lines of code
 :::
 
-You can also build your emails in React, a popular way of making web pages. If your app already uses it, you'll be working with tools you know.
+You can also build your emails in React, a popular way of making web pages. If your app already uses it, your team works with tools it knows.
 
 [![Resend's homepage](/assets/blog/tools/resend.webp)](https://resend.com/)
 
-**SendGrid** is well documented too, and you'll find helper libraries for most programming languages. There's more for you to find your way around, because it's been growing for many years. You'll probably spend a little longer in the settings. (One extra cup of tea should cover it.)
+**SendGrid** is well documented too, with helper libraries for most programming languages. It has grown over many years, so there are more settings to learn before you find your way around. Allow extra time for that.
 
 ## What happens when you reach the Resend or SendGrid limit
 
-Resend stops, and SendGrid carries on and bills you. This one deserves some thought, because it decides whether your customers get their receipts.
+Resend stops sending, and SendGrid continues and bills you. This difference decides whether your customers receive their emails on your busiest day.
 
-**With Resend,** sending stops at your monthly limit until an admin [turns on pay-as-you-go](https://resend.com/docs/knowledge-base/account-quotas-and-limits). Here's what you can expect:
+**With Resend,** sending stops at your monthly limit until an admin [turns on pay-as-you-go](https://resend.com/docs/knowledge-base/account-quotas-and-limits). The rules are:
 
-- Blocked emails give your app an error, and they aren't sent later
-- Once it's on, you can go up to five times your plan
-- On Pro, each extra 1,000 costs you $0.90
+- Blocked emails return an error to your app, and they aren't sent later
+- With pay-as-you-go on, you can send up to five times your plan
+- On Pro, each extra 1,000 costs $0.90
 
-**With SendGrid,** your extra emails go out and the charge lands on your next invoice. That's gentler on you in an emergency. You'll want an alert for it, so a bug that sends too many emails doesn't turn into a surprise bill.
+**With SendGrid,** extra emails go out and the charge lands on your next invoice. That is safer in an emergency. Set a usage alert as well, so a bug that sends too many emails doesn't turn into a large bill.
 
-Picture a rainy Saturday next year. You're on a paid plan by then and close to its limit, and every club cancels at once. On SendGrid your messages go out. On Resend with extras switched off, some players could drive to a closed court, and then you'd get this:
+Suppose the tennis app has grown onto a paid plan and has 100 emails left this month. It rains on Saturday, every club cancels, and the app has to tell 250 players:
 
-:::chat
-Priya: I'm at the club and the gate's locked. Is my 10:00 still on?
-You: I'm so sorry, it's off because of the rain. Our cancellation email never left.
-Priya: Ah. I'll have a coffee, then.
+:::board
+title: 250 cancellations, 100 emails left
+columns: Cancellation emails | Resend, extras off | SendGrid
+First 100 | +Resend sends | +SendGrid sends
+Next 150 | -Resend fails | +SendGrid sends
+Charge for the extras | None on Resend | SendGrid's next invoice
+pop: flag | 150 players aren't told | Some will drive to a closed court
 :::
 
-Neither way is wrong, and each has a small habit that keeps you safe:
+One small habit covers each tool:
 
-- **If you pick Resend,** you'll want pay-as-you-go switched on the day you upgrade.
-- **If you pick SendGrid,** a look at your usage once a week is enough.
+- **If you pick Resend,** turn on pay-as-you-go the day you upgrade.
+- **If you pick SendGrid,** check your usage once a week.
 
-What your code does with a failed email matters just as much, and that part is in your hands with either tool:
+What your code does with a failed email matters just as much, and you control that with either tool:
 
 :::compare
-left: The app that loses your email
-right: The app that catches it
-It sends once and hopes | It keeps every failed email in a list
-Nobody sees the error | You get an alert when a few fail in a row
-Your player finds out at the gate | It tries again a few minutes later
+left: An app that loses emails
+right: An app that recovers them
+Sends once and ignores the error | Saves every failed email in a list
+Nobody on the team is told | An alert goes out after a few failures
+The player finds out at the court | The app tries again a few minutes later
 :::
 
-***Pro tip:** It's worth having your code save failed sends and try them again later. Resend won't do that for you, and it covers you during a short outage with either tool.*
+***Pro tip:** Build the retry before you launch. Resend doesn't retry a blocked email, and the same code covers a short outage at either company.*
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to send your first receipt and your first newsletter in the same brand.
 
 ## Deliverability
 
-We can't give you an honest winner here. Deliverability means how often your email reaches the inbox and stays out of spam, and most of it depends on you: your domain setup, how clean your list is and what you send.
+We have no fair data to name a winner here. Deliverability is the share of your email that lands in the inbox, and most of it depends on you: your domain setup, how clean your list is and what you send.
 
-Both tools support the three records that inboxes look for (SPF, DKIM and DMARC). They're short lines in your domain's settings that prove an email really came from you.
+Both tools support the three records that inboxes look for: SPF, DKIM and DMARC. They are short lines in your domain's settings that prove an email really came from you. Set up all three before you send to customers.
 
-:::figure guard
-title: Think of someone checking names at the door
-Your three records are your ID. With them, an inbox can tell your booking email from one that only pretends to be yours.
+Both companies also publish sending rules. Resend asks you to keep bounces (emails that can't be delivered) under 4 percent, and spam reports under 0.08 percent. The second limit is stricter than it looks. This is what both mean for 50,000 emails, with an illustrative month beside them:
+
+:::board
+title: A month of 50,000 emails against Resend's limits
+columns: What Resend checks | Limit | This month | Status
+Bounces, under 4% | 2,000 at most | 600 so far | +Fine
+Spam reports, under 0.08% | 40 at most | 52 so far | -Too high
+pop: bell | 52 reports are too many | That's about one email in 960
 :::
 
-Both companies publish rules for you as well. Resend, for example, asks you to stay under two limits, one for bounces (emails that can't be delivered) and one for spam reports:
+Three habits help with either tool:
 
-:::stats
-title: Where Resend wants you to stay
-4% | the most that should bounce
-0.08% | the most that should be reported as spam
-:::
-
-That second number is smaller than it looks. It's fewer than one report in every 1,000 emails you send.
-
-A few habits will help you with either one:
-
-- **Splitting your sending.** You can use different subdomains for app emails and newsletters, such as mail.yourapp.com and news.yourapp.com. That way a poor newsletter is less likely to hurt your sign-in codes.
-- **Checking addresses as people type them,** so typos don't become bounces.
-- **Removing addresses that bounce** right away, before you write to them again.
+- **Split your sending.** Use different subdomains for app emails and newsletters, such as mail.yourapp.com and news.yourapp.com. A poor newsletter is then less likely to hurt your sign-in codes.
+- **Check addresses as people type them,** so typos don't become bounces.
+- **Remove addresses that bounce** right away, before you write to them again.
 
 ## Newsletters
 
-**Resend suits you if your list is small and you write often. SendGrid suits you if your list is big and you write now and then.** The reason is in how each one counts:
+Resend suits a small list that you write to often. SendGrid suits a large list that you write to now and then. The reason is how each one counts:
 
 | Contacts | Resend Marketing | SendGrid Basic | SendGrid Advanced |
 |---|---|---|---|
@@ -187,59 +176,63 @@ A few habits will help you with either one:
 | 50,000 | $250 | $120 | $250 |
 | 100,000 | $450 | $200 | $450 |
 
-Basic is your cheapest option in every row. Before you choose it, though, there are two limits to check:
+Basic is the cheapest option in every row. Check two limits before you choose it:
 
-- **How often you write.** Resend includes unlimited sends, while SendGrid sets you a monthly number for each plan. Its smallest Basic plan has 15,000 emails for 5,000 contacts, so your weekly newsletter won't fit.
-- **Automation.** Basic has none, so you'd need Advanced for a welcome email.
+- **How often you write.** Resend includes unlimited sends, while SendGrid sets a monthly number for each plan. Its smallest Basic plan has 15,000 emails for 5,000 contacts, so a weekly newsletter won't fit.
+- **Automation.** Basic has none, so a welcome email requires Advanced.
 
-At 50,000 and 100,000 contacts, Advanced costs you the same as Resend. We go through every tier in our guides to [Resend's prices](/blog/resend-pricing) and [SendGrid's prices](/blog/sendgrid-pricing).
+At 50,000 and 100,000 contacts, Advanced costs the same as Resend. Our guides to [Resend's prices](/blog/resend-pricing) and [SendGrid's prices](/blog/sendgrid-pricing) cover every tier.
 
 [![Twilio SendGrid's homepage](/assets/blog/tools/sendgrid.webp)](https://www.twilio.com/en-us/sendgrid)
 
 ## Sending for many customers
 
-**SendGrid** is the stronger pick for you in many cases. Its Pro plan has sub-accounts, which keep each customer's sending and reputation apart. If your product sends email for hundreds of businesses, that's worth a lot.
+SendGrid is the stronger choice when you send for a large number of separate customers. Its Pro plan has sub-accounts, which keep each customer's sending and reputation apart. For a product that sends on behalf of hundreds of businesses, that separation is worth paying for.
 
-With your tennis app, it helps to look ahead here, because each club may want reminders to come from its own domain:
+With fewer customers, the number of domains decides the price, because each customer may want email to come from its own address. On Resend:
 
-- **Up to 10 domains:** Resend Pro covers you, from $20 a month.
-- **More than 10:** Resend's Scale plan covers 1,000 domains, from $90, and you can add 100 more for $20 a month.
+- **Up to 3 domains:** the free plan.
+- **Up to 10 domains:** Pro, from $20 a month.
+- **More than 10:** Scale covers 1,000 domains, from $90. Resend also sells 100 more domains for $20 a month, so price that option before you move to Scale.
 
-***Pro tip:** You could ask your first few customers whether they care which address the email comes from. If they're happy with yours, one domain is enough and you can stay on a cheaper plan.*
+Ask customers early whether they care which address the email comes from. You can add the question to a form such as our [new customer onboarding survey](/templates/saas-onboarding-survey). The tennis app's four clubs answer like this:
 
-That's an easy question to add to the form you send each new customer anyway. (You do send one, right? If you've been meaning to, here's a head start.)
-
-:::banner picture
-title: Ask new customers what they need from you
-text: This onboarding survey is ready to go. You'd only add your question about the sender address.
-button: Open the onboarding survey
-link: /templates/saas-onboarding-survey
-show: /assets/blog/ui/tpl-saas-onboarding-survey-cover.webp
+:::board
+title: Which address should your reminders come from?
+columns: Club | Answer | Domains needed
+Riverside Tennis | Our own address | 1 domain
+Oak Hill Courts | Yours is fine | None
+Northgate Club | Yours is fine | None
+Lakeside Tennis | Our own address | 1 domain
+The booking app | Its own address | 1 domain
+pop: globe | 3 domains in total | The free plan still covers them
 :::
+
+If all four clubs had asked for their own address, the app would need five domains and Resend Pro.
 
 ## Which should you choose, Resend or SendGrid?
 
-Resend suits most small teams, and SendGrid suits most large senders. One of these lines probably sounds like you:
+Choose Resend for most small teams, and SendGrid for most large senders:
 
 - **You're launching something new:** Resend.
 - **Your team already builds in React:** Resend.
 - **You already use Twilio for texts:** SendGrid keeps it on one bill.
 - **You send over 100,000 a month and want your own IP:** SendGrid Pro includes it.
-- **You send for many separate customers:** SendGrid's sub-accounts will help you.
+- **You send for many separate customers:** SendGrid, for its sub-accounts.
 
-You and your co-founder would start on Resend's free plan. You'd look again as you get near ten clubs, if each one asks you for its own domain.
+The two founders start on Resend's free plan. They compare prices again when more than three domains are in use, and once more as they get near ten.
 
 ### Mailgun as an alternative to Resend and SendGrid
 
-[Mailgun](https://www.mailgun.com/pricing/) is an email sending service for developers, and it suits you if you need lots of domains early on. It's free for 100 emails a day, then $15 for 10,000 a month or $35 for 50,000.
+[Mailgun](https://www.mailgun.com/pricing/) is an email sending service for developers, and it suits apps that need many domains early on. It's free for 100 emails a day, then $15 for 10,000 a month or $35 for 50,000.
 
-That's more than you'd pay either of these at the same size. What you get for it is room, since its 50,000 plan covers 1,000 domains. Resend asks you $90 for that many, so Mailgun is a good one to price if your clubs all want their own address.
+At 50,000 emails, that is more than Resend or SendGrid. In return, the $35 plan covers 1,000 domains. Resend's plan with that many costs $90, so price Mailgun if most of your customers want their own address.
 
 ## Claritia as an alternative to Resend and SendGrid
 
-[Claritia](/) is an agentic marketing platform that writes and sends your emails, social posts and forms, and it can send your app's receipts and codes too. It's ours, and it suits you if a developer and a marketer both need to send email from the same brand.
+[Claritia](/) is an agentic marketing platform that writes and sends your emails, social posts and forms, and it can send your app's receipts and codes too. It's ours. It suits companies where a developer and a marketer both send email from the same brand.
 
-Resend and SendGrid are made for developers first. When someone on your team also writes newsletters, plans posts and builds sign-up forms, you'd be adding more tools around them. With Claritia, you get both sides:
+Resend and SendGrid are made for developers first. When someone on your team also writes newsletters, plans posts and builds sign-up forms, you add more tools around them. Claritia covers both sides:
 
 - **Your app** sends receipts and codes with one call
 - **Your marketer** runs [emails](/platform/email), posts and campaigns in the same brand
@@ -247,41 +240,42 @@ Resend and SendGrid are made for developers first. When someone on your team als
 
 ![A receipt template in Claritia beside a log showing which emails were opened](/assets/blog/ui/ui-email-transactional.webp)
 
-If you already work with an AI assistant in your code editor, you can ask it how an email did without leaving your code. In this example, someone checks on a restaurant's newsletter:
+If you work with an AI assistant, you can connect it to Claritia and ask how an email did. The founders' question might look like this, with illustrative numbers:
 
-:::window cursor
+:::chat
+You: How did the winter league email do?
+Assistant: It went to 420 players. 189 opened it, which is 45 percent, and 38 clicked through to sign up.
+You: Draft a reminder for next week. I'll read it before it goes.
 :::
 
-Growth is $49 a month with 10,000 emails, and 50,000 comes to $89. That's more than you'd pay for an API alone, so it only makes sense if you'd use the rest. If you need email for your app and nothing else, we'd choose one of the two above and enjoy the savings.
+Growth costs $49 a month with 10,000 emails, and 50,000 comes to $89. That is more than an API alone, so it only makes sense if you use the rest. If you need email for your app and nothing else, choose Resend or SendGrid.
 
 ## FAQs about Resend vs SendGrid
 
 ### Is Resend better than SendGrid?
 
-If you've got a new project or a small developer team, usually. SendGrid is stronger if you send very high volume, or run a platform that needs many sub-accounts.
+For a new project or a small developer team, usually. SendGrid is stronger for very high volume and for platforms that need many sub-accounts.
 
 ### Does SendGrid have a free plan?
 
-Only a 60-day trial with 100 emails a day. After that, your paid plan starts at $19.95 a month for app email.
+No. It has a 60-day trial with 100 emails a day. After that, paid plans start at $19.95 a month for app email.
 
 ### Is it hard to switch from SendGrid to Resend?
 
-It's usually a small job for a developer. You'll verify your domain, change the sending code and move your templates. It's safer to run both for two weeks, so you can go back if something looks wrong.
+It's usually a small job for a developer. You verify your domain, change the sending code and move your templates. Run both for two weeks, so you can go back if something looks wrong.
 
 ### Can I use Resend and SendGrid together?
 
-Yes. Some teams keep one as a backup in case the other has trouble. It takes you extra work to maintain, so it's best saved for apps where a missed email is serious.
+Yes. Some teams keep one as a backup in case the other has trouble. Maintaining both takes extra work, so save it for apps where a missed email is serious.
 
 ### Do I need a dedicated IP address with Resend or SendGrid?
 
-You probably don't. It helps once you send large amounts on a steady schedule. If your volume is low or uneven, a shared address often does better, since others keep it active for you.
+Probably not. It helps once you send large amounts on a steady schedule. With low or uneven volume, a shared address often does better, because other senders keep it active.
 
 ## Get started with Claritia
 
-Resend is your easy yes when you're small and new, and SendGrid earns its place when you're large or sending for others.
+Resend is the better start for a small, new product. SendGrid is worth its longer setup when you send at high volume or on behalf of many customers.
 
-Once you've found your line in the list above, you could send yourself a real receipt today. You'll learn more from that one email than from another hour of reading.
+Find the line in the list above that describes you, then send yourself a real receipt today. One test email shows you the setup, the template and the log in a single pass.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days if your app and your newsletter ought to share a home.
-
-Both are good services run by people who care about email. Your sign-in codes will be in safe hands either way.
