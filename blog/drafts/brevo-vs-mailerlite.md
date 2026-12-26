@@ -7,9 +7,11 @@ logos: /assets/logos/brevo.svg, /assets/logos/mailerlite.png
 date: 2027-03-23
 ---
 
-Brevo tends to cost less when you have many people and email them rarely. MailerLite tends to cost less when you have a smaller list and write to it often. That's because Brevo's price follows the emails you send, and MailerLite's follows the people on your list.
+Brevo and MailerLite are both low-cost email marketing tools. Brevo's paid plans start at $9 a month and MailerLite's at $12. The main difference is what they charge for. Brevo's price follows the number of emails you send, and MailerLite's follows the number of people on your list.
 
-So before you compare features, it helps to do one small multiplication: people times emails a month. We'll do it together, then look at what you get for the money.
+As a result, neither is cheaper for everyone. Brevo tends to cost less when you have many people and email them rarely. MailerLite tends to cost less when your list is smaller and you write to it often. A friend who tells you that one of them is the cheaper tool may be right about their own list and wrong about yours.
+
+You can find out which case you're in with one multiplication: the people on your list times the emails you send each of them in a month. This guide shows how to use that number to compare the two prices. It then looks at what you get for the money, including automation, websites, the free plans and the cost of removing Brevo's logo.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** if you'd like your newsletter and your social posts written in one sitting.
 
@@ -23,7 +25,9 @@ So before you compare features, it helps to do one small multiplication: people 
 
 ## Brevo vs MailerLite pricing
 
-You can reach 5,000 emails in several ways: ten emails each to 500 people, or one email to 5,000. Brevo sees those as the same thing. MailerLite doesn't.
+There are several ways to send 5,000 emails in a month. You could write ten times to 500 people, or once to 5,000. Brevo treats these as the same thing, because the total is the same. MailerLite doesn't, because the second list has ten times as many people on it.
+
+The chart shows four ways to reach 5,000 emails and what each tool charges for them:
 
 :::chart
 title: Price of 5,000 emails a month, billed monthly
@@ -35,29 +39,33 @@ series: Brevo Standard | MailerLite Comfort
 5,000 people, 1 email each: 18 | 49
 :::
 
-From brevo.com and mailerlite.com, read on December 22, 2026. Brevo's price is worked out on emails alone.
+These prices are from brevo.com and mailerlite.com, read on December 22, 2026. Brevo's is worked out on emails alone.
 
-The lines cross at about 1,000 people hearing from you five times a month. If you're above that and write less often, Brevo pulls ahead. If you're below it and write more, MailerLite does.
+The two cross at about 1,000 people who hear from you five times a month. If your list is longer than that and you write less often, Brevo is cheaper, and the gap widens as the list grows. If your list is shorter and you write more, MailerLite is cheaper. We chose Brevo's Standard plan for the chart because it includes automation, as MailerLite Comfort does.
 
-### How list size changes the price
+### Two examples
 
-**A rowing club with 2,400 past and present members** sends two updates a month. That's 4,800 emails, inside Brevo's first step, so $18 on Standard. MailerLite's price for 2,500 people is $33.
+Two small organizations show how this works out. The details are illustrative, and we'll come back to both of them later.
 
-**A Spanish tutor with 480 learners** sends a short lesson twice a week. That's about 3,840 emails. MailerLite Comfort covers 500 people for $12, and Brevo Standard would be $18.
+**A rowing club has 2,400 past and present members.** It sends them two updates a month, one about training and one about events. That makes 4,800 emails, which fits inside Brevo's first step, so Brevo Standard costs $18. MailerLite's price for up to 2,500 people is $33. The club pays less when it's charged for emails, because most of its members only need to hear from it occasionally.
 
-Neither gap is huge. Still, it shows why a friend's advice about which one is "cheaper" may not hold for you.
+**A Spanish tutor has 480 learners.** She sends each of them a short lesson twice a week, which is about 3,840 emails a month. MailerLite Comfort covers 500 people for $12, and Brevo Standard would be $18. The tutor sends almost as many emails as the club, but to a much shorter list, so she pays less when she's charged for people.
 
-## Contacts included in Brevo Starter
+The gaps are $15 a month for the club and $6 for the tutor. They aren't large, so if the prices for your list are this close, let the features decide.
 
-On [Brevo's pricing page](https://www.brevo.com/pricing/), the summary of the starting price lists 5,000 emails and also "500 contacts" as included. The page doesn't explain what happens above 500.
+## How each tool counts contacts
 
-That matters for our rowing club. Their emails fit, and their 2,400 members may not. It's a two-minute question for Brevo's support team, and it's worth having the answer in writing before you move a large list. If contacts turn out to cost extra, rerun the comparison with the new figure.
+Before you rely on Brevo's price, there is a line on its page that you should ask about. On [Brevo's pricing page](https://www.brevo.com/pricing/), the summary of the starting price lists 5,000 emails and also "500 contacts" as included. The page doesn't explain what happens above 500.
 
-[MailerLite](https://www.mailerlite.com/pricing) is clearer on this point. It counts active subscribers once each, even if they're in several groups, and it leaves out anyone who unsubscribed or bounced.
+For the rowing club, this matters. Its 4,800 emails fit the plan, but its 2,400 members may not. If contacts above 500 turn out to cost extra, the club has to repeat the comparison with the new figure, and MailerLite's $33 may look different. A short question to Brevo's support team settles it, and it's better to have the answer in writing before you move a large list.
 
-## Cost of Brevo and MailerLite for weekly emails
+[MailerLite](https://www.mailerlite.com/pricing) is clearer on this subject. It counts each active subscriber once, even if the person is in several groups. People who unsubscribed, and addresses that bounced, don't count. The number you pay for is therefore close to the number of people who really receive your emails.
 
-Brevo's page has a slider for larger volumes. We couldn't read the price at each stop, so we won't guess. Here's a quick way to finish the job yourself: find your row, set the slider to the number in the middle, and see whether the price is lower than the one on the right.
+## How much do Brevo and MailerLite cost for weekly emails?
+
+Many people send one newsletter a week, and for a list of more than about 1,250 people that takes you past Brevo's first step. Brevo sets the price for larger volumes with a slider. We couldn't read the price at each stop, and a guess wouldn't help you, but you can finish the comparison yourself.
+
+Find your list size in the table, set the slider to the number of emails in the middle column, and see whether Brevo's price is lower than MailerLite's on the right:
 
 | People on your list, emailed 4 times a month | Set Brevo's slider to | MailerLite Comfort to beat |
 |---|---|---|
@@ -68,13 +76,13 @@ Brevo's page has a slider for larger volumes. We couldn't read the price at each
 | 20,000 | 80,000 emails | $159 |
 | 25,000 | 100,000 emails | $179 |
 
-Remember to compare Brevo's Standard plan here if you want automation. Its Starter price will look better, and it leaves automation out.
+Two things keep the comparison fair. If you want automation, look at Brevo's Standard price and not at Starter, which will be lower but leaves automation out. And compare monthly prices with monthly prices. Paying for a year takes 10% off with either company, so a yearly plan doesn't favor one over the other.
 
-Paying for a year takes 10% off with either company, so that part cancels out.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to compare a third price that follows your emails, with no limit on contacts.
 
-## Brevo Standard vs MailerLite Comfort
+## What do you get with Brevo Standard and MailerLite Comfort?
 
-For most people that's Brevo Standard and MailerLite Comfort.
+For most small teams, these are the two plans to compare. At their smallest size they cost $18 and $12 a month, and both include automation. Where they differ is in what surrounds the newsletter:
 
 | | Brevo Standard | MailerLite Comfort |
 |---|---|---|
@@ -89,69 +97,75 @@ For most people that's Brevo Standard and MailerLite Comfort.
 
 [![MailerLite's homepage](/assets/blog/tools/mailerlite.webp)](https://www.mailerlite.com/)
 
-A few of those rows deserve a second look.
+The limit of 50 automations looks like a weakness for MailerLite, but few small businesses would reach it. The rows about pages, app emails and texts are more likely to affect you, because each of them can save you from paying for a second tool.
 
-**Pages.** If you don't have a website yet, MailerLite can be your website, your sign-up page and your newsletter for $12. Brevo's single landing page won't stretch that far.
+**Websites and landing pages.** If you don't have a website yet, MailerLite can be your website, your sign-up page and your newsletter for $12 a month. The Spanish tutor could publish a page about her lessons, collect sign-ups on it and send the lessons, all from one account. Brevo's single landing page wouldn't be enough for that.
 
-**App emails.** If you run a booking system or a small shop that sends confirmations, Brevo counts those and your newsletter in one allowance. That's one less tool to look after.
+**Emails from your app or shop.** Some emails go to one person because of something they did, such as a booking confirmation, a receipt or a new password. Brevo takes these from the same allowance as your newsletter. If the rowing club has a system for reserving boats, its confirmations could go through Brevo without a second service. With MailerLite, you would use MailerSend for them.
 
-**Selling.** MailerLite lets you sell digital products and paid newsletters. You can offer five products on Comfort.
+**Selling.** MailerLite also lets you sell digital products and paid newsletters. You can offer five products on Comfort, so the tutor could sell a workbook to the same people who read her lessons.
 
 ## What it costs to remove the Brevo logo
 
-Brevo Starter puts a "Sent by Brevo" line at the bottom of your emails. You can remove it for $10.80 a month, and that figure is shown with yearly billing turned on. Here's the yearly-billing sum:
+Brevo Starter costs $9, which is less than either plan in the table above, so you may be tempted by it. Emails from Starter carry Brevo's logo, however. You can remove it for $10.80 a month, a figure that is shown with yearly billing turned on. The full yearly-billing sum is:
 
 - Starter: $8.08
 - Logo removed: $10.80
 - Total: $18.88 a month
 
-Standard is $16.17 a month billed yearly. It has no logo and adds automation. So if the logo bothers you, skip Starter and go straight to Standard.
+Standard is $16.17 a month when billed yearly. It has no logo, and it adds automation. If you don't want the logo on your emails, go straight to Standard. Starter only saves you money if you're happy to keep it.
+
+MailerLite doesn't have this choice to make, because its paid plans carry no logo.
 
 [![Brevo's homepage](/assets/blog/tools/brevo.webp)](https://www.brevo.com/)
 
 ## Brevo vs MailerLite free plans
 
-MailerLite's free plan covers 250 people and 2,500 emails a month, with three automations of up to five steps. You also get a landing page and a small website. When your list passes 250, sending pauses until you trim it or upgrade.
+Both companies have a free plan, and either one is a reasonable way to try a first newsletter. The difference is in how much you can find out before you sign up.
 
-Brevo has a free plan with no end date too. Its limits weren't shown on the page we read, so look for the daily and monthly numbers when you sign up.
+MailerLite's free plan covers 250 people and 2,500 emails a month. It includes three automations of up to five steps, a landing page and a small website. When your list passes 250 people, sending pauses until you remove some of them or upgrade.
 
-For a first newsletter, we'd lean toward MailerLite. You can see where the edges are, and a welcome series fits inside them. If you're stuck on what to send, these [newsletter ideas](/blog/newsletter-ideas) will get you through the first few months.
+Brevo's free plan has no end date. Its limits weren't shown on the page we read, so look for the daily and monthly numbers when you create your account.
+
+For a first newsletter, we would choose MailerLite. You know in advance where the limits are, and a welcome series fits inside them, so new subscribers get a reply even while you're still learning. If you aren't sure what to write about, our list of [newsletter ideas](/blog/newsletter-ideas) covers the first few months.
 
 ## Which should you choose, Brevo or MailerLite?
 
-- **You have a big list and a quiet schedule:** Brevo, once you've checked the contact question.
-- **You write weekly or more to under 1,000 people:** MailerLite Comfort.
-- **You write almost daily:** MailerLite Power. At 2,500 people it's $49 a month with no cap on sends.
-- **Your app or shop sends confirmations:** Brevo.
-- **You need a simple website as well:** MailerLite.
+Start with how you send, since it decides the price, and then check whether you need one of the extras.
 
-We've also put each of them beside a bigger name, in [Brevo vs Mailchimp](/blog/brevo-vs-mailchimp) and [MailerLite vs Mailchimp](/blog/mailerlite-vs-mailchimp), if one of those is on your shortlist too.
+- **You have a large list and write once or twice a month.** Choose Brevo, once you've checked the contact question. This is the rowing club.
+- **You write weekly or more to under 1,000 people.** Choose MailerLite Comfort. This is the tutor.
+- **You write almost every day.** Choose MailerLite Power. At 2,500 people it's $49 a month with no monthly cap on sends.
+- **Your app or shop sends confirmations.** Choose Brevo, since they share one allowance with your newsletter.
+- **You also need a simple website.** Choose MailerLite.
+
+If a better-known tool is on your list too, we've compared both with Mailchimp, in [Brevo vs Mailchimp](/blog/brevo-vs-mailchimp) and [MailerLite vs Mailchimp](/blog/mailerlite-vs-mailchimp).
 
 ## Claritia as an alternative to Brevo and MailerLite
 
-Low-cost email tools solve the sending. You still have to write the email, then turn the same news into something for Instagram and Facebook. In a team of one or two, that second half often doesn't happen.
+Brevo and MailerLite make sending inexpensive. They leave the writing to you, and the email is usually only half of it. When the rowing club opens a beginners' course, the news should also go on Instagram and Facebook, where people who aren't members yet can see it. In a team of one or two volunteers, that second half often doesn't happen.
 
-With [Claritia](/platform/social), you write one line, such as "Learn-to-row week starts June 7." It drafts the email and a post for each of your networks, and holds them until you say yes.
+[Claritia](/platform/social) is our own platform, and it covers both halves. You write one line, such as "Learn-to-row week starts June 7". It drafts the email and a post for each of your networks, and holds them until you approve them.
 
 ![One idea turned into posts for LinkedIn, Instagram, X and Facebook in Claritia](/assets/blog/ui/ui-social-posts.webp)
 
-Claritia also charges by emails, with no contact limit. Its first plan, Growth, includes 10,000 emails, so 2,500 people cost $49 at four emails a month. MailerLite is $33 for that list, and it's the better buy if email is all you need. The gap closes as you grow: at 10,000 people it's $79 for Claritia and $89 for MailerLite Comfort.
+Claritia also charges by emails, with no contact limit. Its first plan, Growth, includes 10,000 emails, so a list of 2,500 people costs $49 at four emails a month. MailerLite Comfort is $33 for that list, and it's the better buy if email is all you need. As the list grows, the prices move closer and then change places. At 10,000 people, Claritia costs $79 and MailerLite Comfort costs $89.
 
-There's no lasting free plan, and texts go through your own Twilio account.
+Two limits may matter to you. There is no free plan after the 30-day trial, and texts go through your own Twilio account.
 
 ## FAQs about Brevo vs MailerLite
 
 ### Is Brevo cheaper than MailerLite?
 
-For large lists that hear from you once or twice a month, usually. For lists under 1,000 that you email weekly, MailerLite is often a few dollars less.
+For large lists that hear from you once or twice a month, usually. If you email weekly, MailerLite is a few dollars less up to 500 people, and the two cost almost the same at 1,000.
 
 ### Does Brevo limit how many contacts I can keep?
 
-The page says 500 contacts are included at the starting price and doesn't explain more. Check with Brevo if your list is bigger than that.
+The page says 500 contacts are included at the starting price and doesn't explain more. Check with Brevo if your list is longer than that.
 
 ### Which is easier for beginners, Brevo or MailerLite?
 
-Both are friendly. MailerLite has fewer plan differences to think about, because its paid plans share the same main tools and mostly differ in how much you can use.
+MailerLite has fewer plan differences to think about. Its two paid plans share the same main tools, and they mostly differ in how much you can use. With Brevo, you have to check which plan includes the feature you want.
 
 ### Can I send text messages with Brevo or MailerLite?
 
@@ -159,16 +173,14 @@ With Brevo, yes. You buy text credits separately, and the price depends on how m
 
 ### Do Brevo and MailerLite have nonprofit discounts?
 
-MailerLite does: 30%, which replaces the 10% you'd save by paying yearly. We couldn't confirm a figure for Brevo, so it's a good thing to ask.
+MailerLite does. It takes 30% off, which replaces the 10% you would save by paying yearly. We couldn't confirm a figure for Brevo, so ask them.
 
 ### What happens if I go over my Brevo or MailerLite limit?
 
-MailerLite moves you to the next step and charges the difference for the rest of the month. Brevo's page doesn't say, so add that to your list of questions.
+If your list outgrows its size, MailerLite moves you to the next one and charges the difference for the rest of the month. Brevo's page doesn't say what happens when you pass your number of emails, so ask before a busy month.
 
 ## Get started with Claritia
 
-Take out your calendar and count the emails you sent last month. Multiply by the size of your list, find that number in the table above, and you'll have your answer in about five minutes.
+Count the emails you sent last month and multiply by the size of your list. If the total is 5,000 or less, use the chart at the top of this guide. If it's more, find your list in the weekly table and compare it with Brevo's slider. Then check the two things that could change the answer: Brevo's 500 contacts, and whether you need a website, app emails or texts.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days if the posts keep falling behind the emails.
-
-Either of these will serve a small list well for years. Whatever you save, you could put toward a good photo or two for your next issue.

@@ -7,59 +7,71 @@ logos: /assets/logos/brevo.svg, /assets/logos/hubspot.svg
 date: 2027-05-25
 ---
 
-Most small teams don't need the bigger tool yet. Brevo does newsletters, automation and simple sales tracking for under $50 a month. HubSpot becomes worth its price when several people in sales and marketing share the same customers and need to see everything in one record.
+Brevo is an email marketing tool with automation, text messages and a small CRM. HubSpot is a much larger system that keeps marketing, sales and customer records in one place. For most small teams, Brevo is enough, and with yearly billing it costs under $50 a month even if you add a paid seat for sales. HubSpot becomes worth its price when several people in sales and marketing work with the same customers and need to see everything in one record.
 
-If you're unsure which describes you, the six questions below will sort it out. They take about five minutes, and they're the same things a salesperson would eventually ask you.
+The choice is difficult because both companies can look right on the day you compare them. HubSpot does more, and it's natural to think that a growing business should buy the tool it will grow into. But the full version costs hundreds of dollars a month, and it takes someone's time to run. A small team can end up paying for a system that it uses mainly to send a newsletter.
+
+This guide starts with six questions about how your team works, because the answers matter more than a list of features. It then compares the prices for one person, for a team of three and for a larger team, explains how each company counts contacts, and shows what each tool has that the other doesn't.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** if what you're missing is time to make the campaigns.
 
 ## Key takeaways
 
 - Brevo Standard is $18 a month for 5,000 emails and includes unlimited automations.
-- HubSpot has a gentle entry point too: free for two people, or $20 a seat for Starter.
-- The costly step is HubSpot Professional: $890 a month, plus $3,000 at the start.
-- Brevo's own big step is Professional at $499 a month. It covers 150,000 emails and ten seats.
+- HubSpot also has a low entry price. It's free for two people, or $20 a seat for Starter.
+- The expensive step is HubSpot Professional, at $890 a month plus a one-time $3,000 for onboarding.
+- Brevo has a large step of its own. Professional costs $499 a month and covers 150,000 emails and ten seats.
 - Neither price includes your time. HubSpot usually needs someone to look after it.
+
+The prices come from [Brevo's](https://www.brevo.com/pricing/) and [HubSpot's](https://www.hubspot.com/pricing/marketing) own pages, which we read on December 22, 2026. They are billed monthly unless we say otherwise.
 
 ## How to choose between Brevo and HubSpot
 
-Give yourself a point for each yes.
+HubSpot is built around a shared record of each customer. The more your team depends on that record, the more you get for the money. These six questions measure how much you depend on it. Give yourself one point for each yes.
 
-1. **Do more than two people talk to the same customer before a sale?** Shared history matters most when a customer gets handed from one person to another.
-2. **Does a lost deal cost you thousands?** The higher the stakes, the more a missed follow-up hurts.
-3. **Do you need to prove which marketing led to which sale?** A boss or a board may want this every month.
-4. **Would you use it to replace at least three tools?** Count the ones you'd truly cancel.
-5. **Is there a person who can spend half a day a week running it?**
-6. **Do you want your ads, social posts and email reported together?**
+1. **Do more than two people talk to the same customer before a sale?** When a customer is passed from one person to another, the second person needs to know what the first one said. One person working alone already remembers it.
+2. **Does a lost deal cost you thousands?** A missed follow-up is a small problem when the sale is worth $60. When it's worth $6,000, a system that prevents one missed call can pay for itself.
+3. **Do you need to prove which marketing led to which sale?** A manager or a board may ask for this every month, and it's hard to answer when your emails and your sales are in different tools.
+4. **Would you use it to replace at least three tools?** Count only the ones you would really cancel, since the others will stay on your bill.
+5. **Is there a person who can spend half a day a week running it?** Someone has to keep the records clean, build the reports and answer questions from the rest of the team.
+6. **Do you want your ads, social posts and email reported together?** If you only send email, a report about email is enough.
 
-Now add them up:
+Then add up your points:
 
-- **Zero to two points:** Brevo, and enjoy the savings.
-- **Three or four:** try HubSpot's free tools or Starter first. You'll learn a lot before any large bill.
-- **Five or six:** HubSpot Professional is worth a proper look.
+| Your score | What it suggests | Where to start |
+|---|---|---|
+| 0 to 2 | You need to send good emails, and a shared record would add little | Brevo |
+| 3 or 4 | A shared record is starting to matter | HubSpot's free tools or Starter |
+| 5 or 6 | Your team depends on shared customer records | HubSpot Professional |
 
-This is our own rule of thumb, so treat it as a conversation starter for your team.
+If you're in the middle group, begin with the free tools or Starter before you consider a larger bill. A few months with a simple CRM will show you whether your team keeps it up to date. If they don't, a more advanced one won't be used either.
+
+This score is our own rule of thumb and not a formula. It works best when two people on the team answer separately and then compare, because the questions where you disagree are the ones worth discussing.
 
 ## Brevo vs HubSpot pricing
 
-It's fairer to compare these two in stages, because both have a cheap end and an expensive end.
+Each company has an inexpensive end and an expensive end, so a comparison of the two starting prices tells you very little. We'll use one business at two sizes, a mobile dog groomer with illustrative details, and then look at the Professional plans.
 
 ### 1. Cost for one person
 
-A mobile dog groomer has 400 clients and sends them a reminder and a seasonal offer each month, about 800 emails. Brevo Standard handles that for $18. HubSpot Starter would be $20 for one seat with up to 1,000 marketing contacts and simple automation.
+The groomer works alone and has 400 clients. Each of them gets a reminder and a seasonal offer every month, which comes to about 800 emails.
 
-At this stage they're $2 apart. Pick on what you want beside email. HubSpot's CRM is better if you keep notes on every client. Brevo is better if you want longer automations, since HubSpot Starter stops at ten actions.
+Brevo Standard covers that for $18 a month. HubSpot Starter costs $20 for one seat, with up to 1,000 marketing contacts and simple automation. At this size the two are $2 apart, so the price shouldn't decide it. What matters is the kind of work that surrounds the email.
+
+HubSpot has the better CRM. If the groomer keeps notes on every dog and every client, those notes have a proper home there. Brevo has the longer automations. HubSpot Starter stops at ten automated actions, which is enough for a short welcome and not for a series that branches several times. Brevo Standard has no such limit.
 
 ### 2. Cost for a team of three
 
-Now it's a grooming business with three vans and three logins.
+A few years later, the groomer has three vans and two employees, and all three people need to log in. This is where the two ways of charging begin to separate, because HubSpot Starter charges for each seat and Brevo charges for emails.
 
-- **HubSpot Starter:** 3 seats at $20 is $60 a month, paid monthly.
-- **Brevo Standard:** $16.17 for the emails with yearly billing. A Sales Essentials seat is $27.92 on the same view of the page, so one person's sales tools bring it to $44.09.
+- **HubSpot Starter:** 3 seats at $20 each come to $60 a month, paid monthly.
+- **Brevo Standard with a sales seat:** the email plan is $16.17 a month with yearly billing. One Sales Essentials seat, which the page shows with yearly billing too, is $27.92. Together they are $44.09 a month.
 
-Brevo doesn't show how many people can log in on Standard. If the answer is one, HubSpot is the better deal here, so do ask.
+Brevo is about $16 cheaper, but the two aren't equal. The HubSpot price covers three people, while the Brevo price covers sales tools for one. Brevo's page also doesn't say how many people can log in on Standard. If the answer turns out to be one, HubSpot is the better deal for this business, so ask before you decide.
 
 ### 3. Cost of the Professional plans
+
+Professional is where HubSpot becomes the full marketing system that people have in mind when they talk about it. Brevo uses the same name for its large plan. The chart shows what each would cost in the first year:
 
 :::chart
 title: First-year cost of each company's Professional plan
@@ -68,80 +80,95 @@ Brevo Professional: 5988
 HubSpot Professional: 13680
 :::
 
-Brevo is 12 x $499 for up to 150,000 emails a month. HubSpot is 12 x $890 plus $3,000 onboarding, for 2,000 marketing contacts and up to 20,000 emails a month. Read on December 22, 2026.
+Brevo's figure is 12 months at $499. HubSpot's is 12 months at $890 plus the $3,000 onboarding fee, which is required and paid once. In the second year, without onboarding, HubSpot would cost $10,680 at the same price.
 
-Brevo's plan has WhatsApp, popups, contact scoring and phone support, with ten seats. HubSpot's has social posting, ad tools, custom reports and a much richer CRM, with three seats.
+The two plans are sold to different buyers, and what they include makes that clear:
 
-Look at the sending limits as well. HubSpot allows ten emails for each marketing contact, so 2,000 contacts gives you 20,000. For heavy senders, that's a big difference from 150,000.
+| | Brevo Professional | HubSpot Professional |
+|---|---|---|
+| Emails a month | Up to 150,000 at this price | Up to 20,000 with 2,000 marketing contacts |
+| Seats | 10 | 3 |
+| Channels | Email, WhatsApp, popups, push | Email, social posts, ads |
+| Also included | Contact scoring, phone support | Custom reports, a much richer CRM |
 
-These figures come from [Brevo's](https://www.brevo.com/pricing/) and [HubSpot's](https://www.hubspot.com/pricing/marketing) pricing pages, billed monthly.
+Look closely at the first row. HubSpot allows ten emails a month for each marketing contact, so 2,000 contacts give you 20,000. Brevo's plan starts at more than seven times that. A business that sends a great deal of email gets far more of it from Brevo, and a business that needs its reports, its ads and its sales team connected gets that from HubSpot.
 
 [![Brevo's homepage](/assets/blog/tools/brevo.webp)](https://www.brevo.com/)
 
 ## How Brevo and HubSpot charge for contacts
 
-**HubSpot** lets you store people without paying for them, as long as you don't market to them. The ones you do email count toward your tier. Go over, and you move up until your renewal date, even if you trim the list the next day. You can set a maximum in the settings to help avoid that.
+Your price also depends on the people you store, and the two companies treat them differently. This is worth understanding before you import a list, because it affects what happens to your bill later.
 
-**Brevo** charges by emails sent, so a long list of quiet contacts shouldn't raise your bill. There's one line to check: its price summary shows 500 contacts included at the starting price, with no explanation of what happens above that. For the groomer's 400 clients it doesn't matter. For a list of 4,000, ask first.
+**HubSpot** divides your contacts into two groups. Marketing contacts are the people you email or advertise to, and they count toward your price. Everyone else can be stored for free. The groomer could keep 900 past clients on file without paying for them, as long as they're marked as non-marketing and don't receive campaigns.
+
+The risk is in going over. If you have even one marketing contact more than your tier allows, you move up a tier and stay there until your renewal date. Removing people the next day doesn't bring the price back down. You can set a maximum in the settings to help prevent this, and it's sensible to do so on the first day.
+
+**Brevo** sets its price by the emails you send, so people you rarely write to shouldn't raise the bill. There is one line to check. The price summary shows 500 contacts as included at the starting price, and it gives no explanation for longer lists. With 400 clients, the groomer is under that number. With a list of 4,000, ask Brevo first.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to see what your emails cost with no limit on contacts or teammates.
 
 ## What HubSpot has that Brevo doesn't
 
-We like Brevo for small teams, and it's only fair to say where it runs out.
+Brevo does what a small team needs, but there are jobs where it runs out and HubSpot doesn't.
 
-- **The full story of a customer.** HubSpot connects ads, website visits, emails, calls and support in one timeline. Brevo's sales tool is lighter.
-- **Social posting.** We didn't see it on Brevo's plans. HubSpot has it from Professional, for up to 50 accounts.
-- **Deep reports.** HubSpot Professional lets you build up to 100 of your own.
-- **A huge choice of connections.** HubSpot lists more than 2,000.
+- **The full history of a customer.** HubSpot connects ads, website visits, emails, calls and support requests in one timeline. If a client phones about a complaint, the person who answers can see what was sent, what was said and what was promised. Brevo's sales tool is lighter.
+- **Social posting.** HubSpot includes it from Professional, for up to 50 accounts. We didn't see it on Brevo's plans.
+- **Detailed reports.** HubSpot Professional lets you build up to 100 of your own, so you can answer a specific question from a manager and don't have to settle for the standard charts.
+- **A wide choice of connections.** HubSpot lists more than 2,000 integrations, which makes it more likely that the other software you use is among them.
 
 [![HubSpot's homepage](/assets/blog/tools/hubspot.webp)](https://www.hubspot.com/)
 
+These advantages matter in proportion to the size of the team. The groomer with three vans could use the shared history. A person working alone would rarely open the reports.
+
 ## What Brevo has that HubSpot doesn't
 
-- **An easy way out mid-year.** A paid term runs until its renewal date. With Brevo, [cancelling moves you to the free plan](https://help.brevo.com/hc/en-us/articles/208593449-Cancel-your-subscription) and keeps your data. (Log in now and then, because free accounts left unused for four months are deleted.)
-- **A middle step.** There's nothing between $20 a seat and $890 a month.
-- **App emails in the same allowance.** Brevo counts receipts and booking confirmations alongside your newsletters.
+Brevo's advantages are mostly about flexibility, and they are easiest to appreciate when something in the business changes.
+
+- **A way out in the middle of the year.** HubSpot doesn't let you cancel during a paid term, and Professional is a yearly commitment even when you pay by the month. With Brevo, [cancelling moves you to the free plan](https://help.brevo.com/hc/en-us/articles/208593449-Cancel-your-subscription) and you keep your data. Log in from time to time if you do this, because free accounts that go unused for four months are deleted.
+- **A smaller step into automation.** Brevo has unlimited automations at $18 a month. In HubSpot you get up to ten actions on Starter, and the next marketing plan is $890. There is nothing between the two.
+- **App emails in the same allowance.** Brevo counts receipts and booking confirmations together with your newsletters, so a business that sends both needs only one service.
 
 ## How to prepare for a switch between Brevo and HubSpot
 
-It's natural to worry that a cheap choice now means a painful move later. Three habits make that move easier, whichever tool you begin with.
+Some teams buy the larger tool early because they worry that a cheap choice now will mean a painful move later. The move takes work, but most of the difficulty comes from messy records, and you can prevent that from the start. Three habits help, whichever tool you begin with.
 
-**Keep a clean yes or no for each person.** Store the date someone agreed to hear from you. Any tool you move to will want it.
+**Keep a clear yes or no for each person.** Record whether someone agreed to hear from you, and the date they agreed. Any tool you move to will need this, and it's very hard to reconstruct afterward.
 
-**Name your lists plainly.** "Clients with two dogs" will still make sense in three years.
+**Give your lists plain names.** A list called "Clients with two dogs" will still make sense in three years. A list called "Segment B new" won't, and the person who made it may have left.
 
-**Save your automations as text.** Copy the emails and the waiting times into a document. That way, rebuilding is mostly pasting.
+**Save your automations as text.** Copy each email and its waiting time into a document. Automations usually can't be moved from one tool to another, so you'll have to build them again. With the document, that is mostly pasting.
 
-If you've already outgrown the small end, our list of [HubSpot alternatives](/blog/best-hubspot-alternatives) covers the tools in the middle. And [ActiveCampaign vs HubSpot](/blog/activecampaign-vs-hubspot) goes deeper on automation.
+With these in place, starting small carries little risk. If you've already outgrown the small plans and HubSpot Professional is too large a step, our list of [HubSpot alternatives](/blog/best-hubspot-alternatives) covers the tools in between, and [ActiveCampaign vs HubSpot](/blog/activecampaign-vs-hubspot) goes further into automation.
 
 ## Claritia as an alternative to Brevo and HubSpot
 
-Sometimes "we need a bigger tool" really means "nothing is going out." A CRM won't fix that, and neither will a cheaper email plan.
+Sometimes a team says that it needs a bigger tool when the actual problem is that nothing is being sent. The groomer knows that February is quiet and that an offer would help, but there is no time to write one between appointments. A CRM doesn't solve that, and a cheaper email plan doesn't either.
 
-[Claritia](/compare/hubspot) helps with the making. The groomer could type "Fill our quiet Tuesdays in February," and get an email to past clients, a week of posts and a request form, all lined up on a calendar. They'd read through it with a coffee and approve the good parts.
+[Claritia](/compare/hubspot) is our product, and this is the problem it's made for. The groomer types "Fill our quiet Tuesdays in February", and Claritia drafts an email to past clients, a week of posts and a request form, all placed on one calendar. The groomer reads them, changes what isn't right and approves the rest. Nothing goes out before that.
 
 ![A form answer in Claritia starting two different follow-ups](/assets/blog/ui/ui-forms-follow-up.webp)
 
-The Growth plan costs $49 a month. You get 10,000 emails, five social accounts and no limit on contacts or logins. That sits between Brevo and HubSpot in price. It has no CRM, so teams who need one connect it to [HubSpot](/integrations/hubspot) and use HubSpot's side for sales.
+The Growth plan costs $49 a month and includes 10,000 emails and five social accounts, with no limit on contacts or logins. For the three-van business, that is more than Brevo's $44.09 and less than HubSpot's $60.
 
-If you only send a monthly newsletter, Brevo costs less and does that well.
+Claritia has no CRM of its own. A team that needs one can connect it to [HubSpot](/integrations/hubspot) on a paid plan and use HubSpot for sales. And if you only send a monthly newsletter, Brevo costs less and does that well.
 
 ## FAQs about Brevo vs HubSpot
 
 ### Can Brevo replace HubSpot?
 
-For email, automation and light sales tracking, yes. For a company-wide CRM with detailed reports, it isn't meant to be the same thing.
+For email, automation and light sales tracking, yes. For a company-wide CRM with detailed reports, it isn't meant to do the same job.
 
 ### Is HubSpot free?
 
-It has free tools for two people, with 2,000 emails a month and HubSpot branding. They're a good way to see if your team will use a CRM at all.
+It has free tools for two people, with 2,000 emails a month and HubSpot branding. They're a good way to find out whether your team will use a CRM at all.
 
 ### Why is HubSpot more expensive than Brevo?
 
-You're paying for a system that covers marketing, sales and customer records together, plus required onboarding. If you'd use all of that, the price is easier to accept.
+You're paying for a system that covers marketing, sales and customer records together, plus required onboarding. If you would use all of that, the price is easier to justify. If you would use only the email, it isn't.
 
 ### Does Brevo have a CRM?
 
-It has sales tools with a free seat, and a paid level from $27.92 a month that adds custom pipelines and sales automation. For a small team that tracks a few dozen deals, that's often enough.
+It has sales tools with one free seat, and a paid level from $27.92 a month that adds custom pipelines and sales automation. For a small team that tracks a few dozen deals, that's often enough.
 
 ### Can I use Brevo and HubSpot together?
 
@@ -149,12 +176,10 @@ You could keep sales in one and newsletters in the other. We haven't checked how
 
 ### Which is better for nonprofits, Brevo or HubSpot?
 
-HubSpot offers 40% off to nonprofits through its sales team. Brevo's pricing page doesn't mention a discount, so send them a quick message and ask.
+HubSpot offers 40% off to nonprofits through its sales team. Brevo's pricing page doesn't mention a discount, so write to them and ask.
 
 ## Get started with Claritia
 
-Do the six questions with whoever else touches your customers, and compare scores. If you both land under three, open a free Brevo account and send one email this week.
+Answer the six questions with whoever else works with your customers, and compare your scores. If you both score two or less, open a free Brevo account and send one email this week, because you'll learn more from that than from another comparison. If you both score five or six, ask HubSpot for a demo and bring the first-year figure of $13,680 with you, so that the onboarding fee is part of the conversation.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, and give it one quiet month to fill.
-
-You can always grow into a bigger tool. It's much nicer to do it because business is good than because a comparison page said so.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, and use it to plan the offer for your next quiet month.
