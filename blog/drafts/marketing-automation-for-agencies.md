@@ -195,8 +195,6 @@ We don't mention a button for copying a workflow from one workspace to another, 
 
 ![A follow-up in Claritia with a wait, a fork on whether the first email was opened, and a label that says it's waiting for approval](/assets/blog/ui/ui-app-email.webp)
 
-*A workflow built from one request, waiting for a yes. It's sample data.*
-
 You can invite the client for free, and the workspace owner gives the final yes before anything goes out. If your client runs a shop, start from our [eight ecommerce flows](/blog/marketing-automation-for-ecommerce) in place of this kit, because orders can do the work that lists do here.
 
 ## FAQs about marketing automation for agencies

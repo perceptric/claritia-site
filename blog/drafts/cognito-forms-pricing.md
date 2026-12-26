@@ -74,8 +74,9 @@ series: Cognito Forms | Claritia
 One director: 24 | 49
 Four staff: 62 | 49
 Eight staff: 129 | 149
-note: Cognito Forms is Pro, Team, then Business. Claritia is Growth for the first two and Pro for the third, chosen by form answers. Read on December 22, 2026.
 :::
+
+Cognito Forms is Pro, Team, then Business. Claritia is Growth for the first two and Pro for the third, chosen by form answers. Read on December 22, 2026.
 
 The director should stay with Cognito Forms, which costs less than half as much. With four staff the order flips, since Claritia doesn't charge for teammates. At eight staff and thousands of entries, Cognito Forms is a little cheaper again. For anything larger, its $199 Enterprise plan has unlimited entries, while Claritia's unlimited plan is $399.
 
@@ -138,8 +139,6 @@ It's a weaker fit when the form is only the first step. If you're copying addres
 The difference shows up after someone presses send. A parent who registers gets a welcome email, then a packing list, then a reminder about the balance. You approve those emails once, and they go to each new family without anyone remembering to do it.
 
 ![A report download form with three things switched on for each new answer: add to HubSpot, post in Slack and send the report](/assets/blog/ui/ui-app-forms.webp)
-
-*What happens after an answer is set right beside the form. The brand and people are sample data.*
 
 Claritia doesn't have a client portal or approval steps for requests, and save and resume isn't on its feature list. If those are why you're here, Cognito Forms is the better home for you.
 

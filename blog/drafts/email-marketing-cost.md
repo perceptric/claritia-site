@@ -60,8 +60,9 @@ Mailchimp: 75
 Campaign Monitor: 75
 Klaviyo: 100
 beehiiv: 109
-note: Lowest paid plan, billed monthly, read on December 22, 2026. Claritia is priced at four emails a month to everyone. ActiveCampaign is left out because its prices are billed yearly.
 :::
+
+Lowest paid plan, billed monthly, read on December 22, 2026. Claritia is priced at four emails a month to everyone. ActiveCampaign is left out because its prices are billed yearly.
 
 Two more depend on what else you use:
 
@@ -166,8 +167,6 @@ If that turned the brewery's three hours into one, it would free up eight hours 
 We'd be overselling if we promised you that exact number. It depends on how much you rewrite, and the 30-day trial is the honest way to find out.
 
 ![Claritia's saved notes for a coffee brand: its tone, its readers and its spring plans](/assets/blog/ui/ui-ai-notes.webp)
-
-*Claritia keeps notes on your voice and your readers, so drafts need fewer fixes. The coffee brand is sample data.*
 
 It isn't the right spend for everyone. If you have a few hundred people and enjoy writing to them, a free plan is the better choice. If your store runs on abandoned-cart emails and texts, Klaviyo or Omnisend will serve you better, and we break down the first one in our [Klaviyo pricing guide](/blog/klaviyo-pricing).
 

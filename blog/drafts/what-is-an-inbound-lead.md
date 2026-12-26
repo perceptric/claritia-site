@@ -81,8 +81,6 @@ The person who just filled in your form is thinking about the problem right now.
 
 ![A form's thank-you screen that opens the right rep's calendar right after submit](/assets/blog/ui/ui-meetings-thank-you-screen.webp)
 
-*In Claritia, the thank-you screen opens the right rep's calendar as soon as the form is sent.*
-
 ### 2. Give each lead an owner
 
 A lead in a shared inbox belongs to no one. Use rules to give each lead an owner the moment it arrives. If the person is already in your CRM, send them to the rep who owns the account.
@@ -136,8 +134,6 @@ It builds forms from a sentence or one of 1,000 templates, opens the right perso
 On Pro, each answer can pick the meeting and the person, with round robin, team pools and away days, and on Business a known lead books with their owner in your CRM. Every routing choice is kept in a log, so you can see why each lead went where it did. See [Claritia routing](/products/routing).
 
 ![Claritia's routing log for one lead: country is Germany, rule 2 picked Lena Koch, who has 3 of 8 meetings this week](/assets/blog/ui/ui-routing-why-lena-got-this-lead.webp)
-
-*Claritia's routing log shows why a lead from Germany went to Lena: rule 2 matched, and she had an open time.*
 
 ### 2. HubSpot
 

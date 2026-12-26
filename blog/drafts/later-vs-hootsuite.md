@@ -43,8 +43,9 @@ series: Later | Hootsuite
 2 people, 1 brand, 7 accounts: 37.50 | 198
 3 people, 2 brands, 10 accounts: 41.25 | 297
 4 people, 6 brands, 30 accounts: 82.50 | 796
-note: Billed yearly. Later is Starter, Growth, Growth plus one person, and Scale. Hootsuite is Essentials, Standard, Standard and Professional. Read on December 22, 2026.
 :::
+
+Billed yearly. Later is Starter, Growth, Growth plus one person, and Scale. Hootsuite is Essentials, Standard, Standard and Professional. Read on December 22, 2026.
 
 For the two friends, the difference is $160.50 a month, or $1,926 over a year. That would pay for a good photo day, which may do more for a swimwear label than any software.
 
@@ -121,8 +122,6 @@ A feed gets people interested. Then a new swimwear print needs an email to past 
 You describe the launch in a sentence. It writes a version of the post for each network, drafts the email and makes the form, and all of it waits for your approval.
 
 ![A coffee brand's announcement, rewritten by Claritia for four networks](/assets/blog/ui/ui-social-posts.webp)
-
-*The same news, told four ways. This coffee brand is sample data.*
 
 The Growth plan is $39 a month on yearly billing, which is close to Later's Growth. It includes 10,000 emails and doesn't charge for people. But if TikTok or Pinterest sells your swimwear, please stay with Later. We don't post to either one. Our networks are Instagram, Facebook, X and LinkedIn, and there's no feed preview like Later's.
 

@@ -54,7 +54,6 @@ You: Of course. What's happened to it?
 Omar: Big branch came down in the storm
 You: Oh no. Could you send me a photo, and tell me how tall the tree is?
 Omar: Will do when I'm home
-note: A sample of the back and forth that one good form can save you.
 :::
 
 You'd like a form that asks what the job is, takes a photo of the tree and gives a rough price. When you go looking, you'll come across features like these:
@@ -88,7 +87,6 @@ It's a two-minute job, and the you of next year will be grateful:
 
 :::photo woman-big-screen
 note: cal | License renews in two weeks | Full price this time
-A reminder like this one turns a surprise bill into a choice you get to make.
 :::
 
 ## The 8 best WordPress form builders in 2026
@@ -109,7 +107,7 @@ The table shows you the starting price for each tool. Two things are good to kee
 | [Forminator](https://wpmudev.com/project/forminator-pro/) | A strong free plugin | Yes, free plugin | $50 a year | Native plugin |
 | [Jotform](https://www.jotform.com/) | Using one form tool across many sites | Yes, 5 forms and 100 submissions | $34 a month, billed yearly | Hosted, with an embed plugin |
 
-If you've already settled on a plugin, you can compare the six directly:
+If you've already settled on a plugin, you can compare the six directly. Formidable Forms, WPForms and Ninja Forms have a first-year discount, so their second year costs you more:
 
 :::chart
 title: What each plugin's first paid license costs you in year one
@@ -119,14 +117,13 @@ Forminator Pro Basic: 50
 Gravity Forms Basic: 59
 Ninja Forms Plus: 59.40
 Fluent Forms Single Site: 63
-note: Formidable Forms, WPForms and Ninja Forms are on a first-year discount here, so their second year costs more.
 :::
 
 The lowest price is your way in, and it may not include what you came for. HubSpot is a good example. It's on the first license at Gravity Forms, and only on the top plan at WPForms.
 
 ## 1. Claritia
 
-Is your real problem what happens after the form is sent, when you've got no time to write back? That's the one [Claritia](/) is for. It does forms, email, social posts and campaigns in one place, so your new lead can get a reply without you adding a second tool.
+[Claritia](/) is an agentic marketing platform that does forms, email, social posts and campaigns, and its forms work on any WordPress site. It's ours. It's the one for you if your real problem is what happens after the form is sent, when you've got no time to write back.
 
 If you want your entries inside WordPress admin, though, one of the plugins below will suit you better.
 
@@ -140,7 +137,6 @@ After someone sends the form, Claritia can:
 - Pass the lead to HubSpot or another CRM, from Growth
 
 :::window welcome
-You set the emails and the waits once, and each new person starts at the top. This is Claritia with sample data.
 :::
 
 At your tree care company, someone who picks "storm damage" could get a different email from someone who wants a hedge trimmed. You'd write the rules once. Then Omar gets this while you're on another call:
@@ -151,7 +147,6 @@ subject: Omar, we've got your storm damage request
 Hi Omar, thanks for the photo. That's a big branch, so please keep everyone away from it for now.
 We look at storm jobs first. You'll hear from us before 5 today with a time and a rough price.
 button: Add another photo
-note: A sample first reply to someone who picked "storm damage".
 :::
 
 He can stop refreshing his inbox, and you can finish your call.
@@ -167,8 +162,6 @@ He can stop refreshing his inbox, and you can finish your call.
 - **HubSpot:** From Growth, each form fill can go to HubSpot.
 
 ![Claritia's share panel with a form link, the one-line embed code and display options](/assets/blog/ui/ui-forms-share.webp)
-
-*Claritia's share panel gives you the one-line embed code and lets you show the form in the page, as a popup, a slide in, a corner button or a side tab.*
 
 ### Pros
 
@@ -198,7 +191,7 @@ A busy month doesn't have to mean a bigger plan for you. You can add 10,000 emai
 
 ## 2. WPForms
 
-If you've never built a form and you'd like someone to walk you through it, try [WPForms](https://wpforms.com/) first. You'll be in good company, too. Its free version, WPForms Lite, has over 5 million active installs, the most of any form plugin here.
+[WPForms](https://wpforms.com/) is a drag and drop form plugin for WordPress, and it's friendly to people who've never built a form. You'll be in good company, too. Its free version, WPForms Lite, has over 5 million active installs, the most of any form plugin here.
 
 You drag fields onto a page, start from a template or let its AI form builder make you a first draft. Your entries stay in your WordPress dashboard. As you move up the plans, you can:
 
@@ -242,7 +235,7 @@ The prices below are for your first year. After that, you renew at the normal pr
 - **Pro:** $199.50 for the first year, then $399 a year.
 - **Elite:** $299.50 for the first year, then $599 a year.
 
-It's easier to feel that jump when you see it drawn:
+Every license doubles when you renew, so the longer bar is the one to budget for:
 
 :::chart
 title: Your WPForms bill, year one and year two
@@ -251,12 +244,11 @@ Basic: 49.50 | 99
 Plus: 99.50 | 199
 Pro: 199.50 | 399
 Elite: 299.50 | 599
-note: Every license doubles at renewal, so the longer bar is the one to budget for.
 :::
 
 ## 3. Gravity Forms
 
-Ask a WordPress developer which form plugin they use, and you'll hear this name a lot. [Gravity Forms](https://www.gravityforms.com/) is a strong choice when your form has to do real work behind the scenes. It handles a simple contact form too, but you'd be paying for more than you need.
+[Gravity Forms](https://www.gravityforms.com/) is a paid WordPress form plugin that developers often recommend. It's a strong choice when your form has to do real work behind the scenes. It handles a simple contact form too, but you'd be paying for more than you need.
 
 In the visual editor, you'll find many field types, multi-page layouts, conditional logic, calculations and save and continue. With its add-ons, your form can:
 
@@ -301,12 +293,11 @@ If you build sites for clients, that last one changes the math. With three sites
 title: What Gravity Forms costs you per site
 $59 | a year on Basic, with 1 site
 $53 | a year on Pro, with all 3 sites in use
-note: Worked out from the $59 and $159 licenses above. On Elite, each new site brings your cost per site down further.
 :::
 
 ## 4. Formidable Forms
 
-[Formidable Forms](https://formidableforms.com/) likes numbers more than most of us do. It's the best fit when your form has to work something out, because conditional logic and calculations are on every plan. Quote forms and price calculators are its strong suit.
+[Formidable Forms](https://formidableforms.com/) is a WordPress form plugin that likes numbers more than most of us do. It's the best fit when your form has to work something out, like a quote or a price, because conditional logic and calculations are on every plan.
 
 That's what you're after at the tree care company. A visitor could enter the height of the tree, tick "near power lines" and see a rough price before you pick up the phone:
 
@@ -317,7 +308,6 @@ How tall is it, in feet? | 30
 Near power lines? | No / *Yes*
 Your rough price | $750
 button: Send it with a photo
-note: A sample with made-up rates: $20 a foot, plus $150 for the power lines.
 :::
 
 You also get something the others here don't focus on. A feature called Views shows entries on the public side of your site, so you can turn form answers into things like:
@@ -359,7 +349,7 @@ You'll see first-year prices below, followed by what you pay once it renews.
 
 ## 5. Fluent Forms
 
-By now you may be tired of comparing plan tables, and [Fluent Forms](https://fluentforms.com/) will come as a relief. Every paid plan has the full feature set, and your price depends only on how many sites you use it on.
+[Fluent Forms](https://fluentforms.com/) is a WordPress form plugin with refreshingly simple pricing. Every paid plan has the full feature set, and your price depends only on how many sites you use it on. If you're tired of comparing plan tables, it'll come as a relief.
 
 So for $63 a year, your single site gets everything, including:
 
@@ -401,7 +391,7 @@ You can export your data as well, and send your leads to CRMs and other tools. T
 
 ## 6. Ninja Forms
 
-Maybe you need a basic contact form today and might need more next year. [Ninja Forms](https://ninjaforms.com/) suits you well then. The core plugin is free and keeps entries in your site's own database, and you pay only when you outgrow it.
+[Ninja Forms](https://ninjaforms.com/) is a WordPress form plugin with a free core and paid add-ons. It suits you if you need a basic contact form today and might need more next year. Your entries stay in your site's own database, and you pay only when you outgrow the free version.
 
 What you'd move up for comes in two main steps:
 
@@ -447,7 +437,7 @@ These are first-year prices too. You'd renew at normal prices, such as $99 a yea
 
 ## 7. Forminator
 
-No budget at all? You can still have logic and payments. [Forminator](https://wpmudev.com/project/forminator-pro/) is the free plugin to try for that. It comes from WPMU DEV, and the free version has over 600,000 active installs.
+[Forminator](https://wpmudev.com/project/forminator-pro/) is a free WordPress form plugin from WPMU DEV, with over 600,000 active installs. It's the one to try if you have no budget at all, because you still get logic and payments.
 
 One plugin covers your forms, quizzes and polls. You can build contact, registration, login and payment forms, with:
 
@@ -458,7 +448,6 @@ One plugin covers your forms, quizzes and polls. You can build contact, registra
 - CAPTCHA tools to block spam
 
 :::figure guard
-A CAPTCHA stops the bots at the gate, so the requests you read come from people with trees.
 :::
 
 If you pay for it, you also get Stripe subscriptions, PDFs made from entries, e-signatures, address autocomplete and n8n workflows (n8n is a tool that connects apps).
@@ -491,7 +480,7 @@ For your tree care company, this would be a fair first try. If the free version 
 
 ## 8. Jotform
 
-Do you look after several websites, and would you like every form in one place? [Jotform](https://www.jotform.com/) is handy for that. Like Claritia, it's hosted, so your entries live in Jotform and the same form can go on any site.
+[Jotform](https://www.jotform.com/) is an online form builder that also works on WordPress. It's handy if you look after several websites and would like every form in one place. Like Claritia, it's hosted, so your entries live in Jotform and the same form can go on any site.
 
 On WordPress, you have two ways to add your form:
 
@@ -606,7 +595,6 @@ Email | omar@example.com
 What do you need help with? | A branch came down
 How soon do you need us? | *It's on the roof* / This month / No rush
 button: Send it to the crew
-note: A sample with four short questions. You'd know who to call first before you finish your coffee.
 :::
 
 You could have a form like that on a test page by lunch.

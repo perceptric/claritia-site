@@ -47,8 +47,9 @@ series: Campaign Monitor Lite | Campaign Monitor Essentials | Claritia
 10,000: 117 | 182 | 79
 15,000: 155 | 268 | 89
 25,000: 241 | 429 | 119
-note: Billed monthly, without any sale. Lite allows five emails a month for each contact and Essentials is unlimited. Claritia is priced at four emails a month for each person. Read on December 22, 2026.
 :::
+
+Billed monthly, without any sale. Lite allows five emails a month for each contact and Essentials is unlimited. Claritia is priced at four emails a month for each person. Read on December 22, 2026.
 
 Contact sizes on Campaign Monitor are wide, too. Going from 5,000 to 5,001 puts you in the group that runs up to 10,000. If you're only a little over a line, clearing out people who haven't opened anything in a year could bring the price back down this week.
 
@@ -77,8 +78,6 @@ ActiveCampaign only shows yearly billing, and the other prices are month to mont
 Small teams using Campaign Monitor often have a careful way of working: someone drafts, someone checks the wording, and someone presses send. [Claritia](/) keeps that habit and takes the blank page away. It writes the email, the posts and the form for something like "Plant fair on April 17," then waits. Your team can comment and edit, and an owner gives the final yes.
 
 ![An approval card in Claritia, listing what an email says, who gets it and when it leaves](/assets/blog/ui/ui-ai-approval.webp)
-
-*What an owner sees before anything is sent. The café, its email and its numbers are sample data.*
 
 **Before you move:** at two emails a week to 5,000 people, three tools below cost less. If all you need is email, one of those makes more sense. Claritia can't be resold to clients under your own brand, and phone support isn't part of its plans. It's paid after a 30-day trial.
 

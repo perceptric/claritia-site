@@ -104,8 +104,6 @@ You'll notice none of these says "stunning," "dream home" or "won't last." Real 
 
 ![One piece of news written four ways in Claritia, for LinkedIn, Instagram, Facebook and X](/assets/blog/ui/ui-social-posts.webp)
 
-*The same idea works with any news. This sample brand sells coffee, and yours could be an address.*
-
 ## Fair Housing rules for real estate posts
 
 In the United States, it's against the Fair Housing Act for a housing ad to prefer or shut out people because of a protected trait. [The federal rule on housing ads](https://www.law.cornell.edu/cfr/text/24/100.75) explains it. In everyday terms, talk about the building and leave out the person you imagine living there.

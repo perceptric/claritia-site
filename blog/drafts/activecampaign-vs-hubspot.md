@@ -78,8 +78,9 @@ unit: $
 HubSpot Starter: 720
 ActiveCampaign Pro: 1788
 HubSpot Professional: 12600
-note: ActiveCampaign Pro for 2,500 contacts and HubSpot Professional for 2,000, both billed yearly. HubSpot Starter is 3 seats at $20 for 1,000 contacts. Professional includes the $3,000 onboarding. Read on December 22, 2026.
 :::
+
+ActiveCampaign Pro for 2,500 contacts and HubSpot Professional for 2,000, both billed yearly. HubSpot Starter is 3 seats at $20 for 1,000 contacts. Professional includes the $3,000 onboarding. Read on December 22, 2026.
 
 HubSpot Starter is the least expensive way to give three people a shared CRM. It's a real bargain if simple email is enough.
 
@@ -124,8 +125,6 @@ There's a third arrangement that suits a lot of teams. HubSpot stays as the plac
 For the first-aid company, you could ask for "a renewal campaign for offices trained last spring." You'd get the emails, a LinkedIn post and a rebooking form to look over, and none of it goes live before you approve.
 
 ![A contact kept in step between HubSpot and Claritia](/assets/blog/ui/ui-email-crm-sync.webp)
-
-*A change made in HubSpot shows up in Claritia too. The person and company are sample data.*
 
 It's $49 a month with unlimited teammates, and that includes 10,000 emails, or 2,500 people at four emails a month. Automation is simpler than ActiveCampaign's, there's no lead scoring, and it has no CRM of its own. If you need deep branching paths, ActiveCampaign is the one to try first.
 

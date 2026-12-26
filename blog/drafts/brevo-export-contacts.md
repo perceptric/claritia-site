@@ -137,8 +137,6 @@ People tend to move to us when they want the emails, the social posts and the si
 
 ![An email being written in Claritia, with the request on the left and the design on the right](/assets/blog/ui/ui-email-write.webp)
 
-*Asking for an email in Claritia. The coffee brand is sample data.*
-
 ## FAQs about exporting Brevo contacts
 
 ### Does Brevo's export include unsubscribed contacts?

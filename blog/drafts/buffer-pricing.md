@@ -134,16 +134,15 @@ series: Buffer Team | Claritia
 5 accounts: 60 | 49
 8 accounts: 96 | 149
 10 accounts: 120 | 149
-note: Both billed monthly. Claritia is Growth up to 5 accounts and Pro up to 15. Buffer read on December 22, 2026.
 :::
+
+Both billed monthly. Claritia is Growth up to 5 accounts and Pro up to 15. Buffer read on December 22, 2026.
 
 They're nearly level at four accounts, Claritia costs less at five, and Buffer pulls ahead again from six to ten. For someone working alone on Essentials, Buffer is cheaper throughout.
 
 What tips it for some teams is email. Say your team of three has five accounts and a list of 2,500 people who get four emails a month. Buffer Team would be $60, and Mailchimp's Standard plan for that list is [another $60](https://mailchimp.com/pricing/marketing/). Claritia's Growth plan covers both for $49.
 
 ![A month of social posts in Claritia, with small icons for each network](/assets/blog/ui/ui-social-calendar.webp)
-
-*Claritia's month view, filled with sample posts.*
 
 Please check your networks before you choose. We publish to LinkedIn, Instagram, X and Facebook only, so if you rely on TikTok or YouTube, stay with Buffer. Our [Claritia and Buffer comparison](/compare/buffer) sets out the other differences.
 

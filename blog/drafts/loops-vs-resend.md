@@ -101,8 +101,6 @@ Loops and Resend both stop at the inbox. A new feature usually needs a bit more:
 
 ![A launch in Claritia with drafts for an email, posts and a webinar](/assets/blog/ui/ui-app-campaign.webp)
 
-*Drafts for one launch, waiting for review. The company and its report are sample data.*
-
 It charges by the email, so on the grid above it would be $69 for 1,000 subscribers and 20,000 app emails, and $89 for 5,000 and 50,000. That's more than either rival. It also has less to offer for deep in-app behavior than Loops does. We'd suggest it when you're ready to stop paying for a social tool and a form tool, and gently suggest waiting until then.
 
 ## FAQs about Loops vs Resend

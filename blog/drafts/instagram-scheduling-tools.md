@@ -82,8 +82,6 @@ Likes are pleasant, and a full lesson is better. When Kai shares his open spots,
 
 ![Comments from Instagram, LinkedIn, Facebook and X waiting in one Claritia inbox](/assets/blog/ui/ui-social-inbox.webp)
 
-*Comments from four networks wait in one list. This is a sample brand.*
-
 **On Instagram:** scheduled posts at your chosen time or when followers are online, plus replies to comments.
 
 **What we don't promise:** our pages don't list Reels, Stories or a grid preview, and private messages stay in the Instagram app. If those are your daily work, choose Pallyy.

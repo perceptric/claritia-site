@@ -108,8 +108,6 @@ You'd type something like "Book three spring weddings from the open day." It pla
 
 ![A Claritia results card listing four pieces of a campaign and the sign-ups from each](/assets/blog/ui/ui-campaigns-results.webp)
 
-*Which pieces of a campaign brought people in. The restaurant and its numbers are sample data.*
-
 A month costs $49. For that you can send 10,000 emails and invite as many people as you need. You wouldn't use it to plan your week or tidy your inbox, and Sintra would suit you better for those. If you already love working in ChatGPT, you can [connect Claritia to it](/platform/mcp) and ask for a form or an email from there.
 
 ## FAQs about Sintra AI vs ChatGPT

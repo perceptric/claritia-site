@@ -52,8 +52,9 @@ Flodesk Email: 456
 MailerLite Comfort: 356
 GetResponse Starter: 285
 Sender Free: 0
-note: All billed yearly at normal prices, rounded. OptinMonster is the $870 renewal price; in the first year the pair would be $800. Weekly means four emails a month. Read on December 22, 2026.
 :::
+
+All billed yearly at normal prices, rounded. OptinMonster is the $870 renewal price; in the first year the pair would be $800. Weekly means four emails a month. Read on December 22, 2026.
 
 The top figure is easy to miss, because the two bills often arrive months apart. The other rows give you less control over the popup, and that trade is what the rest of this guide is about.
 
@@ -76,8 +77,6 @@ We looked for tools whose own pages list popups, then checked what happens to an
 [Claritia](/) treats a popup as the front door to a campaign. You might type "grow our list before the spring plant sale", and it drafts the sign-up form, the welcome emails and the social posts that send people there. Everything waits for your approval.
 
 ![The share panel of a form, with a link, a code snippet, and choices to show it in the page or as a popup, slide-in, corner button or side tab](/assets/blog/ui/ui-forms-share.webp)
-
-*One form can appear in several ways on your site. The company is sample data.*
 
 - **Good for:** small teams who also need [emails](/platform/email) and posts, and would rather not join three tools together.
 - **Price:** Growth is $49 a month, or $39 billed yearly, with 10,000 emails and no limit on contacts.

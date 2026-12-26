@@ -65,8 +65,6 @@ Automations can begin with a form answer, a Stripe payment or a Shopify order. I
 
 ![An automation in Claritia: a new Shopify customer gets a welcome email, then two more over the following days](/assets/blog/ui/ui-email-workflow.webp)
 
-*Three emails and a two-day wait, started by a first order. The store is sample data.*
-
 **The trade:** you lose unlimited sending. The $49 covers 10,000 emails, and automated ones count too. There are no webinars, courses or web push messages, and stores on platforms other than Shopify won't get cart reminders. After the 30-day trial there's no free version.
 
 ### 2. MailerLite

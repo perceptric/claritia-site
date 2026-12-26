@@ -115,8 +115,6 @@ This is our tool, and the running shop's request is close to what people type in
 
 ![A spring menu campaign planned by Claritia, with nine pieces across five days](/assets/blog/ui/ui-campaigns-calendar.webp)
 
-*One line in the chat became nine pieces between Monday and Friday. The restaurant is sample data.*
-
 A finished campaign can be saved as a template, which is handy when the spring group comes around. [Here's how campaigns work](/platform/campaigns).
 
 **Less suited to:** paid ads, blog articles, or posts for TikTok and YouTube. It covers LinkedIn, Instagram, X and Facebook.

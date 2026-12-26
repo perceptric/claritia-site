@@ -51,7 +51,7 @@ logos:        for price, versus and switch covers: /assets/logos/a.svg, /assets/
 date:         the plan's date
 ```
 
-Besides text, posts can use: `##` to `####`, lists, tables, `> quotes`, images with an italic caption line under them, the
+Besides text, posts can use: `##` to `####`, lists, tables, `> quotes`, images (never with a caption), the
 banner (`> **[Try Claritia free](https://app.tryclaritia.com/signup)** to …`), charts, and the pictures under "Visuals" below:
 
 ```
@@ -60,11 +60,10 @@ title: What Klaviyo's Email plan costs each month
 series: Klaviyo Email | Claritia        (leave out for one set of bars)
 pick: Claritia                          (one set of bars: the row to show in green)
 5,000 people: 100 | 59
-note: Klaviyo's price read on December 22, 2026.
 :::
 ```
 
-Pictures: `assets/blog/ui/ui-*.webp` are Claritia's own panels (say "sample data" in the caption);
+Pictures: `assets/blog/ui/ui-*.webp` are Claritia's own panels;
 `assets/blog/tools/*.webp` are tools' home pages. Take new ones with `node tools/blog-shots.mjs`. Don't use `ui-meetings-*`,
 `ui-routing-*`, `ui-forms-app`, `ui-forms-preview`, `ui-forms-tia` or `ui-forms-submissions` (they show removed features).
 
@@ -83,7 +82,6 @@ text: It takes about a minute.              (optional)
 Name | Dana Reyes
 Project | *Full kitchen* / Only cabinets    (choices, with stars around the picked one)
 button: Get my quote
-note: The form Dana fills in (a sample).    (the caption)
 :::
 
 :::email                                    an email that arrives line by line
@@ -91,13 +89,11 @@ from: Your kitchen company
 subject: Your kitchen quote, and when you'll have it
 Hi Dana, thanks for telling us about your kitchen.
 button: Pick a time to talk
-note: A sample first reply.
 :::
 
 :::chat                                     messages between a customer and the reader ("You")
 Dana: Do you do small kitchens?
 You: We do. Would you like a rough price first?
-note: A sample chat.
 :::
 
 :::steps                                    a path with a light that runs along it: icon | step | detail
@@ -122,11 +118,9 @@ verdict: Call today
 :::stats                                    two to four big numbers that count up: number | what it is
 title: What 1,000 contacts cost you
 $59 | a month on Growth
-note: Price read on December 22, 2026.
 :::
 
-:::figure score                             a moving line drawing with a caption
-A line of caption.
+:::figure score                             a moving line drawing on its own
 :::
 
 :::figure attract                           the same drawing beside a few words
@@ -135,12 +129,10 @@ One or two short sentences.
 :::
 
 :::window form                              a Claritia app window that plays
-What to notice. This is Claritia with sample data.
 :::
 
 :::photo woman-laptop-smile                 a photo with a small card: icon | bold | small
 note: mail | Dana wants a quote | Sent 4 minutes ago
-A line of caption.
 :::
 
 :::banner picture                           a banner of your own: drawing, photo, prompt or picture
@@ -162,15 +154,18 @@ asks: A quote form | A sign-up form                       (prompt only: what it 
 - **Icons:** mail form check cal users flow spark chart pen search send bolt flag lock page link globe star heart bell chat gear grid
   home layers list shield save social down up x plus like.
 - **Photos:** any name in `assets/photos` or `assets/recook/photos`. Look at the photo before you use it. The people in them aren't
-  customers, so a caption never says they are or names them.
+  customers, so the text never says they are or names them.
 - **Make each one earn its place.** It shows the point the text just made, using the article's running example. The words in it are
-  new, in the same warm voice, and a caption tells the reader something.
+  new, in the same warm voice.
 - **Mix the kinds.** Don't put two visuals back to back, don't use a drawing or a window twice in one article, and don't use the same
   set in the same order as another article. At most three app windows, and only where the text is about that job.
 - **Banners:** three or four in an article. The "Try Claritia free" line turns into a drawing, then a photo, then a prompt that types,
   so space them out: after the opening, in the middle, at the end.
-- **Honest pictures.** Made-up forms, emails and scores say "sample" in the caption. `:::stats` and `:::chart` only take numbers that
-  are already in the article with their source, or a sum worked out in the text. Windows say "sample data".
+- **No captions, on anything.** Nobody reads them, and the build stops if one is there. When a picture needs a detail ("billed
+  yearly", why a tool is missing from a chart), put it in the title or in the paragraph above. A screenshot from someone's help page
+  links to that page: `[![what it shows](/assets/…)](https://their-page)`.
+- **Honest pictures.** The text around made-up people and companies makes it clear they're an example. `:::stats` and `:::chart` only take numbers that
+  are already in the article with their source, or a sum worked out in the text.
 - Tool lists keep a picture of each tool's home page. A pricing article has a `:::chart`, and a how-to has `:::steps`.
 
 ## Shape
@@ -264,8 +259,17 @@ Also from the Clio guide. We use its methods and never its sentences.
 - Never go more than about three paragraphs without a list, table, picture, example or tip.
 - No section under a `###` is a single flat line. Give the reason and an example, or make the whole group a bullet list.
 
+**Tool reviews**
+- The first sentence of every review says what the tool is, in plain words, starting with its name: "[Tidio](https://www.tidio.com/) is
+  a customer service platform with live chat, for online stores and growing businesses."
+- The second says who it suits: "It's a good match if you want to answer shoppers quickly." A joke or a question can come after that,
+  never before it.
+- "What is Typeform?" sections and "Claritia as an alternative to…" sections open the same way. Claritia is "an agentic marketing
+  platform", for email, social posts, forms and campaigns, and the next line or two says it's ours.
+- Word it a little differently in each article, and match it to what that article is about.
+
 **Tips:** `***Pro tip:** One useful detail, and why it helps.*` on its own line, where the reader needs it. Two to four in an article, never
-right under a picture (it would become the caption). `**Remember:** …` works once for the point people forget.
+right under a picture (it would look like a caption). `**Remember:** …` works once for the point people forget.
 
 **A question inside the text** ("But how do you know which campaign it came from?") carries people along. Use one or two in an article, and answer each at once.
 

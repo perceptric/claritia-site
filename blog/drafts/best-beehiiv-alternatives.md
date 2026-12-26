@@ -57,8 +57,6 @@ You can then see which piece brought in the enquiries. For a business newsletter
 
 ![Campaign results in Claritia showing how many people each email and post signed up](/assets/blog/ui/ui-campaigns-results.webp)
 
-*Each email and post with the sign-ups it brought. The campaign and its numbers are sample data.*
-
 Your readers come across from beehiiv with their tags and unsubscribes, and we have a [step-by-step guide to that move](/blog/move-from-beehiiv-to-claritia).
 
 **Where it falls short:** there are no ads, paid subscriptions, podcasts or recommendations from other newsletters. Nothing in Claritia will find readers for you the way beehiiv's network can. It has no lasting free plan either, so a hobby letter should stay put.

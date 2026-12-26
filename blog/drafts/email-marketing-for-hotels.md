@@ -168,8 +168,6 @@ You upload your guest list and describe the group, for example "stayed in Octobe
 
 ![A group of past customers in Claritia, found by describing them in one sentence](/assets/blog/ui/ui-email-segment.webp)
 
-*The panel shows sample data from a shop. For a hotel, you'd describe guests by season, room or reason.*
-
 Some things it can't do. Claritia isn't a booking engine, and it has no ready-made link to hotel property systems. It can't see arrivals or count back from a date, so automatic "three days before" emails belong in the other system.
 
 If yours can't send them, there's a simple workaround. Each Monday, export the week's arrivals, upload them as a list and send one arrival email to the lot. Take out the tide times, or whatever changes from day to day.

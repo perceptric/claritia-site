@@ -64,6 +64,9 @@ article needs), and `tools/blog-check.py` says when an article has too few. Styl
 `assets/blog.js`: raise `BLOG_V` in `tools/blog.py` after changing either. Every visual has to read well with no JavaScript, with
 "Reduce motion" on and at 390px.
 
+**Pictures never have captions**, and the first sentence of every tool review says what the tool is ("Tidio is a customer service
+platform…"). Both are in `blog/BRIEF.md`, and the build or the check says when one slips through.
+
 ## Warm voice for everything people read
 
 This covers articles, blog posts, landing pages, docs, help text, emails, social posts, release notes and any other prose for readers. Buttons, labels and short UI text keep this file's copy rules, and they stay kind and respectful too.

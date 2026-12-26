@@ -71,8 +71,6 @@ With [Claritia AI](/) you skip the cast of characters. You describe the outcome,
 
 ![Claritia's confirm card for an email, with the audience, the send time and an approve button](/assets/blog/ui/ui-ai-approval.webp)
 
-*The card you'd see before an email goes to 2,410 people. The restaurant is sample data.*
-
 **What it lacks.** You won't find a website builder, a recruiter, an inbox assistant or blog writing. For social, it covers four networks: LinkedIn, Instagram, X and Facebook.
 
 **What you'd pay.** $49 a month covers your whole team, 10,000 emails and 1,000 AI credits. You can try it for 30 days before you put in a card.

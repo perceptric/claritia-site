@@ -69,12 +69,11 @@ Prices checked November 2026 on [Typeform's pricing page](https://www.typeform.c
 Typeform says you'll save up to 30% when you pay for a year. In dollars, that keeps $132 a year in your pocket on Basic, $276 on Plus and $456 on Business.
 
 :::chart
-title: What each Typeform plan costs you a month
+title: Typeform plans, a month, billed yearly
 Basic: 28
 Plus: 56
 Business: 91
 Growth Flow: 266
-note: Prices when you pay for a year, checked November 2026.
 :::
 
 If you need a few more responses, you can buy them, but your plan still has a ceiling:
@@ -93,7 +92,6 @@ Email | maya@example.com
 Your date | June 14
 How long do you need us? | Half a day / *All day* / Not sure yet
 button: Ask if we're free
-note: The inquiry form on your studio's site, as one couple fills it in (a sample).
 :::
 
 Each couple who sends that form uses one of your responses, whether or not they book you.
@@ -126,7 +124,6 @@ title: Your studio's year on Basic
 40 | inquiries in a normal month
 100 | responses Basic gives you
 130 | inquiries in January
-note: Your made-up studio next to Basic's monthly limit.
 :::
 
 Those 30 extra couples don't fit, so you'd need to buy more responses. And with 1 user, you and your partner would have to agree on who gets the login. (We'll stay out of that one.)
@@ -154,7 +151,6 @@ For your studio, this is the comfortable fit. January's rush is covered, you can
 
 :::photo camera-hand
 note: heart | Maya and Jonah, June 14 | Sent on a Sunday in January
-With room for every January inquiry, you can keep your mind on the photos.
 :::
 
 If you're a team of two or three with a busy season, you can probably stop reading plans right here.
@@ -175,7 +171,6 @@ You get 10,000 responses a month, 5 users and:
 - 4 GB of file uploads and priority support
 
 :::figure measure
-When you can see which question people leave on, you know which one to fix first.
 :::
 
 You'll pay $91 a month billed yearly, or $129 billed monthly. You won't find data enrichment, Smart Insights, video questions or signature questions here, since Typeform saves those for Growth Flow.
@@ -254,7 +249,6 @@ Jonah: Hi, we tried to send your inquiry form tonight and it wouldn't let us.
 You: I'm so sorry. We had a busy January and our form ran out of room.
 Jonah: No problem. Are you free on June 14?
 You: We are, and I'd love to hear all about it.
-note: A sample chat. Most couples won't write to tell you the form is closed.
 :::
 
 You can avoid this if you buy extra responses as an add-on or turn on auto-upgrade, up to your plan's maximum. You'll pay more either way.
@@ -303,12 +297,11 @@ Typeform is worth it if you care most about how your form looks. Your visitors s
 The harder question is volume. Basic's 100 responses for $28 a month billed yearly work out to 28 cents each if you use them all. Do the same sum for Plus and you're at 5.6 cents, and Business comes to just under a cent.
 
 :::chart
-title: What one answer costs you, if you use them all
+title: What one answer costs you, billed yearly
 unit: ¢
 Basic: 28
 Plus: 5.6
 Business: 0.91
-note: The yearly-billed price divided by the responses you get each month.
 :::
 
 Of course, that only works in your favor if the answers come. Here's a quick way for you to choose:
@@ -332,7 +325,6 @@ subject: June 14 is still free
 Hi Maya and Jonah, congratulations, and thanks for telling us about your day.
 We're free on June 14 and we'd love to be there. You'll find our full-day prices below, and one of us will write to you tomorrow.
 button: See full-day prices
-note: A sample follow-up that a couple could get right after your form.
 :::
 
 Here's what you'd pay:
@@ -346,8 +338,6 @@ Here's what you'd pay:
 You can add as many teammates as you like on any plan, and you always get forms and social posts. On a paid plan, another 10,000 emails a month costs you $10.
 
 ![A Claritia quote form that prices options as people answer and takes a deposit with Stripe](/assets/blog/ui/ui-forms-catering-quote.webp)
-
-*This Claritia form adds up the price as people answer, then takes a deposit with Stripe.*
 
 There are a few trade-offs you'll want to weigh before you switch:
 

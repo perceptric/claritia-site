@@ -194,8 +194,6 @@ Choose the person before you choose the software. A tool needs somebody to steer
 
 ![A Claritia campaign report showing 214 sign-ups in 14 days, listed by the email or post that brought them](/assets/blog/ui/ui-campaigns-results.webp)
 
-*Sign-ups by piece. Ask an agency for a view as clear as this one. The numbers are sample data.*
-
 It doesn't run ads, write blog articles or do search work. If those are your main needs, you may be better off with an agency, or with one of the other [AI marketing tools for small businesses](/blog/ai-marketing-tools).
 
 ## How to work with an AI marketing agency

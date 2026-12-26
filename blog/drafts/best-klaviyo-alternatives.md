@@ -69,8 +69,6 @@ It connects to Shopify, so a new order can start a thank-you or a "how to care f
 
 ![A Claritia segment of people who bought twice and haven't ordered for 90 days](/assets/blog/ui/ui-email-segment.webp)
 
-*A group of lapsed regulars, picked with one sentence. The shop and its customers are sample data.*
-
 **Where it falls short**
 
 - Checkout reminders work with Shopify only, and they start once a shopper has typed an email there.

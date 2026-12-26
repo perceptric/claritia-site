@@ -39,7 +39,6 @@ Most of the ones you'll meet share three parts:
 - **Logic:** It skips pages that don't apply to you, based on your earlier answers.
 
 :::figure pages
-You only ever see one small page at a time, and the bar at the top tells you how far along you are.
 :::
 
 You might also hear it called a multi-page form, a step form or a wizard. A close cousin shows you just one question per screen, which is the style [Typeform](https://www.typeform.com/) is known for.
@@ -69,7 +68,6 @@ If you add a **Next** button to those, you give people one more click and nothin
 
 :::photo full-notebook
 note: form | 32 questions, one page | Leo has decided to do it tomorrow
-You know the look of a page like this. So does everyone you send a long form to. (Leo's a made-up client.)
 :::
 
 ## How does a multi-step form work?
@@ -94,7 +92,6 @@ Email | leo@example.com
 Phone | 555 0117
 Filing status | *Single* / Married / Head of household
 button: Next
-note: A sample first page for your tax office. Four answers, and Leo's already moving.
 :::
 
 ## How to split questions into steps in a multi-step form
@@ -178,7 +175,6 @@ down | "Any dependents?" No | He goes straight past that page
 page | "Self-employed?" Yes | The business page opens for him
 up | He adds last year's return | You told him to have it ready
 pen | He signs, and he's done | With no empty boxes on the way
-note: Your other clients take their own way through the same form.
 :::
 
 It's best to keep your rules simple and try each path yourself before you share the form. That way, you'll catch any rule that sends someone to the wrong page.
@@ -206,7 +202,6 @@ subject: You're nearly there, and there's no rush
 Hi Amara, you got as far as the uploads page on Sunday, so the long part is behind you.
 If last year's return is hiding in a drawer somewhere, that's fine. You can send what you have, and we'll find the rest together.
 button: Finish my form
-note: A sample email to someone who stopped partway. It offers a hand and skips the guilt.
 :::
 
 A related feature, often called save and finish later, puts your visitor in charge. They ask for a link by email, and it opens the form where they stopped. That suits you if your form is long and people need to go and find a document.
@@ -230,10 +225,9 @@ Onboarding survey, 5 pages: 22
 Case evaluation, 6 pages: 26
 Job application, 6 pages: 30
 Tax prep intake, 7 pages: 32
-note: Counted in Claritia's own templates. Where a form has skips, people answer fewer.
 :::
 
-Even the longest one gives you only a few questions on each page. Here they are, starting with the shortest.
+Even the longest one gives you only a few questions on each page, and people answer fewer when the form skips a page for them. Here they are, starting with the shortest.
 
 ### 1. Multi-step demo request form
 
@@ -245,8 +239,6 @@ The [demo request](/templates/saas-demo-request) form has 8 questions over 2 pag
 The first page takes a few seconds. The second tells you enough to understand each lead before you reach out.
 
 [![The first page of Claritia's demo request template: name, work email, company and job title, with step 1 of 2 on the progress bar](/assets/blog/ui/tpl-saas-demo-request.webp)](/templates/saas-demo-request)
-
-*Step 1 of 2 in the demo request template asks only for name, work email, company and job title.*
 
 ### 2. Multi-step discovery questionnaire
 
@@ -275,8 +267,6 @@ The [case evaluation](/templates/legal-case-evaluation) form has 26 questions ov
 After that, everyone gives a timeline, adds any documents and ticks a consent box.
 
 [![The first page of Claritia's case evaluation template: contact details and a type of case menu](/assets/blog/ui/tpl-legal-case-evaluation.webp)](/templates/legal-case-evaluation)
-
-*The case evaluation template asks for the type of case on the first page, and that answer picks the next page.*
 
 ### 5. Multi-step tax prep intake form
 
@@ -344,12 +334,11 @@ All five tools below can split your form into pages. They differ in what happens
 
 ### 1. Claritia
 
-We make this one, so you may want a pinch of salt handy. [Claritia](/) suits you if you want an email to go out as soon as your form comes in. Forms, email, social posts and campaigns share one workspace, so a finished form can start a follow-up workflow by itself.
+[Claritia](/) is an agentic marketing platform where forms, email, social posts and campaigns share one workspace. We make it, so you may want a pinch of salt handy. It suits you if you want an email to go out as soon as your form comes in.
 
 You can start from a sentence or from one of 1,000 templates. Claritia drafts your follow-up emails, and they wait for your approval.
 
 :::window agentic
-You ask for the email, then pick the version that sounds like you. This is Claritia with sample data.
 :::
 
 For your multi-step forms, here's what each plan gives you:
@@ -364,7 +353,7 @@ It has gaps too. Claritia is newer than the other tools here, so its Zapier and 
 
 ### 2. Typeform
 
-If you like the one-question-at-a-time style, you'll like [Typeform](https://www.typeform.com/). Marketing, product, HR and customer teams use it for forms, surveys and quizzes that feel more like a conversation than paperwork.
+[Typeform](https://www.typeform.com/) is a form builder that shows one question on each screen. Marketing, product, HR and customer teams use it for forms, surveys and quizzes that feel more like a conversation than paperwork.
 
 Some of what it offers you:
 
@@ -380,7 +369,7 @@ You get logic with branching on the free plan, which allows 10 responses a month
 
 ### 3. Fillout
 
-Are you hoping for a generous free plan, and forms that work with tools you already have? [Fillout](https://www.fillout.com/) is a good fit for you. You can describe your form for its AI to build, or use drag and drop.
+[Fillout](https://www.fillout.com/) is an online form builder with a generous free plan, and its forms work with tools you already have. You can describe your form for its AI to build, or use drag and drop.
 
 Beyond the basics, it covers:
 
@@ -396,7 +385,7 @@ Its free plan gives you multi-page forms, conditional logic, a way for people to
 
 ### 4. Tally
 
-If you'd rather type than drag, [Tally](https://tally.so/) will suit you. You write your form like a document and add blocks for contact details, file uploads, ratings, signatures and Stripe payments.
+[Tally](https://tally.so/) is a form builder for people who'd rather type than drag. You write your form like a document and add blocks for contact details, file uploads, ratings, signatures and Stripe payments.
 
 You'll find it goes further than it first looks:
 
@@ -412,7 +401,7 @@ You can make single-page or multi-page forms for free, with unlimited submission
 
 ### 5. Gravity Forms
 
-Does your site run on WordPress, and would you like your forms to live there too? Then [Gravity Forms](https://www.gravityforms.com/) is the one to look at. It's a plugin, and it handles anything from a short contact form to a long application.
+[Gravity Forms](https://www.gravityforms.com/) is a WordPress plugin for building forms, from a short contact form to a long application. It's the one to look at if your site runs on WordPress and you'd like your forms to live there too.
 
 The parts that matter for your multi-step forms are:
 

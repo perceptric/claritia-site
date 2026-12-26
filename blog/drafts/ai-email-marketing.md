@@ -151,8 +151,6 @@ Except for ActiveCampaign, those are month-to-month prices. If you're comparing 
 
 ![Claritia's notes page, listing how a brand sounds, who it writes for and its plans for spring](/assets/blog/ui/ui-ai-notes.webp)
 
-*The notes Claritia works from, which you can edit. The coffee brand is sample data.*
-
 **It can't send without you.** Before an email goes out, an owner sees the subject, the audience and the time, and has to approve it. That's your moment to run the 12 checks.
 
 You can also reach it from Claude or ChatGPT to write emails and look at how they did, though the sending itself stays in Claritia. And if a simple monthly newsletter from a chat tool is working for you, there's no need to change a thing.
@@ -165,8 +163,6 @@ Try it for a month and look at two things.
 - **Clicks.** Send your own version to half of a test group and the AI's to the other half. Do this a few times before you decide, since any single email can be a fluke.
 
 ![An A/B test in Claritia comparing the clicks on two subject lines](/assets/blog/ui/ui-email-ab-test.webp)
-
-*Two versions tested on part of a list, with the winner sent to everyone else. The numbers are sample data.*
 
 It's worth watching replies as well. If people stop writing back, the emails may have become correct and a bit bland, and that's a sign to put more of yourself in.
 

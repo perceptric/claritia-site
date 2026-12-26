@@ -46,8 +46,9 @@ series: beehiiv Lite | Mailchimp Standard
 25,000 people: 199 | 310
 50,000 people: 299 | 450
 100,000 people: 469 | 800
-note: Billed monthly. beehiiv takes about 15% off when you pay for the year.
 :::
+
+Billed monthly. beehiiv takes about 15% off when you pay for the year.
 
 Up to 10,000 people, Mailchimp's paid plan is a little cheaper. The lines cross soon after, and at 25,000 readers beehiiv saves you $111 a month.
 
@@ -114,8 +115,6 @@ Paul's rose season also needs Instagram photos, a Facebook post for the regulars
 [Claritia](/) plans that week from one request, such as "Tell customers the bare-root roses are in." You get the emails, posts, page and form as drafts with dates. Afterward you can see which piece brought people in, so next season's plan starts from something you know.
 
 ![Results for one campaign in Claritia, with sign-ups from each email and post](/assets/blog/ui/ui-campaigns-results.webp)
-
-*Sign-ups by piece for a spring menu launch. The restaurant is sample data.*
 
 At four emails a month, 2,400 customers fit in the $49 plan, and 25,000 people cost $119. You also keep adding contacts without the price moving.
 

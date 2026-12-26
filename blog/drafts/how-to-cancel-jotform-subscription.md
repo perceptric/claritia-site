@@ -125,8 +125,6 @@ Then you talk it into shape: "make the phone number required", or "put the dates
 
 ![A sign-up form in Claritia, built from a short request on the left](/assets/blog/ui/ui-forms-build.webp)
 
-*A form being built in Claritia. Northwind is a sample brand.*
-
 A few more openers you can borrow:
 
 - "A daycare trial day form, with a question about how the dog gets on with others."

@@ -100,8 +100,9 @@ unit: $
 5,000 contacts: 100
 15,000 contacts: 230
 40,000 contacts: 410
-note: Billed monthly, before any sale. Read on December 22, 2026.
 :::
+
+Billed monthly, before any sale. Read on December 22, 2026.
 
 The bill goes [from $60 to $230 a month](https://mailchimp.com/pricing/marketing/), and many of those leads may never have agreed to a newsletter. A better plan is to send across only people who gave permission and match a purpose, such as "open leads who asked for a quote this year". That might be 1,900 people, and the bill would be $100.
 
@@ -124,8 +125,6 @@ The bill goes [from $60 to $230 a month](https://mailchimp.com/pricing/marketing
 **Claritia.** [Two-way Salesforce sync](/integrations/salesforce) is part of the Scale plan, which is $399 a month or $319 billed yearly. Every five minutes it picks up new and changed leads, contacts and accounts. Changes you make go back, while the owner and lead status stay as Salesforce has them. Form answers and emails show on the person's record as completed tasks.
 
 ![A contact shown in a CRM and in Claritia, with Salesforce listed as in sync both ways](/assets/blog/ui/ui-email-crm-sync.webp)
-
-*Claritia's sync panel with sample people and companies. Salesforce appears in the list at the bottom.*
 
 To be fair about the money: Mailchimp Standard costs less than our Scale plan until you hold about 40,000 contacts. Scale includes 200,000 emails, unlimited contacts and 50 social accounts, so it suits a team that sends a lot and wants campaigns, posts and forms from one place. If you only need a newsletter tied to your CRM, keep Mailchimp.
 

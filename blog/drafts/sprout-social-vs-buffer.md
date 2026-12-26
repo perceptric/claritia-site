@@ -50,8 +50,9 @@ series: Buffer | Sprout Social
 3 people, 5 accounts: 50 | 597
 3 people, 8 accounts: 80 | 897
 5 people, 10 accounts: 100 | 1495
-note: Monthly, billed yearly. Buffer is Essentials for one person and Team after that. Sprout Social is Essentials for one, Standard for 5 profiles and Professional above that. Read on December 22, 2026.
 :::
+
+Monthly, billed yearly. Buffer is Essentials for one person and Team after that. Sprout Social is Essentials for one, Standard for 5 profiles and Professional above that. Read on December 22, 2026.
 
 When a fourth person joins the bookshop, Buffer's price stays where it is. Sprout's goes up by $199. When the shop opens a sixth account, Buffer adds $10, while Sprout moves all three seats to Professional and adds $300.
 
@@ -118,8 +119,6 @@ For a bookshop, the next useful thing may not be a bigger social tool at all. An
 With [Claritia](/), the events manager could type "author evening on the 14th, 40 seats" and get drafts of all of those together. They sit on one calendar, and the owner says yes to each before it goes live.
 
 ![A page for a tasting night, written from one sentence in Claritia, with a box to save a seat](/assets/blog/ui/ui-forms-landing-page.webp)
-
-*One sentence became this event page. The café is sample data.*
 
 For five social accounts and 10,000 emails a month, the price is $39 on yearly billing, and all three booksellers can log in. It would fall short for this shop in one way: TikTok and Threads aren't supported. Claritia covers Instagram, Facebook, X and LinkedIn, and its inbox is for comments. We've written up the differences on our [Buffer comparison page](/compare/buffer).
 

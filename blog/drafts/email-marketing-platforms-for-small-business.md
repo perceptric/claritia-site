@@ -57,8 +57,9 @@ EmailOctopus Pro: 11.50
 Claritia Growth: 10
 Shopify Messaging: 10
 Flodesk Email: 0
-note: Month-to-month prices read on December 22, 2026. Claritia and Shopify Messaging are worked out at four emails a month to each person.
 :::
+
+Month-to-month prices read on December 22, 2026. Claritia and Shopify Messaging are worked out at four emails a month to each person.
 
 A small jump doesn't make a tool cheap, of course. Zoho goes up by more than Claritia does, and it still costs about half as much at the end. Use the chart to see how fast a bill climbs, and the table to see where it lands.
 
@@ -82,8 +83,6 @@ Our kayak rental has four people, and none of them is a marketer. In April they 
 You'd type something like "We open May 1, and school groups get a guide for free." It plans the pieces, drafts them in your tone and lays them out on a calendar. You read each one, fix what sounds off and give the yes. Nothing leaves without it.
 
 ![Claritia's draft of a coffee brand's holiday email, made from a one-line request](/assets/blog/ui/ui-email-write.webp)
-
-*The request is on the left and the designed email is on the right. Northwind Coffee is sample data.*
 
 **Now and later:** $49 at 2,500 people and $59 at 5,000, at four emails a month. Paying for a year takes 20% off the plan.
 

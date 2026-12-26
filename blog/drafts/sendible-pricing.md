@@ -53,8 +53,9 @@ unit: $
 15 clients on Elite: 19.93
 16 clients on Enterprise: 46.88
 50 clients on Enterprise: 15
-note: Billed monthly, one workspace per client. Worked out from Sendible's prices on December 22, 2026.
 :::
+
+Billed monthly, one workspace per client. Worked out from Sendible's prices on December 22, 2026.
 
 The fourth, eighth and sixteenth clients are the expensive ones. Winning a fourth client adds $100 to your monthly bill, while the fifth, sixth and seventh add nothing at all.
 
@@ -153,8 +154,6 @@ Each client has a plan of their own with us, so six clients with up to five acco
 The way you work changes too. You type what a client is launching, and Claritia drafts the emails, posts and form in that client's voice. A person with the right to approve says yes before any of it goes out.
 
 ![Two versions of a holiday email written by Claritia in a coffee company's own colors](/assets/blog/ui/ui-email-write.webp)
-
-*Claritia writes in the brand it's working for. This coffee company is sample data.*
 
 Two things to check before you switch. Claritia only publishes to LinkedIn, Instagram, X and Facebook, so a client on TikTok or Google Business would still need another tool. And because we charge for each client's workspace, your bill grows with every client you win. If your list is long, write to hello@tryclaritia.com before you sign up. There's more on our page [for agencies](/solutions/agencies).
 

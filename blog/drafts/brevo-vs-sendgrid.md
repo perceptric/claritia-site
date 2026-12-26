@@ -49,8 +49,9 @@ series: Brevo | SendGrid | Claritia
 Wine bar, no automation: 9 | 34.95 | 49
 Wine bar, with automation: 18 | 79.95 | 49
 Events platform, 150,000 emails: 499 | 94.95 | 159
-note: Read on December 22, 2026. SendGrid adds an Email API plan to a Marketing Campaigns plan. The events platform keeps 10,000 newsletter contacts. Claritia is Growth plus extra emails.
 :::
+
+Read on December 22, 2026. SendGrid adds an Email API plan to a Marketing Campaigns plan. The events platform keeps 10,000 newsletter contacts. Claritia is Growth plus extra emails.
 
 For the wine bar, Brevo wins easily, with one thing to confirm. Its smallest plan lists "500 contacts" as included and doesn't explain what happens with 2,000, so ask first. For the events platform, SendGrid wins. Its $34.95 plan covers the tickets, and a $60 plan covers 10,000 contacts and 50,000 newsletters.
 
@@ -110,8 +111,6 @@ Claritia works the way Brevo does, with [one pot of emails](/pricing) for receip
 A tasting night at the wine bar needs more than a newsletter. It needs a sign-up form, an Instagram post or two and a reminder. You tell Claritia about the night, and it plans and writes those pieces for you to check. The ticket email goes out through the API, with the same logo and colors.
 
 ![A tasting night campaign in Claritia, from the sign-up form to the last reminder](/assets/blog/ui/ui-campaigns-calendar.webp)
-
-*A five-day plan for a restaurant's new menu. Sample data.*
 
 Everyone on staff can have a login at no extra cost. And there's no cliff at higher volumes: 150,000 emails is $159 a month.
 

@@ -207,8 +207,6 @@ Claritia is most useful for the clams part of this page. Rui types Filipa's sent
 
 ![A week in Claritia for a spring menu, with a tasting sign-up, three emails and posts for four networks](/assets/blog/ui/ui-campaigns-calendar.webp)
 
-*One menu launch, spread over five days. The restaurant is sample data.*
-
 It doesn't take table bookings, so your buttons should point to the booking page or phone number you use now.
 
 ## Common restaurant email marketing mistakes

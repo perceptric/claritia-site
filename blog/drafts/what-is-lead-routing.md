@@ -44,8 +44,6 @@ A good router also keeps a record of each choice. When a rep asks "why did I get
 
 ![Claritia routing log for one lead: country is Germany, rule 2 picked Lena Koch, with her open time and meetings this week](/assets/blog/ui/ui-routing-why-lena-got-this-lead.webp)
 
-*Claritia's log shows which rule matched a lead and why Lena got the meeting.*
-
 ## Types of lead routing
 
 ### 1. Round robin
@@ -69,8 +67,6 @@ Account matching, also called lead-to-account matching, links a new lead to a co
 Many teams also route on the answers in the form. A lead who picks "Enterprise" sees the enterprise demo. A lead with a small budget gets a guide by email instead of a sales call. This is often the first rule in the chain, before round robin picks the person.
 
 ![Claritia routing rules by team size, country and budget, with a round robin fallback and every lead added to HubSpot](/assets/blog/ui/ui-routing-routing.webp)
-
-*Claritia's routing rules send each lead to a meeting or a rep based on its answers.*
 
 ## Examples of lead routing
 
@@ -136,8 +132,6 @@ It routes from the form itself. Rules read each answer and book the right meetin
 Every booking keeps a note of which rule matched and why that person was picked. On Business, a lead who's already in HubSpot or Salesforce books with their owner first. Routing by answer starts on Pro at $39 a seat a month ($31 billed yearly). See how [Claritia routing](/products/routing) works.
 
 ![Claritia owner first routing: a lead owned by Maya in HubSpot books with Maya, and the sales team takes turns if she is away](/assets/blog/ui/ui-routing-owner-first.webp)
-
-*With owner first, a lead Maya owns in HubSpot books with Maya, and the team takes turns when she's away.*
 
 ### 2. LeanData
 

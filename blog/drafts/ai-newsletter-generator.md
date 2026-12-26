@@ -109,8 +109,6 @@ Suppose Rowan Street only had the sticky note. In [Claritia](/), you could type 
 
 ![Notes Claritia keeps for a coffee brand on how it sounds, who it writes for and what's coming up](/assets/blog/ui/ui-ai-notes.webp)
 
-*You can edit any note, and the next draft follows it. This coffee brand is sample data.*
-
 The same story can become a post for Facebook, Instagram, LinkedIn or X on the same day. That's handy when the newsletter goes to 1,000 people and the rest of the town isn't on your list yet. An owner approves each piece before it leaves.
 
 **Best when** the newsletter is one part of your marketing.

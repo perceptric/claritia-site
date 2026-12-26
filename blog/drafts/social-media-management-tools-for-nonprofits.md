@@ -33,8 +33,9 @@ Social Champ Growth: 36
 Claritia: 49
 Loomly Beyond, half price: 166
 Hootsuite Standard, nonprofit price: 351
-note: Read on December 22, 2026. Hootsuite is $39 a person, billed yearly. The rest are billed monthly. Loomly's smaller plan stops at 3 people.
 :::
+
+Read on December 22, 2026. Hootsuite is $39 a person, billed yearly. The rest are billed monthly. Loomly's smaller plan stops at 3 people.
 
 None of these companies is being unfair. Hootsuite and Loomly are built around small teams of trained staff, and a single coordinator can get a very good price from either. It's the eight kind volunteers who change the sum.
 
@@ -67,8 +68,6 @@ Second Porch's spring adoption day needs more than a post. There's a form for fa
 Every volunteer can have a login on every plan. Drafts wait until Dana, as the owner, approves them, so a new helper can't publish a sad story about a dog who's already been adopted.
 
 ![Claritia asking for approval before an email is sent](/assets/blog/ui/ui-ai-approval.webp)
-
-*Nothing is sent or published until the owner agrees. The brand is sample data.*
 
 **Price:** $49 a month, which falls to $39 with yearly billing. You get five accounts, 10,000 emails and 2,000 form answers.
 

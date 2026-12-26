@@ -80,8 +80,6 @@ A client fills in your form and books a time inside it, so you get their details
 
 ![What Claritia sends after a booking: a confirmation, then reminders a day and an hour before](/assets/blog/ui/ui-meetings-after-booking.webp)
 
-*After a booking, Claritia sends the confirmation and invite, then a reminder a day before and an hour before.*
-
 ### Pros
 
 - **Pay only for bookable teammates:** Anyone who just builds forms or reads answers is free.
@@ -354,8 +352,6 @@ Email reminders cover most bookings. Text reminders help with walk-in style busi
 Connect every calendar your team uses, so the tool hides times that are already taken. Claritia adds buffers and daily caps on the free plan to keep each day manageable.
 
 ![Claritia availability settings with Google Calendar connected, working hours, buffer and notice](/assets/blog/ui/ui-meetings-availability.webp)
-
-*In Claritia you connect your calendar and set working hours, a buffer and notice.*
 
 ## Get started with Claritia
 

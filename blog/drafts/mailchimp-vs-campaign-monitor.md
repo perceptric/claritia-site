@@ -73,8 +73,9 @@ series: Mailchimp Standard | Campaign Monitor Essentials
 15,000 contacts: 230 | 268
 25,000 contacts: 310 | 429
 50,000 contacts: 450 | 644
-note: Full monthly prices. Campaign Monitor takes 10% off when you pay for a year.
 :::
+
+Full monthly prices. Campaign Monitor takes 10% off when you pay for a year.
 
 Mailchimp wins every row. The gap is $11 for a tiny list and $119 for one with 25,000 people. Even with the yearly discount, Campaign Monitor would be $386 there.
 
@@ -129,8 +130,6 @@ At that museum, the newsletter is one piece of each exhibition. There's also a m
 [Claritia](/) puts those pieces on one calendar with a name beside each task. It learns how you sound from your website and keeps notes you can edit, so a curator's draft and a shop manager's draft read as if they came from the same place.
 
 ![Notes in Claritia about a brand's voice, its readers and its plans for spring](/assets/blog/ui/ui-ai-notes.webp)
-
-*What Claritia remembers about a brand. Anyone on the team can correct it. This one is sample data.*
 
 There's no limit on teammates. For 8,000 people at four emails a month, the price is $79. Every send waits for an owner's approval, which the director will like.
 

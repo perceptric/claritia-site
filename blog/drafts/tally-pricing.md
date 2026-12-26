@@ -99,8 +99,9 @@ series: Tally Pro and MailerLite | Claritia
 1,000 people: 48 | 49
 5,000 people: 78 | 59
 10,000 people: 118 | 79
-note: Tally Pro is $29. MailerLite Comfort is $19, $49 and $89. Claritia is Growth with extra email packs, and includes 2,000 form answers a month. Read on December 22, 2026.
 :::
+
+Tally Pro is $29. MailerLite Comfort is $19, $49 and $89. Claritia is Growth with extra email packs, and includes 2,000 form answers a month. Read on December 22, 2026.
 
 At 1,000 people it's a tie. The pair costs $19 more at 5,000 and $39 more at 10,000. If you're happy on Tally Free, take $29 off the first bar each time. Then the pair is far cheaper at 1,000 people, $10 cheaper at 5,000 and $10 dearer at 10,000.
 
@@ -127,8 +128,6 @@ Setting it up takes three steps:
 From there you might thank a cake customer straight away, ask for a photo of the party a week later, and add them to the list that hears about your seasonal menu.
 
 ![A workflow of three emails with a two-day wait, starting with a new customer](/assets/blog/ui/ui-email-workflow.webp)
-
-*A short series in Claritia. This one starts from a Shopify customer, and a form answer can start one too. The brand is sample data.*
 
 It isn't for everyone. There's no free plan after the 30-day trial, and one confirmation email per form is something Tally Pro handles by itself for less.
 

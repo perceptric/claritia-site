@@ -43,7 +43,6 @@ On Monday, an office manager called Renee finds you on Google, because her X-ray
 
 :::photo woman-big-screen
 note: bell | X-ray software freezing | Renee, 3 minutes ago
-When work has stopped, even ten minutes without a reply feels long. (The card is a sample.)
 :::
 
 Renee wants a reply today. The person you emailed was busy with something else when you arrived, so you'll want to treat the two differently.
@@ -83,7 +82,6 @@ Work email | renee@example.com
 What's giving you trouble? | *Imaging software* / Internet / Printers / Something else
 How bad is it? | *Patients are waiting* / Annoying, but we'll cope
 button: Get help today
-note: Four questions, and you know who needs you first (a sample).
 :::
 
 It's easy to slip on that second part, especially if you're under someone's desk with a cable in your hand. While Renee waits, she's probably wondering:
@@ -159,7 +157,6 @@ from: You, at your IT company
 subject: Two offices, one patient schedule
 Hi Dr. Osei, I saw you're opening a second office in March. Congratulations.
 Both front desks will need to see the same patient schedule from day one. Is someone already setting that up for you?
-note: A sample outbound email. It has a reason, a date and one question that's easy to answer.
 :::
 
 You'll notice it doesn't ask for a meeting yet. That can wait until you've had a reply.
@@ -241,7 +238,6 @@ You could put the next step in your first reply, such as a few times to choose f
 Renee: Hi, our X-ray software froze again and we've got patients at 2.
 You: Hi Renee, that sounds stressful. I can look at it with you at noon or at 12:30. Which is better?
 Renee: Noon, please. Thank you.
-note: A sample chat. Renee was ready to talk, so you skipped the sales pitch.
 :::
 
 If you'd sent her "5 tips for choosing an IT partner" instead, she'd have been on the phone to someone else by lunch.
@@ -264,7 +260,6 @@ You'll get a clearer picture if you count these apart for each kind:
 - Customers won
 
 :::figure measure
-When you count each kind on its own, you can see which one's growing and which one needs your help.
 :::
 
 ### 4. Losing track of where each lead came from
@@ -285,7 +280,7 @@ You can start with a shared spreadsheet and your normal inbox. You'll feel the n
 
 ### 1. Claritia
 
-[Claritia](/) is ours, and it only covers the inbound side. You'd pick it if you want your inbound leads to get an answer even when none of you is at a desk. You get one place for forms, email, social posts and campaigns.
+[Claritia](/) is an agentic marketing platform, and it only covers the inbound side. It's ours, and it keeps your forms, email, social posts and campaigns together. You'd pick it if you want your inbound leads to get an answer even when none of you is at a desk.
 
 For your inbound leads, it can:
 
@@ -294,14 +289,13 @@ For your inbound leads, it can:
 - **Send leads to your CRM:** HubSpot, Pipedrive, Attio and others, from Growth.
 
 :::window sync
-Change a detail on one side and the other side follows. HubSpot starts on Growth, Salesforce on Scale. This is Claritia with sample data.
 :::
 
 It has no built-in meeting booking, so you'd link to your scheduling tool from the thank-you screen or the first email.
 
 ### 2. lemlist
 
-If reaching out first is your main plan, [lemlist](https://www.lemlist.com/) was made for you. It's a sales outreach platform, so it covers the outbound side, and you can work several channels from one place.
+[lemlist](https://www.lemlist.com/) is a sales outreach platform, so it covers the outbound side. It was made for you if reaching out first is your main plan, and you can work several channels from one place.
 
 [![lemlist homepage](/assets/blog/tools/lemlist.webp)](https://www.lemlist.com/)
 
@@ -317,7 +311,7 @@ If you want LinkedIn steps and calls in the same sequence as your email, you'll 
 
 ### 3. HubSpot Sales Hub
 
-Would you rather see your inbound and outbound leads in the same CRM? [HubSpot Sales Hub](https://www.hubspot.com/products/sales) does that. It's HubSpot's sales software, and your reps can find prospects, work deals and forecast revenue in one workspace.
+[HubSpot Sales Hub](https://www.hubspot.com/products/sales) is HubSpot's sales software. It's for you if you'd rather see your inbound and outbound leads in the same CRM, and your reps can find prospects, work deals and forecast revenue in one workspace.
 
 [![HubSpot Sales Hub homepage](/assets/blog/tools/hubspot-sales-hub.webp)](https://www.hubspot.com/products/sales)
 
@@ -331,7 +325,7 @@ HubSpot's CRM costs you nothing for up to 2 users. Your reps can enroll contacts
 
 ### 4. Close
 
-Some teams still win most of their deals on the phone, and if that's you, [Close](https://www.close.com/) will feel like home. It's a sales CRM for small and growing businesses, where you can call, email and text your leads without switching between tools.
+[Close](https://www.close.com/) is a sales CRM for small and growing businesses, where you can call, email and text your leads without switching between tools. If you still win most of your deals on the phone, it will feel like home.
 
 [![Close homepage](/assets/blog/tools/close.webp)](https://www.close.com/)
 

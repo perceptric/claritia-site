@@ -68,8 +68,9 @@ Paperform Pro: 49
 Cognito Forms Team: 49
 Typeform Business: 91
 SurveyMonkey Team Premier: 368
-note: SurveyMonkey is $92 for each person. Monthly answers included: Claritia 2,000, Fillout 5,000, Cognito Forms and Typeform 10,000 each, Tally and Paperform under fair use. Read on December 22, 2026.
 :::
+
+SurveyMonkey is $92 for each person. Monthly answers included: Claritia 2,000, Fillout 5,000, Cognito Forms and Typeform 10,000 each, Tally and Paperform under fair use. Read on December 22, 2026.
 
 Tally is the least expensive way to get there. Claritia's price also covers email campaigns and social posts, which is only a saving if you'd use them.
 
@@ -84,8 +85,6 @@ With many forms, an answer arrives and waits until someone notices it. In [Clari
 It also gets along with the Microsoft tools your office lives in. New answers can arrive as rows in [Excel Online](/integrations/excel-online) and as posts in a [Teams channel](/integrations/microsoft-teams), and they can go to any of 12 CRMs, the tools that keep track of customers and deals. Salesforce is on the Scale plan. The others start on Growth.
 
 ![A form connected to a CRM, a chat channel and a spreadsheet, with a note that a new person has filled it in](/assets/blog/ui/ui-forms-integrations.webp)
-
-*Each new answer lands in the tools you've switched on. The person and brand are sample data.*
 
 - **Branding:** Claritia reads your website and picks up its colors and fonts. The Claritia badge goes away on Growth.
 - **Price:** $49 a month, or $39 billed yearly, with as many teammates as you like. The trial lasts 30 days.

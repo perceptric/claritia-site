@@ -46,8 +46,9 @@ series: Year one | Year two
 HubSpot Professional: 12600 | 9600
 Sprout Social Professional: 10764 | 10764
 Sprout Social Standard, 5 profiles: 7164 | 7164
-note: Billed yearly, before tax. HubSpot includes its required $3,000 onboarding in year one and up to 2,000 marketing contacts. Read on December 22, 2026.
 :::
+
+Billed yearly, before tax. HubSpot includes its required $3,000 onboarding in year one and up to 2,000 marketing contacts. Read on December 22, 2026.
 
 - **HubSpot Professional:** $9,600 a year, plus $3,000 at the start. Two years come to $22,200.
 - **Sprout Professional:** three seats at $299 are $897 a month, or $10,764 a year. Two years come to $21,528.
@@ -129,8 +130,6 @@ Both of these are big purchases for three people. If you're moving because posts
 [Claritia](/) plans them as one campaign. For a new guide to restaurant payroll, it would write the posts, build the download form and draft the follow-up emails, then wait for your approval. New leads can go straight to HubSpot, because the two [stay in sync](/integrations/hubspot), so your sales side always has the latest list.
 
 ![A download form in Claritia that adds each new lead to HubSpot and posts a note in Slack](/assets/blog/ui/ui-app-forms.webp)
-
-*The switches on the right decide what happens after someone fills in the form. The company is sample data.*
 
 That's $39 a month billed yearly, or $936 over two years, with five social accounts and your whole team included. It won't replace a support desk. There's no private message inbox, review tool or listening, and posts go to LinkedIn, Instagram, X and Facebook, with YouTube and TikTok left out. Our [HubSpot comparison](/compare/hubspot) covers what you'd still want a bigger tool for.
 

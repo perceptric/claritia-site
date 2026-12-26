@@ -51,8 +51,9 @@ series: MailerLite Comfort | Mailchimp Essentials | Mailchimp Standard
 5,000: 49 | 75 | 100
 10,000: 89 | 110 | 135
 25,000: 179 | 270 | 310
-note: Billed month to month, before any sale. Paying MailerLite for the year takes off another 10%.
 :::
+
+Billed month to month, before any sale. Paying MailerLite for the year takes off another 10%.
 
 At 500 people the difference is pocket money. At 5,000 it's $51 a month against Standard, which adds up to $612 a year. That could pay for a photographer or a run of printed flyers.
 
@@ -189,8 +190,6 @@ For many small teams, the newsletter is the easy bit. The harder part is that th
 Each piece has a date and an owner, and nothing leaves until you've said yes.
 
 ![A task list in Claritia for one campaign, with finished pieces and a teammate on each open task](/assets/blog/ui/ui-campaigns-team.webp)
-
-*Claritia drafts the email and posts, and people pick up the rest. The brand is sample data.*
 
 There's no charge for teammates or contacts. You pay for emails: a list of 5,000 costs $59 a month at four emails a month, and 10,000 costs $79.
 

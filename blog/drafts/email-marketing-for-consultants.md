@@ -327,8 +327,6 @@ You can ask [Claritia](/solutions/consulting) for the whole thing in a line: "Ma
 
 ![A report follow-up in Claritia, with waits and a different second email for people who didn't open the first](/assets/blog/ui/ui-app-email.webp)
 
-*A similar follow-up for a report, planned in the chat. The people and the report are sample data.*
-
 It can also turn the check into a run of [LinkedIn posts](/platform/social), one question at a time, which is a natural way to get the page seen.
 
 After a 30-day trial it's $49 a month on Growth. Before you choose, it's worth knowing where the edges are:

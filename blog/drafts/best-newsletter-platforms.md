@@ -51,8 +51,6 @@ It can write two versions of an issue as well, try them on part of your list and
 
 ![Two versions of a newsletter in Claritia, and the better one going to the remaining readers](/assets/blog/ui/ui-email-ab-test.webp)
 
-*A subject line test on a fifth of the list. The coffee brand and its numbers are sample data.*
-
 **Think twice if** the email is all you'll ever send. It's the dearest tool in the table, and you'll need to pay once the 30-day trial ends. We make it, so we'd rather say that ourselves. The price assumes four emails a month to 2,500 people, which uses all 10,000 in the plan.
 
 ### 2. MailerLite
@@ -135,8 +133,9 @@ series: Substack | beehiiv Lite | Ghost Publisher
 50 paying readers: 35 | 59 | 29
 100 paying readers: 70 | 59 | 29
 200 paying readers: 140 | 59 | 29
-note: For up to 1,000 subscribers in total. Substack is 10% of subscription income. beehiiv is billed monthly, Ghost yearly. Card fees are extra. Read on December 22, 2026.
 :::
+
+For up to 1,000 subscribers in total. Substack is 10% of subscription income. beehiiv is billed monthly, Ghost yearly. Card fees are extra. Read on December 22, 2026.
 
 The lines cross sooner than most people expect. Ghost becomes cheaper than Substack at 42 paying readers, and beehiiv Lite does at 85. Until you're near those numbers, Substack's "pay when you're paid" is a kind way to begin.
 

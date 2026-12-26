@@ -125,14 +125,13 @@ Typeform Basic: 28
 Jotform Bronze: 34
 Claritia: 39
 Paperform Pro: 49
-note: These buy you different things. Claritia's price is the Growth plan, with 10,000 emails a month in it.
 :::
 
-A short row can hide a lot, so the reviews below go into what each one would be like for you.
+A short row can hide a lot. (Ours comes with 10,000 emails a month, for one.) So the reviews below go into what each one would be like for you.
 
 ## 1. Claritia
 
-You might not need this one at all if a form is the whole job. [Claritia](/) is for you if you'd like AI to handle the reply as well. It covers forms, email, social posts and campaigns, and an answer on your form can start a follow-up email.
+[Claritia](/) is an agentic marketing platform, which means AI helps you with your forms, email, social posts and campaigns in one place. It's for you if you'd like AI to handle the reply as well as the form. If a form is the whole job, you might not need it.
 
 You have three ways to begin. You can:
 
@@ -141,7 +140,6 @@ You have three ways to begin. You can:
 - Pick one of 1,000 templates and change it
 
 :::window form
-You say what your form is for and watch it come together, then ask for a change in the same box. This is Claritia with sample data.
 :::
 
 From there, you ask for changes in the same plain words. Claritia also drafts your follow-up emails in your brand's voice, and none of them go out until you approve them. On Growth and above, each answer can go to your CRM too.
@@ -154,7 +152,6 @@ subject: Thanks, Nora. Here's what happens next
 Hi Nora, we've got your request: 4 rooms, every two weeks, and a cat who may supervise.
 You'll have a price from us by tomorrow at noon. If you like it, we can start the week of the 9th.
 button: Ask us something first
-note: A sample of the email your next customer could get while you're still holding the mop.
 :::
 
 Nora knows where she stands, and you didn't have to stop work to tell her.
@@ -198,7 +195,7 @@ If you need more emails on a paid plan, packs start at $10 a month for 10,000 mo
 
 ## 2. Typeform
 
-Have you ever opened 200 long answers and closed the tab again? [Typeform](https://www.typeform.com/) is the strongest choice here if you want AI to help you read what people wrote. It works on both ends: building your form, then finding patterns in the replies.
+[Typeform](https://www.typeform.com/) is an online form builder that uses AI on both ends: to build your form, and to find patterns in the replies. It's the strongest choice here if you've ever opened 200 long answers and closed the tab again.
 
 Your form asks one thing at a time and changes with each answer, a bit like a chat. People can reply to you with video or audio as well as text.
 
@@ -216,7 +213,6 @@ Your form: What can we help you with?
 Nora: I need a big clean
 Your form: What makes it a big one? A move, a party, or a while since the last time?
 Nora: We're moving out on Friday
-note: A sample of how a follow-up question can work. You'd read one clear answer the next morning.
 :::
 
 You find out what "big" means without having to email back and ask.
@@ -252,7 +248,7 @@ Your answers can go to HubSpot, Google Sheets and Notion, and your form can take
 
 ## 3. Jotform
 
-If you'd rather talk than type, [Jotform](https://www.jotform.com/) will let you. You can say what you want out loud, and the draft appears. Then you keep chatting: "add a phone field", "make it green".
+[Jotform](https://www.jotform.com/) is a long-running form builder with an AI you can talk to. You say what you want out loud, and the draft appears. Then you keep chatting: "add a phone field", "make it green".
 
 It's a good pick if you want free AI inside a form builder that's been around for a long time. Jotform says its AI Form Generator costs nothing to use, and your plan sets your form limits.
 
@@ -294,7 +290,7 @@ It's made for schools, nonprofits and public agencies as well as businesses. The
 
 ## 4. Fillout
 
-[Fillout](https://www.fillout.com/) is a quick route if your forms already exist as PDFs. You upload one, and its AI builder, powered by Zite, turns it into an online form. A plain description works too.
+[Fillout](https://www.fillout.com/) is an online form builder with an AI that can start from a PDF. You upload one, and the AI builder, powered by Zite, turns it into an online form. A plain description works too, so it's a quick route if you have old forms lying around.
 
 You can ask for changes in your own words, or switch to a design mode and make them by hand. Nothing goes live until you publish, so you're free to poke around and break things.
 
@@ -338,7 +334,7 @@ If you keep your data in other apps, you'll like the native integrations as well
 
 ## 5. Tally
 
-If you've ever asked an AI to fix one line and got a different page back, you'll see the point of [Tally](https://tally.so/). It's the one for you if you like to choose your own words and only want AI for small jobs.
+[Tally](https://tally.so/) is a form builder that works like a document, with AI for the small jobs. It's the one for you if you like to choose your own words, or if you've ever asked an AI to fix one line and got a different page back.
 
 You can write the form yourself, the way you'd write a document, and call the AI in when you need it.
 
@@ -382,7 +378,7 @@ If you pay yearly, two of your twelve months are free.
 
 ## 6. Paperform
 
-If formulas make you want to close the laptop, you might want to meet [Paperform](https://paperform.co/). It suits you if you sell through a form and would like some help with the math. AI form creation comes on every plan, the free one included, and so does AI workflow building.
+[Paperform](https://paperform.co/) is a form builder for small businesses that sell through their forms. It suits you if formulas make you want to close the laptop, because its AI can help with the math. AI form creation comes on every plan, the free one included, and so does AI workflow building.
 
 You'll find the more unusual helpers from Pro. The calculations assistant writes price formulas with you, and AI report insights help you read the results.
 
@@ -396,7 +392,6 @@ How often? | Once / *Every two weeks* / Every week
 Any pets? | No / *Yes, one*
 Your rough price | $145 a visit
 button: Send me the full quote
-note: A sample with made-up rates: 5 rooms at $25 each, plus $20 for the cat hair.
 :::
 
 Outside the AI, you get an editor that works like a document. With the same form, you can:
@@ -436,11 +431,10 @@ That's a lot of tool for one price, and a bit much if all you need is a contact 
 
 ## 7. Zoho Forms
 
-You know the drawer. It's the one with the clipboards, the carbon copies and that form from 2011. [Zoho Forms](https://www.zoho.com/forms/) helps you most when you have a stack of paper to get rid of, because its AI can read what you already have.
+[Zoho Forms](https://www.zoho.com/forms/) is the form builder in Zoho's family of business apps. It helps you most when you have a stack of paper to get rid of, because its AI can read what you already have. (You know the drawer. It's the one with that form from 2011.)
 
 :::photo full-notebook
 note: form | Now it's an online form | Built from a photo of the page
-You don't have to type it all out again. A photo of your page can be the first draft.
 :::
 
 Its assistant goes by the name Zia. Between Zia and the scanning tools, you can start from:
@@ -481,12 +475,11 @@ Your forms can handle payments, subforms and reviews with several approval steps
 
 ## 8. Google Forms
 
-You may already be paying for this one without knowing it. [Google Forms](https://www.google.com/forms/about/) is often enough for a quick internal form, if your company has an eligible Google plan.
+[Google Forms](https://www.google.com/forms/about/) is Google's tool for simple forms, surveys and quizzes. It's often enough for a quick internal form, and if your company has an eligible Google plan, you may already be paying for its AI without knowing it.
 
 Its AI tool is called "Help me create a form", and it's powered by Gemini. You describe your form or quiz, and it can pull details from your Docs, Sheets, Slides and PDFs.
 
 :::figure learn
-It reads the file you point it to, so your draft starts with the words you already use.
 :::
 
 If you keep your cleaning company's service list in a Doc, for example, the draft can use the real names of your services.
@@ -583,7 +576,6 @@ If you have ten minutes with a cup of coffee, here's a good first try:
 If you'd like the reply taken care of too, Claritia can write your form and your follow-up email in the same place. Your trial's 100 credits are enough for several forms with room for changes.
 
 :::window agentic
-You ask for the email in plain words too, then pick the version that sounds most like you. This is Claritia with sample data.
 :::
 
 Whatever it writes, it waits for your yes before it goes to anyone.

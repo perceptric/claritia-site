@@ -66,8 +66,9 @@ unit: $
 series: Marblism | Sintra
 Paying monthly: 44 | 97
 Paying yearly: 24 | 52
-note: Full prices, before any discount, read on December 22, 2026.
 :::
+
+Full prices, before any discount, read on December 22, 2026.
 
 There's an honest wrinkle here. On the day we looked, Sintra's sale took its yearly plan down to $15.60 a month, which is below Marblism. If that kind of offer is still up when you visit, ask Sintra in writing what you'll pay in year two. The page doesn't say.
 
@@ -131,8 +132,6 @@ A set of seven or twelve roles is a lot to learn when only one or two of them do
 [Claritia AI](/platform/ai) works on one campaign at a time. The caterer types "Fill our June weekends," and it plans the emails to her 1,500 people, the posts and a form where someone can ask for a quote. When a form comes in, a follow-up email can go out by itself, because she approved that series beforehand.
 
 ![A follow-up path in Claritia that starts when someone asks for a quote](/assets/blog/ui/ui-forms-follow-up.webp)
-
-*What happens after someone asks for a quote, drawn as a path. Shown with sample data.*
 
 Here's how it differs from both. It's $49 a month for 10,000 emails and unlimited teammates. It won't answer the phone, find leads, build a full website or write articles, and its posts reach LinkedIn, Instagram, X and Facebook only. So a plumber should pick Marblism, and we'd tell him so.
 

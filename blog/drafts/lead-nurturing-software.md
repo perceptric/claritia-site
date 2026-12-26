@@ -70,8 +70,6 @@ We read all seven pages on December 22, 2026. Where we haven't written "yearly,"
 
 ![A quote form in Claritia where large teams start a Slack message to sales and everyone else gets a set of emails](/assets/blog/ui/ui-forms-follow-up.webp)
 
-*One answer splits the leads in two. The names here are sample data, and Slack messages start on the Growth plan.*
-
 **Good for:** small teams with a clear question to ask, who'd also like posts and landing pages to bring the leads in.
 
 **What to know first:** there's no score, no record of which pages a visitor looked at, and no CRM. Emails that follow a form come from your own domain only on Pro, which is $149 a month. That's a real jump from $49, so check during the trial whether you need it.

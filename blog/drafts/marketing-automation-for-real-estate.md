@@ -50,8 +50,6 @@ Only one line in that email needs real care, and it's the promise. "Omar will ca
 
 ![A Claritia workflow that starts with a form, splits on one answer and sends an alert to Slack or an email to the visitor](/assets/blog/ui/ui-forms-follow-up.webp)
 
-*A form with a fork in it. This sample sorts by team size, and yours might sort by "buying" or "selling." Sample data.*
-
 ## How to automate follow-up for each real estate lead source
 
 ### 1. Listing sites

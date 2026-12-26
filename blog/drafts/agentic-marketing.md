@@ -48,7 +48,6 @@ A writing tool would give them a paragraph about the menu. An agent would come b
 It drafts each one, puts them on a calendar and waits for the couple to look them over.
 
 :::figure plan
-One goal turns into a set of dated pieces, each waiting for a person to approve it.
 :::
 
 ## Agentic marketing vs other AI marketing
@@ -85,8 +84,6 @@ You may only need two or three of these, so it's worth knowing which before you 
 
 ![A campaign calendar in Claritia with emails, posts and a form across one week](/assets/blog/ui/ui-campaigns-calendar.webp)
 
-*A launch planned on one calendar in Claritia, shown with sample data.*
-
 ## Marketing tasks to keep for yourself
 
 Keep anything that depends on judgment, on facts only you know, or on how a person might feel. Agents are quick, and they can also be wrong with great confidence.
@@ -103,8 +100,6 @@ These four jobs are the ones to hold on to:
 That last one is the habit that keeps you safe. In Claritia, sending, scheduling and publishing all show a card with what's going out, to whom and when, and an owner has to approve it.
 
 ![Claritia showing the subject, audience and send time of an email before asking for approval](/assets/blog/ui/ui-ai-approval.webp)
-
-*Claritia shows who gets the email and when, then waits. The brand is sample data.*
 
 When you're the one approving, it helps to read in this order: who gets it, when it goes, the facts, and then the wording. A clumsy sentence is a small problem. A good email sent to the wrong list is a much bigger one.
 

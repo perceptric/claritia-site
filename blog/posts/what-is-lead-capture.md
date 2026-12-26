@@ -66,7 +66,6 @@ Email | dana@example.com
 What are you planning? | *Full kitchen* / Only cabinets / Not sure yet
 When would you like it done? | This winter / *By spring*
 button: Get my quote
-note: Here's the form Dana fills in on your remodeling site (a sample).
 :::
 
 It helps to see your form through their eyes for a second. You've filled in plenty of these yourself, so this will sound familiar. Before typing a thing, you wonder:
@@ -150,8 +149,6 @@ If you'd rather not start from a blank page, you can open a [demo request templa
 
 [![The first page of questions in Claritia's SaaS demo request template](/assets/blog/ui/tpl-saas-demo-request.webp)](/templates/saas-demo-request)
 
-*The first page of questions in Claritia's SaaS demo request template.*
-
 ## Lead capture best practices
 
 Why does one form bring you good leads while another sits there empty? It usually comes down to these six things, and you can work through them one at a time.
@@ -192,7 +189,6 @@ You can only answer that if your form was paying attention. A few hidden fields 
 Your visitors never see these fields, so your form doesn't feel any longer to them.
 
 :::window results
-When every lead keeps its source, you can see which email or post brought it in. This is Claritia with sample data.
 :::
 
 ### 3. Reply while the lead is still thinking about it
@@ -213,7 +209,6 @@ subject: Your kitchen quote, and when you'll have it
 Hi Dana, thanks for telling us about your kitchen. A full remodel by spring sounds very doable.
 You'll have a first estimate from us by Thursday. If you'd rather talk it through, you can pick a time here.
 button: Pick a time to talk
-note: A sample of the email Dana gets a minute after sending the form.
 :::
 
 ### 4. Send each lead to the right person
@@ -230,7 +225,6 @@ You can fix that by giving each lead one named person, based on their answers. T
 The last piece is making sure that person finds out. Many form tools can put the lead in your CRM and ping you in Slack, so you don't have to keep checking an inbox.
 
 :::window tools
-You can switch on the tools your team already lives in, and new leads show up there. This is Claritia with sample data.
 :::
 
 ***Pro tip:** If you're lucky enough to get more leads than you can answer in a day, [lead scoring](/blog/what-is-lead-scoring) helps you see who to call first.*
@@ -246,7 +240,6 @@ You can keep most of them out with three things:
 - Disposable email blocking, which turns away throwaway addresses
 
 :::figure guard
-Bots stop at the gate, and your real visitors walk right through.
 :::
 
 ### 6. Tell people what you'll do with their details
@@ -277,7 +270,6 @@ Did you recognize more than one? We'd begin with the follow-up plan. A form that
 
 :::photo woman-laptop-smile
 note: mail | Dana wants a quote | Sent 4 minutes ago
-A short pause to answer today's leads can save you the ones that would've gone cold.
 :::
 
 ## Tools for lead capture
@@ -288,12 +280,11 @@ Here are five you could look at, and what each one is good at.
 
 ### 1. Claritia
 
-This one's ours, so you'll want to read it with that in mind. [Claritia](/) puts email, social, forms and campaigns in one place, and it suits you if you'd like your form and your follow-up to live together.
+[Claritia](/) is an agentic marketing platform that puts email, social posts, forms and campaigns in one place. This one's ours, so you'll want to read it with that in mind. It suits you if you'd like your form and your follow-up to live together.
 
 You can describe your form in one sentence, let Claritia read your website and build one, or start from one of 1,000 templates. It drafts your follow-up emails in your brand's voice too, and nothing goes out until you've approved it.
 
 :::window form
-You say what the form is for, and it's built while you watch. This is Claritia with sample data.
 :::
 
 For lead capture, here's what you get:
@@ -306,7 +297,7 @@ If you're curious, you can see how [Claritia forms](/products/forms) work.
 
 ### 2. HubSpot
 
-If you already live in [HubSpot](https://www.hubspot.com/), you may not need to look any further. It's a customer platform built around a shared CRM, so your marketing, sales and customer service all work from the same customer data.
+[HubSpot](https://www.hubspot.com/) is a customer platform built around a shared CRM, so your marketing, sales and customer service all work from the same customer data. If you already live in it, you may not need to look any further.
 
 [![HubSpot home page](/assets/blog/tools/hubspot.webp)](https://www.hubspot.com/)
 
@@ -320,7 +311,7 @@ Once you outgrow lead capture, you can add separate products, called hubs, for m
 
 ### 3. OptinMonster
 
-Do you have a blog that gets plenty of readers and hardly any sign-ups? [OptinMonster](https://optinmonster.com/) was made for you. It's a popup and form tool that helps you grow an email list from the visitors you already have.
+[OptinMonster](https://optinmonster.com/) is a popup and form tool that helps you grow an email list from the visitors you already have. It was made for you if your blog gets plenty of readers and hardly any sign-ups.
 
 [![OptinMonster home page](/assets/blog/tools/optinmonster.webp)](https://optinmonster.com/)
 
@@ -335,7 +326,7 @@ What it does best is let you decide when your form appears. You can set rules fo
 
 ### 4. Tidio
 
-Some of your visitors would rather ask than fill in a form. [Tidio](https://www.tidio.com/) catches those leads through chat. It's a customer service platform for online stores and growing businesses, so it's a good match if you want to answer shoppers quickly.
+[Tidio](https://www.tidio.com/) is a customer service platform with live chat, for online stores and growing businesses. It's a good match if you want to answer shoppers quickly, because some of your visitors would rather ask than fill in a form.
 
 [![Tidio home page](/assets/blog/tools/tidio.webp)](https://www.tidio.com/)
 
@@ -352,7 +343,7 @@ You'll also find an AI agent called Lyro. It answers questions from your own hel
 
 ### 5. Typeform
 
-If you care most about how your form looks and feels, you'll enjoy [Typeform](https://www.typeform.com/). It shows one question at a time, so filling in your form can feel a bit like a chat.
+[Typeform](https://www.typeform.com/) is a form builder that shows one question at a time, so filling in your form can feel a bit like a chat. You'll enjoy it if you care most about how your form looks and feels.
 
 [![Typeform home page](/assets/blog/tools/typeform.webp)](https://www.typeform.com/)
 

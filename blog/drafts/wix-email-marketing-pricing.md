@@ -73,7 +73,6 @@ Wix is clear about this part, and a couple of the rules may surprise you.
 **Your reset date can change.** Free accounts start fresh on the first of the month. On a paid plan it's the day you bought it, so if you upgraded on the 18th, you get a new allowance on the 18th of each month. It helps to know that before a big announcement.
 
 :::figure envelope
-Every person who gets a copy counts as one email, so 50 people and one newsletter is 50.
 :::
 
 ## How to find your Wix email marketing price
@@ -119,8 +118,6 @@ You may be ready for a separate tool when you're writing to 1,000 people or more
 That second case is where [Claritia](/platform/email) comes in. You type what you're announcing, and it drafts the email along with posts for Instagram, Facebook, LinkedIn and X, then waits for your approval. Growth is $49 a month, so it only makes sense if you'd use more than the newsletter. For 680 emails and nothing else, it'd be more tool than you need.
 
 ![An email drafted in Claritia for a coffee brand, with a chat beside it for asking for changes](/assets/blog/ui/ui-email-write.webp)
-
-*You describe the email on the left and see it take shape on the right. The coffee brand is sample data.*
 
 ## FAQs about Wix email marketing pricing
 

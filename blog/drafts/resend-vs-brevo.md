@@ -113,8 +113,6 @@ That seam is what [Claritia](/platform/email) removes. Priya connects the API on
 
 ![An email being drafted in Claritia, with two versions to choose from](/assets/blog/ui/ui-email-write.webp)
 
-*Type a request, get two drafts, change what you like. The brand is sample data.*
-
 It also gives Tom a calendar for posts to LinkedIn, Instagram, X and Facebook, plus forms. The price is $49 a month for 10,000 emails, counted in one pot like Brevo's, with more in $10 steps.
 
 So it's the dearest of the three for a tiny app. If you only need codes and one newsletter, Resend and Brevo will cost you less. It starts to pay off when Tom would otherwise be buying a social scheduler and a form tool as well.

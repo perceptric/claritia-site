@@ -57,8 +57,6 @@ A new class at the gym needs more than a newsletter. Someone has to write the In
 
 ![One idea written by Claritia as four posts, for LinkedIn, Instagram, X and Facebook](/assets/blog/ui/ui-social-posts.webp)
 
-*The same news, reworded for each network. The brand shown is sample data.*
-
 **Where it falls short:** Mailchimp connects to more than 300 apps, and Claritia to a little over 40. After the 30-day trial it's a paid tool, with no free version to fall back on, and marketing texts need your own Twilio account. It can remind Shopify customers about an unfinished checkout, but shops that rely on deeper store emails will want Klaviyo from this list instead.
 
 **Good to know:** your 10,000 monthly emails come to $49, or $39 if you pay for a year, and every teammate can log in.
@@ -159,8 +157,9 @@ MailerLite Comfort: 89
 Claritia: 79
 Flodesk Email: 46
 EmailOctopus Pro: 44.50
-note: Billed monthly, before any sale. Claritia is Growth plus three email packs, at four emails a month to each person. Read on December 22, 2026.
 :::
+
+Billed monthly, before any sale. Claritia is Growth plus three email packs, at four emails a month to each person. Read on December 22, 2026.
 
 If you'd write to all 10,000 twice a week, Claritia's bar would rise to $109, while most of the others would stay where they are. Work out your own sending before you decide.
 

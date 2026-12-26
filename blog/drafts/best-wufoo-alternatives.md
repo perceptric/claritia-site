@@ -70,8 +70,6 @@ Matching a form to a website usually means hunting for color codes. [Claritia](/
 
 ![A panel listing what was read from a website: four colors, a font, the button style and the field corners](/assets/blog/ui/ui-forms-read-from-acme-com.webp)
 
-*Colors, type and button shapes, read from a website address. The site shown is an example.*
-
 The other half is what happens afterward. A new rower gets a welcome email in moments, then directions to the boathouse, then a hello from the coach. You approve the wording first.
 
 - **Price:** $468 for the year on Growth, or $49 month to month, with email campaigns and social posts included.

@@ -61,8 +61,9 @@ One person adds a 6th account: 69 | 99
 A second person joins: 69 | 198
 Three people add an 11th account: 297 | 597
 Three people need approvals: 297 | 1197
-note: Billed yearly, worked out from Hootsuite's prices on December 22, 2026.
 :::
+
+Billed yearly, worked out from Hootsuite's prices on December 22, 2026.
 
 ### 1. You add a sixth social account
 
@@ -145,8 +146,6 @@ It's a tougher sell if you mostly schedule posts. In that case you'd be paying f
 For the agency, that's one Growth plan at $39 for each client. The last two rows match on our side because approval is part of how Claritia works on every plan. It drafts a post, then waits until an owner says yes.
 
 ![A Claritia approval card showing an email's subject, audience and time, with buttons to approve or change it](/assets/blog/ui/ui-ai-approval.webp)
-
-*Posts and emails both wait for a yes. This one is an email, shown with sample data.*
 
 Price is only half the choice, though. Claritia connects to four networks: LinkedIn, Instagram, X and Facebook. Hootsuite's publishing page also names TikTok, YouTube, Threads and Bluesky, and it offers brand monitoring that we don't have. If those are on your must-have list, Hootsuite is the safer pick. If your week is posts plus a newsletter plus a sign-up form, take a look at [how our social tools fit in](/platform/social).
 

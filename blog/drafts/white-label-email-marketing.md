@@ -137,8 +137,6 @@ What your client's customers see is another matter, and here's how far that goes
 
 ![Colors, a font, buttons and fields that Claritia picked up from a company's website](/assets/blog/ui/ui-forms-read-from-acme-com.webp)
 
-*Claritia reads a website and copies its look onto a form. Acme is a made-up company with sample data.*
-
 It earns its place when you're the one writing. You type "remind owners about spring vaccinations," and you get an email, a few posts and a form written for that client. Teammates are free, so a client can be invited to look over a draft. They'd see our name when they do.
 
 **Before you choose it:** each client's brand needs its own workspace, and one plan covers one workspace. So you'd budget for one plan per client. We don't list an agency discount, but you're welcome to ask at hello@tryclaritia.com.
@@ -165,8 +163,9 @@ series: HighLevel Unlimited | Claritia
 3 clients: 297 | 147
 6 clients: 297 | 294
 12 clients: 297 | 588
-note: HighLevel charges for emails and texts on top. Claritia is one Growth plan for each client, with up to 10,000 emails and five social accounts each. Billed monthly, read on December 22, 2026.
 :::
+
+HighLevel charges for emails and texts on top. Claritia is one Growth plan for each client, with up to 10,000 emails and five social accounts each. Billed monthly, read on December 22, 2026.
 
 So past six clients, HighLevel's fixed fee is the lower one before email charges. You could also have each client pay for their own plan, which is what our [email guide for agencies](/blog/email-marketing-for-agencies) recommends. Then nothing lands on your card.
 

@@ -47,8 +47,9 @@ Mailchimp, two a month: 10
 Mailchimp, four a month: 5
 Mailchimp, twelve a month: 1.67
 Brevo Standard, at any habit: 3.60
-note: Our own sums. Mailchimp Standard at 5,000 contacts is $100 a month with up to 60,000 emails. Brevo Standard is $18 for 5,000 emails, and larger steps have their own prices.
 :::
+
+Our own sums. Mailchimp Standard at 5,000 contacts is $100 a month with up to 60,000 emails. Brevo Standard is $18 for 5,000 emails, and larger steps have their own prices.
 
 Going by Brevo's smallest step, that gives you three zones:
 
@@ -176,8 +177,6 @@ The garden center would go with Brevo, as long as the answer about stored contac
 - AI that drafts all of it, for you to approve
 
 ![Claritia sending an order receipt, with a log of who opened it](/assets/blog/ui/ui-email-transactional.webp)
-
-*Receipts can go out from Claritia in the same design as your newsletters. The coffee brand is sample data.*
 
 For the garden center's spring sale, you'd type "Fill our planting workshops in April" and then look over the emails, the posts and a sign-up form before anything goes out. Its 6,000 people would cost $69 a month even in the weekly season.
 

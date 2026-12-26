@@ -81,8 +81,9 @@ series: Loops | Claritia
 800 people, 5,000 emails: 49 | 49
 2,500 people, 15,000 emails: 49 | 59
 5,000 people, 50,000 emails: 49 | 89
-note: Loops was read on December 22, 2026. Claritia is Growth at $49 a month with 10,000 emails, plus extra packs. The first company goes over the 4,000-email limit on Loops' free plan.
 :::
+
+Loops was read on December 22, 2026. Claritia is Growth at $49 a month with 10,000 emails, plus extra packs. The first company goes over the 4,000-email limit on Loops' free plan.
 
 For email alone, Loops costs the same or less at every size we could price. If that first company kept to 4,000 emails, it would pay nothing at all. The more often your app sends, the bigger the lead gets, and at 50,000 emails you're paying about a dollar for each thousand.
 
@@ -126,8 +127,6 @@ It's a weaker match in three situations. You might only send app emails, in whic
 That third situation is the one [Claritia](/solutions/saas) was made for. A feature launch for a small software company often means an email, a few LinkedIn posts, a page where people can join and a series of follow-ups. You type what you're launching, and Claritia plans and drafts all of it for you to approve.
 
 ![A follow-up sequence in Claritia that waits for approval before it starts](/assets/blog/ui/ui-app-email.webp)
-
-*A four-email follow-up, planned from one request. The report and people are sample data.*
 
 Your app can send its receipts through the same account, in the same style. You'd pay a bit more for email than with Loops, and you'd have fewer separate tools to pay for around it. If you're happy with Loops and only write emails, there's no need to move.
 

@@ -127,8 +127,6 @@ You have a CRM with nobody writing the campaigns, and that's the gap [Claritia f
 
 ![A contact in HubSpot and the same contact in Claritia, kept in step](/assets/blog/ui/ui-email-crm-sync.webp)
 
-*One contact in both tools. The names and companies are sample data.*
-
 Contacts come in from HubSpot as they change, and new leads go back to it with an owner. If someone fills in a form, it shows on their timeline in HubSpot, so a salesperson can see what was asked before calling. You can even keep the HubSpot forms you have and let Claritia listen for them.
 
 Here's what to watch for when you connect:

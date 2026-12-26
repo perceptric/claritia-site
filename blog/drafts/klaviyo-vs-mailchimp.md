@@ -61,8 +61,9 @@ series: Klaviyo Email | Mailchimp Standard
 15,000 people: 350 | 230
 25,000 people: 400 | 310
 50,000 people: 720 | 450
-note: Full monthly prices, before any sale, read on December 22, 2026.
 :::
+
+Full monthly prices, before any sale, read on December 22, 2026.
 
 The gap opens at 10,000 people and gets wide at 15,000, where Klaviyo costs $120 more a month.
 
@@ -162,8 +163,6 @@ You type one line, like "Launch our holiday blend to past customers," and Clarit
 - Waits for you to approve each piece
 
 ![A week of launch emails and posts on one calendar in Claritia](/assets/blog/ui/ui-campaigns-calendar.webp)
-
-*One launch across email, social and a form. The brand is sample data.*
 
 It's also priced differently. Claritia charges for the emails you send, so 5,000 people who hear from you four times a month cost $59, and 25,000 cost $119.
 

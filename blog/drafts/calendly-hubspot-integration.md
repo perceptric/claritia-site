@@ -58,9 +58,7 @@ You'll also need:
 - **Admin rights in HubSpot.**
 - **Room for custom properties.** Calendly's help center warns that HubSpot's free plan allows only 10 custom properties, and syncs may fail past that limit.
 
-![HubSpot Properties settings page with the Select an object menu open on contact properties](/assets/blog/vendor/hubspot-properties-01.webp)
-
-*HubSpot's Properties settings, where you pick an object and see how many properties it has. Image: [HubSpot Knowledge Base](https://knowledge.hubspot.com/properties/create-and-edit-properties).*
+[![HubSpot Properties settings page with the Select an object menu open on contact properties](/assets/blog/vendor/hubspot-properties-01.webp)](https://knowledge.hubspot.com/properties/create-and-edit-properties)
 
 Calendly's free plan can't connect to HubSpot at all. If you're weighing plans, our [Calendly pricing guide](/blog/calendly-pricing) covers each one.
 
@@ -72,15 +70,11 @@ Calendly's free plan can't connect to HubSpot at all. If you're weighing plans, 
 4. If you have more than one HubSpot account, pick the one you want and select **Choose Account**.
 5. Read the permissions, tick the box to confirm, and select **Connect app**.
 
-![HubSpot Choose an account screen for the Calendly app, with two accounts and a Choose Account button](/assets/blog/vendor/calendly-hubspot-connect-01.webp)
-
-*If you have more than one HubSpot account, pick one here and select Choose Account. Image: [Calendly Help Center](https://calendly.com/help/calendly-hubspot).*
+[![HubSpot Choose an account screen for the Calendly app, with two accounts and a Choose Account button](/assets/blog/vendor/calendly-hubspot-connect-01.webp)](https://calendly.com/help/calendly-hubspot)
 
 The permissions screen comes next. It lists what Calendly can view and change in HubSpot, such as contacts, properties and forms.
 
-![HubSpot permissions screen for the Calendly app with the confirm box ticked and a Connect app button](/assets/blog/vendor/calendly-hubspot-connect-02.webp)
-
-*Tick the box to confirm the app's terms, then select Connect app. Image: [Calendly Help Center](https://calendly.com/help/calendly-hubspot).*
+[![HubSpot permissions screen for the Calendly app with the confirm box ticked and a Connect app button](/assets/blog/vendor/calendly-hubspot-connect-02.webp)](https://calendly.com/help/calendly-hubspot)
 
 Calendly takes you back to its own settings once the connection is made.
 
@@ -102,9 +96,7 @@ Book a meeting on one of your own event types with an email that isn't in HubSpo
 - The meeting shows on the contact's timeline.
 - Your custom question answers sit under the Activity tab.
 
-![A HubSpot contact's Activities tab with the More menu open to Calls, Tasks and Meetings](/assets/blog/vendor/hubspot-record-timeline-01.webp)
-
-*On the contact record, the Activities tab holds the timeline, and the More menu narrows it to meetings. Image: [HubSpot Knowledge Base](https://knowledge.hubspot.com/records/work-with-records).*
+[![A HubSpot contact's Activities tab with the More menu open to Calls, Tasks and Meetings](/assets/blog/vendor/hubspot-record-timeline-01.webp)](https://knowledge.hubspot.com/records/work-with-records)
 
 Now cancel the test meeting and check that its title starts with "[Canceled]".
 
@@ -119,15 +111,11 @@ This step lets a lead who fills in your HubSpot form pick a time with the right 
 5. Select **Share** next to the form, then **Copy code**.
 6. Paste that code after your HubSpot form code on your website.
 
-![HubSpot Form Published screen with three choices: Embed with HubSpot, Get embed code and Copy a share link](/assets/blog/vendor/hubspot-form-publish-01.webp)
-
-*Get embed code in HubSpot gives you the form code that Calendly's code goes after. Image: [HubSpot Knowledge Base](https://knowledge.hubspot.com/forms/create-and-edit-forms).*
+[![HubSpot Form Published screen with three choices: Embed with HubSpot, Get embed code and Copy a share link](/assets/blog/vendor/hubspot-form-publish-01.webp)](https://knowledge.hubspot.com/forms/create-and-edit-forms)
 
 Your HubSpot form stays the same. When someone submits it, Calendly shows a booking pop-up with the right booking page.
 
-![A HubSpot form with a dropdown field and a radio select field](/assets/blog/vendor/hubspot-property-types-01.webp)
-
-*Dropdown and radio select fields like these are the answers Calendly routes can read. Image: [HubSpot Knowledge Base](https://knowledge.hubspot.com/properties/property-field-types-in-hubspot).*
+[![A HubSpot form with a dropdown field and a radio select field](/assets/blog/vendor/hubspot-property-types-01.webp)](https://knowledge.hubspot.com/properties/property-field-types-in-hubspot)
 
 ## Step 5: Route Calendly meetings to the HubSpot contact owner
 
@@ -147,15 +135,11 @@ Calendly puts answers in the activity feed, and it won't update properties on co
 
 Calendly's help center walks through it. The workflow starts with the **When filter criteria is met** trigger.
 
-![HubSpot workflow enrollment trigger options with When filter criteria is met highlighted](/assets/blog/vendor/calendly-hubspot-workflow-01.webp)
-
-*Pick When filter criteria is met as the workflow's enrollment trigger. Image: [Calendly Help Center](https://calendly.com/help/how-to-map-custom-answers-to-hubspot-properties).*
+[![HubSpot workflow enrollment trigger options with When filter criteria is met highlighted](/assets/blog/vendor/calendly-hubspot-workflow-01.webp)](https://calendly.com/help/how-to-map-custom-answers-to-hubspot-properties)
 
 Then filter on **Activity (Associated Object)** and search for **Meeting name**, so the workflow picks up booked meetings.
 
-![HubSpot workflow criteria panel filtering on Activity (Associated Object), with Meeting name in the search results](/assets/blog/vendor/calendly-hubspot-workflow-02.webp)
-
-*Meeting name sits under Activity (Associated Object) in the trigger's filter list. Image: [Calendly Help Center](https://calendly.com/help/how-to-map-custom-answers-to-hubspot-properties).*
+[![HubSpot workflow criteria panel filtering on Activity (Associated Object), with Meeting name in the search results](/assets/blog/vendor/calendly-hubspot-workflow-02.webp)](https://calendly.com/help/how-to-map-custom-answers-to-hubspot-properties)
 
 Last, add an **Edit record** action and pick the contact property to update.
 
@@ -202,13 +186,9 @@ Setup takes three steps: sign in with HubSpot under Settings, then Integrations,
 
 ![A Claritia form's thank-you screen that opens the right rep's calendar](/assets/blog/ui/ui-meetings-thank-you-screen.webp)
 
-*After someone sends a Claritia form, the thank-you screen opens the right rep's calendar.*
-
 **Plans:** HubSpot, Calendly bookings and booking pages for each person start on Starter at $15 a seat a month ($12 yearly). Routing by any answer and round robin are on Pro at $39 ($31 yearly). Booking a known lead with their HubSpot owner first is on Business at $79 ($63 yearly). See [pricing](/pricing).
 
 ![Claritia owner first setting that books a lead with their HubSpot owner, or the sales team when the owner is away](/assets/blog/ui/ui-routing-owner-first.webp)
-
-*With owner first, a lead whose HubSpot owner is Maya books with Maya, and the sales team takes turns when she's away.*
 
 **Cons:** Claritia is a newer tool with a smaller marketplace than Calendly's, and its Zapier and Make apps aren't listed yet.
 

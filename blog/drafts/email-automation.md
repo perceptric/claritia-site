@@ -220,8 +220,6 @@ You describe what you want, for example: "When someone fills in the quote form, 
 
 ![A Claritia workflow that starts from a quote form and splits into two paths by team size](/assets/blog/ui/ui-forms-follow-up.webp)
 
-*One form, two paths. The details are sample data, and Slack messages start on the Growth plan.*
-
 For Anvil & Edge, the 9,010 emails a month from its newsletter and workflows fit inside Growth at $49. Texts are possible too, through your own Twilio account.
 
 ## Common email automation mistakes

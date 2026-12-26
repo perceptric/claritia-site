@@ -37,17 +37,13 @@ Every tool starts from your calendar, so a wrong setting there spreads to every 
 
 Google Calendar can also show additional time zones on your calendar grid. Add the zones of the people you meet most, and you'll see their hours next to yours.
 
-![Google Calendar week view on the web with three time zone columns beside the hours](/assets/blog/vendor/google-calendar-time-zones-01.webp)
-
-*Each extra time zone gets its own column of hours, with a short label at the top. Image: [Google Workspace Updates](https://workspaceupdates.googleblog.com/2026/09/view-up-to-three-time-zones-in-google-Calendar-on-the-web.html).*
+[![Google Calendar week view on the web with three time zone columns beside the hours](/assets/blog/vendor/google-calendar-time-zones-01.webp)](https://workspaceupdates.googleblog.com/2026/09/view-up-to-three-time-zones-in-google-Calendar-on-the-web.html)
 
 Then set your working hours in your booking tool. Add a minimum notice, so nobody books a slot an hour away while you're asleep, and a daily cap if late calls tire you out.
 
 In Claritia, working hours, buffers, notice and daily caps come on every plan. See [Claritia Meetings](/products/meetings) for how availability works.
 
 ![Claritia's availability settings with a connected calendar, working hours by day, a buffer and minimum notice](/assets/blog/ui/ui-meetings-availability.webp)
-
-*In Claritia, you set working hours for each day, plus a buffer and minimum notice.*
 
 ## Step 2: Find overlapping working hours across time zones
 
@@ -84,8 +80,6 @@ Claritia shows each visitor's time zone and language on every plan. Cal.com dete
 
 ![Claritia booking page calendar with open times for a 30 min Google Meet sales demo](/assets/blog/ui/ui-meetings-sales-demo.webp)
 
-*A Claritia booking page lists the open times for the meeting, and each visitor sees them in their own time zone.*
-
 ## Step 4: Use a meeting poll across time zones
 
 When three or more people must agree on a time, use a meeting poll. Pick 3 to 5 options inside the overlap you found in Step 2, share one link, and let everyone vote.
@@ -113,9 +107,7 @@ So once a time is agreed, send a real invite from your calendar or booking tool.
 
 In Google Calendar, you can set an event's time zone by typing a city or country.
 
-![Google Calendar Event time zone window with a search for Mountain View listing matching cities and their time zones](/assets/blog/vendor/google-calendar-time-zone-picker-01.webp)
-
-*Each match shows the city with its time zone and offset, so you pick the right one. Image: [Google Workspace Updates](https://workspaceupdates.googleblog.com/2026/03/easily-find-and-set-time-zones-in-Google-Calendar-by-searching-for-city-or-country.html).*
+[![Google Calendar Event time zone window with a search for Mountain View listing matching cities and their time zones](/assets/blog/vendor/google-calendar-time-zone-picker-01.webp)](https://workspaceupdates.googleblog.com/2026/03/easily-find-and-set-time-zones-in-Google-Calendar-by-searching-for-city-or-country.html)
 
 ## Step 7: Schedule meetings around daylight saving changes
 

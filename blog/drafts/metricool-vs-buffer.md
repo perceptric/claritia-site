@@ -49,8 +49,9 @@ series: Buffer Essentials | Metricool Starter
 6 accounts: 30 | 20
 8 accounts: 40 | 20
 10 accounts: 50 | 20
-note: Billed yearly. The accounts belong to one or two brands and none of them is X. Read on December 22, 2026.
 :::
+
+Billed yearly. The accounts belong to one or two brands and none of them is X. Read on December 22, 2026.
 
 If you pay by the month, the picture is almost the same. Buffer is $6 an account and Metricool Starter is $25, so four accounts are $24 against $25, and five are $30 against $25.
 
@@ -139,8 +140,6 @@ Say the escape room opens a new room in March. That's a week of posts, a note to
 [Claritia](/) handles that whole launch from one request. It writes the posts and the email, builds the sign-up form and lays it all out by date, and you approve each piece before it goes anywhere.
 
 ![A restaurant's launch week in Claritia, mixing emails, posts and a sign-up form](/assets/blog/ui/ui-campaigns-calendar.webp)
-
-*A five-day launch planned in Claritia. The spring menu is sample data.*
 
 It costs $39 a month billed yearly for five social accounts, 10,000 emails and unlimited people.
 

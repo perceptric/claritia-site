@@ -83,8 +83,6 @@ It connects Google Calendar in one click on every plan. Google tells Claritia as
 
 ![Claritia availability settings with Google Calendar connected, working hours by day, buffer and notice](/assets/blog/ui/ui-meetings-availability.webp)
 
-*In Claritia, you connect Google Calendar and set your working hours, buffer and notice in one place.*
-
 ### Pros
 
 - **You know who's booking:** Your questions come before the calendar.
@@ -92,8 +90,6 @@ It connects Google Calendar in one click on every plan. Google tells Claritia as
 - **Fair seat pricing:** Teammates who only build forms or read answers are free.
 
 ![Claritia booking page calendar with open times for a Google Meet sales demo](/assets/blog/ui/ui-meetings-sales-demo.webp)
-
-*A Claritia booking page shows only your open times, here for a sales demo on Google Meet.*
 
 ### Cons
 
@@ -218,15 +214,11 @@ Teams can use round robin and collective events, while group events, sign-up she
 - **Polls and group events:** Group events take up to 5 people per slot on free.
 - **Payments:** Stripe on free, with a 3% fee.
 
-![Zcal Add calendar connection window with Connect buttons for Google Calendar and Outlook Calendar](/assets/blog/vendor/zcal-calendars-01.webp)
-
-*In Zcal's account settings, Add calendar connection lists Google Calendar for personal and Workspace accounts. Image: [Zcal Help](https://help.zcal.co/calendar/overview).*
+[![Zcal Add calendar connection window with Connect buttons for Google Calendar and Outlook Calendar](/assets/blog/vendor/zcal-calendars-01.webp)](https://help.zcal.co/calendar/overview)
 
 Once a calendar is connected, you choose which calendars Zcal reads for conflicts and which one gets new bookings.
 
-![Zcal Calendars settings with read calendars from three accounts and one write calendar](/assets/blog/vendor/zcal-calendars-02.webp)
-
-*Read calendars block your busy times, and the write calendar is where Zcal adds each booking. Image: [Zcal Help](https://help.zcal.co/calendar/overview).*
+[![Zcal Calendars settings with read calendars from three accounts and one write calendar](/assets/blog/vendor/zcal-calendars-02.webp)](https://help.zcal.co/calendar/overview)
 
 ### Pros
 

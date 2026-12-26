@@ -76,8 +76,9 @@ unit: $
 10,000 contacts: 65
 15,000 contacts: 113
 25,000 contacts: 188
-note: Full monthly prices, read on December 22, 2026.
 :::
+
+Full monthly prices, read on December 22, 2026.
 
 Up to about 5,000 contacts, the extra is modest. You get unlimited sends and automated emails, a preview of how your email looks in different inboxes, priority support and full use of Marketing Studio. That's a set of AI tools that write emails, make images and translate.
 
@@ -136,8 +137,6 @@ Everything here is billed monthly, and Claritia's column assumes each contact ge
 It also gets the rest of the exhibit campaign from the same request. Claritia drafts the posts for Facebook, Instagram, LinkedIn and X, along with the sign-up form for the opening night, and it shows how many sign-ups each piece brought in.
 
 ![Results in Claritia showing 214 sign-ups and how many came from each email and post](/assets/blog/ui/ui-campaigns-results.webp)
-
-*Sign-ups counted for each email and post in a campaign. The restaurant's numbers are sample data.*
 
 **Campaign Monitor suits you better** if you're an agency that bills clients through the tool, if you want careful control over branded templates, or if you have under 2,000 contacts and write a few times a month.
 

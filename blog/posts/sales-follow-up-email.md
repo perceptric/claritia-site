@@ -54,7 +54,6 @@ Email | marcus@example.com
 How many studios do you run? | 1 / *2 to 5* / 6 or more
 What would you like to fix first? | Double bookings at our three studios
 button: Ask for a demo
-note: The form Marcus fills in (a sample). You'll use that last answer in your first email.
 :::
 
 He never picked a time after that. So what do you write to him?
@@ -116,7 +115,6 @@ subject: Your demo request for your three studios
 Hi Marcus, thanks for asking for a demo yesterday. You said you want to stop double bookings at your three studios.
 The quickest way to see if we can help is a 30-minute call. You can pick any time that suits you.
 button: Pick a time
-note: A sample of template 1, filled in. The second sentence tells him you read his form.
 :::
 
 That one detail about double bookings took you ten seconds to add, and it's the part he'll remember.
@@ -165,7 +163,6 @@ If recaps feel like a chore, you can do most of the work while you're still on t
 
 :::photo woman-scarf-phone
 note: cal | Sorry I missed you | How about Thursday at 11?
-Your email will probably be read on a phone, between two other things. One link is about right for that.
 :::
 
 You've likely missed a call yourself at some point, so you know how awkward it feels. An easy, friendly way back in helps more than asking what happened.
@@ -223,7 +220,6 @@ You: Still working on those double bookings?
 Marcus: later. January is wild here
 You: Makes sense. I'll write again in March, and good luck with the rush.
 Marcus: Thank you. Please do
-note: A sample reply. "Later" is a good answer, because now you know when to come back.
 :::
 
 That's a much nicer place to be than wondering whether he hates you. (He doesn't. He has 40 new members.)
@@ -317,7 +313,6 @@ It stings a little when someone cancels on you, but it's a better sign than a no
 **Why it works:** A clear end gives your lead an easy reason to reply, even with a no. Either answer beats silence, and your booking link stays in their inbox.
 
 :::figure envelope
-Your last email can be the friendliest one. You're leaving the door open, and you're letting yourself stop.
 :::
 
 If you send this one, you'll want to mean it. An email two weeks later that starts with "One more thing" undoes the goodwill.
@@ -366,7 +361,6 @@ Their working hours may not match yours. Marcus teaches in the early morning and
 You can build the form from a sentence or from one of 1,000 templates. Claritia drafts your emails in your brand's voice, and nothing sends until you approve it.
 
 :::window welcome
-You can see the whole path at once: an email, a wait, then the next email. This is Claritia with sample data from a coffee shop.
 :::
 
 You could run several of the templates above this way:
@@ -404,7 +398,7 @@ Claritia follows up from the form. If your follow-up lives in a sales pipeline, 
 
 ### 1. HubSpot Sales Hub
 
-If you want your follow-ups tied to a full CRM, [HubSpot Sales Hub](https://www.hubspot.com/products/sales) is a good place to look. You add a contact to a sequence, and HubSpot sends a timed series of emails and creates tasks for you along the way.
+[HubSpot Sales Hub](https://www.hubspot.com/products/sales) is the sales software built on HubSpot's CRM. It's a good place to look if you want your follow-ups tied to a full CRM. You add a contact to a sequence, and HubSpot sends a timed series of emails and creates tasks for you along the way.
 
 [![HubSpot Sales Hub home page](/assets/blog/tools/hubspot-sales-hub.webp)](https://www.hubspot.com/products/sales)
 
@@ -419,7 +413,7 @@ Sequences start on the Professional plan, so you'll want to check that price bef
 
 ### 2. Close
 
-Do you spend most of your day calling, emailing and texting leads? [Close](https://www.close.com/) was made for small teams like yours. Everything happens in one window, and every contact you have with a lead is saved on their record.
+[Close](https://www.close.com/) is a sales CRM made for small teams that spend most of the day calling, emailing and texting leads. Everything happens in one window, and every contact you have with a lead is saved on their record.
 
 [![Close home page](/assets/blog/tools/close.webp)](https://www.close.com/)
 

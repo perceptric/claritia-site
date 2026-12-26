@@ -64,8 +64,9 @@ Claritia: 119
 Vista Social: 160
 Hootsuite: 297
 Sprout Social: 897
-note: Yearly billing, except Sendible, which shows only its monthly price for this plan. X add-ons aren't included.
 :::
+
+Yearly billing, except Sendible, which shows only its monthly price for this plan. X add-ons aren't included.
 
 ## How much time social media management takes
 
@@ -164,8 +165,6 @@ That last row can feel slow. It's still a useful step, because you'll know which
 Writing is one of the largest rows in the time table, so it's a good one to shorten. [Claritia](/) reads your website to learn how you sound. You type one idea, and it writes a post for each network and suggests a time. You change what you don't like, and nothing is published until you approve it.
 
 ![One idea typed into Claritia, with a finished post for LinkedIn, Instagram, Facebook and X](/assets/blog/ui/ui-social-posts.webp)
-
-*One announcement, four drafts. The brand and its photos are sample data.*
 
 The Growth plan costs $49 a month, or $39 if you pay for the year. That includes five social accounts, forms and 10,000 emails, and your freelancer can join for free. Photos and judgment are still your job. If TikTok or YouTube is where your customers are, one of the other tools above will suit you better.
 

@@ -65,8 +65,9 @@ series: Paperform | Typeform
 1 person, 100 answers a month: 49 | 28
 3 people, 1,000 answers a month: 49 | 56
 5 people, 5,000 answers a month: 49 | 91
-note: Paperform Pro against Typeform Basic, Plus and Business. Read on December 22, 2026.
 :::
+
+Paperform Pro against Typeform Basic, Plus and Business. Read on December 22, 2026.
 
 Paperform's price stays flat because users are unlimited on every plan, and paid plans have unlimited submissions under a fair use policy. Typeform goes up a step each time you add people or answers.
 
@@ -123,8 +124,6 @@ Our baker has another job once the orders slow down in January. She needs an ema
 [Claritia](/) covers all of them from one plan. You type something like "Valentine's cakes for past customers," and it prepares a small campaign: two or three emails, some posts and an order form. Nothing goes out until you approve it. When someone orders, a confirmation goes out and a reminder can follow.
 
 ![A tasting event page with an email sign-up, made in Claritia from one sentence](/assets/blog/ui/ui-forms-landing-page.webp)
-
-*A page with a form built in, written from a single line. The restaurant is sample data.*
 
 The Growth plan costs $39 a month on yearly billing and $49 month to month. That covers 10,000 emails, 2,000 form answers, five social accounts and everyone on your team.
 

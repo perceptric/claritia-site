@@ -59,8 +59,6 @@ We started with people who plan visually and want more room, then read what each
 
 ![A month of posts across four networks in Claritia](/assets/blog/ui/ui-social-calendar.webp)
 
-*A month planned in one place. The brand shown is sample data.*
-
 You'd lose a few things you may be fond of in Later. TikTok, Pinterest, YouTube, Threads and Snapchat aren't supported. If TikTok or Pinterest brings you customers, any of the next five tools will serve you better.
 
 **Cost:** $49 a month on Growth ($39 on a yearly plan). That covers five accounts, 10,000 emails and as many teammates as you want.

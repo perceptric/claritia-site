@@ -45,8 +45,9 @@ series: Later | Metricool Advanced
 3 brands: 48.75 | 53
 4 brands: 60 | 53
 6 brands: 82.50 | 53
-note: Monthly, billed yearly, without X. Later is Growth with added sets. Read on December 22, 2026.
 :::
+
+Monthly, billed yearly, without X. Later is Growth with added sets. Read on December 22, 2026.
 
 ### Cost of adding a user
 
@@ -134,8 +135,6 @@ Good posts bring people to your door. For the surf school, the bookings often co
 [Claritia](/) plans the two together. Type "fill our June beginner lessons" and it drafts the posts, the email to past students and a short sign-up form. Later on, you can see which piece brought people in.
 
 ![Sign-ups from one campaign in Claritia, with two emails and two posts compared](/assets/blog/ui/ui-campaigns-results.webp)
-
-*In this example an email brought in the most sign-ups. The campaign and its numbers are sample data.*
 
 For the school, with five accounts or fewer and as many helpers as it likes, that's $39 a month billed yearly. It includes 10,000 emails. Each brand gets its own plan, so if the board shop keeps a separate voice and mailing list, the two together would be $78. For posting alone, both tools above cost less than that.
 

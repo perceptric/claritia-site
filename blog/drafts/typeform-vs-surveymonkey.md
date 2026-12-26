@@ -60,8 +60,9 @@ Typeform Plus: 56
 SurveyMonkey Team Advantage: 90
 Typeform Business: 91
 SurveyMonkey Team Premier: 276
-note: Prices read on December 22, 2026. Typeform Business includes five users.
 :::
+
+Prices read on December 22, 2026. Typeform Business includes five users.
 
 Working alone? Typeform Basic is $28 a month billed yearly, with 100 responses a month. SurveyMonkey has individual plans too, on a separate tab that we couldn't read, so take a look there before you decide. Both let you sign up for free. Typeform's free plan takes 10 responses a month, and SurveyMonkey's page doesn't say what its free account includes.
 
@@ -129,8 +130,6 @@ If you got this far and thought "I need people to hear back from us," the form t
 [Claritia](/) builds the form and the follow-up together. Someone asks for a kitchen visit, and a workflow you've approved sends the thank-you, waits two days and checks in again. The lead can go to HubSpot or another CRM at the same moment. You also get your email campaigns and social posts in the same plan.
 
 ![A workflow in Claritia with an if/else step after a form is submitted](/assets/blog/ui/ui-forms-follow-up.webp)
-
-*Larger requests go to a person, and the rest get an email straight away. Shown with sample data.*
 
 The Growth plan takes 2,000 form answers a month and as many teammates as you like, for $49 ($39 if you pay yearly). You get 30 days to try it, and there's no free plan after that.
 

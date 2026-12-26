@@ -216,8 +216,6 @@ Claritia looks after the form, the emails and the [follow-up](/solutions/lead-fo
 
 ![A Claritia workflow that starts with a form, then alerts sales for some leads and emails the rest](/assets/blog/ui/ui-forms-follow-up.webp)
 
-*The same shape works for a test drive: one path for people with a trade-in, one for people without. The quote form shown is sample data.*
-
 There are gaps you should know about:
 
 - **It isn't a dealer CRM.** It won't track deals, stock or commission. It can pass form answers to general CRMs such as [HubSpot](/integrations/hubspot) or [Pipedrive](/integrations/pipedrive). For a dealer system, ask your provider if it accepts leads by webhook, which is a way for one tool to hand data to another.

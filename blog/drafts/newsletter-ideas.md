@@ -167,8 +167,6 @@ In [Claritia](/platform/email) you type the idea the way you'd tell a friend, an
 
 ![Four social posts written in Claritia from one sentence about a holiday blend](/assets/blog/ui/ui-social-posts.webp)
 
-*One sentence, written four ways. Northwind Coffee is a sample brand.*
-
 Growth costs $49 a month, which covers a weekly newsletter to about 2,500 people (four emails a month each). If your list is smaller and a newsletter is all you need, a free plan may suit you better: [beehiiv](https://www.beehiiv.com/pricing) is free up to 2,500 subscribers, and [MailerLite](https://www.mailerlite.com/pricing) is free up to 250. We read both pages on December 22, 2026.
 
 ## FAQs about newsletter ideas

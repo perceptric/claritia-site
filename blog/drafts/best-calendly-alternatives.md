@@ -81,8 +81,6 @@ It builds forms from a sentence or one of 1,000 templates, opens the right perso
 
 ![A Claritia form that asks for team size and ends on a time picker](/assets/blog/ui/ui-forms-preview.webp)
 
-*In Claritia, the visitor answers a few questions and picks a time on the same form.*
-
 ### Pros
 
 - **Form and booking in one step:** The visitor answers and books on the same page.

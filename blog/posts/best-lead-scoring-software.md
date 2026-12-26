@@ -51,7 +51,6 @@ title: Marcus, eight restaurants
 Runs five or more restaurants | +20
 Asked for a demo | +25
 verdict: Call him today
-note: A sample score, using the points above.
 :::
 
 A student who downloaded your guide sits near zero. Both of your reps can see who to call, and you didn't have to argue about it.
@@ -84,7 +83,7 @@ When you price a tool, you'll want to add up:
 - Any onboarding fee
 - Any add-on that scoring needs
 
-Here's how far apart those two prices can be, for the three tools here that charge by the user and show both:
+Here's how far apart those two prices can be, for the three tools here that charge by the user and show both. (Salesforce also sells scoring as an extra on Core, which is $195 before you add it.)
 
 :::chart
 title: What one user costs you a month, before and after you add scoring
@@ -92,7 +91,6 @@ series: Lowest paid plan | Lowest plan with scoring
 Zoho CRM: 14 | 14
 Freshsales: 9 | 39
 Salesforce Sales Cloud: 25 | 395
-note: From the plan lists below, checked in November 2026. On Salesforce you can also buy scoring as an extra on Core, at $195 plus the extra.
 :::
 
 ### 2. Decide between rules you write and AI scoring
@@ -185,9 +183,9 @@ If you only have a minute, here's how you could read it:
 
 ## 1. Claritia
 
-[Claritia](/) doesn't score leads, so you may be wondering what it's doing in this list. It's ours, and it collects what scoring runs on: good answers, where each lead came from, and a points total from the form. You'd use it next to a CRM that does the scoring for you.
+[Claritia](/) is an agentic marketing platform with forms, email, social posts and campaigns. It's ours, and it doesn't score leads, so you may be wondering what it's doing in this list. It collects what scoring runs on, and you'd use it next to a CRM that does the scoring for you.
 
-It covers email, social, forms and campaigns, and it builds your form from a sentence or one of 1,000 templates. When someone submits, two things can happen:
+It gives your CRM good answers, where each lead came from, and a points total from the form. It builds that form from a sentence or one of 1,000 templates. When someone submits, two things can happen:
 
 - A follow-up email goes out, using wording you've approved
 - The lead goes to your CRM, from Growth
@@ -201,7 +199,6 @@ How many restaurants do you run? | 1 / 2 to 4 / *5 to 10* / More than 10
 What's your role? | *Owner* / Manager / Accountant
 When would you like to switch? | *This quarter* / This year / Just looking
 button: Ask for a demo
-note: A sample demo form. Each choice can carry points for your CRM.
 :::
 
 Marcus only has three easy questions to answer, and you get answers your CRM can count.
@@ -216,7 +213,6 @@ Marcus only has three easy questions to answer, and you get answers your CRM can
 - **CRM sync:** On Growth, you can send leads to HubSpot (two-way), Pipedrive, Zoho CRM, Close and others. Salesforce (two-way) is on Scale.
 
 :::window sync
-When someone's details change in your CRM or in Claritia, you see the change in both. This is Claritia with sample data.
 :::
 
 ### Pros
@@ -246,9 +242,9 @@ If one month needs more, 10,000 extra emails cost you $10 a month on any paid pl
 
 ## 2. HubSpot
 
-If your marketing and sales already happen in [HubSpot](https://www.hubspot.com/), and you're on a Professional plan or close to it, this is your natural choice. Your scores sit right next to the emails, deals and workflows they're based on.
+[HubSpot](https://www.hubspot.com/) is a customer platform built around a shared CRM, with lead scoring on its Professional and Enterprise plans. It's your natural choice if your marketing and sales already happen there. Your scores sit right next to the emails, deals and workflows they're based on.
 
-It's built around a shared CRM. On top of that you add products called hubs, for marketing, sales, service, content, data management, and quotes and billing. You can use it for forms and chat, email campaigns, deals, a help desk, web pages and AI agents.
+On top of the CRM, you add products called hubs, for marketing, sales, service, content, data management, and quotes and billing. You can use it for forms and chat, email campaigns, deals, a help desk, web pages and AI agents.
 
 [![HubSpot homepage](/assets/blog/tools/hubspot.webp)](https://www.hubspot.com/)
 
@@ -265,10 +261,9 @@ The price is the hard part. If you wanted to score contacts like Marcus, 12 mont
 
 :::stats
 title: Contact scoring on Marketing Hub Professional
-$800 | a month, billed yearly
+$800 | a month, with 3 core seats
 $3,000 | once, for onboarding
 $12,600 | in your first year
-note: HubSpot's starting price with 3 core seats, checked in November 2026.
 :::
 
 For a company your size, that's a lot to be sure about before you've scored a single lead.
@@ -303,7 +298,7 @@ You won't get lead scoring on the Free and Starter plans.
 
 ## 3. Salesforce Sales Cloud
 
-What if you never want to write a scoring rule at all? With years of leads on record and a larger sales team, you can hand that job to [Salesforce Sales Cloud](https://www.salesforce.com/sales/), because your history is what its scoring learns from.
+[Salesforce Sales Cloud](https://www.salesforce.com/sales/) is Salesforce's CRM for sales teams, and it can score your leads without you writing a single rule. It learns from your history, so it suits you if you have years of leads on record and a larger sales team.
 
 Salesforce's help pages call it Einstein Lead Scoring. For each new lead, it:
 
@@ -354,7 +349,7 @@ You pay per user a month. Pro Suite and up are billed yearly.
 
 ## 4. Zoho CRM
 
-If you're a small team that wants scoring rules without a big bill, [Zoho CRM](https://www.zoho.com/crm/) is where we'd point you. They start on Standard, at $14 a user a month billed yearly.
+[Zoho CRM](https://www.zoho.com/crm/) is a CRM for sales teams, and it's where we'd point you if you want scoring rules without a big bill. They start on Standard, at $14 a user a month billed yearly.
 
 For your two reps at the payroll company, that's $28 a month. It buys you one scoring rule per layout, based on fields and calls. So "runs five or more restaurants" would work, because it's a field on Marcus's record.
 
@@ -395,7 +390,7 @@ There's a free edition for 3 users. It doesn't include scoring, but it's a fine 
 
 ## 5. Freshsales
 
-You might like the sound of AI doing the ranking, and then you see what Salesforce charges for it. [Freshsales](https://www.freshworks.com/crm/sales/) is the gentler way in. Contact scoring is on the Pro plan, at $39 a user a month billed yearly.
+[Freshsales](https://www.freshworks.com/crm/sales/) is a sales CRM from Freshworks with AI contact scoring. It's a gentler way in if you like the sound of AI doing the ranking but not what Salesforce charges for it. Scoring is on the Pro plan, at $39 a user a month billed yearly.
 
 Its AI is called Freddy. It gives each of your contacts an intent score and shows you the key factors behind it, highlights the leads and deals worth your time, and can write emails too.
 
@@ -435,9 +430,9 @@ The trade-off is control. You can see why Freddy scored a contact the way it did
 
 ## 6. ActiveCampaign
 
-Do your leads take weeks to decide, with email doing most of the convincing? Then [ActiveCampaign](https://www.activecampaign.com/) makes the most sense for you, because what people do with your emails can feed straight into their score.
+[ActiveCampaign](https://www.activecampaign.com/) is a marketing automation platform with email at its heart. It makes the most sense for you if your leads take weeks to decide, because what people do with your emails can feed straight into their score.
 
-It's a marketing automation platform first. You draw a journey on a visual canvas, and each contact gets the right message based on what they do. Your journey can include:
+You draw a journey on a visual canvas, and each contact gets the right message based on what they do. Your journey can include:
 
 - Email, SMS and WhatsApp campaigns
 - Landing pages and forms
@@ -452,7 +447,6 @@ subject: Tips, overtime and the busy months ahead
 Hi Marcus, a lot of restaurant owners ask us how tips change what they owe on overtime.
 We've put the answer on one page, with an example for a team of twelve.
 button: See the example
-note: A sample nurture email. If Marcus clicks, his score could go up.
 :::
 
 Its AI, Active Intelligence, can draft your campaigns and automations in your brand's voice, pick send times and build reports from a written request.
@@ -489,7 +483,7 @@ These prices are a month, billed yearly for 1,000 contacts. You'd pay extra for 
 
 ## 7. Pipedrive
 
-If you think in deals and want to know which open one to work on next, [Pipedrive](https://www.pipedrive.com/) works for you. It won't help you sort brand-new leads, because its scores only apply once a lead has become a deal.
+[Pipedrive](https://www.pipedrive.com/) is a sales CRM built around deals. It works for you if you want to know which open deal to work on next. It won't help you sort brand-new leads, because its scores only apply once a lead has become a deal.
 
 You'll find the Scores feature on the Premium plan and up. An admin picks criteria from deal and activity fields, and each one does one of three things:
 
@@ -505,7 +499,6 @@ More than five restaurants | +25
 Demo done this month | +10
 No reply to your last email | -10
 verdict: Worth another call
-note: A sample deal score, built from Pipedrive's three kinds of points.
 :::
 
 Each pipeline can have one active score. With so few choices, it's quick for you to set up, and your reps can tell why a deal ranks where it does.
@@ -547,7 +540,7 @@ You'll probably be happiest with the one built into the CRM you already use, as 
 - **You want to rank open deals:** [Pipedrive](https://www.pipedrive.com/) Premium.
 - **Most of your leads come from website forms and your CRM needs clean answers to score:** [Claritia](/) next to it, on Growth or above.
 
-If money decides it, it helps to work out a whole year. For your two reps, that's the monthly price times two, times 12, plus the onboarding fee where there is one:
+If money decides it, it helps to work out a whole year. For your two reps, that's the monthly price times two, times 12, plus HubSpot's $1,500 onboarding fee. Sales Hub scores deals only, so it's a slightly different job:
 
 :::chart
 title: Your first year of scoring with two sales reps
@@ -555,7 +548,6 @@ Zoho CRM Standard: 336
 Freshsales Pro: 936
 HubSpot Sales Hub Professional: 3,660
 Salesforce Advanced: 9,480
-note: List prices from this article, before tax. HubSpot's figure includes the $1,500 onboarding fee, and Sales Hub scores deals only.
 :::
 
 With two reps and a year of deals, you'd probably start on Zoho CRM Standard, write three or four simple rules, and look again once there's enough history for AI to learn from.
@@ -564,7 +556,6 @@ With two reps and a year of deals, you'd probably start on Zoho CRM Standard, wr
 
 :::photo two-women-meeting
 note: flag | This score felt wrong | One to talk about on Friday
-Your reps often know something the score doesn't, so it's worth asking them.
 :::
 
 You won't get the points right the first time, and that's fine. Nobody does.

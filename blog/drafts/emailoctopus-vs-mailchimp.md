@@ -72,8 +72,9 @@ series: EmailOctopus Pro | Mailchimp Essentials
 15,000 people: 60 | 180
 25,000 people: 94.50 | 270
 50,000 people: 178 | 385
-note: Billed monthly. EmailOctopus takes about 10% off if you pay for the year.
 :::
+
+Billed monthly. EmailOctopus takes about 10% off if you pay for the year.
 
 At every size here, EmailOctopus is around half the price or less. The gap keeps growing too. With 10,000 people you'd save $65.50 a month, which is $786 a year.
 
@@ -146,8 +147,6 @@ Helen's regatta needs spectators, and most of them aren't on the club's list yet
 [Claritia](/) can do that from the newsletter's own words. Ask it for posts about the boat naming, and you'll get one shaped for each network, waiting for you to approve. It can make the volunteer form too.
 
 ![One announcement in Claritia turned into four posts, each written for its own network](/assets/blog/ui/ui-social-posts.webp)
-
-*One line at the top, four posts below. The coffee brand is sample data.*
 
 The smallest plan is $49 a month, and it would cover four emails to Helen's 2,200 people. For a club that only needs the newsletter, that's money better spent on oars, and EmailOctopus is the right choice. For a small business where posts and forms are part of the week, [see how it all fits together](/solutions/small-business).
 

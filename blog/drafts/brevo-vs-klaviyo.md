@@ -46,8 +46,9 @@ unit: $
 Klaviyo Email: 350
 Klaviyo Marketing: 430
 Brevo Professional: 499
-note: Klaviyo's prices are for 15,000 active profiles. Read on December 22, 2026.
 :::
+
+Klaviyo's prices are for 15,000 active profiles. Read on December 22, 2026.
 
 So the budget pick costs $149 a month more at this end. It isn't a perfect match, because Brevo's plan has extras that Klaviyo prices separately, such as phone support and ten seats. Klaviyo also charges for personalization on your website, from $100 a month. Still, a store that outgrows Standard should price both before staying put.
 
@@ -110,8 +111,6 @@ Budget and depth both describe the machinery. Neither tells you what to say abou
 [Claritia](/solutions/ecommerce) helps with that side. You can ask for "a spring repotting campaign for people who bought twice but not lately." It finds that group, drafts the emails and posts, and waits for you to check them.
 
 ![A group of quiet regular customers found from one plain sentence in Claritia](/assets/blog/ui/ui-email-segment.webp)
-
-*A group described in plain words and filled in by Claritia. The customers are sample data.*
 
 The price follows your emails, as Brevo's does. The plant shop's 2,500 people would cost $49 a month and its later 15,000 would cost $89, at four emails a month and billed monthly. Social accounts and forms are part of it.
 

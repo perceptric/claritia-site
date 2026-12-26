@@ -78,8 +78,9 @@ series: ActiveCampaign Starter, billed yearly | Mailchimp Standard, billed month
 15,000: 231 | 230
 25,000: 391 | 310
 50,000: | 450
-note: Read on activecampaign.com and mailchimp.com on December 22, 2026. ActiveCampaign's page only shows prices for yearly billing, so its month-to-month price will differ.
 :::
+
+Read on activecampaign.com and mailchimp.com on December 22, 2026. ActiveCampaign's page only shows prices for yearly billing, so its month-to-month price will differ.
 
 Somewhere between 5,000 and 10,000 contacts the two swap places, and Starter isn't sold above 25,000.
 
@@ -166,8 +167,6 @@ The driving school lands on the third line. Sketch 2 would run on ActiveCampaign
 It drafts the steps and the emails, and you read each one before it's switched on.
 
 ![Claritia's email screen, where readers who opened get one email and everyone else gets another](/assets/blog/ui/ui-app-email.webp)
-
-*A four-email follow-up in Claritia, waiting for a person to approve it. The brand is sample data.*
 
 It handles the first two sketches well. For long, finely tuned paths with predictive timing, ActiveCampaign is the stronger tool, and Claritia has no pipelines of its own.
 

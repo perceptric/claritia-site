@@ -106,8 +106,9 @@ Claritia Growth: 49
 Averi Solo: 99
 Writesonic Essentials: 99
 Okara AI CMO Lite: 129
-note: These tools do different jobs, so the chart shows what you'd spend and says nothing about value. Read on December 22, 2026.
 :::
+
+These tools do different jobs, so the chart shows what you'd spend and says nothing about value. Read on December 22, 2026.
 
 ### 1. Okara
 
@@ -148,8 +149,6 @@ We make this one, and it starts where the strategy ends. Give it a line from you
 It keeps notes on your goals, your readers and your tone. You can open them and fix anything that's wrong.
 
 ![The notes Claritia keeps on a brand's voice, its readers and its goals for spring](/assets/blog/ui/ui-ai-notes.webp)
-
-*Goals and voice, saved where a person can edit them. The brand is sample data.*
 
 Growth is $49 a month for the whole team, and nothing is sent until an owner agrees. Going by their pages, it's the only one of the six that puts email, posts and a form into the same plan.
 

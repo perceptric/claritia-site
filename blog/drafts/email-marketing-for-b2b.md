@@ -193,8 +193,6 @@ How [Claritia](/solutions/b2b-services) fits in depends on which CRM you use:
 
 ![The same contact in HubSpot and Claritia, with a new job title showing in both](/assets/blog/ui/ui-email-crm-sync.webp)
 
-*A job title changed in one place and updated in the other. The person and company are sample data.*
-
 If Salesforce is the only reason you'd choose Scale, $399 is a lot to pay for a connection. Our guide to [email marketing for Salesforce](/blog/email-marketing-for-salesforce) compares other tools that link up with it. And if lead scoring is a must, [HubSpot's Marketing Hub](https://www.hubspot.com/pricing/marketing) has it from Professional, which is $890 a month billed monthly plus a required $3,000 for onboarding. We read that on December 22, 2026.
 
 For help choosing between tools, see our comparison of [B2B email marketing software](/blog/b2b-email-marketing-software).

@@ -48,7 +48,6 @@ Do you have a date? | *June 14* / Not yet
 How many guests? | Under 50 / *50 to 120* / More
 Your budget | $20k / *$35k* / $50k and up
 button: Send it to the studio
-note: The form Nora and Sam find on your studio's site (a sample).
 :::
 
 Typeform makes a form like that look lovely. You could still find yourself looking around, for any of these reasons:
@@ -88,7 +87,6 @@ right: You plan for your busiest month
 60 answers, so a 100-response plan looks safe | 140 answers in January, so you know 100 won't do
 Your form closes in the week everyone's writing | Your form stays open all through engagement season
 You upgrade in a hurry | You already know what you'll pay
-note: The numbers are made up for your wedding studio, but your own results page will show you the same pattern.
 :::
 
 Averages are sneaky like that. They hide the very weeks when a limit hurts you.
@@ -116,7 +114,7 @@ A few things might surprise you in there:
 - **Paying more can remove the limit.** Paperform's first paid plan costs the most in the table, and its submissions are unlimited within fair use.
 - **SurveyMonkey counts by the year.** Its 15,000 responses come to about 1,250 a month.
 
-If you put the monthly limits next to each other, you can see how small a hundred really is:
+If you put the monthly limits next to each other, you can see how small a hundred really is. SurveyMonkey counts 15,000 a year, so we split that over 12 months, and Tally and Paperform are unlimited within fair use:
 
 :::chart
 title: Responses a month on the first paid plan
@@ -129,14 +127,13 @@ Claritia Growth: 2,000
 Fillout Starter: 2,000
 Cognito Forms Pro: 2,000
 Zoho Forms Basic: 10,000
-note: SurveyMonkey's number is its 15,000 a year split over 12 months. Tally and Paperform aren't here because theirs are unlimited within fair use.
 :::
 
 Now let's go through them one at a time, starting with ours.
 
 ## 1. Claritia
 
-If you've ever answered a couple's message three days late and felt awful about it, [Claritia](/) was built for you. It's ours, so do read this part with that in mind. You get email, social, forms and campaigns on one platform, and your forms can show one question at a time, like Typeform's.
+[Claritia](/) is an agentic marketing platform for email, social posts, forms and campaigns, and its forms can show one question at a time, like Typeform's. It's ours, so do read this part with that in mind. It's for you if you've ever answered a couple three days late and felt awful about it.
 
 You'll notice the bigger difference after submit. Nora and Sam could send you their date and venue at 11 at night and find an email waiting for them, and one of you takes over in the morning.
 
@@ -146,7 +143,6 @@ subject: June 14 sounds lovely, and here's what happens next
 Hi Nora and Sam, thank you for telling us about your day. We'd love to help you plan it.
 One of our three planners will write to you before noon tomorrow. Until then, here's how we work and what's in each package.
 button: See the packages
-note: A sample of the email your couple gets while you're asleep.
 :::
 
 Claritia is a good match if you'd like to:
@@ -163,7 +159,6 @@ If you only need the form itself, and you're happy answering every message by ha
 You don't have to copy your old form question by question, either. You can tell Claritia what it's for and see what comes back:
 
 :::window form
-You type one sentence, and your form comes together while you watch. This is Claritia with sample data.
 :::
 
 ### Key features
@@ -175,8 +170,6 @@ You type one sentence, and your form comes together while you watch. This is Cla
 - **High limits:** 2,000 submissions a month on Growth, and no limit on Scale.
 
 ![Claritia reading a website's colors, font, buttons and fields to style a form](/assets/blog/ui/ui-forms-read-from-acme-com.webp)
-
-*Claritia reads your website's colors, font, buttons and fields, then styles the form to match.*
 
 ### Pros
 
@@ -207,7 +200,7 @@ And if one busy month needs more emails, you can add packs from $10 a month for 
 
 ## 2. Fillout
 
-[Fillout](https://www.fillout.com/) is the closest you'll get to Typeform at a lower price, so it's a sensible first stop. It gives you plenty of responses, and room for as many builders as you like.
+[Fillout](https://www.fillout.com/) is an online form builder, and it's the closest you'll get to Typeform at a lower price. That makes it a sensible first stop. It gives you plenty of responses, and room for as many builders as you like.
 
 The free plan takes 1,000 responses a month, which is ten times what Typeform Basic includes. Every plan has unlimited seats too, so all three of you could edit the inquiry form without paying for it.
 
@@ -252,12 +245,11 @@ So Starter costs about half of what you'd pay for Typeform Basic, and it takes 2
 title: What one answer costs you when you use the whole plan
 28¢ | on Typeform Basic, at 100 a month
 0.75¢ | on Fillout Starter, at 2,000 a month
-note: Worked out from each plan's price billed yearly: $28 for 100, and $15 for 2,000.
 :::
 
 ## 3. Tally
 
-What if you expect a lot of answers and you'd rather not pay at all? Then you'll want to look at [Tally](https://tally.so/). It suits you if you're a maker or a small team, because the free plan has no set cap on your forms or submissions, as long as you stay within fair use.
+[Tally](https://tally.so/) is a form builder with no set cap on forms or submissions on its free plan, as long as you stay within fair use. It suits you if you're a maker or a small team, you expect a lot of answers, and you'd rather not pay at all.
 
 If you've ever written a document, you already know how to use it. You type your questions, then drop in blocks where you need them, such as:
 
@@ -303,7 +295,7 @@ The catch is the look. Your form will read like a neat page of text. If Typeform
 
 ## 4. Paperform
 
-Some couples need to see your work before they'll tell you their budget. (Fair enough. You'd want to look around first too.) [Paperform](https://paperform.co/) suits you if you have something to explain or sell before you ask for details, because you mix images and text with your questions and your form can double as a landing page.
+[Paperform](https://paperform.co/) is a form builder that mixes images and text with your questions, so your form can double as a landing page. It suits you if couples need to see your work before they'll tell you their budget. (Fair enough. You'd want to look around first too.)
 
 For your wedding studio, one page could take a couple all the way from looking to paying:
 
@@ -347,7 +339,7 @@ If you'd rather keep Typeform's rhythm, you can switch to a mode that shows one 
 
 ## 5. Jotform
 
-Do you like having a ready-made answer for everything? You'll feel at home in [Jotform](https://www.jotform.com/), especially if you build your forms alone. You swap Typeform's minimal style for sheer range.
+[Jotform](https://www.jotform.com/) is a form builder with a ready-made answer for almost everything. You'll feel at home in it if you build your forms alone. You swap Typeform's minimal style for sheer range.
 
 You'll find businesses, schools, nonprofits and public agencies using it. Without writing any code, you can add:
 
@@ -389,7 +381,7 @@ Before you fall for it, there's one thing you should know about users. It has th
 
 ## 6. Zoho Forms
 
-If your day already happens inside Zoho, [Zoho Forms](https://www.zoho.com/forms/) saves you a lot of copying. You'd also have to work hard to fill it up, because paid plans start at 10,000 submissions a month, or 100 times what Typeform Basic allows you.
+[Zoho Forms](https://www.zoho.com/forms/) is an online form builder that saves you a lot of copying if your day already happens inside Zoho. You'd also have to work hard to fill it up, because paid plans start at 10,000 submissions a month, or 100 times what Typeform Basic allows you.
 
 You give up some flair for that room. In return, you get some practical extras:
 
@@ -436,7 +428,7 @@ For prices, see their pricing page.
 
 ## 7. Cognito Forms
 
-Anything that needs adding up is where [Cognito Forms](https://www.cognitoforms.com/) will make your life easier. Quotes, orders, rentals: its calculations and repeating sections handle your totals well.
+[Cognito Forms](https://www.cognitoforms.com/) is an online form builder for anything that needs adding up. If you take quotes, orders or rentals, its calculations and repeating sections will make your life easier.
 
 Say your studio also rents out chairs and lanterns. You know how those emails go, with six messages back and forth over the number of chairs. With Cognito Forms, a couple could:
 
@@ -451,7 +443,6 @@ White chairs at $4 | 80
 Paper lanterns at $6 | 20
 Your total | $440
 button: Pay and reserve
-note: A sample rental form for your studio. 80 chairs and 20 lanterns come to $440.
 :::
 
 It costs you little to get going, too. You can take payments on the free plan, and the first paid plan is one of the cheapest on this page.
@@ -486,7 +477,7 @@ Funny enough, the free plan already takes as many entries as the Typeform Basic 
 
 ## 8. SurveyMonkey
 
-Maybe your Typeform isn't bringing in leads at all, and you mostly use it to ask past couples how the day went. Then [SurveyMonkey](https://www.surveymonkey.com/) deserves your attention. It's built for research more than for collecting leads.
+[SurveyMonkey](https://www.surveymonkey.com/) is a survey tool, built for research more than for collecting leads. It deserves your attention if you mostly use Typeform to ask past couples how the day went.
 
 It helps you when you want to:
 
@@ -533,7 +524,6 @@ A whole year of Advantage costs you less than four months of Standard. If you on
 title: Two ways you could pay SurveyMonkey
 $468 | for a whole year of Advantage
 $596 | for four months of Standard
-note: Standard is $149 a month, so four months come to $596.
 :::
 
 ## Which Typeform alternative should you pick?
@@ -550,7 +540,6 @@ For your wedding studio, it comes down to one question. Are you short of respons
 
 :::photo flower-buckets
 note: form | Nora wants roses in June | Sent at 11:04 in the evening
-In your busiest weeks you'll be out choosing flowers, so it helps if the first reply doesn't have to wait for you.
 :::
 
 You might also decide to stay with Typeform, and there are good reasons to:

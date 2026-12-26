@@ -59,8 +59,6 @@ With Salesforce connected, leads, contacts and accounts come in every five minut
 
 ![A form answer in Claritia going to HubSpot, a team chat and a spreadsheet](/assets/blog/ui/ui-forms-integrations.webp)
 
-*Where a form answer can go in Claritia. The person and channel names are sample data.*
-
 It's careful with your Salesforce setup, too. It leaves the owner and lead status alone, and slows down when your account gets close to its daily limit for connected apps.
 
 **Where it falls short:** the sync is on Scale only, so the entry price is $399 a month. If you have 800 contacts and send one newsletter, that's far too much. Claritia doesn't score leads, and it can't be your CRM.
@@ -84,8 +82,9 @@ series: ActiveCampaign Enterprise | Claritia
 5,000 contacts: 375 | 319
 10,000 contacts: 589 | 319
 25,000 contacts: 879 | 319
-note: Claritia's price is the Scale plan, which covers 200,000 emails a month. ActiveCampaign's was read on December 22, 2026.
 :::
+
+Claritia's price is the Scale plan, which covers 200,000 emails a month. ActiveCampaign's was read on December 22, 2026.
 
 Up to 2,500 contacts, ActiveCampaign costs less. From 5,000 upward, Claritia does. Our [guide to ActiveCampaign's prices](/blog/activecampaign-pricing) covers the plans underneath Enterprise.
 

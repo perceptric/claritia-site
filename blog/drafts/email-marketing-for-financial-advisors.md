@@ -202,8 +202,6 @@ Nothing in [Claritia](/solutions/consulting) goes out until an owner says yes. B
 
 ![Claritia's approval card for an email, showing its subject, how many people get it and the send time](/assets/blog/ui/ui-ai-approval.webp)
 
-*The last check before an email goes out. The restaurant email and the numbers are sample data.*
-
 A sensible house rule is that the owner presses the button only after compliance has replied in writing. When you ask the AI for a draft, add this line: "Use only the facts I've given you. No numbers, no forecasts, no promises." Then read it closely, because AI can still slip one in. Keep client details out of the request as well.
 
 Please be clear with your firm about the limits. Claritia isn't a compliance archive, and we make no claim about your regulator's record-keeping rules. Your firm has to keep those copies its own way. If it has a tool on its approved list with archiving built in, use that one, and borrow the emails from this page.

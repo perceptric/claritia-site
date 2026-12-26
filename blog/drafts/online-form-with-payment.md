@@ -59,8 +59,6 @@ In [Claritia](/platform/forms), a payment can set off the next email by itself. 
 
 ![A catering quote for 40 guests that adds up to $2,560 and asks for a 20% deposit of $512](/assets/blog/ui/ui-forms-catering-quote.webp)
 
-*The form adds up the quote, then charges the deposit through Stripe. This is sample data.*
-
 - **A deposit here:** the form works out the total and charges a share of it, such as 20% now. There's a [deposit request template](/templates/general-deposit-request) to begin with.
 - **Tickets here:** the [event registration template](/templates/events-registration) adds up several ticket types. We don't list a setting that stops sales at a set number, so you'd keep an eye on the count.
 - **Processors:** [Stripe](/integrations/stripe), [PayPal](/integrations/paypal) and [Square](/integrations/square). The money goes to your own account, and we never hold it.

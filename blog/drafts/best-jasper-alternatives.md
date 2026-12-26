@@ -48,8 +48,9 @@ Claude Pro, three accounts: 60
 Claritia: 49
 Buffer Team, four channels: 48
 Copy.ai Chat: 29
-note: Billed monthly, read on December 22, 2026. Simplified shows only a yearly rate, so it's in the table below. These tools do different jobs.
 :::
+
+Billed monthly, read on December 22, 2026. Simplified shows only a yearly rate, so it's in the table below. These tools do different jobs.
 
 A low bar isn't always the bargain. Copy.ai and Claude would still need an email tool and a scheduler beside them, while Claritia AI, Blaze and Buffer include at least one of those jobs in the price.
 
@@ -75,8 +76,6 @@ We make Claritia, so please read our section with that in mind. Its gaps are lis
 You type what you're trying to do, such as "Fill the sunrise tours in May." Claritia AI plans the pieces, then writes the emails, posts and sign-up form in your brand's voice. Everything lands on one calendar, where an owner approves it.
 
 ![Claritia writing two versions of an email, with the finished design beside the chat](/assets/blog/ui/ui-email-write.webp)
-
-*Ask for an email in the chat and edit the result beside it. The coffee brand is sample data.*
 
 **What works well:** the writing and the sending share one home, so nobody has to paste a caption into another app. Teammates are free on every plan. It learns your tone, colors and fonts from your website, and you can read and fix what it learned.
 

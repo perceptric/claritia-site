@@ -70,8 +70,6 @@ Type the goal, such as "Fill ten midweek grooming slots in April," and Claritia 
 
 ![A month of social posts laid out on Claritia's calendar](/assets/blog/ui/ui-social-calendar.webp)
 
-*March in the social calendar, with 16 posts placed for a sample brand.*
-
 **It takes off your plate:** the planning, the first drafts and the follow-up email when someone fills in the form. It also shows which piece brought people in, so the next plan starts from something real.
 
 **It leaves with you:** the final yes. Nothing is sent or published until an owner approves it.

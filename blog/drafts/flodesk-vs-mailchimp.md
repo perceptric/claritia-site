@@ -96,8 +96,9 @@ January to March, 1,400 people: 46 | 45
 April to June, 2,400 people: 46 | 60
 July to September, 4,000 people: 46 | 100
 October to December, 6,000 people: 46 | 135
-note: Monthly billing at the full prices we read on December 22, 2026.
 :::
+
+Monthly billing at the full prices we read on December 22, 2026.
 
 In January the two bills are a dollar apart. By October, Mailchimp's is nearly three times the size. Added up:
 
@@ -167,8 +168,6 @@ The florist's bridal fair needs more than one beautiful email. In most email too
 With [Claritia](/) you'd write "Invite brides to our open studio on March 6." It has already picked up your colors, fonts and way of speaking from your website. Back come two versions of the email, along with the posts and the form, and you change whatever doesn't feel like you.
 
 ![Claritia showing an email draft beside the request that made it](/assets/blog/ui/ui-email-write.webp)
-
-*The request is on the left and the draft is on the right, ready for changes. The coffee brand is sample data.*
 
 Claritia costs $49 a month to begin with, and a list of 6,000 comes to $69 at four emails a month. For email alone, Flodesk is the lower price and has the more artful templates.
 

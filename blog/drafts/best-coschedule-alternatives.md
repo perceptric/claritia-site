@@ -62,8 +62,6 @@ On most calendars, a book launch turns into a pile of separate entries that you 
 
 ![A five-day launch in Claritia, listing the emails, posts and form planned for each day](/assets/blog/ui/ui-campaigns-calendar.webp)
 
-*One line at the top, nine pieces below it. This spring menu is sample data.*
-
 Tasks for people sit in the plan as well, so "print the table cards" can have a name beside it.
 
 **Where it falls short:** this isn't a full project manager, so a year of print schedules belongs somewhere else. Blog articles have to be written elsewhere too. Pinterest is missing, which hurts for food. A sixth account moves you up to Pro, and a second brand would need its own plan.

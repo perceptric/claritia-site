@@ -64,8 +64,9 @@ series: SendGrid | Mailgun
 100,000, own IP: 89.95 | 90
 200,000 emails: 249 | 200
 300,000 emails: 249 | 310
-note: Read on December 22, 2026. Above 100,000, SendGrid is its 300,000-email Pro plan. Mailgun is Scale plus extra emails at $1.10 per 1,000, worked out by us. A larger Mailgun plan may cost less, so ask for a price.
 :::
+
+Read on December 22, 2026. Above 100,000, SendGrid is its 300,000-email Pro plan. Mailgun is Scale plus extra emails at $1.10 per 1,000, worked out by us. A larger Mailgun plan may cost less, so ask for a price.
 
 Here's what's behind those bars:
 
@@ -191,8 +192,6 @@ In many small companies, whoever asks for changes to the receipt also runs the n
 Welcome emails, launches and social posts live there too, all in one brand.
 
 ![A receipt, a sending call and a delivery log in Claritia](/assets/blog/ui/ui-email-transactional.webp)
-
-*Claritia's view of an order receipt, using a sample coffee brand.*
 
 It costs more per email on monthly billing:
 

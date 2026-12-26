@@ -47,8 +47,9 @@ No X: 199 | 67
 2 on X: 257 | 87
 4 on X: 315 | 107
 8 on X: 431 | 147
-note: Billed monthly. Vista Social adds $29 for each X profile and Metricool adds $10. Read on December 22, 2026.
 :::
+
+Billed monthly. Vista Social adds $29 for each X profile and Metricool adds $10. Read on December 22, 2026.
 
 Both lines climb. With Metricool, though, eight X accounts still cost less than Vista Social does with none.
 
@@ -103,8 +104,6 @@ Our starting point was the X fee. After that, a tool had to offer approvals, sep
 Think of the clients who ask for "a bit of everything." With [Claritia](/platform/campaigns), one sentence about the wedding venue's open day turns into posts for LinkedIn, Instagram, X and Facebook, an email to couples and a page where they can ask to visit. You approve the lot, and the results show which piece brought people in.
 
 ![Claritia showing one idea written four ways, for LinkedIn, Instagram, X and Facebook](/assets/blog/ui/ui-social-posts.webp)
-
-*Each network gets its own version, with X in the same price. The brand is made up.*
 
 - **Where it shines:** replacing a scheduler and an email tool for the same client.
 - **Where it falls short:** you'd lose reviews, listening, private messages and most video networks. Each client needs a separate plan, so for social alone it costs more than most tools here.

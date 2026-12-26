@@ -67,8 +67,9 @@ series: HubSpot Starter | Mailchimp Standard
 3 people: 60 | 45
 4 people: 80 | 45
 5 people: 100 | 45
-note: Full monthly prices. HubSpot includes 1,000 marketing contacts and 5,000 emails. Mailchimp's price covers up to 1,500 contacts, 18,000 emails and five logins.
 :::
+
+Full monthly prices. HubSpot includes 1,000 marketing contacts and 5,000 emails. Mailchimp's price covers up to 1,500 contacts, 18,000 emails and five logins.
 
 A couple running a business together would pay HubSpot $40 and get a CRM with it, which is good value. Five people would pay $100 for the same thing.
 
@@ -159,8 +160,6 @@ If you're torn, start with the smaller commitment. You can add a CRM to an email
 [Claritia](/) has no CRM, and that's on purpose. It does the campaign side, and from the Growth plan it keeps contacts matched with HubSpot. If a job title changes in HubSpot, it changes in Claritia, and the other way round.
 
 ![A contact shown in both HubSpot and Claritia with matching details](/assets/blog/ui/ui-email-crm-sync.webp)
-
-*The same person in HubSpot and Claritia, kept in step. The people and brand are sample data. Salesforce sync comes with the Scale plan.*
 
 For that cleaning company, the split could look like this:
 

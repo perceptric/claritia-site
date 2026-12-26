@@ -58,8 +58,9 @@ series: Social Champ Growth | SocialPilot Agency | Claritia
 10 accounts: 90 | 80 | 149
 15 accounts: 135 | 80 | 149
 20 accounts: 180 | 80 | 399
-note: Billed monthly. Claritia's plans also include 10,000, 50,000 or 200,000 emails. Read on December 22, 2026.
 :::
+
+Billed monthly. Claritia's plans also include 10,000, 50,000 or 200,000 emails. Read on December 22, 2026.
 
 Our own line isn't flattering at 20 accounts. If you only need posts, SocialPilot is the one that stays calm as you grow.
 
@@ -74,8 +75,6 @@ We asked each pricing page the two questions that shape a Publer bill: what does
 Social schedulers stop at the post. For the escape room's new "haunted library" game, [Claritia](/platform/campaigns) would write the posts, an email to past players and a page where people join the first-week list. You get all of it as drafts, and an owner approves each one.
 
 ![A landing page written by Claritia for a spring tasting night, with an email box and a sign-up button](/assets/blog/ui/ui-forms-landing-page.webp)
-
-*A sign-up page drafted from one line. The restaurant is sample data.*
 
 Growth fits the escape room today. It's $49 a month with room for five accounts and 10,000 emails, and yearly billing brings it down to $39.
 

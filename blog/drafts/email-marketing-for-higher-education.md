@@ -179,8 +179,6 @@ Telling people they've been admitted when they haven't is about the worst mistak
 
 ![A shared task list in Claritia, showing what's done, what's in review and who has each job](/assets/blog/ui/ui-campaigns-team.webp)
 
-*Everyone can see who's doing what. The restaurant campaign and its people are sample data.*
-
 It isn't an admissions system. It has no link to student records, and we don't claim that it meets a particular student privacy law, so show your privacy office what you plan to store before you begin. If you already have an admissions CRM that sends good emails, keep it for applicants and use Claritia for open days, parents and alumni.
 
 Here's the bill for Larkhill in a busy month:

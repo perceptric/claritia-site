@@ -110,8 +110,6 @@ Sometimes the wish for a "more powerful" tool is really a wish for more hands. T
 
 ![Two versions of an email tested in Claritia, with the winner sent to the rest](/assets/blog/ui/ui-email-ab-test.webp)
 
-*A subject line test in Claritia. The numbers and brand are sample data.*
-
 In price it lands between the other two: $59 a month for her 5,000 contacts at four emails each, billed monthly, with every coach able to log in. MailerLite is cheaper for plain email. ActiveCampaign is stronger for anything that hands over to a salesperson, because Claritia has no pipeline or lead scoring.
 
 ## FAQs about MailerLite vs ActiveCampaign

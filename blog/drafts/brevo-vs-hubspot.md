@@ -66,8 +66,9 @@ title: First-year cost of each company's Professional plan
 unit: $
 Brevo Professional: 5988
 HubSpot Professional: 13680
-note: Brevo is 12 x $499 for up to 150,000 emails a month. HubSpot is 12 x $890 plus $3,000 onboarding, for 2,000 marketing contacts and up to 20,000 emails a month. Read on December 22, 2026.
 :::
+
+Brevo is 12 x $499 for up to 150,000 emails a month. HubSpot is 12 x $890 plus $3,000 onboarding, for 2,000 marketing contacts and up to 20,000 emails a month. Read on December 22, 2026.
 
 Brevo's plan has WhatsApp, popups, contact scoring and phone support, with ten seats. HubSpot's has social posting, ad tools, custom reports and a much richer CRM, with three seats.
 
@@ -119,8 +120,6 @@ Sometimes "we need a bigger tool" really means "nothing is going out." A CRM won
 [Claritia](/compare/hubspot) helps with the making. The groomer could type "Fill our quiet Tuesdays in February," and get an email to past clients, a week of posts and a request form, all lined up on a calendar. They'd read through it with a coffee and approve the good parts.
 
 ![A form answer in Claritia starting two different follow-ups](/assets/blog/ui/ui-forms-follow-up.webp)
-
-*What happens after someone fills in a quote form. This example uses sample data, and the Slack message needs Growth or higher.*
 
 The Growth plan costs $49 a month. You get 10,000 emails, five social accounts and no limit on contacts or logins. That sits between Brevo and HubSpot in price. It has no CRM, so teams who need one connect it to [HubSpot](/integrations/hubspot) and use HubSpot's side for sales.
 

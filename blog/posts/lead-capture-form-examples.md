@@ -93,8 +93,6 @@ For a head start, here's our [demo request template](/templates/category/demo-re
 
 [![The first page of Claritia's SaaS demo request template form](/assets/blog/ui/tpl-saas-demo-request.webp)](/templates/saas-demo-request)
 
-*The first page of questions in Claritia's SaaS demo request template.*
-
 ### 2. Quote request form
 
 Quotes take you real work to write, and your customers know it. They'll answer more here than on almost any other form, as long as they can see how each question affects the price.
@@ -125,7 +123,6 @@ How many guests? | 90
 Where is it? | The old boathouse
 Budget for food | Under $5k / *$5k to $8k* / Over $8k
 button: Send me a quote
-note: A sample of your wedding quote form. If Priya had picked "Office lunch", the guest and venue questions wouldn't show.
 :::
 
 You can start from a [quote request template](/templates/category/quote) and swap in your own services.
@@ -152,8 +149,6 @@ There's a [consultation template](/templates/category/consultation) if you'd rat
 
 [![The first page of Claritia's consulting discovery template form](/assets/blog/ui/tpl-consulting-discovery.webp)](/templates/consulting-discovery)
 
-*The first page of questions in Claritia's consulting discovery template.*
-
 ### 4. Newsletter signup form
 
 A newsletter is the smallest thing you can ask someone to say yes to, so your form should be just as small.
@@ -176,7 +171,6 @@ It also helps people to know what they'll get and how often. "Seasonal menus and
 title: Seasonal menus and party ideas, once a month
 Email | leo@example.com
 button: Send me the next one
-note: Your whole newsletter form (a sample). Leo is done before he has time to change his mind.
 :::
 
 Our [newsletter signup template](/templates/category/newsletter) is nearly this short already.
@@ -218,7 +212,6 @@ Your registration form has two jobs: it saves the person a seat, and it helps yo
 
 :::photo talk-audience
 note: chat | "How do you feed 90 people on time?" | A question from the sign-up form
-When you've read their questions the night before, you walk on stage knowing what the room wants.
 :::
 
 **Next step:** You send a confirmation with a calendar invite, then a reminder before you start.
@@ -296,8 +289,6 @@ You can build yours from a [calculator template](/templates/category/calculator)
 
 ![A Claritia catering quote form that prices options as people answer and takes a deposit with Stripe](/assets/blog/ui/ui-forms-catering-quote.webp)
 
-*A quote form that prices each choice as the lead answers, then takes a deposit with Stripe.*
-
 ### 10. Waitlist form
 
 A waitlist keeps interest alive when you can't say yes yet. People easily forget they joined (you've done it too), so your message afterward matters as much as the form.
@@ -322,7 +313,6 @@ from: Your catering company
 subject: You're on the list for June
 Hi Amara, June is full for now, and you're on our waitlist for the 14th.
 If a date opens up, you'll hear from us first. Either way, we'll write by April 1, so you're never left guessing.
-note: A sample waitlist email. It gives a date, so nobody has to chase you.
 :::
 
 You can start from a [waitlist template](/templates/category/waitlist) and add that last line yourself.
@@ -344,7 +334,7 @@ Here are all ten together, so you can see how ready the person usually is, how m
 | Price calculator | Medium | Varies | A deposit or a call |
 | Waitlist | Low | 2 to 4 | Confirmation email |
 
-The more someone wants from you, the more you can ask. It's easier to see when you line up the most fields each form can carry:
+The more someone wants from you, the more you can ask. It's easier to see when you line up the most fields each form can carry (a price calculator depends on your prices, so it isn't here):
 
 :::chart
 title: The most fields you'd put on each form
@@ -358,7 +348,6 @@ Content download: 4
 Callback request: 4
 Waitlist: 4
 Newsletter signup: 2
-note: The top of each range in the table above. A price calculator isn't here, because it depends on your prices.
 :::
 
 If you're between two sizes, it helps to picture your visitor:
@@ -403,7 +392,6 @@ You wrote the rest of the form with care, so it's nice when the last line sounds
 Someone ordering an office lunch from you shouldn't have to answer "What's your wedding date?" Conditional logic hides a question until an earlier answer calls for it.
 
 :::figure logic
-One answer opens the next question, and everyone else gets a shorter form from you.
 :::
 
 ### 6. Leaving the form open to spam
@@ -415,7 +403,6 @@ Bots fill in public forms, and then you have to sort the real leads from the jun
 Every example above starts as a free template in [Claritia](/), so you can change the questions and skip the blank page. You can also describe your form in one sentence, or let Claritia read your website and build one.
 
 :::window form
-You type what you need, and the questions appear for you to change. This is Claritia with sample data.
 :::
 
 It drafts your follow-up emails in your brand's voice too, and you approve them before anything goes out.

@@ -47,7 +47,6 @@ title: Three free-plan caps you might meet first
 5 | forms you can keep
 10 | payments a month
 500 | submissions stored in total
-note: From Jotform's Starter plan, checked November 2026.
 :::
 
 The storage cap is the one that might surprise you. It doesn't reset each month, so a steady form can fill it even if you never go over 100 submissions.
@@ -91,7 +90,6 @@ Parent's email | carla@example.com
 Age group | Under 8 / *Under 10* / Under 12
 Can you help on match days? | *I'll bring oranges* / Not this season
 button: Register and pay
-note: The form your club's families fill in each August (a sample).
 :::
 
 You have few forms and few submissions, so at a glance almost any plan looks big enough. The row that decides yours is payments.
@@ -104,7 +102,6 @@ Bronze: 100
 Your club in August: 120
 Silver: 250
 Gold: 1,000
-note: Your made-up club next to Jotform's monthly payment limits.
 :::
 
 To find your own deciding row, you can write down a few numbers for your busiest month:
@@ -169,7 +166,6 @@ This is where your soccer club ends up, with room for all 120 payments. If you'r
 
 :::photo hands-in-the-air
 note: check | 120 families registered | Every payment went through
-Once your plan has room for sign-up week, you can get back to the fun part.
 :::
 
 If you're torn between Bronze and Silver, this is the one we'd point you to. You may never need the extra room, but at $5 a month you won't mind having it.
@@ -202,7 +198,6 @@ You won't find a public price, so you'd ask Jotform's sales team for a quote. Yo
 - **Extra help:** You get service level agreements, dedicated support and professional services.
 
 :::figure consent
-With data residency, you decide which part of the world your answers are stored in.
 :::
 
 It's the only Jotform plan made for a team, so you'd be asking for a quote even if all you need is a second login.
@@ -253,7 +248,6 @@ series: Billed monthly | Billed yearly
 Bronze: 39 | 34
 Silver: 49 | 39
 Gold: 129 | 99
-note: What you'd pay Jotform each month, checked November 2026.
 :::
 
 Monthly can still be the cheaper choice for you if you only need Jotform for one season and cancel after it.
@@ -310,14 +304,11 @@ You have plenty to choose from, and the right one depends on the limit you've ru
 [Claritia](/) is one of them, and since it's ours, you'll want to weigh this part accordingly. It's made for small teams who share the work, so you get unlimited forms and unlimited teammates on every plan. After someone submits, it can start your follow-up email, and from Growth it can add the lead to your CRM too.
 
 :::window tasks
-You and your teammates can see who's doing what, and nobody has to borrow a login. This is Claritia with sample data.
 :::
 
 When your form is ready, you decide where people find it. You could put it on your club's site, for instance, and print a code for the clubhouse door.
 
 ![Claritia's Share screen, with the form link, the embed code and the ways a form can show](/assets/blog/ui/ui-forms-share.webp)
-
-*Once a Claritia form is ready, you share it by link, embed it with one script tag or print its QR code.*
 
 Your price depends on how many emails you send, and social posts are included:
 

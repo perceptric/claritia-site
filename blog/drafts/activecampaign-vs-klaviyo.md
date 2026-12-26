@@ -64,8 +64,9 @@ series: ActiveCampaign Starter | Klaviyo Email
 10,000 contacts: 149 | 150
 15,000 contacts: 231 | 350
 25,000 contacts: 391 | 400
-note: ActiveCampaign is billed yearly and Klaviyo monthly, because those are the prices each one shows. Read on December 22, 2026.
 :::
+
+ActiveCampaign is billed yearly and Klaviyo monthly, because those are the prices each one shows. Read on December 22, 2026.
 
 On a small list ActiveCampaign costs less, and at 1,000 contacts it's half the price. The two run side by side at 10,000, and Klaviyo takes a big step up at 15,000. On these plans, both cap your sending at ten times your list.
 
@@ -113,8 +114,6 @@ Both tools wait for you to decide what to say. For a small team, that's often th
 [Claritia](/platform/email) starts from the other end. You type something like "Follow up with people who download our cleaning checklist," and it drafts the emails, sets the days between them and asks for your approval. The form and the social posts for the same campaign can come from that one request.
 
 ![A follow-up workflow in Claritia that splits by who opened the first email](/assets/blog/ui/ui-app-email.webp)
-
-*A four-email follow-up waiting for approval in Claritia. The brand is sample data.*
 
 You pay for emails, so 5,000 people cost $59 a month and 10,000 cost $79 at four emails a month each, billed monthly. Everyone on your team can log in.
 

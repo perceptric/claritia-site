@@ -137,8 +137,6 @@ That's the point where [Claritia](/platform/campaigns) can help. You'd type "fil
 
 ![One week in Claritia with emails, a form and social posts side by side on the same calendar](/assets/blog/ui/ui-campaigns-calendar.webp)
 
-*A week with emails and posts together. The restaurant in the picture is sample data.*
-
 It costs $49 a month, or $39 billed yearly, with 10,000 emails and five social accounts. It posts to LinkedIn, Instagram, X and Facebook, so if you're big on TikTok or Pinterest, a sheet with Buffer will suit you better. We've also compared seven kinds of [marketing calendar software](/blog/marketing-calendar-software) if you'd like to look around.
 
 ## FAQs about content calendar templates

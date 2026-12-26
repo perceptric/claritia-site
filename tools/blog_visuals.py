@@ -45,6 +45,8 @@ def parts(block: list, keys: tuple):
         k, sep, v = line.partition(":")
         if sep and k.strip() in keys:
             meta[k.strip()] = v.strip()
+        elif k.strip() == "note":
+            raise SystemExit(f"no captions, so put this in the text: {line[:80]}")
         else:
             rest.append(line)
     return meta, rest
@@ -53,9 +55,14 @@ def parts(block: list, keys: tuple):
 cells = lambda line: [c.strip() for c in line.split("|")]
 
 
-def wrap(kind: str, inner: str, caption: str, inline, extra: str = "") -> str:
-    cap = f"<figcaption>{inline(caption)}</figcaption>" if caption else ""
-    return f'<figure class="bl-vis bl-v-{kind}{extra}">{inner}{cap}</figure>'
+def wrap(kind: str, inner: str, extra: str = "") -> str:
+    return f'<figure class="bl-vis bl-v-{kind}{extra}">{inner}</figure>'
+
+
+def bare(name: str, left: list):
+    """Pictures have no captions: what a picture shows goes in the paragraph above it."""
+    if left:
+        raise SystemExit(f":::{name}: no captions, so take this line out: {left[0][:70]}")
 
 
 def drawing(name: str) -> str:
@@ -68,51 +75,54 @@ def figure(name, block, inline):
     if meta.get("title"):
         words = "".join(f"<p>{inline(r)}</p>" for r in rest)
         return f'<figure class="bl-vis bl-v-scene">{drawing(name)}<div class="bl-v-scene__t"><p class="bl-v-h">{inline(meta["title"])}</p>{words}</div></figure>'
-    return wrap("figure", f'<div class="bl-v-figure__d">{drawing(name)}</div>', " ".join(rest), inline)
+    bare(f"figure {name}", rest)
+    return wrap("figure", f'<div class="bl-v-figure__d">{drawing(name)}</div>')
 
 
 def window(name, block, inline):
+    bare(f"window {name}", block)
     w = windows.window(pick("window", name, WINDOWS))
-    return wrap("window", w, " ".join(block), inline, " bl-v-window--fit" if "rw-stack" in w else "")
+    return wrap("window", w, " bl-v-window--fit" if "rw-stack" in w else "")
 
 
 def photo(name, block, inline):
     meta, rest = parts(block, ("note",))
+    bare(f"photo {name}", rest)
     note = ""
     if meta.get("note"):
         ic, bold, small = cells(meta["note"])
         note = f'<div class="bl-note"><span class="bl-note__i">{icon(pick("photo note", ic, ICONS))}</span><span><b>{inline(bold)}</b><small>{inline(small)}</small></span></div>'
-    return wrap("photo", f'<div class="bl-v-photo__p">{kit.photo(name, big=True)}{note}</div>', " ".join(rest), inline)
+    return wrap("photo", f'<div class="bl-v-photo__p">{kit.photo(name, big=True)}{note}</div>')
 
 
 def steps(name, block, inline):
-    meta, rows = parts(block, ("title", "note"))
+    meta, rows = parts(block, ("title",))
     li = ""
     for n, row in enumerate(rows):
         ic, bold, small = (cells(row) + [""])[:3]
         li += f'<li style="--i:{n}"><span class="bl-v-ic">{icon(pick("steps", ic, ICONS))}</span><span><b>{inline(bold)}</b>{f"<small>{inline(small)}</small>" if small else ""}</span></li>'
     head = f'<p class="bl-v-h">{inline(meta["title"])}</p>' if meta.get("title") else ""
-    return wrap("steps", f'{head}<ol style="--n:{len(rows)}">{li}</ol>', meta.get("note", ""), inline, " bl-v-steps--row" if len(rows) <= 4 else "")
+    return wrap("steps", f'{head}<ol style="--n:{len(rows)}">{li}</ol>', " bl-v-steps--row" if len(rows) <= 4 else "")
 
 
 def compare(name, block, inline):
-    meta, rows = parts(block, ("left", "right", "note"))
+    meta, rows = parts(block, ("left", "right"))
     rows = [cells(r) for r in rows]
     side = lambda c, i, h, k: (f'<div class="bl-v-side bl-v-side--{c}"><p class="bl-v-h">{k}{inline(h)}</p><ul>'
                                + "".join(f'<li style="--i:{n * 2 + i}">{inline(r[i])}</li>' for n, r in enumerate(rows) if len(r) > i and r[i]) + "</ul></div>")
-    return wrap("compare", f'<div class="bl-v-sides">{side("no", 0, meta["left"], X)}{side("yes", 1, meta["right"], TICK)}</div>', meta.get("note", ""), inline)
+    return wrap("compare", f'<div class="bl-v-sides">{side("no", 0, meta["left"], X)}{side("yes", 1, meta["right"], TICK)}</div>')
 
 
 def stats(name, block, inline):
-    meta, rows = parts(block, ("title", "note"))
+    meta, rows = parts(block, ("title",))
     head = f'<p class="bl-v-h">{inline(meta["title"])}</p>' if meta.get("title") else ""
     items = "".join(f'<li style="--i:{n}"><b data-count>{inline(c[0])}</b><span>{inline(c[1])}</span></li>' for n, c in enumerate(map(cells, rows)))
-    return wrap("stats", f'{head}<ul style="--n:{len(rows)}">{items}</ul>', meta.get("note", ""), inline)
+    return wrap("stats", f'{head}<ul style="--n:{len(rows)}">{items}</ul>')
 
 
 def form(name, block, inline):
     """Rows: "Name | Dana Reyes", or "Budget | $10k / *$25k* / $50k" for choices with one picked."""
-    meta, rows = parts(block, ("title", "text", "button", "note"))
+    meta, rows = parts(block, ("title", "text", "button"))
     out = ""
     for n, row in enumerate(rows):
         label, val = cells(row)[:2]
@@ -124,37 +134,37 @@ def form(name, block, inline):
         out += f'<div class="bl-v-row" style="--i:{n}"><small>{inline(label)}</small>{body}</div>'
     text = f'<p class="bl-v-sub">{inline(meta["text"])}</p>' if meta.get("text") else ""
     card = f'<div class="bl-v-card"><p class="bl-v-h">{inline(meta["title"])}</p>{text}{out}<span class="bl-v-btn" style="--i:{len(rows)}">{esc(meta.get("button", "Send"))}</span></div>'
-    return wrap("form", f'<div class="bl-stage">{card}</div>', meta.get("note", ""), inline)
+    return wrap("form", f'<div class="bl-stage">{card}</div>')
 
 
 def email(name, block, inline):
-    meta, rows = parts(block, ("from", "subject", "button", "note"))
+    meta, rows = parts(block, ("from", "subject", "button"))
     who = meta.get("from", "You")
     btn = f'<span class="bl-v-btn" style="--i:{len(rows) + 1}">{esc(meta["button"])}</span>' if meta.get("button") else ""
     body = "".join(f'<p style="--i:{n + 1}">{inline(r)}</p>' for n, r in enumerate(rows))
     card = (f'<div class="bl-v-card"><div class="bl-v-mailh"><span class="bl-v-ic">{icon("mail")}</span><span><b>{inline(meta["subject"])}</b><small>From {inline(who)}</small></span></div>'
             f'<div class="bl-v-mailb">{body}{btn}</div></div>')
-    return wrap("email", f'<div class="bl-stage">{card}</div>', meta.get("note", ""), inline)
+    return wrap("email", f'<div class="bl-stage">{card}</div>')
 
 
 def chat(name, block, inline):
     """Lines: "Dana: Hi, how much is…" for them, "You: …" for the reader's side."""
-    meta, rows = parts(block, ("note",))
+    meta, rows = parts(block, ())
     li = ""
     for n, r in enumerate(rows):
         who, _, said = r.partition(":")
         li += f'<li class="{"is-you" if who.strip() == "You" else ""}" style="--i:{n * 2}"><small>{esc(who.strip())}</small><span>{inline(said.strip())}</span></li>'
-    return wrap("chat", f'<div class="bl-stage"><ul>{li}</ul></div>', meta.get("note", ""), inline)
+    return wrap("chat", f'<div class="bl-stage"><ul>{li}</ul></div>')
 
 
 def score(name, block, inline):
-    meta, rows = parts(block, ("title", "verdict", "note"))
+    meta, rows = parts(block, ("title", "verdict"))
     rows = [cells(r) for r in rows]
     total = sum(int(re.sub(r"[^\d-]", "", r[1].replace("−", "-"))) for r in rows)
     li = "".join(f'<li style="--i:{n}"><span>{inline(r[0])}</span><b class="{"is-minus" if "-" in r[1] or "−" in r[1] else ""}">{esc(r[1])}</b></li>' for n, r in enumerate(rows))
     end = f'<p class="bl-v-total" style="--i:{len(rows)}"><span><small>Score</small><b data-count>{total}</b></span><em>{inline(meta.get("verdict", ""))}</em></p>'
     card = f'<div class="bl-v-card"><p class="bl-v-h">{inline(meta["title"])}</p><ul>{li}</ul>{end}</div>'
-    return wrap("score", f'<div class="bl-stage">{card}</div>', meta.get("note", ""), inline)
+    return wrap("score", f'<div class="bl-stage">{card}</div>')
 
 
 # Banners ---------------------------------------------------------------------------------------------------------

@@ -118,7 +118,6 @@ Suppose one of them points to a summer sampler you stopped selling in May. That 
 **Finally, make the fix.** In read-only mode the chat can't change the template, so you'd open Klaviyo and swap the link by hand. It takes a minute, and you know precisely what changed.
 
 :::figure measure
-Look at the numbers first, then change one thing, so you can tell what helped.
 :::
 
 In two weeks, ask the first question again for the days since your fix. If you do decide to refresh the whole series later, our [welcome email examples](/blog/welcome-email) are a good place to borrow from.
@@ -182,8 +181,6 @@ If your store runs on Klaviyo's flows and predictions, stay there. Its knowledge
 [Claritia](/platform/mcp) suits the moments around a launch. Say the tea shop hosts a tasting. From Claude, you could ask Claritia for a sign-up form, then an email to the people who filled it in.
 
 ![Claritia asking an owner to approve an email, with the audience and send time listed](/assets/blog/ui/ui-ai-approval.webp)
-
-*Before an email goes out, an owner sees who gets it and when. The café is sample data.*
 
 The two can share the work as well. A Claritia form can [pass new sign-ups to Klaviyo](/integrations/klaviyo), so the people from your tasting land in the welcome flow you've just fixed. Claritia is $49 a month, which is on top of what you pay Klaviyo, so it's worth it only if you hold events or launches often enough.
 

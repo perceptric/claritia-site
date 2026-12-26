@@ -199,8 +199,6 @@ Add them one at a time, in this order:
 
 ![A welcome workflow in Claritia that starts when a new customer orders, with a two-day wait](/assets/blog/ui/ui-email-workflow.webp)
 
-*A welcome workflow in Claritia. The coffee brand is sample data.*
-
 Two or three automations are plenty for the first year. Each one needs a quick look now and then, since prices and opening hours change.
 
 ***Pro tip:** If your welcome email has a discount code, put its end date in your own calendar. An expired code is a disappointing first thing to get from a shop.*
@@ -263,8 +261,6 @@ The right one depends on what else you need it to do:
 If Priya only wants to send her two emails a month, MailerLite would cost her far less than Claritia and do the job well. If she's also planning Instagram posts and taking cake orders through a form, one plan for all of it starts to make more sense.
 
 ![Claritia's email editor with two drafts of a holiday email in a brand's colors](/assets/blog/ui/ui-email-write.webp)
-
-*You describe the email and Claritia drafts it in your brand. The brand shown is sample data.*
 
 One detail to check: Claritia sends newsletters from your own domain on every plan, but emails that follow a form, such as a welcome, only do so from Pro, at $149 a month.
 

@@ -117,8 +117,6 @@ When you've made the same correction three times, turn it into a standing note. 
 
 ![A Claritia approval card asking whether to send an email to 2,410 people on Thursday at 9:00](/assets/blog/ui/ui-ai-approval.webp)
 
-*Check the number of people as well as the words. The email shown is sample data.*
-
 Teammates can leave comments on a piece and tag each other, so questions stay beside the draft. The standing notes we mentioned have their own page, where you can read and edit them.
 
 One thing to plan for: since the final yes belongs to owners, a team where several people approve will need to decide who those owners are.

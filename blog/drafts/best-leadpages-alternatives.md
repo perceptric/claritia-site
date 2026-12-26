@@ -59,8 +59,6 @@ We chose tools that build pages and send email on the same plan, with a price a 
 
 ![Claritia turning a one-line request into a tasting night page with a sign-up box](/assets/blog/ui/ui-forms-landing-page.webp)
 
-*The whole page came from the line at the top. The restaurant is sample data.*
-
 **What you'd miss from Leadpages:** heatmaps, split tests and pages that change to match an ad. If you want form follow-ups to come from your own domain, that starts on Pro at $149. After the 30-day trial you'd need a paid plan.
 
 **Good for:** a small team with a website and something to promote every month. Teammates are free, so the person who writes and the person who checks can both log in.

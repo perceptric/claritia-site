@@ -45,7 +45,6 @@ You can use your HubSpot form in three places:
 The builder is drag and drop, with templates for newsletter signups, downloads, event registration and more. A submission can also trigger a follow-up email or nurture campaign, and you get reports on views, submissions and conversion rate.
 
 :::figure share
-You make your form once, and it can live on a HubSpot page, on your own site or behind a link.
 :::
 
 To see how the steps fit together, let's say you run an eight-person IT support company that looks after small offices. (It's invented, but it's yours for this guide.) Two of you use HubSpot's free plan, and you want a "Request a call" form on your website.
@@ -77,11 +76,10 @@ You're looking at prices from HubSpot's Marketing Hub pricing page, checked Nove
 You can probably guess what the next picture looks like:
 
 :::chart
-title: What each paid Marketing Hub plan costs a month
+title: Marketing Hub plans, paid by the month
 Starter, one seat at list price: 20
 Professional: 890
 Enterprise: 3600
-note: HubSpot's prices, paid monthly, checked November 2026. Starter is charged for each seat.
 :::
 
 That jump from Starter to Professional is a big one. If you'd be upgrading for one feature, the small print deserves a slow read first:
@@ -110,9 +108,7 @@ If your account has more than one brand, you'll want to pick the brand your form
 
 You click the **+** icon in the top left, open **Fields**, and drag a field type onto the form. In the **Edit field** panel, you connect it to an existing property, or click **Create new property** to make one.
 
-![HubSpot form editor with the Edit field panel open on Connected property, a property search box and a Create new property button](/assets/blog/vendor/hubspot-form-editor-01.webp)
-
-*In the Edit field panel, search for a property to connect the field to, or select Create new property. Image: [HubSpot Knowledge Base](https://knowledge.hubspot.com/forms/create-and-edit-forms).*
+[![HubSpot form editor with the Edit field panel open on Connected property, a property search box and a Create new property button](/assets/blog/vendor/hubspot-form-editor-01.webp)](https://knowledge.hubspot.com/forms/create-and-edit-forms)
 
 The property decides where your answer is stored. A field tied to the company name property, for example, can create or update a company and link it to the contact.
 
@@ -134,7 +130,6 @@ Company name | Riverside Dental
 Number of employees | 14
 What do you need help with? | *Something is broken* / A new office / Just a question
 button: Request a call
-note: A sample of your form with Tom's answers in it. He runs a dental practice, and it's not his best morning.
 :::
 
 HubSpot also has a few rules about fields that may surprise you:
@@ -152,9 +147,7 @@ You need a Starter plan or higher for steps, and Professional for logic. They so
 
 To split your form into steps, you hover between two steps in the editor and click the **+** icon. You can have up to 20 steps in a form, and Marketing Hub Starter adds an optional progress bar.
 
-![HubSpot Edit step panel with the Progress bar switch on and format options for percentage, number of steps or no text](/assets/blog/vendor/hubspot-form-editor-02.webp)
-
-*The progress bar switch sits in the Edit step panel, where you choose whether it shows a percentage, the step count or no text. Image: [HubSpot Knowledge Base](https://knowledge.hubspot.com/forms/create-and-edit-forms).*
+[![HubSpot Edit step panel with the Progress bar switch on and format options for percentage, number of steps or no text](/assets/blog/vendor/hubspot-form-editor-02.webp)](https://knowledge.hubspot.com/forms/create-and-edit-forms)
 
 For logic, you'll need Marketing Hub or Content Hub Professional or Enterprise. You click the logic icon, then **Add logic**, and build a rule. If a field matches a value, your form can:
 
@@ -164,9 +157,7 @@ For logic, you'll need Marketing Hub or Content Hub Professional or Enterprise. 
 
 You can give each form up to 200 rules with 10 conditions each, which is far more than you'll probably ever need.
 
-![HubSpot Logic panel showing Rule 1 with an If field condition on Event Location set to New York](/assets/blog/vendor/hubspot-form-editor-03.webp)
-
-*A logic rule starts with an If field condition, here an event location that is New York. Image: [HubSpot Knowledge Base](https://knowledge.hubspot.com/forms/create-and-edit-forms).*
+[![HubSpot Logic panel showing Rule 1 with an If field condition on Event Location set to New York](/assets/blog/vendor/hubspot-form-editor-03.webp)](https://knowledge.hubspot.com/forms/create-and-edit-forms)
 
 This is where your IT company would get stuck. You'd love to ask "Is anyone unable to work right now?" only when someone picks "Something is broken", and the free plan can't do that.
 
@@ -186,9 +177,7 @@ You can restyle your form from Starter up, on Marketing Hub, Content Hub or Serv
 - The background
 - The progress bar
 
-![HubSpot Form styles panel with sections for branding, fields, buttons, paragraph, heading and background](/assets/blog/vendor/hubspot-form-editor-04.webp)
-
-*The Form styles panel groups its settings by part of the form, and the defaults apply to every step. Image: [HubSpot Knowledge Base](https://knowledge.hubspot.com/forms/create-and-edit-forms).*
+[![HubSpot Form styles panel with sections for branding, fields, buttons, paragraph, heading and background](/assets/blog/vendor/hubspot-form-editor-04.webp)](https://knowledge.hubspot.com/forms/create-and-edit-forms)
 
 Your styles apply to all steps at once, so you only have to do this once per form. The button is a good place to begin. It's the part people look for, and it should match the other buttons on your site.
 
@@ -201,9 +190,7 @@ You've felt this yourself: you press the button, and for a second you wonder whe
 - **Show a thank-you message**, which you can edit in the panel.
 - **Redirect** to a HubSpot page, a URL, a meeting link or a payment link.
 
-![HubSpot form editor with a Form submitted thank-you message selected for editing on the last step](/assets/blog/vendor/hubspot-form-editor-05.webp)
-
-*The thank-you message is a text block on the form's last step, and you edit it in place. Image: [HubSpot Knowledge Base](https://knowledge.hubspot.com/forms/create-and-edit-forms).*
+[![HubSpot form editor with a Form submitted thank-you message selected for editing on the last step](/assets/blog/vendor/hubspot-form-editor-05.webp)](https://knowledge.hubspot.com/forms/create-and-edit-forms)
 
 A thank-you message works best when it says what happens next. For your IT company, you might write: "Thanks, we've got it. One of us will call you before the end of the next working day. If your office is down right now, please phone us instead."
 
@@ -219,9 +206,7 @@ You'll want somebody to hear about each submission, or your leads will sit in th
 - **Lifecycle stage.** You set the stage for new and existing records. HubSpot won't move a record's stage backwards.
 - **Create new contacts from unknown email addresses.** Stops HubSpot from matching a submission to a returning visitor's cookie.
 
-![HubSpot form Settings on the Submission settings tab with Notify contact owner and Add users to notify checked](/assets/blog/vendor/hubspot-form-settings-01.webp)
-
-*Notify contact owner and Add users to notify sit on the Submission settings tab of the form's settings. Image: [HubSpot Knowledge Base](https://knowledge.hubspot.com/forms/set-up-your-form-submission-notifications).*
+[![HubSpot form Settings on the Submission settings tab with Notify contact owner and Add users to notify checked](/assets/blog/vendor/hubspot-form-settings-01.webp)](https://knowledge.hubspot.com/forms/set-up-your-form-submission-notifications)
 
 Here's the part people often miss. New leads usually don't have an owner yet, so the first setting on its own can miss exactly the people you want to hear about. At your IT company, you'd add both of your HubSpot users under **Add users to notify**.
 
@@ -243,9 +228,7 @@ You'll want to be careful with blocking free email providers, too. Plenty of sma
 
 When you click **Preview** in the top right, you see your form on desktop, tablet and phone. You can step through pages and logic, but preview mode doesn't send submissions.
 
-![HubSpot form preview with the Preview Step menu open to Step 1, Step 2 and Form submitted](/assets/blog/vendor/hubspot-form-editor-06.webp)
-
-*In preview, the step menu lets you jump to any step, including the Form submitted screen. Image: [HubSpot Knowledge Base](https://knowledge.hubspot.com/forms/create-and-edit-forms).*
+[![HubSpot form preview with the Preview Step menu open to Step 1, Step 2 and Form submitted](/assets/blog/vendor/hubspot-form-editor-06.webp)](https://knowledge.hubspot.com/forms/create-and-edit-forms)
 
 It's a good moment to look for the small things you can easily miss in the editor:
 
@@ -263,9 +246,7 @@ To put the form on your own site, you copy its embed code and paste it into your
 - **Get embed code:** You copy the code and paste it into an HTML block on your own site.
 - **Copy a share link:** You send people to the form on its own page. The link can't be edited, and anyone with it can open the form.
 
-![HubSpot Form Published screen with three choices: Embed with HubSpot, Get embed code and Copy a share link](/assets/blog/vendor/hubspot-form-publish-01.webp)
-
-*The Form Published screen shows each way to share the form once it's live. Image: [HubSpot Knowledge Base](https://knowledge.hubspot.com/forms/create-and-edit-forms).*
+[![HubSpot Form Published screen with three choices: Embed with HubSpot, Get embed code and Copy a share link](/assets/blog/vendor/hubspot-form-publish-01.webp)](https://knowledge.hubspot.com/forms/create-and-edit-forms)
 
 You need two things in place before you embed on an outside site:
 
@@ -280,7 +261,6 @@ You could be on the sofa for this one, honestly.
 
 :::photo woman-scarf-phone
 note: check | Your test came through | Contact made, alert sent
-Two minutes on your phone can spare you a week of wondering why nobody's writing. (The message is a made-up example.)
 :::
 
 ## Step 9: Create a pop-up form in HubSpot
@@ -293,9 +273,7 @@ In HubSpot, you make a pop-up form with the CTA tool, and you put a form you've 
 4. Turn on **Close after submission** in the form module if the pop-up should close once someone sends it.
 5. Set where and when it shows, then publish.
 
-![HubSpot CTA form module settings with a Choose a form menu and the Close after submission switch turned on](/assets/blog/vendor/hubspot-cta-popup-01.webp)
-
-*In the CTA's form module, pick your form and turn on Close after submission. Image: [HubSpot Knowledge Base](https://knowledge.hubspot.com/ctas/create-calls-to-action).*
+[![HubSpot CTA form module settings with a Choose a form menu and the Close after submission switch turned on](/assets/blog/vendor/hubspot-cta-popup-01.webp)](https://knowledge.hubspot.com/ctas/create-calls-to-action)
 
 For pop-ups on your pages outside HubSpot, you must have the tracking code or the WordPress plugin installed.
 
@@ -306,9 +284,7 @@ Timing matters more than the design here. You've closed enough badly timed pop-u
 - Exit intent, when someone is about to leave
 - Time on the page, or a spell of inactivity
 
-![HubSpot CTA targeting settings with triggers for button click, page scroll, exit intent, elapsed time and inactivity](/assets/blog/vendor/hubspot-cta-popup-02.webp)
-
-*The CTA's targeting settings decide when the pop-up shows, such as after a page scroll or a set time on the page. Image: [HubSpot Knowledge Base](https://knowledge.hubspot.com/ctas/create-calls-to-action).*
+[![HubSpot CTA targeting settings with triggers for button click, page scroll, exit intent, elapsed time and inactivity](/assets/blog/vendor/hubspot-cta-popup-02.webp)](https://knowledge.hubspot.com/ctas/create-calls-to-action)
 
 If you're not sure, a button click or a scroll is a gentle way to begin. Both wait until someone has shown a bit of interest in you.
 
@@ -330,9 +306,7 @@ The next four are limits of the tool itself, so you'll need a way around them:
 
 You'll find the switch for collecting your own HTML forms on the Non-HubSpot Forms tab of HubSpot's form settings.
 
-![HubSpot Forms settings on the Non-HubSpot Forms tab with Collect data from website forms turned on](/assets/blog/vendor/hubspot-non-hubspot-forms-01.webp)
-
-*Turn Collect data from website forms on or off here, and choose who gets an email for each collected submission. Image: [HubSpot Knowledge Base](https://knowledge.hubspot.com/forms/use-non-hubspot-forms).*
+[![HubSpot Forms settings on the Non-HubSpot Forms tab with Collect data from website forms turned on](/assets/blog/vendor/hubspot-non-hubspot-forms-01.webp)](https://knowledge.hubspot.com/forms/use-non-hubspot-forms)
 
 ## When to use another form builder with HubSpot
 
@@ -349,14 +323,13 @@ title: A form with logic that sends leads to HubSpot
 $0 | on Fillout's free plan, up to 1,000 responses a month
 $39 | a month on Claritia Growth, billed yearly
 $800 | a month on HubSpot Professional, billed yearly
-note: Prices checked November 2026. HubSpot's plan does a great deal more than forms, so it's only a fair match if logic is all you're after.
 :::
 
-Two of those are other form builders, and you might like either one.
+HubSpot's plan does a great deal more than forms, so that's only a fair match if logic is all you're after. The other two are form builders, and you might like either one.
 
 ### 1. Claritia
 
-[Claritia](/) is our own tool, and it suits a team like your IT company: happy with HubSpot as a CRM, and in need of logic and a quick reply without paying for Professional. You build your form there, and each lead goes on to HubSpot.
+[Claritia](/) is our own agentic marketing platform, with forms, email, social posts and campaigns. It suits a team like your IT company: happy with HubSpot as a CRM, and in need of logic and a quick reply without paying for Professional. You build your form there, and each lead goes on to HubSpot.
 
 Your form starts from one sentence or from one of 1,000 templates. Claritia also drafts the follow-up emails in your brand's voice, with waits and branches based on the answers, and they wait for your approval.
 
@@ -367,7 +340,6 @@ from: Your IT support company
 subject: We've got your message, Tom
 Hi Tom, sorry about your morning. One of us will call you today about the thing that's broken.
 If nobody at the practice can work right now, please don't wait for us. You can ring the office and we'll pick up.
-note: A sample email for people who say something is broken. You'd write another for everyone else.
 :::
 
 You get conditional logic, multi-page forms with a progress bar, hidden fields for UTM tags, and popup embeds on every plan, the free trial included. The [HubSpot integration](/integrations/hubspot) starts on Growth at $49 a month ($39 billed yearly), and it gives you:
@@ -378,7 +350,6 @@ You get conditional logic, multi-page forms with a progress bar, hidden fields f
 - **Two-way sync:** Changes flow both ways between Claritia and HubSpot.
 
 :::window sync
-You change a job title on one side, and the other side catches up. This is Claritia with sample data.
 :::
 
 Pro, at $149 a month ($119 billed yearly), sends those follow-up emails from your own domain. Who gets each lead stays with HubSpot, so its own rules can decide the owner for you.
@@ -389,7 +360,7 @@ It's a newer tool with a smaller marketplace, and its Zapier and Make apps aren'
 
 ### 2. Fillout
 
-If you want HubSpot connected at no cost, [Fillout](https://www.fillout.com/) is a strong pick. Its pricing page lists HubSpot among the integrations on the free plan, which gives you 1,000 responses a month. Paid plans start at $15 a month billed yearly.
+[Fillout](https://www.fillout.com/) is an online form builder that connects to HubSpot at no cost. Its pricing page lists HubSpot among the integrations on the free plan, which gives you 1,000 responses a month. Paid plans start at $15 a month billed yearly.
 
 You can describe your form for its AI to build, or drag it together yourself. You also get:
 

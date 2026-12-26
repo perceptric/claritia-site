@@ -174,7 +174,6 @@ Yes, and this is where it starts to feel useful for a whole launch. Metricool co
 > In Claritia, build a sign-up form for our new-route evening on March 10. Ask for name, email and climbing level. Then draft an email to our members with a link to it.
 
 :::figure plug
-One chat, with a separate connection for each app you approve.
 :::
 
 A form can go live with a link you can share, so read its questions before you pass it on. An email waits until an owner approves it. One limit to know: posts and campaigns inside Claritia can't be reached from a chat yet, so in this setup Metricool does the posting. You can try all of this for 30 days, and Claritia is $49 a month from then on.

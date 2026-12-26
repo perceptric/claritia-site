@@ -238,8 +238,9 @@ unit: $
 series: Klaviyo Email | Mailchimp Standard | Claritia
 15,000 people: 350 | 230 | 89
 10,000 people: 150 | 135 | 79
-note: Monthly prices read on December 22, 2026. Claritia's price assumes everyone gets four emails a month.
 :::
+
+Monthly prices read on December 22, 2026. Claritia's price assumes everyone gets four emails a month.
 
 That's $200 a month less on [Klaviyo](https://www.klaviyo.com/pricing) and $95 less on [Mailchimp](https://mailchimp.com/pricing/marketing/). Claritia only drops by $10, because it charges for emails sent and keeps contacts free. You do have to follow each tool's own rules to see the saving:
 
@@ -255,8 +256,6 @@ Whatever you use, keep a record of everyone who unsubscribed. If you delete them
 You can describe the group the way you'd say it out loud, such as "regulars who haven't ordered since spring." [Claritia](/solutions/win-back) turns that into a list you can look through, and new people join it when they fit.
 
 ![A group in Claritia made from the sentence bought twice, but nothing in the last 90 days](/assets/blog/ui/ui-email-segment.webp)
-
-*A plain sentence becomes a group of 312 people. The names and numbers are sample data.*
 
 Then ask for the emails: "Write three over two weeks, starting with what's new and ending with a goodbye." It drafts them in your brand, with the waits between. An owner reads and approves the set before the first one leaves. Order history comes from your connected store, so for a shop you'd link [Shopify](/integrations/shopify) first.
 

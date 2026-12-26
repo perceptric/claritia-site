@@ -304,8 +304,6 @@ Writing is the biggest block in both monthly packages, so that's where [Claritia
 
 ![Claritia's saved notes about how a coffee brand sounds and who it writes for](/assets/blog/ui/ui-ai-notes.webp)
 
-*Each client's voice is kept in notes like these, so drafts don't blend together. The coffee brand is sample data.*
-
 Every client gets their own workspace, with its own brand, people, campaigns and sending domain. You can invite Harriet at no extra charge and make her the approver on a piece. A workspace owner still gives the final yes before anything is sent.
 
 Here's what to budget. A plan covers one workspace, so you'd pay for one plan per client. Three clients on Growth come to 3 × $49, or $147 a month, and $117 a month if you pay yearly.

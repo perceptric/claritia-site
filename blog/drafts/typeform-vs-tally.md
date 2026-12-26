@@ -44,8 +44,9 @@ series: Typeform | Tally
 100 answers, their logo is fine: 28 | 0
 1,000 answers, no logo: 56 | 24
 10,000 answers, no logo: 91 | 24
-note: Typeform Basic, Plus and Business against Tally Free and Pro. Prices read on December 22, 2026.
 :::
+
+Typeform Basic, Plus and Business against Tally Free and Pro. Prices read on December 22, 2026.
 
 The gap grows with your answers, because Typeform charges by volume and Tally charges for features.
 
@@ -137,8 +138,6 @@ Sometimes people switch form tools because leads go cold, and the new form doesn
 Or build the form in Claritia. It can show one question at a time on a phone, with logic and file uploads.
 
 ![A catering quote in Claritia that adds up the guests, the bar and a deposit](/assets/blog/ui/ui-forms-catering-quote.webp)
-
-*A form can work out a price while someone fills it in. This one uses sample data.*
 
 It costs $49 a month, or $39 billed yearly, for 2,000 form answers and 10,000 emails, and there's no lasting free plan. So it makes no sense as a cheaper Tally. It makes sense when it also replaces your email tool. Our [Typeform comparison page](/compare/typeform) shows the differences side by side.
 

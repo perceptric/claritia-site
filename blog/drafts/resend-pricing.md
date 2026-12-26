@@ -109,8 +109,9 @@ unit: $
 25,000 contacts: 180
 50,000 contacts: 250
 100,000 contacts: 450
-note: Marketing plans only, read on resend.com on December 22, 2026. App emails are billed on a separate plan.
 :::
+
+Marketing plans only, read on resend.com on December 22, 2026. App emails are billed on a separate plan.
 
 ***Pro tip:** Clear out contacts who haven't opened anything in months before you move up a marketing tier. On Resend you pay for every contact on the plan, whether or not they read you.*
 
@@ -183,8 +184,6 @@ What the difference pays for is the work around the email:
 - A login for everyone on the team, at no extra charge
 
 ![A transactional email in Claritia, with the API call that sends it and a log of who opened it](/assets/blog/ui/ui-email-transactional.webp)
-
-*Design a receipt once, then your app sends it with one call. Names and orders are sample data.*
 
 So if you're a developer who only needs to send, pick Resend with confidence. If your marketer and your app share the same brand and the same customers, one home for both can save you a second tool. Our [email page](/platform/email) shows how the two sides work together.
 

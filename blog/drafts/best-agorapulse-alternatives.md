@@ -34,8 +34,9 @@ series: Agorapulse Standard | SocialPilot Agency
 4 people: 396 | 80
 6 people: 594 | 85
 8 people: 792 | 95
-note: Both billed monthly. Agorapulse Standard includes 10 profiles. SocialPilot Agency includes 20 accounts and 5 people, then $5 for each extra person. Read on December 22, 2026.
 :::
+
+Both billed monthly. Agorapulse Standard includes 10 profiles. SocialPilot Agency includes 20 accounts and 5 people, then $5 for each extra person. Read on December 22, 2026.
 
 The features matter as well. If the salons want to assign a question to the right manager, they'd move to Professional, and four seats become $596. Want saved replies for the big-dog question? That's Advanced, at $796.
 
@@ -68,8 +69,6 @@ We kept to tools with a real inbox, then asked what happens when a fourth person
 Claritia is a fit when comments are a small part of the job and campaigns are the bigger part. A summer coat-trim offer could go out as posts and an email, with a form where owners leave their details. Questions under the posts collect in one place, and you can draft a reply in your brand's voice.
 
 ![Claritia's inbox with four comments waiting and one answered](/assets/blog/ui/ui-social-inbox.webp)
-
-*Comments from four networks in one list. The people and the brand are sample data.*
 
 **What comes in:** comments from LinkedIn, Instagram, X and Facebook.
 

@@ -118,7 +118,6 @@ A few things are normal here:
 ## Step 3: Import Mailchimp contacts into Claritia
 
 :::figure collect
-Your people move across with their tags and their choices.
 :::
 
 There are two ways in. Connecting Mailchimp is part of the paid plans, from Growth up. During the trial you can upload a CSV file from Mailchimp instead.
@@ -164,8 +163,6 @@ Start with the automation that matters most, which is usually the welcome email.
 Claritia drafts the workflow and the emails in your brand. You edit them and switch the workflow on when it looks right.
 
 ![A workflow in Claritia with a welcome email, a delay and a follow-up](/assets/blog/ui/ui-email-workflow.webp)
-
-*A workflow in Claritia shown with sample data. Each step can be changed before it goes live.*
 
 Then turn off the same automation in Mailchimp, so nobody gets two welcomes.
 

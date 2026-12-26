@@ -64,7 +64,6 @@ Mailjet starts at $9 for 8,000 emails and $19 for 15,000, and its page has a sli
 Read this table with the last column in mind. SendGrid at $34.95 looks lower than Loops at $49. Add its Advanced newsletter plan for automation and the two together are $94.95.
 
 :::figure nurture
-One event from your app can start a whole series, so your code only has to say what happened.
 :::
 
 ## Email marketing API sending speeds
@@ -84,8 +83,6 @@ While you're there, check how many webhook addresses you get. Resend gives you o
 You or your marketer design the email in [Claritia](/platform/email) and give it a name. Your app then calls `POST /api/v1/emails/send` with that name, the person's address and the details to fill in. From then on, wording changes don't need a deploy.
 
 ![The send call, the finished receipt and a delivery log in Claritia](/assets/blog/ui/ui-email-transactional.webp)
-
-*The call on the left makes the receipt on the right. Names and order are sample data.*
 
 Series can start from a form, a [Shopify](/integrations/shopify) order or a [Stripe](/integrations/stripe) payment without code. The API, webhooks and an MCP server for AI assistants come with every plan.
 

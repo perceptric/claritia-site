@@ -189,8 +189,6 @@ The slow part is rewriting the same thought for four places. [Claritia](/platfor
 
 ![A request in Claritia to turn a report into posts for three networks, with the week's posts on a calendar below](/assets/blog/ui/ui-app-social.webp)
 
-*One request at the top, and a week of posts underneath. The company shown is sample data.*
-
 From there you edit, swap days and approve what you like. Later you can see how many sign-ups each email and post brought in, so you'll know which part of the email deserved more room.
 
 Two things it can't do for you: post to TikTok, YouTube, Pinterest or Threads, or know about the tea. The small human details are still your job, and they're the part people remember. Plans start at [$49 a month](/pricing), or $39 billed yearly, for the emails and the posts together.

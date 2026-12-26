@@ -63,8 +63,9 @@ unit: $
 10,000 contacts: 189
 25,000 contacts: 389
 50,000 contacts: 609
-note: Billed yearly, read on activecampaign.com on December 22, 2026.
 :::
+
+Billed yearly, read on activecampaign.com on December 22, 2026.
 
 ***Pro tip:** Before you settle on a price, look up two sizes on ActiveCampaign's page: today's list, and the one you expect at your next renewal. The second is the number to budget for.*
 
@@ -197,8 +198,6 @@ It can feel like a lot if you mostly send a newsletter and a few follow-ups. It 
 Claritia's price here is Growth with extra email packs. It includes AI writing, forms, landing pages and social posts for five accounts. Everyone on your team can log in too, so both bike tour owners could work in it.
 
 ![A workflow in Claritia that welcomes a new customer over several days](/assets/blog/ui/ui-email-workflow.webp)
-
-*A welcome workflow in Claritia with sample data. You describe it in a sentence, then approve each email.*
 
 **Where ActiveCampaign is stronger:** deeper automation paths, predictive sending, a CRM of its own and built-in texts. It's also far cheaper for a tiny list, at $15 for 1,000 contacts on Starter.
 

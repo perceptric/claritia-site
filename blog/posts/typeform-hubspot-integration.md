@@ -50,7 +50,6 @@ Your company website | accountingfirm.example.com
 How many laptops do you need help with? | 30
 What's bothering you most? | *Slow laptops* / Security / Someone new is starting
 button: Get my quote
-note: A sample of the typeform Priya fills in on your site, laid out on one page here.
 :::
 
 A moment later, HubSpot has Priya as a contact, her firm as a company, and a deal called "Accounting firm, 30 laptops". You can read all of it before you call her, so you won't have to ask her anything twice.
@@ -86,9 +85,7 @@ On the HubSpot side, you're in luck: the marketplace lists every feature of the 
 
 That last one is easy to miss, and it stings a little when you find out late. The integration itself is free for you, but the steps that come after it may not be.
 
-![HubSpot workflow Triggers panel with options for manual triggers, AI triggers, events such as a form submission, and filter criteria](/assets/blog/vendor/hubspot-workflow-triggers-01.webp)
-
-*Follow-up after a form starts in HubSpot's workflow triggers, for example when a contact completes a form submission. Image: [HubSpot Knowledge Base](https://knowledge.hubspot.com/workflows/create-workflows).*
+[![HubSpot workflow Triggers panel with options for manual triggers, AI triggers, events such as a form submission, and filter criteria](/assets/blog/vendor/hubspot-workflow-triggers-01.webp)](https://knowledge.hubspot.com/workflows/create-workflows)
 
 ## Step 1: Plan your Typeform and HubSpot fields
 
@@ -106,9 +103,7 @@ You'll also want to note which record each answer belongs to. For your IT suppor
 
 Then you can open HubSpot and check that every property exists. It's easiest to create the missing ones now, while your list is still open in front of you.
 
-![HubSpot Properties settings page with the Select an object menu open on contact properties](/assets/blog/vendor/hubspot-properties-01.webp)
-
-*HubSpot's Properties settings, where you pick contact, company or deal properties and create the ones you're missing. Image: [HubSpot Knowledge Base](https://knowledge.hubspot.com/properties/create-and-edit-properties).*
+[![HubSpot Properties settings page with the Select an object menu open on contact properties](/assets/blog/vendor/hubspot-properties-01.webp)](https://knowledge.hubspot.com/properties/create-and-edit-properties)
 
 ## Step 2: Connect HubSpot to Typeform
 
@@ -135,9 +130,7 @@ A few habits will save you some cleanup later:
 
 In your own form, the laptop question is the one to watch. If "Laptops" is a number property and your question is a long text box, the two may not fit. (People will write "about 30, maybe 32 with the new starters".) A number question in Typeform suits it better.
 
-![A HubSpot form with a dropdown field and a radio select field](/assets/blog/vendor/hubspot-property-types-01.webp)
-
-*Dropdown and radio select are two of HubSpot's property field types, and each type takes a different kind of answer. Image: [HubSpot Knowledge Base](https://knowledge.hubspot.com/properties/property-field-types-in-hubspot).*
+[![A HubSpot form with a dropdown field and a radio select field](/assets/blog/vendor/hubspot-property-types-01.webp)](https://knowledge.hubspot.com/properties/property-field-types-in-hubspot)
 
 ## Step 4: Match Typeform answers to HubSpot records
 
@@ -178,7 +171,6 @@ title: Your free Typeform month after testing
 10 | responses to start with
 2 | used by your tests
 8 | left for real people
-note: The free plan's monthly limit, from Typeform's pricing page, checked November 2026.
 :::
 
 You'll also want to tidy up after yourself, which is easier if you plan for it.
@@ -199,7 +191,6 @@ For your IT support company, the second point matters most. Priya's details are 
 
 :::photo office-evening
 note: users | Priya is in HubSpot | Nobody has opened her record yet
-Your lead arrives at any hour, and your office keeps its own. (Priya is made up. The feeling probably isn't.)
 :::
 
 So before you go live, it's worth agreeing who checks your new contacts and how often.
@@ -225,9 +216,7 @@ This usually means HubSpot has nothing to match on. You'll probably find one of 
 
 It's best to fix the mapping first, so no new doubles come in while you clean up the ones you have.
 
-![A HubSpot contact record with the Actions menu open and Merge highlighted](/assets/blog/vendor/hubspot-contact-merge-01.webp)
-
-*If doubles already got in, the Merge option in a contact's Actions menu combines two records into one. Image: [HubSpot Knowledge Base](https://knowledge.hubspot.com/records/merge-records).*
+[![A HubSpot contact record with the Actions menu open and Merge highlighted](/assets/blog/vendor/hubspot-contact-merge-01.webp)](https://knowledge.hubspot.com/records/merge-records)
 
 ### 3. Contacts arrive with blanks
 
@@ -249,7 +238,7 @@ Answers from before you connected may not be in HubSpot yet. Typeform's HubSpot 
 
 ## Claritia as an alternative to the Typeform HubSpot integration
 
-If follow-up is the part you're missing, [Claritia](/) can do that step for you. (It's ours, so we'll be plain about where it falls short as well.) It keeps your forms, follow-up emails and social posts in one place, and from Growth it sends each lead to HubSpot or another CRM.
+[Claritia](/) is an agentic marketing platform that keeps your forms, follow-up emails, social posts and campaigns in one place. It can do the follow-up step for you, and from Growth it sends each lead to HubSpot or another CRM. (It's ours, so we'll be plain about where it falls short as well.)
 
 You can describe your form in a sentence or start from one of 1,000 templates. Claritia writes the follow-up emails in your brand's voice, and they wait for your approval.
 
@@ -258,7 +247,6 @@ You can describe your form in a sentence or start from one of 1,000 templates. C
 If you're nervous about software writing to your customers, that approval step is for you:
 
 :::window confirm
-You see who an email goes to and when, and it waits for your yes. This is Claritia with sample data.
 :::
 
 You have two ways to use it with Typeform and HubSpot, both on Growth and up.
@@ -293,7 +281,6 @@ This way, you have one tool less between your form and your email. With HubSpot 
 - **A record on the timeline.** You see what the lead asked for on the contact in HubSpot.
 
 :::figure build
-Five questions don't take long to rebuild, and you'd only be doing it once.
 :::
 
 You can see the full list on our [HubSpot integration page](/integrations/hubspot).
@@ -352,7 +339,6 @@ from: Your IT support company
 subject: 30 slow laptops, and when we'll call you
 Hi Priya, thanks for writing. Thirty slow laptops is no fun for anybody, and it's usually fixable.
 One of us will call you tomorrow before noon. If you know roughly how old the laptops are, a quick reply here would help us a lot.
-note: A sample follow-up you could write once and send every new lead.
 :::
 
 If you'd like an email like that to go out by itself, you can try that part in Claritia before you connect anything.

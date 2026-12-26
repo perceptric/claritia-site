@@ -345,8 +345,6 @@ You can do this in nearly any email tool. The names of the buttons differ, but t
 
 ![A welcome workflow in Claritia, with a new customer at the top, a delay and three emails](/assets/blog/ui/ui-email-workflow.webp)
 
-*Three emails with a pause between the first two, built in Claritia. The coffee brand is sample data.*
-
 In [Claritia](/platform/email) you can describe the whole series in a sentence, such as "When someone joins the Tea Letter list, say hello, teach them something two days later and offer free shipping on day five." It drafts the emails and the steps, and it waits for your approval before anything goes live. A form answer, a list, a link click, a Shopify order or a Stripe payment can start one.
 
 Welcome emails count toward your monthly total. If 200 people join in a month and each gets three, that's 600 of the 10,000 emails included with Growth at $49.

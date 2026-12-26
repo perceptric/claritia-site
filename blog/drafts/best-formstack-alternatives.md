@@ -50,8 +50,6 @@ It handles documents too. Each answer can fill in a [Google Docs](/integrations/
 
 ![A path that starts with a form, checks the size of the team, and either alerts a salesperson or sends two emails](/assets/blog/ui/ui-forms-follow-up.webp)
 
-*Larger inquiries go to a person and smaller ones get emails. The names and rules are sample data.*
-
 - **Price:** Growth is $49 a month, or $39 billed yearly ($468 a year). It has unlimited forms and teammates, and 2,000 answers a month.
 - **Good to know:** choosing a person for each lead based on their answers starts on Pro, at $149 a month.
 - **Where it falls short:** no HIPAA support, no approval step for requests that pass between coworkers, and no lasting free plan.
@@ -150,8 +148,9 @@ Formstack Suite: 3000
 Cognito Forms Enterprise: 1788
 Paperform Business: 1488
 Cognito Forms Team: 588
-note: Monthly prices times twelve, from each pricing page on December 22, 2026. Cognito Forms adds custom document templates on Enterprise only.
 :::
+
+Monthly prices times twelve, from each pricing page on December 22, 2026. Cognito Forms adds custom document templates on Enterprise only.
 
 Which one fits comes down to the leases. Paperform Business covers 60 signatures with room to spare, though we didn't see an approval step on its pricing page. Cognito Forms has the approvals, but its own document templates need Enterprise.
 

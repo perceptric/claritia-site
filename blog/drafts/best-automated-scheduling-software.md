@@ -82,8 +82,6 @@ Its workflows send the confirmation with the invite, then reminders a day and an
 
 ![What runs after a booking in Claritia: a confirmation with the invite, then reminders a day and an hour before](/assets/blog/ui/ui-meetings-after-booking.webp)
 
-*After a booking, Claritia sends the confirmation with the invite, then reminders a day and an hour before.*
-
 ### Pros
 
 - **The whole chain in one app:** Form, booking, reminders and follow-ups live together.

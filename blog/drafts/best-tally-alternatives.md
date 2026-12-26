@@ -55,8 +55,6 @@ You can do this without touching your forms. [Connect Tally](/integrations/tally
 
 ![A HubSpot contact and a Claritia contact with the same details, kept matching in both directions](/assets/blog/ui/ui-email-crm-sync.webp)
 
-*Change a detail on one side and it changes on the other. The people are sample data.*
-
 - **Price:** Growth is $49 a month, or $39 billed yearly, with 10,000 emails and 2,000 form answers.
 - **Falls short on:** price, if forms are all you need. After the 30-day trial there's no free plan, and seeing half-finished answers takes Scale at $399.
 
@@ -134,8 +132,9 @@ Jotform Silver: 39
 Paperform Pro: 49
 SurveyMonkey Team Advantage: 90
 Typeform Business: 91
-note: Price for each month. SurveyMonkey is for three users and 50,000 responses a year. Typeform Plus includes 1,000 and can be raised to 2,500 with an add-on. Read on December 22, 2026.
 :::
+
+Price for each month. SurveyMonkey is for three users and 50,000 responses a year. Typeform Plus includes 1,000 and can be raised to 2,500 with an add-on. Read on December 22, 2026.
 
 Past 2,000 answers a month, Claritia moves to Pro at $149 ($119 billed yearly). If your form is very busy and people only need a quick thank-you, Tally is still the smart place to be.
 

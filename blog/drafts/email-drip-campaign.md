@@ -277,8 +277,6 @@ In Claritia that gives you the workflow as well as the words. You'll see each em
 
 ![A follow-up drip in Claritia with four emails over five days and a split after the first one](/assets/blog/ui/ui-app-email.webp)
 
-*A drip for people who download a report, waiting for approval. The project is sample data.*
-
 Do read every line before you approve it. AI can invent a price or a happy customer without blinking, and a drip repeats its mistakes to each new person.
 
 ### How to build a drip campaign in Mailchimp

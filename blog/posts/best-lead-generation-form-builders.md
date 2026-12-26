@@ -88,7 +88,6 @@ It's worth checking that the tool can save these without showing them to your vi
 You might find that one of your ads brings plenty of clicks and another brings the actual quotes. You can only see that if every lead keeps its source.
 
 :::figure measure
-The ad with the most clicks isn't always the one that pays for itself. With a source on every lead, you can see which one brought the quotes.
 :::
 
 ### 3. Look at how the form handles spam
@@ -131,7 +130,7 @@ The last column deserves your closest look, because it shows you what each tool 
 | [Unbounce](https://unbounce.com/) | Landing pages built around a form | No, 14-day trial | $29 a month, billed monthly | The lead stays on a page built to convert |
 | [Zoho Forms](https://www.zoho.com/forms/) | Teams on Zoho CRM | Yes, 3 forms and 500 submissions | See their pricing page | The lead goes to Zoho CRM |
 
-If you're starting on a free plan, here's how far each one takes you before you'd have to pay or wait for next month:
+If you're starting on a free plan, here's how far each one takes you before you'd have to pay or wait for next month. HubSpot's forms are free as well, and ours is a 30-day trial:
 
 :::chart
 title: How many leads you can collect for free in a month
@@ -143,17 +142,15 @@ Claritia (30-day trial): 250
 Jotform: 100
 Paperform: 30
 Typeform: 10
-note: From the table and the plan lists below. Ours is a trial, so it ends after 30 days. HubSpot's forms are free too, and Unbounce has a 14-day trial.
 :::
 
 ## 1. Claritia
 
-[Claritia](/) is for you if every lead should hear back, even when none of you is at a desk. That's most days, if your job is fixing other people's networks.
+[Claritia](/) is our agentic marketing platform, with forms, email, social posts and campaigns in one place. It's for you if every lead should hear back, even when none of you is at a desk. That's most days, if your job is fixing other people's networks.
 
 You can have it write the form from one sentence or by reading your website, and there are 1,000 templates if you'd rather start from one. It drafts your follow-up emails in your brand's voice as well, then waits for your approval.
 
 :::window form
-One sentence from you, and the form gets built while you watch. This is Claritia with sample data.
 :::
 
 Here's how Nadia's request could play out at your IT company:
@@ -170,7 +167,6 @@ subject: We've got your request, Nadia
 Hi Nadia, two outages in one week is two too many. We'll call you before noon today.
 Until then, could you check whether the lights on your router are green or orange? It'll save us both some time.
 button: See what a first visit covers
-note: A sample first reply, sent at 10:05.
 :::
 
 Claritia also covers email campaigns and social posts, so your form, your follow-up and the rest of your marketing can share one place.
@@ -214,16 +210,15 @@ title: What Growth gives the four of you each month
 $49 | for everyone, billed monthly
 2,000 | form submissions
 10,000 | follow-up emails and campaigns
-note: You'd pay the same with four people or forty, since teammates are free.
 :::
 
 If you only get a dozen leads a month, that's far more room than you need, and a free form tool may do for now.
 
 ## 2. HubSpot forms
 
-Do you already keep your contacts and deals in HubSpot? Then [HubSpot forms](https://www.hubspot.com/products/marketing/forms) are your natural pick.
+[HubSpot forms](https://www.hubspot.com/products/marketing/forms) is the form builder inside HubSpot's Marketing Hub, and it's free to start. It's your natural pick if you already keep your contacts and deals in HubSpot.
 
-The form builder is part of HubSpot's Marketing Hub, and it's free to start. Everyone who submits becomes a contact in your CRM, with no connection for you to set up in between.
+Everyone who submits becomes a contact in your CRM, with no connection for you to set up in between.
 
 You can build your form in a drag-and-drop editor or start from a template for newsletter signups, downloads, event registration and more. Then you put it on your site or publish it as its own page. From there, each submission can:
 
@@ -239,7 +234,6 @@ text: Welcome back. We only need two more answers.
 How many people are in your office? | Under 10 / *10 to 30* / More than 30
 What's going wrong? | Our internet keeps dropping
 button: Send my request
-note: A sample of a shorter form for someone you already know.
 :::
 
 The catch is that the more advanced form features sit on paid plans. It's worth listing the ones you need before you count on the free version.
@@ -270,7 +264,7 @@ The catch is that the more advanced form features sit on paid plans. It's worth 
 
 ## 3. Typeform
 
-[Typeform](https://www.typeform.com/) suits you if you'd like your lead form to feel polished, and a little more personal than a list of boxes.
+[Typeform](https://www.typeform.com/) is an online form builder for lead forms that feel polished, and a little more personal than a list of boxes.
 
 It asks one question at a time, so filling it in feels closer to a chat. Marketing, product, HR and customer teams use it for forms, surveys and quizzes that adapt to each answer.
 
@@ -282,7 +276,6 @@ Nadia: IT problems
 You: Sorry to hear it. What happened most recently?
 Nadia: The internet dropped twice this week, both times during payroll
 You: Thanks, that helps. How many people are affected?
-note: A sample of how a follow-up question can turn two words into something you can quote for.
 :::
 
 You'll also find these in there:
@@ -322,7 +315,7 @@ You'll also find these in there:
 
 ## 4. Fillout
 
-If you collect a lot of leads and want to keep your costs low, [Fillout](https://www.fillout.com/) is the one we'd try first.
+[Fillout](https://www.fillout.com/) is an online form builder that costs you very little for the number of leads it takes. If you collect a lot of them, it's the one we'd try first.
 
 Its free plan is one of the most generous for lead forms, with 1,000 responses a month and unlimited forms and seats. HubSpot is among the integrations on every plan, so even your free leads can reach your CRM.
 
@@ -372,9 +365,9 @@ If you only get a few leads a week, you can probably live with that. With ads ru
 
 ## 5. Jotform
 
-[Jotform](https://www.jotform.com/) works well for you when your lead form has to do more than collect a name, such as take a deposit or gather long details.
+[Jotform](https://www.jotform.com/) is a large, mature form builder with a template for almost every case. It works well for you when your lead form has to do more than collect a name, such as take a deposit or gather long details.
 
-It's a large, mature builder with a form for almost every case, used by businesses, schools, nonprofits and public agencies. You drag and drop your fields, with no code to write.
+It's used by all kinds of businesses, and by schools, nonprofits and public agencies. You drag and drop your fields, with no code to write.
 
 Its HubSpot integration covers more than contacts. When Nadia sends her quote request, you could find all of this waiting in HubSpot:
 
@@ -422,14 +415,13 @@ You'll also find these other parts that help with leads:
 
 ## 6. Paperform
 
-Some offers need a bit of explaining before you ask for anything. If yours is one of them, [Paperform](https://paperform.co/) gives you the room.
+[Paperform](https://paperform.co/) is a form builder that lets you put text and images around your questions. That gives you the room when an offer needs a bit of explaining before you ask for anything.
 
-Your form looks like a web page, with text and images mixed in. You could explain what a first visit covers, show who'd be coming, and put your questions underneath.
+You could explain what a first visit covers, show who'd be coming, and put your questions underneath. To your lead, it looks like a web page.
 
 At the end, your lead can pick a time. The appointment field is on every plan and syncs with Google Calendar, which saves you a round of "Does Tuesday work?" emails.
 
 :::figure book
-Nadia picks the hour that suits her office, and it's already in your Google Calendar when you look.
 :::
 
 If you're a small business or on your own, you can use one form to capture details, take payment and start the next step. It includes:
@@ -466,7 +458,7 @@ If you're a small business or on your own, you can use one form to capture detai
 
 ## 7. Unbounce
 
-[Unbounce](https://unbounce.com/) is for you if you send paid ads to a page made for one offer, or you're an agency that does it for clients.
+[Unbounce](https://unbounce.com/) is a landing page builder for ad campaigns. It's for you if you send paid ads to a page made for one offer, or you're an agency that does it for clients.
 
 Here you build the whole page around your form. That's useful because a weak headline can lose you a lead long before they reach your questions, and a form tool can't help you with that.
 
@@ -511,7 +503,7 @@ These prices are billed monthly. You'd pay less with yearly billing.
 
 ## 8. Zoho Forms
 
-If you run your sales in Zoho CRM and already pay for other Zoho apps, [Zoho Forms](https://www.zoho.com/forms/) will feel like home.
+[Zoho Forms](https://www.zoho.com/forms/) is a no-code form builder from Zoho. It will feel like home if you run your sales in Zoho CRM and already pay for other Zoho apps.
 
 You get a Zoho CRM field and the integration on every plan, so your lead goes straight into the system you work from. Paid plans also have high caps, starting at 10,000 submissions a month.
 
@@ -560,7 +552,6 @@ At your IT company there are four of you and no salesperson, so leads arrive whi
 
 :::photo woman-big-screen
 note: mail | A reply went to Nadia | While you were on a ladder
-When you can't get to your inbox, an automatic first email holds the door open for you.
 :::
 
 If you had two salespeople working in HubSpot all day, HubSpot's own forms would be your easier start. And if you're still not sure what to ask people, you could look at a form somebody has already thought through:

@@ -100,8 +100,6 @@ Think about what happens after Brightwell likes that draft. Someone has to paste
 
 ![Claritia asking an owner to approve an email, with its subject, audience and time](/assets/blog/ui/ui-ai-approval.webp)
 
-*Before it sends, you see the subject, who gets it and when. The restaurant details are sample data.*
-
 It can also write the posts that go with the email, for LinkedIn, Instagram, X and Facebook. If you already like working in ChatGPT or Claude, you can [connect Claritia](/platform/mcp) and write emails from there.
 
 **Price:** $49 a month with 10,000 emails, 1,000 AI credits and as many teammates as you like. The 30-day trial has 100 credits.

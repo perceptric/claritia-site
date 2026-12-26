@@ -114,16 +114,15 @@ series: Sprout Social Professional | Claritia
 3 people: 897 | 119
 5 people: 1495 | 119
 8 people: 2392 | 119
-note: Both at the yearly rate. Claritia is the Pro plan, with 15 social accounts and 50,000 emails a month. Sprout Social read on December 22, 2026.
 :::
+
+Both at the yearly rate. Claritia is the Pro plan, with 15 social accounts and 50,000 emails a month. Sprout Social read on December 22, 2026.
 
 With four accounts and one person, the two are close: $49 for Essentials and $39 for our Growth plan. An agency needs a plan for each client, so five clients with five accounts each would be five Growth plans, or $195, however many account managers it has.
 
 You'd be giving something up, though. Claritia has an inbox for comments and shows which posts brought in sign-ups, but it has no listening, review tools or sentiment. It also covers fewer networks. You can use it for LinkedIn, Instagram, X and Facebook, while Sprout lists eleven, including TikTok, YouTube and Pinterest.
 
 ![Claritia's social results, with reach, engagements and sign-ups from each post](/assets/blog/ui/ui-social-analytics.webp)
-
-*Which posts led to sign-ups, in Claritia. The figures are sample data.*
 
 So think about what the money is for. To run customer care on social, choose Sprout. To plan posts, emails and forms with a small team, see if [our social tools](/platform/social) are enough.
 

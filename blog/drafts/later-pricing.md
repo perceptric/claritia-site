@@ -55,8 +55,9 @@ unit: $
 One brand on 8 networks (1 set): 18.75
 Two brands on 4 networks each (2 sets): 37.50
 Eight branches, each with Instagram (8 sets): 105
-note: Billed yearly. Eight sets is Scale plus two extra sets at $11.25. Worked out from Later's prices on December 22, 2026.
 :::
+
+Billed yearly. Eight sets is Scale plus two extra sets at $11.25. Worked out from Later's prices on December 22, 2026.
 
 So before you compare plans, write your accounts down in rows, one row per brand or location. The number of rows is the number of sets you need.
 
@@ -149,8 +150,6 @@ Those are yearly rates for both. The picture changes when you also send a newsle
 Claritia's Growth plan would be $39 for both jobs, at four emails a month to everyone, and all three of you can log in at no extra cost.
 
 ![Four versions of one announcement written by Claritia for LinkedIn, Instagram, Facebook and X](/assets/blog/ui/ui-social-posts.webp)
-
-*One idea turned into a post for each network in Claritia. The coffee brand is sample data.*
 
 There's an important limit to weigh. Claritia publishes to LinkedIn, Instagram, X and Facebook, and that's the full list. If TikTok or Pinterest brings you customers, Later is the better home for your posts. You can see what's included on our [social page](/platform/social).
 

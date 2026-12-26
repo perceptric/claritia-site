@@ -61,8 +61,9 @@ series: Mailchimp Standard | SendGrid Advanced | Claritia
 10,000 people: 135 | 60 | 79
 20,000 people: 285 | 100 | 109
 50,000 people: 450 | 250 | 189
-note: Mailchimp and SendGrid were read on December 22, 2026, before any sale. Claritia is Growth plus extra emails, at four emails a month to everyone.
 :::
+
+Mailchimp and SendGrid were read on December 22, 2026, before any sale. Claritia is Growth plus extra emails, at four emails a month to everyone.
 
 If you can live without automation, both companies have a lighter plan.
 
@@ -115,8 +116,6 @@ If you go with two tools, these habits will save you trouble:
 Two email tools means two designs to keep in step and two bills to remember. If the same small team looks after both, [Claritia](/) may suit you better. You make the newsletter and the receipt in one place, and your app sends the receipt through the API.
 
 ![Claritia drafting a coffee brand's announcement email from a short request](/assets/blog/ui/ui-email-write.webp)
-
-*You ask for an email and get two versions to edit. The brand is sample data.*
 
 The price follows how many emails go out in total. Teammates don't cost extra, and your plan also covers [social posts](/platform/social) and sign-up forms, which Mailchimp and SendGrid users often buy elsewhere. The pottery studio above would pay $49 a month for up to 10,000 emails.
 

@@ -53,8 +53,9 @@ September: 1
 October: 1
 November: 3
 December: 4
-note: From the plan above. It adds up to 19 emails, and seven of them ask for a gift.
 :::
+
+From the plan above. It adds up to 19 emails, and seven of them ask for a gift.
 
 If your fundraising peaks at another time, such as Ramadan, a harvest festival or the start of school, slide the asks to match. What matters is the order: a story first, then the ask, then what happened because of it.
 
@@ -231,8 +232,6 @@ If email is all you need, pick one of the cheaper tools above. We'd rather you s
 Your form can take gifts through your own Stripe, PayPal or Square account, and each one can set off the thank-you. For that thank-you to come from your own domain, you'd need the $149 Pro plan. Appeals and newsletters use your domain on every plan.
 
 ![A shared to-do list in Claritia, with two drafts finished and three jobs given to people](/assets/blog/ui/ui-campaigns-team.webp)
-
-*Claritia writes the drafts and people take the rest. This list is for a restaurant's menu launch, and it's sample data.*
 
 Volunteers and board members can all have a login, since teammates are free. Nothing is sent until an owner approves it, which is reassuring when a kind helper is let loose on the mailing list.
 

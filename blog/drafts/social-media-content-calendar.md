@@ -144,8 +144,6 @@ If you'd like to keep the sheet and add free posting, put it beside [Meta Busine
 
 ![A March calendar in Claritia with 16 posts planned across four networks](/assets/blog/ui/ui-social-calendar.webp)
 
-*A full month in Claritia. The coffee brand and its posts are sample data.*
-
 It also counts how many people signed up from each post, so next month's plan can lean on what worked. The Growth plan covers five accounts and your emails for $49 a month, or $39 with yearly billing. Its four networks are Instagram, Facebook, LinkedIn and X. If TikTok or Pinterest matter more to you, a scheduler such as Buffer is a better match.
 
 For calendars that cover all your marketing and the work behind it, we've compared [marketing calendar software](/blog/marketing-calendar-software).

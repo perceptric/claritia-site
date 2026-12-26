@@ -74,8 +74,6 @@ Then everyone pitches in. Claritia drafts, the volunteer picks photos, the box o
 
 ![A campaign's task list in Claritia, with some jobs done by Claritia and others by teammates](/assets/blog/ui/ui-campaigns-team.webp)
 
-*Drafts and people's jobs on one list. The menu launch and the names are sample data.*
-
 The pricing will feel familiar, since extra emails come in packs from $10 and contacts are free to store.
 
 **Where it falls short:** Brevo has live chat, push messages, a free sales tool and built-in texts. Claritia has none of those, and it needs your own Twilio account for texts and WhatsApp. It also costs more at the start: $49 is the first plan, against $9.

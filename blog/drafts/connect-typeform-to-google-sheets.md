@@ -139,8 +139,6 @@ If you build the form in Claritia too, we can answer the editing question for ce
 
 ![Claritia's list of connected tools, with HubSpot, Slack and Sheets switched on](/assets/blog/ui/ui-forms-integrations.webp)
 
-*One answer, saved in Sheets and posted to the team at the same time. The names are sample data.*
-
 Growth costs $49 month to month, or $39 on yearly billing, for up to 2,000 form answers and 10,000 emails. If you only need rows in a sheet, Typeform's own connection will do that without another subscription. Have a look at the [Google Sheets](/integrations/google-sheets) and [Typeform](/integrations/typeform) pages to see both setups.
 
 ## FAQs about connecting Typeform to Google Sheets

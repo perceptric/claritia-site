@@ -64,7 +64,6 @@ Then Marcus comes along. He owns a climbing gym, he's already filmed everything 
 Marcus: Hi, I'm halfway down your project form. I only need editing. Do I have to fill in the part about filming days?
 You: Oh, sorry about that. You can leave those blank.
 Marcus: It says they're required?
-note: A sample chat with Marcus, who met all 12 of your questions at once.
 :::
 
 Nobody did anything wrong here. You'd just be running into these limits:
@@ -90,7 +89,6 @@ If you're on the free Starter plan, you'll want to sort out the site plan first,
 
 :::photo camera-hand
 note: form | Marcus wants a gym video | Budget and deadline included
-You'd probably rather be out filming, so your form should do the asking for you. (The message is made up.)
 :::
 
 ## Step 1: Choose between a Webflow form and an embedded form
@@ -125,7 +123,6 @@ Work email | marcus@example.com
 What do you need? | Filming and editing / *Only editing* / Not sure yet
 Where will people watch it? | *Our website* / Social ads / At an event
 button: Next
-note: A sample first page. Marcus picks "Only editing", so he'll never meet the filming page.
 :::
 
 Marcus gets a shorter form, and you still get everything you need from someone who wants the full package.
@@ -153,8 +150,6 @@ Next, in the Webflow Designer, you drag an Embed element to the spot where your 
 Your form can sit in the page, or open as a popup, a slide-in, a corner button or a side tab.
 
 ![Claritia's share panel with the form link, the embed code and display options](/assets/blog/ui/ui-forms-share.webp)
-
-*The Share tab gives you the form link, the embed code, and a choice of in page, popup, slide in, corner button or side tab.*
 
 ## Step 4: Connect an existing Webflow form to Claritia
 
@@ -213,7 +208,6 @@ subject: Your climbing gym video, and what happens next
 Hi Marcus, thanks for telling us about the gym. Editing footage you've already shot is very doable by your deadline.
 One of us will watch your clips and send a quote by Tuesday. If you have a video you love the look of, you can reply with the link.
 button: See our editing work
-note: A sample follow-up. It uses his answers, so he knows you read them.
 :::
 
 For your studio, you'd test twice, once asking for filming and once for editing. If you see the same questions both times, a rule is missing.
@@ -234,7 +228,6 @@ Which one fits you depends on how much you care about field mapping, which means
 If you're a small team with a form you like, the HubSpot app is probably your best place to start. The fourth way makes more sense when you also want steps, logic or an email that goes out on its own.
 
 :::window tools
-You switch on HubSpot once, and the next person who fills in your form is there waiting for you. This is Claritia with sample data.
 :::
 
 A little preparation in HubSpot also saves you a lot of clicking later.
@@ -259,7 +252,6 @@ title: The Webflow limits you're most likely to meet
 50 | form submissions on a free Starter site
 $15 | a month, billed yearly, for Basic, where custom code starts
 10 MB | the largest file a Premium form can take
-note: From Webflow's pricing page, checked November 2026.
 :::
 
 After any fix, one more test from the live page is the quickest way for you to be sure the problem is gone.
@@ -270,12 +262,11 @@ All four of these work on your Webflow site. They differ in how they get onto yo
 
 ### 1. Claritia
 
-It's only fair to say that this one's ours. [Claritia](/) suits you if you want your form and your follow-up emails to live in the same place. It covers social posts and campaigns too.
+[Claritia](/) is an agentic marketing platform for forms, email, social posts and campaigns, and it's only fair to say that this one's ours. It suits you if you want your form and your follow-up emails to live in the same place.
 
 You describe your form in a sentence or start from one of 1,000 templates. Claritia then drafts follow-up emails that sound like your brand, and they wait for your approval before they go out.
 
 :::window form
-You ask for a form, then ask for changes, the way you'd ask a colleague. This is Claritia with sample data.
 :::
 
 On Webflow, you can paste it into one Embed element or run it behind the form you already have:
@@ -289,7 +280,7 @@ It's a newer tool, so you'll find gaps: its Zapier and Make apps aren't listed y
 
 ### 2. HubSpot forms
 
-Is HubSpot already your CRM? Then [HubSpot forms](https://www.hubspot.com/products/marketing/forms) save your visitors there as contacts without a second tool. The form builder is part of Marketing Hub.
+[HubSpot forms](https://www.hubspot.com/products/marketing/forms) is the form builder in HubSpot's Marketing Hub. If HubSpot is already your CRM, it saves your visitors there as contacts without a second tool.
 
 Here's what you get with it:
 
@@ -304,7 +295,7 @@ On Webflow, the HubSpot app embeds these forms or maps your Webflow form to HubS
 
 ### 3. Typeform
 
-If you'd love your form or quiz to feel like a chat, [Typeform](https://www.typeform.com/) is a good fit. Each question can depend on the last answer, and it can draft and brand a form from your written prompt.
+[Typeform](https://www.typeform.com/) is an online form builder for forms and quizzes that feel like a chat. Each question can depend on the last answer, and it can draft and brand a form from your written prompt.
 
 A Typeform can also:
 
@@ -319,7 +310,7 @@ Its Webflow app, approved by Webflow, embeds your form without custom code and w
 
 ### 4. Jotform
 
-Maybe you collect more than contact details, such as payments or signatures. [Jotform](https://www.jotform.com/) works well for that, whether you're a business, a school, a nonprofit or a public agency. You drag fields into place, without code.
+[Jotform](https://www.jotform.com/) is a form builder for when you collect more than contact details, such as payments or signatures. It works well whether you're a business, a school, a nonprofit or a public agency. You drag fields into place, without code.
 
 There's a lot in the box for you:
 
@@ -332,7 +323,7 @@ Jotform has no Webflow Marketplace app, so you paste its embed code into a Code 
 
 [![Jotform homepage](/assets/blog/tools/jotform.webp)](https://www.jotform.com/)
 
-You've met three prices along the way, so here they are together:
+You've met three prices along the way, so here they are together. Growth covers your email and social posts too, so you're comparing different-sized boxes:
 
 :::chart
 title: First paid plan, a month, billed yearly
@@ -340,7 +331,6 @@ pick: Claritia Growth
 Typeform Basic: 28
 Jotform Bronze: 34
 Claritia Growth: 39
-note: From each company's pricing page. Growth also covers your email and social posts, so you're comparing different-sized boxes.
 :::
 
 If you'd like more tools that give you a form to paste into any site, we have a list of [free HTML form builders](/blog/free-html-form-builder).

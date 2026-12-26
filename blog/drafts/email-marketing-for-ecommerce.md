@@ -339,8 +339,6 @@ Launches work the same way. Type "the summer box is out on June 3" and you'd get
 
 ![A group in Claritia of people with two or more orders and none in the last 90 days](/assets/blog/ui/ui-email-segment.webp)
 
-*A win-back group, described in one line. New people join it on their own. The customers are sample data.*
-
 There are two things to know before you pick it. Claritia can't remind shoppers who leave a WooCommerce or Wix checkout, and texts only work through your own Twilio account.
 
 ## Common ecommerce email marketing mistakes

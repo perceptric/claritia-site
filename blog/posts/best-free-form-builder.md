@@ -52,7 +52,6 @@ Email | leo@example.com
 Which class? | *Morning* / Afternoon
 Have you done this before? | *Never* / Once or twice / Plenty
 button: Save my wheel
-note: The form you and Noor need by the weekend (a sample).
 :::
 
 You need this form now, and you have no budget for it. Any of the tools below can take a name and an email, so that part is easy. The harder questions are the ones you'd only think of later:
@@ -82,10 +81,9 @@ Jotform: 100
 Cognito Forms: 100
 Zoho Forms: 500
 Fillout: 1,000
-note: Your studio needs about 40. Tally isn't drawn because it has no monthly cap within fair use, and Microsoft Forms counts by form: 200 answers each.
 :::
 
-So most of these would hold your Saturday classes. The next limit is the sneakier one.
+So most of these would hold your Saturday classes. Tally would too, with no monthly cap within fair use, and Microsoft Forms gives you 200 answers on each form. The next limit is the sneakier one.
 
 ### 2. Count the forms you'll need
 
@@ -125,7 +123,7 @@ Most free forms carry the vendor's name. On a staff survey, nobody minds. But wh
 You don't have to pay today to care about this one. If your form does well, you'll be on the next plan sooner than you think, and that first step isn't the same size everywhere:
 
 :::chart
-title: What your first paid plan would cost each month
+title: Your first paid plan, a month, billed yearly
 pick: Claritia
 Fillout: 15
 Cognito Forms: 19
@@ -133,7 +131,6 @@ Tally: 24
 Jotform: 34
 Claritia: 39
 Paperform: 49
-note: Prices are per month, billed yearly, from the table below.
 :::
 
 They run from $15 to $49 a month, and that gap adds up over a year.
@@ -160,7 +157,7 @@ If one row already sounds like you, you can skip straight to that review. Each o
 
 ## 1. Claritia
 
-Let's get the awkward bit out of the way: this one is ours, and it's a trial, so it isn't free forever. [Claritia](/) is for you if you'd like the form to write back. It puts forms, email, social posts and campaigns in one workspace, so a new answer can start a follow-up email without a second tool.
+[Claritia](/) is an agentic marketing platform that puts forms, email, social posts and campaigns in one workspace. Let's get the awkward bit out of the way: it's ours, and it has a trial, so it isn't free forever. It's for you if you'd like the form to write back.
 
 You type one sentence about the form you need, or pick from 1,000 templates. Claritia then drafts the emails in your brand's voice, and they wait for your approval before anything goes out.
 
@@ -183,7 +180,6 @@ subject: See you on Saturday, Leo
 Hi Leo, your wheel's booked for the morning class. We start at 10, and the door's open from a quarter to.
 Short nails and old clothes are best. The aprons do try, but clay always wins.
 button: How to find us
-note: A sample reminder that goes out by itself after a sign-up.
 :::
 
 You'd have to remember to write that every week. A workflow remembers for you.
@@ -199,7 +195,6 @@ You'd have to remember to write that every week. A workflow remembers for you.
 If you never know how to begin an email, you may like this part best:
 
 :::window agentic
-You say what the email's for, and you get two versions to choose from and change. This is Claritia with sample data.
 :::
 
 And here's how it weighs up for you, the good and the less good.
@@ -230,7 +225,9 @@ If a busy month needs more emails, an extra 10,000 costs you $10 on any paid pla
 
 ## 2. Tally
 
-If you expect a lot of answers and want to keep paying nothing, you'll probably want to try [Tally](https://tally.so/) first. Its free plan has unlimited forms and submissions under fair use, which is the most generous offer on this list.
+[Tally](https://tally.so/) is a form builder with a free plan that has unlimited forms and submissions, under fair use. That's the most generous offer on this list. You'll probably want to try it first if you expect a lot of answers and want to keep paying nothing.
+
+[![Tally homepage](/assets/blog/tools/tally.webp)](https://tally.so/)
 
 Building a form feels like typing a note. You write your questions line by line, then add whatever your form needs:
 
@@ -238,8 +235,6 @@ Building a form feels like typing a note. You write your questions line by line,
 - **Rules:** Conditional logic, calculations, hidden fields and answer piping, which repeats an earlier answer later in the form.
 - **Ways to show it:** Embedded in your page or as a popup.
 - **Places to send answers:** Notion, Slack, Airtable or Google Sheets.
-
-[![Tally homepage](/assets/blog/tools/tally.webp)](https://tally.so/)
 
 If your visitors care about privacy, there's one more thing in its favor:
 
@@ -273,16 +268,13 @@ For your pottery studio, this is a strong match. You could take class fees on da
 - **Pro:** $24 a month billed yearly, or $29 billed monthly.
 - **Business:** $74 a month billed yearly, or $89 billed monthly.
 
-If you pay for a year, you get two months off.
-
 ## 3. Fillout
 
-Tally gives you endless answers and one builder. [Fillout](https://www.fillout.com/) goes the other way: there's a cap on answers, but seats are unlimited, so nobody has to share a login for you to stay at $0. That makes it a good free pick when several people on your team build forms.
+[Fillout](https://www.fillout.com/) is an online form builder with unlimited seats on its free plan. It works the other way round from Tally: there's a cap on answers, but nobody has to share a login. That makes it a good free pick when several of you build forms.
 
 You can take 1,000 responses a month across unlimited forms. Logic, payments and scheduling forms are included, and the scheduling forms sync with your Google Calendar or Outlook.
 
 :::figure book
-For birthday parties, people could pick a free afternoon from your calendar while they fill in the form.
 :::
 
 You can describe a form and let its AI build it, or drag the fields in yourself. Around the form, you can also use Fillout to:
@@ -322,7 +314,7 @@ Not all of that is free. Login forms and custom domains, for example, come with 
 
 ## 4. Google Forms
 
-You may already have a favorite free form builder without having chosen one. If you have a Google account, you have [Google Forms](https://www.google.com/forms/about/), and it's the easiest free choice for a quick survey inside your own team.
+[Google Forms](https://www.google.com/forms/about/) is Google's form and survey tool, and it's free with your Google account. It's the easiest choice for a quick survey inside your own team, and you may well have it open already.
 
 You pick question types, drag them into order and add rules that send people to different questions based on an earlier answer. Then you share the form by email, by link or embedded in a page.
 
@@ -361,7 +353,7 @@ The trade-off is looks and money. You can spot a Google Form from across the roo
 
 ## 5. Microsoft Forms
 
-What Google Forms is to a Google office, [Microsoft Forms](https://www.microsoft.com/en-us/microsoft-365/online-surveys-polls-quizzes) is to a school or company that lives in Microsoft 365. You get surveys, polls and quizzes, and your answers open in Excel.
+[Microsoft Forms](https://www.microsoft.com/en-us/microsoft-365/online-surveys-polls-quizzes) is Microsoft's tool for surveys, polls and quizzes. It's to a Microsoft 365 school or company what Google Forms is to a Google office, and your answers open in Excel.
 
 If you're a teacher or you run the office, you can put a form together quickly, with:
 
@@ -379,7 +371,6 @@ title: What a free Microsoft account gives you
 200 | responses on each form
 400 | forms you can keep
 $0 | a month
-note: From Microsoft's help page on Forms limits. Business and school accounts get far more.
 :::
 
 With 40 sign-ups a month, your class form would be full in five months. You'd then have to start a fresh one, or clear out the old answers.
@@ -408,7 +399,7 @@ With 40 sign-ups a month, your class form would be full in five months. You'd th
 
 ## 6. Zoho Forms
 
-[Zoho Forms](https://www.zoho.com/forms/) gives you plenty of answers and very few forms: 3 forms and 500 submissions a month, for one user. So it's a sensible free plan if you work alone, already use Zoho CRM, and have one or two forms that get used a lot. Your answers can flow straight into the CRM.
+[Zoho Forms](https://www.zoho.com/forms/) is an online form builder that can send answers straight into Zoho CRM. Its free plan gives you plenty of answers and very few forms: 3 forms and 500 submissions a month, for one user. That's sensible if you work alone and have one or two busy forms.
 
 It's also handy if you're moving off paper. You can use it to:
 
@@ -455,7 +446,7 @@ That way you'd have one form for classes and parties, and two left over for ever
 
 ## 7. Jotform
 
-Need a kiln safety sign-off? A pet-sitting contract? When your form is an odd one and you don't want to start from a blank page, [Jotform](https://www.jotform.com/) is worth opening. Its template library is huge, and the free plan gives you all of it.
+[Jotform](https://www.jotform.com/) is a form builder with a huge template library, and the free plan gives you all of it. It's worth opening when your form is an odd one and you don't want to start from a blank page. Need a kiln safety sign-off? A pet-sitting contract? You'll probably find one.
 
 The free limits are tight, though: 5 forms and 100 submissions a month. It's a better fit while you're testing an idea on your own than for a form that's already busy.
 
@@ -496,7 +487,7 @@ Your 40 sign-ups would fit in that. Add a second class and a feedback form, and 
 
 ## 8. Cognito Forms
 
-[Cognito Forms](https://www.cognitoforms.com/) is the one that loves a sum, and its free plan covers both payments and real math. You'd use it for small order forms, quotes with totals and paid sign-ups.
+[Cognito Forms](https://www.cognitoforms.com/) is an online form builder whose free plan covers both payments and real math. You'd use it for small order forms, quotes with totals and paid sign-ups.
 
 You get 100 entries a month and unlimited forms. Payments can go through Square, Stripe, PayPal or its own Cognito Pay, and your form works out the total while people fill it in.
 
@@ -509,7 +500,6 @@ Bag of clay | *Yes, $10* / I'll bring my own
 Shall we fire your pots? | *Yes, $8* / No thanks
 Your total | $68
 button: Pay and save my wheel
-note: A sample form with made-up prices. The total changes with every answer.
 :::
 
 You never have to do that sum at the counter with clay on your hands, and neither does Noor.
@@ -547,13 +537,12 @@ As your work gets more involved, you'll find that paid plans add tools for what 
 
 ## 9. Paperform
 
-If your form needs to do some explaining, you'll enjoy [Paperform](https://paperform.co/). You write it like a document, so your words and pictures can sit right next to the questions.
+[Paperform](https://paperform.co/) is a form builder you write in like a document, so your words and pictures can sit right next to the questions. You'll enjoy it if your form needs to do some explaining.
 
 At the studio, you could show photos of last month's bowls above the sign-up questions. It's a lovely way to sell a class. There's just one catch, and it's the number on the card:
 
 :::photo clay-bowls
 note: users | 30 sign-ups this month | Your free plan is full
-With 30 submissions a month, one popular set of Saturdays can use up the whole plan.
 :::
 
 So you'd treat this free plan as a long trial. It has unlimited forms and users, and 30 submissions a month is enough for you to try the editor and too little for a live sign-up form.

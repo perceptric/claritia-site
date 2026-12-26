@@ -78,8 +78,6 @@ Moonlight Rink wants to fill its Thursday skate nights. In [Claritia](/), Gia ty
 
 ![Results in Claritia, with 214 sign-ups split between emails, Instagram and LinkedIn](/assets/blog/ui/ui-campaigns-results.webp)
 
-*You can see which post or email each sign-up came from. The brand and the numbers are sample data.*
-
 **Better than Meta's tool at:** joining posts to emails and sign-ups, posting to LinkedIn and X, and holding everything until the owner approves.
 
 **Not as good at:** Messenger chats, stories and ads. We don't list those, so you'd keep Meta Business Suite open for them.

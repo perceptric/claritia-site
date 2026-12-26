@@ -59,8 +59,9 @@ series: Buffer | Hootsuite
 1 person, 10 accounts: 50 | 99
 2 people, 5 accounts: 50 | 198
 3 people, 6 accounts: 60 | 297
-note: One person is on Buffer Essentials, and teams are on Buffer Team. Hootsuite is Essentials for one person with 5 accounts and Standard for the rest. Read on December 22, 2026.
 :::
+
+One person is on Buffer Essentials, and teams are on Buffer Team. Hootsuite is Essentials for one person with 5 accounts and Standard for the rest. Read on December 22, 2026.
 
 It can also go the other way. If one person looks after 40 accounts, paying per account adds up, and Hootsuite's Professional plan covers unlimited accounts for $199 a month.
 
@@ -176,8 +177,6 @@ Claritia is worth a look if the post is only one of the things you have to write
 - Waits for your approval
 
 ![A week of scheduled social posts in Claritia's calendar](/assets/blog/ui/ui-social-calendar.webp)
-
-*A week of posts in Claritia, shown with sample data.*
 
 The Growth plan is $39 a month billed yearly. It covers five social accounts, 10,000 emails, your forms and everyone on your team. With six accounts, the toy shop would need Pro, at $119.
 

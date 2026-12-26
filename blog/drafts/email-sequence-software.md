@@ -90,8 +90,6 @@ The Customer.io figure needs explaining, because it charges for use. We took the
 
 ![A Claritia sequence that sends a report, waits, then takes a different path depending on what the reader does](/assets/blog/ui/ui-app-email.webp)
 
-*A follow-up sequence for a report download, with a fork in the middle. The company shown is sample data.*
-
 Nothing goes live until an owner says yes, which helps when several people have opinions about the wording.
 
 **Look elsewhere if** you sell to strangers by cold email, or if you'd like the tool to score each contact. It does neither. There's no lasting free plan, and every email in a sequence counts toward your monthly total.

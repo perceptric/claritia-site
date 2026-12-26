@@ -172,8 +172,6 @@ That last version takes about one hour. A page with one post where people get an
 
 ![A week of posts for three networks on Claritia's calendar](/assets/blog/ui/ui-app-social.webp)
 
-*A week planned in Claritia, with room left for the unexpected. The company is sample data.*
-
 ### 1. Post as often as you could in your busiest month
 
 Two or three times a week is a realistic start. Buffer studied 9.6 million Instagram posts and [suggests three to five a week](https://buffer.com/resources/when-is-the-best-time-to-post-on-instagram/) once you're up to it.

@@ -91,8 +91,6 @@ Everything then waits for the owner. She could read it over breakfast and approv
 
 ![A four-email follow-up in Claritia, marked as waiting for approval](/assets/blog/ui/ui-app-email.webp)
 
-*A follow-up series that Claritia built from one request. It says "Waiting for you" until someone approves it. Sample data.*
-
 It won't answer your phone, manage your diary or write blog posts, so it leaves plenty of the day untouched. It has no lasting free plan either, only a 30-day trial. If campaigns aren't your bottleneck, one of the next few will help more.
 
 ## 2. Lindy for email and calendars

@@ -34,8 +34,9 @@ unit: $
 10,000 people: 35
 25,000 people: 40
 50,000 people: 25
-note: The difference between Plus and Lite when billed monthly. Read on aweber.com on December 22, 2026.
 :::
+
+The difference between Plus and Lite when billed monthly. Read on aweber.com on December 22, 2026.
 
 For that you get unlimited automations, pages, lists, saved groups and users. You also move from ten sends a month for each subscriber to twelve, and to the front of the line for help by phone, chat or email.
 
@@ -71,8 +72,6 @@ Lite's limits are easy to count. The harder one is the evening you spend turning
 You can share the work, too. Tasks show who's doing what, and there's no seat to buy for the friend who checks your spelling.
 
 ![A task list in Claritia for a spring menu, with three of five jobs done and two waiting for people](/assets/blog/ui/ui-campaigns-team.webp)
-
-*Claritia's drafts and your team's jobs sit in one list. The names and the menu are sample data.*
 
 **Think twice if** you only send a newsletter, because every other tool on this page would do that for less, apart from beehiiv's paid plans. AWeber also has a phone line, and Claritia helps by email on most plans, with chat on Scale. When the trial's 30 days end, you'd need a paid plan.
 

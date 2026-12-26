@@ -52,7 +52,6 @@ So what's the catch? It's mostly how your form looks and how well it's protected
 - Cap file uploads at 20 MB each
 
 :::figure guard
-A CAPTCHA works like a gate for your form: people walk in and bots stay out. On Fillout, you get one from Starter.
 :::
 
 If you can live with the badge, you may never need to pay at all.
@@ -85,7 +84,6 @@ series: Billed monthly | Billed yearly
 Starter: 228 | 180
 Pro: 588 | 480
 Business: 1,068 | 900
-note: Twelve months on each plan, at prices checked November 2026.
 :::
 
 For that money, you get a form builder that also does some of the work around your form. You can describe a form for its AI to build, or drag and drop the pieces yourself, then add:
@@ -108,7 +106,6 @@ Email | grace@example.com
 Which grade? | 4th
 What would help most? | Reading / *Fractions* / A bit of everything
 button: Find a trial lesson
-note: The form parents fill in on your tutoring site (a sample).
 :::
 
 A form like Grace's needs very little, so you can start at the bottom of the price list and see how far you get.
@@ -134,7 +131,6 @@ title: Your tutoring company on the free plan
 6 | tutors who can log in
 300 | answers in a busy month
 1,000 | answers you're allowed
-note: Your made-up company next to Fillout's free limit.
 :::
 
 With that much room left over, you'd only pay for a feature you really want.
@@ -163,7 +159,6 @@ from: Your tutoring company
 subject: We've got your note about fractions
 Hi Grace, thanks for telling us about your 4th grader.
 Fractions trip up a lot of kids, so you're in good hands. You'll hear from one of our tutors before the trial lesson.
-note: A sample confirmation email, the kind you can send from Starter.
 :::
 
 An email like that takes you a few minutes to write once, and every parent after Grace gets it too.
@@ -302,7 +297,6 @@ title: The biggest steps up, each month
 Business: 75
 Business and the Conversion Kit: 175
 Team bundle, with Salesforce: 250
-note: With the plans billed yearly, at prices checked November 2026.
 :::
 
 If you were only after one of those extras, that's a lot to pay for it, so you'll want to be sure you'd use it every week.
@@ -319,7 +313,6 @@ If you're a small team, most likely yes. The free plan covers more than most for
 
 :::photo full-notebook
 note: pen | 4th grade, fractions | Trial lesson on Thursday
-If your sign-ups live in a notebook today, even the free plan will save you some typing.
 :::
 
 Your best plan depends on the one thing you can't do without:
@@ -340,7 +333,6 @@ If Fillout's plans don't fit you, we have two lists that can help. You'll find p
 [Claritia](/), which is ours, is worth a look if the emails after your form matter to you as much as the form. You describe what you need in a sentence, and it builds the form and drafts the follow-up emails for you to approve. From Growth, it can also send each lead to your CRM.
 
 :::window form
-You can ask for one more question in plain words, and it lands in your form. This is Claritia with sample data.
 :::
 
 Your price goes up with the number of emails you send:

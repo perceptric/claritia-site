@@ -50,7 +50,6 @@ The third one is different. Picture a mom called Maya, who's comparing three tut
 
 :::photo woman-scarf-phone
 note: form | A trial lesson for Leo, age 9 | Asked at 9:40 in the evening
-A parent may well meet your form on a phone, after a long day, with two other centers open in the next tab.
 :::
 
 That's the form worth moving, and your reasons are probably the usual ones:
@@ -131,14 +130,13 @@ Zoho Forms: 500
 Jotform: 100
 Paperform: 30
 Typeform: 10
-note: Tally isn't here because it has no set cap within fair use. Microsoft Forms counts 200 for each form, and Claritia has a 30-day trial in place of a free plan.
 :::
 
-If you get five trial lesson requests a week, all but Typeform would hold you for now. So what else do they do for you?
+Tally has no set cap within fair use, and Microsoft Forms allows 200 for each form. If you get five trial lesson requests a week, all but Typeform would hold you for now. So what else do they do for you?
 
 ## 1. Claritia
 
-Google Forms leaves you at the moment someone hits submit, and that's where [Claritia](/) picks things up. It's our own tool, and it makes the most sense for you when your Google Form brings in leads. Your emails, social posts, forms and campaigns all live on the one platform.
+[Claritia](/) is an agentic marketing platform where your emails, social posts, forms and campaigns live together. It's our own tool, and it makes the most sense when your Google Form brings in leads. Google Forms leaves you once someone hits submit, and that's where Claritia picks things up.
 
 At your tutoring center, the trial lesson form would come across with its questions in place. After that, any parent who fills it in gets a follow-up email from you, even at 10 at night:
 
@@ -148,7 +146,6 @@ subject: A trial lesson for Leo
 Hi Maya, thanks for telling us about Leo. Fractions trip up a lot of nine-year-olds, so he's in good company.
 One of our math tutors will write to you tomorrow with two times that could work. Here's what a first lesson looks like.
 button: See a first lesson
-note: A sample of the email Maya gets while your laptop is already closed.
 :::
 
 Moving a form takes you a few short steps:
@@ -165,7 +162,6 @@ One thing you should know first is that the import brings your questions and lea
 If writing that first email is the part you'd put off (it usually is), you can ask for it in a sentence and change whatever doesn't sound like you:
 
 :::window agentic
-You say what the email is for, and you get a draft to edit. This is Claritia with sample data.
 :::
 
 ### Key features
@@ -178,8 +174,6 @@ You say what the email is for, and you get a draft to edit. This is Claritia wit
 - **CRM and spreadsheets:** From Growth, your leads go to your CRM and your answers to Google Sheets.
 
 ![Claritia's Share screen with the form link, the embed code and the ways the form can show on a page](/assets/blog/ui/ui-forms-share.webp)
-
-*Share a Claritia form by link like a Google Form, or embed it on your site with one script tag.*
 
 ### Pros
 
@@ -211,7 +205,7 @@ A busy month doesn't push you into a bigger plan, since you can add 10,000 email
 
 ## 2. Tally
 
-Would you like a nicer form and the same bill you have now, which is nothing? [Tally](https://tally.so/) keeps the best part of Google Forms, the $0 price. It's the one to try first if you like things simple.
+[Tally](https://tally.so/) is a free form builder that works like a document. It keeps the best part of Google Forms, the $0 price, and gives you a nicer form for it. It's the one to try first if you like things simple.
 
 You build by typing, much like in a Google Doc, and add blocks where you need them. Compared with Google Forms, here's what you gain on the free plan:
 
@@ -230,7 +224,6 @@ How old are they? | 5 to 7 / *8 to 11* / 12 and up
 What would you like help with? | *Math* / Reading / Something else
 What's been tricky lately? | Fractions, mostly
 button: Ask for a lesson
-note: The form Maya fills in for your tutoring center (a sample).
 :::
 
 Forms and submissions are unlimited within fair use, so you wouldn't need to count parents. The one thing you might mind is Tally's name at the bottom of your form.
@@ -265,7 +258,7 @@ Forms and submissions are unlimited within fair use, so you wouldn't need to cou
 
 ## 3. Fillout
 
-If several of you edit forms together, you'll want to keep that, and [Fillout](https://www.fillout.com/) lets you. Every plan has unlimited seats, so sharing works the way it does in Google Forms.
+[Fillout](https://www.fillout.com/) is an online form builder made for teams that work on forms together. Every plan has unlimited seats, so sharing works the way it does in Google Forms.
 
 You can hold on to your spreadsheet habit, too. The free plan takes 1,000 responses a month and links to Google Sheets, so whoever tracks your requests today can carry on in the same place.
 
@@ -313,7 +306,7 @@ If you've ever spent an afternoon agreeing on a Tuesday, you'll see the appeal.
 
 ## 4. Microsoft Forms
 
-Open [Microsoft Forms](https://www.microsoft.com/en-us/microsoft-365/online-surveys-polls-quizzes) and you'll feel at home in about a minute. It's the closest match to Google Forms in spirit. It's simple, it's free with a Microsoft account, and it fits you well if your school or office already works in Excel and Teams.
+[Microsoft Forms](https://www.microsoft.com/en-us/microsoft-365/online-surveys-polls-quizzes) is Microsoft's own version of Google Forms, and you'll feel at home in about a minute. It's simple, it's free with a Microsoft account, and it fits you well if your school or office already works in Excel and Teams.
 
 You'll recognize almost everything in it:
 
@@ -363,7 +356,7 @@ So if your school already pays for Microsoft 365, you may have more room than yo
 
 ## 5. Typeform
 
-Imagine someone at your front desk asking Maya one friendly question, waiting for the answer, and then asking the next. That's how a [Typeform](https://www.typeform.com/) feels. It's the one for you if you want your form to look nothing like a list of questions.
+[Typeform](https://www.typeform.com/) is a form builder that asks one question at a time. Imagine someone at your front desk asking Maya one friendly question, waiting for the answer, and then asking the next. It's for you if you want your form to look nothing like a list.
 
 You could ask about the child, the subject and the goal one at a time, in a design that fits your brand:
 
@@ -372,7 +365,6 @@ You: Who are the lessons for?
 Maya: My son Leo. He's 9.
 You: Lovely. What would you like him to feel better about?
 Maya: Fractions, please. We've had tears.
-note: A sample of how a one-question form can feel, written out as a chat. It's a lot kinder than paperwork.
 :::
 
 That care comes at a price, so there are a few things you should know before you fall for it:
@@ -411,7 +403,7 @@ That care comes at a price, so there are a few things you should know before you
 
 ## 6. Jotform
 
-If you've ever thought "I wish Google Forms could do that", [Jotform](https://www.jotform.com/) probably can. It covers far more kinds of forms, and it works best when you build them all yourself, because plans below Enterprise are for one user.
+[Jotform](https://www.jotform.com/) is a form builder that covers far more kinds of forms than Google does. If you've ever thought "I wish Google Forms could do that", it probably can. It works best when you build them all yourself, because plans below Enterprise are for one user.
 
 With it, you can:
 
@@ -455,7 +447,7 @@ Your three forms would fit on the free plan. It's the one login that would make 
 
 ## 7. Paperform
 
-A Google Form starts with the questions. With [Paperform](https://paperform.co/), you can start with the reasons to answer them. Your form becomes a page, with text and images between the questions, and that helps when people need some convincing first.
+[Paperform](https://paperform.co/) is a form builder that turns your form into a page, with text and images between the questions. A Google Form starts with the questions. Here, you can start with the reasons to answer them, and that helps when people need some convincing first.
 
 Your tutoring center's version might run in this order:
 
@@ -496,7 +488,7 @@ Every plan has unlimited users, so sharing the work costs you nothing extra.
 
 ## 8. Zoho Forms
 
-You like how your Google Forms answers flow into Sheets. [Zoho Forms](https://www.zoho.com/forms/) can do much the same with Zoho CRM, so it's a solid step up for you if you're on Zoho apps.
+[Zoho Forms](https://www.zoho.com/forms/) is Zoho's online form builder. It does with Zoho CRM what Google Forms does with Sheets, so it's a solid step up for you if you're on Zoho apps.
 
 Paid plans have unlimited forms and high caps, from 10,000 submissions a month on Basic. You also get more help with messy, real-world paperwork:
 
@@ -538,7 +530,7 @@ For prices, see their pricing page.
 
 ## 9. SurveyMonkey
 
-Google gives you a chart for each question, and sometimes that's all you need. If you use Google Forms mainly for surveys and you'd like to get more out of the results, [SurveyMonkey](https://www.surveymonkey.com/) is worth your time. It's built for customer feedback and research more than for lead forms.
+[SurveyMonkey](https://www.surveymonkey.com/) is a survey tool built for customer feedback and research. It's worth your time if you use Google Forms mainly for surveys, and you'd like more out of the results than a chart for each question.
 
 It goes further than Google at both ends of the job:
 

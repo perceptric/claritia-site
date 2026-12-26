@@ -39,7 +39,6 @@ title: Hana's lunch, in three numbers
 40 | guests
 $30 | a head
 $1,200 | on the quote
-note: An invented order, and the one you'll be pricing with each tool.
 :::
 
 Without any help, you'd read the email, work out that $1,200, ask for a deposit, add the date to a sheet, and remember to write back tomorrow. It's all easy enough. It's also the fourth one today, and you've got soup on.
@@ -68,7 +67,6 @@ For your catering company, the list might look like this:
 6. Send a confirmation, then a reminder the week before.
 
 :::figure plan
-Six steps, and you're looking for the tool that can tick off the most of them on its own.
 :::
 
 With a list like that in hand, you have five things worth checking.
@@ -87,7 +85,6 @@ Menu | *Garden lunch, $30 a head* / Hot buffet
 Do you need waiters? | Yes / *No, we'll serve ourselves*
 Your total | $1,200
 button: Hold my date
-note: Hana's order, priced while Hana types (a sample form).
 :::
 
 ### 2. Find out which payments it takes, and how many
@@ -148,7 +145,7 @@ A workflow in the last column doesn't always come with the price next to it. If 
 
 ## 1. Claritia
 
-If your form should end in a conversation, that's what we made [Claritia](/) for. (So yes, we're biased, and you'll find its gaps below.) It brings your forms, email, social posts, and campaigns together, so a form answer can start a follow-up email workflow on its own.
+[Claritia](/) is an agentic marketing platform that brings your forms, email, social posts, and campaigns together. We made it for forms that should end in a conversation, because an answer can start a follow-up email workflow on its own. (So yes, we're biased, and you'll find its gaps below.)
 
 You don't have to face a blank page. You can describe the form in one sentence, let Claritia read your website and build one for you, or start from one of 1,000 templates. It drafts your follow-up emails in your brand's voice as well, and nothing is sent without your OK.
 
@@ -167,7 +164,6 @@ subject: Lunch for 40 on the 12th, all noted
 Hi Hana, thanks for your order. That's the garden lunch for 40 people, at $1,200 in total.
 Do any of your guests have allergies? You can tell us now or closer to the day, and the kitchen will plan around it.
 button: Tell us about allergies
-note: A sample confirmation, sent while Hana still has your page open.
 :::
 
 You'd read that email once before it goes live, and from then on every order gets one.
@@ -183,8 +179,6 @@ You'd read that email once before it goes live, and from then on every order get
 
 ![A Claritia quote form that prices options and takes a deposit with Stripe](/assets/blog/ui/ui-forms-catering-quote.webp)
 
-*A Claritia quote form adds up the price as people pick options, then takes a deposit with Stripe.*
-
 ### Pros
 
 - **One flow from form to follow-up:** You don't need a separate email tool or spreadsheet to keep in sync.
@@ -194,7 +188,6 @@ You'd read that email once before it goes live, and from then on every order get
 Once you're on Growth, the orders can also turn up where your team already looks:
 
 :::window tools
-You switch on the apps you use, and each new answer shows up there. This is Claritia with sample data.
 :::
 
 That's the good side. Here's what might send you to another tool.
@@ -220,7 +213,7 @@ If you send more in a busy season, you can add 10,000 emails for $10 a month on 
 
 ## 2. Fillout
 
-Want to see a full workflow running before you pay for anything? [Fillout](https://www.fillout.com/) is the best place for you to do that. Its free plan covers more of the steps around a form than most.
+[Fillout](https://www.fillout.com/) is a no-code form builder with scheduling, payments, and workflows. Its free plan covers more of the steps around a form than most, so it's the best place for you to see a full workflow running before you pay for anything.
 
 With 1,000 responses a month and unlimited seats, you also get these for $0:
 
@@ -262,7 +255,7 @@ You can build the form by drag and drop or describe it to the AI, and add file u
 
 ## 3. Jotform
 
-In plenty of kitchens and offices, nothing happens until one particular person says yes. If that sounds like yours, you'll get along with [Jotform](https://www.jotform.com/). Its workflow builder is free, and each submission can start a flow.
+[Jotform](https://www.jotform.com/) is a no-code form builder with a free workflow builder attached. It's for you if nothing happens in your kitchen or office until one particular person says yes, because each submission can start a flow.
 
 At any step, your flow can:
 
@@ -278,7 +271,6 @@ form | The order arrives | 180 guests, a Saturday in June
 users | Your chef gets a task | Can we do this date?
 check | Your chef approves it | From a phone, between two services
 mail | The couple is asked to pay | Only now, once you're sure
-note: A made-up order moving through an approval flow like Jotform's.
 :::
 
 Nobody pays for a date you can't do, and you never have to write that apology.
@@ -315,7 +307,7 @@ Afterward, you can turn a submission into a PDF, send it to a CRM or spreadsheet
 
 ## 4. Paperform
 
-Think of [Paperform](https://paperform.co/) as a shop counter you can type. It's built for small businesses like yours that sell through a form, and one page can capture the details, take the payment, and start the next step.
+[Paperform](https://paperform.co/) is a form builder for small businesses like yours that sell through a form. Think of it as a shop counter you can type. One page can capture the details, take the payment, and start the next step.
 
 Editing it feels like working in a document. You can keep everything on one page or ask one question at a time, and use logic and spreadsheet-style formulas for prices and scores.
 
@@ -368,7 +360,7 @@ show: pages
 
 ## 5. Tally
 
-If you like the idea of a full form for $0, and you don't mind another app doing the steps after it, [Tally](https://tally.so/) is your pick. Logic, calculations, payments, and signatures are all free.
+[Tally](https://tally.so/) is a form builder that gives you logic, calculations, payments, and signatures for $0. It's your pick if you don't mind another app doing the steps after the form.
 
 You build the form by typing, a bit like writing a note, and drop in blocks for file uploads, ratings, contact details, or a Stripe payment. You also get hidden fields and answer piping. Your form can sit on your page or open as a pop-up.
 
@@ -411,7 +403,7 @@ With yearly billing, you get two months off.
 
 ## 6. Cognito Forms
 
-Some quotes are harder than guests times $30. Think of an order form with ten menu items, a discount for large groups, and tax at the end. When the math is your hard part, [Cognito Forms](https://www.cognitoforms.com/) is a strong choice.
+[Cognito Forms](https://www.cognitoforms.com/) is an online form builder with serious calculations. It's a strong choice when the math is your hard part. Think of an order form with ten menu items, a discount for large groups, and tax at the end.
 
 Your totals add up across fields as people type, and payments come on every plan, the free one included. Money can go through Square, Stripe, PayPal, or its own Cognito Pay. You'll find signatures and file uploads in the builder too.
 
@@ -421,7 +413,6 @@ It can even cope with the customer who can't quite decide:
 Hana: Sorry, we're 52 now. And could six of them be vegan?
 You: No problem. If you change the guests on your form, you'll see the new price right away.
 Hana: Oh nice, $1,560. That works.
-note: A sample chat. At $30 a head, 52 guests come to $1,560, and you didn't touch a calculator.
 :::
 
 The Team plan is where it becomes a workflow tool for you:
@@ -461,7 +452,7 @@ It can also generate documents from an entry, and it has controls that help you 
 
 ## 7. Zoho Forms
 
-[Zoho Forms](https://www.zoho.com/forms/) is one link in a longer chain, and it makes the most sense if you already own the rest of the chain. Your entries can go to Zoho CRM, Desk, Books, and more.
+[Zoho Forms](https://www.zoho.com/forms/) is the form builder in Zoho's suite, one link in a longer chain. It makes the most sense if you already own the rest of the chain, because your entries can go to Zoho CRM, Desk, Books, and more.
 
 You can start from what's on your desk, too. It turns PDFs or photos of paper forms into online forms, reads business cards or IDs to fill in fields, and builds a form from a prompt.
 
@@ -480,7 +471,6 @@ There's one feature you'd love at the catering company. The mobile app works off
 
 :::photo vegetable-cart
 note: save | Order saved | It'll send when you're back online
-You could take Friday's order right at the market, even if your phone has no bars.
 :::
 
 If your work keeps you away from a desk, that alone could decide it for you.
@@ -512,7 +502,7 @@ If your work keeps you away from a desk, that alone could decide it for you.
 
 ## 8. Formstack
 
-If your forms should end in a contract or a filled-in document, and you have a larger team, you'll want to see [Formstack](https://www.formstack.com/). It has the highest starting price here, and it does the most with paperwork.
+[Formstack](https://www.formstack.com/) is a set of tools for forms, documents, and signatures, aimed at larger teams. You'll want to see it if your forms should end in a contract or a filled-in document. It has the highest starting price here, and it does the most with paperwork.
 
 You get a set of products that work together:
 
@@ -528,7 +518,6 @@ The Suite plan bundles the first three for you. Formstack also lists more than 3
 You wouldn't need this much for lunches. If you worked at a hospital group or a lender, and turned every application into a signed document, you might save a lot of printing.
 
 :::figure sign
-The answers fill in the document, and your customer signs it on the same screen.
 :::
 
 ### Key features
@@ -569,13 +558,12 @@ It helps to look at the last step on your list, because that's usually the one t
 Where does that leave you and your catering company? Your must-haves are a live price, a deposit, and an email your customer can rely on. That points to Fillout Starter, Tally Pro, Paperform Pro, or Claritia Growth.
 
 :::chart
-title: A live price, a deposit and an email to your customer, each month
+title: All three steps, a month, billed yearly
 pick: Claritia Growth
 Fillout Starter: 15
 Tally Pro: 24
 Claritia Growth: 39
 Paperform Pro: 49
-note: The first plan on each of these four tools that covers all three steps. Prices are per month, billed yearly.
 :::
 
 The choice between them depends on how much emailing you do after the order. Building the same order form in two of them takes you an afternoon, and it'll tell you more than another hour of reading. (Yes, that includes reading us.)

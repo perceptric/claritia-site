@@ -128,7 +128,6 @@ You can bring readers over in two ways, and the right one depends on where you a
 - **With a CSV file,** during the trial too. You upload the subscriber export you saved earlier. Take out anyone who has unsubscribed first, so nobody who said no ends up on your new list.
 
 :::figure collect
-Readers, tags and unsubscribe choices travel together.
 :::
 
 For the first way, you'll need a key from beehiiv. API access is part of every beehiiv plan, including the free one. Menu names change from time to time, so follow [beehiiv's help center](https://www.beehiiv.com/support) for the current way to create a key.
@@ -185,8 +184,9 @@ series: beehiiv Lite | Claritia
 8 issues a month: 139 | 109
 12 issues a month: 139 | 129
 22 issues a month: 139 | 199
-note: Growth plan plus extra emails for Claritia. beehiiv's price read on December 22, 2026.
 :::
+
+Growth plan plus extra emails for Claritia. beehiiv's price read on December 22, 2026.
 
 Up to about three issues a week, Claritia comes out lower. Every weekday, beehiiv wins by a wide margin.
 

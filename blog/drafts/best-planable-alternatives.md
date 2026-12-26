@@ -67,8 +67,6 @@ Plenty of clients ask for "a bit of social" and then need a newsletter too. With
 
 ![A spring menu campaign in Claritia, with 214 sign-ups split by email and post](/assets/blog/ui/ui-campaigns-results.webp)
 
-*A client can see which piece brought people in. The figures are sample data.*
-
 It's a lovely thing to show a client at the end of the month, because it answers "did it work?" with names on a form.
 
 The approval is one yes from an owner, so it won't suit a client who wants three rounds. Clients you invite sign in with their email. Posts go to four networks, and private messages aren't part of the inbox.

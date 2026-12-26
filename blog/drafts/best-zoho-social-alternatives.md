@@ -62,8 +62,9 @@ series: Zoho Social Premium | Metricool Advanced
 3 brands: 79 | 53
 5 brands: 118 | 53
 10 brands: 215.50 | 53
-note: Three people on every plan. Metricool charges extra for X. Zoho also has agency plans, which we haven't priced here. Read on December 22, 2026.
 :::
+
+Three people on every plan. Metricool charges extra for X. Zoho also has agency plans, which we haven't priced here. Read on December 22, 2026.
 
 So the lines cross at your second brand. With one, Zoho is cheaper.
 
@@ -93,8 +94,6 @@ A Zoho Social leaver usually gives up one of two things, a low price or a link t
 A Zoho user often ends up with Zoho Social for posts, Zoho Campaigns for email and something else for forms. [Claritia](/platform/social) does all three. When you tell it about a new range of terracotta tiles, it writes the posts, a customer email and a "book a sample box" form that share one message.
 
 ![Claritia keeping contacts in step with HubSpot, Salesforce and Stripe](/assets/blog/ui/ui-email-crm-sync.webp)
-
-*Contacts and payments kept in step with other apps. The brand shown is sample data.*
 
 **What changes after Zoho:** a form answer becomes a lead in Zoho CRM, matched by email so you don't get doubles. Your team can be any size.
 

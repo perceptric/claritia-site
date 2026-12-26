@@ -92,8 +92,6 @@ Here's how a month could look for the school in [Claritia](/solutions/small-busi
 
 ![Claritia asking for approval, with the subject, the audience and the send time on one card](/assets/blog/ui/ui-ai-approval.webp)
 
-*You see what's going out, to whom and when, before you agree. The names and numbers are sample data.*
-
 Growth is $49 a month. Four emails to 1,900 people is 7,600 sends, so it fits inside the 10,000 included and leaves room for welcome emails. Teammates are free, so a freelancer can join your workspace for the tricky bits and you'll still hold the approval.
 
 There are limits. An agent can't watch a class or chat with your customers, and it can get a detail wrong while sounding sure of itself. Someone who knows the business has to read every draft. We wrote more about that split in [what AI agents can do for a small business](/blog/ai-agents-for-small-business).

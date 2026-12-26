@@ -43,8 +43,6 @@ A booking page is fine when every booking is the same. A booking form is better 
 
 ![A form that asks for team size and ends on a time picker](/assets/blog/ui/ui-forms-preview.webp)
 
-*In Claritia, the form asks its questions first, and the last step is a time picker.*
-
 If you're picking a scheduling tool for the calendar side, see our list of the [best appointment scheduling software](/blog/best-appointment-scheduling-software).
 
 ## Fields to include in a booking form
@@ -223,8 +221,6 @@ Browse every [booking form template](/templates/group/booking) to find one for y
 7. **Test it.** Book a slot yourself, on a phone and a laptop, and check the invite, the reminder and the reschedule link.
 
 ![What runs after a booking: a confirmation, then reminders a day and an hour before](/assets/blog/ui/ui-meetings-after-booking.webp)
-
-*After each booking, Claritia sends a confirmation with the invite, then reminders a day and an hour before.*
 
 ## Common booking form mistakes
 

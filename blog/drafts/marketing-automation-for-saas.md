@@ -271,8 +271,6 @@ A few practical notes before you start:
 
 ![A receipt designed in Claritia, the API call that sends it and a log of who opened it](/assets/blog/ui/ui-email-transactional.webp)
 
-*Your app can also send receipts and sign-in codes with one call. The coffee brand is sample data.*
-
 Where it earns its place is the rest of your week. The feature you're announcing on Thursday needs an email, a few posts and a page, and those come from the same plan. We explain that way of working in our guide to [agentic marketing](/blog/agentic-marketing).
 
 ## FAQs about marketing automation for SaaS

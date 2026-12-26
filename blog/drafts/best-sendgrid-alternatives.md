@@ -65,8 +65,9 @@ MailerSend: 35
 Mailtrap: 55
 Postmark: 66
 Claritia: 89
-note: Paid monthly, read on December 22, 2026. SES is on its Essentials rate, before a small charge for message size. Mailtrap and Postmark are worked out from their 10,000-email plans plus extra emails, so a bigger plan may cost less. Claritia is Growth plus extra emails.
 :::
+
+Paid monthly, read on December 22, 2026. SES is on its Essentials rate, before a small charge for message size. Mailtrap and Postmark are worked out from their 10,000-email plans plus extra emails, so a bigger plan may cost less. Claritia is Growth plus extra emails.
 
 So at this size, a lower price is rarely a good reason to go. A missing feature often is.
 
@@ -108,8 +109,6 @@ Your receipt is often the email a customer reads most closely, and it's often th
 Your app sends it with one call to our API, the connection between your code and the email service. After that, the person who writes your campaigns can fix a typo in the receipt without opening a code editor.
 
 ![An order receipt in Claritia next to the call that sends it and a log of recent emails](/assets/blog/ui/ui-email-transactional.webp)
-
-*A receipt, the call that sends it and the log. Northwind Coffee is sample data.*
 
 The marketing side comes with it:
 

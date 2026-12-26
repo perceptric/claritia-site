@@ -100,8 +100,9 @@ series: beehiiv Lite | Claritia
 13 issues a month: 139 | 139
 20 issues a month: 139 | 189
 30 issues a month: 139 | 259
-note: Billed monthly. beehiiv's price is from December 22, 2026. Claritia's is Growth plus enough email packs for each row.
 :::
+
+Billed monthly. beehiiv's price is from December 22, 2026. Claritia's is Growth plus enough email packs for each row.
 
 The two meet at 13 issues, or about three a week. If you publish every weekday, beehiiv is the clear winner, and this is exactly the kind of work it's made for. If you send a weekly update, you'd pay less per month by paying for what you send.
 
@@ -132,8 +133,6 @@ If you sell something else and the newsletter helps you sell it, you'll spend mo
 Claritia covers that side. You tell it what's coming up, and it drafts the emails, a form, and a post for each of your LinkedIn, Instagram, X and Facebook accounts, then waits for you to approve them. It has no paid subscriptions or ad network.
 
 ![Posts for LinkedIn, Instagram, Facebook and X written in Claritia from one line about a coffee launch](/assets/blog/ui/ui-social-posts.webp)
-
-*Four posts from one line, each written for its own network. Northwind Coffee is a sample brand.*
 
 If you've already built up a list and decide the second description fits you better, [moving from beehiiv to Claritia](/blog/move-from-beehiiv-to-claritia) walks you through it. beehiiv lets you export your subscribers and posts on every plan, which is considerate of them.
 

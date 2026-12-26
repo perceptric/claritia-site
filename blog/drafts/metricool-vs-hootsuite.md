@@ -56,8 +56,9 @@ series: Metricool | Hootsuite
 1 person, 4 brands, 16 accounts: 20 | 199
 4 people, 4 brands, 16 accounts: 53 | 796
 The same 4 people, with approvals: 53 | 1596
-note: Billed yearly, without X. Metricool is Starter for one person and Advanced for four. Hootsuite is Essentials, Professional and Advanced. Read on December 22, 2026.
 :::
+
+Billed yearly, without X. Metricool is Starter for one person and Advanced for four. Hootsuite is Essentials, Professional and Advanced. Read on December 22, 2026.
 
 In Metricool each gym counts as one brand, because a brand holds one profile on each network. Four brands fit easily inside the 15 on Advanced, and all four managers can log in. That's $53.
 
@@ -120,8 +121,6 @@ Climbing gyms run on memberships, and members often hear about new routes and be
 [Claritia](/) covers both sides. A manager types "beginner night at the north gym, 30 places," and gets posts, an email to members and a sign-up form to look over. Each piece waits for an owner to approve it.
 
 ![A task list for a launch in Claritia, showing what's drafted, in review and still to do](/assets/blog/ui/ui-campaigns-team.webp)
-
-*Who's doing what for one campaign. The people and the menu launch are sample data.*
 
 As one business, the four gyms would share one plan. With an Instagram and a Facebook account each, that's eight accounts, so they'd choose Pro at $119 a month billed yearly, with 50,000 emails and room for every manager.
 

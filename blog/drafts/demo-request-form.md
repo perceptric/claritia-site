@@ -81,8 +81,6 @@ Start from the [book a call template](/templates/general-book-a-call).
 
 [![Claritia's book a call template: name, work email, company, team size and what you'd like to cover](/assets/blog/ui/tpl-general-book-a-call.webp)](/templates/general-book-a-call)
 
-*The book a call template asks four quick fields and one open question before the calendar.*
-
 ### 2. Qualifying demo request form
 
 **When to use it:** When different reps cover different team sizes, or when you want context before every call.
@@ -108,8 +106,6 @@ Start from the [book a call template](/templates/general-book-a-call).
 Start from the [demo request template](/templates/saas-demo-request).
 
 [![Page 1 of Claritia's demo request template: name, work email, company and job title](/assets/blog/ui/tpl-saas-demo-request.webp)](/templates/saas-demo-request)
-
-*Page 1 of the demo request template keeps to name, work email, company and job title.*
 
 ### 3. Enterprise demo request form
 
@@ -143,8 +139,6 @@ Most demo forms lose people in the moment after submit. Here's what should happe
 A buyer who picks a time on the page doesn't sit in an inbox waiting for a reply, and your rep doesn't spend the morning chasing them.
 
 ![Claritia thank-you screen that opens the right rep's calendar right after the form is sent](/assets/blog/ui/ui-meetings-thank-you-screen.webp)
-
-*In Claritia, the thank-you screen opens the right rep's calendar as soon as the form is sent.*
 
 ## Common demo request form mistakes
 

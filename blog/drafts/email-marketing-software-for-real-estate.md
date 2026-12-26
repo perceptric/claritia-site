@@ -74,8 +74,6 @@ Think about what one listing asks of you. There's a page, a post for each networ
 
 ![A landing page with a sign-up form in Claritia, written from one line](/assets/blog/ui/ui-forms-landing-page.webp)
 
-*One line in, one page out, with the form built in. The café and its tasting night are sample data.*
-
 **For email, you get** follow-ups that start from a form answer, and groups you describe in words, such as everyone who asked about the north side. There are 28 real estate forms to start from.
 
 **You may still want** a CRM, because Claritia doesn't have its own. It sends leads to [HubSpot](/integrations/hubspot), [HighLevel](/integrations/gohighlevel) and several others. Follow Up Boss isn't on that list, and there's no MLS feed, so you'd add listing details yourself. Sending a lead to a certain teammate based on their answers needs Pro, at $149.
@@ -133,8 +131,9 @@ Claritia Growth: 588
 MailerLite Comfort: 588
 Flodesk Email: 552
 Brevo Standard: 216
-note: Twelve monthly payments, from prices read on December 22, 2026. Claritia and Brevo are priced for 5,000 emails a month.
 :::
+
+Twelve monthly payments, from prices read on December 22, 2026. Claritia and Brevo are priced for 5,000 emails a month.
 
 On Claritia, the same $49 would stretch to 10,000 people at this pace, or let you write to 5,000 people twice. On Brevo you'd move to a higher volume. If you send every week, the order shifts again, and Flodesk's flat price starts to look very good.
 

@@ -140,8 +140,6 @@ The cost of keeping them apart is the connection. Someone has to set it up, chec
 
 ![One contact shown with the same details in HubSpot and in Claritia](/assets/blog/ui/ui-email-crm-sync.webp)
 
-*A contact that matches in both places, whichever one you edit. Ivy Lee is sample data.*
-
 How much passes between the two depends on your CRM:
 
 | Your CRM | What the connection does | Plan |

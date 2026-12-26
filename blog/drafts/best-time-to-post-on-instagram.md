@@ -162,8 +162,6 @@ Many can. They look at your followers or your past posts and suggest hours. Buff
 
 ![A month of posts in Claritia, with a note that each goes out when followers are online](/assets/blog/ui/ui-social-calendar.webp)
 
-*Each post gets a time when followers tend to be around. The brand is sample data.*
-
 If you're deciding between two of the companies in this study, we've compared [Sprout Social and Hootsuite](/blog/sprout-social-vs-hootsuite), and there's a list of [Buffer alternatives](/blog/best-buffer-alternatives) too.
 
 ## FAQs about the best time to post on Instagram

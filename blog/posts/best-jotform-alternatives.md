@@ -114,21 +114,20 @@ You can sort the eight into three groups:
 "Paid from" can fool you a little, though. The cheapest plan is no use if only one of you fits on it, so here's what you'd pay for a plan that all four of you can use:
 
 :::chart
-title: Cheapest paid plan with room for four people
+title: Room for four people, a month, billed yearly
 pick: Claritia Growth
 Fillout Starter: 15
 Tally Pro: 24
 Claritia Growth: 39
 Paperform Pro: 49
 Typeform Business: 91
-note: Dollars a month, billed yearly. Cognito Forms Team and Zoho Forms Standard have room for four too, and you'll find their prices on their own pages.
 :::
 
-Fillout is hard to beat on that chart, and it's only fair to say so before we get to our own tool.
+Fillout is hard to beat on that chart, and it's only fair to say so before we get to our own tool. Cognito Forms Team and Zoho Forms Standard have room for four of you too.
 
 ## 1. Claritia
 
-Do your forms bring in customers, and do you wish a reply would go out by itself? That's what [Claritia](/) is for. You get email, social, forms and campaigns on one platform. Your price depends on the emails you send, so a fourth teammate or a fortieth form costs you nothing extra.
+[Claritia](/) is an agentic marketing platform for email, social posts, forms and campaigns, and it's ours. It's for you if your forms bring in customers and you wish a reply would go out by itself. Your price depends on the emails you send, so a fourth teammate or a fortieth form costs you nothing extra.
 
 Back at your climbing gym, it's Sunday evening and a dad is planning a birthday:
 
@@ -152,7 +151,6 @@ From the Growth plan, each lead can go on to your CRM as well.
 If you're a bit nervous about emails going out in your name, that third step is for you. You always see what's about to go out, and to whom:
 
 :::window confirm
-Claritia waits for your yes before it sends anything. This is Claritia with sample data.
 :::
 
 ### Key features
@@ -164,8 +162,6 @@ Claritia waits for your yes before it sends anything. This is Claritia with samp
 - **Follow-up after submit:** A new answer can set off an email workflow that waits, then takes a different path for different answers.
 
 ![A Claritia catering quote form that adds up the cost for 40 guests and takes a 20% deposit with Stripe](/assets/blog/ui/ui-forms-catering-quote.webp)
-
-*A Claritia quote form works out the total from the answers and takes a deposit with Stripe.*
 
 ### Pros
 
@@ -196,7 +192,7 @@ If you run out of emails one month, extra packs start at $10 a month for 10,000 
 
 ## 2. Fillout
 
-If the single login is what's driving you mad, [Fillout](https://www.fillout.com/) is the most direct answer you'll find. Everyone on your team can build forms, and your bill stays the same.
+[Fillout](https://www.fillout.com/) is an online form builder that everyone on your team can use for the same bill. If the single login is what's driving you mad, it's the most direct answer you'll find.
 
 You get unlimited seats and unlimited forms on every plan, and that includes the free one. The free plan also takes 1,000 responses a month, the same as Jotform's paid Bronze plan.
 
@@ -244,7 +240,7 @@ The main thing you'd miss is choice. Fillout has fewer ready-made templates and 
 
 ## 3. Typeform
 
-You know that feeling when a form is so nice you almost enjoy filling it in? That's usually [Typeform](https://www.typeform.com/). Where Jotform gives you a widget for everything, Typeform keeps things calm with one question at a time.
+[Typeform](https://www.typeform.com/) is a form builder that keeps things calm with one question at a time, where Jotform gives you a widget for everything. You know that feeling when a form is so nice you almost enjoy filling it in? That's usually a Typeform.
 
 At your climbing gym, that could work nicely for:
 
@@ -257,7 +253,6 @@ title: Which beginner class fits you?
 text: Question 2 of 4
 Have you climbed before? | Never / *Once or twice* / Every week
 button: Next question
-note: A sample quiz for your gym. One question on the screen feels lighter than ten.
 :::
 
 It would be a poor fit for your waiver, though, where people want to see the whole page before they agree to it.
@@ -294,15 +289,14 @@ With four of you, you'd need Business. That makes this one of the more expensive
 
 ## 4. Paperform
 
-Party parents have a lot of questions before they book. How long is it? Is there cake? Will my shy one be okay up there?
+[Paperform](https://paperform.co/) is a form builder that lets you explain, sell and take payment on one page. Your content and your questions share the same canvas, so the result looks more like a web page than a form.
 
-With [Paperform](https://paperform.co/) you can explain, sell and take payment on one page, because your content and your questions share the same canvas. The result looks more like a web page than a form.
+That helps, because party parents have a lot of questions before they book. How long is it? Is there cake? Will my shy one be okay up there?
 
 On your party page, you could show the climbing wall, list what's included, let parents pick a date, and take the deposit.
 
 :::photo ceiling-balloons
 note: cal | Party for ten, all booked | Saturday at 2 p.m., deposit paid
-By the time a parent reaches your questions, they've already seen what the day could look like.
 :::
 
 It's a strong match if you want:
@@ -342,7 +336,7 @@ It's a strong match if you want:
 
 ## 5. Tally
 
-Maybe you're the only one who touches the forms, and you'd rather spend your money on new holds. With [Tally](https://tally.so/), you can run a lot of forms and collect a lot of answers for free. Both are unlimited on the free plan, within fair use.
+[Tally](https://tally.so/) is a form builder with unlimited forms and answers on its free plan, within fair use. It suits you if you're the only one who touches the forms, and you'd rather spend your money on new holds.
 
 You build by typing, much as you would in a document, and add blocks as you go.
 
@@ -386,12 +380,11 @@ It's a good first choice when:
 If there's a team of you, Pro is the plan to compare. At $24, you'd still pay $10 a month less than for Jotform's Bronze.
 
 :::figure measure
-$24 for Tally Pro against $34 for Jotform Bronze: that's $120 a year you could spend on something more fun than forms.
 :::
 
 ## 6. Cognito Forms
 
-If you use Jotform for order forms or quotes, you'll get along well with [Cognito Forms](https://www.cognitoforms.com/). Calculations and repeating sections are what it does best.
+[Cognito Forms](https://www.cognitoforms.com/) is an online form builder that's at its best with calculations and repeating sections. If you use Jotform for order forms or quotes, you'll get along well with it.
 
 A repeating section lets someone add the same set of fields again and again. When a parent rents gear for three children, each child gets a line, and the form adds up the price for you.
 
@@ -400,7 +393,6 @@ Mina: I need shoes and harnesses for my three kids, all different sizes. Do I fi
 You: Just the once. You'll see a button to add another child, and each one gets a line.
 Mina: And I can see the total before I pay?
 You: You can. It goes up as you add each of them.
-note: A sample chat with a parent at your gym, about a form with a repeating section.
 :::
 
 After the form comes in, Cognito Forms can keep going for you:
@@ -443,7 +435,7 @@ With Pro you'd take twice the submissions of Jotform's Bronze for a little over 
 
 ## 7. Zoho Forms
 
-You'll like [Zoho Forms](https://www.zoho.com/forms/) if your business already runs on Zoho and you need plenty of submissions. Paid plans have unlimited forms, and Standard includes up to 10 users.
+[Zoho Forms](https://www.zoho.com/forms/) is Zoho's own form builder, and you'll like it if your business already runs on Zoho and gets plenty of submissions. Paid plans have unlimited forms, and Standard includes up to 10 users.
 
 Like Jotform, it works well when you're away from your desk. The mobile app collects entries offline, so one of your coaches could log a gear check at an outdoor wall with no signal.
 
@@ -486,7 +478,7 @@ For prices, see their pricing page.
 
 ## 8. Formstack
 
-Does a single request in your office need three signatures and a folder? Then you're who [Formstack](https://www.formstack.com/) had in mind. It's made for larger groups with approvals, paperwork and strict data rules. If you only need quick lead forms, it's probably more than you want.
+[Formstack](https://www.formstack.com/) is a forms and documents tool for larger groups with approvals, paperwork and strict data rules. It's for you if a single request in your office needs three signatures and a folder. If you only need quick lead forms, it's probably more than you want.
 
 Its strength is what surrounds the form. If you work in a clinic or a council office, one request might have to:
 

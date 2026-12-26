@@ -130,16 +130,15 @@ series: MailerLite Comfort | MailerLite Power | Claritia
 10,000 people: 89 | 129 | 79
 15,000 people: 129 | 179 | 89
 25,000 people: 179 | 239 | 119
-note: Billed monthly. MailerLite's prices are from December 22, 2026, and Claritia's are Growth plus the email packs you'd need.
 :::
+
+Billed monthly. MailerLite's prices are from December 22, 2026, and Claritia's are Growth plus the email packs you'd need.
 
 **MailerLite is the better pick** if you're under 5,000 people, if you'd like a free plan that lasts, or if you sell digital products and paid newsletters. It has those built in and Claritia doesn't. It also builds simple websites.
 
 **Claritia is worth a look** if the email is one part of something larger. For the rowing club's open day, you could type a single line and get the invitation, two reminders, the Instagram and Facebook posts and a sign-up form, each with a date on it. Your volunteers can all have a login, and nothing goes out until the account's owner approves it.
 
 ![A follow-up in Claritia that sends one email to people who opened the first and another to people who didn't](/assets/blog/ui/ui-app-email.webp)
-
-*A five-day follow-up built in Claritia after someone fills in a form. The report and company are sample data.*
 
 You can also use the two together. Claritia connects to [MailerLite](/integrations/mailerlite), so form answers can go straight into your MailerLite list.
 

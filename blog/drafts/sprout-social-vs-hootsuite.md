@@ -49,8 +49,9 @@ series: Hootsuite | Sprout Social
 3 people, 5 accounts: 297 | 597
 3 people, 8 accounts: 297 | 897
 5 people, 12 accounts: 995 | 1495
-note: Billed yearly. Hootsuite is Essentials, then Standard, and Professional for 12 accounts. Sprout Social is Essentials, then Standard, and Professional from the sixth profile. Read on December 22, 2026.
 :::
+
+Billed yearly. Hootsuite is Essentials, then Standard, and Professional for 12 accounts. Sprout Social is Essentials, then Standard, and Professional from the sixth profile. Read on December 22, 2026.
 
 Look at the first two rows. Sprout is the cheaper tool for a person who only plans posts and reads reports. The moment that person wants messages in one place, the order flips, since Sprout's inbox starts on the $199 plan.
 
@@ -188,8 +189,6 @@ Tell it "remind regulars about our summer timetable," and it drafts the posts, a
 The ferry company's eight accounts would fit on Pro, which is $119 a month billed yearly for as many people as you like. With five accounts, Growth is $39.
 
 ![A shared inbox in Claritia, open on a customer's question about an Instagram post](/assets/blog/ui/ui-social-inbox.webp)
-
-*Comments from four networks in Claritia's inbox. The coffee brand and its customers are sample data.*
 
 Please weigh the gaps carefully, because they're large if service is your main job:
 

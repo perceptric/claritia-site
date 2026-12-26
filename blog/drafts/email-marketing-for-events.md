@@ -181,8 +181,6 @@ Before each invite goes out, look at the group once more. It should leave out ev
 
 ![A five-day plan for a tasting in Claritia, with a form on Monday and emails and posts after it](/assets/blog/ui/ui-campaigns-calendar.webp)
 
-*An event week on Claritia's calendar. The menu tasting is sample data.*
-
 In [Claritia](/solutions/webinar) you'd describe the event in a sentence, and it drafts the emails, posts and sign-up form and puts them on their dates. If the venue moves you by a week, you can move the pieces too. Each one still waits for an owner's approval.
 
 ## How to take event registrations and payments

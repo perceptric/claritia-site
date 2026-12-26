@@ -106,8 +106,6 @@ Claritia is made by us. We picked the rest to cover both ways of planning, and w
 
 ![Claritia's saved notes, with a goal for the spring listed under how the brand sounds and who it writes for](/assets/blog/ui/ui-ai-notes.webp)
 
-*The third note is this season's goal. The coffee brand is sample data.*
-
 When the plan is ready, the emails and posts in it are already written. The project tools further down leave that part to you.
 
 **The catch:** it plans marketing campaigns, so it won't help with a building project or a yearly budget. It doesn't run ads or write blog articles. Posts go to LinkedIn, Instagram, X and Facebook.

@@ -85,8 +85,6 @@ It connects to Outlook or Microsoft 365 in one click on every plan, the free one
 
 ![Claritia meeting types: a one person intro call, a round robin sales demo, an everyone-free onboarding call and a group demo](/assets/blog/ui/ui-meetings-meeting-types.webp)
 
-*Claritia's meeting types include round robin and everyone-free meetings for teams.*
-
 ### Pros
 
 - **Outlook on free:** One calendar per seat on Free, six on every paid plan.

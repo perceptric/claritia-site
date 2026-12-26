@@ -66,7 +66,6 @@ Let's try that on a real-looking case. Say you and a friend run a training compa
 
 :::photo training-room
 note: users | Half-day product workshop | Three sessions to pick from
-You've booked the room. Now you need to know who's sitting in it, and who can't eat nuts.
 :::
 
 Your sign-up form is often a customer's first look at your company, so you'd lean toward the third row of that table. For the feedback survey after each workshop, plain Google Forms is plenty.
@@ -97,7 +96,6 @@ Job title | Product manager
 Which session would you like? | Morning / *Midday, with lunch* / Afternoon
 Anything you can't eat? | Nuts
 button: Save my seat
-note: A sample of the form that prompt could give you, filled in by Ines.
 :::
 
 So what made the difference? You answered AI's questions before it had to guess:
@@ -124,15 +122,11 @@ If your plan includes Gemini, this is your shortest route, because you never lea
 4. Read the draft. To try again, edit the prompt or click **Recreate**. Google warns that you can't go back to an earlier version after you recreate.
 5. When the draft looks right, click **Create form**.
 
-![Gemini window in Google Forms with three sample prompts and a prompt box with a Create button](/assets/blog/vendor/google-forms-gemini-create-01.webp)
-
-*You type your prompt in the box at the bottom, and can point Gemini at a Drive file, then click Create. Image: [Google Docs Editors Help](https://support.google.com/docs/answer/16346789?hl=en).*
+[![Gemini window in Google Forms with three sample prompts and a prompt box with a Create button](/assets/blog/vendor/google-forms-gemini-create-01.webp)](https://support.google.com/docs/answer/16346789?hl=en)
 
 You can use the same tool to make quizzes. Gemini marks the correct answers and sets the points, and "Show answer key" lets you check them. (Please do. It'd be a shame to mark someone wrong for being right.)
 
-![Gemini quiz draft in Google Forms with a point value, a marked correct answer, Show answer key, Recreate and Create quiz](/assets/blog/vendor/google-forms-gemini-quiz-01.webp)
-
-*The draft shows the prompt at the top with Recreate, and each question has its points and the correct answer checked. Image: [Google Workspace Updates](https://workspaceupdates.googleblog.com/2026/07/use-gemini-in-google-forms-to-quickly-create-a-new-quiz.html).*
+[![Gemini quiz draft in Google Forms with a point value, a marked correct answer, Show answer key, Recreate and Create quiz](/assets/blog/vendor/google-forms-gemini-quiz-01.webp)](https://workspaceupdates.googleblog.com/2026/07/use-gemini-in-google-forms-to-quickly-create-a-new-quiz.html)
 
 You'll often think of another question once your form exists. That's what **Help me write a question** and **Suggest questions** are for. Google says they only work when:
 
@@ -141,9 +135,7 @@ You'll often think of another question once your form exists. That's what **Help
 - It's in English
 - It has a single section
 
-![Suggested questions panel in Google Forms with two questions checked and an Insert 2 suggestions button](/assets/blog/vendor/google-forms-gemini-suggest-01.webp)
-
-*Suggested questions shows up below your form, and you tick the ones to keep before you insert them. Image: [Google Workspace Updates](https://workspaceupdates.googleblog.com/2025/08/gemini-google-forms-suggest-questions.html).*
+[![Suggested questions panel in Google Forms with two questions checked and an Insert 2 suggestions button](/assets/blog/vendor/google-forms-gemini-suggest-01.webp)](https://workspaceupdates.googleblog.com/2025/08/gemini-google-forms-suggest-questions.html)
 
 ## Step 4: Create a Google Form with an AI add-on
 
@@ -217,9 +209,7 @@ It's best to connect your sheet before the first answer comes in, so you can see
 
 In Google Forms, you'll see the sheet link at the top of the **Responses** tab.
 
-![Google Forms Responses tab with a response count, a Link to Sheets button and the Accepting responses toggle](/assets/blog/vendor/google-forms-link-to-sheets-01.webp)
-
-*Link to Sheets and the More menu next to it are where you pick the sheet for your answers. Image: [Google Workspace Updates](https://workspaceupdates.googleblog.com/2026/11/get-actionable-insights-with-gemini-in-Google-Forms.html).*
+[![Google Forms Responses tab with a response count, a Link to Sheets button and the Accepting responses toggle](/assets/blog/vendor/google-forms-link-to-sheets-01.webp)](https://workspaceupdates.googleblog.com/2026/11/get-actionable-insights-with-gemini-in-Google-Forms.html)
 
 If the sheet is the main reason you're building your form, our guide to [Google Sheets form builders](/blog/google-sheets-form-builder) compares more tools for you.
 
@@ -240,14 +230,11 @@ Then it helps to borrow someone else's eyes, because you already know what every
 You: Could you try our workshop form before we send it out?
 Ines: Sure. Quick one, though. "Which time works for you?" Is that the time of the session, or a time for a call?
 You: The session. Oh no. I'd never have spotted that.
-note: A sample chat with a tester. You'd find this out sooner or later, and sooner is nicer.
 :::
 
 When it all works, you can share the link, embed the form on your site or send it by email.
 
 ![Claritia share panel with the form link, one-line embed code and display options](/assets/blog/ui/ui-forms-share.webp)
-
-*In Claritia, the share panel gives you the form link, a one-line embed code and display options such as a popup or side tab.*
 
 It helps to start small and watch the first few answers arrive. You could send your link to five past customers and read what they say before you email everyone else.
 
@@ -271,7 +258,7 @@ The first tool here makes a true Google Form. The other four make their own form
 
 ### 1. Google Forms with Gemini
 
-If you already work in Google Workspace and want answers with little setup, [Google Forms](https://www.google.com/forms/about/) is your easy choice. With an eligible Google Workspace or Google AI plan, Gemini drafts new forms and quizzes from your prompt.
+[Google Forms](https://www.google.com/forms/about/) is Google's own tool for forms, surveys and quizzes, and Gemini is the AI built into it. It's your easy choice if you already work in Google Workspace. With an eligible Google Workspace or Google AI plan, Gemini drafts new forms and quizzes from your prompt.
 
 [![Google Forms home page](/assets/blog/tools/google-forms.webp)](https://www.google.com/forms/about/)
 
@@ -286,10 +273,9 @@ It does little for you after someone submits, so it suits surveys and quizzes be
 
 ### 2. Claritia
 
-Full disclosure: we build this one. [Claritia](/) fits you when the form is only the first step and someone should hear back from you afterwards. It builds your form from a sentence, or from one of 1,000 templates, and each answer can start a follow-up email workflow.
+[Claritia](/) is an agentic marketing platform that covers email, social posts, forms and campaigns. (Full disclosure: we build it.) It fits you when someone should hear back from you after the form. It builds your form from a sentence or one of 1,000 templates, and each answer can start a follow-up email workflow.
 
 :::window form
-You ask for a sign-up form, it appears, and then you ask for changes in plain words. This is Claritia with sample data.
 :::
 
 Your emails are drafted in your brand's voice, and nothing is sent until you approve it. The same workspace handles your email campaigns and social posts.
@@ -307,12 +293,11 @@ title: What your trial's AI credits can build
 100 | credits when you start
 10 | credits for a whole new form
 10 | new forms, if you spend them all that way
-note: From Claritia's pricing page. Small changes to a form cost less than a new one.
 :::
 
 ### 3. Fillout
 
-Would you like a branded form that's tied closely to the tools you already use? That's what [Fillout](https://www.fillout.com/) is for. You can describe your form to its AI or drag it together, then add logic, file uploads, payments and signatures.
+[Fillout](https://www.fillout.com/) is an online form builder for branded forms that connect to the tools you already use. You can describe your form to its AI or drag it together, then add logic, file uploads, payments and signatures.
 
 [![Fillout home page](/assets/blog/tools/fillout.webp)](https://www.fillout.com/)
 
@@ -327,7 +312,7 @@ You get Google Sheets among the integrations on its free plan.
 
 ### 4. Tally
 
-If you'd rather type than drag, you'll feel at home in [Tally](https://tally.so/), because building a form there feels like writing a document. Tally AI builds a form from your prompt, and the Google Sheets integration is free for all users.
+[Tally](https://tally.so/) is a form builder that works like a text document, so you'll feel at home if you'd rather type than drag. Tally AI builds a form from your prompt, and the Google Sheets integration is free for all users.
 
 [![Tally home page](/assets/blog/tools/tally.webp)](https://tally.so/)
 
@@ -342,7 +327,7 @@ You can embed your form or show it as a popup, and your answers can go to Notion
 
 ### 5. Jotform
 
-Some forms come with paperwork attached. If yours do, [Jotform](https://www.jotform.com/) suits businesses, schools, nonprofits and public agencies like that. Its AI Form Generator builds a form from your prompt, and you can change it by drag and drop, with no code.
+[Jotform](https://www.jotform.com/) is a drag and drop form builder used by businesses, schools, nonprofits and public agencies. It suits you if your forms come with paperwork attached. Its AI Form Generator builds a form from your prompt, and you can change it without any code.
 
 [![Jotform home page](/assets/blog/tools/jotform.webp)](https://www.jotform.com/)
 
@@ -400,7 +385,6 @@ subject: You're in, Ines. Here's what to bring
 Hi Ines, your seat at the midday session is saved, and lunch will be nut-free.
 You only need a laptop and one product question that's been bugging you. We'll send you the room and the bus stop two days before.
 button: See the agenda
-note: A sample email that goes out after she signs up. It uses two of her answers.
 :::
 
 You'd write it once, and everyone who signs up gets their own version.

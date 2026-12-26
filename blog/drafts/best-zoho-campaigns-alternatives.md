@@ -33,8 +33,9 @@ ActiveCampaign Starter: 44
 Flodesk Email: 58
 Claritia: 64
 Mailchimp Standard: 86
-note: For 2,500 contacts, with your time at $30 an hour, compared with Zoho Campaigns Standard at $17 a month. ActiveCampaign's price is for yearly billing, and the rest are monthly. Claritia is at four emails a month to each person. Prices read on December 22, 2026.
 :::
+
+For 2,500 contacts, with your time at $30 an hour, compared with Zoho Campaigns Standard at $17 a month. ActiveCampaign's price is for yearly billing, and the rest are monthly. Claritia is at four emails a month to each person. Prices read on December 22, 2026.
 
 Think about where your minutes go now. A bike repair shop we made up for this article copies 40 new customers a month from its booking app into Zoho by hand, and that takes the owner about an hour. Any tool that receives those names by itself would come close to paying for the gap.
 
@@ -65,8 +66,6 @@ Zoho Campaigns waits for you to arrive with an idea, a list and a finished email
 It gets along with other companies' apps, too. New form answers can go to Pipedrive, Attio, Close, monday CRM and [Zoho CRM](/integrations/zoho-crm), and each person is matched by email so you don't end up with doubles. With HubSpot, contact details travel in both directions.
 
 ![One contact shown side by side in HubSpot and in Claritia, with the same details in both](/assets/blog/ui/ui-email-crm-sync.webp)
-
-*A sample contact kept the same in two places. HubSpot works on every paid plan, and two-way Salesforce sync is on Scale.*
 
 **What you'd give up:** Zoho's price, first of all. You'd also lose the free plan and contact scoring. Claritia doesn't keep sales deals, so it works beside a CRM and doesn't replace one. The CRM connections start with the paid plans, which means you'd hand answers over as a file during the 30-day trial.
 

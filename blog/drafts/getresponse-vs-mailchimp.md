@@ -90,8 +90,9 @@ series: GetResponse Marketer | Mailchimp Standard
 10,000 contacts: 114 | 135
 25,000 contacts: 215 | 310
 50,000 contacts: 359 | 450
-note: Full monthly prices. Paying GetResponse yearly takes 18% off, so 5,000 contacts would be $77.90 a month.
 :::
+
+Full monthly prices. Paying GetResponse yearly takes 18% off, so 5,000 contacts would be $77.90 a month.
 
 They swap places between 2,500 and 5,000 contacts. Marketer has unlimited automations, abandoned cart emails, sales funnels and promo codes. Creator, the one with webinars, adds $10 to $55 a month on top, depending on your list.
 
@@ -122,8 +123,6 @@ Omar's monthly class works once people hear about it. That means a LinkedIn post
 [Claritia](/) takes that part on. He'd write "Fill my June class for new business owners," and get the emails, posts for LinkedIn and Facebook, and a sign-up form, each on its own day.
 
 ![A campaign in Claritia with nine pieces planned from Monday to Friday](/assets/blog/ui/ui-campaigns-calendar.webp)
-
-*A restaurant's menu launch laid out across a week, made with sample data. A class would follow the same pattern.*
 
 It doesn't host webinars or courses, so he'd run the class in the video tool he already has. Claritia has a page on [filling a webinar](/solutions/webinar) if you'd like to see the steps. For 5,000 contacts at four emails a month it's $59, and his assistant can use it at no extra charge.
 

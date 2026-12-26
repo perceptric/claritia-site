@@ -84,8 +84,6 @@ You type a line, such as "fill the beginners' tap class by September." It plans 
 
 ![A task list in Claritia, with drafts done by Claritia and the rest assigned to three teammates](/assets/blog/ui/ui-campaigns-team.webp)
 
-*Drafts and people's tasks on one list, each with a due date. The brand is sample data.*
-
 **How the price works for agencies:** one plan covers one workspace, and each client brand needs its own, with its own voice, colors and lists. So count one $49 plan for every client who has up to five social accounts and stays within 10,000 emails a month.
 
 Three clients come to $147, or $117 billed yearly. We don't list an agency discount. If you're bringing several clients, write to hello@tryclaritia.com and ask.
@@ -143,8 +141,9 @@ series: Separate tools | Claritia | HighLevel
 3 clients: 89.67 | 65 | 48.33
 5 clients: 72.60 | 58.60 | 69
 10 clients: 67.80 | 53.80 | 34.50
-note: Every stack includes $48 for ClickUp. HighLevel's emails, texts and AI are extra and aren't shown. Each client has 4 social accounts and 2,500 people who get 4 emails a month. Prices read on December 22, 2026.
 :::
+
+Every stack includes $48 for ClickUp. HighLevel's emails, texts and AI are extra and aren't shown. Each client has 4 social accounts and 2,500 people who get 4 emails a month. Prices read on December 22, 2026.
 
 A few honest readings of that chart:
 

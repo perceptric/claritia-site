@@ -96,8 +96,6 @@ The script loads after the page does, so your visitors see your design first. It
 
 ![The share panel for a Claritia form, with a link, the embed code and a row of display choices](/assets/blog/ui/ui-forms-share.webp)
 
-*Pick how the form shows, then copy the code. The web address and form name are sample data.*
-
 Then connect your CRM once. HubSpot and ten other CRMs are included from Growth, at $49 a month or $39 billed yearly. Salesforce is on Scale, at $399 or $319 billed yearly. Logic, multiple pages and embeds are on every plan. Follow-up emails are too, and writing them in your own words starts on Growth.
 
 ## Example of forms on a Framer site

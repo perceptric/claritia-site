@@ -100,8 +100,9 @@ series: Basic (no automation) | Advanced
 20,000 contacts: 50 | 100
 50,000 contacts: 120 | 250
 100,000 contacts: 200 | 450
-note: Read on twilio.com on December 22, 2026.
 :::
+
+Read on twilio.com on December 22, 2026.
 
 For most small businesses, a welcome email is the first automation worth having. If you'd like one, plan on Advanced from the start.
 
@@ -179,8 +180,6 @@ What the extra pays for in Claritia is the rest of the work:
 - Your whole team can log in at no added cost
 
 ![A welcome email workflow in Claritia, starting when a new customer orders](/assets/blog/ui/ui-email-workflow.webp)
-
-*An automation in Claritia that starts with a new order, shown with sample data. Every email in it waits for your approval before the workflow goes live.*
 
 If someone at the race company has the job of filling races, that list matters. If they only need confirmations to arrive, SendGrid is the sensible buy.
 

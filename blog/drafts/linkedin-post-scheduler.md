@@ -79,8 +79,9 @@ Taplio Starter: 39
 SocialPilot Business: 40
 Claritia: 49
 HeyOrca Basic: 59
-note: Billed monthly, read on December 22, 2026. Taplio's page doesn't say what a second account costs. Typefully's paid prices didn't load, and Publer shows a price for one account only.
 :::
+
+Billed monthly, read on December 22, 2026. Taplio's page doesn't say what a second account costs. Typefully's paid prices didn't load, and Publer shows a price for one account only.
 
 Three of these need a short explanation:
 
@@ -117,8 +118,6 @@ Say Nadia is opening a new route on the east side and wants ten site visits. She
 All of it waits on one calendar until she says yes. Afterward she can see how many people signed up because of the post.
 
 ![One idea in Claritia, written as separate posts for LinkedIn, Instagram, Facebook and X](/assets/blog/ui/ui-social-posts.webp)
-
-*The LinkedIn version tells a story, and the others are shorter. The brand is sample data.*
 
 Drafts follow the voice on your website, and comments from LinkedIn arrive in a shared inbox. Anyone on your team can join for free.
 

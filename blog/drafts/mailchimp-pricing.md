@@ -158,16 +158,15 @@ series: Mailchimp Essentials | Mailchimp Standard | Claritia
 10,000 contacts: 110 | 135 | 79
 25,000 contacts: 270 | 310 | 119
 50,000 contacts: 385 | 450 | 189
-note: Billed monthly. Mailchimp's prices are from December 22, 2026. For Claritia we took Growth and added email packs to cover the sends.
 :::
+
+Billed monthly. Mailchimp's prices are from December 22, 2026. For Claritia we took Growth and added email packs to cover the sends.
 
 Mailchimp costs less for a small list. The two are close at 2,500 contacts, and from 5,000 up Claritia is the lower one. If you email more often than weekly, add packs to Claritia's side: 10,000 extra emails are $10.
 
 For the garden center, 4,300 readers and a weekly email come to 17,200 sends, or $59 a month. That covers its social posts, forms and landing pages as well, and the Saturday staff can log in without paying for seats. You ask for "a spring planting campaign", read what comes back, and nothing is sent until you say so.
 
 ![A task list in Claritia for a spring campaign, with drafts done by Claritia and jobs for three teammates](/assets/blog/ui/ui-campaigns-team.webp)
-
-*Claritia drafts the emails and posts, and your team picks up the rest. The campaign shown is sample data.*
 
 **Stay with Mailchimp if** you depend on one of its many integrations, you want texts in the same account, or the free plan still fits. Claritia has a 30-day trial and no free plan after it.
 

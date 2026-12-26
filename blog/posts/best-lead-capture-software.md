@@ -50,7 +50,6 @@ Email | rosa@example.com
 How many restaurants do you run? | Just one / *2 to 4* / 5 or more
 What's taking up your evenings? | Tips / *Payroll* / Everything
 button: Get my quote
-note: A sample quote form for your pricing page, filled in by Rosa.
 :::
 
 Lead capture software gives you those tools, and most of it comes with:
@@ -127,7 +126,6 @@ With two of you, you'd hardly notice a per-seat price. With a team of 12, you wi
 title: One $20 seat price, two team sizes
 $40 | a month for 2 people
 $240 | a month for 12 people
-note: 2 and 12 seats at $20 each, which is what HubSpot's Starter plan costs a seat.
 :::
 
 ## The 7 best lead capture software tools in 2026
@@ -150,7 +148,7 @@ You'll notice that our first paid plan costs more than the others here. You'd al
 
 ## 1. Claritia
 
-[Claritia](/) suits you if you're a small team that wants to capture a lead and reply to it without passing it between two tools. (It's ours, so read this one with that in mind.)
+[Claritia](/) is an agentic marketing platform that captures a lead with a form and replies by email from the same place. It suits you if you're a small team that doesn't want to pass leads between two tools. (It's ours, so read this one with that in mind.)
 
 You build your form once, then show it in whichever way suits the page. At your bookkeeping firm, the same quote form could turn up in all of these places:
 
@@ -166,7 +164,6 @@ subject: Your restaurant tax dates, Theo
 Hi Theo, here's the checklist you asked for, with this year's dates for tips and sales tax.
 If you'd like a hand with any of it, you can reply to this email. One of us will answer tomorrow morning.
 button: See the tax dates
-note: A sample of the email Theo could get at 9 pm.
 :::
 
 Claritia can write your form from one sentence or from your website, or you can choose one of 1,000 templates. It drafts the emails too, in your brand's voice, and they wait until you approve them. Email campaigns and social posts are part of the same plan.
@@ -176,7 +173,6 @@ Claritia can write your form from one sentence or from your website, or you can 
 Landing pages come with every plan too, which is handy when your website has nowhere good to put an offer.
 
 :::window landing
-You describe the offer, and you get a page with one form on it. This is Claritia with sample data.
 :::
 
 ### Key features
@@ -188,8 +184,6 @@ You describe the offer, and you get a page with one form on it. This is Claritia
 - **CRM links:** From Growth, your leads go to HubSpot, Pipedrive, Attio and other CRMs. Here's how the [HubSpot integration](/integrations/hubspot) works.
 
 ![Claritia share panel with a form link, embed code and display options](/assets/blog/ui/ui-forms-share.webp)
-
-*Claritia's share panel gives you a link and one line of embed code, and shows your form in the page, as a popup, a slide-in, a corner button or a side tab.*
 
 ### Pros
 
@@ -219,7 +213,7 @@ If you send more than that, any paid plan can add emails in packs, starting at $
 
 ## 2. HubSpot
 
-[HubSpot](https://www.hubspot.com/) makes sense for you if you'd like lead capture and your CRM in one place, and you plan to stay there.
+[HubSpot](https://www.hubspot.com/) is a customer platform built around a free CRM. It makes sense for you if you'd like lead capture and your CRM in one place, and you plan to stay there.
 
 You get its form builder, live chat and chatbot builder for free, tied to its free CRM. Everyone who fills in your form or starts a chat is stored as a contact, so whoever does your marketing, sales or customer service sees the same person.
 
@@ -266,7 +260,7 @@ That's a lot of tool for free. You'll want to plan for the step up after Starter
 
 ## 3. OptinMonster
 
-Do you have a site full of articles, and readers who leave without signing up? Then [OptinMonster](https://optinmonster.com/) is a strong fit for you.
+[OptinMonster](https://optinmonster.com/) is a tool for popups, floating bars and sign-up forms on your website. It's a strong fit for you if you have a site full of articles, and readers who leave without signing up.
 
 You build popups and other campaigns from templates in a drag-and-drop editor, and it works on WordPress, Shopify and other sites. You can choose from:
 
@@ -320,9 +314,9 @@ A free trial gives you Basic features with 500 impressions.
 
 ## 4. Tidio
 
-Some of your visitors want to ask you something before they share an email. [Tidio](https://www.tidio.com/) is for them.
+[Tidio](https://www.tidio.com/) is a customer service platform with chat at the center, made for online stores and growing businesses. It's for you if some of your visitors want to ask something before they share an email.
 
-It's a customer service platform for online stores and growing businesses, so chat is at the center of it. For your leads, the part to look at is Flows. These are ready-made chat paths you set up without code, and they can:
+For your leads, the part to look at is Flows. These are ready-made chat paths you set up without code, and they can:
 
 - Greet your visitors as they arrive
 - Collect contact details
@@ -337,7 +331,6 @@ You: Hi Amira, probably. Which one do you use?
 Amira: The one built into our till, for two cafés
 You: That works for us. Where should we send you a price?
 Amira: amira@example.com, thank you
-note: A sample chat on your services page.
 :::
 
 Tidio also has an AI agent called Lyro. It answers from your own help content and product catalog, and passes harder cases to you. It works across live chat, email, WhatsApp, Instagram and Messenger.
@@ -375,12 +368,11 @@ The catch is that one of you has to be around for the questions a Flow or Lyro c
 
 ## 5. Typeform
 
-If you care a lot about how your form looks and feels, [Typeform](https://www.typeform.com/) will probably win you over.
+[Typeform](https://www.typeform.com/) is a form builder for people who care a lot about how their form looks and feels. If that's you, it will probably win you over.
 
 Your lead sees one question per screen, so a five-question form feels more like a short conversation than paperwork. Each question can change based on their last answer.
 
 :::figure pages
-One question, then the next. Rosa only ever sees the one she's on, so your form never looks long to her.
 :::
 
 You can write a prompt and let it draft and brand the form for you. Marketing, product, HR and customer teams use it for surveys and quizzes as well as lead forms. After your lead comes in, Typeform can:
@@ -423,7 +415,7 @@ It accepts video and audio replies too, which can tell you more about a lead tha
 
 ## 6. Fillout
 
-[Fillout](https://www.fillout.com/) is worth a look if you expect a lot of form leads and don't have much to spend on them.
+[Fillout](https://www.fillout.com/) is an online form builder with a generous free plan. It's worth a look if you expect a lot of form leads and don't have much to spend on them.
 
 Your free plan covers 1,000 responses a month, with unlimited forms and seats. That's 100 times what Typeform's free plan gives you. HubSpot is one of the integrations you get on every plan, so you can send leads to your CRM without paying Fillout first.
 
@@ -465,7 +457,7 @@ There's one caution if your form sits on a public page. CAPTCHA isn't on the fre
 
 ## 7. Unbounce
 
-If you pay for ads and want a page made for each one, you're who [Unbounce](https://unbounce.com/) was built for.
+[Unbounce](https://unbounce.com/) is a landing page builder for people who pay for ads. If you want a page made for each one, it was built for you.
 
 You build a page around one offer, send your ad traffic to it and see which version brings you more leads. That's a different job from putting a form on your existing site, where a visitor can wander off to any other page.
 
@@ -524,7 +516,6 @@ You don't have to choose only one, either. You could use a form tool for demo an
 
 :::photo bright-cafe
 note: form | Rosa wants a quote | 3 restaurants, payroll first
-Your next customer might be filling in your form between lunch and dinner, so it helps if it's short.
 :::
 
 At your bookkeeping firm, you could start with one quote form and leave the rest for later. Once that form brings you leads every week and each one gets a reply, a popup on your blog would be a sensible second step.

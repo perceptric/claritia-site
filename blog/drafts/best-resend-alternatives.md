@@ -64,8 +64,9 @@ Resend: 60
 Claritia: 79
 SendGrid: 79.95
 Customer.io: 147
-note: Read on December 22, 2026, on monthly billing. Resend is $20 plus $40. Postmark is worked out from its Platform plan plus extra emails. SendGrid is Essentials plus Advanced. Customer.io assumes all 5,000 people are active. Claritia is Growth plus three packs.
 :::
+
+Read on December 22, 2026, on monthly billing. Resend is $20 plus $40. Postmark is worked out from its Platform plan plus extra emails. SendGrid is Essentials plus Advanced. Customer.io assumes all 5,000 people are active. Claritia is Growth plus three packs.
 
 Brevo and Mailjet are missing because we couldn't read their prices at 40,000 emails. Both have a slider on their pricing pages, so you can fill in that gap in a minute.
 
@@ -78,8 +79,6 @@ Notice how close the first five are. The cheapest and the most expensive of them
 Think of everything a launch needs: an announcement, a few posts, a sign-up form and a follow-up. [Claritia](/platform/email) fits when your marketer is responsible for all of it. You describe the launch in a line, and it drafts those pieces in your brand for you to approve.
 
 ![A launch laid out over five days in Claritia, with emails, posts and a sign-up form](/assets/blog/ui/ui-campaigns-calendar.webp)
-
-*One launch, with every piece on its day. The restaurant is sample data.*
 
 Your app's emails use the same designs. A developer connects the API once (that's the link between your code and the email service), and after that the reminder email belongs to whoever writes best.
 

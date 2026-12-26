@@ -69,8 +69,9 @@ series: Zoho Campaigns Professional | Mailchimp Standard
 5,000 contacts: 52 | 100
 10,000 contacts: 81 | 135
 25,000 contacts: 144 | 310
-note: Billed monthly, before tax and before any sale. Zoho takes 25% off if you pay for the year.
 :::
+
+Billed monthly, before tax and before any sale. Zoho takes 25% off if you pay for the year.
 
 Zoho is cheaper at every size, by 40% at least. With 2,500 contacts the solar team would pay $348 a year against $720.
 
@@ -127,8 +128,6 @@ Both tools leave the biggest job with you. Someone still has to think of the cam
 [Claritia](/) is built for that part. The solar team could ask for "a June push for free roof checks," and find the emails, the posts and the request form drafted by the time they've finished their coffee. They'd change what they like and approve the rest. New form answers can go straight into [Zoho CRM](/integrations/zoho-crm) as leads, with no doubles.
 
 ![A month of social posts on a calendar in Claritia](/assets/blog/ui/ui-social-calendar.webp)
-
-*Posts for LinkedIn, Instagram, X and Facebook, spread over four weeks. The brand is sample data.*
 
 It costs more than Zoho Campaigns at every size: $49 a month for 2,500 people at four emails a month. If someone on your team enjoys writing and has the hours, keep the difference. If the marketing keeps slipping because all six of you are on roofs, the extra $20 may be the cheapest help you'll find.
 

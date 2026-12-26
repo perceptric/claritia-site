@@ -76,8 +76,9 @@ series: Professional, 1 person | Premium, 3 people
 3 brands: 59 | 79
 5 brands: 88 | 118
 10 brands: 160.50 | 215.50
-note: Yearly billing, worked out from Zoho's prices on December 22, 2026.
 :::
+
+Yearly billing, worked out from Zoho's prices on December 22, 2026.
 
 A handy rule: if you have three people and three brands, both plans come to $79. With fewer brands, go for Premium. With more, Professional is a little cheaper, though you'd be giving up approvals and the inbox.
 
@@ -146,8 +147,6 @@ On social alone, Zoho is cheaper for nearly every team, and we'd rather say so u
 The gap is small, so choose by how you like to work. With Zoho you get two tools that each do more in their own area. In Claritia you describe a campaign once, and the posts, emails and form are drafted together for you to approve.
 
 ![Sign-ups from one Claritia campaign, split between two emails, an Instagram post and a LinkedIn post](/assets/blog/ui/ui-campaigns-results.webp)
-
-*Emails and posts from the same campaign, measured side by side in Claritia. The numbers are sample data.*
 
 Networks matter here as well. We post to four of them, LinkedIn, Instagram, X and Facebook, against Zoho's much longer list. If you'd miss TikTok or Google Business Profile, Zoho Social is the one to get. If four is enough, see [what our social tools include](/platform/social).
 

@@ -116,8 +116,6 @@ Maybe you've read this far and thought, "I don't have time to run either." You'r
 
 ![A welcome series in Claritia that starts with a new Shopify customer](/assets/blog/ui/ui-email-workflow.webp)
 
-*Three emails that start after a first order, shown with a sample coffee brand.*
-
 At four emails a month, 2,500 people cost $49 and 5,000 cost $59, billed monthly, with your helpers' logins included. That's $3 and $13 more than Flodesk for the same lists, and it adds the social posts and forms.
 
 If a Shopify customer enters their email at checkout and then wanders off, it can send a reminder after an hour. It doesn't do that for other store platforms, and it has no checkout pages of its own. For richer shopping emails, Klaviyo is the better answer. For selling without a store, Flodesk is.

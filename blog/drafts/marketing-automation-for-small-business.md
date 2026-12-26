@@ -188,8 +188,6 @@ In [Claritia](/solutions/small-business) you'd type something like "When someone
 
 ![A follow-up in Claritia that begins with a form and waits for a yes before it starts](/assets/blog/ui/ui-app-email.webp)
 
-*This one sends four emails over five days, which is more than a chimney sweep needs. The company is sample data.*
-
 From the same place you can plan the July posts for Facebook and Instagram, and see how each one did. It isn't a job calendar or a customer database, so you'd keep whatever you use for bookings. There's a 30-day trial with 1,000 emails, and no free plan after it.
 
 ## How to set up marketing automation for a small business

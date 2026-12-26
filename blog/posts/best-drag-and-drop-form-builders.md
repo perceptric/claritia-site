@@ -45,7 +45,6 @@ You'll find the same basic parts in most of these editors:
 If logic is new to you, it's easier to see than to explain:
 
 :::figure logic
-Someone answers yes, and one more question slides in. You set that up with a menu, and never see any code.
 :::
 
 We'll mostly talk about the editor itself here. If you'd like a wider look at features and prices, you can read our comparison of the [best form builders](/blog/best-form-builder).
@@ -68,7 +67,6 @@ Which week? | *July 6* / July 13 / July 20
 Any medicine at camp? | *Yes* / No
 Which medicine, and how much? | Inhaler, one puff before sports
 button: Next: about you
-note: Part of page 1, filled in by Mateo's mom, Elena (a sample form).
 :::
 
 You get a bit of everything here: a question that depends on another, a file, a signature and a price. If you build it in the two editors you like most, you can judge them on these six things.
@@ -129,7 +127,6 @@ Most people will answer your form on a phone, often while doing something else. 
 
 :::photo woman-scarf-phone
 note: form | Camp sign-up | Question 3 of 15
-Your form has to work here, on a small screen, for someone who has other things going on.
 :::
 
 So it's worth sending yourself the link. You're looking out for:
@@ -152,7 +149,6 @@ Your form isn't finished until it's on your site. Most tools give you one or mor
 You can test the one you'll use on a hidden page. It takes you a few minutes, and you'll see right away if the form fits the width and the colors of your site.
 
 :::figure golive
-A hidden page first, and then you switch it on for everyone.
 :::
 
 ### 6. Compare what the free plan stops at
@@ -197,12 +193,11 @@ You'll notice that one of these isn't quite like the others. It's ours, so we'll
 
 ## 1. Claritia
 
-You already know what you want to ask. If you'd rather say it than build it field by field, that's what [Claritia](/) is for.
+[Claritia](/) is an agentic marketing platform with an AI form builder inside. It's ours, and it's for you if you already know what you want to ask and you'd rather say it than build it field by field.
 
 It works differently from a classic drag and drop builder. You might type "a sign-up form for a kids' summer camp, with allergies, pickup contacts and a permission box", and its AI form builder writes the questions and pages for you.
 
 :::window form
-You type what you need, and your form comes together next to the chat. This is Claritia with sample data.
 :::
 
 From there, you stay in charge of the details. You can:
@@ -221,7 +216,6 @@ subject: Mateo's week, and what to pack
 Hi Elena, Mateo has a place for the week of July 6. We've noted the inhaler, and our nurse will have it at sports time.
 Please pack a swimsuit, a sun hat and shoes that can get muddy. They will.
 button: See the full packing list
-note: A sample of the email a parent gets after signing up.
 :::
 
 The same plan covers your email campaigns and social posts, and from Growth each lead can go to your CRM as well.
@@ -243,8 +237,6 @@ The same plan covers your email campaigns and social posts, and from Growth each
 Once you're happy with your form, getting it onto your camp's site is a copy and a paste:
 
 ![Claritia's Share panel with a form link, a short embed code and five ways to show the form](/assets/blog/ui/ui-forms-share.webp)
-
-*You take the link or the code, and choose how the form shows up: in the page, as a popup, or tucked in a corner.*
 
 Now for the parts you might miss.
 
@@ -270,7 +262,7 @@ Your camp form shows where that line falls. You could build both pages in the tr
 
 ## 2. Jotform
 
-There's a good chance someone has already built most of your form. [Jotform](https://www.jotform.com/) has more than 20,000 templates, and it's the classic drag and drop choice, so you're safe here if you like a head start. A camp sign-up is the kind of thing you'd search for, open and adjust.
+[Jotform](https://www.jotform.com/) is the classic drag and drop form builder, with more than 20,000 templates. You're safe here if you like a head start, because there's a good chance someone has already built most of your form. A camp sign-up is the kind of thing you'd search for, open and adjust.
 
 You drag fields and widgets onto the form, then change the colors and layout. Widgets are small add-ons for jobs a normal field can't do.
 
@@ -310,7 +302,7 @@ Businesses, schools, nonprofits and public agencies use it for more than collect
 
 ## 3. Fillout
 
-If everyone in your office has an opinion about the form and nobody has a budget for seats, [Fillout](https://www.fillout.com/) lets you all in.
+[Fillout](https://www.fillout.com/) is an online form builder that doesn't charge for seats. That makes it a good home for your forms if everyone in your office has an opinion about them and nobody has a budget.
 
 Seats are unlimited on every plan, and the free one covers 1,000 responses a month. At your camp, you, the activities lead and the nurse could each look after your own form.
 
@@ -352,7 +344,7 @@ The results look branded, whether you're making a form, a survey or a quiz.
 
 ## 4. WPForms
 
-If you spend your days in WordPress already, you'll like how little you have to leave it. [WPForms](https://wpforms.com/) puts its drag-and-drop editor in your WordPress dashboard, next to your pages and posts.
+[WPForms](https://wpforms.com/) is a form plugin for WordPress. Its drag-and-drop editor sits in your WordPress dashboard, next to your pages and posts, so you'll like how little you have to leave it.
 
 Your entries are kept there too, so you have no second login to remember. You can start from a template or let its AI form builder write a draft.
 
@@ -375,7 +367,6 @@ Basic: 49.50 | 99
 Plus: 99.50 | 199
 Pro: 199.50 | 399
 Elite: 299.50 | 599
-note: The first-year price is a special offer, and you renew at the regular price.
 :::
 
 If you'd like to weigh up other plugins, you can see our comparison of [WordPress form builders](/blog/best-wordpress-form-builder).
@@ -410,14 +401,13 @@ For your camp, the deposit would put you on Pro.
 
 ## 5. Zoho Forms
 
-How many answers do you get in your busiest week? If it's a lot, or you already use other Zoho apps, [Zoho Forms](https://www.zoho.com/forms/) deserves a look. Its first paid plan gives you plenty of room for the money:
+[Zoho Forms](https://www.zoho.com/forms/) is a drag and drop form builder that belongs to Zoho's set of business apps. It deserves a look if you get a lot of answers in your busiest week, or if you already use other Zoho apps. Its first paid plan gives you plenty of room for the money:
 
 :::stats
 title: Zoho Forms Basic, in short
 10,000 | submissions a month
 $10 | a month, billed yearly
 1 | user
-note: That last number is the one to notice before you invite a colleague.
 :::
 
 The editor is drag and drop with templates and conditional logic, and you don't need any code. Where Zoho Forms stands out is the work around your form:
@@ -467,7 +457,7 @@ All prices are billed yearly.
 
 ## 6. Formstack
 
-[Formstack](https://www.formstack.com/) wants to empty your filing cabinet. It's built for larger teams that need forms, documents and signatures in one place, and the idea is to replace a whole paper process:
+[Formstack](https://www.formstack.com/) is a form builder for larger teams that need forms, documents and signatures in one place. The idea is to empty your filing cabinet and replace a whole paper process:
 
 :::steps
 title: Where the paper used to be
@@ -512,7 +502,7 @@ The documents and eSignatures come with the Suite plan. If you're a small team, 
 
 ## 7. Cognito Forms
 
-Now for that deposit. When your form has to add something up, [Cognito Forms](https://www.cognitoforms.com/) is the one you'll want to look at. It's strong at math, with repeating sections and tables that suit quotes, orders and any form with a total.
+[Cognito Forms](https://www.cognitoforms.com/) is an online form builder that's strong at math. It's the one you'll want for that deposit, because its repeating sections and tables suit quotes, orders and any form with a total.
 
 You'll know why that matters if you've ever had this conversation in June:
 
@@ -521,7 +511,6 @@ Elena: Hi, I'm signing up all three of mine. Do I fill this in three times?
 You: Just once. You can add a section for each child.
 Elena: And the deposit?
 You: It goes up as you add them, so you'll see the total before you pay.
-note: A sample chat with a parent of three.
 :::
 
 Even the free plan lets you take payments, and your choices are Square, Stripe, PayPal or its own Cognito Pay.
@@ -564,7 +553,7 @@ All that detail is useful to you for an order form. For a three-question contact
 
 ## 8. Google Forms
 
-You don't always need a nice form. Sometimes you need twelve T-shirt sizes by noon, and [Google Forms](https://www.google.com/forms/about/) is the free pick for exactly that sort of thing.
+[Google Forms](https://www.google.com/forms/about/) is Google's free form tool, and it keeps things basic. You don't always need a nice form, after all. Sometimes you need twelve T-shirt sizes by noon, and it's perfect for that.
 
 It's part of Google Workspace and takes very little setup, on any device. You choose question types and drag them into order. You can also show questions based on earlier answers, or make a quiz that tests what people know.
 

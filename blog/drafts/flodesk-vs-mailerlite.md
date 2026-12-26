@@ -44,8 +44,9 @@ series: Flodesk Email | MailerLite Comfort
 5,000 people: 46 | 49
 10,000 people: 46 | 89
 25,000 people: 46 | 179
-note: Read on flodesk.com and mailerlite.com on December 22, 2026.
 :::
+
+Read on flodesk.com and mailerlite.com on December 22, 2026.
 
 ## Cost of Flodesk and MailerLite as your list grows
 
@@ -120,8 +121,6 @@ Beautiful templates still need words and photos, every time. When you're shootin
 You can hand [Claritia](/platform/email) the idea ("autumn mini sessions, ten spots, warm and short") and get back two finished versions in your colors. You can edit either one on the page. It'll write matching Instagram and Facebook posts and a booking request form too.
 
 ![Two versions of an email drafted in a brand's own colors in Claritia](/assets/blog/ui/ui-email-write.webp)
-
-*A draft made from one sentence. The coffee brand is sample data.*
 
 To be fair to Flodesk, nothing here beats $46 flat if all you want is email. Paid monthly, Claritia is $59 for 5,000 people and $79 for 10,000 when each gets four emails a month. What you're paying for is the social posts, the forms and the drafting, with room for your whole team. Checkout pages like Flodesk's aren't part of it.
 

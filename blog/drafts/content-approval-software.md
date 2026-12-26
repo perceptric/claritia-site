@@ -118,8 +118,6 @@ Ziflow and Asana stop once everyone agrees. The three social tools publish the p
 
 ![An approval card in Claritia showing the subject line, who the email goes to and when it leaves](/assets/blog/ui/ui-ai-approval.webp)
 
-*The card shows what, to whom and when. The list and the brand are sample data.*
-
 - **Who approves:** an owner of the workspace gives the final yes to every send and post. Teammates can comment on a piece and tag each other beside it.
 - **Without a login:** no. You invite people by email and they sign in with it. There's no charge for them, though a busy sponsor may not get around to it.
 - **What's kept:** the conversation stays with the piece. We don't advertise a downloadable approval record, so if an auditor will ask for one, keep the log below as well.

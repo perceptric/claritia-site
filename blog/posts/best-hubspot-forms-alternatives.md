@@ -50,7 +50,6 @@ Work email | ines@example.com
 How many people use a computer? | *1 to 10* / 11 to 50 / More than 50
 What's bothering you most? | *Slow computers* / Passwords / Backups
 button: Get my quote
-note: What the dentist's office sees on your site (a sample). The warehouse would get extra questions about its servers.
 :::
 
 That's where HubSpot's free forms run out, because they can't change the questions for each person. It's one of three common reasons to switch:
@@ -83,20 +82,20 @@ These five checks will tell you most of what you need:
 The second one is where the money is. If logic is all you're missing, here's how far apart the prices sit:
 
 :::stats
-title: What you'd pay each month for a form with logic
+title: A form with logic, a month, billed yearly
 $800 | HubSpot Professional
 $39 | Claritia Growth, with HubSpot connected
 $0 | Fillout's free plan, with HubSpot connected
-note: Billed yearly. HubSpot Professional gives you a lot more than form logic, so it's a fair price if you'd use the rest.
 :::
 
-And the third check is easy to miss. If you'd like a "Something's broken" form to open a support ticket, a tool that only writes contacts won't do the job, however nice it looks.
+HubSpot Professional does a lot more than form logic, so it's a fair price if you'd use the rest.
+
+The third check is easy to miss. If you'd like a "Something's broken" form to open a support ticket, a tool that only writes contacts won't do the job, however nice it looks.
 
 ***Pro tip:** Before you build anything, it helps to list your form's questions and write the matching HubSpot property next to each one. If a property doesn't exist yet, you can create it in HubSpot first, so it's there when you map the form.*
 
 :::photo yellow-desk-set
 note: list | Computers in the office | Goes to: Company size
-Ten minutes with a notebook now can save you an afternoon of moving answers from the wrong field to the right one.
 :::
 
 Got your list? Then let's see who can fill it.
@@ -125,7 +124,7 @@ You can read that last column as three levels of effort:
 If your budget is the thing you're watching, this is the same table sorted by what you'd pay:
 
 :::chart
-title: Lowest paid plan, by the month
+title: Lowest paid plan, a month, billed yearly
 pick: Claritia
 Gravity Forms: 5
 Fillout: 15
@@ -135,16 +134,13 @@ Jotform: 34
 Claritia: 39
 Paperform: 49
 Formstack: 83
-note: Billed yearly. Gravity Forms is $59 a year, which comes to about $5 a month.
 :::
 
-Price won't tell you who answers the lead, though, and that's where we'd start.
+(Gravity Forms is $59 a year, so about $5 a month.) Price won't tell you who answers the lead, though, and that's where we'd start.
 
 ## 1. Claritia
 
-You're under a desk with a flashlight when a new lead comes in. Who writes back?
-
-[Claritia](/) is our answer to that, and it's a good fit for you if you use HubSpot as your CRM and want new leads to hear back without anyone lifting a finger. It covers your email, social posts, forms and campaigns, all on one platform.
+[Claritia](/) is our own agentic marketing platform, and it covers your email, social posts, forms and campaigns. It's a good fit if you use HubSpot as your CRM and want new leads to hear back when you can't. (You're under a desk with a flashlight. Who writes back?)
 
 When Ines submits your quote form, two things can happen at once. On the Growth plan, she becomes a HubSpot contact. A workflow also sends her a follow-up email right away, and another one a few days later if you want it to.
 
@@ -154,7 +150,6 @@ subject: Your quote for 6 computers
 Hi Ines, thanks for writing. Slow computers in a busy practice are no fun, and they're usually fixable.
 We'll send you a price by tomorrow at noon. If something stops working before then, just reply here and one of us will see it.
 button: See what's included
-note: A sample of the first email Ines gets while you're still under that desk.
 :::
 
 You have three ways to make the form, and none of them starts with a blank page:
@@ -170,7 +165,6 @@ Claritia then drafts the emails in your brand's voice, and you read and approve 
 Once you're on Growth, the two sides stay in step. If you fix a job title in one, you'll find it fixed in the other:
 
 :::window sync
-A change in HubSpot shows up in Claritia, and the other way round. HubSpot starts on Growth and Salesforce on Scale. This is Claritia with sample data.
 :::
 
 ### Key features
@@ -182,8 +176,6 @@ A change in HubSpot shows up in Claritia, and the other way round. HubSpot start
 - **Hidden fields:** You can keep UTM tags, the page and the referrer with each lead.
 
 ![Claritia's Share screen with the form link, the embed code and the ways the form can show on a page](/assets/blog/ui/ui-forms-share.webp)
-
-*Share a Claritia form by link, or embed it on your site with one script tag.*
 
 ### Pros
 
@@ -214,7 +206,7 @@ When you need more emails, you can add 10,000 for $10 a month on any paid plan.
 
 ## 2. Fillout
 
-You don't have to pay anything to connect HubSpot if you choose [Fillout](https://www.fillout.com/). The native integration is on every plan, the free one included.
+[Fillout](https://www.fillout.com/) is an online form builder with a native HubSpot integration on every plan. That includes the free one, so you don't have to pay anything to connect the two.
 
 The free plan is generous to you in other ways as well:
 
@@ -226,7 +218,6 @@ The free plan is generous to you in other ways as well:
 For your IT company, that covers the quote form from day one. The first thing you might miss is spam protection, because free forms have no CAPTCHA (the small test that keeps bots out).
 
 :::figure guard
-A CAPTCHA works like a gate. Bots get turned away, and the people you want to hear from walk through.
 :::
 
 If junk starts turning up in your HubSpot, you'll know it's time for a paid plan.
@@ -261,7 +252,7 @@ If junk starts turning up in your HubSpot, you'll know it's time for a paid plan
 
 ## 3. Typeform
 
-Some brands put as much care into a form as into their home page. If that's you, try [Typeform](https://www.typeform.com/). It shows one question at a time, and you have a lot of say over how it looks.
+[Typeform](https://www.typeform.com/) is a form builder for brands that put as much care into a form as into their home page. It shows one question at a time, and you have a lot of say over how it looks.
 
 Its HubSpot integration lets you map any question to a HubSpot property, so your answers sync to your records. Here's what that might look like for your quote form:
 
@@ -307,7 +298,7 @@ The number to watch is the response limit. The free plan stops at 10 a month and
 
 ## 4. Jotform
 
-A name on a list is nice. A ticket with somebody's name on it gets the printer fixed. If your form should start real work in HubSpot, [Jotform](https://www.jotform.com/) is the one to look at, because it can create several kinds of record from one submission:
+[Jotform](https://www.jotform.com/) is a drag and drop form builder that can create several kinds of HubSpot record from one submission. It's the one to look at if your form should start real work. A name on a list is nice, but a ticket with somebody's name on it gets the printer fixed:
 
 - A contact
 - A deal
@@ -321,7 +312,6 @@ That suits your IT company well. Your quote form could open a deal for the sales
 Omar: Nothing prints at the warehouse this morning, and we have forty orders to ship.
 You: Got it, Omar. Your form opened a ticket at 7:52, and one of us is already looking.
 Omar: That was quick. I hadn't even found your phone number yet.
-note: A sample chat with a client, after a form that opens a HubSpot ticket.
 :::
 
 Logic is on the free plan, so you can test all of this before paying. The limit you'll notice is people. Paid plans are for one user until Enterprise, so your sales and support people couldn't each look after their own form.
@@ -356,7 +346,7 @@ Logic is on the free plan, so you can test all of this before paying. The limit 
 
 ## 5. Paperform
 
-"What does IT support even include?" If you hear that a lot, your form could answer it before anyone has to ask. [Paperform](https://paperform.co/) gives you the room, because your form looks like a web page, with text and images between the questions.
+[Paperform](https://paperform.co/) is a form builder whose forms look like web pages, with text and images between the questions. That gives you room to explain things first. If you often hear "What does IT support even include?", your form could answer it for you.
 
 The direct HubSpot integration creates a contact for you, or updates the one you already have. There's a small catch in the setup:
 
@@ -394,7 +384,7 @@ If you skip the first step, you'll be hunting for a field that seems to have van
 
 ## 6. Gravity Forms
 
-Is your site on WordPress? Then you can stop scrolling for a minute, because [Gravity Forms](https://www.gravityforms.com/) is the one to check first. It's a plugin, so you build and manage everything from your own dashboard.
+[Gravity Forms](https://www.gravityforms.com/) is a form plugin for WordPress, so you build and manage everything from your own dashboard. If your site runs on WordPress, you can stop scrolling for a minute, because this is the one to check first.
 
 You get a HubSpot add-on with the cheapest license. Each entry then lives in two places, your WordPress database and HubSpot.
 
@@ -443,7 +433,7 @@ You'll notice these are prices for a whole year. Basic comes to about $5 a month
 
 ## 7. Formstack
 
-You know those requests that used to travel around the building in a paper folder? [Formstack](https://www.formstack.com/) is built for them. It suits you if you're in a larger organization that runs on approvals and documents, and HubSpot is a featured integration among more than 300.
+[Formstack](https://www.formstack.com/) is a form, document and e-signature tool for larger organizations. It's built for those requests that used to travel around the building in a paper folder. HubSpot is a featured integration among more than 300.
 
 With Formstack, one request can go like this:
 
@@ -483,7 +473,7 @@ You get forms first, while documents and e-signatures are part of the bigger Sui
 
 ## 8. Tally
 
-If you're on a tight budget and you already have a Zapier account, [Tally](https://tally.so/) is an easy choice. Your forms and submissions are unlimited for free, within fair use, and you write a form much as you'd write a document.
+[Tally](https://tally.so/) is a form builder you write in like a document, and it's free for unlimited forms and submissions within fair use. It's an easy choice if you're on a tight budget and you already have a Zapier account.
 
 What you give up is the short road to HubSpot. There's no native connection, so the usual route goes like this:
 
@@ -542,7 +532,6 @@ And your IT company? You could begin with Fillout for the quote form, since that
 
 :::photo office-evening
 note: mail | Ines got her first reply | 6:12 p.m., with all five of you out
-Your office can be empty and your new lead can still hear from you.
 :::
 
 Before you put any of these on your site, though, you'll want to spend five minutes making sure the leads really get through:

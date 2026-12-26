@@ -93,8 +93,9 @@ unit: $
 series: Goal | Raised
 Vanderburgh Humane Society, 2024: 10000 | 14176
 Center for Community Solutions, 2017: 10000 | 26190
-note: As reported by Giveffect and CauseVox, which sell the software each charity used. The second total includes one gift of $10,000.
 :::
+
+As reported by Giveffect and CauseVox, which sell the software each charity used. The second total includes one gift of $10,000.
 
 ## Examples of brand awareness campaigns
 
@@ -199,8 +200,6 @@ The night itself is the following Thursday. Update the number of places as they 
 You can give [Claritia](/platform/campaigns) a line like "Fill the last nine places at our beginners' night next Thursday." It suggests the pieces and the days, drafts the emails, posts and sign-up form in your own voice, and puts them on one calendar. You edit whatever you like. An owner has to approve before anything goes out.
 
 ![A spring menu campaign planned over five days, with emails, posts and a sign-up form](/assets/blog/ui/ui-campaigns-calendar.webp)
-
-*A five-day plan built from one line. The restaurant is sample data.*
 
 It posts to LinkedIn, Instagram, X and Facebook. If TikTok is where your library-style videos belong, you'd post those from the app itself or use a tool like Buffer. And you'll have to find the grandmother yourself.
 

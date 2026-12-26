@@ -36,8 +36,9 @@ series: Buffer Essentials | Later Starter
 4 accounts: 20 | 18.75
 6 accounts: 30 | 18.75
 8 accounts: 40 | 18.75
-note: Billed yearly. Each account is on a different network. Read on December 22, 2026.
 :::
+
+Billed yearly. Each account is on a different network. Read on December 22, 2026.
 
 Let's put someone in that chart. Say you sell vintage clothes from a spare room, and you're on Instagram, TikTok and Pinterest. Buffer's free plan holds three accounts, so you could start at $0. If you add Facebook, you'd be paying either tool about $20.
 
@@ -128,8 +129,6 @@ A vintage shop's best customers often come from a mailing list, because each pie
 With [Claritia](/), you'd type "twelve new coats, on sale Sunday at 10." It writes a post for each network, an email for your list and a page where people can ask for first look. You read them, change what you like and approve.
 
 ![Claritia writing an announcement email with a photo, a headline and a button](/assets/blog/ui/ui-email-write.webp)
-
-*Type a change in the box, and the email updates beside it. Northwind Coffee is sample data.*
 
 It's $39 a month when billed yearly, so it costs more than Buffer or Later for a single person. What you get for that is email for your list, up to 10,000 sends a month, along with forms and five social accounts.
 

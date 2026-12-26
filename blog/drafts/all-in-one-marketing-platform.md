@@ -79,8 +79,9 @@ systeme.io and Buffer: 65
 Zoho Campaigns and Social: 96
 MailerLite and Buffer: 97
 GetResponse and Buffer: 143
-note: For 5,000 contacts, 20,000 emails a month and four social accounts, billed monthly. The first set allows one person to post. Prices read on December 22, 2026.
 :::
+
+For 5,000 contacts, 20,000 emails a month and four social accounts, billed monthly. The first set allows one person to post. Prices read on December 22, 2026.
 
 So the cheapest route is a set of separate tools, by $3.50. We'd still call that a tie, and here's what tips it either way.
 
@@ -104,8 +105,6 @@ One platform has its own hidden cost, to be fair. Everything's in one basket, so
 We make this one, and we built it for the four numbered lines above. You name a goal, such as "fill our harvest tastings," and [Claritia](/platform/campaigns) plans and drafts the emails, posts, form and page together. When the date moves, you move the piece on one calendar. Afterward you can see how many sign-ups each piece brought in.
 
 ![A Claritia results page listing sign-ups from two emails and two posts](/assets/blog/ui/ui-campaigns-results.webp)
-
-*Emails and posts in one report. The numbers and the brand are sample data.*
 
 **Look elsewhere if** you need sales pipelines, ads or blog writing, because it has none of those. It doesn't post to TikTok, YouTube, Pinterest or Threads either.
 

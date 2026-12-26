@@ -81,8 +81,9 @@ series: Brevo Standard | MailerLite Comfort | Mailchimp Essentials
 1,250 people, four times: 18 | 33 | 26.50
 2,500 people, twice: 18 | 33 | 45
 5,000 people, once: 18 | 49 | 75
-note: Billed monthly, read on December 22, 2026. MailerLite and Mailchimp are priced at the first list size we read that fits.
 :::
+
+Billed monthly, read on December 22, 2026. MailerLite and Mailchimp are priced at the first list size we read that fits.
 
 Brevo's price holds steady while the others rise with the list. The effect works in reverse if you write often. A daily email to 2,500 people is 75,000 a month, and at that pace a tool with unlimited sends will usually serve you better.
 
@@ -136,8 +137,6 @@ At 5,000 emails a month Brevo is much cheaper: $18 on Standard against $49. If a
 What Claritia's price pays for is the rest of the campaign. Tell it "Fill the seats for our spring show" and it drafts the emails, the posts for your social accounts and the sign-up form, then sets them out on one calendar. Everyone at the theater can log in at no extra cost, and nothing goes out until an owner approves it.
 
 ![A Claritia approval card showing the subject, the audience and the send time before an email goes out](/assets/blog/ui/ui-ai-approval.webp)
-
-*Claritia shows who an email goes to and when, then waits for a yes. The restaurant and its list are sample data.*
 
 **Choose Brevo if** you want a lasting free plan, WhatsApp or texts sold in the same account, or live chat and a sales pipeline alongside email. Texts from Claritia need your own Twilio account, and it has no CRM.
 

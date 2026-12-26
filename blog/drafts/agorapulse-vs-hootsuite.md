@@ -50,8 +50,9 @@ series: Agorapulse | Hootsuite
 4 people, one inbox: 316 | 396
 2 people, assigning messages: 238 | 798
 4 people, assigning messages: 476 | 1596
-note: Billed yearly. Agorapulse is Standard, then Professional. Hootsuite is Standard, then Advanced. Up to ten accounts. Read on December 22, 2026.
 :::
+
+Billed yearly. Agorapulse is Standard, then Professional. Hootsuite is Standard, then Advanced. Up to ten accounts. Read on December 22, 2026.
 
 ## Number of users
 
@@ -140,8 +141,6 @@ By late August the campground's problem changes. The inbox goes quiet, and Septe
 [Claritia](/) is made for that part. You ask for a "last warm weekends" campaign, and it drafts all three pieces and places them on a calendar for the owner to approve. As comments come in, they gather in one list and you can answer from there.
 
 ![Four people's comments listed in Claritia, with a friendly reply to the first one](/assets/blog/ui/ui-social-inbox.webp)
-
-*Comments in Claritia, one from each network it supports. The names and the brand are sample data.*
 
 The Growth plan would be $39 a month, paid yearly. All four of the campground's team can log in, and it holds five social accounts and 10,000 emails.
 

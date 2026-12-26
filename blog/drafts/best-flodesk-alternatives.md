@@ -59,8 +59,6 @@ Beautiful emails are one part of a launch. You'll probably also want an Instagra
 
 ![Claritia drafting a holiday email with a photo, a heading and a button in a coffee brand's style](/assets/blog/ui/ui-email-write.webp)
 
-*You ask in the chat and edit right on the email. The coffee brand is sample data.*
-
 - **You gain:** [social posts](/platform/social) for LinkedIn, Instagram, X and Facebook, forms that change with each answer, and unlimited teammates.
 - **You pay:** $49 a month for 10,000 emails, or $39 paid yearly. That covers 2,500 people at four emails a month.
 

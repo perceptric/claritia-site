@@ -36,8 +36,9 @@ series: SocialPilot | Social Champ Growth | Claritia
 3 people: 80 | 45 | 49
 5 people: 80 | 45 | 49
 7 people: 90 | 45 | 49
-note: Billed monthly. SocialPilot is Business for 2 people, then Agency, then $5 for each person past five. Read on December 22, 2026.
 :::
+
+Billed monthly. SocialPilot is Business for 2 people, then Agency, then $5 for each person past five. Read on December 22, 2026.
 
 If only two of you ever need to log in, SocialPilot stays the cheapest of the three. Could the third person send you their ideas in a shared note? If so, you may have fixed the problem for free.
 
@@ -73,8 +74,6 @@ We build Claritia, so do check what we say about it in the free trial.
 The coworking space has an open day coming. In a scheduler, that's five posts. In [Claritia](/platform/campaigns), it's the posts, an invitation email to past visitors and a page where people sign up to come, all drafted together. You read them and say yes, and then they go out.
 
 ![Claritia waiting for a yes before an email is sent, with a button to approve and schedule it](/assets/blog/ui/ui-ai-approval.webp)
-
-*Nothing leaves without somebody's approval. The names and numbers are sample data.*
 
 **Why leave SocialPilot for it:** you'd replace two or three tools, and the third, fourth and tenth person cost nothing.
 

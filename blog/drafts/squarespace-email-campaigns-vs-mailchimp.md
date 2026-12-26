@@ -113,8 +113,6 @@ The guesthouse has a pretty website and a kind newsletter. What it lacks is a st
 
 ![Ways to share a Claritia form, including a link, a popup and a snippet for a website](/assets/blog/ui/ui-forms-share.webp)
 
-*The same form can go in a link, a popup or a page. The form shown is sample data.*
-
 Like Squarespace, it charges by emails sent, so 900 past guests don't raise the price. The first plan is $49 a month with 10,000 emails. For two newsletters a year, that's far more than you need, and Squarespace is the sensible choice.
 
 Claritia starts to make sense when you'd like the posts, the form and the follow-ups looked after too. Its reminders for unfinished checkouts only work with Shopify, so if you sell through your Squarespace site, keep that email in Squarespace.

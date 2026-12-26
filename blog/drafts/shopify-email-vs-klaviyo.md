@@ -37,8 +37,9 @@ series: Shopify Email | Klaviyo Email
 15,000 people: 50 | 350
 25,000 people: 90 | 400
 50,000 people: 190 | 720
-note: From Shopify's and Klaviyo's pricing pages, read on December 22, 2026. Texts cost extra with both.
 :::
+
+From Shopify's and Klaviyo's pricing pages, read on December 22, 2026. Texts cost extra with both.
 
 You can check the current rates on [Shopify's email page](https://www.shopify.com/email-marketing) and [Klaviyo's pricing page](https://www.klaviyo.com/pricing).
 
@@ -122,8 +123,6 @@ Some stores reach this point and realize that email isn't what's holding them ba
 [Claritia](/solutions/ecommerce) is a different kind of step up. You type "Launch our summer mango sauce to past customers," and you get a plan with emails, posts and a form on one calendar, ready for your changes. An order in [Shopify](/integrations/shopify) can start a follow-up as well.
 
 ![A product launch laid out over a week in Claritia](/assets/blog/ui/ui-campaigns-calendar.webp)
-
-*Five days of launch pieces on one calendar. The menu launch shown is sample data.*
 
 At four emails a month, 5,000 people cost $59 and 10,000 cost $79, billed monthly. For email alone, Shopify's tool is much cheaper, and we'd tell you to keep it. Claritia makes sense when you'd also use the social and form side.
 

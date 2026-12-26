@@ -63,8 +63,9 @@ WPForms Pro: 399
 Claritia Growth: 468
 Cognito Forms Team: 588
 Paperform Pro: 588
-note: WPForms is the normal price, and new customers may see less in year one. Jotform needs Enterprise for more than one user, so it isn't shown. Gravity Forms doesn't state a user limit. Read on December 22, 2026.
 :::
+
+WPForms is the normal price, and new customers may see less in year one. Jotform needs Enterprise for more than one user, so it isn't shown. Gravity Forms doesn't state a user limit. Read on December 22, 2026.
 
 For one person the picture is different. Cognito Forms Pro is $228 a year. Among the paid plans here that take payments, only Gravity Forms Pro ($159) and Fillout Starter ($180) cost less. Our [Cognito Forms pricing guide](/blog/cognito-forms-pricing) covers its other plans.
 
@@ -79,8 +80,6 @@ After someone orders uniforms, there's a surprising amount to say. Thank you, he
 Forms include calculations and conditional questions on every plan. From Growth, a form can take the full amount or a deposit through [Stripe](/integrations/stripe), and PayPal and Square work too. The money goes straight to your own account.
 
 ![A sign-up form being built from a typed request, with a phone number field being added](/assets/blog/ui/ui-forms-build.webp)
-
-*You describe the form, then ask for changes in plain words. The brand is sample data.*
 
 Growth costs $49 a month, or $39 billed yearly, for 2,000 answers, 10,000 emails and any number of teammates.
 

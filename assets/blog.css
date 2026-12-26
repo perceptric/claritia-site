@@ -59,8 +59,6 @@
 .bl-body code { padding: 2px 6px; border-radius: 6px; background: var(--surface-3); box-shadow: 0 0 0 1px var(--line); font: 15px/1.5 ui-monospace, "JetBrains Mono", monospace; }
 .bl-body img:where(:not(.rw *)) { display: block; width: 100%; height: auto; border-radius: var(--r-lg); box-shadow: var(--sh-rest); }
 .bl-body img[src*="/vendor/"] { box-shadow: 0 0 0 1px var(--line), var(--sh-rest); }
-.bl-body p:has(> img, > a > img) + p:has(> em:only-child) { margin-top: 12px; font-size: 14px; line-height: 1.5; color: var(--meta); }
-.bl-body p:has(> img, > a > img) + p:has(> em:only-child) a { color: inherit; }
 .bl-more { padding: 96px var(--frame-pad) 120px; }
 .bl-more h2 { margin-bottom: 32px; font-size: 28px; font-weight: 500; letter-spacing: -0.025em; color: var(--ink); }
 
@@ -149,8 +147,6 @@
    blog.js adds .bl-wait to the ones below the first screen and .is-seen when they arrive, and the motion runs then. */
 .bl-body > .bl-vis { margin: 40px 0; }
 .bl-vis { min-width: 0; }
-.bl-vis figcaption, .bl-chart figcaption { margin-top: 14px; font-size: 14px; line-height: 1.5; color: var(--meta); text-align: center; text-wrap: pretty; }
-.bl-chart figcaption { text-align: left; }
 .bl-body .bl-vis :is(p, ul, ol, li):where(:not(.rw *)) { margin: 0; padding: 0; list-style: none; }
 .bl-body .bl-vis img:where(:not(.rw *)) { box-shadow: none; border-radius: 0; }
 .bl-vis .i:where(:not(.rw *)) { flex: none; width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
@@ -183,7 +179,6 @@ html:not(.js) .bl-vis .rc-fig, html:not(.js) .bl-v-figure__d { display: none; }
 .bl-note b, .bl-note small { display: block; }
 .bl-note b { font-size: 14px; line-height: 19px; font-weight: 600; color: var(--ink); }
 .bl-note small { font-size: 13px; line-height: 18px; color: var(--meta); }
-.bl-v-photo figcaption { margin-top: 16px; }
 
 .bl-v-steps, .bl-v-stats { padding: 28px; border-radius: 24px; background: var(--surface); box-shadow: var(--sh-rest); }
 .bl-body .bl-v-steps > .bl-v-h, .bl-body .bl-v-stats > .bl-v-h { margin-bottom: 22px; }
@@ -309,6 +304,7 @@ html:not(.js) .bl-vis .rc-fig, html:not(.js) .bl-v-figure__d { display: none; }
   .bl-v-form.is-seen [style*="--i:"] { animation-delay: calc(var(--i) * 420ms + 100ms); }
   .bl-v-form.is-seen .bl-ty { animation: bl-type calc(var(--c) * 28ms) steps(var(--c)) both; animation-delay: inherit; }
   .bl-v-steps li:not(:last-child)::after { animation: bl-light-y calc(var(--n) * 700ms + 1400ms) var(--ease) infinite; animation-delay: calc(var(--i) * 700ms + 900ms); transform-origin: 0 0; }
+  .js .bl-v-window .rw-sel .ty { animation-delay: 350ms; } /* an empty heading box looks broken, so it types at once */
   .bl-wait:not(.is-near) * , .bl-wait:not(.is-near) *::after { animation-play-state: paused; }
   .bl-v-photo__p > img { transition: transform 1400ms var(--ease-out); }
   .bl-body .bl-v-photo__p { overflow: clip; overflow-clip-margin: 40px; }

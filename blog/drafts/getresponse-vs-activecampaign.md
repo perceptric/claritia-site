@@ -88,8 +88,9 @@ series: GetResponse Creator | ActiveCampaign Plus
 10,000 contacts: 109.88 | 189
 25,000 contacts: 204.18 | 389
 50,000 contacts: 339.48 | 609
-note: Read on getresponse.com and activecampaign.com on December 22, 2026.
 :::
+
+Read on getresponse.com and activecampaign.com on December 22, 2026.
 
 ActiveCampaign wins at 1,000 contacts, and by a little. After that, GetResponse pulls away, and at 10,000 it's about $79 a month less.
 
@@ -131,8 +132,6 @@ Neither tool will write the invitation or tell LinkedIn about your session. That
 [Claritia](/solutions/webinar) is good at this stretch. You'd type "Webinar on receipts for freelancers, July 20," and it lays out the invites, reminders, posts and sign-up page, along with a task list for your team. You go through the drafts and approve them one at a time.
 
 ![A campaign task list shared between a team and Claritia](/assets/blog/ui/ui-campaigns-team.webp)
-
-*Drafts by Claritia sit beside the jobs people still need to do. The menu launch is sample data.*
 
 You'd still host the session elsewhere, since Claritia has no webinar room. It also has no sales pipeline of its own. The bookkeeper's 5,000 contacts would cost $59 a month at four emails each, billed monthly, and a 31,000-email month like the one above would need two more packs at $10 each.
 

@@ -96,8 +96,6 @@ Voltlog has three people: two who build and one who does everything else. When t
 
 ![An order receipt in Claritia beside its send request, with a list of who opened what](/assets/blog/ui/ui-email-transactional.webp)
 
-*Your developer connects it once, and after that anyone can edit the design. The coffee shop's order is sample data.*
-
 **Why a tiny team likes it:** your app can send an event through the API to start a workflow. A [Stripe](/integrations/stripe) payment can start one too, and a branch can check for that payment and end the trial emails.
 
 **Where you might feel stuck:** it has no in-app messages or push. We don't list a ready-made connection for sign-in tools such as Clerk or Auth0, so your app would send the sign-up itself. If you'll never touch the social and forms side, Loops is better value.

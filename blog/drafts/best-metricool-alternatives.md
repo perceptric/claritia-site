@@ -33,8 +33,9 @@ Starter: 25
 Plus an X account: 35
 Plus approvals and team roles: 77
 Plus Advanced Analytics: 113
-note: Billed monthly. Approvals mean moving from Starter to Advanced ($67). The Advanced Analytics add-on starts at $12 on Starter and $36 on Advanced. Read on December 22, 2026.
 :::
+
+Billed monthly. Approvals mean moving from Starter to Advanced ($67). The Advanced Analytics add-on starts at $12 on Starter and $36 on Advanced. Read on December 22, 2026.
 
 The biggest step is the third one. You move to a plan with room for 15 brands because you need a second pair of eyes on one. If you manage a dozen clients, that's a great deal. For a single shop, it's a lot of empty space.
 
@@ -70,8 +71,6 @@ We asked one question of each pricing page: what does a single brand with a smal
 A bike shop's spring service offer needs more than a post. People need somewhere to sign up, and last year's customers should hear about it by email. [Claritia](/platform/campaigns) drafts all of that from one line and holds it for your approval.
 
 ![Five days of a restaurant's launch in Claritia, with nine pieces planned](/assets/blog/ui/ui-campaigns-calendar.webp)
-
-*Posts, emails and the form share one plan. The restaurant is sample data.*
 
 - **Better than Metricool for:** joining social with email, and for teams, since teammates are free on every plan.
 - **Weaker for:** network choice, private messages, ads and competitor tracking, which it doesn't offer.

@@ -71,8 +71,9 @@ Typeform Basic and a CSV file: 28
 Typeform Basic and Zapier: 48
 Typeform Growth Flow: 266
 Claritia Scale: 319
-note: Prices read on December 22, 2026. Zapier Professional starts at $19.99 for 750 tasks a month.
 :::
+
+Prices read on December 22, 2026. Zapier Professional starts at $19.99 for 750 tasks a month.
 
 Basic allows 100 responses a month, so 80 requests just fit. If you'd like Typeform's name off the form, Plus adds $28 to the first two rows.
 
@@ -143,8 +144,6 @@ It starts to add up when you're also paying for an email tool and a social sched
 The sync goes both ways. A new answer becomes a lead or contact in Salesforce, linked by email if that person is already there. When your rep updates the phone number, Claritia has it within about five minutes, so the next email goes to the right details.
 
 ![Three connections in Claritia marked as in sync, with one contact shown on both sides](/assets/blog/ui/ui-email-crm-sync.webp)
-
-*The same person in a CRM and in Claritia, using sample data.*
 
 You could also keep your typeform. From Growth, its answers can come into Claritia the moment they're sent, and on Scale they carry on to Salesforce. See the pages for [Typeform](/integrations/typeform) and [Salesforce](/integrations/salesforce) for how each side connects.
 

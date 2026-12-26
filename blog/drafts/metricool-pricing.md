@@ -61,8 +61,9 @@ unit: $
 15 brands on Advanced: 3.53
 25 brands on Advanced: 3.40
 50 brands on Advanced: 3.18
-note: Yearly billing, before X and other extras. Worked out from the pricing page on December 22, 2026.
 :::
+
+Yearly billing, before X and other extras. Worked out from the pricing page on December 22, 2026.
 
 Those are full plans, of course. If you have six brands on the ten-brand plan, each one is really costing you $6. It's still low, but it's a good reason to check which step you're on.
 
@@ -131,8 +132,6 @@ It's a weaker fit for one brand with several people, since you'd be buying room 
 For an agency that only does social, Metricool is the clear winner on price. The second row is where Claritia makes sense: one business, a few people, and a wish to stop juggling tools. That $39 also covers 10,000 emails a month, forms and [campaigns that tie them together](/platform/campaigns).
 
 ![A Claritia campaign with emails, posts and a sign-up form placed on five days](/assets/blog/ui/ui-campaigns-calendar.webp)
-
-*One campaign in Claritia, with posts, emails and a form on the same dates. The restaurant is sample data.*
 
 Do check your list of networks. In Claritia you can post to LinkedIn, Instagram, X and Facebook. For TikTok, YouTube, Pinterest, Threads, Bluesky or Google Business Profile, Metricool has you covered and we don't.
 

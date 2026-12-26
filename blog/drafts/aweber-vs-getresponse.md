@@ -76,8 +76,9 @@ series: AWeber Plus | GetResponse Marketer
 10,000 people: 135 | 114
 25,000 people: 250 | 215
 50,000 people: 400 | 359
-note: Read on aweber.com and getresponse.com on December 22, 2026.
 :::
+
+Read on aweber.com and getresponse.com on December 22, 2026.
 
 Here the lead switches between 5,000 and 10,000 people. Marketer also has cart reminders, sales funnels and web push messages, which AWeber's plans don't list. Plus has unlimited users and that priority phone line.
 
@@ -123,8 +124,6 @@ Tools of every age share one habit: they open with an empty page. You still have
 [Claritia](/platform/campaigns) begins with your goal. Tell it "Fill our March pasta class," and it plans the emails and posts, writes them, and makes a sign-up page to match. You read everything on one calendar and approve what you like.
 
 ![A sign-up page for a tasting night, made in Claritia from one line](/assets/blog/ui/ui-forms-landing-page.webp)
-
-*A page made from a single request, with a sample café brand.*
 
 You pay for emails and never for contacts or teammates. At four emails a month, that's $49 for the cooking school's 2,500 people and $79 for 10,000, billed monthly.
 

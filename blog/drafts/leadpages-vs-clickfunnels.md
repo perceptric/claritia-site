@@ -51,8 +51,9 @@ series: Leadpages + MailerLite | ClickFunnels Launch
 5,000 people: 98 | 97
 8,000 people: 118 | 97
 10,000 people: 138 | 97
-note: Leadpages Business at $49 plus MailerLite Comfort at each list size, against ClickFunnels Launch, which holds up to 10,000 contacts. All billed monthly, before tax. Read on December 22, 2026.
 :::
+
+Leadpages Business at $49 plus MailerLite Comfort at each list size, against ClickFunnels Launch, which holds up to 10,000 contacts. All billed monthly, before tax. Read on December 22, 2026.
 
 The lines cross at about 5,000 people. Below that, two small tools cost less than one big one. Above it, ClickFunnels has the lower bill until your list passes 10,000 and you move up to Scale at $197.
 
@@ -112,8 +113,6 @@ Many small teams reach this comparison with a simpler need. They have a website,
 [Claritia](/) is built for that. You type a line like "Get sign-ups for our free puppy checklist," and it writes the page with the form already in it, plus the emails that go out afterward. You put the page on your own site, and an owner approves the emails before they're switched on.
 
 ![A follow-up in Claritia that sends a report, waits two days, then sends a different email to people who didn't open it](/assets/blog/ui/ui-app-email.webp)
-
-*The follow-up starts when someone fills in the form. The report and the brand are sample data.*
 
 It also writes the posts that send people to the page, for LinkedIn, Instagram, X and Facebook. The price follows your emails: $49 a month covers 2,500 people at four emails a month, and 5,000 people come to $59. Everyone on your team can log in.
 

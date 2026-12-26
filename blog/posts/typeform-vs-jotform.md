@@ -47,7 +47,7 @@ Prices checked November 2026.
 
 ## What is Typeform?
 
-You've probably filled in a [Typeform](https://www.typeform.com/) without knowing its name. Each question fills your screen, and the next one slides in after you answer, a bit like someone asking you questions across a table.
+[Typeform](https://www.typeform.com/) is an online form builder that shows one question at a time. You've probably filled in one without knowing its name. Each question fills your screen, and the next one slides in after you answer, a bit like someone asking you questions across a table.
 
 It's a good fit if you want your form to feel like part of your brand. Marketing, product, HR and customer teams use it for lead forms, quizzes and feedback. Depending on your plan, you get:
 
@@ -60,7 +60,7 @@ It's a good fit if you want your form to feel like part of your brand. Marketing
 
 ## What is Jotform?
 
-[Jotform](https://www.jotform.com/) is for you if you've got all sorts of forms to run, such as orders, applications, waivers and donations. Businesses, schools, nonprofits and public agencies use its drag and drop builder, and you won't have to write any code.
+[Jotform](https://www.jotform.com/) is a drag and drop form builder for all sorts of forms, such as orders, applications, waivers and donations. Businesses, schools, nonprofits and public agencies use it, and you won't have to write any code.
 
 You'll rarely start from a blank page, because Jotform counts more than 20,000 templates. You'll also find:
 
@@ -104,15 +104,14 @@ To see what that means for you, imagine you run a small summer camp. (We've inve
 On Jotform, Bronze covers that with room to spare. On Typeform, you'd need Plus at $79 a month, or you could stay on Basic and buy extra responses.
 
 :::chart
-title: What you'd pay each month, by how many answers you need
+title: The smallest plan that covers you, paid monthly
 series: Typeform | Jotform
 100 answers: 39 | 0
 1,000 answers: 79 | 39
 10,000 answers: 129 | 129
-note: The smallest plan that covers you, paid monthly. Your camp's 400 sign-ups land in the middle row.
 :::
 
-If you need 10,000 answers a month, though, you'd pay the same for either, so you can choose on everything else.
+Your camp's 400 sign-ups land in the middle row. If you need 10,000 answers a month, though, you'd pay the same for either, so you can choose on everything else.
 
 ### What happens when you reach the limit
 
@@ -181,7 +180,6 @@ First camper | Ruby, 8
 Are you signing up a sibling too? | *Yes* / Only one this year
 Second camper | Theo, 6
 button: Save our spots
-note: The "Second camper" question only shows up because Marcus said yes (a sample).
 :::
 
 A parent with one child never sees the extra fields, and you didn't have to build two versions.
@@ -202,7 +200,6 @@ Jotform goes further with your documents. Jotform Sign sends NDAs and waivers fo
 
 :::photo bike-path
 note: check | Two campers, one form | Waiver signed, deposit paid
-When parents can sign and pay in one go, you've got less paper to chase in June. (The card is a sample.)
 :::
 
 There's one small catch on the free plan, and it's easy to miss.
@@ -232,7 +229,6 @@ Both connect to the usual apps, so you only need to check the one or two you can
 - **Jotform:** Google Sheets, Salesforce, HubSpot, Slack, Stripe, PayPal, Square and Zapier are among its featured integrations.
 
 :::figure connect
-Your answers are more use to you once they reach the tools you already open every morning.
 :::
 
 If you use HubSpot, there's one difference you'll care about. Typeform lets you map any question to a HubSpot property (a field on the contact), while Jotform can create contacts, deals and tickets from a submission.
@@ -281,10 +277,9 @@ For most people, volume and looks settle it. See if you can find yourself here:
 If you're torn between the two entry plans, these are the numbers to hold next to each other:
 
 :::stats
-title: What $39 a month gets you
+title: What $39 gets you, paid monthly
 100 | answers on Typeform Basic, with unlimited forms
 1,000 | answers on Jotform Bronze, across 25 forms
-note: Both prices are for paying monthly, checked November 2026.
 :::
 
 For your summer camp, we'd go with Jotform. You get a rush of sign-ups, you need waivers and deposits, and you run the forms alone. If you only wanted a good-looking inquiry form, Typeform would be the natural choice.
@@ -293,7 +288,7 @@ But what if those inquiries are the part you care about most, and what you need 
 
 ## Claritia as an alternative to Typeform and Jotform
 
-[Claritia](/) is ours, so you'll want to read this part with that in mind. It's worth a look when each answer is a person you'd like to write back to. Your forms, email, social posts and campaigns share one workspace, so a new answer can set off a series of follow-up emails.
+[Claritia](/) is an agentic marketing platform where your forms, email, social posts and campaigns share one workspace. It's ours, so you'll want to read this part with that in mind. It's worth a look when each answer is a person you'd like to write back to, because it can set off a series of follow-up emails.
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
@@ -305,7 +300,6 @@ subject: Your question about week two
 Hi Leila, thanks for asking about camp. Week two is still open for eight-year-olds.
 You can see the daily schedule and the packing list here. If you'd rather talk it over, a reply to this email comes straight to us.
 button: See a day at camp
-note: A sample of the first email a parent gets after asking you a question.
 :::
 
 Leads can go to your CRM from Growth, and you can see how it all works on the [Claritia Forms](/products/forms) page. If you're coming from Typeform or Jotform, you'll probably notice:
@@ -316,7 +310,6 @@ Leads can go to your CRM from Growth, and you can see how it all works on the [C
 - **Payments and signatures:** Stripe payments and e-signatures start on Growth.
 
 :::window form
-You describe your form in a sentence, then change whatever you like. This is Claritia with sample data.
 :::
 
 Growth costs you $49 a month ($39 billed yearly) and includes 2,000 submissions a month. You'll find the other plans on our [pricing](/pricing) page.

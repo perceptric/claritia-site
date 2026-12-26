@@ -49,8 +49,9 @@ series: Formstack | Jotform
 A choir with 3 forms and 60 answers a month: 83 | 0
 A property manager with 12 forms, 300 answers each: 83 | 99
 A race with 1 form and 4,000 answers a month: 250 | 99
-note: Assumes Formstack's per-form limit is monthly, which its page doesn't state. Prices read on December 22, 2026.
 :::
+
+Assumes Formstack's per-form limit is monthly, which its page doesn't state. Prices read on December 22, 2026.
 
 **The choir** has a joining form, a concert volunteer form and a feedback form. Jotform's free plan holds all three with room to spare.
 
@@ -125,8 +126,6 @@ Both of these tools are good at receiving information. A lead form has a second 
 [Claritia](/) is made for that half. A visitor asks for a quote, a reply you've approved goes out, and the lead lands in HubSpot or another CRM. If they don't answer, a second email can follow a few days later. The same plan covers your newsletter and your social posts.
 
 ![Building a sign-up form in Claritia by describing it in a sentence](/assets/blog/ui/ui-forms-build.webp)
-
-*Describe the form, then ask for changes in plain words. The coffee brand is sample data.*
 
 For $49 a month, or $39 on a yearly bill, Growth gives you unlimited forms, 2,000 answers a month, e-signatures and unlimited teammates, so three people editing doesn't change the price. The property manager from earlier, with 3,600 answers, would need Pro at $149, or $119 billed yearly.
 

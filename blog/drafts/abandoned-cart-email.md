@@ -257,8 +257,9 @@ series: Klaviyo Email | Omnisend Standard
 1,000 people: 30 | 20
 5,000 people: 100 | 81
 10,000 people: 150 | 132
-note: Full monthly prices from each tool's own page, read on December 22, 2026.
 :::
+
+Full monthly prices from each tool's own page, read on December 22, 2026.
 
 One thing to plan for with Klaviyo: it counts [anyone it can email](https://help.klaviyo.com/hc/en-us/articles/115000976672), and that includes a shopper who typed an address at checkout and never signed up. Stores with lots of abandoned carts can see their count climb, and our [Klaviyo pricing guide](/blog/klaviyo-pricing) explains how to keep it in check.
 
@@ -304,8 +305,6 @@ Here's the second one, from our friend with the walnut boards:
 > Sam
 
 ![A Claritia workflow set off by a first Shopify order, with emails and a two-day delay below it](/assets/blog/ui/ui-email-workflow.webp)
-
-*A Shopify order starts the thank-you and the emails that follow. The coffee brand is sample data.*
 
 You can also mix and match. Keep Shopify's free reminder for the checkout and use Claritia for what comes after it, along with your launch emails, posts and sign-up form. Make sure only one tool sends the cart emails, or shoppers will hear from you twice.
 

@@ -48,8 +48,9 @@ Mailchimp Standard: 68.50
 Claritia: 27.50
 MailerLite Comfort: 17.50
 Flodesk Email: 14.50
-note: The added monthly cost at 5,000 subscribers, where EmailOctopus Pro is $31.50. Everything is billed monthly. Claritia is priced at four emails a month to each person. Read on December 22, 2026.
 :::
+
+The added monthly cost at 5,000 subscribers, where EmailOctopus Pro is $31.50. Everything is billed monthly. Claritia is priced at four emails a month to each person. Read on December 22, 2026.
 
 If you have a different number of subscribers, here are the full prices at three sizes.
 
@@ -76,8 +77,6 @@ Imagine a community theater with 2,900 subscribers. The newsletter goes out on T
 In [Claritia](/), that person types "Get 30 volunteers for our summer play." The letter, the posts and the form are written together and put on a calendar. When it's over, you can see which piece brought people in, and that makes the next one easier to plan.
 
 ![A results panel in Claritia, with bars for the two emails and two posts that brought sign-ups](/assets/blog/ui/ui-campaigns-results.webp)
-
-*Sign-ups counted for each piece of a campaign. The menu launch and the numbers are sample data.*
 
 **Still simple?** It has more parts than EmailOctopus, so give yourself an afternoon. Most of the time you're asking for things in plain sentences and approving them.
 

@@ -195,11 +195,7 @@ You could type, "A sign-up for a monthly bike check, with a page, a welcome emai
 
 ![A sign-up form being built in Claritia from one sentence, with the finished form beside the chat](/assets/blog/ui/ui-forms-build.webp)
 
-*Describe the form, then ask for changes in the same chat. The tasting event is sample data.*
-
 ![A simple sign-up page made in Claritia, with a photo, a headline and an email box](/assets/blog/ui/ui-forms-landing-page.webp)
-
-*A page with one job. The coffee brand is sample data.*
 
 You can put a form in a page, show it as a popup or turn it into a QR code for your own version of Kofi's tag. Throwaway email addresses are blocked, which helps keep the list real. There are also [1,000 form templates](/templates) if you'd like to begin from something finished.
 

@@ -39,8 +39,9 @@ series: Moosend Pro | Mailchimp Standard
 10,000 contacts: 88 | 135
 25,000 contacts: 160 | 310
 50,000 contacts: 315 | 450
-note: Month-to-month prices without any sale. Moosend takes 15% off if you pay every six months and 20% off for a year.
 :::
+
+Month-to-month prices without any sale. Moosend takes 15% off if you pay every six months and 20% off for a year.
 
 Take an online tea shop with 8,000 customers. It pays Mailchimp $135 a month, and Moosend would be $64. That's $852 back over a year, or roughly the cost of a good set of product photos.
 
@@ -112,8 +113,6 @@ Plenty of people look for a cheaper email tool because they're paying for four t
 [Claritia](/) can stand in for the first three. You ask for "a summer iced-tea launch to past customers," and it drafts the emails, posts and form together. It can also try two versions of an email on part of your list and send the better one to everyone else.
 
 ![An A/B test in Claritia where version B won and went to the rest of the list](/assets/blog/ui/ui-email-ab-test.webp)
-
-*Two versions of an April update, tried on 20% of the list first. The brand and results are sample data.*
 
 It costs more than Moosend for email alone. For 8,000 customers it's $79 at four emails a month, against $64. The question is what happens to the rest of your bills. Before you decide, add them up, and see [what email marketing usually costs](/blog/email-marketing-cost) for a business your size.
 

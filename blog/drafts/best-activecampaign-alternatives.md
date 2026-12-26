@@ -89,8 +89,6 @@ You'd love it if the building is what wears you out. You'd get annoyed if you en
 
 ![A four-email follow-up in Claritia that splits on whether the first email was opened](/assets/blog/ui/ui-app-email.webp)
 
-*A report follow-up built from one request, with a branch and two waits. The brand and names are sample data.*
-
 ### Pros
 
 - **No canvas to learn first:** The front desk can check a draft without needing a paid seat.

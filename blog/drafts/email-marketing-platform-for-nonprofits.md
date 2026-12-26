@@ -56,8 +56,9 @@ MailerLite Power: 48.30
 Claritia Growth: 59
 Campaign Monitor Lite: 63.75
 Mailchimp Premium: 297.50
-note: The cheapest plan from each company with room for ten people. Worked out from monthly prices read on December 22, 2026.
 :::
+
+The cheapest plan from each company with room for ten people. Worked out from monthly prices read on December 22, 2026.
 
 The other three don't fit neatly. Moosend Pro stops at five team members. HubSpot Professional has three seats, with more from $45 each. GetResponse's pricing page doesn't give a number, so ask before you promise anyone access.
 
@@ -110,8 +111,6 @@ Repair night at the tool library needs a sign-up form, a reminder, a few posts a
 [Claritia](/solutions/nonprofits) puts it in one place. The coordinator types "Repair night is June 17, we need 12 fixers," and gets a plan with the form, emails and posts already drafted. Each helper takes a piece. They can all see what's done, and the coordinator gives the final yes.
 
 ![A shared task list in Claritia, with drafts by Claritia and jobs for three teammates](/assets/blog/ui/ui-campaigns-team.webp)
-
-*Who's doing what, and what still needs a yes. The restaurant campaign shown is sample data.*
 
 You can also take gifts through a form, using your own Stripe, PayPal or Square account. The thank-you can go out as soon as the form is filled in.
 

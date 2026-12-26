@@ -80,8 +80,6 @@ When someone fills your form but doesn't book, Starter follows up the next day u
 
 ![Claritia submissions list showing each lead, who they booked with and the next step](/assets/blog/ui/ui-forms-submissions.webp)
 
-*Claritia lists each lead with who they booked and the next step, such as Booked or Guide sent.*
-
 ### Pros
 
 - **Follow-up starts at the form:** Leads who fill a form but never book still get a nudge.

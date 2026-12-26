@@ -313,8 +313,6 @@ The first thing to decide is whether you need a CRM, a newsletter tool or someth
 
 ![A Claritia workflow where one form answer leads to two different follow-ups](/assets/blog/ui/ui-forms-follow-up.webp)
 
-*One form splits into two follow-ups. This is a quote form with sample data.*
-
 You can also save a group such as "buyers who asked about Larkfield," then write one line about a new listing to get an email for that group and posts for Instagram and Facebook. It all waits for your approval.
 
 What to know about the price and the limits:

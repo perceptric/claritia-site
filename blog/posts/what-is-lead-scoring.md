@@ -117,7 +117,6 @@ You'll learn more if you keep them apart, because the same total can hide two ve
 - **Poor fit, lots of interest:** They might be a student.
 
 :::figure nurture
-Two people can land on the same total and still need different things from you. One gets a few useful emails, and the other doesn't need chasing.
 :::
 
 ### 4. Negative scoring
@@ -175,14 +174,13 @@ Here's a starting model for a small B2B team, like your warehouse software compa
 If you look only at the interest rules, a demo request is much louder than everything else:
 
 :::chart
-title: What each sign of interest is worth in this model
+title: What each sign of interest is worth in this sample
 unit: &nbsp;points
 pick: Asked for a demo or a quote
 Asked for a demo or a quote: 30
 Visited the pricing page: 10
 Came to a webinar: 10
 Opened 3 or more emails in 30 days: 5
-note: The points come from the sample model above. Yours will differ.
 :::
 
 Then you'll need three thresholds:
@@ -202,7 +200,6 @@ Director in the job title | +15
 In a country you sell to | +10
 Asked for a demo | +30
 verdict: Hot. Call today
-note: Jane's sample score, using the model above.
 :::
 
 Tom signs up with a personal email, visits your pricing page and opens a few emails. He scores -10 + 10 + 5 = 5, so he stays on your newsletter until he does more.
@@ -240,7 +237,6 @@ subject: Next week's shifts, planned before Friday lunch
 Hi Tom, you were reading about shift planning, so here's something you might like.
 It's a one-page checklist for planning a week of warehouse shifts. You can use it with any tool, even a whiteboard.
 button: Get the checklist
-note: A sample nurture email. You help first, and every email Tom opens counts toward the score.
 :::
 
 It doesn't push for a call, because someone who's only half interested in you usually needs a reason to come back first.
@@ -272,7 +268,6 @@ Your role | *Operations* / Site manager / HR / Student
 People at your company | 1 to 19 / *20 to 200* / More than 200
 What brings you here? | *I'd like a demo* / Just looking
 button: Ask for a demo
-note: A sample demo form. Every tap here matches a rule in your model.
 :::
 
 It's kinder to your visitor too, because tapping is quicker than typing.
@@ -287,7 +282,6 @@ Your reps will trust the leads they get when they've helped decide what "hot" me
 
 :::photo interview-notes
 note: users | Would you have called this one? | Lead 4 of 10
-Half an hour with ten real leads can settle an argument your spreadsheet can't.
 :::
 
 ### 5. Review the points every quarter
@@ -325,7 +319,6 @@ Came to a webinar | +10
 Opened 3 or more emails | +5
 Student | -30
 verdict: Stays off your call list
-note: A sample score. Without the last rule, this would be 25 and climbing.
 :::
 
 One negative rule did all the work there.
@@ -344,7 +337,7 @@ You may already own a tool that does this, because lead scoring is built into ma
 
 ### 1. Claritia
 
-This one's ours, so we'll be upfront: [Claritia](/) has no built-in lead scoring, and it doesn't replace the tools below. It suits you if you need better answers going into your score, because it collects them and passes them to the CRM where your scoring happens.
+[Claritia](/) is an agentic marketing platform for your forms, email, social posts and campaigns. It's ours, so we'll be upfront: it has no built-in lead scoring, and it doesn't replace the tools below. It suits you if you need better answers to score, because it collects them and passes them to your CRM.
 
 Here's what it can add before the score:
 
@@ -354,14 +347,13 @@ Here's what it can add before the score:
 - **CRM connections, from Growth:** You can send leads to HubSpot (two-way) and other CRMs. Salesforce (two-way) is on Scale.
 
 :::window tools
-Once you've connected your CRM on a paid plan, each answer turns up where your score is worked out. This is Claritia with sample data.
 :::
 
 Where it falls short: the calculations only see what someone enters in your form. If you want points that change with emails and page visits, you'll need a CRM that scores.
 
 ### 2. HubSpot
 
-If you'd like the score, the contacts and the emails in one place, [HubSpot](https://www.hubspot.com/) is a natural fit for you. It's built around a shared CRM that your marketing, sales and customer service people all use, with separate products, called hubs, for:
+[HubSpot](https://www.hubspot.com/) is a customer platform built around one CRM that your marketing, sales and customer service people all use. It's a natural fit if you'd like the score, the contacts and the emails in one place. Its products are called hubs, and there's one each for:
 
 - Marketing, sales and service
 - Content and data management
@@ -377,7 +369,7 @@ Our guide to [HubSpot lead scoring](/blog/hubspot-lead-scoring) walks you throug
 
 ### 3. Salesforce Sales Cloud
 
-[Salesforce Sales Cloud](https://www.salesforce.com/sales/) suits you if your sales team already tracks every account and deal there, and you have enough past leads for a prediction to mean something.
+[Salesforce Sales Cloud](https://www.salesforce.com/sales/) is a CRM for sales teams, made by Salesforce. It suits you if your team already tracks every account and deal there, and you have enough past leads for a prediction to mean something.
 
 You get a lot from the CRM itself:
 

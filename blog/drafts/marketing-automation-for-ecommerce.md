@@ -138,8 +138,6 @@ If you check only at the start of the wait, you'll miss everyone who bought in b
 
 ![A Claritia workflow that begins with a new Shopify customer and sends three emails](/assets/blog/ui/ui-email-workflow.webp)
 
-*The first-order flow and two follow-ups, set out in Claritia. Northwind Coffee is a sample brand.*
-
 ### When to send a reorder email
 
 Send it about a week before most people run out, which you can work out from your past orders. You don't need a data team for this one:

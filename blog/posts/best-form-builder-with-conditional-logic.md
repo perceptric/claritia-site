@@ -59,7 +59,6 @@ How big is Biscuit? | Small / Medium / *Large*
 Does Biscuit like other dogs? | *Loves them* / Some of them / Prefers people
 Any medicine? | No / *Yes, one tablet with breakfast*
 button: Next, your dates
-note: The form as Theo sees it (a sample). Ines and her cat would skip everything about dogs.
 :::
 
 If you'd like to build something like that, these are the features you're looking for:
@@ -129,7 +128,6 @@ Shots are up to date | +40
 Likes other dogs | +20
 Needs medicine twice a day | -10
 verdict: Good fit
-note: A sample score with made-up points. You decide what counts, and the form adds it up.
 :::
 
 You could then send anyone above, say, 60 points to the booking page, and everyone else to a "let's talk first" ending.
@@ -168,7 +166,6 @@ Then there's your busiest month to think of. You'd plan for summer and the holid
 
 :::photo pug-in-tie
 note: cal | Biscuit's booked in | 5 nights in July
-July is when everyone goes away at once, and when a small monthly limit catches up with you.
 :::
 
 ## The 8 best form builders with conditional logic in 2026
@@ -186,7 +183,7 @@ Here's how the eight compare on price and on the logic you can use before paying
 | [Zoho Forms](https://www.zoho.com/forms/) | Teams already on Zoho | Yes, 3 forms and 500 submissions | See their pricing page | See their pricing page |
 | [Gravity Forms](https://www.gravityforms.com/) | WordPress sites | No free version | $59 a year | Core feature on every license |
 
-If you plan to run your form on a free plan for a while, the monthly limit is the part you'll feel first:
+If you plan to run your form on a free plan for a while, the monthly limit is the part you'll feel first. Tally is unlimited within fair use, and here's how the others compare:
 
 :::chart
 title: Free answers a month on plans that include logic
@@ -195,12 +192,11 @@ Typeform: 10
 Paperform: 30
 Jotform: 100
 Fillout: 1,000
-note: Tally has no number to draw, because its free plan is unlimited within fair use.
 :::
 
 ## 1. Claritia
 
-Think of the last form you filled in that sent everyone the same "Thanks for getting in touch". [Claritia](/) is for you if you'd like the answers to decide which email goes out next. It covers email, social posts and campaigns as well as forms, so your form and your follow-up live in one place.
+[Claritia](/) is an agentic marketing platform for email, social posts, forms and campaigns. It's ours, and it's for you if you'd like someone's answers to decide which email goes out next. That beats the same "Thanks for getting in touch" for everyone.
 
 One sentence is enough to get your form going, or you can start from one of 1,000 templates. Claritia drafts the follow-up emails in your brand's voice too, and nothing is sent until you approve it.
 
@@ -211,7 +207,6 @@ The same answers then do two jobs. For your pet boarding business, that could lo
 - **After a repeat booking request:** The owner gets a shorter email that confirms the dates they asked for.
 
 :::figure nurture
-One form at the start, and two different emails at the end of it. You set the split once.
 :::
 
 So Theo, who's never been to your place, would open his inbox to something like this:
@@ -222,13 +217,11 @@ subject: Would you and Biscuit like to look around first?
 Hi Theo, thanks for asking about 5 nights in July. We'd love to meet Biscuit.
 Since it's your first stay with us, you're welcome to come by any weekday after 3 and see the kennels.
 button: See photos of the kennels
-note: A sample email for first-time owners. A regular would get a shorter one about their dates.
 :::
 
 You read it through once and change what you like. Then you give it your yes:
 
 :::window confirm
-You see what goes out, to whom and when, and nothing moves until you say so. This is Claritia with sample data.
 :::
 
 If the wording bothers you a week later, you can go back and change it.
@@ -270,7 +263,7 @@ If you run short of emails on a paid plan, extra packs start at $10 a month for 
 
 ## 2. Typeform
 
-You've probably filled in a [Typeform](https://www.typeform.com/) and noticed how pretty it was. It's a good choice when the look of your form matters to you as much as the rules behind it.
+[Typeform](https://www.typeform.com/) is a form builder known for good-looking forms, and you've probably filled in one already. It's a good choice when the look of your form matters to you as much as the rules behind it.
 
 It shows one question at a time, and that makes branching feel natural. If you skip four questions, you never notice, because the next one you see is the one that fits.
 
@@ -281,7 +274,6 @@ title: How many answers you get a month
 10 | on the free plan
 100 | on Basic
 1,000 | on Plus
-note: The rules are there on all three. When you pay more, more people can answer.
 :::
 
 You can use it for surveys and quizzes as well as forms, whether you're in marketing, product, HR or customer care. It can also:
@@ -322,11 +314,11 @@ Each paid plan has its own response limit, so it helps to count last month's for
 
 ## 3. Fillout
 
-If you want to build a complicated form and run it for free for a while, [Fillout](https://www.fillout.com/) gives you plenty of room to do it.
+[Fillout](https://www.fillout.com/) is an online form builder for branded forms, surveys and quizzes. It suits you if you want to build a complicated form and run it for free for a while.
 
 You get conditional logic on every plan. The free one also covers 1,000 responses a month with unlimited forms and seats, so you and your colleagues can build and test rules before anyone reaches for a card.
 
-You can describe your form to its AI or use drag and drop, then add logic, file uploads, payments and signatures. It's made for branded forms, surveys and quizzes, with native integrations for many of the tools you may already have.
+You can describe your form to its AI or use drag and drop, then add logic, file uploads, payments and signatures. You also get native integrations for many of the tools you may already have.
 
 Once your form has many paths, you'll find a few extras handy:
 
@@ -365,7 +357,7 @@ If different endings are part of your plan, you'll need a paid plan from the sta
 
 ## 4. Jotform
 
-Some forms just are long. If yours is an application or an intake form with a lot of branches, [Jotform](https://www.jotform.com/) is a good fit for you.
+[Jotform](https://www.jotform.com/) is a drag and drop form builder that handles long, detailed forms well. If yours is an application or an intake form with a lot of branches, it's a good fit for you.
 
 It's one of the oldest form builders, and its rules cover a lot of ground. They can show fields, skip pages, change emails and send your visitors to different thank-you pages. Jotform says conditional logic is on every plan, the free one included.
 
@@ -407,7 +399,7 @@ Businesses, schools, nonprofits and public agencies use it to collect data, paym
 
 ## 5. Tally
 
-If you're a solo founder or a small team, [Tally](https://tally.so/) might make you wonder where the bill went. You get logic and math without paying anything.
+[Tally](https://tally.so/) is a form builder that gives you logic and math without charging for them. If you're a solo founder or a small team, it might make you wonder where the bill went.
 
 Its free plan includes conditional logic, calculations, and unlimited forms and submissions within its fair use rules. For your pet boarding business, that covers the dog page, the nightly total and a busy July.
 
@@ -425,7 +417,6 @@ Your form: Who's coming to stay with you?
 Ines: Miso
 Your form: Lovely. How many nights will Miso be here?
 Ines: Four
-note: A sample of answer piping. Your form remembers the name, so it never has to say "your pet".
 :::
 
 You can embed your forms or show them as popups, and your submissions can go to Notion, Slack, Airtable or Google Sheets. If privacy matters to you, Tally is hosted in Europe and works without cookie tracking.
@@ -459,7 +450,7 @@ Yearly billing gives you two months off.
 
 ## 6. Paperform
 
-Some questions need a bit of explaining before you can answer them. [Paperform](https://paperform.co/) works well for those, and for quotes and bookings in general.
+[Paperform](https://paperform.co/) is a form builder that mixes your questions with text and pictures. It works well for questions that need a bit of explaining first, and for quotes and bookings in general.
 
 Your Paperform form looks like a web page, with text and images between the questions. At your boarding business, you could show photos of the kennels first, then ask about dates and the pet further down the same page.
 
@@ -506,7 +497,7 @@ The jump from free to Pro is a big one, so you'll want to be sure you'd use the 
 
 ## 7. Zoho Forms
 
-If your team already works in Zoho CRM or other Zoho apps, [Zoho Forms](https://www.zoho.com/forms/) will feel like the natural choice. If you don't, it's harder to make the case for it.
+[Zoho Forms](https://www.zoho.com/forms/) is Zoho's form builder, and it's made to work with the company's other apps. If your team already uses Zoho CRM, it will feel like the natural choice. If you don't, it's harder to make the case for it.
 
 Its rules are detailed. The pricing page lists field rules, form rules, page rules and set value actions, each with an advanced version. What it doesn't make clear is which of those you get on which plan, so you'll want to ask before you commit.
 
@@ -544,7 +535,7 @@ It's built for you if your answers move through review and approval steps. You c
 
 ## 8. Gravity Forms
 
-Would you rather keep every entry on your own server? On a WordPress site, [Gravity Forms](https://www.gravityforms.com/) is the plugin that lets you.
+[Gravity Forms](https://www.gravityforms.com/) is a paid form plugin for WordPress. It's the one for you if you'd rather keep every entry on your own server.
 
 Logic is a core feature here, on every license. It works on the fields and also on the emails sent after a fill, so at your boarding business you could send dog requests to one person and cat requests to another. An add-on handles rules that mix AND with OR.
 

@@ -133,8 +133,6 @@ One small caution about the first row. Metricool's free plan goes back 30 days, 
 
 ![ChatGPT building a sign-up form through Claritia, with the finished form shown under the reply](/assets/blog/ui/ui-mcp-chatgpt.webp)
 
-*A form made from one sentence in ChatGPT. The tasting night is sample data.*
-
 ## How to use ChatGPT for email marketing
 
 Email deserves extra care, because you can't take it back.

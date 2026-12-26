@@ -29,7 +29,7 @@ import products as px  # noqa: E402
 
 esc, I, frame = px.esc, px.I, px.frame
 SITE = shell.SITE
-BLOG_V = 8
+BLOG_V = 9
 POSTS = ROOT / "blog" / "posts"
 
 
@@ -118,8 +118,9 @@ def chart(block: list) -> str:
                      if n is not None else f'<span class="bl-bar bl-bar--none">{who}<b>No plan at this size</b></span>')
         out.append(f'<div class="bl-chart__row" role="listitem"><span class="bl-chart__l">{inline(label)}</span><span class="bl-chart__b">{bars}</span></div>')
     key = ('<div class="bl-chart__key">' + "".join(f'<span><i class="{tones[i]}"></i>{esc(n)}</span>' for i, n in enumerate(names)) + "</div>") if names else ""
-    note = f"<figcaption>{inline(meta['note'])}</figcaption>" if meta.get("note") else ""
-    return f'<figure class="bl-chart"><p class="bl-chart__t">{inline(meta["title"])}</p>{key}<div role="list">{"".join(out)}</div>{note}</figure>'
+    if meta.get("note"):
+        raise SystemExit(f"charts have no captions, so put this in the title or the text: {meta['note'][:80]}")
+    return f'<figure class="bl-chart"><p class="bl-chart__t">{inline(meta["title"])}</p>{key}<div role="list">{"".join(out)}</div></figure>'
 
 
 def md(text: str, sub: str = FORMS_SUB, seed: int = 0):

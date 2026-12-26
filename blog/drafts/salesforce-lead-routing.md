@@ -26,9 +26,7 @@ In this post, you'll set up lead routing in Salesforce step by step, add a simpl
 
 Lead routing in Salesforce means giving each new lead record an owner based on rules. The owner can be a user, such as a sales rep, or a queue that a team works from. Salesforce's main tool for this is the lead assignment rule, set up in Setup. For the basics of routing in general, read [what lead routing is](/blog/what-is-lead-routing).
 
-![Salesforce All Leads list view with name, title, company, email, phone, source and an Owner Alias column showing reps and a queue](/assets/blog/vendor/salesforce-lead-routing-01.webp)
-
-*In the leads list, the Owner Alias column shows who owns each lead, a rep or a queue such as GeneralQueue. Image: [Salesforce Trailhead](https://trailhead.salesforce.com/content/learn/modules/leads_opportunities_lightning_experience/create-and-convert-leads-lightning).*
+[![Salesforce All Leads list view with name, title, company, email, phone, source and an Owner Alias column showing reps and a queue](/assets/blog/vendor/salesforce-lead-routing-01.webp)](https://trailhead.salesforce.com/content/learn/modules/leads_opportunities_lightning_experience/create-and-convert-leads-lightning)
 
 ## What you need for lead routing in Salesforce
 
@@ -57,9 +55,7 @@ In Setup, open Lead Settings and pick a default lead owner. When an assignment r
 
 If a team should share leads, create a queue for it in Setup under Queues. Pick Lead as the object and add the team members. A queue keeps leads in one list until someone takes them. That's handy, but it's also where leads wait, so the team needs a habit of picking them up.
 
-![Salesforce Queue Members section with a list of available users and an Add button to move them into the queue](/assets/blog/vendor/salesforce-lead-routing-02.webp)
-
-*The Queue Members section of a new queue, where you move users from Available Members into the queue. Image: [Salesforce Trailhead](https://trailhead.salesforce.com/content/learn/projects/customize-an-org-to-support-a-new-business-unit/automate-your-business-process).*
+[![Salesforce Queue Members section with a list of available users and an Add button to move them into the queue](/assets/blog/vendor/salesforce-lead-routing-02.webp)](https://trailhead.salesforce.com/content/learn/projects/customize-an-org-to-support-a-new-business-unit/automate-your-business-process)
 
 ## Step 4: Create a lead assignment rule in Salesforce
 
@@ -96,9 +92,7 @@ An active rule doesn't run on every lead by default. Check each way leads come i
 
 Create one test lead for each rule entry, plus one that should hit the catch-all. Check the owner on each, and check that the alert email arrived. Then watch new leads for a week and fix the order of any entries that clash.
 
-![Salesforce New Lead form with Lead Owner, name, company, title, lead source, industry, email and lead status fields](/assets/blog/vendor/salesforce-lead-routing-03.webp)
-
-*The New Lead form in Salesforce, where you fill in the fields your rules check, such as Industry or Lead Source, for each test lead. Image: [Salesforce Trailhead](https://trailhead.salesforce.com/content/learn/modules/prospect-tracking-with-salesforce-leads-quick-look/track-prospects-with-salesforce-leads).*
+[![Salesforce New Lead form with Lead Owner, name, company, title, lead source, industry, email and lead status fields](/assets/blog/vendor/salesforce-lead-routing-03.webp)](https://trailhead.salesforce.com/content/learn/modules/prospect-tracking-with-salesforce-leads-quick-look/track-prospects-with-salesforce-leads)
 
 ## Common problems with lead routing in Salesforce
 
@@ -123,13 +117,9 @@ Each form lead goes to Salesforce as a lead or a contact, matched by email so it
 
 ![Claritia routing rules checked in order, from enterprise demo to a country rule to the sales round robin](/assets/blog/ui/ui-routing-routing.webp)
 
-*Claritia's routing rules run top to bottom like an assignment rule, with a round robin for everyone else.*
-
 A lead Salesforce already knows books with its owner first, new leads go to the team's round robin, and each fill shows as a completed task on the record.
 
 ![Claritia's routing log for one lead, showing the rule that matched and the rep it picked](/assets/blog/ui/ui-routing-why-lena-got-this-lead.webp)
-
-*Claritia keeps a log for every lead, so you can see which rule matched and why that rep got it.*
 
 The [Salesforce integration](/integrations/salesforce) is on Business, at $79 a seat a month ($63 billed yearly). Claritia is a newer tool with a smaller app marketplace than the Salesforce-native tools, and its Zapier and Make apps aren't listed yet.
 

@@ -48,8 +48,9 @@ series: Zoho Social | Buffer | Claritia
 3 accounts: 15 | 18 | 49
 5 accounts: 15 | 30 | 49
 10 accounts: 15 | 60 | 149
-note: One person, one brand, billed monthly. Zoho is Standard, Buffer is Essentials, and Claritia moves from Growth to Pro above five accounts.
 :::
+
+One person, one brand, billed monthly. Zoho is Standard, Buffer is Essentials, and Claritia moves from Growth to Pro above five accounts.
 
 ## What cheap social media management tools leave out
 
@@ -74,8 +75,6 @@ We set a limit of $50 a month for one person with five accounts, then read the p
 Tess has an email list and a booking form as well as her posts. On [Claritia](/), those come together. She can write "I'm in Millbrook on Friday, 20 slots," and get four posts, a form to claim a slot and an email to customers nearby.
 
 ![A week-long campaign in Claritia, with a form, emails and posts from Monday to Friday](/assets/blog/ui/ui-campaigns-calendar.webp)
-
-*The form, the emails and the posts share one plan. The company is sample data.*
 
 **What $49 covers:** five social accounts, 10,000 emails, 2,000 form answers and any number of teammates. It's $39 a month if you pay yearly.
 

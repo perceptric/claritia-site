@@ -58,8 +58,9 @@ unit: $
 13 accounts on Beyond: 19.15
 25 accounts on Beyond: 9.96
 60 accounts on Beyond: 4.15
-note: Yearly rate divided by the number of accounts. Prices read on December 22, 2026.
 :::
+
+Yearly rate divided by the number of accounts. Prices read on December 22, 2026.
 
 Loomly is at its best when you're close to twelve accounts or close to sixty. Just past twelve, each account costs more than four times what it did a moment before.
 
@@ -118,8 +119,6 @@ With three people and anywhere from six to twelve accounts, Loomly is far cheape
 Email can change the sum. Our Pro plan includes 50,000 emails a month, so that bookshop could write to 10,000 readers every week. Paying monthly, Loomly Starter plus [Mailchimp Standard](https://mailchimp.com/pricing/marketing/) at that list size would be $65 plus $135, or $200. Claritia Pro is $149. A cheaper email tool would narrow the gap, so do price your own.
 
 ![Claritia's task list for a campaign, with drafts done by AI and checks assigned to people](/assets/blog/ui/ui-campaigns-team.webp)
-
-*A shared task list in Claritia. The names and the campaign are sample data.*
 
 One more thing to know before you try it. Claritia works with LinkedIn, Instagram, X and Facebook. Loomly reaches more places, including TikTok, Pinterest and YouTube, so let your audience decide this one. The [social page](/platform/social) shows how posting and replies work.
 

@@ -224,8 +224,6 @@ Claritia is $49 a month after a 30-day trial, so it makes sense when you want mo
 
 ![A sign-up page made in Claritia from one sentence, with a photo, a short pitch and an email box](/assets/blog/ui/ui-forms-landing-page.webp)
 
-*You describe the page and Claritia writes it. This tasting night is sample data; yours would offer the guide.*
-
 It has no course area for lessons and no calendar for bookings, so keep the tools you use for those. For questions to ask before a first call, borrow from our [discovery call form](/templates/coaching-discovery-call).
 
 ## FAQs about email marketing for coaches

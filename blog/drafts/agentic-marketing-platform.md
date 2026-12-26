@@ -56,8 +56,9 @@ Claritia (four emails each): 79
 Mailchimp Standard: 135
 Klaviyo Email: 150
 ActiveCampaign Plus (billed yearly): 189
-note: Billed monthly unless marked. The plans include different features and sending limits. Prices read on December 22, 2026.
 :::
+
+Billed monthly unless marked. The plans include different features and sending limits. Prices read on December 22, 2026.
 
 A lower bar isn't automatically the better deal. Klaviyo's $150 includes ten emails for each person, for example. If you email twice a week, compare the totals again with your real numbers.
 
@@ -68,8 +69,6 @@ A lower bar isn't automatically the better deal. Klaviyo's $150 includes ten ema
 You can ask for an audience in plain words, too, and see how many people match before you write to them.
 
 ![A group of customers in Claritia made from the request "bought twice, but nothing in the last 90 days"](/assets/blog/ui/ui-email-segment.webp)
-
-*An audience built from a sentence. The customers shown are sample data.*
 
 Teammates and contacts are unlimited, and only an owner can approve a send. It isn't a CRM, though. There are no deal stages, lead scores or call records, so a sales team should connect one or choose the next option down.
 

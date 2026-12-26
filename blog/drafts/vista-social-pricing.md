@@ -54,8 +54,9 @@ series: Without X | With X
 1 person, 4 profiles (1 on X): 80 | 109
 3 people, 8 profiles (2 on X): 160 | 218
 3 people, 25 profiles (6 on X): 160 | 334
-note: Plans at the yearly rate, plus $29 a month for each X profile. Read on December 22, 2026.
 :::
+
+Plans at the yearly rate, plus $29 a month for each X profile. Read on December 22, 2026.
 
 In the last example, more than half of the money goes to six X profiles. That's $2,088 over a year. If X brings your clients real conversations, it may be worth every dollar. If it's there out of habit, this is the first place to look for savings.
 
@@ -138,8 +139,6 @@ For the first two teams Claritia costs less either way. For the agency it depend
 What you get is different as well. Claritia adds email, forms and campaigns, and it writes a post for each network from one idea. It doesn't handle reviews or listening. And the four networks really are the whole list: LinkedIn, Instagram, X and Facebook. The climbing gym above would need another way to post its TikTok videos.
 
 ![Claritia's inbox, where comments from four networks wait for an answer](/assets/blog/ui/ui-social-inbox.webp)
-
-*Comments from each network in one Claritia inbox. People and messages are sample data.*
 
 You can read more about [posting and replies in Claritia](/platform/social) if your networks match.
 

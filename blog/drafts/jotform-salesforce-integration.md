@@ -133,8 +133,6 @@ You may want more if you also email those leads. Picture a roofing lead who asks
 
 ![Contact details matching between a CRM and Claritia, with Salesforce listed as synced both ways](/assets/blog/ui/ui-email-crm-sync.webp)
 
-*A job title changed in one place shows up in the other. Everything here is sample data.*
-
 The catch is the price. Salesforce sync is on Scale, at $399 a month or $319 billed yearly, and Claritia doesn't list Jotform among the tools it takes answers from, so you'd rebuild the form. That makes sense when Claritia also replaces your email and social tools.
 
 If you only need form answers in Salesforce, Silver at $39 is far better value. The [Salesforce integration page](/integrations/salesforce) has the full list of what syncs.

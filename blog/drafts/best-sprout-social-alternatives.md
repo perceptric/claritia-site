@@ -68,8 +68,9 @@ Claritia Pro: 119
 Buffer Team: 80
 Metricool Advanced: 53
 Zoho Social Premium: 40
-note: X costs extra with Agorapulse (price on request), Vista Social ($29 a month) and Metricool ($10 a month). Zoho's price is for one brand. Claritia doesn't post to TikTok or YouTube. Read on December 22, 2026.
 :::
+
+X costs extra with Agorapulse (price on request), Vista Social ($29 a month) and Metricool ($10 a month). Zoho's price is for one brand. Claritia doesn't post to TikTok or YouTube. Read on December 22, 2026.
 
 Over a full year, that's $10,764 for [Sprout Social](https://sproutsocial.com/pricing/) and $1,910 for Vista Social.
 
@@ -96,8 +97,6 @@ Claritia is our own product. It's listed first, and the opening line of its sect
 Scroll past this one if you came for an inbox full of private messages, or for listening. [Claritia](/platform/social) does a different job: it plans the posts, the emails and the sign-up form for a campaign together, then shows which of them brought people in.
 
 ![Reach, engagement and sign-ups from social in Claritia](/assets/blog/ui/ui-social-analytics.webp)
-
-*Sign-ups are counted post by post. The numbers and the brand are sample data.*
 
 For our museum, that could mean a lecture series with one form, four posts and two emails, all waiting for a yes from whoever's in charge.
 

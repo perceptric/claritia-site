@@ -52,8 +52,9 @@ Mailchimp Standard: 720
 Klaviyo Email: 720
 Claritia Growth: 588
 MailerLite Comfort: 356
-note: HubSpot is $890 a month plus $3,000 onboarding for 2,000 marketing contacts. ActiveCampaign and MailerLite are billed yearly, the rest monthly, for 2,500 contacts. Claritia is 10,000 emails a month. Read on December 22, 2026.
 :::
+
+HubSpot is $890 a month plus $3,000 onboarding for 2,000 marketing contacts. ActiveCampaign and MailerLite are billed yearly, the rest monthly, for 2,500 contacts. Claritia is 10,000 emails a month. Read on December 22, 2026.
 
 These tools don't all do the same things, so treat the chart as a sense of scale. The reviews below explain what you'd get for each price.
 
@@ -96,8 +97,6 @@ You can't replace HubSpot's CRM with [Claritia](/), so let's get that out of the
 Our sauna builders could type "Fill our March open day." Claritia plans the pieces, writes the emails and posts, builds the sign-up form and lines them all up on a calendar. They approve each piece before it goes out.
 
 ![A launch in Claritia with emails, posts and a form across one week](/assets/blog/ui/ui-campaigns-calendar.webp)
-
-*One campaign, planned on one calendar. The brand is sample data.*
 
 It suits you if you're one of a few people doing all the marketing, and campaigns stall because the pieces live in different tools. If you'd rather build every branch of an automation by hand, ActiveCampaign gives you more to play with.
 

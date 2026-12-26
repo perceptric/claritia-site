@@ -33,8 +33,9 @@ series: Loomly | Buffer Team | Planable Pro
 3 people: 65 | 120 | 59
 4 people: 332 | 120 | 59
 8 people: 332 | 120 | 59
-note: Billed monthly. Loomly is Starter for 3 people and Beyond after that. Planable Pro covers one brand, 10 pages and 150 posts a month. Read on December 22, 2026.
 :::
+
+Billed monthly. Loomly is Starter for 3 people and Beyond after that. Planable Pro covers one brand, 10 pages and 150 posts a month. Read on December 22, 2026.
 
 If you're on Loomly's yearly plan, look up your renewal date before anything else. Loomly says yearly plans can't be ended early, so you have time to choose without rushing.
 
@@ -66,8 +67,6 @@ We gave most weight to two questions: how does a post get approved, and what hap
 Most launches at the chocolate maker involve more than a post. An Easter box needs an email to past customers and a pre-order form too. With [Claritia](/platform/campaigns), all those pieces wait in one place, teammates can comment on each, and nothing is sent or published until an owner says yes.
 
 ![A campaign task list in Claritia showing drafts done and one form in review](/assets/blog/ui/ui-campaigns-team.webp)
-
-*Everyone can see what's done and what's waiting. The brand is sample data.*
 
 **Approval steps:** one clear yes from an owner. If you need several rounds in a fixed order, Planable is a better fit.
 

@@ -63,8 +63,9 @@ HubSpot Starter, 1 seat: 240
 HubSpot Starter, 3 seats: 720
 Klaviyo Email, 2,500 people: 720
 HubSpot Professional, 3 seats: 13680
-note: HubSpot Starter covers 1,000 marketing contacts and Professional covers 2,000. Professional is 12 x $890 plus $3,000 onboarding. Read on December 22, 2026.
 :::
+
+HubSpot Starter covers 1,000 marketing contacts and Professional covers 2,000. Professional is 12 x $890 plus $3,000 onboarding. Read on December 22, 2026.
 
 For one person with fewer than 1,000 contacts, HubSpot Starter is the cheaper of the two. Three people on Starter cost the same as Klaviyo does for 2,500 shoppers.
 
@@ -104,8 +105,6 @@ Many teams reading this already have HubSpot, like it, and have hit the ten-acti
 That's a good use for [Claritia](/compare/hubspot). It syncs contacts with HubSpot both ways from the $49 Growth plan, so your salespeople keep working where they are. You tell it the goal, such as "Invite past hotel clients to our spring collection," and it plans the emails, LinkedIn posts and sign-up form for you to approve.
 
 ![Sign-ups from one campaign in Claritia, split by email and social post](/assets/blog/ui/ui-campaigns-results.webp)
-
-*Which email or post brought in each sign-up, shown with sample data.*
 
 Growth costs $49 a month for 10,000 emails. That's enough to write to 2,500 people once a week, or four emails a month. There's no fee per teammate.
 

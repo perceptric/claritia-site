@@ -180,8 +180,6 @@ Both of these are made for developers. When someone on your team also writes new
 
 ![A receipt template in Claritia beside a log showing which emails were opened](/assets/blog/ui/ui-email-transactional.webp)
 
-*App emails in Claritia, with sample names and orders.*
-
 Growth is $49 a month with 10,000 emails, and 50,000 comes to $89. That's more than you'd pay for an API alone, so it only makes sense if you'd use the rest. If you need email for your app and nothing else, choose one of the two above and enjoy the savings.
 
 ## FAQs about Resend vs SendGrid

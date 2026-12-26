@@ -83,8 +83,6 @@ It also says what it can't do. For the cheese shop, that's three jobs for people
 
 ![A task list in Claritia, with some jobs done by the AI and others given to teammates](/assets/blog/ui/ui-campaigns-team.webp)
 
-*In Claritia, drafting jobs and people's jobs share one list. The restaurant campaign shown is sample data.*
-
 ### How to check a campaign plan from an AI marketing agent
 
 Read it as the person who knows the business, because that's the one thing the agent isn't. Even a tidy plan has something to fix, and here's what the owner of Rind & Rye would change in this one:

@@ -126,8 +126,6 @@ In Claritia, the tour form starts a workflow. The couple gets a warm reply with 
 
 ![A form in Claritia with switches to add the lead to HubSpot, post in Slack and send a file by email](/assets/blog/ui/ui-app-forms.webp)
 
-*Three things that happen when someone submits, each with its own switch. The form and names are sample data.*
-
 The two also stay in step. When a rep fixes a phone number in HubSpot, it changes in Claritia, and it works in the other direction as well. It's part of the Growth plan, which costs $49 a month ($39 if you pay for the year) and takes 2,000 form answers.
 
 Be aware of two limits. Claritia sends contacts to HubSpot, so if you need every submission to open a deal, Jotform's connection does something ours doesn't. And there's no tour booking calendar inside Claritia, so you'd link to the one you use. The [HubSpot integration page](/integrations/hubspot) lists what syncs.

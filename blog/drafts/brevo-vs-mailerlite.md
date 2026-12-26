@@ -33,8 +33,9 @@ series: Brevo Standard | MailerLite Comfort
 1,000 people, 5 emails each: 18 | 19
 2,500 people, 2 emails each: 18 | 33
 5,000 people, 1 email each: 18 | 49
-note: From brevo.com and mailerlite.com, read on December 22, 2026. Brevo's price is worked out on emails alone.
 :::
+
+From brevo.com and mailerlite.com, read on December 22, 2026. Brevo's price is worked out on emails alone.
 
 The lines cross at about 1,000 people hearing from you five times a month. If you're above that and write less often, Brevo pulls ahead. If you're below it and write more, MailerLite does.
 
@@ -133,8 +134,6 @@ Low-cost email tools solve the sending. You still have to write the email, then 
 With [Claritia](/platform/social), you write one line, such as "Learn-to-row week starts June 7." It drafts the email and a post for each of your networks, and holds them until you say yes.
 
 ![One idea turned into posts for LinkedIn, Instagram, X and Facebook in Claritia](/assets/blog/ui/ui-social-posts.webp)
-
-*One idea, written four ways for four networks. The coffee brand is sample data.*
 
 Claritia also charges by emails, with no contact limit. Its first plan, Growth, includes 10,000 emails, so 2,500 people cost $49 at four emails a month. MailerLite is $33 for that list, and it's the better buy if email is all you need. The gap closes as you grow: at 10,000 people it's $79 for Claritia and $89 for MailerLite Comfort.
 

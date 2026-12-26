@@ -73,8 +73,9 @@ unit: $
 5,000 contacts: 21
 10,000 contacts: 32
 25,000 contacts: 58
-note: The difference between Professional and Standard, billed monthly, on December 22, 2026.
 :::
+
+The difference between Professional and Standard, billed monthly, on December 22, 2026.
 
 If you have 1,000 contacts or fewer, Professional is worth trying even if you're only curious, because it's $5 more at most. Past 5,000 it's better to have a job for it. A good test is to name the first workflow you'd build. If one comes to mind right away, go for it.
 
@@ -141,8 +142,6 @@ If that replaces an afternoon every month, it pays for itself. If you enjoy writ
 Already on Zoho for sales? Claritia also connects to [Zoho CRM](/integrations/zoho-crm), so new form answers can land where your team expects them.
 
 ![A sign-up form being built from one sentence in Claritia, with name, email and a question](/assets/blog/ui/ui-forms-build.webp)
-
-*You describe the form and Claritia lays it out. The coffee tasting shown here is sample data.*
 
 ## FAQs about Zoho Campaigns pricing
 

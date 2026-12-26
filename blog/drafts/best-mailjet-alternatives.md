@@ -48,8 +48,9 @@ Loops: 4000
 Mailgun: 3000
 MailerLite: 2500
 MailerSend: 500
-note: Read on December 22, 2026. Brevo has a free plan too, though we couldn't read its limit. Claritia has a 30-day trial and no lasting free plan.
 :::
+
+Read on December 22, 2026. Brevo has a free plan too, though we couldn't read its limit. Claritia has a 30-day trial and no lasting free plan.
 
 The number of people matters as well. Sender's free plan holds 2,500 subscribers, Loops sends to 1,000 and MailerLite to 250. Expect the provider's name at the bottom of free emails with Sender and Loops.
 
@@ -64,8 +65,6 @@ We looked for tools that could take over at least one half of what Mailjet does,
 Mailjet gives a marketer and a developer one place for email. [Claritia](/platform/email) takes the same idea and widens it. A campaign holds the emails, the social posts and the sign-up form, and your app can send receipts in the same design.
 
 ![Claritia holding a coffee brand's email until someone approves it](/assets/blog/ui/ui-ai-approval.webp)
-
-*Each send waits for a yes. The café and its regulars are sample data.*
 
 You don't need Premium-style upgrades to get automation or landing pages, since they're on every plan. Contacts and teammates have no limit.
 

@@ -44,9 +44,7 @@ An HR manager at a 60-person firm is a good fit for you, even if she's only visi
 
 In HubSpot, your rules sit in groups. Each rule adds or takes away points, each group can have its own limit, and the whole score has a limit too. So you can cap low-value actions, like page views, and still let a booked meeting count for much more.
 
-![HubSpot lead score editor showing an event scoring group with a group limit box, a Decay scores switch and an event rule worth points](/assets/blog/vendor/hubspot-lead-scoring-01.webp)
-
-*A scoring group in HubSpot's editor, with its own group limit at the top right and an event rule that adds points. Image: [HubSpot Knowledge Base](https://knowledge.hubspot.com/scoring/build-lead-scores).*
+[![HubSpot lead score editor showing an event scoring group with a group limit box, a Decay scores switch and an event rule worth points](/assets/blog/vendor/hubspot-lead-scoring-01.webp)](https://knowledge.hubspot.com/scoring/build-lead-scores)
 
 ### Score decay and thresholds in HubSpot
 
@@ -54,9 +52,7 @@ Score decay makes old activity count for less. For engagement and combined score
 
 One thing to watch for: decay doesn't work on rules you've filtered by frequency or time frame.
 
-![HubSpot Decay scores switch turned on, set to reduce by a share every month, above a form submission rule](/assets/blog/vendor/hubspot-lead-scoring-02.webp)
-
-*With decay on, you pick how much to cut and how often, and HubSpot applies it to the rules in that group. Image: [HubSpot Knowledge Base](https://knowledge.hubspot.com/scoring/understand-the-lead-scoring-tool).*
+[![HubSpot Decay scores switch turned on, set to reduce by a share every month, above a form submission rule](/assets/blog/vendor/hubspot-lead-scoring-02.webp)](https://knowledge.hubspot.com/scoring/understand-the-lead-scoring-tool)
 
 Thresholds sort your records into labels, so you don't have to guess whether 62 is good. The labels depend on the type of score you pick:
 
@@ -65,9 +61,7 @@ Thresholds sort your records into labels, so you don't have to guess whether 62 
 
 At your payroll company, that student is a C1. The HR manager on her first visit is closer to an A3.
 
-![HubSpot distribution preview for a combined score, a grid from A1 to C3 with level of fit on one side and level of engagement on the other, above a score distribution graph](/assets/blog/vendor/hubspot-lead-scoring-03.webp)
-
-*The distribution preview for a combined score lays out the A1 to C3 labels, with fit as the letter and engagement as the number. Image: [HubSpot Knowledge Base](https://knowledge.hubspot.com/scoring/test-records-in-scoring-tools).*
+[![HubSpot distribution preview for a combined score, a grid from A1 to C3 with level of fit on one side and level of engagement on the other, above a score distribution graph](/assets/blog/vendor/hubspot-lead-scoring-03.webp)](https://knowledge.hubspot.com/scoring/test-records-in-scoring-tools)
 
 ## HubSpot plans that include lead scoring
 
@@ -88,7 +82,7 @@ Here's the part that's easy to miss when you're budgeting. Each of these also ha
 - **Sales Hub Professional:** From $90 a seat a month, plus $1,500 for onboarding.
 - **Sales Hub Enterprise:** $150 a seat a month, plus $3,500 for onboarding.
 
-If you add 12 months to the onboarding fee, your first year starts at about this much. Sales Hub is shown for one seat, so you'd add more for each person on your team:
+If you add 12 months to the onboarding fee, your first year starts at about this much. Sales Hub is shown for one seat, so you'd add more for each person on your team. The $800 a month for Marketing Hub is the price when you're billed yearly:
 
 :::chart
 title: Your first year with HubSpot lead scoring, onboarding included
@@ -96,7 +90,6 @@ Sales Hub Professional, 1 seat: 2,580
 Sales Hub Enterprise, 1 seat: 5,300
 Marketing Hub Professional, 3 seats: 12,600
 Marketing Hub Enterprise, 5 seats: 50,200
-note: 12 times the monthly price above, plus onboarding. The $800 for Marketing Hub Professional is HubSpot's price when you're billed yearly. Prices checked November 2026.
 :::
 
 That's a lot to pay if scoring is the only thing you'd use, so you may want to compare the cheaper CRMs further down first.
@@ -114,7 +107,6 @@ title: The numbers behind HubSpot's AI scoring
 50 | contacts it needs before it can build you an AI score
 25 | of those have to be people who converted
 90 | days ahead is how far likelihood to close looks
-note: From HubSpot's knowledge base, checked November 2026.
 :::
 
 Because each contact priority label holds a quarter of your contacts, some people will be Very High even in your slowest month. It helps to read it as an order to call in.
@@ -159,7 +151,6 @@ It helps to write three lists together:
 
 :::photo two-women-meeting
 note: list | Fit, interest, bad signs | Three lists, one table
-You'll get further with the people who take the calls in the room than with any setting in HubSpot.
 :::
 
 If the conversation stalls, stories usually get it moving again.
@@ -176,9 +167,7 @@ With your lists ready, you can set up the empty score:
 4. Pick the type: fit, engagement or combined. Deal scores are combined by default.
 5. Name the score so your team knows what it's for, such as "Inbound contact score".
 
-![HubSpot Lead Scoring page listing scores with their scored object, score type and on or off status, with Create score with AI and Create score buttons](/assets/blog/vendor/hubspot-lead-scoring-04.webp)
-
-*The Lead Scoring page, where Create score and Create score with AI sit at the top right and each score shows its object, type and status. Image: [HubSpot Knowledge Base](https://knowledge.hubspot.com/scoring/lead-score-history-and-performance).*
+[![HubSpot Lead Scoring page listing scores with their scored object, score type and on or off status, with Create score with AI and Create score buttons](/assets/blog/vendor/hubspot-lead-scoring-04.webp)](https://knowledge.hubspot.com/scoring/lead-score-history-and-performance)
 
 On Professional you get 5 scores, but it helps to build one and live with it for a while before you add your next.
 
@@ -207,14 +196,11 @@ title: Elena, HR lead at a 60-person firm
 Owner, office manager or HR lead | +30
 In a state you serve | +15
 verdict: A strong fit, so say hello
-note: A sample fit score, using the payroll rules above.
 :::
 
 You can also score on segment membership, which helps when you need OR logic. You'd build a segment for "any of these job titles", then give points for belonging to it.
 
-![HubSpot fit rule on the Country/Region property with three regions, each scored on its own with a different number of points](/assets/blog/vendor/hubspot-lead-scoring-05.webp)
-
-*A fit rule on a property, with each value scored on its own so every region can earn different points. Image: [HubSpot Knowledge Base](https://knowledge.hubspot.com/scoring/build-lead-scores).*
+[![HubSpot fit rule on the Country/Region property with three regions, each scored on its own with a different number of points](/assets/blog/vendor/hubspot-lead-scoring-05.webp)](https://knowledge.hubspot.com/scoring/build-lead-scores)
 
 ## Step 4: Add engagement rules to a HubSpot lead score
 
@@ -227,9 +213,7 @@ Engagement rules score what people do. You get a few extra controls here that st
 5. Set a group limit, so a whole group of small actions can't push a lead to the top.
 6. Turn on **Decay scores** for actions that go stale, for example 50% after 3 months.
 
-![HubSpot event rule for Meeting booked filtered by form name, scoring two forms individually with different points](/assets/blog/vendor/hubspot-lead-scoring-06.webp)
-
-*An event rule where each form is scored on its own, so a Contact Us form can count for more than a newsletter form. Image: [HubSpot Knowledge Base](https://knowledge.hubspot.com/scoring/build-lead-scores).*
+[![HubSpot event rule for Meeting booked filtered by form name, scoring two forms individually with different points](/assets/blog/vendor/hubspot-lead-scoring-06.webp)](https://knowledge.hubspot.com/scoring/build-lead-scores)
 
 If you're staring at the points box and wondering what to type, you can ask yourself what each action is telling you:
 
@@ -261,9 +245,7 @@ Then you set the thresholds. For example:
 - 40 to 69 is Medium
 - Anything below 40 is Low
 
-![HubSpot score editor with the Score limit dropdown at the top, above a scoring group with a group limit and an event rule](/assets/blog/vendor/hubspot-lead-scoring-07.webp)
-
-*The score limit dropdown sits at the top of the Criteria tab, above every group in the score. Image: [HubSpot Knowledge Base](https://knowledge.hubspot.com/scoring/understand-the-lead-scoring-tool).*
+[![HubSpot score editor with the Score limit dropdown at the top, above a scoring group with a group limit and an event rule](/assets/blog/vendor/hubspot-lead-scoring-07.webp)](https://knowledge.hubspot.com/scoring/understand-the-lead-scoring-tool)
 
 Your first cut-offs will be a guess, and that's fine. You could set High by the time you have: if you and your reps can make ten good calls a day, High should hold about that many new leads.
 
@@ -279,9 +261,7 @@ You'll want to try it on at least three people you know:
 
 You can preview the score spread too. If almost everyone is High, your points are too generous.
 
-![HubSpot score in test mode with a contact picked, showing which rules matched, points from each rule and a total score with a High label](/assets/blog/vendor/hubspot-lead-scoring-08.webp)
-
-*Testing a contact shows which rules matched, the points from each one, and the total score with its label. Image: [HubSpot Knowledge Base](https://knowledge.hubspot.com/scoring/test-records-in-scoring-tools).*
+[![HubSpot score in test mode with a contact picked, showing which rules matched, points from each rule and a total score with a High label](/assets/blog/vendor/hubspot-lead-scoring-08.webp)](https://knowledge.hubspot.com/scoring/test-records-in-scoring-tools)
 
 When someone lands in the wrong place, a look at which rules matched will usually tell you why. It tends to be one rule with too many points, or an empty property. Once you turn the score on, HubSpot scores your records from their past values and actions, then keeps updating as things change.
 
@@ -301,7 +281,6 @@ Omar: The top three on today's list were great. Number four is already a custome
 You: Good catch. I'll leave customers out of the score
 Omar: Also, who gave 20 points for reading the careers page?
 You: That was me. It's gone
-note: A sample chat with a rep in week one. Two small fixes, and nobody's trust was lost.
 :::
 
 It can feel a little humbling, but you'll fix more in those two weeks than in a month of guessing.
@@ -331,7 +310,6 @@ How many people do you pay? | 1 to 19 / *20 to 200* / More than 200
 What's your role? | Owner / Office manager / *HR lead*
 Which state are you in? | Ohio
 button: Show me a demo
-note: A sample form for your payroll company. Three of these answers feed the fit rules from step 3.
 :::
 
 Set choices like these also save you from cleaning up "about sixty" and "60ish" later.
@@ -345,7 +323,6 @@ Criteria inside one rule must all match. If you add "owner" and "HR lead" to the
 HubSpot rescores every record when you edit a score. That can change the workflows and segments that depend on it, so your small edit could reassign a lot of leads. You can see what's connected in the property's Used In tab first.
 
 :::figure connect
-Your score is plugged into more places than you'd think. A quick look at the Used In tab shows you which ones.
 :::
 
 ### 6. Expecting AI scores on a new account
@@ -358,12 +335,11 @@ HubSpot's own scoring works well once you're on Professional. Claritia helps you
 
 ### 1. Claritia
 
-[Claritia](/) is our tool, and it helps when your HubSpot fit rules have nothing to score. It builds the form that asks for company size or job title (from a sentence or one of 1,000 templates), sends the answers to HubSpot and follows up with your lead by email. It has no lead scoring of its own.
+[Claritia](/) is our agentic marketing platform, and it helps when your HubSpot fit rules have nothing to score. It builds the form that asks for company size or job title, sends the answers to HubSpot and follows up with your lead by email. It has no lead scoring of its own.
 
 On Growth, the HubSpot connection is two-way, and you map each question to a contact property. Hidden fields carry UTM tags, the page and the referrer, so you can score by source too.
 
 :::window sync
-When a contact changes in HubSpot, it changes here too, and the other way round. This is Claritia with sample data.
 :::
 
 What you get depends on your plan:
@@ -385,7 +361,7 @@ show: /assets/blog/ui/tpl-saas-enterprise-demo-cover.webp
 
 ### 2. Zoho CRM
 
-If HubSpot Professional is out of your reach, [Zoho CRM](https://www.zoho.com/crm/) is the one to look at. You get scoring rules from its Standard edition, at $14 a user a month billed yearly, and AI scores from its assistant Zia on Professional, at $23.
+[Zoho CRM](https://www.zoho.com/crm/) is a CRM for sales teams, and it's the one to look at if HubSpot Professional is out of your reach. You get scoring rules from its Standard edition, at $14 a user a month billed yearly, and AI scores from its assistant Zia on Professional, at $23.
 
 [![Zoho CRM home page](/assets/blog/tools/zoho-crm.webp)](https://www.zoho.com/crm/)
 
@@ -400,7 +376,7 @@ There's also a free edition for 3 users. The trade-off is that you'd be moving y
 
 ### 3. Freshsales
 
-You might like [Freshsales](https://www.freshworks.com/crm/sales/) if you're a startup or a growing team and want the phone, chat and email built in. It's a sales CRM from Freshworks, and its Pro plan adds AI contact scoring at $39 a user a month billed yearly, which is more than Zoho CRM asks.
+[Freshsales](https://www.freshworks.com/crm/sales/) is a sales CRM from Freshworks with phone, chat and email built in. You might like it if you're a startup or a growing team. Its Pro plan adds AI contact scoring at $39 a user a month billed yearly, which is more than Zoho CRM asks.
 
 [![Freshsales home page](/assets/blog/tools/freshsales.webp)](https://www.freshworks.com/crm/sales/)
 

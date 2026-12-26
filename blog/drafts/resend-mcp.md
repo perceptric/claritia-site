@@ -157,8 +157,6 @@ Resend is at its best with someone technical nearby. A marketer usually wants to
 
 ![Cursor connected to Claritia, answering a question about how Tuesday's email did](/assets/blog/ui/ui-mcp-results.webp)
 
-*Asking for email results from Cursor. The figures are sample data.*
-
 | You want to | Resend MCP | Claritia MCP |
 |---|---|---|
 | Find out why a receipt failed | Yes | No, check the email log in Claritia |

@@ -47,8 +47,9 @@ series: Sendible | SocialPilot Agency | Metricool Advanced
 5 clients: 199 | 80 | 67
 8 clients: 299 | 128 | 67
 12 clients: 299 | 192 | 67
-note: Four accounts for each client, billed monthly. SocialPilot adds $4 for each account past 20. Metricool's price leaves out X. Read on December 22, 2026.
 :::
+
+Four accounts for each client, billed monthly. SocialPilot adds $4 for each account past 20. Metricool's price leaves out X. Read on December 22, 2026.
 
 Now flip it around and grow the team. With ten people and five clients, Sendible is still $199. SocialPilot would be $105, because five extra logins cost $5 each. Pallyy would be $169. Metricool's Advanced plan doesn't count people either, so it stays at $67. If you have a big team and few clients, those free seats matter a great deal.
 
@@ -76,8 +77,6 @@ We wanted tools that treat each client as a separate space, have an approval ste
 If your invoices say "social and newsletters," you're probably paying for a scheduler plus an email tool for every client. [Claritia](/solutions/agencies) puts both in one place. For the farm shop, you'd type "strawberry picking opens on Saturday," and get posts, an email and a sign-up form in that shop's own voice.
 
 ![A form follow-up in Claritia that splits big and small leads, then sends emails or a Slack message](/assets/blog/ui/ui-forms-follow-up.webp)
-
-*When someone fills in a form, the follow-up can start by itself. The names are sample data.*
 
 **A good fit for:** agencies with a few clients who each want campaigns. We go further into that in our guide to [email marketing for agencies](/blog/email-marketing-for-agencies).
 

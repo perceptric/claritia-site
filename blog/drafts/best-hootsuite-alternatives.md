@@ -40,8 +40,9 @@ Buffer Team: 960
 SocialBee Accelerate, plus 2 people: 690
 Metricool Advanced: 636
 Zoho Social Premium: 480
-note: Zoho covers one brand. X is $10 a month more with Metricool and $29 with Vista Social. SocialPilot shows a clear monthly price only, $80 for 5 people. Claritia includes 50,000 emails a month and covers four networks. Read on December 22, 2026.
 :::
+
+Zoho covers one brand. X is $10 a month more with Metricool and $29 with Vista Social. SocialPilot shows a clear monthly price only, $80 for 5 people. Claritia includes 50,000 emails a month and covers four networks. Read on December 22, 2026.
 
 Another way to see it is the cost of each post. If the school publishes 40 posts a month, Hootsuite works out at $7.43 a post, Buffer at $2 and Zoho Social at $1. When you're mostly scheduling, that's a helpful number to keep in mind.
 
@@ -58,8 +59,6 @@ We looked at what each Hootsuite plan adds, then searched the other tools' plan 
 Hootsuite does social in great depth. [Claritia](/) spreads wider and thinner. For an open day at the language school, it would draft the posts, an invitation email, a reminder and the sign-up form, then put them on one calendar for the owner to approve.
 
 ![A week of posts in Claritia next to a chat where they were planned](/assets/blog/ui/ui-app-social.webp)
-
-*You ask in the chat, and the week fills up beside it. The brand is sample data.*
 
 **What you'd gain:** email, forms and landing pages in the same bill, and no charge for the receptionist's login.
 

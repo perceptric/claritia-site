@@ -95,10 +95,20 @@ def visuals(body):
     if longest > 420: out.append(f"{longest} words in a row without a visual, in: {where}")
     out += [f"used twice: {k}" for k, n in used.items() if n > 1]
     if sum(k.startswith("window") for k in used) > 3: out.append("more than three app windows")
-    for b in re.findall(r"^:::(?:form|email|chat|score)\b.*?^:::$", body, re.S | re.M):
-        if "sample" not in b.lower(): out.append("say it's a sample in the note: " + b.split("\n")[1][:50])
-    for b in re.findall(r"^:::window\b.*?^:::$", body, re.S | re.M):
-        if "sample data" not in b: out.append("say it's sample data: " + b.split("\n")[1][:50])
+    # No captions, on anything (a photo's "note:" is the small card on it).
+    for cap in re.findall(r"^\[?!\[[^\n]*\n\s*(\*(?!\*)[^\n]+\*)[ \t]*$", body, re.M): out.append("a caption: " + cap[:50])
+    for b in re.findall(r"^:::(?!photo).*?^:::$", body, re.S | re.M):
+        for cap in re.findall(r"^note:.*", b, re.M): out.append("a caption: " + cap[:50])
+    return out
+
+
+def tools_named(body):
+    """Every tool review opens by saying what the tool is: "[Tidio](…) is a customer service platform…"."""
+    out = []
+    for name, first in re.findall(r"^#{2,3} \d+\. ([^\n]+)\n\s*([^\n]+)", body, re.M):
+        word = re.escape(name.split()[0])
+        if re.search(rf"\[{word}[^\]]*\]\((?:https?:|/\))", first) and not re.match(rf"\[{word}[^\]]*\]\([^)]+\) is (?:a|an|the|our|[A-Z]\w+'s)\b", first):
+            out.append(f"say what {name} is first: {first[:60]}")
     return out
 
 
@@ -123,7 +133,7 @@ def check(slug):
     if not 115 <= len(meta.get("description", "")) <= 162: say("description is", len(meta.get("description", "")), "characters")
     for need in ("## Key takeaways", "## FAQs about ", "## Get started with ", "](https://app.tryclaritia.com/signup)**"):
         if need not in body: say("missing", need)
-    out += bad_headings(body) + voice(body) + visuals(body)
+    out += bad_headings(body) + voice(body) + visuals(body) + tools_named(body)
     text = re.sub(r"\]\([^)]*\)", "]", body)
     for m in re.finditer(AVOID, text, re.I): say("avoid:", m.group(0), "·", text[max(0, m.start() - 30):m.end() + 20].replace("\n", " "))
     for m in re.finditer(GONE, text): say("claim:", m.group(0))

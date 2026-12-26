@@ -64,8 +64,9 @@ Omnisend Standard: 43
 MailerLite Comfort: 40
 EmailOctopus Pro: 15.50
 Claritia: 10
-note: Billed monthly. Each tool is priced at its next size up. Claritia is one more pack of 10,000 emails, at four emails a month to each person. Read on December 22, 2026.
 :::
+
+Billed monthly. Each tool is priced at its next size up. Claritia is one more pack of 10,000 emails, at four emails a month to each person. Read on December 22, 2026.
 
 And here's the full price at a common size and at that awkward one.
 
@@ -88,8 +89,6 @@ This list leans toward tools that keep Moosend's best habits: a low price, a lot
 In Moosend you bring the idea and the words. [Claritia](/) can help with those as well. You'd type something like "Launch our wooden train sets for spring," and it plans the week, then drafts the emails, a sign-up form and posts for four networks: LinkedIn, Instagram, X and Facebook. You read it all on a calendar and approve what you like.
 
 ![A month of social posts laid out on a calendar in Claritia, with a mark for each network](/assets/blog/ui/ui-social-calendar.webp)
-
-*Posts planned across March for a sample brand. Your emails and forms live in the same workspace.*
 
 **Comes across well:** your list, your welcome emails and your newsletter. A Shopify checkout that's been left for an hour can start a reminder, if the shopper typed an email.
 

@@ -57,8 +57,9 @@ series: Copy.ai Chat | Jasper Pro
 1 person: 29 | 69
 3 people: 29 | 207
 5 people: 29 | 345
-note: Billed monthly, read on December 22, 2026. Jasper Pro includes one seat, so 3 and 5 people are shown as separate Pro accounts. Ask Jasper about Business for a shared workspace.
 :::
+
+Billed monthly, read on December 22, 2026. Jasper Pro includes one seat, so 3 and 5 people are shown as separate Pro accounts. Ask Jasper about Business for a shared workspace.
 
 At five people, Copy.ai works out to $5.80 each. For six or more, its page doesn't show a next step below Enterprise, so you'd need to ask.
 
@@ -131,8 +132,6 @@ Suppose the olive oil brand picks either tool and gets three lovely drafts. The 
 [Claritia AI](/platform/ai) is made for that second half as well as the first. You describe the announcement, and it plans and writes the emails, posts and an order-interest form together. You see them on one calendar, and an owner approves each one before it goes out.
 
 ![A holiday post drafted by Claritia for LinkedIn, Instagram, Facebook and X, each with a time](/assets/blog/ui/ui-social-posts.webp)
-
-*One announcement written for four networks, with a time beside each. The coffee brand is sample data.*
 
 It costs $49 a month with unlimited teammates and 10,000 emails, or $39 when billed yearly. Copy.ai is cheaper if all you want is text. Jasper is the stronger choice for image work and for long articles, since Claritia doesn't write blog posts. There's more on the wider field in our list of [Jasper alternatives](/blog/best-jasper-alternatives).
 

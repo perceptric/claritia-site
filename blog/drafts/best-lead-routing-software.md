@@ -37,8 +37,6 @@ Typical features include:
 
 ![A Claritia routing log showing rule 2 sent a lead from Germany to Lena Koch](/assets/blog/ui/ui-routing-why-lena-got-this-lead.webp)
 
-*A routing log in Claritia shows the country, the rule that matched and the rep it picked.*
-
 ## How to choose lead routing software
 
 Start with where your leads come from. Then run these five checks:
@@ -84,8 +82,6 @@ Routing starts from the form. Each form picks the meeting, and each meeting pick
 - **Booking inside the form:** The lead picks a time on the same page.
 
 ![Claritia's routing screen with rules, the reason a rep got a lead and team load](/assets/blog/ui/ui-routing-app.webp)
-
-*Claritia's routing screen puts the rules, each lead's reason and the team's load in one place.*
 
 ### Pros
 

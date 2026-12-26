@@ -51,7 +51,6 @@ You: Happy to help. How many transactions do you have in a normal month?
 Marcus: About 120, I think?
 You: Thanks. And do you need payroll as well?
 Marcus: No. So what would it cost?
-note: A sample of how a quote goes when it all happens by email. This one took three days.
 :::
 
 You were polite, Marcus was patient, and there's still no price. With a form, you could've had the facts up front:
@@ -71,7 +70,6 @@ Transactions in a normal month | Under 50 / *50 to 200* / More than 200
 Do you need payroll? | Yes / *No*
 When would you like to start? | *January* / This spring / Not sure yet
 button: Get my price
-note: The same questions on your firm's site, filled in by Marcus (a sample).
 :::
 
 ## How to choose a form builder
@@ -115,17 +113,16 @@ So before you compare prices, it helps to write down three numbers:
 - The answers you expect in your busiest month
 - The forms you'll run at the same time
 
-Here's what that does to the prices for the five of you:
+Jotform drops out, because its plans below Enterprise are for one user. For the rest, here's the first plan that fits all five of you and a steady flow of answers:
 
 :::chart
-title: A month of forms for a five-person firm, with a login each
+title: A month of forms for a five-person firm, billed yearly
 pick: Claritia Growth
 Fillout Free: 0
 Tally Pro: 24
 Claritia Growth: 39
 Paperform Pro: 49
 Typeform Business: 91
-note: Five of the tools on this page, per month, billed yearly, on the first plan that fits five people and a steady flow of answers. Jotform isn't here because its plans below Enterprise are for one user.
 :::
 
 The order changes, doesn't it? Typeform's first paid plan looks close to the others in the table below, and then your team needs its third one.
@@ -135,7 +132,6 @@ The order changes, doesn't it? Typeform's first paid plan looks close to the oth
 You know that small sigh when a form asks you about something that has nothing to do with you? Logic is what spares people from it. If Marcus doesn't need payroll, he shouldn't have to read four questions about it.
 
 :::figure logic
-When someone needs payroll, your payroll questions show up. Everyone else gets a shorter form and never knows.
 :::
 
 Design matters for a different reason. A form that looks like the rest of your site feels safer to fill in, especially if you're asking about money.
@@ -183,7 +179,7 @@ The cheapest starting price isn't always the cheapest for your team, because som
 
 ## 1. Claritia
 
-[Claritia](/) is ours, so do keep that in mind as you read. It's for you if your forms bring in new customers, and you'd like the first reply to go out without anyone lifting a finger. Forms, email, social posts and campaigns all sit in the same workspace.
+[Claritia](/) is an agentic marketing platform where forms, email, social posts and campaigns sit in the same workspace. It's ours, so do keep that in mind. It's for you if your forms bring in new customers, and you'd like the first reply to go out without anyone lifting a finger.
 
 You can start a form in whichever way suits you:
 
@@ -204,7 +200,6 @@ subject: Your quote, and three things we'll need
 Hi Marcus, thanks for telling us about the bike shop. You'll have your price from us tomorrow.
 If you'd like to get ahead, you could dig out your last bank statement, your sales report and the name of whatever you use for invoices today.
 button: See what happens next
-note: A sample of the first email Marcus gets from you.
 :::
 
 You read it once, before it goes to anyone. After that, it's one less thing for you to remember.
@@ -221,8 +216,6 @@ You read it once, before it goes to anyone. After that, it's one less thing for 
 
 ![Claritia reading acme.com to pick up its colors, font, button style and field style for a form](/assets/blog/ui/ui-forms-read-from-acme-com.webp)
 
-*Claritia reads your website and picks up its colors, font, buttons and fields for your form.*
-
 ### Pros
 
 - **Forms that lead somewhere:** Your follow-up email starts from the form, and on paid plans the CRM record does too.
@@ -232,7 +225,6 @@ You read it once, before it goes to anyone. After that, it's one less thing for 
 If you're nervous about anything going out in your name on its own, this is the part you'll like:
 
 :::window confirm
-Claritia shows you what's going out, to whom and when, and then it waits for your yes. This is Claritia with sample data.
 :::
 
 There are gaps too, and it's only fair that you hear about them before you sign up.
@@ -258,7 +250,7 @@ Extra packs of 10,000 emails cost $10 a month each on the paid plans, for your b
 
 ## 2. Typeform
 
-You've probably filled in a [Typeform](https://www.typeform.com/) before, and maybe even enjoyed it. If you care most about how a form looks and feels, its design tools are among the most polished around.
+[Typeform](https://www.typeform.com/) is an online form builder with some of the most polished design tools around. You've probably filled in one of its forms before, and maybe even enjoyed it. It's for you if you care most about how a form looks and feels.
 
 It shows one question at a time, so even your long form feels like a short chat. Each answer can change what comes next. You can also use it to:
 
@@ -298,7 +290,7 @@ The catch for your team is the plan limits. Basic is for 1 user, so the five of 
 
 ## 3. Jotform
 
-Some of us look after the forms alone and would rather never see a blank page. That's who'll feel at home in [Jotform](https://www.jotform.com/). Its template library is one of the largest around, with widgets for almost any field.
+[Jotform](https://www.jotform.com/) is a form builder with one of the largest template libraries around, and widgets for almost any field. You'll feel at home here if you look after the forms alone and would rather never see a blank page.
 
 It's made for schools, nonprofits and public agencies as well as businesses like yours, and one account covers a lot of your office work:
 
@@ -338,7 +330,7 @@ There's one thing to weigh up first, though. Every plan below Enterprise is for 
 
 ## 4. Fillout
 
-Where Jotform gives you one login, [Fillout](https://www.fillout.com/) gives you as many as you like. Seats are unlimited on every plan, even the free one, so it's the most natural fit when several of you build forms.
+[Fillout](https://www.fillout.com/) is an online form builder that gives you as many logins as you like. Seats are unlimited on every plan, even the free one, so it's the most natural fit when several of you build forms.
 
 That free plan is generous in other ways too. You can take 1,000 responses a month, with conditional logic, payments and scheduling forms included. All five of you could work in it, and here's what your firm would get:
 
@@ -347,7 +339,6 @@ title: Your firm on Fillout's free plan
 5 | logins, and more if you need them
 1,000 | responses a month
 $0 | on the bill
-note: From Fillout's own plan page. Free forms carry a small Fillout badge.
 :::
 
 You can drag your form together, or describe it and let the AI do the first draft. After that, Fillout has tools for:
@@ -387,7 +378,7 @@ You'll need a paid plan for some of these, such as login forms. Starter, at $15 
 
 ## 5. Tally
 
-Opening [Tally](https://tally.so/) feels a bit like opening a blank note. You type your questions, and they turn into a form. And there's no cap on answers, because forms and submissions are unlimited on the free plan as long as you stay within fair use.
+[Tally](https://tally.so/) is a form builder that feels a bit like a blank note. You type your questions, and they turn into a form. There's no cap on answers either, because forms and submissions are unlimited on the free plan as long as you stay within fair use.
 
 Once your questions are down, you can drop in blocks and rules where you need them:
 
@@ -434,7 +425,7 @@ A yearly plan costs you the same as ten months.
 
 ## 6. Paperform
 
-Sometimes you need to explain a thing before you can ask about it. That's when [Paperform](https://paperform.co/) works well. Text, pictures and questions share the page, so your form can double as a landing page.
+[Paperform](https://paperform.co/) is a form builder whose forms can double as landing pages. Text, pictures and questions share the page, so it works well when you need to explain a thing before you can ask about it.
 
 It's aimed at small businesses and solo owners who want one form to do the whole sale. One of yours can:
 
@@ -480,7 +471,7 @@ Every plan has unlimited users, which is kind to your team. The small free plan 
 
 ## 7. Zoho Forms
 
-Do you already run on Zoho CRM and other Zoho apps? Then [Zoho Forms](https://www.zoho.com/forms/) is a comfortable choice for you, because your answers land where your customer records already are.
+[Zoho Forms](https://www.zoho.com/forms/) is a form builder made by Zoho, the company behind Zoho CRM. It's a comfortable choice for you if you already run on Zoho apps, because your answers land where your customer records already are.
 
 It's also good for forms that need someone's sign-off, and for finally emptying that filing cabinet. With Zoho Forms, you can:
 
@@ -520,12 +511,11 @@ If you don't use other Zoho apps, you'd be paying for a link you never touch. On
 
 ## 8. Cognito Forms
 
-Some quotes need a calculator, and yours might be one of them. [Cognito Forms](https://www.cognitoforms.com/) handles calculations and repeating sections well, and even the free plan takes payments, so it suits you for quotes and order forms with totals.
+[Cognito Forms](https://www.cognitoforms.com/) is an online form builder that's good with numbers. It handles calculations and repeating sections well, and even the free plan takes payments, so it suits you for quotes and order forms with totals.
 
 A repeating section lets people add the same block again and again. Say Marcus owns two shops and a café. At your firm, he could list each of his companies in one go, and watch the price go up as he adds more.
 
 :::figure collect
-Each company Marcus adds becomes its own block, and you get them all in one entry.
 :::
 
 Once an entry comes in, Cognito Forms can help you with the work that follows. You can:
@@ -563,7 +553,7 @@ It also has controls that help you meet HIPAA, GDPR and CCPA rules, which matter
 
 ## 9. Google Forms
 
-For a quick question to your own team, [Google Forms](https://www.google.com/forms/about/) is hard to beat. It's free, it's part of Google Workspace, and anyone with a Google account can build a form in minutes.
+[Google Forms](https://www.google.com/forms/about/) is the free form tool in Google Workspace. Anyone with a Google account can build a form in minutes, so it's hard to beat for a quick question to your own team.
 
 You get what an internal form needs:
 
@@ -583,7 +573,6 @@ Your name | Ines
 Which day works? | Thursday / *Friday* / Either
 What can you bring? | Salad for six
 button: Count me in
-note: The kind of question a free internal form is perfect for (a sample).
 :::
 
 If that's most of what you need, you can stop reading here and save yourself some money.
@@ -624,7 +613,6 @@ So what would we tell you at the bookkeeping firm? With five of you and a modest
 
 :::photo three-laptops-sofa
 note: users | Everyone's in | No shared password
-If more than one of you will build forms, it's worth trying your two favorites together before you decide.
 :::
 
 And if you're moving away from an older tool, there's no need to rush the goodbye.

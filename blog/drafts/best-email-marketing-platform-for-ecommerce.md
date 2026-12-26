@@ -86,8 +86,6 @@ It covers the everyday emails as well. In a Shopify store, a new customer, an or
 
 ![A Claritia workflow that welcomes a new Shopify customer, waits two days, then sends two more emails](/assets/blog/ui/ui-email-workflow.webp)
 
-*A first-purchase series that starts by itself when Shopify reports a new customer. The coffee brand is sample data.*
-
 **The limit:** the shopper must have typed an email address at checkout to get that reminder, and nothing can start when someone only browses a product. WooCommerce and Wix stores don't get cart reminders at all. For texts you'd connect a Twilio account of your own. It's our product, so do hold it to the same test as the others.
 
 **What you'd pay:** $49 a month for 10,000 emails, with as many contacts and teammates as you like. More emails cost from $10 for each extra 10,000.

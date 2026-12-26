@@ -115,8 +115,9 @@ series: Moosend Pro | Claritia
 12,000 contacts: 160 | 89
 25,000 contacts: 160 | 119
 50,000 contacts: 315 | 189
-note: Billed monthly. Moosend's prices are from December 22, 2026. Claritia's are Growth with packs added. Moosend includes unlimited emails, so it gains if you send more often.
 :::
+
+Billed monthly. Moosend's prices are from December 22, 2026. Claritia's are Growth with packs added. Moosend includes unlimited emails, so it gains if you send more often.
 
 Up to 8,000 contacts, Moosend costs less. From 10,000 it's the other way around at this pace, and the widest gap is right after that big step. If you email several times a week, Moosend's unlimited sending changes the result, so work it out with your own number.
 
@@ -125,8 +126,6 @@ There's a second difference, which is who does the writing and planning. Moosend
 It can also find the right people from a plain description, such as customers who bought twice and then went quiet.
 
 ![A group of past customers found in Claritia from the words "bought twice, but nothing in the last 90 days"](/assets/blog/ui/ui-email-segment.webp)
-
-*Describe who you want to reach and Claritia finds them. The names and orders are sample data.*
 
 **Pick Moosend if** you run an online store and want emails triggered by the products and pages people look at. Claritia doesn't track visitors on your site, so it can't do that. Moosend is also a great fit for frequent senders on a small list.
 

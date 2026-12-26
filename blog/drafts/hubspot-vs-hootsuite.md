@@ -48,8 +48,9 @@ series: First year | Each year after
 HubSpot Professional: 12600 | 9600
 HubSpot Starter plus Hootsuite Standard: 4284 | 4284
 HubSpot free tools plus Hootsuite Essentials: 828 | 828
-note: The first two routes include three people. The third has two people in HubSpot and one in Hootsuite. HubSpot Professional and Hootsuite billed yearly, HubSpot Starter at its full $20 a seat. Read on December 22, 2026.
 :::
+
+The first two routes include three people. The third has two people in HubSpot and one in Hootsuite. HubSpot Professional and Hootsuite billed yearly, HubSpot Starter at its full $20 a seat. Read on December 22, 2026.
 
 Here's how those come together:
 
@@ -110,8 +111,6 @@ The setup to avoid is paying for Professional and Hootsuite at the same time wit
 [Claritia](/) is another way to fill the gap below Professional. HubSpot stays your CRM. From $49 a month, Claritia [syncs people both ways](/integrations/hubspot), then plans and drafts the posts, emails and forms that bring new ones in.
 
 ![One contact shown in HubSpot and in Claritia, with the new job title matching in both](/assets/blog/ui/ui-email-crm-sync.webp)
-
-*A change in one place shows up in the other. Ivy and her company are sample data.*
 
 For the solar company, that would be the Growth plan at $39 a month billed yearly, with five social accounts, 10,000 emails and a login for all three. A quote form can start a follow-up email by itself. Nothing is posted or sent until an owner agrees.
 

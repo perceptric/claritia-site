@@ -140,14 +140,13 @@ series: Jasper Pro, one account each | Claritia
 1 person: 69 | 49
 3 people: 207 | 49
 10 people: 690 | 49
-note: Billed monthly. Claritia is the Growth plan with 10,000 emails, 5 social accounts and 1,000 AI credits. Jasper's price read on December 22, 2026.
 :::
+
+Billed monthly. Claritia is the Growth plan with 10,000 emails, 5 social accounts and 1,000 AI credits. Jasper's price read on December 22, 2026.
 
 Claritia's price moves when you send more email. If ten people wrote to a list of 10,000 four times a month, they'd pay $79, because extra emails are $10 for each 10,000. The yearly rate for Growth is $39 a month before any extras.
 
 ![A task list in Claritia showing which jobs are done, in review or still to do for each person](/assets/blog/ui/ui-campaigns-team.webp)
-
-*Everyone on the team can have a login and a task. The restaurant is sample data.*
 
 Jasper is ahead on images, languages and long articles. Claritia doesn't write blog posts, and its social posting covers LinkedIn, Instagram, X and Facebook. If you want both a writer and a sender, the museum in our example could keep one Jasper seat for its articles and use Claritia for the newsletter and events.
 

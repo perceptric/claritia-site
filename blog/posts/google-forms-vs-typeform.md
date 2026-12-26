@@ -60,7 +60,6 @@ Picture yourself running a small language school with six teachers. (We made it 
 
 :::photo training-room
 note: cal | Tuesday evenings | 4 of your 6 teachers are free
-Your staff survey only has to be quick. Nobody's judging the font. (The card is a sample.)
 :::
 
 ## What is Typeform?
@@ -88,7 +87,6 @@ Which language? | *Spanish* / Italian / Portuguese
 How much do you know already? | None yet / *A little* / I get by
 When suits you? | Mornings / *Evenings*
 button: Ask for my lesson
-note: The form Amara fills in before she's ever spoken to you (a sample).
 :::
 
 ## Google Forms vs Typeform pricing
@@ -117,8 +115,9 @@ series: Billed yearly | Billed monthly
 Basic, 100 responses: 28 | 39
 Plus, 1,000 responses: 56 | 79
 Business, 10,000 responses: 91 | 129
-note: A busy September would put your school on the middle row. Prices checked November 2026.
 :::
+
+A busy September would put your school on the middle row.
 
 You won't outgrow a monthly plan with Google Forms, because there isn't one. Its limits sit inside each form, which can hold up to 300 pieces of content, such as questions, images and videos, and up to 75 sections.
 
@@ -141,7 +140,6 @@ Even with those changes, your Google Form will still look like a Google Form. Ho
 Your teacher won't notice the design. The stranger is judging your school by it, so that's where the polish may be worth your money.
 
 :::figure pages
-One question, one screen, then the next. It's a small thing, and it makes your form feel like less work.
 :::
 
 If you've ever closed a form because it looked endless, you know why this helps.
@@ -174,7 +172,6 @@ Follows a film with subtitles | +25
 Hasn't practiced since school | -10
 Wants to talk more than write | +15
 verdict: Evening conversation class
-note: A sample quiz result. You choose the points, and Tomas only sees the course you'd suggest.
 :::
 
 A quiz like this is fun to fill in, and it saves you a phone call about levels. (It does take you an afternoon to get the points right.)
@@ -270,14 +267,13 @@ If you're in the classroom at ten to six, that second step is the one that slips
 
 ## Claritia as an alternative to Google Forms and Typeform
 
-This one's ours, so please read it with that in mind. [Claritia](/) fits you when someone is waiting to hear from you after the form. You get forms, email, social posts and campaigns in one place, so an answer can start a follow-up email workflow by itself.
+[Claritia](/) is an agentic marketing platform with forms, email, social posts and campaigns in one place. This one's ours, so please read it with that in mind. It fits you when someone is waiting to hear from you after the form, because an answer can start a follow-up email workflow by itself.
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
 Claritia drafts the emails for you, and they wait until you've approved them. You can see the rest on the [Claritia Forms](/products/forms) page.
 
 :::window confirm
-You see the subject, the people and the time before you say yes. This is Claritia with sample data.
 :::
 
 What helps you most will depend on what you use now:
@@ -289,8 +285,6 @@ What helps you most will depend on what you use now:
 - **Your CRM:** From Growth, each answer can go there too.
 
 ![Claritia reading a website's colors, font, buttons and fields to style a form](/assets/blog/ui/ui-forms-read-from-acme-com.webp)
-
-*Claritia reads a website's colors, font, buttons and fields, then styles the form to match.*
 
 Growth is $49 a month ($39 billed yearly), and you'll find every plan on our [pricing](/pricing) page.
 

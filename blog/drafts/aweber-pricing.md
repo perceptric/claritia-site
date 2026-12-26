@@ -53,8 +53,9 @@ series: Lite | Plus
 10,000 subscribers: 100 | 135
 25,000 subscribers: 210 | 250
 50,000 subscribers: 375 | 400
-note: Read on December 22, 2026.
 :::
+
+Read on December 22, 2026.
 
 At 500 subscribers, going from Lite to Plus doubles your bill. At 50,000 it adds 7%. Here's how we'd use that.
 
@@ -146,8 +147,6 @@ All billed monthly. AWeber Lite costs less up to a few thousand people, they mee
 For the beekeeper, the difference is in the weeks when a new course opens. AWeber sends the emails you write. Claritia starts a step earlier: you type "Open enrollment for spring beekeeping", and it plans the run of emails, writes the posts, makes the sign-up form and puts dates on everything. You can change any of it, and it waits for your yes before sending.
 
 ![A Claritia workflow that greets a new customer, waits two days and sends two more emails](/assets/blog/ui/ui-email-workflow.webp)
-
-*A three-email welcome in Claritia that starts when someone buys for the first time. The coffee shop is sample data.*
 
 **AWeber is the better home if** you like to pick up the phone for help, which Plus includes, if you sell courses or products straight from your landing pages, or if your list is small and Lite covers it. Claritia offers help by email, with chat on its Scale plan.
 

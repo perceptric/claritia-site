@@ -73,8 +73,9 @@ series: Hootsuite, nonprofit price | Claritia
 3 people: 117 | 39
 6 people: 234 | 39
 10 people: 390 | 39
-note: Yearly billing. Hootsuite is Essentials for one person and Standard for the rest, read on December 22, 2026. Claritia is the Growth plan.
 :::
+
+Yearly billing. Hootsuite is Essentials for one person and Standard for the rest, read on December 22, 2026. Claritia is the Growth plan.
 
 And if you'd like to check volunteers' posts before the public sees them, Hootsuite's approvals are on Advanced. Three people there would be $477 a month, even with the discount.
 
@@ -116,8 +117,6 @@ At $32.50 a month, Starter gives you twelve accounts and three logins, with appr
 It suits a group whose posts and emails tell the same story. You could write one line about a winter coat drive and get a sign-up form for volunteers, a post for each network and a thank-you email. The drafts wait until an owner approves them, which is a comfort when new people are helping.
 
 ![Claritia's week view, with posts for LinkedIn, Instagram and X placed on different days](/assets/blog/ui/ui-app-social.webp)
-
-*A week of posts planned from one request in Claritia. The company is sample data.*
 
 Where it falls short: posts go to LinkedIn, Instagram, X and Facebook, and there's no brand monitoring. A youth group whose audience lives on TikTok should pick Buffer. See what else it does [for nonprofits](/solutions/nonprofits).
 

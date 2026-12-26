@@ -262,8 +262,6 @@ Laws change, so have a lawyer check each letter in the week it goes out. A tax f
 
 ![Claritia waiting for a yes, with the subject, the list and the send time shown together](/assets/blog/ui/ui-ai-approval.webp)
 
-*One person sees the wording, the audience and the time, then decides. The details are sample data.*
-
 Two plans fit most firms:
 
 - **Growth, at $49 a month,** covers everything above. It's also where you can put the first reply in your own words, which matters when your bar has views on wording.

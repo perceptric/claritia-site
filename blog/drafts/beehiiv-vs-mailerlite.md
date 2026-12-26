@@ -56,8 +56,9 @@ series: beehiiv Lite | MailerLite Comfort
 5,000 readers: 109 | 49
 10,000 readers: 139 | 89
 25,000 readers: 199 | 179
-note: Read on beehiiv.com and mailerlite.com on December 22, 2026.
 :::
+
+Read on beehiiv.com and mailerlite.com on December 22, 2026.
 
 Notice how the two get closer. At 1,000 readers beehiiv is three times the price, and by 25,000 it's $20 more. It also has no sending limit, while Comfort's allowance is ten times the top of your tier.
 
@@ -125,8 +126,6 @@ The tour company has a newsletter, and it also has 900 Instagram followers, a Fa
 [Claritia](/solutions/small-business) is for businesses in that spot. Ask it to "fill the last six places on our May warbler trip," and it plans the email, the posts and the booking request form around one date. Each piece waits until you approve it.
 
 ![A month of social posts planned on a calendar in Claritia](/assets/blog/ui/ui-social-calendar.webp)
-
-*A month of posts across four networks, shown with sample data.*
 
 If each person gets four emails a month, it's $49 for up to 2,500 people and $59 for 5,000, billed monthly. That covers five social accounts and everyone who helps you.
 

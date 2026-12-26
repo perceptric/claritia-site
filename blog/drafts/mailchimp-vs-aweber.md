@@ -57,8 +57,9 @@ series: AWeber Plus | Mailchimp Standard
 15,000 people: 180 | 230
 25,000 people: 250 | 310
 50,000 people: 400 | 450
-note: Billed monthly, before sales. Read on December 22, 2026.
 :::
+
+Billed monthly, before sales. Read on December 22, 2026.
 
 They stay close all the way to 10,000. After that AWeber pulls ahead by $50 or $60. Both include twelve emails a month per person.
 
@@ -126,8 +127,6 @@ Sometimes people compare these two because they're restless with the way they wo
 [Claritia](/) starts from a request instead. Ruth could type "Fill 20 seats in my winter knitting course," and it would draft the page, the form, the emails and the posts, all sounding like her website.
 
 ![A landing page made in Claritia from one line about a tasting night](/assets/blog/ui/ui-forms-landing-page.webp)
-
-*One sentence at the top, one finished page below it. The event is sample data.*
 
 She'd read each piece and approve the ones she likes. Payments can be taken inside a form through Stripe, PayPal or Square. Her 2,200 people would cost $49 a month at four emails a month, and helpers log in for free.
 

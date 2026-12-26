@@ -148,8 +148,6 @@ Posting at 7:30 on a Sunday is a lot to ask of anyone with a family. A scheduler
 
 ![Claritia's social results, with reach, engagement and sign-ups from posts](/assets/blog/ui/ui-social-analytics.webp)
 
-*Sign-ups from social sit beside reach and engagement. All the numbers and the brand are sample data.*
-
 If you'd like to weigh up other choices, see our lists of [Buffer alternatives](/blog/best-buffer-alternatives) and [Loomly alternatives](/blog/best-loomly-alternatives).
 
 ## FAQs about the best time to post on Facebook

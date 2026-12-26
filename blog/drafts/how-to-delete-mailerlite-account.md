@@ -120,8 +120,6 @@ What you'd give up is a home for your website and your online shop, since Clarit
 
 ![A week of emails, posts and a form on one calendar in Claritia](/assets/blog/ui/ui-campaigns-calendar.webp)
 
-*One campaign on Claritia's calendar. The restaurant and its menu are sample data.*
-
 ## FAQs about deleting a MailerLite account
 
 ### Can I get my MailerLite account back after deleting it?

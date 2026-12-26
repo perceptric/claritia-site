@@ -78,8 +78,6 @@ Coming up with ideas is the hard part of a slow sale. Tell [Claritia](/) "help s
 
 ![Results for a report campaign in Claritia, with downloads, leads and where they came from](/assets/blog/ui/ui-app-results.webp)
 
-*Which emails and posts led to downloads and leads, on one page. The company and figures are sample data.*
-
 With HubSpot connected, a phone number changed by sales is changed in Claritia too, and form answers appear on the contact's timeline.
 
 **The catch:** there's no lead scoring and no CRM of its own. Salesforce users need the $399 plan for the sync.

@@ -108,8 +108,6 @@ That last step is the one that slips when someone's on vacation. If you've misse
 
 ![HubSpot and Claritia showing the same contact, with other connected tools below](/assets/blog/ui/ui-email-crm-sync.webp)
 
-*The same person in HubSpot and in Claritia. Names and companies are sample data.*
-
 Claritia is made for the marketing side of that pair. It keeps the two contact lists in step, and sends each new lead to HubSpot with an owner. From there you can ask for "a spring offer for spas that haven't reordered since autumn" and get the email, the LinkedIn post and the reorder form as drafts. They wait until you approve them.
 
 It also connects to Shopify. New customers, orders and checkouts left for an hour can each start an email. It can't react to people who only looked at a product, and it doesn't predict what someone will spend next. If you depend on that kind of email for income, Klaviyo earns its place and you should keep it.

@@ -210,8 +210,6 @@ From there, each new answer can start an email workflow, which is a set of email
 
 ![A Claritia workflow that starts from a form, splits by team size and sends a different follow-up on each side](/assets/blog/ui/ui-forms-follow-up.webp)
 
-*One form, two paths: an alert for the team on one side and emails with a two-day wait on the other. The names are sample data.*
-
 What you can do depends on the plan, so here are the details:
 
 - **Every plan, including the 30-day trial:** the import and follow-up emails.

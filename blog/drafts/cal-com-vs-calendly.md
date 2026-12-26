@@ -159,8 +159,6 @@ What it offers next to Cal.com and Calendly:
 
 ![A Claritia form that asks for team size and ends on a time picker](/assets/blog/ui/ui-forms-preview.webp)
 
-*In Claritia, the time picker is the last step of the form, so the lead books without a second page.*
-
 Starter is $15 a seat a month ($12 billed yearly), and Pro is $39 ($31 billed yearly). See [pricing](/pricing) for every plan.
 
 Claritia has limits too. It's newer, with a smaller app marketplace and community. It has no Zapier or Make apps listed yet, and you can't host it yourself the way you can with Cal.com.

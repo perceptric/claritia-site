@@ -91,8 +91,9 @@ series: HighLevel plan | HighLevel with add-ons | Claritia
 One business: 97 | 157 | 49
 Three clients: 97 | 247 | 147
 Ten clients, resold: 497 | 1494 | 490
-note: Prices billed monthly, read on December 22, 2026. Claritia is one Growth plan for each business, with 10,000 emails and five social accounts each. It can't be resold or rebranded.
 :::
+
+Prices billed monthly, read on December 22, 2026. Claritia is one Growth plan for each business, with 10,000 emails and five social accounts each. It can't be resold or rebranded.
 
 ### 1. One business
 
@@ -176,8 +177,6 @@ If you're torn between Starter and Unlimited, start low. The page says you only 
 It costs $49 a month, or $39 when billed yearly, and that includes 10,000 emails. Like HighLevel, it has no limit on contacts or teammates. An agency pays for one plan per client.
 
 ![Claritia asking for approval before it sends an email to a list of regular customers](/assets/blog/ui/ui-ai-approval.webp)
-
-*It waits for a yes before it sends. The list and the numbers are sample data.*
 
 It has no sales pipeline, no booking calendar and no phone calls, and you can't resell it. If you need those, HighLevel is the better buy. Some teams could use both, since Claritia can send new form answers into [HighLevel](/integrations/gohighlevel) for the sales side to follow up.
 

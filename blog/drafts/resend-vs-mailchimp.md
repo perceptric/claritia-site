@@ -73,8 +73,9 @@ series: Resend Marketing | Mailchimp Standard
 10,000 people: 80 | 135
 25,000 people: 180 | 310
 50,000 people: 250 | 450
-note: Full monthly prices read on December 22, 2026. Mailchimp's 1,000 row uses its plan for up to 1,500 contacts.
 :::
+
+Full monthly prices read on December 22, 2026. Mailchimp's 1,000 row uses its plan for up to 1,500 contacts.
 
 There's one more difference in the small print. Mailchimp Standard includes twelve emails a month for each contact, which is plenty for most. Resend has no limit at all, which could matter if you write a daily tip.
 
@@ -115,8 +116,6 @@ Between stage 3 and stage 4, a startup can spend a long while with too much mark
 [Claritia](/solutions/founders) is meant for that stretch. You type something like "Tell our waitlist we're open," and it drafts the email, a few posts and a sign-up page in your brand. You read it over coffee and approve what you like. The same account sends your app's receipts and codes.
 
 ![A chat in Claritia asking for approval before an email goes to a list](/assets/blog/ui/ui-ai-approval.webp)
-
-*Claritia shows who an email goes to and waits for your answer. Sample data.*
 
 Here's how the café startup's bill would look with four newsletters a month:
 

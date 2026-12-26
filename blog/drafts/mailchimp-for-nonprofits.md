@@ -134,8 +134,6 @@ Claritia earns its price when one or two people do everything. A spring appeal u
 
 ![A campaign in Claritia with emails, posts and a form across five days](/assets/blog/ui/ui-campaigns-calendar.webp)
 
-*A five-day plan on one calendar. The restaurant is sample data, and an appeal would be laid out the same way.*
-
 [Donation and volunteer forms](/solutions/nonprofits) can take payments through Stripe, PayPal or Square from the Growth plan. The thank-you email can leave the moment someone gives. Every volunteer can have a login at no extra cost, and there's no charge for storing donors you rarely write to.
 
 ## FAQs about Mailchimp for nonprofits

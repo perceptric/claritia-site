@@ -48,8 +48,9 @@ series: ActiveCampaign | Brevo
 Steps 1 and 2: 15 | 16.17
 With texts allowed: 49 | 16.17
 With best send time: 79 | 16.17
-note: Brevo Standard at 5,000 emails a month. Brevo's texts are sold separately and aren't in its price here. ActiveCampaign Starter, Plus and Pro. Read on December 22, 2026.
 :::
+
+Brevo Standard at 5,000 emails a month. Brevo's texts are sold separately and aren't in its price here. ActiveCampaign Starter, Plus and Pro. Read on December 22, 2026.
 
 Brevo stays flat through the early steps, and that's a strong point in its favor. ActiveCampaign climbs, but by Pro you also have step 5, reports that tie emails to sales, and three user seats.
 
@@ -108,8 +109,6 @@ Seven steps is a lot to draw, write and test when you're also answering the phon
 With [Claritia](/solutions/lead-follow-up), you explain what you want: "When someone asks for a solar quote, thank them, send financing info after four days, then check in weekly for a month." It writes the emails and sets the waits, and your part is to read each one and say what should change.
 
 ![An email in Claritia waiting for the owner to approve it](/assets/blog/ui/ui-ai-approval.webp)
-
-*Nothing is sent until someone says yes. The menu email is sample data.*
 
 It starts at $49 a month for 10,000 emails, whatever the number of contacts or teammates. The quote form is part of it, and a new answer can start the follow-up by itself.
 

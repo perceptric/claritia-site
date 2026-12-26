@@ -47,8 +47,9 @@ series: MailerLite Comfort | EmailOctopus Pro | Claritia
 10,000: 89 | 44.50 | 79
 15,000: 129 | 60 | 89
 25,000: 179 | 94.50 | 119
-note: Billed monthly, before tax. Claritia is the Growth plan plus email packs, at four emails a month to each person. Read on December 22, 2026.
 :::
+
+Billed monthly, before tax. Claritia is the Growth plan plus email packs, at four emails a month to each person. Read on December 22, 2026.
 
 Today the company pays MailerLite $49, and Claritia would be $10 more. At 12,000 people it would need MailerLite's 15,000 size, at $129. Claritia would be $89 for the 48,000 emails, so the order has flipped.
 
@@ -72,8 +73,6 @@ As the tour company grows, so does the list of things around each email. A new r
 [The email side](/platform/email) covers what you'd expect after MailerLite: automations with branches, groups of people you describe in plain words, and tests that send the better version to the rest of your list.
 
 ![Two versions of an April newsletter in Claritia, with version B marked as the winner](/assets/blog/ui/ui-email-ab-test.webp)
-
-*A fifth of the list saw the test, and everyone else got the version with more clicks. The café and its figures are sample data.*
 
 **As you grow:** old guests can stay on file for free, because only sent emails count. You can add seasonal guides and office staff without paying per person.
 

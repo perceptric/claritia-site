@@ -85,7 +85,6 @@ If you're not sure where to begin, you can borrow the questions your sales team 
 More of your buyers now ask AI tools for recommendations. Those tools draw on pages that answer questions clearly, and on what other sites say about you.
 
 :::figure learn
-AI tools read your pages a bit like a new colleague would, so the clearer you are, the more they can pass on.
 :::
 
 You can't control the answer, but you can give these tools good material:
@@ -106,7 +105,6 @@ text: A one-page checklist, straight to your inbox.
 Your email | priya@example.com
 Would you like our monthly tips too? | Yes please / *Just the checklist*
 button: Send me the checklist
-note: For a free download, you can stop at an email and one choice (a sample).
 :::
 
 You'll notice there's no phone number on it. That's a lot to ask for one page.
@@ -130,7 +128,6 @@ Luis: Does anyone know how to tell if our backups really work?
 You: You can try to restore one file you don't need. If it opens, that's a good sign.
 Luis: That took me two minutes. Thank you.
 You: Happy to help. If it ever doesn't open, come and find me.
-note: A sample answer in a group. You haven't sold anything, and everyone there has seen your name.
 :::
 
 ### 7. Send paid ads to a page with one offer
@@ -160,7 +157,6 @@ Work email | priya@example.com
 Number of computers | 1 to 5 / *6 to 20* / More than 20
 What's the main problem? | They freeze every afternoon
 button: Get help with this
-note: The form under your guide, as Priya fills it in (a sample).
 :::
 
 You'll find more on the form itself in our guide to [what lead capture is](/blog/what-is-lead-capture), or you can start from a [lead generation template](/templates/category/lead-generation).
@@ -173,7 +169,6 @@ Say Priya sends your form at 4:40 on a Friday afternoon. Right then, she's stari
 
 :::photo office-evening
 note: bell | Priya's computers froze again | Sent Friday at 4:40 p.m.
-You've gone home, and that's fine. An automatic reply can keep Priya company until Monday.
 :::
 
 You don't have to work weekends to fix that. A few settings cover most of it, and depending on your tools, you could have:
@@ -226,13 +221,11 @@ from: Your IT support company
 subject: Your freezing computers
 Hi Priya, thanks for getting in touch about the computers freezing at your office. If you'd like us to take a look, you can pick a time here:
 button: Pick a time
-note: A sample nudge you can copy. The button goes to your booking link.
 :::
 
 In Claritia, each form submission can start an email workflow for you. It can send an email right away, wait a day, then take a different path depending on whether your lead clicked the booking link. You can choose your own wording and wait times from Growth.
 
 :::window welcome
-You can see each email and each wait in one line, so you know what your lead gets next. This one welcomes a shop's new customers, with sample data.
 :::
 
 Yours can be shorter. Two emails and a wait are plenty to begin with.
@@ -283,12 +276,11 @@ These four each cover a different part of the path, so your best pick depends on
 
 ### 1. Claritia
 
-[Claritia](/) is ours, so you'll want to read this one with that in mind. It suits you if you're a small team and want your form and the emails after it in one place. It handles your social posts and campaigns too.
+[Claritia](/) is an agentic marketing platform for forms, email, social posts and campaigns. It's ours, so you'll want to read this one with that in mind. It suits you if you're a small team and want your form and the emails after it in one place.
 
 You can describe a form in a sentence, have Claritia read your website and build one, or start from one of 1,000 templates. It drafts your follow-up emails in your brand's voice, and they wait for your approval.
 
 :::window agentic
-You get two versions of an email to choose from, and you can change any word. This is Claritia with sample data.
 :::
 
 What you get depends on your plan:
@@ -300,7 +292,7 @@ Booking isn't built in, so you'd need a scheduling tool next to it. It won't cho
 
 ### 2. HubSpot
 
-Would you like your content, email and contacts in one system? With [HubSpot](https://www.hubspot.com/), your marketing, sales and customer service all look at the same records.
+[HubSpot](https://www.hubspot.com/) is a customer platform that keeps your content, email and contacts in one system. Your marketing, sales and customer service all look at the same records.
 
 [![HubSpot home page](/assets/blog/tools/hubspot.webp)](https://www.hubspot.com/)
 
@@ -314,7 +306,7 @@ You can use its forms, live chat and chatbot builder for free. You can also use 
 
 ### 3. OptinMonster
 
-If plenty of people read your blog and few of them leave you an email, [OptinMonster](https://optinmonster.com/) is worth a look. It builds popups and forms that turn your readers into subscribers and leads.
+[OptinMonster](https://optinmonster.com/) is a tool for building popups and forms that turn your readers into subscribers and leads. It's worth a look if plenty of people read your blog and few of them leave you an email.
 
 [![OptinMonster home page](/assets/blog/tools/optinmonster.webp)](https://optinmonster.com/)
 
@@ -331,7 +323,7 @@ You also get A/B tests and conversion reports.
 
 ### 4. Unbounce
 
-[Unbounce](https://unbounce.com/) is for you if you're sending paid ads to one offer. Marketers and agencies use it to build and test landing pages without waiting for a developer.
+[Unbounce](https://unbounce.com/) is a landing page builder for paid ads. Marketers and agencies use it to build and test pages without waiting for a developer, so it's for you if you're sending your ads to one offer.
 
 [![Unbounce home page](/assets/blog/tools/unbounce.webp)](https://unbounce.com/)
 

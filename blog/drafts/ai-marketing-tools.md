@@ -84,8 +84,9 @@ unit: $
 The free shelf: 0
 The comfortable set: 41
 The full bench: 129
-note: Monthly billing, before tax. Prices read on December 22, 2026. Canva isn't included because we couldn't read its price.
 :::
+
+Monthly billing, before tax. Prices read on December 22, 2026. Canva isn't included because we couldn't read its price.
 
 ***Pro tip:** Put a reminder in your calendar three days before any trial ends, on the day you sign up. Small monthly charges are easy to miss on a statement, and that way you decide while you still remember what you thought of it.*
 
@@ -186,8 +187,6 @@ We make [Claritia](/platform/ai), so weigh this one with that in mind. It does t
 You type a line like "Tell past customers about our October framing week." It plans the pieces, then drafts the emails, the posts and the sign-up form to match. An owner approves each one before it goes anywhere.
 
 ![One idea turned into four posts by Claritia, one each for LinkedIn, Instagram, Facebook and X](/assets/blog/ui/ui-social-posts.webp)
-
-*One idea written four ways, for four networks. The coffee brand is sample data.*
 
 **Where it stops:** it posts to LinkedIn, Instagram, X and Facebook only. It doesn't write blog articles, edit video or run ads, so you'd keep Surfer or Blotato if you need them.
 

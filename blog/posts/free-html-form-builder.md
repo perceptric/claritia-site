@@ -49,7 +49,6 @@ Email | leo@example.com
 What's it doing? | The brakes squeal when I go downhill
 How soon do you need it back? | *This week* / No hurry
 button: Ask for a price
-note: The form you'd love to have on your bike shop's site (a sample).
 :::
 
 You could write that form in HTML this afternoon. The trouble is that when Leo presses the button, his answer has nowhere to go. A form builder is the missing piece.
@@ -84,7 +83,6 @@ Your busiest month is the one to think about, since that's when a cap hurts most
 
 :::photo mint-bicycle
 note: bell | 14 new repair requests | The first sunny Saturday
-Everyone remembers their bike on the same weekend, and your form's limit gets to meet all of them.
 :::
 
 For each tool, it helps to find out:
@@ -117,7 +115,6 @@ If you can, it's worth opening one of the tool's sample forms on your own phone 
 A public form without any protection fills up with junk. It's annoying at first, and it gets worse if you're on a plan that counts every submission.
 
 :::figure guard
-Junk stops at the gate, so it doesn't eat into your 50 or 100 free answers.
 :::
 
 You'll usually see one or more of these kinds of protection:
@@ -167,7 +164,7 @@ Prices checked November 2026.
 | [Google Forms](https://www.google.com/forms/about/) | Quick, simple forms | Free with a Google account | Comes with Google Workspace | Embed HTML |
 | [Formspree](https://formspree.io/) | Your own HTML form | 50 submissions a month | $10 a month, billed yearly | Your form posts to it |
 
-The free limits are further apart than they look in a table, so here are the four that give you a monthly number:
+The free limits are further apart than they look in a table, so here are the four that give you a monthly number. Tally only asks for fair use, and our trial gives you 250 in 30 days:
 
 :::chart
 title: Free answers you get each month
@@ -176,19 +173,17 @@ Fillout: 1,000
 Jotform: 100
 Cognito Forms: 100
 Formspree: 50
-note: Tally isn't here because its free plan has no monthly number, only fair use. Claritia's trial gives you 250 in 30 days.
 :::
 
 ## 1. Claritia
 
-We'll start with the honest catch, since you're here for free tools. [Claritia](/) is ours, and it has a 30-day free trial and no lasting free plan. If free forever is what you need, Tally or Fillout will serve you better.
+[Claritia](/) is an agentic marketing platform with email, social posts, forms and campaigns together. It's ours, and here's the honest catch, since you're here for free tools: it has a 30-day free trial and no lasting free plan. If free forever is what you need, Tally or Fillout will serve you better.
 
-It suits you if you run a small business and want the form and the email that follows it to come from the same place. You'll find email, social, forms and campaigns together here.
+It suits you if you run a small business and want the form and the email that follows it to come from the same place.
 
 You type a sentence about the form you need, or start from one of 1,000 templates. Then you paste one script tag into your page and choose how the form shows. Claritia also drafts your follow-up emails in your brand's voice, and they wait for your approval before they go out.
 
 :::window form
-You describe your form, and the questions appear. This is Claritia with sample data.
 :::
 
 At your bike shop, a repair request could get a reply within moments, saying when to expect a price and what to bring:
@@ -199,7 +194,6 @@ subject: Leo, we've got your squeaky brakes
 Hi Leo, thanks for writing. Squealing downhill is usually a quick fix, and you were right to ask.
 You'll have a price from us by noon tomorrow. When you come in, please bring the key if your lock is still on the frame.
 button: See where we are
-note: A sample reply that goes out while you're both busy with someone else's wheel.
 :::
 
 Neither of you has to put down a wrench to send it.
@@ -217,8 +211,6 @@ Neither of you has to put down a wrench to send it.
 - **CRM connections:** From Growth, each lead can also go to HubSpot and other CRMs.
 
 ![Claritia's share panel with a form link, the one-line embed code and display options](/assets/blog/ui/ui-forms-share.webp)
-
-*Claritia's share panel gives you the form link, the embed code and a choice of in page, popup, slide in, corner button or side tab.*
 
 ### Pros
 
@@ -248,7 +240,7 @@ If you run out of emails on a paid plan, you can add a pack of 10,000 more for $
 
 ## 2. Tally
 
-If you want a form that stays free however many people fill it in, you can stop scrolling around here. [Tally](https://tally.so/) is the one to try first. Your forms and submissions are both unlimited, within fair use.
+[Tally](https://tally.so/) is a form builder that stays free however many people fill in your form. Your forms and submissions are both unlimited, within fair use, so it's the one to try first.
 
 It works a lot like typing in a document. You write your questions, then insert blocks for things like:
 
@@ -291,7 +283,7 @@ You get two months off if you pay yearly.
 
 ## 3. Fillout
 
-Do you want more than one person building forms, without paying for each of you? [Fillout](https://www.fillout.com/) fits that well. Seats are unlimited, and the free plan gives you 1,000 responses a month.
+[Fillout](https://www.fillout.com/) is an online form builder that lets more than one person build forms without paying for each of you. Seats are unlimited, and the free plan gives you 1,000 responses a month.
 
 You can describe your form and let its AI build it, or drag the fields into place yourself. The basics are covered: logic, file uploads, payments and signatures. You also get a few things simpler builders leave out:
 
@@ -329,19 +321,18 @@ You can embed on every plan, so the free one is enough to get a form onto your s
 - **Pro:** $40 a month billed yearly, 5,000 responses.
 - **Business:** $75 a month billed yearly, unlimited responses.
 
-If you ever outgrow the free plan, it helps to see what each step buys you:
+If you ever outgrow the free plan, it helps to see what each step buys you when you pay for a year:
 
 :::stats
 title: Fillout responses you get each month
 1,000 | on Free
 2,000 | on Starter, at $15
 5,000 | on Pro, at $40
-note: Monthly prices with yearly billing.
 :::
 
 ## 4. Jotform
 
-A blank page isn't everyone's friend. If you'd rather edit a finished form than build one, you'll like [Jotform](https://www.jotform.com/). It has more than 20,000 templates, so there's probably one close to what you need.
+[Jotform](https://www.jotform.com/) is a drag and drop form builder with more than 20,000 templates. You'll like it if you'd rather edit a finished form than build one, because there's probably one close to what you need.
 
 It does a lot once you're in. With one drag and drop editor, you can:
 
@@ -383,7 +374,7 @@ The free plan is small, though. At 100 submissions a month, it suits you if your
 
 ## 5. Cognito Forms
 
-[Cognito Forms](https://www.cognitoforms.com/) can count, and that's the reason to pick it. It's the one for you if your form has to add something up, like a quote or an order. You can even take payments on the free plan.
+[Cognito Forms](https://www.cognitoforms.com/) is an online form builder that can count, and that's the reason to pick it. It's for you if your form has to add something up, like a quote or an order. You can even take payments on the free plan.
 
 You drag fields into place and write calculations for prices, totals and dates. Signatures and file uploads are covered as well, and your payments can run through Square, Stripe, PayPal or its own Cognito Pay.
 
@@ -395,7 +386,6 @@ Tune-up | Basic, $45 / *Full, $80*
 New brake pads | None / Front / *Front and back, $30*
 Your total | $110
 button: Send my order
-note: A sample order form with made-up prices. The total adds itself up, so you don't have to.
 :::
 
 For a hand-coded site like yours, the useful part is that you get two embed codes to choose from:
@@ -432,7 +422,7 @@ It can also handle what comes after your form, such as approval steps, generated
 
 ## 6. Google Forms
 
-You've almost certainly filled in one of these. [Google Forms](https://www.google.com/forms/about/) is fine for a quick form where looks don't matter much, and it's free with your Google account. It works well for things like:
+[Google Forms](https://www.google.com/forms/about/) is Google's tool for quick forms and surveys, and you've almost certainly filled in one. It's free with your Google account, and it's fine where looks don't matter much. It works well for things like:
 
 - A staff survey or a short poll
 - A club or class sign-up
@@ -470,7 +460,7 @@ It will still look like a Google Form when it gets there. On your bike shop's fr
 
 ## 7. Formspree
 
-[Formspree](https://formspree.io/) is for you if you like writing your own form and only need somewhere to send it. It has no visual editor. It's a form backend, which means it handles everything that happens after the button is pressed.
+[Formspree](https://formspree.io/) is a form backend, which means it handles everything that happens after the button is pressed. It has no visual editor. It's for you if you like writing your own form and only need somewhere to send it.
 
 You write the HTML or JavaScript, then point the form's action at your Formspree address. From there, Formspree can:
 
@@ -489,7 +479,6 @@ You: Could you add a repair form to our site? We'd like it to email us
 Kim: Sure, I'll write the form. Can you make a Formspree account and send me the address it gives you?
 You: That's all you need from me?
 Kim: That's all. It goes in one line, and the form will match the rest of your page
-note: A sample chat with the friend who built your site.
 :::
 
 You'd get a form that looks exactly like the rest of your page, and Kim gets a free tube change.
@@ -562,7 +551,6 @@ That's the moment you find out whether the text is big enough and the button is 
 
 :::photo woman-scarf-phone
 note: form | Repair request | Fits on one small screen
-Many people will meet your form on a phone, so it's a good place for you to meet it too.
 :::
 
 ## Which free HTML form builder should you pick?

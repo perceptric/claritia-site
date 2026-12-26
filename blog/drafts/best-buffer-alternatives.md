@@ -53,8 +53,9 @@ series: Buffer Team | Loomly Starter
 5 channels: 60 | 65
 8 channels: 96 | 65
 10 channels: 120 | 65
-note: Both billed monthly. Loomly Starter covers up to 12 accounts and 3 people. Buffer prices channels past 10 at a lower rate. Read on December 22, 2026.
 :::
+
+Both billed monthly. Loomly Starter covers up to 12 accounts and 3 people. Buffer prices channels past 10 at a lower rate. Read on December 22, 2026.
 
 Two gaps also come up as a team grows:
 
@@ -105,8 +106,6 @@ We read the pricing and feature pages of each tool to build this list. We haven'
 Think about the last thing you promoted. There was probably a post, an email to your list and a page where people signed up. With [Claritia](/) you describe the goal in one line, and it drafts all of those for one calendar. Nothing goes live until you say yes.
 
 ![A holiday coffee post in Claritia, written a different way for each network](/assets/blog/ui/ui-social-posts.webp)
-
-*The same news, written four ways. The coffee brand is sample data.*
 
 Here's where the money can work out for a team with five channels:
 

@@ -73,8 +73,9 @@ unit: $
 series: Mailgun and Mailchimp | Loops | Claritia
 Year one: 75 | 49 | 59
 Year three: 135 | 49 | 99
-note: Read on December 22, 2026. The pair is Mailgun Basic ($15) or Foundation ($35) plus Mailchimp Standard ($60 or $100). Claritia is Growth plus extra emails, for 20,000 and 70,000 a month.
 :::
+
+Read on December 22, 2026. The pair is Mailgun Basic ($15) or Foundation ($35) plus Mailchimp Standard ($60 or $100). Claritia is Growth plus extra emails, for 20,000 and 70,000 a month.
 
 Mailchimp is the bigger half of the pair both times. Dropping to its Essentials plan brings the totals down to $60 and $110, if four-step automations are enough.
 
@@ -95,8 +96,6 @@ Lots of businesses do, and it works well with a bit of care up front.
 If the same person fixes the booking email and writes the news, that person is doing double work in two tools. [Claritia](/) gives them one. The booking confirmation, the welcome email and the spring offer share a design library, and the app sends its part through an API.
 
 ![Three emails and a two-day wait, set up as a welcome series in Claritia](/assets/blog/ui/ui-email-workflow.webp)
-
-*A welcome series that starts with a new Shopify customer. The coffee brand is sample data.*
 
 It also covers what sits around the emails: the sign-up form on your site, the posts that point to it and the plan that ties them together. No campaign or newsletter leaves until an owner approves it.
 

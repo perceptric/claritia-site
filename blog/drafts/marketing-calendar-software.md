@@ -69,8 +69,6 @@ Claritia puts a whole campaign on one calendar. Each entry is the real thing, so
 
 ![Five days in Claritia with emails, posts and a form for a spring menu](/assets/blog/ui/ui-campaigns-calendar.webp)
 
-*Nine pieces across one week. The brand is sample data.*
-
 You can also view the same campaign as a table, a board or a timeline, which helps if some of your team thinks in lists. Nothing leaves until an owner approves it, so a full calendar can't surprise you.
 
 It publishes to LinkedIn, Instagram, X and Facebook. If TikTok, YouTube or Pinterest matters to you, CoSchedule is the better choice of the two. It's also lighter than a true project tool, so a team juggling budgets, timesheets and long chains of tasks will want Asana or ClickUp for that side.

@@ -47,7 +47,7 @@ Prices checked November 2026.
 
 ## What is Google Forms?
 
-[Google Forms](https://www.google.com/forms/about/) is the one you've almost certainly used already. It's Google's own tool for quick forms and surveys, it's part of Google Workspace, and it's at its best when you need answers today from people you already know.
+[Google Forms](https://www.google.com/forms/about/) is Google's own tool for quick forms and surveys, and it's part of Google Workspace. You've almost certainly used it already. It's at its best when you need answers today from people you already know.
 
 There's very little for you to learn. You drag your questions into order, share the form by email, link or embed, and people can answer on any device. After that, you can:
 
@@ -67,14 +67,13 @@ Your name | Owen
 December 24 | *Morning* / Afternoon / I'm away
 December 26 | Morning / *Afternoon* / I'm away
 button: Send
-note: A plain staff form like this is all you need for the holiday plan (a sample).
 :::
 
 A Google Form gets you the answer, and the replies land in a sheet your whole team can see. It took you a few minutes, and nobody minded what it looked like.
 
 ## What is Jotform?
 
-What if you need more than answers, such as money, a signature or a file? That's where [Jotform](https://www.jotform.com/) comes in. It's drag and drop, so you don't need to write code, and it's used by businesses, schools, nonprofits and public agencies.
+[Jotform](https://www.jotform.com/) is a drag and drop form builder for when you need more than answers, such as money, a signature or a file. You don't need to write code, and it's used by businesses, schools, nonprofits and public agencies.
 
 It covers a lot of ground, so here are the parts you're most likely to use:
 
@@ -134,7 +133,6 @@ title: Where Jotform's free plan stops
 100 | submissions a month
 500 | submissions stored in total
 10 | payments a month
-note: Jotform's Starter plan, checked November 2026. You'd hit whichever comes first.
 :::
 
 If you do need to pay, there's some help. Jotform gives you a 30-day money back guarantee on paid plans, and up to 50% off if you're a nonprofit or a school.
@@ -175,7 +173,6 @@ Jotform works on single fields as well as pages. Based on the answers, your form
 So if a dog takes medication, your form could show two extra questions about it right there, and send a copy to whoever handles your medicine cabinet. In Google Forms, you'd have to give those questions their own section.
 
 :::figure logic
-"Does your dog take any medicine?" A yes brings up two more questions. Everyone else carries on.
 :::
 
 As for question types, Google Forms gives you the core set: short answers, paragraphs, multiple choice, checkboxes, dropdowns, file uploads, linear scales, ratings, grids, dates and times. With Jotform you also get fields that Google Forms lacks, like payments and signatures.
@@ -198,7 +195,6 @@ Priya: Hi, your form wants me to sign in to Google before I can add Biscuit's va
 You: Oh no, sorry about that. Could you email me a photo of it?
 Priya: Sure. Is the form still okay without it?
 You: It is. I'll add it to Biscuit's file myself.
-note: A sample chat. It's a kind fix, and you'd be doing it by hand each time.
 :::
 
 Jotform covers all three for you, and its free plan includes:
@@ -278,14 +274,13 @@ You don't have to settle on one, either. At your daycare, you could keep Google 
 
 :::photo pug-in-tie
 note: check | Biscuit's first day | Signed, paid and vaccinated
-Everyone's a little nervous on day one. It helps when your paperwork is already done. (The card is a sample.)
 :::
 
 But what about someone who only asks for a price and hasn't decided yet? They need a reply from you more than they need a signature, and that's a different kind of form.
 
 ## Claritia as an alternative to Google Forms and Jotform
 
-[Claritia](/) is our own tool, and it's made for forms that start a conversation with a customer. Along with forms, you get email, social posts and campaigns, so the people who fill in your form can get a series of follow-up emails from the same place.
+[Claritia](/) is our own agentic marketing platform, and its forms are made to start a conversation with a customer. Along with forms, you get email, social posts and campaigns, so the people who fill in your form can get a series of follow-up emails from the same place.
 
 You can describe a form in a sentence or start from one of 1,000 templates. Claritia writes the follow-up emails in your brand's voice, and you approve them before anyone gets one. You'll find everything the forms can do on the [Claritia Forms](/products/forms) page.
 
@@ -298,7 +293,6 @@ What you'd gain depends on where you're coming from:
 - **Either way:** You get conditional logic, calculations and hidden fields for UTM tags (they record which campaign someone came from) on every plan. Stripe payments, e-signatures and sending leads to your CRM start on Growth.
 
 :::window agentic
-You say what the email's about, and you get versions in your own voice to choose from. This is Claritia with sample data.
 :::
 
 Your 30-day free trial gives you 250 submissions and unlimited teammates. Growth is $49 a month ($39 billed yearly) and has 2,000 submissions a month. You can compare the plans on our [pricing](/pricing) page.

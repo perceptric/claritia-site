@@ -68,8 +68,9 @@ series: Flodesk Email | MailerLite Comfort | Claritia
 5,000 people: 46 | 49 | 59
 10,000 people: 46 | 89 | 79
 25,000 people: 46 | 179 | 119
-note: All billed monthly. Flodesk and MailerLite read on December 22, 2026. Claritia assumes four emails a month to everyone.
 :::
+
+All billed monthly. Flodesk and MailerLite read on December 22, 2026. Claritia assumes four emails a month to everyone.
 
 Say you run a pottery studio with 1,200 people on your list. A tool like MailerLite would cost you $33 at the 2,500 size, so Flodesk is $13 more for now. If you're adding 300 people a month from classes and markets, though, you'd pass 5,000 in a little over a year. From then on Flodesk is the cheaper one, and the gap widens as you grow.
 
@@ -126,8 +127,6 @@ That's billed monthly, with everyone on the list getting four emails a month. Pa
 What you get for the money is different too. Claritia plans a whole [campaign](/platform/campaigns) from one line: the emails, the sign-up form and the social posts, which can go to LinkedIn, Instagram, X or Facebook. It has no checkout pages of its own, although its forms can take a Stripe payment.
 
 ![A spring menu campaign in Claritia, spread over Monday to Friday with emails, posts and a form](/assets/blog/ui/ui-campaigns-calendar.webp)
-
-*One line at the top became nine pieces on a calendar. The restaurant and its menu are sample data.*
 
 ## FAQs about Flodesk pricing
 

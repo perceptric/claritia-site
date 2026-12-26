@@ -54,8 +54,9 @@ Mailgun Foundation: 5
 SendGrid Essentials: 3
 Mailgun Basic: 1
 MailerSend Hobby: 1
-note: Read on December 22, 2026. Amazon SES and Claritia don't give a number of days on their pricing pages, so ask before you rely on it.
 :::
+
+Read on December 22, 2026. Amazon SES and Claritia don't give a number of days on their pricing pages, so ask before you rely on it.
 
 ### 2. Check what happens at the limit
 
@@ -92,8 +93,6 @@ Where it says "about," we took a smaller plan and added its listed price for ext
 Most services here treat your receipt as a piece of code. [Claritia](/platform/email) treats it as part of your brand. The receipt sits in the same library as your newsletter, so when your logo or colors change, whoever runs marketing can update both that afternoon.
 
 ![A coffee shop's order receipt in Claritia, with the API call above a live log](/assets/blog/ui/ui-email-transactional.webp)
-
-*Logs show who got each email and who opened it. The shop and orders are sample data.*
 
 A small Shopify store can go further. Each order can set off a thank-you, then a "how was it?" note a week later, without extra code.
 

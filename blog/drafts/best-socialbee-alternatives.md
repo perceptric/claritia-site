@@ -37,8 +37,9 @@ series: SocialBee Accelerate | SocialPilot
 3 people: 69 | 80
 5 people: 89 | 80
 6 people: 99 | 85
-note: Billed monthly. SocialBee is $49 plus $10 for each extra person. SocialPilot is Business up to 2 people, then Agency. Both hold at least 10 accounts here. Read on December 22, 2026.
 :::
+
+Billed monthly. SocialBee is $49 plus $10 for each extra person. SocialPilot is Business up to 2 people, then Agency. Both hold at least 10 accounts here. Read on December 22, 2026.
 
 So with three or four people, SocialBee is the better deal of the two. That's worth knowing before you spend a weekend moving.
 
@@ -70,8 +71,6 @@ We listed what SocialBee is known for, which is categories, repeats and unlimite
 Recycling helps when you have good posts and no time. [Claritia](/platform/social) takes a different route to the same problem. You tell it what's new, such as "places left on the Saturday beginners' class," and it drafts fresh posts for each network, an email to parents and a sign-up form.
 
 ![Three saved notes in Claritia about a coffee brand's voice, its readers and its spring goal](/assets/blog/ui/ui-ai-notes.webp)
-
-*Claritia keeps notes on your voice and goals, and you can edit them. The brand is sample data.*
 
 **Where it falls short:** YouTube, TikTok and Pinterest aren't covered, so our swim school would have to upload its videos somewhere else. There's no way to put a post on repeat. The sixth account also means a move to Pro at $149, which is a lot if you'd never use the 50,000 emails. And if that café opens as a brand of its own, it would need a second plan.
 

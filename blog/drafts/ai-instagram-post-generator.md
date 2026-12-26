@@ -70,8 +70,6 @@ We looked for tools that say on their own site that they create social posts wit
 
 ![Brand notes in Claritia, with how the company sounds and who it writes for](/assets/blog/ui/ui-ai-notes.webp)
 
-*The notes explain how to write for this brand. It's a sample company, and you can change every line of your own.*
-
 **Makes:** captions, plus emails, forms and pages.
 
 **Doesn't make:** we don't offer it as a picture generator, so plan on using your own photos. If you want AI images, look at SocialBee or Predis.ai.

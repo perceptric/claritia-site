@@ -135,8 +135,6 @@ Money aside, Klaviyo is the stronger tool for a store that lives on detailed cus
 
 ![A Claritia workflow that welcomes new Shopify customers with three emails](/assets/blog/ui/ui-email-workflow.webp)
 
-*A welcome workflow in Claritia. Northwind Coffee is a sample brand with sample data.*
-
 ## How to move from Klaviyo to another email tool
 
 The order matters more than the tool here, so try it like this:

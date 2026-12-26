@@ -200,8 +200,9 @@ series: Klaviyo Email | Claritia
 10,000 people: 150 | 79
 25,000 people: 400 | 119
 50,000 people: 720 | 189
-note: Claritia is Growth ($49 a month, 10,000 emails) plus extra email packs. Klaviyo's prices were read on December 22, 2026, and include up to ten emails per person.
 :::
+
+Claritia is Growth ($49 a month, 10,000 emails) plus extra email packs. Klaviyo's prices were read on December 22, 2026, and include up to ten emails per person.
 
 Klaviyo costs less for a small list, and the two meet somewhere under 2,500 people. After that, paying by the email gets cheaper as the list grows.
 
@@ -219,8 +220,6 @@ The Growth plan also includes:
 Nothing goes out until you approve it.
 
 ![Claritia writing two versions of a holiday email in a coffee brand's colors](/assets/blog/ui/ui-email-write.webp)
-
-*Claritia drafts two versions of an email from one request. The brand is sample data.*
 
 **Where Klaviyo is the better choice:** text messages built in and deep store data. On Growth, Claritia can write to someone after a [Shopify](/integrations/shopify) order, or when a checkout sits unfinished for an hour. It can't react to products people only looked at, and texts need your own Twilio account.
 

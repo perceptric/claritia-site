@@ -96,8 +96,6 @@ Those last two do the most for someone deciding whether to come tomorrow.
 
 ![A shared list of tasks in Claritia, with some done and one waiting for a yes](/assets/blog/ui/ui-campaigns-team.webp)
 
-*Each helper can see their own job and what's still waiting. The brand here is sample data.*
-
 ## Who should manage social media for a church
 
 A small team should, with one person checking everything before it goes out. Church teams change often, so write the roles down on one page. You need four, and one person can hold two of them:
