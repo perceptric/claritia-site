@@ -44,3 +44,5 @@ Price a month, billed yearly (from the page's calculator):
 **Good at:** the same main tools on both paid plans; no MailerLite logo on paid plans; MCP; paid newsletters.
 **Limits to know:** Free automations stop at 5 steps. Power's unlimited sending follows a fair use policy up to 200,000 subscribers. Only admins can export (CSV). A deleted account can't be reopened after 25 days.
 **Not on the page:** one clear rule for Comfort's send limit: one answer says you move up a tier, another says you upgrade or wait.
+
+**Added December 26, 2026** (from search results quoting the company's own pages, so open the page before leaning on it): Paid plans only: feed (RSS) newsletters and the AI helper; a prompt-to-email tool is in beta. Abandoned cart emails work with WooCommerce, for people who agreed to marketing. Nonprofit proof: a 501(c)(3) document in the US, or an official government document in Europe.

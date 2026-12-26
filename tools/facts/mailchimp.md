@@ -34,3 +34,5 @@ Price a month, billed monthly, before any sale (from the page's calculator):
 **Good at:** 300+ integrations; ready-made templates; pay-as-you-go credits; an MCP server for Claude and ChatGPT.
 **Limits to know:** Free stops sending past its limits. Essentials has no generative AI and can't send custom-coded templates. The page calls the MCP server free on every plan, but a footnote limits the ChatGPT and Claude connectors to Standard and Premium.
 **Not on the page:** when the sale ends, what Premium's $350 becomes later (the page says "for 12 months" and leaves the next price blank), pay-as-you-go prices, extra block prices, annual prices (ask sales).
+
+**Added December 26, 2026** (from search results quoting the company's own pages, so open the page before leaning on it): The nonprofit discount isn't applied to past payments.

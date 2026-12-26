@@ -24,3 +24,5 @@ Pro and Enterprise fees are per account, per region.
 
 **Limits to know:** It's built for developers. On Essentials, dedicated IPs and address checks ($0.01 each) are add-ons.
 **Not on the page:** a campaign editor, sign-up forms or contact lists, sending limits for new accounts, and support costs.
+
+**Added December 26, 2026** (from search results quoting the company's own pages, so open the page before leaning on it): SES can keep a contact list and host an unsubscribe page once a developer sets it up.

@@ -30,3 +30,5 @@ Prices: Price a month, billed monthly (billed yearly).
 **Good at:** unlimited sends on every plan; landing pages and popups from the first plan; webinars and courses in the same tool; 150+ integrations.
 **Limits to know:** Starter has 1 automation and no abandoned cart emails or funnels. Webinars and the website builder start at Creator. Texts and transactional email are listed only under Enterprise.
 **Not on the page:** prices for other list sizes, users per plan, webinar size, what happens past your list size. The page's description says "from $13.30/mo", but no plan card shows how to get that price.
+
+**Added December 26, 2026** (from search results quoting the company's own pages, so open the page before leaning on it): Starter has a welcome series plus one automation of your own. There's an AI campaign tool; its help pages disagree on whether Starter gets three uses.

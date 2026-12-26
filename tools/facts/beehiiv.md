@@ -29,3 +29,5 @@ Price a month, billed monthly (billed yearly), from the page's calculator:
 **Good at:** unlimited sends on every plan; ways to earn from a newsletter; CSV export of posts and subscribers on every plan.
 **Limits to know:** Free has no automations, A/B tests or paid subscriptions. Lite keeps beehiiv's branding and stops at 100,000 subscribers; Pro stops at 250,000. Free shows 30 days of analytics, Lite 12 months. Export links last 24 hours, and exporting by API needs a paid plan.
 **Not on the page:** how subscribers are counted, what happens when you outgrow a plan.
+
+**Added December 26, 2026** (from search results quoting the company's own pages, so open the page before leaning on it): The AI editor tools are for paid plans only.

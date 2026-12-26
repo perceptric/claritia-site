@@ -40,3 +40,5 @@ Pro billed monthly: $10 (worked out from "Save $12" a year, which matches "Save 
 
 **Limits to know:** Starter has one user, one form, one landing page, 30 days of reports and EmailOctopus branding.
 **Not on the page:** how many subscribers the $9 price covers, prices for bigger lists, whether automations and smart timing are on the free plan (the table's ticks weren't saved), and whether unsubscribed people count.
+
+**Added December 26, 2026** (from search results quoting the company's own pages, so open the page before leaning on it): Pro allows 10 emails a month per subscriber on emailoctopus.com/the-facts (50,000 for 5,000 people), though another page of theirs says unlimited.

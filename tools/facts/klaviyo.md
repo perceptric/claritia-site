@@ -32,3 +32,5 @@ Price a month, billed monthly (from the page's calculator):
 **Good at:** flows; predicted customer value; 400+ integrations; an MCP server; add-ons for help desk and AI support.
 **Limits to know:** On Email, reviews stop at 50 orders a month and social marketing at 250 profiles. Personalization is extra, from $100 a month.
 **Not on the page:** what happens past the profile or send limit, whether suppressed profiles count, annual discounts (the questions are there, the answers weren't saved). blog-facts.md has rules from Klaviyo's help pages.
+
+**Added December 26, 2026** (from search results quoting the company's own pages, so open the page before leaning on it): Composer (its AI agent) plans campaigns from store data, and you approve each step.

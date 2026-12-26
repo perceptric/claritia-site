@@ -33,3 +33,5 @@ Price a month, billed yearly (from the page's calculator):
 **Good at:** automation on every plan; AI that builds campaigns and automations; free contact migration; chat and ticket support.
 **Limits to know:** Starter has no generative AI or cross-channel marketing. Starter and Plus have no conditional content or predictive sending. CRM pipelines are a paid add-on from Plus up.
 **Not on the page:** month-to-month prices, whether unsubscribed contacts count, the cost of extra users or credits, prices over 50,000 contacts.
+
+**Added December 26, 2026** (from search results quoting the company's own pages, so open the page before leaning on it): The site says "Nothing changes until you approve it" about its weekly account check.

@@ -33,3 +33,5 @@ The page shows one price for each paid plan next to a "Pay monthly / Pay yearly,
 - Version history: 30 days on Pro, 90 on Business
 
 **Not on the page:** the fair use numbers, what happens if you pass them, payment processors other than Stripe, any HubSpot or Salesforce connection.
+
+**Added December 26, 2026** (from search results quoting the company's own pages, so open the page before leaning on it): The free plan has no team members.

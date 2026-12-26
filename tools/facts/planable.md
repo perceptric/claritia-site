@@ -32,3 +32,5 @@ How we know it's yearly: yearly gives 2 months free, and the add-on prices besid
 **Good at:** approvals on every plan; comments and suggested edits on the post; one-time links for outside feedback; AI tools can connect through MCP.
 **Limits to know:** post and page caps on Basic and Pro. Analytics and the inbox cost extra.
 **Not on the page:** monthly prices for Basic and Pro, the network list, nonprofit discount.
+
+**Added December 26, 2026** (from search results quoting the company's own pages, so open the page before leaning on it): The free 50 posts count one post per network, so the same post on Facebook and Instagram uses two.

@@ -27,3 +27,5 @@ Raw: grammarly.txt
 - Sentence rewrites and tone changes start at Pro.
 
 **Not on the page:** the length of the Pro trial, what happens when prompts run out, education discounts, social networks or email tools it connects to, images, an approval step.
+
+**Added December 26, 2026** (from search results quoting the company's own pages, so open the page before leaning on it): Has a Citation Finder that checks claims against sources, so don't say it can't check facts.

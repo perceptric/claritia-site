@@ -31,3 +31,5 @@ Prices: Price a month, billed monthly. Paying yearly takes 10% off. A sale gives
 **Good at:** unlimited users on every plan; unlimited sending from Essentials; agency tools such as client billing and private labeling; 250+ integrations; a connector for Claude.
 **Limits to know:** Lite caps monthly sends (2,500 at 500 contacts) and only gets some core features. Phone support and send time optimization start at Premier. Below Premier, the website builder is $10 a month extra.
 **Not on the page:** readable prices. The price digits run together with no decimal point, so a person should read the page before quoting any. Also missing: a lasting free plan, and whether unsubscribed contacts count.
+
+**Added December 26, 2026** (from search results quoting the company's own pages, so open the page before leaning on it): The Salesforce connection is a separate app by Beaufort 12, from $25 a month for up to 10,000 active subscribers (beaufort12.com/campaignmonitor/pricing). It shows opens and clicks on Salesforce leads and contacts.

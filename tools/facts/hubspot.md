@@ -16,3 +16,5 @@ Raw: hubspot.txt, hubspot.home.txt, x-hs-cat.txt, h-hubspot-cancel.txt, h-hubspo
 **Good at:** marketing and CRM in one place; ad accounts; AI agents; 2,000+ integrations.
 **Limits to know:** Social media, A/B tests and lead scoring start at Professional; approvals need Enterprise. AI agents use HubSpot Credits: 500, 3,000 or 5,000 a month by plan, then $10 per 1,000. Unused credits don't roll over.
 **Not on the page:** the price of extra contact tiers, when the Starter sale ends. An extra Professional seat is "from $45" on the pricing page and $50 in the catalog.
+
+**Added December 26, 2026** (from search results quoting the company's own pages, so open the page before leaning on it): The 40% nonprofit discount is for new customers in North America, Australia and New Zealand, with other regions in a pilot. Its nonprofit page names Donorbox, Fundraise Up and GoFundMe Pro.
