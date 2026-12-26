@@ -8,9 +8,11 @@ date: 2027-06-07
 
 Content repurposing means taking something you've already made and adapting it for another channel. For example, one marketing email can become several social media posts.
 
-Most small teams write every email and every post from the beginning. That takes a lot of time, and each email is only seen by the people on the list. A useful tip or customer story inside it never reaches the followers on social media.
+Most small teams write every email and every post from the beginning. On Tuesday someone writes an email and sends it. On Wednesday the same person opens Instagram and wonders what to post. The answer is usually in the email they've just sent, but nobody thinks of looking there, because the email feels finished.
 
-This guide shows how to turn one email of about 200 words into eight posts for LinkedIn, Instagram, X and Facebook. Each post is written out in full, with an explanation of what changed and why.
+That has two costs. The first is the time it takes to come up with a new idea every day. The second is easier to miss. An email is only seen by the people on the list, so a useful tip or a customer story inside it never reaches the followers on social media, even though it would interest them just as much.
+
+This guide shows how to turn one email of about 200 words into eight posts for LinkedIn, Instagram, X and Facebook. It starts with the email itself and explains how to divide it into parts and match each part to a network. Then each of the eight posts is written out in full, with an explanation of what changed and why.
 
 ## Key takeaways
 
@@ -22,7 +24,7 @@ This guide shows how to turn one email of about 200 words into eight posts for L
 
 ## The email used in this example
 
-The example is a sample workshop that repairs wooden furniture and has 1,100 email subscribers. It sent this email on Tuesday, June 8, to invite people to a free chair check on Saturday.
+The example is a sample workshop that repairs wooden furniture and has 1,100 email subscribers. It sent this email on Tuesday, June 8, to invite people to a free chair check on Saturday. Read it once as a subscriber would, because the rest of the guide takes it apart.
 
 :::copy The original email
 **Subject:** Is your wobbly chair worth repairing?
@@ -45,11 +47,15 @@ Which chair in your home needs the most attention? Reply and tell us. We read ev
 [Workshop name], [address]
 :::
 
-This email is easy to repurpose because it has five separate parts: a test, a warning, a story, an offer and a question. Each one makes sense to someone who hasn't read the others.
+This email is easy to repurpose because it has five separate parts: a test, a warning, a story, an offer and a question. Take the warning about screws as an example. You don't need to know about Ruth, the test or Saturday to understand it. The same is true of the other four, so each of them could stand alone in front of someone who never received the email.
 
-Some emails have less to work with. A short notice about new opening hours may only give you one or two posts.
+They're also different in kind. The test is useful, the story is personal, the offer asks for something and the question invites an answer. If all five parts had been arguments for bringing in a chair, eight posts would feel like eight advertisements. Because they're different, the workshop can write about the same subject for a week and still have something new to say each day.
+
+Some emails have less to work with. A short notice about new opening hours may only give you one or two posts, and there's no need to stretch it. If your emails are usually like that, include one tip, one story or one question in the next one. It makes the email better, and it gives you something to post.
 
 ## How to repurpose an email into social posts
+
+It helps to do the work in four steps, and to finish each one before you start the next. The first two are decisions about what to say and where, and the third is the writing. The last one is about dates.
 
 :::steps
 title: From one email to a week of posts
@@ -63,11 +69,13 @@ cal | Spread the posts over a week | With one left open
 
 Read the email and ask one question about each part: would this make sense to someone who hasn't read the rest? If the answer is yes, add it to a list. If not, leave it out.
 
-Do this before you choose a network. If you start with the network, you're more likely to try to fit the whole email into one post.
+In the sample email, the sentence "The chair is now back at her table" doesn't pass the test by itself, because a reader wouldn't know whose chair it is. The whole paragraph about Ruth does. This tells you how large a part should be: long enough to be understood, and no longer.
+
+Make this list before you choose a network. If you begin with "we need a LinkedIn post", you're likely to look at the whole email and try to fit all of it into one post. The result mentions the glue, the screws, Ruth and the free check, and a reader who scrolls past it won't remember any of them. If you begin with the parts, each post already has one clear subject.
 
 ### Step 2: Match each part to a network
 
-Decide what the reader gets from each part, then choose where it fits best. This is the list for the sample email:
+For each part on the list, decide what the reader gets from it. That usually tells you where it fits. Something people can do at home is worth saving, and Instagram can show the steps in pictures. A question needs an audience that likes to answer, so it goes to Facebook. A lesson that also applies to other kinds of work suits LinkedIn. This is the full list for the sample email:
 
 | Part of the email | What the reader gets | Becomes | Goes out |
 |---|---|---|---|
@@ -78,11 +86,21 @@ Decide what the reader gets from each part, then choose where it fits best. This
 | The free check on Saturday | A reason to visit | Facebook post, X post | Fri, Sat |
 | (Not in the email) | The results of the event | LinkedIn post | Mon |
 
-The last row is empty when the email goes out. The workshop doesn't know yet how Saturday will go, but it keeps a place for the results.
+Two of the parts appear twice, on different networks. The test works as a short text on X and as a set of pictures on Instagram, and the offer is useful both the day before the event and during it. This is how five parts become seven posts.
 
-### Step 3: Spread the posts over a week
+The eighth is in the last row, and it's empty when the email goes out. The workshop doesn't know yet how Saturday will go, but it keeps a place in the plan for the results. People who saw the invitation may well wonder what happened, and without a reserved place, the busy Monday after an event is when that post is most likely to be forgotten.
 
-Give each day a different part of the email:
+### Step 3: Rewrite the opening and the request
+
+An email and a post meet the reader in different situations. Someone who opens an email has already chosen to read it, so "Hi there" is a normal way to begin. Someone looking at a social network hasn't chosen anything yet, and the first line has to tell them what they'd get by stopping.
+
+The request at the end changes for a similar reason. "Reply and tell us" makes sense in an inbox. On Facebook the reader would leave a comment, and on Instagram they might save the post for later. For each post, ask what a person can easily do at that moment, and ask for that.
+
+The middle can often stay close to the original. You've already found a clear way to explain the test, so there's no benefit in finding a second one. The eight examples below show how much changes in practice.
+
+### Step 4: Spread the posts over a week
+
+If all eight posts went out on Tuesday, a person who follows the workshop on three networks would see the same subject again and again in one day, and nothing for the rest of the week. Give each day a different part of the email instead:
 
 :::week
 title: One email, eight posts
@@ -97,11 +115,15 @@ Sat | x | Open until noon | The offer
 Mon | linkedin | What we saw on Saturday | The results
 :::
 
+The order follows the purpose of the email. The warning, the test and the question come first, on Wednesday and Thursday, so people have learned something from the workshop before it asks them to visit. Ruth's story follows on Friday and shows what a repair can do. The offer goes out the same day, when the event is close enough to plan for. By Monday there's news to share.
+
 ## 8 social media posts from one email
+
+These are the posts in the order they go out. Each comes with a short explanation, because the reasons will be more useful to you than the wording. Your email won't be about chairs.
 
 ### 1. LinkedIn: the warning as a business lesson
 
-People use LinkedIn for work, so the post connects the repair to a problem that many businesses have.
+People use LinkedIn for work, and few of them are there to learn about glue. The warning about screws needs a reason to matter to somebody who has never repaired a chair. The post finds it by looking at what the warning is really about, which is a quick solution that causes a larger problem later. Many businesses have one of those.
 
 :::copy LinkedIn, Wednesday
 A quick fix turned a two-hour repair into two days of work.
@@ -115,11 +137,13 @@ In our workshop, it's the booking system. We still use three paper notebooks, an
 Which quick fix does your business need to replace?
 :::
 
-The first line states the result, so people know what the post is about before they open it. There's no link, because the goal is to start a conversation in the comments.
+The first line states the result, so people know what the post is about before they open it. The paragraph about the booking system matters most. The workshop admits to a quick fix of its own, and that makes the question at the end easier to answer. If a business asks others about their mistakes without mentioning one, few people will want to go first.
+
+There's no link in the post, because its goal is to start a conversation in the comments. A link would send readers away at the moment they might have answered.
 
 ### 2. X: the test
 
-X has a character limit, so this post keeps only the most useful part.
+X has a character limit, so there's no space for an introduction, a story and a tip. The post keeps only the part that helps the reader, which is how to check a chair.
 
 :::copy X, Wednesday
 Is your chair wobbly? Check it before you throw it out.
@@ -129,11 +153,13 @@ Hold the top of the back and rock it from corner to corner. If the legs move but
 Don't use screws. They split the wood.
 :::
 
-The post is under 280 characters and gives the full tip without a link. People can use it or share it without leaving the app.
+It's under 280 characters and contains the whole tip. Somebody with a wobbly chair can read it, walk over to the chair and try it, without opening another page. That is also what makes the post worth sharing. A person can pass it to a friend and know that the friend will get something useful, and the workshop's name travels with it.
+
+Compare this with "We've written about how to check a wobbly chair. Read our newsletter to find out how." It's just as short, but the reader has to do something before they get any benefit, and most won't.
 
 ### 3. Instagram: the test in five slides
 
-The email explains the test in one paragraph. Pictures make the steps easier to follow.
+The email explains the test in one paragraph. A reader has to imagine what "rock it gently from corner to corner" looks like, and it's easy to imagine it wrongly. On Instagram the workshop can show it. Each step gets its own slide, with a photo of the movement and a few words.
 
 | Slide | Text on the slide | Picture |
 |---|---|---|
@@ -143,6 +169,10 @@ The email explains the test in one paragraph. Pictures make the steps easier to 
 | 4 | The legs move and there are no cracks? The glue is dry, and it can be repaired | A joint, close up |
 | 5 | Cracks near the joints? Stop using it and ask someone to look at it | A split joint |
 
+The first slide does the work of a first line: it asks the question that the owner of an old chair is likely to have. The fourth and fifth give the two possible results. Without the fifth, someone with a cracked chair would finish the test and not know what to do.
+
+The caption doesn't need to repeat the steps, so it can add what the slides leave out:
+
 :::copy Instagram caption, Thursday
 Save this test for the next time a chair starts to wobble.
 
@@ -151,11 +181,11 @@ The glue in old joints dries out after a few decades, so a wobble doesn't mean t
 If you aren't sure about yours, bring it to our workshop on Saturday, 9 to noon. We'll check it for free. Directions are in our bio.
 :::
 
-The caption asks people to save the post, because they'll need it later. The directions are in the bio because links in Instagram captions can't be clicked.
+It opens by asking people to save the post, because the right time to use this test is the next time a chair starts to wobble, and that may be months away. It then explains why a wobble isn't the end of a chair, and mentions the free check for anyone who has one now. The directions are in the bio because links in Instagram captions can't be clicked.
 
 ### 4. Facebook: the question
 
-The last line of the email becomes a complete post:
+In the email, the question about chairs was the last line, and some readers will have finished before they reached it. On Facebook it becomes a complete post:
 
 :::post facebook
 from: Your furniture workshop
@@ -165,9 +195,13 @@ Ours is a kitchen chair by the back door. One leg is loose, and we've been meani
 Tell us about yours in the comments. Photos are welcome.
 :::
 
-The workshop answers its own question first. This shows people what kind of reply to leave and makes it easier to respond.
+The workshop answers its own question first. This is a small addition, but it changes how the post feels. A bare question from a business can sound like a survey. When the workshop admits that its own kitchen chair has been waiting since last year, it shows people what kind of answer to leave, and it tells them that nobody will judge the state of their furniture.
+
+The answers are useful as well. If several people describe the same kind of damage, the workshop knows what its next email could explain.
 
 ### 5. Instagram: the customer story
+
+In the email, Ruth's story supported the warning about screws. In this post it's the subject, so it begins with the detail that makes people care about the chair, which is when her father bought it.
 
 :::post instagram
 from: Your furniture workshop
@@ -177,9 +211,13 @@ When it came to us, it had four screws in the joints and a split beside each one
 Thank you, Ruth, for letting us share it.
 :::
 
-Ask the customer for permission again before you publish a story like this. Someone who agreed to appear in an email may not want the same story on a public page.
+Notice what was left out. There's no mention of Saturday's event and no advice about glue. A reader who has just learned that a chair from 1962 is back at the kitchen table already understands what the workshop does and how carefully it works. An invitation at the end would make the story look like an excuse for the invitation.
+
+Ask the customer for permission again before you publish a story like this. Ruth agreed to appear in an email to 1,100 subscribers. A public page is different, because anyone can see it, including people who know her, and she may not want that.
 
 ### 6. Facebook: the offer
+
+This is the first post whose only purpose is to bring people to the workshop. It goes out on Friday, when people are deciding what to do on Saturday.
 
 :::copy Facebook, Friday
 Free chair check tomorrow, 9 to noon, at our workshop.
@@ -189,9 +227,11 @@ Bring any wooden chair that wobbles or creaks. We'll tell you what's wrong, what
 [Address]. Parking is available outside.
 :::
 
-People on the email list may already know the workshop. Someone on Facebook may be hearing about it for the first time, so the post includes the address and parking. It goes out on Friday, when people are making plans for Saturday.
+The email could be brief about the practical side, because people on the list may already know the workshop. Someone on Facebook may be hearing about it for the first time, and they have different questions. Where is it? Can I park? Will I have to pay for something once I'm there? The post answers all three, and it also says what they'll know when they leave. The easier it is to picture the visit, the less there is to stop someone from coming.
 
 ### 7. X: the offer on the day
+
+A post during the event reaches people who saw the invitation earlier in the week and forgot, and people who happen to be free this morning.
 
 :::copy X, Saturday morning
 Our free chair check is open until noon. We've looked at [number] chairs so far this morning.
@@ -199,11 +239,11 @@ Our free chair check is open until noon. We've looked at [number] chairs so far 
 [Address]. No booking needed.
 :::
 
-Write this post in advance and add the number on the day. A real number shows that the event is happening and that there's still time to come.
+Write this post in advance and add the number on the day. It takes a few seconds, and it's the most convincing part of the text. "Come to our free chair check" could have been scheduled a month ago. "We've looked at 14 chairs so far" can only have been written this morning, so the reader knows that the event is really happening, that others have come and that there's still time.
 
 ### 8. LinkedIn: the results
 
-Prepare this post before the event and complete it on Monday:
+Prepare this post before the event, with spaces for the details, and complete it on Monday:
 
 :::copy LinkedIn, Monday
 We checked [number] chairs for free on Saturday. [Number] could be repaired, and we advised [number] people not to spend the money.
@@ -213,11 +253,13 @@ The one we'll remember is [the chair, and what was special about it].
 Someone asked why we'd turn down work. [Your answer, in your own words.]
 :::
 
-This post adds information that wasn't in the email. It gives followers a result, and it can also become the opening of your next email.
+It's better to write the frame in advance because it tells you what to look out for. If you know that the post needs three numbers and one memorable chair, someone will keep count on Saturday and take a photo of the unusual one. If you start on Monday with an empty page, those details are already gone.
+
+This post also adds something that wasn't in the email, namely what happened. The number of people who were advised not to spend money is the most interesting part, because it shows that the free check was honest. The results can also become the opening of your next email, and that email can be divided into posts in the same way.
 
 ## What to change for each network
 
-The idea stays the same in every post. The opening, the length and the request change:
+Look at the eight posts together and a pattern appears. The idea in each one came straight from the email. What changed is the opening, the length and the request:
 
 | Network | What stayed | What changed | The request |
 |---|---|---|---|
@@ -226,7 +268,9 @@ The idea stays the same in every post. The opening, the length and the request c
 | X | The test, the offer | Shortened to the most useful part | None, or come today |
 | Facebook | The question, the offer | More conversation and local details | Comment, or come tomorrow |
 
-If you only have time for one change, rewrite the opening. A greeting works in an email because the reader has already opened it. On social media, the first line has to give people a reason to keep reading.
+You can use this table for an email on any subject. Find the row for the network, and check that your post has made the same kind of change. If the text in the "What changed" column doesn't describe anything in your post, you've probably copied the email without adapting it.
+
+All of this takes time, and you may not have enough for every change. If you can only make one, rewrite the opening, because people who don't read the first line won't see the rest. The request comes second, since it's often only one sentence:
 
 :::compare
 left: Copied from the email
@@ -236,22 +280,24 @@ right: Rewritten for social media
 "Reply and tell us" | "Tell us about yours in the comments"
 :::
 
+In each pair, the version on the right contains more information. "Bring your chair on Saturday" depends on an email that has already explained the event. "Free chair check tomorrow, 9 to noon, at our workshop" makes sense to someone who has read nothing else.
+
 Posting time has a smaller effect than the content. Once you post regularly, compare the studies in our guides to the [best time to post on Instagram](/blog/best-time-to-post-on-instagram) and [on Facebook](/blog/best-time-to-post-on-facebook).
 
 ## Common content repurposing mistakes
 
-Some businesses avoid repurposing because they worry that people will see the same content twice. This is rarely a problem, because many followers aren't on the email list and many subscribers don't read every email in full.
+The most common worry about repurposing is that people will see the same content twice and get tired of it. This is rarely a problem. Many followers aren't on the email list, many subscribers don't read every email in full, and nobody sees every post. For most people, the post about screws will be the first time they've heard the advice.
 
 These mistakes cause more trouble:
 
-- **Using the same text everywhere on the same day.** People who follow you on several networks see an identical message each time.
-- **Summarizing the whole email.** The post covers too much and doesn't have a clear point.
-- **Promoting in every post.** In this example, three of the eight posts invite people to the workshop. The other five are useful or interesting on their own.
-- **Ignoring the replies.** If a question on Facebook gets many good answers, use them as the topic for your next email.
+- **Using the same text everywhere on the same day.** This is the case where the worry is justified. People who follow you on several networks see an identical message each time, and it looks automatic.
+- **Summarizing the whole email.** A post that covers five points in five sentences doesn't explain any of them. Choose one, and keep the other four for later in the week.
+- **Promoting in every post.** In this example, three of the eight posts invite people to the workshop. The other five are useful or interesting on their own, so a follower who can't come on Saturday still has a reason to read them.
+- **Ignoring the replies.** A post that asks a question is only half finished when it goes out. Answer the comments, and if there are many good ones, use them as the topic for your next email.
 
 ## How to repurpose content with Claritia
 
-The first time, it takes about an hour to do this by hand, and photos take up most of it. The repetitive part is rewriting the same idea for each network and then scheduling each post in a different app.
+The first time, it takes about an hour to do this by hand, and photos take up most of it. Finding the parts of the email is the step where your judgment matters. The tiring part is the repetition: rewriting one idea for each network, and then opening a different app to schedule each post.
 
 [Claritia](/platform/campaigns), our agentic marketing platform, handles that part:
 
@@ -262,9 +308,11 @@ The first time, it takes about an hour to do this by hand, and photos take up mo
 
 ![A request in Claritia to turn a report into posts for three networks, with the week's posts on a calendar beside it](/assets/blog/ui/ui-app-social.webp)
 
+Having the email and the posts on one calendar also helps when plans change. If the workshop had to move its chair check to the following week, it could see every piece that mentions Saturday in one place and correct them together.
+
 There are some limits to know about:
 
-- Claritia only knows what you tell it. You'll need to add details such as parking, and check that customers agreed to be mentioned.
+- Claritia only knows what you tell it. The email in this example doesn't mention parking or the three notebooks, so you'd have to add details like these yourself. You also need to check that customers agreed to be mentioned.
 - It publishes to LinkedIn, Instagram, X and Facebook, but not to TikTok, YouTube, Pinterest or Threads.
 - Plans start at [$49 a month](/pricing), or $39 a month billed yearly, which covers both emails and posts.
 
@@ -274,9 +322,9 @@ If you only send one email a month, it's cheaper to do this by hand. [Buffer's f
 
 ## Conclusion
 
-Content repurposing helps you reach more people with work you've already done. Find the parts of an email that make sense on their own, give each one its own post, and rewrite the opening and the request for each network.
+Content repurposing helps you reach more people with work you've already done. The method is the same for any email. Find the parts that make sense on their own, decide what each one gives the reader, and let that tell you which network it belongs on. Then rewrite the opening and the request, and give each part its own day.
 
-Start with your most recent email. Choose the most useful part, write a new first line and publish it as one post. If you need a topic for the next email, browse our [newsletter ideas](/blog/newsletter-ideas).
+You don't have to begin with eight posts. Open your most recent email, choose the most useful part, write a new first line and publish it as one post. If you need a topic for the next email, browse our [newsletter ideas](/blog/newsletter-ideas).
 
 ## FAQs about content repurposing
 
@@ -286,7 +334,7 @@ It's the practice of using one piece of content again in a different format. An 
 
 ### How many social media posts can you get from one email?
 
-An email of about 200 words usually gives you between three and eight posts. Count the parts that make sense on their own to find your number.
+An email of about 200 words usually gives you between three and eight posts. Count the parts that make sense on their own to find your number. A part can be used twice if each version offers something different, like the text and the slides in this guide.
 
 ### Should you write the email or the social media posts first?
 
@@ -294,7 +342,7 @@ Write the email first if you need both, because it's easier to shorten a long te
 
 ### Is it bad to post the same text on every social network?
 
-It isn't harmful, but it usually gets a weaker response. Links don't work in Instagram captions, and X has a character limit. Changing the first line and the request is often enough.
+It isn't harmful, but it usually gets a weaker response. Links don't work in Instagram captions, and X has a character limit, so a text that suits one network may not work on another. Changing the first line and the request is often enough.
 
 ### Can AI repurpose content?
 
