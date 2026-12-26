@@ -50,7 +50,7 @@ It works because it's the start of your real job, made small. People who get val
 
 The titles in the middle would only appeal to someone with the problem. That's useful, because a broad title brings in students, competitors and people who download everything.
 
-### What is an example of a lead magnet for consultants?
+### Example of a lead magnet for consultants
 
 This is Odile's. It takes ten minutes, and the reader needs nothing but last week's appointment book.
 
@@ -70,7 +70,7 @@ This is Odile's. It takes ten minutes, and the reader needs nothing but last wee
 
 It ends with a short verdict, so the reader knows what to do next. A list that trails off leaves them to work that out alone.
 
-## What should a consultant ask on a sign-up form?
+## What to ask on a sign-up form
 
 Every question costs you a few sign-ups, so each one needs a reason to be there.
 
@@ -93,7 +93,7 @@ Here are the words for the page above the form:
 
 Telling people about the later emails might cost you a sign-up or two. The ones who stay won't be surprised to hear from you, and that keeps you out of the spam folder. There are more layouts to look at in our [lead capture form examples](/blog/lead-capture-form-examples).
 
-## What emails should a consultant send to new leads?
+## Emails to send to new leads
 
 Each one is under 130 words, because clinic managers read on their phones between patients. Yours probably do something similar.
 
@@ -189,7 +189,7 @@ There's no button and no pitch. Replying takes a few seconds, and you'll learn m
 
 The button opens your own calendar page, from whichever scheduling tool you use. Say how long the call is, what will happen and what it costs, because "Book a discovery call" leaves people wondering what they're walking into.
 
-## How should a consultant reply to a lead by email?
+## How to reply to a lead by email
 
 Automation ends here, and it should. Say Priyam answers email 4 with "31. Is that bad?" Odile might send this:
 
@@ -227,7 +227,7 @@ Over three months, 60 people download the check. Nine reply, four have a call an
 
 Do the same sum with your own typical fee. It'll tell you how much you can sensibly spend on getting the page seen. It also shows why 60 of the right people can be worth more than 2,000 followers from another trade.
 
-## What are common email marketing mistakes consultants make?
+## Common email marketing mistakes consultants make
 
 ### 1. Writing for other consultants
 
@@ -245,7 +245,7 @@ They asked for a page. A sales call ten minutes later can feel like a trap, howe
 
 Keep most of your ideas open to read. One item behind a form is enough, and people should be able to judge you before they hand over an address.
 
-## How does Claritia help with email marketing for consultants?
+## How Claritia helps with email marketing for consultants
 
 You can ask [Claritia](/solutions/consulting) for the whole thing in a line: "Make a download page for my Late Clinic Check, then five emails over two weeks that end with my calendar link." It builds the page with the form inside, writes the emails in your voice and sets the waits. You edit, and it goes live when you approve it.
 
@@ -277,7 +277,7 @@ Mention the report wherever people already listen to you, such as talks, LinkedI
 
 Send them a personal note that mentions where you met, with a link to your page, and let them choose to join. Collecting business cards and adding everyone tends to go down badly.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Write down the eight things you check first with a new client, as roughly as you like. If you can answer all eight about your own last project, you've got a report.
 

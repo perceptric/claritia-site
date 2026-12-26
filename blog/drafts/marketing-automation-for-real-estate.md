@@ -20,7 +20,7 @@ If you've ever found a three-day-old inquiry while standing in someone's drivewa
 - Claritia doesn't include a CRM, lead scores or a booking calendar. If those are what you need, pay for Follow Up Boss first.
 - Split people by what they ask for, never by who they seem to be. Fair housing rules cover your automated messages too.
 
-## Where do real estate leads come from?
+## Where real estate leads come from
 
 We'll use a pretend team, Marlow & Reyes, who sell homes around a lake. There are two agents, Tess and Omar, plus an assistant named June. Here's where their inquiries come from.
 
@@ -107,13 +107,13 @@ If you use a CRM, moving the lead to a new stage can do the same job.
 
 For what these messages could say, our guide to [real estate email](/blog/email-marketing-for-real-estate) has six written out for buyers and sellers.
 
-### When should you send automatic texts to real estate leads?
+### When to send automatic texts to real estate leads
 
 Emails can go out at any hour. For anything that makes a phone buzz, hold it until morning. If your reply goes out at 11 p.m., it should say when you'll be awake: "We're back at 8, and Tess will call you then."
 
 Only text people who've agreed to it. The simplest way is a separate box on the form that isn't ticked for them. In Claritia, texts go through your own Twilio account, and when a text can't be sent, it falls back to email.
 
-## How do fair housing rules apply to real estate marketing automation?
+## Fair housing rules for marketing automation
 
 A fork decides who gets which message, so it's worth a careful look. Under the US Fair Housing Act, ads can't show a preference or a limit based on a protected trait, and you shouldn't choose who gets a listing email by one either. [The federal rule](https://www.law.cornell.edu/cfr/text/24/100.75) is short enough to read over coffee.
 
@@ -150,7 +150,7 @@ It helps to do this with everyone on the team, because each person sees a differ
 
 Then ask, "What if Omar's on a plane?" If the answer is a shrug, choose a backup now.
 
-## Which marketing automation software is best for real estate?
+## Best marketing automation software for real estate
 
 | | [Follow Up Boss](https://www.followupboss.com/pricing) | [Claritia](/solutions/real-estate) |
 |---|---|---|
@@ -200,7 +200,7 @@ No, it has no booking calendar. A form can ask for two times that suit the perso
 
 You may need it most, because there's nobody to cover for you. Start with one form, one honest reply and an alert to your phone.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Keep the one-week log. You don't have to buy or change anything, and by Sunday you'll know which source to fix first.
 

@@ -20,7 +20,7 @@ Most lists like this one show you a starting price. Yours won't stay there, beca
 - Claritia and Brevo charge for emails sent. They suit a big list that hears from you now and then.
 - Check the number of logins too. It runs from one person to everyone, and it's easy to miss.
 
-## How much do email marketing platforms cost for a small business?
+## Cost of email marketing platforms for a small business
 
 Find the column closest to your list. The first number is now, and the second is after it doubles.
 
@@ -41,7 +41,7 @@ The ninth tool, [Brevo](https://www.brevo.com/pricing/), also goes by emails. St
 
 On December 22, 2026 we went through all nine tools' pricing and feature pages and copied down what they say. We haven't given star ratings, and we should tell you that Claritia is ours. Kit and Constant Contact are popular with small businesses too, but their pages wouldn't open for us, so we'd only be guessing at the numbers.
 
-## Which email marketing platform gets more expensive as your list grows?
+## How prices change as your list grows
 
 Picture a kayak rental on a lake. It has 2,500 people on its list this June, and it's hoping for 5,000 by the next one. Here's how much more it would pay each month by then.
 
@@ -73,7 +73,7 @@ It's also worth asking what happens on the day you cross the line, because tools
 
 We didn't find a clear answer for Zoho Campaigns, GetResponse or Brevo. Send their support team that question before you import your list.
 
-## Which email marketing platforms charge by emails sent?
+## Email marketing platforms that charge by emails sent
 
 ### 1. Claritia
 
@@ -109,7 +109,7 @@ If your shop runs on Shopify, you already have an email tool with 10,000 free em
 
 **Check first:** you need a Shopify store. Wix and Squarespace owners have something similar. Wix includes 200 emails a month, and Squarespace's plans start at $8 for 500 emails.
 
-## Which email marketing platform has a flat price?
+## Email marketing platforms with a flat price
 
 ### 4. Flodesk
 
@@ -121,7 +121,7 @@ If your shop runs on Shopify, you already have an email tool with 10,000 free em
 
 **Check first:** only one person can log in on this plan. For three logins you'd need Everything, at $99. On a short list you'd also be paying ahead for growth that hasn't come yet. Flodesk becomes cheaper than MailerLite at around 5,000 people, and cheaper than EmailOctopus somewhere past 10,000.
 
-## Which email marketing platforms have small price increases?
+## Email marketing platforms with small price increases
 
 ### 5. Zoho Campaigns
 
@@ -153,7 +153,7 @@ If you've never sent a newsletter before, [MailerLite](https://www.mailerlite.co
 
 **Check first:** Comfort has three logins and sends up to ten times your list size each month. Power removes both limits, at $49 and then $69.
 
-## Which email marketing platforms cost more but have more features?
+## Email marketing platforms with more features
 
 ### 8. GetResponse
 
@@ -221,7 +221,7 @@ On several tools, yes. MailerLite and EmailOctopus move you up a level by themse
 
 Often it is, for the first year. The usual catches are the tool's logo in your emails, fewer automations and one or two logins. When one of those starts to get in your way, it's a good sign that you're ready to pay.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Work out the two numbers that matter most here: how many people you have today, and how many you'd have after a good year. Circle the row in the first table that you'd be comfortable paying in both.
 

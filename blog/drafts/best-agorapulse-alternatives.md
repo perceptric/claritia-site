@@ -22,7 +22,7 @@ The other picks here are better for particular jobs, such as hiding rude comment
 
 We noted these prices from the companies' sites on December 22, 2026. They're monthly unless marked.
 
-## How much does Agorapulse cost for a team?
+## Cost of Agorapulse for a team
 
 Think of a dog grooming business with three salons. The owner and three salon managers all answer questions like "do you take big dogs?" from ten accounts. On [Agorapulse](https://www.agorapulse.com/pricing/), every one of them needs a paid seat, even if someone only replies on Saturdays.
 
@@ -41,7 +41,7 @@ The features matter as well. If the salons want to assign a question to the righ
 
 X is a further step. Agorapulse sells it as an add-on, and the page asks you to get in touch for the price.
 
-## Which Agorapulse alternatives have a social media inbox?
+## Agorapulse alternatives with a social media inbox
 
 This table is based on what each plan page says. Where a page doesn't spell something out, we've written "ask," so you know which question to bring to a trial.
 
@@ -57,11 +57,11 @@ This table is based on what each plan page says. Where a page doesn't spell some
 | [Social Champ](https://www.socialchamp.com/pricing/) Professional | Yes | Ask | Ask | Ask | $47.20, billed yearly |
 | [HeyOrca](https://www.heyorca.com/pricing) Pro | Yes | Yes | Ask | Ask | $149 |
 
-## What should you look for in an Agorapulse alternative?
+## What to look for in an Agorapulse alternative
 
 We kept to tools with a real inbox, then asked what happens when a fourth person wants to help. All of it comes from public pages, and none of it from hands-on testing. One tool is ours. That's Claritia, which we've put first and marked "no" twice in the table above.
 
-## What are the 8 best Agorapulse alternatives?
+## The 8 best Agorapulse alternatives
 
 ### 1. Claritia
 
@@ -161,7 +161,7 @@ HeyOrca's Pro plan is good when lots of people pitch in, because nobody needs th
 
 **For four people:** Pro is $149 a month for one brand with ten profiles. On the $59 Basic plan, the inbox is $39 more.
 
-## What are examples of saved replies for social media?
+## Examples of saved replies for social media
 
 Saved replies are worth more than most software features, and they work in any inbox. Here are five you can copy. Change the details, and keep one human line in each so it never sounds like a machine.
 
@@ -187,7 +187,7 @@ Saved replies are worth more than most software features, and they work in any i
 
 It also helps to agree who looks when. For example, each manager takes one morning, and the owner checks for anything still open at 4 pm. That way nobody answers twice, and nobody assumes someone else did.
 
-## When should you stay with Agorapulse?
+## When to stay with Agorapulse
 
 Agorapulse earns its price for some teams, and you may be one of them:
 
@@ -220,7 +220,7 @@ It has deeper tools for customer care, but it also charges per person, from $199
 
 Plan as if you can't. Finish open conversations in Agorapulse, export the reports you need and start fresh on a set date.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 For one week, tally what arrives: comments, private messages, reviews and ad comments. The biggest pile tells you which column of the table matters most.
 

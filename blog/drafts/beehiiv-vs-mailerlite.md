@@ -31,7 +31,7 @@ Your answer to this shapes everything you'll want from the tool, so give it a mi
 
 Try finishing this sentence: "If I had 10,000 readers, I'd earn money by…" If your answer is ads, sponsors or subscriptions, you're in the first group.
 
-## Which is cheaper, beehiiv or MailerLite?
+## beehiiv vs MailerLite pricing
 
 Say you start a weekly letter about birds in your county. A local radio mention helps, and it grows quicker than you'd hoped. Here's what each tool would cost, billed monthly.
 
@@ -61,7 +61,7 @@ note: Read on beehiiv.com and mailerlite.com on December 22, 2026.
 
 Notice how the two get closer. At 1,000 readers beehiiv is three times the price, and by 25,000 it's $20 more. It also has no sending limit, while Comfort's allowance is ten times the top of your tier.
 
-## What do the beehiiv and MailerLite free plans not include?
+## What the free plans don't include
 
 Free plans are generous for a reason, so it's good to know where they stop.
 
@@ -71,7 +71,7 @@ Free plans are generous for a reason, so it's good to know where they stop.
 
 A nice way around this on beehiiv is to write one "start here" issue and link to it at the top of every letter. Say who you are and point to your three best pieces.
 
-## How do you make money with beehiiv and MailerLite?
+## How to make money with beehiiv and MailerLite
 
 ### 1. Paid subscriptions
 
@@ -95,7 +95,7 @@ beehiiv has a recommendation network on every plan, Free included. Other writers
 
 [![beehiiv's homepage](/assets/blog/tools/beehiiv.webp)](https://www.beehiiv.com/)
 
-## Which is better for running a business, beehiiv or MailerLite?
+## Running a business newsletter
 
 Now swap the bird letter for a birding tour company. The questions change, and so does the answer.
 
@@ -118,7 +118,7 @@ Now swap the bird letter for a birding tour company. The questions change, and s
 
 We cover more tools in our guide to the [best newsletter platforms](/blog/best-newsletter-platforms). For every tier of these two, see [beehiiv pricing](/blog/beehiiv-pricing) and [MailerLite pricing](/blog/mailerlite-pricing).
 
-## Is Claritia an alternative to beehiiv and MailerLite?
+## Claritia as an alternative to beehiiv and MailerLite
 
 The tour company has a newsletter, and it also has 900 Instagram followers, a Facebook group and a spring trip with six empty places. Sending the letter is the easy part of that week.
 
@@ -158,7 +158,7 @@ They're built for different things. beehiiv's site is a home for your letter and
 
 Mailchimp's free plan has 250 contacts and 500 emails a month, which is tighter than both. We go into detail in [beehiiv vs Mailchimp](/blog/beehiiv-vs-mailchimp).
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Finish the sentence from earlier on a piece of paper: how would 10,000 readers earn you money? Then open the free plan that matches and publish one short issue this week, even if only eleven friends get it.
 

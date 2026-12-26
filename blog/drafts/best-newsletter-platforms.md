@@ -28,7 +28,7 @@ Most lists put all of these in one pile, which makes choosing harder than it has
 
 Some people sit between the two, and there's a short section for them further down.
 
-## What are the best newsletter platforms for selling products?
+## The best newsletter platforms for selling products
 
 Here's what the cheese shop would pay for 2,500 readers and four issues a month. Every price is month to month. We read each one on the tool's own page on December 22, 2026.
 
@@ -99,7 +99,7 @@ At a museum shop or a school, five or six people might add something to the news
 
 **Think twice if** you might write more than once a week. Lite lets you send five times your list size in a month, which is five issues. The next plan is unlimited and costs $74 at this size.
 
-## What is an example of a business newsletter?
+## Example of a business newsletter
 
 A business issue works best when it's useful to somebody who isn't buying today. Then the offer feels like a favor. This one takes about a minute to read:
 
@@ -123,7 +123,7 @@ A business issue works best when it's useful to somebody who isn't buying today.
 
 There's one thing to buy, one tip and one question. The question matters because replies tell you what to stock, and they show inbox providers that people want your emails. When you run short of topics, our [newsletter ideas](/blog/newsletter-ideas) can get you going again.
 
-## What are the best newsletter platforms for paid newsletters?
+## The best newsletter platforms for paid newsletters
 
 Congratulations if this is you. It's hard work, and there are good homes for it. All three of these publish your issues on the web as well as by email, and each one makes money from you in a different way.
 
@@ -172,13 +172,13 @@ It has one feature we wish everyone had: you can fix a link after the email has 
 
 Kit is another name you'll hear from writers and course makers. Its price page didn't open for us, so we can't compare it fairly. Have a look if the three above don't feel right.
 
-## Which newsletter platforms work for both free and paid newsletters?
+## Newsletter platforms for both free and paid newsletters
 
 Maybe you run a cooking school and think people might pay for a monthly recipe letter. You don't have to move house for that.
 
 MailerLite lists paid newsletters among its features, so you could try a paid letter beside your free one. [GetResponse](https://www.getresponse.com/pricing) includes them on its Creator plan, $69 a month for 1,000 contacts, next to webinars and courses. Or keep your business newsletter where it is and open a free Substack for the paid one. Two audiences, two homes, and neither gets confused.
 
-## What should you check before you switch newsletter platforms?
+## What to check before you switch newsletter platforms
 
 1. **Send from your own domain.** An address like bea@yourshop.com looks more trustworthy than a shared one. Ask which plan allows it, because Ghost, for example, starts it on Publisher.
 2. **Find the export button.** You'll leave one day, and it's comforting to know how. Look for it during the trial.
@@ -208,7 +208,7 @@ Start with once or twice a month and see how it feels. A steady rhythm matters m
 
 beehiiv for a publication, Mailchimp for a business that also needs automations and lots of app connections. We go through it properly in [beehiiv vs Mailchimp](/blog/beehiiv-vs-mailchimp).
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Finish this sentence on paper: "When someone reaches the end of an issue, I hope they..." If you wrote "come in" or "get in touch," choose from part one. If you wrote "subscribe" or "keep reading," choose from part two.
 

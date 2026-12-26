@@ -22,7 +22,7 @@ The word "connects" covers a lot, though. One tool updates a lead's record withi
 
 We looked for seven tools and stopped at five. Four say on their own sites that they connect to Salesforce, and the fifth is Salesforce's own.
 
-## Which email marketing data should you send to Salesforce?
+## Email marketing data to send to Salesforce
 
 Picture a company that sells laboratory fridges. It has two marketers, six salespeople and 9,000 contacts in Salesforce. A sale takes four months and starts with a brochure download. Before looking at any tool, the team could fill in this table.
 
@@ -37,7 +37,7 @@ Picture a company that sells laboratory fridges. It has two marketers, six sales
 
 Three "right away" or "same day" answers point to a tool with a frequent two-way sync. If yours are all "weekly", almost anything will do, and you can save a good deal of money.
 
-## How do the best email marketing tools for Salesforce compare?
+## The best email marketing tools for Salesforce compared
 
 | Tool | How it connects | Plan you need | Price with 10,000 contacts |
 |---|---|---|---|
@@ -164,7 +164,7 @@ No. The other four tools here send the emails themselves and share results with 
 
 Connected apps share a daily allowance of requests. A small team rarely gets near it, though several busy apps together might. Ask each vendor what theirs does when the limit is close.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Fill in the "does sales need to see it" table with one person from sales in the room. Twenty minutes of that will probably rule out a tool or two, and it stops you paying for a connection nobody looks at.
 

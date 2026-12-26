@@ -30,7 +30,7 @@ An outbound lead is a person your team contacts first, through cold email, calls
 
 For a closer look at the first kind, read what an inbound lead is.
 
-## How do inbound and outbound leads compare?
+## Inbound vs outbound leads comparison
 
 | | Inbound leads | Outbound leads |
 |---|---|---|
@@ -61,7 +61,7 @@ The work happens before and after the lead arrives. Before, you make your busine
 4. **You follow up.** Several touches over days or weeks, since most people don't reply to the first.
 5. **They reply or book.** Now it's a real conversation, and the next steps look much like inbound.
 
-## What are examples of inbound and outbound leads?
+## Examples of inbound and outbound leads
 
 ### Inbound lead examples
 
@@ -76,7 +76,7 @@ The work happens before and after the lead arrives. Before, you make your busine
 - A founder sends a short LinkedIn message to a buyer they met at an event.
 - An SDR calls a list of companies that use a tool your product connects to.
 
-## What are the pros and cons of inbound and outbound leads?
+## Pros and cons of inbound and outbound leads
 
 ### Inbound leads pros and cons
 
@@ -106,7 +106,7 @@ The work happens before and after the lead arrives. Before, you make your busine
 - It uses a lot of rep time.
 - Sending too much cold email can hurt your domain's reputation.
 
-## Which is better for a small B2B team, inbound or outbound leads?
+## Inbound vs outbound leads for a small B2B team
 
 It depends on your stage and your buyers.
 
@@ -116,7 +116,7 @@ It depends on your stage and your buyers.
 
 Most teams end up with both. The bigger gain often comes from handling inbound well, because those people already raised a hand. Book every good inbound lead on the spot and you get more from the traffic you already have.
 
-## What are common mistakes with inbound and outbound leads?
+## Common mistakes with inbound and outbound leads
 
 ### 1. Treating inbound leads like outbound ones
 
@@ -138,7 +138,7 @@ Without UTM tags and a source field, you can't tell which leads came from where.
 
 Many teams send outbound from a separate domain to protect their main one.
 
-## Which tools can you use for inbound and outbound leads?
+## Tools for inbound and outbound leads
 
 ### 1. Claritia
 
@@ -192,7 +192,7 @@ Both. A buyer who sees your post and visits your site is inbound. A message your
 
 Yes. Many small teams use outbound to start conversations and inbound to keep a steady flow. Keep the two in separate lists so you can see what each brings in.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Whatever your mix, inbound leads are the ones you can't keep waiting. Give each one an owner and send a follow-up while they still care.
 

@@ -20,7 +20,7 @@ Metricool's MCP lets you ask Claude or ChatGPT about your social accounts, and s
 - Your plan's limits still apply. On Free, that's 20 posts a month, 30 days of results, and no LinkedIn or X.
 - A safe habit is to ask for the text, the network and the time first, and only then say "schedule it."
 
-## What do you need to connect the Metricool MCP?
+## What you need to connect the Metricool MCP
 
 Take two minutes for these, since they prevent most of the trouble people run into.
 
@@ -64,7 +64,7 @@ If the answer matches your account, you're ready. If the chat says it can't find
 
 [![Metricool's homepage, with its planner and results](/assets/blog/tools/metricool.webp)](https://metricool.com/)
 
-## What can you ask the Metricool MCP?
+## What to ask the Metricool MCP
 
 We sorted these by what happens afterward, because that's what you'll want to know in the moment.
 
@@ -132,7 +132,7 @@ Say you run a small climbing gym. New routes go up on the big wall on Wednesday,
 
 Two posts leave you 18 of the 20 that Free allows in a month. If you do this every week, you'd use about eight, so there's plenty of room.
 
-## What can the Metricool MCP access?
+## What the Metricool MCP can access
 
 More than posting, so it's worth reading the list before you click approve. Metricool says a connected AI app can:
 
@@ -152,7 +152,7 @@ Go to the place where you made the connection. In Claude, that's the same connec
 
 A good rule is to disconnect when a project ends or when someone leaves the team. You can always reconnect in a few minutes.
 
-## Which Metricool plan do you need for the MCP?
+## Metricool plans that include the MCP
 
 | | Free | Starter | Advanced |
 |---|---|---|---|
@@ -165,7 +165,7 @@ A good rule is to disconnect when a project ends or when someone leaves the team
 
 So if the chat tells you it can't post to LinkedIn, your plan may be the reason. It can look like a connection problem, and people sometimes spend an hour fixing something that isn't broken.
 
-## Can you use the Metricool MCP with email and forms?
+## Using the Metricool MCP with email and forms
 
 Yes, and this is where it starts to feel useful for a whole launch. Metricool covers social, so the gym would still need somewhere for people to sign up and an email to tell members about it.
 
@@ -207,7 +207,7 @@ Metricool says the connection uses your account's own permissions and that your 
 
 The MCP is for talking to an AI chat, and it comes with every plan. The API is for connecting software such as Zapier and Make, and Metricool lists it from the Advanced plan.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Connect one brand today and spend the first week asking questions only. You'll learn what the chat gets right about your accounts, and where it guesses, before it's allowed to touch your calendar.
 

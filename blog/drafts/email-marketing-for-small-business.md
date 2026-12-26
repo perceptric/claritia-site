@@ -155,7 +155,7 @@ You only need to answer three questions: what's new, what's useful, and what can
 
 If you run a launch or an event, it helps to plan the emails beside your social posts, so they tell the same story. That's what a [campaign calendar](/platform/campaigns) is for.
 
-## Which email marketing metrics should a small business track?
+## Email marketing metrics to track
 
 Three will tell you nearly everything:
 
@@ -165,7 +165,7 @@ Three will tell you nearly everything:
 
 Opens are only a rough guide, because some email apps load every message by themselves and count it as opened. Use opens to compare your own subject lines, and don't worry about matching anyone else's average.
 
-## How much does email marketing cost for a small business?
+## Cost of email marketing for a small business
 
 Tools charge in one of two ways: by how many people are on your list, or by how many emails you send. Here's what a few well-known ones cost, read from their own sites on December 22, 2026.
 
@@ -189,7 +189,7 @@ Which one fits?
 
 *You describe the email and Claritia drafts it in your brand. The brand shown is sample data.*
 
-## What are common small business email marketing mistakes?
+## Common small business email marketing mistakes
 
 ### 1. Waiting for a perfect design
 
@@ -211,7 +211,7 @@ If it's been six months, send something helpful first.
 
 People who can't find it will press the spam button, which hurts you more.
 
-## What should you do in the first week of email marketing?
+## What to do in the first week of email marketing
 
 - **Day 1:** Choose a tool and connect your domain.
 - **Day 2:** Write one sentence that says what people get for joining.
@@ -247,7 +247,7 @@ There's no minimum. Fifty people who know you can bring in more business than fi
 
 It's better to use an address on your own domain. Free addresses aren't meant for bulk sending, and many inboxes will turn those emails away.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 If you do one thing today, write the sentence that tells people what they'll get for joining. Everything else in this guide grows out of it.
 

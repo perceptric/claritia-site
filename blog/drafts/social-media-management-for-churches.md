@@ -20,7 +20,7 @@ You may be the person who got handed the password because you're "good with comp
 - Never post a prayer request without asking, even a kind one.
 - Free tools cover most small churches. Paid ones help once several people post, or when you also send a weekly email.
 
-## Who reads a church's social media posts?
+## Who reads a church's social media posts
 
 Three groups read a church page, and they want different things.
 
@@ -32,7 +32,7 @@ Three groups read a church page, and they want different things.
 
 If you only write for the first group, your page turns into a notice board. Try to have at least one post a week that would help someone in the third group. It's also the kindest use of your time, because a stranger is taking the biggest step.
 
-## What should a church post on social media?
+## What to post on a church's social media
 
 You already have more to share than most businesses do. Here are eight ideas, each with a caption you can change.
 
@@ -49,7 +49,7 @@ You already have more to share than most businesses do. Here are eight ideas, ea
 
 One invitation at a time works better than a list of six. When a post holds every event of the month, people tend to scroll past all of it.
 
-## What is an example of a weekly social media plan for a church?
+## Example of a weekly social media plan for a church
 
 Here's a plan for a made-up church, Grace on Third, with about 140 people on a Sunday. It has a Facebook page and an Instagram account, and nobody on the team is paid.
 
@@ -69,7 +69,7 @@ If five posts is too many, keep Sunday and Saturday. Those two do the most for s
 
 *Each helper can see their own job and what's still waiting. The brand here is sample data.*
 
-## Who should manage social media for a church?
+## Who should manage social media for a church
 
 Church teams change often, so write roles down on one page. You need four, and one person can hold two of them.
 
@@ -102,11 +102,11 @@ Rules about children's pictures and personal details differ by place, and your i
 
 You can also take lovely pictures with no faces at all. Try hands passing plates, a row of tiny rain boots, or light on the floor before anyone arrives.
 
-### Should a church share prayer requests on social media?
+### Sharing prayer requests on social media
 
 It's natural to want everyone praying for Joan's surgery. Joan may not have told her boss, though. Ask her what she'd like shared, and use her words. If you collect requests online, a [private prayer request form](/templates/faith-prayer-request) lets people choose whether to give a name.
 
-## How should a church reply to comments on social media?
+## How to reply to comments on a church's posts
 
 Most comments will be hearts and "see you there." A few will need more thought.
 
@@ -118,7 +118,7 @@ Most comments will be hearts and "see you there." A few will need more thought.
 
 It helps to publish your reply hours, such as "We answer messages on weekdays until 6." That way, nobody waits up at night for you.
 
-## Which social media management tools does a church need?
+## Social media management tools for churches
 
 Fewer than you'd think. Here's what four helpers would pay for three accounts, say Facebook, Instagram and LinkedIn. The prices are for monthly billing, as listed on December 22, 2026.
 
@@ -193,7 +193,7 @@ It can help with first drafts and reminders. Keep people's stories, prayer needs
 
 It's right to ask, whatever the local rules say. For children, get a written yes from a parent or guardian, and check your own church's policy.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 This Sunday, ask one person at the door what they wondered about before their first visit. Their answer is your next post. Write it as a question with a friendly reply underneath, and share it on Friday, when people are thinking about the weekend.
 

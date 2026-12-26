@@ -38,7 +38,7 @@ The numbers are from [Formstack's pricing page](https://www.formstack.com/pricin
 
 Jotform lets you stay on the free plan as long as you like. Formstack offers a free trial without a card, though its page doesn't say how many days you get.
 
-## Which is cheaper, Formstack or Jotform?
+## Formstack vs Jotform pricing
 
 Count two things before you compare: how many forms you have, and how many answers your busiest one gets. Then find yourself in one of these three offices.
 
@@ -60,7 +60,7 @@ note: Assumes Formstack's per-form limit is monthly, which its page doesn't stat
 
 One caution about this chart. Formstack writes "1,000 submissions per form" and leaves out the time period. If that turns out to be a total and doesn't reset each month, the property manager's repair form would be full in about three months. It's an easy question for their sales team, and the answer could change your decision.
 
-## Which is better for workflows and documents, Formstack or Jotform?
+## Workflows and documents
 
 **Formstack is the stronger choice here,** as long as you're ready to pay for Suite.
 
@@ -74,7 +74,7 @@ Formstack also lists routing a submission for approval, which means it waits for
 
 Jotform covers part of this ground. Every plan includes signed documents, from 10 a month on Starter to 100 on Bronze, 250 on Silver and 1,000 on Gold. Its home page mentions automating workflows as well. If your process is "fill in, sign, done," Silver at $39 may handle it for a fraction of Suite's price.
 
-## Which is better for templates and everyday forms, Formstack or Jotform?
+## Templates and everyday forms
 
 **Jotform wins this one easily.** It says it has more than 20,000 form templates. If you need a camp health form by lunchtime, there's a good chance someone has already made one close to it.
 
@@ -84,7 +84,7 @@ Payments are included too. Even the free plan takes 10 payments a month, and Bro
 
 A big library has one downside. With so many choices, it's easy to spend an hour browsing. It helps to write your questions down first, then pick the template that needs the fewest changes.
 
-## How many users do Formstack and Jotform allow?
+## Number of users
 
 This catches people out after they've paid, so it's worth a pause.
 
@@ -92,7 +92,7 @@ Jotform's Starter, Bronze, Silver and Gold plans are all for one user. If three 
 
 So a small office with three people making forms has two fair options, and both cost real money: Suite at $250, or a quote from Jotform. Include that in your sums before you compare $34 with $83.
 
-## Do Formstack and Jotform support HIPAA and Salesforce?
+## HIPAA and Salesforce
 
 - **HIPAA,** the US rules for health information. Jotform includes these features on Gold and Enterprise. Formstack offers them as an add-on for Forms and Suite without showing a price.
 - **Salesforce.** Formstack sells a separate plan with forms built inside Salesforce, at a custom price. Jotform has a connection you set up in the form's settings, and we've written a [setup guide for it](/blog/jotform-salesforce-integration).
@@ -118,7 +118,7 @@ Choose **Jotform** if these sound more like you:
 
 If you're still torn, start with Jotform's free plan. You'll learn what you need from a form tool, and it won't cost you anything to find out.
 
-## Is Claritia an alternative to Formstack and Jotform?
+## Claritia as an alternative to Formstack and Jotform
 
 Both of these tools are good at receiving information. A lead form has a second half, though, which is the conversation that follows.
 
@@ -158,7 +158,7 @@ Plan on rebuilding them. We didn't see an import tool on the pages we read, so a
 
 Our lists of [Formstack alternatives](/blog/best-formstack-alternatives) and [Jotform alternatives](/blog/best-jotform-alternatives) cover other tools at several prices.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Make a list of your forms with last month's answers beside each one. Add them up for Jotform, and circle the biggest one for Formstack. You'll know your real price for both in about ten minutes.
 

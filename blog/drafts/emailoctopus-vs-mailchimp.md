@@ -23,7 +23,7 @@ If you help run a club, a charity or a small business, you probably didn't sign 
 
 These details were on the [EmailOctopus](https://emailoctopus.com/pricing) and [Mailchimp](https://mailchimp.com/pricing/marketing/) pricing pages on December 22, 2026.
 
-## What do you need to send an email newsletter?
+## What you need to send an email newsletter
 
 Here's a short list. A tool that covers these six can run a good newsletter for years.
 
@@ -57,7 +57,7 @@ Four sends to 2,200 people is 8,800 emails, so a weekly note fits in most months
 
 The one login is the real limit. Clubs change secretaries, and the account needs to survive that. Set it up with a shared address, like news@yourclub.org, and pass that on when the job changes hands.
 
-## Which is cheaper, EmailOctopus or Mailchimp?
+## EmailOctopus vs Mailchimp pricing
 
 EmailOctopus has one paid plan, Pro. It removes the branding, keeps your reports forever and lets you add as many people, forms and pages as you want. We've compared it with Mailchimp Essentials, because that's the plan made for straightforward newsletters.
 
@@ -81,7 +81,7 @@ Your plan moves up by itself as the list grows. That's convenient, and it does m
 
 Pro has a monthly email allowance as well. We could see it was 10,000 at the smallest size. Slide to your own size on the pricing page to find yours, especially if you like to write often.
 
-## What does Mailchimp have that EmailOctopus doesn't?
+## What Mailchimp has that EmailOctopus doesn't
 
 It's only fair to say what the extra money buys. Mailchimp can:
 
@@ -98,7 +98,7 @@ If you read through that list and thought "we'd never do that," you have your an
 
 [![Mailchimp's homepage](/assets/blog/tools/mailchimp.webp)](https://mailchimp.com/)
 
-## What is an example of a club newsletter?
+## Example of a club newsletter
 
 A small newsletter needs a hello, one story, a few dates and one clear request. Change the details and it'll work for a choir, a food bank or a chess league.
 
@@ -139,7 +139,7 @@ It has a single request, and answering takes one reply. That's a big part of why
 - **A museum shop that wants to email people who bought membership gifts:** Mailchimp Standard.
 - **Fewer than 250 people, and you already know Mailchimp:** its free plan is fine. There's no prize for switching.
 
-## Is Claritia an alternative to EmailOctopus and Mailchimp?
+## Claritia as an alternative to EmailOctopus and Mailchimp
 
 Helen's regatta needs spectators, and most of them aren't on the club's list yet. So the same news also has to go on Facebook and Instagram, and somebody has to collect the volunteers' names.
 
@@ -173,7 +173,7 @@ It takes 20% off for nonprofits, for as long as you're a customer. If you're com
 
 It's a separate product that sends through your own Amazon SES account, with its own prices. It suits people who are comfortable with technical setup. Most newsletter writers want the normal version.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Count your subscribers tonight. If there are fewer than 2,500, open a free EmailOctopus account and paste in the newsletter above with your own news. You could have it ready before bed.
 

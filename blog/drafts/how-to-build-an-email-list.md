@@ -20,7 +20,7 @@ We'll do it with a single example all the way through: Switchback, a one-person 
 - Send something within the first two weeks, even to 11 people. A list that hears nothing forgets you.
 - You can start free. Paying makes sense once you want the form, the emails and the posts to work together.
 
-## What should you offer people to join your email list?
+## What to offer people to join your email list
 
 This is the part that decides everything after it, so it's worth twenty minutes with a cup of coffee. Try filling in this line:
 
@@ -38,7 +38,7 @@ Here are a few to borrow from.
 
 If a promise of future emails feels a little thin, add something people can have straight away. A one-page checklist works well, and so does a price guide or early access. You may hear this called a **lead magnet**. Keep it small and finish it today, since a 40-page guide is how many lists never get started.
 
-## What do you need to build an email list?
+## What you need to build an email list
 
 ### 1. Email sign-up form
 
@@ -79,7 +79,7 @@ A headline, a few honest lines, the form and a face. That's the entire page, and
 
 People should hear from you within minutes of joining, with whatever you promised at the top. Our [welcome email examples](/blog/welcome-email) include one for people who asked for a guide, and it fits here with a few changes.
 
-## Where should you put an email sign-up form?
+## Where to put an email sign-up form
 
 Put it in the places where someone is already pleased with you, because that's when a yes comes easily.
 
@@ -125,7 +125,7 @@ Notice that each one is useful even to someone who never clicks. Our guide to [s
 
 **Paper** still pulls its weight. Every bike he returns has a small tag on the handlebar with a QR code. The owner is standing there, happy, with a phone in one hand.
 
-## Where do the first 100 email subscribers come from?
+## Where the first 100 email subscribers come from
 
 These numbers are made up for Switchback, and yours will differ. The point is to see which source needs work, so you can fix that one first.
 
@@ -157,7 +157,7 @@ You'll need about an hour on most weekdays in week one, and roughly two hours a 
 
 If you're at 60 on day 30, that's a good month. The same habits keep running, and each email you send gives people something to forward.
 
-## What are the best practices for building an email list?
+## Best practices for building an email list
 
 A few small habits now will spare you a big clean-up later.
 
@@ -177,7 +177,7 @@ Use a different form or tag for the café card and the website. That's how the s
 
 An unsubscribe is much better for you than a spam report.
 
-## How much does it cost to build an email list?
+## What it costs to build an email list
 
 You can do all of this for nothing to begin with. We read these plans on December 22, 2026.
 
@@ -187,7 +187,7 @@ You can do all of this for nothing to begin with. We read these plans on Decembe
 
 If you want a form and a monthly letter and that's all, a free plan is a sensible home for your first few months.
 
-## How does Claritia help with building an email list?
+## How Claritia helps with building an email list
 
 The slow part of the plan above is moving between tools: one for the form, one for the page, one for emails and another for posts. [Claritia](/solutions/grow-your-list) keeps them together.
 
@@ -229,7 +229,7 @@ Offer something small that solves a problem they have this week, such as a check
 
 Once a month is enough to be remembered, and twice is comfortable for most businesses. Choose the one you can keep up when you're busy.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Write your one line now, while it's fresh: what they get, how often and why they'd like it. Then send it to one person who knows your business and ask, "Would you sign up for this?"
 

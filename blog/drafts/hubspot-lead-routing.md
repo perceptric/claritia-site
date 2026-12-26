@@ -32,7 +32,7 @@ HubSpot gives you three tools for it:
 - **Round robin meeting pages** that book the lead with the next free rep.
 - **Form settings** that notify the owner, and on Enterprise, send the lead to a meeting page based on answers.
 
-## What do you need for HubSpot lead routing?
+## What you need for HubSpot lead routing
 
 Check these before you start. Prices are from HubSpot's pricing page, checked November 2026.
 
@@ -128,7 +128,7 @@ On the page's welcome tab, turn on **Prioritize contact owner**. A known contact
 
 Send a few test entries, one for each branch. Check that each contact got the right owner, that the alert reached the rep, and that the meeting page showed the right people. Then check the workflow's history each week for the first month, so you catch leads that fell through a gap in your rules.
 
-## What are common problems with HubSpot lead routing?
+## Common problems with HubSpot lead routing
 
 - **The lead has no owner.** If no eligible user is left in the rotation, or no team is picked, HubSpot assigns no one. Check seats and add a catch-all branch.
 - **The rotation looks uneven.** Adding or removing reps from the action resets its counts, and new leads are spread evenly from that point.
@@ -137,7 +137,7 @@ Send a few test entries, one for each branch. Check that each contact got the ri
 - **Reps are greyed out.** They need a paid Sales or Service seat and an accepted invite.
 - **The action is locked.** Free and Starter plans don't include Rotate record to owner. Use round robin meeting pages on Starter, or a form tool that sets the owner for you.
 
-## Which tools can you use for HubSpot lead routing?
+## Tools for HubSpot lead routing
 
 HubSpot's own tools work well once you're on Professional. If you're not, or if you want the lead routed and booked in one step, these tools connect to HubSpot.
 
@@ -207,7 +207,7 @@ Most often, no one in the rotation has an active paid Sales or Service seat, or 
 
 Yes. Leave "overwrite existing owner" off in the workflow, and turn on Prioritize contact owner on round robin meeting pages. In Claritia, owner first does the same on Business.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Write down your rules, check your HubSpot plan, then build the workflow and the meeting page. If your plan doesn't include the rotate action, route from the form instead.
 

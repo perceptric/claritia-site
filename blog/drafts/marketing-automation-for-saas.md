@@ -20,7 +20,7 @@ This guide covers the wiring. You'll get a list of the signals your app has to s
 - Test with four pretend people, each on a different path.
 - For a few hundred signups a month, plan on roughly four or five emails for each person.
 
-## What data does SaaS marketing automation need?
+## Data you need for SaaS marketing automation
 
 Your email tool can't see inside your app. It only knows what it's told, and there are two kinds of telling.
 
@@ -48,7 +48,7 @@ Most products have a point where they begin to make sense. People call it **acti
 
 For Berthside it's the map. Before the berths are in, it's an empty screen. Afterward, the owner can see the whole harbor from the kitchen table.
 
-## What is an example of a SaaS trial workflow?
+## Example of a SaaS trial workflow
 
 Read this table from top to bottom. At each time, the workflow asks its question and then sends one of two things, or nothing at all.
 
@@ -76,7 +76,7 @@ Day 11 leaves three days to talk to a boss or find the company card. If your tri
 3. **They unsubscribe** from marketing. They should still get receipts and password resets, so send those separately.
 4. **They cancel or delete the account.** Your app should report this one too. "How's your trial going?" is an awkward thing to receive after you've closed the door.
 
-## Which SaaS workflows do you need after a customer pays?
+## Workflows to set up after a customer pays
 
 These start from the payment side, so they don't need much help from your app.
 
@@ -86,7 +86,7 @@ These start from the payment side, so they don't need much help from your app.
 
 **A cancellation.** Send one email that confirms the end date, explains how to export their data and asks a single question. Then leave them be for at least 60 days.
 
-## How do you handle SaaS accounts with several users?
+## How to handle SaaS accounts with several users
 
 SaaS has a wrinkle that shops don't: the person who tries your product, the person who uses it every day and the person with the card may all be different. If the workflow treats each login as a new trial, the dock staff at one marina will all be told the price on day 11.
 
@@ -109,7 +109,7 @@ If the early buyer gets an email about the trial ending, you've found a very com
 
 Keep these four accounts. Run them again whenever you rename a plan, change the trial length or move something in the signup.
 
-## What are common problems with SaaS marketing automation?
+## Common problems with SaaS marketing automation
 
 - **The same signal arrives twice.** Apps often try again when a connection drops. Make sure a second "trial began" for the same person doesn't restart the welcome.
 - **There's no email address on it.** Some signups go through Google or a company login, and the address may be saved a second later. Send the signal once the address is there.
@@ -119,7 +119,7 @@ Keep these four accounts. Run them again whenever you rename a plan, change the 
 
 Careful teams run into these too, because two systems are passing notes to each other. A look at the first 20 people who go through will catch most of them.
 
-## How many emails does SaaS marketing automation send?
+## How many emails SaaS marketing automation sends
 
 Let's say Berthside gets 120 signups a month. The numbers are invented, but the sum is one you can redo with yours.
 
@@ -136,7 +136,7 @@ Let's say Berthside gets 120 signups a month. The numbers are invented, but the 
 
 That's about five emails for each signup. Add a product update to 1,500 people twice a month and the total reaches 3,613, which is well inside the 10,000 emails on Claritia's smallest plan.
 
-## What are the best marketing automation tools for SaaS?
+## The best marketing automation tools for SaaS
 
 We read these pricing pages on December 22, 2026.
 
@@ -199,7 +199,7 @@ As long as the trial, plus one or two days. Anything after that belongs in a sep
 
 Two numbers will do at first: the share of signups who reach your set-up moment, and the share who pay. If the first is low, work on the early help. If it's high and few people pay, look at the price note.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Copy the signals table, swap in your own six and send it to whoever looks after your app. Ask them one question: "Which of these do we already record?" You may be closer than you think.
 

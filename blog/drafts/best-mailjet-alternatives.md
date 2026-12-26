@@ -22,7 +22,7 @@ Mailjet is still good value for what it does, so it helps to be sure which limit
 
 Prices are monthly unless we say otherwise, and we read them on December 22, 2026. Mailjet shows yearly prices first; we worked out the monthly ones from its 10% discount.
 
-## What are the limits of Mailjet?
+## Limits of Mailjet
 
 | The wall | What Mailjet gives you | Where it's easier |
 |---|---|---|
@@ -35,7 +35,7 @@ Prices are monthly unless we say otherwise, and we read them on December 22, 202
 
 If you're on Starter and only hit the contact cap, moving up to Essential lifts it completely for $10 more. That's a smaller change than switching tools, so check it first.
 
-## How many emails can you send with free Mailjet alternatives?
+## Free Mailjet alternatives and their email limits
 
 Many people searching for a Mailjet alternative want one that costs nothing. Here's how many emails each free plan includes.
 
@@ -53,7 +53,7 @@ note: Read on December 22, 2026. Brevo has a free plan too, though we couldn't r
 
 The number of people matters as well. Sender's free plan holds 2,500 subscribers, Loops sends to 1,000 and MailerLite to 250. Expect the provider's name at the bottom of free emails with Sender and Loops.
 
-## What should you look for in a Mailjet alternative?
+## What to look for in a Mailjet alternative
 
 We looked for tools that could take over at least one half of what Mailjet does, and preferably both. We compared what each plan leaves out, because that's what sends people looking in the first place. Claritia is ours, so it's listed first and its gaps are written out like the others.
 
@@ -189,7 +189,7 @@ Yes, on Premium. That plan is $29 a month for 15,000 emails, or $26.10 if you pa
 
 Yes, and plenty of teams do. Give each its own subdomain and choose one place to record opt-outs. If keeping both in step becomes a chore, that's a good time to look at a combined tool.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Find your wall in the first table. If moving up one Mailjet plan removes it, do that today. If it doesn't, open a free account with the tool in the last column and rebuild one email there.
 

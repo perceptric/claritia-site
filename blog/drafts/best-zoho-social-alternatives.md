@@ -36,7 +36,7 @@ This one question sorts most readers.
 
 If you're in the last group, you're in good company, and you have the most freedom too.
 
-## How much do Zoho Social alternatives cost for one and three brands?
+## Cost of Zoho Social alternatives for one and three brands
 
 Say you own a tile shop. Three of you look after its social media, on Instagram, Facebook, Pinterest and YouTube. Next year you may add a kitchen brand and a bathroom brand, with four accounts each.
 
@@ -67,7 +67,7 @@ note: Three people on every plan. Metricool charges extra for X. Zoho also has a
 
 So the lines cross at your second brand. With one, Zoho is cheaper.
 
-## Which Zoho Social alternatives connect to a CRM?
+## Zoho Social alternatives that connect to a CRM
 
 Leaving Zoho Social often means choosing a new neighbor for your CRM. Here's what each company lists.
 
@@ -84,7 +84,7 @@ Leaving Zoho Social often means choosing a new neighbor for your CRM. Here's wha
 
 Zapier, Make and n8n are tools that pass information between apps. They can fill a gap, though each one is another thing to set up and sometimes to pay for.
 
-## What should you look for in a Zoho Social alternative?
+## What to look for in a Zoho Social alternative
 
 A Zoho Social leaver usually gives up one of two things, a low price or a link to Zoho's apps. We looked for tools that replace either. We read what each company publishes about plans and connections, and we worked out the bills ourselves. We haven't timed or scored them in use. We make Claritia, which is number one below.
 
@@ -189,7 +189,7 @@ Here's how it might go at the tile shop, for "Do you have this in slate gray?"
 
 Now look at what really happened to your own question. If it went into the CRM, you're getting your money's worth from Premium. If someone replied "yes, pop in" and that was the end of it, you're free to choose any tool here.
 
-## When should you stay with Zoho Social?
+## When to stay with Zoho Social
 
 We'd stay in any of these cases:
 
@@ -222,7 +222,7 @@ Metricool, with up to 50 on its largest plan. Social Champ's Agency plan has unl
 
 Export what you can from Zoho Social, which lists exporting posts on Premium. Then give yourself an overlap of two weeks, so the last Zoho posts go out while you load the new calendar.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Do the comment test with one question, then count your brands. Those two answers will take most small businesses down to one or two names on this page.
 

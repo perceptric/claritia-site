@@ -22,7 +22,7 @@ We'll give you real tool prices, because companies publish them. Freelancers and
 
 We read the tool prices on December 22, 2026, each from the company that sets it. They're US dollar amounts without tax.
 
-## How much does it cost to manage social media yourself with a tool?
+## What it costs to manage social media yourself with a tool
 
 Here's what ten tools would charge three different teams each month. We used yearly billing wherever the page shows it.
 
@@ -67,7 +67,7 @@ Sprout Social: 897
 note: Yearly billing, except Sendible, which shows only its monthly price for this plan. X add-ons aren't included.
 :::
 
-## How much time does social media management take?
+## How much time social media management takes
 
 This cost is easy to miss, because the hours are spread over the whole month and never feel like much. Below is an example for a small shop posting three times a week, or about twelve posts a month.
 
@@ -83,7 +83,7 @@ This cost is easy to miss, because the hours are spread over the whole month and
 
 Your minutes will be different, and that's the point of writing them down. Try timing yourself for one normal week, then multiply by four. In this example, writing and photos take more than half of the time.
 
-## How do freelance social media managers charge?
+## How freelance social media managers charge
 
 A freelancer usually charges by the hour, by the post or a flat amount each month. To compare them, turn everything into hours. The table shows what different rates come to. The rates are round numbers to make the sums easy, so swap in the ones you're quoted.
 
@@ -95,7 +95,7 @@ A freelancer usually charges by the hour, by the post or a flat amount each mont
 
 Then add two costs that often get left out. The first is your own time to brief them and check posts, which might be an hour or two a month. The second is their login.
 
-### How much does it cost to add a freelancer to a social media tool?
+### What it costs to add a freelancer to a social media tool
 
 This depends on how your tool counts people. These examples assume one owner with five accounts who adds one helper, at yearly rates.
 
@@ -109,7 +109,7 @@ This depends on how your tool counts people. These examples assume one owner wit
 
 Over a year, the last row adds up to $1,548. So ask about seats before you agree on a start date.
 
-## How do social media agencies charge?
+## How social media agencies charge
 
 An agency normally asks for a monthly fee and gives you a small team, such as a planner who works with a writer and a designer. You're paying for a wider set of skills and for not having to manage each person.
 
@@ -147,7 +147,7 @@ Quotes are hard to compare when each one covers different work. If you send the 
 
 When the answers come back, divide each price by the number of posts. That gives you a cost per finished post, which is the easiest number to hold next to another quote.
 
-## Which is best for social media, a tool, a freelancer or an agency?
+## How to choose between a tool, a freelancer and an agency
 
 | If this sounds like you | Try this first |
 |---|---|
@@ -159,7 +159,7 @@ When the answers come back, divide each price by the number of posts. That gives
 
 That last row can feel slow. It's still a useful step, because you'll know which posts your customers respond to, and you can hand that to whoever comes next.
 
-## How does Claritia help with social media management costs?
+## How Claritia helps with social media management costs
 
 Writing is one of the largest rows in the time table, so it's a good one to shorten. [Claritia](/) reads your website to learn how you sound. You type one idea, and it writes a post for each network and suggests a time. You change what you don't like, and nothing is published until you approve it.
 
@@ -195,7 +195,7 @@ Usually not, because many use their own. Ask whether it's in the fee, and make s
 
 Start with the number you could keep up for six months. For many small businesses, two or three good posts a week is plenty. Our [guide to social media for small businesses](/blog/social-media-marketing-for-small-business) can help you plan them.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 This week, time yourself. Keep a note on your phone and write down the minutes each time you plan, write, post or reply. By Friday you'll have a number that makes every quote easier to judge.
 

@@ -22,7 +22,7 @@ Klaviyo's MCP server lets you ask Claude or ChatGPT about your store's emails, f
 
 These details come from [Klaviyo's setup guide](https://developers.klaviyo.com/en/docs/connect_to_the_klaviyo_mcp_server) and its [help page for Claude](https://help.klaviyo.com/hc/en-us/articles/51798102561435), read on December 22, 2026.
 
-## What can you do with Klaviyo MCP?
+## What you can do with Klaviyo MCP
 
 | Job | Something you could ask | Changes your account? |
 |---|---|---|
@@ -39,7 +39,7 @@ A **flow** is Klaviyo's word for a series that sends itself, such as a welcome o
 
 You might be wondering whether it can press send. The two pages describe creating campaigns that people then "review and ship," and they don't say the chat can send one. We'd plan on doing that last step in Klaviyo, which is a sensible place for it anyway.
 
-## What do you need to connect Klaviyo MCP?
+## What you need to connect Klaviyo MCP
 
 - **Check your role.** If you can't open Integrations in Klaviyo, ask an Admin for help.
 - **Is your company connecting for the first time?** An Admin may need to approve the app in Integrations before anyone else can sign in.
@@ -137,7 +137,7 @@ Try these habits with the second one:
 
 Keep that last line in every time. Adding someone to marketing without their agreement can annoy them and may break the law where they live, so it's a job to do by hand.
 
-## What data can AI see through Klaviyo MCP?
+## Data AI can see through Klaviyo MCP
 
 When you approve the connection, the list of permissions is long. It includes reading and changing campaigns, flows, profiles, lists, segments and subscriptions. Klaviyo explains that a permission doesn't mean every matching action exists in the chat, but it's still wise to treat it as wide access.
 
@@ -159,7 +159,7 @@ In Klaviyo, select your account name, then go to **Settings**, **General**, **AP
 
 The pages we read don't spell out how to disconnect. In most AI apps you can remove a connector from the same screen where you added it. For the Klaviyo side, look in Integrations, or ask its support team to confirm that access has ended.
 
-## How does Klaviyo MCP compare with other MCP servers?
+## Klaviyo MCP vs other MCP servers
 
 Each one opens a different door, so the right choice depends on the job. Here are the four we've read up on.
 
@@ -175,7 +175,7 @@ Each one opens a different door, so the right choice depends on the job. Here ar
 
 Klaviyo's read-only setting is the best thing in this table, and we'd like to see it everywhere. For the other two, we have separate guides to [Metricool's MCP](/blog/metricool-mcp) and [Resend's MCP](/blog/resend-mcp).
 
-## When should you use Claritia instead of Klaviyo?
+## When to use Claritia instead of Klaviyo
 
 If your store runs on Klaviyo's flows and predictions, stay there. Its knowledge of what each shopper bought is hard to match.
 
@@ -213,7 +213,7 @@ Trust them after a check. Klaviyo itself says the AI can be wrong, and suggests 
 
 Klaviyo says there's no setting for that at the moment. Agree on a short list as a team, and write it down.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Set up the read-only connector and ask about one flow that you already know well. You'll be able to tell at once whether the answer is right, and that's a comfortable way to learn how much to rely on it.
 

@@ -21,7 +21,7 @@ There's an easy way to find out which one you are, and it takes a pen and ten mi
 - Starter and Plus on ActiveCampaign have one user each. Mailchimp gives you three on Essentials and five on Standard.
 - Showing different text to different people in one email comes with Mailchimp Standard. In ActiveCampaign that's a Pro feature.
 
-## Which ActiveCampaign or Mailchimp plan do you need for automation?
+## Plans with automation
 
 A driving school gets an inquiry through its website. Here are three ways it could handle what comes next, from simple to detailed.
 
@@ -41,7 +41,7 @@ Now find the smallest plan for each sketch. These prices are for 2,500 contacts.
 
 The last row may surprise you. ActiveCampaign is known for detailed automation, and it does go deeper. Yet the feature in Sketch 3 (it calls it conditional content, and Mailchimp calls it dynamic content) sits two plans higher there. If that's the one thing you're after, Mailchimp gets you to it for less.
 
-## Which is cheaper, ActiveCampaign or Mailchimp?
+## ActiveCampaign vs Mailchimp pricing
 
 We've matched ActiveCampaign Starter with Mailchimp Standard, because those are the first plans in each tool with proper multi-step automation.
 
@@ -65,7 +65,7 @@ Keep the billing in mind as you read that chart. At 5,000 contacts, $79 a month 
 
 ActiveCampaign does soften the risk. It offers a 14-day trial without a card, then a 30-day money-back guarantee. We've also put [every ActiveCampaign plan and size](/blog/activecampaign-pricing) in one place if you'd like the full picture.
 
-## How many users do ActiveCampaign and Mailchimp include?
+## Number of users
 
 This detail is easy to miss, because it's in the small print of the plan cards. ActiveCampaign includes a single user on Starter and on Plus. Pro has room for three people, and it costs $205 a month for 5,000 contacts.
 
@@ -75,7 +75,7 @@ For one person working alone, none of this matters, and Starter is a lovely deal
 
 [![ActiveCampaign's homepage](/assets/blog/tools/activecampaign.webp)](https://www.activecampaign.com/)
 
-## Which is easier to manage, ActiveCampaign or Mailchimp?
+## How easy they are to manage
 
 Automations are a bit like a garden. The more you plant, the more there is to weed. A path with six forks needs someone to notice when a link breaks, a price changes or two paths email the same person on the same day.
 
@@ -85,7 +85,7 @@ Mailchimp has fewer moving parts. For many teams that's a relief. You pick a tem
 
 A fair question to ask yourself is who will own this in six months. If the honest answer is "nobody, really," go simple.
 
-## How do ActiveCampaign and Mailchimp features compare?
+## ActiveCampaign vs Mailchimp features
 
 ### 1. AI writing
 
@@ -109,7 +109,7 @@ ActiveCampaign can be extended with deal pipelines, a paid extra from the Plus p
 - **You've drawn Sketch 3 and your list is worth fine-tuning:** compare Mailchimp Standard with ActiveCampaign Pro on a trial. Pro also picks the best time to email each person.
 - **You already have a dozen automations running in ActiveCampaign:** stay. Rebuilding them would cost you more than you'd save.
 
-## Is Claritia an alternative to ActiveCampaign and Mailchimp?
+## Claritia as an alternative to ActiveCampaign and Mailchimp
 
 Some people enjoy joining boxes with arrows. If you don't, [Claritia](/) takes a sentence instead: "When someone asks about lessons, send prices, wait two days, and nudge them if they haven't opened it." It drafts the steps and the emails, and you read each one before it's switched on.
 
@@ -143,7 +143,7 @@ Yes, and ActiveCampaign will move your contacts for free. Your flows need rebuil
 
 If you'll build and maintain automations, ActiveCampaign gives you more for a low starting price. If marketing is one of ten jobs you do each week, Mailchimp's lighter setup is likely to last longer.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Draw your sketch today, on the back of an envelope if that's what's nearby. Count the forks. None or one means simple is fine, and three or more means ActiveCampaign's trial deserves an afternoon.
 

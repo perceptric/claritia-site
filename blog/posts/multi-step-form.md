@@ -28,7 +28,7 @@ A multi-step form is a form split into several short pages. People answer one gr
 
 You might also hear it called a multi-page form, a step form or a wizard. A close cousin shows just one question per screen, which is the style [Typeform](https://www.typeform.com/) is known for.
 
-## When should you use a multi-step form?
+## When to use a multi-step form
 
 A multi-step form is usually the better choice when:
 
@@ -81,7 +81,7 @@ If you save unfinished answers, let people know with a short note near the form.
 
 In Claritia, partial answers and drop-off by question are part of the Scale plan.
 
-## What are examples of multi-step forms?
+## Examples of multi-step forms
 
 Each example below is a real template you can fill in right now. You can find all of them on the [multi-page form templates](/templates/multi-page) page, along with more than 300 forms that guide people through one page at a time.
 
@@ -117,7 +117,7 @@ The [tax prep intake](/templates/accounting-tax-intake) form has 32 questions ov
 
 The [job application](/templates/hr-job-application) has 30 questions over 6 pages. It covers the applicant, the role, experience, education and a few extra questions, then ends with uploads and consent. Someone who doesn't have work experience yet skips the experience page.
 
-## What are common multi-step form mistakes?
+## Common multi-step form mistakes
 
 These are easy to run into, and they're all simple to fix:
 
@@ -141,7 +141,7 @@ A skip rule that sends someone to the wrong page affects everyone in that group.
 
 After the last step, give people a clear next step, like a booked call or a note on when they'll hear back.
 
-## Which tools can build a multi-step form?
+## Tools that can build a multi-step form
 
 ### 1. Claritia
 
@@ -219,7 +219,7 @@ Yes, on many builders. Claritia keeps partial answers on the Scale plan. Tally k
 
 Fillout and Tally both include multi-page forms on their free plans. Claritia includes them on every plan, with a progress bar and page skips, and you can try it free for 30 days.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 A good first step is to pick your longest form and split it into short steps. Put the easy questions first and add skips for pages that don't apply. Then keep an eye on how many people reach the end.
 

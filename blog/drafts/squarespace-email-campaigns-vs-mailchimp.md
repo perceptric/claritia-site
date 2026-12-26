@@ -23,7 +23,7 @@ The two also charge in different ways. Squarespace counts the emails you send, a
 
 We read [Squarespace's email page](https://www.squarespace.com/email-marketing) and [Mailchimp's prices](https://mailchimp.com/pricing/marketing/) on December 22, 2026. All prices here are for monthly billing.
 
-## Which Squarespace Email Campaigns features need a Squarespace website?
+## Features that need a Squarespace website
 
 Start here, because the answer changes what you get. Squarespace will sell you email even if your site lives elsewhere, and its own page explains that some features only work with a Squarespace website.
 
@@ -44,7 +44,7 @@ The right column is a basic email tool. It works, but at that point nothing ties
 
 [![Squarespace's homepage](/assets/blog/tools/squarespace.webp)](https://www.squarespace.com/)
 
-## Which is cheaper, Squarespace Email Campaigns or Mailchimp?
+## Squarespace Email Campaigns vs Mailchimp pricing
 
 Here's a guesthouse by the sea. It has four rooms, a Squarespace website and 900 past guests. The owner writes in March to open bookings and in September with autumn offers. That's 1,800 emails in a year, all in two months.
 
@@ -54,7 +54,7 @@ Here's a guesthouse by the sea. It has four rooms, a Squarespace website and 900
 
 We can't give you that larger price, because it sits behind a slider that didn't show in the copy we saved. Move it to your own number and compare.
 
-### How many newsletters can you send with 500 Squarespace emails?
+### What 500 Squarespace emails cover
 
 | People on your list | Newsletters a month on the $8 plan |
 |---|---|
@@ -66,7 +66,7 @@ We can't give you that larger price, because it sits behind a slider that didn't
 
 Automated emails probably use up the same allowance, so leave some room for welcome messages. It's worth asking Squarespace about that, and about what happens if you go over.
 
-## Which has better automation, Squarespace Email Campaigns or Mailchimp?
+## Automation
 
 Squarespace has the automations a small shop reaches for first: a welcome email, a discount for new subscribers and a reminder about a forgotten cart. They're ready-made, so you can switch one on in a few minutes.
 
@@ -76,7 +76,7 @@ Ask yourself how likely you are to build that. For four rooms, a warm email twic
 
 [![Mailchimp's homepage](/assets/blog/tools/mailchimp.webp)](https://mailchimp.com/)
 
-## What should you check before you buy Squarespace Email Campaigns?
+## What to check before you buy Squarespace Email Campaigns
 
 Squarespace's public page leaves a few questions open. If you have a site there already, you can answer them in about ten minutes:
 
@@ -86,7 +86,7 @@ Squarespace's public page leaves a few questions open. If you have a site there 
 4. **How your old list comes in.** You can import contacts. Make sure people who unsubscribed elsewhere stay that way.
 5. **What the yearly price is.** Squarespace says paying for the year saves up to 30%, which is only worth it if you'll use it all year.
 
-## Can you use Mailchimp with a Squarespace site?
+## Using Mailchimp with a Squarespace site
 
 Yes. You'd put a Mailchimp sign-up form on your site, and new names go to your Mailchimp audience. Before you set it up, look at which Squarespace plan you're on and check what it lets you add to a page.
 
@@ -105,7 +105,7 @@ What you'd give up is the shortcut. You'd recreate your colors in Mailchimp once
 
 That fourth row is there because Mailchimp's free plan allows 500 emails a month. Four weekly emails to 125 people uses all of them.
 
-## How does Claritia work with a Squarespace website?
+## How Claritia works with a Squarespace website
 
 The guesthouse has a pretty website and a kind newsletter. What it lacks is a steady flow of new names, because its form sits at the bottom of the contact page.
 
@@ -141,7 +141,7 @@ If you have 250 contacts or fewer and send under 500 emails a month, yes, becaus
 
 Yes. Export your contacts, import them and rebuild your template. Do it in a quiet month, so you have time to send yourself a few tests.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Look back at the past twelve months and find the one when you sent the most emails. Multiply the number of newsletters by the number of people, then put that figure into Squarespace's slider and set it beside Mailchimp's price for your list.
 

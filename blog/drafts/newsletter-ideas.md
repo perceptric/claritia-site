@@ -20,7 +20,7 @@ We've sorted them by what kind of week you're having. To keep the subject lines 
 - Nearly every idea here works twice: once as an email, and again as a post for people who aren't on your list yet.
 - Can't decide? Start with number 11.
 
-## What are behind-the-scenes newsletter ideas?
+## Behind-the-scenes newsletter ideas
 
 People like knowing who they're buying from. These take almost no research, because you were there. Our example is Marrow Lane, a garden center.
 
@@ -37,7 +37,7 @@ People like knowing who they're buying from. These take almost no research, beca
 | 9. Last month in numbers | 41 bags of compost and one escaped hen | One number in large type |
 | 10. Someone who supplies you | The family who grows our roses | Their portrait, if they're happy to share it |
 
-## What are educational newsletter ideas?
+## Educational newsletter ideas
 
 Useful emails get saved, and people think of you when the bigger job comes up. The trick is to teach one thing at a time. Here we've borrowed Pell & Daughters, a bookkeeping firm.
 
@@ -54,7 +54,7 @@ Useful emails get saved, and people think of you when the bigger job comes up. T
 | 19. A date worth writing down | Two dates for your fridge door | The dates, nothing else |
 | 20. A belief that isn't quite right | Three things people believe about audits | One of the three, and invite guesses |
 
-## What are customer newsletter ideas?
+## Customer newsletter ideas
 
 You don't have to be the star of every issue. For this group, picture The Long Table, a board game café.
 
@@ -71,7 +71,7 @@ You don't have to be the star of every issue. For this group, picture The Long T
 | 29. A thank-you with nothing to buy | A year of Tuesdays, thanks to you | A group photo |
 | 30. Five questions for a regular | Meet Alma, who has never lost at checkers | Her best answer as a quote |
 
-## What are sales newsletter ideas?
+## Sales newsletter ideas
 
 Selling is part of the deal, and most readers don't mind it when it's clear and well timed. The school in these examples is Otter Street Swim School.
 
@@ -88,7 +88,7 @@ Selling is part of the deal, and most readers don't mind it when it's clear and 
 | 39. The worry that stops people | "What if he cries?" He might. Here's what we do | The worry and your honest answer |
 | 40. A gift for someone hard to buy for | For the grandparent who says they need nothing | The gift, wrapped |
 
-## What are newsletter ideas for slow weeks?
+## Newsletter ideas for slow weeks
 
 Some weeks are quiet, and that's fine. Your readers enjoy good company as much as they enjoy news. This last set is written for Brightwater, a picture framer.
 
@@ -105,7 +105,7 @@ Some weeks are quiet, and that's fine. Your readers enjoy good company as much a
 | 49. A list of small joys | Ten things that made us smile this month | Your favorite of the ten |
 | 50. A plain letter | A short note from the workshop | The first paragraph |
 
-## What is an example of a business newsletter?
+## Example of a business newsletter
 
 Here's idea 1 as a finished newsletter. Copy the shape, swap in your own mishap and you're most of the way there.
 
@@ -159,7 +159,7 @@ This rotates four kinds of email, so you never have to teach or sell two weeks i
 
 It helps to keep one running note on your phone for the rest of the year. Every time a customer asks something, laughs at something or thanks you for something, write down six words. By week 12 you'll have your next 12.
 
-## How does Claritia help with writing newsletters?
+## How Claritia helps with writing newsletters
 
 Having the idea is the fun bit. Turning it into an email and then four posts is where an evening disappears.
 
@@ -197,7 +197,7 @@ Say what's inside in the plainest, most specific way you can. "Nine things to ga
 
 One good photo is lovely, and none is fine too. A plain letter from a person can feel warmer than a page full of images.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Open your inbox and find the last question a customer sent you. Write the answer as if you were replying to them, add a subject line, and you've written idea 11.
 

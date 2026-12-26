@@ -47,7 +47,7 @@ Keep it to a name, an email address and one gentle question, such as "What would
 
 Then tell people what's coming. "Five short exercises, three emails to keep you company, and a letter every second Thursday" is clear enough that nobody feels tricked later.
 
-## What welcome emails should a coach send?
+## Welcome emails for a coaching business
 
 ### 1. Guide email on day 0
 
@@ -161,7 +161,7 @@ The versions on the right are more tempting too, because someone can picture an 
 
 If a client's story helps, use a true one with their permission, include how long it took, and mention what else was going on in their life. "It took Sana seven months, and she nearly quit in the second" is easier to believe than a before-and-after photo.
 
-## Should coaching enrollment be open or closed?
+## Open vs closed coaching enrollment
 
 One-to-one coaches can take people at any time, so the ten-day series can run all year with your next free place in the last email. Groups have a start date, which changes what each reader should get.
 
@@ -177,7 +177,7 @@ What about someone who downloads the guide in June, with the next group in Septe
 
 Keep the closing date real. If doors "close Friday" and open again on Monday, readers learn to ignore you.
 
-## What emails should a coach send to paying clients?
+## Emails for paying coaching clients
 
 Most advice stops at the sale. For a coach, though, the hard weeks are still ahead, and email can carry some of the weight between sessions.
 
@@ -206,7 +206,7 @@ Here's the week five one:
 
 The note a month later is where true stories come from. Ask how things are going before you ask for a testimonial, and be ready for a mixed answer.
 
-## How should coaches handle personal information in email replies?
+## How to handle personal information in email replies
 
 Readers will send a coach things they haven't told their friends. A few habits keep that safe:
 
@@ -250,7 +250,7 @@ Give clients their own list. It's odd to be offered a program you're already in,
 
 A consultant usually shows expertise to someone who's buying for a company. Our [guide for consultants](/blog/email-marketing-for-consultants) covers that version, from the one-page report to the first call.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Think of the last client who made real progress and the first small thing you asked them to do. Write it as if it's Monday's page. You'll only need four more.
 

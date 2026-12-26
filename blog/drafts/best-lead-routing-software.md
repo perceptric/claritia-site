@@ -49,7 +49,7 @@ Start with where your leads come from. Then run these five checks:
 - **A fallback.** Something should happen when no one in the rule is free.
 - **Entry price and contract terms.** Check the lowest plan with routing, and whether it ties you to a yearly contract.
 
-## What are the 8 best lead routing software tools in 2026?
+## The 8 best lead routing software tools in 2026
 
 | Tool | Best for | Free plan | Paid from | Routes by |
 |---|---|---|---|---|
@@ -370,7 +370,7 @@ Use a routing log. Claritia's routing log on Pro shows where each lead went and 
 
 Good tools fall back to a wider group. In Claritia, team pools and round robin share the lead among the people who can take it.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Route your next form lead to the right person, with the meeting booked before they leave the page.
 

@@ -23,7 +23,7 @@ A low price can make people nervous, and it's a fair worry. So this page works l
 
 We checked both pricing pages on December 22, 2026: [Moosend's](https://moosend.com/pricing/) and [Mailchimp's](https://mailchimp.com/pricing/marketing/).
 
-## How much cheaper is Moosend than Mailchimp?
+## Mailchimp vs Moosend pricing
 
 Moosend sells one main plan, called Pro. We've set it beside Mailchimp Standard, since both have multi-step automation and room for five people.
 
@@ -44,11 +44,11 @@ note: Month-to-month prices without any sale. Moosend takes 15% off if you pay e
 
 Take an online tea shop with 8,000 customers. It pays Mailchimp $135 a month, and Moosend would be $64. That's $852 back over a year, or roughly the cost of a good set of product photos.
 
-### How much does Moosend cost for more than 10,000 contacts?
+### Cost of Moosend for more than 10,000 contacts
 
 If you have 10,500 contacts, Moosend moves you to its 25,000 size at $160. Mailchimp would put you in its 15,000 size at $230, so Moosend still wins. It's only worth knowing so the jump doesn't surprise you. If you're hovering just above 10,000, removing a few hundred people who never open will save you $72 a month.
 
-## How do Mailchimp and Moosend features compare?
+## Mailchimp vs Moosend features
 
 Go down this list and stop at anything you can't do without.
 
@@ -96,7 +96,7 @@ On day 30 you'll know. If it isn't right, you've spent a few evenings and nothin
 
 One caution: anyone who unsubscribes during the test has to be unsubscribed in Mailchimp too. Keep a short list and update it the same day.
 
-## When should you stay with Mailchimp?
+## When to stay with Mailchimp
 
 We'd stay with Mailchimp if any of these sound familiar:
 
@@ -105,7 +105,7 @@ We'd stay with Mailchimp if any of these sound familiar:
 - Your list lives in a chain of connected apps that already works.
 - You send so rarely that Mailchimp's pay-as-you-go credits cost less than any plan. Moosend has credits as well, and they never expire, so compare the two.
 
-## Is Claritia an alternative to Mailchimp and Moosend?
+## Claritia as an alternative to Mailchimp and Moosend
 
 Plenty of people look for a cheaper email tool because they're paying for four tools and that one is the easiest to swap. The tea shop has Mailchimp, a scheduler for Instagram, a form builder and a design app.
 
@@ -141,7 +141,7 @@ Not a lasting one. After the 30-day trial you'd pick a plan or buy email credits
 
 Export your audience as a file, import it, then rebuild your templates and automations. Swap the sign-up forms on your website last, once everything else is running.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Begin with the deal-breaker. Look up the one app you couldn't run your business without in Moosend's integration list. If it's there, start the trial and follow the plan above.
 

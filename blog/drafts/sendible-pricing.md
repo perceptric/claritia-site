@@ -39,7 +39,7 @@ Sendible shows the yearly price for Core and Premium. For the other three we too
 
 [![Sendible's homepage, a social media tool for agencies](/assets/blog/tools/sendible.webp)](https://www.sendible.com/)
 
-## How much does Sendible cost per client?
+## Cost of Sendible per client
 
 Divide the plan by the number of clients you really have, and you'll see where the comfortable spots are.
 
@@ -69,7 +69,7 @@ You can use that when you quote. If you're at three clients and talking to a fou
 
 If the tool is more than a small slice, the client may be too small for your current plan, or the fee may need a gentle review.
 
-## What does each Sendible plan include?
+## What each Sendible plan includes
 
 **Core** has unlimited scheduling and AI writing, bulk scheduling, comment replies and standard reports. It's meant for one or two brands or locations.
 
@@ -83,7 +83,7 @@ If the tool is more than a small slice, the client may be too small for your cur
 
 You can put your own brand on the whole product with the white label add-on. It's sold for Elite and Enterprise only, and the price isn't shown.
 
-## What are examples of Sendible costs for different teams?
+## Examples of Sendible costs for different teams
 
 We've invented these to test the plans, using monthly billing.
 
@@ -95,7 +95,7 @@ We've invented these to test the plans, using monthly billing.
 
 In all three cases the number of people makes no difference. An agency with twelve staff pays the same as one with two, and that's where Sendible stands out. On [Hootsuite's Professional plan](/blog/hootsuite-pricing), three people alone would be $597 at the yearly rate.
 
-## What are the workspace and profile limits on Sendible?
+## Workspace and profile limits on Sendible
 
 There are two, and agencies often reach the first one sooner.
 
@@ -136,7 +136,7 @@ Look closely at the network list first. It covers Instagram, Facebook, TikTok, X
 
 If you'd like to compare, [Metricool](/blog/metricool-pricing) holds up to 15 brands for $67 a month with unlimited team members, though X is extra. Our list of [Sendible alternatives](/blog/best-sendible-alternatives) has more.
 
-## How much does Claritia cost compared with Sendible?
+## Claritia vs Sendible pricing
 
 Neither tool charges for people, so this comparison is about what's in the box. At monthly rates:
 
@@ -184,7 +184,7 @@ Sendible says there's no contract and you can cancel when you like. If you've pa
 
 Yes. X is in its list of supported networks, and we saw no added charge for it.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Make a table with your clients down the side and their number of profiles next to each name. Count the names, then add the profiles. The larger of the two needs decides your plan, and you'll see right away how close you are to the next step.
 

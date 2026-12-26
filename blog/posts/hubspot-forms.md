@@ -32,14 +32,14 @@ Each submission is saved to the contact database, can trigger a follow-up email 
 
 [![HubSpot forms homepage](/assets/blog/tools/hubspot-forms.webp)](https://www.hubspot.com/products/marketing/forms)
 
-## What do you need to create a HubSpot form?
+## What you need to create a HubSpot form
 
 - **A HubSpot account.** The free plan is enough to build and embed a form. HubSpot's pricing page lists it as free for up to 2 users.
 - **Edit forms permission.** HubSpot requires it to create or edit forms.
 - **Access to your website.** You'll paste an embed code into a page, or use HubSpot's WordPress plugin.
 - **The HubSpot tracking code** on that site, if you want form analytics or pop-ups on pages outside HubSpot.
 
-### What does each HubSpot plan include for forms?
+### What each HubSpot plan includes for forms
 
 HubSpot doesn't list form features on its pricing page, so this table comes from its knowledge base articles on creating, styling and embedding forms. Prices are from HubSpot's Marketing Hub pricing page. Prices checked November 2026.
 
@@ -184,7 +184,7 @@ For pop-ups on pages outside HubSpot, the tracking code or the WordPress plugin 
 
 *The CTA's targeting settings decide when the pop-up shows, such as after a page scroll or a set time on the page. Image: [HubSpot Knowledge Base](https://knowledge.hubspot.com/ctas/create-calls-to-action).*
 
-## What are common problems with HubSpot forms?
+## Common problems with HubSpot forms
 
 - **Submissions land in spam.** The site's domain isn't in your tracking settings. Add it and test again.
 - **No analytics on an embedded form.** The HubSpot tracking code isn't on the page.
@@ -201,7 +201,7 @@ The switch for collecting your own HTML forms is on the Non-HubSpot Forms tab of
 
 *Turn Collect data from website forms on or off here, and choose who gets an email for each collected submission. Image: [HubSpot Knowledge Base](https://knowledge.hubspot.com/forms/use-non-hubspot-forms).*
 
-## When should you use another form builder with HubSpot?
+## When to use another form builder with HubSpot
 
 HubSpot's own forms are a good fit when you're already paying for Marketing Hub Professional, or when a short contact form is all you need. If you want logic, follow-up emails or more design on a smaller plan, these tools still send each lead to HubSpot.
 
@@ -263,7 +263,7 @@ Yes, on Marketing Hub or Content Hub Professional or Enterprise. You can show or
 
 Yes. Claritia sends each fill to HubSpot as a contact on Growth, with conditional logic on every plan. Fillout includes HubSpot on its free plan.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Build your first HubSpot form on the free plan, embed it, and check that a test entry reaches your CRM. If you need logic or a follow-up email right after the form, try a builder that keeps HubSpot as your CRM.
 

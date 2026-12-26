@@ -22,7 +22,7 @@ Most lists like this one compare APIs. This one looks at the week after your fir
 
 We took all prices from the tools' own pages on December 22, 2026.
 
-## What are common problems with Resend?
+## Common problems with Resend
 
 Credit where it's due: Resend's newsletter plan has no limit on sends, tracking works even for free, and its docs are a pleasure. The friction tends to show up in a few places as marketing grows.
 
@@ -159,7 +159,7 @@ Ask who'll write the next ten emails.
 - **A marketer writes them, plus posts and forms:** Claritia.
 - **A marketer writes them, and only them:** Brevo or Mailjet.
 
-## What does Resend have that the alternatives don't?
+## What Resend has that the alternatives don't
 
 It's easy to look only at what's better elsewhere, so here's the other side. Resend lets developers build emails in React, and we didn't see that on the other tools' pricing pages. It gives you three inboxes for receiving mail. It also stores 30 days of email data for free, while SendGrid's paid API plans let you search three or seven.
 
@@ -187,7 +187,7 @@ Not at all. Its newsletter plan is good value for people who email often, since 
 
 They're strong choices for pure sending. Since this list is about teams that also do marketing, we left them out. You'll find Mailgun in our [SendGrid vs Mailgun](/blog/sendgrid-vs-mailgun) comparison.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Write down your last five emails and who wrote each one. If the same name shows up four times, choose the tool that person will enjoy opening.
 

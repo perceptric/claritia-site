@@ -20,7 +20,7 @@ Selling to businesses is a different kind of email job. Your whole list might be
 - Userlist is the one to see if you sell software, since it can treat a whole company as one customer.
 - Write for the person who has to convince their boss. An email they can forward does more than one they enjoy alone.
 
-## How is B2B email marketing different from B2C?
+## B2B vs B2C email marketing
 
 | | Selling to shoppers | Selling to businesses |
 |---|---|---|
@@ -32,7 +32,7 @@ Selling to businesses is a different kind of email job. Your whole list might be
 
 That last row explains why the CRM comes up so much in this guide. If a buyer has read three emails about winter breakdowns, the person calling them on Thursday would love to know.
 
-## Which B2B email marketing software works with your CRM?
+## B2B email marketing software that works with your CRM
 
 | Your sales team uses | Look at | What you'd get |
 |---|---|---|
@@ -62,7 +62,7 @@ Prices are from December 22, 2026, billed monthly unless marked, and tax is extr
 
 If the firm used Salesforce, Claritia would cost $399, since that sync needs Scale. For 900 contacts that's a lot, and we'd point you to one of the other two first.
 
-## What are the 8 best B2B email marketing tools?
+## The 8 best B2B email marketing tools
 
 ### 1. HubSpot
 
@@ -134,7 +134,7 @@ If your buyers will give you 40 minutes on a Wednesday, [GetResponse](https://ww
 
 If you already pay for Pipedrive, Freshsales or Salesforce, ask your account manager whether your plan includes marketing email. We couldn't read their price pages, so we can't tell you.
 
-## What is an example of a B2B email marketing plan?
+## Example of a B2B email marketing plan
 
 Here's how the boiler firm might use whichever tool it picks. Contracts usually renew in September, so the plan starts in January and gives each kind of reader something useful.
 
@@ -154,7 +154,7 @@ April is the month to look after. Each reply gives you a date, and a date is wha
 
 At 900 people, the whole plan is about 8,100 emails in nine months. Any tool in this guide can carry that.
 
-### What is an example of a B2B marketing email?
+### Example of a B2B marketing email
 
 June's message is for a site manager who agrees with you and has to persuade somebody else. So write the part they'd otherwise have to write:
 
@@ -174,7 +174,7 @@ June's message is for a site manager who agrees with you and has to persuade som
 
 Being useful even about a rival's quote is a slow way to sell. In a business where people remember you for ten years, it tends to pay.
 
-## Which B2B email leads should you send to sales?
+## Leads to send to sales
 
 Salespeople stop looking at alerts when there are too many. Agree on two or three signs that deserve a call, and leave the rest in the reports.
 
@@ -186,7 +186,7 @@ An open isn't on the list. Some email apps load pictures by themselves, which co
 
 If you'd like posts to back all this up, a simple [LinkedIn posting plan](/blog/linkedin-post-scheduler) gives buyers a second place to see your name between emails.
 
-## What should you look for in B2B email marketing software?
+## What to look for in B2B email marketing software
 
 We picked tools that fit a list under a few thousand and a small team, then grouped them by the CRM they go with. The facts come from public pages, and we haven't used all eight on a live B2B list. Bigger platforms such as Marketo are missing because they're made for bigger teams.
 
@@ -212,7 +212,7 @@ It can be, if sales and marketing will both use it every day. If you only want b
 
 Probably not at 900 contacts. You can read the names. Scoring starts to help when more people come in each week than your team can look at.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Ask your salesperson for the last five deals you won, and how long each one took from first contact. Take the average, and that's how many months your emails need to cover.
 

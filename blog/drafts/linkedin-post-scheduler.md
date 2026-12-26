@@ -22,7 +22,7 @@ LinkedIn asks a little more of a scheduler than other networks do. You may post 
 
 We read each company's own pages for the prices and features below, on December 22, 2026. Prices are billed monthly.
 
-## What should a LinkedIn post scheduler do?
+## What to look for in a LinkedIn post scheduler
 
 Let's use an example. Nadia runs an office cleaning company with 14 staff. She posts as herself, because people trust a person, and the company page shares the same news a day later. She wants to write both on Monday and then get on with her week.
 
@@ -37,7 +37,7 @@ Here's what matters for someone like her:
 
 LinkedIn may also let you pick a later time in its own post window. If you post once a week from one profile, look there before you sign up for anything.
 
-## What are the 8 best LinkedIn post schedulers?
+## The 8 best LinkedIn post schedulers
 
 "Not listed" means we couldn't find it on the plan page. The feature may still exist, so it's a good question for a trial.
 
@@ -161,7 +161,7 @@ HeyOrca reports on LinkedIn company pages and personal profiles separately, and 
 
 **Price:** free for two accounts and 15 posts a month, or $59 for Basic.
 
-## Which free LinkedIn post scheduler is best?
+## The best free LinkedIn post scheduler
 
 It comes down to how you post.
 
@@ -174,7 +174,7 @@ It comes down to how you post.
 
 You can run a sensible LinkedIn habit on any of these for a year. We'd only pay once you hit a limit you can name.
 
-## What are examples of LinkedIn posts to schedule?
+## Examples of LinkedIn posts to schedule
 
 A scheduler can't help if the box stays empty, so here are three shapes that suit LinkedIn. They're written for Nadia. Swap in your own details.
 
@@ -236,7 +236,7 @@ Two good posts a week is a pace many busy owners can hold. It leaves time for re
 
 We haven't found a source that settles this, so we won't guess. If it worries you, post four by hand and four with a tool, on similar topics, and compare.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Pick the three posts above and rewrite one in your own words tonight. Then choose the free plan that fits you and schedule it for tomorrow morning.
 

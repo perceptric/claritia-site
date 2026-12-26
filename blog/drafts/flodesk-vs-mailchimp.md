@@ -23,7 +23,7 @@ People tend to choose between these two with their eyes, and that's reasonable. 
 
 Prices are from [Flodesk's pricing page](https://flodesk.com/pricing) and [Mailchimp's](https://mailchimp.com/pricing/marketing/), both visited on December 22, 2026.
 
-## Which has better email design, Flodesk or Mailchimp?
+## Email design
 
 **Flodesk was built around how an email looks.** You can begin with a sentence, one of its designer templates or a blank page. Then you drag things around, or ask the builder to change them for you. Custom fonts and layouts are on its feature list, along with a link-in-bio page that matches.
 
@@ -35,7 +35,7 @@ The point of all this is that a person with no design training can send somethin
 
 You can make a beautiful email in Mailchimp. You'll make more of the choices on your own, though, so it helps to have an eye for spacing or a friend who does.
 
-## Which has more features, Flodesk or Mailchimp?
+## Features
 
 This is where Mailchimp catches up and passes.
 
@@ -55,7 +55,7 @@ The gap shows when you want to understand your audience in detail, or when your 
 
 [![Mailchimp's homepage](/assets/blog/tools/mailchimp.webp)](https://mailchimp.com/)
 
-## Which is cheaper, Flodesk or Mailchimp?
+## Flodesk vs Mailchimp pricing
 
 A single price in a table can't show you growth, so here's a whole year. A wedding florist starts January with 1,400 people. She does two bridal fairs, a workshop and a giveaway, and ends the year with 6,000.
 
@@ -74,13 +74,13 @@ She'd pay $552 with Flodesk over the year and $1,020 with Mailchimp Standard. If
 
 Now turn it around. A dressmaker with 400 people who isn't trying to grow would pay $240 a year for Mailchimp Standard, or $156 for Essentials. Flodesk would be more than double that. A flat price is a gift to a growing list and a poor fit for a small, steady one.
 
-### How much do Flodesk and Mailchimp cost for two users?
+### Cost of Flodesk and Mailchimp for two users
 
 If the florist hires an assistant who needs to log in, Flodesk's Email plan has no seat for them. Everything, at $99 a month, has three seats and adds checkout pages, payment plans and subscriptions. Mailchimp Standard would already have room.
 
 That one hire changes the answer. At 4,000 people you'd be comparing $99 with $100, so it comes down to what you'd rather have: a shop inside your email tool, or deeper reports.
 
-## Which has a better free plan, Flodesk or Mailchimp?
+## Free plan
 
 You can build your list on Flodesk's free plan, since it includes forms, landing pages and segments. The free card marks sending as not included, so your first newsletter needs the trial or a paid month.
 
@@ -88,7 +88,7 @@ Mailchimp's free plan does send. You can hold 250 contacts and send 500 emails a
 
 So if you're starting from zero, here's a gentle way to do it. Collect names on Flodesk for nothing until you have a few hundred people waiting. Then decide, with your numbers in hand, whether a flat price suits you yet.
 
-## How does Kit compare with Flodesk and Mailchimp?
+## How Kit compares
 
 Kit, which you may know as ConvertKit, often comes up beside these two. Flodesk even includes it in the price comparison on its own website. It's worth a look if you need a free plan that lasts.
 
@@ -107,7 +107,7 @@ With those three answers written beside the Flodesk and Mailchimp figures above,
 - **An interiors photographer with 300 contacts:** Mailchimp for now. Take another look at Flodesk when you pass 1,500.
 - **A florist who also sells online workshops:** Flodesk Everything, so the checkout and the emails live together.
 
-## Is Claritia an alternative to Flodesk and Mailchimp?
+## Claritia as an alternative to Flodesk and Mailchimp
 
 The florist's bridal fair needs more than one beautiful email. She'll want a post for the week before, another for the day itself and a form for people who'd like a quote. In most email tools, that part happens somewhere else.
 
@@ -141,7 +141,7 @@ Flodesk lists custom fonts among its branding features. Keep in mind that some e
 
 Flodesk's Everything plan has checkout pages, upsells and subscriptions built in. With Mailchimp, you'd connect a store such as Shopify or WooCommerce and send emails about what people buy.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Send yourself two emails: one from Flodesk's trial, one from Mailchimp's free plan. Use the same photo and the same words. Open both on your phone and ask someone whose taste you trust which one looks like you.
 

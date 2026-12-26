@@ -58,7 +58,7 @@ Newsletters sent this way don't use up your transactional emails, so a big annou
 
 [![Resend's homepage, an email service for developers](/assets/blog/tools/resend.webp)](https://resend.com/)
 
-## What are examples of Resend monthly costs?
+## Examples of Resend monthly costs
 
 Prices make more sense with a real case beside them.
 
@@ -80,7 +80,7 @@ unit: $
 note: Marketing plans only, read on resend.com on December 22, 2026. App emails are billed on a separate plan.
 :::
 
-## What happens when you reach a Resend limit?
+## What happens when you reach a Resend limit
 
 This part is worth reading slowly, because a missed limit can mean a customer never gets their sign-in code. Resend explains its rules in its [help pages](https://resend.com/docs/knowledge-base/account-quotas-and-limits), and these are the ones that catch people out.
 
@@ -93,7 +93,7 @@ This part is worth reading slowly, because a missed limit can mean a customer ne
 
 A good first step after you upgrade is to turn on pay-as-you-go, then set an alert in your own app for failed sends. That way a busy day costs you a few dollars and nobody is locked out.
 
-## What are the hidden costs of Resend?
+## Hidden costs of Resend
 
 - **More domains:** $20 a month for 100 more. This matters if each of your customers sends from their own domain.
 - **Your own IP address:** $30 a month, and only on Scale. Most senders do fine without one.
@@ -111,7 +111,7 @@ It's a harder fit when a marketer runs the emails. Resend is built around sendin
 
 If you only need an API at very high volume, [Amazon SES](https://aws.amazon.com/ses/) is worth pricing too. It takes more setup and gives you fewer screens to work with, so weigh the savings against your team's time.
 
-## How do Resend and Claritia compare?
+## Resend vs Claritia comparison
 
 [Claritia](/) is a marketing platform that also sends app emails. One plan covers both kinds, and there's no charge per contact.
 
@@ -156,7 +156,7 @@ Yes. They're called Broadcasts, and they can be written in Resend's own editor. 
 
 They're almost the same at 50,000 emails: $20 on Resend and $19.95 on SendGrid. The bigger gap is the free plan, since SendGrid's is a 60-day trial.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Look up two numbers before you choose: how many app emails you sent last month, and how many people get your newsletter. Match them to the tables above and you'll have your real price in a minute or two.
 

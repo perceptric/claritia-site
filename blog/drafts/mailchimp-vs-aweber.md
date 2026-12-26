@@ -23,7 +23,7 @@ Price won't decide it for you. These two have been around since the early days o
 
 All figures are from [Mailchimp's](https://mailchimp.com/pricing/marketing/) and [AWeber's](https://www.aweber.com/pricing.htm) websites on December 22, 2026.
 
-## How do Mailchimp Essentials and AWeber Lite compare?
+## Mailchimp Essentials vs AWeber Lite
 
 If you're paying for email for the first time, you'll probably start here. The two plans have limits in different places, and that's the thing to look at.
 
@@ -43,7 +43,7 @@ Mailchimp caps how **long** each automation is. AWeber caps how **many** you hav
 
 Count what you'd really build this year, and the right column tends to pick itself.
 
-## How do Mailchimp Standard and AWeber Plus compare?
+## Mailchimp Standard vs AWeber Plus
 
 :::chart
 title: Mailchimp Standard and AWeber Plus, monthly price
@@ -69,7 +69,7 @@ What the money buys is a little different:
 
 [![Mailchimp's homepage](/assets/blog/tools/mailchimp.webp)](https://mailchimp.com/)
 
-## Which has better customer support, Mailchimp or AWeber?
+## Customer support
 
 It's 4 p.m., the sale starts at 6, and the discount code in your email is wrong. In that moment you'd like to talk to someone.
 
@@ -81,7 +81,7 @@ For a team that finds software stressful, this is the best reason to choose AWeb
 
 [![AWeber's homepage](/assets/blog/tools/aweber.webp)](https://www.aweber.com/)
 
-## Which is better for selling products by email, Mailchimp or AWeber?
+## Selling products by email
 
 Meet Ruth, who teaches knitting. She has 2,200 people on her list and sells patterns for $8 and a winter course for $90. She doesn't want to run a whole online store.
 
@@ -89,7 +89,7 @@ AWeber lets her put a product, a subscription or a payment plan on a landing pag
 
 With Mailchimp, Ruth would set up a shop on Shopify or WooCommerce, link the two and sell from there. That's more to set up. It's also the better road if she plans to grow into a proper shop, since her emails could then react to what each person bought.
 
-## Can you pay yearly for Mailchimp and AWeber?
+## Yearly billing
 
 AWeber rewards you for it. At 2,500 people, Plus is $55 month to month or $45.83 with a yearly bill, which saves about $110. On the smallest size the yearly price drops from $30 to $20.
 
@@ -97,7 +97,7 @@ Mailchimp only offers yearly billing on its Premium plan and on Standard for 10,
 
 There's also an AWeber plan called Done For You. Its team sets up your template, two landing pages, a form and a welcome series within seven days. After that you pay the same monthly price as Plus. The setup fee is normally $599, so compare that with a quote from a local freelancer.
 
-## How do GetResponse and Constant Contact compare with Mailchimp and AWeber?
+## How GetResponse and Constant Contact compare
 
 People often weigh up three or four of these at once. Here's the picture for 5,000 people on a plan with full automation:
 
@@ -119,7 +119,7 @@ If AWeber feels close but not quite right, our list of [AWeber alternatives](/bl
 - **A shop owner who loves testing and reading reports:** Mailchimp Standard. Both tools connect to Shopify, so that won't hold you back.
 - **Someone who's been happy with either one for years:** stay put. You'd gain very little by swapping.
 
-## Is Claritia an alternative to Mailchimp and AWeber?
+## Claritia as an alternative to Mailchimp and AWeber
 
 Sometimes people compare these two because they're restless with the way they work, more than with the tool. Writing the email is one job. Then there's the sign-up page, the Facebook post and the reminder, and they all start from an empty screen.
 
@@ -155,7 +155,7 @@ For a small number of long series, AWeber Lite beats Mailchimp Essentials. Betwe
 
 Its pricing page doesn't say, so ask before you import an old list. [Mailchimp does include them](https://mailchimp.com/help/about-mailchimp-pricing-plans/) in your total, unless you move them to the archive.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Think back to the last time an email tool confused you. If you wanted a voice on the phone, start AWeber's trial. If you searched for the answer and fixed it yourself, Mailchimp will suit you fine.
 

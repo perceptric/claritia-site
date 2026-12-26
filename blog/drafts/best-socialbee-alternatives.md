@@ -22,7 +22,7 @@ SocialBee's price is fair, so it's rarely the best reason to go. The fit gets ti
 
 We looked up each price on the maker's website on December 22, 2026. They're for monthly billing.
 
-## How much does SocialBee cost for a small team?
+## Cost of SocialBee for a small team
 
 Let's use a swim school as our example. The owner writes the posts, and one of the coaches checks them before they go out. They have five accounts: Instagram, Facebook, LinkedIn, X and YouTube.
 
@@ -44,7 +44,7 @@ So with three or four people, SocialBee is the better deal of the two. That's wo
 
 A second brand is a bigger step. Say the swim school opens a café by the pool, with its own accounts. Accelerate has one workspace, and Pro has five, for $99. SocialBee also sells extra workspaces as an add-on, but the page we read didn't show the price, so ask them first. It could save you the jump.
 
-## How do the best SocialBee alternatives compare?
+## The best SocialBee alternatives compared
 
 This table prices the swim school twice: today with two people, and next year with three. The last column covers the feature you'd probably miss most.
 
@@ -61,7 +61,7 @@ This table prices the swim school twice: today with two people, and next year wi
 
 Publer changes its price with each account and each person, and the figure on its page is for one account. It lists approvals as a paid feature, so check they're switched on in your trial. The other plans here all include them.
 
-## What should you look for in a SocialBee alternative?
+## What to look for in a SocialBee alternative
 
 We listed what SocialBee is known for, which is categories, repeats and unlimited AI writing. Then we read other tools' plan pages to see who offers something similar for a small business, and what they charge once a team forms. It's desk research, so please use a trial to check how each one feels. Claritia is ours, and it's first on the page because of that.
 
@@ -137,7 +137,7 @@ Publer is good at volume. You can bring in a month of posts from a spreadsheet, 
 
 **What it costs:** $10 a month on Business for the first account, or $5 on Professional. Set the slider to your own accounts and people to see your real price.
 
-## How many posts should you move from SocialBee?
+## How many posts to move from SocialBee
 
 It's tempting to move everything. You'll save hours if you work out what you need first, and the sum is a small one:
 
@@ -161,7 +161,7 @@ Thirty-eight posts is an afternoon's work, even if you copy them by hand. A few 
 
 If the total comes out higher than the number of good posts you have, that's useful too. Lengthen the gap or post a little less often, and nobody will mind.
 
-## When should you stay with SocialBee?
+## When to stay with SocialBee
 
 For plenty of small businesses, we think so. It makes sense to stay if:
 
@@ -194,7 +194,7 @@ Buffer works that way, at $6 a month for each account, or $12 with a team. Our l
 
 Yes, that's what Claritia does. If you're still deciding whether email is worth your time, have a look at [how email marketing works for a small business](/blog/email-marketing-for-small-business).
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Do the sum above for your own groups tonight. If you need fewer than 50 posts, you're free to choose any tool on this page, because moving won't be the hard part.
 

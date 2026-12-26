@@ -19,7 +19,7 @@ For follow-up emails and a link to your CRM, we'd point you to Claritia, and you
 - At 1,500 answers a month, the tools here cost between $15 and $91 a month, billed yearly.
 - You can add a second tool beside Tally. For follow-up emails, that's often easier than switching.
 
-## What does Tally Pro include?
+## What Tally Pro includes
 
 [Tally Pro](https://tally.so/pricing) already includes some of the things people leave for. If your wish is on this list, upgrading is less work than rebuilding:
 
@@ -118,7 +118,7 @@ Tally shows you the answers. [SurveyMonkey](https://www.surveymonkey.com/) helps
 - **Price:** [Team Advantage](https://www.surveymonkey.com/pricing/) is $30 for each user a month, billed yearly, from three users. That's $90 a month at the smallest.
 - **Falls short on:** everyday forms. It's a lot of machinery for a contact form.
 
-## How much do Tally alternatives cost for 1,500 responses a month?
+## Cost of Tally alternatives for 1,500 responses a month
 
 If you're used to Tally, this part may come as a surprise. Say your podcast has a listener form that brings in 1,500 answers a month.
 
@@ -139,7 +139,7 @@ note: Price for each month. SurveyMonkey is for three users and 50,000 responses
 
 Past 2,000 answers a month, Claritia moves to Pro at $149 ($119 billed yearly). If your form is very busy and people only need a quick thank-you, Tally is still the smart place to be.
 
-## What are examples of form follow-up emails?
+## Examples of form follow-up emails
 
 If follow-up is your gap, here's a short series to start from. It's written for a dog boarding kennel whose Tally form asks for dates and the dog's name. Change the details, and it should work for most bookings and inquiries.
 
@@ -185,7 +185,7 @@ Fillout has one on its free plan, and Claritia has one from Growth. You can also
 
 For a great many, yes. If the forms work, the answers get read and people hear back from you, there's no need to change anything.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Finish this sentence in one line: "I'd stay with Tally if it could…" Find your ending in the gap table, and try that tool with a copy of your busiest form. Keep the original running while you do.
 

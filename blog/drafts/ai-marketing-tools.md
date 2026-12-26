@@ -20,7 +20,7 @@ So this guide goes job by job. You'll get one pick for each, a plain word about 
 - Search and video tools cost the most here, so leave them until you know you'll use them.
 - If you keep running out of time to join the pieces up, one system may suit you better than four apps.
 
-## What are the 9 best AI marketing tools for small business?
+## The 9 best AI marketing tools for small business
 
 We read every pricing page in this table on December 22, 2026. Prices are for paying month by month.
 
@@ -38,7 +38,7 @@ We read every pricing page in this table on December 22, 2026. Prices are for pa
 
 Two gaps in that table are deliberate. Canva's pricing page turned our visit away, and Grammarly's didn't make clear whether its Pro price was monthly or yearly. We'd rather send you to look than guess.
 
-## How much do AI marketing tools cost for a small business?
+## Cost of AI marketing tools for a small business
 
 Here's an example with real prices and a made-up shop. Two people run a picture-framing business. They have 450 people on their email list, post to Instagram and Facebook, and would like more quote requests.
 
@@ -64,7 +64,7 @@ The full bench: 129
 note: Monthly billing, before tax. Prices read on December 22, 2026. Canva isn't included because we couldn't read its price.
 :::
 
-## What does each AI marketing tool do?
+## What each AI marketing tool does
 
 ### 1. Claude for writing and planning
 
@@ -146,7 +146,7 @@ The case for one system is time. With separate tools you write the email, then r
 
 There's also a middle path. Try one real campaign each way and write down how long both took.
 
-## When should you not buy an AI marketing tool?
+## When not to buy an AI marketing tool
 
 - **You can't name the weekly job it does.** "It might be handy" usually means it won't be opened.
 - **Something you own already does it.** Brevo has forms, and Buffer writes captions. Check before you add another.
@@ -179,7 +179,7 @@ They can draft, resize, schedule and tidy. Choosing what to offer, checking the 
 
 Three or four is a good rule. Past that, you may spend more time moving things between apps than you save.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Write down the marketing jobs you did last week and circle the one that dragged. Find it in the table, try that single tool for a fortnight, and leave the other eight alone for now.
 

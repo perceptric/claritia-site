@@ -47,7 +47,7 @@ People use Brevo for very different jobs, so the best replacement depends on you
 | Popups and more than one landing page | MailerLite, Claritia |
 | A sales pipeline beside your emails | ActiveCampaign with its CRM add-on |
 
-## How much do Brevo alternatives cost for 7,500 contacts?
+## Cost of Brevo alternatives for 7,500 contacts
 
 We chose this size because it's the kind of list Brevo handles well: long, and emailed gently.
 
@@ -64,7 +64,7 @@ We chose this size because it's the kind of list Brevo handles well: long, and e
 
 Price alone would send you to Mailjet or EmailOctopus. (EmailOctopus sets a monthly email allowance by list size, so check that it covers both sends.) The notes below explain when paying a little more is worth it. They come from each tool's public pages, and we haven't used the tools ourselves. Claritia is ours, so read that part with a friendly pinch of salt.
 
-## What are the 8 best Brevo alternatives?
+## The 8 best Brevo alternatives
 
 ### 1. Claritia
 
@@ -150,7 +150,7 @@ It won't fix the login problem cheaply, though. Plus has one user, and Pro has t
 
 **Skip it if** you email less than once a week. You'd pay for ten sends per person and use two.
 
-## When should you stay with Brevo?
+## When to stay with Brevo
 
 It's worth saying plainly, because a lot of people don't need to move:
 
@@ -194,7 +194,7 @@ Transactional emails are the ones a person triggers, like a receipt or a passwor
 
 It offers over 300 templates and connects to over 300 other apps. It also charges by contact, so it costs more as a list grows. [Brevo vs Mailchimp](/blog/brevo-vs-mailchimp) has the numbers side by side.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Ask your team one question today: "Who else would help with our emails if they could log in?" If the answer is nobody, you've saved yourself a move. If two names come up, shortlist the tools above that let them in.
 

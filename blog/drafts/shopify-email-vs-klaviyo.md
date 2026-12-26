@@ -21,7 +21,7 @@ It has a new name, by the way. Shopify now calls it Shopify Messaging, and it se
 - Klaviyo earns its price with deeper shopper data: product views, carts, order history and predictions about each person.
 - You need a Shopify store to use the built-in tool. Klaviyo works with other platforms too.
 
-## Which is cheaper, Shopify Email or Klaviyo?
+## Shopify Email vs Klaviyo pricing
 
 Shopify charges for emails and Klaviyo for people, so you have to choose a sending rhythm before you can compare. We've used one email a week to everyone, or four a month.
 
@@ -46,7 +46,7 @@ Maybe you send more than that. If all 10,000 people heard from you ten times a m
 
 Two details make Shopify's price even friendlier. According to its [help page](https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/email/pricing), abandoned checkout emails are always free. And the cost per email goes down once you pass 300,000 in a month.
 
-## What does Shopify Email include?
+## What Shopify Email includes
 
 It's easy to assume that a built-in tool is a basic one. Have a look at what's there before you pay for something else.
 
@@ -61,7 +61,7 @@ For a hot sauce maker with 1,900 subscribers and nine products, that covers a fu
 
 [![Shopify's email marketing page](/assets/blog/tools/shopify-email.webp)](https://www.shopify.com/email-marketing)
 
-## When should you switch from Shopify Email to Klaviyo?
+## When to switch from Shopify Email to Klaviyo
 
 Let these come to you. One sign is a good reason to try the free plan, and three is a good reason to switch.
 
@@ -87,7 +87,7 @@ You have a welcome, a win-back and a thank-you running, you send every week, and
 
 [![Klaviyo's homepage](/assets/blog/tools/klaviyo.webp)](https://www.klaviyo.com/)
 
-## When should you stay with Shopify Email?
+## When to stay with Shopify Email
 
 - You haven't switched on the welcome email yet.
 - You send when you remember to, about once every six weeks.
@@ -115,7 +115,7 @@ The riskiest week is the one where both tools are on. A shopper can end up with 
 
 Order confirmations and shipping notices can stay in Shopify. They work, and your customers already know them.
 
-## Is Claritia an alternative to Shopify Email and Klaviyo?
+## Claritia as an alternative to Shopify Email and Klaviyo
 
 Some stores reach this point and realize that email isn't what's holding them back. The sauce maker's emails are fine. It's the Instagram posts, the tasting event and the wholesale form that never quite happen.
 
@@ -155,7 +155,7 @@ Your customers and orders stay in Shopify. You'd rebuild your templates and auto
 
 Omnisend is made for stores and starts at $16 a month at full price. You can see more choices in our guide to [ecommerce email platforms](/blog/best-email-marketing-platform-for-ecommerce), or compare a design-first tool in [Klaviyo vs Flodesk](/blog/klaviyo-vs-flodesk).
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Open Shopify and see how many automations are switched on. If it's fewer than three, turn on the welcome or win-back email today. If it's three or more, count your signs from the list above.
 

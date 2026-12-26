@@ -22,7 +22,7 @@ Below, we compare the two on price, payments, intake forms, reminders, teams and
 - Calendly charges per seat, from $10 a month billed yearly. Acuity charges per account by number of calendars, from $16 a month billed yearly.
 - Pick [Claritia](/) if your bookings start from a website form and the answers should pick the meeting and the person.
 
-## How do Calendly and Acuity compare?
+## Calendly vs Acuity comparison
 
 | | [Calendly](https://calendly.com/) | [Acuity Scheduling](https://acuityscheduling.com/) |
 |---|---|---|
@@ -53,7 +53,7 @@ Owners can take deposits or full payments through Stripe, Square, or PayPal, sel
 
 [![Acuity Scheduling homepage](/assets/blog/tools/acuity-scheduling.webp)](https://acuityscheduling.com/)
 
-## Which is cheaper, Calendly or Acuity?
+## Calendly vs Acuity pricing
 
 The two tools price in different ways, so run the numbers for your team size.
 
@@ -74,37 +74,37 @@ Calendly charges for each person who hosts meetings. Acuity charges one price fo
 
 For a small business with four staff, Acuity Standard at $27 a month billed yearly covers all of them, while Calendly Standard for four seats is $40 a month billed yearly.
 
-## Which is better for payments and packages, Calendly or Acuity?
+## Payments and packages
 
 Acuity takes payments on every plan through Stripe, Square, PayPal or Venmo, and you can ask for deposits. From Standard, you can sell appointment packages, memberships and gift certificates. If clients prepay for a set of sessions or a monthly plan, this is where Acuity stands out.
 
 Calendly collects payments at booking through Stripe or PayPal from the Standard plan. Its paid plans now also list payment links, prepaid meeting packages and invoices. That handles simple paid calls. For businesses that sell many kinds of appointments, Acuity still has more.
 
-## Which is better for intake forms, Calendly or Acuity?
+## Intake forms
 
 Acuity includes custom client forms on every plan. You can ask for health history, preferences or anything else you need before the visit.
 
 Calendly lets you add questions to the booking page. On Teams, it adds forms that screen invitees and route leads based on their answers, from Calendly's own forms or from your HubSpot, Pardot or Marketo forms. That's built for qualifying sales leads. Acuity's client forms suit patient and client intake better.
 
-## Which is better for reminders and no-shows, Calendly or Acuity?
+## Reminders and no-shows
 
 Acuity sends confirmation, reminder and follow-up emails on every plan. Text reminders start on Standard, and Acuity notes that they depend on your country. Standard also adds a waitlist for full time slots.
 
 Calendly's free plan doesn't include automated reminders. Standard adds automations and reminders, plus a cancellation policy you can show to invitees.
 
-## Which is better for teams and routing, Calendly or Acuity?
+## Teams and routing
 
 This is Calendly's strongest area. Teams adds round robin, which shares meetings across teammates, and routing forms that send each lead to the right person. It can route by the owner set in HubSpot, and it sends meetings to Salesforce. Routing by Salesforce lookup sits on Enterprise.
 
 Acuity handles staff through calendars, and the plan you pick sets how many you get. Premium adds multiple time zones for staff and locations. Its pricing page doesn't list round robin or lead routing. It's made for clients booking a service, not for a sales team sharing leads.
 
-## Which integrations do Calendly and Acuity have?
+## Integrations
 
 Calendly connects Google, Outlook and Microsoft calendars, Zoom, Google Meet and Microsoft Teams. Standard adds HubSpot, Mailchimp, Zapier, Google Analytics and Meta Pixel. Teams adds Salesforce and Marketo.
 
 Acuity lists Google Meet, Zoom and GoToMeeting for online sessions on every plan. Premium adds a custom API and CSS for developers.
 
-## What are the pros and cons of Calendly and Acuity?
+## Pros and cons of Calendly and Acuity
 
 ### Calendly pros and cons
 
@@ -145,7 +145,7 @@ Cons:
 
 If your bookings start from a form on your website, there's one more option to weigh.
 
-## Is Claritia an alternative to Calendly and Acuity?
+## Claritia as an alternative to Calendly and Acuity
 
 [Claritia](/) is a forms, scheduling and follow-up app built for small B2B teams that want every lead from their website to reach the right rep and book a meeting before they leave the page.
 
@@ -190,7 +190,7 @@ Yes, on paid plans. Calendly collects payments through Stripe or PayPal from Sta
 
 Acuity is usually the better fit. It has intake forms on every plan, and Premium includes a signed BAA for HIPAA compliance.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Pick Calendly for meetings and Acuity for appointments. If your bookings start from a form, try Claritia.
 

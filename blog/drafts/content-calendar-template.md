@@ -31,7 +31,7 @@ Highlight the table, copy it and paste it into the top left cell of Google Sheet
 | | LinkedIn | | | | | | Idea | |
 | | Keep free | | | | | | | |
 
-## What are the columns in a content calendar template?
+## Columns in a content calendar template
 
 - **Date.** The day it reaches people. Put the day of the week in too, so a Sunday newsletter doesn't slip through by accident.
 - **Channel.** Email, or the name of one network. Filter by it when you want to check one channel alone, such as every subject line this month.
@@ -45,7 +45,7 @@ Highlight the table, copy it and paste it into the top left cell of Google Sheet
 
 The full email doesn't belong in here, since long text makes the rows balloon. Keep it in a document and link to it from the first-line cell.
 
-## What is an example of a filled-in content calendar?
+## Example of a filled-in content calendar
 
 Tolland Road is a made-up cheese shop with 1,600 people on its email list. Theo writes the emails and Ana looks after Instagram and Facebook. They want to fill 24 seats at a tasting night on Friday, August 27.
 
@@ -127,7 +127,7 @@ Looking at ideas instead of single posts changes what you notice. Storing cheese
 
 Try to write one decision in each row. A results column that nobody acts on is only homework.
 
-## When should you stop using a content calendar spreadsheet?
+## When to stop using a content calendar spreadsheet
 
 You can stay with a sheet for a long time. It won't send anything, so you'd pair it with an email tool and a scheduler. At this size both can be free: [EmailOctopus](https://emailoctopus.com/pricing) covers up to 2,500 subscribers and 10,000 emails a month for one user, and [Buffer](https://buffer.com/pricing) covers three social accounts with ten posts waiting on each. That was their pricing on December 22, 2026.
 
@@ -163,7 +163,7 @@ Four emails and eight to twelve posts is a good size for a small business. If th
 
 They can, if they say different things. A day apart is often nicer, because people who follow you in both places get two small touches and don't see an echo.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Paste the blank table into a sheet and fill in one row: your next email. Give it a date, a subject line and one next step. Then add a single post for the day after, using a line you liked from the email.
 

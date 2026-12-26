@@ -20,7 +20,7 @@ Many teams end up with both, and that's a sensible place to land. Below you'll f
 - For forms with your logo and no one else's, a team of four would pay from $24 a month (Tally Pro, billed yearly).
 - Microsoft's own next step is Dynamics 365 Customer Voice, which it suggests for more branding and question types.
 
-## When should you use a Microsoft Forms alternative?
+## When to use a Microsoft Forms alternative
 
 Open your list of forms and ask one question about each: does the person filling it in work here? Here's how that tends to come out.
 
@@ -37,7 +37,7 @@ Open your list of forms and ask one question about each: does the person filling
 
 If everything lands in the first half, you're done, and you've saved yourself a subscription.
 
-## What are the limits of Microsoft Forms?
+## Limits of Microsoft Forms
 
 The limits are generous. [Microsoft's help page](https://support.microsoft.com/en-us/forms/form-question-response-and-character-limits-in-microsoft-forms) gives each person up to 400 forms with 200 questions in each, plus another 400 forms shared with a team. How many answers you can collect depends on your account.
 
@@ -53,7 +53,7 @@ For more advanced branding, question types and analysis, that same page points y
 
 [![Microsoft Forms' home page for surveys, polls and quizzes](/assets/blog/tools/microsoft-forms.webp)](https://www.microsoft.com/en-us/microsoft-365/online-surveys-polls-quizzes)
 
-## How much do Microsoft Forms alternatives cost for four users?
+## Cost of Microsoft Forms alternatives for four users
 
 Picture a landscaping firm where four people in the office share the forms. They want their own logo on top and nobody else's at the bottom. This is the lowest plan at each tool that covers both the people and the branding.
 
@@ -75,7 +75,7 @@ Tally is the least expensive way to get there. Claritia's price also covers emai
 
 We read every tool's own pricing and feature pages to put this together. One of the eight is ours, and its gaps are listed along with the rest.
 
-## Which Microsoft Forms alternative is best for follow-up emails?
+## Best Microsoft Forms alternative for follow-up emails
 
 ### 1. Claritia
 
@@ -91,7 +91,7 @@ It also gets along with the Microsoft tools your office lives in. New answers ca
 - **Price:** $49 a month, or $39 billed yearly, with as many teammates as you like. The trial lasts 30 days.
 - **What to know:** there's no import from Microsoft Forms, so you'd describe the form and let Claritia rebuild it. There's no free plan afterward, and it's more than you need for staff surveys.
 
-## Which Microsoft Forms alternatives are best for design?
+## Best Microsoft Forms alternatives for design
 
 ### 2. Tally
 
@@ -123,7 +123,7 @@ Choose [Paperform](https://paperform.com/) when a form needs to do some explaini
 - **Price:** [Plus](https://www.typeform.com/pricing) is $79 a month, or $56 billed yearly, for 1,000 responses and three people.
 - **What to know:** at 100% of your monthly responses, your forms go private until the next month or an upgrade. After Microsoft's limits, that may take some getting used to.
 
-## Which Microsoft Forms alternatives are best for logic and payments?
+## Best Microsoft Forms alternatives for logic and payments
 
 ### 5. Fillout
 
@@ -145,7 +145,7 @@ If your form is one stop in a longer process, look at [Cognito Forms](https://ww
 - **Price:** [Pro](https://www.cognitoforms.com/pricing) is $24 a month ($19 billed yearly) for one user. Team is $62 ($49) for five.
 - **What to know:** approvals wait until Team, so skip Pro if that's what you came for.
 
-## Which Microsoft Forms alternatives are best for surveys?
+## Best Microsoft Forms alternatives for surveys
 
 ### 7. Dynamics 365 Customer Voice
 
@@ -204,7 +204,7 @@ They're close cousins. If your office runs on Microsoft 365, moving to Google's 
 
 They'll probably notice the reply more than the design. Someone who asks for a quote and hears back the same evening remembers it.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Pick the form your customers see most, copy the description above, and rebuild that one. Leave everything else in Microsoft Forms for now, since it's doing its job.
 

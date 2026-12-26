@@ -47,7 +47,7 @@ Most tools say they work with Outlook. Five checks show how well:
 - **More than one calendar.** Whether the tool checks a second calendar, like a team or personal one.
 - **Team booking.** Round robin and shared pages, if more than one person takes the calls.
 
-## What are the 9 best meeting schedulers for Outlook in 2026?
+## The 9 best meeting schedulers for Outlook in 2026
 
 Prices checked November 2026.
 
@@ -390,7 +390,7 @@ No. Guests book from any browser. In Claritia, they get a calendar invite that w
 
 Microsoft replaced the FindTime add-in with Scheduling Poll in Outlook, as announced in July 2022.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Connect Outlook once and let people book your open times from a link or a form.
 

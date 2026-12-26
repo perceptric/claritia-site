@@ -23,7 +23,7 @@ With a price gap this wide, it's natural to wonder what the catch is. There are 
 
 The numbers come from [Zoho's](https://www.zoho.com/campaigns/pricing.html) and [Mailchimp's](https://mailchimp.com/pricing/marketing/) pricing pages on December 22, 2026, billed monthly. Zoho adds local tax on top.
 
-## Which works better with your CRM, Mailchimp or Zoho Campaigns?
+## Working with your CRM
 
 Take a solar installer with six people. Their leads sit in Zoho CRM, their quotes go out from there, and the office checks it all day long.
 
@@ -38,7 +38,7 @@ Now picture a gift shop that uses Shopify, a separate booking app and an account
 | A spreadsheet and a shared inbox | Either; let price and team size decide |
 | A CRM from another company | Whichever lists that CRM in its directory |
 
-## How many users can log in to Mailchimp and Zoho Campaigns?
+## Number of users
 
 This is where Zoho is unusually kind to small teams. Here's the cheapest plan that fits each group, with 5,000 contacts.
 
@@ -55,7 +55,7 @@ Even the free plans follow this pattern. Zoho's holds 500 contacts, sends 2,000 
 
 [![Zoho Campaigns' homepage](/assets/blog/tools/zoho-campaigns.webp)](https://www.zoho.com/campaigns/)
 
-## Which is cheaper, Mailchimp or Zoho Campaigns?
+## Mailchimp vs Zoho Campaigns pricing
 
 For a like-for-like look, we've used Zoho Professional. It has the advanced workflows and changing content that Mailchimp puts in its Standard plan.
 
@@ -74,7 +74,7 @@ note: Billed monthly, before tax and before any sale. Zoho takes 25% off if you 
 
 Zoho is cheaper at every size, by 40% at least. With 2,500 contacts the solar team would pay $348 a year against $720.
 
-## What are the limits of Zoho Campaigns?
+## Limits of Zoho Campaigns
 
 Nothing here is hidden, but each point is worth knowing before you import your list.
 
@@ -88,7 +88,7 @@ Nothing here is hidden, but each point is worth knowing before you import your l
 
 **Fewer designs.** You get 120 or so templates on Standard. Mailchimp has around 300.
 
-## What does Mailchimp do better than Zoho Campaigns?
+## What Mailchimp does better than Zoho Campaigns
 
 It would be unfair to compare on price alone. Mailchimp's strengths are the kind you notice while working:
 
@@ -101,7 +101,7 @@ That last one is easy to forget. If you plan to pass the job to someone else nex
 
 [![Mailchimp's homepage](/assets/blog/tools/mailchimp.webp)](https://mailchimp.com/)
 
-## How can a small team use Zoho Campaigns?
+## How to use Zoho Campaigns with a small team
 
 Here's how the six of them could split the work in Zoho Campaigns. It's a pattern you can borrow for any trade.
 
@@ -120,7 +120,7 @@ At 2,500 contacts that's $29 a month for the software. The rest is good habits.
 - **You're a team of three with a Shopify store:** Mailchimp Standard.
 - **You only want to try email this summer:** Zoho's free plan, since it has more room.
 
-## Is Claritia an alternative to Mailchimp and Zoho Campaigns?
+## Claritia as an alternative to Mailchimp and Zoho Campaigns
 
 Both tools leave the biggest job with you. Someone still has to think of the campaign, write the emails, make the Facebook post about that finished roof and remember the date.
 
@@ -154,7 +154,7 @@ Export your Mailchimp audience, import it to Zoho, then rebuild your templates a
 
 Mailchimp offers texts as an extra in certain countries. Zoho offers texts and WhatsApp through credits. Get a quote from both for the country you'd be texting, since that's what sets the price.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Find out which tool each of you opens first in the morning. If the answer keeps being Zoho, start the Campaigns trial and connect the CRM on day one. If you get six different answers, make a list of them and check Mailchimp's directory.
 

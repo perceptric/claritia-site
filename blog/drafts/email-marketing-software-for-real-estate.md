@@ -38,13 +38,13 @@ Everything is billed monthly unless it says otherwise. Follow Up Boss starts at 
 
 A note on fairness: we make Claritia. We haven't used the other six in a real estate office, so treat this as careful reading of their public pages and use the free trials to judge how each one feels.
 
-### How much does Follow Up Boss cost for a team?
+### Cost of Follow Up Boss for a team
 
 If you're leaning that way, there's a sum worth doing first. Grow is $58 for each user and Pro is $416 for up to ten. Seven people on Grow cost $406, and eight cost $464, so Pro is the better deal from the eighth person.
 
 Calling changes that. It adds $33 a user on Grow and it's included in Pro. With calling, five people on Grow would be $455, so a team of five is already better off on Pro. These are all yearly-billing prices.
 
-## Which real estate email marketing software is best for tracking leads?
+## Best real estate email marketing software for tracking leads
 
 ### 1. Follow Up Boss
 
@@ -64,7 +64,7 @@ Calling changes that. It adds $33 a user on Grow and it's included in Pro. With 
 
 **You may still want** someone to set it up. It's a big system, so give yourself a few unhurried weeks to learn it. You also pay a little for each email and text on top of the plan, and for most of the AI, so ask what your own volume would come to.
 
-## Which email marketing software is best for a whole real estate list?
+## Best email marketing software for a whole real estate list
 
 ### 3. Claritia
 
@@ -120,7 +120,7 @@ An agent with thousands of old contacts and one newsletter a month is a good mat
 
 **You may still want** to clean up often. Real estate lists collect people who moved away years ago, and Mailchimp counts everyone who hasn't been archived.
 
-## How much does it cost to email a real estate list once a month?
+## What it costs to email a real estate list once a month
 
 A shop might email someone fifty times before Christmas. You might write twelve times a year to a person who'll need you once. So here's a different way to compare: what it costs to stay in touch with 5,000 people for a year, sending one good email a month.
 
@@ -138,7 +138,7 @@ note: Twelve monthly payments, from prices read on December 22, 2026. Claritia a
 
 On Claritia, the same $49 would stretch to 10,000 people at this pace, or let you write to 5,000 people twice. On Brevo you'd move to a higher volume. If you send every week, the order shifts again, and Flodesk's flat price starts to look very good.
 
-## What should an open house sign-in form ask?
+## What to ask on an open house sign-in form
 
 Put it on a tablet by the door and print a QR code for people who'd rather use their own phone. Keep it to five questions, because there's usually someone waiting behind them.
 
@@ -154,7 +154,7 @@ Offer something for their trouble. "I'll email you the floor plan tonight" works
 
 Add the property's address to each form as a hidden answer. In a year you'll have forgotten which house you met them in, and that detail makes a check-in feel personal.
 
-## What emails should you send after an open house?
+## Emails to send after an open house
 
 **Buyers** hear from you that evening, then two days later with one or two similar homes, then once a month. If they said "soon," call them too.
 
@@ -192,7 +192,7 @@ The names and numbers are ours, to show the shape. Before you share sale details
 
 If you'd like longer sequences, our guides to [email marketing for real estate](/blog/email-marketing-for-real-estate) and [real estate automation](/blog/marketing-automation-for-real-estate) go month by month.
 
-## Does the Fair Housing Act apply to real estate emails?
+## Fair Housing Act rules for real estate emails
 
 It's easy to write "perfect for a young family" without a second thought. Under the Fair Housing Act, an ad can't show a preference based on a protected trait, and that covers small phrases too. [The federal rule on housing ads](https://www.law.cornell.edu/cfr/text/24/100.75) is worth ten minutes of your time.
 
@@ -222,7 +222,7 @@ Local news they'd use: what sold nearby, when to clean the gutters, a plumber yo
 
 Ask them first. A yes-or-no question on the sign-in form takes a second, and it means the people on your list want to be there.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Before your next open house, make the five-question form and write the email people will get that evening. Those two pieces matter more than which tool you choose, and you can have both ready in an hour.
 

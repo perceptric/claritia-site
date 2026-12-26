@@ -51,7 +51,7 @@ unit: $
 note: Billed yearly, read on activecampaign.com on December 22, 2026.
 :::
 
-## What does each ActiveCampaign plan include?
+## What each ActiveCampaign plan includes
 
 ### ActiveCampaign Starter plan
 
@@ -73,7 +73,7 @@ Enterprise adds single sign-on, HIPAA support, custom objects and a Salesforce c
 
 [![ActiveCampaign's homepage](/assets/blog/tools/activecampaign.webp)](https://www.activecampaign.com/)
 
-## What are the hidden costs of ActiveCampaign?
+## Hidden costs of ActiveCampaign
 
 - **Contacts.** This is the big one. When your list passes your plan's size, you move to the next one up. ActiveCampaign says you won't be locked out or charged a penalty.
 - **People.** If two of you need to log in, check the price of an extra user or compare it with Pro.
@@ -114,7 +114,7 @@ If automations are the heart of your marketing, it's one of the best tools aroun
 
 It can feel like a lot if you mostly send a newsletter and a few follow-ups. It takes time to learn, and the bill grows with every contact, including people you rarely email.
 
-## How do Claritia and ActiveCampaign prices compare?
+## Claritia vs ActiveCampaign pricing
 
 [Claritia](/) charges by emails sent, so a large list that you email a few times a month costs less. Here are both, billed monthly for Claritia and yearly for ActiveCampaign, if you email everyone four times a month.
 
@@ -162,7 +162,7 @@ It says there are no setup costs or hidden fees. Plan for some of your own time,
 
 At 5,000 contacts, ActiveCampaign Starter is $79 billed yearly and Mailchimp Essentials is $75 billed monthly. They're close, so choose on features. ActiveCampaign gives you fuller automations on its lowest plan.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Find your contact count, then circle the one feature you truly need. Those two things will point to a single box in the first table, and that's your price.
 

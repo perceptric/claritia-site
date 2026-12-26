@@ -41,7 +41,7 @@ The last row is unusual, in a good way. Many email tools hold back automation or
 
 [![The Loops homepage, an email platform for software companies](/assets/blog/tools/loops.webp)](https://loops.so/)
 
-## What counts as a subscribed contact in Loops?
+## What counts as a subscribed contact in Loops
 
 It's any email address in your account that's marked as subscribed. That's a friendlier rule than most, and it has one side effect to plan for.
 
@@ -49,7 +49,7 @@ If your app adds every new user to Loops as a subscriber, your user count become
 
 A tidy-up helps here. Twice a year, send the quiet group a short "still want these?" email, then unsubscribe anyone who doesn't answer. Before you do, ask Loops whether those people can still get sign-in codes and receipts, because the pricing page doesn't say.
 
-## What does the Loops free plan include?
+## What the Loops free plan includes
 
 Further than it looks for a new product, and less far than it looks for a newsletter. The number that matters is 4,000 emails over a **rolling** 30 days. Rolling means the count follows you from day to day and doesn't reset on the first of the month.
 
@@ -64,13 +64,13 @@ So the emails usually run out before the contacts do. If your app sends sign-in 
 
 You'll also see a small "Powered by Loops" line at the bottom of each free email. That's fine for a beta. You may want it gone before you send receipts to paying customers.
 
-## Does Loops have overage fees?
+## Loops overage fees
 
 On Growth, there's no fee for sending more. You could email 5,000 people every day and the price would stay at $49. If you send faster than your plan's speed, extra emails wait in line and go out when there's room.
 
 What does cost more is growth in your list. Go past 5,000 subscribers and you'll move to a higher price. The page doesn't show the steps, so here's a tip: ask for the price at twice your current list before you build your workflows. It's much easier to choose with that number in hand.
 
-## Is Loops cheaper than Claritia?
+## Loops vs Claritia pricing
 
 Let's put it next to Claritia, which charges by the email. We've counted four newsletters a month plus each company's app emails.
 
@@ -86,11 +86,11 @@ note: Loops was read on December 22, 2026. Claritia is Growth at $49 a month wit
 
 For email alone, Loops costs the same or less at every size we could price. If that first company kept to 4,000 emails, it would pay nothing at all. The more often your app sends, the bigger the lead gets, and at 50,000 emails you're paying about a dollar for each thousand.
 
-### Is Loops cheaper than Resend?
+### Loops vs Resend pricing
 
 A company with 5,000 subscribers and 50,000 app emails would pay $60 a month on [Resend](https://resend.com/pricing): $20 for the app emails and $40 for the list. If it only sends app emails and has no newsletter, Resend drops to $20 and becomes the cheaper of the two. Our [Resend pricing guide](/blog/resend-pricing) has those tables.
 
-## What are the hidden costs of Loops?
+## Hidden costs of Loops
 
 - **The step from $0 to $49.** There's nothing in between. If you have 1,050 subscribers, a small clean-up could buy you a few more months.
 - **Other channels.** The site doesn't mention texts, social posts or landing pages. If you need those, budget for a second tool.
@@ -121,7 +121,7 @@ If you run a software product and one or two people look after all of its email,
 
 It's a weaker match in three situations. You might only send app emails, in which case an API is cheaper. You might sell physical goods and need texts and store data. Or your marketing might stretch well past email, so the $49 covers one slice of the work.
 
-## When should you use Claritia instead of Loops?
+## When to use Claritia instead of Loops
 
 That third situation is the one [Claritia](/solutions/saas) was made for. A feature launch for a small software company often means an email, a few LinkedIn posts, a page where people can join and a series of follow-ups. You type what you're launching, and Claritia plans and drafts all of it for you to approve.
 
@@ -153,7 +153,7 @@ No. You can invite everyone on any plan, including the free one.
 
 No, and the names are easy to mix up. This guide covers Loops at loops.so, an email platform. Viral Loops is a different product for referral campaigns, so please check its own site for prices.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Work out one number first: newsletters times subscribers, plus the emails your app sends in a month. Under 4,000, start free on Loops today. Over that, you now know it's $49, and you can judge what else you'd like that money to cover.
 

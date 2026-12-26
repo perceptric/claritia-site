@@ -20,7 +20,7 @@ The right choice depends less on features than on people. A charity might have o
 - Apply for the discount before you pay, because some companies won't apply it to past bills.
 - [Claritia](/solutions/nonprofits) has no nonprofit discount listed. It earns its place when you also send emails to donors and need sign-up forms.
 
-## How much do social media management tools cost for nonprofits?
+## Cost of social media management tools for nonprofits
 
 Meet Second Porch, an animal rescue we invented for this guide. Dana is the only paid member of staff. Eight volunteers help her: two take photos, three write adoption posts, two answer comments and one keeps the calendar. They use Facebook, Instagram, LinkedIn and X.
 
@@ -38,7 +38,7 @@ note: Read on December 22, 2026. Hootsuite is $39 a person, billed yearly. The r
 
 None of these companies is being unfair. Hootsuite and Loomly are built around small teams of trained staff, and a single coordinator can get a very good price from either. It's the eight kind volunteers who change the sum.
 
-## Which social media tools have nonprofit discounts?
+## Social media tools with nonprofit discounts
 
 | Tool | Discount for nonprofits | What to have ready |
 |---|---|---|
@@ -136,7 +136,7 @@ Hootsuite is at its best when you need to know what's being said about your caus
 
 **When to choose something else:** if you're a school, a hospital or a government body, because its program leaves those out. The same goes for groups with many volunteers.
 
-## Which social media management tool is best for your nonprofit?
+## Best social media management tool for your nonprofit
 
 | Your situation | Try first |
 |---|---|
@@ -186,7 +186,7 @@ Perhaps not. Try a free one for two months, and write down each time it gets in 
 
 People, progress and small wins. Show what a gift did, introduce a volunteer, and answer the question you hear most. Our [church guide](/blog/social-media-management-for-churches) has captions that many community groups could adapt.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Count two numbers today: how many accounts you have, and how many people really need a login. Those two will rule out half the tools here. Then send the discount email above to your favorite, so the answer is waiting when your trial ends.
 

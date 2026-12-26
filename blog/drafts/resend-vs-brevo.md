@@ -23,7 +23,7 @@ Both can send a receipt and a newsletter, so on paper they look alike. The diffe
 
 Prices come from both companies' pages, read on December 22, 2026, and are for monthly billing.
 
-## How do Resend and Brevo compare?
+## Resend vs Brevo comparison
 
 | | Resend | Brevo |
 |---|---|---|
@@ -38,7 +38,7 @@ Prices come from both companies' pages, read on December 22, 2026, and are for m
 | Email history | 30 days | Not stated on the pricing page |
 | Your own IP address | $30 extra on the $90 Scale plan | On Enterprise, from $2,499 |
 
-## What are Resend and Brevo best for?
+## What Resend and Brevo are best for
 
 Imagine a meal-planning app with two people behind it. Priya writes the code and Tom does the marketing. Here's how their week would go.
 
@@ -68,7 +68,7 @@ Brevo sends app emails too, by API. For a simple app it works fine. It has more 
 
 [![The Brevo homepage](/assets/blog/tools/brevo.webp)](https://www.brevo.com/)
 
-## Which is cheaper, Resend or Brevo?
+## Resend vs Brevo pricing
 
 The two companies measure different things, so there's no single winner. These are the cases we could price exactly. Resend's $0 rows assume your app never needs more than 100 emails in a day.
 
@@ -85,7 +85,7 @@ A pattern comes through. **Resend rewards you for writing often to a small list,
 
 Two things to check on Brevo's side. Its smallest Starter plan shows "500 contacts" as included and doesn't say what a bigger list means, so ask before you load 5,000 people. We could also read only the first price step, so slide it to your own number. Our [Brevo pricing guide](/blog/brevo-pricing) shows how to find it.
 
-## How do email limits work in Resend and Brevo?
+## Email limits
 
 This is the detail to think about before a launch. On Brevo, the monthly number covers campaigns and app emails together. Say you're on 5,000 emails, and your app needs about 1,500 of them. A newsletter to 4,000 people would leave you 500 short.
 
@@ -95,7 +95,7 @@ On Resend, a newsletter never touches the app's allowance. The two are counted a
 
 Resend has a different trap. When the app side reaches its monthly number, emails stop going out unless somebody has switched on pay-as-you-go. It's worth Priya doing that on the day they upgrade.
 
-## Which is better for a growing business, Resend or Brevo?
+## Features for a growing business
 
 **If your app grows faster than your list,** Resend stays affordable. It's $35 for 100,000 app emails and $160 for 200,000 on Scale. The other steps are in our [Resend pricing guide](/blog/resend-pricing).
 
@@ -107,7 +107,7 @@ For Priya and Tom, this might be the best answer for the first year. She keeps R
 
 It works for as long as the split stays clean. Set it up with two subdomains, agree that opt-outs live in Brevo, and copy the logo and footer into both. The day Tom asks to change the wording of a receipt, you'll start to feel the seam.
 
-## Is Claritia an alternative to Resend and Brevo?
+## Claritia as an alternative to Resend and Brevo
 
 That seam is what [Claritia](/platform/email) removes. Priya connects the API once. From then on, Tom can edit the receipt, the welcome series and the newsletter in the same place, and ask Claritia to draft any of them.
 
@@ -145,7 +145,7 @@ You can. Bring your contacts across along with everyone who has opted out, then 
 
 Both offer a way in, called MCP. It lets an AI assistant work with your account, for example to check on a campaign.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 List who sends each of your emails today, then count how many times "developer" and "marketer" appear. The longer column picks the tool.
 

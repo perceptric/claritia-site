@@ -62,7 +62,7 @@ If you get fewer than 50 leads a month, we'd begin with the first row. People wi
 
 We read all seven pages on December 22, 2026. Where we haven't written "yearly," the price is month to month. HubSpot Professional is a promise for a full year even if you pay monthly.
 
-## Which lead nurturing software uses form answers?
+## Lead nurturing software that uses form answers
 
 ### 1. Claritia
 
@@ -76,7 +76,7 @@ We read all seven pages on December 22, 2026. Where we haven't written "yearly,"
 
 **What to know first:** there's no score, no record of which pages a visitor looked at, and no CRM. Emails that follow a form come from your own domain only on Pro, which is $149 a month. That's a real jump from $49, so check during the trial whether you need it.
 
-## Which lead nurturing software uses automated workflows?
+## Lead nurturing software with automated workflows
 
 ### 2. ActiveCampaign
 
@@ -98,7 +98,7 @@ We read all seven pages on December 22, 2026. Where we haven't written "yearly,"
 
 **What to know first:** free emails carry Sender's logo, and adding texts to an automation needs the Professional plan.
 
-## Which lead nurturing software uses lead scoring?
+## Lead nurturing software with lead scoring
 
 ### 4. HubSpot
 
@@ -120,7 +120,7 @@ We read all seven pages on December 22, 2026. Where we haven't written "yearly,"
 
 **What to know first:** a low price doesn't make the setup shorter. You'll have to decide what earns a point, and it's normal to get that wrong the first time. Our roundup of [lead scoring tools](/blog/best-lead-scoring-software) has others to compare.
 
-## Which lead nurturing software is best for conversations with leads?
+## Best lead nurturing software for conversations with leads
 
 ### 6. HighLevel
 
@@ -159,7 +159,7 @@ Suppose 40 people fill in the form in a month. Eight want it this summer, 14 say
 
 Only the first eight need a phone call this week. That may be the nicest thing about asking: your team can give eight people proper attention, and the other 32 still feel looked after.
 
-### What is an example of a lead nurturing email?
+### Example of a lead nurturing email
 
 This is email 2, the one about money. People put it off, so we've written it out:
 
@@ -216,7 +216,7 @@ They're related. A CRM remembers people and deals, while a nurturing tool writes
 
 For about as long as your slowest customers take to decide, plus a little. After that, send one friendly email asking if they'd still like to hear from you, and let them go kindly if they don't answer.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Look back at your last ten customers and ask yourself what you wish you'd known on day one. If it's when they wanted to start, or how big the job was, you've found the question for your form.
 

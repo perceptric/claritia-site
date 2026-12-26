@@ -60,13 +60,13 @@ If only two of you ever need to log in, SocialPilot stays the cheapest of the th
 
 SocialPilot's $125 is the Agency plan with ten extra accounts at $4 and one extra person at $5. Look down the right-hand column, and you'll see why many agencies should think twice about leaving.
 
-## What should you look for in a SocialPilot alternative?
+## What to look for in a SocialPilot alternative
 
 For small teams, we wanted a price that doesn't jump at person number three. For agencies, we wanted something SocialPilot's plan page doesn't offer, such as listening, longer history or unlimited people. We checked each claim against the maker's own pages. You won't find ratings from us, because we haven't run a fair trial of all eight.
 
 We build Claritia, so do check what we say about it in the free trial.
 
-## What are the best SocialPilot alternatives for small teams?
+## The best SocialPilot alternatives for small teams
 
 ### 1. Claritia
 
@@ -118,7 +118,7 @@ Premium includes exactly three people, which suits this problem nicely. You'd ha
 
 **Price:** $65 a month, or $40 on yearly billing.
 
-## What are the best SocialPilot alternatives for agencies?
+## The best SocialPilot alternatives for agencies
 
 ### 5. Metricool
 
@@ -156,7 +156,7 @@ SocialPilot's plan page doesn't list listening, and Vista Social has it from the
 
 **Price:** $99, $199 or $449 a month.
 
-## How long do SocialPilot alternatives keep analytics data?
+## How long SocialPilot alternatives keep analytics data
 
 This is a detail people tend to find out about too late. Say you want to know if this December beat last December. You need at least 13 months of results, and some plans don't keep that many.
 
@@ -173,7 +173,7 @@ We couldn't find a figure for Social Champ, Zoho Social, Sendible or Vista Socia
 
 You can protect yourself whichever tool you use. On the first of each month, save four numbers for each account in a spreadsheet: followers, reach, link clicks and posts published. It takes about ten minutes. A year from now, you'll have your own history, and no plan can take it away.
 
-## Is there a free SocialPilot alternative?
+## Free SocialPilot alternatives
 
 There are a few, and they all stop at one person. This is what a coworking space could do with each one.
 
@@ -184,7 +184,7 @@ There are a few, and they all stop at one person. This is what a coworking space
 
 If you'd outgrow those in a month, our guide to [cheap social media tools](/blog/cheap-social-media-management-tools) picks up where they stop.
 
-## When should you stay with SocialPilot?
+## When to stay with SocialPilot
 
 We'd keep it without a second thought if you have two people and up to ten accounts. At $40, with an inbox and bulk uploads, there's very little to gain by moving.
 
@@ -212,7 +212,7 @@ SocialPilot, Metricool and Vista Social each describe an inbox that goes beyond 
 
 You may not. If you only use Facebook and Instagram, Meta Business Suite is free. A paid tool starts to help once you have more networks or more people.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Decide which half of this page you belong to, and count the people who truly need a login. If it's two, you can close this tab with a clear conscience.
 

@@ -20,7 +20,7 @@ That's a big step up from the $28 or $56 many teams pay today. So before we get 
 - If you only move a few leads a week, a Zapier connection or a weekly CSV file costs much less.
 - When a plan drops below the one with Salesforce, the app shows as suspended and leads stop flowing.
 
-## Which Typeform plan includes Salesforce?
+## Typeform plans that include Salesforce
 
 Here's where people get confused, and it's fair enough. We found three statements that don't quite match.
 
@@ -122,7 +122,7 @@ Typeform counts test answers sent through a published form toward your monthly l
 
 [![Typeform home page](/assets/blog/tools/typeform.webp)](https://www.typeform.com/)
 
-## What are common problems with the Typeform Salesforce integration?
+## Common problems with the Typeform Salesforce integration
 
 **You change plans.** If you move below the plan that includes Salesforce, Typeform shows the app as suspended. Put a note in your calendar before any downgrade, and set up another route first.
 
@@ -134,7 +134,7 @@ Typeform counts test answers sent through a published form toward your monthly l
 
 **The same person writes twice.** Submit your own form two times with the same email and see what you get. If a second lead appears, ask your admin about Salesforce's duplicate rules, and decide who'll merge the extras.
 
-## Is Claritia an alternative to the Typeform Salesforce integration?
+## Claritia as an alternative to the Typeform Salesforce integration
 
 Look at the price table again and you'll see we're the most expensive row. Salesforce sync in [Claritia](/) is on Scale, at $399 a month or $319 billed yearly, so it's a poor choice if a form connection is all you want.
 
@@ -174,7 +174,7 @@ The leads already in Salesforce stay there, since they're records in your own ac
 
 It may be. Jotform's paid plans start at $34 a month billed yearly, and its guide describes a built-in Salesforce connection without naming a plan. Our [Jotform and Salesforce guide](/blog/jotform-salesforce-integration) covers the setup.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Count last month's leads from your typeform. If it's under a hundred and you don't need anything else from Growth Flow, try the Zapier route for a month. If it's more, send the email above first, so you upgrade once and to the right plan.
 

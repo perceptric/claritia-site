@@ -20,7 +20,7 @@ Leadpages is very good at pages. When someone fills in the form, though, their d
 - **For a sale with several steps:** ClickFunnels.
 - If you test headlines every week or send paid ads to your pages, Leadpages is still the better tool, and we'd stay.
 
-## Does Leadpages include A/B testing?
+## A/B testing in Leadpages
 
 Long-time customers may have more than they realize. [Leadpages' pricing page](https://leadpages.com/pricing) says existing accounts keep their price and now get A/B testing, AI page creation and text that matches your ads at no extra charge. New customers pay $99 a month before testing begins.
 
@@ -32,7 +32,7 @@ People who still want to move usually have one of these reasons:
 - **One person can edit.** Business and Grow come with a single editing seat. Three seats start on Optimize, at $199.
 - **Five connections at a time.** If you use a CRM, a chat app, an email tool and a calendar, you're close to the limit.
 
-## How much do Leadpages alternatives cost for 2,500 contacts?
+## Cost of Leadpages alternatives for 2,500 contacts
 
 We read these month-to-month prices on each company's site on December 22, 2026. For comparison, Leadpages Business is $49, and [MailerLite](https://www.mailerlite.com/pricing) beside it adds $33.
 
@@ -149,7 +149,7 @@ We chose tools that build pages and send email on the same plan, with a price a 
 
 **Good for:** businesses that sell in stages. We put the two next to each other in [Leadpages vs ClickFunnels](/blog/leadpages-vs-clickfunnels).
 
-## What is an example of a landing page and follow-up email?
+## Example of a landing page and follow-up email
 
 Whichever tool you pick, you'll need words. Here's a set for a pottery studio filling a beginners' class. Swap in your own details.
 
@@ -182,7 +182,7 @@ Whichever tool you pick, you'll need words. Here's a set for a pottery studio fi
 
 The page asks for one more thing than it needs, and that extra question is there to help. Jo can greet the nervous beginners differently from the person who's done it before.
 
-## What are the best Leadpages alternatives without built-in email?
+## The best Leadpages alternatives without built-in email
 
 Then you may only need a cheaper page builder, and there are two good ones.
 
@@ -190,7 +190,7 @@ Then you may only need a cheaper page builder, and there are two good ones.
 
 [Instapage](https://instapage.com/lp) sits at the other end, from $79 a month billed yearly. It's for teams that run lots of ads and want a matching page for each one.
 
-## When should you stay with Leadpages?
+## When to stay with Leadpages
 
 - You spend money on ads and test your pages often. Unlimited traffic with no extra fees is worth a lot here.
 - You have an email tool the whole team likes, and leads arrive in it without any trouble.
@@ -224,7 +224,7 @@ You'll usually want a page for each listing or offer and a fast reply. Claritia 
 
 A page made for an ad or an email rarely gets much search traffic, so there's usually little to lose. If one of yours does rank, keep its address the same, or send the old address to the new one.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Pick one offer you'd like to promote next month and build that page in the tool you're leaning toward. One real page, with one real email behind it, will show you more than a feature list can.
 

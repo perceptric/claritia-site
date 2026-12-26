@@ -48,9 +48,9 @@ BANT is one of the oldest and best-known qualification frameworks. It asks four 
 
 BANT is simple to learn and quick to use, which is why it's still common. Its weak spot is that buyers often don't know their budget yet, and asking about it first can feel pushy. Many teams now start with need and timeline, and leave budget for later or ask it as a rough range.
 
-## What are other lead qualification frameworks?
+## Other lead qualification frameworks
 
-### What is CHAMP in lead qualification?
+### 1. CHAMP
 
 CHAMP reorders the same ideas to put the buyer's problem first:
 
@@ -61,7 +61,7 @@ CHAMP reorders the same ideas to put the buyer's problem first:
 
 It suits teams that sell by solving a clear pain and want the first conversation to feel helpful.
 
-### What is MEDDIC in lead qualification?
+### 2. MEDDIC
 
 MEDDIC is used for larger, more complex B2B deals with several people involved:
 
@@ -78,7 +78,7 @@ MEDDIC is too much for a web form. It fits later sales calls, after a lead has a
 
 For most small B2B teams, a light version of BANT or CHAMP on the form is enough. Use the form to answer two questions: does this lead fit, and how soon do they need help? Leave deeper questions for the first call.
 
-## What are good lead qualification questions for a form?
+## Good lead qualification questions for a form
 
 Pick two to four of these. Each one should change what happens next. If an answer wouldn't change the route or help the rep prepare, drop the question.
 
@@ -121,7 +121,7 @@ The best time to qualify is inside the form, before anyone books. Here's how it 
 
 Unfit leads stay off your reps' calendars, and a qualified lead never waits for a reply, which matters for [speed to lead](/blog/inbound-lead-generation).
 
-## What are common lead qualification mistakes?
+## Common lead qualification mistakes
 
 ### 1. Asking too many questions
 
@@ -147,7 +147,7 @@ Compare qualified leads with closed deals, and adjust.
 
 If no one knows why a lead went somewhere, mistakes go unnoticed.
 
-## Which tools can you use for lead qualification?
+## Tools for lead qualification
 
 ### 1. Claritia
 
@@ -203,7 +203,7 @@ Yes. A form can route each lead by its answers, so good fits book a meeting and 
 
 Lead scoring gives each lead points for things like company size, role or actions on your site, then uses the total to decide the next step. It's one way to qualify leads, often used alongside a framework like BANT.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Qualify leads in the form, and let the good ones book right away. Your reps get better calls, and the best leads book while they're still on your site.
 

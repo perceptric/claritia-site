@@ -54,7 +54,7 @@ For the baker at $40 an hour, that's roughly 35 minutes a week on the monthly pl
 
 There was a large discount on Sintra's page when we read it on December 22, 2026. It had no end date, and the renewal price wasn't shown. We've used the regular prices so the table still holds when the offer ends.
 
-## Which is better at learning your business, Sintra AI or ChatGPT?
+## Learning about your business
 
 **Sintra, out of the box.** You build a brand kit with your voice, colors and images, and it asks questions to fill the gaps. All 12 roles then draw on the same memory. The company says this takes a few conversations, which sounds about right for anything that has to learn how you talk.
 
@@ -74,7 +74,7 @@ With ChatGPT you can get surprisingly close by writing the memory yourself. Fill
 
 It takes about 15 minutes to write. If you do end up buying Sintra, you'll need the same information, so nothing is wasted.
 
-## Which is better for social media posts, Sintra AI or ChatGPT?
+## Social media posts
 
 **Sintra, if you want it all in one place.** A post that's written, designed and published uses about one credit out of your 250 a month. It asks first, too. Its page says it isn't for people who want AI that publishes without approval.
 
@@ -82,13 +82,13 @@ It takes about 15 minutes to write. If you do end up buying Sintra, you'll need 
 
 For our baker, the second route costs nothing beyond ChatGPT. It takes a little setup, which [our Metricool MCP guide](/blog/metricool-mcp) walks through. Metricool says it works with ChatGPT's Developer mode, so check that your ChatGPT plan includes that first.
 
-## Which is better for email, Sintra AI or ChatGPT?
+## Email
 
 **Neither is a complete answer.** Both can draft a lovely email. Sintra has an email role and connects to Gmail, which suits one-to-one replies. Its pricing page doesn't say whether it can send a newsletter to a list of subscribers.
 
 ChatGPT needs an email tool behind it as well. If email is where your sales come from, begin with the tool that holds your list, then see which AI it works with. We cover the writing side in [AI email marketing](/blog/ai-email-marketing).
 
-## Which is better for planning and ideas, Sintra AI or ChatGPT?
+## Planning and ideas
 
 **ChatGPT, for most people.** A single chat is a comfortable place to talk about prices, plan a season or rewrite an awkward message. You don't have to decide which character to ask.
 
@@ -100,7 +100,7 @@ Some people do prefer the characters. If you freeze in front of an empty box, a 
 - **Pay for Sintra** if you'd post three or more times a week, you're the only person doing it, and the steps around the writing are what stop you.
 - **Try neither yet** if you haven't decided who you're selling to. Talk to five customers first. The answers will make either tool much more useful.
 
-## Is Claritia an alternative to Sintra AI and ChatGPT?
+## Claritia as an alternative to Sintra AI and ChatGPT
 
 There's a gap between a chat that writes and a set of roles that does a bit of everything. [Claritia AI](/) sits there, and it only does marketing.
 
@@ -138,7 +138,7 @@ Its page suggests about 15 minutes to connect your tools and build a brand kit, 
 
 Read the privacy terms of both, and share as little as you can. "A couple getting married in May" is enough for a good caption. Names and phone numbers can stay out of it.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Try this for one week, starting Monday. Paste your brand card into the chat tool you already have and make three real posts. Time only the parts after the writing: finding the picture, pasting, scheduling. Then multiply that by four and look back at the hours table.
 

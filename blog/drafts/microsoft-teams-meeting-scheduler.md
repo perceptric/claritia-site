@@ -22,7 +22,7 @@ This guide shows three ways to let people book Teams meetings from a link, step 
 - Teams links need a Microsoft 365 work or school account. Personal Outlook.com accounts can't create them in most tools.
 - Other options: [Calendly](https://calendly.com/), [Zoho Bookings](https://www.zoho.com/bookings/) and [YouCanBookMe](https://youcanbook.me/) also add Teams links.
 
-## What do you need to schedule Microsoft Teams meetings?
+## What you need to schedule Microsoft Teams meetings
 
 Before you start, check these four things:
 
@@ -162,7 +162,7 @@ Before you share the link widely, book a meeting with yourself from a private br
 - The time shows in the right time zone.
 - The slot you booked is gone from the page right after.
 
-## What are common problems with Microsoft Teams booking links?
+## Common problems with Microsoft Teams booking links
 
 - **No Teams link on bookings.** Check that you're using a work or school account. In Shared Bookings, check that **Add online meeting** is on for the service and that Teams is the default meeting client.
 - **People can book over busy times.** In Shared Bookings, make sure calendar events affect availability for each staff member. Staff from outside your company can't share their free and busy times with Bookings.
@@ -171,7 +171,7 @@ Before you share the link widely, book a meeting with yourself from a private br
 - **Scheduling Poll is missing.** Microsoft says it isn't supported for Outlook.com consumer accounts or for Gmail, Yahoo and other POP or IMAP accounts.
 - **You need to take payment.** Microsoft says Bookings has no payment support, so use a booking tool with Stripe instead.
 
-## Which tools can you use to schedule Microsoft Teams meetings?
+## Tools to schedule Microsoft Teams meetings
 
 ### 1. Claritia
 
@@ -231,7 +231,7 @@ Yes, in booking tools that support both. In Claritia, connect Zoom and pick it a
 
 Yes. Shared Bookings lets customers book with your staff. In Claritia, round robin on Pro shares bookings across the team and reads each person's Outlook calendar.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Pick the route that fits your calls, set it up once, and stop trading times by email.
 

@@ -54,7 +54,7 @@ These are full prices, billed monthly and before tax. We read them on the compan
 
 Look at the distance between the first row and the last. Klaviyo needs 26 more orders a month than Shopify's own tool. For a store with 2,000 orders a month, that's a modest thing to ask of better emails. For one with 90, it's a big ask.
 
-## What are the best email marketing platforms for Shopify?
+## The best email marketing platforms for Shopify
 
 ### 1. Shopify Messaging
 
@@ -92,7 +92,7 @@ It covers the everyday emails as well. In a Shopify store, a new customer, an or
 
 **What you'd pay:** $49 a month for 10,000 emails, with as many contacts and teammates as you like. More emails cost from $10 for each extra 10,000.
 
-## What are the best email marketing platforms for WooCommerce?
+## The best email marketing platforms for WooCommerce
 
 ### 4. Omnisend
 
@@ -124,7 +124,7 @@ Perhaps your shop doesn't need much. A new blend each month, a recipe, a note wh
 
 **What you'd pay:** $60 a month on Standard for 2,500 contacts. Automations on the cheaper Essentials plan stop at four steps.
 
-## What are the best email marketing platforms for Wix and Squarespace?
+## The best email marketing platforms for Wix and Squarespace
 
 ### 7. Wix Email Marketing
 
@@ -144,7 +144,7 @@ If your store is on Squarespace, [its email tool](https://www.squarespace.com/em
 
 **What you'd pay:** $8 a month covers your first 500 emails.
 
-## Which emails should an ecommerce store send?
+## Emails every ecommerce store should send
 
 Four do most of the work. If you're starting from nothing, try building them in this order, since the first ones reach people while they're still thinking about you.
 
@@ -174,7 +174,7 @@ The third one is easy to forget. It's also the friendliest, because you're savin
 
 To set your own timing, look at ten customers who've bought the same thing twice and count the days between. The middle of that range, minus a week, is a good first guess.
 
-## What other ecommerce email marketing platforms are there?
+## Other ecommerce email marketing platforms
 
 Drip comes up a lot for stores. We couldn't read its prices, so please compare its page with the table above. Privy is worth knowing if popups are your main worry. It's in our list of [Klaviyo alternatives](/blog/best-klaviyo-alternatives), where we look at eight tools for smaller stores.
 
@@ -206,7 +206,7 @@ It can for Shopify, starting an hour after someone leaves a checkout where they 
 
 Your slowest month. Switching right before a busy season means rebuilding your best emails when you can least afford a mistake.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Open your store's reports and write down two numbers: how many people you can email, and what you clear on an average order. Divide the monthly price by the second number, and you'll know what any tool on this page has to do for you.
 

@@ -62,7 +62,7 @@ Here's how a scheduling tool handles a weighted rotation when a new lead books:
 
 Step 5 is what keeps things fair. A tool that only follows a fixed order can let someone fall behind when they're busy. A tool that tracks shares gives them the next leads until they catch up.
 
-## What are examples of weighted round robin?
+## Examples of weighted round robin
 
 ### 1. Two sales reps
 
@@ -101,7 +101,7 @@ A new rep joins a team of two senior reps who each have weight 3. In their first
 
 Some tools show weights as percentages instead. In [Cal.com](https://cal.com/), a host at 150% gets one and a half times the calls of a host at 100%. The math works the same way.
 
-## How do weighted round robin and plain round robin compare?
+## Weighted round robin vs plain round robin
 
 | | Plain round robin | Weighted round robin |
 |---|---|---|
@@ -110,7 +110,7 @@ Some tools show weights as percentages instead. In [Cal.com](https://cal.com/), 
 | Setup | Add people to the team | Add people and set a weight for each |
 | Upkeep | Very little | Review weights as roles change |
 
-## What are the best practices for weighted round robin?
+## Weighted round robin best practices
 
 ### 1. Base weights on capacity
 
@@ -136,7 +136,7 @@ If the split looks wrong, change the weights rather than moving meetings by hand
 
 Reps trust a rotation more when they can see the rules and a log of who got what.
 
-## Which tools can you use for weighted round robin?
+## Tools for weighted round robin
 
 ### 1. Claritia
 
@@ -204,7 +204,7 @@ Not by itself. It shares turns by weight. Scheduling tools add calendar checks, 
 
 Pro, at $39 a seat a month or $31 billed yearly. Business adds owner first and double round robin.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Set weights that match how much each person can take, and let the rotation keep the counts fair.
 

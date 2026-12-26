@@ -42,7 +42,7 @@ The yearly columns show the monthly cost when you pay once a year, which saves 1
 
 [![MailerLite's homepage](/assets/blog/tools/mailerlite.webp)](https://www.mailerlite.com/)
 
-## What does each MailerLite plan include?
+## What each MailerLite plan includes
 
 | | Free | Comfort | Power |
 |---|---|---|---|
@@ -58,7 +58,7 @@ It's a friendly setup, because the main tools aren't held back for the top plan.
 
 Power's unlimited sending follows a fair use policy and covers lists of up to 200,000. That's normal for "unlimited" plans, and a small team won't come near it.
 
-## When should you upgrade from the MailerLite free plan?
+## When to upgrade from the MailerLite free plan
 
 You'll outgrow it at whichever of these comes first:
 
@@ -69,7 +69,7 @@ You'll outgrow it at whichever of these comes first:
 
 New accounts start with 14 days of the paid features and then move to Free on their own. If you've built more than Free allows, MailerLite limits the account until you upgrade or trim back. It pauses the extras and deletes nothing, so you can relax about experimenting.
 
-## When should you upgrade from MailerLite Comfort to Power?
+## When to upgrade from MailerLite Comfort to Power
 
 Most people think of Power as the plan for big lists. It makes more sense to think of it as the plan for people who write *often*.
 
@@ -116,7 +116,7 @@ They're already free here. It's a nice difference from tools that count them.
 
 MailerLite can resend a campaign automatically to those who didn't open. It uses fewer emails than a second one to everybody.
 
-## How do MailerLite and Claritia compare?
+## MailerLite vs Claritia comparison
 
 They're priced on different things. MailerLite looks at how many people you have, and [Claritia](/pricing) looks at how many emails you send, with no limit on people. At four emails a month to everyone, the lines cross somewhere between 8,000 and 10,000 subscribers.
 
@@ -169,7 +169,7 @@ That's handled by MailerSend, a separate product from the same company with its 
 
 At every size we compared, yes. For 5,000 people it's $49 on Comfort against $75 on Mailchimp Essentials. Our [comparison of the two](/blog/mailerlite-vs-mailchimp) covers what you'd gain and give up.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Check two numbers in your current tool: active subscribers and emails sent last month. Divide the second by the first. If the answer is under ten, Comfort will do the job, and if it's higher, go straight to Power.
 

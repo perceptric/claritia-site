@@ -49,7 +49,7 @@ Price is only part of it. Five checks tell you more:
 - **Core features.** Logic, file uploads, payments and integrations.
 - **What happens next.** Follow-up emails and meeting booking after submit.
 
-## What are the 8 best Jotform alternatives in 2026?
+## The 8 best Jotform alternatives in 2026
 
 | Tool | Best for | Free plan | Paid from | Users included |
 |---|---|---|---|---|
@@ -373,7 +373,7 @@ Yes. Claritia takes Stripe, PayPal and Square payments from Growth. Tally and Fi
 
 Pick a matching template or describe the form to Claritia in one sentence, then adjust the questions. Embed it with one script tag where your Jotform form used to be.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Start on the free plan, and add a seat for each teammate when your team joins. Pick from the [templates](/templates) to start fast.
 

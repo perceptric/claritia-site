@@ -22,7 +22,7 @@ Below, we go through each one, from the prompt to a tested form that puts its an
 - AI form builders like [Claritia](/), [Fillout](https://www.fillout.com/), [Tally](https://tally.so/) and [Jotform](https://www.jotform.com/) build the form from a prompt and send answers to Google Sheets.
 - Pick [Claritia](/) if each answer should also start a follow-up email. It can import a Google Form you already have, for free.
 
-## What do you need to build a Google Form with AI?
+## What you need to build a Google Form with AI
 
 - **A Google account.** For Google Forms, Google Sheets and most add-ons.
 - **An eligible plan for Gemini.** Google says "Help me create a form" needs an eligible Google Workspace or Google AI plan. Without one, use an add-on or another AI form builder.
@@ -132,7 +132,7 @@ Then share the link, embed the form on your site or send it by email. Watch the 
 
 *In Claritia, the share panel gives you the form link, a one-line embed code and display options such as a popup or side tab.*
 
-## What are common problems with AI in Google Forms?
+## Common problems with AI in Google Forms
 
 - **The "Help me create a form" button is missing.** Your account may not be on an eligible plan, or you may be on a phone. Google says it works on desktop.
 - **Gemini replaced my form.** Google says using it on a form with content replaces that form with the new draft. Start from a new, blank form.
@@ -140,7 +140,7 @@ Then share the link, embed the form on your site or send it by email. Watch the 
 - **The draft has too many questions.** Ask for a set number in your prompt, or delete the extras.
 - **Answers aren't showing in the sheet.** Check that the sheet is still linked, or reconnect the integration in your form tool.
 
-## Which tools can build a Google Form with AI?
+## Tools that can build a Google Form with AI
 
 ### 1. Google Forms with Gemini
 
@@ -202,7 +202,7 @@ Yes. Claritia sends each fill to Google Sheets from Growth. Fillout, Tally and J
 
 Yes. Claritia imports a Google Form from its edit link on every plan, the free trial included. The questions come over, and the answers stay in Google.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Let AI write the first draft from a clear prompt. Add the logic and the sheet yourself. If the form is for leads, give it a next step too, like a meeting to book.
 

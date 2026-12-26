@@ -51,7 +51,7 @@ series: Zoho Social | Buffer | Claritia
 note: One person, one brand, billed monthly. Zoho is Standard, Buffer is Essentials, and Claritia moves from Growth to Pro above five accounts.
 :::
 
-## What do cheap social media management tools leave out?
+## What cheap social media management tools leave out
 
 Every company has to save somewhere. These are the usual places, and none of them matter until they're the thing you need.
 
@@ -65,7 +65,7 @@ Every company has to save somewhere. These are the usual places, and none of the
 
 Try circling the one row you'd miss most. If it isn't in the plan you're looking at, the next plan up is your real price.
 
-## What counts as a cheap social media management tool?
+## What counts as a cheap social media management tool
 
 We set a limit of $50 a month for one person with five accounts, then read the plan pages for tools that fit under it. We kept the seven that cover the basics properly and are clear about their limits. We haven't timed them or put them through a trial. Claritia is ours, and at $49 it only just gets in.
 
@@ -141,7 +141,7 @@ Metricool began with numbers, and you can tell. Even its free plan shows 30 days
 
 **What's missing:** approvals and team roles, which start at $67. The [Metricool price guide](/blog/metricool-pricing) explains the extras.
 
-## How much do social media, email and form tools cost together?
+## Cost of social media, email and form tools together
 
 Here's the sum we'd do before choosing anything. Tess has five accounts, emails 2,500 people about once a week and needs a booking form. These are monthly-billing prices from each company's page.
 
@@ -184,7 +184,7 @@ Most show basic results. Publer keeps detailed ones for its Business plan, and Z
 
 Yes, by roughly 17 to 33% for the tools here. You'd be committing for a year, so it's best once you've used a tool for a while.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Write down three figures: how many accounts you really use, how many people need to log in, and what you already pay for email and forms. Find your row in the first table, then check what's missing against your own week.
 

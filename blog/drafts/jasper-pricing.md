@@ -25,7 +25,7 @@ So the sticker price only answers the question for people who work alone. For ev
 
 We read these prices on Jasper's website on December 22, 2026, in US dollars.
 
-## What are Jasper's plans?
+## Jasper plans
 
 | | Pro | Business |
 |---|---|---|
@@ -44,7 +44,7 @@ A few of those words need explaining. A **brand voice** is a saved description o
 
 [![Jasper's homepage, an AI platform for marketing teams](/assets/blog/tools/jasper.webp)](https://www.jasper.ai/)
 
-## How much does Jasper cost for 1, 3 or 10 people?
+## Cost of Jasper for 1, 3 or 10 people
 
 Here's the sum, using Pro's price for each person.
 
@@ -58,7 +58,7 @@ Please read the rows for 3 and 10 as a yardstick. They assume each person signs 
 
 Jasper's own help text says Business is the plan for adding teammates to a shared workspace. The page also lists the question "What's the cost of additional users?" and we couldn't see the answer. If you're two or more, ask before you assume the numbers above.
 
-## Is it better to pay for Jasper monthly or yearly?
+## Jasper monthly vs yearly billing
 
 Ten months at $69 is $690, which is still a little less than the $708 you'd pay for a year. The eleventh month tips it the other way. So the real question is whether you're confident you'll still be using it next spring.
 
@@ -66,7 +66,7 @@ A good way to decide is to start with a month. If you've opened Jasper in each o
 
 You may notice a label on the page that says yearly billing saves about 20%. Going by the two prices shown for Pro, the saving works out to about 14%. It's still worthwhile, and it's good to know the exact figure when you're planning a budget.
 
-## What does the Jasper Pro plan include?
+## What the Jasper Pro plan includes
 
 Quite a lot, if you write for a living. Pro includes:
 
@@ -77,13 +77,13 @@ Quite a lot, if you write for a living. Pro includes:
 
 Two limits are easy to miss. Jasper keeps old versions of a document for seven days, so save copies of anything important. And the page describes creating content, without mentioning emails being sent or posts being published. You'd pay for those tools separately.
 
-## Do Jasper credits cost extra?
+## Jasper credits
 
 For ordinary writing, it doesn't look that way. Jasper says standard work in its chat and its Canvas editor isn't what uses credits.
 
 Credits come into play on Business, for certain features charged by use. One example is the GEO Hub, Jasper's area for brands that want to be found in AI search. Each report uses some. An administrator can see how many the team spends and keep it in check. The rates sit on a separate credits rate card, so ask for a copy along with your quote.
 
-## Which Jasper plan do you need?
+## How to choose a Jasper plan
 
 **A freelance copywriter** who writes for six clients would fit on Pro at $69 a month. The catch is the two brand voices. She'd need to swap them around, or keep her clients' style notes in documents and paste them in.
 
@@ -91,7 +91,7 @@ Credits come into play on Business, for certain features charged by use. One exa
 
 **A furniture company with ten people** should go straight to a Business quote. At ten Pro seats they'd be spending $7,080 a year without shared documents or a style guide, so that's a handy number to hold the quote up against.
 
-## What should you ask about the Jasper Business plan?
+## What to ask about the Jasper Business plan
 
 Sales calls go better with a list. These seven questions cover what the pricing page leaves out.
 
@@ -129,7 +129,7 @@ It often is for one person who writes marketing copy most days, especially if th
 
 It's harder to justify when writing is a small slice of several people's jobs. You'd be paying per person for something each of them opens twice a week.
 
-## How do Jasper and Claritia compare?
+## Jasper vs Claritia comparison
 
 These two do different work, so please don't read this as a like-for-like contest. Jasper is a writing and image tool. [Claritia AI](/platform/ai) writes a campaign and then sends the emails and publishes the posts, once an owner approves them. What we can compare is how each bill grows with your team.
 
@@ -177,7 +177,7 @@ The page says you can cancel the monthly plan anytime. For yearly and Business p
 
 It depends on what you need it for. We compare eight, with the cost for three people, in our guide to [Jasper alternatives](/blog/best-jasper-alternatives).
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Look at last month and count two things: how many people wrote something for customers, and how many days they did it. One person on most days points to a single Pro seat. Several people on a few days points to a tool that doesn't charge by the person.
 

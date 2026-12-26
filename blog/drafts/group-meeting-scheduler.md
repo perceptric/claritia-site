@@ -58,7 +58,7 @@ For a group event with a guest limit:
 3. **Turn on reminders.** A reminder before the event cuts no-shows.
 4. **Share the link.** Each person books a seat until the slot is full.
 
-## What are the 8 best group meeting schedulers in 2026?
+## The 8 best group meeting schedulers in 2026
 
 Prices checked November 2026.
 
@@ -366,7 +366,7 @@ Yes. Outlook's Scheduling Poll, in the new Outlook and Outlook on the web for wo
 
 Doodle and Rallly show poll times in each person's own time zone. When2meet asks you to set a time zone for the event. Our guide on how to [schedule meetings across time zones](/blog/schedule-meetings-across-time-zones) has more tips.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Decide first whether you need a poll or a group event, then pick the tool with the right free cap. If you want both next to your one-on-one booking, you can set them up in one place.
 

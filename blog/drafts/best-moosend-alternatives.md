@@ -50,7 +50,7 @@ Owners change often in software, and plenty of tools carry on for years afterwar
 
 If the reply is clear, you can relax and skip the rest of this page. If it's vague, paying monthly for a while keeps your options open.
 
-## How much do Moosend alternatives cost after 10,000 contacts?
+## Cost of Moosend alternatives after 10,000 contacts
 
 For some shops this matters more than who owns the company. Moosend's sizes go from 10,000 straight to 25,000. So a list of 12,000 pays for 25,000, at $160 a month. We looked at what the same growth would add elsewhere.
 
@@ -166,7 +166,7 @@ A safety copy is a good habit with any tool. Put it in the diary twice a year.
 
 With that folder, you could rebuild in any tool on this page within a weekend.
 
-## When should you stay with Moosend?
+## When to stay with Moosend
 
 - You use emails that react to products or pages people have viewed. That's rare at Moosend's price.
 - You're under 10,000 contacts and send a lot. Unlimited emails for $48 at 5,000 contacts is very good value.
@@ -195,7 +195,7 @@ You can stop using it whenever you like, though you've already paid for the year
 
 MailerLite for look and price. Zoho Campaigns if unlimited sending is what you care about most.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Send that email to Moosend this week, and make your safety copy while you wait for the answer. You'll feel calmer straight away, and you'll be ready for whichever way it goes.
 

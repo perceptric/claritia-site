@@ -21,7 +21,7 @@ Before you do, it's worth an evening to save what's inside. Starter stores 500 a
 - Download answers, uploaded files and a copy of each form before you downgrade.
 - Check your plan again afterward. It should say Starter.
 
-## Can you downgrade Jotform to the free Starter plan?
+## Downgrading Jotform to the free Starter plan
 
 Moving to Starter keeps your account open, so a small account may be able to stay there for free. Take a dog boarding kennel as an example. It pays for Bronze and has collected bookings for three years.
 
@@ -39,7 +39,7 @@ Limits come from [Jotform's pricing page](https://www.jotform.com/pricing/), rea
 
 If every row says yes, you're in luck. Downgrade, keep your five forms and carry on. Starter puts Jotform's branding on them and has no time limit.
 
-## What should you save before you cancel Jotform?
+## What to save before you cancel Jotform
 
 [Jotform's help pages](https://www.jotform.com/help/) show the current buttons for each download. We haven't been able to check every menu name, so we'll describe what you're looking for.
 
@@ -107,7 +107,7 @@ Downgrading keeps your account, your login and whatever fits on Starter. Deletin
 
 If privacy is your reason for leaving, deletion may still be the right last step. Save everything, wait a month in case something's missing, and then ask Jotform's support how to remove the account and the personal details in it.
 
-## When should you stay with Jotform?
+## When to stay with Jotform
 
 **You may qualify for half price.** Nonprofits and schools get 50% off Bronze, Silver and Gold. On yearly billing that takes Bronze from $34 a month to $17.
 
@@ -169,7 +169,7 @@ We didn't see a pause option on Jotform's pages. Dropping to Starter for the qui
 
 Most builders can't open another company's form file, so you'll rebuild. Start with the form that brings in the most business and leave the ones nobody has filled in this year.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Fill in the "does it fit" table with your own numbers. It takes ten minutes, and it tells you whether this is a two-click job or a weekend one.
 

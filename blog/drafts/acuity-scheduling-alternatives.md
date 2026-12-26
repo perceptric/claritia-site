@@ -47,7 +47,7 @@ Start with what you sell and who books it. Then check these five things:
 - **Reminders.** Check if text reminders are included or cost extra credits.
 - **Packages and classes.** If clients prepay for sessions or join group classes, check that the tool sells them.
 
-## What are the 8 best Acuity Scheduling alternatives in 2026?
+## The 8 best Acuity Scheduling alternatives in 2026
 
 Prices checked November 2026.
 
@@ -365,7 +365,7 @@ For meetings with leads, clients or candidates, Calendly usually fits better. Fo
 
 Setmore Pro includes a signed BAA, SimplyBook.me lists HIPAA from Standard, and Cal.com lists it on Organizations. Check each vendor's terms for your practice before you switch.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 If you want your intake questions and your calendar on one page, you can start on Claritia for free. Build a form from a template, connect your calendar and share the link.
 

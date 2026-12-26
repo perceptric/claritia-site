@@ -22,7 +22,7 @@ The word "API" on a pricing page can mean very different things, though. Some on
 
 We read every price and limit on December 22, 2026, on the companies' own pages. Prices are for monthly billing.
 
-## What should an email marketing API do?
+## What to look for in an email marketing API
 
 Here are five jobs. You may not need them all, so mark the ones you do.
 
@@ -34,7 +34,7 @@ Here are five jobs. You may not need them all, so mark the ones you do.
 
 If you only marked number three, you want a sending API. You'll save money, and our picks further down will point you there.
 
-## How do the best email marketing APIs compare?
+## The best email marketing APIs compared
 
 | API | Contacts and lists | Series from an event | Campaigns | Who can design an email |
 |---|---|---|---|---|
@@ -67,7 +67,7 @@ Read this table with the last column in mind. SendGrid at $34.95 looks lower tha
 One event from your app can start a whole series, so your code only has to say what happened.
 :::
 
-## How fast can an email marketing API send emails?
+## Email marketing API sending speeds
 
 Most APIs have a speed limit, and you may have to dig for it. Two examples show why it's worth looking up.
 
@@ -183,7 +183,7 @@ For the first setup, yes. After that it depends on the tool. In Claritia, Loops 
 
 They're good services too. Brevo covers both kinds of email on one allowance, and we compare it with [Resend here](/blog/resend-vs-brevo). Mailgun and Postmark lean toward app email.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Go back to the five jobs and count your marks. One mark means a sending API such as SES or Resend. Three or more means it's worth paying for a tool that does the marketing part for you.
 

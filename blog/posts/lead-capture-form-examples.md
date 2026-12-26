@@ -28,7 +28,7 @@ A lead capture form is a web form that collects a visitor's contact details and 
 
 For the full picture of how lead capture works, with popups, chat and landing pages, read our guide on [what lead capture is](/blog/what-is-lead-capture). This post sticks to the forms themselves.
 
-## What does every lead capture form need?
+## What every lead capture form needs
 
 Before the examples, here are the parts that belong on almost every form:
 
@@ -38,7 +38,7 @@ Before the examples, here are the parts that belong on almost every form:
 - **A consent line.** Say what you'll do with their details, and ask before adding them to a newsletter.
 - **A next step.** A booked call, a download, a price or a clear time when you'll reply.
 
-## What are 10 examples of lead capture forms?
+## 10 examples of lead capture forms
 
 ### 1. Demo request form
 
@@ -227,7 +227,7 @@ Start from a [calculator template](/templates/category/calculator).
 
 Start from a [waitlist template](/templates/category/waitlist).
 
-## How do lead capture forms compare?
+## Lead capture form comparison
 
 | Form | Intent | Fields | Next step |
 |---|---|---|---|
@@ -244,7 +244,7 @@ Start from a [waitlist template](/templates/category/waitlist).
 
 The rule of thumb: the more the lead wants from you, the more you can ask. For tips on which answers to sort and route by, see our guide to lead qualification.
 
-## What are common lead capture form mistakes?
+## Common lead capture form mistakes
 
 ### 1. Using the same form everywhere
 
@@ -270,7 +270,7 @@ Use conditional logic to show them only when an earlier answer calls for it.
 
 Bots fill in public forms, so block disposable emails and use a honeypot.
 
-## How does Claritia help with lead capture forms?
+## How Claritia helps with lead capture forms
 
 [Claritia](/) is one platform for email, social, forms and campaigns. Each form answer starts a follow-up email workflow and sends the lead to your CRM.
 
@@ -302,7 +302,7 @@ Only if you'll call. Make it optional on most forms, and required on callback re
 
 Claritia has free templates for demo requests, quotes, consultations, newsletters, downloads, webinars and more. Browse the [lead generation templates](/templates/category/lead-generation) to start.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Pick the example that matches your offer, cut every field you won't use, and give the lead a next step on the spot.
 

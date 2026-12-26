@@ -37,7 +37,7 @@ Now compare two numbers: the rows in your file and the contacts Brevo says you h
 
 Keep this first download untouched, with the date in its name. Do all your sorting in a copy.
 
-## What does a Brevo contact export file look like?
+## What a Brevo contact export file looks like
 
 This is an example layout, using a pottery studio's list. Your own column names will differ, so match the meaning and don't worry about the exact labels.
 
@@ -78,7 +78,7 @@ Then do one small sum, because it catches nearly every mistake. Suppose the stud
 
 If your two files don't add up to the original, stop and find the gap before you import anything.
 
-### What are common problems with a Brevo CSV file?
+### Common problems with a Brevo CSV file
 
 Accents can turn into odd symbols, so "Chloé" becomes "ChloÃ©". Saving the file as "CSV UTF-8" usually cures it.
 
@@ -161,7 +161,7 @@ Please don't email them to ask, since that's the very thing they opted out of. A
 
 No. The export holds people and their details. Write down what starts each automation and what it sends, and rebuild from your notes.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Run the export today, even if moving is months away. It gives you a backup, and one look at the status column will tell you how tidy your list really is.
 

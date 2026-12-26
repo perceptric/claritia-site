@@ -20,7 +20,7 @@ You may have heard that putting everything in one place saves money. We did the 
 - One platform is a good trade when the same person does the emails, the posts and the forms.
 - Separate tools are better when you have a specialist, or when one job matters far more than the others.
 
-## What does an all-in-one marketing platform include?
+## What an all-in-one marketing platform includes
 
 This is what each company's plan page listed on December 22, 2026. "Not listed" means we couldn't find it there, so it's a question for their sales team rather than a firm no.
 
@@ -38,7 +38,7 @@ This is what each company's plan page listed on December 22, 2026. "Not listed" 
 
 Put your finger on the column you use most, then read down. Most people cross off half the list in under a minute.
 
-## How do all-in-one marketing platforms and separate tools compare?
+## All-in-one marketing platforms vs separate tools
 
 Halden Hill is a made-up vineyard with a tasting room. Three people share the marketing. They have 5,000 contacts who get four emails a month, which makes 20,000 emails. They post to LinkedIn, Instagram, X and Facebook, and they need a form for tasting bookings.
 
@@ -84,7 +84,7 @@ note: For 5,000 contacts, 20,000 emails a month and four social accounts, billed
 
 So the cheapest route is a set of separate tools, by $3.50. We'd still call that a tie, and here's what tips it either way.
 
-## What are the hidden costs of separate marketing tools?
+## Hidden costs of separate marketing tools
 
 The tools in a stack don't know about each other, so people do the joining. At Halden Hill it would go like this:
 
@@ -97,7 +97,7 @@ You can put your own price on that. If the joins take two hours a month and an h
 
 One platform has its own hidden cost, to be fair. Everything's in one basket, so moving out later is a bigger job. Before you commit, ask how you'd export your contacts and what happens to your forms and pages when you leave.
 
-## Which all-in-one marketing platforms are best for emails, posts and forms?
+## Best all-in-one marketing platforms for emails, posts and forms
 
 ### 1. Claritia
 
@@ -121,7 +121,7 @@ Zoho makes an app for almost everything, and you pick the ones you need. Campaig
 
 **Price:** Campaigns Standard is $31 a month for 5,000 contacts. Social Premium is $65 with three members.
 
-## Which all-in-one marketing platforms are best for funnels and courses?
+## Best all-in-one marketing platforms for funnels and courses
 
 ### 3. systeme.io
 
@@ -153,7 +153,7 @@ GetResponse is an email tool with a lot built around it. Landing pages and pop-u
 
 **Price:** for 5,000 contacts, Starter is $54 a month, Marketer is $95 and Creator is $109.
 
-## Which all-in-one marketing platforms are best for sales teams?
+## Best all-in-one marketing platforms for sales teams
 
 ### 6. HubSpot
 
@@ -183,9 +183,9 @@ If your real need is follow-up that reacts to what people do, ActiveCampaign is 
 
 **Price:** for 5,000 contacts, billed yearly, Starter is $79 a month and Plus is $145.
 
-## Which all-in-one marketing platform is best for email and texts?
+## Best all-in-one marketing platform for email and texts
 
-### What does Brevo do as an all-in-one marketing platform?
+### 9. Brevo
 
 Brevo charges by emails sent, so a large list you write to now and then costs little. Receipts, newsletters and a simple sales pipeline sit in one account, and you can buy texts as you need them.
 
@@ -195,7 +195,7 @@ Brevo charges by emails sent, so a large list you write to now and then costs li
 
 **Price:** Starter begins at $9 a month and Standard at $18. The next step is Professional at $499, for 150,000 emails.
 
-## Which tools count as all-in-one marketing platforms?
+## What counts as an all-in-one marketing platform
 
 We started with tools that call themselves all-in-one, or that replace at least two others. We compared what they list and what they charge, all from their own pricing pages, and haven't run a business on each. Claritia is ours, so it's worth checking our sums yourself. The prices are all linked.
 
@@ -228,7 +228,7 @@ Yes, and it's the calmer way. Start with the job that annoys you most, run it fo
 
 If you follow up with people one by one, yes. If you mostly send news and offers to a list, an email list with a few tags will probably do.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 For one week, make a mark on a sticky note every time you copy something from one marketing tool into another. Five marks or fewer, and you can keep what you have with a clear conscience. If the note fills up, you've found your reason to switch.
 

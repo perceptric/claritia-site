@@ -21,7 +21,7 @@ On price, GetResponse's entry plan is cheaper at every list size we checked. One
 - AWeber lists its users: three on Lite, unlimited on Plus. GetResponse's page doesn't say.
 - Charities get half off GetResponse's monthly plans.
 
-## How do AWeber and GetResponse compare?
+## AWeber vs GetResponse comparison
 
 Both names go back a long way. AWeber's homepage says it's been helping small businesses since 1998. So we picked five things people now expect and checked each company's own pages for them on December 22, 2026.
 
@@ -85,7 +85,7 @@ Paying yearly helps with both. GetResponse takes 18% off. AWeber's saving varies
 
 You'll find the latest numbers on [AWeber's pricing page](https://www.aweber.com/pricing.htm) and [GetResponse's pricing page](https://www.getresponse.com/pricing).
 
-## How does Mailchimp compare with AWeber and GetResponse?
+## How Mailchimp compares
 
 Many people weigh all three, so here's how its Standard plan compares at two common sizes.
 
@@ -96,7 +96,7 @@ Many people weigh all three, so here's how its Standard plan compares at two com
 
 It's in the same range, and at 10,000 people it matches AWeber to the dollar. Mailchimp counts people who've unsubscribed until you archive them, so an old list can cost more than the table suggests. The longer versions are in [Mailchimp vs AWeber](/blog/mailchimp-vs-aweber) and [GetResponse vs Mailchimp](/blog/getresponse-vs-mailchimp).
 
-## Which is better for online classes, AWeber or GetResponse?
+## Online classes
 
 Say you run a small cooking school with 2,500 people on your list. You send a recipe every week, and you'd like to teach a live pasta class online once a month.
 
@@ -116,7 +116,7 @@ We'd choose GetResponse if the classes are how you plan to grow. If the weekly r
 
 If you're already with one of them and it works, there's little here that would make us tell you to move. The gains are a few dollars a month at most sizes, and rebuilding automations takes a good few evenings.
 
-## Is Claritia an alternative to AWeber and GetResponse?
+## Claritia as an alternative to AWeber and GetResponse
 
 Tools of every age share one habit: they open with an empty page. You still have to come up with the class announcement, the reminder and the Facebook post.
 
@@ -156,7 +156,7 @@ AWeber offers free migration. GetResponse can move contacts, templates and autom
 
 We've gathered other options in [AWeber alternatives](/blog/best-aweber-alternatives) and [GetResponse alternatives](/blog/best-getresponse-alternatives). Some of them cost less than both at small sizes.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Pick the one item from the five that you'd miss most if it were gone. Then start a 14-day trial with the tool that does it best and send one real email from it.
 

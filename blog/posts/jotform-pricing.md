@@ -101,7 +101,7 @@ Here are the other limits, side by side:
 
 **Limits:** There's no public price. You get a quote from Jotform's sales team.
 
-## What does the Jotform free plan not include?
+## What the Jotform free plan doesn't include
 
 Jotform's free plan has most features, so what it leaves out is mostly room to grow:
 
@@ -113,7 +113,7 @@ Jotform's free plan has most features, so what it leaves out is mostly room to g
 - **HIPAA features.** These need Gold or Enterprise.
 - **A second user.** No plan below Enterprise adds more users.
 
-## What are the hidden costs of Jotform?
+## Hidden costs of Jotform
 
 These costs aren't on the price tag, but they shape what you pay:
 
@@ -133,7 +133,7 @@ It's harder to justify for teams. Every plan below Enterprise is for one user, s
 
 For a single person, Silver billed yearly is often the best deal, at $5 a month more than Bronze.
 
-## What are the best Jotform alternatives?
+## The best Jotform alternatives
 
 If Jotform's limits don't fit how you work, there are many options. We compared 8 of them, by users, form limits and price, in [the best Jotform alternatives](/blog/best-jotform-alternatives).
 
@@ -180,7 +180,7 @@ Yes. Nonprofits and schools get 50% off Bronze, Silver and Gold and 30% off Ente
 
 Jotform says it gives a full refund if you cancel within 30 days of a payment. You contact its support team to ask for one.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 If you want unlimited forms and a team that can share the work, you can start Claritia's 30-day free trial. Pick a template or describe your form to Claritia's AI form builder in one sentence.
 

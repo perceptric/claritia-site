@@ -32,7 +32,7 @@ Three quick questions will sort most people out.
 
 Two or more answers on the marketing side mean the first group of tools below is for you.
 
-## How much do beehiiv alternatives cost for 5,000 subscribers?
+## Cost of beehiiv alternatives for 5,000 subscribers
 
 Most price tables only ask how big your list is. For a newsletter, the number of issues matters as much. Here a weekly email is four a month and a weekday email is 22.
 
@@ -47,7 +47,7 @@ Most price tables only ask how big your list is. For a newsletter, the number of
 
 Claritia is the only one here that charges by email, so it's a poor deal for a daily and a good one for a weekly. We'd rather you knew that before you signed up. The list includes our own product, and we worked from public plan pages without trying the others ourselves.
 
-## What are the best beehiiv alternatives for business newsletters?
+## The best beehiiv alternatives for business newsletters
 
 ### 1. Claritia
 
@@ -107,7 +107,7 @@ Perhaps your letter leads people to a webinar or a course. [GetResponse](https:/
 
 **Price:** $54 a month for 5,000 contacts on Starter.
 
-## What are the best beehiiv alternatives for newsletter publishers?
+## The best beehiiv alternatives for newsletter publishers
 
 ### 6. Ghost
 
@@ -155,7 +155,7 @@ Here's what changes when a newsletter becomes a campaign. The landscaping compan
 
 You write one good idea and use it five times. If you're short on topics, our list of [newsletter ideas](/blog/newsletter-ideas) has plenty to borrow.
 
-## When should you stay with beehiiv?
+## When to stay with beehiiv
 
 - You earn from ads, sponsors or paying readers.
 - The recommendation network is bringing you subscribers each month.
@@ -193,7 +193,7 @@ Claritia writes and schedules posts for LinkedIn, Instagram, X and Facebook alon
 
 The list itself moves safely as a file. A few people may miss your first issue from a new sender, so write to your most loyal readers first and ask them to reply.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Look at your last four issues and note what you hoped readers would do after each one. If the answer is "get in touch" or "buy," try the next issue as a small campaign.
 

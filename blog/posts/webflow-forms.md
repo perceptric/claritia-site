@@ -42,7 +42,7 @@ Prices checked November 2026.
 
 Premium costs more as you add bandwidth. Prices are per site. Webflow's pricing page also lists custom code from Basic up, which matters if you plan to paste in a form from another tool.
 
-## What are the limits of Webflow forms?
+## Limits of Webflow forms
 
 The form block is fine for a contact form. These are the gaps people hit next:
 
@@ -52,7 +52,7 @@ The form block is fine for a contact form. These are the gaps people hit next:
 - **No CRM by default.** Submissions stay in Webflow and your inbox. Getting them into HubSpot takes an app, a tracking script or a webhook.
 - **Nothing after submit.** The lead sees a thank-you message, then has to wait for someone to reply.
 
-## What do you need to add a form to Webflow?
+## What you need to add a form to Webflow
 
 - A Webflow site on a paid site plan, if you'll paste code. Webflow lists custom code from the Basic plan up.
 - Access to the Webflow Designer for the page where the form goes.
@@ -113,7 +113,7 @@ Publish your Webflow site. Then fill in the form yourself, on a phone as well as
 - Check that the answer shows in Claritia and in HubSpot.
 - Check that the follow-up email reaches your test inbox.
 
-## What are the ways to send Webflow forms to HubSpot?
+## Ways to send Webflow forms to HubSpot
 
 If HubSpot is your CRM, you have four ways to get Webflow form answers into it. Webflow's own HubSpot page lists the first three.
 
@@ -122,7 +122,7 @@ If HubSpot is your CRM, you have four ways to get Webflow form answers into it. 
 3. **Webflow's API.** A developer sets up a webhook on form submissions and writes each one to HubSpot through its API. You get full control, but someone has to build and maintain it.
 4. **A form tool that connects to HubSpot.** Claritia sends each form fill to HubSpot on Growth, and it can start a follow-up email too. See the [Webflow integration](/integrations/webflow) for the setup.
 
-## What are common problems with Webflow forms?
+## Common problems with Webflow forms
 
 - **The embed doesn't show on the live site.** Embeds run on the published site, not always in the Designer. Publish, then check the page. Also check that your site plan includes custom code.
 - **Submissions stopped on a free site.** The Starter plan allows 50 form submissions per site. Move to a paid site plan, or send fills to a form tool with its own limits.
@@ -131,7 +131,7 @@ If HubSpot is your CRM, you have four ways to get Webflow form answers into it. 
 - **Files are too big.** Native form uploads need Premium and cap each file at 10 MB.
 - **Spam fills.** Claritia uses Cloudflare spam protection, a honeypot and a rate limit on every plan.
 
-## Which tools can you use for Webflow forms?
+## Tools for Webflow forms
 
 ### 1. Claritia
 
@@ -201,7 +201,7 @@ Use the HubSpot app for Webflow to map fields, turn on HubSpot's capture of outs
 
 In your site settings, under Forms. You can read each submission there and download them as a CSV file.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Keep Webflow for your site and let your form do more than collect a name. Add steps and logic in one Embed element, or keep your form and add follow-up emails behind it.
 

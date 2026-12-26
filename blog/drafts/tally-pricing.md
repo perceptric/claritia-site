@@ -37,7 +37,7 @@ Tally describes the yearly deal as two months off. On Pro you'd save $60 over tw
 
 There's no charge per person. Pro includes unlimited team members, so a team of ten pays the same $29 as a team of two.
 
-## What does the Tally free plan include?
+## What the Tally free plan includes
 
 | Feature | Free | Pro | Business |
 |---|---|---|---|
@@ -61,7 +61,7 @@ There's no charge per person. Pro includes unlimited team members, so a team of 
 
 [![Tally's homepage, with its document-style form builder](/assets/blog/tools/tally.webp)](https://tally.so/)
 
-## When should you upgrade to Tally Pro?
+## When to upgrade to Tally Pro
 
 Each reason to buy Pro has a workaround. Some of them are good enough to live with for years, and others will convince you that $29 is money well spent.
 
@@ -76,7 +76,7 @@ Each reason to buy Pro has a workaround. Some of them are good enough to live wi
 
 The last row is the one that moves most businesses, and it's a fair reason. Tally gives a great deal away, so asking for its name on the form in return seems reasonable too.
 
-## Who needs the Tally Business plan?
+## Who needs the Tally Business plan
 
 Probably not, unless someone has handed you a data policy. The step from Pro is $60 a month on monthly billing, and three things come with it:
 
@@ -86,7 +86,7 @@ Probably not, unless someone has handed you a data policy. The step from Pro is 
 
 If only the email check appeals to you, look at what your email tool does already. Many can ask new subscribers to confirm.
 
-## How much do Tally and an email tool cost together?
+## Cost of Tally and an email tool together
 
 Tally's own price doesn't move with size, so a table of Tally prices would be the shortest one on this site. What does change is everything around it. If you collect sign-ups and then email those people, you'll have a second bill.
 
@@ -158,7 +158,7 @@ Yes, by some distance. Typeform's lowest paid plan is $39 a month, or $28 billed
 
 It isn't named on the pages we read. You could connect the two through Zapier or Make, which both work on Tally's free plan.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 If you haven't used Tally yet, open it and build the form you need today on the free plan. Leave the upgrade alone until something in the workaround table starts to annoy you. When it does, pay for one month at $29 before you commit to a year.
 

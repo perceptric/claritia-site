@@ -21,7 +21,7 @@ You'll find eight here to copy, each from a made-up shop with a different reason
 - Save any discount for the last email, so shoppers don't learn to wait for it.
 - Stop the series the moment someone buys. It's the one setting to check twice.
 
-## When should you send an abandoned cart email?
+## When to send an abandoned cart email
 
 This plan suits most things under about $150. For a big purchase, stretch it to one day, three days and a week, because people need time to think and perhaps to ask someone at home.
 
@@ -33,7 +33,7 @@ This plan suits most things under about $150. For a big purchase, stretch it to 
 
 Three is plenty. If someone hasn't come back after that, they've given you an answer, and your regular newsletter can keep in touch if they've joined it.
 
-## What are 8 examples of abandoned cart emails?
+## 8 examples of abandoned cart emails
 
 In a real one, your tool will drop in the shopper's name, a photo of the item and a link to their saved cart. We've written the words around those.
 
@@ -223,7 +223,7 @@ In a real one, your tool will drop in the shopper's name, a photo of the item an
 
 **Why it helps:** it gives a true deadline and then lets go. The question often brings back the most useful replies of the whole series.
 
-## Which tools can send abandoned cart emails?
+## Tools that can send abandoned cart emails
 
 Your store has to notice that someone left, and it needs an email address to write to. That's why these messages come from tools connected closely to your checkout. We read these prices on December 22, 2026.
 
@@ -245,7 +245,7 @@ Turn on the built-in abandoned checkout email today. It costs nothing, and one p
 
 You'll outgrow it when you want a full series with its own waits and paths. Claritia can do that alongside your newsletter and posts. If you want deeper store flows, or texts from the same tool, Klaviyo or Omnisend will suit you better.
 
-### Which is better for abandoned cart emails, Klaviyo or Omnisend?
+### Klaviyo vs Omnisend for abandoned cart emails
 
 Both are made for online stores. Klaviyo gives you finer control over who gets what. Omnisend tends to cost a little less at the same size.
 
@@ -264,7 +264,7 @@ One thing to plan for with Klaviyo: it counts [anyone it can email](https://help
 
 [![Klaviyo's homepage for online stores](/assets/blog/tools/klaviyo.webp)](https://www.klaviyo.com/)
 
-## How does Claritia help with abandoned cart emails?
+## How Claritia helps with abandoned cart emails
 
 Once you connect your [Shopify](/integrations/shopify) store, a workflow in [Claritia](/solutions/ecommerce) can start when someone begins a checkout and doesn't finish within an hour. The trigger is called "Abandoned checkout." You could ask for "a reminder, then an answer to the sizing question the next day," and it drafts both for an owner to approve.
 
@@ -349,7 +349,7 @@ Yes. Shopify doesn't charge for abandoned checkout emails, and its other marketi
 
 For most online stores, yes, because the shopper already wanted the item. Mailchimp says its paid users with a connected store saw [up to 1.7 times more revenue](https://mailchimp.com/solutions/ai-tools/) credited to cart automations than to bulk emails between January 2025 and January 2026. That's the company's own figure and results vary, so treat your first month's orders as the better guide.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Ask yourself what usually stops your shoppers: the shipping, the size, the price or a glitch. Pick the example that answers it, change the details, and turn on that single email this week. You can build the other two once it's running.
 

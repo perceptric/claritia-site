@@ -34,7 +34,7 @@ Say you run a skincare brand. You sell creams online to 4,800 shoppers, and you 
 
 These groups are a rule of thumb from us, so let your own work have the final say. The skincare brand has 40, and it would be paying for a connection to help 40 people.
 
-## What does the HubSpot Klaviyo integration sync?
+## What the HubSpot Klaviyo integration syncs
 
 [![HubSpot's home page](/assets/blog/tools/hubspot.webp)](https://www.hubspot.com/)
 
@@ -53,7 +53,7 @@ The page shows more than 400 installs and a full five-star rating, though from t
 
 **Before you install,** make sure of three things. The marketplace page lists which HubSpot plans it works with. You'll need the right HubSpot permissions, so an admin should do it. And you need a Klaviyo account on a plan it supports.
 
-## How much do HubSpot and Klaviyo cost together?
+## Cost of HubSpot and Klaviyo together
 
 Here's the monthly bill for our skincare brand, with two people in sales. Everything is billed monthly, for 5,000 people on the marketing side.
 
@@ -98,7 +98,7 @@ A file is enough when things change slowly. Moving a list of new spas once a mon
 
 That last step is the one that slips when someone's on vacation. If you've missed it twice, the $29 app starts to look cheap.
 
-## When should you use only HubSpot or only Klaviyo?
+## When to use only HubSpot or only Klaviyo
 
 **Keep only Klaviyo** if nearly all your income is online orders. It writes to people based on what they bought, and a handful of wholesale customers can be looked after from your inbox.
 
@@ -142,7 +142,7 @@ Zapier links thousands of apps, so it can be an option for one small task, such 
 
 The sync stops, and whatever has been copied will likely stay in each tool. Ask KAV Labs to confirm that. Then export both lists on the day you cancel, so you have a clean starting point.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Do the overlap count this week. One number, written on a sticky note, will tell you more than any feature table.
 

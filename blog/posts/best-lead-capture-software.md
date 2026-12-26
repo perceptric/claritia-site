@@ -38,7 +38,7 @@ Start with how your buyers like to reach you. Then run these five checks:
 - **Plan limits.** Responses, conversations, impressions or visitors, and what happens when you pass them.
 - **Price as you grow.** Per-seat, per-site and usage pricing grow in different ways.
 
-## What are the 7 best lead capture software tools in 2026?
+## The 7 best lead capture software tools in 2026
 
 Prices checked November 2026.
 
@@ -340,7 +340,7 @@ Most can. Claritia sends leads to HubSpot, Pipedrive, Attio and other CRMs on Gr
 
 Let them book a meeting right after they submit, while they still remember you. Our guide to [inbound lead generation](/blog/inbound-lead-generation) covers speed to lead and follow-up.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Build a form that shows in the page or as a popup and starts a follow-up email on the spot, so each lead hears from you while they still remember you.
 

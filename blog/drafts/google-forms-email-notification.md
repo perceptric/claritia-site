@@ -20,7 +20,7 @@ Those are three separate jobs, and people often mix them up. Once you see which 
 - A reply in your own words needs the Form notifications add-on, a script, or another form tool.
 - Google's help page shows one on-off switch for alerts, with no way to choose which answers should trigger one.
 
-## What are the types of Google Forms email notifications?
+## Types of Google Forms email notifications
 
 | The email | Who gets it | What's inside | Where it comes from |
 |---|---|---|---|
@@ -95,7 +95,7 @@ Google Apps Script can send an email when a response arrives. It's flexible, and
 
 If replies matter to your business, a form tool with email built in is easier to live with. We'll show how that works in [Claritia](/) further down, and our list of [Google Forms alternatives](/blog/best-google-forms-alternatives) covers others.
 
-## What are examples of Google Forms reply emails?
+## Examples of Google Forms reply emails
 
 Here's the pair we'd write for the puppy form. Change the details and they'll work for most service businesses.
 
@@ -127,7 +127,7 @@ Here's the pair we'd write for the puppy form. Change the details and they'll wo
 
 The first email works because it says when to expect an answer. The second gives an easy question to reply to. You'll need to collect a first name and the dog's name as separate questions, so the blanks can fill themselves in. If the second email goes out automatically, change the wording so it still makes sense to someone you've already called.
 
-## What are the limits of Google Forms email notifications?
+## Limits of Google Forms email notifications
 
 Google Forms is quick to learn and a pleasure to share, and for a class quiz or a team lunch it's hard to beat. For customer requests, these are the gaps you'd run into:
 
@@ -185,7 +185,7 @@ Open the form, click **Responses**, then **More**, and click the notification op
 
 Yes. The **Responses** tab can send everything to a spreadsheet, and alerts work beside it. Our guide to [form builders for Google Sheets](/blog/google-sheets-form-builder) compares other tools that fill a sheet for you.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Turn on the alert now while the four steps are fresh, then send yourself one test answer. After that, read your form as a visitor and ask what you'd want to hear in the next hour. If the answer is "something from a person," write that first reply today.
 

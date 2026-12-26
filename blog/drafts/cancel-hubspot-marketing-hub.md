@@ -57,7 +57,7 @@ You can change your mind until that date. A button on the same tab turns renewal
 
 In that same area there's a tab called **Delete Account**. It asks for your Hub ID and then removes everything permanently. It has nothing to do with canceling Marketing Hub, and you don't need it. If a colleague is doing the clicking, it's worth telling them this out loud.
 
-## What happens when you cancel HubSpot Marketing Hub?
+## What happens when you cancel HubSpot Marketing Hub
 
 Once the paid term ends, your account runs on the free tools. This is what HubSpot's plan table shows for them.
 
@@ -80,7 +80,7 @@ Two of these deserve a second look. The first is the user limit. If five salespe
 
 HubSpot's page doesn't say what becomes of landing pages and forms built with Professional features. Ask your contact there, in writing, before the last week.
 
-## When should you start canceling HubSpot Marketing Hub?
+## When to start canceling HubSpot Marketing Hub
 
 Here's how a small IT support company might plan it. Its Professional contract renews on August 31, 2027, and it sends one newsletter and two follow-up series.
 
@@ -113,7 +113,7 @@ Send something like this as soon as you've turned renewal off. A written answer 
 >
 > We've enjoyed working with you, and the CRM is staying put. Thanks for your help.
 
-## What should you save before you cancel HubSpot Marketing Hub?
+## What to save before you cancel HubSpot Marketing Hub
 
 - **Workflow maps.** A screenshot of each, plus what starts it and who's excluded.
 - **Email designs.** Copy the text and pictures of the ones you send often.
@@ -121,7 +121,7 @@ Send something like this as soon as you've turned renewal off. A written answer 
 - **Campaign results.** Your last twelve months of opens, clicks and form fills give the new tool something to be measured against.
 - **Everyone who has unsubscribed from email.** Even with a sync in place, a file with a date on it is good insurance.
 
-## How does Claritia work with the free HubSpot CRM?
+## How Claritia works with the free HubSpot CRM
 
 You have a CRM with nobody writing the campaigns, and that's the gap [Claritia fills](/compare/hubspot). It works on top of HubSpot, so your sales team carries on as before.
 
@@ -139,7 +139,7 @@ Here's what to watch for when you connect:
 
 Growth is $49 a month, or $39 billed yearly, with 10,000 emails and as many teammates as you like. Over a year that's $588, billed monthly. You'd get email, social posts for four networks, and forms. You'd give up ads management, lead scoring and the deep reporting that Professional is known for.
 
-## When should you stay with HubSpot Marketing Hub?
+## When to stay with HubSpot Marketing Hub
 
 Keep Marketing Hub if your sales and marketing teams both work from its scores and reports every week, or if you run large ad accounts through it. HubSpot is very good at showing which campaign led to which deal, and rebuilding that elsewhere takes a lot of patience.
 
@@ -171,7 +171,7 @@ HubSpot's cancellation page doesn't offer one, and it says you're charged until 
 
 The fee is charged once when you buy Professional. Ask HubSpot in writing how it treats returning customers, since the pricing page doesn't cover it.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Open **Account & Billing** and write your renewal date on a calendar everyone can see. Add a reminder three months before it. That one small habit decides whether you leave on your terms or a year later.
 

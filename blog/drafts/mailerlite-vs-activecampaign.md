@@ -21,7 +21,7 @@ With 5,000 contacts, the difference is $1,210.80 a year between MailerLite Comfo
 - ActiveCampaign adds a sales pipeline, texts, WhatsApp and reports on what led to a sale. Most of those need Plus or Pro.
 - MailerLite has a lasting free plan for 250 people. ActiveCampaign has a 14-day trial.
 
-## How much do MailerLite and ActiveCampaign cost per year?
+## Cost of MailerLite and ActiveCampaign per year
 
 Monthly prices make the gap look small, so here it is by the year. All of these use yearly billing, which is the only kind ActiveCampaign shows.
 
@@ -37,7 +37,7 @@ Monthly prices make the gap look small, so here it is by the year. All of these 
 
 The first row is a nice surprise. If your list is small and one person runs it, you can have ActiveCampaign's automation for $2.10 a month less than MailerLite. Just look ahead a little, because at 2,500 that advantage is gone.
 
-## What do MailerLite's paid plans include?
+## What MailerLite's paid plans include
 
 It's easy to outgrow a tool in your head before you outgrow it in practice. These are all on MailerLite's paid plans:
 
@@ -52,7 +52,7 @@ Here's why that matters. On ActiveCampaign, content that changes by reader begin
 
 If you're new to this side of things, our guide to [email automation](/blog/email-automation) explains the common ones in plain words.
 
-## When should you switch from MailerLite to ActiveCampaign?
+## When to switch from MailerLite to ActiveCampaign
 
 Each of these points to something we didn't find on MailerLite's marketing plans.
 
@@ -64,7 +64,7 @@ Each of these points to something we didn't find on MailerLite's marketing plans
 
 One yes is a reason to run the trial. Two or more, and you'll probably be glad you moved.
 
-## When should you stay with MailerLite?
+## When to stay with MailerLite
 
 - You have automations you planned months ago and haven't built. A bigger tool won't build them, and it will take longer to learn.
 - Your list grew this year and your number of emails didn't.
@@ -102,7 +102,7 @@ ActiveCampaign moves contacts for free, which takes care of the dullest part. Th
 
 Check the number of logins before you pay. ActiveCampaign Starter and Plus have one each, and MailerLite Comfort has three.
 
-## Is Claritia an alternative to MailerLite and ActiveCampaign?
+## Claritia as an alternative to MailerLite and ActiveCampaign
 
 Sometimes the wish for a "more powerful" tool is really a wish for more hands. The gym owner doesn't lack features. She teaches at six and does the books at nine.
 
@@ -140,7 +140,7 @@ Yes. ActiveCampaign has a 30-day money-back guarantee. On MailerLite's side, be 
 
 Brevo is one to look at, and we compare it with ActiveCampaign [in this guide](/blog/activecampaign-vs-brevo). For MailerLite's own plans in detail, see [MailerLite pricing](/blog/mailerlite-pricing).
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Take the five signs and be strict with yourself: count only the ones that happened in the last month. If the count is zero, build one new automation in the tool you have this week and see how far it takes you.
 

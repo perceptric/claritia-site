@@ -60,7 +60,7 @@ note: Billed yearly. Eight sets is Scale plus two extra sets at $11.25. Worked o
 
 So before you compare plans, write your accounts down in rows, one row per brand or location. The number of rows is the number of sets you need.
 
-## How much does Later cost for a team?
+## Cost of Later for a team
 
 These three teams are made up, but the sums are real. All are billed yearly.
 
@@ -72,7 +72,7 @@ These three teams are made up, but the sums are real. All are billed yearly.
 
 That last case surprises people. Later suits brands that show up in many places far better than it suits a long line of single accounts.
 
-## When should you add a social set or upgrade your Later plan?
+## When to add a social set or upgrade your Later plan
 
 Growth lets you add as many sets as you like, so there's a crossover point worth knowing.
 
@@ -86,7 +86,7 @@ Growth lets you add as many sets as you like, so there's a crossover point worth
 
 At six sets the price is the same, and Scale also brings two more people, unlimited posts and an extra year of history. With four people on the team, the lines meet sooner: Growth with five sets and two added people is $78.75, only $3.75 less than Scale.
 
-## What are the limits of each Later plan?
+## Limits of each Later plan
 
 ### 1. Starter plan limits
 
@@ -134,7 +134,7 @@ For a visual brand, very often. It shows you how your feed will look, suggests g
 
 You may want to look elsewhere if you post to X, manage many single-network accounts, or have a big team. For those, our roundup of [Buffer alternatives](/blog/best-buffer-alternatives) covers tools that count in other ways.
 
-## Is Later cheaper than Claritia?
+## Later vs Claritia pricing
 
 Honestly, if scheduling is all you need, Later is cheaper at most sizes. [Claritia](/) is priced for the whole campaign, so its plans carry email and forms as well as social.
 
@@ -180,7 +180,7 @@ Yes, by 25%. The trade-off is that you pay for all twelve months at the start, s
 
 Starter allows 30 posts per profile each month and Growth allows 180. If you expect to go past 30, plan for Growth, since Starter has no add-ons.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Take a sheet of paper and give each brand or location its own row. Count the rows, then count the people who need a login. With those two numbers and the tables above, you'll have your Later price in under a minute.
 

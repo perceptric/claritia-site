@@ -53,7 +53,7 @@ series: Agorapulse | Hootsuite
 note: Billed yearly. Agorapulse is Standard, then Professional. Hootsuite is Standard, then Advanced. Up to ten accounts. Read on December 22, 2026.
 :::
 
-## How many Agorapulse or Hootsuite users do you need?
+## Number of users
 
 This is worth working out before you compare anything else, because every seat you skip saves money in either tool. Estimate two minutes for each message, which leaves time to read it, check something and answer kindly.
 
@@ -68,13 +68,13 @@ The campground gets about 60 on a summer day. That's two hours, so two seats are
 
 With two seats, Agorapulse Standard is $158 a month and four seats would be $316. The two people who didn't need a login would have cost $1,896 a year.
 
-### Do Agorapulse and Hootsuite have monthly billing?
+### Monthly billing
 
 Agorapulse shows monthly prices too: $99, $149 and $199 a person. If you're only busy for five months, two Standard seats paid by the month come to $990. The same two seats on yearly billing are $1,896. Before you plan around that, ask how stopping and restarting works, and what happens to your saved conversations in between.
 
 Hootsuite says it has monthly billing at a higher rate. The page we read didn't show the amount.
 
-## Which has the better inbox, Agorapulse or Hootsuite?
+## Inbox
 
 **Agorapulse, for a small team that shares the work.** Its feature list has several things that matter when two people open the same inbox. One of them is collision detection, which warns you that a colleague is already answering. Others are notes on a conversation, a history for each person who writes to you, and translation inside the inbox. Google reviews are on the list as well.
 
@@ -88,7 +88,7 @@ The check marks beside those features didn't come through in the text we read, s
 
 For the campground, "what time does the pool close" could be answered automatically. That's a real help in July. It would cost $398 a month for two people, so a pinned post with the opening hours might be a better first try.
 
-## What are the limits of Agorapulse and Hootsuite?
+## Limits of Agorapulse and Hootsuite
 
 **Ten accounts.** Agorapulse includes ten profiles on all three listed plans, and going beyond that means a custom quote. Hootsuite Standard also stops at ten, but Professional has no limit, at $199 a person.
 
@@ -118,7 +118,7 @@ Then agree on three short checks a day:
 
 Put a name beside each one. It's easy for two kind people to each assume the other has replied, and a name on the list prevents that without any software.
 
-## How do Agorapulse and Hootsuite trials and support compare?
+## Free trials and support
 
 Agorapulse gives you 30 days without a card, which covers a whole month of real messages. Support is open around the clock. The page lists a first reply in under 6 hours on Standard, 2 on Professional and 1 on Advanced.
 
@@ -133,7 +133,7 @@ Hootsuite's trial is 14 days, and you'll be charged at the end unless you cancel
 - **You want to know what's said about you without a tag:** Hootsuite Standard.
 - **Neither price feels right:** there are inboxes that don't charge for each person in our [Agorapulse alternatives](/blog/best-agorapulse-alternatives).
 
-## Is Claritia an alternative to Agorapulse and Hootsuite?
+## Claritia as an alternative to Agorapulse and Hootsuite
 
 By late August the campground's problem changes. The inbox goes quiet, and September has empty sites to fill. That takes posts, an email to this summer's guests and a page where they can ask for a date.
 
@@ -169,7 +169,7 @@ Agorapulse says its inbox covers messages and comments, and Instagram is one of 
 
 Sprout is deeper on customer care, and its inbox starts at $199 a person. Our [Sprout Social and Hootsuite comparison](/blog/sprout-social-vs-hootsuite) helps you judge if that's worth it.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Tomorrow, count every comment and message that arrives, multiply by two minutes, and see how many seats that needs. With that number you can price Agorapulse from this page, and our [Hootsuite pricing guide](/blog/hootsuite-pricing) covers the other side.
 

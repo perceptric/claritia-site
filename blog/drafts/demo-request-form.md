@@ -28,7 +28,7 @@ A demo request form is a web form where a buyer asks to see your product with so
 
 It's one of the highest-intent forms on a B2B site. For how it compares with newsletter, quote and contact forms, see our [lead capture form examples](/blog/lead-capture-form-examples).
 
-## What should you ask on a demo request form?
+## What to ask on a demo request form
 
 Every field should help you do one of three things: reach the lead, send them to the right person, or prepare the call.
 
@@ -45,7 +45,7 @@ Every field should help you do one of three things: reach the lead, send them to
 
 Keep the campaign source in hidden fields too. UTM tags, the page and the referrer tell you which ad or post brought each demo request, and the lead never sees them.
 
-## What should you leave off a demo request form?
+## What to leave off a demo request form
 
 Each extra question is one more reason to close the tab. Leave these off your demo form:
 
@@ -58,7 +58,7 @@ Each extra question is one more reason to close the tab. Leave these off your de
 
 If you need more detail to qualify, ask it on a second page or with conditional logic, so only some leads see it. Our guide to [lead qualification](/blog/lead-qualification) covers which questions are worth asking.
 
-## What are 3 examples of demo request forms?
+## 3 examples of demo request forms
 
 Each example says when to use it, what it asks and why it works, with a free template to start from. All three end on a calendar.
 
@@ -129,7 +129,7 @@ Start from the [demo request template](/templates/saas-demo-request).
 
 Start from the [enterprise demo request template](/templates/saas-enterprise-demo), or browse all [demo request templates](/templates/category/demo-request).
 
-## What should happen after someone fills in a demo request form?
+## What to do after someone fills in a demo request form
 
 Most demo forms lose people in the moment after submit. Here's what should happen instead:
 
@@ -146,7 +146,7 @@ A buyer who picks a time on the page doesn't sit in an inbox waiting for a reply
 
 *In Claritia, the thank-you screen opens the right rep's calendar as soon as the form is sent.*
 
-## What are common demo request form mistakes?
+## Common demo request form mistakes
 
 ### 1. Ending with no next step
 
@@ -168,7 +168,7 @@ You can't tell which campaign brings in demos that close.
 
 Leads wait while someone decides whose turn it is.
 
-## Which tools can you use for demo request forms?
+## Tools for demo request forms
 
 ### 1. Claritia
 
@@ -224,7 +224,7 @@ Ask two or three questions that change what happens next, such as team size, tim
 
 Claritia has free templates for short, qualifying and enterprise demo forms, each with booking at the end. Browse the [demo request templates](/templates/category/demo-request).
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Cut your demo form down to the fields that change the next step, and let the lead book before they leave. The demo you book today beats the one you chase next week.
 

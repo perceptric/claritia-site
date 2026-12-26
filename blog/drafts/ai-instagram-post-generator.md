@@ -20,7 +20,7 @@ It's worth being clear about that, because "generator" can mean three different 
 - Predis.ai's smallest plan doesn't post for you. That starts at $79.
 - A short, specific brief improves every tool here. There's one to copy below, with the captions it leads to.
 
-## How do the best AI Instagram post generators compare?
+## The best AI Instagram post generators compared
 
 Prices are for one person and were read on December 22, 2026. They're for monthly billing unless the table says otherwise.
 
@@ -60,7 +60,7 @@ Let's borrow an example. Rosa makes hot sauce in a rented kitchen and sells it a
 
 You can save the last two lines of the brief and reuse them every week, since your customers and your voice don't change much. So a new brief is only three lines of typing.
 
-## What should you look for in an AI Instagram post generator?
+## What to look for in an AI Instagram post generator
 
 We looked for tools that say on their own site that they create social posts with AI and work with Instagram. Then we checked which part of the post each one makes, what the credits cover and whether the post can go out from the same place. We read about them and didn't run a contest between them. One of the seven, Claritia, is made by us.
 
@@ -197,7 +197,7 @@ A week's worth is a comfortable amount. You'll still remember the news behind ea
 
 It's better to photograph the real thing. AI images are fine for a background or a simple graphic, such as "Back on Saturday."
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Write Rosa's five lines for your own business now. The "one true detail" may take the longest, and it's the line that makes people smile, so give it a minute. Then paste the brief into whichever tool you picked and compare what comes back.
 

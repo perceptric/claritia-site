@@ -47,7 +47,7 @@ Every tool here has a free plan, so price alone won't decide it. These five chec
 - **Fair free plan.** Enough answers to try it for real before you pay.
 - **Easy move.** How quickly you can bring your Google Forms across.
 
-## What are the 9 best Google Forms alternatives in 2026?
+## The 9 best Google Forms alternatives in 2026
 
 | Tool | Best for | Free plan | Paid from | Why switch from Google Forms |
 |---|---|---|---|---|
@@ -399,7 +399,7 @@ They're very alike. Microsoft Forms fits teams on Microsoft 365 and Excel, while
 
 Google Forms has no built-in meeting booking, and neither does Claritia. If you want leads to pick a time, use a scheduling tool next to your form. Fillout and Paperform have booking fields of their own.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Import your Google Forms into Claritia for free, then add a follow-up email so each lead hears from you as soon as they answer.
 

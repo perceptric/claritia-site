@@ -25,7 +25,7 @@ That's a real saving of about 60%. Whether it's the best deal for you mostly dep
 
 All prices below were checked on December 22, 2026. Tax isn't included, and amounts are in US dollars.
 
-## How much is Hootsuite for nonprofits?
+## Hootsuite nonprofit discount
 
 | Plan | Regular price | Nonprofit price | You save in a year, per person | What it covers |
 |---|---|---|---|---|
@@ -38,7 +38,7 @@ You may see other percentages around the web. Hootsuite's main nonprofit page sa
 
 [![Hootsuite's homepage](/assets/blog/tools/hootsuite.webp)](https://www.hootsuite.com/)
 
-## Who can get the Hootsuite nonprofit discount?
+## Who can get the Hootsuite nonprofit discount
 
 You need to be a registered charity, and a partner organization checks that for Hootsuite. These groups are left out, even when they don't make a profit:
 
@@ -60,7 +60,7 @@ It takes a little paperwork, and it helps to gather it first.
 
 Current customers can apply too. If that's you, look up your renewal date and send the application well ahead of it.
 
-## How much does Hootsuite cost for a team of volunteers?
+## Cost of Hootsuite for a team of volunteers
 
 This is where charities differ from most businesses. You might have one member of staff and five kind people who each give an hour a week. In Hootsuite every one of them needs a seat to post.
 
@@ -80,7 +80,7 @@ And if you'd like to check volunteers' posts before the public sees them, Hootsu
 
 There is a workaround. Volunteers can send words and photos to one person, who does all the posting from a single seat. It's free and it works, as long as that person has the time and a backup for vacations.
 
-## What are the best Hootsuite alternatives for nonprofits?
+## The best Hootsuite alternatives for nonprofits
 
 To compare them, imagine a food bank with five social accounts. We've priced three people and then six, because groups like this tend to grow around the holidays.
 
@@ -127,7 +127,7 @@ Metricool's free plan covers one organization with 20 posts a month, though it l
 
 [Publer](https://publer.com/plans) is worth a quick look as well. It charges by account and gives charities 50% off once you send proof.
 
-## When should a nonprofit choose Hootsuite?
+## When to choose Hootsuite for a nonprofit
 
 - **One person does all the posting.** At $27 for five accounts, it's among the best prices you'll find for a tool with this much in it.
 - **You run many local pages.** One seat on Professional is $79 with unlimited accounts. For a charity with 30 branch pages, that's less than $3 each.
@@ -161,7 +161,7 @@ Each person who logs in does. Someone who only sends you photos or ideas doesn't
 
 Some email companies have their own nonprofit rates. [Mailchimp's offer for nonprofits](/blog/mailchimp-for-nonprofits) is one to check, and our guide to [email for nonprofits](/blog/email-marketing-for-nonprofits) covers what to send.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Ask your team one question this week: who would really log in to post? If the answer is one name, apply for HootGiving and enjoy the saving. If it's three or more, start with Buffer or a plan that includes everyone.
 

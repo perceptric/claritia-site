@@ -45,7 +45,7 @@ There's a 14-day trial of the paid plans, and you don't need a card to start it.
 
 [![Flodesk's homepage, showing its designed email templates](/assets/blog/tools/flodesk.webp)](https://flodesk.com/)
 
-## When is Flodesk worth the price?
+## When Flodesk is worth the price
 
 Here's what the same $46 works out to for every 1,000 people on your list:
 
@@ -75,7 +75,7 @@ Say you run a pottery studio with 1,200 people on your list. A tool like MailerL
 
 If your list has sat at 700 for two years, a flat price is mostly paying for room you don't use. It's good to weigh that up before you fall for the templates, which are lovely.
 
-## What does the Flodesk Email plan not include?
+## What the Flodesk Email plan doesn't include
 
 The word "unlimited" covers subscribers and sends. A few other things have edges, and it's kinder to find them now than halfway through a launch.
 
@@ -107,7 +107,7 @@ If you already pay for a checkout tool or a sales page builder, add those bills 
 
 You'll notice "clean your list" isn't here. With most tools that's the first tip. With Flodesk it won't change the bill, though it still helps your emails reach the inbox.
 
-## Is Claritia cheaper than Flodesk?
+## Claritia vs Flodesk pricing
 
 If you're a team of one who only sends email, Flodesk is cheaper than [Claritia](/pricing) at every size, and you can stop reading here with a clear conscience.
 
@@ -151,7 +151,7 @@ On Everything, up to three can. Email lists a single seat for the owner, so chec
 
 It depends on size. Mailchimp Standard is $20 at 500 contacts and $60 at 2,500, so the two cross somewhere in between. Our [Flodesk and Mailchimp comparison](/blog/flodesk-vs-mailchimp) looks at the features as well.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Take two numbers with you to Flodesk's pricing page: the size you expect your list to be a year from now, and the number of logins you need. If the first is over 5,000 and the second is one, it's a strong choice.
 

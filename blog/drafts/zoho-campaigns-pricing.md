@@ -40,7 +40,7 @@ The yearly columns show the price per month when you pay for twelve months at on
 
 [![Zoho Campaigns' homepage, showing its email marketing tools](/assets/blog/tools/zoho-campaigns.webp)](https://www.zoho.com/campaigns/)
 
-## How does the Zoho Campaigns price go up with more contacts?
+## How the price goes up with more contacts
 
 Many email tools group list sizes into wide bands. Go one person over, and you're paying for thousands of contacts you don't have yet.
 
@@ -80,7 +80,7 @@ If you have 1,000 contacts or fewer, Professional is worth trying even if you're
 
 Before you settle on Standard, open the comparison table on Zoho's page and look at the row called "Email marketing automation". It shows which workflow steps each plan has. We couldn't read the marks in that table, and it's the detail most likely to change your mind.
 
-## What are the hidden costs of Zoho Campaigns?
+## Hidden costs of Zoho Campaigns
 
 **Texts and WhatsApp.** The plans include the tools for building these campaigns. The messages themselves use credits, and you buy those separately.
 
@@ -114,13 +114,13 @@ It lasts 14 days and doesn't need a card, so build the workflow you have in mind
 
 If you use several of its apps, ask whether they come cheaper together. It's a short email that could save you money every month.
 
-## Who is Zoho Campaigns best for?
+## Who Zoho Campaigns is best for
 
 It suits teams that watch every dollar and don't mind spending a little time learning. If you already use Zoho CRM, it's a natural partner, since your customer records and your emails come from the same company.
 
 It may be a harder fit if you want someone, or something, to do the planning and writing with you. The price covers the tool, and you bring the ideas, the calendar and the hours.
 
-## How much does Claritia cost compared with Zoho Campaigns?
+## Claritia vs Zoho Campaigns pricing
 
 [Claritia](/platform/campaigns) charges by emails sent, so here's the cost when everyone on your list gets four emails a month.
 
@@ -170,7 +170,7 @@ Zoho lists that question on its pricing page, but we weren't able to read the an
 
 Zoho charges for contacts and lets you send freely. Brevo charges for emails and lets you pick a volume. If you write weekly, start with Zoho. For a large list you write to once a month, our [Brevo pricing guide](/blog/brevo-pricing) will help you check the other way.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Count your contacts, find the row that fits, and spend a few days with the trial on whichever plan you're leaning toward. It's an easy one to try, since even a wrong guess costs very little.
 

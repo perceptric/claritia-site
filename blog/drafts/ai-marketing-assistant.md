@@ -31,7 +31,7 @@ Each pass looks for one kind of problem. It sounds slower than reading once, but
 
 After the fourth pass, click every link on your phone. It's a dull little job that catches a surprising number of problems.
 
-## What does a bad AI marketing draft look like?
+## What a bad AI marketing draft looks like
 
 Let's use an optician we made up. The brief said: free eye checks for children aged 4 to 12 on Saturday, June 5, from 10 to 3. Each takes about 15 minutes. There are 36 places, and booking is needed.
 
@@ -56,7 +56,7 @@ It reads well, and that's the trouble. Take it line by line and six things need 
 
 Four of those six came from nowhere. AI tools like to be helpful, so when a brief leaves a gap, they tend to fill it. That's why "Did we tell it this?" is the best question you can ask.
 
-### What does a good AI marketing draft look like?
+### What a good AI marketing draft looks like
 
 > Does your child squint at the board, or sit very close to the TV? It could be worth a quick look.
 >
@@ -80,7 +80,7 @@ Before you say yes to a page, make sure that:
 - The page is easy to read on a phone in bright sunlight.
 - Someone will see the answers, and you know who that is.
 
-## Who should approve AI marketing content?
+## Who should approve AI marketing content
 
 If everything goes to the owner, the queue gets long and people start skipping it. This table spreads the work by how much harm a mistake could do. Change the names to suit your team.
 
@@ -111,7 +111,7 @@ For marketing emails in the United States, there are legal points to check too: 
 
 When you've made the same correction three times, turn it into a standing note. For the optician, that might be: "Say eye check for free events. Never mention school grades. Dr. Rao approves anything about children." A note like that is worth more than another hour of careful reading, because the mistake stops arriving.
 
-## How does content approval work in Claritia?
+## Content approval in Claritia
 
 [Claritia](/platform/ai) is our tool, and approval is built into it. When a piece is ready, a card shows what will go out, who'll get it and when. Only an owner can approve it, and until then it waits.
 
@@ -134,7 +134,7 @@ Many AI writing tools hand you the text and leave the rest to you. You can still
 
 If social posts are your main worry, our list of [Planable alternatives](/blog/best-planable-alternatives) compares more tools with a sign-off step.
 
-## When should you review AI marketing content?
+## When to review AI marketing content
 
 Approving things one by one, whenever they arrive, is tiring. Try a fixed time instead, such as Tuesday at 11, with next week's drafts in one batch.
 
@@ -142,7 +142,7 @@ A normal week for the optician might be three posts, one email and one page. At 
 
 Leave a day between approval and sending when you can. People remember odd things overnight, like the fact that the car park is closed that weekend.
 
-## What should you do when AI content has a mistake?
+## What to do when AI content has a mistake
 
 It'll happen at some point, and it's usually fixable. Pause anything else in the queue that repeats the error, then correct the post or page. If people might act on the wrong information, such as arriving on the wrong day, write to them directly with a short apology and the right details.
 
@@ -174,7 +174,7 @@ Rules differ by country, industry and platform, and they're still changing. Chec
 
 In our view, the ones to watch are invented details, wrong dates, promises you didn't make and a tone that's too excited. All four are easy to fix once you're looking for them.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Take the next AI draft on your desk and do only the first pass. Put your brief beside it and mark every detail you didn't supply. You'll learn quite a lot about your assistant in those two minutes.
 

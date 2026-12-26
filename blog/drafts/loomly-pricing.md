@@ -25,7 +25,7 @@ So the real question is which side of that line you're on. If you fit on the sma
 
 The prices are in US dollars and were read on Loomly's site on December 22, 2026.
 
-## What do the Loomly Starter and Beyond plans include?
+## What the Loomly Starter and Beyond plans include
 
 | | Starter | Beyond | Enterprise |
 |---|---|---|---|
@@ -63,13 +63,13 @@ note: Yearly rate divided by the number of accounts. Prices read on December 22,
 
 Loomly is at its best when you're close to twelve accounts or close to sixty. Just past twelve, each account costs more than four times what it did a moment before.
 
-## Is it better to pay for Loomly monthly or yearly?
+## Loomly monthly vs yearly billing
 
 Yearly billing takes a quarter off, and it works out like this. Nine months of Starter at $65 is $585, almost the same as a full year at $588. So if you'll keep Loomly for ten months or more, paying yearly saves you money.
 
 The catch is commitment. Loomly says yearly plans can't be stopped partway, while a monthly plan can end whenever you like. A good middle path is to pay monthly for the first two or three months. You'll spend a little extra, and you'll know whether your team really uses it.
 
-## How much does Loomly cost for a team?
+## Cost of Loomly for a team
 
 These are invented examples at the yearly rate.
 
@@ -88,11 +88,11 @@ Now picture the bookshop hiring a fourth person. Nothing else changes, yet the b
 3. **Time your move.** Upgrades are charged fairly for the days you use, so you can wait until the week you need it. Going back down only takes effect when your current period ends.
 4. **Send your nonprofit papers early.** Charities get 50% off for life once Loomly sees proof, such as a determination letter.
 
-### How much does Loomly cost for nonprofits?
+### Cost of Loomly for nonprofits
 
 Half of the monthly price is $32.50 on Starter and $166 on Beyond. The page doesn't say whether the discount can be combined with yearly billing, so that's a good question for their team. If it can, Starter would come to about $24.50 a month.
 
-## Who is Loomly for?
+## Who Loomly is for
 
 It's a comfortable choice for a team of two or three where someone wants to check each post. You get approvals, unlimited calendars and advanced reports on the cheapest plan. Hootsuite, for comparison, keeps [approvals for its Advanced plan](/blog/hootsuite-pricing) at $399 a person.
 
@@ -100,7 +100,7 @@ Before you buy, check your networks. Loomly's integrations page lists Facebook, 
 
 If your team is bigger than three but your account list is short, a different kind of pricing will serve you better. We compare several in our list of [Loomly alternatives](/blog/best-loomly-alternatives).
 
-## How do Loomly and Claritia compare?
+## Loomly vs Claritia comparison
 
 [Claritia](/) puts a limit on accounts too, but never on people. That makes the comparison swing from one side to the other as the team changes. Here are both at yearly rates.
 
@@ -149,7 +149,7 @@ Yes, 50% for life. You'll need an official document that shows your status.
 
 The pricing page doesn't mention extra seats or accounts for Starter. It never hurts to ask, since one added seat would be much cheaper than moving up.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Count your people first, then your accounts. If you're at three and twelve or below, start Loomly's trial and see how the calendar feels. If you're over, send their team a quick note about extra seats before you pay for Beyond.
 

@@ -34,7 +34,7 @@ Below are ten to copy, each for a different kind of business, followed by a thre
 | Downloaded a guide | 8, the sign maker |
 | Did any of these, and you have ten minutes | 10, the four-line note |
 
-## What are 10 examples of welcome emails?
+## 10 examples of welcome emails
 
 Swap the first name for your tool's name tag, and change the details to true ones. The small, odd facts are what make these sound like people, so put in your own.
 
@@ -259,7 +259,7 @@ Swap the first name for your tool's name tag, and change the details to true one
 
 **What makes it work:** there's no button on purpose. It only suits you if you'll truly read the answers, and if you do, they'll teach you more than any report.
 
-## What is an example of a 3-email welcome series?
+## Example of a 3-email welcome series
 
 One email says hello. Three let someone get to know you before you ask them to buy. This set is for Fernhill, a small tea shop, and it runs over five days.
 
@@ -377,7 +377,7 @@ Yes, include one. Emails that promote your business need a way out and a postal 
 
 Name the useful thing inside. "Your 10% off, and which candle to start with" gives people a reason to open. A plain "Welcome to our newsletter" still works, so don't let the subject line hold you up.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Pick the example closest to your business, copy it into a blank document and change every detail that isn't true for you. You'll have a first draft in about ten minutes.
 

@@ -45,7 +45,7 @@ A good lead capture form is short, asks only what you will use, and ends with a 
 
 Steps 5 and 6 are where most leads are lost. A form that only sends an email to a shared inbox depends on someone reading it in time.
 
-## What are the types of lead capture?
+## Types of lead capture
 
 Most websites use more than one of these. Each fits a different moment in a visit.
 
@@ -56,7 +56,7 @@ Most websites use more than one of these. Each fits a different moment in a visi
 - **Booking pages.** A calendar where the visitor picks a time and leaves their details. Best for leads who already know they want to talk.
 - **Gated content.** A guide, report or template that visitors get in return for their email.
 
-## What are examples of lead capture forms?
+## Examples of lead capture forms
 
 Here are common lead capture forms for a small B2B team, with what each one usually asks.
 
@@ -75,7 +75,7 @@ You can start from a [demo request template](/templates/category/demo-request) a
 
 *The first page of questions in Claritia's SaaS demo request template.*
 
-## What are the best practices for lead capture?
+## Lead capture best practices
 
 ### 1. Keep the lead capture form short
 
@@ -101,7 +101,7 @@ Bots fill in public forms. Use spam protection, a honeypot field and disposable 
 
 Say what you will do with their details, and don't add them to a newsletter they didn't ask for.
 
-## What are common lead capture mistakes?
+## Common lead capture mistakes
 
 ### 1. Asking for too much at first
 
@@ -123,7 +123,7 @@ Leads arrive with no record of where they came from.
 
 A popup in the first second, before anyone has read a line, feels like a wall.
 
-## Which tools can you use for lead capture?
+## Tools for lead capture
 
 ### 1. Claritia
 
@@ -187,7 +187,7 @@ A lead capture page is a landing page built around one offer and one form. It ha
 
 As fast as you can. A lead that just filled in your form is thinking about the problem right now. An automatic email that goes out the moment the form comes in is the quickest follow-up there is. Read more in our guide to [inbound lead generation](/blog/inbound-lead-generation).
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Keep the form short and give the next step right away. Build a form that saves every answer with its source and starts a follow-up email the moment a lead submits.
 

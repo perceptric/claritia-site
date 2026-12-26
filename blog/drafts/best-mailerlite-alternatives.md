@@ -20,7 +20,7 @@ MailerLite is one of the best tools a small list can have, so we won't pretend y
 - If you've only run out of logins, MailerLite's own Power plan fixes that for $20 more at 5,000 subscribers.
 - For texts or a sales pipeline, look at ActiveCampaign. For store data, look at Klaviyo.
 
-## What are the limits of MailerLite?
+## Limits of MailerLite
 
 Start here, because two of these five problems can be solved without leaving.
 
@@ -151,7 +151,7 @@ Perhaps your newsletter has picked up fans of its own, and sponsors have begun t
 
 We left Brevo out because the comparison deserves its own page. It can be much cheaper for a large list that you rarely email, as [Brevo vs MailerLite](/blog/brevo-vs-mailerlite) explains.
 
-## When should you stay with MailerLite?
+## When to stay with MailerLite
 
 - Your list is under 8,000, and a newsletter with a few automations is the whole job.
 - You use its websites, or you sell downloads through it.
@@ -197,7 +197,7 @@ Claritia and EmailOctopus Pro have no limit on users, and Zoho Campaigns Standar
 
 ActiveCampaign, Klaviyo and Zoho Campaigns all offer them, with message costs on top. Claritia can send them through a Twilio account you already have.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Guess how many subscribers you'll have a year from now, and look up that number in the price tables above. It's a better guide than today's bill, because moving twice is no fun at all.
 

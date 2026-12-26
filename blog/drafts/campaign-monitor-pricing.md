@@ -43,7 +43,7 @@ For the yearly price, take off a tenth. Essentials with 5,000 contacts would com
 
 [![Campaign Monitor's homepage](/assets/blog/tools/campaign-monitor.webp)](https://www.campaignmonitor.com/)
 
-## How many emails can you send with Campaign Monitor Lite?
+## Campaign Monitor Lite email limit
 
 Let's use a small museum with 2,500 contacts. Lite gives it 12,500 emails a month. It sends a newsletter every Thursday, and it greets new members with two automatic emails.
 
@@ -85,13 +85,13 @@ At 25,000 contacts the extra is $188 a month, or more than $2,200 a year. Before
 
 **Premier** is closer to Essentials than you might guess in the middle sizes. At 5,000 contacts it's $86 more, and it brings phone support, send-time optimization, ready-made engagement groups and a website builder that costs $10 a month elsewhere. At 500 contacts it's $171, which is hard to justify for a small list.
 
-## How much does Campaign Monitor cost for agencies?
+## Cost of Campaign Monitor for agencies
 
 Campaign Monitor has a set of tools made for agencies, such as client billing, your own branding, and templates you can share between accounts. The public price list doesn't have agency rates, though.
 
 What the page does say is useful. Agencies can choose a contract or pay as they go, the 10% yearly discount doesn't apply to them, and some of the AI tools may not be available. If you manage clients, ask for a quote and mention how many accounts you'll have and how many emails each one sends. There's more on this in our guide to [white label email tools](/blog/white-label-email-marketing).
 
-## Does the Campaign Monitor Salesforce integration cost extra?
+## Cost of the Campaign Monitor Salesforce integration
 
 Campaign Monitor names Salesforce among its 250 or more integrations. The pricing page doesn't show a separate fee for it, so before you sign up, ask whether the connection you need is included in your plan and who maintains it. Salesforce may also have its own requirements on your side.
 
@@ -119,7 +119,7 @@ It's 15% off, and you arrange it with the sales team. A museum on Essentials wit
 
 The step from 15,000 to 25,000 contacts is $86 on Lite and $161 on Essentials, so a tidy list pays off most there.
 
-## Is Claritia cheaper than Campaign Monitor?
+## Claritia vs Campaign Monitor pricing
 
 [Claritia](/platform/campaigns) also has a limit on emails. The difference is that you choose it and can add to it cheaply, while the number of contacts stays open. Growth includes 10,000 emails for $49 a month, and 10,000 more is $10.
 
@@ -167,7 +167,7 @@ You can move between the monthly plans whenever you like. Yearly plans are contr
 
 At 5,000 contacts, Campaign Monitor Lite and Mailchimp Essentials are both $75. Mailchimp allows ten emails per contact at that price, and Campaign Monitor allows five. [Mailchimp vs Campaign Monitor](/blog/mailchimp-vs-campaign-monitor) goes further into the details.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Open a calendar and count the emails you'd like to send in your busiest month, welcome messages included. Divide by your contacts. If the answer is four or less, Lite is probably enough, and anything above that points to Essentials.
 

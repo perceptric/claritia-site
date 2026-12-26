@@ -20,7 +20,7 @@ That second group is smaller than you'd expect. Many tools sold as marketing cal
 - With a planning calendar, budget for an email tool and a social scheduler as well.
 - A good way to choose is to imagine your launch slipping by three days, then count what you'd have to change.
 
-## What are the types of marketing calendar software?
+## Types of marketing calendar software
 
 Let's take a real-feeling week. The Locked Pantry is a made-up escape room with five staff and 1,800 people on its email list. A new room opens on Friday, April 16. Here's what the calendar holds, and what each kind of tool does when the hour arrives.
 
@@ -36,7 +36,7 @@ Five of the six items have to leave the building somehow. On a planning calendar
 
 Thursday is the interesting row. Training hosts has nothing to do with publishing, and planning calendars handle that kind of work beautifully. If most of your calendar looks like Thursday, you don't need the other kind.
 
-### How do you change dates in marketing calendar software?
+### How to change dates in marketing calendar software
 
 The inspector can't come until Friday afternoon, so everything from Wednesday onward moves by three days. This is where the two kinds feel most different.
 
@@ -45,7 +45,7 @@ The inspector can't come until Friday afternoon, so everything from Wednesday on
 
 Try this on any tool in a trial. It takes five minutes, and it tells you more than the feature list will.
 
-## How do the best marketing calendar software tools compare?
+## The best marketing calendar software tools compared
 
 Prices are for five people, billed yearly, so they compare fairly. All of it comes from the companies' own plan pages as they stood on December 22, 2026. "Not mentioned" means the page says nothing about it, so ask before you rule a tool out.
 
@@ -61,7 +61,7 @@ Prices are for five people, billed yearly, so they compare fairly. All of it com
 
 We make Claritia and list it first. The order after that follows the split above, with the publishing kind before the planning kind.
 
-## Which marketing calendar software can send emails or publish posts?
+## Marketing calendar software that sends emails or publishes posts
 
 ### 1. Claritia
 
@@ -89,7 +89,7 @@ Seats matter too. Starter is for one person, and Professional stops at three. Th
 
 **Price:** $29 for Starter and $49 for Professional, billed yearly, or $39 and $59 month by month. There's a free plan with one social profile and 15 posts at a time.
 
-## Which marketing calendar software is best for planning work?
+## Best marketing calendar software for planning work
 
 ### 3. ClickUp
 
@@ -141,7 +141,7 @@ It's also the most expensive for five people. Before you pay, look at the free p
 
 **Price:** $24 a person each month on Team, or $20 billed yearly.
 
-## Which other tools do you need with a marketing planning calendar?
+## Other tools you may need
 
 A planning calendar needs company. For The Locked Pantry, with 1,800 subscribers and three social accounts, a fair pairing at yearly rates would be:
 
@@ -183,7 +183,7 @@ For dates alone, yes, and it's a sensible start. It gets awkward once you need d
 
 Try the next four weeks in detail and the next three months in outline. Planning a full year of posts sounds organized, though you'll probably rewrite most of them.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Write next week on a sheet of paper, one line for each thing a customer will see. Then put a small mark beside each one a person has to log in somewhere to send. If there are two marks, a planning calendar will serve you well. If there are ten, try the other kind.
 

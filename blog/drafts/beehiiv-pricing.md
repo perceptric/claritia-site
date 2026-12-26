@@ -41,7 +41,7 @@ We read these prices on beehiiv's site on December 22, 2026. They're in US dolla
 
 [![beehiiv's homepage, a platform for newsletters](/assets/blog/tools/beehiiv.webp)](https://www.beehiiv.com/)
 
-## How much does beehiiv cost after 2,500 subscribers?
+## Cost of beehiiv after 2,500 subscribers
 
 You go from $0 to a paid plan. The next size we read is 5,000 subscribers, at $109 a month on Lite. There may be a smaller size in between on beehiiv's slider, so check it, but it's wise to set aside about $100 a month from that point.
 
@@ -53,7 +53,7 @@ That can feel sudden after a free start. A few things make it gentler:
 
 beehiiv's page has a question about how it counts subscribers, but we couldn't read its answer. It's a good one to ask support, especially if lots of people have unsubscribed over the years.
 
-## How many paid subscribers do you need to cover the cost of beehiiv?
+## Paid subscribers you need to cover the cost
 
 Because beehiiv keeps 0% of what readers pay you, this sum is easy to do. Card processing fees still apply, so treat these as the minimum.
 
@@ -69,7 +69,7 @@ The share shrinks as you grow, which is the good news in this table. Imagine you
 
 Ads can help too. beehiiv's plan cards show an average of $39 a month from ads, so it's better to see that as a contribution to the bill than the whole of it.
 
-## What do the beehiiv Free, Lite and Pro plans include?
+## What the beehiiv Free, Lite and Pro plans include
 
 | | Free | Lite | Pro |
 |---|---|---|---|
@@ -163,7 +163,7 @@ There is one, and it doesn't ask for a card. The pricing page didn't show us how
 
 Under 2,500 subscribers, beehiiv's free plan beats any paid one. At 10,000, Lite is $139 and Mailchimp Standard is $135, so they're nearly even and the choice comes down to what you're making. We compare them fully in [beehiiv vs Mailchimp](/blog/beehiiv-vs-mailchimp).
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Write down how many issues you'll send in a normal month and how many readers you expect by the end of the year. If you're under 2,500, open a free account and start writing this week. Nothing about pricing needs to hold you back.
 

@@ -55,7 +55,7 @@ We read these on December 22, 2026. They're month-to-month prices unless the row
 
 We picked these from public plan pages, looking for tools a team of one to five could run. We didn't test them side by side. Claritia is our own, and its limits are listed with the rest.
 
-## What are the 8 best GetResponse alternatives?
+## The 8 best GetResponse alternatives
 
 ### 1. Claritia
 
@@ -125,7 +125,7 @@ GetResponse charges for everyone on your list, even in a month when you don't wr
 
 **The trade:** you give up unlimited sending and most of the landing pages, since Standard includes one. Prices for bigger amounts only show inside its calculator, so work out your monthly emails first. Our [Brevo and Mailchimp comparison](/blog/brevo-vs-mailchimp) explains how that sum works.
 
-## What is an example of a follow-up email automation?
+## Example of a follow-up email automation
 
 If you're not sure what yours should say, here's one that suits almost any business offering a first visit or trial. The example is a piano school. It starts the day after a trial lesson, and it stops as soon as the person signs up.
 
@@ -155,7 +155,7 @@ If you're not sure what yours should say, here's one that suits almost any busin
 
 The third email does the most good. It lets people say "later," and that gives you a list of warm names for next season.
 
-## When should you stay with GetResponse?
+## When to stay with GetResponse
 
 - **One automation is enough.** Starter's unlimited emails for $29 at 2,500 contacts is good value for a newsletter with a welcome series.
 - **You run live webinars or sell courses.** On Creator the page, the class and the follow-up share one login.
@@ -186,7 +186,7 @@ Omnisend says it moves automations along with your lists and templates at no cha
 
 You've already paid for the year, so there's no rush. Use the months you have left to set up the new tool at an easy pace, and ask GetResponse's support team about your renewal date.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Write one sentence that begins "When someone…" and finish it with the automation you wish you had. Take that sentence into a free trial and see how far you get in an hour.
 

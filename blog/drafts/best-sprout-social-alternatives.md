@@ -37,7 +37,7 @@ Open Sprout and look at what your team did in the last 30 days. Then find the cl
 
 If two lines feel equally true, choose the one that would hurt most to lose. That's usually the inbox.
 
-## How much do Sprout Social alternatives cost for three users?
+## Cost of Sprout Social alternatives for three users
 
 Picture a small museum. Three people share eight accounts: two each on Instagram and Facebook, plus LinkedIn, X, TikTok and YouTube. Eight is more than Sprout's Standard plan allows, so they'd need Professional.
 
@@ -58,7 +58,7 @@ note: X costs extra with Agorapulse (price on request), Vista Social ($29 a mont
 
 Over a full year, that's $10,764 for [Sprout Social](https://sproutsocial.com/pricing/) and $1,910 for Vista Social. The gap is real, but so is the difference in depth. Sprout is built for bigger teams, and the notes below say what you'd give up each time.
 
-## What should you look for in a Sprout Social alternative?
+## What to look for in a Sprout Social alternative
 
 We looked for tools where a team of two to six could keep most of what they do in Sprout without paying for each seat, or while paying much less for one. We read the plan pages closely and haven't run hands-on tests. Claritia is our own product. It's listed first, and the opening line of its section says who should scroll past it.
 
@@ -167,7 +167,7 @@ Staying on the bigger plans makes sense when:
 - you manage a very large number of profiles and need them in one report
 - listening shapes real decisions, such as what to stock or how to respond to a complaint
 
-## What should you do before you cancel Sprout Social?
+## What to do before you cancel Sprout Social
 
 A little preparation makes this much calmer. Reports are the piece people miss most, because they often stay behind when an account closes.
 
@@ -200,7 +200,7 @@ Yes, though it also charges per person. Its Standard plan is $99 a user each mon
 
 No. They belong to your accounts on each network. What you can lose is the history stored inside Sprout, such as tags, notes and older reports, so save those first.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Ask each person on your team one question: "What would you miss if Sprout were gone on Monday?" Their answers will point to one or two rows in the first table, and that's your shortlist.
 

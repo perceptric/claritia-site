@@ -43,7 +43,7 @@ The cost-per-profile row tells you something useful. Moving up a plan barely cha
 
 [![Vista Social's homepage](/assets/blog/tools/vista-social.webp)](https://vistasocial.com/)
 
-## How much does it cost to add X to Vista Social?
+## What it costs to add X to Vista Social
 
 Most networks are part of the plan, and X is sold separately. It adds $29 a month for each X profile you connect, and we saw the same figure beside every plan. Nothing else on the page changes your total as quickly.
 
@@ -59,7 +59,7 @@ note: Plans at the yearly rate, plus $29 a month for each X profile. Read on Dec
 
 In the last example, more than half of the money goes to six X profiles. That's $2,088 over a year. If X brings your clients real conversations, it may be worth every dollar. If it's there out of habit, this is the first place to look for savings.
 
-## What are the profile and user limits on Vista Social?
+## Profile and user limits on Vista Social
 
 Most small teams have plenty of room for profiles and hardly any for people. Here's a quick way to find your plan.
 
@@ -74,7 +74,7 @@ Most small teams have plenty of room for profiles and hardly any for people. Her
 
 Vista Social says you can add profiles and people as you grow, but its pricing page doesn't show what they cost. That's worth an email. One extra seat on Professional might be a lot cheaper than doubling your bill to reach Advanced.
 
-## What are examples of Vista Social costs for different teams?
+## Examples of Vista Social costs for different teams
 
 The businesses are imaginary, and the prices use the yearly rate.
 
@@ -123,7 +123,7 @@ Vista Social gives small businesses things that other tools hold back. On Profes
 
 So it suits a restaurant, a clinic or any local business whose reviews matter as much as its posts. It's a harder choice if you only schedule. You might be happier with [Metricool's price per brand](/blog/metricool-pricing) or with [Loomly, where approvals come on the first plan](/blog/loomly-pricing).
 
-## How much does Claritia cost compared with Vista Social?
+## Claritia vs Vista Social pricing
 
 [Claritia](/) treats X as one of its four standard networks, so there's nothing to add for it. People are unlimited. All prices below are yearly rates, and Vista Social includes the X profiles from the examples.
 
@@ -169,7 +169,7 @@ For most small teams, yes. Two people with ten accounts would pay $80 a month he
 
 Yes, on every plan. Listening and an inbox are there from Professional too.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Count your X profiles before anything else and multiply by $29. Add that to the plan that fits your people, and you'll have your true price. Then decide which of those X profiles you'd really miss.
 

@@ -20,7 +20,7 @@ That's the real choice here. Writing is the first of four steps in getting an em
 - The prompt matters more than the tool. Give it facts, a reader and one thing to do.
 - None of them knows if what it wrote is true. A person has to check that part.
 
-## How do the best AI email writers compare?
+## The best AI email writers compared
 
 We read each company's website on December 22, 2026 and looked for every step by name. "Not mentioned" means exactly that, so it's worth asking if a step matters to you. ChatGPT's pricing page wouldn't open for us, so its row has gaps.
 
@@ -59,7 +59,7 @@ A short request such as "write an email about our late opening" gets you a short
 
 The line about why they've put it off is what gives the email something to say. Try to include one like it every time. It's the thing you know from talking to customers, and no AI can guess it.
 
-### What does a good AI-written email look like?
+### What a good AI-written email looks like
 
 This is our own sample, written to show what you're aiming for. It isn't the output of any tool on this page.
 
@@ -90,7 +90,7 @@ Hold your own draft next to it and look for four things. Does the subject tell p
 
 When you're happy with the words, run through our [12 checks for AI emails](/blog/ai-email-marketing) before anything goes out. It covers names, dates, links and the rest.
 
-## Which AI email writers can also send emails?
+## AI email writers that can send emails
 
 ### 1. Claritia
 
@@ -120,7 +120,7 @@ The finished email can go out from your own domain, or you can export it to Klav
 
 **A cheaper choice makes sense if** you don't send enough to use it, or you need social posts too. The page doesn't mention those.
 
-## Which AI chatbots can write emails?
+## AI chatbots that can write emails
 
 ### 3. ChatGPT
 
@@ -146,7 +146,7 @@ If your work happens in Gmail, [Gemini](https://gemini.google/subscriptions/) is
 
 **You'll still need:** an email marketing tool for anything that goes to a list. Gmail is at its best when you're writing to one person.
 
-## Which AI email writers are made for marketing teams?
+## AI email writers for marketing teams
 
 ### 6. Jasper
 
@@ -168,7 +168,7 @@ With five seats for $29 a month, [Copy.ai](https://www.copy.ai/) is the best dea
 
 **You'll still need:** design, approval and sending. Its automated workflows run on credits, and the page doesn't say if the $29 plan includes any.
 
-## Which AI tool can check emails you've already written?
+## AI tools that check emails you've written
 
 ### 8. Grammarly
 
@@ -182,7 +182,7 @@ Some people don't want AI to write for them. They want to write it themselves an
 
 One more name to know is [Anyword](https://www.anyword.com/pricing). It scores your copy with a guess at how well it'll do, starting at $49 a month for one person and 50 guesses. A small team will usually learn more from testing two real subject lines.
 
-## How much do AI email writers cost for a team of three?
+## Cost of AI email writers for a team of three
 
 Here's the monthly cost for a marketing team of three, billed by the month. The last column is the part that's easy to forget.
 
@@ -221,7 +221,7 @@ Often they can, when it's vague and very cheerful. Add one detail that only you 
 
 You don't need to for writing. Describe the group in words, such as "people who haven't visited in two years." Names and addresses can stay in your email tool, and you should read any AI tool's privacy terms before sharing more.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Take the next email on your list and write the line that explains why your reader hasn't acted yet. Put it in the prompt above, along with your facts, and see what comes back.
 

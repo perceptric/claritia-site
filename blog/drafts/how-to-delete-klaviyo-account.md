@@ -37,7 +37,7 @@ A sensible path for most shops is to cancel first and close later. Canceling sto
 
 One surprise is worth knowing if you cancel and then reopen as a free account. Flows that were live before go back to live by themselves. Check them before you reactivate, or an old welcome series could start greeting people again.
 
-## What should you save before you delete a Klaviyo account?
+## What to save before you delete a Klaviyo account
 
 Say you run a candle shop on Shopify with 3,200 profiles, five flows and three years of campaigns. This is what you'd want on your own computer before closing.
 
@@ -85,7 +85,7 @@ Here's a sheet you can copy into a document and fill in once per flow:
 
 Take a screenshot of the flow map as well. With five flows this is slow and a bit dull, and you'll be thankful for it on the day you rebuild them.
 
-## What happens to your store when you delete Klaviyo?
+## What happens to your store when you delete Klaviyo
 
 Closing the account shuts off Klaviyo's integrations, so the store and Klaviyo stop talking. Your orders and customers were created in your store, and Klaviyo was reading a copy, so they stay where they are.
 
@@ -114,7 +114,7 @@ If you've already scheduled a cancellation, look for **Manage cancelation** on t
 
 When you cancel instead of closing, you can choose the end of the billing cycle or right away. Going right away brings no refund for the days left, so the end of the cycle is usually the better deal.
 
-## Is Claritia cheaper than Klaviyo?
+## Claritia vs Klaviyo pricing
 
 Check two numbers first. Klaviyo charges for active profiles, meaning anyone you can email. A cleanup alone can drop you a tier, and our [guide to Klaviyo's prices](/blog/klaviyo-pricing) shows how.
 
@@ -172,7 +172,7 @@ Only if they have the Owner role. An Admin can cancel plans or move the account 
 
 One full month in the new tool is a good rule. Whatever you forgot to save tends to show up in those weeks, while you can still go back for it.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Start with the flow sheet, since it's the one thing on the checklist no export will do for you. Fill it in for your most important flow today, and the others will go faster.
 

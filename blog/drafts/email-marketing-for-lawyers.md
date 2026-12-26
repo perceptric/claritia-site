@@ -22,7 +22,7 @@ Before you send any of it, read your own bar's rules on advertising and confiden
 
 This page is about marketing, and it isn't legal advice. Someone at your firm who knows the rules should read every template here before you use it.
 
-## What should you ask your bar about law firm email marketing?
+## What to ask your bar about law firm email marketing
 
 You'll find the rules on your state bar's website, or your law society's if you're outside the US. Many have an ethics helpline as well. These are the points that tend to come up with email, so write down the answers and keep them beside your templates.
 
@@ -37,7 +37,7 @@ You'll find the rules on your state bar's website, or your law society's if you'
 
 There's also a general law for marketing email in the US. The [FTC's guide to CAN-SPAM](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) says to use a true sender name and subject, include your postal address and give people a working way to unsubscribe. Requests to leave have to be honored within 10 business days.
 
-## What should a law firm inquiry form ask?
+## What to ask on a law firm inquiry form
 
 It's natural to want the whole story up front. On a web form, though, a big empty box invites people to type things that neither of you wants sitting in a marketing tool. Here's how our made-up firm, Harlan & Voss, does it.
 
@@ -53,7 +53,7 @@ It's natural to want the whole story up front. On a web form, though, a big empt
 
 Put a line above the button that says the form is for getting in touch, and that they shouldn't include private details. Your bar may have views on the wording, so check that too. We have a [short contact form for law firms](/templates/legal-short-contact) that you can trim to fit.
 
-## How should a law firm reply to a new inquiry by email?
+## How to reply to a new inquiry by email
 
 People who write to a lawyer are often having one of the worst weeks of their year. A reply within a minute tells them a person will be along soon. This one goes out by itself.
 
@@ -76,7 +76,7 @@ The email never mentions what he asked about, even though the form told them. Me
 
 In family law, go one step further. Even the firm's name can say too much, so ask on the form whether email is safe at all, and call instead when it isn't.
 
-## How should a law firm follow up by email after a missed call?
+## How to follow up after a missed call
 
 Send one short note the same day, and one more three days later. After that, leave it with them.
 
@@ -140,7 +140,7 @@ Someone who came to you for a will six years ago has probably forgotten that wil
 
 It teaches one idea and talks to everyone in the same way. Nobody on the list could tell what anyone else hired you for, and that's the standard to aim at.
 
-## What should a law firm email to referral partners?
+## Emails for referral partners
 
 Accountants, financial planners and other lawyers don't need a newsletter. They need to know what you're taking on right now. Twice a year is enough.
 
@@ -160,7 +160,7 @@ Accountants, financial planners and other lawyers don't need a newsletter. They 
 
 Check your rules on referrals before you offer or accept anything in return for one.
 
-## What should a law firm keep out of marketing emails?
+## What to keep out of law firm emails
 
 | Fine in marketing email | Keep it out |
 |---|---|
@@ -174,7 +174,7 @@ Three smaller habits help here as well:
 - **Keep client facts out of AI prompts.** That goes for Claritia and for every other tool. Ask for "a letter about when to update a will," and don't paste in the story that made you think of it.
 - **Pick groups by what they asked to receive.** Let people tick the topics they'd like, so you aren't sorting them by their legal troubles.
 
-## When should a law firm send marketing emails?
+## When to send law firm emails
 
 People think about lawyers at certain moments. These are the ones we'd plan around, and your own calendar from last year is a better guide than our table.
 
@@ -188,7 +188,7 @@ People think about lawyers at certain moments. These are the ones we'd plan arou
 
 Laws change, so have a lawyer check each letter in the week it goes out. A tax figure that was right in January can be wrong by June.
 
-## How does Claritia help with email marketing for law firms?
+## How Claritia helps with email marketing for law firms
 
 [Claritia](/solutions/legal) can build the short form, send the first reply and draft your quarterly letter, along with a LinkedIn post on the same topic. Growth, at $49 a month, covers that. Many firms will want Pro at $149, because it adds two things: the area of law someone chooses can send their message to the right partner, and the first reply can come from your firm's own domain.
 
@@ -228,7 +228,7 @@ Send an automatic reply within a minute, then have a person call within one work
 
 It can write a first draft. A lawyer has to check every statement of law, date and figure, because AI can be wrong while sounding certain. Our guide to [AI agents for small businesses](/blog/ai-agents-for-small-business) covers which jobs suit it.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Send a message through your own website tonight, as if you needed help. See how long the answer takes, and what it gives away on your phone's lock screen. That will show you which of these emails to write first.
 

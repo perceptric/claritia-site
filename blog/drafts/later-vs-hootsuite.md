@@ -48,13 +48,13 @@ note: Billed yearly. Later is Starter, Growth, Growth plus one person, and Scale
 
 For the two friends, the difference is $160.50 a month, or $1,926 over a year. That would pay for a good photo day, which may do more for a swimwear label than any software.
 
-### When is Hootsuite cheaper than Later?
+### When Hootsuite is cheaper than Later
 
 It does happen. Later allows one Instagram account in each set, so a person who runs one Instagram page for each of 20 shops needs 20 sets. On Growth that's $37.50 plus 18 extra sets at $11.25, which comes to $240 a month. Hootsuite's Professional plan covers unlimited accounts for one person at $199.
 
 By our sums the lines cross at 17 single accounts. Below that, Later still costs less.
 
-## Which is better for visual planning, Later or Hootsuite?
+## Visual planning
 
 **Later.** You can drag posts around and see your feed as a visitor would. There's a media folder that connects to Canva and Dropbox, and from Growth you can collect photos your customers have shared. A link in bio page comes with every plan, which gives shoppers somewhere to go from your profile.
 
@@ -78,7 +78,7 @@ The bottom row builds curiosity, the middle row is launch week, and the top row 
 
 You could build this in either tool. In Later you'd see the whole grid before anything goes live.
 
-## Which has a better social inbox, Later or Hootsuite?
+## Social inbox
 
 **Hootsuite, once there's more than one of you replying.** Its inbox starts on Standard at $99 a person and takes both comments and private messages. On Professional, simple questions can get an automatic answer. Advanced sends each message to the right teammate, which costs $399 a person.
 
@@ -88,13 +88,13 @@ Later has a social inbox from Growth up, for comments and messages. Its site say
 
 For the two friends with a dozen questions a day, Later's inbox should be plenty. With 60 a day and three people replying, Hootsuite's extra structure starts to matter.
 
-## How much do post approvals cost in Later and Hootsuite?
+## Cost of post approvals in Later and Hootsuite
 
 An approval is a pause: the post waits until somebody you trust has looked at it. Later includes them on Growth, and the person checking doesn't even need a login. Two people pay $37.50.
 
 On Hootsuite, approvals come with Advanced. For those same two people that's $798 a month. If sign-off is the main thing you're missing, this may settle the whole question.
 
-## Which social networks do Later and Hootsuite support?
+## Supported social networks
 
 - **Later posts to eight:** Instagram, Facebook, TikTok, Pinterest, LinkedIn, YouTube, Threads and Snapchat. For YouTube, its scheduler page mentions Shorts.
 - **Hootsuite's publishing page has scheduling questions on six:** X, Bluesky, Threads, TikTok, Facebook and Instagram. LinkedIn and YouTube get a brief mention there, so confirm them in the trial.
@@ -114,7 +114,7 @@ For fashion, food or home brands, Pinterest often tips it toward Later. For news
 
 Both have a 14-day trial. Later's site says you don't need a card. Hootsuite begins charging when the trial ends, so set a reminder if you start there.
 
-## Is Claritia an alternative to Later and Hootsuite?
+## Claritia as an alternative to Later and Hootsuite
 
 A feed gets people interested. Then a new swimwear print needs an email to past buyers, and perhaps a form for early access. That's the part [Claritia](/) was built to help with.
 
@@ -152,7 +152,7 @@ Usually Later. Six clients and four people fit on Scale for $82.50 a month, bill
 
 Neither pricing page shows one. If you'd like something free for now, Buffer is on our list of [alternatives to Later](/blog/best-later-alternatives) and lets you connect three accounts.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 This week, notice which task you put off. If it's choosing and arranging photos, start Later's trial and try the nine-post plan in it. If it's the unanswered messages, start with Hootsuite. For the finer details, we have separate guides to [Later's plans](/blog/later-pricing) and [Hootsuite's](/blog/hootsuite-pricing).
 

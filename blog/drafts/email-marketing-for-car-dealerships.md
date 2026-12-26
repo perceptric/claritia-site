@@ -37,7 +37,7 @@ If your CRM already answers web leads in seconds, and the emails sound like your
 
 For the rest, someone exports a small list once a month with a name, an email, the car and one date. Leave out loan details and anything else you wouldn't want to see in a mailing list, since an email tool has no use for them.
 
-## What emails should a car dealership send before a sale?
+## Emails to send before a sale
 
 ### 1. Test drive reply email
 
@@ -91,7 +91,7 @@ This one works because it's a question many owners already have. Link to a [trad
 
 Subject lines to try: "Is your 2023 hatchback worth more than you'd guess?" or "Six photos, and we'll give you a price range."
 
-## What emails should a car dealership send after a sale?
+## Emails to send after a sale
 
 ### 4. New owner email
 
@@ -131,7 +131,7 @@ Keep that last paragraph in yours. Cars change hands and email addresses stay be
 
 Write it in September and keep it waiting. "Will your battery start on Thursday?" is worth opening on a Tuesday when it's about to freeze, and worth very little in July. Offer a free battery check, say how long it takes, and send it to everyone who lives close enough to drive in.
 
-## What emails should a car dealership send before the next purchase?
+## Emails to send before the next purchase
 
 ### 7. Lease ending email
 
@@ -183,7 +183,7 @@ Put a small form on your sold-out pages: what are you looking for, and what's yo
 
 A person has to press the button here, because an email tool can't watch your lot.
 
-## When should a car dealership send each email?
+## When to send each email
 
 | When | They get | What sets it off |
 |---|---|---|
@@ -195,7 +195,7 @@ A person has to press the button here, because an email tool can't watch your lo
 | Six months before a lease ends | The four options (7) | This month's lease list |
 | Year four, if they own it | A price for their car (3) | A send in spring or fall |
 
-## How many emails does a car dealership send in a month?
+## How many emails a car dealership sends in a month
 
 Here's a month at Tamarack Auto. The trade-in, frost and new arrival emails take turns as the monthly email, so nobody gets all three at once.
 
@@ -210,7 +210,7 @@ Here's a month at Tamarack Auto. The trade-in, frost and new arrival emails take
 
 [Claritia's Growth plan](/pricing) covers that. It's $49 a month for up to 10,000 emails, and there's no limit on contacts or teammates. For the three lease emails, we've counted 25 leases ending each month, so in a steady month 75 of those emails go out.
 
-## How does Claritia help with email marketing for car dealerships?
+## How Claritia helps with email marketing for car dealerships
 
 Claritia looks after the form, the emails and the [follow-up](/solutions/lead-follow-up). You could type: "When someone fills in the test-drive form, reply right away, tell Lena in Slack and check in after two days." It drafts the steps and the words, and an owner approves them before the first one goes.
 
@@ -227,7 +227,7 @@ There are gaps you should know about:
 
 One plan detail matters for campaign 1. Your own wording comes with Growth, while form follow-ups sent from your own domain start on Pro at $149 a month. The emails you send to a whole list go from your domain on every plan.
 
-## What are common car dealership email marketing mistakes?
+## Common car dealership email marketing mistakes
 
 ### 1. Selling to someone who already bought
 
@@ -267,7 +267,7 @@ It depends on where they live and what they agreed to, so check your local rules
 
 Skip the lease emails and lean on number 8. Used stock changes every week, so a list of people waiting for a certain kind of car is one of the best things you can build. If you're new to all this, [the small business guide](/blog/email-marketing-for-small-business) covers setting up your list and your sending address.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Tonight, around nine, open your own website on your phone and ask for a test drive like any customer would. See how long it takes to hear back and what the email says. You'll know right away whether campaign 1 is where to begin.
 

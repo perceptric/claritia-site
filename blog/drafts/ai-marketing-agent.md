@@ -20,7 +20,7 @@ It's easier to see than to describe. So we'll give the same request to three kin
 - For full campaigns, try [Claritia](/platform/ai). For email design, try Brew. For an online store, try Omnisend.
 - If the same thing should happen every time, a plain automation is the better choice.
 
-## How is an AI marketing agent different from a chat tool or automation?
+## AI marketing agents vs chat tools and automation
 
 Meet Rind & Rye, a cheese shop we've invented. It has 1,350 people on its email list, 140 of whom have been to a class before. The owner types this into three different tools:
 
@@ -34,7 +34,7 @@ Meet Rind & Rye, a cheese shop we've invented. It has 1,350 people on its email 
 
 You'll probably want all three. The agent plans the campaign, the automation looks after each booking, and the chat tool helps when you're stuck on a sentence.
 
-## What should a campaign plan from an AI marketing agent include?
+## What a campaign plan should include
 
 We wrote this one by hand to show the level of detail to expect. Your agent will phrase things differently, but if any of these columns is missing, ask for it.
 
@@ -69,7 +69,7 @@ That took her four minutes. It's the kind of editing you'll be doing, and it's a
 
 A full class brings in 24 × $38, or $912. The five emails come to about 1,700 sends if 300 people click without booking: 140, 1,210, 300, 24 and 24. That fits easily in Claritia's $49 plan, which includes 10,000 a month. Two seats cover the software. No tool can promise the other 22, but it's a sensible bet to place.
 
-## What are the 7 best AI marketing agents?
+## The 7 best AI marketing agents
 
 We've picked agents that do noticeably different work. On December 22, 2026, we read what each company says about its agent and what it charges. We haven't tried them hands on, and the first one is ours.
 
@@ -137,7 +137,7 @@ Postiz is a social scheduler that other AI can drive. Connect it to a chat assis
 
 It's open source, which some teams love. You'd be putting the parts together yourself, so expect an afternoon of setup.
 
-### Do Klaviyo and HubSpot have AI marketing agents?
+### AI marketing agents in Klaviyo and HubSpot
 
 Klaviyo and HubSpot have added agents of their own. If you're paying for one, try its agent before you buy another tool. Our guides to [Klaviyo's prices](/blog/klaviyo-pricing) and [HubSpot alternatives](/blog/best-hubspot-alternatives) can help you decide whether to stay.
 
@@ -153,7 +153,7 @@ Give two agents the same real request on the same day. Then mark each plan out o
 
 Three or more is a good start. If an agent scores five on the plan and the writing feels flat, stay with it, because tone is quicker to fix than thinking.
 
-## When should you use marketing automation instead of an AI agent?
+## When to use marketing automation instead of an AI agent
 
 People sometimes ask for an AI agent for marketing automation when they need the second half of that phrase. A booking confirmation, a birthday note or a receipt should be identical every time. Set it up once as an automation, test it, and leave it be.
 
@@ -185,7 +185,7 @@ They solve different problems. An agent needs your time and direction, while an 
 
 Our plain-language guide to [agentic marketing](/blog/agentic-marketing) covers the idea and a first project, including what to keep in your own hands.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Borrow the cheese shop's request. Swap in your event, date, price and the people who should hear first, then see what comes back.
 

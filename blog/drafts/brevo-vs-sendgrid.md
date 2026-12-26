@@ -23,7 +23,7 @@ That doesn't make Brevo the winner for everyone. At large volumes the order flip
 
 We read both price lists on December 22, 2026: Brevo's, SendGrid's [Email API](https://www.twilio.com/en-us/products/email-api/pricing) and its [Marketing Campaigns](https://www.twilio.com/en-us/products/marketing-campaigns/pricing). All figures are for paying monthly.
 
-## How do Brevo and SendGrid compare?
+## Brevo vs SendGrid comparison
 
 If you hope to run everything from one place, these six questions show how close each gets.
 
@@ -56,7 +56,7 @@ For the wine bar, Brevo wins easily, with one thing to confirm. Its smallest pla
 
 Brevo's jump deserves a second look. Its sizes run up to 100,000 emails and then say "More," and Professional starts at 150,000. If you're between those two, ask whether Standard can stretch before you accept the bigger plan.
 
-## Which is better for transactional emails, Brevo or SendGrid?
+## Transactional emails
 
 **SendGrid is stronger here.** It has code libraries, clear reports on bounces and blocks, and separate sub-accounts on Pro for businesses that send on behalf of others.
 
@@ -66,7 +66,7 @@ One weak point is looking things up. You can search three days of activity on Es
 
 Brevo handles app email well enough for most small shops. Its pricing page doesn't say how long records are kept, so ask if that matters to you. It's also worth asking what happens when a big newsletter uses up the month's emails, since your receipts draw on the same number.
 
-## Which is better for email marketing, Brevo or SendGrid?
+## Email marketing
 
 **Brevo is stronger here.** Starter has templates, AI help with writing and unlimited segments, which are groups such as "came to a tasting this year." Standard adds automations, A/B tests and a choice of the best time to send.
 
@@ -76,7 +76,7 @@ SendGrid's Basic plan has segments and A/B tests too, and it's a good price for 
 
 Starter does put a small Brevo logo in your emails. If that bothers you, go for Standard, where it's gone.
 
-## How many users can Brevo and SendGrid have?
+## Number of users
 
 This one catches people out, so check it early.
 
@@ -85,11 +85,11 @@ This one catches people out, so check it early.
 
 For a shop with an owner and an assistant, both can work. With four or five people, get the exact number in writing first.
 
-## Which has better support, Brevo or SendGrid?
+## Support
 
 SendGrid offers phone and chat support on both of its paid marketing plans, from $15 a month, which is generous at that price. Brevo gives email support in six languages on Starter and keeps phone support for Professional. If you like to talk things through with a person, that's a real point for SendGrid.
 
-## Do Brevo and SendGrid include a dedicated IP?
+## Dedicated IP
 
 A dedicated IP is an internet address nobody else sends from. Large senders like it because their reputation depends only on them.
 
@@ -103,7 +103,7 @@ SendGrid includes one in Pro, from $89.95 with 100,000 emails. Brevo offers it o
 - **A company already texting through Twilio:** SendGrid, for one supplier.
 - **A team that also needs social posts:** look at the next section.
 
-## Is Claritia an alternative to Brevo and SendGrid?
+## Claritia as an alternative to Brevo and SendGrid
 
 Claritia works the way Brevo does, with [one pot of emails](/pricing) for receipts and newsletters. It differs in what surrounds the email and in how the steps are priced.
 
@@ -143,7 +143,7 @@ Often, for a small app. Set it up beside SendGrid, move one unimportant email an
 
 If you're a developer, look at Resend, which we compare with [Brevo here](/blog/resend-vs-brevo). Our list of [Brevo alternatives](/blog/best-brevo-alternatives) covers the marketing side.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Add up last month's emails, newsletters and receipts together. Under 5,000, open a Brevo account. Over 100,000, price SendGrid first. In between, spend five minutes with both sliders.
 

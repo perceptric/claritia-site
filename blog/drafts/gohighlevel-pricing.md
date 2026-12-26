@@ -38,7 +38,7 @@ A client account is called a **sub-account** here. Think of it as a separate off
 
 You may see the $497 plan called "Pro" as well. The page uses both names, and the questions near the bottom still say Pro. It's the same price.
 
-## What are the GoHighLevel usage fees?
+## GoHighLevel usage fees
 
 Your plan pays for the building, and usage is the electricity. The page says these are charged as you go:
 
@@ -80,7 +80,7 @@ All of these are optional. The third column shows how the price behaves as you a
 
 The mobile app is the one that surprises people. Your logo on the desktop version is included from $297. Your logo on a phone app is another $497 a month.
 
-## What is the total cost of GoHighLevel?
+## Total cost of GoHighLevel
 
 We've added up the plan and a few add-ons someone like this might want. These are examples, and usage comes on top of every HighLevel figure.
 
@@ -137,7 +137,7 @@ Divide that by ten and each client has to bring in at least $149.40 before you'v
 
 We've left Claritia out of this table because it can't do the job. Ten separate Growth plans would be $490, but there's no way to resell it or put your logo on the app.
 
-## Can you pass GoHighLevel usage costs on to clients?
+## Passing usage costs on to clients
 
 Yes, on the higher plans, and it's one of the best reasons to choose them. The details are a little unclear, though.
 
@@ -169,7 +169,7 @@ You can try any plan for 14 days. Billing starts on its own afterward unless you
 
 If you're torn between Starter and Unlimited, start low. The page says you only pay the difference when you upgrade in the middle of a month.
 
-## Is Claritia an alternative to GoHighLevel?
+## Claritia as an alternative to GoHighLevel
 
 [Claritia](/platform/campaigns) does a smaller job. You tell it what's happening, like "our new class starts on September 8," and it plans the emails, social posts, form and landing page on one calendar. It drafts them in your voice, and nothing goes out until an owner says yes.
 
@@ -209,7 +209,7 @@ We didn't find one on the page. It describes the service as month to month, so a
 
 For one business that needs email, posts and forms, Claritia is $49. If you need a CRM, look at HubSpot or ActiveCampaign as well. We list more in our [HubSpot alternatives](/blog/best-hubspot-alternatives).
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Fill in the message to HighLevel's sales team from earlier on this page and send it today. Once you have their rates, add them to whichever of the three examples looks most like you, and you'll have a number you can trust.
 

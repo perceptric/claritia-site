@@ -20,7 +20,7 @@ We'll use an invented inn called Saltmarsh House, with 22 rooms by the sea and a
 - Let your booking system handle emails tied to an arrival date, since it knows who's coming.
 - Send every departing guest one question, signed by a real person, before you ask for a public review.
 
-## Who can a hotel send marketing emails to?
+## Who a hotel can email
 
 There are two kinds of hotel email. Some are about a stay that's already booked, such as directions and check-in times. The others are marketing: offers, news and invitations. Guests expect the first kind. The second often needs their agreement, depending on where they live.
 
@@ -65,7 +65,7 @@ Take care with the last group. Only mention an anniversary if the guest brought 
 
 To build these groups, export a short list from your booking system: name, email, month of the last stay, room, reason and whether they agreed to hear from you. Passport and card details should stay where they are.
 
-## When should a hotel send marketing emails?
+## When to send hotel marketing emails
 
 It's tempting to promote the weeks everyone wants. Those rooms sell anyway, so each email about August is one that could have helped you in February. Here's the plan for Saltmarsh House, with made-up figures.
 
@@ -82,7 +82,7 @@ To make yours, write down last year's bookings month by month and circle the thr
 
 **How far ahead should you write?** Look at your last 50 direct bookings and count the days between the booking and the arrival. If most people book five weeks ahead, send the email six or seven weeks before the dates you want to fill. That beats any general rule, because a city hotel and a mountain lodge work on very different clocks.
 
-## What emails should a hotel send before and after a stay?
+## Emails to send before and after a stay
 
 ### 1. Hotel pre-arrival email
 
@@ -156,7 +156,7 @@ If you'd like to promise a lower price than the booking sites show, read your ag
 
 For guests who haven't been back in several years, a different tone helps. We've collected some in our [win-back email examples](/blog/re-engagement-email).
 
-## Which tools can you use for hotel email marketing?
+## Tools for hotel email marketing
 
 Two kinds of tool can do this work, and many hotels use both.
 
@@ -180,7 +180,7 @@ Halina has 4,800 past guests, and 2,900 of them have said yes. Two emails a mont
 
 If you run a small guesthouse with fewer than 250 addresses, [MailerLite's free plan](https://www.mailerlite.com/pricing) is a perfectly good home for a seasonal letter. We read its limits on December 22, 2026.
 
-## What are common hotel email marketing mistakes?
+## Common hotel email marketing mistakes
 
 ### 1. Sending win-back emails to current guests
 
@@ -228,7 +228,7 @@ They don't have to. Choosing the room, a later checkout or a jar of the breakfas
 
 Start with the card at check-in and a box on your booking page. At 22 rooms, even three new names a day adds up quickly over a season. Our guide to [building an email list](/blog/how-to-build-an-email-list) has more places to ask.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Open last year's bookings and find your emptiest month. Then look at who did come that month, and write down why. You'll have a group, a date and the first line of an email.
 

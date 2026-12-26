@@ -34,7 +34,7 @@ Here's where things slip:
 
 Every row is a sale or a good word that gets lost. If your business is a salon, a dog groomer or a boiler repair firm, you can swap the words and keep the shape.
 
-## How do you automate replies to small business inquiries?
+## How to automate replies to small business inquiries
 
 **Starts when:** someone sends the form on your website.
 
@@ -67,7 +67,7 @@ Look at what it does. It admits it's automatic, says when a person will reply an
 
 The form matters as much as the reply. Our [lead form examples](/blog/lead-capture-form-examples) show which questions are worth asking, and the [follow-up emails](/blog/sales-follow-up-email) are for people who go silent after your quote.
 
-## How do you automate a thank-you email after a job?
+## How to automate a thank-you email after a job
 
 **Starts when:** you tell the tool that the visit is done.
 
@@ -121,7 +121,7 @@ Send that one to every customer whose visit went normally, and don't offer a rew
 
 **How to tell if it works:** count new reviews each month, and read them. If 40 visits used to bring one review and now bring four, that's a clear win. It's also a good sign if fewer people call to ask when they can light the fire.
 
-## How do you automate a yearly reminder email?
+## How to automate a yearly reminder email
 
 **Starts when:** it's been eleven months since the last visit.
 
@@ -150,7 +150,7 @@ There are two ways to build it. Some tools let you add an eleven-month wait to t
 
 **How to tell if it works:** out of everyone reminded in a month, how many booked within six weeks? If 12 of 40 do, that's 12 sweeps, or $2,160 in our example. Compare it with how many came back on their own the year before.
 
-## How much is marketing automation worth to a small business?
+## What marketing automation is worth to a small business
 
 It helps to put the three side by side before you spend anything. These figures are for Bridie's business, so put your own in.
 
@@ -162,7 +162,7 @@ It helps to put the three side by side before you spend anything. These figures 
 
 That's 185 emails a month at the very most. Nearly any plan can hold that, so don't pay for volume you won't use. One extra sweep covers more than three months of a $49 tool, or a whole year of a cheap one.
 
-## What are the best marketing automation tools for small business?
+## The best marketing automation tools for small business
 
 A low price can hide a small limit, such as one automation or four steps. We looked up what each company charges for around 500 customers on December 22, 2026.
 
@@ -180,7 +180,7 @@ A low price can hide a small limit, such as one automation or four steps. We loo
 
 For Bridie, we'd start with Sender or MailerLite. We make Claritia, and three small automations on their own aren't a reason to spend $49. If you'd like more names, we've compared [email platforms for small businesses](/blog/email-marketing-platforms-for-small-business) by how the price grows.
 
-## When should a small business use Claritia for marketing automation?
+## When to use Claritia for marketing automation
 
 The sums change when the emails are one job among several. Bridie also wants to post before-and-after photos, fill quiet weeks in July and put up a page about bird guards. That's usually three more tools, and an evening she doesn't have.
 
@@ -206,7 +206,7 @@ One automation a week is a comfortable pace. This order works because each step 
 
 Then put a date in your calendar three months out to read all of them again. Prices change, Cal might leave for college, and an automatic email will go on promising both until you tell it to stop.
 
-## What should a small business not automate?
+## What not to automate
 
 Some messages are worth more because a person wrote them. We'd leave these alone:
 
@@ -239,7 +239,7 @@ Most don't, as long as the message is useful and there's a way to reach a person
 
 You'll see the inquiry reply working in days, because people answer it. Give reviews a month or two. The yearly reminder pays off as each month's customers come due.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Open the last message you sent to someone who asked for a price. Tidy it up, add the question they asked next, and you have your first automation written.
 

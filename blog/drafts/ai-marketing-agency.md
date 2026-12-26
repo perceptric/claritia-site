@@ -53,7 +53,7 @@ For each line, give yourself 0, 1 or 2 points. A middle answer scores 1.
 
 One answer can outweigh the total. If your budget is under $300, a full-service agency is unlikely to be realistic yet, whatever the other lines say. That's fine, and it's a good reason to build up slowly.
 
-## Which businesses need an AI marketing agency?
+## Businesses that may need an AI marketing agency
 
 These companies and quotes are made up so you can follow the sums. Only [Claritia's prices](/pricing) are real, read on December 22, 2026. Agency fees vary so much by country, skill and scope that we haven't given an average. Swap in the real quotes you receive.
 
@@ -89,7 +89,7 @@ Nine people and 22,000 subscribers. They score 8. Weekly emails and posts are st
 
 The shop keeps its own voice in the weekly emails, and it brings in specialists for the weeks that need them. It also learns what good agency work looks like before signing anything longer.
 
-## How do AI marketing agencies and AI tools compare?
+## AI marketing agencies vs AI tools
 
 | | An agency is stronger at | A tool is stronger at |
 |---|---|---|
@@ -102,7 +102,7 @@ The shop keeps its own voice in the weekly emails, and it brings in specialists 
 
 There's a middle option as well: software with a person attached. [Blaze Pro](https://www.blaze.ai/pricing), for example, is $499 a month with a named specialist who works while you approve, and it starts with three months. For a fuller look at what software covers alone, see our guide to [AI CMO tools](/blog/ai-cmo).
 
-## What questions should you ask an AI marketing agency?
+## Questions to ask an AI marketing agency
 
 Send these before the first call. A good agency will be glad you asked, because clear clients are easier to work with.
 
@@ -122,7 +122,7 @@ The third question deserves an extra minute. Your customers gave their details t
 
 Being close helps if they'll photograph your work, film in your shop or know the local paper. For email, ads and search, a good agency three states away can serve you as well as one around the corner. Choose for skill first and visit if you can.
 
-## What should an AI marketing agency contract include?
+## What to include in an AI marketing agency contract
 
 1. **Ownership.** Your website, ad accounts, social profiles and email list should be in your name, with the agency invited as a guest.
 2. **The work itself.** You keep the copy, designs, photos and source files once you've paid.
@@ -177,7 +177,7 @@ If you run the agency, look for separate client spaces, approvals and clear repo
 
 Three months shows you how they work. Ads and search may need closer to six before the numbers mean much. Agree on the review dates before you begin.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Take the quiz again with a colleague and compare scores. If you differ by two points on any line, talk that one through before you ask anyone for a quote.
 

@@ -47,7 +47,7 @@ Most tools can add a row. These checks tell them apart:
 - **Failed sends.** Check that answers are saved in the form tool first, so nothing is lost if Google is busy.
 - **What else the form does.** Logic, payments and a booked meeting may matter more than the sheet.
 
-## What are the 8 best form builders for Google Sheets in 2026?
+## The 8 best form builders for Google Sheets in 2026
 
 Prices checked November 2026.
 
@@ -408,7 +408,7 @@ Some tools can. Tally offers to export existing submissions when you set up the 
 
 Yes. Google Forms is free, and Fillout, Tally, Jotform, Zoho Forms and Typeform include Google Sheets on their free plans, each with its own response limit.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Pick a form builder that sends each answer to your sheet and doesn't lose any. If the form is for leads, let it start the follow-up email too.
 

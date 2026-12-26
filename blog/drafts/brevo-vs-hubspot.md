@@ -40,7 +40,7 @@ Now add them up:
 
 This is our own rule of thumb, so treat it as a conversation starter for your team.
 
-## Which is cheaper, Brevo or HubSpot?
+## Brevo vs HubSpot pricing
 
 It's fairer to compare these two in stages, because both have a cheap end and an expensive end.
 
@@ -77,13 +77,13 @@ These figures come from [Brevo's](https://www.brevo.com/pricing/) and [HubSpot's
 
 [![Brevo's homepage](/assets/blog/tools/brevo.webp)](https://www.brevo.com/)
 
-## How do Brevo and HubSpot charge for contacts?
+## How Brevo and HubSpot charge for contacts
 
 **HubSpot** lets you store people without paying for them, as long as you don't market to them. The ones you do email count toward your tier. Go over, and you move up until your renewal date, even if you trim the list the next day. You can set a maximum in the settings to help avoid that.
 
 **Brevo** charges by emails sent, so a long list of quiet contacts shouldn't raise your bill. There's one line to check: its price summary shows 500 contacts included at the starting price, with no explanation of what happens above that. For the groomer's 400 clients it doesn't matter. For a list of 4,000, ask first.
 
-## What does HubSpot have that Brevo doesn't?
+## What HubSpot has that Brevo doesn't
 
 We like Brevo for small teams, and it's only fair to say where it runs out.
 
@@ -94,7 +94,7 @@ We like Brevo for small teams, and it's only fair to say where it runs out.
 
 [![HubSpot's homepage](/assets/blog/tools/hubspot.webp)](https://www.hubspot.com/)
 
-## What does Brevo have that HubSpot doesn't?
+## What Brevo has that HubSpot doesn't
 
 - **An easy way out mid-year.** A paid term runs until its renewal date. With Brevo, [cancelling moves you to the free plan](https://help.brevo.com/hc/en-us/articles/208593449-Cancel-your-subscription) and keeps your data. (Log in now and then, because free accounts left unused for four months are deleted.)
 - **A middle step.** There's nothing between $20 a seat and $890 a month.
@@ -112,7 +112,7 @@ It's natural to worry that a cheap choice now means a painful move later. Three 
 
 If you've already outgrown the small end, our list of [HubSpot alternatives](/blog/best-hubspot-alternatives) covers the tools in the middle. And [ActiveCampaign vs HubSpot](/blog/activecampaign-vs-hubspot) goes deeper on automation.
 
-## Is Claritia an alternative to Brevo and HubSpot?
+## Claritia as an alternative to Brevo and HubSpot
 
 Sometimes "we need a bigger tool" really means "nothing is going out." A CRM won't fix that, and neither will a cheaper email plan.
 
@@ -152,7 +152,7 @@ You could keep sales in one and newsletters in the other. We haven't checked how
 
 HubSpot offers 40% off to nonprofits through its sales team. Brevo's pricing page doesn't mention a discount, so send them a quick message and ask.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Do the six questions with whoever else touches your customers, and compare scores. If you both land under three, open a free Brevo account and send one email this week.
 

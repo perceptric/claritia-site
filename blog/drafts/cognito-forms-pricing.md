@@ -45,7 +45,7 @@ An **entry** is one filled-in form that someone sends you. Each plan keeps every
 
 [![Cognito Forms' homepage](/assets/blog/tools/cognito-forms.webp)](https://www.cognitoforms.com/)
 
-## What are the user and entry limits of Cognito Forms?
+## User and entry limits of Cognito Forms
 
 For most small teams it's users. Pro has room for 2,000 entries a month, which is about 65 a day, but only one person can sign in. The day a second person needs to see the answers, you're looking at Team, and the monthly price goes from $24 to $62.
 
@@ -59,7 +59,7 @@ Entries get cheaper as you climb, though only if you use them. Here's what each 
 
 So a busy solo owner with 1,800 entries is getting good value on Pro. A team of three with 300 entries is paying mostly for the logins.
 
-## How much does Cognito Forms cost for small and large teams?
+## Cost of Cognito Forms for small and large teams
 
 Let's put real shapes on it. The camp takes registrations, collects pickup details and charges a deposit. We've set Claritia's price beside each one, because the two tools charge for different things and the comparison is useful in both directions.
 
@@ -81,7 +81,7 @@ The director should stay with Cognito Forms, which costs less than half as much.
 
 One caution: camps often ask about allergies and medicines, and health details can bring privacy rules with them. Cognito Forms offers HIPAA on Enterprise only, and Claritia doesn't support it at all.
 
-## What are the hidden costs of Cognito Forms?
+## Hidden costs of Cognito Forms
 
 **The usage wallet.** Extra guests, storage and API requests aren't part of the plan price. They're paid from a balance Cognito Forms calls your usage wallet. If outside people will use your client portal, count the guests first.
 
@@ -91,7 +91,7 @@ One caution: camps often ask about allergies and medicines, and health details c
 
 **Going over your entries.** The page doesn't explain what happens at entry 2,001. If you have one very busy week a year, it's a good question to send them now.
 
-## Does Cognito Forms have nonprofit pricing?
+## Cognito Forms nonprofit pricing
 
 Yes, for many charities. Cognito Forms says it has discounted rates on every plan for organizations that are tax-exempt under section 501(c)(3), as long as they're neither educational nor governmental. The size of the discount isn't published, and you ask the support team for it.
 
@@ -131,7 +131,7 @@ For many people, yes. If you work alone, $24 buys a very complete form builder. 
 
 It's a weaker fit when the form is only the first step. If you're copying addresses into an email tool every Friday, the form price is only part of what you're paying, in money and in evenings.
 
-## Is Claritia an alternative to Cognito Forms?
+## Claritia as an alternative to Cognito Forms
 
 [Claritia](/) starts at $49 a month, or $39 billed yearly, with 2,000 form answers, 10,000 emails and unlimited teammates. Its [forms](/platform/forms) do conditional questions and price calculations on every plan, and take Stripe, PayPal or Square from Growth.
 
@@ -169,7 +169,7 @@ Only Enterprise, at $199 a month or $149 billed yearly.
 
 For one person, yes. Pro is $19 a month billed yearly for 2,000 entries, and Jotform's Bronze is $34 billed yearly for 1,000. Compare the [Jotform alternatives](/blog/best-jotform-alternatives) if you're choosing between several.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Count two things today: the people who need to sign in, and the entries in your busiest month. Find that row in the first table and you have your price.
 

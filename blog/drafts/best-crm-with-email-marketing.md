@@ -32,7 +32,7 @@ Read down the middle column and count how often you nod.
 | What would hurt most? | Paying for two things | Moving years of deals and notes |
 | Who will fix it when it breaks? | Nobody has time | Someone can check the connection now and then |
 
-Three or more in the middle column, and the next section is yours. If you leaned to the right, you may want to read the [part about keeping them apart](#when-should-you-keep-your-crm-and-email-marketing-separate) first.
+Three or more in the middle column, and the next section is yours. If you leaned to the right, you may want to read the [part about keeping them apart](#when-to-keep-your-crm-and-email-marketing-separate) first.
 
 ## How much does a CRM with email marketing cost?
 
@@ -53,7 +53,7 @@ An asterisk means that some or all of the price needs yearly billing. We read th
 
 The last column deserves as much attention as the price. When a page doesn't say what an extra seat or an extra thousand contacts costs, ask before you sign, because that's the part of the bill that grows.
 
-## What are the best CRMs with built-in email marketing?
+## The best CRMs with built-in email marketing
 
 ### 1. HubSpot
 
@@ -95,7 +95,7 @@ For $17 a month, [Systeme.io](https://systeme.io/) holds 5,000 contacts, has no 
 
 **Where it pinches:** it grew up around online courses and sales funnels, and the CRM is one feature among many. If your salespeople live in their pipeline all day, try it with real deals before you commit.
 
-## What are the best CRMs to use with a separate email marketing tool?
+## The best CRMs to use with a separate email marketing tool
 
 ### 6. Zoho CRM
 
@@ -123,7 +123,7 @@ If you sell homes, [Follow Up Boss](https://www.followupboss.com/) knows your we
 
 You'll also hear about Salesforce, Pipedrive and Freshsales. We couldn't open their price pages, so we've left them unranked. They may well suit you. Check their own pages, and use the "still to add" question from our table.
 
-## When should you keep your CRM and email marketing separate?
+## When to keep your CRM and email marketing separate
 
 There's no rule that says one company has to do everything. Two tools can be the calmer choice when:
 
@@ -134,7 +134,7 @@ There's no rule that says one company has to do everything. Two tools can be the
 
 The cost of keeping them apart is the connection. Someone has to set it up, check it and decide which tool is right when they disagree.
 
-### How does Claritia work with a CRM?
+### How Claritia works with a CRM
 
 [Claritia](/) is for the half of the work that happens before a deal. You describe a campaign, it drafts the emails, posts and form, and nothing goes out until you approve it. The CRM stays where it is.
 
@@ -195,7 +195,7 @@ It stores contacts and lets you tag and group them, but we saw no deal tracking 
 
 No. It keeps the contacts you email and connects to the CRM you use. You'd need another tool for deals, calls and forecasts.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Ask each person on your team to name the screen they open first in the morning. If it's the CRM, protect it and look for an email tool that fits around it. If everyone says "my inbox," start fresh with one tool for both.
 

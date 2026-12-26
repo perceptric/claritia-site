@@ -35,7 +35,7 @@ If you load a bought list into a marketing tool, people will mark the emails as 
 
 When a salesperson needs to nudge someone they've already spoken to, that's a third thing, and a few personal emails will do. We have [follow-up emails you can copy](/blog/sales-follow-up-email) for that.
 
-## What is an example of an email sequence?
+## Example of an email sequence
 
 It's much easier to judge a tool with a real plan in your hand. Here's one for a sailing school that sells a weekend beginners' course. It starts when somebody downloads the packing list, "What to bring on your first day afloat."
 
@@ -66,7 +66,7 @@ Here's email 2, in case you'd like to borrow it:
 >
 > Carys, chief instructor
 
-## How do the best email sequence tools compare?
+## The best email sequence tools compared
 
 | Tool | A good match when it starts with | How many you can run | 2,500 contacts, a month |
 |---|---|---|---|
@@ -82,7 +82,7 @@ We read these pages on December 22, 2026. Prices are month to month unless we sa
 
 The Customer.io figure needs explaining, because it charges for use. We took the sailing school with 2,500 people stored and 300 new sign-ups getting five emails each. That's $30 for storage, $1 for 50 active people above the free 250, and about 83 cents for 1,500 emails. A monthly newsletter to all 2,500 would add around $1.40, plus something for the extra people who become active.
 
-## Which email sequence tools are best for forms and sign-ups?
+## Best email sequence tools for forms and sign-ups
 
 ### 1. Claritia
 
@@ -112,7 +112,7 @@ Nothing goes live until an owner says yes, which helps when several people have 
 
 **Look elsewhere if** you want several small sequences for little money. Starter includes a welcome series and one automation, and then you're on to Marketer at $69.
 
-## Which email sequence tools are best for branching paths?
+## Best email sequence tools for branching paths
 
 ### 4. ActiveCampaign
 
@@ -130,7 +130,7 @@ Nothing goes live until an owner says yes, which helps when several people have 
 
 **Look elsewhere if** your lists are big. On Lite and Pro, each journey (Mailmodo's word for a sequence) holds 500 active people.
 
-## Which email sequence tools are best for apps?
+## Best email sequence tools for apps
 
 ### 6. Customer.io
 
@@ -168,7 +168,7 @@ If a tool stumbles on the first or fourth line, we'd cross it off. The others ar
 
 We built this list from what each company says on its site and haven't put all seven through the test ourselves. It's there so you can do it with your own emails, which matter more.
 
-## How many emails does an email sequence use each month?
+## How many emails a sequence uses each month
 
 Multiply the people who join each month by the emails in the sequence. For the sailing school that's 300 × 5, or 1,500. Its newsletter, sent twice to 2,500 people, adds 5,000. So the total is 6,500, and any plan with 10,000 emails leaves some breathing room.
 
@@ -196,7 +196,7 @@ Sender is free for up to 2,500 people, and Loops for up to 1,000. Mailmodo's Lit
 
 As long as you have something helpful to say. Three to five emails over two weeks suits a lot of small businesses, and you can add a sixth later if people are still opening the fifth.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Take a piece of paper and write down the question your customers ask most often before they buy. That's your second email. With the first one being whatever they signed up for, you're almost halfway through a five-part sequence already.
 

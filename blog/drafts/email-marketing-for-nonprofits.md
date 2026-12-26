@@ -20,7 +20,7 @@ You can start the plan in any month. We'll work through it with Wheelhouse, a ma
 - Once someone gives in a campaign, take them off the rest of that campaign.
 - Ask any tool about its nonprofit price before you pay. We found discounts between 15% and 50%.
 
-## What does a yearly email calendar for a nonprofit look like?
+## What a yearly email calendar for a nonprofit looks like
 
 Everything here goes to all your supporters. Thank-you emails are extra, since those go out whenever a gift arrives.
 
@@ -72,7 +72,7 @@ You don't need a complicated system. Five groups cover most small charities, and
 
 If you'd like to know why people stopped giving, a short [lapsed donor survey](/templates/nonprofit-lapsed-donor) is kinder than another appeal, and you'll learn more from it.
 
-## What are examples of nonprofit emails?
+## Examples of nonprofit emails
 
 ### 1. Donation thank-you email
 
@@ -177,7 +177,7 @@ If a sponsor offers to match gifts, get the offer in writing before you mention 
 
 People who leave it until December 31 are often looking for the link and little else, so put it near the top.
 
-## What emails should a nonprofit send in November and December?
+## Emails to send in November and December
 
 These six weeks carry five of your seven asks, so they need the most care. Here are dates for 2027 that you can copy into a calendar.
 
@@ -195,7 +195,7 @@ The right-hand column is worth the effort. Being asked again two days after you 
 
 Write all seven by the middle of November. By then you'll be packing boxes and answering the phone, and you'll be grateful to your earlier self.
 
-## What emails should a nonprofit send from February to October?
+## Emails to send from February to October
 
 February to October can look bare on paper. Try walking around with your phone once a month and asking the first person you meet, "What went well this week?" You'll come back with a photo and a story, and that's an email.
 
@@ -222,7 +222,7 @@ Claritia's prices are at four emails a month, which only happens in December on 
 
 Mailchimp asks you to [request the discount](https://mailchimp.com/help/about-nonprofit-discount/) before you buy a plan, because it won't refund earlier payments. If you're choosing between the two best-known names, we compared [MailerLite and Mailchimp](/blog/mailerlite-vs-mailchimp) side by side.
 
-## When should a nonprofit use Claritia?
+## When to use Claritia for a nonprofit
 
 If email is all you need, pick one of the cheaper tools above. We'd rather you spent the difference on brake pads.
 
@@ -238,7 +238,7 @@ Volunteers and board members can all have a login, since teammates are free. Not
 
 It isn't a donor database. It won't keep pledges, gift history for your auditor or tax receipts, so hold on to the system you use for those.
 
-## What are common nonprofit email marketing mistakes?
+## Common nonprofit email marketing mistakes
 
 ### 1. Emailing donors only in December
 
@@ -282,7 +282,7 @@ For newsletters on a small budget, look at GetResponse, EmailOctopus and MailerL
 
 One warm note is fine if they agreed to hear from you. Tell them what's changed, ask if they'd like to stay, and let them go gracefully if there's no answer.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Open your calendar and add three things: your spring appeal, November 30 and December 31. Then, two weeks after each, write "tell them what happened." You've now planned the hardest part of the year.
 

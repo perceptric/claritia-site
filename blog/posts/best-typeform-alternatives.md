@@ -47,7 +47,7 @@ Price is only part of it. These five checks tell you more:
 - **After submit.** Integrations, follow-up emails, routing and meeting booking.
 - **Easy switch.** How fast you can rebuild your forms and keep leads flowing.
 
-## What are the 8 best Typeform alternatives in 2026?
+## The 8 best Typeform alternatives in 2026
 
 | Tool | Best for | Free plan | Paid from | Responses on first paid plan |
 |---|---|---|---|---|
@@ -371,7 +371,7 @@ Yes. On Growth, Claritia takes in answers from Typeform. You can keep old forms 
 
 Tally's free plan covers most needs at $0. For a paid plan, Claritia Growth is $39 a month billed yearly, and Fillout Starter is $15 a month billed yearly.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 You can rebuild a Typeform form in minutes with Claritia, or start from a [form template](/templates).
 

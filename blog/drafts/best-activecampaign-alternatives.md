@@ -28,7 +28,7 @@ Going from Starter to Pro for those seats adds $126 a month, or $1,512 over a ye
 
 Features are spread across the plans too. AI writing and landing pages wait for Plus. The sales pipeline is an add-on you can buy from Plus upward. Each choice makes sense alone, and together they can leave you paying for a plan because of one feature. Our [ActiveCampaign pricing guide](/blog/activecampaign-pricing) has every size and plan.
 
-## How many automations do you need in an ActiveCampaign alternative?
+## How many automations you need
 
 This one number narrows the list faster than price does. Open your automations, count the ones that sent something in the last 90 days, and find your row.
 
@@ -42,7 +42,7 @@ This one number narrows the list faster than price does. Open your automations, 
 
 Once you leave out old tests and past events, the number is often lower than it felt.
 
-## How much do ActiveCampaign alternatives cost for 5,000 contacts?
+## Cost of ActiveCampaign alternatives for 5,000 contacts
 
 ActiveCampaign only shows yearly prices, so we've put the yearly price first where a tool has one. We read each company's own pricing and feature pages on December 22, 2026, and we haven't run the tools side by side. We make Claritia, which is why its gaps get their own list.
 
@@ -159,7 +159,7 @@ ActiveCampaign can run a store's emails. [Omnisend](https://www.omnisend.com/) w
 
 **Price:** $18 a month on Standard for 5,000 emails, billed monthly.
 
-## Which ActiveCampaign automations should you move to a new tool?
+## ActiveCampaign automations to move to a new tool
 
 Automations don't transfer between tools as they are, except where a company rebuilds them for you. A quiet hour with this table can halve the work.
 
@@ -173,7 +173,7 @@ Automations don't transfer between tools as they are, except where a company reb
 
 Take a screenshot of each one you'll rebuild, because the wait times are the part people forget. Then export your contacts with their tags and their unsubscribe status. Claritia takes a file of up to a million rows, and it can also [feed new sign-ups to ActiveCampaign](/integrations/activecampaign) while you run both.
 
-## When should you stay with ActiveCampaign?
+## When to stay with ActiveCampaign
 
 - **You're solo with a small list.** At $15 a month for 1,000 contacts, with multi-step automation, Starter is hard to beat.
 - **One email shows different things to different people.** That's conditional content, and you'd miss it.
@@ -202,7 +202,7 @@ You can't download one and open it in another tool. Omnisend will rebuild yours 
 
 It can be, for simple campaigns. Look at the Standard plan, since Essentials stops at four steps per automation. We compare the two in [ActiveCampaign vs Mailchimp](/blog/activecampaign-vs-mailchimp).
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Do the count this week. Write the name of every automation that earned its place in the last three months, and hand the list to a colleague. If they can explain what each one does, you're ready to choose.
 

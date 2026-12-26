@@ -22,7 +22,7 @@ Metricool still wins for people who look after lots of brands or live in their a
 
 The numbers are monthly prices from each tool's own site, read on December 22, 2026, unless we say yearly.
 
-## How much does Metricool cost for one brand?
+## Cost of Metricool for one brand
 
 [Metricool's pricing](https://metricool.com/pricing/) starts low, then each need adds a layer. Take a bike shop with one brand that wants to do things properly.
 
@@ -40,7 +40,7 @@ The biggest step is the third one. You move to a plan with room for 15 brands be
 
 There's one more thing to know if you have branches. Each Google Business location needs a brand of its own, so three shops use up three brands.
 
-## How much do Metricool alternatives cost for one brand?
+## Cost of Metricool alternatives for one brand
 
 Same bike shop, same rules: three people, one brand, an approval step, and accounts on Instagram, Facebook, TikTok, LinkedIn and X.
 
@@ -63,7 +63,7 @@ With only two people, two rows drop a lot. SocialPilot's Business plan is $40, a
 
 We asked one question of each pricing page: what does a single brand with a small team have to buy? That moved some well-known names down and a few quieter ones up. We read pages and did sums, and we didn't run the tools through a trial. Since Claritia is our own product, we've put it at the top and been open about who it doesn't suit.
 
-## What are the 8 best Metricool alternatives?
+## The 8 best Metricool alternatives
 
 ### 1. Claritia
 
@@ -167,7 +167,7 @@ Reports are what people tend to miss after leaving Metricool. This short version
 
 It helps to start with the goal, because a rise in likes means little to someone who's waiting for bookings.
 
-## When should you stay with Metricool?
+## When to stay with Metricool
 
 Please don't leave out of habit. Metricool is the better buy when:
 
@@ -199,7 +199,7 @@ For ads and competitors, ContentStudio is the nearest. SocialPilot is strong for
 
 You can download PDF and PowerPoint reports on paid plans. It's wise to save a year's worth before you cancel, because a new tool may only show results from the day you connect it.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Write down three facts: how many brands you have, how many people need to log in and whether X matters. If the answers are "one, a few and yes," open a trial of the two cheapest rows that cover your networks.
 

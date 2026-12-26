@@ -28,7 +28,7 @@ A sales follow-up email is a message you send to a lead after they take a step w
 
 Inbound leads came to you first, so your follow-up can be warm and direct. You don't need to explain who you are. You need to make the next step take less than a minute. If you're not sure which leads count as inbound, see what an inbound lead is.
 
-## What should a sales follow-up email include?
+## What to include in a sales follow-up email
 
 - **A clear subject line.** Name the thing they did: their demo request, your call, the quote.
 - **One reason for writing.** A recap, a missed meeting or a question. Pick one.
@@ -37,7 +37,7 @@ Inbound leads came to you first, so your follow-up can be warm and direct. You d
 - **A short length.** Most follow-ups fit in a few lines.
 - **A real person.** Your name and an inbox a reply will reach.
 
-## What are 9 sales follow-up email templates?
+## 9 sales follow-up email templates
 
 Each template has a line on when to send it, the email itself and why it works. Swap the words in curly brackets for your own details.
 
@@ -203,7 +203,7 @@ Each template has a line on when to send it, the email itself and why it works. 
 
 **Why it works:** A clear end gives the lead an easy reason to reply, even with a no. Either answer beats silence, and the booking link stays in their inbox.
 
-## When should you send a sales follow-up email?
+## When to send a sales follow-up email
 
 | Moment | When to send | Goal |
 |---|---|---|
@@ -224,7 +224,7 @@ A few rules that apply to all of them:
 - **Send from a person.** Use your own name and inbox, so a reply reaches someone who can answer it.
 - **Send in their working hours.** Check the lead's time zone before you schedule anything.
 
-## How does Claritia send follow-up emails?
+## How Claritia sends follow-up emails
 
 [Claritia](/) is one platform for email, social, forms and campaigns. Each form answer starts a follow-up email workflow and sends the lead to your CRM.
 
@@ -244,7 +244,7 @@ Claritia drafts follow-up emails in your brand's voice, and nothing sends until 
 
 Claritia has real limits too. It's a newer tool with a smaller marketplace, and its Zapier and Make apps aren't listed yet. It has no built-in meeting booking, so you use a scheduling tool next to it, and follow-ups after a no-show or a canceled call (templates 3 and 8) come from that tool.
 
-## Which tools can send sales follow-up emails?
+## Tools that can send sales follow-up emails
 
 Claritia follows up from the form. If your follow-up lives in a CRM pipeline, these tools fit better.
 
@@ -288,7 +288,7 @@ One that names what they did or what you're sending, such as "Your demo request 
 
 Yes. In Claritia, each form submission can start an email workflow with waits and branches on answers or clicks, on every plan. CRMs like HubSpot and Close run sequences and workflows too.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Pick the three moments where your leads go quiet most often, and set up a follow-up for each. Once they run on their own, every lead gets a second chance to book.
 

@@ -20,7 +20,7 @@ We'll go through them in the order a customer meets them. The examples all come 
 - Decide what happens when two emails want the same person on the same day. A simple order of importance solves most of it.
 - For a Shopify store on a tight budget, Shopify's own email tool is hard to beat on price.
 
-## What triggers each ecommerce email?
+## Ecommerce email triggers
 
 This table shows where each one begins in Claritia. If you use another tool, the same events usually exist under slightly different names.
 
@@ -36,7 +36,7 @@ This table shows where each one begins in Claritia. If you use another tool, the
 
 Nothing here starts when someone only looks at a product, because Claritia has no trigger for that.
 
-## What are 7 examples of ecommerce emails?
+## 7 examples of ecommerce emails
 
 ### 1. Welcome email
 
@@ -227,7 +227,7 @@ These are monthly prices, read on December 22, 2026, for a store that emails eve
 
 [![Shopify's page for its own email tool, Shopify Messaging](/assets/blog/tools/shopify-email.webp)](https://www.shopify.com/email-marketing)
 
-### How many orders does ecommerce email marketing need to pay for itself?
+### Orders you need to cover the cost
 
 Take what you keep from an average order once the product, packaging and shipping are paid for. Ember Row's average order is $34, and about $15 of that is left. At 5,000 people, Claritia at $59 needs four extra orders a month to pay for itself, and Klaviyo at $100 needs seven.
 
@@ -249,7 +249,7 @@ Launches work the same way. Type "the summer box is out on June 3" and you'd get
 
 It can't remind shoppers who leave a WooCommerce or Wix checkout, and texts only work through your own Twilio account.
 
-## What are common ecommerce email marketing mistakes?
+## Common ecommerce email marketing mistakes
 
 ### 1. Sending reminders from two tools
 
@@ -293,7 +293,7 @@ No. Of the seven here, only the welcome has one. Cooking ideas, sizing help and 
 
 Thank-you and checkout emails can help within days, because they act on orders happening now. Restock and win-back emails need a few months of order history before they've got much to work with.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Order something from your own shop today and read what arrives in your inbox. If all you get is a receipt, write email 3 tonight. It's the shortest of the seven and the nicest to receive.
 

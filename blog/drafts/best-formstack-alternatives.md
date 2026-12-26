@@ -8,7 +8,7 @@ date: 2027-03-26
 
 The best Formstack alternative depends on which part of Formstack you'd miss. For everyday website forms, almost any tool here will save you hundreds of dollars a year. For approvals, look at Cognito Forms. For documents and signatures, look at Paperform. And if you collect health information, read the next paragraph before you compare a single price.
 
-Claritia, the tool we make, doesn't support HIPAA, and several others on this list don't mention it either. If patient details pass through your forms, go straight to [the health section](#what-is-the-best-formstack-alternative-for-hipaa-forms), where we name two tools that offer it.
+Claritia, the tool we make, doesn't support HIPAA, and several others on this list don't mention it either. If patient details pass through your forms, go straight to [the health section](#the-best-formstack-alternative-for-hipaa-forms), where we name two tools that offer it.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** if your forms are mainly there to bring in leads, and see one answered by email the moment it arrives.
 
@@ -38,7 +38,7 @@ Two ticks in that table usually means one new tool. Four ticks means Formstack m
 
 [![Formstack's homepage for forms, documents and signatures](/assets/blog/tools/formstack.webp)](https://www.formstack.com/)
 
-## What are the best Formstack alternatives for website forms?
+## The best Formstack alternatives for website forms
 
 You're in luck, because this is where the savings are biggest and the move is simplest.
 
@@ -76,7 +76,7 @@ Use [Tally](https://tally.so/) when your forms are straightforward and the budge
 - **Good to know:** it's hosted in the EU, which can help if your customers are there.
 - **Where it falls short:** the pages we read don't mention approvals, HIPAA or a Salesforce connection, so it replaces Forms and little of the Suite.
 
-## What is the best Formstack alternative for approvals?
+## The best Formstack alternative for approvals
 
 ### 4. Cognito Forms
 
@@ -88,7 +88,7 @@ A school trip form that goes to a teacher, then the office, then a parent: that'
 - **Good to know:** forms are unlimited on every plan, so the 25-form ceiling goes away.
 - **Where it falls short:** custom document templates wait until Enterprise, at $199 a month or $149 billed yearly.
 
-## What is the best Formstack alternative for documents and signatures?
+## The best Formstack alternative for documents and signatures
 
 ### 5. Paperform
 
@@ -100,7 +100,7 @@ A school trip form that goes to a teacher, then the office, then a parent: that'
 - **Good to know:** Pro allows 25 signed documents a month and Business allows 100. Even the free plan includes three.
 - **Where it falls short:** Formstack's Suite has unlimited signatures. If you send hundreds a month, do the math before you move.
 
-## What is the best Formstack alternative for HIPAA forms?
+## The best Formstack alternative for HIPAA forms
 
 HIPAA is the US law on protecting patient information. What it asks of your practice is a question for a compliance adviser, so please bring them in early. From the form tool, try to get three answers in writing: which plan includes it, what the vendor will sign, and whether the apps you connect are covered too.
 
@@ -115,7 +115,7 @@ HIPAA is the US law on protecting patient information. What it asks of your prac
 
 Cognito Forms lists HIPAA on its Enterprise plan, which covers 20 users for $149 a month billed yearly. For a clinic with several staff, that may work out better than it first looks. Formstack sells HIPAA as an add-on to both Forms and the Suite. The page doesn't give the price, so ask for it before you compare.
 
-## What are the best Formstack alternatives for Salesforce?
+## The best Formstack alternatives for Salesforce
 
 Formstack has a separate Salesforce plan with forms built inside Salesforce itself, and none of these smaller tools claims to do the same. If all you need is for answers to arrive there as leads, you have cheaper choices.
 
@@ -139,7 +139,7 @@ Formstack has a separate Salesforce plan with forms built inside Salesforce itse
 
 Claritia connects to [Salesforce](/integrations/salesforce) in both directions, on Scale at $399 a month. That only makes sense if you'd also use the emails and campaigns.
 
-## How much do Formstack alternatives cost for a small team?
+## Cost of Formstack alternatives for a small team
 
 Say an office of three manages rental homes. They have 40 forms, send maintenance requests for approval, and get about 60 leases signed a month. They're on the Suite.
 
@@ -193,7 +193,7 @@ Yes for forms alone. Bronze is $34 a month billed yearly and also covers 25 form
 
 Stay if you use Salesforce-native forms, if you send large numbers of documents for signature, or if your HIPAA setup has already been approved. Those are hard to rebuild, and the peace of mind has value.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Give yourself twenty minutes with the 60-day check from the top of this page. Write each form beside the job it does, and the right section will more or less pick itself.
 

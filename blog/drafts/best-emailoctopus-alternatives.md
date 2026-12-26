@@ -20,7 +20,7 @@ Its homepage says it does email marketing and "nothing else." That's a lovely pr
 - Want to stay free? Sender's plan holds 2,500 people too, with 5,000 more emails a month and automations included.
 - We've added a one-page handover note you can copy, so the newsletter survives a change of tool or a change of editor.
 
-## When do you need an EmailOctopus alternative?
+## When to look for an EmailOctopus alternative
 
 You can usually hear it when a newsletter outgrows its tool. Find the sentence that sounds like your team.
 
@@ -155,7 +155,7 @@ With over 300 connections, [Mailchimp](https://mailchimp.com/) can often link to
 
 **Look elsewhere if** price brought you to EmailOctopus. Standard is more than three times as much at 5,000 contacts, and unsubscribed people count until you archive them.
 
-## What should a newsletter handover note include?
+## What to include in a newsletter handover note
 
 Newsletters often stop when the person who runs them moves on. This page takes ten minutes to fill in, and it helps you just as much if you're the one changing tools. Copy it into a shared document.
 
@@ -185,7 +185,7 @@ Newsletters often stop when the person who runs them moves on. This page takes t
 
 The "next three" part is the most useful bit. An editor with three ideas in hand rarely misses a month. If you'd like a few more, we keep a list of [newsletter ideas](/blog/newsletter-ideas).
 
-## When should you stay with EmailOctopus?
+## When to stay with EmailOctopus
 
 - You send a letter, people read it, and nobody has asked for anything more.
 - You're under 2,500 subscribers and happy on the free plan.
@@ -216,7 +216,7 @@ Download them as a file, along with the people who've unsubscribed, and upload b
 
 EmailOctopus or MailerLite, since both have nonprofit discounts and take little time to run. If appeals also need posts and forms, try Claritia during its free month and see if it saves your volunteers some evenings.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Ask the two people who help with your newsletter what they wish it could do. If you hear the same answer twice, that's the tool to try. If you hear "nothing, it's great," enjoy it.
 

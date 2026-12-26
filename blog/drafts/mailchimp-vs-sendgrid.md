@@ -23,7 +23,7 @@ That overlap is where the savings are, so it's worth a few minutes. You may find
 
 Both companies' prices are full monthly rates, read on December 22, 2026.
 
-## Which emails should you send with Mailchimp or SendGrid?
+## Marketing emails vs app emails
 
 Open your sent folder, your website and your app, and place each email in one of these rows. It takes ten minutes and it usually answers the question.
 
@@ -50,7 +50,7 @@ Before you pay for the bottom three, check whether your shop already sends them.
 
 If you don't have a developer, that settles most of it. SendGrid's main product isn't something you can set up from a dashboard alone.
 
-## Which is cheaper for newsletters, Mailchimp or SendGrid?
+## Mailchimp vs SendGrid pricing for newsletters
 
 Here are the plans that include automation, such as a welcome email. We've added Claritia at four emails a month to each person, since it charges by the email.
 
@@ -97,7 +97,7 @@ It can, with a few conditions. Mailchimp's add-on is called Transactional Email,
 
 We couldn't read the add-on's price from the pages we checked, so ask for it first. It makes the most sense if you already pay for Standard and want one supplier. If you're on Free or Essentials, a separate email API will almost always be simpler.
 
-## When should you use Mailchimp and SendGrid together?
+## When to use Mailchimp and SendGrid together
 
 Plenty of companies do this, and it's a sensible setup. Say you run a pottery studio with 1,500 contacts and a booking site your nephew built. Mailchimp Essentials is $26.50, and SendGrid's API plan is $19.95. Together that's **$46.45 a month**.
 
@@ -110,7 +110,7 @@ If you go with two tools, these habits will save you trouble:
 3. **Keep offers out of receipts.** A small "you may also like" line is tempting. People open receipts because they trust them, so it helps to leave that email plain.
 4. **Write down who owns what.** When someone replies "stop emailing me," you'll want to know which tool to open.
 
-## Is Claritia an alternative to Mailchimp and SendGrid?
+## Claritia as an alternative to Mailchimp and SendGrid
 
 Two email tools means two designs to keep in step and two bills to remember. If the same small team looks after both, [Claritia](/) may suit you better. You make the newsletter and the receipt in one place, and your app sends the receipt through the API.
 
@@ -148,7 +148,7 @@ Yes. Export your audience as a file and import it. Bring your unsubscribed peopl
 
 Mailchimp lists more than 300 integrations, Shopify among them, so search its directory for yours. With SendGrid, look for a plugin or ask your developer.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Fill in the sorting table with your own emails. If every row lands on one side, you have your answer, and you can start with that tool this week.
 

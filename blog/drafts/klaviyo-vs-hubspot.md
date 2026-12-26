@@ -23,7 +23,7 @@ The two also live at very different price levels. Klaviyo's first year for 2,500
 
 All prices are from [Klaviyo's](https://www.klaviyo.com/pricing) and [HubSpot's](https://www.hubspot.com/pricing/marketing) own pages. We read them on December 22, 2026, and we've left out short sales.
 
-## Which is better for your customer data, Klaviyo or HubSpot?
+## Customer data
 
 Think of the last email you wished you could send. What would the tool have to know to send it for you?
 
@@ -72,7 +72,7 @@ Paying HubSpot for the year brings Professional down to $800 a month, or $12,600
 
 That can still be money well spent. If one closed deal is worth $20,000 and better follow-up wins you two more a year, Professional has covered itself. A shop with a $45 average order has a much harder sum to do.
 
-## How do Klaviyo and HubSpot count contacts?
+## How Klaviyo and HubSpot count contacts
 
 Say you have 1,200 contacts. You email 900 of them, and the other 300 are suppliers, old enquiries and people who bought once by phone.
 
@@ -97,7 +97,7 @@ Set one rule before you connect them: each person gets marketing emails from one
 
 [![Klaviyo's homepage](/assets/blog/tools/klaviyo.webp)](https://www.klaviyo.com/)
 
-## Is Claritia an alternative to Klaviyo for HubSpot users?
+## Claritia as an alternative to Klaviyo for HubSpot users
 
 Many teams reading this already have HubSpot, like it, and have hit the ten-action limit. Their CRM is fine, and it's the emails and posts that keep slipping to next week.
 
@@ -133,7 +133,7 @@ Export your active contacts and your unsubscribes as two separate files. Load th
 
 That's common. We've listed nine lighter options in our [HubSpot alternatives guide](/blog/best-hubspot-alternatives), including a few that cost under $20 a month.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Write down three emails you'd send this month if the setup were already done. Beside each one, note the fact it depends on and which system holds that fact today. The system that shows up most is the one your email should sit next to.
 

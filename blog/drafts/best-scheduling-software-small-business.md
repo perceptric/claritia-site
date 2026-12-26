@@ -45,7 +45,7 @@ Most tools here handle a basic booking page. These five checks show which one fi
 - **Calendar and video links.** Google Calendar or Outlook, plus a meeting link on each booking.
 - **Ease for clients.** A booking page that works on a phone in the client's time zone.
 
-## What are the 8 best scheduling software tools for small business in 2026?
+## The 8 best scheduling software tools for small business in 2026
 
 | Tool | Best for | Free plan | Paid from | How you're charged |
 |---|---|---|---|---|
@@ -323,7 +323,7 @@ It detects time zones, sends email and SMS reminders, supports group, collective
 - **Pro:** $6.99 a seat a month billed yearly ($9.99 monthly).
 - **Business:** $29 a month billed yearly for three seats ($36 monthly).
 
-## Which scheduling software should your small business pick?
+## How to pick scheduling software for your small business
 
 - If clients find you through your website and you want their details and the booking in one step, pick [Claritia](/).
 - If you run sessions that need intake forms and payment up front, pick [Acuity Scheduling](https://acuityscheduling.com/).
@@ -357,7 +357,7 @@ Connect every calendar your team uses, so the tool hides times that are already 
 
 *In Claritia you connect your calendar and set working hours, a buffer and notice.*
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Build a booking form for your business in a few minutes.
 

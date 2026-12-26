@@ -39,7 +39,7 @@ It is the opposite of outbound, where your team picks people and contacts them f
 
 Most advice stops at step 2. Small teams often win the most at steps 4 to 6.
 
-## Which channels bring inbound leads?
+## Inbound lead generation channels
 
 You don't need every channel. Pick the ones your buyers use and you can keep up with.
 
@@ -71,7 +71,7 @@ Posts from founders and team members, and helpful answers in the places your buy
 
 Ads bring traffic quickly while slower channels grow. Send that traffic to a page with one offer and one form.
 
-## How do forms help with inbound lead generation?
+## How forms help with inbound lead generation
 
 The form is where a visitor becomes a lead, so a small fix here helps every channel above.
 
@@ -126,7 +126,7 @@ In Claritia, each form submission can start an email workflow. It can send an em
 
 Keep follow-up short and in your own voice. Stop it as soon as the lead books or replies.
 
-## What are common inbound lead generation mistakes?
+## Common inbound lead generation mistakes
 
 ### 1. Chasing traffic and ignoring the form
 
@@ -152,7 +152,7 @@ You can't double down on a channel you can't measure.
 
 A student and a buyer at a 200-person company need different paths.
 
-## Which tools can you use for inbound lead generation?
+## Tools for inbound lead generation
 
 ### 1. Claritia
 
@@ -208,7 +208,7 @@ Answer the questions your buyers search for, keep the form short, and make sure 
 
 Inbound leads are usually warmer, while outbound lets you pick exactly who to reach. Many B2B teams use both. Read [inbound vs outbound leads](/blog/inbound-vs-outbound-leads) for a full comparison.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Start with a short form that sends each lead to one owner and starts a follow-up email on the spot, so every good lead hears from you fast.
 

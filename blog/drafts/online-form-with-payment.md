@@ -22,7 +22,7 @@ Choosing gets easier once you know two things: which payment service you already
 
 All prices come from each company's own page, read on December 22, 2026.
 
-## Which payment processors work with online forms?
+## Payment processors that work with online forms
 
 A **payment processor** is the company that charges the card and sends the money to your bank. The form passes the amount along. If you already take cards through one of these, it makes sense to stay with it, so your records and payouts remain in one place.
 
@@ -37,7 +37,7 @@ A **payment processor** is the company that charges the card and sends the money
 
 Cognito Forms and Jotform both take payments, but their pricing pages don't say which processors they work with. It's a quick question for their support teams before you build anything.
 
-## How do the best online forms with payment compare?
+## The best online forms with payment compared
 
 | Tool | First plan with payments | Fee the form tool adds |
 |---|---|---|
@@ -192,7 +192,7 @@ Often, yes. Claritia works out prices on every plan and charges them from Growth
 
 Pick a form that calculates the total and can charge part of it. That's what the catering example above does, and it saves you from writing the same quote by email again and again.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Write down your processor and your busiest month's number of payments. Those two facts will usually cut this list to two names. Build the same small form in both, pay yourself a dollar, and keep whichever felt clearer.
 

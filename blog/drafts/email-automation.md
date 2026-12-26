@@ -34,7 +34,7 @@ Nearly every workflow, in any tool, is made of the same five parts.
 
 The trigger is the part to think about hardest. It has to be something your tool can truly see. An email tool knows when someone joins a list or clicks a link. It only knows about an order if your store is connected, and it won't know somebody phoned you unless a person tells it.
 
-## What are 9 examples of email automation workflows?
+## 9 examples of email automation workflows
 
 | | Workflow | Trigger | Emails |
 |---|---|---|---|
@@ -48,7 +48,7 @@ The trigger is the part to think about hardest. It has to be something your tool
 | 8 | Start a new client well | Makes a payment | 2 |
 | 9 | Win people back | Fits a "gone silent" group | 2 |
 
-## Which email automation workflows can you use for new contacts?
+## Email automation workflows for new contacts
 
 ### 1. Welcome email workflow
 
@@ -102,7 +102,7 @@ Say your newsletter links to a page about the Saturday class. Everyone who click
 
 Keep it for links that show real intent, such as prices or dates. Following up on every click would feel like being watched.
 
-## Which email automation workflows can you use for customers?
+## Email automation workflows for customers
 
 ### 5. First purchase thank-you workflow
 
@@ -159,13 +159,13 @@ The hour after paying is when people wonder if they made a good choice. Tell the
 
 It's the one people tend to put off, and it keeps your list healthy. We've written [seven re-engagement emails](/blog/re-engagement-email) for it, including a kind last one.
 
-### Do you need an abandoned cart email workflow?
+### Abandoned cart email workflow
 
 If you sell online, a cart reminder belongs on your list too. It needs a tool that can see your checkout. For Shopify stores, Claritia has a trigger that fires when a shopper has typed their email at checkout and hasn't finished an hour later.
 
 It can't do this for WooCommerce, Wix or other stores, and it won't notice someone who only looked at a product. Klaviyo and Omnisend go deeper for online stores and have texts built in. Our [abandoned cart email guide](/blog/abandoned-cart-email) has eight examples and compares the tools.
 
-## How many emails do email automation workflows send?
+## How many emails these workflows send
 
 It's easy to worry that nine workflows will flood people. Here's a normal month for Anvil & Edge, with numbers we've made up to show the sums.
 
@@ -184,7 +184,7 @@ It's easy to worry that nine workflows will flood people. Here's a normal month 
 
 Its newsletter goes to 2,000 people four times a month, which is 8,000 emails. So the workflows add about an eighth on top, and each one arrives when it's most useful.
 
-## Which email automation workflow should you set up first?
+## Email automation workflow to set up first
 
 | If your week mostly looks like… | Begin with | Then add |
 |---|---|---|
@@ -224,7 +224,7 @@ You describe what you want, for example: "When someone fills in the quote form, 
 
 For Anvil & Edge, the 9,010 emails a month from its newsletter and workflows fit inside Growth at $49. Texts are possible too, through your own Twilio account.
 
-## What are common email automation mistakes?
+## Common email automation mistakes
 
 ### 1. Sending one person two workflows on the same day
 
@@ -268,7 +268,7 @@ They don't have to. Write each one as if it's going to a single person you like,
 
 A newsletter goes to everyone on a day you choose. An automated email goes to one person when they do something. Most businesses need both.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Choose the row in "Which should you build first?" that sounds like your week. Write that one email today, in plain text, and read it aloud before you go anywhere near a tool.
 

@@ -20,7 +20,7 @@ That changes what goes in the emails. This guide sets out six stages of a long d
 - Pause marketing emails once a salesperson is talking money with someone.
 - You don't need lead scores to begin with. A click on your price page is a clear enough signal to pick up the phone.
 
-## Who reads B2B marketing emails?
+## Who reads B2B marketing emails
 
 Martina runs facilities for a company with six offices. She found Copperline, she likes it, and she controls none of the budget. Here's who she has to win over.
 
@@ -33,7 +33,7 @@ Martina runs facilities for a company with six offices. She found Copperline, sh
 
 You may only ever have Martina's address. That's fine, as long as you give her things to pass along. It's also worth asking her, "Who else will want to see this?" You'll find out how the decision gets made, and you'll have a second name if she changes jobs.
 
-## What are the stages of B2B email marketing?
+## Stages of B2B email marketing
 
 | Stage | What they're thinking | What to send | How often | Who sends it |
 |---|---|---|---|---|
@@ -44,13 +44,13 @@ You may only ever have Martina's address. That's fine, as long as you give her t
 | 5. On hold | "Next year, maybe" | A polite pause, then a check-in | Once a quarter | Sales |
 | 6. Signed | "Did we choose well?" | What happens next, then early renewal help | Set dates | Whoever looks after them |
 
-## What B2B emails should you send to people who aren't ready to buy?
+## Stage 1: Emails for people who aren't ready to buy
 
 Most of your list is here, and most of it will stay here for a while. One short email a month is enough. Its only task is to make sure they think of you on the day a master key goes missing.
 
 Write about things that happened at work. A locksmith's bill, a door that everybody props open, or a question a customer asked on Tuesday will all do. Company news can wait, unless it changes something for the reader.
 
-## What B2B emails should you send to new leads?
+## Stage 2: Emails for new leads
 
 Someone downloads a checklist or signs up for a talk. They've noticed something, and they'd like to know how serious it is before they mention it to anyone.
 
@@ -74,7 +74,7 @@ Someone downloads a checklist or signs up for a talk. They've noticed something,
 
 Two more emails can follow over the next two weeks: what others found on the same walk, then a short story from one building. Keep the sales call out of all three. She's still working out whether there's a problem at all.
 
-## What B2B emails should you send to leads who are comparing options?
+## Stage 3: Emails for leads who are comparing options
 
 By now she has three browser tabs open. You'll stand out by answering the two things most companies dodge, which are the price and the drawbacks.
 
@@ -99,7 +99,7 @@ By now she has three browser tabs open. You'll stand out by answering the two th
 
 The button leads to a list of questions that would be fair to any supplier, including Copperline. If you can't publish prices, share a real range or a typical total. Leaving it blank tends to make people assume the worst.
 
-## What B2B emails should you send to help a buyer get approval?
+## Stage 4: Emails that help a buyer get approval
 
 This is where deals slow down, and it often happens out of your sight. Ask when the meeting is, then write the page she'd otherwise have to write herself on Wednesday night.
 
@@ -130,7 +130,7 @@ The sums are easy to follow: 48 doors at $1,100 each is $52,800, and three years
 
 It also names a risk before anyone else can. Someone in that meeting is going to ask what could go wrong, and Martina will look well prepared.
 
-## What B2B emails should you send when a deal goes quiet?
+## Stage 5: Emails for a deal that goes quiet
 
 Budgets freeze and people go on leave. After a few weeks without a word, it's kinder to put the project down gently than to send a fourth "just checking in."
 
@@ -153,7 +153,7 @@ Budgets freeze and people go on leave. After a few weeks without a word, it's ki
 
 Then keep the promise. Set the January reminder the moment you press send, and move her back to the monthly note in between. Our [sales follow-up emails](/blog/sales-follow-up-email) have more wording for earlier in the silence.
 
-## What B2B emails should you send to new customers?
+## Stage 6: Emails for new customers
 
 The weeks after signing are when a buyer wonders whether they've made a mistake in front of their colleagues. A few dated emails can settle that:
 
@@ -162,13 +162,13 @@ The weeks after signing are when a buyer wonders whether they've made a mistake 
 - **Day 30:** "What's annoying about it?" You want to hear it now, while it's small.
 - **Three months before renewal:** what they've used, what they haven't and what the next year will cost. Nobody in Finance likes a surprise invoice.
 
-## When should you stop sending B2B marketing emails?
+## When to stop sending B2B marketing emails
 
 Picture Ulrich sending a full-price quote on Tuesday morning. On Tuesday afternoon, Martina gets a newsletter offering 15% off. Now he has an awkward call to make.
 
 The fix is one shared rule: when a salesperson opens a deal with someone, promotions stop for that person until it's won, lost or on hold. The monthly note can carry on, since it isn't selling. Agree on who flips the switch, because if it's everyone's job it won't get done.
 
-## When should you call a B2B lead?
+## When to call a B2B lead
 
 Some teams use lead scoring, which gives points for each click and visit. Claritia doesn't do that, and with a few dozen live deals you may not miss it. These four signals say plenty by themselves:
 
@@ -225,7 +225,7 @@ It happens often in a seven-month decision. Ask for a second name in stage 3, an
 
 You need different pages more than different emails. Write one for Finance and one for IT, and let your main contact pass them along. Separate email series can come later, when you have enough of each to make it worthwhile.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Call the last three customers who signed and ask: "What did you have to send to your boss to get this approved?" Whatever they tell you is your stage 4 email, nearly written.
 

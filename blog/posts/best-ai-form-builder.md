@@ -47,7 +47,7 @@ Most AI builders make a decent first draft. These five checks tell them apart:
 - **AI limits by plan.** Check how many AI uses each plan includes.
 - **Price.** Look at what you pay for the form tool as a whole.
 
-## What are the 8 best AI form builders in 2026?
+## The 8 best AI form builders in 2026
 
 | Tool | Best for | Free plan | Paid from | What the AI does |
 |---|---|---|---|---|
@@ -373,7 +373,7 @@ It depends on the tool. Most AI builders draft the questions first. In Claritia,
 
 Look past the first draft. Check how many AI uses your plan includes and what happens to each answer after the form.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Describe your form in one sentence and let Claritia build it.
 

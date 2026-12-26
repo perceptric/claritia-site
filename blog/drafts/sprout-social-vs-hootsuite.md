@@ -59,7 +59,7 @@ Seven hours a month across three people is roughly half an hour each per week. I
 
 Your own numbers will differ, and that's fine. What helps is having the figure in mind while you're on the trial, because then you know what you're looking for.
 
-## Which has a better inbox, Sprout Social or Hootsuite?
+## Social inbox
 
 **Hootsuite is enough for most small inboxes, and Sprout is stronger for a service team.**
 
@@ -71,7 +71,7 @@ Sprout's Standard plan has an inbox too, along with review management. On Profes
 
 The ferry company would be well served by Hootsuite here. A hotel chain that lives on its reviews might feel the other way.
 
-## Which is better for social listening, Sprout Social or Hootsuite?
+## Social listening
 
 It's easy to mix up two things that sound alike, so let's separate them.
 
@@ -81,7 +81,7 @@ It's easy to mix up two things that sound alike, so let's separate them.
 
 For a small team, monitoring usually does the job. If a salesperson starts talking about listening, ask for the full monthly price in writing before you get attached to it.
 
-## Which social networks do Sprout Social and Hootsuite support?
+## Supported social networks
 
 **Sprout is clearer about this.** Its integrations page describes publishing or scheduling for Facebook, Instagram, TikTok, YouTube, Pinterest, Threads, Bluesky, Snapchat and Reddit, and it covers LinkedIn company pages and X as well.
 
@@ -89,7 +89,7 @@ For a small team, monitoring usually does the job. If a salesperson starts talki
 
 Hootsuite's publishing page has questions about scheduling to Instagram, Facebook, X, TikTok, Threads and Bluesky. LinkedIn and YouTube only come up in passing on that page, and we didn't see Pinterest. It may well support all of them. If one of those matters to you, connect it on day one of the trial, so you find out before you pay.
 
-## How do the Sprout Social and Hootsuite free trials compare?
+## Sprout Social vs Hootsuite free trials
 
 Sprout gives you 30 days and doesn't ask for a card. Hootsuite gives you 14, and regular billing starts when they end unless you've canceled. Hootsuite's trial also limits you to 10 to 20 posts a day and leaves out bulk scheduling.
 
@@ -103,7 +103,7 @@ If you'd like to try both, it helps to begin with Hootsuite. By the time its two
 - **One person looks after a dozen accounts or more:** Hootsuite Professional, at $199, against $299 for the same setup at Sprout.
 - **You post a few times a week and get a few comments a day:** neither, for now. Our [list of Buffer alternatives](/blog/best-buffer-alternatives) starts from tools that cost a fraction of this.
 
-## Is Claritia an alternative to Sprout Social and Hootsuite?
+## Claritia as an alternative to Sprout Social and Hootsuite
 
 Plenty of small teams look at these two because their marketing feels scattered, with posts in one place and the newsletter in another. A bigger social tool won't fix that part.
 
@@ -141,7 +141,7 @@ Sprout shows a monthly price for Essentials only, which is $69. Hootsuite says m
 
 Then the choice gets much easier. Have that person do the publishing, and send everyone else a report once a month. One Hootsuite seat with an inbox is $99, which is a third of what three seats cost.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 For the next seven days, ask whoever answers messages to keep a tally and note roughly how long it takes. Multiply the hours by four, and hold the result against the table above. You'll know quite quickly which side of the line you're on.
 

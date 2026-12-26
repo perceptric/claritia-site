@@ -23,7 +23,7 @@ It's a helpful saving and a fairly small one. Several other email tools take off
 - GetResponse takes 50% off its monthly plans for charities, MailerLite takes 30% off, Moosend 25% and EmailOctopus 20%.
 - The free plan holds 250 contacts and 500 sends a month, so most groups outgrow it in their first season.
 
-## How much does Mailchimp cost for nonprofits?
+## Cost of Mailchimp for nonprofits
 
 [![Mailchimp's home page](/assets/blog/tools/mailchimp.webp)](https://mailchimp.com/)
 
@@ -92,7 +92,7 @@ You can paste this into the form and change the details:
 
 Already paying? Ask anyway. You won't get past months back, though a lower bill from now on is still worth ten minutes.
 
-## What are the limits of Mailchimp for nonprofits?
+## Limits of Mailchimp for nonprofits
 
 **The free plan is small.** It covers 250 contacts, 500 emails a month and 250 a day, with one login. Writing twice a month to 250 people uses all of it. When you reach a limit, sending stops until the next month or an upgrade.
 
@@ -102,7 +102,7 @@ Already paying? Ask anyway. You won't get past months back, though a lower bill 
 
 Our [Mailchimp pricing guide](/blog/mailchimp-pricing) explains the extra charges in more detail.
 
-## Which email tools have nonprofit discounts?
+## Email tools with nonprofit discounts
 
 Here's the same comparison with each company's nonprofit offer taken off. All prices are billed monthly.
 
@@ -126,7 +126,7 @@ A few things the table can't show:
 - **Mailchimp** connects to a lot of other software, with more than 300 integrations. If your donor system already links to it, that's a strong reason to stay.
 - **HubSpot** takes [40% off for eligible nonprofits](https://www.hubspot.com/nonprofits), arranged through its sales team. It's a much bigger system, better suited to a charity with paid marketing staff.
 
-## Is Claritia an alternative to Mailchimp for nonprofits?
+## Claritia as an alternative to Mailchimp for nonprofits
 
 If email is the only thing you need, one of the first four tools in that table will cost you less than we do. We don't list a nonprofit discount, and you're welcome to ask at hello@tryclaritia.com.
 
@@ -164,7 +164,7 @@ Of the ones we compared, GetResponse does, with 50% off every monthly plan for c
 
 Once or twice a month is a comfortable start for most. Our guide to [email marketing for nonprofits](/blog/email-marketing-for-nonprofits) has a year of ideas to fill those slots.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Open your audience in Mailchimp and count three groups: subscribed, unsubscribed and never subscribed. Those three numbers tell you which row of the table you belong in, and whether a cleanup should come before the form.
 

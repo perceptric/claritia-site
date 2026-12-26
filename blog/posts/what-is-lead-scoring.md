@@ -39,7 +39,7 @@ Most scoring follows the same six steps, in a spreadsheet or in a CRM:
 5. **Set thresholds.** Decide what score makes a lead hot, warm or cold, and what happens at each level.
 6. **Check it against results.** After a month or two, see which scores became meetings and deals, and adjust the points.
 
-## What are the types of lead scoring?
+## Types of lead scoring
 
 ### 1. Fit score
 
@@ -67,7 +67,7 @@ Predictive scoring, sometimes called AI lead scoring, skips the hand-written rul
 
 It needs history to learn from. In HubSpot, for example, an AI score needs at least 50 contacts to train on, with 25 that converted and 25 that didn't. A new team with few deals is better off with simple rules.
 
-## What is an example of a lead scoring model?
+## Example of a lead scoring model
 
 Here's a starting model for a small B2B team. Change the rules to match your own customers.
 
@@ -107,7 +107,7 @@ A score sitting in a CRM field does nothing. It pays off when each threshold sta
 
 Speed matters most at the top. A hot lead who waits a day may already be talking to someone else.
 
-## What are the best practices for lead scoring?
+## Lead scoring best practices
 
 ### 1. Start with five to ten rules
 
@@ -129,7 +129,7 @@ When both teams sign off on what "hot" means, reps trust the leads they get.
 
 Compare scores with meetings held and deals won, then move the points.
 
-## What are common lead scoring mistakes?
+## Common lead scoring mistakes
 
 ### 1. Scoring everything
 
@@ -147,7 +147,7 @@ Leads who were active a year ago stay "hot" forever.
 
 If nothing happens when a lead turns hot, the scoring work was wasted.
 
-## Which tools can you use for lead scoring?
+## Tools for lead scoring
 
 Lead scoring is built into many CRMs, often on their higher plans. For prices and more tools, see our list of the [best lead scoring software](/blog/best-lead-scoring-software).
 
@@ -197,7 +197,7 @@ Lead qualification decides whether a lead is worth sales time. Lead scoring is o
 
 If a rep can read every lead each day, a few clear questions on your form may be enough. Scoring earns its place when leads pile up faster than your team can read them.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Write five fit rules, five interest rules and a few negative ones. Set three thresholds, decide what happens at each, and check the results after a month.
 

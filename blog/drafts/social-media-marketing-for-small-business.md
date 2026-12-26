@@ -20,7 +20,7 @@ That's the whole job. The rest of this guide shows you how to do each part, usin
 - Replies count as marketing. Leave ten minutes a day for them.
 - Free tools are enough for many businesses. Paid ones start to earn their price when you have several accounts or a helper.
 
-## What can social media do for a small business?
+## What social media can do for a small business
 
 It does three things well. People find out you exist, they see proof that you're good, and they remember you when they finally need you. Think about shoe repair: nobody follows a cobbler because their heel broke today. They follow because the work is lovely to watch, and then one day their heel breaks.
 
@@ -171,7 +171,7 @@ Our shoe shop could happily stay on Meta Business Suite for its first few months
 
 Claritia writes a version of your news for LinkedIn, Instagram, X and Facebook, then waits for your approval. It doesn't post to TikTok, YouTube or Pinterest, so choose Buffer or Metricool if those are your main stage.
 
-## Should a small business use AI to write social media posts?
+## Using AI to write social media posts
 
 It's a good helper for first drafts, especially on a day when you're tired. It can't know that Dee guards the green thread, though, and details like that are what people come back for. Try giving it the real story in one or two sentences, and let it do the shaping.
 
@@ -214,7 +214,7 @@ You can share the same idea, and it helps to change the words. A LinkedIn reader
 
 Keep the goal in view, because quiet followers buy things too. Then try showing more people and more finished work, and ask a real question at the end of a post now and then.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Open your phone and find one photo of work you're proud of. Write two sentences under it: what it was, and why it mattered to the person who asked for it. That's your first post, and it's better than a perfect plan you haven't begun.
 

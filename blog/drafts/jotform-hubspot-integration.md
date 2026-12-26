@@ -20,7 +20,7 @@ The connecting part is short. What takes a little thought is deciding which of t
 - Jotform's pages don't say which plan the connection needs, so try it on the free Starter plan first.
 - Moving the lead is half the work. Someone, or something, still has to write back.
 
-## What should a Jotform form create in HubSpot?
+## What to create in HubSpot from a Jotform form
 
 Let's use a wedding venue, a converted barn that takes bookings two years ahead. It has four forms on its website, and each one means something different to the team.
 
@@ -35,7 +35,7 @@ If words like "deal" and "ticket" are new to you, here's the short version. A co
 
 It's tempting to tick every box so nothing gets missed. Try to hold back. When 200 brochure readers all have a deal, your forecast says you're about to sell 200 weddings, and nobody trusts the number again.
 
-## What do you need for the Jotform HubSpot integration?
+## What you need for the Jotform HubSpot integration
 
 **In HubSpot,** create any fields you'll need. HubSpot calls them properties. For the barn that's the wedding date, the guest count and the couple's second name.
 
@@ -158,7 +158,7 @@ Create the property in HubSpot, then look for it while you're mapping. Early use
 
 If you already pay for HubSpot and your forms are short, a HubSpot form saves you a connection. Our [guide to HubSpot forms](/blog/hubspot-forms) explains what they can do, and there are [other form tools for HubSpot](/blog/best-hubspot-forms-alternatives) too.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Take your busiest form and decide which of the four records it should create. Connect that one, send two test submissions with the same email, and look at what HubSpot made of them. When you're happy, the other forms will go much faster.
 

@@ -130,7 +130,7 @@ If opening Zoho feels like office work to you, [Flodesk](https://flodesk.com/) m
 
 **What you'd give up:** nine logins, contact scoring and an easy link to sales records. Look at how it charges in [Flodesk pricing](/blog/flodesk-pricing) before you add colleagues.
 
-## What should you check before you leave Zoho Campaigns?
+## What to check before you leave Zoho Campaigns
 
 An email tool that's been around for a few years tends to have other things leaning on it. Spend 20 minutes looking for these, so nothing breaks on a Friday.
 
@@ -142,7 +142,7 @@ An email tool that's been around for a few years tends to have other things lean
 
 That fifth one is worth reading twice. If you're unsure which line belongs to what, ask whoever set up your email before you delete anything.
 
-## Who should stay with Zoho Campaigns?
+## Who should stay with Zoho Campaigns
 
 - **Zoho CRM users.** Having leads and newsletters under one roof is what you're paying so little for.
 - **Teams of six to ten.** Standard lets all of you in for $17 at 2,500 contacts. MailerLite would need its Power plan, at $49.
@@ -173,7 +173,7 @@ That depends on what you're used to. It has a drag-and-drop editor and more than
 
 Allow a weekend for a list, two templates and a welcome email. Add another week if you have branching workflows, because you'll want to test each path. Our guide to [email marketing costs](/blog/email-marketing-cost) can help you budget for the overlap while you pay for both.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 This week, write down each time you do something by hand because Zoho and another app don't talk. Add up the minutes on Friday and compare them with the chart. You'll have your answer in one number.
 

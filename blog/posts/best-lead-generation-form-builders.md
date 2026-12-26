@@ -45,7 +45,7 @@ Field types matter less than what happens after the form. Check these five thing
 - **Free plan limits.** How many leads you can collect before you pay.
 - **Price as you grow.** What the bill looks like when leads double.
 
-## What are the 8 best lead generation form builders in 2026?
+## The 8 best lead generation form builders in 2026
 
 | Tool | Best for | Free plan | Paid from | What happens after submit |
 |---|---|---|---|---|
@@ -366,7 +366,7 @@ Some can. Paperform has an appointment field and Fillout has scheduling forms. C
 
 Claritia connects to HubSpot on Growth. Fillout, Jotform, Paperform and Typeform also offer HubSpot connections. HubSpot's own forms add leads straight to its CRM.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Start with one short form on the free plan and see how many leads reply to your first follow-up.
 

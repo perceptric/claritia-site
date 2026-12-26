@@ -20,7 +20,7 @@ Flodesk is easy to love. The emails are lovely, and the bill never moves. That s
 - Flodesk does have automations, on both paid plans. You don't need to leave to get a welcome series.
 - Past 5,000 subscribers, most of the tools here cost more than Flodesk. If that's you, staying may be wise.
 
-## When is Flodesk cheaper than Flodesk alternatives?
+## When Flodesk is the cheaper choice
 
 We lined up each tool's month-to-month price for 1,000 people, then looked for the list size where Flodesk's $46 beats it. Paying Flodesk yearly brings it to $38, so those points come a little sooner.
 
@@ -38,7 +38,7 @@ Squarespace is missing because it charges by emails, from $8 a month for 500. Al
 
 Now add people. A wedding florist with 700 names on her list wants her business partner to log in too. On [Flodesk](https://flodesk.com/pricing) that means Everything, at $99. MailerLite includes three seats for $19, so she'd keep $80 a month, or $960 a year.
 
-## When should you stay with Flodesk?
+## When to stay with Flodesk
 
 You may well be in the right place already. Flodesk is a very good deal if:
 
@@ -49,7 +49,7 @@ You may well be in the right place already. Flodesk is a very good deal if:
 
 Our [Flodesk pricing guide](/blog/flodesk-pricing) goes deeper on when each plan pays off.
 
-## What are the 8 best Flodesk alternatives?
+## The 8 best Flodesk alternatives
 
 ### 1. Claritia
 
@@ -190,7 +190,7 @@ Taste decides this one. If your website is on Squarespace, its emails will match
 
 Flodesk suits a brand that wants pretty updates. beehiiv suits a newsletter that hopes to earn from readers or ads. We list more choices in [beehiiv alternatives](/blog/best-beehiiv-alternatives).
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Write down two numbers: how many people are on your list, and how many of you need to log in. Under 2,500 and more than one person, and you've a good reason to try something else.
 

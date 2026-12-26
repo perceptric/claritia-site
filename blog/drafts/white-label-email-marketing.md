@@ -45,7 +45,7 @@ One question settles it for most agencies: will your clients ever log in?
 
 If you're in one of the last two rows, a rebranded login would cost you money every month for a screen nobody opens.
 
-## What can you rebrand in each white label email marketing tool?
+## What you can rebrand in each tool
 
 This table sticks to what each company's own page says. "Not stated" means we couldn't find it, so it's a good question for their sales team.
 
@@ -61,7 +61,7 @@ This table sticks to what each company's own page says. "Not stated" means we co
 
 We read all of these pages on December 22, 2026, and prices are billed monthly. We compared what the pages promise. We didn't open an account with each one.
 
-## Which email marketing tools can carry your agency's brand?
+## Email marketing tools that carry your agency's brand
 
 ### 1. HighLevel
 
@@ -94,7 +94,7 @@ Private labeling, client billing with your own markup, and templates you can sha
 
 **Before you choose it:** there's a white label page in the site's menu, and the pricing page we read doesn't explain what it changes or costs. Two questions to send them: what will my client see at login, and do all my clients' contacts count toward one limit?
 
-## Which email marketing tools can remove their own branding from emails?
+## Email marketing tools that remove their own branding
 
 ### 4. Mailjet
 
@@ -122,7 +122,7 @@ Its page describes the Professional plan ($110 a month) as one for agencies and 
 
 **Before you choose it:** we found no newsletter automations on its page, so you'd want another tool for marketing campaigns.
 
-## Which email marketing tool can send emails in each client's brand?
+## Email marketing tools for each client's brand
 
 ### 7. Claritia
 
@@ -143,7 +143,7 @@ It earns its place when you're the one writing. You type "remind owners about sp
 
 **Before you choose it:** each client's brand needs its own workspace, and one plan covers one workspace. So you'd budget for one plan per client. We don't list an agency discount, but you're welcome to ask at hello@tryclaritia.com.
 
-## How much does white label email marketing cost for six clients?
+## Cost of white label email marketing for six clients
 
 Say your agency looks after six veterinary clinics. Each has 1,500 pet owners on its list and sends two emails a month, so that's 3,000 emails a clinic and 18,000 in all.
 
@@ -170,11 +170,11 @@ note: HighLevel charges for emails and texts on top. Claritia is one Growth plan
 
 So past six clients, HighLevel's fixed fee is the lower one before email charges. You could also have each client pay for their own plan, which is what our [email guide for agencies](/blog/email-marketing-for-agencies) recommends. Then nothing lands on your card.
 
-### How many clients do you need to make money reselling HighLevel?
+### Clients you need to make money reselling HighLevel
 
 HighLevel's Founder plan is $497. If you charged clients $99 a month for access, five of them would bring in $495, which is $2 short. The sixth takes you to $594, leaving $97 before email and text charges. It's worth doing this sum with your own price before you announce anything.
 
-## Where can another brand still appear in white label email marketing?
+## Where another brand can still appear
 
 Even a good white label setup can have gaps. Go through these with a trial account open, because a sales page won't usually mention them.
 
@@ -208,7 +208,7 @@ And here's a message you can send to any vendor on your list:
 
 If the answers come back clear and quick, that tells you something about the support your clients would get.
 
-## Who should be the sender of a white label email?
+## Who should be the sender of a white label email
 
 Always the client's. White label is about the software, and the person reading an email should know who it's really from. The [FTC's guide to US rules](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) asks for a truthful sender, a postal address and a way to unsubscribe. So the vet clinic's name and address go in the vet clinic's emails. For anything you're unsure about, a lawyer can check your template once and save you worrying.
 
@@ -234,7 +234,7 @@ One plan covers one workspace, and each client brand needs a workspace of its ow
 
 [Sendible](https://www.sendible.com/pricing) offers white label as a paid extra on its Elite and Enterprise plans, which start at $299 a month. It handles social posts and doesn't send email campaigns, so you'd pair it with something from this page.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Write your clients' names in a column. Beside each one, note the last time they logged in to anything you manage. If the column is mostly blank, you can skip the expensive kind of white label and put that money into better emails.
 

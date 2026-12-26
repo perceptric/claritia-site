@@ -21,7 +21,7 @@ A webinar shows off both sides of this choice, because it needs an event and a f
 - After the event, ActiveCampaign can do more: a sales pipeline, reports that tie emails to sales and content that changes by reader.
 - GetResponse has unlimited sending. ActiveCampaign allows ten to fifteen emails a month per contact.
 
-## What emails should you send before and after a webinar?
+## Emails to send before and after a webinar
 
 Our example is a bookkeeper who teaches a free session called "Five receipts you can stop saving." She has 5,000 contacts and hopes for 200 sign-ups.
 
@@ -38,7 +38,7 @@ Our example is a bookkeeper who teaches a free session called "Five receipts you
 
 Eight emails sounds like a lot. Most go to the 200 who signed up, though, so her full list hears from her once or twice.
 
-### How do webinars work in GetResponse and ActiveCampaign?
+### Webinars in GetResponse and ActiveCampaign
 
 **In GetResponse**, she builds the sign-up page, opens the room and presents, all from the same place. Two things to check in the trial are how it shows who came and who didn't, and how many guests a session allows. The pricing page doesn't cover either.
 
@@ -46,7 +46,7 @@ Eight emails sounds like a lot. Most go to the 200 who signed up, though, so her
 
 [![GetResponse's homepage](/assets/blog/tools/getresponse.webp)](https://www.getresponse.com/)
 
-### What are examples of webinar follow-up emails?
+### Examples of webinar follow-up emails
 
 This one goes to people who signed up and didn't make it. It's worth sending kindly, because life gets in the way and they were interested enough to register.
 
@@ -74,7 +74,7 @@ And this one goes to people who came and clicked something.
 >
 > [Your name]
 
-## Which is cheaper, GetResponse or ActiveCampaign?
+## GetResponse vs ActiveCampaign pricing
 
 Both companies offer a price for yearly billing, and ActiveCampaign shows only that one, so we'll use yearly for both.
 
@@ -95,13 +95,13 @@ ActiveCampaign wins at 1,000 contacts, and by a little. After that, GetResponse 
 
 You may not need those exact plans. Without webinars, [GetResponse's](https://www.getresponse.com/pricing) Marketer plan has unlimited automations for $77.90 at 5,000 contacts. And if you only want automation, [ActiveCampaign's](https://www.activecampaign.com/pricing) Starter is $79 at the same size. That's near enough to call even.
 
-### Does ActiveCampaign limit how many emails you can send?
+### ActiveCampaign email limits
 
 For our bookkeeper, let's count a busy month. Four newsletters to 5,000 people is 20,000 emails. The invitation is another 5,000, and the repeat to people who didn't open it adds up to 5,000 more. The other emails go to 200 people or fewer, so allow 1,000 for all of them. That's about 31,000.
 
 ActiveCampaign Plus would allow her 50,000, so she's fine. You'd only feel the limit if you email everyone more than twice a week. If that's you, GetResponse takes the worry away.
 
-## Which is better for sales follow-up, GetResponse or ActiveCampaign?
+## Sales follow-up
 
 Suppose 12 people say yes to a look at their books. Some will hire her in a week, and some will wait until tax season. That slow part is where ActiveCampaign is at its best.
 
@@ -124,7 +124,7 @@ GetResponse's automation is good too. Marketer and Creator put no limit on it, a
 
 **Either one**, if you mostly want newsletters with a few automatic emails. In that case, compare lighter tools as well. Our [AWeber vs GetResponse](/blog/aweber-vs-getresponse) and [ActiveCampaign vs Brevo](/blog/activecampaign-vs-brevo) guides look at two of them.
 
-## How does Claritia help with webinar promotion?
+## How Claritia helps with webinar promotion
 
 Neither tool will write the invitation or tell LinkedIn about your session. That's the work that fills the room, and it tends to get done the night before.
 
@@ -158,7 +158,7 @@ ActiveCampaign, for anything long or personal. GetResponse handles welcome serie
 
 Both have a 14-day trial, which is enough time to run one small event from start to finish. Pick your webinar date first, then start the trial about a week before it.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Choose a topic you could teach for 25 minutes without notes, and put a date on it three weeks from now. Copy the calendar above into your own, then see which tool makes the "day after" emails easiest for you.
 

@@ -74,7 +74,7 @@ Pictures: `assets/blog/ui/ui-*.webp` are Claritia's own panels (say "sample data
 
 ## Shape
 
-Every article: a short opening that answers the question, the banner, `## Key takeaways`, then the body, `## FAQs about <keyword>` with 4 to 6 real questions, and `## How do you get started with Claritia?`. Write as long as the subject needs, usually 1,400 to 2,600 words. Add the thing
+Every article: a short opening that answers the question, the banner, `## Key takeaways`, then the body, `## FAQs about <keyword>` with 4 to 6 real questions, and `## Get started with Claritia`. Write as long as the subject needs, usually 1,400 to 2,600 words. Add the thing
 nobody else has: a price worked out at real list sizes, a chart, a copy-and-paste email, a checklist from our own product.
 
 - **Pricing:** the answer in one line, a table of plans, a chart by list size, what the bill counts, costs people miss, how
@@ -90,31 +90,39 @@ Each article must stand on its own. Never copy a paragraph from another article;
 
 ## Headings (the owner's rule)
 
-Main headings are plain questions about the keyword. The points under them are plain, numbered list headings. **Never write a
-punchy heading.** `tools/blog-check.py` stops a draft that breaks this.
+Plain and useful, like Clio's guide to SEO for lawyers (clio.com/resources/digital-marketing-lawyers/lawyer-seo). **Use a question
+only where a reader would naturally ask one. Everything else is a plain label or an action. Never write a punchy heading.**
 
-**Main headings (`##`)**
-- Ask what someone would type into Google, starting with What, Why, How, Which, When, Is, Does or Can: "How much does Later cost?"
-  "How to …" is fine too, with no "?".
-- Name the keyword or the product, so the heading makes sense alone: never "What it costs".
-- Repeat the same patterns: What is X? How does X work? Why use X? When should you use X? How to choose X. How much does X cost?
-  Is X worth it? What are the hidden costs of X? Which is cheaper, X or Y? What are common X mistakes? How does Claritia help with X?
-- Plain fixed ones: `## Key takeaways`, `## FAQs about <keyword>`, `## 3. MailerLite`, `## Step 3: Test the form`.
+**Questions: about 1 to 4 in an article, mostly near the top.** What is X? Why is X important? How does X work? Does X work for
+lawyers? Is X worth it? How much does X cost? Which should you choose, X or Y? FAQs are always questions.
 
-**Headings under them (`###`)**
-- Several points under one question become a numbered list, in short plain words: under "What are the best practices for lead
-  capture?" write "1. Keep the lead capture form short", "2. Track where each lead came from". Same for mistakes, types, tools,
-  examples, ways to save and email templates.
-- Don't repeat the question for each point. "1. Search engines", not "How does search bring inbound leads?".
+**Labels for the rest.** Say what the section is:
+
+| Write | Not |
+|---|---|
+| Lead capture best practices | What are the best practices for lead capture? |
+| Common lead capture mistakes | What are common lead capture mistakes? |
+| Types of lead capture | What are the types of lead capture? |
+| The 8 best Typeform alternatives in 2026 | What are the 8 best Typeform alternatives in 2026? |
+| Hidden costs of Typeform | What are the hidden costs of Typeform? |
+| What to look for in a Buffer alternative | What should you look for in a Buffer alternative? |
+| When to stay with Mailchimp | When should you stay with Mailchimp? |
+| Email design, Automation, Free plan (in an X vs Y article) | Which has better email design, X or Y? |
+| How Claritia helps with lead capture | How does Claritia help with lead capture? |
+
+- "How to …" is fine for something the reader does: "How to export contacts from Brevo".
+- Points under a section are short numbered headings: "1. Keep the lead capture form short", "2. Track where each lead came from".
+  A short list can stay as bullets. Steps are "Step 3: Test the form".
 - Tool reviews use `### Key features`, `### Pros`, `### Cons` and `### Pricing`. Plans are named plainly: "Typeform Basic plan".
-- Only the FAQs use questions for every `###`.
-- A short list can stay as bullets. Use list headings when each point has a sentence or more of its own.
-
-**Always**
+- Fixed ones: `## Key takeaways`, `## FAQs about <keyword>`, `## Get started with Claritia`.
+- Use the keyword in most main headings, where it reads naturally.
 - Never write about searchers or the article: no "Why people look for…", "How we chose" or "The tools side by side".
 - No wordplay, metaphors, teasers, verdicts, colons with a payoff, or made-up names from the article's example.
-- The section must answer its heading.
+- The section must match its heading, and no two main headings are the same.
 - Titles follow the same rule: "8 Best Typeform Alternatives in 2026: Features and Pricing", "Later Pricing 2027: Plans, Limits and Costs".
+
+**What else to copy from that guide:** answer the question in the first sentence under it, keep paragraphs to one to three
+sentences, explain a point with one everyday example, use bullets for things to check, and link to the next useful guide.
 
 ## Voice
 

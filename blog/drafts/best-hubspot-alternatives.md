@@ -45,13 +45,13 @@ note: HubSpot is $890 a month plus $3,000 onboarding for 2,000 marketing contact
 
 These tools don't all do the same things, so treat the chart as a sense of scale. The sections below explain what you'd get for each price.
 
-## What should you look for in a HubSpot alternative?
+## What to look for in a HubSpot alternative
 
 We looked for tools a team of one to ten could set up without a consultant. Then we compared them on five points: what they do beyond email, how the price grows, how good the automation is, how much AI help you get and how hard it is to leave.
 
 We make Claritia, so we've put it first and listed its gaps like everyone else's. We haven't scored the tools, because the right one depends on your work.
 
-## How do the best HubSpot alternatives compare?
+## The best HubSpot alternatives compared
 
 | Tool | Best for | Starts at | Free plan |
 |---|---|---|---|
@@ -272,7 +272,7 @@ A CRM is where you keep track of customers and deals. If HubSpot's CRM is the pa
 
 Also remember that HubSpot's CRM has a free version for two users. Many small teams keep that and move only the marketing, which is the expensive part.
 
-## When should you stay with HubSpot?
+## When to stay with HubSpot
 
 Stay with HubSpot if:
 
@@ -315,7 +315,7 @@ They start close together, at $20 a person for HubSpot Starter and $20 for Mailc
 
 Claritia includes social posts for LinkedIn, Instagram, X and Facebook on every plan. Klaviyo and Mailchimp have some social tools too, so check that they cover the networks you use.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Take five minutes to write down the three things you do most in HubSpot. Then find the tool above whose first strength matches your first line, and try that one before the others.
 

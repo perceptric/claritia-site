@@ -20,7 +20,7 @@ Below is one finished email from a made-up chair restorer, followed by all eight
 - Leave one slot empty until the end of the week. The best post is often about what happened after you sent the email.
 - Set aside about an hour the first time. The photos usually take longest.
 
-## What is an example of an email you can repurpose?
+## Example of an email you can repurpose
 
 Low Barn Chairs is a two-person workshop that repairs old wooden furniture. Maeve writes to 1,100 people every second Tuesday. This one goes out on June 8.
 
@@ -65,7 +65,7 @@ Copy your email into a table like this one. If a row won't stand up without the 
 
 The last row is blank on purpose. Maeve can't know on Tuesday what will come through the door on Saturday, so she holds the space.
 
-## What are examples of content repurposing?
+## Examples of content repurposing
 
 ### 1. LinkedIn post
 
@@ -170,7 +170,7 @@ This one waits, half written. It's quick to finish on Monday morning, and it'll 
 
 Timing matters less than the writing, though it's worth a look once you have a rhythm. We've gathered what the big studies say about the [best time to post on Instagram](/blog/best-time-to-post-on-instagram) and on [Facebook](/blog/best-time-to-post-on-facebook).
 
-## Can you use the same content in emails and on social media?
+## Using the same content in emails and on social media
 
 A few will, and it's rarely a problem. Someone who read Maeve's email on Tuesday might see the slides on Thursday and finally go and rock the chair. Meanwhile, most of the people who follow her on Facebook have never been on her email list.
 
@@ -183,7 +183,7 @@ A few other slips are easy to make:
 - **Pointing every post at the shop.** Only three of these eight invite people in. The others are useful or fun by themselves, so the invitations are easier to take.
 - **Forgetting to go the other way.** If the Facebook question gets 40 lovely answers, those answers are your next email.
 
-## How does Claritia help with content repurposing?
+## How Claritia helps with content repurposing
 
 The slow part is rewriting the same thought for four places. [Claritia](/platform/campaigns) can take that on. You give it the email or a report and ask for posts, and it drafts one for each network in your usual tone, then sets them on the calendar beside the email.
 
@@ -219,7 +219,7 @@ It won't get you in trouble, but it often falls flat. Links don't work in Instag
 
 It can do a good first pass, since the facts are already in your email. Read each draft for things it may have added, such as a price or a promise that isn't in the original.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Open the last email you sent and put a line under every sentence that would make sense to a stranger. Pick the best one and post it today, with a new first line. That's your first repurposed post.
 

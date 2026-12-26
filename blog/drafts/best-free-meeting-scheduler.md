@@ -44,7 +44,7 @@ Start with who you meet with, then check these five things:
 - **Calendar checks.** A tool that reads your calendar won't offer a time you've already filled.
 - **Time zones.** Guests should see times in their own time zone, so nobody does the math.
 
-## What are the 8 best free meeting schedulers in 2026?
+## The 8 best free meeting schedulers in 2026
 
 Prices checked November 2026.
 
@@ -356,7 +356,7 @@ Yes. Doodle's free plan includes one group poll, one booking page, one 1:1 link 
 
 Several do. Doodle and Rallly show poll times in each person's time zone, Cal.com detects time zones on free, and Claritia shows the visitor's time zone and language on every plan. Our guide on how to [schedule meetings across time zones](/blog/schedule-meetings-across-time-zones) covers the rest.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Match the tool to how you meet: a link for one person, a poll for a group. If your meetings start on your website, put the booking at the end of a form.
 

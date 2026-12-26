@@ -48,7 +48,7 @@ Start with where your leads already live, then check these five things:
 
 Some CRMs have no scoring engine at all. [Close](https://www.close.com/), for one, shows you how to score with custom fields and saved lists you update yourself.
 
-## What are the 7 best lead scoring software tools in 2026?
+## The 7 best lead scoring software tools in 2026
 
 Prices checked November 2026.
 
@@ -340,7 +340,7 @@ Salesforce's pricing page includes lead scoring on the Advanced and Max editions
 
 A clear action at each level: hot leads go to a rep with a meeting offered, warm leads get nurture emails, and cold leads stay on the newsletter.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Pick the tool that matches where your leads already live, and check that scoring is on the plan you'd buy. Then write a short model and connect each score to an action.
 

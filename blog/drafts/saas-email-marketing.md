@@ -20,7 +20,7 @@ Email for a software product is really three jobs wearing one coat. There's the 
 - Keep receipts and sign-in codes separate from marketing, so an unsubscribe never blocks a password reset.
 - Startups can ask for a break. Customer.io and Userlist both publish one.
 
-## How do the best SaaS email marketing tools compare?
+## The best SaaS email marketing tools compared
 
 | Tool | Receipts and codes | Emails that react to your app | News and launches |
 |---|---|---|---|
@@ -56,7 +56,7 @@ Here's how we got there, so you can swap in your own numbers:
 - **Customer.io** charges $0.55 for 1,000 emails, $0.02 for each active person past 250, and $30 for each 5,000 people you store. The low figure counts half of your users as active. The high one counts everybody, because its page can be read either way about people you only send emails to. Ask before you budget.
 - **Userlist** includes 10,000 users in its first price. The page doesn't label it, and we've read it as monthly billing.
 
-## What are the best all-in-one SaaS email marketing tools?
+## The best all-in-one SaaS email marketing tools
 
 ### 1. Loops
 
@@ -102,7 +102,7 @@ Voltlog has three people: two who build and one who does everything else. When t
 
 **Where you might feel stuck:** it has no in-app messages or push. We don't list a ready-made connection for sign-in tools such as Clerk or Auth0, so your app would send the sign-up itself. If you'll never touch the social and forms side, Loops is better value.
 
-## What are the best tools for SaaS transactional emails?
+## The best tools for SaaS transactional emails
 
 ### 5. Resend
 
@@ -124,7 +124,7 @@ If the first person to touch your email will be a developer, hand them [Resend](
 
 **Where you might feel stuck:** its page doesn't show a visual campaign or workflow builder, so it can't be your only tool.
 
-## What is the best SaaS email tool for many users and few emails?
+## The best SaaS email tool for many users and few emails
 
 ### 7. Brevo
 
@@ -136,7 +136,7 @@ If your product is free and you have 40,000 accounts who hear from you every oth
 
 **Where you might feel stuck:** it's built for every kind of business, and its page doesn't talk about free trials. You'd work out that logic yourself.
 
-## What is an example of a SaaS free trial email sequence?
+## Example of a SaaS free trial email sequence
 
 Voltlog's trial lasts 14 days. Notice how few of these go to everyone. Most only go out if something did or didn't happen.
 
@@ -185,7 +185,7 @@ And this is number five, which people often make scarier than it needs to be:
 
 The people, prices and promises here are examples. Say only what's true for your own product, above all about what happens to the data. For more on what to send after the first payment, see [marketing automation for SaaS](/blog/marketing-automation-for-saas).
 
-## Which app events do you need for SaaS email marketing?
+## App events you need for SaaS email marketing
 
 None of that works until your app tells the email tool what's going on. Five events are enough for a first version, and it helps to ask for them all in one go.
 
@@ -207,7 +207,7 @@ A receipt is something a person needs. A newsletter is something they chose. Whe
 - **Trial tips, launches and newsletters** go only to people who still want them, with a clear way to opt out. Once you're sending 5,000 a day to Gmail addresses, [Google wants a one-click unsubscribe](https://support.google.com/a/answer/14229414) on them.
 - **"Your trial ends tomorrow"** sits in between. We'd treat it as marketing, since it asks for money.
 
-## Do SaaS email marketing tools have startup discounts?
+## Startup discounts on SaaS email marketing tools
 
 A polite email can be worth hundreds of dollars here. Customer.io describes 12 months free for companies that have raised under $10 million. Userlist takes 50% off for a year if you've raised less than $500,000 in total. Loops is free for approved open-source projects with fewer than 50,000 subscribed contacts. Each has its own rules, so read them first.
 
@@ -229,7 +229,7 @@ No. The first five tools here handle both. Separate tools make sense when a late
 
 Four to six for a two-week trial is a comfortable range. The number matters less than the stop rule, so people who've done the step or paid don't get nagged.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Decide on the one action that shows a new user your product works, and write email number two about it. You'll have the hardest part of your trial plan done before you've chosen a tool.
 

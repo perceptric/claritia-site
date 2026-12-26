@@ -20,7 +20,7 @@ The setup is the easy bit. Trouble tends to arrive three weeks later, when someo
 - Before you edit a live form, try the same change on a copy. It takes five minutes, and we've written out the test below.
 - If rows stop appearing, check your response limit first.
 
-## What do you need to connect Typeform to Google Sheets?
+## What you need to connect Typeform to Google Sheets
 
 You'll need three things: a published typeform, a Google account that can create spreadsheets, and a quick look at how many responses you have left this month.
 
@@ -48,7 +48,7 @@ Typeform's help site didn't let us in when we wrote this, so we'll give you the 
 
 Do this for each form you want to connect. It's worth naming the spreadsheet after the form as well, because "Untitled 4" is no help in October.
 
-## How do Typeform responses appear in Google Sheets?
+## How Typeform responses appear in Google Sheets
 
 Expect one row for each person and one column for each question, with the date they answered. Your test row tells you the rest, so go through it slowly:
 
@@ -60,7 +60,7 @@ Expect one row for each person and one column for each question, with the date t
 
 Write down anything odd. Five minutes here saves a lot of guessing when there are 300 rows.
 
-## What happens in Google Sheets when you edit a Typeform question?
+## What happens in Google Sheets when you edit a Typeform question
 
 It depends on the kind of edit, and this is where we have to be honest: we couldn't confirm Typeform's exact behavior from its own pages. Here's a safe way to find out for your form.
 
@@ -123,13 +123,13 @@ Your answers should still be safe in the meantime, because Typeform keeps respon
 
 [![Typeform's home page with its AI form builder](/assets/blog/tools/typeform.webp)](https://www.typeform.com/)
 
-## Can you move Typeform responses to Google Sheets without an integration?
+## How to move Typeform responses without an integration
 
 Maybe you don't. If you look at your answers once a month, download the responses and open the file in Google Sheets. There's nothing to keep connected, and nothing to break.
 
 A live connection earns its place when several people work from the sheet, or when a late reply costs you something. If someone signs up for Saturday's class on Friday night, you'll want to see it before Monday.
 
-## How does Claritia work with Typeform and Google Sheets?
+## How Claritia works with Typeform and Google Sheets
 
 A spreadsheet is great at remembering things. It won't write to anyone, though, and that's why the Monday routine above needs a person.
 
@@ -169,7 +169,7 @@ Not without help. You'd need a script, an add-on or a tool that sends email. Our
 
 Once two or more people share the follow-up, it often is, because everyone can see who spoke to whom. If you use HubSpot, here's how to [connect it to Typeform](/blog/typeform-hubspot-integration).
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Connect one form, send one careful test and copy the three formulas into a Summary tab. Next time you want to change a question, you'll know what to try first.
 

@@ -22,7 +22,7 @@ The software is only part of it, though. Someone has to write the emails, and th
 
 We collected these prices from the companies' own sites on December 22, 2026. Unless we say otherwise, they're monthly, in US dollars and without tax.
 
-## How much does email marketing cost for 1,000, 5,000 and 25,000 contacts?
+## Cost of email marketing for 1,000, 5,000 and 25,000 contacts
 
 These are the lowest paid plans that send newsletters, sorted by the price at 5,000 people.
 
@@ -68,7 +68,7 @@ Two more depend on what else you use:
 - **[Brevo](https://www.brevo.com/pricing/)** charges by emails. Its Standard plan is $18 for 5,000 emails, which covers 1,000 people every week. You can see larger volumes on its page, and we explain the maths in our [Brevo pricing guide](/blog/brevo-pricing).
 - **[Shopify Messaging](https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/email/pricing)** is only for Shopify stores. The first 10,000 emails each month are free, then it's $1 for every 1,000. Writing to 5,000 people four times would cost $10.
 
-## Can you do email marketing for free?
+## Free email marketing
 
 At 1,000 people, yes. These plans cost nothing and don't end after a trial:
 
@@ -97,7 +97,7 @@ Three things move the bill more than the list size does.
 
 A quick rule: for a big list that hears from you every few weeks, look at paying by the email. If you write weekly to a small list, pay by contact. If you have a large list and write constantly, look for a flat price or unlimited sends.
 
-## How much does your time cost in email marketing?
+## Cost of your time in email marketing
 
 Time belongs in the budget too, even if nobody sends you an invoice for it. Choose how long an email takes you, from the first idea to pressing send, and what an hour of your time is worth. This table assumes four emails a month.
 
@@ -112,7 +112,7 @@ These are examples to plug your own numbers into. The total can be a bit of a su
 
 It works the other way too. If you love writing and it only takes you 45 minutes, a plain, low-cost tool is all you need.
 
-## How much does it cost to get help with email marketing?
+## What it costs to get help with email marketing
 
 If you'd like someone else to do part of the work, there are a few levels:
 
@@ -121,7 +121,7 @@ If you'd like someone else to do part of the work, there are a few levels:
 - **A required setup.** HubSpot's Marketing Hub Professional is $890 a month and adds a one-time $3,000 for onboarding. It's a much bigger system, and the fee is easy to miss when you first look.
 - **A freelancer or an agency.** Prices vary so much that we won't guess. Ask for a quote for each email and one for each month, and find out who writes, who designs and who checks the results. Our guide to [outsourcing email marketing](/blog/outsource-email-marketing) covers what to ask.
 
-## What are examples of email marketing budgets?
+## Examples of email marketing budgets
 
 These are made-up businesses with real software prices. We've valued time at $30 an hour.
 
@@ -155,7 +155,7 @@ For the first two, time is nearly the whole cost. For the gear store, software c
 | Mailchimp | Ask sales | 15% |
 | Claritia | 20% | Ask |
 
-## How much does Claritia cost for email marketing?
+## Cost of Claritia for email marketing
 
 Going by software price alone, [Claritia](/) sits in the middle. At 1,000 people it's one of the more expensive choices. At 25,000 it's among the lower ones, because its price follows the emails you send.
 
@@ -197,7 +197,7 @@ The usual ones are extra logins, texts, fees for going over a limit and charges 
 
 Usually, once a welcome email or a bigger list would bring in more than the plan costs. If one extra sale a month covers the bill, you've got your answer.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Write three numbers on a sticky note: how many people you'll have in a year, how many emails you'll send a month, and how many hours each one takes. The first two pick your tool, and the third tells you whether to buy yourself some time.
 

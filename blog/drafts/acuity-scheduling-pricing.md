@@ -87,7 +87,7 @@ Every plan includes client self-scheduling, unlimited services and appointments,
 
 **Limits:** There's no public price. You contact Acuity's Enterprise team for a quote.
 
-## What does the Acuity Scheduling Starter plan not include?
+## What the Acuity Scheduling Starter plan doesn't include
 
 Acuity has no free plan, so the real question is what you miss on the cheapest plan. On Starter, you go without:
 
@@ -98,7 +98,7 @@ Acuity has no free plan, so the real question is what you miss on the cheapest p
 - **Your brand alone.** The Acuity footer stays on every plan below Premium.
 - **HIPAA support.** A signed BAA is only on Premium.
 
-## What are the hidden costs of Acuity Scheduling?
+## Hidden costs of Acuity Scheduling
 
 Acuity says there are no set-up, cancellation or support fees. These costs still add up:
 
@@ -120,7 +120,7 @@ Premium makes sense for health practices that need a signed BAA, or for business
 
 Teams that book meetings with leads should look harder. Acuity's pricing page doesn't list round robin or lead routing, and HubSpot and Salesforce aren't in its CRM list. If that's you, compare it with Calendly in our [Calendly vs Acuity](/blog/calendly-vs-acuity) guide.
 
-## What are the best Acuity Scheduling alternatives?
+## The best Acuity Scheduling alternatives
 
 If Acuity's plans don't fit, several other tools have free plans. We compared them in [the best Acuity Scheduling alternatives](/blog/acuity-scheduling-alternatives), and you can see more tools in [the best appointment scheduling software](/blog/best-appointment-scheduling-software).
 
@@ -163,7 +163,7 @@ Text message reminders start on Standard, at $27 a month billed yearly. Acuity n
 
 On Premium, you can sign a Business Associate Agreement (BAA) for HIPAA compliance. Starter and Standard don't include it.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Claritia's free plan puts your questions and your calendar on one page, and it has no time limit. Build a form, connect Google Calendar or Outlook and share the link.
 

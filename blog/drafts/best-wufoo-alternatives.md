@@ -21,7 +21,7 @@ Wufoo helped a lot of small organizations put their first form online, and plent
 
 Prices here are for yearly billing unless we say otherwise, because that's what Wufoo's page shows. We read them all on December 22, 2026.
 
-## What does a modern online form look like?
+## What a modern online form looks like
 
 It's easy to think this is about colors. Usually it's about how much is on the screen at once. Take a rowing club whose membership form has grown over the years until it asks for everything anyone ever needed.
 
@@ -37,7 +37,7 @@ The first version has 14 boxes. The second asks five or six things, starts with 
 
 Here's a quick test for your own form. Open it on your phone and fill it in with one thumb. If you sigh before the end, you've found your list of things to cut.
 
-## Can you change the design of a Wufoo form?
+## Changing the design of a Wufoo form
 
 Yes, and it might be all you need. [Wufoo](https://www.wufoo.com/pricing/) has a theme designer, more than 400 templates, and your own branding from the Starter plan. It also publishes a guide to changing the design with CSS, the code that controls how web pages look. An afternoon with those and the table above could carry you through another couple of years.
 
@@ -138,7 +138,7 @@ Pick [Cognito Forms](https://www.cognitoforms.com/) if the look matters less tha
 - **Price:** $19 a month for Pro with one user, or $49 for Team with five. The [Cognito Forms pricing guide](/blog/cognito-forms-pricing) works through the details.
 - **Where it falls short:** two people already means Team.
 
-## When should you stay with Wufoo?
+## When to stay with Wufoo
 
 It would be a shame to move and lose something you relied on. We'd stay put in these cases:
 
@@ -179,7 +179,7 @@ Often, since there's less to put people off. Try it for a month and compare. Kee
 
 They're made for different jobs, even though one company owns both. SurveyMonkey is better for opinions and research. Wufoo and the tools above are better for sign-ups, orders and requests.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Open your oldest form tonight, on your phone, and cross out everything you no longer use. That costs nothing, and it'll help even if you never leave Wufoo.
 

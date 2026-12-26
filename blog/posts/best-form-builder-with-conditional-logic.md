@@ -45,7 +45,7 @@ Almost every tool says it has logic. Five checks show how much you really get:
 - **What happens after the form.** Where the answer goes once the logic has done its job.
 - **Fair pricing.** Clear plans with caps you can live with.
 
-## What are the 8 best form builders with conditional logic in 2026?
+## The 8 best form builders with conditional logic in 2026
 
 | Tool | Best for | Free plan | Paid from | Logic on the free plan |
 |---|---|---|---|---|
@@ -363,7 +363,7 @@ Many builders pair logic with calculations. Claritia includes calculations on ev
 
 Yes. In Claritia, on Pro and above, a lead can go to the right teammate based on its answers, with a log of why. The follow-up email workflow can also branch on those answers.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 A branching form takes a few minutes to build on the free plan.
 

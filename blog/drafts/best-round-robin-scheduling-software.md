@@ -49,7 +49,7 @@ Most tools list round robin somewhere. These five checks show which one fits you
 - **What happens before the booking.** A form can send people to the right group first.
 - **The plan you need.** Check which plan has round robin and what it costs.
 
-## What is the best round robin scheduling software in 2026?
+## The best round robin scheduling software in 2026
 
 | Tool | Best for | Free plan | Paid from | Round robin on |
 |---|---|---|---|---|
@@ -396,7 +396,7 @@ A plain booking link works. A form helps when different leads need different peo
 
 Among the tools here, Zcal Pro lists round robin at $7 a user a month. Claritia Pro is $31 a seat billed yearly and adds forms and routing in the same plan.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Set up your first team rotation today, and let each form lead book the right teammate.
 

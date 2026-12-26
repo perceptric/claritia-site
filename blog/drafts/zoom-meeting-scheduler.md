@@ -22,7 +22,7 @@ In this guide, we show how to let people book Zoom meetings from a link or a for
 - Google Calendar's own booking pages can't add a Zoom link by themselves. You'd have to add it to each event by hand.
 - Other options: [Calendly](https://calendly.com/), [Cal.com](https://cal.com/) and [YouCanBookMe](https://youcanbook.me/) all add Zoom links, even on their free plans.
 
-## What do you need to schedule Zoom meetings?
+## What you need to schedule Zoom meetings
 
 Before you start, check these four things:
 
@@ -118,7 +118,7 @@ Before you share the link widely, book a meeting with yourself from a private br
 - The time shows in the right time zone.
 - The slot you booked is gone from the page right after.
 
-## What are common problems with Zoom meeting schedulers?
+## Common problems with Zoom meeting schedulers
 
 - **No Zoom link on bookings.** Check that the meeting type's location is set to Zoom and that the host has connected their Zoom account.
 - **Calls end after 40 minutes.** The host is on Zoom's free Basic plan, which limits meetings to 40 minutes. The booking tool can't change Zoom's own limits.
@@ -127,7 +127,7 @@ Before you share the link widely, book a meeting with yourself from a private br
 - **Guests get no reminders.** On Zoom Scheduler's free tier and on Calendly's free plan, automated reminders aren't included. Claritia sends reminders a day and an hour before on every plan.
 - **People book over busy times.** Make sure every calendar you use is connected and counts as busy. Free plans in most tools check only one calendar.
 
-## Which tools can you use to schedule Zoom meetings?
+## Tools to schedule Zoom meetings
 
 ### 1. Claritia
 
@@ -193,7 +193,7 @@ Yes. Zoom Scheduler and Calendly have round robin on paid plans. In Claritia, ro
 
 Yes, in Claritia. The visitor answers your form, then picks a time on the same page, and the Zoom link is made as soon as they book.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Connect Zoom once, set it as the location on your meeting type, and stop pasting links into invites.
 

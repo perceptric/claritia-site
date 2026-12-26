@@ -35,7 +35,7 @@ We read each company's prices on December 22, 2026. They're for monthly billing,
 
 Some teams need two rows. That's fine, and it's often cheaper to join a free planner to a basic scheduler than to buy one tool that does both.
 
-## How much do CoSchedule alternatives cost for a team?
+## Cost of CoSchedule alternatives for a team
 
 Our example is a small cookbook publisher with six social accounts. An editor, a marketer and a designer share the calendar today. Two authors would like to join next year.
 
@@ -52,7 +52,7 @@ Our example is a small cookbook publisher with six social accounts. An editor, a
 
 CoSchedule's $93 is the $59 plan, one extra seat at $29 and a sixth profile at $5. If the publisher can manage with five accounts, Claritia's Growth plan is $49 for any number of people.
 
-## What should you look for in a CoSchedule alternative?
+## What to look for in a CoSchedule alternative
 
 We sorted tools by the job their calendar does, then kept the ones whose public pages explain that job and its price. We looked at team limits first, because that's where CoSchedule's listed plans are tightest. We worked from those pages alone and haven't run the tools side by side, so treat this as a shortlist. Claritia is our product, and that's why it opens the list.
 
@@ -140,7 +140,7 @@ Asana is a good choice if your projects have many steps in a fixed order. Every 
 
 **Price:** $10.99 a person each month on Starter, billed yearly.
 
-## What is an example of a marketing calendar?
+## Example of a marketing calendar
 
 A good calendar shows five things for each piece: the day, what it is, who owns it, when it must be ready and what the reader should do next. Here's how launch week might look for the publisher's soup book. Copy the columns into whichever tool you choose.
 
@@ -155,7 +155,7 @@ A good calendar shows five things for each piece: the day, what it is, who owns 
 
 It's worth keeping the "Ready by" column even if you drop another. Without it, Thursday's launch can still be with the proofreader on Thursday morning. A good rule is two working days for anything one person approves, and four when two people do.
 
-## Are there free CoSchedule alternatives?
+## Free CoSchedule alternatives
 
 You can, with a little patience. CoSchedule itself has a free plan with one profile and up to 15 posts waiting. To cover more accounts, pair two free tools:
 
@@ -164,7 +164,7 @@ You can, with a little patience. CoSchedule itself has a free plan with one prof
 
 The catch is copying things across, because a date you change in one tool may not change in the other. Once you're posting most days, that gets tiring. Our [Buffer price guide](/blog/buffer-pricing) shows what the next step up would cost.
 
-## When should you stay with CoSchedule?
+## When to stay with CoSchedule
 
 We'd stay if you're one, two or three people and social is most of your work. Professional gives you a lot for the money, with an inbox for nine networks, approvals, custom reports and calendars you can share with clients. It also posts to 11 networks.
 
@@ -192,7 +192,7 @@ Its page lists X among the networks. It also has a question about charging for X
 
 People do, since it holds documents and databases together. It won't publish posts, though, and its Plus plan is $10 a person each month, billed yearly.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 At your next team meeting, open the calendar you have now and count the entries by type: posts, emails, tasks. Whichever is highest tells you the row to start from.
 

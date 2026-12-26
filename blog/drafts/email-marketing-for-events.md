@@ -20,7 +20,7 @@ We'll plan one made-up event from start to finish. The Short Story Day is a Satu
 - Write to the people who missed it. They wanted to come, so they're your warmest guests for next time.
 - Check off names at the door. Without that list, you can't tell who to thank and who to miss.
 
-## When should you send event emails?
+## When to send event emails
 
 The event is on Saturday, June 12, 2027. Here's every email, with the day it leaves.
 
@@ -39,7 +39,7 @@ The event is on Saturday, June 12, 2027. Here's every email, with the day it lea
 
 The six in bold are written out below. If your event is free and takes an hour, cut the early emails and begin three weeks ahead. For a conference with hotels to book, you'll want to start months sooner.
 
-## What emails should you send to invite people to an event?
+## Event invitation emails
 
 ### 1. First event invitation email
 
@@ -69,7 +69,7 @@ The next invite needs something new to say, or it'll read as nagging. Introduce 
 
 For the last places email, use the real count. "Fourteen chairs left" is persuasive when it's true. If you've got 50 left, say what people will take home and leave the number out.
 
-## What emails should you send to registered guests before an event?
+## Emails to send before an event
 
 ### 1. Event confirmation email
 
@@ -127,7 +127,7 @@ It repeats details that later emails will cover, and that's on purpose. Someone 
 
 People read this one while standing at a bus stop, so keep it to what they'd need there. Leave out sponsors, hashtags and next month's program.
 
-## What emails should you send after an event?
+## Emails to send after an event
 
 ### 1. Email to people who missed the event
 
@@ -169,7 +169,7 @@ It's easy to feel a bit hurt by empty chairs, and to let it show. Most people wh
 
 Send it within the week, while the day is still warm in people's minds. Before you share photos, check that the people in them are happy to be seen.
 
-## Which event emails can you automate?
+## Event emails you can automate
 
 It's natural to expect all of this to run by itself. Part of it can.
 
@@ -199,7 +199,7 @@ Print the guest list and put a person with a pen by the door. That evening, or o
 
 It sounds old-fashioned, and it's easy to forget when you're tired. Without it, Bram gets an email thanking him for a day he spent at the emergency vet.
 
-## How are emails for online events different?
+## Emails for online events
 
 | | In a room | On a screen |
 |---|---|---|
@@ -209,7 +209,7 @@ It sounds old-fashioned, and it's easy to forget when you're tired. Without it, 
 | Expect to miss it | Fewer, if they've paid | More, so promise a recording if you'll have one |
 | The follow-up | Notes and photos | The recording, with the best minute marked |
 
-## How many emails do you send for an event?
+## How many emails to send for an event
 
 Say you have 1,500 people on your list, 300 of them past guests, and you fill all 80 chairs. The four invites come to roughly 4,700 emails. The four guest emails are 320 and the follow-ups about 90.
 
@@ -241,7 +241,7 @@ Please don't. Strangers tend to report surprise invitations as spam, and enough 
 
 A form is fine for one price and a guest list you can print. Choose a ticketing service for numbered seats, barcodes or several entrances.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Take your event date and count back 39 days. Put "invitation" on that day in your calendar, then work down the table and add the rest. It takes about ten minutes, and the whole thing will feel a lot smaller once it has dates.
 

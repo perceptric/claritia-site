@@ -30,7 +30,7 @@ Round robin is a way of taking turns. Each person, team or task gets a turn in a
 
 The name is often linked to old petitions where people signed in a circle, so no single name sat at the top of the list. The idea of a circle with no first place stuck.
 
-### Where is round robin used?
+### Where round robin is used
 
 - **Sports and games.** In a round robin tournament, every team plays every other team. The winner has the best record across all games.
 - **Computers.** An operating system gives each running program a short slice of time in turn, so every program keeps moving.
@@ -58,7 +58,7 @@ With three reps, Ana, Ben and Cara, a plain rotation looks like this. Lead 1 goe
 
 If Ben is in another meeting when lead 5 wants 2 pm, the tool skips him for that slot and gives it to the next free person. Good tools then give Ben the next lead he's free for, so he doesn't fall behind.
 
-## What are the types of round robin scheduling?
+## Types of round robin scheduling
 
 Plain turn-taking is the starting point. Most teams add one or more of these:
 
@@ -74,7 +74,7 @@ Plain turn-taking is the starting point. Most teams add one or more of these:
 
 *In Claritia, Maya has weight 2 and the others have weight 1. One rep is away until Monday, and caps limit each day and week.*
 
-## What are examples of round robin scheduling?
+## Examples of round robin scheduling
 
 - **Demo requests.** A software company sends every demo request to its four account executives in turn.
 - **Inbound sales by region.** A form asks for the country. Leads from Germany go to the German team's rotation, and everyone else goes to the main team.
@@ -82,7 +82,7 @@ Plain turn-taking is the starting point. Most teams add one or more of these:
 - **Recruiting.** Candidates book first interviews, and the recruiters on a role take turns.
 - **Agencies.** New client inquiries go to the next free strategist.
 
-## What are the best practices for round robin scheduling?
+## Round robin scheduling best practices
 
 - **Ask first, then rotate.** A short form can send each lead to the right team before the rotation picks a name. Enterprise leads shouldn't land with a rep who only handles small accounts.
 - **Keep calendars honest.** Round robin only works if busy times are real. Make sure everyone connects the calendar they really use.
@@ -91,13 +91,13 @@ Plain turn-taking is the starting point. Most teams add one or more of these:
 - **Check the counts.** Look at who got how many meetings each week. If it's off, change weights instead of moving meetings by hand.
 - **Keep a log.** When a lead asks why they got a certain rep, or a rep asks why they got fewer leads, a log of each decision gives the answer.
 
-### What are common round robin scheduling mistakes?
+### Common round robin scheduling mistakes
 
 - **Giving every lead to the same pool.** Big accounts and small ones need different people.
 - **Forgetting known leads.** A returning customer should book with the person they already know.
 - **Turning on round robin without reminders.** A fair rotation still loses meetings to no-shows.
 
-## Which tools can you use for round robin scheduling?
+## Tools for round robin scheduling
 
 ### 1. Claritia
 
@@ -167,7 +167,7 @@ Not quite. Lead routing decides which team or person a lead should go to, often 
 
 Usually, yes. Most tools put round robin on a team plan. In Claritia, it's on Pro, at $39 a seat a month or $31 billed yearly.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Start with a simple rotation, then add weights, caps and away days as your team grows.
 

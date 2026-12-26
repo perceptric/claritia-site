@@ -20,7 +20,7 @@ You'll want to embed a form from another tool when the questions should change f
 - An embedded form takes two lines of code and an Embed component.
 - You need a paid Framer plan for your own domain, from $10 a month at the yearly price.
 
-## Should you use a Framer form or an embedded form?
+## Framer forms vs embedded forms
 
 | What you need | Framer's form | An embedded form |
 |---|---|---|
@@ -35,7 +35,7 @@ You'll want to embed a form from another tool when the questions should change f
 
 "Not listed" means exactly that. We read Framer's [forms announcement](https://www.framer.com/updates/forms) and its [pricing page](https://www.framer.com/pricing) on December 22, 2026, and Framer adds features often. If one of those rows decides it for you, take a quick look in your own project first.
 
-## What can Framer forms do?
+## What Framer forms can do
 
 The best part is control. In many form tools you choose a theme and change the colors. In Framer you draw the form the same way you draw the rest of the page.
 
@@ -100,7 +100,7 @@ The script loads after the page does, so your visitors see your design first. It
 
 Then connect your CRM once. HubSpot and ten other CRMs are included from Growth, at $49 a month or $39 billed yearly. Salesforce is on Scale, at $399 or $319 billed yearly. Logic, multiple pages and embeds are on every plan. Follow-up emails are too, and writing them in your own words starts on Growth.
 
-## What is an example of forms on a Framer site?
+## Example of forms on a Framer site
 
 Picture a small architecture studio with a beautiful Framer site and two very different kinds of visitor.
 
@@ -120,7 +120,7 @@ Asking for contact details last is deliberate. By page four, people have describ
 
 The family then gets an email that explains how a first visit works. The developer gets a call. If you'd like to plan your own version, our guide to [multi-step forms](/blog/multi-step-form) goes deeper into page order.
 
-### What is an example of a follow-up email after a Framer form?
+### Example of a follow-up email after a Framer form
 
 > **Subject:** Your home addition, and what happens next
 >
@@ -151,7 +151,7 @@ Framer describes the free plan as ideal for non-commercial use, and it runs on a
 
 There's also an add-on for testing two versions of a page and following visitors from view to submit. It's $50 for each 500,000 events, and it's listed for Pro. A submission through a tracked form counts as one event.
 
-## What should you check before you publish a Framer form?
+## What to check before you publish a Framer form
 
 Whichever form you choose, run through this list. Each line is something that's easy to miss on a big screen.
 
@@ -189,7 +189,7 @@ Any added script does a little work. Claritia's loads after the page, so your co
 
 If the tool gives you an embed code, an Embed component is the place for it. Our list of [free form builders](/blog/best-free-form-builder) compares several, and the steps are close to those in our [Webflow forms guide](/blog/webflow-forms).
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Open your site and count the forms on it. For each one, ask if a person needs to hear back within the hour. Leave the others as Framer forms, and embed one for the page where a quick reply wins you work.
 

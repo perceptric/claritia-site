@@ -23,7 +23,7 @@ Each tool is generous in one place and careful in another. So the useful thing t
 
 The prices below are the full monthly ones from [Mailchimp](https://mailchimp.com/pricing/marketing/) and [Campaign Monitor](https://www.campaignmonitor.com/pricing/), read on December 22, 2026.
 
-## How many users can log in to Mailchimp and Campaign Monitor?
+## Number of users
 
 A regional museum has 8,000 people on its list. Nine of its staff touch the newsletter: two in marketing, three curators, the shop manager, the events pair and a director who likes to read everything first.
 
@@ -37,7 +37,7 @@ Mailchimp Standard would be $135 for that list, and it stops at five seats. The 
 
 If only two or three of you will ever open the tool, you can cross this limit off and move to the next one.
 
-## How many emails can you send with Mailchimp and Campaign Monitor?
+## Email limits
 
 Here's what each plan allows for every contact, every month:
 
@@ -58,7 +58,7 @@ Daily sending is where Campaign Monitor pays off. Say a job board emails 5,000 p
 
 The two also behave differently when you go over. Mailchimp keeps sending and [adds a charge](https://mailchimp.com/help/about-additional-charges/) to your bill. Campaign Monitor lets you know, then gives you the choice of a bigger plan or paying for the extra emails.
 
-## How much do Mailchimp and Campaign Monitor cost for a small team?
+## Cost of Mailchimp and Campaign Monitor for a small team
 
 Now suppose neither of those limits touches you. You're a team of three, sending once a week. These are the two plans most teams like yours would compare.
 
@@ -80,7 +80,7 @@ Mailchimp wins every row. The gap is $11 for a tiny list and $119 for one with 2
 
 At the entry level it's almost a tie. Campaign Monitor Lite and Mailchimp Essentials both cost $13 at 500 contacts and $75 at 5,000. Mailchimp gives you twice the emails for that money.
 
-## Which has better email design, Mailchimp or Campaign Monitor?
+## Email design
 
 Both have drag-and-drop editors and good template libraries, and one person can make a handsome email in either. The harder problem is nine people making emails that still look like one museum.
 
@@ -92,7 +92,7 @@ Both have drag-and-drop editors and good template libraries, and one person can 
 
 If a designer codes your emails by hand, look closely at the plans. Campaign Monitor includes custom templates from Lite. In Mailchimp you can build them on Essentials and only send them on Standard.
 
-## Which is better for agencies, Mailchimp or Campaign Monitor?
+## Features for agencies
 
 Campaign Monitor has a set of tools for agencies: a private label, client billing in their own currency, reports you can share, and templates you can copy between accounts. If you look after a dozen clients, that could save you hours each month. Ask which discounts apply to agency accounts, because the sale we saw on the page left them out.
 
@@ -100,7 +100,7 @@ Mailchimp has a program for agencies and freelancers too. On its regular plans, 
 
 [![Mailchimp's homepage](/assets/blog/tools/mailchimp.webp)](https://mailchimp.com/)
 
-## Do Mailchimp and Campaign Monitor have phone support?
+## Phone support
 
 Both save the phone for their top plan, and the prices are far apart for smaller lists.
 
@@ -122,7 +122,7 @@ Pick **Campaign Monitor** when lots of colleagues need access, you send nearly e
 
 Pick **neither yet** if you're still deciding what to send. A free plan somewhere and three months of practice will teach you more than a bigger bill.
 
-## Is Claritia an alternative to Mailchimp and Campaign Monitor?
+## Claritia as an alternative to Mailchimp and Campaign Monitor
 
 At that museum, the newsletter is one piece of each exhibition. There's also a members' evening to fill, posts to write and a page for school groups. Nine people can log in to an email tool and still not know who's doing the Instagram post.
 
@@ -158,7 +158,7 @@ In Mailchimp they do, until you archive them. Campaign Monitor's pricing page do
 
 Yes. Export your audience, import it, and rebuild your templates and automated emails. If your emails are hand-coded, that part is quicker, since you can bring the code with you.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Write down the names of everyone who'd need to log in, then your number of sends last month. If the list of names is longer than five, begin with Campaign Monitor's trial. If it's short, price Mailchimp.
 

@@ -20,7 +20,7 @@ The template comes first, with a full month filled in for an example shop, becau
 - Repeat a pattern. In the example, every Tuesday teaches something and every Saturday shows the shop.
 - A spreadsheet reminds you to post. A publishing calendar does the posting, which starts to matter at about four posts a week.
 
-## What does a social media content calendar template look like?
+## What a social media content calendar template looks like
 
 Select this table, copy it, and paste it into the first cell of a new sheet in Google Sheets or Excel. Then add more rows as you need them.
 
@@ -43,7 +43,7 @@ Here's what goes in each column, and why it's there.
 
 You might add a ninth column later for results. Start without it, since an empty column makes a sheet feel unfinished.
 
-## What is an example of a social media content calendar?
+## Example of a social media content calendar
 
 Our example is Loose Ends, a made-up fabric shop with a sewing table at the back. Ines owns it and Bo works there on weekends. They use Instagram and Facebook.
 
@@ -118,13 +118,13 @@ If you get stuck, open your sent messages. The answer you typed to one customer 
 
 Go down the picture column and write out everything that doesn't exist yet. Bo took most of July's photos in one Saturday morning, and the rest came from the class itself. This is the step that saves the plan, because a missing photo is what usually stops a post on the day.
 
-## What time should you post on social media?
+## What time to post on social media
 
 The times in the example come from published studies, and they're a place to begin. Tuesday around 7 p.m. does well on Facebook in three large ones, and early Wednesday evening is a strong slot on Instagram. We explain both in our guides to the [best Facebook times](/blog/best-time-to-post-on-facebook) and [best Instagram times](/blog/best-time-to-post-on-instagram).
 
 Keep your times steady for the first month. If you change the time and the kind of post together, you won't know which one made the difference.
 
-## Which is better for a content calendar, a spreadsheet or a tool?
+## Spreadsheet vs content calendar tool
 
 | | Spreadsheet | Publishing calendar |
 |---|---|---|
@@ -138,7 +138,7 @@ A spreadsheet is a fine place to stay for months, and it's a good way to learn w
 
 If you'd like to keep the sheet and add free posting, put it beside [Meta Business Suite](https://www.facebook.com/business/tools/meta-business-suite) for Facebook and Instagram. [Buffer's free plan](https://buffer.com/pricing) works too. You can have ten posts waiting on each account, so the July plan above, with eight for each network, would fit.
 
-### How does Claritia help with a social media content calendar?
+### How Claritia helps with a social media content calendar
 
 [Claritia](/platform/social) starts from the goal. Ines could type, "Fill 12 seats in our beginners' sewing class on July 24," and get a dated plan with posts for Instagram and Facebook, two emails to past customers and the class form. She'd change what sounds wrong, approve it, and each piece would go out at its time.
 
@@ -188,7 +188,7 @@ You can. Add a row with "Email" in the network column, so you can see what peopl
 
 The plan says why you're posting and who it's for. The calendar says what goes out on Tuesday. You need a sentence or two of the first before you fill in the second.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Paste the blank table into a new sheet and fill in one row. Make it next Tuesday, make it a "teach" post, and use the last question a customer asked you. You've begun, and the other rows will come more easily.
 

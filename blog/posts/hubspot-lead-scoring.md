@@ -38,7 +38,7 @@ Rules sit in groups. Each rule adds or takes away points, each group can have it
 
 *A scoring group in HubSpot's editor, with its own group limit at the top right and an event rule that adds points. Image: [HubSpot Knowledge Base](https://knowledge.hubspot.com/scoring/build-lead-scores).*
 
-### What are score decay and thresholds in HubSpot?
+### Score decay and thresholds in HubSpot
 
 For engagement and combined scores, you can turn on score decay. It cuts the points from an action by a set share every 1, 3, 6 or 12 months, so old activity counts for less. Decay doesn't work on rules filtered by frequency or time frame.
 
@@ -52,7 +52,7 @@ Thresholds sort records into labels. Fit and engagement scores use High, Medium 
 
 *The distribution preview for a combined score lays out the A1 to C3 labels, with fit as the letter and engagement as the number. Image: [HubSpot Knowledge Base](https://knowledge.hubspot.com/scoring/test-records-in-scoring-tools).*
 
-## Which HubSpot plans include lead scoring?
+## HubSpot plans that include lead scoring
 
 Plans and prices are from HubSpot's pricing pages and knowledge base, checked November 2026.
 
@@ -78,7 +78,7 @@ HubSpot has three kinds of AI scoring, and they're easy to mix up.
 
 Separately, deal scores predict the chance of winning each open deal, on Sales Hub Professional and Enterprise. HubSpot notes they shouldn't be the only thing you base a decision on.
 
-## What do you need to set up HubSpot lead scoring?
+## What you need to set up HubSpot lead scoring
 
 - **The right plan:** Marketing Hub Professional or Enterprise to score contacts, or Sales Hub Professional or Enterprise to score deals.
 - **Edit permissions for Lead Scoring:** View permissions only let you see scores.
@@ -165,7 +165,7 @@ A score only helps when it starts something. Some ideas HubSpot itself suggests:
 
 To send high scorers to the right rep, pair the score with routing. Our guide to HubSpot lead routing shows how to rotate owners and add round robin meeting pages.
 
-## What are common HubSpot lead scoring mistakes?
+## Common HubSpot lead scoring mistakes
 
 ### 1. Scoring every action
 
@@ -191,7 +191,7 @@ HubSpot rescores every record when you edit a score, which can change workflows 
 
 Without 25 converted and 25 non-converted contacts, HubSpot can't build an AI score.
 
-## Which tools can you use with HubSpot lead scoring?
+## Tools to use with HubSpot lead scoring
 
 HubSpot's own scoring works well once you're on Professional. These tools help fill the score with data, or score and route leads on a lower plan.
 
@@ -246,7 +246,7 @@ Yes. Rules can subtract points, and a score goes below zero when more is taken a
 
 Yes. Each score saves its value in a score property, and you can use it in workflow triggers and branches, views, segments and reports. A common use is assigning an owner when a score passes a set number.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Write down your fit, interest and bad-fit signals, check your HubSpot plan, then build one score and test it on records you know. Connect the score to a workflow so high scorers reach a rep fast.
 

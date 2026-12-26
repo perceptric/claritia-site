@@ -21,7 +21,7 @@ We'll follow one shop from its first emails to its busiest year, so you can see 
 - Klaviyo keeps orders, browsing and carts on each shopper's profile from the first paid plan.
 - Brevo gives you more outside the shop: receipts, live chat and a small sales CRM.
 
-## How much do Brevo and Klaviyo cost for 2,500 contacts?
+## Cost of Brevo and Klaviyo for 2,500 contacts
 
 Say you sell houseplants online. You have 2,500 people on your list and send two emails a month, one with care tips and one with new arrivals. That's 5,000 emails.
 
@@ -34,7 +34,7 @@ There's one thing to clear up first. Brevo's price summary says "500 contacts" a
 
 [![Brevo's homepage](/assets/blog/tools/brevo.webp)](https://www.brevo.com/)
 
-## How much do Brevo and Klaviyo cost for 15,000 contacts?
+## Cost of Brevo and Klaviyo for 15,000 contacts
 
 Now the list is six times bigger, and you're writing more often because it pays. You want to tell someone when the monstera they looked at is back. You'd like each email to suggest plants that suit what they already own.
 
@@ -61,7 +61,7 @@ Most shops live somewhere in the middle, and that's where you'll need two minute
 
 Klaviyo includes ten emails for each person, so weekly senders use less than half of what they pay for. That's the waste Brevo's pricing avoids.
 
-## Which has better ecommerce features, Brevo or Klaviyo?
+## Ecommerce features
 
 It's a vague word, so here are seven store jobs and the first plan that handles each.
 
@@ -81,7 +81,7 @@ Notice the last row, though. Brevo's send-time tool comes with an $18 plan, and 
 
 [![Klaviyo's homepage](/assets/blog/tools/klaviyo.webp)](https://www.klaviyo.com/)
 
-## When is Brevo better than Klaviyo?
+## When Brevo is the better choice
 
 If your business is only partly a shop, Brevo starts to look better.
 
@@ -103,7 +103,7 @@ If your business is only partly a shop, Brevo starts to look better.
 
 If neither feels right, our roundup of [email platforms for ecommerce](/blog/best-email-marketing-platform-for-ecommerce) covers more, and [Brevo's full pricing](/blog/brevo-pricing) has its own guide.
 
-## Is Claritia an alternative to Brevo and Klaviyo?
+## Claritia as an alternative to Brevo and Klaviyo
 
 Budget and depth both describe the machinery. Neither tells you what to say about the new begonias, or gets the Instagram post up on the same morning.
 
@@ -143,7 +143,7 @@ Yes. Klaviyo's covers 250 people and 500 emails a month. Brevo's has no end date
 
 It's a familiar option for newsletters and smaller shops. We've compared it with both, in [Klaviyo vs Mailchimp](/blog/klaviyo-vs-mailchimp) and [Brevo vs Mailchimp](/blog/brevo-vs-mailchimp).
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Look at the table of seven jobs and tick the ones you'd use in the next six months. If your ticks sit on Brevo's Standard plan, take the savings and enjoy them. If two or more are marked Professional, open Klaviyo's calculator before you do anything else.
 

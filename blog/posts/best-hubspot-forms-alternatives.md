@@ -51,7 +51,7 @@ Price matters, but it's rarely the reason a switch goes wrong. These five checks
 - **What happens after submit.** A thank-you page, a booked meeting, a payment or a follow-up email.
 - **Clear pricing.** A plan you can read without a sales call, and a fair limit on monthly responses.
 
-## What are the 8 best HubSpot Forms alternatives in 2026?
+## The 8 best HubSpot Forms alternatives in 2026
 
 | Tool | Best for | Free plan | Paid from | How it connects to HubSpot |
 |---|---|---|---|---|
@@ -374,7 +374,7 @@ Claritia includes conditional logic on every plan, and Fillout, Jotform, Paperfo
 
 Yes. Claritia sends the lead to HubSpot on Growth, and each submission can start a follow-up email workflow. It has no built-in meeting booking, so use a scheduling tool next to it if you want leads to pick a time.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Keep HubSpot as your CRM and give your forms logic and follow-up email.
 

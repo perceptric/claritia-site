@@ -23,7 +23,7 @@ The gap at that line is only a few dollars, so price shouldn't settle it alone. 
 
 We took the numbers from [Buffer's pricing page](https://buffer.com/pricing) and [Later's](https://later.com/pricing/) on December 22, 2026. Sales tax may be added.
 
-## Which is cheaper, Buffer or Later?
+## Buffer vs Later pricing
 
 Three accounts cost $15 a month on Buffer and $18.75 on Later. Add a fourth and Buffer goes to $20, while Later stays put, because its Starter plan already has room for eight.
 
@@ -55,7 +55,7 @@ Later adds $3.75 for each extra person, and Buffer doesn't charge for people at 
 
 One more thing to watch: Later gives you one profile per network in each set. If you have two Instagram accounts, you need Growth even when you work alone, and that's $37.50. On Buffer the second Instagram account is another $5.
 
-## Which social networks do Buffer and Later support?
+## Supported social networks
 
 If so, Buffer is your answer, because X isn't on Later's list.
 
@@ -67,7 +67,7 @@ For a vintage shop, Pinterest and TikTok matter most, and both tools have them. 
 
 With Buffer, check that your Instagram is set up as a business or creator account. Personal profiles get a reminder on your phone at posting time, and then you publish by hand.
 
-## Which is better for planning posts, Buffer or Later?
+## Planning posts
 
 **Later starts with pictures.** You see your upcoming feed as a grid and move things until it looks right. It can bring in files from Canva and Dropbox. For clothes, where a red coat next to a red coat looks like a mistake, that view is a real help.
 
@@ -79,7 +79,7 @@ With Buffer, check that your Instagram is set up as a business or creator accoun
 
 Later also suggests posting times for Instagram, Facebook and TikTok, on every plan. We didn't see that listed on Buffer's plan page, so you'd learn your good hours from your own results. Our roundup of [studies on Instagram posting times](/blog/best-time-to-post-on-instagram) can give you a starting guess.
 
-## Which has better features after you post, Buffer or Later?
+## Features after you post
 
 This is where the two entry plans really part ways.
 
@@ -121,7 +121,7 @@ Later's trial lasts 14 days, and Buffer's paid plans have one of the same length
 
 Use one week's posts for the test. Plan them in Buffer first, on the free plan. The following week, plan the next set in Later. Afterward, ask yourself which one you opened without being reminded. That's a better sign than any feature.
 
-## Is Claritia an alternative to Buffer and Later?
+## Claritia as an alternative to Buffer and Later
 
 A vintage shop's best customers often come from a mailing list, because each piece is one of a kind and the list hears first. If that's you, a post is half of the job.
 
@@ -161,7 +161,7 @@ Yes. Your followers and published posts stay on each network. Scheduled posts do
 
 Later is good when the reviewer is outside your business, since they don't need a login on Growth. Buffer includes approvals on its Team plan, at $10 an account.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Fill in the scorecard now, while it's in front of you. If you want to know the full cost of your winner, we have a page for [Buffer's prices](/blog/buffer-pricing) and one for [Later's](/blog/later-pricing).
 

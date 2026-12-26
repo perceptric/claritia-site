@@ -49,7 +49,7 @@ Most free plans look alike until you hit a limit. Check these five things before
 - **Spam protection.** A public form without it fills up with junk.
 - **What happens after submit.** An email, a thank-you page, a sheet, a CRM or a booked meeting.
 
-## What are the 7 best free HTML form builders in 2026?
+## The 7 best free HTML form builders in 2026
 
 Prices checked November 2026.
 
@@ -358,7 +358,7 @@ It depends on the tool. Claritia's script loads after the page, so your page dra
 
 Usually not. Most tools, including Tally, Fillout, Jotform and Cognito Forms, show their branding on free forms. Claritia removes it on every paid plan.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Pick a tool, build the form and paste the code into your page. It takes a few minutes, and you can test it before anyone sees it.
 

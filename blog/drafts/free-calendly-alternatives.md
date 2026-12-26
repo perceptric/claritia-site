@@ -47,7 +47,7 @@ Start with the limit that pushed you off Calendly Free, then check these five th
 - **Branding.** Whether the tool's name stays on your page. On most free plans, it does.
 - **The hard cap.** A booking limit, a single user, or a feature that only works on paid plans.
 
-## What are the 9 best free Calendly alternatives in 2026?
+## The 9 best free Calendly alternatives in 2026
 
 Prices checked November 2026.
 
@@ -390,7 +390,7 @@ Cal.com and Koalendar both offer a one-click Calendly import. Claritia's Starter
 
 Most free plans keep their branding. On the tools here, removing it needs a paid plan. In Claritia, it comes off on Pro.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Pick the free plan that fixes the limit you hit in Calendly. If your meetings start on your website, start with a form that books them.
 

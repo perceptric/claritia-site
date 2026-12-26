@@ -31,7 +31,7 @@ We used the public pricing pages of [beehiiv](https://www.beehiiv.com/pricing) a
 
 A quick test: if you stopped selling everything else tomorrow, would the newsletter still have a reason to exist? A yes means it's the product.
 
-## Which is cheaper, beehiiv or Mailchimp?
+## beehiiv vs Mailchimp pricing
 
 Below 2,500 subscribers there's little to compare, because beehiiv's free plan covers you. Past that, or if you want automations, you'd be looking at beehiiv Lite. The nearest match in Mailchimp is Standard, since both have automations and A/B tests.
 
@@ -53,11 +53,11 @@ Up to 10,000 people, Mailchimp's paid plan is a little cheaper. The lines cross 
 
 That shape fits the two businesses well. A newsletter that's trying to reach 50,000 readers can't have its costs double each time it does well. A nursery with 2,400 customers will probably never need the bottom rows of that chart.
 
-### How many emails can you send with beehiiv and Mailchimp?
+### Email limits
 
 On every beehiiv plan you can send as often as you like. Mailchimp Standard gives you twelve emails a month for each contact. A daily letter would run past that in the second week, so if you publish every morning, beehiiv is the natural home.
 
-## How do you make money with beehiiv?
+## How to make money with beehiiv
 
 [![beehiiv's homepage, made for newsletter writers](/assets/blog/tools/beehiiv.webp)](https://www.beehiiv.com/)
 
@@ -71,7 +71,7 @@ On every beehiiv plan you can send as often as you like. Mailchimp Standard give
 
 The free plan doesn't include paid subscriptions, ads, automations or A/B tests. You could write there for a year to see if people care, and move to Lite once somebody asks how to support you.
 
-## How does Mailchimp help you sell products?
+## Selling products with Mailchimp
 
 Paul's needs look different. He has a small online store, and he'd like the right customers to hear about bare-root season.
 
@@ -85,7 +85,7 @@ Paul's needs look different. He has a small online store, and he'd like the righ
 
 What he won't get is an audience. We didn't see anything like beehiiv's recommendation network in Mailchimp's plans, so new names have to come from his shop and his website.
 
-## What are the limits of beehiiv for a business?
+## Limits of beehiiv for a business
 
 It can be odd for a shop to send customer emails with another company's badge at the bottom. On beehiiv, you keep that badge until Pro. At 2,500 people Pro is $149 a month, so for a business, that's the plan to price.
 
@@ -107,7 +107,7 @@ Leaving is easy to plan for with beehiiv. You can [export your posts and subscri
 
 And if you're a bit of both? A baker who sells cakes and writes a much-loved recipe letter could go either way. We'd follow the income: pick the tool that supports whatever pays the rent now, because you can always move the list later.
 
-## Is Claritia an alternative to beehiiv and Mailchimp?
+## Claritia as an alternative to beehiiv and Mailchimp
 
 Paul's rose season also needs Instagram photos, a Facebook post for the regulars and a page where people reserve a plant. If the letter goes out on Thursday and the posts happen whenever he remembers, the week loses its shape.
 
@@ -143,7 +143,7 @@ No. It states a 0% cut on paid subscriptions and on digital products. You pay th
 
 Yes. Download your audience from Mailchimp and upload it to beehiiv. Bring only people who are still subscribed, and tell them about the change in your first issue so the new look doesn't confuse anyone.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Look at your last five issues and ask what each one was for. If most of them exist to be read, open a free beehiiv account and publish the next one there. If most of them point to something for sale, stay with a marketing tool.
 

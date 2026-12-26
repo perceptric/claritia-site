@@ -89,7 +89,7 @@ Prices checked November 2026 on [Calendly's pricing page](https://calendly.com/p
 
 **Limits:** It starts at $15,000 a year with a minimum of 50 seats, and you buy it through Calendly's sales team.
 
-## What does the Calendly free plan not include?
+## What the Calendly free plan doesn't include
 
 The Free plan is enough to try Calendly. For most working use, you'll miss these things:
 
@@ -102,7 +102,7 @@ The Free plan is enough to try Calendly. For most working use, you'll miss these
 - **Your own look.** Removing Calendly branding and setting your own embed colors need Standard.
 - **Team features.** Round robin and lead routing need Teams.
 
-## What are the hidden costs of Calendly?
+## Hidden costs of Calendly
 
 Calendly's list price is only part of the bill. These are the costs people tend to find later:
 
@@ -125,7 +125,7 @@ Teams makes sense when leads are shared. Round robin and routing forms save a lo
 
 Calendly is a weaker fit if your main goal is to turn website visitors into booked meetings. Its routing forms only start on Teams, so on Standard the form and the booking usually live in two tools. In that case it's worth looking at a tool that does both.
 
-## What are the best Calendly alternatives?
+## The best Calendly alternatives
 
 If Calendly's pricing doesn't fit, you have good options. We compared them in detail in [the best Calendly alternatives](/blog/best-calendly-alternatives), and if you want to pay nothing, see [the best free scheduling software](/blog/best-free-scheduling-software).
 
@@ -168,7 +168,7 @@ Yes. Calendly offers a 14-day trial, and you can invite teammates to it at no co
 
 Round robin starts on Teams, at $16 a seat a month billed yearly. Standard and Free don't include it.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 If you want one tool for the form and the booking, you can try Claritia for free. Build a form, connect your calendar and share the link in a few minutes.
 

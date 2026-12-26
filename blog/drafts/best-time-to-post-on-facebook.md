@@ -20,7 +20,7 @@ Beyond that, the experts disagree in public. Buffer likes mornings, Sprout Socia
 - Photos react to timing more than Reels or links do.
 - Compare each post with your own Page's usual result, and you'll have a useful answer in two weeks.
 
-## What do studies say about the best time to post on Facebook?
+## What studies say about the best time to post on Facebook
 
 ### 1. Buffer
 
@@ -52,7 +52,7 @@ There's a second reason. Iconosquare noticed that a quarter of weekday posts go 
 
 All of them saw patterns in past posts. None ran an experiment, so please treat every time here as a good guess.
 
-## What is the best time to post on Facebook by day?
+## The best time to post on Facebook by day
 
 | Day | Buffer | Sprout Social | Iconosquare | A fair first try |
 |---|---|---|---|---|
@@ -66,7 +66,7 @@ All of them saw patterns in past posts. None ran an experiment, so please treat 
 
 The last column is our reading. We've picked an hour that at least two studies support, and we've said so when there isn't one. For Saturday, two of them agree on the hour, though Buffer still ranks the day itself lowest.
 
-## What is the best time to post on Facebook by industry?
+## The best time to post on Facebook by industry
 
 Two of the studies split their results by type of business, and they point in different directions. Sprout Social found its peaks inside the working week, while Iconosquare often found them outside working hours. That gives you a ready-made pair to test.
 
@@ -82,7 +82,7 @@ Iconosquare groups nonprofits with education and public bodies. It uses "early e
 
 It also has numbers for a few groups that Sprout Social doesn't show: sports on weekend afternoons (+10%), fashion on weekend mornings (+11%), home and living on weekday early evenings (+7%), and cars on weekday afternoons (+7%).
 
-## Does the best time to post on Facebook depend on the type of post?
+## The best time to post on Facebook by type of post
 
 It changes how much timing matters. Iconosquare split its results by format, and photos moved the most.
 
@@ -134,13 +134,13 @@ Noon is ordinary for this store, and the evening is about 27% better. All four e
 
 With a small Page, one enthusiastic aunt can change a score. If your averages are within 10% of each other, call it a tie and post whenever suits you.
 
-## How often should you post on Facebook?
+## How often to post on Facebook
 
 Two or three times a week is comfortable for most small businesses, and it gives each post room. If you've only got one good thing to say this week, say it on Tuesday evening and spend the rest of your time answering comments.
 
 Timing is a small push. Iconosquare says so itself, and puts content and format ahead of it. If your posts need more help than your clock does, start with our [small business social media guide](/blog/social-media-marketing-for-small-business).
 
-## Can a scheduler choose the best time to post on Facebook?
+## Using a scheduler to choose the best time
 
 Posting at 7:30 on a Sunday is a lot to ask of anyone with a family. A scheduler takes care of that, and several can suggest a time as well.
 
@@ -174,7 +174,7 @@ There's some overlap in the evenings, but it's safer to check each one. We put f
 
 They follow the same pattern with smaller swings. In Iconosquare's data, Reels did 8% better than usual on weekend late evenings and 3% worse on weekday mornings.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Take ten minutes now to find your usual. Open your last ten posts, count the actions on each and write down two averages, one for photos and one for links. Everything else in the test depends on that little sum.
 

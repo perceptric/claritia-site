@@ -57,7 +57,7 @@ The lines cross between two and three people. A couple running a business togeth
 
 Look at the emails too. HubSpot Starter allows five a month for each marketing contact, and Mailchimp Standard allows twelve. A weekly newsletter fits in both. A weekly newsletter plus a welcome series could run past five.
 
-### How much does it cost to upgrade from HubSpot Starter to Professional?
+### What it costs to upgrade from HubSpot Starter to Professional
 
 There's no plan between Starter and Professional, so take a look at that step before you start. Professional is $800 a month when you pay for the year, and onboarding adds a one-time $3,000. The first year comes to $12,600.
 
@@ -65,7 +65,7 @@ Mailchimp Standard for 2,500 contacts costs $720 over the same twelve months. Th
 
 [![HubSpot's homepage](/assets/blog/tools/hubspot.webp)](https://www.hubspot.com/)
 
-## How do HubSpot and Mailchimp count contacts?
+## How HubSpot and Mailchimp count contacts
 
 Imagine an office-cleaning company with 4,000 people in its records: old clients, building managers, suppliers and past quotes. Only 900 of them get the monthly email.
 
@@ -74,7 +74,7 @@ Imagine an office-cleaning company with 4,000 people in its records: old clients
 
 HubSpot's rule comes with a sharp edge, though. One marketing contact over your limit moves you to the next tier, and you stay there until your plan renews. Set a maximum number of marketing contacts in the billing settings on your first day. That way a big import can't change your bill by accident.
 
-## Which is better for email marketing, HubSpot or Mailchimp?
+## Email marketing
 
 If you ignore the CRM and compare only the email tools, Mailchimp gives a small team more at the low end.
 
@@ -113,7 +113,7 @@ We've written more about this route in our list of [HubSpot alternatives](/blog/
 - **An office-cleaning company with one salesperson and three people doing marketing:** HubSpot's free tools for sales, with a separate tool for campaigns.
 - **A software company with a sales team of six and a long sales cycle:** HubSpot Professional, once the leads it brings in can cover the cost.
 
-## Is Claritia an alternative to HubSpot and Mailchimp?
+## Claritia as an alternative to HubSpot and Mailchimp
 
 [Claritia](/) has no CRM, and that's on purpose. It does the campaign side, and it keeps contacts matched with the CRM your sales team already likes. If a job title changes in HubSpot, it changes in Claritia, and the other way round.
 
@@ -147,7 +147,7 @@ Yes, to a small list. You get 2,000 emails a month, two users and one automated 
 
 You can turn off renewal at any time, and [the plan runs until its renewal date](https://knowledge.hubspot.com/account/how-do-i-cancel-my-hubspot-account). There's no moving down in the middle of a term, so start with a monthly commitment on Starter if you're unsure.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Take the five questions to whoever talks to your customers and answer them together. If you get three yeses, open HubSpot's free tools and add your ten warmest leads. You'll know within a week if the habit sticks.
 

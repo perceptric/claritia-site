@@ -20,7 +20,7 @@ Here are seven to copy, a two-week plan that puts them in order, and a kind way 
 - Take out the people who don't respond. It helps your emails reach the ones who want them.
 - At 15,000 contacts, clearing out 5,000 silent ones would take Klaviyo's Email plan from $350 a month to $150.
 
-## When should you send a re-engagement email?
+## When to send a re-engagement email
 
 Think about how often a happy customer would normally be in touch, then double it. Someone who usually comes every six weeks is worth a note at twelve.
 
@@ -46,7 +46,7 @@ Before you send, leave out anyone who joined in the last two months, bought rece
 
 You don't have to use all three slots. If your list is small, one good question followed by a goodbye does the job.
 
-## What are 7 re-engagement email templates?
+## 7 re-engagement email templates
 
 The businesses are invented. Change the news, the names and the dates to your own, and keep the tone: warm, brief and free of guilt.
 
@@ -224,7 +224,7 @@ The businesses are invented. Change the news, the names and the dates to your ow
 
 **The idea behind it:** the easy path is to leave, so everyone who presses the button really means it. Then keep your word on Friday, because a goodbye followed by another email undoes the trust you've built.
 
-## What should you do with inactive subscribers?
+## What to do with inactive subscribers
 
 This part can sting. You worked hard for those names. It still helps to let them go, and here's why.
 
@@ -288,7 +288,7 @@ No. News, a question or a well-timed reminder often does it, and those cost noth
 
 Something specific and a little human, like "We moved the scary wall." Lines such as "We miss you" are fine, though people have seen them many times.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Open your email tool and count the people who haven't clicked anything in six months. Then pick the one email above that sounds most like you and send it to a hundred of them first, so you can read the replies before the rest go out.
 

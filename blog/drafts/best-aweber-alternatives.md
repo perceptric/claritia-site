@@ -20,7 +20,7 @@ AWeber's Lite plan is easy to like and easy to fill. It stops at three automatio
 - If you sell from your pages, AWeber keeps up to 1% of each sale. Systeme.io keeps nothing.
 - [Claritia](/platform/email) costs more than most of these at $49, and it does more of the work.
 
-## How much more does AWeber Plus cost than AWeber Lite?
+## AWeber Lite vs Plus pricing
 
 Often it would. Here's how much the upgrade adds to the monthly bill at each list size.
 
@@ -62,7 +62,7 @@ All of these are month-to-month prices before tax. We copied them from each pric
 
 We build Claritia, and we've gone by public pages for the other seven.
 
-## What is the best AWeber alternative for marketing campaigns?
+## The best AWeber alternative for marketing campaigns
 
 ### 1. Claritia
 
@@ -76,7 +76,7 @@ You can share the work, too. Tasks show who's doing what, and there's no seat to
 
 **Think twice if** you only send a newsletter, because every other tool on this page would do that for less, apart from beehiiv's paid plans. AWeber also has a phone line, and Claritia helps by email on most plans, with chat on Scale. When the trial's 30 days end, you'd need a paid plan.
 
-## What is the best AWeber alternative for automations and landing pages?
+## The best AWeber alternative for automations and landing pages
 
 ### 2. MailerLite
 
@@ -86,7 +86,7 @@ This is the easy swap for most AWeber users. [MailerLite](https://www.mailerlite
 
 **Think twice if** you like to talk things through by phone. MailerLite offers email support around the clock, plus live chat on its Power plan. It also has three seats on Comfort, the same as Lite.
 
-## What are the best AWeber alternatives for teams?
+## The best AWeber alternatives for teams
 
 ### 3. EmailOctopus
 
@@ -104,7 +104,7 @@ Standard has ten users and unlimited sending, and it's the lowest paid price in 
 
 **Think twice if** you want several branching automations. Zoho keeps its advanced workflows for Professional, at $29 a month for 2,500 contacts. That's still less than Lite.
 
-## What is the best AWeber alternative with unlimited emails?
+## The best AWeber alternative with unlimited emails
 
 ### 5. GetResponse
 
@@ -114,7 +114,7 @@ Lite allows ten emails a month for each subscriber. A tour guide who writes dail
 
 **Think twice if** automations are your reason for leaving. Starter has a welcome series and one workflow of your own, which is fewer than you have today. We go into that in our [GetResponse alternatives](/blog/best-getresponse-alternatives).
 
-## What is the best AWeber alternative for selling courses?
+## The best AWeber alternative for selling courses
 
 ### 6. Systeme.io
 
@@ -126,7 +126,7 @@ Take $2,000 of monthly sales. AWeber Lite would keep $20 of it and Plus would ke
 
 **Think twice if** your newsletter is the heart of things. The free plan has one automation rule and one tag, so sorting subscribers gets awkward until you pay.
 
-## What is the best free AWeber alternative?
+## The best free AWeber alternative
 
 ### 7. Sender
 
@@ -136,7 +136,7 @@ Take $2,000 of monthly sales. AWeber Lite would keep $20 of it and Plus would ke
 
 **Think twice if** the small print bothers you. Sender's logo appears on free emails, and there's one login. AWeber removes its own branding on both plans.
 
-## What is the best AWeber alternative for paid newsletters?
+## The best AWeber alternative for paid newsletters
 
 ### 8. beehiiv
 
@@ -146,7 +146,7 @@ Many AWeber customers are writers and creators. If readers come for the letter i
 
 **Think twice if** you count on automations, because they need the Lite plan at $79 for 2,500 readers. We've compared it with calmer options in [beehiiv alternatives](/blog/best-beehiiv-alternatives).
 
-## When should you stay with AWeber?
+## When to stay with AWeber
 
 - You've called the support line and it helped. That kind of service is hard to put a price on.
 - You already work in ChatGPT or Claude. AWeber has official connections for both.
@@ -155,7 +155,7 @@ Many AWeber customers are writers and creators. If readers come for the letter i
 
 You could also pay yearly. At 1,000 subscribers, Lite drops from $25 to $20.83 a month and Plus from $45 to $37.50.
 
-## What are the limits of the AWeber Lite plan?
+## Limits of the AWeber Lite plan
 
 Open AWeber and fill in the middle column. It takes about five minutes, and it stops you from paying for room you won't use.
 
@@ -192,7 +192,7 @@ No, your list belongs to you. Download it as a file, and take the people who've 
 
 If you sell a course, Systeme.io. If you fill a calendar with talks and workshops, Claritia can plan and write the promotion for each one. If it's a weekly letter and a booking link, MailerLite is all you need. Our [newsletter ideas](/blog/newsletter-ideas) can help with what to put in it.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Fill in the little table above, then open a trial with the first tool that clears your highest number. Bring one automation across and see how it feels.
 

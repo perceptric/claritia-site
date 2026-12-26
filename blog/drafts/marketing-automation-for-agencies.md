@@ -20,7 +20,7 @@ This guide gives you that kit, the questions to ask before you start and the che
 - Charge for the setup and the care separately. Our worked example comes to $1,000, then $210 a month.
 - For three clients, Claritia costs $147 a month and HighLevel starts at $97 plus usage. If you want your own logo on the software, HighLevel is the one to look at.
 
-## What are the best marketing automation workflows for agencies?
+## The best marketing automation workflows for agencies
 
 Each recipe is written the way you'd say it to a colleague. The parts in square brackets are the ones you change.
 
@@ -63,7 +63,7 @@ Look at the first row for a moment. A person standing outside their own front do
 
 That's why the intake call is worth an hour. The kit gets you most of the way, and the last part comes from knowing how the business really runs.
 
-## What should agencies ask clients before setting up marketing automation?
+## What to ask clients before setup
 
 Send this before the call, and fill in the gaps together. You're welcome to copy it.
 
@@ -82,7 +82,7 @@ Question 7 can turn up a surprise. If the "customer list" is ten years of busine
 
 Question 8 saves the most time. If nobody can say yes within a day, every date in your plan will slip.
 
-## How long does it take to set up marketing automation for a client?
+## Marketing automation setup timeline
 
 These are Hatch Lane's hours. They're made up for this example, so time your own first two clients and swap in the real ones.
 
@@ -128,7 +128,7 @@ A handover goes well when the client could run things for a month without callin
 
 The sixth line decides whether the kit works. Recipes 2, 3 and 4 depend on someone adding names. If that stops in week three, so do the emails, and nothing on the screen will look broken.
 
-## How much should agencies charge for marketing automation?
+## How to price marketing automation services
 
 We can't tell you what the market pays, and we'd be wary of anyone who gives one number for every town. What we can do is show how Hatch Lane worked out its own price, using an example rate of $80 for an hour of its time.
 
@@ -147,7 +147,7 @@ Spreading the kit over eight clients is a bet. After three, Hatch Lane has earne
 
 Our guide to [email marketing for agencies](/blog/email-marketing-for-agencies) goes further into packages and proposals, including what to say about extra rounds of changes.
 
-## What are common marketing automation mistakes for agencies?
+## Common marketing automation mistakes for agencies
 
 ### 1. Making the workflow too complicated
 
@@ -169,7 +169,7 @@ A spring discount inside a workflow keeps going out in October. Put an end date 
 
 Problems tend to show up early, so put the 30-day check in your calendar before you leave the handover.
 
-## How do Claritia and HighLevel compare for agencies?
+## Claritia vs HighLevel for agencies
 
 Prices are per month, billed monthly, and were read on December 22, 2026.
 
@@ -225,7 +225,7 @@ Reuse the structure and the timing. The words should be rewritten for each busin
 
 If the account is in their name, they keep everything and you hand back your login. If it's in yours, you'll need to export the lists and rebuild the workflows somewhere else, so it's kinder to set it up their way from the start.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Take your easiest current client and write recipe 1 for them, with the brackets filled in. Read it to them over the phone. If they say "yes, that's what I'd want to happen," you have the first page of your kit.
 

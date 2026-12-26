@@ -38,7 +38,7 @@ The cheaper one is in bold. The differences are small in most boxes, between $9 
 
 Two details sit behind the numbers. The Loops price in the top-left box works because 2,000 app emails and 2,000 newsletters add up to exactly its free limit of 4,000. And Resend's $0 needs your app to stay under 100 emails on every single day.
 
-## How do onboarding emails work in Loops and Resend?
+## Onboarding emails
 
 Say you make a scheduling app for dog walkers. A new user signs up on Monday. You'd like to welcome them, nudge them if they haven't added a dog by Wednesday, and stop nudging as soon as they do.
 
@@ -50,7 +50,7 @@ Say you make a scheduling app for dog walkers. A new user signs up on Monday. Yo
 
 If you plan to test and adjust onboarding every month, Loops is the better home for it. Goals and experiments are included on every plan, even Free.
 
-## How do you create emails in Loops and Resend?
+## How to create emails in Loops and Resend
 
 Resend is happiest when emails are code. Developers can build them in React, keep them in the same place as the app and review changes like any other. There's a visual editor in the dashboard for templates and newsletters too.
 
@@ -60,7 +60,7 @@ Loops is happiest when emails are words. You set your colors and fonts once as a
 
 Neither is better in general. A good test is to think about the last three times someone wanted to change an email. If the request went to a developer and sat for a week, that's a point for Loops.
 
-## What are the limits of the Loops and Resend free plans?
+## Limits of the Loops and Resend free plans
 
 | | Loops Free | Resend Free |
 |---|---|---|
@@ -73,7 +73,7 @@ Resend's daily limit resets at midnight UTC. A good launch day could reach it by
 
 If you're about to launch in public, it's worth paying for a month of whichever you choose. That's a small price for everyone being able to log in.
 
-## How do Loops and Resend compare for developers?
+## Developer features
 
 - **History:** Resend keeps email data for 30 days on every plan. Loops doesn't give a number on its pricing page, so ask.
 - **Speed:** Loops sends up to 1,000 emails a second on paid plans. Resend allows ten requests a second, and one batch request can hold 100 emails.
@@ -93,7 +93,7 @@ Use two subdomains, and send new sign-ups to both. The part to watch is unsubscr
 
 If you haven't written any code yet, start with one. You can always split later.
 
-## Is Claritia an alternative to Loops and Resend?
+## Claritia as an alternative to Loops and Resend
 
 Loops and Resend both stop at the inbox. A new feature usually needs a bit more: a LinkedIn post, a page with a form for early access, a reminder the day before. In a small company, all of that lands on one person.
 
@@ -131,7 +131,7 @@ The code change is small, and Loops publishes a migration skill for AI coding to
 
 We didn't find those on their pricing pages. You'd pair them with another tool.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Write your onboarding series on paper first: five boxes, with what each email asks the person to do. If you can already picture who'll edit those boxes, you know which tool to open.
 

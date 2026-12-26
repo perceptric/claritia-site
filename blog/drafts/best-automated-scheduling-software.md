@@ -44,7 +44,7 @@ Ask which parts of the chain run on their own on the plan you'd buy. Then check 
 - **Follow-ups.** Reminders, no-show follow-ups and nudges to book, and whether you can change their wording.
 - **Price for your team.** What five to ten reps cost, including platform fees and seat minimums.
 
-## What are the 8 best automated scheduling software tools in 2026?
+## The 8 best automated scheduling software tools in 2026
 
 Prices checked November 2026.
 
@@ -360,7 +360,7 @@ Round robin takes turns across a team. Routing picks a set meeting or person fro
 
 Most tools here do. Claritia sends bookings to HubSpot and many other CRMs on Starter, and to Salesforce on Business.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Set up the chain once. After that, the form books the meeting and the reminders send themselves.
 

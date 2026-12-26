@@ -46,7 +46,7 @@ Three orders a month is a low bar for a shop with 5,000 people on its list. Sixt
 
 If the answer makes you shrug, go with the deeper tool. If it makes you wince, the flat price is the kinder choice.
 
-## How does Klaviyo help small shops get more orders?
+## What Klaviyo does for small shops
 
 We can't promise that, and nobody else can either. What we can do is show you where they'd come from.
 
@@ -60,7 +60,7 @@ Shops with repeat buyers and more than a handful of products get the most from t
 
 [![Klaviyo's homepage](/assets/blog/tools/klaviyo.webp)](https://www.klaviyo.com/)
 
-## What does Flodesk do for small shops?
+## What Flodesk does for small shops
 
 It would be unfair to call Flodesk a newsletter tool and leave it there. Its workflows can start from a purchase, take different paths and join up again. Its site also shows templates for cart reminders. Before you rely on those, check how it connects to your store platform, since that decides what it can see.
 
@@ -70,11 +70,11 @@ Its biggest draw is the look. You describe the email or pick a designer's templa
 
 Two limits to know about. The Email plan has one seat, so a helper can't have their own login. And the free plan doesn't send email. You get 14 days to try everything, and after that the free version is for forms and pages.
 
-### Can you sell with Flodesk without an online store?
+### Selling with Flodesk without an online store
 
 Flodesk's Everything plan ($99 a month, or $79 billed yearly) includes checkouts, sales pages and sales tax handling. Someone with six products and no website could sell from it directly. That's something Klaviyo doesn't replace, because it expects you to have a store already.
 
-## What is an example of a thank-you email after a purchase?
+## Example of a thank-you email after a purchase
 
 This is the first automation we'd set up in both tools. It goes out a couple of days after an order arrives, when people are happiest with you.
 
@@ -108,7 +108,7 @@ For the next one to build, see our [cart email guide](/blog/abandoned-cart-email
 
 For the full list of plans, we have separate guides to [Klaviyo's pricing](/blog/klaviyo-pricing) and [Flodesk's pricing](/blog/flodesk-pricing).
 
-## Is Claritia an alternative to Klaviyo and Flodesk?
+## Claritia as an alternative to Klaviyo and Flodesk
 
 Maybe you've read this far and thought, "I don't have time to run either." You're packing orders, answering messages and trying to post something on Instagram before lunch.
 
@@ -148,7 +148,7 @@ That comes down to taste. Design is Flodesk's main selling point, so start there
 
 MailerLite is $12 a month for 500 people, and we compare it with Flodesk [here](/blog/flodesk-vs-mailerlite). If you're on Shopify, its own email tool is worth a try as well, because you can send 10,000 emails a month before paying anything.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Work out your "extra orders" number tonight. It takes three figures you already know. If it's five or fewer and customers come back to you, open Klaviyo's free account and connect your store. Otherwise, give Flodesk its 14 days.
 

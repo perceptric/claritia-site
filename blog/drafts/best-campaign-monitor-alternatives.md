@@ -20,7 +20,7 @@ There are usually two numbers behind the decision. One is five, which is how man
 - [Claritia](/platform/email) also has unlimited users. It charges for emails sent, so a busy month costs more and stored contacts are free.
 - Agencies that bill clients through Campaign Monitor have good reason to stay.
 
-## How many emails can you send with Campaign Monitor Lite?
+## Campaign Monitor Lite email limit
 
 It sounds like enough for a weekly letter, and it is, until something is happening. Here's April for a garden center with 5,000 contacts on [Lite](https://www.campaignmonitor.com/pricing/).
 
@@ -52,7 +52,7 @@ note: Billed monthly, without any sale. Lite allows five emails a month for each
 
 Contact sizes on Campaign Monitor are wide, too. Going from 5,000 to 5,001 puts you in the group that runs up to 10,000. If you're only a little over a line, clearing out people who haven't opened anything in a year could bring the price back down this week.
 
-## How much do Campaign Monitor alternatives cost for 5,000 contacts?
+## Cost of Campaign Monitor alternatives for 5,000 contacts
 
 To make this fair, we gave every tool the same job. There are 5,000 contacts, three people who need to log in, and two emails a week. That's about 40,000 emails a month.
 
@@ -152,7 +152,7 @@ This is a step up in what you can build, and in cost. [ActiveCampaign](https://w
 
 **Before you move:** if one person can share the work alone, Plus is $145. Look at Campaign Monitor Premier as well, at $203 for this list with unlimited users and phone support. For many teams, that would be less upheaval for the same money.
 
-## When should you stay with Campaign Monitor?
+## When to stay with Campaign Monitor
 
 - **You run email for clients.** It has private labeling, client billing and shared dashboards made for agencies. Our guide to [email marketing for agencies](/blog/email-marketing-for-agencies) covers how that work fits together.
 - **Lots of people log in and few emails go out.** Lite has unlimited users from $13 a month for 500 contacts.
@@ -193,7 +193,7 @@ Its pricing page doesn't say. It's a good question for their support team, becau
 
 If you have the HTML code for one, Benchmark Email lets you paste or upload it. Moosend lists custom-coded templates as well, so ask which plan has them. Otherwise it's a fresh start, and most people have their main design back within an hour or two.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Look at how many emails you sent in your busiest month last year, and divide it by your contacts. If the answer is under five, Lite may be fine. If it's over, you now have the price of every way out.
 

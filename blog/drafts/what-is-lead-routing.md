@@ -46,7 +46,7 @@ A good router also keeps a record of each choice. When a rep asks "why did I get
 
 *Claritia's log shows which rule matched a lead and why Lena got the meeting.*
 
-## What are the types of lead routing?
+## Types of lead routing
 
 ### 1. Round robin
 
@@ -72,14 +72,14 @@ Many teams also route on the answers in the form. A lead who picks "Enterprise" 
 
 *Claritia's routing rules send each lead to a meeting or a rep based on its answers.*
 
-## What are examples of lead routing?
+## Examples of lead routing
 
 - **A small agency:** Every contact form lead goes to the three founders in turn. If one is on holiday, the other two share the leads.
 - **A software company:** Leads from companies with 1 to 50 people go to the small business team by round robin. Larger companies go to the enterprise team. A known account goes to its owner.
 - **A business with regions:** A lead from Germany goes to the German-speaking rep. Leads from countries with no assigned rep go to a shared team.
 - **An SDR team:** Every new lead goes to an SDR first. After a qualifying call, the SDR books the right account executive.
 
-## What are the best practices for lead routing?
+## Lead routing best practices
 
 ### 1. Start with a few rules
 
@@ -105,7 +105,7 @@ A lead with an owner still has to hear from them. Letting the lead pick a time w
 
 Look at where leads went each week, and fix the rule when something looks off.
 
-## What are common lead routing mistakes?
+## Common lead routing mistakes
 
 ### 1. Routing by hand for too long
 
@@ -123,7 +123,7 @@ Two rules match the same lead, and nobody knows which one should win. Put your r
 
 A rep on holiday keeps getting leads and nobody answers them.
 
-## Which tools can you use for lead routing?
+## Tools for lead routing
 
 Lead routing tools fall into two groups. Some live inside Salesforce and handle territories across thousands of accounts. Others start from a web form and book the meeting in the same step. For a full comparison with prices, see our list of the [best lead routing software](/blog/best-lead-routing-software).
 
@@ -183,7 +183,7 @@ No. You can route from form answers alone, which Claritia does on Pro. A CRM hel
 
 In seconds, if you can. Software can do that, and the best setups let the lead book a meeting with the chosen rep before they leave the page.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Write down who should get which lead, add a fallback, then let software do the sorting. Start with round robin and one or two rules, and add more as you learn.
 

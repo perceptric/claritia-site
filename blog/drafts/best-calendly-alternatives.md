@@ -47,7 +47,7 @@ Most of these tools handle a single booking link well. These five checks set the
 - **Questions before the calendar.** A form that qualifies a visitor before they book.
 - **Price for a small team.** The per-seat price on the plan you would really need.
 
-## What are the 9 best Calendly alternatives in 2026?
+## The 9 best Calendly alternatives in 2026
 
 | Tool | Best for | Free plan | Paid from | Team routing |
 |---|---|---|---|---|
@@ -390,7 +390,7 @@ On list price, Zoho Bookings Basic is $6 a user a month billed yearly. Claritia 
 
 Claritia's free plan includes both Google Calendar and Outlook. Most tools on this list support both as well. Check each tool's page for its exact calendar list.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Set up a form that books the meeting in a few minutes.
 

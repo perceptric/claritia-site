@@ -32,7 +32,7 @@ Usually it's one of these two moments.
 
 If the bill itself is the question, our [guide to Later's prices](/blog/later-pricing) covers each plan.
 
-## Which Later alternatives post to X, Bluesky and Google Business?
+## Later alternatives that post to X, Bluesky and Google Business
 
 Here's how the eight compare on the three networks Later leaves out. The price is for one person and one brand, paid monthly unless we say otherwise.
 
@@ -49,7 +49,7 @@ Here's how the eight compare on the three networks Later leaves out. The price i
 
 To make that real, take our studio with five accounts: Instagram, Facebook, TikTok, LinkedIn and X. Pallyy would be $25 a month, SocialBee $29, Buffer $30 and Metricool $35. Claritia would be $49, and TikTok would have to be posted by hand.
 
-## What should you look for in a Later alternative?
+## What to look for in a Later alternative
 
 We started with people who plan visually and want more room, then read what each company says about networks, limits and price. Nothing here is scored, and we haven't trialed the tools ourselves. Claritia belongs to us. It leads the list for that reason, with its limits in plain view.
 
@@ -157,7 +157,7 @@ Adding networks only helps if each post sounds at home there. Here's how one pie
 
 The photo stays the same, and the reason to care changes with the reader. When you're ready to choose times, our notes on the [best time to post on Instagram](/blog/best-time-to-post-on-instagram) compare several large studies.
 
-## When should you stay with Later?
+## When to stay with Later
 
 Later may still be the best home for you. Think twice before leaving if:
 
@@ -190,7 +190,7 @@ Yes. All eight list LinkedIn, though Metricool needs a paid plan for it. If Link
 
 Posts waiting in Later stay in Later. Let them go out, or copy the captions across, and download your photos before you close the account.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Write down the network you're missing and how many times a month you post. Those two facts will cut the table to three rows or fewer.
 

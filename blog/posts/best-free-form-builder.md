@@ -45,7 +45,7 @@ Read the limits before you build. These five checks show what you really get for
 - **Branding.** Whether free forms show the vendor's name.
 - **The first upgrade.** What the next plan costs once you outgrow free.
 
-## What are the 9 best free form builders in 2026?
+## The 9 best free form builders in 2026
 
 | Tool | Best for | Free plan | Paid from | Best free feature |
 |---|---|---|---|---|
@@ -393,7 +393,7 @@ Some can. Fillout's free plan includes scheduling forms. Claritia has no built-i
 
 Upgrade when you hit the monthly answer cap or want answers sent to your CRM. On Claritia, Growth has 2,000 submissions a month and links to CRMs like HubSpot and Pipedrive.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Claritia's 30-day free trial gives you unlimited forms and 250 submissions, with follow-up emails built in.
 

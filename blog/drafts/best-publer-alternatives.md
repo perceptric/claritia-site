@@ -33,7 +33,7 @@ This takes about three minutes, and it may save you from moving at all.
 
 If you're at nine accounts, add a tenth and watch the price. Publer gives you every tenth account free, and the same goes for every tenth helper.
 
-## How much do Publer alternatives cost for four people?
+## Cost of Publer alternatives for four people
 
 Picture an escape room. The owner, two game hosts and a freelance designer all help with posts. They have five accounts today and expect ten once a second location opens under the same name.
 
@@ -63,11 +63,11 @@ note: Billed monthly. Claritia's plans also include 10,000, 50,000 or 200,000 em
 
 Our own line isn't flattering at 20 accounts. If you only need posts, SocialPilot is the one that stays calm as you grow.
 
-## What should you look for in a Publer alternative?
+## What to look for in a Publer alternative
 
 We asked each pricing page the two questions that shape a Publer bill: what does one more account cost, and what does one more person cost? Then we checked for the things Publer leaves out or saves for Business. No hands-on testing went into this. You should also know that Claritia belongs to us, and that we've listed it first.
 
-## Which Publer alternative is best for email newsletters?
+## Best Publer alternative for email newsletters
 
 ### 1. Claritia
 
@@ -81,7 +81,7 @@ Growth fits the escape room today. It's $49 a month with room for five accounts 
 
 **Where it falls short:** this is a much shorter list of networks than Publer's 13. Bulk upload from a spreadsheet isn't on offer, and neither is a queue that recycles old posts. When the second location opens, ten accounts would mean Pro at $149. That's only good value if you're emailing players regularly.
 
-## Which Publer alternatives are best for teams?
+## Best Publer alternatives for teams
 
 ### 2. Social Champ
 
@@ -111,7 +111,7 @@ One brand with up to ten pages is $59 on Pro. If four pages are enough, Basic is
 
 **Where it falls short:** Publer users who post in bulk may bump into the limit, which is 150 posts a month on Pro. Count each one before you switch. Reports are $14 more a month and the inbox is $9.
 
-## Which Publer alternative is best for a social inbox?
+## Best Publer alternative for a social inbox
 
 ### 5. SocialPilot
 
@@ -123,7 +123,7 @@ You keep bulk uploads and repeat posts, so the way you work wouldn't change much
 
 **Where it falls short:** the third person doubles the price to $80. If you're a team of three with a handful of accounts, Social Champ or Planable will cost you less. Telegram and Mastodon aren't on its integrations page.
 
-## Which Publer alternative is best for analytics?
+## Best Publer alternative for analytics
 
 ### 6. Metricool
 
@@ -133,7 +133,7 @@ Publer has good reports on Business. Metricool goes further, with ad results fro
 
 **Where it falls short:** a team needs the Advanced plan, at $67 a month, because that's where roles and approvals live. X is $10 more for each account. For someone working alone, the $25 Starter plan is far easier to justify, and our [guide to Metricool's prices](/blog/metricool-pricing) shows where each extra comes in.
 
-## What is the best free Publer alternative?
+## The best free Publer alternative
 
 ### 7. Buffer
 
@@ -145,7 +145,7 @@ When you're ready to pay, people are free on the Team plan and approvals are par
 
 **Where it falls short:** at $12 an account it's the most expensive route to ten accounts here, apart from ours. Bulk uploads aren't listed on its plan page either.
 
-## What do free Publer alternatives include?
+## What free Publer alternatives include
 
 If you're searching for a free alternative to Publer, this is what each company's no-cost plan really gives you.
 
@@ -161,7 +161,7 @@ If you're searching for a free alternative to Publer, this is what each company'
 
 Most of these are made for one person, so a team of four will outgrow them quickly. They're still a kind way to try a tool with no deadline.
 
-## When should you stay with Publer?
+## When to stay with Publer
 
 It may well be. We'd keep it if:
 
@@ -194,7 +194,7 @@ Try Pallyy Pro. It's $25 a month for one brand with up to 11 accounts, and it in
 
 No, a repeating schedule stops when the tool does. SocialPilot can repeat posts, so you'd set your best ones up again there.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Run the slider test and write the answer at the top of a page. Under it, put the number of people who'll need a login a year from now. If the first number is under $45, stay and spend the afternoon on something nicer.
 

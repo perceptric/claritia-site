@@ -41,7 +41,7 @@ These come from AWeber's pricing page on December 22, 2026, in US dollars. The y
 
 [![AWeber's homepage](/assets/blog/tools/aweber.webp)](https://www.aweber.com/)
 
-## How much more does AWeber Plus cost than AWeber Lite?
+## AWeber Lite vs Plus pricing
 
 :::chart
 title: AWeber's two plans, billed monthly
@@ -64,7 +64,7 @@ At 500 subscribers, going from Lite to Plus doubles your bill. At 50,000 it adds
 
 **Above 25,000,** Plus is usually the sensible choice. You'd be paying $25 to $40 more for unlimited everything and a higher send cap.
 
-## What do the AWeber Lite and Plus plans include?
+## What the AWeber Lite and Plus plans include
 
 | | Lite | Plus |
 |---|---|---|
@@ -82,7 +82,7 @@ A **segment** is a group you pull from your list, such as people who bought in t
 
 The send cap is roomier than it sounds. Ten emails per subscriber covers two a week with some left over. If you email daily during a launch, you could get there, and the page doesn't say what happens next, so ask AWeber before a big promotion.
 
-## How much do you save with AWeber yearly billing?
+## Savings with AWeber yearly billing
 
 AWeber's switch says you can get "up to 4 months free". We did the sums at each size, and it depends on what you pick:
 
@@ -100,7 +100,7 @@ The full price is a $599 setup fee plus $20 a month, billed for the year. In yea
 
 Is it worth it? Think about what the same work would take you. If you'd lose two or three weekends to it, or you've been putting it off since spring, having it done in a week is a fair trade. If you enjoy the building part, start the trial and keep the $599.
 
-## Do AWeber sales fees change which plan you need?
+## AWeber sales fees
 
 Only if you sell quite a lot. Suppose you run an online beekeeping course with 5,000 subscribers. Plus costs $30 a month more than Lite and saves you 0.4% on each sale. You'd need to sell $7,500 a month through AWeber's own pages before the lower fee paid for the upgrade.
 
@@ -128,7 +128,7 @@ The page doesn't say, and the answer tells you whether deleting them lowers your
 
 AWeber will move your account over at no charge, which can spare you a weekend of copying and pasting.
 
-## How do Claritia and AWeber prices compare?
+## Claritia vs AWeber pricing
 
 [Claritia](/platform/email) charges for emails sent, and your list can be any size. Here's how it lines up if everyone hears from you four times a month.
 
@@ -173,7 +173,7 @@ Yes. AWeber lists an official ChatGPT plugin and an official Claude connector am
 
 They're close. At 5,000 subscribers AWeber Lite is $60 and Mailchimp Essentials is $75, while at 500 Mailchimp is $2 cheaper. There's more in our [Mailchimp and AWeber comparison](/blog/mailchimp-vs-aweber).
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Make a short list of the automations you'd like in the next six months. If there are three or fewer, try Lite. If you're already at four or more, begin the trial on Plus so you're testing what you'll really use.
 

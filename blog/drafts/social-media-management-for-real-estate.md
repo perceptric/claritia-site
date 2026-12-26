@@ -26,7 +26,7 @@ Most people who see your posts aren't moving this year. They follow because they
 
 If you're the person who tells them, they'll think of you when their lease runs out or their mother needs a smaller place. That could be two years away, so your posts have a long and gentle job to do. It's a good reason to be useful and a bad reason to post "Just listed" eleven times.
 
-## What is an example of a weekly social media plan for real estate?
+## Example of a weekly social media plan for real estate
 
 Our example is Omar Vance, a made-up agent in a made-up town called Pinewater. He works alone and has two active listings.
 
@@ -46,7 +46,7 @@ And here's where his two hours go.
 
 Omar keeps those extra photos in one album. On a slow Monday, that album saves him.
 
-### What should a real estate agent post with no listings?
+### What to post when you have no listings
 
 New agents worry about this one, and it's kinder than it looks. Try these:
 
@@ -106,7 +106,7 @@ You'll notice none of these says "stunning," "dream home" or "won't last." Real 
 
 *The same idea works with any news. This sample brand sells coffee, and yours could be an address.*
 
-## What are the Fair Housing rules for real estate social media posts?
+## Fair Housing rules for real estate posts
 
 In the United States, it's against the Fair Housing Act for a housing ad to prefer or shut out people because of a protected trait. [The federal rule on housing ads](https://www.law.cornell.edu/cfr/text/24/100.75) explains it. In everyday terms, talk about the building and leave out the person you imagine living there.
 
@@ -135,7 +135,7 @@ A home for sale is still someone's home. These habits prevent most problems:
 
 You can collect a yes with a [photo release form](/templates/creative-photo-release) and keep the answers together.
 
-## How should a real estate agent reply to comments and messages?
+## How to reply to comments and messages
 
 Speed helps, and tone helps more. A person asking "is this still available?" may have been turned down three times this month.
 
@@ -153,7 +153,7 @@ Speed helps, and tone helps more. A person asking "is this still available?" may
 
 When the talk gets serious, move it to a call or an email, so it doesn't get lost under a photo of a porch. Then keep in touch over the months it takes. Our guide to [email marketing for real estate](/blog/email-marketing-for-real-estate) has the messages for that part.
 
-## Which social media tools can real estate agents use?
+## Social media tools for real estate agents
 
 These are prices for monthly billing, from each company's website on December 22, 2026.
 
@@ -221,7 +221,7 @@ It can draft them from the facts you give it. Read every draft for accuracy, and
 
 People like to follow a person, so a personal account often does better. The brokerage page can share the best posts from everyone.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 On your way home today, take one photo of a place you'd miss if you moved. Write two sentences about why. That's Tuesday's post, and you haven't needed a listing to make it.
 

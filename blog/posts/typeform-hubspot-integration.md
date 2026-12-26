@@ -22,7 +22,7 @@ Below: what the integration does, what you need on each side, how to connect it 
 - It sends answers. It doesn't book a meeting or follow up, so anything after submit has to be built in HubSpot.
 - If you want follow-up email to start right after the form, [Claritia](/) can take Typeform answers or replace the form, then send the contact to HubSpot on its Growth plan.
 
-## What does the Typeform HubSpot integration do?
+## What the Typeform HubSpot integration does
 
 Typeform built the HubSpot app, and HubSpot lists it as a certified app in its marketplace. Here is what it does, based on Typeform's integration page, its HubSpot listing and its pricing page.
 
@@ -36,7 +36,7 @@ Typeform built the HubSpot app, and HubSpot lists it as a certified app in its m
 
 **Zapier covers the rest.** Through [Zapier](https://zapier.com/), Typeform also lists actions like filling out a HubSpot form or adding someone to a HubSpot contact list when they finish your typeform.
 
-## What do you need for the Typeform HubSpot integration?
+## What you need for the Typeform HubSpot integration
 
 Prices checked November 2026 on [Typeform's pricing page](https://www.typeform.com/pricing/) and HubSpot's marketplace listing.
 
@@ -109,7 +109,7 @@ Finish and save the mapping. Then fill in your typeform with a test email and ch
 
 Submit again with the same email and check that the contact was updated, not copied. Keep in mind that test responses you send through a published form count toward your monthly limit.
 
-## What can't the Typeform HubSpot integration do?
+## What the Typeform HubSpot integration can't do
 
 - **It can't book a meeting.** The integration moves answers into HubSpot. Booking a time needs a separate scheduler, such as Typeform's own Calendly connection.
 - **It doesn't follow up.** Owner rotation, emails and tasks after submit are built in HubSpot, and workflows need Professional or higher.
@@ -117,7 +117,7 @@ Submit again with the same email and check that the contact was updated, not cop
 - **Some questions can't be mapped.** Questions whose type doesn't fit a HubSpot property are grayed out.
 - **It stops when you hit your cap.** When you reach 100% of your monthly responses, Typeform puts your forms in private mode until the next month or an upgrade. No new leads reach HubSpot in that time.
 
-## What are common problems with the Typeform HubSpot integration?
+## Common problems with the Typeform HubSpot integration
 
 **Responses stopped reaching HubSpot.** Check your response count first. At your plan's limit, forms go private and stop collecting. Typeform emails you at 90% and 100%.
 
@@ -135,7 +135,7 @@ Submit again with the same email and check that the contact was updated, not cop
 
 **Older responses are missing.** If you need responses from before you connected, Typeform's HubSpot listing says you can send those to HubSpot too.
 
-## Is Claritia an alternative to the Typeform HubSpot integration?
+## Claritia as an alternative to the Typeform HubSpot integration
 
 [Claritia](/) is one platform for email, social, forms and campaigns. Its forms collect leads and start follow-up email workflows, and each lead can go to HubSpot or another CRM.
 
@@ -184,7 +184,7 @@ Check three things: that HubSpot is still connected in the Connect panel, that y
 
 It depends on what you need after submit. Our list of [HubSpot Forms alternatives](/blog/best-hubspot-forms-alternatives) compares 8 form builders on how they connect to HubSpot, what they cost and where they fall short.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Connect Typeform to HubSpot, map your email question first, and test with one response before you share the form. Watch your monthly response limit once it's live.
 

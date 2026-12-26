@@ -20,7 +20,7 @@ That split is good news for a small company. You were never going to hire a chie
 - [Okara](https://okara.ai/) covers the widest range of channels. [Averi](https://www.averi.ai/) is the closest to a content chief. [Claritia](/platform/ai) turns a goal into a campaign.
 - Write your direction down before you try any of them. A tool with no direction will invent one.
 
-## Which CMO tasks can AI do?
+## CMO tasks AI can do
 
 Mostly, they choose. Then they make sure the choice turns into work, and that somebody checks whether it paid off. Here's the job cut into eight parts, with our view of how far software can go in each.
 
@@ -37,7 +37,7 @@ Mostly, they choose. Then they make sure the choice turns into work, and that so
 
 Notice where the "a little" and "none" rows sit. They take minutes, and they shape everything else. The "most of it" rows take days.
 
-## What information does an AI CMO need?
+## What an AI CMO needs to know
 
 Give an AI CMO an empty box and it'll fill it with sensible, general advice. Give it your direction and the advice gets sharper right away. This is the sheet we'd use. It's filled in for Open String, an online guitar school we made up, with three teachers.
 
@@ -53,7 +53,7 @@ It fits on one page, and each line saves an argument later. Sixty students in 13
 
 It's fine if yours takes an evening. The "won't do" line is often the hardest, and it's the one that keeps drafts sounding like you.
 
-## How do the best AI CMO tools compare?
+## The best AI CMO tools compared
 
 We chose tools that each handle a different slice of the job, then read their pricing pages on December 22, 2026. We haven't run them side by side, so use the trials to check the writing for yourself. When a tool's pages don't mention a job, we've listed it as yours.
 
@@ -131,7 +131,7 @@ You may already have [Gemini](https://gemini.google/) through a Google account. 
 
 It knows nothing about your customers until you tell it. For a free start, though, a direction sheet and a chat like this will take you surprisingly far.
 
-## What should you ask before choosing an AI CMO?
+## What to ask before choosing an AI CMO
 
 Put these to any tool during its trial. A chief worth having would welcome all of them.
 
@@ -141,7 +141,7 @@ Put these to any tool during its trial. A chief worth having would welcome all o
 
 If the replies could belong to any business, give it more detail and try again. If they still could, move on.
 
-## Which AI CMO tools should a small business use?
+## Best AI CMO tools for a small business
 
 With $200 a month, Open String could pair Averi Solo with Claritia Growth for $148. That covers articles that bring people in and campaigns that sign them up. Okara Lite alone would be $129, and would make more sense if the school wanted to run ads.
 
@@ -184,7 +184,7 @@ You'll get much better work if you have even a rough one. The seven lines above 
 
 For campaigns, it can plan and draft while you direct. It doesn't cover positioning, ads or search, so we'd call it the part of the team that gets a decision out the door. Here's [how that way of working goes](/blog/agentic-marketing).
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Fill in the seven-line sheet for the next three months. Show it to one colleague or a customer you trust, and see which line they question.
 

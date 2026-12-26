@@ -47,7 +47,7 @@ A booking page is fine when every booking is the same. A booking form is better 
 
 If you're picking a scheduling tool for the calendar side, see our list of the [best appointment scheduling software](/blog/best-appointment-scheduling-software).
 
-## What fields should you include in a booking form?
+## Fields to include in a booking form
 
 Start with the fields every booking needs:
 
@@ -68,7 +68,7 @@ Then add only the fields that change the job:
 
 Keep the campaign source in hidden fields, so you know which ad or post brought the booking.
 
-## What are 8 examples of booking forms?
+## 8 examples of booking forms
 
 Each example has a line on when to use it, the fields to ask, why it works and free templates to start from.
 
@@ -199,7 +199,7 @@ Start from the [reservation form templates](/templates/category/reservation).
 
 Browse every [booking form template](/templates/group/booking) to find one for your business.
 
-## How do booking form templates compare?
+## Booking form template comparison
 
 | Booking form | Booked by | Extra fields that matter | Template |
 |---|---|---|---|
@@ -226,7 +226,7 @@ Browse every [booking form template](/templates/group/booking) to find one for y
 
 *After each booking, Claritia sends a confirmation with the invite, then reminders a day and an hour before.*
 
-## What are common booking form mistakes?
+## Common booking form mistakes
 
 ### 1. Asking everything up front
 
@@ -248,7 +248,7 @@ A booking a week out is easy to forget.
 
 Without a link, people cancel or don't show up.
 
-## Which tools can you use for booking forms?
+## Tools for booking forms
 
 ### 1. Claritia
 
@@ -304,7 +304,7 @@ Yes. Claritia has free booking form templates for appointments, consultations, c
 
 Yes, in many tools. Claritia forms take payments and deposits with Stripe on Starter, and paid meetings with Stripe are on Starter too.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Pick the example closest to what you sell and cut every field you won't use. Then connect your calendar, so each booking confirms itself.
 

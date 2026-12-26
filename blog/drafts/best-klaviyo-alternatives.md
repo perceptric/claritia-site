@@ -30,7 +30,7 @@ Klaviyo [counts both groups](https://help.klaviyo.com/hc/en-us/articles/11500097
 
 There's a fix inside Klaviyo as well. You can suppress the 1,900, which tells Klaviyo to stop emailing them and stop counting them, then choose the smaller plan yourself. Our [Klaviyo pricing guide](/blog/klaviyo-pricing) walks through it. If that solves the problem, you can close this page with a clear conscience.
 
-## Which Klaviyo alternatives have cart reminders, SMS and social posts?
+## Klaviyo alternatives with cart reminders, SMS and social posts
 
 A small store leans on four things: a cart reminder, texts, emails about new products and posts. No tool here covers all four equally well, so tick the ones that earn you money.
 
@@ -46,7 +46,7 @@ A small store leans on four things: a cart reminder, texts, emails about new pro
 | Moosend | Tracks carts; ask which plan | Not on its plan list | Not on its plan list |
 | Flodesk | Ready-made template | Not on its plan list | Link-in-bio page |
 
-## How much do Klaviyo alternatives cost for 5,000 and 10,000 contacts?
+## Cost of Klaviyo alternatives for 5,000 and 10,000 contacts
 
 | Tool and plan | 5,000 | 10,000 |
 |---|---|---|
@@ -154,13 +154,13 @@ If you sell a short range and care a lot about how your emails look, [Flodesk](h
 
 **Cost:** $46 a month, or $38 paid yearly. More in our [Flodesk pricing guide](/blog/flodesk-pricing).
 
-## Can you use Claritia with Shopify checkout reminders?
+## Using Claritia with Shopify checkout reminders
 
 Shopify owners don't have to pick one tool for everything. You could leave Shopify's free checkout reminders switched on and use Claritia for launches, newsletters and posts. At 5,000 shoppers and four emails a month, the pair costs $59.
 
 It needs one careful habit. When someone unsubscribes in one tool, make sure the other one knows. Set a weekly reminder to compare the two lists, because writing to a person who said no is the fastest way to lose their goodwill.
 
-## When should you stay with Klaviyo?
+## When to stay with Klaviyo
 
 - **Your flows are earning.** Open the report for your automated emails. If they bring in many times the bill, a cheaper tool could cost you sales.
 - **You time messages to buying habits.** Reorder reminders and predicted spending are Klaviyo's home ground.
@@ -191,7 +191,7 @@ At 5,000 contacts its Standard plan is $100, the same as Klaviyo, and it counts 
 
 Omnisend rebuilds them for you. With the others, copy the text and the wait times first, then set them up again. A few flows often bring in most of the sales, so begin with those.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Open Klaviyo, look at your active profiles and find out how many of them ever joined your list. The answer tells you whether to tidy up, or to look for a tool that counts differently.
 

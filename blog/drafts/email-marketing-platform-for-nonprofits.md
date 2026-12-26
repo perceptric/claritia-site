@@ -20,7 +20,7 @@ Discounts are hard to compare, since a big percentage off a high price can still
 - None of these replaces a donor database. Keep your gift history there, and bring over only what your emails need.
 - Ask for the discount before you pay. Mailchimp says it won't refund earlier purchases.
 
-## How much do email marketing platforms cost for nonprofits?
+## Cost of email marketing platforms for nonprofits
 
 We took each full monthly price and applied the discount on the company's own site. Everything was read on December 22, 2026.
 
@@ -41,7 +41,7 @@ Some discounts can be added to a yearly one, and some can't. Moosend's can, whic
 
 Two more to ask about. Zoho Campaigns is $31 for 5,000 people at full price, and its site has a question about nonprofits whose answer we couldn't open. Constant Contact and Kit wouldn't load for us at all, so please check those pages yourself.
 
-## How much do nonprofit email platforms cost with ten users?
+## Cost of nonprofit email platforms with ten users
 
 Our example here is a tool library, where neighbors borrow drills and ladders for free. It has 5,000 people on its list and one paid coordinator. Ten others help out: someone writes the newsletter, someone runs repair night, and the treasurer checks the numbers.
 
@@ -63,7 +63,7 @@ The other three don't fit neatly. Moosend Pro stops at five team members. HubSpo
 
 It's also good to know who can do what. A new volunteer should be able to write a draft without being able to email five thousand people by accident. In Claritia, for example, a send waits until an owner approves it.
 
-## Which email marketing platforms are best for nonprofits with one sender?
+## Best email marketing platforms for nonprofits with one sender
 
 ### 1. EmailOctopus
 
@@ -101,7 +101,7 @@ People who unsubscribe or bounce don't count, which helps with an older list ful
 
 **Think twice if** your team is growing, because of that five-person limit.
 
-## Which email marketing platforms are best for nonprofits with volunteers?
+## Best email marketing platforms for nonprofits with volunteers
 
 ### 5. Claritia
 
@@ -125,7 +125,7 @@ You can also take gifts through a form, using your own Stripe, PayPal or Square 
 
 **Think twice if** you write weekly. Lite allows five emails per person each month. Unlimited sending starts on Essentials, which is $99.45 at 5,000 people with the discount.
 
-## Which email marketing platforms are best for nonprofits with fundraising staff?
+## Best email marketing platforms for nonprofits with fundraising staff
 
 ### 7. Mailchimp
 
@@ -214,7 +214,7 @@ If people give to you more than once a year, probably. A donor system keeps gift
 
 Once a month is a comfortable rhythm for most. Try to send at least two emails about what's been done for each one that asks for help.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Write down two numbers: people on your list, and people who need a login. With those you can find your row in the table and the chart in about a minute. Then send one email to ask for the discount, today if you can.
 

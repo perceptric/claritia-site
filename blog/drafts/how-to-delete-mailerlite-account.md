@@ -33,13 +33,13 @@ There's one more thing to think about before you ask, and it catches people out.
 
 If you're on a paid plan and choose to drift, cancel the plan at least. Otherwise you'll be paying for something you no longer open. MailerLite keeps the cancel option under **Billing and Plan**.
 
-### What does the MailerLite free plan include?
+### What the MailerLite free plan includes
 
 The free plan covers 250 active subscribers, 2,500 emails a month, three automations, three forms, one landing page and one website. Go over the 250 and MailerLite pauses your campaigns, your automations and new imports. The subscribers themselves stay put.
 
 For an account you're keeping only as an archive, that pause may not bother you at all. You can still look up what you sent last spring. If you wanted to keep emailing 900 people for nothing, though, free won't do it.
 
-## What should you check before you delete a MailerLite account?
+## What to check before you delete a MailerLite account
 
 Take a yoga teacher with 900 subscribers. She thinks of MailerLite as "the newsletter thing". When she looks properly, it also runs her class timetable page, a waiting list form for the spring retreat, and a three-email series for beginners.
 
@@ -81,7 +81,7 @@ This one is optional and worth the effort. Open **Campaigns**, go to **Sent**, a
 
 Do that for your last three emails, and you have a list of your keenest readers. They're the right people to email first from a new address, since inboxes warm to a sender whose first messages get opened.
 
-## When should you delete a MailerLite account?
+## When to delete a MailerLite account
 
 There's no rush here, and the wait works in your favor. This is one way to use it, spread over about six weeks.
 
@@ -148,7 +148,7 @@ You can remove subscribers and keep the account open. Export first, because a re
 
 Published pages are deleted along with the account. Rebuild the ones people still visit, and change the links that lead to them, before you ask for the deletion.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Open your Subscribers page and switch the menu from "All" to "Unsubscribed". Export that list today. It's the smallest file you'll make and the one you'd miss the most.
 

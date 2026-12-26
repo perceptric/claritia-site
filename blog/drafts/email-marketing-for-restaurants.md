@@ -20,7 +20,7 @@ We'll use a made-up place, Casa Andorinha, a Portuguese restaurant with 46 seats
 - For birthdays, ask for the month only, and send one batch a month.
 - Tell the kitchen before you tell the list.
 
-## How much can a restaurant earn from email marketing on a slow night?
+## What one email can earn on a slow night
 
 Here are Casa Andorinha's numbers. They're invented, so swap in your own as you read.
 
@@ -91,7 +91,7 @@ Many people check your Google listing before they choose where to eat, so it's w
 
 Print a small one for Sunday's guests: "Back on Tuesday? Ask Rui to hold you a pot." The people already sitting in your dining room are the easiest ones to invite.
 
-## What does a weekly restaurant marketing schedule look like?
+## What a weekly restaurant marketing schedule looks like
 
 Casa Andorinha is closed on Mondays, so that's when the thinking gets done. The times are our suggestion. Give them a month, then shift them to suit your own guests.
 
@@ -107,7 +107,7 @@ That Sunday count is your best report. An email tool can show you who clicked, b
 
 When you'd like a change from specials, tell a story every fourth week. Where the olive oil comes from, or the cousin who still makes the plates, will do nicely, and there are more prompts in our [newsletter ideas](/blog/newsletter-ideas).
 
-## What other emails should a restaurant send?
+## Other restaurant emails to send
 
 ### 1. Restaurant birthday email
 
@@ -175,7 +175,7 @@ It answers what an organizer has to find out: how many, how much and what about 
 
 Send it to people who haven't clicked in six months or so. Remember that your email tool doesn't know who's eaten with you, so word it in a way that won't puzzle a regular.
 
-## When should a restaurant send holiday emails?
+## When to send holiday emails
 
 | Date | When to send | A thought |
 |---|---|---|
@@ -211,7 +211,7 @@ Claritia is most useful for the clams part of this page. Rui types Filipa's sent
 
 It doesn't take table bookings, so your buttons should point to the booking page or phone number you use now.
 
-## What are common restaurant email marketing mistakes?
+## Common restaurant email marketing mistakes
 
 ### 1. Sending the email too late in the day
 
@@ -261,7 +261,7 @@ Start with whatever comes with your booking system. After that, MailerLite is go
 
 Rules vary by country, so check yours. The friendly way is to add an invitation to your booking confirmation and let guests join if they'd like to.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Look at last week's bookings and circle the emptiest night. Then ask your chef one question: "What could we make that evening that we can't manage on a Saturday?" The answer is your first subject line.
 

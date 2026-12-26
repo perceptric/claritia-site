@@ -45,7 +45,7 @@ Start with how people find you, then check these five things:
 - **Questions before the time.** A booking form, or a full form in front of the calendar.
 - **Team booking.** Round robin and shared pages, and what each extra person costs.
 
-## What is the best appointment scheduling software for Google Calendar in 2026?
+## The best appointment scheduling software for Google Calendar in 2026
 
 Prices checked November 2026.
 
@@ -373,7 +373,7 @@ Yes. Claritia checks 6 calendars per seat on paid plans. Cal.com, Zcal and Savvy
 
 No. In Claritia, guests book from any browser and get an invite that works in Google, Outlook and Apple Calendar. Calendly and Google's own booking page don't need a guest account either.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Connect Google Calendar, pick your hours and share one link. If your bookings start on your website, put the calendar at the end of a form.
 

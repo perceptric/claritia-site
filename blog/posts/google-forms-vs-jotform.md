@@ -24,7 +24,7 @@ Below, we compare the two on price, limits, logic, payments, design and teamwork
 - Google Forms branches by section only, and it has no payment field. Jotform includes conditional logic on its free plan.
 - Pick [Claritia](/) if your forms collect leads and each one should get a follow-up email and reach your CRM.
 
-## How do Google Forms and Jotform compare?
+## Google Forms vs Jotform comparison
 
 | | [Google Forms](https://www.google.com/forms/about/) | [Jotform](https://www.jotform.com/) |
 |---|---|---|
@@ -55,7 +55,7 @@ Submissions can become PDFs, flow into CRMs and spreadsheets, and be managed in 
 
 [![Jotform homepage](/assets/blog/tools/jotform.webp)](https://www.jotform.com/)
 
-## Which is cheaper, Google Forms or Jotform?
+## Google Forms vs Jotform pricing
 
 This is where the two tools differ most.
 
@@ -75,13 +75,13 @@ Two more limits on Jotform's free plan matter. It stores 500 submissions in tota
 
 Google Forms has limits too, but they sit inside each form. A form can hold up to 300 pieces of content, such as questions, images and videos, and up to 75 sections.
 
-## Which is easier to use, Google Forms or Jotform?
+## Ease of use
 
 Google Forms is quick to learn. You add questions one after another, pick a question type, and you're done. You can change the theme color, font and header image, and add images or YouTube videos between questions. That's about all the design control you get. Most Google Forms look like Google Forms.
 
 Jotform gives you far more to work with. Its drag-and-drop editor has many field types and widgets, and the template library means you rarely start from a blank page. You can switch to the card layout for a one-question-at-a-time feel. The cost is more menus, so a simple form takes a little longer to build.
 
-## Which has better logic and question types, Google Forms or Jotform?
+## Logic and question types
 
 Google Forms has the core question types: short answer, paragraph, multiple choice, checkboxes, dropdown, file upload, linear scale, rating, grids, date and time. Its logic works through sections.
 
@@ -89,19 +89,19 @@ On a choice question, you can send people to a chosen section based on their ans
 
 Jotform includes conditional logic on its free plan. You can show or hide fields, skip pages and change what happens at the end based on answers. Its logic can also send emails to different people, run calculations and change the thank-you page. Along with logic, it has fields Google Forms lacks, like payments and signatures.
 
-## Can Google Forms and Jotform take payments, signatures and file uploads?
+## Payments, signatures and file uploads
 
 Google Forms has no payment question type and no e-signature field. File uploads work, with two catches from Google's help pages. Responders must sign in to a Google account to upload. And you can't use the upload question when the form sits in a shared drive.
 
 Jotform covers all three. The free plan includes 10 payment submissions and 10 signed documents a month, and the limits rise on each paid plan. Storage is 100 MB on free and grows to 100 GB on Gold.
 
-## Which is better for teams, Google Forms or Jotform?
+## Team features
 
 Google Forms was built for teams in Google Workspace. You can add collaborators who edit the form with you, and answers flow into a shared Google Sheet. If your team already lives in Sheets and Drive, this is the easier fit.
 
 Jotform's plans below Enterprise are for one user. Answers land in your Jotform account, and from there you can send them on through its integrations. Its HubSpot connection, for example, can create contacts, deals and tickets from a submission. For a team that shares form work, the single-user plans are the biggest drawback.
 
-## What are the pros and cons of Google Forms and Jotform?
+## Pros and cons of Google Forms and Jotform
 
 ### Google Forms pros and cons
 
@@ -143,7 +143,7 @@ Cons:
 
 If neither fits because your form should start a sales conversation, read on.
 
-## Is Claritia an alternative to Google Forms and Jotform?
+## Claritia as an alternative to Google Forms and Jotform
 
 [Claritia](/) is one platform for email, social, forms and campaigns. Its forms collect leads and start follow-up email workflows, and each lead can go to your CRM.
 
@@ -185,7 +185,7 @@ No. Google Forms has no payment question type. Jotform has payment fields on eve
 
 Yes. Claritia imports a Google Form on every plan from the form's edit link. Labels, help text, options and required questions stay the same.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Start with the tool that matches where your form lives today. If each answer should start a follow-up email and reach your CRM, try Claritia.
 

@@ -37,7 +37,7 @@ Mailchimp's prices were read on December 22, 2026. The other reason people move 
 
 **You may want to stay** if your list is under about 2,000 people and Mailchimp does all you need, if you rely on its free plan, or if you send texts through it. There's nothing wrong with a tool that's working for you.
 
-## What can you move from Mailchimp to Claritia?
+## What you can move from Mailchimp to Claritia
 
 | | Comes over? | What to do |
 |---|---|---|
@@ -54,7 +54,7 @@ Mailchimp's prices were read on December 22, 2026. The other reason people move 
 
 Custom fields are the part people tend to notice late. If you use "City" to pick who gets an email, open Mailchimp and add a tag for each city before you begin. Tags travel with each person.
 
-## What do you need to move from Mailchimp to Claritia?
+## What you need to move from Mailchimp to Claritia
 
 Set aside about three hours, and have these ready:
 
@@ -177,7 +177,7 @@ It's less likely if you connect your domain, start with active readers and keep 
 
 Growth is $49 a month with 10,000 emails, or $39 if you pay for the year. If the trial ends before you've chosen a plan, sending waits, and your forms keep saving answers.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 The easiest first step is to list your live automations on a piece of paper. Once you see how short that list is, the whole move feels lighter.
 

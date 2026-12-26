@@ -45,7 +45,7 @@ Start with who will build the forms and where the answers go. Then run five chec
 - **Free version.** What you get before you pay.
 - **Renewal price.** Many plugins discount the first year, so check what you pay after.
 
-## What are the 8 best WordPress form builders in 2026?
+## The 8 best WordPress form builders in 2026
 
 | Tool | Best for | Free plan | Paid from | How it runs on WordPress |
 |---|---|---|---|---|
@@ -375,7 +375,7 @@ WPForms Lite, Forminator, Fluent Forms and Formidable Forms all have free versio
 
 Yes. Claritia connects to HubSpot on Growth. Among plugins, Gravity Forms has a HubSpot add-on from Basic. WPForms and Formidable put HubSpot on their Elite plans.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Add a form that starts follow-up email to your WordPress site with one script tag.
 

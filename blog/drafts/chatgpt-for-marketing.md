@@ -20,7 +20,7 @@ That second kind of use is where the hours come back. It's also where a careless
 - For email, Brevo, Mailchimp, Klaviyo and AWeber all mention ChatGPT. Which plan you need varies.
 - Think in three levels: let it look, let it draft, and only later let it act.
 
-## What can ChatGPT do for marketing when you connect your tools?
+## What ChatGPT can do for marketing when you connect your tools
 
 Here's the same request in both worlds. We've used a small bookshop, since its owner has plenty to say and very little time.
 
@@ -34,7 +34,7 @@ Here's the same request in both worlds. We've used a small bookshop, since its o
 
 Notice that the writing is much the same on both sides. The difference is that the connected version knows what happened last time and leaves its work in the right place.
 
-## What can ChatGPT do for marketing without connected tools?
+## What ChatGPT can do for marketing without connected tools
 
 Quite a lot, and it's worth getting comfortable here first. A connected tool with a weak request gives you a weak post, only faster.
 
@@ -54,7 +54,7 @@ It's weaker on facts. If you don't give it a date or a price, it may fill the ga
 
 Keep it in a note on your phone, and paste it in at the start of each new chat.
 
-## Which marketing tools connect to ChatGPT?
+## Marketing tools that connect to ChatGPT
 
 These are ones whose own pages mention it, as we read them on December 22, 2026.
 
@@ -90,7 +90,7 @@ People often miss that last step. The app may be connected and still not be swit
 
 ChatGPT warns you before you add an app this way, and it's a fair warning. Only add addresses from a company you already trust with your account, and copy them from its official help page. We couldn't open OpenAI's pricing page, so please [check with ChatGPT](https://chatgpt.com/) which plans include Developer mode.
 
-## How much access should you give ChatGPT to your marketing tools?
+## How much access to give ChatGPT
 
 When you connect a tool, you usually approve everything in one go. What you ask for afterward is up to you, so it helps to move through three stages.
 
@@ -112,7 +112,7 @@ Now it's leaving work in your tools. Open each draft there and fix it. If your t
 
 This is the stage where posts are published and emails reach people. Some tools add their own stop as well. Mailchimp says each change is previewed and confirmed before it runs. In Claritia, an email waits for an owner's approval. With others, your "wait for me" is the only one there is.
 
-## What is an example of using ChatGPT for marketing?
+## Example of using ChatGPT for marketing
 
 The shop wants 30 children in a summer reading club that starts on Thursday, July 8, 2027. The owner has Metricool for social and Claritia for forms and email, both connected. Here's what she types.
 
@@ -143,7 +143,7 @@ Start by asking for three subject lines that say what's inside. Then get the dra
 
 What ChatGPT can't do is own the list. You'll still need an email tool to hold your subscribers, manage people who opt out and get your message to the inbox. We compare a few in [the best AI email writers](/blog/ai-email-writer), and there's a longer checklist in [AI email marketing](/blog/ai-email-marketing).
 
-## How does Claritia work with ChatGPT?
+## How Claritia works with ChatGPT
 
 ChatGPT is a fine place to think out loud. What it lacks is a home for the finished work, with your logo, your lists and a record of what was approved.
 
@@ -186,7 +186,7 @@ They might, if you post the first draft. Add one detail that only you would know
 
 It happens. Ask it to name the post or campaign that each figure came from, then look that up in the tool before you repeat it.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Connect one tool you already use, then ask one question: "What did our best post last month have in common with the second best?" Check the answer against your own hunch. It's a friendly first test, and nothing can break.
 

@@ -19,7 +19,7 @@ For more people at a lower price, look at Fillout. For emails after the order, l
 - For three people, Cognito Forms' Team plan is $588 a year. Fillout does it for $180 and Claritia for $468.
 - Before you move, run the sample order further down. If a tool gets $72.90, it can probably handle your real form.
 
-## How do the best Cognito Forms alternatives compare?
+## The best Cognito Forms alternatives compared
 
 Here's what each tool's own pages say, with the lowest plan that includes it. "Not listed" means we didn't see it there. It may still exist, so treat it as a question to ask during the trial.
 
@@ -37,7 +37,7 @@ A repeating section is a block of questions a person can add again, such as one 
 
 [![Cognito Forms' homepage](/assets/blog/tools/cognito-forms.webp)](https://www.cognitoforms.com/)
 
-## What is an example of an order form with calculations?
+## Example of an order form with calculations
 
 Say you run a school uniform shop. A parent orders for three children, and each one needs two polo shirts at $14 and one sweater at $26. Families with three or more children get 10% off, and you take half today.
 
@@ -51,7 +51,7 @@ Say you run a school uniform shop. A parent orders for three children, and each 
 
 Build this in a trial and enter it three times: once as written, once with two children (the discount should vanish and today's payment should be $54), and once after changing your mind halfway. That last one matters, because a total that doesn't update when someone removes an item is the kind of slip you'd only hear about from a customer.
 
-## How much do Cognito Forms alternatives cost for three users?
+## Cost of Cognito Forms alternatives for three users
 
 :::chart
 title: One year for three people, billed yearly
@@ -70,7 +70,7 @@ For one person the picture is different. Cognito Forms Pro is $228 a year. Among
 
 The comparison is based on each company's own pages. We haven't scored anyone, because a single missing feature can matter more to you than any average would show. Claritia is our own tool.
 
-## What are the 7 best Cognito Forms alternatives?
+## The 7 best Cognito Forms alternatives
 
 ### 1. Claritia
 
@@ -178,7 +178,7 @@ Cognito Forms has it on Enterprise, and Jotform has it on Gold and Enterprise. C
 
 You can. Export your entries to an email tool, or connect the two if yours is supported, and leave the form as it is. If that turns into a weekly chore, that's a good sign it's time to bring the two together.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Build the uniform order in the tool you like most, and see whether it says $72.90. Set aside an hour or so. By the end you'll know more than any list could tell you.
 

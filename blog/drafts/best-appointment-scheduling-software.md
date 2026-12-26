@@ -45,7 +45,7 @@ Price matters, but these five checks tell you more about how a tool will run you
 - **Payments.** Take a fee or deposit when the client books.
 - **Staff and calendars.** What it costs to add a second person or room.
 
-## What are the 8 best appointment scheduling software tools in 2026?
+## The 8 best appointment scheduling software tools in 2026
 
 | Tool | Best for | Free plan | Paid from | Reminders |
 |---|---|---|---|---|
@@ -359,7 +359,7 @@ Acuity sends them from Standard, and Microsoft Bookings sends text notifications
 
 Yes. Claritia takes payment for meetings from Starter. Acuity takes payment on every plan. TidyCal and Zcal take payments on their free plans for a small fee.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Set up a booking form with intake questions in a few minutes.
 

@@ -23,7 +23,7 @@ So this choice depends less on features than on which HubSpot plan you have toda
 
 We read [HubSpot's Marketing Hub pricing](https://www.hubspot.com/pricing/marketing) and [Hootsuite's plans](https://www.hootsuite.com/plans) on December 22, 2026. HubSpot was running a sale on Starter that day, so we've used the full price of $20 a seat.
 
-## What social media tools does each HubSpot plan include?
+## Social media tools in each HubSpot plan
 
 Find your row, and you may be able to stop reading here.
 
@@ -61,11 +61,11 @@ The gap in year one is $8,316 between the first route and the second. HubSpot Pr
 
 It's also a promise for the whole year. Even if you pay Professional monthly, at $890, you're [committed until the term ends](https://knowledge.hubspot.com/account/how-do-i-cancel-my-hubspot-account).
 
-### How much do social media approvals cost in Hootsuite?
+### Cost of social media approvals in Hootsuite
 
 If someone must sign off each post inside the tool, Hootsuite needs its Advanced plan at $399 a person. For three people that's $14,364 a year, which is more than HubSpot Professional's first year. HubSpot's plan table has a line for social approvals, but we couldn't see which plan includes them, so ask before you count on it.
 
-## How do HubSpot and Hootsuite track leads from social media?
+## Tracking leads from social media
 
 This is the best test of whether you need everything in one place. Let's say the marketer posts a photo of a finished barn roof on LinkedIn. A farmer sees it, clicks through and asks for a quote.
 
@@ -81,7 +81,7 @@ The first label says where the click came from, the second says what kind of lin
 
 For a company with ten leads a month, that extra minute is a fair trade for more than $8,000. For one with hundreds of leads and a sales team that asks where each came from, the shared record starts to pay its way.
 
-## What does Hootsuite do better than HubSpot?
+## What Hootsuite does better than HubSpot
 
 **Answering people.** Hootsuite's Standard plan puts private messages and comments into one inbox. Professional can send automatic replies, and Advanced sends each message to the right person. HubSpot's site also describes publishing, monitoring and replying from one inbox, though the pages we read give little detail about what it can do.
 
@@ -91,7 +91,7 @@ For a company with ten leads a month, that extra minute is a fair trade for more
 
 **Telling you which networks it covers.** Hootsuite's publishing page lists questions about scheduling for TikTok, Threads, Bluesky, X, Instagram and Facebook, and it mentions LinkedIn and YouTube briefly. HubSpot says "every social channel" without a list we could find. For our solar company, LinkedIn is the one to confirm with both.
 
-## What does HubSpot do better than Hootsuite?
+## What HubSpot does better than Hootsuite
 
 **Everything after the click.** Forms, emails, ads and follow-up tasks are all connected to the same contact. Hootsuite's work ends when someone leaves the social network.
 
@@ -105,7 +105,7 @@ Yes, and many small teams would be happiest that way for a while. Keep HubSpot a
 
 The setup to avoid is paying for Professional and Hootsuite at the same time without checking for overlap. If that's you right now, try posting from HubSpot for four weeks. You may find you can let one of them go at renewal.
 
-## Is Claritia an alternative to Hootsuite for HubSpot users?
+## Claritia as an alternative to Hootsuite for HubSpot users
 
 [Claritia](/) is another way to fill the gap below Professional. HubSpot stays your CRM. From $49 a month, Claritia [syncs people both ways](/integrations/hubspot), then plans and drafts the posts, emails and forms that bring new ones in.
 
@@ -143,7 +143,7 @@ Hootsuite. Essentials is $69 a month, billed yearly, with five accounts. HubSpot
 
 It happens, and there are gentler options. Our list of [HubSpot alternatives](/blog/best-hubspot-alternatives) sorts them by the job you need done.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Open HubSpot, go to your account settings and find the name of your plan. If it says Professional, connect one social account this afternoon and schedule three posts. If it says anything lower, set a budget for social by itself, and check it against our breakdown of [Hootsuite's plans and price jumps](/blog/hootsuite-pricing).
 

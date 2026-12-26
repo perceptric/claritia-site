@@ -71,7 +71,7 @@ Here's the kind of issue you're hoping for. We wrote this sample ourselves:
 
 Did you spot the slip? "A washer that costs less than a coffee" wasn't in the notes. It sounds lovely and it might be true, but somebody has to look at the price tag. That sort of friendly extra is what to hunt for in every draft.
 
-## Which parts of a newsletter can AI do?
+## Parts of a newsletter AI can do
 
 | Part of the job | AI is a real help | It needs you |
 |---|---|---|
@@ -85,7 +85,7 @@ Did you spot the slip? "A washer that costs less than a coffee" wasn't in the no
 
 If one part of that right-hand column gets skipped in a busy week, it's usually the facts. Put two minutes for it in your calendar, right before the send.
 
-## How do the best AI newsletter generators compare?
+## The best AI newsletter generators compared
 
 Each company's website was our source, visited on December 22, 2026. Prices are monthly.
 
@@ -101,7 +101,7 @@ Each company's website was our source, visited on December 22, 2026. Prices are 
 
 One of these is ours. We haven't run the same newsletter through all seven, so we can tell you what each says it does, and the trials can tell you if you like the results.
 
-## Which AI newsletter generators can write from an idea?
+## AI newsletter generators that write from an idea
 
 ### 1. Claritia
 
@@ -147,7 +147,7 @@ You can start with a sentence in [Flodesk](https://flodesk.com/) too, then drag 
 
 **It may not suit you if** your list is past 500 and your budget is small. The free plan stops there, and Pro is $99 for the same number of people.
 
-## Which AI newsletter generators can write from links?
+## AI newsletter generators that write from links
 
 ### 5. Claude
 
@@ -179,7 +179,7 @@ Do you publish articles on your own site already? [MailerLite](https://www.maile
 
 **It may not suit you if** you're a small business. The price depends on your yearly income, with a call before you see it, and the site doesn't explain how its AI works.
 
-### Does beehiiv have AI for newsletters?
+### AI in beehiiv
 
 If the newsletter itself is your business, [beehiiv](https://www.beehiiv.com/) deserves a look, with a free plan up to 2,500 readers and AI in its editor. We cover it with the others in [best newsletter platforms](/blog/best-newsletter-platforms).
 
@@ -219,7 +219,7 @@ Yes, with some manners. Write the point in your own words, add why it matters to
 
 Shorter than the AI wants. Around 150 to 250 words suits a small business, or three short sections with one button.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Open a note on your phone and name it "newsletter." Every time a customer asks something twice this month, write it down. By the time your next issue is due, you'll have better material than any prompt could give you.
 

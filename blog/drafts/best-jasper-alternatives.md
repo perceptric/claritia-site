@@ -32,7 +32,7 @@ It helps to name the problem first, because "a Jasper alternative" can mean four
 | You'd like proof that one headline beats another | Anyword |
 | You use a tenth of the features | Claude |
 
-## How much do Jasper alternatives cost for three users?
+## Cost of Jasper alternatives for three users
 
 Picture a kayak tour company. The owner writes the emails, her partner handles Instagram, and a part-timer updates the website. All three want to use the AI. Here's what that costs each month, without a yearly commitment.
 
@@ -53,7 +53,7 @@ note: Billed monthly, read on December 22, 2026. Simplified shows only a yearly 
 
 A low bar isn't always the bargain. Copy.ai and Claude would still need an email tool and a scheduler beside them, while Claritia AI, Blaze and Buffer include at least one of those jobs in the price.
 
-## What should you look for in a Jasper alternative?
+## What to look for in a Jasper alternative
 
 On December 22, 2026, we went through the pricing and feature pages of each company. We looked for tools a small team can sign up for without a sales call, then checked two facts: how many people the price covers, and what the page says about publishing. Where a page was silent, we tell you, so you can ask before you pay.
 
@@ -166,7 +166,7 @@ Sometimes the honest answer is that a general AI chat will do. Claude writes and
 
 **Good fit if** you're comfortable writing your own prompts and don't mind some copying.
 
-## When should you stay with Jasper?
+## When to stay with Jasper
 
 There are good reasons to stay. Jasper is built around marketing work, and a few things on its list are hard to find elsewhere.
 
@@ -176,7 +176,7 @@ There are good reasons to stay. Jasper is built around marketing work, and a few
 
 If you're near a decision, try writing the same brief in both tools and give each result to someone who knows your customers. Ask them which one sounds like you. It's a simple test, and it tells you more than a feature list.
 
-## What should you save before you cancel Jasper?
+## What to save before you cancel Jasper
 
 Set aside half an hour for this, because it's easy to forget until the account is closed.
 
@@ -207,7 +207,7 @@ Averi is the most focused on articles. Blaze Growth also writes and publishes th
 
 It can be, for drafting. You'd bring your own brand notes and move the text yourself. OpenAI's pricing page didn't open for us, so please check the current price there.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Pick one real piece of work you need this week, such as an email about a new tour. Write it in your first choice from this list and time how long it takes until a customer could see it. That number includes the pasting, which is where most of the hidden work sits.
 

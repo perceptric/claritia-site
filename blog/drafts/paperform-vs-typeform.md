@@ -42,7 +42,7 @@ So try this test on your own form: **would someone want to scroll back up?** If 
 | Quiz or product finder | One at a time |
 | Quick feedback after a visit | One at a time |
 
-## Which has better form design, Paperform or Typeform?
+## Form design
 
 **Paperform** feels like writing. You type on a blank page and drop in questions, images or video wherever they belong. The text around your questions matters as much as the questions, which is great if you like explaining things. If you'd like the one-question style later, there's a mode for that too.
 
@@ -54,7 +54,7 @@ So try this test on your own form: **would someone want to scroll back up?** If 
 
 On looks alone, we'd call it a draw with different winners. Typeform is the prettier conversation. Paperform is the prettier page.
 
-## Which is cheaper, Paperform or Typeform?
+## Paperform vs Typeform pricing
 
 Team size changes the result here, so we've worked it out for three.
 
@@ -82,7 +82,7 @@ See [Paperform's pricing](https://paperform.com/pricing/) and [Typeform's pricin
 
 One cost is easy to miss. If you'd like the form on your own web address, Paperform adds $20 a month on Pro and includes one on Business, at $124 a month billed yearly. Typeform gives you a custom subdomain from Plus and keeps full custom domains for Enterprise.
 
-## Can Paperform and Typeform take payments, bookings and signatures?
+## Payments, bookings and signatures
 
 **Paperform is ahead for anyone who sells through a form.** Stripe, PayPal, Braintree and Square all work on every plan, and Paperform takes no fee of its own. Product lists, subscriptions and discount codes start on Pro. For our baker, that means stock, sizes and deposits in one place.
 
@@ -90,7 +90,7 @@ It can also take appointments and sync them to your calendar, even on the free p
 
 Typeform takes payments through Stripe and PayPal on its paid plans, and it connects to Google Calendar and Calendly for booking. It's enough for a ticket or a deposit. For a shop with fifteen products, you'd probably feel cramped.
 
-## Which has better logic and analytics, Paperform or Typeform?
+## Logic and analytics
 
 You get conditional logic for free on both. Beyond that, they swap places:
 
@@ -100,7 +100,7 @@ You get conditional logic for free on both. Beyond that, they swap places:
 
 If you run quizzes on no budget, that first point favors Typeform. If you're trying to fix a leaky order form, the second favors Paperform.
 
-## Which has more integrations, Paperform or Typeform?
+## Integrations
 
 Typeform's list of apps includes HubSpot, Pipedrive, Mailchimp, Slack and Google Sheets, with Salesforce on Growth Flow at $266 a month billed yearly. Those are the names a sales or marketing team looks for.
 
@@ -116,7 +116,7 @@ Emails to the person who filled in the form start on Paperform Pro. Typeform lis
 
 **Try both if** you're between the two. Their free plans allow 30 and 10 answers a month, which is enough to show a few friends and watch their faces.
 
-## Is Claritia an alternative to Paperform and Typeform?
+## Claritia as an alternative to Paperform and Typeform
 
 Our baker has another job once the orders slow down in January. She needs an email to last year's customers, a few posts with photos, and a page where people can order. A form tool covers one of those.
 
@@ -156,7 +156,7 @@ No. Both let you make as many forms as you like, even for free. The limits are o
 
 Jotform is worth a look if you want ready-made templates, and Tally if you want to pay nothing. We've compared each with Typeform: here's [Jotform](/blog/typeform-vs-jotform) and here's [Tally](/blog/typeform-vs-tally).
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Take a sheet of paper and sketch your form as one page. If it looks crowded but useful, open Paperform. If you keep crossing things out until five questions are left, open Typeform.
 

@@ -20,7 +20,7 @@ That check is the heart of this guide. We'll start with an AI draft that looks f
 - The full check takes about ten minutes the first few times, and less once it's a habit.
 - Most email tools now include some AI, though it can sit on a higher plan. There's a table further down.
 
-## What are common problems with AI marketing emails?
+## Common problems with AI marketing emails
 
 Imagine Larkspur, a small flower shop. The owner asks a chat tool to "write an email about our peonies," and gets this:
 
@@ -66,7 +66,7 @@ None of these are strange. They're the kind of thing AI writes when nobody has t
 
 It's a little longer and far more useful, because every line now holds something true about this shop.
 
-## Which email marketing tasks can AI do?
+## Email marketing tasks AI can do
 
 | Job | Hand it over? | Why |
 |---|---|---|
@@ -128,7 +128,7 @@ The last paragraph does most of the work. Giving the AI permission to ask is wha
 
 If you want it to sound more like you, paste in two emails you wrote yourself and were happy with. Real examples teach it more than any list of adjectives.
 
-## Which email marketing tools have AI?
+## Email marketing tools with AI
 
 You can use a chat tool such as ChatGPT or Claude and paste the result across. It's a fine way to begin. A tool with AI inside saves you the copying, and it already knows your list. These are the cheapest paid plans where each one lists AI writing, read on December 22, 2026.
 
@@ -143,7 +143,7 @@ You can use a chat tool such as ChatGPT or Claude and paste the result across. I
 
 Except for ActiveCampaign, those are month-to-month prices. If you're comparing AI tools beyond email, our roundup of [AI marketing tools](/blog/ai-marketing-tools) covers more ground.
 
-## How does Claritia help with AI email marketing?
+## How Claritia helps with AI email marketing
 
 [Claritia's AI](/platform/ai) can get things wrong too, as all AI does. Two parts of it make that easier to catch.
 
@@ -196,7 +196,7 @@ It gets close when it has real examples and a short list of words you never use.
 
 It depends on what you already have. If your current tool includes AI on your plan, start there. Klaviyo suits online stores, and Claritia fits small teams that want emails, posts and forms drafted together.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Take the last email you sent and run the 12 checks on it. You'll learn the list on something harmless, and you may find one small thing to fix for next time.
 

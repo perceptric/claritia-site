@@ -60,7 +60,7 @@ A few choices here will help with any plan:
 - **A "waits for" column.** The email can't go before the page exists. Writing that down in May saves a scramble on the 25th.
 - **A check in the middle.** Seventy-two is half the packs they need. If they have 40 by June 1, there are still two weeks to change something.
 
-## What should a one-page marketing brief include?
+## What to include in a one-page marketing brief
 
 Any tool on this page works better when you give it clear answers. Copy this and fill it in before you open one.
 
@@ -82,7 +82,7 @@ Any tool on this page works better when you give it clear answers. Copy this and
 
 The line about worries is the one people leave blank, and it often turns into the best email.
 
-## How do the best marketing planning software tools compare?
+## The best marketing planning software tools compared
 
 Prices are for four people. We've used the yearly rate where there is one, taken from each company's pricing page on December 22, 2026.
 
@@ -98,7 +98,7 @@ Prices are for four people. We've used the yearly rate where there is one, taken
 
 Claritia is made by us. We picked the rest to cover both ways of planning, and we compared what their pages say about goals, owners and dates. We haven't planned a campaign in each one, so please treat the notes below as a careful reading of what's on offer.
 
-## Which marketing planning software can write a plan for you?
+## Marketing planning software that writes a plan for you
 
 ### 1. Claritia
 
@@ -144,7 +144,7 @@ When the plan is ready, the emails and posts in it are already written. The proj
 
 **Price:** Lite is $129 a month, or $108 billed yearly. The seven-day trial costs $1.
 
-## Which marketing planning software is best for managing tasks?
+## Best marketing planning software for managing tasks
 
 ### 5. ClickUp
 
@@ -207,7 +207,7 @@ The plan says why you're doing something and what result you're after. The calen
 
 One page for the brief and one table for the tasks will do. If it's longer than your team will read on a Monday morning, it's too long to follow.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Take the goal that's been on your mind and do the four-line sum with your own numbers. If you don't have last year's figures, guess, write "guess" beside it, and correct it after the first week.
 

@@ -20,7 +20,7 @@ They're grouped by the problem you might be facing, so feel free to jump to your
 - Going viral is partly luck, and it can be hard work. The donut shop at the end of this list ran out of donuts.
 - Always check who did the counting. Many success stories are told by the company that sold the software.
 
-## What are 12 examples of marketing campaigns?
+## 12 examples of marketing campaigns
 
 | | Campaign | When | The idea | Who reports the result |
 |---|---|---|---|---|
@@ -39,7 +39,7 @@ They're grouped by the problem you might be facing, so feel free to jump to your
 
 We found these on public pages, all opened on December 22, 2026. We aren't suggesting that any of them used Claritia.
 
-## What are examples of product launch campaigns?
+## Examples of product launch campaigns
 
 ### 1. Buffer landing page campaign (2010)
 
@@ -59,7 +59,7 @@ We found these on public pages, all opened on December 22, 2026. We aren't sugge
 
 **Copy this week.** Put a waiting-list form on your site for your next product or class, and name a date. If your address might change, settle that first.
 
-## What are examples of sales and fundraising campaigns?
+## Examples of sales and fundraising campaigns
 
 ### 3. Broadway Books burrito campaign (2008)
 
@@ -96,7 +96,7 @@ Center for Community Solutions, 2017: 10000 | 26190
 note: As reported by Giveffect and CauseVox, which sell the software each charity used. The second total includes one gift of $10,000.
 :::
 
-## What are examples of brand awareness campaigns?
+## Examples of brand awareness campaigns
 
 ### 6. Milwaukee Public Library video campaign (2021 to 2023)
 
@@ -138,7 +138,7 @@ Those pictures became a campaign called Old School Virginia, where travelers cou
 
 **Copy this week.** Hand a cheap camera to five regulars and ask for their seven favorite things about your place. You'll have a month of posts, with permission built in if you ask for it up front.
 
-## What are examples of customer retention campaigns?
+## Examples of customer retention campaigns
 
 ### 10. Kaylin + Kaylin email quiz campaign (2025)
 
@@ -156,7 +156,7 @@ Those pictures became a campaign called Old School Virginia, where travelers cou
 
 **Copy this week.** Write down the one thing you want people to remember about you, in under six words. Put it in your email footer, your social profiles and on your door, and leave it there for a year.
 
-## What is an example of a viral marketing campaign?
+## Example of a viral marketing campaign
 
 ### 12. Billy's Donuts Twitter campaign (2019)
 
@@ -179,7 +179,7 @@ Reading all twelve side by side, a few habits keep turning up.
 - **Real people in front.** A grandmother, an accountant and a man called Halfdan did more than stock photos would.
 - **Something ready afterward.** The waiting list got an opening-day email. The kennel donors got photos. That's how one good day turns into a second one.
 
-## What is an example of a one-week marketing campaign calendar?
+## Example of a one-week marketing campaign calendar
 
 Here's how you might combine five of these ideas. It's a made-up example: a climbing gym with 900 people on its email list and 20 places to fill at a beginners' night. Eleven are already taken, so the campaign only asks for the last nine.
 
@@ -228,7 +228,7 @@ One to three weeks suits most small teams. A single day can work when there's a 
 
 Pick one number before you start, such as places filled or orders placed, and write down where it stands today. Views and likes are nice to see, but they're hard to compare with rent.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Choose the example closest to your own problem and do only its "Copy this week" step. It's a small enough job to finish by Friday, and you'll learn whether your customers enjoy it before you plan anything larger.
 

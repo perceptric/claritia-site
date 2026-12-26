@@ -22,7 +22,7 @@ Sendible does have one thing SocialPilot can't match on that plan, because it ne
 
 The figures below were on each company's site on December 22, 2026. They're monthly rates, apart from Social Champ, whose main plans only showed us a yearly rate.
 
-## How much do Sendible alternatives cost for an agency?
+## Cost of Sendible alternatives for an agency
 
 Take an agency of four people. Clients are a farm shop, an osteopath, a driving school and others of that size, with four accounts each. Posts need the client's approval.
 
@@ -52,7 +52,7 @@ note: Four accounts for each client, billed monthly. SocialPilot adds $4 for eac
 
 Now flip it around and grow the team. With ten people and five clients, Sendible is still $199. SocialPilot would be $105, because five extra logins cost $5 each. Pallyy would be $169. Metricool's Advanced plan doesn't count people either, so it stays at $67. If you have a big team and few clients, those free seats matter a great deal.
 
-## Which Sendible alternatives have client approvals and white-label reports?
+## Sendible alternatives with client approvals and white-label reports
 
 Clients tend to notice how they approve a post and whose logo is on the report. Each tool puts those on a different plan.
 
@@ -67,7 +67,7 @@ Clients tend to notice how they approve a post and whose logo is on the report. 
 | Vista Social | $199 | Ask | Yes |
 | Claritia | $49 a client, by an owner | Not offered | No |
 
-## What should you look for in a Sendible alternative?
+## What to look for in a Sendible alternative
 
 We wanted tools that treat each client as a separate space, have an approval step and don't punish you for winning work. We compared what their plan pages say and did the sums for four client counts. None of it is a hands-on review. The first tool, Claritia, is made by us.
 
@@ -195,7 +195,7 @@ This is the message that gets accounts reconnected. The subject line and deadlin
 
 It's easy to overlook who holds the logins. Ask that question in week one, since the answer is sometimes "my nephew."
 
-## When should you stay with Sendible?
+## When to stay with Sendible
 
 - You have 13 to 15 clients. At $299 for 15 workspaces, each one costs you about $20 to $23.
 - You have a large team, or clients and freelancers who all log in.
@@ -225,7 +225,7 @@ Metricool, if few of them use X. It holds 15 brands for $67 a month, and 25 for 
 
 They don't with SocialPilot, since the Agency plan has as many client seats as you need. Social Champ goes a step further and lets a client approve from a link in an email.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Write your clients in a list, then add three numbers beside it: accounts, people on your team and clients on X. Those will point you to one row in the first table within a minute or two.
 

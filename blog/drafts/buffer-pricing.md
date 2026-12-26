@@ -25,7 +25,7 @@ It's one of the easiest bills in social media to predict, because you can work i
 
 Prices come from Buffer's own page, as it stood on December 22, 2026, in US dollars.
 
-## How much does Buffer cost per channel?
+## Cost of Buffer per channel
 
 Find your row, then pick the column that matches how you pay.
 
@@ -42,7 +42,7 @@ The yearly columns show the price per month, but you pay it in one go. Four chan
 
 [![Buffer's homepage, a simple tool for scheduling social posts](/assets/blog/tools/buffer.webp)](https://buffer.com/)
 
-## What counts as a channel in Buffer?
+## What counts as a channel in Buffer
 
 One connected account, whoever it belongs to. Brands and clients don't matter here, so ten accounts for one company cost the same as ten accounts for ten companies.
 
@@ -55,7 +55,7 @@ A few cases trip people up:
 
 Buffer also connects to TikTok, YouTube, Pinterest, Threads, Bluesky, Google Business Profile, Mastodon and Substack. That's one of the widest ranges you'll find at this price.
 
-## What do the Buffer plans include?
+## What the Buffer plans include
 
 ### Buffer Free plan
 
@@ -71,7 +71,7 @@ Team includes everything above plus unlimited people, approvals and control over
 
 So the extra $6 buys teamwork. If only one person ever opens Buffer, Essentials gives you nearly everything.
 
-## How much does Buffer cost for 4, 8 and 25 channels?
+## Cost of Buffer for 4, 8 and 25 channels
 
 These are examples we made up to show the sums, all billed monthly.
 
@@ -81,7 +81,7 @@ These are examples we made up to show the sums, all billed monthly.
 
 **An agency with 25 channels.** The first ten cost $120 on Team. The other fifteen cost less than $12 each, though Buffer's calculator stops before it shows how much less. That puts the total somewhere **above $120 and below $300**. It's a wide range, so write to Buffer for a real figure before you quote it to anyone.
 
-## What are the hidden costs of Buffer?
+## Hidden costs of Buffer
 
 There aren't many traps, but these three are worth a glance.
 
@@ -121,7 +121,7 @@ For one person with a handful of accounts, it's very hard to beat. You get a cle
 
 It becomes less of a bargain when a team runs many accounts, because each one is billed at the higher rate. It also has no brand monitoring. If you need that, our look at [Hootsuite and Buffer side by side](/blog/hootsuite-vs-buffer) explains what the extra money gets you. And if you run several brands with many profiles each, [Metricool or Buffer](/blog/metricool-vs-buffer) is the better comparison, since Metricool charges by brand.
 
-## Which is cheaper, Buffer or Claritia?
+## Buffer vs Claritia pricing
 
 [Claritia](/) has set plans with a number of social accounts inside, so the two prices cross back and forth. This chart uses Buffer's Team plan, because Claritia includes unlimited teammates.
 
@@ -173,7 +173,7 @@ Yes, whenever you like. Buffer says it adjusts the charge or refunds the differe
 
 Its help text says the last change was in November 2025. If you're reading an older review, the numbers in it may be out of date.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Open each of your social accounts and note the date of the last post. Cross out the ones that have gone silent, count what's left, and multiply by $6 or $12. You'll have your answer, and probably a shorter to-do list as well.
 

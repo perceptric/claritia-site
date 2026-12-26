@@ -111,7 +111,7 @@ It may be more than you need when:
 - You send a newsletter once or twice a month to a big list. You'd be paying for ten sends per person and using two.
 - You also need social posts and forms, and you're paying for separate tools to cover them.
 
-## Is Claritia cheaper than Klaviyo?
+## Claritia vs Klaviyo pricing
 
 [Claritia](/) charges for the emails you send, and your contact list can be any size. So the fair way to compare is to pick how often you email. Here's the cost if you email everyone four times a month.
 
@@ -164,7 +164,7 @@ Its standard plans are billed monthly. Very large accounts can ask for a contrac
 
 It depends on what you send. For newsletters, social posts and forms together, Claritia starts at $49 a month with no contact limit. For store emails and texts on a budget, [Omnisend](https://www.omnisend.com/pricing/) starts at $16 a month before discounts and is well worth a look.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Before you decide, open Klaviyo and write down two numbers: your active profiles and how many emails you sent last month. With those in hand, the tables above will tell you what you'd pay either way.
 

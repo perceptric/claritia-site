@@ -62,7 +62,7 @@ The drip should end when they reach the goal, reply to you or unsubscribe. If a 
 
 Sign up with your own address, shorten the waits to a few minutes and read the whole set on your phone. This is the dullest step and it finds the most mistakes.
 
-## What is an example of a drip campaign for a service business?
+## Example of a drip campaign for a service business
 
 Alder & Finch designs gardens. Someone downloads its guide to planning a small garden, and the goal is a paid one-hour visit. The figures in these emails are invented, so put your own in.
 
@@ -170,7 +170,7 @@ Alder & Finch designs gardens. Someone downloads its guide to planning a small g
 
 **Why this order works.** The first two emails are useful even to someone who'll never hire Ros, so people keep opening them. The price comes third, which lets anyone who can't afford it bow out without embarrassment. By the time she asks for something, she's shown her work, admitted a mistake and answered the money question.
 
-## What is an example of a drip campaign for a software trial?
+## Example of a drip campaign for a software trial
 
 Paddock is an imaginary app that helps riding stables plan lessons. A trial lasts 14 days, and the goal of this drip is a stable that's added its horses and stays on.
 
@@ -247,7 +247,7 @@ The big difference is that software can see what people do. So the second email 
 
 If you sell software, we go further into this in our guide to [email marketing for SaaS](/blog/saas-email-marketing).
 
-## What are other examples of drip campaigns?
+## Other examples of drip campaigns
 
 | | Starts with | Emails | Goal |
 |---|---|---|---|
@@ -323,7 +323,7 @@ They can be, when each email is useful by itself and the series stops at the rig
 
 For a small list, yes. MailerLite's free plan covers up to 250 people and includes automations of up to five steps, though the waits may count as steps too, so check how yours adds up.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Ask whoever talks to your customers for the four questions people ask before they say yes. Write them on a sheet of paper, in order, and you're looking at your drip campaign.
 

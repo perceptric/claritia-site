@@ -45,7 +45,7 @@ Every free plan looks generous on its pricing page. These five checks show what 
 - **Branding.** Whether the tool's name stays on your page.
 - **Cost of the next step.** What the first paid plan costs when you outgrow free.
 
-## What are the 9 best free scheduling software plans in 2026?
+## The 9 best free scheduling software plans in 2026
 
 | Tool | Best for | Free plan | Paid from | Main free limit |
 |---|---|---|---|---|
@@ -389,7 +389,7 @@ Most free plans keep the tool's name on your page. Removing it usually needs a p
 
 Upgrade when the free limit starts costing you bookings. That might be a second meeting type or a teammate who needs to take calls.
 
-## How do you get started with free scheduling software?
+## Get started with free scheduling software
 
 Pick the free plan whose first limit you can live with, and upgrade only when it starts costing you bookings.
 

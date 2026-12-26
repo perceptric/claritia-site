@@ -46,7 +46,7 @@ Start by writing down every step your form should run, from the first question t
 - **Steps after submit:** Look for emails, approvals, documents, redirects, or a booked meeting.
 - **Limits that grow with you:** Check monthly submissions, users, and forms on the plan you'd buy, so you don't hit a wall as you grow.
 
-## What are the 8 best no-code form builders in 2026?
+## The 8 best no-code form builders in 2026
 
 Prices checked November 2026.
 
@@ -379,7 +379,7 @@ Not always. Most tools here send answers straight to common apps like Google She
 
 It can show a thank-you page, send people to another page, send an email, start an approval, create a document, add a row to a sheet, or book a meeting. Claritia can start a follow-up email workflow and send the lead to your CRM right after submit.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Try listing every step your form should run, and then pick the tool that handles them without code. If your last step is a follow-up email, it helps to let the form start it, so no lead has to wait for you to hit send.
 

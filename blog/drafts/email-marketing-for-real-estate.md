@@ -41,7 +41,7 @@ Put the question first on every form you use: website, open house sign-in and th
 
 You can start from our [buyer inquiry form](/templates/real-estate-buyer-inquiry) and [home value request](/templates/real-estate-home-value-request).
 
-## What emails should a real estate agent send to buyers?
+## Emails for home buyers
 
 | Email | When | What it does |
 |---|---|---|
@@ -110,7 +110,7 @@ Between these, send homes that match what they told you. Here are three of the f
 
 Each button can start something different. The first keeps the listings going, the second switches to one note a month, and the third takes them off the buyer list before they get an alert for a house they no longer need.
 
-## What emails should a real estate agent send to sellers?
+## Emails for home sellers
 
 | Email | When | What it does |
 |---|---|---|
@@ -177,7 +177,7 @@ Sellers go slower than buyers, so the gaps are longer. Someone who asks for a va
 
 Leave the blanks until you have the real sale in front of you. This email takes the most effort of the six, and it's the one that shows you know the street.
 
-## How does the Fair Housing Act apply to real estate emails?
+## Fair Housing Act rules for real estate emails
 
 In the US, the Fair Housing Act bans ads that show a preference or a limit based on a protected trait. [The federal rule lists examples of wording to avoid](https://www.law.cornell.edu/cfr/text/24/100.75). Your emails and posts are advertising too, so the same care belongs in them.
 
@@ -193,7 +193,7 @@ The same goes for choosing who gets an email. Pick people by what they asked for
 
 We're a marketing tool, and this is only a starting point. Your state or city may have rules of its own, so ask your broker to look over your templates before you switch them on.
 
-## What emails should you send before and after an open house?
+## Emails to send before and after an open house
 
 Say the open house is Sunday from 1 to 3.
 
@@ -209,13 +209,13 @@ The Wednesday email is easy to forget. Owners spend that Sunday walking around a
 
 For the sign-in sheet, a form on a tablet saves you from guessing at handwriting. We have an [open house form](/templates/real-estate-open-house) you can put on one.
 
-## What should a real estate agent email to past clients?
+## Emails for past clients
 
 Past clients are the people most likely to recommend you, so keep a third, small list for them. Once or twice a year is plenty.
 
 Good moments are the first cold week (how to shut off the outdoor faucet), the anniversary of the move and the month when property tax letters arrive. Ask nothing, or ask one small thing: "Who fixed your roof? A client needs somebody good."
 
-## What are common real estate email marketing mistakes?
+## Common real estate email marketing mistakes
 
 ### 1. Sending everything to everyone
 
@@ -233,7 +233,7 @@ Check the status on the morning you send. Falling for a sold house is a sore sta
 
 "Stunning, must-see gem" tells nobody anything. "The kitchen gets sun until four" does.
 
-## Which tools can you use for real estate email marketing?
+## Tools for real estate email marketing
 
 [Claritia](/solutions/real-estate) fits agents who want the forms, both sequences and the listing posts in one place. The answer to your first question can send people down two paths. You can also save a group such as "buyers who asked about Larkfield," then write one line about a new listing to get an email for that group and posts for Instagram and Facebook. It all waits for your approval.
 
@@ -270,7 +270,7 @@ If you need a CRM with calls and texts, look at Follow Up Boss or HighLevel. If 
 
 Many agents do in every email, and your state may require certain details. Your broker will know exactly what has to appear and where.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Look at the last ten people who contacted you and write B, S or both beside each name. Then send the right first email to whoever has gone longest without hearing from you.
 

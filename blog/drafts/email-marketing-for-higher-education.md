@@ -31,7 +31,7 @@ Email works when each group has its own list, its own pace and its own person si
 
 "The Office of Enrollment Management" is on nobody's list of people they like hearing from. A first name and a direct reply address will do more for you than a new design.
 
-## What privacy rules apply to email marketing in higher education?
+## Privacy rules for higher education emails
 
 Student privacy rules differ by country, and sometimes by the age of the student or the type of school. We can't tell you what applies to yours. Your registrar, privacy officer or data protection office can, so start with three questions:
 
@@ -41,7 +41,7 @@ Student privacy rules differ by country, and sometimes by the age of the student
 
 The third answer shapes everything else. A fee deadline and an invitation to a choir concert shouldn't come from the same list, because someone who opts out of the choir still needs the deadline.
 
-## What emails should a college send to applicants?
+## Emails to send to applicants
 
 The weeks between applying and hearing back are long, and that's when other colleges are writing. You don't have to share a decision to be good company. Tell people you've got everything, give a date and offer something worth reading.
 
@@ -93,7 +93,7 @@ On the evening of the open day, ask each tutor: "What did people ask you most?" 
 
 For the invitations, the reminders and the note to people who didn't make it, borrow from our guide to [email for events](/blog/email-marketing-for-events). An open day follows the same countdown.
 
-## What should a college email to parents?
+## Emails to send to parents
 
 Parents of college students are in an odd spot. They may be paying, they're certainly worrying, and the person you're allowed to discuss things with is their son or daughter. An email that admits this is kinder than one that dodges it.
 
@@ -141,7 +141,7 @@ The class year does the heavy lifting. Even if you know nothing else about someo
 
 **Plan ahead for this year's graduates.** College email accounts are often closed some time after graduation. Put up a two-question form in the final term, while everyone's still around: "Which address should we use after June?" and "What would you like to hear about?" It's the cheapest way there is to grow an alumni list.
 
-## What does a yearly email calendar for a college look like?
+## What a yearly email calendar for a college looks like
 
 This assumes a September start, so slide it along if yours is different.
 
@@ -157,7 +157,7 @@ This assumes a September start, so slide it along if yours is different.
 
 Blank squares are good. They're where people get a rest from you.
 
-## What are common problems with email marketing in higher education?
+## Common problems with email marketing in higher education
 
 ### 1. Too many emails from different departments
 
@@ -173,7 +173,7 @@ A few house rules can fix it:
 
 Telling people they've been admitted when they haven't is about the worst mistake an admissions office can make. It has a dull cause, usually two lists with similar names. So keep decisions out of your marketing lists until the portal has released them. Put the date and the headcount in each list's name, and have a second person compare that number with the one from admissions before anything goes.
 
-## How does Claritia help with email marketing for higher education?
+## How Claritia helps with email marketing for higher education
 
 [Claritia](/solutions/education) suits a small college, a language school or a busy continuing education office. There's no charge per person, so all five departments can share the calendar, and each email waits for an owner's approval.
 
@@ -222,7 +222,7 @@ Write to them by class year or subject and begin with something they'd remember.
 
 Only if it has readers who'd miss it. A shared monthly email with a section for each subject is easier to keep going, and it cuts down the pile in everyone's inbox.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Ask around and write down everyone at your college who can email applicants today. The number is usually a surprise. Invite them all to one short meeting, and bring the empty calendar.
 

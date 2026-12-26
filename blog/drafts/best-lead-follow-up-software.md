@@ -44,7 +44,7 @@ Pick your moments first. Then run these five checks:
 - **A clear stop.** Follow-up should end when the lead books or replies.
 - **Price for a small team.** Check what the plan with the triggers you need costs for your team.
 
-## What are the 8 best lead follow-up software tools in 2026?
+## The 8 best lead follow-up software tools in 2026
 
 | Tool | Best for | Free plan | Paid from | Follow-up channels |
 |---|---|---|---|---|
@@ -352,7 +352,7 @@ Yes, with Claritia Starter. Emails go out from your own Gmail or Outlook, with y
 
 Yes, through your own Twilio number on Starter and up, only to people who said yes. Built-in SMS reminders on Pro and Business are coming soon. Email reminders a day and an hour before each meeting come on every plan.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Turn form fills into booked meetings with follow-up that runs on its own.
 

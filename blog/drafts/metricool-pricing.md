@@ -66,7 +66,7 @@ note: Yearly billing, before X and other extras. Worked out from the pricing pag
 
 Those are full plans, of course. If you have six brands on the ten-brand plan, each one is really costing you $6. It's still low, but it's a good reason to check which step you're on.
 
-## What are the hidden costs of Metricool?
+## Hidden costs of Metricool
 
 Every other network is included, so X is the one to plan for. It isn't on Free at all, and results from X are kept for 30 days even with the add-on.
 
@@ -79,7 +79,7 @@ Every other network is included, so X is the one to plan for. It isn't on Free a
 
 The hashtag price is by the day, so it's easy to misread. A three-day conference on Instagram would be $75.
 
-## Which Metricool plan do you need?
+## How to choose a Metricool plan
 
 Three made-up teams, all paying yearly:
 
@@ -107,7 +107,7 @@ If the 25 accounts are 25 separate store locations, you'd need 25 brands instead
 
 If you move down a plan, the change begins once your current paid period is over. If you upgrade partway through, Metricool takes the unused part off the new price.
 
-### Does Metricool have a nonprofit discount?
+### Metricool nonprofit discount
 
 The pricing page doesn't mention one. It's still worth writing to them, because companies don't always list these. Meanwhile, a small charity that skips LinkedIn and X can run on Free with no end date.
 
@@ -117,7 +117,7 @@ If numbers help you decide what to post, yes. It pulls social results and ad res
 
 It's a weaker fit for one brand with several people, since you'd be buying room for 15 brands to get team access. In that case, compare it with a tool that charges by account. Our [Metricool and Buffer comparison](/blog/metricool-vs-buffer) goes through that choice.
 
-## How do Metricool and Claritia compare?
+## Metricool vs Claritia comparison
 
 [Claritia](/) gives each brand a plan of its own, with five social accounts to begin with, and everyone on your team is included from the start. So the cheaper one depends on the shape of your team. Both columns are yearly rates.
 
@@ -162,7 +162,7 @@ Yes. Your plan keeps working until the end of the time you've paid for, and then
 
 Its help text says you can manage messages even on Free. Messages from X need the add-on.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Make a short list of the businesses you post for, and put a star next to each one that uses X. The length of the list picks your plan, and every star adds $10. If two or more people need a login, begin at Advanced.
 

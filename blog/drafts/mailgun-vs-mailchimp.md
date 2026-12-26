@@ -31,7 +31,7 @@ Take these in order and stop at the first "no."
 2. **Does someone write to a list at least a few times a year?** If not, you only need Mailgun or another email API.
 3. **Do different people look after those two jobs?** If a developer owns one and a marketer owns the other, two tools can live happily apart. If it's the same one or two people, a single tool will save them a lot of switching.
 
-## How do Mailgun and Mailchimp compare?
+## Mailgun vs Mailchimp comparison
 
 | | Mailgun | Mailchimp |
 |---|---|---|
@@ -63,7 +63,7 @@ You can send a newsletter this way, and some developers like it. Four emails a m
 
 The savings come with chores. You'd write the email in a template builder or in code. You'd handle sign-up forms yourself. Welcome emails and follow-ups would be small programming jobs. If a developer writes your monthly update and enjoys it, that's a fine trade. If a marketer has to ask for each send, it soon stops being cheap.
 
-## How much do Mailgun and Mailchimp cost together?
+## Cost of Mailgun and Mailchimp together
 
 Picture a bike rental shop with its own booking app. In year one it has 2,500 people on its list and sends 10,000 booking emails a month. By year three it has 5,000 people and 50,000 booking emails. The newsletter goes out weekly.
 
@@ -90,7 +90,7 @@ Lots of businesses do, and it works well with a bit of care up front.
 - **Save your booking emails somewhere else too.** On Mailgun's $15 plan, logs disappear after one day. Ask your developer to keep a record of what was sent and when.
 - **Put a date in the calendar.** Once a quarter, read one email from each tool side by side. They drift apart faster than you'd think.
 
-## Is Claritia an alternative to Mailgun and Mailchimp?
+## Claritia as an alternative to Mailgun and Mailchimp
 
 If the same person fixes the booking email and writes the news, that person is doing double work in two tools. [Claritia](/) gives them one. The booking confirmation, the welcome email and the spring offer share a design library, and the app sends its part through an API.
 
@@ -130,7 +130,7 @@ It's better to keep them on separate subdomains. Customers will still see your n
 
 In a way. It sells an API and a newsletter tool under one name, with a price for each. We compare it with both of these in [SendGrid vs Mailgun](/blog/sendgrid-vs-mailgun) and [Mailchimp vs SendGrid](/blog/mailchimp-vs-sendgrid).
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Go back to the three questions and write your answers down. If you stopped at the first or second, you're done, and you've saved yourself a subscription.
 

@@ -47,7 +47,7 @@ Here's a way to get those answers in one go.
 
 Question four can save you weeks. Some firms only allow certain tools, and it's better to learn that before you've built a year of emails somewhere else.
 
-### How long does compliance approval take for financial advisor emails?
+### Compliance approval timeline
 
 | Day | What happens |
 |---|---|
@@ -61,7 +61,7 @@ Question four can save you weeks. Some firms only allow certain tools, and it's 
 
 Subject lines are easy to forget on day three. They're the one part every client sees, so they belong in the review with the rest.
 
-## Which financial advisor emails are easy to get approved?
+## Emails that are easy to get approved
 
 This is our own common-sense sort, so check it with your team before you lean on it.
 
@@ -74,7 +74,7 @@ This is our own common-sense sort, so check it with your team before you lean on
 
 If you stay in the first column for your first six months, you'll build up a set of useful emails and a compliance team that's glad to see your name.
 
-## What are examples of financial advisor emails to clients?
+## Examples of financial advisor emails to clients
 
 The last line of each is a gap for your firm's required wording. We've left it blank, because we can't know what yours says.
 
@@ -149,7 +149,7 @@ Write yours this month while things are calm. Get it approved, note the date, an
 
 Send it twice a year. The four checklists are general information, so compliance may only need to see each one once, and a tap gives you a kind reason to phone. A tap is also personal information, so ask your firm how it should be stored.
 
-## What emails should a financial advisor send each month?
+## Emails to send each month
 
 | Send in | The email | Compliance sees it in |
 |---|---|---|
@@ -168,13 +168,13 @@ July deserves a special mention. Tell clients what you'll never ask for by email
 
 For more prompts, take any everyday word you explained in a meeting last week and write 150 words about it. Our [newsletter ideas](/blog/newsletter-ideas) can fill any gaps.
 
-### How should financial advisors email prospects?
+### How to email prospects
 
 An evening at the library on "questions to ask before you stop working" suits this trade better than a hard sell. Invite people through a short form, send a reminder, and follow up with the handout. Our guide to [email for events](/blog/email-marketing-for-events) has the wording. For people who'd like a phone call, start from the [advisor callback form](/templates/finance-advisor-callback).
 
 Ask compliance about these too, since the approval steps for strangers may differ from the ones for clients.
 
-## What are common email marketing mistakes financial advisors make?
+## Common email marketing mistakes financial advisors make
 
 ### 1. Writing to someone who has died
 
@@ -196,7 +196,7 @@ A client may forward yours to a brother-in-law. Write each one so it would still
 
 For most of these emails, a name, an email address and a meeting month are plenty. Balances and account numbers should stay in your main system.
 
-## How does Claritia help with email marketing for financial advisors?
+## How Claritia helps with email marketing for financial advisors
 
 Nothing in [Claritia](/solutions/consulting) goes out until an owner says yes. Before that, a card shows the subject, who it's going to and when. You can invite as many teammates as you like at no extra cost, so your compliance reviewer can log in and read the real thing in place of a pasted copy.
 
@@ -236,7 +236,7 @@ Check your firm's policy, then treat whatever it writes as a rough draft. Give i
 
 Include one on anything that promotes your services. The US [CAN-SPAM guide](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) also asks for your postal address and an honest subject line. Your firm may have more to add.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Copy the note to Tobias, change the name and send it today. Everything else on this page gets easier once those seven answers are back.
 

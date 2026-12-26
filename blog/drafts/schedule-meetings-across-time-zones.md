@@ -22,7 +22,7 @@ Below are seven steps to book meetings across time zones, the problems people hi
 - Name cities, not abbreviations. "CST" can mean US Central Standard Time or China Standard Time.
 - Double-check the weeks around daylight saving changes, when the gap between two cities can shift by an hour.
 
-## What do you need to schedule meetings across time zones?
+## What you need to schedule meetings across time zones
 
 Before you start, have these four things ready:
 
@@ -125,7 +125,7 @@ For a few weeks each spring and fall, New York and London are 4 hours apart inst
 
 Places in the southern hemisphere that use daylight saving change in the opposite season, and many places never change. A weekly meeting stays fixed in the zone it was created in, so for some guests it can move by an hour during these weeks.
 
-## What are common problems with meetings across time zones?
+## Common problems with meetings across time zones
 
 - **A guest booked the wrong time.** The page probably showed your zone, not theirs. Open your link from a private window and check which time zone it shows.
 - **Your own invites look an hour off.** Your calendar or computer may still be set to a zone you traveled from. Check the time zone setting in your calendar.
@@ -134,7 +134,7 @@ Places in the southern hemisphere that use daylight saving change in the opposit
 - **The date is off by a day.** Tuesday evening in California is already Wednesday in Sydney. Write the date with the city, and let the invite convert it.
 - **A recurring meeting moved.** Daylight saving started or ended in one country first. Confirm the time with the group during those weeks.
 
-## Which tools can you use to schedule meetings across time zones?
+## Tools to schedule meetings across time zones
 
 ### 1. Claritia
 
@@ -210,7 +210,7 @@ Set it in the time zone of the person it matters most to, and tell the group whi
 
 UTC is common inside engineering teams, but many guests would rather not convert it. Write the time in a city's local time and add the guest's time in brackets, or send a calendar invite that converts it for them.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Set your hours once in your own zone, then let a booking page or poll convert the times for everyone else. Send a real calendar invite, and check again when clocks change.
 

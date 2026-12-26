@@ -22,7 +22,7 @@ A transactional email is one that a person sets off by doing something, like pay
 
 Prices are for paying monthly. We read them on December 22, 2026.
 
-## What are the best transactional email services?
+## The best transactional email services
 
 - **You can't afford a lost sign-in code:** [Postmark](https://postmarkapp.com/)
 - **You're building on evenings and weekends:** [Resend](https://resend.com/)
@@ -195,7 +195,7 @@ It breaks results down by mailbox provider, so you can tell if only Outlook user
 
 **Price:** from $19.95 a month. If it isn't quite right, we keep a list of [SendGrid alternatives](/blog/best-sendgrid-alternatives).
 
-## Which transactional email services are free?
+## Free transactional email services
 
 These have a free plan with no end date. The monthly number looks generous, so check the daily one too.
 
@@ -210,7 +210,7 @@ These have a free plan with no end date. The monthly number looks generous, so c
 
 [Mailjet](https://www.mailjet.com/pricing/) isn't in our eight because it leans toward newsletters. For a small app that also has a mailing list, though, it's a good free place to begin.
 
-## What are examples of transactional emails?
+## Examples of transactional emails
 
 Good services deliver emails, and somebody still has to write them. These two cover most apps. Swap the parts in brackets.
 
@@ -280,7 +280,7 @@ Often, yes. Keep them on a separate stream or subdomain. If newsletters are a bi
 
 Most apps don't. A shared address with a good reputation works well until you send a lot every day, and a quiet dedicated one can be worse.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Pick one service from the quick list and send yourself the sign-in email above. See how long it takes to arrive and how easy it is to find in the log. You'll have a good feel for it within the hour.
 

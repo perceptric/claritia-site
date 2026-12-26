@@ -20,7 +20,7 @@ Connecting takes a few minutes. The mapping deserves more of your time, because 
 - Connect with a shared integration login. When the person who set it up leaves, the connection can stop.
 - If the form collects photos, look at Jotform's storage limit before you pick a plan.
 
-## What do you need for the Jotform Salesforce integration?
+## What you need for the Jotform Salesforce integration
 
 **Your Jotform plan.** We read Jotform's pricing page and its [Salesforce guide](https://www.jotform.com/help/1063-how-to-integrate-jotform-with-salesforce/) on December 22, 2026, and neither one names a plan for this connection. The free Starter plan is labeled "All Features Included," which is encouraging. The easy way to be sure is to open the Integrations list in a free account and try to connect before you pay.
 
@@ -51,7 +51,7 @@ The second row solves a real puzzle. Homeowners don't have a company, yet Salesf
 
 You'll notice that custom fields end in `__c` in Salesforce. If your admin sends you a name like that, it's a field your company added.
 
-### How much storage do Jotform photo uploads use?
+### Storage for Jotform photo uploads
 
 Photos fill up space faster than you'd think. Suppose you get 120 requests a month with four photos each, at about 3 MB a photo. That's 1,440 MB, or roughly 1.4 GB every month.
 
@@ -111,7 +111,7 @@ A single test proves very little. These four cover the situations you'll meet in
 
 If you tested in a Sandbox, you'll connect again to Production when you're happy. Readers have asked Jotform for a way to move the mapping across, so write yours down in case you need to do it twice.
 
-## What are common problems with the Jotform Salesforce integration?
+## Common problems with the Jotform Salesforce integration
 
 | What you see | Likely reason | What to do |
 |---|---|---|
@@ -123,7 +123,7 @@ If you tested in a Sandbox, you'll connect again to Production when you're happy
 
 The first row catches a lot of teams. In November 2025 a reader explained that there was no way to swap the user on an existing connection, so they had to rebuild it. That may have changed since, but a shared login from day one means you won't need to find out.
 
-## When should you use a two-way Salesforce sync instead of Jotform?
+## When to use a two-way Salesforce sync instead of Jotform
 
 Jotform's connection sends answers from the form to Salesforce. For many teams, that's the whole job, and we'd leave it there.
 
@@ -165,7 +165,7 @@ We couldn't confirm it. In 2023 a reader said the newer connection had lost this
 
 No, the built-in connection covers the usual cases. Zapier helps when one submission has to do several things in other apps at once.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Before you open Jotform, spend ten minutes with your Salesforce admin and write down two things: the required lead fields and the login you'll use. With those in hand, the rest of the setup goes smoothly.
 

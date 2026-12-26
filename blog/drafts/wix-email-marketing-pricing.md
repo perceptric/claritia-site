@@ -23,7 +23,7 @@ One thing up front: Wix's help pages explain these plans, but they don't print t
 - When you run out, newsletters stop, and so do promotional automations. Order confirmations and password emails keep going.
 - Paid prices and the send limit on each paid plan weren't on the pages we read on December 22, 2026, so please check both in your account.
 
-## What does each Wix email marketing plan include?
+## What each Wix email marketing plan includes
 
 This is what Wix's help pages confirm. The two rows marked "in your account" are the ones to look up yourself.
 
@@ -40,7 +40,7 @@ Wix says [upgrading](https://support.wix.com/en/article/email-marketing-upgradin
 
 It's worth giving some thought to the own-domain row. An email from hello@yourstudio.com tends to feel more trustworthy than one from a shared address, and it helps readers recognize you. If that's important to you, plan on Core or above.
 
-## How many emails do you need in a Wix email marketing plan?
+## How many emails you need
 
 Multiply the people on your list by the emails you send them in a month. Then add your automated emails.
 
@@ -57,7 +57,7 @@ The bold numbers are where the free plan runs out.
 
 Let's say you teach yoga and your site runs on Wix. You have 320 students on your list and send a class update twice a month, which is 640 emails. Twenty new people join each month and get a two-part welcome, so that's 40 more. You need about 680 emails a month, and it's sensible to look for a plan with room for 1,000.
 
-## What counts toward the Wix email marketing limit?
+## What counts toward the Wix email marketing limit
 
 Wix is clear about this part, and a couple of the rules may surprise you.
 
@@ -88,7 +88,7 @@ It takes about two minutes, and you won't be charged for looking.
 
 That last sum keeps you honest about size. A plan with 5,000 emails looks generous, but if you send 700, the other 4,300 do nothing for you.
 
-## How much do other email marketing tools cost compared with Wix?
+## Wix vs other email marketing tools
 
 Since we can't print Wix's numbers, here's what other tools charge for a similar amount of sending. All are billed monthly, and we read them on December 22, 2026.
 
@@ -110,7 +110,7 @@ Our yoga teacher's 680 emails would fit the free Zoho plan. She'd be giving up t
 - **Turn two short emails into one.** Many small businesses can combine their news and their offer, and readers tend to appreciate it.
 - **Save your last 50 emails.** Automations share the same balance, so if a newsletter uses it all up, new subscribers won't get their welcome until it resets.
 
-## When should you use an alternative to Wix email marketing?
+## When to use an alternative to Wix email marketing
 
 Wix email is a good fit when your site, bookings or store already live there, your list is small and one person does everything. Having it all in one dashboard saves real time.
 
@@ -144,7 +144,7 @@ Custom automations all count. App automations marked as business emails, such as
 
 Yes, on Core and Advanced, once a domain is connected to your site. If you later disconnect it, old links to your emails stop working.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Work out your monthly number with the table above, then open your dashboard and compare it with the plans you're shown. Ten minutes of sums now can save you from paying for the wrong size all year.
 

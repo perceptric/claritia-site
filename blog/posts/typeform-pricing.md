@@ -95,7 +95,7 @@ Each paid plan also has a maximum you can reach with extra responses: 750 a mont
 
 **Enterprise** is for large organizations with 6 or more users. It adds custom limits on responses and seats, single sign-on, HIPAA compliance, a choice of US or EU data center, custom domains and branding, a dedicated success manager and help with setup. You get a price from Typeform's sales team.
 
-## What does the Typeform free plan not include?
+## What the Typeform free plan doesn't include
 
 Typeform's free plan has more features than most people expect. It's short on volume, and a few things are paid only:
 
@@ -106,7 +106,7 @@ Typeform's free plan has more features than most people expect. It's short on vo
 - **More users.** Extra team members start on Plus, with 3 users.
 - **Paid features on live forms.** You can try them in trial mode, but you can't publish a form that uses them.
 
-## What are the hidden costs of Typeform?
+## Hidden costs of Typeform
 
 The plan price is only part of the bill. Watch for these:
 
@@ -128,7 +128,7 @@ In practice, many people need Plus, since it removes the branding and adds teamm
 
 Typeform also stops at the form. If your goal is to book a meeting with each lead, you'll connect it to a scheduling tool, which is another bill.
 
-## What are the best Typeform alternatives?
+## The best Typeform alternatives
 
 If Typeform's response limits don't fit your traffic, we compared other tools in [the best Typeform alternatives](/blog/best-typeform-alternatives).
 
@@ -174,7 +174,7 @@ Plus and every plan above it. Plus costs $56 a month billed yearly, or $79 bille
 
 Growth Flow has a 14-day free trial that needs a credit card. On other plans, you can try paid features in trial mode, but you need to pay to publish forms that use them.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 If you want forms that start a follow-up on their own, you can start Claritia's 30-day free trial. Describe your form to Claritia's AI form builder or pick a template.
 

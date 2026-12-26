@@ -38,7 +38,7 @@ note: Billed monthly. Loomly is Starter for 3 people and Beyond after that. Plan
 
 If you're on Loomly's yearly plan, look up your renewal date before anything else. Loomly says yearly plans can't be ended early, so you have time to choose without rushing.
 
-## How much do Loomly alternatives cost for a team of four?
+## Cost of Loomly alternatives for a team of four
 
 Meet a small chocolate maker. The founder signs off every post, an assistant writes them, a freelancer takes the photos and the shop manager checks prices and dates. That's four logins and ten accounts for one brand.
 
@@ -57,7 +57,7 @@ Meet a small chocolate maker. The founder signs off every post, an assistant wri
 
 Our own Pro plan is the dearest of the small ones, and there's a reason. It includes 50,000 emails a month. If you'd only use it for posts, one of the others is a better buy.
 
-## What should you look for in a Loomly alternative?
+## What to look for in a Loomly alternative
 
 We gave most weight to two questions: how does a post get approved, and what happens to the price when somebody new joins? The answers come from each tool's plan and home pages. We haven't put them through a live test, and one of them, Claritia, is made by us.
 
@@ -159,7 +159,7 @@ Choose Buffer if Loomly feels like more tool than you need. The Team plan lets y
 
 **Price:** $12 a month for every channel, which drops to $10 if you pay for the year.
 
-## What is an example of a social media approval process?
+## Example of a social media approval process
 
 Late approvals are rarely the software's fault. More often, nobody agreed who decides what, or by when. Here's a simple weekly plan for a small team, and you can change the days to suit yours.
 
@@ -181,7 +181,7 @@ This message sets it up nicely. Send it once, before the first week.
 
 It's easy to forget the stand-in, and that one line can save you a week of waiting. If you're still deciding what to post in the first place, our guide to [social media marketing for small businesses](/blog/social-media-marketing-for-small-business) covers that part.
 
-## When should you stay with Loomly?
+## When to stay with Loomly
 
 Plenty of teams. Loomly is still a strong choice if:
 
@@ -214,7 +214,7 @@ Starter includes three users. Beyond and Enterprise have no limit on users.
 
 In some tools, yes. Kontentino says clients don't need a login, and Social Champ sends them an email link. It's a good thing to test with your real approver during a trial.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Before you compare another feature, count the people who truly need to log in. An approver who can use a link may not need a seat, and that alone could keep you on your current plan.
 

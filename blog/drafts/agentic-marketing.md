@@ -34,7 +34,7 @@ A writing tool would give you a paragraph about the menu. An agent would come ba
 One goal turns into a set of dated pieces, each waiting for a person to approve it.
 :::
 
-## How is agentic marketing different from other AI marketing?
+## Agentic marketing vs other AI marketing
 
 The words get mixed up a lot, so this table may help.
 
@@ -46,7 +46,7 @@ The words get mixed up a lot, so this table may help.
 
 You'll likely want more than one of these. Automation is still the best choice for a welcome email, because it should happen the same way every time. An agent is more helpful when the work changes from week to week.
 
-## What can an AI marketing agent do?
+## What an AI marketing agent can do
 
 It helps to think of a campaign as a line of small jobs. An agent can take many of them.
 
@@ -62,7 +62,7 @@ It helps to think of a campaign as a line of small jobs. An agent can take many 
 
 *A launch planned on one calendar in Claritia, shown with sample data.*
 
-## Which marketing tasks should you not give to an AI agent?
+## Marketing tasks to keep for yourself
 
 Agents are quick, and they can also be wrong with great confidence. Keep these jobs with a person:
 
@@ -133,7 +133,7 @@ Many products use the word "agent" now, and they don't all mean the same thing. 
 - **What does it charge for?** Some tools bill by AI use, some by contacts and some by what you send.
 - **Can you take your data out?** Look for a simple export of your contacts and results.
 
-## How does Claritia help with agentic marketing?
+## How Claritia helps with agentic marketing
 
 [Claritia](/) is an agentic marketing platform for small teams. You type one line, and it plans the campaign, writes the emails and posts, builds the form and puts everything on one calendar. Email, [social](/platform/social) and [forms](/platform/forms) live in the same place, so nothing needs to be copied across.
 
@@ -167,7 +167,7 @@ It depends on what the tool charges for. Claritia starts at $49 a month, which i
 
 No special skill is needed. Tell it the goal, the audience, the date and what must be said, the way you'd brief a new teammate.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Pick something real that's coming up in the next month, like an event or a new product, and write its goal in one sentence. That sentence is all you need to begin.
 

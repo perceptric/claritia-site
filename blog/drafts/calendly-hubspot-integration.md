@@ -22,7 +22,7 @@ Below, you'll see what the Calendly HubSpot integration does and what you need o
 - Answers to your Calendly questions land in the contact's activity. Moving them into contact properties takes HubSpot workflows, which need a Professional or Enterprise HubSpot plan.
 - If your bookings start on a form, [Claritia](/) sends each lead to HubSpot and books the meeting, with HubSpot on its Starter plan.
 
-## What does the Calendly HubSpot integration do?
+## What the Calendly HubSpot integration does
 
 Calendly built the HubSpot app, and it is a HubSpot certified app in the HubSpot marketplace. Once it's on, here is what happens each time someone books, based on Calendly's help center and its marketplace listing.
 
@@ -40,7 +40,7 @@ Calendly built the HubSpot app, and it is a HubSpot certified app in the HubSpot
 
 **Routing, on Teams and up.** Calendly can read your existing HubSpot forms and open the right booking page after someone submits. It can also look up a known contact in HubSpot and book them with their contact owner.
 
-## What do you need for the Calendly HubSpot integration?
+## What you need for the Calendly HubSpot integration
 
 Prices checked November 2026 on [Calendly's pricing page](https://calendly.com/pricing) and HubSpot's marketplace listing.
 
@@ -159,7 +159,7 @@ Then filter on **Activity (Associated Object)** and search for **Meeting name**,
 
 Last, add an **Edit record** action and pick the contact property to update.
 
-## What can't the Calendly HubSpot integration do?
+## What the Calendly HubSpot integration can't do
 
 - **It doesn't pull data back.** Calendly's help center says the integration isn't two-way. It reads the form and sends meeting details to HubSpot, and doesn't pull other data out.
 - **It won't refresh known contacts.** New answers from a repeat booker don't overwrite the contact's properties.
@@ -168,7 +168,7 @@ Last, add an **Edit record** action and pick the contact property to update.
 - **It routes on a few field types.** Routes can't use free text answers, only radio buttons, dropdowns, hidden fields and the email domain.
 - **It needs a paid plan for everything.** There's no HubSpot connection on Calendly Free, and no routing on Standard.
 
-## What are common problems with the Calendly HubSpot integration?
+## Common problems with the Calendly HubSpot integration
 
 **Meetings show up twice on your calendar.** You're likely running both Calendly's and HubSpot's calendar sync. Calendly suggests turning off HubSpot's calendar sync, but that affects every event in HubSpot. The same goes for duplicate Zoom events when both tools connect to Zoom.
 
@@ -182,7 +182,7 @@ Last, add an **Edit record** action and pick the contact property to update.
 
 **Lookup sends people to the wrong place.** Check that the rep exists in HubSpot, can own contacts, and uses the same email in both tools.
 
-## Is Claritia an alternative to the Calendly HubSpot integration?
+## Claritia as an alternative to the Calendly HubSpot integration
 
 [Claritia](/) is a forms, scheduling and follow-up app built for small B2B teams that want every lead from their website to reach the right rep and book a meeting before they leave the page.
 
@@ -238,7 +238,7 @@ Yes, on Teams, Teams Plus and Enterprise. You import the HubSpot form into a Cal
 
 Yes. If you use both, watch your calendar: Calendly's help center says running Calendly's and HubSpot's calendar sync together can create duplicate meetings. If you're choosing one scheduler, compare the options in our [Calendly alternatives guide](/blog/best-calendly-alternatives).
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 The Calendly HubSpot integration takes about five minutes to connect once you're on the right plan. Test it with one booking, then add routing if you're on Teams.
 

@@ -21,7 +21,7 @@ Below, you'll see one automation worked out for each kind of business. After tha
 - ActiveCampaign's first two plans include one user. That can push a small sales team up to Pro.
 - A company that sells to other businesses through an online store is usually better off with Klaviyo.
 
-## How do ActiveCampaign and Klaviyo automations compare?
+## ActiveCampaign vs Klaviyo automations
 
 An automation is a short series that sends itself once something happens. The "something" is where these two tools part ways, so let's build one for each.
 
@@ -52,7 +52,7 @@ This is Klaviyo's home ground. Once it's [connected to Shopify](https://help.kla
 
 [![Klaviyo's homepage, made for consumer brands](/assets/blog/tools/klaviyo.webp)](https://www.klaviyo.com/)
 
-## Which is cheaper, ActiveCampaign or Klaviyo?
+## ActiveCampaign vs Klaviyo pricing
 
 :::chart
 title: Lowest paid plan, price a month
@@ -71,13 +71,13 @@ On a small list ActiveCampaign costs less, and at 1,000 contacts it's half the p
 
 There's a commitment hidden in that chart. [ActiveCampaign](https://www.activecampaign.com/pricing) shows prices for a full year, so $149 a month means agreeing to $1,788. [Klaviyo](https://www.klaviyo.com/pricing) bills one month at a time, which is easier on you if you're still testing.
 
-### Which ActiveCampaign or Klaviyo plan do you need?
+### How to choose an ActiveCampaign or Klaviyo plan
 
 Starter leaves out AI writing, landing pages, texts and the pipeline add-on. If any of those are the reason you're looking at ActiveCampaign, use the Plus price: $145 at 5,000 contacts and $189 at 10,000.
 
 Klaviyo's step up is called Marketing, at $130 and $195 for the same sizes. It adds product reviews without an order limit, along with social marketing for your whole list. Most shops can wait on that one. Our guides to [ActiveCampaign's plans](/blog/activecampaign-pricing) and [Klaviyo's plans](/blog/klaviyo-pricing) go through every tier.
 
-## How many users do ActiveCampaign and Klaviyo include?
+## Number of users
 
 This question catches a lot of B2B teams. ActiveCampaign includes one user on Starter and Plus, three on Pro and five on Enterprise.
 
@@ -87,7 +87,7 @@ Klaviyo's pricing page doesn't mention a seat limit. It's still worth asking the
 
 [![ActiveCampaign's homepage](/assets/blog/tools/activecampaign.webp)](https://www.activecampaign.com/)
 
-## How do ActiveCampaign and Klaviyo compare on texts, AI and free plans?
+## Texts, AI and free plans
 
 **Texts.** Both can send them. Klaviyo includes $5 of mobile messages a month on its paid plans, and more are billed by message and country. ActiveCampaign adds texts and WhatsApp from Plus.
 
@@ -106,7 +106,7 @@ Klaviyo's pricing page doesn't mention a seat limit. It's still worth asking the
 - **You sell a course or a membership.** There's one product and no cart to speak of. ActiveCampaign handles the "started, stopped, came back" emails well.
 - **You send a monthly newsletter and little else.** You'd be paying for automation you don't use. A simpler tool will treat your budget better, and our [guide for small businesses](/blog/email-marketing-for-small-business) can help you choose one.
 
-## Is Claritia an alternative to ActiveCampaign and Klaviyo?
+## Claritia as an alternative to ActiveCampaign and Klaviyo
 
 Both tools wait for you to decide what to say. For a small team, that's often the slow part: the automation is ready and the emails inside it are still blank.
 
@@ -142,7 +142,7 @@ ActiveCampaign, if you're happy to commit for a year: $15 a month at 1,000 conta
 
 Your contacts will move without much trouble. Automations have to be rebuilt by hand, so note down the timing and wording of the ones that work before you switch.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Look at your last ten sales and write down what happened right before each one. If you see mostly calls and emails, start ActiveCampaign's trial. If you see mostly checkouts, open a free Klaviyo account and connect your store.
 

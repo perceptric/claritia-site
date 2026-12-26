@@ -20,7 +20,7 @@ We'll do that sum together with a made-up two-person agency. You'll also get wor
 - Let each client own their email account and list. It keeps things clean if you ever part ways.
 - Your first email client is probably someone whose website you already built.
 
-## What should an agency email marketing package include?
+## What to include in an agency email marketing package
 
 Clients rarely know what they're buying when they buy "email marketing," so spell it out in things they can count. Here are three packages for our example agency, Tandem North, which has built websites for small trades until now. The hours are our guesses for a simple client, so swap in yours.
 
@@ -93,7 +93,7 @@ Do spread out the setups, though. Five in the same month would be 90 hours, clos
 - **By the email.** It's easy to understand and suits one-off launches. The trouble is that a client who's counting will often skip months, and email works best when it's steady.
 - **A share of sales.** This can feel fair to an online store. Agree in writing how a sale gets counted, since the same order may have been touched by an ad, a search and your email.
 
-## Who should pay for the email marketing tool, the agency or the client?
+## Who should pay for the email marketing tool, the agency or the client
 
 | | Good for you | Watch out for |
 |---|---|---|
@@ -103,7 +103,7 @@ Do spread out the setups, though. Five in the same month would be 90 hours, clos
 
 We'd choose the first whenever you can. If you do include the tool, put a limit beside it, such as "up to 10,000 emails a month," so that a client whose list doubles pays for the difference.
 
-## What should an email marketing proposal include?
+## What to include in an email marketing proposal
 
 > **What's included each month.** Two marketing emails to your full list. We write, design, test and schedule them.
 >
@@ -119,7 +119,7 @@ We'd choose the first whenever you can. If you do include the tool, put a limit 
 
 The last line under "What we need from you" protects your weekend: a late reply moves their email back, and nobody has to rush. Do have a lawyer read your final version, since contracts are their trade.
 
-## What are examples of agency emails to clients?
+## Examples of agency emails to clients
 
 Harriet fits kitchens and is a made-up client. The shape is yours to borrow.
 
@@ -194,7 +194,7 @@ Writing for five brands on the same Tuesday is hard, and mix-ups creep in. It's 
 
 Start client A on the first working day of the month, client B on the fourth and client C on the seventh. On day seven, for example, you'd be asking C your questions and writing for B while A reads their drafts, so you never write for two brands at once.
 
-## Which email marketing tools can agencies use?
+## Email marketing tools for agencies
 
 All of these are month-to-month prices from the tools' own pages, read on December 22, 2026.
 
@@ -210,7 +210,7 @@ All of these are month-to-month prices from the tools' own pages, read on Decemb
 
 If store clients are your main business, it's worth learning Klaviyo well, and our [Klaviyo pricing guide](/blog/klaviyo-pricing) will help you explain the bill to them.
 
-### How does Claritia help with email marketing for agencies?
+### How Claritia helps with email marketing for agencies
 
 Writing is the biggest block in both monthly packages, so that's where [Claritia](/solutions/agencies) can help. It reads the client's website, saves how they sound, and drafts the month's emails from a line such as "two emails for Harriet: the green kitchen, then how long people go without a sink."
 
@@ -226,7 +226,7 @@ It does fit the advice above, since each client can pay for their own. One detai
 
 Our pricing page lists no agency discount. If you'd be bringing several clients, do write to hello@tryclaritia.com and ask. There's no white-label version either, so Harriet would see the Claritia name when she logs in.
 
-## What are common email marketing mistakes agencies make?
+## Common email marketing mistakes agencies make
 
 ### 1. Promising a sales figure
 
@@ -262,7 +262,7 @@ Campaign Monitor is a good match for reselling under your brand, HighLevel for a
 
 Look through your past projects for a business with a busy contact form and no follow-up. Write one sample email for them and send it over. It shows more than a slide deck can.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Open a blank sheet and do steps one to three with your own costs. It takes about ten minutes, and you'll have an hourly number you can defend when a client asks for a discount.
 

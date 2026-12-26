@@ -47,7 +47,7 @@ Price matters, but so does the contract behind it. These five checks help:
 - **An entry price a small team can start on.** Some tools start at a few dollars a seat, others at thousands a year.
 - **Billing terms.** Plans range from month to month to yearly contracts and quotes.
 
-## What are the 9 best Chili Piper alternatives in 2026?
+## The 9 best Chili Piper alternatives in 2026
 
 | Tool | Best for | Free plan | Paid from | Billing |
 |---|---|---|---|---|
@@ -409,7 +409,7 @@ Its pricing page lists no free plan or trial. You book a demo to start.
 
 Start with your main demo form and its routing rules. Rebuild one path, test it with a few real leads, then move the rest.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Start with one form. Each lead gets the right rep and a booked meeting, with no yearly contract.
 

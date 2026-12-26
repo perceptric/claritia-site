@@ -21,7 +21,7 @@ That gap is so wide that most small teams can settle this by answering one quest
 - Social posting, lead scoring and A/B tests all arrive with HubSpot Professional.
 - HubSpot Professional ties you in for a year, so try the smaller plan or a free account first.
 
-## What do the ActiveCampaign and HubSpot plans include?
+## What the ActiveCampaign and HubSpot plans include
 
 Plan names don't tell you much. This table starts from the job and shows the first plan where you'd get it.
 
@@ -70,7 +70,7 @@ ActiveCampaign would run both on its Starter plan. If you want the salesperson's
 
 [![ActiveCampaign's homepage](/assets/blog/tools/activecampaign.webp)](https://www.activecampaign.com/)
 
-## How much do ActiveCampaign and HubSpot cost for a team of three?
+## Cost of ActiveCampaign and HubSpot for a team of three
 
 :::chart
 title: First-year cost for three people
@@ -85,7 +85,7 @@ HubSpot Starter is the least expensive way to give three people a shared CRM. It
 
 The difference between the other two is $10,812 in the first year. In the second year, with no onboarding to pay, HubSpot Professional is $9,600 and ActiveCampaign Pro is still $1,788.
 
-### How do ActiveCampaign and HubSpot prices change with more contacts?
+### How prices change with more contacts
 
 ActiveCampaign prints its prices for every size, so you can plan ahead. Pro goes from $149 at 2,500 contacts to $375 at 10,000 and $629 at 25,000. You'll find the rest in our [ActiveCampaign pricing guide](/blog/activecampaign-pricing).
 
@@ -93,7 +93,7 @@ HubSpot includes 2,000 marketing contacts with Professional and sells more in st
 
 Extra people cost from $45 a month each on Professional. ActiveCampaign's page doesn't give a price for extra users.
 
-## When should you choose HubSpot over ActiveCampaign?
+## When to choose HubSpot over ActiveCampaign
 
 We don't want to scare you away from HubSpot. For some teams it's clearly the better purchase:
 
@@ -106,7 +106,7 @@ We don't want to scare you away from HubSpot. For some teams it's clearly the be
 
 If you ticked one or none, the smaller tool is probably right for this year.
 
-## When should you choose ActiveCampaign over HubSpot?
+## When to choose ActiveCampaign over HubSpot
 
 - You already keep deals in a spreadsheet or another CRM, and you're happy with it.
 - Your best results come from timing: renewals, trials that are about to end, people who went cold.
@@ -115,7 +115,7 @@ If you ticked one or none, the smaller tool is probably right for this year.
 
 It does take some learning. Give yourself a couple of afternoons, and build one automation fully before you start a second.
 
-## Can you use Claritia with HubSpot?
+## Using Claritia with HubSpot
 
 There's a third arrangement that suits a lot of teams. HubSpot stays as the place where salespeople work, and a different tool handles campaigns.
 
@@ -155,7 +155,7 @@ HubSpot's paid terms run to their renewal date, even if you turn off renewal ear
 
 Plenty. We compare nine in our [HubSpot alternatives list](/blog/best-hubspot-alternatives), and there's a store-focused view in [Klaviyo vs HubSpot](/blog/klaviyo-vs-hubspot).
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Write your most important follow-up as a numbered list, the way we did for the first-aid company. Count the steps. If it's under ten and your team wants a CRM, open a free HubSpot account. If it's longer, build it during ActiveCampaign's 14-day trial.
 

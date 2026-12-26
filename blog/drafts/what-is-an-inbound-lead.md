@@ -38,7 +38,7 @@ The opposite is an outbound lead, someone your team found and contacted first th
 6. **They book a meeting.** Ideally on the spot, with the right person, before they leave your site.
 7. **You follow up.** Reminders before the call, and a nudge if they didn't book or didn't show.
 
-## What are examples of inbound leads?
+## Examples of inbound leads
 
 ### 1. High-intent inbound leads
 
@@ -63,7 +63,7 @@ These leads showed interest but are earlier in their search. They often need a f
 
 A referral is usually counted as inbound when the lead reaches out to you after someone recommends you. They tend to come in warm, with some trust already in place.
 
-## What is the difference between an inbound lead, an MQL and an SQL?
+## Inbound lead vs MQL vs SQL
 
 Many teams sort inbound leads into stages:
 
@@ -73,7 +73,7 @@ Many teams sort inbound leads into stages:
 
 A demo request from a good fit can skip straight to sales. A newsletter signup usually needs more time.
 
-## What are the best practices for inbound leads?
+## Inbound lead best practices
 
 ### 1. Reply fast
 
@@ -103,7 +103,7 @@ Not every inbound lead is ready for a sales call. Send small companies or studen
 
 Some leads fill in the form and never pick a time. A follow-up the next day, with the booking link, gives them an easy second chance.
 
-## What are common mistakes with inbound leads?
+## Common mistakes with inbound leads
 
 ### 1. Treating every lead the same
 
@@ -125,7 +125,7 @@ A known customer is treated like a stranger.
 
 A booking link sent hours later gets fewer replies than a calendar shown right after the form.
 
-## Which tools can you use for inbound leads?
+## Tools for inbound leads
 
 ### 1. Claritia
 
@@ -185,7 +185,7 @@ Usually, yes. When a referred person reaches out to you on their own, most teams
 
 Be easy to find and easy to contact. Publish useful content, show up in search and AI answers, ask happy customers for referrals, and make the form short. Our guide to [inbound lead generation](/blog/inbound-lead-generation) covers each step.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Inbound leads are the easiest to win when they reach the right person fast. Route each one by their answers and let them book the meeting before they leave.
 

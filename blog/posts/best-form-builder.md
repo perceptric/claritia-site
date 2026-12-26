@@ -45,7 +45,7 @@ Template counts look impressive, but they rarely decide whether a form works for
 - **Logic and design.** Questions that change with each answer, and a look that fits your brand.
 - **What happens after submit.** Emails, integrations, routing and meeting booking.
 
-## What are the 9 best form builders for small teams in 2026?
+## The 9 best form builders for small teams in 2026
 
 | Tool | Best for | Free plan | Paid from | Known for |
 |---|---|---|---|---|
@@ -399,7 +399,7 @@ Yes, in some tools. Fillout has scheduling forms, and Paperform forms can take b
 
 It depends on the tool. Jotform plans below Enterprise are single-user, while Fillout has unlimited seats. Claritia has unlimited teammates on every plan.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Build your first form from one sentence with Claritia, or pick one of the [1,000 templates](/templates).
 

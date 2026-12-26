@@ -36,7 +36,7 @@ There's one catch. If a business has two Instagram accounts, it needs two rows o
 
 Wide rows favor Metricool, and a grid with only a few ticks favors Buffer. That's really the whole pricing story, and the rest is finding out where you fall.
 
-## Which is cheaper, Metricool or Buffer?
+## Metricool vs Buffer pricing
 
 Here's one person paying yearly, with no X account.
 
@@ -54,7 +54,7 @@ note: Billed yearly. The accounts belong to one or two brands and none of them i
 
 If you pay by the month, the picture is almost the same. Buffer is $6 an account and Metricool Starter is $25, so four accounts are $24 against $25, and five are $30 against $25.
 
-### Which is cheaper for a team, Metricool or Buffer?
+### Metricool vs Buffer pricing for a team
 
 On Buffer, a second login moves every account to $10. On Metricool, it moves you up to Advanced, which allows unlimited teammates.
 
@@ -68,7 +68,7 @@ On Buffer, a second login moves every account to $10. On Metricool, it moves you
 
 So a team without X does better with Metricool from the sixth account. If one of those accounts is X, it's the seventh. The number of people doesn't matter to either price once you're on a team plan, which is a kind feature of both.
 
-## What are examples of Metricool and Buffer costs?
+## Examples of Metricool and Buffer costs
 
 **An escape room with five accounts.** The two owners and their manager all post to Instagram, Facebook, TikTok, YouTube and a Google Business Profile. Buffer Team is $50 and Metricool Advanced is $53. Three dollars shouldn't decide this, so they can go straight to the features below.
 
@@ -78,7 +78,7 @@ On Buffer, her first ten channels cost $50, and the other six cost a little less
 
 If all four of those clients wanted X as one of their networks, Metricool would add $40 and come to $60. It's still a fair price, and it shows why the X column on your grid deserves its own color.
 
-## What analytics does Metricool have?
+## Analytics in Metricool
 
 **This is the reason to pick it.** Metricool shows how your posts did, and then goes a few steps further:
 
@@ -103,7 +103,7 @@ Buffer has numbers as well. Paid plans keep two years of results and compare one
 
 For someone who'd like to spend 20 minutes on Monday and be finished, that's often the right amount.
 
-## Which social networks do Metricool and Buffer support?
+## Supported social networks
 
 They overlap a great deal. Both connect to Instagram, Facebook, LinkedIn, X, TikTok, YouTube, Pinterest, Threads, Bluesky and Google Business Profile.
 
@@ -113,7 +113,7 @@ They overlap a great deal. Both connect to Instagram, Facebook, LinkedIn, X, Tik
 
 For replies, Buffer collects comments from ten networks on every plan, including Free. Its plan page doesn't mention private messages. Metricool describes its inbox as a place for messages and comments, across seven networks, with X needing the add-on. If customers write to you privately, that leans toward Metricool.
 
-## Which has a better free plan, Metricool or Buffer?
+## Free plan
 
 Buffer's free plan gives you three accounts on any network, with ten posts waiting on each. Metricool's gives you one brand on many networks, with 20 posts a month in total.
 
@@ -132,7 +132,7 @@ It costs nothing to open both and plan the same week twice. You'll notice very q
 
 If you're also looking at a larger tool, we compared [Hootsuite with Buffer](/blog/hootsuite-vs-buffer) in the same way.
 
-## Is Claritia an alternative to Metricool and Buffer?
+## Claritia as an alternative to Metricool and Buffer
 
 Say the escape room opens a new room in March. That's a week of posts, a note to past players and a page where groups can book their interest. With either of these tools, the last two happen somewhere else.
 
@@ -174,7 +174,7 @@ Metricool in most cases. Fifteen clients fit on Advanced for $53 a month before 
 
 Team access is part of Advanced, so treat Starter as a plan for one login. That $33 step is the main thing to budget for as you grow.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Draw the grid today, even if it's on the back of a receipt. Count the ticks and count the rows, circle anything under X, and compare the two totals. It takes about five minutes.
 

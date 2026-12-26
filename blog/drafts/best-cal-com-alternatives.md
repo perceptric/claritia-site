@@ -47,7 +47,7 @@ Most of these tools cover the basics. These five checks show where they differ:
 - **Setup.** How fast a small team can go live with no developer.
 - **Switching.** Help moving bookings or event types over.
 
-## What are the 8 best Cal.com alternatives in 2026?
+## The 8 best Cal.com alternatives in 2026
 
 | Tool | Best for | Free plan | Paid from | Round robin from |
 |---|---|---|---|---|
@@ -359,7 +359,7 @@ Zcal Pro adds round robin at $7 a user a month. SavvyCal includes it on Basic at
 
 No. All eight are hosted, so you sign up, connect a calendar and start.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Set up a form that books the right person in a few minutes.
 

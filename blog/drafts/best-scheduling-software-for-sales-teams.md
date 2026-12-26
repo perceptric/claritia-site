@@ -45,7 +45,7 @@ A long feature list matters less than how a tool fits your sales process. Check 
 - **Reminders and follow-ups.** They cut no-shows.
 - **Price for your team.** What a team of five to ten reps pays.
 
-## What are the 8 best scheduling software tools for sales teams in 2026?
+## The 8 best scheduling software tools for sales teams in 2026
 
 | Tool | Best for | Free plan | Paid from | CRM ties |
 |---|---|---|---|---|
@@ -328,7 +328,7 @@ It is open source with a free plan for one person, and even the free plan lists 
 - **Teams:** $16 a user a month, or $12 billed yearly.
 - **Organizations:** $28 a user a month.
 
-## Which scheduling software should your sales team pick?
+## How to pick scheduling software for your sales team
 
 - If most of your demos start from a form on your site, pick [Claritia](/). Leads book on the same page and land with the right rep.
 - If your reps send booking links by email all day, pick [Calendly](https://calendly.com/).
@@ -357,7 +357,7 @@ In Claritia, only people who take meetings need a seat. Teammates who only build
 
 Yes, in Claritia. The lead answers the form and picks a time in it, and the meeting goes to the right rep.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Give your reps a booking flow that starts on your site.
 

@@ -25,7 +25,7 @@ It's one of the more expensive tools in this field, and for some teams it earns 
 
 These are US dollar prices from Sprout's pricing page, read on December 22, 2026.
 
-## How much does Sprout Social cost for a team?
+## Cost of Sprout Social for a team
 
 Pick your row by the number of people who'll log in. All figures are per month with yearly billing.
 
@@ -43,7 +43,7 @@ It's worth turning the monthly figure into a yearly one before you take it to yo
 
 [![Sprout Social's homepage](/assets/blog/tools/sprout-social.webp)](https://sproutsocial.com/)
 
-## What does each Sprout Social plan include?
+## What each Sprout Social plan includes
 
 **Essentials** connects up to five profiles, suggests the best time to send each post, and reports on how posts and profiles are doing. An inbox isn't listed for it.
 
@@ -55,13 +55,13 @@ It's worth turning the monthly figure into a yearly one before you take it to yo
 
 Every seat comes with 100 credits a month for Trellis, Sprout's AI agent. If someone uses it heavily, Trellis Plus adds 1,000 more for $28 a seat each month, billed yearly.
 
-## How much does Sprout Social cost for more than five profiles?
+## Cost of Sprout Social for more than five profiles
 
 Picture one person on Essentials with five profiles, paying $49. The company opens a TikTok account. Neither Essentials nor Standard holds six, so the next stop is Professional at $299. One new profile has added $250 a month.
 
 The page doesn't explain exactly what counts as a profile, or whether five profiles are shared across all your seats. We've assumed they're shared, which is the careful way to budget. A short chat with their sales team will settle it.
 
-## What are examples of Sprout Social costs for different teams?
+## Examples of Sprout Social costs for different teams
 
 We made these up to show how the plans behave.
 
@@ -71,7 +71,7 @@ We made these up to show how the plans behave.
 
 **An agency with 25 profiles.** The number of profiles stops mattering on Professional, so it's all about people. Three account managers come to **$897 a month**, or about $36 for each profile. Five account managers come to **$1,495**.
 
-## What are the hidden costs of Sprout Social?
+## Hidden costs of Sprout Social
 
 Three larger add-ons are offered from Standard upward, each priced on request:
 
@@ -91,7 +91,7 @@ Usually, yes. Since each seat is the whole cost, this is where your savings are.
 4. **Bring everyone into the free trial.** It runs 30 days with no card, about twice as long as the trials from Hootsuite and Buffer. At the end, see who logged in more than once.
 5. **Leave Trellis Plus for later.** Start with the included credits, and add more for the one or two people who run out.
 
-### Does Sprout Social have a nonprofit discount?
+### Sprout Social nonprofit discount
 
 Sprout's pricing page has a question about special pricing for nonprofits, but the answer wasn't in the text we could read. It's a good sign that someone there will have an answer, so ask before you sign. If the rate still doesn't fit, our guide to [tools for nonprofits](/blog/social-media-management-tools-for-nonprofits) has kinder options.
 
@@ -101,7 +101,7 @@ Teams who treat social media as a service desk. If people ask your brand for hel
 
 For a small team that mainly plans and publishes, it's a lot to spend. [Vista Social](/blog/vista-social-pricing) puts an inbox and reviews on a plan for two people at $80 a month, billed yearly. We also keep a list of [lower-cost social media tools](/blog/cheap-social-media-management-tools), and a closer look at [Sprout Social and Hootsuite](/blog/sprout-social-vs-hootsuite) for those choosing between the two.
 
-## How much does Claritia cost compared with Sprout Social?
+## Claritia vs Sprout Social pricing
 
 [Claritia](/) is on the other end of the pricing idea. The plan price covers the workspace, and you can invite anyone. Here's what happens to each bill as people join, with eight social accounts connected.
 
@@ -153,7 +153,7 @@ For a team, often. Three people with eight accounts would pay $897 with Sprout a
 
 Its integrations page names LinkedIn, Instagram, Facebook, TikTok, YouTube, Pinterest, Threads, Bluesky, Reddit, Snapchat and X. What you can do on each one varies, so check the network you care about most.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Write the names of everyone who needs to log in, then look at the list again tomorrow. Most teams can take off a name or two. Multiply what's left by $199 or $299, depending on whether you have more than five profiles.
 

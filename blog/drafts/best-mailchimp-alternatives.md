@@ -28,7 +28,7 @@ Now the gym archives the 450. They couldn't get the newsletter anyway, and their
 
 Check your own numbers on the audience page. If archiving gets you to a price you're happy with, you can stop reading here. Our [Mailchimp pricing guide](/blog/mailchimp-pricing) covers the other charges that can creep in.
 
-## How much do Mailchimp alternatives cost for 2,200 subscribers?
+## Cost of Mailchimp alternatives for 2,200 subscribers
 
 These are month-to-month prices for 2,200 subscribers, taken from each company's own pages on December 22, 2026. ActiveCampaign is the exception, because it only shows what you'd pay on a yearly plan.
 
@@ -143,7 +143,7 @@ Support is a big part of what [AWeber](https://www.aweber.com/) offers. Its team
 
 **Good to know:** you can sell a product from a landing page, and AWeber keeps 1% on Lite or 0.6% on Plus.
 
-## How much do Mailchimp alternatives cost for 10,000 contacts?
+## Cost of Mailchimp alternatives for 10,000 contacts
 
 A small difference now can become a big one later, so it helps to look ahead.
 
@@ -164,7 +164,7 @@ note: Billed monthly, before any sale. Claritia is Growth plus three email packs
 
 If you'd write to all 10,000 twice a week, Claritia's bar would rise to $109, while most of the others would stay where they are. Work out your own sending before you decide.
 
-## Which free Mailchimp alternatives allow the most contacts?
+## Free Mailchimp alternatives with the most contacts
 
 Mailchimp's free plan covers 250 contacts and 500 emails a month. Several others go further.
 
@@ -180,7 +180,7 @@ Mailchimp's free plan covers 250 contacts and 500 emails a month. Several others
 
 The daily limit on Mailjet is easy to miss. With 1,000 people, one newsletter would take five days to go out.
 
-## When should you stay with Mailchimp?
+## When to stay with Mailchimp
 
 - An app your business depends on only connects to Mailchimp.
 - You send a handful of emails a year and use its pay-as-you-go credits.
@@ -218,7 +218,7 @@ Yes. Every Claritia plan includes a social calendar beside your emails, covering
 
 Moving the list is the quick part. Rebuilding automations and swapping the forms on your website takes longer, so give yourself a quiet week and keep both tools open until it's done.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Open Mailchimp, write down how many contacts are subscribed and how many have opted out, then find your real size in the tables above. You'll know within a few minutes if it's worth moving.
 

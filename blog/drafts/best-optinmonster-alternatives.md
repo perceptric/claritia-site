@@ -38,7 +38,7 @@ To be fair to it, there's a lot here: 700+ templates, targeting by page, time an
 
 [![OptinMonster's homepage](/assets/blog/tools/optinmonster.webp)](https://optinmonster.com/)
 
-## How much do OptinMonster alternatives cost for 2,500 contacts?
+## Cost of OptinMonster alternatives for 2,500 contacts
 
 A popup collects the address. Something else has to write to that person. Here's what a full year looks like for a list of 2,500 people who get one email a week.
 
@@ -57,7 +57,7 @@ note: All billed yearly at normal prices, rounded. OptinMonster is the $870 rene
 
 The top figure is easy to miss, because the two bills often arrive months apart. The other rows give you less control over the popup, and that trade is what the rest of this guide is about.
 
-## How do the best OptinMonster alternatives compare?
+## The best OptinMonster alternatives compared
 
 | Tool | Popup strengths | Sends email | Starts at |
 |---|---|---|---|
@@ -141,7 +141,7 @@ If you're already there and wondering about a move, see our [MailerLite alternat
 - **Price:** the Email plan is $46 a month, or $38 billed yearly, at any list size. We explain the details in our [Flodesk pricing guide](/blog/flodesk-pricing).
 - **Where it falls short:** the free plan is for forms and landing pages, without sending. The page doesn't mention exit intent, and we couldn't tell which plan has A/B tests.
 
-## How many popups should a website have?
+## How many popups to use
 
 It's tempting to add one for every page. Three well-chosen ones are usually enough, and it's easier to keep them from piling up on one visitor. This set is written for a garden center, and you can swap in your own offer.
 
@@ -194,7 +194,7 @@ Yes. Any [Claritia form](/platform/forms) can open as a popup on every plan, tri
 
 If your popups send addresses to an email tool, they're already there. Export anything stored only in OptinMonster before your plan ends.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Look up two dates and two numbers: when OptinMonster renews, when your email tool renews, and what each will charge. With those side by side, you'll know whether one tool could do both jobs.
 

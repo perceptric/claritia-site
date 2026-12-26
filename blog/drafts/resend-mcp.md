@@ -72,7 +72,7 @@ Choose something that only looks:
 
 If you get your own domains back, the connection works.
 
-## What can the Resend MCP do?
+## What the Resend MCP can do
 
 Resend describes the server as access to its full platform. Here's how we'd sort its tools by risk.
 
@@ -149,7 +149,7 @@ The page we read doesn't cover this, so here's the sensible route. If you signed
 
 If you want to be sure an old connection is gone, ask Resend's support to confirm.
 
-## How do the Resend MCP and Claritia MCP compare?
+## Resend MCP vs Claritia MCP
 
 Resend is at its best with someone technical nearby. A marketer usually wants to ask for different things: a sign-up form, a newsletter, how last week's email did.
 
@@ -195,7 +195,7 @@ They're sets of instructions that go with the tools, covering things such as lan
 
 On the local version, that happens when no default is set. You can add one with the `--sender` option or the `SENDER_EMAIL_ADDRESS` setting.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Connect the hosted server, then ask it the domain question from earlier. If something comes back unverified, you've found your first useful job, because emails from that domain may not be going out at all.
 

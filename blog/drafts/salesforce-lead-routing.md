@@ -30,7 +30,7 @@ Lead routing in Salesforce means giving each new lead record an owner based on r
 
 *In the leads list, the Owner Alias column shows who owns each lead, a rep or a queue such as GeneralQueue. Image: [Salesforce Trailhead](https://trailhead.salesforce.com/content/learn/modules/leads_opportunities_lightning_experience/create-and-convert-leads-lightning).*
 
-## What do you need for lead routing in Salesforce?
+## What you need for lead routing in Salesforce
 
 - **Admin access** to Setup in your Salesforce org.
 - **Your routing rules on paper.** Who gets which lead, and who gets the rest.
@@ -100,7 +100,7 @@ Create one test lead for each rule entry, plus one that should hit the catch-all
 
 *The New Lead form in Salesforce, where you fill in the fields your rules check, such as Industry or Lead Source, for each test lead. Image: [Salesforce Trailhead](https://trailhead.salesforce.com/content/learn/modules/prospect-tracking-with-salesforce-leads-quick-look/track-prospects-with-salesforce-leads).*
 
-## What are common problems with lead routing in Salesforce?
+## Common problems with lead routing in Salesforce
 
 - **The rule didn't run.** The lead came in by code, a flow or an import that skipped assignment. See Step 6.
 - **The wrong rep got the lead.** An earlier entry matched first. Move the more specific entry higher.
@@ -109,7 +109,7 @@ Create one test lead for each rule entry, plus one that should hit the catch-all
 - **A customer lands with a new rep.** Assignment rules look at the lead's own fields. They don't check whether the company is already an account someone owns.
 - **Owners flip back.** If you also sync owners with another system, such as HubSpot, the two can overwrite each other. Pick one system to own assignment.
 
-## Which tools can you use for lead routing in Salesforce?
+## Tools for lead routing in Salesforce
 
 Assignment rules cover a lot for free, but they stop at the owner field. When you need fair rotation with time off, account matching, or a meeting booked on the spot, an add-on helps. For a full comparison, see our list of the [best lead routing software](/blog/best-lead-routing-software).
 
@@ -185,7 +185,7 @@ Web leads go to the default lead owner set in Lead Settings. Add a catch-all ent
 
 Not with standard assignment rules, since they read the lead's own fields. Tools like LeanData match leads to accounts. In Claritia, a lead Salesforce already knows books with its owner on Business.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Write your rules in order, add a catch-all, and test each way leads come in. When you need time off, owner matching or a booked meeting, add a tool on top.
 

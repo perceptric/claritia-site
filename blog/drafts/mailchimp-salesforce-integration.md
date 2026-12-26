@@ -20,7 +20,7 @@ There are two generations of that app, though, and most guides mix them up. If y
 - Mailchimp charges by stored contacts, so pulling in a whole CRM can multiply your bill.
 - For two-way sync in a single tool, Claritia includes it on the Scale plan at $399 a month. That only makes sense for bigger lists or busier teams.
 
-## What are the versions of the Mailchimp Salesforce integration?
+## Versions of the Mailchimp Salesforce integration
 
 | | Older app | Newer app |
 |---|---|---|
@@ -34,7 +34,7 @@ Not sure? Ask whoever looks after Salesforce to check when the app was installed
 
 We read Mailchimp's article on December 22, 2026. It describes the older app in detail and only points toward the newer one. So wherever we give exact settings below, they're for the older app. If you're starting fresh, use them as a list of questions and check the answers with Beaufort 12, including what it costs.
 
-## What data syncs between Mailchimp and Salesforce?
+## Data that syncs between Mailchimp and Salesforce
 
 | What | Direction | How often, on the older app |
 |---|---|---|
@@ -47,7 +47,7 @@ That daily update shapes how your sales team should use it. If a lead clicks "se
 
 The app shows regular emails and RSS emails. Other kinds of Mailchimp sends may not appear in Salesforce at all, so check before you promise your sales director a full picture.
 
-## What should you decide before you connect Mailchimp and Salesforce?
+## What to decide before you connect Mailchimp and Salesforce
 
 Installing is the quick part. Undoing a messy sync takes much longer. Try to settle these with your Salesforce admin first.
 
@@ -87,7 +87,7 @@ Your Salesforce edition matters too. The older app needs Enterprise, Unlimited, 
 
 Afterward, each person who'll use it needs permission in Salesforce, either as a Mailchimp User, who can see the data, or a Mailchimp Admin, who can also build queries.
 
-## How does the Salesforce integration affect your Mailchimp bill?
+## How the integration affects your Mailchimp bill
 
 This is where a tidy project turns into an expensive one. Mailchimp counts everyone stored in your audience, including [people who've unsubscribed](https://mailchimp.com/help/about-mailchimp-pricing-plans/) and people who never signed up.
 
@@ -115,7 +115,7 @@ The bill goes [from $60 to $230 a month](https://mailchimp.com/pricing/marketing
 | A colleague can't see Mailchimp data | They have no permission set | Ask the admin to add Mailchimp User |
 | Nothing happens in your test account | You're in a sandbox | Test in the live account with a tiny audience |
 
-## What are the alternatives to the Mailchimp Salesforce integration?
+## Alternatives to the Mailchimp Salesforce integration
 
 **Move a file by hand.** Export a list from Salesforce, import it to Mailchimp and note the date. It's free and perfectly respectable for one email a month. The weak spot is opt-outs, which you have to carry back yourself each time.
 
@@ -157,7 +157,7 @@ Test this before your first send. Unsubscribe with your own address in Mailchimp
 
 Salesforce sells its own marketing products, and a large team already deep in Salesforce should look at them. We couldn't read its prices for this guide, so ask its sales team for a full quote with setup included.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Find out which app you have and who owns the login behind it. If the answer is "someone who left last year", you've just found the first job.
 

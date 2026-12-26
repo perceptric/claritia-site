@@ -35,7 +35,7 @@ Every price below was read on December 22, 2026, on every tool's own pricing pag
 
 If your reason isn't on this list, it may be something a better setup can fix. For example, a new sender won't repair a list full of old addresses.
 
-## How much do SendGrid alternatives cost for 50,000 emails?
+## Cost of SendGrid alternatives for 50,000 emails
 
 :::chart
 title: Monthly price for 50,000 app emails
@@ -54,7 +54,7 @@ note: Paid monthly, read on December 22, 2026. SES is on its Essentials rate, be
 
 SendGrid does well here, and it's good to know that before you move. Most people who leave aren't chasing a lower price at this size. They want something SendGrid leaves out.
 
-## What should you look for in a SendGrid alternative?
+## What to look for in a SendGrid alternative
 
 We looked at eight tools that can send email from your app and are open about their prices. For each one we read the pricing page for four things: what's free, how long you can look back, who on your team can edit an email, and whether newsletters are included. We make Claritia, so weigh our first entry with that in mind.
 
@@ -157,7 +157,7 @@ Its history is short on small plans, at one day on Hobby and seven on Starter. M
 
 **Price:** $7 a month for 5,000 emails or $35 for 50,000, with 10% off if you pay yearly.
 
-## When should you stay with SendGrid?
+## When to stay with SendGrid
 
 - **You're happy with the API and send about 50,000 a month.** Only SES is clearly cheaper, and it takes more work.
 - **You need your own IP address.** SendGrid's Pro plan includes one with 100,000 emails for $89.95.
@@ -200,7 +200,7 @@ Partly. Your domain's history follows you, since inboxes know your domain. The I
 
 You can, and it's the safest way to switch. Both can be approved to send for your domain at the same time.
 
-## How do you get started with Claritia?
+## Get started with Claritia
 
 Find your row in the first table, then set up a free account with that one tool and send yourself a receipt. An hour with it will tell you more than a week of comparing.
 
