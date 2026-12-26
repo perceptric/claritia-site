@@ -1,216 +1,268 @@
 ---
 title: 7 Best Ways to Take Payments With an Online Form (2027)
-description: Compare 7 online forms with payment by processor, plan and added fee, with a worked deposit, a sale of 120 ticket orders and payment wording you can copy.
+description: Seven online forms with payment, compared by processor, plan and fee. See the cost in a quiet month and a busy one, plus deposit wording you can copy.
 category: Forms
 kind: form
 date: 2027-03-10
 ---
 
-An online form with payment collects someone's details and charges their card in one step. Tally is the cheapest way to add one. It's free, it works with Stripe, and it adds no fee of its own. If you need PayPal or Square, or you want a receipt and reminders to go out after someone pays, one of the other six tools will suit you better.
+Someone fills in your booking form. Twelve children, a Saturday in May, yes please. You hold the date and write back with your bank details for the deposit, and they say they'll do it tonight.
 
-Two facts narrow the choice quickly: the payment service you already use, and the number of payments you expect in your busiest month.
+It's now the following Thursday. The date is still on hold, another parent has asked for it, and you've spent twenty minutes on a message that begins with "Just a little reminder."
 
-This guide compares seven tools on processors, limits and fees, then shows how to take a deposit, what wording to use and how to test the form before anyone pays through it.
+An online form with payment ends that. The details and the money arrive together, or neither does, and you never have to be the person who asks. Setting one up may well take less time than the reminder did.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build the form and the emails that follow it, then add payments when you choose a paid plan.
+The hard part is choosing, because nearly every form tool says "accept payments" and few say much more about it. So begin with this: who handles your card payments now? If it's Stripe, you can use most of this list. If it's PayPal or Square, it gets shorter. And if you've never taken a card, Stripe opens the most doors.
 
-## Key takeaways
+We read the pricing pages of seven tools on December 22, 2026. Claritia is ours, and it's first for businesses where paying is the start of something: a receipt, a reminder, a note about parking. If you only need a way to be paid, Tally does that for free, and you can stop reading at number two.
 
-- Tally, Paperform, Cognito Forms and Jotform can all take a payment on their free plans, within their limits.
-- Tally and Paperform say outright that they add no fee. Your processor, such as Stripe, PayPal or Square, still charges its own.
-- If you need Square, look at Claritia, Paperform, Gravity Forms or Wufoo. If you need Authorize.Net, Wufoo names it on its pricing page.
-- Free plans count payments or answers by the month, so one good ticket sale can push you onto a paid plan.
-- For deposits, a fixed amount is the easiest setup. A percentage of a changing total needs a form that can calculate.
+## What is an online form with payment?
 
-All prices come from each company's own page, read on December 22, 2026.
+It's a form that collects somebody's details and charges their card in the same step. They pick a date, type a name, pay, and you get one record with all of it.
 
-## Payment processors that work with online forms
+The form doesn't touch the money itself. A payment processor such as Stripe, PayPal or Square charges the card, takes its fee and sends the rest to your bank. The form only tells it how much. That's why your processor matters more than the form's colors.
 
-A **payment processor** is the company that charges the card and sends the money to your bank. The form only passes the amount along. If you already take cards through a processor, stay with it, so your records and payouts remain in one place.
+You'll see these on most tools:
 
-We'll use two examples in this guide, both illustrative. A pottery studio takes deposits for children's parties, and a choir sells concert tickets to 120 buyers. When a parent pays the studio, the money moves like this:
+- A fixed price, or a total that adds up from the answers
+- A receipt or confirmation message
+- A monthly limit on answers, on payments, or on both
+- A fee that goes to the processor, and now and then one that goes to the form tool
 
-:::steps
-title: From the form to the bank account
-form | A parent books a party | 12 children, $90 deposit
-lock | The processor charges the card | It takes its fee here
-save | The rest goes to the studio | In its own bank account
-mail | The parent gets a receipt | With the date and the balance
-:::
+## Why take payments in a form?
 
-So the first question is which forms work with your processor:
+- **People pay when they want the thing.** At the moment they press send, they're picturing the party. By Thursday they're picturing the bill.
+- **You stop matching names.** A transfer from "J M HALE 0042" could be anybody. With a form, the payment and the person are on the same line.
+- **No-shows drop off your list early.** Someone who won't put down $90 was never going to bring twelve children.
 
-| Your processor | Forms that name it |
+A form isn't a shop, though. Once you're selling forty products with sizes and stock, get a store. Forms are for deposits, tickets, classes, donations and orders you can fit on one page.
+
+## The 7 best online forms with payment in 2027
+
+### Quick match
+
+| Your situation | Start with |
 |---|---|
-| Stripe | Claritia, Tally, Paperform, Gravity Forms, Wufoo |
-| PayPal | Claritia, Paperform, Gravity Forms, Wufoo |
-| Square | Claritia, Paperform, Gravity Forms, Wufoo |
-| Braintree | Paperform, Wufoo |
-| Authorize.Net | Wufoo |
-| Mollie | Gravity Forms |
+| Emails should follow the payment by themselves | Claritia |
+| You use Stripe and don't want to pay for a form | Tally |
+| The page has to sell a little before it charges | Paperform |
+| Orders come in all year, in modest numbers | Cognito Forms |
+| Ten payments a month or fewer | Jotform |
+| Your site runs on WordPress | Gravity Forms |
+| Your processor is Authorize.Net | Wufoo |
 
-Cognito Forms and Jotform both take payments, but their pricing pages don't say which processors they work with. Ask their support teams before you build anything.
-
-## The best online forms with payment compared
-
-Four of the seven take payments for free. The limits differ a lot, so read the second column closely:
-
-| Tool | First plan with payments | Fee the form tool adds |
-|---|---|---|
-| [Claritia](/pricing) | Growth, $49 a month ($39 billed yearly) | None listed |
-| [Tally](https://tally.so/pricing) | Free | None |
-| [Paperform](https://paperform.com/pricing/) | Free, up to 30 submissions a month | None |
-| [Cognito Forms](https://www.cognitoforms.com/pricing) | Free, up to 100 entries a month | Not stated |
-| [Jotform](https://www.jotform.com/pricing/) | Free, up to 10 payments a month | Not stated |
-| [Gravity Forms](https://www.gravityforms.com/pricing/) | Pro, $159 a year | Not stated |
-| [Wufoo](https://www.wufoo.com/pricing/) | Professional, $33.25 a month billed yearly | Not stated |
-
-"Not stated" means the pricing page doesn't mention it. There may be no fee, so ask and keep the answer in writing.
-
-We make Claritia, so we aren't neutral. To keep the comparison fair, we judged every tool on processors, plan limits and stated fees, and each entry says what we couldn't confirm.
-
-## 1. Claritia
-
-[Claritia](/platform/forms) is our own product, an agentic marketing platform that builds forms and sends the emails that follow them. It suits you if the work continues after the payment, with receipts, reminders and follow-ups.
-
-A form can calculate a price from the answers and charge all of it or a part. This catering quote adds up the guests and the bar, then asks for 20% of the total:
+### 1. Claritia
 
 ![A catering quote for 40 guests that adds up to $2,560 and asks for a 20% deposit of $512](/assets/blog/ui/ui-forms-catering-quote.webp)
 
-A payment can also start the next email. A parent who pays the studio's deposit gets a thank-you right away, then this note a few days later. You approve the emails once, and they go out for each new booking:
+**Best for:** bookings where there's more to say after "payment received"
 
-:::email
-from: Your pottery studio
-subject: What to wear on Saturday, and where to park
-Hi Dana, we're looking forward to Leo's party on Saturday at 2:00.
-Clay washes out, but old clothes are best. Park behind the building, and come in through the blue door.
-button: Get directions
-pop: bolt | The payment started this email | Nobody at the studio had to remember it
-:::
+[Claritia](/platform/forms) is an agentic marketing platform that builds forms and sends the emails that follow them, and it's our own product. The form can work out a price from the answers and charge all of it or a share. In the picture above, a caterer's form adds up 40 dinners and a bar and asks for 20% today. Nobody had to write a quote.
 
-- **A deposit here:** the form works out the total and charges a share of it, such as 25% now. The [deposit request template](/templates/general-deposit-request) is a good starting point.
-- **Tickets here:** the [event registration template](/templates/events-registration) adds up several ticket types. We don't list a setting that stops sales at a set number, so you have to watch the count.
-- **Processors:** [Stripe](/integrations/stripe), [PayPal](/integrations/paypal) and [Square](/integrations/square). The money goes to your own account, and we never hold it.
-- **The catch:** payments aren't part of the 30-day trial, and there's no lasting free plan. If all you need is a pay button, Tally does it for nothing.
+Then the payment starts the next thing. The parent gets a thank-you right away, and a few days later the note about old clothes and where to park. You approve those emails once. We have a [deposit request template](/templates/general-deposit-request) and an [event registration one](/templates/events-registration) to begin with.
 
-## 2. Tally
+Money goes straight to your own [Stripe](/integrations/stripe), [PayPal](/integrations/paypal) or [Square](/integrations/square) account, and we never hold it. But payments start on Growth, at $49 a month. They aren't in the 30-day trial, there's no free plan, and we don't list a setting that closes a form after a certain number of sales. For a pay button and nothing else, we're the wrong choice.
 
-[Tally](https://tally.so/) is an online form builder that puts Stripe payments, calculations and logic on its free plan. Forms and submissions are unlimited under a fair use policy. For a small club or a side project, it is the first one to try.
+**Pros:**
+- Charges a percentage of a total it worked out
+- Receipts, reminders and follow-ups from the same place
+- Works with Stripe, PayPal and Square
+- 2,000 answers a month on Growth
+
+**Cons:**
+- $49 a month before the first payment
+- Payments can't be tried in the free trial
+- No sales limit that we list, so you watch the count yourself
+
+**Pricing:**
+- Growth: $49 a month, or $39 billed yearly
+
+### 2. Tally
 
 [![Tally's homepage, showing its free form builder](/assets/blog/tools/tally.webp)](https://tally.so/)
 
-- **A deposit here:** set a fixed price such as $90. Tally calculates too, but its pages don't say whether a payment can use the result, so test that before you count on it.
-- **Tickets here:** forms can close on a date or at a limit, for free. The choir could stop at 120 orders without watching the count.
-- **Processors:** Stripe only, as far as its pages say.
-- **The catch:** the free form carries Tally's branding, and emails to the buyer need Pro ($29 a month, or $24 billed yearly).
+**Best for:** anyone with a Stripe account and no budget
 
-## 3. Paperform
+[Tally](https://tally.so/) is an online form builder that works like a text document. You start typing, and what you end up with is a form. [Stripe payments are on the free plan](https://tally.so/pricing), Tally adds no fee of its own, and there's no set limit on answers within fair use. It's hard to find the trick, and as far as we can see there isn't one.
 
-[Paperform](https://paperform.com/) is a form builder that lets you put photos and text between the questions, so one page can explain the pottery party and take the money. Four processors work on every plan, and Paperform says it takes no cut of your sales.
+What you do pay for is looking a bit more established. The free form carries Tally's name, and sending the buyer an email from the form needs Pro, at $29 a month.
+
+A fixed deposit of $90 is easy. If you want to charge 25% of a total that changes, try it first. Tally does calculations for free, but its pages don't say if a payment can use the result.
+
+**Pros:**
+- Payments, logic and calculations for free
+- No fee from Tally
+- Unlimited forms and answers within fair use
+
+**Cons:**
+- Stripe is the only processor on its pages
+- Emails to the buyer need Pro
+- Tally's branding on free forms
+
+**Pricing:**
+- Free: $0
+- Pro: $29 a month, or $24 billed yearly
+
+### 3. Paperform
 
 [![Paperform's homepage for forms, signatures and workflows](/assets/blog/tools/paperform.webp)](https://paperform.com/)
 
-- **A deposit here:** a fixed price or a donation works on Free. Prices that change with the answers need Pro.
-- **Tickets here:** product lists, coupons and closing at a set number of entries all begin on Pro.
-- **Processors:** Stripe, PayPal, Square and Braintree.
-- **The catch:** Free stops at 30 submissions a month, and Pro costs $49 a month billed yearly. That is a lot to pay for a single event.
+**Best for:** a page that has to make people want the thing before it asks for a card
 
-## 4. Cognito Forms
+[Paperform](https://paperform.com/) is a form builder that lets you put text and photos between the questions. For a pottery party, that's the picture of the wonky bowls, then the date, then the payment. It reads like a small web page and nobody feels processed.
 
-[Cognito Forms](https://www.cognitoforms.com/) is an online form builder with payments on every plan. The first paid plan costs $24 a month ($19 billed yearly) for 2,000 entries, which suits order forms that stay open all year.
+It's also the most relaxed about processors. Stripe, PayPal, Square and Braintree work on [every plan, the free one included](https://paperform.com/pricing/), and Paperform says it takes no cut.
+
+The free plan stops at 30 answers a month, though. The next step is $49 a month billed yearly, and that's where you'll find product lists, prices that change with the answers and emails to the buyer. For one event a year I'd look elsewhere.
+
+**Pros:**
+- Four processors on every plan
+- No transaction fee from Paperform
+- Unlimited users
+
+**Cons:**
+- 30 answers a month for free
+- Totals that add up need Pro
+- We couldn't find a monthly price
+
+**Pricing (billed yearly):**
+- Free: 30 answers a month
+- Pro: $49 a month
+- Business: $124 a month
+
+### 4. Cognito Forms
 
 [![Cognito Forms' homepage](/assets/blog/tools/cognito-forms.webp)](https://www.cognitoforms.com/)
 
-- **A deposit here:** payments are ready on Free. The pricing page doesn't describe part payments, so test one during the 14-day trial.
-- **Tickets here:** 100 entries a month on Free covers a small event. The choir would need Pro.
-- **Processors:** not named on the pricing page.
-- **The catch:** Free and Pro are for one user. A shared account for a committee starts with Team, at $62 a month or $49 billed yearly.
+**Best for:** a small business with a steady trickle of orders
 
-## 5. Jotform
+[Cognito Forms](https://www.cognitoforms.com/) is an online form builder with [payments on every plan](https://www.cognitoforms.com/pricing). It isn't glamorous, and for an order form that's fine. A hundred entries a month are free. After that it's $24 for 2,000, which you can pay for one month and then stop.
 
-[Jotform](https://www.jotform.com/) is an online form builder with more than 20,000 templates, so you can usually start from a form close to the one you need.
+That makes it my pick for a busy season when you don't use Stripe, on one condition: ask them which processors they support. The pricing page doesn't say, and it doesn't say whether they add a fee.
+
+You get one login on Free and on Pro. A committee that wants to look at the orders together needs Team, at $62.
+
+**Pros:**
+- Payments for free, up to 100 entries
+- A low step to the first paid plan
+- 14-day trial of paid plans
+
+**Cons:**
+- Processors and fees aren't on the pricing page
+- One user until the $62 plan
+- Cognito's branding on the free plan
+
+**Pricing (billed monthly):**
+- Individual: free, 100 entries
+- Pro: $24, 2,000 entries
+- Team: $62, 10,000 entries and 5 users
+
+### 5. Jotform
 
 [![Jotform's homepage](/assets/blog/tools/jotform.webp)](https://www.jotform.com/)
 
-- **A deposit here:** ten payments a month are free, which suits a studio that hosts two parties a week.
-- **Tickets here:** Bronze allows 100 payments a month and Silver allows 250. With 120 orders, the choir would need Silver.
-- **Processors:** not named on the pricing page.
-- **The catch:** payments have their own monthly limit, separate from submissions and much lower. Every plan below Enterprise is also for one user, so see our [Jotform alternatives](/blog/best-jotform-alternatives) if you share the work.
+**Best for:** two parties a week and not much more
 
-## 6. Gravity Forms
+[Jotform](https://www.jotform.com/) is an online form builder with templates, payments and signed documents. If you host eight parties a month, the free plan covers you, since it allows ten payments.
 
-[Gravity Forms](https://www.gravityforms.com/) is a form plugin for WordPress, so the form lives inside your own site and you pay by the year. The other well-known plugin is [WPForms](https://wpforms.com/pricing/). Its payments come with Pro, normally $399 a year, and it promises no transaction fees.
+Ten is the number to remember. Jotform [counts payments separately](https://www.jotform.com/pricing/) from answers, and the payment limit is a tenth of the other one. Bronze has 1,000 answers and 100 payments. People buy it for the first number and run into the second one on a Saturday morning, halfway through selling tickets.
+
+It's also for one user on every plan short of Enterprise. If two of you share the work, see our [Jotform alternatives](/blog/best-jotform-alternatives).
+
+**Pros:**
+- Ten free payments a month
+- 150+ integrations
+- Half price for nonprofits and schools
+
+**Cons:**
+- A low payment limit on each plan
+- One user below Enterprise
+- No word on processors or fees on the pricing page
+
+**Pricing (billed yearly):**
+- Starter: free, 10 payments a month
+- Bronze: $34 a month, 100 payments
+- Silver: $39 a month, 250 payments
+
+### 6. Gravity Forms
 
 [![Gravity Forms' homepage](/assets/blog/tools/gravity-forms.webp)](https://www.gravityforms.com/)
 
-- **A deposit here:** set a fixed price, then use conditional logic to show the right one for each party size.
-- **Tickets here:** the page lists no cap on entries. Coupon codes need Elite, at $259 a year.
-- **Processors:** Stripe, Square, PayPal Checkout and Mollie on Pro. Elite adds 2Checkout.
-- **The catch:** the $59 Basic license has no payment add-ons at all, and someone has to keep the plugin updated.
+**Best for:** WordPress owners who like to pay once a year and forget about it
 
-## 7. Wufoo
+[Gravity Forms](https://www.gravityforms.com/) is a form plugin for WordPress, so the form lives inside your own site. The page [lists no limit on entries](https://www.gravityforms.com/pricing/). Sell 12 tickets or 1,200, it's the same yearly license.
 
-[Wufoo](https://www.wufoo.com/) is an online form builder owned by SurveyMonkey, and it names eight payment services, the longest list here. It is also the only one of the seven that mentions Authorize.Net and USAePay.
+Don't buy the $59 one for this. Basic has no payment add-ons at all. Pro, at $159 a year, adds Stripe, Square, PayPal Checkout and Mollie, and that comes to about $13 a month.
+
+You do need someone who keeps the plugin updated. If your site was built by a cousin who has since moved to Portugal, choose something hosted. The other well-known plugin is [WPForms](https://wpforms.com/pricing/), where payments come with Pro, normally $399 a year.
+
+**Pros:**
+- One yearly price, however much you sell
+- Four processors on Pro
+- Works on three sites with Pro
+
+**Cons:**
+- WordPress only
+- No payments on the cheapest license
+- Coupon codes need the $259 license
+
+**Pricing (a year):**
+- Basic: $59, without payments
+- Pro: $159
+- Elite: $259
+
+### 7. Wufoo
 
 [![Wufoo's homepage](/assets/blog/tools/wufoo.webp)](https://www.wufoo.com/)
 
-- **A deposit here:** set a fixed amount. The page doesn't mention percentages.
-- **Tickets here:** 5,000 entries and five users on Professional leave plenty of room.
-- **Processors:** Stripe, PayPal, Square, Authorize.Net, Braintree, Chargify, Freshbooks and USAePay.
-- **The catch:** payments start on Professional, which costs $399 for the year.
+**Best for:** businesses with a processor the others don't mention
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your booking form and write the thank-you email that goes with it.
+[Wufoo](https://www.wufoo.com/) is an online form builder owned by SurveyMonkey, and its strength is the list. It names [eight payment services](https://www.wufoo.com/pricing/): Stripe, PayPal, Square, Authorize.Net, Braintree, Chargify, Freshbooks and USAePay. If your bank set you up with Authorize.Net years ago and changing it would take a committee, here's your form.
 
-## How much does an online form with payment cost?
+For everyone else it's hard to make a case. Payments start on Professional, which is $399 for the year, and Tally or Cognito Forms will take a card for nothing. You do get five users and 5,000 entries for that, so a small office could share it.
 
-For a sale the size of the choir's, it costs between $0 and $588. The price depends on how many orders arrive in one month, and on whether the tool shows its price by the month or by the year.
+**Pros:**
+- The longest list of processors here
+- Five users on Professional
+- 400+ templates
 
-Count orders first. A family that buys four tickets together fills in the form once, so it counts as one order and one submission:
+**Cons:**
+- No payments on the free or Starter plan
+- The page only showed us yearly prices
+- No word on whether Wufoo adds a fee
 
-:::form
-title: Spring concert, Saturday, May 22
-text: Doors open at 6:30. Pay once for your whole group.
-Your name | Joanna Hale
-Adult tickets at $15 | 2
-Child tickets at $8 | 2
-Total | $46
-button: Pay $46
-pop: users | Four tickets, one order | It uses one payment of your monthly limit
-:::
+**Pricing (billed yearly):**
+- Free and Starter: no payments
+- Professional: $33.25 a month
+- Advanced: $83.25 a month
 
-Now compare 120 orders with what each plan allows in a month:
+## Online form with payment comparison
 
-:::board
-title: Does the plan cover 120 orders in one month?
-columns: Plan | Allowed a month | Fits?
-Paperform Free | 30 submissions | -No
-Jotform Bronze | 100 payments | -No
-Cognito Forms Free | 100 entries | -No
-Jotform Silver | 250 payments | +Yes
-Claritia Growth | 2,000 submissions | +Yes
-Cognito Forms Pro | 2,000 entries | +Yes
-pop: flag | Three plans are too small | At least 20 orders would be over the limit
-:::
+One made-up business for all seven. A pottery studio takes about eight party deposits in a normal month. Then, once a year in December, it runs an ornament workshop and gets 120 orders in two weeks. A family that buys four places fills in the form once, so that's one order.
 
-These are the smallest plans that cover the sale, from the lowest price to the highest:
+Here's the smallest plan that covers each month:
 
-| Tool | Smallest plan that covers it | What you'd pay |
-|---|---|---|
-| Tally | Free | $0 |
-| Cognito Forms | Pro | $24 for one month |
-| Claritia | Growth | $49 for one month |
-| Gravity Forms | Pro | $159 for a year |
-| Wufoo | Professional | $399 for a year |
-| Jotform | Silver | $468 for a year ($39 a month) |
-| Paperform | Pro | $588 for a year ($49 a month) |
+| Tool | Eight deposits | 120 orders | Processors it names |
+|---|---|---|---|
+| [Claritia](/pricing) | $49 | $49 | Stripe, PayPal, Square |
+| [Tally](https://tally.so/pricing) | $0 | $0 | Stripe |
+| [Paperform](https://paperform.com/pricing/) | $0 | $49, billed yearly | Stripe, PayPal, Square, Braintree |
+| [Cognito Forms](https://www.cognitoforms.com/pricing) | $0 | $24 | Not on the page |
+| [Jotform](https://www.jotform.com/pricing/) | $0 | $39, billed yearly | Not on the page |
+| [Gravity Forms](https://www.gravityforms.com/pricing/) | $159 a year | The same $159 | Stripe, PayPal, Square, Mollie |
+| [Wufoo](https://www.wufoo.com/pricing/) | $399 a year | The same $399 | Eight, with Authorize.Net |
 
-Processor fees come on top in every row. Wufoo, Jotform and Paperform also offer monthly billing, but their pages showed us only the yearly price. Check the monthly one if you sell tickets once a year.
+Processor fees come on top in every row. Tally and Paperform say they add nothing of their own. We don't list a fee for Claritia either. The other four don't mention one, so ask and keep the reply.
+
+Watch the words "billed yearly" in the third column. Paperform for one busy December is $588, and Jotform is $468, unless they offer you a monthly price that we couldn't see. Cognito Forms is $24 and you can go back to free in January.
+
+So on Stripe, the studio should take Tally and be done with it. It should pay for ours only if somebody there is writing the same "what to wear, where to park" email eight times a month and would like to stop.
 
 ## How to take a deposit with an online form
 
-Decide the amount, write the terms, and put both directly above the pay button. The math is simple. Misunderstandings usually come from the wording, so the buyer should see the terms before paying.
+The math is easy. The arguments come from the wording, usually from somebody who thought $90 was the price.
 
-The pottery studio charges $30 a child, so a party of 12 costs $360. A 25% deposit is $90, which leaves $270 to pay later. Its form shows the total and today's payment as separate lines:
+At the studio a party costs $30 a child. Twelve children make $360, and a 25% deposit is $90. Show both numbers, on separate lines, right above the button:
 
 :::form
 title: Book a pottery party
@@ -222,74 +274,54 @@ Deposit today, 25% | $90
 button: Pay $90 deposit
 :::
 
-These four lines go right above the button:
+Then put the terms where people will see them before they pay. The dates and the refund rule are ours, so swap in yours:
 
-> **Today you're paying a $90 deposit** to hold Saturday, May 8, from 2 to 4 PM.
-> **The remaining $270** is due by May 1. We'll email you a link.
-> **If you cancel before April 24,** we'll refund the deposit in full. After that, we keep it to cover the clay and the staff we've booked.
-> **Questions?** Reply to your receipt and Marian will help.
+:::copy Deposit terms, above the pay button
+**Today you're paying a $90 deposit** to hold Saturday, May 8, from 2 to 4 PM.
 
-Change the names, dates and refund terms to match your own. Then build a second, shorter form for the balance, and send its link a week before the balance is due. For the studio, the dates line up like this:
+**The remaining $270** is due by May 1. We'll email you a link.
 
-:::week
-title: One party, from deposit to clay
-Mar 27 | form | The parent pays the $90 deposit | The date is held
-Apr 24 | mail | A link to pay the balance | The free cancellation period is over
-May 1 | check | The remaining $270 is due | One week before
-May 8 | star | The party | Nothing left to pay
+**If you cancel before April 24,** we'll refund the deposit in full. After that we keep it, because the clay is ordered and the staff are booked.
+
+**Questions?** Reply to your receipt and Marian will help.
 :::
 
-Everything is paid before the day, so nobody has to bring cash.
+People accept a strict rule if there's a reason next to it. "The clay is ordered" does more for you than "deposits are non-refundable," and it's a good deal friendlier.
 
-## How to test an online form with payment
+For the balance, make a second form with one field and one price, and send the link a week before it's due. If your tool can't work out percentages, charge a flat $90 for every party. Nobody has ever complained that a deposit was too easy to understand.
 
-Make one real payment before you share the form. A test in the editor can't show you what the buyer's bank statement says.
+## How to choose an online form with payment
 
-1. **Pay a small real amount yourself, on your phone.** You see what your buyers see, including any step that feels slow.
-2. **Check your processor account.** The money should show up under a name people will recognize on their statement.
-3. **Refund it.** You then know the steps when a customer needs one.
-4. **Read the confirmation message.** It should say what was paid, what happens next and who to contact.
+Write down two things: who processes your cards, and how many payments you took in your busiest month last year. That's usually enough to get from seven tools to two.
 
-The last step is the one most worth fixing, because after a vague message, people write in to ask whether the payment worked:
+Build the same small form in both and pay yourself a dollar, with your own card, on your phone. Then look at three things:
 
-:::compare
-left: A vague confirmation
-right: A clear confirmation
-"Your form has been submitted" | "You paid a $90 deposit for May 8"
-No next step | "We'll email a link for the $270 on April 24"
-No one to ask | "Reply to your receipt to reach Marian"
-:::
+1. **The confirmation.** "Your form has been submitted" makes people write in and ask if the payment worked. You want to be able to say what was paid and what happens next.
+2. **Your bank statement.** See what name the charge appears under. If you don't recognize it, neither will your customers, and they'll call their bank before they call you.
+3. **The refund.** Give yourself the dollar back. It's nicer to learn how with nobody waiting.
+
+Keep the one that felt shorter to fill in.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build the booking form, the price calculation and the thank-you email. Payments join in when you choose a paid plan.
 
 ## FAQs about online forms with payment
 
 ### Can I take payments with a free online form?
 
-Yes. Tally has no set submission limit under fair use, Paperform allows 30 submissions a month, Cognito Forms allows 100 entries and Jotform allows 10 payments.
+Yes. Tally has no set limit within fair use, Cognito Forms allows 100 entries a month, Paperform 30, and Jotform 10 payments.
 
 ### Can Google Forms or Microsoft Forms take payments?
 
-Neither one lists payments on the pages we read. You could paste a payment link into the thank-you message, but you would have to match each payment to its answer by hand.
+We didn't find payments on the pages we read for either one. You could put a payment link in the thank-you message, but then you're back to matching names with transfers.
 
 ### Do form builders take a percentage of each payment?
 
-Tally, Paperform and WPForms say they don't. In Claritia, buyers pay your own processor account directly. For any tool that doesn't mention a cut, ask before you launch.
+Tally, Paperform and WPForms say they don't. With Claritia, the money goes directly to your own processor account. If a tool doesn't mention it, ask before you launch.
 
-### Is it safe to ask for card details in an online form?
+### Is it safe to pay through an online form?
 
-Yes, if you use the tool's own payment field, which hands the card to your processor. Never ask for a card number in an ordinary text box. It would sit in your list of answers, where anyone with access could read it.
+It is when the card goes into the tool's own payment field, because that hands it to the processor. Never ask for a card number in an ordinary text box. It would sit in your list of answers, where everyone with a login can read it.
 
-### Can an online form charge a different price depending on the answers?
+### Can a form charge a different price depending on the answers?
 
-Often, yes. Claritia works out prices on every plan and charges them from Growth. Paperform does it from Pro. For the others, try your real price list in a trial first.
-
-### What is the best online form for a quote with payment?
-
-Pick a form that calculates the total and can charge part of it. The catering example above does both, and it saves you from writing the same quote by email again and again.
-
-## Get started with Claritia
-
-Write down your processor and the number of payments in your busiest month. Those two facts usually cut this list to two names. Build the same small form in both, pay yourself a dollar, and keep the one that was clearer to fill in.
-
-If the emails after the payment matter as much as the payment, include Claritia in that test. You can build the form, the price calculation and the thank-you email during the trial, then connect your processor on Growth.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days to see your price calculator and thank-you emails working. There's no card to enter.
+Often. Claritia does it on Growth and Paperform on Pro. With the others, put your real price list into a trial before you promise it to anybody.

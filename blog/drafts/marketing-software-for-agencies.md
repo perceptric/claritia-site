@@ -1,295 +1,352 @@
 ---
 title: 9 Best Marketing Software Tools for Agencies (2027)
-description: Pick marketing software for your agency by job: reports, approvals, social, email and client work. See what 9 tools cost with 3, 5 and 10 clients.
+description: Pick marketing software for your agency by job: reports, approvals, social, email and client work. See how 9 tools charge, and what 3 sets cost as you grow.
 category: Campaigns
 kind: campaign
 date: 2027-03-05
 ---
 
-Marketing software for agencies covers five jobs: running client work, posting on social media, sending email, getting approvals and reporting results. Most small agencies need three or four tools to cover them, starting with ClickUp for the work and one tool each for social posts and email.
+Your sixth client signs on a Friday, and you feel rich until Monday.
 
-Before you compare features, find out what each tool charges for. Your next client could add $0 to one bill and $49 to another, and that decides whether the set of tools stays affordable as you grow.
+On Monday you set them up. The social media tool wants $16 a month more. The email tool wants $47. The approval tool needs a new workspace, and that's another $39. By eleven o'clock your new client costs $102 a month in software, and nobody has written them a word yet.
 
-This guide sorts nine tools by job, works out what each costs with five clients, and shows what happens to the bill when a sixth one signs.
+That's the part most lists of agency tools leave out. Every tool here charges for something different: clients, people, social accounts, or nothing at all beyond one flat price. 
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** with one client's website, and see a month of their emails and posts drafted in their own voice.
+You won't need all nine. Decide which job is eating your week, look at the tool or two that do it, and then ask one thing before anything about features: what happens to this bill when the next client signs?
 
-## Key takeaways
+The prices are from each company's pricing page, read on December 22, 2026. We went by those pages and haven't run client accounts in the tools. Claritia is ours. It's first for agencies that sell a client the whole month, where the same news has to go out as an email, a few posts and a form. If you only sell one of those, there's something cheaper below.
 
-- Tools that charge per client (Planable, Campaign Monitor, [Claritia](/solutions/agencies)) are easy to pass on in your fee. Tools that charge per person or a flat rate get cheaper per client as you grow.
-- For a set of separate tools, start with ClickUp for the work, SocialPilot for posts and Campaign Monitor for email. With five clients like the ones below, that costs $363 a month.
-- HighLevel has the lowest plan price once you have many clients. Emails, texts and AI are billed on top.
-- Claritia covers email, posts and forms for one client on one plan. Each client needs a plan of their own, so five clients cost $245 a month.
-- Buy the reporting and proofing tools last. They solve problems a small agency may not have yet.
+## What is marketing software for agencies?
 
-## The best marketing software tools for agencies compared
+It's software for doing marketing on behalf of other people. A company that markets itself has one logo, one list and one boss. You have five of each, and one of the bosses only answers texts.
 
-Agency tools charge in four different ways. This is what each one does to your bill when you sign a client or hire someone:
+For most agencies the work falls into five jobs, and few tools do more than two of them well:
 
-:::board
-title: What makes your software bill go up
-columns: You pay for | Example | A new client | A new hire
-Each client | Planable | -Costs more | +No change
-Each person | ClickUp | +No change | -Costs more
-Accounts and people | SocialPilot | -Costs more | -Costs more after five
-One flat plan | HighLevel | +No change | +No change
-pop: chart | Ask this before anything else | It decides your bill a year from now
-:::
+- **Running the work:** who's doing what, and by when
+- **Social posts** for many clients, each on their own accounts
+- **Email,** with every client's list kept apart from the others
+- **Approvals,** so you know the client has seen it
+- **Reports** that show what they got for the money
 
-To compare the prices fairly, we use one illustrative example throughout. Hollis Road, a small agency, has four people and five clients: a tile showroom, a dance school, two dentists and a cider maker. Each client has four social accounts and a list of 2,500 people who get four emails a month.
+## Why do agencies need their own tools?
 
-We read each company's pricing page on December 22, 2026. Prices are billed monthly unless the table says otherwise. We worked from those pages and haven't run client accounts in the tools, so use the free trials to see how they feel to work in.
+You can run an agency on spreadsheets and a shared inbox, and with two clients it works. Here's what goes wrong as you grow:
 
-| Job | Tool | Five clients | Client six adds |
-|---|---|---|---|
-| Client work | [ClickUp](https://clickup.com/pricing) Core | $48 | $0 |
-| Social posts | [SocialPilot](https://www.socialpilot.co/pricing) Agency | $80 | $16 |
-| Social posts, many profiles | [Sendible](https://www.sendible.com/pricing) Premium | $199 | $0 |
-| Email | [Campaign Monitor](https://www.campaignmonitor.com/pricing/) Lite | $235 | $47 |
-| Email, posts and forms | [Claritia](/pricing) Growth | $245 | $49 |
-| CRM, funnels and texts | [HighLevel](https://www.gohighlevel.com/pricing) Unlimited | $297 plus usage | Usage only |
-| Post approvals | [Planable](https://planable.io/pricing/) Basic | $195 | $39 |
-| Design and video approvals | [Ziflow](https://www.ziflow.com/pricing) Standard | $199, billed yearly | $0 |
-| Reports | [DashThis](https://dashthis.com/pricing/) Professional | See its page | $0, up to 10 dashboards |
+- **Things get mixed up.** One day a dentist's post goes out on a cider maker's page, and it's funny for everyone except you.
+- **Approvals get lost.** The client said yes in a text, no in an email, and "love it" about a version you've since changed.
+- **Reports eat the last day of the month.** Four logins for each client, copied into slides that get opened once.
+- **You can't see what a client costs.** If you don't know that a $900 client needs $130 of software, you'll find out at tax time.
 
-You don't need all nine. Read down the first column, stop at the jobs that take the most time this month, and leave the others for later.
+## The 9 best marketing software tools for agencies in 2027
 
-## 1. ClickUp
+### Quick match
 
-[ClickUp](https://clickup.com/) is a work app that keeps tasks, documents and chat together. Start here, because a missed deadline costs an agency more than an imperfect newsletter does.
+| The job that's eating your week | Start with |
+|---|---|
+| Turning one idea into emails, posts and forms | Claritia |
+| Keeping track of who does what | ClickUp |
+| Posting for clients with a few accounts each | SocialPilot |
+| Posting for clients with many accounts, and a big team | Sendible |
+| Newsletters, sold under your own name | Campaign Monitor |
+| Leads, texts and follow-up for local businesses | HighLevel |
+| Getting a yes on social posts | Planable |
+| Getting a yes on videos and brochures | Ziflow |
+| Monthly reports | DashThis |
 
-[![ClickUp's homepage](/assets/blog/tools/clickup.webp)](https://clickup.com/)
-
-The plan and the conversation about it stay in one place. For the dance school's autumn enrollment, Hollis Road's list could look like this:
-
-:::board
-title: Dance school, autumn enrollment
-columns: Task | Who | Due | Status
-Write the enrollment email | Sam | Aug 9 | +Done
-Get class photos from the school | Rosa | Aug 11 | -Late
-Schedule four posts | Sam | Aug 13 | ~Waiting for photos
-Send the monthly report | Rosa | Aug 31 | #To do
-pop: flag | One late task holds up another | Everyone can see why
-:::
-
-The free plan has unlimited tasks and members, with 60 MB of storage and one form. Core lifts the storage limit and adds guest permissions, which you need before you let a client look in. Everyone in your workspace has to be on the same plan, so you can't upgrade one person alone.
-
-ClickUp doesn't publish anything. When a task says "post the cider photo," someone still has to open another tool and do it.
-
-**What changes your bill:** hiring. A fifth person costs $12 a month, or $9 billed yearly.
-
-## 2. SocialPilot or Sendible
-
-Both tools schedule posts for many clients. They charge in opposite ways, so compare them at the number of clients and profiles you expect next year.
-
-[SocialPilot](https://www.socialpilot.co/) is a social media scheduler that charges for accounts and people. Agency costs $80 a month with 20 accounts and five users. It holds all of Hollis Road's accounts and leaves one seat spare. Clients can approve posts without using up a seat, and reports carry your logo. Each new account costs $4 and each extra person $5.
-
-[![SocialPilot's homepage](/assets/blog/tools/socialpilot.webp)](https://www.socialpilot.co/)
-
-[Sendible](https://www.sendible.com/) is a social media tool for agencies that charges by client and doesn't charge for people. Premium costs $199 for seven clients with six profiles each, and it includes custom branded reports.
-
-For clients with four accounts each, SocialPilot is the cheaper of the two at every size here:
-
-:::chart
-title: Monthly price with four social accounts for each client
-unit: $
-series: SocialPilot | Sendible
-5 clients: 80 | 199
-6 clients: 96 | 199
-8 clients: 128 | 299
-:::
-
-Sendible catches up when clients have more profiles and your team is large. Seven clients with six profiles each and a team of ten would cost $193 on SocialPilot and $199 on Sendible. Every person you add after that costs nothing on Sendible.
-
-**What changes your bill:** on SocialPilot, client six needs four more accounts, or $16. On Sendible, clients six and seven are already included, and client eight moves you to Elite at $299.
-
-## 3. Campaign Monitor
-
-[Campaign Monitor](https://www.campaignmonitor.com/) is an email marketing tool with features made for agencies. Its page lists private labeling and client billing, so you can resell email under your own name.
-
-[![Campaign Monitor's homepage](/assets/blog/tools/campaign-monitor.webp)](https://www.campaignmonitor.com/)
-
-Lite allows five emails per contact each month, which is enough for a weekly newsletter. If a client wants to send more often, Essentials has no send limit and costs $74 for the same 2,500 people. Everyone on your team can log in at no extra charge.
-
-**What changes your bill:** a new client of this size adds $47. A growing list costs more too. From 2,500 to 5,000 people, one account goes from $47 to $75.
-
-Packages, hourly rates and proposal wording are covered in our guide to [email marketing for agencies](/blog/email-marketing-for-agencies).
-
-## 4. Claritia
-
-[Claritia](/solutions/agencies) is our own product, an agentic marketing platform that plans and drafts email, social posts and forms for each client. It suits an agency that sells the whole month of marketing, where the same news has to become an email, several posts and a sign-up form.
-
-You type a line, such as "fill the beginners' tap class by September." Claritia plans the pieces, drafts them in the client's voice and puts them on one calendar:
-
-:::week
-title: Fill the beginners' tap class by September
-Mon | form | Sign-up form for the class | Goes live first
-Tue | mail | Email to past students | 10:00
-Thu | instagram | What to wear to a first class | 17:00
-Sat | facebook | Meet the teacher | 9:00
-:::
-
-Each piece also becomes a task for your team. Nothing is sent or posted until an owner of that workspace approves it. This is a task list for a restaurant's spring menu:
+### 1. Claritia
 
 ![A task list in Claritia, with drafts done by Claritia and the rest assigned to three teammates](/assets/blog/ui/ui-campaigns-team.webp)
 
-**How the price works for agencies:** one plan covers one workspace, and each client brand needs its own, with its own voice, colors and lists. Count one $49 plan for every client who has up to five social accounts and stays within 10,000 emails a month. Three clients cost $147, or $117 billed yearly. We don't list an agency discount. If you're bringing several clients, write to hello@tryclaritia.com and ask.
+**Best for:** small agencies that write the same news four times for every client
 
-**Where it falls short:**
+[Claritia](/solutions/agencies) is an agentic marketing platform that plans and drafts a client's emails, social posts and forms, and it's our own product. You type a line like "fill the beginners' tap class by September." It plans the pieces, writes them in that client's voice, puts them on one calendar and turns each one into a task. Nothing is sent or posted before an owner of the workspace approves it.
 
-- **No white label.** A client you invite will see our name.
-- **Four social networks.** Posts go to LinkedIn, Instagram, X and Facebook, which rules it out for a client who relies on TikTok.
-- **No CRM.** You connect the client's own, such as HubSpot or Pipedrive.
+The price is simple to pass on: one plan for each client brand, $49 a month, with unlimited teammates. You can put it in a proposal as a line of its own. It also means that ten clients cost ten times as much, and there's no agency discount on our page. If you're bringing several clients, write to hello@tryclaritia.com and ask.
 
-## 5. HighLevel
+Three things may rule it out. A client you invite will see our name, because there's no white label. Posts go to LinkedIn, Instagram, X and Facebook, so a client who lives on TikTok needs another tool. And there's no CRM, though you can connect the client's own.
 
-[HighLevel](https://www.gohighlevel.com/pricing) is a CRM and marketing platform for agencies that sell a full system: a website, a sales pipeline, booking, texts and follow-ups. You may know it as GoHighLevel. It suits agencies whose clients need more calls and appointments, such as plumbers and clinics.
+**Pros:**
+- One line becomes the email, the posts and the form
+- A separate voice, calendar and list for each client
+- Clients can approve without a paid seat
+- Easy to bill to the client
 
-For a plumber, the parts work together like this:
+**Cons:**
+- Costs grow with every client
+- No white label
+- Four social networks
 
-:::steps
-title: From a website visit to a booked job
-form | A homeowner asks for a quote | On the plumber's website
-chat | A text goes out | "When can we visit?"
-users | The job appears in the pipeline | Marked as new
-cal | The homeowner books a time | The plumber sees it
-:::
+**Pricing (one client brand, billed monthly):**
+- Growth: $49, with 10,000 emails and 5 social accounts
+- Three clients: $147, or $117 billed yearly
 
-Starter costs $97 for three client accounts. Unlimited costs $297 with no cap, plus a desktop app under your own brand. Founder, at $497, lets you resell the software itself.
+### 2. ClickUp
 
-Plan for two things:
+[![ClickUp's homepage](/assets/blog/tools/clickup.webp)](https://clickup.com/)
 
-- **Usage charges.** Emails, texts, phone numbers and AI are charged by use, and the pricing page doesn't show those rates beside the plans. Ask before you quote a client.
-- **Setup time.** Allow about a month to learn it before you move a paying client over.
+**Best for:** agencies where the plan currently lives in somebody's head
 
-**What changes your bill:** how much your clients send. The plan price stays the same.
+[ClickUp](https://clickup.com/) is a work app that keeps tasks, documents and chat in one place. If you buy one thing from this list this month, I'd make it this or something like it. Clients forgive a newsletter with a dull subject line. They remember the week you forgot them.
 
-Our guide to [marketing automation for agencies](/blog/marketing-automation-for-agencies) explains what to build first.
+The free plan has unlimited tasks and people. It also has 60 MB of storage, which is about one folder of a client's photos. [Core](https://clickup.com/pricing) lifts that, and adds the guest permissions you'll want before a client looks inside. The whole team has to be on the same plan, so you can't upgrade just yourself.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and draft next month's email and posts for one client before you pay for anything.
+It won't publish anything. When a task says "post the cider photo," a person still has to go and post it.
 
-## 6. Planable or Ziflow
+**Pros:**
+- A free plan you can really use
+- A new client costs nothing
+- 1,000 automations a month on Core
 
-Look at these two if your team keeps asking whether a client has seen something. Planable handles social posts, and Ziflow handles everything else.
+**Cons:**
+- Every new hire adds to the bill
+- No publishing, and no approval step on its pricing page
+- One plan for everyone
 
-[Planable](https://planable.io/) is a tool where clients review, approve and publish social posts with you. It shows each post the way it will look on the network. You can invite as many people as you like.
+**Pricing (per person):**
+- Free: $0
+- Core: $12 a month, or $9 if you pay for the year
+- Business: $25 a month, or $17 for the year
+
+### 3. SocialPilot
+
+[![SocialPilot's homepage](/assets/blog/tools/socialpilot.webp)](https://www.socialpilot.co/)
+
+**Best for:** clients with three or four social accounts each
+
+[SocialPilot](https://www.socialpilot.co/) is a social media scheduler with an inbox, reports and client approvals. The Agency plan is $80 a month for [20 accounts and five people](https://www.socialpilot.co/pricing). For five clients with four accounts each, that's an exact fit, and it's rare that a pricing page and real life agree like this.
+
+Clients approve posts without taking up a seat, and the reports carry your logo. It covers TikTok, YouTube and Pinterest as well, so nobody has to be told that their favorite network isn't possible.
+
+Growing costs $4 for each account and $5 for each person. That's fair, but it means you should count accounts before you quote. A client who adds "oh, and we have three more pages" has just added $12.
+
+**Pros:**
+- The lowest price here for a small agency's social posts
+- Unlimited client seats on Agency
+- Reports with your logo
+- Works with 11 networks and sites
+
+**Cons:**
+- Both clients and new hires raise the bill
+- Client approvals aren't on the $40 plan
+
+**Pricing (billed monthly):**
+- Business: $40, 10 accounts, 2 people
+- Agency: $80, 20 accounts, 5 people
+- Agency Plus: $200, 50 accounts, unlimited people
+
+### 4. Sendible
+
+[![Sendible's homepage](/assets/blog/tools/sendible.webp)](https://www.sendible.com/)
+
+**Best for:** agencies with a big team and clients with a lot of accounts
+
+[Sendible](https://www.sendible.com/) is a social media tool that charges by client and never by person. Premium is $199 a month for [seven clients with six profiles each](https://www.sendible.com/pricing). Your interns, your freelancers and the client's nephew can all have a login, and the price stays where it is.
+
+For a small agency it costs more than SocialPilot. The two meet when you're bigger: seven clients, six profiles each and a team of ten come to $193 on SocialPilot and $199 here. After that, every person you hire is free on Sendible. (SocialPilot's $200 plan has unlimited people too, so compare those two at that size.)
+
+Watch the step at client eight. That's Elite, at $299, and it holds 15 clients. If you're at seven, sign the next two together.
+
+**Pros:**
+- Unlimited people on every plan
+- Custom reports with your branding on Premium
+- White label available as an add-on from Elite
+
+**Cons:**
+- Expensive with fewer than six or seven clients
+- No approvals on the $35 plan
+- Pinterest isn't on its list of networks
+- A limit on posts per client each day, 300 on Premium
+
+**Pricing (billed monthly):**
+- Plus: $99, 3 clients
+- Premium: $199, 7 clients
+- Elite: $299, 15 clients
+
+### 5. Campaign Monitor
+
+[![Campaign Monitor's homepage](/assets/blog/tools/campaign-monitor.webp)](https://www.campaignmonitor.com/)
+
+**Best for:** agencies whose main product is the newsletter
+
+[Campaign Monitor](https://www.campaignmonitor.com/) is an email marketing tool with a few features made for agencies. It lists client billing and private labeling, so you can sell email as your own service and bill for it inside the tool. Agency prices aren't public, so the figures here are the standard ones.
+
+Lite lets you send five times the size of the list each month. A weekly newsletter fits. A weekly newsletter plus a three-email sale doesn't, and [Essentials](https://www.campaignmonitor.com/pricing/), without the limit, is $74 for the same 2,500 people.
+
+The bill also grows when your work goes well. Get that client from 2,500 to 5,000 readers and their account goes from $47 to $75. Make sure your contract says who pays for success. We wrote more about packages and prices in our guide to [email marketing for agencies](/blog/email-marketing-for-agencies).
+
+**Pros:**
+- Unlimited people on every plan
+- Client billing in the tool
+- 250+ integrations
+
+**Cons:**
+- Each client is a full extra price
+- Lite has a monthly sending limit
+- You have to ask for agency prices
+
+**Pricing (2,500 contacts, billed monthly):**
+- Lite: $47
+- Essentials: $74
+- Premier: $182
+
+### 6. HighLevel
+
+**Best for:** agencies whose clients want the phone to ring
+
+[HighLevel](https://www.gohighlevel.com/pricing) is a CRM and marketing platform for agencies, and you may know it as GoHighLevel. Think of a plumber. Someone asks for a quote on the website, a text goes out within the minute, and the job shows up in a pipeline. Plumbers don't dream of a content calendar. They want that.
+
+On paper it's the cheapest way to grow. Unlimited is $297 whether you have four clients or forty, and it puts your brand on the desktop app. Then come the charges for emails, texts, phone numbers and AI. The pricing page doesn't show what an email or a text costs, so get those rates before you quote anyone a fixed fee.
+
+Give yourself about a month to learn it, on your own account, before a paying client moves in. Our guide to [marketing automation for agencies](/blog/marketing-automation-for-agencies) covers what to build first.
+
+**Pros:**
+- One price for any number of clients
+- CRM, funnels, texts and email together
+- Your brand on the desktop app from $297
+
+**Cons:**
+- Usage charges on top, without public rates for email or texts
+- A long learning curve
+- Too much for clients who want a newsletter
+
+**Pricing (billed monthly, plus usage):**
+- Starter: $97, 3 clients
+- Unlimited: $297
+- Founder: $497, and you can resell it
+
+### 7. Planable
 
 [![Planable's homepage](/assets/blog/tools/planable.webp)](https://planable.io/)
 
-Clients comment beside the post, suggest changes to the wording and approve with a click. The feedback stays with the post, so nobody has to search through email for it:
+**Best for:** clients who say "I never saw that one"
 
-:::post facebook
-from: The dance school
-when: Saturday at 9:00
-Beginners' tap starts on September 7. You don't need experience, and we lend you shoes for the first class.
-Sign up through the link on our page.
-pop: chat | "Please add the price" | The client's comment, next to the post
-:::
+[Planable](https://planable.io/) is a tool where clients review, approve and publish social posts with you. They see the post the way it'll look on the network and write "please add the price" right next to it. The comment stays with the post, so nobody spends Thursday looking for it in an email thread.
 
-Basic costs $39 for each client, with up to 60 posts a month on four pages, and it publishes the posts too. You could use it in place of SocialPilot if you can work without reports, or pay $14 more per client for them. Above five clients, ask for a volume discount.
+It publishes too, so it could replace SocialPilot if you can live without reports. Those are [$14 a month extra](https://planable.io/pricing/) for each client.
 
-[Ziflow](https://www.ziflow.com/) is an online proofing tool for the work Planable can't hold: videos, brochures, packaging and web pages. Reviewers never need a paid license, and it keeps a record of who said what.
+Read the limits on Basic if your client is fond of X, because it can publish one tweet every 24 hours. For some brands that's a limit. For others it's advice.
+
+**Pros:**
+- Unlimited people, clients included
+- Approvals on every plan
+- The first 50 posts are free, with no time limit
+
+**Cons:**
+- $39 for each client
+- Reports and the inbox cost extra
+- 60 posts and 4 pages for each client on Basic
+
+**Pricing (per client, billed monthly):**
+- Basic: $39
+- Pro: $59
+
+### 8. Ziflow
 
 [![Ziflow's homepage](/assets/blog/tools/ziflow.webp)](https://www.ziflow.com/)
 
-The free plan covers two people on your side. Standard costs $199 a month, billed yearly, for 15 people, so stay on the free plan as long as it fits.
+**Best for:** agencies that make videos, packaging or print
 
-**What changes your bill:** Planable goes up $39 with every client. Ziflow only changes when your own team grows.
+[Ziflow](https://www.ziflow.com/) is an online proofing tool for work that isn't a social post. A client can stop a video at 0:14 and say what's wrong there. You no longer get an email that says "the bit in the middle feels slow."
 
-## 7. DashThis
+Reviewers are free and don't need a license. Start on the free plan, which covers two people on your side, and stay there as long as you can. The next step is [$199 a month, billed yearly](https://www.ziflow.com/pricing), and that's a lot to pay because a third person wants to upload.
 
-[DashThis](https://dashthis.com/pricing/) is a reporting tool that gathers numbers from places like Google Analytics, Google Ads, Facebook and Mailchimp into one dashboard for each client. It then emails the dashboard to them on a schedule.
+One thing I'd expect at that price is missing. Reminders for late reviewers go out by hand on Standard, and automatic ones are Enterprise only.
 
-It is worth paying for when a client buys ads, search and email from you, and the monthly report has become a day of copying numbers. One dashboard can replace four logins:
+**Pros:**
+- Comments on video, live websites and design files
+- Free and unlimited reviewers
+- A record of who said what
 
-:::board
-title: Tile showroom, May report
-columns: Source | What it shows | May | April
-Google Analytics | Website visits | 2,140 | 1,960
-Google Ads | Quote requests | 31 | 24
-Facebook | Clicks to the site | 188 | 205
-Mailchimp | Email clicks | 96 | 71
-pop: chart | Seven more quote requests | The number this client asks about
-:::
+**Cons:**
+- Nothing between free and $199
+- Automatic reminders only on Enterprise
 
-You pay for dashboards and connected accounts, and the whole team is included. Five clients fit its Professional plan, which holds 10 dashboards and 40 data sources. We left the price out of our sums because the copy we saved doesn't show whether it's the monthly or the yearly rate. There's a 14-day trial with 10 dashboards.
+**Pricing (billed yearly):**
+- Free: 2 people
+- Standard: $199 a month, 15 people
+- Pro: $329 a month, 20 people
 
-If you only report on social media, SocialPilot's own reports may be enough.
+### 9. DashThis
 
-## How much does marketing software for agencies cost?
+**Best for:** the agency that loses a day a month to screenshots
 
-Hollis Road would pay between $293 and $363 a month to cover client work, email and social posts for five clients, before HighLevel's usage charges. The table shows three ways to do it. All three include $48 for ClickUp, and the same four people do the work throughout:
+[DashThis](https://dashthis.com/pricing/) is a reporting tool that pulls numbers from places like Google Analytics, Google Ads, Facebook and Mailchimp into one dashboard for each client. Then it emails the dashboard on a schedule. If you've ever pasted the wrong client's chart into a report, you've already made the case for it.
 
-| Tools | 3 clients | 5 clients | 10 clients |
+You pay for dashboards and connected accounts, and the whole team can log in. Five clients fit on Professional, which has 10 dashboards and 40 sources.
+
+We can't give you the price. Our copy of the page doesn't show if the numbers are for monthly or yearly billing, and guessing would be worse than leaving it out.
+
+If you only report on social posts, skip this for now. The reports in SocialPilot or Sendible may do.
+
+**Pros:**
+- Unlimited people
+- Reports send themselves
+- 14-day trial with 10 dashboards
+
+**Cons:**
+- A price we couldn't confirm
+- It reports on the work, and the work is still yours
+- The AI summaries stop at 100 requests a month without an add-on
+
+**Pricing:**
+- See its page, and check the monthly and yearly switch
+
+## Marketing software for agencies comparison
+
+Here's an agency we made up, called Hollis Road. It has four people and five clients: a tile showroom, a dance school, two dentists and a cider maker. Each client has four social accounts and 2,500 people on a list who get four emails a month.
+
+| Tool | Job | Five clients, a month | Client six adds |
+|---|---|---|---|
+| [Claritia](/pricing) Growth | Email, posts, forms | $245 | $49 |
+| [ClickUp](https://clickup.com/pricing) Core | Running the work | $48 | $0 |
+| [SocialPilot](https://www.socialpilot.co/pricing) Agency | Social posts | $80 | $16 |
+| [Sendible](https://www.sendible.com/pricing) Premium | Social posts | $199 | $0, until client eight |
+| [Campaign Monitor](https://www.campaignmonitor.com/pricing/) Lite | Email | $235 | $47 |
+| [HighLevel](https://www.gohighlevel.com/pricing) Unlimited | CRM, email, texts | $297, plus usage | Usage only |
+| [Planable](https://planable.io/pricing/) Basic | Approving posts | $195 | $39 |
+| [Ziflow](https://www.ziflow.com/pricing) Standard | Approving designs | $199, billed yearly | $0 |
+| [DashThis](https://dashthis.com/pricing/) Professional | Reports | See its page | $0, up to 10 dashboards |
+
+Nobody buys the whole column. A real set covers client work, email and posts, so here are three ways to do that, with $48 for ClickUp in each:
+
+| The set | 3 clients | 5 clients | 10 clients |
 |---|---|---|---|
 | ClickUp, SocialPilot and Campaign Monitor | $269 | $363 | $678 |
 | ClickUp and Claritia | $195 | $293 | $538 |
 | ClickUp and HighLevel, before usage | $145 | $345 | $345 |
 
-Divide each total by the number of clients, and you get the amount to build into each client's fee:
+With ten clients, that's $67.80, $53.80 or $34.50 of software for each. HighLevel is ahead, and every email and text you send closes the gap. The separate tools cost the most and have one real advantage: if you fall out with one of them, you replace that one and the rest keep running.
 
-:::chart
-title: Software cost for each client, each month
-unit: $
-series: Separate tools | Claritia | HighLevel
-3 clients: 89.67 | 65 | 48.33
-5 clients: 72.60 | 58.60 | 69
-10 clients: 67.80 | 53.80 | 34.50
-:::
+## How to choose marketing software for your agency
 
-HighLevel's emails, texts and AI are extra and aren't shown. This is how to read the chart:
+Ask everybody on the team one question on Friday: what took longer than it should have this month? Write down hours.
 
-- **HighLevel** has the lowest plan price with three clients and with ten. The gap shrinks with every email and text you send, so get the usage rates before you decide.
-- **Separate tools** cost the most here, and they are the easiest to replace. If email disappoints you, the social side carries on as before.
-- **Claritia** rises by the same amount with every client. That gives you a fixed line in your proposal: $49 of software for each client.
+At Hollis Road it was 14 hours of rewriting posts for four networks, 9 of chasing approvals and 5 of building reports. So they fix the 14 first, and the reports can stay ugly until summer.
 
-## How to choose marketing software for an agency
+Then open your last software bills and write one word next to each: client, person, account or flat. It takes ten minutes. The ones that say "client" belong in that client's fee, starting with the next proposal. The ones that say "person" are part of what a new hire costs you.
 
-Buy for the job that costs you the most hours. The other steps keep that choice affordable and easy to undo.
+Try the new tool with your nicest client. They'll tell you what's confusing, and they won't make a thing of it. Do the sum again at client seven, when seven Claritia plans cost $343 and HighLevel is still $297 before usage. What was right with three clients may not be right any more, and that includes us.
 
-1. **Write down last month's lost hours.** Count the time spent chasing approvals, building reports and rewriting posts for four networks. Buy for the largest one.
-2. **Find out who owns what.** Clients should hold their own email lists and social pages, so you can part ways without a dispute.
-3. **Try it with your easiest client.** A patient client will tell you what is confusing, and you can fix it before anyone else sees it.
-4. **Give every tool a line in your fee.** If a tool adds $47 when a client joins, their fee should already include it.
-5. **Redo the sum at client seven.** Seven Claritia plans cost $343 a month, while HighLevel's flat plan is still $297 before usage. A choice that was right at three clients deserves a second look by then.
-
-Hollis Road's list of lost hours makes the first decision clear:
-
-:::board
-title: Hours lost in one month
-columns: Job | Hours | Tool that helps
-Rewriting posts for four networks | 14 | #Claritia
-Chasing approvals | 9 | #Planable
-Building reports | 5 | #DashThis
-pop: flag | Start with the 14 hours | The other two can wait
-:::
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** with one client's website, and draft next month's email and posts for them before you pay for anything.
 
 ## FAQs about marketing software for agencies
 
 ### What software does a marketing agency need first?
 
-A shared place for tasks, then a tool for whatever you sell most. If that's social, add SocialPilot or Sendible. If it's email, add Campaign Monitor. Reports and proofing can wait until they take a day a month.
+A shared place for tasks, then one tool for whatever you sell most. For social that's SocialPilot or Sendible, and for email it's Campaign Monitor. Approvals and reports can wait until they cost you a day a month.
 
 ### What is the best email marketing software for agencies?
 
-Campaign Monitor, if you want to resell email under your own brand. Claritia is a better match when the same client also buys posts and forms. Klaviyo is worth learning if you mostly serve online stores.
+Campaign Monitor, if you'd like to sell email as your own service. Claritia makes more sense when the same client buys posts and forms too. If most of your clients are online stores, learn Klaviyo.
 
-### Can I run all my agency clients on one Claritia plan?
+### Can I run all my clients on one Claritia plan?
 
-No. A plan covers one workspace, and each client brand needs its own. Budget $49 a month for each client, or $39 billed yearly.
+No. Each client brand needs its own workspace, and a plan covers one. Budget $49 a month for each, or $39 billed yearly.
 
 ### Is GoHighLevel worth it for a small agency?
 
-It can be, if you sell websites, follow-ups and a CRM as one package. With only two or three clients who want a newsletter and some posts, you would spend setup time on features you won't use.
+It is if you sell websites, follow-up and a CRM as a package. If you have three clients who want a newsletter and some posts, you'd spend a month learning things you'll never charge for.
 
-### Do agency clients have to pay for a login?
+### Do clients have to pay for a login?
 
-In most of these tools, no. Planable, Sendible, Campaign Monitor and Claritia don't charge for people. SocialPilot's Agency plan has unlimited client seats, and Ziflow's reviewers are free.
-
-## Get started with Claritia
-
-Open last month's software bills and write one word beside each: person, client, account or flat. In about ten minutes you'll know which ones grow with your agency, and which client pays for what.
-
-Then pick the job with the most lost hours and try one tool for it, with one client, for a month. Add the next tool only when that one has saved you time.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, no card needed. Set up one client and ask for one small campaign.
+Hardly ever. Planable, Sendible, Campaign Monitor and Claritia don't charge for people. SocialPilot has free client seats on Agency, and Ziflow's reviewers are free.
