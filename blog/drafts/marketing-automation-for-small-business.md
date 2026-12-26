@@ -6,25 +6,27 @@ kind: workflow
 date: 2027-06-14
 ---
 
-Marketing automation means a message goes out on its own when something happens, so you don't have to remember it. For a small business, three are enough to begin with: a reply to everyone who asks for a price, a note after the job, and a reminder when it's time to come back.
+Marketing automation is software that sends a message when something happens, so nobody has to remember to do it. You write the message once, choose what starts it, and the tool handles the timing.
 
-You might already do all three by hand, on a good week. The trouble is the busy weeks, which is also when most people are asking. Below we'll set up each one for a two-person business, write the emails and work out how you'd know if they're doing any good.
+A small business needs three automations to begin with: a reply to everyone who asks for a price, a thank-you after the job, and a reminder when it's time to come back. You may already do all three by hand in a calm week. They get missed in busy weeks, which is when most people are asking.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to describe one of these in a sentence and get the emails drafted for you.
+This guide sets up each one for a two-person business, with the emails written out, a way to measure whether it works, and a comparison of what nine tools charge.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to describe one of these in a sentence and get the form and the reply drafted for you.
 
 ## Key takeaways
 
-- Start with the reply to new inquiries. It's one email, and it helps people who already want to hire you.
-- Send each message by hand five times before you automate it. You'll find out what people ask next.
-- The tool needs a way to know the job is finished. A tiny form on your phone does it.
-- Count one thing for each automation, before and after. Opens don't pay the bills.
-- Prices for a list of 500 start at $0. We've checked which plans have room for all three.
+- Start with the reply to new inquiries. It's one email, and it reaches people who already want to hire you.
+- Send each message by hand five times before you automate it. You'll learn what people ask next.
+- Give the tool a way to know that a job is finished. A short form on your phone does it.
+- Count one result for each automation, before and after. Opens don't show whether you earned anything.
+- Prices for a list of 500 start at $0. The table below shows which plans have room for all three.
 
 ## Why use marketing automation for a small business?
 
-Bridie Halloran sweeps chimneys with her nephew Cal. They're made up, and so are their numbers, but the week will be familiar. They do about 40 visits a month and get around 25 inquiries through their website. Nobody's in the office, because there isn't one.
+Because the messages that bring in work are the first to slip when you're busy doing the work. Our example is Halloran Chimney Care, run by Bridie and her nephew Cal. The details are illustrative. They do about 40 visits a month and get around 25 inquiries through their website, and nobody sits in an office to answer them.
 
-Here's where things slip:
+This is where things go wrong for them:
 
 | Moment | What should happen | What happens in October |
 |---|---|---|
@@ -32,17 +34,27 @@ Here's where things slip:
 | A visit is finished | A thank-you, some advice, a request for a review | Cal means to do it from the van |
 | A year goes by | "Time for your next sweep" | Bridie hopes they remember |
 
-Every row is a sale or a good word that gets lost. If your business is a salon, a dog groomer or a boiler repair firm, you can swap the words and keep the shape.
+Each row costs them a sale or a review. Three automations cover all of it:
+
+:::steps
+title: Three automations for one customer
+form | Asks for a price | Reply in a minute
+check | The visit is finished | Thank-you the next morning
+star | Four days later | Review request
+cal | Eleven months later | Reminder to book
+:::
+
+The same plan fits a salon, a dog groomer or a boiler repair firm. Change the words and the waits, and keep the order.
 
 ## How to automate replies to small business inquiries
 
 **Starts when:** someone sends the form on your website.
 
-**Sends:** one email, straight away. It also tells Bridie, so she can follow up properly.
+**Sends:** one email, right away. It also alerts Bridie, so she can follow up properly.
 
-**Stops when:** it's sent. A real person takes over from here.
+**Stops when:** it's sent. A person takes over from here.
 
-Someone with a smoky living room is probably writing to three companies. An instant reply won't win the job by itself, but it can stop them from wondering if you got the message. The best ones answer the next question too.
+Someone with a smoky living room is probably writing to three companies. An instant reply won't win the job by itself, but it confirms that the message arrived, and it can answer the next question before they ask it:
 
 > **Subject:** Got it. Here's what a sweep costs
 > **Preview:** Plus the one thing to do before we come.
@@ -51,19 +63,30 @@ Someone with a smoky living room is probably writing to three companies. An inst
 >
 > Thanks for getting in touch. This is an automatic note so you're not left waiting. Bridie reads every message herself and will write back by 7 this evening with a date.
 >
-> In the meantime, here's what people usually ask:
+> Here's what people usually ask first:
 >
 > A standard sweep is $180 and takes about 50 minutes. We put sheets down, and we take the soot away with us.
 >
 > Please don't light a fire for 24 hours before we come. The chimney needs to be cold.
 >
-> If there's smoke coming into the room right now, don't wait for an email. Open the windows, step outside and call us on 555-0142. If anyone feels dizzy or sick, call 911 first.
+> If smoke is coming into the room right now, don't wait for an email. Open the windows and get everyone outside. If the smoke doesn't clear, or anyone feels dizzy or sick, call 911 first. Then call us on 555-0142.
 >
 > Bridie and Cal
 
-Look at what it does. It admits it's automatic, says when a person will reply and gives the price. If you'd rather not share a price, a range works well, since it's the first thing most people want to know.
+The email does three jobs. It says it's automatic, it says when a person will reply, and it gives the price. If you'd rather not publish a price, give a range, because cost is the first thing most people want to know.
 
-**How to tell if it works:** count how many inquiries turn into bookings. Say it was 10 out of 25 last month. If it's 13 or 14 for a couple of months, something's going right. Also watch for replies that say "what's your price?", because that means the email isn't clear enough.
+**How to tell if it works:** count how many inquiries turn into bookings. Bridie's numbers move like this over three months:
+
+:::board
+title: Bookings from 25 inquiries a month
+columns: Month | Booked | Status
+Before the reply | 10 of 25 | Starting point
+First month | 13 of 25 | ~Watch
+Second month | 14 of 25 | +Working
+pop: search | Give it two months | One good month can be luck
+:::
+
+Also watch for replies that ask for the price. They mean the email isn't clear enough.
 
 The form matters as much as the reply. Our [lead form examples](/blog/lead-capture-form-examples) show which questions are worth asking, and the [follow-up emails](/blog/sales-follow-up-email) are for people who go silent after your quote.
 
@@ -73,53 +96,55 @@ The form matters as much as the reply. Our [lead form examples](/blog/lead-captu
 
 **Sends:** a thank-you the next morning, then a review request four days later.
 
-**Stops when:** both are sent, or if you've ticked "something went wrong."
+**Stops when:** both are sent. It doesn't start at all if you mark that the customer needs a call.
 
-That first line is where many small businesses get stuck. Your email tool can't see that Cal has packed up the brushes. A shop has an order to start from, and you may not have anything like it.
+The start is where many small businesses get stuck. An online shop has an order to start from. Your email tool can't see that Cal has packed up the brushes, so someone has to tell it.
 
-So make a form with four questions and save it to your phone's home screen. Fill it in before you drive off:
+Make a form with four questions, save it to your phone's home screen, and fill it in before you drive off:
 
-1. Customer's name
-2. Their email
-3. Anything they should know? (Bird's nest, cracked pot, all fine)
-4. Did anything go wrong? (Yes or no)
+:::form
+title: Visit finished
+text: Fill this in before you leave.
+Customer's name | Yusuf Demir
+Their email | yusuf@example.com
+What did we find? | All fine, no nests this year
+Does the customer need a call first? | Yes / *No*
+button: Send the thank-you
+:::
 
-It takes half a minute, and sending it is what sets the emails going. The fourth question is there to protect you. If the answer's yes, the emails don't go, and Bridie picks up the phone.
+It takes half a minute, and sending it starts the emails. The fourth question protects the customer and you. Answer "yes" if something went wrong, or if the chimney isn't safe to use yet. The emails don't go out, and Bridie picks up the phone.
 
-> **Subject:** Your chimney's clean. Two things to know
-> **Preview:** What we found, and when you can light it.
->
-> Hi Yusuf,
->
-> Thanks for having us yesterday, and for the tea.
->
-> You can light a fire whenever you like. Start with a small one, so the chimney warms up slowly.
->
-> Burn dry wood if you can. If a log hisses, it's still wet, and wet wood is what makes the soot build up.
->
-> Cal's note from your visit: **[all fine, no nests this year]**
->
-> If anything looks odd, reply here and we'll sort it out.
->
-> Bridie
+When the answer is "no," this goes out the next morning:
 
-Four days later, once they've had a fire or two, comes the favor:
+:::email
+from: Halloran Chimney Care
+subject: Your chimney's clean. Two things to know
+Hi Yusuf, thanks for having us yesterday. Cal's note from your visit: all fine, no nests this year.
+You can light a fire whenever you like. Start with a small one, so the chimney warms up slowly.
+Burn dry wood if you can. If a log hisses, it's still wet, and wet wood is what makes soot build up.
+If anything looks odd, reply here and we'll sort it out. Bridie
+pop: pen | Cal's note comes from the form | It shows a person was there
+:::
+
+Four days later, once they've had a fire or two, ask for the review:
 
 > **Subject:** Would you tell a neighbor?
 >
 > Hi Yusuf,
 >
-> Most people find us because somebody nearby said something kind. If you were happy with the sweep, would you write a line or two about it?
+> Most people find us because somebody nearby recommended us. Would you write a line or two about your sweep?
 >
 > **[Leave a review]**
 >
-> And if you weren't happy, please tell me first. I'd like to put it right.
+> If anything wasn't right, reply and tell me. I'd like to fix it.
 >
 > Bridie
 
-Send that one to every customer whose visit went normally, and don't offer a reward for a nice review. People can tell, and review sites have their own rules about it.
+Ask every customer, and don't offer a reward for a good review. Review sites have their own rules about that. If a visit had a problem, fix it first and ask afterward.
 
-**How to tell if it works:** count new reviews each month, and read them. If 40 visits used to bring one review and now bring four, that's a clear win. It's also a good sign if fewer people call to ask when they can light the fire.
+**How to tell if it works:** count new reviews each month, and read them. If 40 visits used to bring one review and now bring four, the automation is working. Fewer calls asking when it's safe to light a fire is a good sign too.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build the "visit finished" form and try it on your own phone.
 
 ## How to automate a yearly reminder email
 
@@ -129,9 +154,9 @@ Send that one to every customer whose visit went normally, and don't offer a rew
 
 **Stops when:** they book, or after the second one.
 
-This is the one that brings in money you'd have missed. These people know you, they liked the work and they've forgotten what month it was. A dentist does this without anyone thinking it's pushy.
+This automation brings in money you would otherwise miss. These customers know you and liked the work, and many have forgotten which month it was. Dentists send the same kind of reminder, and patients expect it.
 
-> **Subject:** It's been a year since your last sweep
+> **Subject:** It's nearly a year since your last sweep
 > **Preview:** We've still got dates before it gets cold.
 >
 > Hi Yusuf,
@@ -146,13 +171,28 @@ This is the one that brings in money you'd have missed. These people know you, t
 >
 > Bridie
 
-There are two ways to build it. Some tools let you add an eleven-month wait to the end of automation 2, though some may limit how long a wait can be, so check. The other way works nearly anywhere. On the first of each month, choose the group "last visit was eleven months ago" and send them the email. It's five minutes with your coffee, and that still counts.
+There are two ways to build it:
 
-**How to tell if it works:** out of everyone reminded in a month, how many booked within six weeks? If 12 of 40 do, that's 12 sweeps, or $2,160 in our example. Compare it with how many came back on their own the year before.
+- **Add an eleven-month wait** to the end of the second automation. Some tools limit how long a wait can be, so check yours first.
+- **Send it once a month by hand.** On the first of each month, choose the group "last visit was eleven months ago" and send them the email. It takes about five minutes and works in nearly any tool.
+
+This is what Bridie's group looks like in May, for customers she last saw in June:
+
+:::board
+title: Reminders for last June's customers
+columns: Customer | Last visit | First reminder | Now
+Yusuf Demir | June 9 | May 1 | +Booked for July 14
+Carol Byrne | June 12 | May 1 | ~Second note on May 22
+Theo Lang | June 17 | May 1 | #No thanks, removed
+Anita Rao | June 24 | May 1 | +Booked for August 3
+pop: cal | July and August fill first | Before the October rush
+:::
+
+**How to tell if it works:** out of everyone reminded in a month, count how many booked within six weeks. If 12 of 40 do, that's 12 sweeps, or $2,160 in our example. Compare that with how many came back on their own the year before.
 
 ## What marketing automation is worth to a small business
 
-It helps to put the three side by side before you spend anything. These figures are for Bridie's business, so put your own in.
+One extra job a month usually pays for the tool. Compare the three automations before you spend anything. These figures are for Bridie's business, so put your own in.
 
 | | Emails a month | One extra result is worth | What you'd count |
 |---|---|---|---|
@@ -160,11 +200,11 @@ It helps to put the three side by side before you spend anything. These figures 
 | After the job | About 80 | Harder to price | New reviews |
 | Yearly reminder | Up to 80 | $180, one more sweep | Bookings within six weeks |
 
-That's 185 emails a month at the very most. Nearly any plan can hold that, so don't pay for volume you won't use. One extra sweep covers more than three months of a $49 tool, or a whole year of a cheap one.
+That is 185 emails a month at most. Nearly any plan can hold that, so don't pay for volume you won't use. One extra sweep covers more than three months of a $49 tool, or a whole year of a $12 one.
 
 ## The best marketing automation tools for small business
 
-A low price can hide a small limit, such as one automation or four steps. We looked up what each company charges for around 500 customers on December 22, 2026.
+Check the automation limit before you compare prices, because a low price can come with one automation or four steps. We read these prices for around 500 customers on December 22, 2026.
 
 | Plan | Monthly price | Room for all three? |
 |---|---|---|
@@ -178,42 +218,74 @@ A low price can hide a small limit, such as one automation or four steps. We loo
 | [HubSpot Starter](https://www.hubspot.com/pricing/marketing) | $20 a seat | Maybe, with up to 10 automated actions |
 | [Claritia Growth](/pricing) | $49 | Yes, with forms, posts and pages included |
 
-For Bridie, we'd start with Sender or MailerLite. We make Claritia, and three small automations on their own aren't a reason to spend $49. If you'd like more names, we've compared [email platforms for small businesses](/blog/email-marketing-platforms-for-small-business) by how the price grows.
+These are the plans with clear room for all three:
+
+:::chart
+title: Monthly price of plans with room for three automations
+unit: $
+pick: Claritia Growth
+Sender Free: 0
+MailerLite Comfort: 12
+ActiveCampaign Starter, billed yearly: 15
+Brevo Standard: 18
+Claritia Growth: 49
+:::
+
+For Bridie, Sender or MailerLite is the right place to start. We make Claritia, and three small automations on their own aren't a reason to spend $49. For more options, we've compared [email platforms for small businesses](/blog/email-marketing-platforms-for-small-business) by how the price grows.
 
 ## When to use Claritia for marketing automation
 
-The sums change when the emails are one job among several. Bridie also wants to post before-and-after photos, fill quiet weeks in July and put up a page about bird guards. That's usually three more tools, and an evening she doesn't have.
+[Claritia](/solutions/small-business) is an agentic marketing platform, and it starts to make sense when automated emails are one job among several. Bridie also wants to post before-and-after photos, fill slow weeks in July and publish a page about bird guards. Done separately, that is usually three more tools.
 
-In [Claritia](/solutions/small-business) you'd type something like "When someone sends the price form, reply with our costs and tell Bridie in Slack." It builds the form, the email and the workflow in your colors. You read it through, change what's wrong and approve it, and nothing runs until you do.
+In Claritia you type something like "When someone sends the price form, reply with our costs and tell Bridie in Slack." It builds the form, the email and the workflow in your colors. You read it, change what's wrong and approve it, and nothing runs until you do:
 
 ![A follow-up in Claritia that begins with a form and waits for a yes before it starts](/assets/blog/ui/ui-app-email.webp)
 
-From the same place you can plan the July posts for Facebook and Instagram, and see how each one did. It isn't a job calendar or a customer database, so you'd keep whatever you use for bookings. There's a 30-day trial with 1,000 emails, and no free plan after it.
+- **Strong fit:** you want forms, emails and Facebook or Instagram posts planned in one place, and you'd like the first drafts written for you.
+- **Look elsewhere if:** you only need the three automations, or you need a job calendar or a customer database. Claritia is neither, so keep whatever you use for bookings.
+
+There's a 30-day trial with 1,000 emails, and no free plan after it.
 
 ## How to set up marketing automation for a small business
 
-One automation a week is a comfortable pace. This order works because each step teaches you something for the next.
+Set up one automation a week, in this order. Each step teaches you something the next one needs.
 
-**Week 1: do it by hand.** Send the inquiry reply yourself to the next five people. Notice what they write back. If three of them ask about parking, add a line about parking.
+:::week
+title: The first four weeks
+Week 1 | pen | Send the reply by hand | Five people
+Week 2 | mail | Switch on the inquiry reply | Test it first
+Week 3 | form | Start using the job form | No emails yet
+Week 4 | star | Switch on thank-you and review | Reminder comes last
+:::
+
+**Week 1: do it by hand.** Send the inquiry reply yourself to the next five people, and note what they write back. If three of them ask about parking, add a line about parking.
 
 **Week 2: switch on the first one.** Fill in your own form with a friend's name and check the email on a phone. Look at the name, the link and the time it arrived.
 
-**Week 3: make the after-the-job form.** Use it for a whole week before you connect any emails. If you forget to fill it in half the time, fix that first, maybe by keeping it next to the payment step.
+**Week 3: make the after-the-job form.** Use it for a whole week before you connect any emails. If you forget to fill it in half the time, fix that first, perhaps by keeping it next to the payment step.
 
-**Week 4: switch on the note and the review request.** Save the yearly reminder for last, because you'll need some visit dates before it can do anything. You can type in last year's from your diary.
+**Week 4: switch on the thank-you and the review request.** Save the yearly reminder for last, because it needs visit dates before it can do anything. You can type in last year's from your calendar.
 
-Then put a date in your calendar three months out to read all of them again. Prices change, Cal might leave for college, and an automatic email will go on promising both until you tell it to stop.
+Then set a date three months out to read all of them again. Prices change and people leave, and an automatic email keeps promising both until you edit it.
 
 ## What not to automate
 
-Some messages are worth more because a person wrote them. We'd leave these alone:
+Some messages are worth more because a person wrote them. Keep these four for yourself:
 
-- **Complaints.** Even a perfect template feels cold to someone who's upset.
-- **Quotes for anything unusual.** A listed chimney or a damaged one needs your eyes and your words.
-- **Bad news.** If you have to move a visit, call or write it yourself.
-- **Your best customers.** A two-line note from you beats anything on a timer.
+- **Complaints.** Even a well-written template feels cold to someone who's upset.
+- **Quotes for anything unusual.** A listed or damaged chimney needs your eyes and your words.
+- **Bad news.** If you have to move a visit, call or write yourself.
+- **Your best customers.** A two-line note from you does more than anything on a timer.
 
-The time you save on the routine messages is what makes room for these.
+A complaint shows why. The useful reply depends on details that no template has:
+
+:::chat
+Carol: There's soot on the rug by the fireplace after yesterday's visit.
+You: I'm sorry, Carol. That's ours to fix. I can come by at 4 today with the cleaner. Does that suit you?
+Carol: 4 works. Thank you for answering so fast.
+:::
+
+The time you save on routine messages is what makes room for replies like this one.
 
 ## FAQs about marketing automation for small business
 
@@ -231,16 +303,18 @@ Probably not at the start. A list with names, emails and the date of the last vi
 
 ### Do customers mind getting automatic emails?
 
-Most don't, as long as the message is useful and there's a way to reach a person. Say it's automatic when it is, keep the tone you'd use in person and make sure someone reads the replies.
+Most don't, as long as the message is useful and there's a way to reach a person. Say it's automatic when it is, keep the tone you'd use in person, and make sure someone reads the replies.
 
 ### How long does marketing automation take to show results?
 
-You'll see the inquiry reply working in days, because people answer it. Give reviews a month or two. The yearly reminder pays off as each month's customers come due.
+The inquiry reply shows results within days, because people answer it. Give reviews a month or two. The yearly reminder pays off as each month's customers come due.
 
 ## Get started with Claritia
 
-Open the last message you sent to someone who asked for a price. Tidy it up, add the question they asked next, and you have your first automation written.
+Three automations cover most of what a small business forgets in a busy week: the price reply, the thank-you and the yearly reminder. Build them one at a time, and count one result for each.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and paste that message in. You'll get a form, a designed email and a workflow to look over, with 30 days to see if it helps.
+Start with the last message you sent to someone who asked for a price. Add the answer to the question they asked next, and your first automation is written.
 
-Start with that one and let it run for a week. It's a nice feeling to finish a long day, look at your phone and see that everyone who wrote to you has already heard back.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and paste that message in. You'll get a form, a designed email and a workflow to review, with 30 days to see if it helps.
+
+Let that one run for a week before you add the second. The replies it gets will tell you what to change.
