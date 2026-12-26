@@ -82,7 +82,7 @@ Several flat plans undercut Buffer Team once you have three to nine channels. Yo
 | [Metricool](https://metricool.com/pricing/) Advanced | $67, plus $10 for each X account | 15 brands, unlimited people | 6 channels |
 | [Vista Social](https://vistasocial.com/pricing/) Professional | $99, plus $29 for each X profile | 15 profiles, 2 people | 9 channels |
 
-[Social Champ](https://www.socialchamp.com/pricing/) is the odd one out, because its three main plans only show you a yearly price. Its Professional plan is $47.20 a month that way, against $50 for five channels on Buffer Team paid yearly.
+[Social Champ](https://www.socialchamp.com/pricing/) belongs in this group too. Its Professional plan is $59 a month, or $47.20 if you pay for the year, and it holds 12 accounts and five people.
 
 The "what fits inside" column deserves as much of your attention as the price. For your garden center, it rules out more tools than the money does:
 
@@ -254,14 +254,14 @@ Your garden center and its café are two brands, so Starter would hold all eight
 
 ### 7. Social Champ
 
-[Social Champ](https://www.socialchamp.com/) is a social media scheduler that posts to 12 networks. If you like paying by the account, you can carry on that way here for a little less than Buffer Team.
+[Social Champ](https://www.socialchamp.com/) is a social media scheduler that posts to 12 networks. If you like paying by the account, you can carry on that way here for less than Buffer Team.
 
 [![Social Champ's homepage](/assets/blog/tools/social-champ.webp)](https://www.socialchamp.com/)
 
 You have two ways to buy it:
 
 - **By the account:** Growth is $9 an account, with unlimited users and approvals. Your eight channels would come to $72.
-- **As a bundle:** Professional holds 12 accounts and five people.
+- **As a bundle:** Professional is $59 for 12 accounts and five people, so it's the cheaper one for you.
 
 Of the networks Buffer covers, Substack is the only one missing. So it's your closest match here if you use a bit of everything.
 
@@ -271,15 +271,15 @@ By now you've met five plans that could hold all eight of your channels and thre
 title: Your eight channels and three people, for a month
 unit: $
 Buffer Team: 96
-Social Champ Growth: 72
 Metricool Advanced: 67
 Loomly Starter: 65
 Zoho Social Premium: 65
+Social Champ Professional: 59
 :::
 
 **Where it falls short:** listening costs you $29 a month extra on Professional, and reports with your own branding are saved for the Agency plan.
 
-**Price:** Professional is $47.20 a month billed yearly.
+**Price:** Professional is $59 a month, or $47.20 a month if you pay yearly. When we looked, new customers also got a discount on their first year.
 
 ### 8. Vista Social
 
