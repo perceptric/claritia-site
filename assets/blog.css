@@ -71,7 +71,7 @@
 .bl-body :is(.bl-pros, .bl-cons, .bl-box--checklist ul) { padding: 0; list-style: none; }
 .bl-body :is(.bl-pros, .bl-cons, .bl-box--checklist ul) > li { position: relative; padding-left: 34px; }
 .bl-body :is(.bl-pros, .bl-cons, .bl-box--checklist ul) > li::before { content: "\2713"; position: absolute; left: 0; top: .25em; width: 22px; height: 22px; border-radius: 50%; background: var(--green-100, #e3f4ec); color: var(--green-ink, #086444); font-size: 13px; line-height: 22px; font-weight: 600; text-align: center; }
-.bl-body .bl-cons > li::before { content: "\2013"; background: var(--surface-3); color: var(--body); box-shadow: 0 0 0 1px var(--line); }
+.bl-body ul.bl-cons > li::before { content: "\2013"; background: var(--surface-3); color: var(--body); box-shadow: 0 0 0 1px var(--line); }
 .bl-body .bl-box--checklist ul > li::before { content: ""; top: .3em; width: 18px; height: 18px; border-radius: 5px; background: var(--surface); box-shadow: inset 0 0 0 1.5px var(--green, #0c8c5e); }
 .bl-body p:has(> strong:only-child) + :is(.bl-pros, .bl-cons, ul) { margin-top: 10px; }
 .bl-body code { padding: 2px 6px; border-radius: 6px; background: var(--surface-3); box-shadow: 0 0 0 1px var(--line); font: 15px/1.5 ui-monospace, "JetBrains Mono", monospace; }
