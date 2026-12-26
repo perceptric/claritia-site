@@ -45,4 +45,16 @@ jobs:
             if [ "$try" = 3 ]; then echo "main kept moving, so nothing was published this time." >&2; exit 1; fi
             git fetch -q origin main && git reset -q --hard origin/main
           done
-          if grep -q "everything on the list is live" <(python3 tools/blog-publish.py); then gh workflow disable publish-blog.yml; fi
+      # A deploy can fail for reasons that pass by themselves, such as a busy image registry. Then the article is in the repo but
+      # not on the site, so start the deploy again, up to 5 times for the same version.
+      - name: Retry a failed deploy, and stop when all is live
+        shell: bash
+        run: |
+          runs=$(gh run list -w build-images.yml -c "$(git rev-parse HEAD)" -L 20 --json status,conclusion)
+          echo "$runs"
+          failed=$(jq '[.[] | select(.conclusion == "failure")] | length' <<< "$runs")
+          fine=$(jq '[.[] | select(.conclusion == "success" or .status != "completed")] | length' <<< "$runs")
+          if [ "$fine" = 0 ] && [ "$failed" -gt 0 ] && [ "$failed" -lt 6 ]; then gh workflow run build-images.yml --ref main; fi
+          live=$(jq '[.[] | select(.conclusion == "success")] | length' <<< "$runs")
+          python3 -B tools/blog-publish.py > /tmp/left
+          if [ "$live" -gt 0 ] && grep -q "everything on the list is live" /tmp/left; then gh workflow disable publish-blog.yml; fi
