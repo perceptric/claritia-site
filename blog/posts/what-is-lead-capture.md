@@ -6,48 +6,84 @@ kind: form
 date: 2026-11-18
 ---
 
-Most people who visit your website leave without a trace. They read a page or two, maybe look at pricing, and close the tab. If they were a good fit, you never find out, and you can't follow up with someone you can't name.
+If you want your website to bring in customers, you need a way to find out who's visiting. That's what lead capture does.
 
-Lead capture fixes that. It gives a visitor a clear reason to share their name and email, and it puts those details where your team will act on them. Done well, it also tells you who the person is, what they want and which campaign brought them in.
+Most visitors read a page or two, maybe look at pricing, and close the tab. Even when someone is a perfect fit, you can't follow up with a person you can't name.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a lead capture form that saves every answer, starts a follow-up email and sends each lead to your CRM, free for 30 days.
+This guide is for small teams setting up lead capture for the first time, or fixing a form that isn't bringing in much.
 
-Below: what lead capture is, how it works, what a good lead capture form looks like and which tools do it.
+**By the end of this guide, you'll know:**
+
+- What lead capture is and how it works, step by step
+- What to ask on a lead capture form, and what to leave out
+- Which tools can do it, and what each one is good at
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a lead capture form that saves every answer and starts a follow-up email, free for 30 days.
 
 ## Key takeaways
 
 - Lead capture is how you collect a visitor's contact details and a few answers, so your team can follow up.
 - The lead capture form is the core of it. Popups, chat, landing pages and booking pages are other ways in.
 - Ask for as little as you need, keep the campaign data, and give the lead a next step right away.
-- What happens after submit matters as much as the form. A lead in a spreadsheet goes cold. A lead with a booked call does not.
+- What happens after submit matters as much as the form. A lead who sits in a spreadsheet goes cold.
 - Tools to look at: [Claritia](/), [HubSpot](https://www.hubspot.com/), [OptinMonster](https://optinmonster.com/), [Tidio](https://www.tidio.com/) and [Typeform](https://www.typeform.com/).
 
 ## What is lead capture?
 
-Lead capture is the process of collecting contact details from a website visitor, usually a name and an email, in exchange for something they want. That could be a demo, a quote, a guide or an answer to a question. The captured details become a lead your team can follow up with.
+Lead capture is the process of collecting contact details from a website visitor, usually a name and an email, in exchange for something they want.
 
-Lead capture is one part of lead generation. Lead generation covers everything that brings people to you, like search, ads and referrals. Lead capture is the moment one of those people raises a hand and tells you who they are.
+That something could be:
+
+- A demo or a free consultation
+- A quote
+- A guide or a template
+- An answer to a question
+
+Once you have the details, the visitor becomes a lead your team can follow up with.
+
+Say you run a small kitchen remodeling company. (It's made up, but we'll use it all the way through.) Someone reads your page about cabinets, wonders what a new kitchen would cost, and fills in your "Get a quote" form.
+
+A minute ago they were one more visit in your website stats. Now they're Dana, who has a 1990s kitchen and wants it done by spring.
+
+People often mix up lead capture with lead generation. Lead generation covers everything that brings people to you, like search, ads and referrals. Lead capture is the moment one of those people raises a hand and tells you who they are.
 
 ## What is a lead capture form?
 
-A lead capture form is a web form built to turn a visitor into a lead. It asks for contact details and often a few qualifying questions, such as company size or what the person needs. When they submit it, the answers are saved and sent to your CRM, your inbox or your team chat.
+A lead capture form is a web form built to turn a visitor into a lead. It asks for contact details and often a few qualifying questions, such as company size or what the person needs.
 
-A good lead capture form is short, asks only what you will use, and ends with a clear next step. On a sales site, that next step is often a booked call. Our [lead generation form templates](/templates/category/lead-generation) show what this looks like for agencies, SaaS, consulting and other fields.
+When they submit it, the answers are saved and sent to your CRM, your inbox or your team chat.
+
+It helps to look at the form from the other side. Before they type a thing, a visitor is probably wondering:
+
+- What do I get if I fill this in?
+- How long will this take?
+- Will someone call me during dinner?
+- Why do they need my phone number?
+
+A good form answers those questions on the page. It's short, it asks only what you'll use, and it says what happens next. On a sales site, that next step is often a booked call.
+
+You can see how this looks for agencies, SaaS, consulting and other fields in our [lead generation form templates](/templates/category/lead-generation).
 
 ## How does lead capture work?
+
+Lead capture works in six steps, from the first visit to your first reply:
 
 1. **A visitor arrives.** They find you through search, an ad, a post or a referral.
 2. **You make an offer.** A demo, a quote, a free guide, a price estimate or a quick answer in chat.
 3. **They share their details.** They fill in a form, a popup or a chat with their name, email and a few answers.
-4. **The details are saved with context.** Good tools keep the page, the referrer and the UTM tags with each lead, so you know where it came from.
+4. **The details are saved with context.** Good tools keep the page, the referrer and the UTM tags (small labels in a link that name the campaign) with each lead, so you know where it came from.
 5. **The lead goes somewhere useful.** Your CRM, a sales rep, an email list or a Slack channel.
-6. **Someone follows up.** Ideally right away, with a booked meeting or a reply while the lead still remembers you.
+6. **Someone follows up.** Ideally right away, while the lead still remembers you.
 
-Steps 5 and 6 are where most leads are lost. A form that only sends an email to a shared inbox depends on someone reading it in time.
+Most teams put their energy into steps 1 to 3. Yet steps 5 and 6 are where leads usually get lost.
+
+Going back to Dana: if the quote form only sends an email to a shared inbox, everything depends on someone opening that inbox in time. And Dana has probably asked two other companies for a quote as well.
+
+***Pro tip:** Fill in your own form today with a personal email address, then see what comes back and how long it takes. It's the quickest way to find the step where leads get stuck.*
 
 ## Types of lead capture
 
-Most websites use more than one of these. Each fits a different moment in a visit.
+There are six common types of lead capture, and most websites use more than one. Each fits a different moment in a visit:
 
 - **Embedded forms.** A form inside the page, like a demo request or contact form. Good for visitors who came ready to act.
 - **Popups and slide-ins.** A form that appears after a delay, on scroll or when someone is about to leave. Good for content pages where people read but don't act.
@@ -56,9 +92,13 @@ Most websites use more than one of these. Each fits a different moment in a visi
 - **Booking pages.** A calendar where the visitor picks a time and leaves their details. Best for leads who already know they want to talk.
 - **Gated content.** A guide, report or template that visitors get in return for their email.
 
+So which one should you start with?
+
+For most small teams, it's an embedded form on the page where people are closest to deciding. The remodeling company would put a quote form on its kitchen page first, then add a popup to its blog later.
+
 ## Examples of lead capture forms
 
-Here are common lead capture forms for a small B2B team, with what each one usually asks.
+The best way to plan a form is to start from what happens after it. Here are six common forms for a small B2B team, what each one usually asks, and what the lead gets next:
 
 | Form | What it asks | Next step after submit |
 |---|---|---|
@@ -69,6 +109,8 @@ Here are common lead capture forms for a small B2B team, with what each one usua
 | Free consultation | Contact details, main problem, timeline | Book the consultation |
 | Newsletter signup | Email only | A welcome email |
 
+Notice how the questions grow with the offer. A newsletter is a small favor, so it asks for an email and stops there. A quote takes real work on your side, so people expect to answer more.
+
 You can start from a [demo request template](/templates/category/demo-request) and change the questions to fit your offer.
 
 [![The first page of questions in Claritia's SaaS demo request template](/assets/blog/ui/tpl-saas-demo-request.webp)](/templates/saas-demo-request)
@@ -77,87 +119,132 @@ You can start from a [demo request template](/templates/category/demo-request) a
 
 ## Lead capture best practices
 
-### 1. Keep the lead capture form short
+What makes one form bring in good leads while another sits empty? It usually comes down to these six things.
 
-Each extra field is one more reason to leave. Ask for what you need to take the next step and nothing more. If some questions only matter for certain leads, use conditional logic to show them only when an earlier answer calls for it.
+### 1. Ask only for what you need for the next step
 
-### 2. Track where each lead came from
+Each extra field is one more reason to leave.
 
-Add hidden fields for UTM tags, the page and the referrer. Without them, you can't tell which campaign brought in your best leads.
+A good test is to ask what you'd do with each answer. The remodeling company needs a name, an email, the type of project and a rough budget to send a first estimate. It doesn't need a street address until someone visits the house.
 
-### 3. Reply right after someone fills in the form
+If some questions only matter for certain leads, use conditional logic. That shows a question only when an earlier answer calls for it, so everyone else gets a shorter form.
 
-Don't end on a plain thank-you message if you can avoid it. Show a calendar, send the guide, or tell the lead exactly when they will hear back. An automatic email with the next step, sent right after submit, saves a round of emails.
+### 2. Keep track of where each lead came from
+
+Imagine 20 quote requests arrive this month, some from Google, some from an Instagram post and some from a paid ad. Which one should get more of your budget?
+
+You can only answer that if the form saved it. Add hidden fields for:
+
+- UTM tags
+- The page the form was on
+- The referrer, which is the site they came from
+
+Visitors never see these fields, so they don't make the form any longer.
+
+### 3. Reply while the lead is still thinking about it
+
+A plain "Thanks, we'll be in touch" leaves people guessing. Will it be an hour or a week?
+
+Give them something to do or expect instead:
+
+- Show a calendar where they can pick a time
+- Send the guide they asked for
+- Tell them exactly when they'll hear back
+
+An automatic email sent right after submit covers you when nobody is at their desk. It can repeat the next step and save everyone a round of emails.
 
 ### 4. Send each lead to the right person
 
-A lead that sits in a shared inbox waits. Send it to your CRM, alert the rep in Slack, or route it to the right person based on the answers. Our guide to lead qualification covers which answers to route on.
+A lead in a shared inbox waits, because everyone assumes someone else has it.
 
-### 5. Block spam on your forms
+You can avoid that by sending each lead to one named person, based on their answers. At the remodeling company, kitchens could go to one estimator and bathrooms to another. The form can also add the lead to your CRM and alert that person in Slack.
 
-Bots fill in public forms. Use spam protection, a honeypot field and disposable email blocking so your team only sees real people.
+***Pro tip:** If you get more leads than you can answer in a day, [lead scoring](/blog/what-is-lead-scoring) helps you see which ones to call first.*
 
-### 6. Take care of personal data
+### 5. Block spam before it reaches your team
 
-Say what you will do with their details, and don't add them to a newsletter they didn't ask for.
+Bots fill in public forms, and it doesn't take many fake leads before people stop trusting the real ones.
+
+Three things keep most of them out:
+
+- Spam protection, such as a check that runs when someone submits
+- A honeypot field, which is hidden from people, so only bots fill it in
+- Disposable email blocking, which turns away throwaway addresses
+
+### 6. Tell people what you'll do with their details
+
+People are more willing to share an email when they know what they'll get.
+
+One line near the button is enough: "We'll email your quote within two days." If you'd also like to send a newsletter, ask with a separate checkbox, and don't add people who didn't choose it.
 
 ## Common lead capture mistakes
 
-### 1. Asking for too much at first
+It's easy to slip into these, especially when a form was set up long ago and nobody has looked at it since:
 
-A long form on the first visit scares people off.
+- **Asking for too much at first.** A long form on a first visit scares people off. Save the detailed questions for the call.
+- **Having no follow-up plan.** Leads come in, and nobody owns them. Decide who replies before the form goes live.
+- **Using one form for every visitor.** A student, a partner and a buyer all get the same path. One question about why they're writing can send each to the right place.
+- **Losing campaign data.** Leads arrive with no record of where they came from, so you can't tell which ads to keep.
+- **Showing popups too soon.** A popup in the first second, before anyone has read a line, feels like a wall. Try waiting until people have scrolled for a bit.
 
-### 2. Having no follow-up plan
-
-Leads come in, and nobody owns them.
-
-### 3. Using one form for every visitor
-
-A student, a partner and a buyer all get the same path.
-
-### 4. Losing campaign data
-
-Leads arrive with no record of where they came from.
-
-### 5. Showing popups too soon
-
-A popup in the first second, before anyone has read a line, feels like a wall.
+If you recognize more than one, start with the follow-up plan. A form that asks too much still brings in a few leads, but leads that nobody answers are lost.
 
 ## Tools for lead capture
 
+You can build a basic form with almost any website builder. A dedicated tool helps once you want logic, popups, or a follow-up that runs without you.
+
+Here are five to look at, and what each one is good at.
+
 ### 1. Claritia
 
-[Claritia](/) is one platform for email, social, forms and campaigns. Each form answer starts a follow-up email workflow and sends the lead to your CRM.
+[Claritia](/) is one platform for email, social, forms and campaigns. It suits teams that want the form and the follow-up in the same place.
 
-Claritia builds a form from one sentence or by reading your website, and drafts the follow-up emails in your brand's voice for you to approve. You can also start from one of 1,000 templates.
+You can describe the form in one sentence, let Claritia read your website and build one, or start from one of 1,000 templates. It also drafts the follow-up emails in your brand's voice, and you approve them before they go out.
 
-You can show the form in the page, as a popup, a slide-in, a corner button or a side tab. Hidden fields, conditional logic and spam protection are on every plan, and Growth sends leads to HubSpot, Pipedrive, Attio and other CRMs. See [Claritia forms](/products/forms).
+Here's what that gives you for lead capture:
+
+- **Five ways to show a form:** In the page, as a popup, a slide-in, a corner button or a side tab.
+- **On every plan:** Hidden fields, conditional logic and spam protection.
+- **From Growth:** Leads go to HubSpot, Pipedrive, Attio and other CRMs.
+
+See how [Claritia forms](/products/forms) work.
 
 ### 2. HubSpot
 
-[HubSpot](https://www.hubspot.com/) is a customer platform for businesses of all sizes that want their marketing, sales and customer service teams to work from the same customer data. It is built around a shared CRM and adds separate products, called hubs, for marketing, sales, service, content, data management, and quotes and billing.
+[HubSpot](https://www.hubspot.com/) is a customer platform built around a shared CRM, so marketing, sales and customer service all work from the same customer data. It's a natural pick if your team already lives in HubSpot.
 
-Teams use it to capture leads with forms and chat, send email campaigns, manage deals, run a help desk, build web pages and set up AI agents. Its form builder, live chat and chatbot builder are free, and each form fill is added to the CRM. HubSpot lists conditional logic and multi-step forms as premium form features.
+Its form builder, live chat and chatbot builder are free, and each form fill is added to the CRM. HubSpot lists conditional logic and multi-step forms as premium form features.
+
+Beyond lead capture, you can add separate products, called hubs, for marketing, sales, service, content, data management, and quotes and billing.
 
 ### 3. OptinMonster
 
-[OptinMonster](https://optinmonster.com/) is a lead generation tool for website owners and marketers who want to turn more visitors into email subscribers, leads and sales. It builds popups, floating bars, fullscreen overlays, slide-ins, inline forms and spin-a-wheel coupon offers from templates in a drag-and-drop editor.
+[OptinMonster](https://optinmonster.com/) is a popup and form tool for websites. It suits sites with a lot of content that want to grow an email list.
 
-Campaigns show up based on rules such as exit intent, inactivity, scheduled dates, the page being viewed and past visitor behavior, and it includes A/B tests and conversion reports. It works on WordPress, Shopify and other sites.
+You can build popups, floating bars, fullscreen overlays, slide-ins, inline forms and spin-a-wheel coupon offers from templates. It works on WordPress, Shopify and other sites, and it includes A/B tests and conversion reports.
 
-Campaigns can also show based on time on site or scroll. Exit intent is on its Pro plan and up, and it suits content-heavy sites that want to grow an email list.
+Its strength is deciding when a form appears. You can set rules for:
+
+- Time on site or how far someone has scrolled
+- Inactivity or scheduled dates
+- The page being viewed and past visits
+- Exit intent, when someone is about to leave (on the Pro plan and up)
 
 ### 4. Tidio
 
-[Tidio](https://www.tidio.com/) is a customer service platform for online stores and growing businesses that want to answer shoppers quickly and turn chats into sales. Its AI agent, Lyro, answers questions from the company's own help content and product catalog across live chat, email, WhatsApp, Instagram and Messenger, and hands harder cases to a person.
+[Tidio](https://www.tidio.com/) captures leads through chat. It's a customer service platform for online stores and growing businesses that want to answer shoppers quickly.
 
-Tidio also offers a shared inbox, ticketing, a live chat widget and no-code Flows that greet visitors, collect contact details and send data to other tools. In the chat window, Flows can take a quote request as well as a visitor's details, and the free plan includes a small number of conversations each month.
+Its no-code Flows greet visitors, collect contact details, take quote requests in the chat window and send the data to other tools. The free plan includes a small number of conversations each month.
+
+Tidio also has an AI agent called Lyro. It answers questions from your own help content and product catalog across live chat, email, WhatsApp, Instagram and Messenger, and hands harder cases to a person.
 
 ### 5. Typeform
 
-[Typeform](https://www.typeform.com/) is an online form builder for marketing, product, HR, and customer teams that want forms, surveys, and quizzes people actually finish. It builds conversational forms that adapt to each answer, can draft and brand a form from a written prompt, and accepts video and audio replies.
+[Typeform](https://www.typeform.com/) is an online form builder that shows one question at a time, which can make a lead form feel like a chat.
 
-Responses can go to tools like HubSpot, Google Sheets, and Notion, take Stripe payments, book Calendly meetings, and feed AI summaries of themes and sentiment. It shows one question at a time, which can make a lead form feel like a chat. It has a free plan, and conditional logic starts on its Basic plan.
+It can draft and brand a form from a written prompt, and it accepts video and audio replies. Responses can go to tools like HubSpot, Google Sheets and Notion, and forms can take Stripe payments or book Calendly meetings.
+
+It has a free plan with conditional logic, though it stops at 10 responses a month.
 
 For a full comparison with prices, see our list of the [best lead capture software](/blog/best-lead-capture-software).
 
@@ -189,8 +276,10 @@ As fast as you can. A lead that just filled in your form is thinking about the p
 
 ## Get started with Claritia
 
-Keep the form short and give the next step right away. Build a form that saves every answer with its source and starts a follow-up email the moment a lead submits.
+The bottom line: keep the form short, save where each lead came from, and reply right away.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first lead capture form and send your first lead to your CRM today.
+If you'd like all three in one place, Claritia can build the form, keep the source with every answer, and start a follow-up email the moment someone submits.
 
-You can also browse [lead generation templates](/templates/category/lead-generation) or see how [Claritia forms](/products/forms) work.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first lead capture form and send its first follow-up email today.
+
+Not ready to build one yet? Browse the [lead generation templates](/templates/category/lead-generation) for ideas, and borrow the questions you like.

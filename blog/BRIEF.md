@@ -31,7 +31,8 @@ Resend, Postmark or Amazon SES when you only need an API; MailerLite, Brevo or K
 - A plan is one flat price for one workspace, and each client brand needs its own workspace. Price agencies at one plan for each
   client, and never put several client brands on one plan.
 - Connections to other tools (Shopify, HubSpot, Mailchimp and so on) start on Growth, and Salesforce is on Scale only. The trial has
-  CSV upload, webhooks and Google Forms import, so never invite people to connect a tool during the trial.
+  CSV upload, webhooks and Google Forms import, so never invite people to connect a tool during the trial. That includes the banner: next to "free" or
+  "free for 30 days", promise forms, follow-up emails or social posts, and never a CRM, HubSpot or Google Sheets.
 - Cart reminders work for Shopify stores only: a workflow can start when someone begins a checkout and doesn't finish within
   an hour. There's no trigger for people who only viewed a product, and none for other store builders.
 - No made-up customers, quotes, studies, test results or numbers. A Review needs a real trial account and our own
@@ -121,8 +122,44 @@ lawyers? Is X worth it? How much does X cost? Which should you choose, X or Y? F
 - The section must match its heading, and no two main headings are the same.
 - Titles follow the same rule: "8 Best Typeform Alternatives in 2026: Features and Pricing", "Later Pricing 2027: Plans, Limits and Costs".
 
-**What else to copy from that guide:** answer the question in the first sentence under it, keep paragraphs to one to three
-sentences, explain a point with one everyday example, use bullets for things to check, and link to the next useful guide.
+**Three sizes of heading, three jobs** (this is how the Clio guide does it):
+- `##` names the topic: "What is lead capture?", "Lead capture best practices", "Typeform vs Jotform pricing".
+- `###` says the advice or the point in full, so someone who reads only the headings still learns something: "1. Ask only for what
+  you need for the next step", "2. Reply while the lead is still thinking about it". Avoid bare ones like "Length" or "Speed".
+- `####` is a short label for a detail: "Budget", "Do keyword research".
+
+## How to build a section (the owner's rule)
+
+Also from the Clio guide. We use its methods and never its sentences.
+
+**The opening**
+1. One sentence with what the reader wants and what it takes: "If you want X, you need Y."
+2. One or two short paragraphs with what's at stake and who the guide is for.
+3. `**By the end of this guide, you'll know:**` (or "comparison", "list") and three short bullets. It replaces any "Below, we cover…" line.
+4. The banner, then Key takeaways.
+
+**Each main section**
+1. **Answer straight away,** in one or two sentences. "Yes, up to a point." is a fine first paragraph.
+2. **Say why, or what the catch is,** in the next short paragraph.
+3. **Show it with the running example.** Pick one realistic reader near the top, say it's made up, and come back to them: "Going back
+   to the remodeling company…". Two to five times in an article is enough. In comparisons and lists, use the job the reader has.
+4. **Lead into a list with a sentence that ends in a colon:** "A visitor on your form is probably wondering:". Bullets are one line each,
+   or a bold label and one sentence. Questions in the customer's own words work well.
+5. **Close with what it means,** a tip, or one plain sentence that leads to the next section: "So what should the form ask?"
+
+**Paragraphs**
+- One to three sentences, and never more than about 55 words. One-sentence paragraphs are welcome, especially first in a section.
+- One idea in each. When a paragraph turns ("But…", "That's because…", "So…"), start a new one.
+- Three or more things in a row become bullets. Bullets that need three sentences each become paragraphs with `###` headings.
+- Never go more than about four paragraphs without a list, table, picture, example or tip.
+- No section under a `###` is a single flat line. Give the reason and an example, or make the whole group a bullet list.
+
+**Tips:** `***Pro tip:** One useful detail, and why it helps.*` on its own line, where the reader needs it. Two to four in an article, never
+right under a picture (it would become the caption). `**Remember:** …` works once for the point people forget.
+
+**A question inside the text** ("But how do you know which campaign it came from?") carries people along. Use a few, and answer each at once.
+
+**Model to copy:** `blog/posts/what-is-lead-capture.md`.
 
 ## Voice
 
