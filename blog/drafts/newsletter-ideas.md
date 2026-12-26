@@ -1,65 +1,56 @@
 ---
 title: 50 Newsletter Ideas for Any Business (2027)
-description: 50 newsletter ideas with a subject line to borrow and a social post to match, plus one finished newsletter you can copy and a 12-week plan to follow.
+description: 50 newsletter ideas with a subject line to borrow for each one, a finished newsletter you can copy, and a 12-week plan so you know what to send next.
 category: Email
 kind: email
 date: 2027-02-22
 ---
 
-The best newsletter ideas come from things your business already has: a customer's question, a mistake you fixed, a new product or a photo from the back room. The 50 ideas below turn that material into topics, and each one includes a subject line and a matching social post.
+You've typed "Hi everyone, we hope you're enjoying the spring." Now you're looking out of the window to check whether it's spring.
 
-The ideas are sorted into five groups: behind the scenes, educational, customers, sales and slow weeks. After them, you'll find a finished newsletter to copy and a 12-week plan that puts the ideas in order.
+That's how most business newsletters begin, and it's why a lot of them end there too. You know you should send something. Nothing happened this month, or nothing that feels like news.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to turn one of these ideas into a finished newsletter and a post for each network.
+But this morning a customer asked if they could claim their phone bill, and you wrote back four clear paragraphs without stopping to think. That was the newsletter. You just sent it to one person.
 
-## Key takeaways
+So most of these 50 newsletter ideas start from things that are already in your inbox, on your phone or in the back room. They're in five groups, and each one has a subject line you can borrow. We made up a small business for every group, because "share a customer story" is useless advice until you see whose story it is.
 
-- Start with your own inbox. A question that two people asked this week is a newsletter topic.
-- Cover one idea in each issue. It's quicker to write and easier to remember.
-- Send one selling email in every four. The other three give people a reason to keep opening.
-- Use each idea twice: once as an email, and again as a post for people who aren't on your list yet.
-- If you can't decide, start with idea 11.
+:::answer
+The best newsletter ideas are the questions customers already ask you, things that went wrong and got fixed, and stories only your business could tell. Choose one idea for each issue, give it a specific subject line, and sell something in about one issue out of four.
 
-## How to choose a newsletter idea
-
-Start from what happened this week, then pick the group that fits. This is faster than reading all 50 ideas each time.
-
-| What you have this week | Look in | Ideas |
-|---|---|---|
-| Something changed, broke or got built | Behind the scenes | 1 to 10 |
-| A customer asked a good question | Educational | 11 to 20 |
-| A customer did or said something worth sharing | Customers | 21 to 30 |
-| Something to sell, or a date coming up | Sales | 31 to 40 |
-| Nothing new | Slow weeks | 41 to 50 |
-
-Whichever idea you choose, give it a specific subject line. Each group below is written for one illustrative business, so you can see how the ideas read with details in them.
-
-:::compare
-left: A subject line that could be anyone's
-right: A subject line with a detail in it
-"February newsletter" | "Nine things to gather before tax season"
-"Exciting news from our team" | "A new class for nervous adults"
-"We value your feedback" | "Help us choose: gravel or bark?"
+- Something happened this week? See ideas 1 to 10.
+- Somebody asked you something? See 11 to 20.
+- A customer did something lovely, or complained? See 21 to 30.
+- You have something to sell? See 31 to 40.
+- Nothing at all? See 41 to 50.
 :::
+
+If you only have a minute, take idea 11. It works for everyone, and you've already written it.
 
 ## Behind-the-scenes newsletter ideas
 
-These ideas show people who they're buying from. They need almost no research, because you were there when they happened. The example business is Marrow Lane, a garden center.
+These are the easiest ones to write, since you were there. Our example is Marrow Lane, a garden center.
 
-| Idea | Subject line to borrow | The same idea as a post |
-|---|---|---|
-| 1. Something that went wrong, and the fix | We lost 200 tomato plants. Here's what we changed | The empty bench, and one line on what you learned |
-| 2. One person's working day | What Joan does before you arrive at 9 | Four photos from her morning |
-| 3. How you choose what you sell | Why we said no to three kinds of lavender | The one that made it, with the reason |
-| 4. A place customers never see | A look behind the greenhouse | A short walk-through video |
-| 5. How the business started | It began with a borrowed van | An old photo and the year |
-| 6. What you're building next | Why the main path is closed until April | A photo of the work, with the opening date |
-| 7. A tool you use every day | The $12 tool all of us carry | A close-up, and ask people to guess what it's for |
-| 8. A choice you haven't made yet | Help us choose: gravel or bark? | A photo of each option |
-| 9. Last month in numbers | 41 bags of compost, and what else sold in January | One number in large type |
-| 10. Someone who supplies you | The family who grows our roses | Their portrait, with their permission |
+**1. Something that went wrong.** *We lost 200 tomato plants. Here's what we changed.* People trust a business that admits to a bad night. You'll find this one written out in full further down.
 
-Idea 8 is a good first choice when you want replies, because it's easy to answer in one word. As a post, it could look like this:
+**2. One person's morning.** *What Joan does before you arrive at 9.* Your customers have no idea that somebody waters for two hours before the doors open. Four photos and a few lines will do.
+
+**3. Something you turned down.** *Why we said no to three kinds of lavender.* A no is more interesting than a yes. It shows that somebody was choosing.
+
+**4. A place customers never see.** *A look behind the greenhouse.* Don't tidy it first. They've already seen the tidy part.
+
+**5. How it all started.** *It began with a borrowed van.* Find the oldest photo you have. Bad haircuts help.
+
+**6. What you're building.** *Why the main path is closed until April.* You owe people an explanation for the fence anyway.
+
+**7. A tool you use every day.** *The $12 tool all of us carry.* Professionals have strong feelings about small, cheap objects, and everyone else loves to find out which ones.
+
+**8. A choice you haven't made yet.** *Help us choose: gravel or bark?* If you want replies, start here. Anyone can answer it in one word, standing in line at the bank.
+
+**9. Last month in numbers.** *41 bags of compost, and what else sold in January.* Three numbers are enough, and one of them can be silly.
+
+**10. Somebody who supplies you.** *The family who grows our roses.* Ask them for a portrait. They'll probably send your newsletter to everyone they know.
+
+Most of these work as a post as well. Here's what number 8 looks like on Facebook:
 
 :::post facebook
 from: Marrow Lane Garden Center
@@ -67,27 +58,35 @@ when: Tuesday at 12:30
 We're rebuilding the main path, and we can't agree on the surface.
 Gravel drains well and crunches underfoot. Bark is softer, and it needs topping up.
 Which would you rather walk on? We'll decide on Friday.
-pop: chat | A question people can answer | One word is enough
 :::
+
+The "we'll decide on Friday" is important. People answer a question faster when they can tell that somebody is waiting for it.
 
 ## Educational newsletter ideas
 
-Useful emails get saved, and readers remember who sent them when a bigger job comes up. Teach one thing at a time. The example business is Pell & Daughters, a bookkeeping firm.
+Teach one small thing, and people will remember who taught them when the big job comes along. Our example is Pell & Daughters, who do the books for small businesses.
 
-| Idea | Subject line to borrow | The same idea as a post |
-|---|---|---|
-| 11. A question you got twice this week | "Can I claim my phone bill?" | The question on a card, the answer in the caption |
-| 12. A tip that takes five minutes | Do this before you close the laptop on Friday | The tip, read out by a person |
-| 13. A common mistake, and how to fix it | The receipt most people throw away | A photo of the receipt |
-| 14. A checklist for one job | Nine things to gather before tax season | The list as a picture people can save |
-| 15. A confusing word, explained | What "accrual" means, in two sentences | The word, then the two sentences |
-| 16. A before and after | From a shoebox to one tidy page | Both photos |
-| 17. Two ways to do the same thing | Spreadsheet or software? How to choose | One line for each option |
-| 18. A how-to with pictures | Read a balance sheet in four steps | One picture for each step |
-| 19. A date worth writing down | Two tax dates to put in your calendar now | The two dates in large type |
-| 20. A belief that isn't quite right | Three things people believe about audits | One of the three, and invite guesses |
+**11. The question you got twice this week.** *"Can I claim my phone bill?"* If two people asked, twenty wondered. Copy your answer from the sent folder, take the names out, and use the question as the subject line.
 
-To find topics for this group, keep a list of the questions customers ask, with a count beside each one. Here is a week at the bookkeeping firm:
+**12. A tip that takes five minutes.** *Do this before you close the laptop on Friday.* Give it a day and a moment, so people can picture themselves doing it.
+
+**13. A common mistake.** *The receipt most people throw away.* Be kind about it. Some of your readers threw it away this morning.
+
+**14. A checklist for one job.** *Nine things to gather before tax season.* This is the kind of email that ends up on a fridge.
+
+**15. A confusing word.** *What "accrual" means, in two sentences.* Hold yourself to the two sentences. It's harder than it sounds, and it's why they'll read it.
+
+**16. A before and after.** *From a shoebox to one tidy page.* You don't need to say much. Everybody has a shoebox.
+
+**17. Two ways to do the same thing.** *Spreadsheet or software? How to choose.* Say honestly when the cheaper way is enough. People don't forget the person who told them to keep their money.
+
+**18. A how-to with pictures.** *Read a balance sheet in four steps.* One picture for each step, and only the steps they need.
+
+**19. A date to write down.** *Two tax dates to put in your calendar now.* It may be the shortest email you send all year, and the one they thank you for.
+
+**20. Something people get wrong.** *Three things people believe about audits.* Start with the one you believed yourself.
+
+You'll never run out of this group if you keep a tally of what customers ask. This is one week at Pell & Daughters:
 
 :::board
 title: Questions clients asked this week
@@ -96,31 +95,39 @@ Can I claim my phone bill? | 4 clients | +Next newsletter
 What should I gather for tax season? | 2 clients | #Idea 14
 Do I need software yet? | 2 clients | #Idea 17
 Can you resend my invoice? | 1 client | ~Just reply
-pop: search | The count picks the topic | Four people want the same answer
 :::
 
-Start with the question asked most often, and answer it the way you answered the customer. The subject line can be the question itself.
+That's three newsletters from five days of ordinary email. Nobody had to be creative.
 
-***Pro tip:** If you give advice on tax, law or health, add the date and the place it applies to. Readers may open a saved email a year later.*
+:::note If you give advice on tax, law or health
+Add the date and the place it applies to. Somebody will find your email in their inbox next year, after moving to another state, and do what it says.
+:::
 
-## Customer newsletter ideas
+## Newsletter ideas about your customers
 
-Your customers can be the subject of an issue as easily as you can. These ideas also bring in replies, photos and quotes that you can use again. The example business is The Long Table, a board game café.
+You don't have to be the main character every time. Our example is The Long Table, a board game café.
 
-| Idea | Subject line to borrow | The same idea as a post |
-|---|---|---|
-| 21. One customer's story, with their permission | They met over a missing rulebook | Their photo and the first line |
-| 22. Your work out in the world | Our snack board was at a wedding on Saturday | The picture a customer sent |
-| 23. A complaint you acted on | You said the chairs were hard. You were right | The new chairs |
-| 24. A question for your readers | What should we play on Tuesdays? | The same question, with four choices |
-| 25. What people answered | You voted: Tuesday is now train game night | The winner |
-| 26. A customer's own tip | How Dev teaches a new game in five minutes | A clip of Dev doing it |
-| 27. Staff favorites | The game each of us takes on vacation | One person and one game a day |
-| 28. The thing everyone asks about | "What's that one with the tiny trains?" | The game, set up and ready to play |
-| 29. A thank-you with nothing to buy | A year of Tuesdays, thanks to you | A group photo |
-| 30. Five questions for a regular | Meet Alma, who has never lost at checkers | Her best answer as a quote |
+**21. One customer's story.** *They met over a missing rulebook.* Ask first, and let them read it before everyone else does.
 
-Some ideas lead to the next one. Ideas 24 and 25 work as a pair: ask a question in one issue, then share the answer in the following one. The café's vote gave it a second newsletter and a clear decision:
+**22. Your work out in the world.** *Our snack board was at a wedding on Saturday.* Customers send you these photos already. They're sitting in your messages.
+
+**23. A complaint you acted on.** *You said the chairs were hard. You were right.* This is my favorite of the fifty. The person who complained will show it to people.
+
+**24. A question for your readers.** *What should we play on Tuesdays?* Give them four choices. "Any thoughts?" gets you silence, because thoughts are work.
+
+**25. What they answered.** *You voted: Tuesday is now train game night.* Tell them the score. You've made a decision and a second newsletter out of one question.
+
+**26. A customer's own trick.** *How Dev teaches a new game in five minutes.* Your regulars know things about your product that you don't.
+
+**27. Staff favorites.** *The game each of us takes on vacation.* Everybody on the team writes two lines, and suddenly you've written nothing and the newsletter is finished.
+
+**28. The thing everyone asks about.** *"What's that one with the tiny trains?"* Use their words, even when the thing has a proper name.
+
+**29. A thank-you with nothing to buy.** *A year of Tuesdays, thanks to you.* You'll want to put a discount code at the bottom. Leave it out, or it turns into an advert that was being polite.
+
+**30. Five questions for a regular.** *Meet Alma, who has never lost at checkers.* Ask her about the time she nearly did.
+
+Ideas 24 and 25 belong together. Eighty people answered the café's question, and the result was good enough to print:
 
 :::board
 title: What should we play on Tuesdays?
@@ -129,195 +136,194 @@ Train games | 34 of 80
 Card games | 21 of 80
 Word games | 16 of 80
 Classics such as chess | 9 of 80
-pop: mail | One question, two newsletters | The result is next week's subject line
 :::
 
-Ask before you use someone's name, photo or words, and keep a record of the permission.
+Nine people want chess, and now they know about each other.
+
+Get a yes before you use anybody's name, photo or words, and keep the message where they said it.
 
 ## Sales newsletter ideas
 
-Most readers accept a selling email when it's clear, well timed and one of several. These ideas answer a buyer's question or name a real deadline. The example business is Otter Street Swim School.
+Selling to your list is fine. It's a business, and they know that. What wears people out is an email that sells and says nothing else. Each of these tells the reader something, too. Our example is Otter Street Swim School.
 
-| Idea | Subject line to borrow | The same idea as a post |
-|---|---|---|
-| 31. Something new, and who it's for | A new class for nervous adults | The teacher saying hello |
-| 32. A guide to choosing | Which class fits your child? A quick guide | Three questions to ask yourself |
-| 33. The reason behind one product | Why our goggles have two straps | A close-up of the straps |
-| 34. A need that's coming soon | Ten weeks until beach season | A countdown |
-| 35. First choice for readers | For this list first: Saturday places | A note that readers heard about it early |
-| 36. The last few, when it's true | Three places left on Thursday | The number left |
-| 37. A bundle that solves one problem | Everything for a first lesson, in one bag | The bag, unpacked on a towel |
-| 38. What happens after they buy | The first lesson, minute by minute | The pool before anyone arrives |
-| 39. The worry that stops people | "What if he cries?" He might. Here's what we do | The worry and your honest answer |
-| 40. A gift for someone hard to buy for | For the grandparent who says they need nothing | The gift, wrapped |
+**31. Something new, and who it's for.** *A new class for nervous adults.* Plenty of readers will see that subject line and skip it. The nervous adults won't.
 
-Idea 39 is worth using early, because it deals with a reason people haven't bought yet. The swim school's version is short and direct:
+**32. Help with choosing.** *Which class fits your child? A quick guide.* Three questions, and each answer points to one class.
 
-:::email
-from: Otter Street Swim School
-subject: "What if he cries?" He might. Here's what we do
-Hi Lena, many parents ask this before a first lesson, so here is the honest answer.
-Some children cry, usually in the first few minutes. The teacher stays beside them, and nobody has to get in until they're ready. You can sit at the edge the whole time.
-We have two places in the Saturday beginners' class. If you'd like to see one first, come and watch.
-button: Watch a lesson
-pop: heart | It answers the worry first | The offer comes after
+**33. The reason behind a product.** *Why our goggles have two straps.* There's a reason for everything you sell. You've just stopped noticing it.
+
+**34. A need that's on its way.** *Ten weeks until beach season.* Count back from the day people will wish they'd started.
+
+**35. A head start for your readers.** *For this list first: Saturday places.* A day is enough, as long as it's true. It's also the best reason to be on a list.
+
+**36. The last few.** *Three places left on Thursday.* Only when there are three. If there are three places left every single month, your readers can count as well.
+
+**37. A set that solves one problem.** *Everything for a first lesson, in one bag.* You're selling them ten minutes they don't have to spend thinking.
+
+**38. What happens after they buy.** *The first lesson, minute by minute.* People put off things they can't picture. Tell them where to park.
+
+**39. The worry that stops people.** *"What if he cries?" He might. Here's what we do.* Use this one early.
+
+**40. A gift for somebody difficult.** *For the grandparent who says they need nothing.* They always say that, and they mean it, which is what makes it hard.
+
+Number 39 is the best sales email most businesses never send, because it means saying the awkward thing out loud. Here it is for the swim school:
+
+:::copy The worry that stops people
+**Subject:** "What if he cries?" He might. Here's what we do
+
+Hi Lena,
+
+A lot of parents ask us this before a first lesson, usually in a low voice, so here's the honest answer.
+
+Some children cry, mostly in the first few minutes. The teacher stays right beside them, and nobody has to get in until they're ready. You can sit at the edge the whole time.
+
+We have two places in the Saturday beginners' class. If you'd rather see one first, come and watch. Bring him along, and he can throw a duck in.
+
+Otter Street Swim School
 :::
 
-Use idea 36 only when the number is real. Readers notice when "the last three places" appear every month.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to draft a sales email and the post that goes with it, then approve each one yourself.
+It would've been easier to write "Our friendly teachers make every child feel at home." Lena has read that on four other websites, and she still doesn't know what happens if he cries.
 
 ## Newsletter ideas for slow weeks
 
-When nothing is new, share something useful or enjoyable that doesn't depend on news. A short email in a slow week keeps your schedule intact. The example business is Brightwater, a picture framer.
+Some weeks have nothing in them. Send something small anyway, because skipping one issue makes it much easier to skip the next. Our example is Brightwater, a picture framer.
 
-| Idea | Subject line to borrow | The same idea as a post |
-|---|---|---|
-| 41. A few good links | Five things worth ten minutes this weekend | One link and why you liked it |
-| 42. A book or film the team enjoyed | The film our whole team recommends | The best line from it |
-| 43. Something good nearby | Where to see free art this month | A photo from your own visit |
-| 44. A small anniversary | Six years ago we framed a wedding veil | The veil, then and now |
-| 45. An old favorite, updated | Our most-read letter, with one correction | The correction |
-| 46. A short dictionary | Mats, mounts and museum glass, explained | One word a day for a week |
-| 47. A prediction for the year ahead | What we think you'll hang in 2027 | Your prediction, and ask for theirs |
-| 48. A quick quiz | Can you spot the real oak? | Two photos, answer tomorrow |
-| 49. A list of good things | Ten things we enjoyed this month | Your favorite of the ten |
-| 50. A plain letter | A short note from the workshop | The first paragraph |
+**41. A few good links.** *Five things worth ten minutes this weekend.* Say in one line why you liked each one. The line is the useful bit.
 
-One idea from this group can fill a whole week. This is idea 46 as one newsletter and three posts:
+**42. A film or book from the team.** *The film our whole team recommends.* If they can't agree, that's a better email.
+
+**43. Something good nearby.** *Where to see free art this month.* Go to one of them first, and take the photo yourself.
+
+**44. A small anniversary.** *Six years ago we framed a wedding veil.* Look through your old photos from this month. Something's in there.
+
+**45. An old favorite.** *Our most-read letter, with one correction.* They'll open it for the correction.
+
+**46. A tiny dictionary.** *Mats, mounts and museum glass, explained.* Every trade has ten words that customers nod at and don't understand.
+
+**47. A prediction.** *What we think you'll hang in 2027.* In December, write about how wrong you were. That's two.
+
+**48. A quiz.** *Can you spot the real oak?* Two photos now, and the answer in the next issue.
+
+**49. A list of good things.** *Ten things we enjoyed this month.* At least one of them should be lunch.
+
+**50. A plain letter.** *A short note from the workshop.* No pictures and no button. Write it as if it's going to one person you like, and some of them will write back.
+
+One quiet-week idea can keep you going for days. Brightwater's dictionary is a newsletter on Monday, and then each word gets a post of its own:
 
 :::week
-title: One short dictionary, four pieces
+title: One tiny dictionary, four pieces
 Mon | mail | Mats, mounts and museum glass, explained | 10:00
 Tue | instagram | What a mat does | 12:00
 Wed | instagram | What a mount does | 12:00
 Thu | instagram | When museum glass is worth it | 12:00
 :::
 
-The newsletter takes the most time to write. Each post then uses one paragraph of it.
+## A newsletter example you can copy
 
-## Example of a business newsletter
+This is idea 1, finished. The garden center's owner wrote it about a night he'd rather forget.
 
-Here is idea 1 as a finished newsletter from the garden center. Copy the structure and replace the details with your own:
+:::copy A mistake and its fix
+**Subject:** We lost 200 tomato plants. Here's what we changed
+**Preview:** The second batch is ready, and there's spare basil.
 
-> **Subject:** We lost 200 tomato plants. Here's what we changed
-> **Preview:** The second batch is ready, and there's spare basil.
->
-> Hi Nora,
->
-> Two weeks ago I opened the greenhouse and found 200 tomato seedlings lying flat in their trays. A vent had stuck open on the coldest night of the month.
->
-> We've since fitted a small alarm that rings my phone when the temperature in there drops below 45 degrees. It went off at 3 am last Tuesday, and I closed the vent before we lost anything.
->
-> The new batch is sturdy and ready to go home with you. If your nights still dip below 50, keep the plants by a sunny window for another week. They catch up quickly once it's warm.
->
-> **[See which tomatoes are ready]**
->
-> If you come by on Saturday, Joan is giving away the spare basil.
->
-> Theo
-> Marrow Lane Garden Center
+Hi Nora,
 
-It's about 130 words long, and each part has one job:
+Two weeks ago I opened the greenhouse and found 200 tomato seedlings lying flat in their trays. A vent had stuck open on the coldest night of the month.
 
-:::board
-title: What each part of the newsletter does
-columns: Part | What it says | Its job
-Opening | 200 seedlings lying flat | #Get attention
-Middle | A stuck vent, and an alarm | #Build trust
-Advice | Wait if nights dip below 50 | #Be useful
-Button | See which tomatoes are ready | #Sell
-Last line | Free basil on Saturday | #Give a reason to visit
-pop: check | One story, one button | Nothing competes with it
+I said a few things to the vent. Then we fitted a small alarm that rings my phone when it drops below 45 degrees in there. It went off at 3 am last Tuesday, and I got to the vent before we lost anything.
+
+The new batch is sturdy and ready to go home with you. If your nights still dip below 50, keep the plants by a sunny window for another week. They catch up quickly once it's warm.
+
+[See which tomatoes are ready]
+
+If you come by on Saturday, Joan is giving away the spare basil.
+
+Theo
+Marrow Lane Garden Center
 :::
 
-The advice about cold nights helps even a reader who buys nothing. That is what makes people open the next issue.
+There's one story, one piece of advice and one button. The part about cold nights is useful even to someone who'll never buy a tomato from him, and that's why they'll open the next one. And the basil gets people through the door who had no plans to be there.
 
-### How to turn a newsletter into social media posts
+Notice that he doesn't say "Exciting news from Marrow Lane" anywhere. A subject line works when it has a detail in it that nobody else could have written. "February newsletter" could come from your dentist.
 
-Take one line or one picture from the newsletter for each network, and change the wording to suit it. Here are three posts from the tomato story:
+### How to turn one newsletter into posts
+
+Take one line for each network, and change how you say it:
 
 - **LinkedIn:** "One stuck vent cost us 200 seedlings. The fix cost less than a tray of plants: an alarm that rings my phone. If something in your business has to work overnight, who finds out when it stops?"
 - **Facebook:** "The tomatoes are back. If your nights are still chilly, give them one more week by the window. Joan has spare basil on Saturday."
 - **X:** "We lost 200 seedlings to one stuck vent. Now an alarm rings my phone at 45 degrees. It has already saved the second batch once."
+- **Instagram:** a photo of the empty trays, and "200 seedlings, one cold night. The second batch is ready."
 
-Instagram needs a picture first and fewer words:
+Plenty of the people who follow you never joined the list, and the ones who see it in both places won't mind. We have more on this in our guide to [social media for small businesses](/blog/social-media-marketing-for-small-business), and the big studies on [the best times to post on Instagram](/blog/best-time-to-post-on-instagram) are worth a look if that's your main network.
 
-:::post instagram
-from: Marrow Lane Garden Center
-when: Thursday at 12:00
-photo: terracotta-pots
-These pots stood empty after one cold night took 200 seedlings. The second batch is ready.
-If your nights still drop below 50, keep them by a sunny window for one more week.
-:::
+## A 12-week newsletter plan
 
-Our guide to [social media for small businesses](/blog/social-media-marketing-for-small-business) covers what works on each network. If Instagram matters most to you, see what the large studies say about [the best times to post](/blog/best-time-to-post-on-instagram).
+Teach, tell a story, hand it to your customers, then sell. Repeat that three times and you have a quarter:
 
-## How to plan 12 weeks of newsletters
-
-Rotate four kinds of email so you never teach or sell two weeks in a row: teach something, tell a story, involve your customers, then sell. This plan uses 12 of the ideas above:
-
-| Week | Kind | Try idea |
+| Week | Kind | Idea |
 |---|---|---|
-| 1 | Teach | 11, a question you got twice |
-| 2 | Story | 1, a mistake and its fix |
+| 1 | Teach | 11, the question you got twice |
+| 2 | Story | 1, something that went wrong |
 | 3 | Customers | 24, a question for readers |
 | 4 | Sell | 31, something new |
 | 5 | Teach | 14, a checklist |
-| 6 | Story | 2, one person's day |
-| 7 | Customers | 8, a choice you haven't made yet |
+| 6 | Story | 2, one person's morning |
+| 7 | Customers | 23, a complaint you acted on |
 | 8 | Sell | 39, the worry that stops people |
 | 9 | Teach | 16, a before and after |
-| 10 | Story | 10, someone who supplies you |
+| 10 | Story | 10, somebody who supplies you |
 | 11 | Customers | 30, five questions for a regular |
-| 12 | Sell | 37, a bundle |
+| 12 | Sell | 37, a set that solves one problem |
 
-If you write once a month, the first four rows cover four months with the same balance.
+If once a week sounds exhausting, it probably would be. Send one a month, and the first four rows last you until summer.
 
-To plan the 12 weeks after that, keep one running note on your phone. Whenever a customer asks a question, thanks you or tells you a story, write down a few words. By week 12, you should have enough for the next set.
+Meanwhile, keep a note on your phone called "newsletter". When a customer asks something odd, or says thank you, or tells you a story at the counter, type five words into it. You'll be very grateful to yourself on the next blank Thursday.
 
-## How Claritia helps with writing newsletters
+## Write the newsletter and its posts with Claritia
 
-Finding the idea is often the quick part. Writing the email, designing it and turning it into posts takes longer.
+You've got the idea by now. What's left is the writing, the design and the four versions for four networks, and that's the part that eats the afternoon.
 
-In [Claritia](/platform/email), our own product, you describe the idea in a sentence or two. It drafts the newsletter in your colors and tone. If you ask for posts as well, it writes one each for LinkedIn, Instagram, X and Facebook and places them on a calendar.
-
-You edit the drafts, and nothing goes out until you approve it. Here are four posts written from one sentence about a coffee company's holiday blend:
+[Claritia](/platform/email) is our tool for that. You type the idea in a sentence or two, and it drafts the newsletter in your colors and your tone, along with posts for LinkedIn, Instagram, Facebook and X if you want them. Everything waits for your yes. This is what it wrote for a coffee company from one short line:
 
 ![Four social posts written in Claritia from one sentence about a holiday blend](/assets/blog/ui/ui-social-posts.webp)
 
-Growth costs $49 a month and includes 10,000 emails, enough for four newsletters a month to 2,500 people. If your list is smaller and a newsletter is all you need, a free plan may suit you better. [beehiiv](https://www.beehiiv.com/pricing) is free up to 2,500 subscribers, and [MailerLite](https://www.mailerlite.com/pricing) is free up to 250. We read both pages on December 22, 2026.
+It doesn't know about the vent, of course. You have to tell it what happened, and the better your sentence, the better the draft.
+
+Growth is $49 a month for 10,000 emails, which covers a weekly newsletter to 2,500 people. If you have a short list and only want to send the email, that's more than you need to pay.
+
+[beehiiv](https://www.beehiiv.com/pricing) is free up to 2,500 subscribers and [MailerLite](https://www.mailerlite.com/pricing) is free up to 250, as we read on both pages on December 22, 2026. And if you'd just like a nice design to start from, you can copy our [email templates](/email-templates) into any tool.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** with one idea from this page, and get a newsletter and four posts to edit.
+
+## Conclusion
+
+Open your sent folder and find the last time you explained something to a customer. Read it again. It's clear, it's friendly, and it sounds like you, because you weren't trying to write a newsletter.
+
+Take out the name, put the question in the subject line, and send it to everyone else. That's one down.
 
 ## FAQs about newsletter ideas
 
 ### What should I write about in my newsletter?
 
-Write about what your customers already ask you. Keep a list of questions for a week and you'll probably have a month of topics, in words your readers use themselves.
+Whatever customers ask you. Write their questions down for one week, in their words, and you'll likely have a month of topics.
 
 ### How often should a business send a newsletter?
 
-Choose a schedule you can keep in a busy month. For many small teams that's every two weeks or once a month, and you can add more later.
+As often as you can manage in a bad month. For most small teams that's once a month or every two weeks. It's easier to add an issue later than to explain where you've been since March.
 
 ### How long should a newsletter be?
 
-Long enough to cover one idea. The example above is about 130 words. If a story needs more room, put the start in the email and link to the rest.
+Long enough for one idea. The tomato story above is about 130 words. If you have more to say, put the beginning in the email and link to the rest.
 
-### Can I use my newsletter as social media posts?
+### Can I reuse my newsletter as social media posts?
 
-Yes, and it saves time. Use one line or one picture for each post, because people who are scrolling rarely stop for a full letter.
+Yes, and you should. Take one line or one photo for each post, since somebody who's scrolling won't stop for the whole letter.
 
 ### How do I write a good newsletter subject line?
 
-Say what's inside as plainly and specifically as you can. "Nine things to gather before tax season" tells readers more than "February newsletter," so it gives them a reason to open.
+Say what's inside, with one detail that could only be yours. "Nine things to gather before tax season" gets opened by people with a tax season coming up, which is exactly who it's for.
 
-### Do I need pictures in a newsletter?
+### Do I need pictures in my newsletter?
 
-No. One good photo helps when you have something to show, and a plain letter from a real person works well without any.
-
-## Get started with Claritia
-
-Open your inbox and find the last question a customer sent you. Write the answer as if you were replying to that person, then use the question as the subject line. That is idea 11, and it's ready to send.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and paste that answer in. You'll get an email and four posts to review, with 30 days to decide.
-
-If you'd rather start from a design, our [email templates](/email-templates) include newsletters you can copy into any tool.
+No. A good photo helps if you have something to show. A plain letter from a real person does very well without one, and nobody has ever missed the stock photo of a handshake.

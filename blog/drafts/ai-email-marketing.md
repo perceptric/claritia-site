@@ -6,25 +6,25 @@ kind: email
 date: 2027-05-10
 ---
 
-AI email marketing is the use of AI to draft, shorten, plan and test the emails you send to customers. It works well when you supply the facts and a person checks every email before it goes out. Without those two steps, AI fills the gaps with details that sound right and may be wrong.
+You type "write an email about our peonies" into a chat window, and a few seconds later there it is. It's polite. It's spelled correctly. It says your flowers are loved by over 10,000 customers.
 
-This guide shows which email jobs to hand over, corrects a flawed AI draft line by line, and gives you a 12-point check, a prompt to copy and current prices for six tools.
+You have one shop, a van and a cooler that hums. You'd like to meet these 10,000 people.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to get an email drafted in your brand that can't go out until you've approved it.
+That's the thing to understand about AI email marketing. The writing is good, often better than what you'd manage at six in the evening. But the AI has never been to your shop. Wherever you leave a gap, it puts in something likely, in the same confident voice, and it doesn't tell you which bits those were.
 
-## Key takeaways
+So the trick is to give it the facts before it starts, and to read what comes back as if a charming stranger had written it. One had. This guide shows you how to do both, starting with those peonies.
 
-- Let AI write the first draft, suggest subject lines and shorten text. Keep the facts, the promises and the final read for yourself.
-- AI tends to invent details that sound plausible, such as a customer count or a delivery promise. Check those lines first.
-- A good prompt lists the facts and tells the AI to ask when something is missing.
-- The full check takes about ten minutes at first, and less once you know it.
-- Most email tools now include some AI, but it can sit on a higher plan. Compare the plans before you pay.
+:::answer
+AI email marketing means using AI to draft, shorten, plan and test the emails you send to customers. It saves the most time on first drafts and subject lines. You supply the facts, and a person checks every email before it's sent.
 
-## Common problems with AI marketing emails
+- Good jobs for AI: first drafts, subject lines, cutting, planning a series.
+- Bad jobs for AI: prices, dates, customer quotes, apologies.
+- The most useful line in any prompt: "If you need something I haven't given you, ask me."
+:::
 
-Most problems come from missing information. When a prompt leaves something out, the AI writes a likely answer and gives no sign that it guessed.
+## What goes wrong in an AI marketing email
 
-Here is an example we'll use throughout. The details are illustrative. Larkspur Flowers is a small flower shop that delivers locally. The owner, Jo, asks a chat tool to "write an email about our peonies" and gets this:
+We've made up a flower shop called Larkspur, owned by Jo, who delivers locally. This is the email she got back:
 
 :::email
 from: Larkspur Flowers
@@ -33,90 +33,120 @@ Dear {{first_name}},
 In a world of ordinary flowers, our peonies stand out. Loved by over 10,000 customers, they last up to three weeks in a vase and make the perfect gift.
 Order by Friday, June 12 for free delivery anywhere in the city.
 button: Shop now
-pop: search | Six lines to fix | The AI had no facts to work from
 :::
 
-The email is tidy and polite. It also contains six problems, and most of them would reach customers as false promises:
+At first glance you'd send it. Have another look, because there are six things wrong with it, and most of them are promises Jo would have to keep:
 
-| The line | What's wrong | The fix |
+| The line | What's wrong with it | What to do |
 |---|---|---|
-| "Re: your flower order" | It pretends to be a reply. Readers feel tricked, and US law asks for honest subject lines | Say what's inside |
-| "Dear {{first_name}}" | Anyone without a saved name will see the code or a gap | Set a fallback, such as "there" |
-| "Over 10,000 customers" | The AI made it up | Use a number you can prove, or none |
-| "Up to three weeks" | Cut peonies usually last about a week | Ask the person who knows flowers |
-| "Friday, June 12" | June 12, 2027 is a Saturday | Check dates against a calendar |
-| "Anywhere in the city" | The shop delivers within five miles | State the real limit |
+| "Re: your flower order" | It pretends to be a reply. People feel tricked, and US law asks for honest subject lines | Say what's inside |
+| "Dear {{first_name}}" | If you don't have someone's name, they get a gap, or the code | Set a fallback, such as "there" |
+| "Over 10,000 customers" | Invented | Use a number you can prove, or no number |
+| "Up to three weeks" | Jo's last about a week | Ask the person who sells them |
+| "Friday, June 12" | June 12, 2027 is a Saturday | Look at a calendar |
+| "Anywhere in the city" | Jo delivers within five miles | Say five miles |
 
-Here is the same email after Jo supplied the facts and corrected the draft:
+The three weeks is the expensive one. Someone buys a bunch for a dinner twelve days away, because the email said so, and then Jo has a conversation about brown petals.
 
-:::email
-from: Jo at Larkspur Flowers
-subject: The first peonies came in this morning
-Hi Carmen, the first peonies of the year arrived today from a grower twenty minutes away. They're still in bud, so stand them in cool water. They'll open over a couple of days, then last most of a week.
+None of this happened because the AI is stupid. Jo gave it six words and expected an email. The rest had to come from somewhere.
+
+Here's the same email after she wrote down what she knew:
+
+:::copy The peony email, with real facts in it
+**Subject:** The first peonies came in this morning
+
+Hi Carmen,
+
+The first peonies of the year arrived today, from a grower twenty minutes away. They're still in bud, so stand them in cool water. They'll open over a couple of days and then last most of a week.
+
 Five stems are $24. Order by 8 pm on Thursday, June 10, and we'll deliver on Friday, free within five miles of the shop.
+
 We'll have them for about three weeks.
+
 Jo
-button: Order five stems
-pop: check | Every fact came from Jo | Price, date, distance and care
+
+[Order five stems]
 :::
 
-The second version is more useful because each sentence tells Carmen something true about this shop. It also gives her one thing to do and a clear deadline.
+It's less grand, and I'd buy those. The grower twenty minutes away does more for the peonies than "stand out in a world of ordinary flowers" ever could, and no AI could have known about him.
 
-## Email marketing tasks AI can do
+## Which email jobs to give to AI
 
-AI is a good fit for work on wording and structure. It is a poor fit for anything that depends on facts, stock or a customer's feelings.
+Hand over the wording. Keep anything that has to be true.
 
-| Job | Hand it over? | Why |
+| Job | Give it to AI? | Why |
 |---|---|---|
-| First draft from your notes | Yes | Fixing a draft is faster than starting from a blank page |
-| Ten subject lines | Yes | Most will be average, and one may be better than yours |
-| Making it shorter or warmer | Yes | This is where AI is strongest |
-| Planning a series of emails | Yes, then edit | It suggests a sensible order, and you know which steps your customers need |
-| Choosing who gets it | Yes, then check | Describe the group in plain words, then read a few names before you trust it |
-| Explaining last month's results | Yes, with care | Compare any number it quotes with the report |
-| Prices, dates and stock | No | It can't know them unless you tell it |
-| Customer quotes and stories | No | It can write a convincing one that never happened |
-| Apologies and bad news | No | These need a person's judgment, and readers can tell when nobody applied any |
+| A first draft from your notes | Yes | It's easier to fix a page than to fill one |
+| Ten subject lines | Yes | Eight will be dull, and one may be better than yours |
+| Making it shorter or warmer | Yes | This is what it does best |
+| Planning a series of emails | Yes, then edit | It suggests a sensible order. You know which step your customers don't need |
+| Choosing who gets it | Yes, then check | Describe the group in plain words, then read some of the names |
+| Explaining last month's results | Carefully | Compare each number with the report |
+| Prices, dates and stock | No | It only knows them if you tell it |
+| Customer quotes and stories | No | It'll write you a lovely one that never happened |
+| Apologies and bad news | No | People can tell when nobody was sorry |
 
-One rule covers the whole table: AI can decide how something is said, and you decide what is said. In practice, one email then moves through five steps:
+If you only try one of these, try the shortening. Paste in an email you wrote yourself and ask it to lose a third without dropping any facts. It has no feelings about your second paragraph, which is more than you can say.
 
-:::steps
-title: One AI email, from facts to send
-list | Write down the facts | You, two minutes
-pen | Draft the email | AI
-check | Run the 12 checks | You, about ten minutes
-mail | Send yourself a test | Open it on your phone
-send | Approve the send | You
+## How to write an AI prompt for a marketing email
+
+Most disappointing drafts start with a one-line request. You wouldn't brief a new colleague by saying "peonies" and walking off, although it's been done.
+
+This takes about two minutes to fill in:
+
+:::copy The prompt
+Write one marketing email.
+
+**Who it's for:** people who bought flowers from us last spring.
+**The one thing to say:** peonies are in, for about three weeks.
+**Facts you may use:** they arrived this morning, still in bud, from a grower twenty minutes away. In cool water they open over a couple of days, then last most of a week. Five stems for $24. Order by 8 pm on Thursday, June 10, for delivery on Friday, June 11. Free within five miles.
+**The button:** Order five stems.
+**How we sound:** friendly, short sentences. We never say "stunning" or "blooms."
+**Length:** under 120 words.
+
+Use only the facts above. If you need something I haven't given you, ask me before you write. Give me five subject lines that say what's inside.
 :::
+
+The last paragraph does the heavy lifting. Without it, the AI fills a gap by guessing. With it, you get a question like "What should I say to people who live farther than five miles away?", and that's a very good question. Jo hadn't thought about them. They can collect from the shop, which is open until 6 on Friday, and now the email says so.
+
+After a couple of rounds, you can make it better still:
+
+- **Show it two emails you were happy with.** They teach your style faster than "friendly but professional", which describes everyone.
+- **Ban words by name.** "Never say stunning" works. "Sound natural" doesn't, because it thinks it already does.
+- **Save the whole thing.** Next month only the facts change, and the two minutes become one.
 
 ## How to check an AI email before you send it
 
-Run these 12 checks on every draft, in this order. The list works with any tool, and it catches human mistakes too.
+It takes about ten minutes the first time, and less once you know what you're looking for. Go in this order, because there's no point polishing a sentence that turns out to be false.
 
-| | Check | How to do it quickly |
-|---|---|---|
-| 1 | Every number is right | Find the source of each price, percentage and count |
-| 2 | Dates match weekdays | Open your calendar |
-| 3 | You can prove each claim | Delete "best," "loved by" and anything you couldn't show |
-| 4 | Quotes are real | If you can't name the customer, cut the quote |
-| 5 | You can keep the promises | Look for "free," "always," "anywhere" and "guaranteed" |
-| 6 | The right people get it | Open the group and read ten names |
-| 7 | Nobody gets it at a bad time | Leave out people who bought the item yesterday or have an open complaint |
-| 8 | The name tag has a fallback | Send a test to a contact with no first name |
-| 9 | Links go where they should | Press every button on your phone |
-| 10 | It sounds like you | Read it aloud and change any word you'd never say |
-| 11 | The subject and sender are honest | Ask whether the email delivers what the subject says |
-| 12 | People can unsubscribe | Look for a working link and your postal address |
+:::checklist The 12 checks
+- Every price, percentage and count has a source you can point to
+- Dates match their weekdays
+- You can prove each claim, or it's gone ("best" and "loved by" usually go)
+- Quotes come from customers you could name
+- You can keep every promise, especially "free", "always" and "anywhere"
+- You've opened the group and read ten names, and they're the right people
+- Nobody in it bought the item yesterday or has a complaint open
+- A test to a contact with no first name still reads well
+- Every button works, on your phone
+- You've read it aloud and changed whatever you'd never say
+- The email delivers what the subject line says
+- There's an unsubscribe link that works, and your postal address
+:::
 
-The last two are also legal and delivery requirements. The US [CAN-SPAM rules](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) ask for a true sender and subject, a postal address and an easy way to opt out. Google wants spam reports [kept under 0.1%](https://support.google.com/a/answer/14229414), and a misleading subject line sent to your whole list can push you over that.
+Number seven is the one nobody thinks of. A cheerful "Time to treat yourself" that lands an hour after someone wrote to you about dead roses isn't wrong in any way you could spot by reading it.
 
-### Ask the AI to list its own claims
+The last two are more than good manners. The US [CAN-SPAM rules](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) ask for an honest sender and subject, a postal address and an easy way out. Google wants spam reports [kept under 0.1%](https://support.google.com/a/answer/14229414). On a list of 2,000, that's two people. A subject line that starts with a fake "Re:" can find you two annoyed people before lunch.
 
-You can speed up checks 1 to 5 by asking the AI to separate your facts from its additions. Paste the finished draft back in with this request:
+### Make the AI point at its own guesses
 
-> List every fact, number, date, promise and claim in this email. Beside each one, write "you told me" or "I added this."
+This shortcut helps with the first five checks. Paste the finished draft back in, with this:
 
-Suppose Jo runs this on a second draft, one step before the finished version. The answer shows her where to look:
+:::copy Ask for the claims
+List every fact, number, date, promise and claim in this email. Beside each one, write "you told me" or "I added this."
+:::
+
+When Jo tried it on one of her in-between drafts, two lines came up that she'd read straight past:
 
 :::board
 title: Claims in the peony draft
@@ -126,91 +156,21 @@ Friday, June 11 | You told me | +Keep
 Free within five miles | You told me | +Keep
 Our most popular flower | I added this | -Cut
 Same-day replacements | I added this | -Cut
-pop: shield | Two claims nobody approved | Jo can't prove one or promise the other
 :::
 
-The AI can miss an item here, so treat this as a first pass and still read the email yourself.
+"Same-day replacements" sounds so reasonable. It would also have had Jo driving across town on Mother's Day with a single peony on the passenger seat.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to practice the 12 checks on a draft written from your own website.
+It can miss things, since it's the same AI that made them up. So use it to find the obvious ones, and then still read the email.
 
-## How to write an AI prompt for a marketing email
+## Does AI email marketing really save time?
 
-Give the AI the facts, the reader, the goal and the length. Most weak drafts come from a one-line request, which leaves the AI to guess everything else. This prompt takes about two minutes to fill in:
+Measure it for a month before you decide. You need two numbers: how long each email took you, from idea to sending, and how many people clicked.
 
-> Write one marketing email.
->
-> **Who it's for:** people who bought flowers from us last spring.
-> **The one thing to say:** peonies are in, for about three weeks.
-> **Facts you may use:** they arrived this morning, still in bud, from a grower twenty minutes away. In cool water they open over a couple of days, then last most of a week. Five stems for $24. Order by 8 pm on Thursday, June 10, for delivery on Friday, June 11. Free within five miles.
-> **The button:** Order five stems.
-> **How we sound:** friendly, short sentences. We never say "stunning" or "blooms."
-> **Length:** under 120 words.
->
-> Use only the facts above. If you need something I haven't given you, ask me before you write. Give me five subject lines that say what's inside.
-
-The last paragraph matters most. It tells the AI to ask for a missing fact, so you get a question where you would otherwise get a guess. With a gap in Jo's notes, the exchange might look like this:
-
-:::chat
-AI: You mention free delivery within five miles. What should I say to people who live farther away?
-You: They can collect from the shop. We're open until 6 on Friday.
-AI: Thanks. I'll add one line about collecting, with the 6 pm closing time.
-:::
-
-Three habits improve the drafts further:
-
-- **Show examples.** Paste in two emails you wrote and were happy with. They teach your style better than a list of adjectives.
-- **Ban specific words.** "Never say stunning" is easier to follow than "sound natural."
-- **Save the prompt.** Keep the reader, tone and length, and replace only the facts next time.
-
-## Email marketing tools with AI
-
-You can start with a general chat tool such as ChatGPT or Claude and paste the result into your email tool. An email tool with AI built in saves the copying, and it already holds your list.
-
-These are the cheapest paid plans on which each tool lists AI writing. We read the prices on December 22, 2026:
-
-| Tool | Plan with AI writing | Price a month | Good to know |
-|---|---|---|---|
-| [Brevo](https://www.brevo.com/pricing/) | Starter | $9, from 5,000 emails | Automations start one plan up |
-| [GetResponse](https://www.getresponse.com/pricing) | Starter | $19 at 1,000 contacts | Unlimited emails, one automation |
-| [Mailchimp](https://mailchimp.com/pricing/marketing/) | Standard | $20 at 500 contacts | The cheaper Essentials plan doesn't have it |
-| [Klaviyo](https://www.klaviyo.com/pricing) | Email | $20 at 500 profiles | Includes $10 of AI use each month |
-| [ActiveCampaign](https://www.activecampaign.com/pricing) | Plus | $49 at 1,000 contacts, billed yearly | 50 AI credits a month |
-| [Claritia](/pricing) | Growth | $49 for 10,000 emails | 1,000 AI credits. A small change uses one |
-
-All of these are month-to-month prices except ActiveCampaign's. The tools also charge for different things, so compare them at your own size. Brevo and Claritia price by emails sent, and the other four price by contacts.
-
-Use your main need to narrow the list:
-
-- **The lowest price for a simple newsletter:** Brevo Starter or GetResponse Starter.
-- **An online store:** Klaviyo, which is built around customer data.
-- **Emails, social posts and forms drafted together:** Claritia. It's our product, so weigh that when you compare.
-
-For AI tools beyond email, see our roundup of [AI marketing tools](/blog/ai-marketing-tools).
-
-## How Claritia helps with AI email marketing
-
-[Claritia's AI](/platform/ai) can make mistakes, as any AI can. Two parts of the product make them easier to catch.
-
-**It keeps notes you can read and change.** Claritia learns your tone, your colors and who you write for from your website, and saves them on a page. When a note is wrong, you correct it once and later drafts use the corrected version. These notes belong to a coffee company:
-
-![Claritia's notes page, listing how a brand sounds, who it writes for and its plans for spring](/assets/blog/ui/ui-ai-notes.webp)
-
-**It can't send without approval.** Before an email goes out, an owner sees the subject, the audience and the time, and has to approve it. That is the right moment to run the 12 checks.
-
-You can also use Claritia from Claude or ChatGPT to write emails and check how they performed. The approval and the sending stay in Claritia. If a chat tool and a simple monthly newsletter already work for you, you don't need to change anything.
-
-## How to measure AI email marketing
-
-Run a one-month trial and track two things: the time each email takes, and the clicks it gets.
-
-- **Time.** Record how long each email takes from idea to send. If editing takes as long as writing used to, add more facts to your prompt.
-- **Clicks.** Send your version to half of a test group and the AI's version to the other half. Repeat this a few times before you decide, because one email can be a fluke.
-
-Many email tools can run the split for you. This A/B test in Claritia compares two subject lines, then sends the better one to everyone else:
+For the clicks, split a small part of your list in half. One half gets the email you wrote, the other half gets the AI's. Many email tools can do the split for you. This is what one looks like in Claritia, with two subject lines and the better one going to everybody else:
 
 ![An A/B test in Claritia comparing the clicks on two subject lines](/assets/blog/ui/ui-email-ab-test.webp)
 
-After a month, put the results in one place. These are illustrative numbers for Larkspur, with 200 people in each half:
+Jo's month could look like this, with 200 people in each half. The numbers are invented, like the shop:
 
 :::board
 title: Larkspur's month of testing
@@ -218,43 +178,81 @@ columns: Email | Jo's version | AI version | Time saved
 Peonies are in | 14 of 200 | 18 of 200 | 35 min
 Father's Day orders | 22 of 200 | 20 of 200 | 25 min
 Summer opening hours | 9 of 200 | 10 of 200 | 30 min
-pop: chart | 90 minutes saved | Clicks stayed about the same
 :::
 
-The clicks come to 45 for Jo's versions and 48 for the AI's, which is too close to call. The time saved is clear. On these numbers, Jo would keep using AI for first drafts and keep testing.
+Add up the clicks and it's 45 for Jo and 48 for the AI. That's a draw. Please don't let anyone tell you that three clicks is a trend.
 
-Watch replies as well. If fewer people write back, the emails may have become accurate but generic. Add more detail that only you could know.
+The 90 minutes are real, though. So she'd keep the AI for first drafts, and spend some of the time she's won on the grower and the cool water, which are the parts people read.
+
+Keep an eye on replies as well. If people used to write back and now they don't, your emails may have become correct and a bit empty. Put more of the odd, specific things back in.
+
+## AI email marketing tools and prices
+
+You don't need a special tool to start. ChatGPT or Claude and some copying and pasting will do for one newsletter a month. An email tool with AI inside saves you the pasting, and it already has your list.
+
+Watch which plan the AI is on. It's often missing from the cheapest one. These are the lowest paid plans where each company lists AI writing, as we read them on December 22, 2026:
+
+| Tool | Plan | Price a month | Good to know |
+|---|---|---|---|
+| [Brevo](https://www.brevo.com/pricing/) | Starter | $9, from 5,000 emails | Automations start one plan up |
+| [GetResponse](https://www.getresponse.com/pricing) | Starter | $19 at 1,000 contacts | Unlimited emails, one automation |
+| [Mailchimp](https://mailchimp.com/pricing/marketing/) | Standard | $20 at 500 contacts | The cheaper Essentials plan has no generative AI |
+| [Klaviyo](https://www.klaviyo.com/pricing) | Email | $20 at 500 profiles | $10 of AI use included each month |
+| [ActiveCampaign](https://www.activecampaign.com/pricing) | Plus | $49 at 1,000 contacts, billed yearly | 50 AI credits |
+| [Claritia](/pricing) | Growth | $49 for 10,000 emails | 1,000 AI credits a month. A small change uses one |
+
+ActiveCampaign's is the yearly price, and the others are month to month. Brevo and Claritia charge by emails sent, while the rest go by the size of your list, so work out your own numbers before you believe a table. Including this one.
+
+If the tool you're already paying for has AI in it, use that and buy nothing. If you're choosing from scratch:
+
+- **You want a cheap, simple newsletter:** Brevo or GetResponse.
+- **You run an online store:** Klaviyo, because it's built around customer data.
+- **You want the email, the posts and the form drafted together:** Claritia. We make it, so weigh that as you like.
+
+There's more to AI than email, and we've rounded up the rest in our list of [AI marketing tools](/blog/ai-marketing-tools).
+
+## How Claritia handles the guessing
+
+[Claritia's AI](/platform/ai) makes mistakes too. It's the same kind of technology, and we'd be wary of anyone who says theirs doesn't. What we could do is make the mistakes easier to catch, in two places.
+
+The first is before it writes. Claritia reads your website, works out how you sound, what your colors are and who you write for, and keeps all that on a page you can open. If it has decided that you're "playful" and you're a funeral home, you change the word once and it's fixed from then on. Here are the notes for a coffee company:
+
+![Claritia's notes page, listing how a brand sounds, who it writes for and its plans for spring](/assets/blog/ui/ui-ai-notes.webp)
+
+The second is before it sends. An owner sees the subject, the audience and the time, and has to say yes. If nobody does, nothing goes out. It's a good moment for the 12 checks, because Claritia can't tell you that peonies don't last three weeks. You're still the florist.
+
+You can also write emails and look at results from inside Claude or ChatGPT, and the approval stays in Claritia. There's no free plan, only a 30-day trial. If a chat window and one newsletter a month are working for you, you don't need us yet.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** with the prompt from this page, and run the 12 checks on what comes back.
+
+## Conclusion
+
+Give it the facts, tell it to ask, and read the result like you don't trust it. The reading is the part you'll want to skip, usually on the day the draft says three weeks.
+
+Before you write a new one, take the last email you sent and put it through the 12 checks. You wrote that one yourself, and I'd still bet on a wrong weekday or a dead link. After that, a good candidate for your first AI draft is the email new subscribers get, and our [welcome email examples](/blog/welcome-email) will give you something to feed it.
 
 ## FAQs about AI email marketing
 
 ### How do I use AI for email marketing?
 
-Start with one regular email, such as a monthly newsletter. Give the AI your facts and an example of your style, ask for a draft and five subject lines, then run the 12 checks before you send.
+Start with one email you send regularly, such as your newsletter. Give the AI your facts and an email you liked, ask for a draft and five subject lines, and check the draft before you send it.
 
 ### Can AI send marketing emails on its own?
 
-Some tools can be set up that way. Choose one where a person approves each send, because a mistake in an email reaches everyone at once and can't be taken back.
+Some tools can be set up that way. I'd keep a person in between. A typo on your website can be fixed in a minute, but an email that went to everybody stays sent.
 
 ### Do AI-written emails go to spam?
 
-Inboxes mostly look at who is sending, how many people complain and how easy it is to unsubscribe. Dull or misleading emails earn complaints whoever writes them, so an honest subject line is good protection.
+Inboxes care mostly about who's sending, how many people complain and how easy it is to leave. A dull or misleading email earns complaints whoever wrote it.
 
-### Is it safe to put customer data into an AI email tool?
+### Is it safe to put customer data into an AI tool?
 
-Read the tool's data terms first, and share as little as you can. "People who bought twice last year" is enough for a good draft. The AI doesn't need names and addresses to write it.
+Read the tool's data terms first, and give it as little as you can. "People who bought twice last year" is all it needs to write a good email. It doesn't need to know who they are.
 
-### Can AI write emails in your brand voice?
+### Can AI write in my brand's voice?
 
-It can get close when it has real examples and a short list of words you never use. Expect to make corrections for the first few emails.
+It gets close if you show it real examples and tell it which words you never use. The first few drafts will need fixing, and after that you'll mostly be adding details.
 
 ### What's the best AI tool for email marketing?
 
-It depends on what you already have. If your current plan includes AI writing, start there. Klaviyo suits online stores, and Claritia fits small teams that want emails, posts and forms drafted together.
-
-## Get started with Claritia
-
-Take the last email you sent and run the 12 checks on it. It's a safe way to learn the list, and you may find something to fix before the next send. Then fill in the prompt for your next email.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** with the filled-in prompt from this page, and compare its draft with your own.
-
-A good email to improve next is the one new subscribers receive first. Our [welcome email examples](/blog/welcome-email) give you a starting point to put into the prompt.
+The one you already pay for, if it has AI writing. After that, Klaviyo suits online stores, and Claritia suits small teams that want the emails, posts and forms from one idea.

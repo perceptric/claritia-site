@@ -6,63 +6,52 @@ kind: form
 date: 2027-05-24
 ---
 
-To build an email list from zero, give people one good reason to join, put a short sign-up form where they already look, and ask them directly. The form and page take a day or two to set up. The asking continues for as long as you want the list to grow.
+The first person on every email list is you, checking that the form works. The second is somebody who loves you.
 
-This guide covers each part in order: the offer, the form, the sign-up page, where to place them, and how to reach your first 100 subscribers in 30 days. Every piece comes with copy you can adapt.
+Then nothing happens for a while. The form sits at the bottom of your website, it says "Sign up for our newsletter", and three weeks later the count is still two. So you start to wonder about the color of the button.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to make the form, the page and the posts from one sentence, and keep every sign-up in one list.
+It's almost never the button. Nobody wakes up wanting a newsletter. They want their bike to stop squeaking, and they'd hand over an email address for that without thinking twice. Once you know what you're offering, building the list is mostly asking: people you know first, then strangers.
 
-## Key takeaways
+This guide takes you from two people to a hundred in about a month. We'll follow Kofi, who fixes bikes in people's driveways. He and his business, Switchback, are made up. He has a website, nine years of customers in his phone, and no list.
 
-- Write the offer first. If you can't say in one line what people get, the form can't either.
-- Your first 20 subscribers will probably come from asking people one at a time.
-- A form catches people who have already found you. Posts and partners send new people to it, so you need both.
-- Send your first email within two weeks, even if only 20 people have joined. A list that hears nothing forgets you.
-- You can start on a free plan. Pay when you want the form, the emails and the posts to work together.
+:::answer
+To build an email list from zero, offer one useful thing on a regular schedule, put a two-field form on a page of its own, and ask 40 people you already know to join. Then send new people to that page with weekly posts, a partner and something printed.
 
-## What to offer people to join your email list
+- Write the offer before you touch the form.
+- Expect the first 20 people to come from personal messages.
+- Send your first real email within two weeks, even if it goes to 20 people.
+:::
 
-Offer one useful thing, on a schedule you can keep. This decision affects everything that follows, so spend twenty minutes on it before you build a form. Complete this line:
+## What to offer people for their email address
+
+Try to finish this sentence:
 
 > Get **[something useful]**, **[how often]**, so you can **[a result they'd like]**.
 
-These examples show how specific it should be:
+If you get stuck on the first blank, you've found out why nobody was signing up. The form couldn't say what people would get, because you hadn't decided yet.
 
-| Business | The line |
+Kofi's first try was "tips and news from Switchback." Whose news? He's one man with a van. His second try was better: "Get one five-minute bike check a month, so small squeaks stay small." You can picture that one arriving.
+
+Here's the same sentence for a few other businesses:
+
+| Business | The offer |
 |---|---|
-| Mobile bike repair | Get one five-minute bike check a month, so small squeaks stay small |
 | Food truck | Find out every Monday where we're parked this week |
 | Wine shop | One bottle under $18 worth buying, every other Friday |
-| Architect | See what a real extension cost, once a month, with the budget included |
+| Architect | What a real extension cost, once a month, with the whole budget |
 | Dance teacher | Hear about new classes the day before they fill up |
 
-We'll use the first business as the example in every step, with illustrative details. Switchback is a one-person mobile bike repair service. Kofi, the owner, has a website and plenty of past customers, but no email list.
+I'd read the architect's, and so would plenty of people with no plans to build anything. That's the test: would someone who isn't ready to buy still want it?
 
-If a promise of future emails isn't enough, add something people receive immediately. This is called a **lead magnet**. A one-page checklist, a price guide or early access all work. Keep it small enough to finish today, because a 40-page guide can delay the whole project.
+You can also give people something right away, which marketers call a **lead magnet**. A checklist, a price guide or early access will do. Keep it to a page. The 40-page guide is a lovely idea, and it's also how you end up launching in autumn.
 
-:::compare
-left: An offer people skip
-right: An offer people accept
-"Sign up for our newsletter" | "One five-minute bike check a month"
-Doesn't say how often | Says once a month
-A long guide, coming soon | A chain check, sent right away
-:::
+## What you need before you ask anyone
 
-## What you need to build an email list
+Three things: a form, a page to put it on, and an email that goes out when someone joins. You can make all of them in two evenings.
 
-You need three pieces: a form, a page that holds it, and a welcome email. Together they make a short path from interest to first contact:
+### A form with two questions
 
-:::steps
-title: From a scanned tag to a first email
-globe | Bev scans the tag | On her repaired bike
-page | She reads the page | One offer, no menu
-form | She fills in the form | Name and email
-mail | The chain check arrives | Within minutes
-:::
-
-### 1. Email sign-up form
-
-Ask for a first name and an email address. Leave other questions for later, when people know you better. Here is Switchback's form:
+Ask for a first name and an email address. That's it for now. You may be curious about their phone number and how they heard about you, but every extra box gives people a moment to remember that they were doing something else.
 
 :::form
 title: Keep your bike quiet
@@ -72,97 +61,94 @@ Email | bev@example.com
 button: Send me the first check
 :::
 
-The button says what happens next, which is clearer than "Submit." Add one line of small print below it, so people know what they're agreeing to:
+Look at the button. "Submit" is what you do to a tax office. "Send me the first check" tells Bev what she gets for pressing it.
 
-> One email a month from Kofi at Switchback. Unsubscribe whenever you like.
+Under the button, add one line in small print, such as "One email a month from Kofi at Switchback. Unsubscribe whenever you like." It answers the two things people worry about, which are how often and how to get out. If you'd like to see other layouts, we've collected some [lead capture form examples](/blog/lead-capture-form-examples).
 
-For other layouts, see our [lead capture form examples](/blog/lead-capture-form-examples).
+### A page with nothing else on it
 
-### 2. Email sign-up page
+You could link people to your home page, but your home page is a busy street. They came to join, they noticed the photos, they checked your opening hours, and then they went to make lunch.
 
-Give the form a page of its own, so posts and printed cards have somewhere to send people. A home page offers too many other things to click. This is the copy for Switchback's page:
+So give the form its own page, without a menu. Kofi's looks like this:
 
-> **Is that squeak getting louder?**
->
-> Most bike noises start as a two-minute fix. Left alone, some of them turn into a $90 repair.
->
-> Once a month I'll send you one check to do at home, with photos. It takes about five minutes. If you find something you'd rather not touch, you can always ask me to come by.
->
-> The first one is about your chain, and you'll get it right away.
->
-> **[Form goes here]**
->
-> I'm Kofi. I've been fixing bikes in this town for nine years, mostly in people's driveways.
+:::copy The sign-up page
+**Is that squeak getting louder?**
 
-The page has four parts: a headline, a few honest lines, the form and a word about who is writing. Leave out the menu, because every extra link is a way to leave.
+Most bike noises start as a two-minute fix. Left alone, some of them turn into a $90 repair.
 
-### 3. Welcome email
+Once a month I'll send you one check to do at home, with photos. It takes about five minutes. If you find something you'd rather not touch, ask me to come by.
 
-Send the welcome email within minutes, with the promised item at the top. People are most likely to read it while they still remember signing up:
+The first one is about your chain, and you'll get it right away.
 
-:::email
-from: Kofi at Switchback
-subject: Your first bike check: the chain
-Hi Bev, here's the chain check I promised. It takes about five minutes, and all you need is an old sock.
-Wipe the chain first, then oil it. The wipe is half the job.
-Your next check comes in about a month. If yours is making a noise you can't place, reply and describe it.
-button: See the photos
-pop: mail | The promise comes first | Everything else can wait
+[Form goes here]
+
+I'm Kofi. I've been fixing bikes in this town for nine years, mostly in people's driveways.
 :::
 
-Our [welcome email examples](/blog/welcome-email) include another version for people who asked for a guide.
+The last line does more than it seems to. It tells people there's a person at the other end, and that he's probably been on their street.
 
-## Where to put an email sign-up form
+### A welcome email that keeps the promise
 
-Put the form where people are already pleased with you or looking for help. A yes is easiest to get at those moments.
+Send this one automatically, within minutes, while Bev still remembers who you are. Put the thing you promised at the top. She didn't join to read about your journey.
 
-| Place | What to say there |
-|---|---|
-| End of a helpful article or page | "Want the next one by email?" |
-| The page after someone buys or books | "Get a tip each month for looking after it" |
-| Your contact page | "Not ready to talk? Start with this" |
-| Your email signature | One line and a link |
-| A card, sticker or receipt with a QR code | "Scan for the five-minute chain check" |
-| Your social profile link | The sign-up page itself |
+:::copy Welcome email
+**Subject:** Your first bike check: the chain
 
-Start with the two places your customers see most often, then add the rest. Popups work on some sites and annoy some visitors. If you try one, show it after someone has read for a while, and make the close button easy to press.
+Hi Bev,
 
-## How to get your first 20 email subscribers
+Here's the chain check I promised. You need five minutes, an old sock and some chain oil.
 
-Ask people one at a time. List 40 people who already like your work: past customers, neighbors, and anyone who often asks you for advice. Then send each of them a personal message:
+1. Hold the sock around the chain and turn the pedals backward until it stops leaving black marks.
+2. Put a small drop of oil on each link, on the inside of the chain.
+3. Wait a minute, then wipe off everything you can see. The oil you can see only collects dirt.
 
-> Hi Bev,
->
-> It's Kofi, who fixed your brakes in March. I hope they're still working well.
->
-> I'm starting a short monthly email with one simple bike check in it. Can I add you? If you'd like the first one, reply "yes" or join here: [link]
->
-> If you get enough email already, that's no problem at all.
+The next check comes in about a month. If your bike is making a noise you can't place, reply and describe it. I enjoy those.
 
-The first line reminds Bev who is writing, and the last one makes it easy to say no. Many replies are short, and some open a conversation:
-
-:::chat
-Bev: Yes please. Will you cover gears too? Mine slip on hills.
-You: Gears are the third check. I'll add you today, and the chain one comes first.
-Bev: Great, thanks Kofi.
+Kofi
 :::
 
-Do not add everyone from your phone instead. People who were asked remember saying yes, so they're more likely to open the first email and less likely to report it as spam. Some countries also have laws about consent, so check the ones where your customers live.
+People will describe the noise, too, some of them phonetically. Each one is a conversation with somebody who has a bike that needs work. We've got more [welcome email examples](/blog/welcome-email), including one for people who asked for a guide.
 
-***Pro tip:** Write down each question that comes back. Bev's slipping gears are now the topic of a future email.*
+Before you go on, open the page on your phone and sign up yourself. You're already on the list, so you know how it goes.
 
-## How to get your first 100 email subscribers
+## How to get your first 20 subscribers
 
-Once the form works, send new people to it through posts, partners and print. Repeat the invitation, because only some of your followers see any one post.
+Now the part most people try to skip. You ask, one person at a time.
 
-**Posts.** Publish one a week, with a different angle and the same link each time:
+Make a list of 40 people who already like what you do: past customers, neighbors, the friend who always wants to know which lock to buy. Then write to each of them. Yes, all 40. It's about seven a day for six days, and you'll be faster by the third.
 
-- **Week 1, the tip:** "Wipe your chain with an old sock before you oil it. That's half the job. The other half is in this month's free check: [link]"
-- **Week 2, the story:** "The owner of this bike said the chain 'only clicks a bit.' If yours clicks, this check takes five minutes: [link]"
-- **Week 3, the preview:** a screenshot of the email itself, with "This went out last week. Want the next one?"
-- **Week 4, the answer:** "Three people asked me the same thing about tire pressure, so that's next month's check. Join to get it: [link]"
+:::copy The personal invitation
+Hi Bev,
 
-Each post is useful even to someone who never clicks. Here is how the second one looks when it goes out:
+It's Kofi, who fixed your brakes in March. I hope they're still stopping you.
+
+I'm starting a short monthly email with one simple bike check in it. Can I add you? Reply "yes", or join here: [link]
+
+If you get enough email already, that's no problem at all.
+
+Kofi
+:::
+
+The first line is there because Bev has you saved as "Bike man", if she saved you at all. The last line makes it easy to say no, which is a large part of why people say yes.
+
+If half of them join, you have 20 subscribers. You'll also have something you can't get from a form, which is answers. Bev writes back: "Yes please. Will you cover gears too? Mine slip on hills." Now Kofi knows what his third email is about. Write every one of these down.
+
+:::note Can't I just add everyone in my phone?
+You could, and it would take four minutes. But those people didn't ask for it, so some of them will report your first email as spam, including one or two you see at the supermarket. Many countries also have rules about consent, so check the ones that apply where your customers live.
+:::
+
+## How to grow your email list from 20 to 100
+
+You've run out of people you know. From here on, somebody has to discover you, and a form can't make that happen. It only catches people who've already arrived. These three things bring new ones.
+
+### 1. Post once a week, with the same link
+
+Use a different angle each time, so it doesn't feel like the same advert four weeks running:
+
+- **Week 1, a tip:** "Wipe your chain with an old sock before you oil it. That's half the job. The other half is in this month's free check: [link]"
+- **Week 2, a story:** "The owner of this bike said the chain 'only clicks a bit.' If yours clicks, this check takes five minutes: [link]"
+- **Week 3, a look inside:** a screenshot of the email, with "This went out last week. Want the next one?"
+- **Week 4, an answer:** "Three people asked me the same thing about tire pressure, so that's next month's check. Join to get it: [link]"
 
 :::post facebook
 from: Switchback Bike Repair
@@ -170,33 +156,50 @@ when: Thursday at 17:30
 photo: mint-bicycle
 The owner of this bike said the chain "only clicks a bit."
 If yours clicks, the check takes five minutes. I'll send you the steps with photos.
-pop: link | The same link every week | It opens the sign-up page
 :::
 
-Our guide to [social media for small businesses](/blog/social-media-marketing-for-small-business) covers how to plan and schedule posts like these.
+It'll feel like you're repeating yourself. You are, and hardly anyone will notice, because only some of your followers see any one post. If planning these is the hard part for you, our guide to [social media for small businesses](/blog/social-media-marketing-for-small-business) can help.
 
-**Partners.** Find a business that shares your customers and doesn't compete with you, then offer to swap a mention. The café by the bike path puts Kofi's card on its counter, and he recommends its breakfast in his next email.
+### 2. Swap a mention with a neighbor
 
-**Print.** Put a QR code on something customers take home. Every bike Kofi returns has a small tag on the handlebar. The owner sees it at the best possible moment, when the bike works again.
+Find a business with the same customers and a different product. For Kofi it's the café by the bike path. His card sits on their counter, and next month he tells his list about their breakfast. It costs a stack of cards, and probably a few breakfasts.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to draft four weekly posts and the page they link to in one sitting.
+### 3. Print the link on something people take home
 
-## Where the first 100 email subscribers come from
+Every bike Kofi returns has a small tag on the handlebar with a QR code: "Scan for the five-minute chain check." Bev reads it at the best possible moment. The bike is working again, she's pleased with him, and she's a bit guilty about how she's been treating that chain.
 
-Estimate your sign-ups by source before you start, so you can see later which one needs work. These are illustrative numbers for Switchback, and yours will differ:
+## Where to put your email sign-up form
 
-| Where they come from | People who see it in 30 days | How many join | New sign-ups |
+People say yes when they're pleased with you, or when they've come looking for help. Those are the spots to choose:
+
+| Place | What to say there |
+|---|---|
+| The page after someone buys or books | "Get a tip each month for looking after it" |
+| The end of a helpful article | "Want the next one by email?" |
+| Your contact page | "Not ready to talk? Start with this" |
+| Your email signature | One line and the link |
+| Your social media profile | The link to the sign-up page |
+
+Start with the two that your customers see most. If I could have only one, I'd take the page after a purchase, since nobody likes you more than they do right then.
+
+And popups? They can work. They can also land on someone's screen four seconds after they arrive, before they've read a word. If you use one, let people read for a while first, and make the X big enough for a thumb.
+
+## Where 100 subscribers come from
+
+Before you begin, write down where you think people will come from. You'll be wrong, and that's useful, because later you can see where. These are our guesses for Kofi:
+
+| Source | Seen by, in 30 days | Who joins | New subscribers |
 |---|---|---|---|
-| Personal messages | 40 | 1 in 2 | 20 |
+| Personal messages | 40 people | 1 in 2 | 20 |
 | Form on the website | 600 visits | 1 in 40 | 15 |
 | Posts that lead to the page | 200 page visits | 1 in 5 | 40 |
-| Tag on returned bikes | 60 | 1 in 4 | 15 |
-| Card at the café | 50 | 1 in 5 | 10 |
+| Tags on returned bikes | 60 owners | 1 in 4 | 15 |
+| Card at the café | 50 customers | 1 in 5 | 10 |
 | **Total** | | | **100** |
 
-Compare the second and third rows. The website form is seen three times as often as the sign-up page and brings in fewer people. A page built for one purpose can convert far better than a box in the corner of a busy site.
+Compare rows two and three. The website form gets three times the visitors and brings in fewer than half the people. That's the difference between a box in the corner of a busy site and a page where joining is the only thing to do.
 
-On day 21, Kofi fills in what has happened so far:
+On day 21, Kofi fills in what really happened:
 
 :::board
 title: Switchback's sign-ups on day 21
@@ -209,105 +212,88 @@ Café card | 15 customers | 3 of 10
 pop: flag | The posts need attention | Too few people reach the page
 :::
 
-He has 54 sign-ups, and the posts are 28 short of their goal, the largest gap. The page itself is working, because 12 of 60 visitors is still 1 in 5. So the next step is to bring more people to it. If 200 people had visited and only 12 had joined, he would rewrite the headline first.
+He has 54 people, and the posts are the big gap, 28 short. It's tempting to rewrite the page now. But 12 of its 60 visitors joined, which is still one in five, so the page is fine. Not enough people are seeing it. He needs a better post, or a second one each week.
 
-## How to build an email list in 30 days
+If 200 people had visited and only 12 had joined, it would be the other way around, and he should fix the headline. You can't tell those two problems apart until you count both numbers.
 
-Plan for about an hour on most weekdays in the first week, and roughly two hours a week after that.
+## A 30-day plan to build your email list
 
-| Days | Do this | You'll have |
+It's about an hour a day in the first week, then two hours a week:
+
+| Days | What to do | What you have at the end |
 |---|---|---|
-| 1 to 2 | Write your line. Make the one-page extra | A reason to join |
-| 3 to 4 | Build the form, the page and the welcome email. Test all three on your phone | A working path |
-| 5 to 10 | Send 40 personal messages, about seven a day. Publish the first post | Around 20 people |
-| 11 | Send your first regular email, however short the list is | A habit |
-| 12 to 20 | Publish the second and third posts. Print the tags. Ask one partner | New visitors |
-| 21 | Fill in the sources table with your real numbers | A clear weak spot |
-| 22 to 29 | Fix that one thing, and publish the fourth post | More sign-ups |
-| 30 | Write the second email and thank people for joining early | An email ready for its date |
+| 1 and 2 | Write the offer and the one-page extra | A reason to join |
+| 3 and 4 | Make the form, the page and the welcome email, then test them on your phone | Something to link to |
+| 5 to 10 | Send the 40 messages and publish the first post | About 20 people |
+| 11 | Send your first regular email | A habit |
+| 12 to 20 | Publish posts two and three, print the tags, talk to one partner | New faces |
+| 21 | Fill in the sources table | The weak spot |
+| 22 to 29 | Fix that one thing and publish post four | More sign-ups |
+| 30 | Write the second email, and thank people for being early | Next month's email, ready |
 
-If you have 60 subscribers on day 30, that's a good month. Keep the same routine, and look at the sources again every month.
+Day 11 is the one people put off. Twenty subscribers feels like too few to bother writing to. Imagine twenty people in your kitchen, though, all waiting to hear about chains. And if you wait until you have 200, the first twenty will have forgotten who you are.
 
-## Best practices for building an email list
+If you're at 60 on day 30, that's a good month. Do it again.
 
-These four habits prevent a large clean-up later.
+## Common email list mistakes
 
-### 1. Skip bought lists
+- **Buying a list.** Those people have never heard of you, and they'll tell their inbox so. Google asks senders to keep spam reports [under 0.1%](https://support.google.com/a/answer/14229414), which is one in a thousand. With 100 people on your list, one annoyed stranger is already 1%.
+- **Letting typos in.** "gmial.com" will never buy anything. Some tools can send a "please confirm" email before they add someone. You'll lose a few people who don't click it, and you'll keep out the fake and misspelled addresses.
+- **Not knowing who came from where.** Use a separate form or tag for the café and the website. Without that, day 21 is guesswork.
+- **Hiding the unsubscribe link.** Someone who can't find it will use the spam button, which is never hidden. Losing a reader costs you one reader. A spam report counts against the emails you send to everybody else.
 
-People on a bought list never asked to hear from you, so many will complain. Complaints make it harder to reach the people who did ask. Google asks senders to keep spam reports [under 0.1%](https://support.google.com/a/answer/14229414), which is one in a thousand.
+## How much does it cost to build an email list?
 
-### 2. Consider a confirmation email
+Nothing, to begin with. We read these prices on December 22, 2026:
 
-Some tools can send a "please confirm" email before they add anyone. You lose a few people who never click it. In return, you keep out mistyped and fake addresses.
+- **[MailerLite](https://www.mailerlite.com/pricing)** is free up to 250 subscribers, with three forms, three automations and one landing page. That covers the form, the page and the welcome email in this guide.
+- **[beehiiv](https://www.beehiiv.com/pricing)** is free up to 2,500 subscribers, with unlimited emails. It's made for people whose newsletter is the business. Automations need a paid plan, so check how you'd send the welcome email.
+- **[Claritia](/pricing)** is ours. It costs $49 a month after a 30-day trial, and there's no free plan. You pay for the emails you send, so the bill doesn't go up when people join.
 
-### 3. Note where subscribers came from
+If I were Kofi, I'd start on MailerLite's free plan. He has one form and one email a month, and 100 people fit with room to spare. He should think about paying when he passes 250, or when the posts, the page and the emails live in so many places that he stops doing one of them.
 
-Use a different form or tag for each source, such as the café card and the website. This is what makes the day 21 review possible.
+## Make the form, the page and the posts together with Claritia
 
-### 4. Make it easy to unsubscribe
-
-Put the link where people can find it. An unsubscribe costs you one reader, while a spam report affects how your emails reach everyone else.
-
-## What it costs to build an email list
-
-You can start for nothing. We read these plans on December 22, 2026:
-
-- **[MailerLite](https://www.mailerlite.com/pricing)** is free up to 250 subscribers, with three forms, three automations and a landing page.
-- **[beehiiv](https://www.beehiiv.com/pricing)** is free up to 2,500 subscribers with unlimited emails, and suits you if the newsletter itself is the product. Automations need a paid plan.
-- **[Claritia](/pricing)** has a 30-day trial, then costs $49 a month. There's no contact limit, so the price depends on how many emails you send and doesn't rise when people join.
-
-If you only want a form and a monthly newsletter, start with a free plan. With 100 subscribers, Switchback fits on MailerLite's. Consider paying when you pass the free limit, or when managing posts, forms and emails separately takes too much of your week.
-
-## How Claritia helps with building an email list
-
-Much of the work in this plan is moving between tools: one for the form, one for the page, one for emails and one for posts. [Claritia](/solutions/grow-your-list) is our product, and it keeps them together.
-
-You describe what you need in one sentence, such as "A sign-up for a monthly bike check, with a page, a welcome email and four posts." Claritia drafts each piece in your colors for you to edit. This is the form builder, with a coffee company's sign-up:
+That second reason is where [Claritia](/solutions/grow-your-list) comes in. You type a sentence, such as "A sign-up for a monthly bike check, with a page, a welcome email and four posts." It drafts all of them in your colors, and you change what you don't like. Here it is making a coffee company's sign-up form:
 
 ![A sign-up form being built in Claritia from one sentence, with the finished form beside the chat](/assets/blog/ui/ui-forms-build.webp)
 
-New sign-ups go to one list, the welcome email follows, and the posts share a calendar with the emails. You can also:
+The same form can sit on a page, open as a popup or become a QR code for the bike tag. Everyone who joins goes on one list, and throwaway addresses are blocked at the door.
 
-- Place the form on a page, show it as a popup or turn it into a QR code
-- Block disposable email addresses, which helps keep the list accurate
-- Start from one of [1,000 form templates](/templates)
+The posts and the emails share a calendar, so you can see that week three has nothing in it before week three does. There are [1,000 form templates](/templates) too, if you'd rather start from something finished.
 
-A page for a single purpose looks like this:
+One limit to know about: newsletters go out from your own domain on every plan, but the automatic email after a form only does so from Pro, at $149 a month. It also won't write the 40 personal messages for you, and you shouldn't let it. Bev would know.
 
-![A simple sign-up page made in Claritia, with a photo, a headline and an email box](/assets/blog/ui/ui-forms-landing-page.webp)
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** with your one-line offer, and have a form, a page and four posts to edit this afternoon.
 
-Check one limit before you choose. Your newsletters can go out from your own domain on every plan, but the follow-up email after a form does so only from Pro, which costs $149 a month.
+## Conclusion
+
+A list grows when you offer something small and useful, and then ask for the sign-up more often than feels comfortable. The form is the easy bit.
+
+So write your one line today, and text it to a customer you get along with: "Would you sign up for this?" If they say "sure, sounds nice", keep working on it. If they ask when it starts, you have your offer, and your third subscriber. When you need something to send them, we have [50 newsletter ideas](/blog/newsletter-ideas).
 
 ## FAQs about building an email list
 
 ### How long does it take to build an email list?
 
-Many small businesses can reach their first 50 to 100 people in a month or two by asking directly and posting each week. After that, growth depends on how many new people see your page. Your first month's numbers are the best forecast.
+A month or two for the first 50 to 100 people, if you ask directly and post every week. After that it depends on how many new people see your page, so your own first month is the best forecast you'll get.
 
 ### How can I build an email list for free?
 
-Use a free plan that includes a form, share the link in your social profiles and message people you know. Your time is the main cost, and personal messages are the best use of it.
+Take a free plan that includes a form, put the link in your social profiles, and message the people you know. It'll cost you evenings.
 
-### Do I need a website to collect emails?
+### Do I need a website to collect email addresses?
 
-No. A single sign-up page with its own link is enough. You can share it in posts, in messages and as a QR code.
+No. One sign-up page with its own link is enough, and you can share it in posts, in messages and as a QR code.
 
 ### Is it okay to buy an email list?
 
-It's best avoided. Rules on consent differ by country, and people who have never heard of you are the most likely to report you as spam.
+I wouldn't. Consent rules differ from country to country, and people who've never heard of you are the quickest to press "report spam". It's also a sad thing to spend money on, when a personal message is free and gets answers.
 
-### What is a good sign-up offer for an email list?
+### What's a good sign-up offer?
 
-Offer something small that solves a problem people have this week, such as a checklist or a price guide. Discounts suit shops, though they can attract people who only want the code.
+Something small that solves a problem people have this week, such as a checklist or a price guide. A discount works for shops, though it brings in some people who take the code and leave.
 
-### How often should I email a new email list?
+### How often should I email a new list?
 
-Once a month is enough to be remembered, and twice a month is comfortable for most businesses. Choose the schedule you can keep when you're busy, and state it on the form.
-
-## Get started with Claritia
-
-Write your one line today: what people get, how often, and why they'd want it. Send it to someone who knows your business and ask, "Would you sign up for this?" If they hesitate, make the offer more specific before you build anything.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** once they say yes, and turn that line into a form and a page the same day.
-
-When the list is ready for its next email, our [newsletter ideas](/blog/newsletter-ideas) give you 50 topics to choose from.
+Once a month is enough for people to remember you, and twice suits most businesses. Pick the pace you could keep up in your busiest month, then write it on the form.

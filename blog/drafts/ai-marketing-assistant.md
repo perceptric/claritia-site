@@ -6,89 +6,100 @@ kind: logic
 date: 2027-05-17
 ---
 
-An AI marketing assistant is software that helps you plan, write and organize marketing. To approve its work, check the facts first, then the promises, then how it could affect people, then how it sounds, and have one named person give the final yes.
+You ask for one Facebook post about Saturday's event. It's ready before you've found your glasses. It's friendly, every comma is where it should be, and it has promised free frames to every child in town.
 
-The order saves time, because there is no point polishing a sentence that has the wrong date in it. A routine post takes about two minutes to check. Anything that mentions health, money or a deadline deserves longer, and often a second reader.
+You never said anything about free frames.
 
-This guide walks through the four checks on one flawed post, then covers who should approve what, how to give feedback the AI can use, and how to add an approval step if your tool doesn't have one.
+That's the awkward thing about an AI marketing assistant. The part it made up is written just as nicely as the part you told it. So the job has moved. Writing used to take an hour, and now it takes a minute, and what's left for you is the reading. Most of us aren't very good at that, because a draft that sounds finished feels finished.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** if you want every send and post to wait for your approval.
+This guide is about getting good at it. We'll take one bad post apart, decide who gets the last word on what, and write feedback the assistant can use. There's also a message for the day a mistake gets out anyway.
 
-## Key takeaways
+:::answer
+To approve content from an AI marketing assistant, put the draft next to what you told it and check four things in this order: the facts, the promises, how it could land with people, and then the wording. One named person gives the final yes, and for health, legal or money claims that person has to be qualified to say it.
 
-- AI drafts read smoothly, so mistakes don't stand out. Compare each one with your own notes instead of trusting how it reads.
-- Look hardest at dates, prices, promises and anything the draft added that you never told it.
-- Match the checking to the risk. A photo of the new sign needs one quick look, and a health claim needs the person qualified to make it.
-- Give feedback the AI can act on, then save the corrections you keep repeating.
-- If your tool has no approval step, you can add one with a second app or a house rule.
-
-## How to review AI marketing content
-
-Read each draft four times, and look for one kind of problem each time. It sounds slower than a single careful read, but you catch more when you know what you're looking for.
-
-:::steps
-title: Four passes over every draft
-list | Facts | Against your brief
-shield | Promises | Can you keep each one?
-users | People | Could it worry or exclude someone?
-chat | Voice | Read it aloud
+- Ask of every line, "Did we tell it this?"
+- Leave the wording for last. You might be about to delete that sentence.
+- A routine post takes about two minutes. Give an email or a page ten.
 :::
 
-1. **Facts.** Put the draft beside your brief. Check the day against the date, then prices, places, names and times.
-2. **Promises.** Underline anything that says what will happen to the customer. Ask whether you could keep that promise to every person who reads it.
-3. **People.** Picture someone the draft might worry, exclude or embarrass. Ask whether you would say it to them in person.
-4. **Voice.** Read it aloud, and change the parts you would never say.
+## What is an AI marketing assistant?
 
-After the fourth pass, open every link on your phone. Most of your readers will, and a broken link wastes the rest of the work.
+An AI marketing assistant is software that helps you plan, write and organize marketing when you ask it to. You give it a few facts, and it gives you a post, an email or a page.
 
-## What a bad AI marketing draft looks like
+Some assistants only write. Others can also schedule the post or send the email, and the ones that do several steps in a row are usually called [AI marketing agents](/blog/ai-marketing-agent). It's worth knowing which kind you've got. If yours only writes, a bad draft sits in a document and embarrasses nobody. If yours can press send, you want a person standing between it and your customers.
 
-A bad draft usually looks finished. The grammar is right and the tone is friendly, so the errors are easy to miss.
+## What does a bad AI marketing draft look like?
 
-The example below runs through the rest of the guide, and its details are illustrative. Maple Street Opticians gives its assistant this brief: free eye checks for children aged 4 to 12 on Saturday, June 5, from 10 to 3. Each takes about 15 minutes. There are 36 places, and booking is needed.
+Like a good one, mostly. That's why it's easier to see with an example.
 
-This Facebook post has the kind of mistakes AI tools make. We wrote it to show them:
+Maple Street Opticians is a practice we made up. This is everything the assistant was told:
+
+> Free eye checks for children aged 4 to 12. Saturday, June 5, from 10 to 3. About 15 minutes each. 36 places, and people need to book.
+
+And here's what came back. We wrote it ourselves, using the kinds of mistakes AI tools make:
 
 :::post facebook
 from: Maple Street Opticians
 Is your child falling behind at school? Most children who struggle with reading only need glasses.
 Bring the whole family to our free eye exam day on Saturday, June 6. Dr. Rao will fix their vision in 15 minutes, and every child goes home with free frames.
 Walk in any time between 10 and 3.
-pop: x | Six things to fix | Start with the first line
 :::
 
-Checked line by line against the brief, six things need attention:
+Read quickly, it's lovely. You can picture the balloons. Now read it again next to the brief:
 
-| What it says | The problem | What to do |
+| What it says | What's wrong | What to do |
 |---|---|---|
 | "Most children who struggle with reading only need glasses" | A health claim with nothing behind it | Cut it |
 | "The whole family" | The checks are for ages 4 to 12 | Say the ages |
-| "Eye exam day" | It's a short check, and a full exam is something else | Use "eye check" |
+| "Eye exam day" | It's a short check, and a full exam is a different service | Write "eye check" |
 | "Saturday, June 6" | June 6 is a Sunday | Correct it to June 5 |
-| "Fix their vision," "free frames" | Two promises nobody made | Remove both |
-| "Walk in any time" | Booking is needed, with 36 places | Add the booking link |
+| "Fix their vision," "free frames" | Two promises that nobody made | Cut both |
+| "Walk in any time" | There are 36 places, and people have to book | Add the booking link |
 
-The health claim and the two promises came from nowhere. The other four lines changed something the brief had said clearly. AI tools fill gaps with likely answers and sometimes reword facts that were already right, so ask two questions of every line: "Did we tell it this?" and "Is this what we said?"
+Six problems in five sentences. Imagine the Saturday: grandparents in the waiting room, children asking where their glasses are, and a father who turned up on Sunday.
 
-### What a good AI marketing draft looks like
+There are two different kinds of mistake in there. The health claim and the promises came from nowhere, because the brief left gaps and the assistant filled them with something likely. The other four are things you did tell it, and it changed them on the way.
 
-The corrected post gives parents a reason to look, then the facts they need to book:
+So you need two questions for every line. "Did we tell it this?" catches the first kind. "Is this what we said?" catches the second.
+
+This is the same post with only the true things in it:
 
 :::post facebook
 from: Maple Street Opticians
 Does your child squint at the board, or sit very close to the TV? It could be worth a quick look.
 On Saturday, June 5, we're checking children's eyes for free, ages 4 to 12. It takes about 15 minutes. If we notice anything, Dr. Rao will explain what it means and what you might do next.
 There are 36 places between 10 and 3, so please book yours: [link]
-pop: check | Every fact is in the brief | Ready for Dr. Rao to read
 :::
 
-A parent now knows exactly what is on offer. Because the post touches on children's health, Dr. Rao should read it before it's published, even though it is short.
+It's a calmer post, and I think it's a better one. A parent who has watched their kid squint at the TV all winter doesn't need to be scared about school. They need a date and a link.
+
+## How to check AI marketing content in four passes
+
+You could read the draft once, carefully, and look for everything. In practice you'll fix a comma and miss the date. It works better to go through it four times and look for one thing each time.
+
+### Pass 1. Facts
+
+Put your brief on one side and the draft on the other. Check every name, price, place and time. Check the day against the date with a calendar, because "Saturday, June 6" looks perfectly reasonable until you do.
+
+### Pass 2. Promises
+
+These are the lines that say what will happen to the customer. Could you keep that promise for every single person who reads it? "It takes about 15 minutes" is fine. "We'll fix their vision" is a sentence you'd have to explain at the front desk, 36 times.
+
+### Pass 3. People
+
+Think of one real person who might read it on a bad day. For the opticians, that's a mother whose son is already having a hard time at school. "Is your child falling behind?" hits her differently than it hits you. If you wouldn't say it to her across the counter, take it out.
+
+### Pass 4. Voice
+
+Now you can have fun with the wording. Read it aloud and change whatever you'd never say. If you hear yourself putting on a voice, that's the line.
+
+Then open the links on your phone. It's a dull job, and a broken booking link can waste all of the other work.
 
 ## How to check an AI-generated landing page
 
-Give the page the same care as the post that links to it. The page is where people commit, and it's the piece reviewers most often forget.
+People check the post and approve the page with a shrug. But the page is where someone types in their name, so it's the worse place to be wrong.
 
-Start by setting the two side by side. In this example, the assistant wrote the page a day before the post was corrected, so one old detail survived:
+There's a sneaky version of this problem. The opticians corrected the post on Tuesday. The assistant had written the booking page on Monday, with one of the same mistakes in it, and nobody went back:
 
 :::board
 title: Does the page match the post?
@@ -97,174 +108,170 @@ Date | Saturday, June 5 | +Saturday, June 5
 Ages | 4 to 12 | +4 to 12
 How to come | Book a place | -Walk in any time
 Places | 36 | +36
-pop: flag | One line was left behind | Parents would arrive without a booking
+pop: flag | One old line was left behind | Parents would come without booking
 :::
 
-Then look at the form. The assistant built one that asked for the child's full name, date of birth, school and medical history. For a 15-minute check, the practice needs far less:
+The form had a problem as well. The assistant wanted the child's full name, date of birth, school and medical history. It was trying to be thorough, bless it.
 
-:::form
-title: Book a free eye check
-text: Saturday, June 5, for ages 4 to 12. It takes about 15 minutes.
-Parent's name | Colleen Park
-Email | colleen@example.com
-Child's age | 7
-Choose a time | 10:15 / *11:30* / 1:45
-button: Book our place
+For a 15-minute check you need a parent's name, an email, the child's age and a time. Medical details can wait for the visit, in the patient system where they belong. You don't want them sitting in a marketing tool, and a parent on a phone won't type them in anyway.
+
+:::checklist Before you approve a page
+- The headline makes the same offer as the post, with the same date
+- The form only asks for things you'll use
+- The thank-you message says what happens next, and where to park
+- You've read it on a phone
+- You know who sees the answers, by name
 :::
 
-Medical details can wait until the visit, in the patient system where they belong. Every extra question also gives a busy parent a reason to stop.
+## Who should approve AI marketing content?
 
-Before you approve any page, confirm that:
+If your answer is "the owner approves everything", you've got about three weeks. Then there are 14 drafts in the queue, the owner is at a supplier's, and somebody posts one anyway because it's only a photo of the new sign.
 
-- The headline makes the same offer as the post, with the same date.
-- The form asks only for what you'll use.
-- The thank-you message says what happens next, including where to park.
-- The page is easy to read on a phone.
-- Someone will see the answers, and you know who that is.
+So sort it by how much damage a mistake could do:
 
-## Who should approve AI marketing content
-
-Decide the approver by how much harm a mistake could do. If everything goes to the owner, the queue gets long and people start skipping it. Change the roles in this table to suit your team:
-
-| What's going out | Who approves it | Aim to answer within |
+| What's going out | Who says yes | How soon |
 |---|---|---|
 | A routine post with facts you've used before | The person who posts it | Two minutes |
 | An email to your whole list | Someone who didn't write it | One day |
-| A price, discount or deadline | The owner or manager | One day |
-| Health, legal or money claims | The person qualified to say it | Two days |
-| A reply to an unhappy customer | Whoever knows their story | The same day |
+| A price, a discount or a deadline | The owner or manager | One day |
+| A health, legal or money claim | The person qualified to say it | Two days |
+| A reply to an unhappy customer | Whoever knows the story | The same day |
 | "We're closed because of the storm" | Anyone on duty | Right away |
 
-Name a stand-in for each row as well, because holidays are when approval steps get ignored. For the opticians, one week of drafts would split like this:
+At Maple Street, the eye check post goes to Dr. Rao, because it's about children's health. It's six sentences long, and she'll read it between patients. The post about new opening hours never has to reach her. Nadia at the front desk can check that one, and she knows the hours better than anyone.
 
-:::board
-title: This week's drafts and who approves them
-columns: Draft | Approver | Status
-facebook: Free eye checks | Dr. Rao | ~Waiting
-Monthly newsletter | Sam, who didn't write it | +Approved
-instagram: New opening hours | Nadia, who posts it | +Approved
-Two-for-one frames offer | The owner | -Date is missing
-pop: users | Only one waits for Dr. Rao | The others don't need her
-:::
+Write a second name next to each row too. Approval systems tend to break in August, when the one person who can say yes is on a beach.
 
-For marketing emails in the United States, there are legal points to check too: an honest subject line and sender, a postal address, and a clear way to unsubscribe. The FTC's [guide to the CAN-SPAM Act](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) explains them in plain terms. We go through a full email review in our [AI email marketing guide](/blog/ai-email-marketing).
+If you send marketing emails in the United States, there's a bit of law to check as well: an honest sender and subject line, a postal address, and a clear way to unsubscribe. The FTC's [guide to the CAN-SPAM Act](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) explains it in plain English. We go through a whole email this way in our guide to [AI email marketing](/blog/ai-email-marketing).
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to draft a week of posts and approve them in one sitting.
+## How to give an AI marketing assistant feedback
 
-## How to give feedback to an AI marketing assistant
+"Make it better" is the most natural thing to type, and it's a small disaster. The assistant doesn't know what bothered you, so it changes everything, including the line you liked.
 
-Say what to change, where to change it and what should stay. "Make it better" tells an assistant nothing, so it rewrites everything, including the parts you liked.
+Say what to change, where it is, and what should stay:
 
-| If you're thinking | Try typing |
+| You're thinking | Type this |
 |---|---|
-| "This is too salesy" | "Take out the first line and start with the date. Keep the rest." |
-| "That's wrong" | "Booking is needed. Fix that in the post, the page and the reminder." |
-| "It's too long" | "Cut it to 60 words. Keep the ages and the time." |
-| "It doesn't sound like us" | "Here are two posts we wrote last year. Match those." |
-| "I'm not sure about this claim" | "Where did this come from? If it isn't in my notes, remove it." |
+| "Ugh, so salesy" | "Take out the first line and start with the date. Keep the rest." |
+| "That's wrong" | "People have to book. Fix that in the post, the page and the reminder." |
+| "Too long" | "Cut it to 60 words. Keep the ages and the time." |
+| "This doesn't sound like us" | "Here are two posts we wrote last year. Match those." |
+| "Is that even true?" | "Where did this come from? If it isn't in my notes, remove it." |
 
-When you've made the same correction three times, turn it into a standing note that the assistant reads before every draft. After a month, the opticians' notes might be:
+Notice "the post, the page and the reminder" in the second one. If a fact was wrong in one place, it's probably wrong in all of them.
 
-:::board
-title: Standing notes for the assistant
-columns: Note | Why it's there
-Say "eye check" for free events | An eye exam is a different service
-Never mention school grades | It turns into a health claim
-Always include the booking link | There are only 36 places
-Dr. Rao approves anything about children | She is qualified to
+When you catch yourself typing the same correction for the third time, stop correcting and write it down. If your assistant has a place for standing notes, put it there. If it doesn't, keep the notes in a document and paste them in above each request. After a month, the opticians might have these:
+
+:::copy Standing notes for the assistant
+Use only the facts I give you. If something is missing, ask me or leave a gap marked [CHECK].
+
+Never add a promise, a free item or a health claim that isn't in my notes.
+
+Free events are "eye checks". An "eye exam" is a different service that people pay for.
+
+Don't mention school grades or falling behind.
+
+Always include the booking link. Places are limited.
+
+Mark anything about children "for Dr. Rao".
 :::
 
-A note prevents the mistake from being written at all, which is worth more than an extra hour of careful reading.
+The first line is the one I'd steal. A gap that says [CHECK] is ugly, and you can't miss it. A guess is pretty, and you can.
 
-## Content approval in Claritia
+## When should you review AI content?
 
-[Claritia](/platform/ai) is our own agentic marketing platform, and approval is built into it. When a piece is ready, a card shows what will go out, who will get it and when. Only an owner can approve it, and until then it waits:
+Once a week, all of it, in one sitting. If you approve drafts one by one as they land, you'll do it on the stairs with your thumb.
+
+A normal week at Maple Street is three posts, one email and one page. Two minutes for each post and ten each for the other two makes 6 + 10 + 10, or **26 minutes**. They do it on Tuesday at 11, and nothing goes out before Wednesday.
+
+Keep that one-day gap if you can. It's surprising what turns up in your head overnight, like the fact that the car park's closed that weekend.
+
+If your half hour keeps turning into an hour, look at the brief before you blame the assistant. "Write something about the eye checks" leaves it a lot of room to be creative with your prices.
+
+## How to add an approval step if your tool doesn't have one
+
+Start with a house rule. Drafts go in one shared document, and nothing gets posted until a second person has typed "OK", their initials and the date. It's free, it takes no setup, and for two people it works really well.
+
+Then look at who has the passwords. If only two people can log in to your Facebook page, only two people can post the wrong date.
+
+You need software once people start skipping the rule. These three will hold a social post until somebody approves it. We read the prices on December 22, 2026, and they're for monthly billing:
+
+| Tool | Price a month | For Maple Street, with Facebook and Instagram |
+|---|---|---|
+| [Buffer Team](https://buffer.com/pricing) | $12 for each channel | $24, with everyone invited |
+| [Planable](https://planable.io/pricing/) | First 50 posts free, then $39 for each workspace | Free for about four months at three posts a week, then $39 |
+| [CoSchedule Professional](https://coschedule.com/pricing) | $59 for 5 profiles and 2 people | $59, plus $29 for a third person, and it stops at three |
+
+Buffer is the cheap answer if you only have a couple of accounts. Planable is the better place to try the habit, since you can run the whole thing for months without paying, and it doesn't charge for people. I'd skip CoSchedule here. Maple Street has four people who'd need to look at something, and Professional has room for three.
+
+They're all built for social posts, so your newsletter and your booking page still need the house rule. If posts are your main worry, we compared more options in our list of [Planable alternatives](/blog/best-planable-alternatives).
+
+## How approval works in Claritia
+
+[Claritia](/platform/ai) is our own product. It drafts emails, social posts and forms from one line, and no email or post goes out without a yes. When a piece is ready, you get a card that shows what's going out, who'll get it and when:
 
 ![A Claritia approval card asking whether to send an email to 2,410 people on Thursday at 9:00](/assets/blog/ui/ui-ai-approval.webp)
 
-Teammates can leave comments on a piece and tag each other, so questions stay beside the draft. Standing notes like the ones above have their own page, where you can read and edit them.
+I like that the number of people is on the card. "Send this email?" is easy to click. "Send this to 2,410 people?" makes you read it once more.
 
-**Plan for one limit:** the final approval always belongs to an owner. If several people on your team approve content, decide who the owners are before you start. A specialist who isn't an owner, such as Dr. Rao, can give her answer in a comment.
+Your team can comment on a piece and tag each other, so Dr. Rao's "please don't say exam" stays next to the draft. There's a page for standing notes, too, and you can read and edit them whenever you like.
 
-## How to approve AI content if your tool has no approval step
+There's one limit to plan around. Only an owner can give the final approval. You can't set up "Dr. Rao approves health posts, Nadia approves the rest" the way the table above does it.
 
-You can add an approval step to any AI writing tool, and the simplest version is free. We read these prices on December 22, 2026:
+Dr. Rao can give her verdict in a comment, and an owner presses the button. If your approvals have to pass through several levels, that'll annoy you, and a tool made for approvals is a better choice.
 
-- **Use a house rule.** Drafts go in one shared document. A second person types "OK," their initials and the date. It costs nothing, and for two people it works well.
-- **Limit who can publish.** Give the social and email logins only to the people allowed to approve. Everyone else makes drafts.
-- **Send posts through Planable.** [Planable](https://planable.io/pricing/) has approvals on every plan. Your first 50 posts are free, then it's $39 a month for each workspace, billed monthly.
-- **Upgrade your scheduler.** Buffer's [Team plan](https://buffer.com/pricing) adds approvals at $12 a month for each channel. CoSchedule has them from [Professional](https://coschedule.com/pricing), at $59 a month. Both prices are for monthly billing.
+It's also $49 a month after a 30-day trial, so if sign-off on two social accounts is all you're after, Buffer costs half as much.
 
-Start with the house rule. If drafts still go out unchecked after a month, a tool that blocks them is worth paying for. When social posts are your main concern, our list of [Planable alternatives](/blog/best-planable-alternatives) compares more tools with a sign-off step.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** with your next event, and see how much of the draft was really in your brief.
 
-## When to review AI marketing content
+## What to do when a mistake gets out
 
-Review once a week, at a fixed time, with next week's drafts in one batch. Approving pieces one at a time, whenever they arrive, breaks up the day and makes it tempting to skim.
+It'll happen once, even with all of this. Someone was in a hurry, the date was wrong, and now it's in everybody's inbox.
 
-A normal week for the opticians is three posts, one email and one page. At two minutes a post and ten minutes each for the others, that is 26 minutes:
+First, stop anything else in the queue that has the same mistake. Then fix the post and the page. Then write to the people who might act on it, before they do:
 
-:::board
-title: Tuesday at 11, next week's drafts
-columns: Drafts | Minutes each | Total
-Three posts | 2 | 6 minutes
-One email | 10 | 10 minutes
-One landing page | 10 | 10 minutes
-pop: cal | 26 minutes, once a week | Nothing goes out before Wednesday
+:::copy Correction email
+**Subject:** Correction: the eye checks are on Saturday, June 5
+
+Hello,
+
+Our last email had the wrong date for the free children's eye checks. They're on Saturday, June 5, from 10 to 3.
+
+If you've already booked, your time is the same and you don't need to do anything. If June 5 doesn't suit you, reply to this email and we'll give your place to someone else.
+
+Sorry for the confusion.
+
+Nadia, Maple Street Opticians
 :::
 
-Leave a day between approval and sending when you can. People often remember a missing detail overnight, such as a car park that is closed that weekend.
+The right date is in the subject line, so even the people who never open it get the news. The apology is one line long. Nobody needs to hear how it happened.
 
-***Pro tip:** If reviews regularly run past half an hour, look at the briefs before you blame the drafts. A brief with every date, price and limit in it leaves the assistant less to guess.*
+When it's quiet again, ask which of the four passes should have caught it, and add a line to your standing notes. Go easy on whoever pressed the button. If owning up to a mistake is unpleasant at your place, you'll start hearing about them from customers.
 
-## What to do when AI content has a mistake
+## Conclusion
 
-Act in this order: pause anything else in the queue that repeats the error, correct the post or page, then tell the people it affects.
+A good assistant gives you your hour back. Spend two minutes of it on the reading.
 
-If someone might act on the wrong information, such as arriving on the wrong day, write to them directly. Suppose the opticians' email had gone out with the wrong date. This message would put it right:
-
-:::email
-from: Maple Street Opticians
-subject: Correction: the eye checks are on Saturday, June 5
-Hello, our last email gave the wrong date for the free children's eye checks. They are on Saturday, June 5, from 10 to 3.
-If you have booked, your time is the same and you don't need to do anything. If June 5 doesn't suit you, reply and we'll release your place.
-We're sorry for the confusion.
-button: See your booking
-:::
-
-The correction comes first, the apology is short, and people know whether they have to act.
-
-Afterward, ask which of the four passes should have caught it and add a line to your standing notes. Leave blame out of it. A team that feels safe pointing out mistakes finds them sooner.
+You can try it on whatever draft is on your desk right now. Put your brief beside it and underline everything you didn't say. If you end up with no underlines at all, wonderful. If you find free frames in there, you'll know what to write in your notes.
 
 ## FAQs about AI marketing assistants
 
-### What is an AI marketing assistant?
+### Can I let an AI marketing assistant post by itself?
 
-It's software that helps you plan, write or organize marketing when you ask it to. Some only draft text, and others can also schedule posts and send emails. Tools that carry out several steps are often called [AI marketing agents](/blog/ai-marketing-agent).
-
-### Can I trust an AI marketing assistant to post by itself?
-
-Keep a person's approval on anything public. Even a very good assistant can't know that you sold out this morning or that a customer is grieving.
-
-### How long should it take to review AI content?
-
-Plan on a couple of minutes for a short post and about ten for an email or page. If reviews keep running long, the brief probably needs more facts in it.
+I'd keep a person's yes on anything public. The assistant doesn't know that you sold out this morning, or that the customer it's cheerfully writing to had a terrible week with you.
 
 ### Who should approve AI content in a small business?
 
-Someone who knows the facts and can say no. For everyday posts, that may be the person who asked for them. For prices, offers and sensitive topics, it should be the owner or an expert.
+Someone who knows the facts and is comfortable saying no. For everyday posts, the person who asked for the draft is fine. Prices and offers should go to the owner, and anything medical, legal or financial to whoever's qualified.
 
-### Do you have to tell people that marketing content is made with AI?
+### What mistakes should I look for first?
 
-Rules differ by country, industry and platform, and they're still changing. Check the ones that apply to you. When AI has made a picture that someone could mistake for a real event or person, say so.
+Dates, prices and promises, because those are the ones that cost you something. After that, look for details you never gave it, and for a tone that's more excited than you've ever been about anything.
 
-### What mistakes does AI make most often in marketing?
+### Do I have to tell people that content was made with AI?
 
-In our view, the ones to watch are invented details, wrong dates, promises you didn't make and a tone that is too excited. All four are easy to fix once you look for them.
+It depends on your country, your industry and the platform, and the rules are still changing, so check the ones that apply to you. If AI made a picture that somebody could mistake for a real person or event, say so either way.
 
-## Get started with Claritia
+### Can the assistant check its own work?
 
-Good approval depends on a clear brief, four short checks and one named person for each kind of content.
-
-Try the first check today. Take the next AI draft on your desk, put your brief beside it and mark every detail you didn't supply. Those two minutes will show you what your assistant tends to invent.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and practice on a real draft, with nothing sent until you've approved it.
+You can ask it to list every claim in the draft that wasn't in your brief, and that's a handy first look. Treat the answer as a hint. It wrote the free frames in the first place, so the last look should still be yours.
