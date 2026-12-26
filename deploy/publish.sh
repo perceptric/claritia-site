@@ -35,5 +35,8 @@ fi
 printf '{"commit":"%s"}\n' "$commit" > version.json
 # What's in .dockerignore stays out. Unchanged files are left alone, and the new pages arrive before old ones go.
 rsync -rlc --delete-after --exclude-from=.dockerignore --exclude=.dockerignore ./ "$SITE/"
+# Every picture the articles use has to have arrived (in Dec 2026 a leave-out rule was too wide and 149 screenshots went missing).
+gone=$(grep -rhoE '"/assets/blog/[^" ?#]+' "$SITE/blog" --include=index.html | cut -c2- | sort -u | while read -r f; do [ -f "$SITE$f" ] || echo "$f"; done)
+if [ -n "$gone" ]; then say "WARNING: live articles use pictures that aren't on the site:"; echo "$gone" | head -n 20; fi
 printf '%s' "$now" > "$WORK/live"
 say "Live: $now"

@@ -1,18 +1,19 @@
 # Files the site never serves: deploy/publish.sh leaves them out (Caddyfile refuses them too).
+# The leading / means the top folder only: without it, rsync also leaves out folders like assets/blog/tools/.
 .git
-.github
+/.github
 .gitignore
 .htaccess
 .dockerignore
 .DS_Store
-.taste-skill
-tools
-blog/preview
-README.md
-BRAND.md
-AGENTS.md
-Dockerfile
-deploy
-blog/drafts
-sample/photos
-docs/photos.json
+/.taste-skill
+/tools
+/blog/preview
+/README.md
+/BRAND.md
+/AGENTS.md
+/Dockerfile
+/deploy
+/blog/drafts
+/sample/photos
+/docs/photos.json
