@@ -6,35 +6,27 @@ kind: workflow
 date: 2027-01-25
 ---
 
-If you want shoppers to come back to your online store, you need a few emails that go out at the right moment without you having to remember them.
+Email marketing for ecommerce is the set of emails an online store sends to win a first order and earn the next one. Most stores need seven: a welcome, a checkout reminder, a thank-you, a how-to, a review request, a restock reminder and a win-back.
 
-Seven will cover most of it for you: a welcome, a checkout reminder, a thank-you, a how-to, a review request, a restock note and a win-back. Each one is set off by something a shopper does, so most of your work is choosing the right starting point and knowing when to hold back.
+Each one is started by something a shopper does, so the emails go out on time without anyone remembering them. Without them, a customer's first order often ends with a receipt and nothing else. They may like what they bought and still forget where it came from.
 
-Without them, your customer's first order often ends with a receipt and then silence. They liked what they bought, and they've forgotten the name of your shop.
-
-This guide is for you if you run a small store and write your own email. The examples all come from one made-up shop, Ember Row, where Dez and Paloma sell hot sauce by the bottle and by the box of three.
-
-**By the end of this guide, you'll know:**
-
-- What to write in each of the seven emails, with full text to copy
-- What starts each one, and when you'd skip it
-- What the tools cost at 5,000 and 10,000 people, and which one suits your store
+This guide gives you the full text of all seven, explains when to send each one and when to hold it back, and compares what the tools cost. It is written for small stores that write their own email.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to have your welcome and thank-you emails drafted in your own style.
 
 ## Key takeaways
 
-- Five of the seven depend on orders, so you'll want to connect your store first.
-- You'll get more from the thank-you and the how-to than from discount emails. They give nothing away, and they help decide whether someone orders from you again.
-- For the checkout reminder, you need a tool that can see your checkout. In Claritia, that means Shopify stores only, from the Growth plan up.
-- Sooner or later, two of your emails will want the same person on the same day. A simple order of importance solves most of it.
-- If you have a Shopify store and a tight budget, Shopify's own email tool is hard to beat on price.
+- Five of the seven emails depend on orders, so connect your store before you write them.
+- Start with the thank-you and the how-to. They cost you no discount, and they help a new customer enjoy what they bought.
+- A checkout reminder needs a tool that can see your checkout. In Claritia, that means Shopify stores only, from the Growth plan up.
+- Rank your emails by importance. Sooner or later, two of them will be due to the same person on the same day.
+- If you run a Shopify store on a tight budget, Shopify's own email tool has the lowest price.
 
 ## Ecommerce email triggers
 
-A trigger is the event that starts an email, such as a filled-in form or a paid order. Your email tool can only react to events it can see, so the trigger decides which of the seven you're able to send.
+A trigger is the event that starts an email, such as a completed form or a paid order. Your email tool can only react to events it can see, so your triggers decide which of the seven emails you can send.
 
-This table shows you where each one begins in Claritia. If you use another tool, you'll usually find the same events under slightly different names.
+This is where each one starts in Claritia. Other tools have similar events under slightly different names.
 
 | Email | With a Shopify store | If you take payments with Stripe |
 |---|---|---|
@@ -46,260 +38,295 @@ This table shows you where each one begins in Claritia. If you use another tool,
 | 6. Restock | An order, then weeks | A payment, then weeks |
 | 7. Win-back | A group, such as "two orders, nothing in 120 days" | A payment, then months |
 
-Nothing here starts when someone only looks at a product, because Claritia has no trigger for that.
+The example we'll use throughout is illustrative. Ember Row is a two-person store where Dez and Paloma sell hot sauce by the bottle and by the box of three. It runs on Shopify, so all seven emails are open to it. A store that uses only Stripe can send six.
 
-Before you write a word, there are three things you'll want to know about your own shop:
+Here is what Ember Row's shoppers do, and what each action can start:
 
-- **Where your orders are recorded.** Shopify, Stripe or somewhere else decides which column you're in.
-- **Where people join your list.** The welcome needs a sign-up form, and it's worth having one even if most people subscribe at your checkout.
-- **How long your delivery takes.** Two of the seven should wait until the package is in someone's hands.
-
-:::figure connect
-title: Your shop does the telling
-An order comes in, your store passes it on, and the right email starts. You could be asleep, or labeling bottles.
+:::board
+title: What Ember Row's email tool can see
+columns: What a shopper does | Seen by | What it starts
+Fills in the sign-up form | Your form | #Welcome
+Leaves the checkout for an hour | Shopify | #Checkout reminder
+Pays for an order | Shopify | #Thank-you / How-to / Review / Restock
+Looks at a product and leaves | Nothing | -No email
+pop: flow | One order starts four emails | Each has its own wait
 :::
 
-Ember Row sells through Shopify, so all seven are open to it. If yours is a Stripe shop, you can still send six of them.
+The last row matters if you expect to email people about products they viewed. Claritia has no trigger for that.
+
+Before you write anything, answer three questions about your store:
+
+- **Where are your orders recorded?** Shopify or Stripe decides which column of the table applies to you.
+- **Where do people join your list?** The welcome needs a sign-up form, even if most people subscribe at checkout.
+- **How long does delivery take?** The how-to and the review request should wait until the package has arrived.
 
 ## 7 examples of ecommerce emails
 
-Here they are in the order your customer meets them. All seven go to Marlon, a shopper we've also made up, so you can see how the tone changes as he goes from stranger to regular.
+The emails below follow the order in which a customer receives them. All seven go to Marlon, an example shopper, so you can see how the message changes as he goes from new subscriber to regular customer.
 
-The preview is the gray text you see next to the subject in most inboxes. Where an email has more than one button, you'll find the extra ones in square brackets.
+:::steps
+title: Seven emails, from sign-up to win-back
+mail | Welcome | When he joins the list
+bell | Checkout reminder | An hour after he leaves
+heart | Thank-you | When he first orders
+page | How-to | A day after delivery
+star | Review request | About three weeks after the order
+grid | Restock reminder | About eight weeks after the order
+users | Win-back | After 120 days without an order
+:::
+
+The preview is the gray text next to the subject in most inboxes. Where an email has more than one button, the extra ones are in square brackets.
 
 ### 1. Welcome email that helps people choose
 
-**Starts:** the moment they join. **Hold it if:** they've already ordered, since they'd be getting a first-order code a day late. **Preview:** "It's friendlier than it looks. The green one isn't."
+**Starts:** when someone joins your list. **Hold it if:** they have already ordered, because a first-order code would arrive too late. **Preview:** "A quick guide to our heat scale, from 1 to 5."
+
+A new subscriber hasn't tried your product, so help with choosing is worth more to them than a bigger discount. Marlon doesn't know whether he would enjoy a mild sauce or a hot one. Paloma does, so she tells him where to start:
 
 :::email
 from: Paloma at Ember Row
-subject: Your code, and a warning about the orange one
+subject: Your 10% code, and the bottle to start with
 Hi Marlon,
 Here's 10% off your first order: **FIRSTFIRE**.
-New here? Our bottles go from 1 to 5. Most people start at 2, which is Smoked Plum. It's sweet first and warm later. The green one is a 5, and Dez still can't finish a taco with it.
-We write twice a month, usually with something to cook.
-button: Find your number
+Our sauces run from 1 (mild) to 5 (very hot). Most new customers start with Smoked Plum, which is a 2. It tastes sweet first and warm afterward.
+We write twice a month, usually with a recipe.
+button: Find your heat level
+pop: heart | One clear place to start | He doesn't have to compare every bottle
 :::
 
-If your shoppers have never tasted your product, they need help choosing far more than they need a bigger discount. Marlon has no idea whether he's a 2 or a 4, and you do.
+The advice you give depends on what you sell:
 
-The help you give depends on what you sell:
-
-- **Clothes:** Which size to pick if you're between two.
-- **Skincare:** Which product suits dry skin, and which suits oily.
-- **Coffee:** Which bag to try first if you like it mild.
+- **Clothes:** which size to order when you're between two.
+- **Skincare:** which product suits dry skin and which suits oily skin.
+- **Coffee:** which bag to try first if you like it mild.
 
 ### 2. Checkout reminder that answers one worry
 
-**Starts:** an hour after they leave your checkout. **Hold it if:** the order went through on another device. **Preview:** "Shipping is $6, however many bottles you add."
+**Starts:** an hour after someone leaves your checkout. **Hold it if:** the order went through on another device. **Preview:** "Shipping is $6, however many bottles you add."
+
+People leave a checkout for a reason, and the step where they stopped usually tells you what it was. Common ones are:
+
+- "Why does shipping cost that much?"
+- "Will it arrive before Saturday?"
+- "What if it doesn't fit?"
+- "I'll finish this later, when I have my card."
+
+Answer the one you hear most often. Marlon stopped on the shipping page, so his email explains the cost:
 
 :::email
 from: Dez at Ember Row
-subject: Still want the box of three?
+subject: Your Smoked Plum, and why shipping is $6
 Hi Marlon,
-You got as far as the shipping page, so I'm guessing it was the $6. It's a flat price. One bottle or nine, it stays at $6, because glass is heavy and we'd rather not do the math.
-If it was something else, reply and tell me. I pack in the mornings and answer in the afternoons.
+Your bottle of Smoked Plum is still in your cart. You stopped at the shipping page, so here is how it works: shipping is $6 for any order, whether you buy one bottle or nine.
+If something else held you up, reply to this email. I answer every afternoon.
 button: Finish my order
 :::
 
-If you look at the step where people leave, you can answer whatever that page asked of them. Here it was a cost, so the email explains the cost.
-
-You've left a few checkouts yourself, so you know what goes through people's heads at that point:
-
-- "Why is shipping that much?"
-- "Will it get here before Saturday?"
-- "What if it doesn't fit?"
-- "I'll do it later, when my card is nearby."
-
-The one you hear most is the one your email should answer, in plain words. And because yours came from a person, people write back:
+Send it from an address that a person reads, because some shoppers will write back with the question that stopped them:
 
 :::chat
-Marlon: The $6 is fine. I need it by Saturday, though. Is that a silly thing to ask of a sauce?
-You: It isn't. If you order tonight, it's on tomorrow's truck and with you by Friday.
-Marlon: Done. My brother's grilling and he thinks he likes spicy food.
+Marlon: The $6 is fine, but I need it by Saturday. Is that possible?
+You: Yes. If you order by tomorrow morning, it ships the same day and reaches you by Friday.
+Marlon: Great, I'll order first thing.
 :::
 
-Your reminder can only reach shoppers who'd already typed their email address, so it helps if that field comes first on your checkout page.
+A reminder can only reach shoppers who have already typed their email address, so put that field first on your checkout page.
 
-Shopify also has an abandoned checkout email of its own, and it's [always free](https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/email/pricing). If one reminder is all you want, you can use that and spend your time on the next five.
+Shopify also has its own abandoned checkout email, and it's [always free](https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/email/pricing). If one reminder is all you need, use that one and spend your time on the other emails.
 
 ### 3. Thank-you email that says what happens next
 
-**Starts:** when a new customer's order comes in. **Hold it if:** never. Everyone deserves this one. **Preview:** "What happens to your order between now and Thursday."
+**Starts:** when a new customer's order comes in. **Hold it if:** nothing should hold this one. Every new customer gets it. **Preview:** "What happens to your order between now and Friday."
 
-![Someone closing a cardboard box on a white table by the window](/assets/email-photos/construction-moving-cost-calculator-welcome.jpg)
-
-You know what's going on at your packing table that day. Your customer doesn't, and they'd enjoy hearing it:
+The receipt already covers the order number and the total. Use the thank-you to explain what happens next and who to contact:
 
 :::email
 from: Dez and Paloma at Ember Row
-subject: You've made Paloma do the little dance
+subject: Thank you, and when your order ships
 Hi Marlon,
-A first order from a new town gets a pin on our map and a small dance in the packing room. Yours is the only pin for 90 miles, so thank you.
-We fill bottles on Tuesday and ship on Wednesday. Glass sometimes breaks on the way. If it does, send me a photo and I'll send another, and you don't have to mail anything back.
+Thank you for your first order. The two of us make every bottle ourselves, so a new customer means a lot.
+We pack every morning, and most orders arrive within three days.
+Glass sometimes breaks on the way. If yours does, send us a photo and we'll replace it. You don't need to return anything.
 :::
 
-There's nothing to buy and no button. Your receipt has already dealt with the order number, so this one is free to sound like you. It's still practical, though. By the end, Marlon knows:
+There is no button, because there is nothing to buy. By the end, Marlon knows three useful things:
 
-- When his order is packed and when it leaves
+- When his order ships and when to expect it
 - What to do if a bottle arrives broken
 - Who to write to, by name
 
-The promise about broken glass goes out before anything has gone wrong. That's a far nicer time to read it, and a far nicer time for you to write it.
+Explain the replacement policy before anything goes wrong. A customer who already knows it will send a photo instead of a complaint.
 
 ### 4. How-to email that gets the product used
 
-**Starts:** an order, then a wait of your usual delivery time plus one day. **Hold it if:** the package is delayed. **Preview:** "One of them is ice cream. Trust us."
+**Starts:** an order, then a wait of your usual delivery time plus one day. **Hold it if:** the package is delayed. **Preview:** "Dinner tonight, and one idea for the weekend."
+
+A product that sits unopened is never reordered. That is as true for running shoes, candles and face cream as it is for hot sauce, so use this email to help people start:
 
 :::email
 from: Paloma at Ember Row
-subject: Three things to put Smoked Plum on tonight
+subject: Three ways to use Smoked Plum this week
 Hi Marlon,
-Your bottle should be on the table by now. Shake it hard, because the good bits sink.
-**Tonight:** fried eggs. Four drops each.
-**This weekend:** a spoonful in the pan with roast carrots, ten minutes before the end.
-**When nobody's watching:** vanilla ice cream.
-It keeps for six months in the fridge once it's open. It has never lasted that long at our house.
+Your bottle should have arrived by now. Shake it well before you pour, because the fruit settles at the bottom.
+**Tonight:** four drops on fried eggs.
+**This weekend:** a spoonful over roast carrots, ten minutes before they're done.
+**For dessert:** a little on vanilla ice cream.
+Keep it in the fridge once it's open, and it will last six months.
 button: See all nine recipes
 :::
 
-A sauce that sits unopened never gets reordered. The same is true if you sell running shoes, candles or face cream, so you'll want to help people to that first use.
+Ember Row's deliveries take about three days, so its how-to goes out on day four.
 
-***Pro tip:** It's worth reading your last 20 customer questions before you write this one. If three people asked you the same thing after their order arrived, that answer belongs near the top.*
+***Pro tip:** Read your last 20 customer questions before you write this email. If three people asked the same thing after their order arrived, put that answer near the top.*
 
 ### 5. Review request with an easy first question
 
-**Starts:** an order, then about three weeks. **Hold it if:** they've written to you with a problem that isn't fixed yet. **Preview:** "One tap, and it helps the next nervous person."
+**Starts:** an order, then about three weeks. **Hold it if:** the customer has reported a problem that isn't solved yet. **Preview:** "One tap, and it helps the next customer choose."
+
+An empty box under five stars asks for a lot of effort. A question with three possible answers is easier to start:
 
 :::email
 from: Dez at Ember Row
-subject: Too hot, too mild or about right?
+subject: Was it too hot, too mild or about right?
 Hi Marlon,
-You've had Smoked Plum for a couple of weeks. How was it?
+You've had Smoked Plum for a couple of weeks. How was the heat?
 **[Too hot]**
 **[About right]**
 **[Too mild]**
-Whichever you press, there's room to say more on the next page. Reviews that say "it was too much for me" are as useful as the kind ones, because they help people pick the right number.
+You can add a comment on the next page. "Too hot for me" is as helpful as praise, because it helps other people pick the right bottle.
 :::
 
-An easy first question gets people going. An empty box with five stars above it can feel like homework, and you've probably closed a few of those yourself. If you sell shoes, you could ask "runs small, true to size or runs large?" and learn just as much.
+Send all three answers to the same review page. If only the happy customers saw it, your reviews would mislead the next shopper. The answers are still useful to you, because each one suggests what to recommend next:
 
-You'll want all three answers to lead to the same review page. If you showed it only to the happy ones, it wouldn't be fair to your next customer, who's relying on those reviews to choose.
+:::board
+title: Where each answer leads
+columns: Marlon's answer | Page he sees | What to suggest next
+Too hot | +Review page | A sauce rated 1
+About right | +Review page | The same bottle
+Too mild | +Review page | A sauce rated 3
+pop: star | Every answer can become a review | Happy or not
+:::
+
+A shoe store could ask "Did it run small, true to size or large?" and learn just as much.
 
 ### 6. Restock reminder timed to your own customers
 
-**Starts:** an order, then about eight weeks. **Hold it if:** they've ordered since. **Preview:** "The same box, two taps, home by the weekend."
+**Starts:** an order, then about eight weeks. **Hold it if:** they have ordered since. **Preview:** "The same bottle, or something a little hotter."
+
+A restock reminder works when it arrives shortly before the product runs out:
 
 :::email
 from: Paloma at Ember Row
-subject: Is it making the empty bottle noise?
+subject: Running low on Smoked Plum?
 Hi Marlon,
-Going by most people's appetites, your Smoked Plum is close to the noise. You know the one.
-If you'd like to go up a number, Charred Pineapple is a 3 and tastes like a barbecue in July. And if you've still got half a bottle, ignore me and have it on eggs.
-button: Send me the same again
+Most customers finish a bottle in about two months, so yours may be close to empty.
+You can order the same one again below. If you'd like more heat, Charred Pineapple is a 3 and goes well with anything grilled.
+Still have plenty? There's nothing you need to do.
+button: Order the same again
 :::
 
-Eight weeks is a guess for hot sauce, so you'll need your own number. It's already sitting in your past orders:
+Eight weeks is an example for hot sauce. Find your own number in your past orders:
 
-:::steps
-title: How you'd find your own restock date
-users | People who ordered twice | You look them up in your store
-cal | The days between | You count the gap for each one
-mail | A little before that | Your reminder goes out
-:::
+1. Look up customers who have ordered twice.
+2. Count the days between their two orders.
+3. Set the reminder a little before the usual gap.
 
-The email only makes sense if you sell things that run out or wear down:
+This email only suits products that run out or wear down:
 
-- **A good fit:** Food, coffee, skincare, pet food, vitamins, razor blades.
-- **Better skipped:** Furniture, art and jewelry. You could send care tips there instead.
+- **Good fit:** food, coffee, skincare, pet food, vitamins and razor blades.
+- **Skip it:** furniture, art and jewelry. Send care tips instead.
 
 ### 7. Win-back email with an easy way out
 
-**Starts:** when someone lands in a group you've described, such as two orders and nothing for 120 days. **Hold it if:** a sale is running, since they'll hear about that anyway. **Preview:** "If it was the green one, we understand."
+**Starts:** when someone joins a group you have described, such as two orders and nothing for 120 days. **Hold it if:** a sale is running, because they will hear about that anyway. **Preview:** "Two milder sauces, and a smaller bottle for $5."
+
+A win-back needs real news. Ember Row has two milder sauces, which will interest anyone who found the first one too hot:
 
 :::email
 from: Dez at Ember Row
-subject: Did we burn you?
+subject: Was it the heat?
 Hi Marlon,
-You ordered twice last spring and then vanished. I'm nosy, so I have to ask: was it the heat, the price, or do you have eleven bottles from other people?
-Since you were here, we've made two milder ones and a small bottle for $5.
-Or press this, and I'll stop writing. There are no hard feelings, and I'll still wave if I see you at a market. **[Take me off the list]**
+You ordered from us twice last spring, and we haven't heard from you since. If the sauce was too hot, we've made two milder ones. There's also a small bottle for $5 if you'd like to try one first.
+If you'd rather not hear from us, use the second button and we'll stop writing. **[Take me off the list]**
 button: See what's new
 :::
 
-Asking someone if they'd like to leave can feel backwards. (You worked hard for that list.) You still have good reasons to do it:
+Offering people a way to leave can feel wrong after the work of building a list. There are good reasons to do it:
 
-- With most tools, people who've lost interest still cost you money every month.
-- Their silence can make inboxes trust your other emails less.
-- A clean goodbye leaves a better memory of you than a spam report.
-
-For the people who might stay, you'll want some real news to share. Two milder sauces will interest anyone who found the first one too hot.
+- Many tools charge for everyone on your list, including people who never open an email.
+- Low interest can make inbox providers trust your other emails less.
+- An unsubscribe does less harm than a spam report.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** and get a first draft of any of these seven for your own shop.
 
 ## How to stop ecommerce emails from overlapping
 
-Your emails need an order of importance, so the top one can win. You'll run into this sooner than you'd think.
+Rank your emails, and let the most important one win. Without a ranking, a shopper who does several things in one week receives an email for each of them.
 
-Say Marlon joins your list on Monday, leaves a checkout on Tuesday and buys on Wednesday morning, and your regular newsletter goes out at noon. Without any rules, he hears from you four times in three days:
+Suppose Marlon joins the list on Monday, leaves a checkout on Tuesday and buys on Wednesday morning. The regular newsletter goes out at noon the same day. That makes four emails in three days:
 
 :::week
-title: Marlon's inbox when nobody set any rules
-Mon | mail | Your code, and a warning about the orange one | The welcome
-Tue | bell | Still want the box of three? | The reminder
-Wed | heart | You've made Paloma do the little dance | The thank-you
-Wed | page | What to cook this month | Your newsletter
+title: Marlon's inbox without a ranking
+Mon | mail | Your 10% code, and the bottle to start with | Welcome
+Tue | bell | Your Smoked Plum, and why shipping is $6 | Reminder
+Wed | heart | Thank you, and when your order ships | Thank-you
+Wed | page | What to cook this month | Newsletter
 :::
 
-Each of those is a nice email. Together they're a lot, and you can fix it with two small habits.
+Each email is reasonable by itself. The last one asks him to buy a few hours after he ordered. Two habits prevent that.
 
 ### 1. Rank your emails by how much they matter today
 
-If you've never ranked yours, this order works for most shops:
+This order works for most stores:
 
-1. Anything about an order he's placed
+1. Anything about an order the customer has placed
 2. The checkout reminder
 3. The welcome
 4. Restock and win-back
 5. Your newsletter
 
-In practice, that means you add a check to each workflow: "Has he ordered since this started?" If the answer is yes, the workflow ends and your thank-you takes over.
+To apply it, add a check to each workflow: "Has this person ordered since it started?" If the answer is yes, the workflow ends and the thank-you takes over.
 
 ### 2. Choose who gets each newsletter
 
-Your newsletter doesn't have a trigger, so you decide who it goes to each time. Sending to your whole list is an easy habit, and it's how someone who ordered an hour ago gets asked to order.
+A newsletter has no trigger, so you choose who receives it each time. Sending it to the whole list is an easy habit, and it is how a customer who ordered this morning gets asked to order again.
 
-A few small groups solve that. If you were running Ember Row, you could manage with four:
+Four groups are enough for a store the size of Ember Row. Here is how it might divide a list of 5,000:
 
-- **Ordered in the last three days.** You'd leave them out this time. Three days is a comfortable gap after an order.
-- **Joined but never ordered.** They'd like your help choosing a first bottle.
-- **Ordered once or more.** They get recipes, new flavors and early news from you.
-- **Nothing for 120 days.** They're in the win-back, so they can skip the newsletter until they answer.
+:::board
+title: Who gets this month's newsletter
+columns: Group | People | Newsletter
+Ordered in the last three days | 45 | -Leave out
+Joined, never ordered | 1,755 | +Send, with a new first line
+Ordered before | 2,600 | +Send
+No order for 120 days | 600 | -Leave out
+pop: heart | Marlon is in the first group | His thank-you went out this morning
+:::
 
-You don't need a separate newsletter for each. One version with a different opening line for new people is plenty at this size.
+The last group is in the win-back, so it can skip the newsletter until those people respond. The other two groups can share one newsletter. Change only the opening line, so people who have never ordered get help choosing a first bottle.
 
 ## How to prepare ecommerce emails for a sale
 
-Your automatic emails don't know there's a sale on, so you'll want half an hour the day before to check them. These are the four that usually need a hand from you:
+Automatic emails don't know that a sale is on. Set aside half an hour the day before to check these four:
 
 | Email | What can go wrong | What to do |
 |---|---|---|
-| Welcome | The 10% code stacks on top of the sale price | Turn stacking off, or swap the code out |
+| Welcome | The 10% code stacks on top of the sale price | Turn stacking off, or replace the code |
 | Checkout reminder | It shows yesterday's price | Test it with one unfinished order of your own |
-| Thank-you | It promises Wednesday, and you're four days behind | Change the shipping line |
+| Thank-you | It promises delivery in three days, and you're four days behind | Change the shipping line |
 | Win-back | It offers less than the sale does | Pause it until the sale ends |
 
-The first row can hurt you the most. If Ember Row runs 25% off and FIRSTFIRE still works on top, every new subscriber gets both.
+The first row can cost you the most. If Ember Row runs 25% off and FIRSTFIRE still works on top of it, every new subscriber gets both discounts.
 
-A note in your calendar will remind you to change them all back. That second half hour is the one you're likely to forget, because by then you're tired and the sale is over.
+Add a calendar reminder to change everything back when the sale ends. This is the step people tend to forget.
 
-If you sell gifts, you could also add your last safe shipping date to the thank-you and the newsletter from the start of December. It saves you a week of answering the same question.
+If you sell gifts, also add your last safe shipping date to the thank-you and the newsletter from the start of December. It answers a question many customers will have that month.
 
 ## How much does ecommerce email marketing cost?
 
-For a list of 5,000 people, you can expect to pay between $10 and $100 a month, depending on the tool. Some tools charge you for the emails you send, and others for the people on your list.
+For a list of 5,000 people, expect to pay between $10 and $100 a month, depending on the tool. Some tools charge for the emails you send, and others charge for the people on your list.
 
-These are monthly prices, read on December 22, 2026, for a store that emails everyone four times a month.
+These are monthly prices for a store that emails everyone four times a month, read on December 22, 2026:
 
 | Tool | 5,000 people | 10,000 people | Good to know |
 |---|---|---|---|
@@ -308,10 +335,10 @@ These are monthly prices, read on December 22, 2026, for a store that emails eve
 | [Omnisend](https://www.omnisend.com/pricing/) Standard | $81 | $132 | Works with WooCommerce, BigCommerce and Wix too. Texts are on Pro |
 | [Klaviyo](https://www.klaviyo.com/pricing) Email | $100 | $150 | Counts everyone it can email |
 
-The gaps are easier for you to see as bars:
+The chart shows how each price changes when the list doubles:
 
 :::chart
-title: What you'd pay a month as your list grows
+title: Monthly price as your list grows
 series: 5,000 people | 10,000 people
 Shopify Messaging: 10 | 30
 Claritia Growth: 59 | 79
@@ -319,18 +346,18 @@ Omnisend Standard: 81 | 132
 Klaviyo Email: 100 | 150
 :::
 
-If you're on Shopify, its own tool is the cheapest place for you to start by a long way. It's called Shopify Messaging, and it lives inside your store's admin.
+On Shopify, the built-in tool is the cheapest place to start. It is called Shopify Messaging, and it's part of your store's admin.
 
 [![Shopify's page for its own email tool, Shopify Messaging](/assets/blog/tools/shopify-email.webp)](https://www.shopify.com/email-marketing)
 
 ### Orders you need to cover the cost
 
-You can work this out on the back of a packing slip. You take what you keep from an average order once the product, packaging and shipping are paid for, then divide the price by it.
+To check whether a tool pays for itself, take what you keep from an average order after the product, packaging and shipping. Then divide the tool's monthly price by that amount.
 
-Ember Row's average order is $34, and about $15 of that is left. At 5,000 people, that works out as:
+Ember Row's average order is $34, and about $15 of it is left. With 5,000 people on the list, it needs:
 
-- **Claritia at $59:** four extra orders a month to pay for itself.
-- **Klaviyo at $100:** seven.
+- **Claritia at $59:** four extra orders a month.
+- **Klaviyo at $100:** seven extra orders a month.
 
 :::stats
 title: Extra orders a month that pay for the tool
@@ -339,109 +366,117 @@ $15 | kept from each order
 7 | orders cover $100
 :::
 
-Those are pretend figures, so you'll want to put in your own. If your answer comes out at 40 orders, you'd be better off starting with a cheaper tool and coming back later.
+Those are example figures, so use your own. If your answer is 40 orders, start with a cheaper tool and review the decision when your list has grown.
 
 ## Which ecommerce email marketing tool should you choose?
 
-You'll want to choose by what your store runs on first, then by how much control you want. The cheapest tool is no bargain for you if it can't see your orders.
+Choose by the platform your store runs on first, then by how much control you need. A low price doesn't help if the tool can't see your orders.
 
-**Klaviyo** is an email, text and WhatsApp marketing platform for online stores, and it goes deepest of the three. It suits you if you want emails that react to browsing, predictions about who'll buy next and fine control over every group.
+**Klaviyo** is an email, text and WhatsApp marketing platform for online stores, and it goes deepest of the three.
 
-Someone has to look after all that, though. If there are two of you, you could end up paying for settings nobody opens. You can see how the bill works in our [Klaviyo pricing guide](/blog/klaviyo-pricing).
+- **Strong fit:** stores that want emails based on browsing, predictions about who will buy next and fine control over every group.
+- **Consider another tool:** teams of one or two with no time to manage it. You could end up paying for settings that nobody uses.
 
-**Omnisend** is an email, text and web push tool made for online stores. It has ready-made store workflows, and it's the better choice if you're on WooCommerce, BigCommerce or Wix. It'll also cost you less than Klaviyo at both sizes in the table.
+Our [Klaviyo pricing guide](/blog/klaviyo-pricing) explains how the bill works.
 
-**[Claritia](/solutions/ecommerce)** is an agentic marketing platform that plans and writes your emails, social posts and forms together. It's ours, and it fits you if you're a small team that also has to launch things.
+**Omnisend** is an email, text and web push tool made for online stores, with ready-made store workflows.
 
-Once you connect [Shopify](/integrations/shopify) or [Stripe](/integrations/stripe), you can ask for "a thank-you when someone orders, a how-to four days later and a review request after three weeks." It drafts all three for you to approve. Store connections come with the paid plans, so you'd use the 30-day trial for drafting and a first newsletter.
+- **Strong fit:** stores on WooCommerce, BigCommerce or Wix. It also costs less than Klaviyo at both sizes in the table.
+- **Consider another tool:** Shopify stores on a tight budget, because Shopify Messaging costs far less.
 
-Launches work the same way. You type "the summer box is out on June 3" and you'd get these on one calendar:
+**[Claritia](/solutions/ecommerce)** is an agentic marketing platform that plans and writes emails, social posts and forms together. We make it, so weigh it against the other two with that in mind.
 
-- The launch email
-- Posts for Instagram, Facebook, X and LinkedIn
-- A sign-up form
+- **Strong fit:** small teams that run product launches as well as store emails.
+- **Consider another tool:** stores that need checkout reminders on WooCommerce or Wix, which Claritia can't send. Texts work only through your own Twilio account.
 
-:::window calendar
+Once [Shopify](/integrations/shopify) or [Stripe](/integrations/stripe) is connected, you can ask for "a thank-you when someone orders, a how-to four days later and a review request after three weeks." Claritia drafts all three for you to approve. Store connections come with the paid plans, so use the 30-day trial for drafting and a first newsletter.
+
+Launches work the same way. If Paloma types "the summer box is out on June 3," Claritia plans the pieces on one calendar:
+
+:::board
+title: The summer box launch
+columns: Piece | Channel | Status
+Sign-up form for the launch | Form | +Approved
+The summer box is here | Email | ~Waiting for you
+Three sauces, one box | instagram: Instagram | ~Waiting for you
+Where to find the summer box | facebook: Facebook | ~Waiting for you
+pop: check | Nothing is sent yet | An owner approves each piece
 :::
 
-You can also describe a group of customers in plain words, which is handy for the win-back. New people join it on their own when they match:
+It can write the posts for X and LinkedIn too.
+
+You can also describe a group of customers in plain words, which is useful for the win-back. New people join the group automatically when they match:
 
 ![A group in Claritia of people with two or more orders and none in the last 90 days](/assets/blog/ui/ui-email-segment.webp)
 
-There are two things you should know before you pick it. Claritia can't remind shoppers who leave a WooCommerce or Wix checkout, and texts only work through your own Twilio account.
-
 ## Common ecommerce email marketing mistakes
 
-Most of these come from emails that you set up well and then left alone. (We've all done it.) All four are quick to fix.
+Most problems come from emails that were set up well and then left alone. These four are quick to fix.
 
 ### 1. Sending reminders from two tools
 
-If Shopify's checkout email is on and you build another one, your shopper gets both, which looks careless even when each one is lovely. You only need the one you like better, so the other can be switched off.
+If Shopify's checkout email is on and you build another one, shoppers receive both. Choose the one you prefer and switch the other off.
 
 ### 2. Asking for a review of something that hasn't arrived
 
-"How was it?" is an odd question when the package is still in a depot, and it invites a one-star review about the post office. It's safer to count from delivery, and to add extra days for your orders abroad.
-
-:::photo yellow-postbox-close
-note: bell | Marlon hasn't opened it yet | Your question can wait
-:::
-
-You don't control the mail, so a generous wait is the only part of this you get to choose.
+"How was it?" makes no sense while the package is still in transit, and it can lead to a one-star review about the delivery. Count the wait from the delivery date, and add extra days for orders abroad.
 
 ### 3. Linking to a sold-out product
 
-An automatic email keeps its links long after the product has gone, so someone taps "Send me the same again" and lands on an empty page.
+An automatic email keeps its links after a product has sold out, so a customer who taps "Order the same again" can land on an empty page.
 
-When something's gone, you can send people to a [back-in-stock form](/templates/ecommerce-back-in-stock) and tell them the day it returns. It doesn't need to ask for much:
+When something sells out, link to a [back-in-stock form](/templates/ecommerce-back-in-stock) and email people on the day it returns. The form needs only two questions:
 
 :::form
-title: Smoked Plum is resting
-text: The next batch is on its way. We'll write to you once, the day it's bottled.
+title: Smoked Plum is sold out
+text: Leave your email, and we'll write once, on the day it's back.
 Your email | marlon@example.com
 How many would you like? | One bottle / *A box of three*
 button: Tell me when it's back
 :::
 
+The second question also tells Dez how much to make.
+
 ### 4. Using discount codes that never end
 
-If every email has 10% off, your real price is 10% lower, and your regulars learn to wait for the next code. You'll get more from codes if you keep them for the welcome and the odd thank-you.
+If every email includes 10% off, your real price is 10% lower, and regular customers learn to wait for the next code. Keep codes for the welcome and an occasional thank-you.
 
-***Pro tip:** If you use a different code in each email that has one, you can trace your orders without opening a report. When FIRSTFIRE shows up on an order, you'll know which email brought it.*
+***Pro tip:** Use a different code in each email that has one. When FIRSTFIRE appears on an order, you know which email brought it, without opening a report.*
 
 ## FAQs about email marketing for ecommerce
 
 ### What emails should an online store send?
 
-You'd do well to start with a thank-you, a how-to and a checkout reminder. You can add the welcome, review request, restock and win-back over the next couple of months, along with a newsletter twice a month.
+Start with a thank-you, a how-to and a checkout reminder. Add the welcome, review request, restock and win-back over the next couple of months, along with a newsletter twice a month.
 
 ### What's the best email marketing software for ecommerce?
 
-Klaviyo suits you if you want the most control, Omnisend covers the widest range of store builders, and Shopify Messaging costs you the least on Shopify. Claritia is a good match if you'd like your emails, posts and forms planned together.
+It depends on your store. Klaviyo offers the most control, Omnisend works with several store builders, and Shopify Messaging costs the least on Shopify. Claritia suits small teams that want emails, posts and forms planned together.
 
 ### How many emails a week should an online store send?
 
-One newsletter a week is comfortable for most lists, plus whatever a shopper sets off by ordering from you. If your unsubscribes jump after a certain email, that's your answer about that one.
+One newsletter a week is comfortable for most lists, plus the emails that a shopper's own orders start. If unsubscribes jump after a certain email, review that email first.
 
 ### Can you do ecommerce email marketing without Shopify?
 
-Yes. If you take payments with Stripe, you can run every email here except the checkout reminder in Claritia. For reminders on WooCommerce, BigCommerce or Wix, you'd be better off with Omnisend.
+Yes. If you take payments with Stripe, Claritia can send every email in this guide except the checkout reminder. For reminders on WooCommerce, BigCommerce or Wix, Omnisend is the better choice.
 
 ### Do ecommerce emails need a discount?
 
-No. Of the seven here, only the welcome has one. Your cooking ideas, sizing help and honest shipping dates give people a reason to open as well.
+No. Of the seven emails here, only the welcome includes one. Recipes, sizing help and honest shipping dates also give people a reason to open.
 
 ### How long does ecommerce email marketing take to work?
 
-Your thank-you and checkout emails can help within days, because they act on orders happening now. Restock and win-back emails need a few months of order history before they've got much to work with.
+The thank-you and checkout emails can help within days, because they respond to orders happening now. Restock and win-back emails need a few months of order history first.
 
 ## Get started with Claritia
 
-A good store email answers the question your shopper has that day, and the easiest one for you to start with comes right after an order.
+A good store email answers the question a shopper has that day. The easiest one to start with comes right after an order.
 
-So here's a small thing you could do today: order something from your own store and read what arrives in your inbox. If all you get is a receipt, you'll want to write email 3 tonight. It's short, it sells nothing, and it's the nicest of the seven to receive.
+To see what your customers get now, place an order in your own store and read every email that arrives. If the only one is a receipt, write email 3 first. It's short, and every new customer will read it at a moment when they want to hear from you.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to draft that thank-you in your own voice, then the how-to that goes behind it.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to draft that thank-you in your own voice, then the how-to that follows it.
 
-When you're happy with the words, the Shopify and Stripe connections on Growth can send them after each order. If you haven't sent email from your own domain before, our [small business email guide](/blog/email-marketing-for-small-business) covers the setup.
+When the wording is right, the Shopify and Stripe connections on Growth can send both after each order. If you haven't sent email from your own domain before, our [small business email guide](/blog/email-marketing-for-small-business) covers the setup.
 
-After that, one email a week will get you through all seven before the spring is out. Dez would tell you to start at a 2 and work up.
+After that, add one email a week. At that pace, all seven are running in less than two months.
