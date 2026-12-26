@@ -29,3 +29,7 @@ Lowest team bill: $90 a month on Team Advantage, $276 on Team Premier, for 3 use
 - SSO and a custom subdomain are Enterprise only
 
 **Not on the page:** individual plan prices (a separate tab that didn't save), free plan limits, payment processors and fees, file uploads on team plans, whether the response allowance is per user or per team, and HubSpot or Salesforce by name.
+
+**Individual plans, read December 26, 2026** (https://www.surveymonkey.com/pricing/individual/): Basic free (1 user, unlimited surveys, 10 questions each, a limited number of
+responses to view). Standard $149 a month, billed monthly, 1,000 responses a month. Advantage $39 a month billed yearly ($468), 15,000 responses a year. Premier $139 a month
+billed yearly ($1,668), 40,000 a year. Skip logic starts on Standard; white label on Premier. $0.15 for each extra response.
