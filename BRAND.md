@@ -71,8 +71,8 @@ sections sits a 79px band with full-width hairlines. Section heads are a small c
 
 ## Words
 
-Short, plain and calm, at a 9th-grade level. Sentence case. Buttons say what happens. No hype, no emoji, and no
-made-up customers, quotes or numbers.
+Sentence case in the interface. Buttons say what happens. No made-up customers, quotes or numbers. For articles, see
+`tools/writing-samples.md`.
 
 ## The home page (December 2026)
 
