@@ -1,20 +1,44 @@
 /* The home page: Claritia's tokens and type, with people, moving drawings and more green.
    Loaded after shared.css, sample.css and sample-demo.css; every new class starts with rc-. */
-/* The demo: one white panel with its tabs sitting on the edge */
-.sp-demo { --sp-demo-w: min(1280px, calc(100vw - 48px)); display: block; margin-top: 118px; padding: 62px 22px 22px; border-radius: 32px; background: #fff; box-shadow: 0 0 0 1px rgba(8, 100, 68, .1), 0 50px 90px -50px rgba(8, 100, 68, .4); position: relative; }
-.sp-dtabs { position: absolute; left: 50%; top: 0; z-index: 3; display: flex; flex-direction: row; align-items: center; gap: 2px; max-width: calc(100% - 24px); margin: 0; padding: 6px; border-radius: 40px; transform: translate(-50%, -50%); overflow-x: auto; scrollbar-width: none; box-shadow: var(--sh-hover); }
-.sp-dtabw { flex: none; border-radius: 30px; }
-.sp-dtabw:has(.sp-dtab.is-on) { background: var(--green-100); box-shadow: none; }
-.sp-dtab { width: auto; gap: 9px; min-height: 46px; padding: 0 20px 0 9px; border-radius: 30px; flex-direction: row; }
-.sp-dtab__ic { width: 30px; height: 30px; border-radius: 50%; }
-.sp-dtab .i { width: 16px; height: 16px; }
-.sp-dtab__t small, .sp-dtab__go { display: none; }
-.sp-dtab__t b { white-space: nowrap; }
-.sp-dtab__bar { top: auto; left: 48px; right: 20px; bottom: 5px; width: auto; height: 3px; transform: scaleX(0); transform-origin: left; }
-.sp-dtab.is-run .sp-dtab__bar { animation-name: sp-fill; }
-.sp-dsay { max-width: 760px; margin: 0 auto; text-align: center; text-wrap: balance; }
+/* The demo: one white panel. With room for it, the tabs stay on the left while the five scenes scroll past, and each
+   scene plays as it arrives. On smaller screens the tabs sit on the panel's edge and one scene shows at a time. */
+.sp-demo { --sp-demo-w: min(1400px, calc(100vw - 48px)); position: relative; margin-top: 96px; padding: 20px; border-radius: 32px; background: #fff; box-shadow: 0 0 0 1px rgba(8, 100, 68, .1), 0 50px 90px -50px rgba(8, 100, 68, .4); }
+.sp-dstages { container-type: inline-size; }
+.sp-dsay { text-wrap: balance; }
 .sp-dsay img { display: inline; vertical-align: -2px; }
-.sp-dtabs .rc-pause { margin-left: 4px; }
+@media (min-width: 1101px) {
+  .sp-demo { grid-template-columns: 212px minmax(0, 1fr); gap: 20px; }
+  .sp-dtabs { top: calc(var(--sp-head) + 14px); gap: 4px; margin-top: 0; padding: 0; background: none; box-shadow: none; }
+  .sp-dtab { padding: 10px 10px 8px; }
+  .sp-dtab__t small { display: none; }
+  .sp-dtab__t b { font-size: 16px; }
+  .sp-dtab__bar { left: 3px; }
+  .sp-dtab__go { display: grid; grid-template-rows: 0fr; margin: 0 0 0 58px; visibility: hidden; opacity: 0; }
+  .sp-dtab__go > span { display: flex; align-items: center; gap: 4px; min-height: 0; overflow: hidden; }
+  .sp-dtabw:has(.sp-dtab.is-on) .sp-dtab__go { grid-template-rows: 1fr; padding-bottom: 12px; visibility: visible; opacity: 1; }
+  .sp-dtabs .rc-pause { order: 9; margin: 8px 0 0 10px; }
+  .sp-dstages { display: grid; gap: 64px; }
+  .sp-dstage { grid-area: auto; visibility: visible; opacity: 1; scroll-margin-top: 18px; /* on top of the page's own scroll-padding */ }
+  .sp-dsay { min-height: 46px; display: block; padding-top: 10px; font-size: 20px; line-height: 28px; }
+  .sp-dstage .k { margin-top: 10px; }
+}
+@media (min-width: 1101px) and (prefers-reduced-motion: no-preference) {
+  .sp-dtab__go { transition: grid-template-rows .4s var(--ease-out), opacity .3s ease, padding .4s var(--ease-out); }
+}
+@media (max-width: 1100px) {
+  .sp-dtabs { position: absolute; left: 50%; top: 0; z-index: 3; display: flex; flex-direction: row; align-items: center; gap: 2px; max-width: calc(100% - 24px); margin: 0; padding: 6px; border-radius: 40px; transform: translate(-50%, -50%); overflow-x: auto; scrollbar-width: none; box-shadow: var(--sh-hover); }
+  .sp-dtabw { flex: none; border-radius: 30px; }
+  .sp-dtabw:has(.sp-dtab.is-on) { background: var(--green-100); box-shadow: none; }
+  .sp-dtab { width: auto; gap: 9px; min-height: 46px; padding: 0 20px 0 9px; border-radius: 30px; flex-direction: row; }
+  .sp-dtab__ic { width: 30px; height: 30px; border-radius: 50%; }
+  .sp-dtab .i { width: 16px; height: 16px; }
+  .sp-dtab__t small, .sp-dtab__go { display: none; }
+  .sp-dtab__t b { white-space: nowrap; }
+  .sp-dtab__bar { top: auto; left: 48px; right: 20px; bottom: 5px; width: auto; height: 3px; transform: scaleX(0); transform-origin: left; }
+  .sp-dtab.is-run .sp-dtab__bar { animation-name: sp-fill; }
+  .sp-dsay { max-width: 760px; margin: 0 auto; text-align: center; text-wrap: balance; }
+  .sp-dtabs .rc-pause { margin-left: 4px; }
+}
 
 /* ---------- Connect your agent, and the six steps ---------- */
 .rc-agents { position: relative; }
@@ -61,7 +85,7 @@
   .rc-agents > .rc-fig { position: relative; right: auto; top: auto; width: 300px; margin: 0 0 8px -30px; transform: none; }
 }
 @media (max-width: 1100px) {
-  .sp-demo { width: auto; margin-left: 0; padding: 48px 12px 12px; }
+  .sp-demo { display: block; width: auto; margin-top: 118px; margin-left: 0; padding: 48px 12px 12px; }
 }
 @media (max-width: 960px) { .sp-faq { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 760px) {

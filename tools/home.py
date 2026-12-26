@@ -1,9 +1,9 @@
 """The second half of the home page build: takes the page tools/sample.py puts together and adds the people, the moving
-drawings, Before and after, the "One workspace" windows (tools/home_workspace.py) and the closing envelope. Its styles and
+drawings, Before and after, the "One workspace" cards (tools/home_modules.py) and the closing envelope. Its styles and
 scripts are in assets/recook/. Used by tools/sample.py; there is nothing to run here."""
 import re
 
-from home_workspace import SECTION as WORKSPACE
+from home_modules import SECTION as WORKSPACE
 from shell import RC_V as V
 
 h = ""
@@ -37,7 +37,7 @@ def build(page: str) -> str:
 def steps() -> None:
     global h
     # ---------- Head ----------
-    swap("</head>", f'<link rel="stylesheet" href="/assets/recook/recook.css?v={V}">\n<link rel="stylesheet" href="/assets/recook/workspace.css?v={V}">\n</head>')
+    swap("</head>", f'<link rel="stylesheet" href="/assets/recook/recook.css?v={V}">\n<link rel="stylesheet" href="/assets/recook/modules.css?v={V}">\n</head>')
     swap("</body>", f'<script src="/assets/recook/recook.js?v={V}" defer></script>\n</body>')
 
     # ---------- Hero ----------

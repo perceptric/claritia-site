@@ -7,7 +7,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = "https://tryclaritia.com"
 SITE_CSS_V = 30
 SITE_JS_V = 18
-RC_V = 13
+RC_V = 14
 OWN_V = 3  # own-ai.css and own-ai.js
 # Claritia Visitors: counts page views and names the companies behind them (key for tryclaritia.com).
 VISITORS_TAG = '<script defer src="https://app.tryclaritia.com/f/embed.js" data-site="c008a6400aee4d20af3f1b08a62b1aac"></script>'

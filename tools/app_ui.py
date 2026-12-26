@@ -5,7 +5,7 @@ app/AgentBar.tsx and the tokens in src/app/globals.css. When the app changes, ch
 (raise APP_V after a change)."""
 import html
 
-APP_V = 1
+APP_V = 2
 CSS = f'<link rel="stylesheet" href="/assets/app-ui.css?v={APP_V}">\n'
 
 esc = lambda s: html.escape(s, quote=True)

@@ -14,8 +14,8 @@
   colors and Tia, and the home page demo (`tools/sample_scenes.py`) and tour windows (`win()` in `tools/sample.py`) use
   them. When the app's look changes, change it there, raise `APP_V` and rebuild.
 - The header, phone menu and footer are written into `index.html` by `tools/nav.py` (edit the menus there).
-  `tools/sample.py` builds the home page around them, and `tools/home.py` (with `tools/home_workspace.py`, the "One
-  workspace" windows) is its second half: people, moving drawings and the closing envelope, styled in `assets/recook/`. `tools/shell.py` copies them into every generated page, so after changing
+  `tools/sample.py` builds the home page around them, and `tools/home.py` (with `tools/home_modules.py`, the "One
+  workspace" cards) is its second half: people, moving drawings and the closing envelope, styled in `assets/recook/`. `tools/shell.py` copies them into every generated page, so after changing
   them run `python3 tools/nav.py && python3 tools/sample.py && python3 tools/pages.py && python3 tools/nav.py` (pages.py builds /platform, /solutions and /compare from tools/pages.json, tools/solutions.json and tools/compare.json), then `python3 tools/templates.py && python3 tools/emails.py && python3 tools/workflows.py && python3 tools/legal.py && python3 tools/pricing.py && python3 tools/products.py && python3 tools/integrations.py && python3 tools/blog.py && python3 tools/llms.py` (llms.py writes llms.txt from the same data files).
 - Every page is made of the same parts, so change them once: `tools/kit.py` (the hero with two people, the green band,
   the moving drawings, the closing box), `tools/windows.py` (the app windows), `tools/people.py` (who and what each

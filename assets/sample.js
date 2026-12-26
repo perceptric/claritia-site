@@ -1,5 +1,5 @@
-// Sample landing page (/sample): the demo under the hero (five tabs, each plays its scene and then hands over to the
-// next), the monthly or yearly prices, and the questions that open one at a time. The page reads without this file.
+// Sample landing page (/sample): the demo under the hero (five scenes: stacked beside pinned tabs, or one at a
+// time on small screens), the monthly or yearly prices, and the questions that open one at a time. The page reads without this file.
 (function () {
   "use strict";
   var COUNT_MS = 1200;
@@ -57,13 +57,21 @@
     var popsEnd = all(stage, POPS).reduce(function (most, el) { return Math.max(most, (Number(el.dataset.at) || 0) + POP_MS); }, 0);
     return Math.max(last, popsEnd) + HOLD_MS;
   };
-  var play = function (stage) {
+  // Back to the first moment, at once: without k-still the finished scene would fade out behind Tia.
+  var reset = function (stage) {
     stopStage(stage);
+    stage.classList.add("k-still");
     parts(stage).forEach(function (el) {
       el.classList.remove("on", "off");
       if (el.dataset.type !== undefined) el.textContent = "";
       if (el.dataset.count !== undefined) el.textContent = fmt(el, 0);
     });
+    all(stage, POPS).forEach(function (el) { el.classList.add("k-pop"); el.classList.remove("k-pop--gone"); });
+    void stage.offsetWidth;
+    stage.classList.remove("k-still");
+  };
+  var play = function (stage) {
+    reset(stage);
     parts(stage).forEach(function (el) {
       if (el.hasAttribute("data-at")) {
         later(stage, function () {
@@ -76,13 +84,14 @@
       if (el.hasAttribute("data-clear")) later(stage, function () { el.textContent = ""; }, Number(el.dataset.clear));
     });
     all(stage, POPS).forEach(function (el) {
-      el.classList.add("k-pop");
-      el.classList.remove("k-pop--gone");
       later(stage, function () { el.classList.add("k-pop--gone"); }, (Number(el.dataset.at) || 0) + POP_MS);
     });
   };
 
-  // ---------- The demo: tabs above one stage at a time ----------
+  // ---------- The demo ----------
+  // With room (WIDE) the five scenes stand one under the other: each plays when it reaches the middle of the screen and
+  // the pinned tabs follow. On smaller screens the tabs show one scene at a time and hand over to the next.
+  var WIDE = window.matchMedia("(min-width: 1101px)");
   var demo = document.querySelector(".sp-demo");
   var tabs = all(document, ".sp-dtab");
   var panes = all(document, ".sp-dstage");
@@ -91,34 +100,86 @@
   var current = 0;
   var next = 0;
   var inView = false;
-  var show = function (n) {
+  var still = function () { return CALM.matches || window.rcPaused; };
+  var mark = function (n) {
     current = n;
-    window.clearTimeout(next);
     tabs.forEach(function (t, i) {
       t.classList.toggle("is-on", i === n);
       t.classList.remove("is-run");
       t.setAttribute("aria-pressed", i === n ? "true" : "false");
     });
     panes.forEach(function (p, i) { p.classList.toggle("is-on", i === n); });
-    stages.forEach(function (s, i) { if (i !== n) finish(s); });
-    if (CALM.matches || window.rcPaused || !inView) { finish(stages[n]); return; }
+  };
+  // Plays scene n with its tab's bar running, and says how long it takes
+  var run = function (n) {
     var ms = lengthOf(stages[n]);
     void tabs[n].offsetWidth; // restart the bar
     tabs[n].style.setProperty("--sp-run", ms + "ms");
     tabs[n].classList.add("is-run");
     play(stages[n]);
-    next = window.setTimeout(function () { show((n + 1) % tabs.length); }, ms);
+    return ms;
   };
-  tabs.forEach(function (t, i) { t.addEventListener("click", function () { show(i); }); });
+  var show = function (n) {
+    window.clearTimeout(next);
+    mark(n);
+    stages.forEach(function (s, i) { if (i !== n) finish(s); });
+    if (still() || !inView) { finish(stages[n]); return; }
+    next = window.setTimeout(function () { show((n + 1) % tabs.length); }, run(n));
+  };
+
+  var ready = []; // back at its start and waiting: plays when it arrives
+  // Every scene waits at its start; finished ones (motion off, or small screens) show how they end
+  var prime = function () {
+    var wait = WIDE.matches && !still();
+    ready = panes.map(function () { return wait; });
+    stages.forEach(wait ? reset : finish);
+  };
+  var arrive = function (n) {
+    if (n !== current) mark(n);
+    if (still()) { finish(stages[n]); return; }
+    if (ready[n]) { ready[n] = false; run(n); }
+  };
   if (demo && tabs.length) {
+    prime();
+    var onScreen = new IntersectionObserver(function (list) {
+      if (!WIDE.matches) return;
+      list.forEach(function (e) {
+        var n = panes.indexOf(e.target);
+        if (e.isIntersecting) return;
+        tabs[n].classList.remove("is-run");
+        ready[n] = !still();
+        if (still()) finish(stages[n]); else reset(stages[n]);
+      });
+    });
+    var middle = new IntersectionObserver(function (list) {
+      if (!WIDE.matches) return;
+      list.forEach(function (e) { if (e.isIntersecting) arrive(panes.indexOf(e.target)); });
+    }, { rootMargin: "-55% 0px -44% 0px" });
+    panes.forEach(function (p) { onScreen.observe(p); middle.observe(p); });
     new IntersectionObserver(function (list) {
       list.forEach(function (e) {
         var was = inView;
         inView = e.isIntersecting;
+        if (WIDE.matches) return;
         if (inView && !was) show(current);
         if (!inView && was) { window.clearTimeout(next); tabs[current].classList.remove("is-run"); finish(stages[current]); }
       });
     }, { threshold: SEEN }).observe(demo);
+    tabs.forEach(function (t, i) {
+      t.addEventListener("click", function (e) {
+        if (!WIDE.matches) { show(i); return; }
+        if (e.isTrusted) { panes[i].scrollIntoView({ behavior: CALM.matches ? "auto" : "smooth", block: "start" }); return; }
+        // The pause button presses the open tab: stop where it ends, or play it again
+        tabs[i].classList.remove("is-run");
+        prime();
+        if (!still()) arrive(i);
+      });
+    });
+    WIDE.addEventListener("change", function () {
+      window.clearTimeout(next);
+      prime();
+      if (!WIDE.matches && inView) show(current);
+    });
   }
 
   // ---------- Tia looks at the pointer, as she does in the app ----------
@@ -343,9 +404,9 @@
 
   // Text, buttons and cards, numbered within their group so they arrive one after another.
   var groups = [
-    ['.sp-pill, .sp-hero .sp-lead, .sp-hero .sp-cta, .sp-demo', false],
+    ['.sp-pill, .sp-hero .sp-lead, .sp-hero .sp-cta', false],
     ['.sp-split__t .sp-lead, .sp-agents > .sp-frame > .sp-lead, .sp-agents > .sp-frame > .sp-cta, .sp-head .sp-lead, .sp-head .sp-cta, .sp-head .sp-switch, .sp-faq .sp-lead, .sp-faq .sp-cta, .sp-end__t .sp-lead, .sp-end__t .sp-cta, .sp-stack .sp-cta, .sp-more', false],
-    ['.sp-diffbox, .sp-box, .sp-plan, .sp-planx p, .sp-post, .sp-faq__i', true]
+    ['.sp-diffbox, .sp-box, .sp-plan, .sp-planx p, .sp-post, .sp-faq__i, .rc-mod', true]
   ];
   var watched = [];
   groups.forEach(function (g) {

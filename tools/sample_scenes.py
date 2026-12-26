@@ -286,13 +286,13 @@ TAB_PAGE = {
 
 
 def hero() -> str:
-    """The demo under the hero: the five tabs in a column beside one stage at a time. Each tab plays its scene, then the
-    next one starts. Each tab also links to its page."""
+    """The demo under the hero: the five tabs in a column that stays put while the five stages scroll past it. On small
+    screens the tabs sit on top and show one stage at a time (assets/sample.js). Each tab also links to its page."""
     tabs = "".join(
         f'<div class="sp-dtabw{" is-on" if n == 0 else ""}"><button type="button" class="sp-dtab{" is-on" if n == 0 else ""}" data-tab="{n}" aria-pressed="{"true" if n == 0 else "false"}">'
         f'<span class="sp-dtab__ic">{i(TAB_ICON[name])}</span><span class="sp-dtab__t"><b>{name}</b><small>{TAB_PAGE[name][0]}</small></span>'
         f'<span class="sp-dtab__bar" aria-hidden="true"></span></button>'
-        f'<a class="sp-dtab__go" href="{TAB_PAGE[name][1]}">See {TAB_PAGE[name][2]}{i("arrow")}</a></div>'
+        f'<a class="sp-dtab__go" href="{TAB_PAGE[name][1]}"><span>See {TAB_PAGE[name][2]}{i("arrow")}</span></a></div>'
         for n, (name, _say, _fn) in enumerate(TABS))
     stages = "".join(
         f'<div class="sp-dstage{" is-on" if n == 0 else ""}"><p class="sp-dsay">{say}</p>{fn()}</div>'

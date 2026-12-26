@@ -116,7 +116,7 @@
 .au-work small { display: block; font-size: 11.5px; line-height: 15px; color: var(--au-muted); }
 
 /* Less room: the sidebar folds to its icons */
-@media (max-width: 1240px) {
+@container (max-width: 1060px) {
   .au-app { --au-tia: 264px; grid-template-columns: 46px minmax(0, 1fr); }
   .au-side { align-items: center; padding: 6px 6px 4px; }
   .au-brand b, .au-brand .au-i, .au-ws, .au-create span, .au-create .au-i:last-child, .au-side__l, .au-nav > span:not(.au-tile), .au-nav__more, .au-me span { display: none; }

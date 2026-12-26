@@ -58,6 +58,7 @@
 .k-win { position: absolute; z-index: 3; border-radius: var(--r-lg); background: var(--surface); box-shadow: 0 40px 80px -24px rgba(0,0,0,.35), 0 12px 24px -12px rgba(0,0,0,.2), 0 0 0 1px rgba(0,0,0,.08); overflow: hidden; }
 
 /* ---------- Timing: hidden until its moment ---------- */
+.js .k.k-still, .js .k.k-still * { transition: none !important; } /* back to the start at once, with nothing fading behind */
 .js .k [data-at] { opacity: 0; transform: translateY(8px) scale(.985); transition: opacity 360ms var(--ease-out), transform 480ms var(--ease-out); }
 .js .k [data-at].on { opacity: 1; transform: none; }
 .js .k .k-win[data-at] { transform: translateY(40px) scale(.94); transition: opacity 420ms var(--ease-out), transform 640ms var(--ease-spring); }
@@ -356,12 +357,15 @@ html:not(.js) .k-cursor { display: none; }
 }
 
 /* ---------- Smaller screens ---------- */
-@media (max-width: 1240px) {
+@container (max-width: 1180px) {
+  .k-saved, .k-seg .k-hide, .k-post small .au-i { display: none; }
+}
+@container (max-width: 1060px) {
   .k { --k-clear: 302px; }
   .k-gmail, .k-li, .k-site { left: 84px; }
-  .k .k-hide { display: none; }
+  .k .k-hide, .k-tabs span:nth-child(7) { display: none; }
 }
-@media (max-width: 999px) {
+@container (max-width: 900px) {
   .k .au-app { --au-tia: 224px; }
   .k { --k-clear: 262px; }
   .k-tabs { gap: 12px; }
@@ -380,7 +384,7 @@ html:not(.js) .k-cursor { display: none; }
   .k-src { grid-template-columns: 90px minmax(0, 1fr) 40px; }
   .k-src .k-meter { display: none; }
 }
-@media (max-width: 760px) {
+@container (max-width: 690px) {
   .k { padding: 8px; --k-stage-h: 796px; }
   .k .au-app { grid-template-columns: minmax(0, 1fr); padding: 5px; }
   .k .au-side { display: none; }
