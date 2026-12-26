@@ -349,7 +349,7 @@ def tool_page(k):
     after = windows.rows([show], f"Claritia with {esc(t['name'])}")
     green = kit.band(f"{t['name']} does its part. Claritia does the rest.", "Forms, follow-up emails and posts in one place, connected to what you already use.", ["Follow up with every new lead", "A form for quote requests", "Tell customers what's new this month"], BANDS[ORDER.index(k) % len(BANDS)])
     main = hero + frame(workflows) + frame(connect) + f'<div class="sp">{after}</div>' + green + frame(tpls) + frame(more) + faq(t["faq"]) + kit.end(f"{t['name']} and Claritia", "work well together", go=(f"Connect {t['name']}", f"{APP}/signup"), who=(a, b))
-    title = f"{t['h1']} · Claritia"
+    title = t.get("title") or t["h1"]
     lds = ld(crumbs_ld([("Integrations", "/integrations"), (t["name"], f"/integrations/{k}")])) + ld(faq_ld(t["faq"]))
     return page(f"/integrations/{k}", title, t["desc"], main, lds)
 
@@ -383,7 +383,7 @@ var l=document.querySelector('[data-ix-kind="'+sec.id+'"]');if(l)l.hidden=!n;});
     </div>""") + f'<div class="sp">{windows.rows(["tools", "sync"], "Claritia with your tools")}</div>' + kit.end("Keep your tools.", "Add Claritia") + script
     desc = f"Claritia integrations: {len(ORDER)} tools, from HubSpot, Salesforce and Slack to Google Sheets, Mailchimp, Teams, Twilio and webhooks."
     lds = ld(crumbs_ld([("Integrations", "/integrations")]))
-    return page("/integrations", "Integrations · Claritia", desc, main, lds)
+    return page("/integrations", f"Integrations With HubSpot, Slack and {len(ORDER) - 2} More", desc, main, lds)
 
 
 def sitemap():

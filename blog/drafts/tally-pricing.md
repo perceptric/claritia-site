@@ -1,5 +1,6 @@
 ---
 title: Tally Pricing 2027: Free, Pro and Business Plan Costs
+seo_title: Tally Pricing 2027: Free, Pro and Business Plans
 description: Tally is free for unlimited forms. Pro is $29 a month, or $24 billed yearly. See what each plan adds, free workarounds, and the real total at three sizes.
 category: Forms
 kind: price

@@ -1,5 +1,6 @@
 ---
 title: 9 Best Meeting Schedulers for Outlook and Microsoft 365 (2026)
+seo_title: 9 Best Meeting Schedulers for Outlook (2026)
 description: Compare the best meeting scheduler for Outlook and Microsoft 365: how each one syncs your calendar, adds Teams links, and what it costs in 2026.
 category: Scheduling
 kind: meeting

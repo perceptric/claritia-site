@@ -1,5 +1,6 @@
 ---
 title: What Is Inbound Lead Generation? Channels and Tools (2026)
+seo_title: What Is Inbound Lead Generation? (2026 Guide)
 description: Inbound lead generation for small B2B teams: the channels that bring buyers to you, the form that captures them, speed to lead, booking and follow-up.
 category: Forms
 kind: form

@@ -1,5 +1,6 @@
 ---
 title: SendGrid Pricing 2027: API and Marketing Plan Costs
+seo_title: SendGrid Pricing 2027: API and Marketing Plans
 description: SendGrid sells two separate plans. See what the Email API and Marketing Campaigns cost in 2027, what extra emails do to your bill, and which one you need.
 category: Email API
 kind: price

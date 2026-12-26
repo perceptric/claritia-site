@@ -1,5 +1,6 @@
 ---
 title: 8 Best Form Builders With Conditional Logic in 2026
+seo_title: 8 Best Conditional Logic Form Builders in 2026
 description: Compare 8 form builders with conditional logic. See which ones skip steps, run calculations and keep logic on the free plan, with real prices for 2026.
 category: Forms
 kind: logic

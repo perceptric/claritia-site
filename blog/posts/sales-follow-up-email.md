@@ -1,5 +1,6 @@
 ---
 title: 9 Sales Follow-Up Email Templates for Inbound Leads (2026)
+seo_title: 9 Sales Follow-Up Email Templates (2026)
 description: Copy 9 sales follow-up email templates for inbound leads, from a demo request with no booking to a follow up email after a sales call, with timing for each.
 category: Workflows
 kind: workflow

@@ -1,5 +1,6 @@
 ---
 title: 10 Lead Capture Form Examples and Fields to Include (2026)
+seo_title: 10 Lead Capture Form Examples and Fields (2026)
 description: See 10 lead capture form examples, from demo requests to quotes and webinars, with the fields each form should ask, why, and the best next step.
 category: Forms
 kind: form

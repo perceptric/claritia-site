@@ -1,5 +1,6 @@
 ---
 title: 7 Best Cheap Social Media Management Tools in 2027: Pricing and Limits
+seo_title: 7 Best Cheap Social Media Management Tools (2027)
 description: Seven cheap social media management tools with real totals for 3, 5 and 10 accounts, what each low price leaves out, and when paying more saves you money.
 category: Social
 kind: social

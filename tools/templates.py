@@ -813,6 +813,7 @@ TEAM_INTRO = {
 KITS = DATA.get("kits", [])
 KIT_OF = {k["industry"]: k for k in KITS}
 BY_ID = {t["id"]: t for t in T}
+SHARED_NAMES = {t["name"] for t in T if sum(x["name"] == t["name"] for x in T) > 1}  # their page titles also say the industry
 
 
 # A category inside one industry ("Quote form templates for construction"), when 3 or more templates fit.
@@ -849,7 +850,7 @@ def combo_page(c: str, i: str, items) -> None:
     body = f"""{gallery_hero(path, title, intro + " Try each one, then use it in a click.", items, crumb, f'<p class="sp-cta">{kit.own_ai()}</p>')}
   {gallery(("category", c), items, ind=i)}
   {CLOSE(esc(title) + ".", "Live on your site in a click.", APP + "/signup", "Start free trial")}"""
-    page(path, f"{title} | Claritia", intro, body, [crumbs([("Form templates", "/templates"), (CAT_LABEL[c], path_of("category", c)), (IND_LABEL[i], path)])])
+    page(path, [f"Free {title}", title, title.replace(" form templates for ", " forms for ")], intro, body, [crumbs([("Form templates", "/templates"), (CAT_LABEL[c], path_of("category", c)), (IND_LABEL[i], path)])])
 
 
 def kit_strip(industry: str) -> str:
@@ -872,10 +873,10 @@ def kit_page(k) -> None:
     <div class="wrap"><div class="tgrid tgrid--3">{"".join(card(x) for x in items)}</div></div>
   </section>
   {CLOSE(esc(k["name"]) + ".", "Live on your site in a click.", use, f"Use all {len(items)}")}"""
-    page(path, f"{k['name']}: {len(items)} free form templates | Claritia", f"The {len(items)} forms to start with: {and_list([x['name'] for x in items])}. Free, ready to use in one click.", body, [crumbs([("Form templates", "/templates"), (IND_LABEL[ind], path_of("industry", ind)), (k["name"], path)])])
+    page(path, [f"{k['name']}: {len(items)} free form templates", f"{k['name']}: {len(items)} form templates", k["name"]], f"The {len(items)} forms to start with: {and_list([x['name'] for x in items])}. Free, ready to use in one click.", body, [crumbs([("Form templates", "/templates"), (IND_LABEL[ind], path_of("industry", ind)), (k["name"], path)])])
 
 
-def list_page(kind: str, v: str, title: str, intro: str, trail: list) -> None:
+def list_page(kind: str, v: str, title: str, intro: str, trail: list, seo=None) -> None:
     items = items_of(kind, v)
     path = path_of(kind, v)
     crumb = "".join(f'<a href="{p}">{esc(n)}</a><span aria-hidden="true">/</span>' for n, p in trail)
@@ -883,7 +884,7 @@ def list_page(kind: str, v: str, title: str, intro: str, trail: list) -> None:
     body = f"""{gallery_hero(path, title, intro + " Try each one, then use it in a click.", items, crumbs_, f'<p class="sp-cta">{kit.own_ai()}</p>')}
   {gallery((kind, v), items, "multi" if kind == "pages" else "one", kit_strip(v) if kind == "industry" else "")}
   {CLOSE(esc(title) + ".", "Live on your site in a click.", APP + "/signup", "Start free trial")}"""
-    page(path, f"{title} | Claritia", f"{len(items)} free form templates. {intro}", body, [crumbs([("Form templates", "/templates")] + trail + [(label_of(kind, v), path)])])
+    page(path, seo or [f"Free {title}", title], f"{len(items)} free form templates. {intro}", body, [crumbs([("Form templates", "/templates")] + trail + [(label_of(kind, v), path)])])
 
 
 def cat_title(c: str) -> str:
@@ -910,7 +911,10 @@ def sub_page(x: str):
 
 
 def family_page(f: str):
-    list_page("family", f, f"{FAM_LABEL[f]} form templates", FAM_INTRO[f], [])
+    lab = FAM_LABEL[f]
+    # A few families share a name with a category or an industry, so their page titles say more.
+    same = lab in CAT_LABEL.values() or lab in IND_LABEL.values()
+    list_page("family", f, f"{lab} form templates", FAM_INTRO[f], [], [f"{len(items_of('family', f))} free {low(lab)} form templates"] if same else None)
 
 
 def category_page(c: str):
@@ -918,7 +922,7 @@ def category_page(c: str):
 
 
 def team_page(x: str):
-    list_page("team", x, TEAM_TITLE[x], TEAM_INTRO[x], [])
+    list_page("team", x, TEAM_TITLE[x], TEAM_INTRO[x], [], ["Free form templates for personal use"] if x == "personal" else None)
 
 
 LOGOS = [("hubspot.svg", "HubSpot"), ("salesforce.svg", "Salesforce"), ("omniscient.svg", "Omniscient"), ("pipedrive.png", "Pipedrive"), ("attio.png", "Attio"),
@@ -1221,7 +1225,9 @@ def template_page(t):
         crumbs([("Form templates", "/templates"), (t["industryLabel"], ind_path), (t["name"], path)]),
         {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in qa]},
     ]
-    page(path, f"{title_h} (free) | Claritia", f"{t['blurb']} A free {t['name'].lower()} form with {questions(t)} questions and {len(THEMES)} styles. Try it, then use it in a click.", body, ld, fonts=theme_fonts_url(t["theme"]))
+    seo = f"{title_h} for {'any business' if t['industry'] == 'general' else low(t['industryLabel'])}" if nm in SHARED_NAMES else title_h
+    short = seo.replace(" form template for ", " form for ") if nm in SHARED_NAMES else seo.replace(" form template", " template")
+    page(path, [seo, short] if nm.lower().startswith("free ") else [f"{seo} (free)", seo, short], f"{t['blurb']} A free {t['name'].lower()} form with {questions(t)} questions and {len(THEMES)} styles. Try it, then use it in a click.", body, ld, fonts=theme_fonts_url(t["theme"]))
 
 
 INDEX_QA = [
@@ -1283,7 +1289,7 @@ def index_page():
   {CLOSE("Make your first form in minutes.", "Free for 30 days, live in a click.", APP + "/signup", "Start free trial")}"""
     page(
         "/templates",
-        "Free form templates for every industry | Claritia",
+        f"{len(T):,} free form templates for every industry",
         f"{len(T):,} free form templates for {len(HAS_PAGE['industry'])} industries in {len(THEMES)} styles: demo requests, quotes, intake, applications, surveys and quizzes. Try each one, then use it in a click.",
         body,
         [crumbs([("Form templates", "/templates")]), {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in INDEX_QA]}],

@@ -1,5 +1,6 @@
 ---
 title: Best Time to Post on Instagram in 2027, by Day and Industry
+seo_title: Best Time to Post on Instagram in 2027
 description: Four big Instagram studies, side by side by day and industry. See where they agree, why one says 5 a.m., and how to find your own best time in two weeks.
 category: Social
 kind: social

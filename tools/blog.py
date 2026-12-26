@@ -4,6 +4,7 @@ A post is a Markdown file in blog/posts/<slug>.md that starts with a few lines b
 
     ---
     title: How to route demo requests to the right rep
+    seo_title: Route demo requests   # only when the title is over 49 characters and shortens badly by itself (seo_titles)
     description: One or two sentences for search results and link previews.
     category: Forms
     kind: form               # the cover's scene: form, meeting, workflow, integration, route, robin, logic,
@@ -295,7 +296,32 @@ def index(posts: list) -> str:
     </div>"""
     script = """<script>(function(){var b=document.querySelectorAll('[data-bl-cat]');b.forEach(function(x){x.addEventListener('click',function(){var c=x.getAttribute('data-bl-cat');b.forEach(function(y){y.setAttribute('aria-pressed',y===x?'true':'false')});document.querySelectorAll('.bl-grid .bl-card').forEach(function(k){k.hidden=!!c&&k.querySelector('.bl-meta b').textContent!==c})})})})();</script>"""
     main = head + frame(grid) + kit.end("Enough reading?", "Go try it") + (script if posts else "")
-    return page("/blog", "Blog · Claritia", "Notes on forms, booking and follow-up for small teams, from the people who build Claritia.", main)
+    return page("/blog", "Blog on Forms, Email and Lead Follow-Up", "Notes on forms, booking and follow-up for small teams, from the people who build Claritia.", main)
+
+
+def seo_titles(p: dict) -> list:
+    """The page title's words, longest first (shell.page_title takes the first that fits): the seo_title line if the post
+    has one, else the title, then without the year, then with less after the colon, then without who it's for."""
+    if p.get("seo_title"):
+        return [p["seo_title"]]
+    t = p["title"]
+    m = re.match(r"^(.*?)(?:(?::|(?<=\?)) (.*?))?( \(\d{4}\))?$", t)
+    lead, rest, year = m.group(1), m.group(2) or "", m.group(3) or ""
+    colon = " " if lead.endswith("?") else ": "
+    out = [t, f"{lead}{colon}{rest}" if rest else lead]
+    if rest.startswith("Features and "):  # "8 Best AI Form Builders in 2026: Features and Pricing"
+        out.append(f"{lead}, Compared")
+    else:
+        bits = re.split(r", and |, | and ", rest) if rest else []
+        for n in range(len(bits) - 1, 0, -1):
+            some = ", ".join(bits[: n - 1]) + (" and " if n > 1 else "") + bits[n - 1]
+            out += [f"{lead}{colon}{some}{year}", f"{lead}{colon}{some}"]
+    out += [lead + year, lead]
+    tail = r"(?:,| for| (?<=Alternatives )With) .*$" if lead[:1].isdigit() else r" (?:and|Without) .*$" if lead.startswith("How to ") else None
+    if tail:
+        short = re.sub(tail, "", lead)
+        out += [short + year, short]
+    return out
 
 
 def post_page(p: dict, others: list) -> str:
@@ -317,7 +343,7 @@ def post_page(p: dict, others: list) -> str:
           "datePublished": p["day"].isoformat(), "image": SITE + p["cover"].split("?")[0], "mainEntityOfPage": f"{SITE}/blog/{p['slug']}",
           "author": {"@type": "Person", "name": p.get("author", "Claritia")}, "publisher": {"@type": "Organization", "name": "Claritia", "logo": {"@type": "ImageObject", "url": f"{SITE}/assets/brand/claritia-app-icon.png"}}}
     lds = '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>\n"
-    return page(f"/blog/{p['slug']}", f"{p['title']} · Claritia", p["description"], main, og_image=SITE + p["cover"].split("?")[0], og_type="article", extra_ld=lds)
+    return page(f"/blog/{p['slug']}", seo_titles(p), p["description"], main, og_image=SITE + p["cover"].split("?")[0], og_type="article", extra_ld=lds)
 
 
 def sitemap(posts: list):

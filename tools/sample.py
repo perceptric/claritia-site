@@ -465,7 +465,7 @@ MAIN = f"""{ICONS}{app_ui.SYMBOLS}
 {kit.end()}
 </div>"""
 
-TITLE = "Claritia: The Agentic Marketing Platform"
+TITLE = "The Agentic Marketing Platform"
 DESC = "One platform for all Email, Social, Forms and Campaigns. Plan, write, post and send every piece from one workspace."
 CSS = '<link rel="stylesheet" href="/assets/sample.css?v=22">\n<link rel="stylesheet" href="/assets/ui-art.css?v=9">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=9">\n' + app_ui.CSS
 JS = '<script src="/assets/sample.js?v=11" defer></script>\n'
@@ -494,7 +494,7 @@ def main() -> None:
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Claritia</title>
+<title>Claritia | The Agentic Marketing Platform</title>
 <meta name="robots" content="noindex">
 <link rel="canonical" href="https://tryclaritia.com/">
 <meta http-equiv="refresh" content="0; url=/">

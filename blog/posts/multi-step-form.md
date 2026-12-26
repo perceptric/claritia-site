@@ -1,5 +1,6 @@
 ---
 title: What Is a Multi-Step Form? How It Works and 6 Examples (2026)
+seo_title: What Is a Multi-Step Form? 6 Examples (2026)
 description: What is a multi-step form? Learn when it beats a single page, how to split questions into steps, use progress bars and skips, plus 6 multi-step form examples.
 category: Forms
 kind: form

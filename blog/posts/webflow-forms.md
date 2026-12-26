@@ -1,5 +1,6 @@
 ---
 title: Webflow Forms: How to Add Multi-Step Forms and HubSpot (2026)
+seo_title: Webflow Forms With Multi-Step and HubSpot (2026)
 description: Learn what a Webflow form can and can't do, then add a multi-step form with logic in one Embed element, or keep your form and send answers to HubSpot.
 category: Integrations
 kind: integration

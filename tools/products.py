@@ -283,7 +283,7 @@ def forms_page():
         + frame(faq(FORMS_FAQ))
         + cta()
     )
-    return page("/products/forms", "Online Form Builder for Your Website, Free to Start · Claritia", f"Claritia is an online form builder for your website. Describe a form and Claritia builds it in your brand, with logic, payments and follow-up emails. {len(tpl.T):,} free templates.", main, faq_ld(FORMS_FAQ))
+    return page("/products/forms", "Online Form Builder for Your Website", f"Claritia is an online form builder for your website. Describe a form and Claritia builds it in your brand, with logic, payments and follow-up emails. {len(tpl.T):,} free templates.", main, faq_ld(FORMS_FAQ))
 
 
 # Meetings ----------------------------------------------------------------------------------------------------------
@@ -335,7 +335,7 @@ def meetings_page():
         + frame(faq(MEETINGS_FAQ))
         + cta()
     )
-    return page("/products/meetings", "Meeting Scheduler and Appointment Scheduling Software · Claritia", "Claritia is a meeting scheduler and online appointment scheduling software for Google and Outlook: booking pages, round robin, polls and booking inside forms.", main, faq_ld(MEETINGS_FAQ))
+    return page("/products/meetings", "Meeting Scheduler and Appointment Scheduling Software", "Claritia is a meeting scheduler and online appointment scheduling software for Google and Outlook: booking pages, round robin, polls and booking inside forms.", main, faq_ld(MEETINGS_FAQ))
 
 
 # Routing ------------------------------------------------------------------------------------------------------------
@@ -377,7 +377,7 @@ def routing_page():
         + frame(shelf("Forms built to qualify", "Each asks what routing needs, then books the right meeting.", ["saas-enterprise-demo", "agency-marketing-audit", "consulting-consultation", "real-estate-buyer-inquiry", "saas-data-maturity-scorecard", "coaching-discovery-call"], "See all qualification templates", "/templates/category/qualify"))
         + cta()
     )
-    return page("/products/routing", "Routing · Claritia", "Claritia Routing: each lead's answers pick the meeting and the person, with round robin, team pools, owner first and a note of why for every lead.", main)
+    return page("/products/routing", "Lead Routing", "Claritia Routing: each lead's answers pick the meeting and the person, with round robin, team pools, owner first and a note of why for every lead.", main)
 
 
 # The index ------------------------------------------------------------------------------------------------------------
@@ -397,7 +397,7 @@ def index_page():
 </div>
 {kit.end()}"""
     extra = f'<link rel="stylesheet" href="/assets/recook/workspace.css?v={shell.RC_V}">\n<link rel="stylesheet" href="/assets/products.css?v={PX_V}">\n'
-    return shell.head("Product · Claritia", "Claritia's products: forms that turn visitors into leads, then email and social posts that follow up, run by Claritia.", "/products", extra) + "\n" + shell.body(main)
+    return shell.head("Forms, Email and Social Media Marketing Software", "Claritia's products: forms that turn visitors into leads, then email and social posts that follow up, run by Claritia.", "/products", extra) + "\n" + shell.body(main)
 
 
 if __name__ == "__main__":

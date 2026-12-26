@@ -34,8 +34,43 @@ SHEET = absolute(block('<div class="sheet">', "</div>\n</div>\n"))
 FOOTER = absolute(block('<footer class="site-footer">', "</footer>"))
 
 
-def head(title: str, desc: str, path: str, extra: str = "", og: bool = True, og_image: str | None = None, og_type: str = "website") -> str:
-    """Everything from <!doctype> to </head>. `extra` is more <link>, <style> or <script> lines."""
+# Page titles ----------------------------------------------------------------------------------------------------
+# Generators pass only the page's own words; head() adds the name, the title case and the length limit.
+# Key pages read "Claritia | Words". Every other page reads "Words | Claritia", so its search words come first.
+KEY_PAGES = {"/", "/products", "/products/forms", "/pricing", "/integrations", "/blog", "/docs"}  # and everything in /platform/
+TITLE_MAX = 60  # Google cuts longer titles off
+SMALL = set("a an the and but or nor for as at by in of on to per via vs".split())
+AS_IS = {"monday", "monday.com", "beehiiv"}  # names their owners write in small letters
+
+
+def title_case(s: str) -> str:
+    """Title case: small joining words stay small unless they come first, last or after a colon or question mark. Words
+    that already have a capital (HubSpot, NPS) and names in AS_IS stay as written."""
+    words = s.split()
+
+    def one(w: str, edge: bool) -> str:
+        bare = w.strip("()?!:,.\"'")
+        if bare in AS_IS or (bare in SMALL and not edge):
+            return w
+        parts = w.split("-")  # Follow-Up, Go-to-Market
+        return "-".join(p if any(c.isupper() or c.isdigit() for c in p) or (0 < i < len(parts) - 1 and p in SMALL)
+                        else re.sub(r"[a-z]", lambda m: m.group().upper(), p, count=1) for i, p in enumerate(parts))
+
+    return " ".join(one(w, i in (0, len(words) - 1) or words[i - 1][-1] in ":?!" or w[0] == "(") for i, w in enumerate(words))
+
+
+def page_title(words, path: str) -> str:
+    """The <title>. `words` is one string, or several from longest to shortest: the first that fits TITLE_MAX is used."""
+    key = path in KEY_PAGES or path.startswith("/platform/")
+    options = [title_case(w) for w in ([words] if isinstance(words, str) else words)]
+    full = [f"Claritia | {w}" if key else f"{w} | Claritia" for w in options]
+    return next((t for t in full if len(t) <= TITLE_MAX), full[-1])
+
+
+def head(title, desc: str, path: str, extra: str = "", og: bool = True, og_image: str | None = None, og_type: str = "website") -> str:
+    """Everything from <!doctype> to </head>. `title` is the page's own words, without Claritia (see page_title). `extra` is
+    more <link>, <style> or <script> lines."""
+    title = page_title(title, path)
     url = f"{SITE}{path}"
     social = (
         f"""<meta property="og:site_name" content="Claritia">

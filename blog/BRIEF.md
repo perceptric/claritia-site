@@ -52,6 +52,7 @@ the company's own page, fix the article, its "read on" date and `tools/facts/`, 
 
 ```
 title:        30 to 70 characters, main search words first, then plain words and the year (see Headings)
+seo_title:    optional, 49 characters at most: the page title in search results, when the title is longer and shortens badly
 description:  120 to 160 characters
 category:     Campaigns | AI | Email | Email API | Social | Forms | Workflows | Integrations
 kind:         the cover: email, social, campaign, price, versus, switch, form, workflow, integration, logic

@@ -1,5 +1,6 @@
 ---
 title: 8 Best Appointment Scheduling Software Tools for Google Calendar (2026)
+seo_title: 8 Best Schedulers for Google Calendar (2026)
 description: Compare 8 appointment scheduling software tools for Google Calendar, from Google's own booking pages to Calendly, on calendars, Meet links and price.
 category: Scheduling
 kind: meeting

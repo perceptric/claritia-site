@@ -1,5 +1,6 @@
 ---
 title: "HubSpot Lead Scoring: How It Works and How to Set It Up (2026)"
+seo_title: HubSpot Lead Scoring: How to Set It Up (2026)
 description: HubSpot lead scoring, step by step. See which HubSpot plans include it, how fit, engagement and predictive scores work, and the mistakes to avoid.
 category: Integrations
 kind: integration

@@ -217,7 +217,7 @@ def index_page() -> None:
   </section>
   {faq_block(QA)}
   {close("Your next email", "is half written", ("Start free trial", APP + "/signup"))}"""
-    page(HOME, "Free email templates for every industry | Claritia", f"{len(T)} free email templates: newsletters, welcome emails, follow-ups, offers, events and more. Use one in your brand, or copy the HTML.", body,
+    page(HOME, f"{len(T)} free email templates for every industry", f"{len(T)} free email templates: newsletters, welcome emails, follow-ups, offers, events and more. Use one in your brand, or copy the HTML.", body,
          [crumbs([("Email templates", HOME)]), faq_ld(QA)])
 
 
@@ -228,7 +228,7 @@ def list_page(path: str, label: str, h: str, box: str, line: str, items, title: 
   {gallery(path, mixed(items))}
   {when_list(items)}
   {close("Your next email", "is half written", ("Start free trial", APP + "/signup"))}"""
-    page(path, f"{title} | Claritia", f"{len(items)} free {title[0].lower() + title[1:] if not title.startswith('SaaS') else title}. {line} Use one in your brand, or copy the HTML.", body, [crumbs([("Email templates", HOME), (label, path)])])
+    page(path, [f"Free {title}", title], f"{len(items)} free {title[0].lower() + title[1:] if not title.startswith('SaaS') else title}. {line} Use one in your brand, or copy the HTML.", body, [crumbs([("Email templates", HOME), (label, path)])])
 
 
 # One email ---------------------------------------------------------------------------------------------------------
@@ -318,7 +318,7 @@ def email_page(t) -> None:
   </section>
   {close("This email", "in your own words", ("Use this template", use))}"""
     who = "" if t["industry"] == "general" else " " + WHO_LINE[t["industry"]]
-    page(path, f"{h}{who} (free) | Claritia", f"{t['blurb']} Free, with three subject lines and when to send it. Use it in your brand or copy the HTML.", body,
+    page(path, [f"{h}{who} (free)", h + who, f"{h} (free)", h], f"{t['blurb']} Free, with three subject lines and when to send it. Use it in your brand or copy the HTML.", body,
          [crumbs([("Email templates", HOME), (u["label"], use_path(u["id"])), (t["name"], path)]), faq_ld(qa)], f'<script src="/assets/emails.js?v={JS_V}" defer></script>\n')
 
 

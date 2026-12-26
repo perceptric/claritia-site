@@ -144,7 +144,7 @@ def index_page() -> None:
   </section>
   {faq_block(QA)}
   {close("Your next follow-up", "is already written", ("Start free trial", APP + "/signup"))}"""
-    page(HOME, "Free B2B workflow templates: forms, emails and timing | Claritia", f"{len(W)} free workflow templates for B2B teams: demo follow-up, trials, renewals, proposals and more. Each one has its form, emails, alerts and timing.", body,
+    page(HOME, "Free B2B workflow templates with forms and emails", f"{len(W)} free workflow templates for B2B teams: demo follow-up, trials, renewals, proposals and more. Each one has its form, emails, alerts and timing.", body,
          [crumbs([("Workflow templates", HOME)]), faq_ld(QA)])
 
 
@@ -345,7 +345,8 @@ def workflow_page(w) -> None:
   </section>
   {close("This workflow", "in your own brand", (kit.BRAND_CTA, use + "&style=own"))}"""
     fonts = f'<link rel="stylesheet" href="{tpl.theme_fonts_url(w["style"]["id"])}">\n<link rel="stylesheet" href="/assets/themes.css?v={tpl.CSS_V}">\n' if w["form"] else ""
-    page(path, f"{h} for {'B2B teams' if w['who'].startswith('Any') else w['who'] if w['who'].startswith('IT') else low(w['who'])} (free) | Claritia",
+    who = "B2B teams" if w["who"].startswith("Any") else w["who"] if w["who"].startswith("IT") else low(w["who"])
+    page(path, [f"{h} for {who} (free)", f"{h} for {who}", f"{h} (free)", h],
          f"{w['line']}. {n} emails over {w['days']} days{', with the form' if w['form'] else ''}. Free to use in your own brand.", body, [crumbs([("Workflow templates", HOME), (nm, path)]), faq_ld(qa)], fonts,
          f'<script src="/assets/workflows.js?v={JS_V}" defer></script>\n')
 

@@ -1,5 +1,6 @@
 ---
 title: "HubSpot Forms: How to Create, Embed and Set Up a Form (2026)"
+seo_title: HubSpot Forms: How to Create and Embed One (2026)
 description: "How to create a HubSpot form, embed it on any site and add a pop-up, plus which HubSpot plan you need for steps, styling and conditional logic in 2026."
 category: Integrations
 kind: integration

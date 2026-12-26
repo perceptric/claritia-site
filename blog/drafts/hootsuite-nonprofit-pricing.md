@@ -1,5 +1,6 @@
 ---
 title: Hootsuite Nonprofit Pricing and 5 Lower-Cost Options (2027)
+seo_title: Hootsuite Nonprofit Pricing and Options (2027)
 description: Approved charities pay $27 to $159 a person for Hootsuite in 2027. See who qualifies, what a team of volunteers would pay, and five tools that may cost less.
 category: Social
 kind: price
