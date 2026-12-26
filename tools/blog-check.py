@@ -1,7 +1,7 @@
 """Checks blog drafts before they're published: python3 tools/blog-check.py [--planned] [slug …]  (no slug: every draft dated 2027 or later;
 --planned: links to articles in tools/blog-plan.json count as fine before they're written)
-Links and pictures exist, lengths fit, the words in blog/BRIEF.md's "avoid" list are absent, and no sentence is shared with
-another post. Prints one line per problem; exits 1 when there is any."""
+Links and pictures exist, lengths fit, the words in blog/BRIEF.md's "avoid" list are absent, headings are plain questions (its
+"Headings" part), and no sentence is shared with another post. Prints one line per problem; exits 1 when there is any."""
 import json
 import pathlib
 import re
@@ -11,6 +11,25 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 DIRS = [ROOT / "blog" / "posts", ROOT / "blog" / "drafts"]
 AVOID = r"\b(delve|unlock\w*|leverag\w+|seamless\w*|robust|game.?changer|supercharg\w+|quietly|simply|obviously|elevate|streamline\w*|cutting.edge|furthermore|moreover|in today's|revolutioni\w+|effortless\w*|utilize\w*|empower\w*|landscape|let's dive|great question|hope this helps|at the end of the day)\b"
 GONE = r"\b(TikTok|YouTube|Pinterest) post\w* (?:in|from|with) Claritia|Claritia(?:'s)? (?:free plan|Starter|Business)\b"
+
+
+# Headings are questions about the keyword, or "How to …". Numbered names ("3. MailerLite") stay plain.
+ASK = r"(What|What's|Why|How|Which|When|Where|Who|Is|Are|Do|Does|Did|Can|Could|Should|Will|Would|Has|Have)\b"
+PUNCHY = r"\bpeople (look|search|ask)|\bsearchers\b|\bhow we (chose|picked|tested)\b|side by side|at a glance|[—!“”]"
+
+
+def bad_headings(body):
+    """What's wrong with an article's headings, one line for each."""
+    out, seen = [], set()
+    for level, h in re.findall(r"^(#{2,4})\s+(.*?)\s*$", re.sub(r"```.*?```|^:::.*?^:::$", "", body, flags=re.S | re.M), re.M):
+        plain = re.sub(r"^(Step \d+: |\d+\. )", "", h)
+        named = re.match(r"\d+\. ", h) and not re.search(r"[:,;]| when | because | that ", plain) and len(plain.split()) <= 9
+        asks = plain.startswith("How to ") and not plain.endswith("?") or re.match(ASK, plain) and plain.endswith("?") and not plain.startswith("How to ")
+        if not (named or asks or h.startswith("FAQs about ")): out.append(f"heading isn't a plain question: {h}")
+        elif re.search(PUNCHY, h, re.I): out.append(f"punchy heading: {h}")
+        if h.lower() in seen: out.append(f"heading used twice: {h}")
+        seen.add(h.lower())
+    return out
 
 
 def meta_of(path):
@@ -32,8 +51,9 @@ def check(slug):
     say = lambda *a: out.append(" ".join(map(str, a)))
     if not 30 <= len(meta.get("title", "")) <= 72: say("title is", len(meta.get("title", "")), "characters")
     if not 115 <= len(meta.get("description", "")) <= 162: say("description is", len(meta.get("description", "")), "characters")
-    for need in ("## Main points", "## Questions", "## Get started", "](https://app.tryclaritia.com/signup)**"):
+    for need in ("## What should you know about ", "## FAQs about ", "## How do you get started with Claritia?", "](https://app.tryclaritia.com/signup)**"):
         if need not in body: say("missing", need)
+    out += bad_headings(body)
     text = re.sub(r"\]\([^)]*\)", "]", body)
     for m in re.finditer(AVOID, text, re.I): say("avoid:", m.group(0), "·", text[max(0, m.start() - 30):m.end() + 20].replace("\n", " "))
     for m in re.finditer(GONE, text): say("claim:", m.group(0))

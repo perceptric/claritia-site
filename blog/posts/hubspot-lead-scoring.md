@@ -14,7 +14,7 @@ HubSpot's lead scoring tool can sort those contacts for you, but its parts are s
 
 Below: how HubSpot lead scoring works, which plans include it, how to set up a score step by step, and the mistakes to avoid.
 
-## Main points
+## What should you know about HubSpot lead scoring?
 
 - HubSpot's lead scoring tool needs Marketing Hub or Sales Hub Professional or Enterprise. Free and Starter don't include it.
 - Contact scores need Marketing Hub, deal scores need Sales Hub, and company scores work on either.
@@ -22,7 +22,7 @@ Below: how HubSpot lead scoring works, which plans include it, how to set up a s
 - Predictive lead scoring, the likelihood to close property, needs Marketing Hub or Sales Hub Enterprise. AI-built contact scores need Marketing Hub Enterprise.
 - Whatever your HubSpot plan, a form tool such as [Claritia](/) can collect qualifying answers and UTM tags and send them to HubSpot, from Growth at $49 a month. Claritia doesn't score leads itself.
 
-## How HubSpot lead scoring works
+## How does HubSpot lead scoring work?
 
 HubSpot lead scoring gives contacts, companies or deals points based on their property values and actions. Each score saves its value in a score property, which you can then use in views, segments, workflows and reports. For the basics, read [what lead scoring is](/blog/what-is-lead-scoring).
 
@@ -38,7 +38,7 @@ Rules sit in groups. Each rule adds or takes away points, each group can have it
 
 *A scoring group in HubSpot's editor, with its own group limit at the top right and an event rule that adds points. Image: [HubSpot Knowledge Base](https://knowledge.hubspot.com/scoring/build-lead-scores).*
 
-### Score decay and thresholds
+### What are score decay and thresholds in HubSpot?
 
 For engagement and combined scores, you can turn on score decay. It cuts the points from an action by a set share every 1, 3, 6 or 12 months, so old activity counts for less. Decay doesn't work on rules filtered by frequency or time frame.
 
@@ -68,7 +68,7 @@ On price, HubSpot lists Marketing Hub Professional from $800 a month with 3 core
 
 Sales Hub Professional starts at $90 a seat a month with a $1,500 onboarding fee, and Sales Hub Enterprise at $150 a seat a month with a $3,500 fee.
 
-## Predictive lead scoring in HubSpot
+## What is predictive lead scoring in HubSpot?
 
 HubSpot has three kinds of AI scoring, and they're easy to mix up.
 
@@ -78,20 +78,20 @@ HubSpot has three kinds of AI scoring, and they're easy to mix up.
 
 Separately, deal scores predict the chance of winning each open deal, on Sales Hub Professional and Enterprise. HubSpot notes they shouldn't be the only thing you base a decision on.
 
-## What you need
+## What do you need to set up HubSpot lead scoring?
 
 - **The right plan:** Marketing Hub Professional or Enterprise to score contacts, or Sales Hub Professional or Enterprise to score deals.
 - **Edit permissions for Lead Scoring:** View permissions only let you see scores.
 - **Clean properties:** Fit rules can only score what's on the record, so job title, company size and region need real values.
 - **A list of your best customers:** Ten or twenty won deals are enough to spot what good leads share.
 
-## Step 1: Write down what a good lead looks like
+## Step 1: How to define a good lead for lead scoring
 
 Before you open HubSpot, write two short lists with your sales team. The first is fit: the company size, industry, region and roles that buy from you. The second is interest: the actions that come before a sale, like a demo request, a pricing page visit or a booked meeting.
 
 Add a third list of bad signs, like a personal email address, a student title or a region you don't serve. These become negative rules.
 
-## Step 2: Create the score
+## Step 2: How to create a lead score in HubSpot
 
 1. Go to Marketing, then Lead Scoring. In some accounts it sits under More.
 2. Click **Create score**, or **Create score with AI** if you're on Marketing Hub Enterprise.
@@ -103,7 +103,7 @@ Add a third list of bad signs, like a personal email address, a student title or
 
 *The Lead Scoring page, where Create score and Create score with AI sit at the top right and each score shows its object, type and status. Image: [HubSpot Knowledge Base](https://knowledge.hubspot.com/scoring/lead-score-history-and-performance).*
 
-## Step 3: Add fit rules
+## Step 3: How to add fit rules to a HubSpot lead score
 
 1. Click **+ Add property group**.
 2. Add a property rule, such as **Number of employees** is between 20 and 200.
@@ -117,7 +117,7 @@ You can also score on segment membership. That helps with OR logic: build a segm
 
 *A fit rule on a property, with each value scored on its own so every region can earn different points. Image: [HubSpot Knowledge Base](https://knowledge.hubspot.com/scoring/build-lead-scores).*
 
-## Step 4: Add engagement rules
+## Step 4: How to add engagement rules to a HubSpot lead score
 
 1. Click **+ Add event group** and give it a clear name, like "Sales actions".
 2. Add an event rule, such as a form submission on your demo form, or a meeting booked.
@@ -132,11 +132,11 @@ You can also score on segment membership. That helps with OR logic: build a segm
 
 Calls only count toward scores when they're made with HubSpot's own calling tool.
 
-## Step 5: Choose which records to score
+## Step 5: How to choose which HubSpot records to score
 
 On the Contacts, Companies or Deals tab, choose to score all records or only some. You can leave out segments, such as current customers or your own staff, so their scores don't skew your reports.
 
-## Step 6: Set the score limit and thresholds
+## Step 6: How to set the score limit and thresholds in HubSpot
 
 Pick a score limit. The ranges run from -100 to 100 up to -10,000 to 10,000. Then set the threshold ranges, for example 70 to 100 as High, 40 to 69 as Medium and anything below 40 as Low.
 
@@ -144,7 +144,7 @@ Pick a score limit. The ranges run from -100 to 100 up to -10,000 to 10,000. The
 
 *The score limit dropdown sits at the top of the Criteria tab, above every group in the score. Image: [HubSpot Knowledge Base](https://knowledge.hubspot.com/scoring/understand-the-lead-scoring-tool).*
 
-## Step 7: Test it, then turn it on
+## Step 7: How to test and turn on a HubSpot lead score
 
 Use the test records option to check a few contacts you know well: a recent customer, a good open lead and a poor fit. Preview the score spread too. If almost everyone is High, your points are too generous.
 
@@ -154,7 +154,7 @@ Use the test records option to check a few contacts you know well: a recent cust
 
 When you turn the score on, HubSpot scores records from their past values and actions, then keeps updating as things change.
 
-## Step 8: Put the score to work
+## Step 8: How to use a HubSpot lead score
 
 A score only helps when it starts something. Some ideas HubSpot itself suggests:
 
@@ -165,7 +165,7 @@ A score only helps when it starts something. Some ideas HubSpot itself suggests:
 
 To send high scorers to the right rep, pair the score with routing. Our guide to HubSpot lead routing shows how to rotate owners and add round robin meeting pages.
 
-## Common mistakes
+## What are common HubSpot lead scoring mistakes?
 
 - **Scoring every action.** Page views pile up and drown out the actions that matter. Use limits and decay.
 - **No negative points.** Students and competitors climb the list.
@@ -174,11 +174,11 @@ To send high scorers to the right rep, pair the score with routing. Our guide to
 - **Changing a live score without checking.** HubSpot rescores every record when you edit a score, which can change workflows and segments that use it. Check the property's Used In tab first.
 - **Expecting AI scores on a young account.** Without 25 converted and 25 non-converted contacts, HubSpot can't build an AI score.
 
-## Tools for HubSpot lead scoring
+## Which tools can you use with HubSpot lead scoring?
 
 HubSpot's own scoring works well once you're on Professional. These tools help fill the score with data, or score and route leads on a lower plan.
 
-### Claritia
+### What is Claritia?
 
 [Claritia](/) is one platform for email, social, forms and campaigns. Each form answer starts a follow-up email workflow and sends the lead to your CRM. Claritia builds forms from a sentence or one of 1,000 templates.
 
@@ -191,19 +191,19 @@ Claritia has no lead scoring of its own. It collects the answers your HubSpot sc
 
 Where it falls short: there's no built-in lead scoring, so your scores live in HubSpot. Its marketplace is smaller than HubSpot's, and its Zapier and Make apps aren't listed yet.
 
-### Zoho CRM
+### What is Zoho CRM?
 
 [Zoho CRM](https://www.zoho.com/crm/) is a sales CRM for businesses of all kinds that want to capture leads, sell as a team and automate routine work. It tracks leads, contacts and deals across pipelines, scores leads by engagement and details, assigns them by round robin or with its AI assistant Zia, and runs follow-up cadences. A free edition covers 3 users.
 
 If HubSpot Professional is out of reach, Zoho CRM has scoring rules from its Standard edition at $14 a user a month billed yearly, and Zia's AI scores from Professional at $23.
 
-### Freshsales
+### What is Freshsales?
 
 [Freshsales](https://www.freshworks.com/crm/sales/) is Freshworks' sales CRM for startups and growing businesses that want to find, qualify and close leads from one place. It captures leads from campaigns, then qualifies, routes and tracks them, with kanban pipelines, built-in chat, email and phone, and automated workflows. Its AI, Freddy, highlights the best leads and deals and writes emails.
 
 Its Pro plan adds AI contact scoring at $39 a user a month billed yearly. For more options, see our list of the [best lead scoring software](/blog/best-lead-scoring-software).
 
-## Questions
+## FAQs about HubSpot lead scoring
 
 ### Is HubSpot lead scoring free?
 
@@ -229,7 +229,7 @@ Yes. Rules can subtract points, and a score goes below zero when more is taken a
 
 Yes. Each score saves its value in a score property, and you can use it in workflow triggers and branches, views, segments and reports. A common use is assigning an owner when a score passes a set number.
 
-## Get started
+## How do you get started with Claritia?
 
 Write down your fit, interest and bad-fit signals, check your HubSpot plan, then build one score and test it on records you know. Connect the score to a workflow so high scorers reach a rep fast.
 

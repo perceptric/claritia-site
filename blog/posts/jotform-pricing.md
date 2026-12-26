@@ -1,5 +1,5 @@
 ---
-title: Jotform Pricing 2026: Every Plan, Limit and Hidden Cost
+title: Jotform Pricing 2026: Plans, Limits and Costs
 description: Jotform pricing for 2026 explained. See what the free Starter plan includes, what Bronze, Silver and Gold cost, each plan's limits and the costs to watch.
 category: Forms
 kind: form
@@ -14,7 +14,7 @@ That makes it easy to pick the wrong plan. You might buy Bronze for its submissi
 
 Below, we go through each Jotform plan with its real numbers, then what the free plan leaves out, the extra costs, and when another form builder fits better.
 
-## Main points
+## What should you know about Jotform pricing?
 
 - Yes, [Jotform](https://www.jotform.com/) is free. The Starter plan costs $0 and gives you 5 forms and 100 submissions a month, with Jotform branding.
 - Paid plans are Bronze at $34 a month billed yearly ($39 monthly), Silver at $39 ($49) and Gold at $99 ($129).
@@ -28,7 +28,7 @@ Yes. Jotform's free plan is called Starter, and it has no time limit. It include
 
 The limits are what push people to pay. Your forms show Jotform branding, you can keep only 500 submissions in total, and you can take just 10 payments a month. Once you hit a cap, you need a paid plan to raise it.
 
-## Jotform pricing: how much does Jotform cost?
+## How much does Jotform cost?
 
 [Jotform](https://www.jotform.com/) has five plans: Starter (free), Bronze, Silver, Gold and Enterprise. Each step up raises the same set of limits. Prices are per account, and each plan below Enterprise covers one user.
 
@@ -55,7 +55,7 @@ Here are the other limits, side by side:
 | Signed documents a month | 10 | 100 | 250 | 1,000 |
 | HIPAA features | No | No | No | Yes |
 
-## Jotform Starter (free)
+## What does the Jotform Starter plan include?
 
 **Who it fits:** Someone testing Jotform, or a person with one or two small forms, like a contact form or a club sign-up.
 
@@ -63,7 +63,7 @@ Here are the other limits, side by side:
 
 **Limits:** Jotform branding shows on your forms and signed documents. You can store only 500 submissions in total, so a busy form fills up fast. HIPAA features aren't available.
 
-## Jotform Bronze
+## What does the Jotform Bronze plan include?
 
 **Who it fits:** A freelancer or a small business with a handful of steady forms.
 
@@ -73,7 +73,7 @@ Here are the other limits, side by side:
 
 **Price:** $34 a month billed yearly, or $39 billed monthly.
 
-## Jotform Silver
+## What does the Jotform Silver plan include?
 
 **Who it fits:** A growing business with more forms or more traffic. Jotform marks it as the best value.
 
@@ -83,7 +83,7 @@ Here are the other limits, side by side:
 
 **Price:** $39 a month billed yearly, or $49 billed monthly. Billed yearly, Silver costs only $5 a month more than Bronze, with double the forms and more than double the submissions.
 
-## Jotform Gold
+## What does the Jotform Gold plan include?
 
 **Who it fits:** High-volume users and health businesses that need HIPAA features.
 
@@ -93,7 +93,7 @@ Here are the other limits, side by side:
 
 **Price:** $99 a month billed yearly, or $129 billed monthly.
 
-## Jotform Enterprise
+## What does the Jotform Enterprise plan include?
 
 **Who it fits:** Larger organizations that need many users, single sign-on or a set data region.
 
@@ -101,7 +101,7 @@ Here are the other limits, side by side:
 
 **Limits:** There's no public price. You get a quote from Jotform's sales team.
 
-## What the free plan leaves out
+## What does the Jotform free plan not include?
 
 Jotform's free plan has most features, so what it leaves out is mostly room to grow:
 
@@ -113,7 +113,7 @@ Jotform's free plan has most features, so what it leaves out is mostly room to g
 - **HIPAA features.** These need Gold or Enterprise.
 - **A second user.** No plan below Enterprise adds more users.
 
-## Extra costs to watch
+## What are the hidden costs of Jotform?
 
 These costs aren't on the price tag, but they shape what you pay:
 
@@ -133,7 +133,7 @@ It's harder to justify for teams. Every plan below Enterprise is for one user, s
 
 For a single person, Silver billed yearly is often the best deal, at $5 a month more than Bronze.
 
-## Jotform alternatives
+## What are the best Jotform alternatives?
 
 If Jotform's limits don't fit how you work, there are many options. We compared 8 of them, by users, form limits and price, in [the best Jotform alternatives](/blog/best-jotform-alternatives).
 
@@ -154,9 +154,9 @@ Every plan has forms, social posts and unlimited teammates. Extra email packs st
 
 To be fair, Claritia is a newer tool with fewer widgets and a smaller app marketplace than Jotform, its Zapier and Make apps aren't listed yet, and it doesn't list HIPAA features. You can browse the [form templates](/templates) or see all [form features](/products/forms).
 
-## Questions
+## FAQs about Jotform pricing
 
-### Is Jotform free?
+### Does Jotform have a free plan?
 
 Yes. Jotform's Starter plan is free with no time limit. It includes 5 forms, 100 submissions a month and 100 MB of space for one user, with Jotform branding on your forms.
 
@@ -180,7 +180,7 @@ Yes. Nonprofits and schools get 50% off Bronze, Silver and Gold and 30% off Ente
 
 Jotform says it gives a full refund if you cancel within 30 days of a payment. You contact its support team to ask for one.
 
-## Get started
+## How do you get started with Claritia?
 
 If you want unlimited forms and a team that can share the work, you can start Claritia's 30-day free trial. Pick a template or describe your form to Claritia's AI form builder in one sentence.
 

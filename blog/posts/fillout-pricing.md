@@ -1,5 +1,5 @@
 ---
-title: Fillout Pricing 2026: Every Plan, Response Limit and Hidden Cost
+title: Fillout Pricing 2026: Plans, Response Limits and Costs
 description: Fillout pricing for 2026, plan by plan. See if Fillout is free, what Starter, Pro and Business cost, the response limits, add-ons and team plans.
 category: Forms
 kind: form
@@ -14,7 +14,7 @@ That makes Fillout cheaper than most form builders for a team. It also means you
 
 Below, we walk through every plan on Fillout.com's pricing page, what the free plan leaves out, the costs to watch and when another tool may fit better.
 
-## Main points
+## What should you know about Fillout pricing?
 
 - Yes, [Fillout](https://www.fillout.com/) is free. The free plan has no time limit and gives you unlimited forms, unlimited seats and 1,000 responses a month.
 - Paid plans are Starter at $15 a month billed yearly ($19 monthly), Pro at $40 ($49) and Business at $75 ($89). Yearly billing saves 20%.
@@ -32,7 +32,7 @@ Most integrations come free too, including Airtable, Google Sheets, Notion, HubS
 
 The limits are elsewhere. Free forms carry a Fillout badge, have no CAPTCHA, and can't use custom endings, a redirect after submit, your logo or login forms. File uploads are capped at 20 MB each.
 
-## Fillout pricing: how much does Fillout cost?
+## How much does Fillout cost?
 
 [Fillout](https://www.fillout.com/) is a form builder for teams that want branded forms, surveys, and quizzes connected to the tools they already use. You can describe a form for its AI to build or use drag and drop, then add logic, file uploads, payments, and signatures.
 
@@ -53,7 +53,7 @@ Fillout charges one flat fee per plan, with unlimited users on every plan. The r
 
 Prices checked November 2026 on [Fillout's pricing page](https://www.fillout.com/pricing). Billed yearly, Starter is $180 a year, Pro is $480 and Business is $900, against $228, $588 and $1,068 when billed monthly. The Team bundle is $3,000 a year billed yearly.
 
-## Fillout Free
+## What does the Fillout Free plan include?
 
 **Who it fits:** Individuals and teams who need working forms with logic, payments or booking, and fewer than 1,000 responses a month.
 
@@ -61,7 +61,7 @@ Prices checked November 2026 on [Fillout's pricing page](https://www.fillout.com
 
 **Limits:** A "Made with Fillout" badge on every page, no CAPTCHA, no premium field types, no login forms, no custom themes, no custom endings and no redirect on completion. Files are capped at 20 MB.
 
-## Fillout Starter
+## What does the Fillout Starter plan include?
 
 **Who it fits:** Small businesses that want forms that look more like their own and a bit more volume.
 
@@ -71,7 +71,7 @@ Prices checked November 2026 on [Fillout's pricing page](https://www.fillout.com
 
 **Price:** $15 a month billed yearly, or $19 billed monthly.
 
-## Fillout Pro
+## What does the Fillout Pro plan include?
 
 **Who it fits:** Teams that want forms with no Fillout name on them at all.
 
@@ -81,7 +81,7 @@ Prices checked November 2026 on [Fillout's pricing page](https://www.fillout.com
 
 **Price:** $40 a month billed yearly, or $49 billed monthly.
 
-## Fillout Business
+## What does the Fillout Business plan include?
 
 **Who it fits:** Marketing teams running lead forms with real traffic.
 
@@ -91,13 +91,13 @@ Prices checked November 2026 on [Fillout's pricing page](https://www.fillout.com
 
 **Price:** $75 a month billed yearly, or $89 billed monthly.
 
-## Team bundle and Enterprise
+## What do the Fillout Team bundle and Enterprise plan include?
 
 **The Team bundle** is $250 a month billed yearly, or $3,000 a year. It's an all-in-one plan for forms, apps and databases built on Zite. Fillout lists more than 800 credits a month, unlimited users and workspaces, 1,000,000 records, 250,000 workflow runs a month, roles, granular permissions, unlimited brand kits and enforced two-factor sign in. It also adds the Salesforce integration.
 
 **Enterprise** has a custom price through Fillout's sales team. It adds single sign-on (SSO), audit logs, unlimited workflow runs, unlimited revision history, dedicated support, custom agreements and SLAs, and the option to store files only in your own storage.
 
-## What the free plan leaves out
+## What does the Fillout free plan not include?
 
 What the free plan lacks is mostly polish, plus data on who didn't finish:
 
@@ -110,7 +110,7 @@ What the free plan lacks is mostly polish, plus data on who didn't finish:
 - **A custom domain.** Hosting forms on your own URL needs Business.
 - **Salesforce.** It isn't on any of the four main plans. It needs the Team bundle or Enterprise.
 
-## Extra costs to watch
+## What are the hidden costs of Fillout?
 
 The plan price is most of what you pay, but watch for these:
 
@@ -133,7 +133,7 @@ Business at $75 a month billed yearly is worth it when you run lead forms and ne
 
 Fillout is a weaker fit if you need Salesforce on a budget, since it starts on the Team bundle at $250 a month billed yearly.
 
-## Fillout alternatives
+## What are the best Fillout alternatives?
 
 If Fillout's plans don't fit, we compared other options in [the best Typeform alternatives](/blog/best-typeform-alternatives), and if you want to pay nothing, see [the best free form builders](/blog/best-free-form-builder).
 
@@ -149,9 +149,9 @@ Every plan has forms, social posts and unlimited teammates. Extra email packs st
 
 To be fair, Fillout has a free plan with 1,000 responses a month, while Claritia has a 30-day free trial with 250 submissions. It's a newer tool with a smaller app marketplace, and its Zapier and Make apps aren't listed yet. It has no built-in meeting booking, so you'd use a scheduling tool next to it. See all [form features](/products/forms).
 
-## Questions
+## FAQs about Fillout pricing
 
-### Is Fillout free?
+### Does Fillout have a free plan?
 
 Yes. Fillout's Free plan has no time limit and includes unlimited forms, unlimited seats and 1,000 responses a month, with logic, payments, scheduling forms and most integrations.
 
@@ -175,7 +175,7 @@ Pro and every plan above it remove all Fillout branding. Starter keeps light bra
 
 Yes, but only on the Team bundle and Enterprise. HubSpot, Airtable, Google Sheets, Notion and most other integrations are on the free plan.
 
-## Get started
+## How do you get started with Claritia?
 
 If you want forms that start a follow-up email and send each lead to your CRM, you can start Claritia's 30-day free trial. Describe your form to Claritia's AI form builder or pick one of 1,000 templates.
 

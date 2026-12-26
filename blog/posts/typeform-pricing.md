@@ -1,5 +1,5 @@
 ---
-title: Typeform Pricing 2026: Every Plan, Response Limit and Hidden Cost
+title: Typeform Pricing 2026: Plans, Response Limits and Costs
 description: Typeform pricing for 2026, plan by plan. See what the free plan allows, what Basic, Plus, Business and Growth cost, the response limits and add-ons.
 category: Forms
 kind: form
@@ -14,7 +14,7 @@ The free plan adds to the confusion. It exists, but it's small, and many people 
 
 Below is every Typeform plan, what the free plan leaves out, the extra costs and when another tool may fit better.
 
-## Main points
+## What should you know about Typeform pricing?
 
 - Yes, [Typeform](https://www.typeform.com/) is free, but the free plan allows only 10 responses a month across all your forms.
 - Paid plans are Basic at $28 a month billed yearly ($39 monthly), Plus at $56 ($79), Business at $91 ($129) and Growth Flow at $266 ($379).
@@ -30,7 +30,7 @@ The free plan is better than its limit suggests. Typeform says it includes logic
 
 You can try paid features in trial mode, but you need a paid plan to publish a form that uses them. For most real forms, 10 responses a month runs out in a day.
 
-## Typeform pricing: how much does Typeform cost?
+## How much does Typeform cost?
 
 [Typeform](https://www.typeform.com/) has a free plan, four main paid plans and Enterprise. There's also a Talent plan for HR teams. Prices are per account, and each plan includes a set number of users.
 
@@ -49,7 +49,7 @@ Prices checked November 2026 on [Typeform's pricing page](https://www.typeform.c
 
 Each paid plan also has a maximum you can reach with extra responses: 750 a month on Basic, 2,500 on Plus and 50,000 on Business and Growth Flow.
 
-## Typeform Basic
+## What does the Typeform Basic plan include?
 
 **Who it fits:** One person who runs a few forms with modest traffic, like a lead form for a small service business.
 
@@ -59,7 +59,7 @@ Each paid plan also has a maximum you can reach with extra responses: 750 a mont
 
 **Price:** $28 a month billed yearly, or $39 billed monthly.
 
-## Typeform Plus
+## What does the Typeform Plus plan include?
 
 **Who it fits:** Small teams that want their forms to look fully on brand.
 
@@ -69,7 +69,7 @@ Each paid plan also has a maximum you can reach with extra responses: 750 a mont
 
 **Price:** $56 a month billed yearly, or $79 billed monthly.
 
-## Typeform Business
+## What does the Typeform Business plan include?
 
 **Who it fits:** Marketing teams with real traffic that need to see where people drop off.
 
@@ -79,7 +79,7 @@ Each paid plan also has a maximum you can reach with extra responses: 750 a mont
 
 **Price:** $91 a month billed yearly, or $129 billed monthly.
 
-## Typeform Growth Flow
+## What does the Typeform Growth Flow plan include?
 
 **Who it fits:** Growth and marketing teams that want Typeform to enrich and follow up with leads.
 
@@ -89,13 +89,13 @@ Each paid plan also has a maximum you can reach with extra responses: 750 a mont
 
 **Price:** $266 a month billed yearly, or $379 billed monthly.
 
-## Typeform Talent and Enterprise
+## What do the Typeform Talent and Enterprise plans include?
 
 **Talent** is for HR and people teams. It starts at $119 a month billed yearly ($169 monthly) and includes 3,000 responses a month, 3 users, video questions and answers, reCAPTCHA, forms in more than one language and AI clarifying questions.
 
 **Enterprise** is for large organizations with 6 or more users. It adds custom limits on responses and seats, single sign-on, HIPAA compliance, a choice of US or EU data center, custom domains and branding, a dedicated success manager and help with setup. You get a price from Typeform's sales team.
 
-## What the free plan leaves out
+## What does the Typeform free plan not include?
 
 Typeform's free plan has more features than most people expect. It's short on volume, and a few things are paid only:
 
@@ -106,7 +106,7 @@ Typeform's free plan has more features than most people expect. It's short on vo
 - **More users.** Extra team members start on Plus, with 3 users.
 - **Paid features on live forms.** You can try them in trial mode, but you can't publish a form that uses them.
 
-## Extra costs to watch
+## What are the hidden costs of Typeform?
 
 The plan price is only part of the bill. Watch for these:
 
@@ -128,7 +128,7 @@ In practice, many people need Plus, since it removes the branding and adds teamm
 
 Typeform also stops at the form. If your goal is to book a meeting with each lead, you'll connect it to a scheduling tool, which is another bill.
 
-## Typeform alternatives
+## What are the best Typeform alternatives?
 
 If Typeform's response limits don't fit your traffic, we compared other tools in [the best Typeform alternatives](/blog/best-typeform-alternatives).
 
@@ -148,9 +148,9 @@ Every plan has forms, social posts and unlimited teammates. Extra email packs st
 
 Claritia is newer, with a smaller app marketplace than Typeform, and its Zapier and Make apps aren't listed yet. On Growth, you can also bring [Typeform answers into Claritia](/integrations/typeform) while you move. See all [form features](/products/forms).
 
-## Questions
+## FAQs about Typeform pricing
 
-### Is Typeform free?
+### Does Typeform have a free plan?
 
 Yes. Typeform has a free plan with unlimited forms, logic and integrations. It only takes 10 responses a month across all your forms, and your forms show Typeform branding.
 
@@ -174,7 +174,7 @@ Plus and every plan above it. Plus costs $56 a month billed yearly, or $79 bille
 
 Growth Flow has a 14-day free trial that needs a credit card. On other plans, you can try paid features in trial mode, but you need to pay to publish forms that use them.
 
-## Get started
+## How do you get started with Claritia?
 
 If you want forms that start a follow-up on their own, you can start Claritia's 30-day free trial. Describe your form to Claritia's AI form builder or pick a template.
 

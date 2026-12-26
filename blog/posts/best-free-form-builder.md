@@ -1,5 +1,5 @@
 ---
-title: 9 Best Free Form Builders, Compared Side by Side (2026)
+title: 9 Best Free Form Builders in 2026: Features and Limits
 description: Find the best free form builder for 2026. Compare free plan limits, branding, payments and upgrade prices across 9 tools, so you know what you get for $0.
 category: Forms
 kind: form
@@ -14,7 +14,7 @@ A good one gives you a plan you can run for real. Its limits are clear, the feat
 
 Below, we compare 9 free form builders: what each free plan includes, what it holds back and what the first upgrade costs.
 
-## Main points
+## What should you know about free form builders?
 
 - Every tool below has a free plan, but the limits range from 30 submissions a month to unlimited within fair use.
 - Most free plans show the vendor's branding on your forms.
@@ -45,7 +45,7 @@ Read the limits before you build. These five checks show what you really get for
 - **Branding.** Whether free forms show the vendor's name.
 - **The first upgrade.** What the next plan costs once you outgrow free.
 
-## The 9 best free form builders in 2026
+## What are the 9 best free form builders in 2026?
 
 | Tool | Best for | Free plan | Paid from | Best free feature |
 |---|---|---|---|---|
@@ -71,7 +71,7 @@ Its 30-day free trial gives you unlimited forms and 250 submissions, and each su
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** and send your first follow-up email from a free form today.
 
-### Key features
+### What are the key features of Claritia?
 
 - **Form tools on every plan:** Multi-page forms, conditional logic, calculations and file uploads on every plan.
 - **Templates and styles:** 1,000 form templates and 18 form styles, all free.
@@ -79,19 +79,19 @@ Its 30-day free trial gives you unlimited forms and 250 submissions, and each su
 - **Sharing and data:** Webhooks and CSV export, plus embeds on WordPress, Webflow, Framer, Shopify and Squarespace.
 - **Claritia's AI form builder:** Drafts a form from one plain sentence.
 
-### Pros
+### What are the pros of Claritia?
 
 - **Forms that follow up:** Every plan, the free trial too, can send a follow-up email after each submission.
 - **Unlimited forms:** No cap on how many forms you build.
 - **Free teammates:** Every plan has unlimited teammates.
 
-### Cons
+### What are the cons of Claritia?
 
 - **No free plan after the trial:** Paid plans start at $49 a month, and payments and links to tools like HubSpot or Google Sheets start on Growth.
 - **Newer tool:** Its app marketplace and community are smaller than the big names.
 - **No built-in meeting booking:** Use a scheduling tool next to it.
 
-### Price and plans
+### How much does Claritia cost?
 
 You can try Claritia free for 30 days with no card. Plans are priced by how many emails you send, and every plan has forms, social posts and unlimited teammates.
 
@@ -113,24 +113,24 @@ It has the most generous free plan on this list: unlimited forms and submissions
 
 [![Tally homepage](/assets/blog/tools/tally.webp)](https://tally.so/)
 
-### Key features
+### What are the key features of Tally?
 
 - **Unlimited use:** Unlimited forms and submissions, under fair use rules.
 - **Payments and signatures:** On the free plan.
 - **Free integrations:** Google Sheets, Notion, Airtable and webhooks.
 - **Endings:** Redirect on completion and a custom thank-you page at no cost.
 
-### Pros
+### What are the pros of Tally?
 
 - **No submission cap:** Volume doesn't push you to pay.
 - **Logic for free:** Conditional logic comes with the free plan.
 
-### Cons
+### What are the cons of Tally?
 
 - **Branding:** Free forms show Tally branding.
 - **Team features cost more:** Partial submissions and team collaboration need Pro.
 
-### Price and plans
+### How much does Tally cost?
 
 - **Free:** $0, unlimited under fair use.
 - **Pro:** $24 a month billed yearly, or $29 billed monthly.
@@ -148,24 +148,24 @@ The free plan gives you 1,000 responses a month with unlimited forms and seats, 
 
 [![Fillout homepage](/assets/blog/tools/fillout.webp)](https://www.fillout.com/)
 
-### Key features
+### What are the key features of Fillout?
 
 - **Free responses:** 1,000 a month.
 - **Unlimited seats:** On every plan, free included.
 - **Logic and payments:** Both free.
 - **Airtable and Google Sheets:** Linked on the free plan.
 
-### Pros
+### What are the pros of Fillout?
 
 - **Room for the whole team:** Everyone can build forms on the free plan.
 - **Scheduling for free:** Scheduling forms are on the free plan.
 
-### Cons
+### What are the cons of Fillout?
 
 - **Branding:** Free forms carry a Fillout badge.
 - **Paid extras:** Custom themes and redirects need a paid plan.
 
-### Price and plans
+### How much does Fillout cost?
 
 - **Free:** $0, with 1,000 responses a month.
 - **Starter:** $15 a month, billed yearly.
@@ -180,24 +180,24 @@ Forms can be shared by email, link, or embed. Responses show up as live charts a
 
 [![Google Forms homepage](/assets/blog/tools/google-forms.webp)](https://www.google.com/forms/about/)
 
-### Key features
+### What are the key features of Google Forms?
 
 - **Free:** With a Google account.
 - **Google Sheets:** Answers go straight to a sheet.
 - **Quizzes:** With grading.
 - **Shared editing:** Several people can edit one form at the same time.
 
-### Pros
+### What are the pros of Google Forms?
 
 - **No setup:** Anyone with a Google account can start.
 - **Good for internal work:** For internal surveys, it's often all you need.
 
-### Cons
+### What are the cons of Google Forms?
 
 - **Few design options:** Forms look much the same.
 - **Simple logic, no payments:** Logic is section-based, and there are no built-in payments.
 
-### Price and plans
+### How much does Google Forms cost?
 
 - **Personal:** Free with a Google account.
 - **Business:** Comes with Google Workspace. See their pricing page.
@@ -212,24 +212,24 @@ With a free Microsoft account, each form takes up to 200 responses and you can k
 
 [![Microsoft Forms homepage](/assets/blog/tools/microsoft-forms.webp)](https://www.microsoft.com/en-us/microsoft-365/online-surveys-polls-quizzes)
 
-### Key features
+### What are the key features of Microsoft Forms?
 
 - **Free:** With a Microsoft account.
 - **Excel:** Answers open in Excel.
 - **Quizzes and polls:** For classes and teams.
 - **High limits on work accounts:** Up to 5,000,000 responses per form on business and school accounts.
 
-### Pros
+### What are the pros of Microsoft Forms?
 
 - **Fits Microsoft 365:** A natural free pick if you already work in Microsoft 365.
 - **Many forms:** Keep up to 400 forms on a free account.
 
-### Cons
+### What are the cons of Microsoft Forms?
 
 - **Low cap per form:** 200 responses per form on a free account.
 - **Basic look:** Simple styling and few options for lead forms.
 
-### Price and plans
+### How much does Microsoft Forms cost?
 
 - **Personal:** Free with a Microsoft account.
 - **Business:** Comes with Microsoft 365. See their pricing page.
@@ -242,24 +242,24 @@ Forms support many field types, subforms, payments, and multi-level approvals, a
 
 [![Zoho Forms homepage](/assets/blog/tools/zoho-forms.webp)](https://www.zoho.com/forms/)
 
-### Key features
+### What are the key features of Zoho Forms?
 
 - **Free submissions:** 500 a month.
 - **Zoho CRM:** A close link with Zoho CRM.
 - **Payments:** Up to 10 payment submissions on the free plan.
 - **Mobile app:** Collect answers on the go.
 
-### Pros
+### What are the pros of Zoho Forms?
 
 - **Fair answer limit:** 500 submissions a month is plenty for a single contact or event form.
 - **Made for Zoho users:** Answers fit straight into Zoho CRM.
 
-### Cons
+### What are the cons of Zoho Forms?
 
 - **Few forms:** Only 3 on the free plan.
 - **One user:** You can't share building with a team on free.
 
-### Price and plans
+### How much does Zoho Forms cost?
 
 - **Free:** 1 user, 3 forms and 500 submissions a month.
 - **Paid plans:** See their pricing page.
@@ -274,24 +274,24 @@ Its free plan opens up the huge template library and widgets, but the limits are
 
 [![Jotform homepage](/assets/blog/tools/jotform.webp)](https://www.jotform.com/)
 
-### Key features
+### What are the key features of Jotform?
 
 - **Templates:** A very large template library.
 - **Widgets:** Many widgets for special fields.
 - **Payments and signatures:** Up to 10 payment submissions and 10 signed documents a month for free.
 - **Form views:** 10,000 a month on the free plan.
 
-### Pros
+### What are the pros of Jotform?
 
 - **A template for almost anything:** Handy for unusual forms.
 - **Some payments for free:** Take a few payments before you upgrade.
 
-### Cons
+### What are the cons of Jotform?
 
 - **Tight limits:** Only 5 forms and 100 submissions a month.
 - **Branding and seats:** Free forms show Jotform branding, and every plan below Enterprise is single-user.
 
-### Price and plans
+### How much does Jotform cost?
 
 - **Starter:** Free, with 5 forms and 100 submissions a month.
 - **Bronze:** $34 a month billed yearly, or $39 billed monthly.
@@ -308,24 +308,24 @@ It's one of the few free plans that handles payments and real math, with 100 ent
 
 [![Cognito Forms homepage](/assets/blog/tools/cognito-forms.webp)](https://www.cognitoforms.com/)
 
-### Key features
+### What are the key features of Cognito Forms?
 
 - **Payments:** On the free plan.
 - **Calculations:** Work out prices and totals.
 - **Repeating sections:** For lists of items.
 - **Unlimited forms:** Build as many as you need.
 
-### Pros
+### What are the pros of Cognito Forms?
 
 - **Paid forms for free:** Take money before you upgrade.
 - **Low first upgrade:** $19 a month billed yearly.
 
-### Cons
+### What are the cons of Cognito Forms?
 
 - **Small answer limit:** 100 entries a month on free.
 - **Branding:** Free forms show Cognito Forms branding.
 
-### Price and plans
+### How much does Cognito Forms cost?
 
 - **Free:** 100 entries a month.
 - **Pro:** $19 a month billed yearly, or $24 billed monthly. 2,000 entries a month.
@@ -340,24 +340,24 @@ Its free plan lets you mix content and questions like a web page, with unlimited
 
 [![Paperform homepage](/assets/blog/tools/paperform.webp)](https://paperform.co/)
 
-### Key features
+### What are the key features of Paperform?
 
 - **Unlimited forms and users:** On the free plan.
 - **Page-like editor:** For forms that double as landing pages.
 - **Pro trial:** New accounts start with a 7-day Pro trial.
 - **Unlimited submissions on paid plans:** Under fair use.
 
-### Pros
+### What are the pros of Paperform?
 
 - **Whole team for free:** Unlimited users on the free plan.
 - **Try before you pay:** A 7-day Pro trial to test paid features.
 
-### Cons
+### What are the cons of Paperform?
 
 - **Very small answer limit:** 30 submissions a month is too few for live lead forms.
 - **Higher upgrade:** Paid plans start higher than most in this list.
 
-### Price and plans
+### How much does Paperform cost?
 
 - **Free:** Unlimited forms and users, 30 submissions a month.
 - **Pro:** $49 a month billed yearly, or $59 billed monthly.
@@ -371,7 +371,7 @@ Its free plan lets you mix content and questions like a web page, with unlimited
 - **If you work in Google or Microsoft apps,** [Google Forms](https://www.google.com/forms/about/) or [Microsoft Forms](https://www.microsoft.com/en-us/microsoft-365/online-surveys-polls-quizzes) will cover internal needs.
 - **If you need to take money on day one,** pick [Cognito Forms](https://www.cognitoforms.com/) or [Tally](https://tally.so/).
 
-## Questions
+## FAQs about free form builders
 
 ### Is there a free form builder with no limits?
 
@@ -393,7 +393,7 @@ Some can. Fillout's free plan includes scheduling forms. Claritia has no built-i
 
 Upgrade when you hit the monthly answer cap or want answers sent to your CRM. On Claritia, Growth has 2,000 submissions a month and links to CRMs like HubSpot and Pipedrive.
 
-## Get started
+## How do you get started with Claritia?
 
 Claritia's 30-day free trial gives you unlimited forms and 250 submissions, with follow-up emails built in.
 

@@ -1,5 +1,5 @@
 ---
-title: 10 Lead Capture Form Examples, With the Fields Each One Needs (2026)
+title: 10 Lead Capture Form Examples and Fields to Include (2026)
 description: See 10 lead capture form examples, from demo requests to quotes and webinars, with the fields each form should ask, why, and the best next step.
 category: Forms
 kind: form
@@ -14,7 +14,7 @@ The fix is to match each form to the offer. Ask only what you need for the next 
 
 Below are 10 lead capture form examples, with the fields each one should ask, why each field is there, and a free template to start from.
 
-## Main points
+## What should you know about lead capture forms?
 
 - A good lead capture form asks only what you need for the next step. A newsletter needs an email. A quote needs scope and timing.
 - High-intent forms, like demo requests, quotes and consultations, can ask more because the lead wants something specific.
@@ -28,7 +28,7 @@ A lead capture form is a web form that collects a visitor's contact details and 
 
 For the full picture of how lead capture works, with popups, chat and landing pages, read our guide on [what lead capture is](/blog/what-is-lead-capture). This post sticks to the forms themselves.
 
-## What every lead capture form needs
+## What does every lead capture form need?
 
 Before the examples, here are the parts that belong on almost every form:
 
@@ -38,7 +38,7 @@ Before the examples, here are the parts that belong on almost every form:
 - **A consent line.** Say what you'll do with their details, and ask before adding them to a newsletter.
 - **A next step.** A booked call, a download, a price or a clear time when you'll reply.
 
-## 10 lead capture form examples
+## What are 10 examples of lead capture forms?
 
 ### 1. Demo request form
 
@@ -227,7 +227,7 @@ Start from a [calculator template](/templates/category/calculator).
 
 Start from a [waitlist template](/templates/category/waitlist).
 
-## Lead capture form examples at a glance
+## How do lead capture forms compare?
 
 | Form | Intent | Fields | Next step |
 |---|---|---|---|
@@ -244,7 +244,7 @@ Start from a [waitlist template](/templates/category/waitlist).
 
 The rule of thumb: the more the lead wants from you, the more you can ask. For tips on which answers to sort and route by, see our guide to lead qualification.
 
-## Common mistakes in lead capture forms
+## What are common lead capture form mistakes?
 
 - **The same form everywhere.** A newsletter box with eight fields, or a demo form with two.
 - **Asking for a phone number you won't call.** If you only email, don't ask.
@@ -253,7 +253,7 @@ The rule of thumb: the more the lead wants from you, the more you can ask. For t
 - **Questions every lead must answer, even when they don't apply.** Use conditional logic to show them only when an earlier answer calls for it.
 - **No spam protection.** Bots fill in public forms, so block disposable emails and use a honeypot.
 
-## How Claritia helps with lead capture forms
+## How does Claritia help with lead capture forms?
 
 [Claritia](/) is one platform for email, social, forms and campaigns. Each form answer starts a follow-up email workflow and sends the lead to your CRM.
 
@@ -263,7 +263,7 @@ Every example above starts as a free template. Logic, calculations, hidden field
 
 For more tools, compare the [best lead capture software](/blog/best-lead-capture-software) or the [best lead generation form builders](/blog/best-lead-generation-form-builders).
 
-## Questions
+## FAQs about lead capture forms
 
 ### What should a lead capture form include?
 
@@ -285,7 +285,7 @@ Only if you'll call. Make it optional on most forms, and required on callback re
 
 Claritia has free templates for demo requests, quotes, consultations, newsletters, downloads, webinars and more. Browse the [lead generation templates](/templates/category/lead-generation) to start.
 
-## Get started
+## How do you get started with Claritia?
 
 Pick the example that matches your offer, cut every field you won't use, and give the lead a next step on the spot.
 

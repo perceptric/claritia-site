@@ -14,7 +14,7 @@ Most of the answers come down to two things: where a setting lives in the form e
 
 In this post, you'll create a HubSpot form step by step, embed it on your site, add a pop-up, and see what each HubSpot plan includes for forms.
 
-## Main points
+## What should you know about HubSpot forms?
 
 - HubSpot forms are free to build on every plan, and each submission creates or updates a contact in your HubSpot CRM.
 - Multi-step forms and form styling need a Starter plan. Conditional logic needs Marketing Hub or Content Hub Professional, which starts at $800 a month billed yearly.
@@ -32,14 +32,14 @@ Each submission is saved to the contact database, can trigger a follow-up email 
 
 [![HubSpot forms homepage](/assets/blog/tools/hubspot-forms.webp)](https://www.hubspot.com/products/marketing/forms)
 
-## What you need
+## What do you need to create a HubSpot form?
 
 - **A HubSpot account.** The free plan is enough to build and embed a form. HubSpot's pricing page lists it as free for up to 2 users.
 - **Edit forms permission.** HubSpot requires it to create or edit forms.
 - **Access to your website.** You'll paste an embed code into a page, or use HubSpot's WordPress plugin.
 - **The HubSpot tracking code** on that site, if you want form analytics or pop-ups on pages outside HubSpot.
 
-### What each HubSpot plan includes for forms
+### What does each HubSpot plan include for forms?
 
 HubSpot doesn't list form features on its pricing page, so this table comes from its knowledge base articles on creating, styling and embedding forms. Prices are from HubSpot's Marketing Hub pricing page. Prices checked November 2026.
 
@@ -57,7 +57,7 @@ A few notes on the table:
 - **Meeting redirects.** Sending someone to a scheduling page with conditional logic needs Sales Hub or Service Hub Enterprise.
 - **Follow-up emails.** HubSpot's forms FAQ says Professional and Enterprise accounts can use workflows to send an email after a submission.
 
-## Step 1: Create the form
+## Step 1: How to create a form in HubSpot
 
 1. In HubSpot, go to **Marketing**, then **Forms**. On some accounts, it sits under **More** first.
 2. Click **Create form** in the top right.
@@ -66,7 +66,7 @@ A few notes on the table:
 
 If your account has more than one brand, you can pick the brand the form belongs to from your profile menu before you start.
 
-## Step 2: Add fields and connect them to properties
+## Step 2: How to add fields to a HubSpot form
 
 Click the **+** icon in the top left, open **Fields**, and drag a field type onto the form. In the **Edit field** panel, connect it to an existing property, or click **Create new property** to make one.
 
@@ -83,7 +83,7 @@ A few things to know:
 - **Not every property type works.** Calculation, rollup, rich text, URL and date and time picker properties aren't supported in forms.
 - **Phone fields show a country code** based on the visitor's location. You can't hide it on the default phone property.
 
-## Step 3: Add steps and logic
+## Step 3: How to add steps and logic to a HubSpot form
 
 On a Starter, Professional or Enterprise plan, you can split a long form into steps. Hover between two steps in the editor and click the **+** icon. A form can have up to 20 steps, and Marketing Hub Starter adds an optional progress bar.
 
@@ -99,7 +99,7 @@ Conditional logic needs Marketing Hub or Content Hub Professional or Enterprise.
 
 If you're on Free or Starter and need logic, this is the step where many teams look at another form tool. More on that below, or see our guide to [multi-step forms](/blog/multi-step-form).
 
-## Step 4: Style the form
+## Step 4: How to style a HubSpot form
 
 Styling needs Marketing Hub, Content Hub or Service Hub Starter or higher. Click the styling icon on the left. You can change fields, buttons, body text, headings, the background and the progress bar, or pick a quick style.
 
@@ -109,7 +109,7 @@ Styling needs Marketing Hub, Content Hub or Service Hub Starter or higher. Click
 
 Styles apply to all steps at once. If you need full control with your own CSS, the form developer code is on Marketing Hub or Content Hub Professional. The new editor doesn't offer raw HTML forms.
 
-## Step 5: Choose what happens after submit
+## Step 5: How to set the HubSpot form thank-you message or redirect
 
 Click the contents icon, then **On submit**. You have two options:
 
@@ -122,7 +122,7 @@ Click the contents icon, then **On submit**. You have two options:
 
 To send a new lead to a booking page, pick a meeting link here. Choosing a different page for each answer needs conditional logic, and a redirect to a scheduling page by answer needs Sales Hub or Service Hub Enterprise.
 
-## Step 6: Set notifications and contact settings
+## Step 6: How to set up HubSpot form notifications
 
 Click the settings icon to open the form's settings. The ones most teams change:
 
@@ -138,7 +138,7 @@ Click the settings icon to open the form's settings. The ones most teams change:
 
 If you want each lead to get an owner automatically, our guide to HubSpot lead routing walks through the workflow.
 
-## Step 7: Preview and publish
+## Step 7: How to preview and publish a HubSpot form
 
 Click **Preview** in the top right to test the form on desktop, tablet and phone. You can step through pages and logic, but preview mode doesn't send submissions.
 
@@ -148,7 +148,7 @@ Click **Preview** in the top right to test the form on desktop, tablet and phone
 
 When it looks right, click **Review and update**, then **Update** at the bottom of the right panel. The form is now live, and HubSpot offers three ways to share it.
 
-## Step 8: Embed the form on your site
+## Step 8: How to embed a HubSpot form on your website
 
 After you publish, choose one of these:
 
@@ -164,7 +164,7 @@ Before you embed on an outside site, add that site's domain to your HubSpot trac
 
 On WordPress, HubSpot's WordPress plugin handles the tracking code and can insert forms for you. Changes you make to the form in HubSpot show up on your site on their own.
 
-## Step 9: Add a pop-up form
+## Step 9: How to create a pop-up form in HubSpot
 
 In HubSpot, pop-up forms are built with the CTA tool. It needs Marketing Hub or Content Hub Starter or higher.
 
@@ -184,7 +184,7 @@ For pop-ups on pages outside HubSpot, the tracking code or the WordPress plugin 
 
 *The CTA's targeting settings decide when the pop-up shows, such as after a page scroll or a set time on the page. Image: [HubSpot Knowledge Base](https://knowledge.hubspot.com/ctas/create-calls-to-action).*
 
-## Common problems
+## What are common problems with HubSpot forms?
 
 - **Submissions land in spam.** The site's domain isn't in your tracking settings. Add it and test again.
 - **No analytics on an embedded form.** The HubSpot tracking code isn't on the page.
@@ -201,11 +201,11 @@ The switch for collecting your own HTML forms is on the Non-HubSpot Forms tab of
 
 *Turn Collect data from website forms on or off here, and choose who gets an email for each collected submission. Image: [HubSpot Knowledge Base](https://knowledge.hubspot.com/forms/use-non-hubspot-forms).*
 
-## When another form builder fits better
+## When should you use another form builder with HubSpot?
 
 HubSpot's own forms are a good fit when you're already paying for Marketing Hub Professional, or when a short contact form is all you need. If you want logic, follow-up emails or more design on a smaller plan, these tools still send each lead to HubSpot.
 
-### Claritia
+### What is Claritia?
 
 [Claritia](/) is one platform for email, social, forms and campaigns. Each form answer starts a follow-up email workflow and sends the lead to your CRM, HubSpot included.
 
@@ -225,7 +225,7 @@ Each fill can also start a follow-up email workflow, with waits and branches on 
 
 Claritia is a newer tool with a smaller marketplace, and its Zapier and Make apps aren't listed yet. It has no built-in meeting booking, so you'd use HubSpot's meeting links or another scheduling tool next to it.
 
-### Fillout
+### What is Fillout?
 
 [Fillout](https://www.fillout.com/) is a form builder for teams that want branded forms, surveys, and quizzes connected to the tools they already use. You can describe a form for its AI to build or use drag and drop, then add logic, file uploads, payments, and signatures.
 
@@ -237,7 +237,7 @@ Its pricing page lists HubSpot among the integrations included on the free plan,
 
 For six more options with prices and how each one connects, see our list of the [best HubSpot Forms alternatives](/blog/best-hubspot-forms-alternatives).
 
-## Questions
+## FAQs about HubSpot forms
 
 ### Are HubSpot forms free?
 
@@ -263,7 +263,7 @@ Yes, on Marketing Hub or Content Hub Professional or Enterprise. You can show or
 
 Yes. Claritia sends each fill to HubSpot as a contact on Growth, with conditional logic on every plan. Fillout includes HubSpot on its free plan.
 
-## Get started
+## How do you get started with Claritia?
 
 Build your first HubSpot form on the free plan, embed it, and check that a test entry reaches your CRM. If you need logic or a follow-up email right after the form, try a builder that keeps HubSpot as your CRM.
 

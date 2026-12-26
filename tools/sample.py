@@ -415,9 +415,9 @@ def pricing() -> str:
 # ---------- Blog ----------
 POSTS = [
     ("sales-follow-up-email", "9 Sales Follow-Up Email Templates for Inbound Leads", "Copy 9 follow-up emails for inbound leads, from a demo request with no booking to the email after a sales call, with timing for each."),
-    ("lead-capture-form-examples", "10 Lead Capture Form Examples, With the Fields Each One Needs", "See 10 lead capture forms, from demo requests to quotes and webinars, with the fields each form should ask and the best next step."),
+    ("lead-capture-form-examples", "10 Lead Capture Form Examples and Fields to Include", "See 10 lead capture forms, from demo requests to quotes and webinars, with the fields each form should ask and the best next step."),
     ("what-is-lead-scoring", "What Is Lead Scoring? Models, Examples and How It Works", "Learn how fit and interest scores work, copy a simple point model, and see how each score decides routing and follow-up."),
-    ("multi-step-form", "What Is a Multi-Step Form? When to Use One, With 6 Examples", "Learn when a multi-step form beats a single page, how to split questions into steps, and how to use progress bars and skips."),
+    ("multi-step-form", "What Is a Multi-Step Form? How It Works and 6 Examples", "Learn when a multi-step form beats a single page, how to split questions into steps, and how to use progress bars and skips."),
 ]
 
 

@@ -71,4 +71,6 @@ This covers articles, blog posts, landing pages, docs, help text, emails, social
 - Be fair to other companies and say what they do well.
 - Open with what the reader will gain. End with one helpful next step and a friendly closing line.
 - Avoid "not X, Y" and "X, not Y" patterns, groups of three used for rhythm, the word "quietly", hype words (delve, unlock, leverage, seamless, robust, game-changer, supercharge), chatbot lines ("Great question", "Let's dive in"), sarcasm, "obviously", "simply", ALL CAPS and stacked exclamation points.
+- Article headings are boring, repetitive questions about the keyword (What is, Why, How, How much), never punchy. The rule
+  and its patterns are in `blog/BRIEF.md` under "Headings", and `tools/blog-check.py` checks them.
 - Before you finish, reread the piece as a new reader would. Rewrite any line that sounds cold, bossy or scolding, and check that every fact, number, link and heading is still there.

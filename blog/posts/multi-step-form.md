@@ -1,5 +1,5 @@
 ---
-title: What Is a Multi-Step Form? When to Use One, With 6 Examples (2026)
+title: What Is a Multi-Step Form? How It Works and 6 Examples (2026)
 description: What is a multi-step form? Learn when it beats a single page, how to split questions into steps, use progress bars and skips, plus 6 multi-step form examples.
 category: Forms
 kind: form
@@ -14,7 +14,7 @@ A multi-step form helps with that. It asks the same questions in small groups, o
 
 In this guide, you'll learn when a multi-step form is worth it and how to split your questions into steps. You'll also find six example forms you can try today.
 
-## Main points
+## What should you know about multi-step forms?
 
 - A multi-step form splits one form into short pages, with a **Next** button between them and a progress bar at the top.
 - It works best when you need more than a handful of answers, or when different people need different questions.
@@ -28,7 +28,7 @@ A multi-step form is a form split into several short pages. People answer one gr
 
 You might also hear it called a multi-page form, a step form or a wizard. A close cousin shows just one question per screen, which is the style [Typeform](https://www.typeform.com/) is known for.
 
-## When a multi-step form beats a single page
+## When should you use a multi-step form?
 
 A multi-step form is usually the better choice when:
 
@@ -39,7 +39,7 @@ A multi-step form is usually the better choice when:
 
 For a newsletter signup or a short contact form with three fields, a single page is still the better fit. Adding a **Next** button there just gives people one more click.
 
-## How a multi-step form works
+## How does a multi-step form work?
 
 Here's what happens from the visitor's side:
 
@@ -49,7 +49,7 @@ Here's what happens from the visitor's side:
 4. **The progress bar moves forward.** That way, people always know how much is left.
 5. **The last step sends the form.** Then they see a thank-you screen, a result, or a calendar to book a call.
 
-## How to split questions into steps
+## How to split questions into steps in a multi-step form
 
 A few simple habits make a big difference here.
 
@@ -59,7 +59,7 @@ A few simple habits make a big difference here.
 - **Think about where contact details go.** On lead forms, name and email often work better on a later step, after people have already put in a little time. On intake forms, they can go first, since the person already plans to finish.
 - **Save the harder questions for later.** Long written answers and file uploads take more effort, so they fit best near the end, when people are already committed.
 
-## Progress bars
+## Why use a progress bar in a multi-step form?
 
 A progress bar shows people where they are and how much is left. It's a small detail that does a lot to keep people going.
 
@@ -67,13 +67,13 @@ It's important that the bar stays accurate. If logic skips a few pages, the bar 
 
 In Claritia, multi-page forms include a progress bar on every plan, including the free trial.
 
-## Skipping steps that don't apply
+## How to skip steps in a multi-step form
 
 Page skips are what make a long form feel short. A skip rule reads an answer and jumps past the pages that don't fit. For example, someone with no dependents never sees the dependents page. Someone who plans to set up a tool on their own skips the page for booking a setup call.
 
 It's best to keep your rules simple and try each path yourself before you share the form. That way, you'll catch any rule that sends someone to the wrong page. To learn more, check out our guide to [form builders with conditional logic](/blog/best-form-builder-with-conditional-logic).
 
-## Saving partial answers
+## How to save partial answers in a multi-step form
 
 Some people will leave partway through, and that's normal. When you save partial answers, you keep what they typed, so you can see which step loses the most people and improve it. On a lead form, you also get an email address you can use to follow up.
 
@@ -81,11 +81,11 @@ If you save unfinished answers, let people know with a short note near the form.
 
 In Claritia, partial answers and drop-off by question are part of the Scale plan.
 
-## Multi-step form examples
+## What are examples of multi-step forms?
 
 Each example below is a real template you can fill in right now. You can find all of them on the [multi-page form templates](/templates/multi-page) page, along with more than 300 forms that guide people through one page at a time.
 
-### Demo request
+### What is an example of a multi-step demo request form?
 
 The [demo request](/templates/saas-demo-request) form has 8 questions over 2 pages. The first page asks for name, work email, company and job title. The second page, "A bit about your team", asks about team size, current tools, goals and timing. This helps your sales team understand each lead before they reach out.
 
@@ -93,15 +93,15 @@ The [demo request](/templates/saas-demo-request) form has 8 questions over 2 pag
 
 *Step 1 of 2 in the demo request template asks only for name, work email, company and job title.*
 
-### Discovery questionnaire
+### What is an example of a multi-step discovery questionnaire?
 
 The [discovery questionnaire](/templates/consulting-discovery) has 9 questions over 3 pages. It covers where things stand today, where the client wants to be, and who makes the decisions. That way, the consultant can read the answers and come to the first call prepared.
 
-### Onboarding survey
+### What is an example of a multi-step onboarding survey?
 
 The [onboarding survey](/templates/saas-onboarding-survey) has 22 questions over 5 pages, covering team and tools through to goals and setup help. Anyone who picks "I'll set it up myself" skips the setup call page. Everyone else chooses days and times for a call.
 
-### Case evaluation
+### What is an example of a multi-step case evaluation form?
 
 The [case evaluation](/templates/legal-case-evaluation) form has 26 questions over 5 pages. The type of case decides what comes next. A personal injury case leads to injury details, a family matter leads to family questions, and a work or business case leads to questions about that. The form ends with a timeline, documents and a consent box.
 
@@ -109,15 +109,15 @@ The [case evaluation](/templates/legal-case-evaluation) form has 26 questions ov
 
 *The case evaluation template asks for the type of case on the first page, and that answer picks the next page.*
 
-### Tax prep intake
+### What is an example of a multi-step tax prep intake form?
 
 The [tax prep intake](/templates/accounting-tax-intake) form has 32 questions over 7 pages. People with no dependents skip the dependents page, and only people with self-employment income see the business income page. It ends with file uploads and a signature.
 
-### Job application
+### What is an example of a multi-step job application form?
 
 The [job application](/templates/hr-job-application) has 30 questions over 6 pages. It covers the applicant, the role, experience, education and a few extra questions, then ends with uploads and consent. Someone who doesn't have work experience yet skips the experience page.
 
-## Common mistakes
+## What are common multi-step form mistakes?
 
 These are easy to run into, and they're all simple to fix:
 
@@ -127,9 +127,9 @@ These are easy to run into, and they're all simple to fix:
 - **Skipping the testing.** A skip rule that sends someone to the wrong page affects everyone in that group. A quick test of each path catches this early.
 - **Ending with nothing.** After the last step, give people a clear next step, like a booked call or a note on when they'll hear back.
 
-## Multi-step form builders
+## Which tools can build a multi-step form?
 
-### Claritia
+### What is Claritia?
 
 [Claritia](/) is one platform for email, social, forms and campaigns. Its forms collect leads and start follow-up email workflows, and you can send each lead to your CRM.
 
@@ -141,7 +141,7 @@ Partial answers and drop-off by question are on the Scale plan, at $399 a month 
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
-### Typeform
+### What is Typeform?
 
 [Typeform](https://www.typeform.com/) is an online form builder for marketing, product, HR and customer teams who want forms, surveys and quizzes that people actually finish. It builds conversational forms that adapt to each answer, can draft and brand a form from a written prompt, and accepts video and audio replies.
 
@@ -151,7 +151,7 @@ It shows one question per screen, and logic with branching is included on the fr
 
 [![Typeform homepage](/assets/blog/tools/typeform.webp)](https://www.typeform.com/)
 
-### Fillout
+### What is Fillout?
 
 [Fillout](https://www.fillout.com/) is a form builder for teams who want branded forms, surveys and quizzes that connect to the tools they already use. You can describe a form for its AI to build, or use drag and drop. Then you can add logic, file uploads, payments and signatures.
 
@@ -161,7 +161,7 @@ Its free plan includes multi-page forms, conditional logic, a way for people to 
 
 [![Fillout homepage](/assets/blog/tools/fillout.webp)](https://www.fillout.com/)
 
-### Tally
+### What is Tally?
 
 [Tally](https://tally.so/) is a form builder for individuals and teams who like to make forms by typing, much like writing in a document. You add blocks for contact details, file uploads, ratings, signatures and Stripe payments. Then you can add conditional logic, calculations, hidden fields and answer piping.
 
@@ -171,7 +171,7 @@ You can make single-page or multi-page forms for free, with unlimited submission
 
 [![Tally homepage](/assets/blog/tools/tally.webp)](https://tally.so/)
 
-### Gravity Forms
+### What is Gravity Forms?
 
 [Gravity Forms](https://www.gravityforms.com/) is a WordPress plugin for professionals and site owners who want to build anything from a simple contact form to a multi-step workflow on their own site. Its visual editor offers many field types, multi-page layouts, conditional logic, calculations, and save and continue.
 
@@ -183,7 +183,7 @@ Its conditional logic can hide whole pages, and save and continue lets people fi
 
 Prices checked November 2026.
 
-## Questions
+## FAQs about multi-step forms
 
 ### What's the difference between a multi-step form and a multi-page form?
 
@@ -205,7 +205,7 @@ Yes, on many builders. Claritia keeps partial answers on the Scale plan. Tally k
 
 Fillout and Tally both include multi-page forms on their free plans. Claritia includes them on every plan, with a progress bar and page skips, and you can try it free for 30 days.
 
-## Get started
+## How do you get started with Claritia?
 
 A good first step is to pick your longest form and split it into short steps. Put the easy questions first and add skips for pages that don't apply. Then keep an eye on how many people reach the end.
 
