@@ -7,13 +7,13 @@ logos: /assets/logos/sendgrid.png, /assets/logos/mailgun.png
 date: 2027-02-03
 ---
 
-SendGrid is Twilio's email service, with an API your app can send through and a separate product for newsletters. It's the cheaper choice from about 13,000 emails a month up to 100,000.
+SendGrid and Mailgun both send the emails that an app produces by itself, such as receipts, sign-in codes and password resets. Your app hands over each message, and the service delivers it to the customer's inbox.
 
-Mailgun is an email service made for developers, for sending and receiving through an API. It's the better choice if you send from many domains, read incoming email, or need a month of logs along with your own IP address.
+SendGrid is Twilio's email service, with an API your app can send through and a separate product for newsletters. It's the cheaper choice from about 13,000 emails a month up to 100,000. Mailgun is an email service made for developers, for sending and receiving through an API. It's the better choice if you send from many domains, read incoming email, or need a month of logs along with your own IP address.
 
-Neither one can promise you the inbox. They differ in the tools they give you to protect your reputation, and in how far back you can look when a customer says an email never arrived.
+The two look similar when everything works. Both send your email, and both start at a low price. The differences appear when something goes wrong, usually when a customer writes to say that an email never arrived. Whether you can find out what happened depends on how long your plan keeps its records, and that isn't something most people check before they sign up.
 
-This comparison covers cost from 10,000 to 300,000 emails a month, deliverability tools, logs, setup and newsletters, with a recommendation for each kind of sender.
+This comparison covers cost from 10,000 to 300,000 emails a month, the tools that help your email reach the inbox, logs, setup and newsletters. It includes a recommendation for each kind of sender, and it explains the technical terms as they come up.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** if someone other than a developer needs to write your emails.
 
@@ -29,7 +29,7 @@ Prices are for monthly billing, and we read them on December 22, 2026.
 
 ## Which should you choose, SendGrid or Mailgun?
 
-Choose SendGrid if your app only sends email. Choose Mailgun if it also receives email, or sends on behalf of other companies. Find the row that describes you:
+Choose SendGrid if your app only sends email. Choose Mailgun if it also receives email, or if it sends on behalf of other companies. The number of emails matters too, because the cheaper tool changes as you grow. Find the row that describes you:
 
 | You are | Pick | Because |
 |---|---|---|
@@ -41,7 +41,9 @@ Choose SendGrid if your app only sends email. Choose Mailgun if it also receives
 | A team that also sends newsletters | SendGrid | Marketing Campaigns is a sister product |
 | An app that reads replies | Mailgun | Inbound routes are on every plan |
 
-An inbound route is a rule for email that comes in to you. It lets someone answer a message from their own inbox and have the reply appear inside your app.
+Two of these reasons need explaining. A sending domain is the part of the address after the @ sign. If you run a platform for restaurants and each one wants to send from its own name, you need a domain for every customer, and Mailgun allows up to 1,000 at $35.
+
+An inbound route is a rule for email that comes in to you. It lets someone answer a message from their own inbox and have the reply appear inside your app. Without it, replies go to an ordinary mailbox, and a person has to read and sort them.
 
 We'll use one example from here on, and its details are illustrative. A ticket app for small music venues sends about 50,000 emails a month from a single domain, nearly all of them tickets and receipts. If it let buyers reply to a receipt, an inbound route would sort the answers like this:
 
@@ -54,11 +56,11 @@ Out-of-office reply | I'm away until Monday | #Ignored
 pop: flow | One rule for each kind | The app reads the email and files it
 :::
 
-The ticket app doesn't need replies yet, so on price alone it points to SendGrid. Logs may change that, as the section below on missing emails shows.
+The ticket app doesn't need replies yet, and it has one domain. So on price alone it points to SendGrid. Logs may change that, as the section on missing emails shows.
 
 ## SendGrid vs Mailgun pricing
 
-SendGrid costs less between about 13,000 and 100,000 emails a month. Outside that range, the lead changes more than once.
+Both tools charge by the number of emails you send. SendGrid costs less between about 13,000 and 100,000 emails a month. Outside that range, the lead changes more than once, because the two sell their plans in different sizes. You pay for a whole plan even if you only need part of it, so the cheaper tool is often the one whose plan happens to match your volume.
 
 Above 100,000, the chart uses SendGrid's 300,000-email Pro plan. For Mailgun it uses Scale plus extra emails at $1.10 per 1,000, which we worked out ourselves. A larger Mailgun plan may cost less if you ask for a price.
 
@@ -74,22 +76,18 @@ series: SendGrid | Mailgun
 300,000 emails: 249 | 310
 :::
 
-Four points explain the pattern:
+Here is why the lead changes:
 
-- **At 10,000:** Mailgun is cheaper because it sells a plan that small.
-- **Up to 100,000 on a shared address:** SendGrid is cheaper all the way.
-- **Between 100,000 and roughly 240,000:** Mailgun's extra emails cost less than SendGrid's next plan.
+- **At 10,000:** Mailgun is cheaper because it sells a plan that small. SendGrid's first plan is made for 50,000, so you'd pay for 40,000 emails you don't send.
+- **Up to 100,000 on a shared address:** SendGrid is cheaper all the way. An address here means the IP address your email leaves from, and on the lower plans you share it with other senders.
+- **Between 100,000 and roughly 240,000:** Mailgun is cheaper, because you add only the extra emails you need. SendGrid's next plan is for 300,000.
 - **At 300,000:** SendGrid's larger plan is in full use, so each email costs less.
 
 The ticket app would pay $19.95 with SendGrid or $35 with Mailgun, a gap of about $180 a year.
 
-### Cost of extra emails on SendGrid and Mailgun
+### Count every kind of email first
 
-Mailgun publishes its price for extra emails, and SendGrid's pricing page doesn't show one. If your app has sudden busy weeks, compare this before you sign up.
-
-Mailgun's extras cost from $1.80 per 1,000 on Basic and $1.30 on Foundation. A 60,000-email month on Foundation costs $35 plus $13, or $48. On SendGrid, the same month fits the 100,000-email Essentials plan at $34.95. If your volume changes a lot from month to month, ask SendGrid for its rate first.
-
-Count every kind of email when you estimate your volume. Codes, resets and staff alerts use the same monthly total as receipts, and they're easy to forget. This is the ticket app's full month:
+The comparison only works if you know your volume, and most first estimates are too low. People count the emails they think of as their product, such as tickets and receipts. Codes, password resets and alerts to staff use the same monthly total, and they're easy to forget because nobody on the team sends them by hand. This is the ticket app's full month:
 
 :::board
 title: The ticket app's 50,000 emails
@@ -101,11 +99,19 @@ Password resets | 900 | -Forgotten
 pop: search | 6,000 emails were missed | They fill the rest of a 50,000 plan
 :::
 
-## Deliverability
+With 44,000 emails, the app would seem to have room for busy months on a 50,000 plan. With all four kinds counted, the plan is already full.
 
-Both tools give you the same basic protection, and Mailgun includes slightly more on its $90 plan. Deliverability is about whether your email reaches the inbox or the spam folder.
+### What extra emails cost
 
-Most of it comes from your own habits, such as emailing only people who expect to hear from you. These tools make those habits easier to keep:
+This is where the price of going over the limit becomes important. Mailgun publishes it, and SendGrid's pricing page doesn't. If your app has sudden busy weeks, compare this before you sign up.
+
+Mailgun's extra emails cost from $1.80 per 1,000 on Basic and $1.30 on Foundation. If the ticket app sends 60,000 emails in a busy month, Foundation costs $35 plus $13, or $48. On SendGrid, the same month fits the 100,000-email Essentials plan at $34.95. SendGrid is still cheaper, but only if you choose the larger plan before the busy month begins. If your volume changes a lot and you can't always see it coming, ask SendGrid for its rate first.
+
+## Which has better deliverability?
+
+Deliverability is about whether your email reaches the inbox or the spam folder. No service can promise you the inbox, because Gmail, Outlook and the others decide for themselves. They look mostly at how you behave as a sender: whether people report your email as spam, and whether you write to addresses that don't exist.
+
+So most of it comes from your own habits, and the most important one is to email only people who expect to hear from you. What a service can do is give you tools that make those habits easier to keep. Both have the same basic protection, and Mailgun includes slightly more on its $90 plan:
 
 | Tool | SendGrid | Mailgun |
 |---|---|---|
@@ -116,12 +122,17 @@ Most of it comes from your own habits, such as emailing only people who expect t
 | Email content tests | 60 credits a month on Pro | In a separate product, Inspect |
 | Picks the best send time | Not listed on the API plans | On Scale |
 
-Two of these rows affect most apps:
+Two of these affect most apps. The first is the address check. It looks at an email address before you send and tells you whether the message is likely to bounce, which means come back undelivered. People often type their address on a phone and get a letter wrong. If you send to many of these, inbox providers start to doubt you. Mailgun includes twice as many checks at this price.
 
-- **An address check** looks at an email address before you send and tells you whether it's likely to bounce. Mailgun includes twice as many at this price, which helps if people type their address on a phone and make typos.
-- **A dedicated IP** is an address that only you send from. It helps when you send a lot, every day. With small or uneven volume it can hurt you, because inboxes don't see enough email to trust it.
+The second is a dedicated IP, and it needs more thought.
 
-The ticket app's volume is uneven. In a week when a tour goes on sale, most of its email leaves on one morning:
+### Do you need your own IP address?
+
+A dedicated IP is an address that only you send from. On a shared one, your reputation is mixed with that of other senders. Having your own sounds better, and both companies include it in plans that cost about $90, so it's easy to see it as something you should want.
+
+It helps when you send a lot, every day. Inbox providers then see a steady flow of email from one address and learn to trust it. With small or uneven volume it can hurt you. An address that is silent for days and then sends thousands of messages at once looks like a spammer, even if every message is a ticket that someone paid for.
+
+The ticket app has this problem. In a week when a tour goes on sale, most of its email leaves on one morning:
 
 :::board
 title: One week of ticket emails
@@ -134,17 +145,17 @@ Friday | 1,100 | ~Quiet
 pop: chart | 72% on one morning | A shared address absorbs this better
 :::
 
-With a pattern like this, stay on a shared address. Other senders keep it busy on the quiet days.
+With a pattern like this, stay on a shared address. Other senders keep it busy on the quiet days, so one busy morning doesn't stand out. For the ticket app this also means there is no reason to pay for a $90 plan to get its own IP.
 
 ### Google's sender rules
 
-You have to meet Google's rules yourself, whichever tool you pick. Once your app sends to 5,000 Gmail addresses in a day, [Google asks for](https://support.google.com/a/answer/14229414):
+There is one part of deliverability where the requirements are written down. Once your app sends to 5,000 Gmail addresses in a day, [Google asks for](https://support.google.com/a/answer/14229414) these things, and you have to meet them yourself whichever tool you pick:
 
 - Three domain records, called SPF, DKIM and DMARC, that prove the email really comes from you
 - A one-click unsubscribe on your marketing email
 - Spam reports under 0.1%
 
-SendGrid and Mailgun both help you create the records, and you copy them into your domain settings. The ticket app can pass that volume on sale days, so it checks itself against the list first:
+A domain record is a line of text that you add to your domain's settings. SendGrid and Mailgun both help you create the records, and you copy them over. The ticket app sends far fewer than 5,000 emails on most days, but it can pass that number when a tour goes on sale. So it checks itself against the list first:
 
 :::board
 title: Ready for Google's rules?
@@ -158,11 +169,11 @@ pop: flag | Add DMARC before the next sale | It's one more record to copy
 
 The unsubscribe rule doesn't apply to its tickets and receipts, because it covers marketing email only.
 
-## Email logs
+## Email logs: what happens when an email goes missing
 
-Mailgun keeps logs longer on the $90 plans, and neither tool keeps much below that. Logs are the record of what happened to each email, so they're the first place to look when a customer says something never arrived.
+Logs are the record of what happened to each email: when it was sent, whether it was delivered, and if not, why. You won't look at them in a normal week. You'll need them when a customer says something never arrived, because without the record you can only guess whether the address was wrong, the message bounced or it's sitting in a spam folder.
 
-A typical request shows why the number of days matters. This one comes in on a Monday morning:
+The question is whether the record still exists by the time the customer writes. People rarely write on the same day. This message comes in on a Monday morning:
 
 :::chat
 Amira: Hi, I bought two tickets last Tuesday and never got the email.
@@ -171,14 +182,16 @@ Amira: amira@example.com. The show is tomorrow.
 You: Thank you. I'll check what happened to it and send your tickets again now.
 :::
 
-Last Tuesday was six days ago. Whether you can look it up depends on your plan:
+Amira waited until the day before the show, which is when she needed the tickets. Last Tuesday was six days ago. Whether you can look it up depends on your plan:
 
 - **SendGrid Essentials ($19.95):** No. You can search three days back.
 - **Mailgun Foundation ($35):** No. Logs last five days.
 - **SendGrid Pro ($89.95):** Yes, with a day to spare.
 - **Mailgun Scale ($90):** Yes, and it would still be there three weeks later.
 
-Paying Mailgun's extra $15 a month would not have helped in this case. The large gap is at the top:
+You could still send the tickets again on any plan. But on the first two you wouldn't know why they were lost, so you couldn't tell whether the second email will fail for the same reason.
+
+It's also worth noticing that Mailgun's extra $15 a month would not have helped here. People often say that Mailgun has the longer logs, and that is true, but the large gap only appears at the top:
 
 :::chart
 title: How many days back you can look for an email
@@ -190,35 +203,39 @@ SendGrid Pro, $89.95: 7
 Mailgun Scale, $90: 30
 :::
 
-There are two ways to get a longer record on a smaller plan:
+### How to keep a longer record on a smaller plan
+
+You don't have to pay for a $90 plan only to get the logs. There are two other ways:
 
 - **Buy longer history from SendGrid,** which sells it as an extra.
 - **Keep your own record,** which works with either tool. Your developer saves each delivery event in your own database as it happens. It's a small project, and the record lasts as long as you need it.
 
-***Pro tip:** Save the message ID that comes back when you send, next to the order it belongs to. Your support staff can then go straight from the order to the email.*
+If you keep your own, save the message ID that comes back when you send, next to the order it belongs to. Your support staff can then go straight from Amira's order to Amira's email. For the ticket app, this would settle the choice: SendGrid's lower price, with a record that doesn't run out before the show.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to write your next receipt in plain words and see who opened it.
 
 ## How to set up SendGrid or Mailgun
 
-Both follow the same four steps. The code is quick, and the wait for your domain records to take effect usually takes longer, so start there.
+Both follow the same four steps:
 
 1. Add the domain you'll send from.
 2. Put a few records in your domain settings.
 3. Copy a key, which works like a password for your app.
 4. Send through an API or SMTP (the older, standard way for apps to send email).
 
-Both have code libraries for common languages. The differences are in the account around them.
+The code is the quick part, and both have code libraries for common languages. The second step usually takes longest, because you have to wait for the domain records to take effect. Start there, even if the rest of your app isn't ready.
 
-**SendGrid** sits on Twilio's site beside many other products, so allow some time to find your way around. Templates come with every plan. Essentials includes one teammate besides you, so three or more logins require Pro.
+Since the steps are the same, the differences are in the account around them. **SendGrid** sits on Twilio's site beside many other products, so allow some time to find your way around. Templates, which are saved designs that your app fills with each customer's details, come with every plan. Essentials includes one teammate besides you, so three or more logins require Pro.
 
 [![Twilio SendGrid's homepage](/assets/blog/tools/sendgrid.webp)](https://www.twilio.com/en-us/sendgrid)
 
-**Mailgun** lets you choose US or EU servers in the same account, which helps if some customers ask for their data to stay in Europe. The template builder starts on the $35 plan. Basic has one key and one domain, so plan early how you will keep test email apart from live email.
+**Mailgun** lets you choose US or EU servers in the same account, which helps if some customers ask for their data to stay in Europe. The template builder starts on the $35 plan. Basic has one key and one domain, so plan early how you will keep test email apart from live email. Otherwise a developer who is trying something out could send it to a real customer.
 
 [![The Mailgun homepage](/assets/blog/tools/mailgun.webp)](https://www.mailgun.com/)
 
-Before real customers see anything, run a short check:
+### Check the email before customers see it
+
+A successful test in the code only tells you that the message was sent. It doesn't tell you what the customer sees. Before you go live, run a short check:
 
 - Send a test to a Gmail, an Outlook and a Yahoo address.
 - Look at what each one shows as the sender.
@@ -237,16 +254,11 @@ pop: search | The code comes first | Nobody scrolls while a line is waiting
 
 You can write the email this way in either tool.
 
-## Email marketing
+## Can you send newsletters with SendGrid or Mailgun?
 
-SendGrid covers newsletters, and Mailgun mostly leaves them to other products. If you want one supplier for marketing and app email, this can settle the choice.
+SendGrid covers newsletters, and Mailgun mostly leaves them to other products. If you want one supplier for app email and marketing email, this can settle the choice.
 
-SendGrid offers two things here:
-
-- **The template editor:** someone on your team who doesn't code can change the look of an email.
-- **Marketing Campaigns:** a separate plan that covers newsletters from $15 a month. Automated emails, such as a welcome series, need the $60 Advanced plan.
-
-Our [SendGrid pricing guide](/blog/sendgrid-pricing) lists every tier.
+SendGrid has two things to offer here. Its template editor lets someone on your team who doesn't code change the look of an email. It also sells Marketing Campaigns, a separate plan that covers newsletters from $15 a month. Automated emails, such as a welcome series, need the $60 Advanced plan. Because it's separate, you pay for it on top of the API plan. Our [SendGrid pricing guide](/blog/sendgrid-pricing) lists every tier.
 
 Mailgun says it's "built for developers" and "shared with marketers." It has mailing lists and a template builder, but its pricing page doesn't show campaigns or automation. Its parent company, Sinch, points marketers to a different brand, Mailjet.
 
@@ -254,16 +266,16 @@ Mailgun says it's "built for developers" and "shared with marketers." It has mai
 
 These two often appear in the same comparisons, and each does something better than SendGrid and Mailgun:
 
-- **[Mailjet](https://www.mailjet.com/pricing/)** is an email tool for marketers and developers together, from the same owner as Mailgun. The free plan covers 6,000 emails a month, and paid plans start at $9 for 8,000. Automation is on the $29 plan.
+- **[Mailjet](https://www.mailjet.com/pricing/)** is an email tool for marketers and developers together, from the same owner as Mailgun. The free plan covers 6,000 emails a month, and paid plans start at $9 for 8,000. Automation is on the $29 plan. Consider it if one team sends both newsletters and receipts and the volume is small.
 - **[Resend](https://resend.com/pricing)** is an email API for developers. It costs $20 for 50,000 emails and keeps 30 days of history, even on its free plan. See it beside SendGrid in [our Resend vs SendGrid comparison](/blog/resend-vs-sendgrid).
 
-If you want long logs on a small budget, Resend beats both tools in this article. It would cost the ticket app five cents more a month than SendGrid, and Amira's email would still be on record.
+If you want long logs on a small budget, Resend beats both tools in this article. It would cost the ticket app five cents more a month than SendGrid, and Amira's email would still be on record, without a developer having to store anything.
 
 ## Claritia as an alternative to SendGrid and Mailgun
 
 [Claritia](/platform/email) is an agentic marketing platform, and it can send your app's receipts and codes as well as your newsletters. We build it ourselves. It makes sense when the person who wants to change an email isn't the person who can.
 
-SendGrid and Mailgun are built for developers first. Both have template tools, but in many teams the receipt still belongs to a developer, and every change of wording becomes a request in their queue. Claritia lets the marketer make that change:
+SendGrid and Mailgun are built for developers first. Both have template tools, but in many teams the receipt still belongs to a developer. If a marketer wants to add one sentence about the refund policy, that sentence becomes a request in the developer's queue, behind work that seems more important. So small improvements wait, and many are never made. Claritia lets the marketer make that change:
 
 :::compare
 left: The receipt belongs to a developer
@@ -283,7 +295,7 @@ Welcome emails, launches and social posts are in the same place, all in your bra
 - **50,000 emails:** $89
 - **100,000 emails:** $119
 
-Claritia doesn't list a dedicated IP or address checks either. If you're a developer who only needs to send, SendGrid or Mailgun is the better choice.
+The higher price is for the marketing work around the sending. Claritia doesn't list a dedicated IP or address checks either. If you're a developer who only needs to send, SendGrid or Mailgun is the better choice.
 
 ## FAQs about SendGrid vs Mailgun
 
@@ -309,8 +321,8 @@ Yes. The sending code is short. Templates take longer, because each tool has its
 
 ## Get started with Claritia
 
-Price and logs decide between SendGrid and Mailgun for most apps.
+For most apps, price and logs decide between SendGrid and Mailgun, and you can look up both facts about your own app before you compare anything else.
 
-Look up your busiest month from last year and find that row in the first chart. Then check how many days had passed the last three times a customer reported a missing email. Those two facts will usually settle it.
+First, find your busiest month from last year, count every kind of email in it, and look for that number in the first chart. Then look at the last three times a customer reported a missing email, and check how many days had passed since you sent it. If the answer is usually one or two days, a cheap plan is enough. If it's a week, you need longer logs or a record of your own.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days and let your marketer edit a real receipt without waiting for a developer.
