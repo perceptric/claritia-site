@@ -6,32 +6,38 @@ kind: email
 date: 2027-05-03
 ---
 
-An abandoned cart email is an automatic message sent to a shopper who added products to their cart, entered an email address and left without paying. It shows what they picked and links back to the checkout so they can finish the order.
+An abandoned cart email is an automatic message sent to a shopper who added products to their cart, entered an email address and left without paying. It shows what they picked and links back to the checkout, so they can finish the order without starting again.
 
-Most stores lose sales at this step for reasons they could fix. Shipping costs more than the shopper expected, the payment fails, or a question about size or delivery goes unanswered. The shopper leaves, and the store has no way to follow up unless an email goes out automatically.
+Online stores lose many orders at this step. The shopper found the product, decided they wanted it and began to pay, and then something stopped them. The shipping cost was higher than they expected, the card was declined, or they had a question about the size and nobody was there to answer it. In a physical shop, a member of staff would notice and help. Online, the shopper closes the page and the store never learns why.
 
-This guide explains when to send abandoned cart emails and what to put in them. It includes 8 templates you can copy, and a comparison of the tools that can send them.
+An abandoned cart email gives the store a second chance to help. For it to work, though, it has to deal with the reason the shopper left, and a general reminder often doesn't. This guide explains how to find out why your shoppers leave, how to turn those reasons into a short series of emails, and when to send each one. It includes 8 templates you can copy and a comparison of the tools that can send them.
 
 ## Key takeaways
 
+- An abandoned cart email works best when it answers the question that stopped the shopper, so find out what your shoppers ask before you write it.
 - Send up to 3 emails: a reminder 1 to 4 hours after the shopper leaves, an answer to a common question the next day, and a final email around day 3.
-- Show the product, the price and the shipping cost in the first email. Unexpected shipping is one of the most common reasons to leave.
-- Keep discounts for the last email. If you offer one every time, regular customers learn to wait for it.
-- Stop the sequence as soon as the shopper buys.
-- Shopify includes abandoned checkout emails for free. Other platforms need a tool that connects to the checkout.
+- Show the shipping cost in the first email. If the cost is what stopped them, they need to see it before they click.
+- Keep any discount for the last email. When every abandoned cart earns a discount, regular customers learn to wait for it.
+- Shopify includes abandoned checkout emails for free. On other platforms, you need a tool that connects to the checkout.
 
 ## Why shoppers abandon their carts
 
-Some shoppers are only comparing prices, and an email won't change that. The others usually leave for one of these reasons:
+Some shoppers were never going to buy that day. They use the cart as a list of things they like, or they want to see the total before they compare it with another store. An email is unlikely to change that, and it doesn't need to.
 
-- **Extra costs:** shipping or tax appears late in the checkout.
-- **Unanswered questions:** they aren't sure about the size, the material or the return policy.
-- **Checkout problems:** the card is declined, or a form field shows an error.
-- **Bad timing:** they were interrupted, or they want to check with someone first.
+The shoppers worth writing to are the ones who intended to buy and met an obstacle. The obstacle is usually one of these:
 
-Each reason needs a different email, so find out which one is most common in your store before you write anything. Read the last 30 messages from people who asked a question before buying, and group them by topic.
+- **An extra cost.** The product page says $68, and the checkout says $75 because shipping has been added. The difference is small, but the shopper had already agreed to a price in their mind, and now it has changed.
+- **An unanswered question.** They aren't sure which size to order, what the material looks like in daylight, or whether they can return it. The closer they get to paying, the more these questions matter.
+- **A technical problem.** The card is declined or a form field shows an error. Many people try once or twice and then leave without telling anyone.
+- **An interruption.** They were called away, or they want to ask someone at home before they spend the money.
 
-Here is what that looks like for a sample store that sells wooden kitchenware:
+These obstacles need different answers. A shopper who was interrupted only needs a link back to the cart. A shopper who doesn't know their size gains nothing from that link, because the same question is waiting for them when they return. This is why a single "You left something behind" email often gives disappointing results: it treats every shopper as if they had simply forgotten.
+
+### How to find out what stops your shoppers
+
+You can't ask the people who left, but you can ask the people who nearly did. Shoppers who contact you before they buy have the same questions as the ones who leave, and they've already written them down for you in emails, chats and social media messages.
+
+Read the last 30 of those messages and sort them by topic. It takes about half an hour. Here is the result for a sample store that sells wooden kitchenware:
 
 :::board
 title: Questions from 30 shoppers before they bought
@@ -43,11 +49,13 @@ Payment didn't go through | 4 of 30 | #2
 pop: search | Shipping comes up most | State the cost in the first email
 :::
 
-In this store, shipping is the main concern. The first email should therefore show the shipping cost, and the last one could offer free shipping.
+In this store, 12 of the 30 questions are about shipping, so it's reasonable to expect that shipping also stops many of the shoppers who never write. That tells the store what to do with its emails. The first one should state the shipping cost clearly, and if the store decides to make an offer at the end, free shipping is a better choice than a discount, because it removes the exact thing people object to.
+
+The second most common topic is how the product looks in person. A reminder can't answer that, but a customer review can, so it becomes the second email. The research has now decided most of the series before anyone has written a word of it.
 
 ## When to send abandoned cart emails
 
-A sequence of 3 emails over 3 days works for most products under about $150.
+For most products under about $150, 3 emails over 3 days is enough. Each one has a different purpose, and the timing follows from that purpose:
 
 | Email | When to send | Purpose | Templates |
 |---|---|---|---|
@@ -55,7 +63,11 @@ A sequence of 3 emails over 3 days works for most products under about $150.
 | Email 2 | The next day | Answer a likely question | 2, 3 or 4 |
 | Email 3 | Around day 3 | Make a small offer, or close the cart | 7 or 8 |
 
-For a shopper who leaves on Monday at 2 pm, the schedule looks like this:
+The first email is for people who were interrupted. If you send it within minutes, some of them are still at the checkout looking for their card, and the message feels like someone is watching. If you wait until the next day, some of them have bought the product elsewhere. A few hours is long enough to be polite and early enough to be useful.
+
+Anyone who hasn't returned by the next day probably had a reason, so the second email answers a question instead of repeating the reminder. The third email gives the shopper a reason to decide now, either because you're making an offer or because the saved cart is about to expire.
+
+For a shopper who leaves on Monday at 2 pm, the full series looks like this:
 
 :::week
 title: A 3-email abandoned cart sequence
@@ -66,27 +78,29 @@ Thu, 10 am | flag | Email 3 | Offer or last reminder
 pop: check | Stop after a purchase | No more emails once they buy
 :::
 
-Adjust the timing to the price of the product. Expensive items take longer to decide on, so send the emails after 1 day, 3 days and a week. For a low-cost item, one reminder and one follow-up are enough.
+The note at the bottom matters as much as the schedule. The series has to stop as soon as the shopper buys, because an email that asks "Are you still interested?" the day after someone paid tells them that you don't know who your customers are.
+
+You should also adjust the timing to the price. People think longer about expensive products, and they often discuss them with someone else first. For a $2,000 bicycle, a reminder after 2 hours puts pressure on a decision that normally takes a week, so send the emails after 1 day, 3 days and 7 days instead. For a $12 item, the decision is so small that one reminder and one follow-up are enough.
 
 ## What to include in an abandoned cart email
 
-Every email in the sequence needs these elements:
+The shopper should be able to read the email, understand what it's about and finish the order in under a minute. These elements make that possible:
 
-- **The product:** its name, photo and price, exactly as the shopper left it.
-- **The full cost:** shipping included, so there is no surprise at the checkout.
-- **One button:** a link that opens the saved cart, on any device.
-- **A way to ask a question:** a reply address that a person reads.
-- **An unsubscribe link and your postal address:** many countries require both in marketing emails.
+- **The product, with its name, photo and price.** The shopper may have visited several stores that day. The photo tells them immediately which one this is.
+- **The full cost, including shipping.** It can feel risky to show an extra cost in an email that is meant to sell. But the shopper will see it at the checkout anyway, and if it surprises them a second time, they'll leave a second time.
+- **One button that opens the saved cart.** If the link leads to your homepage, the shopper has to find the product and add it again, and many won't.
+- **A reply address that a person reads.** Someone with an unusual question can then ask it, and you learn about a problem you didn't know you had.
+- **An unsubscribe link and your postal address.** Many countries require both in marketing emails.
 
-Most email tools fill in the name, photo and price automatically. The rest of the message is yours to write.
+Most email tools add the name, photo and price automatically. The rest of the message is where the work from the previous section pays off, because it's the part that answers the shopper's question.
 
 ## 8 abandoned cart email templates
 
-Replace the text in brackets with your own details before you use these templates.
+Each template below is for a different situation. You only need two or three of them, so read the explanations and choose the ones that match what your shoppers ask about. The parts in brackets are yours to fill in.
 
 ### 1. Simple cart reminder
 
-Use this as the first email, 1 to 4 hours after the shopper leaves. It works for any store.
+This is the first email in most series, and it works for any store. Its job is to help the people who were interrupted, so it doesn't try to persuade anyone. It shows the product, the full cost and the way back.
 
 :::copy Simple cart reminder
 **Subject:** Your [product] is still in your cart
@@ -107,11 +121,11 @@ If you have a question before you order, reply to this email and our team will h
 [Store name]
 :::
 
-The shipping cost appears before the shopper clicks. If shipping was the reason they left, they can decide right away.
+The subject line names the product because that is what the shopper remembers. The shipping cost and the delivery time have their own lines for the same reason they belong on a product page: they're the two facts people most often need before they pay. A shopper who is comfortable with both can click and finish. A shopper who isn't can reply, and you find out what the problem is.
 
 ### 2. Checkout problem
 
-Send this the next morning to people who reached the payment step. It helps you find technical problems as well as recover the order.
+Some shoppers get as far as the payment step and stop there. They had already chosen the product, accepted the shipping cost and entered their address, so it's worth asking whether something went wrong. Send this email the next morning to that group only.
 
 :::copy Checkout problem
 **Subject:** Did you have trouble checking out?
@@ -130,11 +144,11 @@ Your items are still in your cart:
 [Store name]
 :::
 
-Keep a record of the replies. If several people report the same error, pass it to whoever manages your checkout, because other shoppers are likely leaving without telling you.
+Most people who receive this will have changed their minds, and few will reply. The replies you do get are valuable for another reason. Suppose one shopper writes that the page rejected their zip code. You can help that person finish the order, but you've also learned that everyone with a similar zip code is probably leaving at the same point. Fixing the form recovers more orders than the email does, so pass every report to the person who manages your checkout.
 
 ### 3. Sizing help
 
-Use this for clothing, shoes and anything else that comes in sizes.
+For clothing and shoes, the most common question is which size to order. Shoppers know that a wrong guess means packing the product, returning it and waiting for another one, and that effort is often what stops them. This email removes the risk in two ways: it recommends a size, and it explains what happens if the recommendation is wrong.
 
 :::copy Sizing help
 **Subject:** Not sure which size to order?
@@ -155,11 +169,11 @@ If it doesn't fit, you can exchange it within [number] days. [We pay for return 
 [Store name]
 :::
 
-Give a clear recommendation in the email itself. A link to a size chart leaves the shopper with the same question. Your customer service team already knows which sizing questions come up most.
+It would be quicker to link to a size chart, but a chart gives the work back to the shopper. They have to find a tape measure, compare the numbers and still make the decision alone. A direct recommendation lets them decide while they're reading. Your customer service team can write this email in a few minutes, because they already give the same advice every day.
 
 ### 4. Customer reviews
 
-Use this when shoppers can't judge the product from photos, such as furniture, lighting or skincare.
+Some products are hard to judge from photos. A lamp looks different in a dark room, and a chair can look comfortable without being comfortable. In these cases the shopper wants to hear from someone who owns the product, and your own description can't replace that.
 
 :::copy Customer reviews
 **Subject:** What customers say about the [product]
@@ -182,11 +196,11 @@ If you're still deciding on the [product], here is what two customers say about 
 [Store name]
 :::
 
-Use real reviews from customers who agreed to be quoted. Including one that mentions a limitation makes both easier to trust, and it lets you explain how you handle the issue.
+The template asks for one review that mentions a limitation, which may seem like a mistake. The reason is trust. When every review is perfect, the shopper assumes that you removed the others, and none of them help. When one says "The cord is short" and you reply that you include a free extension on request, the shopper believes the positive review as well, and they know how you deal with problems. Use only real reviews, from customers who agreed to be quoted.
 
 ### 5. One-of-a-kind item
 
-Use this for vintage, handmade or used products. Send it within 1 to 2 hours, because another shopper may buy the item first.
+Vintage, handmade and used products have a problem that other products don't: another shopper can buy the item while the first one is still thinking. Tell the shopper this, and use the same email to answer the questions people have about used items, which are mostly about condition.
 
 :::copy One-of-a-kind item
 **Subject:** The [product] in your cart is the only one we have
@@ -211,11 +225,11 @@ If it sells before you order, reply and tell us what you're looking for.
 [Store name]
 :::
 
-Only use this template when the item really is the last one. Shoppers who see the same "only one left" message every week stop believing it.
+Send it within 1 to 2 hours, because it's only useful while the item is available. The list of details supports the claim about scarcity: a seller who points out that a drawer sticks in humid weather is easier to believe when they say there's only one. For the same reason, don't use this template for products you have in stock. A shopper who sees "only one left" on Monday and again the following Monday will stop believing your other emails too.
 
 ### 6. High-price item
 
-Use this for products that take time to decide on, such as bicycles, furniture or equipment. Wait 2 to 3 days before you send it.
+When a product costs a lot, the shopper is less worried about the price of shipping than about choosing the wrong model. They usually have two or three specific questions, and in a physical shop they'd ask a salesperson. This email offers them that conversation.
 
 :::copy High-price item
 **Subject:** Questions about the [product]?
@@ -237,11 +251,13 @@ Your cart is saved. [You can also pay in monthly installments.]
 [Store name]
 :::
 
-Name a specific person who knows the product. If a cheaper model fits the shopper's needs, recommend it. You're more likely to make a sale and avoid a return.
+Wait 2 to 3 days before you send it, so the shopper has had time to think of their questions. Sign it with the name of a person who knows the product, because an offer of advice from "The Team" doesn't sound like advice.
+
+That person should be free to recommend a cheaper model. If someone plans to ride six flat miles to work, they may not need the electric version of the bicycle in their cart. Saying so reduces the size of this order, but it also makes a return less likely, and the customer has a reason to trust you with the next purchase.
 
 ### 7. Free shipping offer
 
-Use this as the last email if shipping is the most common concern in your store.
+If the shopper hasn't responded to a reminder or an answer, the remaining obstacle may be the cost. When shipping is the most common concern in your store, offer to remove it.
 
 :::copy Free shipping offer
 **Subject:** Free shipping on your order until [day]
@@ -260,11 +276,13 @@ The code expires at midnight on [day].
 [Store name]
 :::
 
-Free shipping removes the extra cost without lowering the price of the product. Leave out anyone who received a code in the last 2 months, so customers don't get used to abandoning a cart to receive one.
+Free shipping is usually a better offer than a percentage discount. A discount suggests that the original price was too high, and the shopper may wonder what the price will be next week. Free shipping leaves the price of the product alone and removes a cost that few people like to pay.
+
+Any offer has a side effect, however. Customers who receive a code every time they leave a cart will notice, and they'll start leaving carts on purpose. To prevent this, send the offer only as the last email, and leave out anyone who has received a code in the past 2 months.
 
 ### 8. Last reminder
 
-Use this as the last email if you don't want to make an offer.
+You don't have to end the series with an offer. This email gives the shopper a real deadline instead, which is the day their saved cart is deleted, and it asks for their reason if they've decided against the product.
 
 :::copy Last reminder
 **Subject:** Your cart expires on [day]
@@ -283,11 +301,11 @@ This is the last email we'll send about this order.
 [Store name]
 :::
 
-Check how long your store saves a cart before you name a date. Read the replies too. If the same reason keeps coming up, fix that on the product page.
+Check how long your store saves a cart before you give a date, because the deadline has to be true. The question at the end is useful even though most people won't answer it. If several replies over a month say "color", the photos on that product page may not show the color accurately, and correcting them helps every future visitor, including the ones who never reach the cart.
 
 ## Common abandoned cart email mistakes
 
-Some common phrases make shoppers less likely to open the email. These are easy to replace:
+Most weak cart emails share one problem: they talk about the store's wish to make a sale, and the shopper's question goes unanswered. You can often see it in a single phrase.
 
 | Avoid | Why | Write this instead |
 |---|---|---|
@@ -296,9 +314,13 @@ Some common phrases make shoppers less likely to open the email. These are easy 
 | "10% off if you order now" | It teaches people to wait for a discount | An answer to their question |
 | "We noticed you were browsing" | It feels like being watched | The product name |
 
+In each case, the replacement gives the shopper a fact they can use. If you aren't sure about a sentence in your own email, ask what the shopper learns from it. If the answer is nothing, take it out.
+
 ## Best tools for abandoned cart emails
 
-The tool has to detect that a shopper left, and it needs their email address. That means it has to connect to your store's checkout. We read these prices on December 22, 2026:
+To send these emails, a tool needs two pieces of information: that a shopper left before paying, and what their email address is. Both come from the checkout, so the tool has to connect to your online store. A general newsletter tool without that connection can send the emails, but it won't know when to.
+
+We read these prices on December 22, 2026:
 
 | Tool | Abandoned cart feature | Price |
 |---|---|---|
@@ -308,15 +330,9 @@ The tool has to detect that a shopper left, and it needs their email address. Th
 | [GetResponse](https://www.getresponse.com/pricing) | Cart emails from the Marketer plan | $59 a month at 1,000 contacts |
 | [Claritia](/pricing) | Workflow for unfinished Shopify checkouts | $49 a month with 10,000 emails |
 
-### Shopify Messaging
+If your store is on Shopify, start with the built-in reminder. Shopify doesn't charge for abandoned checkout emails, and they don't count toward the 10,000 other emails that it includes each month. You can paste in template 1, turn it on and see how many orders come back. For a store with a small number of orders, that may be all you need, and you'll have a result to compare other tools with.
 
-If your store is on Shopify, start with the built-in reminder. Shopify doesn't charge for abandoned checkout emails, and they don't count toward the 10,000 free emails a month.
-
-For a store with a small number of orders, this may be all you need. Move to another tool when you want several emails, different versions for different products or text messages.
-
-### Klaviyo and Omnisend
-
-Both tools are built for online stores. Klaviyo gives you more control over who receives each email, and it can also [track the products people view](https://help.klaviyo.com/hc/en-us/articles/115005080407). Omnisend costs less at every list size we compared:
+You'll need something more when one email isn't enough: when you want to send a series, answer different questions for different products, or add text messages. For most online stores, the choice is then between Klaviyo and Omnisend. Klaviyo gives you more control over who receives each email, and it can also [track the products people view](https://help.klaviyo.com/hc/en-us/articles/115005080407), so you can write to someone who never reached the cart. Omnisend offers less detail and costs less at every list size we compared:
 
 :::chart
 title: Monthly price by number of contacts
@@ -328,50 +344,46 @@ series: Klaviyo Email | Omnisend Standard
 10,000 people: 150 | 132
 :::
 
-There are two details to check before you choose:
+The gap is $4 a month at 500 contacts and $18 to $19 at 5,000 and 10,000. If you'll use Klaviyo's extra control, that is a small difference. If you plan to send the same three emails to everyone, Omnisend does the job for less.
 
-- **Text messages:** Klaviyo charges for each message. Omnisend includes texting only on Pro, which starts at $59.
-- **Who counts toward your bill:** Klaviyo charges for [everyone it can email](https://help.klaviyo.com/hc/en-us/articles/115000976672), including shoppers who entered an address at checkout and never subscribed.
-
-Our [Klaviyo pricing guide](/blog/klaviyo-pricing) explains how to keep that number down.
+Two details can change the calculation. The first is text messages: Klaviyo charges for each one, and Omnisend only includes texting on its Pro plan, which starts at $59. The second is who you pay for. Klaviyo charges for [everyone it can email](https://help.klaviyo.com/hc/en-us/articles/115000976672), and that includes shoppers who entered an address at the checkout and never subscribed. A store with many abandoned carts therefore pays for many people who aren't customers. Our [Klaviyo pricing guide](/blog/klaviyo-pricing) explains how to keep that number down.
 
 ## How to send abandoned cart emails with Claritia
 
-[Claritia](/solutions/ecommerce) is our agentic marketing platform for email, social posts and forms. If you use [Shopify](/integrations/shopify), it can start a workflow when a shopper begins a checkout and doesn't finish it within an hour.
+[Claritia](/solutions/ecommerce) is our agentic marketing platform for email, social posts and forms. Cart emails are one part of it. If your store is on [Shopify](/integrations/shopify), Claritia can start a workflow when a shopper begins a checkout and doesn't finish it within an hour.
 
-Here is how it works:
+Here is how you'd set up the series from this guide:
 
 1. **Connect your store.** Store connections are available from the Growth plan.
 2. **Describe the sequence.** For example: "Send a reminder, then answer the size question the next day."
-3. **Review the emails.** Claritia writes them in your brand's voice. Nothing is sent until you approve it.
+3. **Review the emails.** Claritia writes them in your brand's voice, and you change anything that isn't right. Nothing is sent until you approve it.
 
-There are some limits to know about:
+It isn't the right choice for every store, so check these limits first. The cart workflow only works with Shopify. The shopper has to start the checkout and enter an email address, so adding a product to the cart or viewing a page doesn't start anything. Text messages need your own Twilio account. During the free trial you can write the emails, but you can't connect a store until you're on a paid plan.
 
-- Cart workflows are only available for Shopify stores.
-- The shopper has to start the checkout and enter an email address. Adding a product to the cart or viewing a page doesn't start a workflow.
-- Text messages need your own Twilio account.
-- You can't connect a store during the free trial, but you can write the emails.
-
-Choose Klaviyo or Omnisend if cart recovery is your main goal. Claritia is a better fit if the same team also handles newsletters, product launches and social posts, and wants to manage them in one place.
+If recovering carts is your main goal, Klaviyo or Omnisend will give you more tools for it. Claritia makes more sense when the same small team also writes the newsletter, plans product launches and publishes social posts, and wants to do all of that in one place with one approval step.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to draft your cart reminder and the thank-you email that follows it. The trial lasts 30 days and doesn't need a credit card.
 
 ## What to send after the purchase
 
-When a shopper completes the order, the cart sequence stops and a new one should begin. A short series after the purchase helps customers get value from the product and gives them a reason to return.
+When a shopper completes the order, the cart series stops. Many stores send a receipt at that point and nothing else until the next promotion. This misses a good opportunity, because a customer who has just bought from you is paying attention and has questions about the product they're waiting for.
 
-| When | Email |
-|---|---|
-| Right after the order | Order confirmation and shipping details |
-| The day after delivery | How to use or care for the product |
-| 2 weeks later | Request for a review |
-| Before the product runs out | Reorder reminder, for products that need replacing |
+A short series after the purchase answers those questions in the order they come up:
 
-If you use two tools, make sure only one of them sends cart emails. Otherwise, shoppers receive the same reminder twice.
+| When | Email | What it does |
+|---|---|---|
+| Right after the order | Order confirmation and shipping details | Confirms that everything went through |
+| The day after delivery | How to use or care for the product | Helps them get good results from the start |
+| 2 weeks later | Request for a review | Asks once they've had time to form an opinion |
+| Before the product runs out | Reorder reminder | Saves them from running out, for products that need replacing |
+
+The care email is the one that stores most often leave out. For the kitchenware store, it would explain how to oil a wooden board before the first use, so that it doesn't crack. The customer gets a better product for longer, and the store avoids a complaint. The review request that follows also has a better chance, because the customer has already had one helpful email.
+
+If one tool sends your cart emails and another sends everything after the order, make sure that only one of them handles the cart. Two reminders about the same product on the same day look careless.
 
 ## How to test your abandoned cart emails
 
-Place a test order before you turn the sequence on for customers. It takes about 10 minutes, plus a day to wait for the second email.
+Before you turn the series on for customers, go through it yourself as a shopper. A preview shows you what the email looks like, but it can't show you whether the email arrives at the right time, opens the right cart and stops after a purchase. Only a real order can.
 
 :::checklist Abandoned cart test
 - Add a product, enter your email address and leave at the payment step
@@ -383,31 +395,33 @@ Place a test order before you turn the sequence on for customers. It takes about
 - Check what the email shows when a product is sold out
 :::
 
-The rules for emailing people who haven't bought or subscribed vary by country. Check the requirements for each country you sell to.
+The test takes about 10 minutes, plus a day to confirm that the second email stays away. That fifth step is the most important one, because a series that keeps running after a purchase reaches your best customers with the wrong message.
+
+The rules for emailing people who entered an address but haven't bought or subscribed vary by country. Check the requirements for each country you sell to before you turn the series on.
 
 ## Conclusion
 
-Abandoned cart emails work best when they solve the problem that made the shopper leave. Find the most common question in your store, answer it in the first or second email, and stop when the shopper buys.
+An abandoned cart email is useful when it removes the obstacle that made the shopper leave. That's why the work starts with your shoppers' questions. Once you know that most of them ask about shipping, or size, or how the product looks in daylight, you know what the emails should say and which templates to use.
 
-Start with one reminder and add the other emails once it's working. If you want a finished design, browse our [email templates](/email-templates). For customers who have just placed a first order, see our [welcome email examples](/blog/welcome-email).
+Start with one email. Read your last 30 messages, find the most common question, and send a reminder that includes the answer. When that email is working, add the second and third. If you want a finished design, you can browse our [email templates](/email-templates), and for customers who have just placed a first order, see our [welcome email examples](/blog/welcome-email).
 
 ## FAQs about abandoned cart emails
 
 ### What is an abandoned cart email?
 
-It's an automatic email to a shopper who started an order in an online store and left before paying. It shows the products in the cart and links back to the checkout.
+It's an automatic email to a shopper who started an order in an online store and left before paying. It shows the products in the cart and links back to the checkout. The best ones also answer the question that stopped the shopper.
 
 ### How soon should you send the first abandoned cart email?
 
-Send it 1 to 4 hours after the shopper leaves. This gives them time to come back without a reminder, and it reaches them before they buy elsewhere.
+Send it 1 to 4 hours after the shopper leaves. Earlier than that, they may still be at the checkout. By the next day, they may have bought the product somewhere else.
 
 ### How many abandoned cart emails should you send?
 
-Send 2 or 3. For a low-cost product, one reminder and one follow-up are enough.
+Send 2 or 3, and stop as soon as the shopper buys. For a low-cost product, one reminder and one follow-up are enough, because the decision is small. Someone who ignores three emails has most likely decided not to buy.
 
 ### Should you offer a discount in an abandoned cart email?
 
-Answer common questions first. If you decide to make an offer, use free shipping, put it in the last email and limit how often each customer can receive it.
+Answer common questions first, because many shoppers leave for reasons that have nothing to do with the price. If you decide to make an offer, use free shipping, put it in the last email and limit how often each customer can receive it.
 
 ### Are abandoned cart emails free on Shopify?
 
@@ -415,4 +429,4 @@ Yes. Shopify doesn't charge for abandoned checkout emails. Its other marketing e
 
 ### Can you email shoppers who didn't log in?
 
-Yes, if they entered an email address before they left. If they closed the page before that step, there's no address to send to.
+Yes, if they entered an email address before they left. If they closed the page before that step, the store has no address to send to.
