@@ -1,28 +1,30 @@
 ---
 title: How to Outsource Email Marketing: Costs and Options (2027)
-description: Outsource email marketing or keep it in-house? Work out the real monthly cost, copy a brief that gets clear quotes, and see a middle way.
+description: Outsource email marketing or keep it in-house? Work out the real monthly cost, copy a brief that gets clear quotes, and see when an AI agent can do the drafting.
 category: Email
 kind: email
 date: 2027-03-24
 ---
 
-Outsourcing your email makes sense when you have more budget than hours, and when someone on your side can still answer questions and approve each send. If you'd mostly be paying a person to type up things only you know, a cheaper middle way is to let an AI agent do the drafting while you keep the final say.
+Outsourcing email marketing means paying a freelancer, an agency or a specialist to plan, write, build or send your emails. It makes sense when you have more budget than hours, and someone on your side can still answer questions and approve each send.
 
-This page helps you work out which one fits. You'll price the work with your own numbers, copy a brief you can send to three freelancers today, and see what to keep in your own hands whoever does the typing.
+There is a third option between hiring and doing it all yourself. If your emails are simple and time is the main problem, an AI agent can write the drafts while you keep the final decision.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to see how much of the job is left once the first drafts write themselves.
+This guide helps you choose between the three. It shows how to price the work with your own numbers, gives you a brief to send to freelancers, and lists what to keep in your own name.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to see how much of the job is left once the first drafts are written.
 
 ## Key takeaways
 
-- Fees vary so much that an average won't help you. Hours multiplied by a rate will.
-- For four emails a month, plan for roughly nine hours of work. We show the breakdown below so you can change it.
+- Fees vary too much for an average to be useful. Estimate the hours and multiply them by the rate you're quoted.
+- For four emails a month, plan for roughly nine hours of work. The breakdown below is easy to change.
 - Keep three things in your own name: the list, the web domain and the email account.
-- Hand over the whole job when the setup is complex, such as a store with many automated emails.
-- Try the middle way first if your emails are simple and your problem is finding the time.
+- Hire a specialist when the setup is complex, such as a store with many automated emails.
+- Try an AI agent first if your emails are simple and your problem is finding the time.
 
 ## Email marketing tasks you can outsource
 
-"Email marketing" is about eight small jobs wearing one coat. Some need a specialist, some need patience, and a few need you.
+You can outsource most of the production work. The decisions, the facts and the final approval stay with you, whoever you hire.
 
 | Job | Who tends to do it best |
 |---|---|
@@ -35,13 +37,15 @@ This page helps you work out which one fits. You'll price the work with your own
 | Checking facts, prices and dates | You |
 | Approving the send | You |
 
-Look at the last two rows. Even the best agency will send you drafts and questions each month, so set aside some time for them. It's easy to picture outsourcing as zero hours, and then feel let down when the emails start arriving for review.
+The last two rows are the ones people forget to plan for. Even the best agency will send you drafts and questions each month, so reserve time for them. If nobody answers, the emails wait.
 
 ## What it costs to outsource email marketing
 
-We'd love to give you one tidy number, and we haven't found a source we trust enough to quote. Rates depend on where the person lives, how senior they are and whether your store has three automated emails or thirty. So here's a way to price it that works with any quote.
+The cost depends on the hours in the job and the rate of the person doing it. We haven't found an average we trust enough to quote, because rates change with location, experience and the number of automated emails. Use this three-step method instead. It works with any quote.
 
-**Step 1: count the hours.** This example is a two-person dog training school with 1,900 people on its list. It wants four emails a month and a short welcome series.
+Here is an example we'll use for the rest of the guide, with illustrative details. Harbor Lane is a dog training school with two trainers and 1,900 people on its email list. It wants four emails a month and a short welcome series.
+
+**Step 1: Count the hours.** List each task and estimate it for your own month:
 
 | Task | Hours a month (our example) |
 |---|---|
@@ -52,64 +56,139 @@ We'd love to give you one tidy number, and we haven't found a source we trust en
 | Reading the results and suggesting changes | 1 |
 | **Total** | **9** |
 
-**Step 2: multiply by the rate you're quoted.** Say someone quotes the school $60 an hour. That's 9 × $60, or $540 a month. A one-time setup of six hours for the template, the welcome series and the domain records would add $360 in the first month.
+**Step 2: Multiply by the rate you're quoted.** At $60 an hour, nine hours cost $540 a month. A one-time setup of six hours for the template, the welcome series and the domain records adds $360 in the first month.
 
-**Step 3: add the tool and your own time.** The email tool is usually billed separately, so ask. Then count about two hours a month of your own for answers and approvals.
+**Step 3: Add the tool and your own time.** The email tool is usually billed separately, so ask. Then count about two hours a month of your own for answers and approvals.
 
-If a quote comes in as a flat monthly fee, turn it around. Divide the fee by nine hours and see what rate you'd be paying. A figure that looks high may include strategy or design you'd value, and a very low one is worth a friendly question about who does the writing.
+If a quote is a flat monthly fee, divide it by your hours to find the rate behind it. This makes different offers comparable. These are three illustrative quotes for the school's nine hours:
+
+:::board
+title: Three quotes for the same nine hours
+columns: Quote | A month | An hour | What to ask
+Freelancer | $540 | $60 | #What's included?
+Agency, flat fee | $1,080 | $120 | #Is strategy included?
+Budget service | $180 | $20 | -Who writes them?
+pop: search | Compare the hourly rate | Then compare what it buys
+:::
+
+A high rate can be fair if it includes strategy or design you'd value. A very low one is a reason to ask who does the writing, and to read two of their emails before you agree.
 
 ### How much does AWeber Done For You cost?
 
-[AWeber](https://www.aweber.com/pricing.htm) sells a "Done For You" setup. Its team builds a branded template, landing pages, a sign-up form and a welcome series in seven days, then makes edits for 30 days. The normal setup fee is $599, on top of a plan that starts at $20 a month billed yearly for up to 500 subscribers. We read that on December 22, 2026.
+[AWeber](https://www.aweber.com/pricing.htm) normally charges a $599 setup fee for its "Done For You" plan. The plan itself starts at $20 a month, billed yearly, for up to 500 subscribers. When we read the page on December 22, 2026, the setup fee was on sale for $79 with no end date, so check the current price.
 
-It suits someone who wants to start well and then carry on alone. The page also lists weekly newsletter drafts, so ask whether those continue after the first month.
+For that fee, AWeber's team builds these pieces in seven days, then makes edits for 30 days:
+
+- A branded email template
+- Landing pages
+- A sign-up form
+- A welcome series
+
+It suits someone who wants a good start and will run the emails alone afterward. If you also want help with a regular newsletter, ask what continues after the 30 days.
 
 ## Outsourcing vs doing it yourself
 
-Same school, same four emails. We've valued the owner's time at $45 an hour, and the outside rate is the $60 from above. Swap in your own figures, since they'll change the answer.
+For a simple program like the school's, an AI agent costs the least, and hiring takes the fewest hours. This table values the owner's time at $45 an hour and uses the $60 rate from above. Replace both with your own figures, because they can change the answer.
 
-| | Do it all yourself | Hire someone | Middle way |
+| | Do it all yourself | Hire someone | AI agent drafts |
 |---|---|---|---|
 | Your hours a month | 9 | 2 | 3 |
 | Your time, at $45 an hour | $405 | $90 | $135 |
 | Paid to someone else | $0 | $540 | $0 |
-| Tool | your choice | your choice | $49 |
+| Tool | Your choice | Your choice | $49 for Claritia |
 | **Month's total** | **$405, plus a tool** | **$630, plus a tool** | **$184** |
-| What it asks of you | Discipline | Quick, clear feedback | A careful read of each draft |
+| What it asks of you | Steady time each week | Quick, clear feedback | A careful read of each draft |
 
-The middle column buys you judgment and a skilled pair of hands, which can be worth every cent. The last column assumes your emails are fairly simple and that you're comfortable editing a draft.
+To compare the three fairly, look at the cost of time and fees before any tool is added:
+
+:::chart
+title: Monthly cost of your time and fees, before the email tool
+pick: AI agent drafts
+unit: $
+Do it all yourself: 405
+Hire someone: 630
+AI agent drafts: 135
+:::
+
+Hiring costs more because you are paying for judgment and skill as well as time, and that can be worth it. The AI agent figure assumes that your emails are fairly simple and that you're comfortable editing a draft.
+
+- **Do it yourself** if you enjoy writing and can protect about two hours a week.
+- **Hire someone** if the work needs a specialist, or if you can't find even three hours a month.
+- **Use an AI agent** if you know what to say and don't have time to write and build it.
 
 ## How to use an AI agent for email marketing
 
-An **AI agent** is software that takes several steps toward a goal and checks with you along the way. For email, that means you say what's happening this month, and it comes back with a plan and written, designed drafts.
+An **AI agent** is software that takes several steps toward a goal and checks with you along the way. You tell it what's happening this month. It returns a plan, along with written and designed drafts.
 
-Here's how a month could look for the school in [Claritia](/solutions/small-business):
+This is how a month could look for the school in [Claritia](/solutions/small-business), which is our product:
 
 1. **Monday, 40 minutes.** The owner types: "Four emails in April. One on walking without pulling, one on our new Saturday hours, one reader question, one about the puppy class that starts on the 20th."
 2. **Same day.** Claritia plans the dates and drafts all four in the school's colors and tone, which it learned from the website.
-3. **Tuesday, 90 minutes.** The owner reads each one, fixes the opening times and rewrites a stiff sentence. The other trainer checks the advice about pulling.
-4. **Through the month.** Each email waits for an owner's yes, then goes out on its date. Replies and results take the last bit of time.
+3. **Tuesday, 90 minutes.** The owner reads each draft, corrects the opening times and rewrites a stiff sentence. The other trainer checks the advice about pulling.
+4. **Through the month, 50 minutes.** The owner approves each email before its date, then reads the replies and results.
+
+That adds up to the three hours in the table. The plan puts the puppy class well before its start date:
+
+:::week
+title: Harbor Lane's emails in April
+Apr 1 | mail | Our new Saturday hours | Thu, 9:00
+Apr 8 | mail | Puppy class starts on the 20th | Thu, 9:00
+Apr 15 | mail | Walking without pulling | Thu, 9:00
+Apr 22 | mail | A reader's question, answered | Thu, 9:00
+:::
+
+The careful read on Tuesday is the part you can't skip. An agent can get a detail wrong while sounding certain, as in this draft:
+
+:::email
+from: Harbor Lane Dog School
+subject: We're now open on Saturdays
+Hi Marcus, from this week you can train with us on Saturdays, 9 am to 5 pm.
+Saturday classes are the same size as weekday ones, and the same two trainers run them.
+Reply with your dog's name and we'll save you a place.
+button: See Saturday classes
+pop: x | We close at 1 pm | The draft guessed the closing time
+:::
+
+The owner corrects the time, and the email then waits for approval. Claritia shows the subject, the audience and the send time before anything goes out. Here is that step for a coffee company:
 
 ![Claritia asking for approval, with the subject, the audience and the send time on one card](/assets/blog/ui/ui-ai-approval.webp)
 
-Growth is $49 a month. Four emails to 1,900 people is 7,600 sends, so it fits inside the 10,000 included and leaves room for welcome emails. Teammates are free, so a freelancer can join your workspace for the tricky bits and you'll still hold the approval.
+Growth is $49 a month and includes 10,000 emails. Four emails to 1,900 people is 7,600 sends, which leaves 2,400 for welcome emails and extras. Teammates are free, so a freelancer can join your workspace for the difficult parts while an owner keeps the approval.
 
-There are limits. An agent can't watch a class or chat with your customers, and it can get a detail wrong while sounding sure of itself. Someone who knows the business has to read every draft. We wrote more about that split in [what AI agents can do for a small business](/blog/ai-agents-for-small-business).
+There are limits to plan for:
+
+- An agent can't watch a class or talk with your customers, so the facts have to come from you.
+- Someone who knows the business must read every draft.
+- On Growth, newsletters go out from your own domain. A welcome email that follows a form does so only from Pro, at $149 a month.
+
+For more on dividing the work, see [what AI agents can do for a small business](/blog/ai-agents-for-small-business).
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to get next month's emails planned and drafted, then time how long your edits take.
 
 ## When to outsource email marketing
 
-Pay for a specialist when one of these sounds like you:
+Pay for a specialist when one of these describes you:
 
-- **You run a busy online store.** Cart reminders, reorder emails and texts take real craft to set up well, usually in a tool like Klaviyo or Omnisend. Claritia can remind people who leave a Shopify checkout, but it doesn't cover other stores or people who only browsed.
-- **Your emails have stopped arriving.** An hour or two with someone who fixes inbox problems is money well spent.
-- **You work in a regulated field.** Finance, law and health have extra rules, so you'll want a writer who knows them, plus your own compliance check.
-- **Nobody can read drafts.** If the honest answer is that they'd sit unread for two weeks, you need a person who'll chase you.
+- **You run a busy online store.** Cart reminders, reorder emails and texts take skill to set up well, usually in a tool like Klaviyo or Omnisend. Claritia can remind people who leave a Shopify checkout, but it doesn't cover other stores or people who only browsed.
+- **Your emails have stopped arriving.** An hour or two with someone who fixes inbox problems usually costs less than weeks of unread emails.
+- **You work in a regulated field.** Finance, law and health have extra rules, so you need a writer who knows them and your own compliance check.
+- **Nobody can read drafts.** If drafts would sit unread for two weeks, you need a person who will follow up with you.
 
-If you want an agency to use AI and pass the savings on, our piece on [AI marketing agencies](/blog/ai-marketing-agency) covers what to ask them.
+If you want an agency that uses AI and passes on the savings, our article on [AI marketing agencies](/blog/ai-marketing-agency) covers what to ask.
 
 ## How to write a brief for outsourced email marketing
 
-A vague request gets vague quotes that you can't compare. Send this to two or three people and you'll get answers that line up.
+State the number of emails, who does what, and what the quote should include. When every candidate answers the same brief, you can compare the prices.
+
+:::compare
+left: A brief that gets vague quotes
+right: A brief that gets clear quotes
+"We need help with our emails" | "Four emails a month to 1,900 people"
+No mention of who supplies the facts | "We give you the topics and facts"
+Approval isn't discussed | "We approve within two working days"
+:::
+
+Send this version to two or three people, with your own details in it:
 
 > **Subject:** Quote for monthly email marketing, about 9 hours a month
 >
@@ -123,45 +202,63 @@ A vague request gets vague quotes that you can't compare. Send this to two or th
 >
 > We'll approve everything before it goes out, within two working days.
 >
-> Could you tell us your monthly price and what it includes, how many rounds of edits you allow, who does the writing, and which email tool you'd use? A link to two emails you've written for a business like ours would be lovely.
+> Could you tell us:
 >
-> We'd like to begin with a two-month trial.
+> - Your monthly price and what it includes
+> - How many rounds of edits you allow
+> - Who does the writing
+> - Which email tool you'd use
+>
+> Please also send links to two emails you've written for a business like ours. We'd like to begin with a two-month trial.
 >
 > Thanks,
 > Ana
 > Harbor Lane Dog School
 
-The two-month trial is there for both of you. It's long enough to get past the awkward first drafts, and short enough to part as friends if it isn't working.
+The trial protects both sides. Two months is long enough to get past the first drafts, which usually need the most edits, and short enough to end easily if the work isn't right.
 
 ## What to own when you outsource email marketing
 
-People change jobs and agencies close, so it's kind to your future self to set this up properly on day one.
+Keep the accounts, the list and the files in your company's name from the first day. People change jobs and agencies close, and moving these things later is slow.
 
-- **The email account.** Open it with your company's address and card, then invite them in.
+- **The email account.** Open it with your company's address and card, then invite the freelancer or agency.
 - **The list.** Get it in writing that your contacts belong to you, and download a copy every few months.
 - **Your domain settings.** Keep the login. They can send you the records to paste, or you can add them together on a call.
 - **The approval.** Agree that nothing is sent without a yes from a named person on your side.
-- **The files.** Ask for editable templates and the original pictures, so you aren't starting over later.
+- **The files.** Ask for editable templates and the original pictures, so you don't have to start again with someone new.
 
-One more thing about rules. In the US, the [CAN-SPAM guide](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) asks for an honest sender and subject line, a postal address and an unsubscribe link that works. Requests to leave must be honored within 10 business days. Ask your lawyer who's responsible for that when someone else presses send, and write it into the agreement.
+Go through the list before the first email goes out. The school's check finds one thing to fix:
+
+:::board
+title: Who holds what at Harbor Lane
+columns: Item | In whose name | Status
+Email tool account | Harbor Lane | +Ready
+Contact list | Harbor Lane, copy saved | +Ready
+Domain login | The old web designer | -Move it
+Approval | Ana | +Ready
+Email templates | Freelancer, shared folder | +Ready
+pop: lock | One login to move first | Ana can't add records without it
+:::
+
+You also need to agree on who handles the legal requirements. In the US, the [CAN-SPAM guide](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) asks for an honest sender and subject line, a postal address and an unsubscribe link that works. Opt-out requests must be honored within 10 business days. Ask your lawyer who is responsible when someone else presses send, and write it into the agreement.
 
 ## FAQs about outsourcing email marketing
 
 ### How much should I pay someone to do my email marketing?
 
-Work out the hours first, then compare rates. With our example of nine hours a month, every $10 on the hourly rate adds $90 to the bill, so the scope matters as much as the rate.
+Work out the hours first, then compare rates. In our example of nine hours a month, every $10 on the hourly rate adds $90 to the bill, so the scope matters as much as the rate.
 
 ### Is it better to hire a freelancer or an agency for email marketing?
 
-A freelancer often suits one steady monthly job, and you'll talk to the person doing it. An agency helps when you need writing, design and technical work together, or cover when someone's away.
+A freelancer often suits one steady monthly job, and you talk to the person doing the work. An agency helps when you need writing, design and technical work together, or cover when someone is away.
 
 ### What should I ask before I outsource email marketing?
 
-Ask who'll write the emails, how many edits are included, which tool they use, who owns the account and list, and how you'd leave. Clear answers to the last two are a very good sign.
+Ask who will write the emails, how many edits are included, which tool they use, who owns the account and list, and how you would leave. Unclear answers to the last two are a warning sign.
 
 ### Can AI replace an email marketing freelancer?
 
-It can take on much of the drafting and scheduling for simple emails. It can't replace someone with deep knowledge of store automations or a feel for your customers, so many teams use both.
+It can take on much of the drafting and scheduling for simple emails. It can't replace someone with deep knowledge of store automations or a feel for your customers, so some teams use both.
 
 ### Can I outsource only part of my email marketing?
 
@@ -169,12 +266,12 @@ Yes, and it's often the best value. Pay a specialist once to set up your templat
 
 ### How long does it take to get good outsourced emails?
 
-Expect the first month to need more edits than you'd like. Save your corrections in one shared document, and by the third month there should be far fewer.
+Expect the most edits in the first month. Save your corrections in one shared document, and there should be far fewer by the third month.
 
 ## Get started with Claritia
 
-Take the hours table above and change each number to match your month. Ten minutes with it will tell you whether you're short of skill, short of time or a little of both.
+Take the hours table and change each number to match your month. It takes about ten minutes, and it shows whether you're short of skill, short of time or both. If it's skill, send the brief. If it's time, test the drafts first.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** with next month's four topics, and see whether the drafts are close enough to finish yourself.
 
-If they are, you've saved a good part of the budget. If they aren't, you'll have a clear brief ready for the right person, and our [email guide for small businesses](/blog/email-marketing-for-small-business) will help you both start from the same page.
+Whichever you choose, our [email guide for small businesses](/blog/email-marketing-for-small-business) covers the setup that you and anyone you hire will build on.
