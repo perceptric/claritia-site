@@ -6,319 +6,348 @@ kind: social
 date: 2027-06-18
 ---
 
-An Instagram scheduling tool lets you prepare posts in advance and publishes them at the time you choose. Pallyy is our top pick for most businesses that rely on Instagram. For $25 a month, it lists carousels, Reels, Stories, first comments, a grid preview and an inbox with private messages.
+You made the Reel on Sunday. You trimmed it, found the song, wrote a caption that was even a little funny, and scheduled it for Wednesday at 11:30. On Wednesday at 11:30 your phone buzzes. It wants you to know that it's time to post your Reel.
 
-If you want to spend less, Buffer is free for up to three accounts, and Publer starts at $5 a month for one.
+That's how a lot of people find out that "scheduled" means two things on Instagram. Some posts go out by themselves. For others, the tool sends you a reminder and you finish the job in the app, wherever you happen to be standing.
 
-Formats are where these tools differ most. One that handles photos well may do nothing for Stories, and you often find out after you've paid. This guide compares eight tools by the formats they name, what they cost for one account, and which parts of a real week each one covers.
+So before you look at prices, look at your own last nine posts. If they're all photos, nearly anything on this list will do, and you should buy the cheap one. If they're Reels and Stories, seven of these eight tools take both, and a song or a sticker can still turn one into a reminder.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to schedule your posts, answer the comments and count who signed up because of them.
+Then look at your messages. If people book by DM, three of the eight drop out.
 
-## Key takeaways
+We read each company's pages on December 22, 2026, and checked the Instagram details again on the 26th. Claritia is ours, and it has the emptiest row in the formats table further down. It's first for one kind of business, and we'll be quick about who that is.
 
-- List what you really post before you compare tools. Reels and Stories are where they differ most.
-- "Schedule" can mean two things. Some posts publish by themselves, and others send your phone a reminder to finish the job.
-- HeyOrca, Pallyy and Sendible name the widest range of Instagram formats on their pages.
-- If customers book through private messages, make sure the inbox covers those as well as comments.
-- [Claritia](/platform/social) is for businesses that want to see sign-ups from Instagram beside their email. It doesn't plan a grid.
+## What is an Instagram scheduling tool?
 
-## Can Instagram scheduling tools post automatically?
+An Instagram scheduling tool lets you prepare posts ahead of time and publishes them, or reminds you to, at the hour you choose.
 
-Yes, for some formats. Instagram lets outside tools publish certain things directly and holds back others, such as some of its music and editing tools. When a tool can't publish something, it usually sends a notification at the right time. You tap it, then finish the post in Instagram yourself.
+The good ones know Instagram's own habits. They might include:
 
-Planoly, Buffer and Publer all describe reminders for some posts. Sendible says its photos, carousels, Stories and Reels go out without them.
+- Reels, Stories and carousels, each of which works differently behind the scenes
+- A preview of your grid, the squares people see when they open your profile
+- The first comment, where many people hide their hashtags
+- Comments and DMs (private messages) in an inbox
 
-Here is an example we'll return to in this guide. The details are illustrative. Kai runs a surf school and teaches from 9 to 12 most mornings. If he scheduled a Reel and a Story in Publer, which uses reminders for Stories, the two would behave differently:
+"Might" is the word to watch. Some tools, ours included, post to Instagram and don't list Reels at all.
 
-:::board
-title: Two posts scheduled for Wednesday
-columns: Post | Time | What happens
-Reel: standing up for the first time | 11:00 am | +Publishes by itself
-Story: spots left on Saturday | 11:30 am | -Sends a reminder
-pop: bell | Kai is teaching at 11:30 | The Story waits until he picks up his phone
-:::
+## Why do people schedule Instagram posts?
 
-Reminders work well if you're usually near your phone at posting time. If you aren't, choose a tool that publishes your main format directly.
+- **The good hours are bad hours for you.** Evenings and lunchtimes tend to do well. We put [four studies next to each other](/blog/best-time-to-post-on-instagram) if you'd like to argue with one.
+- **Making and posting are different moods.** You can film six clips on a sunny Tuesday. You can't be funny in a caption at 6 pm every day, on demand, after work.
+- **Your grid stops being an accident.** Three beige photos in a row are easy to fix before they're live.
 
-## The 8 best Instagram scheduling tools
+It won't do the part that people come for, though. If somebody asks "is it okay if I can't swim well?" under your scheduled post, they'd like a person, and fairly soon.
 
-We read each company's pages on December 22, 2026. "Not named" means we didn't see the feature there, so ask about it or test it in a trial. A DM is a direct message, the private kind. The grid is the set of squares people see on your profile.
+## The 8 best Instagram scheduling tools in 2027
 
-| Tool | Reels | Stories | Grid preview | First comment | Replies from the tool |
-|---|---|---|---|---|---|
-| [Claritia](/pricing) | Not named | Not named | No | Not named | Comments |
-| [Pallyy](https://pallyy.com/pricing) | Yes | Yes | Yes | Yes | Comments and DMs |
-| [Later](https://later.com/pricing/) | Yes, with audio | Not named | Not named | Not named | From Growth |
-| [Planoly](https://www.planoly.com/pricing) | Not named | Not named | Yes | Not named | Automatic DMs |
-| [HeyOrca](https://www.heyorca.com/pricing) | Yes | Yes | Yes | Yes | $39 more on Basic |
-| [Sendible](https://www.sendible.com/pricing) | Yes | Yes | Not named | Not named | Comments |
-| [Buffer](https://buffer.com/pricing) | Not named | Not named | Not named | Paid plans | Comments |
-| [Publer](https://publer.com/plans) | Yes | Yes, with reminders | Yes | Paid plans | None listed |
+### Quick match
 
-### How much do Instagram scheduling tools cost?
+| Your situation | Start with |
+|---|---|
+| A post should end in a booking or a sign-up | Claritia |
+| You post a bit of everything and answer DMs all day | Pallyy |
+| Reels are most of what you do | Later |
+| People judge you by how your profile looks | Planoly |
+| Five people and a client all want a say | HeyOrca |
+| You can't touch your phone when posts go out | Sendible |
+| You're starting out and it should be free | Buffer |
+| You want lots of formats for very little money | Publer |
 
-Expect to pay between $5 and $59 a month for one Instagram account. Prices are for monthly billing unless noted:
+### 1. Claritia
 
-| Tool and plan | Price a month | Free to start? |
-|---|---|---|
-| Publer Professional | $5 | Free plan |
-| Buffer Essentials | $6 | Free plan |
-| Later Starter | $18.75, billed yearly | 14-day trial |
-| Planoly Starter | $24, billed yearly | 14-day trial |
-| Pallyy Pro | $25 | Free plan, single images only |
-| Sendible Core | $35 | 14-day trial |
-| Claritia Growth | $49 | 30-day trial |
-| HeyOrca Basic | $59 | Free plan |
+[![Claritia's homepage](/assets/blog/tools/claritia.webp)](/)
 
-Publer and Buffer charge for each account, so a second network raises the bill. The other six include several accounts in the price.
+**Best for:** businesses that need Instagram to fill something, like a class or a mailing list
 
-## How to choose an Instagram scheduling tool
+[Claritia](/) is an agentic marketing platform where an Instagram post is one piece of a small campaign, and it's our own product. You write one line, such as "16 lesson spots this weekend, small waves." It drafts the caption, versions for Facebook, LinkedIn and X, an email to past customers and the form they book with.
 
-Write down one normal week of posts, then note what a tool must do for each. This is Kai's plan for July:
+You approve each one, and afterward you see which of them the bookings came from. That can be humbling. It isn't unusual to work on a photo for an hour and find out that a four-line email did better.
 
-| Day | What he posts | What his tool needs to do |
-|---|---|---|
-| Monday | A carousel: "Five things to bring to your first lesson" | Post several images in order |
-| Wednesday | A Reel of a student standing up for the first time | Post video, ideally with a chosen cover |
-| Thursday | A photo with the weekend's open spots | Send people to a booking form |
-| Saturday, 6 a.m. | Stories about the waves | Nothing, because he films these live |
-| Every day | "Is it okay if I can't swim well?" | Show him comments and DMs together |
+If you mostly care about Instagram as Instagram, though, this isn't your tool. Our pages don't list Reels or Stories, there's no grid preview, and [the inbox](/platform/social) handles comments only, so DMs stay in the app. Pallyy does all of that for half the money.
 
-Kai doesn't need scheduled Stories, because he can't plan the waves. He needs carousels, Reels and an inbox with DMs. Those three needs reduce the list quickly:
+**Pros:**
+- Caption, email and booking form from one line
+- Counts sign-ups for each post
+- Posts can go out when your followers are online
+- Unlimited teammates
 
-:::board
-title: Kai's three needs in three tools
-columns: What he needs | Pallyy Pro | HeyOrca Basic | Buffer Essentials
-Carousels | +Yes | +Yes | ~Not named
-Reels | +Yes | +Yes | ~Not named
-Inbox | +Comments and DMs | ~Paid extra | -Comments only
-Price a month | $25 | $98 with inbox | $6
-pop: check | Pallyy covers all three | The $25 plan includes the inbox
-:::
+**Cons:**
+- No Reels, Stories or grid preview listed
+- No DMs
+- Costs too much if Instagram is all you need
 
-HeyOrca's $98 is the $59 plan plus the $39 inbox. For one person, that is hard to justify when Pallyy covers the same three needs.
+**Pricing (billed monthly):**
+- Growth: $49, for 5 accounts and 10,000 emails a month
+- Pro: $149, for 15 accounts and 50,000 emails
+- 30-day trial without a card
 
-Make the same table for your own week. You'll probably cross out half of the features you thought you needed.
-
-## What to look for in an Instagram scheduling tool
-
-Look for your main format first, then check how you'll deal with replies. Before you pay, find a clear answer to each of these:
-
-- **Does it name your formats?** "Instagram support" may only cover single photos.
-- **Does it publish directly or send a reminder?** Ask about each format separately.
-- **Does the inbox include DMs?** Many tools show public comments only.
-- **How many people can log in?** The cheaper plans here often cover one.
-- **What does the free plan leave out?** Pallyy's, for example, takes single images only.
-
-We gave more credit to tools that name their formats, because that is what people tend to discover too late. We haven't posted from each tool ourselves. Claritia is our own, and it has the emptiest row in the first table.
-
-## 1. Claritia
-
-[Claritia](/) is an agentic marketing platform that writes and schedules social posts, emails and forms together. It suits businesses that want to know how many bookings or sign-ups came from Instagram.
-
-When Kai shares his open spots, Claritia writes the Instagram caption, versions for Facebook, X and LinkedIn, an email for past students and the booking form. His Thursday photo could go out with this caption:
-
-:::post instagram
-from: Kai's surf school
-when: Thursday at 6:00 pm
-Small, slow waves this weekend, which is what you want for a first lesson.
-We have 16 spots across Saturday and Sunday. Boards and wetsuits are included.
-Tap the link in our profile to choose a time.
-:::
-
-Afterward, he can see how many people booked from each piece:
-
-:::board
-title: 16 weekend spots, and what filled them
-columns: Piece | Bookings
-Email to past students | 8 of 16
-instagram: Thursday's photo | 5 of 16
-facebook: Two spots left on Sunday | 2 of 16
-x: Good waves this weekend | 1 of 16
-pop: chart | The email filled half the spots | Send it first next week
-:::
-
-Comments from all four networks arrive in one inbox:
-
-![Comments from Instagram, LinkedIn, Facebook and X waiting in one Claritia inbox](/assets/blog/ui/ui-social-inbox.webp)
-
-**On Instagram:** scheduled posts at your chosen time or when followers are online, plus replies to comments.
-
-**Where it falls short:** our pages don't list Reels, Stories or a grid preview, and private messages stay in the Instagram app. If those are your daily work, choose Pallyy.
-
-**Price:** $49 a month, with five accounts, 10,000 emails and unlimited teammates.
-
-## 2. Pallyy
-
-[Pallyy](https://pallyy.com/) is a social media scheduler with an inbox and analytics, and it covers Instagram more fully than anything else at its price. It suits one person who posts in several formats and answers messages every day.
+### 2. Pallyy
 
 [![Pallyy's homepage](/assets/blog/tools/pallyy.webp)](https://pallyy.com/)
 
-It names carousels, Reels, several Stories in a row, a grid preview, tagged people, locations and collaborators. Its inbox brings in comments, mentions and DMs.
+**Best for:** one person who does everything on Instagram
 
-**On Instagram:** nearly everything a small business posts, along with results and a look at competitors.
+[Pallyy](https://pallyy.com/) is a social media scheduler with an inbox, and for a small business that lives on Instagram it's the one I'd try first. Go down the list of things people wish their tool did, and it's nearly all there: carousels, Reels, several Stories in a row, a grid preview, first comments, tagged people, locations, collaborators.
 
-**Where it falls short:** Pro is for one person. A second login means Agency, at $99. The free plan takes single images only and 15 posts a month, so it works as a trial more than a long-term home.
+The inbox is what settles it. Comments, mentions and DMs come in together, so the question under your photo and the one that arrived privately at midnight are in the same place. Buffer stops at comments, and Publer doesn't list an inbox at all.
 
-**Price:** $25 a month for up to 11 accounts of one brand.
+It's built for one, however. A second login means the Agency plan, and that's almost four times the price. And don't judge Pallyy by its free plan, which only takes single images. You'd be testing the one thing every tool can do.
 
-## 3. Later
+**Pros:**
+- Names nearly every Instagram format
+- DMs and comments in one inbox
+- Up to 11 accounts for one brand
 
-[Later](https://later.com/) is a social media scheduler with analytics and a page of links for your profile. It suits people who post Reels often and want help with timing.
+**Cons:**
+- One person on Pro
+- $99 a month as soon as you're two
+- The free plan has no Reels, carousels or inbox
+
+**Pricing (billed monthly):**
+- Free: 15 single-image posts a month
+- Pro: $25
+- Agency: $99, with 3 people
+
+### 3. Later
 
 [![Later's homepage](/assets/blog/tools/later.webp)](https://later.com/)
 
-Later lets you add audio to Reels and suggests the best times to post on Instagram, Facebook and TikTok. From Growth, you can also collect photos your customers have shared.
+**Best for:** people who think in Reels
 
-**On Instagram:** Reels with audio, best times and a page of links.
+[Later](https://later.com/) is a scheduler with analytics and a page of links for your profile. You can add audio to a Reel inside it, which saves the trip back to your phone, and it suggests the best times to post on Instagram, Facebook and TikTok.
 
-**Where it falls short:** Starter allows 30 posts a month on each profile, and the inbox begins on Growth. X isn't available. If that rules it out, compare the [alternatives to Later](/blog/best-later-alternatives).
+From the Growth plan you can also collect photos that your customers have shared. If your customers take better pictures of your cakes than you do, and they often do, that's worth the step up on its own.
 
-**Price:** $18.75 a month, billed yearly.
+Starter is tighter than it looks. You get 30 posts a month on each profile, which is one a day with nothing left for the day you have two good ideas. The inbox isn't in it, either. And there's no X at all, so if you need that, start with [the alternatives to Later](/blog/best-later-alternatives).
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to draft an Instagram post and the booking form it links to.
+**Pros:**
+- Audio on Reels
+- Suggested posting times for Instagram, Facebook and TikTok
+- Reviewers don't need a login, from Growth
 
-## 4. Planoly
+**Cons:**
+- 30 posts per profile a month on Starter
+- Inbox and approvals start on Growth
+- No X, and no free plan shown
 
-[Planoly](https://www.planoly.com/) is a visual planner for social media with a link page and a small online store. It suits businesses whose customers judge them by how their profile looks.
+**Pricing (billed yearly):**
+- Starter: $18.75 a month, 1 person
+- Growth: $37.50 a month, 2 people
+- Scale: $82.50 a month, 4 people
+
+### 4. Planoly
 
 [![Planoly's homepage](/assets/blog/tools/planoly.webp)](https://www.planoly.com/)
 
-You can see the next rows of your grid before they're live and move the squares around. Planoly also sends automatic DMs. When someone comments "lessons" on Kai's post, they could receive his link while he is in the water:
+**Best for:** florists, interior designers and anyone else whose profile is the shop window
 
-:::chat
-Jade: lessons
-You: Hi Jade, thanks for asking about lessons. Here are this week's times and prices, with a link to book.
-Jade: Perfect, I've booked Sunday at 10.
-:::
+[Planoly](https://www.planoly.com/) is a visual planner where you see the next rows of your grid before anyone else does. You drag the squares around until the pink one stops shouting at the orange one. If that sentence made sense to you, you're who it's for.
 
-**On Instagram:** grid planning, automatic DMs and a store behind your profile link.
+It also sends automatic DMs. Somebody comments "lessons" on your post, and your price list lands in their messages while you're in the middle of teaching one. There's a small store behind your profile link too, and Planoly takes no transaction fees on it.
 
-**Where it falls short:** some posts arrive as a phone reminder. We didn't see approvals, which a team may need.
+Reels and Stories can go out by themselves, though [a Reel with a song from Instagram's own library](https://www.planoly.com/help/scheduling-and-publishing/auto-post-vs-reminder) comes as a phone reminder. You can [answer comments and DMs](https://www.planoly.com/help/scheduling-and-publishing/inbox) in it, too. Its pricing page doesn't mention approvals, so it's a poor match for a team.
 
-**Price:** $24 a month, billed yearly, for one person.
+**Pros:**
+- The nicest way here to plan a grid
+- Automatic DMs on every plan, and an inbox for the rest
+- An onboarding call with a real person, even on Starter
 
-## 5. HeyOrca
+**Cons:**
+- Reels with Instagram's music only come as a reminder
+- No approvals mentioned
+- One person on Starter, with no way to add another
 
-[HeyOrca](https://www.heyorca.com/) is a social media calendar where teams and agencies plan, approve and publish posts. It suits a business where several people contribute or a client has to sign off.
+**Pricing (billed yearly):**
+- Starter: $24 a month, 1 person
+- Growth: $38 a month, 2 people
+- Pro: $64 a month, 6 people
+
+### 5. HeyOrca
 
 [![HeyOrca's homepage](/assets/blog/tools/heyorca.webp)](https://www.heyorca.com/)
 
-It supports carousels, Reels, Stories, first comments, collab posts, product tags and trending audio. Everyone can log in on paid plans, and you can share the calendar with a link for someone to approve.
+**Best for:** a brand where nothing goes up until three people have seen it
 
-**On Instagram:** nearly every format, with a preview of the grid.
+[HeyOrca](https://www.heyorca.com/) is a content calendar for teams and agencies, with more Instagram detail than most of this list. Carousels, Reels, Stories, first comments, collab posts, product tags and trending audio are all named on its page. It shows you the grid as well.
 
-**Where it falls short:** it is expensive for one person, and the inbox and reports cost extra on Basic.
+Everyone can have a login, and you can send the calendar to a client as a link. That beats the usual method, which is a screenshot in an email and a reply that says "love it, one small thing."
 
-**Price:** $59 a month for each brand. The free plan has two accounts and 15 posts a month.
+You'll feel the price if you're alone. Basic is $59, and the inbox is another $39, so you're at $98 before anyone has answered a comment. Split between six people it looks reasonable. For one it doesn't.
 
-## 6. Sendible
+**Pros:**
+- One of the widest lists of Instagram formats here
+- Unlimited people and approvals on paid plans
+- Support that answers in about 5 minutes
 
-[Sendible](https://www.sendible.com/) is a scheduling tool for agencies and multi-location brands, with unlimited logins on every plan. It is worth considering if you can't be near your phone when posts go out.
+**Cons:**
+- Inbox and reports cost extra on Basic
+- No X on its list
+- Each brand needs its own workspace
+
+**Pricing (per brand, billed monthly):**
+- Free: 2 accounts, 15 posts a month
+- Basic: $59, plus $39 for the inbox
+- Pro: $149, with the inbox and reports included
+
+### 6. Sendible
 
 [![Sendible's homepage](/assets/blog/tools/sendible.webp)](https://www.sendible.com/)
 
-Its site states that photos, carousels, Stories and Reels go to Instagram without a push notification. For Kai, who teaches until noon, that means a Story at 11:30 would publish on time.
+**Best for:** anyone whose hands are wet, gloved or full when the post goes out
 
-**On Instagram:** those four formats, location tags and replies to comments.
+[Sendible](https://www.sendible.com/) is a scheduling tool for agencies and brands with several locations, and its site makes a promise I'd like to see from everybody. Photos, image carousels, Stories and Reels go to Instagram without a push notification. You schedule it, and then it's done. (Pallyy says the same about its paid plans.)
 
-**Where it falls short:** approvals start on Plus, at $99. We didn't find a grid preview, or private messages from Instagram.
+Go back to that Reel at the top of the page. With Sendible you'd have found out it was posted by looking at the likes.
 
-**Price:** $35 a month, or $30 if you pay yearly. That includes six profiles.
+There are exceptions, and [its pricing page](https://www.sendible.com/pricing) names them. A carousel with video in it, or a Story with stickers, still comes as a reminder.
 
-## 7. Buffer
+The rest of the Instagram list is there: a grid preview, first comments, and an inbox with comments and DMs. It was built with agencies in mind, though, and you'll notice when you want to check a colleague's posts. Approvals begin on Plus, at $99.
 
-[Buffer](https://buffer.com/) is a tool for planning, scheduling and measuring social media posts. It suits beginners, because the screen is clear and the free plan is useful.
+**Pros:**
+- Says all four main formats publish by themselves
+- Grid preview, and DMs in the inbox
+- Unlimited people from the first plan
+- 6 profiles included
+
+**Cons:**
+- Carousels with video, and Stories with stickers, need your phone
+- No free plan
+- Approvals need the $99 plan
+
+**Pricing (billed monthly):**
+- Core: $35, or $30 a month paid yearly
+- Plus: $99, with 18 profiles
+
+### 7. Buffer
 
 [![Buffer's homepage](/assets/blog/tools/buffer.webp)](https://buffer.com/)
 
-You can connect Instagram, fill ten slots and reply to comments without paying. On paid plans, you can add the first comment, choose a video cover and store groups of hashtags.
+**Best for:** your first month of posting with a plan
 
-**On Instagram:** posts, captions with AI help, and comments. When a post has to be finished in the app, it reminds you.
+[Buffer](https://buffer.com/) is a tool for planning and measuring posts, and it's the one to hand to somebody who has never used one. You connect Instagram, fill ten slots and answer comments, all for nothing. When those ten slots start to feel small, you pay $6.
 
-**Where it falls short:** personal Instagram profiles get reminders only, so switch to a professional account first. For a closer look, see [Buffer compared with Later](/blog/buffer-vs-later).
+That $6 adds first comments, a cover for your video and saved groups of hashtags, so you can stop copying them from your notes app.
 
-**Price:** free to start, then $6 a month for Instagram alone.
+[Reels and Stories](https://buffer.com/instagram) can go out by themselves, too. But check what kind of Instagram account you have before you blame Buffer for anything. With a personal profile it can only remind you. Switching to a professional one is free. If you're torn between this and Later, we've [compared the two](/blog/buffer-vs-later).
 
-## 8. Publer
+**Pros:**
+- Free for 3 accounts
+- The easiest one here to learn
+- Comments on every plan
 
-[Publer](https://publer.com/) is a social media scheduler with bulk posting and AI writing. It suits anyone who wants many formats at a low price and answers messages in the Instagram app.
+**Cons:**
+- Personal profiles only get reminders
+- No DMs in its inbox
+- Music or stickers turn a post into a reminder
+
+**Pricing (per account, billed monthly):**
+- Free: 10 posts waiting on each account
+- Essentials: $6
+- Team: $12, with approvals and unlimited people
+
+### 8. Publer
 
 [![Publer's homepage](/assets/blog/tools/publer.webp)](https://publer.com/)
 
-It covers Reels, Stories, mixed carousels, first comments and a feed planner where you drag posts into order. You can load a month in one go from a spreadsheet.
+**Best for:** people who want the formats and can live without the inbox
 
-**On Instagram:** business and creator accounts, with phone reminders for Stories.
+[Publer](https://publer.com/) is a social media scheduler with a surprising amount in it for the price. Reels, Stories, mixed carousels, first comments and a feed planner where you drag posts into order, from $5. You can also load a whole month from a spreadsheet.
 
-**Where it falls short:** there is no inbox on its plan list, and results need Business, from $10.
+Business and creator accounts both work, with one difference. [Stories post by themselves](https://publer.com/help/en/article/how-to-directly-post-instagram-stories-oij7gi/) on a business account only, so with a creator account you'll want your phone near you.
 
-**Price:** from $5 a month for one account.
+What you don't get is a place to answer people. No inbox is listed, so replies happen in the Instagram app, right next to everything Instagram would like you to look at for the next forty minutes.
 
-## The best free Instagram scheduling tools
+**Pros:**
+- Lots of formats for little money
+- Drag-and-drop feed planner
+- Free plan for 3 accounts
 
-If Instagram is your only network, try one of these before you pay:
+**Cons:**
+- Stories need a reminder on creator accounts
+- No inbox listed
+- Reports only from the Business plan
 
-- **[Meta Business Suite](https://www.facebook.com/business/tools/meta-business-suite)** comes from the company that owns Instagram. It schedules posts and stories and handles messages at no cost.
-- **[Metricool](https://metricool.com/pricing/)** lets one brand schedule 20 posts a month for free, with 30 days of results.
-- **Buffer** lets you keep ten posts waiting on each of three accounts.
+**Pricing (one account, billed monthly):**
+- Free: 10 scheduled posts on each of 3 accounts
+- Professional: from $5
+- Business: from $10
 
-Kai posts three times a week, about 13 posts a month, so all three have room for his schedule. Check your formats before you settle on one, because Meta's page doesn't say whether Reels can be scheduled.
+If money is the whole question, look at two more. [Meta Business Suite](https://www.facebook.com/business/tools/meta-business-suite) comes from Instagram's owner and schedules posts, Stories and Reels for free. [Metricool](https://metricool.com/pricing/) gives one brand 20 posts a month and 30 days of results for nothing.
 
-## How to test an Instagram scheduling tool
+## Instagram scheduling tools comparison
 
-Test your first choice on the day you sign up, using the formats you post most:
+First, what each one says it can do. "Not named" means we didn't see it on the pages we read, so ask before you pay.
 
-1. **Schedule a carousel with four images.** Check the order and the crop on your phone.
-2. **Schedule a Reel for ten minutes from now.** Note whether it published or sent you a reminder.
-3. **Ask a friend to comment and to send a DM.** See which of the two shows up.
-4. **Change a caption after it's scheduled.** You'll do this often, so it should be easy.
-5. **Look for the results a day later.** You should be able to find your best post without reading the manual.
+| Tool | Reels | Stories | Grid preview | First comment | Answering DMs |
+|---|---|---|---|---|---|
+| Claritia | Not named | Not named | No | Not named | No |
+| Pallyy | Yes | Yes | Yes | Yes | Yes |
+| [Later](https://later.com/instagram-scheduler/) | Yes, with audio | Yes | Yes | Yes | From Growth |
+| [Planoly](https://www.planoly.com/solutions/instagram) | Yes | Yes | Yes | Yes | Yes |
+| [HeyOrca](https://www.heyorca.com/features/social-inbox) | Yes | Yes | Yes | Yes | $39 more on Basic |
+| [Sendible](https://www.sendible.com/social-media-platforms/instagram-scheduling-tool) | Yes | Yes | Yes | Yes | Yes |
+| [Buffer](https://buffer.com/instagram) | Yes | Yes | Yes | Paid plans | No |
+| Publer | Yes | Yes, by itself on business accounts | Yes | Paid plans | None listed |
 
-Write the results down, because a trial can end before you remember what went wrong. Kai's notes for one tool could look like this:
+So the formats won't decide much. The last column might.
 
-:::board
-title: Kai's notes after one day
-columns: Test | Result | Good enough?
-Carousel, four images | Right order, good crop | +Yes
-Reel in ten minutes | Published by itself | +Yes
-Friend's comment | In the inbox | +Yes
-Friend's DM | Only in the Instagram app | -No
-Edited caption | Two taps | +Yes
-pop: flag | One failed test decides it | His students book by DM
+Now let's put somebody in front of it. Kai runs a surf school that we made up. He's alone, he's on Instagram and Facebook, and he's in the sea from 9 to 12. Each week he posts a carousel, a Reel of somebody standing up for the first time, and a photo with the weekend's open spots.
+
+His Stories are live, because nobody can schedule waves. And most of his bookings start with a DM.
+
+| Tool and plan | Kai pays a month | How it goes |
+|---|---|---|
+| [Publer Professional](https://publer.com/plans) | From $5, more for the second account | Posts go out, DMs stay in the app |
+| [Buffer](https://buffer.com/pricing) | Free, or $12 on Essentials | Comments yes, DMs no |
+| [Planoly Starter](https://www.planoly.com/pricing) | $24, billed yearly | Reels and DMs, paid a year ahead |
+| [Pallyy Pro](https://pallyy.com/pricing) | $25 | Everything he needs |
+| [Sendible Core](https://www.sendible.com/pricing) | $35 | Everything he needs, for $10 more |
+| [Later Growth](https://later.com/pricing/) | $37.50, billed yearly | Reels and an inbox with DMs |
+| [Claritia Growth](/pricing) | $49 | Booking form and email, no DMs |
+| [HeyOrca Basic](https://www.heyorca.com/pricing) | $98 with the inbox | Plenty of formats, priced for a team |
+
+Kai should take Pallyy. Planoly costs about the same and answers DMs as well, but that's its price for a full year, and he can pay Pallyy by the month.
+
+If he had an email list of old students and wanted all 16 weekend spots gone by Friday, Claritia would have an argument. And if his students booked on his website and never wrote to him, he could stay on Buffer's free plan and spend the $25 on wax.
+
+## How to choose an Instagram scheduling tool
+
+Pick your likeliest one, start the trial, and give it ten minutes that are a bit unfair:
+
+:::checklist A ten-minute test
+- Schedule a Reel for ten minutes from now, then leave your phone in another room. When you come back, is it live, or is there a reminder waiting?
+- Schedule a carousel of four pictures and look at the crop on your phone
+- Get a friend to comment and to send a DM, and see which of the two shows up
+- Change the caption after you've scheduled it, because you'll do that every week
 :::
 
-Kai skips the Stories test, because he films those live. Leave out whatever doesn't apply to your week.
+The first one tells you the most. If the Reel didn't go out, ask yourself where you'll be at posting time on a normal day. Someone at a desk can live with a reminder. Kai would read his at noon, dripping.
+
+Then write down what failed. One failure on something you do every day should end it, whatever else the tool is good at. A failure on something you did once last summer shouldn't.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to draft one Instagram post with the email and booking form behind it, and see which of the three people answer.
 
 ## FAQs about Instagram scheduling tools
 
 ### Can you schedule Instagram posts for free?
 
-Yes. Meta Business Suite does it at no cost, and Buffer, Publer, Metricool, Pallyy and HeyOrca all have free plans. Pallyy's takes single images only.
+Yes. Meta Business Suite costs nothing, and Buffer, Publer, Metricool, Pallyy and HeyOrca have free plans. Read the small print on Pallyy's, since it leaves out everything except single images.
 
 ### Can you schedule Instagram Reels and Stories?
 
-Yes, with the right tool. Pallyy, HeyOrca and Sendible list both. Publer lists both too, with phone reminders for Stories.
+Yes, with seven of these eight. We don't list either for Claritia. Expect a reminder on your phone when a post uses Instagram's music or stickers, or when your account is a personal one.
 
 ### Do I need a business account to schedule on Instagram?
 
-You'll usually want a professional account, which is either business or creator. Buffer can only send reminders for personal profiles, and Publer names business and creator accounts. Switching is free.
+You'll want a professional account, which means business or creator. Buffer, for one, can only send reminders to personal profiles.
 
-### Which scheduling tool is best for Instagram and other networks?
+### Which Instagram scheduling tool also works for other networks?
 
-Pallyy and Buffer both cover Instagram, Facebook, LinkedIn, X, TikTok and more. If you mostly pair Instagram with email, Claritia puts those two on one calendar.
-
-### What is the best time to schedule Instagram posts?
-
-Start with a weekday evening or lunchtime and test from there. Our [Instagram timing guide](/blog/best-time-to-post-on-instagram) compares four large studies.
+All of them do, to some degree. Buffer and Publer have the longest lists, with 12 and 13 networks. HeyOrca, Later and Planoly don't list X.
 
 ### Is it safe to use an Instagram scheduling tool?
 
-Choose well-known tools that connect through Instagram's own sign-in screen, and avoid any that ask you to type your password into their site. You can remove a tool's access in Instagram's settings later.
+It is if the tool sends you to Instagram's own sign-in screen. Walk away from anything that asks you to type your Instagram password into its website. You can remove a tool's access later in your Instagram settings.
 
-## Get started with Claritia
+### Can AI write my Instagram captions?
 
-Write your own version of Kai's table with one row for each post in a normal week. Cross out anything you prefer to do live. The rows that remain are what your tool has to handle, and one or two of the eight here will match them.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days if one of your rows says "fill the class" or "grow the email list," and see which posts bring people in.
-
-If captions are what slows you down, our list of [AI Instagram post generators](/blog/ai-instagram-post-generator) includes a five-line brief you can copy.
+It can write a first version, and most tools here have some AI for it. The trick is what you tell it. Our list of [AI Instagram post generators](/blog/ai-instagram-post-generator) has a five-line brief you can copy.
