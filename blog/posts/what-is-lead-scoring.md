@@ -6,70 +6,85 @@ kind: logic
 date: 2026-11-19
 ---
 
-If your team has more leads than time, you need a fair way to decide who gets a call first. Lead scoring gives you one.
+If you have more leads than time, you need a fair way to decide who gets your first call. Lead scoring gives you one.
 
-Each lead gets points for who they are and what they do. The total tells your team who to call now, who to keep in touch with, and who to leave alone.
+You give each lead points for who they are and what they do. The total tells you who to call now, who to keep in touch with, and who you can leave alone.
 
-Without it, leads get answered in the order they arrive. Say twenty come in this week. One is a director at a company that fits you well and asked for a demo, and another is a student writing a paper. If the student got there first, the director waits.
+Without it, you'll probably answer people in the order they arrive. Say twenty come in this week. One is a director at a company that fits you well and asked for a demo, and another is a student writing a paper. If the student got there first, your director waits.
 
-A short list of rules on one page is enough to start.
+You don't need much to begin. A short list of rules on one page is enough.
 
 **By the end of this guide, you'll know:**
 
-- How lead scoring works, and what the different kinds of score mean
-- How to build a simple point model, with one you can copy
-- What should happen when a lead turns hot, warm or cold
+- How lead scoring works, and what the different kinds of score tell you
+- How you can build a simple point model, with one you can copy
+- What should happen when one of your leads turns hot, warm or cold
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form that asks the questions your score needs and saves every answer, free for 30 days.
 
 ## Key takeaways
 
-- Lead scoring gives each lead points for fit (who they are) and interest (what they do), then uses the total to pick the next step.
+- With lead scoring, you give each lead points for fit (who they are) and interest (what they do), then use the total to pick your next step.
 - A good model also takes points away: for bad fits like students or competitors, and for interest that has gone cold, called score decay.
-- Predictive or AI scoring learns from your past won and lost leads, but it needs enough history to work.
-- A score only helps when it triggers something: a rep, a meeting, a nurture email or a decision to do nothing.
-- Tools to look at: [Claritia](/) for collecting the answers scoring needs, [HubSpot](https://www.hubspot.com/) and [Salesforce Sales Cloud](https://www.salesforce.com/sales/).
+- Predictive or AI scoring learns from the leads you've won and lost, but it needs enough of your history to work.
+- Your score only helps when it triggers something: a rep, a meeting, a nurture email or a decision to do nothing.
+- Tools you could look at: [Claritia](/) for collecting the answers your score needs, [HubSpot](https://www.hubspot.com/) and [Salesforce Sales Cloud](https://www.salesforce.com/sales/).
 
 ## What is lead scoring?
 
-Lead scoring is a way to rank leads by giving each one points for how well they fit your ideal customer and how interested they seem.
+Lead scoring is a way to rank your leads by giving each one points for how well they fit your ideal customer and how interested they seem.
 
-It's a bit like how a good rep already thinks. When a new lead comes in, they glance at it and ask themselves:
+You probably do a version of it in your head already. A new lead comes in, you glance at it, and you ask yourself:
 
-- Is this the kind of company we can help?
+- Is this the kind of company you can help?
 - Is this person able to say yes?
-- Do they want something now, or are they only reading?
+- Do they want something from you now, or are they only reading?
 
-Scoring turns those quick judgments into a number, so software can sort hundreds of leads the way a careful rep would sort ten.
+Scoring turns those quick judgments into a number, so software can sort hundreds of leads for you with the care you'd give to ten.
 
-It's one part of lead qualification, which is the wider job of deciding whether a lead is worth sales time.
+:::figure score
+title: Your gut feeling, with a number on it
+Every lead starts at zero. Each thing you learn about them nudges the dial up or down.
+:::
 
-To see it in action, imagine a small software company that makes shift scheduling for warehouses. We've made it up, along with its leads. It has two reps, and more people fill in its form each week than those two can call.
+Scoring is one part of lead qualification, which is the wider job of deciding whether a lead is worth your sales time.
+
+To see it in action, let's give you a company. You make shift scheduling software for warehouses, you have two reps, and more people fill in your form each week than those two can call. (We've made it up, along with its leads.)
 
 ## How does lead scoring work?
 
-Most scoring follows the same six steps, whether you do it in a spreadsheet or in a CRM:
+You'll follow the same six steps whether you score in a spreadsheet or in a CRM, the tool where you keep your customer records:
 
-1. **Describe your best customers.** Look at the deals you won. What size were those companies, who bought, and what did they do first?
-2. **Turn those traits into rules.** Each rule is one fact you can check, such as "company has 20 to 200 employees" or "visited the pricing page".
-3. **Give each rule points.** Strong signals get more points. Signs of a bad fit take points away.
-4. **Add up the score.** Each time a lead's details change or they do something, the score updates.
-5. **Set thresholds.** Decide what score makes a lead hot, warm or cold, and what happens at each level.
-6. **Check it against results.** After a month or two, see which scores became meetings and deals, and adjust the points.
+1. **You describe your best customers.** The deals you've won will tell you a lot. What size were those companies, who bought, and what did they do first?
+2. **You turn those traits into rules.** Each rule is one fact you can check, such as "company has 20 to 200 employees" or "visited the pricing page".
+3. **You give each rule points.** Strong signals get more. Signs of a bad fit take points away.
+4. **The points add up.** Each time a lead's details change or they do something, the score updates.
+5. **You set thresholds.** These are the scores that make a lead hot, warm or cold for you, with something that happens at each level.
+6. **You check it against results.** After a month or two, you'll see which scores became meetings and deals, and you can adjust the points.
 
-Step 1 decides how good the rest will be. If operations managers brought in most of the warehouse software company's deals, that job title deserves points. If the team guesses "CEO" because it sounds important, the best leads end up lower on the list.
+It's tempting to rush step 1, because it feels like homework. But it decides how good the rest will be.
 
-***Pro tip:** Look at a few deals you lost as well. They often show you the negative rules, such as a company size that always turns out to be too small.*
+Say operations managers brought in most of your warehouse deals. Then that job title deserves points. If you guess "CEO" because it sounds important, your best leads end up lower on the list.
+
+:::compare
+left: Points from a guess
+right: Points from your won deals
+"CEO", because it sounds important | Operations manager, because they're the ones who bought
+"Big companies", because they have money | 20 to 200 people, because that's who stayed
+Twenty rules on day one | Five to ten you can explain to a rep
+:::
+
+***Pro tip:** It's worth looking at a few deals you lost as well. They often show you the negative rules, such as a company size that always turns out to be too small for you.*
 
 ## Types of lead scoring
 
-There are six kinds of scoring you'll hear about, and most teams mix several of them.
+You'll hear about six kinds of scoring, and you'll most likely end up mixing a few of them in one model.
 
 ### 1. Fit score
 
-A fit score looks at who the lead is. A high one means "this is the kind of company we sell to."
+A fit score looks at who your lead is. When it's high, you're looking at the kind of company you sell to.
 
-It's built from facts that rarely change:
+You build it from facts that rarely change:
 
 - Company size
 - Industry
@@ -77,35 +92,39 @@ It's built from facts that rarely change:
 - Job title
 - Budget
 
-You can get these from your form answers, your CRM or an enrichment service, which looks up company details for you.
+You can get these from your form answers, from your CRM or from an enrichment service, which looks up company details for you.
 
 ### 2. Interest score
 
-An interest score looks at what the lead does. You'll also see it called an engagement or behavior score, and a high one means "they're paying attention right now."
+An interest score looks at what your lead does. You'll also see it called an engagement or behavior score. When it's high, they're paying attention to you right now.
 
-Actions that usually add points:
+You'd usually add points when someone:
 
-- Asking for a demo
-- Visiting the pricing page
-- Opening emails
-- Coming to a webinar
+- Asks you for a demo
+- Visits your pricing page
+- Opens your emails
+- Comes to your webinar
 
-Someone who asks for a demo has told you what they want, while someone who opened an email may only have liked the subject line. That's why a demo request should earn far more points.
+These aren't equal. If someone asks for a demo, they've told you what they want. If they opened an email, they may only have liked your subject line. That's why a demo request should earn far more points.
 
 ### 3. Combined score
 
-A combined score uses fit and interest together, and most teams use both. You can add the two into one number or keep them as a pair.
+A combined score uses fit and interest together, and that's what most teams do. You can add the two into one number or keep them as a pair.
 
-Keeping them apart tells you more, because the same total can hide two very different people:
+You'll learn more if you keep them apart, because the same total can hide two very different people:
 
-- **Perfect fit, no interest yet:** They need nurture, which means useful emails until they're ready.
+- **Perfect fit, no interest yet:** They need nurture from you, which means useful emails until they're ready.
 - **Poor fit, lots of interest:** They might be a student.
+
+:::figure nurture
+Two people can land on the same total and still need different things from you. One gets a few useful emails, and the other doesn't need chasing.
+:::
 
 ### 4. Negative scoring
 
-Negative scoring takes points away. It stops a curious student who reads every blog post from outscoring a real buyer.
+Negative scoring takes points away. It stops a curious student who reads all your blog posts from outscoring someone who's ready to buy from you.
 
-Common reasons to subtract:
+You might subtract points for:
 
 - A personal email address on a B2B form
 - A job title like student or job seeker
@@ -113,30 +132,30 @@ Common reasons to subtract:
 - A country you don't sell to
 - An unsubscribe
 
-Match the penalty to the sign. Some real buyers type in a personal address out of habit, so that one deserves only a small one.
+It helps if the penalty matches the sign. You've probably typed a personal address into a work form yourself, and so do some real buyers, so that one deserves only a small penalty.
 
 ### 5. Score decay
 
-Score decay lowers interest points as time passes, because a pricing page visit last week means more than one a year ago.
+Score decay lowers interest points as time passes. Someone who checked your prices last week is a warmer call than someone who did it a year ago.
 
-A simple version cuts interest points by half after 30 days. A visit worth 10 points today would count for 5 next month, unless the lead comes back.
+A simple version cuts interest points by half after 30 days. A visit worth 10 points today would count for 5 next month, unless your lead comes back.
 
-Fit points usually don't decay, since a company's size rarely changes month to month.
+You can usually leave fit points alone, since a company's size rarely changes month to month.
 
 ### 6. Predictive lead scoring
 
-Predictive scoring, sometimes called AI lead scoring, skips the hand-written rules. A model compares leads that became customers with leads that didn't, finds what the winners had in common, and scores new leads by how much they look like them.
+With predictive scoring, sometimes called AI lead scoring, you skip the hand-written rules. A model compares leads that became your customers with leads that didn't, finds what the winners had in common, and scores your new leads by how much they look like them.
 
-The catch is that it needs history to learn from. In HubSpot, for example, an AI score needs at least 50 contacts to train on:
+The catch is that it needs history to learn from. In HubSpot, for example, an AI score needs at least 50 of your contacts to train on:
 
 - 25 that converted
 - 25 that didn't
 
-A new team with few deals is better off with simple rules.
+If you're new and only have a few deals so far, you're better off with simple rules.
 
 ## Example of a lead scoring model
 
-Here's a starting model for a small B2B team, like our warehouse software company. Change the rules to match your own customers.
+Here's a starting model for a small B2B team, like your warehouse software company. You're welcome to copy it and change the rules to match the customers you really have.
 
 | Rule | Type | Points |
 |---|---|---|
@@ -153,136 +172,220 @@ Here's a starting model for a small B2B team, like our warehouse software compan
 | Student or job seeker | Negative | -30 |
 | Works at a competitor | Negative | -50 |
 
-Then set three thresholds:
+If you look only at the interest rules, a demo request is much louder than everything else:
 
-- **60 or more, hot:** Send the lead to a rep and offer a meeting right away.
-- **30 to 59, warm:** Send nurture emails and score again as they act.
-- **Under 30, cold:** Keep them on the newsletter and spend no rep time.
+:::chart
+title: What each sign of interest is worth in this model
+unit: &nbsp;points
+pick: Asked for a demo or a quote
+Asked for a demo or a quote: 30
+Visited the pricing page: 10
+Came to a webinar: 10
+Opened 3 or more emails in 30 days: 5
+note: The points come from the sample model above. Yours will differ.
+:::
 
-Two leads show how it plays out.
+Then you'll need three thresholds:
 
-Jane is an operations director at an 80-person firm in a country the company sells to, and she asks for a demo. She scores 20 + 15 + 10 + 30 = 75, so she's hot and goes straight to a rep.
+- **60 or more, hot:** Your lead goes to a rep and gets offered a meeting right away.
+- **30 to 59, warm:** They get nurture emails from you, and their score moves as they act.
+- **Under 30, cold:** They stay on your newsletter and take up no rep time.
 
-Tom signs up with a personal email, visits the pricing page and opens a few emails. He scores -10 + 10 + 5 = 5, so he stays on the newsletter until he does more.
+Two of your made-up leads show how it plays out.
 
-Tom isn't thrown away, though. If he asks for a demo next week, those 30 points lift him to 35 and into the warm group.
+Jane is an operations director at an 80-person firm in a country you sell to, and she asks you for a demo. She scores 20 + 15 + 10 + 30 = 75, so she's hot and goes straight to a rep.
+
+:::score
+title: Jane, operations director
+80 people at the company | +20
+Director in the job title | +15
+In a country you sell to | +10
+Asked for a demo | +30
+verdict: Hot. Call today
+note: Jane's sample score, using the model above.
+:::
+
+Tom signs up with a personal email, visits your pricing page and opens a few emails. He scores -10 + 10 + 5 = 5, so he stays on your newsletter until he does more.
+
+You haven't thrown Tom away, though. If he asks you for a demo next week, those 30 points lift him to 35 and into your warm group.
 
 ## How to use a lead score for routing and follow-up
 
-Tie each threshold to one clear action. A score sitting in a CRM field does nothing until someone, or some workflow, acts on it.
+You'll want to tie each threshold to one clear action. A score sitting in a CRM field does nothing for you until someone, or some workflow, acts on it.
 
 Here's what that usually looks like:
 
-- **Hot leads go to a rep fast.** The lead gets an owner, the rep gets an alert, and in the best setups the lead books a meeting on the spot.
-- **The score picks the team.** High fit scores can go to senior reps, while smaller leads go to a shared round robin, where reps take turns.
-- **Warm leads get nurture.** They receive useful emails until their interest score crosses the line.
-- **Crossing a threshold is an event.** When a score passes 60, a workflow can assign an owner, so a lead that warms up slowly isn't missed.
+- **Your hot leads go to a rep fast.** The lead gets an owner, your rep gets an alert, and in the best setups the lead books a meeting on the spot.
+- **The score picks the team.** Your senior reps can take the high fit scores, while smaller leads go to a shared round robin, where reps take turns.
+- **Your warm leads get nurture.** You send them useful emails until their interest score crosses the line.
+- **Crossing a threshold is an event.** When a score passes 60, a workflow in your CRM can assign an owner, so you don't miss a lead that warms up slowly.
 
-Speed matters most at the top. If Jane waits a day for a reply, she may already be talking to someone else.
+Speed matters most at the top. If Jane waits a day for your reply, she may already be talking to someone else.
 
-For the two reps at the warehouse software company, the morning gets simpler. They open one list and call everyone at 60 or above.
+:::steps
+title: Jane's morning, from form to phone call
+form | Jane asks for a demo | With her role and company size
+plus | Her points add up to 75 | You set hot at 60
+bell | Your rep gets an alert | The reasons are right there with the score
+chat | You talk the same day | While she's still thinking about it
+:::
+
+It makes your mornings calmer too. Your two reps open one list and call everyone at 60 or above.
+
+And Tom? If he'd reached your warm group, he'd get something gentler from you, a bit like this:
+
+:::email
+from: Your warehouse scheduling company
+subject: Next week's shifts, planned before Friday lunch
+Hi Tom, you were reading about shift planning, so here's something you might like.
+It's a one-page checklist for planning a week of warehouse shifts. You can use it with any tool, even a whiteboard.
+button: Get the checklist
+note: A sample nurture email. You help first, and every email Tom opens counts toward the score.
+:::
+
+It doesn't push for a call, because someone who's only half interested in you usually needs a reason to come back first.
 
 ## Lead scoring best practices
 
-A model only works when your reps believe it, and these five habits help with that.
+Your model only works when your reps believe it. (If you've ever watched a team ignore a dashboard, you know the feeling.) These five habits help.
 
 ### 1. Start with five to ten rules
 
-A short model takes two minutes to explain to a rep, and a rep who understands it is more likely to use it.
+You can explain a short model to a rep in two minutes, and a rep who understands it is more likely to use it.
 
-It's also easier to fix. If a bad lead reaches the top of a ten-rule model, you can see why in a moment.
+It's easier to fix as well. If a bad lead reaches the top of your ten-rule model, you can see why in a moment.
 
 ### 2. Ask on the form for what the score needs
 
-Your rules can only use facts you have. If company size matters, put it on the form.
+Your rules can only use facts you have. So if company size matters to you, it belongs on your form.
 
-Give people set choices for anything you'll score:
+For anything you'll score, you'll be glad you gave people set choices:
 
 - **Easy to score:** "1 to 19", "20 to 200" or "More than 200"
 - **Hard to score:** An empty box where people type "about fifty", "50ish" or "small"
 
+:::form
+title: See your shifts in one place
+text: Four quick questions, then you'll hear from us today.
+Work email | jane@example.com
+Your role | *Operations* / Site manager / HR / Student
+People at your company | 1 to 19 / *20 to 200* / More than 200
+What brings you here? | *I'd like a demo* / Just looking
+button: Ask for a demo
+note: A sample demo form. Every tap here matches a rule in your model.
+:::
+
+It's kinder to your visitor too, because tapping is quicker than typing.
+
 ### 3. Keep fit and interest as two numbers
 
-Two numbers tell a rep how to open the call. High fit with low interest needs a gentle introduction, while high interest with an unclear fit needs a couple of questions first.
+Two numbers tell you how to open the call. High fit with low interest needs a gentle introduction from you, while high interest with an unclear fit needs a couple of questions first.
 
 ### 4. Agree on the thresholds with sales
 
-When both teams sign off on what "hot" means, reps trust the leads they get. Try going through ten recent leads together, and ask which ones the reps would have wanted to call.
+Your reps will trust the leads they get when they've helped decide what "hot" means. Try going through ten recent leads together, and ask which ones they'd have wanted to call.
+
+:::photo interview-notes
+note: users | Would you have called this one? | Lead 4 of 10
+Half an hour with ten real leads can settle an argument your spreadsheet can't.
+:::
 
 ### 5. Review the points every quarter
 
-Your customers change, and so does what they do before they buy. Every three months, compare scores with:
+Your customers change, and so does what they do before they buy from you. Every three months, you can compare your scores with:
 
-- Meetings held
-- Deals won
+- Meetings you held
+- Deals you won
 - Good customers who scored low
 
-The last group is the most useful, because it shows you which rule is missing.
+You'll get the most from that last group, because it shows you which rule is missing.
 
-***Pro tip:** Write down why each rule exists next to its points. In a year, nobody will remember why a webinar was worth 10, and the note tells you whether it still should be.*
+***Pro tip:** It helps to write down why each rule exists, right next to its points. In a year, you won't remember why a webinar was worth 10, and your note tells you whether it still should be.*
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to ask company size, role and timing in a form people like filling in.
 
 ## Common lead scoring mistakes
 
-A score can look right and still send reps to the wrong people. These four slips are easy to make.
+Your score can look right and still send your reps to the wrong people. These four slips are easy to make.
 
 ### 1. Scoring everything a lead does
 
-Points for every page view make the score noisy. Ten blog posts don't make a lead ten times more likely to buy, so save points for actions that show real intent, such as asking for a quote.
+Points for every page view make your score noisy. Ten blog posts don't make someone ten times more likely to buy from you, so it's better to save points for actions that show real intent, such as asking you for a quote.
 
 ### 2. Leaving out negative rules
 
-Without them, students and competitors climb the list and take up your reps' time. They can read a lot, and an interest score rewards that.
+Without them, students and competitors climb your list and take up your reps' time. They can read a lot, and an interest score rewards that.
+
+Here's that student from the start of this guide:
+
+:::score
+title: The student with a paper to write
+Visited the pricing page | +10
+Came to a webinar | +10
+Opened 3 or more emails | +5
+Student | -30
+verdict: Stays off your call list
+note: A sample score. Without the last rule, this would be 25 and climbing.
+:::
+
+One negative rule did all the work there.
 
 ### 3. Letting old interest count forever
 
-Leads who were active a year ago stay "hot" if nothing brings their score down. A rep calls, and the person has long since bought something else.
+If nothing brings the score down, someone who was active a year ago stays "hot" on your list. Your rep calls, and the person has long since bought something else.
 
 ### 4. Having a score with no action attached
 
-If nothing happens when a lead turns hot, the scoring work was wasted. Decide on the action first, then pick the number that should trigger it.
+If nothing happens when your lead turns hot, your scoring work was wasted. You'll have an easier time if you decide on the action first, then pick the number that should trigger it.
 
 ## Tools for lead scoring
 
-Lead scoring is built into many CRMs, often on their higher plans. For prices and more tools, see our list of the [best lead scoring software](/blog/best-lead-scoring-software).
+You may already own a tool that does this, because lead scoring is built into many CRMs, often on their higher plans. You'll find prices and more tools in our list of the [best lead scoring software](/blog/best-lead-scoring-software).
 
 ### 1. Claritia
 
-[Claritia](/) suits teams that need better answers going into their score. It has no built-in lead scoring, so it doesn't replace the tools below. Its job here is to collect what a score needs and pass it to the CRM where the scoring happens.
+This one's ours, so we'll be upfront: [Claritia](/) has no built-in lead scoring, and it doesn't replace the tools below. It suits you if you need better answers going into your score, because it collects them and passes them to the CRM where your scoring happens.
 
-What it adds before the score:
+Here's what it can add before the score:
 
-- **Questions with set choices:** Ask about company size, role and budget in a form.
-- **Hidden fields:** Catch UTM tags, the page and the referrer, so you know where each lead came from.
-- **Calculations, on every plan:** Add up points as a lead answers, and save the total as one more field.
-- **CRM connections, from Growth:** HubSpot (two-way) and other CRMs. Salesforce (two-way) is on Scale.
+- **Questions with set choices:** You can ask about company size, role and budget in a form.
+- **Hidden fields:** These catch UTM tags (the small labels in a link that name a campaign), the page and the referrer, so you know where each lead came from.
+- **Calculations, on every plan:** Your form can add up points as someone answers, and you can save the total as one more field.
+- **CRM connections, from Growth:** You can send leads to HubSpot (two-way) and other CRMs. Salesforce (two-way) is on Scale.
 
-Where it falls short: calculations only see what someone enters in the form. For points that change with emails and page visits, you'll need a CRM that scores.
+:::window tools
+Once you've connected your CRM on a paid plan, each answer turns up where your score is worked out. This is Claritia with sample data.
+:::
+
+Where it falls short: the calculations only see what someone enters in your form. If you want points that change with emails and page visits, you'll need a CRM that scores.
 
 ### 2. HubSpot
 
-[HubSpot](https://www.hubspot.com/) fits teams that want the score, the contacts and the emails in the same place. It's built around a shared CRM that marketing, sales and customer service all use, with separate products, called hubs, for:
+If you'd like the score, the contacts and the emails in one place, [HubSpot](https://www.hubspot.com/) is a natural fit for you. It's built around a shared CRM that your marketing, sales and customer service people all use, with separate products, called hubs, for:
 
 - Marketing, sales and service
 - Content and data management
 - Quotes and billing
 
-Between them, the hubs handle forms and chat, email campaigns, deals, a help desk, web pages and AI agents.
+[![HubSpot home page](/assets/blog/tools/hubspot.webp)](https://www.hubspot.com/)
 
-Its lead scoring tool builds fit, engagement and combined scores, with group limits, negative points and score decay. It needs Marketing Hub or Sales Hub Professional or Enterprise, and AI-built contact scores need Marketing Hub Enterprise.
+Between them, the hubs give you forms and chat, email campaigns, deals, a help desk, web pages and AI agents.
 
-Our guide to [HubSpot lead scoring](/blog/hubspot-lead-scoring) walks through the setup.
+With its lead scoring tool, you can build fit, engagement and combined scores, with group limits, negative points and score decay. You'll need Marketing Hub or Sales Hub Professional or Enterprise for it, and AI-built contact scores need Marketing Hub Enterprise.
+
+Our guide to [HubSpot lead scoring](/blog/hubspot-lead-scoring) walks you through the setup.
 
 ### 3. Salesforce Sales Cloud
 
-[Salesforce Sales Cloud](https://www.salesforce.com/sales/) fits sales teams that already track every account and deal in Salesforce, and have enough past leads for a prediction to mean something.
+[Salesforce Sales Cloud](https://www.salesforce.com/sales/) suits you if your sales team already tracks every account and deal there, and you have enough past leads for a prediction to mean something.
 
-The CRM itself covers a lot of ground:
+You get a lot from the CRM itself:
 
-- **Records:** Calls, emails and meetings are saved on each account.
-- **Planning:** Managers get pipelines and forecasts.
-- **AI agents:** They research prospects, prepare deals and watch accounts.
+- **Records:** Your calls, emails and meetings are saved on each account.
+- **Planning:** Your managers get pipelines and forecasts.
+- **AI agents:** They research prospects, prepare deals and watch accounts for you.
 
-Its lead scoring is predictive. It works from your own data to rank the leads most likely to convert, and it shows the factors behind each score.
+Its lead scoring is predictive. It works from your own data to rank the leads most likely to convert, and it shows you the factors behind each score.
 
 Salesforce's pricing page lists it on the Advanced and Max editions, and as a paid extra on Core. Prices checked November 2026.
 
@@ -290,37 +393,37 @@ Salesforce's pricing page lists it on the Advanced and Max editions, and as a pa
 
 ### What is a lead scoring model?
 
-It's the set of rules and points you use to score leads, plus the thresholds that say what each total means. A simple one has five to ten fit and interest rules, a few negative rules and three levels: hot, warm and cold.
+It's the set of rules and points you use to score your leads, plus the thresholds that say what each total means. A simple one gives you five to ten fit and interest rules, a few negative rules and three levels: hot, warm and cold.
 
 ### What is a good lead score?
 
-There's no universal number. A good score is one that, in your own data, turns into meetings and deals more often than lower scores do. Check after a month which scores became customers.
+There's no universal number. For you, a good score is one that turns into meetings and deals more often than your lower scores do. After a month, you can check which scores became customers.
 
 ### What is the difference between fit and interest scores?
 
-A fit score is about the person and their company, such as job title or size. An interest score is about their actions, such as asking for a demo. A lead can be high on one and low on the other, which is why most teams use both.
+A fit score is about the person and their company, such as job title or size. An interest score is about what they do, such as asking you for a demo. Your lead can be high on one and low on the other, which is why most teams use both.
 
 ### How is lead scoring different from lead qualification?
 
-Lead qualification decides whether a lead is worth sales time. Lead scoring is one way to decide, by adding up points. Another is a framework like BANT, which checks budget, authority, need and timing, and many teams use both.
+Lead qualification is where you decide whether a lead is worth your sales time. Lead scoring is one way to decide, by adding up points. Another is a framework like BANT, which checks budget, authority, need and timing, and you can use both together.
 
 ### Do small teams need lead scoring?
 
-Often they don't. If a rep can read every lead each day, a few clear questions on your form may be enough. Scoring earns its place when leads pile up faster than your team can read them.
+Often you don't. If you can read every lead each day, a few clear questions on your form may be enough. Scoring earns its place when your leads pile up faster than you can read them.
 
 ## Get started with Claritia
 
-The bottom line: a short list of rules, checked against real deals, beats a clever model that nobody on your team can explain.
+If you remember one thing, we hope it's this: a short list of rules, checked against your real deals, beats a clever model that nobody on your team can explain.
 
-A first version could look like this:
+Your first version could look like this:
 
 - Five fit rules
 - Five interest rules
 - A few negative rules
 - Three thresholds, each with one action
 
-Then check the results after a month. Your rules can only use the answers you collect, so the form is a sensible place to start.
+After a month, you can check the results. And since your rules can only use the answers you collect, your form is a sensible place to begin.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form that asks your qualifying questions and adds up points as people answer.
 
-Already using HubSpot? Our [HubSpot lead scoring guide](/blog/hubspot-lead-scoring) shows you where each setting lives.
+Already using HubSpot? Our [HubSpot lead scoring guide](/blog/hubspot-lead-scoring) shows you where each setting lives. Either way, we hope your next first call is a good one.

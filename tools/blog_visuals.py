@@ -161,11 +161,13 @@ def score(name, block, inline):
 
 PEOPLE = ("woman-laptop-smile", "two-women-red-laptop", "man-big-laugh", "man-smiling-office", "woman-scarf-phone", "team-lunch", "two-men-cafe", "woman-laughing-laptop",
           "man-plants-desk", "consult", "shop", "man-denim-shirt", "woman-glasses-laptop", "teams")
-FORM_ASKS = ("A quote form for kitchen remodels", "A demo request form with 4 questions", "A sign-up form for our spring class")
-ALL_ASKS = ("Write a welcome email for new subscribers", "Plan a week of LinkedIn posts for us", "A form for our spring tasting night")
+FORM_ASKS = ("A quote form for kitchen remodels", "A demo request form with 4 questions", "A sign-up form for our spring class", "An intake form for new clients",
+             "A feedback form for our cafe", "An order form for custom cakes", "A short contact form in our brand", "A waitlist form for our launch")
+ALL_ASKS = ("Write a welcome email for new subscribers", "Plan a week of LinkedIn posts for us", "A form for our spring tasting night", "Write an email that wins back quiet customers",
+            "Turn our launch into five social posts", "Plan a campaign for our summer sale")
 
 
-def banner(style: str, title: str, text: str, label: str, href: str, inline, what: str = "", asks=FORM_ASKS) -> str:
+def banner(style: str, title: str, text: str, label: str, href: str, inline, what: str = "", asks=FORM_ASKS[:3]) -> str:
     """what: the drawing, photo or picture on it."""
     out = "" if re.match(r"(/|https://(app\.)?tryclaritia\.com)", href) else ' target="_blank" rel="noopener"'
     arrow = icon("arrow", "i s14 arr")
@@ -187,14 +189,17 @@ def written_banner(name, block, inline):
     if name == "photo":
         kit.source(meta["show"])
     return banner(name, meta["title"], meta.get("text", ""), meta.get("button", "Try Claritia free"), meta.get("link", SIGNUP), inline, meta.get("show", "envelope"),
-                  tuple(cells(meta["asks"])) if meta.get("asks") else FORM_ASKS)
+                  tuple(cells(meta["asks"])) if meta.get("asks") else FORM_ASKS[:3])
+
+
+turn = lambda asks, seed: tuple((asks * 2)[seed % len(asks):][:3])  # three ideas, starting at a different one in each post
 
 
 def auto_banner(n: int, seed: int, title: str, text: str, label: str, href: str, inline, forms: bool) -> str:
     """The "Try Claritia free" line in a post: the first is a drawing, the second a photo, the third a prompt that types."""
     style = ("drawing", "photo", "prompt")[n % 3]
     draw = (("build", "golive", "collect", "contact") if forms else ("envelope", "plan", "nurture", "attract"))[seed % 4]
-    return banner(style, title, text, label, href, inline, draw if style == "drawing" else PEOPLE[seed % len(PEOPLE)], FORM_ASKS if forms else ALL_ASKS)
+    return banner(style, title, text, label, href, inline, draw if style == "drawing" else PEOPLE[seed % len(PEOPLE)], turn(FORM_ASKS if forms else ALL_ASKS, seed))
 
 
 BLOCKS = {"figure": figure, "window": window, "photo": photo, "steps": steps, "compare": compare, "stats": stats, "form": form, "email": email,

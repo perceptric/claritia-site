@@ -25,7 +25,8 @@ Billed monthly: Basic $39, Plus $79, Business $129, Growth Flow $379 (worked out
 
 **Limits to know:**
 - Removing Typeform branding starts on Plus
-- The pricing page lists Salesforce and multi-language forms under Growth Flow
+- Multi-language forms: Business, Talent, Growth and Enterprise, says the help page (search result, December 26, 2026), though the pricing page lists them under Growth Flow. https://help.typeform.com/hc/en-us/articles/23541138531732-Create-multi-language-forms
+- Salesforce Classic: from Business, says the help page. The pricing page lists Salesforce under Growth Flow
 - SSO, HIPAA, custom domain: Enterprise only
 
 **Salesforce, from Typeform's help pages (our search notes, not the saved page):** "Create with Salesforce" needs Growth Custom; "Salesforce Classic" needs Business and isn't available in the EU data center. https://help.typeform.com/hc/en-us/articles/41820389393812-Create-with-Salesforce-FAQ
