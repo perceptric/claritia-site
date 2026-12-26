@@ -3,7 +3,7 @@ title: Email Marketing for Small Business: How to Start (2027)
 description: Start email marketing for your small business in a week. Build a list, set up your domain, write five emails you can copy, and pick a tool that fits your budget.
 category: Email
 kind: email
-date: 2027-01-04
+date: 2026-12-26
 ---
 
 If you want past customers to come back to you, you need a way to reach them that doesn't depend on them happening to walk by. Email gives you one.
