@@ -9,7 +9,7 @@ date: 2027-01-05
 
 Moving from Mailchimp to Claritia takes two jobs: importing your contacts, and rebuilding the templates, forms and automations around them. The import takes a few minutes. The rebuild takes about an afternoon.
 
-The order matters more than the speed. If you switch Mailchimp off too early, new sign-ups land in a list nobody reads. If both tools run the same automation, new subscribers get two welcome emails. Keep Mailchimp open until every form and automation runs in Claritia.
+The order matters more than the speed. If an old form still points to Mailchimp after you leave, new sign-ups land in a list nobody reads. If both tools run the same automation, new subscribers get two welcome emails. Keep Mailchimp open until every form and automation runs in Claritia.
 
 This guide explains what transfers and what doesn't, walks through the move in seven steps, and covers how to send your first campaigns safely.
 
@@ -18,7 +18,7 @@ This guide explains what transfers and what doesn't, walks through the move in s
 ## Key takeaways
 
 - The import brings over each contact's email, first and last name, tags, sign-up date and permission status.
-- People who unsubscribed in Mailchimp stay unsubscribed, and bounced addresses stay blocked.
+- With the direct connection, unsubscribed contacts stay unsubscribed and bounced addresses stay blocked. With a CSV upload, you add those addresses to **Blocked addresses** yourself.
 - Templates, past campaigns, automations, reports and custom fields do not transfer. Turn important fields into tags before you import.
 - Connect your sending domain first, because the records can take up to a day to update.
 - Send your first campaign to your most active readers, then to everyone else over about two weeks.
@@ -112,7 +112,7 @@ Clean up before you import, so old data doesn't follow you into the new account.
 
 1. Decide which audiences you still use. Each one becomes a separate list in Claritia.
 2. Turn the custom fields you rely on into tags.
-3. Tag everyone who opened or clicked in the last month or two. They receive your first send in step 6.
+3. Tag everyone who opened or clicked in the last two months, then add a second tag to anyone else who was active in the last six. You send to these groups first in step 6.
 4. Export the reports you want to keep. Recent open and click rates give you a baseline to compare against.
 5. Copy the text of your best emails into a document.
 
@@ -126,7 +126,7 @@ Add the domain in Claritia, then copy the records it gives you into your domain 
 
 - **Copy and paste every record.** One missing character can stop a record from working.
 - **Keep Mailchimp's records in place.** Both sets can exist side by side during the move.
-- **Carry on while you wait.** You can start step 3 before the domain is confirmed.
+- **Carry on while you wait.** You can start step 3 before the domain is confirmed, but don't send a campaign until it is.
 
 ## Step 3: Import Mailchimp contacts into Claritia
 
@@ -186,8 +186,6 @@ Claritia drafts the workflow and the emails in your brand. Edit them, then switc
 
 ![A workflow in Claritia with a welcome email, a delay and a follow-up](/assets/blog/ui/ui-email-workflow.webp)
 
-As soon as the new workflow is live, turn off the same automation in Mailchimp. This is what prevents double welcomes.
-
 Next, replace your sign-up forms. Create a new [form in Claritia](/platform/forms) and put it where the Mailchimp form is now. The cinema asks two questions, and the second one adds the right tag from the first day:
 
 :::form
@@ -207,6 +205,8 @@ Old forms are easy to overlook. Check these places before you move on:
 
 Rebuild only the one or two templates you use often. Claritia reads your website for colors, fonts and tone, so new emails already match your brand.
 
+Once the workflow is live and every form points to Claritia, turn off the same automation in Mailchimp. New sign-ups then get one welcome email, from one tool.
+
 ***Pro tip:** Sign up through the new form with a personal address before you remove the old one. This confirms that the form feeds the right list and that the welcome email arrives.*
 
 ## Step 6: Send your first emails after leaving Mailchimp
@@ -217,9 +217,9 @@ Start with the people most likely to open:
 
 :::week
 title: Your first two weeks of sending
-Day 1 | mail | Opened or clicked in the last two months | Your tag
-Day 4 | mail | Active in the last six months | Same email
-Day 11 | mail | Everyone else | Same email
+Day 1 | mail | Opened or clicked in the last two months | First tag
+Day 4 | mail | Others active in the last six months | Second tag
+Day 11 | mail | Everyone who hasn't had it yet | No tag
 :::
 
 Two groups are enough for a list under about 2,000.
@@ -234,7 +234,7 @@ We're choosing next season's classics now. Which film would you like to see on t
 button: See this month's films
 :::
 
-If open rates drop sharply between groups, pause and check the domain records from step 2 before you send to the next one.
+Expect lower open rates from the later groups. If bounces or spam complaints rise, pause and check the domain records from step 2 before you send again.
 
 ## Step 7: Close your Mailchimp account
 
@@ -256,11 +256,11 @@ A new sign-up in the old list means one form still points to Mailchimp. Find it 
 
 ### Will I lose my subscribers if I leave Mailchimp?
 
-No. The import copies your contacts to Claritia, and the originals stay in Mailchimp until you delete them. Unsubscribed contacts stay unsubscribed, and bounced addresses stay blocked.
+No. The import copies your contacts to Claritia, and the originals stay in Mailchimp until you delete them.
 
 ### Do my Mailchimp automations transfer to Claritia?
 
-No. You rebuild each automation in Claritia by describing it in a sentence, then editing the draft. Turn off the Mailchimp version as soon as the new one is live.
+No. You rebuild each automation in Claritia by describing it in a sentence, then editing the draft. Turn off the Mailchimp version once the new one is live and your forms point to Claritia.
 
 ### How long does it take to move from Mailchimp to Claritia?
 
