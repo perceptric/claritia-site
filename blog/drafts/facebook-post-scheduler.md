@@ -1,79 +1,93 @@
 ---
 title: 7 Best Facebook Post Schedulers (2027)
-description: Meta's free Facebook post scheduler is enough for many Pages. See how to use it, when you'll outgrow it, and six other tools for inboxes, ads and teams.
+description: Compare 7 Facebook post schedulers by price, formats, inbox and approvals. Includes the steps for Meta's free tool and three example posts you can copy.
 category: Social
 kind: social
 date: 2027-06-23
 ---
 
-You remembered the Facebook post in line at the supermarket. It was about tonight. It was supposed to go up at noon, and it's now a quarter to six.
+Posting to a Facebook Page by hand is hard to do consistently. The hours when your followers are online are often the hours when your business is busiest. A restaurant wants to post before lunch, which is when nobody in the restaurant has time to do it. So the post goes out late, or it doesn't go out at all, and an offer for that evening reaches people the next day.
 
-You aren't disorganized. You were busy at noon, because noon is when everything happens. A scheduler takes care of that, and here's the awkward part for anyone writing a list of seven of them: the company that runs Facebook gives you one for free, and it's decent.
+A Facebook post scheduler separates writing from publishing. You prepare the posts when you have time, and the tool publishes them at the hour you chose.
 
-So the question that sorts this list is what the free one *doesn't* do for you. Maybe you've added LinkedIn. Maybe somebody else writes the posts now, and you'd like to see them first. Each of those points to a different tool below. If nothing comes to mind, use Meta's and keep your money.
+Meta offers a scheduler for free, and it's enough for many Pages. For that reason, this guide starts with how to use it. A paid tool becomes useful when your needs go beyond it: you add a network such as LinkedIn, someone else starts writing the posts and you want to approve them, or you want to know which posts bring in bookings.
 
-We read every price on the company's own page on December 22, 2026. Claritia is ours. It's first for Pages whose posts are supposed to fill something, and we'll tell you when it's a waste of $49.
+After the steps for Meta's tool, we compare 7 schedulers by price, formats, inbox and approvals. We read every price on the company's own page on December 22, 2026. Claritia is our product. It costs $49 a month, which is more than you should pay if you only want to schedule posts, and we explain when it's worth it.
 
 ## What is a Facebook post scheduler?
 
-A Facebook post scheduler is a tool that publishes a post to your Page at a time you picked earlier. You write it on Monday with a coffee, and it goes out on Thursday while you're doing something else.
+A Facebook post scheduler is a tool that publishes posts to your Facebook Page at a date and time you set in advance. You connect your Page, write a post, add a photo and choose when it should appear. You don't need to be online when it's published.
 
-Most of them include:
+In practice, this lets you prepare a full week in one sitting. You could write three posts on Monday morning for Tuesday, Wednesday and Friday, look at them together on a calendar, and then not think about them again until people start to respond.
 
-- A calendar with everything that's waiting to go out
-- Instagram, and usually a handful of other networks
-- Some kind of results, so you can see which post people liked
-- Comments in one place, on the better ones
+Most schedulers include:
+
+- A calendar of upcoming posts
+- Support for Instagram and usually several other networks
+- Results that show which posts performed well
+- An inbox for comments, on some tools and plans
+
+Scheduling itself works in much the same way in all of them. The inbox, the approvals and the number of people who can sign in are where they differ, and they're also what you pay for.
 
 ## Why do businesses schedule Facebook posts?
 
-- **You and your followers keep different hours.** Tuesday evening is a good slot on Facebook, and it's probably when you're cooking. We compared [three studies on timing](/blog/best-time-to-post-on-facebook) if you want the details.
-- **One sitting beats five interruptions.** Three posts written together take less out of you than three separate moments of "oh no, the post."
-- **You can see the week before it happens.** Two posts about parking in a row look fine in your head and strange on a calendar.
+The most common reason is timing. A post has a better chance of being seen when your followers are online, and that may be outside your working hours. Tuesday evening, for example, is a good time to post on Facebook, but few business owners want to work then. We compared [three studies on timing](/blog/best-time-to-post-on-facebook) in a separate guide. With a scheduler, you can use those hours without being at your desk.
 
-There's a downside. A scheduled post doesn't know what happened in your town this morning. If something sad did, the cheerful one about balloons goes out anyway, so somebody has to remember that it's there.
+The second reason is focus. Writing a post takes a few minutes, but stopping other work to do it takes longer. You have to think of a topic, find a photo and then return to what you were doing. If you write three posts in one session, you only do that preparation once.
+
+The third is that you can see the plan. When posts are written one at a time, it's easy to publish two about parking in the same week and none about your event on Saturday. On a calendar, the repetition and the gap are both visible while you can still change them.
+
+Scheduling also has a risk. The tool publishes what you wrote, whatever has happened since then. If there's bad news in your town that morning, a cheerful promotion can look insensitive. Make sure that at least one person knows what is scheduled and can pause it.
 
 ## How to schedule a Facebook post for free
 
-Meta Business Suite has a calendar called Planner. The steps below come from [Sprout Social's guide](https://sproutsocial.com/insights/best-times-to-post-on-facebook/), and Meta moves its buttons around, so yours may sit somewhere slightly different.
+Meta Business Suite has a calendar called Planner, where you can schedule posts for your Page at no cost. If you've never scheduled a post, start here, even if you plan to use another tool later. It takes a few minutes and shows you whether scheduling helps before you pay for anything.
 
-1. Sign in to Meta Business Suite and pick your Page.
+These steps are based on [Sprout Social's guide](https://sproutsocial.com/insights/best-times-to-post-on-facebook/). Meta changes its layout from time to time, so some buttons may be in a different place.
+
+1. Sign in to Meta Business Suite and choose your Page.
 2. Open **Planner** in the menu on the left.
 3. Choose **Create**, write your post and add a photo.
-4. Choose **Schedule**. Under **Active times** you'll see when your followers were around over the past seven days.
+4. Choose **Schedule**. **Active times** shows when your followers were online over the past 7 days.
 5. Set the time and save.
 
-That's it. Do one for tomorrow before you read about six tools you may not need.
+The active times in step 4 are useful, because they come from your own followers. General studies tell you when people use Facebook on average. This shows you when the people who follow your Page do.
+
+The post now appears in Planner on the day you chose, and you can add the rest of the week in the same way. These steps are for Pages. Groups work differently, as explained here:
 
 :::note Can you schedule posts to a Facebook group?
-Only halfway. Publer explains that Facebook limits what outside tools can do in groups, so it reminds you on your phone and you post by hand. Buffer does the same. It's less of a loss than it sounds. In most local groups, an advert that somebody scheduled last week looks exactly like one, and a real answer to "anywhere fun for a seventh birthday?" does far better.
+Only partly. Publer explains that Facebook limits what outside tools can do in groups, so it sends a reminder to your phone and you publish the post by hand. Buffer works the same way. In local groups, a helpful answer to someone's question usually does better than a scheduled advert.
 :::
 
 ## The 7 best Facebook post schedulers in 2027
+
+If Meta's tool covers what you need, you can stop here. If it doesn't, the right alternative depends on what is missing. The table matches each need to a tool, and the reviews explain what you would gain and what it would cost.
 
 ### Quick match
 
 | Your situation | Start with |
 |---|---|
 | Your posts should bring in bookings or sign-ups | Claritia |
-| You're on Facebook and Instagram, and that's it | Meta Business Suite |
-| You have posts worth repeating every season | Publer |
-| You're adding a network or two, cheaply | Buffer |
-| People message, comment and leave reviews | Pallyy |
-| You run ads, and people ask questions under them | Sendible |
-| Every popular post fills up with spam | Statusbrew |
+| You only use Facebook and Instagram | Meta Business Suite |
+| You have posts to repeat every season | Publer |
+| You're adding one or two networks on a small budget | Buffer |
+| Customers send messages, comments and reviews | Pallyy |
+| You run ads, and people comment on them | Sendible |
+| Popular posts attract a lot of spam | Statusbrew |
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia.webp)](/)
 
-**Best for:** Pages where a post has a job to do, like filling Thursday
+**Best for:** Pages that use posts to fill events, classes or appointments
 
-[Claritia](/) is an agentic marketing platform that writes and schedules your social posts together with the emails and forms that belong to them. It's our own product. You type "skate night on Thursday, $8 with skates" and get a Facebook post, one each for Instagram, LinkedIn and X, an email to your list and a form where people can book. It all waits on [one calendar](/platform/social) until you say yes.
+[Claritia](/) is our agentic marketing platform. It writes and schedules social posts together with the emails and forms that belong to the same campaign.
 
-What you get for that is an answer to the question a Page owner rarely gets answered: did the post do anything? You can see how many sign-ups came from the post and how many from the email. Likes are nice, but nobody has ever paid rent with them.
+This is useful when a post is supposed to lead to something, such as a booking. Take a roller rink that wants to fill its Thursday session. A Facebook post alone tells people about it, but they also need a way to book, and regular customers may be easier to reach by email. In Claritia, the owner types "Skate night on Thursday, $8 with skates." Claritia drafts a post for Facebook, Instagram, LinkedIn and X, an email to the customer list and a booking form. Everything stays on [one calendar](/platform/social) until the owner approves it.
 
-Now the gaps. Facebook Stories, Messenger and ads aren't on our feature list, so you'd keep Meta's app open for those. And if you only want posts to go out on time, please don't pay us $49 for it. Meta does that for nothing.
+Because the pieces are connected, you can see how many sign-ups came from the Facebook post and how many came from the email. A scheduler that only handles posts can show you likes and comments, but it can't tell you whether those people booked. If you know which piece worked, you can spend more time on it next week.
+
+Claritia doesn't replace Meta's app completely. Facebook Stories, Messenger and ads aren't on our feature list, so you'd continue to use Meta for those. If you only need posts to go out on time, use Meta Business Suite, which does that for free.
 
 **Pros:**
 - The post, the email and the booking form come from one line
@@ -95,16 +109,16 @@ Now the gaps. Facebook Stories, Messenger and ads aren't on our feature list, so
 
 [![The page for Meta Business Suite](/assets/blog/tools/meta-business-suite.webp)](https://www.facebook.com/business/tools/meta-business-suite)
 
-**Best for:** almost everyone, to begin with
+**Best for:** most businesses that are starting to schedule posts
 
-[Meta Business Suite](https://www.facebook.com/business/tools/meta-business-suite) is Meta's own free tool for running a Facebook Page and an Instagram account from one screen. You can schedule posts and stories, set up ads, and answer Messenger and Instagram messages in the same place. For a business with a Page, an Instagram account and no budget, that's the whole shopping list.
+[Meta Business Suite](https://www.facebook.com/business/tools/meta-business-suite) is Meta's free tool for running a Facebook Page and an Instagram account together. You can schedule posts and stories, set up ads, and answer Messenger and Instagram messages in the same place. Other tools here charge for some of these, and several don't offer messages or ads at all.
 
-It stops at the edge of Meta. LinkedIn, X and your Google profile don't exist in there. Its page also doesn't mention approvals, so if you have a helper, your approval process is a text message that says "can you look at this?"
+It also handles Reels. [Meta's own course](https://www.facebook.com/business/learn/lessons/introduction-meta-business-suite/) lists them among the content you can schedule in Planner. The page doesn't say how far ahead you can schedule. If you want to plan a full season at once, test this in your account with a post for a later date.
 
-Reels are in there as well: [Meta's own course](https://www.facebook.com/business/learn/lessons/introduction-meta-business-suite/) lists them among the things you can schedule in Planner. What its page doesn't say is how far ahead you can go, so check that in your own account before you plan a whole summer.
+For a business that uses Facebook and Instagram and has one person in charge of them, we don't see a reason to pay for another scheduler. There are two situations where you would outgrow it. The first is a new network, because Business Suite doesn't cover LinkedIn, X or Google profiles. The second is a new colleague. Its page doesn't mention approvals, so you'd have to review their posts by message or in person before they schedule them.
 
 **Pros:**
-- Free, with no paid plan waiting around the corner
+- Free, with no paid plan to upgrade to
 - Posts, Reels, stories, ads and messages together
 - Works on a computer and on your phone
 
@@ -120,16 +134,18 @@ Reels are in there as well: [Meta's own course](https://www.facebook.com/busines
 
 [![Publer's homepage](/assets/blog/tools/publer.webp)](https://publer.com/)
 
-**Best for:** businesses that say the same useful thing four times a year
+**Best for:** businesses that share the same useful information several times a year
 
-[Publer](https://publer.com/) is a social media scheduler that can bring old posts back by itself and vary the wording a little each time. That's a good match for Facebook, where most of your followers missed "what to bring on your first visit" in March and won't mind seeing it in June.
+[Publer](https://publer.com/) is a social media scheduler that can republish older posts automatically and vary the wording each time. This suits a common problem on Facebook. You write a helpful post, such as "What to bring on your first visit," and only some of your followers see it. A few months later, it would be new to most people, but nobody remembers to post it again. Publer does that for you, and the varied wording means that followers who saw the first one don't get an exact copy.
 
-It's also specific about Facebook. Publer names posts, Reels, Stories and carousels, for Pages, profiles and locations. And you can load a month of posts from a spreadsheet, if spreadsheets are your idea of a nice evening.
+It's also specific about what it supports on Facebook, which not every tool is. It names posts, Reels, Stories and carousels, for Pages, profiles and locations. If you prepare your content in a spreadsheet, you can upload a month of posts in one step.
 
-The $5 on its pricing page is for a single account. Facebook plus Instagram already makes two, and a colleague adds to the bill as well. Move the slider to your real numbers before you fall for the small one.
+The advertised price needs a closer look. The $5 covers one account, and a Facebook Page and an Instagram account already count as two. Each additional person raises the price as well. Set the slider on the pricing page to your real numbers before you compare Publer with the other tools.
+
+It doesn't list an inbox. If your posts receive many comments, you'd write them in Publer and answer them on Facebook.
 
 **Pros:**
-- Repeats your evergreen posts without help
+- Repeats your evergreen posts automatically
 - Posts, Reels, Stories and carousels on Facebook
 - 13 networks, and a free plan for 3 accounts
 - Half price for charities
@@ -148,13 +164,17 @@ The $5 on its pricing page is for a single account. Facebook plus Instagram alre
 
 [![Buffer's homepage](/assets/blog/tools/buffer.webp)](https://buffer.com/)
 
-**Best for:** Pages that are about to get a LinkedIn or a TikTok to go with them
+**Best for:** Pages that are adding a network such as LinkedIn or TikTok
 
-[Buffer](https://buffer.com/) is a posting tool that charges by the account, and it's about as easy as this kind of software gets. The free plan takes three accounts with ten posts waiting on each. If you post three times a week, that's three weeks of Facebook sorted for $0.
+[Buffer](https://buffer.com/) is a posting tool that charges by account and is easy to learn. It's a natural next step from Meta's tool when you add one or two networks, because it supports 12 of them and you only pay for the ones you connect.
 
-You can answer Facebook comments on every plan, free included. On a paid one you can also schedule the first comment under your post, which is a tidy place for a booking link.
+You may not need to pay at first. The free plan covers 3 accounts with 10 scheduled posts on each. A Page that publishes three times a week can schedule about 3 weeks ahead within that limit, and there's still room for Instagram and LinkedIn next to it.
 
-Private messages aren't mentioned anywhere on its plan page. For some businesses that's a detail, and for a place that takes birthday bookings through Messenger it's the whole job.
+Every plan lets you reply to Facebook comments, including the free one. Paid plans also let you schedule the first comment under a post. Businesses often use it for a booking link, which keeps the post itself short and still gives readers a place to click.
+
+Buffer's plan page doesn't mention private messages. For some Pages that makes no difference. For a business that takes birthday bookings through Messenger, it's the most important conversation of all, and it would stay outside the tool. In that case, choose one with a full inbox, such as Pallyy.
+
+If someone else will write posts for you to approve, you need the Team plan. It costs twice as much per account, but it includes unlimited people.
 
 **Pros:**
 - A free plan you can run a small Page on
@@ -176,13 +196,15 @@ Private messages aren't mentioned anywhere on its plan page. For some businesses
 
 [![Pallyy's homepage](/assets/blog/tools/pallyy.webp)](https://pallyy.com/)
 
-**Best for:** one person who's also the receptionist
+**Best for:** one person who handles both posting and customer questions
 
-[Pallyy](https://pallyy.com/) is a scheduler and inbox that puts Facebook messages, comments and reviews in one list, next to the ones from Instagram and Google. If you've ever found a two-week-old review that said "lovely place, nobody answers," you know what that list is worth.
+[Pallyy](https://pallyy.com/) is a scheduler and inbox. It collects Facebook messages, comments and reviews in one list, next to those from Instagram and Google.
 
-You can tag other Pages in a post, too. When you host a local band, tagging them gets you in front of their fans, and they'll usually share it, because it's about them.
+This helps most when one person does everything. A customer may ask a question in a comment, another may write on Instagram, and a third may leave a review on Google. If you check each place separately, one of them will eventually be forgotten, and an unanswered review stays visible to everyone who looks up your business. With a single list, you can work through all of them before you close the tool.
 
-Pro is for one person, and you can't add a second. The next plan up is $99. So Pallyy is a bargain right until you hire somebody.
+Pallyy also lets you tag other Pages in a post. If you host an event with a local band, for example, tagging the band's Page can put the post in front of its followers, and the band has a reason to share it.
+
+The Pro plan costs $25 a month for up to 11 accounts, so adding networks doesn't raise the price. Adding a person does. Pro includes one login, and you can't buy a second. A team has to move to Agency, at $99 a month. If you expect to hire someone for this work soon, include that price in your comparison.
 
 **Pros:**
 - Messages, comments and reviews together
@@ -203,13 +225,15 @@ Pro is for one person, and you can't add a second. The next plan up is $99. So P
 
 [![Sendible's homepage](/assets/blog/tools/sendible.webp)](https://www.sendible.com/)
 
-**Best for:** Pages that pay for ads and forget to read what's under them
+**Best for:** Pages that run ads and receive comments on them
 
-[Sendible](https://www.sendible.com/) is a social media tool made for agencies and for brands with several locations. It's on this list for one line on its website: you can reply to comments on your Facebook ads from inside it.
+[Sendible](https://www.sendible.com/) is a social media tool for agencies and brands with several locations. We included it in this list for one Facebook feature that is easy to overlook: you can reply to comments on your ads without leaving the tool.
 
-Those are the easiest comments in the world to miss. The ad doesn't show up among the posts on your Page, so you don't see it, and "do you do parties for 12?" sits there for nine days under something you're paying for.
+Comments on ads are often missed because the ad doesn't appear among the posts on your Page. You could check the Page every day and never see them. Meanwhile, someone asks "Do you do parties for 12?" under an ad you're paying for, and the question waits for days. This person is interested enough to ask, so a slow answer may cost you a booking that the ad has already paid for.
 
-Everybody can have a login at no extra cost, which is generous at $35. The bill grows when you want to check their posts first. Approvals start on Plus, and Plus is $99.
+Every plan includes unlimited people, starting at $35 a month, so the whole team can help with replies. The price changes if you want to check your colleagues' posts before they're published. Approvals are only available from the Plus plan, at $99.
+
+If you don't run ads, you wouldn't use its main advantage on this list, and one of the cheaper tools will do the same work.
 
 **Pros:**
 - Replies to comments on ads
@@ -230,13 +254,15 @@ Everybody can have a login at no extra cost, which is generous at $35. The bill 
 
 [![Statusbrew's homepage](/assets/blog/tools/statusbrew.webp)](https://statusbrew.com/)
 
-**Best for:** Pages big enough to attract people with free tickets to give away
+**Best for:** large Pages that need to moderate comments
 
-[Statusbrew](https://statusbrew.com/) is a publishing and inbox tool for teams with more comments than they can read. It can hide comments on Facebook and Instagram, and from the Standard plan you can write rules that do it for you while you sleep.
+[Statusbrew](https://statusbrew.com/) is a publishing and inbox tool for teams that receive a high volume of comments. It can hide comments on Facebook and Instagram. From the Standard plan, you can also set rules that hide them automatically.
 
-You'll know if you need this. A post does well, and within an hour there are six profiles with no photo offering a prize under it. If that has never happened to you, enjoy it, and skip this one.
+The rules are useful for Pages whose popular posts attract spam. A post does well, and soon several fake profiles offer prizes to your followers underneath it. Someone has to hide each comment by hand, and more can arrive at night or on the weekend. A rule handles them at any hour, so fewer of your followers see them.
 
-Watch the plans, because the first two leave out things you might assume. Lite doesn't list reports. Approvals only start on Premium, at $229.
+Check what each plan leaves out, because the features are spread across three of them. Lite costs $69 a month and doesn't list reports. Automatic rules need Standard, at $129. Approvals only start on Premium, at $229. A team that chooses Statusbrew for its moderation and also wants approvals should budget for the highest of these.
+
+For a Page with a moderate number of comments, this is more than you need. You can hide an occasional spam comment on Facebook yourself.
 
 **Pros:**
 - Hides spam and abuse, by rule if you like
@@ -246,7 +272,7 @@ Watch the plans, because the first two leave out things you might assume. Lite d
 **Cons:**
 - Automatic rules need the $129 plan
 - Approvals need the $229 plan
-- Far too much tool for three posts a week
+- More than you need for three posts a week
 
 **Pricing (billed yearly):**
 - Lite: $69 a month, 1 person and 5 profiles
@@ -255,11 +281,11 @@ Watch the plans, because the first two leave out things you might assume. Lite d
 
 ## Facebook post scheduler comparison
 
-Starting prices don't tell you much here, because the bill changes the day a second person shows up. So let's use one example for all seven. Moonlight Rink is a roller rink we made up. It has a Facebook Page and an Instagram account, and Gia, the owner, posts three times a week.
+The starting price of a scheduler is for one person. For many businesses, that situation doesn't last, so we compared the tools at two stages.
 
-In September she hires a manager to do the posting, and she wants to read everything before it goes out.
+The example is a roller rink with a Facebook Page and an Instagram account that posts three times a week. At first, the owner does all the posting. Later, she hires a manager who writes the posts, and she wants to approve each one before it goes out. The first column shows what she pays now, and the second shows what she would pay then.
 
-| Tool | Gia on her own | With a manager, and Gia approving |
+| Tool | Owner only | With a manager and approvals |
 |---|---|---|
 | [Claritia](/pricing) | $49 | $49 |
 | Meta Business Suite | Free | Free, but no approvals mentioned |
@@ -269,9 +295,11 @@ In September she hires a manager to do the posting, and she wants to read everyt
 | [Sendible](https://www.sendible.com/pricing) | $35 | $99 |
 | [Statusbrew](https://statusbrew.com/pricing) | $69, billed yearly | $229, billed yearly |
 
-On her own, Gia should use Meta's tool and spend the money on a new disco ball. With a manager, it's Buffer Team at $24 if she only needs posts. Claritia costs $25 more than that, and it earns the difference only if she'd also use the emails and the booking form.
+On her own, the owner should use Meta Business Suite. It covers both of her networks and includes messages, so the paid tools would cost money without solving a problem she has.
 
-What each tool can do on Facebook varies just as much:
+The second stage is different, because she needs approvals and Meta's page doesn't mention them. Buffer Team is the best value at $24 a month if she only needs posts. Pallyy and Sendible both rise to $99 for the same change, so they only make sense if she also needs their inbox features. Claritia stays at $49, which is $25 more than Buffer. The difference is worth paying only if she'll also use the emails and the booking form.
+
+Price isn't the only difference. Before you decide, check that a tool supports the kinds of posts you publish and the way your customers contact you:
 
 | Tool | Formats it names | Comments and messages |
 |---|---|---|
@@ -283,48 +311,66 @@ What each tool can do on Facebook varies just as much:
 | [Sendible](https://www.sendible.com/social-media-platforms/facebook-scheduling-tool) | Posts, Reels, Stories | Comments, and replies on ads |
 | Statusbrew | Reels and Stories, without saying which network | Inbox, and hiding comments |
 
+Most of the tools name Reels and Stories, so the last column is where they differ more. If customers write to you privately, look for "messages" in that column. If they mainly comment, Buffer or Claritia is enough.
+
 ## How to choose a Facebook post scheduler
 
-Tonight, schedule three posts in Meta's free tool. An empty box is the reason most people stop at this point, so here are Gia's three. Change the details and they're yours:
+The most reliable way to choose is to use the free tool first and let your own experience show what is missing. Start by scheduling three posts for the coming week in Meta Business Suite.
 
-:::copy Three posts for one week
-**Tuesday, 7 pm, a question anyone can answer:** What was the first song you ever skated to? We're building Friday's playlist, and we play everything.
+If you don't know what to write, use three different types of post: a question that anyone can answer, an invitation and a useful tip. The question starts a conversation, the invitation brings in customers, and the tip gives people a reason to keep following you. Here is how the roller rink could write them. Replace the details with your own:
 
-**Wednesday, noon, an invitation:** Thursday is skate night, 6 to 9 pm. It's $8 with skates. Bring your own socks. Book from the link so we can hold your sizes.
+:::copy Three Facebook posts for one week
+**Tuesday, 7 pm: a question**
+What was the first song you ever skated to? We're building Friday's playlist, and we play everything.
 
-**Friday, 4 pm, something useful:** Our children's skates run small. If your kid wears a 2, ask for a 3 and save yourself a walk back to the counter.
+**Wednesday, noon: an invitation**
+Thursday is skate night, 6 to 9 pm. It's $8 with skates. Bring your own socks. Book from the link so we can hold your sizes.
+
+**Friday, 4 pm: a useful tip**
+Our children's skates run small. If your child wears a 2, ask for a 3.
 :::
 
-Notice that the price and the time are in the words. Put them in the picture and half your followers will squint at them on a phone, and anyone using a screen reader won't get them at all.
+In all three, the important details are in the text. The invitation includes the price, the hours and how to book. If you put those in the picture instead, they're hard to read on a phone, and people who use a screen reader may not get them at all.
 
-Then keep a piece of paper next to the laptop for a month. Each time the free tool annoys you, write down why. "Can't post to LinkedIn" is Buffer. "Didn't see the comment under the ad" is Sendible. "No idea if anyone came because of it" is Claritia. If the paper is still blank at the end of the month, you already have the right scheduler.
+Continue for a month, and write down each problem you run into. At the end, you'll have a list based on your own Page and not on a feature comparison. Look for the problem that comes up most often:
 
-One more habit, whichever you pick: don't schedule further than two to four weeks ahead. Prices change and people leave, and it's an odd feeling to see your Page introduce a colleague who quit in May.
+| Problem | Tool to try |
+|---|---|
+| You can't post to LinkedIn | Buffer |
+| You missed a comment under an ad | Sendible |
+| You don't know if a post brought in customers | Claritia |
+| No problems | Stay with Meta Business Suite |
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to plan your next event with its Facebook post, email and booking form, and approve each one before it goes out.
+If the list is empty, you already have the right scheduler, and you can keep using it for free.
+
+Whichever tool you choose, schedule no more than 2 to 4 weeks ahead. Prices, opening hours and staff change. A post that was correct when you wrote it can be wrong by the time it's published, and the further ahead you plan, the less likely you are to remember that it's there.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to plan your next event with a Facebook post, an email and a booking form, and approve each one before it's published.
 
 ## FAQs about Facebook post schedulers
 
+
+
 ### Is there a free Facebook post scheduler?
 
-Yes, and the best one is Meta Business Suite. Buffer and Publer also have free plans for three accounts each, with ten posts waiting on every account.
+Yes. Meta Business Suite is free, covers Facebook and Instagram, and is the best place to start. Buffer and Publer also have free plans for 3 accounts, with 10 scheduled posts on each. Choose one of those if you also want to post on a network that Meta doesn't own.
 
 ### Can I schedule Facebook and Instagram posts together?
 
-You can with all seven. Meta does it for free. If you'd like the two captions to sound different, and you should, Buffer and Claritia both help you write one for each network.
+Yes, all 7 tools can do this, and Meta Business Suite does it for free. It's better to adjust the caption for each network than to publish the same text twice, because people use them differently. Buffer and Claritia both help you write a version for each one.
 
 ### When should I schedule Facebook posts?
 
-Try Tuesday evening first, around 7 or 8 pm. Three large studies agree on that hour, and they agree on very little else.
+Try Tuesday evening first, at around 7 or 8 pm. Three large studies agree on that time, although they disagree on most others. After a few weeks, compare it with the active times that Meta shows for your own followers, and move your posts if the two are different.
 
 ### Do scheduled Facebook posts reach fewer people?
 
-We looked for a source we'd trust on this and didn't find one, in either direction. You can test it on your own Page: schedule half your posts for a month, publish the others by hand, and compare.
+We looked for a reliable source on this and didn't find one that supports either answer. You can test it on your own Page. Schedule half of your posts for a month, publish the other half by hand and compare the results. Use similar topics and times for both halves, so that the method is the only difference.
 
 ### What's the best Facebook post scheduler for a team?
 
-Buffer Team, for most. It's $12 a month for each account, however many people you have, and it includes approvals. If your team sends emails as well, look at Claritia, where everyone's included too.
+Buffer Team suits most teams. It costs $12 a month for each account, with unlimited people and approvals included, so the price doesn't rise when someone joins. If your team also sends emails, compare it with Claritia, which includes unlimited teammates too.
 
 ### How much does a Facebook scheduling tool cost?
 
-Anything from nothing to $69 a month for one person. If you're paying more than about $12 for one Page and an Instagram account, make sure it's for something you use, like the inbox. For more tools at the low end, see our list of [cheap social media tools](/blog/cheap-social-media-management-tools). If Instagram is where you spend most of your time, [this comparison](/blog/instagram-scheduling-tools) looks at Reels, Stories and grids.
+For one person, the tools on this list cost between $0 and $69 a month. One Page and an Instagram account cost $12 on Buffer's paid plan. If you pay more than that, check that you use the extra features, such as the inbox. For more low-cost options, see our list of [cheap social media tools](/blog/cheap-social-media-management-tools). If you mainly use Instagram, see [our comparison of Instagram tools](/blog/instagram-scheduling-tools), which covers Reels, Stories and grid previews.
