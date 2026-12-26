@@ -239,7 +239,7 @@ def read(path: pathlib.Path) -> dict:
     words = len(re.sub(r"<[^>]+>", " ", body).split())
     return {**meta, "slug": path.stem, "body": body, "heads": heads, "minutes": max(1, round(words / 230)),
             "category": meta.get("category", "Guides"), "kind": meta.get("kind", "responses"),
-            "day": datetime.date.fromisoformat(meta["date"])}
+            "day": datetime.date.fromisoformat(meta["date"]), "changed": datetime.date.fromisoformat(meta["updated"]) if meta.get("updated") else None}
 
 
 # Covers ----------------------------------------------------------------------------------------------------------
@@ -332,7 +332,7 @@ def post_page(p: dict, others: list) -> str:
       <nav class="bl-crumb" aria-label="Breadcrumb"><a href="/blog">Blog</a>{I("chev-r")}<span>{esc(p["category"])}</span></nav>
       <h1>{esc(p["title"])}</h1>
       <p class="bl-lead">{esc(p["description"])}</p>
-      <div class="bl-by">{by}<time datetime="{p["day"].isoformat()}">{esc(when(p["day"]))}</time><span>{p["minutes"]} min read</span></div>
+      <div class="bl-by">{by}<time datetime="{(p["changed"] or p["day"]).isoformat()}">{"Updated " if p["changed"] else ""}{esc(when(p["changed"] or p["day"]))}</time><span>{p["minutes"]} min read</span></div>
       <img class="bl-cover" src="{p["cover"]}" alt="" width="1200" height="630">
       <div class="bl-body-wrap">
         {f'<aside class="bl-toc" aria-label="On this page"><b>On this page</b><nav class="bl-toc__list">{toc}</nav></aside>' if len(p["heads"]) > 1 else ""}
@@ -340,7 +340,7 @@ def post_page(p: dict, others: list) -> str:
       </div>
     </article>""") + (frame(f"""    <section class="bl-more" aria-labelledby="more-h"><h2 id="more-h">More from the blog</h2><div class="bl-grid">{related}</div></section>""") if related else "") + px.cta()
     ld = {"@context": "https://schema.org", "@type": "BlogPosting", "headline": p["title"], "description": p["description"],
-          "datePublished": p["day"].isoformat(), "image": SITE + p["cover"].split("?")[0], "mainEntityOfPage": f"{SITE}/blog/{p['slug']}",
+          "datePublished": p["day"].isoformat(), **({"dateModified": p["changed"].isoformat()} if p["changed"] else {}), "image": SITE + p["cover"].split("?")[0], "mainEntityOfPage": f"{SITE}/blog/{p['slug']}",
           "author": {"@type": "Person", "name": p.get("author", "Claritia")}, "publisher": {"@type": "Organization", "name": "Claritia", "logo": {"@type": "ImageObject", "url": f"{SITE}/assets/brand/claritia-app-icon.png"}}}
     lds = '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>\n"
     return page(f"/blog/{p['slug']}", seo_titles(p), p["description"], main, og_image=SITE + p["cover"].split("?")[0], og_type="article", extra_ld=lds)
@@ -351,7 +351,7 @@ def sitemap(posts: list):
     text = re.sub(r"\s*<!-- blog:start -->.*?<!-- blog:end -->", "", sm.read_text(), flags=re.S)
     today = datetime.date.today().isoformat()
     lines = "\n".join([f"  <url><loc>{SITE}/blog</loc><lastmod>{posts[0]['date'] if posts else today}</lastmod></url>"]
-                      + [f"  <url><loc>{SITE}/blog/{p['slug']}</loc><lastmod>{p['date']}</lastmod></url>" for p in posts])
+                      + [f"  <url><loc>{SITE}/blog/{p['slug']}</loc><lastmod>{p.get('updated') or p['date']}</lastmod></url>" for p in posts])
     i = text.rindex("</urlset>")
     sm.write_text(text[:i].rstrip() + f"\n  <!-- blog:start -->\n{lines}\n  <!-- blog:end -->\n" + text[i:])
 

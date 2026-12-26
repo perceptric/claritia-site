@@ -58,6 +58,7 @@ category:     Campaigns | AI | Email | Email API | Social | Forms | Workflows | 
 kind:         the cover: email, social, campaign, price, versus, switch, form, workflow, integration, logic
 logos:        for price, versus and switch covers: /assets/logos/a.svg, /assets/logos/b.svg
 date:         the plan's date
+updated:      only for a live article that was rewritten or had its prices read again: the day that happened
 ```
 
 Besides text, posts can use: `##` to `####`, lists, tables, `> quotes`, images (never with a caption), the
