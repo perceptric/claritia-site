@@ -7,11 +7,11 @@ logos: /assets/logos/mailerlite.png, /assets/logos/mailchimp.svg
 date: 2027-01-15
 ---
 
-MailerLite is the better choice for most small teams that send a newsletter and a few automated emails. It costs less than Mailchimp, allows longer automations, and gives more people a login. Mailchimp is worth its higher price if you need marketing texts, phone support or an app that only connects to Mailchimp.
+MailerLite and Mailchimp are both email marketing tools. You use them to send newsletters, collect sign-ups and set up emails that go out by themselves. MailerLite is built around a low price, and Mailchimp covers a wider range, with marketing texts as an extra, more connected apps and a plan with phone support.
 
-[MailerLite](https://www.mailerlite.com/) is an email marketing tool with automations, sign-up forms and landing pages, built around a low price. [Mailchimp](https://mailchimp.com/) is an email marketing tool with a wider range: texts as an extra, more connected apps and a plan with phone support.
+For most small teams that send a newsletter and a few automated emails, MailerLite is the better choice. It costs less, allows longer automations and gives more people a login for the money. Mailchimp is worth its higher price if you need texts, phone support or an app that only connects to Mailchimp.
 
-Switching can save hundreds of dollars a year. It can also cost you a feature you use every week. This comparison covers prices at six list sizes, how each company counts contacts, automation limits, logins, free plans, and what you would give up by leaving Mailchimp.
+Many of the people comparing the two already use Mailchimp and have seen the bill go up. Switching could save them hundreds of dollars a year, but it could also cost them a feature they use every week and have stopped noticing. So this comparison covers both sides: prices at six list sizes, how each company counts contacts, automation limits, logins and free plans, and what you would give up by leaving Mailchimp.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to bring your emails, posts and forms together, with a login for everyone who helps.
 
@@ -27,15 +27,13 @@ All prices were read on the [MailerLite](https://www.mailerlite.com/pricing) and
 
 ## MailerLite vs Mailchimp pricing
 
-MailerLite Comfort costs less than Mailchimp Essentials and Mailchimp Standard at every size in the chart below.
-
-The plan names don't match, so start by lining up the right ones:
+MailerLite Comfort is cheaper than Mailchimp's paid plans at every size we checked, but to see by how much, you have to compare the right plans. The names don't help, and the plans don't match exactly. These are the three to look at:
 
 - **MailerLite Comfort:** the plan most small teams need.
 - **Mailchimp Essentials:** the closest match on logins and monthly emails.
 - **Mailchimp Standard:** the plan you need for longer automations and AI writing. Comfort includes both.
 
-These are monthly prices before any sale. Paying MailerLite yearly takes another 10% off.
+If you only send newsletters, compare Comfort with Essentials. If you also want a series of automated emails, compare Comfort with Standard, because Essentials can't do what Comfort does there. The chart shows all three at monthly prices, before any sale. Paying MailerLite yearly takes another 10% off.
 
 :::chart
 title: Monthly price by number of subscribers
@@ -49,18 +47,15 @@ series: MailerLite Comfort | Mailchimp Essentials | Mailchimp Standard
 25,000: 179 | 270 | 310
 :::
 
-At 500 people, the difference is only a few dollars. At 5,000, Comfort is $51 a month cheaper than Standard, which comes to $612 a year.
+With 500 people, the difference is a few dollars, and it wouldn't be worth the trouble of moving. It grows with the list. At 5,000 people, Comfort is $51 a month cheaper than Standard, which comes to $612 a year. For a small business, that could pay for a good part of its other software.
 
-There is one exception. MailerLite Power, the unlimited plan, starts at $25 for 500 people, and Mailchimp Standard is $20 at that size. You would only need Power that early in two cases:
-
-- You send each person more than about ten emails a month.
-- Four or more people need to log in.
+There is one case where MailerLite costs more. Its unlimited plan, called Power, starts at $25 for 500 people, and Mailchimp Standard is $20 at that size. You'd only need Power that early if you send each person more than about ten emails a month, or if four or more people need to log in. Most businesses with 500 subscribers do neither.
 
 ### How MailerLite and Mailchimp count contacts
 
-MailerLite counts the people who can receive your emails. Mailchimp counts most of the people you have stored, [including those who unsubscribed](https://mailchimp.com/help/about-mailchimp-pricing-plans/). The same list can therefore land in two different price groups.
+The prices above assume that both companies would count your list in the same way, and they don't. MailerLite only counts people you can still send email to. Mailchimp counts most of the people you have stored, [including those who unsubscribed](https://mailchimp.com/help/about-mailchimp-pricing-plans/). The same list can therefore land in two different price groups.
 
-Here is an example we'll use for the rest of this comparison. The details are illustrative. A pottery studio has 2,350 people who receive its emails and 240 who have unsubscribed over the years:
+Here is an example we'll use for the rest of this comparison. The details are illustrative. A pottery studio has 2,350 people who receive its emails. Over the years, 240 others have unsubscribed, which is normal for a list of that age. The studio stopped thinking about them long ago, but they still make a difference:
 
 :::board
 title: The pottery studio's list in both tools
@@ -75,13 +70,15 @@ Billed, in the 2,500 group | 2,350
 pop: flag | 240 unsubscribed people | They cause the jump to $100
 :::
 
-In Mailchimp, 240 people who will never read another newsletter move the studio into the larger group.
+In Mailchimp, the total is 2,590. That is just over 2,500, so the studio pays the price for up to 5,000 contacts. The 240 people who asked to be left alone move the whole account into a larger group, and the studio pays $40 a month more than it would without them.
+
+You can prevent this in Mailchimp, because archived contacts don't count. Archiving is something you have to remember to do, though, and new people unsubscribe all the time. In MailerLite, they stop counting as soon as they leave.
 
 ***Pro tip:** If you stay with Mailchimp, archive your unsubscribed contacts before you compare prices. The studio would drop to the $60 group without losing a reader, and MailerLite's advantage would shrink from $67 a month to $27.*
 
 ## Automation
 
-MailerLite gives you far more automation for the price. An automation is a series of emails that goes out by itself, usually after someone signs up. The number of steps decides whether your series fits a plan.
+MailerLite gives you far more automation for the price. An automation is a series of emails that goes out by itself, usually after someone signs up. Each email in it is a step, and the plans limit how many steps you can have. That number decides whether the series you have in mind will fit:
 
 | Plan | Automations you can run | Steps in each one |
 |---|---|---|
@@ -91,7 +88,7 @@ MailerLite gives you far more automation for the price. An automation is a serie
 | Mailchimp Essentials | No number given | 4 |
 | Mailchimp Standard | Up to 200 | More than Essentials; no number given |
 
-Four steps run out quickly. The studio wants every new student to receive five emails:
+A hundred steps is more than most businesses will ever use. Four is a different matter, because an ordinary series can pass it. The studio wants every new student to receive five emails, so that beginners arrive prepared and hear about the next course while they're still enjoying this one:
 
 :::board
 title: New student series, five emails
@@ -104,9 +101,9 @@ Invitation to the next course | After the last lesson | -Doesn't fit
 pop: flow | The series stops too early | Nobody hears about the next course
 :::
 
-On Mailchimp, the studio needs Standard to run the whole series. The waits between emails are likely to count toward the four steps too, so even fewer emails may fit on Essentials. MailerLite Comfort holds all five emails and the waits between them.
+The email that doesn't fit is the one that brings in money. The first four help the student, and the fifth invites them to book again. The waits between emails are likely to count toward the four steps too, so even fewer emails may fit on Essentials. To run the whole series on Mailchimp, the studio needs Standard. MailerLite Comfort holds all five emails and the waits between them.
 
-Each email in a series like this should do one job. The third one answers a question most beginners don't think to ask:
+It may be tempting to combine two emails to save a step, but a series works best when each email does one job at the moment it's needed. The third one is an example. It answers a question that most beginners don't think to ask, two days before they'd find out the hard way:
 
 :::email
 from: The pottery studio
@@ -116,20 +113,22 @@ An old T-shirt, short nails and closed shoes work well. We provide the aprons.
 button: See where to park
 :::
 
-If you only plan to send a welcome email and one follow-up, the step limit won't affect you. Both tools do that job well.
+If this advice were part of the welcome email, Marta might have read it three weeks before her class and forgotten it.
+
+Not every business needs a series like this. If you only plan to send a welcome email and one follow-up, the step limit won't affect you. Both tools do that job well, and you can decide on price or on the other points in this guide.
 
 [![MailerLite's homepage](/assets/blog/tools/mailerlite.webp)](https://www.mailerlite.com/)
 
 ## Number of users
 
-MailerLite is the cheaper way to give a whole team access. Comfort and Essentials both include three logins, and the gap opens after that:
+MailerLite is the cheaper way to give a whole team access. The two are equal at first, since Comfort and Essentials both include three logins. The gap opens after that:
 
 - **MailerLite:** two on Free, three on Comfort, no limit on Power.
 - **Mailchimp:** one on Free, three on Essentials, five on Standard, no limit on Premium.
 
-Sharing one password can look like a way around the limit. It fails when someone changes the password and locks out everyone else, so count the people who really need access before you choose a plan.
+Sharing one password can look like a way around the limit. It works until someone changes the password and locks out everyone else, often on the day a newsletter has to go out. It also means that you can't tell who changed what. So count the people who really need access before you choose a plan.
 
-In summer, the studio has six: the owner, two teachers and three helpers. That is one more than Mailchimp Standard allows. Here is what each plan would cost if its list grew to 5,000:
+The studio's number depends on the season. In winter, the owner and two teachers share the work, and three logins are enough. In summer, three helpers join them, which makes six. That is one more than Mailchimp Standard allows. If the studio's list had grown to 5,000 by then, these would be its options:
 
 :::board
 title: Six people who send for the studio
@@ -141,19 +140,21 @@ Mailchimp Premium | No limit | +Fits | $350
 pop: users | Two plans fit all six | Power and Premium
 :::
 
-Mailchimp's first plan without a login limit is Premium, at $350 a month for up to 10,000 contacts. That is a large jump for one extra person. With two or three people, logins shouldn't decide your choice.
+On MailerLite, the sixth person costs $20 a month more than Comfort. On Mailchimp, the first plan without a login limit is Premium, at $350 a month for up to 10,000 contacts, so the sixth person costs $250 more than Standard. Premium includes much more than logins, but the studio wouldn't be buying it for the rest.
+
+With two or three people, both tools give you enough logins, and this section shouldn't decide your choice.
 
 ## What Mailchimp does better than MailerLite
 
-Mailchimp covers more ground: texts, phone support, a larger app directory and a way to pay only when you send. A lower price saves money only if the tool still does your job, so check each of these against your own work:
+Mailchimp covers more ground, and for some businesses that is worth paying for. A lower price saves money only if the tool still does your job. If you have to add a second subscription to replace something Mailchimp did, part of the saving is gone. Check each of these against your own work:
 
-- **Texts.** You can add them to any paid Mailchimp plan in the countries it covers. We didn't find marketing texts on MailerLite's plan list, so you would need a second tool.
+- **Texts.** You can add them to any paid Mailchimp plan in the countries it covers. We didn't find marketing texts on MailerLite's plan list, so you'd need a second tool.
 - **App connections.** Both connect to Shopify, WooCommerce and other major apps. If you use something less common, such as a clinic booking system, look it up in both directories first.
 - **Phone support.** It comes with Mailchimp Premium. MailerLite offers email support on Comfort and adds live chat on Power.
 - **Sending without a plan.** Mailchimp sells email credits, which suit businesses that send only a few times a year.
 - **Receipts and password emails.** Mailchimp sells a transactional add-on for Standard and Premium. MailerLite points you to its sister product, MailerSend.
 
-Texts are usually the hardest to give up, because they suit short, urgent messages. A studio that texts students when their work is ready can get an answer within the hour:
+Texts are usually the hardest to give up, because they suit short, urgent messages that nobody wants to write a newsletter about. Finished pots take up shelf space, so the studio would like students to collect them soon. An email about it may be read the next evening. A text can get an answer within the hour:
 
 :::chat
 You: Hi Marta, your bowls came out of the kiln this morning. They're on the shelf by the door.
@@ -161,7 +162,7 @@ Marta: Great, did the blue one survive?
 You: Yes, all three did. We're open until six.
 :::
 
-Connected apps are the easiest to forget. Before you leave Mailchimp, open its integrations page and write down everything that is linked to your account. The studio's list could look like this:
+Connected apps are the easiest to forget. You set them up once, perhaps years ago, and since then they've been adding people to your list without any work from you. If you leave Mailchimp without replacing one of them, nothing shows an error. New customers simply stop appearing, and it can take weeks before someone notices. Before you move, open Mailchimp's integrations page and write down everything that is linked to your account. The studio's list could look like this:
 
 :::board
 title: Apps connected to Mailchimp
@@ -172,13 +173,15 @@ Class booking system | Adds new students | -Check first
 pop: link | One link to confirm | It starts the student series
 :::
 
+The shop is no problem, and the form can be rebuilt. The booking system is the one to settle first, because every new student comes through it, and the five-email series starts from there. If it doesn't connect to MailerLite, someone at the studio would have to add each student by hand.
+
 If one of these is part of your week and MailerLite has no answer for it, stay with Mailchimp.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to have your next class announced by email and on social from one plan.
 
 ## Free plan
 
-MailerLite has the more generous free plan. Both stop at 250 people, but MailerLite lets you send five times as many emails.
+MailerLite has the more generous free plan. Both stop at 250 people, but MailerLite lets you send five times as many emails:
 
 | | MailerLite Free | Mailchimp Free |
 |---|---|---|
@@ -188,32 +191,23 @@ MailerLite has the more generous free plan. Both stop at 250 people, but MailerL
 | Automations | 3, up to 5 steps each | Not in its list of free features |
 | Landing page | 1 | Yes, to try out |
 
-With a full list of 250, the limits work out as follows:
+Monthly totals are hard to judge, so divide them by the size of the list. With 250 subscribers, Mailchimp's 500 emails are two sends to everyone. That covers a newsletter every other week and leaves nothing for an announcement or a correction. MailerLite's 2,500 are ten sends to everyone, which is enough for a weekly newsletter with room to spare. MailerLite also includes three automations, so you can set up a welcome email without paying.
 
-- **Mailchimp:** 500 emails a month, or two sends to everyone.
-- **MailerLite:** 2,500 emails a month, or ten sends to everyone.
-
-In both tools, going past 250 people pauses your sending until you trim the list or upgrade. If your list is growing quickly, treat either free plan as a place to practice and budget for a paid one.
+In both tools, going past 250 people pauses your sending until you trim the list or upgrade. If your list is growing quickly, you may reach that point within a few months. Treat either free plan as a place to learn and practice, and budget for a paid one.
 
 ## Ease of use
 
-The two are close. Each has a drag-and-drop editor, ready-made templates and an AI writing helper on its main paid plan.
+The two are close. Each has a drag-and-drop editor, ready-made templates and an AI writing helper on its main paid plan. If you've used one of them, the other will look familiar.
 
-The difference is in how the plans are divided. MailerLite puts nearly all its tools on both paid plans, so Comfort and Power differ mainly in how much you can use. Mailchimp spreads its tools over three plans, so a feature you want may sit one plan higher than the one you have. Write down what you need before you read its plan table.
+The difference is in how the plans are divided. MailerLite puts nearly all its tools on both paid plans, so Comfort and Power differ mainly in how much you can use. When you read about a feature, you usually have it already. Mailchimp spreads its tools over three plans, so a feature you want may sit one plan higher than the one you pay for, and you may only find out when you try to use it. If you're considering Mailchimp, write down what you need before you read its plan table, and check each item.
 
-The fairest test is to rebuild your last newsletter in MailerLite. The 14-day trial doesn't ask for a card, and its importer brings these over from Mailchimp:
-
-- Subscribers
-- Custom fields
-- Segments, which are saved groups of people
-
-Working with your own list and your own email will tell you more than a feature list can.
+The fairest test is to rebuild your last newsletter in MailerLite. The 14-day trial doesn't ask for a card, and its importer brings over your subscribers, your custom fields and your segments, which are saved groups of people. You can then work with your own list and an email you know well. If the result looks right and you got there without much searching, you have your answer, and it's a better one than a list of features could give you.
 
 [![Mailchimp's homepage, with its email and text message tools](/assets/blog/tools/mailchimp.webp)](https://mailchimp.com/)
 
 ## Which should you choose, MailerLite or Mailchimp?
 
-Choose MailerLite for a newsletter and a few automations. Choose Mailchimp when you would use something only it offers.
+Choose MailerLite for a newsletter and a few automations. Choose Mailchimp when you'd use something that only it offers. In more detail:
 
 | Your situation | Best choice |
 |---|---|
@@ -223,13 +217,13 @@ Choose MailerLite for a newsletter and a few automations. Choose Mailchimp when 
 | Three emails a year | Mailchimp's pay-as-you-go credits |
 | Under 500 contacts and happy with Mailchimp | Stay, because the savings are a few dollars a month |
 
-For most of the year, the pottery studio belongs in the first group. Its five-email series fits on Comfort, its 240 former readers stop adding to the bill, and it doesn't depend on texts. If it wants a login for all six people in summer, it moves to Power.
+For most of the year, the pottery studio belongs in the first group. Its five-email series fits on Comfort, its 240 former readers stop adding to the bill, and it can live without texts. It would pay $33 a month where it pays $100 today, provided that its booking system connects. If it wants a login for all six people in summer, it moves to Power.
 
 ## Claritia as an alternative to MailerLite and Mailchimp
 
-[Claritia](/) is an agentic marketing platform: you type what you want to promote, and it drafts the emails, social posts and forms. It is our product, so weigh this section accordingly. It suits teams for whom the newsletter is only one part of the work.
+[Claritia](/) is an agentic marketing platform: you type what you want to promote, and it drafts the emails, social posts and forms. It's our product, so weigh this section accordingly. It suits teams for whom the newsletter is only one part of the work.
 
-A new course, for example, needs more than an email. The studio could type "Fill our spring wheel-throwing course" and get a full set of drafts:
+A new course shows the difference. An email to the studio's list will fill some of the places. Others will go to people who don't know the studio yet, so it also needs posts, and a form where people can sign up. When the email is written in one tool and the posts in another, someone has to keep the dates and details the same in both. In Claritia, the studio could type "Fill our spring wheel-throwing course" and get the drafts together:
 
 :::board
 title: Fill our spring wheel-throwing course
@@ -241,16 +235,13 @@ Course sign-up | Form | ~Waiting for you
 pop: check | You approve each piece | Nothing goes out before that
 :::
 
-Each piece has a date. The task list shows what is finished and who is working on the rest, as in this example from a restaurant's campaign:
+Each piece has a date, and the owner can read and change it before it goes out. When several people help, the task list shows what is finished and who is working on the rest, as in this example from a restaurant's campaign:
 
 ![A task list in Claritia for one campaign, with finished pieces and a teammate on each open task](/assets/blog/ui/ui-campaigns-team.webp)
 
-Claritia doesn't charge for teammates or contacts. You pay for the emails you send. At four emails a month to everyone, a list of 5,000 costs $59 a month and a list of 10,000 costs $79.
+Claritia doesn't charge for teammates or contacts, so neither the summer helpers nor the 240 former readers would add to the bill. You pay for the emails you send. At four emails a month to everyone, a list of 5,000 costs $59 a month and a list of 10,000 costs $79.
 
-- **Strong fit:** you run campaigns across email, social posts and forms, and several people share the work.
-- **Consider MailerLite instead:** a newsletter is all you send, your list is small, or you need a lasting free plan, which Claritia doesn't have. MailerLite Comfort is also cheaper at 5,000 subscribers, at $49 a month.
-
-You can [compare the Claritia plans](/pricing) before you decide.
+It's a strong fit if you run campaigns across email, social posts and forms, and several people share the work. MailerLite is the better choice if a newsletter is all you send, if your list is small, or if you need a lasting free plan, which Claritia doesn't have. MailerLite Comfort is also cheaper at 5,000 subscribers, at $49 a month. You can [compare the Claritia plans](/pricing) before you decide.
 
 ## FAQs about MailerLite vs Mailchimp
 
@@ -276,9 +267,7 @@ Yes. MailerLite takes 30% off its paid plans once you send a document that prove
 
 ## Get started with Claritia
 
-MailerLite gives most small teams more for less. Mailchimp is worth its price when you need the services around the email.
-
-To decide for your own account, open your current tool and count two things: the people who can still receive your emails, and the steps in your longest automation. Compare both numbers with the tables above, and the right plan is usually clear.
+MailerLite gives most small teams more for less, and Mailchimp is worth its price when you need the services around the email. To decide for your own account, open your current tool and count two things: the people who can still receive your emails, and the steps in your longest automation. The first number tells you which price to look at in the chart, and the second tells you which plans can hold your series. For most teams, only one or two plans are left after that.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days if the count shows you're really running campaigns, with posts and forms too.
 
