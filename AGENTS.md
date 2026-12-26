@@ -56,6 +56,14 @@
   be one the app does today (`docs/integrations-plan.md` and the code in the app repo). Plan tags follow its
   `docs/pricing.md`.
 
+## Pictures in every article
+
+Blog articles are full of visuals: moving drawings, app windows that play, sample forms and emails, step paths, before and after cards,
+photos and banners. Write them as `:::name` blocks (`tools/blog_visuals.py`; `blog/BRIEF.md`, "Visuals", has every block and how many an
+article needs), and `tools/blog-check.py` says when an article has too few. Styles are at the end of `assets/blog.css` and motion is in
+`assets/blog.js`: raise `BLOG_V` in `tools/blog.py` after changing either. Every visual has to read well with no JavaScript, with
+"Reduce motion" on and at 390px.
+
 ## Warm voice for everything people read
 
 This covers articles, blog posts, landing pages, docs, help text, emails, social posts, release notes and any other prose for readers. Buttons, labels and short UI text keep this file's copy rules, and they stay kind and respectful too.

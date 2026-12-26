@@ -52,7 +52,7 @@ date:         the plan's date
 ```
 
 Besides text, posts can use: `##` to `####`, lists, tables, `> quotes`, images with an italic caption line under them, the
-banner (`> **[Try Claritia free](https://app.tryclaritia.com/signup)** to …`), charts and drawings:
+banner (`> **[Try Claritia free](https://app.tryclaritia.com/signup)** to …`), charts, and the pictures under "Visuals" below:
 
 ```
 :::chart
@@ -62,16 +62,116 @@ pick: Claritia                          (one set of bars: the row to show in gre
 5,000 people: 100 | 59
 note: Klaviyo's price read on December 22, 2026.
 :::
-
-:::figure plan
-One line of caption.
-:::
 ```
 
-Drawings: plug (connect an AI agent), learn (reads your site), plan (a campaign plan), attract, collect, nurture, measure, envelope.
 Pictures: `assets/blog/ui/ui-*.webp` are Claritia's own panels (say "sample data" in the caption);
 `assets/blog/tools/*.webp` are tools' home pages. Take new ones with `node tools/blog-shots.mjs`. Don't use `ui-meetings-*`,
 `ui-routing-*`, `ui-forms-app`, `ui-forms-preview`, `ui-forms-tia` or `ui-forms-submissions` (they show removed features).
+
+## Visuals
+
+An article should be fun to scroll through. Readers meet a picture, a drawing, an animation or a banner in nearly every main
+section, and the check asks for about one in every 280 words, five different kinds, and never more than about 420 words in a row
+without one. (Tables count toward that last one. The FAQs don't need any.)
+
+Every block below is a few lines of text that `tools/blog_visuals.py` draws and `assets/blog.js` plays when it comes on screen.
+
+```
+:::form                                     a form that fills itself in
+title: Get a quote for your kitchen
+text: It takes about a minute.              (optional)
+Name | Dana Reyes
+Project | *Full kitchen* / Only cabinets    (choices, with stars around the picked one)
+button: Get my quote
+note: The form Dana fills in (a sample).    (the caption)
+:::
+
+:::email                                    an email that arrives line by line
+from: Your kitchen company
+subject: Your kitchen quote, and when you'll have it
+Hi Dana, thanks for telling us about your kitchen.
+button: Pick a time to talk
+note: A sample first reply.
+:::
+
+:::chat                                     messages between a customer and the reader ("You")
+Dana: Do you do small kitchens?
+You: We do. Would you like a rough price first?
+note: A sample chat.
+:::
+
+:::steps                                    a path with a light that runs along it: icon | step | detail
+title: What happens after someone hits send
+form | Dana sends the form | In the evening
+mail | Dana gets a reply | A minute later
+:::
+
+:::compare                                  the way that loses people | the way that works
+left: The form people close
+right: The form people finish
+Twelve questions | Four questions you'll use today
+:::
+
+:::score                                    points that add up (whole numbers; the total is worked out)
+title: Dana's quote request
+Budget over $25k | +25
+Free email address | -5
+verdict: Call today
+:::
+
+:::stats                                    two to four big numbers that count up: number | what it is
+title: What 1,000 contacts cost you
+$59 | a month on Growth
+note: Price read on December 22, 2026.
+:::
+
+:::figure score                             a moving line drawing with a caption
+A line of caption.
+:::
+
+:::figure attract                           the same drawing beside a few words
+title: A visit turns into a lead
+One or two short sentences.
+:::
+
+:::window form                              a Claritia app window that plays
+What to notice. This is Claritia with sample data.
+:::
+
+:::photo woman-laptop-smile                 a photo with a small card: icon | bold | small
+note: mail | Dana wants a quote | Sent 4 minutes ago
+A line of caption.
+:::
+
+:::banner picture                           a banner of your own: drawing, photo, prompt or picture
+title: Would you like to start from a finished form?
+text: Pick one and change the questions to fit.
+button: Open the demo request form
+link: /templates/saas-demo-request
+show: /assets/blog/ui/tpl-saas-demo-request-cover.webp    (a drawing's name, a photo's name or a picture)
+asks: A quote form | A sign-up form                       (prompt only: what it types)
+:::
+```
+
+- **Drawings:** plug (connect an AI agent), learn (reads your site), plan (a plan with ticks), attract (a magnet), collect (answers
+  stack up), nurture (emails split two ways), measure (bars and a flag), envelope, build (a form comes together), logic (a question
+  shows up), pages (multi-step), score (a dial), sign (a signature), book (a calendar), consent (a globe and a choice), contact (a
+  person's card), guard (spam stops at a gate), golive (a switch), connect (tools snap in), share (one form, many places).
+- **Windows:** form, landing, tools (integrations), sync (CRM), agentic (writing an email), ab, audience, welcome (an automation), tx,
+  calendar, tasks, results, month, post, inbox, stats, notes, confirm (asks before it sends), claude, gpt, cursor.
+- **Icons:** mail form check cal users flow spark chart pen search send bolt flag lock page link globe star heart bell chat gear grid
+  home layers list shield save social down up x plus like.
+- **Photos:** any name in `assets/photos` or `assets/recook/photos`. Look at the photo before you use it. The people in them aren't
+  customers, so a caption never says they are or names them.
+- **Make each one earn its place.** It shows the point the text just made, using the article's running example. The words in it are
+  new, in the same warm voice, and a caption tells the reader something.
+- **Mix the kinds.** Don't put two visuals back to back, don't use a drawing or a window twice in one article, and don't use the same
+  set in the same order as another article. At most three app windows, and only where the text is about that job.
+- **Banners:** three or four in an article. The "Try Claritia free" line turns into a drawing, then a photo, then a prompt that types,
+  so space them out: after the opening, in the middle, at the end.
+- **Honest pictures.** Made-up forms, emails and scores say "sample" in the caption. `:::stats` and `:::chart` only take numbers that
+  are already in the article with their source, or a sum worked out in the text. Windows say "sample data".
+- Tool lists keep a picture of each tool's home page. A pricing article has a `:::chart`, and a how-to has `:::steps`.
 
 ## Shape
 

@@ -45,6 +45,11 @@ Let's say you run a small kitchen remodeling company. (It's made up, but you'll 
 
 A minute ago they were one more visit in your website stats. Now you know they're Dana, who has a 1990s kitchen and wants it done by spring.
 
+:::figure attract
+title: A visit turns into a lead
+Dana was already on your site. Your form is what lets you write back.
+:::
+
 You might hear people mix up lead capture with lead generation, and it's an easy one to mix up. Lead generation covers everything that brings people to you, like search, ads and referrals. Lead capture is the moment one of those people raises a hand and tells you who they are.
 
 ## What is a lead capture form?
@@ -52,6 +57,17 @@ You might hear people mix up lead capture with lead generation, and it's an easy
 A lead capture form is a web form that turns your visitor into a lead. It asks for their contact details and often a few qualifying questions, such as company size or what they need from you.
 
 When they submit it, you'll find their answers in your CRM, your inbox or your team chat.
+
+:::form
+title: Get a quote for your kitchen
+text: It takes about a minute, and you'll hear from us by Thursday.
+Name | Dana Reyes
+Email | dana@example.com
+What are you planning? | *Full kitchen* / Only cabinets / Not sure yet
+When would you like it done? | This winter / *By spring*
+button: Get my quote
+note: Here's the form Dana fills in on your remodeling site (a sample).
+:::
 
 It helps to see your form through their eyes for a second. You've filled in plenty of these yourself, so this will sound familiar. Before typing a thing, you wonder:
 
@@ -79,6 +95,14 @@ If you're like most of us, you'll put your energy into steps 1 to 3, because tha
 
 Think of Dana again. If your quote form only sends an email to a shared inbox, everything depends on one of you opening that inbox in time. And Dana has probably asked two other companies for a quote as well.
 
+:::steps
+title: What happens when Dana hits send
+form | Dana sends the form | At 9:14 in the evening, from the sofa
+save | You keep the details | With the ad and the page Dana came from
+mail | Dana gets a reply | A first email, a minute later
+users | You see it at 8 a.m. | With everything you need for the call
+:::
+
 ***Pro tip:** You can test this in five minutes. If you fill in your own form today with a personal email address, you'll see what comes back and how long it takes. (It's a little humbling, and it's the quickest way to find where your leads get stuck.)*
 
 ## Types of lead capture
@@ -95,6 +119,11 @@ You have six common types to choose from, and you'll probably end up using more 
 So which one should you start with?
 
 If you're a small team, it's probably an embedded form on the page where people are closest to saying yes. For your remodeling company, that's a quote form on the kitchen page. Your blog can get its popup later, once the first form is doing its job.
+
+:::figure share
+title: One form, in more than one place
+You can put the same questions in your page, a popup or a link you share, and still keep every answer together.
+:::
 
 ## Examples of lead capture forms
 
@@ -142,6 +171,14 @@ You won't need a street address until you visit the house, so that question can 
 
 If some of your questions only matter for certain leads, conditional logic can help you out. It shows a question only when an earlier answer calls for it, so everyone else gets a shorter form.
 
+:::compare
+left: The form people close
+right: The form people finish
+Twelve questions, and one is a fax number | Four questions you'll use today
+A button that says "Submit" | A button that says "Get my quote"
+"Thanks, we'll be in touch" | "You'll have your quote by Thursday"
+:::
+
 ### 2. Keep track of where each lead came from
 
 Imagine you get 20 quote requests this month, some from Google, some from an Instagram post and some from a paid ad. Which one deserves more of your budget?
@@ -154,6 +191,10 @@ You can only answer that if your form was paying attention. A few hidden fields 
 
 Your visitors never see these fields, so your form doesn't feel any longer to them.
 
+:::window results
+When every lead keeps its source, you can see which email or post brought it in. This is Claritia with sample data.
+:::
+
 ### 3. Reply while the lead is still thinking about it
 
 You've seen "Thanks, we'll be in touch" a hundred times, and you've probably wondered the same thing each time. Will it be an hour or a week?
@@ -165,6 +206,15 @@ You can be kinder than that. Your thank-you screen or first email could give peo
 - The exact day they'll hear from you
 
 An automatic email covers you when you're not at your desk, or when you're up a ladder in someone's kitchen. It can repeat the next step and save you both a round of emails.
+
+:::email
+from: Your kitchen company
+subject: Your kitchen quote, and when you'll have it
+Hi Dana, thanks for telling us about your kitchen. A full remodel by spring sounds very doable.
+You'll have a first estimate from us by Thursday. If you'd rather talk it through, you can pick a time here.
+button: Pick a time to talk
+note: A sample of the email Dana gets a minute after sending the form.
+:::
 
 ### 4. Send each lead to the right person
 
@@ -179,6 +229,10 @@ You can fix that by giving each lead one named person, based on their answers. T
 
 The last piece is making sure that person finds out. Many form tools can put the lead in your CRM and ping you in Slack, so you don't have to keep checking an inbox.
 
+:::window tools
+You can switch on the tools your team already lives in, and new leads show up there. This is Claritia with sample data.
+:::
+
 ***Pro tip:** If you're lucky enough to get more leads than you can answer in a day, [lead scoring](/blog/what-is-lead-scoring) helps you see who to call first.*
 
 ### 5. Block spam before it reaches your team
@@ -190,6 +244,10 @@ You can keep most of them out with three things:
 - Spam protection, such as a check that runs when someone submits
 - A honeypot field, which is hidden from people, so only bots fill it in
 - Disposable email blocking, which turns away throwaway addresses
+
+:::figure guard
+Bots stop at the gate, and your real visitors walk right through.
+:::
 
 ### 6. Tell people what you'll do with their details
 
@@ -203,6 +261,8 @@ One or two lines near your button are usually enough. They could cover:
 
 If you'd also like to send people your newsletter, a separate checkbox lets them choose. It's fairer to them, and you'll end up with a list of people who really want to hear from you.
 
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to put a short form on your site and see who's been visiting.
+
 ## Common lead capture mistakes
 
 If you spot your own form in this list, you're in very good company. These creep in easily, especially if you set the form up long ago and haven't looked at it since:
@@ -214,6 +274,11 @@ If you spot your own form in this list, you're in very good company. These creep
 - **Your popup shows too soon.** In the first second, before anyone has read a line, it feels like a wall. You'll get a warmer welcome if it waits until they've scrolled for a bit.
 
 Did you recognize more than one? We'd begin with the follow-up plan. A form that asks too much still brings you a few leads, but the ones you never answer are gone.
+
+:::photo woman-laptop-smile
+note: mail | Dana wants a quote | Sent 4 minutes ago
+A short pause to answer today's leads can save you the ones that would've gone cold.
+:::
 
 ## Tools for lead capture
 
@@ -227,6 +292,10 @@ This one's ours, so you'll want to read it with that in mind. [Claritia](/) puts
 
 You can describe your form in one sentence, let Claritia read your website and build one, or start from one of 1,000 templates. It drafts your follow-up emails in your brand's voice too, and nothing goes out until you've approved it.
 
+:::window form
+You say what the form is for, and it's built while you watch. This is Claritia with sample data.
+:::
+
 For lead capture, here's what you get:
 
 - **Five ways to show your form:** In the page, as a popup, a slide-in, a corner button or a side tab.
@@ -238,6 +307,8 @@ If you're curious, you can see how [Claritia forms](/products/forms) work.
 ### 2. HubSpot
 
 If you already live in [HubSpot](https://www.hubspot.com/), you may not need to look any further. It's a customer platform built around a shared CRM, so your marketing, sales and customer service all work from the same customer data.
+
+[![HubSpot home page](/assets/blog/tools/hubspot.webp)](https://www.hubspot.com/)
 
 For lead capture, it gives you:
 
@@ -251,6 +322,8 @@ Once you outgrow lead capture, you can add separate products, called hubs, for m
 
 Do you have a blog that gets plenty of readers and hardly any sign-ups? [OptinMonster](https://optinmonster.com/) was made for you. It's a popup and form tool that helps you grow an email list from the visitors you already have.
 
+[![OptinMonster home page](/assets/blog/tools/optinmonster.webp)](https://optinmonster.com/)
+
 You can build popups, floating bars, fullscreen overlays, slide-ins, inline forms and spin-a-wheel coupon offers from templates. It works on WordPress, Shopify and other sites, and you get A/B tests and conversion reports.
 
 What it does best is let you decide when your form appears. You can set rules for:
@@ -263,6 +336,8 @@ What it does best is let you decide when your form appears. You can set rules fo
 ### 4. Tidio
 
 Some of your visitors would rather ask than fill in a form. [Tidio](https://www.tidio.com/) catches those leads through chat. It's a customer service platform for online stores and growing businesses, so it's a good match if you want to answer shoppers quickly.
+
+[![Tidio home page](/assets/blog/tools/tidio.webp)](https://www.tidio.com/)
 
 You can use its no-code Flows to:
 
@@ -278,6 +353,8 @@ You'll also find an AI agent called Lyro. It answers questions from your own hel
 ### 5. Typeform
 
 If you care most about how your form looks and feels, you'll enjoy [Typeform](https://www.typeform.com/). It shows one question at a time, so filling in your form can feel a bit like a chat.
+
+[![Typeform home page](/assets/blog/tools/typeform.webp)](https://www.typeform.com/)
 
 A few things you can do with it:
 
@@ -326,6 +403,11 @@ You don't have to fix everything this week. If you're not sure where to begin, t
 2. Put a short form there, with one clear offer.
 3. Write the email people get right after they submit.
 4. Fill it in yourself and check that everything reaches you.
+
+:::figure golive
+title: Then you flip the switch
+Your form is live, your email is ready, and the next Dana gets an answer.
+:::
 
 Claritia can help you with each step. It builds your form, keeps the source with every answer, and starts your follow-up email the moment someone submits.
 

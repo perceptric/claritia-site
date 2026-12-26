@@ -1,7 +1,7 @@
 """Checks blog drafts before they're published: python3 tools/blog-check.py [--planned] [slug …]  (no slug: every draft dated 2027 or later;
 --planned: links to articles in tools/blog-plan.json count as fine before they're written)
 Links and pictures exist, lengths fit, the words in blog/BRIEF.md's "avoid" list are absent, headings are plain (its
-"Headings" part), the text talks to the reader without too many orders (its "Voice" part), and no sentence is shared with another post. Prints one line per problem; exits 1 when there is any."""
+"Headings" part), the text talks to the reader without too many orders (its "Voice" part), there are enough visuals of different kinds (its "Visuals" part), and no sentence is shared with another post. Prints one line per problem; exits 1 when there is any."""
 import json
 import pathlib
 import re
@@ -67,6 +67,41 @@ def voice(body):
     return out
 
 
+KINDS = {"figure", "window", "photo", "steps", "compare", "stats", "form", "email", "chat", "score", "banner", "chart"}
+
+
+def visuals(body):
+    """Too few pictures, too much of one kind, or a long stretch without any (blog/BRIEF.md, "Visuals")."""
+    out, kinds, used, count, gap, longest, where, head, faq = [], set(), {}, 0, 0, 0, "", "", False
+    words = len(re.sub(r":::.*?\n:::", "", body, flags=re.S).split())
+    before = ""
+    for block in re.split(r"\n\s*\n(?![^:]*\n:::(?:\n|$))", body):
+        first = block.strip().split("\n")[0]
+        m = re.match(r":::([a-z]+)\s*(\S*)", first)
+        kind = m.group(1) if m else "picture" if re.match(r"\[?!\[", first) else "banner" if re.match(r"> \*\*\[[^\]]+\]\(https://app\.", first) else ""
+        if first.startswith("## "): head, faq = first[3:], first.startswith("## FAQs about ")
+        if kind:
+            if before and not (before == kind == "picture"): out.append(f"two visuals back to back, at: {first[:50]}")
+            count, gap = count + 1, 0
+            kinds.add(kind)
+            if m and kind in ("figure", "window", "photo"): used[f"{kind} {m.group(2)}"] = used.get(f"{kind} {m.group(2)}", 0) + 1
+        elif first.lstrip().startswith("|"): gap = 0
+        elif not faq:
+            gap += len(block.split())
+            if gap > longest: longest, where = gap, head
+        before = kind
+    if count < words / 280: out.append(f"too few visuals: {count} in {words} words (aim for {-(-words // 280)})")
+    if len(kinds) < 5: out.append(f"mix the visuals more: only {', '.join(sorted(kinds))}")
+    if longest > 420: out.append(f"{longest} words in a row without a visual, in: {where}")
+    out += [f"used twice: {k}" for k, n in used.items() if n > 1]
+    if sum(k.startswith("window") for k in used) > 3: out.append("more than three app windows")
+    for b in re.findall(r"^:::(?:form|email|chat|score)\b.*?^:::$", body, re.S | re.M):
+        if "sample" not in b.lower(): out.append("say it's a sample in the note: " + b.split("\n")[1][:50])
+    for b in re.findall(r"^:::window\b.*?^:::$", body, re.S | re.M):
+        if "sample data" not in b: out.append("say it's sample data: " + b.split("\n")[1][:50])
+    return out
+
+
 def meta_of(path):
     m = re.match(r"^---\n(.*?)\n---\n(.*)$", path.read_text(), re.S)
     return dict((k.strip(), v.strip()) for k, v in (l.split(":", 1) for l in m.group(1).splitlines() if ":" in l)), m.group(2)
@@ -88,7 +123,7 @@ def check(slug):
     if not 115 <= len(meta.get("description", "")) <= 162: say("description is", len(meta.get("description", "")), "characters")
     for need in ("## Key takeaways", "## FAQs about ", "## Get started with ", "](https://app.tryclaritia.com/signup)**"):
         if need not in body: say("missing", need)
-    out += bad_headings(body) + voice(body)
+    out += bad_headings(body) + voice(body) + visuals(body)
     text = re.sub(r"\]\([^)]*\)", "]", body)
     for m in re.finditer(AVOID, text, re.I): say("avoid:", m.group(0), "·", text[max(0, m.start() - 30):m.end() + 20].replace("\n", " "))
     for m in re.finditer(GONE, text): say("claim:", m.group(0))

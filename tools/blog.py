@@ -16,18 +16,20 @@ A post is a Markdown file in blog/posts/<slug>.md that starts with a few lines b
     ---
 
 Then the post in plain Markdown: ## headings, paragraphs, - and 1. lists, **bold**, *italic*, [links](...), `code`,
-> quotes and ![pictures](...). Run: python3 tools/blog.py (it draws a cover only when the post's cover lines change)."""
+> quotes and ![pictures](...), and ":::name" blocks for charts and the pictures in tools/blog_visuals.py. Run: python3 tools/blog.py (it draws a cover only when the post's cover lines change)."""
 import datetime, hashlib, html, json, pathlib, re, subprocess, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import blog_visuals as vis  # noqa: E402
 import kit  # noqa: E402
+import sample  # noqa: E402
 import shell  # noqa: E402
 import products as px  # noqa: E402
 
 esc, I, frame = px.esc, px.I, px.frame
 SITE = shell.SITE
-BLOG_V = 7
+BLOG_V = 8
 POSTS = ROOT / "blog" / "posts"
 
 
@@ -59,12 +61,12 @@ def inline(t: str) -> str:
 
 
 # A quote that is just "**[Try Claritia free](signup link)** to ..." becomes a banner people can click.
-FORMS_SUB = "Forms and follow-up emails in one app. 30-day free trial, no card needed."
-WHOLE_SUB = "Email, social, forms and campaigns in one place. 30-day free trial, no card needed."
+FORMS_SUB = "Forms and follow-up emails in one app. 30‑day free trial, no card needed."
+WHOLE_SUB = "Email, social, forms and campaigns in one place. 30‑day free trial, no card needed."
 CTA_RE = re.compile(r"^>\s*\*\*\[([^\]]+)\]\((https://app\.tryclaritia\.com/[^)\s]*)\)\*\*\s*(.*)$")
 
 
-def cta_banner(block: list, sub: str = FORMS_SUB):
+def cta_banner(block: list, sub: str = FORMS_SUB, n: int = 0, seed: int = 0):
     if len(block) != 1:
         return None
     m = CTA_RE.match(block[0].strip())
@@ -79,25 +81,10 @@ def cta_banner(block: list, sub: str = FORMS_SUB):
     head = rest[:1].upper() + rest[1:]
     if not head.endswith((".", "!", "?")):
         head += "."
-    return (f'<aside class="bl-cta" aria-label="{esc(label)}"><div class="bl-cta__body">'
-            f'<span class="bl-cta__mark"><svg aria-hidden="true"><use href="#mark"/></svg></span>'
-            f'<div class="bl-cta__text"><p class="bl-cta__h">{inline(head)}</p>'
-            f'<p class="bl-cta__sub">{sub}</p></div></div>'
-            f'<a class="btn btn--primary btn--lg bl-cta__btn" href="{esc(href)}">{esc(label)} {I("arrow", "i s14 arr")}</a></aside>')
+    return vis.auto_banner(n, seed, head, sub, label, href, inline, sub == FORMS_SUB)
 
 
-# Charts and drawings ---------------------------------------------------------------------------------------------
-
-DRAWINGS = ("plug", "learn", "plan", "attract", "collect", "nurture", "measure", "envelope")  # assets/recook/figures.js
-
-
-def figure(name: str, caption: str) -> str:
-    """One of the site's own line drawings (Hairline, assets/recook/figures.js). recook.js draws it when it comes near."""
-    if name not in DRAWINGS:
-        raise SystemExit(f":::figure {name}: pick one of {', '.join(DRAWINGS)}")
-    return (f'<figure class="bl-fig"><div class="rc-fig" data-fig="{name}" aria-hidden="true"></div>'
-            + (f"<figcaption>{inline(caption)}</figcaption>" if caption else "") + "</figure>")
-
+# Charts --------------------------------------------------------------------------------------------------------
 
 def chart(block: list) -> str:
     """Bars drawn in HTML, so the words stay readable on a phone. Lines: title, unit ($ goes before the number, anything
@@ -135,10 +122,10 @@ def chart(block: list) -> str:
     return f'<figure class="bl-chart"><p class="bl-chart__t">{inline(meta["title"])}</p>{key}<div role="list">{"".join(out)}</div>{note}</figure>'
 
 
-def md(text: str, sub: str = FORMS_SUB):
+def md(text: str, sub: str = FORMS_SUB, seed: int = 0):
     """The post's HTML and its headings (for the contents list)."""
     out, heads, para, lst = [], [], [], None
-    ids = {}
+    ids, ctas = {}, 0
 
     def flush():
         nonlocal para, lst
@@ -157,8 +144,8 @@ def md(text: str, sub: str = FORMS_SUB):
         k += 1
         if not line.strip():
             flush(); continue
-        # A chart or a drawing: ":::chart" or ":::figure plan", its lines, then ":::".
-        m = re.match(r"^:::(chart|figure)\s*(.*)$", line)
+        # A chart or a picture from tools/blog_visuals.py: ":::chart" or ":::figure plan", its lines, then ":::".
+        m = re.match(r"^:::([a-z]+)\s*(.*)$", line)
         if m:
             flush(); block = []
             while k < len(lines) and lines[k].strip() != ":::":
@@ -166,7 +153,10 @@ def md(text: str, sub: str = FORMS_SUB):
                     block.append(lines[k].strip())
                 k += 1
             k += 1
-            out.append(chart(block) if m.group(1) == "chart" else figure(m.group(2).strip(), " ".join(block)))
+            kind = m.group(1)
+            if kind != "chart" and kind not in vis.BLOCKS:
+                raise SystemExit(f":::{kind}: pick one of chart, {', '.join(vis.BLOCKS)}")
+            out.append(chart(block) if kind == "chart" else vis.BLOCKS[kind](m.group(2).strip(), block, inline))
             continue
         # A table: a | row, a |---| row, then more | rows.
         if line.lstrip().startswith("|") and k < len(lines) and re.match(r"^\s*\|?\s*:?-{2,}", lines[k]):
@@ -204,8 +194,9 @@ def md(text: str, sub: str = FORMS_SUB):
             flush(); block = [line]
             while k < len(lines) and lines[k].startswith(">"):
                 block.append(lines[k]); k += 1
-            cta = cta_banner(block, sub)
+            cta = cta_banner(block, sub, ctas, seed)
             if cta:
+                ctas += 1
                 out.append(cta); continue
             paras, cur = [], []
             for q in block:
@@ -234,7 +225,8 @@ def read(path: pathlib.Path) -> dict:
     for need in ("title", "description", "date"):
         if not meta.get(need):
             raise SystemExit(f"{path.name}: needs a {need}")
-    body, heads = md(m.group(2), FORMS_SUB if meta.get("category", "Forms") in ("Forms", "Workflows", "Integrations") else WHOLE_SUB)
+    body, heads = md(m.group(2), FORMS_SUB if meta.get("category", "Forms") in ("Forms", "Workflows", "Integrations") else WHOLE_SUB,
+                     int(hashlib.sha1(path.stem.encode()).hexdigest()[:6], 16))
     # Keep paragraphs short: about 5 lines on desktop at most. Split long ones at a sentence break.
     for para in re.findall(r"<p>(.*?)</p>", body):
         n = len(re.sub(r"<[^>]+>", " ", para).split())
@@ -265,7 +257,9 @@ def cover(p: dict) -> str:
 
 def page(path, title, desc, main, og_image=None, og_type="website", extra_ld=""):
     extra = f'<link rel="stylesheet" href="/assets/products.css?v={px.PX_V}">\n<link rel="stylesheet" href="/assets/blog.css?v={BLOG_V}">\n<script src="/assets/blog.js?v={BLOG_V}" defer></script>\n' + extra_ld
-    return shell.head(title, desc, path, extra, og_image=og_image, og_type=og_type) + "\n" + shell.body(main)
+    if "rc-live" in main:  # the app windows' own styles
+        extra = f'<link rel="stylesheet" href="/assets/recook/workspace.css?v={shell.RC_V}">\n' + extra
+    return shell.head(title, desc, path, extra, og_image=og_image, og_type=og_type) + "\n" + shell.body((sample.ICONS if "#sp-" in main else "") + main)
 
 
 def when(d: datetime.date) -> str:

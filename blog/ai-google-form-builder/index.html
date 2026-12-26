@@ -26,8 +26,8 @@
 <link rel="stylesheet" href="/assets/own-ai.css?v=3">
 <script src="/assets/own-ai.js?v=3" defer></script>
 <link rel="stylesheet" href="/assets/products.css?v=7">
-<link rel="stylesheet" href="/assets/blog.css?v=7">
-<script src="/assets/blog.js?v=7" defer></script>
+<link rel="stylesheet" href="/assets/blog.css?v=8">
+<script src="/assets/blog.js?v=8" defer></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "How to Build a Google Form With AI (2026)", "description": "Use an AI Google Form builder three ways: Gemini in Google Forms, a Forms add-on, or an AI form builder that sends every answer to Google Sheets.", "datePublished": "2026-11-19", "image": "https://tryclaritia.com/blog/ai-google-form-builder/cover.png", "mainEntityOfPage": "https://tryclaritia.com/blog/ai-google-form-builder", "author": {"@type": "Person", "name": "Claritia"}, "publisher": {"@type": "Organization", "name": "Claritia", "logo": {"@type": "ImageObject", "url": "https://tryclaritia.com/assets/brand/claritia-app-icon.png"}}}</script>
 <script defer src="https://app.tryclaritia.com/f/embed.js" data-site="c008a6400aee4d20af3f1b08a62b1aac"></script>
 <script>document.documentElement.classList.add("js");setTimeout(function(){if(!document.documentElement.classList.contains("rv-on"))document.querySelectorAll(".reveal").forEach(function(e){e.classList.add("is-in")})},2500);</script>
@@ -147,7 +147,48 @@
 </div>
 
 <main id="main">
-  <div class="frame">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="sp-mail" viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="13" rx="2.5"/><path d="M4 7l8 6 8-6"/></symbol>
+  <symbol id="sp-social" viewBox="0 0 24 24"><circle cx="6.5" cy="12" r="2.5"/><circle cx="17.5" cy="6" r="2.5"/><circle cx="17.5" cy="18" r="2.5"/><path d="M8.7 10.8l6.6-3.6M8.7 13.2l6.6 3.6"/></symbol>
+  <symbol id="sp-flag" viewBox="0 0 24 24"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></symbol>
+  <symbol id="sp-form" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8.5 8h7M8.5 12h7M8.5 16h4"/></symbol>
+  <symbol id="sp-page" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 8.5h18M8 8.5V20"/></symbol>
+  <symbol id="sp-chart" viewBox="0 0 24 24"><path d="M5 19v-7M12 19V5M19 19v-9M3.5 19.5h17"/></symbol>
+  <symbol id="sp-spark" viewBox="0 0 24 24"><path d="M12 3c.6 4.6 2.4 6.4 7 7-4.6.6-6.4 2.4-7 7-.6-4.6-2.4-6.4-7-7 4.6-.6 6.4-2.4 7-7z"/></symbol>
+  <symbol id="sp-home" viewBox="0 0 24 24"><path d="M4 10.5L12 4l8 6.5V19a1 1 0 0 1-1 1h-4.5v-5.5h-5V20H5a1 1 0 0 1-1-1z"/></symbol>
+  <symbol id="sp-users" viewBox="0 0 24 24"><circle cx="9" cy="8.5" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0M16 5.8a3 3 0 0 1 0 5.4M18 14a5.5 5.5 0 0 1 2.5 5"/></symbol>
+  <symbol id="sp-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
+  <symbol id="sp-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 3v2.5M12 18.5V21M3 12h2.5M18.5 12H21M5.6 5.6l1.8 1.8M16.6 16.6l1.8 1.8M5.6 18.4l1.8-1.8M16.6 7.4l1.8-1.8"/></symbol>
+  <symbol id="sp-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M8.5 12.2l2.4 2.4 4.6-5"/></symbol>
+  <symbol id="sp-arrow" viewBox="0 0 24 24"><path d="M3 12h17M14 6l6 6-6 6"/></symbol>
+  <symbol id="sp-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+  <symbol id="sp-in" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="3"/><path d="M8 10.5V16M8 7.5v.5M12 16v-5.5M12 13c0-1.7 1-2.7 2.3-2.7S16.5 11 16.5 13v3"/></symbol>
+  <symbol id="sp-ig" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="3.8"/><path d="M17 7v.01"/></symbol>
+  <symbol id="sp-x" viewBox="0 0 24 24"><path d="M4.5 4.5l15 15M19.5 4.5l-15 15"/></symbol>
+  <symbol id="sp-lock" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></symbol>
+  <symbol id="sp-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/></symbol>
+  <symbol id="sp-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="sp-chev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
+  <symbol id="sp-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></symbol>
+  <symbol id="sp-flow" viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.5 6H14a3 3 0 0 1 3 3v6.5"/></symbol>
+  <symbol id="sp-star" viewBox="0 0 24 24"><path d="M12 4l2.4 5 5.4.6-4 3.7 1.1 5.3L12 16l-4.9 2.6 1.1-5.3-4-3.7 5.4-.6z"/></symbol>
+  <symbol id="sp-pen" viewBox="0 0 24 24"><path d="M4 20l4-1 11-11-3-3L5 16zM14 6l3 3"/></symbol>
+  <symbol id="sp-bell" viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15zM10 20h4"/></symbol>
+  <symbol id="sp-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.5 3.5 5.3 3.5 8.5s-1.1 6-3.5 8.5c-2.4-2.5-3.5-5.3-3.5-8.5s1.1-6 3.5-8.5z"/></symbol>
+  <symbol id="sp-like" viewBox="0 0 24 24"><path d="M7 11v9H4v-9zM7 11l4-7c1.5 0 2.5 1 2.2 2.6L12.6 10H19a1.5 1.5 0 0 1 1.5 1.8l-1.4 6.6A2 2 0 0 1 17.1 20H7"/></symbol>
+  <symbol id="sp-chat" viewBox="0 0 24 24"><path d="M4 6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-7l-5 4v-4H6a2 2 0 0 1-2-2z"/></symbol>
+  <symbol id="sp-repost" viewBox="0 0 24 24"><path d="M5 10V8a2 2 0 0 1 2-2h11M15 3l3 3-3 3M19 14v2a2 2 0 0 1-2 2H6M9 21l-3-3 3-3"/></symbol>
+  <symbol id="sp-send" viewBox="0 0 24 24"><path d="M21 3L10 14M21 3l-7 18-4-7-7-4z"/></symbol>
+  <symbol id="sp-heart" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.2 4.3 4.3 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10z"/></symbol>
+  <symbol id="sp-save" viewBox="0 0 24 24"><path d="M6 4h12v17l-6-4.5L6 21z"/></symbol>
+  <symbol id="sp-bolt" viewBox="0 0 24 24"><path d="M13 3L5 14h6l-1 7 8-11h-6z"/></symbol>
+  <symbol id="sp-list" viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/></symbol>
+  <symbol id="sp-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></symbol>
+  <symbol id="sp-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+  <symbol id="sp-layers" viewBox="0 0 24 24"><path d="M12 4l8.5 4.5L12 13 3.5 8.5zM3.5 12.5L12 17l8.5-4.5M3.5 16.5L12 21l8.5-4.5"/></symbol>
+  <symbol id="sp-down" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+  <symbol id="sp-out" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></symbol>
+</svg>  <div class="frame">
     <article class="bl-post">
       <nav class="bl-crumb" aria-label="Breadcrumb"><a href="/blog">Blog</a><svg class="i" aria-hidden="true"><use href="#chev-r"/></svg><span>Forms</span></nav>
       <h1>How to Build a Google Form With AI (2026)</h1>
@@ -161,7 +202,7 @@
 <p>You'll still have to check the draft, though, and some of these tools need a paid plan.</p>
 <p><strong>By the end of this guide, you'll know:</strong></p>
 <ul><li>Which of the three ways fits your account and your form</li><li>How to write a prompt that gets you a usable draft</li><li>How to add logic, connect a sheet and test the form before you share it</li></ul>
-<aside class="bl-cta" aria-label="Try Claritia free"><div class="bl-cta__body"><span class="bl-cta__mark"><svg aria-hidden="true"><use href="#mark"/></svg></span><div class="bl-cta__text"><p class="bl-cta__h">Describe your form in one sentence, let Claritia build it, and follow up each answer by email.</p><p class="bl-cta__sub">Forms and follow-up emails in one app. 30-day free trial, no card needed.</p></div></div><a class="btn btn--primary btn--lg bl-cta__btn" href="https://app.tryclaritia.com/signup">Try Claritia free <svg class="i s14 arr" aria-hidden="true"><use href="#arrow"/></svg></a></aside>
+<aside class="bl-vis bl-ban bl-ban--drawing" aria-label="Try Claritia free"><div class="bl-ban__t"><p class="bl-ban__h">Describe your form in one sentence, let Claritia build it, and follow up each answer by email.</p><p class="bl-ban__s">Forms and follow-up emails in one app. 30‑day free trial, no card needed.</p><a class="btn btn--primary btn--lg" href="https://app.tryclaritia.com/signup">Try Claritia free<svg class="i s14 arr" viewBox="0 0 24 24" aria-hidden="true"><use href="#sp-arrow"/></svg></a></div><div class="bl-ban__p" aria-hidden=true><div class="rc-fig" data-fig="golive" data-figs="forms" aria-hidden="true"></div></div></aside>
 <h2 id="key-takeaways">Key takeaways</h2>
 <ul><li>Google Forms has its own AI tool, "Help me create a form", powered by Gemini. It needs an eligible Google Workspace or Google AI plan.</li><li>Gemini drafts new forms and quizzes, but Google says it can't edit an existing form or build forms with several sections.</li><li>Add-ons such as <a href="https://workspace.google.com/marketplace/app/form_builder_gpt_myquizgpt/290631259928" target="_blank" rel="noopener">Form Builder GPT</a> add AI question writing to Google Forms itself.</li><li>AI form builders like <a href="/">Claritia</a>, <a href="https://www.fillout.com/" target="_blank" rel="noopener">Fillout</a>, <a href="https://tally.so/" target="_blank" rel="noopener">Tally</a> and <a href="https://www.jotform.com/" target="_blank" rel="noopener">Jotform</a> build the form from a prompt and send answers to Google Sheets. In Claritia, the Sheets connection starts on Growth.</li><li>Pick <a href="/">Claritia</a> if each answer should also start a follow-up email. It can import a Google Form you already have, on every plan.</li></ul>
 <h2 id="what-you-need-to-build-a-google-form-with-ai">What you need to build a Google Form with AI</h2>
@@ -279,7 +320,7 @@
 <p>The bottom line: let AI write the first draft from a clear prompt, then add the logic and connect the sheet yourself.</p>
 <p>If the form is for leads or sign-ups, give people something to expect after they submit. In Claritia, that could be:</p>
 <ul><li>A follow-up email that goes out on its own</li><li>A thank-you screen with a button to your booking page</li></ul>
-<aside class="bl-cta" aria-label="Try Claritia free"><div class="bl-cta__body"><span class="bl-cta__mark"><svg aria-hidden="true"><use href="#mark"/></svg></span><div class="bl-cta__text"><p class="bl-cta__h">Build a form from one sentence and send its first follow-up email, free for 30 days.</p><p class="bl-cta__sub">Forms and follow-up emails in one app. 30-day free trial, no card needed.</p></div></div><a class="btn btn--primary btn--lg bl-cta__btn" href="https://app.tryclaritia.com/signup">Try Claritia free <svg class="i s14 arr" aria-hidden="true"><use href="#arrow"/></svg></a></aside>
+<aside class="bl-vis bl-ban bl-ban--photo" aria-label="Try Claritia free"><div class="bl-ban__t"><p class="bl-ban__h">Build a form from one sentence and send its first follow-up email, free for 30 days.</p><p class="bl-ban__s">Forms and follow-up emails in one app. 30‑day free trial, no card needed.</p><a class="btn bl-white btn--lg" href="https://app.tryclaritia.com/signup">Try Claritia free<svg class="i s14 arr" viewBox="0 0 24 24" aria-hidden="true"><use href="#sp-arrow"/></svg></a></div><div class="bl-ban__p"><img src="/assets/photos/sm/woman-laughing-laptop.webp" alt="A woman in glasses laughing behind her laptop" loading="lazy" style="object-position:50% 22%"></div></aside>
 <p>You can also see how the <a href="/integrations/google-forms">Google Forms import</a> works, or browse 1,000 <a href="/templates">form templates</a> for questions to borrow. We hope the first draft surprises you.</p></div>
       </div>
     </article>

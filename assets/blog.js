@@ -84,6 +84,48 @@
     });
   });
 
+  // Pictures (tools/blog_visuals.py) and charts: each plays once when it arrives, its numbers count up, and anything that
+  // loops rests while it's off screen.
+  if (!still && "IntersectionObserver" in window) {
+    var vis = Array.prototype.slice.call(body.querySelectorAll(".bl-vis, .bl-chart"));
+    var count = function (el) {
+      var full = el.textContent, m = full.match(/\d[\d,]*(\.\d+)?/);
+      if (!m) return;
+      var to = parseFloat(m[0].replace(/,/g, "")), dec = m[1] ? m[1].length - 1 : 0, t0 = 0;
+      var tick = function (t) {
+        t0 = t0 || t;
+        var p = Math.min(1, (t - t0) / 1100), v = to * (1 - Math.pow(1 - p, 3));
+        el.textContent = p < 1 ? full.replace(m[0], v.toLocaleString("en-US", { minimumFractionDigits: dec, maximumFractionDigits: dec })) : full;
+        if (p < 1) requestAnimationFrame(tick);
+      };
+      requestAnimationFrame(tick);
+    };
+    var seen = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        e.target.classList.toggle("is-near", e.isIntersecting);
+        if (!e.isIntersecting || e.target.classList.contains("is-seen")) return;
+        e.target.classList.add("is-seen");
+        Array.prototype.forEach.call(e.target.querySelectorAll("[data-count]"), count);
+      });
+    }, { rootMargin: "0px 0px -14% 0px", threshold: 0.05 });
+    vis.forEach(function (el) { el.classList.add("bl-wait"); seen.observe(el); });
+
+    // The prompt on a banner types one idea after another.
+    Array.prototype.forEach.call(body.querySelectorAll(".bl-ask__t"), function (ask) {
+      var asks = ask.dataset.asks.split("|"), n = 0, at = asks[0].length, dir = -1, box = ask.closest(".bl-vis");
+      var type = function () {
+        if (!box.classList.contains("is-near")) { setTimeout(type, 400); return; }
+        at += dir;
+        ask.textContent = asks[n].slice(0, at) || "\u200b";
+        var wait = dir > 0 ? 42 : 16;
+        if (dir > 0 && at >= asks[n].length) { dir = -1; wait = 2200; }
+        else if (dir < 0 && at <= 0) { dir = 1; n = (n + 1) % asks.length; wait = 300; }
+        setTimeout(type, wait);
+      };
+      setTimeout(type, 2200);
+    });
+  }
+
   // Rise in: blocks below the first screen fade up as they arrive. Anything already on screen stays put.
   if (still || !("IntersectionObserver" in window)) return;
   var blocks = Array.prototype.slice.call(body.children);
