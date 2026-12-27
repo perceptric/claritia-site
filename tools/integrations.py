@@ -14,8 +14,8 @@ import windows  # noqa: E402
 import templates as tpl  # noqa: E402
 import products as px  # noqa: E402
 
-IX_V = 4
-LASTMOD = "2026-11-03"
+IX_V = 5
+LASTMOD = "2026-12-27"
 esc, I, APP, frame = px.esc, px.I, px.APP, px.frame
 
 
@@ -244,6 +244,7 @@ TOOLS = {
 }
 FIRST = ["hubspot", "salesforce", "slack", "webflow", "stripe"]
 import integrations_more as more  # noqa: E402
+from integration_uses import USES  # noqa: E402
 GROUPS = ["CRM", "Chat", "Email", "Sheets", "Work tools", "Documents", "Files", "Payments", "Texts", "Analytics", "Ads", "Forms", "Website", "Developers"]
 GROUP_LINE = {
     "CRM": "Every fill becomes a contact, matched by email.",
@@ -309,49 +310,75 @@ def sample_icons() -> str:
 def page(path, title, desc, main, extra_ld=""):
     extra = (f'<link rel="stylesheet" href="{tpl.FONTS_URL}">\n<link rel="stylesheet" href="/assets/forms.css?v={tpl.CSS_V}">\n'
              f'<link rel="stylesheet" href="/assets/themes.css?v={tpl.CSS_V}">\n<link rel="stylesheet" href="/assets/products.css?v={px.PX_V}">\n'
-             f'<link rel="stylesheet" href="/assets/integrations.css?v={IX_V}">\n<link rel="stylesheet" href="/assets/pages.css?v=14">\n<link rel="stylesheet" href="/assets/recook/workspace.css?v={shell.RC_V}">\n' + extra_ld)
+             f'<link rel="stylesheet" href="/assets/pages.css?v=14">\n<link rel="stylesheet" href="/assets/recook/workspace.css?v={shell.RC_V}">\n<link rel="stylesheet" href="/assets/integrations.css?v={IX_V}">\n' + extra_ld)
     return shell.head(title, desc, path, extra) + "\n" + shell.body(sample_icons() + main)
 
 
-TWO_WAY = {"hubspot", "salesforce", "omniscient"}
 BANDS = ["three-laptops-sofa", "two-men-cafe", "team-lunch", "man-plants-desk", "yellow-chairs", "coffee-and-plant"]
 
 
+# Tools whose forms go on a site for free, and whose own data needs a paid plan
+SITE_TOOLS = {"webflow": "Hearing your Webflow forms", "framer": "Hearing your Framer forms", "shopify": "Hearing about orders and checkouts"}
+
+
+def plan_words(k):
+    """The plan, once and in plain words. Growth is the first paid plan, so "Growth and up" is every paid plan."""
+    plan = TOOLS[k]["plan"]
+    if k in SITE_TOOLS:
+        return f"Forms on your site are on every plan, free trial included. {SITE_TOOLS[k]} is on every paid plan, from $49/month."
+    if plan == "Free":
+        return "On every plan, free trial included."
+    if plan == "Scale":
+        return "On the Scale plan, $399/month, or $319 billed yearly."
+    return "On every paid plan, from $49/month, or $39 billed yearly."
+
+
+def paid_words(text):
+    for a, b in (("on Growth and up", "on every paid plan"), ("On Growth and up", "On every paid plan"), ("Growth and up", "Every paid plan"), ("Scale and up", "Scale")):
+        text = text.replace(a, b)
+    return text
+
+
+def use_row(n, tool, label, h, text, art):
+    copy = f'<div class="pr-copy"><p class="pr-label">{esc(label)}</p><h2 class="pr-h">{esc(h)}</h2><p class="pr-text">{esc(text)}</p></div>'
+    pic = f'<div class="pr-pic"><div class="rc-live"><div class="rc-st" aria-hidden="true"><div class="rw">{art}</div></div></div></div>'
+    return f'<div class="pr-row{" pr-row--flip" if n % 2 else ""}">{pic + copy if n % 2 else copy + pic}</div>'
+
+
 def tool_page(k):
-    t = TOOLS[k]
-    plan = t["plan"]
-    plan_line = "On every plan" if plan == "Free" else f"On {plan} and up"
-    crumb = f"""<nav class="ix-crumb" aria-label="Breadcrumb"><a href="/integrations">Integrations</a>{CHEV}<a href="/integrations#{gid(t["group"])}">{esc(t["group"])}</a>{CHEV}<span aria-current="page">{esc(t["name"])}</span></nav>"""
+    """One tool: what it's for in a line, three uses drawn in the tool's own look, how to connect, and the plan."""
+    t, u = TOOLS[k], USES[k]
+    name = t["name"]
+    crumb = f"""<nav class="ix-crumb" aria-label="Breadcrumb"><a href="/integrations">Integrations</a>{CHEV}<a href="/integrations#{gid(t["group"])}">{esc(t["group"])}</a>{CHEV}<span aria-current="page">{esc(name)}</span></nav>"""
     pair = f"""<div class="ix-pair" aria-hidden="true"><span class="itl"><img src="/assets/brand/claritia-mark.svg" alt="" width="34" height="34"></span>{kit.fig("plug", "ix-plug")}<span class="itl"><img src="/assets/logos/{t["logo"]}" alt="" width="34" height="34"></span></div>"""
-    note = f'<p class="ix-plan"><span class="tag tag--green">{esc("Every plan" if plan == "Free" else plan)}</span>{esc(plan_line)}. 30-day free trial, no card needed.</p>'
     a, b = tpl.PAIRS[ORDER.index(k) % len(tpl.PAIRS)]
-    who = ((a, f"logo:{t['logo']}", t["name"], "Connected"), (b, "check", "All set", "In a few minutes"))
-    h, cut, box = t["h1"].partition(t["name"])  # "HubSpot form integration" puts the second half in the green box
-    h, box = (t["name"], box.strip()) if cut and not h.strip() and box.strip() else (t["h1"], "")
+    who = ((a, f"logo:{t['logo']}", name, "Connected"), (b, "check", "All set", "In a few minutes"))
+    h, cut, box = t["h1"].partition(name)  # "HubSpot form integration" puts the second half in the green box
+    h, box = (name, box.strip()) if cut and not h.strip() and box.strip() else (t["h1"], "")
     if h.endswith(" to Claritia") and not box:
         h, box = h[:-12], "to Claritia"
-    hero = kit.hero(h, box, t["sub"], who, crumb + pair, kit.buttons((f"Connect {t['name']}", f"{APP}/signup"), ("All integrations", "/integrations"), more=kit.own_ai(label=kit.USE_OWN)) + note, id="ix-h")
-    workflows = f"""    <section class="pd-sec" aria-labelledby="wf-h">
-      {head_block("Workflows", "flow", f"What you can do with {esc(t['name'])}", "", "wf-h")}
-      {caps(t["caps"])}
+    hero = kit.hero(h, box, u["sub"], who, crumb + pair, kit.buttons((f"Connect {name}", f"{APP}/signup"), ("All integrations", "/integrations"), more=kit.own_ai(label=kit.USE_OWN)), id="ix-h")
+    uses = f'<section class="sp-sec pr-secs iv-secs" style="--iv:{u["color"]}" aria-label="What you can do with {esc(name)}"><div class="sp-frame">{"".join(use_row(n, k, *x) for n, x in enumerate(u["uses"]))}</div></section>'
+    steps = "".join(f"<li><h3>{esc(x)}</h3><p>{esc(y)}</p></li>" for x, y in t["steps"])
+    connect = f"""    <section class="pd-sec" aria-labelledby="how-h">
+      <div class="pd-head"><h2 class="h2" id="how-h">Connect {esc(name)} in a few minutes</h2></div>
+      <ol class="iv-steps">{steps}</ol>
+      <p class="iv-note">{esc(plan_words(k))} <a href="/pricing">See pricing</a></p>
     </section>"""
-    steps = "".join(f"<li><b>{esc(a)}</b><span>{esc(b)}</span></li>" for a, b in t["steps"])
-    connect = px.how(f"Connect {esc(t['name'])} in a few minutes", t["steps"], f'<div class="ix-vis" aria-hidden="true">{t["vis"]()}</div>')
-    tpls = px.shelf("Forms to start with", f"Each one is a real form you can fill in now, ready to send to {t['name']}.", t["tpls"], f"See all {len(tpl.T):,} templates", "/templates")
+    tpls = px.shelf("Forms to start with", "Fill one in now, then make it yours." if t["group"] == "Forms" or t["group"] == TOOLS["webflow"]["group"] else f"Fill one in now, then make it yours and connect it to {name}.", t["tpls"], f"See all {len(tpl.T):,} templates", "/templates")
     near = [o for o in ORDER if o != k and TOOLS[o]["group"] == t["group"]] + [o for o in FIRST if o != k and TOOLS[o]["group"] != t["group"]]
-    others = "".join(tool_link(o) for o in near[:12])
+    others = "".join(tool_link(o) for o in near[:8])
     more = f"""    <section class="pd-sec" aria-labelledby="more-h">
-      {head_block("Integrations", "plug", "Works with the rest of your tools", "Every lead goes to Claritia first, then to each tool you connect.", "more-h")}
+      {head_block("Integrations", "plug", "Works with the rest of your tools", "", "more-h")}
       <div class="ix-tools">{others}</div>
     </section>"""
-    # The CRMs that sync both ways show that; everything else shows what a new answer sets off
-    show = "sync" if k in TWO_WAY else "flow"
-    after = windows.rows([show], f"Claritia with {esc(t['name'])}")
-    green = kit.band(f"{t['name']} does its part. Claritia does the rest.", "Forms, follow-up emails and posts in one place, connected to what you already use.", ["Follow up with every new lead", "A form for quote requests", "Tell customers what's new this month"], BANDS[ORDER.index(k) % len(BANDS)])
-    main = hero + frame(workflows) + frame(connect) + f'<div class="sp">{after}</div>' + green + frame(tpls) + frame(more) + faq(t["faq"]) + kit.end(f"{t['name']} and Claritia", "work well together", go=(f"Connect {t['name']}", f"{APP}/signup"), who=(a, b))
+    asked = [(q, paid_words(x)) for q, x in t["faq"]]
+    asked = [(q, x + (" On the free trial, answers can go out by webhook or CSV." if q.startswith("Which plan has the") and x == "Every paid plan, from $49/month." else "")) for q, x in asked]
+    green = kit.band(*u["band"], BANDS[ORDER.index(k) % len(BANDS)])
+    main = hero + f'<div class="sp">{uses}</div>' + green + frame(connect) + frame(tpls) + frame(more) + faq(asked) + kit.end(f"{name} and Claritia", "work well together", go=(f"Connect {name}", f"{APP}/signup"), who=(a, b))
     title = t.get("title") or t["h1"]
-    lds = ld(crumbs_ld([("Integrations", "/integrations"), (t["name"], f"/integrations/{k}")])) + ld(faq_ld(t["faq"]))
-    return page(f"/integrations/{k}", title, t["desc"], main, lds)
+    lds = ld(crumbs_ld([("Integrations", "/integrations"), (name, f"/integrations/{k}")])) + ld(faq_ld(asked))
+    return page(f"/integrations/{k}", title, paid_words(t["desc"]), main, lds)
 
 
 POPULAR = ["hubspot", "salesforce", "slack", "google-sheets", "mailchimp", "stripe", "webflow", "typeform"]

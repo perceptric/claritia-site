@@ -217,7 +217,7 @@ FORMS_FAQ = [
     ("Can I design a form with ChatGPT or Claude?", "Yes. Connect Claritia MCP to your own AI assistant and ask it for the form you want. The form goes live in Claritia, and every answer is saved there. You can start without an account and claim the form within 14 days."),
     ("How do I add a form to my website?", "Paste one line of code into any page, or follow the guides for Webflow, WordPress and Framer. The form can sit in the page or open as a popup, a slide-in, a corner button or a side tab."),
     ("Can I use Claritia instead of Google Forms?", "Yes. Paste a Google Form's edit link and its questions come over as a draft in Claritia. Your Google Form stays as it is, and the import works on every plan."),
-    ("Can a form take payments?", "Yes. Forms take payments and deposits with Stripe on Growth and up, paid straight to your own Stripe account."),
+    ("Can a form take payments?", "Yes. Forms take payments and deposits with Stripe on every paid plan, paid straight to your own Stripe account."),
 ]
 
 MEETINGS_FAQ = [
