@@ -367,7 +367,7 @@ The other three each do something Loops doesn't, and each has a drawback to weig
 - **Userlist** is an email automation tool for software companies that groups users by company. That helps with accounts like the marina's, where three people share one trial. It costs $149 from the first user, which is a lot for a product with 50 accounts.
 - **Claritia** is an agentic marketing platform that covers launches as well as trials. It's useful when the people who write the trial emails also announce new features. It has no in-app messages, so you would need another tool for those.
 
-If you would rather build the logic yourself and only need delivery, a sending API costs less. Your own code then decides who gets what, and the API delivers it. Our [Resend pricing guide](/blog/resend-pricing) covers one of them.
+If you would rather build the logic yourself and only need delivery, a sending API costs less. Your own code then decides who gets what, and the API delivers it.
 
 ## How to set up SaaS marketing automation in Claritia
 

@@ -170,7 +170,7 @@ Buffer is the choice for teams who find that Loomly is more tool than they need.
 
 Approvals are part of the Team plan. There you can decide who may only draft, who may approve, and which channels each person can touch. The freelancer at the chocolate maker could be allowed to draft posts for Instagram and nothing else, which is a safe way to let somebody from outside help.
 
-Buffer charges for each channel, its word for a social account. That makes it cheap for a few accounts and less so for many. Ten channels on Team cost $120 a month, more than most tools in this list, while four would cost $48. Our [Buffer pricing guide](/blog/buffer-pricing) explains how that adds up.
+Buffer charges for each channel, its word for a social account. That makes it cheap for a few accounts and less so for many. Ten channels on Team cost $120 a month, more than most tools in this list, while four would cost $48.
 
 - **Approval steps:** part of the Team plan. Notes beside posts are on every plan.
 - **Gaps to know about:** the price rises with every account you add.

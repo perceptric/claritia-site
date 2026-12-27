@@ -214,7 +214,7 @@ If reports on X matter to your clients, there's a limit you should know about. X
 - X costs extra here too
 - X results are only kept for 30 days
 
-**Cost for four clients:** $107 a month with X, or $67 without. The [Metricool pricing guide](/blog/metricool-pricing) explains the other plans.
+**Cost for four clients:** $107 a month with X, or $67 without.
 
 ## 5. ContentStudio
 
@@ -309,7 +309,7 @@ The fee for X is annoying, but it isn't always a good reason to leave. Staying m
 - have few or no X accounts and fill most of the 30 profiles on Advanced, which costs $6.63 a profile when it's full
 - need Snapchat or Reddit, which most tools here don't list
 
-If only one or two clients use X, you can also pass the cost on to them. A line on the invoice that says "X software fee, $29" is easy to explain, and it lets the client decide each month whether X is worth it. Our [Vista Social price guide](/blog/vista-social-pricing) describes all the plans and add-ons in more detail.
+If only one or two clients use X, you can also pass the cost on to them. A line on the invoice that says "X software fee, $29" is easy to explain, and it lets the client decide each month whether X is worth it.
 
 ## FAQs about Vista Social alternatives
 

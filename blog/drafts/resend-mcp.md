@@ -156,7 +156,7 @@ This one reaches a customer. Look at it in Resend, make sure that it went to the
 
 ### Fix the cause
 
-The customers now have their confirmations, but the same thing will happen on the next busy evening. You have two ways to prevent it. You can move to a paid plan, which starts at $20 a month and has no daily limit. Or you can change your app so that it keeps a refused email and tries again later. For booking confirmations, the paid plan is the better answer, because people expect them within minutes. Our [Resend pricing guide](/blog/resend-pricing) explains what each plan includes and what happens at its limits.
+The customers now have their confirmations, but the same thing will happen on the next busy evening. You have two ways to prevent it. You can move to a paid plan, which starts at $20 a month and has no daily limit. Or you can change your app so that it keeps a refused email and tries again later. For booking confirmations, the paid plan is the better answer, because people expect them within minutes.
 
 ## How to use the Resend MCP safely
 

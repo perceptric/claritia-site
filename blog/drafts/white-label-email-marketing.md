@@ -208,7 +208,7 @@ We found nothing about putting your own logo on the login page. If clients want 
 
 That arrangement is the opposite of a rebranded app, and it has its own advantage. The client owns the contact list, the login and the sending history from the first day. If they leave your agency, there's nothing to transfer and no disagreement about who owns the subscribers. Some clients will see that as a reason to trust you.
 
-The disadvantage is that you can't manage all clients from one place. Several accounts under one organization is an Enterprise feature, which starts at $2,499 a month. On lower plans, you have to log in to each account separately. That is manageable with 6 clients and becomes slow with 20. Our [Brevo pricing guide](/blog/brevo-pricing) shows how the cost changes as clients send more emails.
+The disadvantage is that you can't manage all clients from one place. Several accounts under one organization is an Enterprise feature, which starts at $2,499 a month. On lower plans, you have to log in to each account separately. That is manageable with 6 clients and becomes slow with 20.
 
 **Pros:**
 - Low price for a small client

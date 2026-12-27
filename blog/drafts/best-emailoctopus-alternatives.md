@@ -157,7 +157,7 @@ The price is the same for 5,000 people as for 50,000. For a small list, that mak
 
 **Is it still simple?** Yes. You can describe an email in a sentence and start from the design it makes.
 
-The Email plan is for one person. If you share the newsletter with someone else, you'd need Flodesk's larger plan, and the comparison changes completely. We look at this pair of tools in [Flodesk vs MailerLite](/blog/flodesk-vs-mailerlite).
+The Email plan is for one person. If you share the newsletter with someone else, you'd need Flodesk's larger plan, and the comparison changes completely.
 
 **Pros:**
 - Designed templates and custom fonts

@@ -99,7 +99,7 @@ The cost of this approach is setup time. The apps come from one company, but the
 - Post approvals need Zoho Social's top plan
 
 **Pricing (billed monthly):**
-- Campaigns Standard: $31 for 5,000 contacts ([more sizes here](/blog/zoho-campaigns-pricing))
+- Campaigns Standard: $31 for 5,000 contacts
 - Social Premium: $65, with 3 members
 - CRM: free for 3 people
 

@@ -72,7 +72,7 @@ Every price in the chart is for the lowest paid plan, billed monthly, as it was 
 
 Two more tools are worth knowing about, but their prices depend on other things, so they don't fit in the table:
 
-- **[Brevo](https://www.brevo.com/pricing/)** charges by emails and not by people. Its Standard plan is $18 a month for 5,000 emails, which is enough to write to 1,000 people every week. Its page lists larger volumes, and our [Brevo pricing guide](/blog/brevo-pricing) explains how to work out yours.
+- **[Brevo](https://www.brevo.com/pricing/)** charges by emails and not by people. Its Standard plan is $18 a month for 5,000 emails, which is enough to write to 1,000 people every week. Its page lists the prices for larger volumes.
 - **[Shopify Messaging](https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/email/pricing)** works only for Shopify stores. The first 10,000 emails each month are free, and after that every 1,000 cost $1. A store that writes to 5,000 people four times a month sends 20,000 emails and pays $10.
 
 ## Is there free email marketing software?
@@ -106,7 +106,7 @@ Take a list of 10,000 people. If you write to them once a month, you send 10,000
 
 Two tools can look at the same list and count a different number of people. Mailchimp includes everyone who has unsubscribed until you archive them. MailerLite doesn't count them at all.
 
-For a new list, this makes little difference. For a list that's several years old, hundreds or thousands of people may have unsubscribed, and counting them can move you up to a more expensive size. Our [Mailchimp pricing guide](/blog/mailchimp-pricing) works through an example.
+For a new list, this makes little difference. For a list that's several years old, hundreds or thousands of people may have unsubscribed, and counting them can move you up to a more expensive size.
 
 ### 3. What isn't included in the price
 

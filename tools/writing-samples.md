@@ -1,15 +1,21 @@
 # Claritia writing doc
 
-These articles are the style for Claritia articles. Read them before you write, and emulate how they're written.
+The articles on these two blogs are the style for Claritia articles. Read a few of the same kind before you write, and write like them.
 
-- [How to Build a Test Automation Tech Stack](https://katalon.com/resources-center/blog/how-to-build-a-test-automation-techstack)
-- [What Is Retesting?](https://katalon.com/resources-center/blog/what-is-retesting)
-- [What Is TDD?](https://katalon.com/resources-center/blog/what-is-tdd)
-- [How Does Review Reply Rate Impact Your Restaurant Revenue?](https://www.momos.com/blog/from-review-to-revenue)
-- [The SEO/GEO Program That Generated $500K Pipeline for a B2B SaaS Company](https://perceptric.com/blog/seo-geo-program-500k-pipeline-b2b-saas/)
-- [What Is Automation Testing?](https://katalon.com/resources-center/blog/what-is-automation-testing)
-- [What Is a Software Factory?](https://katalon.com/resources-center/blog/what-is-a-software-factory)
-- [Autonomous Testing: Are We There Yet?](https://katalon.com/resources-center/blog/autonomous-testing-are-we-there-yet)
-- [SEO for Window & Door Companies](https://www.saltwaterdigital.com/window-doors-local-organic-seo/)
+**[MagpieReply blog](https://magpiereply.com/blog/)**
 
-For how it uses images: [Guide to Project Management](https://monday.com/blog/project-management/guide-to-project-management/)
+- Best-of: [9 Best AI Agents for Customer Service](https://magpiereply.com/blog/best-ai-agents-for-customer-service/)
+- Best-of: [Best AI Customer Support Software for Small Businesses](https://magpiereply.com/blog/best-ai-customer-support-software-for-small-businesses/)
+- Alternatives: [Drift Alternatives for Teams That Need to Move](https://magpiereply.com/blog/drift-alternatives-for-teams-that-need-to-move/)
+- How-to: [How to Train an AI Chatbot on Your Website](https://magpiereply.com/blog/how-to-train-an-ai-chatbot-on-your-website/)
+- How-to: [How to Automate Customer Service With AI](https://magpiereply.com/blog/how-to-automate-customer-service-with-ai/)
+- How-to: [How to Set Up an AI Agent for Customer Service](https://magpiereply.com/blog/how-to-set-up-an-ai-agent-for-customer-service/)
+
+**[Saltwater Digital blog](https://www.saltwaterdigital.com/blog/)**
+
+- What-is: [Local Search Intent: What It Is and Why It's Important](https://www.saltwaterdigital.com/local-search-intent/)
+- What-is: [What Is Link Building?](https://www.saltwaterdigital.com/what-is-link-building/)
+- Ideas: [How Small Brands Earn Links Outside Their Niche](https://www.saltwaterdigital.com/how-small-brands-earn-links-outside-their-niche/)
+- Ideas: [Digital Marketing Advice for Small Business Owners](https://www.saltwaterdigital.com/digital-marketing-advice-for-small-business-owners-in-2025/)
+- How-to: [How to Respond to Negative Feedback](https://www.saltwaterdigital.com/how-to-respond-to-negative-feedback/)
+- By industry: [SEO for Window & Door Companies](https://www.saltwaterdigital.com/window-doors-local-organic-seo/)

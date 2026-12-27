@@ -124,7 +124,7 @@ If the test showed that nearly everyone is in both tools, you're maintaining one
 
 **Keep only Klaviyo** if nearly all your income comes from online orders. It writes to people based on what they bought, which is what an online store needs most from its email. If you also have a handful of wholesale customers, you can look after them from your inbox.
 
-**Keep only HubSpot** if you sell through conversations and send a simple newsletter. Starter costs $20 a seat and includes 1,000 marketing contacts and up to ten automated actions. Our [Klaviyo and HubSpot comparison](/blog/klaviyo-vs-hubspot) explains this choice in detail.
+**Keep only HubSpot** if you sell through conversations and send a simple newsletter. Starter costs $20 a seat and includes 1,000 marketing contacts and up to ten automated actions.
 
 **Keep HubSpot and replace the marketing tool** if your sales team depends on the CRM, but the marketing is done by one person who has no time for a second complex system. This is the case that [Claritia](/integrations/hubspot), our own product, is made for.
 

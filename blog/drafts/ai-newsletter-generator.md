@@ -216,7 +216,7 @@ This solves a different problem from the other tools. Some businesses already pu
 
 MailerLite also has an AI writing helper, which you can use for the introduction or the text between the articles. Its help pages list both [the feed newsletters](https://www.mailerlite.com/help/how-to-create-an-rss-campaign) and [the writing helper](https://www.mailerlite.com/help/ai-writing-assistant) on paid plans. The free plan therefore isn't enough for this, but you can test both in the 14-day trial.
 
-Of the 7 tools, MailerLite is the cheapest for sending to 1,000 people. That makes it a sensible choice for a simple newsletter too, even if you don't publish articles. Our [MailerLite pricing guide](/blog/mailerlite-pricing) shows the price for every list size.
+Of the 7 tools, MailerLite is the cheapest for sending to 1,000 people. That makes it a sensible choice for a simple newsletter too, even if you don't publish articles.
 
 **Pros:**
 - Sends your latest posts for you

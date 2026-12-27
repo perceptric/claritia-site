@@ -164,7 +164,7 @@ The weak point is opt-outs. When someone unsubscribes in Mailchimp, Salesforce d
 
 ### ActiveCampaign
 
-ActiveCampaign is an email tool with much deeper automation than Mailchimp, so it suits teams that want long follow-up sequences for their leads. It lists a Salesforce connection on its [Enterprise plan](https://www.activecampaign.com/pricing), which costs $255 a month for 2,500 contacts or $375 for 5,000, both billed yearly. Our [ActiveCampaign and Mailchimp comparison](/blog/activecampaign-vs-mailchimp) covers the other differences.
+ActiveCampaign is an email tool with much deeper automation than Mailchimp, so it suits teams that want long follow-up sequences for their leads. It lists a Salesforce connection on its [Enterprise plan](https://www.activecampaign.com/pricing), which costs $255 a month for 2,500 contacts or $375 for 5,000, both billed yearly.
 
 ### Claritia
 

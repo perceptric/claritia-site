@@ -165,7 +165,7 @@ The free plan covers three channels, with up to ten scheduled posts for each. Bu
 
 Buffer charges for channels instead of people. A channel is one social account, such as an Instagram profile or a Facebook page. The Team plan costs $12 a month for each channel and allows unlimited users and approvals, so four channels cost $48 whether three people use them or ten. The price goes up when you add networks. Buffer is also made for social media only, so articles and newsletters would have to be written and sent somewhere else.
 
-**Price:** $48 a month for four channels on Team. We compare Buffer with a close competitor in [Metricool vs Buffer](/blog/metricool-vs-buffer).
+**Price:** $48 a month for four channels on Team.
 
 ### 7. Simplified
 

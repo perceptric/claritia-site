@@ -236,7 +236,7 @@ Its main strength is adapting one piece of content for other channels. Suppose y
 
 If email is the only thing you write, most of that range goes unused, and you'd pay for it every month.
 
-The plans also suit individuals more than teams. Pro is for one person. Adding a colleague requires the Business plan, which has no public price, so you'd have to talk to sales before you know what it costs. Our [Jasper pricing guide](/blog/jasper-pricing) explains the plans in detail.
+The plans also suit individuals more than teams. Pro is for one person. Adding a colleague requires the Business plan, which has no public price, so you'd have to talk to sales before you know what it costs.
 
 **Pros:**
 - Keeps your voice, products and audiences

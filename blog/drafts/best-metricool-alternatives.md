@@ -98,7 +98,7 @@ The paid plans follow the same idea. You pay for each channel, which is Buffer's
 
 - **Better than Metricool for:** simple planning, and adding colleagues without changing the price.
 - **Weaker for:** ad reports and competitor tracking, which aren't on its plan page.
-- **Price:** $6 a channel alone, or $12 a channel with a team. Our [Metricool and Buffer comparison](/blog/metricool-vs-buffer) looks at each feature.
+- **Price:** $6 a channel alone, or $12 a channel with a team.
 
 ### 3. Social Champ
 

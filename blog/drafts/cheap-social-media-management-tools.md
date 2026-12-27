@@ -155,8 +155,6 @@ The change from the free plan to a paid one needs some attention. When you upgra
 
 The same applies when you add a person. Essentials includes one login, so a second person means moving to the Team plan, and Team costs $12 per account. With 5 accounts, the bill goes from $30 to $60. In return, you can add as many people as you like without paying more, so Team is better value for a group than for a pair.
 
-Our [guide to Buffer's prices](/blog/buffer-pricing) has the totals at every size.
-
 **Pros:**
 - A free plan that works for a small business
 - Very easy to learn
@@ -241,7 +239,7 @@ The free plan covers 3 accounts for one person and stops at 15 scheduled posts, 
 
 It charges by brand. One brand means one profile on each network, so a business with a single Instagram account, a single Facebook Page and so on counts as one. The Starter plan includes 5 brands for $25. That's more than one business needs, but it's good value if you run two shops with separate Instagram accounts or have a second business.
 
-Two networks don't follow this simple pricing. LinkedIn isn't on the free plan, so you have to pay to connect it. X costs $10 more a month for each account, even on a paid plan, which raises Starter from $25 to $35. Our guide to [Metricool pricing](/blog/metricool-pricing) explains both.
+Two networks don't follow this simple pricing. LinkedIn isn't on the free plan, so you have to pay to connect it. X costs $10 more a month for each account, even on a paid plan, which raises Starter from $25 to $35.
 
 If you work with a team, look at the Advanced plan. Team roles and approvals start there, at $67 a month.
 
@@ -309,8 +307,6 @@ If you're on a free plan now, stay on it until a specific limit stops you. Runni
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to see whether one plan can replace your social media, email and form tools. You can test it for 30 days without a card.
 
 ## FAQs about cheap social media management tools
-
-
 
 ### What is the cheapest social media management tool?
 

@@ -166,7 +166,7 @@ Take a team of 12 that looks after three clients. In SocialPilot, the Agency pla
 
 **Where it falls short:** the advantage disappears when you have more clients. Our example agency with eight of them would pay $299, more than double SocialPilot's price. You'd lose Pinterest as well.
 
-**Price:** $99 for three clients, $199 for seven and $299 for 15. Our [Sendible price guide](/blog/sendible-pricing) explains each plan.
+**Price:** $99 for three clients, $199 for seven and $299 for 15.
 
 ### 7. Vista Social
 

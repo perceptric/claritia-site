@@ -141,7 +141,7 @@ If you regret the decision, contact MailerLite as soon as you can. You have the 
 
 ## Should you switch from MailerLite to another tool?
 
-If you're leaving because of the price, check it against the alternatives first. MailerLite is inexpensive for a small list. Its Comfort plan costs $19 a month for 1,000 subscribers and $49 for 5,000, [billed monthly](https://www.mailerlite.com/pricing) and read on December 22, 2026. Our own product, Claritia, costs $49 a month for up to 2,500 people and $59 for 5,000, if each person gets four emails a month. It only becomes cheaper from about 10,000 people. You may also find a cheaper way to stay in our [guide to MailerLite's plans](/blog/mailerlite-pricing).
+If you're leaving because of the price, check it against the alternatives first. MailerLite is inexpensive for a small list. Its Comfort plan costs $19 a month for 1,000 subscribers and $49 for 5,000, [billed monthly](https://www.mailerlite.com/pricing) and read on December 22, 2026. Our own product, Claritia, costs $49 a month for up to 2,500 people and $59 for 5,000, if each person gets four emails a month. It only becomes cheaper from about 10,000 people.
 
 A better reason to switch is that the tool no longer fits the way you work. The yoga teacher, for example, announces each new class three times: once in an email, once on Instagram and once on Facebook. She writes nearly the same text for each and copies it between three tools. In Claritia, she'd describe the class once and get the email, the posts for LinkedIn, Instagram, X or Facebook, and a sign-up form as drafts. They're planned on one calendar, and nothing goes out until she approves it.
 

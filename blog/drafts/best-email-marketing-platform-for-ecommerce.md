@@ -205,7 +205,7 @@ It can send cart reminders too, but with a condition. The [cart trigger](https:/
 
 The number of connections is the reason to choose it. Some stores are only one part of a business. A spice shop might also run a café, teach cooking classes and sell at a market. Its customers then come from four places, and only one of them is the online store. Mailchimp can bring them into one list, so a person who attended a class can hear about a new product.
 
-If the online store is your whole business, that advantage doesn't apply, and the price is hard to justify. At 20,000 contacts, Mailchimp Standard costs $285 a month, while Omnisend, which is made for stores, costs $276 for a slightly larger list. Our [Klaviyo vs Mailchimp](/blog/klaviyo-vs-mailchimp) comparison looks at how it performs against the other large platform.
+If the online store is your whole business, that advantage doesn't apply, and the price is hard to justify. At 20,000 contacts, Mailchimp Standard costs $285 a month, while Omnisend, which is made for stores, costs $276 for a slightly larger list.
 
 If you choose Mailchimp, archive people when they unsubscribe. Until you do, they count toward your bill even though you can't email them.
 
@@ -234,7 +234,7 @@ For a new store, this is enough to learn from. You can send a few emails, see wh
 
 The limit arrives sooner than many owners expect. Once you've used the 200 emails, newsletters and promotional automations stop until the next month or until you upgrade. If that happens in the first week of December, you lose the most useful weeks of the year. Compare your list size with the limit before each busy period.
 
-It's also difficult to plan the cost of upgrading, because the help pages we read don't show the prices of the paid plans. Our guide to [Wix Email Marketing pricing](/blog/wix-email-marketing-pricing) explains how to find the price in your account.
+It's also difficult to plan the cost of upgrading, because the help pages we read don't show the prices of the paid plans.
 
 **Pros:**
 - Already in your dashboard

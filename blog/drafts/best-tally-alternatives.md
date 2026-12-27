@@ -33,7 +33,7 @@ Before you compare other tools, check whether the feature you want is already on
 - Answers from people who started and didn't finish
 - Your own web address and custom CSS, which lets you change the design with code
 
-If the feature you want is on this list, Pro is probably the simplest solution, and our [Tally pricing guide](/blog/tally-pricing) explains when each one is worth paying for. If it isn't on the list, no Tally plan will help, and another tool is the right place to look.
+If the feature you want is on this list, Pro is probably the simplest solution. If it isn't on the list, no Tally plan will help, and another tool is the right place to look.
 
 [![Tally's homepage](/assets/blog/tools/tally.webp)](https://tally.so/)
 

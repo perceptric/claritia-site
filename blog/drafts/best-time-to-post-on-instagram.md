@@ -259,8 +259,6 @@ For the two-week test, you'd use the second step to set your own times, because 
 - Claritia doesn't publish to TikTok, YouTube, Pinterest or Threads.
 - If you only need to schedule Instagram posts, a simple scheduler costs less. See our list of [Buffer alternatives](/blog/best-buffer-alternatives).
 
-Larger teams can also read our comparison of [Sprout Social and Hootsuite](/blog/sprout-social-vs-hootsuite).
-
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to plan your eight test posts on one calendar and have them published at the times you choose.
 
 ## Conclusion

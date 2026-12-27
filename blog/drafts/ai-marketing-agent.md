@@ -386,7 +386,7 @@ The seven here start between $16 and $99 a month. Check what the price counts, b
 
 ### Is an AI marketing agent better than an agency?
 
-They solve different problems. An agent needs your time and direction, while an agency brings its own. We compare them by budget and goals in [AI agency or AI tool](/blog/ai-marketing-agency).
+They solve different problems. An agent needs your time and direction, while an agency brings its own. If nobody on your team has an hour a week to give direction, an agency is usually the better choice.
 
 ### Where can you learn how AI marketing agents work?
 

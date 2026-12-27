@@ -111,7 +111,7 @@ Most automations send the same emails to everyone. Sometimes that isn't enough. 
 
 [![ActiveCampaign's homepage](/assets/blog/tools/activecampaign.webp)](https://www.activecampaign.com/)
 
-**What you give up:** landing pages and AI writing, if you choose Starter. GetResponse Starter includes both. In ActiveCampaign they begin with Plus, which costs $95 a month for 2,500 contacts, billed yearly. Starter also has only one login. Our [ActiveCampaign pricing guide](/blog/activecampaign-pricing) explains what else can raise the bill.
+**What you give up:** landing pages and AI writing, if you choose Starter. GetResponse Starter includes both. In ActiveCampaign they begin with Plus, which costs $95 a month for 2,500 contacts, billed yearly. Starter also has only one login.
 
 ### 6. Systeme.io
 
@@ -135,7 +135,7 @@ GetResponse charges for everyone on your list, also in a month when you send not
 
 [![Brevo's homepage](/assets/blog/tools/brevo.webp)](https://www.brevo.com/)
 
-**What you give up:** unlimited emails and most of your landing pages, because Standard includes one. The price for more than 5,000 emails only appears in the calculator on Brevo's page. Before you open it, multiply your contacts by the number of emails you send each month, and enter that number. Our [Brevo and Mailchimp comparison](/blog/brevo-vs-mailchimp) explains this in more detail.
+**What you give up:** unlimited emails and most of your landing pages, because Standard includes one. The price for more than 5,000 emails only appears in the calculator on Brevo's page. Before you open it, multiply your contacts by the number of emails you send each month, and enter that number.
 
 ## Example of a follow-up email automation
 

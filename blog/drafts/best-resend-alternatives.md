@@ -50,7 +50,7 @@ pop: pen | June wants to change two words | She has to wait until Sam is free
 
 The change June wants would take a minute if she could make it herself. Because it has to go through Sam, it waits behind his other work, and each small improvement costs two people's time. After a few weeks, June is likely to stop asking, and the welcome email stays as it was.
 
-That is the problem most of this list tries to solve. If your concern is the size of the bill and not who can edit the emails, our [Resend pricing guide](/blog/resend-pricing) covers the numbers in more depth.
+That is the problem most of this list tries to solve.
 
 ## How much do Resend alternatives cost?
 
@@ -172,7 +172,7 @@ The cost of having so many features is a long menu. Anyone used to Resend's smal
 
 Brevo is a strong fit for small teams that want automation from $18 a month and don't need many logins. Look elsewhere if you'll soon pass 150,000 emails a month. The next plan after Standard is Professional, at $499, and that is a large step for a small company to take at once.
 
-**Price:** Starter is $9 a month and Standard is $18, both for 5,000 emails. Automation starts on Standard. To see how it performs as a newsletter tool, read [Brevo vs Mailchimp](/blog/brevo-vs-mailchimp).
+**Price:** Starter is $9 a month and Standard is $18, both for 5,000 emails. Automation starts on Standard.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to plan a launch with its emails, posts and sign-up form together.
 
@@ -232,7 +232,7 @@ There is a reason for the gap, and it decides who benefits from it. SendGrid's p
 
 The strong fit is a big list that hears from you now and then. Look elsewhere if you want a lasting free plan, because the trial ends after 60 days, or if you want low-cost automation, because that starts at $60 a month.
 
-**Price:** $19.95 for 50,000 app emails, plus $15 or more for newsletters. The full comparison is in [Resend vs SendGrid](/blog/resend-vs-sendgrid).
+**Price:** $19.95 for 50,000 app emails, plus $15 or more for newsletters.
 
 ## 6. Mailjet
 
@@ -351,7 +351,7 @@ No. Its newsletter plan has unlimited sends, so it's good value if you email peo
 
 ### Are Mailgun and Amazon SES good Resend alternatives?
 
-They're strong choices if you only need sending. This list is for teams that also do marketing, so we left them out. Mailgun is covered in our [SendGrid vs Mailgun](/blog/sendgrid-vs-mailgun) comparison.
+They're strong choices if you only need sending. This list is for teams that also do marketing, so we left them out.
 
 ## Get started with Claritia
 

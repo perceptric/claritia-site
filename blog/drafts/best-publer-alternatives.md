@@ -163,7 +163,7 @@ It keeps the data for longer as well. On paid plans you can look back over every
 
 **Where it falls short:** team roles and approvals are only on the Advanced plan, which is $67 a month and has room for 15 brands. The escape room has one brand, so it would be paying for a lot of space it doesn't use. X costs $10 more for each account.
 
-**Price:** $67 a month for a team, or $25 on Starter for someone who works alone. Our [guide to Metricool's prices](/blog/metricool-pricing) shows where each extra charge appears.
+**Price:** $67 a month for a team, or $25 on Starter for someone who works alone.
 
 ## The best free Publer alternative
 

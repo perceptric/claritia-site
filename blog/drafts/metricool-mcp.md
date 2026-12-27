@@ -243,4 +243,4 @@ Connect one brand and spend the first week only asking questions. You'll learn w
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** when you're ready for a form and an email to go with those posts.
 
-If you're still choosing a scheduling tool, read our [Metricool vs Buffer](/blog/metricool-vs-buffer) comparison. If you build your own apps, the [Resend MCP guide](/blog/resend-mcp) explains the same kind of connection for email.
+If you build your own apps, the [Resend MCP guide](/blog/resend-mcp) explains the same kind of connection for email.

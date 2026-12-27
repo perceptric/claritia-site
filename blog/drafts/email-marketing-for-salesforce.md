@@ -120,8 +120,6 @@ The page doesn't say how often the data syncs or which records are included. Bot
 - 5,000 contacts: $375 a month
 - 10,000 contacts: $589 a month
 
-For the other plans, see our [ActiveCampaign pricing guide](/blog/activecampaign-pricing).
-
 ### 3. Mailchimp
 
 [![Mailchimp's homepage](/assets/blog/tools/mailchimp.webp)](https://mailchimp.com/)

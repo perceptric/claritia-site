@@ -138,7 +138,7 @@ It works from events. When someone starts a trial, your app sends Loops an event
 
 Your developer only sets up the events. After that, colleagues can edit the wording in a visual editor.
 
-The price depends on subscribed contacts, so think about who those people are in your product. If 4,000 paying customers read your newsletter, $49 a month is a small cost. A product with 40,000 free users on its newsletter is in a different position, because each of them counts the same as a paying customer. Loops doesn't publish prices above 5,000 contacts. Our [Loops pricing guide](/blog/loops-pricing) explains how to estimate the cost.
+The price depends on subscribed contacts, so think about who those people are in your product. If 4,000 paying customers read your newsletter, $49 a month is a small cost. A product with 40,000 free users on its newsletter is in a different position, because each of them counts the same as a paying customer. Loops doesn't publish prices above 5,000 contacts.
 
 **Pros:**
 - Every feature is on every plan, including the free one
@@ -197,7 +197,7 @@ In a large company, this separation is useful. The engineering team can manage r
 
 In a small team, the same people have to set up and pay for both. The marketing prices also need a careful look. The plan that starts at $15 [doesn't include automation](https://www.twilio.com/en-us/products/marketing-campaigns/pricing), so a trial series or a welcome series requires the plan that starts at $60. Compare that price, not the lower one, if you need automatic emails.
 
-There's one thing to set up on the first day. The Essentials plan only lets you search back three days, and customers often report a missing email later than that. SendGrid can send each delivery event to your system through a webhook. If you store those events yourself, you can still answer the question after the three days have passed. Our [SendGrid pricing guide](/blog/sendgrid-pricing) covers every tier.
+There's one thing to set up on the first day. The Essentials plan only lets you search back three days, and customers often report a missing email later than that. SendGrid can send each delivery event to your system through a webhook. If you store those events yourself, you can still answer the question after the three days have passed.
 
 **Pros:**
 - Published prices up to 2.5 million emails a month
@@ -350,4 +350,4 @@ You need one for the initial setup. After that, it depends on the tool. In Loops
 
 ### Which email API is best if I only send app emails?
 
-Choose Resend for a quick setup or Amazon SES for the lowest price. Postmark and Mailgun also focus on app email. If you're considering Brevo, which counts both kinds of email toward one allowance, see our [Resend vs Brevo](/blog/resend-vs-brevo) comparison.
+Choose Resend for a quick setup or Amazon SES for the lowest price. Postmark and Mailgun also focus on app email. Brevo counts both kinds of email toward one allowance, so keep that in mind if you're considering it.

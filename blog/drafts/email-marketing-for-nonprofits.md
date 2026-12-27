@@ -290,7 +290,7 @@ For 2,500 contacts, the paid plans cost between $14.50 and $49 a month. You'll n
 
 If your list has up to 2,500 contacts, start with EmailOctopus's free plan. It includes 10,000 emails a month, which is four emails to 2,500 people, and even December in our calendar doesn't need more than that. It has one login and adds the EmailOctopus logo to your emails. The pricing page doesn't make clear whether automations are included, so confirm that it can send your thank-you email automatically. If it can't, the thank-you depends on someone doing it by hand within the hour, and a paid plan elsewhere may be worth the money.
 
-If you already use Mailchimp and don't want to move, [request the discount](https://mailchimp.com/help/about-nonprofit-discount/) before you pay, because it doesn't apply to past payments. If you're deciding between Mailchimp and MailerLite, see our [comparison of the two](/blog/mailerlite-vs-mailchimp).
+If you already use Mailchimp and don't want to move, [request the discount](https://mailchimp.com/help/about-nonprofit-discount/) before you pay, because it doesn't apply to past payments.
 
 Claritia is the most expensive tool in the table for 2,500 contacts. It charges by the number of emails you send, so the price depends on your calendar. With 5,000 contacts and the calendar above, you would pay $49 in most months, when one or two emails go out, and $59 in November and December. The next section explains when that is worth paying and when it isn't.
 

@@ -160,7 +160,7 @@ None of its plans limit how many emails you send. For the garden center, that me
 [![Flodesk's homepage](/assets/blog/tools/flodesk.webp)](https://flodesk.com/)
 
 - **Good for:** photographers, makers and coaches with a growing list.
-- **Price:** the Email plan is $46 a month, or $38 billed yearly, at any list size. The details are in our [Flodesk pricing guide](/blog/flodesk-pricing).
+- **Price:** the Email plan is $46 a month, or $38 billed yearly, at any list size.
 - **Where it falls short:** the free plan is for forms and landing pages, and it doesn't include sending. The page doesn't mention exit intent, and we couldn't tell which plan has A/B tests.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to draft a popup and its first email together, in your own colors.

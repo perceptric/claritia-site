@@ -133,7 +133,7 @@ Loomly is one of the best deals in the table for an agency of exactly this size.
 
 The trouble comes with the next step. A fourth colleague or a 13th account moves you to a plan at $332, with nothing in between. One new client would therefore add $267 a month to your costs, which may be more than that client brings you at first. Loomly suits an agency that has decided to stay small, and it's a risk for one that hopes to grow.
 
-X isn't on its integrations page. Replies to comments are listed, but the page didn't make clear to us whether they're part of Starter, so confirm that with their team. Our [guide to Loomly's prices](/blog/loomly-pricing) has the details.
+X isn't on its integrations page. Replies to comments are listed, but the page didn't make clear to us whether they're part of Starter, so confirm that with their team.
 
 **Cost:** $65 a month, or $49 billed yearly.
 

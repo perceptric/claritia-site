@@ -63,8 +63,6 @@ Before you look at the alternatives, check that moving would help you. Flodesk i
 
 You also don't need to leave to get automation. Both paid plans include automated emails, so you can build a welcome series where you are.
 
-Our [Flodesk pricing guide](/blog/flodesk-pricing) explains when each plan is worth its price.
-
 ## The 8 best Flodesk alternatives
 
 Claritia is our own product, and it's listed first. We know the other seven from their public pages and haven't tested them by hand.
@@ -271,8 +269,6 @@ The price needs more attention than Flodesk's. It's $20 a month for 500 contacts
 - Unsubscribed people count until you archive them
 
 **Pricing:** $20 a month for 500 contacts on Standard and $45 for 1,500.
-
-Our [Flodesk vs Mailchimp](/blog/flodesk-vs-mailchimp) comparison covers this pair in more detail.
 
 ## How to switch from Flodesk to another tool
 

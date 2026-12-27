@@ -38,7 +38,7 @@ But the studio also wants to take part in conversations on X, and to announce it
 
 On [Later's Starter plan](https://later.com/pricing/), you can publish 30 posts a month to each profile. That is about one a day, and it sounds like enough until you do post every day and the month has 31 of them. The Growth plan allows 180. Unlimited posts begin on Scale, which costs $82.50 a month when you pay for a year.
 
-Starter also has room for only one person. If someone joins you, you have to move to Growth even if you post very little. Our [guide to Later's prices](/blog/later-pricing) explains when each plan makes sense, so read that first if cost is your main concern. You may find that you only need a different plan.
+Starter also has room for only one person. If someone joins you, you have to move to Growth even if you post very little. If cost is your main concern, compare the plans on Later's own page first. You may find that you only need a different plan.
 
 ## The 8 best Later alternatives compared
 

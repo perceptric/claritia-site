@@ -170,7 +170,7 @@ Your price depends on the highest number of contacts you had at any time during 
 
 Suppose the literacy charity has cleaned up its list and starts December with 4,700 contacts. Its appeal goes well, and 800 new people are added. The charity now has 5,500 contacts, which is 500 over the 5,000 tier. In January, 600 people leave, and the count is back below the limit. The December bill stays the same, because the highest count that month was 5,500.
 
-The way to avoid extra charges is to make room before the peak. Archive unused contacts in November, so the new supporters take up the space of people you no longer write to, and check your count every week during the campaign. Our [Mailchimp pricing guide](/blog/mailchimp-pricing) explains the additional charges in more detail.
+The way to avoid extra charges is to make room before the peak. Archive unused contacts in November, so the new supporters take up the space of people you no longer write to, and check your count every week during the campaign.
 
 ## Other email tools with nonprofit discounts
 

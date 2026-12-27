@@ -149,7 +149,7 @@ There are two limits to consider. The Email plan is for one person, so a studio 
 - One login on the Email plan
 - No email sending on the free plan
 
-**Pricing:** $46 a month at any list size, or $38 a month paid yearly. Our [Flodesk pricing guide](/blog/flodesk-pricing) explains what each plan leaves out.
+**Pricing:** $46 a month at any list size, or $38 a month paid yearly.
 
 ### 4. Loops
 

@@ -50,7 +50,7 @@ $1,512 | more over a year
 
 ActiveCampaign may sell extra users for less than that. Its page doesn't show the price, so ask before you leave. If the answer is reasonable, you may not need the rest of this guide.
 
-The second reason is how the features are divided between the plans. AI writing and landing pages start at Plus. Conditional content, which shows different text to different people in one email, starts at Pro, and so does predictive sending, which picks the best time to email each person. The sales pipeline is a paid add-on from Plus up. As a result, you can end up paying for a whole plan to get one feature. Our [ActiveCampaign pricing guide](/blog/activecampaign-pricing) covers every size and plan.
+The second reason is how the features are divided between the plans. AI writing and landing pages start at Plus. Conditional content, which shows different text to different people in one email, starts at Pro, and so does predictive sending, which picks the best time to email each person. The sales pipeline is a paid add-on from Plus up. As a result, you can end up paying for a whole plan to get one feature.
 
 ## How many automations do you need?
 
@@ -454,7 +454,7 @@ You can't download one and open it in another tool. Omnisend will rebuild yours 
 
 ### Is Mailchimp a good ActiveCampaign alternative?
 
-It can be, if your campaigns are simple. Choose the Standard plan, because Essentials stops at four steps per automation. Our [ActiveCampaign vs Mailchimp](/blog/activecampaign-vs-mailchimp) comparison covers both in detail.
+It can be, if your campaigns are simple. Choose the Standard plan, because Essentials stops at four steps per automation.
 
 ## Get started with Claritia
 

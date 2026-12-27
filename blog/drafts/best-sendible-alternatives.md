@@ -159,7 +159,7 @@ Before you count your clients, count their locations. A brand holds one Google B
 - Each X account costs $10 a month
 - A client with several Google locations uses several brands
 
-**Cost with five clients:** $67 a month, or $117 if all five are on X. Our [Metricool price guide](/blog/metricool-pricing) covers the other plans.
+**Cost with five clients:** $67 a month, or $117 if all five are on X.
 
 ## 4. Pallyy
 
@@ -245,7 +245,7 @@ The limit is the number of accounts. The plan stops at 25, which is six clients 
 
 If you charge clients for looking after their reviews, the tool is part of a service you sell, and $449 can be reasonable. If you only publish posts, you'd be paying for features that nobody opens.
 
-The number of people decides the plan. Four people need Scale, but three fit on Advanced at $199. If your agency has four, ask for the price of one extra seat on Advanced before you accept the larger plan. Our [Vista Social price guide](/blog/vista-social-pricing) lists every add-on.
+The number of people decides the plan. Four people need Scale, but three fit on Advanced at $199. If your agency has four, ask for the price of one extra seat on Advanced before you accept the larger plan.
 
 **Pros:**
 

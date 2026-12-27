@@ -145,7 +145,7 @@ Each section covers the same four points: how the tool makes the page, how it ha
 
 **What you'd miss from Leadpages:** detailed figures. Flodesk shows results, but we saw no heatmaps in its feature list. The Email plan also has only one seat, so it doesn't solve that problem if it's your reason for leaving.
 
-**Good for:** photographers, planners and makers, whose customers judge the work by how the page looks. Our [Flodesk pricing guide](/blog/flodesk-pricing) explains its plans.
+**Good for:** photographers, planners and makers, whose customers judge the work by how the page looks.
 
 ### 7. AWeber
 
@@ -173,7 +173,7 @@ Each section covers the same four points: how the tool makes the page, how it ha
 
 **What you'd miss from Leadpages:** about $15 a month, compared with the $82 pair at this list size, and the simplicity of a tool that only makes pages. For one sign-up form, ClickFunnels is far more than you need.
 
-**Good for:** businesses that sell in several steps. We compare the two in detail in [Leadpages vs ClickFunnels](/blog/leadpages-vs-clickfunnels).
+**Good for:** businesses that sell in several steps.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to build the page for your next class or event and see the reply it sends.
 

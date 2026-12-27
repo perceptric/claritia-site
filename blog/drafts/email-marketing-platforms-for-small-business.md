@@ -189,7 +189,7 @@ Think of a roofer with 4,000 past customers. People rarely need a new roof, so t
 
 Before you import your list, ask how many contacts your plan allows. The Starter summary mentions 500 contacts and doesn't explain what happens above that. The answer decides whether Brevo is as cheap for you as it looks.
 
-Think about your growth as well. The next plan after Standard is Professional, at $499 a month. Our [Brevo pricing guide](/blog/brevo-pricing) explains each step.
+Think about your growth as well. The next plan after Standard is Professional, at $499 a month.
 
 **Pros:**
 - The price is based on the emails you send
@@ -302,7 +302,7 @@ Before you sign up, look at how it counts contacts. When someone unsubscribes, t
 
 This makes growth expensive. Mailchimp Standard has the largest price increase in our comparison, from $60 at 2,500 people to $100 at 5,000. Some of that increase may come from people who no longer receive your emails.
 
-If you use Mailchimp, set a monthly reminder to archive unsubscribed contacts. Our [Mailchimp pricing guide](/blog/mailchimp-pricing) shows how much this saves.
+If you use Mailchimp, set a monthly reminder to archive unsubscribed contacts.
 
 **Pros:**
 - 300+ integrations

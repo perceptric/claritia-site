@@ -182,7 +182,7 @@ You can run a marketing calendar without paying, as long as you accept some manu
 - **ClickUp Free with Buffer Free.** You plan in the first and publish to three accounts from the second. Buffer's free plan is for one person, so decide who does the publishing.
 - **Trello Free with Meta Business Suite.** [Trello](https://trello.com/pricing) is free for up to ten people, though its calendar view is on Premium at $12.50 each. Meta's tool posts to Facebook and Instagram at no cost.
 
-The work is in keeping the two in step. If the launch moves from Thursday to Friday, you change the date in the planner, and then you have to remember to change it in the scheduler too. With three posts a week, that is easy to manage. Once you're posting most days, a mistake becomes likely, and a paid scheduler is usually worth it. Our [Buffer price guide](/blog/buffer-pricing) shows what the next step up would cost.
+The work is in keeping the two in step. If the launch moves from Thursday to Friday, you change the date in the planner, and then you have to remember to change it in the scheduler too. With three posts a week, that is easy to manage. Once you're posting most days, a mistake becomes likely, and a paid scheduler is usually worth it.
 
 ## When to stay with CoSchedule
 

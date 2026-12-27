@@ -154,7 +154,7 @@ If those limits become a problem, the Pro plan costs $20 a month at 2,500 subscr
 
 This suits businesses whose customers decide by looking. A florist or a baker needs large, well-placed photos, and in many editors it takes a long time to arrange them. If nobody on your team is a designer, starting from a good layout saves that time in every issue.
 
-The pricing works differently from most of the other tools. The Email plan costs $46 a month for any list size, so 2,500 readers cost the same as 25,000. For a small list, this is expensive, because you pay the same as someone with ten times as many readers. For a large list, it's good value, and the bill doesn't rise when a campaign brings in new subscribers. Our [Flodesk pricing guide](/blog/flodesk-pricing) shows the size at which the flat price pays off.
+The pricing works differently from most of the other tools. The Email plan costs $46 a month for any list size, so 2,500 readers cost the same as 25,000. For a small list, this is expensive, because you pay the same as someone with ten times as many readers. For a large list, it's good value, and the bill doesn't rise when a campaign brings in new subscribers.
 
 The Email plan has one login. It works well when one person writes, designs and sends the newsletter. If several people are involved, you'd need the $99 plan, which has three.
 
@@ -421,4 +421,4 @@ Yes. Keep your business newsletter where it is and open a free Substack for the 
 
 ### Which is better for newsletters, beehiiv or Mailchimp?
 
-beehiiv is better if the newsletter is your product. Mailchimp is better if you run a business that also needs automations and many app connections. See our comparison of [beehiiv vs Mailchimp](/blog/beehiiv-vs-mailchimp).
+beehiiv is better if the newsletter is your product. Mailchimp is better if you run a business that also needs automations and many app connections.

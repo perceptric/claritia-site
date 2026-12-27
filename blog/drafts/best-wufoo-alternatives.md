@@ -172,7 +172,7 @@ Choose [Cognito Forms](https://www.cognitoforms.com/) if what the form does matt
 [![Cognito Forms, home page](/assets/blog/tools/cognito-forms.webp)](https://www.cognitoforms.com/)
 
 - **The look:** its pricing page says little about design. Build one form on the free plan and decide for yourself.
-- **Price:** $19 a month for Pro with one user, or $49 for Team with five. The [Cognito Forms pricing guide](/blog/cognito-forms-pricing) explains each plan.
+- **Price:** $19 a month for Pro with one user, or $49 for Team with five.
 - **Where it falls short:** as soon as two people need a login, you need Team.
 
 ## When to stay with Wufoo

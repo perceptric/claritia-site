@@ -439,7 +439,7 @@ Among the tools here with comments, private messages and approvals together, two
 
 ### Is Hootsuite cheaper than Sprout Social?
 
-Yes for a team, though it also charges for each person. Its Standard plan is $99 a user each month, billed yearly, so three people pay $297. Our [Sprout Social and Hootsuite comparison](/blog/sprout-social-vs-hootsuite) has the details.
+Yes for a team, though it also charges for each person. Its Standard plan is $99 a user each month, billed yearly, so three people pay $297.
 
 ### Do I lose followers or old posts if I leave Sprout Social?
 

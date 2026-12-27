@@ -147,7 +147,7 @@ The low price belongs to the Standard plan, which covers newsletters, A/B tests 
 
 - Store follow-ups and branching workflows need Professional
 
-**Cost:** $31 a month for 5,000 contacts on Standard. Our [Zoho Campaigns pricing guide](/blog/zoho-campaigns-pricing) compares both plans.
+**Cost:** $31 a month for 5,000 contacts on Standard.
 
 ### 3. MailerLite
 
@@ -261,7 +261,7 @@ The limits are in the smaller plans. Standard includes one landing page. Access 
 - One landing page on Standard
 - It isn't clear from the page how many people can use the smaller plans
 
-**Cost:** from $9 a month for 5,000 emails. Our [Brevo pricing guide](/blog/brevo-pricing) has more detail.
+**Cost:** from $9 a month for 5,000 emails.
 
 ## How to back up your Moosend account
 

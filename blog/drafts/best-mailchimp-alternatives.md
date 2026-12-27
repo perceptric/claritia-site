@@ -39,7 +39,7 @@ $480 | saved over a year
 
 The 450 people who left are what pushed the gym over the line. Once they're archived, the gym is back under 2,500 and saves $40 every month.
 
-To see whether this would work for you, open the audience page in Mailchimp and compare your subscribed contacts with your total. If the difference takes you below a price level, archive first and look at the new bill. You may be happy with it and not need the rest of this guide. Our [Mailchimp pricing guide](/blog/mailchimp-pricing) lists every level and covers the other charges that can appear.
+To see whether this would work for you, open the audience page in Mailchimp and compare your subscribed contacts with your total. If the difference takes you below a price level, archive first and look at the new bill. You may be happy with it and not need the rest of this guide.
 
 If the price is still too high after the cleanup, or if you need something Mailchimp doesn't do well, the comparison below is the next step.
 
@@ -90,8 +90,6 @@ It still charges by subscribers, but people who unsubscribe leave the count by t
 
 **Where it falls short:** it connects to about 130 apps, which is fewer than Mailchimp, and we found no marketing texts on its plans. If your newsletter depends on a booking system or a till, search for it in MailerLite's directory before you do anything else.
 
-We compare the two in more detail in [MailerLite vs Mailchimp](/blog/mailerlite-vs-mailchimp).
-
 ## 3. EmailOctopus
 
 [EmailOctopus](https://emailoctopus.com/) does less than Mailchimp and charges less for it. It covers newsletters, forms and basic automations. If that describes everything you do in Mailchimp today, you're paying for a lot of tools that you never open.
@@ -129,8 +127,6 @@ The other reason people choose it is design. Its templates are a large part of t
 [![Brevo's homepage](/assets/blog/tools/brevo.webp)](https://www.brevo.com/)
 
 **Where it falls short:** the cheapest plan leaves out a lot. Starter begins at $9 a month, has no automation and puts Brevo's logo on your emails unless you pay to remove it. Most teams coming from Mailchimp will want Standard, from $18, which has automation and no logo. As we saw above, the public page only shows prices for the smallest volumes, so get the price for your own number of emails first.
-
-We go through both tools in [Brevo vs Mailchimp](/blog/brevo-vs-mailchimp).
 
 ## 7. ActiveCampaign
 

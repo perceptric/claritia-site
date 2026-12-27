@@ -240,7 +240,7 @@ When you need more, the Essentials plan costs $6 per account. It adds first comm
 
 [Reels and Stories](https://buffer.com/instagram) can publish automatically as well, on one condition. You need a professional Instagram account, which means a business or creator account. With a personal profile, Buffer can only send reminders. Switching is free, so do it before you test any scheduler. Music and stickers also turn a post into a reminder.
 
-Buffer has no DMs in its inbox. If your customers mostly leave comments, that won't affect you. If they book by private message, choose Pallyy, Planoly or Sendible. To compare it with Later in more detail, see [Buffer vs Later](/blog/buffer-vs-later).
+Buffer has no DMs in its inbox. If your customers mostly leave comments, that won't affect you. If they book by private message, choose Pallyy, Planoly or Sendible.
 
 **Pros:**
 - Free for 3 accounts
@@ -348,8 +348,6 @@ When something doesn't work, consider how often you would use it. Rule out a too
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to draft an Instagram post with its email and booking form, and see which one your customers respond to.
 
 ## FAQs about Instagram scheduling tools
-
-
 
 ### Can you schedule Instagram posts for free?
 

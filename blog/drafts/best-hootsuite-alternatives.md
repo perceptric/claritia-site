@@ -50,8 +50,6 @@ The differences are large, but the tools don't include the same things, so read 
 
 Another way to compare them is by post. If the school publishes 40 posts a month, each one costs $7.43 with Hootsuite, $2 with Buffer and $1 with Zoho Social. This isn't a fair measure if you spend most of your time in the inbox, because then you're paying for the replies. If you mostly schedule posts, it shows how much of the price goes to features you don't open.
 
-Our [Hootsuite pricing guide](/blog/hootsuite-pricing) explains what each plan includes and at which points the price increases.
-
 ## How we chose these Hootsuite alternatives
 
 We looked at what each Hootsuite plan adds to the one below it. That is usually the reason people bought the plan, so it's also what a replacement has to do. Then we searched the other tools' plan pages for the same feature at a lower price.
@@ -90,7 +88,7 @@ Because the price follows the number of accounts, it's worth checking your own n
 
 **What you'd gain:** The bill is lower, and if your budget becomes tight, there's a free plan for three accounts to fall back on.
 
-**What you'd miss:** Very little at this level. The larger differences appear when you need an inbox for private messages or brand monitoring, and we describe those in [Hootsuite vs Buffer](/blog/hootsuite-vs-buffer).
+**What you'd miss:** Very little at this level. The larger differences appear when you need an inbox for private messages or brand monitoring.
 
 **Price:** [From $5 an account a month](https://buffer.com/pricing), billed yearly, or $6 paid monthly.
 
@@ -236,7 +234,7 @@ The price is the reason we can point to. Each new teammate costs at least $99 a 
 
 ### Which tool is most similar to Hootsuite?
 
-Vista Social is the most similar on this list, because it brings the inbox, reviews, reports and brand monitoring together. If you have a larger budget, read our [Sprout Social and Hootsuite comparison](/blog/sprout-social-vs-hootsuite) too.
+Vista Social is the most similar on this list, because it brings the inbox, reviews, reports and brand monitoring together.
 
 ### Can I pay for Hootsuite by the month?
 

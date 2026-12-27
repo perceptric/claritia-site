@@ -145,7 +145,7 @@ The comparison above assumes simple emails, such as a monthly schedule or a new 
 - **You work in finance, law or healthcare.** A wrong sentence can have legal consequences. You need a writer who knows the rules for your industry, followed by your own compliance review.
 - **Nobody has time to review drafts.** This one is less obvious. Software will wait for your approval for as long as it takes, and the drafts pile up. A person can call you, ask for ten minutes and keep the project moving.
 
-The line between the options isn't always sharp. Some agencies use AI for the drafts and charge less for production. Our guide to [AI marketing agencies](/blog/ai-marketing-agency) explains what to ask them.
+The line between the options isn't always sharp. Some agencies use AI for the drafts and charge less for production. Ask who checks each email before it goes out, and what they do when the AI gets a fact wrong.
 
 ## How to outsource email marketing
 

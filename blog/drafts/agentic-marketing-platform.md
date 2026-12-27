@@ -161,8 +161,6 @@ Its strength is follow-up that depends on what a contact does. A typical example
 
 The main limit is the number of people who can use it. Starter and Plus include one user each. A second login needs Pro, which costs $375 a month at 10,000 contacts, compared with $189 for Plus. If one person looks after all your email, this won't affect you. If two people share the work, the price of the second login is a large part of the decision.
 
-Our [ActiveCampaign and HubSpot comparison](/blog/activecampaign-vs-hubspot) covers the differences between the two in more detail.
-
 **Pros:**
 - Automation on every plan
 - Builds automations from a sentence
@@ -191,7 +189,7 @@ This is worth trying if your list is already in Mailchimp and you're thinking ab
 
 Check your plan before you start. The pricing page puts the chat connection and the AI writing on Standard and Premium, so they aren't available on Free or Essentials.
 
-Review your contacts as well, because they decide what you pay. Mailchimp counts people who unsubscribed toward your total until you archive them. On an older list, that can mean paying each month for people you're no longer allowed to email. Our [Mailchimp pricing guide](/blog/mailchimp-pricing) explains how archiving works and what else affects the bill.
+Review your contacts as well, because they decide what you pay. Mailchimp counts people who unsubscribed toward your total until you archive them. On an older list, that can mean paying each month for people you're no longer allowed to email.
 
 **Pros:**
 - Works from Claude or ChatGPT
@@ -286,7 +284,7 @@ The second is the effect of growth. The importer gains 5,000 contacts, and the m
 
 The third is in the last column. The importer has two kinds of customers, stored in two places, and none of the platforms would see both on the first day without some setup.
 
-For that reason, the choice depends on which customers bring in the revenue. If most of it comes from shoppers who order again, Klaviyo fits best, because it works from their orders. If it comes from the cafés, HubSpot is the better choice, because each café is a sales relationship. If the revenue comes from launches, such as a new harvest or a tasting box, we'd choose our own product, Claritia, because a launch needs several pieces at the same time. The [Klaviyo and HubSpot comparison](/blog/klaviyo-vs-hubspot) covers the first two in more depth.
+For that reason, the choice depends on which customers bring in the revenue. If most of it comes from shoppers who order again, Klaviyo fits best, because it works from their orders. If it comes from the cafés, HubSpot is the better choice, because each café is a sales relationship. If the revenue comes from launches, such as a new harvest or a tasting box, we'd choose our own product, Claritia, because a launch needs several pieces at the same time.
 
 ## How to choose an agentic marketing platform
 

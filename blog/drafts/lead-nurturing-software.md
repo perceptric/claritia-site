@@ -101,7 +101,7 @@ The method has limits. Claritia doesn't score contacts, record the pages they vi
 
 You get the most from it if you already know the path. Suppose you've sold the same service for years, and your customers always ask about price, then permits, and then need a month to think. You can build exactly that sequence, with the right answer waiting at each step. If you're still guessing what customers need, a detailed path only makes the guess more complicated, and a simpler tool will teach you more.
 
-The more advanced features are on Pro. One email can show different paragraphs to different people, and it can go out when each person is likely to read it. For 1,000 contacts, Pro costs $79 a month and Starter costs $15, so begin with Starter and upgrade when you have a clear use for those features. Our [ActiveCampaign pricing guide](/blog/activecampaign-pricing) lists every contact level.
+The more advanced features are on Pro. One email can show different paragraphs to different people, and it can go out when each person is likely to read it. For 1,000 contacts, Pro costs $79 a month and Starter costs $15, so begin with Starter and upgrade when you have a clear use for those features.
 
 **Pros:**
 - Automations with many steps on every plan

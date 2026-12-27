@@ -125,7 +125,7 @@ Posts and comments don't go to Zoho CRM, however, and that is the main differenc
 - Private messages aren't in the inbox
 - Every separate brand needs its own plan
 
-**Yearly price:** $39 a month, with 10,000 emails. As a comparison, Zoho Social Premium and [Zoho Campaigns](/blog/zoho-campaigns-pricing) Standard for 2,500 contacts cost $52.75 together.
+**Yearly price:** $39 a month, with 10,000 emails. As a comparison, Zoho Social Premium and Zoho Campaigns Standard for 2,500 contacts cost $52.75 together.
 
 ## 2. Social Champ
 
@@ -202,7 +202,7 @@ It costs four times as much as Zoho's Premium plan, so be sure that you need the
 - Four times the price of Zoho Social Premium
 - Each X profile adds $29 a month
 
-**Yearly price:** $160 a month on Advanced for three people. Our [Vista Social price guide](/blog/vista-social-pricing) explains the extras.
+**Yearly price:** $160 a month on Advanced for three people.
 
 ## 5. Loomly
 

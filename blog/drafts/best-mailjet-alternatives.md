@@ -98,7 +98,7 @@ The gain is in automation, which starts at $18 a month on Brevo's Standard plan 
 Compare the volumes before you decide, however. Brevo's $18 covers 5,000 emails, and Mailjet's $29 covers 15,000. For someone who sends a lot, the cheaper starting price may not stay cheaper.
 
 - **What you'd miss:** some room for landing pages, because the Standard plan includes only one. Emails on the Starter plan also carry Brevo's logo.
-- **Price:** $9 (Starter) or $18 (Standard) for 5,000 emails. Our [Brevo pricing guide](/blog/brevo-pricing) explains the steps for larger volumes.
+- **Price:** $9 (Starter) or $18 (Standard) for 5,000 emails.
 
 ## 3. Sender
 
@@ -161,7 +161,7 @@ It charges by subscriber, and Mailjet charges by email. Whether this helps you d
 The price depends on subscribers, and paid plans have no limit on emails. That suits an app that writes to a small number of people often. It suits you less if you have a large list that you rarely write to, because every subscriber counts whether you email them or not.
 
 - **What you'd miss:** a low price for a large, quiet list.
-- **Price:** free for up to 1,000 contacts and $49 a month for up to 5,000, as we explain in [Loops pricing](/blog/loops-pricing).
+- **Price:** free for up to 1,000 contacts and $49 a month for up to 5,000.
 
 ## How much do Mailjet alternatives cost?
 

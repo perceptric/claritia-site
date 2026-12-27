@@ -131,7 +131,7 @@ The thing to test is the editor. Many people choose Campaign Monitor because the
 - Advanced workflows, dynamic content and contact scoring are only on the Professional plan, at $52 for 5,000 contacts
 - The trial of the paid plans lasts 14 days, so have your test newsletter ready before you start it
 
-**Cost:** $31 a month in our example. Our [Zoho Campaigns pricing guide](/blog/zoho-campaigns-pricing) explains what each plan includes.
+**Cost:** $31 a month in our example.
 
 ### 3. Moosend
 
@@ -220,7 +220,7 @@ The flat price means that the saving depends on your size. At 5,000 contacts, a 
 - Three is the largest number of seats on any plan
 - The saving is small for a list of this size
 
-**Cost:** $99 a month in our example. One person working alone can use the $46 plan. We compare it with a larger tool in [Flodesk vs Mailchimp](/blog/flodesk-vs-mailchimp).
+**Cost:** $99 a month in our example. One person working alone can use the $46 plan.
 
 ### 7. Mailchimp
 

@@ -129,7 +129,7 @@ If you're moving away from Zoho completely, choose the CRM first. The customer l
 
 You can test this at no cost. The free tools allow two users, which is enough to try it with real customers for a while. Starter costs $20 a month for each seat and adds basic automation.
 
-Look carefully at what comes after Starter before you commit. Starter includes 1,000 marketing contacts, which are the people you're allowed to email. We didn't find the price of additional ones on the page. The next plan is Professional, at $890 a month plus a one-time setup fee of $3,000. Ask HubSpot what your list would cost on Starter today, and what it would cost if it doubled. Our comparison of [Brevo and HubSpot](/blog/brevo-vs-hubspot) can help you decide whether you need a system of this size.
+Look carefully at what comes after Starter before you commit. Starter includes 1,000 marketing contacts, which are the people you're allowed to email. We didn't find the price of additional ones on the page. The next plan is Professional, at $890 a month plus a one-time setup fee of $3,000. Ask HubSpot what your list would cost on Starter today, and what it would cost if it doubled.
 
 **Pros:**
 
@@ -153,7 +153,7 @@ Some teams pay for Zoho's Professional plan mainly to get advanced workflows. If
 
 The bike shop could use it to treat its customers differently. Someone who brought in a child's bike would receive an email a year later about moving up a size, because children grow. Someone who rides to work would hear about winter tires in the fall. Each customer gets advice that applies to them, and the owner sets it up once. ActiveCampaign also moves your contacts from the old tool for free.
 
-What you give up is room for the team. Starter and Plus have one user each, and Pro, which has three, costs $149 a month at 2,500 contacts. If two people work on your emails, the real comparison is between $17 on Zoho and $149. We explain each plan in [ActiveCampaign pricing](/blog/activecampaign-pricing).
+What you give up is room for the team. Starter and Plus have one user each, and Pro, which has three, costs $149 a month at 2,500 contacts. If two people work on your emails, the real comparison is between $17 on Zoho and $149.
 
 **Pros:**
 
@@ -233,7 +233,7 @@ For a small list, that is a lot more than Zoho. At 10,000 contacts, Zoho Standar
 - One seat on the Email plan, so nine fewer than Zoho Standard
 - No contact scoring or close link to sales records
 
-**Cost:** $46 a month. Read our guide to [Flodesk pricing](/blog/flodesk-pricing) before you add colleagues, because more seats need the larger plan.
+**Cost:** $46 a month. Check the seats before you add colleagues, because more of them need the larger plan.
 
 ## What to check before you leave Zoho Campaigns
 

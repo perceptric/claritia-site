@@ -171,7 +171,7 @@ Here's what that could look like for a course provider. If someone doesn't open 
 
 The disadvantage is the amount of work. Every yes-or-no condition divides the sequence in two. Three of them can create up to eight paths, and each path needs emails that make sense for the person who reaches it. Before you sign up, draw your sequence on paper. If the drawing has one or two branches, a simpler tool will do the job. If it needs more, ActiveCampaign is worth the effort.
 
-Check the plans if you want help with the writing. On Starter, the AI can build a campaign for you to edit, but generative AI for writing begins on Plus. Our [ActiveCampaign pricing guide](/blog/activecampaign-pricing) compares the plans.
+Check the plans if you want help with the writing. On Starter, the AI can build a campaign for you to edit, but generative AI for writing begins on Plus.
 
 **Pros:**
 - Branching automations on every plan
@@ -255,7 +255,7 @@ You buy credit in advance and pay for what you use. That keeps the cost low for 
 
 It does less than Customer.io, and for a new company that's often better. A team of two founders doesn't need five channels or a complex workflow. They need a welcome series that works, and they have to be able to change it quickly while the product is still changing.
 
-The free plan supports this well, because it includes every feature. You won't build a sequence and then find out that one of its steps needs an upgrade. You only pay when you pass 1,000 contacts or want to remove the Loops footer. See our [Loops pricing guide](/blog/loops-pricing) for details.
+The free plan supports this well, because it includes every feature. You won't build a sequence and then find out that one of its steps needs an upgrade. You only pay when you pass 1,000 contacts or want to remove the Loops footer.
 
 Loops focuses on email. Its pages don't mention landing pages, texts or social posts. A sequence needs new contacts to be useful, so plan how you'll attract them and whether you need another tool for that.
 

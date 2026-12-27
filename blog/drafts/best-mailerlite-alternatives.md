@@ -150,7 +150,7 @@ You can recognize this stage by the workarounds. You might have three copies of 
 
 **As you grow:** the price rises quickly. Plus costs $145 a month at 5,000 contacts and $389 at 25,000, paid yearly.
 
-**Where it falls short:** Plus has a single user, which is two fewer than Comfort. It's also a larger tool, so allow time to learn it before you depend on it. Our [ActiveCampaign pricing guide](/blog/activecampaign-pricing) covers the full costs.
+**Where it falls short:** Plus has a single user, which is two fewer than Comfort. It's also a larger tool, so allow time to learn it before you depend on it.
 
 ## 7. Klaviyo
 
@@ -176,7 +176,7 @@ At that point the newsletter can become a product. beehiiv has an ad network tha
 
 **Where it falls short:** beehiiv's branding stays on your newsletter on Lite, while MailerLite removes its logo on every paid plan. It's also less suited to promoting services or events, so the tour company would be better served by another tool on this list.
 
-One well-known name is missing here. Brevo can be much cheaper for a large list that you rarely email, but how it compares depends on details that need more space, so we cover it separately in [Brevo vs MailerLite](/blog/brevo-vs-mailerlite).
+One well-known name is missing here. Brevo can be much cheaper for a large list that you rarely email, so work out how many emails you really send before you compare the two.
 
 ## When to stay with MailerLite
 

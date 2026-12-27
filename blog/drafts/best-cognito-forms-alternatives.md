@@ -89,7 +89,7 @@ We read these prices on December 22, 2026. The price for WPForms is the normal o
 
 Fillout, Tally, Claritia and Paperform don't charge by the user on the plans shown, so their prices would stay the same with four people, or with ten. Cognito Forms' Team plan has room for five. If your team is likely to grow, that's worth more than a small difference in today's price.
 
-For one person, the comparison changes completely. Cognito Forms Pro costs $228 a year. Of the paid plans here that take payments, only Gravity Forms Pro at $159 and Fillout Starter at $180 cost less. Someone who works alone and wants to save money may gain very little by moving. Our [Cognito Forms pricing guide](/blog/cognito-forms-pricing) explains its other plans.
+For one person, the comparison changes completely. Cognito Forms Pro costs $228 a year. Of the paid plans here that take payments, only Gravity Forms Pro at $159 and Fillout Starter at $180 cost less. Someone who works alone and wants to save money may gain very little by moving.
 
 ## The 7 best Cognito Forms alternatives
 

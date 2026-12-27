@@ -140,7 +140,6 @@ It also connects to Shopify. A new order can then start a thank-you email or a s
 
 [Omnisend](https://www.omnisend.com/) is the tool on this list that works most like Klaviyo. Orders, carts and browsing decide which emails a person receives. The welcome, cart and after-purchase workflows are ready to edit, so you don't have to design the logic yourself. It connects to Shopify, WooCommerce, BigCommerce and Wix, which makes it a sensible first choice for a store that isn't on Shopify.
 
-
 It also removes much of the work of leaving. Automated emails are the slowest thing to rebuild in a new tool, and Omnisend's team moves your lists, segments, workflows and templates for you. The service is free and takes up to five days.
 
 What it doesn't change is the way you pay. Omnisend charges by the size of your list, as Klaviyo does, so the yarn shop would still pay for people it never writes to. The saving is clear at 5,000 contacts, where Standard costs $81 against $100. At 10,000 it's smaller, $132 against $150.
@@ -292,7 +291,7 @@ The compromise is in the store data. We didn't find features on its pages that m
 - The Email plan has one seat
 - Selling through its own checkout pages needs the Everything plan, at $99 a month
 
-**Cost:** $46 a month, or $38 if you pay for the year. Our [Flodesk pricing guide](/blog/flodesk-pricing) covers the plans in more detail.
+**Cost:** $46 a month, or $38 if you pay for the year.
 
 ## Using Claritia with Shopify checkout reminders
 
@@ -329,7 +328,7 @@ Yes, if it can email them. That includes people who only gave an address at chec
 
 ### Is Mailchimp a good Klaviyo alternative?
 
-It's a good tool, but it won't solve the problem described in this guide. At 5,000 contacts its Standard plan costs $100, the same as Klaviyo, and it counts unsubscribed people as well. We compare the two in [Klaviyo vs Mailchimp](/blog/klaviyo-vs-mailchimp).
+It's a good tool, but it won't solve the problem described in this guide. At 5,000 contacts its Standard plan costs $100, the same as Klaviyo, and it counts unsubscribed people as well.
 
 ### Can I move my Klaviyo flows to another tool?
 

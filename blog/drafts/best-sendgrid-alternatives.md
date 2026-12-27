@@ -178,7 +178,7 @@ That makes it a natural choice when the SendGrid trial ends before your project 
 
 The free plan has a strict daily limit, though, and it affects small shops more than you'd expect. It stops after 100 emails in a day. The plant shop sends 3,900 a month, which sounds close to the 3,000 allowed, but that is an average of 130 a day. It would run into the daily limit on most days, so it would need the paid plan from the start.
 
-**Where it falls short:** newsletters have unlimited sends, but they're on a separate plan, priced by contact. If two bills are your reason for leaving SendGrid, Resend has the same problem. Paid accounts also stop at the monthly number until you turn on extra emails, so check that setting before a busy season. Our [Resend pricing guide](/blog/resend-pricing) works through both plans.
+**Where it falls short:** newsletters have unlimited sends, but they're on a separate plan, priced by contact. If two bills are your reason for leaving SendGrid, Resend has the same problem. Paid accounts also stop at the monthly number until you turn on extra emails, so check that setting before a busy season.
 
 **Price:** free, then $20 a month for 50,000 app emails.
 
@@ -313,7 +313,7 @@ Stay if the API works for you and your complaint is a small one. A move takes ho
 - **You send on behalf of many customers.** Pro lets you keep each one in its own sub-account.
 - **You use Twilio for texts.** One supplier is easier to manage than two.
 
-If a surprise charge is what upset you, find out where it came from before you leave. SendGrid bills extra emails a month late, so the charge often relates to something you've already fixed. Our [SendGrid pricing guide](/blog/sendgrid-pricing) explains how that works, and a change of plan may be enough.
+If a surprise charge is what upset you, find out where it came from before you leave. SendGrid bills extra emails a month late, so the charge often relates to something you've already fixed. A change of plan may be enough.
 
 ## How to switch from SendGrid to another email tool
 

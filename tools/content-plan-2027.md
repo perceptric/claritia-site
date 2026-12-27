@@ -1,5 +1,7 @@
 # Claritia content plan, January to June 2027
 
+> The current queue is `tools/content-queue.md`. This plan is kept for its search numbers.
+
 Claritia is now an agentic marketing platform with Email and Social at the core. Claritia plans a campaign from one prompt, writes the emails and social posts, and nothing goes live until you approve it. Forms and landing pages feed the list.
 
 The blog has to say the same thing. Today it has 34 live posts, and they are all about forms, lead capture and lead routing. This plan adds 72 pieces over 26 weeks, about 3 a week. Each piece is aimed at a keyword with real search volume and a gap Claritia fills.

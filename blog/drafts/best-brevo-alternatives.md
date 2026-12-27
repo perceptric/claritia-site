@@ -158,7 +158,7 @@ Brevo Standard includes one landing page. That is enough until you have two thin
 
 [![MailerLite's homepage](/assets/blog/tools/mailerlite.webp)](https://www.mailerlite.com/)
 
-MailerLite charges by active subscriber. People who unsubscribed don't count, but people who stopped reading long ago do. Remove those before you import your list, because it can put you in a smaller size. Our [comparison of MailerLite and Mailchimp](/blog/mailerlite-vs-mailchimp) goes through the details.
+MailerLite charges by active subscriber. People who unsubscribed don't count, but people who stopped reading long ago do. Remove those before you import your list, because it can put you in a smaller size.
 
 **It isn't a good fit if** more than three people need a login and the Power plan, at $99 a month for 8,000 subscribers, is more than you want to pay. Comfort stops at three, so the theater would need Power.
 
@@ -250,7 +250,7 @@ Transactional emails are the ones a person's own action triggers, such as a rece
 
 ### Is Mailchimp better than Brevo?
 
-It has more ready-made parts, with a large template library and connections to over 300 other apps. It also charges by contact, so it costs more as your list grows, even when you don't send more. [Brevo vs Mailchimp](/blog/brevo-vs-mailchimp) compares the prices side by side.
+It has more ready-made parts, with a large template library and connections to over 300 other apps. It also charges by contact, so it costs more as your list grows, even when you don't send more.
 
 ## Get started with Claritia
 

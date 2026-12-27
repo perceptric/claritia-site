@@ -137,7 +137,7 @@ It's also good value at a small volume. The free plan covers 3,000 emails a mont
 
 The limits need more attention than the price. The free plan has a daily limit of 100 emails. That's enough for testing, but a product launch can bring in more than 100 sign-ups in a morning, and the people after that won't get their confirmation email.
 
-The paid plans have no daily limit, but they do have a monthly one. When you reach it, [sending stops](https://resend.com/docs/knowledge-base/account-quotas-and-limits) unless an admin has turned on pay-as-you-go. Turn it on when you upgrade, so a busy month doesn't end with customers who can't sign in. Our [Resend pricing guide](/blog/resend-pricing) covers the other costs.
+The paid plans have no daily limit, but they do have a monthly one. When you reach it, [sending stops](https://resend.com/docs/knowledge-base/account-quotas-and-limits) unless an admin has turned on pay-as-you-go. Turn it on when you upgrade, so a busy month doesn't end with customers who can't sign in.
 
 **Pros:**
 - Free for 3,000 emails a month
@@ -198,7 +198,7 @@ A delivery notice is a good example. You tell a customer that the van will arriv
 
 Mailgun can also check whether an address is real before you send to it, which helps you avoid bounces. If your customers are in different regions, one account can send from the US or the EU.
 
-Its main weakness is the short history. [Below the $90 plan](https://www.mailgun.com/pricing/), logs are kept for five days on Foundation and one day on Free and Basic. Customers don't always report a missing email that quickly, so save your own copy of important messages if you choose one of these plans. We explain how this affects daily work in [SendGrid vs Mailgun](/blog/sendgrid-vs-mailgun).
+Its main weakness is the short history. [Below the $90 plan](https://www.mailgun.com/pricing/), logs are kept for five days on Foundation and one day on Free and Basic. Customers don't always report a missing email that quickly, so save your own copy of important messages if you choose one of these plans.
 
 **Pros:**
 - Turns replies into data your app can use

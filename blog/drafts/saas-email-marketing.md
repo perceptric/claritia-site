@@ -93,7 +93,7 @@ The focus on software shows in how its workflows start. One can begin when someo
 
 The pricing is also simple. Every plan has every feature, teammates are free, and the paid plan doesn't limit the number of emails. You don't have to calculate if an extra email to your users is worth the cost.
 
-There are two limits to check. The free plan allows 4,000 emails in any 30 days. With 1,000 users who receive five emails each, as in the example below, you'd need 5,000 and would have to pay. The page also doesn't show prices above 5,000 contacts. If you expect to pass that number this year, ask what comes next before you build your workflows. Our [Loops pricing guide](/blog/loops-pricing) has more details.
+There are two limits to check. The free plan allows 4,000 emails in any 30 days. With 1,000 users who receive five emails each, as in the example below, you'd need 5,000 and would have to pay. The page also doesn't show prices above 5,000 contacts. If you expect to pass that number this year, ask what comes next before you build your workflows.
 
 **Pros:**
 - All three kinds of email in one place
@@ -180,7 +180,7 @@ It suits a young product where the developers are the whole team. They can add e
 
 The free plan is large enough to launch on. It includes 3,000 app emails a month and unlimited newsletters to 1,000 people. The number to watch is the daily limit of 100 app emails. On a normal day you may be far below it. On the day you launch, when many people sign up at once and each one needs a sign-in code, you can reach it within hours. If you're planning a public launch, move to the paid plan before that day. It costs $20 a month for 50,000 app emails.
 
-Resend becomes less convenient when someone who doesn't code has to write the newsletter. If you expect to hire a marketer soon, read our [comparison of Loops and Resend](/blog/loops-vs-resend) before you build everything on it.
+Resend becomes less convenient when someone who doesn't code has to write the newsletter.
 
 **Pros:**
 - A free plan you can launch on

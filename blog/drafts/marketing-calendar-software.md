@@ -267,7 +267,7 @@ It also has the highest price here for 5 people, at $100 a month on the Team pla
 
 The prices of these tools can't be compared directly, because they don't do the same job. A planning calendar doesn't send emails or publish posts. The escape room in our example would also need an email tool and a social media scheduler, and it would pay for those as well.
 
-To make the comparison fair, we added both to the tools that need them: [MailerLite Comfort](https://www.mailerlite.com/pricing) at $29.70 and [Buffer Essentials](https://buffer.com/pricing) at $15 for 3 accounts and one login, or $44.70 together. Our [Buffer pricing guide](/blog/buffer-pricing) explains how it counts accounts. All prices are per month for 5 people, billed yearly.
+To make the comparison fair, we added both to the tools that need them: [MailerLite Comfort](https://www.mailerlite.com/pricing) at $29.70 and [Buffer Essentials](https://buffer.com/pricing) at $15 for 3 accounts and one login, or $44.70 together. All prices are per month for 5 people, billed yearly.
 
 The last column shows how much work a delay creates. Suppose a safety inspection is late, and the opening moves by 3 days. Everything planned from Wednesday onward has to move with it.
 
@@ -303,8 +303,6 @@ Once you have two candidates, enter the same week in both and move the launch by
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to plan next week's emails and social posts on one calendar and send them from there.
 
 ## FAQs about marketing calendar software
-
-
 
 ### Is there free marketing calendar software?
 

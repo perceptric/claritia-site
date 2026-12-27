@@ -33,15 +33,15 @@ These tools are difficult to compare because they charge for different things. O
 | Tool | 1 person, 4 accounts | 3 people, 8 accounts | 3 people, 25 accounts |
 |---|---|---|---|
 | [Zoho Social](https://www.zoho.com/social/pricing.html) | $10 | $40 | $137.50 |
-| [Later](/blog/later-pricing) | $18.75 | $41.25 | $82.50 |
-| [Buffer](/blog/buffer-pricing) | $20 | $80 | $100 to $250 |
-| [Metricool](/blog/metricool-pricing) | $20 | $53 | $53 |
+| Later | $18.75 | $41.25 | $82.50 |
+| Buffer | $20 | $80 | $100 to $250 |
+| Metricool | $20 | $53 | $53 |
 | [Sendible](https://www.sendible.com/pricing) | $30 | $99 (monthly rate) | $169 |
 | [Claritia](/pricing) | $39 | $119 | $234 |
-| [Loomly](/blog/loomly-pricing) | $49 | $49 | $249 |
-| [Sprout Social](/blog/sprout-social-pricing) | $49 | $897 | $897 |
-| [Hootsuite](/blog/hootsuite-pricing) | $69 | $297 | $597 |
-| [Vista Social](/blog/vista-social-pricing) | $80 | $160 | $160 |
+| Loomly | $49 | $49 | $249 |
+| Sprout Social | $49 | $897 | $897 |
+| Hootsuite | $69 | $297 | $597 |
+| Vista Social | $80 | $160 | $160 |
 
 In the first column, the cheapest and the most expensive tool are $70 apart. In the second, the difference is $857. This is where the way of charging starts to matter. Sprout Social and Hootsuite charge for each person. A team of three with eight accounts also needs a more expensive plan than one person does, so it pays a higher price three times. Loomly's plan already includes three people and 12 accounts, so its price doesn't move. If you work alone, almost any tool here is affordable, and you can choose by what it does. If you're a team, look at how a tool counts people before you look at anything else.
 
@@ -138,7 +138,7 @@ Before you sign, ask about the points that could lead to a disagreement later:
 - **Who owns the accounts and the designs** if you stop working together. Your business should be the owner of every profile.
 - **The tools**, and whether you pay for them on top of the fee.
 
-Some agencies now use AI for much of the writing. That changes how many hours the work takes, so it should also affect what you pay. We look at what that means for a client in our guide to [AI marketing agencies](/blog/ai-marketing-agency).
+Some agencies now use AI for much of the writing. That changes how many hours the work takes, so it should also affect what you pay.
 
 ## How to ask for a social media management quote
 

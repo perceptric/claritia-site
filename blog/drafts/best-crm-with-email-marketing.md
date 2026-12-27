@@ -206,7 +206,7 @@ This matters less when the sale happens on a web page. If customers read about y
 
 The same plan sends mass emails. If your newsletter is a few paragraphs of text with a phone number, this may be all you need, and you can avoid a second product.
 
-If you want designed emails and automations, you add Zoho Campaigns. It's a separate product with a separate bill, but the total is still low. For the four people in our example, the two together cost less than $70 a month. Our [Zoho Campaigns pricing guide](/blog/zoho-campaigns-pricing) covers the email part in detail.
+If you want designed emails and automations, you add Zoho Campaigns. It's a separate product with a separate bill, but the total is still low. For the four people in our example, the two together cost less than $70 a month.
 
 With both products, your team works in two apps. For many companies this isn't a problem, because the salespeople stay in the CRM and one person opens Campaigns when it's time to write. If the same people do both jobs and want everything on one screen, they may find the switching inconvenient, and a combined tool would suit them better.
 
@@ -400,7 +400,7 @@ Yes, there are three in this list. Systeme.io includes 2,000 contacts and unlimi
 
 ### Is Mailchimp a CRM?
 
-Mailchimp isn't a full CRM. You can store, tag and group people in it, but its pricing page doesn't mention deals. It works well when connected to a CRM. See our comparison of [HubSpot vs Mailchimp](/blog/hubspot-vs-mailchimp).
+Mailchimp isn't a full CRM. You can store, tag and group people in it, but its pricing page doesn't mention deals. It works well when connected to a CRM.
 
 ### Does Claritia have a CRM?
 
