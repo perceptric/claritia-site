@@ -5,8 +5,6 @@
   var COUNT_MS = 1200;
   var TYPE_MS = 1000;
   var HOLD_MS = 2600; // how long a finished scene stays before the next tab starts
-  var POP_MS = 2400; // how long a window from another app (Gmail, LinkedIn, Analytics) stays on top
-  var POPS = ".k-win, .k-slack, .k-toast";
   var SEEN = 0.35; // the demo plays while at least this much of it is on screen
   var CALM = window.matchMedia("(prefers-reduced-motion: reduce)");
   var all = function (root, sel) { return Array.prototype.slice.call(root.querySelectorAll(sel)); };
@@ -21,13 +19,15 @@
   };
   var typeOut = function (stage, el) {
     var chars = Array.from(el.dataset.type);
-    var each = (Number(el.dataset.dur) || TYPE_MS) / chars.length;
-    var shown = 0;
+    var dur = Number(el.dataset.dur) || TYPE_MS;
+    var start = performance.now();
+    // By the clock, not by counting ticks: on a slow computer the ticks come late, and the scene has to stay in step
     var id = window.setInterval(function () {
-      shown += 1;
+      var shown = Math.min(chars.length, Math.ceil((performance.now() - start) / dur * chars.length));
       el.textContent = chars.slice(0, shown).join("");
       if (shown >= chars.length) window.clearInterval(id);
-    }, each);
+    }, dur / chars.length);
+    el.typing = id;
     timersOf.get(stage).push(id);
   };
   var countUp = function (el) {
@@ -50,12 +50,10 @@
       if (el.dataset.type !== undefined) el.textContent = el.hasAttribute("data-clear") ? "" : el.dataset.type;
       if (el.dataset.count !== undefined) el.textContent = fmt(el, Number(el.dataset.count));
     });
-    all(stage, POPS).forEach(function (el) { el.classList.add("k-pop", "k-pop--gone"); });
   };
   var lengthOf = function (stage) {
-    var last = parts(stage).reduce(function (most, el) { return Math.max(most, Number(el.dataset.at) || 0); }, 0);
-    var popsEnd = all(stage, POPS).reduce(function (most, el) { return Math.max(most, (Number(el.dataset.at) || 0) + POP_MS); }, 0);
-    return Math.max(last, popsEnd) + HOLD_MS;
+    // The last thing to start, plus the time it takes to type out
+    return parts(stage).reduce(function (most, el) { return Math.max(most, (Number(el.dataset.at) || 0) + (Number(el.dataset.dur) || 0)); }, 0) + HOLD_MS;
   };
   // Back to the first moment, at once: without k-still the finished scene would fade out behind Tia.
   var reset = function (stage) {
@@ -66,7 +64,6 @@
       if (el.dataset.type !== undefined) el.textContent = "";
       if (el.dataset.count !== undefined) el.textContent = fmt(el, 0);
     });
-    all(stage, POPS).forEach(function (el) { el.classList.add("k-pop"); el.classList.remove("k-pop--gone"); });
     void stage.offsetWidth;
     stage.classList.remove("k-still");
   };
@@ -81,10 +78,7 @@
         }, Number(el.dataset.at));
       }
       if (el.hasAttribute("data-off")) later(stage, function () { el.classList.add("off"); }, Number(el.dataset.off));
-      if (el.hasAttribute("data-clear")) later(stage, function () { el.textContent = ""; }, Number(el.dataset.clear));
-    });
-    all(stage, POPS).forEach(function (el) {
-      later(stage, function () { el.classList.add("k-pop--gone"); }, (Number(el.dataset.at) || 0) + POP_MS);
+      if (el.hasAttribute("data-clear")) later(stage, function () { window.clearInterval(el.typing); el.textContent = ""; }, Number(el.dataset.clear));
     });
   };
 

@@ -1,7 +1,6 @@
 """The animated demo on the home page: five tabs (Campaign, Email, Social, Forms, Results). Each tab is a stage with the
-Claritia app as it looks today (its sidebar, a real page and Tia, drawn by tools/app_ui.py) and, at the end, the real
-screen where the work lands (Gmail, LinkedIn, Instagram, a website form, HubSpot, Slack, Google Analytics). Timing lives
-in data attributes, read by assets/sample.js:
+Claritia app as it looks today: its sidebar, a real page and Tia, drawn by tools/app_ui.py. Nothing opens on top of it.
+Timing lives in data attributes, read by assets/sample.js:
   data-at="ms"    shown at this time        data-off="ms"   hidden at this time
   data-type="..." typed out (data-dur ms)   data-clear="ms" emptied at this time
   data-count="n"  counts up (data-pre, data-suf)
@@ -48,13 +47,13 @@ def tag(text: str, tone: str) -> str:
     return f'<span class="au-tag au-tag--{tone}">{text}</span>'
 
 
-def stage(n: int, cls: str, on: str, start: str, page: str, chat: str, over: str) -> str:
-    """One scene: the app window with a page and Tia beside it, then whatever opens on top."""
+def stage(n: int, cls: str, on: str, start: str, page: str, chat: str) -> str:
+    """One scene: the app window with a page and Tia beside it."""
     return f"""<div class="k k--{cls}" data-scene="{n}"><div class="au-app">{sidebar(on)}
 <div class="au-panel"><div class="au-page">
 <div class="k-view k-empty" data-off="{VIEW}">{app_ui.tia(96)}<b>{start}</b><span>Tell Tia what you need</span></div>
 <div class="k-view k-page" data-at="{VIEW}">{page}</div>
-</div>{chat}</div></div>{over}</div>"""
+</div>{chat}</div></div></div>"""
 
 
 def tia(start: str, about: str, ask: str, busy: str, skill: str, say: str, after: str) -> str:
@@ -115,7 +114,7 @@ def campaign() -> str:
                  tia("Campaigns", "State of Email 2027", "Our State of Email report is ready. Can you plan the launch?", "Planning the launch",
                      "Plan a campaign",
                      "Here's the plan: 5 pieces from Jan 11 to 13. I wrote 4 of them from your report. Nothing goes out until you approve it.",
-                     made("Created", "Campaign", "State of Email 2027")), "")
+                     made("Created", "Campaign", "State of Email 2027")))
 
 
 # ---------- 2. Email: the workflow editor ----------
@@ -140,23 +139,11 @@ def email() -> str:
 <div><p>No</p>{node(v + 1700, "sage", "mail", "Send email", "&ldquo;Your report is waiting&rdquo;", letter)}{add(v + 1900)}</div></div>
 <span class="k-zoom">{ic("minus")}97%{ic("plus")}</span>
 </div>"""
-    rows = [("Team calendar", "Your week ahead", "4 meetings", "8:41 AM"),
-            ("Receipts", "Your December invoice", "Thank you", "Yesterday"),
-            ("Product updates", "New in December", "Five time savers", "Dec 16")]
-    old = "".join(f'<p class="k-grow"><i class="k-box"></i>{i("star")}<b>{a}</b><span>{b} <em>– {c}</em></span><time>{t}</time></p>' for a, b, c, t in rows)
-    over = f"""<div class="k-win k-gmail" data-at="5800">
-<div class="k-gbar"><img src="/assets/logos/gmail.svg" alt="" width="22" height="22" loading="lazy"><b>Gmail</b><span class="k-gsearch">{i("search")}Search mail</span><img class="k-av k-av--g" src="/assets/demo/women-65.jpg" alt="" width="26" height="26" loading="lazy"></div>
-<div class="k-gbody">
-<div class="k-gside"><span class="k-compose">{i("pen")}Compose</span><span class="is-on">Inbox<b>4</b></span><span>Starred</span><span>Sent</span><span>Drafts</span></div>
-<div class="k-glist"><p class="k-gtabs"><span class="is-on">Primary</span><span>Promotions</span><span>Updates</span></p>
-<p class="k-grow k-grow--new" data-at="6300"><i class="k-box"></i>{i("star")}<b>Acme</b><span><b>Here is your report</b> <em>– The State of Email 2027</em></span><time>Now</time></p>
-{old}</div></div></div>"""
     return stage(1, "mail", "emails", "Write to the right people", page,
                  tia("Workflows", "Report follow-up", "Plan a follow-up for people who download the report.", "Building the workflow",
                      "Create a workflow",
                      "I built it as a draft: 3 emails over 2 days. It splits on who opened the first one. Publish it when it looks right.",
-                     made("Created", "Workflow", "Report follow-up")),
-                 over)
+                     made("Created", "Workflow", "Report follow-up")))
 
 
 # ---------- 3. Social: the calendar ----------
@@ -182,29 +169,11 @@ def social() -> str:
 <div class="k-bar">{ic("left")}{ic("right")}<b>January 2027</b>{btn("Today", ic("calendar"), "k-hide")}<span class="au-gap"></span>{NET["li"]}{XL}{IG}{btn("Fill with Tia", app_ui.TIA_S)}<span class="k-seg"><span class="is-on">{ic("calendar")}Month</span><span>{ic("columns")}Week</span><span class="k-hide">{ic("lines")}List</span></span></div>
 <div class="k-week">{names}</div>
 <div class="k-month">{"".join(cells)}</div>"""
-    over = f"""<div class="k-win k-li" data-at="5600">
-<div class="k-libar"><img src="/assets/logos/linkedin.svg" alt="" width="22" height="22" loading="lazy"><span class="k-lisearch">{i("search")}Search</span><span class="k-linav">{i("home")}{i("users")}{i("mail")}{i("bell")}</span></div>
-<div class="k-lipost">
-<p class="k-liwho"><span class="k-av k-av--ink">A</span><span><b>Acme</b><small>2,480 followers</small><small>Now · {i("globe", "i k-tiny")}</small></span><span class="k-lifollow">+ Follow</span></p>
-<p class="k-litext">We asked 1,200 marketers what changed this year. Three answers surprised us. The biggest: 72% of your readers open email on a phone.</p>
-<div class="k-liart"><small>Finding 1</small><b>72%</b><span>open email on a phone</span></div>
-<p class="k-lieng"><span class="k-likes"><i class="k-r1"></i><i class="k-r2"></i><i class="k-r3"></i></span><span data-at="6200" data-count="128">128</span><em>14 comments · 9 reposts</em></p>
-<p class="k-liact"><span>{i("like")}Like</span><span>{i("chat")}Comment</span><span>{i("repost")}Repost</span><span>{i("send")}Send</span></p>
-</div></div>
-<div class="k-win k-phone" data-at="6600">
-<div class="k-igtop"><b>Instagram</b><span>{i("heart")}{i("send")}</span></div>
-<p class="k-igwho"><span class="k-ring"><span class="k-av k-av--ink">A</span></span><b>acme</b><em>acme.com</em></p>
-<div class="k-igart"><span class="k-art__list"><span><small>01</small>Send every week</span><span><small>02</small>Own your list</span><span><small>03</small>Measure revenue</span></span></div>
-<p class="k-igact">{i("heart")}{i("chat")}{i("send")}<span class="k-fill"></span>{i("save")}</p>
-<p class="k-igliked"><b>Liked by <span data-at="7000" data-count="214">214</span> others</b></p>
-<p class="k-igcap"><b>acme</b> What top teams do differently, from our 2027 report.</p>
-</div>"""
     return stage(2, "social", "social", "Plan your next post", page,
                  tia("Calendar", "Calendar", "Turn the report into posts for LinkedIn, Instagram and X.", "Writing 3 posts",
                      "Write social posts",
                      "I wrote 3 posts and gave each one a time this week. They go out once you approve them.",
-                     made("Created", "Social post", "3 findings that surprised us")),
-                 over)
+                     made("Created", "Social post", "3 findings that surprised us")))
 
 
 # ---------- 4. Forms: a chat with the form Tia made beside it ----------
@@ -212,33 +181,14 @@ def forms() -> str:
     fields = [("Full name", ""), ("Work email", ""), ("Company", ""), ("Role", "Pick one")]
     rows = "".join(f'<div class="k-field" data-at="{VIEW + 400 + n * 220}"><b>{lab}</b><span{" class=k-pick" if ph else ""}>{ph}</span></div>' for n, (lab, ph) in enumerate(fields))
     page = f"""{head("chat", "lilac", "Report download form", "", ic("pencil") + ic("dots"))}
-<p class="k-sub">{tile("form", "sage")}<b>Report download</b><span class="k-swap"><span data-off="5200" data-live>{tag("Draft", "gray")}</span><span data-at="5200" data-live>{tag("Live", "green")}</span></span><span class="au-gap"></span>{btn("Edit", ic("pencil"))}{ic("x")}</p>
+<p class="k-sub">{tile("form", "sage")}<b>Report download</b>{tag("Draft", "gray")}<span class="au-gap"></span>{btn("Edit", ic("pencil"))}{ic("x")}</p>
 <div class="k-desk"><div class="k-paper" data-at="{VIEW + 200}"><p class="k-paper__h">Get the State of Email report</p><p class="k-paper__p">What 1,200 marketers changed this year, and what worked.</p>
 <div class="k-paper__f">{rows}</div><span class="k-submit" data-at="{VIEW + 1300}">Get the report</span></div></div>"""
-    over = f"""<div class="k-win k-site" data-at="5400">
-<div class="k-browser"><span class="k-url">{i("lock")}acme.com/report</span></div>
-<div class="k-sitebody">
-<div class="k-sitecopy"><p class="k-sitenav"><b>Acme</b><span>Product</span><span>Pricing</span></p><small>Free report</small><b>The 2027 State of Email</b><span>What 1,200 marketers changed this year, and what worked.</span></div>
-<div class="k-siteform">
-<p><small>Full name</small><span class="k-input" data-at="5900" data-type="Jamie Lee" data-dur="500"></span></p>
-<p><small>Work email</small><span class="k-input" data-at="6500" data-type="jamie@northwind.io" data-dur="800"></span></p>
-<p><small>Company</small><span class="k-input" data-at="7400" data-type="Northwind" data-dur="400"></span></p>
-<span class="k-sitebtn" data-at="8000">Get the report</span>
-</div></div>
-<span class="k-cursor" data-at="5700" aria-hidden="true"></span>
-</div>
-<div class="k-win k-hub" data-at="8600">
-<div class="k-hubbar"><img src="/assets/logos/hubspot.svg" alt="" width="20" height="20" loading="lazy"><b>Contacts</b><span class="k-hubnew">New</span></div>
-<p class="k-hubwho"><img class="k-av k-av--hub" src="/assets/demo/women-26.jpg" alt="" width="40" height="40" loading="lazy" title="Jamie Lee"><span><b>Jamie Lee</b><small>jamie@northwind.io</small></span></p>
-<dl class="k-hubprops"><dt>Lifecycle stage</dt><dd>Lead</dd><dt>Original source</dt><dd>Claritia, Report form</dd><dt>Company</dt><dd>Northwind</dd></dl>
-</div>
-<div class="k-slack" data-at="9100"><img src="/assets/logos/slack.svg" alt="" width="20" height="20" loading="lazy"><span><b>Claritia</b> <small>#marketing · now</small><span>New lead from the report form: Jamie Lee, Northwind</span></span></div>"""
     return stage(3, "forms", "chat", "Assign a task to Tia", page,
                  tia("New chat", "Report download", "Make a download form for the report, and send new leads to HubSpot.", "Building the form",
                      "Build a lead form",
                      "Your form is ready. Once it's live, each new lead goes to HubSpot and your team hears about it in Slack.",
-                     work("form", "sage", "Report download", "Form · Created")),
-                 over)
+                     work("form", "sage", "Report download", "Form · Created")))
 
 
 # ---------- 5. Results: the campaign's Results tab ----------
@@ -253,16 +203,10 @@ def results() -> str:
 <p class="k-todo"><b>Sign-up sources</b></p>
 <div class="k-card k-srcs"><div class="k-src k-src--h"><span>Source</span><span>Piece</span><span>Sign-ups</span></div>{rows}</div>
 </div>"""
-    over = f"""<div class="k-win k-ga" data-at="5600">
-<div class="k-gabar"><img src="/assets/logos/googleanalytics.svg" alt="" width="20" height="20" loading="lazy"><b>Analytics</b><span class="k-mu">acme.com</span></div>
-<p class="k-gah"><small>Sessions · utm_campaign = state-of-email</small><b data-at="5800" data-count="9214">9,214</b></p>
-<svg class="k-line" viewBox="0 0 300 90" preserveAspectRatio="none" aria-hidden="true"><path class="k-line__a" d="M0 80 L25 74 L50 70 L75 52 L100 58 L125 40 L150 44 L175 30 L200 34 L225 18 L250 24 L275 12 L300 16 L300 90 L0 90Z"/><path class="k-line__p" data-at="5800" pathLength="1" d="M0 80 L25 74 L50 70 L75 52 L100 58 L125 40 L150 44 L175 30 L200 34 L225 18 L250 24 L275 12 L300 16"/></svg>
-</div>"""
     return stage(4, "results", "campaigns", "Plan your next campaign", page,
                  tia("State of Email 2027", "State of Email 2027", "How did the launch do?", "Reading the results", "Review results",
                      "186 sign-ups so far, 74% of your goal. LinkedIn brought in 71 of them, more than any other piece. I'd plan 2 more posts there.",
-                     ""),
-                 over)
+                     ""))
 
 
 TABS = [
