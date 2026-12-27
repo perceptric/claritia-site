@@ -369,7 +369,7 @@ This is a group made from the sentence in the first step:
 There are some limits to know about before you rely on it:
 
 - **Replies:** Claritia can't see answers that arrive in your own inbox. If someone writes back, remove them from the campaign yourself, or they'll receive the next email anyway.
-- **Orders:** it only knows what people bought if your store is connected, and the example above depends on that. [Shopify](/integrations/shopify) connections start on the Growth plan, at $49 a month.
+- **Orders:** it only knows what people bought if your store is connected, and the example above depends on that. [Shopify](/integrations/shopify) connections are on every plan, and plans start at $49 a month.
 - **Email volume:** the campaign counts toward your monthly emails. In the Cinder Lane example, the three emails go to 5,600, 5,340 and 5,120 people, which adds 16,060 emails to the usual newsletter. Check your allowance first, or split the group in two and run the second half next month.
 
 If you'd like to start from a finished design, see our [win-back email templates](/email-templates/win-back).

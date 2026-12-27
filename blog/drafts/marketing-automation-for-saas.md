@@ -380,11 +380,11 @@ Berthside's request could be:
 That sentence contains a starter, a wait, a fact to check and a reason to stop, which is everything the first part of the workflow needs. The starter still has to come from somewhere. A workflow in Claritia can start from:
 
 - An event your app sends through the API, which is on every plan
-- An event that comes through Segment, from Growth
-- A [Stripe](/integrations/stripe) event, also from Growth
+- An event that comes through Segment
+- A [Stripe](/integrations/stripe) event
 - A filled-in form, or a name added to a list
 
-For most teams the first option is enough to begin with, and it works during the trial. Your developer can use the same API to send single emails, such as a receipt or a sign-in code. The log shows what happened to each one:
+For most teams the first option is enough to begin with, and all four work during the trial. Your developer can use the same API to send single emails, such as a receipt or a sign-in code. The log shows what happened to each one:
 
 ![A receipt designed in Claritia, the API call that sends it and a log of who opened it](/assets/blog/ui/ui-email-transactional.webp)
 
@@ -393,7 +393,7 @@ There are a few points to know before you start:
 - **Payment checks are branches.** Add a check for a Stripe payment ahead of an email, and anyone who has paid skips the rest.
 - **Test the "is the map ready?" step early.** The workflow in this guide depends on it, so build it in the first week of your trial and confirm that it works with a test account.
 - **Clerk and Auth0 aren't on our integrations page.** If you use one of them for logins, your own app can send the event after it creates the account.
-- **Ask about failed payments first.** You can't connect Stripe during the trial, so ask us whether the Stripe event you want can start a workflow before you pick a plan.
+- **Ask about failed payments first.** Ask us whether the Stripe event you want can start a workflow. You can also connect Stripe during the trial and check it yourself.
 - **In-app messages aren't included.** Claritia sends email, plus texts through your own Twilio account. For pop-ups inside your product, look at Customer.io or Userlist.
 
 If trial emails are all you need, Loops costs less to begin with. The advantage of Claritia shows when you launch something, because a launch needs more than an email. People have to hear about the feature, read what it does and have somewhere to sign up. In Claritia, one plan covers the email, the posts and the page. When Berthside releases a waiting list for full weekends, the week could look like this:

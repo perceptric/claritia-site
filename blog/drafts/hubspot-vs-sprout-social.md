@@ -157,7 +157,7 @@ The advice depends on where you are today and on why people write to you:
 
 Both tools are large purchases for three people. Some teams start looking at them for a smaller reason: the posts go out on Tuesday, the email about the same topic goes out a week later, and the form isn't ready for either. If that is your problem, you can fix it for much less and decide about the larger tool afterward.
 
-[Claritia](/) is our product, and it plans the posts, emails and forms as one campaign. For a new guide to restaurant payroll, it would write the posts, build the download form and draft the follow-up emails, and then wait for your approval. Nothing goes out before that. New leads can go straight to HubSpot, because the two [stay in sync](/integrations/hubspot), so your sales side always has the latest list. The connection is available from our Growth plan.
+[Claritia](/) is our product, and it plans the posts, emails and forms as one campaign. For a new guide to restaurant payroll, it would write the posts, build the download form and draft the follow-up emails, and then wait for your approval. Nothing goes out before that. New leads can go straight to HubSpot, because the two [stay in sync](/integrations/hubspot), so your sales side always has the latest list. The connection is on every plan, and you can use it during the free trial.
 
 ![A download form in Claritia that adds each new lead to HubSpot and posts a note in Slack](/assets/blog/ui/ui-app-forms.webp)
 

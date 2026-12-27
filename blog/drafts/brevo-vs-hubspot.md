@@ -152,7 +152,7 @@ Sometimes a team says that it needs a bigger tool when the actual problem is tha
 
 The Growth plan costs $49 a month and includes 10,000 emails and five social accounts, with no limit on contacts or logins. For the three-van business, that is more than the $42 for Brevo with three logins and less than HubSpot's $60.
 
-Claritia has no CRM of its own. A team that needs one can connect it to [HubSpot](/integrations/hubspot) on a paid plan and use HubSpot for sales. And if you only send a monthly newsletter, Brevo costs less and does that well.
+Claritia has no CRM of its own. A team that needs one can connect it to [HubSpot](/integrations/hubspot) and use HubSpot for sales. And if you only send a monthly newsletter, Brevo costs less and does that well.
 
 ## FAQs about Brevo vs HubSpot
 

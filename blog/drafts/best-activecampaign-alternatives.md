@@ -419,7 +419,7 @@ After you close your account, you may not be able to go back and look. Save thre
 - Your contacts, exported with their tags
 - Their unsubscribe status, so nobody who opted out hears from you again
 
-If you're moving to us, Claritia accepts a file of up to a million rows. From the Growth plan, it can also [feed new sign-ups to ActiveCampaign](/integrations/activecampaign) while you run both.
+If you're moving to us, Claritia accepts a file of up to a million rows. It can also [feed new sign-ups to ActiveCampaign](/integrations/activecampaign) while you run both.
 
 When the new automation is ready, send yourself through it before any customer sees it. Then turn the old one off on the day the new one goes live. If both run at once, people get the same email twice, and you'll have moved the music school's problem to a new tool.
 

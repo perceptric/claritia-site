@@ -323,7 +323,7 @@ The right alternative depends on the limit you've reached. We compared 8 tools b
 
 For one person, Jotform costs less or about the same. Once two people each need a paid account, Claritia costs less, up to 2,000 submissions a month.
 
-The other difference is what happens after someone submits. Claritia can send a follow-up email by itself, and from Growth you write it in your own words and add the contact to your CRM. A family that registers could get this:
+The other difference is what happens after someone submits. Claritia can send a follow-up email by itself, and add the contact to your CRM. From Growth, you write the email in your own words. A family that registers could get this:
 
 :::email
 from: Your soccer club

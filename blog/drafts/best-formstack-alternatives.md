@@ -59,7 +59,7 @@ With most form tools, the work begins when the answer arrives. Someone has to re
 It can handle documents too. Each answer can fill in a [Google Docs](/integrations/google-docs), [DocuSign](/integrations/docusign) or [PandaDoc](/integrations/pandadoc) template that you've already made, and DocuSign or PandaDoc then sends it to be signed. You need your own account with either of those, so add its price when you compare.
 
 - **Price:** Growth is $49 a month, or $39 billed yearly, which is $468 a year. It has unlimited forms and teammates, and 2,000 answers a month.
-- **Good to know:** the connections to a CRM, Slack and documents start on Growth. They aren't part of the free trial.
+- **Good to know:** you can try the connections to a CRM, Slack and documents during the free trial. Salesforce is the exception, because it's on the Scale plan.
 - **Where it falls short:** it has no HIPAA support, no approval step for requests that pass between coworkers, and no free plan after the trial.
 
 ### 2. Fillout

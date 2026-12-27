@@ -336,7 +336,7 @@ There are some limits to know about before you decide:
 - **It can't count back from a date.** It won't know that a lease ends in 6 months. You upload the list of leases or services for the month, and the emails start from there.
 - **It doesn't book appointments.** The form asks for a preferred day, and your team confirms the time.
 - **Text messages need your own Twilio account** and the customer's permission.
-- **Some features depend on the plan.** Slack alerts and custom wording for form replies start on Growth. Form replies from your own domain start on Pro ($149 a month). Emails to your full list are sent from your domain on every plan.
+- **Some features depend on the plan.** Custom wording for form replies starts on Growth. Form replies from your own domain start on Pro ($149 a month). Emails to your full list are sent from your domain on every plan.
 
 If your dealer CRM already does all of this well, you don't need another tool. You may only need to improve the wording of its emails, and the templates in this guide work there too.
 

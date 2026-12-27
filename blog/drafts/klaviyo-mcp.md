@@ -220,7 +220,7 @@ Some of a store's marketing doesn't start from an order, however. When the tea s
 
 ![Claritia asking an owner to approve an email, with the audience and send time listed](/assets/blog/ui/ui-ai-approval.webp)
 
-The two can also work together. On the Growth plan, a Claritia form can [pass new sign-ups to Klaviyo](/integrations/klaviyo), so the guests from the tasting join the welcome flow from the example above. Claritia costs $49 a month in addition to what you pay for Klaviyo. It's worth that if you hold events or launches regularly, and probably not for one tasting a year.
+The two can also work together. A Claritia form can [pass new sign-ups to Klaviyo](/integrations/klaviyo), so the guests from the tasting join the welcome flow from the example above. Claritia costs $49 a month in addition to what you pay for Klaviyo. It's worth that if you hold events or launches regularly, and probably not for one tasting a year.
 
 ## FAQs about Klaviyo MCP
 

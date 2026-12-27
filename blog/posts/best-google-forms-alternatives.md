@@ -165,7 +165,7 @@ The finished form has its own link, and one script tag puts it on your site as p
 - **Styles and templates:** 108 form styles and 1,000 templates, with your own brand from Growth.
 - **Follow-up after submit:** each answer can start an email workflow.
 - **Claritia's AI form builder:** drafts a new form from one plain sentence.
-- **CRM and spreadsheets:** from Growth, leads go to your CRM and answers to Google Sheets.
+- **CRM and spreadsheets:** leads go to your CRM and answers to Google Sheets.
 
 ### Pros
 
@@ -176,7 +176,7 @@ The finished form has its own link, and one script tag puts it on your site as p
 ### Cons
 
 - **No lasting free plan:** Google Forms stays free, and Claritia's trial ends after 30 days.
-- **Google Sheets needs a paid plan:** the connection starts on Growth.
+- **Google Sheets isn't free for good:** the connection works during the 30-day trial, and then you need a paid plan.
 - **No built-in meeting booking:** you link to your scheduling tool from the thank-you screen.
 - **No mobile app:** you work in the browser on your phone.
 - **Newer tool:** its community is smaller than Google's, and Zapier and Make apps aren't available yet.
@@ -574,7 +574,7 @@ Tally, because it doesn't cap forms or submissions within fair use. Choose Fillo
 
 ### Which Google Forms alternatives work with Google Sheets?
 
-Tally, Fillout and Zoho Forms connect to Google Sheets on their free plans. Claritia connects from Growth, where it can also send answers to CRMs such as HubSpot and Pipedrive.
+Tally, Fillout and Zoho Forms connect to Google Sheets on their free plans. Claritia connects on every plan and during its 30-day trial, and it can also send answers to CRMs such as HubSpot and Pipedrive.
 
 ### Is Microsoft Forms better than Google Forms?
 

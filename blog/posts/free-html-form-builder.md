@@ -197,7 +197,7 @@ button: See our address and hours
 - **Spam protection:** Cloudflare Turnstile, a hidden trap for bots and disposable email blocking.
 - **Logic on every plan:** Multi-page forms, show-if logic and calculations.
 - **Follow-up after submit:** Each answer can start an email workflow that waits or branches, based on what the person told you.
-- **CRM connections:** From Growth, each lead can also go to HubSpot and other CRMs.
+- **CRM connections:** Each lead can also go to HubSpot and other CRMs.
 
 ### Pros
 
@@ -499,7 +499,7 @@ Choose by what should happen after someone submits, and by how many answers you 
 - **A form that adds up prices:** [Cognito Forms](https://www.cognitoforms.com/).
 - **A quick internal form:** [Google Forms](https://www.google.com/forms/about/).
 - **A form you code yourself:** [Formspree](https://formspree.io/).
-- **Answers that start a follow-up email:** [Claritia](/), which can also send leads to your CRM from Growth.
+- **Answers that start a follow-up email:** [Claritia](/), which can also send leads to your CRM.
 
 The bike shop's own needs shorten the list quickly:
 

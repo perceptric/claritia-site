@@ -156,7 +156,7 @@ Tally is cheaper in every row, and the gap grows with the number of answers. We 
 
 ## How to connect Tally to Claritia for follow-up emails
 
-You don't have to replace Tally to add follow-up emails. [Claritia connects to Tally](/integrations/tally) from the Growth plan, which costs $49 a month, or $39 on yearly billing. Your form stays where it is, with the same link and the same design. Each new answer also arrives in Claritia, where the person becomes a contact who can receive a series of emails.
+You don't have to replace Tally to add follow-up emails. [Claritia connects to Tally](/integrations/tally) on every plan. The first one costs $49 a month, or $39 on yearly billing, and you can try the connection during the free trial. Your form stays where it is, with the same link and the same design. Each new answer also arrives in Claritia, where the person becomes a contact who can receive a series of emails.
 
 The connection uses a webhook, which is a web address that receives each answer at the moment it's sent. Tally includes webhooks on the free plan, so you don't need Pro for this. There are three steps:
 

@@ -180,7 +180,7 @@ We read the prices for Zoho CRM's yearly plans, ActiveCampaign and HubSpot's Mar
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
-You describe a form in a sentence, or start from one of 1,000 templates. Calculations can add up points while someone answers. When the form is sent, the lead gets a follow-up email, and from the Growth plan the answers go to your CRM.
+You describe a form in a sentence, or start from one of 1,000 templates. Calculations can add up points while someone answers. When the form is sent, the lead gets a follow-up email, and the answers go to your CRM.
 
 The property software company would ask Rosa three questions:
 
@@ -505,7 +505,7 @@ Use the scoring in your current CRM if the plan that includes it fits your budge
 - **You want AI contact scores at a mid price:** [Freshsales](https://www.freshworks.com/crm/sales/) Pro.
 - **Your leads warm up through email first:** [ActiveCampaign](https://www.activecampaign.com/) with the Pipelines add-on.
 - **You want to rank open deals:** [Pipedrive](https://www.pipedrive.com/) Premium.
-- **Your leads come from website forms and your CRM needs clean answers:** [Claritia](/) next to it, on Growth or above.
+- **Your leads come from website forms and your CRM needs clean answers:** [Claritia](/) next to it.
 
 If price decides it, compare a full year. The chart multiplies each monthly price by two reps and twelve months. HubSpot's bar adds the $1,500 onboarding fee and covers deal and company scores only, because contact scores need Marketing Hub.
 
@@ -558,4 +558,4 @@ Whichever tool you choose, the score needs good answers to work with. You can pr
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to build that form and send each lead a follow-up email, free for 30 days.
 
-Sending leads on to your CRM starts on the Growth plan. To plan the points first, read our guide to [what lead scoring is](/blog/what-is-lead-scoring), or see how [Claritia forms](/products/forms) work.
+Sending leads on to your CRM is on every plan, and you can test it during the free trial. Salesforce is on Scale. To plan the points first, read our guide to [what lead scoring is](/blog/what-is-lead-scoring), or see how [Claritia forms](/products/forms) work.

@@ -80,7 +80,7 @@ A single open house creates a lot of small tasks. The listing needs a page, an e
 
 There are 31 real estate forms to start from. You can also describe a group of contacts in plain words, such as everyone who asked about the north side, and send an email only to them.
 
-Claritia isn't a CRM, so you'll probably need one as well. From Growth, it can send leads to [HubSpot](/integrations/hubspot), [HighLevel](/integrations/gohighlevel) and several other CRMs. Follow Up Boss isn't one of them, which matters if your team already uses it. There's no MLS feed either, so you enter the property details yourself.
+Claritia isn't a CRM, so you'll probably need one as well. It can send leads to [HubSpot](/integrations/hubspot), [HighLevel](/integrations/gohighlevel) and several other CRMs. Follow Up Boss isn't one of them, which matters if your team already uses it. There's no MLS feed either, so you enter the property details yourself.
 
 **Pros:**
 - One line becomes the page, the emails, the posts and the form

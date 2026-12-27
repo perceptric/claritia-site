@@ -21,7 +21,7 @@ This guide compares six plugins and two hosted tools, with first-year and renewa
 - WPForms, Formidable Forms, Fluent Forms and Ninja Forms discount the first year. Budget for the renewal price, which is up to twice as much.
 - Before you buy, check that your license includes logic, calculations and the connection to your CRM. They often start on different plans.
 - For a free plugin, start with Forminator. Conditional logic and one-time payments through Stripe and PayPal cost nothing.
-- [Claritia](/) fits best if each WordPress lead should get a follow-up email. From Growth, the lead can also land in your CRM.
+- [Claritia](/) fits best if each WordPress lead should get a follow-up email. The lead can also land in your CRM.
 
 We read the prices for Claritia, WPForms, Gravity Forms and Jotform on December 22, 2026, and for Fluent Forms, Ninja Forms and Forminator on December 26. Formidable Forms' page wouldn't load for us in December, so its prices were read in November 2026.
 
@@ -137,7 +137,7 @@ After someone sends the form, Claritia can:
 - Email them back, using a draft you've already approved
 - Wait a few days, then check in again
 - Take a different path depending on what they answered
-- Pass the lead to HubSpot or another CRM, from Growth
+- Pass the lead to HubSpot or another CRM
 
 At the tree care company, a request marked "Storm damage" could get one email and a hedge trim another. Omar asked for a removal, so he receives this one while the office manager is on another call:
 
@@ -571,7 +571,7 @@ Forminator, for most sites, because it includes logic, one-time payments and Hub
 
 ### Can a WordPress form send leads to HubSpot?
 
-Yes. Forminator lists HubSpot in its free version. Gravity Forms has an add-on from Basic, Fluent Forms includes it on every paid license, and Ninja Forms has it on Pro. WPForms and Formidable Forms keep it on Elite. Claritia connects to HubSpot from Growth.
+Yes. Forminator lists HubSpot in its free version. Gravity Forms has an add-on from Basic, Fluent Forms includes it on every paid license, and Ninja Forms has it on Pro. WPForms and Formidable Forms keep it on Elite. Claritia connects to HubSpot on every plan.
 
 ## Get started with Claritia
 

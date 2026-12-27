@@ -23,7 +23,7 @@ This guide covers the setup in nine steps, what each plan includes, and how to f
 - To embed a HubSpot form, publish it, copy the embed code, and add your site's domain to HubSpot's tracking settings so submissions aren't marked as spam.
 - New leads usually have no owner, so name the people to notify, and have each of them turn on form alerts in their own settings.
 - Pop-up forms are built with HubSpot's CTA tool, which needs Marketing Hub or Content Hub Starter.
-- For logic on a smaller budget, form builders such as [Claritia](/) (from Growth) and [Fillout](https://www.fillout.com/) still send your leads to HubSpot.
+- For logic on a smaller budget, form builders such as [Claritia](/) and [Fillout](https://www.fillout.com/) still send your leads to HubSpot.
 
 ## What is a HubSpot form?
 
@@ -363,7 +363,7 @@ To save time on the call, reply with the date you need it finished and the numbe
 pop: flow | Chosen by her answer | Regular cleaning gets its own email
 :::
 
-Conditional logic, multi-page forms with a progress bar, hidden fields for UTM tags and popup embeds are on every plan, the free trial included. The [HubSpot integration](/integrations/hubspot) starts on Growth, at $49 a month or $39 billed yearly. It covers four jobs:
+Conditional logic, multi-page forms with a progress bar, hidden fields for UTM tags and popup embeds are on every plan, the free trial included. The [HubSpot integration](/integrations/hubspot) is on every plan too. After the trial, plans start at $49 a month, or $39 billed yearly. The integration covers four jobs:
 
 - **Contacts without duplicates:** each submission creates a HubSpot contact or updates the one with that email.
 - **Field mapping:** you match each question to a HubSpot property, such as company or job title.
@@ -418,12 +418,12 @@ Yes, on Marketing Hub or Content Hub Professional or Enterprise. Rules can show 
 
 ### Can I use another form builder with HubSpot?
 
-Yes. Fillout includes HubSpot on its free plan. Claritia has conditional logic on every plan, and sends each submission to HubSpot as a contact from Growth.
+Yes. Fillout includes HubSpot on its free plan. Claritia has conditional logic on every plan, and sends each submission to HubSpot as a contact.
 
 ## Get started with Claritia
 
 A short HubSpot form on the free plan is a good first form. Add your domain to the tracking settings, name the people to notify, and confirm that a test submission reaches your CRM.
 
-Consider a second tool when people leave because the form asks everyone everything, or when leads wait a day or more for a first reply. The [HubSpot integration](/integrations/hubspot) starts on Growth, so you can try the form and the follow-up email during the trial and connect HubSpot later. Our [form templates](/templates) are ready to edit if you'd like a head start.
+Consider a second tool when people leave because the form asks everyone everything, or when leads wait a day or more for a first reply. The [HubSpot integration](/integrations/hubspot) is part of the free trial, so you can try the form, the follow-up email and the HubSpot connection together. Our [form templates](/templates) are ready to edit if you'd like a head start.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form that only asks each person what applies to them, and approve your first follow-up email today.

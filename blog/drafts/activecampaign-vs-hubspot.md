@@ -142,7 +142,7 @@ ActiveCampaign takes some time to learn. Build one automation completely, run it
 
 You don't have to choose one tool for everything. In a third arrangement, HubSpot stays as the place where the salespeople work, on the free tools or on Starter, and a separate tool handles the campaigns. This works when your team likes the CRM and the marketing side is what you'd pay $800 a month for.
 
-[Claritia](/compare/hubspot) is our own product, and it can be used this way. It keeps contacts the same in both systems. When a salesperson updates a job title in HubSpot, it changes in Claritia, and an edit in Claritia goes back to HubSpot. The connection is included in every paid plan.
+[Claritia](/compare/hubspot) is our own product, and it can be used this way. It keeps contacts the same in both systems. When a salesperson updates a job title in HubSpot, it changes in Claritia, and an edit in Claritia goes back to HubSpot. The connection is included in every plan and in the free trial.
 
 ![A contact kept in step between HubSpot and Claritia](/assets/blog/ui/ui-email-crm-sync.webp)
 

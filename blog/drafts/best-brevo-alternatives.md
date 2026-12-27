@@ -226,7 +226,7 @@ lock | Cancel the paid plan | Your data stays on the free plan
 
 **Export your contacts.** Open the Contacts page, make sure no list or filter is switched on, and choose the export option under More actions. The file can take a few minutes, and a notice appears at the bell icon when it's ready. [Brevo's export guide](https://help.brevo.com/hc/en-us/articles/5310065850642-Export-your-contacts-from-Brevo) has the current steps. Include the column that shows who has opted out, because those people must stay opted out in the new tool.
 
-**Change your forms last.** If your sign-up form is on several pages, replacing every copy takes a while, and people will keep signing up during that time. Claritia can [add new sign-ups to a Brevo list](/integrations/brevo) from the Growth plan, so both tools have the same people while you finish.
+**Change your forms last.** If your sign-up form is on several pages, replacing every copy takes a while, and people will keep signing up during that time. Claritia can [add new sign-ups to a Brevo list](/integrations/brevo), so both tools have the same people while you finish.
 
 **Cancel, and don't close.** These are two different actions in Brevo. When you [cancel the subscription](https://help.brevo.com/hc/en-us/articles/208593449-Cancel-your-subscription), your data stays and the account moves to the free plan, so you can go back for anything you forgot. Closing the account can't be undone. The free account isn't permanent either, because Brevo [removes it after four months](https://help.brevo.com/hc/en-us/articles/4410311028626-About-the-deletion-of-inactive-Free-plan-accounts) without use. Save copies of your best emails and reports somewhere else before then.
 

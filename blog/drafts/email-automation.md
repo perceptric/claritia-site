@@ -391,7 +391,7 @@ A workflow can start when someone:
 
 These cover the first 8 workflows in this guide. For the ninth, the win-back, you describe the group, and customers join it when they match.
 
-Two limits are worth knowing before you plan your workflows. Shopify, Stripe and Slack connections are only available on paid plans, so during the trial you can build the form and draft the emails, but you can't connect the store yet. And Claritia can't see replies that arrive in your own inbox. If a customer answers your automatic email and you continue the conversation there, someone on your team has to remove that contact from the workflow.
+Two limits are worth knowing before you plan your workflows. Taking payments in a form needs a paid plan, so during the trial you can connect Shopify and Slack and draft the emails, but the form itself can't charge a card yet. And Claritia can't see replies that arrive in your own inbox. If a customer answers your automatic email and you continue the conversation there, someone on your team has to remove that contact from the workflow.
 
 As for the volume, Anvil & Edge sends 9,010 emails a month, with the newsletter included. This fits within the 10,000 emails on the Growth plan.
 

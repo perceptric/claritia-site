@@ -303,7 +303,7 @@ There are some limits to know about:
 
 - **No lead scoring.** If your team depends on it, [HubSpot Marketing Hub](https://www.hubspot.com/pricing/marketing) includes it from Professional. That plan costs $890 a month billed monthly, plus a required $3,000 onboarding fee, as of December 22, 2026.
 - **Salesforce is only on Scale.** If a Salesforce connection is all you need, our guide to [email marketing for Salesforce](/blog/email-marketing-for-salesforce) covers other tools.
-- **CRM connections aren't part of the free trial.** They start on the Growth plan.
+- **Salesforce isn't part of the free trial.** It's on the Scale plan. You can connect HubSpot and the other CRMs during the trial.
 
 To decide whether the cost makes sense, compare it with the value of one deal. A year of Growth billed monthly costs $588. In our example, one deal is worth $52,800 for the installation alone, so a single additional deal would cover the cost many times over. For more options, see our list of [B2B email marketing software](/blog/b2b-email-marketing-software).
 

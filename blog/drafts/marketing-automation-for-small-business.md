@@ -269,7 +269,6 @@ You can also let one answer on the form decide what happens next. The workflow b
 
 It has some limits that may matter to you:
 
-- Slack and other connections start on the Growth plan, so they aren't available during the trial.
 - The trial includes 1,000 emails over 30 days, and there is no free plan afterward.
 - Claritia isn't a booking calendar or a customer database, so keep the tools you use for those.
 

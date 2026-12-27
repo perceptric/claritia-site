@@ -156,7 +156,7 @@ This table shows what's free, who can log in and what the first paid plan costs:
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
-You describe the form in one sentence or start from a template. This is a sign-up form for a coffee tasting, built from a short request. The HubSpot link in the picture comes with paid plans:
+You describe the form in one sentence or start from a template. This is a sign-up form for a coffee tasting, built from a short request. The HubSpot link in the picture works during the free trial too:
 
 ![Claritia building a coffee tasting sign-up form from one sentence, with a phone field added on request](/assets/blog/ui/ui-forms-build.webp)
 
@@ -188,7 +188,7 @@ If the form has to stay at $0 for years, choose one of the tools below.
 ### Cons
 
 - **No free plan after the trial:** Your forms keep saving answers, but emails stop until you choose a paid plan.
-- **No payments in the trial:** Stripe, HubSpot and Google Sheets start on Growth, so the studio couldn't take class fees for free.
+- **No payments in the trial:** Stripe payments start on Growth, so the studio couldn't take class fees for free.
 - **Newer tool:** Its app marketplace and community are smaller than those of the big names.
 - **No built-in meeting booking:** You'd use a scheduling tool next to it.
 

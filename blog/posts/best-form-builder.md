@@ -182,7 +182,7 @@ pop: check | You approved this once | Every new request now gets it
 - **Unlimited forms:** Multi-page forms, conditional logic, calculations and file uploads are on every plan.
 - **Follow-up workflows:** A submission can start a series of emails, with waits and branches that depend on the answers.
 - **Templates and styles:** You get 1,000 form templates and 108 form styles.
-- **CRM connections:** From Growth, leads can go to HubSpot, Pipedrive, Attio and other CRMs. Salesforce is on Scale.
+- **CRM connections:** Leads can go to HubSpot, Pipedrive, Attio and other CRMs. Salesforce is on Scale.
 
 If you start from your website, Claritia picks up the colors, font and button style, so the form matches the page around it:
 
@@ -544,7 +544,7 @@ Google Forms is free with a personal account. For business use, it's included in
 
 Choose by the requirement you can't give up:
 
-- **Forms that start a follow-up:** [Claritia](/). The first email starts from the form, and from Growth the CRM record does too.
+- **Forms that start a follow-up:** [Claritia](/). The first email starts from the form, and so does the CRM record.
 - **Design, with the budget for it:** [Typeform](https://www.typeform.com/).
 - **Many builders at no cost:** [Fillout](https://www.fillout.com/).
 - **Many responses at no cost:** [Tally](https://tally.so/).

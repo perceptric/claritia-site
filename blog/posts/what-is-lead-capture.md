@@ -285,8 +285,7 @@ You can describe a form in one sentence, let Claritia read your website and buil
 
 For lead capture, you get:
 
-- **On every plan:** hidden fields, conditional logic, spam protection and follow-up emails.
-- **From Growth, at $49 a month or $39 billed yearly:** connections to HubSpot, Pipedrive, Attio and other CRMs, plus alerts in Slack.
+- **On every plan, from $49 a month or $39 billed yearly:** hidden fields, conditional logic, spam protection and follow-up emails, with connections to HubSpot, Pipedrive, Attio and other CRMs, plus alerts in Slack.
 - **On Scale:** Salesforce.
 
 One form can appear in five ways, which you choose on the Share screen:
@@ -326,7 +325,7 @@ Its strength is control over when a form appears, and the rules you get depend o
 - **From Basic:** rules for the page, time on site and how far someone has scrolled.
 - **From Plus:** A/B tests.
 - **From Pro:** exit intent, which shows a form when someone is about to leave.
-- **From Growth:** spin-a-wheel coupons and the Shopify connection.
+- **From Growth:** spin-a-wheel coupons.
 
 You can build popups, floating bars, fullscreen overlays, slide-ins and inline forms from templates, and use them on WordPress and other sites.
 

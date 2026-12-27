@@ -256,7 +256,7 @@ Add automations one at a time, in this order:
 2. **The thank-you,** a few days after a purchase.
 3. **The "should I keep sending these?" email,** after six months of silence.
 
-An automation is a short path of emails and waits. This one in Claritia belongs to a coffee company. It starts when a new customer orders from its Shopify store, and the store connection needs a paid plan:
+An automation is a short path of emails and waits. This one in Claritia belongs to a coffee company. It starts when a new customer orders from its Shopify store, and you can connect the store during the free trial:
 
 ![A welcome workflow in Claritia that starts when a new customer orders, with a two-day wait](/assets/blog/ui/ui-email-workflow.webp)
 

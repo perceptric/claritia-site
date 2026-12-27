@@ -354,11 +354,11 @@ Two details can change the calculation. The first is text messages: Klaviyo char
 
 Here is how you'd set up the series from this guide:
 
-1. **Connect your store.** Store connections are available from the Growth plan.
+1. **Connect your store.** You can do this on every plan, and the free trial is included.
 2. **Describe the sequence.** For example: "Send a reminder, then answer the size question the next day."
 3. **Review the emails.** Claritia writes them in your brand's voice, and you change anything that isn't right. Nothing is sent until you approve it.
 
-It isn't the right choice for every store, so check these limits first. The cart workflow only works with Shopify. The shopper has to start the checkout and enter an email address, so adding a product to the cart or viewing a page doesn't start anything. Text messages need your own Twilio account. During the free trial you can write the emails, but you can't connect a store until you're on a paid plan.
+It isn't the right choice for every store, so check these limits first. The cart workflow only works with Shopify. The shopper has to start the checkout and enter an email address, so adding a product to the cart or viewing a page doesn't start anything. Text messages need your own Twilio account.
 
 If recovering carts is your main goal, Klaviyo or Omnisend will give you more tools for it. Claritia makes more sense when the same small team also writes the newsletter, plans product launches and publishes social posts, and wants to do all of that in one place with one approval step.
 

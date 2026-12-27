@@ -134,7 +134,7 @@ Claritia keeps its contact list and HubSpot's in sync in both directions, and it
 
 It also connects to Shopify. A new customer, an order or a checkout left unfinished for an hour can each start an email. It can't react to people who only looked at a product, and it doesn't predict what someone will spend next. If your income depends on that kind of email, keep Klaviyo.
 
-The HubSpot sync starts on the Growth plan. During the free trial you can try the emails, posts and forms, and you can turn on the sync after you've chosen a plan.
+The HubSpot sync is on every plan, and it's part of the free trial. You can turn it on in the first week, together with the emails, posts and forms, and check it against your own contacts.
 
 ## FAQs about the HubSpot Klaviyo integration
 

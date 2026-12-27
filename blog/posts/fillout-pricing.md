@@ -338,7 +338,7 @@ For the tutoring company, Free is enough to launch, and Starter is worth $15 a m
 
 If Fillout's plans don't fit, start with one of our two lists. [The best Typeform alternatives](/blog/best-typeform-alternatives) covers paid and free options, and [the best free form builders](/blog/best-free-form-builder) covers tools that cost nothing.
 
-[Claritia](/) is our own product, so weigh this part with that in mind. It suits teams that care as much about the emails after the form as the form itself. You describe what you need in a sentence, and it builds the form and drafts the follow-up emails for you to approve. From Growth, it can also send each lead to your CRM.
+[Claritia](/) is our own product, so weigh this part with that in mind. It suits teams that care as much about the emails after the form as the form itself. You describe what you need in a sentence, and it builds the form and drafts the follow-up emails for you to approve. It can also send each lead to your CRM.
 
 ![Claritia building a sign-up form from a one-sentence request, then adding a phone number field](/assets/blog/ui/ui-forms-build.webp)
 

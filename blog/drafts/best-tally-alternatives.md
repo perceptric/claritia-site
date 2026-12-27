@@ -61,7 +61,7 @@ Tally collects an answer and shows it to you. What happens next is up to you, an
 
 [Claritia](/) is made for the part after the form. When an answer arrives, it can start a series of emails that you've approved in advance. It can also send the person's details to one of 12 CRMs, which are the tools that sales teams use to keep track of customers. Eleven of the 12 are available from the Growth plan, and Salesforce needs the Scale plan.
 
-You can use this without giving up your forms. [Connect Tally](/integrations/tally) through a webhook, and every new answer appears in Claritia as a contact. The people who fill in your form won't notice a difference, except that they hear back sooner. The connection starts on Growth, so you can't test it during the trial. If you'd prefer to have everything in one place later, you can rebuild the form in Claritia, with its own logic and branding.
+You can use this without giving up your forms. [Connect Tally](/integrations/tally) through a webhook, and every new answer appears in Claritia as a contact. The people who fill in your form won't notice a difference, except that they hear back sooner. The connection is part of the free trial, so you can test it with your own form first. If you'd prefer to have everything in one place later, you can rebuild the form in Claritia, with its own logic and branding.
 
 ![A HubSpot contact and a Claritia contact with the same details, kept matching in both directions](/assets/blog/ui/ui-email-crm-sync.webp)
 

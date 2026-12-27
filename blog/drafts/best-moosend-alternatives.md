@@ -123,7 +123,7 @@ What wouldn't move is any email triggered by someone looking at a product. Clari
 
 - Sending is counted, so a business that writes every day should compare the totals first
 - No emails based on what visitors view
-- Checkout reminders work with Shopify only, from the Growth plan
+- Checkout reminders work with Shopify only
 
 **Cost:** from $49 a month with 10,000 emails. There's a 30-day free trial and no lasting free plan.
 

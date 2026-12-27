@@ -21,7 +21,7 @@ This guide explains which format suits which page, compares the seven tools on p
 - Check where each lead goes and how soon the person hears back. A slow reply wastes a good form.
 - Read the limit before the price. Form tools count responses, popup tools count impressions, chat tools count conversations, and landing page tools count visitors.
 - Top picks: [Claritia](/), [HubSpot](https://www.hubspot.com/), [OptinMonster](https://optinmonster.com/), [Tidio](https://www.tidio.com/), [Typeform](https://www.typeform.com/), [Fillout](https://www.fillout.com/) and [Unbounce](https://unbounce.com/).
-- [Claritia](/), our own product, fits when each lead should get a follow-up email immediately and, from the Growth plan, reach your CRM.
+- [Claritia](/), our own product, fits when each lead should get a follow-up email immediately and reach your CRM.
 
 ## What is lead capture software?
 
@@ -116,7 +116,7 @@ We read these prices on December 22, 2026, on each company's own page. Tidio's w
 
 | Tool | Best for | Free plan | Paid from | How it captures leads |
 |---|---|---|---|---|
-| [Claritia](/) | Forms that start follow-up emails and, from Growth, send leads to your CRM | 30-day free trial, 250 submissions | $39 a month, billed yearly | Forms in the page, popups, slide-ins and side tabs |
+| [Claritia](/) | Forms that start follow-up emails and send leads to your CRM | 30-day free trial, 250 submissions | $39 a month, billed yearly | Forms in the page, popups, slide-ins and side tabs |
 | [HubSpot](https://www.hubspot.com/) | Teams that want forms and chat inside a CRM | Yes, for up to 2 users | $20 a seat a month (Starter) | Forms, live chat and chatbots |
 | [OptinMonster](https://optinmonster.com/) | Popups on content-heavy sites | Free trial with 500 impressions | $210 a year | Popups, floating bars and inline forms |
 | [Tidio](https://www.tidio.com/) | Capturing leads in live chat | Yes, 50 human conversations a month | $33 a month, billed yearly | Live chat, chat Flows and an AI agent |
@@ -170,7 +170,7 @@ Claritia can write the form from one sentence or from your website, or you can s
 - **Popup embed:** any form can be a popup on every plan, with one script tag. The [Claritia forms](/products/forms) page shows each format.
 - **Tracking:** hidden fields keep UTM tags, the page and the referrer. You can add tags for Google Analytics, Google Tag Manager, Meta Pixel and Google Ads.
 - **Spam control:** Cloudflare spam protection, a honeypot (a hidden field only bots fill in), a rate limit and disposable email blocking.
-- **CRM links:** from Growth, leads go to HubSpot, Pipedrive, Attio and other CRMs. See how the [HubSpot integration](/integrations/hubspot) works.
+- **CRM links:** leads go to HubSpot, Pipedrive, Attio and other CRMs. See how the [HubSpot integration](/integrations/hubspot) works.
 
 ### Pros
 
@@ -181,7 +181,7 @@ Claritia can write the form from one sentence or from your website, or you can s
 ### Cons
 
 - **Newer tool:** established tools have larger app marketplaces and communities.
-- **No Zapier or Make apps yet:** webhooks work on every plan, and built-in connections start on Growth.
+- **No Zapier or Make apps yet:** webhooks and the built-in connections work on every plan.
 - **No live chat:** Amira's question would need a separate chat tool.
 - **No lead owners:** it doesn't assign a lead to a person.
 - **No built-in meeting booking:** you link to a scheduling tool.
@@ -512,7 +512,7 @@ We read these prices in November 2026:
 
 Pick the tool that fits the page where most of your good visitors already are:
 
-- **[Claritia](/):** each lead should get a follow-up email and, from Growth, reach your CRM right away.
+- **[Claritia](/):** each lead should get a follow-up email and reach your CRM right away.
 - **[HubSpot](https://www.hubspot.com/):** you already work in HubSpot and want forms and chat in one place.
 - **[OptinMonster](https://optinmonster.com/):** your site is full of articles and you want more signups from readers.
 - **[Tidio](https://www.tidio.com/):** your visitors ask questions before they buy, and someone can answer them.
@@ -559,7 +559,7 @@ They do different jobs, so many sites use both. An embedded form serves visitors
 
 ### Can lead capture software send leads to my CRM?
 
-Most of it can. Claritia sends leads to HubSpot, Pipedrive, Attio and other CRMs from Growth, and to Salesforce on Scale. HubSpot stores them in its own CRM, and Typeform and Fillout connect to HubSpot.
+Most of it can. Claritia sends leads to HubSpot, Pipedrive, Attio and other CRMs on every plan, and to Salesforce on Scale. HubSpot stores them in its own CRM, and Typeform and Fillout connect to HubSpot.
 
 ### What should I do with a lead right after I capture it?
 

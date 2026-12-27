@@ -115,7 +115,7 @@ Thu | facebook | What to knit with it | Post
 Fri | mail | Now open to everyone | Email
 :::
 
-It also connects to Shopify from the Growth plan. A new order can then start a thank-you email or a short series on how to care for the product. You can choose who receives an email by describing the group in plain words, such as people who bought twice and haven't ordered for 90 days:
+It also connects to Shopify. A new order can then start a thank-you email or a short series on how to care for the product. You can choose who receives an email by describing the group in plain words, such as people who bought twice and haven't ordered for 90 days:
 
 ![A Claritia segment of people who bought twice and haven't ordered for 90 days](/assets/blog/ui/ui-email-segment.webp)
 

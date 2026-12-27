@@ -21,7 +21,7 @@ This guide compares eight form builders by what the sync does, which plan includ
 - Seven of the eight include Google Sheets for free. How many answers you get ranges from 10 a month on Typeform to no set number on Google Forms and Tally.
 - Before you choose, find out what happens when you add a question, whether old answers can be sent too, and whether the tool retries when a send fails.
 - Top picks: [Claritia](/), [Google Forms](https://www.google.com/forms/about/), [Fillout](https://www.fillout.com/), [Tally](https://tally.so/), [Jotform](https://www.jotform.com/), [Paperform](https://paperform.co/), [Typeform](https://www.typeform.com/) and [Zoho Forms](https://www.zoho.com/forms/).
-- [Claritia](/) fits when the form should also start follow-up emails and send the lead to your CRM. Its Google Sheets sync starts on the Growth plan.
+- [Claritia](/) fits when the form should also start follow-up emails and send the lead to your CRM. Its Google Sheets sync is on every plan, and you can use it during the free trial.
 
 ## What is a form builder for Google Sheets?
 
@@ -128,7 +128,7 @@ Read the "Google Sheets on" column next to the free plan column. Together they s
 
 We read these prices and limits on December 22, 2026, on each company's own page. Zoho Forms is the exception: its prices and form count were read in November 2026, and its submission limits on December 26, 2026. What each Google Sheets integration does comes from the tools' pages, read in November 2026.
 
-For most forms, the monthly limit decides it. Google Forms and Tally don't set a monthly number, and Claritia's sync is on a paid plan. These are the rows you'd get for free from the other five:
+For most forms, the monthly limit decides it. Google Forms and Tally don't set a monthly number, and Claritia's sync is free only during the 30-day trial. These are the rows you'd get for free from the other five:
 
 :::chart
 title: New rows you can add to your sheet each month for free
@@ -160,11 +160,11 @@ Need to change it? Reply before Tuesday at noon and we'll update your order.
 button: See what's in this week's box
 :::
 
-On Growth and up, the [Google Sheets integration](/integrations/google-sheets) adds the row, and the same answer can also create a lead in your CRM and post an alert in Slack:
+The [Google Sheets integration](/integrations/google-sheets) adds the row, and the same answer can also create a lead in your CRM and post an alert in Slack:
 
 ![Claritia's list of integrations with HubSpot, Slack and Google Sheets switched on](/assets/blog/ui/ui-forms-integrations.webp)
 
-The free trial doesn't include the sync. You test the form and the emails first, and download your answers as a CSV.
+The free trial includes the sync, so you can test the form, the emails and the rows in your own sheet. After 30 days, the sync needs a paid plan.
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
@@ -183,7 +183,7 @@ The free trial doesn't include the sync. You test the form and the emails first,
 
 ### Cons
 
-- **Sheets needs Growth:** the sync isn't in the free trial, and there's no lasting free plan.
+- **No lasting free plan:** the sync works during the 30-day trial, and after that plans start at $49 a month.
 - **Newer tool:** it has a smaller marketplace than the others here, and no Zapier or Make apps yet.
 - **No built-in meeting booking:** you'd use a separate scheduling tool.
 
@@ -577,6 +577,6 @@ Yes, there are several. Google Forms is free, and Fillout, Tally, Jotform, Paper
 
 Choose a form builder that adds each answer once, loses none of them and has room for your busiest month. Then test it with one real answer before you share the form.
 
-If your sheet is a list of people waiting to hear from you, have the form write back as well. In Claritia, you can build the form and check the email it drafts during the trial, then move to Growth when you want the rows in Google Sheets. Read how the [Google Sheets integration](/integrations/google-sheets) works, or see all [integrations](/integrations).
+If your sheet is a list of people waiting to hear from you, have the form write back as well. In Claritia, you can build the form, check the email it drafts and watch the rows arrive in Google Sheets, all during the free trial. Read how the [Google Sheets integration](/integrations/google-sheets) works, or see all [integrations](/integrations).
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first form and its follow-up email, free for 30 days.

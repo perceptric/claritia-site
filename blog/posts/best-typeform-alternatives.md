@@ -155,7 +155,7 @@ Rebuilding a form is quick. You describe it in one sentence, or choose from 1,00
 ### Key features
 
 - **Follow-up after submit:** an answer can start an email workflow with waits and different paths. Claritia drafts the emails, and they wait for your approval.
-- **Typeform answers:** from Growth, the [Typeform connection](/integrations/typeform) brings in answers from your live forms.
+- **Typeform answers:** the [Typeform connection](/integrations/typeform) brings in answers from your live forms.
 - **Styles:** 108 form styles on every plan, and your own brand from Growth.
 - **Room to grow:** 2,000 submissions a month on Growth, and no limit on Scale.
 

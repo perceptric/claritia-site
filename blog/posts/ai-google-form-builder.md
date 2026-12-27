@@ -20,7 +20,7 @@ This guide covers how to choose, how to write a prompt that gives you a usable d
 - Google Forms has its own AI tool, "Help me create a form", powered by Gemini. It needs an eligible Google Workspace or Google AI plan.
 - Gemini drafts new forms and quizzes. Google says it can't edit an existing form or build a form with several sections.
 - Add-ons such as [Form Builder GPT](https://workspace.google.com/marketplace/app/form_builder_gpt_myquizgpt/290631259928) add AI question writing to Google Forms itself.
-- AI form builders such as [Claritia](/), [Fillout](https://www.fillout.com/), [Tally](https://tally.so/) and [Jotform](https://www.jotform.com/) build the form in their own editor and send answers to Google Sheets. In Claritia, the Sheets connection starts on Growth.
+- AI form builders such as [Claritia](/), [Fillout](https://www.fillout.com/), [Tally](https://tally.so/) and [Jotform](https://www.jotform.com/) build the form in their own editor and send answers to Google Sheets. In Claritia, the Sheets connection is on every plan.
 - Whichever you use, the draft still needs you. Check the answer choices, add the logic yourself and send one test answer before you share the link.
 
 ## What you need to build a Google Form with AI
@@ -296,7 +296,7 @@ What each part costs:
 
 - **Building with AI:** the 30-day trial includes 100 AI credits. A whole new form uses 10 and a small change uses 1, so the workshop form with three fixes would use 13.
 - **Google Forms import:** included on every plan, and in the trial.
-- **Google Sheets:** starts on Growth, at $49 a month or $39 billed yearly.
+- **Google Sheets:** on every plan and in the free trial. Plans start at $49 a month, or $39 billed yearly.
 
 **Strong fit:** sign-up and lead forms where people should hear back from you. **Look elsewhere if** you need a lasting free plan, or only want a form and a sheet.
 
@@ -361,11 +361,11 @@ No. Running "Help me create a form" on an existing form replaces its content. To
 
 ### What is the best AI form builder for Google Forms?
 
-Gemini, if you're on an eligible plan, because it's built in. On a free account, try an add-on. For customer-facing forms that also start a follow-up email, build the form in Claritia and send the answers to Google Sheets from Growth.
+Gemini, if you're on an eligible plan, because it's built in. On a free account, try an add-on. For customer-facing forms that also start a follow-up email, build the form in Claritia and send the answers to Google Sheets.
 
 ### Can an AI form builder send answers to Google Sheets?
 
-Yes. Fillout, Tally and Jotform all connect to Google Sheets, and Claritia does from Growth. You pick the sheet once, and new answers arrive on their own.
+Yes. Fillout, Tally and Jotform all connect to Google Sheets, and so does Claritia. You pick the sheet once, and new answers arrive on their own.
 
 ### Can I move my Google Form to another tool?
 

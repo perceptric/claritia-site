@@ -69,7 +69,7 @@ The table below matches each platform to the place where your customer data is t
 
 We put it first for one type of reader: a team of 2 or 3 people who currently make each piece of a campaign in a different app. When the email is written in one tool, the form in another and the posts in a third, every change has to be made three times. If the date moves, somebody has to remember all the places where it appears. [Claritia's AI](/platform/ai) makes the pieces together from the same goal, so they start with the same offer and the same date. An owner then has to approve each one before it goes out.
 
-Its data comes from your forms, the contacts you upload and the tools you connect. From the Growth plan, it can connect to the CRM or store you already use, which suits a business whose customer information is spread over several places.
+Its data comes from your forms, the contacts you upload and the tools you connect. It can connect to the CRM or store you already use, which suits a business whose customer information is spread over several places.
 
 It isn't the right choice for a company with a sales team. Claritia has no CRM of its own, so there are no deal stages, lead scores or call records. If your salespeople need those every day, look at HubSpot below.
 
@@ -82,7 +82,7 @@ It isn't the right choice for a company with a sales team. Claritia has no CRM o
 **Cons:**
 - No CRM or sales pipeline
 - No free plan after the 30-day trial
-- Store and CRM connections aren't in the trial
+- The Salesforce connection is only on the Scale plan
 
 **[Pricing](/pricing) (billed monthly):**
 - Growth: $49, with 10,000 emails
@@ -337,7 +337,7 @@ The trial terms differ between platforms:
 
 - **Klaviyo:** the free plan has room for 200 contacts. Check how much Composer use it includes.
 - **ActiveCampaign, HighLevel and Mailchimp:** 14 days. On Mailchimp, choose the Standard trial, because Essentials has no AI writing.
-- **Claritia:** 30 days and 1,000 emails. You upload your contacts as a CSV file, since store and CRM connections aren't part of the trial.
+- **Claritia:** 30 days and 1,000 emails. You can upload your contacts as a CSV file or connect your store or CRM. Only Salesforce is left out.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to plan your next launch, and review the emails, posts and form before you approve them.
 

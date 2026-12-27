@@ -102,7 +102,7 @@ users | The office sees the request | Wednesday morning
 mail | A second email, if they don't answer | Thursday evening
 :::
 
-Claritia also works with the Microsoft tools that your office uses. New answers can be added as rows in [Excel Online](/integrations/excel-online) and posted in a [Teams channel](/integrations/microsoft-teams), so nobody has to open another program to see them. They can also go to 12 CRMs, the tools that keep track of customers and deals. Salesforce is on the Scale plan, and the others start on Growth.
+Claritia also works with the Microsoft tools that your office uses. New answers can be added as rows in [Excel Online](/integrations/excel-online) and posted in a [Teams channel](/integrations/microsoft-teams), so nobody has to open another program to see them. They can also go to 12 CRMs, the tools that keep track of customers and deals. Salesforce is on the Scale plan, and the others are on every plan.
 
 ![A form connected to a CRM, a chat channel and a spreadsheet, with a note that a new person has filled it in](/assets/blog/ui/ui-forms-integrations.webp)
 
@@ -239,7 +239,7 @@ Choose Fillout if several people will build forms, because it doesn't charge for
 
 ### Can I export answers to Excel from a Microsoft Forms alternative?
 
-Usually, yes, through a CSV file, which Excel can open. Fillout can export one on its free plan, and Claritia can on every plan. From Growth, Claritia can also add each answer to an Excel Online workbook when it arrives.
+Usually, yes, through a CSV file, which Excel can open. Fillout can export one on its free plan, and Claritia can on every plan. Claritia can also add each answer to an Excel Online workbook when it arrives.
 
 ### Is Google Forms better than Microsoft Forms?
 

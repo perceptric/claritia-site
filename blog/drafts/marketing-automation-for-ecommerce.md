@@ -146,7 +146,7 @@ The clothing brand minnow divides its shoppers this way, according to [a Klaviyo
 
 The same story describes another useful rule. A new subscriber who leaves a checkout is in two flows at once, and could receive a welcome email and a checkout reminder on the same day. When this happens, minnow pauses the welcome until the checkout emails are done. If your tool can't pause a flow, let the welcome skip anyone who started a checkout in the last two days.
 
-In Claritia, this flow starts when a Shopify checkout has been unfinished for an hour. There are three conditions. The shopper must have typed an email address by then, or there's nobody to write to. It works for Shopify stores only, and the connection starts on the Growth plan. And if you already use Shopify's own free reminder, switch one of the two off, so that shoppers don't get both.
+In Claritia, this flow starts when a Shopify checkout has been unfinished for an hour. There are three conditions. The shopper must have typed an email address by then, or there's nobody to write to. It works for Shopify stores only. And if you already use Shopify's own free reminder, switch one of the two off, so that shoppers don't get both.
 
 ## Flows to send after the first order
 
@@ -450,7 +450,7 @@ In most tools you build a flow by placing each step on a diagram, and then you w
 
 You still make the decisions from this guide, such as the wait, the fork and the end. Claritia does the building and the first draft. The same tool can then write the launch email, the Instagram posts and the page for Fernlea's spring blend.
 
-It has limits that matter to a store. It can't see product views or stock levels, so flow 2 isn't possible and flow 7 has to be sent by hand. The store connection starts on Growth, so use the trial for drafting. Texts work through your own Twilio account.
+It has limits that matter to a store. It can't see product views or stock levels, so flow 2 isn't possible and flow 7 has to be sent by hand. You can connect the store during the trial and test the other flows with real orders. Texts work through your own Twilio account.
 
 ## FAQs about marketing automation for ecommerce
 

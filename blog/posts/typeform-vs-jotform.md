@@ -22,7 +22,7 @@ This comparison covers price at four sizes, what happens at the limit, design, l
 - Billed yearly, Typeform Basic costs $28 a month for 100 responses. Jotform Bronze costs $34 for 1,000 submissions.
 - At 10,000 answers a month, Typeform costs slightly less: $91 against $99, with five users instead of one.
 - Jotform caps payments separately: 10 a month on free, 100 on Bronze and 250 on Silver.
-- [Claritia](/) suits forms that collect leads who should each get a follow-up email. Sending them to your CRM starts on Growth.
+- [Claritia](/) suits forms that collect leads who should each get a follow-up email. It can also send them to your CRM.
 
 ## Typeform vs Jotform comparison
 
@@ -334,7 +334,7 @@ The [Claritia Forms](/products/forms) page explains how the forms work. If you'r
 - **Unlimited forms and teammates:** Both are included on every plan.
 - **A full trial:** You get 250 submissions in 30 days, with conditional logic and calculations.
 - **Your Typeform can keep running:** On Growth, Claritia takes in answers from [Typeform](/integrations/typeform), so old forms stay live while you move.
-- **Payments and signatures:** You need Growth or higher for Stripe payments, e-signatures and links to your CRM.
+- **Payments and signatures:** You need Growth or higher for Stripe payments and e-signatures.
 
 Growth costs $49 a month ($39 billed yearly) and includes 2,000 submissions a month. The other plans are on our [pricing](/pricing) page.
 

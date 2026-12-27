@@ -130,7 +130,7 @@ Add the domain in Claritia, then copy the records it gives you into your domain 
 
 ## Step 3: Import Mailchimp contacts into Claritia
 
-There are two ways to import. Connecting Mailchimp directly is available on paid plans, from Growth up. On the free trial, upload a CSV file exported from Mailchimp.
+There are two ways to import. You can connect Mailchimp directly, or upload a CSV file that you exported from it. Both work during the free trial.
 
 To import with the direct connection:
 

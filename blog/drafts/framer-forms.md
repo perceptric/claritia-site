@@ -114,7 +114,7 @@ The first line loads the form tool, and the second marks the place where the for
 
 ![The share panel for a Claritia form, with a link, the embed code and a row of display choices](/assets/blog/ui/ui-forms-share.webp)
 
-After that, you connect your CRM once in Claritia, and every form can use it. The plan you need depends on which CRM that is. HubSpot and ten other CRMs are included from Growth, at $49 a month or $39 billed yearly. Salesforce is on Scale, at $399 or $319 billed yearly. CRM connections aren't part of the free trial.
+After that, you connect your CRM once in Claritia, and every form can use it. The plan you need depends on which CRM that is. HubSpot and ten other CRMs are on every plan, from $49 a month or $39 billed yearly. Salesforce is on Scale, at $399 or $319 billed yearly. You can connect any of them except Salesforce during the free trial.
 
 The other features depend less on the plan. Embeds, conditional questions and multiple pages are on every plan, including the trial. So are follow-up emails, although you need Growth to write them in your own words and choose when they go out.
 

@@ -134,7 +134,7 @@ If that describes you, publish only from HubSpot for four weeks. Write down each
 
 ## Claritia as an alternative to Hootsuite for HubSpot users
 
-[Claritia](/) is our own product, and it's another way to fill the gap below Professional. HubSpot stays your CRM. Claritia plans and drafts the posts, emails and forms that bring new people in, and [syncs contacts both ways](/integrations/hubspot), so a detail that changes in one tool also changes in the other. The HubSpot connection is available from the Growth plan, which is $49 a month.
+[Claritia](/) is our own product, and it's another way to fill the gap below Professional. HubSpot stays your CRM. Claritia plans and drafts the posts, emails and forms that bring new people in, and [syncs contacts both ways](/integrations/hubspot), so a detail that changes in one tool also changes in the other. The HubSpot connection is on every plan, and the first paid plan is $49 a month.
 
 ![One contact shown in HubSpot and in Claritia, with the new job title matching in both](/assets/blog/ui/ui-email-crm-sync.webp)
 

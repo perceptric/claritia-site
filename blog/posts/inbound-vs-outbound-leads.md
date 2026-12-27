@@ -268,7 +268,7 @@ A shared spreadsheet and your normal inbox are enough until leads arrive faster 
 
 - **Forms:** build one from a sentence, from your website, or from one of 1,000 templates.
 - **Follow-up:** it drafts each email in your brand's voice and waits for your approval before sending.
-- **CRM:** from Growth, at $49 a month or $39 billed yearly, leads go to HubSpot, Pipedrive, Attio and others.
+- **CRM:** on every plan, from $49 a month or $39 billed yearly, leads go to HubSpot, Pipedrive, Attio and others.
 
 With HubSpot connected, the same person has matching details in both tools:
 

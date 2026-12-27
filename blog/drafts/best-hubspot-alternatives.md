@@ -132,13 +132,13 @@ The status column is how the team stays in control. Every piece arrives as a dra
 
 ![A launch in Claritia with emails, posts and a form across one week](/assets/blog/ui/ui-campaigns-calendar.webp)
 
-Claritia replaces the marketing side of HubSpot and nothing else. It has no CRM, so your deals and sales pipeline need to stay where they are, and from the Growth plan it can keep contacts in step with [HubSpot](/integrations/hubspot) in both directions. If you prefer to build every branch of an automation by hand, ActiveCampaign gives you finer control.
+Claritia replaces the marketing side of HubSpot and nothing else. It has no CRM, so your deals and sales pipeline need to stay where they are, and it can keep contacts in step with [HubSpot](/integrations/hubspot) in both directions. If you prefer to build every branch of an automation by hand, ActiveCampaign gives you finer control.
 
 **Pros:**
 - Email, [social posts](/platform/social), forms and landing pages come with every plan
 - Claritia AI learns your brand from your website, so drafts start in your style
 - No contact limit, and unlimited teammates
-- Two-way contact sync with HubSpot from Growth
+- Two-way contact sync with HubSpot
 
 **Cons:**
 - No CRM of its own, so deals and call notes need another home
@@ -396,7 +396,7 @@ Only if the CRM is the part you want to leave. This question worries many teams 
 There are two sensible routes:
 
 - **Keep HubSpot's CRM.** The free version covers two users and [1,000 contacts](https://www.hubspot.com/products/crm). If you have more contacts than that, keep your Starter seats for sales and move only the marketing.
-- **Move to another CRM.** Pipedrive, Attio, Copper and Zoho CRM are all worth a look. From the Growth plan, Claritia's forms can send new leads to [any of these CRMs](/integrations).
+- **Move to another CRM.** Pipedrive, Attio, Copper and Zoho CRM are all worth a look. Claritia's forms can send new leads to [any of these CRMs](/integrations).
 
 The first route is less work, because the sales team doesn't have to change anything. The sauna company has 2,000 contacts, too many for the free version, so its two salespeople stay on HubSpot Starter. The marketers move to a new tool, and a two-way sync keeps each contact the same in both places.
 
@@ -483,7 +483,7 @@ Professional is built for teams that want marketing, sales data and reporting in
 
 ### Can I keep HubSpot's CRM and use another marketing tool?
 
-Yes, many tools connect to it. With Claritia's Growth plan, a change to a contact in one tool also appears in the other.
+Yes, many tools connect to it. With Claritia, a change to a contact in one tool also appears in the other.
 
 ### Which is cheaper, HubSpot or Mailchimp?
 

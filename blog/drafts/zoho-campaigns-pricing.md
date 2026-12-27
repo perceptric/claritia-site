@@ -151,7 +151,7 @@ For the tutoring center, the work in question is the start of the school year. I
 
 If this replaces an afternoon of work each month, it's worth the difference. If you enjoy writing your own emails and rarely post on social media, choose Zoho, because you'd be paying us for help you don't need.
 
-The two companies' products can also work together. If your sales team uses [Zoho CRM](/integrations/zoho-crm), Claritia can send new form answers to it. That connection is part of the paid plans, starting with Growth.
+The two companies' products can also work together. If your sales team uses [Zoho CRM](/integrations/zoho-crm), Claritia can send new form answers to it. That connection is on every plan and in the free trial.
 
 ## FAQs about Zoho Campaigns pricing
 

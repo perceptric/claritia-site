@@ -128,7 +128,7 @@ Moving a form from Jotform takes three steps:
 2. Check the questions, and the follow-up email Claritia drafts.
 3. Approve the email. Nothing is sent before you do.
 
-From Growth, you can write the follow-up in your own words, and each lead can go to your CRM as well.
+Each lead can go to your CRM as well, and from Growth you can write the follow-up in your own words.
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
@@ -486,7 +486,7 @@ show: /assets/blog/ui/tpl-fitness-waiver-cover.webp
 
 ### What is the best Jotform alternative for a team?
 
-Fillout, if you need forms and many builders at a low price. Choose Claritia if your forms should lead to a follow-up email, and to a CRM record from Growth.
+Fillout, if you need forms and many builders at a low price. Choose Claritia if your forms should lead to a follow-up email, and to a CRM record.
 
 ### Which Jotform alternative has unlimited forms?
 

@@ -22,7 +22,7 @@ This guide explains what good form logic can do, how to test it, and how eight t
 - Basic logic shows or hides one question. Deeper logic skips pages, works out totals and uses hidden values.
 - Check what happens after the rules run: which ending people see, where the answer goes and which email they get.
 - Top picks: [Claritia](/), [Typeform](https://www.typeform.com/), [Fillout](https://www.fillout.com/), [Jotform](https://www.jotform.com/), [Tally](https://tally.so/), [Paperform](https://paperform.co/), [Zoho Forms](https://www.zoho.com/forms/) and [Gravity Forms](https://www.gravityforms.com/).
-- [Claritia](/) is the best match when the answers should also decide the follow-up email and, from Growth, reach your CRM.
+- [Claritia](/) is the best match when the answers should also decide the follow-up email and reach your CRM.
 
 Our prices are from December 22, 2026, read on each company's pricing page. For Zoho Forms, we read the limits on December 26 and the prices in November 2026.
 

@@ -185,7 +185,7 @@ Claritia makes sense when the email is one part of a larger job. When the rowing
 
 ![A follow-up in Claritia that sends one email to people who opened the first and another to people who didn't](/assets/blog/ui/ui-app-email.webp)
 
-You can also use the two together. From the Growth plan, Claritia connects to [MailerLite](/integrations/mailerlite), so the answers from a form can go straight into your MailerLite list.
+You can also use the two together. Claritia connects to [MailerLite](/integrations/mailerlite), so the answers from a form can go straight into your MailerLite list.
 
 ## FAQs about MailerLite pricing
 

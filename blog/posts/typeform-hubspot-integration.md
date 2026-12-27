@@ -22,7 +22,7 @@ This guide covers what the integration sends, the plans you need, the setup in f
 - It's included on all Typeform plans and works with HubSpot Free. Typeform Free takes only 10 responses a month, so a real lead form needs Basic or higher.
 - Map your email question first. Without it, returning people can become duplicate contacts.
 - The integration doesn't reply to leads, assign owners or book meetings. HubSpot workflows can handle owners and replies, on Professional or Enterprise.
-- [Claritia](/) can take your Typeform answers or replace the form, start a follow-up email and send the contact to HubSpot. Both connections start on its Growth plan.
+- [Claritia](/) can take your Typeform answers or replace the form, start a follow-up email and send the contact to HubSpot. Both connections are on every plan and in the free trial.
 
 ## What the Typeform HubSpot integration does
 
@@ -269,7 +269,7 @@ You describe the form in one sentence or start from one of 1,000 templates. Clar
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
-There are two ways to use it with Typeform and HubSpot, both on Growth and up.
+There are two ways to use it with Typeform and HubSpot, and you can try both during the free trial.
 
 ### Keep your Typeform and add the follow-up
 

@@ -231,7 +231,7 @@ SendGrid is cheaper in every row. The gap is widest for app emails alone, where 
 - It builds your sign-up form
 - Your whole team can log in at no added cost
 
-Automated emails come with every plan, and Shopify connects from Growth up. In this sample workflow, a new Shopify customer sets off a welcome email, a two-day delay and two follow-ups:
+Automated emails and the Shopify connection come with every plan. In this sample workflow, a new Shopify customer sets off a welcome email, a two-day delay and two follow-ups:
 
 ![A welcome email workflow in Claritia that starts with a new Shopify customer](/assets/blog/ui/ui-email-workflow.webp)
 

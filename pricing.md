@@ -70,21 +70,21 @@ Plans are priced by how many emails you send. Forms and social come with every p
 | Embeds on WordPress, Webflow, Framer, Shopify and Squarespace | Yes | Yes | Yes | Yes | Yes |
 | Google Analytics, Google Tag Manager, Meta Pixel and Google Ads tags | Yes | Yes | Yes | Yes | Yes |
 | Google Forms import | Yes | Yes | Yes | Yes | Yes |
-| HubSpot | – | Yes | Yes | Yes | Yes |
-| Omniscient | – | Yes | Yes | Yes | Yes |
-| Pipedrive, Attio, Close, Zoho CRM, Dynamics 365, GoHighLevel, Freshsales, Copper, Keap and monday CRM | – | Yes | Yes | Yes | Yes |
-| Slack, Microsoft Teams and Discord | – | Yes | Yes | Yes | Yes |
-| Google Sheets, Airtable, Notion, Excel Online, PostgreSQL and MySQL | – | Yes | Yes | Yes | Yes |
-| Mailchimp, Klaviyo, ActiveCampaign, Brevo, Kit and MailerLite | – | Yes | Yes | Yes | Yes |
-| Emails from your own Gmail or Outlook | – | Yes | Yes | Yes | Yes |
-| Linear, Trello, ClickUp, monday.com, SmartSuite, Zendesk, Freshdesk and Intercom | – | Yes | Yes | Yes | Yes |
-| Google Docs, DocuSign and PandaDoc | – | Yes | Yes | Yes | Yes |
-| Files to Google Drive, OneDrive, Dropbox, Box and Amazon S3 | – | Yes | Yes | Yes | Yes |
-| Segment, PostHog, Mixpanel and Amplitude | – | Yes | Yes | Yes | Yes |
-| Meta Conversions API and Google Ads offline conversions | – | Yes | Yes | Yes | Yes |
-| Text and WhatsApp messages on your own Twilio | – | Yes | Yes | Yes | Yes |
+| HubSpot | Yes | Yes | Yes | Yes | Yes |
+| Omniscient | Yes | Yes | Yes | Yes | Yes |
+| Pipedrive, Attio, Close, Zoho CRM, Dynamics 365, GoHighLevel, Freshsales, Copper, Keap and monday CRM | Yes | Yes | Yes | Yes | Yes |
+| Slack, Microsoft Teams and Discord | Yes | Yes | Yes | Yes | Yes |
+| Google Sheets, Airtable, Notion, Excel Online, PostgreSQL and MySQL | Yes | Yes | Yes | Yes | Yes |
+| Mailchimp, Klaviyo, ActiveCampaign, Brevo, Kit and MailerLite | Yes | Yes | Yes | Yes | Yes |
+| Emails from your own Gmail or Outlook | Yes | Yes | Yes | Yes | Yes |
+| Linear, Trello, ClickUp, monday.com, SmartSuite, Zendesk, Freshdesk and Intercom | Yes | Yes | Yes | Yes | Yes |
+| Google Docs, DocuSign and PandaDoc | Yes | Yes | Yes | Yes | Yes |
+| Files to Google Drive, OneDrive, Dropbox, Box and Amazon S3 | Yes | Yes | Yes | Yes | Yes |
+| Segment, PostHog, Mixpanel and Amplitude | Yes | Yes | Yes | Yes | Yes |
+| Meta Conversions API and Google Ads offline conversions | Yes | Yes | Yes | Yes | Yes |
+| Text and WhatsApp messages on your own Twilio | Yes | Yes | Yes | Yes | Yes |
 | PayPal and Square payments | – | Yes | Yes | Yes | Yes |
-| Answers from Typeform, Tally and Webflow | – | Yes | Yes | Yes | Yes |
+| Answers from Typeform, Tally and Webflow | Yes | Yes | Yes | Yes | Yes |
 | Salesforce two-way sync | – | – | – | Yes | Yes |
 | **Security & Compliance** | | | | | |
 | Cloudflare spam protection | Yes | Yes | Yes | Yes | Yes |
@@ -101,7 +101,7 @@ Plans are priced by how many emails you send. Forms and social come with every p
 | Chat help | – | – | – | Yes | Yes |
 | A named account manager | – | – | – | – | Yes |
 
-- Free trial: 30 days, no card needed. When it ends, sending waits, AI writing stops and new social posts stop until the team picks a plan. Forms keep saving every answer, so no lead is lost.
+- Free trial: 30 days, no card needed. You can connect your tools, except Salesforce, which is on Scale. When it ends, sending waits, AI writing stops, and new social posts and new leads for your tools stop until the team picks a plan. Forms keep saving every answer, so no lead is lost.
 - Billed monthly. Pay yearly and save 20%. Change or cancel any time from Settings.
 - Extra email packs, on any paid plan, as many as you need: +10,000 emails for $10/month, +50,000 emails for $40/month, +100,000 emails for $70/month.
 - An AI credit is one thing Claritia AI does: a small change is 1 credit, a whole new form is 10.

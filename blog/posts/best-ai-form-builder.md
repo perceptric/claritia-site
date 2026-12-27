@@ -21,7 +21,7 @@ This guide compares eight AI form builders by what their AI does, where its limi
 - Fillout, Tally and Zoho Forms can rebuild a form from a PDF. Typeform and Paperform use AI to help you read the answers.
 - Check three things before you pay: whether the AI can edit a form after the draft, how many AI uses the plan includes, and what the form itself can do.
 - Top picks: [Claritia](/), [Typeform](https://www.typeform.com/), [Jotform](https://www.jotform.com/), [Fillout](https://www.fillout.com/), [Tally](https://tally.so/), [Paperform](https://paperform.co/), [Zoho Forms](https://www.zoho.com/forms/) and [Google Forms](https://www.google.com/forms/about/).
-- [Claritia](/) fits best if an AI-built form should also start a follow-up email and, from the Growth plan, send each lead to your CRM.
+- [Claritia](/) fits best if an AI-built form should also start a follow-up email and send each lead to your CRM.
 
 We read these prices on December 22, 2026, on each company's own pages. Zoho Forms is the exception: its submission limits were read on December 26, and its prices in November 2026.
 
@@ -166,7 +166,7 @@ pop: spark | 58 credits left | A new form uses 10, a change uses 1
 ### Pros
 
 - **AI on every plan:** you can test it before you pay.
-- **Form and follow-up together:** the email goes out right after the answer arrives, and from Growth the lead reaches your CRM too.
+- **Form and follow-up together:** the email goes out right after the answer arrives, and the lead reaches your CRM too.
 - **Free teammates:** extra people cost nothing.
 
 ### Cons
@@ -187,7 +187,7 @@ Plans differ mainly by email volume. All of them include forms, social posts and
 | Scale | $399 | $319 a month | 200,000 | Unlimited | 15,000 |
 | Enterprise | Custom | Custom | Custom | Unlimited | Custom |
 
-The limits on paid plans are monthly. CRM connections, e-signatures and Stripe payments start on Growth. Pro adds partial answers and follow-ups from your own domain, and Scale adds Salesforce and a custom domain for forms. If you run short, 10,000 extra emails cost $10 a month.
+The limits on paid plans are monthly. CRM connections are on every plan, and e-signatures and Stripe payments start on Growth. Pro adds partial answers and follow-ups from your own domain, and Scale adds Salesforce and a custom domain for forms. If you run short, 10,000 extra emails cost $10 a month.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** and type the sentence you would use to explain your form to a colleague.
 
@@ -521,7 +521,7 @@ That is fine for a five-question staff survey. Answers appear as live charts.
 
 Start with the job you most want to hand over, because the first draft will be similar everywhere:
 
-- **A form that starts a follow-up email,** with leads sent to your CRM from Growth: [Claritia](/).
+- **A form that starts a follow-up email,** with leads sent to your CRM: [Claritia](/).
 - **Help reading long answers:** [Typeform](https://www.typeform.com/).
 - **A free AI generator with room to grow:** [Jotform](https://www.jotform.com/).
 - **Old PDF forms to bring online:** [Fillout](https://www.fillout.com/), or [Zoho Forms](https://www.zoho.com/forms/) if they are on paper.

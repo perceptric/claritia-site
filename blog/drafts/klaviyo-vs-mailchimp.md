@@ -240,7 +240,7 @@ pop: check | Nothing goes out without a yes | You approve each piece
 
 Claritia also charges differently. Klaviyo and Mailchimp both charge for the people on your list, and we charge for the emails you send. For 5,000 people who hear from you four times a month, that comes to $59. For 25,000, it's $119. The readers who never order don't add to the bill until you write to them.
 
-It does less for a store than Klaviyo, and you should know where it stops. The [Shopify connection](/integrations/shopify) starts on the Growth plan. With it, an order can start a thank-you, and a checkout left for an hour can start a reminder, but Claritia can't follow up on products that someone only viewed. For texts, you need your own Twilio account.
+It does less for a store than Klaviyo, and you should know where it stops. The [Shopify connection](/integrations/shopify) is on every plan. With it, an order can start a thank-you, and a checkout left for an hour can start a reminder, but Claritia can't follow up on products that someone only viewed. For texts, you need your own Twilio account.
 
 For a closer look next to Mailchimp, see our [Claritia vs Mailchimp page](/compare/mailchimp).
 

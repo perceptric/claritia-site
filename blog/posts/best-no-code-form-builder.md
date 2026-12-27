@@ -173,7 +173,7 @@ The trial is enough to test the prices and the follow-up. The deposit and your o
 - **Logic and math on every plan:** Show-if rules, page skips, calculations and formulas are included, even in the trial.
 - **Follow-up workflows:** Emails can wait, branch on an answer and continue. The trial covers 1,000 emails, and Growth covers 10,000 a month.
 - **Hidden fields:** Each answer can carry its UTM tags, which show the ad or post someone came from, along with the page and referrer.
-- **Integrations:** Webhooks and CSV export are on every plan. HubSpot, Pipedrive, [Google Sheets](/integrations/google-sheets) and Slack start on Growth.
+- **Integrations:** HubSpot, Pipedrive, [Google Sheets](/integrations/google-sheets), Slack, webhooks and CSV export are on every plan.
 
 ### Pros
 
@@ -191,7 +191,7 @@ The trial is enough to test the prices and the follow-up. The deposit and your o
 
 The first 30 days are free and need no card. They include 1,000 emails, 250 form submissions and 100 AI credits. After that, plans are priced by the emails you send:
 
-- **Growth, $49 a month ($39 billed yearly):** 10,000 emails, 2,000 submissions and 1,000 AI credits a month, plus HubSpot and other CRMs, e-signatures and Stripe payments.
+- **Growth, $49 a month ($39 billed yearly):** 10,000 emails, 2,000 submissions and 1,000 AI credits a month, plus e-signatures and Stripe payments.
 - **Pro, $149 a month ($119 billed yearly):** 50,000 emails, 10,000 submissions and 5,000 AI credits a month, plus partial answers, a custom tracking domain, inbox health and follow-ups from your own domain.
 - **Scale, $399 a month ($319 billed yearly):** 200,000 emails, 15,000 AI credits and unlimited submissions a month, plus Salesforce and your own domain for forms.
 - **Enterprise:** Custom volume and a named account manager.

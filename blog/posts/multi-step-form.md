@@ -365,8 +365,7 @@ If partial answers are the main thing you need, Gravity Forms and Tally cost the
 
 What each plan gives a multi-step form:
 
-- **Every plan, including the free trial:** multi-page forms, progress bars, conditional logic, page skips, save and finish later, and a thank-you screen.
-- **From Growth, $49 a month ($39 billed yearly):** answers sent to your CRM.
+- **Every plan, including the free trial:** multi-page forms, progress bars, conditional logic, page skips, save and finish later, a thank-you screen, and answers sent to your CRM. After the trial, plans start at $49 a month ($39 billed yearly).
 - **From Pro:** partial answers, with the question each person stopped on.
 
 It has gaps. Claritia is newer than the other tools here, and its Zapier and Make apps aren't listed yet. It has no built-in meeting booking, so you pair it with a scheduling tool.

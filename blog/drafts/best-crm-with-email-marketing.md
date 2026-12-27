@@ -325,8 +325,8 @@ How much the two tools share depends on [which CRM you use](/integrations). Some
 
 | Your CRM | What the connection does | Plan |
 |---|---|---|
-| [HubSpot](/integrations/hubspot) | Contacts sync both ways, and form answers show on the timeline | Growth, $49 |
-| [Pipedrive](/integrations/pipedrive), [Zoho CRM](/integrations/zoho-crm), [Attio](/integrations/attio) | A form answer creates or finds the person, and can start emails | Growth, $49 |
+| [HubSpot](/integrations/hubspot) | Contacts sync both ways, and form answers show on the timeline | Every plan, from $49 |
+| [Pipedrive](/integrations/pipedrive), [Zoho CRM](/integrations/zoho-crm), [Attio](/integrations/attio) | A form answer creates or finds the person, and can start emails | Every plan, from $49 |
 | [Salesforce](/integrations/salesforce) | Leads, contacts and accounts sync both ways | Scale, $399 |
 
 For the garden office company, HubSpot Starter and Claritia together cost $129 a month, with four emails a month to all 2,500 people. HubSpot Professional starts at $935. The higher price adds lead scoring and much deeper reports, which Claritia doesn't have. If the company needs those, Professional is the better choice. If it mainly wants better emails and social posts, it can save about $800 a month by keeping the two tools separate.

@@ -22,7 +22,7 @@ This comparison covers price at real response counts, design, logic, uploads, pa
 - Typeform Basic costs $28 a month billed yearly, for 100 responses and one user. Plus costs $56 for 1,000 responses and three users.
 - Typeform counts the answers from all your forms together, and your forms go private when you reach the limit.
 - Google Forms branches by section. Typeform adds scores and calculations, even on its free plan.
-- [Claritia](/) suits forms that collect leads, because each answer can start a follow-up email. From Growth, it can also reach your CRM.
+- [Claritia](/) suits forms that collect leads, because each answer can start a follow-up email. It can also reach your CRM.
 
 ## Google Forms vs Typeform comparison
 
@@ -317,7 +317,7 @@ You can see the rest on the [Claritia Forms](/products/forms) page. What helps y
 - **From Google Forms:** You can [import a Google Form](/integrations/google-forms) on every plan from its edit link. Questions, options and required fields come across, and the original isn't changed.
 - **From Typeform:** On Growth, Claritia takes in answers from [Typeform](/integrations/typeform), so your old forms keep working while you move.
 - **During the 30-day free trial:** You get unlimited forms, 250 submissions, conditional logic, calculations and hidden fields for UTM tags, the labels in a link that name the campaign.
-- **For your CRM:** From Growth, each answer can go there too.
+- **For your CRM:** Each answer can go there too.
 
 Custom branding starts on Growth. On Pro, Claritia can read your website and dress an imported form in the same colors, font and buttons:
 

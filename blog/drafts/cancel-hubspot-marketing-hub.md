@@ -169,7 +169,7 @@ Three things need your attention when you connect them:
 
 - **Permission to email.** People who unsubscribed in HubSpot stay unsubscribed. For everyone else, HubSpot may not have a record of how they agreed, and Claritia won't send marketing to people without that permission. After the first sync, look at how many people you can email. If the number seems low, ask us before you send.
 - **Two places to unsubscribe.** If your team also sends marketing from HubSpot's free tools, someone can opt out in one place and still hear from the other. Choose one tool for all marketing, so there's a single list of people who said no.
-- **The plan you need.** The [HubSpot connection](/integrations/hubspot) starts on the Growth plan. You can build campaigns and forms during the free trial, but you can't test the sync itself.
+- **The plan you need.** The [HubSpot connection](/integrations/hubspot) is on every plan. It's also part of the free trial, so you can test the sync with your own contacts before you pay.
 
 Growth costs $49 a month, or $39 billed yearly, with 10,000 emails and as many teammates as you like. Billed monthly, that is $588 over a year. It includes email, social posts for four networks, and forms. You'd give up ads management, lead scoring and the detailed reports that Professional is known for.
 

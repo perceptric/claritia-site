@@ -26,7 +26,7 @@ This guide compares eight form builders by how they connect to HubSpot, what the
 - HubSpot's free forms add contacts to your CRM. Conditional logic and multi-step forms need a paid HubSpot plan.
 - Check three things before the price: how the tool connects to HubSpot, whether logic is on the plan you would buy, and what happens after someone submits.
 - Top picks: [Claritia](/), [Fillout](https://www.fillout.com/), [Typeform](https://www.typeform.com/), [Jotform](https://www.jotform.com/), [Paperform](https://paperform.co/), [Gravity Forms](https://www.gravityforms.com/), [Formstack](https://www.formstack.com/) and [Tally](https://tally.so/).
-- [Claritia](/) is the one to choose if each form should start a follow-up email and send the lead to HubSpot. The HubSpot connection starts on the Growth plan.
+- [Claritia](/) is the one to choose if each form should start a follow-up email and send the lead to HubSpot. The HubSpot connection is on every plan, and you can use it during the free trial.
 
 We read these prices on December 22, 2026, on each company's own page. HubSpot's form features come from its help pages, read on December 26. Details about how each tool connects to HubSpot were read in November 2026.
 
@@ -110,7 +110,7 @@ The last column matters most here, because it shows how each tool gets a lead in
 
 | Tool | Best for | Free plan | Paid from | How it connects to HubSpot |
 |---|---|---|---|---|
-| [Claritia](/) | Forms that send leads to HubSpot and start follow-up email | 30-day free trial, 250 submissions | $39 a month, billed yearly | Native connection on Growth |
+| [Claritia](/) | Forms that send leads to HubSpot and start follow-up email | 30-day free trial, 250 submissions | $39 a month, billed yearly | Native connection on every plan |
 | [Fillout](https://www.fillout.com/) | A free plan with HubSpot included | Yes, 1,000 responses a month | $15 a month, billed yearly | Native, on every plan |
 | [Typeform](https://www.typeform.com/) | Brand-led forms | Yes, 10 responses a month | $28 a month, billed yearly | Maps questions to HubSpot properties |
 | [Jotform](https://www.jotform.com/) | Creating more than contacts | Yes, 5 forms and 100 submissions a month | $34 a month, billed yearly | Creates contacts, deals, tickets and companies |
@@ -162,7 +162,7 @@ You can start a form from a sentence that describes it, from your website, or fr
 
 ### Key features
 
-- **HubSpot connection:** Contacts sync both ways on Growth. The [HubSpot integration](/integrations/hubspot) page has the details.
+- **HubSpot connection:** Contacts sync both ways. The [HubSpot integration](/integrations/hubspot) page has the details.
 - **Conditional logic:** Show-if logic, page skips and calculations are on every plan, with no need for HubSpot Professional.
 - **Hidden fields:** Each lead can carry its UTM tags, page and referrer.
 
@@ -520,7 +520,7 @@ Yes. The form builder is free, and each person who submits is added to your HubS
 
 ### Can I use another form builder with HubSpot?
 
-Yes. Fillout, Jotform, Paperform and Typeform have their own HubSpot connections, and Gravity Forms has an add-on. Claritia connects to HubSpot from Growth.
+Yes. Fillout, Jotform, Paperform and Typeform have their own HubSpot connections, and Gravity Forms has an add-on. Claritia connects to HubSpot on every plan.
 
 ### Will I lose HubSpot tracking if I switch?
 
@@ -532,7 +532,7 @@ Fillout, Jotform, Paperform and Tally include it on their free plans. Typeform d
 
 ### Can a form send the lead to HubSpot and follow up by email?
 
-Yes. With Claritia on Growth, one answer can create the HubSpot contact and start a follow-up email workflow. If leads should also pick a time, add a scheduling tool, since Claritia doesn't book meetings.
+Yes. With Claritia, one answer can create the HubSpot contact and start a follow-up email workflow. If leads should also pick a time, add a scheduling tool, since Claritia doesn't book meetings.
 
 ## Get started with Claritia
 

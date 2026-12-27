@@ -458,7 +458,7 @@ After a 30-day trial, Claritia costs $49 a month on Growth. Know the limits befo
 - **Meetings:** Claritia doesn't book them. Paste in the link from the calendar tool you use now.
 - **Your own domain:** Your monthly letter goes out from it on Growth. For the five emails that follow the form to do the same, you need Pro at $149.
 - **Wording and waits:** Setting your own on emails that follow a form starts on Growth, so use the trial to see the drafts.
-- **Other tools:** From Growth, new sign-ups can go to [HubSpot](/integrations/hubspot) or a spreadsheet as they come in. The trial doesn't include connections.
+- **Other tools:** New sign-ups can go to [HubSpot](/integrations/hubspot) or a spreadsheet as they come in. You can connect both during the trial.
 
 If all you want is this one sequence and a small list, you may not need to pay at all. [MailerLite](https://www.mailerlite.com/pricing) is a newsletter tool with a free plan for up to 250 people. Its free automations stop at five steps, so you'd need to shorten the series. We read that on December 22, 2026.
 

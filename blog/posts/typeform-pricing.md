@@ -327,7 +327,7 @@ If you book a meeting with each lead, budget for a scheduling tool as well.
 
 The best alternative depends on what doesn't fit. If it's the response limit, our list of [the best Typeform alternatives](/blog/best-typeform-alternatives) compares other form builders by price and limits.
 
-[Claritia](/) is one of them, and it's our product. It suits small teams that want the form, the emails after it and their social posts in one place. When someone submits, a follow-up workflow starts by itself. From Growth, the lead can also go to your CRM, and you write the reply in your own words. Maya and Jonah could get this one:
+[Claritia](/) is one of them, and it's our product. It suits small teams that want the form, the emails after it and their social posts in one place. When someone submits, a follow-up workflow starts by itself. The lead can also go to your CRM, and from Growth you write the reply in your own words. Maya and Jonah could get this one:
 
 :::email
 from: Your photography studio

@@ -19,7 +19,7 @@ This comparison covers price, ease of use, logic, payments, uploads and team acc
 - [Jotform](https://www.jotform.com/) suits customer forms that need payments, e-signatures or special fields.
 - Jotform's paid plans start at $34 a month billed yearly. Every plan below Enterprise covers one user.
 - Google Forms branches by section only. Jotform can show or hide a single field, even on its free plan.
-- [Claritia](/) suits forms that bring in leads you want to answer by email. From the Growth plan, it also passes them to your CRM.
+- [Claritia](/) suits forms that bring in leads you want to answer by email. It also passes them to your CRM.
 
 ## Google Forms vs Jotform comparison
 
@@ -319,7 +319,7 @@ What you gain depends on what you use now:
 
 - **From Google Forms:** Paste a form's edit link to [import it](/integrations/google-forms), on any plan. The original stays unchanged.
 - **From Jotform:** Every plan includes unlimited forms and unlimited teammates.
-- **From either one:** Conditional logic, calculations and hidden fields for UTM tags, which record the campaign someone came from, are on every plan. Stripe payments, e-signatures and CRM connections start on Growth.
+- **From either one:** Conditional logic, calculations and hidden fields for UTM tags, which record the campaign someone came from, are on every plan. So are CRM connections, apart from Salesforce. Stripe payments and e-signatures start on Growth.
 
 The 30-day free trial includes 250 submissions. Growth costs $49 a month ($39 billed yearly), with 2,000 submissions a month and your own wording in the follow-up emails. Our [pricing](/pricing) page compares the plans.
 

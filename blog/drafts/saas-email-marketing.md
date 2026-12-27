@@ -62,7 +62,7 @@ There is a limit to what email can fix. It can explain a confusing screen, but e
 
 It's made for a startup where one person does all the marketing. For that person, a new feature means several pieces of work: an email for trial users, a different one for customers, a LinkedIn post and a page to link to. If you enter "we've launched photo receipts, and trial users should try it first," Claritia drafts all four. You edit and approve them.
 
-It also covers the technical emails that [software teams](/solutions/saas) need. One API call sends a receipt or a sign-in code, and a trial series can start when someone fills in a sign-up form made in Claritia. On Growth, a [Stripe](/integrations/stripe) payment can start an email or end the trial series. This prevents a common mistake, where a customer pays and then receives a reminder that their trial is ending.
+It also covers the technical emails that [software teams](/solutions/saas) need. One API call sends a receipt or a sign-in code, and a trial series can start when someone fills in a sign-up form made in Claritia. A [Stripe](/integrations/stripe) payment can start an email or end the trial series. This prevents a common mistake, where a customer pays and then receives a reminder that their trial is ending.
 
 Claritia has clear limits for product emails. It can't send push or in-app messages, and it has no ready-made connection for sign-in tools such as Clerk or Auth0. For emails that depend on where a user stopped inside your app, choose Loops, which is built for that. Loops also costs less for email alone once you have a few thousand users.
 

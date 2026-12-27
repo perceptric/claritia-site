@@ -84,7 +84,7 @@ Have these ready before you open the Designer, so you don't stop with a half-bui
 - **A paid site plan,** if you'll paste code. Custom code starts on Basic.
 - **Access to the Webflow Designer** for the page where the form goes.
 - **A [Claritia](https://app.tryclaritia.com/signup) account.** The trial is free for 30 days and covers the form, the embed and the follow-up emails.
-- **A HubSpot account,** if you want leads to land there. Claritia's HubSpot connection starts on Growth.
+- **A HubSpot account,** if you want leads to land there. Claritia's HubSpot connection works during the free trial too.
 
 On the free Starter plan, you can still add a button that links to your Claritia form. To show the form inside the page, upgrade first.
 
@@ -237,7 +237,7 @@ There are four ways. The first three are on Webflow's own HubSpot page, and the 
 1. **The HubSpot app for Webflow.** Install it from the Webflow Apps Marketplace and map your form's fields to HubSpot contact properties, or embed a HubSpot form instead. HubSpot's own style settings start on its Starter plans. Your own CSS needs Marketing Hub or Content Hub Professional.
 2. **HubSpot's tracking code.** Add it in Webflow's site settings, then turn on HubSpot's option to collect data from website forms. It's quick to set up, and HubSpot does the matching.
 3. **Webflow's API.** A developer sets up a webhook for form submissions and writes each one to HubSpot through its API. You get full control, and someone has to maintain it.
-4. **A form tool that connects to HubSpot.** Claritia does this on Growth and can start a follow-up email too. The setup is on our [Webflow integration](/integrations/webflow) page.
+4. **A form tool that connects to HubSpot.** Claritia does this on every plan and can start a follow-up email too. The setup is on our [Webflow integration](/integrations/webflow) page.
 
 If you're happy with your form, start with the HubSpot app. Choose the fourth way when you also want steps, logic or an automatic reply.
 
@@ -367,7 +367,7 @@ Build the pages in a form tool and embed the finished form in one Embed element.
 
 ### How do I send Webflow form submissions to HubSpot?
 
-Install the HubSpot app for Webflow and map your form's fields. You can also use HubSpot's tracking code, which matches fields by name, or a form tool that connects to HubSpot. Claritia connects on Growth.
+Install the HubSpot app for Webflow and map your form's fields. You can also use HubSpot's tracking code, which matches fields by name, or a form tool that connects to HubSpot. Claritia connects on every plan.
 
 ### Where do I see Webflow form submissions?
 

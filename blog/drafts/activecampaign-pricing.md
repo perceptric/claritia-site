@@ -324,7 +324,7 @@ The bike company's follow-up for trip inquiries, with its three emails and two w
 
 ActiveCampaign is stronger in several areas. Its automation paths go deeper, and it has predictive sending, a CRM of its own and built-in texts. It's also cheaper for small lists: Starter costs $15 at 1,000 contacts and $39 at 2,500, and Claritia starts at $49.
 
-Claritia has no CRM. From Growth, it syncs contacts both ways with [HubSpot](/integrations/hubspot) and sends form answers to Pipedrive and other CRMs. Two-way Salesforce sync is on the Scale plan.
+Claritia has no CRM. It syncs contacts both ways with [HubSpot](/integrations/hubspot) and sends form answers to Pipedrive and other CRMs. Two-way Salesforce sync is on the Scale plan.
 
 Consider Claritia if your automations are simple and you want help with the whole campaign, including the posts and pages around the emails. If you depend on twenty detailed automations in ActiveCampaign, stay where you are. Rebuilding them would take a long time, and they'd lose some of their detail.
 

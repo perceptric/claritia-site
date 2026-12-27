@@ -20,7 +20,7 @@ This guide gives you the full text of all seven. For each one, it explains what 
 
 - Five of the seven emails depend on orders, so connect your store to your email tool before you write them.
 - Start with the thank-you and the how-to. They don't cost you a discount, and they help a new customer enjoy what they bought.
-- A checkout reminder needs a tool that can see your checkout. In Claritia, that means Shopify stores only, from the Growth plan up.
+- A checkout reminder needs a tool that can see your checkout. In Claritia, that means Shopify stores only.
 - Rank your emails by importance. Sooner or later, two of them will be due to the same person on the same day.
 - If you run a Shopify store on a tight budget, Shopify's own email tool has the lowest price.
 
@@ -495,4 +495,4 @@ To find out what your customers hear from you today, place an order in your own 
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to draft that thank-you in your own voice, then the how-to that follows it.
 
-When the wording is right, the Shopify and Stripe connections on Growth can send both after each order. If you haven't sent email from your own domain before, our [small business email guide](/blog/email-marketing-for-small-business) covers the setup. After that, add one email a week. At that pace, all seven are running in less than two months.
+When the wording is right, the Shopify and Stripe connections can send both after each order. If you haven't sent email from your own domain before, our [small business email guide](/blog/email-marketing-for-small-business) covers the setup. After that, add one email a week. At that pace, all seven are running in less than two months.

@@ -197,7 +197,7 @@ button: See the full packing list
 pop: shield | No health details here | Those stay with the camp office
 :::
 
-Email campaigns and social posts are on the same plan, and from Growth each lead can go to your CRM.
+Email campaigns and social posts are on the same plan, and each lead can go to your CRM.
 
 ### Key features
 

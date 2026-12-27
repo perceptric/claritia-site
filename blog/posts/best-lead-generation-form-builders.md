@@ -21,7 +21,7 @@ This guide covers what to check before you choose, compares eight form builders 
 - Hidden fields for UTM tags and ad tags show which campaigns bring in real requests.
 - Spam control and free plan limits decide how many real leads you can collect before you pay.
 - Top picks: [Claritia](/), [HubSpot forms](https://www.hubspot.com/products/marketing/forms), [Typeform](https://www.typeform.com/), [Fillout](https://www.fillout.com/), [Jotform](https://www.jotform.com/), [Paperform](https://paperform.co/), [Unbounce](https://unbounce.com/) and [Zoho Forms](https://www.zoho.com/forms/).
-- [Claritia](/) is our own product. It suits teams that want every lead to get an email and, from the Growth plan, land in their CRM.
+- [Claritia](/) is our own product. It suits teams that want every lead to get an email and land in their CRM.
 
 ## What is a lead generation form builder?
 
@@ -145,7 +145,7 @@ We read these prices on December 22, 2026, on each company's own page. The price
 
 | Tool | Best for | Free plan | Paid from | What happens after submit |
 |---|---|---|---|---|
-| [Claritia](/) | Forms that start follow-up on their own | 30-day free trial, 250 submissions | $39 a month, billed yearly | A follow-up email goes out. From Growth, the lead also goes to your CRM |
+| [Claritia](/) | Forms that start follow-up on their own | 30-day free trial, 250 submissions | $39 a month, billed yearly | A follow-up email goes out. The lead also goes to your CRM |
 | [HubSpot forms](https://www.hubspot.com/products/marketing/forms) | Teams already in HubSpot | Yes, free forms | $20 a seat a month (Starter) | The lead becomes a HubSpot contact |
 | [Typeform](https://www.typeform.com/) | Brand-led lead forms | Yes, 10 responses a month | $28 a month, billed yearly | Answers go to HubSpot and other tools. Follow-up emails are a paid add-on |
 | [Fillout](https://www.fillout.com/) | High volume on a small budget | Yes, 1,000 responses a month | $15 a month, billed yearly | Sends to HubSpot and other tools on every plan |
@@ -195,8 +195,8 @@ The sign company could split by "What do you need?" and wait two days before ask
 
 - **Tracking:** hidden fields catch UTM tags, and you can add Google Analytics, Google Tag Manager, Meta Pixel and Google Ads tags.
 - **Spam control:** Cloudflare spam protection, a honeypot, a rate limit and disposable email blocking.
-- **CRM links:** from Growth, the form sends leads to HubSpot, Pipedrive, Attio and more. See how the [HubSpot integration](/integrations/hubspot) works.
-- **Alerts:** from Growth, a Slack, Teams or Discord message announces each new lead.
+- **CRM links:** the form sends leads to HubSpot, Pipedrive, Attio and more. See how the [HubSpot integration](/integrations/hubspot) works.
+- **Alerts:** a Slack, Teams or Discord message announces each new lead.
 
 ### Pros
 
@@ -524,7 +524,7 @@ The prices were read in November 2026, billed yearly. The submission limits were
 
 Pick the one that puts a new lead where you already work every day:
 
-- **[Claritia](/):** each lead should get a follow-up email and, from Growth, reach your CRM.
+- **[Claritia](/):** each lead should get a follow-up email and reach your CRM.
 - **[HubSpot forms](https://www.hubspot.com/products/marketing/forms):** you run on HubSpot and don't need conditional logic.
 - **[Typeform](https://www.typeform.com/):** the look of the form matters most, and volume is low.
 - **[Fillout](https://www.fillout.com/):** you collect many leads on a tight budget.
@@ -567,7 +567,7 @@ Claritia has no built-in booking. Its thank-you screen can show a button to your
 
 ### Which lead form builders connect to HubSpot?
 
-Fillout, Jotform, Paperform and Typeform all offer a HubSpot connection, and Claritia has one from Growth. HubSpot's own forms add leads straight to its CRM.
+Fillout, Jotform, Paperform and Typeform all offer a HubSpot connection, and so does Claritia. HubSpot's own forms add leads straight to its CRM.
 
 ## Get started with Claritia
 
@@ -579,4 +579,4 @@ A short form with a quick reply behind it is enough to start. Keep the first one
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first lead form and start your first follow-up email today.
 
-For ideas, browse our [form templates](/templates), or see how Claritia sends leads to [HubSpot](/integrations/hubspot) from the Growth plan.
+For ideas, browse our [form templates](/templates), or see how Claritia sends leads to [HubSpot](/integrations/hubspot).

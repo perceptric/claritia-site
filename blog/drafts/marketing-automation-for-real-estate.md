@@ -297,7 +297,6 @@ Before you decide, compare your needs with these limits:
 
 - Claritia doesn't decide which agent receives a lead, so your team needs a schedule for the shared channel.
 - It doesn't include a CRM or a booking calendar.
-- Slack alerts start on the Growth plan and aren't part of the trial.
 - Text messages need your own Twilio account.
 - Automatic replies to form answers are only sent from your own domain on the Pro plan, at $149 a month.
 

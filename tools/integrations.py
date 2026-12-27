@@ -99,7 +99,7 @@ TOOLS = {
     "hubspot": {
         "name": "HubSpot", "logo": "hubspot.svg", "group": "CRM", "plan": "Growth",
         "h1": "HubSpot form integration",
-        "desc": "Connect Claritia forms to HubSpot: each fill becomes a HubSpot contact with fields mapped and no duplicates, and your follow-up emails start on their own. On Growth and up, from $49/month.",
+        "desc": "Connect Claritia forms to HubSpot: each fill becomes a HubSpot contact with fields mapped and no duplicates, and your follow-up emails start on their own. On every plan, free trial included.",
         "sub": "Send every form fill to HubSpot as a contact, with fields mapped and no duplicates. Your follow-up email workflow starts at the same time.",
         "caps": [
             ("user", "Create or update a contact", "Each fill makes a HubSpot contact, or updates the one with that email.", "Growth"),
@@ -116,7 +116,7 @@ TOOLS = {
         ],
         "vis": lambda: crm_panel("HubSpot", "hubspot.svg"),
         "faq": [
-            ("Which plan has the HubSpot integration?", "Growth and up, from $49/month. On the free trial, fills can go out by webhook or CSV."),
+            ("Which plan has the HubSpot integration?", "Every plan, free trial included. After the trial, plans start at $49/month."),
             ("Does it make duplicate contacts?", "No. Claritia matches each fill to HubSpot by email. You pick whether a match is updated or left as it is."),
             ("Can I keep my HubSpot forms?", "Yes. Add the Claritia script to the page and point it at your HubSpot form. When the form sends, Claritia saves the answers and starts your workflows."),
             ("Does the consent box go to HubSpot?", "Yes. When it's on, the consent answer sets the contact's email subscription status in HubSpot."),
@@ -155,7 +155,7 @@ TOOLS = {
     "slack": {
         "name": "Slack", "logo": "slack.svg", "group": "Chat", "plan": "Growth",
         "h1": "Slack form integration",
-        "desc": "Connect Claritia to Slack: post each new form lead in a channel, and send Slack messages from any email workflow. On Growth and up, from $49/month.",
+        "desc": "Connect Claritia to Slack: post each new form lead in a channel, and send Slack messages from any email workflow. On every plan, free trial included.",
         "sub": "Post every new lead in a Slack channel, and message your team from any workflow.",
         "caps": [
             ("bolt", "New lead alerts", "A team channel gets each fill as it comes in, with the answers.", "Growth"),
@@ -176,7 +176,7 @@ TOOLS = {
         </div></div>
       </div>""",
         "faq": [
-            ("Which plan has the Slack integration?", "Growth and up, from $49/month."),
+            ("Which plan has the Slack integration?", "Every plan, free trial included. After the trial, plans start at $49/month."),
             ("How do I connect Slack?", "One click: Add to Slack in Apps. No webhook addresses to paste."),
             ("Can a workflow post to Slack?", "Yes. Add a Slack step anywhere in a workflow and pick the channel."),
         ],
@@ -317,20 +317,17 @@ def page(path, title, desc, main, extra_ld=""):
 BANDS = ["three-laptops-sofa", "two-men-cafe", "team-lunch", "man-plants-desk", "yellow-chairs", "coffee-and-plant"]
 
 
-# Tools whose forms go on a site for free, and whose own data needs a paid plan
-SITE_TOOLS = {"webflow": "Hearing your Webflow forms", "framer": "Hearing your Framer forms", "shopify": "Hearing about orders and checkouts"}
+# Payments in forms start on Growth; connecting any other tool but Salesforce is on every plan, free trial included
+PAY_TOOLS = {"stripe", "paypal", "square"}
 
 
 def plan_words(k):
     """The plan, once and in plain words. Growth is the first paid plan, so "Growth and up" is every paid plan."""
-    plan = TOOLS[k]["plan"]
-    if k in SITE_TOOLS:
-        return f"Forms on your site are on every plan, free trial included. {SITE_TOOLS[k]} is on every paid plan, from $49/month."
-    if plan == "Free":
-        return "On every plan, free trial included."
-    if plan == "Scale":
+    if TOOLS[k]["plan"] == "Scale":
         return "On the Scale plan, $399/month, or $319 billed yearly."
-    return "On every paid plan, from $49/month, or $39 billed yearly."
+    if k in PAY_TOOLS:
+        return "Payments are on every paid plan, from $49/month, or $39 billed yearly."
+    return "On every plan, free trial included. After the trial, plans start at $49/month, or $39 billed yearly."
 
 
 def paid_words(text):
@@ -373,7 +370,6 @@ def tool_page(k):
       <div class="ix-tools">{others}</div>
     </section>"""
     asked = [(q, paid_words(x)) for q, x in t["faq"]]
-    asked = [(q, x + (" On the free trial, answers can go out by webhook or CSV." if q.startswith("Which plan has the") and x == "Every paid plan, from $49/month." else "")) for q, x in asked]
     green = kit.band(*u["band"], BANDS[ORDER.index(k) % len(BANDS)])
     main = hero + f'<div class="sp">{uses}</div>' + green + frame(connect) + frame(tpls) + frame(more) + faq(asked) + kit.end(f"{name} and Claritia", "work well together", go=(f"Connect {name}", f"{APP}/signup"), who=(a, b))
     title = t.get("title") or t["h1"]

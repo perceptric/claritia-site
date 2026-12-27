@@ -431,8 +431,8 @@ This is what comes back from one sentence about a coffee tasting. You ask for ch
 
 It also drafts the follow-up emails in your brand's voice, and you approve them before anything goes out. What you get depends on the plan:
 
-- **Every plan:** logic, calculations, hidden fields, spam protection, follow-up emails and a thank-you screen that can link to your booking page.
-- **From Growth:** Stripe deposits, automatic redirects, your own wording in follow-ups, and connections to CRMs, Slack and email tools.
+- **Every plan:** logic, calculations, hidden fields, spam protection, follow-up emails, connections to CRMs, Slack and email tools, and a thank-you screen that can link to your booking page.
+- **From Growth:** Stripe deposits, automatic redirects and your own wording in follow-ups.
 
 Growth costs $49 a month, or $39 billed yearly, with unlimited teammates and 2,000 form answers a month.
 

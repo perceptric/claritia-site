@@ -169,7 +169,7 @@ You write and approve the emails once, before the workflow starts. The couple th
 
 ![A form in Claritia with switches to add the lead to HubSpot, post in Slack and send a file by email](/assets/blog/ui/ui-app-forms.webp)
 
-The two systems also stay in agreement afterward. If a salesperson corrects a phone number in HubSpot, it changes in Claritia too, and a change in Claritia reaches HubSpot. Otherwise the next email could go out with details that the team has already fixed. The HubSpot connection is part of the Growth plan, which costs $49 a month, or $39 a month if you pay for the year, and takes 2,000 form answers a month. It isn't included in the free trial.
+The two systems also stay in agreement afterward. If a salesperson corrects a phone number in HubSpot, it changes in Claritia too, and a change in Claritia reaches HubSpot. Otherwise the next email could go out with details that the team has already fixed. HubSpot is included in every plan and in the free trial. The first paid plan, Growth, costs $49 a month, or $39 a month if you pay for the year, and takes 2,000 form answers a month.
 
 There are two limits to know about. Claritia sends contacts to HubSpot and doesn't open deals there, so if you need every submission to become a deal, stay with Jotform's connection. Claritia also has no booking calendar for tours, so your email would link to the calendar you already use. The [HubSpot integration page](/integrations/hubspot) lists everything that syncs.
 

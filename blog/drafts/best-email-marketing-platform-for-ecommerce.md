@@ -77,7 +77,7 @@ There are two gaps to know about. Cart reminders only work with Shopify, so a st
 - Cart reminders on Shopify only
 - No emails based on browsing
 - Texts need your own Twilio account
-- The Shopify connection comes with the paid plan and isn't in the trial
+- No free plan after the 30-day trial
 
 **Pricing (billed monthly):**
 - Growth: $49, with 10,000 emails a month

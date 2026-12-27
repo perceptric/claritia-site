@@ -152,7 +152,7 @@ Klaviyo's more detailed data wouldn't solve that. [Claritia](/solutions/ecommerc
 
 ![A product launch laid out over a week in Claritia](/assets/blog/ui/ui-campaigns-calendar.webp)
 
-If you connect your [Shopify](/integrations/shopify) store, an order can start a follow-up email as well. Store connections are part of the Growth plan and aren't included in the free trial.
+If you connect your [Shopify](/integrations/shopify) store, an order can start a follow-up email as well. Store connections are on every plan and in the free trial.
 
 At four emails a month to everyone, 5,000 people cost $59 and 10,000 cost $79, billed monthly. If you only need email, Shopify's tool is much cheaper, and we'd recommend that you keep it. Claritia makes sense when you'd also use the social posts and forms.
 

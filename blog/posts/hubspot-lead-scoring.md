@@ -385,8 +385,7 @@ Hidden fields can carry UTM tags, the page and the referrer, so you can score by
 
 What you get depends on the plan:
 
-- **Every plan:** form calculations, which add up points as someone answers.
-- **Growth, $49 a month ($39 yearly):** the HubSpot connection.
+- **Every plan, from $49 a month ($39 yearly):** form calculations, which add up points as someone answers, and the HubSpot connection. The free trial has both.
 - **Pro, $149 a month ($119 yearly):** partial answers, so you see where each person stopped.
 - **Scale, $399 a month ($319 yearly):** unlimited form submissions, and Salesforce sync that works both ways.
 
@@ -454,4 +453,4 @@ If your fit rules keep finding empty fields, fix the form first. Three questions
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form with those questions and a follow-up email, free for 30 days.
 
-The [HubSpot integration](/integrations/hubspot), which feeds those answers to your score, starts on the Growth plan.
+The [HubSpot integration](/integrations/hubspot), which feeds those answers to your score, is on every plan and in the free trial.

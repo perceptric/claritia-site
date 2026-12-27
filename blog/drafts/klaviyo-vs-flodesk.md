@@ -155,7 +155,7 @@ Both tools assume that someone has time to run them. In many small shops nobody 
 
 ![A welcome series in Claritia that starts with a new Shopify customer](/assets/blog/ui/ui-email-workflow.webp)
 
-The Instagram and Facebook posts are made in the same place, and they wait for your approval in the same way. Connecting a store needs the Growth plan, so during the free trial you can write the emails and posts but not start them from Shopify orders.
+The Instagram and Facebook posts are made in the same place, and they wait for your approval in the same way. You can connect your store during the free trial, so you can see an email start from a real Shopify order before you pay.
 
 Claritia charges for the emails you send. If you write to everyone four times a month, 2,500 people cost $49 and 5,000 cost $59, billed monthly, and your helpers can have their own logins. That is $3 and $13 more than Flodesk for the same lists. You'd pay the difference for the social posts, the forms and the help with writing, so if you only need newsletters, Flodesk costs less.
 

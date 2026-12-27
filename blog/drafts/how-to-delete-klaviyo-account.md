@@ -145,7 +145,7 @@ If it doesn't, compare what you'd pay elsewhere. [Claritia](/integrations/shopif
 
 [Klaviyo's prices](https://www.klaviyo.com/pricing) were read on December 22, 2026. The candle shop has 3,200 people, so it would send 12,800 emails a month and pay $59 with us. A store with 1,000 profiles would pay more with us than it does now, so it has no financial reason to leave.
 
-The price isn't the only difference. Klaviyo is the stronger tool for a store that depends on detailed customer data, down to who looked at which product. Claritia covers the more common cases. A new Shopify customer, an order or a checkout left unfinished for an hour can each start an email, and social posts and forms are part of the same plan. There's no trigger for product views, and texts need your own Twilio account. Store connections are part of the Growth plan, so they aren't included in the free trial.
+The price isn't the only difference. Klaviyo is the stronger tool for a store that depends on detailed customer data, down to who looked at which product. Claritia covers the more common cases. A new Shopify customer, an order or a checkout left unfinished for an hour can each start an email, and social posts and forms are part of the same plan. There's no trigger for product views, and texts need your own Twilio account. You can connect your store during the free trial and see how the emails start before you pay.
 
 ![A Claritia workflow that welcomes new Shopify customers with three emails](/assets/blog/ui/ui-email-workflow.webp)
 

@@ -234,7 +234,7 @@ If two options look equal, take the smaller commitment. You can add a CRM to an 
 
 [Claritia](/) is an agentic marketing platform: you describe a campaign in one line, and it plans and drafts the emails, social posts and forms, then waits for your approval. It is our own product. It suits companies where sales is under control and campaigns are the work that doesn't get finished.
 
-Claritia has no CRM, so it takes Mailchimp's place in the setup above and works next to HubSpot. From the Growth plan, it keeps contacts matched with HubSpot in both directions. A new job title in one appears in the other:
+Claritia has no CRM, so it takes Mailchimp's place in the setup above and works next to HubSpot. It keeps contacts matched with HubSpot in both directions. A new job title in one appears in the other:
 
 ![A contact shown in both HubSpot and Claritia with matching details](/assets/blog/ui/ui-email-crm-sync.webp)
 
@@ -262,7 +262,7 @@ Tell us how many floors you have, and we'll send a price within a day.
 button: Get a price for your office
 :::
 
-Growth costs $49 a month with unlimited teammates and includes the [HubSpot connection](/integrations/hubspot). With one HubSpot Starter seat, the total is $69 a month, compared with $80 for four HubSpot seats. The free trial doesn't include the connection, so use those 30 days to judge the drafts.
+Growth costs $49 a month with unlimited teammates and includes the [HubSpot connection](/integrations/hubspot). With one HubSpot Starter seat, the total is $69 a month, compared with $80 for four HubSpot seats. The free trial includes the connection too, so use those 30 days to judge both the drafts and the sync.
 
 Claritia doesn't replace HubSpot's pipeline, lead scoring or ad tools. If you need those, choose HubSpot. Our [Claritia vs HubSpot page](/compare/hubspot) explains where each one stops.
 
