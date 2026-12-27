@@ -1,287 +1,302 @@
 ---
 title: 7 Best Zoho Campaigns Alternatives for Small Teams (2027)
-description: Zoho Campaigns is cheap, so a replacement has to earn its price. See 7 alternatives for teams outside Zoho, and how much time each one needs to save you.
+description: Nothing here is cheaper than Zoho Campaigns. So for each of these 7 alternatives, we worked out how many minutes a month it has to save you to be worth it.
 category: Email
 kind: integration
 date: 2027-06-02
 ---
 
-Zoho Campaigns costs less than almost anything you could replace it with. The best alternative is therefore one that saves you enough time to be worth the higher price. MailerLite adds the least to your bill, HubSpot and ActiveCampaign suit teams that want customer records close to their emails, and Claritia takes over much of the planning and writing.
+Ask who chose Zoho Campaigns at your company and you'll get a shrug. It came with something. Somebody was using Zoho CRM, or Zoho Books, or a colleague who has since left thought it was a good deal. And it is a good deal. It's $17 a month for 2,500 contacts.
 
-Many teams didn't choose Zoho Campaigns by comparing email tools. They started using it because the company already had another Zoho product, or because a colleague set it up. Later the customer list moved to a different app, and the email tool stayed behind. Now somebody copies contacts from one to the other, or the newsletter goes to an old list because nobody has updated it.
+That makes this a strange list. You can't leave Zoho Campaigns to save money, because nearly everything costs more. You leave because of what happens around it. The customers live in a different app now, so every Friday somebody copies the new ones over. Or the newsletter is supposed to go out on the 1st, and it's the 9th.
 
-If that describes your situation, the cheap tool has a cost that isn't on the invoice. This guide shows how to work out what it is and how much time a new tool would have to save. It then compares the prices of seven alternatives, explains who each one is for and what you'd give up, and lists what to check before you leave. For some teams the answer will be to stay, and we say which.
+So we've done this one differently. For each of the seven tools, we took the price, subtracted what Zoho costs, and worked out how many minutes a month it has to save you before it's the cheaper one. We used $30 for an hour of your time. You may be worth more. The prices are from December 22, 2026, and the first tool, Claritia, is our own. It's one of the harder ones to justify on this test, and we think it still passes for some of you.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and bring the customer app you already have.
+## What Is Zoho Campaigns Costing You?
 
-## Key takeaways
+$17 is what's on the invoice. The rest is time, and you'd have to count it.
 
-- Zoho Campaigns works best next to other Zoho apps. If you use Zoho CRM and like it, staying makes sense.
-- At 2,500 contacts, Zoho's Standard plan costs $17 a month. The paid plans we compare it with at that size cost between $33 and $60.
-- If your time is worth $30 an hour, a tool that costs $16 more has to save you 32 minutes a month to be worth it. We work this out for five of the tools.
-- [Claritia](/platform/email) costs $49 at that size and passes form answers to HubSpot, Pipedrive, Zoho CRM and others.
-- Before you move, find out what else depends on your Zoho account. There's a list near the end.
+Take a dog daycare. We made it up, but you'll know the type. It has 2,500 contacts and about 40 new dogs a month. They all come in through a booking app that has never heard of Zoho, so the owner types them in. A minute and a half each, if nobody barks. That's an hour a month. At $30 an hour, her $17 tool costs $47.
 
-## Is a more expensive Zoho Campaigns alternative worth it?
+If a new tool took those names in by itself, it could cost $47 and she'd be no worse off. She'd also have her Friday back.
 
-You can't save money by leaving Zoho Campaigns, at least not on the invoice. What you can save is time, and time has a price too. If you turn the extra cost into minutes, you can judge whether a tool is likely to be worth it before you try it.
+You probably have a version of this. For one week, write down everything you do by hand because Zoho doesn't do it or doesn't talk to the thing that does. Copying names. Writing the same news again for Instagram. Rebuilding the template because someone saved over it. Multiply the week by four.
 
-The calculation has two steps. First, take the price of the new tool and subtract what you pay Zoho. Then divide the result by what an hour of your time is worth. MailerLite, for example, costs $33 a month for 2,500 contacts, and Zoho costs $17. The difference is $16. At $30 an hour, $16 buys 32 minutes. If MailerLite saves you more than 32 minutes a month, it's the cheaper tool in practice.
+And if the week goes by and the page is empty, there's your answer. Stay with Zoho, and go and enjoy your $17 newsletter.
 
-Here is the same calculation for five alternatives, with the same list and the same $30 an hour. The prices were read on December 22, 2026. ActiveCampaign's is for yearly billing and the others are monthly, and Claritia's assumes four emails a month to each person:
+## The 7 Best Zoho Campaigns Alternatives in 2027
 
-:::chart
-title: Minutes a month each tool must save to cost no more than Zoho
-unit:
-pick: Claritia
-MailerLite Comfort: 32
-ActiveCampaign Starter: 44
-Flodesk Email: 58
-Claritia: 64
-Mailchimp Standard: 86
-:::
+### Quick match
 
-These numbers are smaller than many people expect. The most expensive tool in the chart has to save less than an hour and a half in a month. They only mean something, though, if you can name the task that would get faster.
-
-Take a bike repair shop as an example. The details are illustrative, and we'll use it through the rest of this guide. The shop gets about 40 new customers a month through its booking app, and the owner copies each one into Zoho by hand. That takes her about an hour a month. A tool that receives those names automatically would save most of that hour, which is more than MailerLite or ActiveCampaign needs and about what Flodesk and Claritia need.
-
-Try to find your own version of that task. It might be copying contacts, preparing the same announcement for email and social media, or rebuilding a template each month because nobody saved it. If you can't think of one, that is useful to know. It probably means that Zoho is doing what you need, and a more expensive tool would only add to your costs.
-
-## How much do Zoho Campaigns alternatives cost?
-
-The chart above uses one list size and leaves out how many people can log in. Both matter, because Zoho is generous with users, and several of these tools aren't. This table shows three list sizes and the number of seats:
-
-| Tool and plan | 1,000 contacts | 2,500 | 5,000 | People who can log in |
-|---|---|---|---|---|
-| [Zoho Campaigns Standard](https://www.zoho.com/campaigns/pricing.html) | $7 | $17 | $31 | 10 |
-| [Claritia Growth](/pricing) | $49 | $49 | $59 | Unlimited |
-| [MailerLite Comfort](https://www.mailerlite.com/pricing) | $19 | $33 | $49 | 3 |
-| [HubSpot Starter](https://www.hubspot.com/pricing/marketing) | $20 a seat | Ask | Ask | Pay for each |
-| [ActiveCampaign Starter](https://www.activecampaign.com/pricing), yearly | $15 | $39 | $79 | 1 |
-| [Mailchimp Standard](https://mailchimp.com/pricing/marketing/) | $45 | $60 | $100 | 5 |
-| [Flodesk Email](https://flodesk.com/pricing) | $46 | $46 | $46 | 1 |
-
-All prices are from December 22, 2026, before tax and without offers. ActiveCampaign's require a year of payment in advance. Mailchimp doesn't list a size for 1,000 contacts, so its first price is for 1,500. [Brevo](https://www.brevo.com/pricing/) isn't in the table because it charges by the emails you send. Its Standard plan starts at $18 a month for 5,000 emails.
-
-Nothing in the table is cheaper than Zoho, which confirms that price can't be the reason to move. The last column is where surprises are likely. If four people share your Zoho account, only Claritia and Mailchimp would let all of them in at the prices shown, and HubSpot would charge for each one.
-
-We looked for tools that work well with software from many companies, because that is the problem most of these teams have. The information is from each company's own pages. Claritia is our product. We've put it first, and we list its limits as we do for the others.
-
-## The 7 best Zoho Campaigns alternatives
+| What eats your time | Start with | It has to save you |
+|---|---|---|
+| Writing it all, and never getting to it | [Claritia](#1-claritia) | 64 minutes a month |
+| Wrestling with the tool itself | [MailerLite](#2-mailerlite) | 32 minutes |
+| Two customer lists that never match | [HubSpot](#3-hubspot) | Depends on seats |
+| Sending different things to different people by hand | [ActiveCampaign](#4-activecampaign) | 44 minutes |
+| Copying names from an unusual app | [Mailchimp](#5-mailchimp) | 86 minutes |
+| Nothing, you hardly ever send | [Brevo](#6-brevo) | Nothing, if you send little |
+| Making it look decent | [Flodesk](#7-flodesk) | 58 minutes |
 
 ### 1. Claritia
 
-**Best for:** teams whose marketing keeps getting postponed.
+![One contact shown side by side in HubSpot and in Claritia](/assets/blog/ui/ui-email-crm-sync.webp)
 
-Zoho Campaigns expects you to arrive with an idea, a list and the text of the email. The owner of the bike shop usually has none of those on a Monday morning, because she has bikes to repair. So the newsletter waits until next week, and then until the week after.
+**Best for:** owners whose newsletter is always going out next week
 
-[Claritia](/) is made for that problem. She could type "Fill the workshop in the quiet weeks of July", and it would suggest a plan and draft the emails, the social posts and a booking request form. She changes what she doesn't like and approves the rest. Nothing goes out before that.
+The dog daycare is empty in the second half of January. The owner knows it'll happen, because it happens every year. She means to do something about it, and then it's the second half of January.
 
-It also works with software from other companies. New form answers can go to Pipedrive, Attio, Close, monday CRM or [Zoho CRM](/integrations/zoho-crm). Each person is matched by email address, so someone who fills in two forms doesn't become two contacts. With HubSpot, contact details are updated in both directions:
+[Claritia](/platform/email) is an AI marketing platform for email, social posts and forms, and we make it. She could type "Fill our quiet weeks in January" at the end of November, and get back a plan with the emails, the posts and a booking request form already drafted. She changes the parts that don't sound like her and approves them. Nothing goes to anyone before she does.
 
-![One contact shown side by side in HubSpot and in Claritia, with the same details in both](/assets/blog/ui/ui-email-crm-sync.webp)
+It also gets along with other people's software. New leads from its forms can go into Pipedrive, Attio, HubSpot, monday CRM or [Zoho CRM](/integrations/zoho-crm), so if you like Zoho's CRM and just don't like the email part, you can keep half.
+
+It costs $32 a month more than you're paying now. If you write one newsletter a month and enjoy it, we won't save you 64 minutes. If you write a newsletter, six posts and a form, we should.
 
 **Pros:**
-
-- Drafts the whole campaign from one sentence, and waits for your approval
-- Connects to CRMs from many companies
-- Unlimited users and unlimited contacts
+- The first draft of everything is done for you
+- Works next to the CRM you have
+- No limit on teammates or contacts
 
 **Cons:**
+- Nearly three times what Zoho Standard costs at this size
+- We count emails, and Zoho doesn't
+- No contact scoring, no CRM of its own
 
-- It costs $28 to $42 more a month than Zoho Standard at the sizes in the table
-- No contact scoring and no lasting free plan
-- It doesn't manage sales deals, so it works next to a CRM and can't replace one
-- CRM connections start with the paid plans. During the 30-day trial you'd move form answers as a file
+**[Pricing](/pricing):**
+- Growth: $49/month, 10,000 emails, unlimited teammates
+- Pro: $149/month, 50,000 emails
+- Extra emails: from $10/month
 
-**Cost:** $49 a month for up to 10,000 emails, with extra emails from $10.
+**It has to save you:** 64 minutes a month
 
 ### 2. MailerLite
 
-**Best for:** teams that want something simpler for the smallest increase in price.
-
-Zoho Campaigns is one product in a large family, and part of its value comes from the others. [MailerLite](https://www.mailerlite.com/) is complete by itself. The paid plans include landing pages, pop-ups and websites, so a small business can collect sign-ups and write to them without buying anything else. When you do need another tool, it connects to more than 130.
-
 [![MailerLite's homepage](/assets/blog/tools/mailerlite.webp)](https://www.mailerlite.com/)
 
-For the bike shop, the first question would be whether its booking app is one of those 130. If it is, the hour of copying disappears for $16 a month. If it isn't, MailerLite may still be more pleasant to use, but the main reason to pay more would be gone. Look for your own apps on the list before you start a trial.
+**Best for:** anyone who just wants something nicer to use
+
+[MailerLite](https://www.mailerlite.com/) is an email tool with landing pages, popups and small websites. It's the opposite of Zoho in one way. Zoho Campaigns makes the most sense with five other Zoho apps next to it. MailerLite is happy by itself.
+
+It's $16 a month more, which is a small step up for a tool that charges by contacts. Thirty-two minutes. You could save that by not having to look for the button.
+
+It connects to over 130 apps. If the daycare's booking app is one of them, that hour of typing is gone and the math is done. If it isn't, you'd be paying for a nicer editor, and that may be fine too. Look before you sign up.
 
 **Pros:**
-
-- The smallest price increase in this guide for a monthly plan
-- Websites, landing pages and pop-ups included
+- Pleasant from the first login
+- Pages, popups and forms included
+- 14 days to try it, no card
 
 **Cons:**
+- Three people can log in, and Zoho gives you ten
+- Around ten emails a month per person, and Zoho doesn't limit you
+- No texts that we could see
 
-- Three seats on Comfort, where Zoho has ten
-- Comfort allows ten emails a month for each subscriber, and Zoho has no monthly limit
-- Texts and WhatsApp aren't on its plan list
+**[Pricing](https://www.mailerlite.com/pricing):**
+- 1,000 subscribers: $19/month
+- 2,500 subscribers: $33/month
+- 5,000 subscribers: $49/month
 
-**Cost:** $33 a month for 2,500 subscribers on Comfort.
+**It has to save you:** 32 minutes a month
 
 ### 3. HubSpot
 
-**Best for:** teams that are replacing their CRM at the same time.
-
-If you're moving away from Zoho completely, choose the CRM first. The customer list is what everything else depends on, and it's much easier to pick an email tool that fits your CRM than the other way around. [HubSpot](https://www.hubspot.com/) has both in one account, so there's nothing to connect.
-
 [![HubSpot's homepage](/assets/blog/tools/hubspot.webp)](https://www.hubspot.com/)
 
-You can test this at no cost. The free tools allow two users, which is enough to try it with real customers for a while. Starter costs $20 a month for each seat and adds basic automation.
+**Best for:** companies that are leaving Zoho altogether
 
-Look carefully at what comes after Starter before you commit. Starter includes 1,000 marketing contacts, which are the people you're allowed to email. We didn't find the price of additional ones on the page. The next plan is Professional, at $890 a month plus a one-time setup fee of $3,000. Ask HubSpot what your list would cost on Starter today, and what it would cost if it doubled.
+[HubSpot](https://www.hubspot.com/) is a CRM with email and forms attached. If the CRM is going too, sort that out first. It's much easier to find an email tool that fits your CRM than a CRM that fits your email tool.
+
+With HubSpot there's nothing to fit, because the customers and the newsletter are in the same place. When somebody's phone number changes, it changes once. You can try it for free with two people, for as long as you like, and that's a better test than any trial.
+
+Then look up. Starter is $20 a seat, with 1,000 people you're allowed to market to. The daycare has 2,500, and the page doesn't show what the others would cost. And after Starter comes Professional, at $890 a month with $3,000 to set it up. Ask about both before you move anything.
 
 **Pros:**
-
-- The CRM and the emails share one list of customers
-- Free tools for two people
+- One list for sales and marketing
+- Free for two people
+- Connects to over 2,000 apps
 
 **Cons:**
+- You pay for each person who logs in
+- Automations stop at ten actions on Starter
+- A long way up to the next plan
 
-- A very large step in price from Starter to Professional
-- The price for more than 1,000 marketing contacts isn't shown clearly
+**[Pricing](https://www.hubspot.com/pricing/marketing):**
+- Free: 2 users, 2,000 emails a month
+- Starter: $20/month per seat, 1,000 marketing contacts
+- Professional: $890/month, plus $3,000 once
 
-**Cost:** from $20 a month for each seat.
+**It has to save you:** that depends on what they quote you for 2,500 contacts
 
 ### 4. ActiveCampaign
 
-**Best for:** teams whose follow-up emails depend on what a customer did.
-
-Some teams pay for Zoho's Professional plan mainly to get advanced workflows. If you're one of them, [ActiveCampaign](https://www.activecampaign.com/) deserves a comparison, because workflows are its main feature and automation is part of every plan.
-
 [![ActiveCampaign's homepage](/assets/blog/tools/activecampaign.webp)](https://www.activecampaign.com/)
 
-The bike shop could use it to treat its customers differently. Someone who brought in a child's bike would receive an email a year later about moving up a size, because children grow. Someone who rides to work would hear about winter tires in the fall. Each customer gets advice that applies to them, and the owner sets it up once. ActiveCampaign also moves your contacts from the old tool for free.
+**Best for:** people who pay for Zoho Professional because of the workflows
 
-What you give up is room for the team. Starter and Plus have one user each, and Pro, which has three, costs $149 a month at 2,500 contacts. If two people work on your emails, the real comparison is between $17 on Zoho and $149.
+[ActiveCampaign](https://www.activecampaign.com/) is an email tool where automation is the main event. The daycare could set it up once and stop thinking about it. The puppies get a series about their first weeks. The old dogs get one about shorter walks. Anybody who hasn't been in for two months gets a hello.
+
+It's only $22 more than Zoho Standard, but that's with one login. If two of you work on the emails, you'd need Pro, which is $149 a month at this size. Then it isn't 44 minutes anymore. It's four hours and 24 minutes, and nobody has a newsletter that slow.
 
 **Pros:**
-
-- Automation with several steps on every plan
-- Free help with moving your contacts
+- Long, branching automations on the cheapest plan
+- Contacts moved for free
+- Over 250 templates
 
 **Cons:**
+- One user on Starter and Plus
+- You pay for a year in advance
+- Pipelines cost extra, from Plus up
 
-- One user on the two cheaper plans
-- Sales pipelines cost extra and need at least the Plus plan
-- Only yearly prices are shown
+**[Pricing](https://www.activecampaign.com/pricing) (2,500 contacts, billed yearly):**
+- Starter: $39/month
+- Plus: $95/month
+- Pro: $149/month, 3 users
 
-**Cost:** $39 a month for 2,500 contacts on Starter, paid yearly.
+**It has to save you:** 44 minutes a month, if you work alone
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** with the job you've put off the longest, and time how long it takes.
 
 ### 5. Mailchimp
 
-**Best for:** businesses that use software from many different companies.
-
-It's normal for a small business to have a cash register from one company, a booking system from another and an online shop from a third. Each of them collects customers, and the email tool has to receive them all. [Mailchimp](https://mailchimp.com/) lists more than 300 integrations, which is more than MailerLite, so it's a good place to look for a less common app. It's also widely known, and a new employee may have used it before.
-
 [![Mailchimp's homepage](/assets/blog/tools/mailchimp.webp)](https://mailchimp.com/)
 
-It is the most expensive tool in our chart, however, and the price rises in larger steps than Zoho's. The sizes go from 2,500 contacts to 5,000 and then to 10,000. Before you accept the price of Standard, look at the Essentials plan. It costs $45 for 2,500 contacts and has three seats, which is enough if you mainly send newsletters.
+**Best for:** getting names out of an app nobody's heard of
+
+[Mailchimp](https://mailchimp.com/) is the email tool that other software makers connect to first. It lists more than 300 integrations. If your booking app has only ever made friends with one email tool, it's probably this one, so check here if MailerLite didn't have it.
+
+It's also the most expensive on our little test. Before you give up on it, look at Essentials. That's $45 a month at this size with three seats, and for a newsletter it's enough. It would have to save you 56 minutes, and the daycare's hour of typing covers that with four to spare.
 
 **Pros:**
-
-- More than 300 integrations
-- Five users on Standard
+- The best chance of connecting an odd app
+- New colleagues often know it already
+- Five seats on Standard
 
 **Cons:**
+- $43 a month more than Zoho on Standard
+- People who've unsubscribed count until you archive them
+- Automations stop at four steps on Essentials
 
-- $43 more a month than Zoho at 2,500 contacts
-- Wide steps between list sizes
+**[Pricing](https://mailchimp.com/pricing/marketing/) (2,500 contacts):**
+- Free: up to 250 contacts
+- Essentials: $45/month
+- Standard: $60/month
 
-**Cost:** $60 a month for 2,500 contacts on Standard.
+**It has to save you:** 86 minutes a month on Standard, or 56 on Essentials
 
 ### 6. Brevo
 
-**Best for:** businesses with many contacts that they rarely write to.
-
-Zoho's plans charge for the size of your list, even in months when you send nothing. For a business that writes once or twice a year, that isn't a good fit. Suppose the bike shop had 9,000 past customers and only sent them a reminder each spring to have their bikes checked. [Brevo](https://www.brevo.com/) wouldn't charge for keeping the 9,000 names. It charges for the emails, and it also sells one-off credits that don't expire. Zoho sells pay-as-you-go credits too, so if this is your only reason to leave, compare the price of both first.
-
 [![Brevo's homepage](/assets/blog/tools/brevo.webp)](https://www.brevo.com/)
 
-It also sends text messages, for a charge per message, and it has a small sales tool that is free for one person. For a shop that writes every week, the comparison turns around. Each additional email adds to the cost in Brevo, and in Zoho it doesn't, so Zoho would often be cheaper.
+**Best for:** big address books and very little mail
+
+[Brevo](https://www.brevo.com/) is an email and text tool that charges for the emails you send. It's the one tool here that could cost you less than Zoho. If the daycare wrote to its 2,500 people twice a month, that's 5,000 emails, and Starter is $9. With automations it's $18.
+
+If it wrote every week, it'd be past that, and each extra newsletter would cost something. In Zoho it wouldn't. So this one depends on how much you have to say.
+
+Zoho sells pay-as-you-go credits as well, by the way. If you only write in spring and at Christmas, compare the two before you go to the trouble of moving.
 
 **Pros:**
-
-- No charge for storing contacts
-- Texts and a simple sales tool in the same account
+- Possibly cheaper than what you have
+- Storing people is free
+- A little sales tool for one person
 
 **Cons:**
+- Automation needs the $18 plan
+- Three logins at most until $499
+- Gets less attractive the more you write
 
-- A busy month costs more
-- Automations need the Standard plan
-- WhatsApp and access for several people are listed on Professional, at $499 a month
+**[Pricing](https://www.brevo.com/pricing/) (5,000 emails a month):**
+- Starter: $9/month
+- Standard: $18/month
 
-**Cost:** from $9 a month, or $18 with automations, for 5,000 emails.
+**It has to save you:** nothing on Starter, two minutes on Standard
 
 ### 7. Flodesk
 
-**Best for:** people who work alone and care about design.
-
-If you run a studio or a small brand, your emails are part of how customers see you, and the look of each one matters. In that case you may prefer [Flodesk](https://flodesk.com/), which is known for its design. The price is $46 a month for any number of contacts and emails.
-
 [![Flodesk's homepage](/assets/blog/tools/flodesk.webp)](https://flodesk.com/)
 
-For a small list, that is a lot more than Zoho. At 10,000 contacts, Zoho Standard reaches $49, and from there on Flodesk is the cheaper tool. If your list is already near that size, it's one of the few ways to leave Zoho without paying more.
+**Best for:** people who work alone and care what it looks like
+
+[Flodesk](https://flodesk.com/) is an email tool with beautiful templates and one price. It's $46 a month, whether you have 2,500 contacts or 25,000.
+
+At your size that's a lot more than Zoho. At 10,000 contacts Zoho Standard is $49, and suddenly Flodesk is the cheap one. So if you're growing quickly, it deserves a second look.
+
+It's a tool for one person, though. The plan has one seat. If the daycare has someone who writes and someone who takes the photos, they'd have to take turns.
 
 **Pros:**
-
-- The price doesn't change when your list grows
-- Designed templates that are quick to use
+- Good-looking emails in less time
+- The price is the price
+- Unlimited emails, like Zoho
 
 **Cons:**
+- One seat, where you have ten now
+- No contact scoring that we found
+- Expensive until your list is long
 
-- One seat on the Email plan, so nine fewer than Zoho Standard
-- No contact scoring or close link to sales records
+**[Pricing](https://flodesk.com/pricing):**
+- Email: $46/month, or $38 billed yearly
+- Everything: $99/month, 3 seats
 
-**Cost:** $46 a month. Check the seats before you add colleagues, because more of them need the larger plan.
+**It has to save you:** 58 minutes a month
 
-## What to check before you leave Zoho Campaigns
+## Zoho Campaigns Alternatives Comparison
 
-After a few years, an email tool usually has other things connected to it, and not everyone remembers what they are. If you close the account without checking, they stop working, and you may only notice weeks later. Go through these five points first:
+| Tool | 1,000 contacts | 2,500 | 5,000 | Who can log in |
+|---|---|---|---|---|
+| [Zoho Campaigns Standard](https://www.zoho.com/campaigns/pricing.html) | $7 | $17 | $31 | 10 people |
+| [Claritia Growth](/) | $49 | $49 | $59 | Everyone |
+| MailerLite Comfort | $19 | $33 | $49 | 3 people |
+| HubSpot Starter | $20 a seat | Ask them | Ask them | Whoever you pay for |
+| ActiveCampaign Starter, billed yearly | $15 | $39 | $79 | 1 person |
+| Mailchimp Standard | $45 | $60 | $100 | 5 people |
+| Flodesk Email | $46 | $46 | $46 | 1 person |
 
-1. **Connections to other apps.** Find out which apps send contacts to Zoho Campaigns and which ones receive them. Write down both sides, because you'll need to set up each one again.
-2. **Sign-up forms.** Search your website for Zoho forms, including the footer and old pages. A form that still sends people to a closed account looks normal to visitors, and you'd lose those sign-ups without knowing.
-3. **Automatic emails that are still running.** Someone may have received the second email of five. Let those people finish before you turn the series off.
-4. **Unsubscribed contacts.** Export them and mark them clearly in the new tool, so that nobody who left your list starts to receive emails again.
-5. **Your domain settings.** The new tool will ask you to add a few lines to your domain so that it can send emails in your name. If your everyday email is also with Zoho, don't remove its lines when you clean up.
+Brevo isn't in there because it counts emails. Our own prices are for four emails a month to each person, and Mailchimp's first column is its size for 1,500, since it doesn't have one for 1,000.
 
-Take particular care with the last point. The settings for Zoho's marketing emails and for Zoho's normal inboxes are in the same place and look similar. If you delete the wrong line, your company could stop receiving email. When you aren't sure what a line does, ask the person who set up your email before you touch it.
+Look at the last column before you get excited about any of the others. Zoho hands out seats like a much more expensive tool. If five of you use it, moving to MailerLite Comfort means two of you don't.
 
-## Who should stay with Zoho Campaigns?
+## Before You Turn Zoho Off
 
-Zoho Campaigns is a good tool for the right team, and for these four groups a move would cost more than it gives back:
+An email tool that's been around for years has things hanging off it that nobody remembers. Go through these first:
 
-- **Teams that use Zoho CRM.** Your leads and your newsletters are already with the same company. The problem that this guide is about, copying contacts between two systems, is one you don't have.
-- **Teams of six to ten people.** Standard includes ten users for $17 a month at 2,500 contacts. In MailerLite, a team of that size would need the Power plan, at $49.
-- **Businesses that write very often.** Unlimited emails at this price are hard to find.
-- **Teams that only need better automation.** Try Zoho's Professional plan before you leave. It costs $12 more a month at 2,500 contacts, and nothing has to be moved.
+- **Apps that feed it.** Which ones send names to Zoho Campaigns, and which ones get names from it? You'll be setting up each one again.
+- **Forms.** Search your website for Zoho sign-up forms, the footer included. A form that leads to a closed account looks perfectly normal. People fill it in, and nothing happens.
+- **Series in progress.** Somebody got email two of five yesterday. Let them finish.
+- **People who unsubscribed.** Export them and mark them in the new tool, or they'll hear from you again.
+- **Your domain.** This is the one that can hurt. If your normal email is with Zoho as well, its settings sit right next to the ones for Campaigns, and they look alike. Delete the wrong line and your whole company stops getting mail. If you aren't sure what a line does, leave it and ask whoever set it up.
 
-If your newsletter goes out on time and people read it, the tool is doing its job, whatever it costs.
+## When to Stay With Zoho Campaigns
 
-## FAQs about Zoho Campaigns alternatives
+If you use Zoho CRM and like it, stay. The problem most people here are trying to solve is two systems that don't talk, and you don't have that.
 
-### What's the best free alternative to Zoho Campaigns?
+If you only want better automation, try Zoho's Professional plan first. It's $29 a month at 2,500 contacts, $12 more than Standard, with nothing to move and nothing to learn twice. The same goes if there are six or seven of you, or if you write three times a week. Unlimited emails and ten seats for $17 is hard to find anywhere, and we've looked.
 
-For a larger list, look at [EmailOctopus](https://emailoctopus.com/pricing) or [Sender](https://www.sender.net/pricing/). Both are free for up to 2,500 contacts and allow one user. Zoho's own free plan covers 500 contacts and five users, so it's the better one for a team with a small list.
+## Conclusion
+
+If the tool annoys you, MailerLite. If it's the copying, find out which tool connects to your app, starting with MailerLite and then Mailchimp. If you're leaving Zoho behind completely, choose the CRM first. If the newsletter's late because nobody has time to write it, that's what we're for.
+
+And do the week with the notepad. It's the only part of this that's about you.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days and see if it earns its 64 minutes.
+
+## FAQ
+
+### What is the best free alternative to Zoho Campaigns?
+
+[EmailOctopus](https://emailoctopus.com/pricing) and [Sender](https://www.sender.net/pricing/) are both free for up to 2,500 contacts, with one user. Zoho's own free plan has 500 contacts and five users, so for a small list and several people, you already have the best one.
 
 ### Is anything cheaper than Zoho Campaigns?
 
-Very little, among paid plans. EmailOctopus Pro costs $44.50 for 10,000 contacts, and Zoho Standard costs $49. At 5,000 contacts, Zoho is cheaper by 50 cents. Our guide to [EmailOctopus alternatives](/blog/best-emailoctopus-alternatives) has more about it.
+Not much. EmailOctopus Pro is $44.50 at 10,000 contacts and Zoho Standard is $49. At 5,000, Zoho wins by 50 cents. We compared more tools like that in our [EmailOctopus alternatives](/blog/best-emailoctopus-alternatives).
 
-### Can I keep Zoho CRM and use a different email marketing tool?
+### Can I keep Zoho CRM and use another email tool?
 
-Yes. Check that the new tool lists Zoho CRM among its connections, and ask in which direction the information moves. Claritia, for example, sends form answers to Zoho CRM as new leads.
+Yes, and it's a good way to do it. Check that the new tool connects to Zoho CRM, and ask which way the information goes. Claritia sends new leads from its forms to Zoho CRM.
 
 ### Is Zoho Campaigns hard to use?
 
-It depends on what you do with it. It has a drag-and-drop editor and more than 120 templates, so a simple newsletter is straightforward. Setting up connections between apps takes more patience, and that is true of most tools.
+For a plain newsletter, no. It has a drag-and-drop editor and over 120 templates. It gets harder when you connect it to other things, though that's true of most tools.
 
-### How long does it take to switch from Zoho Campaigns?
+### How long does it take to switch?
 
-It depends mostly on your automations. A contact list, a template and a welcome email are a small job. Workflows with several branches take longer, because each path has to be rebuilt and tested. Plan for a period in which you pay for both tools, and use our guide to [email marketing costs](/blog/email-marketing-cost) to budget for it.
-
-## Get started with Claritia
-
-This week, write down each time you do something by hand because Zoho Campaigns doesn't connect to another app, or because the email still has to be written. At the end of the week, add up the minutes, multiply them by four, and compare the result with the chart. If it's well above the number for a tool you like, the move is likely to be worth it. If it's below, stay with Zoho and spend the money on something else.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** with the job you keep putting off, and time how long it takes.
+A list, a template and a welcome email are a day's work. Long automations take longer, since every path has to be rebuilt and tried out. You'll pay for both tools for a month, so put that in the budget. Our guide to [email marketing costs](/blog/email-marketing-cost) can help with the rest.

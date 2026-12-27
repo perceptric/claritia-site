@@ -1,255 +1,380 @@
 ---
 title: 9 Best Mailchimp Alternatives for Small Teams (2027)
-description: Compare 9 Mailchimp alternatives by price and by who they bill you for, see which free plans hold the most people, and try a free fix before you switch.
+description: 9 Mailchimp alternatives priced for the same small list and again at 10,000 people, which ones bill for unsubscribes, and a free fix to try before you move.
 category: Email
 kind: campaign
 date: 2027-04-13
 ---
 
-Mailchimp is an email marketing tool that charges by the number of contacts you store. The price rises as your list grows, and the count includes people who have unsubscribed. Many small teams start looking for an alternative when they notice that they're paying more each month for people they can't even write to.
+Mailchimp charges you for people who asked you to stop emailing them. It won't send them anything, of course. It just counts them, every month, until you do something about it.
 
-Most of the alternatives solve that problem in one of two ways. Some still charge by contacts but leave out the ones who opted out. Others charge for the emails you send, or one flat price, so the size of the list no longer matters. Which way is cheaper for you depends on how many people you have and how often you write to them.
+Most people find this out by accident. The bill goes up, the list hasn't really grown, and somebody finally opens the audience page and sees two numbers where they expected one.
 
-For most small teams, MailerLite is the easiest replacement if you only need newsletters. Claritia, which is our own product, is the better choice if you also need the social posts and forms that go with each email. This guide compares both with seven other tools, using the same list of 2,200 subscribers for each price. Before that, it explains a change you can make inside Mailchimp for free, because for some teams that is enough.
+So before we show you nine other tools, we'll show you how to fix that for free. For some of you it'll be enough, and you can close this tab in five minutes. For everyone else, we've priced all nine with the same bookshop's list, today and at 10,000 people. We read the prices on December 22, 2026. One of the nine is ours. Claritia goes first because it suits shops that do email and social media with the same two pairs of hands, and we've written down where Mailchimp is still better than us.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and bring your whole Mailchimp list, since stored contacts never add to the price.
+## Try This Before You Leave Mailchimp
 
-## Key takeaways
+Take a bookshop with 2,200 people on its newsletter. Over the years, another 450 have unsubscribed. Mailchimp [adds the two together](https://mailchimp.com/help/about-mailchimp-pricing-plans/), so the shop has 2,650 contacts, and the price goes up at 2,500.
 
-- Mailchimp bills for unsubscribed people until you archive them. Archiving them can move you down a whole price level.
-- For 2,200 subscribers, MailerLite costs $33 a month, [Claritia](/compare/mailchimp) costs $49 if you send four emails a month, and Mailchimp Standard costs $60 after a cleanup.
-- EmailOctopus and beehiiv both have free plans that can hold a list of that size.
-- Klaviyo suits online stores, and ActiveCampaign suits long automations. Neither is a way to save money.
-- If you have fewer than about 500 contacts and your setup works, we'd stay with Mailchimp.
+On the Standard plan, that's $100 a month. With 2,200 it would be $60.
 
-## How to pay less for Mailchimp
+The shop is paying $40 a month, or $480 a year, for 450 people who don't want to hear about books. All it has to do is archive them. They stay on file, they stay unsubscribed, and Mailchimp stops counting them.
 
-Start with the bill you already have. Mailchimp sorts everyone in your account into groups, such as subscribed and unsubscribed, and it [adds those groups together](https://mailchimp.com/help/about-mailchimp-pricing-plans/) to work out how many contacts you have. Someone who left your list two years ago still counts, even though Mailchimp will never send them another newsletter.
+Go and look at yours. If archiving takes you under one of the price steps, do it today and see what next month looks like. You'll have to remember to do it again, because people keep unsubscribing and nothing gets archived by itself.
 
-You can take these people out of the count by archiving them. An archived contact stays on file with their history, but you no longer pay for them. Nothing changes for your readers, because the people you archive weren't receiving your emails anyway.
+Still too expensive? Or were you leaving for another reason anyway? Then here's the list.
 
-We'll use one example through this guide, with illustrative details. A climbing gym has 2,200 people who get its emails and 450 former members who opted out. Together that makes 2,650 contacts. Mailchimp's prices go up in steps, and one of those steps is at 2,500 contacts, so the gym pays for the next size up:
+## The 9 Best Mailchimp Alternatives in 2027
 
-:::stats
-title: What archiving does to the gym's bill
-$100 | a month with 2,650 contacts
-$60 | a month with 2,200 contacts
-$480 | saved over a year
-:::
+### Quick match
 
-The 450 people who left are what pushed the gym over the line. Once they're archived, the gym is back under 2,500 and saves $40 every month.
+| What bothers you about Mailchimp | Start with |
+|---|---|
+| The email is done and the posts still aren't | [Claritia](#1-claritia) |
+| It's fine, it just costs too much | [MailerLite](#2-mailerlite) |
+| You only use a tenth of it | [EmailOctopus](#3-emailoctopus) |
+| It doesn't understand your online store | [Klaviyo](#4-klaviyo) |
+| The emails look a bit plain | [Flodesk](#5-flodesk) |
+| You pay all year and send twice | [Brevo](#6-brevo) |
+| Four steps isn't an automation | [ActiveCampaign](#7-activecampaign) |
+| Your newsletter is the business | [beehiiv](#8-beehiiv) |
+| Nobody picks up when you need help | [AWeber](#9-aweber) |
 
-To see whether this would work for you, open the audience page in Mailchimp and compare your subscribed contacts with your total. If the difference takes you below a price level, archive first and look at the new bill. You may be happy with it and not need the rest of this guide.
+The bookshop is our example the whole way down. After its cleanup it has 2,200 subscribers, and it sends them one email a week, so about 8,800 a month.
 
-If the price is still too high after the cleanup, or if you need something Mailchimp doesn't do well, the comparison below is the next step.
-
-## Cost of Mailchimp alternatives for 2,200 subscribers
-
-The table shows what the climbing gym would pay with each tool. The last column matters as much as the price, because it tells you whether the same problem will come back. If a tool counts people who opted out, you'll need to keep cleaning your list there too.
-
-These are month-to-month prices from each company's own pages, read on December 22, 2026. ActiveCampaign is the exception, because its page only shows what you'd pay on a yearly plan.
-
-| Tool and plan | Cost a month | Do people who opted out count? |
-|---|---|---|
-| [Mailchimp Standard](https://mailchimp.com/pricing/marketing/) | $60, or $100 with the 450 | Yes, until they're archived |
-| [Claritia Growth](/pricing) | $49 at four emails a month | No, it goes by emails sent |
-| [MailerLite Comfort](https://www.mailerlite.com/pricing) | $33 | No |
-| [EmailOctopus](https://emailoctopus.com/pricing) | $0 on Starter, $20 on Pro | Not stated |
-| [Klaviyo Email](https://www.klaviyo.com/pricing) | $60 | No, if it can't market to them |
-| [Flodesk Email](https://flodesk.com/pricing) | $46 | No, the price is flat |
-| [Brevo Standard](https://www.brevo.com/pricing/) | From $18 for 5,000 emails | No, it goes by emails sent |
-| [ActiveCampaign Plus](https://www.activecampaign.com/pricing) | $95, paid yearly | Not stated |
-| [beehiiv](https://www.beehiiv.com/pricing) | $0 on the free plan, $79 on Lite | Not stated |
-| [AWeber Lite](https://www.aweber.com/pricing.htm) | $35 | Not stated |
-
-"Not stated" means that the company's pricing page doesn't say. Ask before you import your list, because the answer could change your price. If the gym moved to a tool that counts its 450 former members, it would be back where it started.
-
-Brevo's price also needs a second look. It covers 5,000 emails a month, and four newsletters to 2,200 people come to 8,800 emails. The gym would need a larger size, and Brevo's public page doesn't show what that costs.
-
-This list is based on public pricing and feature pages. We haven't set up nine accounts to compare them. Claritia is our product, so we've tried to be especially clear about where it doesn't fit.
-
-## 1. Claritia
-
-An email is often only one part of the job. When the climbing gym opens a new class, someone has to write the newsletter, but they also have to write the Instagram post, make the sign-up form and remember to send a reminder on Thursday. Mailchimp has tools for some of these. A person still has to plan the pieces, write each one and make sure that they all say the same thing.
-
-[Claritia](/) starts from the event instead of the email. You type a goal, such as "Fill our beginner climbing course in May", and it drafts the emails, posts and sign-up form together, in a tone it learned from your website. Your team changes whatever doesn't sound right. An owner reads each piece, and it only goes out once they've approved it.
+### 1. Claritia
 
 ![One idea written by Claritia as four posts, for LinkedIn, Instagram, X and Facebook](/assets/blog/ui/ui-social-posts.webp)
 
-The price follows the emails you send. The Growth plan includes 10,000 emails a month for $49, or $39 if you pay for a year, and every teammate can log in. The gym's four newsletters come to 8,800 emails, so they fit. Its 450 former members cost nothing, whether or not anyone archives them.
+**Best for:** small teams that announce the same thing in five places
 
-**Where it falls short:** Mailchimp connects to more than 300 apps, and Claritia connects to a little over 40, so check that the ones you depend on are there. It's a paid tool after the 30-day trial, with no free plan to return to. Marketing texts need your own Twilio account. It can remind Shopify customers about an unfinished checkout, but a shop that relies on more detailed store emails should choose Klaviyo from this list.
+An author is coming to the bookshop in May. That's one newsletter, a reminder, something for Instagram, something for Facebook and a form so you know how many chairs to put out. In Mailchimp you'd start with a blank email and do the rest wherever you do the rest.
 
-## 2. MailerLite
+[Claritia](/) is an AI marketing platform that does all of those together, and we make it. You type "Fill the shop for our author evening on May 14," and it drafts the emails, the posts and the form, in the tone it picked up from your website. You fix what's off. An owner approves each one, and nothing gets sent or posted before that.
 
-[MailerLite](https://www.mailerlite.com/) is the closest match for people who like how Mailchimp works and dislike how it bills. The main parts are the same: a visual editor, forms, landing pages and automations. Someone who has used Mailchimp for a few years will recognize most of it, which makes the switch easier for a team with little time for training.
+The bill follows the emails you send. Those 450 people who left would cost you nothing here, archived or not.
+
+Mailchimp is ahead of us in a few places. It connects to more than 300 apps and we connect to about 65, so check for the ones you can't live without. It has a free plan. And if you run a big online store, Klaviyo knows more about your shoppers than we do. There's a longer [comparison with Mailchimp](/compare/mailchimp) if you're deciding between the two.
+
+**Pros:**
+- Emails, posts and forms get written together
+- You don't pay for contacts, subscribed or otherwise
+- Everybody at the shop can log in
+
+**Cons:**
+- Far fewer integrations than Mailchimp
+- A 30-day trial, and no free plan after it
+- No TikTok, YouTube or Pinterest
+
+**[Pricing](/pricing):**
+- Growth: $49/month, or $39 billed yearly, for 10,000 emails
+- Pro: $149/month for 50,000 emails
+- Scale: $399/month for 200,000 emails
+
+**What the bookshop pays:** $49 a month
+
+### 2. MailerLite
 
 [![MailerLite's homepage](/assets/blog/tools/mailerlite.webp)](https://www.mailerlite.com/)
 
-It still charges by subscribers, but people who unsubscribe leave the count by themselves. You don't have to remember to archive anyone. At 2,500 subscribers, the Comfort plan is $33 a month against $60 for Mailchimp Standard, so the climbing gym would save $27 a month, or $324 a year. For smaller lists, the plan starts at $12 a month for 500 people.
+**Best for:** people who don't dislike Mailchimp, they dislike the invoice
 
-**Where it falls short:** it connects to about 130 apps, which is fewer than Mailchimp, and we found no marketing texts on its plans. If your newsletter depends on a booking system or a till, search for it in MailerLite's directory before you do anything else.
+[MailerLite](https://www.mailerlite.com/) is an email marketing tool with an editor, forms, landing pages and automations. If you've used Mailchimp for a few years, you could probably send your first newsletter here without reading anything.
 
-## 3. EmailOctopus
+When someone unsubscribes, they leave the count. You don't have to archive them or remember anything. For the bookshop, it comes to $33 a month where Mailchimp would be $60, so $324 stays in the till every year.
 
-[EmailOctopus](https://emailoctopus.com/) does less than Mailchimp and charges less for it. It covers newsletters, forms and basic automations. If that describes everything you do in Mailchimp today, you're paying for a lot of tools that you never open.
+It connects to fewer apps than Mailchimp. If your newsletter gets its names from a till or a booking system, look that one up before you do anything else, because it can undo the whole plan.
+
+**Pros:**
+- Familiar from the first hour
+- Unsubscribed people are never on the bill
+- AI writing on the paid plans
+
+**Cons:**
+- A smaller app directory
+- No text messages, as far as we could see
+- Three people can log in on Comfort
+
+**[Pricing](https://www.mailerlite.com/pricing):**
+- Free: 250 subscribers
+- Comfort, 500 subscribers: $12/month
+- Comfort, 2,500 subscribers: $33/month
+
+**What the bookshop pays:** $33 a month
+
+### 3. EmailOctopus
 
 [![EmailOctopus' homepage](/assets/blog/tools/emailoctopus.webp)](https://emailoctopus.com/)
 
-Its free plan allows 2,500 subscribers and 10,000 emails a month. The climbing gym has 2,200 subscribers and sends 8,800 emails, so it could run its newsletter without paying anything.
+**Best for:** a newsletter, full stop
 
-**Where it falls short:** the free plan is made for one person with simple needs. It has one user, one form and one landing page, it puts EmailOctopus branding on your emails, and its reports only go back 30 days. A gym where two people share the newsletter would notice the single login first. The Pro plan removes all of those limits, and at this size it costs $20 a month.
+[EmailOctopus](https://emailoctopus.com/) is a newsletter tool that knows it's a newsletter tool. You get templates, forms and a few automations.
 
-## 4. Klaviyo
+The free plan is the reason it's this high up. It holds 2,500 people and 10,000 emails a month, with no time limit. Our bookshop has 2,200 people and sends 8,800. It fits. A shop that's paying Mailchimp $100 today could, in theory, pay nothing next month.
 
-[Klaviyo](https://www.klaviyo.com/) is for online shops that have outgrown general newsletters. It's built around what each customer has bought, so an email can follow from an order. For example, it can remind someone to reorder a product, react to a cart they left behind, or estimate what they'll spend next.
+There are strings. One person can log in, there's one form, reports disappear after 30 days, and there's an EmailOctopus badge on your emails. If the owner writes the newsletter alone, she may never care. The day someone else helps, it's $20.
+
+**Pros:**
+- The free plan fits a real list
+- Low prices all the way up
+- As many users as you like on Pro
+
+**Cons:**
+- One login on the free plan
+- Basic automations
+- The page doesn't say if unsubscribed people count, so ask
+
+**[Pricing](https://emailoctopus.com/pricing):**
+- Starter: free, up to 2,500 subscribers
+- Pro, 2,500 subscribers: $20/month
+
+**What the bookshop pays:** nothing, or $20 a month with two people
+
+### 4. Klaviyo
 
 [![Klaviyo's homepage](/assets/blog/tools/klaviyo.webp)](https://www.klaviyo.com/)
 
-This is a reason to switch for better emails, and you shouldn't expect a lower bill. Klaviyo's Email plan costs the same as Mailchimp Standard at 2,500 and 5,000 contacts, and more at 10,000. The change pays for itself only if the automated emails bring in extra orders.
+**Best for:** online stores that have outgrown a newsletter
 
-**Where it falls short:** its strongest features need order data. A gym or a studio has little of that, so it would pay for tools it can't use. Klaviyo also bills for everyone it can email, and that includes shoppers who gave an address at checkout and never joined your list.
+[Klaviyo](https://www.klaviyo.com/) is an email and text tool that works from your store's orders. It can see that someone bought the first two books of a series in March and hasn't bought the third, and write to them about it.
 
-## 5. Flodesk
+Come here for better emails. You won't get a smaller bill. At 2,500 people Klaviyo costs the same as Mailchimp Standard, and at 10,000 it costs $15 more. It pays off if those emails sell books you wouldn't have sold otherwise.
 
-[Flodesk](https://flodesk.com/) charges one price for any number of subscribers. The Email plan is $46 a month, or $38 a month if you pay for the year, whether you have 2,000 people or 20,000. You can import an old list or run a giveaway without first checking what it will do to the bill.
+If most of your customers walk in through a door, there's little for Klaviyo to look at.
+
+**Pros:**
+- Knows what each person bought
+- Email and texts in the same automation
+- A big choice of integrations
+
+**Cons:**
+- No saving over Mailchimp
+- Counts anyone you're able to email, including checkout addresses
+- Wasted on a business without online orders
+
+**[Pricing](https://www.klaviyo.com/pricing) (2,500 people):**
+- Free: up to 250 people
+- Email: $60/month
+- Marketing: $80/month
+
+**What the bookshop pays:** $60 a month, which only makes sense if it sells online
+
+### 5. Flodesk
 
 [![Flodesk's homepage](/assets/blog/tools/flodesk.webp)](https://flodesk.com/)
 
-The other reason people choose it is design. Its templates are a large part of the appeal, and they suit businesses whose emails need to look good more than they need to be complicated.
+**Best for:** businesses that care how the email looks
 
-**Where it falls short:** the Email plan has one login, compared with five on Mailchimp Standard. A flat price is also poor value for a short list. With fewer than 1,000 people, you'd pay the same $46 as someone with a much larger audience, and several tools here cost less.
+[Flodesk](https://flodesk.com/) is an email tool with one price for any list. It's $46 a month for 200 people and $46 for 200,000. You could import every address you've collected since you opened and the number wouldn't move.
 
-## 6. Brevo
+People don't usually pick it for the price, though. They pick it because the templates are pretty. If you've ever spent a Sunday trying to make a Mailchimp email look like your shop, you'll understand.
 
-[Brevo](https://www.brevo.com/) charges for the emails you send, which helps businesses that have a long list and write to it rarely. Think of a company with 20,000 past customers that sends one message at Christmas. Mailchimp charges for those 20,000 people every month of the year. Brevo charges for the messages, and it also sells one-time credits that never expire, so a business like this can pay only when it has something to say.
+With a small list it's poor value, and the plan has one login.
+
+**Pros:**
+- The bill never changes with your list
+- Good-looking templates
+- Automations included
+
+**Cons:**
+- One user on the Email plan
+- Expensive under 1,000 people
+- Selling through checkout pages needs the $99 plan
+
+**[Pricing](https://flodesk.com/pricing):**
+- Email: $46/month, or $38 billed yearly
+- Everything: $99/month, 3 users
+
+**What the bookshop pays:** $46 a month
+
+### 6. Brevo
 
 [![Brevo's homepage](/assets/blog/tools/brevo.webp)](https://www.brevo.com/)
 
-**Where it falls short:** the cheapest plan leaves out a lot. Starter begins at $9 a month, has no automation and puts Brevo's logo on your emails unless you pay to remove it. Most teams coming from Mailchimp will want Standard, from $18, which has automation and no logo. As we saw above, the public page only shows prices for the smallest volumes, so get the price for your own number of emails first.
+**Best for:** big lists and rare emails
 
-## 7. ActiveCampaign
+[Brevo](https://www.brevo.com/) is an email and text tool that charges for what you send. Imagine a Christmas market with 20,000 past visitors. It writes to them in November. In Mailchimp it would pay $285 in every month of the year for the privilege. In Brevo it could buy one-off credits, which don't expire, and leave it at that.
 
-[ActiveCampaign](https://www.activecampaign.com/) is for teams that have reached the limits of Mailchimp's automations. On Mailchimp's Essentials plan, an automated series stops at four steps. ActiveCampaign includes multi-step automation from its first plan, and its builder can handle paths that split and then split again.
+A weekly newsletter is a different story. Brevo's $18 covers 5,000 emails and the bookshop sends 8,800. The page we read doesn't show the price of the next size, but the slider on their site does.
+
+**Pros:**
+- Contacts aren't what you pay for
+- Credits for people who write once in a while
+- Automation and no Brevo logo on Standard
+
+**Cons:**
+- No automation on the $9 plan
+- Three logins at most on Standard
+- You have to look up your own volume
+
+**[Pricing](https://www.brevo.com/pricing/) (5,000 emails a month):**
+- Starter: $9/month
+- Standard: $18/month
+
+**What the bookshop pays:** more than $18 a month, because of the weekly habit
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and bring everyone who's ever signed up, since keeping them costs nothing.
+
+### 7. ActiveCampaign
 
 [![ActiveCampaign's homepage](/assets/blog/tools/activecampaign.webp)](https://www.activecampaign.com/)
 
-That is useful when different people need different follow-ups over several weeks. The climbing gym could send one series to people who tried a class and didn't return, and another to members whose passes are about to end, with different emails depending on what each person clicked. If you only send a welcome email and a monthly newsletter, you won't use this.
+**Best for:** people who keep hitting Mailchimp's four-step limit
 
-Starter costs $39 a month for 2,500 people when you pay for the year, and ActiveCampaign will move your contacts for free.
+[ActiveCampaign](https://www.activecampaign.com/) is an email tool built around automation. On Mailchimp's Essentials plan, a series ends after four steps. Here you get long, branching ones on the cheapest plan.
 
-**Where it falls short:** it takes time to learn. Starter and Plus come with one user, and you need the Pro plan to get more. Texts and landing pages start on Plus, which is $95 a month at this size.
+The bookshop could greet someone who came to a reading, wait, see whether they clicked on the crime novels or the cookbooks, and send two different things for the next two months. If that made you want to grab a pen, look closer. If it made you tired, go back up to MailerLite.
 
-## 8. beehiiv
+**Pros:**
+- Proper automation from the first plan
+- They'll move your contacts for free
+- Room to add a sales pipeline later
 
-[beehiiv](https://www.beehiiv.com/) is made for people whose newsletter is the product, and not a way to promote something else. It can bring in readers through recommendations from other newsletters, and it can earn money through ads or paid subscriptions. Mailchimp treats a newsletter as part of a company's marketing, so a writer who wants to build an audience will find more of the right tools in beehiiv.
+**Cons:**
+- One user on Starter and on Plus
+- Landing pages and AI writing start on Plus
+- You'll need a few evenings to learn it
+
+**[Pricing](https://www.activecampaign.com/pricing) (2,500 contacts, billed yearly):**
+- Starter: $39/month
+- Plus: $95/month
+- Pro: $149/month
+
+**What the bookshop pays:** $39 a month, or $95 if it wants landing pages
+
+### 8. beehiiv
 
 [![beehiiv's homepage](/assets/blog/tools/beehiiv.webp)](https://www.beehiiv.com/)
 
-The free plan covers 2,500 subscribers with no cap on emails, which makes it one of the largest on this list.
+**Best for:** writers, and anyone whose newsletter earns the money
 
-**Where it falls short:** the free plan has no automations, so even a short welcome series means moving to Lite, at $79 a month for 2,500 subscribers. If your newsletter mostly promotes a class or a sale, as the gym's does, you'd be paying for publishing tools that don't help you.
+[beehiiv](https://www.beehiiv.com/) is a newsletter platform. It gives you a website, a way to get recommended by other newsletters, and paid subscriptions and ads once you're on a paid plan. Mailchimp treats a newsletter as something a company sends. beehiiv treats it as the company.
 
-## 9. AWeber
+So a bookshop is an odd fit, unless the owner's reviews have become the thing people sign up for. It does happen.
 
-[AWeber](https://www.aweber.com/) is worth a look if you want a person to help you. Its support team answers around the clock on both plans, and it will move your account from Mailchimp at no charge. For a small team without anyone technical, that can matter more than a longer list of features.
+You can have 2,500 people and send as often as you like for free. There are no automations on that plan, not even a welcome email, and the step up is a big one.
+
+**Pros:**
+- Unlimited sends, even for free
+- Several ways to earn from readers
+- beehiiv takes no cut of your subscriptions
+
+**Cons:**
+- No automations on the free plan
+- From $0 to $79 a month at this size
+- Little use if you're promoting something else
+
+**[Pricing](https://www.beehiiv.com/pricing) (2,500 subscribers):**
+- Free: $0
+- Lite: $79/month
+- Pro: $149/month
+
+**What the bookshop pays:** nothing, or $79 a month with a welcome email
+
+### 9. AWeber
 
 [![AWeber's homepage](/assets/blog/tools/aweber.webp)](https://www.aweber.com/)
 
-You can also sell a product directly from a landing page. AWeber keeps 1% of each sale on Lite and 0.6% on Plus.
+**Best for:** people who'd like a human to answer
 
-**Where it falls short:** Lite is limited to one list, one custom segment and three automations. The gym might reach that quickly, for example if it wants separate groups for members, parents and people who only came once. Plus removes those limits, but it costs $55 a month at 2,500 subscribers, which is close to what the gym pays Mailchimp after the cleanup.
+[AWeber](https://www.aweber.com/) is an email marketing tool with landing pages and simple sales pages. Its support team is there day and night on both plans, and it'll move you over from Mailchimp for free. If the thought of moving is what's kept you at Mailchimp, start with them.
 
-## Cost of Mailchimp alternatives for 10,000 contacts
+Look at the limits on Lite before you say yes. You get one list, one saved segment and three automations. A shop with regulars, school customers and an events list will want more than one of those soon, and Plus costs $55.
 
-A tool that is cheap today may not stay cheap as you grow, and moving twice is more work than moving once. So before you choose, look at the price for the list you expect to have in a year or two.
+**Pros:**
+- Support around the clock
+- Free migration
+- Three logins on the cheaper plan
 
-The chart shows each tool with 10,000 contacts. These are monthly prices before any sale, read on December 22, 2026. Claritia's figure is the Growth plan with three extra email packs, which covers four emails a month to each person.
+**Cons:**
+- One list and three automations on Lite
+- Plus is close to Mailchimp's price
+- A small fee when you sell through its pages
 
-:::chart
-title: Monthly price with 10,000 contacts
-unit: $
-pick: Claritia
-Klaviyo Email: 150
-beehiiv Lite: 139
-Mailchimp Standard: 135
-AWeber Plus: 135
-MailerLite Comfort: 89
-Claritia: 79
-Flodesk Email: 46
-EmailOctopus Pro: 44.50
-:::
+**[Pricing](https://www.aweber.com/pricing.htm) (2,500 subscribers):**
+- Lite: $35/month
+- Plus: $55/month
 
-Compare these with the prices for 2,200 subscribers and you can see how each pricing method behaves. MailerLite was $16 cheaper than Claritia for the smaller list, and it's $10 more expensive here, because it charges for every new subscriber. Flodesk hasn't moved at all.
+**What the bookshop pays:** $35 a month
 
-Claritia's price depends on how often you send, so it can move in the other direction too. If you wrote to all 10,000 people twice a week, it would rise to $109, while most of the others would stay where they are. Multiply your contacts by the emails you send each person in a month, and use that number when you compare.
+## Mailchimp Alternatives Comparison
 
-## Free Mailchimp alternatives with the most contacts
+Here's the bookshop now, and the bookshop with 10,000 people if things go well. Both write once a week.
 
-Mailchimp's own free plan covers 250 contacts and 500 emails a month. That's enough to try it, but a list can outgrow it within a season. Several other tools let you keep more people for free, and each has a limit somewhere else:
+| Tool | 2,200 people | 10,000 people | Do unsubscribed people count? |
+|---|---|---|---|
+| Mailchimp Standard | $60 after a cleanup | $135 | Yes, until you archive them |
+| [Claritia](/) | $49 | $79 | No |
+| MailerLite Comfort | $33 | $89 | No |
+| EmailOctopus Pro | $20 | $44.50 | Ask them |
+| Klaviyo Email | $60 | $150 | No |
+| Flodesk Email | $46 | $46 | The price is flat |
+| Brevo Standard | More than $18 | See their slider | No |
+| ActiveCampaign Starter, billed yearly | $39 | $149 | Ask them |
+| beehiiv Lite | $79 | $139 | Ask them |
+| AWeber Lite | $35 | $100 | Ask them |
 
-| Free plan | People | Emails a month | One catch |
+Read the two columns together. MailerLite is $16 cheaper than us for the small list and $10 dearer for the big one. ActiveCampaign nearly quadruples. Flodesk just sits there.
+
+Ours moves with how often you write. If the shop got excited and emailed 10,000 people twice a week, we'd cost $109 and most of the others wouldn't change. Multiply your people by your emails before you compare anything.
+
+## Which Free Plan Holds the Most People?
+
+Mailchimp's free plan stops at 250 contacts and 500 emails a month, which is one good weekend at a market stall. These hold more, and each has its catch.
+
+| Free plan | People | Emails a month | The catch |
 |---|---|---|---|
 | beehiiv | 2,500 | Unlimited | No automations |
-| [Sender](https://www.sender.net/pricing/) | 2,500 | 15,000 | Sender's logo on emails |
+| [Sender](https://www.sender.net/pricing/) | 2,500 | 15,000 | Sender's logo |
 | EmailOctopus | 2,500 | 10,000 | One user |
 | [Mailjet](https://www.mailjet.com/pricing/) | 1,000 | 6,000 | 200 emails a day |
-| [Zoho Campaigns](https://www.zoho.com/campaigns/pricing.html) | 500 | 2,000 | Smaller sending limit |
-| MailerLite | 250 | 2,500 | Same size as Mailchimp's |
-| Klaviyo | 250 | 500 | Same limits as Mailchimp's |
+| [Zoho Campaigns](https://www.zoho.com/campaigns/pricing.html) | 500 | 2,000 | Few emails |
+| MailerLite | 250 | 2,500 | As small as Mailchimp's |
 
-Read the last column before the first one. Mailjet's plan holds 1,000 people, for example, but it only sends 200 emails a day. One newsletter to the full list would take five days to go out, so an invitation for this weekend would reach some people after the weekend. For a team that needs automation, beehiiv's unlimited sending doesn't help, and Sender is the better free choice.
+Watch Mailjet's daily limit. A newsletter to 1,000 people takes five days to go out, so the last 200 hear about Saturday's event on Monday.
 
-## When to stay with Mailchimp
+## How to Move From Mailchimp
 
-Moving takes work, and in some situations the saving doesn't justify it. We'd stay with Mailchimp if one of these describes you:
+1. **Archive first.** You'll move fewer people, and your last bill might be smaller too.
+2. **Bring the unsubscribed people as well,** marked as unsubscribed. It feels backwards, but the new tool can't leave someone alone if it's never heard of them.
+3. **Rebuild the welcome email** before anything else. Automations don't transfer, and that's the one new people get today.
+4. **Swap the forms on your website.** Until you do, sign-ups keep landing in Mailchimp and nobody notices for a month.
+5. **Keep both open** until a full week goes by without surprises.
 
-- **An app your business depends on only connects to Mailchimp.** After a move, someone would have to copy contacts between the two by hand, and that work could easily cost more than you save.
-- **You send a handful of emails a year.** Mailchimp sells pay-as-you-go credits for this, so you don't need a monthly plan.
-- **You have fewer than 500 contacts.** Essentials is $13 a month at that size, so there is very little to save.
-- **You text your customers** and want texts and emails in the same place.
-- **Three or more people already know how to use it,** and nobody has time to learn another tool this season.
+Our importer takes names, tags, sign-up dates and unsubscribes straight from Mailchimp. The [step-by-step version](/blog/move-from-mailchimp-to-claritia) covers what to check in the first week.
 
-If you run a charity, ask Mailchimp for its 15% nonprofit discount before you compare prices. It may close the gap by itself.
+## When to Stay With Mailchimp
 
-## How to switch from Mailchimp to another tool
+If you have under 500 contacts, Essentials is $13 a month and there's nothing worth saving. If you send three emails a year, its pay-as-you-go credits do the job. And if your till, your booking system or your accountant only talks to Mailchimp, leave it alone. Copying names by hand every Friday costs more than $40.
 
-If you've decided to move, the order of the steps matters. The most important rule is that people who opted out of your emails must stay opted out in the new tool.
+Charities can ask for 15% off, too.
 
-1. **Archive before you export.** This way you only move the people who belong on your list, and your last Mailchimp bill may be smaller too.
-2. **Move your subscribers and your unsubscribes.** Import the people who opted out as opted out, so the new tool knows who it must not email. Claritia's importer copies names, tags, signup dates and unsubscribes from Mailchimp.
-3. **Rebuild your automations.** These don't transfer between tools, so you have to make them again. Begin with the welcome series, because new subscribers need it from the first day.
-4. **Replace the forms on your website.** Until you do this, new sign-ups still go to Mailchimp, and the new tool never hears about them.
-5. **Keep both tools open until everything works.** Then close the old account.
+## Conclusion
 
-The list itself is the quick part, and most of the work is in steps three and four. We've written out [each step of the move](/blog/move-from-mailchimp-to-claritia), including what to check in the first week.
+If Mailchimp is fine apart from the price, go to MailerLite. If your list fits EmailOctopus's free plan and you work alone, it's hard to argue with zero. Online stores should look at Klaviyo and expect to pay for it. If the newsletter is only one of the five things you have to get out before the author arrives, try ours.
 
-## FAQs about Mailchimp alternatives
+But archive those people first. Even if you're leaving.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days and plan your next event with it, posts and all.
+
+## FAQ
 
 ### What is the best free Mailchimp alternative?
 
-Sender is the best choice if you want automation without paying, because its free plan includes it for up to 2,500 subscribers. If you publish often, choose beehiiv, since its free plan has no cap on emails.
+Sender, if you need automation, because it's included for up to 2,500 people. EmailOctopus is nice if one person sends a newsletter. If you publish several times a week, beehiiv doesn't limit your emails.
 
-### Which Mailchimp alternative doesn't charge for unsubscribed contacts?
+### Which Mailchimp alternatives don't charge for unsubscribed contacts?
 
-MailerLite leaves them out of your count. Claritia and Brevo charge by emails sent, and Flodesk has one flat price, so unsubscribed people don't change the bill with any of those three.
+MailerLite takes them off the count, and Klaviyo doesn't count people it can't email. Claritia and Brevo charge by the emails you send, and Flodesk has one flat price, so it doesn't come up.
 
-### What is the cheapest alternative to Mailchimp?
+### What's the cheapest alternative to Mailchimp?
 
-Of the nine tools here, EmailOctopus Pro has the lowest paid price for 2,500 subscribers, at $20 a month. Outside this list, Zoho Campaigns Standard is $17 at that size, before tax.
+On this list, EmailOctopus. It's free up to 2,500 subscribers and $20 a month for the full version at that size. Zoho Campaigns isn't on the list, and it's $17 for the same number of people.
 
-### Which Mailchimp alternative also does social media?
+### Is there a Mailchimp alternative that does social media too?
 
-Claritia does. Every plan includes a social calendar beside your emails, and it covers LinkedIn, Instagram, X and Facebook.
+Yes, that's what we built Claritia for. Every plan has a social calendar for LinkedIn, Instagram, X and Facebook next to the emails.
 
-### Is it hard to switch from Mailchimp?
+### How hard is it to leave Mailchimp?
 
-Moving the list is easy. Rebuilding the automations and replacing the forms on your website takes longer, so choose a quiet week and keep both tools open until the new one is working.
-
-## Get started with Claritia
-
-Open Mailchimp and write down two numbers: how many contacts are subscribed, and how many have opted out. Archive the second group and look at your new price. If it's still more than you want to pay, find your size in the tables above and compare it with one or two of the tools that fit how you work.
-
-If your emails usually come with social posts and a form, include Claritia in that comparison.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, and use it to plan the next event you'd normally announce with one email.
+Moving the list takes an hour. The automations and the website forms take longer, so pick a quiet week, and don't do it in December.

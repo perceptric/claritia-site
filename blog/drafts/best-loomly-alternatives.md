@@ -8,7 +8,7 @@ date: 2027-03-15
 
 Loomly costs $65 a month for three people. For four people, it costs $332.
 
-So you do what everybody does. You share a login. Then one day a post goes out with last year's price on it, and nobody can say who approved it, because according to Loomly you're all called Dave.
+So the fourth person gets screenshots. Somebody pastes next week's calendar into an email, she writes back "looks good!!", and on Thursday a post goes out with last year's price on it. It was the one below the edge of the picture.
 
 If you're looking for a way out of that, the 8 tools below can all take a fourth person without a bill like that. Most people like Loomly for the calendar and the approvals, so approvals are what we looked at most closely. For each tool you'll see how a post actually gets its yes: who gives it, where, and whether they need an account to do it.
 

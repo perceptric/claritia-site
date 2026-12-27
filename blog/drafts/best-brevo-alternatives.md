@@ -1,261 +1,337 @@
 ---
 title: 8 Best Brevo Alternatives for Small Teams (2027)
-description: Need more than Brevo's three logins, but not its $499 plan? Compare 8 Brevo alternatives by who can log in, what they replace and what they really cost.
+description: Brevo goes from $18 to $499 with nothing in between. Compare 8 alternatives for teams of four or more, with real prices and how many people can log in.
 category: Email
 kind: campaign
 date: 2027-03-05
 ---
 
-Brevo is an email marketing tool that charges for the emails you send. Storing contacts isn't what you pay for, so it suits one person with a large list and a modest number of emails. For that person, it is one of the fairest deals available.
+Somewhere in your office there's a sticky note with the Brevo password on it. Everybody uses it. Last week somebody changed the date in Friday's newsletter, and nobody knows who, because according to Brevo it was you.
 
-The difficulty starts when several people join the work. Brevo's Standard plan starts at $18 a month and can have up to three logins. The next plan is Professional, which has ten seats and starts at $499, and there is nothing in between. A team of four or more that sends a couple of newsletters a month needs the logins of the large plan and the volume of the small one.
+It isn't that you're cheap. Brevo's Standard plan starts at $18 a month and has room for three people at most. The next plan has ten seats and starts at $499. So a team of four shares a password, and Brevo stays the bargain it always was.
 
-The best Brevo alternative for a small team is the one that fills that gap for the kind of work you do. Claritia fills it for teams that also run social posts and forms, and Zoho Campaigns fills it for teams that want ten logins at a very low price. This guide compares those two and six others. It explains what each one replaces, what it costs for the same list, and when it makes more sense to stay with Brevo.
+This list is for that team of four. We looked at eight tools that let more people in without charging you like a large company, and we priced each one for the same small museum. The prices come from each company's website on December 22, 2026. The first tool, Claritia, is made by us. It fits teams that also have to feed Instagram and put up a sign-up page. If all you do is send a newsletter, there are cheaper ones further down and we'll point at them.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** with your whole team in the account from the first day, at no extra cost.
+## Do You Need to Leave Brevo?
 
-## Key takeaways
+Maybe not. Count the people who really have to log in. The volunteer who sends you photos by text doesn't count.
 
-- Brevo and [Claritia](/) both charge by emails sent. The main differences are how many people can log in, whether social posts are included, and who writes the first draft.
-- For a list of 7,500 people that gets two emails a month, Claritia costs $59, EmailOctopus $38 and Mailjet Premium about $29.
-- If you send receipts or password emails through Brevo, look at Mailjet or Loops first, because several of the other tools here sell that part separately.
-- Brevo keeps WhatsApp for its $499 plan. Zoho Campaigns includes it on Standard, with message credits sold separately.
-- If no more than three people send a monthly email to one big list, Brevo is still a good choice and you don't need to move.
+If it's three or fewer, you can stay. Brevo's [help center](https://help.brevo.com/hc/en-us/articles/4409354969746-Customize-your-plan-with-add-ons) says Standard comes with one marketing seat, and you can add two more for $12 a month each. At the smallest size that's $42 a month for three people, and you never have to learn a new tool. The [pricing page](https://www.brevo.com/pricing/) doesn't make this obvious, which is probably why the sticky note exists.
 
-## How much does Brevo cost?
+Some people also leave because of the Brevo logo at the bottom of their emails. That one is easy. Standard doesn't have it, and going from Starter to Standard costs $9 a month. Paying to remove the logo on Starter costs $10.80. So the bigger plan is cheaper than the smaller plan plus the fix.
 
-Brevo's paid plans start at $9, $18 and $499 a month. These are the month-to-month prices on [Brevo's pricing page](https://www.brevo.com/pricing/), which we read on December 22, 2026:
+If you're four or more, or you've run into something else, read on.
 
-| Brevo plan | Price | What changes |
-|---|---|---|
-| Starter | From $9 | Meant for a single user. Forms and basic reports. Removing the Brevo logo costs extra |
-| Standard | From $18 | Automation, A/B tests and one landing page. One login, and up to two more at $12 a month each |
-| Professional | From $499 | Ten seats, popups, WhatsApp, contact scoring and phone support |
+## What Is Brevo Good At?
 
-The word "from" matters here. The first two prices are for 5,000 emails a month and the third is for 150,000, and each price goes up as you choose a larger volume. So the step from $18 to $499 buys two things at once: more features and thirty times as many emails. A large sender may need both. A small team usually needs only the first.
+It helps to know what you'd be giving up. Brevo is an email and text marketing platform that charges by the emails you send. You can store a lot of people and write to them now and then without paying for them every month.
 
-Here is an example we'll use through the rest of this guide, with illustrative details. A community theater has 7,500 past ticket buyers. Four people share the work: the director writes the emails, the box office checks the dates and prices, the education manager adds the workshops, and a volunteer adds the photos. They send two emails a month, which is 15,000 emails. When we look up what they need in Brevo's plans, it splits in two:
+It also does more than most people use:
 
-:::board
-title: What the theater needs, and where Brevo lists it
-columns: What they need | Brevo plan | Starting price
-Two newsletters a month | Starter | +$9
-A follow-up that sends itself | Standard | +$18
-A page for the next show | Standard, one page | +$18
-Four people logging in | Professional | -$499
-Popups on the website | Professional | -$499
-WhatsApp messages | Professional | -$499
-pop: users | Four people need a login | Standard stops at three
-:::
+- Newsletters and automatic follow-ups
+- Receipts and other emails from your website or app
+- Texts, and WhatsApp on the $499 plan
+- Live chat and a small sales tool
 
-The theater would never use 150,000 emails, but that is the first plan with room for all four people. A team in this position may end up sharing one password, and then nobody can tell who changed the date in Friday's email.
+No single tool below replaces all of that for less. Before you start comparing, put a line through everything on that list you haven't touched this year.
 
-The prices in that list are starting prices. At 15,000 emails, Starter and Standard cost more than $9 and $18, and those in-between prices weren't in the version of the page we could read. The slider on Brevo's page shows them.
+## The 8 Best Brevo Alternatives in 2027
 
-One detail is worth checking before you decide anything, which is how many of you really need to log in. Brevo's pricing page doesn't give a number for Standard, but its [help center](https://help.brevo.com/hc/en-us/articles/4409354969746-Customize-your-plan-with-add-ons) lists one marketing seat, and up to three if you pay $12 a month for each extra one. At the smallest size, three logins come to $42 a month. If three are enough for you, your problem may already be solved.
+### Quick match
 
-## How to choose a Brevo alternative
-
-Brevo covers more jobs than most email tools: newsletters, automatic follow-ups, receipts, texts, live chat and a small sales tool. Few people use all of them, and no alternative replaces all of them equally well. So the first step is to write down what you use it for today, because that rules out most of the list.
-
-| You use Brevo for | Look at |
+| In Brevo you mostly use... | Start with |
 |---|---|
-| Newsletters to a large list | EmailOctopus, Zoho Campaigns |
-| Email, social posts and sign-up forms | Claritia |
-| Receipts and other emails from your app | Mailjet, Loops, or Claritia through its API |
-| WhatsApp or texts | Zoho Campaigns, ActiveCampaign |
-| Popups and more than one landing page | MailerLite, Claritia |
-| A sales pipeline beside your emails | ActiveCampaign with its CRM add-on |
+| Newsletters, and you also post on social media | [Claritia](#1-claritia) |
+| Newsletters, and lots of people help | [Zoho Campaigns](#2-zoho-campaigns) |
+| Newsletters and receipts, paid by the email | [Mailjet](#3-mailjet) |
+| Newsletters and nothing else | [EmailOctopus](#4-emailoctopus) |
+| The one landing page, and you need more | [MailerLite](#5-mailerlite) |
+| Emails from your app | [Loops](#6-loops) |
+| A bit of everything on Standard | [Moosend](#7-moosend) |
+| Automation, and it's become too simple | [ActiveCampaign](#8-activecampaign) |
 
-The second step is to check what each tool counts. Brevo, Claritia and Mailjet charge for the emails you send. The other six charge for the people on your list. This changes who gets a good price. If you store 30,000 old contacts and write to them twice a year, a tool that charges by contact makes you pay for all 30,000 every month, including the ten months when you send nothing. If you have a short list and write to it every few days, the same kind of tool can be the cheaper one, because the extra emails cost nothing as long as you stay within its sending limit.
-
-The third step is the number of logins, since that is what sends most small teams looking. Count everyone who writes, checks or approves an email, including the volunteer who only adds photos.
-
-## Cost of Brevo alternatives for 7,500 contacts
-
-Prices are only comparable when every tool gets the same task, so we gave them all the theater's: 7,500 people and two emails a month. It's also a fair test, because a long list that is emailed gently is what Brevo handles well.
-
-| Tool and plan | Month to month | Logins included |
-|---|---|---|
-| [Claritia Growth](/pricing) plus one pack | $59 | Unlimited |
-| [Zoho Campaigns Standard](https://www.zoho.com/campaigns/pricing.html) | Up to $49 (the price at 10,000) | 10 |
-| [Mailjet Premium](https://www.mailjet.com/pricing/) | About $29 for 15,000 emails | Team access; number not shown |
-| [EmailOctopus Pro](https://emailoctopus.com/pricing) | $38 | Unlimited |
-| [MailerLite Comfort](https://www.mailerlite.com/pricing) | $69 (the 8,000 size) | 3 |
-| [Loops](https://loops.so/pricing) | Over $49; ask for the price above 5,000 | Unlimited |
-| [Moosend Pro](https://moosend.com/pricing/) | $64 (the 8,000 size) | 5 |
-| [ActiveCampaign Plus](https://www.activecampaign.com/pricing) | $169, only shown paid yearly | 1 |
-
-Claritia's figure is the $49 Growth plan, which includes 10,000 emails, plus one $10 pack of 10,000 more. EmailOctopus sets a monthly email allowance by list size, so confirm that it covers both sends before you sign up.
-
-Every tool in this table costs far less than Brevo Professional, and seven of the eight let more than one person in. For a team of four like the theater's, two of the plans shown are too small: MailerLite Comfort stops at three logins, and ActiveCampaign Plus at one. MailerLite's Power plan has no login limit and costs $99 at this size. On price alone, Mailjet and EmailOctopus come first. The other tools cost more because they do more than send email, so the useful question is whether you'd use the extra part. The notes below explain what that part is for each one. They come from the tools' public pages, and we haven't used the tools ourselves. Claritia is our own product, so keep that in mind when you read its section.
-
-## The 8 best Brevo alternatives
+About that museum. It's a history museum in a small town, and we made it up. It has 7,500 past visitors and members on its list and writes to them twice a month, so that's 15,000 emails. Four people work on them: the director writes, the front desk checks the dates, somebody runs the school program, and a volunteer looks after the pictures.
 
 ### 1. Claritia
 
-Best for small teams that share email, social posts and forms.
-
-Brevo gives you the channels to send through, and you decide what goes in them. For many small teams, that second part is the harder one. The theater doesn't lack a way to send an email. It lacks a free afternoon to write one, plus the posts that go with it.
-
-[Claritia](/) is an agentic marketing platform, which means you describe the goal and it prepares the work. The director could type "Sell the last 40 seats for our spring musical." Claritia answers with a plan: a few emails, posts for Instagram and Facebook, a page where people reserve seats, and a date for each piece. Nothing in the plan goes out until an owner approves it.
-
-The rest of the team works on the same plan. Claritia drafts, the volunteer picks the photos, the box office corrects a start time, the education manager adds a workshop, and the director approves. Each task shows who has it, so the shared password and the guessing are no longer needed.
-
 ![A campaign's task list in Claritia, with some jobs done by Claritia and others by teammates](/assets/blog/ui/ui-campaigns-team.webp)
 
-The way you pay will be familiar if you come from Brevo. Contacts are free to store, and extra emails come in packs from $10 a month.
+**Best for:** small teams where the email is only a third of the job
 
-There are things you'd give up. Brevo has live chat, push messages, a free sales tool and built-in texts. Claritia has none of those, and texts and WhatsApp only work through your own Twilio account. It also costs more at the start, because the first plan is $49 a month and Brevo's is $9.
+[Claritia](/) is an AI marketing platform with email, social posts, forms and landing pages, and it's our own product. The museum opens a new exhibition in May. In Brevo, that means an email. In real life it means an email, a reminder, a week of posts and a page where people reserve a spot for the opening night, and the director usually gets to the last two at eleven in the evening.
+
+With Claritia she'd type "Fill the opening night of our railway exhibition" and get the whole thing back as drafts, with dates. The volunteer swaps in better photos. The front desk notices that the museum closes at five, not six. Everybody has their own login, and you can see who's doing what. When it's right, an owner approves it. Until then it stays where it is.
+
+You'd still be paying the Brevo way, by the emails you send, and contacts cost nothing to keep. It starts higher, at $49. And it has no live chat, no push messages and no built-in texts. You can send texts through your own Twilio account, which takes some setting up.
+
+**Pros:**
+- As many teammates as you like
+- Emails, posts and the sign-up page get planned together
+- Storing contacts is free
+
+**Cons:**
+- The first plan costs more than Brevo's first two together
+- No live chat and no sales tool
+- No free plan, just a 30-day trial
+
+**[Pricing](/pricing):**
+- Growth: $49/month, 10,000 emails
+- Pro: $149/month, 50,000 emails
+- Scale: $399/month, 200,000 emails
+- Extra emails: from $10/month for 10,000
+
+**The museum's bill:** $59 a month, which is Growth and one extra pack
 
 ### 2. Zoho Campaigns
 
-Best for a tight budget and many helpers.
-
-[Zoho Campaigns](https://www.zoho.com/campaigns/) solves the login problem at a low price. Its Standard plan allows ten users and unlimited emails, and at 10,000 contacts it costs $49 a month. The theater could give all four people a login and still have six left.
-
-It's also the simplest way to try WhatsApp or texts. Standard includes a builder for both, and you buy message credits separately. On Brevo, WhatsApp is one of the reasons to pay for Professional. Here you can send one small campaign, see whether anyone answers, and stop there if they don't.
-
 [![Zoho Campaigns' homepage](/assets/blog/tools/zoho-campaigns.webp)](https://www.zoho.com/campaigns/)
 
-Check the automation before you move. If you use Brevo Standard for follow-ups that branch or wait, Zoho's advanced workflows are on its Professional plan, which is $81 a month at 10,000 contacts. That is still a modest price, but it's the one to compare.
+**Best for:** many helpers and very little money
 
-**It isn't a good fit if** you keep 30,000 old contacts that you rarely write to. Zoho counts everyone you store, so the part of Brevo's pricing that worked in your favor is gone.
+[Zoho Campaigns](https://www.zoho.com/campaigns/) is an email tool from Zoho that also sends texts and WhatsApp. Ten people can use the Standard plan. The museum could let in all four, plus the board member who always finds the typo after it's gone out.
+
+It's also a cheap way to find out if WhatsApp is worth it. On Brevo you'd have to go to Professional first. Here the campaign builder is on Standard, and you buy message credits when you need them. Send one to a small group and see if anybody writes back.
+
+Zoho charges for the people you store, though. That's the opposite of Brevo, and if you keep 30,000 old addresses for a yearly appeal, you'll feel it.
+
+**Pros:**
+- Ten users on Standard, twenty on Professional
+- Unlimited emails on paid plans
+- WhatsApp without the $499
+
+**Cons:**
+- You pay for contacts you never write to
+- Advanced automation is on Professional
+- Lots of Zoho around it that you may not want
+
+**[Pricing](https://www.zoho.com/campaigns/pricing.html) (10,000 contacts):**
+- Free: 500 contacts, 5 users
+- Standard: $49/month
+- Professional: $81/month
+
+**The museum's bill:** no more than $49 a month, which is the price for 10,000 people
 
 ### 3. Mailjet
 
-Best for teams that want to keep paying by the email.
-
-[Mailjet](https://www.mailjet.com/) is the closest to Brevo in how it works. It charges by the number of emails, it sends both newsletters and the emails your app or website triggers, and from the Essential plan it stores as many contacts as you like. If you're happy with Brevo's model and only unhappy with the jump to $499, start here.
-
 [![Mailjet's homepage](/assets/blog/tools/mailjet.webp)](https://www.mailjet.com/)
 
-Premium is the plan for teams. It adds automations, landing pages and shared access for $26.10 a month paid yearly, or about $29 month to month, with 15,000 emails. The page says that team access is included and doesn't show how many people that covers, so ask for the number.
+**Best for:** people who like how Brevo charges and just want a plan in the middle
 
-That volume matches the theater's exactly, which also means there is no room for a third email in a busy month. If your own number is close to a limit, look up the next size before you choose.
+[Mailjet](https://www.mailjet.com/) is an email tool for newsletters and receipts, priced by the emails you send. If you had asked someone to build Brevo with a plan between $18 and $499, you'd get something close to this.
 
-**It isn't a good fit if** you want texts, social posts or a CRM in the same tool. We didn't see those on its plans.
+That plan is Premium, at about $29 a month for 15,000 emails. It has automations, landing pages and team access. The page doesn't say how many people "team access" is, so send them a quick message before you invite everyone.
+
+The museum sends exactly 15,000 emails a month. It fits, the way a car fits a garage when you have to climb out through the window. One extra reminder in December and it needs the next size.
+
+**Pros:**
+- Unlimited contacts from the Essential plan up
+- Newsletters and receipts in one account
+- The lowest bill here for a list like this
+
+**Cons:**
+- Automations need Premium
+- The number of users isn't shown
+- No texts or social posts on the plans we saw
+
+**[Pricing](https://www.mailjet.com/pricing/) (month to month):**
+- Free: 6,000 emails a month, 200 a day
+- Essential: about $19/month for 15,000 emails
+- Premium: about $29/month for 15,000 emails
+
+**The museum's bill:** about $29 a month
 
 ### 4. EmailOctopus
 
-Best for teams that only send a newsletter.
-
-Some teams look at their Brevo account and find that they've used one feature in two years. For them, a tool with fewer options is easier to share, because there is less to explain to each new person. [EmailOctopus](https://emailoctopus.com/) sends newsletters and does it well, and its Pro plan has no limit on users.
-
 [![EmailOctopus' homepage](/assets/blog/tools/emailoctopus.webp)](https://emailoctopus.com/)
 
-You can test this without paying. The free plan covers one user, 2,500 subscribers and 10,000 emails a month, and it has no time limit. Send one real newsletter to a part of your list and see whether you miss anything from Brevo.
+**Best for:** teams that send a newsletter and go home
 
-**It isn't a good fit if** you send emails from an app. EmailOctopus has a separate product for that, which works with Amazon SES and has its own price.
+[EmailOctopus](https://emailoctopus.com/) is a simple newsletter tool. You write the email, pick the list and send it. There isn't much to explain to a new volunteer, and with four people in one account, that's worth more than another feature.
+
+The Pro plan has unlimited users, forms and landing pages. There's also a free plan with room for 2,500 people. It has only one login, so it won't fix your problem, but it's a good way to try the editor with a small part of your list before you pay for anything.
+
+**Pros:**
+- Unlimited users on Pro
+- Hard to get lost in
+- 20% off for nonprofits, for good
+
+**Cons:**
+- Light on automation
+- Emails from an app need a separate product
+- Pro has no trial, so you test on the free plan
+
+**[Pricing](https://emailoctopus.com/pricing):**
+- Free: 2,500 subscribers, 10,000 emails, 1 user
+- Pro: $38/month for 7,500 subscribers
+
+**The museum's bill:** $38 a month, or about $30 with the nonprofit discount
 
 ### 5. MailerLite
 
-Best for teams that need several landing pages.
-
-Brevo Standard includes one landing page. That is enough until you have two things to announce at once. The theater runs a page for the musical, and in the same month it wants one for the children's workshop. On Brevo, one of them has to wait or live somewhere else.
-
-[MailerLite](https://www.mailerlite.com/) Comfort allows ten landing pages, along with ten forms and ten small websites. If you publish a page for each show, class or season, this can decide the matter by itself.
-
 [![MailerLite's homepage](/assets/blog/tools/mailerlite.webp)](https://www.mailerlite.com/)
 
-MailerLite charges by active subscriber. People who unsubscribed don't count, but people who stopped reading long ago do. Remove those before you import your list, because it can put you in a smaller size.
+**Best for:** teams that always have more than one thing to announce
 
-**It isn't a good fit if** more than three people need a login and the Power plan, at $99 a month for 8,000 subscribers, is more than you want to pay. Comfort stops at three, so the theater would need Power.
+[MailerLite](https://www.mailerlite.com/) is an email tool with a nice page builder. Brevo Standard gives you one landing page. That's fine until May, when the museum has an exhibition and a summer camp, and one of them has to live in a PDF.
+
+MailerLite's Comfort plan has ten landing pages and small websites, and ten forms. Three people can log in, though, so our museum is one person over again. Power takes the limit off, for $30 a month more at this size. Even then it's $99, and Brevo's answer to the same problem is $499.
+
+**Pros:**
+- Plenty of pages and forms
+- Unsubscribed people don't count toward your bill
+- 30% off for nonprofits
+
+**Cons:**
+- Three logins on Comfort
+- No texts that we could find
+- You pay for people who stopped reading years ago, unless you remove them
+
+**[Pricing](https://www.mailerlite.com/pricing) (8,000 subscribers):**
+- Comfort: $69/month
+- Power: $99/month
+
+**The museum's bill:** $99 a month, before the nonprofit discount
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** with your whole team in it from day one, and throw away the sticky note.
 
 ### 6. Loops
 
-Best for software companies.
-
-A software company sends several kinds of email that depend on each other. Someone signs up and needs a confirmation. A week later they get tips, and after that a receipt and some product news. Brevo can send all of these, and so can [Loops](https://loops.so/), which was built for exactly this mix. Something that happens in your app can start a workflow, and marketing emails and app emails sit in the same place.
-
 [![The homepage of Loops, an email tool for software companies](/assets/blog/tools/loops.webp)](https://loops.so/)
 
-It fits a growing team, because there is no charge for seats. Loops counts only the people who are subscribed, and its paid plans don't limit how many emails you send. The price above 5,000 contacts isn't on the page, so a list of 7,500 needs a question to their team first.
+**Best for:** software companies
 
-If your developers only need a way to send app emails, without the marketing side, our [Resend alternatives](/blog/best-resend-alternatives) compare more tools for that.
+[Loops](https://loops.so/) is an email tool for people who make apps. Someone signs up and gets a confirmation. A few days later they get a tip, then a receipt, then your product news. Brevo can send all of those. Loops was built around them, and seats are free, so your developers and your one marketer can finally be in the same place.
 
-**It isn't a good fit if** you run a shop, a venue or a clinic. The tool is shaped around how software companies work, and you'd be paying for that shape.
+If you only need the technical half, for things like password resets, we have a list of [Resend alternatives](/blog/best-resend-alternatives) that will suit you better.
+
+And if you run a museum, a clinic or a shop, scroll on. You'd spend your time working around words like "event properties."
+
+**Pros:**
+- No charge for seats
+- Unlimited sends once you pay
+- Every feature on the free plan, for 1,000 contacts
+
+**Cons:**
+- Made for software and nothing else
+- The page stops at 5,000 contacts, so a longer list has to ask
+- No texts, social posts or landing pages mentioned
+
+**[Pricing](https://loops.so/pricing):**
+- Free: up to 1,000 contacts
+- Paid: from $49/month, up to 5,000 contacts
+
+**The museum's bill:** more than $49 a month, and it's the wrong tool anyway
 
 ### 7. Moosend
 
-Best for one simple plan with automation included.
-
-[Moosend](https://moosend.com/) covers roughly the same ground as Brevo Standard, with fewer plans to compare. Its Pro plan includes automations, landing pages, forms and A/B tests, allows five team members, and doesn't limit the number of emails. For the theater's list you'd pay $64 a month, at the 8,000 size.
-
 [![Moosend's homepage](/assets/blog/tools/moosend.webp)](https://moosend.com/)
 
-It also sells email credits that never expire, as Brevo does. This is useful for an organization that writes only a few times a year. A charity that sends four appeals has no reason to pay for the eight months in between, and credits let it pay for the emails alone.
+**Best for:** people who want Brevo Standard with two more chairs
 
-**It isn't a good fit if** you depend on receipts or other app emails. Those are an extra on Moosend's custom plan, and Pro doesn't include them.
+[Moosend](https://moosend.com/) is an email marketing tool with automations, landing pages, forms and A/B tests, all on its Pro plan. Five people can log in. For a team of four, that's one spare.
+
+Like Brevo, it also sells email credits that never expire. If the museum only wrote to people before its four big exhibitions, credits could cost a lot less than twelve monthly payments. The page doesn't show what they cost, so ask.
+
+**Pros:**
+- Five logins included
+- Unlimited emails and automations
+- 25% off for nonprofits, on top of the yearly discount
+
+**Cons:**
+- Receipts aren't part of Pro
+- About 80 integrations, which is on the short side
+- It charges by contacts, unless you use credits
+
+**[Pricing](https://moosend.com/pricing/):**
+- 5,000 contacts: $48/month
+- 8,000 contacts: $64/month, or $51 billed yearly
+
+**The museum's bill:** $64 a month
 
 ### 8. ActiveCampaign
 
-Best for complex follow-up, when one person runs it.
-
-The other tools on this list are mostly about paying less or sharing more easily. [ActiveCampaign](https://www.activecampaign.com/) is the choice when Brevo's automation has become too simple for you. Its automations can branch in many ways, so a person who asked about group tickets and a person who bought a season pass can follow different paths for months. The Plus plan adds texts, WhatsApp and the option to buy a sales pipeline.
-
 [![ActiveCampaign's homepage](/assets/blog/tools/activecampaign.webp)](https://www.activecampaign.com/)
 
-You pay more for this, and it doesn't solve the login problem cheaply. Plus has one user. Pro has three, and costs $289 a month at 7,500 contacts, paid yearly. The theater would pay about ten times Mailjet's price, and one of its four people still couldn't log in. Read our [ActiveCampaign alternatives](/blog/best-activecampaign-alternatives) before you decide, because the user limit is what makes some people leave it too.
+**Best for:** one person who loves automation
 
-**It isn't a good fit if** you email less than once a week. The price includes ten emails a month for each contact, and you'd use two.
+[ActiveCampaign](https://www.activecampaign.com/) is an email tool with much deeper automation than Brevo's. A teacher who asked about school visits and a couple who came to one evening talk can get completely different emails for months, depending on what each of them clicks.
 
-## When to stay with Brevo
+It's last on this list because it has the same problem you're leaving. Starter and Plus come with one user. Pro has three and costs $289 a month at this size. We wrote about [ActiveCampaign alternatives](/blog/best-activecampaign-alternatives) too, and logins are the first reason there as well.
 
-Moving takes time, and many Brevo users would gain nothing from it. We'd stay in these cases:
+**Pros:**
+- The strongest automation here
+- Texts and WhatsApp from Plus
+- Free help moving your contacts
 
-- No more than three people need to log in, and you don't expect that to change.
-- You store many more people than you email, so paying by the email keeps your bill low.
-- You like buying one-off email credits that don't expire.
-- You use its live chat or sales tools every day, and moving would mean finding a new tool for those as well.
-- You send more than 150,000 emails a month. At that size, the volume in Professional is something you'd use anyway, and the seats and phone support come with it.
+**Cons:**
+- One login on the first two plans
+- Expensive for a list you rarely write to
+- Takes time to learn
 
-Some people look for an alternative only because of the Brevo logo at the bottom of their emails. There's a simpler answer for them. Standard doesn't show the logo, and it costs $9 a month more than Starter. It's also cheaper than keeping Starter and paying to remove the logo, which costs $10.80 a month (shown with yearly billing).
+**[Pricing](https://www.activecampaign.com/pricing) (7,500 contacts, billed yearly):**
+- Starter: $109/month
+- Plus: $169/month
+- Pro: $289/month, 3 users
 
-## How to switch from Brevo to another tool
+**The museum's bill:** $289 a month, with one person still using someone else's password
 
-A move has one part you can't redo later, which is the contacts. You can rewrite an email or rebuild a form, but you can't recreate the record of who agreed to hear from you and who asked you to stop. This is why the order of the steps matters:
+## Brevo Alternatives Comparison
 
-:::steps
-title: A safe order for leaving Brevo
-users | Export your contacts | With the column that shows who opted out
-mail | Send from the new tool | Start with one small list
-form | Change the sign-up forms | Do this once sending works
-lock | Cancel the paid plan | Your data stays on the free plan
-:::
+The same museum in each row: 7,500 people, two emails a month, four people who need to get in.
 
-**Export your contacts.** Open the Contacts page, make sure no list or filter is switched on, and choose the export option under More actions. The file can take a few minutes, and a notice appears at the bell icon when it's ready. [Brevo's export guide](https://help.brevo.com/hc/en-us/articles/5310065850642-Export-your-contacts-from-Brevo) has the current steps. Include the column that shows who has opted out, because those people must stay opted out in the new tool.
+| Tool | Monthly bill | Logins on that plan | Pays by |
+|---|---|---|---|
+| Brevo Professional | From $499 | 10 | Emails sent |
+| [Claritia](/) | $59 | Unlimited | Emails sent |
+| Zoho Campaigns Standard | Up to $49 | 10 | Contacts |
+| Mailjet Premium | About $29 | Not shown | Emails sent |
+| EmailOctopus Pro | $38 | Unlimited | Contacts |
+| MailerLite Power | $99 | Unlimited | Contacts |
+| Loops | Over $49 | Unlimited | Contacts |
+| Moosend Pro | $64 | 5 | Contacts |
+| ActiveCampaign Pro | $289, billed yearly | 3 | Contacts |
 
-**Change your forms last.** If your sign-up form is on several pages, replacing every copy takes a while, and people will keep signing up during that time. Claritia can [add new sign-ups to a Brevo list](/integrations/brevo), so both tools have the same people while you finish.
+The last column matters if your list and your habits don't match. Say you have 30,000 addresses and write twice a year. Anything that says "contacts" will charge you for the other ten months as well. If you have 1,000 people and write to them every other day, it's the other way around, and paying by contacts is a gift.
 
-**Cancel, and don't close.** These are two different actions in Brevo. When you [cancel the subscription](https://help.brevo.com/hc/en-us/articles/208593449-Cancel-your-subscription), your data stays and the account moves to the free plan, so you can go back for anything you forgot. Closing the account can't be undone. The free account isn't permanent either, because Brevo [removes it after four months](https://help.brevo.com/hc/en-us/articles/4410311028626-About-the-deletion-of-inactive-Free-plan-accounts) without use. Save copies of your best emails and reports somewhere else before then.
+## How to Leave Brevo Without Losing Anyone
 
-## FAQs about Brevo alternatives
+1. **Export everybody.** On the Contacts page, clear any filters, then look for the export under More actions. The file shows up at the bell icon after a few minutes. [Brevo's guide](https://help.brevo.com/hc/en-us/articles/5310065850642-Export-your-contacts-from-Brevo) has the exact steps. Take the column that says who opted out, because those people have to stay opted out.
+2. **Send something small.** One email to one short list from the new tool. Your own staff will do.
+3. **Then change the forms.** Until you do, new people keep landing in Brevo. If you're moving to Claritia, our forms can [add people to a Brevo list too](/integrations/brevo), so nobody falls between the two.
+4. **Cancel the plan, and leave the account open.** Those are separate things. When you [cancel](https://help.brevo.com/hc/en-us/articles/208593449-Cancel-your-subscription), you drop to the free plan and your data stays. Closing the account is final.
 
-### What is cheaper than Brevo?
+Don't leave it too long, though. Brevo [deletes free accounts](https://help.brevo.com/hc/en-us/articles/4410311028626-About-the-deletion-of-inactive-Free-plan-accounts) that nobody has used for four months, so save your best emails somewhere before you forget about it.
 
-Very little is cheaper at small volumes. Brevo starts at $9 a month for 5,000 emails. Zoho Campaigns costs less if your list has 1,000 people or fewer, at $7 a month for that size.
+## Conclusion
+
+For a newsletter and nothing else, go with EmailOctopus, or Mailjet if you also send receipts. For the most logins on the smallest budget, Zoho Campaigns. If the same four people are also behind on the posts and the sign-up page, try ours.
+
+And if there are three of you, pay Brevo the extra $24 and go have lunch.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days. No card, no sticky note, and all four of you can log in.
+
+## FAQ
+
+### What is the best Brevo alternative for a small team?
+
+It depends on what you send. For email with social posts and forms we'd say Claritia, which is our own. For newsletters only, EmailOctopus has unlimited users for $38 a month at 7,500 subscribers.
+
+### Is anything cheaper than Brevo?
+
+Not by much when you're small. Brevo starts at $9 for 5,000 emails. Zoho Campaigns is $7 a month for 1,000 contacts, and Mailjet matches Brevo's $9 with 8,000 emails, for up to 2,000 contacts.
+
+### Can I store unlimited contacts in Brevo?
+
+You pay for emails there, and storing people isn't what sets the price. But the Starter plan's summary mentions 500 contacts and doesn't explain what happens after that. Ask them before you upload a long list.
+
+### Which Brevo alternative should I use for receipts and password emails?
+
+Mailjet, if you want them next to your newsletters. Loops, if you're a software company. Claritia can send them through its API as well.
 
 ### Is there an open source alternative to Brevo?
 
-There is one for newsletters. [Ghost](https://ghost.org/) is open source and combines a website, a newsletter and paid memberships. You can host it yourself or pay for the hosted version, from $15 a month billed yearly. It doesn't replace Brevo's texts or sales tools.
-
-### Does Brevo limit how many contacts I can store?
-
-Brevo's price depends on emails, and storing contacts isn't what you pay for. However, the summary of the Starter plan mentions 500 contacts as included and doesn't explain what happens above that. Ask Brevo before you import a large list.
-
-### Which Brevo alternative is best for transactional email?
-
-Transactional emails are the ones a person's own action triggers, such as a receipt or a password reset. Mailjet sends them beside your newsletters, and Loops does the same for software companies.
+For newsletters there's [Ghost](https://ghost.org/), which also gives you a website and paid memberships. You can host it yourself, or pay from $15 a month, billed yearly, and let them do it. It won't replace Brevo's texts or chat.
 
 ### Is Mailchimp better than Brevo?
 
-It has more ready-made parts, with a large template library and connections to over 300 other apps. It also charges by contact, so it costs more as your list grows, even when you don't send more.
-
-## Get started with Claritia
-
-Before you compare any more tools, ask your team who else would help with the emails if they could log in. If that makes three of you or fewer, Brevo still fits and you can stop here. If it makes four or more, take the tools above that let everyone in, and remove the ones that don't do the jobs you marked in the first table. That should leave two or three to try.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, invite those people and build one small campaign together.
-
-A trial with the people who'll do the work tells you more than a trial on your own. By the end of the first campaign, you'll know whether sharing it made the work easier.
+It has more templates and connects to more apps. It also charges for every contact, including people who unsubscribed, so for a big quiet list it's usually the more expensive of the two.

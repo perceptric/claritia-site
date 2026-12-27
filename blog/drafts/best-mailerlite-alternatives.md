@@ -1,53 +1,39 @@
 ---
 title: 8 Best MailerLite Alternatives for Growing Lists (2027)
-description: Is your growing list pushing up your MailerLite bill? See 8 alternatives priced at 5,000, 10,000 and 25,000 people, plus the upgrade that may be enough.
+description: MailerLite is great until your list grows. 8 alternatives compared by what you've run out of, with prices at 5,000, 10,000 and 25,000 subscribers.
 category: Email
 kind: email
 date: 2027-04-14
 ---
 
-MailerLite is a good choice for a small list, and most people who use it have little reason to complain. The reason to look elsewhere usually comes with growth. The Comfort plan costs $49 a month at 5,000 subscribers and $129 at 15,000, and by the time a list is that large, the newsletter is often only one of several things the team has to produce.
+It's hard to be angry at MailerLite. It's friendly, it's cheap when you start, and it does what it says. People don't usually leave it in a huff.
 
-Growth causes different problems for different businesses, however. For one, it's the price. For another, it's a fourth colleague who needs to log in, or customers who respond better to a text than to an email. The best alternative depends on which of these you have, and in two cases you don't need an alternative at all, because MailerLite's own Power plan solves the problem.
+They grow. The list goes from 5,000 to 15,000 and the bill goes from $49 to $129. Or a fourth person joins the team and there's no seat for her. Or the newsletter is fine and it's everything around the newsletter that isn't getting done.
 
-This guide begins with that question. It then compares prices at 5,000, 10,000 and 25,000 people, and explains what each of the 8 alternatives does well, what happens to its price as your list grows, and where it falls short of MailerLite. If the price is your only concern, the short answer is that Claritia, EmailOctopus and Flodesk can all cost less once your list passes about 8,000 people.
+Those are different problems, and they need different tools. One or two of them don't need a new tool at all. So this list starts with a question about what you've run out of, and the eight tools come after. Prices are from each company's website, read on December 22, 2026. The first tool is Claritia, which is our own, and it's for the third problem. If you've only run out of money, there are cheaper answers here than us, and they have names like EmailOctopus.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to see your emails, social posts and forms planned on one calendar.
+## What Have You Run Out Of?
 
-## Key takeaways
-
-- Up to 5,000 subscribers, MailerLite costs less than [Claritia](/). Between 5,000 and 8,000 they're about level, and above that Claritia is cheaper at four emails a month.
-- EmailOctopus Pro is close to half the price of MailerLite Comfort at 10,000 and 25,000 people.
-- Flodesk costs $46 a month at every list size.
-- If you've only run out of logins, MailerLite's Power plan solves that for $20 more a month at 5,000 subscribers.
-- For texts or a sales pipeline, look at ActiveCampaign. For store data, look at Klaviyo.
-
-## Limits of MailerLite
-
-Before you compare tools, work out what you've run out of. Moving to a new tool means exporting your list, rebuilding your automations and replacing every form on your website. It's worth doing when the new tool solves your problem, and a waste of time when a different plan would have solved it.
-
-There are five common limits:
-
-| What ran out | Fix inside MailerLite | Tools to look at if you'd rather move |
+| You've run out of... | Without leaving MailerLite | If you'd rather move |
 |---|---|---|
-| Budget, because the next size costs more | Remove people who haven't opened in a year, or pay yearly for 10% off | EmailOctopus, Flodesk, Claritia |
-| Logins, because Comfort has three | Power, for $20 more at 5,000 people or $40 more at 10,000 | Claritia, EmailOctopus |
-| Emails, automations or landing pages | Power lifts all three limits | Flodesk, GetResponse |
-| Ways to reach people, such as texts | None that we found on its plans | ActiveCampaign, Klaviyo, Zoho Campaigns |
-| Time, because posts and forms are piling up | None that we found on its plans | Claritia |
+| Money | Remove people who haven't opened in a year, or pay yearly for 10% off | EmailOctopus, Flodesk |
+| Logins | Upgrade to Power | EmailOctopus, Claritia, Zoho Campaigns |
+| Automations, forms or emails | Upgrade to Power | Flodesk |
+| Ways to reach people | We couldn't find texts on any plan | Zoho Campaigns, ActiveCampaign, Klaviyo |
+| Hours in the day | Nothing much | Claritia |
 
-If your problem is in the second or third row and you like the tool, upgrade. Power removes the limits on logins, emails, automations and landing pages, and nothing about how you work has to change. If budget is the problem, try the cleanup first, because a smaller list also costs less in most of the tools below.
+If you're in row two or three and you like MailerLite, upgrade and go outside. Power takes the limits off for $20 more a month at 5,000 people and $40 more at 10,000. That's cheaper than moving, once you count your own time.
 
-The last two rows are different. They describe jobs that MailerLite's plans don't cover, so a larger plan won't help. The rest of this guide will be most useful if you're in one of those rows, or if you've cleaned your list and the price is still too high.
+Row one deserves a try as well. A list that's three years old is full of people who switched jobs, changed addresses or lost interest. Take them out and you may drop a size.
 
-## How much do MailerLite alternatives cost?
+Rows four and five are where a bigger MailerLite plan won't help you.
 
-A price at today's list size can be misleading, because the tools charge for growth in different ways. Some add a little at each step, some add a lot, and one doesn't change at all. It's better to compare them at the size you expect to reach.
+## How the Price Grows
 
-We'll use an example with illustrative details. A walking-tour company adds every guest to its newsletter and writes to them once a week. It had 4,000 people last spring and expects 12,000 by next summer. The chart puts MailerLite next to two tools that charge in different ways. EmailOctopus also charges for subscribers, but less for each one, and Claritia charges for the emails you send:
+Our example is a farm that delivers vegetable boxes. Every Thursday it writes to everyone on the list about what's in the box, what to do with the celeriac and who had piglets. It had 4,000 readers last spring. It's heading for 12,000 by next summer, mostly because of the piglets.
 
 :::chart
-title: Monthly price as a list grows
+title: Monthly price as the farm's list grows
 unit: $
 series: MailerLite Comfort | EmailOctopus Pro | Claritia
 2,500: 33 | 20 | 49
@@ -57,179 +43,293 @@ series: MailerLite Comfort | EmailOctopus Pro | Claritia
 25,000: 179 | 94.50 | 119
 :::
 
-These are prices for monthly billing, before tax, read on December 22, 2026. Claritia's are for the Growth plan plus email packs, at four emails a month to each person.
+With 4,000 people, the farm pays MailerLite $49, and that's a fair price. With 12,000 it'll need the 15,000 size, and that's $129. It'll be sending the same letter on the same Thursday.
 
-With 4,000 people, the company pays MailerLite $49 a month, because it needs the 5,000 size. Claritia would cost $10 more, so there's no reason to move for the price. With 12,000 people, the comparison changes. MailerLite charges for the next size up, which is 15,000, and that costs $129. Claritia charges for the emails, and 48,000 a month cost $89. The company hasn't changed anything about its newsletter, but the more expensive tool has become the cheaper one.
+That's the number to compare with, next summer's and not today's. We've put it under every tool below.
 
-EmailOctopus is the cheapest of the three at every size. Whether it's the best choice depends on whether the company only needs a newsletter, which we'll come to below.
+## The 8 Best MailerLite Alternatives in 2027
 
-The other six tools look like this at three sizes:
-
-| Tool and plan | 5,000 | 10,000 | 25,000 |
-|---|---|---|---|
-| [Flodesk Email](https://flodesk.com/pricing) | $46 | $46 | $46 |
-| [Zoho Campaigns Standard](https://www.zoho.com/campaigns/pricing.html) | $31 | $49 | $86 |
-| [GetResponse Starter](https://www.getresponse.com/pricing) | $54 | $79 | $174 |
-| [ActiveCampaign Plus](https://www.activecampaign.com/pricing), paid yearly | $145 | $189 | $389 |
-| [Klaviyo Email](https://www.klaviyo.com/pricing) | $100 | $150 | $400 |
-| [beehiiv Lite](https://www.beehiiv.com/pricing) | $109 | $139 | $199 |
-
-Every price is for monthly billing except ActiveCampaign's, which is only shown for yearly billing. Three of these tools cost more than MailerLite at all three sizes. They're on the list because they do something that MailerLite doesn't, and for some businesses that is worth paying for.
-
-We copied the figures from each company's pricing page on December 22, 2026, along with [MailerLite's](https://www.mailerlite.com/pricing). The reviews below are based on those pages and on each company's feature pages. We haven't used all eight day to day, and the first one is our own product.
-
-## 1. Claritia
-
-[Claritia](/) is our agentic marketing platform. It covers email, social posts and forms, so it's the alternative to consider when the newsletter is no longer the main part of the work.
-
-This often happens without anyone noticing. When the tour company was small, a new route meant one email. Now it means an email, a launch post on two networks, a page for early booking and a reminder before the first walk, and one person makes all of them in separate tools. In Claritia, that person types "Launch our harbor walk on May 3," and the pieces come back as drafts, each with a date, ready to edit and approve.
-
-[The email side](/platform/email) covers what you'd expect after MailerLite. There are automations with branches, and groups of people that you describe in plain words. You can also test two versions of an email on part of your list and send the better one to everyone else:
+### 1. Claritia
 
 ![Two versions of an April newsletter in Claritia, with version B marked as the winner](/assets/blog/ui/ui-email-ab-test.webp)
 
-**As you grow:** the price follows the emails you send, so contacts are free to keep. The tour company could leave guests from five years ago on file and write to them once a year, and they'd cost nothing in the other months. Teammates are unlimited too, so the seasonal guides and the office staff can all have a login.
+**Best for:** people whose newsletter turned into a marketing department
 
-**Where it falls short:** the same pricing works against you if you write often. Two emails a week to 10,000 people cost $109 a month, against $89 for Comfort. MailerLite also lets you build whole websites and sell digital products, and Claritia doesn't. There's no lasting free plan, so when the 30-day trial ends, you choose a paid plan or stop.
+Once, new vegetables meant one email. Now the farm opens sign-ups for the summer boxes, and that's an email, a reminder, a page with a form, and a few days of posts for the people who are only there for the piglets. It's all done by the same person, usually in the truck.
 
-## 2. EmailOctopus
+[Claritia](/) is an AI marketing platform that takes on that whole pile, and it's our own product. You'd type "Open sign-ups for summer boxes on May 3." The emails, the posts and the form come back as drafts on one calendar. You read them, change the bit about the celeriac, and approve what's good. Nothing leaves without that.
 
-[EmailOctopus](https://emailoctopus.com/) is a simple newsletter tool from a UK company. It suits a list that keeps growing while the work stays the same, such as a club or a charity that writes one letter every Friday.
+[The email part](/platform/email) will feel familiar enough: automations with branches, groups you describe in plain words, and tests between two versions. What you'd miss is the website builder, and selling downloads. MailerLite has both and we don't.
 
-If that describes you, much of what a larger platform offers is unused, and you pay for it anyway. EmailOctopus has fewer tools and charges less. Its Pro plan includes unlimited users, landing pages and forms, and it keeps your reports for good.
+We charge by emails sent. It's kind to a long list that hears from you weekly, and it's less kind if you write every other day.
+
+**Pros:**
+- Email, social posts and forms on the same plan
+- No charge for contacts, old or new
+- As many logins as you need
+
+**Cons:**
+- Dearer than MailerLite until you have about 8,000 people
+- No website builder and no digital products
+- No free plan after the trial
+
+**[Pricing](/pricing):**
+- Growth: $49/month, 10,000 emails
+- Extra emails: 10,000 for $10, 50,000 for $40, 100,000 for $70
+- Pro: $149/month, 50,000 emails
+
+**With 12,000 readers, the farm pays:** $89 a month
+
+### 2. EmailOctopus
 
 [![EmailOctopus' homepage](/assets/blog/tools/emailoctopus.webp)](https://emailoctopus.com/)
 
-**As you grow:** each step costs less than MailerLite's. Going from 10,000 to 25,000 subscribers adds $50 a month here and $90 at MailerLite.
+**Best for:** the same newsletter to more and more people
 
-**Where it falls short:** its plan list doesn't mention website building or digital products, so check with them if you use either in MailerLite. Each size also comes with a monthly email allowance. We could only see the figure for the smallest size, so ask about yours if you write more than once a week.
+[EmailOctopus](https://emailoctopus.com/) is a simple newsletter tool from the UK. If the farm really only wants to send its Thursday letter, this is probably the end of the search. At 12,000 readers it's $60 a month, less than half of what MailerLite would be.
 
-## 3. Flodesk
+You give up some things for that. There are fewer of them than you'd expect. Pro has unlimited users, forms and landing pages, and it keeps your reports forever. There's no website builder or digital shop on its plan list. Each size also has a monthly allowance of emails, and we only saw the number for the smallest one, so ask about yours if you write more than weekly.
 
-[Flodesk](https://flodesk.com/) charges one flat price. The Email plan costs $46 a month, or $38 if you pay yearly, and includes unlimited subscribers and unlimited sending.
+**Pros:**
+- About half of MailerLite's price for a big list
+- Everybody can log in
+- 20% off for nonprofits
 
-A flat price changes how you think about your list. With most tools, importing 3,000 past customers is a decision about money, and you may leave some of them out to stay within a size. With Flodesk the bill is the same afterward, so you can import everyone. The templates are the other reason people choose it. They're made by designers, and they suit a brand that depends on how it looks.
+**Cons:**
+- Lighter automations
+- An email allowance you'll have to ask about
+- You can't try Pro first, only the free plan
+
+**[Pricing](https://emailoctopus.com/pricing):**
+- Free: 2,500 subscribers, 1 user
+- 5,000 subscribers: $31.50/month
+- 15,000 subscribers: $60/month
+
+**With 12,000 readers, the farm pays:** $60 a month
+
+### 3. Flodesk
 
 [![Flodesk's homepage](/assets/blog/tools/flodesk.webp)](https://flodesk.com/)
 
-**As you grow:** the saving gets larger every time your list does. At 5,000 people Flodesk costs $3 a month less than Comfort, and at 25,000 it costs $133 less.
+**Best for:** never thinking about list size again
 
-**Where it falls short:** the Email plan has one login, and Comfort has three. More seats come with the Everything plan, at $99 for three people, which is still cheaper than Comfort once you're well past 10,000. If you like the idea but need something slightly different, we compare similar tools in our guide to [Flodesk alternatives](/blog/best-flodesk-alternatives).
+[Flodesk](https://flodesk.com/) is an email tool with one flat price. $46 now, $46 next summer, $46 if one of the piglets goes viral. Automations and emails are unlimited.
 
-## 4. Zoho Campaigns
+It changes what you do, too. When every new person costs money, you start being careful about who you add. The farm has a shoebox of paper sign-ups from the Saturday market. In Flodesk, somebody would just type them in.
 
-[Zoho Campaigns](https://www.zoho.com/campaigns/) is an email, text and WhatsApp tool for small businesses. The Standard plan includes unlimited emails and ten users, which is more than Comfort offers on both counts and costs less.
+You get one login. The plan with three is $99, which is still less than MailerLite Comfort once you need the 15,000 size. If you're drawn to the look and not sure about the rest, we've compared [tools like Flodesk](/blog/best-flodesk-alternatives) separately.
 
-It also covers texts, which MailerLite's plans don't mention. Standard includes a builder for text and WhatsApp campaigns, and you buy the message credits separately. For the tour company, that could mean a text on the morning of a walk if the meeting point has changed, when an email might be read too late.
+**Pros:**
+- The cheapest here for a list of 12,000
+- Pretty without much effort
+- No limits on sending
+
+**Cons:**
+- One login, where Comfort has three
+- Hardly any saving at 5,000 people
+- Shorter on data and reports
+
+**[Pricing](https://flodesk.com/pricing):**
+- Email: $46/month, or $38 billed yearly
+- Everything: $99/month
+
+**With 12,000 readers, the farm pays:** $46 a month
+
+### 4. Zoho Campaigns
 
 [![Zoho Campaigns' homepage](/assets/blog/tools/zoho-campaigns.webp)](https://www.zoho.com/campaigns/)
 
-**As you grow:** Standard costs $86 a month at 25,000 contacts, which is less than half of Comfort's $179.
+**Best for:** adding texts without adding much to the bill
 
-**Where it falls short:** many people like MailerLite because it's tidy and easy to learn, and you may miss that. The more advanced automations are only on the Professional plan, at $144 for 25,000 contacts. If your workflows have several branches, use that price for your comparison instead of Standard's.
+[Zoho Campaigns](https://www.zoho.com/campaigns/) is an email tool that also does texts and WhatsApp. The van breaks down on a Thursday and pickup moves to the church parking lot. That's a text. Half the people who get an email about it will read it on Friday, next to no vegetables.
 
-## 5. GetResponse
+The Standard plan has unlimited emails and ten users, for less than Comfort. Message credits are sold separately.
 
-[GetResponse](https://www.getresponse.com/) combines email marketing with webinars and online courses. It fits a business whose audience has started to ask for lessons as well as news.
+What you'd miss is how MailerLite feels. It's tidy, and Zoho is more of a big shed. Everything's in there. The better automations are on Professional, which costs more but not a lot more.
 
-With MailerLite, you'd usually run the webinar in one tool, host the course in another and connect both to your list. GetResponse's Creator plan has these in one place. It includes live webinars, a course builder for up to 500 students, and paid newsletters.
+**Pros:**
+- Texts and WhatsApp in the same tool
+- Ten people can log in on Standard
+- Cheap at every size
+
+**Cons:**
+- Takes longer to learn
+- Advanced automation needs Professional
+
+**[Pricing](https://www.zoho.com/campaigns/pricing.html):**
+- Standard: $31/month for 5,000, $49 for 10,000, $86 for 25,000
+- Professional: $52/month for 5,000, $81 for 10,000, $144 for 25,000
+
+**With 12,000 readers, the farm pays:** something between $49 and $86 a month
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and see one launch drafted from start to finish, while your newsletter goes out as usual.
+
+### 5. GetResponse
 
 [![GetResponse's homepage](/assets/blog/tools/getresponse.webp)](https://www.getresponse.com/)
 
-**As you grow:** sending is unlimited on every plan, so only the size of your list changes the price. Creator costs $109 a month for 5,000 contacts and $134 for 10,000.
+**Best for:** readers who've started asking for lessons
 
-**Where it falls short:** the Starter price in our table looks close to MailerLite's, but Starter allows one automation and Comfort allows 50. To replace what you have, you'd need the Marketer plan. It costs $95 a month for 5,000 contacts, nearly twice as much as Comfort. That is a high price for email alone, so choose GetResponse only if you'll use the webinars or the courses.
+[GetResponse](https://www.getresponse.com/) is an email platform with live webinars and courses inside it. If enough people write back asking how to pickle, the farm could run an online evening about it and charge for a longer course. The invitations and the class would share one list.
 
-## 6. ActiveCampaign
+Without the teaching, it doesn't make sense as a move. GetResponse Starter has one automation of your own where Comfort has 50, so you'd need Marketer, and that costs nearly double.
 
-[ActiveCampaign](https://www.activecampaign.com/) is an email and automation platform that can also support a sales team. It's the usual next step for people whose automations have become more complicated than MailerLite's builder was meant for.
+**Pros:**
+- Live webinars, courses and paid newsletters on Creator
+- Unlimited emails on all plans
+- Half price for charities
 
-You can recognize this stage by the workarounds. You might have three copies of the same automation for three kinds of customer, because one version can't handle them all. ActiveCampaign gives you more ways to build that. The Pro plan can change parts of an email for each reader and predict a good time to send it, and from Plus you can add a sales pipeline, so the sales calls and the emails that lead to them are in one place.
+**Cons:**
+- Expensive if you only want email
+- One automation on Starter
+- Texts are on the custom plan
+
+**[Pricing](https://www.getresponse.com/pricing):**
+- Marketer: $95/month for 5,000, $114 for 10,000
+- Creator: $109/month for 5,000, $134 for 10,000
+
+**With 12,000 readers, the farm pays:** more than $134 a month, with the pickling
+
+### 6. ActiveCampaign
 
 [![ActiveCampaign's homepage](/assets/blog/tools/activecampaign.webp)](https://www.activecampaign.com/)
 
-**As you grow:** the price rises quickly. Plus costs $145 a month at 5,000 contacts and $389 at 25,000, paid yearly.
+**Best for:** people with three copies of the same automation
 
-**Where it falls short:** Plus has a single user, which is two fewer than Comfort. It's also a larger tool, so allow time to learn it before you depend on it.
+[ActiveCampaign](https://www.activecampaign.com/) is an email platform for complicated follow-up. There's a sign that you're ready for it. You've copied an automation twice, once for each kind of customer, because one version couldn't handle all three. And last month you changed the text in two of them.
 
-## 7. Klaviyo
+The farm might get there if it started selling to restaurants. A chef who asks about prices needs a different series than a family of four, and probably a phone call. You can add a sales pipeline from the Plus plan up, and keep the call and the emails on one record.
 
-[Klaviyo](https://www.klaviyo.com/) is built for online stores. MailerLite can also react when someone buys, but Klaviyo goes much further with store data.
+**Pros:**
+- One automation can do the work of several
+- Texts and WhatsApp from Plus
+- Different content for different readers, on Pro
 
-It comes with ready-made automations for abandoned carts, repeat orders and customers who are about to drift away. It can also send texts in the same series as the emails. If a large part of your sales comes from people who have bought before, these are the messages that bring them back, and Klaviyo saves you from building each one yourself.
+**Cons:**
+- One user on Plus, two fewer than you have now
+- About twice MailerLite's price for a long list
+- A lot to learn
+
+**[Pricing](https://www.activecampaign.com/pricing) (billed yearly):**
+- Starter: $79/month for 5,000, $231 for 15,000
+- Plus: $145/month for 5,000, $265 for 15,000
+
+**With 12,000 readers, the farm pays:** $231 a month, or $265 with landing pages
+
+### 7. Klaviyo
 
 [![Klaviyo's homepage](/assets/blog/tools/klaviyo.webp)](https://www.klaviyo.com/)
 
-**As you grow:** it has the highest price in our table at 25,000 people. The Email plan costs $400 a month and Comfort costs $179, so Klaviyo has to bring in enough extra sales to cover $221 a month before you gain anything.
+**Best for:** online stores that live on repeat orders
 
-**Where it falls short:** it charges for everyone it can email, and that includes past shoppers who never subscribed. Your list may therefore be larger in Klaviyo than it is in MailerLite, and the price higher than you expect. If you don't have an online store, there's no order data for it to work with, so choose something else.
+[Klaviyo](https://www.klaviyo.com/) is an email and text tool for stores. MailerLite can thank someone for an order. Klaviyo can work out that they buy jam every six weeks and that it's been seven.
 
-## 8. beehiiv
+It's the most expensive tool here, by a distance. At 25,000 people it's $400 where Comfort is $179, so it has to bring in $221 of extra profit every month before it's worth it. A busy store may do that by Tuesday. A vegetable box with a fixed weekly order won't.
 
-[beehiiv](https://www.beehiiv.com/) is a platform for newsletters that earn money. Consider it if your newsletter has readers of its own, who come for the writing and not only for news about your business.
+**Pros:**
+- Store automations that are ready to go
+- Emails and texts in one series
+- Predictions about what each customer will do
 
-At that point the newsletter can become a product. beehiiv has an ad network that finds sponsors for you, a referral program that helps you gain readers, and paid subscriptions from which it takes no cut. A general email tool like MailerLite helps you sell something else through email, while beehiiv helps you earn from the email itself.
+**Cons:**
+- Expensive, and more so past 10,000
+- Counts checkout emails as well as subscribers
+- Little use without a shop
+
+**[Pricing](https://www.klaviyo.com/pricing) (Email plan):**
+- 5,000 people: $100/month
+- 10,000 people: $150/month
+- 15,000 people: $350/month
+
+**With 12,000 readers, the farm pays:** more than $150 a month, and it would be a waste
+
+### 8. beehiiv
 
 [![beehiiv's homepage](/assets/blog/tools/beehiiv.webp)](https://www.beehiiv.com/)
 
-**As you grow:** the difference in price gets smaller. The Lite plan costs $60 a month more than Comfort at 5,000 readers and $20 more at 25,000.
+**Best for:** newsletters that people would pay for
 
-**Where it falls short:** beehiiv's branding stays on your newsletter on Lite, while MailerLite removes its logo on every paid plan. It's also less suited to promoting services or events, so the tour company would be better served by another tool on this list.
+[beehiiv](https://www.beehiiv.com/) is a newsletter platform with ads, referrals and paid subscriptions. At some point the farm may notice that readers in other states, who will never buy a box, open every single letter. That's a publication. beehiiv is where publications go.
 
-One well-known name is missing here. Brevo can be much cheaper for a large list that you rarely email, so work out how many emails you really send before you compare the two.
+It finds sponsors for you, gives readers a reason to bring a friend, and takes no cut when somebody subscribes. Its own branding stays on until the Pro plan, though, and MailerLite removes its logo on every paid plan.
 
-## When to stay with MailerLite
+**Pros:**
+- Several ways to make money from the letter itself
+- Free up to 2,500 readers
+- Unlimited sends
 
-A list of alternatives can make it seem as if everyone should switch. Many people shouldn't. MailerLite is probably still the right tool for you in these situations:
+**Cons:**
+- More than MailerLite at every size we checked
+- beehiiv's branding on Lite
+- Wrong tool for promoting a product
 
-- **Your list is under 8,000 people**, and a newsletter with a few automations is all you need. The amounts you'd save elsewhere are fairly small at this size, and moving still takes the same work.
-- **You use its websites, or you sell downloads through it.** You'd need another tool for each of these after most of the moves above.
-- **You write several times a week.** Power includes unlimited sending, and at $69 a month for 5,000 people it's good value.
-- **You're a charity.** MailerLite takes 30% off, which can bring Comfort below most of the prices in this guide.
-- **Many of your subscribers never open your emails.** Remove them first and see what MailerLite costs afterward.
+**[Pricing](https://www.beehiiv.com/pricing) (Lite):**
+- 5,000 subscribers: $109/month
+- 10,000 subscribers: $139/month
+- 25,000 subscribers: $199/month
 
-The last point is worth acting on even if you've decided to leave. Most of these tools charge by the contact, so if you take inactive people with you, you'll pay for them in the new tool as well.
+**With 12,000 readers, the farm pays:** something between $139 and $199 a month
 
-## How to switch from MailerLite to another tool
+## MailerLite Alternatives Comparison
 
-Switching is mostly a matter of order. If you do the steps in the wrong sequence, someone who signs up during the move can end up in the old tool while your emails go out from the new one.
+All monthly prices, billed monthly, except ActiveCampaign's, which are for a yearly plan. Ours assume four emails a month to each person.
 
-Start with the export. Only an admin can do this, so check who that is before you set a date. MailerLite gives you a CSV file, which is a plain table that any of these tools can read, and [its help page](https://www.mailerlite.com/help/how-to-export-subscribers) shows where to find it. Download the unsubscribed group as well as the active one. Those people asked you to stop writing, and the new tool won't know that unless you tell it.
+| Tool | 5,000 | 10,000 | 25,000 | Logins |
+|---|---|---|---|---|
+| [MailerLite Comfort](https://www.mailerlite.com/pricing) | $49 | $89 | $179 | 3 |
+| [Claritia](/) | $59 | $79 | $119 | Unlimited |
+| EmailOctopus Pro | $31.50 | $44.50 | $94.50 | Unlimited |
+| Flodesk Email | $46 | $46 | $46 | 1 |
+| Zoho Campaigns Standard | $31 | $49 | $86 | 10 |
+| GetResponse Marketer | $95 | $114 | $215 | Not on the page |
+| ActiveCampaign Plus | $145 | $189 | $389 | 1 |
+| Klaviyo Email | $100 | $150 | $400 | Not on the page |
+| beehiiv Lite | $109 | $139 | $199 | 2 |
 
-Then change things over in this order:
+Four of these are cheaper than MailerLite once you're at 10,000. The other four aren't trying to be.
 
-1. **Import your people** and send one small test to your own team.
-2. **Rebuild the welcome automation.** New subscribers will arrive in the new tool soon, and this is the first thing they should receive.
-3. **Replace the forms on your website.** From this point, everyone who signs up goes to the new tool.
-4. **Send your next newsletter from the new tool.**
-5. **Cancel your paid MailerLite plan**, and keep the account for a few weeks in case you've missed something.
+## When to Stay With MailerLite
 
-Take care with the last step, because canceling the plan and deleting the account are different things. A canceled plan leaves your data in place. If you delete the account, you have 25 days to change your mind, and after that it's gone.
+If you have fewer than 8,000 people and the newsletter is most of what you do, stay. The savings are small and the move takes a week of evenings.
 
-## FAQs about MailerLite alternatives
+If you built your website with it, or you sell a PDF through it, stay. If you write three times a week, take Power, which has unlimited emails for $69 at 5,000 people. And if you're a charity, the 30% discount already puts Comfort below nearly everything on this page.
 
-### Is there a free MailerLite alternative with a bigger limit?
+## How to Move Without Losing Sign-Ups
 
-Yes. EmailOctopus and [Sender](https://www.sender.net/pricing/) are both free for up to 2,500 subscribers, which is ten times MailerLite's limit of 250. Both put their own branding on your emails.
+Only an admin can export from MailerLite, so find out who that is. Get the CSV of your active people and a second one of those who unsubscribed. Their [help page](https://www.mailerlite.com/help/how-to-export-subscribers) shows where. Then, in this order:
+
+1. **Import both files.** The unsubscribed go in as unsubscribed.
+2. **Rebuild the welcome email.** New people are about to arrive, and it should be waiting for them.
+3. **Change the forms on your website.** All of them, and the one in the footer that you forgot about.
+4. **Send the next newsletter from the new tool.**
+5. **Cancel the paid plan, but don't delete the account yet.** Once it's deleted you have 25 days to change your mind, and then it's gone.
+
+## Conclusion
+
+If the bill is the problem, go to EmailOctopus. If you never want to think about the bill again, Flodesk. For texts on a small budget, Zoho Campaigns. If there's a stack of posts and forms behind the newsletter and one tired person in front of it, that's what we made Claritia for.
+
+If you've just run out of seats, press upgrade in MailerLite and get on with your day.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days. MailerLite can keep sending the newsletter until you're sure.
+
+## FAQ
+
+### What is the cheapest MailerLite alternative?
+
+Up to about 10,000 people, EmailOctopus and Zoho Campaigns Standard are the cheapest here. Past that, it's Flodesk, because its price never moves.
+
+### Is there a free alternative with room for more than 250 people?
+
+EmailOctopus and [Sender](https://www.sender.net/pricing/) both let you have 2,500 subscribers for free. You'll have their logo on your emails.
 
 ### Is Mailchimp cheaper than MailerLite?
 
-No, not at the sizes in this guide. Mailchimp Essentials costs $75 a month at 5,000 contacts and $110 at 10,000, and it also counts people who have unsubscribed. We compare other options in our guide to [Mailchimp alternatives](/blog/best-mailchimp-alternatives).
+No. Its Essentials plan is $75 at 5,000 contacts and $110 at 10,000, and it counts people who've unsubscribed. If you came from there, don't go back. There are more ideas in our list of [Mailchimp alternatives](/blog/best-mailchimp-alternatives).
 
-### Does MailerLite move me to a higher price automatically?
+### Does MailerLite upgrade me automatically?
 
-On a paid plan, yes. When you go over your subscriber limit, you're moved up at once and charged for the rest of that month. If you're planning a large import, do it near your renewal date, so there's less of the month left to pay for.
+On a paid plan, yes. The day you go over your size, you're moved up and charged for the rest of the month. So if you're about to import a lot of people, do it close to your renewal date.
 
-### Which MailerLite alternative is best for a team of five or more?
+### Can I send text messages from a MailerLite alternative?
 
-Claritia and EmailOctopus Pro have no limit on users, and Zoho Campaigns Standard has ten. MailerLite Power is also unlimited, so include it in your comparison.
-
-### Can I send texts with a MailerLite alternative?
-
-Yes. ActiveCampaign, Klaviyo and Zoho Campaigns all offer texts, and the messages cost extra. Claritia can send them on a paid plan through your own Twilio account.
-
-## Get started with Claritia
-
-Estimate how many subscribers you'll have a year from now, and look up that number in the price tables above. It's a better guide than your current bill, because a tool that is cheap today can be the expensive one by next summer, and you'd have to move a second time.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, and run a single launch through it while MailerLite keeps sending your newsletter.
+From Zoho Campaigns, ActiveCampaign and Klaviyo, and you pay for the messages on top. With Claritia it works through your own Twilio account.
