@@ -1,7 +1,8 @@
 /* The home page: Claritia's tokens and type, with people, moving drawings and more green.
    Loaded after shared.css, sample.css and sample-demo.css; every new class starts with rc-. */
-/* The demo: one white panel. With room for it, the tabs stay on the left while the five scenes scroll past, and each
-   scene plays as it arrives. On smaller screens the tabs sit on the panel's edge and one scene shows at a time. */
+/* The demo: one white panel, one scene at a time. With room for it, the panel stays pinned under the menu while the page
+   scrolls through .sp-dtrack, and each fifth of the way shows the next scene (assets/sample.js). On smaller screens the
+   tabs sit on the panel's edge and the scenes take turns by themselves. */
 .sp-demo { --sp-demo-w: min(1400px, calc(100vw - 48px)); --sp-pad: 24px; position: relative; margin-top: 96px; padding: var(--sp-pad); border-radius: 40px; background: #fff; box-shadow: 0 0 0 1px rgba(8, 100, 68, .1), 0 50px 90px -50px rgba(8, 100, 68, .4); }
 .sp-dstages { container-type: inline-size; }
 .sp-dsay { text-wrap: balance; }
@@ -23,14 +24,33 @@
   .sp-dtab__go span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   .sp-dtab__go .i { width: 16px; height: 16px; }
   .sp-dtabw:has(.sp-dtab.is-on) .sp-dtab__go, .sp-dtabw:hover .sp-dtab__go, .sp-dtab__go:focus-visible { opacity: 1; }
-  .sp-dstages { display: grid; gap: 56px; }
-  .sp-dstage { grid-area: auto; visibility: visible; opacity: 1; scroll-margin-top: 18px; /* on top of the page's own scroll-padding */ }
+  html:not(.js) .sp-dstages { gap: 56px; }
+  html:not(.js) .sp-dstage { grid-area: auto; visibility: visible; opacity: 1; }
   .sp-dsay { min-height: 52px; padding: 12px 0; font-size: 20px; line-height: 28px; }
   .sp-dstage .k { margin-top: 12px; }
 }
+/* Pinned. The panel is the scene plus 112px; a shorter screen gets a smaller window, so all of it stays in view. The same
+   sizes are in assets/sample.js (PIN). */
+@media (min-width: 1101px) and (min-height: 700px) {
+  .js .sp-dtrack { --sp-dh: 712px; height: calc(var(--sp-dh) + 280vh); margin-top: 96px; scroll-margin-top: 0; }
+  .js .sp-dtrack > .sp-demo { position: sticky; top: max(var(--sp-head) + 8px, (100vh + var(--sp-head) - var(--sp-dh)) / 2); margin-top: 0; }
+  .js .sp-dtabs { position: static; }
+  .js .sp-dstage { transition: none; } /* the app around the page is the same in every scene, so it must not blink */
+}
+@media (min-width: 1101px) and (min-height: 700px) and (max-height: 819px) {
+  .js .sp-dtrack { --sp-dh: 652px; }
+  .js .sp-dstage .k { zoom: .9; }
+  .js .sp-dsay { font-size: clamp(15px, 1.33vw, 20px); } /* on one line, so the panel keeps its height */
+}
+@media (min-width: 1101px) and (min-height: 700px) and (max-height: 759px) {
+  .js .sp-dtrack { --sp-dh: 592px; }
+  .js .sp-dstage .k { zoom: .8; }
+}
 @media (min-width: 1101px) and (prefers-reduced-motion: no-preference) {
+  .js .sp-dstage.is-on .sp-dsay { animation: sp-say .35s var(--ease) both; }
   .sp-dtab__go { transition: opacity .25s ease, color var(--fast) var(--ease); }
 }
+@keyframes sp-say { from { opacity: 0; transform: translateY(6px); } }
 @media (max-width: 1100px) {
   .sp-dtabs { position: absolute; left: 50%; top: 0; z-index: 3; display: flex; flex-direction: row; align-items: center; gap: 2px; max-width: calc(100% - 24px); margin: 0; padding: 6px; border-radius: 40px; transform: translate(-50%, -50%); overflow-x: auto; scrollbar-width: none; box-shadow: var(--sh-hover); }
   .sp-dtabw { flex: none; border-radius: 30px; }

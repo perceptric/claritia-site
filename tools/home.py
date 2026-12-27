@@ -6,6 +6,8 @@ import re
 from home_modules import SECTION as WORKSPACE
 from shell import RC_V as V
 
+HOME_V = 16  # assets/recook/recook.css, which only the home page loads: raise it when that file changes
+
 h = ""
 icon = lambda n: f'<svg class="i" aria-hidden="true"><use href="#{n}"/></svg>'
 photo = lambda n, alt, eager=False: f'<img src="/assets/recook/photos/{n}.webp" alt="{alt}" loading="{"eager" if eager else "lazy"}">'
@@ -37,7 +39,7 @@ def build(page: str) -> str:
 def steps() -> None:
     global h
     # ---------- Head ----------
-    swap("</head>", f'<link rel="stylesheet" href="/assets/recook/recook.css?v={V}">\n<link rel="stylesheet" href="/assets/recook/modules.css?v={V}">\n</head>')
+    swap("</head>", f'<link rel="stylesheet" href="/assets/recook/recook.css?v={HOME_V}">\n<link rel="stylesheet" href="/assets/recook/modules.css?v={V}">\n</head>')
     swap("</body>", f'<script src="/assets/recook/recook.js?v={V}" defer></script>\n</body>')
 
     # ---------- Hero ----------

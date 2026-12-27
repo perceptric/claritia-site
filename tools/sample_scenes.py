@@ -230,8 +230,9 @@ TAB_PAGE = {
 
 
 def hero() -> str:
-    """The demo under the hero: the five tabs in a column that stays put while the five stages scroll past it. On small
-    screens the tabs sit on top and show one stage at a time (assets/sample.js). Each tab also links to its page."""
+    """The demo under the hero: five tabs beside one window. It stays pinned under the menu while the page scrolls, and
+    scrolling moves it from tab to tab (assets/sample.js). On small screens the tabs sit on top and hand over by
+    themselves. Each tab also links to its page."""
     tabs = "".join(
         f'<div class="sp-dtabw{" is-on" if n == 0 else ""}"><button type="button" class="sp-dtab{" is-on" if n == 0 else ""}" data-tab="{n}" aria-pressed="{"true" if n == 0 else "false"}">'
         f'<span class="sp-dtab__ic">{i(TAB_ICON[name])}</span><span class="sp-dtab__t"><b>{name}</b><small>{TAB_PAGE[name][0]}</small></span>'
@@ -241,7 +242,7 @@ def hero() -> str:
     stages = "".join(
         f'<div class="sp-dstage{" is-on" if n == 0 else ""}"><p class="sp-dsay">{say}</p>{fn()}</div>'
         for n, (name, say, fn) in enumerate(TABS))
-    return f"""<div class="sp-demo" id="demo">
+    return f"""<div class="sp-dtrack" id="demo"><div class="sp-demo">
 <div class="sp-dtabs" role="group" aria-label="What Claritia does">{tabs}</div>
 <div class="sp-dstages">{stages}</div>
-</div>"""
+</div></div>"""

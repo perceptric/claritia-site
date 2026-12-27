@@ -1,25 +1,34 @@
-// Sample landing page (/sample): the demo under the hero (five scenes: stacked beside pinned tabs, or one at a
-// time on small screens), the monthly or yearly prices, and the questions that open one at a time. The page reads without this file.
+// Sample landing page (/sample): the demo under the hero (five scenes in one pinned window that the scroll moves
+// through, or taking turns on small screens), the monthly or yearly prices, and the questions that open one at a time. The page reads without this file.
 (function () {
   "use strict";
   var COUNT_MS = 1200;
   var TYPE_MS = 1000;
+  // While the scroll picks the scenes, each opens with the message to Tia already sent and runs a little faster, so the
+  // work shows right away
+  var LEAD = 1700;
+  var PACE = .7;
   var HOLD_MS = 2600; // how long a finished scene stays before the next tab starts
   var SEEN = 0.35; // the demo plays while at least this much of it is on screen
   var CALM = window.matchMedia("(prefers-reduced-motion: reduce)");
   var all = function (root, sel) { return Array.prototype.slice.call(root.querySelectorAll(sel)); };
 
+  // With room for it, the demo is pinned (the same sizes are in assets/recook/recook.css)
+  var PIN = window.matchMedia("(min-width: 1101px) and (min-height: 700px)");
+  var pace = function () { return PIN.matches ? PACE : 1; };
+  var moment = function (ms) { return PIN.matches ? Math.max(0, ms - LEAD) * PACE : ms; }; // a scene's own time, as it plays
+
   // ---------- A stage plays its timeline ----------
   var fmt = function (el, n) { return (el.dataset.pre || "") + Math.round(n).toLocaleString("en-US") + (el.dataset.suf || ""); };
   var timersOf = new WeakMap();
-  var later = function (stage, fn, ms) { timersOf.get(stage).push(window.setTimeout(fn, ms)); };
+  var later = function (stage, fn, ms) { timersOf.get(stage).push(window.setTimeout(fn, moment(ms))); };
   var stopStage = function (stage) {
     (timersOf.get(stage) || []).forEach(function (t) { window.clearTimeout(t); window.clearInterval(t); });
     timersOf.set(stage, []);
   };
   var typeOut = function (stage, el) {
     var chars = Array.from(el.dataset.type);
-    var dur = Number(el.dataset.dur) || TYPE_MS;
+    var dur = (Number(el.dataset.dur) || TYPE_MS) * pace();
     var start = performance.now();
     // By the clock, not by counting ticks: on a slow computer the ticks come late, and the scene has to stay in step
     var id = window.setInterval(function () {
@@ -53,7 +62,8 @@
   };
   var lengthOf = function (stage) {
     // The last thing to start, plus the time it takes to type out
-    return parts(stage).reduce(function (most, el) { return Math.max(most, (Number(el.dataset.at) || 0) + (Number(el.dataset.dur) || 0)); }, 0) + HOLD_MS;
+    var ms = moment(parts(stage).reduce(function (most, el) { return Math.max(most, (Number(el.dataset.at) || 0) + (Number(el.dataset.dur) || 0)); }, 0));
+    return PIN.matches ? ms : ms + HOLD_MS; // pinned, nothing comes after it by itself
   };
   // Back to the first moment, at once: without k-still the finished scene would fade out behind Tia.
   var reset = function (stage) {
@@ -83,9 +93,9 @@
   };
 
   // ---------- The demo ----------
-  // With room (WIDE) the five scenes stand one under the other: each plays when it reaches the middle of the screen and
-  // the pinned tabs follow. On smaller screens the tabs show one scene at a time and hand over to the next.
-  var WIDE = window.matchMedia("(min-width: 1101px)");
+  // With room (PIN, above) the panel stays pinned while the page scrolls through its track, and each fifth of the way shows the
+  // next scene, which plays once. On smaller screens the scenes take turns by themselves.
+  var track = document.querySelector(".sp-dtrack");
   var demo = document.querySelector(".sp-demo");
   var tabs = all(document, ".sp-dtab");
   var panes = all(document, ".sp-dstage");
@@ -121,54 +131,69 @@
     next = window.setTimeout(function () { show((n + 1) % tabs.length); }, run(n));
   };
 
-  var ready = []; // back at its start and waiting: plays when it arrives
-  // Every scene waits at its start; finished ones (motion off, or small screens) show how they end
-  var prime = function () {
-    var wait = WIDE.matches && !still();
-    ready = panes.map(function () { return wait; });
-    stages.forEach(wait ? reset : finish);
+  // ---------- Pinned: the scroll picks the scene ----------
+  var played = []; // scenes already shown on this visit: they stay finished when you scroll back
+  var goal = -1; // the tab that was clicked, while the page is on its way there
+  var bounds = function () {
+    var top = track.getBoundingClientRect().top;
+    return { gone: (parseFloat(window.getComputedStyle(demo).top) || 0) - top, room: track.offsetHeight - demo.offsetHeight };
   };
-  var arrive = function (n) {
-    if (n !== current) mark(n);
-    if (still()) { finish(stages[n]); return; }
-    if (ready[n]) { ready[n] = false; run(n); }
+  var turnTo = function (n) {
+    if (n !== current) finish(stages[current]);
+    mark(n);
+    if (still() || played[n]) { finish(stages[n]); return; }
+    played[n] = true;
+    run(n);
   };
-  if (demo && tabs.length) {
-    prime();
-    var onScreen = new IntersectionObserver(function (list) {
-      if (!WIDE.matches) return;
-      list.forEach(function (e) {
-        var n = panes.indexOf(e.target);
-        if (e.isIntersecting) return;
-        tabs[n].classList.remove("is-run");
-        ready[n] = !still();
-        if (still()) finish(stages[n]); else reset(stages[n]);
-      });
-    });
-    var middle = new IntersectionObserver(function (list) {
-      if (!WIDE.matches) return;
-      list.forEach(function (e) { if (e.isIntersecting) arrive(panes.indexOf(e.target)); });
-    }, { rootMargin: "-55% 0px -44% 0px" });
-    panes.forEach(function (p) { onScreen.observe(p); middle.observe(p); });
+  var follow = function () {
+    if (!PIN.matches || !inView) return;
+    var b = bounds();
+    var n = Math.max(0, Math.min(panes.length - 1, Math.floor(b.gone / b.room * panes.length)));
+    if (goal >= 0) {
+      if (n !== goal) return;
+      goal = -1;
+    }
+    if (n !== current || !played[n]) turnTo(n);
+  };
+  var goTo = function (n) {
+    var b = bounds();
+    // A little way into the scene's stretch, so a small scroll back does not leave it
+    var to = window.scrollY - b.gone + b.room * (n + (n ? .25 : 0)) / panes.length;
+    goal = n;
+    turnTo(n);
+    window.scrollTo({ top: to, behavior: still() ? "auto" : "smooth" });
+  };
+  // Out of sight, or changing layout: the pinned scene waits at its start, the others show how they end
+  var rest = function () {
+    window.clearTimeout(next);
+    played = [];
+    goal = -1;
+    tabs.forEach(function (t) { t.classList.remove("is-run"); });
+    stages.forEach(function (s, n) { if (PIN.matches && !still() && n === current) reset(s); else finish(s); });
+  };
+  if (demo && track && tabs.length) {
+    rest();
     new IntersectionObserver(function (list) {
-      list.forEach(function (e) {
-        var was = inView;
-        inView = e.isIntersecting;
-        if (WIDE.matches) return;
-        if (inView && !was) show(current);
-        if (!inView && was) { window.clearTimeout(next); tabs[current].classList.remove("is-run"); finish(stages[current]); }
-      });
+      var was = inView;
+      inView = list[list.length - 1].isIntersecting;
+      if (inView === was) return;
+      if (!inView) rest(); else if (PIN.matches) follow(); else show(current);
     }, { threshold: SEEN }).observe(demo);
-    tabs.forEach(function (t, i) {
-      t.addEventListener("click", function () {
-        if (WIDE.matches) panes[i].scrollIntoView({ behavior: CALM.matches ? "auto" : "smooth", block: "start" });
-        else show(i);
-      });
+    var due = 0;
+    window.addEventListener("scroll", function () {
+      if (due) return;
+      due = window.requestAnimationFrame(function () { due = 0; follow(); });
+    }, { passive: true });
+    // Scrolling by hand takes over from a clicked tab
+    ["wheel", "touchmove", "keydown"].forEach(function (name) {
+      window.addEventListener(name, function () { goal = -1; }, { passive: true });
     });
-    WIDE.addEventListener("change", function () {
-      window.clearTimeout(next);
-      prime();
-      if (!WIDE.matches && inView) show(current);
+    tabs.forEach(function (t, i) {
+      t.addEventListener("click", function () { if (PIN.matches) goTo(i); else show(i); });
+    });
+    PIN.addEventListener("change", function () {
+      rest();
+      if (inView) { if (PIN.matches) follow(); else show(current); }
     });
   }
 
