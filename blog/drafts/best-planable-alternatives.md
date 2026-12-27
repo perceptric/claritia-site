@@ -1,239 +1,319 @@
 ---
 title: 7 Best Planable Alternatives for Content Approval (2027)
-description: Planable charges per client, with the inbox and reports on top. Compare 7 alternatives with approvals built in, priced for one, three and five clients.
+description: Planable charges for every client, plus extra for reports and the inbox. Here are 7 alternatives, with what an agency pays for one, three and five clients.
 category: Social
 kind: social
 date: 2027-04-23
 ---
 
-Planable is a tool where a team and its clients review social media posts together, comment on them and approve them before they're published. It does that very well. The reason people look for an alternative is usually the way it charges, which works for one brand and becomes expensive for several.
+The hardest part of running a client's social media is getting the client to look at it. The posts are done on Monday. On Thursday you're writing "Hi! Just checking if you had a chance to…" for the second time.
 
-Planable sells workspaces, and each workspace holds one brand or client. Its Basic plan costs $39 a month, but reports and the inbox are extra, and with both switched on the price is $62 for each client. Every new client adds the same amount again. An agency with three clients pays $186 a month, while SocialPilot would cover all three for $80, with both of those included.
+Planable makes that part easier, and it's very good at it. Then you sign a new client, and Planable charges you for them as well. It charges for reports. It charges for the inbox. At three clients it's $186 a month, and you're wondering if there's something with a calmer price.
 
-If you only have one client or brand, Planable is still hard to fault, and you may not need this guide. It's mostly for small agencies, and for teams whose list of brands is growing. We compare seven alternatives at one, three and five clients, explain which kind of approval each one offers, and end with an email that prepares your clients for the change.
+There is, though you may give something up for it. We took a small agency, three people with a vet, a wedding venue and a bike shop as clients, and gave each client four social accounts. Then we worked out the bill for all 7 tools below with one client, three clients and five. We used the prices on each company's site on December 22, 2026.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to plan a client's posts and emails side by side, with your yes needed on each one.
+One of the seven, Claritia, is our own. We've put it first for agencies whose clients want a newsletter too. For posts and nothing else, SocialPilot is the better deal, and we'd rather tell you now than have you find out in May.
 
-## Key takeaways
+## What Is a Planable Alternative?
 
-- Planable charges for each workspace, which holds one brand or client. Basic is $39 a month and Pro is $59.
-- Reports add $14 a month and the inbox adds $9, for every workspace.
-- For several clients on one flat bill, look at SocialPilot, Pallyy or ContentStudio.
-- For reviewers who don't want a login, look at Later or Social Champ.
-- [Claritia](/solutions/agencies), our own product, fits when clients want email as well as posts. It only publishes to LinkedIn, Instagram, X and Facebook, so it's the wrong choice for clients on TikTok or Pinterest.
+A Planable alternative is a tool where you plan social media posts and someone else approves them before they're published. For an agency, that someone is usually a client, and that changes what you need. A colleague will learn a new tool because it's their job. A client has a vet practice to run.
 
-We checked everything here on the tools' websites on December 22, 2026. Prices are for monthly billing unless we say otherwise.
+So most agencies look for:
 
-## Cost of Planable alternatives for an agency
+- An approval the client can give without calling you
+- Separate calendars, so the vet never sees the wedding venue's posts
+- Replies to comments and messages
+- A report at the end of the month
 
-A tool's price page rarely shows what an agency will pay, because the number that matters is how many clients you have, and every tool counts them differently. So we took one example and priced it everywhere.
+## What Does Planable Really Cost?
 
-Suppose three of you run a small agency. You look after a dental practice, a kitchen showroom and a climbing gym, with four social accounts each. Every client wants to approve posts and see a report, and you answer comments for all of them. The table shows the monthly bill with one, three and five clients of that size. Each price includes approvals, an inbox and some reports, except where the last column says otherwise:
+[Planable](https://planable.io/pricing/) sells workspaces. One workspace is one client. Basic is $39 a month and Pro is $59, and as many people as you want can join.
 
-| Tool | 1 client | 3 clients | 5 clients | Note |
-|---|---|---|---|---|
-| [Planable](https://planable.io/pricing/) Basic, with both add-ons | $62 | $186 | $310 | Unlimited people |
-| [SocialPilot](https://www.socialpilot.co/pricing) Agency | $80 | $80 | $80 | 5 people, 20 accounts |
-| [Pallyy](https://pallyy.com/pricing) Agency | $99 | $99 | $99 | 3 people, 10 clients |
-| [ContentStudio](https://contentstudio.io/pricing) Agency Unlimited | $139 | $139 | $139 | Unlimited people, 25 accounts |
-| [Social Champ](https://www.socialchamp.com/pricing/) Growth | $36 | $108 | $180 | $9 an account |
-| [Loomly](https://www.loomly.com/pricing) | $65 | $65 | $332 | Starter up to 12 accounts, then Beyond |
-| [Later](https://later.com/pricing/) Growth | $41.25 | $52.50 | $75 | Billed yearly, no X |
-| [Claritia](/pricing) | $49 | $147 | $245 | Inbox for comments, email included |
+Then come the extras. Analytics is $14 and the inbox is $9, for each workspace. So Basic with both is $62 for each client.
 
-Two patterns explain most of the table. Some tools charge for each client or account, so their price climbs with every new one. Planable, Social Champ and Claritia work like this. Other tools sell one large plan, and its price stays flat until you've filled it. SocialPilot, Pallyy and ContentStudio belong to this group.
+Watch the post limit too. Basic has 60 posts a month. Four accounts and 60 posts makes 15 for each account, and on X it can only publish one post a day.
 
-With one client, the first group has the advantage, because you don't pay for empty space. With three, the flat plans are already ahead of Planable, and with five the difference is large. An agency that expects to grow should therefore look at the last column, even if it only has two clients today.
+Here's the same agency on everything in this list, with approvals, an inbox and some kind of report each time:
 
-Claritia needs an explanation here, since it's ours and isn't cheap for five clients. Each client needs its own plan at $49. That only makes sense if you send those clients' emails from it as well, because then it replaces two tools and not one.
+| Tool | 1 client | 3 clients | 5 clients |
+|---|---|---|---|
+| Planable Basic, with both extras | $62 | $186 | $310 |
+| [Claritia](#1-claritia) | $49 | $147 | $245 |
+| [SocialPilot](#2-socialpilot) | $80 | $80 | $80 |
+| [Pallyy](#3-pallyy) | $99 | $99 | $99 |
+| [Later](#4-later), billed yearly | $41.25 | $52.50 | $75 |
+| [Loomly](#5-loomly) | $65 | $65 | $332 |
+| [Social Champ](#6-social-champ) | $36 | $59 | $149 |
+| [ContentStudio](#7-contentstudio) | $139 | $139 | $139 |
 
-There is also a limit on Planable that the prices don't show. Basic allows 60 posts a month for each workspace, and it can publish one post on X every 24 hours. For a client with four accounts, 60 posts is 15 for each account. Pro raises the limit to 150 posts and removes the restriction on X, and it costs $20 more for each client.
+Read it from left to right. Some prices climb with every client and some just sit there. If you plan to grow, the ones that sit there are your friends.
 
-## How to match a Planable alternative to your approval workflow
+## The 7 Best Planable Alternatives in 2027
 
-Every tool in this guide says that it has approvals, but the word covers several different things. One agency only needs a colleague to look at a post before it goes out. Another has a client with a manager, a lawyer and an owner who each want a turn. A tool that suits the first will frustrate the second.
-
-Work out which kind you need before you look at any more prices:
-
-| What you need | Where to look |
-|---|---|
-| One person says yes, and that's enough | Claritia, Buffer, Loomly |
-| A manager checks, then the client | SocialPilot, ContentStudio |
-| A client approves without making an account | Later, Social Champ |
-| Comments on the exact words, with suggested edits | Planable |
-| Several levels in a set order | Planable Enterprise, Social Champ Professional, ContentStudio |
-
-The second row is the most common for agencies, and there's a good reason for it. When a colleague checks a post first, the client only sees finished work. The third row matters when clients are slow to respond. Many of them approve posts between other tasks, and a forgotten password is enough to delay a post until the next day.
-
-If you're in the fourth row, you may be happiest where you are. Few tools make the feedback itself as easy as Planable does, and a lower price won't make up for it if your clients care about every word.
-
-## What to look for in a Planable alternative
-
-We only included tools with a real approval step, and we left out the ones that sell reports as a separate add-on, since that is the cost most people want to escape. From those, we favored the tools that stay affordable with three or more brands.
-
-We read their plan pages for this and haven't used them with live clients. Test the approval step yourself, with a client you know well, before you move everyone. We build Claritia, which is why it's at the front.
-
-## 1. Claritia
-
-Plenty of clients ask for "a bit of social" and then need a newsletter too. For an agency, that second request usually means another tool, another login and another place where the client has to approve things.
-
-[Claritia](/solutions/agencies) keeps them together. Each client has its own brand voice and colors. You type one line, such as "fill the climbing gym's beginner course," and it drafts posts, emails and a sign-up form for you to review. At the end of the month, you can show the gym how many people signed up and whether they came from the emails or the posts:
+### 1. Claritia
 
 ![A spring menu campaign in Claritia, with 214 sign-ups split by email and post](/assets/blog/ui/ui-campaigns-results.webp)
 
-This kind of report is easier for a client to understand than a page of likes, because it answers the question they actually have, which is whether the campaign worked.
+**Best for:** agencies whose clients keep asking "could you do our newsletter as well?"
 
-The approval is simpler than Planable's. An owner says yes once, so it won't suit a client who wants three rounds. Clients you invite sign in with their email. Posts go to four networks, and private messages aren't part of the inbox, so a client whose customers write by private message needs another tool for that.
+[Claritia](/solutions/agencies) is an AI marketing platform for social posts, emails and forms, and we make it. Each client gets a workspace with its own colors and its own voice. You type something like "fill the bike shop's repair class", and it drafts the posts, two emails and a sign-up form. You and your client look at them, and nothing goes out until an owner approves it.
 
-**Cost:** $49 a month for each client with up to five accounts, with unlimited people and 10,000 emails. A client with more accounts needs Pro, at $149 for 15.
+It's not the cheap one in the table. At $49 a client, it makes sense when it replaces Planable and the email tool. For posts alone, it doesn't.
 
-## 2. SocialPilot
+Where it does help is the end of the month. You can show the bike shop that 18 people signed up for the class and which ones came from the email. Clients have a lot of patience for a number like that, and very little for "reach".
 
-SocialPilot is the best choice for most growing agencies, because its price hardly moves. The Agency plan holds 20 accounts and costs $80. The example agency uses 12 of those with three clients, and with five clients it uses all 20. Clients four and five cost nothing extra.
+The approval is a single yes. A client who wants three rounds with comments on every comma should stay on Planable.
+
+**Pros:**
+- Posts, emails, forms and landing pages for each client
+- Unlimited people in every workspace
+- Results in sign-ups
+
+**Cons:**
+- Every client needs a plan
+- LinkedIn, Instagram, X and Facebook only
+- Private messages aren't in the inbox
+
+**[Pricing](/pricing) (per client):**
+- Growth: $49/month, 5 accounts, 10,000 emails
+- Pro: $149/month, 15 accounts, 50,000 emails
+
+**How the client approves:** they sign in with their email, and an owner says yes
+
+### 2. SocialPilot
 
 [![SocialPilot's website](/assets/blog/tools/socialpilot.webp)](https://www.socialpilot.co/)
 
-The plan also contains what Planable sells separately. An inbox is included, and so are reports with your own logo. It covers both approvals that an agency needs, first by a manager and then by the client, and client seats are unlimited. You could give a login to the dentist, her receptionist and her business partner without paying for any of them.
+**Best for:** agencies that mean to grow
 
-What you'd give up is the close, line-by-line feedback. The page lists comments on posts, though it doesn't mention suggested edits. If a client wants to change a sentence, they'd describe the change in a comment and you'd make it.
+[SocialPilot](https://www.socialpilot.co/) is a social media scheduler with an inbox, reports and client approvals. The Agency plan is $80 with 20 accounts and five people. Your three clients use 12 of those. Clients four and five cost you nothing at all.
 
-**Cost:** $80 a month, then $4 for each account past 20 and $5 for each person past five.
+The things Planable sells as extras are in there: the inbox, and reports with your own logo on them. Posts go past your manager first and then to the client, which cuts down on the "you've spelled our name wrong" emails. Client logins are free and unlimited, so the vet, her partner and the receptionist can all have one. Whether you want all three of them to have an opinion is up to you.
 
-## 3. Pallyy
+You'd miss Planable's way of giving feedback. SocialPilot has comments, but its page doesn't mention suggested edits on the text.
 
-Pallyy counts clients, as Planable does, but it gives you many more of them for the price. Agency costs $99 and starts with ten clients. Each one after that is $10, whichever networks it uses.
+**Pros:**
+- Same bill from one client to five
+- Inbox and branded reports included
+- Unlimited client logins
+
+**Cons:**
+- No suggested edits that we could find
+- 12 months of data
+- A lot of plan for a single client
+
+**[Pricing](https://www.socialpilot.co/pricing) (billed monthly):**
+- Agency: $80/month, 20 accounts, 5 people
+- Extra account: $4/month. Extra person: $5/month
+- Agency Plus: $200/month, 50 accounts, unlimited people
+
+**How the client approves:** with a free client login, after your manager has checked it
+
+### 3. Pallyy
 
 [![Pallyy's website](/assets/blog/tools/pallyy.webp)](https://pallyy.com/)
 
-Clients can approve posts from a shared link, and a client's calendar can sit on your own web address, so what they see looks like part of your agency. For the example agency, the plan also fits exactly in people, with three included. A fourth colleague would be $10 more.
+**Best for:** freelancers now, and agencies with a lot of small clients later
 
-If you work alone, look at the Pro plan first. It costs $25 with one client, and three clients would be $45 a month with the inbox and approvals included, which is less than Planable charges for one client with its add-ons. The limit is that you can't add a colleague to Pro, so the day you hire someone you move to Agency.
+[Pallyy](https://pallyy.com/) is a scheduler, inbox and analytics tool that counts clients the way Planable does. It's just much more relaxed about it. Agency is $99 with ten clients in it, and number eleven is $10.
 
-Check the reports before you decide. They cover Instagram, Facebook and LinkedIn, so a client who is mostly on TikTok wouldn't get a useful one.
+If you work alone, skip the table and look at Pro. It's $25 with one client, and each extra one is $10. Three clients come to $45, with approvals and the inbox, and that's less than Planable charges for one with its extras. You can't add a colleague to Pro, though. The day you hire somebody, you're on Agency.
 
-**Cost:** Pro is $25 a month with one client, and Agency is $99 with ten clients and three people.
+Its reports cover Instagram, Facebook and LinkedIn. For a client who lives on TikTok, you'd be making the report by hand.
 
-## 4. Later
+**Pros:**
+- Ten clients for $99
+- Clients approve from a shared link
+- Very good value for one person
 
-Later suits clients whose business is visual. The kitchen showroom is a good example, since most of its posts are photos of finished kitchens, and what the client wants to judge is the picture.
+**Cons:**
+- No teammates on Pro
+- Reports for three networks
+- Three people on Agency, then $10 each
+
+**[Pricing](https://pallyy.com/pricing):**
+- Pro: $25/month, 1 client, 1 person
+- Agency: $99/month, 10 clients, 3 people
+- Scale: $199/month, 30 clients, 10 people
+
+**How the client approves:** from a shared link to their calendar
+
+### 4. Later
 
 [![Later's website](/assets/blog/tools/later.webp)](https://later.com/)
 
-Its Growth plan has approvals for people inside and outside your team, and reviewers can leave feedback without a login. An inbox and a year of analytics are included. Later sells social sets, and one set holds a profile on each of its networks, usually for one client. You add sets and people one at a time, which is why the price in our table rises so slowly.
+**Best for:** clients who sell with pictures
 
-Three limits decide whether it works for you. X isn't supported, so a client who posts there rules it out. Growth allows 180 posts for each profile a month, which is about six a day and enough for almost everyone. Custom reports are only on Scale, at $82.50 a month with six clients and four people.
+[Later](https://later.com/) is a social media scheduler with analytics and a link-in-bio page. A wedding venue is the perfect client for it. Nobody at the venue wants to talk about captions. They want to see if the photo of the barn is the nice one.
 
-**Cost:** $37.50 a month on Growth, paid yearly, for two clients and two people. An extra client is $11.25 and an extra person is $3.75.
+Clients can look and leave feedback without a login. You buy clients and colleagues one at a time, at $11.25 and $3.75 a month, so the bill creeps up instead of jumping. That's why it looks so good in the table.
 
-## 5. Loomly
+It doesn't support X. If any of your clients posts there, that settles it. And the price is for yearly billing, so you're deciding for twelve months.
 
-Loomly is one of the best deals in the table for an agency of exactly this size. Starter costs $65 for three people and up to 12 accounts, and the example agency has three people and 12 accounts. It includes roles, approvals and detailed analytics, and you can create as many client calendars as you like.
+**Pros:**
+- Clients don't need a login
+- Small steps in price
+- A year of analytics on Growth
+
+**Cons:**
+- No X, Bluesky or Google Business
+- Custom reports only on Scale
+- 180 posts a month per profile on Growth
+
+**[Pricing](https://later.com/pricing/) (billed yearly):**
+- Growth: $37.50/month, 2 clients, 2 people
+- Extra client: $11.25/month. Extra person: $3.75/month
+- Scale: $82.50/month, 6 clients, 4 people
+
+**How the client approves:** without a login
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** with one client who wants posts and a newsletter, and approve both in one place.
+
+### 5. Loomly
 
 [![Loomly's website](/assets/blog/tools/loomly.webp)](https://www.loomly.com/)
 
-The trouble comes with the next step. A fourth colleague or a 13th account moves you to a plan at $332, with nothing in between. One new client would therefore add $267 a month to your costs, which may be more than that client brings you at first. Loomly suits an agency that has decided to stay small, and it's a risk for one that hopes to grow.
+**Best for:** an agency of three that has decided to stay an agency of three
 
-X isn't on its integrations page. Replies to comments are listed, but the page didn't make clear to us whether they're part of Starter, so confirm that with their team.
+[Loomly](https://www.loomly.com/) is a social media calendar with approvals. Starter is $65 for three people and 12 accounts, and our agency has precisely three people and 12 accounts. You couldn't draw it better.
 
-**Cost:** $65 a month, or $49 billed yearly.
+Then the phone rings and somebody wants to be client number four. That's a 13th account, and the next plan is $332. So the new client costs you $267 a month before you've written a single post for them. You could make a business out of saying no. Most people don't.
 
-## 6. Social Champ
+**Pros:**
+- Good value if you fit inside it
+- Calendars, approvals and analytics on the first plan
+- Unlimited calendars, so one per client
 
-Social Champ makes approval as easy as it can be for the client. It sends them an email with a link, and they can approve a post for all its channels at once. The dentist could do it between two patients, without looking for a password.
+**Cons:**
+- Nothing between $65 and $332
+- X isn't on the integrations page
+- We couldn't tell if replies are part of Starter
+
+**[Pricing](https://www.loomly.com/pricing):**
+- Starter: $65/month, or $49 billed yearly
+- Beyond: $332/month, or $249 billed yearly
+
+**How the client approves:** the page doesn't mention a way without a login, so assume the client takes one of your three. If this sounds like you, we have a whole list of [Loomly alternatives](/blog/best-loomly-alternatives) as well.
+
+### 6. Social Champ
 
 [![Social Champ's website](/assets/blog/tools/social-champ.webp)](https://www.socialchamp.com/)
 
-It also works for an agency at both ends of its growth. While you're small, you pay $9 a month for each account, and people, clients and approvals are unlimited. One client with four accounts costs $36, the lowest price for one client in our table. As you grow, that way of paying gets expensive, and you'd move to one of its bundles.
+**Best for:** clients who can't remember a password
 
-If your clients expect reports with your agency's branding, include that in the sum from the start. Those are only on the Agency bundle, which is $119.20 a month billed yearly and covers 30 accounts.
+[Social Champ](https://www.socialchamp.com/) is a scheduler that sends the client an email with a link. They click, they look, they say yes, and that covers the post on every network. The vet can do it between a cat and a rabbit.
 
-**Cost:** $9 an account each month on Growth.
+You can start small. By the account it's $9, so one client with four accounts is $36, the lowest price in our table. With three clients, take the Professional package at $59. It has room for exactly 12 accounts, five people and three workspaces. After that it's the Agency package at $149, and that's also where you get reports with your own logo.
 
-## 7. ContentStudio
+**Pros:**
+- Approval straight from an email
+- Lowest price for one client
+- An inbox on every plan
 
-ContentStudio is the one to consider if your agency also makes the content. It writes posts, designs images and cuts short videos, then sends the result through your team's approval and the client's. That saves a step for a client who has no photos or videos of their own to send you.
+**Cons:**
+- You'll change plans as you grow
+- White-label reports only on Agency
+- Listening costs extra on Professional
+
+**[Pricing](https://www.socialchamp.com/pricing/):**
+- Growth: $9/month per account, unlimited people
+- Professional: $59/month, or $47.20 billed yearly, 12 accounts, 5 people
+- Agency: $149/month, or $119.20 billed yearly, 30 accounts, unlimited people
+
+**How the client approves:** from a link in an email
+
+### 7. ContentStudio
 
 [![ContentStudio's website](/assets/blog/tools/contentstudio.webp)](https://contentstudio.io/)
 
-Its reports cover ads and competitors too. For the climbing gym, that means the monthly report could show how the gym's posts did next to those of the other gym in town.
+**Best for:** agencies that also have to make the pictures
 
-Client approval is only on the top plan, so the cheaper plans don't help an agency that needs it. With one client, $139 is a lot to pay. By the fifth client it comes to less than $28 each, and there is no limit on people or workspaces, only on accounts.
+[ContentStudio](https://contentstudio.io/) is a planning and publishing tool with AI writing, images and video. Some clients send you a folder of lovely photos every week. The others send you nothing, and then ask why there wasn't a post on Tuesday. This is for the others.
 
-**Cost:** $139 a month at the regular rate for 25 accounts, with unlimited people and workspaces.
+The reports can include competitors, too, so the bike shop can see how it's doing against the other bike shop. They'll say they don't care about that. They will read that page first.
 
-## How to tell clients you are switching from Planable
+Client approval is only on the top plan. With one client, $139 is far too much. With five it's under $28 each, and there's no limit on people.
 
-Choosing the tool is the easier half of the change. Your clients have learned where to click, and when an unfamiliar email asks them to approve something, some will ignore it because they don't recognize the sender. The posts then wait, and it looks as if the new tool doesn't work.
+**Pros:**
+- Makes images and short videos
+- Unlimited people and workspaces on Agency Unlimited
+- Competitor and ad reports
 
-A short email a week ahead usually prevents this. It tells the client what will change, confirms that nothing is lost, and gives them one small task to try:
+**Cons:**
+- Client approval only at $139
+- Expensive until you have a few clients
+- 7-day trial, which is short for testing with a client
+
+**[Pricing](https://contentstudio.io/pricing) (regular rates):**
+- Advanced: $69/month, 10 accounts, team approvals only
+- Agency Unlimited: $139/month, 25 accounts
+
+**How the client approves:** after your own team has, on the top plan
+
+## How to Choose a Planable Alternative
+
+Take a sheet of paper and write down your clients. Next to each one, put the number of accounts, the person who approves, and whether they use X.
+
+Then add up the accounts. Twelve or fewer and no plans to grow, Loomly or Social Champ will do. More than that, or a new client on the way, SocialPilot. If anyone uses X, cross out Later and ask Loomly.
+
+Now look at the names of the people who approve. You know which one is slow. Whatever tool you like best, try it on that person first. If they can do it, everybody can.
+
+## Tell Your Clients Before You Switch
+
+Clients ignore emails from companies they've never heard of. That's sensible of them, and it's also how a week of posts gets stuck on your first day with a new tool. So write to them before the tool does:
 
 :::copy An email to your clients
-**Subject:** A small change to how you approve posts
+**Subject:** Your posts are moving to a new place
 
 Hi [name],
 
-From [date], your posts will arrive for approval from [new tool] instead of Planable. You'll get an email when something is ready, and you can say yes or ask for a change right there.
+From [date], you'll approve your posts in [new tool] and no longer in Planable. The email will come from [address], so please don't delete it.
 
-Everything already approved will still go out as planned. You don't need to do anything today.
+Everything you've already approved goes out as planned.
 
-I've put one post in the new place so you can see how it looks. Could you try approving it by [day]? If anything feels odd, call me and we'll do it together.
+I've put one practice post in there for you. Could you approve it by [day]? If it's annoying in any way, call me and we'll do it together.
 
-Thank you,
 [your name]
 :::
 
-The practice post is the most useful part. If the client's email filter hides the message, you find out while nothing important is waiting. It also means that the first real approval is the second one they've done.
+The practice post is there for you as much as for them. If the email lands in spam, you'll find out on a day when it doesn't matter.
 
-Move one client at a time, and begin with the one who minds change the least. What you learn with that client makes the next move easier:
+Move one client at a time, and start with the easygoing one. Before you close a workspace, save the record of who approved what if a contract asks for it. You can't go back for it afterwards.
 
-:::steps
-title: Moving one client to a new tool
-mail | Send the email | A week before the change
-check | The client approves a practice post | You see that the message arrives
-list | Save the old approvals | If you need a record of them
-flag | Close the Planable workspace | You stop paying for this client there
-:::
+## When to Stay With Planable
 
-The third step can't be done later. If a contract or a regulator requires you to show who approved what, save that record before you close the workspace.
+Some of you should close this page. Stay if:
 
-## When to stay with Planable
+- **You have one or two brands** and don't need the inbox. $39 with unlimited people is a good price.
+- **Your clients edit every sentence.** Suggested edits are worth paying for, and you'd miss them within a week.
+- **You have more than five clients.** Planable gives volume discounts at that size, so ask before you go. Our table may be wrong for you.
 
-For many readers, the right decision is to stay. Keep Planable if any of these describe you:
+Paying for the year helps as well. Basic with both extras drops from $62 to $52.50 a client.
 
-- **You have one or two brands and don't need the inbox.** Basic is $39 a month, and everyone can join. The price only becomes a problem when it's multiplied by several clients.
-- **Your reviewers mark up the wording in detail.** They'd miss suggested edits every week, and you'd hear about it.
-- **Many people comment on each post.** Planable has no limit on users, on any plan.
-- **You have more than five workspaces.** Planable offers a volume discount at that size, so ask for it before you leave. The price in our table may not be the price you'd pay.
-- **You're under 50 posts in total.** Those are free, with no deadline.
+## Conclusion
 
-Paying yearly also narrows the gap. Basic drops to $33 a month, and with both add-ons it comes to $52.50 for each client in place of $62.
+Growing agencies should try SocialPilot first. Freelancers should try Pallyy. If your clients are slow, Social Champ's email link might be worth more to you than any feature on this page. And if you're doing newsletters for the same clients, try ours with one of them and see how the month goes.
 
-## FAQs about Planable alternatives
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days with one real client. You won't need a card, and neither will they.
 
-### Is there a free Planable alternative with approvals?
+## FAQ
 
-We didn't find one on this list. Pallyy and Social Champ have free plans, but Pallyy's leaves out approvals and Social Champ's is for one person. Planable's own 50 free posts are the better deal.
+### What is the best Planable alternative for agencies?
 
-### What is the cheapest Planable alternative for an agency?
+SocialPilot, for most. It's $80 a month for up to 20 accounts, with client approvals, an inbox and branded reports. If you also send your clients' emails, look at Claritia, which is our product.
 
-For three clients with four accounts each, Later is $52.50 a month billed yearly, if nobody needs X. Loomly is $65 paid monthly, and SocialPilot is $80 with the most room to grow.
+### Is there a free Planable alternative?
+
+Not a good one for approvals. Pallyy's free plan leaves them out, and Social Champ's is for one person. Planable's own 50 free posts, with no deadline, are the best free offer around.
+
+### Can clients approve posts without an account?
+
+With Later, Pallyy and Social Champ, yes, from a link. In Planable, outsiders can comment from a link but need a free account to approve.
 
 ### Does Planable include analytics?
 
-It's an add-on for Basic and Pro at $14 a month for each workspace, or $12 billed yearly. Enterprise includes it.
+Only on Enterprise. On Basic and Pro it's $14 a month for each workspace, or $12 if you pay for the year.
 
-### Can clients approve posts without a paid seat?
+### What if we're one brand and not an agency?
 
-Yes, in most of these. SocialPilot has unlimited client seats, and Later and Social Champ let reviewers respond without a full account. ContentStudio and Claritia don't charge for people on the plans we priced.
-
-### Which Planable alternative is best for an in-house team?
-
-Loomly, if you're three people or fewer. With four or more, look at our [Loomly alternatives](/blog/best-loomly-alternatives), where we price tools for a team of four with a single brand.
-
-## Get started with Claritia
-
-You can narrow the list to two or three tools with a sheet of paper. Write down each client, and beside it the number of accounts, the people who approve, and whether they use X. The number of accounts and clients shows you where you are in the price table. The people who approve show you which row of the approval table you need. If anyone uses X, cross out Later, and ask Loomly before you consider it.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** with one client who wants posts and a newsletter. The trial runs for 30 days without a card.
-
-Then start a trial with one real client and one week of posts. How quickly that client approves them will tell you more than any list of features, including ours.
+Then Planable is probably priced right for you already. If you've got three people or fewer, compare it with Loomly at $65.

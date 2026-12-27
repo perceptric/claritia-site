@@ -1,251 +1,353 @@
 ---
 title: 8 Best Later Alternatives in 2027: Features and Pricing
-description: Later doesn't list X, and its smaller plans cap your posts. Compare 8 alternatives by network, post limit and price, with one post rewritten for four networks.
+description: Later has no X and caps your posts on its smaller plans. Here are 8 alternatives, with prices, networks, and which ones still let you arrange your Instagram grid.
 category: Social
 kind: social
 date: 2027-02-17
 ---
 
-Later is a social media scheduler with a visual planner, which shows how your Instagram feed will look before you publish. If you want to keep that way of working and also need X or Bluesky, Pallyy is the closest alternative. It has a grid preview, posts to ten networks and has no monthly post limit, for $25 a month. If you'd rather pay only for the accounts you use, choose Buffer.
+Later's Starter plan gives you 30 posts a month for each profile. January has 31 days.
 
-Most people who leave Later aren't unhappy with the planner. They leave because their business has changed. They started on Instagram and TikTok, and now a second group of customers is somewhere else. Or they've begun to post more often and have reached the monthly limit of their plan. In both cases the problem is a specific one, and the right replacement is the tool that solves it without taking away what they liked.
+That's a small thing to be annoyed about, and it usually isn't the only one. Your customers have started asking questions on X, and Later doesn't do X. You'd like your sister to help, and Starter is for one person. You still like the planner, though. You like dragging the photos around until the blue one isn't next to the other blue one.
 
-This guide is arranged around those two questions: where you can post, and how often. It compares eight alternatives, explains who each one suits and what it costs, and shows how to rewrite one post for four networks, which is the next task once you've added them.
+So that's how we read these 8 tools. What do you get that Later won't give you, and can you still arrange your grid? We checked the networks, limits and prices on each company's own page on December 22, 2026.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and see what your next Instagram idea could say on LinkedIn, X and Facebook.
+One of them is Claritia, our own product. It has no grid and no TikTok, so for many of you it's a bad swap. It's first for people whose Instagram has turned into a proper business, with a mailing list and a launch every few weeks.
 
-## Key takeaways
+## What Is a Later Alternative?
 
-- Later posts to eight networks. X, Bluesky and Google Business Profile aren't among them.
-- Its Starter plan stops at 30 posts per profile each month, and its Growth plan stops at 180.
-- If you want a visual planner that also covers X, choose Pallyy. If you want the most networks, look at Buffer or Publer.
-- If you mainly write for X and LinkedIn, Typefully is made for that.
-- [Claritia](/), our own product, covers LinkedIn, Instagram, X and Facebook, and also sends email. If you depend on TikTok or Pinterest, choose another tool from this list.
+A Later alternative is a social media scheduler that can take over your planned posts, ideally without taking away the things you liked. People coming from Later mostly look for:
 
-Prices and limits come from each company's own page and were read on December 22, 2026.
+- A visual planner, with a preview of the Instagram grid
+- A page for the link in your bio
+- Networks Later doesn't have
+- Fewer limits on how much you can post
 
-## Why look for a Later alternative?
+You probably won't find all four in the same tool. Pick the two that matter.
 
-There are two common reasons. It helps to know which one is yours, because it decides what you should compare.
+## Why Do People Leave Later?
 
-### You need a network that Later doesn't have
+**They need another network.** Later posts to eight: Instagram, TikTok, Pinterest, Snapchat, Threads, YouTube, Facebook and LinkedIn. X, Bluesky and Google Business Profile aren't there.
 
-Imagine a ceramics studio that found its customers on Instagram. People saw photos of bowls and bought them. Then a few shops write to ask about wholesale, and the studio realizes that LinkedIn now matters too. Later can handle that, because LinkedIn is one of its eight networks.
+**They hit the limit.** [Starter](https://later.com/pricing/) is 30 posts per profile a month and Growth is 180. Unlimited starts on Scale, at $82.50 a month on yearly billing.
 
-But the studio also wants to take part in conversations on X, and to announce its open days on its Google profile, where local people look up the address. Later lists neither. The studio could use a second tool for those two, but then every announcement has to be planned twice, in two calendars. At that point, one tool that covers everything is easier.
+**They're not alone anymore.** Growth has two people and it's $37.50 a month, against $18.75 for Starter. If you post three times a week and only need the second login, that's twice the price for one password.
 
-### You reach the post limit
+Before you move, though, look at that last one again. For two people with two brands who live on Instagram and TikTok, Growth is a good plan. You may just be on the wrong one.
 
-On [Later's Starter plan](https://later.com/pricing/), you can publish 30 posts a month to each profile. That is about one a day, and it sounds like enough until you do post every day and the month has 31 of them. The Growth plan allows 180. Unlimited posts begin on Scale, which costs $82.50 a month when you pay for a year.
+## The 8 Best Later Alternatives in 2027
 
-Starter also has room for only one person. If someone joins you, you have to move to Growth even if you post very little. If cost is your main concern, compare the plans on Later's own page first. You may find that you only need a different plan.
+### Quick match
 
-## The 8 best Later alternatives compared
+| What you're after | Start with |
+|---|---|
+| Launches, with emails to go with the posts | [Claritia](#1-claritia) |
+| Later, but with X | [Pallyy](#2-pallyy) |
+| Something simple with every network | [Buffer](#3-buffer) |
+| Old photos that go out again by themselves | [Publer](#4-publer) |
+| To know what's working | [Metricool](#5-metricool) |
+| To stop posting five product photos in a row | [SocialBee](#6-socialbee) |
+| Words, more than pictures | [Typefully](#7-typefully) |
+| Later, but a different Later | [Planoly](#8-planoly) |
 
-This table shows how the eight tools handle the three networks that Later leaves out, and whether they limit your posts. The price is for one person with one brand, paid monthly unless it says otherwise.
+And here's where each one can post:
 
-| Tool | X | Bluesky | Google Business | Monthly post limit | Starts at |
+| Tool | X | Bluesky | Google Business | TikTok | Grid preview |
 |---|---|---|---|---|---|
-| [Claritia](/pricing) | Yes | No | No | None listed | $49, 5 accounts |
-| [Pallyy](https://pallyy.com/pricing) | Yes | Yes | Yes | Unlimited on Pro | $25, up to 11 accounts |
-| [Buffer](https://buffer.com/pricing) | Yes | Yes | Yes | Unlimited on paid plans | $6 for each account |
-| [Publer](https://publer.com/plans) | Paid plans | Yes | Yes | Unlimited, with daily caps | $5 for the first account |
-| [Metricool](https://metricool.com/pricing/) | $10 extra | Yes | Yes | Unlimited, fair use | $25, 5 brands |
-| [SocialBee](https://socialbee.com/pricing/) | Yes | Yes | Yes | 1,000 posts in each category | $29, 5 accounts |
-| [Typefully](https://typefully.com/pricing) | Yes | Yes | No | 10 on the free plan | Free, or a paid plan |
-| [Planoly](https://www.planoly.com/pricing) | No | No | No | Unlimited uploads | $24, billed yearly |
+| Later | No | No | No | Yes | Yes |
+| [Claritia](/) | Yes | No | No | No | No |
+| Pallyy | Yes | Yes | Yes | Yes | Yes |
+| Buffer | Yes | Yes | Yes | Yes | No |
+| Publer | Paid plans | Yes | Yes | Yes | Yes |
+| Metricool | $10 extra | Yes | Yes | Yes | Not listed |
+| SocialBee | Yes | Yes | Yes | Yes | Yes |
+| Typefully | Yes | Yes | No | No | No |
+| Planoly | No | No | No | Yes | Yes |
 
-The starting prices can't be compared directly, because each company counts something different. Buffer charges for each account, Pallyy for each brand, and SocialBee for a plan with a fixed number of accounts. To compare them, you have to work out the price for your own accounts.
-
-Our ceramics studio has five: Instagram, Facebook, TikTok, LinkedIn and X. Here is what it would pay each month in the tools whose price for five accounts we could work out:
-
-:::chart
-title: Monthly price for the studio's five accounts
-unit: $
-Pallyy Pro: 25
-SocialBee Bootstrap: 29
-Buffer Essentials: 30
-Metricool Starter with X: 35
-Claritia Growth: 49
-:::
-
-The first four are within $10 of each other, so for the studio, the price isn't a good reason to choose between them. Claritia costs more because it includes email and forms, and it doesn't support TikTok, so the studio would have to post there by hand.
-
-## How we chose these Later alternatives
-
-We looked for tools that suit people who plan visually and need more room, either in networks or in posts. For each one, we read what the company says about its networks, limits and prices. We haven't tested the tools ourselves, so this guide doesn't give scores, and it says so where a page was unclear. Claritia is our product. That's why it is first, and its limits are listed like everyone else's.
-
-## 1. Claritia
-
-[Claritia](/) is an agentic marketing platform. It covers social posts, email and forms, and it suits a business whose announcements have grown beyond a photo and a caption.
-
-Think of the studio's wholesale range. A post on Instagram isn't enough to launch it. Shop owners need to hear about it on LinkedIn, past buyers would like an email, and new stockists need a form to apply. In most tools, those are three or four separate jobs. In Claritia, the studio types "announce our spring wholesale range" and gets drafts of all of them: a LinkedIn post, an Instagram caption, a short post for X, an email and the form. They sit on one calendar, and nothing is published until someone approves it.
+### 1. Claritia
 
 ![A month of posts across four networks in Claritia](/assets/blog/ui/ui-social-calendar.webp)
 
-You'd also lose some things that Later has. Claritia doesn't support TikTok, Pinterest, YouTube, Threads or Snapchat. If one of those brings you customers, choose another tool from this list. The same is true if you only want to schedule posts, because you'd be paying for email you don't send.
+**Best for:** small brands that have outgrown "photo, caption, done"
 
-**Cost:** the Growth plan is $49 a month, or $39 if you pay for a year. That covers five social accounts, 10,000 emails a month and unlimited teammates.
+[Claritia](/) is an AI marketing platform for posts, emails and forms. We make it. Think about a woman who restores old chairs and sells them on Instagram. For a long time a nice photo was enough. Now she has 900 people on a mailing list, a café that wants twelve of them, and a Saturday sale coming up. That's a post, an email and an order form, and Later helps with the first.
 
-## 2. Pallyy
+In Claritia she types "sale on Saturday, eleven chairs, doors at ten" and gets all three as drafts. The Instagram caption and the LinkedIn post come out differently, because the café owner is on LinkedIn and doesn't care which chair has "such a personality". She reads everything, changes the parts that aren't her, and approves it.
 
-Pallyy is the alternative that feels closest to Later. You can preview your Instagram grid, tag people and products, save lists of hashtags and plan the first comment under a post. If the planner is what you like about Later, you'd give up very little.
+What's missing will matter to a lot of people coming from Later. There's no grid to arrange. There's no TikTok, Pinterest, YouTube, Threads or Snapchat. If your customers are there, stop here and go to Pallyy.
 
-It also solves the network problem. Pallyy covers X, Bluesky and Google Business Profile. It charges by "social set", which is one brand with up to 11 accounts. When the studio adds X or its Google profile, the price stays the same, because both belong to the same brand.
+**Pros:**
+- [Posts](/platform/social), [emails](/platform/email) and [forms](/platform/forms) planned together
+- X and LinkedIn on every plan
+- No limit on teammates
+
+**Cons:**
+- No grid preview
+- No TikTok, Pinterest or YouTube
+- Too much tool if you only want to schedule photos
+
+**[Pricing](/pricing):**
+- Growth, 5 accounts and 10,000 emails: $49/month, or $39 billed yearly
+- Pro, 15 accounts and 50,000 emails: $149/month, or $119 billed yearly
+
+### 2. Pallyy
 
 [![Pallyy's homepage, a scheduler priced by client](/assets/blog/tools/pallyy.webp)](https://pallyy.com/)
 
-The inbox collects comments from Instagram, Facebook, LinkedIn and TikTok, and it also shows Google reviews. There are two limits to know about. The Pro plan is for one person, and moving to a plan with several people is a large step in price. The analytics cover only Instagram, Facebook and LinkedIn, so you'd look up your results for X and TikTok in those apps.
+**Best for:** people who'd be happy with Later if it only had X
 
-**Cost:** Pro is $25 a month, and each extra brand adds $10. A team needs the Agency plan, which is $99 a month for three people and ten brands.
+[Pallyy](https://pallyy.com/) is a social scheduler with an inbox and analytics. You can preview your grid, tag people, plan the first comment and build a link-in-bio page, so the parts of Later you're used to are nearly all here. What you gain is X, Bluesky and Google Business, and unlimited posts.
 
-## 3. Buffer
+You pay by the brand, and one brand can have up to 11 accounts. So when you add X, nothing happens to your bill. After a while with software pricing pages, that feels almost rude.
 
-Buffer is a good choice if you have a few accounts and want a tool that is simple to use. It posts to 12 networks, including X, Bluesky, Mastodon and Substack, and it can schedule threads as well as single posts.
+The catch is company. Pro is for one person and you can't add another. The next plan is $99, made for agencies with ten clients. If your sister wants a login, look at Buffer or SocialBee.
 
-The main difference from Later is how you plan. Buffer works with a queue: you decide when you usually publish, and each new post takes the next free time. This is quick, but there is no grid to arrange. If you spend time on how your posts look next to each other, you may miss that.
+**Pros:**
+- Grid preview, first comments and link in bio
+- Ten networks for one price
+- No limit on posts
+
+**Cons:**
+- One person on Pro
+- $25 to $99 with nothing in between
+- Analytics for Instagram, Facebook and LinkedIn only
+
+**[Pricing](https://pallyy.com/pricing):**
+- Free: 15 image posts/month
+- Pro: $25/month, 1 brand
+- Agency: $99/month, 10 brands, 3 people
+
+### 3. Buffer
 
 [![Buffer's homepage with icons for the networks it supports](/assets/blog/tools/buffer.webp)](https://buffer.com/)
 
-You can find out without paying. The free plan allows three accounts, and X can be one of them, so the studio could use Later for Instagram and try Buffer for X at the same time. That is also a reasonable long-term answer if X is the only thing you're missing.
+**Best for:** people with a few accounts and very little patience
 
-**Cost:** $6 a month for each account if you work alone, or $12 for each if a team does. The price grows with every account, so if you have many, read our list of [Buffer alternatives](/blog/best-buffer-alternatives) first.
+[Buffer](https://buffer.com/) is a simple scheduler that posts to 12 networks. You pick your times once, and each new post takes the next free spot. There's no grid, so if you plan nine squares ahead, you'd be flying blind.
 
-## 4. Publer
+The free plan is the clever way in. It covers three accounts, and X can be one of them. Keep Later for Instagram, use Buffer for X, and pay nothing extra. It's two calendars, which isn't elegant, but plenty of people work that way for years.
 
-Publer reaches the most places of any tool on this list. It supports 13, including Telegram and WordPress, so an announcement can go to your blog and your social accounts together. It also keeps what Later users tend to like, with a preview of both your Instagram and your TikTok feed.
+**Pros:**
+- 12 networks, with no extra charge for X
+- A free plan you can really use
+- Schedules threads
 
-It has a useful feature for anyone who has more good photos than time: it can publish older posts again. For the studio, a photo of a popular bowl from last year can return to the feed without anyone having to schedule it by hand.
+**Cons:**
+- No grid preview
+- The price goes up with every account
+- A second person doubles it
+
+**[Pricing](https://buffer.com/pricing) (per account):**
+- Free: 3 accounts, 10 waiting posts each
+- Essentials: $6/month, 1 person
+- Team: $12/month, unlimited people
+
+If you have more than a handful of accounts, read our [Buffer alternatives](/blog/best-buffer-alternatives) before you commit.
+
+### 4. Publer
 
 [![Publer's homepage](/assets/blog/tools/publer.webp)](https://publer.com/)
 
-Posting is unlimited over a month but limited over a day. On Professional, for example, you can publish 20 Instagram posts a day, which few small businesses will ever reach. You're more likely to notice what is missing. We found no inbox on Publer's page, and analytics are only included from the Business plan.
+**Best for:** anyone with more good photos than time
 
-**Cost:** the page shows $5 a month on Professional and $10 on Business, in both cases for one account. The price rises with every account you add, so set the page to your own number before you compare it with the others.
+[Publer](https://publer.com/) is a scheduler with bulk upload, recycling and AI writing. It previews your Instagram grid and your TikTok feed. It also posts to Telegram and WordPress, so a new collection can go on your blog at the same moment.
 
-## 5. Metricool
+The nice part for picture people is recycling. That photo everyone loved last April can come back this April, and you don't have to remember it exists.
 
-Metricool is for people who want to know what their posts achieve. On its paid plans, you can look back at your results without a time limit, see how your ads are doing and follow up to 100 competitors. If you've ever wondered whether your Pinterest posts bring in anything at all, this is the kind of tool that can tell you.
+It replaces the monthly limit with a daily one. On Professional that's 20 Instagram posts a day. If you hit it, please take a walk. The things you'd really notice are that there's no inbox listed, and that analytics start on the Business plan.
 
-It also includes a bio link page, so you don't lose that part of Later when you move.
+**Pros:**
+- Grid and feed previews
+- Recycles older posts on Business
+- 13 places to post
+
+**Cons:**
+- No inbox that we could find
+- No X on the free plan
+- You need its slider to find your real price
+
+**[Pricing](https://publer.com/plans) (for one account):**
+- Free: 3 accounts, not X
+- Professional: $5/month
+- Business: $10/month, with analytics
+
+### 5. Metricool
 
 [![Metricool's homepage showing its planning calendar](/assets/blog/tools/metricool.webp)](https://metricool.com/)
 
-X needs a closer look, because it's handled differently from the other networks. It costs $10 a month for each account on top of your plan, and Metricool keeps its numbers for only 30 days. If X is your reason for leaving Later, this isn't the strongest choice. Starter also has no team roles, so a team that wants to limit what each person can do needs a higher plan.
+**Best for:** people who wonder if Pinterest does anything
 
-**Cost:** $25 a month for up to five brands, or $20 when billed yearly. For someone with several small brands, that is very little for each one.
+[Metricool](https://metricool.com/) is a scheduling and analytics tool with a link-in-bio page. It keeps your results for as long as you're on a paid plan, shows your ads next to your posts, and can follow up to 100 competitors. If you've spent two years pinning things and can't say whether it ever sold a chair, you'd find out here.
 
-## 6. SocialBee
+It's a strange choice if X is why you're leaving, though. X is $10 a month on top, and those numbers are deleted after 30 days.
 
-SocialBee helps with a problem that the other tools leave to you, which is deciding what to post next. You sort your posts into categories, and SocialBee takes a turn from each one. The studio could have three: new work, photos from the workshop, and pictures sent in by customers. Without a system like this, a busy week often turns into five product photos in a row.
+**Pros:**
+- Long history on paid plans
+- Five brands for $25
+- Link-in-bio page included
 
-Posts can also be used more than once. When a category runs out of new ones, older posts can go around again.
+**Cons:**
+- X costs extra, and has a short memory
+- Approvals only on the $67 plan
+- The free plan leaves out LinkedIn and X
+
+**[Pricing](https://metricool.com/pricing/):**
+- Free: 1 brand, 20 posts/month
+- Starter, 5 brands: $25/month, or $20 billed yearly
+- Advanced, 15 brands: $67/month, or $53 billed yearly
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and see what your next Instagram idea would say on LinkedIn.
+
+### 6. SocialBee
 
 [![SocialBee's homepage](/assets/blog/tools/socialbee.webp)](https://socialbee.com/)
 
-It includes an Instagram grid preview and covers X, Bluesky and Google Business Profile. The two cheaper plans are for one person each, and you can add another for $10 a month. If someone has to approve your posts, you need the second plan, Accelerate.
+**Best for:** people who open the planner and then just look at it
 
-**Cost:** Bootstrap is $29 a month for five accounts, and Accelerate is $49 for ten.
+[SocialBee](https://socialbee.com/) is a scheduler that works in categories. You make a few, such as finished work, the workshop, and photos from customers, and it takes one from each in turn. It sounds like homework. It takes an hour, and after that you stop getting those weeks with five product photos in a row and then nothing.
 
-## 7. Typefully
+There's a grid preview, and it posts to X, Bluesky and Google Business. When a category runs dry, older posts can go round again.
 
-Typefully is a different kind of tool. It's an editor for written posts and threads on X, LinkedIn, Bluesky, Threads and Mastodon, and it shows you exactly how a thread will look before you publish it.
+**Pros:**
+- Gives you a rhythm
+- Grid preview
+- Ten networks
 
-It makes sense if your reason for leaving Later is that pictures no longer do the work. The potter who runs our studio might find, for instance, that shop owners respond to what she writes about running a small business more than to photos of bowls. For that kind of post, a calm place to write is more useful than a grid.
+**Cons:**
+- One person on the two smaller plans, then $10 each
+- Approvals start at $49
+- Three months of data on the cheapest plan
+
+**[Pricing](https://socialbee.com/pricing/):**
+- Bootstrap: $29/month, 5 profiles
+- Accelerate: $49/month, 10 profiles
+- Pro: $99/month, 25 profiles, 5 brands
+
+### 7. Typefully
 
 [![Typefully's homepage with its writing screen](/assets/blog/tools/typefully.webp)](https://typefully.com/)
 
-It can't be your only tool if you still post pictures elsewhere, because Instagram, TikTok and Pinterest aren't on its list of networks. Most people coming from Later would use it next to a visual planner.
+**Best for:** people who found out they can write
 
-**Cost:** the free plan includes ten posts a month for one person. The prices of the paid plans didn't load when we read the page, so check them there.
+[Typefully](https://typefully.com/) is an editor for posts and threads on X, LinkedIn, Bluesky, Threads and Mastodon. It happens now and then that somebody who came to Instagram with photos writes one honest thing about running a small business, and it does better than a year of pictures. If that was you, this is a quiet place to do more of it.
 
-## 8. Planoly
+It can't be your only tool. There's no Instagram, TikTok or Pinterest, so you'd keep a planner for those.
 
-Planoly is the choice for people who like Later's approach and want to leave for another reason, such as the post limit. It's also built around the grid and the bio link page, and all of its plans include unlimited uploads.
+**Pros:**
+- Shows a thread exactly as it'll look
+- One draft for several networks
+- Free for ten posts a month
 
-It goes further than Later in helping you sell. You can attach a small shop to your bio link, and Planoly takes no transaction fee on what you sell there. It can also answer Instagram messages automatically, on every plan.
+**Cons:**
+- No picture networks at all
+- Teams need the Business plan
+- The paid prices didn't load when we read the page
+
+**[Pricing](https://typefully.com/pricing):**
+- Free: 10 posts/month
+- Creator and Business: check the page
+
+### 8. Planoly
 
 [![Planoly's homepage with its media library](/assets/blog/tools/planoly.webp)](https://www.planoly.com/)
 
-It won't help if you came here for X. Its networks are almost the same as Later's, and X, Bluesky and Google Business Profile aren't among them. The page doesn't mention an approval step either, so ask about that if someone checks your posts.
+**Best for:** people who like Later's idea and are just done with Later
 
-**Cost:** Starter is $24 a month for one person, and Growth is $38 for two people and two brands. Both prices are for yearly billing.
+[Planoly](https://www.planoly.com/) is a visual planner with a link-in-bio shop. It's the same kind of tool: a grid, a media library, a page for your link. Uploads are unlimited on every plan, so nobody's counting to 30.
 
-## How to write one post for different social networks
+It goes further on selling. You can put a small shop behind your bio link without a transaction fee, and it can answer common Instagram messages for you.
 
-A new tool makes it easy to send the same post to every network at once. It's tempting, and it usually disappoints. People read each network for a different reason, so a caption that works under a photo on Instagram can look out of place on LinkedIn.
+It has no X, no Bluesky and no Google Business. If that's why you came, it's no help at all.
 
-You don't need four separate ideas. You need one piece of news and four reasons to care about it. The studio's news is a new speckled blue glaze, and here is how it could change from one network to the next.
+**Pros:**
+- Rearrange your grid as much as you like
+- A small shop in your bio, with no transaction fee
+- Automatic replies in Instagram messages
 
-On Instagram, people stop for the picture, so the text stays close to it. It describes what is in the photo and ends with a question that is easy to answer in a comment. This goes with a close-up of one bowl:
+**Cons:**
+- Nearly the same networks as Later
+- No approval step mentioned
+- Starter can't add people
+
+**[Pricing](https://www.planoly.com/pricing) (billed yearly):**
+- Starter: $24/month, 1 person, 1 brand
+- Growth: $38/month, 2 people, 2 brands
+- Pro: $64/month, 6 people, 6 brands
+
+## Later Alternatives Comparison
+
+The chair lady again. She's on Instagram, Facebook, TikTok, LinkedIn and X, and she works alone. This is what five accounts cost her a month, without paying for the year.
+
+| Tool | Monthly cost | Post limit |
+|---|---|---|
+| Pallyy Pro | $25 | None |
+| SocialBee Bootstrap | $29 | 1,000 in each category |
+| Buffer Essentials | $30 | None in practice |
+| Metricool Starter, with X | $35 | Fair use |
+| [Claritia](/) Growth, no TikTok | $49, with email | None listed |
+
+Publer isn't in there because its price depends on the slider. Typefully and Planoly don't cover her networks.
+
+The first four are $10 apart. So don't choose on price. Choose the one you wouldn't mind opening on a Sunday evening.
+
+## One Post, More Than One Network
+
+Once you have X and LinkedIn in the same calendar, there'll be a button that sends one caption everywhere. Try not to press it.
+
+People are in a different mood in each place. On Instagram they stopped for the picture:
 
 :::post instagram
-from: Our ceramics studio
-Forty bowls, one kiln, and a glaze we've been chasing since autumn.
-The new speckled blue is out of the oven and on the shelf from Saturday. Which shape would you pick for soup?
+from: The chair workshop
+Found in a barn, missing one leg and most of its dignity.
+Six weeks later it can hold a grown man and his dog. It's in the shop on Saturday from ten. Would you have painted it?
 :::
 
-On LinkedIn, the reader may be a shop owner. She wants to know whether this could sell in her shop, so the post starts with a question from other shops and gives her the terms. The photo shows full shelves:
+On LinkedIn, the same news is for the café owner, and she has other questions:
 
 :::post linkedin
-from: Our ceramics studio
-Three shops asked us the same question this winter: can you do a set that stacks? We spent two months on it.
-The speckled blue range is ready for wholesale from March, with a minimum order of 12 pieces. If you run a shop or a café, I'm happy to send samples.
+from: The chair workshop
+A café asked me last month if old chairs survive real customers. Fair question.
+These have been re-glued, braced and sat on by everyone I know. I've got a matching set of twelve ready in March. If you're fitting out a place, come and try to break one.
 :::
 
-On X, posts are read quickly and out of context. One detail is enough, and here it's the one that any potter would understand:
+It's the same Saturday and the same chairs. All that changed is who's reading. When you've written them, here's the [best time to post on Instagram](/blog/best-time-to-post-on-instagram).
 
-:::post x
-from: Our ceramics studio
-New glaze day. Speckled blue, 40 bowls, zero cracks. That last part has never happened before.
-:::
+## When to Stay With Later
 
-On Facebook, many followers live nearby and know the studio. What they need is a day, a time and a reason to visit:
+- **Your customers are on Instagram, TikTok and Pinterest.** It does all three well. More networks won't bring you more customers.
+- **Outsiders approve your posts.** On Growth they can do it without a login, and that's rarer than you'd think.
+- **Your bio link does a lot of work.** You can move it, but build the new page first and change the link in your profile the same day. Plenty of people cancel first and find out a week later that "link in bio" goes nowhere.
 
-:::post facebook
-from: Our ceramics studio
-The speckled blue bowls are here. Come and see them on Saturday from 10, and bring a friend who always says they don't need more bowls. We'll have tea on.
-:::
+## Conclusion
 
-In each case, the writer asked who is reading and what they'd do next: comment, order samples, smile or visit. You can use the same question for your own news. When the posts are ready, our comparison of the [best time to post on Instagram](/blog/best-time-to-post-on-instagram) helps you choose when to publish them.
+Try Pallyy first if you want to keep your way of working. Buffer, if you'd rather have less to look at. SocialBee, if the problem is what to post. And if you've noticed that the posts are now the smallest part of every launch, come and look at ours.
 
-## When should you stay with Later?
+Your Instagram stays exactly as it is whichever you choose. Nobody who follows you will know.
 
-Changing tools takes time. You have to connect your accounts again, move your drafts and learn a new calendar, so it should solve a real problem. Later is probably still the right tool for you if one of these is true:
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days with three social accounts. No card.
 
-- **Your customers are on Instagram, TikTok and Pinterest.** Later covers all three, and a longer list of networks wouldn't bring you anything.
-- **You run two brands with a colleague.** Later's Growth plan is made for this. It costs $37.50 a month on yearly billing, includes two people and allows 180 posts per profile.
-- **People outside your business approve your posts.** On Growth, they can do this without a login. If you switch, check how the new tool handles it.
-- **Your followers use your Later bio link every day.** You can replace it, but it takes some care.
+## FAQ
 
-If you do leave, that last point needs attention first. Build your new bio page before you cancel, and then change the link in your Instagram profile. If you forget, visitors will keep tapping a link to a page that you no longer update.
+### What is the best Later alternative?
 
-## FAQs about Later alternatives
+Pallyy, for most people. It has the grid, the bio link and X, for $25 a month. If you also send emails to your customers, we'd say Claritia, which is ours.
 
 ### Does Later post to X?
 
-X isn't on its list of supported profiles. The eight networks on the list are Facebook, Instagram, LinkedIn, Pinterest, Snapchat, Threads, TikTok and YouTube.
+It isn't on the list of supported profiles. Bluesky and Google Business Profile aren't either.
 
-### What is the best free alternative to Later?
+### Is there a free alternative to Later?
 
-Buffer's free plan is the most flexible, with three accounts and ten waiting posts on each. Pallyy has a free plan too, but it's limited to 15 image posts a month for one brand.
+Buffer's free plan is the most useful, with three accounts and ten waiting posts on each. Pallyy's is limited to 15 image posts a month.
 
-### Which Later alternative has an Instagram grid preview?
+### Which tools show an Instagram grid preview?
 
-Pallyy, Publer, SocialBee and Planoly all list one. If the preview is the part of Later you'd miss most, try Pallyy first.
+Pallyy, Publer, SocialBee and Planoly.
 
-### Can I schedule LinkedIn posts with Later alternatives?
+### Which one is best for LinkedIn?
 
-Yes, all eight tools list LinkedIn. With Metricool, you need a paid plan for it. Our [LinkedIn scheduler guide](/blog/linkedin-post-scheduler) compares tools for people who mostly post there.
+All eight can post there, though Metricool needs a paid plan for it. If that's your main network, our [LinkedIn scheduler guide](/blog/linkedin-post-scheduler) goes into more detail.
 
-### Will I lose my scheduled posts when I switch from Later?
+### What happens to my scheduled posts?
 
-Posts that are waiting in Later stay in Later. Either let them go out, or copy the captions into the new tool. Download your photos before you close the account.
-
-## Get started with Claritia
-
-To choose from this list, write down two things: the networks you need that Later doesn't have, and how many posts you publish on your busiest profile each month. The first removes the tools that don't cover them. The second tells you whether a limit matters to you at all. For most people, two or three tools will remain, and you can try those with a week of real posts.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** if what you're missing is X or a way to email your customers. The 30-day trial includes three social accounts and doesn't ask for a card.
-
-You keep your Instagram profile and its grid whichever tool you choose. Changing the scheduler only changes how the next post gets there.
+They stay in Later. Let them go out, or copy the captions over by hand. Download your photos before you close the account.
