@@ -211,5 +211,3 @@ Begin with two questions for your Salesforce admin: which app do we have, and wh
 If you find that you need the sync to run by itself in both directions, and you also manage forms and social posts, compare that setup with Claritia's Scale plan.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to try the emails, posts and forms, and ask us to show you the Salesforce side.
-
-Our guide to [lead routing in Salesforce](/blog/salesforce-lead-routing) explains the next step, which is what should happen once a lead arrives.
