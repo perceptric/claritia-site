@@ -21,6 +21,10 @@
   the moving drawings, the closing box), `tools/windows.py` (the app windows), `tools/people.py` (who and what each
   Platform, Solutions and Compare page shows) and `assets/recook/shared.css`. Bump `RC_V` in `tools/shell.py` after
   changing anything in `assets/recook/`.
+- Every Solutions page is about its own sample business: its cards, three uses, week and AI chat are in
+  `tools/solution_uses/` (one entry per page, format in `__init__.py`), its headline and lead in `tools/solutions_plus.py`.
+  `tools/solution_art.py` and `assets/solutions.css` (raise `SU_V`) draw the five cards, on the home page too. Nothing in
+  a picture may be shared between pages: run `python3 tools/solutions-check.py` after a change.
 - The closing box (`kit.end`) and the footer always show the opening envelope, on every page. (Owner's rule.)
 - Nothing may cover or cut words: no chip, photo or button over text, at any width. (Owner's rule.)
 - Photos of people come from `docs/photos.json`, all free to use. They're never presented as customers.

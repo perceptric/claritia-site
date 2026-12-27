@@ -83,7 +83,7 @@ form_flow = f'''<div class="rw-dots"></div><div class="rw-flow">
 <svg class="rw-w" viewBox="0 0 2 30" aria-hidden="true"><path d="M1 0V30"/><path class="go" d="M1 0V30"/></svg>
 {at(.6, node(icon("sp-flow"), "If/else branch", "Team is over 50 people", "rw-n--o"))}
 <svg class="rw-w rw-w--y" viewBox="0 0 400 44" preserveAspectRatio="none" aria-hidden="true"><path d="M200 0V10Q200 22 188 22H112Q100 22 100 34V44M200 0V10Q200 22 212 22H288Q300 22 300 34V44"/><path class="go" d="M200 0V10Q200 22 188 22H112Q100 22 100 34V44"/><path class="go" d="M200 0V10Q200 22 212 22H288Q300 22 300 34V44"/></svg>
-<div class="rw-legs"><div>{at(1, tag("Yes"), "rw-leg")}{at(1.1, node(icon("sp-users"), "Route lead", "To Maya, sales"))}<svg class="rw-w" viewBox="0 0 2 30" aria-hidden="true"><path d="M1 0V30"/><path class="go" d="M1 0V30"/></svg>{at(1.6, node(lg("slack.svg"), "Slack message", "#big-leads"))}</div>
+<div class="rw-legs"><div>{at(1, tag("Yes"), "rw-leg")}{at(1.1, node(icon("sp-users"), "Add to list", "Large teams"))}<svg class="rw-w" viewBox="0 0 2 30" aria-hidden="true"><path d="M1 0V30"/><path class="go" d="M1 0V30"/></svg>{at(1.6, node(lg("slack.svg"), "Slack message", "#big-leads"))}</div>
 <div>{at(1, tag("No", "x"), "rw-leg")}{at(1.3, node(icon("sp-mail"), "Send email", "Your quote is on its way"))}<svg class="rw-w" viewBox="0 0 2 30" aria-hidden="true"><path d="M1 0V30"/><path class="go" d="M1 0V30"/></svg>{at(1.8, node(icon("sp-cal"), "Delay", "2 days"))}<svg class="rw-w" viewBox="0 0 2 30" aria-hidden="true"><path d="M1 0V30"/><path class="go" d="M1 0V30"/></svg>{at(2.1, node(icon("sp-mail"), "Send email", "Any questions?"))}</div></div></div>'''
 
 # ---------- Social ----------

@@ -370,12 +370,12 @@ PLANS = [
 PLAN_PLUS = [
     ("What you get", ["Forms, social posts, email and landing pages", "Claritia AI writes in your brand", "1,000 form templates", "Connect HubSpot, Slack and your other tools", "Use it from Claude or ChatGPT"]),
     ("Everything in the trial, plus", ["Your brand on every form", "No Claritia badge on forms", "Redirect people after a form", "Take payments and e-signatures"]),
-    ("Everything in Growth, plus", ["Emails from your own domain", "Your own link tracking domain", "Inbox health report", "Send each lead to the right person"]),
-    ("Everything in Pro, plus", ["Your own domain for forms", "Salesforce two-way sync", "See where people drop off", "Save half-finished answers", "Chat help"]),
+    ("Everything in Growth, plus", ["Emails from your own domain", "Your own link tracking domain", "Inbox health report", "Save half-finished answers"]),
+    ("Everything in Pro, plus", ["Your own domain for forms", "Salesforce two-way sync", "Chat help"]),
 ]
 
 
-PLAN_ICONS = [("Forms, social", "layers"), ("Claude", "link"), ("payment", "heart"), ("Alerts", "bell"), ("right person", "flow"), ("drop off", "chart"), ("half-finished", "list"), ("templates", "grid"), ("email", "mail"), ("AI", "spark"), ("form submission", "form"), ("social account", "social"), ("teammate", "users"),
+PLAN_ICONS = [("Forms, social", "layers"), ("Claude", "link"), ("payment", "heart"), ("Alerts", "bell"), ("CRM and Slack", "flow"), ("drop off", "chart"), ("half-finished", "list"), ("templates", "grid"), ("email", "mail"), ("AI", "spark"), ("form submission", "form"), ("social account", "social"), ("teammate", "users"),
               ("account manager", "users"), ("API", "link"), ("badge", "shield"), ("CRM", "link"), ("Slack", "chat"), ("Chat help", "chat"),
               ("Signature", "pen"), ("brand", "pen"), ("domain", "globe"), ("Inbox health", "chart"), ("Drop-off", "chart"), ("Route", "flow"),
               ("Partial", "list"), ("Salesforce", "repost")]

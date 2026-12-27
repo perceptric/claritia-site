@@ -76,7 +76,7 @@ Flat plans by email volume, with forms, social and unlimited teammates on every 
 - [Run a webinar](https://tryclaritia.com/solutions/webinar): A landing page for sign-ups, reminder emails before the day, posts to fill seats and a follow-up after. Claritia plans it all.
 - [Win back old leads](https://tryclaritia.com/solutions/win-back): Find people who have not opened in a while, send them a win-back email, and clean out the ones who stay quiet.
 - [Show what marketing brings in](https://tryclaritia.com/solutions/marketing-results): See opens, clicks, posts and leads for each campaign, with UTM tags on every link and form events in Google Analytics.
-- [Move from Mailchimp or HubSpot](https://tryclaritia.com/solutions/switch): Move your lists from Mailchimp, Kit or beehiiv with tags and unsubscribes, and sync HubSpot both ways.
+- [Move from Mailchimp or HubSpot](https://tryclaritia.com/solutions/switch): Move your lists from Mailchimp, Kit or beehiiv with tags and unsubscribes, and send new leads to HubSpot.
 
 ### Company size
 
@@ -89,7 +89,7 @@ Flat plans by email volume, with forms, social and unlimited teammates on every 
 ### Compare
 
 - [Claritia vs Mailchimp](https://tryclaritia.com/compare/mailchimp): Mailchimp is an email marketing tool priced by contacts. Claritia plans whole campaigns with email, social posts and forms, priced by the emails you send.
-- [Claritia vs HubSpot](https://tryclaritia.com/compare/hubspot): HubSpot is a CRM with a marketing suite. Claritia plans campaigns with an AI agent and syncs with HubSpot both ways, so you can keep it as your CRM.
+- [Claritia vs HubSpot](https://tryclaritia.com/compare/hubspot): HubSpot is a CRM with a marketing suite. Claritia plans campaigns with an AI agent and sends new leads to HubSpot, so you can keep it as your CRM.
 - [Claritia vs Buffer](https://tryclaritia.com/compare/buffer): Buffer schedules social posts and is priced per channel. Claritia plans posts inside whole campaigns with email and forms, and drafts them for you.
 - [Claritia vs Typeform](https://tryclaritia.com/compare/typeform): Typeform builds forms and is priced by responses. Claritia forms start email workflows, send leads to your CRM, and sit inside whole campaigns.
 

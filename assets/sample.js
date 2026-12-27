@@ -420,7 +420,7 @@
   var groups = [
     ['.sp-pill, .sp-hero .sp-lead, .sp-hero .sp-cta', false],
     ['.sp-split__t .sp-lead, .sp-agents > .sp-frame > .sp-lead, .sp-agents > .sp-frame > .sp-cta, .sp-head .sp-lead, .sp-head .sp-cta, .sp-head .sp-switch, .sp-faq .sp-lead, .sp-faq .sp-cta, .sp-end__t .sp-lead, .sp-end__t .sp-cta, .sp-stack .sp-cta, .sp-more', false],
-    ['.sp-diffbox, .sp-box, .sp-plan, .sp-planx p, .sp-post, .sp-faq__i, .rc-mod', true]
+    ['.sp-diffbox, .sp-box, .sp-plan, .sp-planx p, .sp-post, .sp-faq__i, .su-c', true]
   ];
   var watched = [];
   groups.forEach(function (g) {
@@ -440,7 +440,7 @@
     all(diff, '.sp-wires').forEach(function (svg) {
       all(svg, 'path').forEach(function (p, k) {
         var q = p.cloneNode();
-        q.setAttribute('class', 'sp-pulse');
+        q.setAttribute('class', ('sp-pulse ' + (p.getAttribute('class') || '')).trim());
         q.setAttribute('pathLength', '100');
         q.style.setProperty('--d', k);
         svg.appendChild(q);

@@ -3,10 +3,12 @@ drawings, Before and after, the "One workspace" cards (tools/home_modules.py) an
 scripts are in assets/recook/. Used by tools/sample.py; there is nothing to run here."""
 import re
 
+import solution_art
+
 from home_modules import SECTION as WORKSPACE
 from shell import RC_V as V
 
-HOME_V = 16  # assets/recook/recook.css, which only the home page loads: raise it when that file changes
+HOME_V = 17  # assets/recook/recook.css, which only the home page loads: raise it when that file changes
 
 h = ""
 icon = lambda n: f'<svg class="i" aria-hidden="true"><use href="#{n}"/></svg>'
@@ -39,7 +41,7 @@ def build(page: str) -> str:
 def steps() -> None:
     global h
     # ---------- Head ----------
-    swap("</head>", f'<link rel="stylesheet" href="/assets/recook/recook.css?v={HOME_V}">\n<link rel="stylesheet" href="/assets/recook/modules.css?v={V}">\n</head>')
+    swap("</head>", f'<link rel="stylesheet" href="/assets/recook/recook.css?v={HOME_V}">\n<link rel="stylesheet" href="/assets/recook/workspace.css?v={V}">\n{solution_art.CSS}</head>')
     swap("</body>", f'<script src="/assets/recook/recook.js?v={V}" defer></script>\n</body>')
 
     # ---------- Hero ----------
@@ -80,16 +82,27 @@ def steps() -> None:
     assert count == 6, count
 
     # ---------- Before and after, side by side ----------
-    wires = lambda n: f'<svg class="sp-wires sp-wires--{6 if n == 4 else 3}" viewBox="0 0 120 {n * 44}" preserveAspectRatio="none" aria-hidden="true">' + "".join(f'<path d="M0 {n * 22} C60 {n * 22} 60 {22 + 44 * k} 120 {22 + 44 * k}"/>' for k in range(n)) + "</svg>"
+    # Every tool has two lines, one each way, with its arrow at the end it runs to. The lines are drawn from where they
+    # start, so the moving signals (assets/sample.js) run the right way; the way out comes first, then the way back.
+    def wires(on: bool) -> str:
+        out, back, tips = "", "", ""
+        for k in range(4):
+            y, z = 22 + 44 * k, 88 + (k - 1.5) * 26  # at the tool, at Claritia
+            out += f'<path d="M0 {z - 5} C60 {z - 5} 60 {y - 5} 120 {y - 5}"/>'
+            back += f'<path class="is-back" d="M120 {y + 5} C60 {y + 5} 60 {z + 5} 0 {z + 5}"/>'
+            tips += f'<i class="rc-tip" style="top:{y - 5}px"></i><i class="rc-tip rc-tip--back" style="top:{z + 5}px"></i>'
+        return f'<div class="rc-two" aria-hidden="true"><svg class="sp-wires sp-wires--{6 if on else 3}" viewBox="0 0 120 176" preserveAspectRatio="none">{out}{back}</svg>{tips if on else ""}</div>'
+
+    way = lambda back, words: f'<li{" class=is-back" if back else ""}><svg viewBox="0 0 28 10" aria-hidden="true"><path d="M1 5H26M22 1l4 4-4 4"/></svg>{words}</li>'
     to = lambda items: '<div class="sp-tos">' + "".join(f'<span class="sp-to"><img class="sp-lg" src="/assets/logos/{f}" alt="" width="18" height="18" loading="lazy"> {n}</span>' for f, n in items) + "</div>"
-    AIS = [("claude.svg", "Claude"), ("openai.svg", "ChatGPT"), ("slack.svg", "Slack"), ("hubspot.svg", "HubSpot")]
+    AIS = [("claude.svg", "Claude"), ("openai.svg", "ChatGPT"), ("slack.svg", "Slack"), ("salesforce.svg", "Salesforce")]
     swap(section("diff-h"), f'''<section class="sp-sec rc-ba" aria-labelledby="diff-h"><div class="sp-frame">
 <div class="sp-head"><h2 class="sp-h2" id="diff-h">The truly Agentic Marketing <span class="sp-tone">platform for your team</span></h2></div>
 <div class="sp-diff">
 <div class="sp-diffbox sp-diffbox--old"><p class="rc-ba__l">Before</p><h3>Your data sits in five places</h3>
-<div class="sp-diffrow"><div class="rc-five">{"".join(f"<span>{icon(i)}{n}</span>" for i, n in [("sp-mail", "Email"), ("sp-social", "Social"), ("sp-form", "Forms"), ("sp-flag", "Campaigns"), ("sp-chart", "Results")])}</div>{wires(4).replace("wires--6", "wires--3")}<span class="sp-block" aria-hidden="true">{icon("sp-x")}</span>{to(AIS)}</div></div>
-<div class="sp-diffbox"><p class="rc-ba__l rc-ba__l--on">After</p><h3>One place your AI can read</h3>
-<div class="sp-diffrow"><div class="rc-one"><svg aria-hidden="true"><use href="#mark"/></svg><b>Claritia</b></div>{wires(4)}{to(AIS)}</div></div>
+<div class="sp-diffrow"><div class="rc-five">{"".join(f"<span>{icon(i)}{n}</span>" for i, n in [("sp-mail", "Email"), ("sp-social", "Social"), ("sp-form", "Forms"), ("sp-flag", "Campaigns"), ("sp-chart", "Results")])}</div>{wires(False)}<span class="sp-block" aria-hidden="true">{icon("sp-x")}</span>{to(AIS)}</div><ul class="rc-ways">{way(0, "You copy the results out")}{way(1, "You paste the answers back in")}</ul></div>
+<div class="sp-diffbox"><p class="rc-ba__l rc-ba__l--on">After</p><h3>One place your AI can read and work in</h3>
+<div class="sp-diffrow"><div class="rc-one"><svg aria-hidden="true"><use href="#mark"/></svg><b>Claritia</b></div>{wires(True)}{to(AIS)}</div><ul class="rc-ways">{way(0, "Results, answers and new leads go out")}{way(1, "Drafts, forms and contacts come back")}</ul></div>
 </div></div></section>
 ''')
 

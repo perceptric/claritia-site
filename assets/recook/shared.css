@@ -129,9 +129,21 @@ body.rc-page main#main:has(.rc-hero) { padding-top: 0; }
 .rc-ba__l--on { background: var(--green-strong); color: #fff; }
 .rc-ba h3 { margin-top: 14px; font-size: 24px; line-height: 30px; font-weight: 500; letter-spacing: -.03em; color: var(--ink); }
 .rc-ba .sp-diffbox--old h3 { color: #5c625f; }
-.rc-ba .sp-diffrow { grid-template-columns: 148px minmax(0, 1fr) 112px; margin-top: 22px; }
+.rc-ba .sp-diffrow { grid-template-columns: 148px minmax(0, 1fr) 116px; margin-top: 22px; }
 .rc-ba .sp-wires { height: 176px; }
 .rc-ba .sp-tos { gap: 0; }
+/* Two lines for each tool: the way out in green, the way back in blue. Each arrow sits where its line ends. */
+.rc-two { position: relative; height: 176px; margin: 0 9px; }
+.rc-two .sp-wires { display: block; }
+.rc-two .sp-wires--6 .is-back { stroke: #9dbdf0; }
+.rc-tip { position: absolute; right: -9px; width: 0; height: 0; margin-top: -4px; border: 4px solid transparent; border-left: 7px solid var(--green-strong); border-right: 0; }
+.rc-tip--back { right: auto; left: -9px; border-left: 0; border-right: 7px solid #2f6fd6; }
+.sp-diff.is-in .sp-wires--6 .sp-pulse.is-back { stroke: #2f6fd6 !important; animation-delay: calc(var(--d, 0) * 320ms + 1.9s); }
+.rc-ways { display: flex; flex-wrap: wrap; gap: 6px 24px; margin: 20px 0 0; padding: 16px 0 0; border-top: 1px solid var(--line-light); list-style: none; font-size: 14px; line-height: 20px; color: var(--text); }
+.rc-ways li { display: flex; align-items: center; gap: 10px; }
+.rc-ways svg { flex: none; width: 28px; height: 10px; fill: none; stroke: var(--green-strong); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.rc-ways .is-back svg { stroke: #2f6fd6; transform: scaleX(-1); }
+.sp-diffbox--old .rc-ways { color: var(--meta); } .sp-diffbox--old .rc-ways svg { stroke: #a5aca8; }
 .rc-ba .sp-to { height: 44px; font-size: 15px; }
 .rc-ba .sp-to .sp-lg { width: 20px; height: 20px; }
 .rc-five { display: grid; gap: 6px; }

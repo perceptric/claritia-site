@@ -149,7 +149,7 @@ def checks() -> str:
 
 def triggers() -> str:
     items = [(i("form"), "A form is filled"), (i("link"), "A link is clicked"), (i("users"), "Joins a list"),
-             (lg("shopify"), "A Shopify order"), (lg("stripe"), "A Stripe sale"), (lg("calendly"), "A call is booked")]
+             (lg("shopify"), "A Shopify order"), (lg("stripe"), "A Stripe sale"), (lg("shopify"), "A cart is left")]
     body = "".join(f'<span class="ua-trig{" is-on" if n == 3 else ""}">{m}{t}</span>' for n, (m, t) in enumerate(items))
     return frame(f'<div class="ua-c ua-pad"><p class="ua-bar ua-bar--flat"><b>Start this workflow when…</b></p><div class="ua-trigs">{body}</div></div>')
 

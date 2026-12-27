@@ -149,10 +149,10 @@
     "short": "Keep HubSpot as your CRM",
     "icon": "repost",
     "title": "Claritia vs HubSpot: Features and Pricing",
-    "desc": "HubSpot is a CRM with a marketing suite. Claritia plans campaigns with an AI agent and syncs with HubSpot both ways, so you can keep it as your CRM.",
+    "desc": "HubSpot is a CRM with a marketing suite. Claritia plans campaigns with an AI agent and sends new leads to HubSpot, so you can keep it as your CRM.",
     "h1": "Claritia vs HubSpot:",
     "tone": "how they differ",
-    "lead": "HubSpot is a CRM with a marketing suite. Claritia plans and runs campaigns, and syncs with HubSpot both ways so it can stay your CRM.",
+    "lead": "HubSpot is a CRM with a marketing suite. Claritia plans and runs campaigns, and sends new leads to HubSpot, so it can stay your CRM.",
     "crumb": "HubSpot",
     "ask": "Is the HubSpot sync up to date?",
     "tools": 2,
@@ -201,7 +201,7 @@
      ],
      [
       "CRM",
-      "Use HubSpot, Salesforce or 10 other CRMs. Claritia syncs people and leads",
+      "Use HubSpot, Salesforce or 10 other CRMs. Claritia sends them every new lead",
       "HubSpot is the CRM"
      ],
      [
@@ -217,8 +217,8 @@
     "blocks": [
      [
       "repost",
-      "Two-way sync",
-      "People come in from HubSpot as they change, and new leads go out to it with owners."
+      "Leads go to HubSpot",
+      "Each new form answer creates or updates the contact in HubSpot, so it can stay your CRM."
      ],
      [
       "spark",

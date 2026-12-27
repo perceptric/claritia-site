@@ -114,11 +114,11 @@
      ],
      [
       "Can my team comment on the work?",
-      "Yes. Comment and @mention teammates on campaigns, tasks, pieces and docs."
+      "Yes. Comment and @mention teammates on campaigns, tasks, emails and docs."
      ],
      [
-      "Can my whole team use it?",
-      "Yes. Every plan comes with unlimited teammates at no extra cost."
+      "Can we see who’s working on what?",
+      "Yes. Each piece of a campaign has a date and a status, each task has an owner, and everyone sees the same calendar."
      ],
      [
       "Can we reuse a campaign that worked?",
@@ -361,8 +361,8 @@
       "Yes. Each workspace has its own brand book, voice and colors."
      ],
      [
-      "Can each client have their own brand?",
-      "Yes. Each workspace has its own brand, so every email, post and form matches the client."
+      "Can clients approve their own posts?",
+      "Yes. Invite them to their workspace, and they can approve each piece or send it back there."
      ],
      [
       "How many teammates can we add?",
@@ -1062,16 +1062,16 @@
       "Yes. Send an event from your app or through Segment, and a workflow can start from it."
      ],
      [
-      "Can I stop emails when someone pays?",
-      "Yes. Add a branch that checks a Stripe payment and skips the rest."
+      "Can the trial emails stop when someone pays?",
+      "Yes. Set a Stripe payment as the goal of the workflow, and it ends for that person as soon as they pay."
      ],
      [
       "Are there form templates for SaaS?",
       "Yes. There are {forms} ready-made SaaS forms. Start from one and change it in the editor or ask Claritia."
      ],
      [
-      "Can my whole team use it?",
-      "Yes. Every plan comes with unlimited teammates at no extra cost."
+      "Can Tia match the look of our product?",
+      "Yes. Tia reads the colors, fonts and wording from your site, so onboarding emails look like they belong to your app."
      ]
     ]
    },
@@ -1190,8 +1190,8 @@
       "Yes. There are {forms} ready-made ecommerce forms. Start from one and change it in the editor or ask Claritia."
      ],
      [
-      "Can my whole team use it?",
-      "Yes. Every plan comes with unlimited teammates at no extra cost."
+      "Can Tia use my product photos?",
+      "Yes. Add them to your library, and Tia can use them in your emails. For posts, you pick the photo yourself, and you can swap any of them before it goes out."
      ]
     ]
    },
@@ -1302,16 +1302,16 @@
       "Yes. Each workspace has its own brand, people and campaigns. Switch between them from the sidebar."
      ],
      [
-      "Can a form set who follows up?",
-      "Yes. Use the answers to set the owner and send the lead to your CRM."
+      "What happens when someone sends a brief?",
+      "They get a reply right away, your team gets a message in Slack, and a contact is created in your CRM."
      ],
      [
       "Are there form templates for agency?",
       "Yes. There are {forms} ready-made agency forms. Start from one and change it in the editor or ask Claritia."
      ],
      [
-      "Can my whole team use it?",
-      "Yes. Every plan comes with unlimited teammates at no extra cost."
+      "Can I bring a form a client designed in ChatGPT?",
+      "Yes. Paste it in, and Claritia turns it into a working form that it hosts for you."
      ]
     ]
    },
@@ -1426,8 +1426,8 @@
       "Yes. There are {forms} ready-made consulting forms. Start from one and change it in the editor or ask Claritia."
      ],
      [
-      "Can my whole team use it?",
-      "Yes. Every plan comes with unlimited teammates at no extra cost."
+      "Can Tia turn one article into a week of posts?",
+      "Yes. Give her the article, and she writes a version for each network, plus a short email for your list."
      ]
     ]
    },
@@ -1542,8 +1542,8 @@
       "Yes. There are {forms} ready-made healthcare forms. Start from one and change it in the editor or ask Claritia."
      ],
      [
-      "Can my whole team use it?",
-      "Yes. Every plan comes with unlimited teammates at no extra cost."
+      "Who approves what our clinic sends?",
+      "You do. Tia writes the drafts, and a person at your clinic reads and approves them first."
      ]
     ]
    },
@@ -1658,8 +1658,8 @@
       "Yes. There are {forms} ready-made real estate forms. Start from one and change it in the editor or ask Claritia."
      ],
      [
-      "Can my whole team use it?",
-      "Yes. Every plan comes with unlimited teammates at no extra cost."
+      "How long does a new listing take?",
+      "Give Tia the address and what makes the home special, and add your photos. You’ll have the page, the posts and the email to look over in a few minutes."
      ]
     ]
    },
@@ -1774,8 +1774,8 @@
       "Yes. There are {forms} ready-made education forms. Start from one and change it in the editor or ask Claritia."
      ],
      [
-      "Can my whole team use it?",
-      "Yes. Every plan comes with unlimited teammates at no extra cost."
+      "Can families pay for a course in the form?",
+      "Yes, on every paid plan. Connect Stripe, Square or PayPal, and they pay in the same form they sign up with."
      ]
     ]
    },
@@ -1878,8 +1878,8 @@
     ],
     "faq": [
      [
-      "Can each inquiry go to the right person?",
-      "Yes. Use the practice area answer to set the owner and send the lead to your CRM."
+      "Can the form ask different questions for each kind of case?",
+      "Yes. The form shows the questions that fit the first answer, so a tenant never sees the questions about a will."
      ],
      [
       "Can I send a reply email right away?",
@@ -1890,8 +1890,8 @@
       "Yes. There are {forms} ready-made legal forms. Start from one and change it in the editor or ask Claritia."
      ],
      [
-      "Can my whole team use it?",
-      "Yes. Every plan comes with unlimited teammates at no extra cost."
+      "Will Tia give legal advice in our name?",
+      "No. Tia drafts plain explanations from what you give her, and a lawyer reads each one before it goes out."
      ]
     ]
    },
@@ -2006,8 +2006,8 @@
       "Yes. There are {forms} ready-made fitness forms. Start from one and change it in the editor or ask Claritia."
      ],
      [
-      "Can my whole team use it?",
-      "Yes. Every plan comes with unlimited teammates at no extra cost."
+      "Can members pay for a class in the form?",
+      "Yes, on every paid plan. Connect Stripe, Square or PayPal, and the class is paid for when they sign up."
      ]
     ]
    },
@@ -2104,8 +2104,8 @@
     ],
     "faq": [
      [
-      "Does Claritia sync both ways with HubSpot?",
-      "Yes. People come in from HubSpot and new leads go out to it."
+      "Can new leads go to HubSpot?",
+      "Yes. When someone fills in your form, Claritia creates or updates the contact in HubSpot with their answers."
      ],
      [
       "Can I see which campaign a lead came from?",
@@ -2116,8 +2116,8 @@
       "Yes, on Scale. Leads, contacts and accounts sync both ways every 5 minutes."
      ],
      [
-      "Can my whole team use it?",
-      "Yes. Every plan comes with unlimited teammates at no extra cost."
+      "Can sales hear about a serious lead right away?",
+      "Yes. A workflow can check the answers, like company size, and post the lead in Slack or Microsoft Teams."
      ]
     ]
    },
@@ -2224,16 +2224,16 @@
       "Yes. Try Claritia free for 30 days with no card. The trial has unlimited forms, unlimited teammates and 100 AI credits."
      ],
      [
-      "Can I thank each new member by email?",
-      "Yes. A workflow can send a thank-you email as soon as the form is filled."
+      "Can every donor get a thank-you by email?",
+      "Yes. A workflow writes to each person as soon as they give, with their name and what they gave to."
      ],
      [
       "Are there form templates for nonprofit?",
       "Yes. There are {forms} ready-made nonprofit forms. Start from one and change it in the editor or ask Claritia."
      ],
      [
-      "Can my whole team use it?",
-      "Yes. Every plan comes with unlimited teammates at no extra cost."
+      "Can volunteers help with the marketing?",
+      "Yes. Teammates are free on every plan, so you can invite anyone who’d like to write, check or approve."
      ]
     ]
    },
@@ -2348,8 +2348,8 @@
       "Yes. Share a form link or a QR code that opens the signup form."
      ],
      [
-      "Can my whole team use it?",
-      "Yes. Every plan comes with unlimited teammates at no extra cost."
+      "Can we collect requests for private parties?",
+      "Yes. Describe the form, with the date, the number of guests and any allergies. Claritia builds it, hosts it and replies to each request."
      ]
     ]
    }
@@ -2479,8 +2479,8 @@
       "Yes. Save the campaign as a template and start the next launch from it."
      ],
      [
-      "Can my whole team use it?",
-      "Yes. Every plan comes with unlimited teammates at no extra cost."
+      "Does the plan include the blog post?",
+      "Yes. Add it to the plan with its date, next to the emails and posts. Tia writes it for you when your blog is connected through Arrowsterr."
      ]
     ]
    },
@@ -2590,8 +2590,8 @@
       "1,000 in the 30-day free trial, then 10,000 a month on Growth, 50,000 on Pro and 200,000 on Scale. Extra packs start at $10 a month for 10,000 more."
      ],
      [
-      "Can my whole team use it?",
-      "Yes. Every plan comes with unlimited teammates at no extra cost."
+      "Can I use the form I already have?",
+      "Yes. Point Claritia at the form on your site, or bring one you designed in ChatGPT, and the follow-up starts when someone sends it."
      ]
     ]
    },
@@ -2712,8 +2712,8 @@
       "Yes. Social analytics shows reach and engagement for each post and network."
      ],
      [
-      "Can my whole team use it?",
-      "Yes. Every plan comes with unlimited teammates at no extra cost."
+      "Can I change a post before it goes out?",
+      "Yes. Edit the words, the photo or the time, or ask Tia for another version. Nothing goes out until you approve it."
      ]
     ]
    },
@@ -2823,8 +2823,8 @@
       "250 in the 30-day free trial, then 2,000 a month on Growth, 10,000 on Pro and no limit on Scale."
      ],
      [
-      "Can my whole team use it?",
-      "Yes. Every plan comes with unlimited teammates at no extra cost."
+      "Can I bring a form I designed in ChatGPT?",
+      "Yes. Paste it in and Claritia makes it work: it hosts the form, saves each answer and starts your welcome emails."
      ]
     ]
    },
@@ -2949,8 +2949,8 @@
       "Yes. Everyone who filled the form is saved, so the follow-up goes to them."
      ],
      [
-      "Can my whole team use it?",
-      "Yes. Every plan comes with unlimited teammates at no extra cost."
+      "Can people who missed it get a different email?",
+      "Yes. Import the list of who joined, and Tia writes one email for them and another for everyone else."
      ]
     ]
    },
@@ -3056,8 +3056,8 @@
       "Sending to people who never open can hurt how many of your emails reach inboxes."
      ],
      [
-      "Can my whole team use it?",
-      "Yes. Every plan comes with unlimited teammates at no extra cost."
+      "Do I have to offer a discount?",
+      "No. Tia can start with a simple, friendly note. You decide if there’s an offer, and how big it is."
      ]
     ]
    },
@@ -3166,8 +3166,8 @@
       "Yes. Ask how a campaign did, and Claritia reads the numbers and answers."
      ],
      [
-      "Can my whole team use it?",
-      "Yes. Every plan comes with unlimited teammates at no extra cost."
+      "Where do the numbers in the report come from?",
+      "From the emails, posts, forms and campaigns you run in Claritia. Tia adds what changed and what she’d do next."
      ]
     ]
    },
@@ -3177,10 +3177,10 @@
     "short": "Bring your lists and keep your CRM",
     "icon": "in",
     "title": "Switch From Mailchimp, Kit, beehiiv or HubSpot",
-    "desc": "Move your lists from Mailchimp, Kit or beehiiv with tags and unsubscribes, and sync HubSpot both ways.",
+    "desc": "Move your lists from Mailchimp, Kit or beehiiv with tags and unsubscribes, and send new leads to HubSpot.",
     "h1": "Move to Claritia",
     "tone": "without losing anyone",
-    "lead": "Move your lists from Mailchimp, Kit or beehiiv with tags and unsubscribes, and sync HubSpot both ways.",
+    "lead": "Move your lists from Mailchimp, Kit or beehiiv with tags and unsubscribes, and send new leads to HubSpot.",
     "crumb": "Move",
     "ask": "Which lists came over from Mailchimp?",
     "tools": 2,
@@ -3265,7 +3265,7 @@
      ],
      [
       "Can I keep using HubSpot?",
-      "Yes. HubSpot syncs both ways, so it stays your CRM."
+      "Yes. It stays your CRM, and Claritia sends every new lead to it."
      ],
      [
       "Can I import a file instead?",
@@ -3274,6 +3274,10 @@
      [
       "What if the move stops halfway?",
       "It picks up where it stopped. Each page of people is saved before the next one is read."
+     ],
+     [
+      "Can Tia rebuild the emails I have now?",
+      "Yes. Paste in the ones you still use, and she makes them again in your brand, with text and images you can edit."
      ]
     ]
    }
@@ -3494,8 +3498,8 @@
       "50,000 emails, 5,000 AI credits and 10,000 form submissions a month, 15 social accounts, emails from your own domain, a custom tracking domain and inbox health."
      ],
      [
-      "Do teammates cost extra?",
-      "No. Every plan has unlimited teammates."
+      "Can a new colleague write in our voice?",
+      "Yes. Your brand book is in the workspace, so Tia’s first draft sounds like you, whoever asks for it."
      ],
      [
       "Can I get alerts in Slack?",

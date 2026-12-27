@@ -11,14 +11,17 @@ import re
 
 import app_ui
 import connect
+import integrations
 import kit
 import nav
 import people
 import sample
 import shell
+import solution_art
 import solutions_plus as plus
 import ui_art
 import windows
+from solution_uses import USES
 
 ROOT = shell.ROOT
 # (folder, data file, the first word of the breadcrumb)
@@ -27,7 +30,7 @@ DATA = {folder: json.loads((ROOT / "tools" / src).read_text()) for folder, src, 
 CSS = ('<link rel="stylesheet" href="/assets/sample.css?v=22">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=9">\n' + app_ui.CSS +
        '<link rel="stylesheet" href="/assets/pages.css?v=14">\n<link rel="stylesheet" href="/assets/ui-art.css?v=9">\n'
        f'<link rel="stylesheet" href="/assets/recook/workspace.css?v={shell.RC_V}">\n')
-JS = '<script src="/assets/sample.js?v=11" defer></script>\n'
+JS = '<script src="/assets/sample.js?v=12" defer></script>\n'
 i, lg, tag = sample.i, sample.lg, sample.tag
 esc = lambda s: html.escape(s, quote=True)
 
@@ -136,30 +139,30 @@ IND_ICON = {"saas": "grid", "ecommerce": "heart", "agency": "users", "consulting
 
 # The industry tabs: what Claritia does there, three wins, and the page it links to.
 IND_TAB = {
-    "saas": ("Turn free trials into paying customers. Claritia writes your onboarding emails, posts every launch and books demos from your site.",
-             ["Onboarding emails that get people set up", "A post for every feature you ship", "Demo forms that fill your calendar"]),
-    "ecommerce": ("Sell more of what you already make. Claritia writes emails with your products and photos, and brings back shoppers who left their cart.",
-                  ["Welcome emails with a first-order code", "Cart reminders that win back sales", "Launch emails for every new product"]),
-    "agency": ("Run every client from one place. Each client gets their own brand, and your team plans a month of posts in an afternoon.",
-               ["A workspace for every client", "A month of posts in every client’s voice", "Reports clients can open on their own"]),
-    "consulting": ("Keep your calendar full of good calls. Claritia shares your ideas each week and turns readers into booked calls.",
-                   ["A booking form on your site in minutes", "Posts that show what you know", "Follow-up emails after every call"]),
-    "healthcare": ("Fill your schedule with new patients. People book online, get a reminder and come back for their next visit.",
-                   ["New patient booking forms", "Reminders so fewer people miss visits", "Check-up emails that bring patients back"]),
-    "real-estate": ("Book more showings with less effort. Every listing gets its own page, posts and a tour form that sends buyers your way.",
-                    ["A tour form for every listing", "Posts for open houses and new listings", "Emails that keep buyers in touch"]),
-    "education": ("Fill every class and course. Students sign up online and hear from you before day one.",
-                  ["Sign-up forms for every class", "Welcome emails for new students", "Posts that bring in the next group"]),
-    "legal": ("Get more of the right cases. People ask for a review online, and a lawyer gets every request right away.",
-              ["Private case review forms", "Every request sent to the right lawyer", "Emails that answer common questions"]),
-    "fitness": ("Bring in new members and keep them coming. Claritia runs your challenges, class posts and free-week emails.",
-                ["Free-week emails that turn into memberships", "Posts for every class and challenge", "Sign-up forms for new members"]),
-    "b2b-services": ("Turn what you know into new clients. Claritia launches your reports and guides, and follows up with every reader.",
-                     ["Download pages for reports and guides", "A launch plan for every piece", "Follow-ups for every new lead"]),
-    "nonprofits": ("Raise more and keep donors close. Thank every donor, show them the good they did and invite them back.",
-                   ["Thank-you emails for every gift", "Stories that show your impact", "Volunteer and event sign-ups"]),
-    "restaurants": ("Fill more tables every week. Share your specials, run tasting nights and bring regulars back.",
-                    ["Posts for this week’s specials", "Booking forms for events", "Emails that bring regulars back"]),
+    "saas": ("Describe a release and get the whole timeline: the changelog post, the emails and the social posts. Tia also writes to each new trial, based on what they’ve done in your app.",
+             ["Onboarding emails in the style of your product", "A launch plan for every feature you ship", "Demo requests in your CRM, with every answer"]),
+    "ecommerce": ("Tell Tia what’s new in the shop. She designs the email with your own photos, writes the posts and brings back people who left something in their cart.",
+                  ["A launch plan for every drop and sale", "Cart reminders for your Shopify store", "A quiz or waitlist form, hosted for you"]),
+    "agency": ("Your own marketing waits behind every client’s. Tia keeps your case studies, posts and inquiry form going, in between everything else.",
+               ["Finished projects turned into posts", "A reply to every new brief in a minute", "A report on where good inquiries come from"]),
+    "consulting": ("What you explained to one client this week can reach a hundred others. Tia turns it into posts, a newsletter and a guide, and follows up with the people who read it.",
+                   ["A week of posts from one idea", "A guide with a form that hands it over", "Emails that depend on what they asked"]),
+    "healthcare": ("Tia writes checkup reminders, health tips and replies to new patients in your clinic’s calm voice. Someone at your clinic reads them first.",
+                   ["A request form for new patients", "Reminders when a checkup is due", "Seasonal advice for each network"]),
+    "real-estate": ("Give Tia an address and the photos. She makes the page, the posts and the email to buyers, then writes back to each person who’d like to see it.",
+                    ["A launch plan for every listing", "A tour request form on its own page", "Different emails for buyers and sellers"]),
+    "education": ("Tia plans enrollment from the first post to the first day, and answers the questions families always ask, before they have to.",
+                  ["Sign-up forms families finish on a phone", "Welcome emails that say what to bring", "A plan for every open day and new term"]),
+    "legal": ("People look for answers before they look for a lawyer. Tia explains the common questions in plain words, and your intake form asks the right ones back.",
+              ["An intake form that adapts to the case", "A reply that says what happens next", "Plain articles and posts you approve first"]),
+    "fitness": ("Tia fills the quiet classes, walks new people through their free week and writes to members you haven’t seen for a while.",
+                ["A free-week email series", "Posts for every class and challenge", "A friendly note to people who stopped coming"]),
+    "b2b-services": ("Tia turns what your team knows into guides, posts and emails. When a serious company answers, sales hears about it in Slack.",
+                     ["A launch plan for every guide", "Follow-ups that depend on company size", "A report that names the piece that worked"]),
+    "nonprofits": ("Tia plans the appeal, thanks each donor by name and finds people for Saturday, so your story gets told in busy weeks too.",
+                   ["A thank-you for every gift, right away", "Donation and volunteer forms, hosted for you", "An appeal planned from first post to last"]),
+    "restaurants": ("Tell Tia what’s on tonight. She posts it before people decide where to eat, and writes to the regulars who’d like it.",
+                    ["Tonight’s special on every channel", "A request form for parties and big tables", "Emails that bring regulars back"]),
 }
 
 
@@ -182,7 +185,7 @@ def industries(current: str = "") -> str:
     return f"""<section class="sp-sec sp-sec--bg pg-indsec" aria-labelledby="ind-h">
 <div class="sp-frame">
 <div class="sp-head pg-indhead"><h2 class="sp-h2" id="ind-h">Made for your industry. <span class="sp-tone">See it in yours.</span></h2>
-<p class="sp-lead">Clinics, gyms, law firms and online shops all grow with Claritia. Pick yours and watch it work.</p></div>
+<p class="sp-lead">A clinic and a gym don’t market themselves the same way, so Tia doesn’t treat them alike. Pick yours and watch her work.</p></div>
 <div class="pg-itabs-w"><div class="pg-itabs" role="tablist" style="--cols:{-(-len(items) // 2)}" aria-label="Industries">{"".join(tabs)}</div></div>
 <div class="pg-ipanes">{"".join(panes)}</div>
 </div>
@@ -195,17 +198,16 @@ new IntersectionObserver((e,o)=>{{if(e[0].isIntersecting){{load(t.findIndex(b=>b
 </section>"""
 
 
-def mcp_sec() -> str:
+def mcp_sec(ask: str, doing: str, reply: str, draft) -> str:
     """Use Claritia from Claude, ChatGPT or any agent: the words on the left, a chat in Claude doing the work on the right."""
     logos = "".join(f'<a class="pg-agent" href="/platform/mcp/"><img src="/assets/logos/{n}.svg" alt="" width="28" height="28">{esc(label)}</a>' for n, label in sample.AGENTS)
-    draft = [("Subject", "Spring sale starts Monday"), ("Button", "Shop the sale"), ("Goes to", "Not picked yet"), ("Status", "Draft, test sent")]
     rows = "".join(f'<li><small>{esc(n)}</small><b>{esc(t)}</b></li>' for n, t in draft)
-    demo = f"""<div class="pg-chat" aria-label="Claude writing an email in Claritia">
+    demo = f"""<div class="pg-chat" aria-label="Claude working in Claritia">
 <div class="pg-chat__top"><img src="/assets/logos/claude.svg" alt="" width="20" height="20"><b>Claude</b><span class="pg-chat__on"><i></i>Claritia connected</span></div>
 <div class="pg-chat__body">
-<div class="pg-cm pg-cm--me"><p>Write an email about our spring sale and send me a test.</p><img src="/assets/demo/women-44.jpg" alt="" width="28" height="28"></div>
-<div class="pg-cm pg-cm--tool"><img src="/assets/brand/claritia-mark.svg" alt="" width="18" height="18"><span>Claritia is writing your email</span><em class="pg-cm__spin"></em><em class="pg-cm__ok">{i("check")}Done</em></div>
-<div class="pg-cm pg-cm--ai"><img src="/assets/logos/claude.svg" alt="" width="22" height="22"><div><p>Your draft is ready and a test is in your inbox. Nothing goes to customers until you say so.</p>
+<div class="pg-cm pg-cm--me"><p>{esc(ask)}</p><img src="/assets/demo/women-44.jpg" alt="" width="28" height="28"></div>
+<div class="pg-cm pg-cm--tool"><img src="/assets/brand/claritia-mark.svg" alt="" width="18" height="18"><span>{esc(doing)}</span><em class="pg-cm__spin"></em><em class="pg-cm__ok">{i("check")}Done</em></div>
+<div class="pg-cm pg-cm--ai"><img src="/assets/logos/claude.svg" alt="" width="22" height="22"><div><p>{esc(reply)}</p>
 <ul class="pg-cm__posts">{rows}</ul></div></div>
 </div>
 <div class="pg-chat__in"><span>Reply to Claude…</span><i>{i("arrow")}</i></div>
@@ -318,37 +320,27 @@ def product(p: dict, folder: str, top: str) -> str:
     return head + shell.body(main, JS, cls="home sp-page")
 
 
-def sol_cards(p: dict, x: dict) -> str:
-    """Six picture cards for a Solutions page, from the scenes in tools/ui_art.py."""
-    def card(key: str) -> str:
-        h, t = plus.CARDS[key]
-        return f'<div class="sp-box pg-box pr-also pr-also--art">{ui_art.ART[key]()}<h3>{esc(h)}</h3><p>{esc(t)}</p></div>'
-    return f"""<section class="sp-sec sp-sec--bg" aria-labelledby="get-h">
-<div class="sp-frame">
-<div class="sp-head"><h2 class="sp-h2" id="get-h">Everything you need, <span class="sp-tone">in one place</span></h2><p class="sp-lead">Built for {esc(p["name"].lower() if p["name"] not in ("SaaS",) else p["name"])}, from the first idea to the last sale.</p></div>
-<div class="pg-grid">{"".join(card(k) for k in x["cards"])}</div>
-</div>
+def sol_five(x: dict) -> str:
+    """The five cards: campaign, email, social, form and report, each about this page's own business."""
+    h, tone = x["h"]
+    return f"""<section class="sp-sec sp-sec--bg su-sec" aria-labelledby="five-h">
+<div class="sp-frame"><div class="sp-head"><h2 class="sp-h2" id="five-h">{esc(h)} <span class="sp-tone">{esc(tone)}</span></h2><p class="sp-lead">{esc(x["lead"])}</p></div></div>
+{solution_art.cards(x)}
 </section>"""
 
 
-# The moving drawing that fits each step of the week, by the picture tools/solutions_plus.py names for it
-SCENE = {"cal": "plan", "camp_link": "plan", "ai_week": "plan", "workspace": "plan", "social_cal": "plan", "tasks": "plan", "brand": "learn", "versions": "learn", "prompt_email": "learn", "mail_brand": "learn", "template": "learn", "prompt_form": "collect",
-         "crosspost": "attract", "besttime": "attract", "inbox": "attract", "queue": "attract", "siteform": "collect", "leads": "collect", "payments": "collect", "logic": "collect", "imports": "collect",
-         "followup": "nurture", "flow": "nurture", "triggers": "nurture", "inbox_land": "nurture", "results": "measure", "form_stats": "measure", "social_stats": "measure", "clicks": "measure", "engaged": "measure"}
+def sol_uses(p: dict, x: dict) -> str:
+    """Three things to do with it, each with a moving picture, laid out like an integration page."""
+    rows = "".join(integrations.use_row(n, p["slug"], *u) for n, u in enumerate(x["uses"]))
+    return f'<section class="sp-sec pr-secs iv-secs" style="--iv:{x["color"]}" aria-label="What {esc(p["name"])} can do with Claritia"><div class="sp-frame">{rows}</div></section>'
 
 
 def sol_week(x: dict) -> str:
-    used, steps = [], []
-    for d, h, t, art in x["week"]:
-        f = SCENE.get(art, "plan")
-        if f in used:  # three different drawings
-            f = next(k for k in ("plan", "attract", "nurture", "measure", "learn") if k not in used)
-        used.append(f)
-        steps.append((f, h, t, d))
-    li = "".join(f'<li>{kit.fig(f)}<p class="rc-scenes__d">{esc(d)}</p><h3>{esc(h)}</h3><p>{esc(t)}</p></li>' for f, h, t, d in steps)
+    h, tone, days = x["week"]
+    li = "".join(f'<li>{kit.fig(f)}<p class="rc-scenes__d">{esc(d)}</p><h3>{esc(t)}</h3><p>{esc(w)}</p></li>' for d, t, w, f in days)
     return f"""<section class="sp-sec rc-scenes" aria-labelledby="wk-h">
 <div class="sp-frame">
-<div class="sp-head rc-head"><h2 class="sp-h2" id="wk-h">A week <span class="sp-tone">with Claritia</span></h2></div>
+<div class="sp-head rc-head"><h2 class="sp-h2" id="wk-h">{esc(h)} <span class="sp-tone">{esc(tone)}</span></h2></div>
 <ol class="rc-scenes__l">{li}</ol>
 </div>
 </section>"""
@@ -364,27 +356,32 @@ def more(keys) -> dict:
         to = windows.HOME[k]
         if to not in links.values():
             links[k] = to
-    return {k: (f"See {NAMES.get(t) or plus.PRODUCTS[t][0]}", f"/platform/{t}/") for k, t in links.items()}
+    return {k: (f"See {NAMES.get(t) or plus.PRODUCTS[t]}", f"/platform/{t}/") for k, t in links.items()}
 
 
 def solution(p: dict, group: dict, folder: str, top: str) -> str:
-    """A Solutions page: hero, what it works with, three app windows, the green band, six picture cards, a week with
-    Claritia in moving drawings, your AI chat, the industries, questions and the envelope."""
-    me = people.SOLUTIONS[p["slug"]]
-    x = plus.PAGES[p["slug"]]
-    p = dict(p, h1=x["h1"], tone=x["tone"], lead=x["lead"], desc=x["lead"], anim=x["anim"], anim_alt=plus.ANIM_ALT[x["anim"]])
-    if (ROOT / "assets/heroes/v" / f'{p["slug"]}.html').exists():  # this industry's own version of the animation
+    """A Solutions page: hero, what it works with, the five cards, three uses, the green band, a week, your AI chat, the
+    industries, questions and the envelope. Its words and pictures are its own (tools/solution_uses/)."""
+    me, x = people.SOLUTIONS[p["slug"]], USES[p["slug"]]
+    anim_name, h1, tone, lead = plus.PAGES[p["slug"]]
+    p = dict(p, h1=h1, tone=tone, lead=lead, desc=lead, anim=anim_name, anim_alt=plus.ANIM_ALT[anim_name])
+    if (ROOT / "assets/heroes/v" / f'{p["slug"]}.html').exists():  # this page's own version of the animation
         p["anim"] = f'v/{p["slug"]}'
     main = f"""{sample.ICONS}{app_ui.SYMBOLS}
 <div class="sp">
 {hero(p, group["name"], top, me, folder)}
 {works(p)}
-{plus.in_words_of(p["slug"], windows.rows(me["rows"], "Claritia at work", more(me["rows"])) + kit.band(*me["band"]) + sol_cards(p, x) + sol_week(x) + mcp_sec())}
+{sol_five(x)}
+{sol_uses(p, x)}
+{kit.band(*me["band"])}
+{sol_week(x)}
+{mcp_sec(*x["mcp"])}
 {industries(p["slug"])}
 {faq(p)}
 {kit.end(who=(me["who"][0][0], me["who"][1][0]))}
 </div>"""
-    head = shell.head(p["title"], p["desc"], f'/{folder}/{p["slug"]}', CSS + faq_ld(p))
+    css = CSS + f'<link rel="stylesheet" href="/assets/integrations.css?v={integrations.IX_V}">\n' + solution_art.CSS
+    head = shell.head(p["title"], p["desc"], f'/{folder}/{p["slug"]}', css + faq_ld(p))
     return head + shell.body(main, JS, cls="home sp-page")
 
 
