@@ -281,7 +281,7 @@ body.rc-page main#main:has(.rc-hero) { padding-top: 0; }
   .rc-ba { padding-top: 64px; padding-bottom: 64px; }
   .rc-ba .sp-diff { grid-template-columns: minmax(0, 1fr); }
   .rc-ba .sp-diffbox { padding: 22px 20px 24px; }
-  .rc-ba .sp-diffrow { grid-template-columns: 124px minmax(0, 1fr) 104px; }
+  .rc-ba .sp-diffrow { grid-template-columns: 124px minmax(0, 1fr) 110px; }
   .sp-hero { padding-top: calc(var(--sp-head) + 20px); }
   .sp-hero .sp-h1 { font-size: 38px; line-height: 44px; }
   .sp-h1 .sp-green.sp-rot { max-width: 100%; padding: 1px 12px 4px; border-radius: 13px; font-size: clamp(22px, 7vw, 30px); line-height: 40px; min-height: 0; height: 45px; }
