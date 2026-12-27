@@ -1,370 +1,358 @@
 ---
 title: 8 Best AI Agents for Small Business Marketing (2027)
-description: Compare eight AI agents for small business by the job they do, what each can finish alone, where it stops for your approval, and what it costs in 2027.
+description: Compare 8 AI agents for small business in 2027: which job each one takes off you, what it does without asking, where it stops, and what it costs.
 category: AI
 kind: workflow
 date: 2027-01-28
 ---
 
-An AI agent is software that takes a goal from you and works through the steps by itself, using your other apps where it needs to. A chatbot gives you an answer, and you do something with it. An agent does the next part too. It can read the message, look up the booking, write the reply and, if you allow it, send it.
+At some point this year, somebody who doesn't run a business will tell you to "just get an AI agent for that." They'll say it at a barbecue. They won't say which one, or what happens when it emails a customer the wrong price.
 
-For a small business, that is both the attraction and the worry. The owner usually has more small jobs than hours, so handing some of them over would help. But an agent that can act for you can also make a mistake for you, in front of your customers, and you may not notice until one of them complains.
+You'd be right to want help, though. If you run something small, you're probably also its marketing department, and that department meets on Sunday night, if at all.
 
-The way to get the benefit without that risk is to choose the jobs carefully. The best ones to hand over repeat often, are quick to check and are easy to undo. Drafting a reply to a routine email fits that description. Sending a price change to 3,000 people doesn't, at least until the agent has handled plenty of smaller jobs correctly.
+The hard part is that these products have almost nothing in common. One picks up the phone. Another sorts your inbox, and a third will happily post to seven social networks without showing you a word. They're all called AI agents, so you can't choose by the name. You choose by the job, and then by how much you want it to do while you aren't looking.
 
-This guide starts with a simple way to decide how much an agent may do. It then compares eight agents on what they finish alone, where they wait for you and what they cost, and it ends with a set of rules you can copy. It's written for owners who don't have a technical team.
+So that's how this list works. We read every company's website and pricing page on December 22, 2026, and for each of the 8 we'll tell you the job we'd give it and the job we wouldn't. Claritia is our product. It's first because the job most owners never get to is telling people their news, and that's what we made it for. It can't answer a phone, and two others on this list are better at an overflowing inbox or a booking sheet.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to hand over the campaign work and keep the final approval.
+## What Is an AI Agent?
 
-## Key takeaways
+An AI agent is software you give a goal to, and it works out the steps and does them. You don't have to spell out every one.
 
-- Match an agent to one job first. Lindy suits an inbox, Marblism can answer phone calls, and [Claritia](/platform/ai) handles campaigns.
-- Agents differ most in when they stop. Sintra and Claritia wait for your approval before posting. Marblism's pages describe work that goes out by itself.
-- Zapier and n8n move information between apps. You build the path, and they follow it.
-- Gumloop and Relevance AI don't publish a price, so they suit companies that are ready for a sales call.
-- Start any agent on drafts only. Allow more after you've checked about two weeks of its work.
+It's easier to see next to a chatbot. Ask a chatbot for an email about your summer course and you'll get a nice email, which you then copy, paste, fix, schedule and forget to send. An agent writes it, puts it in your email tool and picks a day. Some then wait for you. Some don't.
 
-## How much to let an AI agent do
+For marketing, the ones you'll meet can usually do a few of these:
 
-Let an agent do as much as you could easily undo. A wrong line in a spreadsheet takes a second to fix, so it doesn't matter much if an agent gets one wrong. A wrong email to your whole list can't be recalled, so a person should read it first.
+- Write emails, social posts and articles
+- Post or send them, with or without your OK
+- Answer messages or calls
+- Copy details from one app to another
 
-It's best to decide this before you look at any products. A demo shows the agent on a good day, with clear questions and correct answers, and it makes you want to hand over everything. Your own week has unclear questions in it, and customers who are upset. If you've already decided which jobs an agent may finish and which it may only prepare, the demo can't change your mind.
+## Why Would a Small Business Use One?
 
-We find it useful to think of four steps, each with a little more freedom than the one before. Every job in your business can sit on one of them:
+- **The marketing keeps losing.** Customers come first, then the accounts, then whatever broke. By the time you'd write the newsletter, it's ten at night.
+- **It's the starting that's hard.** Fixing a draft that's nearly right takes five minutes. A blank page can take three weeks.
+- **Some jobs were never worth your time.** Typing the same name into a calendar, a spreadsheet and a group chat, for example.
 
-| Step | The agent may | Good for | Example |
-|---|---|---|---|
-| 1. Look | Read and report back | Your first week | "List the reviews we haven't answered" |
-| 2. Draft | Write it, then stop | Anything a customer will read | A reply to a refund request |
-| 3. Act after approval | Send or post once you approve | Emails, posts, ads | Friday's newsletter |
-| 4. Act alone | Finish without asking | Small, repeated, reversible jobs | Adding a new lead to a sheet |
+You can also wait. If you add up the hours a week you'd hand over and it comes to less than two, a free [AI marketing tool](/blog/ai-marketing-tools) and a quiet Sunday will do.
 
-The difference between steps 2 and 3 is who presses the button. On step 2, the agent gives you a draft, and you copy it, change it and send it yourself. On step 3, the draft is already in place, and it goes out as soon as you approve it. Step 3 saves more time, but you need to trust the drafts enough that approving them doesn't become a habit you stop thinking about.
+## The 8 Best AI Agents for Small Business in 2027
 
-A job doesn't have to stay where it starts. It can move up once the work has been right for a while, much as a new employee earns more responsibility:
+### Quick match
 
-:::steps
-title: How a job moves up
-search | Look | You check what it found
-pen | Draft | You correct the wording
-check | Act after approval | You approve, then it sends
-bolt | Act alone | You review it once a week
-:::
+| What you'd love to stop doing | Start with |
+|---|---|
+| Writing the emails, the posts and the sign-up form | [Claritia](#1-claritia) |
+| Digging through your inbox every morning | [Lindy](#2-lindy) |
+| Missing calls | [Marblism](#3-marblism) |
+| Thinking of something to post | [Sintra](#4-sintra) |
+| Typing the same thing into three places | [Zapier](#5-zapier) |
+| Nothing, you'd like to build one yourself | [n8n](#6-n8n) |
+| You have 50 people and a process | [Gumloop](#7-gumloop) or [Relevance AI](#8-relevance-ai) |
 
-If you aren't sure where a job belongs, ask three questions about it. If this goes wrong, who sees it? How long would it take to put right? And would I notice?
+To make it real, we'll take a driving school through the list. Three instructors, three cars, and the owner is one of the three. She has the email addresses of 900 past students, a summer crash course starting June 21, and a phone that only ever rings while a seventeen-year-old is attempting a roundabout.
 
-The first two are about the size of a mistake, and they explain why most marketing belongs on step 2 or 3. An email or a post reaches many people at once, and it can't be taken back once they've read it. Work behind the scenes, such as updating a sheet, is safer on step 4.
-
-The third question is the one people forget, and it deserves the most weight. When an agent writes a strange email, you'll hear about it. When it puts leads in the wrong sheet, nothing looks broken. The customers are simply never called, and it may take a month before anyone wonders why. A quiet job like that needs a weekly check, even if each mistake is small.
-
-## The best AI agents for small business compared
-
-The biggest difference between these eight agents is how they handle approval, so read that column before the price. It tells you which of the four steps the agent can work on. An agent that waits before it publishes fits step 3. One that posts by itself starts on step 4, whether or not you're ready for that.
-
-"Not stated" means that the pages we read don't say. The feature may exist, so ask about it before you pay. We read these details on each company's own site on December 22, 2026. We haven't used the tools ourselves, apart from Claritia, which we make.
-
-| Agent | Best job for it | It can finish alone | It waits for you before | Price a month |
-|---|---|---|---|---|
-| [Claritia](/pricing) | Campaigns across email, posts and forms | Planning, drafting, building the form | Every send, schedule and publish | $49 |
-| [Lindy](https://www.lindy.ai/pricing) | Inbox, meetings, research | Notes, briefs, reports, reply drafts | "Approvals built in," without details | $49.99 a user |
-| [Marblism](https://www.marblism.com/pricing) | Calls, social posts, blog, leads | Posting, call answering, follow-ups | Not stated | $44, or $24 billed yearly |
-| [Sintra](https://sintra.ai/pricing) | Social posts and daily admin | Writing, images, planning | Publishing | $97, or $52 billed yearly |
-| [Zapier](https://zapier.com/pricing) | Passing details between apps | Any action you set up | Not stated | Free, then from $19.99 billed yearly |
-| [n8n](https://n8n.io/pricing/) | Custom agents, if you're technical | Whole workflows | Steps where you add human approval | From €20 billed yearly |
-| [Gumloop](https://www.gumloop.com/pricing) | Agents built for a larger team | Depends on what you build | Company-wide rules you set | By quote |
-| [Relevance AI](https://relevanceai.com/pricing) | Groups of agents for sales and support | Depends on what you build | Not stated | By quote |
-
-The list falls into three groups. The first four arrive with their jobs already defined, so you can start using them without building anything. Zapier and n8n are tools for building your own path between apps. Gumloop and Relevance AI are platforms for larger companies.
-
-Sintra was running a sale on the day we looked. The table shows its full prices, because sales end.
-
-Four of the eight publish a month-by-month price that can be compared directly. Zapier and n8n are left out of this chart because the prices we have for them are for yearly billing:
-
-:::chart
-title: Price a month for one person, billed monthly
-unit: $
-pick: Claritia
-Marblism: 44
-Claritia: 49
-Lindy: 49.99
-Sintra: 97
-:::
-
-Three of the four cost nearly the same, so the price won't help you choose between them. The job will. A business that misses phone calls gets nothing from a tool that writes campaigns, whatever it costs.
-
-The reviews below use one example, and its details are illustrative. River Bend Kayaks is a small rental business with 2,200 past customers. It opens for the season on May 1, and its owner answers most messages between rentals.
-
-## 1. Claritia for marketing campaigns
-
-[Claritia](/solutions/small-business) is an agentic marketing platform for small teams, and it's our product. You tell it what is happening in your business, and it prepares the emails, social posts and forms to announce it. It suits owners who always have news and never find time to turn it into a campaign.
-
-The season opening at River Bend is a good example of that. The owner knows the date, and past customers would be glad to hear it. But someone has to write an email, a post for each network and a form for reservations, and April is when the kayaks need repairing. So the season opens, and most past customers find out by chance.
-
-From the line "We open May 1," Claritia would prepare a list of the pieces with their dates, draft emails to past customers, draft posts for LinkedIn, Instagram, X and Facebook, and a sign-up form. Each piece then waits for an owner's approval. You can approve some of them while you change others:
-
-:::board
-title: River Bend's opening campaign
-columns: Piece | Who sees it | Status
-Email: We open May 1 | 2,200 past customers | ~Waiting for you
-facebook: Opening weekend hours | Facebook followers | ~Waiting for you
-instagram: First morning on the river | Instagram followers | +Approved
-Sign-up form | Anyone with the link | +Approved
-pop: users | Check the email most closely | It reaches the most people at once
-:::
-
-This puts Claritia on step 3 for everything a customer can see. It does the planning and the writing without you, and it can't send anything until you say so.
-
-Follow-up sequences work the same way. This one has four emails over five days, and it doesn't start until someone approves it:
+### 1. Claritia
 
 ![A four-email follow-up in Claritia, marked as waiting for approval](/assets/blog/ui/ui-app-email.webp)
 
-- **Strong fit:** campaigns are the job you never get to, and you want email, posts and forms prepared together.
-- **Consider another agent:** your biggest problem is the phone, your calendar or blog writing. Claritia does none of these. It also has no free plan, only a 30-day trial.
+**Best for:** owners who have news and never get around to telling anyone
 
-## 2. Lindy for email and calendars
+[Claritia](/solutions/small-business) is an AI marketing platform for small teams, and it's ours. You tell it what's going on in a sentence, and it comes back with the whole campaign drafted: the emails, the posts and the form, each with a date.
 
-[Lindy](https://www.lindy.ai/) is an AI assistant for email, meetings and research. It suits people who lose the first two hours of the day to their inbox.
+The driving school's owner knows exactly when her crash course starts. The 900 people who could fill it have no idea. If she typed "Our summer crash course starts June 21, tell past students to send their brothers and sisters," she'd get an email to those 900 people, posts for LinkedIn, Instagram, X and Facebook, and a sign-up form to link to. She'd probably delete the LinkedIn one. Then she'd read the rest between lessons and approve what she likes.
+
+[Claritia's AI](/platform/ai) can't send, schedule or publish anything until she does. That goes for follow-up emails as well. A series can be written and ready, and it sits there until somebody says yes.
+
+**The job we'd give it:** any news that should be an email, a few posts and a form.
+
+**The job we wouldn't:** the phone, the calendar or your blog. It doesn't do those.
+
+**Pros:**
+- Email, posts, forms and landing pages come out of one request
+- Nothing goes out without your approval
+- One price for the whole team, with no contact limit
+
+**Cons:**
+- No phone, calendar or blog writing
+- Doesn't post to TikTok
+- No free plan after the trial
+
+**[Pricing](/pricing):**
+- Growth: $49/month, 10,000 emails, 5 social accounts
+- Pro: $149/month, 50,000 emails, 15 social accounts
+- Scale: $399/month, 200,000 emails, 50 social accounts
+- 30-day trial without a card
+
+### 2. Lindy
 
 [![Lindy's home page](/assets/blog/tools/lindy.webp)](https://www.lindy.ai/)
 
-It works in Slack and connects to more than 3,000 other tools. It can sort your inbox and draft replies in your style, take notes in meetings, or write a proposal from a week of calls. What these jobs have in common is that they turn a lot of reading into a short piece of writing, and that's work which is slow for a person and quick to check.
+**Best for:** people whose real job title is "answers email"
 
-You pay for each person who uses it, and each $49.99 seat adds 5,000 credits to a shared pool. The credits need some attention, because jobs use very different amounts. A drafted reply takes between 2 and 250, and research or a report takes 250 to 1,000. At 1,000 credits each, one seat pays for five long reports a month. At the low end of the range for replies, it pays for thousands. Use the trial to see where your own requests fall. When the pool runs low, Lindy pauses and tells you, so you don't get an unexpected bill.
+[Lindy](https://www.lindy.ai/) is an AI assistant for your inbox, your meetings and your reading. It works in Slack and connects to more than 3,000 other tools. It drafts replies the way you'd write them, takes notes in calls, and can turn a week of conversations into a proposal.
 
-- **Strong fit:** a consultant or manager who works mostly in email and meetings.
-- **Consider another agent:** a business like River Bend, where most questions arrive by phone or in person.
+All of that is work that's slow to do and quick to check, which is about the best thing you can say about a job for an agent. A consultant with nine clients would feel the difference in a day or two. Our driving school wouldn't. Its customers ring, or their mothers do.
 
-**Ask during the trial:** which actions need your approval by default? The feature list mentions approvals without explaining them, and the answer decides which step Lindy starts on.
+Lindy charges per person, and then by credits, and it pays to look at the second part. A drafted reply uses somewhere between 2 and 250 credits. A research report uses 250 to 1,000. With 5,000 in a seat, that's five big reports a month or an awful lot of replies. When you run out it stops and tells you, so at least there's no nasty invoice.
 
-## 3. Marblism for phone calls and daily posts
+**The job we'd give it:** sorting the inbox and drafting the boring half.
 
-[Marblism](https://www.marblism.com/) is a set of seven "AI employees," each with a name and a role. It suits owners who can't get to the phone, because it's the only small-team tool in this guide that sells an agent to answer calls.
+**The job we wouldn't:** posting on social media. Its pricing page doesn't mention it.
 
-Four of the roles matter most for marketing. One answers the phone and books jobs into your calendar. One posts to social media, one writes articles for your website, and one finds leads and emails them.
+**Pros:**
+- Writes replies in your own style
+- Briefs, notes and reports as well as email
+- Pauses when credits run low
+
+**Cons:**
+- Hard to guess how fast you'll use credits
+- "Approvals built in" is on the feature list, with no explanation of what needs one
+- You pay for every person who uses it
+
+**[Pricing](https://www.lindy.ai/pricing):**
+- Free: $50 in credits, gone after 7 days
+- Team: $49.99 per user a month, 5,000 credits
+- Enterprise: custom
+
+### 3. Marblism
 
 [![Marblism's home page](/assets/blog/tools/marblism.webp)](https://www.marblism.com/)
 
-The price covers all seven roles and 50 hours of work, for as many businesses as you run. At $44 a month, it costs less than half of Sintra's full monthly price.
+**Best for:** businesses that lose work because nobody could pick up
 
-For River Bend, the phone agent is the attraction. In June, the phone rings while the owner is on the dock helping a family into a kayak. Nobody can answer it, so the caller may try the next rental company on the list, and the owner never finds out that a booking was lost. Software that answers and books the job would solve a problem that no amount of marketing can.
+[Marblism](https://www.marblism.com/) is a set of seven AI "employees" with names and roles. One posts to social media, one writes articles for your website, one looks for leads and emails them. And one answers the phone and books jobs into your calendar, which nobody else on this list offers a small team.
 
-The other roles need more care. Marblism's pages describe posting on a schedule and don't mention an approval step. If there isn't one, your public posts would be on step 4 from the first day. The lead finder writes to strangers, and that can annoy people and hurt your standing with inbox providers, whoever wrote the message.
+That's the one for the driving school. She can't pick up in the middle of a lesson, and shouldn't. The caller doesn't leave a voicemail. They try the next school on Google. You never hear about a customer you lost that way. An agent that answers and finds a slot on Thursday is worth more to her than any newsletter, ours included.
 
-- **Strong fit:** you miss calls that would have been bookings.
-- **Consider another agent:** you want to read every post before the public does.
+Go slower with the other six. Marblism says its employees post on a schedule and send cold emails and follow-ups, and that their work is something "you can review." We couldn't find a step where it waits for you. If there isn't one, your business is publishing things you haven't read. Ask about that, and ask how it counts the 50 hours of work in the plan, because the pricing page doesn't say.
 
-**Ask before you buy:** how are hours counted, what happens after 50, and can you read each post before it goes out?
+**The job we'd give it:** the phone.
 
-## 4. Sintra for social media posts
+**The job we wouldn't:** cold emails to strangers. Your name is on them, whoever wrote them.
 
-[Sintra](https://sintra.ai/) is a team of 12 AI helpers for small businesses, covering social posts, writing and daily admin. It suits owners who post most days and want a picture with each post.
+**Pros:**
+- Answers calls and books them in
+- All seven roles for one price, with unlimited businesses
+- Low price if you pay for the year
 
-It overlaps with Marblism and gives you more control over what goes out. Sintra's own page says the product isn't for people who want "fully automated AI that publishes without your approval." If that sentence is a relief to you, this is the better of the two for social media.
+**Cons:**
+- No approval step that we could find
+- Doesn't explain what happens after 50 hours
+- No trial on the pricing page, only a 7-day money-back guarantee
+
+**[Pricing](https://www.marblism.com/pricing):**
+- $44/month, or $24/month billed yearly
+
+### 4. Sintra
 
 [![Sintra's home page](/assets/blog/tools/sintra.webp)](https://sintra.ai/)
 
-The plan includes 250 credits a month, and it's worth working out how far they go before you subscribe. A post that is written, designed and published costs about one credit. A 15-second video costs about 40. Here is what a month of 12 posts and two videos would use at River Bend:
+**Best for:** people who post most days and like to look before it goes up
 
-:::board
-title: One month of Sintra credits
-columns: What River Bend makes | Cost each | Credits
-12 posts | About 1 | 12 of 250
-2 short videos | About 40 | 80 of 250
-Left for other work | | 158 of 250
-pop: chart | Videos use most of it | Six would take nearly the whole month's credits
-:::
+[Sintra](https://sintra.ai/) is a team of 12 AI helpers, mostly for social posts, writing and admin. It sounds a lot like Marblism until you read who it's *not* for. Sintra says so itself: people who want "fully automated AI that publishes without your approval." If you read that and relaxed your shoulders a little, pick this one of the two.
 
-For posts with pictures, 250 credits is more than a small business is likely to need. For video, it's very little. If River Bend made one every other day, the credits would run out before the middle of the month. So the plan suits a business that posts photos and makes a video now and then, and it doesn't suit one that depends on video.
+You get 250 credits a month. A post that's written, designed and published costs about one, so a month of them hardly makes a dent. A 15-second video costs about 40. If the driving school put up 12 posts and 2 short videos of people passing their test, that's 92 credits, with 158 left. Six videos would take 240, and then you're down to about ten posts.
 
-- **Strong fit:** you post often, mostly with images, and you want to approve each one.
-- **Consider another agent:** you make several videos a week, or you want to try a tool before you pay.
+There's no trial. You pay, and you have 14 days to ask for your money back. It was also on sale when we looked, at about half price for monthly billing, and the page doesn't say what you'd pay when that ends. We've used the full prices.
 
-**Know before you pay:** there is no free trial. Sintra offers a 14-day money-back guarantee instead.
+**The job we'd give it:** a month of social posts with pictures.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to see drafts of your next campaign before anyone else does.
+**The job we wouldn't:** daily video.
 
-## 5. Zapier for connecting apps
+**Pros:**
+- Posts wait for your approval
+- Regular posts cost almost nothing in credits
+- Unlimited team members
 
-[Zapier](https://zapier.com/) is a tool that connects more than 10,000 apps and passes details between them. It suits anyone who types the same information into two places.
+**Cons:**
+- Videos eat the credits
+- No free trial
+- $97 is a lot if you pay by the month
 
-It works differently from the four agents above. They decide how to reach a goal. Zapier follows a path that you set out in advance: when this happens, do that. For a job that is the same every time, the second approach is better, because you know exactly what it will do.
+**[Pricing](https://sintra.ai/pricing) (before the sale):**
+- Monthly: $97/month
+- Quarterly: $59/month
+- Yearly: $52/month
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and see your next bit of news drafted as emails, posts and a form.
+
+### 5. Zapier
 
 [![Zapier's home page](/assets/blog/tools/zapier.webp)](https://zapier.com/)
 
-A typical request is "when someone books, add them to my sheet and tell the team." You can also add an AI step in the middle, for example to sort messages into questions and complaints before they're passed on.
+**Best for:** anyone who types the same thing into two places
 
-Zapier charges by tasks, and nearly every action it takes counts as one. This means that the price depends on how many actions follow each event. River Bend's booking automation would use three:
+[Zapier](https://zapier.com/) connects more than 10,000 apps and passes things between them. When a student books, add them to the sheet, tell the instructors, block out the car. It's the least exciting product here and the one you'd miss first.
 
-:::board
-title: When someone books a kayak
-columns: Action | Where | Tasks
-Add the booking to the day sheet | Spreadsheet | 1
-Tell the team | Team chat | 1
-Mark the kayaks as taken | Calendar | 1
-pop: bolt | Three tasks a booking | 750 tasks cover 250 bookings
-:::
+Is it an agent? Only just. You can put an AI step in the middle, to sort questions from complaints, say, but mostly it does what you laid out, in the order you laid it out. For a job that's the same every time, that's what you want. You don't need creativity in a booking sheet.
 
-The Professional plan includes 750 tasks a month, which is enough for 250 bookings. The free plan has 100 tasks and allows two-step automations, which is enough to try a single idea, such as adding the booking to the sheet.
+You pay by the task, and nearly every action is one. The booking above takes three, so the 750 tasks on the cheapest paid plan cover 250 bookings a month. It will also do the wrong thing 250 times if you set it up wrong, so put a pretend student through it first.
 
-- **Strong fit:** you copy the same details from one app to another every day.
-- **Consider another agent:** you want something that plans or writes for you. Zapier won't do that unless you build it yourself.
+**The job we'd give it:** copying, notifying, updating.
 
-**Test first:** Zapier runs whatever you set up without a second look. Try each automation with a fake booking before you switch it on.
+**The job we wouldn't:** writing anything a customer reads.
 
-## 6. n8n for building your own agent
+**Pros:**
+- It probably connects to the odd little app you use
+- Does the same thing every time
+- A free plan to try one idea
 
-[n8n](https://n8n.io/) is a workflow automation tool for building your own AI agents. You draw a workflow, add an AI agent to it and decide which tools the agent may use. It suits people who enjoy technical work.
+**Cons:**
+- You have to think through each step yourself
+- Free automations have two steps, and the booking needs more
+- No mention on the pricing page of a person approving a step
 
-Its best feature for a cautious owner is "human approval for tool calls," listed on the Starter and Pro plans. A tool call is the moment when the agent uses one of your apps, for example to send an email. With this feature, you can make the agent stop at the exact step that worries you and let it continue through the ones that don't. That's finer control than Zapier's page describes. A reply workflow could run like this:
+**[Pricing](https://zapier.com/pricing) (billed yearly):**
+- Free: 100 tasks a month
+- Professional: from $19.99/month, 750 tasks
+- Team: from $69/month, 2,000 tasks, 25 users
 
-:::steps
-title: A workflow with a stop where you choose
-mail | A message arrives | The workflow starts
-search | The agent reads it | And writes a reply
-lock | It waits for approval | You chose this step
-send | The reply goes out | Only after you approve
-:::
+### 6. n8n
 
-The price is also counted in a way that favors longer workflows. A full run counts once, however many steps it has, while Zapier would count each action. Starter includes 2,500 runs a month. Prices are in euros.
+**Best for:** the owner who also fixes the printer, and enjoys it
 
-The difficulty is what happens when something breaks. Support on Starter is a community forum. If a workflow stops on a Saturday in June, with a queue at the dock, someone at River Bend would have to find the cause and fix it with help from forum posts.
+[n8n](https://n8n.io/) is a tool for building your own agents. You draw the path on a screen, drop an AI agent into it, and decide which of your apps it's allowed to touch. You can rent it from n8n or run it on your own server.
 
-- **Strong fit:** someone on your team likes building things like this and will still be there when it needs repair.
-- **Consider another agent:** nobody on your team could fix a broken workflow. The lower price won't make up for that.
+What we like most is a feature with a dull name, "human approval for tool calls." It means you can tell the agent to read the message, look up the booking and write the reply all by itself, then stop right before it hits send. You choose the spot. Nothing else here gives you quite that much say.
 
-## 7 and 8. Gumloop and Relevance AI for larger teams
+It also charges for a full run, however many steps are in it, where Zapier would count each one. The catch is what happens when it breaks. Support on the first two plans is a forum, so if your booking flow stops on a Saturday, the person fixing it is you.
 
-The last two are platforms where a company designs its own agents. They make sense when several people repeat the same process all day and someone can own the setup. A small team rarely has either, so both are usually more than it needs.
+**The job we'd give it:** something odd that no product does for you.
 
-[Gumloop](https://www.gumloop.com/) is a platform where a team builds its own AI agents. It lists unlimited agents and seats, with controls over which AI models and connectors people may use. Those controls matter when 50 people are building agents, and much less when there are four of you.
+**The job we wouldn't:** anything important, if you're the only one who understands it and you're about to go on holiday.
+
+**Pros:**
+- You decide where it stops and asks
+- Unlimited users and workflows
+- Free if you host it yourself
+
+**Cons:**
+- You build it, and you repair it
+- Forum support on Starter and Pro
+- Runs are limited to 5 minutes on Starter
+
+**[Pricing](https://n8n.io/pricing/) (billed yearly, in euros):**
+- Starter: €20/month, 2,500 runs
+- Pro: €50/month, 10,000 runs
+- Business: €667/month, 40,000 runs
+
+### 7. Gumloop
 
 [![Gumloop's home page](/assets/blog/tools/gumloop.webp)](https://www.gumloop.com/)
 
-[Relevance AI](https://relevanceai.com/) is a platform for running groups of agents that work together. It offers ready-made ones, such as a group for sales outreach, and ways to test an agent before you rely on it.
+**Best for:** companies where a lot of people want to build agents, and somebody has to keep an eye on them
 
-Neither showed a price when we looked, so you'd begin with a sales call. Relevance AI also has a "Try for free" button, but the page doesn't say what is included. With a team of four, wait until you have a process that is worth the setup.
+[Gumloop](https://www.gumloop.com/) is a platform for building AI agents across a company. Seats and agents are unlimited, and an admin can decide which AI models people use and what the agents may connect to. That's a real worry with 50 staff. With three driving instructors, you can shout across the car park.
 
-## Example of AI agents in a small business
+There's no price on the site, only a demo to book.
 
-Choosing an agent is easier when you begin with your own week and leave the products for later. Write down the jobs that take up your time, then decide how far an agent may go with each one, using the four steps. This is River Bend's list:
+**Pros:**
+- Unlimited agents and seats
+- Good controls for whoever's in charge
 
-| The job | Step | Why |
-|---|---|---|
-| Copy each booking into the day sheet | 4. Act alone | Easy to spot and fix if it's wrong |
-| Answer "are dogs allowed?" | 3. Act after approval | The answer rarely changes, but tone matters |
-| Plan and write the season-opening campaign | 3. Act after approval | It reaches 2,200 past customers |
-| Reply to a bad review | 2. Draft | It's public, and it needs a person's judgment |
-| Report which posts led to bookings | 1. Look | Nothing goes out |
-| Decide whether to close for high water | None | Safety is a person's decision |
+**Cons:**
+- No public price
+- More than a small team needs
 
-Only one of the six jobs changes anything without approval, and it may look as if the agents aren't doing much. But consider what's left for the owner. The booking is copied without them. The reply about dogs is written, and they only have to read it. The campaign that never got written is waiting in a list. They've gone from doing the work to checking it, and checking is much faster.
+**[Pricing](https://www.gumloop.com/pricing):**
+- By quote
 
-Two agents cover the busiest jobs. Zapier copies each booking into the sheet, and Claritia prepares the opening emails and posts. The opening email might arrive as a draft like this one:
+### 8. Relevance AI
 
-:::email
-from: River Bend Kayaks
-subject: The river opens on May 1
-Hi Omar, we open for the season on May 1, and mornings are the quiet time.
-You came with two friends last July. Would you like the same three kayaks this year?
-button: Reserve a morning
-pop: check | Check this against the records | Did Omar bring two friends?
+**Best for:** sales and support teams that do one thing hundreds of times a week
+
+[Relevance AI](https://relevanceai.com/) lets you put several agents on one process, so one finds a lead, another reads up on it and a third writes to them. It has ready-made groups for this, and ways to test an agent before you let it near a customer.
+
+You start with a sales call here too. There's a "Try for free" button, but the page doesn't say what you'd be trying. Come back when you've hired someone whose whole job is sales.
+
+**Pros:**
+- Agents that hand work to each other
+- Testing built in
+
+**Cons:**
+- No public price
+- Needs somebody to own it
+
+**[Pricing](https://relevanceai.com/pricing):**
+- By quote
+
+## AI Agents for Small Business Comparison
+
+Look at the third column before the price. It's the one you'll care about in March.
+
+| Agent | The job we'd give it | Does it stop and ask? | Price a month |
+|---|---|---|---|
+| [Claritia](/) | Campaigns | Always, before anything goes out | $49 |
+| Lindy | Inbox and meetings | It says so, without details | $49.99 a person |
+| Marblism | Phone calls | Not that we could find | $44, or $24 billed yearly |
+| Sintra | Social posts | Yes, before posting | $97, or $52 billed yearly |
+| Zapier | Moving details around | It doesn't say | Free, then from $19.99 billed yearly |
+| n8n | Whatever you build | Where you tell it to | From €20 billed yearly |
+| Gumloop | Agents for a whole company | Rules an admin sets | By quote |
+| Relevance AI | Sales and support at volume | It doesn't say | By quote |
+
+## How to Choose an AI Agent for Your Business
+
+Write down everything you did last week that you didn't enjoy. Next to each one, answer this: if an agent got it wrong, who'd see it?
+
+If the answer is "only me," let it run by itself. A wrong phone number in a spreadsheet takes a second to fix. If the answer is "one customer," have it write and you press send. If the answer is "all 900 of them," read every word, no matter how good the last ten were.
+
+And watch for the jobs where the answer is "nobody." When an agent writes something strange, you'll get a call about it. When it drops every third booking, nothing looks broken at all. You just have a quiet month and blame the weather. Those are worth a look every Friday.
+
+Then get one agent. The driving school should start with the phone, because that's where it's losing money, and add the campaigns once she can hear herself think. Two weeks of reading everything the first one does will teach you more about agents than this article will.
+
+## Tell It the Obvious Things
+
+A new employee knows not to give a stranger a discount on their first morning, or they'd ask. An agent might not do either. Most of them let you save instructions, so write down what feels too obvious to say. The driving school's could look like this:
+
+:::copy Instructions for an AI agent
+You help a driving school with messages and marketing.
+
+You can do these without asking: sort messages, update the booking sheet, write drafts.
+Ask me before you: send, post, delete, spend money or offer a discount.
+
+These are the only prices you may mention: [your price list]
+These are our hours: [your hours]
+If it isn't on this page, say you'll check.
+
+If someone is upset, had an accident or wants a refund, stop and pass it to [name].
+Every Friday, tell me what you did, what you skipped and what looked odd.
 :::
 
-The note beside the draft shows what the approval step is for. The email is well written, and a mistake would be easy to miss. If Omar came with his father, the friendly detail makes the message worse than one with no detail at all. Read a draft for the facts first and the style second.
+Give it your real prices. An agent that doesn't have one may come up with one, and it will sound completely reasonable. When your prices change, change this the same day.
 
-If routine questions keep piling up, an inbox agent could come next. The owner should choose one that can hold replies until they're approved, and it would then run on step 3 like this:
+You'll add a line every time something surprises you. After a month it'll be a much better page, and the surprises get rarer.
 
-:::workflow
-title: An inbox agent on step 3
-goal: Answer routine questions about rentals
-agent: Sorts each new message | It works from the rules you gave it
-read: mail | New messages | Dogs, hours, prices, refunds
-read: list | Your list of facts | $32 single kayak, open 9 to 5
-read: cal | The booking sheet | Who is booked, and when
-plan: Three groups | Routine, upset, unclear
-make: pen | Reply about dogs | Draft
-make: pen | Reply about opening hours | Draft
-make: flag | Refund request | Passed to Tess
-make: chat | Unclear message | One question for you
-check: You read each draft | Nothing is sent until you approve it
-back: Change the wording
-yes: Approve
-out: mail | Lena hears that dogs are welcome
-out: mail | Sam gets the opening hours
-learn: You see which questions repeat | Add those answers to the list of facts
-:::
+## Conclusion
 
-The agent sorts the messages into three groups and treats each one differently. It answers the routine ones, asks about the unclear ones, and never writes to the customer who wants a refund. That message goes to Tess, who runs the dock with the owner, because the rules in the next section say so.
+If you miss calls, look at Marblism. If you're buried in email, Lindy. If you're copying things from one screen to another, Zapier's free plan will show you in an evening whether it helps. For news that never turns into a campaign, try Claritia, and if it's mostly Instagram you're behind on, Sintra.
 
-For the same process applied to a full campaign, see our guide to [agentic marketing](/blog/agentic-marketing).
+Whatever you pick, let it draft for two weeks before you let it do anything else. If you find you're approving everything without changing a word, you'll know it's ready.
 
-## Rules to give an AI agent
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, and approve every email and post before anyone sees it.
 
-An agent only knows what you've told it. A new employee would guess that they shouldn't offer a discount in their first week, or they'd ask. An agent may do neither, so you need to write down what seems obvious. Most agents let you save standing instructions, and those instructions should cover three things: what it may do, what it must ask about, and which facts it can use.
-
-This set is written for River Bend. You can keep the structure and change the details:
-
-> You help River Bend Kayaks with marketing and messages.
->
-> You may, without asking: sort messages, update the booking sheet, and prepare drafts.
-> You must ask first before you: send, post, publish, delete, spend money or offer a discount.
->
-> Never state a price, opening time or safety rule unless it's on this list: single kayak $32 for two hours, open 9 to 5 from May 1, life jackets required for everyone, dogs welcome.
->
-> If someone is upset, hurt or asking for a refund, stop and pass it to Tess.
-> If you aren't sure, say so and ask one question.
-> Every Friday, list what you did, what you skipped and anything that looked odd.
-
-The two lists at the top are your four steps written as an instruction, and they settle most questions before they come up. The facts are there because an agent that doesn't know a price may produce one that sounds about right, and a customer has no way to tell. Naming Tess means that an upset customer reaches a person, and that the agent doesn't have to decide who.
-
-The Friday list is for you. It shows when the agent is misunderstanding something, ideally before a customer does, and it takes about two minutes to read. Here is an illustrative one:
-
-:::board
-title: What the agent did this week
-columns: Work | How many | Status
-Bookings copied to the sheet | 38 | +Done
-Replies sent after approval | 21 | +Done
-Refund requests | 2 | ~Passed to Tess
-Bookings with no phone number | 3 | -Looks odd
-pop: bell | Three bookings to check | The form may not ask for a number
-:::
-
-The last row is the kind of quiet problem described earlier. Nobody complained about it, and the agent did nothing wrong, but three customers can't be called if the river is too high. The owner would check the booking form, then add a rule that tells the agent to flag any booking without a number on the same day.
-
-Expect to add rules like that for the first few weeks, each time something surprises you. The set gets better as it grows.
-
-***Pro tip:** Update the list of facts on the same day you change your website. An agent working from last year's price list will quote the old price with complete confidence.*
-
-## FAQs about AI agents for small business
+## FAQ
 
 ### What can an AI agent do for a small business?
 
-It can take on repeated work, such as drafting replies, planning campaigns, updating records and writing posts. It is weaker at judgment, so keep prices, complaints and safety decisions with a person.
+Draft emails and posts, answer common questions, take calls, and copy details between apps. Keep complaints, prices and anything to do with safety with a person.
 
-### Are AI agents worth it for a business with one or two people?
+### What is the best AI agent for a small business?
 
-They can be, if one job takes several hours of your week. Add up those hours for a normal week first. If the total is under two, a free [AI marketing tool](/blog/ai-marketing-tools) may be enough.
+It depends on the job you want gone. For phone calls we'd look at Marblism, for email Lindy, and for connecting apps Zapier. For campaigns we'd say Claritia, and we make it.
 
-### Which AI agent is free?
+### Is there a free AI agent?
 
-Zapier has a free plan with 100 tasks a month, and n8n offers a version you can host yourself. Lindy gives you $50 in credits for seven days, and Claritia has a 30-day trial without a card.
+Zapier has a free plan with 100 tasks a month, and n8n is free if you run it on your own server. Lindy gives you $50 in credits for a week. Claritia has a 30-day trial without a card.
 
-### Can an AI agent send emails to customers without approval?
+### Will an AI agent send things without asking me?
 
-Some can. Marblism's pages describe sending follow-ups, and Zapier sends whatever you've set up. If you want to check every message, choose an agent that waits for approval, or keep it on drafts.
+Some will. Zapier does whatever you set up, and Marblism's site describes posts and follow-ups going out by themselves. If that makes you nervous, choose one that waits, like Claritia or Sintra.
 
-### How do you stop an AI agent from making a costly mistake?
+### Is an AI agent worth it if I work alone?
 
-Give it the fewest permissions that let it do the job, and require approval for spending and sending. Read its work every day for the first two weeks, then once a week.
+If one job takes you a few hours every week, probably. If it's lots of tiny different ones, probably not, because you'd spend the time you saved explaining them.
 
-### What's the difference between an AI agent and an AI CMO?
+### Is an AI agent the same as an AI CMO?
 
-An agent works on a goal you give it. An "AI CMO" claims to help you choose and plan the goals too, usually with several agents underneath. Our guide to [what an AI CMO can do](/blog/ai-cmo) looks at how far that goes.
-
-## Get started with Claritia
-
-An AI agent is most useful when you treat it the way you'd treat someone new. You give it one job, check the work, and hand over more as it earns your trust. The checking is the part that's tempting to skip, and it's the part that keeps your customers from finding the mistakes first.
-
-So start with one job from your own week. Find its place in the table of four steps, and be honest about who would see a mistake. If the job lands on step 3 or 4, it's a good first task for an agent, and the comparison above will tell you which one to try.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and let it draft your next campaign while you keep the final approval.
+No. You give an agent a goal. An [AI CMO](/blog/ai-cmo) is supposed to help you pick the goal too, which is a bigger promise. If you want to see how agents work through a whole campaign, read our guide to [agentic marketing](/blog/agentic-marketing).

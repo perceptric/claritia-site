@@ -1,253 +1,318 @@
 ---
 title: 7 Best SocialPilot Alternatives for Agencies and Small Teams (2027)
-description: SocialPilot doubles in price when a third person joins. See 7 alternatives for a small team or an agency, free options, and how far back reports go.
+description: A third person takes SocialPilot from $40 to $80. Here are 4 alternatives for small teams, 3 for agencies, and which tools remember last December.
 category: Social
 kind: social
 date: 2027-07-14
 ---
 
-SocialPilot is a social media scheduler with an inbox, reports and approvals. It's used by small teams and by agencies, and its price is fair for both of them in the right circumstances. Two people pay $40 a month, and an agency with 30 client accounts pays about $125.
+SocialPilot has a very good plan for two people. It's $40, it has an inbox and approvals, and it holds ten accounts. Then Sam, who coaches on weekends and takes better videos than either of you, asks for a login. That'll be $80.
 
-The difficulty is between those two. When a third person needs a login, the price goes from $40 to $80, because the next plan is made for agencies. A small business then pays for client seats and branded reports it has no use for. Agencies meet a different problem. The price suits them, but some find that a feature they need, such as social listening or a longer history of results, isn't on the plan page.
+There's no plan for three. The next one up is made for agencies, so your climbing gym gets client approvals, free seats for clients it doesn't have, and the right to put its own logo on its own reports.
 
-Because these two groups need different things, this guide has two lists. The first is for small teams who are paying an agency price, and the second is for agencies that are missing something. Before the lists, we work out what each tool costs in both cases, and after them we compare how long each one keeps your results.
+Agencies have the opposite experience. For them that $80 plan is one of the best prices around, and they usually leave because something's missing: listening, or longer reports, or room for a dozen staff.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and give all three of you a login, since teammates are free on every plan.
+Those are two different people with two different problems, so we made two lists. Read yours and skip the other. The prices are from December 22, 2026, billed monthly unless we say so. Claritia's ours, and we put it at the top of the small team list, for teams who also send emails. For most agencies it's the wrong choice, and it isn't on theirs.
 
-## Key takeaways
+## Before You Go, Ask About Sam
 
-- [SocialPilot](https://www.socialpilot.co/pricing) is $40 a month for two people and ten accounts. A third person moves you to the Agency plan at $80.
-- A team of three with five accounts pays less with Social Champ, at $45 a month, or with Buffer, at $60.
-- For an agency with many clients, SocialPilot is already one of the cheaper tools. Metricool can cost less if few of the clients use X.
-- SocialPilot keeps results for 3, 12 or 24 months, depending on the plan. Metricool's paid plans have no limit, except for X.
-- [Claritia](/) is $49 a month for one brand with a team of any size, and it includes email and forms. It posts to four networks, LinkedIn, Instagram, X and Facebook, which is six fewer than SocialPilot.
+Does Sam need to press publish? Or does Sam need somewhere to put the videos?
 
-All the prices were live on each company's site on December 22, 2026. They're monthly unless we say otherwise.
+If it's the second, make a shared album. Sam drops things in on Sunday, one of you turns them into posts on Monday, and you stay on the $40 plan. You've saved $480 a year with a folder.
 
-## Why does the SocialPilot price go up with a third user?
+And if you're two people with seven to ten accounts, stop here altogether. Paying month to month, nothing below gives you more for $40.
 
-SocialPilot sells people in groups. The Business plan has two seats, and the next plan, Agency, has five. There's nothing in between, so a team of three pays for five.
+## Quick Match
 
-The Agency plan is more than extra seats, however, and that explains the size of the step. It also has 20 accounts, approval by clients, free seats for those clients and reports with your own logo. For an agency these are the main reasons to buy the plan. For a business with one brand, they're features without a purpose.
-
-We'll use a coworking space as the example of a small team. It has one brand and five social accounts. Two people have shared the work until now, and the host who runs the weekend events would like to post as well. The chart shows what each new person does to the price:
-
-:::chart
-title: Monthly price for five accounts as the team grows
-unit: $
-series: SocialPilot | Social Champ Growth | Claritia
-2 people: 40 | 45 | 49
-3 people: 80 | 45 | 49
-5 people: 80 | 45 | 49
-7 people: 90 | 45 | 49
-:::
-
-With two people, SocialPilot is the cheapest of these three plans. When the weekend host joins, it becomes the most expensive, and the coworking space pays $480 more a year for one additional login. The other two don't count people, so their price stays the same whether three or seven of them log in.
-
-This also suggests a solution that costs nothing. Ask whether the third person needs to publish, or whether they only need to contribute. If the host can put photos and ideas in a shared note and one of the others turns them into posts, two seats are enough, and you can stay on the $40 plan.
-
-## How much do SocialPilot alternatives cost?
-
-To price the alternatives, we gave every tool two jobs. They're very different in size, because a tool that is cheap for one of them is often expensive for the other.
-
-- **The small team** is the coworking space. Three people look after Instagram, Facebook, LinkedIn, X and TikTok, and the manager approves the posts.
-- **The agency** has six people, eight clients and 30 accounts.
-
-| Tool | Small team | Agency |
+| You are | You want | Start with |
 |---|---|---|
-| SocialPilot | $80 | $125 |
-| [Social Champ](https://www.socialchamp.com/pricing/) | $45 | $119.20, yearly rate |
-| [Claritia](/pricing) | $49, without TikTok | $392, as eight plans |
-| [Buffer](https://buffer.com/pricing) Team | $60 | Up to $360 |
-| [Zoho Social](https://www.zoho.com/social/pricing.html) Premium | $65 | It has agency plans, so ask |
-| [Metricool](https://metricool.com/pricing/) Advanced | $77 with X | $67, plus $10 for each X account |
-| [Sendible](https://www.sendible.com/pricing) | $99, with approvals | $299 |
-| [Vista Social](https://vistasocial.com/pricing/) | $228 with X | $449 or more, before X |
+| A small team | Emails and sign-ups along with the posts | [Claritia](#1-claritia) |
+| A small team | The same thing, without paying per head | [Social Champ](#2-social-champ) |
+| A small team | Something Sam can learn in ten minutes | [Buffer](#3-buffer) |
+| A small team | An inbox and approvals for exactly three | [Zoho Social](#4-zoho-social) |
+| An agency | Better reports, maybe a smaller bill | [Metricool](#5-metricool) |
+| An agency | A login for everybody | [Sendible](#6-sendible) |
+| An agency | Listening and reviews to sell | [Vista Social](#7-vista-social) |
 
-SocialPilot's agency price is made up of three parts. The plan is $80 and includes 20 accounts and five people. Ten more accounts at $4 each add $40, and the sixth person adds $5, which makes $125.
+## The Best SocialPilot Alternatives for Small Teams
 
-Two other figures need a note. Buffer charges $12 for each account, so 30 accounts would be $360, but it says that accounts beyond the tenth cost less and doesn't show by how much. Social Champ's Agency plan is $119.20 a month only when you pay for the year. Month to month it's $149, a price we read on December 26, 2026.
-
-In the first column, four of the seven alternatives cost less than SocialPilot by at least $15, and Metricool costs slightly less. In the second column, the only lower prices are Metricool's and Social Champ's yearly one. This is why the advice in the rest of this guide is different for each group. A small team can usually save money by moving. An agency should move because it needs something SocialPilot doesn't offer, and it should expect to pay for it.
-
-## What to look for in a SocialPilot alternative
-
-If you're a small team, look at how a tool counts people. A price that is low for two and doubles for three will cause the same problem again, so we looked for tools that include the whole team or charge for something else.
-
-If you're an agency, write down what is missing today, because the list of possible tools depends on it. A longer history, social listening and unlimited staff are three different needs, and each one leads to a different tool below. We only included a tool in that half if it has something that SocialPilot's plan page doesn't list, or gives you more of it for less.
-
-We checked every statement on the makers' own pages. There are no ratings in this guide, because we haven't tested all eight tools in the same way and a score would suggest that we had. Claritia is the tool we build ourselves, so check what we say about it in the free trial.
-
-## The best SocialPilot alternatives for small teams
+We'll stay with the climbing gym, which we made up. It has three people and five accounts: Instagram, Facebook, LinkedIn, X and TikTok. SocialPilot would be $80.
 
 ### 1. Claritia
 
-The coworking space is planning an open day. In a social media scheduler, that means about five posts. But the posts are only part of the work, because someone also has to invite the people who visited before, and there has to be a page where visitors can say they're coming. Those parts usually live in two other tools, each with its own bill and its own calendar.
-
-[Claritia](/platform/campaigns) drafts all three from one description of the event. The posts, the invitation email and the sign-up page appear together on a calendar, and you read them there. When you've approved a piece, it goes out on its date.
-
 ![Claritia waiting for a yes before an email is sent, with a button to approve and schedule it](/assets/blog/ui/ui-ai-approval.webp)
 
-**Why leave SocialPilot for it:** you may be able to replace two or three tools with one, and the third, fourth and tenth person cost nothing.
+**Best for:** small teams who are also behind on their emails
 
-**Where it falls short:** it doesn't support TikTok, YouTube, Pinterest or Google Business, so the coworking space would have to post its TikTok videos in another way. The inbox covers comments but not private messages, which SocialPilot does have. There's no bulk upload and no repeat setting. It's also a poor choice for most agencies, because every client needs a separate plan.
+[Claritia](/) is an AI marketing platform for posts, emails and forms, and it's our own product.
 
-**Price:** $49 a month, or $39 on yearly billing, with five accounts and 10,000 emails.
+Say the gym's running a beginners' night. On SocialPilot you'd plan five posts and feel good about it. You'd still have to email the people whose membership ran out, and make a page where nervous beginners can put their name down. With [Claritia](/platform/campaigns) you describe the night once and get drafts of the lot. The three of you look at it together on one calendar, somebody says yes, and each piece goes out on its day.
+
+Sam gets a login. So does whoever comes after Sam, and it's still $49.
+
+We don't post to TikTok, though, and for a gym with Sam in it that's a real problem. We also don't collect private messages, and SocialPilot does. If most of your questions come in by message, try Zoho Social.
+
+**Pros:**
+- Any number of people for one price
+- Posts, emails and a sign-up page together
+- Someone always approves before it goes out
+
+**Cons:**
+- No TikTok, YouTube, Pinterest or Google profile
+- Comments only in the inbox
+- No bulk upload
+
+**[Pricing](/pricing):**
+- Growth: $49/month, 5 accounts, 10,000 emails
+- Pro: $149/month, 15 accounts, 50,000 emails
+
+**The gym pays:** $49 a month, and TikTok stays on Sam's phone
 
 ### 2. Social Champ
 
-If you like SocialPilot and your only complaint is the price of a third seat, start with Social Champ. Its Growth plan costs $9 a month for each account, and people aren't counted. Approvals and an inbox are included, so the coworking space would keep the way it works now and pay for its five accounts only.
-
 [![Social Champ, seen from its homepage](/assets/blog/tools/social-champ.webp)](https://www.socialchamp.com/)
 
-**Why leave SocialPilot for it:** a team of three with five accounts saves $35 a month, or $420 a year. It also posts to Mastodon and Telegram.
+**Best for:** teams who like SocialPilot and don't like $80
 
-**Where it falls short:** the price rises with every account. At nine accounts you'd pay $81, and SocialPilot's $80 plan has room for 20. If you expect to add several accounts, look at our [Publer alternatives](/blog/best-publer-alternatives), which follow this comparison up to 20 of them.
+[Social Champ](https://www.socialchamp.com/) is a scheduler with an inbox, and it works enough like SocialPilot that nobody will need a meeting about it. The Growth plan is $9 for each account. People are free, and approvals are included.
 
-**Price:** $45 a month for five accounts. Three accounts are free if one person does all the posting. There's also a Standard bundle at $29 for two people and six accounts, which we read on December 26, 2026.
+So the gym pays $45, TikTok and all. That's $420 a year less, for three people doing the same thing they did last week.
+
+It's about accounts now, so keep an eye on those. At nine of them you'd be paying $81, and you've walked all the way back to SocialPilot's price with 11 fewer accounts to show for it.
+
+**Pros:**
+- Unlimited people from $9 an account
+- Inbox on every plan
+- Mastodon and Telegram, if that's your crowd
+
+**Cons:**
+- Costs more than SocialPilot from nine accounts up
+- The inbox page is short on detail
+- White-label reports need the $149 plan
+
+**[Pricing](https://www.socialchamp.com/pricing/):**
+- Growth: $9/month per account, unlimited people
+- Standard: $29/month, 6 accounts, 2 people
+- Professional: $59/month, 12 accounts, 5 people
+
+**The gym pays:** $45 a month
 
 ### 3. Buffer
 
-Buffer does fewer things than SocialPilot, and for some teams that's a good reason to choose it. It plans posts, publishes them, answers comments and shows results. A weekend host who opens it twice a week has less to learn and less to forget. The Team plan includes approvals and has no limit on people.
-
 [![Buffer, seen from its homepage](/assets/blog/tools/buffer.webp)](https://buffer.com/)
 
-**Why leave SocialPilot for it:** there are fewer screens to get used to, and every paid plan keeps two years of results. SocialPilot's $40 plan keeps three months.
+**Best for:** teams where one of you opens it twice a month
 
-**Where it falls short:** its pages don't mention private messages, so when a member writes to you on Instagram, plan to answer in the Instagram app. Because it charges for each account, it's also expensive for agencies.
+[Buffer](https://buffer.com/) is a scheduler that does less than SocialPilot, and that's a fair reason to pick it. You write a post, you choose a day, you answer the comments. Someone who only works Saturdays can open it after three weeks away and still know where everything is.
 
-**Price:** $60 a month for five accounts with a team. If you work alone, the same five accounts are $30.
+The Team plan has approvals and as many people as you like, at $12 an account. It also keeps two years of results. SocialPilot's $40 plan keeps three months, which means that by summer you've lost the winter.
+
+Private messages aren't mentioned anywhere we looked, so those would still be in Instagram.
+
+**Pros:**
+- Almost nothing to learn
+- Two years of history on paid plans
+- A free plan, if it's ever just you
+
+**Cons:**
+- Comments only
+- $12 an account adds up quickly
+- No bulk upload on its plan page
+
+**[Pricing](https://buffer.com/pricing) (per account):**
+- Free: 3 accounts, 1 person
+- Essentials: $6/month, 1 person
+- Team: $12/month, unlimited people
+
+**The gym pays:** $60 a month
 
 ### 4. Zoho Social
 
-Zoho Social's Premium plan includes exactly three people, which is the number that causes the problem in SocialPilot. It has an inbox, approvals and custom reports. In SocialPilot, custom reports only begin on the Agency plan, so a team of three gets a similar set of features here for $15 less a month.
-
 [![Zoho Social, seen from its homepage](/assets/blog/tools/zoho-social.webp)](https://www.zoho.com/social/)
 
-**Why leave SocialPilot for it:** if you pay for the year, it costs $40 a month, which is half of what SocialPilot charges a team of three. It also connects to Zoho CRM, so it's a natural choice for a company that already keeps its customers there.
+**Best for:** three people, which is the whole trick
 
-**Where it falls short:** a plan covers one brand, and each further brand is an extra charge. If you don't want to depend on Zoho's other software, see our [Zoho Social alternatives](/blog/best-zoho-social-alternatives).
+[Zoho Social](https://www.zoho.com/social/) is a social media tool that charges by brand. Its Premium plan comes with three people, which is the number SocialPilot forgot. You get the inbox, approvals and custom reports, and SocialPilot keeps those custom reports for the $80 plan.
 
-**Price:** $65 a month, or $40 on yearly billing.
+By the month it's $65. Pay for the year and it's $40, so you'd be giving three people what you used to give two, at the same price. If your members are already in Zoho CRM, it connects to that as well.
 
-## The best SocialPilot alternatives for agencies
+It's one brand per plan. If the gym opens a café with its own Instagram, that's probably another brand and another charge. We've listed what else people run into in our [Zoho Social alternatives](/blog/best-zoho-social-alternatives).
 
-An agency that leaves SocialPilot will often pay more, as the table showed. So for each of these tools, the important question is what you'd get for the difference, and whether your clients would pay you for it.
+**Pros:**
+- Three people included
+- $40 a month if you pay yearly
+- The longest list of networks here
+
+**Cons:**
+- One brand
+- The inbox needs Premium
+- A fourth person costs extra
+
+**[Pricing](https://www.zoho.com/social/pricing.html):**
+- Standard: $15/month, 1 person, no inbox
+- Professional: $40/month, 1 person
+- Premium: $65/month, or $40 billed yearly, 3 people
+
+**The gym pays:** $65 a month, or $40 for the year
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** with all three of you logged in, and plan your next event in one go.
+
+## The Best SocialPilot Alternatives for Agencies
+
+A different reader now, so a different example: an agency with six people, eight clients and 30 accounts. On SocialPilot that's the $80 plan, ten more accounts at $4 and one more person at $5. It comes to $125.
+
+That's a good price. We want to be clear about it, because two of the three tools below will cost this agency more. You'd go because of something they have.
 
 ### 5. Metricool
 
-Metricool is the only tool in our agency column that can be much cheaper than SocialPilot. Its Advanced plan costs $67 a month for up to 15 brands, and it includes teammates and approvals. What decides the final price is how many of your clients use X, because each X account costs $10 more:
-
-| Eight clients | Metricool | SocialPilot, 30 accounts and six people |
-|---|---|---|
-| None of them on X | $67 | $125 |
-| Three on X | $97 | $125 |
-| All eight on X | $147 | $125 |
-
-An agency can therefore find its answer by counting. With up to five clients on X, Metricool costs less. With six or more, SocialPilot does.
-
 [![Metricool, seen from its homepage](/assets/blog/tools/metricool.webp)](https://metricool.com/)
 
-**Why leave SocialPilot for it:** paid plans keep your history without a limit, except on X, and you can follow up to 100 competitors. It also reports on ads, which helps when a client asks how a paid campaign compares with ordinary posts.
+**Best for:** agencies who spend the first of every month making reports
 
-**Where it falls short:** a brand can hold only one Google Business location. A client with four branches on Google would use four of your 15 brands. Our [Metricool alternatives](/blog/best-metricool-alternatives) cover its other weak points in more depth.
+[Metricool](https://metricool.com/) is an analytics and scheduling tool that charges by brand. For $67 you get 15 of them, with approvals and your team. It covers ads as well as posts, and it can follow up to 100 competitors, so you've got something to say when a client asks how they're doing "compared to everyone else".
 
-**Price:** $67 a month for 15 brands.
+Whether it's cheaper comes down to one thing: how many clients are on X. Each X account is $10.
+
+- None of the eight: $67
+- Three of them: $97
+- Five of them: $117
+- All eight: $147
+
+So up to five, Metricool wins. From six, SocialPilot does. Go and count.
+
+**Pros:**
+- Keeps your history for as long as you stay, except on X
+- Ads and posts in one report
+- 15 brands for $67
+
+**Cons:**
+- X costs extra, and only goes back 30 days
+- A client with four Google locations uses up four brands
+- No listening on its plan page
+
+**[Pricing](https://metricool.com/pricing/):**
+- Starter: $25/month, 5 brands, no approvals
+- Advanced: $67/month, 15 brands
+
+**The agency pays:** $67 to $147 a month. There's more on its weak spots in our [Metricool alternatives](/blog/best-metricool-alternatives).
 
 ### 6. Sendible
 
-Sendible is worth considering when your agency has many people and few clients. It charges for clients and accounts, and every plan has unlimited people. SocialPilot also offers unlimited people, but only on Agency Plus, at $200 a month.
-
-Take a team of 12 that looks after three clients. In SocialPilot, the Agency plan covers five of them and the other seven cost $5 each, so the total is $115. In Sendible, the Plus plan has room for three clients, and all 12 people can use it for $99.
-
 [![Sendible, seen from its homepage](/assets/blog/tools/sendible.webp)](https://www.sendible.com/)
 
-**Why leave SocialPilot for it:** you can hire people, or give a freelancer a login for one month, without changing the bill.
+**Best for:** agencies with more staff than clients
 
-**Where it falls short:** the advantage disappears when you have more clients. Our example agency with eight of them would pay $299, more than double SocialPilot's price. You'd lose Pinterest as well.
+[Sendible](https://www.sendible.com/) is a social media tool for agencies with unlimited people on every plan. SocialPilot has that too, but only once you're paying $200.
 
-**Price:** $99 for three clients, $199 for seven and $299 for 15.
+Our example agency shouldn't take it. Eight clients puts you on the $299 plan, more than twice what you pay now. But turn it round. Say there are twelve of you and three big clients. SocialPilot would be $115, and Sendible is $99, and the summer intern costs nothing in either month. If you're forever adding and removing freelancers, not having to think about it is worth something as well.
+
+You'd lose Pinterest. Check that with your wedding clients before anyone signs.
+
+**Pros:**
+- No charge for people, ever
+- Clients connect their own accounts
+- Bulk scheduling on every plan
+
+**Cons:**
+- The price jumps at the fourth and eighth client
+- No Pinterest
+- Custom reports from $199
+
+**[Pricing](https://www.sendible.com/pricing):**
+- Plus: $99/month, 3 clients
+- Premium: $199/month, 7 clients
+- Elite: $299/month, 15 clients
+
+**The agency pays:** $299 a month
 
 ### 7. Vista Social
 
-Social listening means following what people say about a brand when they don't write to it directly. SocialPilot's plan page doesn't list it, and Vista Social includes it from the first plan. It also gathers reviews from sites like TripAdvisor and OpenTable, which makes it interesting for an agency with restaurants or hotels among its clients.
-
-If you do move, Vista Social offers to bring your post history over from another tool, so you wouldn't have to start with an empty account.
-
 [![Vista Social, seen from its homepage](/assets/blog/tools/vista-social.webp)](https://vistasocial.com/)
 
-**Why leave SocialPilot for it:** you want to sell listening or review management to your clients. In that case the higher price is part of a service you charge for.
+**Best for:** agencies who can charge for listening
 
-**Where it falls short:** it's much more expensive. The Scale plan at $449 includes four people, so our agency of six would need extra seats, and X costs $29 for each profile. Our [Vista Social alternatives](/blog/best-vista-social-alternatives) include cheaper ways to get some of the same features.
+[Vista Social](https://vistasocial.com/) is a social media tool with listening and reviews from the first plan. SocialPilot's plan page doesn't list listening at all. If you've got restaurants and hotels, you can sell them this: somebody watching what's said about them, and answering every review.
 
-**Price:** $99, $199 or $449 a month.
+It's a lot more money, so it has to be something you sell. The $449 plan comes with four people and there are six in our agency. X is $29 for each profile. Spread over eight clients, that's at least $56 each before X, and either they pay for it or you do.
 
-## How long SocialPilot alternatives keep analytics data
+**Pros:**
+- Listening and an inbox from the first plan
+- Reviews from places like TripAdvisor
+- Says it can bring your post history with you
 
-Every one of these tools shows you results, but they don't all keep them for the same time. It's easy to miss this when you choose a tool, because nothing is missing in the first months. You notice it a year later, when you want to know whether this December was better than the last one.
+**Cons:**
+- X costs $29 a month per profile
+- Four people on the $449 plan
+- Approvals start at $199
 
-To answer that question, a tool has to keep at least 13 months of results. A plan that keeps three months can't show you last December at all, and a plan with 12 months loses it just as you need it:
+**[Pricing](https://vistasocial.com/pricing/):**
+- Professional: $99/month, 15 accounts, 2 people
+- Advanced: $199/month, 30 accounts, 3 people
+- Scale: $449/month, 70 accounts, 4 people
 
-| Tool | Entry plan | Higher plans | This December against last? |
-|---|---|---|---|
-| SocialPilot | 3 months | 12 months on Agency, 24 on Agency Plus | On Agency Plus |
-| Buffer | 30 days on Free | 2 years on paid plans | On any paid plan |
-| Metricool | 30 days on Free | No limit on paid plans, but 30 days for X | On any paid plan, except for X |
-| [SocialBee](https://socialbee.com/pricing/) | 3 months | 2 years | From $49 a month |
-| [Pallyy](https://pallyy.com/pricing) | 30 days on Free | 5 years | On any paid plan |
-| [Later](https://later.com/pricing/), yearly plans | 3 months | 1 year, then 2 years | On Scale |
+**The agency pays:** $449 a month or more. If that made you wince, we've got [cheaper ones that do some of the same](/blog/best-vista-social-alternatives).
 
-We couldn't find a figure for Social Champ, Zoho Social, Sendible or Vista Social, so ask them before you sign up.
+## SocialPilot Alternatives Comparison
 
-You can also protect yourself without changing anything. On the first day of each month, write four numbers for each account in a spreadsheet: followers, reach, link clicks and posts published. For a handful of accounts it takes about ten minutes. After a year you have a history of your own, and it stays with you if you change tools or move to a smaller plan.
+| Tool | The gym: 3 people, 5 accounts | The agency: 6 people, 30 accounts |
+|---|---|---|
+| SocialPilot | $80 | $125 |
+| Claritia | $49, without TikTok | $392, a plan for each client |
+| Social Champ | $45 | $149 |
+| Buffer | $60 | Up to $360 |
+| Zoho Social | $65, or $40 yearly | Ask about its agency plans |
+| Metricool | $77 with X | $67, plus $10 for each X account |
+| Sendible | $99 with approvals | $299 |
+| Vista Social | $228 with X | $449 or more |
 
-## Free SocialPilot alternatives
+The left column is full of ways to save. The right column mostly isn't. If you're an agency and you came here only for the price, you've already got a good one.
 
-SocialPilot has a 14-day trial and no free plan. Several other tools do have one, and all of them stop at one person. For the coworking space, that would mean that one member of staff does the posting and the others send their ideas.
+## Which Tools Remember Last December?
 
-- **Buffer Free** holds three accounts, X included, with ten posts scheduled on each. For most small businesses it's the most useful of the four.
-- **Social Champ Free** also holds three accounts, with 15 scheduled posts.
-- **Metricool Free** allows 20 posts a month for one brand, but it leaves out LinkedIn and X.
-- **Zoho Social Free** covers six channels. Scheduling isn't on its list of features, however, so it may not help you plan ahead.
+Nobody asks about this when they sign up. Then a year goes by, and you'd like to know if this December was better than the last one, and the tool has no idea what you're talking about.
 
-If you'd use up one of these in a month, our guide to [cheap social media tools](/blog/cheap-social-media-management-tools) compares the plans that come next.
+| Tool | How far back you can look |
+|---|---|
+| SocialPilot | 3 months on Business, 12 on Agency, 24 on Agency Plus |
+| Metricool | No limit on paid plans, 30 days for X |
+| Buffer | 2 years on paid plans |
+| [SocialBee](https://socialbee.com/pricing/) | 3 months, or 2 years from $49 |
+| [Later](https://later.com/pricing/) | 3 months, then 1 or 2 years on bigger plans |
 
-## When to stay with SocialPilot
+We couldn't find a number for Social Champ, Zoho Social, Sendible or Vista Social. Ask them.
 
-If you're two people with seven to ten accounts, stay. For $40 you have an inbox, bulk uploads and approvals, and the alternatives here give you little reason to move. With six accounts or fewer, Social Champ's $29 bundle is cheaper, so there you'd weigh $11 a month against the work of changing tools.
+Even 12 months isn't enough to compare two Decembers. You need 13. So here's a free fix, whichever tool you're on: on the first of each month, write down followers, reach and clicks for each account in a spreadsheet. It takes ten minutes. It's yours for good.
 
-Most agencies with up to about 40 accounts and six people should probably stay too. With 40 accounts, the Agency plan comes to $165, and it includes client approval and reports with your own brand. The table earlier in this guide shows how few tools come close to that.
+If history is the only thing you're missing and you've got around 50 accounts, look at SocialPilot's Agency Plus before you leave. At that size you're already paying $200 on Agency, and Plus is $200 with unlimited people and two years of results.
 
-There's one more case. If the only thing you're missing is a longer history, compare Agency Plus with your current bill before you look elsewhere. It costs $200 with 50 accounts, unlimited people and 24 months of results. An agency with 50 accounts already pays $200 on the smaller plan, because 30 extra accounts at $4 add $120. For that agency, the longer history costs nothing more.
+## Conclusion
 
-## FAQs about SocialPilot alternatives
+For a small team, Social Champ is the easy move, and Zoho Social is the better deal if you can pay for a year. For an agency, count the clients on X and look at Metricool. Otherwise, you might be fine where you are, and that's a good result too.
 
-### Can I add a third person to SocialPilot's Business plan?
+Come to us if it's three of you, one brand, and the newsletter hasn't gone out since March.
 
-SocialPilot's page lists extra people and extra accounts for the Agency plan. We didn't see either of them for Business, so ask its support team before you upgrade.
+Whatever you do, download your old reports before you cancel. The new tool only knows what's happened since you met.
 
-### Which SocialPilot alternative should an agency choose?
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for a month. No card, no limit on people, so bring Sam.
 
-Choose Metricool if price and reports matter most and few of your clients use X. Choose Sendible if you have a large staff and only a few clients.
+## FAQ
+
+### What is the best SocialPilot alternative?
+
+For a team of three, Social Champ at $9 an account, or Zoho Social Premium if you pay yearly. For an agency with few clients on X, Metricool.
+
+### Can you add a third person to SocialPilot's $40 plan?
+
+We only saw extra people listed for the Agency plan, at $5 each. Ask their support before you upgrade, because it's a $40 question.
+
+### Is there a free SocialPilot alternative?
+
+SocialPilot doesn't have a free plan, but Buffer, Social Champ and Metricool do, each for one person. Buffer's is the most useful for a small business. Our guide to [cheap social media tools](/blog/cheap-social-media-management-tools) goes through what comes after free.
 
 ### Does SocialPilot have social listening?
 
-It isn't on the plan page we read. Vista Social includes it, and Social Champ has it on its Agency plan.
+It isn't on the plan page we read. Vista Social has it from the first plan, and Social Champ has it on Agency, or for $29 more on Professional.
 
-### Which SocialPilot alternatives include private messages?
+### Which alternatives can answer private messages?
 
-Metricool and Vista Social describe an inbox that goes beyond comments, as SocialPilot does. Social Champ has an inbox on every plan and Zoho Social has one on Premium, so ask both of them which networks' messages are covered. Claritia and Buffer focus on comments.
-
-### Do I need a social media tool for one business?
-
-You may not. If you only use Facebook and Instagram, Meta Business Suite is free and covers both. A paid tool becomes useful when you have more networks, or more people who need to work on the same posts.
-
-## Get started with Claritia
-
-Decide first which of the two groups you belong to. If you're a small team, count the people who need to publish, and leave out anyone who only sends ideas. If the answer is two, SocialPilot's $40 plan is still hard to improve on. If it's three or more, compare the first four tools here with your own number of accounts.
-
-If you're an agency, count the clients who use X and write down the one feature you miss most. Those two facts are usually enough to choose between Metricool, Sendible and Vista Social.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** if there are three or more of you and you send a newsletter as well. Everyone can join on the first day.
-
-Whichever tool you choose, download your SocialPilot reports before you cancel, as far back as they go. The new tool may not be able to show results from before you connected it, and you'll want last year's numbers when you plan the next one.
+Vista Social and Metricool say so. Zoho Social and Social Champ have inboxes too, so check your networks with them. Buffer and Claritia stick to comments. If you're weighing up more of these for a bigger number of accounts, our [Publer alternatives](/blog/best-publer-alternatives) price them for a growing team.

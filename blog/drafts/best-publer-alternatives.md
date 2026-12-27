@@ -1,240 +1,322 @@
 ---
 title: 7 Best Publer Alternatives for Small Teams (2027)
-description: Publer's price climbs with each account and each helper. Compare 7 alternatives for a team of four, plus free plans and a quick test before you move.
+description: Publer's price goes up with every account and every helper. See 7 alternatives priced for a team of four, today and after they double their accounts.
 category: Social
 kind: social
 date: 2027-05-07
 ---
 
-Publer is a social media scheduler that handles large numbers of posts well. Its pricing page shows $5 a month for the Professional plan and $10 for Business, which looks low next to most of its competitors. Those prices are for one social account and one person, however, and the total goes up each time you add either.
+Open Publer's pricing page and move the slider to the number of accounts you have. Then move the other one, for people. Watch the $5 leave.
 
-For someone who works alone with one or two accounts, this is a fair way to charge. For a small team it means that the bill grows in two directions at once. A business with five accounts and four people who help with posts pays for the accounts and for the helpers, and a new account or a new colleague raises the price again.
+It's a fair way to charge, and if there's one of you with two accounts it's a very cheap one. It gets less fun when a small team grows, because the bill goes up twice: once for the TikTok account and again for the person who's going to run it. That's when people start looking around, and it's probably why you're here.
 
-This guide is for teams in that position. It starts with a short test that tells you what Publer would really cost you, because the answer may be that you should stay. It then prices seven alternatives for a team of four, explains what each one does better and worse than Publer, and compares the free plans.
+You might not need to leave, though. Publer is good at things most of this list isn't, like loading a month of posts in one go and bringing the old ones back. So we'll start with a two-minute check. After that there are seven alternatives, priced for a team of four as it is now and as it'll be next year. One of them, Claritia, is ours. It's first for teams who send emails about the same things they post about, and it covers far fewer networks than Publer does.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and invite the whole team before you've paid for anything.
+The prices are from December 22, 2026, and they're month to month.
 
-## Key takeaways
+## First, Find Your Own Number
 
-- [Publer](https://publer.com/plans) shows $5 a month on Professional and $10 on Business. Both are for one account and no extra people.
-- If the number of people is your problem, look at Social Champ, Sendible, Planable or Buffer's Team plan. None of them charges for logins.
-- If you want to answer comments and messages in one place, choose SocialPilot. Publer doesn't list an inbox.
-- If you need a free plan that includes X, choose Buffer.
-- [Claritia](/) is $49 a month with five accounts, unlimited teammates and email. It posts to LinkedIn, Instagram, X and Facebook only, so it can't replace Publer on TikTok, Telegram or Pinterest.
+Publer's price for your team isn't written anywhere, so nobody's article can tell you what it is. This will:
 
-The prices come from each tool's own page and are monthly rates. We read them on December 22, 2026.
+1. **Set the accounts slider.** Count what you've posted to this month, not everything you've ever connected. Two Facebook pages are two accounts.
+2. **Set the people slider.** That's your helpers. You're included already.
+3. **Look at both plans.** Reports, best times and competitor tracking are only on Business, which starts at twice the price of Professional.
+4. **Try one more account.** Every tenth account is free on Publer, and every tenth person too. If you've got nine of something, it's worth a look.
 
-## How to calculate your Publer price
+Then find an old invoice. Publer says existing customers keep the price they joined at. If yours is lower than what the slider shows today, that's a discount you can't get back once you've left.
 
-We can't print your Publer price, because it isn't written on the page. The page has two sliders, one for accounts and one for people, and it works out the total when you move them. So before you compare anything, spend about three minutes on finding your own number:
+Got the number? If it's under $45 and nothing's about to change, close this page. We mean it. The cheapest team plan with approvals further down is $45.
 
-1. Open Publer's plan page and set the first slider to the accounts you use every week. Two Facebook pages count as two accounts.
-2. Set the second slider to your helpers. You're the plan owner, so don't count yourself.
-3. Write down the monthly price for Professional, and then the one for Business.
-4. Decide which of the two plans you need. Reports, the best times to post and competitor tracking are only on Business.
-5. Keep that price next to you when you read the table in the next section.
+## What Is a Publer Alternative?
 
-The fourth step matters more than it seems. Business costs twice as much as Professional for the first account, so if you only look at the lower price and later find that you need reports, your comparison is wrong from the start.
+A Publer alternative is a tool that schedules your posts to several networks and doesn't charge the way Publer does. Most people who go looking want one of these as well:
 
-There is also a discount that's easy to miss. Publer gives you every tenth account free, and it does the same for every tenth person. If you have nine accounts and you've been thinking about another, add it on the slider and see what happens to the price.
+- An inbox, which Publer doesn't list
+- A flat price, so a new helper doesn't cost anything
+- Clearer approvals, for when somebody new is posting
+- Reports without moving to the bigger plan
 
-## Cost of Publer alternatives for four people
+## The 7 Best Publer Alternatives in 2027
 
-To compare the other tools fairly, we gave them all the same team. Our example is an escape room where the owner, two game hosts and a freelance designer all help with posts. They have five accounts today. Next year they plan to open a second location under the same name, and they expect to have ten accounts by then.
+### Quick match
 
-The table shows both situations, because a tool that is cheap today can be expensive after the second location opens. The last column says what makes each price go up:
+| What's getting bigger | Start with |
+|---|---|
+| Your mailing list, along with everything else | [Claritia](#1-claritia) |
+| The team, and you're on some unusual networks | [Social Champ](#2-social-champ) |
+| The team, and you trust them all | [Sendible](#3-sendible) |
+| The number of opinions about each post | [Planable](#4-planable) |
+| The pile of unanswered messages | [SocialPilot](#5-socialpilot) |
+| Your ad budget | [Metricool](#6-metricool) |
+| Nothing, you'd just like it to be free | [Buffer](#7-buffer) |
 
-| Tool and plan | 4 people, 5 accounts | 4 people, 10 accounts | What moves the price |
-|---|---|---|---|
-| Publer | Your slider | Your slider | Accounts and people |
-| [Social Champ](https://www.socialchamp.com/pricing/) Growth | $45 | $90 | Accounts |
-| [SocialPilot](https://www.socialpilot.co/pricing) Agency | $80 | $80 | The 6th person or 21st account |
-| [Sendible](https://www.sendible.com/pricing) | $35, no approvals | $99 | Brands and accounts |
-| [Planable](https://planable.io/pricing/) Pro | $59 | $59 | Brands |
-| [Buffer](https://buffer.com/pricing) Team | $60 | $120 | Accounts |
-| [Metricool](https://metricool.com/pricing/) Advanced, one X account | $77 | $77 | Brands and X accounts |
-| [Claritia](/pricing) | $49 | $149 | Accounts and emails |
-
-The tools grow in three ways. Social Champ and Buffer charge for each account, so their price doubles when the accounts double. SocialPilot, Planable and Metricool sell a plan with room to spare, so the second location costs nothing extra. You pay for that room from the first day, though, including the months when it's empty. Sendible and Claritia are between the two. Their price stays the same until a plan is full, and then you move up to a larger one.
-
-This is easier to see over a longer distance. The chart follows three of the tools as the same team of four goes from five accounts to 20:
-
-:::chart
-title: Monthly price as a team of four adds accounts
-unit: $
-series: Social Champ Growth | SocialPilot Agency | Claritia
-5 accounts: 45 | 80 | 49
-10 accounts: 90 | 80 | 149
-15 accounts: 135 | 80 | 149
-20 accounts: 180 | 80 | 399
-:::
-
-With five accounts, SocialPilot is the most expensive of the three. By ten accounts it has become the cheapest, and it stays at $80 all the way to 20. A team that knows it will keep adding accounts can therefore start with the higher price and save money later.
-
-Our own product doesn't do well on the right side of this chart. Claritia's larger plans also include 50,000 and 200,000 emails a month, and that is most of what you'd be paying for. If you have 20 accounts and you only need to publish posts, SocialPilot is the better choice.
-
-## What to look for in a Publer alternative
-
-A Publer bill depends on two things, so we asked every pricing page the same two questions. What does one more account cost, and what does one more person cost? Once you know which of the two is likely to change for you, most of the list can be ruled out. The escape room will add accounts but probably not people, so for them a flat plan makes sense. A charity with three accounts and a dozen volunteers has the opposite problem.
-
-After that, we looked for the things Publer doesn't list, such as an inbox, and for the ones it keeps for the Business plan, such as reports. Then we checked what you might lose, because Publer covers more networks than most.
-
-Two things about our method may affect how you read this. We compared public pages and didn't test the tools by hand. And Claritia, which is first in the list, is our own product.
-
-## Best Publer alternative for email newsletters
+Here's our team of four. It's a made-up cinema with one screen: the owner, two people from front of house, and a freelance designer who does the posters. They have five accounts. Next year they're opening a second screen across town under the same name, and that'll make it ten.
 
 ### 1. Claritia
 
-Publer's work ends when a post is published. For many businesses, the post is only one part of what they need to announce something. When the escape room opens its new "haunted library" game, it wants social posts, but it also wants to write to the people who have played before, and it needs a page where they can join the list for the first week. With a scheduler, those last two parts are done in other tools.
-
-[Claritia](/platform/campaigns) plans and writes all three together. You describe the new game, and it drafts the posts, the email to past players and the sign-up page. They stay drafts until an owner has approved each one.
-
 ![A landing page written by Claritia for a spring tasting night, with an email box and a sign-up button](/assets/blog/ui/ui-forms-landing-page.webp)
 
-The Growth plan fits the escape room as it is today. It has room for five accounts and 10,000 emails a month, and all four people can log in without changing the price.
+**Best for:** teams whose best customers are on an email list
 
-**Where it falls short:** Claritia posts to four networks, and Publer lists 13. You can't upload posts in bulk from a spreadsheet, and there's no queue that publishes old posts again. The second location would also be expensive, because ten accounts need the Pro plan at $149. That is only good value for a business that emails its customers regularly.
+[Claritia](/) is an AI marketing platform that writes your posts, emails and sign-up pages as one campaign. It's our own product.
 
-**Price:** $49 a month on Growth, or $39 when you pay for a year.
+Publer's job ends when the post is out. The cinema's doesn't. When they put on an all-night horror marathon, they want posts, but they also want to write to the 900 people who came to the last one, and they need a page where you can grab a seat before it sells out. In [Claritia](/platform/campaigns) you'd say what the night is and how many seats you'd like to fill. All three come back as drafts, in the way the cinema already writes, and the owner approves them.
 
-## Best Publer alternatives for teams
+All four people can log in for the same $49. Next year's a different story. Ten accounts need the $149 plan, and most of what you'd be paying for there is 50,000 emails. If the cinema didn't email much, we'd tell it to go with SocialPilot.
 
-The next three tools have one thing in common: none of them charges for people. They differ in what they count instead, which is accounts, brands or the number of posts.
+You'd also be giving up the weird and wonderful end of Publer. We post to four networks and it does 13. We don't recycle old posts either.
+
+**Pros:**
+- Posts, email and a sign-up page from one idea
+- No charge for people or contacts
+- Nothing goes out without a yes
+
+**Cons:**
+- LinkedIn, Instagram, X and Facebook only
+- No recycling and no spreadsheet upload for posts
+- A big step up in price after five accounts
+
+**[Pricing](/pricing):**
+- Growth: $49/month, 5 accounts, 10,000 emails
+- Pro: $149/month, 15 accounts, 50,000 emails
+
+**The cinema pays:** $49 a month now, $149 next year
 
 ### 2. Social Champ
 
-Social Champ is the easiest replacement for most teams that use Publer now. It posts to 12 of the same 13 places, including Telegram and Mastodon, which few of the other tools here offer. The missing one is WordPress, and Social Champ lists that as an app it works with. If your calendar covers an unusual mix of networks, you probably won't have to give one up.
-
-The Growth plan also keeps the way of paying that you already know. You pay $9 a month for each account, and the charge for people disappears. Approvals are part of Growth, and every plan comes with an inbox and a design editor.
-
 [![The Social Champ website](/assets/blog/tools/social-champ.webp)](https://www.socialchamp.com/)
 
-**Where it falls short:** paying by account becomes expensive as you grow, and at ten accounts Growth costs more than SocialPilot. Social Champ also sells fixed bundles, and these are better value at that size. Its Professional bundle has 12 accounts and five people for $59 a month, a price we read on December 26, 2026. With yearly billing it's $47.20.
+**Best for:** Publer users who'd like to change as little as possible
 
-**Price:** $9 an account each month on Growth, so $45 for the escape room today.
+[Social Champ](https://www.socialchamp.com/) is a social media scheduler with an inbox. It's the easiest move from Publer, because it posts to nearly all the same places, Telegram and Mastodon included. You pay by the account here too. The charge for people is what goes away.
+
+On Growth that's $9 an account with everyone invited and approvals built in, so the cinema pays $45. When the second screen opens, there's a better deal on the other price list. The Professional bundle is $59 with 12 accounts and five people. Ten accounts on Growth would be $90. It's worth knowing that both lists exist, because the page won't tap you on the shoulder.
+
+**Pros:**
+- 12 networks, including the odd ones
+- Inbox on every plan
+- Unlimited people on Growth
+
+**Cons:**
+- You have to work out which price list suits you
+- Listening costs extra
+- The free plan stops at 15 scheduled posts
+
+**[Pricing](https://www.socialchamp.com/pricing/):**
+- Growth: $9/month per account, unlimited people
+- Standard: $29/month, 6 accounts, 2 people
+- Professional: $59/month, 12 accounts, 5 people
+
+**The cinema pays:** $45 a month now, $59 next year
 
 ### 3. Sendible
 
-Sendible has the lowest bill in our table. Its Core plan is $35 a month for six accounts with no limit on people, and it includes bulk scheduling, unlimited AI writing and replies to comments. For a small team that already trusts one another's work, it does most of what Publer does for a price that's known in advance.
-
-The condition is in the word "trusts." Core has no approval step, so anyone with a login can publish. If the owner of the escape room wants to read a new host's posts before they go out, this plan doesn't offer a way to do it.
-
 [![The Sendible website](/assets/blog/tools/sendible.webp)](https://www.sendible.com/)
 
-**Where it falls short:** the seventh account moves you to the Plus plan at $99, which is a large step for a young business. You do get something for it, since Plus adds approvals and has room for 18 accounts. Pinterest, Telegram and Mastodon aren't on its network list.
+**Best for:** small teams who already trust each other with the password
 
-**Price:** $35 a month for one brand and six accounts, then $99.
+[Sendible](https://www.sendible.com/) is a social media tool that charges for brands and accounts. For $35 you get six accounts, unlimited people, bulk scheduling, unlimited AI writing and replies to comments. It has the lowest bill on this page for the cinema as it is today.
+
+There's no approval step at that price. Anyone who can log in can publish. With four people who've known each other for years, that's fine. When front of house hires a nineteen-year-old with a sense of humor, you may want the owner to see it first.
+
+And the seventh account moves you to Plus, at $99. You do get approvals there, and room for 18 accounts, so the second screen would be paying for the third and fourth.
+
+**Pros:**
+- The cheapest here for a team with six accounts or fewer
+- Bulk scheduling on every plan, for people who like Publer's
+- Unlimited people
+
+**Cons:**
+- No approvals on Core
+- $35 to $99 with one more account
+- No Pinterest, Telegram or Mastodon
+
+**[Pricing](https://www.sendible.com/pricing):**
+- Core: $35/month, 6 accounts
+- Plus: $99/month, 18 accounts, approvals
+- Premium: $199/month, 42 accounts
+
+**The cinema pays:** $35 a month now, $99 next year
 
 ### 4. Planable
 
-Planable is built around the conversation that happens before a post is published. Everyone on the team sees the post as it will appear, and they can comment on a particular word or suggest a different sentence. If four people have opinions about one caption, the discussion stays next to the caption and doesn't get spread over a group chat.
-
-It charges for each brand and never for a person. For the escape room, that makes the second location simple. It opens under the same name, so it's still one brand, and Pro has room for ten pages.
-
 [![The Planable website](/assets/blog/tools/planable.webp)](https://planable.io/)
 
-**Where it falls short:** Pro allows 150 posts a month. Many Publer users chose it because they publish in bulk, so count your posts for a normal month before you switch. Reports and the inbox are also separate, at $14 and $9 a month. With both of them, Pro comes to $82.
+**Best for:** four people with four opinions about one caption
 
-**Price:** $59 a month for a brand with up to ten pages. If four pages are enough, Basic is $39.
+[Planable](https://planable.io/) is a tool for planning and approving posts together. Everyone sees the post as it'll look. They can comment on one word, or suggest a different sentence, and it stays with the post. You'd be surprised how much of a team's week goes into finding out which version was the final one.
 
-## Best Publer alternative for a social inbox
+It charges by brand, and the cinema's second screen has the same name, so it's still one brand. Ten pages fit on Pro. The bill next year is the same as the bill this year, which is a nice thing to be able to say.
+
+Two warnings if you're coming from Publer. Pro stops at 150 posts a month, so count what you send in a busy month first. And the inbox and reports are extra, at $9 and $14.
+
+**Pros:**
+- Comments and edits right on the post
+- Unlimited people
+- First 50 posts are free
+
+**Cons:**
+- 150 posts a month on Pro, 60 on Basic
+- Reports and inbox cost extra
+- Basic can post to X once a day
+
+**[Pricing](https://planable.io/pricing/) (per brand):**
+- Basic: $39/month, 4 pages
+- Pro: $59/month, 10 pages
+
+**The cinema pays:** $59 a month now and next year, or $82 with the inbox and reports
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** with the whole team, and see your next event as a post, an email and a page.
 
 ### 5. SocialPilot
 
-People don't only read a business's posts, they also reply to them. Someone asks the escape room whether the new game is too scary for a ten-year-old, and someone else sends a private message about booking for a group. Without an inbox, a person has to open each app and look for these questions, and the ones on the less popular networks are easily missed.
-
-SocialPilot collects comments, private messages and replies to your stories on one screen, and it does this on every plan. It can also load many posts at once and repeat the good ones, so a team that is used to Publer can keep working in much the same way.
-
 [![The SocialPilot website](/assets/blog/tools/socialpilot.webp)](https://www.socialpilot.co/)
 
-**Where it falls short:** the third person doubles the price. Two people can use the Business plan at $40 with ten accounts, but a team of three needs Agency at $80. If you have three people and only a few accounts, Social Champ or Planable will cost less. Telegram and Mastodon aren't on its integrations page.
+**Best for:** teams who are growing and know it
 
-**Price:** $40 a month for two people, or $80 for up to five people and 20 accounts.
+[SocialPilot](https://www.socialpilot.co/) is a scheduler with an inbox, sold in big plans. "Is the marathon too scary for my dad?" comes in as a comment. "Can we book the whole back row?" comes in as a private message. In Publer you'd go looking for both. Here they're on one screen, on every plan.
 
-## Best Publer alternative for analytics
+It also does bulk scheduling and can repeat a good post, so it won't feel like a foreign country.
+
+At $80 it's the most expensive tool for the cinema today. Next year it's still $80, and it's $80 all the way to 20 accounts. That's the trade. You pay for space now and stop thinking about it.
+
+**Pros:**
+- Comments, messages and story replies on every plan
+- 20 accounts and 5 people for $80
+- Bulk scheduling and repeating posts
+
+**Cons:**
+- The third person takes you from $40 to $80
+- No Telegram or Mastodon on its network page
+- No free plan
+
+**[Pricing](https://www.socialpilot.co/pricing):**
+- Business: $40/month, 10 accounts, 2 people
+- Agency: $80/month, 20 accounts, 5 people
+
+**The cinema pays:** $80 a month now and next year
 
 ### 6. Metricool
 
-Publer's Business plan has good reports about your posts. Metricool is worth a look when you need to know more than that, and in particular when you pay for advertising. It shows ad results from Meta, Google and TikTok beside the results of your ordinary posts, so you can see both in the same place. You can also follow up to 100 competitors.
-
-It keeps the data for longer as well. On paid plans you can look back over everything it has collected for you, except on X, where the limit is 30 days.
-
 [![The Metricool website](/assets/blog/tools/metricool.webp)](https://metricool.com/)
 
-**Where it falls short:** team roles and approvals are only on the Advanced plan, which is $67 a month and has room for 15 brands. The escape room has one brand, so it would be paying for a lot of space it doesn't use. X costs $10 more for each account.
+**Best for:** teams who spend money on ads
 
-**Price:** $67 a month for a team, or $25 on Starter for someone who works alone.
+[Metricool](https://metricool.com/) is an analytics and scheduling tool. Publer's reports are good, once you're on Business. Metricool goes further and shows your Meta, Google and TikTok ads next to your ordinary posts. So if the boosted trailer did worse than a photo of the popcorn machine, you'd see it on one screen.
 
-## The best free Publer alternative
+It also remembers. On paid plans you can look back over everything it has collected, apart from X, where it's 30 days.
+
+For a team it has to be Advanced, since roles and approvals start there. That's $67 with room for 15 brands, and the cinema has one. It would rattle around in there a bit.
+
+**Pros:**
+- Ads and posts in the same report
+- Long history on paid plans
+- Has an inbox
+
+**Cons:**
+- Team features need the $67 plan
+- X is $10 more per account
+- LinkedIn isn't on the free plan
+
+**[Pricing](https://metricool.com/pricing/):**
+- Free: 1 brand, 20 posts a month
+- Starter: $25/month, 5 brands
+- Advanced: $67/month, 15 brands
+
+**The cinema pays:** $77 a month, with X
 
 ### 7. Buffer
 
-The free plans of Publer and Buffer look almost the same. Each lets you connect three accounts and keep ten posts waiting on each one. The difference is X. Buffer treats it as an ordinary account, and Publer only offers it to paying customers. If X is one of your three, that decides it.
-
-Buffer is also one of the simpler tools here to understand when you do start paying. Every account costs the same, and on the Team plan people are free and approvals are included.
-
 [![The Buffer website](/assets/blog/tools/buffer.webp)](https://buffer.com/)
 
-**Where it falls short:** the Team plan costs $12 for each account. At ten accounts that comes to $120 a month, which is more than any other tool in our table except ours. Its plan page doesn't list bulk uploads either, so someone who loads a month of posts at a time should check that first.
+**Best for:** one person, three accounts, zero dollars
 
-**Price:** free for three accounts, then $6 an account for one person or $12 for a team.
+[Buffer](https://buffer.com/) is a simple scheduler with a free plan that's almost a twin of Publer's. Both give you three accounts and ten posts waiting on each. Buffer's includes X. Publer keeps X for paying customers. If X is one of your three, that's your answer.
 
-## What free Publer alternatives include
+For a team it's tidy but not cheap. The Team plan is $12 an account with unlimited people and approvals, which is $60 for the cinema and $120 once the second screen opens. Social Champ charges $9 for the same idea.
 
-Several other companies have a free plan, and they limit it in different ways. Some restrict the number of accounts, others the number of posts, and a few leave out a network. The table shows what you get from each one without paying:
+**Pros:**
+- X on the free plan
+- Very little to learn
+- Unlimited people on Team
 
-| Free plan | Accounts | Posts | X? | Worth knowing |
+**Cons:**
+- Gets pricey past five or six accounts
+- Comments only in the inbox
+- Bulk uploads aren't on its plan page
+
+**[Pricing](https://buffer.com/pricing) (per account):**
+- Free: 3 accounts
+- Essentials: $6/month, 1 person
+- Team: $12/month, unlimited people
+
+**The cinema pays:** $60 a month now, $120 next year
+
+## Publer Alternatives Comparison
+
+| Tool | Now: 4 people, 5 accounts | Next year: 10 accounts | Approvals | Inbox |
 |---|---|---|---|---|
-| Publer | 3 | 10 waiting on each | No | Keeps published posts for 24 hours |
-| Buffer | 3 | 10 waiting on each | Yes | 30 days of results |
-| Social Champ | 3 | 15 scheduled | Not ruled out, so check | One person |
-| Metricool | 1 brand | 20 a month | No | LinkedIn is left out too |
-| [Pallyy](https://pallyy.com/pricing) | 1 brand, up to 11 accounts | 15 a month | Listed | Photos only, with no video |
-| [HeyOrca](https://www.heyorca.com/pricing) | 2 | 15 a month | Not listed | Starts as a 14-day Pro trial |
-| [CoSchedule](https://coschedule.com/pricing) | 1 | 15 waiting | Check | One account only |
+| Publer | Your slider | Your slider | Paid plans | Not listed |
+| Claritia | $49 | $149 | Yes | Comments |
+| Social Champ | $45 | $59 | Yes | Yes |
+| Sendible | $35 | $99 | From $99 | Yes |
+| Planable | $59 | $59 | Yes | $9 extra |
+| SocialPilot | $80 | $80 | Yes | Yes |
+| Metricool | $77 | $77 | Yes | Yes |
+| Buffer | $60 | $120 | Yes | Comments |
 
-There is a difference between posts that are "waiting" and posts "a month." With ten posts waiting on an account, you can add another as soon as one has gone out, so you can publish as often as you like. With 20 posts a month, you have to stop at 20. For a business that posts several times a week on more than one network, the first kind lasts much longer.
+If we were running that cinema, and all we did was post, we'd take Social Champ. It's near the bottom of the first column and tied for the bottom of the second.
 
-Most of these plans are made for one person, so a team of four will need a paid plan before long. They're still useful as a way to learn how a tool works, because there is no trial period that runs out.
+## What About the Free Plans?
 
-## When to stay with Publer
+A team of four will grow out of any of these, but they're a good way to try a tool without a clock running.
 
-Changing tools takes time, and Publer is a good choice for more people than a list like this may suggest. We'd stay with it in these situations:
+| Free plan | Accounts | How much you can post | X? |
+|---|---|---|---|
+| Publer | 3 | 10 waiting on each | No |
+| Buffer | 3 | 10 waiting on each | Yes |
+| Social Champ | 3 | 15 scheduled | Check when you sign up |
+| Metricool | 1 brand | 20 a month | No, and no LinkedIn |
+| [Pallyy](https://pallyy.com/pricing) | 1 brand | 15 a month, photos only | Listed |
+| [HeyOrca](https://www.heyorca.com/pricing) | 2 | 15 a month | Not listed |
 
-- **You're one or two people with a few accounts.** This is where Publer's way of charging works in your favor, and your slider price is probably lower than anything in our table.
-- **You post to Telegram, Mastodon or WordPress.** Few tools have all three in one calendar with the larger networks.
-- **You schedule a lot at once.** If you load 200 posts in one sitting, Publer is built for that, and several tools on this page aren't.
-- **You run a charity.** Publer takes 50% off for charities. Our [list of tools for nonprofits](/blog/social-media-management-tools-for-nonprofits) has others that offer something similar.
-- **You joined a while ago.** Publer says that existing customers keep their price. If yours is lower than the price on the page today, you may not be able to get it back after you leave.
+Watch the word "waiting". Ten posts waiting means you can add another as soon as one goes out, so there's no real limit on your month. Fifteen a month means that on the 20th you might be finished.
 
-The last point is worth checking before you do anything else. Compare your latest invoice with the slider price for the same number of accounts and people. If the invoice is lower, count the difference as part of the cost of moving.
+## When to Stay With Publer
 
-## FAQs about Publer alternatives
+- **There's one of you, or two.** The slider's on your side.
+- **You schedule 200 posts on a Sunday night.** Publer is made for that, and most of the others would groan.
+- **You post to WordPress and Telegram from the same calendar.** Good luck finding that elsewhere.
+- **You're a charity.** Publer takes half off. There are a few more like that in our [list for nonprofits](/blog/social-media-management-tools-for-nonprofits).
 
-### How much is Publer for ten accounts?
+If you do go, remember that your recycled posts stop when Publer does. Copy the best ones out first. They've been working for you for a year, and you may have forgotten they're there.
 
-The page calculates it when you move the slider, and it isn't printed as text we could read. You pay for nine accounts, because the tenth is free.
+## Conclusion
 
-### Does Publer have an inbox?
+Ask what you'll have more of next year. If it's people, go to Social Champ, or Sendible if nobody needs checking. If it's accounts, pay for SocialPilot now and leave it alone. If it's arguments about commas, Planable.
 
-We didn't find one in its plan list. SocialPilot, Social Champ and Metricool each have one, and Buffer has a place to answer comments.
+If it's customers on a mailing list, and you're writing everything twice, come and try ours.
 
-### Which Publer alternative is best for approvals?
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days. You don't need a card, and the whole team can come.
 
-Planable, if your team discusses the wording of posts before they go out. Our list of [Loomly alternatives](/blog/best-loomly-alternatives) looks at approvals in more detail and also prices a team of four.
+## FAQ
 
-### Is there a cheaper Publer alternative for one person with many accounts?
+### What is the best Publer alternative?
 
-Look at Pallyy Pro. It costs $25 a month for one brand with up to 11 accounts, and it includes an inbox. You can't add a second person to that plan, so it only suits someone who works alone.
+For a small team, Social Champ. It posts to nearly the same networks, has an inbox and doesn't charge for people on its $9 plan. For one person who wants to pay nothing, Buffer.
 
-### Do recycled posts keep running after I leave Publer?
+### Is there a free alternative to Publer?
 
-No. A repeating schedule stops when the tool that runs it stops. SocialPilot can repeat posts, so you could set up your best ones again there.
+Buffer's free plan is the closest, with the same three accounts and ten posts waiting on each, and it includes X. Pallyy, Metricool, HeyOrca and Social Champ have free plans too.
 
-## Get started with Claritia
+### Does Publer have a social inbox?
 
-Begin with the slider test, and write the result at the top of a page. Under it, write the number of people who will need a login a year from now, and the number of accounts you expect to have. If your Publer price is under $45 and those numbers aren't going to change much, stay where you are. The lowest price in our table with an approval step is $45, so moving would save you very little.
+We didn't find one on its plan page. SocialPilot, Social Champ and Metricool each have one, and Buffer collects comments.
 
-If the numbers are going to grow, choose the tool by what will grow. For more people, look at the ones that don't charge for logins. For more accounts, look at the flat plans. During the trial, ask your helpers to use it for their normal work, because they'll notice problems that a comparison table can't show.
+### How much does Publer cost for ten accounts?
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** if your next launch needs an email and a sign-up page as well as posts. You have 30 days to try it, and it doesn't ask for a card.
+You'd have to move the slider, because the total isn't printed on the page. You'd be paying for nine of them, since the tenth is free.
+
+### Which Publer alternative has the best approvals?
+
+Planable, if people discuss the wording. If somebody just needs to say yes, Social Champ Growth does it for less. Our [Loomly alternatives](/blog/best-loomly-alternatives) go further into approvals.

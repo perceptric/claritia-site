@@ -1,362 +1,314 @@
 ---
 title: 7 Best Resend Alternatives for Marketing Teams (2027)
-description: Compare 7 Resend alternatives for marketing teams in 2027, with prices for the same small app and newsletter, and a clear pick for each kind of team.
+description: Resend is made for developers. If you're the marketer, here are 7 alternatives for 2027 with real prices, plus how to keep Resend and add just one tool.
 category: Email API
 kind: email
 date: 2027-02-04
 ---
 
-Resend is an email service built for developers. It sends the emails an app needs, such as receipts and sign-in codes, and it can send newsletters too. For a developer working alone, it's often all that's needed, and there is little reason to leave.
+There's a typo in your welcome email. You found it on your second day in the job, and you'd fix it yourself if you could. But the email lives in the app's code, the developer is busy with a release, and so three weeks later every new customer is still being told "Welcom".
 
-The situation changes when a marketer joins the team. They want a sign-up form on the website, or they want to change two sentences in the welcome email. Then they find that the form has to come from another tool, and that the welcome email is stored in the app's code, where only a developer can edit it. Neither problem is a fault in Resend. It was built for one kind of user, and now a second kind needs to work with it.
+If your company sends email with Resend, you may know this feeling. Resend was made for developers, and developers love it for good reasons. It gets awkward when the second person arrives, the one who's supposed to do the marketing.
 
-This guide compares seven alternatives from the point of view of that team. In short, Loops is the closest match for software companies, Brevo suits small budgets, and Claritia fits when email is one part of a wider campaign. We explain where Resend becomes difficult, price most of the tools for the same small app, and describe who each one suits. The last part covers what you'd lose by leaving, and how to keep Resend and add a second tool beside it.
+This list is for that second person. We looked at seven alternatives and asked the same thing of each one: what could you do in it without asking anybody? Prices come from each company's own page and were read on December 22, 2026. Claritia is ours, and we've put it first for marketers who do more than email. If your developer writes all the emails and likes it that way, keep Resend. It's hard to do better.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to give your marketer a tool that your app can send from as well.
+## Do You Have to Leave Resend?
 
-## Key takeaways
+Maybe not. It's the first thing to talk about with your developer, before either of you opens a free trial.
 
-- Resend charges for app emails by volume and for newsletters by contact, so two separate prices rise as you grow.
-- A sample app with 5,000 subscribers would pay $49 a month in total with [Loops](https://loops.so/), $60 with Resend and $79 with [Claritia](/).
-- Loops and Customer.io respond best to what people do in your product.
-- Brevo and Mailjet suit teams that mostly send newsletters, plus a few receipts.
-- Postmark suits developers who like working with an API and need a longer history of what was sent.
+A lot of teams keep Resend for the emails the app sends, like receipts and sign-in codes, and add a second tool for everything a marketer writes. You pay two bills. In return, nobody has to touch code that already works, and you get something you can use on your own. There's a section further down on how to do that without annoying your subscribers.
 
-All prices come from the tools' own pages and were read on December 22, 2026.
+Moving everything to one tool makes sense when the app's emails are part of your job too. If you want to rewrite the welcome email, test the reminder and make the receipt less ugly, you'll want them all in one place.
 
-## Common problems with Resend
+## What Is a Resend Alternative?
 
-Resend does its main job well. Newsletters have no limit on sends, open and click tracking is free, and the documentation is clear. The problems tend to appear later, as marketing grows and more of the work moves to people who don't write code. There are four that come up most often.
+A Resend alternative is a tool that can send the emails your app needs and also gives a marketer something to work with. That usually means:
 
-**You have two prices to watch.** App emails run on one plan, which is priced by the number of emails. Newsletters run on another, which is priced by the number of contacts. The two move separately, so a quiet month in your app doesn't protect you from a higher bill. Going from 5,000 to 10,000 subscribers takes the marketing side from $40 to $80, whatever your app is doing.
+- An editor where you can write and change an email without code
+- Automated emails, like a welcome series
+- Sign-up forms, so new people can get on the list
+- An API, so your developer can still send from the app
 
-**The free plan has a daily cap.** You can send 100 app emails a day, which is enough while an app is new. The trouble comes on an unusual day. If a popular newsletter mentions your app, the welcome emails alone could use up the day's allowance in an hour, just when the most new people are arriving.
+Resend has the last one and does it very well. It has newsletters and automations too. Its pricing page doesn't mention sign-up forms or text messages.
 
-**There are no sign-up forms.** Resend's pricing page doesn't mention forms or text messages. A team that wants either one has to find another tool for it, and then keep the contacts in both places in step.
+## Why Do Marketing Teams Look Around?
 
-**Many of the emails live in code.** A marketer can write a newsletter in Resend's dashboard. The emails that your app sends by itself often sit in the app's code instead, so changing a word in them is a job for a developer.
+- **You're always asking for a favor.** A two-word change takes your developer five minutes and you a week of waiting.
+- **There are two prices.** App email is priced by the number of emails, and newsletters by the number of contacts. Go from 5,000 to 10,000 subscribers and the newsletter side doubles, from $40 to $80, even if nothing else changed.
+- **The free plan has a daily limit.** It's 100 app emails a day. That's fine until the morning somebody well known mentions you, and the welcome emails stop after the hundredth new person.
 
-The last problem is often the one that decides it. To see why, take an app for music teachers, which is our illustrative example for the rest of this guide. June has just joined as its marketer, and Sam is the developer. The app sends four kinds of email, and June can edit one of them:
+## The 7 Best Resend Alternatives in 2027
 
-:::board
-title: Who can edit each email
-columns: Email | Where it lives | Who can change it
-Weekly newsletter | Resend's dashboard | +June
-Welcome email | The app's code | -Sam only
-Lesson reminder | The app's code | -Sam only
-Receipt | The app's code | -Sam only
-pop: pen | June wants to change two words | She has to wait until Sam is free
-:::
+### Quick match
 
-The change June wants would take a minute if she could make it herself. Because it has to go through Sam, it waits behind his other work, and each small improvement costs two people's time. After a few weeks, June is likely to stop asking, and the welcome email stays as it was.
+| If this is you | Start with |
+|---|---|
+| "I do the emails, the posts, the form and everything else" | [Claritia](#1-claritia) |
+| "We're a software company and email is the whole job" | [Loops](#2-loops) |
+| "I have about $20 a month" | [Brevo](#3-brevo) |
+| "It depends what people did in the app yesterday" | [Customer.io](#4-customer-io) |
+| "Our list is huge and we write once a month" | [SendGrid](#5-sendgrid) |
+| "My developer and I need to share one tool" | [Mailjet](#6-mailjet) |
+| "We like Resend, we just need a longer memory" | [Postmark](#7-postmark) |
 
-That is the problem most of this list tries to solve.
+For the prices, picture an app that dog walkers use to plan their week. It has 5,000 subscribers who get a newsletter every Tuesday, so about 20,000 newsletters a month. It also sends 20,000 emails by itself, mostly "Biscuit is back home" messages and receipts. On Resend that costs $60: $20 for the app and $40 for the newsletter.
 
-## How much do Resend alternatives cost?
-
-These tools are hard to compare from their pricing pages, because each one counts something different. Some charge for contacts, some for emails, and one charges for both. The only fair way to compare them is to choose one business and work out its bill with every tool.
-
-We used the music teachers' app. It has 5,000 subscribers, and in a normal month it sends 40,000 emails in two equal parts:
-
-- **20,000 newsletters:** one email a week to all 5,000 subscribers
-- **20,000 app emails:** lesson reminders and receipts, sent automatically
-
-This is what the app would pay with each tool, billed monthly:
-
-:::chart
-title: Monthly cost for 5,000 subscribers, 20,000 newsletters and 20,000 app emails
-unit: $
-pick: Claritia
-Loops: 49
-Postmark: 54
-Resend: 60
-Claritia: 79
-SendGrid: 79.95
-Customer.io: 147
-:::
-
-Most of these totals combine two or more prices, so here is how we reached them:
-
-- **Loops** is its first paid plan, which covers up to 5,000 contacts and doesn't limit emails.
-- **Postmark** is the Platform plan at $18 for 10,000 emails, plus $36 for the other 30,000.
-- **Resend** is $20 for app emails plus $40 for contacts.
-- **Claritia** is the Growth plan at $49, plus three packs of extra emails at $10 each.
-- **SendGrid** is Essentials for the app, at $19.95, plus Advanced, the newsletter plan with automation, at $60.
-- **Customer.io** assumes that all 5,000 people are active in the month. We explain that sum in its own section.
-
-Brevo and Mailjet are missing because we couldn't read their prices at 40,000 emails. Both have a slider on their pricing pages, so you can check them at your own volume.
-
-The first five totals are within about $31 of each other. For a company that pays one or more salaries, a difference of that size matters less than whether June can do her work without waiting for Sam. At this size, it makes sense to choose by what your team can do with each tool, and to use the price to decide between two that both fit.
-
-***Pro tip:** Price each tool at twice your list as well as today's. Loops, Resend and Customer.io charge by people, while Claritia, Brevo, Mailjet and Postmark charge by emails, so the order can change as you grow.*
-
-## 1. Claritia
-
-[Claritia](/) is an agentic marketing platform for email, social posts, forms and campaigns, with an API that your app can send through. We make it, so this section covers its weak points as well. It suits a marketer who looks after more than email.
-
-When a small company launches something, the email is only one of the pieces. There is also an announcement on social media, a form for people who want to sign up, and a follow-up for those who did. With a tool that only sends email, someone makes the other pieces elsewhere and keeps track of the dates by hand. In Claritia, you describe the launch in one line, and it drafts all of the pieces in your brand and places them on one calendar. This is how that looks for a restaurant's spring menu:
+### 1. Claritia
 
 ![A launch laid out over five days in Claritia, with emails, posts and a sign-up form](/assets/blog/ui/ui-campaigns-calendar.webp)
 
-June could plan a back-to-school launch for the music teachers in the same way. She'd read each draft and change what isn't right, and nothing goes out until someone with permission approves it.
+**Best for:** the marketer who's also the social media person, the form person and the launch person
 
-App emails use the same designs as the newsletter. A developer connects the API once, and after that the wording can be changed by whoever writes best. This is the part that deals with the problem from earlier. June can now correct the lesson reminder on her own:
+[Claritia](/) is an AI marketing platform for email, social posts, forms and campaigns, with an API your app can send through. It's our own product. We made it for people whose job doesn't stop at the newsletter.
 
-:::email
-from: Your music teachers' app
-subject: Piano with Elena, tomorrow at 4:00
-Hi Marcus, a quick reminder that Leo has piano with Elena tomorrow at 4:00.
-If you need to move the lesson, please tell her today.
-button: See the lesson
-pop: pen | June changed the first line | Sam didn't touch the code
-:::
+Say the dog walking app is about to add cat visits. You'd need an email to everyone, a few posts, a form for walkers who want to try it early, and a reminder for the ones who don't answer. You type that in one line. Claritia plans it, drafts every piece in your brand and puts it on a calendar. You change what sounds wrong, and nothing goes out until you approve it.
 
-Our [email page](/platform/email) shows how app emails work in more detail. Teammates are free and unlimited, so June, Sam and anyone else who needs to check an email can each have a login.
+The app's own emails can move in as well. Your developer connects them [once](/platform/email), and from then on "Biscuit is back home" is yours to edit.
 
-There are two situations in which another tool is the better choice. If your developers want to build emails in React, stay with Resend, because that is what it's made for. If your messages depend on detailed behavior inside the app, such as which feature someone used yesterday, Loops and Customer.io go further than we do.
+If your developer builds emails in React and wants to keep doing that, stay with Resend. And if your messages depend on small things people do inside the app, Loops and Customer.io are better at listening.
 
-**Price:** from $49 a month with 10,000 emails. The trial lasts 30 days, and after that you need a paid plan.
+**Pros:**
+- You can change any email yourself, including the ones your app sends
+- Social posts, forms and landing pages on the same plan
+- Unlimited teammates and no contact limit
 
-## 2. Loops
+**Cons:**
+- Posts to LinkedIn, Instagram, X and Facebook, but not TikTok
+- No free plan once the 30-day trial ends
+- Fewer ways to react to what people do inside an app
 
-[Loops](https://loops.so/) is an email platform for software companies, with newsletters, product emails and app emails in one place. Of the tools in this list, it's the closest match for a team that likes Resend and is only missing the marketing side.
+**Pricing:**
+- Growth: $49/month, 10,000 emails, 5 social accounts
+- Pro: $149/month, 50,000 emails, 15 social accounts
+- Extra emails: $10 for 10,000
 
-It also removes the problem of two prices. You pay by the number of subscribed contacts, and on paid plans both newsletters and app emails are unlimited. A busy month in the app doesn't change the bill, so the only number to watch is the size of the list.
+**The dog walking app pays:** $79 a month, with three extra packs
+
+### 2. Loops
 
 [![The Loops homepage](/assets/blog/tools/loops.webp)](https://loops.so/)
 
-The main reason to switch is its workflows. A workflow is a short series of steps that runs by itself for each person. It can start from a sign-up or from an event in your app, wait a few days, and then do different things depending on what the person did in the meantime.
+**Best for:** software companies that want what Resend does, plus a proper home for the marketer
 
-For the music teachers' app, this would help with a common problem. Some teachers create an account and never add a student, which means they never see what the app is for. A workflow can find those teachers and leave the others alone:
+[Loops](https://loops.so/) is an email platform for software companies, and it's the one we'd expect most Resend teams to like straight away. The app's emails, the newsletter and the onboarding series sit side by side. You pay for subscribers. Once you're on a paid plan, you can send as much as you want.
 
-:::steps
-title: A follow-up for teachers who haven't started
-users | A teacher signs up | Day 0
-cal | The workflow waits | Three days
-search | Any student added yet? | The app sends the answer
-mail | If there's none, send a how-to | Otherwise, send nothing
-:::
+Its workflows are the reason to switch. Plenty of dog walkers will sign up, look around and never add a single dog. Your app can tell Loops when someone adds one, so three days later the people who haven't get a short email showing them how. The walker with eleven dogs doesn't get told where the "Add dog" button is.
 
-The third step is what makes the email useful. A teacher who has already added ten students doesn't receive instructions for adding the first one. Sam has to connect the app once so that it reports these events. After that, the visual editor is simple enough for June to write and change the emails on her own.
+Your developer has to connect those events once. After that you're on your own, in the good sense.
 
-Loops is a strong fit for software companies that want one flat price up to 5,000 subscribers. Look elsewhere if you need texts or landing pages, because its site doesn't mention either. If you plan to stay on the free plan, note that those emails carry a "Powered by Loops" footer.
+**Pros:**
+- Cheapest total on this list for a list this size, of the ones we could price
+- Unlimited emails on the paid plan
+- Every feature is on the free plan too
 
-**Price:** free for 1,000 contacts, then $49 a month. The page doesn't show prices above 5,000 contacts, so ask for them before you commit.
+**Cons:**
+- Email only, with no sign of texts, social posts or landing pages
+- "Powered by Loops" at the bottom of free emails
+- The page doesn't show prices above 5,000 contacts
 
-## 3. Brevo
+**[Pricing](https://loops.so/pricing):**
+- Free: up to 1,000 contacts and 4,000 emails in any 30 days
+- Paid: from $49/month, up to 5,000 contacts
 
-[Brevo](https://www.brevo.com/) is an email and text marketing platform that can send your app's emails too. It charges by the number of emails, and a receipt costs the same as a promotion. That makes it a good choice for teams that write a lot of newsletters and watch every dollar, since there is one allowance to plan and no charge for the size of the list.
+**The dog walking app pays:** $49 a month. It's right at the edge of that plan, though, so ask what comes next.
+
+### 3. Brevo
 
 [![Brevo's homepage](/assets/blog/tools/brevo.webp)](https://www.brevo.com/)
 
-It also includes several things that Resend leaves to other tools:
+**Best for:** marketers with a small budget and a lot to do
 
-- Sign-up forms
-- Text messages, which are sold separately
-- A small sales tool with one free seat
+[Brevo](https://www.brevo.com/) is an email and text marketing tool that can send your app's emails too. A receipt and a newsletter cost the same and come out of the same allowance, so there's one number to keep an eye on.
 
-For June, the forms are the most important of the three. With Resend, new subscribers had to come from somewhere else. Here she could build the app's first sign-up form herself, and use the last question to find out what each person teaches:
+It has the thing Resend is missing, which is a way in. You can build a sign-up form yourself, put it on the website and ask people one useful question, like whether they walk dogs or own one. That single answer will do more for your next newsletter than a nicer template.
 
-:::form
-title: Teaching tips, every Thursday
-text: One short email for music teachers. Unsubscribe at any time.
-Your first name | Elena
-Email | elena@example.com
-What do you teach? | *Piano* / Strings / Voice / Drums
-button: Send me the tips
-:::
+There's a lot of menu in Brevo. If you're used to Resend's tidy little dashboard, the first hour can feel like walking into a hardware store for one screw.
 
-That one answer improves the newsletters that follow. A tip about bowing technique can go to the strings teachers only, and a piano teacher like Elena doesn't have to skip past it.
+**Pros:**
+- Forms, newsletters and app emails for a low starting price
+- Automation from $18 a month
+- A free plan
 
-The cost of having so many features is a long menu. Anyone used to Resend's small dashboard may find Brevo busy at first, and it takes some time to learn which parts you can ignore.
+**Cons:**
+- No automation on Starter
+- Busy menus
+- The plan after Standard is $499
 
-Brevo is a strong fit for small teams that want automation from $18 a month and don't need many logins. Look elsewhere if you'll soon pass 150,000 emails a month. The next plan after Standard is Professional, at $499, and that is a large step for a small company to take at once.
+**[Pricing](https://www.brevo.com/pricing/) (5,000 emails a month):**
+- Starter: $9/month
+- Standard: $18/month
+- Professional: from $499/month, 150,000 emails
 
-**Price:** Starter is $9 a month and Standard is $18, both for 5,000 emails. Automation starts on Standard.
+**The dog walking app pays:** more than $18, because it sends eight times as much as that. Move the slider on their page to 40,000 and see.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to plan a launch with its emails, posts and sign-up form together.
-
-## 4. Customer.io
-
-[Customer.io](https://customer.io/) is a messaging platform that writes to people based on what they do in your product. Loops does this too, but Customer.io is the most capable tool in this list for it. It suits teams whose best messages depend on what someone did yesterday.
-
-The difference is in how many ways it can reach a person. It can send an email, a push notification or a text, or show a message inside your app. A planned series of messages is called a journey, and one journey can use several of these.
+### 4. Customer.io
 
 [![Customer.io's homepage](/assets/blog/tools/customer-io.webp)](https://customer.io/)
 
-Suppose a music teacher cancels three lessons in a week. Something may be wrong, and it would be good to ask whether they need help. An email isn't always the best way to do that. A teacher who has the app open today will see a note there first, while one who hasn't opened it for a week won't see the note at all. The journey can choose for each teacher:
+**Best for:** teams whose best message depends on what somebody did this morning
 
-:::board
-title: Teachers who canceled three lessons
-columns: Teacher | Last opened the app | Message goes by
-Elena | Today | #In-app note
-Tomas | 6 days ago | #Email
-Ruth | 9 days ago | #Email
-pop: flow | One journey, two channels | The last visit decides which
-:::
+[Customer.io](https://customer.io/) is a messaging platform that writes to people based on what they do in your product. It isn't only email. It can send a push notification or a text, or show a message inside the app.
 
-This ability is what you pay for, and the bill is built differently from the others in this list. People cost more than emails here, because the tool keeps track of what each person does. For the music teachers' app, one month breaks down like this:
+A walker cancels four walks in one week. Something's up, and it'd be kind to ask. If she's in the app every day, a small note there will reach her first. If she hasn't opened it since Sunday, an email is the better bet. Customer.io can make that choice for each person.
 
-- **Active people:** $0.02 for each one past the first 250. That is 4,750 people, or $95.
-- **Stored people:** $30 for 5,000 profiles, which brings the cost of people to $125.
-- **Emails:** $0.55 per 1,000, so $22 for all 40,000.
+You pay for all that attention. People cost more than emails here, and in our example they're most of the bill: about $95 for the active ones, $30 to store everyone and $22 for the emails.
 
-The total is $147, which is three times what Loops charges for the same app. It can be worth it if the journeys bring teachers back who would otherwise have left. But journeys don't plan themselves, and someone has to spend time on them every week.
+**Pros:**
+- Email, push, texts and in-app messages in one series
+- Unlimited users on every plan
+- A free year for young companies that qualify and have raised under $10M
 
-Customer.io is therefore a strong fit if you have a developer to send the events and a person to look after the journeys. Look elsewhere if you mostly send one newsletter to everyone, since you'd pay for tracking that you don't use.
+**Cons:**
+- Roughly three times the price of Loops for the same app
+- Your developer has to send it the right events
+- Somebody has to look after it every week, or you're paying for nothing
 
-**Price:** free to start, then you buy credits. Young companies that have raised under $10 million can apply for a free first year.
+**[Pricing](https://customer.io/pricing):**
+- Flex: free to start, then $0.55 per 1,000 emails and $0.02 per extra active person
+- Premium: from $1,000/month, billed yearly
 
-## 5. SendGrid
+**The dog walking app pays:** about $147 in a month when all 5,000 people are active
 
-[SendGrid](https://www.twilio.com/en-us/sendgrid) is Twilio's email service, with an API for developers and a separate tool for newsletters. It suits companies with a big list that they don't email often.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and fix that welcome email yourself, along with the three that should come after it.
 
-Its structure is the same as Resend's, with app email on one plan and newsletters on another. If having two plans is your main complaint, moving to SendGrid won't solve it. What you gain is a fuller marketing side, which includes:
-
-- Segments, which are groups within your list
-- A/B tests, where two versions of an email compete
-- Sign-up forms
-- Phone support
+### 5. SendGrid
 
 [![The SendGrid homepage on Twilio's site](/assets/blog/tools/sendgrid.webp)](https://www.twilio.com/en-us/sendgrid)
 
-The second gain is the price of a long list. Both companies charge for newsletters by contact, but SendGrid charges much less for each one. At 50,000 contacts, the difference is $130 a month:
+**Best for:** big lists that hear from you once in a while
 
-:::stats
-title: Monthly price for 50,000 contacts
-$120 | on SendGrid's Basic plan
-$250 | on Resend's marketing plan
-:::
+[SendGrid](https://www.twilio.com/en-us/sendgrid) is Twilio's email service, and it's built the same way as Resend: one product for the app and another for newsletters. So it won't rescue you from two prices. What you get is a fuller newsletter side, with segments, forms, A/B tests and somebody to phone.
 
-There is a reason for the gap, and it decides who benefits from it. SendGrid's plan has a monthly sending limit, while Resend's has unlimited newsletters. A company that writes to its list once a month will probably stay under the limit and keep the saving. A company that writes twice a week may not. Compare the two at the number of emails you actually send before you decide on the number of contacts alone.
+It's also a lot cheaper for a long list. At 50,000 contacts, the Basic plan is $120 a month, and Resend's newsletter plan is $250. There's a catch, and it's a fair one. SendGrid limits how many emails you send to those people, and Resend doesn't. Write once a month and you'll save plenty. Write twice a week and you should do the sum first.
 
-The strong fit is a big list that hears from you now and then. Look elsewhere if you want a lasting free plan, because the trial ends after 60 days, or if you want low-cost automation, because that starts at $60 a month.
+**Pros:**
+- Good prices for big lists
+- Phone and chat support on the paid newsletter plans
+- Forms, segments and A/B tests
 
-**Price:** $19.95 for 50,000 app emails, plus $15 or more for newsletters.
+**Cons:**
+- Two products, two bills
+- Automation starts at $60 a month
+- No free plan after the 60-day trial
 
-## 6. Mailjet
+**[Pricing](https://www.twilio.com/en-us/products/marketing-campaigns/pricing):**
+- App email: from $19.95/month for 50,000
+- Newsletters, Basic: from $15/month
+- Newsletters with automation, Advanced: from $60/month
 
-[Mailjet](https://www.mailjet.com/) is an email tool that marketers and developers can share. The editor and form builder are for the first group, and the API is for the second. All three come with every plan, including the free one, so June and Sam could both test their own part before anyone pays.
+**The dog walking app pays:** $79.95 a month, with automation
+
+### 6. Mailjet
 
 [![Mailjet's homepage](/assets/blog/tools/mailjet.webp)](https://www.mailjet.com/)
 
-The free plan sends up to 200 emails a day, which is double Resend's daily limit for app emails. The difference between the plans is in the marketing features, and they arrive one at a time as the price goes up:
+**Best for:** a marketer and a developer who'd like to try something together for free
 
-:::board
-title: What each Mailjet plan includes
-columns: Plan, monthly | Included | What's missing
-Free | +Forms | -No segments / No automations
-Starter, $9 | +Forms | -No segments / No automations
-Essential, $19 | +Forms / Segments | -No automations
-Premium, $29 | +Forms / Segments / Automations | Nothing missing
-pop: flow | A welcome series needs Premium | Landing pages start there too
-:::
+[Mailjet](https://www.mailjet.com/) is an email tool with an editor and forms for you and an API for your developer. All of it is on the free plan, so you can each poke at your own half before anyone gets out a card.
 
-Look at this table with your next project in mind. If June only wants to send a weekly newsletter, Starter is enough. If she wants new subscribers to receive a series of welcome emails, she needs automations, and that means Premium at $29 a month for 15,000 emails. Brevo includes automation at $18 for 5,000 emails, so compare the two at your own volume before you choose.
+What you have to watch is which plan holds the feature you came for. Segments start at $19. Automations, the reason a lot of people go looking in the first place, start at $29. If you only send a weekly newsletter, the $9 plan might be all you ever need, as long as your list stays under 2,000 people.
 
-Mailjet is a strong fit when newsletters come first and your app sends a modest number of emails. Look elsewhere if you need to store a big list for free. The free plan holds 1,000 contacts and Starter holds 2,000, and contacts only become unlimited from the $19 plan.
+**Pros:**
+- Editor, forms and API on every plan
+- 6,000 free emails a month, 200 a day
+- Unlimited contacts from $19
 
-**Price:** free for 6,000 emails a month, then from $9 for 8,000.
+**Cons:**
+- No automations below Premium
+- Only 1,000 contacts on Free and 2,000 on Starter
+- Doesn't say what happens when you go over your limit
 
-## 7. Postmark
+**[Pricing](https://www.mailjet.com/pricing/):**
+- Free: 6,000 emails/month
+- Starter: $9/month, 8,000 emails
+- Essential: $19/month, 15,000 emails
+- Premium: $29/month, 15,000 emails, with automations
 
-[Postmark](https://postmarkapp.com/) is an email delivery service for developers, for both app emails and newsletters. It's the most similar to Resend in this list. It suits teams that like the way Resend works and don't need a marketing tool, but do need a longer record of what was sent.
+**The dog walking app pays:** more than $29, since it sends 40,000. The page we read doesn't list that size.
 
-You can read the full text of any email for 45 days. On the Pro plan or higher, a paid add-on extends that to as much as a year.
+### 7. Postmark
 
 [![Postmark's homepage](/assets/blog/tools/postmark.webp)](https://postmarkapp.com/)
 
-A record like this matters on the day a customer has a question. Suppose a music teacher asks why a parent never received a receipt five weeks ago. Resend keeps email data for 30 days, so by then there is nothing left to check, and Sam can only send the receipt again and apologize. In Postmark, he can open the exact email and see what happened to it:
+**Best for:** teams that would happily stay with Resend if it remembered things for longer
 
-:::email
-from: Your music teachers' app
-subject: Receipt for four piano lessons
-Hi Marcus, thanks for paying Elena for this month's lessons.
-You don't have to do anything else. We'll remind you the day before each one.
-button: See your receipt
-pop: search | Sent 35 days ago | The full text is still there
-:::
+[Postmark](https://postmarkapp.com/) is an email delivery service for developers. Of everything here, it's the most like what you have. That's good news for your developer, and it won't change much for you.
 
-Postmark doesn't solve June's problem, however. Newsletters go through a separate stream and are made with templates and code. Its pricing page shows no campaign builder, so she would still depend on Sam for changes.
+It keeps the full text of every email for 45 days. Resend keeps email data for 30. Those extra two weeks sound like nothing until a customer asks about a receipt from last month, and your developer can open the exact message and see where it went.
 
-It's a strong fit if support questions about missing emails take up your week. Look elsewhere if you have a tight budget and send a lot. After the first 10,000 emails, each extra 1,000 adds $1.20 or more, and at high volume those additions become most of the bill.
+Your newsletters would still be made with templates and code. If "Welcom" is what sent you here, this isn't your tool.
 
-**Price:** $15 to $18 a month for 10,000 emails, depending on how many domains and users you need.
+**Pros:**
+- 45 days of history on every plan, and longer as an add-on from Pro
+- App email and newsletters kept in separate streams
+- Clear prices
 
-## Which Resend alternative should you choose?
+**Cons:**
+- No campaign builder on its pricing page
+- You'd still be asking for favors
+- Extra emails add up when you send a lot
 
-The seven tools differ most in who they were made for. It helps to begin with a person, so think about who will write your next ten emails, and then choose the tool that this person can use without help.
+**[Pricing](https://postmarkapp.com/pricing) (10,000 emails a month):**
+- Basic: $15/month
+- Pro: $16.50/month
+- Platform: $18/month, then $1.20 per 1,000
 
-- **A developer writes most of them:** stay with Resend, or choose Postmark for the longer history.
-- **A product person writes them:** choose Loops, or Customer.io if behavior drives everything.
-- **A marketer writes them, plus posts and forms:** choose Claritia.
-- **A marketer writes them and nothing else:** choose Brevo or Mailjet.
+**The dog walking app pays:** $54 a month on Platform
 
-The music teachers' app could go two ways, and the answer depends on what June does all week. If most of her emails help teachers set up their account, Loops is the better choice. It reacts to what teachers do in the app, and at 5,000 subscribers it costs $30 a month less than Claritia.
+## Resend Alternatives Comparison
 
-If June also runs an Instagram page and collects sign-ups at events, email is only part of her job. With Loops, she'd need a second tool for the posts and a third for the forms. With Claritia, she would write this post in the same place as the email:
+The same app in every row: 5,000 subscribers, 20,000 newsletters and 20,000 app emails a month.
 
-:::post instagram
-from: Your music teachers' app
-when: Thursday at 4:00
-Elena used to spend Sunday nights texting lesson reminders to every parent.
-Now they go out by themselves, and she has Sunday evenings for her own piano.
-:::
+| Tool | Monthly bill | You pay for | Can a marketer edit the app's emails? |
+|---|---|---|---|
+| Resend | $60 | Emails, plus contacts | Not when they live in the code |
+| [Claritia](/) | $79 | Emails | Yes |
+| Loops | $49 | Contacts | Yes |
+| Brevo | Use their slider | Emails | Yes |
+| Customer.io | About $147 | People, plus emails | Yes |
+| SendGrid | $79.95 | Emails, plus contacts | Check during the trial |
+| Mailjet | Use their slider | Emails | Yes, in its editor |
+| Postmark | $54 | Emails | Only through templates |
 
-Once you have one or two candidates, try them with a real email before you decide. The important thing is who runs that trial.
+The bills we could work out are mostly within about $30 of each other. If a tool saves you a few favors a week, it's paid for.
 
-***Pro tip:** Let the person who will use the tool most run the trial, with one real email to build. If they have to ask a developer for help twice, the tool has the same problem as the one you're leaving.*
+Do check the price at twice your size, though. Loops, Resend and Customer.io charge for people. Claritia, Brevo, Mailjet and Postmark charge for emails. Which of those is growing faster for you?
 
-## What Resend has that the alternatives don't
+## How to Keep Resend and Add a Marketing Tool
 
-Moving to a new tool means giving something up, and with Resend it's easy to forget what, because the developer is usually the one who relies on it. Before you leave, ask your developer about these three strengths:
+1. **Agree on the split.** The app's emails stay in Resend. Anything you write goes in the new tool. Write it down, because in six months someone will ask.
+2. **Give each one its own address.** Newsletters could come from news.yourapp.com and receipts from app.yourapp.com. If one newsletter annoys people, your sign-in codes are better protected.
+3. **Pick one place for unsubscribes.** When someone leaves the newsletter, the other tool has to know too. Decide which list is the real one.
+4. **Move the welcome email.** It's the one app email that's really marketing. Ask your developer to send new sign-ups to your tool, and then it's yours.
 
-- **Emails built in React,** which is a popular way for developers to make web pages. We didn't see this on the other tools' pricing pages. If your emails are written this way, they'd have to be built again.
-- **Three inboxes** for receiving mail, on every plan.
-- **30 days of email data for free.** SendGrid's paid API plans let you search three or seven days. Postmark keeps more, at 45.
+That last step takes an hour or so of your developer's time. It could be the last favor you ask for in a while.
 
-If your app depends on any of these, you don't have to choose. You can keep Resend for the app and add a second tool for the marketing side. You pay two bills, but nobody has to rewrite code that already works, and June still gets a tool of her own.
+## Conclusion
 
-If you do this, give each tool its own subdomain. A subdomain is a separate address under your main one, such as news.yoursite.com. Inboxes judge subdomains separately to a large degree. If a newsletter annoys people and some of them mark it as spam, the damage is less likely to reach the emails that people need, such as sign-in codes. For the music teachers' app, the split would look like this:
+If you work at a software company and email is the job, try Loops first. If you've got $20, try Brevo. If you're also running the Instagram account and building the launch page, try Claritia, because with the others you'd be adding a second and a third tool by summer.
 
-:::board
-title: Two tools, two subdomains
-columns: Email | Sent from | Tool
-Sign-in code | app.yoursite.com | #Resend
-Receipt | app.yoursite.com | #Resend
-Weekly newsletter | news.yoursite.com | #Second tool
-Launch email | news.yoursite.com | #Second tool
-pop: shield | Sign-in codes are better protected | Newsletter complaints stay on news.
-:::
+And do the trial yourself. Build one real email in it from start to finish. If you have to ask your developer for help twice, it's the wrong tool, however nice the homepage is.
 
-The setup takes a little time, and you only do it once. The part that needs regular attention is the unsubscribe list. If someone leaves the newsletter in one tool, the other has to know about it, so decide early which of the two holds the final list.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days and see how much of your next launch you can do without asking anybody.
 
-## FAQs about Resend alternatives
+## FAQ
 
-### Is there a free alternative to Resend?
+### What is the best Resend alternative for marketers?
 
-Loops is free for up to 1,000 contacts, with 4,000 emails in any 30 days. Mailjet is free for 6,000 emails a month. Both send newsletters and app emails.
+Loops if you work on a software product and mostly send email. Claritia, which we make, if you also look after social posts and forms. Brevo if the budget is tight.
 
-### Which Resend alternative is easiest for non-developers?
+### Is there a free Resend alternative?
 
-Brevo, Loops, Mailjet and Claritia all have a visual editor, so a marketer can write and change emails without code. In Claritia you can also ask for changes in plain words, which helps if design isn't your strength.
+Loops is free for up to 1,000 contacts, and Mailjet for up to 6,000 emails a month. Both send newsletters and app emails. Brevo has a free plan too.
 
-### Can I keep Resend and add a marketing tool?
+### Can Resend send marketing emails?
 
-Yes, and it's a sensible halfway step when your app's emails already work well. The main task is keeping unsubscribes in step between the two tools.
+Yes, and there's no limit on how many. It charges by contact, so it's good value if you write to people often. What you'll miss is everything around the email, like forms.
 
-### Is Resend bad for marketing emails?
+### What would we lose by leaving Resend?
 
-No. Its newsletter plan has unlimited sends, so it's good value if you email people often. It's a weaker fit when you want forms, texts or social posts from the same place.
+Ask your developer. Emails built in React are the big one, because they'd have to be made again. Resend also gives you three inboxes for receiving mail and 30 days of email data on every plan.
 
-### Are Mailgun and Amazon SES good Resend alternatives?
+### Why aren't Mailgun and Amazon SES on this list?
 
-They're strong choices if you only need sending. This list is for teams that also do marketing, so we left them out.
-
-## Get started with Claritia
-
-Teams usually outgrow Resend when the people writing the emails change. The tool that suited one developer is still good at the same job, but the job now belongs partly to someone else, and the next tool should be chosen for them.
-
-To find out who that is, write down the last five emails your company sent and who wrote each one. If the same name appears four times, that person should run the trial and make the choice. If the names are mixed, keeping Resend for the app and adding a marketing tool beside it may suit you best.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days and plan one launch, from the sign-up form to the thank-you email.
+They're good at sending and they have very little for a marketer. You'd be swapping one developer's tool for another.

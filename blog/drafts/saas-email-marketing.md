@@ -1,367 +1,344 @@
 ---
 title: 7 Best SaaS Email Marketing Tools (2027)
-description: Compare 7 SaaS email marketing tools for receipts, trial emails and launches, with prices at 1,000, 5,000 and 10,000 users and a trial email to copy.
+description: Compare 7 SaaS email marketing tools for 2027, with what each one costs at 1,000, 5,000 and 10,000 users, plus a trial plan and one email to copy.
 category: Email
 kind: workflow
 date: 2027-06-11
 ---
 
-Many people who sign up for a software trial get stuck in the first few minutes. They reach a field they don't understand or a step they weren't expecting, close the tab and don't come back. The app records exactly where they stopped, but a general newsletter tool never receives that information. A few days later, the user gets an announcement about a new feature when they needed help with one step.
+Somebody signed up for your app yesterday at 4:12. At 4:15 they reached a field called "Oven capacity", didn't know what to put, and closed the tab. They'd have been a good customer.
 
-SaaS email marketing tools solve this by connecting to your app. They can send an email based on what a user did or didn't do, and most of them also send receipts and newsletters.
+Your app knows all of this, down to the minute. Your newsletter tool doesn't. So on Thursday it'll write to them, cheerfully, about dark mode.
 
-This guide compares 7 of these tools by features, limits and price at three company sizes. It also includes a plan for the emails in a 14-day trial and a template for the most important one. The best choice depends on who manages email at your company:
+That's the whole reason SaaS companies end up with their own kind of email tool. It listens to the app, so it can send help to the person who's stuck and leave everyone else alone. This guide compares seven, with the price of each at 1,000, 5,000 and 10,000 users, because the cheap one now is often not the cheap one next year. The prices are from each company's own page, read on December 22, 2026.
 
-- **A developer:** look at Resend and Postmark.
-- **A marketer or product manager:** look at Loops, Customer.io and Userlist.
-- **One person who also handles launches, social posts and landing pages:** look at Claritia.
+Claritia is ours, and it's first for one sort of person: whoever does all the marketing at a small startup, launches and LinkedIn included. If trial emails are the only thing you need, skip to number 2. Loops is better at those than we are, and it'd be silly to pretend otherwise.
 
-Claritia is our product, and it's listed first because we made it for that last group. If you only need trial emails, Loops is a better choice. We read the prices of these SaaS tools on the companies' own pages on December 22, 2026.
+## What Is SaaS Email Marketing?
 
-## What is SaaS email marketing?
+It's the email a software company sends to turn sign-ups into customers and keep them. In practice you're sending three quite different things:
 
-SaaS email marketing is the email a software company sends to turn new users into paying customers and keep them. It covers three types of email, and each one asks something different from the tool:
+- **Receipts and codes.** Someone's waiting for these with the login page open. They have to be fast and they don't have to be pretty.
+- **Trial and product emails.** They depend on what a person did, or didn't do. These bring in the money.
+- **News and launches.** They go to everybody who still wants to hear from you, and somebody who doesn't code has to be able to write them.
 
-- **Receipts and codes.** The user is waiting for these, often with the login page open. Speed and reliable delivery matter more than design.
-- **Trial and product emails.** These depend on what someone has done, or hasn't done, in the app. The tool needs to receive that information and react to it.
-- **News and launches.** These go to everyone who still wants to receive them. The person who writes them needs an editor that doesn't require code.
+Few tools are equally good at all three. The ones made for developers are great at the first and awkward at the last. Work out which of the three is causing you trouble today, and you've done half the choosing.
 
-A tool can be strong at one type and weak at another. A service made for developers may deliver sign-in codes very well and still be inconvenient for the person who writes the newsletter. This is why it helps to list the emails you need before you compare tools. Otherwise, it's easy to choose one for its editor and find out later that it can't react to anything in your app.
+## Why Do SaaS Companies Bother With Email?
 
-## Why do SaaS companies use email?
+- **People don't ask for help.** When you're stuck in an app you met four minutes ago, writing to support feels like a lot of effort. Closing the tab doesn't.
+- **You can't reach someone in an app they've stopped opening.** Those little in-app messages are lovely, and the person you're about to lose will never see them.
+- **Customers miss new features.** You spent six weeks on it. They have a routine, and it doesn't include reading your changelog.
 
-Trial users don't always ask for help. When someone gets stuck in a product they've just started to use, contacting support takes more effort than closing the tab, and they haven't invested enough to make that effort. If you wait for them to write to you, you only hear from a few. An email sent two days later, about the exact step where they stopped, gives the others a reason to try again.
+One thing email can't do is fix the screen. If eleven people write back about the oven field, change the oven field.
 
-Email is also the only way to reach many of these people. Messages inside the app are useful for active users, but the person you're most likely to lose is the one who no longer opens it.
-
-The same is true for existing customers and new features. A feature can take weeks to build, and customers who have settled into a routine may not notice it for months. An announcement tells them that it exists and what it's for.
-
-There is a limit to what email can fix. It can explain a confusing screen, but every new user will still meet that screen. If many people reply to the same email with the same question, treat it as feedback on the product and change the screen.
-
-## The 7 best SaaS email marketing tools in 2027
+## The 7 Best SaaS Email Marketing Tools in 2027
 
 ### Quick match
 
 | Your situation | Start with |
 |---|---|
-| One person does launches, posts, pages and email | Claritia |
-| A small team that wants all three types of email in one simple tool | Loops |
-| Messages that depend on detailed behavior, on several channels | Customer.io |
-| You sell to companies with several users each | Userlist |
-| A developer runs email, and you have no budget | Resend |
-| Sign-in codes that can't arrive late | Postmark |
-| Lots of free accounts that rarely hear from you | Brevo |
+| One person does the launches, the posts, the page and the email | [Claritia](#1-claritia) |
+| A small team that wants trial emails running this week | [Loops](#2-loops) |
+| You need push and in-app messages as well | [Customer.io](#3-customer-io) |
+| Your customers are companies with several users each | [Userlist](#4-userlist) |
+| A developer runs email and there's no budget | [Resend](#5-resend) |
+| Sign-in codes that must not be late | [Postmark](#6-postmark) |
+| Thousands of free accounts, mostly asleep | [Brevo](#7-brevo) |
+
+Our example is an app that helps small bakeries plan what to bake each night. Every user gets four product or news emails a month and one receipt or code, so five emails each. About half of them open the app in any given month. We've priced it at three sizes.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia.webp)](/)
 
-**Best for:** the person who handles all the marketing at a small startup
+**Best for:** the only marketer at a startup
 
-[Claritia](/) is an agentic marketing platform, and we make it. It drafts a full feature launch from one sentence, and it also sends trial emails and receipts.
+[Claritia](/) is an AI marketing platform for launches, and it's our own product. When you ship something, the email is one job out of five. Trial users need one version and customers need another. There's a LinkedIn post, a page to link to, and probably something on Instagram. You're the person doing all of them, and engineering would like to announce it on Tuesday.
 
-It's made for a startup where one person does all the marketing. For that person, a new feature means several pieces of work: an email for trial users, a different one for customers, a LinkedIn post and a page to link to. If you enter "we've launched photo receipts, and trial users should try it first," Claritia drafts all four. You edit and approve them.
+You'd type "we've added holiday planning, and trial users should try it first". Claritia drafts the lot in your brand and puts dates on it. You edit, you approve, it goes out.
 
-It also covers the technical emails that [software teams](/solutions/saas) need. One API call sends a receipt or a sign-in code, and a trial series can start when someone fills in a sign-up form made in Claritia. A [Stripe](/integrations/stripe) payment can start an email or end the trial series. This prevents a common mistake, where a customer pays and then receives a reminder that their trial is ending.
+It covers the plumbing [software teams](/solutions/saas) need too. One API call sends a receipt or a code. A trial series can begin with a sign-up form made in Claritia, and a [Stripe](/integrations/stripe) payment can end it, so nobody pays you on Monday and gets "your trial is running out" on Tuesday.
 
-Claritia has clear limits for product emails. It can't send push or in-app messages, and it has no ready-made connection for sign-in tools such as Clerk or Auth0. For emails that depend on where a user stopped inside your app, choose Loops, which is built for that. Loops also costs less for email alone once you have a few thousand users.
+It isn't the tool for the oven field, though. There's no push, no in-app messages and no ready-made link to sign-in tools like Clerk or Auth0. If your emails hang on where exactly someone stopped inside the app, that's Loops.
 
 **Pros:**
-- Launch emails, posts and a page from one sentence
-- Receipts, trial emails and news in one account
-- Stored contacts are free, and so are logins
+- A whole launch from one sentence
+- Receipts, news and posts in one account
+- No charge for stored contacts or teammates
 
 **Cons:**
+- Other tools here are better at reacting to in-app behavior
 - No push or in-app messages
-- We recommend another tool for emails based on in-app behavior
-- No ready-made link to sign-in tools
-- No free plan after the trial
+- No free plan after the 30-day trial
 
-**Pricing (billed monthly):**
-- Growth: $49, with 10,000 emails a month
-- Each extra 10,000 emails: $10, or less in a bigger pack
+**[Pricing](/pricing):**
+- Growth: $49/month, 10,000 emails
+- Extra emails: $10 for 10,000, or $40 for 50,000
+
+**The bakery app pays:** $49 at 1,000 users, $69 at 5,000, $89 at 10,000
 
 ### 2. Loops
 
 [![Loops' homepage](/assets/blog/tools/loops.webp)](https://loops.so/)
 
-**Best for:** small SaaS teams that want trial emails running quickly
+**Best for:** most small SaaS teams, honestly
 
-[Loops](https://loops.so/) is an email platform made only for software companies. It's our first recommendation for most small SaaS teams, because it covers all three types of email without much setup.
+[Loops](https://loops.so/) is an email platform made only for software companies. It does all three kinds of email, and it does them without a lot of setup.
 
-The focus on software shows in how its workflows start. One can begin when someone signs up, when your app reports an event, or when a detail about a user changes. It can then wait, split into branches and remove users who no longer need the message. For the trial user in the introduction, the workflow would wait two days, check whether they completed the first task and send help only if they hadn't.
+A workflow can begin when someone signs up, when your app reports an event, or when something about a user changes. For our baker, it would wait two days, see that no oven had been added, and send a short note about the oven field. If the oven was there, it'd send nothing. That's really all you want from a trial email, and it's surprising how few tools make it easy.
 
-The pricing is also simple. Every plan has every feature, teammates are free, and the paid plan doesn't limit the number of emails. You don't have to calculate if an extra email to your users is worth the cost.
-
-There are two limits to check. The free plan allows 4,000 emails in any 30 days. With 1,000 users who receive five emails each, as in the example below, you'd need 5,000 and would have to pay. The page also doesn't show prices above 5,000 contacts. If you expect to pass that number this year, ask what comes next before you build your workflows.
+Pricing is easy to live with. Every plan has every feature, teammates are free, and the paid plan has no limit on emails, so you never have to wonder whether one more is worth it. The page stops at 5,000 contacts, though. If you'll be past that by autumn, ask them now.
 
 **Pros:**
-- All three kinds of email in one place
-- No charge for seats or for each email
+- All three kinds of email, one bill
 - Unsubscribed people never count
 - Free for approved open-source projects
 
 **Cons:**
-- Email only, with no mention of social posts or pages
-- Prices above 5,000 contacts aren't on the page
+- Email only
+- No public price past 5,000 contacts
 - Their footer on free emails
 
-**Pricing:**
-- Free: 1,000 contacts and 4,000 emails in any 30 days
-- Growth: from $49 a month, for up to 5,000 contacts
+**[Pricing](https://loops.so/pricing):**
+- Free for 1,000 contacts and 4,000 emails in any 30 days
+- After that, from $49/month for up to 5,000 contacts
+
+**The bakery app pays:** $49 at 1,000 users, because it needs 5,000 emails and the free plan has 4,000. Still $49 at 5,000. At 10,000, ask.
 
 ### 3. Customer.io
 
 [![Customer.io's homepage](/assets/blog/tools/customer-io.webp)](https://customer.io/)
 
-**Best for:** products that need to reach users on several channels at specific times
+**Best for:** products that need to reach people somewhere other than their inbox
 
-[Customer.io](https://customer.io/) is a messaging platform for email, push, texts and in-app messages. It's made for products where reaching someone on the right channel matters as much as what the message says.
+[Customer.io](https://customer.io/) is a messaging platform for email, push, texts and in-app messages. The butter delivery is late and tonight's plan won't work. If the baker has the app open, a note on the screen is enough. If she doesn't, try a push message. If she ignores that, send an email she can forward to whoever's on shift. Here that's one workflow.
 
-Suppose an electrician uses your app to send quotes, and one of them hasn't been paid after nine days. If he has the app open, a small note on the screen is enough. If he doesn't, a push message is more likely to reach him. If he ignores that, an email gives him something he can forward to the customer. In Customer.io, this is one workflow that moves from channel to channel.
+It takes time to plan these, build them and check they still make sense in March. If somebody on your team would enjoy that, wonderful. If you have 80 users, go and phone them.
 
-Workflows like this take time to plan, build and check. They make sense for a team with someone who does this work regularly. A product with a handful of users would spend more time on the setup than the messages are worth.
-
-The pricing needs planning as well. Emails, active people and stored people each have their own price, so the bill depends on three numbers that change every month. You buy credit in advance, and sending pauses when it runs out. A paused welcome email doesn't cause an error that anyone sees, so set a reminder to check the balance.
+The bill is the hardest one here to guess. Emails, active people and stored people each have a price, and all three move. You pay in advance, and sending pauses when the credit runs out. A welcome email that quietly stops doesn't set off any alarms.
 
 **Pros:**
 - Several channels in one workflow
-- Unlimited users, and data storage in the US or EU
-- 12 months free for some startups that raised under $10 million
+- Unlimited users
+- A free year for some startups that raised under $10M
 
 **Cons:**
-- The hardest bill here to predict
-- Sending pauses at zero credit
+- Three prices, all moving
+- Pauses at zero
 - The next plan up starts at $1,000 a month
 
-**Pricing (Flex, pay as you go):**
-- Emails: $0.55 for 1,000
+**[Pricing](https://customer.io/pricing) (Flex):**
+- Emails: $0.55 per 1,000
 - Active people: $0.02 each, after the first 250
-- Stored people: from $30 a month for 5,000
+- Stored people: from $30/month for 5,000
+
+**The bakery app pays:** $38 to $48 at 1,000 users, $89 to $139 at 5,000, $183 to $283 at 10,000. It's a range because the page doesn't say whether someone's "active" when you email them or only when they use your app. Ask that first.
 
 ### 4. Userlist
 
 [![Userlist's homepage](/assets/blog/tools/userlist.webp)](https://userlist.com/)
 
-**Best for:** B2B apps where several people share an account
+**Best for:** B2B apps where a whole team shares one account
 
-[Userlist](https://userlist.com/) is an email automation tool for software companies that sell to other companies. It tracks which users belong to the same customer, and most email tools don't.
+[Userlist](https://userlist.com/) is an email tool for software companies that sell to other companies. It knows that Marta, Ben and the new apprentice all belong to the same bakery.
 
-To see why this matters, consider the email "You haven't invited your team yet." It's meant for the person who opened the account. A tool that only sees individual users checks each one separately, finds that none of the team members has invited anyone, and sends the reminder to all of them. The colleagues who were invited last week are confused by it. Userlist knows they share an account, so only the right person gets the email.
+Why does that matter? Take the email "You haven't invited your team yet". Marta opened the account, so it's for her. Most tools look at each person separately, see that Ben hasn't invited anyone either, and send it to him too. He was invited last Tuesday. He's confused, and he asks Marta, and now two people think your app isn't very bright.
 
-You can also start a series for a whole account, and in-app messages are part of the plan.
-
-The price depends on where you are. Basic costs $149 a month for up to 10,000 users. With a few hundred users, that's a lot to pay to avoid an occasional confusing email. With several thousand users in team accounts, the problem happens every day, and the price is still the same $149, so it becomes good value.
+With a few hundred users, $149 a month is a lot to pay to avoid that. With several thousand in team accounts it happens every day, and the price is still $149.
 
 **Pros:**
-- Understands companies and the people in them
+- Understands companies, and the people inside them
 - In-app messages and receipts included
-- An hour of planning help for new accounts
-- 50% off for a year if you've raised under $500,000
+- Half price for a year if you've raised under $500k
 
 **Cons:**
-- Expensive when you're small
+- Expensive while you're small
 - The trial asks for a card
-- Basic stops at 20 custom events and has no A/B tests
+- No A/B tests on Basic
 
-**Pricing (up to 10,000 users):**
-- Basic: $149 a month, with 5 seats
-- Professional: $349 a month, with 10 seats
+**[Pricing](https://userlist.com/pricing/) (up to 10,000 users):**
+- Basic: $149/month, 5 seats
+- Professional: $349/month, 10 seats
+
+**The bakery app pays:** $149 at every size here. We read that as the monthly price, since the page doesn't label it.
 
 ### 5. Resend
 
 [![Resend's homepage](/assets/blog/tools/resend.webp)](https://resend.com/)
 
-**Best for:** early products where a developer manages email
+**Best for:** a product so young that the developers are the company
 
-[Resend](https://resend.com/) is an email service for developers, with an API and official code libraries. It handles receipts and codes, sends newsletters, and has automations that can start from your own events.
+[Resend](https://resend.com/) is an email service for developers. It sends codes and receipts, does newsletters, and has automations that can start from your own events. Your developers can add it the way they'd add anything else, and nobody has to learn a marketing tool.
 
-It suits a young product where the developers are the whole team. They can add email to the app in the same way they add any other service, and they don't need to learn a marketing tool.
+You can launch on the free plan. Watch one number, though: 100 app emails a day. Normally you're nowhere near it. On launch day, if a few hundred people sign up and each of them needs a code, you'll meet it by mid-morning. Pay the $20 the night before.
 
-The free plan is large enough to launch on. It includes 3,000 app emails a month and unlimited newsletters to 1,000 people. The number to watch is the daily limit of 100 app emails. On a normal day you may be far below it. On the day you launch, when many people sign up at once and each one needs a sign-in code, you can reach it within hours. If you're planning a public launch, move to the paid plan before that day. It costs $20 a month for 50,000 app emails.
-
-Resend becomes less convenient when someone who doesn't code has to write the newsletter.
+It gets less comfortable when your first marketer arrives and asks where the "new email" button is.
 
 **Pros:**
-- A free plan you can launch on
+- Free until you've got some traction
 - Unlimited newsletters to your contacts
-- Low price for a lot of app emails
+- Cheap for a lot of app emails
 
 **Cons:**
 - 100 app emails a day on the free plan
-- Two bills, one for app emails and one for contacts
+- One bill for app emails, one for contacts
 - Email data is kept for 30 days
 
-**Pricing (billed monthly):**
-- App emails: free for 3,000, then $20 for 50,000
+**[Pricing](https://resend.com/pricing):**
+- App emails: free for 3,000 a month, then $20 for 50,000
 - Contacts: free for 1,000, then $40 for 5,000
+
+**The bakery app pays:** nothing at 1,000 users, $60 at 5,000, $100 at 10,000
 
 ### 6. Postmark
 
 [![Postmark's homepage](/assets/blog/tools/postmark.webp)](https://postmarkapp.com/)
 
-**Best for:** receipts and codes that have to arrive on time
+**Best for:** apps where a late code means a locked-out customer at 3 am
 
-[Postmark](https://postmarkapp.com/) is an email delivery service for developers, known for messages that people are waiting for.
+[Postmark](https://postmarkapp.com/) is an email delivery service for messages people are waiting for. Bakers log in at three in the morning. If the code takes ten minutes, nobody's making bread.
 
-It sends receipts, codes and password resets in a separate stream from bulk email. This matters because a newsletter to thousands of people can run into delivery problems. When both types share one stream, those problems can also delay a sign-in code. Keeping them apart protects the emails your users need to use the product.
+It sends receipts and codes in a separate stream from bulk email, so a newsletter having a bad day doesn't hold them up. And it keeps every message in full for 45 days, which your support person will thank you for.
 
-It's also useful for support teams. Every message is kept in full for 45 days. When a customer says that an email didn't arrive, someone can look up what was sent, when it was sent and what it contained. Without that record, the team can only ask the customer to check the spam folder.
-
-Postmark covers only part of what a SaaS company needs. Its page doesn't show a campaign editor or a workflow builder, so plan to use it for receipts and codes together with another tool in this list for trial emails and news. That means two bills and two places to manage, which is worth it mainly if late codes would cause serious problems for your users.
+It won't be your only tool. The page doesn't show a campaign editor or a workflow builder, so you'd use Postmark for the first kind of email and something else on this list for the other two.
 
 **Pros:**
-- App email and bulk email kept apart
-- 45 days of full message history
-- Free for 100 emails a month, for testing
+- App email kept apart from everything else
+- 45 days of full history
+- 100 free emails a month for testing
 
 **Cons:**
-- No visual editor or automation builder on its page
+- You'll need a second tool
+- No visual builder on its page
 - Extra emails cost more than on Resend
-- Can't be your only email tool
 
-**Pricing (10,000 emails a month):**
-- Basic: $15
-- Pro: $16.50
-- Extra emails on Basic: $1.80 for 1,000
+**[Pricing](https://postmarkapp.com/pricing) (10,000 emails a month):**
+- Basic: $15/month, then $1.80 per 1,000
+- Pro: $16.50/month
+
+**The bakery app pays:** $15 at all three sizes, for receipts and codes only
 
 ### 7. Brevo
 
 [![Brevo's homepage](/assets/blog/tools/brevo.webp)](https://www.brevo.com/)
 
-**Best for:** free products with many inactive users
+**Best for:** free products with a lot of sleeping accounts
 
-[Brevo](https://www.brevo.com/) is an email and text marketing tool that charges by emails sent, with app emails and newsletters counted together.
+[Brevo](https://www.brevo.com/) is an email and text marketing tool that charges for what you send. Say you have 40,000 free users and most of them haven't logged in since last winter. Loops, Userlist, Resend and Customer.io would all charge you for keeping them. In Brevo they cost nothing until you write.
 
-This suits free products with many inactive accounts. Suppose you have 40,000 free users and email them every other month. Four of the tools above would charge you for all 40,000, including the people who haven't opened the app in a year. With Brevo, those accounts cost nothing until you write to them.
+You can build trial emails on the Standard plan, because your own events can start an automation. You'd be working it out by yourself, though. Brevo is made for every kind of business, and its page never mentions trials.
 
-On the Standard plan, custom events can start an automation, so you can build trial emails. You'd have to plan more of it yourself, though. Brevo wasn't made for software companies, and its page doesn't mention trials, so don't expect guidance written for a SaaS product. If trial emails are your priority and inactive accounts aren't a cost problem, Loops is easier to start with.
-
-Ask about the contact limit before you import a list. The summary of the Starter plan mentions 500 contacts and doesn't explain what happens above that. For a product with thousands of free accounts, the answer decides whether the plan works for you.
+One question before you import everyone. Brevo's summary of Starter says 500 contacts, and nothing about what comes after them. With 40,000 people on their way in, get an answer in writing.
 
 **Pros:**
-- Idle accounts don't raise the price
-- App emails and newsletters together
+- Sleeping accounts are free
+- App emails and newsletters share one allowance
 - Unlimited automations on Standard
 
 **Cons:**
 - No automation on Starter
-- Its page doesn't mention free trials
-- Prices for larger volumes are in a menu
+- Nothing made for software companies
+- Bigger sizes are in a menu
 
-**Pricing (billed monthly, 5,000 emails):**
-- Starter: $9
-- Standard: $18
+**[Pricing](https://www.brevo.com/pricing/) (5,000 emails a month):**
+- Starter: $9/month
+- Standard: $18/month
 
-Encharge is also made for SaaS email. We left it out because its site didn't open for us and we couldn't read its prices.
+**The bakery app pays:** $18 at 1,000 users. Beyond that, use the menu on their page.
 
-## SaaS email marketing tools compared
+We left out Encharge, which is made for SaaS too, because its site wouldn't open for us.
 
-SaaS email tools charge for different things. Some count contacts, some count emails, and Resend and Customer.io count both, so their plan prices can't be compared directly. We worked out the cost for one sample app instead.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** with the last feature you shipped, and see the trial email, the customer email and the post it comes up with.
 
-The app helps electricians log their jobs. Each user receives four product or news emails a month and one receipt or code, which makes five emails for each user. About half of the users open the app in a given month. At 5,000 users, that comes to 25,000 emails a month.
+## SaaS Email Marketing Tools Compared
 
-| Tool | You're charged for | 1,000 users | 5,000 users | 10,000 users |
+| Tool | You pay for | 1,000 users | 5,000 users | 10,000 users |
 |---|---|---|---|---|
-| [Resend](https://resend.com/pricing), both plans | App emails and contacts | $0 | $60 | $100 |
-| [Loops](https://loops.so/pricing) | Contacts | $49 | $49 | Ask |
-| [Claritia Growth](/pricing) | Emails | $49 | $69 | $89 |
-| [Customer.io Flex](https://customer.io/pricing) | Emails, active and stored people | $38 to $48 | $89 to $139 | $183 to $283 |
-| [Userlist Basic](https://userlist.com/pricing/) | Users | $149 | $149 | $149 |
-| [Postmark Basic](https://postmarkapp.com/pricing) | Emails, receipts only | $15 | $15 | $15 |
-| [Brevo Standard](https://www.brevo.com/pricing/) | Emails | $18 | See its menu | See its menu |
+| Resend | App emails and contacts | $0 | $60 | $100 |
+| Loops | Contacts | $49 | $49 | Ask |
+| [Claritia](/pricing) | Emails | $49 | $69 | $89 |
+| Customer.io | Emails, active and stored people | $38 to $48 | $89 to $139 | $183 to $283 |
+| Userlist | Users | $149 | $149 | $149 |
+| Postmark, receipts only | Emails | $15 | $15 | $15 |
+| Brevo | Emails | $18 | See their menu | See their menu |
 
-A few of these numbers need an explanation:
+Look at Userlist. On the left it's three times the price of nearly everything. On the right it's cheaper than Customer.io. Decide by the column you'll be in next year.
 
-- **Loops:** 1,000 users need 5,000 emails a month, which is 1,000 more than the free plan allows. That's why the price starts at $49.
-- **Resend:** the free plan covers 1,000 users as long as no day goes over 100 app emails.
-- **Userlist:** the page doesn't say if the price is monthly or yearly. We read it as monthly.
-- **Customer.io:** stored people are counted at $30 for each 5,000. The price is a range because the page doesn't make clear if someone is "active" when you email them or only when they use your app. The difference is $50 a month at 5,000 users, so ask before you set a budget.
+And if you're in the left column today, don't decide by price at all. Whatever you save, you'd spend twice over on a tool nobody opens. Take the one your team will really use.
 
-The table shows that the order changes with size. Userlist is the most expensive option at 1,000 users by a wide margin. At 10,000 users it costs $149, which is less than Customer.io's lowest estimate. Look at the column for the size you expect to reach in a year, and not only at today's.
+## A 14-Day Trial, Email by Email
 
-At 1,000 users, price shouldn't decide the matter. Every tool except Userlist costs less than $50 a month, and the time your team spends building and maintaining the emails will cost more than that. At this stage, choose the one your team will find easiest to use.
-
-## How to choose a SaaS email marketing tool
-
-### 1. Test your own sign-up
-
-Before you compare tools, find out what new users receive today. Create an account in your own product with an email address your team doesn't know. Stop at the first step that takes some thought, as many real users do, and wait two weeks.
-
-You may receive nothing, or only a general newsletter. In both cases, you now know which emails are missing. This list is more useful than a feature comparison, because it describes the problem you want the tool to solve.
-
-### 2. Ask each tool the same question
-
-Take the most important missing email and ask every company on your shortlist: "Can you send this email to a person who did A and hasn't done B?" For the sample app, that would be someone who created an account and hasn't logged a job.
-
-Most tools can send an email after an event. The second half of the question is harder, because the tool has to wait and then check that something didn't happen. Have them show you how it works in the product, so you can see how much setup it takes.
-
-### 3. Plan your trial emails
-
-Six emails are enough for a 14-day trial. Most of them go out only if there's a reason to send them, so an active user receives fewer than someone who is stuck:
+You've got the tool. What do you send? Six emails is enough, and most people should get fewer.
 
 | When | What it says | It stops when |
 |---|---|---|
-| Right after sign-up | The first thing to do | They do it |
-| Two days later, if it's still not done | Help with that step | They do it |
-| After they've done it | The next useful step | They pay |
-| Day 10, if they're using the app | What they've made so far, and the price | They pay |
-| Day 13 | What happens to their data tomorrow | They pay |
-| Day 17, if they didn't pay | A question about what was missing | It's sent once |
+| Right after sign-up | The first thing to do | They've done it |
+| Day 2, if they haven't | Help with that one step | They've done it |
+| Once they have | The next useful thing | They pay |
+| Day 10, if they're using it | What they've made so far, and the price | They pay |
+| Day 13 | What happens to their work tomorrow | They pay |
+| Day 17, if they left | One question: what was missing? | You've asked once |
 
-The last column is as important as the others. An email that asks someone to do what they did yesterday shows that you aren't paying attention. If each email stops when its goal is reached, users only receive the ones that apply to them.
+The right-hand column matters as much as the middle one. Asking someone to do what they did yesterday tells them nobody's looking.
 
-Start with the second email. It reaches people while they still remember why they signed up, and it deals with the most common reason they leave:
+Write the day 2 email first. They still remember why they signed up, and you know exactly where they stopped:
 
-:::copy Email for a user who got stuck
-**Subject:** Need help with [the first step]?
+:::copy For someone who got stuck
+**Subject:** Stuck on [the step]?
 
 Hi [First name],
 
-You created a [product] account on [day] and haven't [completed the first step] yet. Many people stop there because [common reason].
+You made an account on [day] and stopped at [the step]. A lot of people do, because [the usual reason].
 
-Here is the quickest way to do it:
+Here's the quick way through:
 
 1. [First action]
 2. [Second action]
 3. [Third action]
 
-If something else got in the way, reply to this email and tell me. I'd like to help.
+If it was something else, just reply and tell me. I'd like to help.
 
 [Your name]
 [Product]
 :::
 
-For the sample app, the common reason is a "Job code" field that many electricians don't use. The email would tell them to leave it blank, enter the customer's name and start the timer. It works because it names the exact problem and shows that the solution takes less than a minute. A general message such as "Need any help?" leaves the user to describe the problem, and most won't.
+For the bakery app, the usual reason is that nobody knows their oven capacity. So the email says: leave it empty, type in what you baked last night, and we'll work it out. "Need any help?" would have been shorter, and it would have left the baker to explain the problem herself. She won't.
 
-### 4. Agree on the events your app will send
+Before any of this works, your app has to report a few things: account created, first plan made, teammate invited, payment started, subscription canceled. Sit down with your developer and agree on what "first plan made" is in your product. Everything hangs on it. There's more on the technical side in our [email API guide](/blog/email-marketing-api), and more on what comes after the first payment in [marketing automation for SaaS](/blog/marketing-automation-for-saas).
 
-The tool can only react to what your app tells it. Your developer needs to send a few events: account created, first job logged, teammate invited, payment started and subscription canceled.
+## How to Choose
 
-Replace "first job logged" with the action that shows a user is getting value from your product. This choice affects every trial email, because it decides who counts as stuck and who counts as active. Agree on it with your team before anyone writes code. If marketing and product have different actions in mind, the emails will go to the wrong people.
+Sign up for your own product. Use an address your team won't recognize, get as far as the first annoying field, and close the tab. Then wait two weeks and see what arrives.
 
-Our [email API guide](/blog/email-marketing-api) covers the technical setup, and [marketing automation for SaaS](/blog/marketing-automation-for-saas) covers what to send after a customer pays.
+It might be nothing. It might be dark mode. Either way, you now know which email is missing, and you can put one question to every tool on your shortlist: can you write to someone who did A and hasn't done B?
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** with your latest feature, and see the trial email, the customer email and the social post it drafts.
+Anyone can do A. The "hasn't done B" part is where demos get vague, so ask them to show you.
 
-## FAQs about SaaS email marketing tools
+## Conclusion
+
+For most small teams it's Loops. If you're under 1,000 users with a developer who doesn't mind owning email, Resend may cost you nothing for a year. If your customers are teams, Userlist earns its price sooner than you'd think. And if you're the one person doing launches, posts and email, give Claritia your next feature and see what comes back.
+
+Somebody else will reach the oven field at 4:15 today. It'd be nice if they heard from you.
+
+## FAQ
 
 ### What is the best email marketing tool for a SaaS startup?
 
-Loops is the best choice for most startups. If you have fewer than 1,000 users and a developer who can manage email, Resend may cost you nothing. If one person handles launches, social posts and email, try Claritia.
+Loops, for most. Resend if you're tiny and technical. Claritia, which is ours, if one person does all of the marketing.
 
 ### Can I use Mailchimp for a SaaS product?
 
-Yes, for newsletters. Trial emails are more difficult, because they depend on what someone did inside your app. A tool built around events needs fewer workarounds.
+For newsletters, yes. Trial emails are harder there, because they depend on what someone did inside your app.
 
-### Do I need separate tools for transactional and marketing emails?
+### Do I need separate tools for receipts and marketing?
 
-No. Six of the tools in this list send both. Some teams still separate them, so that a problem with a newsletter can't delay a sign-in code. In that case, use Postmark for the receipts and codes.
+No. Everything here except Postmark can do both. Some teams split them anyway, so a bad newsletter can't slow down a sign-in code.
 
-### Should people still get receipts after they unsubscribe?
+### Should people get receipts after they unsubscribe?
 
-Yes. Receipts, codes and security notices are part of the product, so don't include offers in them. Trial tips and launch emails need a clear way to unsubscribe. If you send 5,000 emails a day to Gmail addresses, [Google requires one-click unsubscribe](https://support.google.com/a/answer/14229414) for the marketing ones.
+Yes. Receipts, codes and security notices are part of the product, so keep offers out of them. Trial tips and launch news need an unsubscribe link. If you send 5,000 emails a day to Gmail addresses, [Google wants a one-click one](https://support.google.com/a/answer/14229414).
 
 ### How many emails should a free trial have?
 
-Send four to six over two weeks. Make sure each one stops when the user has already done what it asks.
+Four to six over two weeks, and each one should stop as soon as the person has done what it asks.

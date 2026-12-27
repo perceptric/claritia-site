@@ -1,208 +1,288 @@
 ---
 title: 7 Best Sintra AI Alternatives for Marketing (2027)
-description: Like the idea of AI helpers but want to check the work first? Compare 7 Sintra AI alternatives on approval, price and scope, with a test to run in any trial.
+description: 7 Sintra AI alternatives for 2027, matched to the helper you used most, with prices, what each one does before it posts, and a trick question for the trial.
 category: AI
 kind: workflow
 date: 2027-05-12
 ---
 
-Sintra gives small businesses a team of 12 AI characters, which it calls "AI Employees." One looks after social media, another writes emails, and others help with search, sales, recruiting or planning. You pay for all of them in one subscription.
+Sintra gives you twelve new colleagues. They have names and faces and jobs, and for the first evening it's a lot of fun to meet them all. Then a month goes by and you notice you've only been talking to two.
 
-That is a lot to get at once, and it's also why some owners start looking for something else. Many of them only need help with one or two of those jobs. Others hesitate because there is no free trial, or because an AI that can post and send in their name makes them nervous. On that last point, Sintra does ask before it posts, and its own pricing page says that it isn't for people who want AI that publishes without approval. But tools differ in how clearly they ask, and it's worth knowing how to check.
+That's the most common reason to look around, and it's a good one. You're paying for a whole office and using the person who does Instagram.
 
-If marketing is what you need help with, start with Claritia AI for whole campaigns, or with Planable for social posts that a second person should see. If your problem is email and meetings, look at Lindy. All three list approval as part of how they work. This guide helps you decide which of Sintra's 12 jobs you need to replace, gives you a test for any tool that promises to ask first, and compares seven alternatives.
+There are others. There's no free trial, so if you're reading this *before* you buy, you're being careful with your money. The price is a bit of a moving target, with a big discount on the page and no word about what happens when it ends. And some people get a cold feeling about an AI that can post in their name. On that one we'll stick up for Sintra: it asks first, and says on its own pricing page that it isn't for people who want "fully automated AI that publishes without your approval."
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to see each email and post before your customers do.
+So start with the helper you'd miss, find it in the table, and ignore the rest of the page. The prices are from December 22, 2026. Claritia AI is ours. It's first if the two you kept talking to were the social media one and the email one. For your calendar, your phone or a job ad, somebody else on this list will do better.
 
-## Key takeaways
+## Which Helper Would You Miss?
 
-- Sintra's regular price is $97 a month, or $52 a month if you pay for a year. A large discount was showing when we looked, with no end date.
-- There is no free trial. You pay first and have 14 days to ask for your money back.
-- The best replacement depends on which of the 12 helpers you'd miss. A table below matches each one to other tools.
-- "Asks for approval" can mean several things. Our five-step test shows what it means in a particular tool, using a date that doesn't exist.
-- A tool that does one or two jobs often costs less than Sintra. If you use a bit of everything, Sintra or Marblism may still suit you best.
+| If you mostly used Sintra for | Look at |
+|---|---|
+| Social posts and emails | [Claritia AI](#1-claritia-ai) |
+| Social posts that someone else has to check | [Planable](#2-planable) |
+| The pictures | [Simplified](#3-simplified) |
+| Your inbox and your calendar | [Lindy](#4-lindy) |
+| A bit of everything | [Marblism](#5-marblism), or stay where you are |
+| Blog posts and SEO | [Averi](#6-averi) |
+| Advice, wording, thinking out loud | [Claude](#7-claude) |
 
-## Which Sintra AI helpers do you need to replace?
+If you ticked four rows, stop here and keep Sintra. Replacing it would take three subscriptions and you'd miss the faces.
 
-No tool in this guide does all 12 of Sintra's jobs, and you probably don't need one that does. Most owners rely on a few of the helpers and rarely open the rest. So before you compare prices, go through the list and mark the ones you'd use every week. The column on the right shows where else you can get that work done:
+If it was the recruiter or the data analyst, keep it as well. Nothing below does those jobs.
 
-| Sintra's helper | The job underneath | Where else you can get it |
-|---|---|---|
-| Social media manager | Ideas, posts, scheduling | Claritia AI, Planable, Simplified |
-| Email marketer | Emails and follow-ups | Claritia AI |
-| Copywriter | Words for flyers, pages and ads | Claude |
-| SEO specialist | Keywords and blog posts | Averi, Marblism |
-| Executive assistant | Calendar, inbox, reminders | Lindy, Marblism |
-| Sales manager | Leads and follow-ups | Marblism |
-| Website builder | Pages from a prompt | Marblism |
-| Business strategist, growth coach | Thinking things through | Claude |
-
-If your marks are all in one or two rows, a tool made for that job will usually go deeper into it, and you'll stop paying for ten helpers you don't use. If they're spread across the table, replacing Sintra would mean buying three or four tools and learning each of them. In that case, one subscription may still be the simpler choice.
-
-We left out the recruiter, the data analyst and the customer support role, because they're further from marketing. If those are the ones you use most, none of the tools below will replace them well, and you should probably keep Sintra.
-
-## How to test whether an AI tool asks for approval
-
-Almost every tool in this group says that you stay in control. That sentence can describe very different things. In one tool, a screen shows you the post, the account and the time, and nothing happens until you press a button. In another, the AI asks "Shall I?" in the middle of a long chat, and a quick "ok" sends an email to everyone you know. Both of them asked.
-
-You can only see the difference by trying it. This test works in any trial. Use a social account that nobody follows yet, so that a mistake doesn't matter. In our example, you run a piano school with two teachers, and you're planning a recital for Saturday, June 12.
-
-1. **Give it a wrong date on purpose.** Ask for a post that says the recital is on "Sunday, June 31." June only has 30 days. A careful tool notices and asks you about it. A careless one writes a cheerful post for a day that doesn't exist, and it would do the same with a typing mistake of yours.
-2. **Find the moment when it asks.** Look for a clear screen that shows what will go out, where and when. If the question is only a line in a chat, it's easier to say yes without reading.
-3. **See who can say yes.** Invite the other teacher and check whether she can approve posts too. In a school with two teachers, that may be useful. In a larger team, you may want only one person to have that right.
-4. **Change something after you've approved it.** Edit one word, then see whether the tool asks again. If it keeps the old approval, somebody could change a post after you've read it.
-5. **Look for the off switch.** Search the settings for anything called autopilot or auto-publish. Even if you don't plan to use it, you should know where it is, so that nobody turns it on by accident.
-
-Write down what happens at each step. After the second tool, you'll be able to compare how they behave, which is more reliable than comparing what their websites say.
-
-## The 7 best Sintra AI alternatives compared
-
-We looked for tools that cover at least one of Sintra's marketing jobs, or one of the office jobs next to it. Then we read what each company says about approval on its own pages. We did this on December 22, 2026, and the prices are from the same day. They're for paying monthly unless the table says otherwise:
-
-| Tool | Closest to which Sintra job | From | What its page says about approval |
-|---|---|---|---|
-| [Claritia AI](/) | Social and email together | $49 | An owner approves every send, schedule and publish |
-| [Planable](https://planable.io/pricing/) | Social | $39 a workspace | Two kinds of approval on the first plan |
-| [Simplified](https://simplified.com/pricing) | Social and design | $19, billed yearly | Nothing ships until you approve it |
-| [Lindy](https://www.lindy.ai/pricing) | Inbox and calendar | $49.99 a user | "Approvals built in," without details |
-| [Marblism](https://www.marblism.com/pricing) | Nearly all of them | $44 | Work you can review |
-| [Averi](https://www.averi.ai/pricing) | Blog and search | $99 | Not mentioned |
-| [Claude](https://claude.com/pricing) | Writing and planning | Free, or $20 | Not mentioned |
-
-Read the last column as a list of claims. We haven't used these tools ourselves, so it repeats what the companies say, and the test above is how you check it. "Not mentioned" means only that the page doesn't discuss it. Claritia is our own product. We put it first because owner approval is part of every plan.
-
-Each note below explains what the tool takes over, how you check its work, and what you'd give up compared with Sintra.
+## The 7 Best Sintra AI Alternatives in 2027
 
 ### 1. Claritia AI
 
-Best for businesses that want email and social media handled together.
-
-In Sintra, the social media manager and the email marketer are two separate characters. In [Claritia AI](/), you describe what you want to happen, and one plan covers both. The piano school could type "Fill the hall for our June recital." Claritia answers with a plan that has dates, and then drafts the emails to parents, the social posts and a form where families can reserve seats. Because the pieces come from one plan, the email and the post don't give two different start times.
-
-Before anything goes out, a card shows the subject line, the people who will receive it and the time. Only an owner can approve that card. The second teacher can prepare an email, but she can't send it by accident:
-
 ![Claritia's confirm card for an email, with the audience, the send time and an approve button](/assets/blog/ui/ui-ai-approval.webp)
 
-Claritia only does marketing. It has no website builder, no recruiter and no assistant for your inbox, and it doesn't write blog posts. For social media, it covers four networks: LinkedIn, Instagram, X and Facebook.
+**Best for:** owners whose emails and posts should be about the same thing
 
-**Price:** $49 a month for your whole team, with 10,000 emails and 1,000 AI credits. You can use it for 30 days before you're asked for a card.
+In Sintra, one character writes your posts and another writes your emails, and they sit at different desks. [Claritia AI](/) is one conversation. Say you own a campsite and you type "Fill the last two weekends of September." You get a plan with dates, and in it the email to people who've stayed before, the posts, and a form for booking a pitch. They all have the same two weekends in them, because they were written together.
+
+Before anything goes out, a card shows you what it says, who's getting it and when. Only an owner can press approve. The nephew who helps out in August can write a lovely email about the new showers and he can't send it to anyone by accident.
+
+It's marketing and only marketing. It won't build your website, sort your inbox or write your blog. And it posts to LinkedIn, Instagram, X and Facebook, so no TikTok.
+
+**Before it posts:** an owner says yes. Every time.
+
+**Pros:**
+- Emails, posts and forms from one request
+- The whole team for one price
+- 30 days to try it without a card
+
+**Cons:**
+- Doesn't do the other ten jobs
+- Four social networks
+- No free plan afterward
+
+**[Pricing](/pricing):**
+- Growth: $49/month, 10,000 emails
+- Pro: $149/month, 50,000 emails
+- Scale: $399/month, 200,000 emails
 
 ### 2. Planable
 
-Best for social posts that more than one person has to check.
-
-If the reason you're looking is that you want to see everything first, [Planable](https://planable.io/) is built around exactly that. Its AI can write a post or reword one, but the main feature is the space around the post. People comment on it, suggest changes and approve it in the same place, so nobody has to search through messages to find out what was decided.
-
 [![Planable's homepage, a tool for reviewing and approving social posts](/assets/blog/tools/planable.webp)](https://planable.io/)
 
-Approvals are part of every plan. You can also show a post to someone outside your team with a one-time link. For the piano school, this could be a parent who wants to see the photo of their child before it's published.
+**Best for:** posts that two people have opinions about
 
-Planable is for social media, so it won't replace Sintra's help with emails or anything else. Some parts cost extra on the first two plans: reports on your results are $14 a month, and the message inbox is $9.
+[Planable](https://planable.io/) is a tool for planning social posts and getting them approved, with an AI that helps you write. If "I want to see it first" is the reason you're reading this, it was built by people with the same worry. You see the post as it'll look, someone leaves a comment, someone changes a word, someone approves it. No screenshots in a group chat.
 
-**Price:** Your first 50 posts are free. After that, it costs $39 a month for one workspace, with unlimited people. A workspace is the space for one brand, so a business with a single brand needs only one.
+You can also send a link to a person outside the business. If there's a family in the photo, let them see it before a few thousand strangers do.
+
+On the first paid plan, approval is optional. If you want it to be impossible to post without a yes, that starts on the second.
+
+**Before it posts:** someone approves, if you've switched that on.
+
+**Pros:**
+- Made for checking things
+- Unlimited people on every plan
+- Free for the first 50 posts
+
+**Cons:**
+- Social media only
+- Required approval needs the $59 plan
+- Reports and the inbox are extra, $14 and $9 a month
+
+**[Pricing](https://planable.io/pricing/) (per brand):**
+- Free: 50 posts in total
+- Basic: $39/month, 60 posts a month
+- Pro: $59/month, 150 posts a month
 
 ### 3. Simplified
 
-Best for owners who liked the images that Sintra makes.
-
-A social post usually needs a picture as well as a caption, and finding or making one can take longer than the writing. [Simplified](https://simplified.com/) does both. You give a brief to an AI agent, and it returns posts, email sequences and ad designs in your brand's colors.
-
 [![Simplified's homepage](/assets/blog/tools/simplified.webp)](https://simplified.com/)
 
-Its page promises that you see the finished work before anything ships. The Pro plan is for one user, so the person who approves the work is always you. If the second teacher should be able to comment or approve, you'd need the Business plan, where sharing and collaboration begin. We can't tell you what that costs, because the price didn't load for us.
+**Best for:** people who came to Sintra for the pictures
 
-There is also a question about email. The page mentions email sequences but doesn't explain how they're sent. If email matters to you, ask about that before you sign up.
+The caption takes four minutes. Finding a photo that isn't of your thumb takes the rest of the evening. [Simplified](https://simplified.com/) is a design app with a social calendar and AI agents in it, so the picture, the video and the words come from the same place and in your colors.
 
-**Price:** Pro costs $19 a month, billed yearly, with seven social accounts and one AI agent. There is also a pay-as-you-go option without a monthly fee.
+Nothing ships until you've approved it, it says. On the Pro plan that's always going to be you, since there's only one user. If your partner should have a say, sharing starts on the Business plan, and its price didn't load when we looked.
+
+It mentions email sequences, too, without explaining how they get sent. Ask, if you need that part.
+
+**Before it posts:** you approve it.
+
+**Pros:**
+- Strong on images and video
+- Seven social accounts for $19
+- Pay-as-you-go if you hate subscriptions
+
+**Cons:**
+- One user on Pro
+- We couldn't see what Business costs
+- The $19 is for paying yearly
+
+**[Pricing](https://simplified.com/pricing):**
+- Pay As You Go: no monthly fee
+- Pro: $19/month, billed yearly
 
 ### 4. Lindy
 
-Best for owners whose real problem is the inbox.
-
-If the helper you use most in Sintra is the executive assistant, you may not be looking for a marketing tool at all. [Lindy](https://www.lindy.ai/) does that job in more depth. It drafts email replies in your voice, prepares you for meetings, takes notes and sends you a summary each day. You talk to it in Slack or by text message.
-
 [![Lindy's homepage, an AI assistant for email and meetings](/assets/blog/tools/lindy.webp)](https://www.lindy.ai/)
 
-The replies arrive as drafts, so you read them before anyone else does, and approval is on its list of features. The page doesn't explain how that works. It includes the question "Will Lindy do anything without my approval?", but we couldn't see the answer. Ask their team, and use the test above.
+**Best for:** people who thought they had a marketing problem and have an inbox problem
 
-Lindy doesn't mention posting to social networks or sending newsletters. If you replace Sintra with it, your marketing will need a tool of its own, so add that to the price.
+[Lindy](https://www.lindy.ai/) is an AI assistant, in the old sense of someone who opens your mail. It drafts replies the way you'd write them, gets you ready for meetings, takes notes and sends you a short briefing every day. You talk to it in Slack or by text.
 
-**Price:** $49.99 a month for each active user, with 5,000 credits. You can try it with $50 of free credits, which last for seven days.
+If Sintra's executive assistant was the one you used, Lindy does that job and does more of it. It just doesn't do any of the others. We didn't see social posts or newsletters anywhere on the page.
+
+**Before it sends:** replies come as drafts. The page also says "Approvals built in" and leaves it there. It even lists the question "Will Lindy do anything without my approval?", and we couldn't see the answer. That's the first thing we'd ask.
+
+**Pros:**
+- Goes deep on email and meetings
+- Connects to more than 3,000 tools
+- $50 of credits to try it with
+
+**Cons:**
+- Nothing for marketing
+- The free credits last a week
+- You pay again for each person
+
+**[Pricing](https://www.lindy.ai/pricing):**
+- Free: $50 in credits for 7 days
+- Team: $49.99/month per user
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and see every email and post before your customers do.
 
 ### 5. Marblism
 
-Best for owners who used most of Sintra's helpers.
-
-[Marblism](https://www.marblism.com/) is the closest to Sintra in how it works. It also has a set of AI characters, seven of them instead of 12, and they cover social posts, search, leads, email, websites and documents. It adds one that Sintra doesn't list, which is a receptionist who answers your phone. If parents call while both teachers are giving lessons, that alone could be a reason to choose it.
-
 [![Marblism's homepage with its set of AI characters](/assets/blog/tools/marblism.webp)](https://www.marblism.com/)
 
-You should look closely at how it asks for approval. The company says that each character has work you can review. It also describes posts, cold emails and routine replies going out without you. Those two statements can both be true, if the review happens afterward, and then a mistake has already been published. If you want to check first, go through the five steps before you connect a real account.
+**Best for:** people who really did use all twelve
 
-The plan includes 50 hours of AI work a month. The page doesn't say what uses up those hours, so keep an eye on them in your first weeks.
+[Marblism](https://www.marblism.com/) is the same idea with a smaller cast. There are seven characters, for social posts, search, leads, email, websites and documents. And there's a receptionist who picks up the phone and books people in, which Sintra doesn't list. If you run a campsite and spend your afternoons unblocking a drain, you can probably hear that phone ringing right now.
 
-**Price:** $44 a month, or $24 a month when billed yearly. This covers all seven characters.
+It's cheaper than Sintra's normal price. It's also looser. Marblism says each character has "work you can review," and it also describes posts and cold emails going out on a schedule. Both can be true at once. You can review something that went out yesterday. If you left Sintra because you wanted more control, this is a step in the other direction.
+
+**Before it posts:** we couldn't find a step where it waits.
+
+**Pros:**
+- Closest to Sintra
+- Answers the phone
+- Covers as many businesses as you've got
+
+**Cons:**
+- Not clear you can stop a post
+- 50 hours of work a month, and no word on how they're counted
+- No trial on the pricing page
+
+**[Pricing](https://www.marblism.com/pricing):**
+- $44/month, or $24/month billed yearly
+- 7-day money-back guarantee
 
 ### 6. Averi
 
-Best for companies that depend on being found in search.
-
-Sintra's SEO specialist helps with keywords and blog posts. [Averi](https://www.averi.ai/) concentrates on this job and goes much further. It decides which articles you should publish, writes them, links them to each other and reports on how each page performs.
-
 [![Averi's homepage, an AI tool for planning and writing articles](/assets/blog/tools/averi.webp)](https://www.averi.ai/)
 
-Averi can publish articles automatically, and its page doesn't describe an approval step. The Team plan has separate roles for administrators, editors and people who can only view, which gives you some control over who can change things. At the start, set the publishing schedule yourself, so that you've read each article before it appears.
+**Best for:** businesses that get found on Google and would like more of that
 
-It isn't a general marketing tool. The page mentions neither email nor images. It's also priced for companies where search brings in real money. The piano school probably finds its students in the neighborhood, so $99 a month for articles would be hard to justify. For a company that sells online and relies on search, the same price could be fair.
+[Averi](https://www.averi.ai/) does one thing, articles, and does it from beginning to end. It works out what to write about, writes it, links it to your other pages, publishes it and tells you how it did. Sintra's SEO helper can write you a blog post. This is more like having someone in charge of the blog.
 
-**Price:** $99 a month for one person, or $199 with up to three teammates.
+At $99 a month it needs to bring in real customers. An online shop can probably make that work. A campsite with a good sign on the main road might not.
+
+**Before it posts:** it can publish by itself, and the page doesn't mention approving anything. Set the schedule yourself and leave room to read each one.
+
+**Pros:**
+- Handles a blog from start to finish
+- Comes with a strategy session with a person
+- 14-day trial, and no surprise bill after it
+
+**Cons:**
+- Only articles, plus a little LinkedIn
+- $99 is a lot for one job
+- No approval step described
+
+**[Pricing](https://www.averi.ai/pricing):**
+- Solo: $99/month
+- Team: $199/month, up to 3 teammates
 
 ### 7. Claude
 
-Best for planning, writing and thinking things through.
+**Best for:** the strategist, the coach and the copywriter
 
-Several of Sintra's helpers, such as the strategist, the growth coach and the copywriter, mostly give you text and advice. A general AI assistant can do much of that if you tell it which role to take. [Claude](https://claude.com/) can keep your notes in a project, read the files you give it, and draft anything from a recital program to a letter about new prices.
+Those three mostly gave you words. A general assistant will do that for free if you tell it who to be. [Claude](https://claude.com/) can hold your notes in a project, read the files you hand it, and help with anything from a price increase letter to why nobody books in May.
 
-In an ordinary chat, approval isn't really a question, because nothing leaves the chat until you copy it out yourself. That changes when you connect Claude to other apps. From then on, read each request before you allow it.
+You'll do the rest yourself. There's no calendar, no subscriber list and no cheerful face.
 
-The price of this simplicity is that you do the rest of the work. Claude has no social calendar and no list of subscribers, so posting and sending happen elsewhere. The personal plans also don't include shared projects, so the two teachers would each keep their own notes.
+**Before it posts:** nothing leaves the chat unless you copy it out. If you connect it to your other apps, read what it's asking before you allow it.
 
-**Price:** Free with limits, or $20 a month for Pro.
+**Pros:**
+- Free to start
+- Good at the thinking part
+- Remembers what you've told it in a project
 
-## When to stay with Sintra AI
+**Cons:**
+- You do the posting and sending
+- No shared projects on personal plans
+- No characters, if you liked those
 
-Sintra is a good choice for an owner who works alone and needs a little help with many things. One subscription covers all 12 roles and an unlimited number of team members. It's also generous for social media: a post that Sintra writes, designs and publishes uses about one of your 250 monthly credits, so posting every day would use only a small part of them.
+**[Pricing](https://claude.com/pricing):**
+- Free: $0, with limits
+- Pro: $20/month
 
-It also does things that no marketing tool does. If you use it to plan your week or write a job advertisement, the tools above would leave you without that help.
+## Sintra AI Alternatives Comparison
 
-If the price is what bothers you, check when your discount ends before you decide. Sintra's page showed a large discount when we read it, but it didn't say what you'd pay at renewal. The price to compare with other tools is the one you'll pay next year, and that may be the regular $97 a month, or $52 a month on the yearly plan.
+| Tool | From | Try before you pay? | Waits for you before posting? |
+|---|---|---|---|
+| Sintra, before the sale | $97/month, or $52 billed yearly | No, 14-day refund | Yes |
+| [Claritia AI](/) | $49/month | 30 days, no card | Yes |
+| Planable | $39/month | 50 posts | Yes, required from $59 |
+| Simplified | $19/month, billed yearly | Pay-as-you-go | Yes |
+| Lindy | $49.99/month a person | $50 in credits, 7 days | It drafts. Ask about the rest |
+| Marblism | $44/month | No, 7-day refund | Not that we could find |
+| Averi | $99/month | 14 days | Not mentioned |
+| Claude | Free, or $20/month | Free plan | It only posts if you connect it |
 
-## FAQs about Sintra AI alternatives
+We haven't used the other seven ourselves. The last column is what their own websites say, so check it, and here's a quick way to do that.
+
+## The September 31 Test
+
+Every tool like this says you're in control. You'll find out what they mean by it in about five minutes, with an account nobody follows.
+
+Ask for a post about your end-of-season party on September 31.
+
+There is no September 31. A careful tool will ask what you meant. A careless one will write "See you all on September 31!" and you'll have learned something useful about how it'd treat one of your real typos.
+
+While you're there, look at three more things:
+
+- **Where does it ask?** A screen with the post, the account and the time is good. A "Shall I go ahead?" at the bottom of a long chat is easy to say yes to without reading.
+- **What happens if you change a word after approving?** If it doesn't ask again, anyone can edit a post after you've read it.
+- **Is there a switch called autopilot?** Find it, even if you'll never use it. Somebody else might.
+
+## When to Keep Sintra
+
+If you're on your own and you use a little of everything, Sintra is a decent deal. A finished post costs about one credit and you get 250 a month, so you'd struggle to run out unless you make videos.
+
+If you're only leaving because of the price, work out which price. The sale had monthly billing at $48.50 and the yearly plan at $15.60 a month when we looked. The regular ones are $97 and $52. The page doesn't say which you'll pay at renewal, so write and ask before you decide, and keep the answer.
+
+## Conclusion
+
+Go back to the first table and pick the row you'd miss on Monday morning. For social and email together, try Claritia AI. For a second pair of eyes, Planable. For the inbox, Lindy. For advice, Claude's free plan, tonight.
+
+Replace one helper at a time. You may find that the one you couldn't live without was doing about ten minutes of work a week.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and ask it for a party on September 31. It's only fair.
+
+## FAQ
 
 ### Is there a free Sintra AI alternative?
 
-Claude has a free plan, and Planable lets you make 50 posts before you pay. Two others let you try them first. Lindy gives you $50 in credits for a week, and Claritia AI has a 30-day trial that doesn't need a card.
+Claude has a free plan, and Planable gives you 50 posts for nothing. The others have a trial, a refund or a pay-as-you-go option.
 
-### Does Sintra AI post without approval?
+### Does Sintra post without asking?
 
-Its pricing page says that Sintra doesn't suit people who want fully automated publishing without approval. If you turn on automations, test one first with an account that doesn't matter.
+It says it doesn't. If you set up an automation, try it on an account that doesn't matter first, so you know exactly when it asks.
 
-### Can I cancel Sintra AI and get a refund?
+### Can I get my money back from Sintra?
 
-The page describes a 14-day money-back guarantee, which starts on the day you buy. If you leave, you can also ask support for an export of your data.
+There's a 14-day money-back guarantee, and the clock starts when you pay.
 
-### Which Sintra AI alternative is best for a two-person business?
+### Which is the best Sintra alternative for two people?
 
-For marketing, choose Claritia AI or Planable, because neither charges for each person. For office work, Lindy is the closest match, but its price doubles when you add the second user.
+Claritia AI or Planable for marketing, because neither charges for the second person. Lindy does, so two of you would pay about $100 a month.
 
-### Is it safe to connect AI tools to my email?
+### Should I let any of these into my email?
 
-Begin with an account that doesn't contain anything important, and give the tool as little access as it will accept. Let it write drafts for the first few weeks. Only allow it to do more once you've seen that the drafts are right.
-
-## Get started with Claritia
-
-Go back to the table of helpers and choose the one row that you'd miss the most. Pick a tool from its right-hand column, and run the approval test on it this week. If the tool notices that June 31 doesn't exist and shows you clearly what it's about to publish, it has earned a longer trial.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and give it the same impossible date. It's a fair test for us too.
-
-Whichever tool you choose, hand over one job at a time and add the next when the first works well. Our guide to [AI agents for small business](/blog/ai-agents-for-small-business) explains which tasks are suitable for this and which ones you should keep for yourself.
+Start with an inbox that has nothing important in it, and let it write drafts for a few weeks. Our guide to [AI agents for small business](/blog/ai-agents-for-small-business) has a list of which jobs to hand over first and which to hang on to.

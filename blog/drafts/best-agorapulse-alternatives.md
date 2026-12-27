@@ -1,281 +1,365 @@
 ---
 title: 8 Best Agorapulse Alternatives With a Shared Inbox (2027)
-description: Agorapulse charges for every person who answers messages. Compare 8 shared inboxes for a team of four, see what each one collects, and copy five saved replies.
+description: Agorapulse charges for each person who answers messages. We compared 8 shared inboxes for a team of four, what each one collects, and what you'd pay.
 category: Social
 kind: social
 date: 2027-03-25
 ---
 
-Agorapulse is a social media tool with a shared inbox, which is one place where a team can see and answer the comments and messages from all its accounts. The inbox is good, and it comes with every plan. The difficulty is the price of sharing it. Agorapulse charges $99 a month for each person who logs in, even on its lowest plan, so four people who share the replies cost $396.
+At 7:40 the first ferry of the day is cancelled. By 8:00 there are sixty messages. Half ask when the next one leaves, a few ask for refunds, and one wants to know if her dog can still come. Four people are answering, from the office, the pier and somebody's kitchen.
 
-That way of charging suits a company where one person answers everything. It suits a small business much less, because replies there are often spread out. The owner answers in the evening, a manager answers about her own branch, and someone else covers Saturdays. Each of them may only write a few replies a week, and each of them needs a full seat.
+That's when a shared inbox earns its money, and Agorapulse has a good one. Nobody leaves because it's bad. They leave because it's $99 a month for each of those four people, and on an ordinary day three of them answer two messages.
 
-This guide compares eight alternatives for that situation. For most small teams, the first one to try is SocialPilot, which gives five people an inbox for comments and private messages at $80 a month. The others are better for particular jobs, such as hiding rude comments, answering Google reviews or replying on WhatsApp. For each tool we've noted what its inbox collects, because "shared inbox" can mean quite different things, and a missing message type is hard to notice until a customer asks why you never replied.
+So this list is about inboxes. Every tool on it has one, and we've noted what lands in it, because "shared inbox" turns out to mean quite different things. Some collect only comments. Some leave out private messages until a higher plan. You don't want to find that out on the morning of a storm.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to answer comments, plan posts and send emails with as many teammates as you like.
+The prices here are from December 22, 2026, straight off each company's site. Claritia is ours, and it's first for teams whose inbox is mostly comments. It doesn't collect private messages at all, so if that's where your customers are, start at number 2.
 
-## Key takeaways
+## What Is an Agorapulse Alternative?
 
-- Agorapulse costs $99, $149 or $199 a month for each person, depending on the plan. Billed yearly, that is $79, $119 or $149.
-- Some teamwork features cost more. Assigning a message to a colleague starts on Professional, and saved replies start on Advanced.
-- For a low price with private messages clearly included, choose SocialPilot. For unlimited people, choose HeyOrca Pro or ContentStudio's agency plan.
-- For rules that hide comments, choose Statusbrew. For reviews and mentions, choose Vista Social.
-- The inbox in [Claritia](/platform/social), our own product, is for comments only, on LinkedIn, Instagram, X and Facebook. If you handle private messages all day, please choose another tool here.
+An Agorapulse alternative is a social media tool where several people can answer comments and messages from one place, and also plan the posts. What sets the good ones apart is how they stop two of you from answering the same person. Look for:
 
-We noted these prices from the companies' sites on December 22, 2026. They're for monthly billing unless we say otherwise.
+- Comments and private messages, from the networks you're on
+- A way to hand a message to one colleague
+- Saved replies, so the refund answer is the same on Tuesday as it was on Monday
+- Reviews, if people pick you by your stars
 
-## Cost of Agorapulse for a team
+## What Does Agorapulse Cost for Four People?
 
-To compare the tools fairly, we'll use one example throughout. It's an invented dog grooming business with three salons and ten social accounts. The owner and the three salon managers all answer questions such as "do you take big dogs?", because each of them knows a different salon.
+[Agorapulse](https://www.agorapulse.com/pricing/) charges per user, and the useful team features are spread over three plans.
 
-On [Agorapulse](https://www.agorapulse.com/pricing/), every one of those four people needs a paid seat, even if someone only replies on Saturdays. SocialPilot sells a plan with five people included and charges $5 for each one after that. The chart below shows how the two prices move as more people help. It uses Agorapulse's lowest plan, Standard, with 10 profiles, and SocialPilot's Agency plan, with 20 accounts:
+| Plan | Per person | Four people | What you get for it |
+|---|---|---|---|
+| Standard | $99 | $396 | The inbox, with comments and messages |
+| Professional | $149 | $596 | Giving a message to a colleague, and ad comments |
+| Advanced | $199 | $796 | Saved replies and moderation rules |
 
-:::chart
-title: Monthly cost as more people share the inbox
-unit: $
-series: Agorapulse Standard | SocialPilot Agency
-2 people: 198 | 80
-4 people: 396 | 80
-6 people: 594 | 85
-8 people: 792 | 95
-:::
+That's month to month. Paying for the year brings it down to $79, $119 and $149.
 
-For one person, Agorapulse would cost only $19 more than SocialPilot. With two people the gap is already $118, and with eight it's almost $700. It comes entirely from the number of people. This is worth remembering if your team is about to grow, because the right tool for two people can be the wrong one for six.
+Look at where the saved replies are. Our ferry company answers "when's the next boat?" sixty times in a morning, and to do that from a button it would be paying $796 a month. X costs extra on every plan as well, and the page doesn't say how much.
 
-The features you need can raise the price as well. Suppose the owner reads a question about the salon in the north and wants to give it to the manager there. Assigning messages is part of the Professional plan, and four seats on Professional cost $596. If the salons also want a saved reply for the big-dog question, so that nobody types it again, that is part of Advanced, and four seats cost $796.
+If you're one person answering everything, none of this applies. You'd pay $99 for a very good tool. Stay.
 
-Check X separately. Agorapulse sells it as an add-on, and the page asks you to get in touch for the price.
+## The 8 Best Agorapulse Alternatives in 2027
 
-## Agorapulse alternatives with a social media inbox
+### Quick match
 
-Each inbox collects a different mix of messages, and four of the differences matter most in daily work:
+| What fills up your inbox | Start with |
+|---|---|
+| Comments, mostly about something you're promoting | [Claritia](#1-claritia) |
+| A bit of everything, on a small budget | [SocialPilot](#2-socialpilot) |
+| Rude comments and spam | [Statusbrew](#3-statusbrew) |
+| Reviews | [Vista Social](#4-vista-social) |
+| Messages that need a note from a colleague first | [ContentStudio](#5-contentstudio) |
+| Google reviews and Instagram messages | [Pallyy](#6-pallyy) |
+| WhatsApp | [Social Champ](#7-social-champ) |
+| Lots of people helping a little | [HeyOrca](#8-heyorca) |
 
-- **Comments** are the public replies under your posts. Every tool here collects them.
-- **Private messages** are where people ask for prices and appointments. If your customers book this way, an inbox without them only shows you half of the conversation.
-- **Google reviews** need an answer too, and they're often forgotten because they aren't on a social network.
-- **Assigning** means giving a message to one named person. With two people you can manage without it. With four, it prevents two of them from answering the same customer.
-
-The table below is based on what each plan page says. Where a page doesn't spell something out, we've written "ask." It doesn't mean that the feature is missing, only that you should bring the question to a trial.
-
-| Tool | Comments | Private messages | Google reviews | Assign to a person | 4 people, 10 accounts |
-|---|---|---|---|---|---|
-| Agorapulse Professional | Yes | Yes | Listed | Yes | $596 |
-| [Claritia](/pricing) Pro | Yes | No | No | Ask | $149 |
-| [SocialPilot](https://www.socialpilot.co/pricing) Agency | Yes | Yes | Ask | Ask | $80 |
-| [Statusbrew](https://statusbrew.com/pricing) Premium | Yes | Ask | Ask | Yes | $229, billed yearly |
-| [Vista Social](https://vistasocial.com/pricing/) Advanced | Yes | Yes | Yes | Ask | $199 for 3 people |
-| [ContentStudio](https://contentstudio.io/pricing) Agency Unlimited | Yes | Yes | Ask | Yes | $139 |
-| [Pallyy](https://pallyy.com/pricing) Agency | Yes | Instagram and Facebook | Yes | Yes | $109 |
-| [Social Champ](https://www.socialchamp.com/pricing/) Professional | Yes | Ask | Ask | Ask | $47.20, billed yearly |
-| [HeyOrca](https://www.heyorca.com/pricing) Pro | Yes | Yes | Ask | Ask | $149 |
-
-Every price in the last column is well below Agorapulse Professional. Because of that, you can choose by what the inbox collects and look at the price second.
-
-## What to look for in an Agorapulse alternative
-
-We only included tools with a real inbox, and then we asked what happens to the price when a fourth person wants to help. Everything here comes from the companies' public pages, and none of it from hands-on testing, so use the trial to confirm the points that matter to you. One of the tools, Claritia, is ours. We've put it first, and the table above marks "no" for it twice.
-
-## The 8 best Agorapulse alternatives
+We've priced each one for the ferry company. It's an invented one, with four people who answer and five accounts: a Facebook page for each of its two routes, Instagram, X, and a LinkedIn page for hiring deckhands. Prices are billed monthly unless we say so.
 
 ### 1. Claritia
 
-Claritia fits a business where comments are a small part of the work and campaigns are the larger part. It plans social posts, emails and forms together, and nothing is published or sent until you approve it.
-
-Take a summer offer for coat trims at the grooming salons. Most tools in this list would help with the posts. In Claritia, the same campaign can also include an email to past customers and a form where owners leave their details. Questions under the posts then collect in one place, and you can draft each reply in your brand's voice.
-
 ![Claritia's inbox with four comments waiting and one answered](/assets/blog/ui/ui-social-inbox.webp)
 
-The inbox is also where Claritia is weakest in this comparison, because it only collects comments. For a grooming business that takes bookings by private message, someone would still have to open Instagram and Facebook several times a day, and a shared inbox is meant to prevent exactly that.
+**Best for:** teams who spend more time promoting things than answering messages
 
-- **What comes in:** comments from LinkedIn, Instagram, X and Facebook.
-- **What doesn't:** private messages, reviews and comments on ads.
-- **For four people:** Growth is $49 a month with five accounts, and Pro is $149 with 15. The salons have ten accounts, so they'd need Pro. You never pay for a seat.
+[Claritia](/platform/social) is an AI marketing platform with a shared comment inbox, and it's our own product. The inbox is one part of it. The bigger part is what comes before the comments: you say what you want to fill, and it drafts the posts, the emails and the form, and waits for you to approve them.
+
+For the ferry's summer sunset trips, that's a good fit. The posts go up, people ask underneath whether there's a bar, and whoever's free answers. All four people can log in, and so can the summer staff, because we don't charge for seats.
+
+For the morning of the storm, it isn't. Most of those sixty people sent a private message, and Claritia doesn't collect those. Somebody would be sitting in the Facebook app, which is what you were trying to get away from. For a company like this one, we'd say SocialPilot.
+
+**Pros:**
+- Unlimited people on every plan
+- Comments from LinkedIn, Instagram, X and Facebook together
+- Emails and forms in the same price
+
+**Cons:**
+- No private messages, reviews or ad comments
+- Four networks
+- No free plan after the trial
+
+**[Pricing](/pricing):**
+- Growth: $49/month, 5 social accounts
+- Pro: $149/month, 15 social accounts
+
+**The ferry company pays:** $49 a month, and still opens Facebook for the messages
 
 ### 2. SocialPilot
 
-SocialPilot is the best starting point for most small teams, because it includes a full inbox at a low price. Some tools keep the inbox for a higher plan. Here, even the $40 Business plan lets you answer comments, private messages and replies to your stories, and set up some simple automation.
-
 [![The homepage for SocialPilot](/assets/blog/tools/socialpilot.webp)](https://www.socialpilot.co/)
 
-Business includes two people, so the grooming business would need the Agency plan, at $80 for 20 accounts and five people. The owner and all three managers get their own login, there is room for one more, and a fourth salon could add its accounts without changing the bill.
+**Best for:** most small teams who are leaving because of the price
 
-The inbox is made for replying, and it does less around that. The page doesn't mention sorting messages by mood, or listening, which means searching for your business name in posts that don't tag you. If people mostly write to you directly, you're unlikely to miss either one.
+[SocialPilot](https://www.socialpilot.co/) is a scheduler with a full inbox on every plan. Comments, private messages and replies to your stories all come in, even on the $40 plan. If your reason for reading this is the invoice, you could try this one and skip the rest.
 
-- **What comes in:** comments, messages and replies to stories.
-- **What doesn't:** the page doesn't mention mood sorting or listening.
-- **For four people:** Agency is $80 a month, or $85 if you grow to six people.
+The $40 plan has two people, so the ferry company would take Agency at $80. That has room for five. One more person after that is $5, not $99.
+
+It's an inbox for replying, and it's modest about the rest. We didn't see it sort messages by mood or look for people who mention you without tagging you. If somebody complains about your boat on their own page, you won't hear it from SocialPilot.
+
+**Pros:**
+- Comments, messages and story replies from the first plan
+- Five people for $80
+- A manager can approve posts
+
+**Cons:**
+- No listening on its plan page
+- Three months of history on the $40 plan
+- The page doesn't say how you pass a message to a colleague
+
+**[Pricing](https://www.socialpilot.co/pricing):**
+- Business: $40/month, 10 accounts, 2 people
+- Agency: $80/month, 20 accounts, 5 people
+- Agency Plus: $200/month, 50 accounts, unlimited people
+
+**The ferry company pays:** $80 a month
 
 ### 3. Statusbrew
 
-Some businesses don't have a problem with answering comments so much as with the comments themselves. If a photo of someone's puppy attracts insults or spam, the owner of that puppy sees them, and so does every customer who looks at your page that day.
-
 [![The homepage for Statusbrew](/assets/blog/tools/statusbrew.webp)](https://statusbrew.com/)
 
-Statusbrew can hide those comments on Facebook and Instagram. From the Standard plan, it can also follow rules that you write, so unwanted comments are dealt with before anyone on your team has opened the inbox. This helps most in the evenings and at weekends, when nobody is watching the page.
+**Best for:** pages that attract the kind of comment you don't want your mother to read
 
-Check two things before you choose it. The plan page has no full list of networks, so confirm that yours are supported. Connections to Claude and ChatGPT are only part of the Enterprise plan.
+[Statusbrew](https://statusbrew.com/) is an inbox and publishing tool that's strong on moderation. It can hide comments on Facebook and Instagram, and from the Standard plan it follows rules you write. You decide once which words you won't have on your page. After that they disappear without anyone having to be awake.
 
-- **What comes in:** an inbox for all your accounts, on every plan.
-- **What doesn't:** the page doesn't spell out private messages or Google reviews, so ask about both.
-- **For four people:** Premium is $229 a month billed yearly, with six people, 15 profiles and reports on response times. A team of three would fit on Standard, at $129.
+If you've ever spent a bank holiday deleting the same man's opinions, you'll see the appeal.
+
+Reports on how fast your team replies come with Premium, along with approvals. Its plan page doesn't list the networks it covers, or say outright that private messages come in. Ask both before you start.
+
+**Pros:**
+- Hides unwanted comments by itself
+- Reports on response times, on Premium
+- 14-day trial without a card
+
+**Cons:**
+- Approvals start at $229
+- No clear list of networks
+- The $69 plan has no reports listed
+
+**[Pricing](https://statusbrew.com/pricing) (billed yearly):**
+- Lite: $69/month, 1 person
+- Standard: $129/month, 3 people
+- Premium: $229/month, 6 people
+
+**The ferry company pays:** $229 a month, for the year
 
 ### 4. Vista Social
 
-People often choose a groomer by reading reviews, and they notice whether the business answers them. In many teams nobody is responsible for this, because reviews arrive in a different place from everything else.
-
 [![The homepage for Vista Social](/assets/blog/tools/vista-social.webp)](https://vistasocial.com/)
 
-Vista Social solves this by bringing reviews, comments and messages together, along with posts that mention your name. All of that is part of its first plan. A manager who opens the inbox in the morning sees last night's one-star review next to the question about prices, and can deal with both.
+**Best for:** places people choose by reading reviews
 
-The price needs a little care. Advanced costs $199 and includes three people, and the page doesn't show what a fourth one costs. You can add people, so ask for that figure before you compare. X is extra too, at $29 a month for each profile.
+[Vista Social](https://vistasocial.com/) is a social media tool that puts reviews, comments, messages and mentions of your name in one inbox, and does it on the cheapest plan. Of everything here, it's the most like Agorapulse in what it covers.
 
-- **What comes in:** comments, Messenger, reviews and brand mentions.
-- **What doesn't:** X, unless you pay for the add-on.
-- **For four people:** $199 a month on Advanced, plus the price of one extra person.
+In most teams nobody owns the reviews. They come in somewhere else, nobody has the login, and there's a two-star one from August about the coffee that's still waiting. When it sits next to this morning's messages, it gets answered.
+
+For four people there's an awkward bit. Advanced has three, and the page doesn't give a price for a fourth. X is $29 a month more. The ferry company really does need X, because that's where people look when the wind picks up.
+
+**Pros:**
+- Reviews and messages side by side
+- Listening included from the first plan
+- Lots of networks
+
+**Cons:**
+- X costs $29 per profile
+- You'll have to ask what a fourth person costs
+- Approvals need Advanced
+
+**[Pricing](https://vistasocial.com/pricing/):**
+- Professional: $99/month, 15 accounts, 2 people
+- Advanced: $199/month, 30 accounts, 3 people
+- Scale: $449/month, 70 accounts, 4 people
+
+**The ferry company pays:** $228 a month with X, plus whatever the fourth person costs
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and answer your comments, plan your posts and write your emails with the whole team logged in.
 
 ### 5. ContentStudio
 
-ContentStudio comes closest to the teamwork tools on Agorapulse's Advanced plan, and its top plan doesn't limit how many people use it. Its inbox has saved replies, private notes, labels and a way to pass messages to a teammate. Four Agorapulse seats with the same kind of features would be $796.
-
 [![The homepage for ContentStudio](/assets/blog/tools/contentstudio.webp)](https://contentstudio.io/)
 
-The private notes are more useful than they sound. If a customer complains about a groom from last month, the manager can write what happened beside the message, where the owner sees it before replying and the customer doesn't. AI can answer the easy questions as well, up to 250 a month on the top plan.
+**Best for:** teams who need to talk to each other before they talk to the customer
 
-Choose the plan carefully, because the cheapest one won't help you. Standard has no inbox at all.
+[ContentStudio](https://contentstudio.io/) is a planning and publishing tool with an inbox that has most of what you'd get on Agorapulse Advanced: saved replies, labels, private notes, and a way to give a message to somebody. On Agorapulse that's $796 for four people. Here it's $139 for as many as you like.
 
-- **What comes in:** comments and private messages, from the Advanced plan up.
-- **What doesn't:** anything on Standard.
-- **For four people:** Agency Unlimited is $139 a month at the regular rate, with 25 accounts and unlimited people. For two people, Advanced is $69.
+The private notes are the part you'd use every day. A man writes that he was promised a refund. The person on the pier adds "he was, I said it", the person in the office sees that and replies, and the customer only sees a company that knows what it's doing.
+
+Don't buy the cheapest plan for this. Standard has no inbox.
+
+**Pros:**
+- Saved replies, notes and labels
+- Unlimited people on the top plan
+- AI can answer easy questions, up to 250 a month there
+
+**Cons:**
+- No inbox on the $29 plan
+- Short trial, at 7 days
+- We couldn't find all 12 of the networks it mentions
+
+**[Pricing](https://contentstudio.io/pricing) (regular prices):**
+- Standard: $29/month, 1 person, no inbox
+- Advanced: $69/month, 10 accounts, 2 people
+- Agency Unlimited: $139/month, 25 accounts, unlimited people
+
+**The ferry company pays:** $139 a month
 
 ### 6. Pallyy
 
-Pallyy is very clear about what its inbox collects, network by network. You can check your own accounts against the list before you pay, and you won't discover a gap in the second week.
-
 [![The homepage for Pallyy](/assets/blog/tools/pallyy.webp)](https://pallyy.com/)
 
-It also has the tools a small team needs to work through a full inbox. You can label a conversation, give it to someone and clear many at once. After a busy weekend, the owner could spend a few minutes giving each question to the right salon, and then clear everything that only needed to be read.
+**Best for:** people who like to know exactly what they're getting
 
-- **What comes in:** messages and comments from Instagram and Facebook, comments from LinkedIn and TikTok, and reviews from Facebook and Google.
-- **What doesn't:** replies on X and YouTube aren't on its list.
-- **For four people:** Agency is $99 a month for three, plus $10 for the fourth. The $25 Pro plan has the same inbox, but you can't add a second person to it.
+[Pallyy](https://pallyy.com/) is a scheduler and inbox, and it's the clearest here about what comes in. Messages and comments from Instagram and Facebook. Comments from LinkedIn and TikTok. Reviews from Facebook and Google. You can hold your own accounts up against that list and have your answer in ten seconds.
+
+For the ferry company, the answer is nearly. X isn't on it. They could post to X from Pallyy, but the replies would stay on X.
+
+You can label a conversation, give it to someone, and clear a lot of them at once. After a stormy Saturday that last one is a real pleasure.
+
+**Pros:**
+- Says what it collects, network by network
+- Google reviews included
+- Assigning and bulk clearing
+
+**Cons:**
+- No replies from X or YouTube
+- You can't add a second person to the $25 plan
+- The free plan has no inbox
+
+**[Pricing](https://pallyy.com/pricing):**
+- Pro: $25/month, 1 person
+- Agency: $99/month, 3 people, $10 for each one after
+- Scale: $199/month, 10 people
+
+**The ferry company pays:** $109 a month
 
 ### 7. Social Champ
 
-Look at Social Champ first if your customers write to you on WhatsApp. From the Professional plan, it can bring those conversations into the same inbox as your social accounts. The inbox itself comes with every plan.
-
 [![The homepage for Social Champ](/assets/blog/tools/social-champ.webp)](https://www.socialchamp.com/)
 
-It also has the lowest price in our table. Professional works out at $47.20 a month when you pay for a year, with 12 accounts and five people, so the grooming business would have a little room on both.
+**Best for:** businesses whose customers have their WhatsApp number
 
-The page gives few details about the inbox, and that is the reason to use the trial. Connect your busiest account, ask a friend to send a comment and a private message, and see whether both arrive. Listening costs $29 a month more on Professional.
+[Social Champ](https://www.socialchamp.com/) is a scheduler with an inbox on every plan, and from Professional it can bring in WhatsApp too. It's the only one here where we saw that.
 
-- **What comes in:** a social inbox on every plan, with WhatsApp added on Professional.
-- **What doesn't:** the page doesn't say which message types are covered on each network.
-- **For four people:** $47.20 a month on Professional, billed yearly.
+It's also the cheapest, in a couple of ways. Professional is $59 with five people and 12 accounts. If you don't need WhatsApp, you can pay by the account on Growth: five accounts at $9 is $45, and there's no limit on people.
+
+The pricing page doesn't go into which messages it collects from which network. So do this in the trial. Connect your busiest account, have a friend send one comment and one private message, and see if you get both.
+
+**Pros:**
+- WhatsApp in the inbox from Professional
+- Unlimited people from $9 an account
+- 14-day trial without a card
+
+**Cons:**
+- Vague about what the inbox collects
+- Listening is $29 more on Professional
+- Two price lists, and you have to compare them yourself
+
+**[Pricing](https://www.socialchamp.com/pricing/):**
+- Growth: $9/month per account, unlimited people
+- Standard: $29/month, 6 accounts, 2 people
+- Professional: $59/month, 12 accounts, 5 people
+
+**The ferry company pays:** $45 a month, or $59 with WhatsApp
 
 ### 8. HeyOrca
 
-HeyOrca works well when many people help a little. It charges for each brand and not for each person, so the owner, the managers and even a Saturday assistant can all have a login at the same price.
-
 [![The homepage for HeyOrca](/assets/blog/tools/heyorca.webp)](https://www.heyorca.com/)
 
-On the Pro plan, AI can suggest replies, and the reports include how people feel about you. A new assistant can start from a suggestion and correct it, which is easier than starting from an empty box.
+**Best for:** teams where a lot of people do a small amount
 
-The plan you need depends on your other tools. Pro costs $149 for one brand and includes both the inbox and the reports. Basic costs $59, and the inbox is $39 more, so a team that doesn't need reports would pay $98.
+[HeyOrca](https://www.heyorca.com/) is a shared social media calendar with an inbox, and it charges for the brand and never for the people. If you've got eleven volunteers and each of them covers one evening a fortnight, you'd pay for one brand.
 
-- **What comes in:** messages and comments from Facebook, Instagram, LinkedIn and TikTok.
-- **What doesn't:** X, which isn't on its network list.
-- **For four people:** $149 a month on Pro, with ten profiles and unlimited people.
+AI can suggest a reply on the Pro plan. That's a kindness to whoever's new, since fixing a decent draft is easier than starting with an empty box and a cross person.
 
-## Examples of saved replies for social media
+The inbox covers Facebook, Instagram, LinkedIn and TikTok. X isn't a network it lists at all, and for a ferry in winter that settles it. If you've already left X, don't let that stop you.
 
-A new inbox puts all the questions in one place, but someone still has to answer them. Most of those questions are the same few, asked by different people. A saved reply is a prepared answer that you copy and adjust, and it helps in two ways: the customer gets an answer sooner, and everyone on the team gives the same one.
+**Pros:**
+- Unlimited people on paid plans
+- Suggested replies on Pro
+- Their support answers in minutes on paid plans, they say
 
-The five replies below cover the situations a small business meets most often. You can use them in any tool, including one that has no saved-reply feature, by keeping them in a shared document. Change the details, and keep at least one line that is written for the person you're answering.
+**Cons:**
+- No X
+- The inbox is $39 extra on Basic
+- One price for each brand
 
-**A price question.** Give a real starting price. "Send us a message for prices" forces the customer to ask twice, and many won't.
+**[Pricing](https://www.heyorca.com/pricing) (per brand):**
+- Basic: $59/month, or $98 with the inbox
+- Pro: $149/month, inbox and reports included
 
-:::copy A price question
-Hi [name], thanks for asking. A full groom for a [size] dog starts at [price] and takes about [time]. If your dog has a thick or tangled coat, send us a photo and we'll give you a closer figure.
+**The ferry company pays:** $98 a month, and still needs something for X
+
+## Agorapulse Alternatives Comparison
+
+Four people, five accounts. "Ask" means the pricing page doesn't say, and you should bring it up in the trial.
+
+| Tool | Private messages | Google reviews | Give it to a colleague | Four people |
+|---|---|---|---|---|
+| Agorapulse Professional | Yes | Yes | Yes | $596, plus X |
+| Claritia | No | No | Ask | $49 |
+| SocialPilot | Yes | Ask | Ask | $80 |
+| Statusbrew | Ask | Ask | Yes | $229, billed yearly |
+| Vista Social | Yes | Yes | Ask | $228 for three, with X |
+| ContentStudio | Yes | Ask | Yes | $139 |
+| Pallyy | Instagram and Facebook | Yes | Yes | $109 |
+| Social Champ | Ask | Ask | Ask | $45, or $59 with WhatsApp |
+| HeyOrca | Yes | Ask | Ask | $98, without X |
+
+They're all less than half of what Agorapulse Professional costs. So you can pick by the first three columns and hardly look at the last one.
+
+## Three Replies to Write Before the Next Bad Morning
+
+Whichever tool you choose, it won't write your policy. Do that on a calm day. These three will cover most of a busy morning, and you can keep them in a shared document if your tool doesn't do saved replies.
+
+:::copy Something's gone wrong
+Hi [name], I'm sorry, the [time] from [place] isn't running today because of [reason]. The next one we expect to run is [time]. We'll post here the moment that changes. Do you need to be across by a certain time?
 :::
 
-**A question about free times.** Offer two times, so the customer only has to pick one.
-
-:::copy Do you have space this week?
-Hi [name], we'd love to see [dog's name]. This week we have [day] at [time] or [day] at [time] at our [place] salon. Would either suit you?
+:::copy They want their money back
+Hi [name], of course. You can have a full refund or move your ticket to another day for free. Send me your booking number in a private message, tell me which you'd like, and I'll do it now. It's [your name] here.
 :::
 
-**An unhappy customer.** The reply is public, so other people will read it too. Apologize, say who you are, and move the details to a private conversation.
-
-:::copy An unhappy customer
-Hi [name], I'm sorry this wasn't right. I'm [your name], and I manage the [place] salon. Could you send me your number in a private message? I'll call you today so we can fix it.
+:::copy You don't know yet
+Good question, and I don't want to guess. I'm asking [person] and I'll be back to you by [time].
 :::
 
-**A kind comment.** It doesn't need an answer in the way a question does, which is why it's often left alone. A short reply shows that a person read it.
+Fill in the time in that last one, and then keep to it. People will wait for almost anything if you tell them how long.
 
-:::copy A kind comment
-Thank you, [name]. [Dog's name] was a star, and we've passed this on to [groomer]. See you both next time.
-:::
+And decide who's on. Four people with one inbox and no plan will either answer someone twice or not at all, each of them sure that somebody else did it. "Mornings are Isla, afternoons are Tom, and Ruth looks at 4 for anything still open" is enough.
 
-**A question you can't answer yet.** Say that you're checking, and say when you'll be back. The customer can wait for an answer if they know it's coming.
+## When to Stay With Agorapulse
 
-:::copy A question you can't answer yet
-Good question, [name]. I want to give you the right answer, so I'm checking with our groomer. You'll hear from me by [time].
-:::
+- **One or two of you answer everything.** Then you're paying $99 or $198 for an inbox you like.
+- **You run a lot of ads.** People ask real questions under ads, and Professional collects those comments. Most of the tools here don't mention them.
+- **You want someone to pick up at midnight.** Agorapulse's support is open around the clock.
 
-### Decide who answers when
+If you're nearly happy, ask each person when they last answered something. Dropping one seat that nobody uses saves $1,188 a year on Standard. You could do it before lunch.
 
-When four people share an inbox, it's easy for a message to be answered twice, or for everyone to assume that a colleague has already done it. The software can't solve this alone, because it doesn't know who is working today. A simple agreement can. For the three salons, it might look like this:
+## Conclusion
 
-:::board
-title: Who looks at the inbox
-columns: When | Who | What they do
-Monday and Thursday morning | North salon manager | Answers everything new
-Tuesday and Friday morning | South salon manager | Answers everything new
-Wednesday and Saturday morning | Lakeside salon manager | Answers everything new
-Every day at 4 pm | Owner | Checks for anything still open
-pop: check | One person at a time | Nobody answers twice
-:::
+Count for a week before you try anything. Four columns on a piece of paper: comments, private messages, reviews, ad comments. The tallest one picks your tool.
 
-The check at 4 pm is the part that makes the plan safe. If a manager is busy with a nervous dog all morning, the messages are still found on the same day.
+If it's private messages, SocialPilot. If it's reviews, Vista Social or Pallyy. If it's WhatsApp, Social Champ. If it's comments, and they're mostly asking about something you're selling, try ours.
 
-## When to stay with Agorapulse
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, no card needed, with as many colleagues as you like.
 
-A lower price isn't a good reason to move if Agorapulse already fits. It's still the sensible choice in these cases:
+## FAQ
 
-- **One or two people do all the replying.** You'd pay $99 or $198, and the problem this guide describes doesn't apply to you.
-- **You run many ads and need the comments under them.** Professional includes those.
-- **You want help at any hour.** Support is open around the clock on every plan.
-- **Your managers ask for detailed reports.** Ad reports, return on spending and competitor comparisons are all on Advanced.
+### What is the best Agorapulse alternative for a small team?
 
-If you're close to staying, look at how many seats are really in use. Ask each person when they last answered a message. Removing one login that nobody uses saves $1,188 a year on Standard with monthly billing, and it takes much less effort than moving to another tool.
-
-## FAQs about Agorapulse alternatives
+SocialPilot, for most. It gives five people comments and private messages for $80 a month. If your customers are on WhatsApp, look at Social Champ Professional at $59.
 
 ### Does Agorapulse have a free plan?
 
-Its page gives two different answers. The questions section says you can keep using a free plan after the 30-day trial, but the plan table doesn't show one. Ask their team what it includes before you rely on it.
+Its page says two things. The FAQ mentions a free plan after the 30-day trial, and the plan table doesn't show one. Ask them which it is before you count on it.
 
 ### Is there a free Agorapulse alternative?
 
-For Facebook, Instagram and Messenger, Meta Business Suite is free and lets you answer messages. Buffer's free plan includes comment replies on three accounts. Neither has the teamwork features you'd be leaving behind, so they suit one person better than a team.
+For Facebook and Instagram, Meta Business Suite is free and has your messages in it. Buffer's free plan lets one person answer comments on three accounts. Neither was made for four people at once.
 
-### What is the cheapest social media inbox for a small team?
+### Is Sprout Social or Hootsuite cheaper than Agorapulse?
 
-For four people and one brand, Social Champ Professional is $47.20 a month, and Zoho Social Premium is $50 with one added person. Both are billed yearly. If you prefer to pay by the month, SocialPilot is $80.
+No. Both charge per person too. Sprout Social's inbox starts at $199 a person, and Hootsuite's at $99, both billed yearly. We've got separate lists for people leaving [Sprout Social](/blog/best-sprout-social-alternatives) and [Hootsuite](/blog/best-hootsuite-alternatives).
 
-### Is Sprout Social a good Agorapulse alternative?
+### Can you move old conversations out of Agorapulse?
 
-It has deeper tools for customer care, but it also charges per person, from $199 a month for a seat with an inbox. It therefore makes the same problem larger. We cover it in our [Sprout Social alternatives](/blog/best-sprout-social-alternatives). Hootsuite works the same way, and our [Hootsuite alternatives](/blog/best-hootsuite-alternatives) may help if you're weighing both.
-
-### Can I move old conversations from Agorapulse to a new inbox?
-
-Plan as if you can't. Finish the open conversations in Agorapulse, export the reports you need and start fresh in the new tool on a set date.
-
-## Get started with Claritia
-
-The right alternative depends on what your customers send you, so count that before you start any trial. For one week, note everything that arrives under one of four headings: comments, private messages, reviews and ad comments. The largest group tells you which column of the comparison table matters most, and the tools marked "yes" in that column are the ones to try.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** if comments lead the count and you'd like email in the same place. It's 30 days, with no card needed.
-
-If private messages lead the count, start with SocialPilot. Connect two of your accounts, let all four people use the inbox for a week, and check at the end whether anything was answered late or missed.
+Assume you can't. Finish the open ones there, export the reports you'll want, and start clean in the new tool on a day when the weather's good.

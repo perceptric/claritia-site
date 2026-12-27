@@ -1,360 +1,340 @@
 ---
 title: 7 Best AI Instagram Post Generators (2027)
-description: Compare the 7 best AI Instagram post generators by what they create: captions, images or scheduled posts. Includes the cost per post and a brief to copy.
+description: 7 AI Instagram post generators compared by whether they write the caption, make the picture or post it for you, with the cost per post and a brief to copy.
 category: Social
 kind: social
 date: 2027-04-09
 ---
 
-An AI Instagram post generator helps small businesses post regularly without spending an hour on every caption or image. The difficult part is choosing one, because tools with the same label do very different jobs.
+You've got the photo. It's a good one. You've been looking at the empty caption box for eleven minutes, and so far you've written "Monday vibes" and deleted it.
 
-Some write captions, some create images, and others mainly schedule and publish posts. This matters because people get stuck at different points. One business owner takes good photos and then doesn't know what to write under them. Another can talk about the work all day but has no usable pictures. If the first one buys a design tool, or the second one buys a caption assistant, the problem that stopped them from posting is still there.
+Or maybe it's the other way round. You could talk about your work all day, and every photo you own has a bin in it.
 
-This guide helps you find out which part you need, then compares 7 AI Instagram post generators by the work they do, the plan you need and the cost per post. The details come from each tool's website, with prices read on December 22, 2026, and we haven't tested the tools side by side. One of them, Claritia, is our own product. It writes captions but doesn't create images, so it's only a good choice if you already have photos.
+"AI Instagram post generator" is sold as the answer to both, and it can be, but rarely in the same product. Some of these write. Some draw. Some just make sure the thing gets posted on Thursday when you're up a ladder. Buy the wrong kind and you'll have a lovely carousel maker and still no idea what to say.
 
-## What is an AI Instagram post generator?
+So we've sorted seven of them by what they do, and worked out what each one costs per post if you put up three a week. We read their pages and prices on December 22, 2026. One of them, Claritia, is ours. It's first for people who tell the same news on Instagram and by email. If Instagram is all you do, skip us and go to number 2, which has a free plan. We mean that.
 
-An AI Instagram post generator is a tool that creates part or all of a post from a short instruction. Product pages often describe this as "AI content," which can mean anything from a list of hashtags to a finished video. Before you compare prices, check which part of the post a tool covers.
+## What Is an AI Instagram Post Generator?
 
-An Instagram post involves 3 tasks:
+An AI Instagram post generator is a tool that makes some or all of a post from a short instruction. There are three jobs in a post, and it's worth knowing which one you're buying:
 
-- **Writing:** the caption, the opening line and the hashtags
-- **Design:** an image, a carousel or a short video
-- **Publishing:** posting at the planned time, even when you're busy
+- **The words:** the caption, the first line, the hashtags
+- **The picture:** a photo, a carousel or a short video
+- **The posting:** at the right time, whether you remember or not
 
-Few tools do all 3 well, because each task needs something different. Writing depends on information about your business. Design depends on templates and image tools. Publishing depends on a reliable connection to Instagram.
+Not many do all three well. One that makes beautiful carousels may leave you to download the file and post it yourself. One that never misses a slot may offer you a stock photo of somebody else's shop.
 
-You notice this in daily use. A tool that creates good carousels may ask you to download the file and post it yourself. A tool that publishes reliably may offer only stock photos, so the image doesn't show your own product. Neither is a problem if you know about it in advance and that part is easy for you.
+## Which Bit Are You Stuck On?
 
-## Why do small businesses use them?
+Think of the last few posts you meant to put up and didn't. What stopped you?
 
-One reason is that owners are too close to their own work to see what's interesting about it. Someone who makes hot sauce may think that a burned pan is an embarrassing detail. To a customer, it shows that the product is made by a person, in small batches. An AI that asks what happened this week can help turn a detail like that into a post.
+| What happened | What you need | Start with |
+|---|---|---|
+| "I couldn't think what to write" | Captions | [Buffer](#2-buffer) |
+| "I wrote it for Instagram and then again for the newsletter" | One story, written several ways | [Claritia](#1-claritia) |
+| "I didn't know what to post at all" | A plan with posts in it | [SocialBee](#3-socialbee) |
+| "I know what's coming, I need it organized" | A planner that writes and draws | [ContentStudio](#4-contentstudio) |
+| "It needed a carousel" | A design made for you | [Predis.ai](#5-predis-ai) |
+| "I'd like to design it, just faster" | A design app with AI | [Simplified](#6-simplified) |
+| "The grid would look terrible" | A preview of your profile | [Planoly](#7-planoly) |
 
-Another reason is consistency. Many small accounts have 4 posts in one week and none for the next month. This usually happens because each post is made from scratch on the day it goes out, and on a busy day there's no time. When a tool helps you prepare several posts in one session and publishes them later, a busy day no longer means a gap.
+And if your answer is "it was finished and I forgot to post it," you don't need AI. You need a scheduler, and Buffer's free one will do.
 
-The third is the time a caption takes. Taking the photo is quick, but writing 3 lines about it can take longer, because it isn't obvious how to begin. A draft solves that, even if you rewrite half of it.
+## The 7 Best AI Instagram Post Generators in 2027
 
-All of this depends on what you tell the AI. If you only ask for "an Instagram post about hot sauce," it has nothing specific to work with, so it uses general phrases about flavor and spice. Every other hot sauce brand that asks for the same thing will receive something similar. Later in this guide, we show a short brief that prevents this.
-
-## The 7 best AI Instagram post generators in 2027
-
-The table lists the most common needs and the tool we'd look at first for each. If two of them describe you, compare the plans of both tools in the sections below.
-
-### Quick match
-
-| What you need | Start with |
-|---|---|
-| The same news on Instagram and in an email | Claritia |
-| Captions for photos you already have | Buffer |
-| A full plan with posts, when you have nothing prepared | SocialBee |
-| Captions and images in one planner | ContentStudio |
-| Carousels, without design skills | Predis.ai |
-| A design tool that speeds up your own work | Simplified |
-| Control over how your grid looks | Planoly |
+We've worked out the cost for a beekeeper called Rosa who sells honey and candles at a Saturday market. She wants to post three times a week on one Instagram account, so about twelve a month. Bees are very photogenic. Captions aren't really her thing.
 
 ### 1. Claritia
 
 [![Claritia's homepage in December 2026](/assets/blog/tools/claritia.webp)](/)
 
-**Best for:** businesses with good photos that share the same news in several places
+**Best for:** good photos, and more than one place to tell people about them
 
-[Claritia](/) is an agentic marketing platform, and it's our product. You enter the news once. It writes the Instagram caption, versions for Facebook, LinkedIn and X, and an email to your list, then adds them to a calendar as drafts. You review, edit and approve each one before it's published.
+[Claritia](/) is an AI marketing platform, and it's ours. You tell it what happened, once. It writes the Instagram caption, a version for Facebook, LinkedIn and X, and an email to your list, and puts them on a calendar for you to check. Nothing's published until you've approved it.
 
-This is useful when Instagram is one of several places where you share news. The same story usually needs a different angle in each. A hot sauce maker could tell email subscribers, who have bought before, that last year's batch sold out in 9 days. Instagram followers may be new to the brand, so the story of the burned first pan is a better introduction. Claritia can write both from one request. [The AI learns your tone](/platform/ai) from your website, so the two versions still sound like the same business.
+Those shouldn't all say the same thing, and that's the part we like. People on Rosa's email list have bought honey before, so they want to know the spring jars are back and there are only 90. People on Instagram may never have heard of her, so they get the story about the swarm in the letterbox. [The AI](/platform/ai) learns how you talk from your website, so it sounds like her in both places.
 
-There are two gaps to know about. Claritia has no image generator, so you need to provide the photo. It also doesn't post to TikTok or Pinterest.
-
-If Instagram is the only channel you use, we don't recommend paying $49 for it. Buffer's free plan covers both the caption and the publishing for one account, and most of what Claritia adds would go unused.
+It doesn't make pictures. If you don't have photos, choose something else. And if you only have the one account, $49 is too much, and most of what you'd be paying for would sit there.
 
 **Pros:**
-- The caption, the other networks and the email from one line
-- Picks up how you talk from your website
-- Five social accounts on the first plan
-- Nothing is published until you approve it
+- One story becomes a caption, three other posts and an email
+- Picks up your tone from your website
+- You approve every post
 
 **Cons:**
-- Doesn't make pictures or video
-- Too much tool for one Instagram account
-- No TikTok, YouTube or Pinterest
+- No images or video
+- Too much for a single Instagram account
+- Doesn't post to TikTok or Pinterest
 
-**[Pricing](/pricing) (billed monthly):**
-- Growth: $49, with 5 social accounts
-- Pro: $149, with 15 social accounts
+**[Pricing](/pricing):**
+- Growth: $49/month, 5 social accounts and 10,000 emails
+- Pro: $149/month, 15 social accounts
+- 30-day trial, no card
+
+**Per post for Rosa:** $4.08
 
 ### 2. Buffer
 
 [![Buffer's homepage](/assets/blog/tools/buffer.webp)](https://buffer.com/)
 
-**Best for:** people who have photos and need captions
+**Best for:** most people reading this
 
-[Buffer](https://buffer.com/) is a social media scheduler with an AI Assistant on every plan, including the free one. The assistant suggests ideas, shortens long captions, changes the tone and adapts a post from one network for another.
+[Buffer](https://buffer.com/) is a social media scheduler with an AI Assistant for the words. It'll give you ideas, cut a long caption down, or make a stiff one sound like you've had some coffee. It's on every plan, and one of those plans is free.
 
-For one person with one Instagram account, the free plan may be all you need. It holds 10 scheduled posts for each account at a time. If you post 3 times a week, that's about 3 weeks of content. You can prepare the posts in one session, let Buffer publish them, and come back when the queue is nearly empty. When you need more, the first paid plan costs $6 a month for each account, so the price stays low for a small number of accounts.
+Free gets you three accounts with ten posts waiting on each. At three posts a week that's about three weeks. So once a month, more or less, you sit down with your photos, write ten captions with some help, and then don't think about Instagram until the queue runs dry.
 
-The assistant works with text only and doesn't design images. The editor lets you search Unsplash for free photos, which helps when you need a general background. For a product post, a simple photo of your own kitchen or shop is usually a better choice, because it shows customers what they'll get.
+It won't make you a picture. You can search for a free stock photo inside the editor, and please only do that for things like "closed on Monday." A stock bee is still somebody else's bee.
 
-Check your account type before you rely on automatic posting. With a personal Instagram profile, Buffer sends you a reminder and you publish the post yourself.
+One thing to check first: if your Instagram is a personal profile, Buffer can't post for you. It sends a reminder to your phone and you do it.
 
 **Pros:**
-- Free plan with the AI included
-- Up to 3 accounts for free
-- $6 per account when you outgrow it
-- Reworks a post from one network for another
+- Free, with the AI included
+- Cheap when you grow, at $6 an account
+- Works with nearly every network
 
 **Cons:**
-- The AI Assistant doesn't design images or carousels
-- Personal Instagram profiles get a reminder and no automatic posting
-- Approvals need the Team plan
+- Words only
+- Personal profiles only get reminders
+- Approvals are on the Team plan
 
-**[Pricing](https://buffer.com/pricing) (per account, billed monthly):**
+**[Pricing](https://buffer.com/pricing) (per account):**
 - Free: 3 accounts, 10 scheduled posts on each
-- Essentials: $6
-- Team: $12
+- Essentials: $6/month
+- Team: $12/month
+
+**Per post for Rosa:** nothing
 
 ### 3. SocialBee
 
 [![SocialBee's homepage](/assets/blog/tools/socialbee.webp)](https://socialbee.com/)
 
-**Best for:** businesses with no plan and no content yet
+**Best for:** starting from absolutely nothing
 
-[SocialBee](https://socialbee.com/) is a social media scheduler that sorts posts into groups, such as recipes, market days and customer photos. It publishes from each group in turn. This solves a common problem with small business accounts, where most posts show a product and ask people to buy it. With groups, you decide on the mix once, and the feed stays varied without further planning.
+[SocialBee](https://socialbee.com/) asks about your business and then drafts a plan with posts in it. Some of them will make you laugh out loud. Delete those. You'll still have a month of ideas in the time it takes to come up with two by yourself, because spotting a bad idea is much easier than having a good one.
 
-It's also the best choice here if you have nothing prepared. Its Copilot asks about your business, then drafts a plan with posts in it. Some of the suggestions won't fit, and you should expect to remove a good part of them. That's still quicker than inventing a month of topics, because it's easier to judge an idea than to think of one.
+It sorts posts into groups, say hive news, honey recipes and market days, and takes turns between them. That's how you avoid being the account that only ever says "come and buy a jar."
 
-SocialBee also creates images, and AI writing has no limit on any plan. It's our recommendation if you want captions, images and publishing in one tool at a moderate price.
-
-In return, it takes longer to set up than Buffer. You have to create the groups, choose how often each one is used and fill them with posts. Plan a few hours for this at the start.
+It makes images too, and the AI writing isn't limited on any plan. Set aside an afternoon to set up the groups. After that there isn't much to do.
 
 **Pros:**
 - Writes, makes images and posts
-- Unlimited AI writing
-- Groups keep your feed varied
-- 14-day trial without a card
+- Suggests what to say, as well as how
+- No limit on AI writing
 
 **Cons:**
-- More setup than Buffer
-- Approvals start at $49
-- One user on the first two plans
+- Takes longer to set up than Buffer
+- Approvals start on the $49 plan
+- No free plan after the 14-day trial
 
-**[Pricing](https://socialbee.com/pricing/) (billed monthly):**
-- Bootstrap: $29, with 5 profiles
-- Accelerate: $49, with 10 profiles
-- Pro: $99, with 25 profiles
+**[Pricing](https://socialbee.com/pricing/):**
+- Bootstrap: $29/month, 5 accounts
+- Accelerate: $49/month, 10 accounts
+- Pro: $99/month, 25 accounts
+
+**Per post for Rosa:** $2.42
 
 ### 4. ContentStudio
 
 [![ContentStudio's homepage](/assets/blog/tools/contentstudio.webp)](https://contentstudio.io/)
 
-**Best for:** people who plan their content in advance and want some AI images
+**Best for:** people who own a wall planner
 
-[ContentStudio](https://contentstudio.io/) is a social media planning and publishing tool with AI for captions, images and short videos. You can store facts about your brand in it. It publishes to Instagram and can add the first comment for you.
+[ContentStudio](https://contentstudio.io/) costs the same as SocialBee, does much of the same, and suits a different sort of person. SocialBee tells you what to post. ContentStudio assumes you've got a rough idea and helps you lay it out, with several calendar views so you can see that you've planned four posts for one week in May and none for the next.
 
-The first plan costs $29, the same as SocialBee's, so many readers will compare the two. The difference is where each tool helps most. SocialBee is better if you don't know what to post, because its Copilot suggests a plan. ContentStudio is better if you already have ideas and want to organize them. Its calendar has several views, which makes it easier to see how the month fits together and where the gaps are.
+It writes captions and makes images and short videos, and it'll add the first comment for you, which is where a lot of people hide their hashtags.
 
-Look at the plans carefully if the appearance of your profile matters to you. The preview of your grid and Instagram collaboration posts both start on Advanced, at $69. That's $40 a month more than Standard. If you want the preview and don't need the rest of the plan, Planoly includes it at a lower price.
+The grid preview isn't on the $29 plan. If you want to see how your profile will look, that's $69 here, and Planoly does it for less.
 
 **Pros:**
-- Captions, images and video in the planner
-- Posting is unlimited on every plan
-- Repeats posts and suggests times
-- 7-day trial without a card
+- Captions, images and video inside the planner
+- Unlimited posting
+- Stores facts about your brand
 
 **Cons:**
-- Grid preview needs the $69 plan
-- No inbox or approvals on Standard
+- Grid preview starts at $69
+- No inbox or approvals on the first plan
 - One user on Standard
 
-**[Pricing](https://contentstudio.io/pricing) (regular price):**
-- Standard: $29, with 5 accounts
-- Advanced: $69, with 10 accounts
-- Agency Unlimited: $139, with 25 accounts
+**[Pricing](https://contentstudio.io/pricing):**
+- Standard: $29/month, 5 accounts
+- Advanced: $69/month, 10 accounts
+- Agency Unlimited: $139/month, 25 accounts
+
+**Per post for Rosa:** $2.42
 
 ### 5. Predis.ai
 
 [![Predis.ai's homepage](/assets/blog/tools/predis.webp)](https://predis.ai/)
 
-**Best for:** carousels, without design experience
+**Best for:** carousels, if you'd rather do anything else than make one
 
-[Predis.ai](https://predis.ai/) is an AI tool that turns a line of text into a designed post. You choose a single image, a carousel or a video, and it adds the caption and hashtags. It's most useful for content that has several steps, such as three ways to use a product. Making that as a carousel by hand means designing each slide and keeping them consistent, which takes time even for someone with experience.
+[Predis.ai](https://predis.ai/) takes a line of text and gives you a designed post: one image, a carousel or a video, with the caption and hashtags. "Three things to do with honey that isn't toast" is five slides, and making five slides match by hand can ruin a Sunday.
 
-Publishing costs more than the first price suggests. Core is $32 and doesn't post for you, while Rise includes posting and costs $79. If you don't mind an extra step, there's a less expensive way. You can create the post in Predis.ai, download it and schedule it with Buffer's free plan, which keeps the total at $32.
+The $32 plan makes them and doesn't post them. The one that posts is $79. There's a way round it, though. Make the carousel in Predis.ai, download it, and let Buffer's free plan put it up. It's one extra step and it saves you $47 a month.
 
-Consider the credits as well. Images, videos and edits all use them, so a post that you revise several times costs more than one that's right the first time.
-
-The pricing page doesn't name the networks that Predis.ai posts to. If you plan to pay for Rise, confirm during the trial that yours is supported. The trial lasts 3 days and requires a card.
+Images, videos and edits all use credits, so try to know what you want before you start asking for changes.
 
 **Pros:**
-- Makes images, carousels and videos
-- Caption and hashtags come with the design
-- 1,300 credits a month on Core
+- Does the design for you
+- Video as well as carousels
+- Plenty of credits on the first plan, 1,300 a month
 
 **Cons:**
-- Posting starts at $79
-- Each edit uses credits
-- Doesn't list its networks on the pricing page
+- Posting by itself starts at $79
+- The trial is three days and needs a card
+- The pricing page doesn't say which networks it posts to
 
-**[Pricing](https://predis.ai/pricing/) (normal price, billed monthly):**
-- Core: $32
-- Rise: $79
-- Enterprise+: $249
+**[Pricing](https://predis.ai/pricing/):**
+- Core: $32/month
+- Rise: $79/month
+- Enterprise+: $249/month
+
+**Per post for Rosa:** $6.58 on Rise, or $2.67 on Core if she posts them herself
 
 ### 6. Simplified
 
 [![Simplified's homepage](/assets/blog/tools/simplified.webp)](https://simplified.com/)
 
-**Best for:** people who want to edit the design themselves
+**Best for:** people who'd grab the mouse out of the AI's hand
 
-[Simplified](https://simplified.com/) is a design app that also covers video, writing and scheduling. The AI creates a draft, and you then move, resize or replace the elements yourself.
+With a lot of these tools you describe a change and wait. "Move the headline up a bit. No, less." [Simplified](https://simplified.com/) is a design app first, so the AI makes a draft and then you just drag the headline up.
 
-This is a different way of working from tools where you describe each change in a chat. If a headline is slightly too low, it's quicker to drag it up than to explain where it should go and wait for a new version. People who have some feeling for design usually prefer this, because they keep control of the details and only leave the first draft to the AI.
+It keeps your colors and fonts, does video with subtitles, writes captions and posts to seven accounts. Use the subtitles. A lot of people have the sound off.
 
-Simplified stores your colors and fonts, and it can add subtitles to a video. We recommend using the subtitles, because many people watch videos without sound, and a clip that depends on speech loses them.
-
-Read the price carefully. The $19 is for yearly billing, and we couldn't find a monthly price, so you'd commit for a year. You can try the tool first without a subscription. In that version, the standard features are free and you pay for the AI you use.
+The $19 is what you pay if you buy the whole year. We couldn't find a monthly price, so begin with pay-as-you-go, where the ordinary features are free and you pay for whatever AI you use.
 
 **Pros:**
-- Edit anything the AI makes
-- Design, video, captions and posting together
-- 7 social accounts on Pro
-- Can start without a subscription
+- You can change anything the AI makes
+- Design, video, captions and posting
+- Has a version without a subscription
 
 **Cons:**
-- $19 is for a yearly bill
+- You pay for a year to get $19
 - One user on Pro
-- Scheduling in bulk is $19 a month extra
+- Bulk scheduling is another $19 a month
 
 **[Pricing](https://simplified.com/pricing):**
-- Pay As You Go: no subscription
-- Pro: $19 a month, billed yearly
+- Pay As You Go: no monthly fee
+- Pro: $19/month, billed yearly
+
+**Per post for Rosa:** $1.58
 
 ### 7. Planoly
 
 [![Planoly's homepage](/assets/blog/tools/planoly.webp)](https://www.planoly.com/)
 
-**Best for:** florists, stylists and other visual businesses that win customers through their profile
+**Best for:** florists, tattooists, anyone who's judged on nine squares at once
 
-[Planoly](https://www.planoly.com/) is a visual planner that lets you arrange your photos and preview the grid before you post. AI has a smaller role here than in the other tools. It suggests ideas, keywords and captions, and you provide the images.
+[Planoly](https://www.planoly.com/) shows you what your profile will look like before you post. The AI is a small part of it. It'll suggest captions and ideas, and that's about it.
 
-We included it because of the way people discover some businesses. Someone who is looking for a florist or a stylist often opens the profile first and looks at all the photos together. They're judging the style of the work, and a single good caption won't change that impression. For a business like this, the order and the balance of the photos can matter as much as the text, and most AI tools don't help with it.
+It's on the list because of how people pick a florist. They tap your name, look at the grid for about four seconds, and decide. No caption is going to rescue a grid with three blurry vans in a row. If that's your business, moving the pictures around will do you more good than a better first line.
 
-Planoly's plans start at $24 a month with yearly billing. In some cases, it sends a reminder to your phone and you publish the post yourself, so ask about this during the trial if you need every post to go out automatically.
-
-If you mainly want AI to create the content for you, one of the other tools in this list will do more of the work.
+Now and then it can't post for you and sends your phone a reminder. Ask when that happens, if you'll be busy.
 
 **Pros:**
-- Preview and rearrange your grid
-- Caption ideas when you need them
+- See and rearrange your grid
 - Link-in-bio page included
 - 14-day trial
 
 **Cons:**
-- Doesn't make images
-- Sometimes you get a phone reminder and post it yourself
-- One user on Starter
+- No AI images
+- Some posts need your thumb
+- The prices below are for paying yearly
 
 **[Pricing](https://www.planoly.com/pricing) (billed yearly):**
-- Starter: $24 a month
-- Growth: $38 a month
-- Pro: $64 a month
+- Starter: $24/month
+- Growth: $38/month
+- Pro: $64/month
 
-## AI Instagram post generator comparison
+**Per post for Rosa:** $2.00
 
-Monthly prices are easier to judge when you divide them by the number of posts you publish. For this comparison, we used a sample business. Rosa makes hot sauce and sells it at two weekly markets. She wants 3 posts a week on one Instagram account, or 12 a month.
+## AI Instagram Post Generator Comparison
 
-The table shows the cheapest plan with a set price from each tool that helps with the caption and also publishes the post. That's why Predis.ai appears with its $79 plan, since the $32 one doesn't publish.
+Twelve posts a month, on the cheapest plan that helps with the caption and posts it for you.
 
-| Tool and plan | A month | Per post | Makes the picture? |
+| Tool | A month | Per post | Makes the picture? |
 |---|---|---|---|
-| Buffer Free | $0 | $0 | No, offers stock photos |
+| Buffer Free | $0 | $0 | No |
 | Simplified Pro, billed yearly | $19 | $1.58 | Yes |
 | Planoly Starter, billed yearly | $24 | $2.00 | No |
 | SocialBee Bootstrap | $29 | $2.42 | Yes |
 | ContentStudio Standard | $29 | $2.42 | Yes |
-| Claritia Growth | $49 | $4.08 | No |
-| Predis.ai Rise | $79 | $6.58 | Yes, and carousels and video |
+| [Claritia](/) Growth | $49 | $4.08 | No, but writes the email |
+| Predis.ai Rise | $79 | $6.58 | Yes, and video |
 
-Rosa takes good photos of her own bottles, so she doesn't need a tool that makes images. She needs help with the captions and wants the posts to go out while she's working. Buffer's free plan does both, and paying for more wouldn't solve a problem she has.
+Rosa should use Buffer and pay nobody. She has bees. She'll never run out of pictures. The day she starts collecting email addresses at the market, that changes, because then every bit of news has to be written twice, and that's when we'd like to hear from her.
 
-Her situation could change. If she starts an email list and wants to share the same news there, she'd have to write everything twice. At that point, Claritia becomes a better fit, because the $49 plan writes both versions and includes 10,000 emails.
+You can also do it all without a new tool. Write the caption in a free AI chat, then schedule it in [Meta Business Suite](https://www.facebook.com/business/tools/meta-business-suite), which is Meta's own and free. You'll be copying and pasting. Three times a week, that's fine.
 
-There's another free option for people who don't want a new tool at all. You can write the caption with a free chat assistant, then schedule it in [Meta Business Suite](https://www.facebook.com/business/tools/meta-business-suite), Meta's own tool for Instagram and Facebook. You have to copy the text over by hand, which is manageable at 3 posts a week.
+## How to Get a Caption That Sounds Like You
 
-## How to choose an AI Instagram post generator
+Ask any of these for "a post about local honey" and you'll get something along these lines:
 
-### 1. Find out what stops you from posting
+> Nothing beats the taste of pure, local honey! Straight from our hives to your table. Which one's your favorite? Tell us in the comments!
 
-Look at your last 10 posts, or at 10 that you planned and didn't publish. For each one, write down what delayed it. If the same reason comes up several times, it tells you which type of tool to look for:
+Every beekeeper in the country could post that, and by the look of it, most have. The AI isn't being lazy. You told it nothing, so it told you nothing back.
 
-| What held you up | Type of tool | Examples |
-|---|---|---|
-| Finding the words | Caption assistant | Buffer, Claritia |
-| Creating the image | Design tool | Predis.ai, Simplified |
-| Forgetting to post | Scheduler | Buffer, SocialBee |
-
-Take the third row seriously if it applies to you. When posts are ready and don't go out, better content won't help. A simple schedule will, with or without AI.
-
-### 2. Write one brief and test two tools
-
-Next, choose two tools of that type and give them the same brief. A good brief has 5 parts. This is the one Rosa would use:
+Give it five lines instead:
 
 :::copy A five-line brief for a caption
-**What happened:** We bottled the first batch with peaches from Dale's orchard. 140 bottles. Last year's sold out in nine days.
-
-**Who it's for:** People who want flavor more than heat.
-
-**One true detail:** We burned the first pan and started again.
-
-**What I want them to do:** Come to the Saturday market before 11.
-
-**How I talk:** Short sentences, plain words, never "artisanal."
+What happened: we collected a swarm from a letterbox on Mill Lane on Tuesday. The postman wasn't pleased. The bees live with us now.
+Who it's for: people nearby who like a story with their honey.
+One detail only we'd know: it took two hours and a cardboard box.
+What I'd like them to do: come to the market on Saturday. The spring jars are back, 90 of them.
+How I talk: short, dry, no exclamation marks.
 :::
 
-The third part takes the most thought, and it's also the most valuable. The other parts could describe several hot sauce brands. The burned pan only happened to Rosa. A tool could turn her brief into this post:
+And you're much closer to this:
 
 :::post instagram
-from: Rosa's hot sauce
+from: Rosa's bees
 when: Thursday at 6:00 pm
-We burned the first pan of peach hot sauce and started again.
-The second pan became 140 bottles, with fruit from Dale's orchard and enough heat to notice.
-Last year's batch sold out in nine days. We're at the Saturday market this week, so come before 11.
+A swarm moved into a letterbox on Mill Lane on Tuesday. It took two hours and a cardboard box to get them out again, and the postman wasn't pleased.
+They live with us now. The spring honey's back as well. There are 90 jars, and they're at the market on Saturday.
 :::
 
-To judge the drafts you receive, read the first line without the name of the business. If another brand could have posted it, either the tool ignored your brief or the brief didn't contain anything specific. Check the brief first, because that's the more common reason and the easier one to fix.
+The third line of the brief is the one that does it. Anyone can say "spring honey is back." Only one person had her arm in that letterbox.
 
-Save the last two parts when you're done. They rarely change, so next week you only have to write the first three.
+Here's a quick check before you post. Cover up the name and read the first line. If it could belong to a competitor, go back and add something that happened. Keep the last line of the brief somewhere, too, since how you talk doesn't change from week to week.
 
-### 3. Check the images against your product
+## Should You Use AI Pictures?
 
-If you test an image tool, ask it for a picture of your actual product and compare the result with the real one. AI images often look convincing at first. When you look closely, the bottle may have a different shape, or the label may show a product you don't sell. A customer who sees that post may come to the market and ask for it.
+For "back on Saturday," sure. For anything people can buy, use a photo.
 
-A simple rule avoids this. Use AI images for announcements, such as "Back on Saturday," where nobody expects to see a product. Use real photos for anything people can buy.
+AI images look right until you look properly. The jar's a slightly different shape. The label has a word on it that isn't a word. Someone sees it, comes to the stall and asks for the one with the gold lid, and you've never had a gold lid.
 
-When your posts are ready, see our guide to the [best times to post on Instagram](/blog/best-time-to-post-on-instagram).
+A slightly wonky phone picture of your real jar does better than you'd think. At least it's yours.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** with your own brief, and get a caption and a matching email to review.
+## Conclusion
 
-## FAQs about AI Instagram post generators
+If you've got photos and no words, use Buffer's free plan, tonight. If you've got nothing at all, SocialBee will get you going. If it's carousels, make them in Predis.ai on the $32 plan and post them through Buffer.
+
+If you send emails as well, or you mean to, try ours. And once you've a few posts lined up, have a look at the [best times to post on Instagram](/blog/best-time-to-post-on-instagram), so somebody's awake to see them.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** with your own five lines, and get a caption and an email back.
+
+## FAQ
 
 ### What's the best AI Instagram post generator?
 
-It depends on the part you need. Buffer is the best choice for captions, and Predis.ai is the best for carousels. SocialBee suits businesses that want captions, images and publishing in one place. Choose Claritia if the same news also goes to an email list.
+Buffer for captions, Predis.ai for carousels, and SocialBee if you want words, pictures and posting in one place. If the same news also goes out by email, we'd say Claritia, which we make.
 
 ### Is there a free AI Instagram post generator?
 
-Yes. Buffer's free plan includes its AI Assistant and publishes to 3 accounts. Simplified has a version without a subscription, where you only pay for the AI you use. A free chat assistant together with Meta Business Suite also works if you don't mind copying the text.
+Yes. Buffer's free plan includes its AI and posts to three accounts. Simplified has a version where you only pay for the AI you use.
 
 ### Can AI make Reels?
 
-Predis.ai, Simplified and ContentStudio can all make short videos. Compare the result with a short clip of your own work, filmed on a phone. It costs nothing, and it shows something that no other business can post.
+Predis.ai, Simplified and ContentStudio can all make short videos. Film ten seconds of your own work on your phone as well and compare. Yours might win.
 
-### Does Instagram punish posts made with AI?
+### Does Instagram punish AI posts?
 
-We haven't found a reliable source that says it does. Generic posts are easy to scroll past, whoever wrote them, so the quality of the content matters more than how it was made. If an image or video looks real and isn't, check Instagram's own rules on labels.
+We haven't found a reliable source that says so. People skip dull posts, whoever wrote them, so that's the thing to worry about. If a picture looks real and isn't, check Instagram's rules on labeling it.
 
-### How many posts should I make at once?
+### How many times a week should I post?
 
-Prepare one week at a time. The details are still recent, and you can respond to comments about them. Buffer suggests 3 to 5 posts a week for Instagram. If that's too many, 2 good posts are better than 5 rushed ones.
+Buffer suggests three to five for Instagram. Two good ones are better than five you're embarrassed by.
 
-### Can one tool plan the whole month and write it too?
+### Can one tool plan the whole month for me?
 
-SocialBee's Copilot comes closest in this list, since it drafts a plan with the posts already in it. Blaze is another tool people consider for this, and we compare [its alternatives](/blog/best-blaze-ai-alternatives) in a separate article.
+SocialBee gets closest here, because its plan comes with the posts written. Blaze does something similar, and we've compared it with a few others in [Blaze AI alternatives](/blog/best-blaze-ai-alternatives).

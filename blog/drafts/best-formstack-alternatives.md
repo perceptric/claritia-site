@@ -1,177 +1,268 @@
 ---
 title: 8 Best Formstack Alternatives for Small Teams (2027)
-description: Find the right Formstack alternative by the job you use it for: website forms, approvals, documents, health data or Salesforce, with yearly costs compared.
+description: Eight Formstack alternatives sorted by the job you use it for: website forms, approvals, signed documents, HIPAA or Salesforce, with a year's cost for each.
 category: Forms
 kind: logic
 date: 2027-03-26
 ---
 
-Formstack is a tool for online forms that also creates documents and collects signatures. It covers a lot, and its price reflects that. The smallest plan costs $83 a month and the full bundle $250, both billed yearly. For a small team, it's worth asking whether all of it is being used.
+Somewhere in most Formstack accounts there's a form called "Test 2 FINAL". Nobody remembers who made it. The person who bought the software has left, the project it was bought for is finished, and the invoice still arrives every year for $996. Or $3,000, if they went for the bundle.
 
-The answer decides which alternative fits, because no smaller tool on this list replaces every part of Formstack. If you use it for ordinary website forms, almost any tool here costs hundreds of dollars less a year. If requests have to be approved, look at Cognito Forms. If you create documents and have them signed, look at Paperform.
+That doesn't mean it's a bad tool. Formstack makes forms, turns the answers into documents and gets them signed, and there are offices where it does all three every single day. But a lot of small teams are using one third of it, and one third of it is quite easy to replace.
 
-There's one exception to deal with first. If you collect health information, your choice is much smaller. Claritia, which is our own product, doesn't support HIPAA, and several other tools here don't mention it. In that case, go directly to [the section on HIPAA forms](#the-best-formstack-alternative-for-hipaa-forms), where we name two tools that offer it.
+So this list is sorted by what you do with Formstack. Find your part, read that, skip the rest. Prices are from each company's own page on December 22, 2026, and one of the 8, Claritia, is ours. We're good for website forms that bring in customers. We don't support HIPAA, so if patients fill in your forms, [go straight to that section](#if-you-collect-health-information) and don't let us or anyone else talk you out of it.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** if your forms are mainly there to bring in leads, and see one answered by email the moment it arrives.
+## What Are You Using Formstack For?
 
-## Key takeaways
-
-- Formstack Forms starts at $83 a month and the Suite at $250, both billed yearly. That's $996 or $3,000 a year.
-- The Forms plan covers one person who builds forms, and 25 forms. Many small teams reach the limit of one builder first.
-- Cognito Forms has approvals from $49 a month, billed yearly, with five users included.
-- For HIPAA, Jotform lists it on Gold and Cognito Forms on Enterprise. Formstack sells it as an add-on.
-- If you rely on forms built inside Salesforce, it's probably best to stay with Formstack.
-
-We took these figures from each company's pricing page on December 22, 2026.
-
-## How to choose a Formstack alternative
-
-[Formstack](https://www.formstack.com/pricing) is really three products. Forms collects the information, Documents turns it into a finished file, and Sign collects the signature. The Suite plan includes all three. A team may have bought it for one large project and kept paying after the project ended, or it may use all three every day. From the outside, both teams have the same subscription, but they need very different replacements.
-
-So before you compare tools, open your account and look at the last 60 days. For each form, note what happened after someone sent it. Was it only read by a colleague? Did it wait for an approval? Did it become a document, and was that document signed? Then find those jobs in this table:
-
-| What you used | Where to look |
-|---|---|
-| Contact, quote and sign-up forms | Claritia, Fillout, Tally |
-| Sending requests to someone for approval | Cognito Forms |
-| Filling in documents and getting them signed | Paperform, or Claritia with DocuSign or PandaDoc |
-| Forms with patient or health details | Jotform, Cognito Forms, or stay |
-| Sending answers to Salesforce | Gravity Forms, Formspree, Claritia on Scale, or stay |
-
-If you've used one or two of these, a single smaller tool can usually replace Formstack, and you'll save most of the price. If you've used four, you'd need to combine several tools and keep them connected. That takes time as well as money, and Formstack may be the simpler choice at its full price.
-
-The rest of this guide follows the table. You can read the section for your own job and skip the others.
+[Formstack](https://www.formstack.com/pricing) is really three products. Forms collects the information. Documents puts it into a file. Sign gets a signature on it. The Forms plan is $83 a month for one person and 25 forms, and the Suite, with all three, is $250. Both are billed for the year.
 
 [![Formstack's homepage for forms, documents and signatures](/assets/blog/tools/formstack.webp)](https://www.formstack.com/)
 
-## The best Formstack alternatives for website forms
+Open your account and look at the last 60 days. For every form that got an answer, ask what happened next.
 
-Contact, quote and sign-up forms are the easiest to move. They have a few questions, they don't depend on other forms, and you can rebuild one and compare it with the original on the same day. They're also where Formstack's price is hardest to justify, because much cheaper tools do the same job.
+| What happened next | Look at |
+|---|---|
+| Somebody read it and wrote back | [Claritia](#1-claritia), [Fillout](#2-fillout), [Tally](#3-tally) |
+| It waited for a manager to say yes | [Cognito Forms](#4-cognito-forms) |
+| It became a document, and somebody signed it | [Paperform](#5-paperform) |
+| It had health details in it | [Jotform](#6-jotform), Cognito Forms, or stay |
+| It landed in Salesforce | [Gravity Forms](#7-gravity-forms), [Formspree](#8-formspree), or stay |
+| Nothing | Delete it |
+
+If you ticked one or two of those, you can almost certainly leave and save most of the money. If you ticked four, be careful. You'd be buying three small tools and then spending your Fridays keeping them friends with each other. At that point $250 starts to look all right.
+
+## If You Mostly Have Website Forms
+
+Contact us, get a quote, sign up. These are the easy ones. You can rebuild one before lunch, and they're also where Formstack is hardest to defend, because tools that cost a fraction of it do the same thing.
 
 ### 1. Claritia
 
-With most form tools, the work begins when the answer arrives. Someone has to read it, write a reply and copy the details into the place where the team keeps its leads. If that person is busy, the visitor waits, and may ask another company in the meantime.
-
-[Claritia](/platform/forms) is a marketing platform that does this part for you. When someone asks for a quote, they get a reply in your words, and the details are added to HubSpot, Pipedrive or another CRM, which is the software that keeps track of your customers. You can also set up a path that depends on the answer. In the example below, a larger team gets an email that promises a call and the salespeople get a message in Slack, while everyone else gets two emails:
-
 ![A path that starts with a form and checks the size of the team, then sends one email and a Slack message, or two emails two days apart](/assets/blog/ui/ui-forms-follow-up.webp)
 
-It can handle documents too. Each answer can fill in a [Google Docs](/integrations/google-docs), [DocuSign](/integrations/docusign) or [PandaDoc](/integrations/pandadoc) template that you've already made, and DocuSign or PandaDoc then sends it to be signed. You need your own account with either of those, so add its price when you compare.
+**Best for:** forms that are supposed to turn into customers
 
-- **Price:** Growth is $49 a month, or $39 billed yearly, which is $468 a year. It has unlimited forms and teammates, and 2,000 answers a month.
-- **Good to know:** you can try the connections to a CRM, Slack and documents during the free trial. Salesforce is the exception, because it's on the Scale plan.
-- **Where it falls short:** it has no HIPAA support, no approval step for requests that pass between coworkers, and no free plan after the trial.
+[Claritia](/platform/forms) is a marketing platform for small teams, with forms and the emails that follow them, and it's our own product. A form tool's job ends when the answer comes in. Yours starts there. Somebody has to read it, write back, and copy the details into wherever you keep your leads, and if that somebody is on a roof today, the customer calls the next company.
+
+So the reply goes out by itself, in your words, and the details go to HubSpot, Pipedrive or [another CRM](/integrations). You can have it do different things depending on the answer, like in the picture: a big team gets a promise of a call and your salespeople get a message in Slack, and everybody else gets two emails.
+
+It can also fill in a [Google Docs](/integrations/google-docs), [DocuSign](/integrations/docusign) or [PandaDoc](/integrations/pandadoc) template with the answers. You'd need your own account with those last two, so add that to the bill.
+
+What it won't do is pass a request from one coworker to another for a yes or no. That's Cognito Forms, below.
+
+**Pros:**
+- Replies by itself, in minutes
+- Unlimited forms and teammates
+- Sends leads to 11 CRMs from the first plan
+
+**Cons:**
+- No HIPAA, at all
+- No approval steps between coworkers
+- No free plan after the 30-day trial
+
+**Pricing:**
+- Growth: $49/month, or $39 billed yearly, 2,000 answers a month
+- Pro: $149/month, or $119 billed yearly, 10,000 answers a month
 
 ### 2. Fillout
 
-Formstack's smallest plan allows one person to build forms. If a second colleague needs to change a question, the next plan costs about three times as much. [Fillout](https://www.fillout.com/) doesn't limit the number of people on any plan, including the free one, so this problem disappears.
-
 [![Fillout's homepage](/assets/blog/tools/fillout.webp)](https://www.fillout.com/)
 
-It also covers a small part of what Formstack Documents does. It can turn an answer into a PDF, and that's included on the free plan. For a team that sends a confirmation or a summary, and doesn't need a signature on it, this may be enough.
+**Best for:** teams where more than one person needs to change a form
 
-- **Price:** free for 1,000 responses a month. [Pro](https://www.fillout.com/pricing) removes Fillout's name for $49 a month, or $40 billed yearly.
-- **Good to know:** HubSpot, Google Sheets and Airtable connect on every plan.
-- **Where it falls short:** Salesforce needs a larger bundle. Collecting signatures begins on Starter, at $19 a month or $15 billed yearly.
+[Fillout](https://www.fillout.com/) is an online form builder with unlimited people on every plan, the free one too. On Formstack Forms, one person can build. When a second one needs to fix a phone number, the next plan is three times the price. It's an expensive phone number.
+
+It'll also turn an answer into a PDF for free, which covers more of Formstack Documents than you might expect. If all you need is a tidy summary to email to someone, and nobody has to sign it, you could stop reading here.
+
+**Pros:**
+- Everybody can log in, for nothing
+- PDFs from answers on the free plan
+- HubSpot, Google Sheets and Airtable on the free plan
+
+**Cons:**
+- Salesforce needs a bigger bundle without a public price
+- Signatures start on Starter
+- Its badge stays until Pro
+
+**[Pricing](https://www.fillout.com/pricing) (billed yearly):**
+- Free: 1,000 responses a month
+- Starter: $15/month
+- Pro: $40/month
 
 ### 3. Tally
 
-[Tally](https://tally.so/) is the choice for simple forms and a very small budget. Its editor works like a text document: you type the questions one under the other, and it turns them into a form. Conditional questions, file uploads, signatures and Stripe payments are all on the free plan.
-
 [![Tally's homepage](/assets/blog/tools/tally.webp)](https://tally.so/)
 
-Since it costs nothing to try, you can rebuild one of your Formstack forms in it before you decide anything. If the free version is enough, you save the full $996 a year.
+**Best for:** paying nothing
 
-- **Price:** free with unlimited forms and answers, within fair use guidelines. [Pro](https://tally.so/pricing) is $29 a month, or $24 billed yearly.
-- **Good to know:** it's hosted in the EU, which can help if your customers are there.
-- **Where it falls short:** the pages we read don't mention approvals, HIPAA or a Salesforce connection. It can replace Formstack Forms, but very little of the Suite.
+[Tally](https://tally.so/) is a form builder that works like a text document. You type your questions and it turns them into a form. Conditional questions, file uploads, signatures and Stripe payments are all on the free plan, with no set limit on answers within fair use.
 
-## The best Formstack alternative for approvals
+Try this one first even if you don't think it's enough. It's free, and rebuilding a form in it takes about as long as reading about it. If it does the job, that's $996 back.
 
-An approval means that a form doesn't go straight to the person who acts on it. It waits until someone says yes. This is common with purchase requests, time off and repairs, where one person asks and another is responsible for the budget. If a form tool doesn't have it, the same thing happens by email, and it becomes hard to tell which requests are still waiting.
+It won't replace the Suite. We didn't see approvals, HIPAA or Salesforce anywhere on its pages.
+
+**Pros:**
+- Free, and generous about it
+- Hosted in the EU
+- Very quick to learn
+
+**Cons:**
+- Only covers the forms part
+- Teammates and emails to the customer need Pro
+- Tally's logo on free forms
+
+**[Pricing](https://tally.so/pricing):**
+- Free: $0
+- Pro: $29/month, or $24 billed yearly
+
+## If Somebody Has to Approve It
+
+Time off, purchase requests, discounts, repairs. One person asks, another one owns the budget. Without a tool this turns into a chain of emails, and three weeks later someone says "I thought you'd approved that."
 
 ### 4. Cognito Forms
 
-[Cognito Forms](https://www.cognitoforms.com/) includes workflow and approvals from its Team plan. A form for a school trip is a good example. The teacher fills it in, the office approves it, and then a parent gives permission. Each person works on the same entry, so nobody has to forward an attachment.
-
 [![Cognito Forms' homepage](/assets/blog/tools/cognito-forms.webp)](https://www.cognitoforms.com/)
 
-The same plan has a client portal, where people outside your organization can come back to their entries. That helps when a request takes several days and people want to know where it is.
+**Best for:** requests that go through two or three people
 
-- **Price:** [Team](https://www.cognitoforms.com/pricing) is $62 a month, or $49 billed yearly, which is $588 a year. It includes five users, five guests and 10,000 entries a month.
-- **Good to know:** forms are unlimited on every plan, so Formstack's limit of 25 no longer applies.
-- **Where it falls short:** custom document templates only come with Enterprise, at $199 a month or $149 billed yearly.
+[Cognito Forms](https://www.cognitoforms.com/) is an online form builder with approvals from its Team plan. Take a school trip. A teacher fills in the form, the office says yes, and then a parent gives permission. They're all looking at the same entry, so nobody has the wrong version, because there's only one.
 
-## The best Formstack alternative for documents and signatures
+The Team plan also has a portal, where people from outside can log in and see how their request is doing. That's a phone call you don't get.
 
-If your forms end as a contract or an agreement, you need three things from one tool. It has to collect the details, put them into the right places in a document, and have the document signed. Doing these in separate tools means that someone copies names and dates by hand, which is where mistakes get into contracts.
+**Pros:**
+- Approvals with five users included
+- Unlimited forms on every plan
+- A client portal
+
+**Cons:**
+- Your own document templates need Enterprise
+- One user on Free and Pro
+- We couldn't find Salesforce or HubSpot on its page
+
+**[Pricing](https://www.cognitoforms.com/pricing) (billed yearly):**
+- Individual: free, 100 entries a month
+- Pro: $19/month
+- Team: $49/month, 5 users, 10,000 entries a month
+- Enterprise: $149/month, 20 users, HIPAA
+
+## If It Ends With a Signature
 
 ### 5. Paperform
 
-[Paperform](https://paperform.com/) is the closest match to the full Suite at a small team's price. One subscription covers the forms, PDFs filled in from the answers, and signed agreements through its own tool, which is called Papersign.
-
 [![Paperform's homepage](/assets/blog/tools/paperform.webp)](https://paperform.com/)
 
-The number to check is how many documents you have signed each month. Formstack's Suite doesn't limit it, and Paperform does. Pro includes 25 a month and Business includes 100. If you need fewer than 100, Paperform costs about half as much as the Suite. If you need several hundred, it isn't a replacement.
+**Best for:** small teams using the whole Suite, lightly
 
-- **Price:** [Pro](https://paperform.com/pricing/) is $49 a month and Business is $124, both billed yearly. Users are unlimited on each.
-- **Good to know:** the free plan includes three signed documents a month, so you can go through the whole process before you pay.
-- **Where it falls short:** we didn't see an approval step on its pricing page, so a document that has to be checked internally first needs another way to do that.
+[Paperform](https://paperform.com/) is a form builder that also makes documents and gets them signed. It's the closest thing here to the full Formstack bundle. The answers go into a PDF, the PDF goes out for signing through its own tool, Papersign, and nobody retypes a customer's name into a contract at the end of a long day. That's usually how "Jhon" gets a lease.
 
-## The best Formstack alternative for HIPAA forms
+One number decides whether it works for you. Formstack's Suite has unlimited signatures. Paperform's Pro plan has 25 signed documents a month and Business has 100. Below a hundred, it costs about half as much. Above that, it isn't a replacement.
 
-HIPAA is the US law on protecting patient information. If your forms collect information that it covers, the tool that stores the answers has to be suitable for it. A form builder that doesn't support HIPAA isn't an option then, however good the price is. What the law asks of your own practice is a question for a compliance adviser, and it's best to involve them before you choose a tool.
+The free plan has three signed documents a month, so you can run a real one through before you pay for anything.
 
-From the company that makes the tool, try to get three answers in writing: which plan includes HIPAA, what the company will sign, and whether the other apps you connect are covered as well. The last one is easy to forget. A form may be covered, but the spreadsheet it sends its answers to may not be.
+**Pros:**
+- Forms, documents and signatures in one bill
+- Unlimited users on every plan
+- You can test the whole thing for free
+
+**Cons:**
+- 100 signed documents a month is the most you get before Enterprise
+- We didn't see approvals on its page
+- Prices shown are yearly only
+
+**[Pricing](https://paperform.com/pricing/) (billed yearly):**
+- Free: 30 answers and 3 signed documents a month
+- Pro: $49/month, 25 signed documents
+- Business: $124/month, 100 signed documents
+
+## If You Collect Health Information
+
+HIPAA is the American law on patient information. If it applies to you, it decides which tool you can use, and price comes second. Talk to whoever advises you on compliance before you pick anything, and get three answers from the vendor in writing: which plan includes HIPAA, what they'll sign, and whether it still holds when the answers go on to another app. A form can be covered while the spreadsheet it feeds isn't.
 
 ### 6. Jotform
 
-[Jotform](https://www.jotform.com/) lists HIPAA features on its Gold and Enterprise plans. Gold is the one with a published price, at $99 a month billed yearly, or $1,188 a year. It includes 100 forms and 10,000 submissions a month.
-
 [![Jotform's homepage](/assets/blog/tools/jotform.webp)](https://www.jotform.com/)
 
-The limit to watch is the number of users. Gold is for one person. That works for a practice where one member of staff manages the forms, but a front desk with three people would need to talk to Jotform about Enterprise.
+**Best for:** a small practice where one person looks after the forms
 
-- **Good to know:** schools and nonprofits get [50% off Gold](https://www.jotform.com/pricing/), which can matter to a community clinic.
-- **Where it falls short:** it's for a single user on every plan below Enterprise.
+[Jotform](https://www.jotform.com/) is a very large online form builder, and it lists HIPAA features on Gold and Enterprise. Gold is the one with a price on it. You get 100 forms and 10,000 submissions a month, which is a lot of patients.
 
-For a clinic with several staff, look at Cognito Forms again. It lists HIPAA on its Enterprise plan, which costs $149 a month billed yearly and covers 20 users. That's $50 a month more than Jotform Gold, but it has 19 more logins.
+It's for one user, though. If three people share the front desk, look at Cognito Forms Enterprise too. It costs $50 a month more and has room for twenty.
 
-Formstack itself sells HIPAA as an add-on to both Forms and the Suite. Its page doesn't give the price, so ask for it before you decide that moving is cheaper. If your current setup has already been checked and approved, repeating that work for a new tool has a cost too.
+**Pros:**
+- HIPAA with a public price
+- Templates for nearly everything
+- Half price for nonprofits and schools
 
-## The best Formstack alternatives for Salesforce
+**Cons:**
+- One user on every plan below Enterprise
+- Several limits to keep an eye on
+- HIPAA starts at $99
 
-There are two different needs here, and they lead to different answers. Formstack has a separate Salesforce plan, where the forms are built inside Salesforce and use its data. None of the smaller tools on this list claims to do that. If your team depends on it, stay.
+**[Pricing](https://www.jotform.com/pricing/) (billed yearly):**
+- Bronze: $34/month, 25 forms
+- Silver: $39/month, 50 forms
+- Gold: $99/month, 100 forms, HIPAA
 
-The other need is much simpler. The form is on your website, and you want each answer to arrive in Salesforce as a lead. For that, you have cheaper choices.
+Formstack sells HIPAA as an add-on and doesn't say what it costs. If yours is already set up and somebody has signed off on it, think hard before you move. Doing that work again isn't free either.
+
+## If It All Goes to Salesforce
+
+There are two kinds of people in this section. Some have forms built inside Salesforce, using its data. Formstack sells a separate plan for that, and nothing on this list claims to do it. If that's you, stay.
+
+Everybody else has a form on a website and wants the answer to show up in Salesforce as a lead. That's much cheaper.
 
 ### 7. Gravity Forms
 
-[Gravity Forms](https://www.gravityforms.com/) is a plugin for websites made with WordPress. It connects to Salesforce through an add-on that comes with its largest license.
-
 [![Gravity Forms' homepage](/assets/blog/tools/gravity-forms.webp)](https://www.gravityforms.com/)
 
-Because the license is paid once a year and covers any number of sites, it suits a company with several WordPress sites that all send leads to the same place. Our [WordPress form builder guide](/blog/best-wordpress-form-builder) compares it with other plugins.
+**Best for:** companies with several WordPress websites
 
-- **Price:** [Elite](https://www.gravityforms.com/pricing/) is $259 a year for unlimited sites. The two smaller licenses don't include Salesforce.
-- **Where it falls short:** it only works on WordPress, and you or the person who manages your site has to keep it up to date.
+[Gravity Forms](https://www.gravityforms.com/) is a form plugin for WordPress. You pay once a year, and the biggest license covers as many websites as you've got. That's also the one with the Salesforce add-on, so don't be tempted by the smaller two. We compared it with other plugins in our [WordPress form builder guide](/blog/best-wordpress-form-builder).
+
+**Pros:**
+- $259 a year for everything
+- No limit on websites
+- HubSpot even on the cheapest license
+
+**Cons:**
+- WordPress only
+- Somebody has to keep it updated
+- Salesforce needs the top license
+
+**[Pricing](https://www.gravityforms.com/pricing/) (per year):**
+- Basic: $59
+- Pro: $159
+- Elite: $259, with Salesforce
 
 ### 8. Formspree
 
-[Formspree](https://formspree.io/) works differently from the other tools here. You don't build the form in it. A developer codes the form on your own website, and Formspree receives the answers and passes them to Salesforce as leads.
-
 [![Formspree's homepage](/assets/blog/tools/formspree.webp)](https://formspree.io/)
 
-This suits a team that already has a form it likes, coded to match its website, and only needs the answers to go to the right place. Nothing about the form's design has to change.
+**Best for:** people who already have a form and like it
 
-- **Price:** [Professional](https://formspree.io/plans/) is $20 a month billed yearly, or $240 a year, for 2,000 submissions a month.
-- **Where it falls short:** we couldn't find a visual builder, so someone needs to be comfortable with a little code.
+[Formspree](https://formspree.io/) is a service that catches the answers from a form you've coded yourself. There's no builder that we could find. Your developer makes the form look exactly how you want it, and Formspree takes what people type and passes it on to Salesforce, HubSpot or your inbox.
 
-Claritia also connects to [Salesforce](/integrations/salesforce), in both directions, on its Scale plan at $399 a month. That's more than Formstack's Suite, so it only makes sense if you'd use the emails and campaigns as well.
+If the word "coded" made you tired, it's not for you. If it made you relieved, it's $20.
 
-## Cost of Formstack alternatives for a small team
+**Pros:**
+- Your form, your design
+- Salesforce and HubSpot on the $20 plan
+- As many forms as you want
 
-The prices above are easier to judge with a real workload. Here is an example with illustrative details. An office of three people manages rental homes. It has 40 forms, tenants' repair requests have to be approved by the owner of the building, and about 60 leases are signed each month. The office pays for Formstack's Suite.
+**Cons:**
+- You need to know some code
+- One extra team member on Professional
+- Its name stays in emails until the $60 plan
+
+**[Pricing](https://formspree.io/plans/) (billed yearly):**
+- Personal: $10/month, 200 submissions
+- Professional: $20/month, 2,000 submissions
+- Business: $60/month, 20,000 submissions
+
+We connect to [Salesforce](/integrations/salesforce) too, in both directions, but only on our $399 plan. That's more than the Suite, so please don't buy it for the forms.
+
+## What a Year Would Cost One Real Sort of Office
+
+Prices per month are hard to feel, so here's an example. A company rents out diggers and scaffolding. Three people run the office. There are 40 forms, about 60 rental agreements get signed every month, and any discount has to be approved by the owner, who's usually standing next to a digger. They pay for the Suite.
 
 :::chart
 title: One year for this office, billed yearly
@@ -182,61 +273,54 @@ Paperform Business: 1488
 Cognito Forms Team: 588
 :::
 
-These are the monthly prices times twelve, from each pricing page on December 22, 2026. The cheapest bar is $2,412 below the Suite, but the price alone doesn't settle it, because the office has two needs and the tools cover them differently:
+The cheapest one is $2,412 less, and it's tempting to stop there. But they need two things, and only one of the three does both.
 
-:::board
-title: What the rental office would get
-columns: Plan | Repair approvals | 60 leases a month
-Paperform Business | ~Not seen on its page | +Up to 100 signed
-Cognito Forms Team | +Included | -No custom document templates
-Cognito Forms Enterprise | +Included | +Custom document templates
-pop: search | The lease decides it | Approvals are cheaper to replace
-:::
+| | Discount approvals | 60 signed agreements a month |
+|---|---|---|
+| Paperform Business | Not on its page | Yes, up to 100 |
+| Cognito Forms Team | Yes | No document templates of your own |
+| Cognito Forms Enterprise | Yes | Yes, but ask how signing works with your template |
 
-With Paperform, the leases are covered with room to spare, and the repair requests need another way to be approved. With Cognito Forms Team, the approvals work but the leases don't. Enterprise covers both, for $1,788. The office should test the lease first in either tool, since it's the harder of the two to replace, and a lease that comes out wrong is a bigger problem than a repair request that waits a day.
+We'd tell them to try Paperform with one real agreement, because a rental contract that comes out wrong costs a lot more than a discount that waits until lunch. The owner can approve discounts by text message, like he does now.
 
-The office should also count the work of moving. If each form took an hour to rebuild and check, 40 forms would be a full working week. Moving to Paperform would save $1,512 a year, so that week would still be worth it. An office with 25 forms on the $996 plan would have less to gain, and the decision would be closer.
+They'd save $1,512 a year. Rebuilding 40 forms at an hour each is a whole working week, so it's still worth it, though not by as much as the chart makes it look.
 
-## How to switch from Formstack to another form builder
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** if yours are mostly website forms. Rebuild one, fill it in yourself, and see what lands in your inbox.
 
-The risk in moving isn't the new tool. It's the period in between, when some forms are in one place and some are in the other, and an important one could stop working without anyone noticing. Choose a quiet month, and follow this order so that there's always a working form online:
+## How to Leave Formstack Without Breaking Anything
 
-1. **List every form with its owner and the date of its last answer.** A form with no answers in a year can probably be retired. The rental office might find that only 25 of its 40 forms are still used, which shortens the rest of the work.
-2. **Rebuild the simplest form first.** You'll make your beginner's mistakes in the new tool on a form where they don't matter much.
-3. **Download past submissions and finished documents.** Do this while your account is open. Contracts and consent forms may have to be kept for years, long after you've stopped paying for the tool that created them.
-4. **Test the approval or signature form twice with a colleague.** One of you fills it in, and the other approves or signs. Then change places. Only after that should a customer see it.
-5. **Cancel last.** Check your renewal date before you begin. Yearly billing means that you've paid ahead, so there's no benefit in closing the account early, and you can use the remaining months to check that nothing was left behind.
+The new tool is rarely what goes wrong. It's the three weeks when half your forms are in one place and half in the other.
 
-## FAQs about Formstack alternatives
+1. **List every form,** who owns it, and when it last got an answer. You'll find that 40 forms are really 25.
+2. **Move the most boring one first.** You're going to make beginner's mistakes, so make them on the parking permit.
+3. **Download everything.** Old answers, finished documents, signed contracts. You may have to keep some of them for years after you stop paying for the tool that made them.
+4. **Test the signing one twice,** with a colleague playing the customer. Then swap.
+5. **Cancel last.** You've paid for the year anyway. Let it run and watch for forms you forgot.
+
+## Conclusion
+
+If your forms are on your website and bring in customers, try Claritia, or Tally if you want to spend nothing. For approvals, Cognito Forms. For contracts, Paperform. If you're in a clinic, or your forms live inside Salesforce, staying is a perfectly good answer.
+
+Either way, go and look at those 60 days. Even if you change nothing, you'll finally find out what "Test 2 FINAL" was.
+
+## FAQ
 
 ### How much does Formstack cost?
 
-Forms starts at $83 a month and the Suite at $250 a month, both billed yearly. The Salesforce and Enterprise plans have custom prices. There's a free trial that needs no card, although the page doesn't say how long it lasts.
+Forms starts at $83 a month and the Suite at $250, both billed yearly. That's $996 and $3,000 a year. Salesforce and Enterprise have custom prices.
 
 ### What can replace Formstack Documents?
 
-Paperform creates PDFs from answers on Pro, and Fillout does it on its free plan. In Claritia, each answer can fill in a Google Docs, DocuSign or PandaDoc template from the Growth plan.
+Paperform makes PDFs from the answers on Pro, and Fillout does it for free. In Claritia, an answer can fill in a Google Docs, DocuSign or PandaDoc template.
 
 ### Is there a free version of Formstack?
 
-We only found a free trial on its pricing page. If you need a free plan that lasts, Tally, Fillout, Jotform and Cognito Forms all have one.
+We only found a free trial. Tally, Fillout, Jotform and Cognito Forms all have free plans that last.
 
-### Which Formstack alternative is best for a small clinic?
+### Which one is best for a small clinic?
 
-It depends on how many people need a login. Start with Cognito Forms Enterprise for several people, or Jotform Gold for one. Confirm the HIPAA terms with the company itself. Don't use Claritia for any form that includes patient details.
+Jotform Gold if one person needs a login, Cognito Forms Enterprise if several do. Check the HIPAA terms with the company itself. And don't use Claritia for anything a patient fills in.
 
 ### Is Jotform cheaper than Formstack?
 
-For forms alone, yes. Jotform's Bronze plan costs $34 a month billed yearly and includes 25 forms, the same number as Formstack's $83 plan. The two count submissions differently, however, and our [Jotform pricing guide](/blog/jotform-pricing) explains those limits.
-
-### When should I stay with Formstack?
-
-Stay if your forms are built inside Salesforce, if you send large numbers of documents to be signed, or if your HIPAA setup has already been approved. These take the most effort to rebuild, and a lower price may not make up for it.
-
-## Get started with Claritia
-
-The way to choose is to look at what your forms did in the last 60 days. Write each one down with the job it does: a website form, an approval, a document, health information or Salesforce. The job with the most forms next to it tells you which section of this guide to read again, and the jobs with none tell you what you've been paying for without using.
-
-If most of your list is website forms, you can move them one at a time and keep Formstack until the last one is done.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and rebuild one website form. Send yourself a test, and see the reply that your visitors would get. The trial lasts 30 days and needs no card.
+For forms, yes. Bronze is $34 a month with 25 forms, the same number you get for $83 at Formstack. They count submissions differently, and our [Jotform pricing guide](/blog/jotform-pricing) goes through that.

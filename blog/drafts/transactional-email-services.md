@@ -1,345 +1,311 @@
 ---
 title: 8 Best Transactional Email Services (2027)
-description: Compare the 8 best transactional email services by price, message history and what happens at your limit. Includes receipt and sign-in email templates.
+description: Compare 8 transactional email services for 2027 by price, how long they remember an email, and what happens at your limit. With two templates to copy.
 category: Email API
 kind: workflow
 date: 2027-06-25
 ---
 
-A transactional email service sends the automatic messages your app owes to one person, such as a receipt, a sign-in code or a password reset. It delivers each email and keeps a record of what happened to it.
+Somebody is standing in their kitchen with your app open, waiting for a six-digit code. They've checked their email twice. They'll check once more, and then they'll go and do something else, and they may not come back.
 
-These emails cause two kinds of problems when they fail. The first is immediate. A customer who is waiting for a sign-in code has your product open in another tab and can't continue until it arrives. The second appears later, when someone writes to say that a receipt never came. Your support team needs to find out whether that's true, and it can only do so if the service still has the record. On some plans, it's gone after a single day.
+That's one way a transactional email can let you down. The other is slower. Two weeks after an order, a customer writes to say the receipt never came, and your support person has to find out if that's true. Whether they can depends on a line in the pricing table that nobody reads when they sign up.
 
-This guide compares 8 transactional email services on the points that affect both situations: price, how long the message history lasts and what happens when you reach your monthly limit. It also includes two email templates and a checklist to use before you launch.
+We compared eight services with those two people in mind, the one waiting now and the one who asks later. We looked at price, how long each service remembers an email, and what it does when you reach your limit. We haven't ranked them by delivery speed, because we don't have numbers we'd trust. Everything was read on the companies' own pages on December 22, 2026. Claritia is ours, and it's first for small companies where the same person looks after the newsletter and the receipts. No newsletter? Go straight to Postmark or Resend.
 
-Prices and limits come from the companies' own pages, as of December 22, 2026. We didn't rank the services by delivery speed because we don't have reliable data for it. Claritia is our product, and it's listed first for small companies that manage their newsletter and app emails together. If you don't send a newsletter, start with Postmark or Resend.
+## What Is a Transactional Email Service?
 
-## Key takeaways
+A transactional email service sends the emails your app owes to one person: a receipt, a sign-in code, a password reset, a "your order is on its way". The customer does something, your app makes a call, and the service sends the email and writes down what happened.
 
-- Message history is one of the biggest differences between these services. On the plans we compared, it runs from 1 day to 45 days.
-- Postmark is the best choice if your support team often looks up old emails. Every plan includes 45 days of history.
-- Resend offers good value for new products, with 30 days of history and a free plan for 3,000 emails a month.
-- Amazon SES has the lowest price, at $0.16 per 1,000 emails, but it needs technical knowledge of AWS.
-- Check what happens at your monthly limit. Some services stop sending, which can prevent customers from signing in.
+It's different from a newsletter in one important way. You decide when a newsletter goes out. The customer decides when a receipt does, because they've just paid you and they're looking at their phone.
 
-## What is a transactional email service?
+Most services give you:
 
-A transactional email service connects to your app and sends an email after someone takes an action. A payment triggers a receipt, and a forgotten password triggers a reset link. Your app makes one call with the details, and the service creates the email, delivers it and records the result.
+- An API and SMTP, two ways for your app to hand over an email
+- Templates with gaps for the name, the amount and the order number
+- Help with the domain records that prove the email is from you
+- A history of what was sent, delivered, opened or bounced
 
-This makes transactional emails different from marketing emails. A newsletter goes to many people at a time you choose. A transactional email goes to one person at a time they choose, because they've just done something and expect an answer.
+The first three are much the same everywhere. The last one runs from 1 day to 45, and that's where this list gets interesting.
 
-Most services include:
+## Do You Really Need One?
 
-- An API and SMTP, the two common ways for an app to send an email
-- Templates with placeholders for the name, the amount and the order number
-- Help with the domain records that prove an email came from you
-- A history of the emails that were sent, delivered, opened or bounced
+If you have thirty customers, Gmail will do. You can check your sent folder like everybody else.
 
-The first three help you send the email. The last one is easy to overlook when you compare services, because you don't need it until something goes wrong. As the comparison below shows, it's also where the services differ the most.
+After that it gets shaky. A sign-in code that's an hour late is useless. A server that somebody set up in a hurry can end up in spam without anyone noticing. And "did it arrive?" becomes a question nobody in the company can answer. A service like the ones below takes care of all three, and at a small volume most of them are free or close to it.
 
-## Why use a transactional email service?
+What it won't do is write the email. A confusing receipt gets delivered just as fast as a clear one, which is why there are [two templates](#two-emails-worth-getting-right) further down.
 
-You can send these emails from your own server, or from Gmail while you only have a few customers. That works for as long as you can check each one yourself. As the number of customers grows, three things become difficult.
-
-The first is timing. A newsletter that arrives an hour late is still worth reading, but a sign-in code that arrives an hour late is useless, and the customer has probably left. You need a system that sends each message as soon as it's requested, including on your busiest day.
-
-The second is proof. When a customer says an email never arrived, your support team needs to see what happened to it. With a delivery record, they can reply that it was delivered on Tuesday at 2:14 pm and suggest checking another folder. Without one, they can only apologize and send it again.
-
-The third is your reputation as a sender. Mailbox providers such as Gmail decide whether to accept your emails partly on how your earlier ones performed. Someone has to watch for bounces and keep your sending address in good standing, and a dedicated service does this as part of its job.
-
-The service only handles delivery, so the content is still your responsibility. A confusing receipt will be delivered, but it will still lead to questions. You can start with the [two templates](#transactional-email-templates) below.
-
-## The 8 best transactional email services in 2027
+## The 8 Best Transactional Email Services in 2027
 
 ### Quick match
 
-Use this table to find the services that fit your situation, then read their sections for the limits and prices.
-
 | Your situation | Start with |
 |---|---|
-| One or two people run the app and the marketing | Claritia |
-| Support looks up old emails every week | Postmark |
-| You're launching a new product on a small budget | Resend |
-| You send millions of emails and know AWS | Amazon SES |
-| Customers reply, and your app needs to read the replies | Mailgun |
-| You test every release before it goes out | Mailtrap |
-| A designer creates the emails | MailerSend |
-| You already use Twilio for texts | SendGrid |
+| The same person does the receipts and the newsletter | [Claritia](#1-claritia) |
+| Support looks up old emails every week | [Postmark](#2-postmark) |
+| You're launching something and money is tight | [Resend](#3-resend) |
+| Millions of emails, and you know AWS | [Amazon SES](#4-amazon-ses) |
+| Customers answer your automatic emails | [Mailgun](#5-mailgun) |
+| You once sent a test to real people | [Mailtrap](#6-mailtrap) |
+| A designer makes the emails | [MailerSend](#7-mailersend) |
+| Your texts already go through Twilio | [SendGrid](#8-sendgrid) |
 
 ### 1. Claritia
 
 ![A coffee shop's order receipt in Claritia, with the API call above a live log](/assets/blog/ui/ui-email-transactional.webp)
 
-**Best for:** small companies that want receipts and newsletters to share one design
+**Best for:** small companies that want the receipt to look like it's from them
 
-[Claritia](/platform/email) is an agentic marketing platform for email, social posts, forms and campaigns, and your app can send its emails through it too. It's designed for companies where the same one or two people look after the newsletter and the receipts.
+[Claritia](/platform/email) is an AI marketing platform that sends your app's emails as well, and it's our own product. In most small companies the newsletter gets attention every month and the receipt got attention once. You change your logo, and for the next two years every paying customer sees the old one.
 
-In many small companies, those two are kept in separate tools. The newsletter is updated every month, while the receipt was set up once by a developer and hasn't changed since. When the company gets a new logo, the newsletter shows it right away and the receipt still has the old one. In Claritia, both are stored in the same library and use the same colors, so you can update them together.
+In Claritia both live in the same library with the same colors. A developer adds one call at the start, and after that whoever writes for the company can change the words. The newsletter, the social posts and the sign-up form come out of the same account.
 
-A developer is only needed at the start. They add one call with the name of the email, the recipient's address and the details to fill in. After that, anyone who writes for the company can change the wording.
+Most of the price is for that second half, so if you won't use it, don't buy it. The seven services below cost less for sending alone. We don't list dedicated IP addresses or incoming mail on our plans, either.
 
-You should still judge Claritia as a marketing platform, because that's what most of the price pays for. If you don't plan to use the campaigns, posts or forms, the other seven services are better value. Our plan list doesn't include dedicated IP addresses or incoming mail. The pricing page also doesn't say how long sent emails stay searchable, so ask us if your support team depends on that.
+**When a customer says it never came:** there's a log of who got each email and who opened it. Our pricing page doesn't say how far back it goes, so ask us if your support team depends on it.
 
 **Pros:**
-- Receipts, campaigns and posts share one design
-- Anyone on the team can edit an email
+- One look for receipts and campaigns
+- Anyone on the team can fix a typo
 - Unlimited teammates and contacts
-- API and webhooks on every plan
 
 **Cons:**
-- The highest price in our 50,000-email example
-- No dedicated IP or incoming mail on the plan list
-- No free plan after the 30-day trial
+- The highest price here for 50,000 emails
+- No dedicated IP or incoming mail listed
+- 30-day trial, then no free plan
 
-**Pricing (billed monthly):**
-- Growth: $49, with 10,000 emails
-- Extra emails: 10,000 for $10, or 50,000 for $40
+**[Pricing](/pricing):**
+- Growth: $49/month, 10,000 emails
+- Extra emails: $10 for 10,000, or $40 for 50,000
 
 ### 2. Postmark
 
 [![Postmark's homepage, an email delivery service](/assets/blog/tools/postmark.webp)](https://postmarkapp.com/)
 
-**Best for:** products whose support team often has to check whether an email was sent
+**Best for:** any product where people write in about their emails
 
-[Postmark](https://postmarkapp.com/) is an email delivery service for developers that focuses on app email. We'd recommend it for most products, mainly because of its history. Every plan includes [45 days](https://postmarkapp.com/pricing) of it, with the full message.
+[Postmark](https://postmarkapp.com/) is an email delivery service that cares about this kind of email more than any other. If you asked us for one name and didn't tell us anything else, we'd say this one.
 
-The full message makes a difference to your support team. A log entry can confirm that an email was delivered, but it doesn't show what it said. In Postmark, the person answering a question about an order can open the same receipt the customer received and see whether the details were right.
+It keeps your app's emails and your bulk emails in separate streams. That matters on the day you announce something to 9,000 people and one of them forgets her password at that very moment. Her reset doesn't stand in line behind the announcement.
 
-Postmark also sends app email and bulk email through separate streams. Suppose you announce a sale to 9,000 people, and a customer asks for a password reset at the same moment. If both used the same queue, the reset could wait behind the announcement. With separate streams, it doesn't.
+Look at all three plans before you pick the cheapest. Basic starts at $15 and Platform at $18, but Platform's extra emails cost less. At 50,000 a month, Basic comes to $87 and Platform to $66.
 
-Compare the three plans at the volume you expect, because the starting prices are misleading. Platform looks like the most expensive, at $18 compared with $15 for Basic. Its extra emails cost less, though. At 50,000 emails a month, Platform comes to about $66, while Basic comes to $87. If you expect to grow, check Platform first.
+**When a customer says it never came:** you can open the email itself, as they got it, for 45 days. On every plan.
 
 **Pros:**
-- The longest history on this list, on every plan
-- Separate streams for app email and bulk email
-- Ready-made templates for welcome emails and password resets
-- A sandbox for testing
+- The longest history on this list
+- Separate streams for app and bulk email
+- Ready-made welcome and password templates
 
 **Cons:**
-- 50,000 emails cost about $46 a month more than on Resend
-- The free plan only includes 100 emails a month
+- About $46 a month more than Resend at 50,000 emails
+- Only 100 free emails a month
 - A dedicated IP needs 300,000 emails a month
 
-**Pricing (10,000 emails, billed monthly):**
-- Basic: $15, extra emails $1.80 per 1,000
-- Pro: $16.50, extras $1.30
-- Platform: $18, extras $1.20
+**[Pricing](https://postmarkapp.com/pricing) (10,000 emails a month):**
+- Basic: $15/month, then $1.80 per 1,000
+- Pro: $16.50/month, then $1.30 per 1,000
+- Platform: $18/month, then $1.20 per 1,000
 
 ### 3. Resend
 
 [![Resend's homepage](/assets/blog/tools/resend.webp)](https://resend.com/)
 
-**Best for:** new products that need to start sending quickly
+**Best for:** new products that want to send their first email today
 
-[Resend](https://resend.com/) is an email service for developers with official code libraries and a test mode that never emails real people. You can write emails as React components and keep them with the rest of your code, so a developer can add the first email to a new product quickly.
+[Resend](https://resend.com/) is an email service for developers, and it's quick to get going. There are official libraries, a test mode that doesn't email real people, and you can write emails as React components next to the rest of your code.
 
-It's also good value at a small volume. The free plan covers 3,000 emails a month, and $20 covers 50,000. Both keep 30 days of history, which is more than Mailgun or MailerSend include at $35. For a new company, that means the support team can still check most complaints without paying for a larger plan.
+It's good value while you're small. 3,000 emails a month cost nothing, and 50,000 cost $20. Mind the daily limit, though, which is 100 emails on the free plan. That's plenty until the launch goes well, and then sign-up number 101 waits for a confirmation that isn't coming.
 
-The limits need more attention than the price. The free plan has a daily limit of 100 emails. That's enough for testing, but a product launch can bring in more than 100 sign-ups in a morning, and the people after that won't get their confirmation email.
+The paid plan has no daily limit but it does have a monthly one, and sending [stops there](https://resend.com/docs/knowledge-base/account-quotas-and-limits) unless an admin has turned on extra emails. Turn that on the day you upgrade. You won't remember it later.
 
-The paid plans have no daily limit, but they do have a monthly one. When you reach it, [sending stops](https://resend.com/docs/knowledge-base/account-quotas-and-limits) unless an admin has turned on pay-as-you-go. Turn it on when you upgrade, so a busy month doesn't end with customers who can't sign in.
+**When a customer says it never came:** you can look back 30 days, even on the free plan.
 
 **Pros:**
-- Free for 3,000 emails a month
 - 30 days of history on every plan
-- Quick to set up, with good code libraries
+- Free up to 3,000 emails a month
+- Fast to set up
 
 **Cons:**
-- Sending stops at the limit unless you change a setting
+- Stops at the limit unless you change a setting
 - 100 emails a day on the free plan
-- Less convenient for people who don't write code
+- Less friendly if you don't write code
 
-**Pricing (billed monthly):**
-- Free: 3,000 emails
-- Pro: $20 for 50,000, $35 for 100,000
+**[Pricing](https://resend.com/pricing):**
+- Free: 3,000 emails/month
+- Pro: $20/month for 50,000, $35 for 100,000
 
 ### 4. Amazon SES
 
 [![The Amazon SES page on the AWS site](/assets/blog/tools/amazon-ses.webp)](https://aws.amazon.com/ses/)
 
-**Best for:** high-volume senders with AWS experience on the team
+**Best for:** companies that send enormous amounts and have someone who speaks AWS
 
-[Amazon SES](https://aws.amazon.com/ses/) is Amazon's pay-as-you-go email service and the cheapest option on this list. The Essentials plan costs [16 cents per 1,000 emails](https://aws.amazon.com/ses/pricing/). There's no monthly plan, so there's no monthly limit to reach.
+[Amazon SES](https://aws.amazon.com/ses/) is Amazon's pay-as-you-go email service. It costs 16 cents per 1,000 emails. There's no plan, so there's no limit to hit, and nobody on this list comes close.
 
-The low price reflects what's included. SES sends the email and reports the result to your systems. With its deliverability dashboard turned on, someone with an AWS login can [search sent messages by recipient](https://repost.aws/knowledge-center/ses-track-email-vdm). Most companies don't want to give every support agent access to AWS, so an engineer usually has to build a separate screen for them.
+Whether it's worth it is a question of size. At 100,000 emails a month you'd pay $16 where Resend charges $35, and $19 won't buy much of an engineer's time. At 2.5 million it's $400 against $1,150. Now you're saving $750 every month, and the engineer looks cheap.
 
-Whether that work pays off depends on your volume. The table compares SES with Resend at two sizes:
-
-| Emails a month | Amazon SES Essentials | Resend | Difference |
-|---|---|---|---|
-| 100,000 | $16 | $35 | $19 |
-| 2,500,000 | $400 | $1,150 | $750 |
-
-At 100,000 emails, you save $19 a month, which won't cover the time an engineer spends on the setup. At 2.5 million, you save $750 every month, and the same work pays for itself much sooner. SES therefore makes the most sense for high-volume senders who already use AWS.
+**When a customer says it never came:** somebody with an AWS login can [search by recipient](https://repost.aws/knowledge-center/ses-track-email-vdm), once the right dashboard is turned on. You probably don't want to give everyone in support that login, so an engineer builds them a screen.
 
 **Pros:**
-- Costs far less than everything else on this list
-- No plan to outgrow
+- Cheapest by a mile
+- Nothing to outgrow
 - Up to $200 in credits for new AWS customers
 
 **Cons:**
-- AWS takes time to learn
-- No history length on its pricing page
-- You build the parts your support team would use
+- AWS takes some learning
+- The pricing page doesn't say how long records are kept
+- The friendly parts are yours to build
 
-**Pricing:**
-- Essentials: $0.16 per 1,000 emails, plus $0.12 per GB of data
-- À la carte: $0.10 per 1,000, and you pay for each feature you turn on
+**[Pricing](https://aws.amazon.com/ses/pricing/):**
+- Essentials: $0.16 per 1,000 emails
+- Data: $0.12 per GB
+- À la carte: $0.10 per 1,000, if you'd like to pay for each feature by itself
 
 ### 5. Mailgun
 
 [![Mailgun's homepage](/assets/blog/tools/mailgun.webp)](https://www.mailgun.com/)
 
-**Best for:** apps that need to process replies
+**Best for:** apps whose customers write back
 
-[Mailgun](https://www.mailgun.com/) is an email service for developers that handles incoming email as well as sending. This is useful when customers are likely to answer your automatic messages.
+[Mailgun](https://www.mailgun.com/) is an email service for developers that's as good at receiving as it is at sending. You tell a customer the van comes at three. She answers, "Could you make it after five?" If that notice came from a no-reply address, her question goes nowhere and your driver rings a doorbell for nothing. Mailgun takes the reply and hands it to your app.
 
-A delivery notice is a good example. You tell a customer that the van will arrive at three, and they reply, "Can you make it after five?" If the notice came from a no-reply address, nobody would see that message. Mailgun receives it and passes the text to your app, which can add it to the order before the driver leaves.
+It can also check that an address is real before you send to it, and one account can send from the US or the EU.
 
-Mailgun can also check whether an address is real before you send to it, which helps you avoid bounces. If your customers are in different regions, one account can send from the US or the EU.
-
-Its main weakness is the short history. [Below the $90 plan](https://www.mailgun.com/pricing/), logs are kept for five days on Foundation and one day on Free and Basic. Customers don't always report a missing email that quickly, so save your own copy of important messages if you choose one of these plans.
+**When a customer says it never came:** she'd better be quick. Free and Basic remember one day, and the $35 plan remembers five. You get 30 days at $90. On the smaller plans, keep your own copy of anything important.
 
 **Pros:**
-- Turns replies into data your app can use
-- Up to 1,000 sending domains from Foundation
-- US and EU sending in one account
+- Turns replies into something your app can use
+- 1,000 sending domains from the $35 plan
+- US and EU sending
 
 **Cons:**
 - One day of logs on Free and Basic
-- Phone and chat support only on Scale
-- One sending domain below the $35 plan
+- One sending domain below $35
+- Phone and chat support only at $90
 
-**Pricing (billed monthly):**
-- Free: 3,000 emails, 100 a day
-- Basic: from $15 for 10,000
-- Foundation: $35 for 50,000
-- Scale: $90 for 100,000, with 30 days of logs
+**[Pricing](https://www.mailgun.com/pricing/):**
+- Free: 3,000 emails/month, 100 a day
+- Basic: from $15/month, 10,000 emails
+- Foundation: $35/month, 50,000 emails
+- Scale: $90/month, 100,000 emails
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and make a receipt you'd be happy to get yourself.
 
 ### 6. Mailtrap
 
 [![Mailtrap's homepage](/assets/blog/tools/mailtrap.webp)](https://mailtrap.io/)
 
-**Best for:** teams that need a safe place to test emails
+**Best for:** teams who've sent "test test please ignore" to 4,000 customers, or fear they will
 
-[Mailtrap](https://mailtrap.io/) is an email service for product teams that combines live sending with a testing sandbox. The sandbox prevents a mistake that many teams make at least once: sending a test message to real customers. Any email your app sends to the sandbox is caught there, so developers can work with realistic data without the risk.
+[Mailtrap](https://mailtrap.io/) is an email service with a sandbox. Your app sends its test emails there and that's as far as they get. You can use realistic orders, real-looking names and every strange combination you can think of, and nobody outside the team sees any of it.
 
-Once your emails are live, its reports help you find problems. They show the results for each mailbox provider separately. A single delivery rate can tell you that something is wrong, but not where. If you can see that Gmail is accepting your emails and Outlook isn't, you know which provider to investigate.
+For live email, it shows your results for each mailbox provider separately. If Gmail is accepting everything and Outlook isn't, one average number hides that. Two numbers don't.
 
-Check what you're buying before you compare its price with the others. The sandbox and the live sending are [sold separately](https://mailtrap.io/pricing/), each with its own free plan. The prices below are for live sending. The page we read didn't show the sandbox prices, so ask for them if testing is your main reason to choose Mailtrap.
+The sandbox and the live sending are separate products with separate prices. The page we read only listed prices for sending.
+
+**When a customer says it never came:** five days of logs on the $15 plan, and fifteen on the $85 one.
 
 **Pros:**
-- Test emails don't reach real customers
+- A safe place to test
 - Results for each mailbox provider
-- Incoming email on every plan
-- A free plan with 4,000 emails a month
+- 4,000 free emails a month
 
 **Cons:**
 - Testing and sending are two purchases
-- The free plan stops at 150 emails a day
-- Five days of logs on the $15 plan
+- 150 emails a day on the free plan, and then it stops
+- Short logs on the cheaper plan
 
-**Pricing (live sending, billed monthly):**
-- Free: 4,000 emails
-- Basic: $15 for 10,000, extras $1 per 1,000
-- Business: $85 for 100,000
+**[Pricing](https://mailtrap.io/pricing/) (live sending):**
+- Free: 4,000 emails/month
+- Basic: $15/month, 10,000 emails
+- Business: $85/month, 100,000 emails
+- Extra emails: $1 per 1,000 on Basic, $0.88 on Business
 
 ### 7. MailerSend
 
 [![MailerSend's homepage, with its email builder](/assets/blog/tools/mailersend.webp)](https://www.mailersend.com/)
 
-**Best for:** companies where a designer creates the emails
+**Best for:** teams where the person with taste doesn't code
 
-[MailerSend](https://www.mailersend.com/) is a transactional email and text service with a drag-and-drop builder on every plan. It suits companies where the person who designs the emails doesn't write code.
+[MailerSend](https://www.mailersend.com/) is an app email and text service with a drag-and-drop builder on every plan. Usually a designer draws the receipt, a developer rebuilds it, and the designer points out that the spacing is wrong. Here the designer makes the actual email, and the developer connects it once.
 
-With many developer services, a designer creates a picture of the receipt and a developer rebuilds it as an email. Every later change goes through both people. In MailerSend, the designer creates the email itself, and the developer only manages the sending.
+The $7 plan is tempting. It comes with one domain and one day of history, so think of $35 as the real starting price if you have customers who ask questions.
 
-The plans differ more than their prices suggest. Hobby costs $7, but it includes one domain and [one day of history](https://www.mailersend.com/pricing). If a customer writes on Wednesday about an email from Monday, there's nothing left to check. The $35 plan has ten domains, seven days of history and live chat, so most companies should treat it as the real starting price. If you need 30 days of history, the price is $110.
-
-MailerSend can also send texts in the US and Canada, from the $35 plan up.
+**When a customer says it never came:** one day on Hobby, seven on Starter. Thirty days costs $110 a month.
 
 **Pros:**
-- Drag-and-drop builder on every plan, including the free one
-- Keeps sending past your limit
-- 30% off for nonprofits
+- A builder on every plan, even the free one
+- Keeps sending when you pass your limit
+- Texts to the US and Canada from $35
 
 **Cons:**
-- One day of history on Hobby
-- 30 days of history costs $110 a month
-- The free plan asks for a card
+- Almost no history on Hobby
+- The free plan wants a card
+- A big jump for a longer history
 
-**Pricing (billed monthly):**
-- Free: 500 emails
-- Hobby: $7 for 5,000
-- Starter: $35 for 50,000
-- Professional: $110 for 50,000
+**[Pricing](https://www.mailersend.com/pricing):**
+- Free: 500 emails/month
+- Hobby: $7/month, 5,000 emails
+- Starter: $35/month, 50,000 emails
+- Professional: $110/month, 50,000 emails
 
 ### 8. SendGrid
 
 [![SendGrid's homepage at Twilio](/assets/blog/tools/sendgrid.webp)](https://www.twilio.com/en-us/sendgrid)
 
-**Best for:** companies that send over 100,000 emails a month and already use Twilio
+**Best for:** bigger senders who are with Twilio already
 
-[SendGrid](https://www.twilio.com/en-us/sendgrid) is Twilio's email service, and it's a well-known choice for app email. It suits larger companies best, because the features that set it apart are on the API Pro plan. Pro starts at $89.95 a month and includes your own IP address and single sign-on, which lets employees use their company login. If you already use Twilio for texts, you also keep both services with one supplier.
+[SendGrid](https://www.twilio.com/en-us/sendgrid) is Twilio's email service. It makes most sense on the Pro plan, from $89.95 a month, where you get your own IP address and people can log in with their company account. If your texts go through Twilio too, that's one supplier fewer to chase.
 
-The smaller plan is harder to recommend. [Essentials](https://www.twilio.com/en-us/products/email-api/pricing) has a low price, at $19.95 for 50,000 emails, but it only lets you search back three days. Resend costs almost the same and keeps 30 days of history.
+The smaller plan is harder to get excited about. It's $19.95 for 50,000 emails, and Resend asks five cents more and remembers ten times as long.
 
-There's also no lasting free plan. The free trial ends after 60 days, so SendGrid doesn't suit a side project that you want to run without paying. If you're moving because the free plan ended, our list of [SendGrid alternatives](/blog/best-sendgrid-alternatives) includes several services that still have one.
+There's a 60-day trial and no free plan after it. If that's what brought you here, we have a longer list of [SendGrid alternatives](/blog/best-sendgrid-alternatives).
+
+**When a customer says it never came:** three days on Essentials, seven on Pro.
 
 **Pros:**
-- Clear prices up to 2.5 million emails a month
+- Clear prices up to 2.5 million emails
 - Your own IP address on Pro
 - Email and texts from one company
 
 **Cons:**
-- Three days of history on Essentials, seven on Pro
+- Three days of history on Essentials
 - No lasting free plan
 - One extra teammate on Essentials
 
-**Pricing (billed monthly):**
-- Essentials: $19.95 for 50,000, $34.95 for 100,000
-- Pro: from $89.95
+**[Pricing](https://www.twilio.com/en-us/products/email-api/pricing):**
+- Essentials: $19.95/month for 50,000, $34.95 for 100,000
+- Pro: from $89.95/month
 
-## Transactional email services comparison
+## Transactional Email Services Comparison
 
-To compare the services in a realistic situation, we used a sample furniture rental company. Customers manage their rentals online, and the company sends 50,000 emails a month: 18,000 sign-in codes, 22,000 receipts and 10,000 delivery notices.
+Take a company that delivers vegetable boxes. People sign in to skip a week, they get a receipt, and they get a note when the box is on its way. That's about 50,000 emails a month. Today a customer wrote in about a receipt from 12 days ago. Can support find it?
 
-One customer writes to say that a receipt from 12 days ago never arrived. The table shows the price for this volume and whether the support team could still look up that receipt.
-
-| Service and plan | 50,000 emails | Days of history | Receipt from 12 days ago | At the limit |
+| Service and plan | 50,000 emails | Remembers | Finds the receipt? | At your limit |
 |---|---|---|---|---|
-| [Amazon SES](https://aws.amazon.com/ses/pricing/) Essentials | $8 | Not listed | Maybe, in the AWS console | No monthly limit |
-| [SendGrid](https://www.twilio.com/en-us/products/email-api/pricing) Essentials | $19.95 | 3 | Not available | Sends, bills next month |
-| [Resend](https://resend.com/pricing) Pro | $20 | 30 | Available | Stops, unless you change it |
-| [Mailgun](https://www.mailgun.com/pricing/) Foundation | $35 | 5 | Not available | Sends and bills |
-| [MailerSend](https://www.mailersend.com/pricing) Starter | $35 | 7 | Not available | Sends and bills |
-| [Mailtrap](https://mailtrap.io/pricing/) Basic | About $55 | 5 | Not available | Sends and bills |
-| [Postmark](https://postmarkapp.com/pricing) Platform | About $66 | 45 | Available | Sends and bills |
-| [Claritia](/pricing) Growth | $89 | Not listed | Ask us | Add a pack, from $10 |
+| Amazon SES Essentials | $8 | Not listed | Maybe, with an AWS login | No limit |
+| SendGrid Essentials | $19.95 | 3 days | No | Keeps sending, bills you next month |
+| Resend Pro | $20 | 30 days | Yes | Stops, unless you change it |
+| Mailgun Foundation | $35 | 5 days | No | Keeps sending, bills you |
+| MailerSend Starter | $35 | 7 days | No | Keeps sending, bills you |
+| Mailtrap Basic | $55 | 5 days | No | Keeps sending, bills you |
+| Postmark Platform | $66 | 45 days | Yes | Keeps sending, bills you |
+| [Claritia](/pricing) Growth | $89 | Not listed | Ask us | You add a pack, from $10 |
 
-For Mailtrap and Postmark, we added the listed price of extra emails to a smaller plan. A larger plan may cost less, so check with them.
+For Mailtrap and Postmark we added extra emails to a smaller plan, so a bigger plan might come out cheaper.
 
-The table shows why price alone isn't a good way to choose. Three of the services cost between $35 and $55, yet none of them would still have the record. On these plans, only Resend and Postmark list a history long enough to find the receipt.
+Only two rows say yes, and they aren't next to each other in price. If you get one of these questions a month, Resend is enough. If you get one a day, the extra $46 for Postmark is about the best money you'll spend.
 
-Between those two, the decision depends on how often this happens. Resend covers complaints that arrive within a month and costs $20. Postmark covers 45 days and shows the full message for about $46 more. If your team gets one of these questions a month, Resend is enough. If they come in every day, the extra $46 is easily justified by the time your team saves.
+### About that last column
 
-### What happens when you reach your limit
+It's tempting to like the services that stop. They protect you from a bug that sends the same email 40,000 times.
 
-The last column of the table deserves the same attention as the history. Services handle the monthly limit in two ways, and each one protects you from a different problem.
+But a service can't tell a bug from a good week. If your orders double, it stops then, too, and the person in the kitchen never gets her code. Meanwhile, those 40,000 mistakes would cost about $48 on Postmark's Platform plan. That's an annoying morning. Locking out your customers is worse. Pick one that keeps going, and set an alert so you hear about it early.
 
-Some stop sending. This keeps your bill under control if something goes wrong in your code. If a bug sends the same email thousands of times, you won't pay for all of them. The disadvantage is that the service can't tell a bug from a good month. If your sales double, you also reach the limit, and the next customer who asks for a sign-in code doesn't get one.
+## Two Emails Worth Getting Right
 
-Others keep sending and charge for the extra emails. Customers don't notice anything, but a bug now adds to your bill. It helps to work out how much that could be. If a mistake sent 40,000 extra emails on Postmark's Platform plan, it would cost about $48.
-
-For most apps that send sign-in codes, that's the smaller risk. An unexpected $48 is annoying, but it's a single charge. Customers who can't sign in may not come back. Choose a service that keeps sending, and set an alert so you hear about unusual volume early.
-
-## Transactional email templates
-
-Most teams spend a lot of time choosing the service and very little on the emails themselves. The wording is often written by whoever finishes the feature. These two templates cover the most common transactional emails, and you can adapt them by filling in the brackets with details from your own app.
-
-### Sign-in code email
-
-Someone who receives this email only wants the code, so the template gives it to them as early as possible.
+Most teams spend two weeks choosing the service and four minutes on the words. These are the two emails nearly every app sends. Take them.
 
 :::copy Sign-in code
 **Subject:** [code] is your sign-in code
@@ -353,11 +319,7 @@ It works for [number] minutes. If you didn't ask for it, you can ignore this ema
 [App name]
 :::
 
-The code is in the subject line, so people can read it in the notification without opening the email. The message also says how long the code works, which prevents attempts with an expired one. We left out links on purpose. Scam emails often ask people to sign in through a link, so a message without one is easier to trust.
-
-### Order receipt email
-
-A receipt confirms the payment, but customers also use it to check what happens next.
+The code is in the subject line, so people can read it on the lock screen and never open the email. There's no link in it, because "click here to sign in" is what the scammers write.
 
 :::copy Order receipt
 **Subject:** Your [shop name] receipt, order [number]
@@ -377,44 +339,45 @@ If you need to change something, reply to this email before [time] and we'll hel
 [Your name or shop name]
 :::
 
-The template answers the two questions that customers often send to support after an order: when it will arrive, and how to change it. Answering them here means fewer messages for your team. Since the email invites people to reply, make sure someone reads the replies.
+When will it come, and can I still change it? Those are the two things people write to you about after they've paid. This answers both, so they don't have to. Just make sure somebody reads the replies.
 
-## How to choose a transactional email service
+## How to Choose
 
-Your support inbox can tell you more than a feature list. Find the last five messages about an email that didn't arrive. For each one, count the days between the date the email was sent and the date the customer wrote to you. That number is the history you need.
+Open your support inbox and find the last five messages about an email that didn't arrive. For each one, count the days between the email and the complaint.
 
-If most customers write within a few hours, nearly every service on this list keeps records long enough, and you can choose by price. If they write after a week or two, choose Postmark or Resend, or plan to keep your own copy of important emails. If you can't find five messages, your volume is probably still low. Start with a free plan and check again in a few months.
+That's how much history you need. If people write within the hour, nearly everything here will do and you can go by price. If they write after a week or two, it's Postmark or Resend. If you can't find five messages, you're still small, so take a free plan and get back to work.
 
-Once you've chosen a service, open an account and send yourself the sign-in email above. Note how long it takes to arrive on your phone. Then complete these steps before you send to customers:
+Before real customers get anything:
 
-:::checklist Before you launch
-- Use a separate subdomain for app email, such as mail.yourapp.com, so newsletters can't affect its reputation
-- Add the SPF, DKIM and DMARC records the service gives you
-- Find out what happens at your monthly limit, and set an alert before you reach it
-- Send every email to yourself and open it on a phone
-- Keep your own copy of receipts if the history is short
-:::
+- Send app emails from their own subdomain, like mail.yourapp.com, so a bad newsletter can't hurt them.
+- Add the SPF, DKIM and DMARC records the service gives you.
+- Find out what happens at your limit, and set an alert below it.
+- Open every email on your phone. All of them, including the refund.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to design a receipt in your brand's colors and send it to yourself with one API call.
+## Conclusion
 
-## FAQs about transactional email services
+Postmark, if people ask you about old emails. Resend, if you're new and careful with money. SES, once you're sending millions. And if the receipt and the newsletter are on the same person's list for Monday, have a look at what we've made.
 
-### Which transactional email service is the cheapest?
+Then sign up and send yourself the code email. Stand in your kitchen and count the seconds.
 
-Amazon SES is the cheapest, at about $16 for 100,000 emails on Essentials. Resend and SendGrid cost around $35 for the same volume and take less work to set up.
+## FAQ
 
-### Which transactional email services are free?
+### What is the cheapest transactional email service?
 
-Mailtrap includes 4,000 free emails a month, Resend and Mailgun 3,000, MailerSend 500 and Postmark 100. [Mailjet](https://www.mailjet.com/pricing/) has 6,000, but it isn't on our list because it focuses more on newsletters. Most of these plans also have a daily limit of 100 to 200 emails.
+Amazon SES, at about $16 for 100,000 emails. Resend and SendGrid are both around $35 for that many and take a lot less setting up.
 
-### Can I use Gmail to send transactional emails?
+### Are there free transactional email services?
 
-Yes, for a few emails a day. Once customers depend on them, use a service with delivery records, templates and clear limits.
+Yes. Every month you get 4,000 emails with Mailtrap, 3,000 with Resend or Mailgun, 500 with MailerSend and 100 with Postmark. [Mailjet](https://www.mailjet.com/pricing/) gives you 6,000, though it leans more towards newsletters. Most of them have a daily limit too, between 100 and 200.
 
-### Can I send newsletters from the same service?
+### Can I send transactional emails from Gmail?
 
-Often, yes. Send them through a separate stream or subdomain. If newsletters are as important to you as receipts, compare these [email APIs for marketing](/blog/email-marketing-api).
+For a handful a day, sure. Once a customer is waiting for one, use a service with a record of what it sent.
 
-### Do I need a dedicated IP address?
+### Can the same service send my newsletter?
 
-Most new apps don't. A dedicated address needs steady traffic to build a good reputation, and one with low traffic can perform worse than a shared address. Consider it once you send a high volume every day.
+Often. Keep it on a separate stream or subdomain. If the newsletter matters as much to you as the receipts, read our list of [email APIs for marketing](/blog/email-marketing-api).
+
+### Do I need my own IP address?
+
+Probably not yet. It needs steady traffic to build a good name, and a quiet one can do worse than a shared one. Think about it when you're sending a lot every single day.
