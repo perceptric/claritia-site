@@ -61,7 +61,7 @@
     '<p class="own__p">' + words[1] + "</p>" +
     '<div class="own__go">' + chat("claude", "claude", "Claude") + chat("chatgpt", "openai", "ChatGPT") + "</div>" +
     '<p class="own__say" data-hint></p>' +
-    '<p class="own__safe"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l7 2.6v5.2c0 4.3-2.9 7.6-7 9.2-4.1-1.6-7-4.9-7-9.2V6.1z"/><path d="M8.8 12.1l2.2 2.2 4.2-4.4"/></svg><span><b>Google has verified Claritia\u2019s app</b>Claude shows a caution on every message a link fills in, whoever it comes from. Read it, then send it. You can also connect Claritia directly, below.</span></p>' +
+    '<p class="own__safe"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l7 2.6v5.2c0 4.3-2.9 7.6-7 9.2-4.1-1.6-7-4.9-7-9.2V6.1z"/><path d="M8.8 12.1l2.2 2.2 4.2-4.4"/></svg><span>Claude shows a caution on every message a link fills in, whoever it comes from. Read it, then send it. You can also connect Claritia directly, below.</span></p>' +
     '<h3 class="own__sub">' + words[2] + "</h3>" +
     '<ul class="own__rows">' +
     "<li>" + logo("claude", 20) + '<span><b>Claude</b><small>The address is filled in. Check it and confirm.</small></span><a class="btn btn--outline" href="' + esc(ADD) + '" target="_blank" rel="noopener">Add to Claude</a></li>' +

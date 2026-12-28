@@ -2,7 +2,7 @@
 import html, re, pathlib, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-UPDATED = {"privacy": "November 14, 2026", "terms": "October 30, 2026"}
+UPDATED = {"privacy": "December 28, 2026", "terms": "December 28, 2026"}
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import kit  # noqa: E402
@@ -70,44 +70,61 @@ This policy explains what personal data Claritia collects, why, and what you can
 
 - **Customers and their team members** who use the Claritia app at app.tryclaritia.com.
 - **Visitors** to tryclaritia.com.
-- **Leads and visitors of our customers**: people who fill in a customer's Claritia form, book a meeting through a Claritia booking page, or visit a customer's website where the customer installed the Claritia script. For that data, our customer is the controller and we are the processor.
+- **Contacts and visitors of our customers**: people who fill in a customer's Claritia form, get a customer's emails or texts, or visit a customer's website where the customer installed the Claritia script. For that data, our customer is the controller and we are the processor.
 
 ## What we collect
 
-**Account data.** Your name, email address and profile picture when you sign in with Google, and your workspace and team settings.
+**Account data.** Your name, email address and profile picture when you sign in with Google or Microsoft, or your email address when you sign in by email, and your workspace and team settings.
 
-**Workspace content.** What you and your team add to Claritia: forms, routing rules, meeting types, contacts, companies, opportunities, notes, tasks, email templates and journeys, and the answers people send through your forms.
+**Workspace content.** What you and your team add to Claritia: forms, workflows, emails, campaigns, social posts, routing rules, contacts, audiences, files, and the answers people send through your forms.
 
-**Connected calendars.** When a team member connects Google Calendar or Microsoft Outlook, we use it only for meeting scheduling. See "Google user data" below.
+**Chats with Tia.** What you write to Tia, our AI assistant, and what she makes for you.
 
-**Other connected tools.** If you connect a CRM (such as HubSpot or Salesforce), Slack, Zoom or Stripe, we store an encrypted access token and use it only for the features you turn on, such as syncing contacts or posting alerts.
+**Connected tools.** When you connect a tool, such as a CRM, Google, Microsoft, Slack, Stripe or an ads account, we keep the access it gives us in encrypted form, or our connection provider Composio keeps it for us. We use it only for the features you turn on, such as copying contacts, adding a row to a spreadsheet or posting an alert.
 
-**Lead and visitor data.** Answers to a customer's form, booking details (name, email, time zone, answers to booking questions), and, where a customer installs the Claritia script, page views, referrers, device type, approximate location and the company behind a visit.
+**Form answers.** What people type, choose or upload in a customer's form, with the page they came from, the browser they used and a scrambled (hashed) form of their IP address to stop spam.
+
+**Email and text activity.** Which messages were sent, delivered, opened, clicked, bounced or unsubscribed from.
+
+**Website visits.** Where a customer installs the Claritia script and turns on visits: the pages read, the site the visitor came from, approximate location, and the company behind the visit when it can be found from the IP address. We don't keep the IP address itself, only a hashed form of it, and we don't identify a visitor by name unless they fill in a form.
 
 **Billing data.** Your plan and invoices. Card details go straight to Stripe. We never see or store your full card number.
 
-**Usage data.** Pages you open in the app, actions you take, errors, browser type and IP address, used to run, secure and improve the service.
+**Usage data.** Actions you take in the app, errors, browser type and IP address, used to run, secure and improve the service.
 
 ## Google user data
 
-When a team member connects Google Calendar, Claritia asks for these permissions:
+Signing in with Google gives Claritia your name, email address and profile picture. We use them to create your account and show who you are to your team.
 
-- **See your calendars and free/busy times (calendar.readonly).** Claritia reads free and busy times on the calendars you connect, so booking pages and forms only offer times when you are free. It lists your calendars so you can pick which ones count as busy, and watches them for changes so your availability stays current.
-- **Edit events (calendar.events).** When someone books a meeting with you, Claritia adds that meeting, with its video link, to the calendar you chose. It updates the event if the meeting is moved and removes it if the meeting is cancelled. Claritia only changes events it created.
-- **See your email address (userinfo.email).** Shows which Google account you connected.
+Everything else is optional. Claritia asks for more access only when you connect one of these Google products, and only for that product:
 
-We use Google user data only to provide meeting scheduling to you. We do not sell it, do not use it for advertising, do not use it to build user profiles for other purposes, and do not use it to train AI or machine learning models. People at Claritia do not read your calendar data, except with your permission, when needed for security, or to comply with the law.
+| What you connect | Permission | What Claritia does with it |
+| --- | --- | --- |
+| Gmail | Send email on your behalf (gmail.send) | Sends the emails you set up to go out from your own address. Claritia can't read your inbox. |
+| Google Sheets | See and edit your spreadsheets (spreadsheets) | Makes a spreadsheet, or opens the one you choose, and adds a row for each form answer. It reads the header row and the answer IDs in that spreadsheet so answers land in the right columns and only once. |
+| Google Docs | See and edit your documents (documents), and files Claritia makes or you open with it (drive.file) | Reads the template document you choose and makes a new document from it for each form answer. |
+| Google Drive | Files Claritia makes or you open with it (drive.file) | Saves files people upload in your forms to a folder in your Drive. |
+| Google Forms | See your forms (forms.body.readonly) | Reads the form you choose, once, to make a copy of it in Claritia. It doesn't read the form's responses. |
+| Google Ads | Manage your campaigns (adwords) and audiences (datamanager) | Shows your campaigns' names, spend, impressions, clicks and conversions, reports conversions from your forms, and keeps the audiences you choose up to date. Email addresses are hashed before they are sent to Google. |
+
+Each of these also asks to see your email address (userinfo.email), so Claritia can show which Google account is connected.
+
+**How we use it.** We use Google user data only to provide the features above to you. We do not sell it, do not use it to show ads or to build profiles for other purposes, and do not use it to train AI or machine learning models. People at Claritia do not read it, except with your permission, when needed for security, or to comply with the law.
+
+**Who gets it.** We share Google user data only with the providers that run these features for us: OVHcloud, which hosts Claritia, and Composio, which keeps the sign-in and passes on our requests for some connected tools. We don't send it to AI providers, with one exception you control: a Google Form you import becomes a Claritia form, and Tia reads that form when you ask her to change it.
 
 > Claritia's use and transfer of information received from Google APIs will adhere to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements.
 
-You can disconnect your calendar at any time in Claritia, or remove Claritia's access at [myaccount.google.com/permissions](https://myaccount.google.com/permissions). When you do, Claritia stops reading your calendar, your free times leave booking pages, and we delete the stored access token.
+**How to stop it.** You can disconnect any Google product in Claritia at any time, and we then delete the access we stored for it. You can also remove Claritia's access at [myaccount.google.com/permissions](https://myaccount.google.com/permissions). To have anything else we got from Google deleted, email [hello@tryclaritia.com](mailto:hello@tryclaritia.com).
+
+Claritia no longer offers meeting scheduling, and no longer asks for or reads calendars. If you connected a calendar before, you can remove that access at the same Google page, or email us to delete what was stored.
 
 ## Why we use data
 
 | Purpose | Legal basis (GDPR) |
 | --- | --- |
 | Run your account and the features you use | Contract |
-| Route leads, schedule meetings and send booking emails | Contract |
+| Collect form answers, send your emails and run your workflows | Contract |
 | Charge for your plan and send invoices | Contract, legal obligation |
 | Keep the service safe and fix errors | Legitimate interest |
 | Send service emails (sign-in, alerts you turn on, receipts) | Contract |
@@ -117,7 +134,16 @@ We do not sell personal data.
 
 ## AI features
 
-Some features, such as writing emails, building forms and qualifying leads, send the relevant workspace content to Anthropic, our AI provider, under its API terms, which do not allow it to train on that data. Calendar data from Google is never sent to AI providers.
+Some features, such as Tia, writing emails and building forms, send the relevant workspace content to Anthropic, our AI provider, under its commercial terms, which do not allow it to train on that data.
+
+## Connecting Claude, ChatGPT and other AI apps
+
+You can connect your own AI app to Claritia. You sign in to Claritia and approve it first.
+
+- The app can then do what you ask it to in your workspace: read your forms, form answers, emails, email results, routing and workflows, make and change them, and send or schedule emails.
+- What it reads goes to the company that makes the app, such as Anthropic or OpenAI, and is handled under your agreement with that company, not under this policy.
+- We receive only the requests the app sends us. We don't see the rest of your conversation.
+- To stop it, remove Claritia in the AI app, or email us and we will end its access.
 
 ## Who we share data with
 
@@ -125,34 +151,37 @@ We use these service providers (sub-processors) to run Claritia:
 
 | Provider | What they do | Location |
 | --- | --- | --- |
-| Supabase | Database and sign-in | Japan |
-| Fly.io | App hosting | Japan |
-| Google | Sign-in, Google Calendar and Meet | United States |
-| Microsoft | Outlook calendar, when you connect it | United States |
-| Zoom | Video links, when you connect it | United States |
-| Resend | Sending emails | United States |
-| Stripe | Payments | United States |
+| OVHcloud | Servers and database | Canada |
+| Amazon Web Services | Sending emails | United States |
+| Resend | Sending and receiving emails | United States |
 | Anthropic | AI features | United States |
-| Coresignal and IPinfo | Company enrichment and IP to company lookups | European Union, United States |
+| Stripe | Payments | United States |
+| Composio | Keeps the sign-in for some connected tools | United States |
+| Twilio | Text messages and phone codes | United States |
+| Capybaroar (also by Perceptric) | Publishes social posts to the accounts you connect | Canada |
+| MoltSets | Finds the company behind a website visit from its IP address | United States |
+| Mapbox | Address suggestions in forms | United States |
 | Cloudflare | Spam protection on forms | United States |
+| Google and Microsoft | Sign-in, and the products you connect | United States |
 
-We also share data with tools you connect yourself (such as your CRM or Slack), and when the law requires it.
+We also share data with tools you connect yourself (such as your CRM, ads account or Slack), and when the law requires it.
 
 ## International transfers
 
-Some providers are outside your country. When personal data leaves the EU, UK or Switzerland, we rely on the EU Standard Contractual Clauses (and the UK addendum) or another approved transfer tool.
+Some providers are outside your country. When personal data leaves the EU, UK or Switzerland, we rely on an adequacy decision, the EU Standard Contractual Clauses (and the UK addendum) or another approved transfer tool.
 
 ## How long we keep data
 
-- Account and workspace data: while your account is open. When you delete your account or workspace, we delete its data within 30 days, and backups roll off within a further 30 days.
-- Calendar data: Claritia keeps only the start and end of busy times (no event titles, guests or places), the names of the calendars you connect, and an encrypted access token. All of it is deleted when you disconnect the calendar.
-- Form answers and leads: as long as your workspace keeps them. You can set a shorter retention period for each form.
+- Account and workspace data: while your account is open. When you ask us to delete your account or workspace, we delete its data within 30 days, and backups roll off within a further 30 days.
+- Access to connected tools: until you disconnect the tool.
+- Form answers: as long as your workspace keeps them. You can set a shorter period for each form.
+- Website visits: 90 days.
 - Billing records: as long as tax law requires.
 - Error and security logs: up to 90 days.
 
 ## Your rights
 
-Depending on where you live, you can ask to see, correct, delete or export your data, object to some uses, or withdraw consent. Email [hello@tryclaritia.com](mailto:hello@tryclaritia.com) and we answer within 30 days. If you are a lead of one of our customers, contact that customer first; we will help them answer. You can also complain to your local data protection authority.
+Depending on where you live, you can ask to see, correct, delete or export your data, object to some uses, or withdraw consent. Email [hello@tryclaritia.com](mailto:hello@tryclaritia.com) and we answer within 30 days. If your data came to us through one of our customers, contact that customer first; we will help them answer. You can also complain to your local data protection authority.
 
 ## Cookies
 
@@ -160,7 +189,7 @@ This website sets one cookie of its own, `cl_consent`, which remembers your cook
 
 ## Security
 
-Data is encrypted in transit (HTTPS) and at rest. Access tokens for connected tools are encrypted again on top of that. Access inside the company is limited to people who need it.
+Data is encrypted while it travels (HTTPS). Access to connected tools is also encrypted where we store it. Access inside the company is limited to people who need it.
 
 ## Children
 
@@ -180,7 +209,7 @@ These terms are an agreement between you and Perceptric, the company behind Clar
 
 ## The service
 
-Claritia is an inbound marketing and sales platform: forms, lead routing, meeting scheduling, a CRM, email journeys and the tools around them, at app.tryclaritia.com.
+Claritia is a marketing platform: forms, emails, workflows, campaigns and the tools around them, at app.tryclaritia.com.
 
 ## Your account
 
@@ -193,7 +222,7 @@ Claritia is an inbound marketing and sales platform: forms, lead routing, meetin
 - You own the content you and your team put in Claritia, including your contacts and the answers people send through your forms.
 - You give us permission to store and process it only to run Claritia for you, as described in our [Privacy Policy](/privacy).
 - For personal data about your leads and website visitors, you are the controller and we are the processor. You are responsible for having the right to collect it and for telling people how you use it.
-- When you connect a calendar or another tool, you authorize Claritia to use it for the features you turn on. You can disconnect at any time.
+- When you connect a tool or an AI app, you authorize Claritia to use it for the features you turn on. You can disconnect at any time.
 
 ## Acceptable use
 
@@ -214,7 +243,7 @@ We may suspend accounts that break these rules, and we will tell you why when we
 
 ## Third-party services
 
-Claritia works with services such as Google, Microsoft, Zoom, Stripe, HubSpot, Salesforce and Slack. Their own terms apply to your use of them, and we are not responsible for them.
+Claritia works with services such as Google, Microsoft, Stripe, HubSpot, Salesforce and Slack. Their own terms apply to your use of them, and we are not responsible for them.
 
 ## Availability and changes
 

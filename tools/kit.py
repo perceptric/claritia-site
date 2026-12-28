@@ -118,7 +118,7 @@ def own_bar() -> str:
     """The strip at the top of every page's footer."""
     return f"""<div class="own-bar"><div><h2 class="own-bar__h">Use Claritia from your own AI</h2><p>We’ll write the first message for you. You can make a form with no account.</p></div>
 <div class="own-bar__go">{own_chat("claude", "own-bar__b")}{own_chat("chatgpt", "own-bar__b")}</div>
-<p class="own-bar__safe">{SHIELD}<span>Claude shows a caution on every message a link fills in, whoever it comes from. Read it, then send it. Google has verified Claritia’s app. For a direct connection, <a data-own-add href="{esc(add_to_claude())}" target="_blank" rel="noopener">add Claritia to Claude</a> or <a href="/platform/mcp/#steps">follow the guide</a>.</span></p></div>"""
+<p class="own-bar__safe">{SHIELD}<span>Claude shows a caution on every message a link fills in, whoever it comes from. Read it, then send it. For a direct connection, <a data-own-add href="{esc(add_to_claude())}" target="_blank" rel="noopener">add Claritia to Claude</a> or <a href="/platform/mcp/#steps">follow the guide</a>.</span></p></div>"""
 
 
 def own_ai(form: str = "", size: str = " btn--lg", label: str = "Design from your own AI") -> str:
