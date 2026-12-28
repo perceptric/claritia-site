@@ -1,500 +1,450 @@
 ---
 title: Email Drip Campaign: How to Build One, With Examples (2027)
-description: Learn what an email drip campaign is and how to build one in 7 steps. Includes two complete campaigns with 9 emails to copy and a prompt for AI tools.
+description: How to build an email drip campaign around the questions buyers ask. Two complete examples with all 9 emails to copy, the waits between them and an AI prompt.
 category: Email
 kind: workflow
 date: 2027-07-12
 ---
 
-An email drip campaign is a series of emails that you write once and that each person receives on their own schedule, starting from an action they took. The action can be downloading a guide, requesting a quote or starting a free trial.
+Before anyone pays you for something expensive, they ask about five questions. You've answered them so often you could do it asleep. What does it cost? How long does it take? What goes wrong? Have you done one like ours?
 
-These campaigns exist because interest and readiness come at different times. Someone who downloads your guide is interested today, but they may not be ready to buy for several weeks. In between, they have questions: what it costs, how it works, and whether it has gone well for people like them. Most won't write to you to ask. If they hear nothing, other things take over and they forget about it. If a salesperson calls the next day, they feel pushed, because they only wanted to read the guide.
+Those are only the people who ask. For each of them there are others who wondered the same things, didn't like to bother you, and bought from somebody else or didn't buy at all.
 
-A drip campaign sits between those two. It answers the questions one at a time over a few weeks, without anybody having to call, and it asks for the next step when the reader has had time to think.
+An email drip campaign is your answers to those questions, written down once and sent one at a time to people who haven't asked yet. It's a much humbler thing than it sounds, and it works because it's the same thing a good salesperson does, minus the phone calls.
 
-This guide shows how a drip campaign works and how to build one in 7 steps. It then goes through two complete campaigns that you can copy, email by email, with the reasoning behind each one: 5 emails for a service business and 4 emails for a software trial. The last sections cover writing with AI, tools and measuring the result.
+This guide shows you how to build one, and then goes through two of them from the first email to the last. One's for a company that sells something big and slow. The other's for software with a free trial. That's nine emails, and you can copy all of them.
 
-## Key takeaways
-
-- Choose one goal for each campaign, and write it as an action, such as "books a visit."
-- Plan the emails around the questions that people ask your team before they buy.
-- Send 4 or 5 emails over about two weeks, with longer gaps toward the end.
-- Cover the price in the middle of the series. Don't leave it for the last email.
-- Stop the campaign when the person reaches the goal, unsubscribes or replies.
-
-## How does a drip campaign work?
-
-The easiest way to understand a drip campaign is to compare it with a newsletter. A newsletter has one date, and everybody on the list gets the same email on that date, including the person who joined yesterday and the one who joined three years ago. A drip campaign has no date. It has a starting point for each person, and everything is counted from there.
-
-Here is an example that we'll use through most of this guide. Alder & Finch is a made-up garden design company that offers a free guide to planning a small garden. Four people downloaded it in July, on different days. This is what they receive on July 11:
-
-:::board
-title: Who gets which email on July 11
-columns: Reader | Downloaded | Email today
-Lena | July 11 | #1. The guide
-Tom | July 9 | #2. A planning tip
-Priya | July 6 | #3. The price
-Joel | July 3 | #4. A client's garden
-pop: users | One day, four emails | Each reader is at a different step
+:::answer
+An email drip campaign is a series of emails that each person gets on their own schedule, counted from something they did, such as downloading a guide or starting a trial. To build one, choose one goal, list the questions people ask before they buy, and answer one in each email. Four or five emails over about two weeks suits most businesses. Stop when the person does what you hoped, replies or unsubscribes.
 :::
 
-Lena downloaded the guide today, so she gets the first email. Joel did it eight days ago and has reached the fourth. On the same morning, each of them reads something that fits how far they've come. If the company had sent all four the same email about prices, it would have been too early for Lena and too late for Joel.
+## What Is a Drip Campaign?
 
-You write these emails once, and they work for everyone who downloads the guide after that. The effort therefore makes sense when people take time to decide, as they do with a kitchen, a course or business software. For low-cost items that people buy right away, there's no waiting period to fill, and you don't need a drip campaign.
+It's easiest to see next to a newsletter. A newsletter has a date. Everybody gets the same one on the same Thursday, if they joined yesterday or three years ago.
 
-## How to build an email drip campaign in 7 steps
+A drip campaign has no date. It has a day 0, and everybody has their own.
 
-Most of the work happens before you open your email tool. You can complete the first 6 steps in a document, and it's better to do so, because the questions in them are about your customers and not about software. Once you've answered them, the emails are much easier to write.
+We'll use a made-up company called Longway Vans, which turns empty vans into campers. It gives away a guide to planning the layout. On one Thursday in July, four different people who downloaded it get four different emails:
 
-### Step 1. Choose one goal
-
-Write the goal as something a person does, such as "books a garden visit" or "adds a first project." This may seem like a small point, but it affects everything that follows. A goal like "builds trust" can't be measured, so you'd never know whether the campaign works, and it doesn't tell you what the last email should ask for. "Books a garden visit" does both.
-
-Use one goal for each campaign. If you want people to book a visit and also buy a book, every email has to choose between two buttons, and the reader has to choose as well. Create two campaigns instead.
-
-### Step 2. Choose the trigger
-
-The trigger is the action that starts the campaign: a download, a quote request, a trial or an event registration. It also tells you how much the person already knows. Someone who downloads a guide may have started thinking about a garden this week. Someone who asks for a price has passed that stage and is comparing companies.
-
-The closer the trigger is to the goal, then, the fewer emails you need. If you start a long series after a quote request, you're explaining basics to a person who only wants to know the price.
-
-### Step 3. List the questions people ask before they buy
-
-This step decides what the emails are about. It's tempting to begin with what you'd like to say, such as how long you've been in business. Your readers have their own list, and they'll keep opening the emails if you work through that one.
-
-The people who talk to customers already know the questions, so ask your sales team, your support team or the owner. At Alder & Finch, the lead designer hears these 4 most often:
-
-| What clients ask | Topic of the email |
-|---|---|
-| "Where should I begin?" | A first step |
-| "What do people usually get wrong?" | A common mistake |
-| "What would this cost?" | Three real budgets |
-| "Have you done one like ours?" | A client's story |
-
-Each question becomes one email. With the invitation at the end, that makes five, and the plan for the campaign is nearly finished. If you only find three questions, write four emails. A series that is filled up to reach a certain number contains emails that nobody needed, and those are the ones that make people unsubscribe.
-
-### Step 4. Put the emails in order
-
-Start with something the reader can use right away, because the first email decides whether they open the second. Answer the harder questions in the middle, show an example of your work, and then make the offer. At that point, the reader has what they need to judge it.
-
-The price usually causes the most discussion. Many companies leave it for the end or don't mention it, because they're afraid of losing people. But readers want to know it from the beginning. If you've written three emails and still haven't mentioned it, they notice, and they may assume that it's too high. Include it around the third email. By then, they understand enough about the work to see what the money pays for.
-
-### Step 5. Set the waits
-
-How far apart the emails should be depends on how long people take to decide. A campaign that ends before the decision stops too early, and one that continues after it is talking to people who have already chosen.
-
-| Campaign | Send on days | Reason |
+| Who | Downloaded the guide | Gets today |
 |---|---|---|
-| Service or course | 0, 2, 5, 8, 12 | People decide in about two weeks |
-| 14-day software trial | 0, 2, 6, 11 | The series has to finish before the trial ends |
-| Large purchase | 0, 4, 10, 18, 30 | People compare options for a month or longer |
+| Lena | This morning | Email 1, the guide |
+| Tom | Two days ago | Email 2, the mistake people make |
+| Priya | Five days ago | Email 3, what it costs |
+| Joel | Eight days ago | Email 4, somebody else's van |
 
-In all three, the gaps get longer toward the end. Interest is highest right after the trigger, when the person has just done something about their plan, so the first two emails can be close together. Later on, they need time to talk to someone at home or compare other offers, and an email every second day would interrupt that.
+If they all got the price today, it would be too early for Lena, who's still looking at pictures, and old news to Joel.
 
-### Step 6. Decide when the campaign stops
+You write them once. After that they work for everybody who downloads the guide, for as long as the answers are true.
 
-A person should leave the campaign when they:
+You need one of these when people take their time: a camper, a kitchen, a course, software for the office. You don't need one if you sell soap. People decide about soap in the shop.
 
-- Reach the goal
-- Unsubscribe
-- Reply with a question
-- Contact you in another way, such as by phone
+## How to Build an Email Drip Campaign
 
-The first two can be automatic. Your email tool handles unsubscribes, and it can detect a booking made through your form if you add a check for it. The last two are harder, because the tool can't detect a phone call or a conversation in your inbox. Choose a person on your team who removes those contacts, and make it part of answering them.
+Six of these seven steps happen on paper. By the time you open your email tool, the hard part's done.
 
-Without this step, the campaign continues for people who have moved on. Someone who booked by phone on Monday receives an invitation to book on Thursday. It's a small mistake, but it shows them that the friendly emails were never written to them in particular.
+### 1. Pick one thing you want people to do
 
-### Step 7. Test the campaign
+Something you could see them do. "Books a visit" is good. "Trusts us more" isn't, because you'd never know, and because it doesn't tell you what the last email should ask for.
 
-Sign up with your own address and set the waits to a few minutes, so you can read the whole series in one sitting. Read all the emails in order on your phone and click every link.
+Only one. If you'd like them to book a visit and also buy the book, every email has two buttons and does half a job.
 
-You'll find broken links and missing names this way, but the more useful discovery is how the emails sound next to each other. You probably wrote them on different days. Read together, you may see that two of them begin with the same sentence or give the same advice. A subscriber who gets them over two weeks would notice that too.
+### 2. Decide what starts it
 
-## Example 1: Drip campaign for a service business
+A download, a trial, a quote, a sign-up at an event. It tells you how far along the person is. Someone who downloads a layout guide has started dreaming. Someone who asks for a price has been dreaming for a year and would like a number, please. The closer they are, the fewer emails you need.
 
-This is the full campaign from Alder & Finch. It starts when someone downloads the garden guide, and the goal is a paid one-hour visit. The form asks for a first name, an email address and one question: "What do you want from your garden?"
+### 3. Write down what people ask
 
-The names, prices and stories are examples, so replace them with your own. We've left the reader's name in, so you can read each email as Lena would.
+This is the step that writes the campaign for you. Go to whoever talks to customers and ask what people want to know before they buy. Don't tidy up the words. At Longway it's these four:
 
-### Email 1: The guide (day 0)
+| What people ask | Becomes |
+|---|---|
+| "Where do I even start?" | Email 1 |
+| "What do people get wrong?" | Email 2 |
+| "Okay, but what does it cost?" | Email 3 |
+| "Have you done one for somebody like us?" | Email 4 |
 
-Lena asked for a guide, so the first email has to deliver it. Anything that stands before the link delays the one thing she wants.
+Add an invitation at the end and you've got five emails. If you only find three questions, send four emails. Nobody has ever wished a company had written to them more often than it had things to say.
 
-:::copy Service campaign, day 0
-**Subject:** Your small garden guide
+It's tempting to start with what *you'd* like to tell them, like how long you've been in business. It didn't come up in the questions. That's your answer.
+
+### 4. Put them in order
+
+Begin with something they can use today. That's what gets the second email opened. Then the harder answers, then somebody else's story, then the invitation.
+
+The one people argue about is the price. Lots of companies leave it until last, or say "it depends" and hope. But everyone's been wondering since the first email, and if you've written three times without mentioning it, they'll assume it's terrible. Put it in the middle. By then they know enough to see what the money's for.
+
+### 5. Choose the waits
+
+It depends on how long people take to make up their minds.
+
+| What you sell | Send on days |
+|---|---|
+| A service or a course | 0, 2, 5, 8, 12 |
+| Software with a 14-day trial | 0, 2, 6, 11 |
+| Something very big | 0, 4, 10, 18, 30 |
+
+The gaps get longer as you go. At the start they're excited, and two emails in three days feels like service. Later they're talking it over at home, and an email every other day is somebody interrupting.
+
+### 6. Decide when it stops
+
+It should stop when somebody:
+
+- does the thing you were hoping for
+- unsubscribes
+- writes back
+- calls, or walks in
+
+Your email tool can handle the first two, as long as the visit gets booked on a form or a page it can see. It can't hear a phone, and most can't tell that you've been writing back and forth with Lena all morning. So one person on your team has to take people out, and it should be the same person who answers them. Otherwise Lena books by phone on Monday and gets a warm invitation to book on Thursday, and now she knows about the robot.
+
+### 7. Send it to yourself
+
+Set the waits to a few minutes and read all of them in a row, on your phone. You'll find the broken link. You'll probably also find that two emails start with the same sentence, because you wrote them on different days. A reader would have noticed.
+
+## Example 1: A Drip Campaign for Something Big and Slow
+
+This is Longway's whole campaign. It starts when somebody downloads the layout guide, and what the company wants is for them to come and visit the workshop. The names, prices and vans are invented, so put in your own.
+
+### Email 1, right away: the guide
+
+She asked for a guide. Give her the guide.
+
+:::copy Van campaign, day 0
+**Subject:** Your van layout guide (and a job for some tape)
 
 Hi Lena,
 
-Here is your guide:
+Here it is:
 
 **[Open the guide]**
 
-Before you draw a plan, do the exercise on page 3. Put a chair outside at breakfast, at noon and at 6 pm, and write down where the sun is each time. This shows you the best place for a seating area.
+Before you read it, try this. Find a roll of masking tape and mark out a rectangle on your living room floor, 6 feet wide and 12 feet long. That's about what you get inside a big van.
 
-Over the next two weeks, I'll send you four more short emails to help you finish your plan.
+Now lie down in it. Then stand up and pretend to make coffee while somebody else gets dressed.
 
-Ros
-Alder & Finch
+You'll learn more from that than from our first ten pages. I'll write four more times over the next two weeks, and then I'll leave you alone.
+
+Dee
+Longway Vans
 :::
 
-After the link, the email suggests one small task. Many people download a guide, plan to read it at the weekend and never open it. A task that only needs a chair gets Lena into her garden the same day, and once she's written down where the sun is, she has begun her plan.
+People download guides and don't open them. Everybody does it. But nearly everybody has tape, and once there's a van on the living room floor, the project has started. It'll be there when her partner gets home, too.
 
-The last paragraph tells her how many emails to expect and for how long. When the next one arrives, she knows why.
+The last line tells her how many emails are coming. When the next one turns up on Saturday, she'll know why.
 
-### Email 2: A common mistake (day 2)
+### Email 2, day 2: the mistake
 
-The second email answers the question "What do people usually get wrong?" It explains one mistake completely, which helps more than a list of ten that each get a sentence.
+One mistake, explained properly. A list of ten would be ten things she'd forget.
 
-:::copy Service campaign, day 2
-**Subject:** Draw the paths before the flower beds
+:::copy Van campaign, day 2
+**Subject:** Please don't buy the van yet
 
 Hi Lena,
 
-Many people plan their flower beds first and fit the paths into the space that's left. The paths then end up too narrow to use comfortably.
+The most expensive thing people do is buy the van first.
 
-We recommend the opposite order:
+It's understandable. There's one for sale nearby, it's a good price, and it's blue. Then they come to us, and we have to tell them that they can't stand up in it, or that the bed they want doesn't fit across.
 
-1. Draw the routes you walk every day, such as from the back door to the shed.
-2. Make the path about four feet wide if two people will use it side by side.
-3. Plan the flower beds around the paths.
+So before you look at a single van:
 
-**[See three path layouts]**
+1. Measure the tallest person who'll be sleeping in it, lying down.
+2. Decide if the bed stays up all day or folds away.
+3. Decide if you need to stand up inside. (You think you don't. Then it rains for three days.)
 
-Ros
-Alder & Finch
+Those three answers will rule out most of the vans for sale, and save you a lot of evenings.
+
+**[Which vans fit which answers]**
+
+Dee
+Longway Vans
 :::
 
-This advice is useful to every reader, including those who never hire the company. You may wonder why a business should give it away. Lena can't yet judge whether Alder & Finch is good at designing gardens. An email that saves her from a path that's too narrow gives her a first piece of evidence, and it gives her a reason to open the next one.
+She can use all of this and never call Longway. That's fine, and it's rather the point. Lena can't judge whether they're good at building campers. She can judge whether they've just stopped her from making a $20,000 mistake.
 
-### Email 3: The price (day 5)
+### Email 3, day 5: the price
 
-Now the series turns to the question that readers have had from the beginning. A garden has no fixed price, and many designers would say so and leave it there. This email shows three finished gardens of the same size instead:
+"It depends" is true and no use to anyone. Three real jobs are better.
 
-:::copy Service campaign, day 5
-**Subject:** What a small garden costs
+:::copy Van campaign, day 5
+**Subject:** What it costs, with three real vans
 
 Hi Lena,
 
-Price is the question we hear most. Here are three gardens we finished recently, each about the size of two parking spaces:
+This is the question everybody has and hardly anyone likes to ask. Here are three we finished this year. None of these prices include the van.
 
-- **$2,400:** gravel, two raised beds, and plants that the owners put in themselves.
-- **$9,500:** a stone terrace, a small tree, lights and full planting.
-- **$21,000:** everything above, plus new drainage and a covered seat.
+- **$14,000.** A bed, a sink, one cupboard, a fan and a light. They did the painting themselves.
+- **$32,000.** A fixed bed, a proper kitchen, a fridge, solar panels and heating. This is the one most people end up near.
+- **$58,000.** All of that, with a shower, a bigger battery and oak everywhere.
 
-Groundwork is the cost that people expect least. Soil, drainage and clearing can take a third of the budget.
+What people forget to plan for is the electrics. They're often a quarter of the bill, and there's nothing to show your friends at the end.
 
-**[Compare the three gardens]**
+**[See all three]**
 
-If you have a budget in mind, reply with the amount and I'll tell you what is possible.
+If you've got a number in mind, reply and tell me. I'll say honestly what it buys.
 
-Ros
-Alder & Finch
+Dee
+Longway Vans
 :::
 
-With three examples, Lena can see what makes the difference. The cheapest garden has gravel, and the owners did the planting. The most expensive one has drainage and a covered seat. She can place her own idea somewhere between them, which she couldn't do with an average.
+Now she can find herself on the list. She couldn't have done that with an average.
 
-Some readers will find even the lowest price too high and leave. This saves time for both sides, since they would have said no after the visit as well. The others can reply with a budget, and that starts a conversation:
+Some people will read this and quietly leave. They'd have left after the visit as well, and you'd both have lost a Saturday. The others write back with a number, which is about the best email you can get. When Lena does, take her out of the campaign. She's talking to Dee now.
 
-:::chat
-Lena: We have about $6,000. Is that enough for a terrace?
-You: Yes, for a small one with a few raised beds, if you do the planting yourselves. Would you like to see a garden we did for a similar budget?
-Lena: Yes, please. That would help us decide.
-:::
+### Email 4, day 8: somebody else's van
 
-Remove Lena from the campaign at this point. A person is now answering her questions, and it would be strange if an automatic email about another client arrived in the middle of that.
+She knows where to start, what to avoid and what it costs. What she doesn't know is if you can do it for people like her. "We have 15 years of experience" won't tell her. A greyhound might.
 
-### Email 4: A client's story (day 8)
-
-The readers who are still here know what to do first, what to avoid and what it costs. What they don't know is whether the company can do it for a garden like theirs. A story about one client answers that better than a list of qualities.
-
-:::copy Service campaign, day 8
-**Subject:** How one garden fits a dining table and a dog run
+:::copy Van campaign, day 8
+**Subject:** The van with two greyhounds in it
 
 Hi Lena,
 
-The Brandts wanted a place to eat outside. Their dog had already worn a track around the edge of the lawn, and they thought they would have to choose between the two.
+Ruth is 66 and wanted to spend the winter by the sea with two greyhounds. Greyhounds are very long. That was the whole design problem.
 
-We turned the track into a bark path and put a table, a small tree and three deep beds in the middle.
+We raised her bed by a foot and made the space under it into two bunks, with the opening facing the heater. It cost her a cupboard. She says she hasn't missed it.
 
-We also made a mistake. We planted the tree a foot too close to the table and had to move it the following fall. Since then, we mark out the furniture before we plant anything.
+We did get one thing wrong. We put the light switch at the height of a greyhound's tail. For the first week, the lights came on at three every morning. We've put switches higher ever since, dog or no dog.
 
-**[See the photos]**
+**[See Ruth's van]**
 
-Ros
-Alder & Finch
+Dee
+Longway Vans
 :::
 
-The Brandts had a problem that many readers will recognize, two wishes that didn't seem to fit into one garden. The email shows how they were combined, so the reader sees how the company thinks.
+Anyone can write "every van is unique to you." Nobody makes up the light switch. (Well, we did. Use a true one, and ask the customer first.) A small thing that went wrong and got fixed makes everything around it easier to believe.
 
-It also admits a mistake. That may look risky in an email that's meant to win customers. But general praise is easy to write, and readers know it. A detail such as moving a tree the following fall is something that only a person who was there would mention, and it makes the rest of the story easier to believe. Use a real client's story, and ask for permission first.
+### Email 5, day 12: the invitation
 
-### Email 5: The invitation (day 12)
+This is the only one that asks for something. After four emails that were useful, nobody minds.
 
-Only the last email asks for something. The reader has had four emails that each gave them something, so a clear offer won't come as a surprise.
-
-:::copy Service campaign, day 12
-**Subject:** Would you like help with your garden plan?
+:::copy Van campaign, day 12
+**Subject:** Come and lie down in one
 
 Hi Lena,
 
-If you'd like a second opinion on your plan, I can visit your garden for an hour. We'll look at the light, discuss the budget, and I'll draw a sketch that you can keep.
+The tape on the floor only gets you so far. If you'd like to try the real thing, come and see us.
 
-The visit costs $120. If you go on to work with us, we take it off the price of the project.
+It takes about an hour. There are usually two or three vans in the workshop at different stages, so you can sit in a finished one and see the wiring in another. Bring your measurements and whoever you'll be traveling with. I'll sketch a layout while you're here, and you can take it home, even if you decide to build it yourself.
 
-I have four mornings available in the next month:
+It doesn't cost anything, and I've got four Saturday mornings left before October:
 
-**[Choose a morning]**
+**[Pick a Saturday]**
 
-If you prefer to do the work yourself, the guide has everything you need. This is the last email in this series.
+If you're going to do it on your own, good. The guide has everything you need, and I'd love to see a photo. This is the last email in the series.
 
-Ros
-Alder & Finch
+Dee
+Longway Vans
 :::
 
-The offer says exactly what happens in the hour, what it costs and what Lena can keep afterward. "Get in touch to find out more" would leave all of that open, and she'd have to write to you to learn what she is agreeing to.
+She knows what'll happen in that hour, what it costs, what to bring and what she'll leave with. Compare it with "Get in touch to discuss your project," where she'd have to write to you to find out what she's writing to you about.
 
-It's also honest about the other possibility. Readers who prefer to do the work themselves are told that they can, and that the emails stop here. They have no reason to feel bad about the company, and next year they may recommend it to a neighbor.
+## Example 2: A Drip Campaign for a Free Trial
 
-## Example 2: Drip campaign for a software trial
+This one's quicker, because there's a clock. Practice Room is a made-up app for music teachers. It keeps the schedule and sends the invoices. There's a 14-day trial, and the company would like people to put in their students and pick the paid plan.
 
-The second example works differently, because the reader is already using the product. Paddock is a made-up app that riding stables use to plan their lessons. It has a 14-day trial, and the goal is for the stable to add its horses and choose a paid plan.
+The other difference is that software can see what people do. Longway has no idea if Lena put tape on the floor. Practice Room knows if somebody has added a student, so it can skip the emails they don't need. On day 2 it checks. If they've added someone, they get nothing until day 6. If they haven't, they get email 2.
 
-Two things change. The first is the time: the trial ends after 14 days whether or not the person has decided, so the series has to fit into it. The second is what you know. A garden company can't see whether Lena has put a chair outside. A software company can see what each user has done in the product, and this means that the campaign can skip the emails a user doesn't need.
-
-Here are three stables on the second day of their trial:
-
-:::board
-title: Day 2 of the trial
-columns: Stable | Horses added | Next email
-Hill Farm (Imani) | 0 | -Email 2, today
-Oak Lane | 6 | +Email 3, on day 6
-Riverside | 1 | +Email 3, on day 6
-pop: flow | One check, two paths | Only Imani needs help getting started
-:::
-
-Oak Lane and Riverside have added horses, so they've understood how to begin. An email that explains it would waste their time. Imani hasn't added any, so she gets the email that helps her start. One check in the workflow makes the difference, and without it, all three would get the same message.
-
-### Email 1: Welcome (day 0)
-
-A planning app is empty when you first open it, and an empty screen looks like a lot of work. The first email makes the beginning smaller:
+### Email 1, right away: start small
 
 :::copy Trial campaign, day 0
-**Subject:** Start with one horse
+**Subject:** Just put in one student
 
 Hi Imani,
 
-Welcome to Paddock. Your 14-day trial starts today.
+Welcome. You've got Practice Room for 14 days, and I'd like you to do almost nothing with it today.
 
-You don't need to set up the whole stable at once. Add one horse and one lesson, which takes about three minutes. The week view will then show you how the app works.
+Add one student. The one who comes on Mondays will do. Put in the time and what you charge.
 
-**[Add my first horse]**
+That's two minutes, and you'll see how the week looks and what their invoice will be at the end of the month. Everything else is more of the same.
 
-If you have a question, reply to this email and I'll help.
+**[Add one student]**
+
+If you get stuck, reply. I teach the cello on Tuesdays, so I'm a bit slow on Tuesdays.
 
 Bryn
-Paddock
+Practice Room
 :::
 
-It asks for one horse and one lesson, so that Imani sees a result on the first day. If it listed everything she could set up, she'd put it off until she had a free afternoon, and the trial might be over by then.
+An empty app looks like homework. Asked to set up 34 students, Imani would wait for a free afternoon, and the trial would be over by the time she got one.
 
-### Email 2: Help for users who haven't started (day 2)
+### Email 2, day 2: let us do it
 
-Send this only to users who haven't added a horse. The usual response at this stage is a tutorial video, on the assumption that the user is stuck. But Imani may understand the product perfectly well. She runs a stable, and typing in the name of every horse and rider takes time that she doesn't have. A video would add to it. So this email offers to do the work:
+Only for people who haven't added anybody. Most companies send a tutorial video here, as if the person hadn't understood. She's understood perfectly well. She just doesn't feel like typing.
 
 :::copy Trial campaign, day 2
-**Subject:** Would you like us to add your horses?
+**Subject:** Send me a photo of your planner
 
 Hi Imani,
 
-Entering every horse and rider takes time, so we can do it for you.
+Typing in 30-odd students is boring, so let me do it.
 
-Send us your list in any format: a spreadsheet, a photo of your whiteboard or a handwritten page. We'll add everything to your account by tomorrow evening.
+Take a photo of your planner, your wall calendar, the back of the envelope, whatever you use. Send it to me and I'll put everyone in by tomorrow night. If I can't read something, I'll ask.
 
-**[Send my list]**
+**[Send a photo]**
 
 Bryn
-Paddock
+Practice Room
 :::
 
-It accepts the list in any format, including a photo of the whiteboard. If it asked for a spreadsheet, Imani would have to make one first, and she'd be back where she started. This offer costs the company some time, but only for the users who would otherwise leave without having tried the product.
+It costs the company a bit of time, for people who'd otherwise have left without ever using it. And notice that it'll take anything. If it asked for a spreadsheet, Imani would have to make the spreadsheet.
 
-### Email 3: The most useful feature (day 6)
+### Email 3, day 6: the worst day
 
-By the sixth day, the user knows the basics. This is the moment to show why the product is worth paying for, and one feature is enough. The best choice is the one that solves the worst day the user can have:
+By now they know the basics, so show them one reason to pay. Choose the feature that rescues their worst day.
 
 :::copy Trial campaign, day 6
-**Subject:** What to do when a horse can't work
+**Subject:** When you wake up with no voice
 
 Hi Imani,
 
-When a horse goes lame, you have to find another one for each of its riders. In Paddock, this takes four steps:
+It's seven in the morning, you've lost your voice, and there are six students coming. Here's what you do in Practice Room:
 
-1. Open the horse and press Rest.
-2. Choose how long it needs to rest.
-3. Review the affected lessons and the horses that suit each rider.
-4. Press Move. Every rider receives a message.
+1. Open today and press **I'm sick**.
+2. Look at the times it suggests for each student. Change any you don't like.
+3. Press **Tell everyone**.
 
-You can try it with a test case. Nothing is sent until you confirm.
+All six families get a message with their new time, and the invoices sort themselves out.
 
-**[Try it with one horse]**
+You can try it now with your one Monday student. Nothing gets sent until you press the last button.
+
+**[Try it]**
 
 Bryn
-Paddock
+Practice Room
 :::
 
-The email begins with a lame horse and riders who need another one. Anyone who runs a stable has had that morning. "Paddock includes automatic rescheduling" would describe the same feature, but the reader would have to work out by herself when she'd need it.
+"Practice Room includes automatic rescheduling" is the same feature, and nobody would've opened it. Every teacher has had this morning.
 
-It also tells her that nothing is sent until she confirms. Without that sentence, she might not dare to try it, in case real riders receive a message.
+The line about nothing being sent matters, too. Without it, she won't dare to press anything.
 
-### Email 4: The end of the trial (day 11)
+### Email 4, day 11: what happens on Monday
 
-As the trial ends, users have practical questions, and some of them are worries. Will I be charged? What happens to everything I've entered? If the email only says "Upgrade now", the worries remain, and the safest thing is to do nothing. This one answers them directly:
+People get nervous at the end of a trial. Will they charge me? Do I lose everything I typed in? If all you say is "Upgrade now," the safest thing to do is nothing.
 
 :::copy Trial campaign, day 11
-**Subject:** Your trial ends on Friday
+**Subject:** Your trial ends on Monday. Here's what happens
 
 Hi Imani,
 
-Your trial ends in three days. Here is what to expect:
+Three days to go. Nothing dramatic will happen, but here it is:
 
-- **Price:** $29 a month for one stable, with unlimited riders.
-- **If you continue:** your account stays as it is.
-- **If you don't:** your account pauses on Friday. We keep your data for 60 days, and you can download it at any time.
+- **If you'd like to keep going:** it's $12 a month, for as many students as you like. Everything stays where it is.
+- **If you wouldn't:** do nothing. We don't have your card, so we can't charge it. Your schedule's locked on Monday, and we keep it for 60 days in case you change your mind. You can download it any time.
 
-**[Continue for $29 a month]**
+**[Keep going for $12 a month]**
 
-If Paddock isn't right for you, could you tell me what was missing? I read every reply.
+If it wasn't for you, would you tell me what was missing? One line's enough. I read them all, except on Tuesdays.
 
 Bryn
-Paddock
+Practice Room
 :::
 
-The question at the end is for the people who won't continue. A few of them will answer, and what they say tells you what to improve in the product or in the emails before this one.
+The question at the end is for people who are leaving. A few will answer, and those few lines are worth more than most surveys. There's a lot more on trial emails in our guide to [email marketing for SaaS](/blog/saas-email-marketing).
 
-For more on trial emails, see our guide to [email marketing for SaaS](/blog/saas-email-marketing).
+## Three Shorter Ones
 
-## More drip campaign ideas
+It doesn't have to be two weeks and five emails. The idea is the same, one goal and one question at a time.
 
-Not every campaign needs two weeks of emails. The same method, one goal and one question for each email, works for shorter ones. Here are three:
+- **After a talk or an event.** Day 1, the slides. Day 4, a proper answer to the best question from the audience. Day 9, "Would you like to talk about yours?"
+- **After a quote.** Day 3, "Anything unclear?" Day 7, a smaller version of the quote, in case it was the price. Day 14, "Shall I close this?" We've got the words for these in our [sales follow-up emails](/blog/sales-follow-up-email).
+- **After a first donation.** Day 1, thank you. Day 14, what it paid for. Day 45, how else they could help. It's slow on purpose. You can't show people what their money did until it's done something.
 
-| Trigger | Emails | Goal |
-|---|---|---|
-| **An event** | Day 1: the slides. Day 4: an answer to a question from the audience. Day 9: an invitation to talk | A conversation |
-| **A quote** | Day 3: offer to answer questions. Day 7: a smaller version of the quote. Day 14: ask whether to close it | A yes or a no |
-| **A first donation** | Day 1: thank you. Day 14: what the donation paid for. Day 45: other ways to help | A second donation |
+## Can AI Write It for You?
 
-The donation campaign takes the longest, and the reason is in its second email. The charity can only report what a donation paid for once the money has been used. If it asked for more on day 5, it would have nothing to show yet.
+It can write the emails. It can't do steps 1 to 6, since it doesn't know what your customers ask or what your last three jobs cost. If you don't tell it, it'll make something up, and it'll sound lovely.
 
-You can find wording for the quote campaign in our [sales follow-up email templates](/blog/sales-follow-up-email).
+So do the thinking and hand it over like this. This is Longway's version:
 
-## How to write a drip campaign with AI
+:::copy Prompt for a drip campaign
+Write an email drip campaign for a company that turns vans into campers.
 
-AI tools can write the emails for you once you've completed steps 1 to 6. They can't replace those steps. An AI tool doesn't know what your customers ask or what your last three projects cost, and if you don't tell it, it has to guess. The result will read well and could belong to any company.
+It starts when: someone downloads our layout guide.
+We'd like them to: book a free Saturday visit to the workshop.
+It stops when: they book.
 
-Your answers from the first six steps are what it needs. This prompt puts them in order, using the garden campaign as the example. Fill in your own and paste it into the AI tool you use:
+One question for each email:
+1. Where do I start?
+2. What do people get wrong?
+3. What does it cost?
+4. Have you done one for somebody like me?
+5. The invitation to visit.
 
-:::copy Drip campaign prompt
-Write an email drip campaign.
+Send on days 0, 2, 5, 8 and 12.
 
-**Trigger:** someone downloads our small garden guide.
-**Goal:** they book a one-hour garden visit for $120.
-**Questions people ask first:** where to begin, common mistakes, the cost, whether we've done gardens like theirs.
-**Emails:** five, on days 0, 2, 5, 8 and 12.
-**Stop when:** they book.
-**Facts you can use:** [your prices, one true client story, your next available dates]
-**Tone:** friendly and practical. Signed by Ros.
+Facts you can use: [three real jobs with their prices, one true customer story, the free Saturdays]
+How we sound: friendly and practical, a bit dry. Signed by Dee.
 
-Use one topic and one button in each email. Show me the plan before you write, and ask me about anything that is missing.
+One topic and one button in each email. Show me the plan before you write anything. If something's missing, ask me. Don't fill it in.
 :::
 
-The last paragraph asks for the plan before the emails. It's much quicker to move a topic or remove an email while it's one line in a list than after five emails have been written. It also asks the AI to tell you what's missing, so that it has another option than making something up.
+The last three sentences save the most time. It's quick to move an email around while it's still one line in a plan.
 
-Check every fact in the result all the same. AI tools can invent prices or client stories. In a single email that would be bad enough, but a drip campaign is automatic, and it would send the same error to every new contact until somebody notices.
+Then check every fact in what comes back. In a single email, an invented price is embarrassing once. In a drip campaign it goes out to every new person until somebody notices, and it could be months.
 
-## Best tools for drip campaigns
+## Which Tool Do You Need?
 
-The limit that matters most for drip campaigns is the number of steps in one automation. Each email is a step, and in some tools each wait may be one as well. Our garden campaign has 5 emails and 4 waits, so it could count as 5 steps or as 9. Check this before you write the emails, because it's frustrating to find out afterward that the last one doesn't fit.
+Check one thing before you write: how many steps fit in one automation. Longway has five emails with four waits between them. Some tools would call that five steps, some would call it nine, and you don't want to find out on email four. We read these on December 22, 2026.
 
-We read these prices on December 22, 2026.
+**[MailerLite](https://www.mailerlite.com/pricing).** The free plan covers 250 people, with up to 5 steps in an automation. A short campaign for a small list costs nothing, so begin here if yours is three or four emails, and look at how it counts the waits.
 
-### Claritia
+**[Mailchimp](https://mailchimp.com/pricing/marketing/).** The Essentials plan, from $13 a month for 500 contacts, stops at 4 steps, so neither five emails nor the waits will fit. Standard starts at $20. It makes sense if your list and your designs are already there, but look up its step limit first.
 
-[Claritia](/platform/email) is our agentic marketing platform for email, social posts and forms. If you paste the prompt above into it, it builds the campaign as a workflow, including the waits and the different paths. When something isn't right, you can change it by asking, for example, "move the price email earlier." The campaign stays a draft until you approve it.
-
-The example below follows up on a report download. After the first email, it splits into two paths, in the same way that Paddock separated the users who had started from those who hadn't:
+**[Claritia](/platform/email).** This is ours. Paste in the prompt above and it builds the whole thing, waits and all, in your colors. "Move the price earlier" is a fine way to change it. If people should split up, like the teachers on day 2, it can do that as well. It stays a draft until you approve it. There's no free plan. After a 30-day trial it's $49 a month for 10,000 emails, and like the others, it can't hear your phone. Somebody still has to take Lena out when she calls.
 
 ![A follow-up drip in Claritia with four emails over five days and a split after the first one](/assets/blog/ui/ui-app-email.webp)
 
-Two limits apply here:
+There are more tools, with their prices at different sizes, in our guide to [email sequence software](/blog/email-sequence-software).
 
-- Claritia can't see a reply in your inbox or a visit booked in another calendar. Someone on your team has to remove those contacts, as described in step 6.
-- There is no free plan. After the 30-day trial, the Growth plan costs $49 a month and includes 10,000 emails.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to draft your campaign, and the form that starts it.
 
-### Mailchimp
+## Is It Working?
 
-Mailchimp calls these campaigns automation flows. The number of steps depends on [the plan](https://mailchimp.com/pricing/marketing/):
+You'll want to know after a week. You can't. If ten people have had the price email and one wrote back, that's 10%, and if the next one writes back too, it's nearly 20%. Wait until about 50 people have been through the whole thing.
 
-- **Essentials:** from $13 a month for 500 contacts, with up to 4 steps in a flow. A 5-email campaign doesn't fit.
-- **Standard:** from $20 a month for 500 contacts. Check the step limit before you choose it.
+Then put the emails next to each other. These are made-up numbers for Longway's first 50:
 
-If you already use Mailchimp, Standard is the plan to consider, since your contacts and designs are there already.
-
-### MailerLite
-
-[MailerLite's free plan](https://www.mailerlite.com/pricing) covers 250 subscribers and automations with up to 5 steps. If waits count as steps, 3 emails would fill it, so look into this before you plan a longer series. For a short campaign and a small list, it costs nothing to try.
-
-For a longer comparison of prices and limits, see our guide to [email sequence software](/blog/email-sequence-software).
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to draft your drip campaign and the form that starts it.
-
-## How to measure a drip campaign
-
-After a week, you'll want to know whether the campaign works. It's too early. If ten people have received the price email and one of them books, that's ten percent, and if the next one also books, the figure nearly doubles. Wait until about 50 people have completed the campaign, so that one or two responses don't change the result so much.
-
-Then compare the emails with each other. You're looking for the one that helps the most and the one where people leave. This example shows the first 50 readers at Alder & Finch, with illustrative numbers. The number who received each email gets smaller, because people who unsubscribe, ask a question or book leave the campaign before the next one.
-
-| Email | Received | Unsubscribed | Asked or booked |
+| Email | Got it | Unsubscribed | Wrote back or booked |
 |---|---|---|---|
 | 1. The guide | 50 | 1 | 2 |
-| 2. A common mistake | 47 | 1 | 1 |
+| 2. The mistake | 47 | 1 | 1 |
 | 3. The price | 45 | 1 | 5 |
-| 4. A client's story | 39 | 5 | 0 |
+| 4. Somebody else's van | 39 | 5 | 0 |
 | 5. The invitation | 34 | 1 | 4 |
 
-In total, 12 of the 50 readers asked a question or booked. The price email had the best result, with 5 responses, which fits what we said earlier: it answers the question that most readers have.
+(Each row is smaller because people who leave, write back or book are out.)
 
-The fourth email needs work. Of the 39 people who received it, 5 unsubscribed and nobody replied. In every other email, only one person left. The numbers tell you where the problem is, but not what it is. The story may be too long, or the garden may be too different from what readers have. Read the email again with both possibilities in mind, choose the one that seems more likely, and change that.
+Twelve of the 50 got in touch, and the price email did the most. That makes sense. It's what they'd been wondering all along.
 
-Change one email at a time. If you rewrite the whole campaign and the results improve, you can't tell which change made the difference, and you may have removed something that worked.
+Something's wrong with number 4, though. Five people left and nobody said a word. The table can tell you where the problem is and not what it is. Perhaps the story's too long. Perhaps most of Lena's fellow readers are young couples, and Ruth and her greyhounds are charming but beside the point. Pick the likelier one, change that, and leave the other four alone. If you rewrite everything at once and it gets better, you won't know why.
 
 ## Conclusion
 
-A drip campaign keeps you in contact with interested people until they're ready to decide. It does this well when each email answers a question that the reader really has, and when the series ends on time. Both depend on the preparation more than on the writing.
+You already know what to write. You say it on the phone every week.
 
-So start with a conversation. Ask your sales or support team which questions they hear before a sale. Those answers are the plan for your first 4 emails, and the fifth is the invitation. If you need a design for them, browse our [email templates](/email-templates).
+So before you open any software, ask whoever talks to your customers for the four questions they hear most. Write one honest answer to each, with a number in it where you can. Then an invitation. If you'd like them to look nice as well, there are designs among our [email templates](/email-templates).
 
-## FAQs about email drip campaigns
+## FAQ
 
 ### What is an email drip campaign?
 
-It's a series of emails, written in advance, that one person receives over days or weeks after an action such as a download or a trial sign-up. All the emails lead to one goal.
+A series of emails that one person gets over days or weeks after doing something, like downloading a guide or starting a trial. They're written ahead of time and all lead to one next step.
 
 ### How many emails should a drip campaign have?
 
-Most campaigns need 4 or 5. Add another email only if it answers another question that your customers ask.
+Four or five for most. Go by how many real questions people have. If there are three, send three and an invitation.
 
 ### How far apart should drip emails be?
 
-Leave 2 to 4 days between emails in a two-week campaign, with longer gaps toward the end. If people take months to decide, send one every week or two.
+Two to four days in a two-week campaign, getting longer as you go. If people take months to decide, every week or two is plenty.
 
-### What is the difference between a drip campaign and email automation?
+### What's the difference between a drip campaign and email automation?
 
-Email automation covers any email that is sent automatically, including a single thank-you message. A drip campaign is one type of automation, with several emails over time. Our [email automation guide](/blog/email-automation) has 9 examples.
+Automation is any email that sends itself, including a single thank-you. A drip campaign is one kind of it, with several emails that lead somewhere. The other kinds are in our guide to [email automation](/blog/email-automation).
 
 ### Do drip campaigns still work?
 
-Yes, if each email is useful by itself and the campaign has a clear end. Campaigns that repeat the same offer in every email tend to lose readers.
+When every email is worth reading by itself and the whole thing ends, yes. When it's the same offer five times in different hats, people leave by the third.
 
-### Can you run a drip campaign for free?
+### Can I run a drip campaign for free?
 
-Yes, with a small list. MailerLite's free plan includes automations for up to 250 subscribers, with a limit of 5 steps in each one.
+With a small list, yes. MailerLite's free plan includes automations for up to 250 people, with 5 steps in each.
