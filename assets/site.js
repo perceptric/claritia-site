@@ -152,10 +152,10 @@
     box.setAttribute("aria-label", "Cookie choices");
     box.innerHTML =
       '<p class="consent__title">Cookies on Claritia</p>' +
-      '<p class="consent__text">We use the cookies the site needs to work. With your OK, we\'ll also use analytics cookies to see which pages help. <span class="consent__later">You can change this any time with Cookie settings at the bottom of the page.</span> <a href="/privacy#cookies">Privacy</a></p>' +
+      '<p class="consent__text">We use the cookies the site needs to work. With your OK, we\'ll also use cookies to see which pages help and to remember who recommended us. <span class="consent__later">You can change this any time with Cookie settings at the bottom of the page.</span> <a href="/privacy#cookies">Privacy</a></p>' +
       '<div class="consent__choices"' + (showChoices ? "" : " hidden") + '>' +
         '<label class="consent__row"><span><b>Needed</b><small>Keeps the site working and remembers this choice. Always on.</small></span><input type="checkbox" checked disabled></label>' +
-        '<label class="consent__row"><span><b>Analytics</b><small>Counts visits and clicks so we can improve the site. Nothing is sold.</small></span><input type="checkbox" id="consent-analytics"' + (now.analytics ? " checked" : "") + '></label>' +
+        '<label class="consent__row"><span><b>Analytics</b><small>Counts visits and clicks so we can improve the site, and remembers who recommended us. Nothing is sold.</small></span><input type="checkbox" id="consent-analytics"' + (now.analytics ? " checked" : "") + '></label>' +
       '</div>' +
       '<div class="consent__actions">' +
         '<button type="button" class="btn btn--outline" data-c="reject">Reject all</button>' +
@@ -350,4 +350,38 @@
     });
     band.addEventListener("pointerleave", function () { tx = 0; ty = 0; kick(); });
   }
+})();
+
+// The affiliate who sent this visitor (?via=anna). Remembered for 60 days only after they accept cookies, and forgotten when
+// they say no. Until then the name only travels along in links to our own pages, so signing up on this visit still counts.
+(function () {
+  var ROOT = "tryclaritia.com", DAYS = 60;
+  var via = (new URLSearchParams(location.search).get("via") || "").toLowerCase();
+  if (!/^[a-z0-9][a-z0-9-]{1,29}$/.test(via)) via = "";
+  // true after a yes, false after a no, null before they answer.
+  function answer() { var c = window.claritiaConsent && window.claritiaConsent.get(); return c ? !!c.analytics : null; }
+  function put(name, seconds) {
+    var ours = location.hostname === ROOT || location.hostname.slice(-ROOT.length - 1) === "." + ROOT;
+    document.cookie = "aff_ref=" + name + "; Max-Age=" + seconds + "; Path=/; SameSite=Lax" + (ours ? "; Domain=." + ROOT : "") + (location.protocol === "https:" ? "; Secure" : "");
+  }
+  function kept() { return /(?:^|;\s*)aff_ref=[^;]/.test(document.cookie); }
+  function keep() {
+    var yes = answer();
+    if (yes && via) put(via, DAYS * 86400);
+    if (yes === false && kept()) put("", 0);
+  }
+  keep();
+  function onClick(e) {
+    setTimeout(keep, 0); // this click may be the one on "Accept"
+    var a = via && !kept() && e.target.closest && e.target.closest("a[href]");
+    if (!a || a.getAttribute("href").charAt(0) === "#") return;
+    var u;
+    try { u = new URL(a.href, location.href); } catch (err) { return; }
+    var ours = u.hostname === location.hostname || u.hostname === ROOT || u.hostname.slice(-ROOT.length - 1) === "." + ROOT;
+    if (!ours || !/^https?:$/.test(u.protocol) || u.searchParams.has("via")) return;
+    u.searchParams.set("via", via);
+    a.href = u.href;
+  }
+  document.addEventListener("click", onClick, true);
+  document.addEventListener("auxclick", onClick, true);
 })();

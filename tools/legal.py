@@ -185,7 +185,7 @@ Depending on where you live, you can ask to see, correct, delete or export your 
 
 ## Cookies
 
-This website sets one cookie of its own, `cl_consent`, which remembers your cookie choice for 12 months. Analytics tools only load after you say yes, and you can change your answer any time with Cookie settings at the bottom of every page. The Claritia app uses your browser's storage to keep you signed in and remember your choices. We do not use advertising cookies.
+This website always sets one cookie of its own, `cl_consent`, which remembers your cookie choice for 12 months. If you accept and you came from a partner's link, a cookie named aff_ref also remembers which partner recommended us, for up to 60 days, so we can pay them. The app keeps the same cookie for a day while you sign up, then saves the partner's name with your new workspace. Analytics tools only load after you say yes, and you can change your answer any time with Cookie settings at the bottom of every page. The Claritia app uses your browser's storage to keep you signed in and remember your choices. We do not use advertising cookies.
 
 ## Security
 
