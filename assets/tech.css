@@ -1,0 +1,110 @@
+/* The technical look, on every page: a drawn frame with crosses at its corners, light serif headlines, mono labels, dotted
+   and dithered green, squarer cards. Imported at the top of site.css. The colors are the tokens in site.css.
+   Every rule starts with "html body" so it wins over the page stylesheets that load after it. The app windows, the form
+   and email templates and the pictures keep their own look: don't style them here. Fonts are OFL, latin only. */
+@font-face { font-family: "Newsreader"; font-weight: 300 500; font-display: swap; src: url("/assets/fonts/newsreader-latin.woff2") format("woff2"); }
+@font-face { font-family: "IBM Plex Mono"; font-weight: 400; font-display: swap; src: url("/assets/fonts/plex-mono-latin-400.woff2") format("woff2"); }
+@font-face { font-family: "IBM Plex Mono"; font-weight: 500; font-display: swap; src: url("/assets/fonts/plex-mono-latin-500.woff2") format("woff2"); }
+
+html:root {
+  --serif: "Newsreader", Georgia, "Times New Roman", serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  /* The frame: 1400px at most, 24px from the edges of a smaller screen */
+  --tx-gap: 24px;
+  --tx-w: min(1400px, calc(100% - 2 * var(--tx-gap)));
+  --tx-l: max(var(--tx-gap), calc(50% - 700px));
+  --tx-line: #e4e5de;
+  --tx-r: 6px;
+  --tx-rails: linear-gradient(var(--tx-line), var(--tx-line)) var(--tx-l) 0 / 1px 100% no-repeat, linear-gradient(var(--tx-line), var(--tx-line)) calc(100% - var(--tx-l)) 0 / 1px 100% no-repeat;
+  --tx-cross: linear-gradient(var(--ink), var(--ink)) 5px 0 / 1px 11px no-repeat, linear-gradient(var(--ink), var(--ink)) 0 5px / 11px 1px no-repeat, linear-gradient(var(--ink), var(--ink)) calc(100% - 5px) 0 / 1px 11px no-repeat, linear-gradient(var(--ink), var(--ink)) 100% 5px / 11px 1px no-repeat;
+  --tx-dots: radial-gradient(circle at 1px 1px, rgba(12, 140, 94, .2) .8px, transparent 1px) 0 0 / 7px 7px;
+}
+@media (max-width: 760px) { html:root { --tx-gap: 8px; } }
+
+/* ---------- The frame ---------- */
+html body main#main { background: var(--tx-rails); }
+html body main :is(.sp-sec, .sp-stack, .sp-strip, .rc-bandwrap, .section, .tgal, .pd-sec, .pr-sec):not(.frame *) { position: relative; border-top: 1px solid var(--tx-line); border-bottom: 0; background-image: linear-gradient(var(--tx-line), var(--tx-line)), linear-gradient(var(--tx-line), var(--tx-line)); background-position: var(--tx-l) 0, calc(100% - var(--tx-l)) 0; background-size: 1px 100%; background-repeat: no-repeat; }
+html body main :is(.sp-sec, .sp-stack, .sp-strip, .rc-bandwrap, .section, .tgal, .pd-sec, .pr-sec):not(.frame *)::before,
+html body .site-header__bar::after { content: ""; position: absolute; z-index: 2; left: calc(var(--tx-l) - 5px); right: calc(var(--tx-l) - 5px); height: 11px; background: var(--tx-cross); pointer-events: none; }
+html body main :is(.sp-sec, .sp-stack, .sp-strip, .rc-bandwrap, .section, .tgal, .pd-sec, .pr-sec):not(.frame *)::before { top: -6px; }
+
+/* ---------- Header: a bar across the page, on the frame ---------- */
+html body .site-header { padding: 0; }
+html body .site-header__bar { top: 0; max-width: none; min-height: 68px; padding: 8px calc(var(--tx-l) + 24px); border-radius: 0; border-bottom: 1px solid var(--tx-line); background: rgba(255, 255, 255, .92); box-shadow: none; }
+html body .site-header__bar::after { bottom: -6px; }
+html body .nav__panel { border-radius: var(--tx-r); }
+html body :is(.menu-head b, .sheet__label) { font-family: var(--mono); font-weight: 400; }
+
+/* ---------- Headlines ---------- */
+html body :is(.sp-h1, .sp-h2, .sp-h3, .sp-hx, .display, .h2, .pr-h, .rc-band h2, .rc-ba h3, .rc-card h3, .rc-scenes__l h3, .su-t h3, .sp-post h3, .sp-plan h3, .sp-step__h, .sp-dsay, .own__h, .own-bar__h, .bl-card__h, .bl-post h1, .bl-body > h2, .bl-body > h3, .bl-more h2, .ix-kind h2, .pg-ipane h3, .legal h2) { font-family: var(--serif); font-weight: 350; letter-spacing: -.025em; }
+html body :is(.rc-card h3, .rc-scenes__l h3, .sp-post h3, .sp-plan h3, .bl-card__h) { font-size: 24px; line-height: 29px; letter-spacing: -.015em; }
+html body .bl-card--big .bl-card__h { font-size: 40px; line-height: 1.1; letter-spacing: -.025em; }
+html body .su-t h3 { font-size: 22px; letter-spacing: -.012em; }
+html body :is(.sp-plan__price b, .plan__price b) { font-family: var(--serif); font-weight: 350; font-size: 46px; line-height: 46px; letter-spacing: -.03em; }
+html body .plan__top b { font-family: var(--serif); font-size: 22px; font-weight: 400; letter-spacing: -.015em; }
+@media (min-width: 761px) {
+  html body .sp-hero .sp-h1 { font-size: 68px; line-height: 72px; }
+  html body :is(.sp-h2, .h2) { font-size: 50px; line-height: 54px; }
+  html body .pr-h { font-size: 42px; line-height: 46px; }
+  html body .rc-band h2 { font-size: clamp(38px, 4.4vw, 62px); }
+}
+
+/* ---------- Mono: labels, notes, small print ---------- */
+html body :is(.eyebrow, .sp-label, .pr-label, .sp-pill, .sp-note, .rc-ba__l, .rc-scenes__d, .rc-note small, .rc-credit, .sp-plan__top, .sp-plan__price span, .plan__price small, .sp-post__by, .sp-strip p, .site-footer__col h2, .site-footer__base, .tcrumb, .ix-crumb, .bl-crumb, .bl-toc b, .tcard__meta, .bl-body code) { font-family: var(--mono); letter-spacing: 0; }
+html body :is(.eyebrow, .sp-label, .pr-label, .rc-ba__l, .rc-scenes__d) { font-weight: 400; }
+html body .rc-note small { font-size: 11.5px; }
+html body .sp-pill { font-size: 12.5px; }
+html body :is(.eyebrow, .rc-ba__l, .sp-pill__tag, .sp-plan__top) { border-radius: 2px; }
+
+/* ---------- Buttons stay pills; the dark one turns green ---------- */
+@media (hover: hover) { html body .btn--primary:hover { background: var(--green-strong); box-shadow: var(--sh-green); } }
+
+/* ---------- Hero: dots, with green crosses rising from below ---------- */
+html body .sp-hero { background: var(--tx-rails), linear-gradient(180deg, #e6f5ee 0, var(--green-50) 420px, var(--surface) 900px); }
+html body .rc-floor { perspective: none; background: url("/assets/art/plus-green.svg") 50% 100% repeat-x, var(--tx-dots); -webkit-mask: var(--tx-clear); mask: var(--tx-clear); --tx-clear: radial-gradient(ellipse 460px 300px at 50% 400px, transparent 72%, #000); }
+html body .rc-floor > div { display: none; }
+/* The headline, the lead and the buttons keep clear ground */
+html body .rc-hero .rc-floor { height: 100%; --tx-clear: radial-gradient(ellipse 34% 46% at 50% 52%, transparent 80%, #000); }
+html body .sp-h1 :is(.sp-green.sp-rot, .rc-tone) { border-radius: 3px; background: radial-gradient(circle at 1px 1px, rgba(255, 255, 255, .2) .7px, transparent .9px) 0 0 / 4px 4px, var(--green-strong); }
+html body .sp-h1 .sp-rot__w + .sp-rot__w { margin-left: .22em; } /* a table drops the space between the two words */
+html body .sp-h1 .sp-green.sp-rot { display: table; } /* its own line, still as wide as its words when recook.js measures it */
+@media (min-width: 761px) and (max-width: 1240px) { html body .sp-h1 .rc-tone { font-size: min(1em, calc((min(780px, 100vw - 48px) - 44px) / (var(--n) * .47))); } }
+@media (min-width: 761px) { html body .sp-h1 :is(.sp-green.sp-rot, .rc-tone) { padding: 8px 20px 2px; } html body .sp-h1 .sp-green.sp-rot { min-height: 0; } }
+html body :is(.rc-ph > img, .rc-end img) { border-radius: var(--tx-r); }
+html body .rc-ph > img { box-shadow: 0 0 0 1px rgba(8, 100, 68, .14); }
+html body .rc-note { border-radius: 4px; }
+html body :is(.rc-note__i, .rc-note__l img) { border-radius: 2px; }
+@media (min-width: 1241px) { html body .rc-side--l { left: var(--tx-l); } html body .rc-side--r { right: var(--tx-l); } html body .rc-side { margin: 0 20px; } }
+
+/* ---------- Cards and panels ---------- */
+html body :is(.sp-demo, .rc-ba .sp-diffbox, .rc-one, .sp-plan, .plan, .sp-planx p, .sp-posts, .pg-ind, .qa details, .bl-card__img, .own, .consent, .sp-box, .sp-shot, .sp-chatwin, .sp-term, .pg-cmp-wrap, .pg-anim, .pg-wk__s, .pg-facts, .pg-link, .pg-ishot, .pg-ba li, .pg-who__c, .pd-app, .ix-vis, .cn-acct span, .cn-tabs, .cn-know, .tbuild, .tscenes li, .tbrand__pic, .eway, .wrun li, .wset__card, .pr-pic, .rc-st, .bl-stage, .bl-v-figure__d, .bl-v-scene, .bl-v-steps, .bl-v-stats, .bl-v-side, .bl-ban, .bl-cover, .bl-cover img) { border-radius: var(--tx-r); }
+html body .iv-secs .rc-live .rc-st { border-radius: var(--tx-r); }
+html body .pg-itabs-w { border-radius: var(--tx-r) var(--tx-r) 0 0; }
+html body :is(.rc-cover, .rc-card__p, .sp-dtabw, .sp-dtab__ic, .sp-dtab__go, .rc-five span, .sp-plan__ic, .itile, .su-t > i) { border-radius: 3px; }
+html body .sp-demo { box-shadow: 0 0 0 1px var(--tx-line), 0 1px 2px rgba(0, 0, 0, .05); }
+/* Cards that sit together share their lines, like cells in a table */
+html body :is(.su-g, .rc-cards, .rc-scenes__l) { gap: 1px; background: var(--tx-line); box-shadow: 0 0 0 1px var(--tx-line); }
+html body .su-g { width: var(--tx-w); }
+html body :is(.su-c, .rc-card, .rc-scenes__l li) { border-radius: 0; box-shadow: none; }
+html body .rc-card:hover { transform: none; box-shadow: inset 0 0 0 1px var(--green); }
+html body :is(.su-c, .rc-card):focus-visible { box-shadow: var(--sh-focus); z-index: 1; }
+html body .rc-scenes__l li { background: var(--tx-dots), var(--green-50); }
+/* The open question and the picked step carry a dashed green tick */
+html body .sp-faq__i { position: relative; }
+html body .sp-faq__i.is-open::before { content: ""; position: absolute; left: -16px; top: 0; bottom: 0; width: 4px; background: repeating-linear-gradient(var(--green) 0 4px, transparent 4px 6px); }
+
+/* ---------- The green band and the end: from rail to rail ---------- */
+html body .rc-bandwrap { padding: 0; }
+html body .rc-band { width: var(--tx-w); border-radius: 0; background: url("/assets/art/plus-light.svg") 0 100% repeat-x, var(--green-strong); }
+html body .rc-band__t { background: linear-gradient(90deg, var(--green-strong) 55%, transparent); }
+html body .rc-ask { border-radius: var(--tx-r); }
+html body .rc-ask__b { border-radius: 3px; }
+html body .sp-endsec { padding: 0; }
+html body .sp-end { width: var(--tx-w); margin: 0 auto; border-radius: 0; background-image: url("/assets/art/plus-light.svg"), radial-gradient(55% 70% at 50% 30%, rgba(12, 140, 94, .34), transparent 70%); background-position: 50% 100%, 0 0; background-repeat: repeat-x, no-repeat; }
+html body .sp-endsec > .sp-frame:has(> .sp-end) { width: 100%; }
+@media (max-width: 960px) { html body .sp-end { background-image: none; } }
+html body .sp-end__t { background: radial-gradient(closest-side, var(--dark) 78%, transparent); }
+@media (min-width: 961px) { html body .sp-end__t { padding: 0 90px; } }
+html body .sp-endstats { border-radius: 3px; background: var(--dark); }
+html body :is(.rc-end--l, .rc-end--r), html body .sp-end:hover :is(.rc-end--l, .rc-end--r) { rotate: none; }
+html body .site-footer__frame { width: var(--tx-w); }

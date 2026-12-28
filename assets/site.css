@@ -4,6 +4,8 @@
    accent (about 5% of a view). The template gallery adds assets/forms.css. Everything reads without JavaScript and
    every animation stops under reduced motion. */
 
+@import url("/assets/tech.css");
+
 :root {
   /* Page and surfaces */
   --bg: #fafaf5;

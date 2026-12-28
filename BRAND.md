@@ -4,6 +4,16 @@
 token, component and rule, is the Claritia design system: https://claude.ai/artifact/2ZKbX3ATfS3Fr7LnEVTUkA. This
 file is the short version for the site. The tokens live at the top of `assets/site.css`.
 
+## The technical look (28 December 2026)
+
+`assets/tech.css` sits on top of everything below, and where the two differ it wins. The colors haven't changed.
+
+- **Frame:** 1px rails, 1400px apart at most, with a line and small black crosses where sections meet. The header is a full-width bar on it.
+- **Type:** headlines, card titles and prices are Newsreader at 350. Labels, notes, dates and small print are IBM Plex Mono. Body text and buttons stay Inter.
+- **Texture:** 7px dots, and green crosses that rise from the bottom of a section (`assets/art/plus-green.svg`, `plus-light.svg`). Never behind words.
+- **Shape:** cards and photos 6px, small tiles and tags 2 to 4px, buttons still pills. Cards that sit together share their lines.
+- App windows, templates and pictures keep the app's own look.
+
 ## The look
 
 Calm. A warm off-white page between two thin rails, white surfaces lifted by soft ring shadows, Inter for every word
