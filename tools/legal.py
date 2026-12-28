@@ -230,6 +230,7 @@ Don't use Claritia to:
 
 - send spam or messages people did not agree to receive;
 - break the law or anyone's rights, including privacy and anti-spam laws;
+- make, store or share sexual or intimate images of anyone, real or AI-made, above all without their consent, or any sexual content involving minors;
 - upload malware or try to break into the service or other accounts;
 - resell or copy the service without our written permission.
 
