@@ -364,7 +364,7 @@ def page():
 </div>
 
 {cta()}"""
-    title = "Pricing and Plans, Free for 30 Days"
+    title = "Pricing and Plans, Free for 14 Days"
     desc = "Start with a 14-day free trial. Growth $49, Pro $149 and Scale $399 a month, with unlimited teammates, forms and social on every plan. Add email packs as you grow."
     return shell.head(title, desc, "/pricing", STYLE) + "\n" + shell.body(sample.ICONS + main)
 
