@@ -550,5 +550,28 @@
     "name": "Meta Business Suite",
     "home": "https://www.facebook.com/business/tools/meta-business-suite",
     "pricing": "https://www.facebook.com/business/tools/meta-business-suite"
+  },
+  "iconosquare": {
+    "name": "Iconosquare",
+    "home": "https://www.iconosquare.com/",
+    "pricing": "https://www.iconosquare.com/plans-and-pricing",
+    "shot": false
+  },
+  "socialinsider": {
+    "name": "Socialinsider",
+    "home": "https://www.socialinsider.io/",
+    "pricing": "https://www.socialinsider.io/pricing",
+    "shot": false
+  },
+  "dashthis": {
+    "name": "DashThis",
+    "home": "https://dashthis.com/",
+    "pricing": "https://dashthis.com/pricing/"
+  },
+  "chatgpt": {
+    "name": "ChatGPT",
+    "home": "https://chatgpt.com/",
+    "pricing": "https://chatgpt.com/pricing/",
+    "shot": false
   }
 }
