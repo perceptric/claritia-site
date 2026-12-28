@@ -1,5 +1,5 @@
 # Carrd
-Read December 22, 2026 · Sources: https://carrd.com/pro
+Read December 22, 2026 · Sources: https://carrd.co/docs/pro/plans
 Raw: carrd.txt
 
 **What it is:** A simple website builder. This source covers its paid Pro plans.

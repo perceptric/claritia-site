@@ -573,5 +573,95 @@
     "home": "https://chatgpt.com/",
     "pricing": "https://chatgpt.com/pricing/",
     "shot": false
+  },
+  "zoho-survey": {
+    "name": "Zoho Survey",
+    "home": "https://www.zoho.com/survey/",
+    "pricing": "https://www.zoho.com/survey/pricing.html",
+    "shot": false
+  },
+  "seguno": {
+    "name": "Seguno",
+    "home": "https://www.seguno.com/",
+    "pricing": "https://apps.shopify.com/seguno",
+    "shot": false
+  },
+  "landingi": {
+    "name": "Landingi",
+    "home": "https://landingi.com/",
+    "pricing": "https://landingi.com/pricing/",
+    "shot": false
+  },
+  "getsitecontrol": {
+    "name": "Getsitecontrol",
+    "home": "https://getsitecontrol.com/",
+    "pricing": "https://getsitecontrol.com/pricing/",
+    "shot": false
+  },
+  "poptin": {
+    "name": "Poptin",
+    "home": "https://www.poptin.com/",
+    "pricing": "https://www.poptin.com/pricing/",
+    "shot": false
+  },
+  "optimonk": {
+    "name": "OptiMonk",
+    "home": "https://www.optimonk.com/",
+    "pricing": "https://www.optimonk.com/pricing",
+    "shot": false
+  },
+  "popupsmart": {
+    "name": "Popupsmart",
+    "home": "https://popupsmart.com/",
+    "pricing": "https://popupsmart.com/pricing",
+    "shot": false
+  },
+  "popup-maker": {
+    "name": "Popup Maker",
+    "home": "https://wppopupmaker.com/",
+    "pricing": "https://wppopupmaker.com/pricing/",
+    "shot": false
+  },
+  "eventbrite": {
+    "name": "Eventbrite",
+    "home": "https://www.eventbrite.com/",
+    "pricing": "https://www.eventbrite.com/organizer/pricing/",
+    "shot": false
+  },
+  "luma": {
+    "name": "Luma",
+    "home": "https://luma.com/",
+    "pricing": "https://luma.com/pricing",
+    "shot": false
+  },
+  "ticket-tailor": {
+    "name": "Ticket Tailor",
+    "home": "https://www.tickettailor.com/en-us",
+    "pricing": "https://www.tickettailor.com/en-us/pricing",
+    "shot": false
+  },
+  "humanitix": {
+    "name": "Humanitix",
+    "home": "https://humanitix.com/us",
+    "pricing": "https://humanitix.com/us/pricing",
+    "shot": false
+  },
+  "rsvpify": {
+    "name": "RSVPify",
+    "home": "https://rsvpify.com/",
+    "pricing": "https://rsvpify.com/pricing/",
+    "shot": false
+  },
+  "surveyplanet": {
+    "name": "SurveyPlanet",
+    "home": "https://surveyplanet.com/",
+    "pricing": "https://surveyplanet.com/pricing-features",
+    "shot": false
+  },
+  "qualtrics": {
+    "name": "Qualtrics",
+    "home": "https://www.qualtrics.com/",
+    "pricing": "https://www.qualtrics.com/pricing/",
+    "shot": false
   }
 }

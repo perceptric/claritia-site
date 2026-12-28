@@ -328,7 +328,7 @@ The first line is the only reason Ana opened it, so it goes first. The last part
 
 Maybe your email tool is fine and it's only the page you want to pay less for. Then you don't need any of the above.
 
-[Carrd](https://carrd.com/pro) is $19 a year for ten small sites, with forms and your own domain. Not a month. A year. Its forms connect to MailerLite, Mailchimp, Kit, Klaviyo and others. For one page that doesn't change much, we can't think of a reason to pay more.
+[Carrd](https://carrd.co/docs/pro/plans) is $19 a year for ten small sites, with forms and your own domain. Not a month. A year. Its forms connect to MailerLite, Mailchimp, Kit, Klaviyo and others. For one page that doesn't change much, we can't think of a reason to pay more.
 
 [Instapage](https://instapage.com/lp) is at the other end, from $79 a month billed yearly. It's for teams with a lot of ads who want a matching page for each one, so it goes after Leadpages at the thing Leadpages does best. If ads aren't a serious line in your budget, you don't need it.
 
