@@ -49,6 +49,10 @@ html body .plan__top b { font-family: var(--serif); font-size: 22px; font-weight
   html body .rc-band h2 { font-size: clamp(38px, 4.4vw, 62px); }
 }
 
+/* A logo inside a headline sits on the line with its word */
+html body .sp-word { align-items: baseline; }
+html body .sp-word img { transform: translateY(.1em); }
+
 /* ---------- Mono: labels, notes, small print ---------- */
 html body :is(.eyebrow, .sp-label, .pr-label, .sp-pill, .sp-note, .rc-ba__l, .rc-scenes__d, .rc-note small, .rc-credit, .sp-plan__top, .sp-plan__price span, .plan__price small, .sp-post__by, .sp-strip p, .site-footer__col h2, .site-footer__base, .tcrumb, .ix-crumb, .bl-crumb, .bl-toc b, .tcard__meta, .bl-body code) { font-family: var(--mono); letter-spacing: 0; }
 html body :is(.eyebrow, .sp-label, .pr-label, .rc-ba__l, .rc-scenes__d) { font-weight: 400; }
