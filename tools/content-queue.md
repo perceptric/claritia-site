@@ -4,7 +4,9 @@ Made on December 27, 2026. Best-of articles come first, there are no “vs” or
 
 Searches are US Google searches a month and difficulty runs from 0 to 100, both from December 18, 2026. “Not checked” means the topic is new and nobody has looked up its searches yet.
 
-## To write: 16 best-of articles
+## Written, not scheduled yet: 16 best-of articles
+
+Written and checked on December 28, 2026, in `blog/drafts/`. They go live only once the owner says so and they're in `tools/blog-schedule.txt`. Their prices were read between December 22 and 28, so read them again before any that go out more than 30 days later.
 
 | # | Article | Keyword | Searches | Difficulty |
 |---|---|---|---|---|
@@ -25,7 +27,9 @@ Searches are US Google searches a month and difficulty runs from 0 to 100, both 
 | 15 | 7 Best Event Registration Form Builders | event registration form builder | not checked | – |
 | 16 | 8 Best Online Survey Tools | online survey tools | not checked | – |
 
-## To write: 45 TOFU articles
+## Written, not scheduled yet: 45 TOFU articles
+
+Also written and checked on December 28, 2026. “Social Media Holidays 2027” is worded for the last days of January, and the Black Friday article is meant for September.
 
 | # | Article | Keyword | Searches | Difficulty |
 |---|---|---|---|---|
