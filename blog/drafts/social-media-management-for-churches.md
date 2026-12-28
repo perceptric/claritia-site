@@ -1,407 +1,277 @@
 ---
 title: Social Media Management for Churches: Posts and Tools (2027)
-description: Run your church's social media with a few volunteers. Get a week of posts, clear roles, photo permission wording and tools from free to $49 a month.
+description: How to run your church's social media with a few volunteers: what to post, a two-hour week, photo permission, prayer requests and free or low-cost tools.
 category: Social
 kind: social
 date: 2027-02-08
 ---
 
-Social media management for a church means planning posts, checking them, asking permission for photos and answering messages. Volunteers usually do this work, around their own jobs and families, so it has to fit into a small amount of time. It can. Three people, one shared calendar and about two hours a week between them is enough.
+Before somebody visits your church, there's a good chance they'll visit its Facebook page. They'll do it on a Saturday night, on the couch, half thinking about it. And what they'll find there is a flyer for a potluck in June.
 
-The usual problem isn't a lack of ideas. It's that one willing person ends up with all of it. They hold the password, take the photos, write the captions and answer the messages. Then they're ill for two weeks, or they move away, and the page stops. A visitor who looks you up that month finds a last post from the summer and wonders whether the church is still open.
+You can't really blame anyone. The page belongs to whoever said yes to it, and that person also does the coffee, and has a job, and had a hard year. Everybody means to post more. Then it's Sunday again.
 
-This guide shows how to share the work so that this doesn't happen. It begins with who reads your page and what to post for them, and then gives you a weekly plan and four small roles for volunteers. After that, it covers the parts that need the most care in a church: photos, prayer requests and hard comments. The last sections compare tools, from free to $49 a month, and explain how to plan for Easter and Christmas and how to tell whether the page is helping.
+Keeping a church page alive doesn't take a communications department. It takes about two hours a week, as long as those hours aren't all the same person's. This guide goes through what to post, who does what, how to handle photos and prayer requests, and which tools are worth paying for (often none of them).
 
-If you have no page yet, start with Facebook for the people you already know. Add Instagram if younger families use it. Two networks are plenty for a small team.
+To manage social media for a church, post two to five short things a week, split the work between three or four volunteers, and have one trusted person read everything before it goes out. Get a yes before you share anyone's photo, and a written yes from a parent for every child.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to let every volunteer help with posts, with nothing published until you say yes.
+- Write at least one post a week for somebody who's never been.
+- Always have two people who can get into each account.
+- If you're only on Facebook and Instagram, Meta's free tool will probably do.
 
-## Key takeaways
+## Who's Looking at Your Page
 
-- Write for the visitor who is nervous about walking in, as well as for regular members.
-- Give each volunteer one small job. Someone who only sends photos is a full part of the team.
-- Get a yes before you share anyone's picture, and a parent's or guardian's written yes for every child.
-- Ask before you post a prayer request, even a kind one.
-- Free tools cover most small churches. Pay for one when several people post, or when you also send a weekly email.
+It's natural to write for the people who like your posts. They're lovely, and they were coming on Sunday anyway.
 
-## Who reads a church's social media posts
+But there are two other groups, and they're quiet. Some people used to come and stopped, for a reason you may never hear. They read for months without a word. A photo with a few faces they remember tells them they'd still be welcome, without anyone having to phone.
 
-It's natural to write for the people you see on Sunday, because they're the ones who like and comment. But they are only one of three groups who read your page, and each group wants something different.
-
-**People who already come** want to know what's on. They check whether the hall is open on Thursday, or whether the potluck moved. A short, clear notice is all they need.
-
-**People who used to come** often read for months without commenting, so you may not know they're there. They aren't looking for information. A friendly photo with faces they remember tells them they would still be welcome.
-
-**People who have never been** have the most practical questions, and they rarely ask them out loud. Walking into a church for the first time can be uncomfortable, because everyone else seems to know what to do. Before they come, they usually wonder:
+And then there are people who've never been. They have questions they'd feel silly asking:
 
 - What do I wear?
 - Where do I park?
-- What will my kids do for an hour?
-- Will anyone make me stand up?
+- What happens with my kids?
+- Will somebody make me stand up and say my name?
 
-These questions can seem too small to post about if you've been coming for years. To a visitor, they can be the difference between coming and staying at home. Now and then, someone does ask one. A direct, warm answer helps that person, and it also shows you what others are wondering in silence:
+If you've been going to the same church for twenty years, none of this looks like news. To someone sitting in a car outside, wondering whether to go in, it's the only thing they want to know. So if you only have the energy for one post this week, answer one of those four.
 
-:::chat
-Hannah: This might be a silly question. Will anyone make me stand up on Sunday?
-You: Not silly at all, and no, they won't. You can sit at the back and leave whenever you like.
-Hannah: Oh good. Then I might come.
-:::
+## What to Post
 
-A page written only for members slowly becomes a notice board, full of names and events that mean nothing to a stranger. You don't have to change everything to prevent that. One post a week that helps a first-time visitor is enough, and most of your posts can answer one question: "What would it be like if I came?"
+The best church posts are small things that already happened. You don't need a designer, or a verse on a picture of a sunrise. You need somebody who notices that Ruth has been in the kitchen since seven.
 
-## What to post on a church's social media
+Here are eight kinds of post with a caption for each. The people in them are made up, so put yours in.
 
-Post the small, true things that already happen in your building. Many volunteers believe they need designed graphics or a clever idea, and they put off posting because they have neither. Very little of what works needs designing. It needs someone to notice what happened that week and write it down.
-
-Here are eight ideas, each with a caption to adapt:
-
-| Idea | Example caption |
+| Post | Caption to start from |
 |---|---|
-| Answer a first-timer's question | "What should I wear?" Whatever you'd wear to a friend's house for lunch. You'll see jeans, and you'll see Arthur's bow ties. |
-| Show someone serving | Every Saturday, Ruth opens the kitchen at 7 so the soup's ready by noon. Say thank you if you see her. |
-| Share one thought from Sunday | One line to carry into your week: you can be tired and still be faithful. |
-| Invite people to one thing | Family supper is Wednesday at 6. It's chili, it's free, and nobody will ask you to join a committee. |
-| Say what a gift did | Your coats reached 62 children last week. Two of them were worn straight out the door. |
-| Offer to listen | If this week's been heavy, send us a message. A real person reads these, and we'll keep it private. |
-| Help the neighborhood | The library's heat is out. Our hall is open until 8 tonight, with coffee and plugs. |
-| Remember a moment | Forty years ago, this was a parking lot. Here's the first service, umbrellas and all. |
+| Answer a visitor's question | "What should I wear?" Whatever you'd wear to lunch at a friend's house. There'll be jeans, and there'll be Arthur's bow tie. |
+| Thank somebody | Ruth opens the kitchen at 7 every Saturday so the soup's ready by noon. If you see her, tell her it's good. |
+| One line from Sunday | From this morning: you can be tired and still be faithful. |
+| Invite people to one thing | Supper's on Wednesday at 6. It's chili, it's free, and nobody will ask you to join a committee. |
+| Say what a gift did | Your coats went to 62 children last week. Two of them were worn straight out the door. |
+| Offer to listen | If this week's been a heavy one, send us a message. A real person reads these, and we keep them private. |
+| Help the neighborhood | The library's heating is out, so our hall is open until 8 tonight. There's coffee, and plenty of plugs. |
+| Remember something | Forty years ago this was a parking lot. Here's our first service, umbrellas and all. |
 
-Three things make these captions work, and you can use them to check your own.
+You'll notice there isn't much church language in there. "Join us for a time of fellowship at our midweek gathering" could have been written by any church in the country, and a stranger isn't quite sure what it is. "It's chili, it's free" they understand.
 
-They are specific. Each one has a detail that belongs to one church, such as a person, a time or a dish. "Come and enjoy fellowship at our midweek meal" could be about any church in the country. "It's chili, it's free" could only be about this one, and the reader can picture it.
+Watch the group names as well. Everyone inside knows what the YPF retreat is. Everyone outside has just been told the post isn't for them.
 
-They use plain words. A visitor won't know your group names or initials, so a post about "the YPF retreat" tells them that the message is for someone else.
+And keep it to one invitation at a time. A list of all eleven things happening in March gets skipped by people who would have said yes to supper.
 
-They ask for one thing at most. A post that lists every event of the month gives the reader a list to sort through, and most people skip it. One supper on one evening is easy to say yes to.
+If you run dry, ask whoever stands at the door on Sundays to write down what people ask them. That's your next month of posts, already in the words a visitor would use.
 
-Here is an example we'll use through the rest of this guide. The details are illustrative. Grace on Third is a church with about 140 people on a Sunday, a Facebook page, an Instagram account and no paid communications staff. This is its birthday post, built from the last idea in the table:
+## A Week That Fits Into Two Hours
 
-:::post facebook
-from: Grace on Third
-when: Sunday at 2:00
-photo: birthday-candles
-Forty years ago today, eleven people met here under umbrellas, because this was still a parking lot.
-We're having cake after the service. If you were one of the eleven, we'd love to hear what you remember.
-:::
+"We should post more" isn't a plan. A plan has a day and a name in it.
 
-It took someone a few minutes to write. It works because of the eleven people and the umbrellas. Those details come from the church's own history, so no other page could use them.
+Say yours is a church with about 90 people on a Sunday, a Facebook page, an Instagram account and three people to share it: Leo, who likes taking photos, Marta, who knows everybody, and Kim, who's on staff. It could go like this:
 
-***Pro tip:** Keep a list on your phone called "things people asked at the door." Each question is a ready-made post, in the words a newcomer would use.*
-
-## Example of a weekly social media plan for a church
-
-Ideas are easier to use when each one has a day and a person. Without that, everyone assumes that somebody else is posting this week. Five short posts fit into about two hours when several people share them. This is the plan at Grace on Third:
-
-| Day | Post | Who makes it | Minutes |
+| Day | Post | Who | Minutes |
 |---|---|---|---|
-| Sunday afternoon | A photo from the morning and one line from the talk | Leo, who takes photos from the back row | 10 |
-| Tuesday | A volunteer or a story of help | Marta, who knows most of the members | 20 |
-| Wednesday | Reminder for tonight's supper | Scheduled the week before | 5 |
-| Friday | An answer to a newcomer's question | Marta | 15 |
-| Saturday evening | Tomorrow's time, parking and what children will do | Scheduled, same format each week | 5 |
+| Sunday afternoon | A photo from the morning, one line from the talk | Leo | 10 |
+| Tuesday | Somebody who helps, or a story | Marta | 20 |
+| Wednesday | Supper tonight at 6 | Scheduled the week before | 5 |
+| Friday | An answer to a visitor's question | Marta | 15 |
+| Saturday evening | Tomorrow's time, parking, what the children do | Scheduled, same every week | 5 |
 
-The days aren't random. Friday and Saturday come just before the moment when someone decides whether to visit, so those posts are for newcomers. Tuesday is for the members, who enjoy reading about someone they know. Two of the five are reminders in a fixed format, so they take almost no time.
+That's 55 minutes of making posts. Give Kim 30 minutes on Monday to read the week's posts and schedule them, and allow another 30 across the week for answering people. You're at 1 hour and 55 minutes, and no one person has done more than about an hour of it.
 
-The five posts take 55 minutes. Add 30 minutes on Monday to check and schedule them, and 30 more across the week for replies. The total is 115 minutes, just under two hours.
+Friday and Saturday are there on purpose. That's when people decide what they're doing on Sunday.
 
-The Monday check is where one person looks at the whole week before any of it goes out. It works best when everyone can see what's done and what's waiting. A sheet on the office wall is enough, or a shared list like this one:
+Kim's half hour on Monday matters more than it looks. A typo never hurt anybody. A wrong start time leaves a nervous family standing in front of a locked door, and they won't try twice.
+
+There'll be weeks when five posts is too many: a funeral, a holiday, Marta's away. Decide now what goes first so that no one has to feel bad about it later. Drop Wednesday, because the supper people know about supper. Then drop Tuesday. Hold on to Saturday and Sunday as long as you can. With those two alone, the page still says the lights are on.
+
+## Share the Work Before You Need To
+
+"Could you run our Facebook?" sounds like a second job, and most people will find a kind way to say no. "Could you send us three photos on Sundays?" is something a person can agree to on the way to the coffee.
+
+So ask for small jobs. There are four:
+
+- **Photos.** Takes ten or so on a Sunday, sends the best three.
+- **Writing.** Turns the photos and the news into a few sentences.
+- **Checking.** Reads everything before it goes out. This should be someone on staff or an elder, who'd know that the Hendersons want something kept quiet.
+- **Answering.** Replies to comments and messages, and passes the serious ones on.
+
+One person can do two. When someone moves away, you're looking for a new photographer, and that's a lot easier to find than a new everything.
+
+Then check who can get into the accounts. Every account needs two people with full access, and one of them should be on staff or on the board. If the only person with the login moves to another state, ten years of baptisms and picnics can go with them. It's a five-minute job this week, and it may not be possible at all afterwards. While you're at it, sign up for any tools with a shared church email address and not Leo's own.
+
+Here's a note you can send to new helpers. It's short because the long one doesn't get read.
+
+:::copy A note for new volunteers
+Thank you for helping with our page!
+
+Please send photos to [name] by Sunday at 5.
+We ask before we share anyone's picture. For children, we need a written yes from a parent, so check the list first.
+[Name] reads every post before it goes out, so don't worry about getting it perfect.
+If a comment upsets you, you don't have to answer it. Send it to [name] and take the evening off.
+:::
+
+Leave that last line in, whatever else you cut. Volunteers who think every unkind comment is theirs to fix don't stay long.
+
+## Photos, and Who Said Yes
+
+A church is one of the few places where anybody can walk in. That's the point of it. It also means you don't always know who's in your picture. Somebody in the third row may have left a person who's still looking for them. A parent may be in the middle of a custody case. You can't see that through a camera, so you have to ask.
+
+- **Ask adults.** "Is it okay if this one goes on our page?" takes five seconds, and most people say yes and then ask to see it.
+- **Get it in writing for children.** From a parent or guardian, and kept somewhere Leo can look it up on his phone.
+- **Leave out children's names,** and look at the background for school badges and house numbers.
+- **Keep a few rows photo-free.** Put up a small sign. People can sit there without explaining why.
+- **Take a picture down when someone asks.** The same day, and without asking why.
+
+For the written yes, a one-minute form does better than a paper one, which will live in a folder that nobody opens. Ask for the parent's name, the child's name and where you may use the photos, and give them a middle option. Some parents are happy with the printed newsletter and not with the internet. We have a free [photo permission form](/templates/general-photo-ok) and a [version for students](/templates/education-student-photo-ok) you can change.
+
+The form only helps if somebody checks it before posting. So when Leo sends his three photos, Kim's Monday looks a bit like this:
 
 :::board
-title: Monday's check at Grace on Third
-columns: Post | Made by | Status
-Tuesday: Ruth and the soup kitchen | Marta | +Approved
-Wednesday: supper at 6 | Marta | +Approved
-Friday: "Where do I park?" | Marta | ~Waiting for a check
-Saturday: tomorrow's times | Leo | -Needs the new start time
-pop: bell | Fix Saturday first | A wrong time sends a visitor to a locked door
+title: Sunday's photos
+columns: Photo | Did they say yes? | What happens
+Ruth and the soup | Yes, on Sunday | +Post it
+Ben painting a paper plate | Newsletter only | -Not on the page
+A family near the back | Nobody asked | ~Ask them first
+A row of tiny rain boots | No faces, no names | +Post it
 :::
 
-The last line shows why the check is worth half an hour. A spelling mistake does no harm, but a wrong start time can cost you the visitor you were writing for.
+The rain boots are the easy way out, and they're often the better picture. Hands passing plates, the empty room before anyone comes, forty pairs of shoes at the family camp. No forms needed.
 
-Some weeks, five posts will be too many, because of a funeral, a holiday or a volunteer who's away. Decide in advance what you'll cut, so that nobody has to feel guilty about it. We'd do it in this order:
+The rules on children's pictures and personal details depend on where you live, and your insurer or your wider church may have a policy of its own. Ask them, and ask a lawyer if something's unclear.
 
-1. Drop Wednesday first, because the people who come to supper usually know about it.
-2. Then drop Tuesday, and save the story for a quieter week.
-3. Keep Sunday and Saturday for as long as you can. They do the most for someone deciding whether to come tomorrow.
+## Prayer Requests
 
-After the first two cuts, the page still looks active, and everything a visitor needs is still there:
+This one goes wrong because people are kind. Joan's having surgery on Thursday, and of course everybody should pray for her. But she hasn't told her boss. She hasn't told her sister. Now it's on Facebook.
 
-:::week
-title: A smaller week, with three posts
-Fri | chat | "Where do I park?" | 5 pm
-Sat | cal | Tomorrow's time and the children's room | 6 pm
-Sun | instagram | Leo's best photo | 2 pm
+Ask her first, and give her two good options so she doesn't feel she's turning down the prayers:
+
+:::copy Asking about a prayer request
+Hi [name], we'd love to pray for you. Would you like us to share this on the church page, or keep it to Sunday's prayers?
+
+If it's the page, which name should we use, and is there anything you'd like us to leave out?
+And when should we take it down again?
 :::
 
-## Who should manage social media for a church
+Then use her words and nobody else's. If requests come in through your website, a [private prayer request form](/templates/faith-prayer-request) lets people decide whether to leave a name at all.
 
-A small team should manage it, with one person checking everything before it goes out. The weekly plan above already divides the posts, but there are other jobs around them, and volunteers change often. If the roles are written on one page, a new person can take over without a long conversation.
+## When Somebody Writes Back
 
-There are four roles, and one person can hold two of them:
+Most comments want a thank-you or a heart. A few arrive at ten at night when the volunteer is alone with a phone, and it helps to have talked about those in daylight.
 
-- **The photographer** takes about ten pictures on a Sunday and sends in the best three.
-- **The writer** turns photos and news into short captions.
-- **The checker** reads everything before it's published. Choose a staff member or an elder, who will know if a family would rather keep something private.
-- **The replier** answers comments and messages, and passes on the ones that need a pastor.
+**Somebody says something painful in public.** Answer in one line, then move it somewhere private: "Thank you for telling us, Sam. I've just sent you a message." Other people will read that line and see he wasn't ignored. If you think someone may be in danger, treat it as urgent and call for help in your area.
 
-At Grace on Third, Leo takes the photos and Marta writes. When you ask people to help, ask for one of these roles by name. "Could you send us three photos on Sundays?" is a small request with a clear end. "Could you run our Facebook?" sounds like a second job, and most people will say no. The small roles are also easier to hand over when someone needs a break.
+**Somebody wants to argue about belief.** Say one friendly thing and then stop: "We see this one differently, and you'd be welcome to come and talk about it over coffee." A visitor scrolling past won't remember who won. They'll remember that there was a fight.
 
-The other thing to arrange is access. Give full access to two people at all times, with at least one of them on staff or on the board. When only one volunteer has it and that person moves away, a church can lose a page with ten years of memories. Nobody plans for this, because it only becomes a problem on the day it's too late. Check who your admins are today:
+**Somebody's cruel to another person.** Hide or remove it. Then go and see how the other person is doing.
 
-:::board
-title: Who has full access
-columns: Account | People | Status
-facebook: Church page | Pastor Kim, Marta | +Two people
-instagram: Church account | Leo | -Add a second person
-Shared church email | The office | +On staff
-pop: lock | One account rests on Leo | Add Pastor Kim this week
+And agree on what goes straight to the pastor, on the same day: grief, illness, money trouble, anyone who sounds unsafe, any question about a named person, a journalist, a lawyer. Also anything the volunteer has read twice and still doesn't feel right about.
+
+It's fine to have hours, too. "We answer messages on weekdays until 6" lets people know where they stand, and lets Marta put her phone in a drawer.
+
+## Easter and Christmas
+
+These are the weeks when strangers look you up, and also the weeks when everyone who could write a post is on a ladder with a string of lights. The only answer is to do it early. Four weeks is about right:
+
+| When | What to do |
+|---|---|
+| 4 weeks before | Put the service times in your page details and in a post pinned to the top |
+| 3 weeks before | Ask for helpers, with one link to a [sign-up form](/templates/nonprofit-volunteer) |
+| 2 weeks before | Post a little tour from the street to the seat: the door, the ramp, the restroom, the children's room |
+| 1 week before | Post the invitation, with one time and one address, and ask people to pass it on |
+| The day before | The time again, where to park, and that it's fine to come late |
+| The week after | Thank people, and invite newcomers to a normal Sunday |
+
+Write the last one now, because you won't in April. Somebody who came at Easter has seen your church at its fullest and loudest, and has no idea what an ordinary week looks like. If they left you an email address and said you could write, this is enough:
+
+:::copy The week after Easter
+Subject: Thank you for coming on Sunday
+
+Hi [name],
+
+It was lovely to have you with us at Easter. It isn't always that full!
+
+This Sunday is an ordinary one. There's coffee from 9:30, the service starts at 10, and you can sit wherever you like.
+
+If you have any questions before then, just reply. It comes to a real person.
+
+[Your name]
 :::
 
-### How to write a note for new church social media volunteers
+## Tools, From Free to $49 a Month
 
-New volunteers want to do this well, and they worry about getting it wrong. A long policy makes that worse. Keep the note to a few lines, so people read it, and say what to send, when to send it, and what to do if a comment upsets them. You can paste this one into an email:
+You can do everything in this article with the Facebook app and a sheet of paper on the office wall. Tools start to earn their place when several people post, because then you want each to have a login, and Kim wants a button that says yes.
 
-> Thank you for helping with our page. Please send photos to Marta by Sunday at 5. We ask before we share anyone's picture, and we always ask a parent for children. If a comment upsets you, you don't have to answer it. Send it to Pastor Kim and take the evening off.
+We read these prices on December 22, 2026. The middle column is for our example, with Facebook, Instagram and three helpers.
 
-Keep the last two sentences, even if you shorten the rest. Volunteers who feel responsible for every unkind comment tend to leave, and these two lines tell them that somebody else will take care of it.
+| Tool | Per month | What you get |
+|---|---|---|
+| [Meta Business Suite](https://www.facebook.com/business/tools/meta-business-suite) | Free | Facebook and Instagram only |
+| [Buffer](https://buffer.com/pricing) Free | Free | Three accounts, one login, 10 waiting posts on each account |
+| [Buffer](https://buffer.com/pricing) Team | $24, or $12 with the nonprofit discount | Unlimited logins, approvals |
+| [Claritia](/pricing) Growth | $49 | Unlimited logins, approvals, email and forms |
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and give each volunteer a login of their own, so nobody shares a password.
-
-## How to ask permission for church photos on social media
-
-Ask first, keep the answer where you can find it, and take a photo down whenever someone wants it gone.
-
-This matters more in a church than in most places, because of who comes. Someone may be there to get away from a person who is looking for them, and a photo with a location would tell that person where to go. A parent may have a custody case you know nothing about. The photographer can't see any of this through the camera, so the only safe way to find out is to ask everyone.
-
-These five habits keep people safe:
-
-1. **Ask first, every time you can.** "Is it okay if this goes on our page?" takes five seconds.
-2. **Get a parent's or guardian's yes in writing for each child.** Keep it somewhere the photographer can check on a phone. Our free [photo permission form](/templates/general-photo-ok) and the [student version](/templates/education-student-photo-ok) are ready to use.
-3. **Leave out children's names,** and avoid shots that show a school badge or a house number.
-4. **Set aside a photo-free area.** A sign on a few rows lets people relax without having to explain.
-5. **Take a photo down the moment someone asks.** They don't need to give a reason.
-
-The written yes is the habit that takes some preparation. Parents will answer if it's quick, so the form should take about a minute. Ask only what you need, and offer more than yes or no, because some parents are happy with the printed newsletter and not with a public page:
-
-:::form
-title: May we share photos of your child?
-text: You can change your mind any time, and we'll take the photo down.
-Your name | Amara Okafor
-Your child's name | Ben
-Where may we share them? | Church page / *Newsletter only* / Nowhere, please
-Phone | 555 0142
-button: Send my answer
-:::
-
-The answer is useful only if someone looks at it before each post. A folder of signed forms that nobody opens protects no one. This is how the checker would sort Sunday's photos:
-
-:::board
-title: Sunday's photos, before posting
-columns: Photo | Permission | Decision
-Ruth serving soup | She said yes on Sunday | +Post it
-Ben at the craft table | Newsletter only | -Keep off the page
-A family in the back row | Not asked yet | ~Ask first
-Rain boots by the door | No faces or names | +Post it
-pop: shield | Ben's photo stays off Facebook | His mother chose the newsletter only
-:::
-
-The family in the back row may well say yes. The photo waits until somebody has asked them, even if it's the best one of the day.
-
-Rules about children's pictures and personal details differ by place, and your insurer or wider church body may have its own policy. Check with them, and with a lawyer if you're unsure.
-
-The last photo in the list shows an easier way. Photos without faces avoid most of these questions, and they often say more about a church than a posed group does. Good subjects include hands passing plates, a row of tiny rain boots, or the light on the floor before anyone arrives.
-
-### Sharing prayer requests on social media
-
-A prayer request needs the same care as a photo, and it's easier to get wrong because the intention is so good. It's natural to want everyone praying for Joan's surgery. But Joan may not have told her employer about it, or her sister, and a post on the church page would tell them both.
-
-Ask the person before you post, and use the words they choose. You need to know three things: whether she wants the request shared, which name to use, and when to take it down:
-
-:::chat
-You: Would you like us to share a prayer request on the church page, or keep it to Sunday's prayers?
-Joan: The page is fine, but only my first name. Please don't mention the hospital.
-You: Of course. When should we take it down?
-Joan: The day after the surgery.
-:::
-
-The first question offers a choice between two good things, so she can say no to the page without feeling that she's refusing the prayers.
-
-If you collect requests online, a [private prayer request form](/templates/faith-prayer-request) lets people choose whether to give a name.
-
-## How to reply to comments on a church's posts
-
-Most comments need only a quick thank-you. Three kinds need more thought. They tend to arrive in the evening, when the replier is alone with a phone, so agree on your answers before you need them.
-
-**Someone shares something painful in public.** Reply briefly, then continue in private. "Thank you for telling us, Sam. I've sent you a message, and I'd love to talk." The short public reply matters because other people will see that he was answered, and the private message protects him from saying more in public than he'd want to later. If the person might be in danger, treat it as urgent and call for help in your area.
-
-**Someone wants an argument about belief.** Give one gentle answer: "We see this differently, and you'd be welcome to come and talk over coffee." Then stop replying. A long exchange rarely changes anyone's mind, and a visitor who reads it will remember the argument.
-
-**Someone is cruel to another person.** Hide or remove the comment, and check on the person it was aimed at. Removing it takes a moment, and the second part is the one that person will remember.
-
-The replier also needs to know when a message is too much for one volunteer to handle. They should pass it on when:
-
-- Someone mentions grief, illness, money trouble or being unsafe
-- A question is about a named person
-- A journalist or a lawyer is asking
-- They've read it twice and still feel unsure
-
-Agree on one path for these messages, so nobody has to decide alone:
-
-:::steps
-title: When a comment worries you
-chat | Read it carefully | "I don't know who else to tell"
-heart | Reply in one kind line | In public
-lock | Write privately | Ask what would help
-users | Tell Pastor Kim | The same day
-:::
-
-Publish your reply hours too, such as "We answer messages on weekdays until 6." This helps both sides. People know when to expect an answer and when to contact someone else, and the volunteer can put the phone away in the evening.
-
-## Social media management tools for churches
-
-A small church may not need to pay for a tool. You can post from Facebook and Instagram directly, and a free tool will let you schedule. A paid tool becomes useful when several people share the work, because then you need separate logins and a way for the checker to approve posts.
-
-What you'd pay depends on how many people log in and how many accounts you run. To compare the tools fairly, we worked out one case: four helpers and three accounts, such as Facebook, Instagram and LinkedIn. Prices are for monthly billing, as listed on December 22, 2026.
-
-| Tool | Monthly cost | Helpers | Good to know |
-|---|---|---|---|
-| [Meta Business Suite](https://www.facebook.com/business/tools/meta-business-suite) | Free | See its settings | Facebook and Instagram only |
-| [Buffer](https://buffer.com/pricing) Free | Free | 1 login | 10 posts waiting on each account |
-| [Buffer](https://buffer.com/pricing) Team | $36, or $18 at half price | Unlimited | Has approvals, and 50% off for nonprofits |
-| [Claritia](/pricing) Growth | $49 | Unlimited | Has approvals, email and forms |
-| [Loomly](https://www.loomly.com/pricing) Starter | $65, or $32.50 at half price | 3, so one short | 50% off for nonprofits with proof |
-
-The nonprofit discount makes a large difference here, and it isn't applied by itself. Ask each company whether your church counts as a nonprofit under its rules, and which document it needs. Loomly, for example, asks for a copy of your determination letter or something similar from the government.
-
-With the discount, Buffer Team costs about a third of Claritia's price. The chart leaves out Loomly, because its Starter plan stops at three people and this team has four:
-
-:::chart
-title: Three accounts and four helpers, per month
-unit: $
-pick: Claritia Growth
-Buffer Team at the nonprofit price: 18
-Buffer Team: 36
-Claritia Growth: 49
-:::
-
-***Pro tip:** Sign up with a shared church email address that the office can open, and pay with a church card. When a volunteer moves on, the account stays with the church.*
-
-### 1. For a small church, start with Meta Business Suite
-
-[Meta Business Suite](https://www.facebook.com/business/tools/meta-business-suite) is Meta's own free tool for running Facebook and Instagram in one place. It suits churches that use only those two networks. You can plan posts and stories for both, answer messages from both in one place, and see how each post did.
+### Meta Business Suite
 
 [![The Meta Business Suite page on Facebook's website](/assets/blog/tools/meta-business-suite.webp)](https://www.facebook.com/business/tools/meta-business-suite)
 
-This is enough for Grace on Third. Leo and Marta can schedule Wednesday's and Saturday's posts a week ahead, and the Monday check can happen on the shared list. The church would need another tool only if it added a network outside Facebook and Instagram, or if the checker wanted a formal approval step. Meta's page doesn't mention one.
+This is Meta's own tool for Facebook and Instagram. You can write posts and stories, schedule them, answer messages from both places and see how things did. It's free, and for a church like our example it's where we'd start. Leo and Marta schedule the week, and Kim reads it on Monday.
 
-### 2. For a church team, look for unlimited people and approvals
+Its page doesn't mention approvals, so the checking stays a habit and not a button. It doesn't mention any networks outside Meta either.
 
-[Buffer](https://buffer.com/) is a tool for planning and scheduling social media posts, and its Team plan allows unlimited logins. It suits churches where several people write and one person has the final say. A youth leader can write a post and an elder can approve it, each with their own login. That replaces the shared list, because a post can't be forgotten between the person who wrote it and the person who checks it.
+### Buffer
 
 [![Buffer's homepage](/assets/blog/tools/buffer.webp)](https://buffer.com/)
 
-It's good value with the nonprofit discount, and it also reaches YouTube and TikTok. The price rises with each account, so count yours before you compare. Three accounts are $36 a month before the discount, and five would be $60.
+Buffer's Team plan is the one for a group of volunteers. Everybody gets a login, the youth leader can write a post, and it waits until an elder approves it. It reaches YouTube and TikTok too, which is useful if your services are on video.
 
-### 3. For posts and email together, use one tool for both
+You pay $12 a month for each account, so two are $24 and five are $60. Nonprofits get 50% off, but you have to ask. Find out whether your church counts under Buffer's rules and what paper they'd like to see.
 
-[Claritia](/solutions/nonprofits) is an agentic marketing platform that drafts your email, social posts and forms from one line of news. It's our product. It suits churches that write the same news three times: once for the bulletin, once for the email and once for Facebook.
+### Claritia
 
-Writing it three times is slow, and it also leads to mistakes. If breakfast moves from 8:00 to 8:30, someone has to remember every place where the old time appears. Grace on Third could type "Easter breakfast at 8, all welcome, we need six cooks" once. Claritia drafts each piece from that line, then waits for an owner to approve it:
+[Claritia](/solutions/nonprofits) is our product, so read this one with that in mind. It makes sense when the same news has to go in an email, on Facebook and on a sign-up form. You type "Easter breakfast at 8, all welcome, we need six cooks" once, and it drafts all of them. Nothing is sent or posted until an owner in your workspace approves it. Do read them. It knows breakfast is at 8, but it doesn't know that it's pancakes this year.
 
-:::board
-title: One line of news, four drafts
-columns: Piece | Draft | Status
-Email to the list | Breakfast is at 8 on Easter morning | ~Waiting for you
-facebook: Post | Everyone is welcome, and it's free | ~Waiting for you
-instagram: Post | Pancakes at 8, service after | ~Waiting for you
-Sign-up form | Can you cook with us? | ~Waiting for you
-pop: check | Check every detail | Is it pancakes this year?
-:::
+Growth is $49 a month with 10,000 emails, so a list of 600 people can hear from you every week and you'd use about a quarter of that.
 
-The note in the corner is a fair warning. A draft can include a detail that sounds right and isn't, so someone who knows the plan has to read it.
+If you only need posts, go with Buffer. We don't have a nonprofit discount, and theirs brings it down to $12. Claritia also only posts to Facebook, Instagram, X and LinkedIn, so your YouTube videos would still be a separate job.
 
-Claritia is a strong fit if you send a regular email as well as posts. Growth covers five accounts and 10,000 emails a month, so a church with 600 people on its list can write to them every week and use about a quarter of that.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and give every volunteer a login of their own.
 
-If you only need posts, consider Buffer instead. We don't list a nonprofit discount, so Buffer Team at half price costs much less. Check your networks as well. Claritia posts to Facebook, Instagram, X and LinkedIn, so if your services stream on YouTube, you'd handle those separately.
+## Is It Working?
 
-## How to plan church social media for Easter and Christmas
+Every tool will show you likes. Likes mostly come from people who are already sitting in your church, so they'll tell you that the birthday cake was popular. You knew that.
 
-New people are most likely to look you up in the weeks before Easter and Christmas. Those are also the weeks when your volunteers are busiest, with rehearsals, decorations and extra services. If you wait until then to write the posts, they'll be rushed or they won't happen. Begin about four weeks ahead, and give each week one job:
+Once a month, write down three other things:
 
-- **Four weeks before:** put your service times in your page's details, and in a post pinned to the top.
-- **Three weeks before:** ask for helpers, with one link to sign up. Our [volunteer form](/templates/nonprofit-volunteer) is a starting point.
-- **Two weeks before:** share a short tour from the street to the seat, with the ramp, the restroom and the children's room.
-- **One week before:** send the invitation with one time and one address, and ask people to pass it to a neighbor.
-- **The day before:** repeat the time, say where to park, and tell people it's fine to come late.
-- **The week after:** say thank you, and invite newcomers to an ordinary Sunday.
+- How many people sent a message or asked something?
+- How many newcomers said they'd looked at the page first? Whoever's at the door can ask.
+- Which post did people share?
 
-The order follows what a newcomer needs. First they want to know when the service is, then what the place is like, and only near the end do they decide to come. The tour in the second week answers the questions they'd be shy to ask.
+A post about parking might get nine likes and twelve shares. That looks like a flop next to the cake with its thirty-one hearts, until you think about why anyone would share a post about parking. They've got somebody in mind.
 
-The last step is the easiest to skip, because everyone is tired by then. It may also be the most useful. Someone who enjoyed Easter has seen your church on its fullest day and still doesn't know what a normal week is like. Write this message before the holiday and schedule it. For newcomers who gave you their email address and agreed to hear from you, it can be this short:
+## Conclusion
 
-:::email
-from: Grace on Third
-subject: Thank you for Sunday
-Hi Hannah, it was lovely to have you with us at Easter.
-This Sunday is an ordinary one. There's coffee from 9:30, and you can sit wherever you like.
-button: See this Sunday's times
-:::
+A church page is doing its job when a person who's nervous about Sunday can look at it on Saturday and picture themselves walking in.
 
-It tells Hannah what an ordinary Sunday looks like, when to arrive and that she can choose her own seat. For someone who once asked whether she'd have to stand up, that is what she needs to know.
+You don't have to start with a plan. This Sunday, ask one person what they wondered about before they came the first time. Post the question on Friday, with the answer.
 
-## How to measure social media for a church
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, and turn next month's bulletin into posts and an email you only have to check.
 
-Every tool will show you likes, and it's easy to judge your posts by them. The trouble is that many likes come from members, who would be there on Sunday anyway. They can't show you whether a stranger felt welcome. For that, ask three questions once a month:
+If you're starting from nothing, our [guide to social media for small teams](/blog/social-media-marketing-for-small-business) covers setting up profiles. It's written for shops, but most of it works for a church. For the newsletter, there's [the email guide](/blog/email-marketing-for-small-business).
 
-- How many people sent a message or asked a question?
-- How many visitors said they had looked at the page first? Greeters can ask this at the door.
-- Which post did people share with someone else?
-
-The third question is useful because people usually share a post with one person in mind, such as a friend they'd like to bring.
-
-You don't need a report for this. A shared note is enough for the answers. One month at Grace on Third could look like this, with illustrative numbers:
-
-:::board
-title: Which posts helped visitors
-columns: Post | Likes | Shares | At the door
-Birthday cake photo | 31 hearts | 2 shares | No mentions
-"Where do I park?" | 9 hearts | 12 shares | 3 visitors
-Wednesday supper | 6 hearts | No shares | No mentions
-pop: heart | Fewer hearts, more visitors | The parking post did the most
-:::
-
-By likes alone, the cake photo was the best post of the month and the parking answer was a disappointment. The other two columns show the opposite. The cake pleased the people who were already there, and the parking answer brought people in. Both are worth posting, but they do different jobs.
-
-With this in front of them, the team could add a second newcomer's question on Mondays and drop the supper reminder. The week would still take about two hours.
-
-## FAQs about social media management for churches
+## FAQ
 
 ### What's the best social media platform for a church?
 
-Facebook is usually the first choice, because many members are already there and it handles events and messages. Add Instagram when you have someone who likes taking photos. One well-kept page is better than four empty ones.
+Usually Facebook, because a lot of your members are already there and it handles events and messages. Add Instagram if you have someone who enjoys taking photos. One page that's looked after beats four that aren't.
 
 ### How often should a church post on social media?
 
-Two to five times a week is comfortable for most churches. If your team is small, post a photo on Sunday and a reminder on Saturday.
+Two to five times a week. If that's too much, a photo on Sunday and tomorrow's details on Saturday will do.
 
 ### Is there free social media management for churches?
 
-Yes. Meta Business Suite is free for Facebook and Instagram. Buffer's free plan covers three accounts and one login, which suits a single volunteer.
+Yes. Meta Business Suite is free for Facebook and Instagram. Buffer's free plan has three accounts and one login, so it's fine for one volunteer.
 
-### Should a church use AI to write social media posts?
+### Should a church use AI to write posts?
 
-It can help with first drafts and reminders. Keep people's stories, prayer needs and anything pastoral in human hands, and have someone read every draft before it goes out.
+For reminders and first drafts, why not. Keep it away from people's stories, prayer requests and anything a pastor should write, and have someone read every draft.
 
-### Does a church need permission to post someone's photo?
+### Do you need permission to post photos of church members?
 
-Ask first, whatever your local rules say. For children, get a written yes from a parent or guardian, and check your own church's policy.
-
-## Get started with Claritia
-
-A church's page works when a nervous visitor can read it and picture themselves walking in. The weekly plan, the four roles and the permission form all help the team keep that up without tiring anyone out.
-
-You can start with one post. This Sunday, ask one person at the door what they wondered about before their first visit. Post the question on Friday with a friendly answer underneath, when people are thinking about the weekend.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days to turn your bulletin news into posts and an email.
-
-If you're starting from nothing, our [guide to social media for small teams](/blog/social-media-marketing-for-small-business) covers profiles and goals. It's written for shops, and most of it applies to a church. The [email guide](/blog/email-marketing-for-small-business) will help with your newsletter.
+Ask, whatever the local rules say. For children, get a written yes from a parent or guardian, and check whether your church has its own policy.

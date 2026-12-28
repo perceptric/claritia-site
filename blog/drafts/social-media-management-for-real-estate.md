@@ -1,346 +1,288 @@
 ---
 title: Social Media Management for Real Estate: Posts and Tools (2027)
-description: Learn how to manage social media for real estate with a weekly plan of 4 posts. Includes post examples, fair housing wording, a photo check and tool prices.
+description: Four posts a week in about two hours, with or without a listing. Includes example posts, fair housing wording, a photo check and what each tool costs.
 category: Social
 kind: social
 date: 2027-04-05
 ---
 
-Social media management for real estate means planning, publishing and answering posts that help local buyers and sellers get to know an agent. It includes listings, neighborhood news, answers to common questions and open house invitations.
+Just listed. Just listed. Open house Sunday. Just sold!! Just listed.
 
-Many agents only post when they have a home to sell. In a good month, their page shows three listings in a week. Then the homes sell, the page goes quiet, and the most recent post is about a house that nobody can buy anymore. A person who visits the page in that month learns very little about the agent. People who aren't ready to move yet have no reason to follow it at all, because every post is addressed to someone else.
+Scroll through a few real estate agents' pages and that's most of what you'll see. If you happen to be one of the nine people in town looking for three bedrooms this week, it's gripping. For everyone else, it's like being on the mailing list of a shop that only sells wedding dresses.
 
-A weekly plan solves this, because it doesn't depend on having a new listing. This guide shows how to publish 4 posts a week in about 2 hours. It explains what each post is for, how one listing can become 4 different posts, and what to check before you publish, including fair housing wording and private details in photos. It also compares the tools you can use, for agents who work alone and for teams, and shows how to tell whether your posts bring in clients.
+And then the houses sell, there's nothing to list for six weeks, and the page goes silent. The last post is a home nobody can buy.
 
-## Key takeaways
+The people who follow you mostly aren't moving. They might in three years, or eight. So the question for your social media is what would make them stick around until then, and it isn't another kitchen with a pendant light.
 
-- Post 4 times a week: a local place, a home, an answer to a common question and an invitation.
-- Write and schedule all 4 posts on Monday, then spend 10 minutes a day on replies.
-- Write a different post for each stage of a listing instead of repeating the same one.
-- Describe the property, never the type of person who should live there.
-- A solo agent can start with free tools. A team needs a tool with approvals.
+Social media management for real estate comes down to a small weekly routine: one post about the area, one about a home, one that answers a question and one invitation. Write all four on Monday, check the wording and the photos, and answer comments the same day. It takes about two hours a week, and it keeps going when you have nothing to sell.
 
-## Why social media matters for real estate agents
+- A listing can be four different posts. Don't put up the same one four times.
+- Describe the property, never the kind of person who should live there.
+- If you work alone, free tools will do. A team needs one with approvals.
 
-Most of your followers won't buy or sell a home this year. That sounds discouraging, but it explains what your page is for. Someone who bought a house two years ago may stay in it for many more. When they do decide to move, they'll think of an agent they already know, and that decision could be months or years away. Your posts have to give them a reason to stay until then.
+## Four Posts a Week
 
-Listing posts can't do that by themselves. They only interest people who are looking right now, in that price range and that area. For everyone else, the reason to follow a local agent is to learn about the place they live in: what homes sell for, which shops are opening and what is changing in the neighborhood. An agent hears about these things at work every day.
+The hard part of posting is sitting there on a Tuesday night trying to think of something. So decide it once. Give each day a job, and on Tuesday you only have to choose which street.
 
-For that reason, two of the four weekly posts in the plan below have nothing to do with a listing. They keep you familiar to the people who may need you later.
+Here's a week for an agent who works alone and has two homes for sale. We've made her up, and we'll stay with her for the rest of this guide.
 
-## A weekly social media plan for real estate agents
-
-The hardest part of posting regularly is deciding what to write about. If you start from nothing each time, it's easy to put the task off until tomorrow. To avoid that, give each day one type of post and keep the days the same every week. On Tuesday you then only have to choose which local place, and that is a much smaller question.
-
-Here is a week for a sample agent who works alone and has 2 homes for sale. We'll use this agent throughout the guide:
-
-| Day | Type of post | Example | If you have no listing |
+| Day | Post | This week | If there's no listing |
 |---|---|---|---|
-| Tuesday | Local place | A bakery is expanding into the shop next door | The same |
-| Wednesday | Home | One detail from a current listing | A home that sold nearby |
-| Thursday | Answer | "Do I pay my agent if the sale falls through?" | The same |
-| Saturday | Invitation | Open house from 11 to 1, with parking details | A local market or event |
+| Tuesday | Somewhere local | The bakery's taking over the shop next door | Same |
+| Wednesday | A home | One detail from a house she's selling | A house that sold nearby |
+| Thursday | An answer | "Do I pay my agent if the sale falls through?" | Same |
+| Saturday | An invitation | Open house, 11 to 1, and where to park | The street market |
 
-The last column shows why the plan keeps working in a slow month. Two of the four posts don't involve a listing at all, and the other two have a replacement that is just as easy to write.
+Two of the four never need a listing, and the other two have a stand-in. That's how you get through February.
 
-The local post is the simplest of the four. It takes one photo and a few sentences:
+The local one is the easiest, and it's probably the one that matters most. It's a photo and two sentences:
 
-:::post facebook
-from: A local real estate agent
-when: Tuesday at 9:00
-photo: bakery-tarts
-The bakery on Finch Road is expanding into the empty shop next door. Construction starts in May, and it will have 8 tables instead of 2.
+:::copy A local post
+The bakery on Finch Road is taking over the empty shop next door. Work starts in May, and they're going from 2 tables to 8.
+
 What would you like to see open here next?
 :::
 
-It doesn't promote a listing or mention the agent's services. It shares news that people on that side of town would want to know, and it ends with a question that anyone in the area can answer. You don't need to be interested in moving to have an opinion about what should open on Finch Road, so the people who reply are the neighbors who may become clients one day.
+It doesn't mention her once. But everybody within a mile has an opinion about what should open on Finch Road, and the people who tell her are exactly the people who'll sell a house there one day. When they do, they'll know one agent's name already.
 
-### How long it takes
+### Where the Two Hours Go
 
-Four posts a week can sound like a lot for someone who spends the day at showings. It's manageable if you separate the writing from the publishing. When you write one post at a time, you have to find a photo, think of a subject and open the app four times a week. When you write all four on Monday, you do this once:
-
-| Task | When | Time |
+| What | When | Time |
 |---|---|---|
-| Write 4 posts and choose the photos | Monday | 60 minutes |
-| Schedule the posts | Monday | 15 minutes |
-| Reply to comments and messages | Tuesday to Friday, 10 minutes a day | 40 minutes |
-| Take extra photos of streets, shops and homes | Between showings | 5 minutes |
+| Write four posts, pick photos | Monday | 60 minutes |
+| Schedule them | Monday | 15 minutes |
+| Answer people | Tuesday to Friday | 10 minutes a day |
+| Take a few extra photos | Between showings | 5 minutes |
 
-That adds up to 2 hours a week. The replies are the only part that has to happen every day.
+You're driving around the neighborhood all week anyway. When a sign goes up or a street is suddenly full of blossom, stop and take the picture. Put them all in one album on your phone. Monday goes a lot faster when you're choosing and not searching.
 
-The 5 minutes for extra photos are easy to skip, and they're what makes the hour on Monday possible. You're already driving through the neighborhood, so stop when you see a new shop sign or a street in bloom. Save the pictures in an album on your phone, and you'll have something to post in a quiet week.
+### When You Have Nothing to Sell
 
-### What to post when you have no listings
+If you're new, you may think you've got nothing to say until your first listing. You've got plenty. People follow a local agent for the "local" as much as the "agent."
 
-New agents often think that they have nothing to say until they get their first listing. But most of what followers want from an agent has nothing to do with a specific home. They want someone who knows the area and can explain how buying and selling work. You can show both from your first day:
+- Take one line from a closing statement and explain it. Most people see that document a handful of times in their lives, and nobody's ever told them what half of it means.
+- Film the walk from the station to the park. Say how long it takes.
+- Ask which street has the best holiday lights. Prepare for an argument.
+- Tell people what to look for in the basement after heavy rain.
+- Say what homes went for on one street this year. Use public records and leave the names out.
 
-- **Explain one line from a closing statement.** Most people see this document only a few times in their lives, and a single line is enough for a post.
-- **Film the walk from the station to the park, and say how long it takes.** A map shows the distance, but not what the walk is like.
-- **Ask followers which street has the best holiday lights.** People enjoy recommending their own street.
-- **Explain what to check in a basement after heavy rain.** Homeowners need this even if they never plan to sell.
-- **Share what homes sold for on one street this year.** Use public records, and leave out names.
+## One House, Four Posts
 
-## How to post a real estate listing on social media
+So a listing comes in. You post it on Monday, and then again the week after, in case anybody missed it. The people who follow you closest didn't miss it. They've now seen it three times, and they were the ones who might have sent it to a friend.
 
-When you do have a listing, the usual approach is to publish it, and then publish the same post again the following week in case somebody missed it. Your most active followers see all of these posts. By the third one they've stopped reading, and these are the people who are most likely to share a home with a friend.
+A house goes through stages, though, and at each one people want to know something else. First, what is it? Then, what's wrong with it? Then, when can I see it? Write one post for each and you can talk about the same house for weeks.
 
-A listing goes through several stages, though, and at each stage people want to know something different. At first they want to know what the home is like. Those who are interested then have questions. After that they want to see it. If you write one post for each of these stages, you can mention the same home several times without repeating yourself:
+Our agent has 27 Larch Street. Three bedrooms, one and a half baths, and a front room where the owner taught piano.
 
-| When | Purpose | Network |
-|---|---|---|
-| Day 1 | Introduce the home with one unusual detail | Instagram |
-| Day 4 | Answer common questions | Facebook |
-| Day 10 | Invite people to the open house | All networks |
-| After the sale | Show how you work | LinkedIn |
+### Day 1: The One Thing You'd Tell a Friend
 
-The examples below are for one of the sample agent's two listings, 18 Alder Court. It has 3 bedrooms, 1.5 baths and a heated workshop.
+:::copy Introducing the home
+There are two dents in the floor of the front room at 27 Larch Street. That's where the piano stood. The owner gave lessons here for 31 years, and half the town learned "Für Elise" by that window.
 
-### 1. Introduce the home with one detail
+It has 3 bedrooms, 1.5 baths and very good light in the afternoon.
 
-Many homes in the same area have the same number of bedrooms and a similar kitchen. If your first post lists these features, it reads like all the others. So start with the one thing that makes this home different, and mention the rest afterward:
-
-:::post instagram
-from: A local real estate agent
-when: Day 1
-18 Alder Court has a heated workshop, 14 by 20 feet, with its own door to the yard. The previous owner built kites here for 31 years, and his pencil marks are still on the wall.
-The home has 3 bedrooms and 1.5 baths.
-See the full listing through the link in our profile.
+The full listing is in our profile.
 :::
 
-An agent in a hurry might have called this a "stunning home with versatile bonus space." That could describe almost any property, and a reader forgets it immediately. The kite builder is different. Someone who knows a woodworker or a painter will think of that person and send them the post.
+"Stunning home with versatile living space" would have been quicker to write. It would also have fitted every house on the street. This one gets sent to somebody's sister who took lessons there.
 
-If you can't find such a detail, ask the seller what they'll miss most about the house. They've lived there for years, and they know things that don't appear on a listing sheet.
+If you can't find the piano in a house, ask the sellers what they'll miss. They always know.
 
-### 2. Answer common questions
+This is one for Instagram, with a photo of the dents.
 
-A few days later, the people who liked the first post have had time to think about it. They wonder how old the roof is and what the kitchen needs. Facebook works well for this post, because people often ask such questions in the comments. Include the drawbacks as well as the benefits:
+### Day 4: The Honest One
 
-:::copy Facts about a listing
-Four things to know about [address] before you visit:
+By now the people who liked it have started wondering about the roof. Facebook's good for this, because they'll ask in the comments.
+
+:::copy Four things to know about a home
+Four things to know about [address] before you come and see it:
 
 1. The roof was replaced in [year].
-2. The kitchen is original and could use an update.
-3. The yard gets sun until about [time] in June.
-4. Trains pass [twice a day], and you can hear them from the back bedroom.
+2. The kitchen is original, and it looks it.
+3. The yard gets the sun until about [time] in June.
+4. Trains go by [twice a day]. You'll hear them in the back bedroom.
 
-Do you have another question? Ask in the comments and I'll find out.
+Anything else? Ask below and I'll find out.
 :::
 
-Agents hesitate to mention something like the trains, because it could keep a buyer away. But buyers will hear them during the visit anyway. Someone who minds the noise would have said no at that point, after you and the seller had prepared for the appointment. Someone who doesn't mind has learned that you tell people the truth, and they'll believe what you say about the roof as well.
+You'll want to leave the trains out. But they'll hear the trains. Either they find out now, on their phone, or they find out standing in the back bedroom on a Saturday you both gave up for it. And someone who doesn't mind trains has just learned that you'll tell them the truth, so they'll believe you about the roof.
 
-The home belongs to the seller, so get their approval before you publish it. Explain why you want to include the drawbacks, because it isn't obvious to someone who hopes for a high offer.
+It isn't your house, so the seller has to agree to this before it goes up. Explain why you'd like to do it. It isn't obvious to somebody hoping for a high offer.
 
-### 3. Invite people to the open house
+### Day 10: Come and See It
 
-By now the followers who are interested know the home, and the next step is to visit it. This post only has to tell them when, where to park and what to look at first. Keep it short, so it fits on X and works on every network:
+:::copy The open house
+Open house at [address], [Saturday], [11 to 1]. Park on [street]. Start with [the best thing], and ask me anything.
 
-:::copy Open house invitation
-Open house at [address], [Saturday] from [11 to 1]. Please park on [street]. Start with [the best feature], and ask me anything about the home.
-
-Can't make it? Send me 2 times that suit you: [link]
+Can't make it? Send me two times that suit you: [link]
 :::
 
-The second paragraph is for the people who work on Saturdays. Without it, an interested buyer who can't come at 11 has to call you to find another time, and many put that off. The link opens a form that asks for a name, a phone number and 2 possible times, and you then confirm one of them. You can use our free [showing request form](/templates/real-estate-showing-request) for this, and our [open house sign-in form](/templates/real-estate-open-house) on the day.
+It's short enough for X and works everywhere else. The second line is for the nurse who works Saturdays. Without it she has to call you, and she'll mean to. The link can go to a form that asks for a name, a number and two times, and then you confirm one. We have a free [showing request form](/templates/real-estate-showing-request), and an [open house sign-in form](/templates/real-estate-open-house) for the day itself.
 
-### 4. Show how you work after the sale
+### After the Sale: For the Next Seller
 
-The first three posts were for buyers. The fourth is for sellers, who are deciding which agent to trust with their own home. A photo of a "Sold" sign tells them that you sold something, but every agent can show one. What they'd like to know is what you did to make it happen:
+The first three were for buyers. This one's for the person on the next street who's thinking of selling and has seen four hundred photos of a Sold sign.
 
-:::copy After the sale
+:::copy After it sold
 [Address] sold in [number] days.
 
-The sellers and I first discussed a higher price. We then looked at [number] similar homes nearby that had been on the market for [2 months or more], and they decided to start lower.
+When we first talked, the sellers had a higher price in mind. We looked at [number] similar homes nearby that had been on the market for [two months or more], and they decided to start lower.
 
-If you're planning to sell this year, I can prepare the same comparison for your home.
+If you're thinking of selling this year, I'll make you the same comparison.
 
 Shared with the sellers' permission.
 :::
 
-A homeowner who reads this learns how you set a price and that you're willing to have a difficult conversation about it. The offer at the end follows naturally, because they've just seen what the comparison is good for. Only publish this if the details are true and the sellers have agreed. The price they first had in mind is private information.
+A Sold sign says that a house sold. This says what you did about it. It goes well on LinkedIn too. Only post it if every word is true and the sellers said yes, and don't give away the price they started with. That's theirs.
 
-## Fair housing rules for real estate posts
+## Fair Housing: The Words to Watch
 
-Before any of these posts go out, there are two things to check. The first is the wording.
+This is the part to be careful with. In the United States, the Fair Housing Act makes it illegal for a housing ad to state a preference for or against people because of a protected trait. The details are in the [federal rule on housing ads](https://www.law.cornell.edu/cfr/text/24/100.75). A quick post on your page may not feel like an ad. We'd treat every post about a listing as if it were one.
 
-In the United States, the Fair Housing Act makes it illegal for a housing ad to state a preference for or against people because of a protected trait. The [federal rule on housing ads](https://www.law.cornell.edu/cfr/text/24/100.75) gives the details. A casual post on your page may not feel like an ad to you, but we recommend treating every post about a listing as one.
+Hardly anyone does this on purpose. It's the friendly sentences that get people into trouble. "Perfect for a young family!" is meant as a compliment to the house. It also says who the house is for, and so who it isn't for.
 
-Few agents would write something openly discriminatory. The problems come from friendly sentences about who might enjoy the home. "Perfect for a young family" is meant as a compliment to the house, yet it also says who the home is for, and by implication who it isn't for. The way to avoid this is to describe the property and let readers decide whether it suits them:
+Describe the house and let people work out for themselves whether they'd like it:
 
-| Avoid | Write this instead |
+| Leave out | Write |
 |---|---|
 | "Perfect for a young family" | "3 bedrooms and a fenced yard, 2 blocks from Cole Park" |
-| "Ideal for empty nesters" | "Everything on one level, with no steps from the garage" |
-| "Great bachelor pad" | "1 bedroom above the shops, with a west-facing balcony" |
+| "Ideal for empty nesters" | "Everything on one floor, no steps from the garage" |
+| "Great bachelor pad" | "1 bedroom above the shops, with a balcony that gets the evening sun" |
 | "Walk to your new church" | "10 minutes on foot to the center of town" |
 
-In each row, the version on the right gives the reader more information. A family can see that there are three bedrooms and a park, and so can a couple who want an office and a place to walk the dog. You haven't lost the family by leaving out the word.
+The right-hand side is better writing as well. A family can see the three bedrooms and the park. So can two people who'd like an office and somewhere to walk the dog.
 
-The rule also matters when you choose who sees a post. If you pay to promote a listing, don't select an audience based on a protected trait.
+It counts when you pay for a post, too. If you're promoting a listing, don't pick an audience based on a protected trait.
 
-Your state, brokerage and listing service may have additional rules, such as showing the brokerage's name on every post. Ask your broker for the full list, and take legal questions to a lawyer. This guide isn't legal advice.
+Your state, your brokerage and your listing service may have rules of their own, such as putting the brokerage's name on every post. Ask your broker for the whole list, and take legal questions to a lawyer. We aren't one.
 
-## How to check photos before you post
+## Look Behind the Kitchen
 
-The second thing to check is the photos. A home for sale is often still occupied, and a camera records everything in the room. You look at the picture and see a bright kitchen. A stranger can enlarge it and read the calendar on the wall, which says when the family will be on vacation. Look at the background of each photo before you publish it.
+Somebody still lives in most of the houses you're selling. You look at the photo and see a bright kitchen. A stranger zooms in on the calendar by the fridge and sees that the family's away from the 9th to the 23rd.
 
-For the sample listing, the check looks like this:
+So before anything goes up, look at each photo twice, the second time for what's in the background. Crop out the calendar. If the alarm panel's in the picture of the hallway, don't use that one at all. The same goes for family photos, letters on the counter and the names of kids' schools.
 
-:::board
-title: Photo check for 18 Alder Court
-columns: Photo | In the background | Use it?
-Workshop | Pencil marks on the wall | +Yes
-Kitchen | Calendar with the family's dates | -Crop it
-Hallway | Alarm panel by the door | -Leave out
-Back yard | Nothing private | +Yes
-pop: shield | Owner's permission, in writing | Saved before the first post
+A few more:
+
+- **Get permission in writing** before you show the inside of a home, and say where the pictures will go. Agreeing to a listing isn't agreeing to Instagram. A [photo release form](/templates/creative-photo-release) keeps the answers in one place.
+- **Check the photographer's terms.** You may only be allowed to use the photos in the listing.
+- **Never post when the owners are away.** Open house times, yes. Their vacation, no.
+- **Ask the buyers** before you post them on the doorstep with the keys. It's a lovely moment, and some people have a reason for not wanting others to know where they live.
+
+## Answering Comments
+
+Answer the same day. Someone asking about a house on Tuesday is standing in another one by Thursday.
+
+**"How much is it?"** Tell them, even if it's in the post. "It's listed at [price]. Would you like the floor plan as well?" Don't write "DM me for details." They asked a simple question, and you've given them homework.
+
+**"Is it a safe area?"** Go carefully here. Don't give an opinion, not even a nice one, because if you call one area safe, people will notice when you don't say it about another. That can turn into a fair housing problem. You could answer:
+
+:::copy When someone asks if an area is safe
+I can't rate an area for you, but the police department can tell you what information it publishes. It's also worth coming by at different times of day.
+
+I'd be happy to show you the home on [day] at [time].
 :::
 
-The kitchen photo can still be used once the calendar is cropped out. The hallway photo can't, because it shows what kind of alarm the house has and where it is.
+**"That's way too much for that street."** This person isn't going to buy it. But the seller's reading, and so is everybody who might sell next year, and they'd all like to see how you take it. "Thanks for saying so. Here are three nearby that sold this [season]: [addresses and prices]. Happy to explain how we compared them." Then leave it there.
 
-A few other points apply to every listing. The first is permission. Ask the owner in writing before you show the inside of the home, and tell them where the photos will appear, since agreeing to a listing isn't the same as agreeing to an Instagram post. A [photo release form](/templates/creative-photo-release) keeps the answers in one place. Check the photographer's terms as well, because you may only have the right to use the photos in the listing itself.
+When somebody's serious, get them on the phone or into email. For staying in touch over the months after that, we have templates in [email marketing for real estate](/blog/email-marketing-for-real-estate).
 
-Then think about what your text reveals. Publish the open house times, but never the dates when the owners are away. And when a sale is complete, ask the buyers before you post their photo in front of the house. It's a happy moment, but some people don't want others to know where they live.
+## The Tools
 
-## How to reply to comments and messages
+You can do all of this from your phone, one post at a time. A tool lets you write on Monday and have Saturday's go out while you're putting up signs. These prices are from each company's website on December 22, 2026, for monthly billing.
 
-A comment is often the first time a follower speaks to you, so the reply matters as much as the post. Reply the same day. Someone who asks about a home on Tuesday may be looking at another one by Thursday.
+### If You Work Alone
 
-Answer the question first, then offer one next step. Three kinds of comment come up often, and each needs a little thought. The first is a request for the price:
+Here's what three accounts would cost:
 
-:::copy When someone asks for the price
-It's listed at [price], [Name]. Would you like the floor plan as well? I can send it here or by email.
-:::
-
-Give the price even if it's already in the post. It may be tempting to answer "Send me a message for details," but it asks the person to do more work for a simple fact, and they may not write again. A quick answer keeps the conversation going, and the floor plan gives them a reason to continue it.
-
-The second is whether the area is safe. This one is harder, because a helpful answer can get you into trouble:
-
-:::copy When someone asks if the area is safe
-I can't rate an area for you, but the police department can tell you what information it publishes. I'd also suggest visiting at different times of day. I'm happy to show you the home on [day] at [time].
-:::
-
-Don't give your own opinion on safety, even a positive one. If you call one area safe, people will notice when you don't say it about another, and that can lead to fair housing problems. The reply sends them to a source that can answer and still offers your help.
-
-The third is the comment that the price is too high:
-
-:::copy When someone says the price is too high
-Thanks for the comment. Here are 3 homes nearby that sold this [season]: [addresses and prices]. I'm happy to explain how we compared them.
-:::
-
-The person who wrote this may have no intention of buying. But others are reading, including the seller and people who are thinking about selling. They want to see how you respond when someone questions your work, so stay polite and use facts.
-
-When someone shows serious interest, move the conversation to a call or an email, where you can ask what they're looking for. To stay in touch over the following months, use the templates in our guide to [email marketing for real estate](/blog/email-marketing-for-real-estate).
-
-## Best social media tools for real estate agents
-
-You can follow this plan by posting from your phone on each day. A tool becomes useful when you want to write on Monday and have the posts go out by themselves on Tuesday, Wednesday, Thursday and Saturday. Which one you need depends mainly on whether you work alone or with other agents. We read these prices on each company's website on December 22, 2026. They are billed monthly.
-
-### Tools for a solo agent
-
-An agent who works alone needs scheduling and a place to answer messages. Both are available for free. Here is what 3 social accounts cost:
-
-| Tool | Price a month | What you get |
+| Tool | A month | |
 |---|---|---|
-| [Meta Business Suite](https://www.facebook.com/business/tools/meta-business-suite) | Free, for Facebook and Instagram only | Posts and messages in one place |
+| [Meta Business Suite](https://www.facebook.com/business/tools/meta-business-suite) | Free | Facebook and Instagram only, with messages |
 | [Buffer Free](https://buffer.com/pricing) | Free | Up to 10 scheduled posts for each account |
-| [Buffer Essentials](https://buffer.com/pricing) | $18 | Unlimited scheduled posts and 2 years of history |
-| [Claritia Growth](/pricing) | $49, for up to 5 accounts | Social posts, listing emails and showing forms |
+| [Buffer Essentials](https://buffer.com/pricing) | $18 | Unlimited scheduled posts |
+| [Claritia Growth](/pricing) | $49, up to 5 accounts | Posts, listing emails and showing forms |
 
-If you only use Facebook and Instagram, choose Meta Business Suite. It's free, and because it includes messages from both networks, you can do your 10 minutes of replies in one place.
+If you're only on Facebook and Instagram, use Meta's own. It's free, and comments and messages from both are in one place, so that's your ten minutes a day.
 
-If you also use LinkedIn, Meta's tool doesn't cover it, so choose Buffer's free plan. Its limit is 10 scheduled posts for each account at a time. With 4 posts a week, you stay well below that when you schedule one week ahead. You'd only need the $18 plan if you wanted to plan further ahead or look at results from more than the past month.
+If you're on LinkedIn as well, take Buffer's free plan. Ten posts waiting on each account is more than two weeks at our pace. One thing to know: it can't publish to a personal Instagram profile by itself. It sends you a reminder, which will arrive in the middle of a showing. Switch to a professional account and it goes out on its own.
 
-One detail about Buffer can cause confusion. It can't publish automatically to a personal Instagram profile, and sends you a reminder to post instead. Use a professional account if you want the post to go out while you're at a showing.
+### If There Are Several of You
 
-### Tools for a real estate team
+Now you have another problem. Five agents post under one brokerage's name, and one of them writes "perfect for a young family." Somebody has to read things first, so you need approvals. All of these have them. This is for 5 people and 10 accounts:
 
-When several agents post for the same brokerage, a new problem appears. Each of them may write well, but one unfortunate phrase or a wrong price reflects on everyone. Someone should review each post before it's published, so a team needs a tool with approvals. All of the plans below include them.
-
-Here is the cost for a brokerage with 5 people and 10 social accounts:
-
-| Tool and plan | Price a month | People included | Accounts included |
+| Tool | A month | People | Accounts |
 |---|---|---|---|
 | [SocialPilot Agency](https://www.socialpilot.co/pricing) | $80 | 5 | 20 |
 | [Sendible Plus](https://www.sendible.com/pricing) | $99 | Unlimited | 18 |
 | [Buffer Team](https://buffer.com/pricing) | $120 | Unlimited | 10 |
 | [Claritia Pro](/pricing) | $149 | Unlimited | 15 |
 
-The number of people decides which one is cheapest. SocialPilot charges for each person beyond those included, while the other three don't.
+It mostly depends on how many of you there are. With two people, SocialPilot's Business plan is $40 with 10 accounts and manager approval. Up to eight, take SocialPilot Agency, where each extra person is $5, so eight cost $95. A ninth would make it $100, and at that point Sendible is $99 no matter how many join.
 
-- **For 2 people, choose SocialPilot Business.** It costs $40 a month, covers 10 accounts and includes manager approval.
-- **For up to 8 people, choose SocialPilot Agency.** Each extra person costs $5 a month, so 8 people cost $95.
-- **For 9 people or more, choose Sendible Plus.** A ninth person would bring SocialPilot to $100, and Sendible stays at $99 however many agents join, as long as you need no more than 18 accounts.
-- **For social posts and email together, consider Claritia Pro.** It's the most expensive option for posts alone, but it also includes 50,000 emails a month. Compare it with the cost of the social tool and your email tool together.
+Claritia is the most expensive one here if all you want is posts. It also comes with 50,000 emails a month, so compare it with what you're paying for the social tool and the email tool together.
 
-## How to manage real estate social media with Claritia
+## A New Listing in Claritia
 
-[Claritia](/solutions/real-estate) is our agentic marketing platform for social posts, email and forms. Each new listing needs all three: the posts from this guide, an email to the buyers on your list, and a page where people can ask for a showing. Claritia can turn one listing into this set.
+[Claritia](/solutions/real-estate) is our product. A new listing usually needs posts, an email to the buyers on your list, and a page where people can ask to see it. You type in the address and the facts, and it drafts all of that together, with a different post for each network. You change what you want and approve it, and only then does it go out.
 
-You begin by entering the address and a few facts. Include the details that make the home different, such as the workshop at 18 Alder Court, because the drafts can only be as specific as what you provide. Claritia then writes a separate post for LinkedIn, Instagram, X and Facebook, so you don't have to shorten the same text for one network and lengthen it for another. Everything stays a draft until you approve it, and then you schedule it.
+It can only be as good as what you tell it. If you put in "3 bed, 1.5 bath," you'll get three beds and a bath and a half. Put in the piano.
 
-This example shows one announcement from a coffee roaster, written for 4 networks:
+Here's one announcement from a coffee roaster, written for four networks:
 
 ![One announcement written as separate posts in Claritia for LinkedIn, Instagram, Facebook and X](/assets/blog/ui/ui-social-posts.webp)
 
-There are some limits to know about, and the first is the most important one:
+What it won't do matters here, so read this bit:
 
-- Claritia doesn't check posts against fair housing rules, so review each one yourself. A draft can contain a phrase like the ones in the table above.
-- It doesn't publish to TikTok or YouTube. Buffer supports both.
-- It isn't a CRM and doesn't book showings. The form collects 2 times, and you confirm one.
-- It doesn't collect leads from listing sites. Our guide to [marketing automation for real estate](/blog/marketing-automation-for-real-estate) explains which tools do.
+- **It doesn't check posts against fair housing rules.** A draft can have one of those phrases in it. Read every one.
+- It doesn't post to TikTok or YouTube. Buffer does.
+- It isn't a CRM and doesn't book showings. The form collects two times, and you confirm one.
+- It doesn't bring in leads from listing sites. Our guide to [marketing automation for real estate](/blog/marketing-automation-for-real-estate) covers tools that do.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to draft 4 posts and an email for one of your current listings.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and get four posts and an email drafted for a home you're selling now.
 
-## How to measure your real estate social media results
+## What to Count
 
-After a month of regular posting, you'll want to know whether it works. The number of likes is the first thing you'll see, but it doesn't answer the question. Some likes come from other agents, and others from friends who would like anything you publish.
+Likes will be the first thing you see, and some of them come from other agents.
 
-Count the things that can lead to a client instead:
+Once a month, count three things: showing requests from people who saw a post, messages from past clients, and new followers who live nearby. Then look at which posts they came from. Our agent's month might look like this:
 
-- Showing requests from people who saw a post
-- Messages from past clients
-- New followers who live in your area
+| Post | Comments | Showing requests |
+|---|---|---|
+| The bakery | 31 | 0 |
+| Four things about 27 Larch Street | 18 | 2 |
+| Do I pay if the sale falls through? | 9 | 0 |
+| Open house on Saturday | 4 | 1 |
 
-Once a month is often enough, because the numbers for a single week are too small to mean much. Then check which posts brought them in. For the sample agent, March looked like this:
+She should do the "four things" post for every listing from now on. That one with the trains in it brought two of the three requests.
 
-:::board
-title: Social media results for March
-columns: Post | Comments | Showing requests
-The bakery on Finch Road | 31 | None
-Four facts about 18 Alder Court | 18 | #2 requests
-Do I pay if the sale falls through? | 9 | None
-Open house on Saturday | 4 | #1 request
-pop: star | Repeat the listing facts post | It brought 2 of the 3 requests
-:::
-
-If the agent only looked at comments, the bakery would be the clear winner and the open house post would seem like a failure. The last column tells a different story. The post with four facts brought 2 of the 3 showing requests, and the open house invitation, with only 4 comments, brought the third.
-
-That doesn't mean the agent should give up on the bakery. The people who comment on a local bakery are likely to live nearby, and some of them will sell a home one day. The two kinds of post do different jobs, so the agent should publish a facts post for every new listing and keep the local posts for the people who may need an agent later.
+She should also keep posting about the bakery. Thirty-one people who live near Finch Road just talked to her, and none of them had to be thinking about moving.
 
 ## Conclusion
 
-A real estate page is useful to people for years before they need an agent, provided there's something on it for them. The weekly plan takes care of that. It gives you a local post, a home, an answer and an invitation, whether or not you have a listing that week. Describe each property accurately, check your photos and reply the same day, and the page will show people how you work.
+You already know more about your part of town than anyone who follows you. You know what sold, what's opening, and which basements flood. Put some of that on the page, and people will have a reason to be there long before they need an agent.
 
-You don't have to start with all four. Next Monday, write one local post and one answer to a question clients often ask. When that has become a habit, add the other two.
+If four a week sounds like a lot, begin with two. Next Monday, write one about a place and one that answers something a client asked you last week.
 
-## FAQs about social media management for real estate
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, no card needed, and approve every post before it goes up.
+
+## FAQ
 
 ### Which social media platform is best for real estate agents?
 
-It depends on your clients. Facebook suits agents who work with established local homeowners, Instagram suits homes that photograph well, and LinkedIn suits relocation and commercial property. Choose one you can update every week before you add another.
+It depends on who you work with. Facebook is good for homeowners who've been in the area for years, Instagram for homes that photograph well, and LinkedIn for relocations and commercial property. Get one going before you add another.
 
-### How often should a real estate agent post on social media?
+### How often should a real estate agent post?
 
-Aim for 4 posts a week. If that's too many at first, start with 2 and keep the same days.
+Four times a week is a good rhythm. If that's too much, do two, and keep the same days.
 
 ### When should you post a new listing?
 
-Post it as soon as the listing is live and the owner has given permission. For other posts, see our guides to the best time to post on [Facebook](/blog/best-time-to-post-on-facebook) and [Instagram](/blog/best-time-to-post-on-instagram).
+As soon as it's live and the owner has said yes. For everything else, see the best time to post on [Facebook](/blog/best-time-to-post-on-facebook) and [Instagram](/blog/best-time-to-post-on-instagram).
 
 ### Can AI write real estate posts?
 
-Yes, AI can write a first draft from the facts you provide. Check that every detail is correct and that the wording follows fair housing rules before you publish it.
+It can write a first draft from your facts. Check the details, and check the wording against fair housing rules, before you publish it.
 
 ### Should each agent have a page, or only the brokerage?
 
-Use both if you have the time. People often prefer to follow a person, so agents can post from their own pages and the brokerage can share the best posts.
+Both, if there's time. People would rather follow a person, so let agents post from their own pages and have the brokerage share the best ones.

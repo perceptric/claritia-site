@@ -1,171 +1,160 @@
 ---
 title: HubSpot Klaviyo Integration: How to Connect Them and Costs (2027)
-description: How the HubSpot Klaviyo integration works, what syncs, what it costs from $29 a month, and a quick overlap test that shows if you need both tools at all.
+description: Connect HubSpot and Klaviyo with the KAV Labs app from $29 a month, or by hand for free. See what syncs, the full monthly bill, and whether you need both.
 category: Integrations
 kind: integration
 date: 2027-05-05
 ---
 
-HubSpot and Klaviyo can be connected with an app from a company called KAV Labs. It costs $29 a month for up to 1,000 HubSpot contacts, after a 30-day trial. Klaviyo doesn't have a built-in connection to HubSpot, so the only other way is to move the contacts by hand as files.
+Your sales rep has spent three weeks getting a shop in Portland to place its first big order. This morning the owner got an email from you: "New here? Take 10% off your first ball of yarn!"
 
-Businesses usually look for this connection because their customer information is in two places. The sales team works in HubSpot and can't see which marketing emails a customer has read. The marketing team works in Klaviyo and doesn't know that a customer is in the middle of a negotiation. Each team makes decisions with half of the information.
+That came from Klaviyo. Klaviyo had no idea, because the three weeks are in HubSpot.
 
-A connection can solve that, but it's also a third product to pay for and look after. This guide therefore starts with a short test that shows whether you need it. It then explains what the app syncs, what the full setup costs each month, how to connect the two without sending the wrong emails, and when it would be better to use only one of them.
+It's a common setup. The online store runs on Klaviyo, the wholesale side runs on HubSpot, and the two have never met. You can introduce them. It costs $29 a month and up, takes an afternoon if you're careful, and can send the wrong email to several hundred people if you're not. So this guide goes slowly in the places where that happens.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to see whether one marketing tool beside your HubSpot CRM would cover what you do today.
+It also starts with a ten-minute test, because you may find you don't need the connection at all.
 
-## Key takeaways
+To connect HubSpot and Klaviyo, install the KAV Labs app from HubSpot's marketplace. Klaviyo has no built-in HubSpot connection. The app brings contacts and deal changes from HubSpot into Klaviyo, and shows Klaviyo's opens and clicks on each HubSpot contact. It has a 30-day trial, then costs $29 a month for up to 1,000 HubSpot contacts. You can also move contacts by hand, as files, for free.
 
-- The app brings HubSpot contacts and deal changes into Klaviyo, and shows Klaviyo opens and clicks on each HubSpot contact.
-- You'll pay up to three bills: Klaviyo, HubSpot if you're on a paid plan, and KAV Labs for the connection.
-- HubSpot contacts that you copy into Klaviyo can count toward your Klaviyo bill, so send across only the lists you'll use.
-- Shops with a real sales team often need both tools. A small team with one kind of customer rarely does.
-- If you keep HubSpot for sales and want one simpler tool for marketing, Claritia syncs with HubSpot from $49 a month.
+- Count how many people are in both tools before you install anything.
+- Pause your Klaviyo flows before the first contacts arrive.
+- Everyone you copy into Klaviyo who can be emailed counts toward your Klaviyo bill.
 
-## Do you need both HubSpot and Klaviyo?
+## First, Count Who's in Both
 
-A connection is useful when the same people are in both tools. If they aren't, there's nothing for it to connect. So before you install anything, find out how large the overlap is.
+Export the email addresses from HubSpot. Export them from Klaviyo. Put both in one spreadsheet and count the ones that appear twice.
 
-Export the email column from each tool, put both in one spreadsheet and count the addresses that appear twice. It takes about ten minutes, and the result falls into one of three groups. We'll use a skincare brand as an example, with illustrative details. It sells creams online to 4,800 shoppers, who are in Klaviyo. It also sells in bulk to 700 spas and salons, which are in HubSpot.
+That number tells you nearly everything. We'll use a yarn company to show how. (We made it up.) It sells to 4,800 knitters through its online store, and they're in Klaviyo. It also sells by the box to 700 yarn shops, and they're in HubSpot.
 
-| People in both | What it usually means | What to do |
+**If hardly anyone is in both**, say 40 people, you've got two businesses that happen to share a name. Leave the tools apart. Go through the 40 by hand, take them off whichever list annoys them, and keep your $29.
+
+**If a good part of them are in both**, connect the tools. For the yarn company that would happen if shop owners also order for themselves, which they do, because nobody opens a yarn shop without a knitting habit. Then the rep would like to see that an owner has just read about the new merino, and marketing would like to stop offering beginner discounts to a shop with four thousand balls of the stuff.
+
+**If almost everyone is in both**, you've got one list and you're paying to store it twice. A connection would keep the two copies tidy, and you'd be paying a third company for that. Pick one tool. We'll get to which.
+
+These are our own rules of thumb. If your overlap is only 12 people but they're your 12 biggest accounts, connect them.
+
+## What the Integration Syncs
+
+This comes from [the app's page in HubSpot's marketplace](https://ecosystem.hubspot.com/marketplace/listing/klaviyo), which we read on December 22, 2026. KAV Labs is a Klaviyo partner, and the page calls this the official Klaviyo integration for HubSpot.
+
+| What | Which way | What it's good for |
 |---|---|---|
-| A handful, such as 40 of 5,500 | You have two separate audiences | Keep the tools apart. Fix the 40 by hand |
-| A good part, such as spas whose owners also buy for themselves | Each team is missing half the story | Connect them |
-| Almost everyone | You're storing one audience twice | Pick one tool and close the gap it leaves |
+| Contacts, all of them or chosen lists | HubSpot to Klaviyo | Writing to shops from the same tool as everyone else |
+| Contact details, like the type of business | HubSpot to Klaviyo | Keeping shops out of the "10% off your first ball" email |
+| Changes to a deal's stage | HubSpot to Klaviyo | Starting a welcome series when a shop signs up |
+| Opens, clicks and campaigns | Klaviyo to HubSpot | Seeing what a shop has read before you call |
 
-In the first case, the two tools do different jobs for different people, and that is a good setup. In the second, a connection gives both teams something they need. A salesperson who calls a spa can see that the owner has just read an email about the new range, and the marketing team can leave that spa out of an offer for new customers. In the third case, a connection would keep two copies of the same list up to date. It would work, but you'd be paying three companies to do the work of one.
-
-The skincare brand finds 40 people in both tools. It had planned to buy the app, but it would pay $29 a month to help 40 people, and someone can correct 40 records by hand. If the brand later starts to sell to spa owners through the online store as well, the number will grow, and it can repeat the test.
-
-These groups are our own rule of thumb. If a small overlap contains your largest customers, the connection may still be worth it.
-
-## What the HubSpot Klaviyo integration syncs
-
-If the test shows that you need a connection, the next question is whether this one carries the information your teams are missing. The details below come from [the app's page in HubSpot's marketplace](https://ecosystem.hubspot.com/marketplace/listing/klaviyo), read on December 22, 2026. KAV Labs is a Klaviyo partner, and the page calls the app the official Klaviyo integration for HubSpot.
+The deal stage is the one we'd do this for. Today, when a shop says yes, the rep has to remember to tell whoever does the emails. On a good day, they do. With the app, the rep moves the deal to "won", which they were going to do anyway, and the welcome emails start.
 
 [![HubSpot's home page](/assets/blog/tools/hubspot.webp)](https://www.hubspot.com/)
 
-| What moves | Which way | Why you'd want it |
-|---|---|---|
-| Contacts, all of them or only some lists | HubSpot to Klaviyo | Email a spa owner from the same tool as everyone else |
-| Changes to a deal's stage | HubSpot to Klaviyo | Start an email series when a spa signs its first contract |
-| Contact details, such as the type of business | HubSpot to Klaviyo | Keep business buyers out of the "10% off your first cream" email |
-| Opens, clicks and campaigns | Klaviyo to HubSpot | See that a spa read about the new range before you call |
+Companies, owners, orders, invoices and products are on the app's list too. The page doesn't say which way each one goes. If you need, say, online orders to show up in HubSpot, ask KAV Labs first and then try it with one real order during the trial.
 
-Most of the information moves from HubSpot to Klaviyo. This makes sense, because Klaviyo sends the emails and needs to know more about the people who receive them. What comes back is the reaction, which tells the salespeople who is interested.
+It has more than 400 installs and five stars, but the stars come from three reviews. One of the three says it fixed a mismatch in who had unsubscribed. That's the most important thing for it to get right, so check it yourself while the trial is free.
 
-The change in a deal's stage is probably the most useful item in the table. Without it, someone in sales has to tell someone in marketing that a new spa has signed, and on a busy day that message is forgotten. With it, the welcome emails for a new business customer can start when the salesperson updates the deal, which they'd do in any case.
+Before you install, look at the marketplace page for the HubSpot and Klaviyo plans it works with, and make sure you've got a HubSpot admin around. Not every user is allowed to install apps.
 
-Companies, owners, orders, invoices and products are also on the app's list of shared data. The page doesn't say in which direction each of them travels, so ask KAV Labs if you depend on one of them.
+## What It Costs to Run Both
 
-The page shows more than 400 installs and a full five-star rating, but the rating comes from only three reviews, so it doesn't tell you much. One reviewer says the app solved a mismatch in who had unsubscribed. That is an important thing for a connection to get right, and you should test it yourself during the trial.
+The $29 is the small part. For the yarn company, with two people in sales and 5,000 people on the marketing side, a month looks like this:
 
-Check three points before you install it:
-
-- **Your HubSpot plan.** The marketplace page lists the plans it works with.
-- **Your HubSpot permissions.** Not every user can install an app, so an admin should do it.
-- **Your Klaviyo plan.** You need an account on a plan that the app supports.
-
-## Cost of HubSpot and Klaviyo together
-
-The app is the cheapest of the three products, so its price by itself doesn't show what the setup costs. The table shows the whole monthly bill for the skincare brand, compared with two simpler setups. It has two people in sales and about 5,000 people on the marketing side, and everything is billed monthly.
-
-| | Both tools, linked | Klaviyo only | HubSpot for sales, Claritia for marketing |
+| | HubSpot, Klaviyo and the app | Only Klaviyo | HubSpot for sales, Claritia for marketing |
 |---|---|---|---|
-| Klaviyo Email, 5,000 profiles | $100 | $100 | $0 |
-| HubSpot Starter, 2 seats | $40 | $0 | $40 |
-| KAV Labs app, up to 1,000 contacts | $29 | $0 | $0 |
-| Claritia Growth, four emails a month to 5,000 | $0 | $0 | $59 |
-| **Total each month** | **$169** | **$100** | **$99** |
+| [Klaviyo Email](https://www.klaviyo.com/pricing), 5,000 profiles | $100 | $100 | none |
+| [HubSpot Starter](https://www.hubspot.com/pricing/marketing), 2 seats | $40 | none | $40 |
+| KAV Labs app, up to 1,000 contacts | $29 | none | none |
+| Claritia Growth, 4 emails a month to 5,000 people | none | none | $59 |
+| **Total a month** | **$169** | **$100** | **$99** |
 
-[Klaviyo's](https://www.klaviyo.com/pricing) and [HubSpot's](https://www.hubspot.com/pricing/marketing) prices were read on December 22, 2026, and short sales are left out.
+Everything is billed monthly and leaves out short sales. We read the prices on December 22, 2026, and Claritia is our own product.
 
-The linked setup costs about $70 a month more than either of the others. For a business that needs Klaviyo's store emails and a sales CRM, that is a fair price. For one that only connected the two because it had both, it comes to more than $800 a year.
+So running both costs about $70 a month more than the simpler setups. If you've got real wholesale customers and a store that lives on Klaviyo's emails, that's money well spent. If you connected them because you happened to have both, it's more than $800 a year for something you don't need.
 
-Two things can make the first column more expensive than it looks:
+Two things can push it up:
 
-- **Klaviyo counts everyone it can email.** The brand has 4,800 shoppers, which fits the price for 5,000. If it copies all 700 spas into Klaviyo, the total passes 5,000 and the price goes up a step. It should send across only the spas that are meant to receive marketing.
-- **The app has price steps of its own.** Above 1,000 HubSpot contacts, you'd need its Growth size, for up to 5,000 contacts, or Pro, for up to 15,000. The page doesn't show those prices, so ask KAV Labs before you include them in a budget.
+- **Klaviyo charges for everyone it can email.** The yarn company has 4,800 knitters and pays for 5,000. Copy in all 700 shops and it's past 5,000, so the price goes up a step. Only bring over the shops you'll write to.
+- **The app has steps as well.** Above 1,000 HubSpot contacts you need its Growth size, for up to 5,000, or Pro, for up to 15,000. The page doesn't show those prices. Ask before you plan around $29.
 
-## How to connect HubSpot and Klaviyo
+## How to Connect HubSpot and Klaviyo Without Emailing Everyone
 
-Most problems with connected tools start in the first hour. As soon as contacts start to arrive in Klaviyo, its automated emails can react to them. For the skincare brand, 700 spas that have been customers for years could receive "Welcome, here's your first discount" on the same afternoon.
+Klaviyo has automatic emails, called flows, and some of them start the moment a person joins a list. They can't tell a new knitter from a shop you've supplied for nine years. So if 700 shops land in Klaviyo on a Tuesday afternoon, 700 shops may get "Welcome! We're so glad you found us."
+
+Do it in this order:
+
+1. **Save both lists.** Export contacts and unsubscribes from HubSpot and from Klaviyo, and put the date in the file names. If it all goes wrong, this is how you find your way back.
+2. **Decide which tool writes to whom.** One sentence is enough: "Klaviyo writes to knitters, HubSpot writes to shops." If somebody is both, choose one for them.
+3. **Pause every Klaviyo flow that starts when someone joins a list.** Klaviyo gives [this same advice for importing files](https://help.klaviyo.com/hc/en-us/articles/360039708512), and an app can set them off just as well.
+4. **Install the app and sync one tiny list.** Twenty shops you know by name.
+5. **Look at three people on both sides.** Someone who has unsubscribed, someone with an open deal, and someone who was already in both. If anything's going to be wrong, it'll be one of these.
+6. **Add the rest. Then turn the flows back on.** In that order, please.
 
 [![Klaviyo's home page](/assets/blog/tools/klaviyo.webp)](https://www.klaviyo.com/)
 
-The steps below are in an order that prevents this:
+A week later, look at how many people Klaviyo can email and compare it with the number before you began. If it's jumped more than you expected, a list came along that wasn't invited. Better you find out now than on the next bill.
 
-1. **Save a copy of both lists.** Export the contacts and the unsubscribes from each tool, and put the date in the file names. If something goes wrong, you can see what the lists looked like before.
-2. **Decide which tool writes to whom.** Put it in one sentence, such as "Klaviyo emails shoppers, HubSpot emails spas". If a person belongs to both groups, choose one tool for them.
-3. **Pause the Klaviyo flows that start when someone joins a list.** Flows are Klaviyo's automated emails. Klaviyo gives [this advice for file imports](https://help.klaviyo.com/hc/en-us/articles/360039708512), and the same thing can happen with an app.
-4. **Start with one small list.** Twenty contacts whom you know by name are enough. If a record looks wrong, you'll notice it at once.
-5. **Check three records on each side.** Choose someone who has unsubscribed, someone with an open deal, and someone who is in both tools. These are the cases that go wrong most easily.
-6. **Add the other contacts, then turn the flows back on.** Keep this order, because the flows would otherwise react to every contact that arrives.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to see what one marketing tool next to your HubSpot would look like.
 
-Check again after a week. Look at the number of people in Klaviyo who can be emailed and compare it with the number before you started. If it has gone up more than you expected, a list that you didn't mean to share has probably been included. It's better to find that before Klaviyo's next billing date.
+## How to Move Contacts by Hand
 
-## How to move contacts between HubSpot and Klaviyo by hand
+If you sign five new shops a month, you don't need an app. You need fifteen minutes and a reminder in your calendar.
 
-You don't need an app if your lists change slowly. If the skincare brand signs a few new spas each month, someone can export them from HubSpot and import them into Klaviyo in one short session. It costs nothing, and it gives you full control over who is added.
+1. **Bring the unsubscribes first.** In HubSpot, export the people who've opted out. In Klaviyo, go to **Audience**, then **Profiles**, then **View suppressed profiles**, and import them there. Now Klaviyo knows who to leave alone, even if they turn up in the next file.
+2. **Export only the people who agreed to marketing.** Someone who once asked for a price list hasn't asked for a newsletter. Klaviyo's guide is clear about that.
+3. **Check the dates in the file.** Klaviyo needs a format it recognizes, such as 2027-05-05 09:30:00. Otherwise it reads the date as plain text, and you can't use it to time an email.
+4. **Import the file**, with those flows paused.
+5. **Take Klaviyo's unsubscribes back to HubSpot.** Anyone who leaves in Klaviyo has to be marked in HubSpot too.
 
-Four details decide whether it goes well:
+You'll do steps one to four, because you want to send something. Step five is easy to forget, since nobody is waiting for it, and then a person who said no gets another email. If that happens to you twice, pay the $29. Just check during the trial that it does carry unsubscribes across.
 
-- **Import the opt-outs first.** In Klaviyo, open **Audience**, **Profiles**, then **View suppressed profiles**, and import the file of people who unsubscribed in HubSpot. Klaviyo then knows not to write to them, even if they also appear in the main file.
-- **Only bring people who agreed to marketing.** Someone can be in your CRM because they asked for a price list once. That isn't permission to send them a newsletter, and Klaviyo's guide says so clearly.
-- **Check the format of the dates.** Klaviyo needs dates in a format it knows, such as 2027-05-05 09:30:00. Otherwise it treats them as ordinary text, and you can't use them to decide when an email is sent.
-- **Take the unsubscribes back to HubSpot.** Anyone who unsubscribes in Klaviyo has to be marked in HubSpot as well.
+## If You Only Need One
 
-The last one is the weak point of this method. The import happens because someone wants to send an email, so it gets done. Nobody is waiting for the unsubscribes, so that step is forgotten when a person is on vacation or busy. The result is an email to someone who asked not to receive any. If this has happened to you twice, the $29 app is a reasonable expense, provided its trial shows you that it passes unsubscribes on correctly.
+When nearly everybody is in both, the question becomes how you make your money.
 
-## When to use only HubSpot or only Klaviyo
+**Keep Klaviyo** if it's mostly the online store. It writes to people based on what they bought, which is what a store needs. Look after your handful of wholesale customers from your normal inbox. They'll probably like it better.
 
-If the test showed that nearly everyone is in both tools, you're maintaining one audience twice. The question is then which tool to keep, and that depends on how you make your sales.
+**Keep HubSpot** if you sell by talking to people and your newsletter is simple. Starter is $20 a seat, with 1,000 marketing contacts and up to ten automated actions.
 
-**Keep only Klaviyo** if nearly all your income comes from online orders. It writes to people based on what they bought, which is what an online store needs most from its email. If you also have a handful of wholesale customers, you can look after them from your inbox.
+**Keep HubSpot for sales and swap the marketing tool** if your reps need the CRM and one busy person does all the marketing. That's what we made [Claritia](/integrations/hubspot) for. It brings your contacts in from HubSpot and keeps them current, and every new lead from a Claritia form goes to HubSpot. The marketing person types something like "a fall offer for shops that haven't reordered since spring" and gets the email, a LinkedIn post and an order form as drafts. Nothing goes out until somebody approves it.
 
-**Keep only HubSpot** if you sell through conversations and send a simple newsletter. Starter costs $20 a seat and includes 1,000 marketing contacts and up to ten automated actions.
+It works with Shopify as well. A new customer, an order or a checkout left unfinished for an hour can start an email. It can't react to somebody who only looked at a product, and it won't predict what they'll buy next. If a lot of your income comes from that sort of email, keep Klaviyo.
 
-**Keep HubSpot and replace the marketing tool** if your sales team depends on the CRM, but the marketing is done by one person who has no time for a second complex system. This is the case that [Claritia](/integrations/hubspot), our own product, is made for.
+HubSpot is on every Claritia plan, from $49 a month, and in the free trial, so you can test this with your own contacts.
 
-![HubSpot and Claritia showing the same contact, with other connected tools below](/assets/blog/ui/ui-email-crm-sync.webp)
+## Conclusion
 
-Claritia keeps its contact list and HubSpot's in sync in both directions, and it sends each new lead to HubSpot. The salespeople don't have to change anything. The person who does the marketing can describe what they need, such as "a spring offer for spas that haven't reordered since autumn", and gets the email, the LinkedIn post and the reorder form as drafts. They wait until someone approves them.
+Count the overlap first. A handful, and you fix them by hand. A good part, and you start the app's trial with twenty shops. Nearly everyone, and you choose one.
 
-It also connects to Shopify. A new customer, an order or a checkout left unfinished for an hour can each start an email. It can't react to people who only looked at a product, and it doesn't predict what someone will spend next. If your income depends on that kind of email, keep Klaviyo.
+And whatever you decide, go and look at your welcome flow today, with its cheerful 10% off, and see who's getting it. There may be a shop in Portland you should call.
 
-The HubSpot sync is on every plan, and it's part of the free trial. You can turn it on in the first week, together with the emails, posts and forms, and check it against your own contacts.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, without a card, and draft a campaign for the HubSpot contacts you already have.
 
-## FAQs about the HubSpot Klaviyo integration
+## FAQ
 
 ### Does Klaviyo integrate with HubSpot?
 
-Yes, through the KAV Labs app in HubSpot's marketplace. Klaviyo's own help center says that it has no built-in integration, so you won't find a setting for it inside Klaviyo.
+Yes, through the KAV Labs app in HubSpot's marketplace. Klaviyo's help center says it has no built-in integration, so you won't find a switch for it inside Klaviyo.
 
 ### Is the HubSpot Klaviyo integration free?
 
-There's a 30-day free trial. After that, it costs $29 a month for up to 1,000 contacts. Some older pages mention a free version, but the marketplace page we read doesn't show one.
+For 30 days. Then it's $29 a month for up to 1,000 contacts. Some older pages mention a free version, but we didn't see one on the marketplace page.
 
-### Can HubSpot see what someone bought through Klaviyo?
+### Can HubSpot show what someone bought?
 
-Orders and purchases are on the app's list of shared data, but we couldn't confirm from the page that they travel into HubSpot. Ask KAV Labs, then test it with one real order during the trial.
+Maybe. Orders are on the app's list of shared data, but the page doesn't say they travel to HubSpot. Ask KAV Labs, then test it with one order.
 
-### Will contacts get emails from both HubSpot and Klaviyo?
+### Will people get emails from both tools?
 
-They can, if both tools send marketing to the same person. Give each group of people one tool for marketing emails, and use the other for records and personal replies.
+They can, if both send marketing to the same person. Give each group one tool for marketing, and use the other for records and personal replies.
 
-### Can I connect HubSpot and Klaviyo with Zapier?
+### Can I use Zapier to connect them?
 
-Zapier links thousands of apps, so it can be an option for one small task, such as adding a new HubSpot contact to a list. Check that it offers the steps you need for both tools. For unsubscribes and full history, an app made for the purpose is the safer choice.
+For one small job, like adding new HubSpot contacts to a Klaviyo list, it may do. Check that it has the steps you need. For unsubscribes and history, use an app made for it.
 
-### What happens if I cancel the HubSpot Klaviyo connector?
+### What happens if I cancel the app?
 
-The sync stops. The data that has already been copied will probably stay in each tool, but ask KAV Labs to confirm that. Export both lists on the day you cancel, so that you have a clear starting point.
+The syncing stops. What's already been copied will probably stay where it is, but get KAV Labs to confirm that, and export both lists the day you cancel.
 
-## Get started with Claritia
+### Can I drop HubSpot's marketing and keep the CRM?
 
-Count the overlap before you decide anything else. If only a few people are in both tools, keep them separate and correct those records by hand. If a good part of your customers are in both, start the trial of the KAV Labs app with a list of twenty. If nearly everyone is, choose the one tool that fits the way you sell.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** if your number points to one marketing tool, and draft a campaign for the contacts you already have.
-
-If you find that you're paying HubSpot for marketing features you no longer use, our guide explains [how to leave Marketing Hub and keep the CRM](/blog/cancel-hubspot-marketing-hub).
+Yes. If you're paying for marketing features nobody opens anymore, we've explained [how to leave Marketing Hub and keep the CRM](/blog/cancel-hubspot-marketing-hub).

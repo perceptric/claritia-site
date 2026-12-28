@@ -1,120 +1,119 @@
 ---
 title: How to Cancel a Jotform Subscription and Save Your Forms (2027)
-description: Cancel a Jotform subscription in a few clicks, after saving your answers, forms and files. See what the free Starter plan holds and how refunds work.
+description: Cancel a Jotform subscription from the website or an app store. What to download first, what the free plan holds, and how to get a refund within 30 days.
 category: Forms
 kind: switch
 logos: letter:Jotform
 date: 2027-07-09
 ---
 
-To cancel a Jotform subscription, sign in on a computer, open your **Settings**, go to **Billing**, choose **Change Plan** and downgrade to the free Starter plan. If you've been looking for a separate cancel button, this is the reason you haven't found one. In Jotform, canceling a paid plan means moving to the free one.
+You've been through Jotform's settings twice, looking for the word "cancel." You're not missing it. In Jotform you cancel a paid plan by moving to the free one, so the button you want says **Change Plan**.
 
-The clicks are simple, but what happens to your data is less clear. Starter stores 500 answers in total and 100 MB of files, and an account that has been in use for a few years can hold many times that. Jotform's pages don't say what happens to the part that doesn't fit. Until you know, the safe assumption is that you could lose access to it, so you should have your own copy of everything before you change the plan.
+**To cancel a Jotform subscription, sign in on a computer, go to Settings, then Billing, click "Change Plan" next to My Plan, and click "Downgrade" under Starter (Free).** Then go back to Billing and make sure the change is there.
 
-This guide takes the steps in that order. It shows how to check whether your account fits on Starter, what to save and how to cancel, both on the website and in the app stores. It also covers refunds, the cases where it's better to stay, and how to rebuild a form somewhere else if you've decided to leave.
+That's two minutes. Please don't do it yet, though, unless your account is very small. The free plan stores 500 answers and 100 MB of files, and if you've used Jotform for a few years you probably have a lot more than that. Jotform's support team has told customers that [the oldest answers above 500 are deleted](https://www.jotform.com/answers/28126381-what-happens-to-all-of-my-data-from-jotform-if-i-cancel-my-subscription) to make room.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and rebuild your most-used form from one sentence before you cancel.
+So this guide has one thing before the clicks and a few after:
 
-## Key takeaways
+- Check whether your account fits on the free plan. If it does, you can cancel right away.
+- If it doesn't, download your answers, your files and a copy of each form first.
+- If you subscribed in the app, cancel with Apple or Google and not with Jotform.
+- If you were charged in the last 30 days, you can ask for all of it back.
 
-- You need the desktop website. Jotform's support says canceling isn't available in its mobile app.
-- If you paid through Apple or Google, you cancel in their store and ask them for any refund.
-- Jotform gives a full refund if you ask within 30 days of a payment.
-- Download your answers, your uploaded files and a copy of each form before you downgrade.
-- Look at your plan again afterward. It should say Starter.
+## Will Your Account Fit on the Free Plan?
 
-## Downgrading Jotform to the free Starter plan
+Starter is free for as long as you like. Your login stays and your account stays. For somebody with a contact form and a yearly survey, it's a perfectly good place to end up, as long as you don't mind Jotform's branding on the forms.
 
-Moving to Starter ends the payments and keeps your account open. For a small account, that may be all you need. The plan has no time limit, so you can stay on it for as long as your forms fit within the limits. It does put Jotform's branding on them.
+There are several limits, though, and you only need to be over one of them to have a problem. Say you run a boatyard that stores boats over the winter. You've been on the Bronze plan for three years. Owners book a place, send a photo of their insurance papers and pay a deposit. This is how that looks next to [Jotform's limits](https://www.jotform.com/pricing/), which we read on December 22, 2026:
 
-Whether they fit depends on several limits at once, and you only have to be over one of them to have a problem. Take a dog boarding kennel as an example, with illustrative numbers. It pays for the Bronze plan and has collected bookings for three years. This is how its account compares with Starter:
-
-| | Starter allows | The kennel has | Fits? |
+| | Starter allows | The boatyard has | Fits? |
 |---|---|---|---|
 | Forms | 5 | 14 | No |
 | New answers a month | 100 | 160 | No |
 | Answers stored in total | 500 | 3,900 | No |
-| File space | 100 MB | 800 MB of vaccination papers | No |
-| Payments a month | 10 | 45 deposits | No |
+| File space | 100 MB | 800 MB | No |
+| Payments a month | 10 | 45 | No |
 | Signed documents a month | 10 | 6 | Yes |
 | Form views a month | 10,000 | 2,300 | Yes |
 
-The limits come from [Jotform's pricing page](https://www.jotform.com/pricing/), read on December 22, 2026.
+Go down the list for your own account. If it's yes all the way, skip to the clicks.
 
-The rows don't all carry the same risk. The limits on new answers, payments and views are about the future. If the kennel goes over them, it has a problem with next month's bookings, and it can solve that by moving to another tool. The limits on stored answers and file space are about the past. The kennel holds almost eight times as many answers as Starter stores, and those are records that it already has and could lose. The vaccination papers are the most serious case, because the only way to collect them again is to contact a few hundred dog owners.
+If it isn't, look at which rows say no. Some are about next month. Too many new answers or too many payments is a nuisance, and you can solve it by moving those forms somewhere else. **Stored answers and file space are about the past.** The boatyard has nearly eight times as many answers as Starter keeps, plus 800 MB of insurance papers. Once those are gone, the only way to get them back would be to write to a few hundred boat owners and ask them to find the paper again. In February.
 
-Make the same table for your account, with your own numbers in the third column. If every row says yes, you can downgrade today and carry on with your forms as before. If the answer is no for stored answers or file space, read the next section before you do anything else.
+So those two rows decide whether you need the next section.
 
-## What to save before you cancel Jotform
+## Save These Before You Downgrade
 
-There are three things to save: the answers people gave, the files they uploaded, and the forms themselves. Each needs its own download, and having one doesn't mean that you have the others. We haven't been able to check the name of every menu, so we describe what to look for, and [Jotform's help pages](https://www.jotform.com/help/) show the current buttons.
+You need three separate downloads. Having one doesn't mean you have the others, and that's where people get caught. If a button has moved since we wrote this, [Jotform's help pages](https://www.jotform.com/help/) have the new name.
 
-### 1. Jotform answers
+### 1. The answers
 
-Open the table of submissions for a form and look for a download option. Choose a CSV or Excel file if you can, because almost any other tool can open it. Do this for each form, and put the form's name and the date in the file name. With 14 forms, the kennel would otherwise end up with a folder of files that nobody can tell apart.
+Open the form in Jotform Tables and click **Download All** in the top right corner. [Choose CSV or Excel](https://www.jotform.com/features/export-submission-data/), because everything can open those. Do it once per form, and put the form's name and the date in the file name. By the ninth file called "submissions" you'll be glad you did.
 
-Open each file after you download it. If you ever added or removed questions on a form, check that the older ones still have their own column. It's easy to correct a missing column now, while the answers are still in Jotform.
+Open each one before you move on. If you've added or removed questions over the years, check that the old ones still have a column. If answers seem to be missing, look in the archive. Archived entries aren't in the download until you restore them.
 
-A spreadsheet isn't enough for every form. If people signed it, or if it has legal weight, save a PDF of each answer as well. A signed agreement should look like the document that the person signed, and a row in a table doesn't.
+If people signed the form, a spreadsheet isn't enough. Save those as PDFs too. If you ever need to show somebody what they agreed to, you want the page they signed and not row 212.
 
-### 2. Uploaded files
+### 2. The files people uploaded
 
-Uploaded files are the easiest part to forget, because the spreadsheet can make it look as if you already have them. For each upload, an export often contains only a link, and that link leads back to your Jotform account. The document itself isn't in the spreadsheet. If the account changes and the file is removed, the link no longer leads anywhere.
+This is the one everybody forgets, because it looks as if you've already got them. In a spreadsheet, an uploaded file is often just a link, and the link goes back to Jotform. If the file is ever removed, you have a very tidy list of links to nothing.
 
-So download the files themselves. Then open a few of them, including an old one, a recent one and a large one, to make sure that they're complete documents.
+Download the files themselves. Jotform says it can put them in one zip file for you, and for a big form that can take a while to arrive. Then open three: an old one, a new one and a big one.
 
-Decide how to organize them at the same time. The kennel would make a folder for each dog's owner. A file named "scan_0042.pdf" means nothing a year from now, and someone will need to find the right paper quickly when that dog arrives for a stay.
+Think about folders while you're at it. "scan_0042.pdf" doesn't mean anything to anyone. The boatyard would make a folder for each owner, because one day somebody will be standing on the dock asking whether a boat is insured.
 
-### 3. Form questions and settings
+### 3. The forms
 
-Other form builders usually can't open a Jotform form, so you'll need a description to rebuild it from. The questions are only part of that. Over the years, a form collects rules and connections that nobody remembers until they stop working. For each form you want to keep, write down or take a screenshot of:
+Other form builders usually can't open a Jotform form, so you'll be building it again from notes. The questions are the easy part. It's the rules that people forget. For each form you want to keep, take screenshots or write down:
 
-- every question, and whether it's required
-- the choices in each drop-down menu
-- the rules, such as "ask about medication only when the owner ticks yes"
-- the thank-you message and any automatic emails
-- where answers are sent: a sheet, an inbox or a payment account
-- every page where the form is embedded or linked
+- Every question, and whether it's required
+- The choices in each drop-down
+- The rules, such as "only ask about the mast if it's a sailboat"
+- The thank-you message and any automatic emails
+- Where the answers go: an inbox, a sheet, a payment account
+- Every place the form is linked or embedded
 
-The last item prevents the most common problem after a move. The kennel's booking form is on its website, but there may also be a link to it on its Google listing, in an old newsletter or in an email signature. If one of those is missed, people will keep filling in a form that nobody is watching.
+Spend some time on the last one. The booking form is on your website, sure. It may also be on your Google listing, in a newsletter from last year and at the bottom of your email signature.
 
-## How to cancel a Jotform subscription on the website
+## How to Cancel Jotform on the Website
 
-When your downloads are finished, you can change the plan. This route is for plans that you bought on jotform.com. The steps come from [Jotform's support team](https://www.jotform.com/answers/36333671-how-to-cancel-my-jotform-subscription).
+This is for plans you bought on jotform.com. You need the desktop site, because Jotform says canceling isn't available in its mobile app. The steps come from [Jotform's support team](https://www.jotform.com/answers/36333671-how-to-cancel-my-jotform-subscription).
 
-1. Sign in on a computer and go to your workspace page.
+1. Sign in on a computer and go to your workspace.
 2. Click your picture in the top right corner, then **Settings**.
 3. Choose **Billing** on the left.
 4. Next to **My Plan**, click **Change Plan**.
 5. Click **Downgrade** under Starter (Free).
-6. A window opens with details about the change. Read it, then follow it to the end.
-7. Go back to Billing, check the plan name and the date, and take a screenshot.
+6. A window opens and tells you about the change. **Read it.** Then follow it to the end.
+7. Go back to **Billing**. Check the plan name and the date, and take a screenshot.
 
-Read the window in step 6 slowly. The public pages leave two questions open, and this is where you may find the answers for your own account. One is what happens to anything over Starter's limits. The other is when the change takes effect, because your paid plan may run to the end of the billing period or stop right away.
+Slow down at step 6. Going by [Jotform's guide](https://www.jotform.com/help/341-how-to-cancel-a-subscription-and-downgrade-back-to-free/), the change is scheduled for the end of the period you've paid for, and you keep your paid features until then. This window lists what changes for your own account, so check that date. If it's sooner than you thought and your downloads aren't finished, close the window and come back.
 
-Step 7 matters just as much, because a request to cancel isn't the same as a cancellation. In one public support thread, a customer asked the support assistant to end their plan. Two days later, a Jotform agent wrote that nothing had been canceled and that the plan was still active. You can ask support for help, but the plan only changes when the downgrade goes through. When the Billing page says Starter, you know that it has.
+And don't skip step 7. In one public support thread, a customer asked Jotform's support assistant to end their plan. Two days later somebody from Jotform wrote back that nothing had been canceled and the plan was still running. Asking isn't the same as canceling. When Billing says you're moving to Starter, and when, it's done.
 
-### How to cancel a Jotform subscription bought in the app
+## If You Subscribed in the App
 
-If you subscribed inside the mobile app, Apple or Google charges you and passes the payment on. Jotform can't stop a payment that it doesn't collect, so you have to cancel with the store:
+Then it's Apple or Google taking the money, and Jotform can't stop a payment it doesn't collect. You cancel with them:
 
-| Where you bought it | Where to cancel |
+| You bought it on | Go to |
 |---|---|
 | iPhone or iPad | Settings, your name, **Subscriptions**, Jotform, **Cancel Subscription** |
 | Android | Google Play, your profile picture, **Payments & subscriptions**, **Subscriptions**, Jotform, **Cancel subscription** |
 
-Refunds for these plans go through Apple or Google too. If you aren't sure how you subscribed, look at the name on the charge in your bank statement or at the receipt in your email.
+Not sure which it was? Look at your bank statement. The name on the charge will tell you.
 
-### How to get a refund from Jotform
+The advice about downloading first is the same. Refunds for these also go through Apple or Google.
 
-Jotform gives a full refund if you ask within 30 days of a payment. This is useful when a renewal has just gone through, which is when many people remember that they meant to cancel.
+## How to Get Your Money Back
 
-Cancel first, so that there is no next payment, and then fill in [Jotform's refund request form](https://www.jotform.com/refund-request/). You'll need the account's email address, the date of the payment and the amount. A short message is enough:
+Jotform gives a full refund if you ask within 30 days of a payment. That's handy, since the usual moment to remember you meant to cancel is the day the renewal goes through.
 
-:::copy Refund request
+Downgrade first, so there isn't another payment on the way. Then fill in [Jotform's refund form](https://www.jotform.com/refund-request/). Have the account's email address, the date and the amount ready.
+
+:::copy What to write
 Hello,
 
-I was charged [amount] for my Jotform subscription on [date], and I've now downgraded to Starter. Please refund that payment under your 30-day policy.
+I was charged [amount] for my Jotform subscription on [date]. I've since downgraded to Starter. Please refund that payment under your 30-day policy.
 
 My account email is [email address].
 
@@ -122,95 +121,85 @@ Thank you,
 [Your name]
 :::
 
-Mentioning the downgrade and the policy answers the two things that support would have to check. Keep your screenshot of the Billing page in case they ask for it.
+Keep the screenshot from step 7 in case they ask.
 
-## What is the difference between canceling and deleting a Jotform account?
+## Before You Go, Two Reasons to Stay
 
-Canceling changes what you pay. Your account and your login stay, along with whatever fits on Starter, and you can upgrade again later. Deleting the account removes all of it, and you should treat that as permanent.
+**You might be able to pay half.** Nonprofits and schools get 50% off Bronze, Silver and Gold. Bronze would be $17 a month instead of $34, billed yearly. If you're leaving because of the price and you run a sailing club for kids, send that email before you rebuild 14 forms.
 
-If your only reason for leaving is the price, you don't need to delete anything. An open account on the free plan costs nothing, and it gives you a place to look if you find out later that a file is missing.
+**You collect health information.** Jotform has features for HIPAA, the American health privacy law, on Gold and Enterprise. Claritia doesn't, so please don't bring patient forms to us. If you leave, find a tool that will sign the agreement you need, and get that settled before you move anything.
 
-Privacy is a better reason to delete. If the forms collected personal details that you no longer need, you may not want them to stay in an account that nobody uses. In that case, save everything and wait a month, so that you have time to notice if something is missing. Then ask Jotform's support how to remove the account and the personal details in it.
+You could also go down one plan and not all the way. There's a table of every plan and limit in our [Jotform pricing guide](/blog/jotform-pricing).
 
-## When to stay with Jotform
+## How to Move a Form Without Missing Anyone
 
-Before you spend time on moving, check two situations in which leaving may be a mistake.
+The danger in switching isn't the building. It's the week in the middle when somebody fills in the old form and nobody's looking. Leave Jotform running until the very end and it can't happen.
 
-**You may qualify for half price.** Nonprofits and schools get 50% off Bronze, Silver and Gold. On yearly billing, that takes Bronze from $34 a month to $17. If the price is the reason you want to leave, a discount solves the problem with much less work than rebuilding every form.
+:::steps
+title: Moving a form without losing an answer
+form | Publish the new one | Fill it in twice yourself
+globe | Swap it on your busiest page | Watch it for two days
+link | Change the other places | You made a list
+flag | Point the old form to the new one | Title: "We've moved"
+check | Wait for a quiet week | Download again, then downgrade
+:::
 
-**You collect health information.** Jotform offers features for HIPAA, the American health privacy law, on its Gold and Enterprise plans. Claritia doesn't have those features, so please don't move patient forms to us. If you leave Jotform, look for a tool that will sign the agreement you need, and confirm it before you move anything.
+1. **Publish the new form and fill it in twice.** Be a normal customer first, then a strange one. A catamaran, no email address, arriving on a Sunday. The strange one finds the broken rules.
+2. **Change it on your busiest page.** That's where most answers come from, so in two days you'll know if they're arriving.
+3. **Work through your list** of the other places.
+4. **Rename the old form "We've moved"** and link to the new one from it. Somebody will still find the old one, and now they'll end up in the right place.
+5. **Wait until a whole week goes by with nothing new in Jotform.** Then download the answers and files one more time, because your first copy is missing everybody who came in since. After that, downgrade.
 
-There is also a middle way. If you're on Gold or Silver and use only part of it, a smaller paid plan may be enough. Our [Jotform pricing guide](/blog/jotform-pricing) has every plan and limit in one table.
+### Rebuilding a form in Claritia
 
-## How to rebuild a Jotform form in Claritia
+[Claritia](/platform/forms) is our own form builder, and it's part of a bigger product for email, social posts and campaigns. You don't add questions one at a time. You describe the form, and your notes from earlier are most of the description:
 
-If you've decided to leave, each form has to be made again in the new tool. In a traditional builder, that means adding the questions one at a time. [Claritia](/platform/forms), which is our own product, lets you describe the form instead, and it creates a draft in your own colors.
+> A winter storage request for boats. Ask for the owner's name, phone and email, the boat's name, type and length, and the dates. Let them upload insurance papers. If it's a sailboat, ask whether the mast comes down. Take a $50 deposit.
 
-Your notes from the previous section are the description. The kennel's boarding form could start like this:
-
-> A boarding request for dogs. Ask for the owner's name, phone and email, the dog's name, breed and age, and the dates. Let them upload vaccination papers. If the dog takes medicine, ask for the dose and times. Take a $50 deposit.
-
-The draft won't be perfect, and you can correct it in the same way, by writing "make the phone number required" or "put the dates first." Then compare it with your screenshots, one question at a time. This is the moment to find a missing rule, before a customer does.
+You get a draft in your own colors. You fix it the same way, by typing "make the phone number required" or "put the dates first." Then go through it next to your screenshots, one question at a time.
 
 ![A sign-up form in Claritia, built from a short request on the left](/assets/blog/ui/ui-forms-build.webp)
 
-The more your description says about the rules, the less you'll have to change. These are examples of other forms the kennel might need:
+Conditional questions and file uploads work in the free trial. Payments and signatures don't. Those start on Growth, at $49 a month or $39 billed yearly, with unlimited forms and 2,000 answers a month. The boatyard takes deposits, so that's the plan it would need, and it's more than the $34 it pays now. What it'd get for the difference is what happens after someone books: a confirmation goes out by itself, then a reminder of what to bring, and the owners become an email list for next autumn.
 
-- "A daycare trial day form, with a question about how the dog gets on with others."
-- "A feedback form with one rating from 1 to 5, then a box that asks why only when it's 3 or lower."
-- "A waiting list for the Christmas weeks that sends people a thank-you email."
+Your old answers won't come into Claritia as answers. They stay in the files you saved. You can import the people from them, names and addresses, if they agreed to hear from you.
 
-You can try most of this on the free trial, which includes conditional questions and file uploads. Payments and signatures start on Growth, at $49 a month or $39 billed yearly, with 2,000 answers a month and unlimited forms. The kennel would need that plan, because it takes deposits.
+If all you need is a form and an email when somebody fills it in, get a free one. We've made a list of [free form builders](/blog/best-free-form-builder).
 
-Growth costs more than the $34 the kennel pays for Bronze, so the move has to bring something besides forms. The main thing it would gain is what happens after an answer arrives. A follow-up email can go out by itself, for example to confirm the dates and to explain what the owner should bring.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to rebuild your busiest form from one sentence before you cancel anything.
 
-Two limits are important for a move. Your old Jotform answers won't come into Claritia as answers, so they stay in the files you saved. The people behind them can come along if they agreed to hear from you: import their names and addresses from the CSV file, and they become an email list. And if all you need is a form with nothing after it, a free builder will suit you better than we do. Our guide to [free form builders](/blog/best-free-form-builder) lists several.
+## Canceling Isn't Deleting
 
-## How to switch from Jotform to another form builder
+When you go down to Starter, your account is still there. You can log in, look things up and upgrade again. Deleting removes everything, and you should think of that as permanent.
 
-The risk in switching is a gap in which a customer fills in a form and nobody receives it. You can avoid that by keeping both forms open for a short time and canceling Jotform at the very end. The order below works for any form builder:
+If you're leaving over the price, there's no reason to delete. A free account costs nothing, and in March you may be glad of somewhere to look for a missing file.
 
-:::steps
-title: Moving a form without losing answers
-form | Publish the new form | Fill it in twice yourself
-globe | Replace it on your busiest page | Watch it for two days
-link | Change the other places | Use the list you made
-flag | Point the old form to the new one | Change its title to "We've moved"
-check | Wait for a quiet week | Then download once more and downgrade
-:::
+If the forms collected personal details you no longer need, that's a good reason. Save what you must keep, wait a month in case something turns out to be missing, and then ask Jotform's support how to remove the account and the data in it.
 
-1. **Publish the new form and fill it in twice.** Give ordinary answers the first time and unusual ones the second time, such as a dog that takes three medicines. The unusual answers show you whether the rules work.
-2. **Replace it on your busiest page first.** Most of your answers come from there, so two days are usually enough to see whether everything arrives.
-3. **Go through your list of the other places** where the old form appears, and change each one.
-4. **Change the old form's title to "We've moved"** and add a link to the new form. Anyone who finds an old link will still reach you.
-5. **Wait until a full week passes with no new answers in Jotform.** Then do one last download and downgrade.
+## Conclusion
 
-The last download is there because your first copy is out of date by now. It doesn't include the people who used the old form while you were moving.
+Look at two numbers today: how many answers you've stored and how much file space you've used. Under 500 and under 100 MB, with five forms or fewer and no more than 100 new answers a month, you can downgrade this afternoon and get on with your life.
 
-## FAQs about canceling a Jotform subscription
+Over that, start with the uploaded files. They're the slowest to download and the only thing here you couldn't make again.
+
+## FAQ
 
 ### Can I cancel Jotform on my phone?
 
-You can use your phone's browser if you switch to the desktop site, though a computer is easier. The mobile app doesn't have the option. If you bought the plan through Apple or Google, you cancel in the store, and that works on the phone.
+Not in the Jotform app. You can open the desktop version of the website in your phone's browser, but a computer is easier. If you subscribed through Apple or Google, you can cancel in their store on your phone.
 
-### Will my Jotform forms stop working when I cancel?
+### Will my forms stop working when I cancel?
 
-Starter includes five live forms, and Jotform's pages don't explain what happens to extra ones. Choose the five you want to keep, replace the rest before the change, and ask support about any form that your business depends on.
+Five of them can stay active. Jotform's support team says the others aren't deleted, but they're disabled, so nobody can fill them in. In one older answer it was the five newest that stayed on, and those may not be the five you'd pick. Replace any form your business depends on before you change plans.
 
-### Does Jotform charge a cancellation fee?
+### Is there a cancellation fee?
 
-We found no mention of one. The downgrade window should tell you whether you keep the rest of the period you've paid for, and a payment from the last 30 days can be refunded.
+We found no mention of one.
 
-### Can I pause my Jotform subscription?
+### Can I pause my subscription?
 
-We didn't see a pause option on Jotform's pages. The nearest thing is to move to Starter for the quiet months and upgrade again later. Save your data each time you do this.
+We didn't see a pause option. You could go down to Starter for the quiet months and upgrade again later, but save everything each time you do.
 
-### Can I move my Jotform forms to another form builder?
+### Can I move my Jotform forms to another builder?
 
-Most builders can't open another company's form file, so you'll have to rebuild them. Start with the form that brings in the most business, and leave out any that nobody has filled in this year.
-
-## Get started with Claritia
-
-Begin with the table that compares your account with Starter's limits. If everything fits, you can downgrade today and you're finished. If it doesn't, download your uploaded files first, because they're the hardest thing to replace, and then save the answers and the forms. Once you have your own copies, there's no hurry, and you can choose the next tool carefully.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days with no card, or start from one of our [free form templates](/templates) if you'd like something to edit.
+Usually only by making them again. Start with the one that brings in the most business, and leave behind anything nobody has filled in this year. If you'd like something to start from, we have [free form templates](/templates).

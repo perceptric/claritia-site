@@ -1,28 +1,28 @@
 ---
 title: Best Time to Post on Facebook in 2027
-description: Three studies of Facebook posts give three answers. See each day and industry compared, why they differ, and a two-week test to find your Page's best time.
+description: Three big studies of Facebook posts, compared by day, industry and type of post. Find out what they agree on, then test it on your own Page in two weeks.
 category: Social
 kind: social
 date: 2027-03-29
 ---
 
-The best time to post on Facebook is Tuesday between 7 and 8 p.m., based on the three large studies we compared. If you publish a second post each week, try Sunday evening.
+It's ten past four on a Friday. The post is finished, the photo's nice, and your finger is over the button. Do you put it up now, or would it do better tonight? Or on Monday? Does it make any difference at all?
 
-You may have seen a different answer somewhere else, and it probably came from a real study. One study recommends Thursday morning, another recommends Tuesday and Wednesday afternoon, and a third recommends Sunday evening. All of them looked at a very large number of posts. A small business that follows any one of them has no way to know whether that time suits its own followers, or why the other two said something else.
+It makes some. In one large study, photos did 18% better than usual at one time of the week and 8% worse at another. But there are three studies like that, and they don't agree on the hour. One likes mornings, one likes afternoons and one likes Sunday night, which is a bit much when all you wanted was to press a button.
 
-This guide puts the three studies next to each other. It explains why their results differ, because that tells you how much weight to give each one. It then compares them by day, by industry and by type of post, and suggests a time for each. The last part is a two-week test that shows you the best time for your own Page, which is the only answer that is really about your followers.
+There is one hour of the week that all three have something good to say about, though. We'll start there, and then go through the days, the industries and the types of post, and finish with a test that tells you about your own followers instead of everybody else's.
 
-## Key takeaways
+:::answer
+The best time to post on Facebook is **Tuesday between 7 and 8 p.m.**, in your followers' time zone. It's the only hour that sits in or right next to the good hours of all three studies we compared.
 
-- Start with Tuesday between 7 and 8 p.m. All three studies place this hour in or right beside their best hours for the day.
-- Use Sunday evening for a second post. One large study found that posts published then did about 11% better than usual.
-- Monday evening is also a good choice, with two studies behind it.
-- The studies disagree about weekday mornings and weekends, so test those times yourself.
-- Compare each post with your own Page's usual result, not with another business's numbers.
+- For a second post, use Monday at 7 p.m. or Sunday evening.
+- The studies disagree most about weekday mornings, so test those before you rely on them.
+- That Friday post can wait. Friday is the day they agree on least.
+:::
 
-## What studies say about the best time to post on Facebook
+## What the Studies Found
 
-All three studies were published by companies that make social media tools. Their customers publish posts through those tools, which gives the companies access to more posts than any single business could collect. All three report times in the audience's local time, so 7 p.m. means 7 p.m. where your followers live.
+All three come from companies that make social media tools, so they can see a lot of posts. All three give times in the audience's own time zone.
 
 | Study | What it looked at | Best time | Weakest |
 |---|---|---|---|
@@ -30,74 +30,63 @@ All three studies were published by companies that make social media tools. Thei
 | [Sprout Social](https://sproutsocial.com/insights/best-times-to-post-on-facebook/) | Nearly 2 billion engagements on about 307,000 profiles, across several networks | Tuesday and Wednesday, 12 to 8 p.m. | Sunday |
 | [Iconosquare](https://www.iconosquare.com/en/blog/best-time-to-post-on-facebook) | 1,919,541 posts from 7,876 brand accounts | Sunday, 7 to 10 p.m. | Wednesday, 8 to 11 a.m. |
 
-The third column is where the disagreement shows. Buffer's best time is on a day that the others don't put first, and Iconosquare's best day is Sprout Social's worst. It helps to look at each study a little more closely before trying to combine them.
+**Buffer** is the morning person. Posts between 6 and 11 a.m. beat the afternoon on most weekdays. Its best single hour is on a Thursday, and its best day overall is Wednesday.
 
-- **Buffer favors mornings.** Posts between 6 and 11 a.m. beat the afternoon on most weekdays. Monday is the exception, with its best hours in the evening. Wednesday is the strongest day overall, even though the single best hour is on Thursday.
-- **Sprout Social favors afternoons.** Its data runs from November 27, 2025 to February 27, 2026. The eight hours from noon to 8 p.m. on Tuesday and Wednesday are the longest good periods it found.
-- **Iconosquare favors evenings and weekends.** Its data covers November 2025 to October 2026. Posts on Sunday from 7 to 10 p.m. did 10.9% better than usual, and posts on Saturday at the same time did 10.2% better. Wednesday morning came last, at 7.8% below usual.
+**Sprout Social** likes the afternoon. Its numbers run from November 27, 2025 to February 27, 2026, and the longest good stretch it found is noon to 8 p.m. on Tuesday and Wednesday.
 
-:::note A difference on Buffer's page
-Thursday at 9 a.m. is Buffer's best time throughout the page. Second and third place vary: one paragraph names Thursday at 8 and 10 a.m., and the table gives Wednesday at 8 a.m. and Sunday at 10 a.m. Rely on the first result more than the other two.
-:::
+**Iconosquare** likes evenings and weekends. It covers November 2025 to October 2026. Posts on Sunday from 7 to 10 p.m. did 10.9% better than usual, Saturday at the same hours did 10.2% better, and Wednesday morning did 7.8% worse.
 
-So one study points to the morning, one to the afternoon and one to the evening. It would be easy to conclude that the research is worthless, or to pick the answer that suits your schedule. Neither is necessary. Most of the difference comes from how each study was done, and once you know that, you can see where they agree.
+So Iconosquare's best day is Sprout Social's worst. One of them must be wrong, you'd think.
 
-## Why the studies disagree
+## Why They Can't Agree
 
-The main reason is that each study measures "best" in a different way. All three count how people respond to posts, but they compare that response with different things.
+They aren't measuring the same thing. It's easiest to see with one photo.
 
-An example makes this easier to follow. Take a sample hardware store with 900 followers. Its photos usually receive 24 actions each, counting reactions, comments, shares and clicks. On a Monday evening, one photo receives 30 actions. The photo is the same whichever way you look at it, but the three methods describe it with three different numbers:
+We'll use a bowling alley for the rest of this guide. It's made up, it's family-run, and it has 1,200 followers on Facebook. One of its photos usually gets about 18 reactions, comments, shares and clicks, all added together. One Monday evening, a photo gets 24. How good is that?
 
-:::board
-title: One photo, measured three ways
-columns: Measure | Result | Closest to
-Total activity | 30 actions | #Sprout Social
-Share of 900 followers | 3.3% | #Buffer
-Against the usual 24 | +25% above | #Iconosquare
-pop: chart | The best one to copy | It shows a small Page if the hour helped
-:::
+| If you ask it like... | The answer is | Which tells you |
+|---|---|---|
+| Sprout Social | 24 actions, added to everyone else's | When Facebook is busy |
+| Buffer | 2% of 1,200 followers | How the post did for the size of the Page |
+| Iconosquare | 33% better than this Page's usual 18 | Whether this post did better than normal |
 
-- **Sprout Social measures total activity.** It would add these 30 actions to everything else that happened at that hour. An hour scores well when many people are active on Facebook, even if each single post performs as usual. This tells you when Facebook is busy.
-- **Buffer measures engagement rate.** It compares the response with the size of the audience, so 30 actions from 900 followers is 3.3%. This makes it possible to compare a small account with a large one.
-- **Iconosquare measures change.** It compares each post with the same Page's usual result for the same type of post. For the hardware store, 30 actions is 25% more than the usual 24. Very large brands don't affect the answer, because each Page is only compared with itself.
+It's the same photo each time.
 
-Iconosquare's method is the most useful one for a small Page. The owner of the hardware store can't do much with "30 actions" or "3.3%", because neither number says whether that is good for this store. "25% better than usual" does. It suggests that something about this post helped, and the hour may have been part of it. You'll use the same method in the test later in this guide.
+A Tuesday afternoon can win the first way, because lots of people are clicking on lots of things. But lots of businesses are posting then as well. Iconosquare found that a quarter of all weekday posts go up between 9 a.m. and noon, and only 18.5% of the week's posts go up on the weekend. On Sunday evening there's less going on, and less to compete with. So Sunday can be a quiet day for Facebook and a good day for *your post*. Nobody's wrong.
 
-Two other factors also affect the results:
+For a small Page, the third way is the most useful, because it only compares you with yourself. We'll borrow it for the test.
 
-- **Competition.** Iconosquare found that a quarter of weekday posts are published between 9 a.m. and noon, and only 18.5% of all posts are published on weekends. A post on Sunday evening therefore competes with fewer others for the same attention. This may be part of the reason that Sunday does so well in a study that measures single posts and so badly in one that measures total activity.
-- **Different accounts.** Each study uses its own mix of accounts, and those accounts have different followers. Iconosquare says its group leans toward Europe and North America.
+And all three have the same blind spot. They looked at posts that had already gone out. Maybe Sunday evening is a great time. Or maybe the kind of business that posts on a Sunday evening takes more care over its photos. The numbers can't tell you which.
 
-All three studies also share one limit. They describe patterns in posts that were already published, and none of them ran an experiment. If posts on Sunday evening do well, the hour may be the cause. It's also possible that the businesses that post on a Sunday evening take more care over their posts. The studies can't separate the two, so treat their results as a starting point for your own test.
+## Best Time to Post on Facebook by Day
 
-## Best time to post on Facebook by day
+The last column is ours. It's an hour that at least two of the studies support, or a test where there isn't one.
 
-Since each method has its own weakness, an hour that shows up in two or three of the studies is a better choice than the top result of any one. The table below lists what each study found for every day. The last column is our suggestion: an hour that at least two studies support, or a test when there isn't one.
-
-| Day | Buffer | Sprout Social | Iconosquare | Suggested time |
+| Day | Buffer | Sprout Social | Iconosquare | We'd try |
 |---|---|---|---|---|
 | Monday | 9, 10 and 7 p.m. | 12 to 1 p.m. | 6 to 9 p.m. (+4.2%) | 7 p.m. |
 | Tuesday | 8 a.m., 7 p.m., 7 a.m. | 12 to 8 p.m. | 8 to 11 p.m. (+3.5%) | 7 to 8 p.m. |
 | Wednesday | 8 a.m., 9 a.m., 6 p.m. | 12 to 8 p.m. | 8 to 11 p.m. (about usual) | 6 p.m. |
 | Thursday | 9, 8 and 10 a.m. | 12 to 2 p.m., 8 p.m. | 7 to 10 p.m. (+4.0%) | 8 p.m., or test 9 a.m. |
-| Friday | 8, 7 and 6 a.m. | Around midday | 7 to 10 p.m. (+4.3%) | No agreement, so test |
+| Friday | 8, 7 and 6 a.m. | Around midday | 7 to 10 p.m. (+4.3%) | A test |
 | Saturday | 10 p.m., 6 a.m., 9 p.m. | No peak | 7 to 10 p.m. (+10.2%) | 9 p.m. |
-| Sunday | 10, 9 and 8 a.m. | Worst day | 7 to 10 p.m. (+10.9%) | Test 10 a.m. against 7 p.m. |
+| Sunday | 10, 9 and 8 a.m. | Worst day | 7 to 10 p.m. (+10.9%) | 10 a.m. against 7 p.m. |
 
-Tuesday shows how the suggestions were made. Buffer has 7 p.m. among its three best hours for the day. Sprout Social's good period runs until 8 p.m. Iconosquare's begins at 8 p.m. The hour from 7 to 8 is inside the first two and right beside the third, and no other hour in the week has all three behind it. This is why it's our first recommendation, even though none of the studies names it as its winner.
+**Tuesday** is the one. Seven in the evening is in Buffer's top three for the day. Sprout Social's good stretch lasts until 8, and Iconosquare's starts at 8. Nobody put it first, and everybody's fine with it, a bit like the restaurant that a group of six ends up in.
 
-Monday at 7 p.m. comes next, with support from Buffer and Iconosquare. The Sunday evening suggestion is weaker than either, because it rests on Iconosquare alone. We still recommend it for a second post, since Sunday was the strongest day in that study, and its method is the one that suits small Pages best.
+**Monday** at 7 p.m. has two studies behind it. If you post twice a week and want to be careful, use Monday and Tuesday.
 
-Two days need extra care:
+**Sunday** evening is the bolder choice. It only has Iconosquare on its side, but it was the best time in that whole study, and that's the study that suits a small Page.
 
-- **Friday.** The studies recommend morning, midday and evening, which covers most of the day. If Friday is important for your business, because people come in on Saturday for example, run your own test before you settle on a time.
-- **Saturday.** Buffer and Iconosquare agree on 9 p.m., but Buffer still ranks Saturday as the weakest day overall. In other words, 9 p.m. is a good hour on a day that is otherwise poor. It's worth trying if your business is open on weekends and your news is about the weekend.
+**Friday** has a vote for the morning, a vote for midday and a vote for the evening. If Fridays matter to you, because you're open all weekend for example, the test further down is worth the trouble.
 
-If you only need two times to start with, use Tuesday at 7 p.m. and Sunday at 7 p.m.
+**Saturday** at 9 p.m. is a good hour on what Buffer calls the weakest day. Try it if your news is about the weekend.
 
-## Best time to post on Facebook by industry
+One small warning about Buffer's page. It's sure about Thursday at 9 a.m., but second and third place are different in the text and in the table. Don't build anything on those two.
 
-A restaurant and a hospital have different followers, who use Facebook for different reasons. Sprout Social and Iconosquare both split their results by type of business, so you can check whether yours follows the general pattern.
+## Best Time to Post on Facebook by Industry
+
+Two of the studies also split their results by type of business:
 
 | Industry | Sprout Social | Iconosquare |
 |---|---|---|
@@ -107,22 +96,22 @@ A restaurant and a hospital have different followers, who use Facebook for diffe
 | Travel | Monday 10 a.m. to 2 p.m., Tuesday 10 a.m. to 3 p.m. | Weekend afternoons (+9%) |
 | Nonprofits | Tuesday 9 a.m. to 4 p.m., Wednesday 10 a.m. to 6 p.m. | Weekdays, late evening (+6%) |
 
-In Iconosquare's study, early evening means 5 to 8 p.m. and late evening means 8 to 11 p.m. It counts nonprofits together with education and public bodies.
+For Iconosquare, early evening is 5 to 8 p.m. and late evening is 8 to 11 p.m. It counts nonprofits together with schools and public bodies.
 
-The two columns rarely match. Sprout Social's best times are mostly during working hours, and Iconosquare's are often outside them. The difference in method can explain this. When many people are active during the day, the total is high. But when many businesses also post during the day, each single post has more competition, and it may do no better than usual.
+The two columns hardly ever meet, and you know why by now. One shows when people are busy on Facebook, which is during the working day. The other shows when a single post stands out, which is mostly when everyone else has gone home.
 
-It may seem sensible to choose a time halfway between the two. For a nonprofit on a Tuesday, that would be about 5 p.m. But neither study recommends 5 p.m. on that day, so you'd be following no evidence at all. Take one time from each column instead, such as Tuesday at noon and Tuesday at 9 p.m., and test them against each other.
+Don't split the difference. Halfway between a nonprofit's Tuesday noon and its Tuesday 9 p.m. is half past four, and neither study said a word in favor of it. Take one time from each column and test them against each other.
 
-Iconosquare also covers four groups that Sprout Social doesn't show. With only one study behind them, these are ideas to test:
+Iconosquare has four more groups that Sprout Social doesn't show. That's only one study, so call them ideas:
 
 - **Sports:** weekend afternoons (+10%)
 - **Fashion:** weekend mornings (+11%)
 - **Home and living:** weekday early evenings (+7%)
 - **Cars:** weekday afternoons (+7%)
 
-## Best time to post on Facebook by type of post
+## Some Posts Care About the Time and Some Don't
 
-The hour doesn't matter equally for everything you publish. Iconosquare compared each format with its usual result at different times, and some of them barely changed:
+This was the most useful thing we found in any of the three. Iconosquare compared each type of post with its own usual result:
 
 | Type of post | Weekday morning | Weekend late evening |
 |---|---|---|
@@ -130,64 +119,49 @@ The hour doesn't matter equally for everything you publish. Iconosquare compared
 | Reels | 3% below usual | 8% above usual |
 | Links | 1% below usual | 12% above usual |
 
-Photos change the most. They do 8% worse than usual on a weekday morning and 18% better on a weekend late evening, which is a difference of 26 points. A link on a weekday morning, on the other hand, is within 1% of its usual result. Text-only posts follow a different pattern and do best on weekend mornings, at 9% above usual.
+Posts that are only text do best on weekend mornings, at 9% above usual.
 
-The chart shows the best result for each format:
+Photos swing the most, by 26 points between the worst slot and the best. A link on a weekday morning does about as well as a link ever does.
 
-:::chart
-title: How far each format beat its usual result (Iconosquare)
-unit: %
-Photos, weekend late evening: 18
-Links, weekend late evening: 12
-Text only, weekend morning: 9
-Reels, weekend late evening: 8
-:::
-
-This is useful when you have several things to post and only one good time. A link to your holiday opening hours can go out on a weekday morning, because it will do about as well there as it usually does, and people need the information early. Your strongest photo is a different case, because the morning is when photos do worst. For the sample hardware store, that could be a product photo late on Saturday evening:
+So if you have one good evening slot and two things to post, give it to the photo. The bowling alley's holiday opening hours are a link, and people want those early, so they can go up on Wednesday at 9 without losing much. The picture of somebody's grandfather getting three strikes in a row should wait for Saturday night:
 
 :::post facebook
-from: Your hardware store
+from: Your bowling alley
 when: Saturday at 8:30 p.m.
-photo: terracotta-pots
-New terracotta pots are in stock, in three sizes. The largest holds a small tomato plant.
-Tell us what you're growing and we'll recommend the right size.
+This is Walter. He's 81, he came for his grandson's birthday, and he hadn't bowled since 1989.
+Three strikes in a row. The grandson isn't speaking to him.
+Who's the best bowler in your family?
 :::
 
-The store sells pots during the day, and at 8:30 p.m. it's closed. That doesn't matter. The post asks people what they're growing, which they can answer from the sofa, and the visit to the shop can happen on another day.
+It doesn't matter that most people aren't going out again tonight. They can answer from the sofa, and come next week.
 
-## How to find the best time to post on your own Page
+## How to Find the Best Time for Your Own Page
 
-The studies have now given you a few times that are likely to work. What they can't tell you is whether your followers behave like the followers of the accounts they measured. A florist whose customers are mostly retired and a bar whose customers are mostly students will both read "Tuesday at 7 p.m.", and it can't be equally right for both.
+A Page full of retired gardeners and a Page full of students can both read "Tuesday at 7," and it can't be equally right for both. Eight posts over two weeks will tell you about yours.
 
-You can find your own best time with eight posts over two weeks. The test uses Iconosquare's method and compares every post with your usual result, so you can include both photos and links.
+### 1. Work Out What's Normal for You
 
-:::steps
-title: A two-week posting time test
-chart | Find your usual result | From your last ten posts
-cal | Choose two times | Several hours apart
-send | Publish eight posts | Each day once at both times
-check | Compare the scores | Three days after each post
-:::
+"24 actions" means nothing until you know what you usually get. Open your last ten posts, and for each one add up the reactions, comments, shares and clicks. Then take the average for photos and for links separately.
 
-### Step 1: Calculate your usual result
+The bowling alley has six photos with 108 actions between them, so its usual photo gets 18. It has four links with 32, so its usual link gets 8.
 
-You need this number first, because "30 actions" means nothing until you know what a normal post receives. Open your last ten posts. For each one, add up the reactions, comments, shares and clicks. Then calculate the average for photos and links separately, because they rarely get the same response.
+If it had thrown all ten together, "usual" would be 14. Every link would look like a failure and every photo like a triumph, whatever the time was.
 
-The sample hardware store has six photos with 144 actions in total, so its usual photo receives 24. It also has four links with 40 actions in total, so its usual link receives 10. If the store had mixed the two, the average would be 18.4. A normal link would then look like a failure and a normal photo like a success, whatever the hour.
+This is worth doing even if you never run the test. Ten minutes, and you'll know for the rest of the year whether a post did well.
 
-### Step 2: Choose two times that are far apart
+### 2. Choose Two Times
 
-A test of 7 p.m. against 8 p.m. won't show a clear difference, because many of the same people are online at both times. Leave several hours between them. Choose one time from the tables above and one based on your own followers.
+Take one from the tables and one from your own followers.
 
-To find the second one, open the Planner in [Meta Business Suite](https://www.facebook.com/business/tools/meta-business-suite). According to Sprout Social's guide, it has an "Active times" option that shows when your followers were active in the past seven days.
+For your own, open the Planner in [Meta Business Suite](https://www.facebook.com/business/tools/meta-business-suite). According to Sprout Social's guide, it has an option called "Active times" that shows when your followers were around in the past seven days.
 
-For the sample store, it shows 46% of followers at 7:30 p.m. and 34% at noon, the two highest points of the day. The evening figure also fits the suggested times in the table by day, and noon falls in Sprout Social's best hours. Those are the two times to test.
+Keep the two several hours apart, or you'll be showing both posts to the same people. The bowling alley's followers are mostly there around 7:30 in the evening, with a smaller bump at noon, so it tests those.
 
-You might ask why the test is needed when the evening already has more followers online. The reason is that being online isn't the same as responding. Someone may scroll past twenty posts in the evening and read three of them properly at lunch. Active times tell you what to test, and the test tells you what works.
+You might wonder why it bothers, when the evening is clearly busier. Because people who are online aren't always paying attention. Someone can scroll past twenty posts at night with the TV on, and read three of them properly at lunch.
 
-### Step 3: Publish the same mix at both times
+### 3. Use Each Day Twice
 
-Suppose the store posts at noon on Monday and at 7:30 p.m. on Sunday, and Sunday does better. It can't tell whether the hour or the day made the difference. To avoid this, use each day twice, once at each time, and publish the same type of post both times:
+Post the same kind of thing on the same day in both weeks, and swap the time:
 
 | Day | Week 1 | Week 2 |
 |---|---|---|
@@ -196,81 +170,76 @@ Suppose the store posts at noon on Monday and at 7:30 p.m. on Sunday, and Sunday
 | Thursday | Photo, 7:30 p.m. | Photo, 12 p.m. |
 | Sunday | Link, 12 p.m. | Link, 7:30 p.m. |
 
-Each time now has two photos and two links, on the same four days of the week. The two Monday photos should also be similar in quality. If one shows a new product and the other a pile of boxes, the result will tell you about the photos and very little about the hour.
+If all the noon posts were on Mondays and all the evening ones on Sundays, you'd never know if it was the hour or the day. This way each time gets two photos and two links, on the same four days.
 
-Schedule all eight posts at once so none of them goes out late. Meta Business Suite can do this for free.
+Keep the pairs alike. If Monday's first photo is Walter and the second is the new carpet, you've tested Walter.
 
-### Step 4: Score each post after three days
+Schedule all eight at once, so none of them goes out late. Meta Business Suite does that for free.
 
-Give every post the same three days, so that an early one doesn't have more time to collect reactions than a late one. Then divide each result by your usual figure for that type of post. A photo with 30 actions scores 1.25, because 30 ÷ 24 = 1.25. A score above 1 means the post did better than usual, and a score below 1 means it did worse.
+### 4. Score Them After Three Days
+
+Give each post three full days. Then divide what it got by your usual number for that kind of post. A photo with 22 actions scores 22 ÷ 18 = 1.22. Above 1 is better than usual, and below 1 is worse.
 
 | Post | Noon | 7:30 p.m. |
 |---|---|---|
-| Monday photo | 22 actions, 0.92 | 30 actions, 1.25 |
-| Tuesday link | 9 actions, 0.90 | 14 actions, 1.40 |
-| Thursday photo | 26 actions, 1.08 | 27 actions, 1.13 |
-| Sunday link | 11 actions, 1.10 | 13 actions, 1.30 |
-| **Average** | **1.00** | **1.27** |
+| Monday photo | 17 actions, 0.94 | 22 actions, 1.22 |
+| Tuesday link | 7 actions, 0.88 | 11 actions, 1.38 |
+| Thursday photo | 20 actions, 1.11 | 19 actions, 1.06 |
+| Sunday link | 8 actions, 1.00 | 10 actions, 1.25 |
+| **Average** | **0.98** | **1.23** |
 
-The scores let you compare posts that would otherwise be impossible to compare. The Tuesday link at 7:30 p.m. received only 14 actions, about half as many as the photos. But a usual link receives 10, so its score of 1.40 is the best result of the whole test.
+Look at the Tuesday link in the evening. It got 11 actions, about half of what the photos got, and you'd have thought it was a flop. It's the best result in the table.
 
-For this store, noon gives an average result and the evening is about 27% better. Look at the rows as well as the averages. The evening won all four pairs, with photos and with links, so the result doesn't depend on one successful post. The store can move most of its posts to 7:30 p.m.
+The evening won three times out of four and came out about 25% ahead, with photos and with links. The bowling alley can move most of its posts to 7:30 and get on with its life.
 
-Your results may be closer. On a small Page, two active followers can change a score by themselves: for a link that usually gets 10 actions, two more reactions already make it 1.20. If the averages are within 10% of each other, treat it as a tie and post at the time that's easier for you.
+Yours may be closer than that. On a small Page, two friendly people can change a score by themselves. Two extra likes on a link that normally gets 8 take it to 1.25. If the two averages are within 10% of each other, call it a draw and post when it suits you.
 
-## How often should you post on Facebook?
+## How Often Should You Post on Facebook?
 
-Two or three posts a week is a manageable pace for most small businesses. That gives you Tuesday and Sunday evening, and a third time to experiment with.
+Two or three times a week is plenty for most small businesses. That's a Tuesday, a Sunday, and one to experiment with.
 
-It's better to publish one good post than three that you had to force. If you only have one strong post this week, publish it on Tuesday evening and use the remaining time to answer comments. A customer who asks a question under a post and receives a reply has a reason to come back to the Page.
+If you only have one good thing to say this week, say it on Tuesday and spend the rest of the time answering comments. Somebody who asks what time you close and gets an answer will come back. And Iconosquare, after counting nearly two million posts, says that what you post matters more than when. If you're stuck for ideas, we have a [social media guide for small businesses](/blog/social-media-marketing-for-small-business) with plenty of them.
 
-Keep the effect of timing in proportion, too. Iconosquare, which studied almost two million posts, says that content and format matter more than the hour. A good time helps people see a post they'd have liked anyway. It can't make them interested in a post that has nothing for them. If you need more ideas for posts, read our [social media guide for small businesses](/blog/social-media-marketing-for-small-business).
+## Let Something Else Press the Button
 
-## How to schedule Facebook posts
+You may have noticed that all the good times are when you've gone home. You'll remember for the first three Tuesdays.
 
-The times in this guide have something in common: most of them are outside working hours. If you have to be at your phone at 7 p.m. every Tuesday and Sunday, you'll manage for a few weeks and then miss one. A scheduling tool solves this, because you write the posts when you have time and they go out when your followers are there.
+If Facebook and Instagram are all you use, get Meta Business Suite. It's free, it does both, and you've already got it open from step 2.
 
-If you only use Facebook and Instagram, start with Meta Business Suite. It's free and it covers both networks, and you've already opened it to find your active times.
-
-[Claritia](/platform/social), our agentic marketing platform, is a better fit when you also use LinkedIn or X, or when the same team sends marketing emails. In those cases Meta's tool covers only part of the work, and the rest has to be planned somewhere else. Here is how Claritia handles posts:
-
-- **Writing:** you describe what's new, and Claritia drafts a post for each network.
-- **Timing:** it schedules each post for when your followers are online. You can change the time, which you'll need to do during a test.
-- **Approval:** nothing is published until you approve it.
-- **Results:** it counts the sign-ups each post brought in, as well as reach and engagement.
+If you're also on LinkedIn or X, or if the same news should go out as an email, have a look at [Claritia](/platform/social). It's our product. You tell it what's new and it drafts a post for each network. It picks a time when your followers are online, which you can change, and nothing goes up until you approve it. It also counts the sign-ups each post brought in, next to the reach and the likes:
 
 ![Claritia's social results, with reach, engagement and sign-ups from posts](/assets/blog/ui/ui-social-analytics.webp)
 
-The last point adds something to the test above. Reactions and comments show that people noticed a post. If the goal of your posts is to bring in customers, the number of sign-ups shows whether they did more than notice it.
+That last number is the one I'd look at. Everybody liked Walter. It'd be good to know if anybody booked a lane.
 
-Claritia doesn't post to TikTok, YouTube, Pinterest or Threads, and there's no free plan after the 30-day trial. If you need either, compare the [Buffer alternatives](/blog/best-buffer-alternatives) or [Loomly alternatives](/blog/best-loomly-alternatives) first.
+Claritia doesn't post to TikTok, YouTube, Pinterest or Threads, and it costs $49 a month after the 30-day trial. If either of those rules it out, our lists of [Buffer alternatives](/blog/best-buffer-alternatives) and [Loomly alternatives](/blog/best-loomly-alternatives) have others.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to write and schedule the eight posts for your test. The trial lasts 30 days, which is enough time to run it twice.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to write and schedule all eight test posts in one go. The trial is long enough to run the test twice.
 
 ## Conclusion
 
-Start with Tuesday at 7 p.m. and use Sunday evening for a second post. Tuesday is the one evening that all three studies support, and Sunday was the strongest day in the study whose method suits small Pages. Both are good first guesses about followers who aren't yours.
+Post on Tuesday between 7 and 8 in the evening, and try Sunday evening for a second one. If it's Friday afternoon and your finger is over the button, save it for later.
 
-To find out what works for your Page, calculate your usual result from your last ten posts, then run the two-week test. The first of those is useful even if you never finish the second. Once you know what a normal photo and a normal link receive, you can look at any new post and know whether it did well.
+Then add up your last ten posts. It takes ten minutes, and from then on you'll know what a good day looks like on your Page, which is something none of the three studies can tell you.
 
-## FAQs about the best time to post on Facebook
+## FAQ
 
 ### What is the best day to post on Facebook?
 
-The studies give different answers. Buffer says Wednesday, Sprout Social favors Monday to Thursday, and Iconosquare says Sunday and Saturday. Tuesday evening is the safest place to start because all three studies support it.
+Buffer says Wednesday, Sprout Social favors Monday to Thursday, and Iconosquare says Sunday and then Saturday. Tuesday evening is the safest place to start, because all three have something good to say about it.
 
 ### Is it bad to post on Facebook in the morning?
 
-Not always. Buffer's best time is Thursday at 9 a.m. Iconosquare found that weekday mornings were 6.1% below usual, and many other Pages post then. Test a morning post on your own Page before you decide.
+Not always. Buffer's best time is Thursday at 9 a.m. But Iconosquare found that weekday mornings did 6.1% worse than usual, and it's when a lot of other businesses post. Links suffer the least from it, and photos the most.
 
-### What is the best time to post on Facebook on Sunday?
+### What is the best time to post on Facebook on a Sunday?
 
-Iconosquare recommends 7 to 10 p.m., and Buffer recommends 8 to 10 a.m. Try 10 a.m. one week and 7 p.m. the next, and compare both with your usual result.
+Iconosquare says 7 to 10 p.m. and Buffer says 8 to 10 a.m. Try 10 a.m. one week and 7 p.m. the next, and compare both with your usual result.
 
-### Is the best time to post on Instagram the same as on Facebook?
+### Is it the same as the best time for Instagram?
 
-Some evening hours overlap, but you should check each network separately. People who follow you in both places may use them at different times of day. Our guide to the [best time to post on Instagram](/blog/best-time-to-post-on-instagram) compares four studies by day and industry.
+Tuesday at 7 p.m. does well on both. Apart from that, check each one separately, because the same person may use them at different times of day. We compared four studies in our guide to the [best time to post on Instagram](/blog/best-time-to-post-on-instagram).
 
-### Do Facebook Reels have a different best time to post?
+### Do Reels need a different time?
 
-Reels follow the same pattern as photos, with smaller differences. In Iconosquare's data, Reels did 8% better than usual on weekend late evenings and 3% worse on weekday mornings.
+They follow photos, only less so. In Iconosquare's numbers, Reels did 8% better than usual late on weekend evenings and 3% worse on weekday mornings.

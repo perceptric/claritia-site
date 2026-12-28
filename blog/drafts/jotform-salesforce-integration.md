@@ -1,204 +1,183 @@
 ---
 title: Jotform Salesforce Integration: Setup and Field Mapping (2027)
-description: Connect Jotform to Salesforce step by step, map each question to the right field, stop duplicate leads, and see what breaks when a staff login goes away.
+description: Connect Jotform to Salesforce step by step: which fields to match, how to avoid duplicate leads, four tests to run, and what to check when leads go missing.
 category: Integrations
 kind: integration
 date: 2027-04-21
 ---
 
-Jotform has its own Salesforce integration. Once you turn it on for a form, each submission can create a record in Salesforce, update one that's already there, or look for a match first. You'll find it in the form's settings, under **Integrations**.
+There's a tree leaning on Mrs. Okoro's garage. She finds a tree surgeon, fills in the form on his website, adds three photos and presses send. "Thank you! We'll be in touch."
 
-Turning it on doesn't take long, and most forms will seem to work after the first test. The problems tend to appear later. A homeowner leaves one box empty, and Salesforce refuses the lead. A returning customer is saved a second time. The employee who set up the connection leaves the company, and new leads stop arriving. In each case the form still looks fine to the visitor, so it can be a while before anyone notices.
+Nobody gets in touch. Salesforce wouldn't save her as a lead, because it wants to know which company she works for. She's a retired teacher. The form didn't ask, so the box was empty, and her request never reached the person who makes the calls.
 
-You can prevent all of these during the setup if you know about them beforehand. This guide explains what to prepare, how to match each question to a Salesforce field, how to connect the two tools, and how to avoid duplicates. It then covers how to test the connection and what usually breaks. One example form runs through the whole guide, from its first question to its last test.
+Connecting Jotform to Salesforce is quick, and it usually looks finished after the first test. The trouble is that when a lead gets lost, neither you nor the customer sees an error. So we'll go a little slower than the setup screen does. We'll get two things from your Salesforce admin, match the questions to the fields, connect the two, and then send four test leads that try to break it.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a lead form and its follow-up emails in one place.
+To connect Jotform to Salesforce, open your form in Form Builder and go to **Settings**, then **Integrations**, then **Salesforce**. Log in, choose what a submission should create, match your questions to Salesforce fields and save. Turn on **Update an Existing Record** and match on email, or people who write twice will show up twice.
 
-## Key takeaways
+- Ask your admin which fields a lead can't be saved without. If one of those is empty, the lead may never arrive.
+- Connect with a login that doesn't belong to one employee.
+- If your form takes photos, check the storage on your Jotform plan first.
 
-- The setup lives in Form Builder: **Settings**, then **Integrations**, then **Salesforce**.
-- You choose between your live Salesforce account and a Sandbox, which is a separate copy for testing.
-- Turn on **Update an Existing Record** and match on email. Otherwise, repeat visitors will become new records.
-- Connect with a shared integration login. If the connection belongs to one employee, it can stop when that person leaves.
-- If the form collects photos, look at Jotform's storage limit before you pick a plan.
+## Two Questions for Your Salesforce Admin
 
-## What you need for the Jotform Salesforce integration
+Ask these before you open Jotform. If you are the admin, ask yourself, and be strict.
 
-Four things should be settled before you open the integration. Two of them need your Salesforce admin, so it's best to ask for both in one conversation.
+**"Which fields are required on a lead?"** Every company sets this up differently, and Jotform doesn't know your rules. Get the list and keep it beside you.
 
-**A Jotform plan.** We read Jotform's pricing page and its [Salesforce guide](https://www.jotform.com/help/1063-how-to-integrate-jotform-with-salesforce/) on December 22, 2026, and neither one names a plan for this connection. The free Starter plan is labeled "All Features Included," which suggests that it's there, but it isn't a clear statement. To be sure, open the Integrations list in a free account and try to connect before you pay for anything.
+**"Can I have a login just for this?"** Jotform connects through a Salesforce user, and from then on it depends on that user. If it's Kevin's, it works for as long as Kevin works there. When he leaves, somebody closes his account, quite rightly, and nobody remembers that the website form was connected through it. A separate user for integrations saves you from that.
 
-**A Salesforce account that allows it.** You need a login that may connect outside apps and create records. We couldn't open Salesforce's own pages to confirm which editions allow this, so your admin is the right person to ask.
+While you're talking, check that your Salesforce edition lets outside apps connect. [Salesforce says](https://help.salesforce.com/s/articleView?id=000385436&language=en_US&type=1) that Enterprise, Unlimited, Performance and Developer do. On Professional it's an extra you buy, and that's a phone call you'd rather make before you build the form.
 
-**A user that isn't tied to one employee.** The connection works through whichever Salesforce user you log in with, and it depends on that user from then on. If it's your colleague's personal login, the connection lasts as long as your colleague's account does. Ask your admin for a separate user that exists only for integrations.
+As for Jotform, we read its pricing page and its [Salesforce guide](https://www.jotform.com/help/1063-how-to-integrate-jotform-with-salesforce/) on December 22, 2026, and neither says which plan you need. The free plan is labeled "All Features Included", which is promising. Open a free account and see whether Salesforce lets you connect before you pay for anything.
 
-**A list of required fields.** Salesforce can be set up so that a lead isn't saved unless certain fields are filled in. Your form knows nothing about those rules. Ask your admin which fields are required on a lead, and keep the list next to you while you map the questions.
+## Match the Questions to Salesforce Fields First
 
-## How to map Jotform fields to Salesforce
+Do this on paper, or in a document. During the setup you'll be picking fields from long lists, and it goes much better when you already know the answers.
 
-Mapping is the step where you tell Jotform which Salesforce field each answer goes into. It deserves the most attention, because this is where a lead can be lost without anyone seeing an error on the form.
+Here's how it could look for our tree surgeon. He's our invention, and so are his numbers.
 
-Here is the example we'll use, with illustrative details. A roofing company has a form on its website for people who need a repair. It asks for the address, the type of roof and a few photos of the damage, and each request should arrive in Salesforce as a lead. The questions line up like this:
-
-| Question on the form | Salesforce lead field | What to watch |
+| Question on the form | Salesforce field | Watch out for |
 |---|---|---|
-| First name, last name | First Name, Last Name | Keep them as two boxes, so each has its own field |
-| Business name (write "Home" if it's a house) | Company | A reader on Jotform's guide found that leads weren't created when Company was missing |
-| Email | Email | You'll match on this one, so make it required |
-| Phone | Phone | Say whether you'd like the country code |
-| Property address | Street, City, State, Zip | Map each part to its own field |
-| Roof type | A custom field, such as Roof_Type__c | If it's a dropdown in Salesforce, use the same words in both places |
-| How did you find us? | Lead Source | The words should match here too |
-| Photos of the damage | None | These go through the Attachments switch |
+| First name, last name | First Name, Last Name | Use two boxes, because Salesforce does |
+| Business name (write "Home" if it's your house) | Company | Leads can fail without it |
+| Email | Email | Make it required. You'll use it to spot people you know |
+| Phone | Phone | Decide whether you want the country code |
+| Where's the tree? | Street, City, State, Zip | Match each part to its own field |
+| What do you need? | A custom field, like Job_Type__c | Use exactly the same words as Salesforce |
+| How did you find us? | Lead Source | Same here |
+| Photos | None | These go through a switch called Attachments |
 
-The second row needs an explanation. Most people who call a roofer are homeowners, and they don't have a company. Salesforce, however, often needs a company name before it will save a lead. If the form doesn't ask for one, those homeowners may never reach the sales team. Asking them to write "Home" gives Salesforce a value to save, and the short explanation in the question keeps visitors from wondering why a roofer wants to know where they work.
+The second row is Mrs. Okoro's. A reader under Jotform's guide found out the hard way that leads weren't created when Company was missing. Asking a homeowner for a business name feels odd, so tell them what to put. "Write Home if it's your house" gives Salesforce something to hold on to, and nobody has to wonder.
 
-The sixth and seventh rows are about dropdowns. A dropdown in Salesforce has a fixed list of values. If the form offers "Tiles" and Salesforce expects "Tile," the two don't match, and the answer may not be saved the way you intended. Copy the options from Salesforce into the form word for word.
+Then the two dropdown rows. If Salesforce has a fixed list with "Tree removal" on it, and your form says "Remove a tree", those are two different things as far as Salesforce is concerned. Copy the options over word for word.
 
-You'll also notice that some field names end in `__c`. Salesforce adds that ending to fields that a company has created itself, so a name like Roof_Type__c tells you that it's one of your own.
+And if you're wondering about the `__c`, Salesforce puts it at the end of fields your own company made. It's a handy way to recognize them.
 
-### Storage for Jotform photo uploads
+### Photos fill up a Jotform plan faster than people do
 
-The roofing form asks for photos, and photos affect which Jotform plan you need. Every plan has a limit on storage as well as on submissions, and with photos you'll usually reach the storage limit first.
+Every Jotform plan has a limit on submissions and another on storage. If your form takes photos, look at the storage.
 
-Suppose the company gets 120 requests a month, each with four photos of about 3 MB. That is 480 photos and 1,440 MB, or roughly 1.4 GB of new files every month. Here is how long each plan would hold them:
+Say the tree surgeon gets 120 requests a month with four photos each, about 3 MB a photo. That's 480 photos and 1,440 MB, or around 1.4 GB every month.
 
-| Jotform plan | Price a month, billed yearly | Submissions a month | Space | How long the photos fit |
+| Jotform plan | Price a month, billed yearly | Submissions a month | Storage | Full after |
 |---|---|---|---|---|
-| Starter | Free | 100 | 100 MB | About two days |
-| Bronze | $34 | 1,000 | 1 GB | About three weeks |
-| Silver | $39 | 2,500 | 10 GB | About seven months |
-| Gold | $99 | 10,000 | 100 GB | More than five years |
+| Starter | Free | 100 | 100 MB | 2 days |
+| Bronze | $34 | 1,000 | 1 GB | 3 weeks |
+| Silver | $39 | 2,500 | 10 GB | 7 months |
+| Gold | $99 | 10,000 | 100 GB | More than 5 years |
 
-These limits are from [Jotform's pricing page](https://www.jotform.com/pricing/). If you only looked at submissions, Bronze would be the obvious choice, since 120 requests are far below its limit of 1,000. With the photos included, it's full before the first month ends. Silver costs $5 more a month and lasts about seven months.
+Going by submissions, the free plan is a little too small and [Bronze](https://www.jotform.com/pricing/) looks like plenty. It'd be full before the end of the first month. Silver is $5 more and lasts about seven months.
 
-Even on Silver, the files keep adding up, so someone has to clear out the old ones from time to time. Before you delete anything, open a few leads in Salesforce and make sure that their photos are attached.
+Even then he'll have to clear out old files now and again. Before you delete any, open a few leads in Salesforce and check the photos really are there.
 
-## How to connect Jotform to Salesforce
+## How to Connect Jotform to Salesforce
 
-With the required fields and the login ready, you can set up the connection. These steps follow Jotform's guide, which was last updated on August 7, 2026.
+These steps follow Jotform's guide, which was last updated on August 7, 2026.
 
-1. In Form Builder, click **Settings** in the orange bar at the top.
-2. Click **Integrations** in the menu on the left, then **Salesforce**.
-3. Choose **Sandbox** if you have one, or **Production** for your live account.
+1. Open the form in Form Builder and click **Settings** in the orange bar.
+2. Click **Integrations** on the left, then **Salesforce**.
+3. Choose **Production**, which is your live Salesforce, or **Sandbox**, which is a practice copy.
 4. Click **Continue** and log in with the integration user.
-5. Pick a Salesforce action. The next section explains the choice.
-6. Click **Next**, then use the arrow to select a Salesforce object. For new requests, that's Lead.
-7. Match each Salesforce field to a question. **Add Field** at the bottom gives you more rows.
-8. Turn on **Update an Existing Record** and **Attachments** if you want them, then click **Save**.
+5. Pick an action. There are two, and we'll come to them.
+6. Click **Next** and use the arrow to choose a Salesforce object. For new requests, that's Lead.
+7. Match each Salesforce field to a question, using your table. **Add Field** at the bottom gives you another row.
+8. Turn on **Update an Existing Record** and **Attachments** if you want them, and click **Save**.
 
-In step 3, choose the Sandbox if your company has one. You're about to send several made-up leads, and in the live account a salesperson could pick one up and call it.
+If you have a Sandbox, use it in step 3. You're about to invent some customers, and in the live system a keen salesperson may well phone one of them.
 
-After you save, you'll see your action in a list. It has a gear to edit it, a trash can to delete it and a link to the **Action Logs**. Remember where that link is. When a lead goes missing, the logs for that action are the first place to look.
+When you've saved, the action appears in a list with a gear to edit it, a trash can to delete it and a link called **Action Logs**. Remember that link. When a lead goes missing, the logs are where you'll find out why.
 
 [![Jotform home page](/assets/blog/tools/jotform.webp)](https://www.jotform.com/)
 
-### Which Jotform Salesforce action should you choose?
+### Which action should you pick?
 
-Jotform offers two actions, and the difference is what you expect to find in Salesforce when the form is sent.
+**Create or Update a Record** is for forms filled in by people you mostly don't know yet. New people become leads. If you've turned on the update switch, people who are already there get their details refreshed. The tree surgeon wants this one, and you probably do too.
 
-**Create or Update a Record** is for forms where most people are new, which includes most lead forms. Someone new becomes a lead. If you've turned on the update switch and the person is already there, their record is refreshed with the new answers.
+**Find Existing Record** is for forms filled in by people you should already know. Think of a warranty claim. If someone is claiming, they've bought something, so the form should look them up. You can switch on **Create a Record** as a backup for the ones it can't find.
 
-**Find Existing Record** is for forms where you expect the person to be in Salesforce already. A warranty claim is a good example: only past customers have a warranty, so the form should find the customer instead of creating one. If you want a safety net for the ones it can't find, switch on **Create a Record** and map the fields for that case too.
+## How to Avoid Duplicate Leads
 
-The roofing company's repair form should use the first action.
+When **Update an Existing Record** is on, Jotform takes the field you chose and looks for the same thing in Salesforce. Found it? It updates that record. Not found? It makes a new one. So everything depends on which field you choose.
 
-## How to avoid duplicate Salesforce records from Jotform
+Choose email. People spell their names three ways and write their phone number with and without the zero, but they nearly always type their email address the same.
 
-With **Update an Existing Record** turned on, Jotform compares the fields you choose with what's in Salesforce. If they match, it updates the record that's there. If they don't, it creates a new one. The choice of field therefore decides how many duplicates you'll have.
+It's tempting to add a second field to be on the safe side, but that makes doubles more likely. If you match on email *and* last name, "Jo Marsh" and "Jo Marsh-Lee" may come out as two people with one email address between them. Every field you add is one more thing that can differ.
 
-Email is the best field to start with. A person usually writes their email address the same way every time, while names are spelled in several ways and phone numbers come with and without spaces or a country code.
+People who've already done this left some good advice in the comments under Jotform's guide. One found that matching failed when visitors picked their address from a list, so use a normal email question. Another had Salesforce's own duplicate rules switched on and still got second copies. Don't lean on those alone.
 
-You can add more fields to the check, and it may seem that this would make it more accurate. In practice, each extra field is one more thing that can differ. If you match on both email and last name, "Jo Marsh" and "Jo Marsh-Lee" may be treated as two people, even though they share an email address. Add a second field only if you have a specific reason for it.
+There's one gap you can't close from here. As we read the guide, Jotform only looks inside the object you picked. If Mrs. Okoro had her hedge cut three years ago, she's probably saved as a *contact*. The form makes *leads*. It'll look through the leads, not find her, and add a new one. That's no disaster, since it is a new job. But search for the email before you ring, or you'll be introducing yourself to someone who once made you a sandwich.
 
-The comments under Jotform's guide contain two more lessons from people who have already set this up:
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a request form and the email that thanks people for it.
 
-- **Use a proper email question.** One person found that matching failed when visitors picked an address from a list.
-- **Don't rely on Salesforce's own matching rules alone.** Another reader had those switched on and still got second copies of the same contact.
+## Send Four Test Leads
 
-There is one case that the setting doesn't cover. As we read the guide, the check only looks inside the object you picked. Suppose a customer had their roof replaced three years ago and is saved in Salesforce as a contact. They now fill in the repair form, which creates leads. Jotform looks among the leads, finds nobody with that email address and creates a new lead. Many teams can accept that, because it is a new request. The salesperson should still search for the email before calling, so they don't introduce themselves to someone who has already been a customer.
+One test with every box filled in tells you that it works for someone careful. Your customers are standing in the garden, on a phone, looking at a tree.
 
-## How to test the Jotform Salesforce integration
+1. **The perfect one.** Fill in everything and add a photo. Compare every field in Salesforce with what you typed.
+2. **The one who comes back.** Same email, different phone number. You want one lead with the new number.
+3. **The one in a hurry.** Skip everything that isn't required. If no lead appears, there's a field Salesforce insists on and your form doesn't.
+4. **The awkward one.** Use a name with an accent and write a very long message. Check that the name is right and the message isn't cut short.
 
-One successful test only shows that the connection works for a person who fills in everything correctly. Real visitors skip questions, come back twice and write long messages. The four tests below cover those situations, and each one looks for a different fault:
+The third test is the one that would have found Mrs. Okoro. If you only have time for two, do that one and the first.
 
-:::checklist Four test submissions
-- A new person, with every box filled in. Compare each field in Salesforce with your answers, including the photos
-- The same email address again, with a new phone number. There should be one record, with the new number
-- A new person who skips every optional question. If no lead appears, a field that Salesforce requires is optional in your form
-- A name with an accent and a long message. Check that the name is spelled correctly and the message isn't cut off
-:::
+If you tested in a Sandbox, you'll need to connect again to Production afterwards. Readers have asked Jotform for a way to carry the matching across, so expect to do it twice. This is when you'll be glad you wrote it down.
 
-The third test is the one people tend to leave out, and it finds the fault that costs the most. The roofing company would discover here that a request without a business name never becomes a lead. After launch, it might not discover this at all, because a customer who hears nothing simply calls another roofer.
+## Jotform Leads Not Showing Up in Salesforce?
 
-If you tested in a Sandbox, you'll have to connect again to Production when everything works. Readers have asked Jotform for a way to move the mapping across, so be prepared to enter it a second time. Keep your mapping table in a document, and you can copy from it.
+Start with the **Action Logs**, then look for your problem here.
 
-## Common problems with the Jotform Salesforce integration
-
-Most problems show up as something missing in Salesforce, so start from what you see and work back to the cause:
-
-| What you see | Likely reason | What to do |
+| What you see | What probably happened | What to do |
 |---|---|---|
-| Leads stopped, and nobody touched the form | The Salesforce user behind the connection was deactivated | Reconnect with the shared integration user |
-| No record at all for some people | A required field was empty | Read the Action Logs, then make that question required |
-| A second record for the same person | The update switch is off, or it matches on the wrong field | Match on email |
-| The lead is there without its photos | Attachments is off | Edit the action and turn it on |
-| A copied form still uses the old login | The connection was copied with the form | Remove it and connect again |
+| Leads stopped and nobody touched the form | The Salesforce user behind it was closed | Reconnect with the integration user |
+| Some people never arrive | A field Salesforce requires was empty | Make that question required |
+| The same person twice | The update switch is off, or it's matching on the wrong field | Match on email |
+| The lead came without photos | Attachments is off | Edit the action and turn it on |
+| A copied form uses an old login | The connection was copied too | Delete it and connect again |
 
-The first row is why we suggested a separate integration user at the beginning. When an employee leaves, the admin closes their account, which is the correct thing to do. Nobody remembers that a form on the website was connected through it. The form keeps accepting requests, and none of them reach Salesforce.
+About that first row: in November 2025, a reader wrote that there was no way to swap the user on an existing connection, so they had to build it again from scratch. It may have changed since. With a separate login from the start, you'll never need to know.
 
-It may also take some work to repair. In November 2025, a reader explained that there was no way to change the user on an existing connection, so they had to build it again. That may be different now. With a shared user from the first day, the question doesn't come up.
+The requests themselves should still be in Jotform the whole time. Once it's fixed, compare the dates in both, find the gap, and add the missing ones by hand. Then call them first.
 
-The submissions themselves should still be in Jotform while the connection is down. After you fix it, compare the dates in both systems and add the leads that Salesforce missed.
+## When One Direction Isn't Enough
 
-## When to use a two-way Salesforce sync instead of Jotform
+Jotform sends things to Salesforce, and that's where it ends. If your team does everything from Salesforce after that, wonderful, you're done.
 
-Jotform's connection sends information in one direction, from the form to Salesforce. If your team works in Salesforce after that and doesn't use the lead's details anywhere else, one direction is enough, and there's no reason to pay for more.
+It gets awkward when a different tool sends your emails. Mrs. Okoro says yes on the phone, and the salesperson marks it in Salesforce. The email tool has no idea. On Friday it writes to ask whether she's still thinking about it. There's a tree surgeon in her garden at the time.
 
-It stops being enough when you also send emails to those leads from another tool. Suppose a homeowner asks for a roof quote. A week later, they accept the offer by phone, and the salesperson updates the lead in Salesforce. The email tool doesn't receive that update. A few days afterward, it sends the next message in its series and asks a customer who has already said yes whether they're still interested.
+[Claritia](/) is our own marketing platform, and it's made for that situation. Its form creates the lead or contact, matched by email, and changes in Salesforce come back to it every five minutes, so the emails know what sales knows. The owner and the lead status stay as Salesforce has them. Every form answer and email appears on the record as a completed task.
 
-[Claritia](/), our own marketing platform, is built for this second case. Its form creates a Salesforce lead or contact, matched by email, and changes in Salesforce come back every five minutes. In practice, that means three things:
+It costs a lot more. The [Salesforce sync](/integrations/salesforce) is only on our Scale plan, at $399 a month or $319 billed yearly, and you'd have to rebuild your form, because we don't take answers from Jotform. If it replaces an email tool and a social media tool you already pay for, do the sum. If you only want form answers in Salesforce, stay with Jotform. Silver at $39 does that.
 
-- **Salesforce stays in charge of the sale.** It decides who owns the lead and what stage it's at, and Claritia doesn't change either one.
-- **The history is in one place.** Each form answer and each email shows as a completed task on the record, so a salesperson can see what the lead has received.
-- **Forms can feed campaigns.** A form can add each person to a Salesforce campaign.
+## Conclusion
 
-![Contact details matching between a CRM and Claritia, with Salesforce listed as synced both ways](/assets/blog/ui/ui-email-crm-sync.webp)
+The connection takes a few minutes. The two questions for your admin and the four test leads take an hour, and they're the difference between a form that works and one that seems to.
 
-The price is the main reason not to choose it. Salesforce sync is on the Scale plan, at $399 a month, or $319 a month billed yearly. You'd also have to rebuild your form, because Claritia doesn't list Jotform among the tools it takes answers from. That can be worth it when Claritia replaces an email tool and a social media tool that you already pay for.
+If your form is already live, do test number three today. Leave every optional box empty, press send, and go and see whether you exist.
 
-If all you need is form answers in Salesforce, Jotform's Silver plan at $39 a month is much better value. The [Salesforce integration page](/integrations/salesforce) lists everything that Claritia syncs, if you want to compare the two.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, no card needed, to see a form and its follow-up emails working together.
 
-## FAQs about the Jotform Salesforce integration
+## FAQ
 
 ### Does Jotform integrate with Salesforce?
 
-Yes. Its built-in connection can create, update or find Salesforce records from a submission. It can also send the uploaded files and a PDF copy of the answers.
+Yes, it's built in. A submission can create, update or find a record, and it can send along uploaded files and a PDF of the answers.
 
 ### Is the Jotform Salesforce integration free?
 
-Jotform's pricing page and guide don't name a plan or an extra fee for it. Try to connect from a free account, which allows 100 submissions a month, or ask Jotform's support team.
+Jotform doesn't say it costs extra, and it doesn't name a plan either. Try it with a free account, which takes 100 submissions a month. If you'd like to compare the plans, we've written about [Jotform's pricing](/blog/jotform-pricing).
 
-### Can Jotform update an existing Salesforce contact?
+### Can Jotform update a contact that's already in Salesforce?
 
-Yes. Choose **Create or Update a Record**, select the contact object, and turn on **Update an Existing Record** with email as the match.
+Yes. Pick **Create or Update a Record**, choose Contact as the object, and turn on **Update an Existing Record** with email as the match.
 
-### Can Jotform send answers to a Salesforce custom object?
+### Does it work with custom objects?
 
-The guide lets you select a Salesforce object from a list, so look for yours there. If it's missing, ask your admin whether the connected user has access to it.
+You choose the object from a list, so look for yours there. If it's missing, your admin should check what the integration user is allowed to see.
 
 ### Can Jotform add people to a Salesforce campaign?
 
-We couldn't confirm it. In 2023, a reader said that the newer connection had lost this feature. Check the object list in your own account before you plan an event around it.
+We couldn't confirm it. A reader said in 2023 that the newer version had lost this. Check the list in your own account before you plan an event around it.
 
-### Do you need Zapier to connect Jotform to Salesforce?
+### Do I need Zapier for this?
 
-No, the built-in connection covers the usual cases. Zapier is useful when one submission has to do several things in other apps at the same time.
-
-## Get started with Claritia
-
-Before you open Jotform, talk to your Salesforce admin and write down two things: the fields that a lead requires, and the login that the connection will use. The first prevents leads that never arrive, and the second prevents the connection from stopping when somebody leaves. The rest of the setup is matching questions to fields and running the four tests.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, with no card, to see how a form and its thank-you email work together.
-
-If you're still deciding which form tool to use, our [Jotform pricing guide](/blog/jotform-pricing) explains what each plan includes and where its limits are.
+Not for the normal cases. It's handy when one submission should set off several things in different apps.

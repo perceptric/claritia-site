@@ -1,377 +1,326 @@
 ---
 title: Email Marketing for Coaches: How It Works, With Examples (2027)
-description: Learn how to turn website visitors into coaching clients with a free guide, 4 welcome emails, a clear offer and follow-ups. Includes templates and costs.
+description: How coaches turn readers into clients by email: a five-day guide people finish, 4 welcome emails, an honest offer, a launch schedule and what it all costs.
 category: Email
 kind: campaign
 date: 2027-04-12
 ---
 
-Many people visit a coach's website several times and never book a call. They're interested, but they don't know what your coaching is like or whether it would work for them. Coaching is hard to judge from a page of text, and a call can feel like too big a commitment when you aren't sure yet. So they close the page and plan to think about it.
+There's somebody out there who has read your About page four times. She likes you. She's looked at the prices, and once she got as far as the calendar with the free discovery calls, and then she thought "what would I even say?" and closed it.
 
-Email marketing solves this by letting them try your approach first. You offer a short free guide with a few exercises, and people give you their email address to receive it. Over the next days, you send a few emails that support them while they do the exercises. By the time you explain your program and its price, they've already experienced a small part of it, and they have something to base the decision on.
+You'll never know about her. She isn't in your inbox, and she isn't one of the people who said no. She's one of the many who meant to think about it.
 
-This guide shows you how to build each part of that path: the free guide, 4 welcome emails, the offer, a launch schedule for group programs and the emails for paying clients. It includes 6 templates and a comparison of costs, and it follows one example coach from the first exercise to a full group.
+Coaching is a strange thing to buy. You can't try it on. You can read all about somebody's approach and still have no idea what it's like to sit there and have them ask you a question. So the free call, which you meant as a small first step, is for a lot of people the scary part.
 
-## Key takeaways
+Email lets you give them a smaller one. That's really all there is to it, and this guide goes through the whole path: something free they can do on their own, four emails that help them do it, an offer, and what to send once they've paid.
 
-- Offer a free guide with exercises that people can complete, such as five 10-minute tasks over five days.
-- Send 4 welcome emails over 10 days: the guide, a check-in, one question and your offer.
-- Describe what happens in your program. Don't promise results such as income or a new job.
-- State the price, the dates and who the program isn't for in the offer email.
-- Keep emailing clients after they join. Many lose motivation around the middle of a program.
+Email marketing for coaches works by letting people try your coaching before they buy it. Offer a free guide with five short exercises, send four emails over ten days while people do them, and explain your program and its price in the last one. After that, a letter every two weeks keeps you in touch with everyone who isn't ready yet.
 
-## What should a coach offer as a free guide?
+- The free guide should be something people do, not something they read.
+- Put the price in the email. A hidden price looks like a high one.
+- Describe what happens in your program, and leave out the results you can't control.
 
-The guide has one purpose, which is to show people what working with you is like. A long e-book about your method doesn't do that, because reading about coaching is very different from being coached. A short exercise does, since the reader has to do something and can see what changes.
+## Start With Something They Can Finish
 
-Choose the smallest exercise you'd give a new client in the first session. Then add four more of about the same size, so the guide has one 10-minute task a day for five days. Ten minutes is short enough to fit into a lunch break, and five days are enough for the exercises to build on each other.
+Most free guides are e-books. "7 Secrets of Confident Leaders," 34 pages, a photo of a mountain. People download it, feel good about downloading it, and never see page two.
 
-Take an example career coach who works with people returning to work after several years away. The free guide could look like this:
+Even if they did read it, they'd have learned about coaching. They wouldn't have been coached. For that they have to do something, and notice that something's a bit different afterwards.
 
-| Day | Exercise |
+So think of the smallest thing you ask a new client to do in the first session. Then find four more about that size. One a day, ten minutes each, five days. Ten minutes fits into a lunch break, and after five days there's something to show for it.
+
+Let's follow one coach through this. She's made up, and she helps people who dread speaking at work. Her guide could look like this:
+
+| Day | Ten minutes |
 |---|---|
-| Monday | Write down three things you did last week that an employer would pay for |
-| Tuesday | Tell a friend about one of them |
-| Wednesday | Read two job ads and mark the words you already understand |
-| Thursday | List the people who would be happy to hear from you |
-| Friday | Write to one of them |
+| Monday | Record yourself on your phone, talking about your breakfast for one minute. Don't listen to it |
+| Tuesday | Listen to it once. Write down one thing you'd keep |
+| Wednesday | Tell a friend the same story, standing up |
+| Thursday | Say one thing in the first five minutes of a meeting. A question counts |
+| Friday | Tell someone something they don't know about your work. Two minutes, no notes |
 
-Look at how the tasks lead to one another. On Monday, the reader finds out that they have skills an employer needs. On Tuesday they say it aloud to someone safe, and by Friday they've contacted a person who might help. That is real progress for someone who has been putting off the job search for months, and none of the steps felt large.
+There isn't a presentation anywhere in it. People expect one on Monday, and if it were there, they'd open PowerPoint, spend an evening on the title slide and decide that this wasn't for them. As it is, by Friday someone who hadn't opened her mouth in a meeting since spring has done it once. And she did it with your voice in her ear.
 
-The guide leaves out the résumé, although most people would expect it on the first day. That is where many people get stuck. If the guide began with it, a reader might spend an evening on the layout, give up and conclude that the coaching didn't work for them either.
+It works for other kinds of coaching too:
 
-The same format works for other types of coaching. In each of these examples, the first step is small, and it's something the reader does instead of something they read:
-
-| Who you coach | Example of a five-day guide |
+| You coach | A first exercise |
 |---|---|
 | New runners | Go outside for 10 minutes at the same time each day |
-| First-time managers | Thank one team member a day, in person and for something specific |
-| Parents of teenagers | Ask one open question at dinner |
-| Adults returning to drawing | Draw one kitchen object in 5 minutes, using only a pen |
+| First-time managers | Thank one person on your team, in person, for something specific |
+| Parents of teenagers | Ask one question at dinner that can't be answered with "fine" |
+| People going back to work | Write down three things you did last week that an employer would pay for |
 
-### What to ask on the sign-up form
+Give it to four or five people you know before you put it on your website. If they don't finish, make the exercises smaller. Don't touch anything else until somebody finishes.
 
-The form is where someone exchanges their address for the guide, so keep it short. Ask for a first name, an email address and one optional question about what the person wants to change. The answers show you how your future clients describe their own situation, and you can use their words later when you write the emails. If you ask that question, say who reads the answers, because people write more openly when they know.
+### The Form in Front of It
 
-The form should also tell people what they'll receive, including the fact that you'll present your program at the end. You may worry that this puts them off, and a few people may decide against it. But the offer becomes easier to send, because nobody is surprised by it on day 10:
+Ask for a first name and an email address. You can add one optional question: "What would you like to be different by summer?" You'll get answers in the words your clients use, which are never the words on your website, and you can borrow them later. Tell people who reads the answers. They'll write more if they know it's you.
 
-:::form
-title: Get the free five-day guide
-text: Five short exercises and four emails. The last one explains my program. After that, you'll receive a letter every two weeks.
-First name | Ruthanne
-Email | ruthanne@example.com
-What would you like to change by summer? (optional, only I read this) | I'd like to feel ready to apply
-button: Send me the guide
-:::
+Then say what's coming. All of it:
 
-## 4 welcome email templates for coaches
+*Five short exercises and four emails. The last one tells you about my program. After that, I write every two weeks.*
 
-Many people download a free guide and never open it. They meant to start, something else came up, and a week later the guide is forgotten. If the next thing they hear from you is an offer, they'll judge it by the price alone, because they never tried the exercises.
+You may lose somebody with that middle sentence. But you've also taken away the awkward moment on day ten, because no one can be surprised that you have something to sell. You told them on day zero.
 
-The welcome series prevents that. It runs for 10 days, and each email has its own job. The first two help people complete the exercises, the third asks how it went, and the fourth presents the offer.
+## The Four Welcome Emails
 
-:::steps
-title: A 10-day welcome series
-mail | Day 0: the guide | Sent right after sign-up
-heart | Day 3: check-in | Support for people who fell behind
-chat | Day 6: one question | Shows who is ready
-flag | Day 10: the offer | Program, dates and price
-:::
+If the next thing they hear after downloading the guide is a price, then a price is all they'll have to judge you on. These four emails are there to get people through the exercises first. The offer comes last, and by then it's about something they've felt working.
 
-### 1. Day 0: send the guide
+They go out over ten days: the guide right away, a check-in on day 3, a question on day 6, the offer on day 10.
 
-Send this immediately after someone signs up, while they're still thinking about the thing they want to change. The email only has to get them to the first exercise, so point to it directly. A reader who has to decide where to begin may decide to begin later.
+### Day 0: Here's Your Guide
 
-:::copy Free guide delivery
-**Subject:** Your five-day guide
+Send this one the second they sign up. They're holding the phone right now, thinking about the thing they want to change. Tomorrow they'll be thinking about the dentist.
 
-Hi [First name],
+:::copy Email 1: The guide
+Subject: Your five-day guide
 
-Here is your guide: [link]
+Hi [first name],
 
-Start with the first page, whatever day it is today. The exercise takes about 10 minutes: [describe it in one sentence].
+Here it is: [link]
 
-[One example of an answer that would count.]
+Start on page one, whatever day it is today. It takes about ten minutes: [the first exercise in one sentence].
 
-You don't need to do anything else this week. I'll check in with you on day 3.
+If you're not sure what counts, here's one that does: [an example].
+
+That's all for now. I'll check in with you in three days.
 
 [Your name]
 :::
 
-The example answer is more important than it looks. When the career coach asks for "three things an employer would pay for," many readers will think that they haven't done anything of the kind. If the email adds "Organizing a school trip for 25 children counts," they understand what is meant, and they can probably think of two more.
+Don't leave out the example. When our speaking coach writes "talk about your breakfast for one minute," some people will be stuck for something worth saying. "I burned the toast and ate it anyway" tells them that nothing impressive is required.
 
-### 2. Day 3: check in
+### Day 3: Haven't Started? That's Fine
 
-Some readers will have finished three exercises by now, and others won't have opened the guide. The first group is doing well without you. The second group feels a little guilty, and the longer they wait, the less likely they are to start. This email makes it easy for them.
+Some of your readers are on exercise three by now. Others haven't opened the guide. They feel slightly guilty about that, and the longer it goes on, the less likely they are to start. This email is for them.
 
-:::copy Day 3 check-in
-**Subject:** Haven't started yet? You still can
+:::copy Email 2: The check-in
+Subject: Haven't started yet?
 
-Hi [First name],
+Hi [first name],
 
-If you've completed the first three exercises, you can skip this email.
+If you've done the first three, skip this one and carry on.
 
-If you haven't started, that's fine. The guide doesn't expire, and you can begin at any time.
+If you haven't started, that's all right. It doesn't expire.
 
-Here is a one-minute version of the first exercise: [short version]. Once you've done it, you've finished day one.
+Here's day one in sixty seconds: [a tiny version of the exercise].
 
-**[Continue with the guide]**
-
-[Your name]
-:::
-
-The one-minute version removes the last excuse, and it gives the reader a small success. After that, the second exercise is easier to begin than the first one was.
-
-The email has a second effect. Many people hesitate to join a program because they expect to fall behind and feel embarrassed about it. Here they see how you treat someone who has fallen behind: you say it's fine, and you help them start again. Send it to everyone, so you don't need to track who completed what. The first line tells the others that they can skip it.
-
-### 3. Day 6: ask one question
-
-After five days, your readers are in very different places. Some have surprised themselves, some still have doubts, and some never found the time. You could send the same offer to all of them, but it would only suit the first group. This email asks people which group they belong to.
-
-:::copy Day 6 question
-**Subject:** Which of these describes you best?
-
-Hi [First name],
-
-The five days are over. Which of these is closest to where you are now?
-
-- I made more progress than I expected: [link]
-- I still don't feel ready: [link]
-- I didn't have time to start: [link]
-
-I'll use your answer to decide what to send you next.
+That's it. You've done day one. Day two's here when you want it: [link]
 
 [Your name]
 :::
 
-Each answer is a link, so replying takes one click. What you send next depends on which one they chose:
+There's something else going on in this email. A lot of people don't join a program because they're sure they'll fall behind and be embarrassed. Here they've already fallen behind, and they get to see what you do about it.
 
-| Answer | Next email |
+You can send it to everyone, so you don't have to keep track of who's done what. The first line takes care of the rest.
+
+### Day 6: One Question
+
+By now your readers are in three different places, and one email can't suit all of them. So ask.
+
+:::copy Email 3: Where are you now?
+Subject: Which one is you?
+
+Hi [first name],
+
+That's the five days. Which of these is closest?
+
+It went better than I expected: [link]
+I still don't feel ready: [link]
+I never got round to it: [link]
+
+Your answer decides what I send next, so go with the honest one.
+
+[Your name]
+:::
+
+Each line is a link, so answering takes one tap. Then:
+
+- **"Better than I expected"** gets the offer on day 10.
+- **"I still don't feel ready"** gets one more exercise, and the offer a week after that.
+- **"I never got round to it"** gets the guide again in a month, and no offer. They haven't tried anything yet, so they'd be looking at a price tag and nothing else.
+
+Your email tool needs to sort people by the link they click for this. In Claritia, a click can start the next emails. If yours can't, you can move them by hand. With 30 new readers a month it's a coffee's worth of work.
+
+### Day 10: The Offer
+
+Whoever opens this one has done your exercises and is wondering what it would be like to keep going. Tell her everything in one place: what you'd do together, when, how much, and who shouldn't join.
+
+:::copy Email 4: The offer
+Subject: [Program name] starts on [date]
+
+Hi [first name],
+
+You've tried a few of my exercises, so here's the whole thing.
+
+What we do: from [date], [number] of us meet online every [day] at [time] for [number] weeks. We start with [first part], then work on [second part]. The last [number] weeks are for [practice].
+
+What it costs: [price], or [price] a week if you'd like to spread it.
+
+What I can't promise: [result], because that also depends on [what's out of your hands]. You will leave with [what they'll have made or practiced].
+
+Who it isn't for: if you [situation], this isn't the right thing for you. Write back and I'll suggest something else.
+
+You can join until [date], or until the [number] places are gone: [link]
+
+[Your name]
+:::
+
+The last two parts feel odd to write in an email that's supposed to sell. Try them anyway. If our coach writes "this isn't for you if you have a big talk next Friday," the person with the talk next Friday saves her money. Everyone else reads it and thinks, good, I've got a few months. And someone who tells you what she can't promise is easier to believe about the rest.
+
+You can add a link to a call. Just remember who we're writing to. The call is what she backed away from in the first place, so "or reply with a question" might be kinder.
+
+## What to Say Instead of Promising
+
+"Never be nervous again!" You can't promise that. Our speaking coach is probably still nervous herself.
+
+Whether the client gets the job, the raise or the applause depends on her and on other people. What you do have a say in is what happens on Tuesday evenings. Describe that. As it turns out, it sells better too:
+
+| Instead of | Write |
 |---|---|
-| "I made more progress than I expected" | The offer, on day 10 |
-| "I still don't feel ready" | One more exercise, then the offer a week later |
-| "I didn't have time to start" | The guide again after a month, without an offer |
+| "Speak with total confidence" | "Eight evenings of standing up and talking, in front of seven people who are nervous too" |
+| "Double your income in 90 days" | "Four sessions on setting your price and saying it out loud" |
+| "Land your dream job" | "Five practice interviews with the difficult questions" |
+| "Fall in love with running" | "Eight Saturday runs with a coach, walking breaks included" |
 
-The first group has seen that your approach works for them, so they're ready to hear about the program. The second group needs a little more time, and another exercise gives it to them. Don't send the offer to the third group yet. They haven't tried your approach, so the price is the only thing they could judge, and a month from now they may have a quieter week.
+Anyone could have written the left side. On the right you can picture the room, and you know whether you want to be in it.
 
-Check that your email tool can sort people by the link they click. In Claritia, a click can start the next set of emails. If your tool can't do this, you can move people by hand. With 30 new readers a month, it's a small task.
+There's a legal reason as well. Claims about income and jobs can fall under advertising rules where you live, so talk to a lawyer before you publish one about earnings.
 
-### 4. Day 10: present the offer
+If you share a client's story, it has to be true, you need their permission, and you should leave in the bad week. "She nearly quit in week four" is the part other people recognize.
 
-The person who opens this email has done your exercises and is wondering what working together would involve. Answer that completely, in one place: what happens, when it takes place, what it costs and who it isn't for. Readers shouldn't have to click a link to find the price. When a price is hard to find, people assume that it's high.
+## Filling a Group
 
-:::copy Program offer
-**Subject:** [Program name]: starts on [date]
+If you coach one-to-one, you're more or less done. The welcome emails run all year, people reach day ten whenever they reach it, and the offer mentions your next free place.
 
-Hi [First name],
+A group is different, because everybody starts on the same evening. There are also people on your list who did the exercises last fall and have been getting your letters since. They should hear about it too.
 
-You've tried a few of my exercises, so here is the full program.
+Say our coach runs 8 weeks for 8 people at $640 each. A full group is $5,120. For a group that starts on Tuesday, May 4, her emails go like this:
 
-**What we do:** From [date], a group of [number] meets online every [day] at [time] for [number] weeks. We start with [first part], then work on [second part]. The last [number] weeks are for [practice or final part].
+| Date | Email |
+|---|---|
+| Thursday, April 8 | Her regular letter, about the moment before you speak in a meeting |
+| Tuesday, April 20 | You can join. Dates and price |
+| Tuesday, April 27 | Three questions people asked, answered |
+| Thursday, April 29 | It closes tomorrow. One reminder |
+| Tuesday, May 4 | First evening, 7 pm |
 
-**What it costs:** [price], or [price] a week if you prefer to pay in installments.
+The one on April 27 does more than you'd think. If three people wrote to ask what happens when they miss a week, there are others who wondered and didn't write.
 
-**What I can't promise:** I can't guarantee [result], because it also depends on [factors outside the program]. You will leave with [what the client will have made or practiced].
+A few things to watch:
 
-**Who it isn't for:** This program isn't a good fit if you [situation 1] or [situation 2]. Reply and tell me, and I'll suggest another option.
+- **Take people off the list when they join.** The same day. Nobody should be asked to buy what they bought yesterday. Send them a thank-you and something small to prepare.
+- **Close when you said you would.** If it closes on Friday and opens again on Monday, nobody will believe the next date.
+- **If somebody signs up for the guide in the middle of all this,** and the group's already begun, change their day-10 email to "The next group starts on September 14. Shall I tell you when you can join?" Those people hear first next time.
 
-Registration closes on [date], or when all [number] places are taken.
+Post about it as well, for people who aren't on your list. Open with something your clients say. The right person will stop at her own sentence much sooner than at the name of a program she's never heard of.
 
-**[Join the program]**
+:::copy A LinkedIn post for the launch
+"I had the answer. I just waited until somebody else said it."
+
+I hear some version of this from nearly everyone who comes to me.
+
+The next [program name] group starts on [date]. [Number] weeks, [number] people, and we practice the thing you've been avoiding.
+
+Dates and price are here: [link]
+:::
+
+## After They've Paid
+
+It's easy to go quiet at this point. You've got sessions to prepare, and the group's full. But the person who's just sent you $640 is lying awake wondering if that was sensible.
+
+| When | Send |
+|---|---|
+| Right after they pay | Where and when you meet, and what the first evening is like |
+| The evening before each session | What to bring |
+| Week 2 | "What have you already done differently?" |
+| Week 5 | The email below |
+| Week 8 | How to keep going without you, and how to reach you |
+| A month later | "How's it going?" |
+
+Week 5 is where it sags. It isn't new anymore and the end's still a way off. Somebody misses an evening, then feels behind, so she misses the next one too.
+
+:::copy Week 5: Keep coming
+Subject: Tomorrow, and why week 5 is hard
+
+Hi [first name],
+
+We're halfway. This is usually where it starts to feel like an effort, so if it does, you're right on time.
+
+If you've missed an evening, come tomorrow anyway. You don't have to catch up. Bring one sentence about what's been difficult and we'll start there.
+
+[Time], same link as always: [link]
 
 [Your name]
 :::
 
-Two of these paragraphs may feel strange to write in an email that is meant to sell. The one about who it isn't for helps readers decide. Suppose the career coach writes that the program doesn't suit people who need a job within two weeks. Someone in that position saves their money, and someone who has a few months sees that the program was designed for them. The paragraph about what you can't promise works in a similar way: once you've been open about the limits, the rest of the email is easier to trust.
+Look at who's been coming before you send it. If someone's missed one or two, this email's fine. If she's missed three out of four, call her. She's decided that everyone's miles ahead and that it's too late, and a cheerful group email will only confirm it. A two-minute call might not.
 
-You can add a second link for readers who want to talk first, such as your booking page. Remember that the call is what stopped many of these people in the beginning, though. If it may still feel like too much, invite them to reply with a question instead.
+The one a month later is where you'll find out what your coaching did. What people still do in week twelve tells you more than how they felt on the last night. Ask how they are first. If the answer's good, you can ask for a testimonial after that.
 
-## How to describe coaching results
+## When People Tell You Things
 
-The offer template asks you to say what you can't promise, and this is the part many coaches find difficult. Without a promise, it can seem as if there's nothing left to sell.
+Ask people what they'd like to change and some of them will really tell you. You'll get emails about marriages, money and health, from people who trust that it's only you reading.
 
-The difficulty is that the results depend on your client's work and on other people's decisions. A career coach can prepare someone for an interview, but the employer decides who gets the job. If you guarantee the job, you're promising something you don't control. What you do control is what happens in the sessions, and describing it gives readers a clearer picture as well:
+- **Label people by what they want, never by what they've told you.** "Interested in September" is fine. "Divorce" isn't. Anyone who ever helps you with your email can see those labels.
+- **Ask before you quote anyone,** even without a name. They'd recognize themselves, and so might their sister.
+- **Notice when it isn't a coaching question.** If an email worries you, answer it yourself, suggest a doctor, a therapist or a local helpline, and take that person off your sales emails the same day.
 
-| Avoid | Write this instead |
-|---|---|
-| "Double your income in 90 days" | "Four sessions on setting your price and explaining it to clients" |
-| "Land your dream job" | "Five practice interviews with difficult questions" |
-| "Finally become confident" | "We prepare for the meeting you find hardest and practice it several times" |
-| "Lose the fear of running" | "Eight Saturday runs with a coach, with walking breaks when you need them" |
+## What It Costs
 
-Read the second row as a potential client. "Land your dream job" is a sentence that anyone could write, so it tells you nothing about this coach. "Five practice interviews with difficult questions" is something you can imagine doing, and you can tell whether you need it.
+Probably between $0 and $49 a month. You need a sign-up page and an email tool, plus a booking link and a way to get paid, and you likely have those two.
 
-There is also a legal side. Claims about income and jobs may be covered by advertising rules where you live, so ask a lawyer before you publish one about earnings.
-
-Client stories follow the same principle. If you share one, make sure it's true, ask for permission and include the difficult parts. A story that says how long the change took, and where the person nearly gave up, is easier to believe than one in which everything went well.
-
-## How to fill a group coaching program by email
-
-If you coach one person at a time, the welcome series can run all year. People sign up on different days, each of them reaches day 10 on their own schedule, and the offer mentions your next available place.
-
-Group programs need more planning, because everyone starts on the same day. You need all the places filled by then, and readers who joined your list months ago should hear about it too, since they finished the welcome series long ago.
-
-In our example, the career coach runs an 8-week program for 8 people at $640 each, which is $5,120 for a full group. This is the schedule for a group that starts on Tuesday, May 4:
-
-:::week
-title: Email schedule for a group that starts on May 4
-Apr 8 | page | Regular letter | A topic related to the program
-Apr 20 | mail | Registration opens | Dates and price
-Apr 27 | chat | Three questions answered | Taken from replies
-Apr 29 | bell | Registration closes tomorrow | One reminder
-May 4 | users | First session, 7 pm | Eight people
-:::
-
-The schedule starts almost two weeks before there's anything to buy. The letter on April 8 is one of the regular ones, but its topic is related to the program, so readers are already thinking about the problem when registration opens. On April 20, they get the dates and the price.
-
-A week later, the coach answers three questions from the replies. If three people asked whether they can miss a session, others are wondering about it without asking, and the answer may be all they were waiting for. The last email is a short reminder on April 29, for people who meant to sign up and haven't done it.
-
-Three details make the launch easier to manage:
-
-- **Remove people who join.** Take them off the launch emails the same day, because someone who has paid shouldn't be asked to register. Send them a thank-you, one task to prepare and, later, the link to the first session.
-- **Keep the closing date.** If registration closes on Friday and reopens on Monday, readers won't trust the next deadline.
-- **Post on social media too.** It reaches people who aren't on your email list. They haven't done the guide, so link to a page where they can read about the program first.
-
-Here is a post for the week registration opens:
-
-:::copy LinkedIn post for a program launch
-"[A sentence you often hear from clients before they join.]"
-
-I hear this from many people who [describe their situation].
-
-The next [program name] group starts on [date]. For [number] weeks, we work on [main topic] in a group of [number].
-
-The dates and the price are on my page: [link]
-:::
-
-The post opens with a sentence that your clients say, because the right person will recognize themselves in it. That is more likely to stop them than the name of a program they've never heard of.
-
-:::note What if someone signs up between groups?
-A start date that has passed won't help them. Replace the day 10 offer with a question: "The next group starts on September 14. Would you like to know when registration opens?" Add everyone who says yes to a waiting list, and email that list first.
-:::
-
-## What to email clients after they join
-
-Once the group is full, it's natural to stop writing and concentrate on the sessions. But the client who has just paid has new doubts. They're wondering whether they made the right choice, what the first evening will be like and what happens if they miss one. A few emails during the program answer these questions and help people finish what they started:
-
-| When | What to send |
-|---|---|
-| Right after payment | When and where you meet, and what to expect |
-| The evening before each session | What to bring or prepare |
-| Week 2 | A question about what they've already done differently |
-| Week 5 | Encouragement to continue (template below) |
-| Week 8 | How to continue alone, and how to contact you |
-| One month later | A question about how things are going |
-
-The email in week 2 asks what the client has already done differently. Small changes are easy to miss while they're happening, and writing one down shows the client that the program is having an effect.
-
-The middle of the program needs the most attention. By week 5 the program is no longer new and the end is still weeks away, so clients may start to miss sessions. Each missed session also makes the next one harder to attend. Check attendance before you write, because people who are in different situations need different messages:
-
-:::board
-title: Example attendance after four sessions
-columns: Client | Sessions | Before week 5
-Ruthanne | 4 of 4 | +Group email
-Bea | 3 of 4 | +Group email
-Tomas | 2 of 4 | ~Email and a call
-Lien | 1 of 4 | -Call first
-:::
-
-Lien has missed three of the four sessions. She may think that it's too late to return and that the others are far ahead, and a friendly group email won't change her mind. A phone call might, because she can say what happened and hear that she's still welcome. Everyone else gets this email the day before the session:
-
-:::copy Week 5 encouragement
-**Subject:** Tomorrow's session, and why week 5 is hard
-
-Hi [First name],
-
-We're halfway through the program. This is when many people find it harder to keep going.
-
-If you missed a session, please come tomorrow anyway. You don't need to catch up first. Bring one sentence about what has been difficult, and we'll start from there.
-
-We meet at [time], using the same link: [link]
-
-[Your name]
-:::
-
-The email tells clients that their tiredness is normal, so they don't take it as a sign that the program isn't working. It also makes the next step very small. Bringing one sentence is something that even a person who has done nothing for two weeks can manage.
-
-The email one month after the program is a good time to learn what changed. By then, the client has continued without you, and what they still do is a better measure than how they felt in the last session. Ask how they are doing before you ask for a testimonial.
-
-## How to handle personal replies
-
-When you ask people what they want to change, some of them will tell you. Coaching emails often receive answers about family, health or money, from people who trust that only you will read them. Protect the people who write them:
-
-- **Label people by what they asked for.** "Interested in the September group" is a suitable label. Private details, such as a divorce, are not. A label can be seen by anyone who helps you with your emails.
-- **Ask before you quote anyone.** Do this even if you remove the name, because the person may still recognize the story, and so may their family.
-- **Know when it isn't a coaching question.** If a message worries you, answer it personally and suggest a doctor, a therapist or a local helpline. Remove that person from your sales emails the same day, so they don't receive an offer while they're struggling.
-
-## How much does email marketing cost for a coach?
-
-Most coaches can expect to pay between $0 and $49 a month. You need a sign-up page, an email tool, a booking link and a way to take payments, and you probably have the last two already.
-
-The price of the email tool depends on how many readers you have or how many emails you send, so work out both. Our example coach has 420 readers. A letter every two weeks comes to about 840 emails a month, and 30 new readers with 4 welcome emails each add another 120. The total is about 960 emails, which is a low volume for any tool.
-
-Here is what that costs with MailerLite and with our own product, Claritia:
+Our coach has 420 readers. A letter every two weeks is about 840 emails a month, and 30 new people getting four welcome emails is another 120. So 960 emails, which isn't much for any tool.
 
 | | [MailerLite](https://www.mailerlite.com/pricing) | [Claritia](/pricing) |
 |---|---|---|
-| Free plan | Up to 250 subscribers, with 3 automations of up to 5 steps each | No free plan, 30-day trial |
-| Price for 420 readers | $12 a month (Comfort) | $49 a month (Growth) |
-| Social media posts | Not mentioned on its pricing page | LinkedIn, Instagram, Facebook and X |
+| Free plan | Up to 250 subscribers, 3 automations of up to 5 steps each | None, but a 30-day trial |
+| With 420 readers | $12 a month (Comfort) | $49 a month (Growth) |
+| Writes your social posts | Not on its pricing page | LinkedIn, Instagram, Facebook and X |
 
-The MailerLite prices were on its pricing page on December 22, 2026, and are billed monthly.
+We read those prices on December 22, 2026, and they're for paying monthly.
 
-If you're just starting and have fewer than 250 readers, MailerLite's free plan is the better choice. The welcome series in this guide has 4 emails, and you can find out whether people complete your exercises before you pay for anything. At 420 readers, it's still the cheaper option by $37 a month. Claritia is worth the difference if you also want it to write your social posts and prepare each launch, which is what the next section is about.
+If you're starting out, go with MailerLite's free plan. You can find out whether anyone finishes your exercises before you've spent a cent. At 420 readers it's still $37 a month cheaper than we are. [Claritia](/) is ours, and it's worth the difference when the writing is what's stopping you.
 
-## Email marketing for coaches with Claritia
-
-A launch has many pieces: the guide page, the welcome emails, the letters, the launch emails and the social posts. They're often written on different evenings, and small differences appear. The page says 8 weeks, a post says two months, and the price is missing from one of them. A reader who notices this has to ask which is right.
-
-Claritia is our agentic marketing platform for email, social posts and forms, and it prepares these pieces together so that they say the same thing. You describe each piece in a sentence, and Claritia drafts it in your voice. You can change anything, and nothing is sent until you approve it.
-
-This is a sign-up page made for a tasting event. A page for a free guide works the same way:
+A launch has a lot of bits to it: the page, the welcome emails, the letters, the launch emails, the posts. You write them on six different evenings, and then the page says eight weeks and a post says two months. In Claritia you describe it once, and the pieces are drafted together. You edit whatever doesn't sound like you, and it all waits for your yes. This page was made for a tasting evening, and one for a free guide works the same way:
 
 ![A sign-up page made in Claritia from one sentence, with a photo, a short pitch and an email box](/assets/blog/ui/ui-forms-landing-page.webp)
 
-On a paid plan, the form can also take a [payment or deposit through Stripe](/integrations/stripe), so people can join the program without waiting for an invoice. One place in the $640 program covers 13 months of the Growth plan.
+On a paid plan the form can take a [payment or a deposit through Stripe](/integrations/stripe), so someone who's ready at eleven at night can join at eleven at night.
 
-There are some limits to know about:
+What it won't do: host your course, or keep your calendar. You'd link to the booking page you have now. Your letters go out from your own domain on every plan, but emails that follow a form, such as the welcome series, only do on Pro ($149 a month) and up.
 
-- Claritia doesn't host courses or lessons.
-- It has no booking calendar, so keep the one you use and link to it.
-- Your letters are sent from your own domain on every plan. Emails that follow a form, such as the welcome series, use your domain only on Pro ($149 a month) and higher plans.
-
-To prepare for a first conversation with a client, you can use our [discovery call form](/templates/coaching-discovery-call).
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to create a sign-up page and the first welcome email for your guide. You have 30 days to test it, and you don't need a card.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days and make the page and the first welcome email for your guide. You don't need a card.
 
 ## Conclusion
 
-Email marketing helps coaches because it lets people experience the coaching before they pay for it. A short guide shows how you work, the welcome emails support people while they use it, and the offer explains the program clearly enough for them to decide without a call.
+Go back to the woman on your About page. She doesn't need a better About page. She needs ten minutes on a Monday that make her think, oh, I can do this.
 
-Start with the guide, since everything else depends on it. Write down the first exercise you give new clients, add four more of the same size, and give it to a few people you know. If they finish it, set up the 4 welcome emails. If they don't, make the exercises smaller first.
+So write down the first thing you ask a new client to do. That's day one of your guide. If you do have a call with someone soon, our [discovery call form](/templates/coaching-discovery-call) will help you both prepare for it.
 
-## FAQs about email marketing for coaches
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and have your guide's page up this week.
+
+## FAQ
 
 ### What should a coach's free guide be about?
 
-It should cover the first small step you'd give a new client. The reader should be able to finish it within a week and notice a difference. If an exercise needs a long explanation, choose a simpler one.
+The first small thing you'd give a new client to do. They should be able to finish it in a week and notice a difference. If an exercise takes a page to explain, pick an easier one.
 
 ### How do you sell coaching by email without being pushy?
 
-Let people try your exercises first. Then explain what the program includes, what it costs and who it isn't for. One or two offer emails are enough.
+Let people try your exercises, then tell them what the program is, what it costs and who it isn't for. One or two offer emails are enough.
 
-### Can you fill a coaching group from a small email list?
+### Can you fill a coaching group from a small list?
 
-Yes, if the readers are engaged. A list of 200 people who completed your exercises is more likely to fill 8 places than 5,000 people who once entered a competition. Track how many readers finish the guide.
+Yes, if they've done the exercises. We'd rather have 200 people who finished the guide than 5,000 who once entered a competition.
 
-### Should clients and readers get the same coaching emails?
+### Should clients get the same emails as readers?
 
-Keep them on separate lists. Clients need session details and encouragement, and they shouldn't receive offers for a program they've already joined. They can still receive your regular letter.
+Keep two lists. Clients need session details and a bit of encouragement, and they shouldn't get offers for something they're already in. They can still have your regular letter.
 
 ### How often should a coach send a newsletter?
 
-Every two weeks is a good starting point. If you don't have enough useful topics, change to once a month.
+Every two weeks is a good start. If you run out of useful things to say, make it once a month.
 
-### Is email marketing different for consultants?
+### Is it different for consultants?
 
-Yes, in one way. Consultants often sell to someone who buys for a company, so a short report can work better than a five-day guide. See our guide to [email marketing for consultants](/blog/email-marketing-for-consultants).
+A little. Consultants usually sell to someone who's buying for a company, so a short report often does better than a five-day guide. We wrote about that in [email marketing for consultants](/blog/email-marketing-for-consultants).

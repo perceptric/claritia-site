@@ -1,226 +1,211 @@
 ---
 title: Framer Forms: How to Add One and Send Leads to Your CRM (2027)
-description: Framer's own form is great for a contact page. See what it can do, where answers can go, and how to embed a form with steps, logic and follow-up emails.
+description: Add a form in Framer, choose where the answers go, and get them into a CRM. See what Framer's own form can do, when to embed another one, and what it costs.
 category: Integrations
 kind: integration
 date: 2027-07-02
 ---
 
-Framer is a website builder, and it has its own form. You design the form in the same way as the rest of the page, and it can send each answer to your inbox, to a Google Sheet or to another app through a webhook. For a contact page or a newsletter box, that is usually all you need.
+You can spend a very pleasant hour on a Framer form. How the box looks when somebody clicks into it. How the tick appears. Whether the error message should be red, or more of a brick.
 
-Some forms have a bigger job. A quote request may need to ask a homeowner and a developer different questions. A booking form may need to take a payment. A sales form may need to put each lead in your CRM and send that person an email. Framer's pages don't list these features for its own form, so for a page like this you'd embed a form from another tool.
+Then you publish the site, and a week later you wonder where the answers are going.
 
-Many websites end up with both kinds, and the work is in deciding which page gets which. This guide compares the two, explains how to add a Framer form, and shows two ways to get its answers into a CRM. It then follows an example site that uses both kinds, and covers what each part costs.
+Framer's own form is lovely to design with, and for a contact page it's probably all you'll ever need. It starts to feel small when the form has more to do: ask different people different questions, put each lead in a CRM, write back to them. Then you'd either add a tool behind it or embed a form from somewhere else.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form for your Framer site and the email that goes out after it.
+This guide shows you how to add Framer's own form, how to get its answers into a CRM, and how to embed a form from another tool. It'll also help you work out which of your pages needs which.
 
-## Key takeaways
+To add a form in Framer, insert one from the Insert menu, choose your fields, style them, and pick where the answers go: an email address, a Google Sheet or a webhook. To send them to a CRM, point the webhook at a tool like Zapier that creates the contact. If you need steps, conditional questions or an automatic reply, build the form in another tool and paste its code into an Embed component.
 
-- Framer's form has more than ten input types, and you can design every state, from the empty box to the error message.
-- Answers go to email, Google Sheets or a webhook. We found no built-in HubSpot or Salesforce connection on Framer's forms or pricing pages.
-- To reach a CRM from a Framer form, you need a tool in the middle that receives the webhook.
-- An embedded form takes two lines of code and an Embed component.
-- You need a paid Framer plan for your own domain, from $10 a month at the yearly price.
+- For a simple contact form, use Framer's.
+- We found no built-in HubSpot or Salesforce connection on Framer's pages.
+- Your own domain needs a paid plan, from $10 a month at the yearly price.
 
-## Framer forms vs embedded forms
+## What a Framer Form Can Do
 
-A Framer form is part of your page. You draw it, and it follows your design in every detail. An embedded form is made in a separate form tool and placed on the page with a short piece of code. It follows the styles that the tool offers, and it brings that tool's features with it.
+Most form tools give you a theme and let you change the colors. In Framer you draw the form, like everything else on the page. It has the same typeface, the same spacing and the same buttons, because they *are* the same buttons.
 
-The choice is therefore between control over the look and a longer list of features. This table shows what we found for each:
+Here's what you get to work with, from [Framer's forms announcement](https://www.framer.com/updates/forms):
 
-| What you need | Framer's form | An embedded form |
-|---|---|---|
-| Name, email and message | Yes | Yes, though it's more than you need |
-| A design that matches your page exactly | Yes, this is its strength | Close, within the tool's styles |
-| Answers by email or in Google Sheets | Yes | Depends on the tool |
-| Questions that change with the answers | Not listed on the pages we read | Common |
-| Several steps with a progress bar | Not listed | Common |
-| Payments inside the form | Not listed | On some tools |
-| Contacts sent to a CRM | Through a webhook and another tool | Often built in |
-| An email back to the person | Not listed | On some tools |
+- **More than ten kinds of input.** Text, long text, email, number, phone, web address, date and time, plus checkboxes, radio buttons and dropdowns.
+- **Every state.** How a box looks when it's empty, clicked, ticked or wrong. You write the error messages yourself.
+- **What happens after sending.** Go to another page, open an overlay, or change the button.
+- **Protection.** Spam protection, and a limit on how often one visitor can send.
+- **Reuse.** Make the form a component, put it in every footer, and change it once when you need to.
 
-"Not listed" doesn't mean that Framer can't do it. It means that we read Framer's [forms announcement](https://www.framer.com/updates/forms) and its [pricing page](https://www.framer.com/pricing) on December 22, 2026, and neither one mentions the feature. Framer adds features often, so if one of those rows decides the matter for you, look in your own project before you choose another tool.
+Spend a minute on the error messages. A red outline only tells people that something's wrong. "Please add the part after the @" tells them how to fix it.
 
-If everything you need is in the first three rows, use Framer's form. A second tool would be one more account to manage, and visitors to a simple contact page wouldn't notice the difference.
-
-## What Framer forms can do
-
-The main advantage of Framer's form is control. In many form tools you choose a theme and change its colors. In Framer you place and style each part yourself, so the form can use the same typeface, spacing and buttons as the rest of the site. These are the parts you have to work with:
-
-**Input types.** There are more than ten. You get text, long text, email, number, phone, web address, date and time, plus checkboxes, radio buttons and dropdowns. That covers the usual contact, sign-up and enquiry forms.
-
-**States.** You can design how a box looks when someone clicks into it, ticks it or makes a mistake, and you can write your own error messages. The messages deserve some care. A red outline tells people that something is wrong and leaves them to work out what it is. "Please add the part after the @" tells them how to fix it.
-
-**What happens after sending.** You can take people to another page, open an overlay or change the button itself. Whichever you choose, it should be obvious that the message was sent, or some visitors will send it again.
-
-**Protection.** Spam protection and rate limiting are included. Rate limiting means that one visitor can't send the form hundreds of times in a row. Framer also lists a fallback email.
-
-**Reuse.** A form can be a component. If the same form appears in the footer of every page, you can change it once and every page is updated. Without this, a new question would have to be added page by page, and one of them would probably be missed.
+And here's what we didn't find on that page or on [the pricing page](https://www.framer.com/pricing) when we read them on December 22, 2026: questions that change with the answers, several steps with a progress bar, payments, an email back to the person, and direct connections to a CRM. That doesn't prove Framer can't do them. It adds things often. If one of those would settle the matter for you, look in your own project first.
 
 [![Framer home page](/assets/blog/tools/framer.webp)](https://www.framer.com/)
 
-## How to add a form in Framer
+## How to Add a Form in Framer
 
-The pages we read explain what the form does and don't list every click, so these steps are in general terms. The labels in your version may be a little different.
+Framer's pages explain what the form does but don't spell out every click, so a label may read a little differently on your screen.
 
-1. **Insert a form.** Framer keeps its input components in the Insert menu.
-2. **Choose the fields.** For a contact page, start with name, email and one open question.
-3. **Style the inputs,** including how they look when they're selected and when there's an error.
-4. **Choose where the answers go:** an email address, a Google Sheet or a webhook. For email, you can set the recipient, the name, the subject and the text.
-5. **Decide what people see next,** such as a thank-you page.
-6. **Publish the site and test the form there,** on your phone as well as on your laptop.
+1. **Insert a form.** The input components are in the **Insert** menu.
+2. **Choose the fields.** For a contact page: name, email, and one open question. That's enough.
+3. **Style them**, including the clicked state and the error state.
+4. **Choose where answers go.** An email address, a Google Sheet or a webhook. For email, you can set the recipient, the name, the subject and the text.
+5. **Decide what people see afterwards.** A thank-you page or a message. Whatever it is, make it obvious, or they'll press the button again.
+6. **Publish, and test it on the live site.** On your phone as well.
 
-Two of these steps are worth more time than they seem to need. The first is choosing the fields. Every extra question is a small reason to leave, and a contact form rarely needs many. If you want to know someone's budget or phone number, you can ask in your reply, when they already have a reason to answer.
+Step 2 is where forms get worse. Somebody says "could we also ask for their budget?" and somebody else says "and how they heard about us", and you end up with nine boxes on a contact page. You can ask all that in your reply. By then they've got a reason to answer.
 
-The second is step 4. If you send answers by email, put the name of the page in the subject line, such as "Contact form, pricing page." When three forms write to the same inbox with the same subject, you can't see where each person came from. Someone who writes from the pricing page is probably closer to a decision than someone who writes from the blog, and you may want to answer that person first.
+And in step 4, put the page in the subject line: "Contact form, prices page". If you've got three forms sending email to the same inbox, you'll want to know that this person was reading your prices when they wrote.
 
-## How to get Framer leads into a CRM
+## When You Need More Than Framer's Form
 
-An inbox works as long as one person reads it and there are only a few messages. When more people share the work, it becomes difficult to see who has answered whom, and that is usually when a business wants its leads in a CRM.
+Take a studio that makes and repairs stained glass, invented for this article. Two kinds of people write to them.
 
-There are two ways to get them there from a Framer site. You can keep the form you've designed and add a tool that passes its answers on, or you can embed a form that connects to the CRM by itself.
+The first kind has a question. Do you fix lampshades? Can I visit? For them there's a small form in the footer, three boxes, straight to the studio's email. It's Framer's own form, it matches the site to the pixel, and it should stay exactly as it is.
 
-### 1. Send Framer form leads with a webhook
+The second kind has a window. And here it gets complicated, because it might be a couple who'd like a panel above their front door, or it might be a church with twelve windows from 1890 and a hole in one of them. If one form asks both of them everything, the couple gets asked about scaffolding. The church gets asked about color ideas for the hallway. Both close the tab.
 
-A webhook is a message that one app sends to another when something happens. Framer can send one each time somebody fills in the form. The CRM can't usually read that message as it is, because it expects the information in its own format. A tool like Zapier therefore sits between the two. It receives the message, picks out the name and the email address, and creates the contact.
+So the project page needs a form that listens to the first answer:
 
-You'd set it up in three parts:
+| Step | Question | What happens |
+|---|---|---|
+| 1 | What are you planning? Something new, or a repair? | Decides what comes next |
+| 2, for something new | Where will it go, and roughly what size? Any pictures you love? | The pictures stay with the request |
+| 2, for a repair | How many windows? How high up? Can you send photos? | The studio gets a Slack message right away |
+| 3 | When do you need it, and what's the budget? | Saved with the contact |
+| 4 | Name, email and phone | The contact goes to the CRM |
 
-1. Create a webhook address in the tool in the middle.
-2. Enter that address in your Framer form as the place to send answers.
-3. Add a step in the middle tool that creates a contact in your CRM, and match the fields.
+The name and phone number come last on purpose. By then people have described the window their grandmother loved, and of course you'll need a way to reach them. On the first page, the same question feels nosy. We've written more about page order in our guide to [multi-step forms](/blog/multi-step-form).
 
-[Zapier's](https://zapier.com/pricing) webhooks start on its Professional plan, from $19.99 a month billed yearly.
+That's the test for each of your own pages. Does everyone get the same few questions, and does one person read the answers? Use Framer's form. If not, one of the next two sections is for you.
 
-The advantage is that your form stays exactly as you designed it. The disadvantage is that you now have three systems that depend on each other. If you rename a field in Framer, for example, the middle tool may no longer find it, and the contact may arrive without an email address. Send a test through the whole chain every time you change the form.
+## Option 1: Keep Your Framer Form and Add a Webhook
 
-### 2. Embed a form in Framer
+If the form is fine and the only thing missing is the CRM, you don't have to replace anything.
 
-With an embedded form, the form tool sends the contact to the CRM, so nothing is needed in between. In return you give up some control over the design, because the form comes with the tool's own styles.
+A webhook is a message one app sends another when something happens. Framer can send one every time the form is filled in. Your CRM can't usually read it as it comes, so you put a tool like Zapier in the middle to catch the message, pick out the name and email, and make a contact.
 
-[Claritia](/) is our own product, and one of the tools you can use for this. Here is how it works with Framer:
+1. In the middle tool, create a webhook address and copy it.
+2. In Framer, set your form to send its answers to that address.
+3. Back in the middle tool, add a step that creates a contact in your CRM, and match the fields.
+4. Send a test from the live page and look for the person in your CRM.
+
+[Zapier's](https://zapier.com/pricing) webhooks are on its Professional plan, from $19.99 a month billed yearly.
+
+Your form stays exactly as you drew it, which is the reason to do it this way. But three systems now depend on each other. Rename "Email" to "Your email" in Framer, because it looks friendlier, and the tool in the middle may go on looking for "Email". Contacts then arrive without an address. So every time you touch the form, send one test all the way through.
+
+## Option 2: Embed a Form in Framer
+
+This time the form comes from another tool, and that tool does the talking to your CRM. You give up some control of the design, because you're choosing from the tool's styles.
+
+Any tool that gives you an embed code should work with Framer's **Embed** component. We'll show it with [Claritia](/), because it's ours and we know the steps.
 
 1. Describe the form in a sentence, or start from a template.
-2. Open the form's Share options, choose how it should show, and copy the snippet.
-3. In Framer, add an **Embed** component where the form should go, and paste the snippet into it.
-4. Publish your site and send yourself a test.
+2. Open the form's **Share** options, choose how it should show, and copy the snippet.
+3. In Framer, add an **Embed** component where the form should go and paste the snippet in.
+4. Publish, and send yourself a test.
 
-The snippet has two parts, and yours will already contain the right form ID:
+The snippet is two lines, and yours will already have the right ID in it:
 
 - `<script src="https://app.tryclaritia.com/forms/v1.js" async></script>`
 - `<claritia-form form-id="FORM_ID"></claritia-form>`
 
-The first line loads the form tool, and the second marks the place where the form appears. The script loads after the page, so visitors see your design first. The form can sit in the page, open as a popup, slide in or wait behind a tab at the side.
+The first line fetches the form and the second marks the spot. The script loads after your page does, so visitors see your design first. The form can sit in the page, pop up, slide in, or wait behind a tab at the side.
 
 ![The share panel for a Claritia form, with a link, the embed code and a row of display choices](/assets/blog/ui/ui-forms-share.webp)
 
-After that, you connect your CRM once in Claritia, and every form can use it. The plan you need depends on which CRM that is. HubSpot and ten other CRMs are on every plan, from $49 a month or $39 billed yearly. Salesforce is on Scale, at $399 or $319 billed yearly. You can connect any of them except Salesforce during the free trial.
+Steps, conditional questions and follow-up emails are on every plan, and so are HubSpot and ten other CRMs. Salesforce is only on Scale. To write the follow-up emails in your own words and choose when they go, you need Growth, at $49 a month or $39 billed yearly. The trial is 30 days, and after that you need a paid plan.
 
-The other features depend less on the plan. Embeds, conditional questions and multiple pages are on every plan, including the trial. So are follow-up emails, although you need Growth to write them in your own words and choose when they go out.
+There's also a middle way. If you love the form you've made in Framer, Claritia can receive its answers and send the follow-up, and you keep your design. There's more about that on our [Framer page](/integrations/framer).
 
-If the CRM contact is the only thing you're missing, and you already have a Framer form you like, the webhook costs less. An embedded form is worth its higher price when you also need the questions to change or an email to go out.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form for your Framer site, with steps and a reply that goes out after it.
 
-## Example of forms on a Framer site
+## Write Back to Them
 
-Most sites don't have to choose one kind of form for every page. An illustrative architecture studio shows how the two can work together. Its Framer site has two very different kinds of visitor: people with a general question, and people with a building to plan.
+The couple with the front door have sent four pictures and told a stranger what they can spend. It's Sunday. Did it arrive? Does anyone read these?
 
-**The footer form** is for the general questions. It says "Ask us anything," has three boxes and sends an email to the studio. This is Framer's own form, in the same typeface as the rest of the site. The studio gets a few messages a week and answers them by hand, so there is no reason to use anything else.
+An email that goes out by itself answers that. This is one the glass studio could use:
 
-**The project form** is for people who want to build something, and it has to deal with a problem. A family that wants an extra bedroom and a developer who plans 40 apartments both start on this page. If the form asks both of them everything, the family has to skip questions about building sites, and the developer has to skip questions about the house they live in. So the studio embeds a form that changes with the first answer:
+:::copy After a project request
+**Subject:** Your window, and what happens next
 
-| Page | Question | What happens |
-|---|---|---|
-| 1 | What are you planning? (an addition, a new house, several homes, something else) | Decides which questions come next |
-| 2, for homes | Do you own the property? Any drawings or photos? | Files are attached to the lead |
-| 2, for developers | How many homes, and where's the site? | The studio gets a Slack message right away |
-| 3 | When would you like to start? What's the rough budget? | Saved to the contact |
-| 4 | Name, email and phone | The contact goes to HubSpot |
+Hi {first name},
 
-The contact details come last on purpose. On the first page, a request for a phone number asks for something personal before the visitor has received anything. By the fourth page, they've described a project that matters to them, and it makes sense that the studio needs a way to reply. Our guide to [multi-step forms](/blog/multi-step-form) explains page order in more detail.
+Thank you, your message and your pictures are here, and we'll look at them properly this week.
 
-What happens next is different for the two visitors as well. The developer gets a phone call, because the Slack message told the studio right away. The family gets an email that explains how a first visit works.
+You'll get an email from me by Thursday with a rough price and one or two questions. If it feels right, we'll come and measure. That takes about half an hour and you don't have to decide anything while we're there.
 
-### Example of a follow-up email after a Framer form
+One thing you could do before then: take a photo of the spot in the morning and another in the late afternoon. Glass looks completely different depending on the light, and it helps us choose the colors.
 
-The family's email has a simple purpose. They've just told a stranger about their home, and they don't know whether anyone has read it or what will happen now. The email answers both questions:
-
-:::copy Follow-up email for a project request
-**Subject:** Your home addition, and what happens next
-
-Hi [First name],
-
-Thank you for telling us about your home. We've received your answers and photos, and this is what happens next.
-
-First, we look at the photos and check the location. Then we write to you with a time to visit. The visit takes about [length], and it doesn't commit you to anything.
-
-Before we meet, it helps to walk through the house and write down what bothers you on a normal day. We can use those notes when we plan the new room.
-
-[Your name]
-[Studio name]
+{your name}
 :::
 
-The last paragraph gives the family something useful to do while they wait, and the studio arrives at a better first meeting. The studio writes and approves this email once. After that, it goes out by itself soon after each request.
+You write that once. The photo idea is the best bit, because it gives them something nice to do while they wait, and you get a better first meeting out of it. Find the version of that for your own work.
 
-## How much do Framer forms cost?
+The church shouldn't get this one. The church should get a phone call, and that's what the Slack message is for.
 
-Framer's pricing page doesn't give forms or embeds a price of their own, and it doesn't mention a cap on submissions. What you pay for is the website, so the plan you choose depends on the size of the site and on whether it needs its own domain:
+## What Framer Forms Cost
 
-| Framer plan | Price a month, yearly billing | Pages | Bandwidth |
+Framer doesn't list a price for forms or embeds, or a limit on submissions. You pay for the website:
+
+| Framer plan | Price a month, billed yearly | Pages | Bandwidth |
 |---|---|---|---|
 | Free | $0 | 1,000 | 5 GB |
 | Basic | $10 | 30 | 50 GB |
 | Pro | $30 | 150 | 100 GB |
 
-The free plan allows more pages than the paid ones, which can make it look like the best deal. But Framer describes it as ideal for non-commercial use, and the site runs on a Framer address. A business will want its own domain, and that means Basic or Pro. Each extra person who edits the site costs $20 a month.
+The free plan allows the most pages, which looks like a mistake until you read that it's meant for non-commercial sites and stays on a Framer address. A business wants its own domain, so that's Basic or Pro. Every extra person who edits the site is $20 a month.
 
-To see the full cost of a form that reaches a CRM, add the two parts together. The studio needs Basic at $10. With Framer's own form and Zapier in the middle, it would pay about $30 a month, which is $10 for Framer and $19.99 for Zapier. With an embedded Claritia form on Growth, it would pay $49 a month, which is $10 for Framer and $39 for Claritia. Both totals use the yearly prices, and the second one includes the follow-up emails.
+For the glass studio, with yearly prices all round:
 
-Framer also sells an add-on that tests two versions of a page and follows visitors from the first view to the submission. It costs $50 for each 500,000 events and is listed for Pro. A submission through a tracked form counts as one event. A small site can leave it out until it has enough visitors to compare two versions.
+- **Framer's form, sending email:** $10
+- **Framer's form and Zapier, into a CRM:** about $30
+- **Framer and an embedded Claritia form, with follow-up emails:** $49
 
-## What to check before you publish a Framer form
+If the CRM is all you're missing, the second one is the better deal. The third earns its extra $19 when you also want the questions to change and the email to go out.
 
-You design a form on a large screen, with a mouse, and you already know what every question means. Your visitors may have none of these. This list covers what is easy to miss, whichever kind of form you use:
+## Before You Publish
 
-:::checklist Before the form goes live
-- The form fits on a phone without sideways scrolling, and the keyboard doesn't cover the button
-- You can move through every box with the Tab key
-- Error messages say what to fix
+You designed this on a big screen, with a mouse, knowing what every question means. Nobody else will see it that way.
+
+:::checklist Check it on the live site
+- It fits on a phone, and the keyboard doesn't cover the button
+- You can get through it with the Tab key
+- Every error message says what to fix
 - The thank-you message says when you'll reply
-- Your privacy page is linked near the button
-- A test answer arrived everywhere it should: inbox, sheet and CRM
-- An embedded form looks right on your smallest and widest page layouts
+- There's a link to your privacy page near the button
+- An embedded form looks right on your narrowest and your widest layout
+- A test answer arrived everywhere it should
 :::
 
-Do the test on the published site, because that is what your visitors use. If only one item on the list gets done, it should be the test answer. A form with an awkward layout still brings in some messages, while a form that sends its answers to the wrong address brings in none, and it looks perfectly normal.
+If you only do one, do the last. You can live with an awkward layout for a week. If the answers are going to an old email address, you're losing people and nothing on the page will tell you.
 
-## FAQs about Framer forms
+## Conclusion
+
+Go through your site and look at each form. Does anyone need this answer in a CRM? Does this person need to hear back today? Two times no, and Framer's own form is right. Leave it alone and enjoy how nice it looks.
+
+If one of them got a yes, that's the page to work on. Start with a webhook if you like the form, or an embed if you've outgrown it.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, with no card, and put your first form on the site this afternoon.
+
+## FAQ
 
 ### Does Framer have forms?
 
-Yes. Framer has its own form with more than ten input types, custom styling, spam protection and a choice of where the answers go.
+Yes. It has its own form with more than ten input types, full control of the design, spam protection, and answers sent to email, Google Sheets or a webhook.
 
-### Can Framer forms send to HubSpot?
+### Can a Framer form send to HubSpot?
 
-We found no direct connection on Framer's forms or pricing pages. You can send the answers through a webhook and a tool like Zapier, or embed a form that connects to HubSpot by itself.
+Not directly, as far as we could find. Use a webhook with a tool like Zapier, or embed a form that connects to HubSpot.
 
 ### Are Framer forms free?
 
-The pricing page doesn't list forms as an extra or say which plan they need. You can start a free project and try one, then pay for a plan when you want your own domain.
+Framer doesn't list them as an extra or say which plan they need. Start a free project and try one. You'll need a paid plan when you want your own domain.
 
 ### Can I make a multi-step form in Framer?
 
-The forms page doesn't list steps as a feature. If you know Framer well, you could design your own with variants. For most people, it's quicker to embed a form that already has steps.
+Framer's forms page doesn't mention steps. If you know Framer well, you could build something with variants. For everybody else, embedding a form that already has them is quicker.
 
-### Will an embedded form slow down my Framer site?
+### Will an embedded form slow my site down?
 
-Any added script does a little work. Claritia's loads after the page, so your content shows first. After you embed any form, open the live page on a phone connection and check that you're satisfied with it.
+Any script adds a little. Ours loads after the page, so your content comes first. Whatever you embed, open the live page on your phone, off the wifi, and see how it feels.
 
 ### Can I embed Typeform or Tally in Framer?
 
-If the tool gives you an embed code, an Embed component is the place for it. Our list of [free form builders](/blog/best-free-form-builder) compares several, and the steps are close to those in our [Webflow forms guide](/blog/webflow-forms).
-
-## Get started with Claritia
-
-Open your site and look at each form on it. Ask two questions about every one: does the answer need to reach a CRM, and does the person need to hear back quickly? If both answers are no, Framer's own form is the right choice, and you can leave it as it is. If either answer is yes, that is the page where an embedded form is worth trying.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, and follow the [Framer setup page](/integrations/framer) to put your first form on the site.
+If it gives you an embed code, yes, in an Embed component. We've compared a few in our list of [free form builders](/blog/best-free-form-builder), and the steps are close to the ones in our [Webflow forms guide](/blog/webflow-forms).

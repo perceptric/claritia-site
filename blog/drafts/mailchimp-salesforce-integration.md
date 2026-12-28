@@ -1,213 +1,181 @@
 ---
 title: Mailchimp Salesforce Integration: Setup, Limits and Options (2027)
-description: How the Mailchimp Salesforce integration works in 2027. Learn which version you have, what syncs and when, the limits, the effect on your bill, and other routes.
+description: Find out which Mailchimp app for Salesforce you have, set it up in the right order, and see what syncs, how late it arrives and what it adds to your bill.
 category: Integrations
 kind: integration
 date: 2027-03-30
 ---
 
-Many companies keep their leads and customers in Salesforce and send their newsletter from Mailchimp. Without a connection between the two, the marketing team has to export a list each time it sends an email, and the sales team can't see who opened it.
+The instructions say to open the MC Setup tab. You look along the top of Salesforce. There's no MC Setup tab.
 
-The Mailchimp Salesforce integration connects them. It's an app that you install in Salesforce. It can put your leads and contacts into a Mailchimp audience, which is Mailchimp's name for a list, and it can show opens and clicks beside each person in Salesforce.
+You haven't missed a step. There are two Mailchimp apps for Salesforce. They do about the same job, their names are easy to mix up, and most of the instructions you'll find online are for the old one, which new customers can't install anymore.
 
-There are two generations of this app, and guides often mix them up. If your company set it up before May 1, 2024, you're on the older app, which Mailchimp made. Newer setups use a separate app from a company called Beaufort 12. The settings, the setup steps and the people who can help you are different for each. This guide starts with how to tell which one you have. It then covers what syncs and when, what to decide before you connect, what it does to your Mailchimp bill, and which other tools can do the same job.
+So we'll begin by working out which one is yours. After that, this guide goes through what travels between the two tools, what to agree on before you connect them, the setup itself, and what it does to your Mailchimp bill. Read that last part before anyone presses anything, because the bill can go up a lot.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to see the email side of a marketing tool that also keeps leads and contacts in step with Salesforce.
+To connect Mailchimp and Salesforce today, a Salesforce admin installs the app made by Beaufort 12, which you'll find through Mailchimp's integrations page. If your company connected the two before May 1, 2024, you already have Mailchimp's own older app. Either way, you sign in to Mailchimp, match the fields in both tools and choose what to sync.
 
-## Key takeaways
+- Salesforce leads don't flow into Mailchimp by themselves on the older app. Somebody has to send them.
+- Opens and clicks reach Salesforce once a day, at midnight.
+- Mailchimp charges for every contact it stores, so sending over your whole CRM can turn a $60 bill into a $230 one.
 
-- New setups use the Salesforce Integration by Beaufort 12. Mailchimp also sends its users there for support.
-- On the older app, audience changes reach Salesforce every hour, and opens and clicks arrive once a day, at midnight.
-- The older app links one Salesforce account to one Mailchimp account.
-- Mailchimp charges by stored contacts, so adding your whole CRM to it can multiply your bill.
-- Claritia includes two-way Salesforce sync on its Scale plan, at $399 a month. That only makes sense for bigger lists or busier teams.
+## Which Mailchimp App for Salesforce Do You Have?
 
-## Versions of the Mailchimp Salesforce integration
-
-Find out which app you have before you change any setting, because instructions for one won't match the other. The date it was installed is the simplest test:
+Ask whoever looks after Salesforce when the connection was set up. If nobody remembers, look for that MC Setup tab. If it's there, you have the old one.
 
 | | Older app | Newer app |
 |---|---|---|
 | Set up | Before May 1, 2024 | On or after May 1, 2024 |
-| Made by | Mailchimp | Beaufort 12 |
-| Can new customers install it? | No | Yes, from Mailchimp's integration page |
-| Who helps you | Mailchimp support | Beaufort 12 |
-| Public setup guide | [Mailchimp's help article](https://mailchimp.com/help/connect-mailchimp-for-salesforce/) | Beaufort 12's own help pages |
+| Made by | Mailchimp | A company called Beaufort 12 |
+| Can you install it today? | Only to reinstall it, with a link from Mailchimp support | Yes, from Mailchimp's integrations page |
+| Who helps when it breaks | Mailchimp support | Beaufort 12 |
+| Where the instructions are | [Mailchimp's help article](https://mailchimp.com/help/connect-mailchimp-for-salesforce/) | Beaufort 12's own help pages |
 
-If nobody remembers the date, ask the person who manages Salesforce to look for a tab named **MC Setup**. That tab belongs to the older app.
+We read Mailchimp's article on December 22, 2026. It describes the older app closely and mostly just points to the newer one. So when we give an exact time or button below, it's for the older app. If you're setting up the newer one, use the same points as questions for Beaufort 12, and ask what its app costs while you're at it, because Mailchimp's article doesn't say.
 
-We read Mailchimp's help article on December 22, 2026. It describes the older app in detail and only points toward the newer one, so the exact settings and times in this guide are for the older app. If you're setting up the integration for the first time, treat them as a list of questions. Check each answer with Beaufort 12, and ask what its app costs as well.
+## What Goes Across, and When
 
-## Data that syncs between Mailchimp and Salesforce
+"Synced" sounds like both tools always agree. They don't, quite. Each kind of information has its own direction and its own timetable:
 
-The two tools don't mirror each other all the time. Each kind of information moves in its own direction and on its own schedule, and some of it only moves when you ask for it:
-
-| What | Direction | How often, on the older app |
+| What | Which way | When (older app) |
 |---|---|---|
-| New Mailchimp contacts and segments | Mailchimp to Salesforce | Every hour |
-| Opens, clicks and sends | Mailchimp to Salesforce | Once a day, at midnight |
-| Leads and contacts you choose | Salesforce to Mailchimp | When you run a query |
-| New leads made from Mailchimp contacts | Mailchimp to Salesforce | Only if you switch it on |
+| New Mailchimp contacts and segments | To Salesforce | Every hour |
+| Sends, opens and clicks | To Salesforce | Once a day, at midnight |
+| Leads and contacts from Salesforce | To Mailchimp | When somebody runs a query |
+| New leads made from Mailchimp contacts | To Salesforce | Only if you switch it on |
 
-The third row is the one that people misunderstand most easily. New leads in Salesforce don't appear in Mailchimp by themselves. Someone has to run a query, which is a search such as "all open leads in Texas", and the people it finds are then sent across.
+Look at the third row. You add a lead to Salesforce on Monday, you send the newsletter on Thursday, and that lead doesn't get it. Nothing is broken. The lead was never sent over. Someone has to run a query, which is a search like "open leads in Texas", and the people it finds go to Mailchimp.
 
-The second row affects your sales team. Suppose a lead opens your newsletter at 9 in the morning and clicks "See pricing". The click is a sign that they're thinking about buying, but it stays in Mailchimp until midnight:
+The second row is the one sales will ask about. Say you sell coffee machines to offices and hotels. At nine on Tuesday morning, an office manager opens your email and clicks "See prices". It's the best sign you've had all week. Your rep finds out on Wednesday, because the click sits in Mailchimp until midnight.
 
-:::steps
-title: How a click reaches the sales team on the older app
-mail | A lead clicks "See pricing" | Tuesday, 9:00
-chart | Mailchimp records the click | Tuesday, 9:00
-cal | The daily update runs | At midnight
-users | The sales rep sees it in Salesforce | Wednesday morning
-:::
+For a monthly newsletter that's fine. For somebody who's ready to buy, it's a long time. The fix is to give eager people something quicker than a click: put "Just reply to this email and Marta will call you" under the prices. A reply lands in Marta's inbox straight away.
 
-For a monthly newsletter, a day's delay doesn't matter. For someone who is ready to talk, it's slow. The way around this is to give that person something faster than a click to respond with, such as a form or a reply address in the email. A reply reaches a person right away.
+One more gap. The older app shows regular emails and RSS emails, the ones built from a blog feed. Other kinds of Mailchimp sends may not appear in Salesforce. If your sales director expects to see every email a lead ever got, find that out before you promise it.
 
-There is also a gap in what you can see. The older app shows regular emails and RSS emails, which are the ones made automatically from a blog feed. Other kinds of Mailchimp sends may not appear in Salesforce at all. If your sales director expects to see every email a lead received, check this first.
+## What to Agree on Before You Connect Them
 
-## What to decide before you connect Mailchimp and Salesforce
+Connecting takes an afternoon. Untangling 900 wrong records takes a lot longer, and you'll be doing it in two systems. So get marketing and your Salesforce admin in a room for half an hour and settle these.
 
-Installing the app is the easy part. Undoing a bad sync is much harder, because by then the wrong records are already in both tools. The following five decisions prevent most of the trouble, and your Salesforce admin should be part of each one.
+**Whose Mailchimp login is it?** The connection runs through one person's account, and that person needs Manager access or higher. When they leave, or somebody lowers their role, the connection goes too, and you'll have to disconnect and start again. Use a shared admin login.
 
-1. **Whose Mailchimp login will hold the connection?** The app works through one person's account, and that person needs Manager access or higher. If they leave the company, or their role is lowered, you have to disconnect and connect again. A shared admin login is safer than the account of whoever happens to be doing the setup.
-2. **Should Mailchimp create leads?** With this setting on, everyone who joins your audience becomes a lead in Salesforce. That includes students and people who only entered a giveaway, and your sales team would have to sort through them. Most sales teams are happier with it off.
-3. **Which audience should sync?** Each audience has its own fields and settings, so one main audience is much easier to look after than five.
-4. **Which fields matter?** Name, company, lead status and owner are enough for most emails. Every extra field is another thing that can be wrong or out of date.
-5. **Do you need opens and clicks in Salesforce?** They take up storage space there. If your sales team won't use them, you can sync subscribers only, or limit how long the activity is kept.
+**Should Mailchimp make leads?** If you switch this on, everyone who joins your list becomes a lead in Salesforce. That includes the student writing an essay about coffee and the 300 people who entered the giveaway. Most sales teams will want this off.
 
-### How to map Mailchimp fields to Salesforce
+**Which audience?** An audience is Mailchimp's word for a list. Each one has its own fields and its own settings, so connecting five means doing the work five times. Start with your main one.
 
-The fourth decision needs a little more work. Mapping a field means telling the app that a field in one tool holds the same information as a field in the other. You also need to agree on what happens when the two disagree. If Salesforce says that someone works at one company and Mailchimp says another, one of them has to win.
+**Do you want opens and clicks in Salesforce at all?** They take up storage there. If your reps won't look at them, you can sync subscribers only, or keep the activity for a shorter time.
 
-Here is an example for a sample firm that rents out construction lifts. We'll use the same firm later to work out the cost.
+**When the two disagree, who's right?** Salesforce says she works at the Grand Hotel, Mailchimp says she works somewhere else. Pick a winner for each field now. For the coffee machine company, it might look like this:
 
-| Salesforce field | Mailchimp field | Which one is right if they differ? |
+| Salesforce field | Mailchimp field | Who's right? |
 |---|---|---|
 | Email | Email address | Salesforce |
-| First name, last name | First name, last name | Salesforce |
+| First and last name | First and last name | Salesforce |
 | Company | Company | Salesforce |
-| Lead status | Stage | Salesforce, always |
-| Equipment type | Interest | Mailchimp, from the sign-up form |
-| Email opt-out | Unsubscribed | Whichever says "no" |
+| Lead status | Stage | Salesforce |
+| Machine type | Interest | Mailchimp, because they picked it on the sign-up form |
+| Email opt-out | Unsubscribed | Whichever one says no |
 
-In most rows Salesforce wins, because the sales team talks to these people and updates their records. Equipment type is different. The person chose it themselves on the sign-up form, so Mailchimp has the better answer.
+Salesforce wins most rows, because that's where people talk to customers and fix their details. The last row has no exceptions. If someone said stop in either place, stop in both. They won't care which system hadn't heard.
 
-The last row is the one to be strict about. If someone has opted out in either tool, treat them as opted out in both. A person who unsubscribed and then gets another email has a good reason to complain, and it won't matter to them which system was wrong.
+And keep it to about this many fields. Each one you add is another thing that can be out of date.
 
-Copy the table, change it to match your own fields, and have both teams agree on it before anyone opens the settings.
+## How to Set Up the Mailchimp Salesforce Integration
 
-## How to set up the Mailchimp Salesforce integration
+### If you're new to it
 
-The steps depend on which app you're using.
+1. Get your Salesforce admin and your Mailchimp login ready.
+2. Open the Salesforce listing on Mailchimp's integrations page and follow the link to the app.
+3. Work through Beaufort 12's setup guide, with your field table next to you.
+4. Send over a very small group first, and look at a few of those people in both tools.
 
-### If you're setting it up for the first time
-
-You'll use the newer app. Open the Salesforce listing on Mailchimp's integrations page and follow the link to it. You'll need a Salesforce admin and your Mailchimp login. Follow Beaufort 12's own guide for the setup, because its buttons and settings may have different names from the ones in older articles, including this one.
+We can't give you button names for this one, and we'd rather say so than guess. The app belongs to Beaufort 12, and its own guide will be right when an article isn't.
 
 ### If you're reinstalling the older app
 
-New customers can't install this version. If you already use it and need to install it again, Mailchimp support has to send you the link. The setup then has four stages:
+You'll need a link from Mailchimp support. Also check your Salesforce edition. The app works with Enterprise, Unlimited, Performance, Developer, Force.com and Professional. If you're on Professional, ask Salesforce to turn on API access first.
 
-1. **Install it for all users, in your live Salesforce account.** Many admins prefer to try new apps in a sandbox, which is a practice copy of the account. With this app, data doesn't sync properly in a sandbox, so a test there will look broken even if you've done everything right.
-2. **Sign in to Mailchimp** from the MC Setup tab, and choose whether it may create leads.
-3. **Match the fields** for each audience you use, following the table you agreed on. Save the other audiences without mapping them.
-4. **Pick a sync setting** for each audience, then turn on data sync. With a large list, the first sync can take several hours.
+1. **Install it for all users, in your live account.** Admins like to try things in a sandbox, a practice copy of Salesforce, and normally they're right. This app doesn't sync properly in one, so you'd be chasing a fault that isn't there.
+2. **Open MC Setup and log in to Mailchimp.** This is also where you say whether it may create leads.
+3. **Match the fields** for the audience you chose. Save the other audiences without matching anything.
+4. **Pick a sync setting for each audience**, then turn on data sync. With a long list, the first one can take several hours, so start it before you go home.
 
-Your edition of Salesforce matters too. The older app needs Enterprise, Unlimited, Performance, Developer, Force.com or Professional. On Professional, you have to ask Salesforce to turn on API access first, which is what lets another program read and change your records.
+Then give people access. A **Mailchimp User** can see the email data in Salesforce. A **Mailchimp Admin** can also run the queries that send people to Mailchimp. Keep the second group to one or two people. You'll see why in a moment.
 
-When the sync is running, give access to the people who will use it. A Mailchimp User can see the data in Salesforce. A Mailchimp Admin can also build the queries that send people to Mailchimp. Keep the second group small, because as the next section shows, a single query can change your bill.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to see your next campaign drafted as emails, posts and a form. The Salesforce part is on our Scale plan, so it isn't in the trial.
 
-## How the integration affects your Mailchimp bill
+## What It Does to Your Mailchimp Bill
 
-Salesforce and Mailchimp count people differently. Adding a lead to Salesforce doesn't change what you pay for Mailchimp, but sending that lead across does. Mailchimp charges for everyone stored in your audience, including [people who've unsubscribed](https://mailchimp.com/help/about-mailchimp-pricing-plans/) and people who never signed up for your emails.
+A lead in Salesforce costs you nothing extra. The same lead in Mailchimp does, every month, whether you write to them or not. Mailchimp counts everyone stored in your audience, including [people who've unsubscribed](https://mailchimp.com/help/about-mailchimp-pricing-plans/) and people who never signed up for anything.
 
-This is the monthly price of Mailchimp's Standard plan at four sizes, before any sale. We read it on December 22, 2026:
+Let's do it for the coffee machine company. It has 2,300 newsletter readers in Mailchimp and 12,500 leads in Salesforce. These are [Mailchimp's Standard prices](https://mailchimp.com/pricing/marketing/), before any sale, read on December 22, 2026:
 
-:::chart
-title: Mailchimp Standard each month as the contact count grows
-unit: $
-2,500 contacts: 60
-5,000 contacts: 100
-15,000 contacts: 230
-40,000 contacts: 410
-:::
-
-The lift rental firm has 2,300 newsletter readers, so it pays $60. It also has 12,500 leads in Salesforce. If the marketing team sends all of them across, the audience grows to 14,800 contacts, and the bill goes [from $60 to $230 a month](https://mailchimp.com/pricing/marketing/). That's $2,040 more over a year. Many of those leads may never have agreed to a newsletter, so the firm would be paying for people it shouldn't be emailing.
-
-A better plan is to send across only the people who gave permission and who fit a purpose. For the rental firm, that could be "open leads who asked for a quote this year". If the query finds 1,900 people, the audience grows to 4,200 contacts and the bill is $100. The firm pays $40 more than before, and every added person has a reason to hear from it.
-
-Run the query in Salesforce first and look at how many people it finds. Add that number to your current Mailchimp contacts and check the price for the total. Mailchimp bases the bill on the highest count in the month, so removing people a few days later doesn't undo a query that was too broad.
-
-## Why is Mailchimp not syncing with Salesforce?
-
-When the sync looks broken, the cause is usually a setting or a permission. These are the common ones on the older app:
-
-| What you see | Likely reason | What to try |
+| What it sends over | Contacts in Mailchimp | Price a month |
 |---|---|---|
-| Opens and clicks are missing | The audience is set to subscribers only, or it's still the same day | Change the sync setting, then wait for midnight |
-| Everything stopped at once | The connected Mailchimp user left or lost Manager access | Disconnect, then connect with a lasting admin login |
-| Hundreds of odd new leads | Lead creation is on | Turn it off before you clean up, or they'll keep coming |
-| A colleague can't see Mailchimp data | They have no permission set | Ask the admin to add Mailchimp User |
-| Nothing happens in your test account | You're in a sandbox | Test in the live account with a tiny audience |
+| Nobody | 2,300 | $60 |
+| Open leads who asked for a quote this year (1,900) | 4,200 | $100 |
+| Every lead it has | 14,800 | $230 |
 
-Check the first two before you call anyone. Missing opens on the day of a send are normal, because the daily update hasn't run yet. And if everything stopped on the same day, ask whether someone left the company that week.
+"Just sync everything" costs $170 a month more than today, or $2,040 a year. And a good part of those 12,500 people never agreed to a newsletter, so it would be paying to store people it shouldn't email.
 
-## Alternatives to the Mailchimp Salesforce integration
+The middle row is what we'd do. It costs $40 more, and every person in it has a reason to hear from you.
 
-The integration isn't the only way to email the people in your CRM. There are three other routes, and the right one depends on how often you send and how much you want to happen by itself.
+So before anyone runs a query, look at how many people it finds. Add that to the contacts you have, and check the price for the total. You can't take it back quietly afterwards, either. Mailchimp bills on the highest count in the month, so deleting 10,000 people on Friday doesn't undo Tuesday.
 
-### Move a file by hand
+## Why Is Mailchimp Not Syncing With Salesforce?
 
-You can export a list from Salesforce, import it to Mailchimp and write down the date. It's free, and for one email a month it's a perfectly good method. You also decide each time exactly who is added.
+Usually it's one of these. They're for the older app, though the second one can happen to any connection.
 
-The weak point is opt-outs. When someone unsubscribes in Mailchimp, Salesforce doesn't know, so you have to carry that back yourself after each send. If you forget, the next export may include a person who asked you to stop.
+| What you see | What's probably going on | What to do |
+|---|---|---|
+| No opens or clicks | It's still the same day, or the audience is set to subscribers only | Wait until after midnight, then check the sync setting |
+| Everything stopped at once | The Mailchimp user behind it left, or lost Manager access | Disconnect, and reconnect with a shared admin login |
+| Hundreds of strange new leads | Lead creation is on | Turn it off first, then clean up |
+| One colleague can't see anything | They haven't been given access | Ask the admin to make them a Mailchimp User |
+| Nothing works in your sandbox | It isn't meant to | Test in the live account with a tiny audience |
 
-### ActiveCampaign
+If everything stopped on the same day, ask whether anybody left the company that week before you write to support.
 
-ActiveCampaign is an email tool with much deeper automation than Mailchimp, so it suits teams that want long follow-up sequences for their leads. It lists a Salesforce connection on its [Enterprise plan](https://www.activecampaign.com/pricing), which costs $255 a month for 2,500 contacts or $375 for 5,000, both billed yearly.
+One more test, before you trust it with real people. Unsubscribe your own address in Mailchimp, give it a day, and look yourself up in Salesforce. Then do it the other way round. If your "no" doesn't arrive on the other side, you need to know that before your next send.
 
-### Claritia
+## Do You Need the App at All?
 
-Claritia is our own product, a marketing platform for email, social posts, forms and campaigns. [Two-way Salesforce sync](/integrations/salesforce) is part of its Scale plan, which costs $399 a month, or $319 if you pay yearly.
+**If you send once a month, a file is fine.** Export the people you want from Salesforce, import them to Mailchimp, done. It's free and you see exactly who's going in. You do have to carry the unsubscribes back to Salesforce yourself after each send, because Salesforce won't know about them. Put it in the calendar right after the send, or it won't happen.
 
-It deals with the two delays described above. Every five minutes, it picks up new and changed leads, contacts and accounts from Salesforce, so nobody has to run a query. Changes you make in Claritia go back to Salesforce, except for the owner and the lead status, which stay as Salesforce has them. Form answers and emails appear on the person's record as completed tasks, where the sales rep already looks.
+**If you want longer follow-up for leads, look at ActiveCampaign.** It does a lot more automation than Mailchimp. It lists its Salesforce connection on the [Enterprise plan](https://www.activecampaign.com/pricing), which is $255 a month for 2,500 contacts and $375 for 5,000, billed yearly.
 
-![A contact shown in a CRM and in Claritia, with Salesforce listed as in sync both ways](/assets/blog/ui/ui-email-crm-sync.webp)
+**If nobody has time to run queries, look at Claritia.** It's our own product, a marketing platform for email, social posts, forms and campaigns. [Salesforce sync](/integrations/salesforce) goes both ways. Every five minutes it picks up new and changed leads, contacts and accounts, so the lead you add on Monday is there for Thursday's email. Changes you make in Claritia go back, except the owner and the lead status, which stay as sales left them. Each form answer and email shows up on the person's record as a completed task.
 
-The price needs an honest comparison. Mailchimp Standard costs less than our Scale plan until you hold about 40,000 contacts, so the sync alone isn't a reason to move. Scale includes 200,000 emails a month, unlimited contacts and 50 social accounts. It suits a team that sends a lot and wants its campaigns, posts and forms in one place. If you only need a newsletter that is connected to your CRM, keep Mailchimp.
+It costs $399 a month, or $319 billed yearly, because the sync is only on our Scale plan. That's more than Mailchimp Standard until you have around 40,000 contacts, so don't switch for the sync alone. It starts to make sense when you'd also use the 200,000 emails, the social accounts and the forms, and could cancel something else. If a newsletter is all you need, stay with Mailchimp. You can [see it in a demo](/#demo) first.
 
-Smaller Claritia plans don't include the Salesforce sync, and neither does the free trial. [Book a demo](/#demo) if you want to see it running before you decide.
+## Conclusion
 
-## FAQs about the Mailchimp Salesforce integration
+Most of the trouble with this integration comes down to a login that belonged to someone who's gone, or a query that was too big. Both are easy to prevent if you think of them first.
+
+Ask your admin two questions today: which app do we have, and whose Mailchimp login is it using? If the answer to the second one is "I think it was Greg's", start there.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, without a card, and ask us to show you the Salesforce side.
+
+## FAQ
 
 ### Is the Mailchimp Salesforce integration free?
 
-Mailchimp's help article doesn't give a price for the newer app. Check Beaufort 12's page or its listing in Salesforce's app store before you plan around it, and add the cost of your Mailchimp plan.
+Mailchimp's help article doesn't give a price for the newer app, so check with Beaufort 12. You'll also pay for a Mailchimp plan, and that goes up with every contact you send over.
 
-### Does Mailchimp work with Salesforce Professional edition?
+### Does Mailchimp work with Salesforce Professional?
 
-The older app does, once Salesforce turns on API access for your account. For the newer app, ask Beaufort 12.
+The older app does, after Salesforce turns on API access for you. For the newer one, ask Beaufort 12 before you plan anything.
 
-### Can you connect two Mailchimp accounts to one Salesforce account?
+### Can I connect two Mailchimp accounts to one Salesforce account?
 
-You can't with the older app. It links to one Mailchimp account, though that account can have several audiences.
+Not with the older app. It takes one Mailchimp account, though that account can have several audiences in it.
 
-### Is the Mailchimp Salesforce sync two-way?
+### Is the sync two-way?
 
-Partly. People can move in both directions, and email activity goes into Salesforce. The app is built to pass people to an email list and report back on them, so don't expect every field to match at every moment.
+Partly. People can go in both directions, and email activity goes to Salesforce. But leads only go to Mailchimp when somebody sends them, so don't expect the two to match all day long.
 
-### Do Mailchimp unsubscribes sync to Salesforce?
+### Do unsubscribes go from Mailchimp to Salesforce?
 
-Test this before your first send. Unsubscribe with your own address in Mailchimp, wait for a sync, and look at your record in Salesforce. Then do the same in the other direction.
+Test it with your own address, in both directions, before you rely on it. It's two minutes of work and a day of waiting.
 
 ### Is Salesforce's own email tool better than Mailchimp?
 
-Salesforce sells its own marketing products, and a large team that already does most of its work in Salesforce should look at them. We couldn't read the prices for this guide, so ask its sales team for a full quote that includes setup.
-
-## Get started with Claritia
-
-Begin with two questions for your Salesforce admin: which app do we have, and whose Mailchimp login is it connected to? If the login belongs to someone who has left, or is about to, fix that before anything else. Then agree on the field map, and check the contact count of your first query against Mailchimp's prices.
-
-If you find that you need the sync to run by itself in both directions, and you also manage forms and social posts, compare that setup with Claritia's Scale plan.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to try the emails, posts and forms, and ask us to show you the Salesforce side.
+If your marketing team already works in Salesforce all day, it's worth a look. We couldn't read its prices for this guide. Ask for a quote with the setup included.

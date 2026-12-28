@@ -1,196 +1,196 @@
 ---
 title: Typeform Salesforce Integration: Setup and Plan Limits (2027)
-description: Typeform lists Salesforce under Growth Flow, from $266 a month billed yearly. See what each plan allows, cheaper routes, field mapping and what can break.
+description: Typeform lists Salesforce under its $266 a month plan. See when you need it, how to get leads across for $48 or less, which fields to match and what breaks.
 category: Integrations
 kind: integration
 date: 2027-04-30
 ---
 
-The Typeform Salesforce integration sends the answers from a typeform straight into Salesforce, where they become records such as leads. It's Typeform's own app, and it isn't part of the cheaper plans. The pricing page lists it under Growth Flow, which costs $266 a month billed yearly, or $379 billed monthly.
+You pay $28 a month for Typeform. The form works, people like it, and now somebody in sales would like the answers in Salesforce. You look it up, and the plan with Salesforce in it costs $266.
 
-For many teams, that is a large increase. Typeform's Basic plan costs $28 a month and Plus costs $56, both billed yearly. A small team that moves up only to connect Salesforce pays several times more for the same form with the same questions. There are cheaper ways to get a lead from Typeform into Salesforce, and for a modest number of leads they do the job.
+It's the same form. It asks the same six questions.
 
-So this guide begins with the plans, and with the question of whether you need Typeform's app at all. It compares four routes by price, using one example company. After that, it explains how to match your questions to Salesforce fields, how to set up the connection, and what can interrupt it later.
+You may not need that plan. If all you want is each new lead in Salesforce, there are much cheaper ways to get it there. This guide starts with what Typeform charges for and which plan you'd be on, because its own pages don't agree. Then it compares four ways to get an answer from Typeform into Salesforce, from free to expensive, with the steps for each. After that comes matching the fields, which you'll have to do whichever way you go.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to see a lead form, its follow-up emails and your contact list working together.
+The Typeform Salesforce integration is Typeform's own app that turns new form answers into Salesforce records, such as leads. Typeform's pricing page lists it under Growth Flow, at $266 a month billed yearly or $379 billed monthly. On a cheaper plan, you can send new leads across with Zapier for about $20 a month, or import a CSV file for nothing.
 
-## Key takeaways
+- Under about 100 leads a month, try Zapier first.
+- Ask Typeform in writing which plan you need before you pay for a year.
+- Installing Typeform's own app takes Salesforce admin rights.
 
-- On December 22, 2026, Typeform's pricing page showed Salesforce as a Growth Flow feature.
-- Typeform's help center describes two versions of the app, and each one names a different plan. Ask Typeform which applies to you before you pay.
-- You'll need Salesforce admin rights to install it.
-- If you only move a few leads a week, a Zapier connection or a weekly CSV file costs much less.
-- When an account drops below the plan with Salesforce, the app shows as suspended and leads stop arriving.
+## Which Typeform Plan Includes Salesforce?
 
-## Typeform plans that include Salesforce
+You'd think this would be one sentence. We found three answers, all of them from Typeform:
 
-It should be simple to find out which plan you need, but Typeform's own pages give three different answers:
-
-| Where it says so | What it says |
+| Where | What it says |
 |---|---|
-| [Pricing page](https://www.typeform.com/pricing) | The Salesforce integration is a feature of Growth Flow |
-| [Help center, "Create with Salesforce"](https://help.typeform.com/hc/en-us/articles/41820389393812-Create-with-Salesforce-FAQ) | The newer app needs a Growth Custom plan, and works with US and EU data centers |
-| [Help center, "Salesforce Classic"](https://help.typeform.com/hc/en-us/articles/360042732171-Salesforce-Classic-Installation-and-setup) | The older app needs a Business account, and isn't available if your data is stored in the EU |
+| [The pricing page](https://www.typeform.com/pricing) | Salesforce is part of Growth Flow |
+| [Help page for "Create with Salesforce"](https://help.typeform.com/hc/en-us/articles/41820389393812-Create-with-Salesforce-FAQ) | Needs a Growth Custom plan. Works with US and EU data centers |
+| [Help page for "Salesforce Classic"](https://help.typeform.com/hc/en-us/articles/360042732171-Salesforce-Classic-Installation-and-setup) | Needs a Business account. Not available if your data is stored in the EU |
 
-Part of the difference comes from there being two apps. **Create with Salesforce** is the newer one, and **Salesforce Classic** is the older one. Each has its own help page and its own plan. That doesn't explain everything, though, because the newer app's page names Growth Custom while the pricing page names Growth Flow.
+Some of this makes sense once you know there are two apps. Salesforce Classic is the older one and Create with Salesforce is the newer one. That still leaves the newer app needing "Growth Custom" on one page and "Growth Flow" on another.
 
-You should also know how we read these pages. We opened the pricing page ourselves. The help center didn't let us in, so the second and third rows come from search results on the same day. If you're opening a new account, plan around Growth Flow, because that is what Typeform tells new customers on the page where it sells the plans. Our [Typeform pricing guide](/blog/typeform-pricing) covers what else each plan includes.
+A word on how we know this. On December 22, 2026, we opened the pricing page ourselves. The two help pages we know from what search results showed of them that day, so look at them again before you pay for anything.
 
-### How to ask Typeform which plan includes Salesforce
+If you're signing up now, assume Growth Flow. But Business costs $91 a month and Growth Flow costs $266, both billed yearly. That's $175 a month hanging on which page is right, so spend five minutes on an email:
 
-Since the pages disagree, it's worth getting an answer in writing before you pay for a year. The difference between Business and Growth Flow is $175 a month on yearly billing, so a short message could save you a lot. You can send this one to Typeform's support or sales team:
-
-:::copy Question about the Salesforce plan
+:::copy Ask Typeform before you upgrade
 **Subject:** Which plan do I need for Salesforce?
 
 Hi,
 
-I'd like new responses from one typeform to create leads in Salesforce. Could you tell me:
+I'd like each new response from one form to create a lead in Salesforce. Could you help me with four things?
 
 1. Which app would I install today, Create with Salesforce or Salesforce Classic?
-2. What's the lowest plan that includes it for a new customer?
-3. My data is stored in the [US / EU]. Does that change anything?
-4. If the email already exists in Salesforce, does the app update that lead or add a second one?
+2. What's the cheapest plan that includes it for me?
+3. Our data is stored in the [US / EU]. Does that change the answer?
+4. If the email is already in Salesforce, does the app update that person or add a second one?
 
-Thanks,
-[Your name]
+Thank you,
+[your name]
 :::
 
-The third question matters because the older app isn't available for accounts with EU data storage. If yours is one of them, the Business plan may not help you, whatever the first two answers are.
+The fourth question isn't about money. We couldn't find the answer, and it decides how much tidying up somebody will be doing by summer.
 
-The fourth question isn't about the price. We couldn't confirm how the app treats a person who is already in Salesforce, and it affects how much cleaning up your team will have to do. It's easier to plan for that now than after the first few hundred leads have arrived.
+## Four Ways to Get Typeform Leads Into Salesforce
 
-## How much does the Typeform Salesforce integration cost?
+Take a company that moves offices. Desks, plants, the coffee machine, the filing cabinet nobody has a key for. About 80 businesses a month ask for a quote through its Typeform, and two people follow up from Salesforce.
 
-The integration has no price of its own. What you pay is the price of the plan that includes it, so the useful comparison is between that plan and the other ways of getting the same lead into Salesforce.
-
-Take a translation agency as an example, with illustrative numbers. About 80 companies a month ask for a quote through its typeform, and two people follow up in Salesforce. It has four ways to connect the two:
-
-| Route | Price a month, billed yearly | What you do | Fits when |
+| Route | Total a month, billed yearly | How fast | What you do |
 |---|---|---|---|
-| CSV file | $28 (Typeform Basic) | Download responses weekly, import them into Salesforce | Speed doesn't matter |
-| Zapier | About $48 (Basic and Zapier Professional) | Build one automation | You need new leads only |
-| Typeform's app | $266 (Growth Flow) | Install and map | You want Typeform's other growth tools too |
-| Claritia Scale | $319 | Build the form in Claritia | You also want email and social in one plan |
+| CSV file | $28 | Whenever somebody remembers | Download, import |
+| Zapier | About $48 | Soon after each answer | Build one automation |
+| Typeform's app | $266 | Soon after each answer | Install it and match the fields |
+| Claritia Scale | $319 | As answers come in | Build the form in Claritia |
 
-:::chart
-title: Monthly cost of getting form leads into Salesforce, billed yearly
-unit: $
-pick: Claritia Scale
-Typeform Basic and a CSV file: 28
-Typeform Basic and Zapier: 48
-Typeform Growth Flow: 266
-Claritia Scale: 319
-:::
+The first two include Typeform Basic at $28. The prices are from December 22, 2026. The last row is our own product and also the most expensive, so we'll keep that for later and be brief.
 
-We read these prices on December 22, 2026. Zapier Professional starts at $19.99 a month for 750 tasks. The Claritia row is our own product, and it's the most expensive of the four. We explain further down when it makes sense.
+### 1. Download a CSV file
 
-**The CSV file** costs nothing beyond the form. Someone downloads the week's responses and imports them into Salesforce. The weakness is the delay. A company that asks for a quote on Monday may not appear in Salesforce until Friday, and by then it may have a quote from another agency.
+Typeform lets you download your responses. Once a week, somebody does that and imports the file into Salesforce as leads. It costs nothing and there's nothing to break.
 
-**Zapier** removes the delay. It waits for a new response and creates the lead in Salesforce. It charges by tasks, and a task is roughly one action in another app, so 80 leads use about 80 of the 750 tasks that [Zapier Professional](https://zapier.com/pricing) includes. Zapier also has a free plan with 100 tasks a month. Some apps count as premium and need a paid plan, and we couldn't see whether Salesforce is one of them. Try it on the free plan first, because you may not have to pay for Zapier at all.
+It's slow, though. A business that asks on Monday turns up in Salesforce on Friday, and by Friday another mover has been round to count the desks. This is fine for surveys and event lists. For quotes, it isn't.
 
-**Typeform's app** does the same basic job for this agency, at $218 more a month than the Zapier route. Over a year, that is $2,616.
+### 2. Use Zapier
 
-For 80 leads a month, we'd therefore start with Zapier. There is one limit to watch. Typeform Basic allows 100 responses a month, so the agency has room for only 20 more requests in a busy month. If it expects to grow, the Plus plan allows 1,000 responses and also removes Typeform's branding from the form. It adds $28 a month, which brings the Zapier route to about $76.
+Zapier waits for a new answer in Typeform and creates a lead in Salesforce. It's the route we'd try first for the office movers.
 
-Growth Flow becomes a reasonable choice when you'd use the rest of what it includes. The plan has 10,000 responses a month, five users, extra company details added to 1,500 responses a month, and Typeform's own email and text follow-ups. If the agency already paid for a separate tool to send those follow-ups, it could cancel that tool and count the saving against the $266.
+1. In Zapier, make a new automation that starts with a new Typeform response.
+2. Sign in to Typeform and choose the form.
+3. Add one action: create a lead in Salesforce. Sign in with a user that's allowed to do that.
+4. Match the fields. We'll go through that below.
+5. Send a test answer and look for it in Salesforce. Then switch it on.
 
-## How to map Typeform questions to Salesforce fields
+Zapier counts tasks, and a task is about one action, so 80 leads use 80 tasks. Its free plan has 100 a month, and [Professional](https://zapier.com/pricing) has 750 from $19.99, billed yearly. The catch is that some apps count as premium and need Professional. We couldn't see from the pricing page whether Salesforce is one of them. Try it on the free plan. You'll know in two minutes, and you may never have to pay.
 
-Whichever automatic route you choose, you'll have to say which Salesforce field each answer belongs in. This is called mapping. It's best done on paper first, because it often shows that a question should be asked in a different way.
+Do keep an eye on Typeform's own limit. Basic takes 100 answers a month, so our movers have room for 20 more. If they get busier, Plus is $56 for 1,000 answers, and it takes Typeform's logo off as well. With Zapier, that comes to about $76.
 
-The name of the field is only half of the match. The kind of field matters as well. Salesforce has fields for text, numbers, dates and fixed lists, and a date field can't hold a sentence such as "sometime in March." For the translation agency, the plan could look like this:
+### 3. Use Typeform's own app
 
-| Typeform question | Kind of answer | Salesforce field | Kind of field |
-|---|---|---|---|
-| Your name | Short text | First Name and Last Name | Text |
-| Work email | Email | Email | Email |
-| Company | Short text | Company | Text |
-| Which languages? | Multiple choice | Languages (custom) | Picklist, with the same options |
-| How many words? | Number | Word count (custom) | Number |
-| When do you need it? | Date | Deadline (custom) | Date |
-| Anything else? | Long text | Description | Long text |
-| Hidden: utm_source | Hidden field | Lead source detail (custom) | Text |
+It does the same basic job for the movers as Zapier, for $218 more a month. Over a year that's $2,616.
 
-Three of these rows need a decision before you build anything:
+So buy Growth Flow for the other things in it. You get 10,000 answers a month, five users, extra company details added to 1,500 answers, and Typeform's own email and text follow-ups. If you're paying for a separate follow-up tool now and could cancel it, take that off the $266 and look again.
 
-- **The name.** The form asks for one name, and Salesforce keeps the first and last names in two fields. Someone would have to split every name by hand. If you ask two questions instead, each answer has its own field. It adds one step for the visitor and removes a task that your team would repeat for every lead.
-- **The word count.** If people can type "around 5k," Salesforce may refuse the answer, because it isn't a number. A number question in Typeform prevents that. The agency can then sort its leads by size and start with the largest projects.
-- **The hidden field.** Typeform can record a tag from the link that brought the visitor to the form, such as `utm_source=linkedin`. The visitor doesn't see it. The agency will need it months later, when it wants to know which campaigns brought in its best clients.
+The order goes like this. Keep Typeform's [installation page](https://help.typeform.com/hc/en-us/articles/40035984025108-Create-with-Salesforce-Installation-and-setup) open next to you, because the Salesforce half has a lot of small settings in it.
 
-Several of these fields are marked as custom, which means that Salesforce doesn't have them until your admin creates them. Do that first. They need to exist before you can choose them in the mapping.
+1. **Find a Salesforce admin.** Typeform asks for administrator rights in Salesforce, and the admin does the first three steps.
+2. **Have them make a user just for this.** Typeform recommends a separate integration user with access to the records it needs and nothing more. It also means the connection won't leave when a colleague does.
+3. **Install Typeform's package in Salesforce** and give that user its permissions. At the end, the admin sends you three things: the Salesforce address, a Consumer Key and a Consumer Secret.
+4. **In Typeform, open the form and choose the Salesforce icon** next to **Sync to CRM**. Click **Start integration**, enter those three things and click **Connect account**.
+5. **Choose the kind of record.** For people you haven't spoken to, that's normally Lead.
+6. **Match each question to a field** under **Dynamic Field Mappings**. If every lead from this form should get the same value, such as "Website" for the source, that goes under **Static Field Mappings**.
+7. **Publish, and send a real answer.** Use an email address you'll recognize and compare every field in Salesforce.
 
-## How to connect Typeform to Salesforce
+Typeform says file uploads can't be sent to a Salesforce field yet. So if your form asks for photos of the office, sales will have to look at those in Typeform.
 
-This section is about Typeform's own app. We couldn't open the help pages with the exact clicks, so we describe the order of the work, and Typeform's [installation page](https://help.typeform.com/hc/en-us/articles/40035984025108-Create-with-Salesforce-Installation-and-setup) has the current names of the menus and buttons.
-
-1. **Ask a Salesforce admin to help.** Installing the app takes admin rights. If you don't have them, arrange a time with the person who does.
-2. **Create an integration user.** Typeform suggests a dedicated Salesforce user that has only the access it needs.
-3. **Install the app and sign in** from your Typeform account with that user.
-4. **Choose the form and the record type.** For people you haven't spoken to yet, that is usually Lead.
-5. **Map each question,** using the table you made.
-6. **Publish the form and send a real test.** Use an email address that you'll recognize, then find the lead in Salesforce and compare every field.
-
-The second step is easy to skip, because you could sign in with your own account and be finished sooner. A dedicated user is better for two reasons. It limits what the app can see and change in Salesforce, which protects your data. It also means that the connection doesn't depend on one person, so it keeps working when that person changes jobs.
-
-Be careful with the number of tests in the last step. Typeform counts answers sent through a published form toward your monthly limit, and your test answers are no exception. Looking at the preview doesn't count. Check the wording and the order of the questions in the preview, and save the real submissions for the connection itself.
+Tests on a published form count toward your monthly answers. Looking at the preview doesn't. So fix the wording in the preview, and save the real sends for checking the connection.
 
 [![Typeform home page](/assets/blog/tools/typeform.webp)](https://www.typeform.com/)
 
-## Common problems with the Typeform Salesforce integration
+## Match Typeform Questions to Salesforce Fields
 
-A connection that works on the first day can still stop months later, usually because something changed on one of the two sides. These are the changes to look out for.
+Every automatic route will ask you which answer goes where. Work it out before you start, because it'll probably make you change the form.
 
-**You move to a smaller plan.** If your new plan doesn't include Salesforce, Typeform shows the app as suspended and new answers no longer arrive. The people filling in your form can't see this, so nobody will tell you about it. Set up another route, such as Zapier, before you downgrade.
+The trick is that a field has a *type* as well as a name. Salesforce has fields for text, for numbers, for dates and for fixed lists. A number field won't take "40ish, plus the ones in the basement".
 
-**You reach the response limit.** Typeform sends an email at 90% of the limit and another at 100%. At 100%, it switches your forms to private, and nobody can answer until the next month begins or you upgrade. On Growth Flow the limit is 10,000 responses, which few small teams will reach. On Basic it's 100. If the translation agency received its 100th request in the third week of a busy month, its quote form would be closed for the rest of that month.
+| Question | Type in Typeform | Salesforce field | Type in Salesforce |
+|---|---|---|---|
+| First name | Short text | First Name | Text |
+| Last name | Short text | Last Name | Text |
+| Work email | Email | Email | Email |
+| Company | Short text | Company | Text |
+| How many desks? | Number | Desks (custom) | Number |
+| When are you moving? | Date | Move date (custom) | Date |
+| What needs moving? | Multiple choice | Services (custom) | A list with the same options |
+| Anything we should know? | Long text | Description | Long text |
+| utm_source | Hidden field | Lead source detail (custom) | Text |
 
-**Someone changes the form.** A new question isn't connected to anything until you map it. The answers will be in Typeform and missing from Salesforce. A simple rule prevents this: whoever adds a question also checks the mapping and sends a test.
+Some of those deserve a second look.
 
-**Someone changes Salesforce.** If an admin makes a new field required on leads, a lead that arrives without it may not be saved. The admin has no way of knowing that this affects a form, so ask them to tell you before they add one.
+**The name is two questions.** Plenty of forms ask "What's your name?" and leave it there. Salesforce wants first and last in separate places, and somebody will end up splitting them by hand, 80 times a month.
 
-**The same person writes twice.** A company that asked for a quote in spring may ask for another in autumn. Send your own form two times with the same email and see whether a second lead appears. If it does, ask your admin about Salesforce's duplicate rules, and decide who will merge the extra records.
+**The desks are a number question.** In a plain text box, people write "it depends if we count reception". With a number, sales can sort by size and call the 200-desk move before the 6-desk one.
 
-## Claritia as an alternative to the Typeform Salesforce integration
+**The date has to be a date.** "Sometime in March, depending on the landlord" is a real answer, so give it somewhere to go. That's what the last open question is for.
 
-[Claritia](/) is our agentic marketing platform for email, social posts, forms and campaigns. As the price table shows, it's a poor choice if a form connection is all you want. To sync with Salesforce, you need our Scale plan, which costs $399 a month, or $319 a month if you pay for the year.
+**The hidden field is for you.** Typeform can read a tag from the link, like `utm_source=linkedin`, without showing it to anyone. You won't miss it today. In November, when you want to know which ad brought in the good clients, you'll be glad it's there.
 
-The calculation changes if you also pay for an email tool and a social media scheduler. Scale includes 200,000 emails a month, 50 social accounts, unlimited form answers and unlimited teammates, so it can take the place of all three tools. Add up those bills and compare the total with $319. If the total is lower, keep what you have.
+Where it says "custom", your admin has to make that field in Salesforce first. You can't pick something that doesn't exist yet.
 
-The way it connects to Salesforce is different as well, because the sync goes in both directions. A new answer becomes a lead or a contact, linked by email if that person is already there. Later, when a salesperson updates the phone number in Salesforce, Claritia has the new number within about five minutes. The people who write your emails and the people who make the calls are then working from the same details.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to see each Typeform answer get a proper reply by email.
 
-![Three connections in Claritia marked as in sync, with one contact shown on both sides](/assets/blog/ui/ui-email-crm-sync.webp)
+## What Can Break Later
 
-You don't have to give up your typeform to use it. From the Growth plan, Typeform answers can come into Claritia the moment they're sent, and on Scale they continue to Salesforce. The pages for [Typeform](/integrations/typeform) and [Salesforce](/integrations/salesforce) explain how each side connects. Neither connection is available during the free trial, so use the trial to judge the forms and emails.
+A connection that works today can still stop in three months, usually because somebody changed something on one side.
 
-## FAQs about the Typeform Salesforce integration
+**You move to a smaller plan.** If the new plan doesn't include Salesforce, Typeform shows the app as suspended and answers stop arriving. The form still looks perfect to visitors. Set up Zapier *before* you downgrade, and test it.
+
+**You run out of answers.** Typeform emails you at 90% and at 100%. At 100%, your forms go private until next month or until you upgrade. On Basic that's 100 answers, so a good month for the office movers could close the quote form on the 24th.
+
+**Somebody adds a question.** It'll be in Typeform and nowhere else until it's matched. Whoever adds the question should also match it and send a test. Write that down somewhere people will see it.
+
+**Somebody changes Salesforce.** An admin makes a new field required, for good reasons, and leads without it may no longer be saved. They can't know that a form depends on it. So tell them.
+
+**The same company asks again.** They got a quote in spring and they're back in the fall. Send your own form twice with the same email and see whether you get one lead or two. If it's two, ask your admin about Salesforce's duplicate rules, and decide who merges the leftovers.
+
+## Where Claritia Fits
+
+[Claritia](/) is our own marketing platform, for email, social posts, forms and campaigns. If all you want is form answers in Salesforce, it's the wrong thing to buy. Go with Zapier.
+
+It's worth a look when you're also paying for an email tool and something to schedule social posts. Then it could take over all of it. You can build the form in it, or keep your Typeform and go on paying for that. Each answer comes into Claritia, the person gets an email you've approved, and on the Scale plan it carries on to Salesforce as a lead or contact, matched by email. Changes in Salesforce come back every five minutes, so if a rep corrects a phone number, your email list has it.
+
+Scale is $399 a month, or $319 billed yearly, with 200,000 emails and 50 social accounts. Add up what you pay for those tools today. If it's less than $319, keep what you have. The trial includes [the Typeform connection](/integrations/typeform) but not [the Salesforce one](/integrations/salesforce), so use it to judge the emails.
+
+## Conclusion
+
+Count last month's answers before you change any plan. Under a hundred, and nothing else in Growth Flow you want? Spend an evening with Zapier's free plan.
+
+If you do want Typeform's app, send the email first. It takes five minutes, and it's $175 a month you may not have to spend.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, no card, if your form, your emails and your posts are three separate bills.
+
+## FAQ
 
 ### Does Typeform integrate with Salesforce?
 
-Yes, with its own app. The pricing page lists it under Growth Flow, at $266 a month billed yearly. On cheaper plans, you can reach Salesforce through Zapier.
+Yes, with its own app, listed under Growth Flow at $266 a month billed yearly. On smaller plans you can go through Zapier.
 
 ### Is Salesforce included in Typeform Business?
 
-Possibly, for the older app. Typeform's help center says that Salesforce Classic needs a Business account and isn't available with EU data storage. The pricing page now points to Growth Flow, so ask Typeform before you buy Business for this.
+Maybe the older app is. Typeform's help center says Salesforce Classic needs Business and isn't available for data stored in the EU, while the pricing page points to Growth Flow. Get it in writing. Our guide to [Typeform's pricing](/blog/typeform-pricing) covers the rest of the plan.
 
-### What is the difference between Create with Salesforce and Salesforce Classic?
+### What's the difference between Create with Salesforce and Salesforce Classic?
 
-They're two versions of the same connection. Create with Salesforce is newer and works with both US and EU data centers. Classic is older and isn't available if your data is stored in the EU.
+One's newer. Create with Salesforce works with US and EU data centers. Classic came first and doesn't work with EU data storage.
 
-### Do you need to be a Salesforce admin to connect Typeform?
+### Do I need to be a Salesforce admin?
 
-Someone with admin rights has to do the installation. After that, a user with limited access can keep the connection running.
+For installing the app, yes, or you need to borrow one. After that, a user with limited access can keep it running.
 
-### What happens to your Salesforce leads if you cancel Typeform?
+### What happens to my leads if I cancel Typeform?
 
-The leads already in Salesforce stay there, since they're records in your own account. Typeform says it keeps your forms and collected responses too, though the free plan only takes 10 new responses a month.
+The ones in Salesforce stay in Salesforce. Typeform says it keeps your forms and old answers too, but the free plan only takes 10 new ones a month.
 
-### Is Jotform cheaper than Typeform for Salesforce?
+### Is Jotform cheaper for this?
 
-It may be. Jotform's paid plans start at $34 a month billed yearly, and its guide describes a built-in Salesforce connection without naming a plan. Our [Jotform and Salesforce guide](/blog/jotform-salesforce-integration) covers the setup.
-
-## Get started with Claritia
-
-Count last month's leads from your typeform before you change any plan. If there were fewer than a hundred and you don't need anything else from Growth Flow, use the Zapier route for a month and see whether it's enough. If there were more, or if you want Typeform's own app, send the message above first. The answer tells you which plan to buy, and you'll only have to upgrade once.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days if your form, emails and social posts are spread across three bills.
+It might be. Its paid plans start at $34 a month billed yearly, and its Salesforce guide doesn't ask for a particular plan. We've written up [how to connect Jotform to Salesforce](/blog/jotform-salesforce-integration).

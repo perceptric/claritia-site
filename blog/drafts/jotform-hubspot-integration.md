@@ -1,124 +1,113 @@
 ---
 title: Jotform HubSpot Integration: How to Connect Them (2027)
-description: Connect Jotform to HubSpot in a few steps, decide what each form should create (contact, deal, ticket or company), and avoid double deals and missing fields.
+description: Connect Jotform to HubSpot step by step. Decide if a form should make a contact, deal, ticket or company, match the fields, and fix leads that don't arrive.
 category: Integrations
 kind: integration
 date: 2027-05-06
 ---
 
-The Jotform HubSpot integration sends the answers from a Jotform form to HubSpot, so nobody has to copy them across by hand. It's built into Jotform. You open the form's settings, choose **Integrations**, pick HubSpot, log in and match your questions to HubSpot fields. After that, each submission can add a contact, and it can also open a deal, a ticket or a company.
+According to HubSpot, you're about to sell two hundred garden offices.
 
-The connection itself has few steps. The harder part is the decision behind it, because those four records mean different things to the people who use HubSpot. If a brochure download opens a deal, the sales team sees a possible sale where there is only a curious reader. If a complaint only creates a contact, nobody is told that there is a problem to solve. The form works in both cases, and the CRM still ends up with records that don't help anyone.
+You aren't, sadly. Two hundred people downloaded the brochure. But somebody connected the brochure form with "create a deal" switched on, so each of them is now sitting in your pipeline as a possible sale, including your competitor and at least one of your neighbors.
 
-This guide starts with that decision. It then covers what to prepare, how to connect the two tools, how to match the fields, and how to avoid duplicates. The last sections explain what the integration costs, what to check when leads don't arrive, and how to reply to the people who filled in your form.
+Connecting Jotform to HubSpot is easy. It's built into Jotform and you'll be done before your tea is cold. What takes some thought is deciding what each form should *make* in HubSpot, because that's what people will be looking at every morning. So we'll start there, then connect the two, match the fields, and check for doubles. At the end there's a list for when a lead doesn't show up.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a lead form and draft the first reply that goes with it.
+To connect Jotform to HubSpot, open your form in Form Builder and go to **Settings**, then **Integrations**. Search for HubSpot, log in, choose what a submission should create and match your questions to HubSpot's fields. Save it and send a test. Every form is connected separately.
 
-## Key takeaways
+- A submission can create a contact, a deal, a ticket or a company.
+- With deals switched on, every submission makes a new one, even from the same person.
+- Jotform doesn't say which plan you need. Try it on the free one first.
 
-- The path is **Settings**, then **Integrations**, then HubSpot, all inside Jotform's Form Builder.
-- Jotform's support team lists four things a submission can create: contacts, deals, tickets and companies.
-- With the deal option on, every submission opens a new deal, so use it only on forms where each answer is a possible sale.
-- Jotform's pages don't say which plan the connection needs. Try it on the free Starter plan before you pay.
-- The integration saves the lead in HubSpot. Replying to that person is a separate step, and you have to plan it.
+## Contact, Deal, Ticket or Company?
 
-## What to create in HubSpot from a Jotform form
+HubSpot keeps different things in different drawers:
 
-HubSpot keeps different kinds of information in different records, and a form can fill in any of the four that Jotform's support team mentions. It helps to know what each one is for before you choose:
+- A **contact** is a person.
+- A **deal** is a possible sale, with an amount and a stage. Deals are what fills the pipeline.
+- A **ticket** is something somebody has to sort out.
+- A **company** is a business you deal with.
 
-- **A contact** is a person, with their name, email address and phone number.
-- **A deal** is a possible sale. It has an amount and a stage, and it appears in the sales pipeline.
-- **A ticket** is a request or a problem that someone on your team has to answer.
-- **A company** is a business that you work with or might work with.
+Which one do you want? Think about what someone on your team would *do* with it on Monday morning. Let's take a small company that builds garden offices. It's an example, and it has four forms on its website:
 
-The right choice depends on what the person wanted when they filled in the form. Take a wedding venue in a converted barn, which accepts bookings two years ahead. It's an illustrative example, and we'll come back to it in every section. The venue has four forms on its website, and each one means something different to the team:
-
-| The form | Create in HubSpot | Why |
+| The form | What it should create | Because |
 |---|---|---|
-| Book a tour | Contact and deal | A tour could become a sale, so it belongs in the pipeline |
-| Download the brochure | Contact only | The person is curious, and it's too early to count a sale |
-| Question about my booking | Ticket | It's a request to solve, with someone responsible for it |
-| Become a supplier | Company and contact | You're saving a business you may work with |
+| Book a site visit | Contact and deal | Somebody should call today. This might be a sale |
+| Download the brochure | Contact | They're looking. Nobody's going to ring them about it |
+| Something's wrong with my office | Ticket | It needs an owner and an answer |
+| Become an installer | Company and contact | It's a business you may work with |
 
-It's tempting to create every record for every form, so that nothing is missed. The trouble appears later, when someone reads the reports. Suppose 200 people download the barn's brochure and each download opens a deal. The pipeline now says that the venue may be about to sell 200 weddings. The owner knows that isn't true, so the owner stops trusting the number, including the part of it that came from real tour requests.
+It's tempting to tick everything, so nothing gets lost. But if the owner opens the pipeline and sees two hundred deals, and knows that maybe nine are real, she'll stop opening it. Then nobody calls the nine.
 
-A good test is to ask what somebody on the team would do with the record. A salesperson would call a couple who asked for a tour, so that form deserves a deal. Nobody would call a brochure reader the same day, so a contact is enough. If that reader books a tour in March, the tour form opens the deal at the point when there is something to sell.
+You also aren't losing the brochure people. They're contacts. If one of them books a site visit in March, *that* form makes the deal, on the day there's something to sell.
 
-## What you need for the Jotform HubSpot integration
+## Get HubSpot Ready First
 
-Most of the preparation happens in HubSpot, before you open Jotform. During the setup you'll match each question to a field from a list, and a field that doesn't exist yet can't be on that list.
+During the setup, you'll pick HubSpot fields from a list. A field that doesn't exist yet won't be on it. So ten minutes in HubSpot now saves you from starting over.
 
-**Create your fields in HubSpot.** HubSpot calls them properties. It already has the common ones, such as name, email and phone. Anything specific to your business has to be added. For the barn, that means the wedding date, the guest count and the name of the partner.
+**Make the fields you're missing.** HubSpot calls them properties. Name, email and phone are there already. For the garden offices, somebody has to add the size, the width of the garden gate, and when they'd like it finished.
 
-**Use the matching question types in Jotform.** Give the wedding date a date picker, and give the guest count a number box. If the question is an open text box, people will write "80ish, maybe more." A person can understand that answer, but HubSpot can't sort by it or show you every wedding with more than 100 guests.
+**Ask in a way that a computer can sort.** The gate matters a lot, because everything has to go through it. If the question is an open text box, you'll get "wide enough I think, we got the sofa in". Charming, and useless when you want to list every garden that needs a crane. Make it a number box, in inches. Make dates a date picker.
 
-**Decide how deals will be named.** When 60 couples a month ask for a tour, a pipeline full of deals with similar names is difficult to work with. Choose a rule that tells them apart, such as the surname and the month of the event: "Okafor, June 2029." See during setup whether you can build the name from the form's answers. If you can't, the rule still tells the team how to rename a deal when they open it.
+**Decide what a deal will be called.** Sixty new deals a month with names that all look alike is no fun for anybody. Something like "Hale, 12x10, June" tells you what you're looking at. See during the setup whether you can build that from the answers. If not, whoever opens the deal can rename it.
 
-**Choose the login.** You need a HubSpot user that's allowed to connect other apps. Think about who that user is as well. If the connection is made with a colleague's login and that person leaves the company, the link may break when their account is closed. A login that will still exist next year is the safer choice.
+**Pick a login that'll still be here next year.** You need a HubSpot user who's allowed to connect apps. If it's the account of someone who then leaves, the connection may go when their account does.
 
-## How to connect Jotform to HubSpot
+## How to Connect Jotform to HubSpot
 
-The steps below come from a [Jotform support answer](https://www.jotform.com/answers/27404491-integrating-form-to-hubspot) and from [Jotform's announcement](https://www.jotform.com/blog/hubspot-integration/) of the integration, both read on December 22, 2026. The setup window may have changed since they were written, so a button could have a slightly different name in your account.
+These steps come from [a Jotform support answer](https://www.jotform.com/answers/27404491-integrating-form-to-hubspot) and [Jotform's own announcement](https://www.jotform.com/blog/hubspot-integration/), which we read on December 22, 2026. Screens change, so a button may have moved a little.
 
-1. Open your form in Form Builder and click **Settings** in the orange bar at the top.
-2. Choose **Integrations** in the left sidebar.
-3. Type HubSpot into the search box and click its icon.
+1. Open the form in Form Builder and click **Settings** in the orange bar at the top.
+2. Choose **Integrations** on the left.
+3. Type HubSpot in the search box and click it.
 4. Log in to HubSpot and allow the connection.
-5. Pick what a submission should create.
-6. Match each Jotform question to a HubSpot field.
-7. If the form should open a deal, look for the option to create a new one, and choose the settings you want for it.
-8. Save, then send a test submission.
+5. Choose what a submission should create.
+6. Match each question to a HubSpot field.
+7. If this form should make deals, look for the option to create a new deal and set it up.
+8. Save.
+9. Send a test, and find it in HubSpot.
 
-Each form has its own Integrations page, and each form needs its own decision in step 5. The barn would therefore go through these steps once for each of its four forms. Start with the one that brings in the most business and leave the others until it works. You'll have learned which fields are available by then, so the remaining forms need less thought.
+You'll repeat this for each form. Do the one that brings in the most money first, and leave the rest until it works. By the second form you'll know your way around.
 
 [![Jotform home page](/assets/blog/tools/jotform.webp)](https://www.jotform.com/)
 
-### How to map Jotform questions to HubSpot fields
+### Match the questions to HubSpot fields
 
-Mapping means telling Jotform which HubSpot field each answer belongs in. When a form creates both a contact and a deal, you also have to decide which of the two records should hold the answer.
+If a form makes both a contact and a deal, each answer has to go to one of them. Here's an easy way to decide: is this about the person, or about the sale? Her phone number will be the same next year. The gate belongs to this garden.
 
-The simplest way to decide is to ask whether the answer describes the person or the sale. A phone number belongs to the person, and it will still be true if they contact you about something else. A guest count belongs to one wedding. Here is the barn's tour form, sorted that way:
-
-| Jotform question | Goes to | HubSpot field |
+| Question on the form | Goes to | HubSpot field |
 |---|---|---|
-| Your first name | Contact | First name |
-| Your last name | Contact | Last name |
+| First name | Contact | First name |
+| Last name | Contact | Last name |
 | Email | Contact | Email |
 | Phone | Contact | Phone number |
-| Your partner's name | Contact | Partner name (custom) |
-| Wedding date, or best guess | Deal | Event date (custom) |
-| How many guests? | Deal | Guest count (custom) |
-| Anything you'd like us to know? | Contact or deal | A notes field you'll read before the tour |
+| Which size are you thinking of? | Deal | Size (you add this) |
+| How wide is your garden gate, in inches? | Deal | Gate width (you add this) |
+| When would you like it finished? | Deal | Finish date (you add this) |
+| Anything we should know? | Contact or deal | A notes field you'll read before the visit |
 
-Look for your custom fields as soon as the list opens. When the integration launched in 2019, a reader commented that only about seven ready-made fields were on offer. That was a long time ago, and a Jotform support reply from May 2025 says that you'll see the fields you can map during setup. Neither page promises that every custom field appears, so check that "Guest count" is there before you change your questions to match it.
+As soon as the list opens, look for the ones you added. When this integration came out in 2019, somebody commented that it only offered about seven ready-made fields. In May 2025, Jotform's support said you'll see what you can match during the setup. Neither promises that all your own fields will be there.
 
-If a field is missing, you can still go ahead. Map the essential answers, and put the rest in one long notes field for now. The team can read the guest count there before the tour. The only thing you lose is the ability to sort and filter by it.
+If "Gate width" isn't in the list, don't panic and don't rebuild the form. Match what you can and send the rest to one long notes field. You'll still read it before you drive over. You just can't sort by it.
 
-## How to avoid duplicate HubSpot contacts from Jotform
+## How to Avoid Duplicates in HubSpot
 
-Duplicates come in two kinds, and they need different answers. One is the same person saved twice as a contact. The other is one sale saved twice as a deal.
+There are two kinds, and they need different answers.
 
-**Duplicate contacts.** Someone downloads the brochure in January and books a tour in March. You want one contact that shows both, so that whoever leads the tour knows what the couple has already read. The Jotform pages we read don't explain how it recognizes a person who is already in HubSpot, so find out with a test. Submit your own form twice, with the same email address and a different phone number. The result you're hoping for is one contact with the newer number. If you see two, someone will have to merge them by hand, and it's better to know that before the form is live.
+**The same person twice.** She downloads the brochure in January and books a visit in March. You'd like one contact that shows both. Jotform's pages don't explain how it recognizes people who are already in HubSpot, so find out yourself. Send your form twice, same email, different phone number. One contact with the new number is what you're hoping for. If you get two, someone's going to be merging, and it's good to know that before launch day.
 
-**Duplicate deals.** Here the behavior is documented. Jotform says that with the deal option on, every new submission creates a new deal for that contact. Suppose a couple requests a tour, notices that they entered the wrong date, and fills in the form again. This is what the sales team would find:
+**The same sale twice.** This one's certain. Jotform says that with the deal option on, every submission makes a new deal for that contact. So on Sunday night Mr. Hale asks for a visit, notices he's typed 26 inches for the gate when he meant 36, and sends it again. Now there are two deals and one garden, and two of your colleagues may ring him.
 
-:::board
-title: One wedding, two deals
-columns: Submission | What the couple did | Deal in HubSpot
-Sunday, 7:10 pm | Asked for a tour with the wrong date | +Okafor, June 2028
-Sunday, 7:14 pm | Sent the form again with the right date | -Okafor, June 2029
-pop: users | Same couple, same wedding | Only one of these is real
-:::
+You can't stop him, but you can make it rarer. People send a form twice when they're not sure the first one worked, or because they can't see another way to fix a mistake. A good thank-you page handles both: "Got it! We'll call you tomorrow. Spotted a mistake? Just tell us when we ring."
 
-The pipeline now counts that wedding twice, and two members of the team may both reply. You can't stop people from submitting a form twice, but you can make it less common. A clear thank-you page helps, because some people send a form again when they aren't sure that it worked the first time. You can also use that page to say what to do about a mistake, such as calling the venue instead of sending the form again.
+Then have one person look through the new deals each week and close the doubles. With 60 visits a month, that's about 15 to look at. It's ten minutes' work.
 
-For the duplicates that still get through, make one person responsible for looking through the new deals once a week. With 60 tour requests a month, that is about 15 deals to check each time.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a request form and draft the reply that goes with it.
 
-## How much does the Jotform HubSpot integration cost?
+## What Does It Cost?
 
-Neither of the Jotform pages names a plan for the HubSpot connection, and [Jotform's pricing page](https://www.jotform.com/pricing/) doesn't either. This means we can't tell you that it's free. What we can say is that you can open a free account and try to connect it, and that will give you the answer for your own account before you spend anything.
+Jotform doesn't list a price or a plan for the HubSpot connection, on these pages or on [its pricing page](https://www.jotform.com/pricing/). We'd love to write "it's free" here, but nobody at Jotform has written that, so test it on a free account.
 
-What the pricing page does show is how many forms and submissions each plan allows, and those limits are what decide your plan if the connection works on all of them:
+What you'll need to pay for, sooner or later, is room:
 
 | Jotform plan | Price a month, billed yearly | Submissions a month | Forms |
 |---|---|---|---|
@@ -127,82 +116,84 @@ What the pricing page does show is how many forms and submissions each plan allo
 | Silver | $39 | 2,500 | 50 |
 | Gold | $99 | 10,000 | 100 |
 
-The barn has four forms and 60 tour requests a month, so the tour form alone fits on Starter. The limit covers all the forms together, though. If brochure downloads and booking questions bring the total to 600 a month, the venue needs Bronze.
+The garden office company has four forms, and 60 site visits a month would fit on the free plan. But the limit is for all the forms together. If brochures and repairs bring it to 600, that's Bronze.
 
-There is also a cost to consider on the HubSpot side. Its free tools cover two users. Its paid marketing plans charge by **marketing contacts**, which are the people you email or advertise to. Contacts that are marked as non-marketing are free. If you're on one of those plans, look at a new lead after your test and see which kind it is, because a busy form can add marketing contacts every day.
+HubSpot can cost you as well, in a quieter way. On its paid marketing plans, you pay for *marketing contacts*, the people you email or advertise to. Contacts marked as non-marketing are free. After your test, open the new contact and see which kind it is, because a busy brochure form can add a few every day.
 
-The reason to check early is how HubSpot handles the limit. One contact over your level moves you up to the next one, and you stay there until your renewal date. You can set a [ceiling on marketing contacts](https://knowledge.hubspot.com/account/understand-marketing-contacts-billing) in your account to help prevent this, and it's a sensible setting for any business whose forms feed the CRM.
+It's worth checking, since going over by one single contact moves you up a level, and you stay there until your renewal date. You can set [a maximum in your HubSpot account](https://knowledge.hubspot.com/account/understand-marketing-contacts-billing) to help prevent that. We would.
 
-## Why are Jotform leads not showing up in HubSpot?
+## Jotform Leads Not Showing Up in HubSpot?
 
-A lead passes through three places on its way: the form, the connection and HubSpot. When one goes missing, check them in order, so that you don't spend time in HubSpot on a problem that began in the form.
+A lead goes from the form, through the connection, into HubSpot. Follow it in that order.
 
-1. **Is the submission in Jotform?** If it isn't there, the form didn't save it. The problem is in the form, and HubSpot has nothing to do with it.
-2. **Is it in HubSpot under another name?** Search by email address. A contact without a first name is easy to overlook in a list, even though the record is there.
-3. **Is the connection still active?** Open the form's Integrations page. A changed password or a removed user can break the link without any change to the form.
-4. **Did it come from a copy of the form?** If you duplicated a form for a new page, make sure that the copy has its own working connection.
-5. **Is one field causing trouble?** Remove the custom fields from the mapping and send a test. If it arrives, add the fields back one at a time until you find the one that stops it.
+1. **Is it in Jotform?** Look at the form's submissions. If it isn't there, HubSpot has nothing to do with it.
+2. **Is it in HubSpot, but hiding?** Search by email address. A contact with no first name is easy to miss in a list.
+3. **Is the connection still on?** Open the form's **Integrations** page. A changed password or a deleted user can break it, and the form will look exactly the same.
+4. **Is this a copy of the form?** If somebody duplicated it for a new page, check that the copy has its own working connection.
+5. **Is one field in the way?** Take your own fields out of the matching and send a test. If it arrives, put them back one at a time until it stops. The last one you added is the culprit.
 
-The fifth check takes the longest, because it needs a new test for each field. Leave it until you've ruled out the other four.
+Leave number five for last. It's the only one that takes more than a minute.
 
-## How to follow up with Jotform leads in HubSpot
+## They Still Haven't Heard From You
 
-Once the connection works, the couple who asked for a tour is in HubSpot with a name, a date and a guest count. They don't know that, however. From their side, they filled in a form on Sunday evening and nothing has happened since. They've probably written to other venues as well, and the first one that replies has the best chance of arranging a visit.
+So Mr. Hale is in HubSpot. He's got a deal, a size and a gate. Your side looks great.
 
-The integration only moves the information, so you need to decide how the reply gets written and sent. There are three common ways:
+On his side, it's still Sunday night and nothing has happened since he pressed the button. He may well have written to two other companies. The integration only moves his details, so the reply is up to you.
 
-- **Reply by hand.** This gives each couple a personal answer, and it works well for 10 requests a month. At 60, there will be weeks when nobody finds the time.
-- **Use HubSpot's automation.** The Starter plan costs $20 a seat each month and includes up to 10 automated actions for forms and email. Unlimited automation comes with Professional, at $890 a month plus a one-time $3,000 for onboarding.
-- **Use a form tool that also sends the email.** The form and the reply are then set up in the same place.
+You've got three ways to do it. You can write to each person yourself, which is the nicest and works up to about ten a month. You can use HubSpot, where Starter is $20 a seat and includes up to ten automated actions, and anything longer needs Professional, at $890 a month plus a one-time $3,000 for onboarding. Or you can use a form tool that sends the email too.
 
-[Claritia](/) is our own product, and it belongs to the third group. In Claritia, the tour form can start an email workflow. This is what would happen after a couple sends the form:
+[Claritia](/) is ours, and it's that third kind. Somebody sends the form, a contact appears in HubSpot with the answers on it, and an email you've already approved goes out the same evening:
 
-:::steps
-title: A tour request, from the form to the reply
-form | The couple asks for a tour | Sunday evening
-users | The contact goes to HubSpot | With the request on their timeline
-mail | The couple gets a reply | Photos and directions to the barn
-bell | A reminder goes out | If they've been silent for three days
+:::copy The Sunday night email
+**Subject:** Your site visit, and one thing to measure
+
+Hi {first name},
+
+Thanks for asking us round. Someone will call you tomorrow to find a day.
+
+Could you do one thing before then? Measure your garden gate at its narrowest point, including the latch. It decides whether we carry the walls in or lift them over, and nearly everybody guesses wrong.
+
+If you've got a photo of the spot where you'd like the office, reply with it. We'd love to see it.
+
+{your name}
 :::
 
-You write and approve the emails once, before the workflow starts. The couple then hears from the venue on Sunday, and the team sees the request in HubSpot when they come in on Monday.
+If he stays quiet for three days, a second one can follow.
 
 ![A form in Claritia with switches to add the lead to HubSpot, post in Slack and send a file by email](/assets/blog/ui/ui-app-forms.webp)
 
-The two systems also stay in agreement afterward. If a salesperson corrects a phone number in HubSpot, it changes in Claritia too, and a change in Claritia reaches HubSpot. Otherwise the next email could go out with details that the team has already fixed. HubSpot is included in every plan and in the free trial. The first paid plan, Growth, costs $49 a month, or $39 a month if you pay for the year, and takes 2,000 form answers a month.
+[HubSpot](/integrations/hubspot) is on every plan and in the free trial. Growth is $49 a month, or $39 billed yearly, with 2,000 form answers a month, and it's the plan where you can write follow-ups in your own words. Two things it doesn't do: it won't open deals in HubSpot, and it doesn't have a booking calendar. If every submission has to become a deal, stay with Jotform.
 
-There are two limits to know about. Claritia sends contacts to HubSpot and doesn't open deals there, so if you need every submission to become a deal, stay with Jotform's connection. Claritia also has no booking calendar for tours, so your email would link to the calendar you already use. The [HubSpot integration page](/integrations/hubspot) lists everything that syncs.
+## Conclusion
 
-## FAQs about the Jotform HubSpot integration
+Decide what each form should create by asking what someone would do with it on Monday morning. That's most of the work, and the rest is matching fields.
+
+Start with your best form. Send it twice with the same email address, then go and look. You'll learn how it treats doubles, whether your own fields arrived, and what the new contact will cost you, all in about five minutes.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, no card needed, to see a form, a HubSpot contact and a reply come out of one submission.
+
+## FAQ
 
 ### Does Jotform integrate with HubSpot?
 
-Yes. Jotform has a built-in connection that you set up from the form's Integrations page. A submission can add contacts and deals, and a Jotform support answer also lists tickets and companies.
+Yes, it's built in. You'll find it on the form's **Integrations** page, under **Settings**.
 
 ### Is the Jotform HubSpot integration free?
 
-The pages we read don't mention a separate fee or a required plan. You can test it with a Starter account, which costs nothing and takes 100 submissions a month.
+Jotform doesn't mention a fee or a plan for it. A free Starter account takes 100 submissions a month, so you can try it there.
 
-### Can Jotform create a deal in HubSpot?
+### Can Jotform create deals in HubSpot?
 
-Yes. There's an option for it in the integration settings. Every submission then creates a new deal, so turn it on only for forms where each answer is a real sales request.
+Yes, there's an option for it. It makes a new deal every time the form is sent, so only use it on forms where each answer could be a sale.
 
-### Will old Jotform submissions go to HubSpot?
+### Will my old submissions go to HubSpot?
 
-We found nothing that says they will, so plan for new submissions only. For the older ones, look for an export in Jotform and import the file into HubSpot.
+We found nothing that says so. Plan for new ones only. For the old ones, look for an export in Jotform and import the file to HubSpot.
 
-### Can I map Jotform to custom HubSpot properties?
+### Can I use my own HubSpot properties?
 
-Create the property in HubSpot first, then look for it in the list while you're mapping. Early users reported a short list of fields, so confirm that yours appears before you build the form around it.
+Create them in HubSpot first, then look for them while you're matching. Early users reported a short list, so check that yours is there before you build around it.
 
-### Is it better to use HubSpot forms or Jotform with HubSpot?
+### Should I just use a HubSpot form?
 
-If you already pay for HubSpot and your forms are short, a HubSpot form is simpler, because there's no connection to look after. Our [guide to HubSpot forms](/blog/hubspot-forms) explains what they can do, and we also compare [other form tools for HubSpot](/blog/best-hubspot-forms-alternatives).
-
-## Get started with Claritia
-
-Begin with the form that brings in the most business, and decide which of the four records it should create. Connect only that form, send two test submissions with the same email address, and look at what HubSpot made of them. You'll then know how duplicates are handled and whether your custom fields arrive, and you can use the answers for every other form.
-
-When the leads arrive as they should, write the reply that each person will receive. It's the only part of this process that your customers will see.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, with no card, to build your form and see how a follow-up email works after each answer.
+If you already pay for HubSpot and your forms are short, probably. There's no connection to look after. We've written a [guide to HubSpot forms](/blog/hubspot-forms), and compared [other form tools that work with HubSpot](/blog/best-hubspot-forms-alternatives).

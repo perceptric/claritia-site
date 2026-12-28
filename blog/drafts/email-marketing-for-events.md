@@ -1,357 +1,303 @@
 ---
 title: Email Marketing for Events: Invitation and Follow-Up Emails (2027)
-description: Plan every email for your event, from the first invitation to the recap. Includes a dated schedule, 6 templates to copy, a list check and the total cost.
+description: Ten emails for one event, with a dated schedule, six templates to copy, who should get each one, and what it all costs to send for 120 guests.
 category: Email
 kind: campaign
 date: 2027-03-29
 ---
 
-Event organizers usually put most of their effort into the invitation, because without it nobody comes. The emails that follow are written in the last week, when there's little time left and many other things to arrange. As a result, guests arrive without the information they need, such as which entrance to use, what to bring or when the event begins.
+Event emails get written in two different moods.
 
-Late sign-ups are affected the most. If the practical details went out on Monday and someone registers on Thursday, that person never receives them. Nobody made a mistake that day. The email had simply been sent before the guest was on the list.
+The invitation is written six weeks ahead, by somebody cheerful with a cup of tea. It gets a nice photo and three rounds of changes. Everything after it is written on the Thursday before, late, by the same person, who has just found out about the chairs.
 
-You can avoid this by planning all of the emails before the first invitation goes out, while you still have time to think about who needs to know what. This guide gives you a dated schedule for one example event, 6 templates for the emails before and after it, and a count of how many emails to expect.
+You can tell which is which when you're a guest. The invitation is lovely. The one about parking arrives at 10 pm, has no address in it, and starts with "Hi all."
 
-## Key takeaways
+And if you bought your ticket on Friday, you didn't get it at all, because it went out on Thursday.
 
-- Plan about 10 emails: 4 invitations, 4 for registered guests and 2 follow-ups.
-- Start about 6 weeks ahead for a paid one-day event, and 3 weeks ahead for a short free one.
-- Keep invited people and registered guests on separate lists, so nobody is asked to buy a ticket twice.
-- Put every practical detail in the confirmation. It's the only email that late sign-ups are certain to receive.
-- Record who attended. Guests who came and guests who missed the event need different follow-ups.
+So write them all at the start, while you're still in the good mood. It's about ten emails, most of them are short, and six are below to copy. After that the busy week can be as busy as it likes.
 
-## When to send event emails
+:::answer
+For a one-day event, plan about ten emails: four invitations, four for people who've signed up, and two afterward. Start six weeks ahead if people have to pay, or three weeks for something short and free. Keep invited people and registered guests on separate lists, and put every practical detail in the confirmation, since it's the only email everyone is sure to get.
 
-Start with the date of the event and count backward. Each email has a moment when it's useful, and that moment depends on how far away the event is: people need weeks to decide, days to prepare and a few hours to find the building.
+- Take people off the invitations as soon as they sign up.
+- Write the confirmation before you open registration.
+- Have somebody at the door tick off who came. The last two emails depend on it.
+:::
 
-The schedule below is for an example event that we'll use throughout this guide. It's a writing workshop for 80 people on Saturday, June 12, 2027, at a library. A ticket costs $40 and includes lunch.
+To have some real dates to work with, we've invented an event: a beekeeping day in a town hall on Saturday, September 18, 2027. There are 120 places at $55 with lunch, and 2,000 people on the mailing list. Of those, 400 have been before.
 
-| Date | Timing | Email | Who receives it |
+## The Whole Schedule
+
+Start at the day itself and count backward.
+
+| Date | How far off | Email | Who gets it |
 |---|---|---|---|
-| Tue, April 27 | 46 days before | Early announcement | Past guests |
-| Tue, May 4 | 39 days before | **Invitation** | Everyone who hasn't registered |
-| Thu, May 20 | 23 days before | One reason to attend | Everyone who hasn't registered |
-| Tue, June 1 | 11 days before | Last places | Everyone who hasn't registered |
-| At registration | Immediately | **Confirmation** | Each new guest |
-| Mon, June 7 | 5 days before | Lunch and what to bring | Registered guests |
-| Fri, June 11 | 1 day before | **Day-before reminder** | Registered guests |
-| Sat, June 12, 7:30 am | Same day | **Morning reminder** | Registered guests |
-| Mon, June 14 | 2 days after | **Follow-up for people who missed it** | Guests who didn't attend |
-| Thu, June 17 | 5 days after | **Recap** | Guests who attended |
+| Tue, August 3 | 46 days | You're hearing this first | Past guests |
+| Tue, August 10 | 39 days | **Invitation** | Everyone who hasn't signed up |
+| Thu, August 26 | 23 days | One good reason to come | Everyone who hasn't signed up |
+| Tue, September 7 | 11 days | Last places | Everyone who hasn't signed up |
+| When they sign up | | **Confirmation** | Each new guest |
+| Mon, September 13 | 5 days | Lunch, and what to bring | Guests |
+| Fri, September 17 | 1 day | **See you tomorrow** | Guests |
+| Sat, September 18, 7:30 am | Today | **Good morning** | Guests |
+| Mon, September 20 | 2 days after | **Sorry we missed you** | Guests who didn't come |
+| Thu, September 23 | 5 days after | **Notes and photos** | Guests who came |
 
-The emails in bold have a template in this guide.
+The ones in bold are written out below.
 
-Ten emails may look like a lot for one Saturday, but no one receives all of them. The table has three parts, and each part has its own readers. The first four emails go to people who haven't decided yet. The next four go only to people who have registered, and the last two are split between those who came and those who didn't. A guest who registers on May 4 gets the confirmation that day and hears nothing more until June 7.
+Ten sounds like a lot of email about bees. But nobody gets all ten. Somebody who signs up on August 10 gets a confirmation that afternoon and then hears nothing for a month.
 
-This is why you need two lists, one for people you've invited and one for registered guests. When someone registers, they move from the first to the second. If you keep everyone together, a person who bought a ticket in May gets an email in June that asks them to buy a ticket.
+That only works with two lists, the people you've invited and the people who are coming. When someone signs up, they move from one to the other. If you skip this, a woman who bought her ticket in August gets an email in September saying there are only a few left and she'd better hurry, and she calls you in a panic to check that hers went through.
 
-Adjust the schedule to the commitment you're asking for. A Saturday and $40 take some thought, so 6 weeks is reasonable. A free one-hour online session is a smaller decision and needs about 3 weeks. If guests have to book a hotel or ask for time off work, they can't say yes until they've arranged that, so start several months ahead.
+Six weeks suits a Saturday and $55. A free hour online is a smaller decision, so three weeks is fine. If people need a hotel or a day off work, start several months ahead.
 
-## How to write an event invitation email
+## The Invitation
 
-Someone who opens an invitation wants to know three things, and usually in the same order. They check when the event takes place, because there's no point in reading further if they're away. Then they want to know what happens there, and finally whether it's suitable for someone like them. An invitation that follows this order is easy to read:
+People open an invitation with three questions, nearly always in this order. When is it? What happens there? Is it for somebody like me?
 
 :::copy Event invitation
-**Subject:** [Date]: [what guests will do at the event]
+Subject: September 18: a day with bees, and lunch
 
-Hi [First name],
+Hi [first name],
 
-On [day and date], [number] people will meet at [venue] to [what guests will do].
+On Saturday, September 18, 120 people who keep bees, or would like to, are spending the day at [the town hall]. We'll open a hive in the morning, eat together, and spend the afternoon on getting through the winter.
 
-- **Time:** [start] to [end]
-- **Program:** [two or three main parts of the day]
-- **Price:** [price], including [what's included]
+10 am to 4 pm
+$55, and that includes lunch
+You don't need to own any bees. About a third of the people who come don't.
 
-[One sentence that answers the most common concern, such as "You don't need any experience."]
-
-**[Register now]**
+[Save my place]
 
 [Your name]
-[Organization]
+[Your organization]
 :::
 
-The date is in the subject line, so readers can check whether they're free before they open the email. The first sentence then says what guests will do. "Join us for an inspiring day" could describe any event, while "80 people will meet at the library to write a short story" lets the reader picture the room.
+The date's in the subject line, so people can look at the calendar before they've even opened it. Then it says what they'll do, in things you could take a photo of. "Join us for an inspiring day of learning and connection" could be bees or tax.
 
-The sentence about a common concern matters as much as the program. Many people who don't register are interested, but something about the day makes them hesitate, and they rarely write to ask about it. For a writing workshop, some people worry that they'll have to read their work aloud. For a networking event, they may not know anyone. Choose the concern you hear most and answer it directly. For the workshop, "Nobody has to read aloud" could bring in more people than another paragraph about the teachers.
+The line about not owning any bees is doing the most for you. For every event there's one worry that keeps people at home, and they hardly ever write to ask about it. At a writing workshop, they're afraid they'll have to read aloud. At a networking evening, they won't know anyone. Find yours and answer it in the invitation. If you aren't sure what it is, ask three people who came last time what nearly stopped them.
 
-### What to include in the later invitations
+### The other three
 
-Most people won't register after the first email, even if they'd like to come. They need to check with someone at home, or they put it off and forget. The later invitations are for them, so it's worth sending more than one.
+Most people don't sign up from the first email, including people who'd love to come. They have to ask somebody at home, and then the pasta boils over. That's why there are more invitations.
 
-Each one should contain new information, however. If the second email repeats the first, readers learn that they can ignore the third. On May 20, the workshop could introduce the person who leads the afternoon session, show a photo from last year or answer a question that someone sent in.
+Just don't send the same one again. The **early one** to past guests can be two lines: the date, and that they're hearing it a week before anyone else. The **second reason** can be the person who's teaching in the afternoon, or a photo from last year, or a question somebody sent in, with the answer. And the **last one** can say how many places are left, if it's true.
 
-The last invitation can mention how many places are left, as long as the number is accurate. By June 1, 66 of the 80 places at the workshop are taken, so "14 places left" is true, and it encourages people to decide. If half of the places are still available, leave the number out and give another reason to attend.
+By September 7 in our example, 101 of the 120 places have gone. "19 places left" is honest, and it helps people make up their minds. If it's 19 sold and 101 left, don't mention numbers. Tell them about the lunch.
 
-Remove registered guests from the list before each send. In this example, 1,500 people were invited, and the 66 who have registered by June 1 shouldn't receive an email about the last places. They already have one.
+## The Sign-Up Form
 
-## What to ask on the registration form
+Ask only for what you'll use on the day. For the bee day, that's four things: a name for the list at the door, an email for the confirmation, any allergies for the kitchen, and how many tickets.
 
-The invitation leads to a registration form, and every extra question on it gives people a chance to stop. Only ask for information you'll use on the day. The example workshop needs four answers, including one for the kitchen:
+"How did you hear about us?" is interesting, but nobody will need it on September 18. Ask in a later email. Our [event registration form](/templates/events-registration) is a decent start, and you can delete whatever you don't need.
 
-:::form
-title: Register for June 12
-text: Ash Lane Library, 10 am to 4 pm. Lunch is included.
-Your name | Theo Marsh
-Your email | theo@example.com
-Do you have any food allergies? | Nuts
-Your ticket | *One place, $40* / Two places, $80
-button: Pay and register
-:::
+A form that takes payment does the job when there are one or two ticket prices and one door. If you need barcodes, numbered seats or people scanning at three entrances, use a ticketing service, and bring the guest list back into your email tool afterward. Everything else here still applies. We've compared ways to take the money in our guide to [online forms with payment](/blog/online-form-with-payment).
 
-Each question has a use. The name goes on the guest list, the email address is for the confirmation, the allergies go to the kitchen, and the ticket decides the price. A question such as "How did you hear about us?" may be interesting, but nobody needs the answer on June 12, so it can wait for a later email. You can start from our [event registration form](/templates/events-registration) and remove the questions you don't need.
+## Emails Before the Event
 
-A form works well when you have one or two ticket prices and a short guest list. Use a ticketing service if you need barcodes, numbered seats or staff who scan tickets at several entrances. You can then import the guest list to send your emails, so the rest of this guide still applies. Our guide to [online forms with payment](/blog/online-form-with-payment) explains the payment options.
+Once someone has paid, you can stop persuading them. From here on they only need to know things, just before they need to know them.
 
-## Emails to send before an event
+### The confirmation
 
-After someone registers, the purpose of your emails changes. The guest has decided and paid, so there's nothing left to persuade them of. What they need now is the right information shortly before they need to use it: everything when they register, the way in on the day before, and a phone number on the morning itself.
-
-### 1. Confirmation email
-
-Send this automatically as soon as someone registers. The guest has just entered their card details, so they're waiting for proof that it worked. Use that attention to give them every practical detail at once.
+It goes out by itself the second they sign up. They've just typed in a card number and they're watching for it, so it's the most carefully read email you'll send. Put everything in.
 
 :::copy Event confirmation
-**Subject:** Your registration for [event] on [date]
+Subject: You're coming on September 18. Keep this one
 
-Hi [First name],
+Hi [first name],
 
-Your place at [event] is confirmed. Please keep this email, because it includes everything you need:
+Your place is booked, and we're looking forward to it. This has everything you need:
 
-- **Date and time:** [day, date], [start time]. Doors open at [time].
-- **Location:** [venue and address]. Please use the [entrance].
-- **What to bring:** [items]
-- **Food:** [what's provided]. Reply to tell us about allergies.
-- **Parking and transport:** [details]
+When: Saturday, September 18. Doors open at 9:30, and we start at 10.
+Where: [venue and address]. Come in by the [side entrance on Church Street].
+Bring: [a hat, and shoes you don't mind getting dirty]
+Lunch: [soup, bread, cheese, and more cake than is sensible]. If you have an allergy you didn't mention, reply and tell us.
+Parking: [where, and how long the walk is]
+By bus or train: [line and stop]
 
-If you can't attend, let us know by [date] and we'll refund your ticket: [link]
+Can't make it after all? Tell us by [date] and you'll get your money back: [link]
 
 [Your name]
 [Phone number]
 :::
 
-Some of these details appear again in later emails, and that is intentional. Consider someone who registers for the workshop on Thursday, June 10. The email about lunch and what to bring went out three days earlier, so they'll never see it. If the same information is in the confirmation, it doesn't matter when they register.
+You'll repeat half of this later, and that's fine. Think of the person who signs up on Thursday the 16th. The email about lunch and shoes went out on Monday. If those details are also in the confirmation, it doesn't matter when anyone books.
 
-This is also the reason to write the confirmation before you open registration. The first guest may sign up within an hour, and they should get the same email as the last one.
+It's also why you write this before registration opens. Your first guest might sign up in ten minutes.
 
-### 2. Day-before reminder
+### The day before
 
-By the day before, most guests have forgotten the details in the confirmation, or they can't find it among their other emails. This reminder gives them what they need to leave the house and get in. Begin with anything that guests wouldn't expect, such as a closed entrance or a different room, because a surprise like that causes the most trouble in the morning.
+By Friday everyone's lost the confirmation. Lead with whatever would surprise them, like a locked front door, because a surprise is a lot worse at 9:50 with someone waiting in the car.
 
 :::copy Day-before reminder
-**Subject:** Tomorrow at [time]: use the [entrance]
+Subject: Tomorrow at 10, and use the side door
 
-Hi [First name],
+Hi [first name],
 
-We look forward to seeing you tomorrow at [time].
+See you tomorrow! Three things to know:
 
-**Getting in:** The main entrance is closed. Please use the [entrance] on [street].
-**Parking:** [location and walking time]
-**Public transport:** [line and stop]
-**When you arrive:** [what to do first, such as "Help yourself to coffee and take any seat."]
+The main entrance is closed for repairs. Come in by [Church Street], under the green sign.
 
-Here is the map: [link]
+Park at [place]. It's a four-minute walk. [The 12 bus] stops right outside.
 
-If you can't come, reply "can't make it" and we'll offer your place to someone on the waiting list.
+When you get here, there's coffee on the left. Help yourself and sit anywhere.
+
+Here's the map: [link]
+
+If you can't come, just reply "can't make it." We've got people waiting, and one of them will be very happy.
 
 [Your name]
 [Phone number]
 :::
 
-The line about arrival is easy to leave out, because it sounds obvious to you. It isn't obvious to a guest who comes alone and walks into a room full of strangers. If they know that there's coffee and they can sit anywhere, the first five minutes are easier.
+"There's coffee on the left, sit anywhere" sounds too obvious to write down. It isn't obvious to somebody coming alone who's about to walk into a room of 120 strangers. Now they know what to do with their hands for the first five minutes.
 
-The last paragraph helps you too. Some guests already know that they won't come, but they feel awkward about saying so. When it only takes a three-word reply, more of them tell you in advance, and you can give the place to someone who is waiting for it.
+And people who aren't coming usually know by Friday. They feel bad about it, so they say nothing. If all it takes is three words, many of them will tell you.
 
-### 3. Morning reminder
+### The morning
 
-Keep this one short. Guests will read it on their phone while they travel, so they only need the time, the entrance and a number to call.
+They'll read this at a red light, so keep it tiny.
 
 :::copy Morning reminder
-**Subject:** Today: doors open at [time]
+Subject: Today: doors open at 9:30
 
-Good morning [First name],
+Good morning [first name],
 
-Doors open at [time], and we start at [time]. Please use the [entrance].
+Doors open at 9:30 and we start at 10. Use the side door on [Church Street].
 
-If you're running late, you can still come in and take a seat at the back. If you can't find us, call [phone number].
-
-[Your name]
-:::
-
-The sentence about running late is for the guest whose train has just been canceled. Without it, they may assume that the door closes when the program starts, and turn around.
-
-Make sure someone is available to answer the phone number until everyone has arrived. On the day itself, a guest who is standing outside the wrong door won't write an email and wait for the answer.
-
-## How to record attendance
-
-When the event is over, two emails are still left in the plan, and each goes to a different group. One is for the people who came and the other is for the people who didn't, so you need to know who was there. The registration list can't tell you that. It only shows who intended to come.
-
-Assign one person to mark names on the guest list at the entrance, and update your contacts that evening or the next day:
-
-:::board
-title: Example attendance list
-columns: Guest | Attendance | Next email
-Theo Marsh | +Attended | Recap, June 17
-Priyanka Shah | +Attended | Recap, June 17
-Bram Visser | -Missed | Follow-up, June 14
-:::
-
-It's a small task, but it can only be done at the door, while people are walking in. Decide who does it before the event. If the step is skipped, Bram receives an email that thanks him for coming, along with photos of a day he missed.
-
-## Emails to send after an event
-
-The days after an event are a good time to write, because the guests still remember it. They're also the first step toward the next one. Someone who enjoyed the day and someone who had to miss it are both more likely to come back than a person who has never heard of you, as long as they hear from you while they still care.
-
-### 1. Follow-up for people who missed it
-
-It's easy to treat people who didn't show up as lost. But they were interested enough to sign up, and in this case to pay, so something must have come up. They're likely to consider the next date if you make it easy for them. Send them something useful from the event first.
-
-:::copy Missed event follow-up
-**Subject:** Materials from [event], and the next date
-
-Hi [First name],
-
-We missed you on [day], and we hope everything is all right.
-
-Here is [an exercise, the slides or the recording] from the event, so you can go through it at home: [link]
-
-The next [event] is on [date]. We'll write to you a week before registration opens to everyone, in case you'd like to join.
+Running late? Come in anyway, there are seats at the back. Can't find us? Call [phone number].
 
 [Your name]
-[Organization]
 :::
 
-Avoid phrases such as "you didn't attend" or "your seat was empty." They're accurate, but they sound like a complaint, and the reader may have spent that Saturday with a sick child. The template says "we missed you" and moves on to something they can use.
+"Come in anyway" is for the person whose train was just canceled. Without it, she'll picture everyone turning round to look at her, and go home.
 
-This email goes out on Monday, before the recap. The person has probably thought about the event over the weekend, and a friendly message early in the week settles the question of whether you're annoyed.
+Make sure somebody answers that phone until the last guest is in. It can't be the person setting up the projector.
 
-### 2. Recap for people who attended
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to get all ten of these drafted for your own event, with dates, before you open registration.
 
-Send this within a week, while the event is still easy to remember. For the workshop, Thursday leaves enough time to collect the photos and type up the notes.
+## One Job at the Door
+
+You need two different emails afterward, one for people who came and one for people who didn't. Your guest list can't tell you which is which. It only knows who meant to come.
+
+So give one person a list and a pen, and have them update your contacts that evening. It takes no time, but it can only be done while people are walking in. If nobody does it, the man who spent Saturday in the emergency room with his son gets an email thanking him for a wonderful day.
+
+## Emails After the Event
+
+### For the people who missed it
+
+They were keen enough to pay. Something came up. If you're nice about it, they're the easiest people in the world to invite next time.
+
+:::copy Missed event email
+Subject: The notes from Saturday, and the next date
+
+Hi [first name],
+
+We missed you on Saturday, and I hope everything's all right.
+
+Here are [the notes on getting a hive through the winter], so you've got the most useful part: [link]
+
+The next one is on [date]. We'll write to you a week before we tell everybody else.
+
+[Your name]
+[Your organization]
+:::
+
+Don't write "you didn't attend" or "your seat was empty." It's accurate, and it sounds like a letter from school.
+
+Send it on the Monday. They've been feeling guilty since Saturday, and this lets them off.
+
+### For the people who came
+
+Within a week, while they can still smell the smoke. Thursday gives you time to choose the photos and type up what was on the whiteboard.
 
 :::copy Event recap
-**Subject:** Notes and photos from [event]
+Subject: Notes and photos from Saturday
 
-Hi [First name],
+Hi [first name],
 
-Thank you for joining us on [day]. [One result from the event, such as "70 people finished a first draft."]
+Thank you for coming. [106 of us got through 14 loaves of bread, and only one person was stung.]
 
-Here are the notes, the photos and [anything else you promised]: [link]
+Here are the notes, the photos and [the list of plants everyone asked about]: [link]
 
-What is one thing we should change next time? Reply to this email with your answer. Last year a guest suggested [change], and we've done it since.
+One question. What's one thing we should do differently next time? Just reply. [Last year somebody asked for a longer lunch, and that's why you had time for a second helping.]
 
-The next [event] is on [date]. Registration opens to past guests first, on [date].
+The next one is on [date], and you'll hear about it a week before anyone else does.
 
 [Your name]
-[Organization]
+[Your organization]
 :::
 
-The recap asks one question instead of linking to a survey with twenty. A guest can answer it in a sentence from their phone, so more of them do. The example of a change you made tells them that someone reads the answers, which is what people doubt when they're asked for feedback.
+You could link to a survey with 20 questions. You'd get nine answers. If you ask one question and show them that last year's answer changed something, a lot more people will write back.
 
-The last paragraph prepares the next event. The people who receive this email will be the past guests who get the early announcement next time, and now they know to expect it.
+Check that the people in the photos are happy to be in them before you share.
 
-Before you share photos, check that the people in them have agreed.
+The last line is there for next year. These are the past guests who'll get your very first email, and now they're expecting it. If you'd like to keep them warm in between, a short email once a month does it, and we have [50 newsletter ideas](/blog/newsletter-ideas) for the months when nothing's happening.
 
-## How to adapt event emails for online events
+## If Your Event Is Online
 
-If your event is a webinar or an online class, you can keep the schedule. The emails still go out to people who are deciding, then to people who have registered, and then to people who came or didn't. The content changes, because an online guest has different things to worry about:
+The schedule stays the same. What people worry about changes.
 
-| | In-person event | Online event |
-|---|---|---|
-| Main concern | How to get there | Whether the link will work |
-| Include in every email | The address and entrance | The link, and the time with its time zone |
-| Last reminder | Early the same morning | One hour before, and again at the start |
-| Expected absences | Fewer when guests have paid | More, so offer a recording if you'll have one |
-| Follow-up | Notes and photos | The recording, with the most useful part marked |
+Nobody's looking for a side door. They're wondering whether the link will work, and whether 2 pm means their 2 pm. So put the link and the time zone in every single email. Move the last reminder much closer, to an hour before, and send one more as you start. An email at 7:30 about something at 2 is forgotten by lunch.
 
-The last reminder moves closer to the start because nobody has to travel. If the session starts at 2 pm, a reminder at 7:30 in the morning is forgotten by lunchtime. An hour before, the guest can still finish what they're doing, and at the start they only have to click.
+Expect more people not to show up, especially if it was free. If you're recording it, tell them that. And when you send it, don't only send the link to an hour of video. Say "start at 23:40, that's where she explains the mite thing." Hardly anyone will watch an hour. Plenty will watch four minutes, and some of them won't stop.
 
-The recording needs some care as well. A link to a full hour of video asks a lot of someone who has already missed the event once. Mark a specific time, such as 23:40, and explain what it covers. Few people watch a full hour, but many will watch a short section, and some of them will continue from there.
+## How Many Emails Is That, and What Does It Cost?
 
-## How many emails does an event take?
+Work this out before you choose a tool, since most of them charge by emails or by people. For the bee day, assuming it sells out and 14 people don't come:
 
-You'll need to know this before you choose a tool, because many of them charge by the number of emails or contacts. Go through the schedule and count the people who receive each one.
-
-In our example, the full list has 1,500 people, and 300 of them are past guests. All 80 places are sold, and 10 guests don't attend. The invitations get slightly smaller each time, because people who have registered are taken off the list:
-
-| Email | Recipients |
+| Email | People |
 |---|---|
-| Early announcement | 300 |
-| Invitation | 1,500 |
-| One reason to attend, after 52 registrations | 1,448 |
-| Last places, after 66 registrations | 1,434 |
-| **Four invitations** | **4,682** |
-| Four emails to 80 guests | 320 |
-| Two follow-ups, to 10 and 70 people | 80 |
-| **Total** | **5,082** |
+| Early word to past guests | 400 |
+| Invitation, after 40 have signed up | 1,960 |
+| One good reason, after 75 | 1,925 |
+| Last places, after 101 | 1,899 |
+| **Four invitations** | **6,184** |
+| Four emails to 120 guests | 480 |
+| Two follow-ups, to 14 and 106 people | 120 |
+| **Total** | **6,784** |
 
-:::chart
-title: Emails sent for one 80-person event
-unit:
-Four invitations: 4682
-Four guest emails: 320
-Two follow-ups: 80
-:::
+Nine out of ten are invitations. The ones that decide how Saturday goes, for people who've already paid you, come to 600 in all. So if you run out of time or money, drop an invitation. Don't drop the one about the side door.
 
-Nearly all of the emails are invitations. The guest emails and follow-ups together are only 400 of the 5,082, which makes them easy to treat as an afterthought. Yet they're the ones that decide how the day goes for the people who paid, and they add very little to the cost. If you're short of time, it makes more sense to drop one of the invitations than one of the reminders.
+## Planning the Emails in Claritia
 
-## How to plan event emails with Claritia
+[Claritia](/solutions/webinar) is our own product, and events are a good example of why we made it. You type a sentence, such as "beekeeping day, September 18, 120 places at $55, tell past guests first," and it drafts the emails, the posts and the sign-up form, and puts a date on each. You read them, change them and approve them. Nothing goes out until an owner has said yes.
 
-The difficulty we started with is one of timing. The guest emails get written last, in the busiest week. [Claritia](/solutions/webinar) is our agentic marketing platform for email, social posts and forms, and it lets you prepare the whole event at once, so the later emails are ready before registration opens.
-
-Here is how it works:
-
-1. **Describe the event** and its date in one sentence.
-2. **Review the plan.** Claritia drafts the emails, the social posts and the registration form, and gives each one a date.
-3. **Approve each piece.** Nothing goes out until an owner says yes.
-4. **Adjust the dates.** If the event moves, you can move the pieces on the calendar.
-
-This example shows a campaign for a restaurant tasting, with a form on Monday and the emails and posts after it. A workshop would look the same, only spread over more weeks:
+This one's a restaurant tasting that takes a week. An event with six weeks to fill looks the same, only longer:
 
 ![A five-day plan for a tasting in Claritia, with a form on Monday and emails and posts after it](/assets/blog/ui/ui-campaigns-calendar.webp)
 
-The confirmation and the reminders need different settings, and it's worth getting this right. The confirmation can be sent automatically when someone submits the form, because it depends on when that person registers. The reminders depend on the event, so schedule them for a fixed date. An automatic delay counts from the time of registration, so "two days later" is a different day for each guest, and only some of them would get the reminder on June 11.
+One setting is worth getting right, here or in any other tool. The confirmation should go out automatically when someone signs up. The reminders should be scheduled for a date. If you set up a reminder as "30 days after they register," each guest gets it on a different day, and hardly any of them on the Friday.
 
-### What it costs for one event
+On a paid plan the form can take the money through [Stripe](/integrations/stripe), [PayPal](/integrations/paypal) or [Square](/integrations/square), straight into your own account. Growth is $49 a month with 10,000 emails, so the bee day fits with room to spare. It runs from August 3 to September 23, which is two months, or $98. That's about 82 cents a guest.
 
-On a paid plan, the form can also take payments through [Stripe](/integrations/stripe), [PayPal](/integrations/paypal) or [Square](/integrations/square), and the money goes to your own account. The Growth plan costs $49 a month and includes 10,000 emails, which is more than the 5,082 in our count. The example event would need it for 2 months, from the announcement in April to the recap in June. That is $98, or about $1.23 for each of the 80 guests, out of a $40 ticket.
-
-There are some limits to know about:
-
-- Claritia isn't a ticketing service. It has no barcodes, numbered seats or ticket scanning.
-- Refunds are made in the payment tool, such as Stripe.
-- Confirmations are sent from your own domain on Pro ($149 a month) and higher plans. Invitations and reminders use your domain on every plan.
-- The free trial includes 1,000 emails. That covers the confirmations and reminders for a small event, but not invitations to 1,500 people.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to draft the confirmation and reminders for your next event. The trial lasts 30 days, and no card is needed.
+It isn't a ticketing service, so there are no barcodes, seat numbers or scanning, and refunds happen in Stripe or whichever one you use. Invitations and reminders go out from your own domain on every plan, but the automatic confirmation only does from Pro, at $149. The free trial has 1,000 emails in it and doesn't take payments. Use it to write everything, and pick a plan when you're ready to invite people.
 
 ## Conclusion
 
-Event emails work best when they're planned together. The invitation fills the room, and the emails after it decide whether the people in that room know where to go, what to bring and when the next one takes place.
+If you've only got an hour today, write the confirmation and the day-before email. You already know everything that goes in them, except maybe which door, and it's better to find that out now.
 
-Set the date, count backward to the first invitation, and write the confirmation and the reminders before you open registration. If you only have time for two of them, start with the confirmation and the day-before reminder, since they carry the details that every guest needs. You can write the later invitations while registration is running, once you've heard what people ask about.
+Then pick the date for the first invitation and open registration. The later invitations can wait until people have started asking questions, because the best one you'll write will probably be an answer to one of those.
 
-## FAQs about email marketing for events
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, no card needed, and get the whole schedule on a calendar while you're still in the good mood.
 
-### How far in advance should you send event invitations?
+## FAQ
 
-Send them 5 to 6 weeks ahead for a paid one-day event, and 2 to 3 weeks ahead for a short free one. If guests need to travel or take time off, allow several months.
+### How far in advance should I send event invitations?
 
-### How many reminder emails should you send before an event?
+About five to six weeks for a paid one-day event, and two to three for a short free one. Allow several months if people have to travel or take time off.
 
-Two are enough for most events: one the day before and one the same morning. Add another about 5 days ahead if guests need to choose a meal, prepare something or arrange transport.
+### How many reminders should I send before an event?
 
-### What should you say to people who didn't attend?
+Two for most events, one the day before and one that morning. Add one about five days ahead if people have to bring something or choose a meal.
 
-Tell them you missed them, share something useful from the event and give them the next date. Use the same message for free and paid events.
+### What's a good subject line for an event invitation?
 
-### What is a good subject line for an event invitation?
+The date and what people will do, like "September 18: a day with bees, and lunch." They'll know whether they're free and whether they're interested before they open it.
 
-Include the date and what guests will do. For example: "June 12: a day to write your short story." Readers can tell whether they're available and interested before they open it.
+### What do I say to people who didn't turn up?
 
-### Can you send event invitations to a bought email list?
+That you missed them, here's something useful from the day, and here's the next date. Say the same thing whether they paid or not.
 
-We don't recommend it. People who don't know you are likely to report the invitation as spam, which can stop your emails from reaching real guests. Ask past guests and partners to share the event instead.
+### Can I send invitations to a bought list?
 
-### What should you send guests between events?
-
-Send a short email about once a month, so the next invitation isn't the first message in a long time. Our list of [50 newsletter ideas](/blog/newsletter-ideas) can help you choose topics.
+Please don't. People who've never heard of you tend to report it as spam, and that can keep your emails from reaching the guests who have. Ask past guests and partners to pass it on.

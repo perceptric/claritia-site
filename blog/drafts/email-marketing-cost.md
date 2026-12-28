@@ -1,83 +1,51 @@
 ---
 title: How Much Does Email Marketing Cost? Prices by List Size (2027)
-description: Email marketing costs about $7 to $59 a month for 1,000 people and $31 to $109 for 5,000. Compare 13 tools by list size, then add time and help.
+description: Email marketing costs $7 to $59 a month for 1,000 people and $31 to $109 for 5,000, plus your time. Compare 13 tools by list size, and see full budgets.
 category: Email
 kind: email
 date: 2027-05-14
 ---
 
-For a small business, email marketing software costs about $7 to $59 a month for a list of 1,000 people, $31 to $109 for 5,000, and $46 to $400 for 25,000. If your list has fewer than 2,500 people, a few good tools are free.
+A man repairs accordions for a living. He has a thousand people on his mailing list, writes to them twice a month, and uses a free email tool. His email marketing costs him $1,440 a year.
 
-The software is only part of the cost, however. Someone has to decide what each email says, write it, design it and send it. In a small company that person is often the owner, and nobody records the hours. As the examples in this guide show, those hours usually cost more than the tool does. A budget that leaves them out will look low on paper, and it can lead you to choose a cheap tool that takes more of your time.
+We made him up, but the sum is real. Each email takes him two hours, because he likes to get it right and because the photo is never where he left it. That's 48 hours a year. At $30 an hour, he has spent $1,440 on something he'd tell you is free.
 
-This guide covers both parts. It compares 13 tools at three list sizes, explains why their prices differ so much, and shows which ones are free. It then shows how to put a value on your time, what outside help costs, and what the full budget looks like for three kinds of business.
+So there are two answers to what email marketing costs. One is the price of the software, which is the one everybody gives you, and we'll give it to you as well, for 13 tools at three list sizes. The other is the work, and for a small business it's usually the bigger number. If you're putting together a budget, you want both.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to spend fewer hours on each campaign, which is the part most budgets leave out.
+**Email marketing software costs about $7 to $59 a month for 1,000 people, $31 to $109 for 5,000 and $46 to $400 for 25,000.** With fewer than 2,500 people, a few good tools are free. On top of that comes the time it takes to write each email, or the price of somebody else writing it.
 
-## Key takeaways
+## What Email Marketing Software Costs by List Size
 
-- For 5,000 people, the tools we compared cost between $31 and $109 a month.
-- What a tool counts matters as much as its price. Some charge for people, some for emails, and one charges a flat rate.
-- Time is usually the larger cost. Four newsletters a month at three hours each is twelve hours, so put a value on those hours before you compare tools.
-- Most tools take 10% to 25% off if you pay for a year. Several have larger discounts for nonprofits.
-- The cheapest tool for 1,000 people isn't the cheapest for 25,000, so check the price at the size you expect to reach next year.
+We read these prices on each company's own site on December 22, 2026. They're monthly, in US dollars, before tax, and for the cheapest paid plan that sends newsletters. The last column is what the company counts to work out your bill, and we'll come back to that one.
 
-We collected these prices from the companies' own sites on December 22, 2026. Unless we say otherwise, they're monthly prices in US dollars, before tax.
-
-## How much does email marketing cost for 1,000, 5,000 and 25,000 contacts?
-
-The table shows the lowest paid plan that sends newsletters in each tool. It's sorted by the price for 5,000 people, and the last column shows what the company counts when it works out your bill:
-
-| Tool and plan | 1,000 | 5,000 | 25,000 | You're charged for |
+| Tool and plan | 1,000 people | 5,000 | 25,000 | You pay for |
 |---|---|---|---|---|
 | [Zoho Campaigns](https://www.zoho.com/campaigns/pricing.html) Standard | $7 | $31 | $86 | Contacts |
 | [EmailOctopus](https://emailoctopus.com/pricing) Pro | $13.50 | $31.50 | $94.50 | Subscribers |
-| [Flodesk](https://flodesk.com/pricing) Email | $46 | $46 | $46 | A flat rate |
+| [Flodesk](https://flodesk.com/pricing) Email | $46 | $46 | $46 | One flat price |
 | [Moosend](https://moosend.com/pricing/) Pro | $16 | $48 | $160 | Contacts |
 | [MailerLite](https://www.mailerlite.com/pricing) Comfort | $19 | $49 | $179 | Active subscribers |
 | [GetResponse](https://www.getresponse.com/pricing) Starter | $19 | $54 | $174 | Contacts |
-| [Claritia](/pricing) Growth, at four emails a month | $49 | $59 | $119 | Emails sent |
+| [Claritia](/pricing) Growth, four emails a month | $49 | $59 | $119 | Emails sent |
 | [AWeber](https://www.aweber.com/pricing.htm) Lite | $25 | $60 | $210 | Subscribers |
-| [Mailchimp](https://mailchimp.com/pricing/marketing/) Essentials | $26.50 | $75 | $270 | Contacts, including unsubscribed |
+| [Mailchimp](https://mailchimp.com/pricing/marketing/) Essentials | $26.50 | $75 | $270 | Contacts, unsubscribed ones too |
 | [Campaign Monitor](https://www.campaignmonitor.com/pricing/) Lite | $47 | $75 | $241 | Contacts |
 | [ActiveCampaign](https://www.activecampaign.com/pricing) Starter, billed yearly | $15 | $79 | $391 | Contacts |
 | [Klaviyo](https://www.klaviyo.com/pricing) Email | $30 | $100 | $400 | Active profiles |
 | [beehiiv](https://www.beehiiv.com/pricing) Lite | $59 | $109 | $199 | Subscribers |
 
-Two notes on the numbers. Mailchimp and Campaign Monitor don't have a price for exactly 1,000 people, so we used the next size up, which is 1,500 for Mailchimp and 2,500 for Campaign Monitor. ActiveCampaign's page shows yearly prices, which makes it look a little cheaper here than it would be if you paid by the month.
+A few of these need a word of explanation. Mailchimp and Campaign Monitor have no price for exactly 1,000 people, so you're seeing the next size up: 1,500 for Mailchimp, 2,500 for Campaign Monitor. ActiveCampaign only showed us yearly prices, which flatters it a little. Claritia is our own product.
 
-The order changes as the list grows. Zoho Campaigns costs the least for 1,000 people and for 5,000, but at 25,000 Flodesk is cheaper, because its price stays at $46 at every size. Klaviyo goes the other way. At 1,000 people it costs about the same as AWeber or Mailchimp, and at 25,000 it's the most expensive tool in the table. If you choose by today's price and your list grows quickly, you may have to move in a year.
+Read the table across as well as down. Klaviyo is $30 with a thousand people, close to what AWeber and Mailchimp ask, and with 25,000 it's the most expensive one here. Flodesk does the opposite. At the start it's one of the dearest and by the end it's the cheapest, because its price never moves. So look up the size you expect to be next year. Moving a list is a nuisance, and you'd rather not do it twice.
 
-The middle column is easier to compare as a chart. This is what each tool costs for 5,000 people:
+Two more didn't fit in the table:
 
-:::chart
-title: Monthly price for a list of 5,000 people
-unit: $
-pick: Claritia
-Zoho Campaigns: 31
-EmailOctopus: 31.50
-Flodesk: 46
-Moosend: 48
-MailerLite: 49
-GetResponse: 54
-Claritia: 59
-AWeber: 60
-Mailchimp: 75
-Campaign Monitor: 75
-Klaviyo: 100
-beehiiv: 109
-:::
+- **[Brevo](https://www.brevo.com/pricing/)** charges by the email. Its Standard plan is $18 a month for 5,000 emails, enough to write to a thousand people every week. The price for bigger volumes is on its page.
+- **[Shopify Messaging](https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/email/pricing)** is only for Shopify stores. The first 10,000 emails each month are free, then it's $1 per 1,000. A store that sends four emails to 5,000 people pays $10.
 
-Every price in the chart is for the lowest paid plan, billed monthly, as it was on December 22, 2026. Claritia, our own product, is priced for four emails a month to everyone on the list. ActiveCampaign isn't in the chart because its prices are for yearly billing.
+### What can you get for free?
 
-Two more tools are worth knowing about, but their prices depend on other things, so they don't fit in the table:
-
-- **[Brevo](https://www.brevo.com/pricing/)** charges by emails and not by people. Its Standard plan is $18 a month for 5,000 emails, which is enough to write to 1,000 people every week. Its page lists the prices for larger volumes.
-- **[Shopify Messaging](https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/email/pricing)** works only for Shopify stores. The first 10,000 emails each month are free, and after that every 1,000 cost $1. A store that writes to 5,000 people four times a month sends 20,000 emails and pays $10.
-
-## Is there free email marketing software?
-
-Yes. Several companies have a free plan with no end date, and three of them have room for a list of 1,000 people. The table is sorted by the number of people each plan allows:
+More than you might expect. These plans have no end date:
 
 | Free plan | People | Emails a month |
 |---|---|---|
@@ -88,159 +56,156 @@ Yes. Several companies have a free plan with no end date, and three of them have
 | MailerLite | 250 | 2,500 |
 | Mailchimp | 250 | 500 |
 
-Companies offer these plans because they hope you'll pay once your list has grown, so each one leaves something out. You'll usually see the company's logo in your emails, and some features are missing. The one to check first is automation, because it decides whether you can send a welcome email to each new subscriber without doing it by hand. Sender includes automation in its free plan, and beehiiv doesn't.
+Each one holds something back, and there's often a logo at the bottom of your emails. The thing to check is automation, because without it nobody gets a welcome email unless you're sitting there. Sender includes it for free and beehiiv doesn't.
 
-If you're new to email marketing, start with beehiiv, Sender or EmailOctopus on the free plan, even if you could afford to pay. After a few months, you'll know how often you write and which features you missed. That is a much better basis for choosing a paid plan than a list of features you haven't used yet.
+If you've never sent a newsletter, start on one of the top three, even if you have the money. In three months you'll know how often you really write and what you kept wishing it could do. Then you can shop properly.
 
-## Why do email marketing tools cost different amounts?
+## Why Is One Tool Three Times the Price of Another?
 
-At 5,000 people, the most expensive tool in our table costs more than three times as much as the cheapest. Part of the difference is in the features. Three other things often matter more, and you can check each of them before you sign up.
+With 5,000 people, the dearest tool in our table costs three and a half times what the cheapest does. Some of that is features. A lot of it comes down to three duller things, and you can check all of them in ten minutes.
 
 ### 1. How often you write
 
-Most tools charge by the number of people on your list, and some charge by the number of emails. With the same list, these can lead to very different bills.
+Most tools charge by the person. A few charge by the email. Say you have 10,000 people. Write to them once a month and you've sent 10,000 emails, which is very little for a tool that charges by the email. Write every day and you've sent 300,000, and the same tool is suddenly a bad idea.
 
-Take a list of 10,000 people. If you write to them once a month, you send 10,000 emails, and a tool that charges by emails will be cheap. If you write to them every day, you send 300,000, and the same tool becomes expensive. A tool that charges by people costs the same in both cases, as long as its plan allows that many emails.
+So if you have a big list and write to it now and then, pay by the email. A small list that hears from you every week is better off paying by the person. For a big list you write to constantly, look for a flat price or unlimited sending.
 
-### 2. Who gets counted
+### 2. Who they count
 
-Two tools can look at the same list and count a different number of people. Mailchimp includes everyone who has unsubscribed until you archive them. MailerLite doesn't count them at all.
+Mailchimp charges you for people who have unsubscribed, until you archive them. MailerLite doesn't count them at all. On a new list that's nothing. On one that's eight years old it could be a couple of thousand people, and a bigger plan.
 
-For a new list, this makes little difference. For a list that's several years old, hundreds or thousands of people may have unsubscribed, and counting them can move you up to a more expensive size.
+### 3. What's extra
 
-### 3. What isn't included in the price
+Logins, text messages, a sign-up form that isn't ugly, something to post on Instagram with. Flodesk's $46 is for one person. If three of you need to get in, it's the $99 plan. Write down everything you'd need for a normal month and price that.
 
-Text messages, extra logins, a tool for social posts and a form builder are often separate costs. Flodesk is a good example. Its $46 plan is for one login, so if three people need access, you'd need the $99 plan, which costs more than twice as much. Write down everything you need before you compare prices, and add up the total for each tool.
+## What Your Time Costs
 
-### Which way of paying suits you?
+Now for the accordion problem. You need two numbers.
 
-These three points lead to a simple way to narrow the choice. If you have a big list and write to it every few weeks, look at tools that charge by the email. If you write every week to a small list, choose one that charges by contact. If you have a large list and write to it constantly, look for a flat price or a plan with unlimited emails.
+The first is how long one email takes, from "we should send something" to pressing send. Count the photo, the subject line and the bit where you go and make coffee because you don't know how to start. If your guess is an hour, time one anyway.
 
-## How much does your time cost?
+The second is what an hour is worth. If an employee writes it, that's easy. If it's you, use what you'd earn doing your actual job.
 
-Time belongs in the budget even though nobody sends you a bill for it. An hour spent on a newsletter is an hour you can't spend on customers, and if an employee writes it, you're paying for that hour directly.
+Here's a month with four emails:
 
-To work it out, you need two numbers. The first is how long one email takes, from the first idea until you press send. Include the time you spend looking for a photo and deciding on the subject line, because those parts are easy to leave out. The second is what an hour of that person's time is worth. The table assumes four emails a month:
-
-| Hours for each email | At $30 an hour | At $50 an hour |
+| Each email takes | At $30 an hour | At $50 an hour |
 |---|---|---|
-| 1 | $120 a month | $200 a month |
-| 2 | $240 a month | $400 a month |
-| 3 | $360 a month | $600 a month |
-| 4 | $480 a month | $800 a month |
+| 1 hour | $120 | $200 |
+| 2 hours | $240 | $400 |
+| 3 hours | $360 | $600 |
+| 4 hours | $480 | $800 |
 
-These are examples, and you should use your own numbers. But compare them with the software prices above. At 5,000 people, moving from a $75 tool to a $49 one saves $26 a month. If the cheaper tool makes each email take an hour longer, you lose four hours, which is $120 at the lower rate. The change that looked like a saving costs you $94 a month.
+Put that next to the software prices and it changes how you shop. With 5,000 people, moving from a $75 tool to a $49 one saves you $26 a month. If the cheaper one is clumsy and every email takes an hour longer, you've lost four hours, worth $120. Your saving has cost you $94.
 
-The same reasoning can lead you to the cheaper tool. If you enjoy writing and an email takes you 45 minutes, there isn't much time to save. A simple, inexpensive tool is all you need, and paying more for one that promises to save time would be a waste.
+It works the other way too. If you like writing and you're done in 45 minutes, there's hardly any time left to save. Get the cheap tool and don't let anyone sell you a clever one.
 
-## What does it cost to get help with email marketing?
+## What It Costs to Have Someone Help
 
-If you don't have the time or don't want to do it yourself, you can pay someone to do part of the work. The options range from free to a few thousand dollars, and they cover different parts of the job:
+You can pay to make some of those hours go away. How much depends on which ones.
 
-- **Help that comes with your plan.** Some companies help you get started at no extra cost. AWeber moves your account over for free, and Mailchimp's Standard plan includes one onboarding session. This is enough if you only need help with the move.
-- **A one-time setup.** AWeber's team can also build your template, landing pages, form and welcome emails for you. The full setup costs $599, plus the plan. After that, you write the newsletters yourself.
-- **A required setup.** Some larger systems charge for onboarding whether you want it or not. HubSpot's Marketing Hub Professional costs $890 a month, with a one-time fee of $3,000. It does far more than email, but the fee is easy to miss when you first look at the price.
-- **A freelancer or an agency.** They can take over the writing too. Prices vary so much that we can't give you a useful number. Ask for two quotes, one for each email and one for each month, and find out who writes, who designs and who checks the results. Our guide to [outsourcing email marketing](/blog/outsource-email-marketing) lists what to ask before you sign.
+**Moving in.** Sometimes it's free. AWeber will move your account over at no charge, and Mailchimp's Standard plan comes with one onboarding session.
 
-Even with outside help, some of your own time remains. Someone still has to explain what's new, answer questions and approve each email, so leave some hours in the budget for that.
+**Setting it up.** AWeber's team will also build your template, landing pages, form and welcome emails. The fee is normally $599, plus the plan (it was on sale for $79 when we looked, with no end date shown). After that the newsletters are your job.
 
-## Examples of email marketing budgets
+**Setup you can't say no to.** Some bigger systems charge for it whether you want it or not. HubSpot's Marketing Hub Professional is $890 a month and comes with a required $3,000 onboarding fee. It does far more than email. Still, it's a surprise if you only looked at the monthly price.
 
-These three businesses are made up, and the software prices are real. They show how the two parts of the cost add up at different sizes. We've valued time at $30 an hour in all three:
+**Someone to write it.** A freelancer or an agency can take over the whole thing. We won't give you an average, because we couldn't find one we'd trust. Ask two people for a price per email and a price per month, and ask who writes, who designs and who checks. There's a list of questions in our guide to [outsourcing email marketing](/blog/outsource-email-marketing).
 
-| | Flower shop | Brewery | Outdoor gear store |
+Leave an hour or two of your own in the budget either way. Somebody has to tell them what's new, and somebody has to read it before it goes out.
+
+## Three Email Marketing Budgets, Added Up
+
+The accordion man has company. Here are two more invented businesses, with real software prices and time at $30 an hour:
+
+| | Accordion repairs | Ice rink | Online bird food shop |
 |---|---|---|---|
 | People on the list | 1,000 | 5,000 | 25,000 |
 | Emails a month | 2 | 4 | 4 |
-| Hours for each email | 2 | 3 | 3 |
-| Tool | EmailOctopus, free plan | MailerLite Comfort | Klaviyo Email |
-| Software for a year | $0 | $588 | $4,800 |
-| Time for a year | $1,440 | $4,320 | $4,320 |
-| **Total** | **$1,440** | **$4,908** | **$9,120** |
+| Hours for each | 2 | 3 | 3 |
+| Tool | EmailOctopus, free | MailerLite Comfort, $49 | Klaviyo Email, $400 |
+| Software, a year | $0 | $588 | $4,800 |
+| Time, a year | $1,440 | $4,320 | $4,320 |
+| **Total, a year** | **$1,440** | **$4,908** | **$9,120** |
 
-**The flower shop** pays nothing for software, and its email marketing still costs $1,440 a year. The owner spends four hours a month on it. A cheaper tool can't help, because there's nothing left to save on the tool. The only ways to spend less are to write faster or to write less often.
+:::chart
+title: Where a year of email money goes
+series: Time | Software
+Accordion repairs: 1440 | 0
+Ice rink: 4320 | 588
+Bird food shop: 4320 | 4800
+:::
 
-**The brewery** pays $49 a month for its tool, which is about 12% of its total cost. If it found a tool for half the price, it would save about $294 a year. If it cut each email from three hours to two, it would save 48 hours, or $1,440. That is why it should look at the way it works before it looks at other tools.
+**The accordion repairer** can't save anything on software, because there's nothing there. He can write faster, or write once a month. Half as many emails would save him $720.
 
-**The outdoor gear store** is different. Its list is five times as large as the brewery's, but writing an email takes the same three hours whether 5,000 people receive it or 25,000. So the time stays the same while the software grows, and here the software is the larger half. This is the business that gains most from comparing prices. If it doesn't need Klaviyo's store automations and texts, Zoho Campaigns would cost $1,032 a year and Claritia $1,428, instead of $4,800.
+**The ice rink** pays $49 a month and might feel it should shop around. Software is about 12% of what it spends. A tool at half the price would save $294 a year. Getting each email down from three hours to two would save 48 hours, or $1,440. It should be looking at how it makes its emails and leaving the tool alone.
 
-In general, the smaller your list, the more your time matters, and the larger your list, the more the tool does.
+**The bird food shop** is the one that should shop around. An email takes three hours to write whether 5,000 people get it or 25,000, so the time hasn't grown and the software has. If it lives on Klaviyo's automations, the $4,800 may be well spent. If it mostly sends a newsletter, the same year would cost $1,032 on Zoho Campaigns, $1,428 on Claritia or $552 on Flodesk.
 
-## How to reduce email marketing costs
+You can probably tell which of the three you are. With a small list, look after your hours. With a big one, look at the bill.
 
-You can lower both parts of the cost without doing less email marketing. The first two steps work for almost everyone, and the other two depend on your situation.
+## How to Spend Less on Email Marketing
 
-### 1. Keep only the people who still read your emails
+**Stop designing.** A surprising part of those three hours goes on where the photo sits and how round the button is. Decide it once, save the layout, and change only the words and the picture. Your readers won't get tired of it. They'll know where to look.
 
-Most tools charge for everyone on your list, including people who stopped reading years ago. Once or twice a year, write to the ones who haven't opened anything for a long time, ask whether they want to stay, and remove those who don't answer. The bill goes down if you drop to a smaller size, and a list of people who open your emails is also good for reaching the inbox.
+**Clear out the list once a year.** Write to the people who haven't opened anything in ages, ask if they'd like to stay, and take off the ones who don't answer. If that drops you to a smaller size, the bill goes down. Check that it really does, because some tools (Klaviyo, for one) don't move you down by themselves unless you turn that on. A list of people who open things is also good for reaching the inbox.
 
-### 2. Reuse one layout
+**Pay for a year, but not yet.** Most tools take something off for paying yearly. For Zoho Campaigns it's 25%, for Moosend and Claritia 20%, for GetResponse 18%, and for MailerLite and Campaign Monitor 10%. Go month by month until you're sure. A discount on the wrong tool isn't one.
 
-A large part of the time goes into design: where the photo goes, how wide the button is, which color the heading should be. Make those decisions once. Build one good newsletter layout, save it, and change only the words and pictures each time. Your readers will also learn where to find things.
+**Say so if you're a charity.** Some of these discounts are big:
 
-### 3. Pay for the year once you're sure
+| Tool | Off for nonprofits |
+|---|---|
+| GetResponse | 50%, on monthly plans |
+| MailerLite | 30%, instead of the yearly discount |
+| Moosend | 25%, on top of the yearly discount |
+| EmailOctopus | 20% |
+| Mailchimp | 15% |
+| Campaign Monitor | 15% |
 
-Paying yearly saves 10% to 25% with most tools that offer it. The risk is that you commit to the wrong tool, and a discount doesn't help if you leave in March. Pay by the month for the first two or three months, and change to yearly billing when you know the tool suits you.
+Zoho Campaigns, AWeber and Claritia don't show one, so ask.
 
-### 4. Ask about nonprofit prices
+## What Claritia Costs, and What It's For
 
-If you run a charity, ask every company on your list, because some discounts are large. These are the ones we found, next to the savings for yearly billing:
+By software price, [Claritia](/) is in the middle of that first table. With 1,000 people it's one of the more expensive ones, and with 25,000 one of the cheaper ones, because you pay for the emails you send and people are free.
 
-| Tool | Off for paying yearly | Off for nonprofits |
-|---|---|---|
-| Zoho Campaigns | 25% | Ask |
-| Moosend | 20% | 25%, on top of yearly |
-| GetResponse | 18% | 50% off monthly plans, for charities |
-| MailerLite | 10% | 30%, can't be combined |
-| EmailOctopus | About 10% | 20% |
-| Campaign Monitor | 10% | 15% |
-| Mailchimp | Ask sales | 15% |
-| Claritia | 20% | Ask |
-
-Check whether the two discounts can be used together. Moosend allows it, so a nonprofit that pays for the year gets both. MailerLite gives you only the larger one.
-
-## How much does Claritia cost for email marketing?
-
-[Claritia](/) is our agentic marketing platform for email, social posts, forms and campaigns. By software price alone, it's in the middle of the table. For 1,000 people it's one of the more expensive tools. For 25,000 it's one of the cheaper ones, because its price depends on the emails you send and there's no charge for contacts.
-
-What it's meant to reduce is the other part of the budget, which is time. You describe a campaign in one line, such as "Our summer lager is back on June 12." Claritia plans it, drafts the emails and the social posts for LinkedIn, Instagram, X and Facebook, and makes the sign-up form. It keeps notes on your brand, so the drafts use your tone. You read them, change what you like and approve them, and nothing goes out before that.
+We made it for the other half of the budget. You tell it what's going on in a line, "the rink reopens on October 3, early skaters get in for $5," and it plans the campaign and drafts the emails, the posts for LinkedIn, Instagram, X and Facebook, and the sign-up form. It keeps notes on how your business talks, so the drafts sound more like you. You fix them and approve them, and nothing goes out until you have.
 
 ![Claritia's saved notes for a coffee brand: its tone, its readers and its spring plans](/assets/blog/ui/ui-ai-notes.webp)
 
-Suppose this turned the brewery's three hours for each email into one. It would save eight hours a month, worth $240 at our example rate, and its software would cost $10 a month more than MailerLite. We can't promise you that result, because it depends on how much of each draft you rewrite. The best way to find out is to time yourself on one campaign during the 30-day trial.
+If that took the ice rink from three hours an email to one, it would save eight hours a month, worth $240, for $10 more than it pays MailerLite. We can't promise you it will. It depends on how much of a draft you rewrite, and some people rewrite all of it. Time yourself on one campaign during the trial and you'll know.
 
-For some businesses, it's the wrong choice. If you have a few hundred people on your list and enjoy writing to them, use a free plan. If your store depends on abandoned cart emails and text messages, Klaviyo or Omnisend will do more for you, and our [Klaviyo pricing guide](/blog/klaviyo-pricing) explains what the first of those costs.
+There are people who shouldn't buy it. If you have 300 readers and enjoy the writing, use something free. If your store depends on cart emails and texts, look at Klaviyo or Omnisend. We've gone through the first one's bill in our [Klaviyo pricing guide](/blog/klaviyo-pricing).
 
-## FAQs about email marketing costs
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and time one campaign from the first idea to pressing send.
+
+## Conclusion
+
+You need three numbers for a budget: how many people you'll have a year from now, how many emails you'll send a month, and how long one takes. The first two pick your row in the price table. The third tells you whether a cheaper tool would help at all.
+
+Start with the third, since it's the only one you can't look up. Set a timer when you begin your next newsletter, and don't stop it for coffee.
+
+## FAQ
 
 ### How much should a small business spend on email marketing?
 
-For a list of up to 5,000 people, plan on $0 to $60 a month for software. Then add the hours you spend on it, because for most small teams they cost more than the software.
+For up to 5,000 people, $0 to $60 a month for the software is reasonable. Add your hours, which will probably come to more.
 
 ### What's the cheapest email marketing service?
 
-Among the paid plans we compared, Zoho Campaigns is the cheapest for 1,000 and 5,000 people, and Flodesk is the cheapest for 25,000. With fewer than 2,500 people, you can use a free plan from beehiiv, Sender or EmailOctopus.
+Of the paid plans here, Zoho Campaigns for 1,000 or 5,000 people and Flodesk for 25,000. If you have fewer than 2,500, beehiiv, Sender and EmailOctopus have free plans that will hold you.
 
-### How much does it cost to send 10,000 marketing emails?
+### How much does it cost to send 10,000 emails?
 
-It depends on how the tool charges. With Zoho Campaigns, the $17 plan for 2,500 contacts covers it if you write to everyone four times. Shopify stores can send 10,000 emails a month for free. Claritia's Growth plan includes 10,000 for $49.
+It can be nothing. EmailOctopus and Sender both allow that on their free plans if your list is under 2,500, and Shopify stores get 10,000 a month free. Zoho Campaigns would be $17 for 2,500 people. Claritia's $49 plan includes 10,000 with no limit on people.
 
 ### How much does email marketing cost for 10,000 subscribers?
 
-Flodesk costs $46 a month, Zoho Campaigns $49, Claritia $79 at four emails a month, MailerLite $89, Mailchimp Essentials $110 and Klaviyo $150.
+EmailOctopus is $44.50 a month, Flodesk $46, Zoho Campaigns $49, Claritia $79 with four emails a month, MailerLite $89, Mailchimp Essentials $110 and Klaviyo $150.
 
-### Are there hidden costs in email marketing?
+### What are the hidden costs of email marketing?
 
-The common ones are extra logins, text messages, fees for going over a limit, and charges for people who have unsubscribed. Look for all four on the pricing page before you sign up.
+Extra logins, text messages, charges for going over a limit, and paying for people who have unsubscribed. Look for all four before you sign up.
 
-### Is it worth paying for email marketing?
+### Is email marketing worth the money?
 
-It usually is once a paid feature, such as a welcome email that sends itself, brings in more than the plan costs. Work out how many extra sales a month would cover the bill. If the answer is one, the decision is easy.
-
-## Get started with Claritia
-
-To set your own budget, write down three numbers: how many people you expect on your list a year from now, how many emails you'll send each month, and how many hours each one takes. The first two tell you which tools to compare, using the tables above. The third tells you whether to look for a cheaper tool or for one that saves you time.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and time yourself on one campaign from start to finish. The 30-day trial doesn't need a card.
-
-If you haven't sent a newsletter before, our guide to [email marketing for small businesses](/blog/email-marketing-for-small-business) explains the first steps.
+Work out how many extra sales a month would pay for it, time included. For the ice rink that's $409 a month. If its emails fill a couple of quiet Tuesdays, that may be all it takes. If you've never sent one, our guide to [email marketing for small businesses](/blog/email-marketing-for-small-business) will get you to the first.

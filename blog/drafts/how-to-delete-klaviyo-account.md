@@ -1,197 +1,188 @@
 ---
 title: How to Delete a Klaviyo Account Without Losing Data (2027)
-description: Delete a Klaviyo account safely, with a save-first checklist for profiles, suppressions, flows and reports, plus what happens to your Shopify connection.
+description: How to delete a Klaviyo account step by step, what its last-minute exports leave out, what happens in your Shopify store, and when canceling is enough.
 category: Email
 kind: switch
 logos: /assets/logos/klaviyo.png
 date: 2027-06-04
 ---
 
-To delete a Klaviyo account, an owner opens **Billing**, chooses **Close and delete account**, saves the exports that Klaviyo offers and types the account name to confirm. After you click **Close account**, you lose access immediately and Klaviyo starts to delete your data permanently.
+On one of the last screens before your Klaviyo account closes, it offers you four downloads: campaign results, flow results, profiles and templates. Take all four. Then have a think about what isn't on that screen.
 
-The deletion itself takes a few clicks. What needs more attention is the data. Klaviyo offers four exports before the account closes, but a store usually needs more than those four. The steps of your automated emails, for example, aren't among them, and once the account is closed there's nowhere to look them up. Many people only notice what is missing when they set up the next tool.
+Your flows aren't. You get the numbers, so you'll know that 212 people opened the second email. You won't know that it went out 20 days after the first one, or that it skipped anyone who'd already ordered again. That lives in Klaviyo and nowhere else, and it took somebody months to get right.
 
-This guide helps you decide whether you need to delete the account at all, since a cheaper option may do what you want. It then goes through everything to save first, explains what happens to your store, and gives the steps for closing the account and moving to another tool. Allow about an hour for the checklist before you close anything.
+After you click the button, you're locked out straight away and Klaviyo starts deleting. So the clicking is the short part of this guide. Most of it is about the hour before.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** if you need somewhere for your list and your emails to land before you close anything.
+**To delete a Klaviyo account, sign in as an owner, open Billing, choose "Close and delete account," save the exports, type the account name and click "Close account."** It can't be undone. If you only want the payments to stop, cancel your plan instead. You'll still be able to log in.
 
-## Key takeaways
+- Only someone with the Owner role can close the account.
+- Write down how your flows work before you do. No export includes it.
+- Save the people who opted out in a file of their own.
+- Closing the account cuts the connection to your store, but leaves bits of Klaviyo in your theme for you to clean up.
 
-- Only an account owner can close a Klaviyo account. Admins can cancel or downgrade.
-- The closing screen offers campaign analytics, flow analytics, profiles and templates. The steps inside your flows aren't on that list, so copy them yourself.
-- Save suppressed people, whom Klaviyo has been told to stop emailing, in a file of their own.
-- Closing the account also cuts the connection to your store. Remove Klaviyo's parts from the store itself afterward.
-- If the bill is the only problem, a free Klaviyo account keeps your history and costs nothing.
+## Do You Need to Delete It?
 
-## Should you delete, cancel or downgrade your Klaviyo account?
+A lot of people who search for this want one thing, which is no more bills. There are three ways to get that, and [Klaviyo's help page](https://help.klaviyo.com/hc/en-us/articles/1260805595309) treats them as separate choices. Only the last one is final.
 
-People who search for how to delete an account often want something else: they want the payments to stop. Deleting does stop them, but so do two other options that keep your data. Klaviyo treats the three as separate choices, and [its help page compares them](https://help.klaviyo.com/hc/en-us/articles/1260805595309). Only the last one can't be undone.
-
-| | Can you log in? | What still works | Choose it when |
+| | Can you still log in? | What works | Good if |
 |---|---|---|---|
-| Go down to free | Yes | Up to 250 active profiles and 500 emails a month | You might come back, or you want your old reports within reach |
-| Cancel all plans | Yes | No sending, no sign-up forms, no store connection | You've moved and want a few quiet weeks to check that nothing is missing |
-| Close the account | No | Nothing | You're sure, and you want the data gone |
+| Go down to the free plan | Yes | Up to 250 active profiles and 500 emails a month | You might come back, or like having old reports around |
+| Cancel all plans | Yes | No sending, no sign-up forms, no store connection | You've moved, and want a few weeks to notice what you forgot |
+| Close the account | No | Nothing | You're finished with it and want the data gone |
 
 [![Klaviyo's home page](/assets/blog/tools/klaviyo.webp)](https://www.klaviyo.com/)
 
-For most stores, we'd suggest canceling first and closing later. When you cancel, the charges stop, but you can still sign in. If you discover after two weeks that you forgot to copy the subject line of your best email, you can go back for it. After closing, you can't. Klaviyo doesn't promise to keep the data of a canceled account forever, though, so make your exports in either case.
+For most shops we'd cancel now and close later. The bills stop on either one. The difference is what happens two weeks from now, when you're trying to remember the subject line that everybody opened. If you canceled, you log in and look. Still do your exports first, because Klaviyo doesn't promise to keep a canceled account forever.
 
-Closing the account is the right choice when you want the data to be removed, for example because the store has shut down or because you no longer want a company to hold your customers' details.
+Close it when you really do want the data gone. The shop has shut, for example, or you'd rather not have your customers' details sitting with a company you don't use.
 
-There's one thing to know if you cancel and later reopen the account as a free one. Flows, which are Klaviyo's automated emails, go back to live by themselves if they were live before. Check them before you reactivate the account, or an old welcome series could start writing to people again.
+One odd thing about canceling. If you ever reopen the account on the free plan, flows that were live before go live again **by themselves**. Check them before you reactivate, or a welcome series from last year will start greeting people.
 
-## What to save before you delete a Klaviyo account
+## What to Save Before You Delete Klaviyo
 
-A Klaviyo account contains more than a list of addresses. It also holds the decisions you've made over the years: who should get which email, how long to wait, and which subject lines worked. The addresses are easy to export, and the decisions are what takes time to rebuild.
+Say you sell handmade soap on Shopify. You have 3,200 profiles, five flows and three years of campaigns. Here's what you'd want to take with you, and whether the closing screen gives it to you:
 
-We'll use a candle shop on Shopify as an example, with illustrative details. It has 3,200 profiles, five flows and three years of campaigns. This is what it would need to save before it closes the account:
-
-| Save this | Why you'll want it | Offered on the closing screen? |
+| What | Why you'll want it | On the closing screen? |
 |---|---|---|
-| All profiles, with every column | Names, sign-up dates, tastes, and whether each person agreed to email | Yes |
-| Suppressed profiles, as a separate file | These people must not be emailed from your next tool | Not named, so check |
-| Lists, plus the rules behind each segment | A segment's rule ("bought twice, none in 90 days") is worth more than the names in it | Not named |
-| Email templates | The words and pictures you paid for | Yes |
-| Each flow's steps, timing and filters | This is the part that takes longest to rebuild from memory | Only the numbers |
-| Campaign results | Your best subject lines, and a yardstick for the new tool | Yes |
-| Flow results | They show which emails earned their place | Yes |
-| Pop-up and sign-up form wording | You'll be rebuilding these too | Not named |
-| Past invoices | Your bookkeeper will ask | Not named |
+| All profiles, every column | Names, sign-up dates, who agreed to emails | Yes |
+| Suppressed profiles, separately | The people your next tool must never email | Not named, so check |
+| The rules behind your segments | "Bought twice, nothing in 90 days" is worth more than the names | Not named |
+| Email templates | Your words and pictures | Yes |
+| How each flow works | The slowest thing to rebuild from memory | **Only the results** |
+| Campaign and flow results | Your best subject lines, and something to compare with | Yes |
+| The wording on your pop-ups and forms | You'll be making these again | Not named |
+| Invoices | Your accountant will ask in January | Not named |
 
-The last column shows why the closing screen isn't enough. It covers the data that Klaviyo can put in a file, which is profiles, templates and results. Rules, forms and invoices aren't named there, so you have to collect them while you still have access.
+If you also use Klaviyo for reviews, texts or its help desk, there's data in those as well, and the help page doesn't say how it comes out. Ask support while you're still a customer.
 
-If you also use Klaviyo for reviews, texts or its help desk, those contain data as well. Klaviyo's article doesn't say how each of them is exported, so ask its support team before you close the account.
+Most of that list is just clicking. Two of them need care.
 
-Two items on the list are easy to get wrong, and they matter more than the others. The next two sections explain how to save them.
+### The flows
 
-### How to export suppressed profiles from Klaviyo
+Open each flow and write down what it does. It's dull and there's no way around it. This sheet makes it quicker. The answers are the soap shop's, so swap in your own:
 
-Suppressed profiles are people to whom Klaviyo won't send marketing. They unsubscribed, their address bounced, or you blocked them yourself. In Klaviyo they're harmless, because the software remembers not to write to them. In your next tool they're a risk, because it only knows what your file tells it.
-
-The problem starts when suppressed people and subscribers are in the same spreadsheet. On the day of the export, you know which rows are which. Six months later nobody does, someone imports the whole file, and a person who asked you to stop receives another email. Keep them in a separate file and name it clearly, so that the mistake can't happen.
-
-In Klaviyo, go to **Audience**, then **Profiles**, and open **View suppressed profiles**. Export that list if the page offers it. If you can't see how, look for a consent or suppression column in the full profile export and filter by it. Then compare the number of rows in your file with the number that Klaviyo shows. If they're roughly the same, you can continue. If they aren't, some people are missing from the file, and you should find out why while the account is still open.
-
-There's a legal reason to be careful as well. In the United States, a marketing email sent to someone who opted out can bring [a fine of up to $53,088](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) under the CAN-SPAM Act. Other countries have rules of their own, and a lawyer can tell you which ones apply to your customers.
-
-### How to save your Klaviyo flows
-
-A flow is a series of emails that sends itself after something happens, such as a first order. The exports on the closing screen include a flow's results, so you'll know how many people opened each email. They don't include the way it works: what starts it, how long it waits and who is left out. You have to write that down yourself.
-
-You can copy this sheet and fill in one for each flow. The answers here are from the candle shop:
-
-:::copy Flow sheet
-**Flow name:** Second candle reminder
+:::copy One sheet for each flow
+**Flow:** Time for a new bar
 
 **What starts it:** First order placed
 
-**Who is left out:** Anyone who has ordered again
+**Who's left out:** Anyone who has ordered again
 
-**Email 1:** 21 days later. Subject: "How's the first one burning?" Link to care tips.
+**Email 1:** 21 days later. Subject: "How's the soap?" Link to the page on making a bar last.
 
-**Email 2:** 20 days after that. Subject: "Running low?" Link to the refill page.
+**Email 2:** 20 days after that. Subject: "Down to the last sliver?" Link to the refill set.
 
-**Discounts used:** None
+**Discount:** None
 
-**Best result so far:** Email 2 brings in most of the orders
+**What we know:** Email 2 brings in most of the orders
 :::
 
-The waiting times are the most valuable part. The candle shop didn't choose 41 days at random. It's roughly when a customer's first candle runs out, and it may have taken several attempts to find that. Without the sheet, the shop would have to start guessing again.
+The waiting times are the treasure here. Forty-one days is about how long a first bar lasts in this shop's customers' bathrooms, and nobody knew that at the start. They tried 30 days, then 60. If you lose the number, you get to find it out all over again.
 
-Take a screenshot of each flow's map as well, so you can check the order of the steps later. With five flows this is slow work, but it's the one part of the account that you can't download and can't look up afterward.
+Take a screenshot of the flow's map too, so you can see the order. Five flows is about half an hour's work.
 
-## What happens to your store when you delete Klaviyo
+### The people who said no
 
-Closing the account shuts off Klaviyo's integrations, so the store and Klaviyo stop exchanging data. Your orders and customers aren't affected. They were created in the store, and Klaviyo only worked with a copy, so they stay where they are.
+Klaviyo calls them suppressed profiles. They unsubscribed, or their address bounced, or you blocked them. While they're in Klaviyo they're no trouble, because it won't email them. In your next tool they're only names in a file, and it'll believe whatever that file says.
 
-What does need your attention is the parts that Klaviyo added to the store. They don't remove themselves, and customers may see the result:
+Go to **Audience**, then **Profiles**, and open **View suppressed profiles**. Export the list if the page lets you. If you can't see how, use the full profile export, look for a consent or suppression column, and filter by that.
 
-1. **The Klaviyo code in your theme.** On Shopify, the setup turns on a switch under **App embeds** in the theme settings. Turn it off, so that your pages don't load a script that no longer does anything.
-2. **Pop-ups and embedded forms.** Klaviyo's sign-up forms stop working when the account closes. Open your home page, footer and checkout on a phone, look for empty spaces, and put your new form there.
-3. **The app itself.** Remove it from your store's app list after the account is closed or canceled.
-4. **The next email tool.** Connect it after Klaviyo has been disconnected. Klaviyo gives [the same advice to stores that arrive from another tool](https://help.klaviyo.com/hc/en-us/articles/115005080407), because two email tools on one store can send "please confirm" emails to people who signed up long ago.
+Then compare the number of rows with the number Klaviyo shows. If you're missing a few hundred people, find them now, while you can still log in.
 
-The last point means that there will be a short gap. For a day or two, someone who wants to join your list may find no form, or a form that leads nowhere. You can't avoid it completely, but you can choose when it happens. Pick a quiet day, well away from a sale or a launch.
+Save it as its own file with a name nobody could misunderstand, like "DO NOT EMAIL, June 2027." A mixed file is fine today, when you remember what's in it. In December, somebody else will upload it for the holiday sale. In the US, an email to someone who opted out can cost [up to $53,088](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) under the CAN-SPAM Act, and other countries have their own rules.
 
-## How to delete a Klaviyo account
+## How to Delete a Klaviyo Account, Step by Step
 
-When everything on the list is saved and you've opened the files, you can close the account. The steps below work for accounts that pay by the month themselves. If your company is billed manually, has a contract longer than one month or shares billing with other accounts, contact Klaviyo's support team instead.
+These steps are for accounts that pay month to month by themselves. If you're billed manually, have a contract longer than a month or share billing with other accounts, contact Klaviyo's support.
 
-1. Sign in as an owner. Open the account menu and choose **Billing**.
-2. On a paid plan, go to the **Overview** tab and click **Cancel plan**, then select **Close and delete account** and continue. On a free or already canceled account, click **Close and delete account** directly.
+1. Sign in as an **owner**. Open the account menu and choose **Billing**.
+2. If you're on a paid plan, go to the **Overview** tab and click **Cancel plan**. Select **Close and delete account** and continue. If you're on the free plan or have already canceled, click **Close and delete account** directly.
 3. Choose a reason and continue.
-4. Request the exports. Wait until each one has finished, then save the files.
-5. **Open every file before you go on.** A download that stopped halfway looks normal in the folder, and you'd only find out when you need it.
+4. Request the exports. Wait for every one of them to finish, and save the files.
+5. **Stop and open each file.** A download that broke halfway looks perfectly normal in a folder. This is your last chance to get another one.
 6. Continue, and type the account name.
-7. Click **Close account**. You can't undo this step.
+7. Click **Close account**. That's it, and there's no way back.
 
-If you've already scheduled a cancellation, look for **Manage cancelation** on the same page. The option to close the account is there.
+Already scheduled a cancellation? Look for **Manage cancelation** on the same page. You'll find the option to close the account there.
 
-If you decide to cancel instead of closing, Klaviyo asks whether the plan should end at the end of the billing cycle or right away. You don't get a refund for the remaining days if you end it right away, so the end of the cycle is usually better. You've already paid for that time, and it gives you a few more days to check your exports.
+### If you're only canceling
 
-## Claritia vs Klaviyo pricing
+It's the same place: **Billing**, **Overview**, **Cancel plan**. Klaviyo asks whether to stop at the end of the billing cycle or right now. If you stop right now, you don't get anything back for the days that are left. So choose the end of the cycle, unless there's a reason not to. You've paid for those days, and you can spend them checking your files.
 
-If the price is why you're leaving, make sure that the next tool really costs less for your list. The first thing to check is your current bill. Klaviyo charges for active profiles, meaning everyone you can email, and that number often includes people who haven't responded for years. Removing them can bring you down to a cheaper plan, and our [guide to Klaviyo's prices](/blog/klaviyo-pricing) shows how to do it. If that makes the price acceptable, you don't have to move.
+## What Happens in Your Shopify Store
 
-If it doesn't, compare what you'd pay elsewhere. [Claritia](/integrations/shopify) is our own product, and it charges for the emails you send instead of the people you have. The table assumes that you write to everyone four times a month, with monthly billing:
+Your orders and customers are fine. They belong to the store, and Klaviyo only had a copy.
 
-| Active profiles | Klaviyo Email | Claritia, at four emails a month to everyone |
+What closing does is cut the connection. It doesn't tidy up after itself, though, so somebody has to walk round the shop:
+
+- **The code in your theme.** In Shopify's theme settings, under **App embeds**, there's a switch that Klaviyo's setup turned on. Turn it off, or every page keeps loading a script that does nothing.
+- **Pop-ups and forms.** Klaviyo's sign-up forms stop working. Open the home page, the footer and the checkout on your phone and look for a gap where one used to be.
+- **The app.** Remove it from your app list once the account is canceled or closed.
+- **The new tool.** Connect it after Klaviyo is disconnected. Klaviyo [says the same to stores coming the other way](https://help.klaviyo.com/hc/en-us/articles/115005080407), because with two email tools on one store, people who joined years ago can get a "please confirm" email out of nowhere.
+
+That does mean a day or so when nobody can join your list. You can't avoid it, but you can pick the day. A Tuesday in a slow month is good. The week before a sale isn't.
+
+## Moving to Another Tool First
+
+If you're going somewhere else, do as much of it as you can before anything is switched off. This order keeps the gap short and keeps the wrong people out:
+
+1. **Save everything** in the table above.
+2. **Block the suppressed people in the new tool.** In Claritia that's **Audiences**, then **Blocked addresses**, and you paste them in. Once they're blocked they get nothing, even if they turn up in another file by mistake.
+3. **Import the people who agreed to hear from you,** and only them.
+4. **Build your flows from the sheets** and leave them off. Start with the one that sells the most. For the soap shop that's the new bar.
+5. **On your quiet day, cancel Klaviyo.** Then connect the store to the new tool, put up the new forms and switch the flows on.
+6. **Send your first newsletter to a small group,** the people who bought most recently. They know you. If a link is broken, only a few of them see it. Send to more people next time.
+7. **Wait a month, then close the Klaviyo account.** Whatever you forgot to save will come up in those weeks.
+
+If you chose the end of the billing cycle, the quiet day is the day the cycle ends, so have the new flows ready by then.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to rebuild your best flow before you cancel anything.
+
+## Would Another Tool Really Cost Less?
+
+Check before you go to all this trouble. Klaviyo charges for active profiles, which is everyone you can email, including people who bought one bar of soap in 2023. Cleaning those out can put you on a smaller plan. Our [guide to Klaviyo's prices](/blog/klaviyo-pricing) shows how, and for some shops that's the end of it.
+
+[Claritia](/integrations/shopify) is our own product, and we charge for emails sent. This is what each costs with monthly billing, if you write to everybody four times a month:
+
+| Active profiles | Klaviyo Email | Claritia |
 |---|---|---|
 | 1,000 | $30 | $49 |
 | 2,500 | $60 | $49 |
 | 5,000 | $100 | $59 |
 | 10,000 | $150 | $79 |
 
-[Klaviyo's prices](https://www.klaviyo.com/pricing) were read on December 22, 2026. The candle shop has 3,200 people, so it would send 12,800 emails a month and pay $59 with us. A store with 1,000 profiles would pay more with us than it does now, so it has no financial reason to leave.
+[Klaviyo's prices](https://www.klaviyo.com/pricing) are from December 22, 2026. With 3,200 people, the soap shop would send 12,800 emails and pay us $59. With 1,000 it would pay us more than it pays Klaviyo, and we'd tell it to stay put.
 
-The price isn't the only difference. Klaviyo is the stronger tool for a store that depends on detailed customer data, down to who looked at which product. Claritia covers the more common cases. A new Shopify customer, an order or a checkout left unfinished for an hour can each start an email, and social posts and forms are part of the same plan. There's no trigger for product views, and texts need your own Twilio account. You can connect your store during the free trial and see how the emails start before you pay.
+Price isn't the whole story, either. Your flow sheets will tell you the rest. Read the line that says "What starts it." If it's a new customer, an order, or a Shopify checkout that somebody left for an hour, Claritia can do that, and it writes your social posts and forms as well. If it's "looked at a product three times," it can't, and Klaviyo is very good at that sort of thing. Texts need your own Twilio account with us.
 
 ![A Claritia workflow that welcomes new Shopify customers with three emails](/assets/blog/ui/ui-email-workflow.webp)
 
-If you open the flow sheets you've just filled in, you can see which of the two you need. When every flow starts with a sign-up, an order or an unfinished Shopify checkout, Claritia can run them. When an important one starts with a product view, it can't.
+If neither of us sounds right, there are more in our list of [Klaviyo alternatives](/blog/best-klaviyo-alternatives), sorted by the kind of store they suit. And [this page](/solutions/switch) shows how a move to Claritia works.
 
-## How to move from Klaviyo to another email tool
+## Conclusion
 
-The order of the steps matters more than the tool you've chosen. The aim is that nobody who opted out receives an email, and that your most valuable automated email is missing for as short a time as possible.
+Do one flow sheet today, for the flow that makes you the most money. You'll need it whether you cancel, delete or stay, and it's the only thing in the account that nobody can export for you.
 
-1. **Import the blocked people first.** In Claritia, open **Audiences**, then **Blocked addresses**, and paste in the emails from your suppressed file. Anyone on that list gets no email at all, so even if they're in another file by mistake, they're protected.
-2. **Import the people who agreed to hear from you.** Use the profile file with only subscribed people in it, and match its columns to the right fields.
-3. **Rebuild the flows.** Work from your sheets, and start with the one that brings in the most orders. For the candle shop, that is the reminder about the second candle.
-4. **Send to a small group.** Choose your most recent buyers for the first email. They know you and are the most likely to open it. If something is wrong with the design or the links, only a few people see it. After that, increase the number.
+After that, cancel, wait a month, and close it when you've stopped needing to look things up.
 
-Keep the Klaviyo account canceled but open while you do this. You can close it when all your flows are running in the new tool.
+## FAQ
 
-## FAQs about deleting a Klaviyo account
+### Can I get a deleted Klaviyo account back?
 
-### Can I recover a deleted Klaviyo account?
+Plan as if you can't. You lose access the moment you confirm, and the data is then deleted for good. If it was a mistake, contact Klaviyo right away, but its help page doesn't offer a way back.
 
-Assume that you can't. You lose access when you confirm, and the permanent deletion follows. If you closed an account by mistake, contact Klaviyo immediately, although its help page doesn't offer a way to get it back.
+### Will I get a refund for the rest of the month?
 
-### Will Klaviyo refund the rest of my month?
-
-Not if you cancel immediately. If you choose the end of the billing cycle, you can use the days you've paid for.
-
-### What's the difference between canceling and deleting Klaviyo?
-
-After canceling, you can still sign in, but sending stops. After deleting, you can't sign in, and your data is removed.
+No. If you cancel right away, the remaining days are gone. If you cancel at the end of the billing cycle, you get to use them.
 
 ### Does deleting Klaviyo delete my Shopify customers?
 
-No. Your customer records belong to the store, and closing an email tool doesn't remove them. It's still sensible to export your Shopify customer list before any large change.
+No, they're in your store. Exporting your customer list from Shopify first is still a sensible habit before any big change.
 
-### Can an employee delete a Klaviyo account for me?
+### Can someone on my team delete it for me?
 
-Only if they have the Owner role. An Admin can cancel plans or move the account to the free plan, so an owner has to be available for the final step.
+Only if they have the Owner role. An Admin can cancel plans or move the account to the free one.
 
-### How long should I wait before I delete my Klaviyo account?
+### What's the difference between canceling and deleting?
 
-We suggest one full month in the new tool. Anything you forgot to save tends to come up during those weeks, while you can still go back for it.
-
-## Get started with Claritia
-
-Start with the flow sheet, because it's the only part of the checklist that no export can do for you. Fill it in for your most important flow today. The others will go faster once you know where Klaviyo shows each setting.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days to rebuild that first flow, or see [how a switch works](/solutions/switch) before you begin.
-
-If you haven't decided where to go, our list of [Klaviyo alternatives](/blog/best-klaviyo-alternatives) compares eight tools by price and by the kind of store they suit.
+After canceling you can log in and look around, but nothing sends. After deleting you can't log in, and the data goes.

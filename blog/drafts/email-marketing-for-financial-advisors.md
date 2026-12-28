@@ -1,340 +1,286 @@
 ---
 title: Email Marketing for Financial Advisors: Ideas and Examples (2027)
-description: Learn how to plan client emails that pass compliance review. Includes a request to send compliance, 3 email templates and a 12-month calendar with review dates.
+description: Client emails that get through compliance: seven questions to ask first, 3 templates, ideas for every month and the date to submit each draft for review.
 category: Email
 kind: email
 date: 2027-04-19
 ---
 
-Email marketing for financial advisors is the use of planned emails to stay in touch with clients between meetings and to reach people who aren't clients yet. Typical emails include review reminders, notes about tax paperwork, and reassurance when markets fall.
+Markets open badly, and by 9:40 your phone has started. By noon you've talked to eleven clients. You're good at this. You ask how they are, you remind them what the plan is for, and they hang up calmer than they called.
 
-Many clients only hear from their advisor around a review. In the months between, they still have questions. They wonder which tax form is missing, or whether they should do something about the news they saw this morning. A short email at the right moment answers the question before they have to call, and it reminds them that someone is looking after their plan.
+You have 210 client households. So that's 199 you haven't heard from, and some of them are looking at a sell button right now.
 
-The difficult part is approval. Many firms require compliance to review an email before it goes out, and that can take days. For an ordinary newsletter, a delay does little harm. But when markets drop and clients start calling, an email that is approved the following week arrives after the worry has passed or, worse, after a client has already made a hasty decision.
+You could write to all of them. You do, in fact, and it's a good email. Then it goes to compliance, and it comes back approved the following Wednesday, with two small edits, when everybody's talking about something else.
 
-This guide explains how to agree on the rules with your compliance team first, and then prepare a year of emails far enough ahead that the review no longer holds you up. It includes a list of questions to send to compliance, 3 client email templates and a 12-month calendar that shows when each draft should be submitted.
+That's email marketing for financial advisors in one story. Knowing what to say is the easy part. Getting it said in time is where it falls apart, and the way around that is to write and approve nearly everything before you need it.
 
-## Key takeaways
+To start email marketing as a financial advisor, get the rules from your compliance team in writing, then plan about one email a month and submit each draft well ahead of its date. Stick to emails that explain or remind, because they're usually the easiest to approve. And have one email for a falling market approved and ready today.
 
-- Ask your compliance team for the rules in writing before you draft anything.
-- Allow about 10 working days from first draft to send.
-- Start with emails that explain or remind. They are usually easier to approve than emails about markets or products.
-- Have a market downturn email approved in advance, so you can send it the same day.
-- Send about one email a month, plus a note before each annual review.
+- Allow about 10 working days from the first draft to the day it goes out.
+- Leave out returns, forecasts and product names unless compliance has said yes.
+- Keep account numbers and balances out of your email tool.
 
-## How to get compliance approval for your emails
+## Is a Newsletter an Advertisement?
 
-Contact compliance before you write anything or choose an email tool. It's tempting to do it the other way around and arrive with a finished newsletter, because a draft feels like progress. But your firm may have a list of approved tools, and it may require specific wording in every email. If you learn this after you've set everything up, you may have to start again.
+Often, yes, and it helps to know roughly why before you talk to compliance. In the US it depends on who your firm answers to.
 
-This guide doesn't quote rule numbers. We couldn't open the SEC and FINRA websites during our research, so check the current rules with your compliance team. Your firm's own policy may also be stricter than the regulation, and it takes priority over the advice here.
+**If it's a broker-dealer,** the number to know is 25. Under [FINRA's Rule 2210](https://www.finra.org/rules-guidance/rulebooks/finra-rules/2210), a message that goes to more than 25 retail investors within 30 days counts as a retail communication, and in most cases a principal of the firm has to approve it before you use it. Send the same thing to 25 people or fewer and it's correspondence, which the firm supervises but doesn't have to approve first. Your newsletter goes to 210 households. It's not correspondence.
 
-### Step 1. Send your questions to compliance
+**If it's a registered investment adviser,** the SEC's [marketing rule](https://www.sec.gov/resources-small-businesses/small-business-compliance-guides/investment-adviser-marketing) is the one to read. Client testimonials are allowed, but only with certain disclosures next to them, such as whether the person is a client and whether they were paid. You also have to keep a copy of every advertisement you send.
 
-A request such as "Can I email my clients?" is hard to answer, because the person reading it doesn't know what you plan to write or how often. Specific questions are easier. They also show compliance that you intend to follow the process, which is a good way to begin a working relationship that will last for as long as you send emails.
+That's the outline and not legal advice. Your firm may be a good deal stricter than either, and where this guide and your compliance team disagree, they're right.
 
-This message covers most of what you need to know:
+## Start by Asking, Before You Pick a Tool
 
-:::copy Questions for compliance
-**Subject:** Questions before I start a client newsletter
+It's tempting to turn up at compliance with a finished newsletter. It feels like progress. But your firm may have a list of approved email tools, and yours might not be on it. It may want particular wording at the bottom of every email. Find that out after you've set everything up and you get to do it twice.
 
-Hi [Name],
+"Can I email my clients?" is a hard question to answer, though. The person reading it doesn't know if you mean a holiday card or stock tips. So be specific:
 
-I'd like to email clients once a month and send a short note before each annual review. I haven't written anything yet because I'd like to confirm the rules first.
+:::copy Seven questions for compliance
+Subject: Before I start emailing clients
 
-1. Which emails do you need to approve? If I correct a typo after approval, do you need to see it again?
+Hi [name],
+
+I'd like to email my clients once a month, plus a short note before each annual review. I haven't written anything yet, because I'd like to know the rules first.
+
+1. Which emails do you need to approve? If I fix a typo afterwards, do you need to see it again?
 2. How many working days should I allow for a review?
-3. What disclosure wording is required, and where do you keep the current version?
+3. What disclosure wording do you need, and where's the current version kept?
 4. Is there a list of approved email tools?
-5. How should copies of each email and the replies be archived?
+5. How should we archive the emails and the replies?
 6. What may I say about markets, funds or past results, if anything?
-7. May I share client testimonials or reviews?
+7. May I use client testimonials or reviews?
 
-Short answers are fine. The topics I have in mind are meeting reminders, tax paperwork and how to reach us.
+Short answers are fine. I'm planning to write about meeting reminders, tax paperwork and how to reach us.
 
 Thank you,
 [Your name]
 :::
 
-The first five questions are about the process, and the last two are about content. Both matter, but the process questions are the ones that people forget to ask. If you don't know how replies should be archived, for example, you'll only find out when a client answers your first email with a question about their account.
+Number five is the one people forget. Then a client replies to the very first email with a question about their account, and nobody knows where that reply is supposed to go.
 
-### Step 2. Record the answers
+Put the answers in one document and write the date next to each. Policies change, and an answer from two years ago looks exactly like one from last week unless it has a date on it.
 
-Keep the answers in one document, with the date next to each one. You'll use it every time you write, and so will anyone who helps you. The date is there because policies change. An answer from two years ago may no longer be correct, and without a date you can't tell how old it is.
+You probably won't get all seven back at once. "Four working days" is quick to say. What you may write about markets might need a meeting. That's fine. Leave the open topics alone for now and start on the ones that are clear, such as paperwork and office hours.
 
-You may not get every answer at once. Compliance may know immediately how long a review takes, while a question about market comments may need a discussion on their side. If a question hasn't been answered, don't write about that topic yet.
+## How Long One Email Really Takes
 
-We'll use one example through the rest of this guide, a sample practice with 210 client households. After the first week, its document looks like this:
-
-:::board
-title: Compliance answers after the first week
-columns: Question | Answer | Status
-Working days to allow | Four | +Answered
-Approved tools | On the approved list | +Answered
-Copies for the archive | Forward each one to records | +Answered
-What we may say about markets | None yet | -Ask again
-Client testimonials | None yet | -Ask again
-pop: lock | Two topics on hold | Until compliance replies
-:::
-
-Two of the answers are still missing, but the advisor doesn't have to wait for them. The three that arrived are enough to begin writing about paperwork, contact details and office hours, because none of those subjects involve a comment on markets or a client's opinion. The other two topics can follow when the replies come in.
-
-### Step 3. Plan the review time
-
-Once you know how long a review takes, you can work out when to start each email. The review itself is only part of the time. Someone also has to write the draft, make the changes that compliance asks for, and archive a copy at the end.
-
-We suggest allowing about 10 working days for each email, which is two weeks. Your firm may be faster or slower, but the steps are similar:
+The review is only the middle of it. Somebody has to write the thing, somebody has to make the edits, and a copy has to be filed. If compliance needs four working days, the whole trip looks like this:
 
 | Working day | What happens |
 |---|---|
-| 1 | Write the email and note a source for every fact |
-| 2 | Ask a colleague to read it from a client's point of view |
-| 3 | Submit everything to compliance: subject line, preview text, body, images and the page behind each link |
-| 4 to 7 | Wait for the review, and don't change the draft |
-| 8 | Make the requested edits, and resubmit if the wording changed |
-| 9 | Receive the approval in writing |
-| 10 | Send the email and archive a copy the way your firm requires |
+| 1 | Write it, and note where each fact comes from |
+| 2 | A colleague reads it as if they were a client |
+| 3 | Submit all of it: subject line, preview text, body, images, and the page behind every link |
+| 4 to 7 | Compliance has it. Leave it alone |
+| 8 | Make the edits, and resubmit if the wording changed |
+| 9 | Get the approval in writing |
+| 10 | Send it, and archive a copy the way your firm wants |
 
-The note about sources on day 1 saves time on day 8. When compliance asks where a date or a figure comes from, you can answer immediately, and the email doesn't have to wait while you look for it.
+Two weeks, then. Two things make it three.
 
-Two mistakes can make this take longer than it should. The first is editing the draft while it is under review. It's natural to see a better sentence on day 5 and want to use it, but compliance is then approving a version that no longer exists, and the review has to begin again. Write the improvement down and add it on day 8 with the other edits. The second mistake is leaving out the subject line. It looks like a small detail, yet it's the one part of the email that every client will see, including those who never open it.
+The first is day five, when you think of a better opening sentence and put it in. Now compliance is approving an email that doesn't exist anymore. Write your better sentence on a piece of paper and wait for day eight.
 
-If you plan to send on the first of a month, this schedule means that you begin in the middle of the month before. The calendar later in this guide allows more time than that, so that a second round of edits doesn't move the send date.
+The second is leaving out the subject line because it's "just the subject line." It's the only part every client will see, including the ones who never open it.
 
-## Which emails are easiest to get approved?
+## What Gets Approved Quickly
 
-The review takes less time when there is less to question. A person in compliance reads your email and asks whether a client could be misled by it. If you write that a tax document arrives in January, that is a fact they can check. If you write that markets should recover by summer, nobody can check it, and a client could make a decision because of it.
+Put yourself in the reviewer's chair. They're reading your email and asking one thing: could a client be misled by this? "Your tax document should arrive in January" can be checked. "Markets should recover by summer" can't, and somebody could make a decision because of it.
 
-For this reason, emails that explain a process or remind clients of a date are usually the easiest to approve, and emails that comment on markets or mention a product usually take longer. The table below is our own general grouping, so confirm it with your compliance team:
+So this is roughly how it tends to go. It's our own sorting, and your team may see it differently.
 
 | Usually quicker | Usually slower | Best left out |
 |---|---|---|
-| What to bring to a meeting | Comments on current market events | Past returns, in text or in a chart |
-| When to expect certain documents | Client stories or testimonials | Predictions of any kind |
-| How to upload a document securely | Tax or estate topics | "Guaranteed," "safe" and "beat the market" |
-| What a term such as "beneficiary" means | Anything that names a product | Personal advice sent to a group |
+| What to bring to a meeting | Comments on today's markets | Past returns, in words or in a chart |
+| When certain documents arrive | Client stories and testimonials | Any kind of prediction |
+| How to send us a document safely | Tax and estate topics | "Guaranteed," "safe," "beat the market" |
+| What a word like "beneficiary" means | Anything that names a product | Personal advice, sent to a group |
 
-We recommend staying with the first column for the first six months. That may sound limiting, but these emails answer questions that clients have, and a client who has a meeting next week gets more from a list of what to bring than from an opinion about interest rates. They also give compliance time to get to know your work. When you submit something more complex later, the reviewer has already seen half a year of careful emails from you.
+We'd stay in the first column for six months. It sounds dull, and your clients won't find it dull. Someone with a review next Thursday would much rather know what to bring than what you think about interest rates. And your reviewer gets to know you as the person who sends sensible emails, which is a nice thing to be known for on the day you'd like to try something harder.
 
-The wording matters as much as the topic. The same subject can be easy or difficult to approve depending on how you phrase it:
+How you put it matters too. The same topic can go either way:
 
-:::compare
-left: Likely to need edits
-right: Easier to approve
-"Is your portfolio ready for what's next?" | "What to bring to your annual review"
-"How our clients got through a hard year" | "How to reach us when markets are down"
-"Cut your tax bill before December" | "Which tax documents to expect in January"
+- "Is your portfolio ready for what's next?" becomes "What to bring to your annual review."
+- "How our clients got through a hard year" becomes "How to reach us when markets are down."
+- "Cut your tax bill before December" becomes "Which tax documents to expect in January."
+
+The first ones all hint at something: that trouble's coming, that your clients did well, that the reader will pay less. The second ones say what's in the email.
+
+## Three Emails to Have Ready
+
+Every template here needs your firm's own disclosure at the bottom. We've left a space for it.
+
+### 1. When Markets Fall
+
+Write this one first, even though you hope not to use it. It doesn't say how far markets fell or why, so it'll be true on whatever day you need it. It makes no claim about what happens next. That's what lets you get it approved months ahead and send it the same afternoon.
+
+:::copy Email 1: When markets fall
+Subject: If you're worried about the markets this week
+
+Hi [first name],
+
+Markets have fallen this week, and you may be wondering what it means for you.
+
+I can't tell you what will happen next. What I can do is go through your plan with you: when you'll need the money, and whether anything in your life has changed since we last spoke.
+
+Please call me before you decide anything. I've kept [day] and [day] afternoon free for clients. My number is [number].
+
+Please don't email instructions to buy or sell. I might not see them in time, and we can't act on them that way.
+
+[Your name]
+[Your firm's required wording]
 :::
 
-Each phrase on the left makes a promise or suggests a result. The first implies that something is coming, the second that your clients did well, and the third that the reader will pay less tax. The phrases on the right only say what the email contains. They also happen to be more useful to the client, who can see from the subject line whether they need to open the message today.
+You'll want to add a line about how markets have done after other falls. It would comfort people. It's also a statement about performance, and that puts the email in a different pile. Ask compliance. If they say no, the email does its job without it.
 
-## 3 email templates for financial advisors
+Don't cut the part about instructions. "Please sell everything," sent at 2:15 to someone who's in meetings until five, is a bad afternoon for both of you.
 
-The three templates below cover the situations that come up in every practice: a review is due, markets have fallen, or a client's life has changed. All of them stay with facts and practical information, for the reasons in the previous section.
+Note the day it was approved and look at it again every six months, in case the required wording has changed. And when you do send it, clear your calendar. If you tell 210 households to call you and they get voicemail, you've made it worse.
 
-Replace the text in brackets, and add your firm's required disclosure at the end of each email. We've left a space for it because the wording is different at every firm.
+### 2. Before the Annual Review
 
-### 1. Annual review reminder
+Too many reviews go like this: the client sits down, says "oh, was I supposed to bring something?", and you spend forty minutes finding out what's changed. Send this two weeks before, and you can spend those forty minutes on what to do about it.
 
-An annual review is often less useful than it could be, because the client arrives without the papers. Part of the meeting is then spent establishing what has changed, and there is less time to discuss what to do about it. This email moves that work to the weeks before the meeting. Send it two weeks ahead, so clients have time to look for their documents.
+:::copy Email 2: Before the annual review
+Subject: Your annual review on [date]: what to bring
 
-:::copy Annual review reminder
-**Subject:** Your annual review on [date]: what to bring
-**Preview:** Four things to prepare before we meet.
+Hi [first name],
 
-Hi [First name],
-
-Our annual review is on [day, date] at [time]. To make the best use of our time, please look for the following before the meeting:
+We're meeting on [day, date] at [time]. Before then, could you look for these four things?
 
 - Any letters since last year from an employer, a pension provider or an insurer
-- An estimate of what you spend in a month
-- Changes in your family, such as a move, a marriage or a death
-- The name of someone we may contact if we can't reach you
+- A rough idea of what you spend in a month
+- Any changes in the family, like a move, a marriage or a death
+- The name of someone we can contact if we can't reach you
 
-You can bring the documents with you or use our secure upload page. Please don't include account numbers in an email.
+Bring them along, or send them through our secure upload page: [link]. Please don't put account numbers in an email.
 
-**[Open the upload page]**
-
-Is there anything you would like to discuss first? Reply with one line, and I'll add it to the top of the agenda.
+Is there anything you'd like to talk about first? Reply with one line and I'll put it at the top.
 
 [Your name]
 [Your firm's required wording]
 :::
 
-The list is short on purpose. If you ask for ten documents, many clients will put the task off, and some will bring nothing at all. These four items tell you most of what may have changed since the last review.
+It's four things because ten would go on the kitchen counter and stay there.
 
-The question at the end often brings up topics you wouldn't have known about, such as a plan to help a child buy a home. A client may hesitate to raise this in the meeting if you've already started on the agenda, but it's easy to write one line in a reply.
+The last question earns its place. "We might help our daughter buy an apartment" is a hard thing to bring up when you're already on page three of the agenda, and an easy thing to type on a Sunday.
 
-This email is also a good candidate for a single approval. Only the name, date and time change from one client to the next, so the content that compliance cares about is always the same. Ask whether they can approve it once as a template. Otherwise, the sample practice would have to submit 210 nearly identical emails a year. The list you send it to doesn't need any account information either, only a name, an email address and a meeting date.
+Ask compliance if they'll approve this once, as a template, since only the name and the date change. Otherwise you'd be submitting 210 nearly identical emails a year, and nobody wants that, least of all them.
 
-### 2. Market downturn email
+### 3. Has Anything Changed?
 
-When markets fall sharply, clients want to know whether they should do something. Some will call you, and you can reassure them. The ones to think about are those who don't call, because they may decide by themselves. An email on the same day tells them that you're aware of the situation and that they can talk to you first.
+Your plan is built on what you knew about a client the day you wrote it. Then they have a baby. They won't think to tell you, because to them it's a baby and not a financial event. Twice a year, ask.
 
-It's also the email that is hardest to get approved in time, since the day you need it is the day you can't wait for a review. The solution is to write it now, in a way that doesn't depend on what happened. The template below doesn't say how much markets fell or why, so it's true whenever you send it. It offers a conversation and makes no claim about what will happen next.
+:::copy Email 3: Has anything changed?
+Subject: Has anything changed since we last spoke?
 
-:::copy Market downturn email
-**Subject:** If you're concerned about the markets this week
+Hi [first name],
 
-Hi [First name],
+When something changes at home, your plan may need to change too. Has any of this happened since we met?
 
-Markets have fallen this week, and you may have questions about what it means for you.
+There's a new baby in the family: [link]
+I'm changing jobs, or retiring: [link]
+We're buying or selling a home: [link]
+I'm caring for a parent: [link]
 
-I can't predict what will happen next. What I can do is review your plan with you. We would look at when you'll need the money and whether anything in your life has changed since we last spoke.
-
-Please call me before you make any decisions. I've kept [day] and [day] afternoon free for client calls. My number is [phone number].
-
-Please don't send instructions to buy or sell by email. I may not see them in time, and we can't act on them that way.
-
-[Your name]
-[Your firm's required wording]
-:::
-
-Many advisors would add a sentence about how markets have performed after earlier falls. It would be comforting, but it's a claim about performance, and that puts the email in a different category for review. Ask compliance whether you can include one. If the answer is no, the email still does its job without it.
-
-The paragraph about instructions protects both sides. A worried client may reply with "Please sell everything," and if you're in meetings all afternoon, that message sits unread while the client believes it has been handled.
-
-Get this email approved now, record the approval date and review it every six months so it still matches your firm's current wording. When you do send it, keep enough time free in your calendar to take the calls it brings in. An offer to talk that leads to voicemail would leave clients more worried than before.
-
-### 3. Life changes email
-
-A financial plan is based on what you knew about a client when you wrote it. A new baby, a new job or a move can make parts of it out of date, and clients don't always think to tell their advisor. They see these as family news, and the connection to their finances only becomes clear later. Send this email twice a year to find out.
-
-:::copy Life changes email
-**Subject:** Has anything changed since we last spoke?
-**Preview:** Choose an option, and we'll send you a checklist.
-
-Hi [First name],
-
-A change at home often means a change to your financial plan. Has one of these happened since our last meeting?
-
-**[There is a new baby in the family]**
-
-**[I'm changing jobs or retiring]**
-
-**[We're buying or selling a home]**
-
-**[I'm caring for a parent]**
-
-Choose one, and we'll send you a one-page list of things to consider. If your situation isn't listed here, please call me at [phone number].
+Pick one and we'll send you a one-page list of things to think about. If yours isn't here, just call me on [number].
 
 [Your name]
 [Your firm's required wording]
 :::
 
-The client only has to click, which is much less effort than writing an email about their private life. In return they get something useful, a one-page list for their situation. The four checklists contain general information and are the same for everyone, so compliance may only need to review each one once.
+One click is a lot easier than writing to your advisor about your private life. The four checklists are general and the same for everybody, so compliance may only have to look at each of them once.
 
-A click is also a good reason to call the client personally. Be careful about how you begin that conversation. When someone selects "I'm caring for a parent," start by asking how the family is doing, and discuss the checklist later. The client has told you something difficult, and a call that goes straight to paperwork would feel cold.
+Then pick up the phone. If someone clicked "I'm caring for a parent," ask how the family's doing, and leave the checklist for another day. Bear in mind that the click itself tells you something personal, so ask your firm how it should be stored before you send this.
 
-:::note Treat each click as personal information
-A click on one of these options tells you something about a client's family. Ask your firm how this information should be stored before you send the email.
-:::
+## Email Ideas for the Whole Year
 
-## A 12-month email calendar for financial advisors
+Once a month is enough for most practices. The column on the right is the one to put in your calendar.
 
-With the rules agreed and the templates ready, the remaining task is to spread the emails over the year. One email a month is enough for most practices. It keeps you in contact without asking for much of the client's time, and it gives compliance a small, predictable amount to review.
-
-The last column of this calendar is the one to plan around. It shows when to submit each draft, usually in the month before it goes out, so there is room for a second round of edits:
-
-| Send in | Email | Submit to compliance |
+| Send in | Email | Submit it in |
 |---|---|---|
 | January | Which tax documents to expect, and where to send them | Early December |
-| February | One term explained: beneficiary | January |
-| March | Life changes email | February |
-| Before each review | Annual review reminder | Once, as a template |
-| May | Introduction to the person who answers your phone | April |
-| July | How to recognize a fake email that claims to be from your firm | June |
-| September | Life changes email, second send | August |
-| October | A short checklist for the end of the year | September |
-| December | A thank-you note with your holiday hours | November |
-| When markets fall | Market downturn email | Now |
+| February | One word explained: beneficiary | January |
+| March | Has anything changed? | February |
+| May | Meet the person who answers our phone | April |
+| July | How to spot a fake email that says it's from us | June |
+| September | Has anything changed? (second time) | August |
+| October | A short list for the end of the year | September |
+| December | Thank you, and our holiday hours | November |
+| Before each review | What to bring | Once, as a template |
+| When markets fall | The email above | Now |
 
-The topics follow what clients are dealing with at that time of year. In January they start receiving tax documents and wonder whether they have all of them. In October there are still a few weeks to deal with anything that has to be finished before the year ends. An email about either subject in a different month would be correct, but fewer people would need it.
+April, June, August and November are empty. Fill them with a question a client asked you that month. If one person wasn't sure what a term meant, others probably aren't either, and they didn't like to say. A hundred and fifty words will do it. There are more starting points in our [newsletter ideas](/blog/newsletter-ideas).
 
-If you only have time for one of these, choose the July email about fake messages. Criminals can imitate an advisor's name in an email, and a client who receives an urgent request from "you" may act on it. List the things you will never ask for by email, such as a password or an urgent transfer, and tell clients to call you if they receive one. The email is useful to every client, whatever their plan looks like, and it helps protect your practice.
+If you only ever send one of these, send July's. People do pretend to be advisors by email, and a client who gets an urgent message from "you" may well do what it says. List what you'll never ask for by email, like a password or an urgent transfer, and tell them to call you if they get one. Every client can use it, whatever they've got with you.
 
-April, June, August and November are open. Use them to explain a term that came up in a recent client meeting, in about 150 words. If one client asked what a term means, others on your list are probably unsure too. You can find more topics in our list of [newsletter ideas](/blog/newsletter-ideas).
+You'll have several of these on the go at once, so keep a list with a name next to each one: who has it now, and when it's due. Otherwise the July email sits half written until July, because you thought your assistant had it.
 
-### Keep track of each draft
+## Writing to People Who Aren't Clients Yet
 
-At any time, you'll have several emails at different stages. One is approved and waiting for its date, another is with compliance, and a third is half written. A draft can easily stay unfinished when each person assumes that someone else has it. A simple list with a name next to each email prevents this. In mid-April, the sample practice's list looks like this:
+Someone who doesn't know you needs a reason to hand over an email address. "Subscribe to our newsletter" isn't much of one. "Book a free consultation" is generous, but look at it from their side: they'd have to discuss their money with a stranger.
 
-:::board
-title: Email drafts in mid-April
-columns: Email | Send date | Waiting for | Status
-Annual review reminder | Before each review | Nobody | +Approved
-Market downturn email | When needed | Nobody | +Approved
-Introduction to the phone team | May | Compliance | ~In review
-How to recognize a fake email | July | Advisor | #Draft
-pop: cal | Due June 1 | Submit the fake email draft
-:::
+A small local talk sits nicely in between. Call it "Questions to ask before you retire" and people can sit at the back, say nothing about themselves, and see how you explain things. Take names with a short form, send a reminder, and email the handout afterwards. That gives you an honest reason to write. Our guide to [email marketing for events](/blog/email-marketing-for-events) has the emails for before and after, and there's an [advisor callback form](/templates/finance-advisor-callback) for people who'd rather talk on the phone.
 
-The two emails without a fixed date are already approved, so the practice can use them at any moment. The May email is with compliance and there's nothing to do but wait. That leaves the July email as the only one that needs the advisor's attention, and there are still six weeks before it's due.
+Ask compliance about these separately. The rules for people who aren't clients may be different.
 
-### Emails for prospective clients
+## Before You Press Send
 
-Everything so far is for people who already know you. Someone who isn't a client yet needs a reason to share their email address, and "Subscribe to our newsletter" rarely gives them one. An offer of a free consultation is more valuable, but it asks a lot of a stranger, who has to discuss their money with someone they've never met.
+The email's approved, everybody relaxes, and this is when things slip through:
 
-A local event with a specific topic, such as "Questions to ask before you retire," is usually easier to accept. People can listen without revealing anything about themselves, and they see how you explain things before they decide whether to talk to you. Collect the names with a short form, send a reminder before the event and share the handout afterward. The handout gives you a natural reason to write to the people who came. Our guide to [email marketing for events](/blog/email-marketing-for-events) includes templates for each of these messages. For people who prefer to talk by phone, you can start with this [advisor callback form](/templates/finance-advisor-callback).
+- **Somebody on the list has died.** "Has anything changed?" arriving at that house is awful. Before every send, have the person who answers your phone look down the list. They usually hear first.
+- **The disclosure came along from last year's email.** Take it from the current version each time.
+- **You fixed a typo after the approval.** It may count as a new version. Ask.
+- **It'll be forwarded.** Write it so that it would be fine for a client's brother-in-law to read, because he will.
+- **There's too much in the list.** A name, an email address and a meeting month cover nearly everything here. Balances belong in your main system, where nobody can merge them into an email by accident.
 
-Ask compliance about these emails separately, because the approval process for prospective clients may be different from the one for existing clients.
+## Doing This in Claritia
 
-## Common mistakes to avoid
-
-Even with a good calendar, a few details can cause problems after the approval. Most of them happen between the review and the send, when the email seems to be finished.
-
-- **Emailing a client who has died.** An email that asks "Has anything changed?" would be painful for the family to read. Before every send, ask the person who answers your phone to check the list, because they usually hear this news first.
-- **Reusing an old disclosure.** When you copy last year's email, you also copy last year's required wording, and it may have changed since then. Take it from the current version each time.
-- **Editing an email after approval.** Correcting a typo feels harmless, but even a small change may count as a new version. Resubmit it or ask first. This is why the first question to compliance mentions typos.
-- **Forgetting that emails are forwarded.** A client may send your message to a relative or a friend. Write each one so it would be appropriate for someone who isn't a client.
-- **Storing too much data in the email tool.** A name, an email address and a meeting month are enough for most of these emails. Keep balances and account numbers in your main system, where they are protected and where nobody can add them to an email by accident.
-
-## How to draft and approve client emails with Claritia
-
-[Claritia](/solutions/consulting) is our agentic marketing platform for email, forms and social posts. It drafts an email from your description and then waits until a workspace owner approves it.
-
-That second part is why it can suit an advisor's process. Nothing goes out until the owner has seen the subject line, the recipients and the send time, and has said yes. Teammates are free and unlimited, so your compliance reviewer can have a login too. They can then read the actual email with its links, which is easier to judge than text pasted into a document.
+[Claritia](/solutions/consulting) is our own product, and it's an AI marketing platform for email, forms and social posts. You describe the email, it writes a draft, and then it stops. Nothing goes out until an owner of the workspace has seen the subject line, the recipients and the send time, and approved them.
 
 ![Claritia's approval card for an email, showing its subject, how many people get it and the send time](/assets/blog/ui/ui-ai-approval.webp)
 
-For a regulated firm, we recommend two additional steps:
+Teammates are free, so your reviewer can have a login and read the real email with its real links, which beats text pasted into a document. Two things we'd do at a regulated firm:
 
-1. **Approve in Claritia only after compliance has approved in writing.** The approval in Claritia releases the email. It doesn't replace your firm's own process, and the written approval is what you'll need if someone asks later.
-2. **Add the same instruction to every AI request:** "Use only the facts I've given you. No numbers, no forecasts, no promises." This keeps most drafts close to the first column of the table above. Check them carefully all the same, because AI can still add a claim, and never include client details in the request.
+- **Get compliance's yes in writing first, then approve in Claritia.** Our button releases the email. It doesn't replace your firm's process.
+- **Tell the AI what to leave out, every time.** "Use only the facts I've given you. No numbers, no forecasts, no promises." Then read the draft anyway, because AI can still slip a claim in. And never put a client's details in the request.
 
-There are also limits that may decide the question for you. Claritia isn't a compliance archive, and we make no claim that it meets your regulator's record-keeping rules, so your firm needs to archive copies in its own system. If your firm already has an approved email tool with archiving, we recommend that you use it. The templates and calendar in this guide work with any tool.
+Now the part that may settle it. Claritia isn't a compliance archive, and we don't claim that it meets your regulator's record-keeping rules, so you'd have to file copies in your own system. If your firm already has an approved tool with archiving, use that one. Everything in this guide works there too.
 
-If you do choose Claritia, the Growth plan costs $49 a month and includes 10,000 emails. An advisory practice needs far less than that. The sample practice, with 210 households and two emails a month, would use 420.
+If Claritia does fit, Growth is $49 a month with 10,000 emails (read on December 22, 2026). Two emails a month to 210 households is 420, so you won't be running out.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days and draft your annual review reminder as a first sample for compliance.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, and draft your annual review email as a first sample for compliance.
 
 ## Conclusion
 
-Most of the work in an advisor's email program happens before the first email. Once you know the rules and the review time, you can plan a year of useful messages and submit each one early enough that nobody has to hurry. The approval that once made email impractical becomes one more step in a schedule.
+Send the seven questions today. While you're waiting, fill in the falling-market email, because it's nearly done and it's the one you can't write on the day.
 
-Start by sending the seven questions to your compliance team. While you wait for the answers, prepare the market downturn email. The template makes no claim about markets, so there's little to change once compliance tells you what you may say. You can't know when you'll need it, so it should be the first one that you submit.
+After that it's a quiet sort of routine. In June you submit July. And the next time markets open badly, all 210 of them hear from you before lunch.
 
-## FAQs about email marketing for financial advisors
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and see an email wait for approval before you decide anything.
+
+## FAQ
 
 ### What should financial advisors write about in client emails?
 
-Write about what clients need to do or bring, what common terms mean and how to reach you when they have concerns. These topics are useful and don't require a comment on the markets, so they are usually easier to approve.
+What clients need to bring or do, what common terms mean, and how to reach you when they're worried. People find that useful, and since it doesn't comment on markets, it's usually easier to approve.
 
 ### Does compliance have to approve every email?
 
-Your firm decides this. The answer may depend on who receives the email and how many people it goes to. Ask for the policy in writing, and ask whether templates can be approved once.
+That's up to your firm. It may depend on who gets it and how many people do. Ask for the policy in writing, and ask if a template can be approved once.
 
-### How often should financial advisors email their clients?
+### How often should financial advisors email clients?
 
-About once a month, plus a reminder before each annual review. A regular schedule also tells compliance how much they'll have to review, and when.
+About once a month, plus a reminder before each annual review.
 
-### Can financial advisors mention investment performance in a newsletter?
+### Can financial advisors mention performance in a newsletter?
 
-Only if your compliance team has approved it. None of the templates in this guide include performance information.
+Only if your compliance team has approved it. None of the templates here mention it.
 
 ### Can financial advisors use AI to write client emails?
 
-Check your firm's policy first. If AI is allowed, give it general topics and never client details, and have someone who knows the rules review every draft.
+Check your firm's policy first. If it's allowed, give it general topics and never client details, and have someone who knows the rules read every draft.
 
 ### Do client emails need an unsubscribe link?
 
-Include one in any email that promotes your services. The US [CAN-SPAM guide](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) also requires your postal address and an accurate subject line. Your firm may have additional requirements.
+Put one in any email that promotes your services. In the US, the [CAN-SPAM guide](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) also asks for your postal address and an accurate subject line. Your firm may want more than that.
