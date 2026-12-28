@@ -12,7 +12,7 @@ file is the short version for the site. The tokens live at the top of `assets/si
 - **Type:** headlines (700 for the page title, 400 for the rest), card titles and prices are Corbel; body text and buttons are Aptos. Both are paid Microsoft fonts, so visitors without them see Mukta and Hanken Grotesk, the closest free ones. To show the real ones to everyone, add an Adobe Fonts kit with both. Labels, notes, dates and small print are IBM Plex Mono.
 - **Texture:** 7px dots, and green crosses that rise from the bottom of a section (`assets/art/plus-green.svg`, `plus-light.svg`). Never behind words.
 - **Shape:** cards and photos 6px, small tiles and tags 2 to 4px, buttons still pills. Cards that sit together share their lines.
-- App windows, templates and pictures keep the app's own look.
+- App windows, templates and pictures keep the app's own look. App windows wear the app's fonts, which are these same two. The logo, other companies' assistants, and customers' forms, pages and emails keep Inter or their own font.
 
 ## The look
 

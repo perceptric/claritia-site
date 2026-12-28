@@ -338,9 +338,10 @@ def seo_titles(p: dict) -> list:
 
 
 def fresh_shots(html: str) -> str:
-    """New addresses for the homepage screenshots: they were missing for part of 26 Dec 2026, and browsers were told to
-    remember that answer for a year."""
-    return re.sub(r'(/assets/blog/tools/[\w-]+\.webp)(?=")', r"\1?v=2", html)
+    """New addresses for the pictures of tools and of the app. The tools' were missing for part of 26 Dec 2026, and
+    browsers were told to remember that answer for a year. The app's were taken again on 28 Dec 2026. Raise the
+    number after taking either again."""
+    return re.sub(r'(/assets/blog/(?:tools/[\w-]+|ui/ui-[\w-]+)\.webp)(?=")', r"\1?v=2", html)
 
 
 def post_page(p: dict, others: list) -> str:

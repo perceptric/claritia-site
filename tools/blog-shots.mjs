@@ -89,6 +89,21 @@ if (mode === "tools") {
       }
       await page.close();
     }));
+    // Cards from /products/forms, by their title
+    const CARDS = { "Share": "forms-share", "Read from acme.com": "forms-read-from-acme-com", "Catering quote": "forms-catering-quote" };
+    const forms = await ctx.newPage();
+    await forms.goto(`http://localhost:${port}/products/forms/index.html`, { waitUntil: "load" });
+    await clean(forms);
+    for (const [title, name] of Object.entries(CARDS)) {
+      const png = path.join(TMP, name + ".png");
+      const card = forms.locator(".pd-card", { has: forms.locator(".pd-card__h", { hasText: title }) }).first();
+      await card.evaluate((e) => { document.body.replaceChildren(e); Object.assign(document.body.style, { display: "block", minHeight: "0", width: "659px", padding: "28px", background: "var(--bg)" }); });
+      await forms.waitForTimeout(300);
+      await forms.locator("body").screenshot({ path: png, timeout: 8000 });
+      webp(png, path.join(ROOT, "assets/blog/ui", `ui-${name}.webp`), 1374);
+      console.log(name);
+      await forms.reload({ waitUntil: "load" });
+    }
     const page = await ctx.newPage();
     await page.goto(`http://localhost:${port}/index.html`, { waitUntil: "load" });
     const scenes = ["campaign", "email", "social", "forms", "results"];

@@ -244,7 +244,7 @@ pop: pen | Two details from her form | The topic and the deadline
 
 In Claritia, each form submission can start an email workflow. It can send an email right away, wait a day, then take a different path depending on whether the lead clicked the booking link. It can also split by an answer, as this one does for a company that gives quotes:
 
-![A Claritia workflow that starts from a quote form, splits by team size and sends a different follow-up to each group](/assets/blog/ui/ui-forms-follow-up.webp)
+![A Claritia workflow that starts from a quote form, splits by team size, alerts the team in Slack about large teams and emails everyone else](/assets/blog/ui/ui-forms-follow-up.webp)
 
 Your own wording and wait times start on Growth. Two emails and one wait are enough to begin with.
 

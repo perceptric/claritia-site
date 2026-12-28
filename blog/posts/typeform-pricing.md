@@ -339,7 +339,7 @@ button: See full-day prices
 
 You build that reply as a workflow. A workflow can also branch on an answer, wait a few days and send a second email:
 
-![A Claritia workflow that starts from a form, branches on an answer and sends different follow-up emails](/assets/blog/ui/ui-forms-follow-up.webp)
+![A Claritia workflow that starts from a form, branches on an answer, waits two days on one side and sends a second email](/assets/blog/ui/ui-forms-follow-up.webp)
 
 Here is how the two compare at the same number of answers, billed yearly:
 

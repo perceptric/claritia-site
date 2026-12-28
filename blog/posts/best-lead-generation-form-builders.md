@@ -183,9 +183,9 @@ button: See signs we've installed
 pop: send | Sent at 10:05 | The team was on a job
 :::
 
-The next email can depend on what the lead told you. This workflow starts from a quote form, checks one answer and sends a different email on each side:
+What happens next can depend on what the lead told you. This workflow starts from a quote form and checks one answer. Large teams go to a list and a Slack alert, and everyone else gets a quote email and a second one two days later:
 
-![A Claritia workflow that starts from a quote form, checks one answer, and sends a different follow-up email on each side](/assets/blog/ui/ui-forms-follow-up.webp)
+![A Claritia workflow that starts from a quote form, checks one answer, and follows up differently on each side](/assets/blog/ui/ui-forms-follow-up.webp)
 
 The sign company could split by "What do you need?" and wait two days before asking whether the quote raised any questions. Setting your own wording and wait times needs Growth.
 

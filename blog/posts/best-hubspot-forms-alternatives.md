@@ -156,7 +156,7 @@ button: See what's included
 
 The warehouse should get a different message. A workflow can split on the number of people and send each lead down its own path:
 
-![A Claritia workflow that starts from a quote form and sends larger teams and smaller teams different emails](/assets/blog/ui/ui-forms-follow-up.webp)
+![A Claritia workflow that starts from a quote form and sends large teams to a list and a Slack alert, and smaller teams a series of emails](/assets/blog/ui/ui-forms-follow-up.webp)
 
 You can start a form from a sentence that describes it, from your website, or from one of 1,000 templates. Claritia drafts the emails in your brand's voice, and nothing goes out until you approve it.
 

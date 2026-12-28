@@ -42,8 +42,10 @@ html body .nav__panel { border-radius: var(--tx-r); }
 html body :is(.menu-head b, .sheet__label) { font-family: var(--mono); font-weight: 400; }
 
 /* ---------- Headlines ---------- */
-/* The logo, and pictures of the app and of other tools, keep Inter */
-html body :is(.k, .rw, .rc-st, .su-a, .ua, .pg-chat, .sp-win, .logo, .site-footer__word) { --font: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif; font-family: var(--font); }
+/* Pictures of the app wear its fonts, the same as the page's: titles in the headline font, the rest in the text font.
+   The logo, other companies' assistants, and customers' own forms, pages and emails keep Inter. */
+html body :is(.logo, .site-footer__word, .au-brand b, .pg-chat, .rc-st .rw-c:has(> .rw-bar > :is(img[src*="/claude."], img[src*="/openai."], img[src*="/cursor."])), .k-paper, .rw-form, .rw-land, .rw-mail, .su-win, .su-mail, .iv-paper, .iv-mail, .iv-site, .ua-form, .ua-mail, .ua-site) { --font: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif; font-family: var(--font); }
+html body :is(.au-head > b, .k-empty > b) { font-family: var(--head); font-variant-numeric: lining-nums; }
 html body :is(.sp-h1, .sp-h2, .sp-h3, .sp-hx, .display, .h2, .pr-h, .rc-band h2, .rc-ba h3, .rc-card h3, .rc-scenes__l h3, .su-t h3, .sp-post h3, .sp-plan h3, .sp-step__h, .sp-dsay, .own__h, .own-bar__h, .bl-card__h, .bl-post h1, .bl-body > h2, .bl-body > h3, .bl-more h2, .ix-kind h2, .pg-ipane h3, .legal h2) { font-family: var(--head); font-weight: 400; font-variant-numeric: lining-nums; letter-spacing: -.025em; }
 html body :is(.rc-card h3, .rc-scenes__l h3, .sp-post h3, .sp-plan h3, .bl-card__h) { font-size: 24px; line-height: 29px; letter-spacing: -.015em; }
 html body .bl-card--big .bl-card__h { font-size: 40px; line-height: 1.1; letter-spacing: -.025em; }

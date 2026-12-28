@@ -198,7 +198,7 @@ One sentence is enough to start a form, or you can begin with one of 1,000 templ
 
 You set this up in a workflow. This one belongs to a company that gives quotes, and it splits by team size where the boarding business would split by "first stay":
 
-![A Claritia workflow that starts from a form, branches on an answer and sends a different email on each side](/assets/blog/ui/ui-forms-follow-up.webp)
+![A Claritia workflow that starts from a form, branches on an answer, and takes different steps on each side](/assets/blog/ui/ui-forms-follow-up.webp)
 
 Claritia drafts the emails, and you approve them before the workflow goes live. Theo, who has never visited, could receive this one:
 

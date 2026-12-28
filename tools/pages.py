@@ -73,7 +73,7 @@ def shot(p: dict) -> str:
     return sample.win(esc(p["crumb"]), esc(p["ask"]), p["tools"], esc(p["say"]), body, by="claude" if p["slug"] == "mcp" else "tia")
 
 
-ANIM_V = 3
+ANIM_V = 4
 
 
 def anim(p: dict) -> str:

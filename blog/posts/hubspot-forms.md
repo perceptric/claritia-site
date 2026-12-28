@@ -370,9 +370,9 @@ Conditional logic, multi-page forms with a progress bar, hidden fields for UTM t
 - **Timeline:** each submission shows on the contact's timeline in HubSpot.
 - **Two-way sync:** a change to a contact in one tool appears in the other.
 
-The screen below shows a report download form in Claritia, with its HubSpot connection on the right:
+The screen below shows a report download form in Claritia, with a note from Tia, its AI assistant, about the HubSpot connection on the right:
 
-![A form in Claritia with switches to add each lead to HubSpot, post in Slack and send a report by email](/assets/blog/ui/ui-app-forms.webp)
+![A report download form in Claritia, beside a chat where Tia says each new lead goes to HubSpot and the team hears about it in Slack](/assets/blog/ui/ui-app-forms.webp)
 
 Growth also lets you write follow-up emails in your own words and set their timing. Sending them from your own domain needs Pro, at $149 a month or $119 billed yearly.
 
