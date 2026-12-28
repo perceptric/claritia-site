@@ -330,6 +330,6 @@ It depends on what you send. For newsletters, social posts and forms together, C
 
 A Klaviyo bill follows the number of people it can email for you, so that number is the best place to start. Open your account and write down two figures: your active profiles, and how many emails you sent last month. The first tells you what you should be paying on Klaviyo, and if your bill is higher than that, check whether your plan ever came back down after a cleanup. With both, the chart above shows what you'd pay in either tool.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days with no card, and draft your next newsletter to compare.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days with no card, and draft your next newsletter to compare.
 
 If you're setting up email for the first time, begin with our [guide to email marketing for small businesses](/blog/email-marketing-for-small-business).

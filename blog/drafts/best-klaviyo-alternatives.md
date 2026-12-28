@@ -314,7 +314,7 @@ On Shopify and small? Use what's already in your admin. If carts are your busine
 
 And whatever you pick, look at how it counts people before you import them. Dave will be in that file.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days and plan one launch in it. Your Klaviyo flows can keep running in the meantime.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days and plan one launch in it. Your Klaviyo flows can keep running in the meantime.
 
 If you're short of ideas for what to send, we wrote a guide to [email marketing for online stores](/blog/email-marketing-for-ecommerce).
 

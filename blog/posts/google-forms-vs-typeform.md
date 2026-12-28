@@ -13,7 +13,7 @@ The main risk with Typeform is its response limit. The free plan takes 10 answer
 
 This comparison covers price at real response counts, design, logic, uploads, payments, quizzes and team access.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days to import a Google Form and send a follow-up email after each answer.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days to import a Google Form and send a follow-up email after each answer.
 
 ## Key takeaways
 
@@ -316,7 +316,7 @@ You can see the rest on the [Claritia Forms](/products/forms) page. What helps y
 
 - **From Google Forms:** You can [import a Google Form](/integrations/google-forms) on every plan from its edit link. Questions, options and required fields come across, and the original isn't changed.
 - **From Typeform:** On Growth, Claritia takes in answers from [Typeform](/integrations/typeform), so your old forms keep working while you move.
-- **During the 30-day free trial:** You get unlimited forms, 250 submissions, conditional logic, calculations and hidden fields for UTM tags, the labels in a link that name the campaign.
+- **During the 14-day free trial:** You get unlimited forms, 250 submissions, conditional logic, calculations and hidden fields for UTM tags, the labels in a link that name the campaign.
 - **For your CRM:** Each answer can go there too.
 
 Custom branding starts on Growth. On Pro, Claritia can read your website and dress an imported form in the same colors, font and buttons:
@@ -368,6 +368,6 @@ Use Google Forms when the people answering already know you. Use Typeform when t
 
 If the reply is what keeps slipping, test that part first. Import one Google Form into Claritia, fill it in yourself, and read the email that comes back.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, starting with a Google Form you already use.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, starting with a Google Form you already use.
 
 To compare more tools, read our guides to [Google Forms alternatives](/blog/best-google-forms-alternatives) and [Typeform alternatives](/blog/best-typeform-alternatives).

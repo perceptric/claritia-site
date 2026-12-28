@@ -451,6 +451,6 @@ If your fit rules keep finding empty fields, fix the form first. Three questions
 - What's your role?
 - When are you hoping to start?
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form with those questions and a follow-up email, free for 30 days.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form with those questions and a follow-up email, free for 14 days.
 
 The [HubSpot integration](/integrations/hubspot), which feeds those answers to your score, is on every plan and in the free trial.

@@ -165,7 +165,7 @@ Answering people is the last one to give away. You can get help with it, but som
 
 It posts to Instagram, Facebook, LinkedIn and X, so if you're on TikTok or YouTube, you'd need something else for those. It doesn't edit video, and it wasn't in the room when the butterfly hatched. Plans start at [$49 a month](/pricing), and that includes email. If you only have two accounts and three posts a week, the free tools above will do.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, and give it one thing that's happening at your place this week.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, and give it one thing that's happening at your place this week.
 
 ## Your First Week in the Job
 

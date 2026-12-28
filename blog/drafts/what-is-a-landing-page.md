@@ -240,7 +240,7 @@ Claritia is our product, so take this as coming from us. You describe the page i
 
 ![A landing page for a tasting night in Claritia, made from one line of text, with an email box and a button](/assets/blog/ui/ui-forms-landing-page.webp)
 
-It isn't a website builder, so it won't replace your site. It can't test two versions of a page against each other today either, and if that's what you need, a landing page tool is the better choice. There's no free plan: after a 30-day trial, it starts at $49 a month. For one page and nothing else, use the tool you already have.
+It isn't a website builder, so it won't replace your site. It can't test two versions of a page against each other today either, and if that's what you need, a landing page tool is the better choice. There's no free plan: after a 14-day trial, it starts at $49 a month. For one page and nothing else, use the tool you already have.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to turn one sentence into a landing page, its form and the email that follows. No card needed.
 

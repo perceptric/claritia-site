@@ -297,11 +297,11 @@ Also check for the same person twice. It's surprising how many people sign up wi
 
 ## What About Claritia?
 
-Claritia is our own marketing platform, and we don't have a free plan. You get 30 days free without a card, and then it's $49 a month.
+Claritia is our own marketing platform, and we don't have a free plan. You get 14 days free without a card, and then it's $49 a month.
 
 If a newsletter is all you need, please take one of the eight above. You'd be paying us for things you don't use. It starts to make sense when the newsletter is one of five things you have to get out: the email, the Instagram post, the Facebook post, the sign-up form and the page it's on. Claritia drafts those together from one line, and you approve each of them before it goes anywhere. It has no contact limit, and $49 covers 10,000 emails a month.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days if you'd like the posts and the form written along with the email.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days if you'd like the posts and the form written along with the email.
 
 ## Which Free Email Tool Should You Start With?
 

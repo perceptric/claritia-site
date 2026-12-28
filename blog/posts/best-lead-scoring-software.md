@@ -13,7 +13,7 @@ The software adds points for good fit and real interest, takes points away for b
 
 Look past the first price on each page. Many tools keep scoring on a higher plan, so the entry price often isn't the one you'd pay. This guide compares seven tools by the plan that includes scoring, the type of score each one builds, and what a team of two would spend in a year.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form that asks your qualifying questions and follows up with each lead by email, free for 30 days.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form that asks your qualifying questions and follows up with each lead by email, free for 14 days.
 
 ## Key takeaways
 
@@ -230,7 +230,7 @@ pop: link | She never saw this field | A hidden field read it from the ad's link
 
 The price follows how many emails you send, and seats are free. The trial needs no card.
 
-- **Free trial:** 30 days with 1,000 emails, 250 form submissions and 100 AI credits, but no CRM connections.
+- **Free trial:** 14 days with 1,000 emails, 250 form submissions and 100 AI credits, but no CRM connections.
 - **Growth:** $49 a month, or $39 billed yearly, with 10,000 emails, 2,000 submissions and 1,000 AI credits a month. HubSpot and most other CRM connections start here.
 - **Pro:** $149 a month, or $119 billed yearly, with 50,000 emails, 10,000 submissions and 5,000 AI credits. It adds partial answers and follow-up emails from your own domain.
 - **Scale:** $399 a month, or $319 billed yearly, with 200,000 emails, unlimited submissions and 15,000 AI credits. Salesforce sync starts here.
@@ -530,7 +530,7 @@ Zoho CRM is the best first choice for most, because it has the lowest price for 
 
 ### Is there free lead scoring software?
 
-None of these CRMs include it for free. HubSpot, Zoho CRM, Salesforce, Freshsales and ActiveCampaign all leave scoring off their free or cheapest options, although Zoho CRM's first paid plan has it. Claritia's form calculations can add up points during the 30-day trial, but that isn't full lead scoring.
+None of these CRMs include it for free. HubSpot, Zoho CRM, Salesforce, Freshsales and ActiveCampaign all leave scoring off their free or cheapest options, although Zoho CRM's first paid plan has it. Claritia's form calculations can add up points during the 14-day trial, but that isn't full lead scoring.
 
 ### What is the difference between rule-based and predictive lead scoring?
 
@@ -556,6 +556,6 @@ Whichever tool you choose, the score needs good answers to work with. You can pr
 2. Turn each one into a form question with set choices.
 3. Decide what a high score should start.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build that form and send each lead a follow-up email, free for 30 days.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build that form and send each lead a follow-up email, free for 14 days.
 
 Sending leads on to your CRM is on every plan, and you can test it during the free trial. Salesforce is on Scale. To plan the points first, read our guide to [what lead scoring is](/blog/what-is-lead-scoring), or see how [Claritia forms](/products/forms) work.

@@ -81,7 +81,7 @@ The driving school's owner knows exactly when her crash course starts. The 900 p
 - Growth: $49/month, 10,000 emails, 5 social accounts
 - Pro: $149/month, 50,000 emails, 15 social accounts
 - Scale: $399/month, 200,000 emails, 50 social accounts
-- 30-day trial without a card
+- 14-day trial without a card
 
 ### 2. Lindy
 
@@ -329,7 +329,7 @@ If you miss calls, look at Marblism. If you're buried in email, Lindy. If you're
 
 Whatever you pick, let it draft for two weeks before you let it do anything else. If you find you're approving everything without changing a word, you'll know it's ready.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, and approve every email and post before anyone sees it.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, and approve every email and post before anyone sees it.
 
 ## FAQ
 
@@ -343,7 +343,7 @@ It depends on the job you want gone. For phone calls we'd look at Marblism, for 
 
 ### Is there a free AI agent?
 
-Zapier has a free plan with 100 tasks a month, and n8n is free if you run it on your own server. Lindy gives you $50 in credits for a week. Claritia has a 30-day trial without a card.
+Zapier has a free plan with 100 tasks a month, and n8n is free if you run it on your own server. Lindy gives you $50 in credits for a week. Claritia has a 14-day trial without a card.
 
 ### Will an AI agent send things without asking me?
 

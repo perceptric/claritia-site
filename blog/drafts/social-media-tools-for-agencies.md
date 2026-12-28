@@ -327,7 +327,7 @@ For a small agency we'd start with SocialPilot. If the clients live for reports,
 
 Claritia is for the clients who get emails from you as well. Try it with one of those, and leave the rest where they are.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days with one client's posts and emails. No card, and the client can log in too.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days with one client's posts and emails. No card, and the client can log in too.
 
 ## FAQ
 

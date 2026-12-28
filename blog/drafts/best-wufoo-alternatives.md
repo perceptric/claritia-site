@@ -108,7 +108,7 @@ There's no button to bring your Wufoo forms over. You'd tell Claritia what the o
 **Cons:**
 - No Wufoo import
 - More than you need for one contact form
-- No free plan after the 30-day trial
+- No free plan after the 14-day trial
 
 **Pricing:**
 - Growth: $49/month, or $39 billed yearly

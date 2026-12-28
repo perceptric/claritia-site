@@ -250,7 +250,7 @@ A church page is doing its job when a person who's nervous about Sunday can look
 
 You don't have to start with a plan. This Sunday, ask one person what they wondered about before they came the first time. Post the question on Friday, with the answer.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, and turn next month's bulletin into posts and an email you only have to check.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, and turn next month's bulletin into posts and an email you only have to check.
 
 If you're starting from nothing, our [guide to social media for small teams](/blog/social-media-marketing-for-small-business) covers setting up profiles. It's written for shops, but most of it works for a church. For the newsletter, there's [the email guide](/blog/email-marketing-for-small-business).
 

@@ -90,7 +90,7 @@ We don't have repeating sections, a client portal or approvals. If your form lea
 **Cons:**
 - No repeating sections
 - No client portal or approvals
-- A 30-day trial, and no free plan after it
+- A 14-day trial, and no free plan after it
 
 **Pricing:**
 - Growth: $49/month, or $39 billed yearly, 2,000 answers and 10,000 emails

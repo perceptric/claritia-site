@@ -325,4 +325,4 @@ For most apps, price and logs decide between SendGrid and Mailgun, and you can l
 
 First, find your busiest month from last year, count every kind of email in it, and look for that number in the first chart. Then look at the last three times a customer reported a missing email, and check how many days had passed since you sent it. If the answer is usually one or two days, a cheap plan is enough. If it's a week, you need longer logs or a record of your own.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days and let your marketer edit a real receipt without waiting for a developer.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days and let your marketer edit a real receipt without waiting for a developer.

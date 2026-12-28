@@ -77,7 +77,7 @@ It's no use for articles. Bea would still write those herself or with something 
 **[Pricing](/pricing):**
 - Growth: $49/month, or $39 billed yearly
 - Pro: $149/month
-- 30-day trial, no card
+- 14-day trial, no card
 
 **Three people pay:** $49 a month
 
@@ -335,7 +335,7 @@ If the drafts never leave the building, try Claritia AI for email and social tog
 
 Then time yourself. Take one real email, write it in your new favorite, and stop the clock when a customer could open it. The copying, the formatting and the hunting for the photo all count. That's the number you were trying to change.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days and bring the other two along. Teammates don't cost extra.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days and bring the other two along. Teammates don't cost extra.
 
 ## FAQ
 

@@ -90,7 +90,7 @@ If you send one letter a month and that's the lot, stay where you are. You'd be 
 - No limit on contacts, and everyone can have a login
 
 **Cons:**
-- No free plan after the 30-day trial
+- No free plan after the 14-day trial
 - Posts to LinkedIn, Instagram, X and Facebook, and nowhere else
 - Too much for a single monthly letter
 

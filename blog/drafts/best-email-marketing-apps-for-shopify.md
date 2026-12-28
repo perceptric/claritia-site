@@ -261,7 +261,7 @@ Two names you'll also see in the App Store: Brevo, which has moved its Shopify s
 | [Seguno](https://apps.shopify.com/seguno) | 250 people | $35 | Subscribers | Yes, through Shopify Flow |
 | [Drip](https://www.drip.com/pricing) | 14-day trial | $39 | Active people | Yes |
 | [Privy](https://www.privy.com/pricing) | 15-day trial | About $45 | People you can email | Ask them |
-| [Claritia](/pricing) | 30-day trial | $49 | Emails | No |
+| [Claritia](/pricing) | 14-day trial | $49 | Emails | No |
 | [Klaviyo](https://www.klaviyo.com/pricing) | 250 people | $60 | Everyone you can email | Yes |
 | [Mailchimp](https://mailchimp.com/pricing/marketing/) Standard | 250 people | $60 | Everyone stored | Ask them |
 
@@ -309,7 +309,7 @@ You can, and some people keep Shopify for newsletters and another app for popups
 
 ### How do I connect Claritia to Shopify?
 
-You do it from inside Claritia, on the integrations page, and it takes a few minutes. It works on every plan and during the 30-day trial. To put a Claritia form on your store, you paste a bit of code into a Custom Liquid section of your theme.
+You do it from inside Claritia, on the integrations page, and it takes a few minutes. It works on every plan and during the 14-day trial. To put a Claritia form on your store, you paste a bit of code into a Custom Liquid section of your theme.
 
 ### What happens to my subscribers if I change apps?
 

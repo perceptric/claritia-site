@@ -84,7 +84,7 @@ It posts to LinkedIn, Instagram, X and Facebook. No TikTok, no YouTube, no Pinte
 - Growth: $49/month, 5 social accounts, 10,000 emails
 - Pro: $149/month, 15 social accounts, 50,000 emails
 - Scale: $399/month, 50 social accounts, 200,000 emails
-- 30-day trial, no card
+- 14-day trial, no card
 
 **Beats Buffer at:** 5 channels, or sooner if it also replaces your email tool
 
@@ -336,7 +336,7 @@ Don't put the same post in both tools while you test. It will go out twice, and 
 
 Under five channels, stay with Buffer. From six, Loomly is the easy answer for a team of three, and SocialPilot for a team of two. If your bill is the only problem, Social Champ is the smallest change. And if the newsletter is your job too, try ours.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days. You don't need a card, and you'll know after one campaign.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days. You don't need a card, and you'll know after one campaign.
 
 ## FAQ
 

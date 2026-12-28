@@ -219,4 +219,4 @@ It depends on how much you send. At 5,000 contacts, Campaign Monitor Lite and Ma
 
 To choose between Lite and Essentials, take the busiest month you had last year and count everything you sent, with welcome emails included. Divide that by the number of contacts you pay for. If the result is four or less, Lite should be enough, with some room for a surprise. If it's close to five or above it, either plan the long months as the museum did or budget for Essentials.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and build your next event campaign from one sentence. You can use it for 30 days before paying anything.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and build your next event campaign from one sentence. You can use it for 14 days before paying anything.

@@ -74,7 +74,7 @@ If your developer builds emails in React and wants to keep doing that, stay with
 
 **Cons:**
 - Posts to LinkedIn, Instagram, X and Facebook, but not TikTok
-- No free plan once the 30-day trial ends
+- No free plan once the 14-day trial ends
 - Fewer ways to react to what people do inside an app
 
 **Pricing:**
@@ -289,7 +289,7 @@ If you work at a software company and email is the job, try Loops first. If you'
 
 And do the trial yourself. Build one real email in it from start to finish. If you have to ask your developer for help twice, it's the wrong tool, however nice the homepage is.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days and see how much of your next launch you can do without asking anybody.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days and see how much of your next launch you can do without asking anybody.
 
 ## FAQ
 

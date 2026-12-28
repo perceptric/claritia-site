@@ -72,7 +72,7 @@ Most of the price is for that second half, so if you won't use it, don't buy it.
 **Cons:**
 - The highest price here for 50,000 emails
 - No dedicated IP or incoming mail listed
-- 30-day trial, then no free plan
+- 14-day trial, then no free plan
 
 **[Pricing](/pricing):**
 - Growth: $49/month, 10,000 emails

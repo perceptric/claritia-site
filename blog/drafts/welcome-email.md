@@ -427,7 +427,7 @@ Claritia is our product. You describe the series the way you'd explain it to a c
 
 It can start when someone joins a list, fills in a form or clicks a link, and from a Shopify order or a Stripe payment for the first-order one. The [sign-up form](/templates) comes from the same place, which saves connecting two tools.
 
-You pay for the emails you send, and welcomes don't use many. Two hundred new people in a month at three emails each is 600, out of the 10,000 in the $49 Growth plan. There's no free plan after the 30-day trial, though. If you want one welcome email and a small newsletter and nothing else, a tool that has a lasting free plan will do it for less.
+You pay for the emails you send, and welcomes don't use many. Two hundred new people in a month at three emails each is 600, out of the 10,000 in the $49 Growth plan. There's no free plan after the 14-day trial, though. If you want one welcome email and a small newsletter and nothing else, a tool that has a lasting free plan will do it for less.
 
 You can also start from one of our [email templates](/email-templates) and paste the words from this page into it.
 

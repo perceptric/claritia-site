@@ -329,7 +329,7 @@ For most teams of four, it's Planable or Social Champ, both at $59. Choose Plana
 
 Whichever one you try, put next week's real posts through it, and watch the person who has to approve them. Everyone else will get used to anything.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days if your approvals cover more than posts. Bring all four of you.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days if your approvals cover more than posts. Bring all four of you.
 
 ## FAQ
 

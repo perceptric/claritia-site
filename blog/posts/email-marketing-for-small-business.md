@@ -332,7 +332,7 @@ These prices were read on each company's own page on December 22, 2026:
 | [MailerLite](https://www.mailerlite.com/pricing) Comfort | 250 people | $10.80 | $29.70 | $80.10 | People |
 | [Mailchimp](https://mailchimp.com/pricing/marketing/) Standard | 250 people | $20 | $60 | $135 | People |
 | [Klaviyo](https://www.klaviyo.com/pricing) Email | 250 people | $20 | $60 | $150 | People |
-| [Claritia](/pricing) Growth | 30-day trial | $49 | $49 | $79 | Emails sent |
+| [Claritia](/pricing) Growth | 14-day trial | $49 | $49 | $79 | Emails sent |
 
 MailerLite is billed yearly here, and the rest are monthly. Claritia is worked out at four emails a month to everyone.
 
@@ -445,4 +445,4 @@ A small list that hears from you every month will do more for your business than
 
 Start today with the sentence that tells people what they'll get for joining. Priya's was "Two emails a month, and 10% off your next order." The form, the welcome email and the first newsletter all follow from it.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days with no card. Type that sentence, and it will draft the form and the welcome email for you to approve.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days with no card. Type that sentence, and it will draft the form and the welcome email for you to approve.

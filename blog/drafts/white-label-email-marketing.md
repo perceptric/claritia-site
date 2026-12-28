@@ -336,7 +336,7 @@ If clients log in, or you want to sell software, go to HighLevel and learn it be
 
 Either way, reset a password before you sign.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** with one client's web address, and see if the first draft could pass for theirs. It's 30 days and no card.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** with one client's web address, and see if the first draft could pass for theirs. It's 14 days and no card.
 
 ## FAQ
 

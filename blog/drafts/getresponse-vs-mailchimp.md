@@ -182,6 +182,6 @@ The Marketer plan is, once you have regular orders. It includes cart reminders, 
 
 Think about the last customer you won, and write down each step from the first post they saw to the payment. Then mark every step that needed a separate tool. If there are three or more marks, start with the GetResponse Creator trial, because it replaces several of those tools. If most of the steps already work well together, Mailchimp's connections will probably serve you better.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days if the steps before the sign-up take you the longest.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days if the steps before the sign-up take you the longest.
 
 If neither tool fits, our guide to [GetResponse alternatives](/blog/best-getresponse-alternatives) compares eight others.

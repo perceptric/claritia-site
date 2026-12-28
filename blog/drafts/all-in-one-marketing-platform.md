@@ -71,7 +71,7 @@ It posts to Instagram, Facebook, LinkedIn and X. If your audience is on TikTok, 
 **Cons:**
 - No CRM
 - No TikTok, YouTube, Pinterest or Threads
-- No free plan after the 30-day trial
+- No free plan after the 14-day trial
 
 **[Pricing](/pricing):**
 - Growth: $49/month, 10,000 emails, 5 social accounts
@@ -337,7 +337,7 @@ When you've chosen, move one job. Just the form, or just the newsletter. Leave t
 
 One more thing before you put everything under one roof: try the export button. Replacing one small tool takes a week. Leaving a platform means packing up your contacts, your forms and your pages all at once.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days and put your next event on one calendar, with its emails, posts and form.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days and put your next event on one calendar, with its emails, posts and form.
 
 ## FAQ
 
@@ -351,7 +351,7 @@ It comes out close. In our example it was $59 against $55.50, or against $97 onc
 
 ### Is there a free all-in-one marketing platform?
 
-systeme.io has the best one, with 2,000 contacts and unlimited emails. HubSpot is free for two people, and Brevo has a free plan as well. Claritia has a 30-day trial and no free plan.
+systeme.io has the best one, with 2,000 contacts and unlimited emails. HubSpot is free for two people, and Brevo has a free plan as well. Claritia has a 14-day trial and no free plan.
 
 ### What happens to my contacts if I leave?
 

@@ -195,6 +195,6 @@ No. This guide is about Loops at loops.so, which is an email platform. Viral Loo
 
 To find out what Loops will cost you, multiply your subscribers by the newsletters you send in a month, and add the emails your app sends. If the total is under 4,000 and you have fewer than 1,000 contacts, you can start for free today. If it's higher, the price is $49 up to 5,000 contacts. You can then decide whether that money should cover only email or the rest of your launches too.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days if your next launch needs posts and a sign-up page along with the emails.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days if your next launch needs posts and a sign-up page along with the emails.
 
 If you're still deciding what to send new users, read our guide to [marketing automation for SaaS](/blog/marketing-automation-for-saas).

@@ -77,7 +77,7 @@ She doesn't make images or videos. You'd use your own, and for glass that's no h
 **[Pricing](/pricing):**
 - Growth: $49/month, or $39 billed yearly, 5 accounts, 1,000 AI credits
 - Pro: $149/month, 15 accounts, 5,000 AI credits
-- 30-day trial, no card
+- 14-day trial, no card
 
 **Still your job:** the photos, the facts, and saying yes
 
@@ -282,7 +282,7 @@ Choose SocialBee if you want a plan and don't know where to begin. Choose Sintra
 
 If the same news needs to reach your email list, start with ours. Whichever you choose, keep the approvals on for the first three months at least. You wouldn't give a new colleague the keys to your Instagram on her first morning either.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and bring your ten facts. The trial lasts 30 days and needs no card.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and bring your ten facts. The trial lasts 14 days and needs no card.
 
 ## FAQ
 

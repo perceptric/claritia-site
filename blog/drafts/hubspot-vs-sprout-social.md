@@ -191,6 +191,6 @@ Yes. Sprout's trial runs for 30 days and doesn't ask for a card. HubSpot has fre
 
 You can answer the main question with information you already have. Open your last 30 comments and messages, and label each one "sale," "help" or "thanks." If "sale" is the most common, book HubSpot's demo first, and ask about contact tiers while you're there. If "help" is the most common, start Sprout's trial, and use our guide to [what each Sprout seat costs](/blog/sprout-social-pricing) to set your budget.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days if the labels are mixed and what you really want is one plan for the week.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days if the labels are mixed and what you really want is one plan for the week.
 
 Whichever way it goes, take a couple of weeks over the decision and get the answers to the five questions in writing. With HubSpot in particular, you'll be with your choice for at least a year.

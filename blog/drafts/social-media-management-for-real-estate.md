@@ -263,7 +263,7 @@ You already know more about your part of town than anyone who follows you. You k
 
 If four a week sounds like a lot, begin with two. Next Monday, write one about a place and one that answers something a client asked you last week.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, no card needed, and approve every post before it goes up.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, no card needed, and approve every post before it goes up.
 
 ## FAQ
 

@@ -181,7 +181,7 @@ After that, an answer can start a series of emails: the reply right away, a two-
 
 ![A Claritia workflow that starts from a form, splits by team size and sends a different follow-up on each side](/assets/blog/ui/ui-forms-follow-up.webp)
 
-The import and follow-up emails are on every plan, including the 30-day trial. To write the emails in your own words and choose the timing, you need Growth, at $49 a month or $39 billed yearly, with 2,000 form answers a month. If you want follow-ups to come from your own domain, that starts on Pro, at $149 or $119 billed yearly.
+The import and follow-up emails are on every plan, including the 14-day trial. To write the emails in your own words and choose the timing, you need Growth, at $49 a month or $39 billed yearly, with 2,000 form answers a month. If you want follow-ups to come from your own domain, that starts on Pro, at $149 or $119 billed yearly.
 
 There's no free plan after the trial. So for the bee club, no, don't. The add-on will do. For a business where every form could be a job, have a look at the [Google Forms import](/integrations/google-forms).
 
@@ -197,7 +197,7 @@ If you only want to know when an answer comes in, the four clicks at the top are
 
 Turn on the alert if you haven't yet. Then fill in your own form, look at the page that comes up afterwards, and ask yourself what you'd want to know at that moment. That's the first line of your reply.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, with no card, if you'd like the form and the reply in one place.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, with no card, if you'd like the form and the reply in one place.
 
 ## FAQ
 

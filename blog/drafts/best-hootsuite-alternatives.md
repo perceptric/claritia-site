@@ -347,7 +347,7 @@ For three people and an inbox, try Zoho Social first. If you'd miss the listenin
 
 Try Claritia if the posts are only a third of the job, and you're writing the emails and the forms as well.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days without a card, and plan one real event in it with your team.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days without a card, and plan one real event in it with your team.
 
 ## FAQ
 

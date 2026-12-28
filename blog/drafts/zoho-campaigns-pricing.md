@@ -185,6 +185,6 @@ If you've decided on Zoho, count your contacts, find your row in the first table
 
 If the writing and planning are what hold you back, compare the two tools on a real task. Take one campaign you've been postponing and see how far you get with it in each.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and hand it one campaign you've been putting off. The trial runs for 30 days and skips the card.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and hand it one campaign you've been putting off. The trial runs for 14 days and skips the card.
 
 Our guide to [the best newsletter platforms](/blog/best-newsletter-platforms) compares more tools if you're still deciding.

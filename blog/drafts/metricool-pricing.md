@@ -201,4 +201,4 @@ To find your price on Metricool, list the businesses you post for and mark each 
 
 If the list has one business on it and several people who help, compare the total with a tool that includes the whole team.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days if you're one brand with a few helpers and a newsletter to send.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days if you're one brand with a few helpers and a newsletter to send.

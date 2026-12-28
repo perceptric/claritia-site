@@ -277,7 +277,7 @@ Go to Buffer when there's another network or another person. Go to Pallyy when i
 
 And if you've got mornings to fill, and you'd like to know what fills them, that's what we're for.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days. Bring one event. You won't be asked for a card.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days. Bring one event. You won't be asked for a card.
 
 ## FAQ
 

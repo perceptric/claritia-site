@@ -72,7 +72,7 @@ You'd still be paying the Brevo way, by the emails you send, and contacts cost n
 **Cons:**
 - The first plan costs more than Brevo's first two together
 - No live chat and no sales tool
-- No free plan, just a 30-day trial
+- No free plan, just a 14-day trial
 
 **[Pricing](/pricing):**
 - Growth: $49/month, 10,000 emails
@@ -308,7 +308,7 @@ For a newsletter and nothing else, go with EmailOctopus, or Mailjet if you also 
 
 And if there are three of you, pay Brevo the extra $24 and go have lunch.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days. No card, no sticky note, and all four of you can log in.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days. No card, no sticky note, and all four of you can log in.
 
 ## FAQ
 

@@ -99,7 +99,7 @@ It's our own product, so here's the part to be careful about. We don't track wha
 **Cons:**
 - No emails based on what someone viewed
 - We count emails, and Moosend doesn't
-- Nothing free after the first 30 days
+- Nothing free after the first 14 days
 
 **[Pricing](/pricing):**
 - Growth: $49/month, 10,000 emails, 5 social accounts
@@ -287,7 +287,7 @@ If you're here about the price, clean your list, and if that doesn't do it, look
 
 And if you've noticed while reading that the sending was never the hard part, try ours on one launch.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** while Moosend stays exactly as it is. You have 30 days, and we won't ask for a card.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** while Moosend stays exactly as it is. You have 14 days, and we won't ask for a card.
 
 ## FAQ
 

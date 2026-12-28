@@ -225,7 +225,7 @@ Most of these ideas happen in the real world, with chalk and cards and a phone. 
 
 About a dozen of them come with some writing attached, though. The email to old customers, the waiting list and its form, the posts about the Saturday with two neighbors, the page about prices. That's the part we made [Claritia](/solutions/small-business) for. You type "Invite last year's repair customers to a free bike check on Tuesdays in October," and it drafts the email, a few posts and a sign-up form in your colors. You fix what it got wrong and say yes, and only then does anything go out.
 
-It posts to Facebook, Instagram, LinkedIn and X. It won't post to Nextdoor or your Google profile, so numbers 9 and 12 are done by hand. There's no free plan after the 30-day trial, and at $49 a month it doesn't make sense for one idea. If you do something every month, it might.
+It posts to Facebook, Instagram, LinkedIn and X. It won't post to Nextdoor or your Google profile, so numbers 9 and 12 are done by hand. There's no free plan after the 14-day trial, and at $49 a month it doesn't make sense for one idea. If you do something every month, it might.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** with the idea you picked, and get the email and the posts for it in one go.
 

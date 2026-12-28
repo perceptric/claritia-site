@@ -227,4 +227,4 @@ Before you open Hootsuite's checkout page, write down three things: how many peo
 
 If the answer is one person with a few accounts, or one person with many, Hootsuite's price is reasonable. If it's several people who share a small number of accounts, compare it with a tool that doesn't charge for each of them.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days with your whole team, and plan next week's posts together.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days with your whole team, and plan next week's posts together.

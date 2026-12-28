@@ -174,4 +174,4 @@ Find your stage in the first table and choose a tool for that stage only. It's t
 
 If you have a waitlist today, the next step is small. Set up the free plan that fits you, copy the launch email above, and have it ready before the product is.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, and turn your next announcement into an email, a page and a week of posts.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, and turn your next announcement into an email, a page and a week of posts.

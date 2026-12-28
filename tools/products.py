@@ -113,7 +113,7 @@ def rows(items):
 # Page parts -------------------------------------------------------------------------------------------------------
 
 def hero(icon, name, title, box, sub, second, shot, who):
-    cta = kit.buttons(("Start free trial", f"{APP}/signup"), (second[0], second[1]), more=kit.own_ai() if name == "Forms" else kit.own_ai(label=kit.USE_OWN)) + '<p class="pd-note">30-day free trial. No card needed.</p>'
+    cta = kit.buttons(("Start free trial", f"{APP}/signup"), (second[0], second[1]), more=kit.own_ai() if name == "Forms" else kit.own_ai(label=kit.USE_OWN)) + '<p class="pd-note">14-day free trial. No card needed.</p>'
     return f"""{kit.hero(title, box, sub, who, cta=cta, after=shot)}
     <div class="pd-logos">
       <p>Works with</p>
@@ -213,7 +213,7 @@ def page(slug, title, desc, main, ld=""):
 
 FORMS_FAQ = [
     ("What is an online form builder?", "An online form builder is a tool for making forms in your browser and putting them on your website, with no code. With Claritia you describe the form in a sentence, it builds it, and every answer is saved and sent to the tools you use."),
-    ("Is Claritia's online form builder free?", "You can try it free for 30 days with no card. The trial has unlimited forms, the AI form builder, conditional logic and 250 submissions. Paid plans start at $49 a month and add more submissions, payments and e-signatures."),
+    ("Is Claritia's online form builder free?", "You can try it free for 14 days with no card. The trial has unlimited forms, the AI form builder, conditional logic and 250 submissions. Paid plans start at $49 a month and add more submissions, payments and e-signatures."),
     ("Can I design a form with ChatGPT or Claude?", "Yes. Connect Claritia MCP to your own AI assistant and ask it for the form you want. The form goes live in Claritia, and every answer is saved there. You can start without an account and claim the form within 14 days."),
     ("How do I add a form to my website?", "Paste one line of code into any page, or follow the guides for Webflow, WordPress and Framer. The form can sit in the page or open as a popup, a slide-in, a corner button or a side tab."),
     ("Can I use Claritia instead of Google Forms?", "Yes. Paste a Google Form's edit link and its questions come over as a draft in Claritia. Your Google Form stays as it is, and the import works on every plan."),
@@ -224,7 +224,7 @@ MEETINGS_FAQ = [
     ("What is a meeting scheduler?", "A meeting scheduler lets people book time with you from a link or a form. It checks your calendar so only free times show, then sends the invite. Claritia also sends reminders a day and an hour before."),
     ("What is online appointment scheduling software?", "It lets clients book, move or cancel an appointment online at any hour, without emails back and forth. Claritia gives each person and team a booking page, with reschedule and cancel links in every invite."),
     ("Does Claritia work with Google Calendar and Outlook?", "Yes, on every plan. It reads busy times from Google Calendar or Outlook and adds a Google Meet, Microsoft Teams or Zoom link to each meeting."),
-    ("Is there a free meeting scheduler trial?", "Yes. The 30-day free trial includes one calendar and one meeting type, booking inside forms, the visitor's time zone, reschedule and cancel links, and email reminders."),
+    ("Is there a free meeting scheduler trial?", "Yes. The 14-day free trial includes one calendar and one meeting type, booking inside forms, the visitor's time zone, reschedule and cancel links, and email reminders."),
     ("Can meetings go to the right person on my team?", "Yes. Round robin with weights and priority is on Pro, and routing sends each lead to the right meeting and person from their form answers."),
 ]
 
@@ -387,7 +387,7 @@ def index_page():
     """Everything in one place: the four products with their windows (tools/home_workspace.py), then what happens in order."""
     head = kit.hero("From first click", "to follow-up", "Forms that turn visitors into leads, then email and social posts that follow up, run by Claritia.",
                     (("shop", "form", "New order request", "Cake for 20 people"), ("woman-laughing-laptop", "mail", "Follow-up sent", "A few seconds later")),
-                    cta=kit.buttons(("Start free trial", f"{APP}/signup"), ("See pricing", "/pricing"), more=kit.own_ai(label=kit.USE_OWN)) + '<p class="pd-note">30-day free trial. No card needed.</p>')
+                    cta=kit.buttons(("Start free trial", f"{APP}/signup"), ("See pricing", "/pricing"), more=kit.own_ai(label=kit.USE_OWN)) + '<p class="pd-note">14-day free trial. No card needed.</p>')
     main = f"""{sample.ICONS}
 <div class="sp">
 {head}

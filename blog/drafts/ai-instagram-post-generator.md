@@ -69,7 +69,7 @@ It doesn't make pictures. If you don't have photos, choose something else. And i
 **[Pricing](/pricing):**
 - Growth: $49/month, 5 social accounts and 10,000 emails
 - Pro: $149/month, 15 social accounts
-- 30-day trial, no card
+- 14-day trial, no card
 
 **Per post for Rosa:** $4.08
 

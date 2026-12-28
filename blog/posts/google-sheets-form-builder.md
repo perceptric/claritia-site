@@ -13,7 +13,7 @@ Most tools look alike on the first day. The differences appear later, when you a
 
 This guide compares eight form builders by what the sync does, which plan includes it and what it costs, then walks through the setup.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your form and send a follow-up email after each answer, free for 30 days.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your form and send a follow-up email after each answer, free for 14 days.
 
 ## Key takeaways
 
@@ -117,7 +117,7 @@ Read the "Google Sheets on" column next to the free plan column. Together they s
 
 | Tool | Best for | Free plan | Google Sheets on | Paid from |
 |---|---|---|---|---|
-| [Claritia](/) | Lead forms with follow-up emails | 30-day free trial, 250 submissions | Growth | $39 a month, billed yearly |
+| [Claritia](/) | Lead forms with follow-up emails | 14-day free trial, 250 submissions | Growth | $39 a month, billed yearly |
 | [Google Forms](https://www.google.com/forms/about/) | Quick internal forms | Free with a Google account | Every account | $7 a user a month, with Google Workspace |
 | [Fillout](https://www.fillout.com/) | A big free plan | Yes, 1,000 responses a month | Free plan | $15 a month, billed yearly |
 | [Tally](https://tally.so/) | Free forms with no submission cap | Yes, unlimited within fair use | Free plan | $24 a month, billed yearly |
@@ -128,7 +128,7 @@ Read the "Google Sheets on" column next to the free plan column. Together they s
 
 We read these prices and limits on December 22, 2026, on each company's own page. Zoho Forms is the exception: its prices and form count were read in November 2026, and its submission limits on December 26, 2026. What each Google Sheets integration does comes from the tools' pages, read in November 2026.
 
-For most forms, the monthly limit decides it. Google Forms and Tally don't set a monthly number, and Claritia's sync is free only during the 30-day trial. These are the rows you'd get for free from the other five:
+For most forms, the monthly limit decides it. Google Forms and Tally don't set a monthly number, and Claritia's sync is free only during the 14-day trial. These are the rows you'd get for free from the other five:
 
 :::chart
 title: New rows you can add to your sheet each month for free
@@ -164,7 +164,7 @@ The [Google Sheets integration](/integrations/google-sheets) adds the row, and t
 
 ![Claritia's list of integrations with HubSpot, Slack and Google Sheets switched on](/assets/blog/ui/ui-forms-integrations.webp)
 
-The free trial includes the sync, so you can test the form, the emails and the rows in your own sheet. After 30 days, the sync needs a paid plan.
+The free trial includes the sync, so you can test the form, the emails and the rows in your own sheet. After 14 days, the sync needs a paid plan.
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
@@ -183,7 +183,7 @@ The free trial includes the sync, so you can test the form, the emails and the r
 
 ### Cons
 
-- **No lasting free plan:** the sync works during the 30-day trial, and after that plans start at $49 a month.
+- **No lasting free plan:** the sync works during the 14-day trial, and after that plans start at $49 a month.
 - **Newer tool:** it has a smaller marketplace than the others here, and no Zapier or Make apps yet.
 - **No built-in meeting booking:** you'd use a separate scheduling tool.
 
@@ -191,7 +191,7 @@ The free trial includes the sync, so you can test the form, the emails and the r
 
 You pay for the emails you send, with no charge per person or per form.
 
-- **Free trial:** $0 for 30 days, with 1,000 emails, 250 form submissions and 100 AI credits. No card needed.
+- **Free trial:** $0 for 14 days, with 1,000 emails, 250 form submissions and 100 AI credits. No card needed.
 - **Growth:** $49 a month ($39 billed yearly), and the first plan with Google Sheets. It includes 10,000 emails, 2,000 submissions and 1,000 AI credits a month, along with HubSpot and other CRMs, e-signatures and Stripe payments.
 - **Pro:** $149 a month ($119 billed yearly) for 50,000 emails, 10,000 submissions and 5,000 AI credits. Partial answers, inbox health and follow-ups from your own domain start here.
 - **Scale:** $399 a month ($319 billed yearly) for 200,000 emails, 15,000 AI credits and unlimited submissions, plus Salesforce and your own domain for forms.
@@ -579,4 +579,4 @@ Choose a form builder that adds each answer once, loses none of them and has roo
 
 If your sheet is a list of people waiting to hear from you, have the form write back as well. In Claritia, you can build the form, check the email it drafts and watch the rows arrive in Google Sheets, all during the free trial. Read how the [Google Sheets integration](/integrations/google-sheets) works, or see all [integrations](/integrations).
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first form and its follow-up email, free for 30 days.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first form and its follow-up email, free for 14 days.

@@ -233,6 +233,6 @@ To find your Later price, give each brand or location its own row on a sheet of 
 
 If you also pay for an email tool, write that price next to it, so you compare the full cost.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to see your next post and the email behind it written side by side. You have 30 days to try it, and we don't ask for a card.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to see your next post and the email behind it written side by side. You have 14 days to try it, and we don't ask for a card.
 
 If you haven't decided which networks to use yet, start with our [guide to social media for small businesses](/blog/social-media-marketing-for-small-business). It's better to do one or two of them well than to pay for eight.

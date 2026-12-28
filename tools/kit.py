@@ -158,7 +158,7 @@ def brand_band(box: str, what: str, pic: str, cls: str = "") -> str:
       <div class="tbrand__t reveal"><h2 class="h2">Your brand, on this {what}</h2>
         <p class="lead">Type your website, and Claritia reads your logo, colors and fonts from it. Your {what} opens in them right after you sign up, so there's no design work to do first.</p>
         {box}
-        <p class="tbrand__s">Free for 30 days. No credit card needed.</p></div>
+        <p class="tbrand__s">Free for 14 days. No credit card needed.</p></div>
       <div class="tbrand__pic {cls} reveal" data-delay="1" aria-hidden="true">
         <div class="tbrand__bar">{GLOBE}<span>yourcompany.com</span></div>
         <ul class="tbrand__chips">{rows}</ul>
@@ -195,7 +195,7 @@ def scenes(h: str, box: str, items, lead: str = "") -> str:
 CREDIT = '<p class="rc-credit">Photos from Burst, Nappy, StockSnap and the WordPress Photo Directory. The people in them aren’t Claritia customers.</p>'
 
 
-def end(h: str = "Your next launch", box: str = "could start today", lead: str = "Add your website and ask for your first campaign. The first 30 days are free, with no card.",
+def end(h: str = "Your next launch", box: str = "could start today", lead: str = "Add your website and ask for your first campaign. The first 14 days are free, with no card.",
         go=("Start free trial", f"{APP}/signup"), who=("endL", "man-denim-shirt")) -> str:
     """The end of every page: the envelope opens, a letter comes out, and it's sent."""
     return f"""<section class="sp-sec sp-endsec" aria-labelledby="end-h">
@@ -205,7 +205,7 @@ def end(h: str = "Your next launch", box: str = "could start today", lead: str =
 <h2 class="sp-h2" id="end-h">{esc(h)} <span class="sp-tone">{esc(box)}</span></h2>
 <p class="sp-lead">{esc(lead)}</p>
 <p class="sp-cta"><a class="btn btn--green btn--lg" href="{esc(go[1])}">{esc(go[0])}{icon("arrow", "i s14 arr")}</a><a class="btn sp-btn-dark btn--lg" href="{DEMO}">Book a demo</a></p>
-<div class="sp-endstats"><p><span>Form templates</span><b data-countup>{FORMS_N:,}</b></p><p><span>Integrations</span><b data-countup>65</b></p><p><span>Free trial</span><b data-countup>30 days</b></p></div>
+<div class="sp-endstats"><p><span>Form templates</span><b data-countup>{FORMS_N:,}</b></p><p><span>Integrations</span><b data-countup>65</b></p><p><span>Free trial</span><b data-countup>14 days</b></p></div>
 </div>
 <div class="sp-end__stage" aria-hidden="true"><i class="sp-end__glow"></i><div class="sp-end__figure">{fig("envelope", "rc-env")}</div></div>
 </div>

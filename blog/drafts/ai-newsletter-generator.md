@@ -78,7 +78,7 @@ It won't go and collect links for you, so if your newsletter is a roundup of ind
 **Cons:**
 - Too much tool for one email a month
 - Doesn't gather articles or links
-- No free plan after the 30-day trial
+- No free plan after the 14-day trial
 
 **[Pricing](/pricing):**
 - Growth: $49/month, 10,000 emails

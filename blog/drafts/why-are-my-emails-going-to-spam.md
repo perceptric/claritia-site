@@ -207,7 +207,7 @@ It can't see your readers, though. You can score ten out of ten and land in spam
 
 It doesn't have a button that gets you out of spam, and neither does anybody else. It won't tell you which folder an email landed in, either. For that, you still need three addresses and a friend with Hotmail.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to send your next email from your own domain to the people who still open. The trial is 30 days, without a card.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to send your next email from your own domain to the people who still open. The trial is 14 days, without a card.
 
 ## Conclusion
 

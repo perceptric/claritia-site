@@ -464,7 +464,7 @@ We make [Claritia](/platform/social), so here's the short version of where it he
 
 ![Four social posts written in Claritia from one sentence about a holiday blend](/assets/blog/ui/ui-social-posts.webp)
 
-What it can't do is find the red glove. The photo and the funny detail have to come from you. It doesn't post to TikTok, YouTube, Pinterest or Threads either. It costs [$49 a month](/pricing) after a 30-day trial, and that includes emails and forms, so if you only want to schedule a few posts, one of the [free or cheap social media tools](/blog/cheap-social-media-management-tools) is a better place to start.
+What it can't do is find the red glove. The photo and the funny detail have to come from you. It doesn't post to TikTok, YouTube, Pinterest or Threads either. It costs [$49 a month](/pricing) after a 14-day trial, and that includes emails and forms, so if you only want to schedule a few posts, one of the [free or cheap social media tools](/blog/cheap-social-media-management-tools) is a better place to start.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to turn one idea from this list into a post for each of your networks.
 

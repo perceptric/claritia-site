@@ -326,7 +326,7 @@ Start with what you wanted. A page of likes with no goal on top of it gets a thu
 
 For one brand and three people, Social Champ and Buffer are the cheap, sensible answers. Zoho Social is the one to get if you're ready to pay for a year. If you're two people who love a chart, ContentStudio. And if the tournament needs an email and a sign-up form as well as a post, that's what we built ours for.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days. You don't need a card, and everyone gets a login.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days. You don't need a card, and everyone gets a login.
 
 ## FAQ
 

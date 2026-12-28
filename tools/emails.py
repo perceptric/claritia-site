@@ -123,7 +123,7 @@ def crumb(*trail) -> str:
 
 
 def close(h: str, box: str, go) -> str:
-    return kit.end(h, box, "Claritia puts any of these emails in your own words, colors and logo. The first 30 days are free, with no card.", go, ("woman-laughing-laptop", "man-smiling-office"))
+    return kit.end(h, box, "Claritia puts any of these emails in your own words, colors and logo. The first 14 days are free, with no card.", go, ("woman-laughing-laptop", "man-smiling-office"))
 
 
 def page(path: str, title: str, desc: str, body: str, ld: list, scripts: str = "", og: str | None = None) -> None:
@@ -141,7 +141,7 @@ def faq_ld(qa):
 
 # The list pages ----------------------------------------------------------------------------------------------------
 
-QA_FREE = ("Are the email templates free?", "Yes. You can copy the HTML of any email here without an account. In Claritia they come with every plan and with the 30-day free trial.")
+QA_FREE = ("Are the email templates free?", "Yes. You can copy the HTML of any email here without an account. In Claritia they come with every plan and with the 14-day free trial.")
 QA_OWN = ("Can I change the words and the colors?", "Yes. When you use one in Claritia, it's rewritten for your business in your own colors, fonts and logo, and you can edit every part of it. In another tool, change the words and colors in the HTML.")
 QA_TOOL = ("Will they work in the email tool I already have?", "Usually, yes. They're made of plain email HTML, so they fit tools that take your own code, such as Mailchimp and Klaviyo. Fill in the blanks for your company name, address, links and unsubscribe link before you send.")
 QA_PHONE = ("How do they look on phones and in dark mode?", "Columns stack on a phone, and each email has its own colors for dark mode. Some inboxes change dark colors by themselves, so it helps to send yourself a test first.")

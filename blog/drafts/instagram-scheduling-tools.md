@@ -85,7 +85,7 @@ As a pure Instagram tool, it's got holes in it, and you should know that before 
 **[Pricing](/pricing):**
 - Growth: $49/month, 5 accounts, 10,000 emails
 - Pro: $149/month, 15 accounts
-- 30-day trial without a card
+- 14-day trial without a card
 
 **The salon pays:** $49 a month, and still answers DMs in the app
 
@@ -330,7 +330,7 @@ Pallyy if you're on your own, Sendible if there are two of you, Buffer if you'd 
 
 Think of Claritia when the post isn't the point, and there's an evening to fill or a list to grow.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days with one event you'd like to fill. No card needed.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days with one event you'd like to fill. No card needed.
 
 ## FAQ
 

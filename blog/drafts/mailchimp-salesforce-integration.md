@@ -152,7 +152,7 @@ Most of the trouble with this integration comes down to a login that belonged to
 
 Ask your admin two questions today: which app do we have, and whose Mailchimp login is it using? If the answer to the second one is "I think it was Greg's", start there.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, without a card, and ask us to show you the Salesforce side.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, without a card, and ask us to show you the Salesforce side.
 
 ## FAQ
 

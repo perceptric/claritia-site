@@ -216,4 +216,4 @@ It depends on who approves. If the reviewer is a client or someone else outside 
 
 Start by listing your accounts. If X or Bluesky is on the list, choose Buffer. If you work alone and any network appears twice, look at Buffer first as well. Otherwise, fill in the scorecard and test the winner for a week with your own posts. For the full cost of each tool, see our guides to [Buffer's prices](/blog/buffer-pricing) and [Later's prices](/blog/later-pricing).
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** if your next announcement should go out as an email as well as a post. The trial is free for 30 days and doesn't ask for a card.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** if your next announcement should go out as an email as well as a post. The trial is free for 14 days and doesn't ask for a card.

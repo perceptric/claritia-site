@@ -171,6 +171,6 @@ Yes. You export your audience from Mailchimp, import it, and then rebuild your t
 
 To make the decision for your own team, write down two things: the names of everyone who needs to log in, and the number of emails you sent last month. If there are more than five names, begin with Campaign Monitor's trial. If there are five or fewer, look up your list size in the Mailchimp prices first. The second number tells you whether the plan you're looking at includes enough emails.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days if many people are involved and the work goes beyond email.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days if many people are involved and the work goes beyond email.
 
 Our guide to [Campaign Monitor alternatives](/blog/best-campaign-monitor-alternatives) has more options for teams with many users.

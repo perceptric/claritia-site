@@ -179,7 +179,7 @@ Claritia is our own marketing tool, so take this as us talking about ourselves. 
 
 ![An announcement email for a coffee company being written in Claritia, with the request on the left and the finished email on the right](/assets/blog/ui/ui-email-write.webp)
 
-It's $49 a month for 10,000 emails, with no limit on contacts, after a 30-day trial with no card. There's no free plan. If you have forty subscribers and want to see whether you enjoy this, begin with one of the free tools above. You can bring your list over later. More about it is on [the email page](/platform/email).
+It's $49 a month for 10,000 emails, with no limit on contacts, after a 14-day trial with no card. There's no free plan. If you have forty subscribers and want to see whether you enjoy this, begin with one of the free tools above. You can bring your list over later. More about it is on [the email page](/platform/email).
 
 ## Conclusion
 

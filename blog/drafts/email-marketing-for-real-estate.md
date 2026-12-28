@@ -322,7 +322,7 @@ You can start this without buying anything. Take the last ten people who got in 
 
 Then find whoever's been waiting longest and send them the first email from their list. If it's been since spring, say so. They'll be more pleased than you think.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days and put that one question on your website, with a set of emails behind each answer.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days and put that one question on your website, with a set of emails behind each answer.
 
 For the pictures and posts that go with each listing, there's our guide to [social media for small businesses](/blog/social-media-marketing-for-small-business).
 

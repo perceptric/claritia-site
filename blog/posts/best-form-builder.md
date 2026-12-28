@@ -11,7 +11,7 @@ The best form builder for a small team is one that gives everyone a login, holds
 
 This guide compares nine tools on price, response limits, seats and follow-up, then works out what each one would cost a team of five.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build unlimited forms that start a follow-up email, with 250 submissions in the 30-day trial.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build unlimited forms that start a follow-up email, with 250 submissions in the 14-day trial.
 
 ## Key takeaways
 
@@ -148,7 +148,7 @@ This table shows the free plan and the first paid plan. The seats column tells y
 
 | Tool | Best for | Free plan | Paid from, billed yearly | Seats on that plan |
 |---|---|---|---|---|
-| [Claritia](/) | Forms that start follow-up emails | 30-day free trial, 250 submissions | $39 a month | Unlimited |
+| [Claritia](/) | Forms that start follow-up emails | 14-day free trial, 250 submissions | $39 a month | Unlimited |
 | [Typeform](https://www.typeform.com/) | Polished, branded forms | 10 responses a month | $28 a month | 1 |
 | [Jotform](https://www.jotform.com/) | Huge template choice | 5 forms, 100 submissions a month | $34 a month | 1 |
 | [Fillout](https://www.fillout.com/) | A large free allowance | 1,000 responses a month | $15 a month | Unlimited |
@@ -198,7 +198,7 @@ If you start from your website, Claritia picks up the colors, font and button st
 - **Newer tool:** The established names have larger app marketplaces and communities.
 - **Missing apps:** There's no native mobile app yet, and the Zapier and Make apps aren't available yet.
 - **No built-in meeting booking:** You need a separate scheduling tool.
-- **No lasting free plan:** After the 30-day trial, sending stops until you choose a paid plan. Your forms keep saving answers.
+- **No lasting free plan:** After the 14-day trial, sending stops until you choose a paid plan. Your forms keep saving answers.
 
 ### Pricing
 
@@ -206,7 +206,7 @@ You pay for the emails you send. Unlimited teammates, forms and social posts are
 
 | Plan | Price a month | Billed yearly | Emails a month | Submissions a month | AI credits a month |
 |---|---|---|---|---|---|
-| Free trial | $0 for 30 days, no card | $0 | 1,000 in total | 250 in total | 100 in total |
+| Free trial | $0 for 14 days, no card | $0 | 1,000 in total | 250 in total | 100 in total |
 | Growth | $49 | $39 | 10,000 | 2,000 | 1,000 |
 | Pro | $149 | $119 | 50,000 | 10,000 | 5,000 |
 | Scale | $399 | $319 | 200,000 | Unlimited | 15,000 |
@@ -575,7 +575,7 @@ For most small teams, it's Fillout, because its free plan has unlimited seats. I
 
 ### Which form builder has the best free plan?
 
-Tally has the best one for volume, with no submission cap within fair use. Fillout has the best one for teams, with 1,000 responses a month and unlimited seats. Claritia offers a 30-day free trial with 250 submissions and has no lasting free plan.
+Tally has the best one for volume, with no submission cap within fair use. Fillout has the best one for teams, with 1,000 responses a month and unlimited seats. Claritia offers a 14-day free trial with 250 submissions and has no lasting free plan.
 
 ### Is Typeform worth the price?
 

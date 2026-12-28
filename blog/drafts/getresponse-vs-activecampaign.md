@@ -216,4 +216,4 @@ Both last 14 days. If you want to test a real event, set the date of a small web
 
 If you haven't run a webinar yet, start with the topic and the date. Choose something you could explain for 25 minutes without notes, and plan it for three weeks from now. Copy the schedule above into your calendar, and then build the two day-after emails in each trial. They're the hardest part of the plan, so they'll show you quickly which tool suits you.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days to have the invitation and the posts drafted for you.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days to have the invitation and the posts drafted for you.

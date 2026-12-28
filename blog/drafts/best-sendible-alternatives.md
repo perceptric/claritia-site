@@ -305,7 +305,7 @@ SocialPilot is the first one to try. It does the same job and it doesn't punish 
 
 If three clients this year have asked whether you could "do the emails too", talk to us about those three. Leave the others where they're cheap. And if you're choosing tools for the whole office, we've put the rest in our guide to [marketing software for agencies](/blog/marketing-software-for-agencies).
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days with one client's campaign. It doesn't ask for a card.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days with one client's campaign. It doesn't ask for a card.
 
 ## FAQ
 

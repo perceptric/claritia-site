@@ -19,7 +19,7 @@ HubSpot's own forms are a reasonable place to start. The builder is free, and ev
 
 This guide compares eight form builders by how they connect to HubSpot, what they cost and where each one falls short.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form with conditional logic and a follow-up email, free for 30 days.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form with conditional logic and a follow-up email, free for 14 days.
 
 ## Key takeaways
 
@@ -110,7 +110,7 @@ The last column matters most here, because it shows how each tool gets a lead in
 
 | Tool | Best for | Free plan | Paid from | How it connects to HubSpot |
 |---|---|---|---|---|
-| [Claritia](/) | Forms that send leads to HubSpot and start follow-up email | 30-day free trial, 250 submissions | $39 a month, billed yearly | Native connection on every plan |
+| [Claritia](/) | Forms that send leads to HubSpot and start follow-up email | 14-day free trial, 250 submissions | $39 a month, billed yearly | Native connection on every plan |
 | [Fillout](https://www.fillout.com/) | A free plan with HubSpot included | Yes, 1,000 responses a month | $15 a month, billed yearly | Native, on every plan |
 | [Typeform](https://www.typeform.com/) | Brand-led forms | Yes, 10 responses a month | $28 a month, billed yearly | Maps questions to HubSpot properties |
 | [Jotform](https://www.jotform.com/) | Creating more than contacts | Yes, 5 forms and 100 submissions a month | $34 a month, billed yearly | Creates contacts, deals, tickets and companies |
@@ -179,14 +179,14 @@ The sync continues after the first answer. If someone corrects a job title in Hu
 
 - **Contacts only:** It creates and updates HubSpot contacts. For deals or tickets, choose Jotform.
 - **No meeting booking:** Keep HubSpot's scheduler or another one, and link to it from the thank-you screen.
-- **No free plan:** The trial ends after 30 days.
+- **No free plan:** The trial ends after 14 days.
 - **Newer tool:** Its app marketplace and community are smaller than those of the older names, and it has no Zapier or Make apps yet.
 
 ### Pricing
 
 Claritia charges by the emails you send in a month. Every plan has forms, social posts and unlimited teammates:
 
-- **Free trial:** $0 for 30 days, with no card. It includes 1,000 emails, 250 submissions and 100 AI credits, without HubSpot.
+- **Free trial:** $0 for 14 days, with no card. It includes 1,000 emails, 250 submissions and 100 AI credits, without HubSpot.
 - **Growth:** $49 a month, or $39 billed yearly. It adds HubSpot and other CRMs, your own wording and timing for follow-up emails, e-signatures and Stripe payments, with 10,000 emails and 2,000 submissions a month.
 - **Pro:** $149 a month, or $119 billed yearly. It includes 50,000 emails and 10,000 submissions a month, plus partial answers and follow-up emails from your own domain.
 - **Scale:** $399 a month, or $319 billed yearly. It includes 200,000 emails and unlimited submissions a month, plus Salesforce and your own domain for forms.
@@ -544,6 +544,6 @@ When you are ready for real leads:
 2. Match each question to a HubSpot property.
 3. Send one test answer and look for the new contact.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days with no card, and test your form with a real question from a customer.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days with no card, and test your form with a real question from a customer.
 
 The [HubSpot integration](/integrations/hubspot) page shows what syncs and how. If your team uses other tools too, see all [integrations](/integrations).

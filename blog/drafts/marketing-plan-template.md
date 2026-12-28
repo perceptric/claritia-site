@@ -215,7 +215,7 @@ The part that tends to stall is everything the plan asks for: the email to past 
 
 ![Tasks shared between a small team and Claritia for one campaign, with dates and a status for each](/assets/blog/ui/ui-campaigns-team.webp)
 
-It won't do your budget, it doesn't mail cards, and it posts to Facebook, Instagram, LinkedIn and X only. After a 30-day trial it's $49 a month, which would be $147 of Copper Street's $2,400. For one email a month and a few posts, the $12 email tool in their table is the better buy.
+It won't do your budget, it doesn't mail cards, and it posts to Facebook, Instagram, LinkedIn and X only. After a 14-day trial it's $49 a month, which would be $147 of Copper Street's $2,400. For one email a month and a few posts, the $12 email tool in their table is the better buy.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to turn the goal on your one page into a first month of emails and posts.
 

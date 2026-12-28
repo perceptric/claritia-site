@@ -197,7 +197,7 @@ You can also pick "opened in the last 30 days" as a ready-made group. On the Pro
 
 ![A group in Claritia made from one sentence, showing people who bought twice but not in the last 90 days](/assets/blog/ui/ui-email-segment.webp)
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to set up your new domain and send the first slices. The trial runs for 30 days and includes 1,000 emails, and no card is needed.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to set up your new domain and send the first slices. The trial runs for 14 days and includes 1,000 emails, and no card is needed.
 
 ## Conclusion
 

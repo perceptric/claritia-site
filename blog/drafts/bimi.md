@@ -199,7 +199,7 @@ A little. The record is on your domain, so no email tool can add it for you, and
 
 [Claritia](/platform/email), our own tool, does that on every plan, and it shows you whether SPF, DKIM and DMARC pass. It doesn't make the SVG, sell certificates or check your BIMI record.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to send from your own domain and get the DMARC part right first. You have 30 days, and we don't ask for a card.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to send from your own domain and get the DMARC part right first. You have 14 days, and we don't ask for a card.
 
 ## Conclusion
 

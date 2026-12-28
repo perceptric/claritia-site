@@ -168,6 +168,6 @@ Yes, but only the contacts move easily. Automations have to be rebuilt by hand, 
 
 Look at your last ten sales and write down what happened right before each one. If you mostly see calls and emails, start ActiveCampaign's trial. If you mostly see checkouts, open a free Klaviyo account and connect your store. Ten sales is a small sample, but it shows how your customers actually buy, and a list of features can't tell you that.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days if your list of ten shows a bit of both.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days if your list of ten shows a bit of both.
 
 Whichever tool you try, write one complete follow-up first, like the two in this guide. You can then build the same one in each tool and compare them fairly.

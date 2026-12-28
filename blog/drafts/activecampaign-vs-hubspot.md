@@ -182,6 +182,6 @@ We compare nine tools in our [HubSpot alternatives list](/blog/best-hubspot-alte
 
 Write your most important follow-up as a list of actions, the way we did for the first-aid company, and count them. If there are fewer than ten and your team wants a CRM, open a free HubSpot account and see whether people use it for a month. If there are more, build the follow-up during ActiveCampaign's 14-day trial.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days to see a full campaign drafted, and add the HubSpot sync once you pick a plan.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days to see a full campaign drafted, and add the HubSpot sync once you pick a plan.
 
 Keep the list whichever tool you choose. It tells you what the software has to do, and that makes every demo and every price page easier to judge.

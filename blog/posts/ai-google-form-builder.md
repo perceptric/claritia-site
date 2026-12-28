@@ -58,7 +58,7 @@ Your Google plan and your audience decide this:
 |---|---|---|---|
 | Gemini in Google Forms | Teams already on an eligible Google plan | Included in eligible Google Workspace and Google AI plans | Yes, through a linked sheet |
 | A Google Forms add-on | Free Google accounts that want AI in Forms | Varies by add-on | Yes, the form stays a Google Form |
-| An AI form builder | Lead forms, payments and branded forms | Free plans on Fillout, Tally and Jotform, a 30-day trial on Claritia | Yes, through each tool's integration |
+| An AI form builder | Lead forms, payments and branded forms | Free plans on Fillout, Tally and Jotform, a 14-day trial on Claritia | Yes, through each tool's integration |
 
 For internal surveys, class quizzes and team polls, Gemini or an add-on is enough. For forms that customers see, an AI form builder gives you more control over how the form looks, who sees which question and what happens after someone submits.
 
@@ -269,7 +269,7 @@ We read the prices for Fillout, Tally and Jotform on December 22, 2026:
 | Tool | Free plan | Paid plans start at, billed yearly | Google Sheets |
 |---|---|---|---|
 | Google Forms with Gemini | Not for Gemini | Depends on your Google plan | Built in |
-| Claritia | No, a 30-day trial | $39 a month | From Growth |
+| Claritia | No, a 14-day trial | $39 a month | From Growth |
 | [Fillout](https://www.fillout.com/pricing) | 1,000 responses a month | $15 a month | On the free plan |
 | [Tally](https://tally.so/pricing) | Unlimited forms and responses, within fair use | $24 a month | On the free plan |
 | [Jotform](https://www.jotform.com/pricing/) | 5 forms, 100 submissions a month | $34 a month | Yes |
@@ -294,7 +294,7 @@ This is the builder at work on a sign-up form for a coffee tasting:
 
 What each part costs:
 
-- **Building with AI:** the 30-day trial includes 100 AI credits. A whole new form uses 10 and a small change uses 1, so the workshop form with three fixes would use 13.
+- **Building with AI:** the 14-day trial includes 100 AI credits. A whole new form uses 10 and a small change uses 1, so the workshop form with three fixes would use 13.
 - **Google Forms import:** included on every plan, and in the trial.
 - **Google Sheets:** on every plan and in the free trial. Plans start at $49 a month, or $39 billed yearly.
 
@@ -388,6 +388,6 @@ pop: form | Written from her answers | Midday session, no nuts
 
 You write it once, and each person gets the details that match their answers. Follow-up emails are part of the trial, and your own wording and timing start on Growth.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days to build your sign-up form and see a follow-up email go out, with no card needed.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days to build your sign-up form and see a follow-up email go out, with no card needed.
 
 You can also read how the [Google Forms import](/integrations/google-forms) works, or browse 1,000 [form templates](/templates) for questions to reuse.

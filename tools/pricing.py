@@ -14,9 +14,9 @@ esc = shell.esc
 SIGNUP = "https://app.tryclaritia.com/signup"
 DEMO = "mailto:hello@tryclaritia.com?subject=Claritia%20demo"
 PLANS = [
-    {"id": "trial", "name": "Free trial", "for": "Try all of Claritia for 30 days", "m": 0, "y": 0,
+    {"id": "trial", "name": "Free trial", "for": "Try all of Claritia for 14 days", "m": 0, "y": 0,
      "btn": ("Start free trial", SIGNUP, "ghost"),
-     "top": ["1,000 emails in the 30 days", "100 AI credits in the 30 days", "250 form submissions in the 30 days", "3 social accounts", "Unlimited teammates", "Forms, social posts, email workflows and landing pages", "Claritia AI", "HubSpot, Slack, Google Sheets and your other tools", "API and MCP server"]},
+     "top": ["1,000 emails in the 14 days", "100 AI credits in the 14 days", "250 form submissions in the 14 days", "3 social accounts", "Unlimited teammates", "Forms, social posts, email workflows and landing pages", "Claritia AI", "HubSpot, Slack, Google Sheets and your other tools", "API and MCP server"]},
     {"id": "growth", "name": "Growth", "for": "For small teams that send each week", "m": 49, "y": 39,
      "btn": ("Start free trial", SIGNUP, "ghost"), "plus": "the trial",
      "top": ["10,000 emails/month", "1,000 AI credits/month", "2,000 form submissions/month", "5 social accounts", "No Claritia badge on forms", "e-Signatures and Stripe payments", "Custom brand"]},
@@ -41,11 +41,11 @@ SOON = "soon"
 # value; add SOON as a third item for a feature that isn't built yet.
 GROUPS = [
     ("Plan", [
-        ("Price", ["$0 for 30 days", ("$49/month", "$39/month"), ("$149/month", "$119/month"), ("$399/month", "$319/month"), "Custom"]),
-        ("Emails", ["1,000 in 30 days", "10,000/month", "50,000/month", "200,000/month", "Custom"]),
+        ("Price", ["$0 for 14 days", ("$49/month", "$39/month"), ("$149/month", "$119/month"), ("$399/month", "$319/month"), "Custom"]),
+        ("Emails", ["1,000 in 14 days", "10,000/month", "50,000/month", "200,000/month", "Custom"]),
         ("Extra email packs", [N, "From $10/month", "From $10/month", "From $10/month", "Custom"]),
-        ("AI credits", ["100 in 30 days", "1,000/month", "5,000/month", "15,000/month", "Custom"]),
-        ("Form submissions", ["250 in 30 days", "2,000/month", "10,000/month", "Unlimited", "Unlimited"]),
+        ("AI credits", ["100 in 14 days", "1,000/month", "5,000/month", "15,000/month", "Custom"]),
+        ("Form submissions", ["250 in 14 days", "2,000/month", "10,000/month", "Unlimited", "Unlimited"]),
         ("Social accounts", ["3", "5", "15", "50", "Custom"]),
         ("Teammates", ["Unlimited", "Unlimited", "Unlimited", "Unlimited", "Unlimited"]),
         ("Claritia badge on forms", ["Shown", "Removed", "Removed", "Removed", "Removed"]),
@@ -147,8 +147,9 @@ GROUPS = [
 ]
 
 FAQ = [
-    ("How does the free trial work?", "You get 30 days with all of Claritia and no card. The trial includes 1,000 emails, 100 AI credits, 250 form submissions and 3 social accounts, and you can connect your tools, such as HubSpot, Slack and Google Sheets. Salesforce is on Scale."),
-    ("What happens when the trial ends?", "Sending waits, AI writing stops, and new posts and new leads for your tools stop until your team picks a plan. Your tools stay connected, and your forms keep saving every answer, so no lead is lost."),
+    ("How does the free trial work?", "You get 14 days with all of Claritia and no card. The trial includes 1,000 emails, 100 AI credits, 250 form submissions and 3 social accounts, and you can connect your tools, such as HubSpot, Slack and Google Sheets. Salesforce is on Scale."),
+    ("What happens when the trial ends?", "Sending waits, AI writing stops, and new posts and new leads for your tools stop until your team picks a plan. Your tools stay connected, and your forms keep saving every answer, so no lead is lost. You'll see the new ones once you pick a plan."),
+    ("Do I lose my free days if I pick a plan early?", "No. Your first payment is taken when the free days end. Until then you can send up to 10,000 emails, and extra email packs start with your first payment."),
     ("Do teammates cost extra?", "No. Every plan has unlimited teammates at no extra cost. You pay for the plan, and the plan sets how many emails you can send."),
     ("What if we need more emails?", "Add extra email packs to any paid plan, as many as you need. 10,000 more emails cost $10 a month, 50,000 cost $40 and 100,000 cost $70. You can also move up a plan."),
     ("What is an AI credit?", "One thing Claritia AI does for you, like writing a form or drafting an email. A small change is 1 credit and a whole new form is 10. When credits run out, AI writing waits for the next month. Your forms and workflows keep running."),
@@ -231,7 +232,7 @@ def price(m, y):
 def per(p):
     if p["m"] is None:
         return ""
-    return "/month" if p["m"] else "for 30 days"
+    return "/month" if p["m"] else "for 14 days"
 
 
 def cell(v, pick):
@@ -335,7 +336,7 @@ def page():
       </div>
       {enterprise(ent)}
       {packs()}</div>"""
-    who = (("teams", "users", "Everyone's in", "No extra seats to buy"), ("man-smiling-office", "card", "Free for 30 days", "No card needed"))
+    who = (("teams", "users", "Everyone's in", "No extra seats to buy"), ("man-smiling-office", "card", "Free for 14 days", "No card needed"))
     main = f"""<div id="pricing">
 {kit.hero("One price", "for your whole team", "Every plan has forms, social posts, email and AI. Pick a plan by how many emails you send. Teammates are free and unlimited.", who, cta=bill, after=plans, id="price-h")}
 {kit.scenes("On every plan,", "even the trial", [("attract", "Get noticed", "Post to LinkedIn, Instagram, X and Facebook from one calendar."), ("collect", "Collect leads", "As many forms as you like, with 1,000 templates to start from."), ("nurture", "Follow up", "Emails that go out on their own when someone fills in a form."), ("measure", "See what worked", "Clicks, sign-ups and answers, all in one place.")])}
@@ -364,7 +365,7 @@ def page():
 
 {cta()}"""
     title = "Pricing and Plans, Free for 30 Days"
-    desc = "Start with a 30-day free trial. Growth $49, Pro $149 and Scale $399 a month, with unlimited teammates, forms and social on every plan. Add email packs as you grow."
+    desc = "Start with a 14-day free trial. Growth $49, Pro $149 and Scale $399 a month, with unlimited teammates, forms and social on every plan. Add email packs as you grow."
     return shell.head(title, desc, "/pricing", STYLE) + "\n" + shell.body(sample.ICONS + main)
 
 
@@ -394,7 +395,7 @@ def markdown():
             lines.append(f"| {label} | " + " | ".join(md_cell(v) for v in it[1]) + " |")
     lines += [
         "",
-        "- Free trial: 30 days, no card needed. You can connect your tools, except Salesforce, which is on Scale. When it ends, sending waits, AI writing stops, and new social posts and new leads for your tools stop until the team picks a plan. Forms keep saving every answer, so no lead is lost.",
+        "- Free trial: 14 days, no card needed. You can connect your tools, except Salesforce, which is on Scale. When it ends, sending waits, AI writing stops, and new social posts and new leads for your tools stop until the team picks a plan. Forms keep saving every answer, and the new ones show once a plan is picked. A plan picked during the trial is first paid when the free days end, and sends up to 10,000 emails until then.",
         "- Billed monthly. Pay yearly and save 20%. Change or cancel any time from Settings.",
         "- Extra email packs, on any paid plan, as many as you need: " + ", ".join(f"+{n} emails for ${d}/month" for n, d in PACKS) + ".",
         "- An AI credit is one thing Claritia AI does: a small change is 1 credit, a whole new form is 10.",

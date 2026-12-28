@@ -268,7 +268,7 @@ You'd ask for it in a line, something like "make a download page for my Unpaid I
 
 It'll also turn your eight questions into eight [LinkedIn posts](/platform/social), which is two months of Tuesdays.
 
-It's $49 a month after a 30-day trial. A few things to know: it doesn't book meetings, so you'd paste in the link from whatever calendar you use. Your letter goes out from your own domain on that plan, but the five emails that follow the form only do from Pro, at $149. Changing the wording and the waits on those starts with Growth, so in the trial you're looking at drafts. New sign-ups can go into [HubSpot](/integrations/hubspot) or a spreadsheet.
+It's $49 a month after a 14-day trial. A few things to know: it doesn't book meetings, so you'd paste in the link from whatever calendar you use. Your letter goes out from your own domain on that plan, but the five emails that follow the form only do from Pro, at $149. Changing the wording and the waits on those starts with Growth, so in the trial you're looking at drafts. New sign-ups can go into [HubSpot](/integrations/hubspot) or a spreadsheet.
 
 If you've got a small list and this is all you want, you may not have to pay anyone. [MailerLite](https://www.mailerlite.com/pricing) is free up to 250 people. Its free automations stop at five steps, as of December 22, 2026, so you'd have to trim the series. Keep emails 1, 4 and 5.
 
@@ -286,7 +286,7 @@ Write down the eight things you look at first. Do it roughly, on the back of som
 
 If you can, you've got your page, and that was the difficult part. The emails are only what you'd have told them in the first two weeks anyway.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, and have it up before the next project swallows you.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, and have it up before the next project swallows you.
 
 If you'd rather start from something finished, we have a [process health check](/templates/consulting-process-health-check) you can change, and our [small business email guide](/blog/email-marketing-for-small-business) explains how to set up your sending address.
 

@@ -13,7 +13,7 @@ Without a score, most teams answer leads in the order they arrive. A student wri
 
 This guide explains how lead scoring works, the six types of score, a point model you can copy, what to do at each score, and the tools that can run it. A short list of rules on one page is enough to start.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form that asks the questions your score needs and saves every answer, free for 30 days.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form that asks the questions your score needs and saves every answer, free for 14 days.
 
 ## Key takeaways
 

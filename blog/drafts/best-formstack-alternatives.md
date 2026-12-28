@@ -57,7 +57,7 @@ What it won't do is pass a request from one coworker to another for a yes or no.
 **Cons:**
 - No HIPAA, at all
 - No approval steps between coworkers
-- No free plan after the 30-day trial
+- No free plan after the 14-day trial
 
 **Pricing:**
 - Growth: $49/month, or $39 billed yearly, 2,000 answers a month

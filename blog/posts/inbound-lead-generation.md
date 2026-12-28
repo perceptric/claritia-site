@@ -14,7 +14,7 @@ Small B2B teams tend to spend their effort on the first and run out of time for 
 
 This guide covers which channels to choose, what the form should ask, how fast to reply, and how to book and follow up.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form for your inbound leads and start a follow-up email for each one, free for 30 days.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form for your inbound leads and start a follow-up email for each one, free for 14 days.
 
 ## Key takeaways
 
@@ -387,6 +387,6 @@ Good inbound lead generation comes down to a few channels you can keep up, and a
 
 Start with the reply, because it's the quickest part to fix. You need one short form, one owner for the leads, and a first email that goes out on its own. Then add channels.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first inbound lead form with a follow-up email behind it, free for 30 days.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first inbound lead form with a follow-up email behind it, free for 14 days.
 
 If you'd rather look around first, the [lead generation templates](/templates/category/lead-generation) are a good source of questions to borrow.

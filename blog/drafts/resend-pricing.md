@@ -282,4 +282,4 @@ Resend's price is easy to predict once you treat it as two bills. One follows yo
 
 To find your own cost, look up last month's app emails and today's subscriber count, find both in the tables above, and add them together. If you're still early, start on the free plan and upgrade when the daily limit gets in your way.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days if you'd like app emails and newsletters in the same place.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days if you'd like app emails and newsletters in the same place.

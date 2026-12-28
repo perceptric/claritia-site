@@ -66,7 +66,7 @@ What it doesn't have is a CRM. No deals, no pipeline, no scores. If you've got p
 
 **Cons:**
 - No CRM
-- No free plan, just a 30-day trial
+- No free plan, just a 14-day trial
 - Salesforce only connects on the biggest plan
 
 **[Pricing](/pricing):**
@@ -295,7 +295,7 @@ Then try your first pick with 200 real contacts. Use people you know. You won't 
 
 Stores should start with Klaviyo and keep an eye on the size of the list. Companies with a sales team should look at HubSpot, wince, and then work out what a lost shop costs them. If you're already in Mailchimp, spend an hour with the chat connection before you spend a weekend leaving.
 
-If your customers are scattered and your marketing comes in bursts, a launch here and a sale there, try ours. The trial is 30 days with 1,000 emails, and you can connect your store or upload that spreadsheet on the first day.
+If your customers are scattered and your marketing comes in bursts, a launch here and a sale there, try ours. The trial is 14 days with 1,000 emails, and you can connect your store or upload that spreadsheet on the first day.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** and read every email and post before you approve it.
 

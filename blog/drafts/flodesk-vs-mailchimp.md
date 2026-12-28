@@ -276,6 +276,6 @@ Flodesk is the better value for a growing list and one login. Mailchimp is the b
 
 If you're still undecided, a small test will help. Send yourself two emails, one from Flodesk's trial and one from Mailchimp's free plan, with the same photo and the same words. Open both on your phone, and ask someone whose taste you trust which one looks more like your brand.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days to add a third email to that test, made from your website's own style.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days to add a third email to that test, made from your website's own style.
 
 If all three look good, let your list size and your team decide. For a tool that charges by emails sent, read our [Brevo vs Mailchimp comparison](/blog/brevo-vs-mailchimp). If you're building your first list, our [guide to email for small businesses](/blog/email-marketing-for-small-business) starts with the people you already serve.

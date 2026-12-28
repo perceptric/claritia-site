@@ -207,4 +207,4 @@ The choice depends on one number, which is how many people would log in to post.
 
 If the answer is one person, apply for HootGiving and wait for the approval before you pay. If it's two, compare Hootsuite's $78 with the tools above, and decide whether you'd use the inbox and monitoring. If it's three or more, start with Buffer, or with another plan that lets everyone in for one price. When all of your followers are on Facebook and Instagram, try Meta's free tool before any of these.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, without a card, and plan your next appeal with everyone who helps you.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, without a card, and plan your next appeal with everyone who helps you.

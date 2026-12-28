@@ -217,6 +217,6 @@ Yes, at every size we compared. For 5,000 people, Comfort costs $49 a month and 
 
 To choose a MailerLite plan, find two numbers in the tool you use today: your active subscribers, and the emails you sent last month. Look up your list size in the price table, and multiply that size by ten. If you sent fewer emails than the result, Comfort will cover you. If you sent more, compare the price of the next size with the price of Power before you decide.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days with no card, and plan your next event from a single sentence.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days with no card, and plan your next event from a single sentence.
 
 If you'd like to see these prices next to other tools, read our guide to [how much email marketing costs](/blog/email-marketing-cost).

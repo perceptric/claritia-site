@@ -187,6 +187,6 @@ The pricing page doesn't mention extra seats or accounts for Starter. Ask their 
 
 Before you compare anything else, count the people who need a login and then the accounts you post to. If you have three people and twelve accounts or fewer, start Loomly's trial and ask everyone to use the calendar for a week. If you're over either number, write to their team about extra seats before you pay for Beyond, and price one other tool at the size you expect to be next year.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days when your team is bigger than your account list.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days when your team is bigger than your account list.
 
 Whichever tool you try, collect everyone's opinion before the trial ends. The price only makes sense if the three people it covers all open the calendar.

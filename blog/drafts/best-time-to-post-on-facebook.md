@@ -212,7 +212,7 @@ If you're also on LinkedIn or X, or if the same news should go out as an email, 
 
 That last number is the one I'd look at. Everybody liked Walter. It'd be good to know if anybody booked a lane.
 
-Claritia doesn't post to TikTok, YouTube, Pinterest or Threads, and it costs $49 a month after the 30-day trial. If either of those rules it out, our lists of [Buffer alternatives](/blog/best-buffer-alternatives) and [Loomly alternatives](/blog/best-loomly-alternatives) have others.
+Claritia doesn't post to TikTok, YouTube, Pinterest or Threads, and it costs $49 a month after the 14-day trial. If either of those rules it out, our lists of [Buffer alternatives](/blog/best-buffer-alternatives) and [Loomly alternatives](/blog/best-loomly-alternatives) have others.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to write and schedule all eight test posts in one go. The trial is long enough to run the test twice.
 

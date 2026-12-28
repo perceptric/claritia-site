@@ -321,7 +321,7 @@ What you gain depends on what you use now:
 - **From Jotform:** Every plan includes unlimited forms and unlimited teammates.
 - **From either one:** Conditional logic, calculations and hidden fields for UTM tags, which record the campaign someone came from, are on every plan. So are CRM connections, apart from Salesforce. Stripe payments and e-signatures start on Growth.
 
-The 30-day free trial includes 250 submissions. Growth costs $49 a month ($39 billed yearly), with 2,000 submissions a month and your own wording in the follow-up emails. Our [pricing](/pricing) page compares the plans.
+The 14-day free trial includes 250 submissions. Growth costs $49 a month ($39 billed yearly), with 2,000 submissions a month and your own wording in the follow-up emails. Our [pricing](/pricing) page compares the plans.
 
 Look elsewhere if you need:
 

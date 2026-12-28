@@ -197,7 +197,7 @@ The way you work is different too. You describe what you want, such as "a spring
 
 ![A task list in Claritia for a spring campaign, with drafts done by Claritia and jobs for three teammates](/assets/blog/ui/ui-campaigns-team.webp)
 
-There are good reasons to stay with Mailchimp. Stay if you depend on one of its many integrations, if you want texts in the same account, or if the free plan still covers you. Claritia has a 30-day trial and no free plan after it, and texts only work through your own Twilio account.
+There are good reasons to stay with Mailchimp. Stay if you depend on one of its many integrations, if you want texts in the same account, or if the free plan still covers you. Claritia has a 14-day trial and no free plan after it, and texts only work through your own Twilio account.
 
 ## FAQs about Mailchimp pricing
 
@@ -231,6 +231,6 @@ Before you compare tools, find out what you should be paying now. Open your audi
 
 If the bill is still high after the cleanup, it's because your real list is large, and paying by the email may cost less. Multiply your readers by the number of emails you send in a month, and compare the result with the chart above.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days with your whole list, however large it is. You don't need to enter a card.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days with your whole list, however large it is. You don't need to enter a card.
 
 If you decide to switch, our [step-by-step move from Mailchimp](/blog/move-from-mailchimp-to-claritia) shows what comes across and what you'll need to rebuild.

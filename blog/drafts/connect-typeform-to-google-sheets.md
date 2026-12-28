@@ -173,7 +173,7 @@ Connect one form to one new sheet, send yourself an answer and read the row. The
 
 After that, the only rule is to try changes on a copy first. And if you do find a zero one Monday morning, you'll know where to look.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, with no card, and send a welcome email to everyone who signs up.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, with no card, and send a welcome email to everyone who signs up.
 
 ## FAQ
 

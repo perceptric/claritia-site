@@ -13,7 +13,7 @@ Choose one of the other tools when your visitors need a different way to reach y
 
 This guide explains which format suits which page, compares the seven tools on price and limits, and shows what each one does with a lead after it arrives.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to capture leads with a form or popup that starts a follow-up email right away, free for 30 days.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to capture leads with a form or popup that starts a follow-up email right away, free for 14 days.
 
 ## Key takeaways
 
@@ -116,7 +116,7 @@ We read these prices on December 22, 2026, on each company's own page. Tidio's w
 
 | Tool | Best for | Free plan | Paid from | How it captures leads |
 |---|---|---|---|---|
-| [Claritia](/) | Forms that start follow-up emails and send leads to your CRM | 30-day free trial, 250 submissions | $39 a month, billed yearly | Forms in the page, popups, slide-ins and side tabs |
+| [Claritia](/) | Forms that start follow-up emails and send leads to your CRM | 14-day free trial, 250 submissions | $39 a month, billed yearly | Forms in the page, popups, slide-ins and side tabs |
 | [HubSpot](https://www.hubspot.com/) | Teams that want forms and chat inside a CRM | Yes, for up to 2 users | $20 a seat a month (Starter) | Forms, live chat and chatbots |
 | [OptinMonster](https://optinmonster.com/) | Popups on content-heavy sites | Free trial with 500 impressions | $210 a year | Popups, floating bars and inline forms |
 | [Tidio](https://www.tidio.com/) | Capturing leads in live chat | Yes, 50 human conversations a month | $33 a month, billed yearly | Live chat, chat Flows and an AI agent |
@@ -190,7 +190,7 @@ Claritia can write the form from one sentence or from your website, or you can s
 
 You pay by the number of emails you send. Every plan includes forms, social posts and unlimited teammates, and the trial doesn't need a card.
 
-- **Free trial:** 30 days at no cost. It covers 1,000 emails, 250 submissions and 100 AI credits.
+- **Free trial:** 14 days at no cost. It covers 1,000 emails, 250 submissions and 100 AI credits.
 - **Growth:** $49 a month ($39 billed yearly), with 10,000 emails, 2,000 submissions and 1,000 AI credits a month. CRMs such as HubSpot, e-signatures and Stripe payments start here.
 - **Pro:** $149 a month ($119 billed yearly), with 50,000 emails, 10,000 submissions and 5,000 AI credits a month. It adds partial answers, a custom tracking domain, inbox health and follow-up emails from your own domain.
 - **Scale:** $399 a month ($319 billed yearly), with 200,000 emails, 15,000 AI credits and unlimited submissions a month. You can also connect Salesforce and show forms on your own web address.
@@ -549,7 +549,7 @@ It depends on how visitors reach you. If you sell to businesses through calls, c
 
 ### Is there free lead capture software?
 
-Yes. HubSpot, Tidio, Typeform and Fillout all have free plans, and Claritia has a 30-day free trial.
+Yes. HubSpot, Tidio, Typeform and Fillout all have free plans, and Claritia has a 14-day free trial.
 
 The limits differ. Fillout allows 1,000 responses a month, Tidio 50 human conversations and Typeform 10 responses. Claritia's trial allows 250 submissions.
 

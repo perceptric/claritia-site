@@ -205,7 +205,7 @@ The director writes or approves these emails once. After that, every new family 
 
 ![A report download form with three things switched on for each new answer: add to HubSpot, post in Slack and send the report](/assets/blog/ui/ui-app-forms.webp)
 
-Claritia doesn't do everything that Cognito Forms does. It has no client portal and no approval steps for requests, and it has no free plan after the 30-day trial. If those are the reasons you're considering Cognito Forms, it's the better choice for you. The same is true if you work alone and only need forms, because Pro costs less.
+Claritia doesn't do everything that Cognito Forms does. It has no client portal and no approval steps for requests, and it has no free plan after the 14-day trial. If those are the reasons you're considering Cognito Forms, it's the better choice for you. The same is true if you work alone and only need forms, because Pro costs less.
 
 ## FAQs about Cognito Forms pricing
 
@@ -239,4 +239,4 @@ The price of Cognito Forms depends on two numbers, so start by writing them down
 
 If you find that you're paying mostly for logins, or that the work begins after the form is sent, compare that price with a tool that includes the emails.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, with no card, and build your next registration form along with the email that follows it.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, with no card, and build your next registration form along with the email that follows it.

@@ -84,7 +84,7 @@ For the two of them it's $49, about half of what Flodesk would charge. For one p
 **Cons:**
 - Flodesk is cheaper for a big list you email weekly
 - No upsells, funnels or course pages
-- A 30-day trial, but no free plan
+- A 14-day trial, but no free plan
 
 **Pricing:**
 - Growth: $49/month, or $39 billed yearly, 10,000 emails
@@ -287,7 +287,7 @@ Count two things: the people on your list, and the people who need to log in.
 
 If the second number is one and the first is over 5,000, stay where you are. If you've got 1,000 readers and a friend who wants to help, almost anything here will save you money, and MailerLite is the easy pick. If what you're short of is hours and not dollars, try Claritia, and let it do the first draft of everything.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days. Give it your website and see how close the first draft gets to your style.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days. Give it your website and see how close the first draft gets to your style.
 
 ## FAQ
 

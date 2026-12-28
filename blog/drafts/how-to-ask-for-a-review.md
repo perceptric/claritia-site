@@ -331,7 +331,7 @@ We make [Claritia](/platform/email), and this is a job it does well. A workflow 
 
 A few things it doesn't do. It won't collect your Google reviews or answer them, it can't see who's left one, and texts only go through your own Twilio account. If you want all of that in one place, look for reputation management software. And if you've got ten customers a month, the Friday method costs nothing.
 
-Growth is [$49 a month](/pricing) for up to 10,000 emails, after a 30-day trial.
+Growth is [$49 a month](/pricing) for up to 10,000 emails, after a 14-day trial.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to send your review request by itself, the day after every job.
 

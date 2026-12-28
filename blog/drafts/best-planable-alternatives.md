@@ -294,7 +294,7 @@ Paying for the year helps as well. Basic with both extras drops from $62 to $52.
 
 Growing agencies should try SocialPilot first. Freelancers should try Pallyy. If your clients are slow, Social Champ's email link might be worth more to you than any feature on this page. And if you're doing newsletters for the same clients, try ours with one of them and see how the month goes.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days with one real client. You won't need a card, and neither will they.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days with one real client. You won't need a card, and neither will they.
 
 ## FAQ
 

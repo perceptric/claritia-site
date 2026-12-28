@@ -86,7 +86,7 @@ It posts to LinkedIn, Instagram, X and Facebook. That happens to be all four of 
 **Cons:**
 - The highest starting price on this list
 - Four networks
-- No free plan after the 30-day trial
+- No free plan after the 14-day trial
 
 **[Pricing](/pricing):**
 - Growth: $49/month, or $39 billed yearly, 5 accounts and 10,000 emails
@@ -299,7 +299,7 @@ Alone, take Buffer's free plan if you've got three accounts and Zoho Social if y
 
 Come to Claritia when the posts are the small part, and the emails and the bookings are what you keep falling behind on. If you're not sure which networks deserve your time in the first place, start with our [social media guide for small businesses](/blog/social-media-marketing-for-small-business).
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days without a card, and cancel one of the other bills if it works.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days without a card, and cancel one of the other bills if it works.
 
 ## FAQ
 

@@ -77,7 +77,7 @@ It costs more than Mailjet, and there's no way around that. Mailjet starts at $9
 
 **Cons:**
 - A much higher starting price than Mailjet
-- No free plan after the 30-day trial
+- No free plan after the 14-day trial
 - No dedicated IP address on the plan list
 
 **Pricing:**
@@ -245,7 +245,7 @@ Imagine a cooking school. It has 3,000 people on its list and writes to them eve
 | Tool | Monthly bill | Welcome email? | Free plan |
 |---|---|---|---|
 | Mailjet Premium | $29 | Yes | 6,000 emails, 200 a day |
-| Claritia Growth | $59 | Yes | 30-day trial |
+| Claritia Growth | $59 | Yes | 14-day trial |
 | Brevo Standard | More than $18 | Yes | 300 a day |
 | Sender | Not listed for 3,000 people | Yes | 15,000 emails, 2,500 people |
 | MailerSend Hobby | $20.50 | No | 500 emails |

@@ -199,4 +199,4 @@ We compare other tools in our guides to [AWeber alternatives](/blog/best-aweber-
 
 Look at the five features again and pick the one that you'd miss most if your tool didn't have it. Start a 14-day trial with the company that does it better, and send one real email to a small group. If both would do, let the price at your list size decide.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, and use it to promote the next event you need to fill.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, and use it to promote the next event you need to fill.

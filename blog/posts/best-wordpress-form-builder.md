@@ -13,7 +13,7 @@ Check two things before you buy. Four of the six plugins here sell the first yea
 
 This guide compares six plugins and two hosted tools, with first-year and renewal prices kept apart, and shows which plan holds logic, calculations, payments and HubSpot.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to put a form on your WordPress site and write back to each person, free for 30 days.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to put a form on your WordPress site and write back to each person, free for 14 days.
 
 ## Key takeaways
 
@@ -95,7 +95,7 @@ This table shows the first paid plan of each tool. Claritia and Jotform are host
 
 | Tool | Best for | Free version | First year | Every year after |
 |---|---|---|---|---|
-| [Claritia](/) | Forms that start follow-up emails | 30-day trial, 250 submissions | $39 a month, billed yearly | Same |
+| [Claritia](/) | Forms that start follow-up emails | 14-day trial, 250 submissions | $39 a month, billed yearly | Same |
 | [WPForms](https://wpforms.com/) | Beginners who want a guided builder | WPForms Lite | $49.50 | $99 |
 | [Gravity Forms](https://www.gravityforms.com/) | Developers and complex sites | None | $59 | $59 |
 | [Formidable Forms](https://formidableforms.com/) | Calculators and data apps | Yes, without logic or calculations | $39.50 | $79 |
@@ -173,7 +173,7 @@ Plans go by emails sent, so extra forms or teammates don't change the price. The
 
 | Plan | Price a month | Billed yearly | Each month | Adds |
 |---|---|---|---|---|
-| Free trial | $0 for 30 days | $0 | 1,000 emails, 250 submissions and 100 AI credits in total | Logic, calculations, file uploads |
+| Free trial | $0 for 14 days | $0 | 1,000 emails, 250 submissions and 100 AI credits in total | Logic, calculations, file uploads |
 | Growth | $49 | $39 | 10,000 emails, 2,000 submissions, 1,000 AI credits | HubSpot and other CRMs, e-signatures, Stripe payments |
 | Pro | $149 | $119 | 50,000 emails, 10,000 submissions, 5,000 AI credits | Partial answers, inbox health, follow-ups from your own domain |
 | Scale | $399 | $319 | 200,000 emails, unlimited submissions, 15,000 AI credits | Salesforce, forms on your own domain |
@@ -567,7 +567,7 @@ It shouldn't add much. A small script loads the form from the tool's own servers
 
 ### Which WordPress form builder has the best free version?
 
-Forminator, for most sites, because it includes logic, one-time payments and HubSpot. The free version of Fluent Forms has logic and Stripe payments, and Ninja Forms Core has calculations. WPForms Lite and the free version of Formidable Forms leave out conditional logic. Claritia has a 30-day trial with 250 submissions and no lasting free plan.
+Forminator, for most sites, because it includes logic, one-time payments and HubSpot. The free version of Fluent Forms has logic and Stripe payments, and Ninja Forms Core has calculations. WPForms Lite and the free version of Formidable Forms leave out conditional logic. Claritia has a 14-day trial with 250 submissions and no lasting free plan.
 
 ### Can a WordPress form send leads to HubSpot?
 

@@ -83,7 +83,7 @@ We're not the place for clever popup rules, though. There are no prize wheels, y
 **Cons:**
 - Few rules about who sees it
 - No testing one popup against another
-- No free plan after the 30-day trial
+- No free plan after the 14-day trial
 
 **Pricing:**
 - Growth: $49/month, 2,000 form answers and 10,000 emails

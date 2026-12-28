@@ -63,7 +63,7 @@ It won't buy ads or write blog articles, and it doesn't post to TikTok. If your 
 **Cons:**
 - Four social networks, none of them for video
 - Payments in forms aren't part of the trial
-- No free plan once the 30 days are up
+- No free plan once the 14 days are up
 
 **[Pricing](/pricing):**
 - Growth: $49/month, 10,000 emails
@@ -295,7 +295,7 @@ For a campaign with several moving parts, start with Claritia. If the emails jus
 
 And if you try one thing today, type your own version of that sentence, with your event, your date and your price, into whichever two you're curious about. Ten minutes later you'll know more than any list can tell you, including this one.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days with one real event. There's no card to enter.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days with one real event. There's no card to enter.
 
 ## FAQ
 

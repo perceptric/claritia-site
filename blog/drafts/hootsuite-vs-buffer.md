@@ -265,4 +265,4 @@ If more than one person needs to log in, Buffer will almost always cost less tha
 
 Before you pay for a year of either, test your choice with one real week of posts. Use the ones you already have planned, and ask everyone who will use the tool to publish at least one. The person who uses it least is the one to listen to, because a tool that Eli can manage in ten minutes will work for the rest of the team.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days if you want your posts and emails planned together.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days if you want your posts and emails planned together.

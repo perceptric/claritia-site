@@ -77,7 +77,7 @@ We don't have A/B tests or heatmaps (pictures that show where people click). If 
 **Cons:**
 - No testing of two versions
 - More than you need for a single page and nothing else
-- A 30-day trial, and then no free plan
+- A 14-day trial, and then no free plan
 
 **Pricing:**
 - Growth: $49/month, or $39 billed yearly, with 2,000 form answers a month

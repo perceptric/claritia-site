@@ -75,7 +75,7 @@ Now what's missing. We don't list exit intent, prize wheels or A/B tests for for
 **Cons:**
 - No exit intent
 - No A/B tests on forms
-- No free plan after the 30-day trial
+- No free plan after the 14-day trial
 
 **Pricing:**
 - Growth: $49/month, or $39 billed yearly, 10,000 emails a month

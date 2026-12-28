@@ -192,4 +192,4 @@ It depends on what grows. If you add people, Later charges only $3.75 a month fo
 
 Write down how many people need a login and how many brands you have. Find that box in the first table, and try the cheaper tool with next week's real posts. If the season matters to your business, also check that the plan keeps results for long enough to compare one year with the next. For every plan in detail, see our guides to [Metricool's prices](/blog/metricool-pricing) and [Later's](/blog/later-pricing).
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** if you'd like your regulars to hear from you by email as well. The first 30 days cost nothing.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** if you'd like your regulars to hear from you by email as well. The first 14 days cost nothing.

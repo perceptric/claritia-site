@@ -288,7 +288,7 @@ At your next Monday meeting, open the calendar and count what's on it. Mostly po
 
 Then put one real launch in it and ask a colleague who wasn't involved what's late. If they can tell you, it's working.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days with everyone from that meeting. No card needed.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days with everyone from that meeting. No card needed.
 
 ## FAQ
 

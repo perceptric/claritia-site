@@ -169,6 +169,6 @@ Mailchimp lists more than 300 integrations, and Shopify is among them, so search
 
 Go back to the table near the top and mark the emails your business really sends. If they're all marketing emails, compare Mailchimp with SendGrid's newsletter plans at your list size. If they're all app emails, start with an email API. In both cases, one tool is enough.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days if you send both kinds and want to keep them in one place.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days if you send both kinds and want to keep them in one place.
 
 If you're still learning the marketing side, our [email marketing guide for small businesses](/blog/email-marketing-for-small-business) explains how to plan and write your first newsletters.

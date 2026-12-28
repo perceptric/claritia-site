@@ -185,4 +185,4 @@ Both offer a connection called MCP. It lets an AI assistant work with your accou
 
 Make a list of every email your company sends, and write next to each one who should be able to change it. If the developer's name appears on nearly all of them, choose Resend. If it's the marketer's name, choose Brevo. If the list is evenly divided, start with both for $18 a month, and look again when the two of you begin asking each other for changes.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, and let your marketer reword a receipt without waiting for a developer.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, and let your marketer reword a receipt without waiting for a developer.

@@ -205,7 +205,7 @@ It makes more sense when one or two people are doing everything. A winter appeal
 
 You pay for emails and not for contacts, so the 3,200 birthday donkeys wouldn't cost anything. Two newsletters a month to 4,700 people is 9,400 emails, and the $49 plan has 10,000. Everyone on the team gets a login, and forms can take donations through Stripe, PayPal or Square on that plan.
 
-We don't have a nonprofit discount on the pricing page, though you can ask at hello@tryclaritia.com. There's no free plan either, only a 30-day trial.
+We don't have a nonprofit discount on the pricing page, though you can ask at hello@tryclaritia.com. There's no free plan either, only a 14-day trial.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to see your next appeal drafted as emails, posts and a form.
 

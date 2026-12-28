@@ -73,7 +73,7 @@ There are two gaps you should know about. Our plan page doesn't list PDF carouse
 **Cons:**
 - No carousels or first comments listed
 - Only LinkedIn, Instagram, X and Facebook
-- A 30-day trial, and no free plan after it
+- A 14-day trial, and no free plan after it
 
 **[Pricing](/pricing):**
 - Growth: $49/month, or $39 billed yearly, 5 social accounts and 10,000 emails
@@ -333,7 +333,7 @@ Start with Buffer's free plan. We make one of the other tools on this list and w
 
 Come to us when the post is part of something bigger, and you're tired of writing the same news three times. For everything outside LinkedIn, our [small business guide to social media](/blog/social-media-marketing-for-small-business) is a good next read, and so is our list of [Buffer alternatives](/blog/best-buffer-alternatives).
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, no card needed. Bring one real event and see what it drafts.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, no card needed. Bring one real event and see what it drafts.
 
 ## FAQ
 

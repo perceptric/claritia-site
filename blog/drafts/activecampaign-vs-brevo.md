@@ -199,6 +199,6 @@ It depends on what you'd miss most. Our list of [ActiveCampaign alternatives](/b
 
 Write down your own follow-up as a list of steps, like the solar company's. Mark the two steps that you believe would win you the most business, and look up which plan each tool needs for those two. The rest can wait. You can add a step later, and you'll make a better choice when you compare two real needs than when you compare every feature.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days and paste your steps in as the first request.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days and paste your steps in as the first request.
 
 If those two steps turn out to be enough for this year, that is a good result. A short follow-up that is running helps you more than a long one that is still being planned.

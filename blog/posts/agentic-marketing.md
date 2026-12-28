@@ -346,4 +346,4 @@ Agentic marketing works best with a clear goal, complete facts and a person who 
 
 Pick an event, launch or offer you have coming up in the next month. Write its goal in one sentence, with a number and a date.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days with no card, and see the plan it makes from your sentence.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days with no card, and see the plan it makes from your sentence.

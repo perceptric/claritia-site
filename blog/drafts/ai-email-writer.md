@@ -73,7 +73,7 @@ If you send one email a month and you're fond of the tool you have, keep it. Use
 
 **Cons:**
 - Costs more than a chat assistant
-- 30-day trial, and no free plan after it
+- 14-day trial, and no free plan after it
 - 100 AI credits in the trial, which go quickly if you're fussy
 
 **[Pricing](/pricing):**

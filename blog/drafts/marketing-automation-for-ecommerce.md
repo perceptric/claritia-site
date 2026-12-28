@@ -239,7 +239,7 @@ Get your order list out tonight and find ten people who bought twice. That gives
 
 Then build the checkout reminder, place a test order, and leave it alone for a week before you start the next. One flow a week is plenty. If two emails land on the same customer in the same hour, you want to be able to guess why.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days with your own store connected. No card needed.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days with your own store connected. No card needed.
 
 ## FAQ
 

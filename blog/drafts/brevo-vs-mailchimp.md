@@ -289,4 +289,4 @@ button: Join the club
 
 Our [email guide for small businesses](/blog/email-marketing-for-small-business) can also help you set a schedule.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days if you also want the posts and sign-up forms that go with those emails.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days if you also want the posts and sign-up forms that go with those emails.

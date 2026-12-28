@@ -74,7 +74,7 @@ It doesn't watch people. There's no scoring, no record of which pages they looke
 **Cons:**
 - No lead scoring and no CRM
 - Your own domain for follow-ups needs Pro
-- No free plan after the 30-day trial
+- No free plan after the 14-day trial
 
 **[Pricing](/pricing):**
 - Growth: $49/month, 10,000 emails, 2,000 form answers

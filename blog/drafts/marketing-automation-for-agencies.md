@@ -225,7 +225,7 @@ This one waits two days, then goes one of two ways depending on whether the firs
 
 A few things to know before you promise it to anyone. We don't list a way to copy a workflow from one workspace to the next, which is another reason to keep that master document. There's no agency discount on our pricing page, though you can ask at hello@tryclaritia.com. And the automatic reply after a form only comes from the client's own domain on Pro, at $149 a month. Campaigns do on every plan.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days and build one client's inquiry form and first reply. You don't need a card.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days and build one client's inquiry form and first reply. You don't need a card.
 
 If the client has an online store, orders can start the workflows and nobody has to update a list. That's a different set, and it's in our guide to [marketing automation for ecommerce](/blog/marketing-automation-for-ecommerce).
 

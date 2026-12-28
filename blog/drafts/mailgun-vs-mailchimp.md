@@ -171,4 +171,4 @@ Go back to the three questions and write down your answers. If you stopped at th
 
 If one person does both, compare the pair with a single tool at your own numbers. You'll need two of them: how many emails your app sends in a month, and how many people are on your list.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, and set up one booking email and one newsletter to see how they look together.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, and set up one booking email and one newsletter to see how they look together.

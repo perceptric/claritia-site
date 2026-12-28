@@ -336,7 +336,7 @@ For most people the answer is MailerLite. It's four dollars more than what you h
 
 And if the follow-up is just the start, and there's a whole June to fill, try ours.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days and give it your next course, class or open day to fill.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days and give it your next course, class or open day to fill.
 
 ## FAQ
 

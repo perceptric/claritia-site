@@ -136,7 +136,7 @@ Salesforce works through a separate app from a company called Beaufort 12, which
 **Pros:**
 - Unlimited users on every plan
 - Easy to pick up
-- 30-day trial
+- 14-day trial
 
 **Cons:**
 - The Salesforce app is another company and another bill

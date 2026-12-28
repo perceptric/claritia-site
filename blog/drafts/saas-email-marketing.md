@@ -70,7 +70,7 @@ It isn't the tool for the oven field, though. There's no push, no in-app message
 **Cons:**
 - Other tools here are better at reacting to in-app behavior
 - No push or in-app messages
-- No free plan after the 30-day trial
+- No free plan after the 14-day trial
 
 **[Pricing](/pricing):**
 - Growth: $49/month, 10,000 emails

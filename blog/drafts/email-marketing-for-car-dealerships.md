@@ -340,7 +340,7 @@ There are some limits to know about before you decide:
 
 If your dealer CRM already does all of this well, you don't need another tool. You may only need to improve the wording of its emails, and the templates in this guide work there too.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a test-drive form with an automatic reply. The trial runs for 30 days, and you don't have to enter a card.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a test-drive form with an automatic reply. The trial runs for 14 days, and you don't have to enter a card.
 
 ## Conclusion
 

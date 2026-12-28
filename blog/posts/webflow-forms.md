@@ -83,7 +83,7 @@ Have these ready before you open the Designer, so you don't stop with a half-bui
 
 - **A paid site plan,** if you'll paste code. Custom code starts on Basic.
 - **Access to the Webflow Designer** for the page where the form goes.
-- **A [Claritia](https://app.tryclaritia.com/signup) account.** The trial is free for 30 days and covers the form, the embed and the follow-up emails.
+- **A [Claritia](https://app.tryclaritia.com/signup) account.** The trial is free for 14 days and covers the form, the embed and the follow-up emails.
 - **A HubSpot account,** if you want leads to land there. Claritia's HubSpot connection works during the free trial too.
 
 On the free Starter plan, you can still add a button that links to your Claritia form. To show the form inside the page, upgrade first.
@@ -389,6 +389,6 @@ show: /assets/blog/ui/tpl-agency-client-intake-cover.webp
 
 You can also describe the form in your own words and let Claritia draft it.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your new form from one sentence and see its first follow-up, free for 30 days.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your new form from one sentence and see its first follow-up, free for 14 days.
 
 The [Webflow integration](/integrations/webflow) page has the setup in short, and there are more [form templates](/templates) for other kinds of project.

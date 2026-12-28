@@ -165,6 +165,6 @@ It depends on the country you'd be texting, because that sets the price. Mailchi
 
 To decide between Mailchimp and Zoho Campaigns, ask everyone on the team which tools they use each day, and count how many of them need to work on emails. If the answer is mostly Zoho, start the Campaigns trial and connect the CRM first, since that's the part you most need to test. If you get a list of different apps, look for them in Mailchimp's directory.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days and let the whole team join, whichever CRM you use.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days and let the whole team join, whichever CRM you use.
 
 For more detail on the numbers, see our [Zoho Campaigns pricing guide](/blog/zoho-campaigns-pricing), or read about [CRMs with email built in](/blog/best-crm-with-email-marketing).

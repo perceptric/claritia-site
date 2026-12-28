@@ -238,7 +238,7 @@ You don't need eight. Take the most useful thing in your last email, give it a n
 
 And if the trouble is that you can't think of the email in the first place, we've got a long list of [newsletter ideas](/blog/newsletter-ideas).
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days. You don't need a card.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days. You don't need a card.
 
 ## FAQ
 

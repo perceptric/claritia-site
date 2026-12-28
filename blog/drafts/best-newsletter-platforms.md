@@ -74,7 +74,7 @@ If you only want to send the email, you'd be paying for a lot you won't use. Mai
 **Cons:**
 - The priciest of these six for a plain newsletter
 - No paid subscriptions
-- A 30-day trial, and no free plan after it
+- A 14-day trial, and no free plan after it
 
 **Pricing:**
 - Growth: $49/month, 10,000 emails
@@ -368,7 +368,7 @@ Once you have an issue like that, build it in two of the tools on this list. Sen
 
 If the empty document won, we have a list of [newsletter ideas](/blog/newsletter-ideas) for you.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days. Your first issue and its posts are drafts until you say yes.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days. Your first issue and its posts are drafts until you say yes.
 
 ## FAQ
 

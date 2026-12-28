@@ -97,7 +97,7 @@ You bring the pictures. And if you post on one network and don't have an email l
 **[Pricing](/pricing):**
 - Growth: $49/month for 5 accounts, or $39 billed yearly
 - Pro: $149/month, 15 accounts
-- 30-day trial, no card
+- 14-day trial, no card
 
 ### 2. ChatGPT
 
@@ -349,7 +349,7 @@ Start for free. Use Buffer if you want to publish from the same place, and ChatG
 
 And if every bit of news also needs an email, come and try ours. Bring something small that happened today. Those make the best posts anyway.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, and turn one sentence into a week of posts and an email.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, and turn one sentence into a week of posts and an email.
 
 ## FAQ
 

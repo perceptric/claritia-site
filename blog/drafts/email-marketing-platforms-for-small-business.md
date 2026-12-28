@@ -73,7 +73,7 @@ The first price is the problem. With 300 people and a newsletter once a month, y
 
 **Cons:**
 - Hard to justify for a short list and one newsletter
-- Only a 30-day trial, no free plan
+- Only a 14-day trial, no free plan
 - Posts to Instagram, Facebook, LinkedIn and X, so not TikTok
 
 **Pricing:**
@@ -342,7 +342,7 @@ When you're down to two, make the same email in both and send it to yourself. Yo
 
 If you're trying to work out what your own hours cost as well, we did that in our guide to [email marketing costs](/blog/email-marketing-cost).
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, without a card, and have next week's marketing drafted before you open.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, without a card, and have next week's marketing drafted before you open.
 
 ## FAQ
 

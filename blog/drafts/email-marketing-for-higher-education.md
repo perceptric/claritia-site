@@ -248,7 +248,7 @@ Colleges aren't short of things to say. They're short of somebody who can see al
 
 Start with that applicant's inbox. Print it if you have to. It'll do more for your first meeting with the other departments than any slide, and the templates can follow one group at a time after that. For the students who do arrive in September, we've got [welcome email examples](/blog/welcome-email) as well.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, with a login for every department.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, with a login for every department.
 
 ## FAQ
 

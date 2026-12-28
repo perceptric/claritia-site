@@ -14,7 +14,7 @@ Problems start when one form has to do every job. The same fields feel too long 
 
 This guide covers the 10 forms businesses use most. For each one, you'll see which fields to ask, why they belong there, what to offer after someone submits, and a free template to start from.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to start from a ready-made lead capture form that sends a follow-up email right after submit, free for 30 days.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to start from a ready-made lead capture form that sends a follow-up email right after submit, free for 14 days.
 
 ## Key takeaways
 

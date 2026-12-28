@@ -411,7 +411,7 @@ Often, yes. The free plan covers up to 2,500 subscribers, so it can suit a small
 
 ### Which has a better free plan, beehiiv or Claritia?
 
-beehiiv does. It's free up to 2,500 readers with unlimited sends. Claritia has no free plan. It has a 30-day trial with 1,000 emails, and then starts at $49 a month, or $39 a month billed yearly.
+beehiiv does. It's free up to 2,500 readers with unlimited sends. Claritia has no free plan. It has a 14-day trial with 1,000 emails, and then starts at $49 a month, or $39 a month billed yearly.
 
 ## Get started with Claritia
 
@@ -419,6 +419,6 @@ A newsletter that supports a business is straightforward to move if you work in 
 
 Your first step is the export: the posts file and the full subscriber file. It takes about five minutes and changes nothing in your account. Even if you decide to stay on beehiiv, you'll have a backup of everything you've written.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, with no card, and upload a small group of active readers to test it.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, with no card, and upload a small group of active readers to test it.
 
 When you're ready to plan the next few issues, our [guide to email for small businesses](/blog/email-marketing-for-small-business) covers what to send first.

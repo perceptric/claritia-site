@@ -273,7 +273,7 @@ Our coach has 420 readers. A letter every two weeks is about 840 emails a month,
 
 | | [MailerLite](https://www.mailerlite.com/pricing) | [Claritia](/pricing) |
 |---|---|---|
-| Free plan | Up to 250 subscribers, 3 automations of up to 5 steps each | None, but a 30-day trial |
+| Free plan | Up to 250 subscribers, 3 automations of up to 5 steps each | None, but a 14-day trial |
 | With 420 readers | $12 a month (Comfort) | $49 a month (Growth) |
 | Writes your social posts | Not on its pricing page | LinkedIn, Instagram, Facebook and X |
 
@@ -289,7 +289,7 @@ On a paid plan the form can take a [payment or a deposit through Stripe](/integr
 
 What it won't do: host your course, or keep your calendar. You'd link to the booking page you have now. Your letters go out from your own domain on every plan, but emails that follow a form, such as the welcome series, only do on Pro ($149 a month) and up.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days and make the page and the first welcome email for your guide. You don't need a card.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days and make the page and the first welcome email for your guide. You don't need a card.
 
 ## Conclusion
 

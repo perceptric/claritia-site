@@ -324,7 +324,7 @@ Try Pallyy first if you want to keep your way of working. Buffer, if you'd rathe
 
 Your Instagram stays exactly as it is whichever you choose. Nobody who follows you will know.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days with three social accounts. No card.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days with three social accounts. No card.
 
 ## FAQ
 

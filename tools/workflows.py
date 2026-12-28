@@ -108,14 +108,14 @@ def faq_ld(qa):
 
 
 def close(line: str, box: str, go) -> str:
-    return kit.end(line, box, "Every workflow comes as a draft in your brand, so nothing is sent until you publish it. The first 30 days are free, with no card.", go, ("woman-glasses-laptop", "man-explaining"))
+    return kit.end(line, box, "Every workflow comes as a draft in your brand, so nothing is sent until you publish it. The first 14 days are free, with no card.", go, ("woman-glasses-laptop", "man-explaining"))
 
 
 # The gallery -------------------------------------------------------------------------------------------------------
 
 QA = [
     ("What's in a workflow template?", "Everything for one follow-up: the form it starts with (or a contact list), three to five designed emails, the days between them, an alert for whoever looks after the contact, and what ends it early. It all arrives as drafts, so you can read every word before anything goes out."),
-    ("Are the workflow templates free?", "Yes. They come with every plan and with the 30-day free trial, which doesn't ask for a card."),
+    ("Are the workflow templates free?", "Yes. They come with every plan and with the 14-day free trial, which doesn't ask for a card."),
     ("Can they use my own booking calendar?", "Yes. Paste a link or an embed code from Calendly, Cal.com, HubSpot, Google Calendar or another tool, and it goes behind the buttons in the emails. With Calendly, Cal.com and HubSpot, Claritia also hears when someone books, so the rest of the follow-ups can stop by themselves."),
     ("Can I change the emails?", "Yes, every word, picture and button. Your brand's colors, fonts and logo go on when you pick your brand, and you can change the days and add steps too."),
 ]
@@ -285,7 +285,7 @@ def faqs(w):
         (f"What starts the {nm} workflow?", begins),
         ("What ends it early?", stops),
         ("Does anything go out before I'm ready?", f"No. The {n} emails{' and the form' if w['form'] else ''} arrive as drafts, with a short checklist of what's left, such as your own numbers and names. Nothing is sent until you publish."),
-        ("Is it free to use?", "Yes. It comes with every plan and with the 30-day free trial, which doesn't ask for a card."),
+        ("Is it free to use?", "Yes. It comes with every plan and with the 14-day free trial, which doesn't ask for a card."),
     ]
 
 

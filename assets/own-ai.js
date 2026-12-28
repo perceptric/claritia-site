@@ -43,7 +43,7 @@
     page: ["Use Claritia from your own AI", "Ask Claude or ChatGPT how Claritia fits your business. Once it\u2019s connected, your AI can build forms, write emails and check your results for you.", "Connect Claritia once, so your AI can do the work"]
   };
   var words = WORDS[kind] || WORDS.page;
-  var NOTE = kind === "email" ? "Emails go out from your own address, so you\u2019ll sign in to Claritia when you connect. The first 30 days are free, with no card."
+  var NOTE = kind === "email" ? "Emails go out from your own address, so you\u2019ll sign in to Claritia when you connect. The first 14 days are free, with no card."
     : 'No Claritia account needed to start. Your form goes live right away, and you have 14 days to claim it for free. Already have a workspace? <a href="/platform/mcp/#steps">The guide has your own address</a>.';
 
   var esc = function (u) { return u.replace(/&/g, "&amp;").replace(/"/g, "&quot;"); };

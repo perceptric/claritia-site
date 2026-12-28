@@ -358,6 +358,6 @@ At 5,000 contacts they are close: $79 for ActiveCampaign Starter, billed yearly,
 
 The right ActiveCampaign plan is usually the smallest one that has your essential feature. Write down your contact count and that feature, then find where they meet in the first table. That is your price, and the row below it is what you'd pay if your list grows.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days with no card, and see whether a lighter setup does the job.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days with no card, and see whether a lighter setup does the job.
 
 Whichever tool you choose, clean your list first. Every inactive contact you remove helps keep you in a lower price band for the year.

@@ -205,7 +205,7 @@ With 25 a week from the signs and, say, 100 more from the posts and the collab, 
 
 We make [Claritia](/platform/social). It can plan the month's posts for you, write the captions in your tone from a line or two, and publish them at the times you set, after you've approved each one. Comments from Instagram and Facebook come into one inbox, and you can see how your followers and reach change.
 
-It can't film the windmill, chat to the ice cream shop or put up the sign, and those three do most of the work here. You don't need any paid tool to follow this guide. If you'd like help keeping up the three posts a week, and you send emails to customers as well, it starts at [$49 a month](/pricing) after a free 30-day trial.
+It can't film the windmill, chat to the ice cream shop or put up the sign, and those three do most of the work here. You don't need any paid tool to follow this guide. If you'd like help keeping up the three posts a week, and you send emails to customers as well, it starts at [$49 a month](/pricing) after a free 14-day trial.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to plan a month of Instagram posts in one sitting.
 

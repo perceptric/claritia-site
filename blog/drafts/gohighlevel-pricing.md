@@ -228,6 +228,6 @@ For one business that needs email, posts and forms, Claritia is $49 a month. If 
 
 The plan price is the easy part of a HighLevel bill, and the usage fees are the part you still have to find out. Fill in the message from earlier in this guide and send it to their sales team today. When you have the rates, add them to the example that is closest to your business, and you'll have a total you can plan with.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days while you wait for the reply. It doesn't ask for a card, so there's nothing to cancel.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days while you wait for the reply. It doesn't ask for a card, so there's nothing to cancel.
 
 Don't hurry this decision. Moving a whole business into a new system takes a lot of work, and so does moving it out again, so it's worth having every price in writing before you begin.

@@ -294,4 +294,4 @@ Resend is the better start for a small, new product. SendGrid is worth its longe
 
 Find the line in the list above that describes you, then send yourself a real receipt today. One test email shows you the setup, the template and the log in a single pass, and it will tell you more about how the tool feels than another comparison will.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days if your app and your newsletter ought to share a home.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days if your app and your newsletter ought to share a home.

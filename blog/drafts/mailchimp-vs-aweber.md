@@ -169,4 +169,4 @@ Its pricing page doesn't say, so ask before you import an old list. [Mailchimp d
 
 If you're still undecided between the two, think of the last time an email tool confused you. If you wanted to call someone, start AWeber's trial and test the phone line while you're in it. If you looked up the answer and fixed the problem yourself, you won't need that phone line, and Mailchimp's reports and tests are more likely to be useful to you.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days to get a first draft of the page and the posts along with the email.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days to get a first draft of the page and the posts along with the email.

@@ -247,4 +247,4 @@ To work out your Buffer price, list every account you have and write the date of
 
 If you also send a newsletter, add the price of your email tool to that number before you decide.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to draft your next newsletter and the posts that go with it. The trial lasts 30 days, includes three social accounts and doesn't need a card.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to draft your next newsletter and the posts that go with it. The trial lasts 14 days, includes three social accounts and doesn't need a card.

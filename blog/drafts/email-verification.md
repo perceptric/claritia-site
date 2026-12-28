@@ -172,7 +172,7 @@ Sometimes. Look before you pay somewhere else.
 
 [Claritia](/platform/email) is ours. It marks addresses as valid, risky or invalid, leaves the invalid ones out when you send, and looks for duplicates every night. An address that's been blocked stays blocked. It isn't a separate cleaning service, though. You can't drop in a file and download a cleaned one to use somewhere else, so if that's what you need, use one of the five above.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to import your list and see which addresses it would leave out. The 30-day trial includes 1,000 emails and doesn't ask for a card.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to import your list and see which addresses it would leave out. The 14-day trial includes 1,000 emails and doesn't ask for a card.
 
 ## How to Keep the List Clean
 

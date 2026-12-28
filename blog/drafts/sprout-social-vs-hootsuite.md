@@ -295,6 +295,6 @@ Measure your hours before you compare features. For the next seven days, ask who
 
 A high number points to Hootsuite or Sprout Social, and the table tells you which of them you can justify. A low number means the inbox isn't your main problem, and your time is better spent on the campaigns themselves.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days if planning and writing campaigns is what takes your time.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days if planning and writing campaigns is what takes your time.
 
 If you're new to social media, start with our [small business guide to social media](/blog/social-media-marketing-for-small-business) before you pay for any tool.

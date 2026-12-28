@@ -204,4 +204,4 @@ Begin with a count, because the number of seats affects your bill more than anyt
 
 Whichever tool you choose, agree on the daily checks and the names first. They cost nothing, and they'll make either inbox work better.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days when you're ready to plan posts and emails for your quieter months.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days when you're ready to plan posts and emails for your quieter months.

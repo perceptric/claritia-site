@@ -221,7 +221,7 @@ It reads your website first and keeps notes on how you sound, who you write to a
 
 Then you type your news, with the facts in it, and it writes the email. You can change the draft yourself or ask for changes. When it's ready, a card shows the subject, how many people will get it and when, and an owner has to say yes. Until then it isn't sent. We built that in because of the firewood.
 
-It can still make mistakes. Claritia doesn't know if your cabins allow dogs unless your website says so, and you need the checklist with it as much as with anything else. There's no free plan after the 30-day trial either. If you send one newsletter a month and ChatGPT does the job, keep your $49.
+It can still make mistakes. Claritia doesn't know if your cabins allow dogs unless your website says so, and you need the checklist with it as much as with anything else. There's no free plan after the 14-day trial either. If you send one newsletter a month and ChatGPT does the job, keep your $49.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to turn your next bit of news into an email, and read it through with the checklist before you say yes.
 

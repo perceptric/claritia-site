@@ -154,7 +154,7 @@ Brevo and MailerLite make sending inexpensive. They leave the writing to you, an
 
 Claritia also charges by emails, with no contact limit. Its first plan, Growth, includes 10,000 emails, so a list of 2,500 people costs $49 at four emails a month. MailerLite Comfort is $33 for that list, and it's the better buy if email is all you need. As the list grows, the prices move closer and then change places. At 10,000 people, Claritia costs $79 and MailerLite Comfort costs $89.
 
-Two limits may matter to you. There is no free plan after the 30-day trial, and texts go through your own Twilio account.
+Two limits may matter to you. There is no free plan after the 14-day trial, and texts go through your own Twilio account.
 
 ## FAQs about Brevo vs MailerLite
 
@@ -186,4 +186,4 @@ If your list outgrows its size, MailerLite moves you to the next one and charges
 
 Count the emails you sent last month and multiply by the size of your list. If the total is 5,000 or less, use the chart at the top of this guide. If it's more, find your list in the weekly table and compare it with Brevo's slider. Then check the two things that could change the answer: Brevo's 500 contacts, and whether you need a website, app emails or texts.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days if the posts keep falling behind the emails.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days if the posts keep falling behind the emails.

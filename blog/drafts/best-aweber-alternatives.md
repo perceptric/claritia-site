@@ -88,7 +88,7 @@ Don't take it for a newsletter alone. Nearly everything else on this page does t
 **Cons:**
 - $49 is more than Lite costs up to 2,500 people
 - No phone support
-- No free plan after the 30-day trial
+- No free plan after the 14-day trial
 
 **Pricing:**
 - Growth: $49/month, 10,000 emails, which is one a week to 2,500 people
@@ -300,7 +300,7 @@ If you like AWeber and it's only the automations, pay for Plus. If you'd rather 
 
 And if you looked at that first table and thought "I don't need a fourth automation, I need somebody to write the third one", that's what we made Claritia for.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days. No card, and bring whoever helps you.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days. No card, and bring whoever helps you.
 
 ## FAQ
 

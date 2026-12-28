@@ -167,7 +167,7 @@ Count last month's answers before you change any plan. Under a hundred, and noth
 
 If you do want Typeform's app, send the email first. It takes five minutes, and it's $175 a month you may not have to spend.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, no card, if your form, your emails and your posts are three separate bills.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, no card, if your form, your emails and your posts are three separate bills.
 
 ## FAQ
 

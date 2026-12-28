@@ -209,6 +209,6 @@ Plan to rebuild them. Save your text and images in a folder first, and download 
 
 Draw your path from the first click to the last email. It takes about five minutes, and it answers most of the questions in this comparison. If the path ends at a page you want to test and improve, start a Leadpages trial. If it ends at a checkout or a course, start with ClickFunnels.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** if your path is a page, a form and a few emails. The first 30 days are free, and you don't need a card.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** if your path is a page, a form and a few emails. The first 14 days are free, and you don't need a card.
 
 For the questions to put on that page, see our [lead capture form examples](/blog/lead-capture-form-examples).

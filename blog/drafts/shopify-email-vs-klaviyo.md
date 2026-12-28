@@ -188,6 +188,6 @@ Omnisend is made for online stores and starts at $16 a month at full price. Our 
 
 Open Shopify and count the automations that are switched on. If there are fewer than three, you haven't reached the limits of the tool, so turn on the welcome or win-back email today. If there are three or more, go through the five signs above and count the ones you recognize.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days if the work you never get to is the posts and the forms.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days if the work you never get to is the posts and the forms.
 
 If you count three signs or more, start with Klaviyo's free plan and move your welcome email first. If you count fewer, the tool you have can still do more for you, and it costs nothing to find out.

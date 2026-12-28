@@ -176,6 +176,6 @@ Yes, on Core and Advanced, once a domain is connected to your site. If you disco
 
 Work out your monthly number with the table above before you open the plans in your dashboard. Then compare three things: how many emails each plan includes, what it costs for the emails you'd really send, and whether it includes the one feature you're upgrading for. If a Wix plan passes all three at a price you're happy with, you can stop looking.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, without a card, and plan a newsletter together with a week of social posts.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, without a card, and plan a newsletter together with a week of social posts.
 
 If you'd like a price that doesn't change with the number of emails, our [Flodesk pricing guide](/blog/flodesk-pricing) looks at a tool that charges a flat rate. If you're not sure what to send yet, start with our guide to [email marketing for small businesses](/blog/email-marketing-for-small-business).

@@ -283,7 +283,7 @@ Tape the sentence to the front desk today. It's the only part of this you can't 
 
 Then look up last year's occupancy, find the saddest month, and work out who was there anyway and why. You'll want to write to more people like that, about a week or two before they'd usually book.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, with no card, and have that first email ready before the season turns.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, with no card, and have that first email ready before the season turns.
 
 ## FAQ
 

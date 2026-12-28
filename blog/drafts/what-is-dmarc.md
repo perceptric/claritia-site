@@ -255,7 +255,7 @@ Claritia is our product. It writes and sends marketing email, and every plan sen
 
 It only sees the email it sends itself. It doesn't read your DMARC reports, and it can't tell you about the accounting software. For that, use one of the free report readers above.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to write your next newsletter and send it from your own domain. It's a 30-day trial with 1,000 emails, and you don't need a card.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to write your next newsletter and send it from your own domain. It's a 14-day trial with 1,000 emails, and you don't need a card.
 
 ## Conclusion
 

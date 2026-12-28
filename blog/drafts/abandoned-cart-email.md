@@ -307,7 +307,7 @@ It's only for Shopify, though, and it only knows about people who started the ch
 
 So if carts are your main worry, Klaviyo or Omnisend will give you more to work with. We're a better fit when the same two people also have to write the newsletter, plan the launches and post on Instagram, and would like it all in one place.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to write your cart reminder and the thank-you that follows it. It's 30 days, and you don't need a card.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to write your cart reminder and the thank-you that follows it. It's 14 days, and you don't need a card.
 
 ## Try It on Yourself First
 

@@ -287,4 +287,4 @@ Its pricing pages show monthly prices and don't mention a yearly one. For custom
 
 SendGrid's pricing is easier to read once you choose the product first and the size second. Write down how many app emails and how many newsletters you sent last month, as two separate numbers. The first points to a row in the Email API table, and the second to a row in the Marketing Campaigns table. If one of the numbers is zero, you only need one product. Start with the smallest plan that fits, because you can move up at any time.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days with no card, and send both kinds from one place.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days with no card, and send both kinds from one place.

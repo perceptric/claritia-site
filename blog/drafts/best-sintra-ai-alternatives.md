@@ -49,7 +49,7 @@ It's marketing and only marketing. It won't build your website, sort your inbox 
 **Pros:**
 - Emails, posts and forms from one request
 - The whole team for one price
-- 30 days to try it without a card
+- 14 days to try it without a card
 
 **Cons:**
 - Doesn't do the other ten jobs
@@ -227,7 +227,7 @@ You'll do the rest yourself. There's no calendar, no subscriber list and no chee
 | Tool | From | Try before you pay? | Waits for you before posting? |
 |---|---|---|---|
 | Sintra, before the sale | $97/month, or $52 billed yearly | No, 14-day refund | Yes |
-| [Claritia AI](/) | $49/month | 30 days, no card | Yes |
+| [Claritia AI](/) | $49/month | 14 days, no card | Yes |
 | Planable | $39/month | 50 posts | Yes, required from $59 |
 | Simplified | $19/month, billed yearly | Pay-as-you-go | Yes |
 | Lindy | $49.99/month a person | $50 in credits, 7 days | It drafts. Ask about the rest |

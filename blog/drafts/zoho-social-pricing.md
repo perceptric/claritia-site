@@ -234,4 +234,4 @@ Two numbers decide your Zoho Social plan: how many people will log in, and how m
 
 If you also send a newsletter, add the cost of that tool before you compare. Both trials are free and don't need a card, so you can prepare the same week of posts and one real email in each and see which way of working suits you.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, which leaves time to finish Zoho's 15-day trial and compare the two.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, which leaves time to finish Zoho's 15-day trial and compare the two.

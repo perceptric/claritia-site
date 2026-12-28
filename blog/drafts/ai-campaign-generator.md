@@ -91,7 +91,7 @@ You can save a finished [campaign](/platform/campaigns) as a template. Next Sept
 **[Pricing](/pricing):**
 - Growth: $49/month, 10,000 emails
 - Pro: $149/month, 50,000 emails
-- 30-day trial without a card
+- 14-day trial without a card
 
 **The orchard pays:** $49 for the month
 

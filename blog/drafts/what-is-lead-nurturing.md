@@ -235,7 +235,7 @@ We make Claritia, so of course we think it's good at this. You tell it who fills
 
 It has limits. It doesn't score leads, it doesn't see which pages people visit, and it isn't a CRM, so notes about phone calls need to live somewhere else. If you use HubSpot, new leads can go there. The $49 plan sends the follow-ups, and you'll need the $149 one to send them from your own domain. If you'd like to see it next to six others, we've compared [lead nurturing software](/blog/lead-nurturing-software) with the prices.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to turn your list of customer questions into a set of follow-up emails. The trial is 30 days, with no card.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to turn your list of customer questions into a set of follow-up emails. The trial is 14 days, with no card.
 
 ## Conclusion
 

@@ -144,7 +144,7 @@ If you haven't worked out who you're for, we're the wrong first stop. Claritia w
 - Growth: $49/month
 - Pro: $149/month
 - Scale: $399/month
-- 30-day trial without a card
+- 14-day trial without a card
 
 **For Priya:** this fits, and she'd have $151 a month left over.
 
@@ -302,7 +302,7 @@ If you want the closest thing to the name, look at Okara and ask about approvals
 
 But write the seven lines first. With that page, a free assistant gives you useful answers. Without it, you can pay $249 a month and get very polished guesses.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, and paste your goal line in first.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, and paste your goal line in first.
 
 ## FAQ
 

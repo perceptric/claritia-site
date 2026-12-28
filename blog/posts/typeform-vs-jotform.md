@@ -13,7 +13,7 @@ Two numbers settle most of the close calls: how many answers you collect in your
 
 This comparison covers price at four sizes, what happens at the limit, design, logic, payments, team access and integrations.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form that starts a follow-up email, with 250 submissions in your 30-day trial.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form that starts a follow-up email, with 250 submissions in your 14-day trial.
 
 ## Key takeaways
 
@@ -332,7 +332,7 @@ pop: mail | Leila hears back tonight | The office opens at 9:00 tomorrow
 The [Claritia Forms](/products/forms) page explains how the forms work. If you're coming from Typeform or Jotform, these are the main differences:
 
 - **Unlimited forms and teammates:** Both are included on every plan.
-- **A full trial:** You get 250 submissions in 30 days, with conditional logic and calculations.
+- **A full trial:** You get 250 submissions in 14 days, with conditional logic and calculations.
 - **Your Typeform can keep running:** On Growth, Claritia takes in answers from [Typeform](/integrations/typeform), so old forms stay live while you move.
 - **Payments and signatures:** You need Growth or higher for Stripe payments and e-signatures.
 

@@ -13,11 +13,11 @@ Every free plan has a limit somewhere. Some cap your answers, some cap your form
 
 This guide shows what nine tools give you for $0, what each one holds back, and what the first upgrade costs.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to get unlimited forms, 250 submissions and a follow-up email workflow, free for 30 days.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to get unlimited forms, 250 submissions and a follow-up email workflow, free for 14 days.
 
 ## Key takeaways
 
-- Eight of the nine tools have a free plan that lasts. [Claritia](/), our own product, has a 30-day free trial instead.
+- Eight of the nine tools have a free plan that lasts. [Claritia](/), our own product, has a 14-day free trial instead.
 - Free limits run from 30 submissions a month on Paperform to unlimited on Tally, within fair use.
 - Tally, Fillout, Cognito Forms and Paperform take payments on the free plan. Zoho Forms and Jotform stop at 10 a month.
 - Zoho Forms, Jotform and Cognito Forms give you one user for free, and Tally keeps collaboration for Pro. Fillout and Paperform include unlimited users.
@@ -140,7 +140,7 @@ This table shows what's free, who can log in and what the first paid plan costs:
 
 | Tool | Best for | Free plan | Users on free | Paid from, billed yearly |
 |---|---|---|---|---|
-| [Claritia](/) | Forms with follow-up emails | 30-day free trial, 250 submissions | Unlimited | $39 a month |
+| [Claritia](/) | Forms with follow-up emails | 14-day free trial, 250 submissions | Unlimited | $39 a month |
 | [Tally](https://tally.so/) | High volume on $0 | Unlimited forms and submissions (fair use) | Collaboration needs Pro | $24 a month |
 | [Fillout](https://www.fillout.com/) | Teams with many builders | 1,000 responses a month | Unlimited | $15 a month |
 | [Google Forms](https://www.google.com/forms/about/) | Internal surveys | Free with a Google account | Shared editing | $7 a user, with Google Workspace |
@@ -152,7 +152,7 @@ This table shows what's free, who can log in and what the first paid plan costs:
 
 ## 1. Claritia
 
-[Claritia](/) is an agentic marketing platform that combines forms with email, social posts and campaigns. It's ours, and it has a trial instead of a free plan. It suits you if every sign-up should get an email, and you're willing to pay after 30 days.
+[Claritia](/) is an agentic marketing platform that combines forms with email, social posts and campaigns. It's ours, and it has a trial instead of a free plan. It suits you if every sign-up should get an email, and you're willing to pay after 14 days.
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
@@ -194,7 +194,7 @@ If the form has to stay at $0 for years, choose one of the tools below.
 
 ### Pricing
 
-After the free 30 days, for which you don't need a card, the plan depends on how many emails you send:
+After the free 14 days, for which you don't need a card, the plan depends on how many emails you send:
 
 - **Growth:** $49 a month, or $39 billed yearly. You can send 10,000 emails and collect 2,000 submissions a month, with 1,000 AI credits. HubSpot and other CRMs, e-signatures and Stripe payments start here, along with your own wording and timing for emails.
 - **Pro:** $149 a month, or $119 billed yearly. The monthly limits rise to 50,000 emails, 10,000 submissions and 5,000 AI credits, and you also get partial answers, a custom tracking domain, inbox health and follow-ups from your own domain.
@@ -519,7 +519,7 @@ Pick the one whose limit you're least likely to reach:
 - **Several people building forms:** [Fillout](https://www.fillout.com/).
 - **Staff surveys:** [Google Forms](https://www.google.com/forms/about/) or [Microsoft Forms](https://www.microsoft.com/en-us/microsoft-365/online-surveys-polls-quizzes), whichever your office uses.
 - **Order forms with totals:** [Cognito Forms](https://www.cognitoforms.com/).
-- **Emails that follow each sign-up:** [Claritia](/), if a 30-day trial and a paid plan after it work for you.
+- **Emails that follow each sign-up:** [Claritia](/), if a 14-day trial and a paid plan after it work for you.
 
 Free forms carry branding almost everywhere, so the pottery studio has to accept that part. Its other three needs decide the choice: 40 answers, 40 payments and two logins. These are the four free plans that come closest:
 
@@ -568,4 +568,4 @@ The best free form builder is the one whose limits fit your next few months. You
 
 If a quick reply matters as much as the form, include Claritia in that test. The [form templates](/templates) give you a starting point, and the [plans and prices](/pricing) page shows what it costs after the trial.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first form and send your first follow-up email, free for 30 days.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first form and send your first follow-up email, free for 14 days.

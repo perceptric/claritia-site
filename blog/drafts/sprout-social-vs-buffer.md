@@ -187,4 +187,4 @@ Buffer is the clearer choice, because its Team plan lists approvals, at $10 an a
 
 Start the two-week count tomorrow. While you wait for the result, you can plan next week's posts for three of your accounts on Buffer's free plan, and our [Buffer pricing guide](/blog/buffer-pricing) shows the total for your number of accounts. When the two weeks are over, you'll know how many messages your customers really send, and the choice between these two tools will be much easier.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** if your count shows that customers mostly need to hear about what's coming up. You get 30 days, and we don't ask for a card.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** if your count shows that customers mostly need to hear about what's coming up. You get 14 days, and we don't ask for a card.

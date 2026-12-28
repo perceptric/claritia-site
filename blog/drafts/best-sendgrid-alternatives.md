@@ -79,7 +79,7 @@ You pay more for that than you would for an API. We also don't list a dedicated 
 
 **Cons:**
 - Costs more than anything else here if you only need an API
-- No free plan after the 30-day trial
+- No free plan after the 14-day trial
 - No dedicated IP listed
 
 **[Pricing](/pricing):**
@@ -331,7 +331,7 @@ For a project that needs to stay free for now, use Resend. For customers who say
 
 Whichever you're leaning towards, open an account and send yourself one receipt tonight. Then try the thing that annoyed you in SendGrid. You'll know in ten minutes.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days and send your first receipt from it, no card needed.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days and send your first receipt from it, no card needed.
 
 ## FAQ
 

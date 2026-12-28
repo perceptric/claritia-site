@@ -13,7 +13,7 @@ Small B2B teams (businesses that sell to other businesses) are often told to pic
 
 This guide compares inbound and outbound leads, shows examples of both, and helps you decide where a small team should start.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form for your inbound leads and start a follow-up email with each answer, free for 30 days.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form for your inbound leads and start a follow-up email with each answer, free for 14 days.
 
 ## Key takeaways
 

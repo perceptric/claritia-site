@@ -221,9 +221,9 @@ Claritia is made by us. It writes the email in your own colors and tone, sends i
 
 ![An email being written in Claritia, with one photo, one heading and one button](/assets/blog/ui/ui-email-write.webp)
 
-It won't tell you what people did on your website after the click, since it doesn't track visitors. You'd use your shop's reports or Google Analytics for that. There's a 30-day trial, and after it plans start at $49 a month. If you send one newsletter a month to 200 people, a free email tool will show you clicks as well.
+It won't tell you what people did on your website after the click, since it doesn't track visitors. You'd use your shop's reports or Google Analytics for that. There's a 14-day trial, and after it plans start at $49 a month. If you send one newsletter a month to 200 people, a free email tool will show you clicks as well.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to write your next email around one button. You've got 30 days, and you don't need a card.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to write your next email around one button. You've got 14 days, and you don't need a card.
 
 ## Conclusion
 

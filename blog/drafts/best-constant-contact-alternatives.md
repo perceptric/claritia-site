@@ -357,7 +357,7 @@ If the newsletter isn't really the problem, and what wears you out is the event 
 
 Before any of that, export your contacts tonight. It takes ten minutes, it doesn't commit you to anything, and then at least the clipboard people exist in two places.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, and keep Constant Contact running until your first event has gone well.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, and keep Constant Contact running until your first event has gone well.
 
 ## FAQ
 

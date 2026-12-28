@@ -63,7 +63,7 @@ Mailchimp is ahead of us in a few places. It connects to more than 300 apps and 
 
 **Cons:**
 - Far fewer integrations than Mailchimp
-- A 30-day trial, and no free plan after it
+- A 14-day trial, and no free plan after it
 - No TikTok, YouTube or Pinterest
 
 **[Pricing](/pricing):**
@@ -355,7 +355,7 @@ If Mailchimp is fine apart from the price, go to MailerLite. If your list fits E
 
 But archive those people first. Even if you're leaving.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days and plan your next event with it, posts and all.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days and plan your next event with it, posts and all.
 
 ## FAQ
 

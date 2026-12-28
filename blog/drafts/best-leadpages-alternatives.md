@@ -65,7 +65,7 @@ We don't do heatmaps, split tests or pages that change to match an ad. If you kn
 **Cons:**
 - No heatmaps or split tests
 - Form follow-ups from your own domain start on Pro, at $149
-- No free plan after the 30-day trial
+- No free plan after the 14-day trial
 
 **Pricing:**
 - Growth: $49/month, 10,000 emails, 2,000 form answers

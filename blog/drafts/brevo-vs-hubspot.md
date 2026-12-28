@@ -184,4 +184,4 @@ HubSpot offers 40% off to nonprofits through its sales team. Brevo's pricing pag
 
 Answer the six questions with whoever else works with your customers, and compare your scores. If you both score two or less, open a free Brevo account and send one email this week, because you'll learn more from that than from another comparison. If you both score five or six, ask HubSpot for a demo and bring the first-year figure of $13,680 with you, so that the onboarding fee is part of the conversation.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, and use it to plan the offer for your next quiet month.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, and use it to plan the offer for your next quiet month.

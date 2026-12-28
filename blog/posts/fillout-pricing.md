@@ -353,7 +353,7 @@ For forms alone, Fillout costs less at every size. These are the prices billed y
 
 Claritia's price also covers email campaigns, automated follow-ups and social posts, so compare it with what you pay for all of those tools together. It goes up with the number of emails you send:
 
-- **Free trial:** $0 for 30 days, no card needed. You get 1,000 emails, 250 form submissions and 100 AI credits.
+- **Free trial:** $0 for 14 days, no card needed. You get 1,000 emails, 250 form submissions and 100 AI credits.
 - **Growth ($49 a month, $39 billed yearly):** 10,000 emails, 2,000 submissions and 1,000 AI credits each month. It's the first plan with HubSpot and other CRMs, e-signatures and Stripe payments.
 - **Pro ($149 a month, $119 billed yearly):** 50,000 emails, 10,000 submissions and 5,000 AI credits each month, plus partial answers, a custom tracking domain, inbox health and follow-ups from your own domain.
 - **Scale ($399 a month, $319 billed yearly):** 200,000 emails, 15,000 AI credits and unlimited submissions each month, with Salesforce and your own domain for forms.
@@ -363,7 +363,7 @@ Teammates are unlimited on all of them. On paid plans, another 10,000 emails cos
 
 **Fillout is the better choice for:**
 
-- **A lasting free plan:** Fillout gives you 1,000 responses a month for good. Claritia has a 30-day trial with 250 submissions.
+- **A lasting free plan:** Fillout gives you 1,000 responses a month for good. Claritia has a 14-day trial with 250 submissions.
 - **Booking:** Fillout has scheduling forms. Claritia has no built-in meeting booking, so you'd add a scheduling tool.
 - **Apps:** Claritia is newer, its marketplace is smaller, and its Zapier and Make apps aren't listed yet.
 
@@ -409,6 +409,6 @@ Start on Fillout's free plan if forms are all you need, and pay once you can nam
 
 If that feature is a follow-up email after each answer, compare Starter with a Claritia trial, where it works from the first day. Describe your form to the AI form builder, or start from one of 1,000 templates.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form and set up the email that follows it, with 30 days to test both.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form and set up the email that follows it, with 14 days to test both.
 
 You can also browse our [form templates](/templates) or compare plans on the [pricing page](/pricing).

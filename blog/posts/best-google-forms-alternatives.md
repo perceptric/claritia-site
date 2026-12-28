@@ -20,7 +20,7 @@ This guide compares nine alternatives on design, logic and price, shows what eac
 - Keep Google Forms for polls, quizzes and staff surveys. Move the forms that customers see.
 - [Tally](https://tally.so/) has the most generous free plan. [Fillout](https://www.fillout.com/) is the better free choice for a team, with unlimited seats and 1,000 responses a month.
 - A free plan usually puts the tool's own badge on your form. Removing it costs from $24 to $139 a month, depending on the tool.
-- [Claritia](/) has a 30-day free trial and no lasting free plan. Its Google Forms import works on every plan, the trial included.
+- [Claritia](/) has a 14-day free trial and no lasting free plan. Its Google Forms import works on every plan, the trial included.
 - Compare tools on three things: your brand on the form, the depth of the logic, and what happens after someone submits.
 
 We read these prices on December 22, 2026. SurveyMonkey's individual plans and Zoho Forms' limits were read on December 26, and Zoho Forms' price in November 2026.
@@ -88,7 +88,7 @@ The last column gives the main reason to choose each tool over Google Forms:
 
 | Tool | Best for | Free plan | Paid from | Why switch from Google Forms |
 |---|---|---|---|---|
-| [Claritia](/) | Lead forms with follow-up email | 30-day free trial, 250 submissions | $39 a month, billed yearly | Imports Google Forms and adds follow-up |
+| [Claritia](/) | Lead forms with follow-up email | 14-day free trial, 250 submissions | $39 a month, billed yearly | Imports Google Forms and adds follow-up |
 | [Tally](https://tally.so/) | A free upgrade | Unlimited forms and submissions (fair use) | $24 a month, billed yearly | Still $0, with payments and logic |
 | [Fillout](https://www.fillout.com/) | Teams that build together | 1,000 responses a month | $15 a month, billed yearly | Unlimited seats and a Google Sheets link |
 | [Microsoft Forms](https://www.microsoft.com/en-us/microsoft-365/online-surveys-polls-quizzes) | Microsoft 365 users | 200 responses per form | Included in Microsoft 365 | Works with Excel and Teams |
@@ -175,8 +175,8 @@ The finished form has its own link, and one script tag puts it on your site as p
 
 ### Cons
 
-- **No lasting free plan:** Google Forms stays free, and Claritia's trial ends after 30 days.
-- **Google Sheets isn't free for good:** the connection works during the 30-day trial, and then you need a paid plan.
+- **No lasting free plan:** Google Forms stays free, and Claritia's trial ends after 14 days.
+- **Google Sheets isn't free for good:** the connection works during the 14-day trial, and then you need a paid plan.
 - **No built-in meeting booking:** you link to your scheduling tool from the thank-you screen.
 - **No mobile app:** you work in the browser on your phone.
 - **Newer tool:** its community is smaller than Google's, and Zapier and Make apps aren't available yet.
@@ -185,7 +185,7 @@ The finished form has its own link, and one script tag puts it on your site as p
 
 The bill follows your email volume. Each plan also covers forms, social posts and as many teammates as you like:
 
-- **Free trial:** 30 days with no card, 1,000 emails, 250 form submissions and 100 AI credits.
+- **Free trial:** 14 days with no card, 1,000 emails, 250 form submissions and 100 AI credits.
 - **Growth:** $49 a month, or $39 billed yearly. That covers 2,000 submissions, 10,000 emails and 1,000 AI credits a month. CRM connections, e-signatures and Stripe payments start here.
 - **Pro:** $149 a month, or $119 billed yearly, for 50,000 emails, 10,000 submissions and 5,000 AI credits. It also saves partial answers, and follow-ups can come from your own domain.
 - **Scale:** $399 a month, or $319 billed yearly, for 200,000 emails, 15,000 AI credits and unlimited submissions. Salesforce and a custom form domain are on this plan.
@@ -574,7 +574,7 @@ Tally, because it doesn't cap forms or submissions within fair use. Choose Fillo
 
 ### Which Google Forms alternatives work with Google Sheets?
 
-Tally, Fillout and Zoho Forms connect to Google Sheets on their free plans. Claritia connects on every plan and during its 30-day trial, and it can also send answers to CRMs such as HubSpot and Pipedrive.
+Tally, Fillout and Zoho Forms connect to Google Sheets on their free plans. Claritia connects on every plan and during its 14-day trial, and it can also send answers to CRMs such as HubSpot and Pipedrive.
 
 ### Is Microsoft Forms better than Google Forms?
 
@@ -592,6 +592,6 @@ Leave your internal polls where they are and move the form your customers see. I
 - Pick a style that looks like your business.
 - Fill it in yourself, then read the email that comes back.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, with no card, and see your own form send its first follow-up.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, with no card, and see your own form send its first follow-up.
 
 The [Google Forms import](/integrations/google-forms) page shows each step. Your original form stays as it is, so you can go back at any time.

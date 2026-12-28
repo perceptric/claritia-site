@@ -294,7 +294,7 @@ Keep that last promise. Write again two weeks later with the result: "62% of you
 
 For small ones, sort of. Claritia is our marketing platform, and [its forms](/platform/forms) can ask rating questions, choices and open questions, and skip the ones that don't apply. You describe the survey, it writes the questions and the email that goes with it, and you check both before anything is sent. You can also have it write back to people depending on what they said.
 
-What it doesn't do is the part after that. It won't build you research charts or compare this year with last year. It isn't free either: it's $49 a month after the 30-day trial, with 2,000 form answers.
+What it doesn't do is the part after that. It won't build you research charts or compare this year with last year. It isn't free either: it's $49 a month after the 14-day trial, with 2,000 form answers.
 
 So don't get it for a survey. If you already send your newsletters and collect your sign-ups with it, then asking five questions there is easier than opening an account somewhere else.
 

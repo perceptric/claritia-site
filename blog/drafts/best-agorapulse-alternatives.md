@@ -340,7 +340,7 @@ Count for a week before you try anything. Four columns on a piece of paper: comm
 
 If it's private messages, SocialPilot. If it's reviews, Vista Social or Pallyy. If it's WhatsApp, Social Champ. If it's comments, and they're mostly asking about something you're selling, try ours.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, no card needed, with as many colleagues as you like.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, no card needed, with as many colleagues as you like.
 
 ## FAQ
 

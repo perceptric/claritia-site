@@ -339,7 +339,7 @@ Then try the new tool on one client, and not the easy one. Pick somebody who tel
 
 And do the sum again when you grow. At seven clients we'd cost you $343, and HighLevel is still $297. The right tool at three clients can be the wrong one at seven, and we're not an exception.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** with one client's website, and see next month's emails and posts drafted in their voice. No card for the first 30 days.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** with one client's website, and see next month's emails and posts drafted in their voice. No card for the first 14 days.
 
 ## FAQ
 

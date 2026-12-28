@@ -83,7 +83,7 @@ A sequence can start from a form on any plan. From Growth up, a Shopify order or
 - Unlimited teammates
 
 **Cons:**
-- No free plan after the 30-day trial
+- No free plan after the 14-day trial
 - No contact scoring
 - More than you need if the emails are already written
 
@@ -273,7 +273,7 @@ We'd have liked to include Drip and Encharge, but we couldn't read their prices.
 | GetResponse | $29 or $69 | One, or unlimited | 14 days |
 | Customer.io | About $35 to $79 | No limit shown | Free to start |
 | ActiveCampaign | $39, billed yearly | No limit shown | 14 days |
-| [Claritia](/pricing) | $49 | On every plan | 30 days |
+| [Claritia](/pricing) | $49 | On every plan | 14 days |
 | Loops | $49 | On every plan | Free plan |
 | Mailmodo | More than $99 | 10 on Pro | Free plan |
 

@@ -277,7 +277,7 @@ If the tool annoys you, MailerLite. If it's the copying, find out which tool con
 
 And do the week with the notepad. It's the only part of this that's about you.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days and see if it earns its 64 minutes.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days and see if it earns its 64 minutes.
 
 ## FAQ
 

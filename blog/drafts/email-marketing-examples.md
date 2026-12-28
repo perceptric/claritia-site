@@ -199,7 +199,7 @@ Claritia is our own marketing tool. You could tell it "write a shipping email th
 
 It won't come up with the jet. That was twenty minutes with a person who was enjoying himself, and we'd leave those twenty minutes to you.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to write your version of any of these, for 30 days and without a card.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to write your version of any of these, for 14 days and without a card.
 
 ## Conclusion
 

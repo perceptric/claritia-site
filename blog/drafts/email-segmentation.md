@@ -245,7 +245,7 @@ Claritia's our own product, and this is a part of it we're fond of. You [describ
 
 ![The group "Bought twice, but nothing in the last 90 days" in Claritia, with its two rules and 312 people who fit](/assets/blog/ui/ui-email-segment.webp)
 
-It can only use what it knows. Orders come from Shopify, payments from Stripe, and otherwise it's the answers on your forms, your imported list, and what people do with your emails. It doesn't follow people around your website, so "looked at the easel page twice" isn't possible. If that's the kind of rule you need for a big store, look at Klaviyo. We don't have a free plan either: there's a 30-day trial, and then it's $49 a month.
+It can only use what it knows. Orders come from Shopify, payments from Stripe, and otherwise it's the answers on your forms, your imported list, and what people do with your emails. It doesn't follow people around your website, so "looked at the easel page twice" isn't possible. If that's the kind of rule you need for a big store, look at Klaviyo. We don't have a free plan either: there's a 14-day trial, and then it's $49 a month.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to describe your first group in one sentence and see how many people are in it. There's no card involved.
 

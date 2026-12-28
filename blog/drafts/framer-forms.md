@@ -110,7 +110,7 @@ The first line fetches the form and the second marks the spot. The script loads 
 
 ![The share panel for a Claritia form, with a link, the embed code and a row of display choices](/assets/blog/ui/ui-forms-share.webp)
 
-Steps, conditional questions and follow-up emails are on every plan, and so are HubSpot and ten other CRMs. Salesforce is only on Scale. To write the follow-up emails in your own words and choose when they go, you need Growth, at $49 a month or $39 billed yearly. The trial is 30 days, and after that you need a paid plan.
+Steps, conditional questions and follow-up emails are on every plan, and so are HubSpot and ten other CRMs. Salesforce is only on Scale. To write the follow-up emails in your own words and choose when they go, you need Growth, at $49 a month or $39 billed yearly. The trial is 14 days, and after that you need a paid plan.
 
 There's also a middle way. If you love the form you've made in Framer, Claritia can receive its answers and send the follow-up, and you keep your design. There's more about that on our [Framer page](/integrations/framer).
 
@@ -182,7 +182,7 @@ Go through your site and look at each form. Does anyone need this answer in a CR
 
 If one of them got a yes, that's the page to work on. Start with a webhook if you like the form, or an embed if you've outgrown it.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, with no card, and put your first form on the site this afternoon.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, with no card, and put your first form on the site this afternoon.
 
 ## FAQ
 

@@ -199,7 +199,7 @@ The ice cream shop would like to do a tasting evening for its regulars. For that
 
 The chat already knows about the rhubarb. The form gets a link she can share, so she should read the questions before she does. The email waits until an owner of the workspace approves it.
 
-Two honest limits. You can't reach Claritia's own posts and campaigns from a chat yet, so Metricool does the posting here. And Claritia is $49 a month after a 30-day trial. If you never send email, you don't need it. Metricool on its own is plenty.
+Two honest limits. You can't reach Claritia's own posts and campaigns from a chat yet, so Metricool does the posting here. And Claritia is $49 a month after a 14-day trial. If you never send email, you don't need it. Metricool on its own is plenty.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to add a sign-up form and an email to the same chat.
 

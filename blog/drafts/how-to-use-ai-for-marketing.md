@@ -276,7 +276,7 @@ You'll know when it's time, because you'll run into something.
 
 ![Notes in Claritia about how a business sounds, who it writes for and what it's working on this spring](/assets/blog/ui/ui-ai-notes.webp)
 
-It posts to Instagram, Facebook, LinkedIn and X. It isn't a chatbot for everything, so you'll still want ChatGPT or one of the others for a letter to the landlord. It costs $49 a month after a 30-day trial. If you're writing one post a week, a free chat and a bit of copying is all you need.
+It posts to Instagram, Facebook, LinkedIn and X. It isn't a chatbot for everything, so you'll still want ChatGPT or one of the others for a letter to the landlord. It costs $49 a month after a 14-day trial. If you're writing one post a week, a free chat and a bit of copying is all you need.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** once your two weeks are over, and see how much of the copying and pasting goes away.
 

@@ -263,7 +263,7 @@ To carry on with categories, look at CoSchedule first and ContentStudio second. 
 
 And if you've started skipping your own posts when they come up in your feed, that's a sign. Try writing some new ones. We can help with that.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, no card. Ask it for one week of posts and see how many you'd keep.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, no card. Ask it for one week of posts and see how many you'd keep.
 
 ## FAQ
 

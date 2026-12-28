@@ -127,7 +127,7 @@ Count the overlap first. A handful, and you fix them by hand. A good part, and y
 
 And whatever you decide, go and look at your welcome flow today, with its cheerful 10% off, and see who's getting it. There may be a shop in Portland you should call.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, without a card, and draft a campaign for the HubSpot contacts you already have.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, without a card, and draft a campaign for the HubSpot contacts you already have.
 
 ## FAQ
 

@@ -274,6 +274,6 @@ Yes. Omnisend is an email and text marketing tool for online stores. Paid plans 
 
 Your next three emails can settle this. Write down the ones you most want to send, and ask what each one depends on. If it depends on what people bought and when, start with Klaviyo's free plan. If it's news or an offer for everyone, start with Mailchimp's.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days if those three emails also need a social post and a sign-up form.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days if those three emails also need a social post and a sign-up form.
 
 Whichever you choose, build one of the three before you decide to pay. You'll learn how the tool feels to work in, how long an email takes you, and whether you'd be happy to do it again next week. A comparison can't tell you any of those.

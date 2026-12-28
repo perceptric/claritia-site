@@ -16,7 +16,7 @@ Jotform is one of the most complete form builders available, with a huge templat
 
 This guide compares eight alternatives on users, form limits and price, and explains what you give up by leaving Jotform.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days to build unlimited forms with your whole team.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days to build unlimited forms with your whole team.
 
 ## Key takeaways
 
@@ -84,7 +84,7 @@ If you're moving as a team, read the last column first:
 
 | Tool | Best for | Free plan | Paid from | Users included |
 |---|---|---|---|---|
-| [Claritia](/) | Teams whose forms start follow-up | 30-day free trial, 250 submissions | $39 a month, billed yearly | Unlimited on every plan |
+| [Claritia](/) | Teams whose forms start follow-up | 14-day free trial, 250 submissions | $39 a month, billed yearly | Unlimited on every plan |
 | [Fillout](https://www.fillout.com/) | Large teams on a budget | 1,000 responses a month | $15 a month, billed yearly | Unlimited on every plan |
 | [Typeform](https://www.typeform.com/) | Polished one-question forms | 10 responses a month | $28 a month, billed yearly | 1 on Basic, 3 on Plus, 5 on Business |
 | [Paperform](https://paperform.co/) | Page-style forms | 30 submissions a month | $49 a month, billed yearly | Unlimited on every plan |
@@ -152,7 +152,7 @@ Forms can also calculate a price and take a deposit, which starts on Growth. Thi
 
 ### Cons
 
-- **No lasting free plan:** the trial ends after 30 days.
+- **No lasting free plan:** the trial ends after 14 days.
 - **Fewer connections than Jotform:** the app marketplace is smaller, and Zapier and Make apps aren't out yet.
 - **No mobile app:** you use the browser on your phone.
 - **No built-in meeting booking:** you link to your own scheduling tool from the thank-you screen.
@@ -161,7 +161,7 @@ Forms can also calculate a price and take a deposit, which starts on Growth. Thi
 
 Plans differ mainly in how many emails you can send each month:
 
-- **Free trial:** 30 days, no card. It covers 1,000 emails, 250 form submissions and 100 AI credits.
+- **Free trial:** 14 days, no card. It covers 1,000 emails, 250 form submissions and 100 AI credits.
 - **Growth:** $39 a month billed yearly, or $49 monthly. You get 10,000 emails, 2,000 submissions, 1,000 AI credits and connections to HubSpot and other CRMs.
 - **Pro:** $119 a month billed yearly, or $149 monthly. You get 50,000 emails, 10,000 submissions, 5,000 AI credits and partial answers.
 - **Scale:** $319 a month billed yearly, or $399 monthly. You get 200,000 emails, 15,000 AI credits, unlimited submissions, Salesforce and your own domain for forms.
@@ -514,6 +514,6 @@ Begin with one form that brings in customers:
 - Invite the teammate who answers those inquiries.
 - Read the follow-up email together before you approve it.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, with no card and no limit on teammates.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, with no card and no limit on teammates.
 
 Your Jotform forms can keep running while you test. Once the first form works, move the others one at a time.

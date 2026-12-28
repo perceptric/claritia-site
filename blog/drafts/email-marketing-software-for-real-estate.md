@@ -61,7 +61,7 @@ It isn't a CRM, so if leads are slipping through your fingers you'll need one ne
 **Cons:**
 - No CRM, no MLS feed, no Follow Up Boss
 - Emails after a form come from your own domain only on Pro
-- No free plan after the 30-day trial
+- No free plan after the 14-day trial
 
 **[Pricing](/pricing):**
 - Growth: $49/month, 10,000 emails

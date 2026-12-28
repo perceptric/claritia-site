@@ -13,7 +13,7 @@ The order matters more than the speed. If an old form still points to Mailchimp 
 
 This guide explains what transfers and what doesn't, walks through the move in seven steps, and covers how to send your first campaigns safely.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, and see your first campaign drafted before you pay for anything.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, and see your first campaign drafted before you pay for anything.
 
 ## Key takeaways
 

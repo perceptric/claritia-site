@@ -335,7 +335,7 @@ If you want the team in and the first draft written, try Claritia. If you want t
 
 Whatever you choose, ask someone else on your team to change the opening hours in an email during the trial. If they can do it without calling you, that's your tool.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, no card needed, and start with the welcome email.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, no card needed, and start with the welcome email.
 
 ## FAQ
 

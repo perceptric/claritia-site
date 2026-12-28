@@ -149,7 +149,7 @@ It's tempting to tidy up everything that's red. But a full mailbox may belong to
 
 It can't tell you that the ticket desk has a clipboard. If you give each form its own name, though, you'll see which one the bad addresses came from.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to import your list and see what it would leave out before you send. You get 30 days, and we don't want your card.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to import your list and see what it would leave out before you send. You get 14 days, and we don't want your card.
 
 ## Conclusion
 

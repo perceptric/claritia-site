@@ -249,7 +249,7 @@ Now the part that may settle it. Claritia isn't a compliance archive, and we don
 
 If Claritia does fit, Growth is $49 a month with 10,000 emails (read on December 22, 2026). Two emails a month to 210 households is 420, so you won't be running out.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, and draft your annual review email as a first sample for compliance.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, and draft your annual review email as a first sample for compliance.
 
 ## Conclusion
 

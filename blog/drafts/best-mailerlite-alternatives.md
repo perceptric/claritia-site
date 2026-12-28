@@ -310,7 +310,7 @@ If the bill is the problem, go to EmailOctopus. If you never want to think about
 
 If you've just run out of seats, press upgrade in MailerLite and get on with your day.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days. MailerLite can keep sending the newsletter until you're sure.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days. MailerLite can keep sending the newsletter until you're sure.
 
 ## FAQ
 

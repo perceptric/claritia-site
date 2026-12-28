@@ -357,4 +357,4 @@ An agency and a tool solve different problems. Pay people when you need know-how
 
 If two of you run the business, take the quiz separately and compare answers. Discuss any line where you differ by two points before you ask for a quote, because an agency will need one clear answer.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days if you scored 10 or less, and run one real campaign with it.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days if you scored 10 or less, and run one real campaign with it.

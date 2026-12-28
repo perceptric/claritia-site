@@ -154,7 +154,7 @@ The connection takes a few minutes. The two questions for your admin and the fou
 
 If your form is already live, do test number three today. Leave every optional box empty, press send, and go and see whether you exist.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, no card needed, to see a form and its follow-up emails working together.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, no card needed, to see a form and its follow-up emails working together.
 
 ## FAQ
 

@@ -417,7 +417,7 @@ You can pick who gets each email in plain words, like "bought last November, not
 
 ![Choosing a group of customers in Claritia by typing a plain sentence, with the matching people listed below](/assets/blog/ui/ui-email-segment.webp)
 
-It won't tell you what discount you can afford, and it doesn't have a stock counter that updates by itself, so you'd type in the 23 gray ones. For 19,000 emails in a month you'd pay $59: the $49 plan has 10,000, and [10,000 more are $10](/pricing). The 30-day trial includes 1,000 emails, so it's for trying things out in October and not for the sale itself.
+It won't tell you what discount you can afford, and it doesn't have a stock counter that updates by itself, so you'd type in the 23 gray ones. For 19,000 emails in a month you'd pay $59: the $49 plan has 10,000, and [10,000 more are $10](/pricing). The 14-day trial includes 1,000 emails, so it's for trying things out in October and not for the sale itself.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to draft all ten in an afternoon, while it's still quiet.
 

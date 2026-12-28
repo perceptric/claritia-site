@@ -36,7 +36,7 @@ The table has one pick for each job, because comparing five email tools is only 
 | Forms | [Tally](https://tally.so/pricing) | Builds a form from a description | Yes, unlimited forms | $29 |
 | Search | [Surfer](https://surfer.ai/pricing/) | Scores and improves your web pages | Not clear on the page | $59 |
 | Video | [Blotato](https://www.blotato.com/pricing) | Makes short videos with voices and captions | 7-day trial, card needed | $29 |
-| Whole campaigns | [Claritia](/pricing) | Plans and drafts the email, posts and form together | 30-day trial, no card | $49 |
+| Whole campaigns | [Claritia](/pricing) | Plans and drafts the email, posts and form together | 14-day trial, no card | $49 |
 
 Two prices are missing. Canva's pricing page refused our visit, and Grammarly's page didn't say whether its Pro price was monthly or yearly. Check both pages before you decide.
 
@@ -353,4 +353,4 @@ The right first tool is the one that helps with the job you keep putting off. It
 
 To find it, write down the marketing you did last week and circle the task that took longest. Look up that task in the first table, and use that one tool for two weeks before you add another. If you add several at once, you won't know which of them helped.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, with no card, if the slowest task was putting a whole campaign together.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, with no card, if the slowest task was putting a whole campaign together.

@@ -7,11 +7,11 @@ Plans are priced by how many emails you send. Forms and social come with every p
 | | Free trial | Growth | Pro | Scale | Enterprise |
 |---|---|---|---|---|---|
 | **Plan** | | | | | |
-| Price | $0 for 30 days | $49/month ($39/month yearly) | $149/month ($119/month yearly) | $399/month ($319/month yearly) | Custom |
-| Emails | 1,000 in 30 days | 10,000/month | 50,000/month | 200,000/month | Custom |
+| Price | $0 for 14 days | $49/month ($39/month yearly) | $149/month ($119/month yearly) | $399/month ($319/month yearly) | Custom |
+| Emails | 1,000 in 14 days | 10,000/month | 50,000/month | 200,000/month | Custom |
 | Extra email packs | – | From $10/month | From $10/month | From $10/month | Custom |
-| AI credits | 100 in 30 days | 1,000/month | 5,000/month | 15,000/month | Custom |
-| Form submissions | 250 in 30 days | 2,000/month | 10,000/month | Unlimited | Unlimited |
+| AI credits | 100 in 14 days | 1,000/month | 5,000/month | 15,000/month | Custom |
+| Form submissions | 250 in 14 days | 2,000/month | 10,000/month | Unlimited | Unlimited |
 | Social accounts | 3 | 5 | 15 | 50 | Custom |
 | Teammates | Unlimited | Unlimited | Unlimited | Unlimited | Unlimited |
 | Claritia badge on forms | Shown | Removed | Removed | Removed | Removed |
@@ -101,7 +101,7 @@ Plans are priced by how many emails you send. Forms and social come with every p
 | Chat help | – | – | – | Yes | Yes |
 | A named account manager | – | – | – | – | Yes |
 
-- Free trial: 30 days, no card needed. You can connect your tools, except Salesforce, which is on Scale. When it ends, sending waits, AI writing stops, and new social posts and new leads for your tools stop until the team picks a plan. Forms keep saving every answer, so no lead is lost.
+- Free trial: 14 days, no card needed. You can connect your tools, except Salesforce, which is on Scale. When it ends, sending waits, AI writing stops, and new social posts and new leads for your tools stop until the team picks a plan. Forms keep saving every answer, and the new ones show once a plan is picked. A plan picked during the trial is first paid when the free days end, and sends up to 10,000 emails until then.
 - Billed monthly. Pay yearly and save 20%. Change or cancel any time from Settings.
 - Extra email packs, on any paid plan, as many as you need: +10,000 emails for $10/month, +50,000 emails for $40/month, +100,000 emails for $70/month.
 - An AI credit is one thing Claritia AI does: a small change is 1 credit, a whole new form is 10.

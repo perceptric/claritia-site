@@ -354,7 +354,7 @@ One seller and a long list: Brevo. Four sellers and a tight budget: Zoho. If you
 
 If your team already loves its CRM, count yourself lucky and fix the emails.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to put better emails next to the CRM you already have. It's 30 days, without a card.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to put better emails next to the CRM you already have. It's 14 days, without a card.
 
 ## FAQ
 

@@ -178,4 +178,4 @@ There are few with a price as flat as Flodesk's. If what you want is a bill that
 
 Take your list size today and add the number of people you expect to join this year. Find the total in the first pricing table, in the row that matches how you'd use the tool. If it's well past 5,000 and you work alone, start Flodesk's trial. If it isn't, open a MailerLite account, where you can begin on the free plan or the 14-day trial.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days with no card, and let it draft your next newsletter for you to edit.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days with no card, and let it draft your next newsletter for you to edit.

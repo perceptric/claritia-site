@@ -86,7 +86,7 @@ You can also use the two together. Our [Kit connection](/integrations/kit) puts 
 - Brings your list over from Kit with tags and unsubscribes
 
 **Cons:**
-- No free plan, only a 30-day trial
+- No free plan, only a 14-day trial
 - No store for files or paid subscriptions
 - More than you need for one letter a week
 
@@ -331,7 +331,7 @@ If you want real automations and you have fewer than 2,500 people, go to Sender 
 
 And if you've read this far and Kit's free plan still sounds pretty good, it is. Nora should probably keep it until the welcome series would earn her more than it costs. At $24 a guide, that's three extra sales a month to cover MailerLite and four to cover Kit Creator.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days. Your Kit account can stay exactly where it is while you look.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days. Your Kit account can stay exactly where it is while you look.
 
 ## FAQ
 

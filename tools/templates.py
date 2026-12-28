@@ -559,7 +559,7 @@ def live_form(t, s=None, pre: str = "", mode: str = "", hidden: bool = False) ->
 def CLOSE(line1: str, line2: str, href: str, label: str) -> str:
     """The envelope that ends each page, with this page's own first line."""
     return kit.end(html.unescape(line1).rstrip("."), line2.rstrip(".").replace("Live on", "live on").replace("Start with", "start with").replace("Free for", "free for"),
-                   "Every form comes with its follow-up emails. The first 30 days are free, with no card.", (label, href), ("shop", "woman-scarf-phone"))
+                   "Every form comes with its follow-up emails. The first 14 days are free, with no card.", (label, href), ("shop", "woman-scarf-phone"))
 
 
 # Who smiles beside each gallery headline: the pair is picked by the page's address, so it stays the same on every build
@@ -1030,7 +1030,7 @@ def faqs(t):
         (f"Can I customize the {low} form?", f"Yes. Add, remove and reorder questions, change the wording and options, and set which ones are required. Pick one of {len(THEMES)} styles or your own color. Tailor can also rewrite the wording for your business from one sentence."),
         (f"What does the {low} form collect?", (f"It asks for {and_list(labs)}" + (f", plus {questions(t) - len(labs)} more questions" if questions(t) > len(labs) else "") + ". You can add or remove any of them.") if labs else f"It has {questions(t)} questions, listed on this page. You can add or remove any of them."),
         (f"Is the {low} form mobile-friendly?", "Yes. Every form fits phones, tablets and computers, and works with a keyboard and screen readers."),
-        (f"Is the {low} form template free?", "Yes. Every form template is free on every plan and in the 30-day trial. Use it, change it and share it as often as you like."),
+        (f"Is the {low} form template free?", "Yes. Every form template is free on every plan and in the 14-day trial. Use it, change it and share it as often as you like."),
         ("Where do the answers go?", "Each answer is saved in Claritia with the page and campaign the visitor came from." + ("" if t["phi"] else " From there it can sync to HubSpot, Salesforce or Omniscient.")),
         ("How do I put it on my website?", "Share the link, or paste one line of code where the form should show. It fits any website, including Webflow, WordPress, Framer and plain HTML."),
     ]
@@ -1231,7 +1231,7 @@ def template_page(t):
 
 
 INDEX_QA = [
-    ("Are the form templates free?", "Yes. Every form template is free on every plan and in the 30-day trial."),
+    ("Are the form templates free?", "Yes. Every form template is free on every plan and in the 14-day trial."),
     ("Can I change a form template?", "Yes. Change any question, its wording and options, the order, the style and the thank-you screen. Tailor can rewrite the wording for your business from one sentence."),
     ("Can I match my brand?", f"Pick one of {len(THEMES)} styles, then set your own button color. Every style works on phones and with a keyboard."),
     ("Where do the answers go?", "Each answer is saved in Claritia. It can sync to HubSpot, Salesforce or Omniscient."),
@@ -1286,7 +1286,7 @@ def index_page():
     </div>
   </section>
   {faq_block(INDEX_QA)}
-  {CLOSE("Make your first form in minutes.", "Free for 30 days, live in a click.", APP + "/signup", "Start free trial")}"""
+  {CLOSE("Make your first form in minutes.", "Free for 14 days, live in a click.", APP + "/signup", "Start free trial")}"""
     page(
         "/templates",
         f"{len(T):,} free form templates for every industry",

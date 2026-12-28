@@ -183,4 +183,4 @@ Brevo is another option, and we compare it with ActiveCampaign [in this guide](/
 
 Go back to the five signs and count only the ones that happened in the last month. This separates what your business needs now from what it might need one day. If the count is zero, choose one automation that you've been meaning to build and set it up in the tool you already have. If it's one or more, start the ActiveCampaign trial and test that need first.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days with no card, and see how much of that automation can be drafted for you.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days with no card, and see how much of that automation can be drafted for you.

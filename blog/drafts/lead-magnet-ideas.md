@@ -320,7 +320,7 @@ We make Claritia, so here's what our own product does for this. You describe the
 
 ![A follow-up in Claritia that starts when someone fills in a form and sends a different email depending on their answer](/assets/blog/ui/ui-forms-follow-up.webp)
 
-It doesn't know what a fence costs in your town, though, and it's never met your customers. The useful part of the lead magnet has to come from you. There's no free plan, only a 30-day trial, and after that it costs $49 a month. Sending follow-ups from your own domain needs the $149 plan. If all you want is one form and one email, a free plan from an email tool will do.
+It doesn't know what a fence costs in your town, though, and it's never met your customers. The useful part of the lead magnet has to come from you. There's no free plan, only a 14-day trial, and after that it costs $49 a month. Sending follow-ups from your own domain needs the $149 plan. If all you want is one form and one email, a free plan from an email tool will do.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to build the form, the page and the first three emails for your lead magnet. You don't need a card.
 

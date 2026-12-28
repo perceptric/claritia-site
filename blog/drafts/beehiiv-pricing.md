@@ -166,7 +166,7 @@ Claritia is made for that second case. You describe what's coming up in one line
 
 ![Posts for LinkedIn, Instagram, Facebook and X written in Claritia from one line about a coffee launch](/assets/blog/ui/ui-social-posts.webp)
 
-It has no paid subscriptions and no ad network, and it has a 30-day trial instead of a lasting free plan. If you need any of those, beehiiv is the better choice.
+It has no paid subscriptions and no ad network, and it has a 14-day trial instead of a lasting free plan. If you need any of those, beehiiv is the better choice.
 
 If you already have a list on beehiiv and the second case describes you, our guide to [moving from beehiiv to Claritia](/blog/move-from-beehiiv-to-claritia) explains what comes with you and what doesn't. beehiiv lets you export your subscribers and posts on every plan, including Free, so you aren't locked in while you decide.
 
@@ -200,4 +200,4 @@ Under 2,500 subscribers it is, if the Free plan covers what you need. At 10,000,
 
 Before you choose a plan, write down two numbers: how many issues you'll send in a normal month, and how many readers you expect by the end of the year. If you expect fewer than 2,500 readers, open a free beehiiv account and leave the question of price for later. If you expect more, use the second number to find your row in the first table, and the first number to check whether you'd make use of unlimited sending.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** if the newsletter is there to bring in customers. You can use it for 30 days without entering a card.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** if the newsletter is there to bring in customers. You can use it for 14 days without entering a card.

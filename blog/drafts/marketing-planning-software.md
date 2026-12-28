@@ -315,7 +315,7 @@ If the writing's fine and things just slip, get one of the last three. Trello if
 
 If you mostly want to see what goes out on which day, that's a calendar, and we've compared [marketing calendar software](/blog/marketing-calendar-software) separately.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** by pasting in your brief, and see the plan and the first drafts it comes back with. You get 30 days and don't need a card.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** by pasting in your brief, and see the plan and the first drafts it comes back with. You get 14 days and don't need a card.
 
 ## FAQ
 

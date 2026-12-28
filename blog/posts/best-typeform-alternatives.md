@@ -17,7 +17,7 @@ Typeform makes some of the best-looking forms available, and showing one questio
 
 A form can therefore close in your busiest week, when it matters most. This guide compares eight alternatives by price, response limits and features, and works out which plans fit a three-person team.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days to build polished forms that start a follow-up email.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days to build polished forms that start a follow-up email.
 
 ## Key takeaways
 
@@ -87,7 +87,7 @@ This table compares what each tool costs and how many responses its first paid p
 
 | Tool | Best for | Free plan | Paid from | Responses on first paid plan |
 |---|---|---|---|---|
-| [Claritia](/) | Forms that start follow-up email | 30-day free trial, 250 submissions | $39 a month, billed yearly | 2,000 a month |
+| [Claritia](/) | Forms that start follow-up email | 14-day free trial, 250 submissions | $39 a month, billed yearly | 2,000 a month |
 | [Fillout](https://www.fillout.com/) | Most free responses for a team | 1,000 responses a month | $15 a month, billed yearly | 2,000 a month |
 | [Tally](https://tally.so/) | Low cost at volume | Unlimited forms and submissions (fair use) | $24 a month, billed yearly | Unlimited (fair use) |
 | [Paperform](https://paperform.co/) | Page-style forms | 30 submissions a month | $49 a month, billed yearly | Unlimited (fair use) |
@@ -167,7 +167,7 @@ Rebuilding a form is quick. You describe it in one sentence, or choose from 1,00
 
 ### Cons
 
-- **No lasting free plan:** you choose a paid plan after the 30-day trial.
+- **No lasting free plan:** you choose a paid plan after the 14-day trial.
 - **No built-in meeting booking:** your thank-you screen can link to a scheduling tool.
 - **No Zapier or Make apps yet:** if your process depends on either one, wait until they're listed.
 - **No mobile app:** you build forms and read answers in the browser.
@@ -177,7 +177,7 @@ Rebuilding a form is quick. You describe it in one sentence, or choose from 1,00
 
 You pay for the emails you send, and each plan has forms, social posts and unlimited teammates:
 
-- **Free trial:** 1,000 emails, 250 form submissions and 100 AI credits over 30 days, with no card.
+- **Free trial:** 1,000 emails, 250 form submissions and 100 AI credits over 14 days, with no card.
 - **Growth, $49 a month ($39 on yearly billing):** 10,000 emails, 2,000 submissions and 1,000 AI credits a month. It includes HubSpot and other CRMs, e-signatures and Stripe payments.
 - **Pro, $149 a month ($119 on yearly billing):** 50,000 emails, 10,000 submissions and 5,000 AI credits. It adds partial answers and your own sending domain for follow-ups.
 - **Scale, $399 a month ($319 on yearly billing):** 200,000 emails, 15,000 AI credits, unlimited submissions and Salesforce.
@@ -529,7 +529,7 @@ Fillout, for most small teams that only need forms. Choose Tally if you work alo
 
 ### Is there a free Typeform alternative?
 
-Yes. Tally has no set limit on submissions, within fair use, and Fillout takes 1,000 responses a month. Claritia offers a 30-day trial with 250 submissions.
+Yes. Tally has no set limit on submissions, within fair use, and Fillout takes 1,000 responses a month. Claritia offers a 14-day trial with 250 submissions.
 
 ### Why is Typeform so expensive?
 

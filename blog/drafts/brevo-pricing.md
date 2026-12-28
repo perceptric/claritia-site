@@ -188,7 +188,7 @@ The higher starting price pays for the rest of the campaign. To fill a show, the
 
 ![A Claritia approval card showing the subject, the audience and the send time before an email goes out](/assets/blog/ui/ui-ai-approval.webp)
 
-Brevo is the better choice if you want a lasting free plan, WhatsApp or text messages sold in the same account, or live chat and a sales pipeline next to your email. Claritia is free for the 30-day trial only, its texts need your own Twilio account, and it has no CRM.
+Brevo is the better choice if you want a lasting free plan, WhatsApp or text messages sold in the same account, or live chat and a sales pipeline next to your email. Claritia is free for the 14-day trial only, its texts need your own Twilio account, and it has no CRM.
 
 ## FAQs about Brevo pricing
 
@@ -222,6 +222,6 @@ To find your real Brevo price, look at last month and add up two numbers: the em
 
 With the same total, you can read Claritia's price from the table above and see which of the two suits the work you have to do.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days on your next announcement, with the posts to match. It doesn't ask for a card.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days on your next announcement, with the posts to match. It doesn't ask for a card.
 
 If neither one fits, our list of [Brevo alternatives](/blog/best-brevo-alternatives) covers other tools and how each one charges.

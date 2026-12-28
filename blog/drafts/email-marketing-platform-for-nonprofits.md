@@ -72,7 +72,7 @@ Here's the honest part. We don't publish a nonprofit discount. You can write and
 
 **Cons:**
 - No published nonprofit discount
-- No free plan after the 30-day trial
+- No free plan after the 14-day trial
 - Not a donor database
 
 **Pricing:**
@@ -342,7 +342,7 @@ Then give your two favorites to the volunteer who likes computers least. Ask the
 
 After that you'll need something to say. Our guide to [email marketing for nonprofits](/blog/email-marketing-for-nonprofits) has a year's worth.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days and invite the whole committee. No card needed.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days and invite the whole committee. No card needed.
 
 ## FAQ
 

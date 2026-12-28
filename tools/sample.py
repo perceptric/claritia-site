@@ -360,7 +360,7 @@ def bento() -> str:
 
 # ---------- Pricing (from /pricing) ----------
 PLANS = [
-    ("Free trial", "Try all of Claritia for 30 days", 0, 0, ["1,000 emails in the 30 days", "100 AI credits", "250 form submissions", "3 social accounts", "Unlimited teammates"], False),
+    ("Free trial", "Try all of Claritia for 14 days", 0, 0, ["1,000 emails in the 14 days", "100 AI credits", "250 form submissions", "3 social accounts", "Unlimited teammates"], False),
     ("Growth", "For small teams that send each week", 49, 39, ["10,000 emails/month", "1,000 AI credits/month", "2,000 form submissions/month", "5 social accounts", "Unlimited teammates"], False),
     ("Pro", "For teams that send to bigger lists", 149, 119, ["50,000 emails/month", "5,000 AI credits/month", "10,000 form submissions/month", "15 social accounts", "Unlimited teammates"], True),
     ("Scale", "For teams with large lists", 399, 319, ["200,000 emails/month", "15,000 AI credits/month", "Unlimited form submissions", "50 social accounts", "Unlimited teammates"], False),
@@ -389,7 +389,7 @@ def plan_icon(line: str) -> str:
 def pricing() -> str:
     cards = "".join(f"""<div class="sp-plan{" sp-plan--top" if top else ""}">
 {'<span class="sp-plan__top">Most picked</span>' if top else ""}<h3>{name}</h3><p class="sp-plan__for">{who}</p>
-<p class="sp-plan__price"><b data-m="${m}" data-y="${y}">${m}</b><span>{"/month" if m else "for 30 days"}</span></p>
+<p class="sp-plan__price"><b data-m="${m}" data-y="${y}">${m}</b><span>{"/month" if m else "for 14 days"}</span></p>
 <a class="btn {"btn--primary" if top else "btn--outline"} sp-plan__go" href="{SIGNUP}">Start free trial</a>
 <ul>{"".join(f'<li><span class="sp-plan__ic sp-plan__ic--{plan_icon(x)}">{i(plan_icon(x))}</span>{x}</li>' for x in lines)}</ul>
 <p class="sp-plan__plus">{plus[0]}</p>
@@ -438,7 +438,7 @@ FAQ = [
     ("How does Claritia learn my brand?", "Add your website. Claritia reads it and writes down your voice, your colors and who reads you. You can change any of it."),
     ("Can my whole team use it?", "Yes. Every plan has unlimited teammates, so marketing, sales and your agency can work in one place."),
     ("Can I use it from Claude or ChatGPT?", "Yes. Add Claritia as a connector in Claude, ChatGPT or Cursor and use it from the chat you already have open."),
-    ("Is there a free trial?", "Yes. Try all of Claritia free for 30 days, with no card. When the trial ends, your forms keep saving every answer until you pick a plan."),
+    ("Is there a free trial?", "Yes. Try all of Claritia free for 14 days, with no card. When the trial ends, your forms keep saving every answer until you pick a plan."),
 ]
 
 

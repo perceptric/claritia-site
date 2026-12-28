@@ -250,6 +250,6 @@ We didn't find the cancellation terms on the pricing pages, so read them before 
 
 If you still aren't sure which tool fits, measure the problem before you pay for a solution. For one week, keep a tally on your phone. Make one mark each time you miss a call, and another each time you put off a post or an email. If the calls win, start with Marblism. If the posts win, look at Sintra, or at Claritia if most of what you put off is email to people who already know you.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days with no card, and write to your past customers this week.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days with no card, and write to your past customers this week.
 
 For more tools of this kind, our roundup of [Sintra alternatives](/blog/best-sintra-ai-alternatives) includes a short test that you can run on any of them.

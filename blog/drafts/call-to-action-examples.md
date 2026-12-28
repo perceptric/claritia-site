@@ -268,7 +268,7 @@ It doesn't track what people do on your website afterwards, so for bookings and 
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to write an email with a button people would want to press.
 
-That one's ours, by the way. It passes the test, if we say so ourselves. The trial is 30 days, there's no card, and it's [$49 a month](/pricing) afterwards.
+That one's ours, by the way. It passes the test, if we say so ourselves. The trial is 14 days, there's no card, and it's [$49 a month](/pricing) afterwards.
 
 ## Conclusion
 

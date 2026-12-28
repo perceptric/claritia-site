@@ -207,7 +207,7 @@ Claritia is ours, and it covers the middle of the funnel best. You tell it what 
 
 ![Campaign results in Claritia: 214 sign-ups in 14 days, with a bar for each email and post that brought them in](/assets/blog/ui/ui-campaigns-results.webp)
 
-It won't show you the whole funnel. It isn't a CRM, so it has no list of deals and their stages, and it doesn't watch what people do on your website. It can't read your Google Analytics either. You'd still fill in a few rows of the table yourself. The trial is 30 days, and plans start at $49 a month after that.
+It won't show you the whole funnel. It isn't a CRM, so it has no list of deals and their stages, and it doesn't watch what people do on your website. It can't read your Google Analytics either. You'd still fill in a few rows of the table yourself. The trial is 14 days, and plans start at $49 a month after that.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to plan the page, the emails and the posts for one step of your funnel. No card needed.
 

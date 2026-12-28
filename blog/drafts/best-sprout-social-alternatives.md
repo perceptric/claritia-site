@@ -317,7 +317,7 @@ To keep the whole range, go to Vista Social. To keep the inbox habit, Agorapulse
 
 And if your posts are there to fill something, a class or an open day or a launch, try ours and see if you can finally tell which one did it.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days with your whole team. There's no card and no seat to count.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days with your whole team. There's no card and no seat to count.
 
 ## FAQ
 

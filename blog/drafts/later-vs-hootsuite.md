@@ -192,4 +192,4 @@ Neither pricing page shows one. If you'd like something free for now, Buffer let
 
 If you're still unsure, notice which social media task you put off this week. When it's choosing and arranging photos, start Later's trial and build the nine-post plan in it. When it's the unanswered messages, start with Hootsuite and test the inbox on your busiest day. We also have separate guides to [Later's plans](/blog/later-pricing) and [Hootsuite's](/blog/hootsuite-pricing), which explain the limits and extra costs in more detail.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** if the task you put off is the newsletter. You have 30 days to write the first one and see how it goes.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** if the task you put off is the newsletter. You have 14 days to write the first one and see how it goes.

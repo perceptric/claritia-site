@@ -82,7 +82,7 @@ It reads your website and uses your colors and fonts, so the branding part mostl
 **Cons:**
 - More than you need for staff surveys
 - No import from Microsoft Forms
-- No free plan after the 30-day trial
+- No free plan after the 14-day trial
 
 **Pricing:**
 - Growth: $49/month, or $39 billed yearly, 2,000 answers a month

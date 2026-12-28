@@ -320,7 +320,7 @@ Be careful with small numbers. If one post reached 200 people and another 260, t
 
 It doesn't follow competitors, it doesn't watch for mentions of your name, and it can't read your Google Analytics. It covers LinkedIn, Instagram, X and Facebook. If analytics is what you came for, choose one of the seven above. If you mainly need to get posts and emails written and sent, and want to know what came of them, have a look at ours. It's $49 a month.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, and see which of your posts brought sign-ups.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, and see which of your posts brought sign-ups.
 
 ## Conclusion
 

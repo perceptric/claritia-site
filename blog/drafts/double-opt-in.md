@@ -220,7 +220,7 @@ If single opt-in is right for you, it covers a good part of the list in the last
 
 ![Claritia building a sign-up form from one sentence, with a phone field added by chat](/assets/blog/ui/ui-forms-build.webp)
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a sign-up form and see who fills it in. The trial lasts 30 days and doesn't ask for a card.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a sign-up form and see who fills it in. The trial lasts 14 days and doesn't ask for a card.
 
 ## Conclusion
 

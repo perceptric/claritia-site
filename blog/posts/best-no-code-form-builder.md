@@ -133,7 +133,7 @@ The last column shows how much each tool does after submit:
 
 | Tool | Best for | Free plan | Paid from, billed yearly | Built-in workflow |
 |---|---|---|---|---|
-| [Claritia](/) | Forms that start follow-up emails | 30-day free trial, 250 submissions | $39 a month | Email workflows, CRM sync and Slack alerts |
+| [Claritia](/) | Forms that start follow-up emails | 14-day free trial, 250 submissions | $39 a month | Email workflows, CRM sync and Slack alerts |
 | [Fillout](https://www.fillout.com/) | The most workflow on a free plan | 1,000 responses a month | $15 a month | Fillout Workflows, on every plan |
 | [Jotform](https://www.jotform.com/) | Approvals and tasks across many forms | 5 forms and 100 submissions a month | $34 a month | Workflow builder with approvals, free |
 | [Paperform](https://paperform.co/) | Quotes, orders and payments | 30 submissions a month | $49 a month | Stepper workflows, on every plan |
@@ -189,7 +189,7 @@ The trial is enough to test the prices and the follow-up. The deposit and your o
 
 ### Pricing
 
-The first 30 days are free and need no card. They include 1,000 emails, 250 form submissions and 100 AI credits. After that, plans are priced by the emails you send:
+The first 14 days are free and need no card. They include 1,000 emails, 250 form submissions and 100 AI credits. After that, plans are priced by the emails you send:
 
 - **Growth, $49 a month ($39 billed yearly):** 10,000 emails, 2,000 submissions and 1,000 AI credits a month, plus e-signatures and Stripe payments.
 - **Pro, $149 a month ($119 billed yearly):** 50,000 emails, 10,000 submissions and 5,000 AI credits a month, plus partial answers, a custom tracking domain, inbox health and follow-ups from your own domain.
@@ -548,6 +548,6 @@ Once your steps are on paper, the right tool is the one that runs the musts with
 3. Read the follow-up email it drafts, and approve it when it's right.
 4. Submit a test order and watch for the email.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form with logic, prices and a follow-up email, free for 30 days.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form with logic, prices and a follow-up email, free for 14 days.
 
 To look around first, see how [Claritia forms](/products/forms) work or browse 1,000 free [form templates](/templates).

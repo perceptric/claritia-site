@@ -8,7 +8,7 @@ Monthly price unless a line says "billed yearly".
 Growth $49 (10,000 emails, 5 social accounts, 1,000 AI credits, 2,000 form submissions) · Pro $149 (50,000 emails, 15
 accounts, 5,000 credits, 10,000 submissions) · Scale $399 (200,000 emails, 50 accounts, 15,000 credits, unlimited
 submissions) · Enterprise custom. Billed yearly: $39, $119, $319. Extra emails: +10,000 for $10, +50,000 for $40, +100,000
-for $70 a month. No contact limit and unlimited teammates on every plan. 30-day trial without a card (1,000 emails, 3
+for $70 a month. No contact limit and unlimited teammates on every plan. 14-day trial without a card (1,000 emails, 3
 social accounts, 100 credits, 250 submissions). No free plan.
 
 What a list costs when you email everyone about 4 times a month (Growth plus the cheapest packs, billed monthly):

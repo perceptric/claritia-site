@@ -72,7 +72,7 @@ Our clinic would run into a wall with its Google profile. Claritia can't post th
 **[Pricing](/pricing):**
 - Growth: $49/month, or $39 billed yearly, 5 accounts, 10,000 emails, unlimited people
 - Pro: $149/month, 15 accounts, 50,000 emails
-- 30-day trial, no card
+- 14-day trial, no card
 
 **The clinic pays:** $49 a month, for two of its three accounts and all of its email
 
@@ -296,7 +296,7 @@ Start with Meta Business Suite if you're only on Facebook and Instagram. When yo
 
 If the emails are your job as well, Claritia takes care of both, and we'd like you to try it on your own business before you decide.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, with everyone who helps. You don't need a card.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, with everyone who helps. You don't need a card.
 
 ## FAQ
 

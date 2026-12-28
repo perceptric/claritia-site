@@ -176,4 +176,4 @@ Go back to the table of seven jobs and mark the ones you would use in the next s
 
 Choose for the shop you have this year. Both tools let you start small, and you'll know much more about your customers by the time you need the larger plan.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, and see your next launch laid out email by email.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, and see your next launch laid out email by email.

@@ -164,6 +164,6 @@ Yes. Download your audience from Mailchimp and upload it to beehiiv. Bring only 
 
 If you're still undecided, look at your last five issues and write down what each one was for. If most of them were there to be read, open a free beehiiv account and publish the next issue on it. If most of them pointed to something for sale, choose a marketing tool, and compare Mailchimp with ours on the number of emails you send.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days if those issues usually go with posts and a page.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days if those issues usually go with posts and a page.
 
 If finding a topic is the harder part, our list of [newsletter ideas](/blog/newsletter-ideas) can help with the next issue.

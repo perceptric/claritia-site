@@ -60,7 +60,7 @@ If you want forms and nothing but forms, we're an expensive way to get them.
 
 **What you'd get:** emails that go out by themselves after each answer, and leads in your CRM
 
-**What you'd miss:** paying nothing. There's a 30-day trial and then it's a paid plan. To see answers from people who stopped halfway, you need Pro at $149, where Tally has that for $29.
+**What you'd miss:** paying nothing. There's a 14-day trial and then it's a paid plan. To see answers from people who stopped halfway, you need Pro at $149, where Tally has that for $29.
 
 **Pricing:**
 - Growth: $49/month, or $39 billed yearly, with 2,000 answers and 10,000 emails

@@ -313,7 +313,7 @@ The full list is on our [HubSpot integration page](/integrations/hubspot).
 
 ### What Claritia costs, and where it falls short
 
-The 30-day free trial takes 250 submissions, with conditional logic and multi-page forms included. It doesn't connect to HubSpot or Typeform. Those need a paid plan:
+The 14-day free trial takes 250 submissions, with conditional logic and multi-page forms included. It doesn't connect to HubSpot or Typeform. Those need a paid plan:
 
 - **Growth costs $49 a month, or $39 billed yearly.** It adds HubSpot, Typeform answers, and your own wording and timing for follow-ups.
 - **Pro costs $149 a month, or $119 billed yearly.** It adds follow-up emails from your own domain, plus partial answers.
@@ -358,4 +358,4 @@ Map your email question first, test with two responses, and check your monthly l
 
 If you'd like the first reply to send itself, build that part in Claritia before you connect anything. You can see how it works with [Typeform](/integrations/typeform), or compare the other [HubSpot Forms alternatives](/blog/best-hubspot-forms-alternatives).
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your quote form and its first email together, free for 30 days.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your quote form and its first email together, free for 14 days.

@@ -22,7 +22,7 @@ This guide covers what each plan costs, how to find the limit that decides yours
 - Every plan below Enterprise is for one user. A team needs several accounts or an Enterprise quote.
 - Silver costs $5 a month more than Bronze and more than doubles most limits, so it is usually the better buy.
 - Nonprofits and schools pay half price on Bronze, Silver and Gold, and you can get a full refund within 30 days of a payment.
-- [Claritia](/), our own product, has unlimited forms and teammates on every plan. It starts with a free 30-day trial.
+- [Claritia](/), our own product, has unlimited forms and teammates on every plan. It starts with a free 14-day trial.
 
 ## Is Jotform free?
 
@@ -341,7 +341,7 @@ Claritia's price depends on how many emails you send, and social posts are inclu
 
 | Claritia plan | Price monthly | Price yearly | What you get each month |
 |---|---|---|---|
-| Free trial | $0 for 30 days | $0 for 30 days | 250 form submissions, 1,000 emails and 100 AI credits for the whole trial, no card needed |
+| Free trial | $0 for 14 days | $0 for 14 days | 250 form submissions, 1,000 emails and 100 AI credits for the whole trial, no card needed |
 | Growth | $49 a month | $39 a month | 2,000 submissions, 10,000 emails, 1,000 AI credits, HubSpot and other CRMs, e-signatures, Stripe payments |
 | Pro | $149 a month | $119 a month | 10,000 submissions, 50,000 emails, 5,000 AI credits, partial answers, inbox health, a custom tracking domain, follow-up emails from your own domain |
 | Scale | $399 a month | $319 a month | Unlimited submissions, 200,000 emails, 15,000 AI credits, Salesforce, your own domain for forms |
@@ -354,7 +354,7 @@ On a paid plan, you can add 10,000 emails a month for $10.
 - You need HIPAA features, which Claritia doesn't list
 - You rely on Jotform's widgets, since Claritia has fewer
 - You want a large app marketplace, or a Zapier or Make app, which Claritia doesn't have listed yet
-- You need a free plan that lasts past 30 days
+- You need a free plan that lasts past 14 days
 - You work alone and qualify for the 50% discount, like the soccer club
 
 To look closer, see [Claritia's form features](/products/forms) or open the [season registration template](/templates/sports-season-registration) and change the questions.

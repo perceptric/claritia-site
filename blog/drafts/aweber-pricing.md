@@ -217,6 +217,6 @@ It depends on the size of your list. With 5,000 subscribers, AWeber Lite costs $
 
 To choose an AWeber plan, start with your automations, since that's the limit most growing businesses reach first. Write down the ones you'd like to have running in six months. If there are three or fewer, and one list is enough, try Lite. If there are four or more, start the trial on Plus, so you test the plan that you'll use.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to have your next launch drafted for you. The trial lasts 30 days, and you don't need a card.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to have your next launch drafted for you. The trial lasts 14 days, and you don't need a card.
 
 If neither plan seems right, our list of [AWeber alternatives](/blog/best-aweber-alternatives) gives a price and a best use for eight other tools.

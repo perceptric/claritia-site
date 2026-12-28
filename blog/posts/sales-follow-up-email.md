@@ -14,7 +14,7 @@ The moments are predictable. A lead asks for a demo and never picks a time. Anot
 
 This guide has nine templates you can copy, with the best time to send each one, and explains when to stop.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form that starts a follow-up email for every new lead, free for 30 days.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form that starts a follow-up email for every new lead, free for 14 days.
 
 ## Key takeaways
 
@@ -358,7 +358,7 @@ Send template 9 yourself. It says you haven't heard from them, so check your inb
 
 What you can use depends on the plan:
 
-- **Free trial:** follow-ups after each submission, up to 1,000 emails in 30 days. Webhooks work here too, as on every plan.
+- **Free trial:** follow-ups after each submission, up to 1,000 emails in 14 days. Webhooks work here too, as on every plan.
 - **Growth, $49 a month or $39 billed yearly:** your own wording and wait times, which these templates need, and 10,000 emails a month. You can send from your own Gmail or Outlook, post new leads to Slack, Microsoft Teams or Discord, and send them to HubSpot (two-way), Pipedrive, Close, Attio and other CRMs.
 - **Pro, $149 a month or $119 billed yearly:** follow-up emails from your own domain, and 50,000 emails a month.
 - **Scale, $399 a month or $319 billed yearly:** Salesforce.

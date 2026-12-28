@@ -278,7 +278,7 @@ One brand and Zoho CRM, stay where you are. Two or three brands, go and look at 
 
 And remember that the CRM and the social tool are two decisions. You can change one without touching the other, and your salespeople will thank you for leaving theirs alone.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, connect it to Zoho CRM, and see if you still need the other tabs.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, connect it to Zoho CRM, and see if you still need the other tabs.
 
 ## FAQ
 

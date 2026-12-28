@@ -94,7 +94,7 @@ There's plenty we don't do. Claritia won't write blog articles for your website,
 **Cons:**
 - Four social networks only
 - No blog writing, ads or video
-- No free plan after the 30-day trial
+- No free plan after the 14-day trial
 
 **Pricing:**
 - Growth: $49/month, 10,000 emails, 1,000 credits, 5 social accounts

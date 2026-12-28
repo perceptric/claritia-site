@@ -156,6 +156,6 @@ If both are more than you need, a simpler email tool may be enough. Our [HubSpot
 
 If you're still unsure, write down three emails you'd send this month if everything were already set up. Next to each one, note the fact it depends on and the system that holds that fact today. The system that appears most often is the one your email should be connected to.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, with no card needed. The HubSpot sync comes with a paid plan.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, with no card needed. The HubSpot sync comes with a paid plan.
 
 Both companies also let you start with a small plan or a free one. You can send one of those three emails from each before you commit to a year of anything, and the result will tell you more than a list of features.

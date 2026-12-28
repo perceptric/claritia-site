@@ -201,7 +201,7 @@ Don't try to work out which channel "made" each sale. Marguerite's linen was sol
 
 ![A group of customers in Claritia made from one sentence, people who bought twice but nothing in the last 90 days](/assets/blog/ui/ui-email-segment.webp)
 
-For the market table, you can make a form and put its link in a code. What it doesn't do is run your till, send texts or keep your stock. If your till is a separate system, don't count on it seeing what you sell in the shop. After the 30-day trial, you'd pay $49 a month. If email's the only thing you want to tidy up, Shopify's or Square's own email tools may be enough, and they're already sitting next to your sales.
+For the market table, you can make a form and put its link in a code. What it doesn't do is run your till, send texts or keep your stock. If your till is a separate system, don't count on it seeing what you sell in the shop. After the 14-day trial, you'd pay $49 a month. If email's the only thing you want to tidy up, Shopify's or Square's own email tools may be enough, and they're already sitting next to your sales.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** and bring your merged list along, with the people who've unsubscribed already taken out.
 

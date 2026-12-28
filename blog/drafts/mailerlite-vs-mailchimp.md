@@ -269,6 +269,6 @@ Yes. MailerLite takes 30% off its paid plans once you send a document that prove
 
 MailerLite gives most small teams more for less, and Mailchimp is worth its price when you need the services around the email. To decide for your own account, open your current tool and count two things: the people who can still receive your emails, and the steps in your longest automation. The first number tells you which price to look at in the chart, and the second tells you which plans can hold your series. For most teams, only one or two plans are left after that.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days if the count shows you're really running campaigns, with posts and forms too.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days if the count shows you're really running campaigns, with posts and forms too.
 
 If you are new to email, start with our [email marketing guide for small businesses](/blog/email-marketing-for-small-business). If you already have a Mailchimp list to transfer, our [guide to moving from Mailchimp to Claritia](/blog/move-from-mailchimp-to-claritia) shows each step.

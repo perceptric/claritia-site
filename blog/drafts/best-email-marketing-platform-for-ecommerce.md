@@ -73,7 +73,7 @@ On Shopify it also handles a few everyday emails: a welcome when somebody become
 - Cart reminders for Shopify stores only
 - Nothing based on browsing
 - Texts need your own Twilio account
-- A 30-day trial, then no free plan
+- A 14-day trial, then no free plan
 
 **Pricing:**
 - Growth: $49/month, 10,000 emails

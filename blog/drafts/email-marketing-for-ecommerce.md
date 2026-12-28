@@ -323,7 +323,7 @@ If all your customers get today is a receipt, write number 3 this week. It's sho
 
 Number 4 comes next, because it's the one that leads to second orders. After that, add one every week or two, and by spring you'll have all seven.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, connect your store, and see the thank-you and the how-to drafted before you decide anything.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, connect your store, and see the thank-you and the how-to drafted before you decide anything.
 
 If you've never sent email from your own domain, [our guide for small businesses](/blog/email-marketing-for-small-business) covers that part.
 

@@ -89,7 +89,7 @@ What we don't have is the door. There's no ticket with a code on it and no app f
 
 **Pricing:**
 - Growth: $49/month, 2,000 form answers and 10,000 emails
-- Card payments aren't in the 30-day free trial
+- Card payments aren't in the 14-day free trial
 
 ### 2. Eventbrite
 

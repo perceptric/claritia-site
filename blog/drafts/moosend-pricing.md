@@ -196,6 +196,6 @@ Slightly, for lists of up to 10,000. At 1,000 contacts, Moosend costs $16 and Ma
 
 To see what Moosend will cost you, find your size in the first table and then look at the row below it. The first number is your price today, and the second is what you'll pay once the list outgrows its size. If the second one is more than you want to spend, remove old contacts now, while you're still under the line.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and see what your real sending would cost. It's 30 days, and no card changes hands.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and see what your real sending would cost. It's 14 days, and no card changes hands.
 
 If you'd like to compare more tools, our guide to the [best Moosend alternatives](/blog/best-moosend-alternatives) explains who each one suits.

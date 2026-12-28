@@ -241,7 +241,7 @@ To get past those first twenty people, see [how to build an email list](/blog/ho
 
 This is our own tool. You tell it what the issue's about, in the words you'd use to a friend, and the AI writes it in your voice and your colors, with a subject line and preview. You change what you like and approve it, and only then does it go out. It makes the form and the welcome email, and walks you through step 3 as well. There are also [112 email templates](/email-templates) you can start from.
 
-It costs $49 a month after a 30-day trial, and there's no free plan. For one short newsletter a month to 34 people, that's more than you need, and MailerLite or Kit will do nicely. It begins to make sense when the same person is also writing the social posts, the sign-up page and the emails for the January course.
+It costs $49 a month after a 14-day trial, and there's no free plan. For one short newsletter a month to 34 people, that's more than you need, and MailerLite or Kit will do nicely. It begins to make sense when the same person is also writing the social posts, the sign-up page and the emails for the January course.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to write your first issue, with the form and the welcome email to go with it.
 

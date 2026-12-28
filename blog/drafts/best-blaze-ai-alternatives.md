@@ -66,7 +66,7 @@ Blaze goes to a lot more places. It lists 19 platforms and we have four: LinkedI
 **Cons:**
 - Four networks, so no TikTok
 - No website pages
-- After the 30-day trial there's no free plan
+- After the 14-day trial there's no free plan
 
 **[Pricing](/pricing):**
 - Growth: $49/month, or $39 billed yearly, with 10,000 emails and 5 social accounts
@@ -263,7 +263,7 @@ Whichever it is, begin with one sentence that has a number in it. "Ten chair job
 
 And take the before photo. You always forget the before photo.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, no card, with your own version of that sentence.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, no card, with your own version of that sentence.
 
 ## FAQ
 

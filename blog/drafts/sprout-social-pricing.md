@@ -211,6 +211,6 @@ To find your Sprout Social price, write down the name of everyone who would log 
 
 If the result is more than you expected, ask yourself how many messages your customers really send you. When the answer is a few each day, you may not need a customer service tool yet.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days and invite everyone on your list, including the people you took off.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days and invite everyone on your list, including the people you took off.
 
 If customer care is your main task, start Sprout's trial as well. A month with your own messages in it will show you whether the price is fair.

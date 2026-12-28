@@ -293,7 +293,7 @@ Give this an hour, with the two tools you like best.
 
 The first one is the one we'd never skip. Everything else is an annoyance, and that one is a promise you made to somebody.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and hand test number three to your marketer. It's 30 days, with no card.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and hand test number three to your marketer. It's 14 days, with no card.
 
 ## Conclusion
 

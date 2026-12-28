@@ -279,7 +279,7 @@ You give it the sentence about the chicken, and it writes the email and a post f
 
 It doesn't take table bookings, so your button goes to the booking page you already have. It doesn't post to Google, so that one's by hand. And there's no automatic birthday email. You'd save a group for each month and send it yourself.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days and see your next special written up as an email and four posts. The trial includes 1,000 emails.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days and see your next special written up as an email and four posts. The trial includes 1,000 emails.
 
 ## Conclusion
 

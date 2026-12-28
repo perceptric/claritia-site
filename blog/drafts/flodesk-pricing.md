@@ -181,6 +181,6 @@ It depends on the size of your list. Mailchimp Standard costs $20 at 500 contact
 
 Two numbers decide whether Flodesk is a good price for you: the size you expect your list to be a year from now, and the number of people who need to log in. If you expect more than 5,000 subscribers and you work alone, Flodesk is a strong choice. If your list is small and isn't growing, look at a tool that charges by subscribers. If several of you share the work, compare the team prices above.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** if you'd like your whole team on one account. The first 30 days cost nothing, and you don't need a card.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** if you'd like your whole team on one account. The first 14 days cost nothing, and you don't need a card.
 
 If you're still collecting your first few hundred subscribers, our [small business email guide](/blog/email-marketing-for-small-business) explains how to build that list.

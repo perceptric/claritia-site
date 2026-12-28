@@ -217,7 +217,7 @@ A form can also split people up by what they answer. In this one, from a company
 
 ![A workflow in Claritia that starts with a quote form, checks the size of the team, and then sends one of two emails and a Slack message](/assets/blog/ui/ui-forms-follow-up.webp)
 
-There's no booking calendar in it and it isn't a customer database, so keep whatever you use for those. The trial has 1,000 emails over 30 days, and there's no free plan after it.
+There's no booking calendar in it and it isn't a customer database, so keep whatever you use for those. The trial has 1,000 emails over 14 days, and there's no free plan after it.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to make your driveway form and the thank-you that follows it.
 

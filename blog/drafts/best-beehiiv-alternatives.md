@@ -65,7 +65,7 @@ Your readers can come over from beehiiv with their tags and their unsubscribes. 
 **Cons:**
 - Nothing for selling ads or subscriptions
 - Costs more than beehiiv if you write every day
-- Only a 30-day trial for free
+- Only a 14-day trial for free
 
 **Pricing:**
 - Growth: $49/month, 10,000 emails, enough for 2,500 readers once a week
@@ -294,7 +294,7 @@ Whatever tool you're on next month, try this with your next issue. Look at who c
 
 If you like how that goes, you want a tool that makes it easy, so start with Claritia or MailerLite. If you'd rather spend the time on the next issue, you may be a publisher after all. And if it's the writing that holds you up, here are some [newsletter ideas](/blog/newsletter-ideas).
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days without a card.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days without a card.
 
 ## FAQ
 

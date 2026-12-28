@@ -214,6 +214,6 @@ It depends on what you use Jasper for, because some alternatives only write and 
 
 To choose between these prices, look back at last month and count two things: how many people wrote something for customers, and on how many days they did it. If one person wrote on most days, a single Jasper Pro seat is probably the right purchase. If several people wrote on a few days each, you'd be paying for seats that are mostly unused, and a price that covers the whole team will suit you better.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days with everyone you counted, and draft your next newsletter together.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days with everyone you counted, and draft your next newsletter together.
 
 Whichever one you try, use the trial for work with a real deadline. That will show you whether the tool saves time on a normal day, which no pricing page can tell you.

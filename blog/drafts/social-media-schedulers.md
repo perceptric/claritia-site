@@ -79,7 +79,7 @@ There are two reasons to pass. It posts to LinkedIn, Instagram, X and Facebook a
 **[Pricing](/pricing):**
 - Growth: $49/month with 5 accounts and 10,000 emails, or $39 billed yearly
 - Pro: $149/month, 15 accounts
-- 30-day trial, no card
+- 14-day trial, no card
 
 **The nursery pays:** $49 a month for two people, $49 for five
 
@@ -389,7 +389,7 @@ For most small teams that only post, we'd try Buffer first if you have five acco
 
 Whichever you pick, use the trial with real people. Have the person who's least interested in software schedule one post without help. If she manages it, you've found your tool.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days. Teammates don't cost extra, so bring everyone.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days. Teammates don't cost extra, so bring everyone.
 
 ## FAQ
 

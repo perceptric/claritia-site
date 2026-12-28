@@ -250,9 +250,9 @@ You can do all this with a table in a shared document. Where it usually slows do
 
 ![A campaign calendar in Claritia with a sign-up form, emails and social posts placed on five days in one week](/assets/blog/ui/ui-campaigns-calendar.webp)
 
-Afterward you can see which email or post brought in the sign-ups, and save the campaign as a template for the next one. It won't run your ads or write to the schools, and it posts to Instagram, Facebook, LinkedIn and X only. It costs $49 a month after a 30-day trial, so if you do one campaign a year, use the table.
+Afterward you can see which email or post brought in the sign-ups, and save the campaign as a template for the next one. It won't run your ads or write to the schools, and it posts to Instagram, Facebook, LinkedIn and X only. It costs $49 a month after a 14-day trial, so if you do one campaign a year, use the table.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** with your own goal and date. The trial lasts 30 days, which is about as long as this campaign.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** with your own goal and date. The trial lasts 14 days, which is long enough to plan it and see the first drafts.
 
 ## Conclusion
 

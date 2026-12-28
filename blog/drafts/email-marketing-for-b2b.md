@@ -272,7 +272,7 @@ Some things to know before you try it:
 
 A year of Growth, paid monthly, is $588. The setup on one deal in our example is $12,000. At those numbers the price isn't what decides it. What you want to know is whether you'd still be writing the monthly email in month five without some help. We've put more tools side by side in our list of [B2B email marketing software](/blog/b2b-email-marketing-software).
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, and have your pricing form and the emails after it drafted today.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, and have your pricing form and the emails after it drafted today.
 
 ## Conclusion
 

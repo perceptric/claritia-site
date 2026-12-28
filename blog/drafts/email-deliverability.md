@@ -178,7 +178,7 @@ We make [Claritia](/platform/email), so this is us talking about our own tool. C
 
 It has limits. It can't promise you the inbox, and it can't show you which folder an email landed in. If you want test inboxes, you'll need a separate tool. You'd still set up Google Postmaster Tools yourself, too.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to send your next campaign and see your bounces and complaints by provider. It's 30 days, no card.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to send your next campaign and see your bounces and complaints by provider. It's 14 days, no card.
 
 ## Conclusion
 

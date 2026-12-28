@@ -278,7 +278,7 @@ If you've only got an hour today, write the confirmation and the day-before emai
 
 Then pick the date for the first invitation and open registration. The later invitations can wait until people have started asking questions, because the best one you'll write will probably be an answer to one of those.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, no card needed, and get the whole schedule on a calendar while you're still in the good mood.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, no card needed, and get the whole schedule on a calendar while you're still in the good mood.
 
 ## FAQ
 

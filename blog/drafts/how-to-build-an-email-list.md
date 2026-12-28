@@ -252,7 +252,7 @@ Nothing, to begin with. We read these on December 22, 2026:
 |---|---|---|
 | [MailerLite](https://www.mailerlite.com/pricing) | 250 people, with forms, one landing page and three automations | From $12 a month for 500 people |
 | [beehiiv](https://www.beehiiv.com/pricing) | 2,500 people, unlimited emails, no automations | From $59 a month for 1,000 people |
-| [Claritia](/pricing) | None. 30-day trial | From $49 a month for 10,000 emails |
+| [Claritia](/pricing) | None. 14-day trial | From $49 a month for 10,000 emails |
 
 For the pasta stall, it's MailerLite. The page, the form and the welcome email are all on the free plan, and by the time she has 250 people she'll know if it's worth $12. beehiiv gives you far more people for free, but a welcome email that sends itself needs a paid plan there, so check how you'd do step 2 before you choose it.
 
@@ -268,7 +268,7 @@ One detail to know before you choose a plan: your newsletters go out from your o
 
 It won't write the 40 messages. Those have to come from you, or they're only another email.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to make your sign-up page, the welcome email and a month of posts. The trial is 30 days, without a card.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to make your sign-up page, the welcome email and a month of posts. The trial is 14 days, without a card.
 
 ## Conclusion
 

@@ -216,9 +216,9 @@ Claritia is our own product. It writes and sends your emails, and afterwards [yo
 
 ![A result in Claritia, read from a chat: how many emails were delivered, the click rate, the sign-ups and the top link](/assets/blog/ui/ui-mcp-results.webp)
 
-No email tool can tell whether somebody using Apple Mail really read your email, and that includes ours. That's why we'd point you at clicks and sales first. If you want deep reports on an online store, Klaviyo goes further than we do. Claritia is $49 a month after a 30-day trial, and it doesn't have a free plan.
+No email tool can tell whether somebody using Apple Mail really read your email, and that includes ours. That's why we'd point you at clicks and sales first. If you want deep reports on an online store, Klaviyo goes further than we do. Claritia is $49 a month after a 14-day trial, and it doesn't have a free plan.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to test two subject lines on your next email. It's free for 30 days, without a card.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to test two subject lines on your next email. It's free for 14 days, without a card.
 
 ## Conclusion
 

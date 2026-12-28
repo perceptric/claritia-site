@@ -170,7 +170,7 @@ Decide what each form should create by asking what someone would do with it on M
 
 Start with your best form. Send it twice with the same email address, then go and look. You'll learn how it treats doubles, whether your own fields arrived, and what the new contact will cost you, all in about five minutes.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, no card needed, to see a form, a HubSpot contact and a reply come out of one submission.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, no card needed, to see a form, a HubSpot contact and a reply come out of one submission.
 
 ## FAQ
 

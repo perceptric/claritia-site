@@ -297,7 +297,7 @@ Ask what you'll have more of next year. If it's people, go to Social Champ, or S
 
 If it's customers on a mailing list, and you're writing everything twice, come and try ours.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days. You don't need a card, and the whole team can come.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days. You don't need a card, and the whole team can come.
 
 ## FAQ
 

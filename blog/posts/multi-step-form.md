@@ -349,7 +349,7 @@ All five tools can split a form into pages. The biggest difference is what you p
 
 | Tool | Multi-step forms start on | Partial answers start on |
 |---|---|---|
-| Claritia | 30-day trial, then Growth at $49 a month | Pro, $149 a month ($119 billed yearly) |
+| Claritia | 14-day trial, then Growth at $49 a month | Pro, $149 a month ($119 billed yearly) |
 | [Typeform](https://www.typeform.com/pricing) | Free plan, 10 responses a month | Basic, $28 a month billed yearly |
 | [Fillout](https://www.fillout.com/pricing) | Free plan, 1,000 responses a month | Business, $75 a month billed yearly |
 | [Tally](https://tally.so/pricing) | Free plan, unlimited within fair use | Pro, $29 a month ($24 billed yearly) |
@@ -447,7 +447,7 @@ Yes, on many builders, usually on a paid plan. Typeform saves partial answers fr
 
 ### Which multi-step form builder is free?
 
-Fillout and Tally both include multi-page forms on their free plans. Claritia has no lasting free plan, but the 30-day trial includes multi-page forms, a progress bar and page skips.
+Fillout and Tally both include multi-page forms on their free plans. Claritia has no lasting free plan, but the 14-day trial includes multi-page forms, a progress bar and page skips.
 
 ## Get started with Claritia
 

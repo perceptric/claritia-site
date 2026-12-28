@@ -169,7 +169,7 @@ The last column shows how you spend your time in each editor:
 
 | Tool | Best for | Free plan | Paid from | Editor style |
 |---|---|---|---|---|
-| [Claritia](/) | Forms that start follow-up | 30-day free trial, 250 submissions | $39 a month, billed yearly | Describe it to Claritia, then edit by hand or by asking |
+| [Claritia](/) | Forms that start follow-up | 14-day free trial, 250 submissions | $39 a month, billed yearly | Describe it to Claritia, then edit by hand or by asking |
 | [Jotform](https://www.jotform.com/) | A template for every need | 5 forms, 100 submissions a month | $34 a month, billed yearly | Drag and drop with widgets |
 | [Fillout](https://www.fillout.com/) | A big free allowance | 1,000 responses a month | $15 a month, billed yearly | Drag and drop or AI |
 | [WPForms](https://wpforms.com/) | WordPress sites | WPForms Lite | $99 a year, or $49.50 for the first | Drag and drop inside WordPress |
@@ -224,7 +224,7 @@ Putting the form on a website takes one copy and paste. This is the Share panel,
 
 ### Pricing
 
-After a 30-day trial without a card, the plan you need depends on how many emails you send.
+After a 14-day trial without a card, the plan you need depends on how many emails you send.
 
 - **Free trial:** $0, with 1,000 emails, 250 form submissions and 100 AI credits.
 - **Growth:** $49 a month, or $39 billed yearly. It includes 10,000 emails, 2,000 submissions and 1,000 AI credits a month, plus e-signatures, Stripe payments, HubSpot and other CRMs.
@@ -585,7 +585,7 @@ Google Forms and Jotform are both easy to learn for a simple form. To skip dragg
 
 ### Is there a free drag and drop form builder?
 
-Yes. Jotform, Fillout, Zoho Forms, Cognito Forms and Google Forms have free plans, and WPForms has a free Lite version. Claritia has a 30-day trial with 250 submissions. Our comparison of [free form builders](/blog/best-free-form-builder) shows what each free plan includes.
+Yes. Jotform, Fillout, Zoho Forms, Cognito Forms and Google Forms have free plans, and WPForms has a free Lite version. Claritia has a 14-day trial with 250 submissions. Our comparison of [free form builders](/blog/best-free-form-builder) shows what each free plan includes.
 
 ### Can I add a drag and drop form to my website?
 
@@ -609,6 +609,6 @@ To find out whether describing a form suits you better than dragging one, try th
 2. Read the draft as if you were the person filling it in.
 3. Change anything unclear, by hand or by asking.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first form from one sentence, free for 30 days.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first form from one sentence, free for 14 days.
 
 You can also browse the [1,000 form templates](/templates) or see how [Claritia forms](/products/forms) work.

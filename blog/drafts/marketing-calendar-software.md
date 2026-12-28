@@ -75,7 +75,7 @@ It posts to Instagram, Facebook, LinkedIn and X. If you're on TikTok, look at th
 **Cons:**
 - Four social networks
 - No budgets or timesheets
-- No free plan after the 30-day trial
+- No free plan after the 14-day trial
 
 **Pricing:**
 - Growth: $49/month, or $39 billed yearly, 10,000 emails, 5 social accounts

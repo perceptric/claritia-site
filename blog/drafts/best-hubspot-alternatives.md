@@ -69,7 +69,7 @@ It isn't a CRM. Your deals and your pipeline stay in HubSpot, and the two connec
 **Cons:**
 - No CRM
 - Posts to LinkedIn, Instagram, X and Facebook, but not TikTok
-- No free plan after the 30-day trial
+- No free plan after the 14-day trial
 
 **Pricing:**
 - Growth: $49/month, 10,000 emails, 5 social accounts
@@ -363,7 +363,7 @@ If you want email, posts and forms to come out together, try Claritia. If it's a
 
 And if you're on Starter, your automations fit in ten steps and nobody's asking for more, stay where you are. $20 a month is a good price for software you're happy with.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, no card needed, and plan one real campaign with it.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, no card needed, and plan one real campaign with it.
 
 ## FAQ
 

@@ -157,7 +157,7 @@ For many businesses, the newsletter is the easy part of the week. Say the tour c
 
 If each person gets four emails a month, Claritia costs $49 for up to 2,500 people and $59 for 5,000, billed monthly. That includes five social accounts and a login for everyone who helps you. For a newsletter alone, MailerLite costs less.
 
-If you want to sell ads or subscriptions to your readers, choose beehiiv, because Claritia doesn't do either. It also has no lasting free plan, so you'd need a paid one when the 30-day trial ends.
+If you want to sell ads or subscriptions to your readers, choose beehiiv, because Claritia doesn't do either. It also has no lasting free plan, so you'd need a paid one when the 14-day trial ends.
 
 ## FAQs about beehiiv vs MailerLite
 
@@ -189,6 +189,6 @@ Mailchimp's free plan has 250 contacts and 500 emails a month, so you can send l
 
 Write down your answer to the question from the beginning: how would 10,000 readers earn you money? If it's through the newsletter itself, open a free beehiiv account. If it's through something you sell, open a free MailerLite account. Then publish one short issue this week, even if only a few friends receive it, because you'll learn more from sending one than from comparing the tools further.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days with no card if your readers would book or buy something from you.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days with no card if your readers would book or buy something from you.
 
 If you need a subject for that first issue, our [newsletter ideas](/blog/newsletter-ideas) can help.

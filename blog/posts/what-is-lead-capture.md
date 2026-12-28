@@ -13,7 +13,7 @@ The form is only half of the job. What happens in the minutes after someone subm
 
 This guide explains how lead capture works step by step, what to ask on a form, the practices that bring in better leads, and five tools that can do the work.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a lead capture form that saves every answer and starts a follow-up email, free for 30 days.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a lead capture form that saves every answer and starts a follow-up email, free for 14 days.
 
 ## Key takeaways
 
@@ -293,7 +293,7 @@ One form can appear in five ways, which you choose on the Share screen:
 ![Claritia's Share screen with a link, an embed code and five ways to show a form](/assets/blog/ui/ui-forms-share.webp)
 
 - **Strong fit:** small teams that want a form, an instant reply and email campaigns together.
-- **Look elsewhere if:** you need live chat, built-in meeting booking, automatic lead assignment or a lasting free plan. Claritia has a 30-day trial and none of those.
+- **Look elsewhere if:** you need live chat, built-in meeting booking, automatic lead assignment or a lasting free plan. Claritia has a 14-day trial and none of those.
 
 The [Claritia forms](/products/forms) page shows how each part works.
 

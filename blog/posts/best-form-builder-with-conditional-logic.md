@@ -168,7 +168,7 @@ This table compares the tools on price and on the logic you can use before payin
 
 | Tool | Best for | Free plan | Paid from | Logic on the free plan |
 |---|---|---|---|---|
-| [Claritia](/) | Forms that branch into follow-up emails | 30-day free trial, 250 submissions | $39 a month, billed yearly | Yes, with step skips and calculations |
+| [Claritia](/) | Forms that branch into follow-up emails | 14-day free trial, 250 submissions | $39 a month, billed yearly | Yes, with step skips and calculations |
 | [Typeform](https://www.typeform.com/) | One question at a time | Yes, 10 responses a month | $28 a month, billed yearly | Yes, with scores and calculations |
 | [Fillout](https://www.fillout.com/) | Generous free limits | Yes, 1,000 responses a month | $15 a month, billed yearly | Yes, with calculations |
 | [Jotform](https://www.jotform.com/) | Long forms with many rules | Yes, 5 forms and 100 submissions a month | $34 a month, billed yearly | Yes |
@@ -232,7 +232,7 @@ pop: flow | Sent for "first stay" | Returning customers get another email
 
 ### Pricing
 
-The trial lasts 30 days, needs no card, and covers 1,000 emails, 250 form submissions and 100 AI credits. Each paid plan has the same form logic, so you choose by volume:
+The trial lasts 14 days, needs no card, and covers 1,000 emails, 250 form submissions and 100 AI credits. Each paid plan has the same form logic, so you choose by volume:
 
 - **Growth:** $49 a month, or $39 when you pay for the year. The monthly limits are 10,000 emails, 2,000 submissions and 1,000 AI credits. Your own email wording and timing start here, along with CRM connections, e-signatures and Stripe payments.
 - **Pro:** $149 a month, or $119 when you pay for the year. The limits rise to 50,000 emails, 10,000 submissions and 5,000 AI credits. It adds partial answers and a custom sending domain for follow-ups.
@@ -241,7 +241,7 @@ The trial lasts 30 days, needs no card, and covers 1,000 emails, 250 form submis
 
 A pack of 10,000 more emails costs $10 a month on any of them.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and build your first branching form, with 30 days to test each path.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and build your first branching form, with 14 days to test each path.
 
 ## 2. Typeform
 
@@ -546,7 +546,7 @@ It's a set of "if this, then that" rules inside the form. For example, "If someo
 
 ### Which form builders have conditional logic on the free plan?
 
-Typeform, Fillout, Jotform, Tally and Paperform all include it. Their free limits run from 10 responses a month on Typeform to unlimited within fair use on Tally. Claritia has logic on every plan and in its 30-day trial.
+Typeform, Fillout, Jotform, Tally and Paperform all include it. Their free limits run from 10 responses a month on Typeform to unlimited within fair use on Tally. Claritia has logic on every plan and in its 14-day trial.
 
 ### Does conditional logic make forms shorter?
 

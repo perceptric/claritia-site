@@ -460,4 +460,4 @@ A small routine that you keep is worth more than a large plan that ends in Febru
 
 For the first post, find a photo of work you're proud of. Write one sentence about what it was, and one about why it mattered to the customer. That's enough for a caption, and it's the kind of post that people follow a small business for.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, and let it draft a week of posts from that photo's story.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, and let it draft a week of posts from that photo's story.

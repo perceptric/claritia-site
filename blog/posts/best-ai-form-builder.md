@@ -13,7 +13,7 @@ Every tool on this list can turn "a quote request for a cleaning company" into q
 
 This guide compares eight AI form builders by what their AI does, where its limits are and what each plan costs.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to describe your form in one sentence and see it built, with 100 AI credits in your 30-day trial.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to describe your form in one sentence and see it built, with 100 AI credits in your 14-day trial.
 
 ## Key takeaways
 
@@ -95,7 +95,7 @@ This table puts each tool's AI next to the price of its first paid plan:
 
 | Tool | Best for | Free plan | Paid from | What the AI does |
 |---|---|---|---|---|
-| [Claritia](/) | AI forms that start follow-up | 30-day free trial, 100 AI credits | $39 a month, billed yearly | Builds from a plain sentence, edits on request, drafts follow-up emails |
+| [Claritia](/) | AI forms that start follow-up | 14-day free trial, 100 AI credits | $39 a month, billed yearly | Builds from a plain sentence, edits on request, drafts follow-up emails |
 | [Typeform](https://www.typeform.com/) | AI across building and analysis | Yes, 10 responses a month | $28 a month, billed yearly | Builds from a prompt and analyzes answers |
 | [Jotform](https://www.jotform.com/) | A free AI generator | Yes, 5 forms and 100 submissions a month | $34 a month, billed yearly | Builds from a prompt and edits through chat |
 | [Fillout](https://www.fillout.com/) | AI that reads your PDFs | Yes, 1,000 responses a month | $15 a month, billed yearly | Builds from a prompt or a PDF and edits in plain words |
@@ -181,7 +181,7 @@ Plans differ mainly by email volume. All of them include forms, social posts and
 
 | Plan | Monthly | Billed yearly | Emails | Submissions | AI credits |
 |---|---|---|---|---|---|
-| Free trial | $0 for 30 days | No card needed | 1,000 | 250 | 100 |
+| Free trial | $0 for 14 days | No card needed | 1,000 | 250 | 100 |
 | Growth | $49 | $39 a month | 10,000 | 2,000 | 1,000 |
 | Pro | $149 | $119 a month | 50,000 | 10,000 | 5,000 |
 | Scale | $399 | $319 a month | 200,000 | Unlimited | 15,000 |
@@ -555,7 +555,7 @@ It creates a form from a short description. The AI chooses the questions and the
 
 ### Are AI form builders free?
 
-Several are. Jotform says its generator costs nothing, and both Paperform and Typeform include AI form creation on their free plans. With Claritia, you get 100 AI credits to use during the 30-day trial.
+Several are. Jotform says its generator costs nothing, and both Paperform and Typeform include AI form creation on their free plans. With Claritia, you get 100 AI credits to use during the 14-day trial.
 
 ### Can an AI form builder turn a PDF into a form?
 
@@ -580,6 +580,6 @@ Let the AI write the first draft, and choose your tool for what comes after it. 
 
 Claritia can build the form and draft the follow-up email in the same place. The trial's 100 credits cover several forms with room for changes, and no email goes live before you approve it.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days to build your first AI form and ask for a change.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days to build your first AI form and ask for a change.
 
 For a closer look first, see how [Claritia forms](/products/forms) work or compare plans on the [pricing page](/pricing).

@@ -212,4 +212,4 @@ To find out what Vista Social would cost you, count the people who need a login 
 
 If X is a large part of it, decide which of those profiles you'd miss before you start comparing. You may find that the cheapest change is to keep Vista Social and leave two of them out.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days to see X, Instagram, LinkedIn and Facebook on one calendar.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days to see X, Instagram, LinkedIn and Facebook on one calendar.

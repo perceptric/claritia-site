@@ -139,7 +139,7 @@ A form can only collect orders from people who come to it. In January, when fewe
 
 The Growth plan costs $49 a month, or $39 on yearly billing. It includes 10,000 emails and 2,000 form answers a month, five social accounts and unlimited teammates.
 
-It has clear limits next to these two tools. After the 30-day trial there's no free plan, and it doesn't take bookings. If you need an order page with a full product list, Paperform is the better tool. If you're deciding between Claritia and Typeform, we have a [separate comparison](/compare/typeform).
+It has clear limits next to these two tools. After the 14-day trial there's no free plan, and it doesn't take bookings. If you need an order page with a full product list, Paperform is the better tool. If you're deciding between Claritia and Typeform, we have a [separate comparison](/compare/typeform).
 
 ## FAQs about Paperform vs Typeform
 
@@ -173,4 +173,4 @@ Draw your form on a sheet of paper as a single page, with everything on it that 
 
 Before you share the finished form, ask one real customer to fill it in while you watch. If they stop to search for something, that's the part to move or explain.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days when you need the form, the emails and the posts for the same campaign.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days when you need the form, the emails and the posts for the same campaign.

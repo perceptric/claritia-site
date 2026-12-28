@@ -271,7 +271,7 @@ Tonight, fill in the contact form on your own website as if you needed help. Lea
 
 If you'd rather they didn't, start there. It's one email, and every new client gets it on the night they're most worried.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days to draft the form and the first reply, and hand them to whoever checks these things at your firm.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days to draft the form and the first reply, and hand them to whoever checks these things at your firm.
 
 If the firm has never sent marketing email before, our [small business email guide](/blog/email-marketing-for-small-business) explains how to set up your domain so the letters arrive.
 

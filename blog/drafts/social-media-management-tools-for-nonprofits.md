@@ -72,7 +72,7 @@ If you never email anybody, this is too much tool. Buffer costs half as much wit
 
 **Pricing:**
 - Growth: $49/month, or $39 billed yearly, with 5 accounts and 10,000 emails
-- 30-day trial, no card
+- 14-day trial, no card
 
 ### 2. Meta Business Suite
 
@@ -303,7 +303,7 @@ If that's one person, stay free: Meta, or Buffer's free plan. Two or three staff
 
 Before you decide, have your least technical volunteer write a post and send it for approval while you're out of the room. If it's there when you come back, you're done looking.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days with all your volunteers. You don't need a card.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days with all your volunteers. You don't need a card.
 
 ## FAQ
 

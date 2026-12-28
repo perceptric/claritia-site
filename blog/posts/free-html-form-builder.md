@@ -21,7 +21,7 @@ This guide compares seven tools by their free limits, their branding and what ha
 - Free plans differ most in monthly answer limits, branding and what happens after someone submits.
 - If you write your own HTML, a form backend such as [Formspree](https://formspree.io/) stores the answers for you.
 - Top picks: [Claritia](/), [Tally](https://tally.so/), [Fillout](https://www.fillout.com/), [Jotform](https://www.jotform.com/), [Cognito Forms](https://www.cognitoforms.com/), [Google Forms](https://www.google.com/forms/about/) and [Formspree](https://formspree.io/).
-- [Tally](https://tally.so/) gives you the most free answers. [Claritia](/) fits better if each answer should start a follow-up email, but it is a 30-day trial and then a paid plan.
+- [Tally](https://tally.so/) gives you the most free answers. [Claritia](/) fits better if each answer should start a follow-up email, but it is a 14-day trial and then a paid plan.
 
 ## What is a free HTML form builder?
 
@@ -149,7 +149,7 @@ Two columns are worth reading first. "Free plan" shows whether the tool can hand
 
 | Tool | Best for | Free plan | Paid from | How it embeds |
 |---|---|---|---|---|
-| [Claritia](/) | Forms that start follow-up | 30-day free trial, 250 submissions | $39 a month, billed yearly | One script tag, inline or popup |
+| [Claritia](/) | Forms that start follow-up | 14-day free trial, 250 submissions | $39 a month, billed yearly | One script tag, inline or popup |
 | [Tally](https://tally.so/) | Most free answers | Unlimited forms and submissions (fair use) | $24 a month, billed yearly | Standard, popup or full page |
 | [Fillout](https://www.fillout.com/) | A big free plan for teams | 1,000 responses a month | $15 a month, billed yearly | Embed on every plan |
 | [Jotform](https://www.jotform.com/) | Templates for any form | 5 forms, 100 submissions a month | $34 a month, billed yearly | Copy and paste embed code |
@@ -168,11 +168,11 @@ Cognito Forms: 100
 Formspree: 50
 :::
 
-Tally asks only for fair use. Google Forms allows 500,000 responses per form, and Claritia's trial includes 250 submissions in 30 days.
+Tally asks only for fair use. Google Forms allows 500,000 responses per form, and Claritia's trial includes 250 submissions in 14 days.
 
 ## 1. Claritia
 
-[Claritia](/) is an agentic marketing platform that keeps your forms, emails, social posts and campaigns in one place. It is our own product, and it has a 30-day free trial with no lasting free plan. If you need a form that is free forever, choose Tally or Fillout.
+[Claritia](/) is an agentic marketing platform that keeps your forms, emails, social posts and campaigns in one place. It is our own product, and it has a 14-day free trial with no lasting free plan. If you need a form that is free forever, choose Tally or Fillout.
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
@@ -215,7 +215,7 @@ button: See our address and hours
 
 Plans are priced mainly by monthly email volume, and none of them charges for forms, social posts or teammates:
 
-- **Free trial:** $0 for 30 days, with no card. You can send 1,000 emails and collect 250 submissions.
+- **Free trial:** $0 for 14 days, with no card. You can send 1,000 emails and collect 250 submissions.
 - **Growth:** $49 a month, or $39 billed yearly, for 10,000 emails and 2,000 submissions a month. HubSpot and other CRMs, e-signatures, Stripe payments, a redirect after submit and your own wording for follow-up emails start here.
 - **Pro:** $149 a month, or $119 billed yearly, for 50,000 emails and 10,000 submissions a month. Partial answers and follow-up emails sent from your own domain are included.
 - **Scale:** $399 a month, or $319 billed yearly, for 200,000 emails and unlimited submissions a month. Salesforce and forms on your own domain start here.
@@ -531,7 +531,7 @@ show: pages
 
 ### How do I add a form to my HTML website for free?
 
-Build the form in a free tool such as Tally or Fillout, copy its embed code, and paste that into your page's HTML. The tool stores the answers for you. Claritia works the same way during its 30-day trial.
+Build the form in a free tool such as Tally or Fillout, copy its embed code, and paste that into your page's HTML. The tool stores the answers for you. Claritia works the same way during its 14-day trial.
 
 ### Can I make an HTML form without a backend?
 
@@ -561,6 +561,6 @@ Any of these tools can put a form on your page today, so choose the one that han
 2. Read the follow-up email that Claritia drafts.
 3. Paste the form into a test page and send yourself an answer.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days with no card, and see what your visitors send you.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days with no card, and see what your visitors send you.
 
 For ideas, look through the [1,000 free form templates](/templates), or see how [Claritia forms](/products/forms) work.

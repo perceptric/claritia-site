@@ -174,4 +174,4 @@ Your next step depends on the name of your HubSpot plan, which you'll find in yo
 
 If it says anything lower, or you don't have HubSpot, set a budget for social media by itself. Compare it with our breakdown of [Hootsuite's plans and price jumps](/blog/hootsuite-pricing), and keep the upgrade to Professional as a separate decision about automation and reports.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days and watch one campaign come together, with a post, a form and a follow-up email.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days and watch one campaign come together, with a post, a form and a follow-up email.

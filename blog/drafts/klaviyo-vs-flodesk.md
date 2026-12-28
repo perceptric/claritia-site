@@ -191,6 +191,6 @@ MailerLite costs $12 a month for 500 people, and we [compare it with Flodesk](/b
 
 Begin with the sum from this guide, since you already know the three figures it needs. If Klaviyo has to bring in five extra orders or fewer, and your customers tend to come back, open its free account and connect your store. If the number is higher, or most people buy from you once, use Flodesk's 14-day trial to see whether its emails suit your shop.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days if you'd prefer to start from a finished first draft.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days if you'd prefer to start from a finished first draft.
 
 In either case, you can send the thank-you email this week from the tool you have now. It works with a list of any size, and the replies will help you decide what to build next.

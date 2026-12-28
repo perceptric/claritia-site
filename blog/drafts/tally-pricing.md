@@ -168,7 +168,7 @@ After that, you decide what each person receives. The bakery could thank a custo
 
 ![A workflow of three emails with a two-day wait, starting with a new customer](/assets/blog/ui/ui-email-workflow.webp)
 
-This isn't worth paying for in every case. Claritia has a 30-day trial and no free plan after it, and connecting other tools starts when you choose a paid plan. If all you want is one confirmation email for each form, Tally Pro sends that for $29 a month and you don't need a second tool.
+This isn't worth paying for in every case. Claritia has a 14-day trial and no free plan after it, and connecting other tools starts when you choose a paid plan. If all you want is one confirmation email for each form, Tally Pro sends that for $29 a month and you don't need a second tool.
 
 ## FAQs about Tally pricing
 
@@ -202,4 +202,4 @@ If you haven't used Tally before, start on the free plan and build the form you 
 
 It's also worth counting what happens after the form. If people wait for a reply because nobody has time to write it, a better form plan won't change that, and a series of emails will.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days to write the reply your customers get after they fill in a form. You don't need a card.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days to write the reply your customers get after they fill in a form. You don't need a card.

@@ -224,4 +224,4 @@ To find your Sendible plan, write down your clients and put the number of social
 
 If you're close to a step, use the higher cost per client in your next quote. If one of the clients on your list also needs a newsletter, you can test whether one plan for both would work.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days with one client who needs both email and social posts.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days with one client who needs both email and social posts.
