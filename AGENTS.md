@@ -10,7 +10,7 @@
   copied in as one file and never edited. It draws every moving line drawing (`assets/recook/figures.js`),
   and `assets/recook/recook.js` loads it only when a drawing comes near. Ask before adding another.
 - The look follows `BRAND.md` and the Claritia design system (https://claude.ai/artifact/2ZKbX3ATfS3Fr7LnEVTUkA).
-- `assets/tech.css` (imported by `assets/site.css`) is the technical look over every page: frame, serif headlines, mono labels, dots. Change the
+- `assets/tech.css` (imported by `assets/site.css`) is the technical look over every page: frame, headline and text fonts, mono labels, dots. Change the
   look there first: its rules win over the page stylesheets.
 - The product pictures copy the real app: `tools/app_ui.py` and `assets/app-ui.css` draw its sidebar, page headers,
   colors and Tia, and the home page demo (`tools/sample_scenes.py`) and tour windows (`win()` in `tools/sample.py`) use
